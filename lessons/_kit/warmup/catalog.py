@@ -33,6 +33,16 @@ BANK_NAME = {'cpv': 'Counting and Place Value', 'addsub': 'Addition and Subtract
              'stats': 'Statistics', 'algebra': 'Algebra and Ratio'}
 ALGEBRA = re.compile(r'\bratio|express|equation|formula|order of operations|brackets|braces|given rule|growing shape|'
                      r'number pattern|two sequences|pairs of values|two unknowns|substitution|scale drawing|scale factor|proportion|recipe', re.I)
+# Custom lessons that are not prereq.json steps (so no calendar match by slug): their week on the pacing page (handoff/scripts/
+# pacing.json, by title), so a warm-up reviews only what was taught before. K Equal parts (enrichment, not on a pacing):
+# with the K shape lessons, just before the K half lessons.
+WEEK_EXTRA = {'k-equal-parts': 21, 'g3-one-step-multiplication-and-division-word-problems': 9,
+              'g3-draw-scaled-picture-and-bar-graphs': 27, 'g5-convert-customary-units-of-weight-and-capacity': 17,
+              # G5 key lessons (Grade 6 content): Enrichment after the last G5 domain since one block per domain (Tim 15 Dec)
+              'g5-solve-ratio-problems-with-a-ratio-table': 30, 'g5-find-a-percent-of-a-number-with-a-percent-bar': 30,
+              'g5-solve-one-step-equations-with-a-bar-model': 30,
+              # area model division lessons (PR 73)
+              'g4-divide-with-an-area-model': 7, 'g5-divide-by-a-2-digit-number-with-an-area-model': 3}
 GMAP = {'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5', 'Kindergarten': 'K', 'PK4': 'PK'}
 
 
@@ -58,7 +68,7 @@ def _infer_strand(title, ccss, grade):
              (r'fraction|half|halves|quarter|third|decimal|percent|tenths|hundredths|equivalen', 'Fractions, Decimals and Percentages'),
              (r'shape|symmetr|angle|line|turn|position|direction|coordinat|2d|3d|cube|cuboid|sphere|cylinder|cone|'
               r'pyramid|prism|polygon|triangle|quadrilateral|circle|square|rectangle|translation|reflect|pattern', 'Geometry'),
-             (r'multipl|divi|times table|group|share|array|factor|prime|square number|cube number|lots of|double|halve', 'Multiplication, Division, Operations'),
+             (r'multipl|divi|times table|group|share|array|factor|prime|square number|cube number|groups of|double|halve', 'Multiplication, Division, Operations'),
              (r'add|subtract|plus|minus|bond|sum|difference|inverse|fact famil|more than|less than|word problem', 'Addition and Subtraction'),
              (r'count|number|place value|round|compare|order|digit|partition|ten|hundred|thousand|million', 'Counting and Place Value')]
     for pat, s in rules:
@@ -132,6 +142,7 @@ def rows():
             else:
                 n = re.search(r'#(\d+)', l.get('wrm') or '')
                 wk = min(36, 2 + int(n.group(1))) if n else 20
+        if not on and s in WEEK_EXTRA: wk = WEEK_EXTRA[s]
         out[s] = dict(slug=s, id=l['id'], grade=g, title=l['title'], ccss=l.get('ccss', ''), strand=strand,
                       bank=_bank(strand, l['title'], l.get('ccss')), week=int(wk), on_calendar=on,
                       enrichment=bool(l.get('enrichment')), wrm=l.get('wrm', ''))

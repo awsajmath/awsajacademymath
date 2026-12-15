@@ -1,0 +1,29 @@
+{
+ "slug": "g1-recognise-a-third",
+ "lines": {
+  "cceb14110b": "Give the split: 6 is 1 and 5 is written. Student makes 10, then adds 5.",
+  "631e0c805c": "Smaller: 1 ten and 7 ones (17) first. Then 4 tens and 7 ones.",
+  "3babb1f914": "Prerequisite first: count 2, 3, 4. Then say it as tens: 20, 30, 40.",
+  "dba2d01e95": "Prerequisite first: 7 − 3 = 4. Then say it as tens: 7 tens − 3 tens.",
+  "6399a62ca8": "Choice of 2: show this shape and one with equal parts. Ask, which parts match?",
+  "ee9835db0e": "Prerequisite first: ask, are the 2 parts equal? Then count the shaded part.",
+  "d20713f969": "Smaller: count the parts of a bar cut in 2 first. Then this bar.",
+  "f396be28f3": "Choice of 2: show 3 equal parts and 3 unequal parts. Ask, which shows thirds?",
+  "c924bcc36e": "Partly done: 3 equal parts is written. Student counts the shaded part and names it.",
+  "ae3329ae98": "Choice of 2: put this beside a shape with 3 equal parts. Ask, which shows thirds?",
+  "00ae83dccd": "Prerequisite first: count the 3 equal parts together. Then color 1.",
+  "23e02394fa": "Pair it: a square in 3 equal parts, then this one in 4. Ask, which shows thirds?",
+  "c51eafd067": "Choice of 2: ask, halves or thirds? Count the equal parts first.",
+  "9c4e4bc522": "Choice of 2: show only one third and one fourth. Ask, how many equal parts?",
+  "750dc5d330": "Prerequisite first: count the 3 equal parts of the circle. Then color 1.",
+  "f04fd3e58b": "Prerequisite first: ask, are the 3 parts equal? Then count the shaded part.",
+  "6016dd6de1": "Fewer: check A and D only. Count the parts. Then B and C.",
+  "fe697469f0": "Partly done: 2 of the 3 pieces are drawn. Student draws 1 more the same size.",
+  "806789316b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9f54067ea8": "Choice of 2: show only one half and one third. Ask, how many equal parts?",
+  "0d01dd315b": "Choice of 2: ask, thirds or fourths? Count the equal parts first.",
+  "722fa80055": "Give the first step: 1 line is drawn. Student draws the second line to make 3 equal parts.",
+  "fd0be4023e": "Pair it: the same bar in 2 parts, then in 3 parts. Ask, which part is bigger?",
+  "1bd158ab28": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

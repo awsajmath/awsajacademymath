@@ -1,0 +1,31 @@
+{
+ "slug": "g5-add-or-multiply",
+ "lines": {
+  "c39957c995": "Give the first step: 10 × 6 = 60 is written. Student does 2 × 6, then adds.",
+  "9ce71ff3ce": "Smaller: simplify 2 fourths first (1 half). Then 6 eighths.",
+  "27d363183f": "Smaller: 358 + 764 first. Then 4,358 + 2,764.",
+  "5ce29eb2f7": "Smaller: round 4,567 to the nearest thousand first (5,000). Then 4,567,890.",
+  "77c9045985": "Smaller: simplify 2 fourths first (1 half). Then 6 eighths.",
+  "bfc0e9ebf7": "Pattern first: count in 5s to 30 on fingers. Ask, how many fives?",
+  "0e91e8d307": "Choice of 2: ÷ 4 or − 4? Test it: 2 × 4 = 8. Which takes 8 back to 2?",
+  "75fce76cda": "Pattern first: 1, 2, 3, then 4, 8, 12. Ask, what is added each time?",
+  "19dabe2f24": "Fewer: do how much more only, 8 − 2. Then how many 2s make 8.",
+  "f959690be2": "Smaller: link 2 and 5 by adding first (+ 3). Then 2 and 8.",
+  "a5580fc4fd": "Smaller: link 2 and 4 first (× 2). Then 2 and 8.",
+  "0614cfbccd": "Fewer: add 3 only (9). Then try × 2.",
+  "d2d3214510": "Fewer: do how much more only, 12 − 4 = 8. Then how many 4s make 12.",
+  "3e8b18fa28": "Give the first step: the step is + 8 or × 3 is written. Student finds the next number.",
+  "b318f35c8c": "Give the first step: 2 × 3 = 6 is written. Student does 4, 6, 8 × 3.",
+  "3a21ffc961": "Fewer: check 2 cards only, 100 is 90 more and 100 is 10 more. Then the rest.",
+  "b0fc76fe9e": "Prerequisite first: 15 − 5 = 10. Then fill the boxes.",
+  "1004f510b7": "Pattern first: count in 5s to 15 on fingers. Ask, how many fives?",
+  "09a7a75284": "Fewer: do + 5 only (15, 20). Then × 2.",
+  "09771f97b4": "Fewer: check 9 is 3 times the size of 3 only. Then 20 is 5 more than 4.",
+  "0342bbcf8e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "caac10113e": "Point: student touches each copy of A in B and counts aloud.",
+  "6627c4c56a": "Give the first step: 3 × 4 = 12 is written. Student does 6, 9, 12 × 4.",
+  "46aee3f044": "Choice of 2: show only a) and b). Give 6 × 4 = 24 first.",
+  "5038244b55": "Fewer: check Mo only, 6 + 4 = 10. Then Amir, 6 × 3.",
+  "492d3dfcd9": "Give the first step: 21 − 7 = 14 and 21 ÷ 7 = 3 are written. Student finds both next numbers."
+ }
+}

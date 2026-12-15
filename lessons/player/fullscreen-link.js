@@ -40,6 +40,7 @@
   }
   (function restoreKeys() {        // runs at once, before the page's own scripts read localStorage
     const u = new URL(location.href), st = u.searchParams.get('st'); if (!st) return;
+    window.AwsajStRestored = true;   // home.js's 'open on Today' check runs after ?st= is gone from the URL: it reads this
     try {
       const o = JSON.parse(b64d(st));
       Object.keys(o || {}).forEach(k => { const v = o[k]; if (!SAFE.test(k) || typeof v !== 'string' || v.length > 20000) return; if (FILL_ONLY.test(k) && lsGet(k) != null) return; try { localStorage.setItem(k, v); } catch (e) { } });
@@ -99,7 +100,7 @@
   // ---- the icon: on pages without the player's toolbar Full screen button
   const ICON = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg>';
   const TIP = 'Open full screen in a new tab';
-  const hasBarButton = () => !!document.getElementById('sbar') || !!(window.AwsajBar && window.AwsajBar.on) || !!document.querySelector('[data-fulllink]');
+  const hasBarButton = () => !!document.getElementById('sbar') || !!document.querySelector('#apPen .ap-rfs, #apHdrFs') || !!(window.AwsajBar && window.AwsajBar.on) || !!document.querySelector('[data-fulllink]');
   let framed = false; try { framed = window.top !== window; } catch (e) { framed = true; }
   function addIcon() {
     document.querySelectorAll('[data-fulllink]').forEach(x => {          // a page's own toolbar button is the link
@@ -141,6 +142,16 @@
     b.style.bottom = Math.round((bar ? bar.getBoundingClientRect().height + 10 : fr && fr.left < 70 ? innerHeight - fr.top + 8 : 10) / z) + 'px';
   }
   const replace = () => { const b = document.getElementById('awFullLink'); if (b) placeIcon(b); };
+  // a tool window over the corner (tool audit fault 5, 11 Dec): the icon sat on the tool's Load button ("oad"), so it steps
+  // aside while a window covers its spot (the lesson's own Full screen button is still on the bar)
+  function clearOfTools() {
+    const b = document.getElementById('awFullLink'); if (!b) return;
+    const L = parseFloat(b.style.left) || 10, B0 = parseFloat(b.style.bottom) || 10, w = 44, x0 = L, y1 = innerHeight - B0, y0 = y1 - w, x1 = x0 + w;
+    const hit = [...document.querySelectorAll('body > .panel')].some(p => { if (!p.getClientRects().length) return false; const r = p.getBoundingClientRect();
+      return r.left < x1 + 6 && r.right > x0 - 6 && r.top < y1 + 6 && r.bottom > y0 - 6; });
+    b.style.visibility = hit ? 'hidden' : '';
+  }
+  setInterval(() => { if (P()) clearOfTools(); }, 600);
   addEventListener('resize', replace);
   document.addEventListener('click', () => setTimeout(replace, 60), true);      // a text size button may zoom the page
   // ---- a tab opened by the link: one tap goes full screen (simplebar.js has its own prompt in the player)

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-perimeter-on-a-grid",
+ "scripts": {
+  "6bd420d915": "3 groups of 7 / is the same as / *7 groups of 3*. | 3 × 7 = [21].",
+  "81b1284132": "I take away 100 dh, / then *50 dh*. | 500 − 100 = [400]. / 400 − 50 = [350]. / It is [350] dh.",
+  "3b34581992": "4 *equal parts*. / 3 are shaded. | It is [3 fourths].",
+  "33c4eb9f8e": "*Ones under ones*, / tens under tens. / I exchange 10 ones for 1 ten. | 6 + 8 = [14]. / 5 + 2 + 1 = [8]. / 356 + 128 = [484].",
+  "da48c5c24f": "4 *equal parts*. / 3 are shaded. | It is [3 fourths].",
+  "f796752f92": "Each square is *1 cm*. | The strip is [5] cm.",
+  "14f4c3fb2c": "I add in *pairs*. | 8 + 8 = [16]. / 2 + 2 = [4]. / 16 + 4 = [20].",
+  "7d10a75172": "*Perimeter* is the distance around. / Area is the space inside. | It is [the distance around].",
+  "0de9809c0f": "Each square is 1 cm. / I add *all the sides*. | 6 + 3 + 6 + 3 / = [18] cm.",
+  "807f285c44": "A rectangle has 4 sides. / I add *all* of them. | 9 + 3 + 9 + 3 / = [24] cm.",
+  "84862a00ad": "Each side is the number / of *squares* along it. | 4 + 2 + 4 + 2 / = [12] cm.",
+  "e992126b63": "I go around once. / I add *every side*. | 1 + 3 + 2 / + 1 + 3 + 4 / = [14] cm.",
+  "2833a0a0e3": "*Opposite sides* are equal. | 5 + 2 + 5 + 2 / = [14] cm.",
+  "92b5caa6a5": "I count *side lengths*, / not squares. | 4 + 3 + 4 + 3 / = [14] cm. / I circle [No].",
+  "14e34a179b": "I count *every side* once. | [6] sides. / The perimeter is [14] cm.",
+  "b4a04868ef": "A square has / 4 *equal sides*. | 3 + 3 + 3 + 3 / = [12] cm.",
+  "baca923c91": "7 cm is only *2 sides*. / I add all 4. | 5 + 2 + 5 + 2 / = [14] cm. / It is [False].",
+  "f19dc05abc": "8 *equal sides* of 4 cm. | 4, 8, 12, 16, / 20, 24, 28, [32]. / 8 × 4 = [32] cm.",
+  "00ac683813": "I add *all 4* sides. | 7 + 2 + 7 + 2 / = [18] cm.",
+  "fd4240ab8b": "*Opposite sides* are equal. | 6 + 2 + 6 + 2 / = [16] cm.",
+  "69f64c027a": "*Opposite sides* are equal. | 7 + 4 + 7 + 4 / = [22] cm.",
+  "e11c8d1959": "I count *every side* once. | [6] sides. / The perimeter is [18] cm.",
+  "bd6d1961ba": "I count *every side* once. | [8] sides. / The perimeter is [22] cm. / I circle [22 cm].",
+  "312df37c36": "I draw on the grid lines. / All sides add to *12 cm*. | For example, / an [L shape] or a [staircase].",
+  "1be53573ef": "I count *every side* once. | [6] sides. / The perimeter is [14] cm."
+ }
+}

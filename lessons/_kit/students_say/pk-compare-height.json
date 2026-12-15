@@ -1,0 +1,23 @@
+{
+ "slug": "pk-compare-height",
+ "scripts": {
+  "ecb8406d7d": "The next number / is *1 more*. | 5, 6, 7, [8].",
+  "5904f7e26d": "A *square* has / 4 sides. | 1, 2, 3, 4 sides. / The [square].",
+  "f097479c9f": "*Heavier* goes down. | The [brick] / is heavier.",
+  "bb65295488": "I count *all* / the fruit. | 1, 2, 3. / 4, 5. / [5] fruit.",
+  "1c98fa0464": "*Tall* reaches / up high. | The [blue] tower / is tall.",
+  "d62fc9187e": "*Short* does not / reach up high. | The [pink] flower / is short.",
+  "451321da57": "Same ground. / I look at the *tops*. | The higher top / is [taller].",
+  "f0a87188ac": "*Taller* reaches / up higher. | The giraffe / is [taller]. / The cat is [shorter].",
+  "929c483a31": "The *tallest* reaches / highest of all. | The [green] tower / is the tallest. / [Purple] is shortest.",
+  "d03b2c02fb": "Same floor. / I look at the *tops*. | Ms Noor / is [taller]. / Omar is [shorter].",
+  "c4403d16a6": "*Shorter* does not / reach as high. | The [building] / is shorter.",
+  "8f66f5bdb8": "Highest top: *tallest*. / Lowest top: *shortest*. | Tallest: [green]. / Shortest: [pink].",
+  "6ed3ddbe51": "*More* cubes / means taller. | 1, 2, 3, 4. / It is [4] cubes tall.",
+  "bdd89c982f": "*Taller* reaches / up higher. | The [tree] / is taller.",
+  "286a95a823": "The *tallest* / reaches highest. | The [yellow] flower / is the tallest.",
+  "99ba1903bc": "If one is *taller*, / the other is *shorter*. | The girl / is [taller]. / The boy is [shorter].",
+  "157041559c": "*Shorter*: its top / is lower. | The [blue] tower / is shorter.",
+  "d7a27cd538": "Start on the *same ground*. / Stop lower. | My tower / is [shorter]."
+ }
+}

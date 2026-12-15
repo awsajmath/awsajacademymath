@@ -1,0 +1,30 @@
+{
+ "slug": "g5-calculate-angles",
+ "lines": {
+  "88b87c53b8": "Give the fact: 10 × 8 = 80 is written. Student takes away one 8.",
+  "5da0d8e700": "Give the first step: the total 4 + 6 + 8 = 18 is written. Student shares 18 into 3.",
+  "21e11d12b7": "Smaller: 1 row of 5 first, then 2 rows. Then 8 rows.",
+  "749a034fb9": "Smaller: 1 fourth of 28 first (28 ÷ 4 = 7). Then 3 fourths.",
+  "05aa041929": "Give the first step: 98 + 2 = 100 is written. Student counts on from 100 to 180.",
+  "c432dff774": "Give the first step: 275 + 25 = 300 is written. Student counts on from 300 to 360.",
+  "086e10d9c4": "Act it out: put 2 square corners side by side on a straight edge. Say, 90 + 90.",
+  "4eb47ad778": "Prerequisite first: say the 3 facts with arm turns: square corner 90, straight line 180, full turn 360.",
+  "e9ed7b030d": "Give the first step: the fact 90° is written. Student counts on from 23 to 90.",
+  "cbf20869ca": "Give the first step: the fact 180° is written. Student counts on from 98 to 180.",
+  "3b143d5044": "Fewer: give the sum 275°. Student does 360 − 275 only.",
+  "d4193c5bd5": "Act it out: turn all the way round on the spot. Say, a full turn is 360°.",
+  "0cf5943f10": "Give the first step: 35 + 70 = 105 is written. Student does 180 − 105.",
+  "b2dabe65df": "Fewer: give the sum 215°. Student does 360 − 215 only.",
+  "c9c625c96e": "Smaller: whole 15, part 7. Find the missing part. Then 155° − 75°.",
+  "ab2954e093": "Give the first step: 62 + 8 = 70 is written. Student counts on from 70 to 90.",
+  "b8f9dfdaf1": "Give the first step: 47 + 3 = 50 is written. Student counts on from 50 to 180.",
+  "cfda3f1930": "Fewer: give the sum 250°. Student does 360 − 250 only.",
+  "5ff684c92d": "Choice of 2: show 2 angles at 1 point and these 2 angles. Ask, which pair meets at 1 point?",
+  "e2025d10c5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "00460e70c2": "Choice of 2: is it a straight line or a full turn? Trace the line with a finger first.",
+  "92f1028b60": "Give the first step: 28 + 72 = 100 is written. Student does 180 − 100.",
+  "eb9f1ec1b1": "Smaller: whole 7, part 3. Find the missing part. Then 70° − 30°.",
+  "8e5ee97a72": "Give the first step: the bar with 4 equal parts is drawn. Student shares 180 into 4.",
+  "89157aba77": "Fewer: give the sum 265°. Student does 360 − 265 only."
+ }
+}

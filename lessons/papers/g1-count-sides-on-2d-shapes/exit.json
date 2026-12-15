@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Count sides on 2D shapes",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Count_sides_on_2D_shapes-exit-1",
+   "n": 1,
+   "prompt": "Mark each side. Count the sides. Write the name.",
+   "kind": "text",
+   "answer_line": "It has ___ sides. It is a ________.",
+   "read_aloud": "Say: \"Mark each side. Count the sides. Write the name.\" Point to the picture.",
+   "ccss": "1.G.A.1",
+   "source_lesson": {
+    "title": "Count sides on 2D shapes",
+    "url": "lessons/g1-count-sides-on-2d-shapes/",
+    "problem": "Exit 1"
+   },
+   "answer": "It has 5 sides. It is a pentagon.",
+   "answer_full": "It has 5 sides. It is a pentagon.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 206 180\" width=\"206\" height=\"180\"><polygon points=\"31.1,18.0 161.8,37.6 188.0,122.6 83.4,161.8 18.0,103.0\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+   "work": "<p class=\"frame\">It has <span class=\"box\"></span> sides. It is a ________.</p>",
+   "teacher": {
+    "introduce": "In this problem we mark, count and name a shape on our own.",
+    "ell": "Word bank and frame: “It has ___ sides. It is a ___.”",
+    "tier2": "Allow a counter on each side; read the frame aloud."
+   }
+  },
+  {
+   "id": "G1_Count_sides_on_2D_shapes-exit-2",
+   "n": 2,
+   "prompt": "Kim says it is a square. Circle Yes or No.",
+   "kind": "text",
+   "answer_line": "Yes No\nIt has ___ sides. It is a ________.",
+   "read_aloud": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture.",
+   "ccss": "1.G.A.1",
+   "source_lesson": {
+    "title": "Count sides on 2D shapes",
+    "url": "lessons/g1-count-sides-on-2d-shapes/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. It has 6 sides. It is a hexagon.",
+   "answer_full": "No. It has 6 sides. It is a hexagon.",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 206 206\" width=\"206\" height=\"206\"><polygon points=\"47.8,18.0 188.0,18.0 188.0,158.2 158.2,188.0 18.0,188.0 18.0,47.8\" fill=\"#e2e2e2\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">It has <span class=\"box\"></span> sides. It is a ________.</p>",
+   "teacher": {
+    "introduce": "In this problem we check Kim's name for a shape.",
+    "ell": "Frame: “Kim is wrong. It has ___ sides. It is a ___.”",
+    "tier2": "Read the question aloud; allow counters on the sides."
+   }
+  }
+ ]
+}

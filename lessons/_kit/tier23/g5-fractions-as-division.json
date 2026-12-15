@@ -1,0 +1,31 @@
+{
+ "slug": "g5-fractions-as-division",
+ "lines": {
+  "09e4186dfe": "Prerequisite first: count in 9s to 63 on fingers. The number of fingers is the answer.",
+  "e7ba8affc8": "Smaller: 1 ninth + 1 ninth first. Then 2 ninths + 5 ninths.",
+  "2ca77e7c5b": "Give the first step: 1 fourth of 12 is 3 is written. Student finds 3 fourths.",
+  "f1e4a30653": "Give the first step: 1 fourth of 12 is 3 is written. Student finds 3 fourths.",
+  "9f221d6809": "Smaller: 76 ÷ 4 first (exchange 3 tens for 30 ones: 19). Then 1,476 ÷ 4.",
+  "3f24352e02": "Prerequisite first: 4 × 3 = 12. Then say 12 ÷ 4 = 3.",
+  "02ff778e88": "Prerequisite first: 1 ten = 10 ones. Then 1 one = 10 tenths.",
+  "2782f62dbf": "Give the fact: 1 fourth = 0.25. Student counts on: 0.25, 0.5, 0.75.",
+  "85b0700816": "Act it out: share 1 paper pizza between 4 (1 fourth each). Then 3 pizzas.",
+  "3b5c8f4de0": "Smaller: share 1 pizza between 4 first (1 fourth). Then 2 pizzas, then 3.",
+  "5b7c6dbfbd": "Prerequisite first: 1 one = 10 tenths. Then share 10 tenths into 2.",
+  "68c85d03dd": "Smaller: 2 ÷ 4 first (20 tenths ÷ 4 = 5 tenths). Then 3 ÷ 4.",
+  "b46d1dc63d": "Fewer: do 2 thirds only. Point: top number, then ÷, then bottom number.",
+  "6026671f8a": "Prerequisite first: 4 ones = 40 tenths. Then 40 ÷ 5 = 8.",
+  "cb8a86b690": "Give the first step: 5 each, 2 left is written. Student shares the 2 left into 4.",
+  "d6bac276fe": "Choice of 2: show 3 ÷ 5 and 5 ÷ 3. Ask, which shares 3 pizzas between 5?",
+  "cb00266ba8": "Smaller: 1 half = 1 ÷ 2 first. Then 1 third and 5 eighths.",
+  "0e8f4c1bd8": "Smaller: 1 ÷ 2 = 1 half first. Then 2 ÷ 9 and 7 ÷ 10.",
+  "a7aecbdced": "Give the first step: 1 ÷ 4 = 0 and 10 tenths ÷ 4 = 2, 2 left, are written. Student finishes.",
+  "8e64417d85": "Partly done: 0.3 is written (30 ÷ 8 = 3, 6 left). Student does the hundredths and thousandths.",
+  "80cb5b51ff": "Give the first step: 2 each, 2 left is written. Student shares the 2 left into 5.",
+  "4f2355c549": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5faada8776": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b73a58aae5": "Choice of 2: show only a) 8 sevenths and b) 7 eighths. Ask, which number is shared?",
+  "574168c5c8": "Fewer: do 1 half = 0.5 only. Then ask, is 5 eighths less than 1?",
+  "8c35b08e33": "Give the fact: 3 fourths = 0.75 and 4 fifths = 0.8 are written. Student compares."
+ }
+}

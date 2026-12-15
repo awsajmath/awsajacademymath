@@ -1,0 +1,30 @@
+{
+ "slug": "g5-introduction-to-long-division",
+ "lines": {
+  "cf39403315": "Prerequisite first: 8 × 10 = 80. Take away one 8: 8 × 9 = 72.",
+  "91b2a58669": "Smaller: 48 ÷ 4 first (12). Then 848 ÷ 4.",
+  "1cd5dfb9e6": "Smaller: round 812 to the nearest thousand first (1,000). Then 356,812.",
+  "4778ea993e": "Smaller: a 3 by 2 rectangle first (3 × 2 = 6 squares). Then 9 × 6.",
+  "6bd609d5dd": "Give the first step: 39 + 10 = 49, 49 + 3 = 52 is written. Student adds 13 again.",
+  "f8aa60f6f0": "Give the fact: 13 × 4 = 52 is written. Student does × 10.",
+  "f7fe32338d": "Smaller: 84 ÷ 3 first (exchange 2 tens for 20 ones: 28). Then 846 ÷ 3.",
+  "ceb09964ac": "Prerequisite first: list the multiples of 19 to 57. Then do only 58 tens ÷ 19.",
+  "0f9788f2b0": "Give the first step: 13 × 40 = 520 is written. Student finds what is left.",
+  "80751702be": "Give the first step: 58 ÷ 19 = 3, 1 left, is written. Student brings down 9 and divides 19 ÷ 19.",
+  "9daaaad0bd": "Partly done: the first digit (1) and 11 left are written. Student brings down 2 and goes on.",
+  "53f77339f3": "Give the first step: 74 − 65 = 9 is written. Student brings down 1: 91 ÷ 13.",
+  "8f3c8f29aa": "Give the first step: 57 − 34 = 23 is written. Student brings down 8: 238 ÷ 34.",
+  "b516c1768f": "Fewer: do a) and b) only. Ask, same or not? Then try c).",
+  "959c6842fc": "Give the first step: 292 ÷ 68 = 4, 20 left, is written. Student brings down 4.",
+  "3da8e15c44": "Give the first step: 27 ÷ 13 = 2, 1 left, is written. Student brings down 3.",
+  "ecc83fed83": "Give the first step: 44 ÷ 13 = 3, 5 left, is written. Student brings down 2.",
+  "58def4540c": "Give the first step: 69 + 20 = 89, 89 + 3 = 92 is written. Student adds 23 again.",
+  "d5b9a393f4": "Give the first step: 94 ÷ 23 = 4, 2 left, is written. Student brings down 3.",
+  "132d8f5b00": "Give the split: 52 is 50 and 2 is written. Student does 16 × 50 and 16 × 2.",
+  "5fa88548b9": "Give the first step: 32 ÷ 32 = 1 is written. Student brings down 6, writes 0, then does 64.",
+  "7b5aac4741": "Give the first step: stars make 31 flags is written. Student does 899 ÷ 31, then picks the smaller.",
+  "fdd250bc7a": "Give the first step: the estimate, between 20 and 30, is written. Student tries 124 × 23.",
+  "42708c4ce9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7566ff4dd1": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

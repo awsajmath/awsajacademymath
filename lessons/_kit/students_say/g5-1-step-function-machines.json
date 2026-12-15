@@ -1,0 +1,30 @@
+{
+ "slug": "g5-1-step-function-machines",
+ "scripts": {
+  "78011ff0ed": "9 groups of 6 / is 10 groups *take away 1 group*. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "6436a5936c": "A *prime* number has / only 2 factors: 1 and itself. / 9 and 21 have factor 3. | The primes are [13] and [29].",
+  "0a62bc38d2": "A *common factor* / divides both numbers. | [2] and [6] / divide 12 and 18.",
+  "8370bd6954": "I *share* each place / into 4 equal groups. / I exchange what is left. | 672 ÷ 4 = [168].",
+  "c2318b8623": "9 is 1 less than 10. / I *take away 10*, / then add 1 back. | 45 − 10 = 35. / 45 − 9 = [36].",
+  "e67ae72478": "*Subtract undoes add*. | [− 9] undoes + 9.",
+  "29c6694472": "*Divide undoes multiply*. | 84 ÷ 12 = [7]. / 12 × [7] = 84.",
+  "cc259ca7be": "The *input* goes in. / The *rule* is the function. / The *output* comes out. | 8 + 4 = [12]. / If the input is 8, / the output is [12].",
+  "01141e0c17": "1 dog has 4 legs. / The *rule* is the same / for every input. | 3 × 4 = [12]. / The legs are [20] and [40]. / The rule is [× 4].",
+  "279e6e06ee": "To find the *output*, / I do the rule. | 5 × 6 = [30]. / If the input is 5, / the output is [30].",
+  "43d5a3afca": "To find the *input*, / I do the inverse. / Add undoes subtract. | 46 + 3 = [49]. / The input is [49].",
+  "15d753eec9": "To find the *output*, / I do the rule. | 27 + 9 = [36]. / If the input is 27, / the output is [36].",
+  "a593bfa440": "To find the *input*, / I do the inverse. / Subtract undoes add. | 32 − 15 = [17]. / The input is [17].",
+  "a723a1cb17": "The *rule* is the same / for every input. | 60 + 15 = 75. / 112 + 15 = 127. / The rule is [+ 15].",
+  "a064bddb16": "One pair can fit / *more than one rule*. | 5 + 10 = 15. / 5 × [3] = 15. / Another rule is [× 3].",
+  "bd0d1c2202": "To find the *output*, / I do the rule. | 50 − 7 = [43]. / If the input is 50, / the output is [43].",
+  "da89dcf9ed": "To find the *output*, / I do the rule. / There are 5 tens in 50. | 50 ÷ 10 = [5]. / The output is [5].",
+  "d8877d5133": "To find the *input*, / I do the inverse. / Add undoes subtract. | 21 + 2 = [23]. / Check: 23 − 2 = 21. / The input is [23].",
+  "7fb8bf8e6f": "The *rule* must work / for every pair. / + 8 fits 2 → 10 only. | 2 × 5 = 10. / 5 × 5 = 25. / The rule is [× 5].",
+  "8a80428ea9": "To find the *output*, / I do the rule. | 50 × 2 = [100]. / The output is [100].",
+  "deaba74a2c": "1 bicycle has 2 wheels. / The *rule* is × 2. / Divide undoes multiply. | The wheels are [4] and [10]. / 18 ÷ 2 = [9]. / 16 × 2 = [32].",
+  "29ce3fb950": "To find the *input*, / I do the inverse. / Divide undoes multiply. | 350 ÷ 10 = [35]. / Check: 35 × 10 = 350.",
+  "77544f508e": "One *rule* for every row. / Forwards I add 10. / Backwards I subtract 10. | 8 + 10 = [18]. / 14 − 10 = [4]. / The others are [35] and [30].",
+  "912c8d13c3": "One pair can fit / *more than one rule*. | 6 + 9 = [15]. / 6 × 2.5 = [15]. / [Both] are correct.",
+  "a5173640e9": "To find the *input*, / I do the inverse. / Subtract undoes add. | 45 − 9 = [36]. / The input is [36]."
+ }
+}

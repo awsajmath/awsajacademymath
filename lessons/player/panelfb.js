@@ -1,0 +1,65 @@
+/* Feedback on every panel of the lesson player (Tim, 14 Dec: "make sure all problems, tools, and areas of the website
+   have feedback buttons"; mockup handoff/feedback-everywhere/sheet1.png, Tim chose "build as shown").
+   A small "Feedback" button next to the close button of each panel that had none: Resources, Print, Contents, Stations
+   timer, Lesson timer and its Plan, Board, Settings, Short lesson, No writing access. It opens the player's own Feedback
+   box (player.js openFb) with { part: '<panel name>' }: the scope is "General", named after the panel, and the note
+   carries "Part: <panel name>". Problems, tools, slides and the magic pen already have their own buttons (player.js,
+   probmenu.js, tk.js). Panels re-draw their insides often (the timers every second), so a MutationObserver puts the
+   button back whenever it is missing. The Feedback box (#fbm) is raised over these panels so it is never hidden under one. Loaded by player.js; it changes no other file's markup. */
+(function () {
+  'use strict';
+  if (window.AwsajPanelFb) return;
+  window.AwsajPanelFb = true;
+  const FBI = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg>';   // Lucide message-square (ISC)
+  const css = document.createElement('style');
+  css.textContent = `.pfb2{display:inline-flex;align-items:center;gap:5px;min-height:40px;min-width:40px;justify-content:center;padding:0 12px;border-radius:20px;box-sizing:border-box;border:1.5px solid currentColor;
+background:transparent;color:inherit;font:600 14px Lexend,Andika,system-ui,sans-serif;line-height:1;cursor:pointer;flex:none;opacity:.85;white-space:nowrap;vertical-align:middle;margin:0 6px}
+.pfb2:hover,.pfb2:focus-visible{opacity:1}.pfb2 span{pointer-events:none}
+.rh .pfb2{margin-left:auto}.rh:has(.pfb2){display:flex;align-items:center}.rh:has(.pfb2) .rx{margin-left:0}
+.nph .pfb2{margin-left:auto}
+#coachPop > .pfb2,#coachPlan .cp-h .pfb2{margin:8px 0 0}
+.bd-top > .pfb2{height:40px;flex-shrink:0}
+#stPanel .pfb2{padding:0;margin:0}#stPanel .pfb2 span{display:none}   /* a narrow header: the bubble alone, its tip says what it is */
+#fbm{z-index:99990}
+@media print{.pfb2{display:none!important}}`;
+  document.head.appendChild(css);
+
+  /* where each button goes: [anchor selector, how (before / after / append), the panel's name (text or a function)] */
+  const SPOTS = [
+    ['.rh > .rx', 'before', 'Resources'],
+    ['#stPanel .st-h > [data-st-act="setup"]', 'before', a => (a.parentElement.querySelector('b') || {}).textContent || 'Stations timer'],
+    ['.nph > .npx', 'before', a => ((a.parentElement.querySelector(':scope > b') || {}).textContent || '').trim() || 'Print'],
+    ['.bd-top > .bd-pages', 'after', 'Board'],
+    ['#coachPop > .cpo-f', 'after', 'Lesson timer'],
+    ['#coachPlan .cp-h', 'append', 'Lesson timer plan'],
+    ['.sh-h > [data-x]', 'before', 'Settings'],
+    ['.shh > .sx', 'before', 'Short lesson'],
+    ['.np-top > .np-x', 'before', 'No writing access']
+  ];
+  function mk(part) {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'pfb2'; b.dataset.part = part;
+    b.title = 'Feedback on ' + part + ': tell us what is wrong or what you need';
+    b.setAttribute('aria-label', 'Feedback on ' + part);
+    b.innerHTML = FBI + '<span>Feedback</span>';
+    return b;
+  }
+  function place() {
+    for (const [sel, how, name] of SPOTS) {
+      document.querySelectorAll(sel).forEach(a => {
+        const host = how === 'append' ? a : a.parentElement;
+        if (!host || host.querySelector(':scope > .pfb2')) return;
+        const part = typeof name === 'function' ? name(a) : name, b = mk(part);
+        if (how === 'before') a.before(b); else if (how === 'after') a.after(b); else a.appendChild(b);
+      });
+    }
+  }
+  let t = 0;
+  new MutationObserver(() => { if (!t) t = requestAnimationFrame(() => { t = 0; place(); }); }).observe(document.body, { childList: true, subtree: true });
+  place();
+  // one listener for all of them; capture, so a panel's own click handler (close on an outside tap) never sees it first
+  document.addEventListener('click', e => {
+    const b = e.target.closest && e.target.closest('.pfb2'); if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    const P = window.AwsajPlayer; if (P && P.feedback) P.feedback({ part: b.dataset.part });
+  }, true);
+})();

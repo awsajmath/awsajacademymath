@@ -70,7 +70,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
   /* ---------------- 1. the pen rail (Tim, 6 Dec, layout C) */
   {
     const T = 'pen rail';
-    const p = await open(b, LES + '#slide=10');
+    const p = await open(b, LES + '#slide=11');
     await p.evaluate(() => { localStorage.removeItem('awsajPlayer:penW'); localStorage.removeItem('awsajPlayer:penT'); });
     await p.click('#apPen [data-rk=pen]'); await wait(400);
     ok(await p.evaluate(() => window.AwsajPlayer.tool() === 'pen' && document.querySelector('#apPen .ap-fly').hidden), `${T}: the rail's Pen turns the pen on (its flyout stays shut)`);
@@ -81,16 +81,16 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
         out: [...r.querySelectorAll(':scope > button')].filter(x => { const q = x.getBoundingClientRect(); return q.bottom > b.bottom + 1 || q.top < b.top - 1; }).length }; });
     ok(rail.l === 0 && rail.r <= 49 && rail.t > 60 && rail.bt <= 768, `${T}: a thin 48 px rail at the left (${rail.l}..${rail.r}, ${rail.t}..${rail.bt})`);
     ok(rail.stL >= rail.r, `${T}: the slide is clear of the rail (slide left ${Math.round(rail.stL)})`);
-    ok(rail.keys.join() === 'point,pen,color,zin,zout,focus,undo,redo' && !rail.nav, `${T}: Pointer, Pen, Magic pen, Zoom + −, Focus, Undo, Redo; no page navigation (${rail.keys})`);
+    ok(rail.keys.join() === 'point,pen,color,board,zin,zout,focus,undo,redo,fs' && !rail.nav, `${T}: Pointer, Pen, Magic pen, Board (M21), Zoom + −, Focus, Undo, Redo, Full screen (lower left); no page navigation (${rail.keys})`);
     ok(rail.dots === 2, `${T}: the Pen and the Magic pen carry their colour dot`);
     ok(!rail.bottomBar && rail.out === 0, `${T}: no pen bar at the bottom; every button on screen (${rail.out} off)`);
     // the bottom bar is gone: one compact icon row at the foot of the right panel
     const foot = await p.evaluate(() => { const s = document.getElementById('sbar'), d = document.getElementById('apdeck'), r = s.getBoundingClientRect(), dr = d.getBoundingClientRect();
       return { inDeck: s.parentElement === d, l: r.left, r: r.right, bt: r.bottom, dl: dr.left, dr: dr.right, db: dr.bottom, h: r.height,
         ids: [...s.querySelectorAll('.sb-in > [data-sb], .sb-in > #sbView, .sb-in > #sbCount, .sb-in > #sbMoreBtn')].map(x => x.dataset.sb || x.id),
-        words: [...s.querySelectorAll('.sb-w')].filter(w => w.offsetWidth).length, bar: getComputedStyle(document.documentElement).getPropertyValue('--ap-bar').trim() }; });
+        words: [...s.querySelectorAll('.sb-w')].filter(w => w.offsetWidth && !w.closest('[data-sb=clear]')).length, bar: getComputedStyle(document.documentElement).getPropertyValue('--ap-bar').trim() }; });
     ok(foot.inDeck && foot.l >= foot.dl && foot.r <= foot.dr + 1 && Math.abs(foot.bt - foot.db) < 2 && foot.h <= 60, `${T}: the buttons are one row at the foot of the right panel (${JSON.stringify(foot)})`);
-    ok(foot.ids.join() === 'fs,sbView,back,sbCount,next,answer,sbMoreBtn' && !foot.words, `${T}: Full screen, Slides|PDF, Back, the count, Next, Show answer, More, icons only (${foot.ids}, ${foot.words} words)`);
+    ok(foot.ids.join() === 'sbView,back,sbCount,next,clear,answer,sbMoreBtn' && !foot.words, `${T}: Slides|PDF, Back, the count, Next, Clear (S12, Tim 10 Dec: the word Clear), Show answer, More, icons only (${foot.ids}, ${foot.words} words)`);
     ok(parseFloat(foot.bar) <= 44, `${T}: no bottom bar: only the timeline strip at the bottom (--ap-bar ${foot.bar})`);
     // the two flyouts: the same sliders, laid out the same way
     const flyOf = w => p.evaluate(w => { window.AwsajAplus.fly(w); const pop = document.querySelector('#apPen .ap-fly'), b = pop.getBoundingClientRect();
@@ -176,7 +176,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
   /* ---------------- 2. Magic color on a slide: the bar, a box, a word, a number, a picture part */
   {
     const T = 'Magic color (slide)';
-    const p = await open(b, LES + '#slide=10');
+    const p = await open(b, LES + '#slide=11');
     await p.evaluate(() => { localStorage.removeItem('awsajPlayer:magicT'); localStorage.setItem('awsajPlayer:magicColor', '#E53935'); });
     await p.evaluate(sbPress, 'mgcolor'); await wait(400); await fly(p);
     const bar = await p.evaluate(() => { const pop = document.querySelector('#apPen .ap-fly'), h = pop.querySelector('.hint'), s = pop.querySelector('[data-sl=mt]');
@@ -271,7 +271,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
     if (wd) { const where = await at(wd); await tap(p, wd); const m = await marks(p, L); ok(m.tx.some(t => /^word:/.test(t)), `${T}: Steps: a word is highlighted (${where}: ${JSON.stringify(m)})`); } else ok(false, `${T}: Steps: a word to highlight`);
     // a box: an HTML box of the step, else a box (cell) of its table or picture
     const before = await marks(p, L);
-    const sbx = await p.evaluate(L => { const e = [...document.querySelectorAll(L + ' .ps-scroll .box, ' + L + ' .ps-scroll .sbox, ' + L + ' .ps-scroll svg rect')].map(x => [x, x.getBoundingClientRect()]).filter(([x, r]) => r.width > 40 && r.height > 40 && r.top > 60 && r.bottom < innerHeight - 160 && !x.hasAttribute('data-mg-fill'));
+    const sbx = await p.evaluate(L => { const e = [...document.querySelectorAll(L + ' .ps-scroll .box, ' + L + ' .ps-scroll .sbox, ' + L + ' .ps-scroll svg rect')].map(x => [x, x.getBoundingClientRect()]).filter(([x, r]) => r.width > 40 && r.height > 40 && r.top > 60 && r.bottom < innerHeight - 160 && !x.hasAttribute('data-mg-fill') && !x.closest('[data-mg]') && ![...document.querySelectorAll('g[data-mgk="part"]')].some(g => g._base === x));   // not a Magic mark, not one already colored (S13: a part fill)
       if (!e.length) return null; const r = e[e.length - 1][1]; return [r.left + 6, r.top + 6]; }, L);
     if (sbx) { await tap(p, sbx); const a = await marks(p, L); ok(a.bg + a.fill.length > before.bg + before.fill.length, `${T}: Steps: a box is filled (${JSON.stringify(a)})`); } else ok(false, `${T}: Steps: a box to fill`);
     await p.evaluate(() => document.getElementById('clear').click()); await wait(300);
@@ -368,7 +368,7 @@ const marks = (p, root) => p.evaluate(r => { const R = document.querySelector(r)
   }
 
   /* ---------------- 6. the bottom bar: no Tools; Tools in More opens the tools menu; Magic color on every page type */
-  const PAGES = [['lesson', LES + '#slide=10'], ['homework paper', 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/homework-core.json'],
+  const PAGES = [['lesson', LES + '#slide=11'], ['homework paper', 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/homework-core.json'],
     ['warm-up paper', 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/warmup-core.json'], ['PDF view', LES]];
   for (const [name, url] of PAGES) {
     const T = 'bottom bar (' + name + ')';

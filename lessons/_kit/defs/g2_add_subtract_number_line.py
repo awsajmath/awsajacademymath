@@ -75,9 +75,9 @@ L = dict(
         dict(prompt="Write the number sentence for these jumps.", svg=ones_line(30, 60, jumps=hops(57, [-10, -10, -1, -1]), dots=[57], draw=True, W=440, fs=24),
              work=frame(f'{BOX} − {BOX} = {BOX}'), a="57 − 22 = 35",
              notes="ASK: 'Which way are the jumps going?' (Back, so minus.) 'How many tens? Ones?' (2 tens, 2 ones: 22.) 'Where did we land?' (35.) Cold call the sentence: 57 − 22 = 35."),
-        dict(prompt="Ben has 52 dirhams. Ben gets 20 dirhams more. Draw the jumps.", svg=half_line(50, 80, 52),
-             work=frame(f'52 + 20 = {BOX} dirhams'), a="2 jumps of 10: 62, 72 · 52 + 20 = 72 dirhams",
-             notes="ASK: 'Does Ben get more or less money?' (More, so add, jump forwards.) '20 is 2 tens and 0 ones.' Jump 62, 72. SAY: 'Ben has 72 dirhams.'"),
+        dict(prompt="Ben has 52 riyals. Ben gets 20 riyals more. Draw the jumps.", svg=half_line(50, 80, 52),
+             work=frame(f'52 + 20 = {BOX} riyals'), a="2 jumps of 10: 62, 72 · 52 + 20 = 72 riyals",
+             notes="ASK: 'Does Ben get more or less money?' (More, so add, jump forwards.) '20 is 2 tens and 0 ones.' Jump 62, 72. SAY: 'Ben has 72 riyals.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Find 32 + 20.", svg=ones_line(30, 60, jumps=hops(32, [10, 10]), dots=[32], draw=True, W=440, fs=24),
@@ -154,12 +154,12 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we make one jump of +1.",
         steps=["Find the dot: 37.", "Make one small jump forwards.", "Read where you land: 38."],
         tools=[{"k": "numberline", "from": 35, "to": 40, "labels": "all", "jumps": [[37, 38, "+1"]], "marks": [37]}],
-        point="One jump of +1 lands on the next number, because + means forwards.", say="“Start at the dot. One small jump. Where do you land?”", ell="Teach “jump” with a hand hop.",
-        tier2="Hop a finger from 37 to 38.", watch="Counting the dot as 1 and answering 37. Response: “The dot is where we stand. Jump to the next mark.”"),
+        point="One jump of +1 lands on the next number, because + means forwards.", say="“Start at the dot. One small jump. Where do you land?”", ell="Teach “jump” with a hand jump.",
+        tier2="Jump a finger from 37 to 38.", watch="Counting the dot as 1 and answering 37. Response: “The dot is where we stand. Jump to the next mark.”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: jump, forwards, backwards.",
                        point="Start at the first number. Jump the tens, then the ones. + forwards, − backwards. Tens first is quicker, because one big jump is 10 small jumps.",
-                       ell="Pre-teach 3 words only: jump, forwards, backwards. Hop a hand forwards for + and backwards for −.",
+                       ell="Pre-teach 3 words only: jump, forwards, backwards. Jump a hand forwards for + and backwards for −.",
                        student="“Start at ___. Jump ___ tens and ___ ones. I land on ___.” Rehearse: choral, partner, on your own.",
                        tier2="Model with rods and cubes first: one rod for each big jump, one cube for each small jump. EE.2.MD.6 access: one more unit at a time on a floor number line.")
 for p, g in zip(L["ido"], [
@@ -198,12 +198,12 @@ for p, g in zip(L["wedo"], [
         point="Read backward jumps as a subtraction sentence: 2 big jumps and 2 small jumps are 22.", say="“Which way are the jumps going? So + or −?”", student="“57 − 22 = 35.”",
         ell="Frame: “The jumps go back, so it is minus.”", tier2="Count the big jumps, then the small jumps, writing 2 and 2 under them.",
         watch="Writing 57 + 22. Response: “Look at the arrows: they point back.”"),
-    _gd(intro="In this problem we find how many dirhams Ben has now.",
-        steps=["Ben gets more: add, jump forwards.", "20 = 2 tens.", "Draw 2 big jumps: 62, 72.", "Write 72 dirhams."],
-        tools=[{"k": "numberline", "from": 50, "to": 80, "labels": [50, 52, 60, 70, 80], "marks": [52], "jumps": [[52, 62, "+10"], [62, 72, "+10"]], "answer": 72}, {"k": "coins", "coins": [10, 10], "price": "52 dh"}],
-        point="A money story is an addition on the line: Ben gets more, so we jump forwards.", say="“Does Ben get more or less money? So forwards or backwards?”", student="“Ben has 72 dirhams.”",
-        ell="Pre-teach “gets more” = add. Show a 10 dh coin: 10 dirhams.", tier2="Use 2 play 10 dh coins: one big jump for each coin.",
-        watch="Drawing 20 small jumps. Response: “20 dirhams is 2 tens: 2 big jumps.”"),
+    _gd(intro="In this problem we find how many riyals Ben has now.",
+        steps=["Put together: add, jump forwards.", "20 = 2 tens.", "Draw 2 big jumps: 62, 72.", "Write 72 riyals."],
+        tools=[{"k": "numberline", "from": 50, "to": 80, "labels": [50, 52, 60, 70, 80], "marks": [52], "jumps": [[52, 62, "+10"], [62, 72, "+10"]], "answer": 72}, {"k": "coins", "bills": [10, 10], "coins": [], "price": "QR 52"}],
+        point="A money story is an addition on the line: Ben gets more, so we jump forwards.", say="“Does Ben get more or less money? So forwards or backwards?”", student="“Ben has 72 riyals.”",
+        ell="Pre-teach “gets more” = add. Show a QR 10 note: 10 riyals.", tier2="Use 2 play QR 10 notes: one big jump for each note.",
+        watch="Drawing 20 small jumps. Response: “20 riyals is 2 tens: 2 big jumps.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we read 2 jumps of 10 from 32.",
@@ -303,7 +303,7 @@ close_gaps(L, {
           "“10 more: the tens go up by 1.”", [BUN(44), HUND([44, 54])]),
         S(["Put out 2 rods and 3 cubes.", "Count: 10, 20, 21, 22, 23."], ["Draw 2 sticks and 3 dots."],
           "“2 tens and 3 ones is 23.”", [BUN(23)]),
-        S(["Walk on a floor number line: stand on 37.", "Step 1 forward: 38."], ["Draw a short line 35 to 40.", "Draw one small hop from 37."],
+        S(["Walk on a floor number line: stand on 37.", "Step 1 forward: 38."], ["Draw a short line 35 to 40.", "Draw one small jump from 37."],
           "“+1 is one small jump forward.”", [NLJ(35, 40, 1, [[37, 38, "+1"]], marks=[37])]),
     ],
     "ido": [
@@ -319,8 +319,8 @@ close_gaps(L, {
           "“12 is 1 ten and 2 ones.”", [_nl(74, 1, 2, -1), BUN(74)]),
         S(["Build 57. Take away the rods and cubes the jumps show: 2 rods, 2 cubes.", "35 is left."], ["Count the big jumps: 2 tens. Count the small jumps: 2 ones.", "57 − 22 = 35."],
           "“Big jumps are tens. Small jumps are ones.”", [_nl(57, 2, 2, -1)]),
-        S(["Use play coins: 52 dirhams. Add 2 ten coins.", "Count: 62, 72."], ["Draw a line from 52.", "2 jumps of 10."],
-          "“Gets more means add.”", [_nl(52, 2, 0), {"k": "coins", "coins": [10, 10], "price": "52 dh"}]),
+        S(["Use play notes: 52 riyals. Add 2 QR 10 notes.", "Count: 62, 72."], ["Draw a line from 52.", "2 jumps of 10."],
+          "“Put together: add.”", [_nl(52, 2, 0), {"k": "coins", "bills": [10, 10], "coins": [], "price": "QR 52"}]),
     ],
     "youdo": [
         S(["Build 32. Add 2 rods: 42, 52."], ["Draw a line from 32. 2 jumps of 10."], "“20 is 2 tens.”", [_nl(32, 2, 0), BUN(32)]),
@@ -425,7 +425,7 @@ set_support_tools(L, {
         ([{"k": "base10", "a": 41, "b": 23, "op": "+"}, {"k": "bundles", "tens": 4, "ones": 1}], {"k": "numberline", "from": 40, "to": 70, "labels": [40, 41, 50, 60, 70], "marks": [41], "jumps": [[41, 51, "+10"], [51, 61, "+10"], [61, 62, "+1"], [62, 63, "+1"], [63, 64, "+1"]], "answer": 64}),
         ([{"k": "base10", "a": 74, "b": 12, "op": "-"}, {"k": "bundles", "tens": 7, "ones": 4}], {"k": "numberline", "from": 50, "to": 80, "labels": [50, 60, 70, 74, 80], "marks": [74], "jumps": [[74, 64, "−10"], [64, 63, "−1"], [63, 62, "−1"]], "answer": 62}),
         ([{"k": "base10", "a": 57, "b": 22, "op": "-"}, {"k": "bundles", "tens": 5, "ones": 7}], {"k": "numberline", "from": 30, "to": 60, "labels": [30, 40, 50, 57, 60], "marks": [57], "jumps": [[57, 47, "−10"], [47, 37, "−10"], [37, 36, "−1"], [36, 35, "−1"]], "answer": 35}),
-        ({"k": "coins", "coins": [10, 10], "price": "52 dh"}, {"k": "numberline", "from": 50, "to": 80, "labels": [50, 52, 60, 70, 80], "marks": [52], "jumps": [[52, 62, "+10"], [62, 72, "+10"]], "answer": 72}),
+        ({"k": "coins", "bills": [10, 10], "coins": [], "price": "QR 52"}, {"k": "numberline", "from": 50, "to": 80, "labels": [50, 52, 60, 70, 80], "marks": [52], "jumps": [[52, 62, "+10"], [62, 72, "+10"]], "answer": 72}),
     ],
     "youdo": [
         ([{"k": "base10", "a": 32, "b": 20, "op": "+"}, {"k": "bundles", "tens": 3, "ones": 2}], {"k": "numberline", "from": 30, "to": 60, "labels": [30, 32, 40, 50, 60], "marks": [32], "jumps": [[32, 42, "+10"], [42, 52, "+10"]], "answer": 52}),
@@ -467,7 +467,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 41 + 23 with your number cards.', choices=[63, 64, 65], answer=64, correct_when='Shows 64 (the number cards): 2 tens and 3 ones · 51, 61, 62, 63, 64 · 41 + 23 = 64', tool={'k': 'numberline', 'from': 40, 'to': 70, 'labels': [40, 41, 50, 60, 70], 'marks': [41], 'jumps': [[41, 51, '+10'], [51, 61, '+10'], [61, 62, '+1'], [62, 63, '+1'], [63, 64, '+1']], 'answer': 64}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 74 − 12 with your number cards.', choices=[61, 62, 63], answer=62, correct_when='Shows 62 (the number cards): 1 ten and 2 ones · 64, 63, 62 · 74 − 12 = 62', tool={'k': 'numberline', 'from': 50, 'to': 80, 'labels': [50, 60, 70, 74, 80], 'marks': [74], 'jumps': [[74, 64, '−10'], [64, 63, '−1'], [63, 62, '−1']], 'answer': 62}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [56, 57, 58], 'answer': 57, 'card': 'number'}, {'prompt': '57 − ___ = ....', 'choices': [21, 22, 23], 'answer': 22, 'card': 'number'}, {'prompt': '57 − 22 = ___.', 'choices': [34, 35, 36], 'answer': 35, 'card': 'number'}], correct_when='Says it (or holds up the number cards): 57 − 22 = 35', tool={'k': 'numberline', 'from': 30, 'to': 60, 'labels': [30, 40, 50, 57, 60], 'marks': [57], 'jumps': [[57, 47, '−10'], [47, 37, '−10'], [37, 36, '−1'], [36, 35, '−1']], 'answer': 35}),
-        dict(mode='hold_up', card='number', prompt='Show the answer to 52 + 20 with your number cards.', choices=[71, 72, 73], answer=72, correct_when='Shows 72 (the number cards): 2 jumps of 10: 62, 72 · 52 + 20 = 72 dirhams', tool={'k': 'numberline', 'from': 50, 'to': 80, 'labels': [50, 52, 60, 70, 80], 'marks': [52], 'jumps': [[52, 62, '+10'], [62, 72, '+10']], 'answer': 72}),
+        dict(mode='hold_up', card='number', prompt='Show the answer to 52 + 20 with your number cards.', choices=[71, 72, 73], answer=72, correct_when='Shows 72 (the number cards): 2 jumps of 10: 62, 72 · 52 + 20 = 72 riyals', tool={'k': 'numberline', 'from': 50, 'to': 80, 'labels': [50, 52, 60, 70, 80], 'marks': [52], 'jumps': [[52, 62, '+10'], [62, 72, '+10']], 'answer': 72}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 32 + 20 with your number cards.', choices=[51, 52, 53], answer=52, correct_when='Shows 52 (the number cards): 52', tool={'k': 'numberline', 'from': 30, 'to': 60, 'labels': [30, 32, 40, 50, 60], 'marks': [32], 'jumps': [[32, 42, '+10'], [42, 52, '+10']], 'answer': 52}),

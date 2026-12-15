@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Percentage of an amount – one step",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Percentage_of_an_amount_one_step-exit-1",
+   "n": 1,
+   "prompt": "Find 25% and 10% of 240.",
+   "kind": "text",
+   "answer_line": "25% of 240 = ___     10% of 240 = ___",
+   "read_aloud": "Say: \"Find 25% and 10% of 240.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Percentage of an amount – one step",
+    "url": "lessons/g5-percentage-of-an-amount-one-step/",
+    "problem": "Exit 1"
+   },
+   "answer": "60; 24",
+   "answer_full": "60; 24",
+   "work": "<p class=\"frame\">25% of 240 = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp; 10% of 240 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 25% and 10%.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Percentage_of_an_amount_one_step-exit-2",
+   "n": 2,
+   "prompt": "Find 20% of 380. Show how.",
+   "kind": "text",
+   "answer_line": "10% = ___     20% = ___",
+   "read_aloud": "Say: \"Find 20% of 380. Show how.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Percentage of an amount – one step",
+    "url": "lessons/g5-percentage-of-an-amount-one-step/",
+    "problem": "Exit 2"
+   },
+   "answer": "38; 76",
+   "answer_full": "38; 76",
+   "work": "<p class=\"frame\">10% = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp; 20% = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 20%.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

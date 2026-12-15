@@ -58,12 +58,12 @@
    "answer": "9 in the top circle. 4 + 5 = 9",
    "answer_full": "9 in the top circle. 4 + 5 = 9",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 168 164.4\" width=\"168\" height=\"164.4\"><line x1=\"84.0\" y1=\"38\" x2=\"38\" y2=\"126.4\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"84.0\" y1=\"38\" x2=\"130\" y2=\"126.4\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"84.0\" cy=\"38\" r=\"34\" fill=\"#fff8e1\" stroke=\"#222\" stroke-width=\"2.5\"/><circle cx=\"38\" cy=\"126.4\" r=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"38\" y=\"137.92000000000002\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">4</text><circle cx=\"130\" cy=\"126.4\" r=\"34\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"130\" y=\"137.92000000000002\" font-family=\"Andika, sans-serif\" font-size=\"32\" text-anchor=\"middle\">5</text></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem the parts are 4 and 5. We write the whole.",
     "ell": "Read the question aloud. Point: “top circle, whole”. Students point and say “whole”.",
     "tier2": "Read aloud; let them build 4 and 5 with cubes and push them together."
-   },
-   "inline_answer": true
+   }
   }
  ]
 }

@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Today we use a fact to convert between inches and cm, pounds and kg, miles and km.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to convert feet to inches, yards to feet and pounds to ounces.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 1 foot = ___ inches?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 1 foot = ___ inches?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "About how many cm is 1 inch?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Each step of 1 inch on top is 2.5 cm below.",
    "ask": "About how many cm is 4 inches?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "3 kg is 3 lots of 2.2 lb.",
    "ask": "About how many pounds is 3 kg?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "4 feet is 4 lots of 12 inches, then add 8 inches.",
    "ask": "How tall is Omar in inches?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Count in steps of 2.5 cm, or 5 cm for every 2 inches.",
    "ask": "About how many cm is 6 inches?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Use the fact: 1 kg is about 2.2 lb.",
    "ask": "About how many pounds is 10 kg?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Go back from cm to inches: 2.5 cm is about 1 inch.",
    "ask": "About how many inches is 25 cm?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "5 miles is 5 lots of 1.6 km.",
    "ask": "About how many km is 5 miles?",
    "look_for": {
@@ -119,61 +128,61 @@
    }
   },
   {
-   "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "n": 15,
+   "say": "Each inch is about 2.5 cm, so double 2.5.",
+   "ask": "About how many cm is 2 inches?",
    "look_for": {
     "right": "5 cm",
-    "mistake": "4: writes 50 inches: multiplies 20 by 2.5 instead of dividing."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
-   "look_for": {
-    "right": "11 lb",
-    "mistake": "4: writes 50 inches: multiplies 20 by 2.5 instead of dividing."
+    "mistake": "Writes 2.5 cm: converts 1 inch, not 2 inches."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Each kg is about 2.2 lb, so multiply 2.2 by 5.",
+   "ask": "What is 5 × 2.2?",
    "look_for": {
-    "right": "36 inches",
-    "mistake": "4: writes 50 inches: multiplies 20 by 2.5 instead of dividing."
+    "right": "11 lb",
+    "mistake": "Writes 7.2 lb: adds 5 + 2.2 instead of multiplying."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Each foot is 12 inches, so multiply 12 by 3.",
+   "ask": "What is 3 × 12?",
    "look_for": {
-    "right": "8 inches",
-    "mistake": "4: writes 50 inches: multiplies 20 by 2.5 instead of dividing."
+    "right": "36 inches",
+    "mistake": "Writes 15 inches: adds 3 + 12 instead of multiplying."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Count how many 2.5 cm jumps make 20 cm.",
+   "ask": "About how many inches is 20 cm?",
    "look_for": {
-    "right": "c) 8.8 lb",
-    "mistake": "4: writes 50 inches: multiplies 20 by 2.5 instead of dividing."
+    "right": "8 inches",
+    "mistake": "Writes 50 inches: multiplies 20 by 2.5 instead of dividing."
    }
   },
   {
    "n": 19,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Each kg is about 2.2 lb, so multiply 2.2 by 4.",
+   "ask": "What is 4 × 2.2?",
    "look_for": {
-    "right": "20 kg ≈ 44 lb and 5 kg ≈ 11 lb, so 25 kg ≈ 55 lb.",
-    "mistake": "4: writes 50 inches: multiplies 20 by 2.5 instead of dividing."
+    "right": "c) 8.8 lb",
+    "mistake": "Circles d) 6.2 lb: adds 4 + 2.2 instead of multiplying."
    }
   },
   {
    "n": 20,
+   "say": "Split 25 kg into 20 kg and 5 kg, then convert each part.",
+   "ask": "About how many pounds is 25 kg?",
+   "look_for": {
+    "right": "20 kg ≈ 44 lb and 5 kg ≈ 11 lb, so 25 kg ≈ 55 lb.",
+    "mistake": "Writes 27.2 lb: adds 25 + 2.2 instead of multiplying."
+   }
+  },
+  {
+   "n": 21,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Work alone and show me what you learned today.",
    "ask": "About how many cm is 8 inches?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Use the right fact for each one, like 1 mile ≈ 1.6 km.",
    "ask": "Is 3 inches about 3 cm?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "First find the inches, then the cm.",
    "ask": "How tall is Ali in cm?",
    "look_for": {

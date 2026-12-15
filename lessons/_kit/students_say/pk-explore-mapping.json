@@ -1,0 +1,23 @@
+{
+ "slug": "pk-explore-mapping",
+ "scripts": {
+  "202ab536e9": "I touch each / flower *once*. | 1, 2, 3, 4, / 5, 6, 7. / [7] flowers.",
+  "f097479c9f": "The *heavier* side / goes down. | The [brick] / is heavier.",
+  "8e0b393b84": "The pattern *repeats*. / Apple, banana. | Apple, banana, / apple, banana, [apple].",
+  "5632b38fee": "*Full* means / to the top. | The [middle] cup / is full.",
+  "3569c98fd3": "*From above*, / I see the top. | The picture / on the [right]. / The table top.",
+  "55cc2b2d95": "*Next to* means / at the side. | The picture / on the [right]. / The ball is next to the box.",
+  "994cdf9fbc": "A *map* shows / a place from above. | Above is / [higher on the map].",
+  "c201d0b9bd": "A *map* is / a picture from above. | I can see / a [playground].",
+  "3bd4eaae23": "*Next to* means / at the side. | The playground / is next to / the [school].",
+  "bb503baead": "Small boxes / are *cars* from above. | I can see / a [parking lot].",
+  "357fad581c": "*Above* means / higher on the map. | The parking lot / is [above] the road.",
+  "ba678052a9": "*Next to* means / at the side. | The [garden] / is next to / the parking lot.",
+  "d383765607": "I *follow* the path / in order. | Out of the door, / along the path, / over the crossing, to the [garden].",
+  "8292d41fe6": "I look for / the *slide* from above. | I circle / the [playground].",
+  "dcb7d5211b": "I look for / the *cars* from above. | I circle / the [parking lot].",
+  "fea17d548a": "*Next to* means / at the side, / not above or below. | The [garden] / is next to the parking lot.",
+  "c45c631405": "I *stay on* / the path. | Out of the door, / along the path, / down to the [soccer field].",
+  "63430dc622": "A *map* shows / a place from above. | I can see [a place]. / The road is [below] / the parking lot."
+ }
+}

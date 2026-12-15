@@ -1,0 +1,29 @@
+{
+ "slug": "g2-multiply-by-3",
+ "lines": {
+  "b1569527ad": "Prerequisite first: 5 − 2 = 3. Then say it as tens: 5 tens − 2 tens = 3 tens.",
+  "ea7972e4c7": "Smaller: 1 hundred and 4 tens first (140). Then add the 9 ones.",
+  "94714de0ff": "Smaller: 25 and one 10 first (35). Then count on 2 more tens.",
+  "987e9985e0": "Prerequisite first: show 5 o'clock, then move the long hand to 6. Say: half past 5.",
+  "ff47ca1e95": "Prerequisite first: count 0, 3, 6 together. Then 6, 9 and the next.",
+  "6b900347a1": "Smaller: 2 groups of 3 first. Ask, how many groups? Then the 4 groups.",
+  "a68555ede4": "Smaller: 3 + 3 first (6). Then one more 3.",
+  "54a2d78993": "Smaller: 2 groups of 3 first: 3 + 3 = 6, 2 × 3 = 6. Then 5 groups.",
+  "e6996c52e1": "Smaller: 3 groups of 3 first (9). Then 5 groups of 3.",
+  "5b2f6d5c5a": "Fewer: show only the number line first: 3 jumps of 3. Then the array.",
+  "f5115d8d88": "Give the first step: 5 × 3 = 15 is written. Student counts on 3 more 3s: 18, 21, 24.",
+  "c80533e263": "Fewer: write only 5 × 3 = 15 first. Then turn the array: 3 × 5.",
+  "fa3907ceef": "Smaller: fill to 18 first (6 × 3). Then go on to 27.",
+  "01f156a9c4": "Prerequisite first: 15 + 3 = 18. Then say: 6 groups of 3 is 5 groups and 1 more.",
+  "9399fff17c": "Say it first: 2 groups of 3. Then write 2 × 3 = 6.",
+  "51986fad87": "Fewer: fill only 9 first (6 + 3). Then the next box.",
+  "e0d45b8f6a": "Fewer: write only 7 × 3 first. Give 5 × 3 = 15 to count on from.",
+  "4e6835aa62": "Prerequisite first: 5 × 3 = 15 and 6 × 3 = 18. Ask, how many more is 18 than 15?",
+  "223f1d653c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "20049361e0": "Smaller: 2 groups of 3 first: 3 + 3 = 6. Then 3 groups.",
+  "4fa4945c4e": "Give the first step: 0, 3, 6 is read aloud. Student counts on in 3s, one jump at a time, to 30.",
+  "2e0a7a0b13": "Smaller: draw 3 groups of 3 first (9). Then 6 groups.",
+  "5dbd3761cf": "Prerequisite first: 2 × 3 = 6. Then 30 + 6.",
+  "5cc2b67f4d": "Partly done: 9 and 12 are written. Student counts on to 18."
+ }
+}

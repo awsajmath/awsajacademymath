@@ -1,0 +1,165 @@
+{
+ "strand": "measurement",
+ "part_of": "measure_rules.json",
+ "about": "Picture rules for clock_read, clock_match, money_count and circle the time (time_words, time_ampm; time_digital has words rules) (lessons/regen/strands/clockmoney.js). Built by clockmoney_rules_build.py. Read with measure_rules.json (coverage_strands.load_rules); picture rules are tried first.",
+ "rules": [
+  {
+   "type": "clock_read",
+   "grades": "G1 G2 G3",
+   "pattern": "^What time is it\\? \\| minutes (?:past|to)$",
+   "pic": "^1 2 3 4 5 6 7 8 9 10 11 12(?: 0 5 10 15 20 25 30 35 40 45 50 55)?$",
+   "note": "What time is it? | [] minutes past []"
+  },
+  {
+   "type": "clock_read",
+   "grades": "G1 G2 G3",
+   "pattern": "^What time is it\\? \\| It is (?:half past \\.|o’clock\\.)$",
+   "pic": "^1 2 3 4 5 6 7 8 9 10 11 12(?: 0 5 10 15 20 25 30 35 40 45 50 55)?$",
+   "note": "What time is it? | It is half past []."
+  },
+  {
+   "type": "clock_read",
+   "grades": "G1 G2 G3",
+   "pattern": "^\\| What time is it\\? \\[PIC\\] (?:o'clock|o’clock|half past)$",
+   "pic": "^1 2 3 4 5 6 7 8 9 10 11 12(?: 0 5 10 15 20 25 30 35 40 45 50 55)?$",
+   "note": "the Check: What time is it? [] o'clock"
+  },
+  {
+   "type": "clock_read",
+   "grades": "G1 G2 G3",
+   "pattern": "^\\| Write the hour\\. \\[PIC\\]$",
+   "pic": "^1 2 3 4 5 6 7 8 9 10 11 12(?: 0 5 10 15 20 25 30 35 40 45 50 55)?$",
+   "note": "the Check: Write the hour."
+  },
+  {
+   "type": "clock_read",
+   "grades": "G1 G2 G3",
+   "pattern": "^(?:Write the time on the digital clock\\.|The hands show a time\\. Write it on the digital clock\\.|Write the time\\.) \\| :$",
+   "pic": "^1 2 3 4 5 6 7 8 9 10 11 12(?: 0 5 10 15 20 25 30 35 40 45 50 55)?$",
+   "note": "Write the time on the digital clock. | []:[]"
+  },
+  {
+   "type": "clock_read",
+   "grades": "G1 G2 G3",
+   "pattern": "^Write the digital time\\. \\|$",
+   "pic": "^1 2 3 4 5 6 7 8 9 10 11 12(?: 0 5 10 15 20 25 30 35 40 45 50 55)?$",
+   "note": "Write the digital time."
+  },
+  {
+   "type": "clock_read",
+   "grades": "G1 G2 G3",
+   "pattern": "^\\| Write the time\\. \\[PIC\\]$",
+   "pic": "^1 2 3 4 5 6 7 8 9 10 11 12(?: 0 5 10 15 20 25 30 35 40 45 50 55)?$",
+   "note": "the Check: Write the time."
+  },
+  {
+   "type": "clock_read",
+   "grades": "G2 G3",
+   "pattern": "^It is (?:morning|afternoon|evening|night)\\. Write the (?:digital )?time\\. \\| [ap]\\.m\\.$",
+   "pic": "^1 2 3 4 5 6 7 8 9 10 11 12(?: 0 5 10 15 20 25 30 35 40 45 50 55)?$",
+   "note": "It is morning. Write the digital time. | []:[] a.m."
+  },
+  {
+   "type": "clock_read",
+   "grades": "G3",
+   "pattern": "^It is (?:morning|afternoon|evening|night)\\. Write the time on the 24-hour clock\\. \\|$",
+   "pic": "^1 2 3 4 5 6 7 8 9 10 11 12(?: 0 5 10 15 20 25 30 35 40 45 50 55)?$",
+   "note": "It is evening. Write the time on the 24-hour clock."
+  },
+  {
+   "type": "clock_match",
+   "grades": "G1 G2 G3",
+   "pattern": "^Draw the hands(?:\\. Show (?:the time|\\d{1,2}:\\d\\d)| to show \\d{1,2}:\\d\\d)\\. \\|$",
+   "pic": "^\\d{1,2}:\\d\\d 1 2 3 4 5 6 7 8 9 10 11 12$",
+   "note": "Draw the hands. Show 4:30. (a digital card and a blank clock)"
+  },
+  {
+   "type": "clock_match",
+   "grades": "G1 G2 G3",
+   "pattern": "^Circle all the clocks that show \\d{1,2}:\\d\\d\\. \\| A B C D$",
+   "pic": "^(?:(?:1 2 3 4 5 6 7 8 9 10 11 12|\\d{1,2}:\\d\\d) [A-D] ?){3,4}$",
+   "note": "Circle all the clocks that show 6:35."
+  },
+  {
+   "type": "time_words",
+   "grades": "G2 G3",
+   "pattern": "^Circle the time the digital clock shows\\. \\| a\\) \\d+ minutes? (?:past|to) \\d+ b\\) ",
+   "pic": "^\\d{1,2}:\\d\\d$",
+   "note": "Circle the time the digital clock shows. | a) 15 minutes past 9 b) ..."
+  },
+  {
+   "type": "time_ampm",
+   "grades": "G2 G3",
+   "pattern": "^Circle a\\.m\\. or p\\.m\\. \\| a\\.m\\. p\\.m\\.$",
+   "pic": "^\\d{1,2}:\\d\\d$",
+   "note": "Circle a.m. or p.m. (a card and a sun tile)"
+  },
+  {
+   "type": "time_ampm",
+   "grades": "G2 G3",
+   "pattern": "^[A-Z][a-z]+(?: [a-z]+)* in the (?:morning|afternoon|evening)\\. Write a\\.m\\. or p\\.m\\. \\| \\d{1,2}:\\d\\d$",
+   "pic": "^\\d{1,2}:\\d\\d$",
+   "note": "School starts in the morning. Write a.m. or p.m. | 7:30 []"
+  },
+  {
+   "type": "money_count",
+   "grades": "G2 G3",
+   "pattern": "^(?:\\| )?Count the money\\.(?: Start with the greatest coin\\.)? (?:\\[PIC\\] )?(?:\\| )?dirhams$",
+   "pic": "^(?:(?:1|5|10|25|50) dh ?){2,}$",
+   "note": "Count the money. | [] dirhams"
+  },
+  {
+   "type": "money_count",
+   "grades": "G2 G3",
+   "pattern": "^\\| How much money\\? \\[PIC\\] dh$",
+   "pic": "^(?:(?:1|5|10|25|50) dh ?){2,}$",
+   "note": "the Check: How much money? [] dh"
+  },
+  {
+   "type": "money_count",
+   "grades": "G2 G3",
+   "pattern": "^Count the money\\. \\| riyals$",
+   "pic": "^(?:QR (?:1|5|10|20|50|100) ?){2,}$",
+   "note": "Count the money. | [] riyals"
+  },
+  {
+   "type": "money_count",
+   "grades": "G2 G3",
+   "pattern": "^Count the money\\. \\| riyals and dirhams$",
+   "pic": "^(?:QR (?:1|5|10|20|50|100) )+(?:(?:1|5|10|25|50) dh ?)+$",
+   "note": "Count the money. | [] riyals and [] dirhams"
+  },
+  {
+   "type": "money_count",
+   "grades": "G2 G3",
+   "pattern": "^(?:How much money\\?|Write the amount\\.) \\| QR and dh$",
+   "pic": "^(?:QR (?:1|5|10|20|50|100) )+(?:(?:1|5|10|25|50) dh ?)+$",
+   "note": "How much money? | QR [] and [] dh"
+  },
+  {
+   "type": "money_count",
+   "grades": "G3",
+   "pattern": "^Count the money\\. Write the amount\\. \\| QR$",
+   "pic": "^(?:QR (?:1|5|10|20|50|100) )+(?:0\\.(?:01|05|10|25|50) ?)+$",
+   "note": "Count the money. Write the amount. | QR [] (coins labelled 0.25)"
+  },
+  {
+   "type": "time_digital",
+   "grades": "G3",
+   "pattern": "^Circle the digital time for (?:\\d+ minutes (?:past|to)|quarter (?:past|to)|half past) \\d{1,2}\\. \\| (?:a\\) )?\\d{1,2}:\\d\\d ",
+   "note": "Circle the digital time for 20 minutes to 3. | a) 3:20 b) 2:40 ..."
+  },
+  {
+   "type": "time_digital",
+   "grades": "G3",
+   "pattern": "^Write the digital time for (?:\\d+ minutes (?:past|to)|quarter (?:past|to)|half past) \\d{1,2} in the (?:morning|afternoon|evening)\\. \\| [ap]\\.m\\.$",
+   "note": "Write the digital time for quarter past 9 in the evening. | [] p.m."
+  },
+  {
+   "type": "money_count",
+   "grades": "G2 G3",
+   "pattern": "^How much money\\? (?:QR (?:1|5|10|20|50|100)|(?:1|5|10|25|50) dh)(?:, (?:QR (?:1|5|10|20|50|100)|(?:1|5|10|25|50) dh))+ \\| (?:riyals and dirhams|QR and dh)$",
+   "note": "How much money? QR 10, QR 5, 25 dh, 10 dh, 1 dh | [] riyals and [] dirhams"
+  }
+ ]
+}

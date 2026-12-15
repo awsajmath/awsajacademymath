@@ -1,0 +1,29 @@
+{
+ "slug": "g5-volume-of-a-cuboid",
+ "lines": {
+  "db62b4370d": "Give the first step: 10 × 4 = 40 is written. Student does 2 × 4, then adds.",
+  "665ec5aa43": "Prerequisite first: 3,420 rounds to 3,400 and 3,480 rounds to 3,500. Then 3,462.",
+  "bd7dbba4fc": "Say it first: 1 apple + 2 apples = 3 apples. Then 1 fourth + 2 fourths.",
+  "4ffcc4371a": "Give the first step: 3.25 and 1.10 are written in a column. Student subtracts each place.",
+  "1151c2a8b7": "Fewer: count 1 layer only first (6). Then count the layers.",
+  "ddd74fd41f": "Smaller: a 3 cm by 2 cm rectangle first (6 square cm). Then 6 by 4.",
+  "fedf5d5644": "Give the first step: 4 × 5 = 20 is written. Student does 20 × 3.",
+  "71f430de6a": "Act it out: build 1 layer of 4 by 3 cubes. Add a second layer. Count 12, 24.",
+  "e17837551e": "Give the first step: 1 layer, 4 × 3 = 12, is written. Student multiplies by 2 layers.",
+  "67584c8c6e": "Give the first step: 6 × 4 = 24 is written. Student does 24 × 8.",
+  "9457d294a6": "Pattern first: count in 15s, 15, 30, 45, 60. Ask, how many 15s make 60?",
+  "17ba0f7735": "Give the first step: 5 × 3 = 15 is written. Student does 15 × 4.",
+  "e39a2ece52": "Pair it: 10 + 2 + 3 and 10 × 2 × 3. Ask, which one counts the cubes?",
+  "90624585e1": "Fewer: test 2 × 3 × 4 and 3 × 3 × 3 only. Multiply 2 numbers, then the third.",
+  "c53ae265eb": "Give the first step: 3 × 2 = 6 is written. Student does 6 × 5.",
+  "db74a08a3b": "Give the first step: 10 × 4 = 40 is written. Student does 40 × 2.",
+  "05f30f75c2": "Give the first step: 7 × 5 = 35 is written. Student does 35 × 3.",
+  "0535a37639": "Fewer: do the first 2 sentences only. Ask, add or multiply for volume?",
+  "6ceff92c5a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "192f9fc661": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6925429915": "Give the first step: 6, 5 and 2 are underlined. Student multiplies.",
+  "dc92482b83": "Give the first step: 1 layer of 4 by 3 = 12 is given. Student finds how many 12s make 48.",
+  "dca818c983": "Pattern first: count in 18s, 18, 36, 54, 72. Ask, how many 18s make 72?",
+  "57b60716e0": "Give the first step: the water is 10 by 6 by 4 is written. Student multiplies."
+ }
+}

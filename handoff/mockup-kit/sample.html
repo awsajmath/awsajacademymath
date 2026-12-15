@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Mockup kit sample: before and after</title>
+<link rel="stylesheet" href="site.css">
+<style>
+/* BEFORE: the generic look threads drew before the style guide (system font, default blue, grey boxes) */
+.aw-ba>section.gen{font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;color:#222;background:#fff;padding:0 0 24px}
+.gen .bar{background:#2563eb;color:#fff;padding:14px 20px;font-weight:700;font-size:18px;display:flex;gap:14px;align-items:center}
+.gen .bar span{font-weight:400;font-size:14px;opacity:.85}
+.gen .wrap{padding:18px 20px;display:grid;gap:14px}
+.gen h1{font-size:24px;margin:0}
+.gen .box{border:1px solid #ccc;border-radius:4px;padding:12px;background:#f5f5f5}
+.gen button{background:#2563eb;color:#fff;border:0;border-radius:4px;padding:8px 14px;font-size:14px;margin-right:6px}
+.gen button.g{background:#9ca3af}
+.gen .row{display:flex;gap:8px;align-items:center;margin:6px 0}
+.gen .gr{display:inline-block;padding:4px 10px;border:1px solid #999;border-radius:3px;font-size:13px}
+.gen .gr.on{background:#2563eb;color:#fff;border-color:#2563eb}
+.gen .tip{display:inline-block;background:#ffffe1;border:1px solid #888;font-size:12px;padding:3px 6px}
+.gen .q{font-size:18px;border:1px solid #ccc;padding:12px}
+.gen .q b{display:inline-block;width:22px;height:22px;border-radius:50%;background:#555;color:#fff;font-size:13px;text-align:center;line-height:22px;margin-right:8px}
+.gen .q input{width:60px;height:26px;margin-left:6px}
+/* AFTER layout helpers */
+.af .main{padding:20px 24px 26px;display:grid;gap:16px}
+.af .row2{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.af .tipwrap{display:flex;align-items:flex-start;gap:10px;flex-direction:column}
+</style></head>
+<body class="aw"><div id="page" class="aw-ba" style="width:2300px">
+
+<section class="gen">
+  <div class="tag">Before: generic mockup look</div>
+  <div class="bar">Math Site <span>Home</span><span>Grades</span><span>Settings</span></div>
+  <div class="wrap">
+    <h1>Number Fluency</h1>
+    <div class="box"><b>Today</b><br>Grade 3 · Add within 100 · 10 questions<br><br><button>Start</button><button class="g">Settings</button></div>
+    <div class="box"><b>Class settings</b>
+      <div class="row">Grades: <span class="gr">K</span><span class="gr">1</span><span class="gr">2</span><span class="gr on">3</span><span class="gr">4</span><span class="gr">5</span></div>
+      <div class="row">Timer: <select><option>2 minutes</option></select></div>
+      <div class="row"><input type="checkbox" checked> Read questions aloud</div>
+      <div class="row"><button>Save</button> <span class="tip">Saves on this device</span></div>
+    </div>
+    <div class="q"><b>1</b>36 + 20 = <input></div>
+  </div>
+</section>
+
+<section class="af">
+  <div class="tag after">After: site look (handoff/mockup-kit/site.css)</div>
+  <div class="aw-strip">UPDATED · Number Fluency mockup · <a href="#">about this site</a></div>
+  <div class="aw-top">
+    <span class="aw-logo"><i>A</i>Awsaj Math</span>
+    <span class="aw-btn ink">&#9786; My Teaching</span>
+    <span class="aw-glbl">Grades</span>
+    <span class="aw-g pk">PK4</span><span class="aw-g k">K</span><span class="aw-g g1">1</span><span class="aw-g g2">2</span><span class="aw-g g3 on">3</span><span class="aw-g g4">4</span><span class="aw-g g5">5</span>
+    <span class="aw-btn">Whole school &#9662;</span>
+    <span class="aw-az"><span class="aw-btn mono">A-</span><span class="aw-btn mono">A+</span></span>
+  </div>
+  <div class="main">
+    <div><div class="aw-lbl">My Teaching · Grade 3</div><h1 class="aw-h2" style="margin-top:4px">Number Fluency</h1>
+      <p class="aw-sub">Ten quick facts a day. It stays on this device.</p></div>
+    <div class="aw-today">
+      <div class="num" style="background:var(--g3);color:var(--g3-t)">3</div>
+      <div class="mid"><span class="aw-lbl">Today · Week 7</span>
+        <div style="display:flex;gap:6px;margin:6px 0"><span class="aw-chip gold">Add within 100</span><span class="aw-chip">10 questions</span></div>
+        <h3>Add tens to a 2-digit number</h3><p class="aw-sub">36 + 20, 45 + 30 ...</p></div>
+      <div class="act"><span class="aw-btn">Settings</span><span class="aw-btn ink now">&#9654; Start</span></div>
+    </div>
+    <div class="row2">
+      <div class="aw-panel" style="width:auto;border:1px solid var(--line)">
+        <div class="hd"><b>Class settings</b><span class="aw-x">&#10005;</span></div>
+        <div class="bd">
+          <div class="sec"><h4>Grade</h4><p>Tap the grade for this class.</p>
+            <div style="display:flex;gap:8px"><span class="aw-g big k">K</span><span class="aw-g big g1">1</span><span class="aw-g big g2">2</span><span class="aw-g big g3 on">3</span><span class="aw-g big g4">4</span><span class="aw-g big g5">5</span></div></div>
+          <div class="sec"><h4>Time</h4><p>How long each round lasts.</p>
+            <div class="aw-seg"><div class="on"><b>2 minutes</b><small>standard</small></div><div><b>3 minutes</b><small>more time</small></div><div><b>No timer</b><small>calm start</small></div></div></div>
+          <div class="sec" style="border:0"><div class="aw-check on"><i>&#10003;</i><span><b>Read questions aloud</b><small>for new English learners</small></span></div></div>
+        </div>
+        <div class="ft"><span class="aw-btn ink">Save</span></div>
+      </div>
+      <div class="tipwrap">
+        <div class="aw-prob" style="width:100%"><span class="aw-num">1</span>
+          <span class="aw-given">36</span> + <span class="aw-use">20</span> = <span class="aw-ans">56</span></div>
+        <span class="aw-tip" style="margin-top:14px"><b>Save</b>Keeps these settings for this class on this device.</span>
+        <span class="aw-btn ink" style="margin-left:-6px">Save</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div></body></html>

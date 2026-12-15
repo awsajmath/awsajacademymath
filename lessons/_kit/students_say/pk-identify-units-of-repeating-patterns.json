@@ -1,0 +1,23 @@
+{
+ "slug": "pk-identify-units-of-repeating-patterns",
+ "scripts": {
+  "04e7c058f2": "Touch each dot / *once*. | 1, 2, 3, 4, 5. / [5] dots.",
+  "b686972908": "Line up the ends. / The *longer* one / goes further. | The [top] pencil / is longer.",
+  "3ec2c827e7": "*Fair* means / the same amount. | [3] and [3]. / The [top] plates / are fair.",
+  "749ff1f801": "I count / the *sides*. | 1, 2, 3, 4. / The [square] / has 4 sides.",
+  "280f73900c": "Red, blue / *repeats*. | After red / comes [blue].",
+  "c890704434": "*Small* takes up / less space. | The [right] shell / is small.",
+  "43ccccfe31": "The *repeat* / comes again / and again. | It ends when / [the first thing] / comes again.",
+  "ff001f1701": "The *repeat* / comes again / and again. | The repeat is / [pink, yellow, blue].",
+  "33d7e63695": "A pattern can / repeat by *size*. | The repeat is / [big acorn, small acorn].",
+  "b74cdafc3b": "The repeat ends / before *apple* / comes again. | The repeat is / [apple, banana, pear].",
+  "a533d74b03": "I *feel* / the repeat. | The repeat is / [clap, clap, jump].",
+  "b3e1f6906e": "Each repeat / is the *same*. | [Red, yellow, yellow]. / [3] times.",
+  "3610c2bdf4": "It starts again / when *drum* / comes back. | The repeat is / [drum, bell, bell].",
+  "7d96b0310c": "The *repeat* / comes again / and again. | The repeat is / [stone, shell].",
+  "ea69f4b701": "Each repeat / is the *same*. | [Green, red, blue]. / Again: [green, red, blue].",
+  "51d1fdfb92": "The repeat ends / before it / *starts again*. | The repeat is / [red, blue, blue].",
+  "104fe3f007": "The repeat ends / before *yellow* / starts again. | The repeat is / [yellow, yellow, green].",
+  "99f45cdc4a": "A repeat / by *size*. | Draw a [big] ball, / then a [small] ball."
+ }
+}

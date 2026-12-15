@@ -1,0 +1,29 @@
+{
+ "slug": "g1-describe-movement-and-turns",
+ "lines": {
+  "edf76a1679": "Give the split: 5 is 2 and 3 is written. Student does 12 − 2, then 10 − 3.",
+  "9306bc52f7": "Say it first: hold up the left hand and say left. Then ask, which side is the star?",
+  "b65070d05e": "Say it first: count 10, 20, 30 together. Student says the next 2 tens.",
+  "914459815d": "Act it out: face the board, then turn to face the back wall. Ask, quarter or half?",
+  "106a0ea89e": "Smaller: 1 square first. Then count to 3, not counting the start.",
+  "797d2e6516": "Act it out: face the board, then turn to face the right wall. Ask, quarter or half?",
+  "22cc22f4c3": "Say it first: hold up the left hand. Then ask, which arrow points that way?",
+  "e5ece586cc": "Act it out: a student is the token. Walk 2 squares forwards, then turn left. Say each step.",
+  "c6d9fc05cd": "Fewer: do the first move only, 2 squares forwards. Then add the turn.",
+  "154ce158e5": "Fewer: do step 1 only, 1 square forwards. Then the turn, then step 3.",
+  "e4226b659b": "Choice of 2: forwards or backwards? Ask, did it move the way it faces?",
+  "ea0bbd17eb": "Act it out: face the board, do a quarter turn clockwise. Ask, did you turn left or right?",
+  "98299ba8b3": "Fewer: do the first move only, 2 squares forwards. Then the turn, then 3.",
+  "8da4836787": "Act it out: turn left, then left again. Ask, which way do you face now?",
+  "96e3ed86c0": "Smaller: 1 square first. Then count to 3, not counting the start.",
+  "baa0dbd501": "Fewer: do the first move only, 1 square forwards. Then the turn, then 2.",
+  "ed39e86b62": "Fewer: do the first move only, 2 squares forwards. Then the turn, then 2.",
+  "1ef5bbcc26": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0111889174": "Act it out: face the board, turn right. Ask, which way do you face? Then pick the token.",
+  "3a74c0202c": "Choice of 2: forwards or backwards? Ask, did it move the way it faces?",
+  "36010eacc2": "Fewer: do step 1 only, 2 squares up. Then the turn, then 3 squares.",
+  "4d2058aa9f": "Act it out: do a quarter turn clockwise, then a right turn. Ask, the same?",
+  "f1a27b1a9d": "Fewer: do Tiny's first 2 steps only: turn left, 2 squares up. Then the rest.",
+  "fced2ffb0c": "Fewer: do the first move only, 1 square forwards. Then the turn, then 3."
+ }
+}

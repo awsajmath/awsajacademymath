@@ -1,8 +1,10 @@
 {
- "about": "Strand test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
+ "about": "Placement check (strand assessment) items for the Forms generator: blank items and keys only. One section per grade rung; 3 items each; pass 2 of 3; start 3 grades below the student's grade, stop after 2 grades missed in a row (applied by the scorer). Items from the critical steps of each rung of lessons/intervention/pathways.json. Built by lessons/_kit/render_strand_test.py.",
  "strand": "Measurement",
  "slug": "measurement",
  "pass_mark": 2,
+ "start_below": 3,
+ "stop_missed": 2,
  "grades": [
   "PK",
   "K",
@@ -12,6 +14,15 @@
   "G4",
   "G5"
  ],
+ "first_blocks": {
+  "PK": "Talk about measure and patterns (W03)",
+  "K": "Measurement & Data (W13)",
+  "G1": "Measurement & Data (W15)",
+  "G2": "Measurement & Data (W10)",
+  "G3": "Number & Operations in Base Ten (W01)",
+  "G4": "Measurement & Data (W21)",
+  "G5": "Number & Operations: Fractions (W09)"
+ },
  "normalize": [
   "strip",
   "lowercase",
@@ -25,6 +36,120 @@
   "A": "strand-measurement/A.pdf",
   "B": "strand-measurement/B.pdf"
  },
+ "gate": {
+  "fail": 0,
+  "warn": 18,
+  "findings": [
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.PK Step A 1",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of PK_Compare_size as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.PK Step A 2",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of PK_Explore_capacity as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.PK Step A 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of PK_Compare_height as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.PK Step B 1",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of PK_Compare_size as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.PK Step B 2",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of PK_Explore_capacity as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.PK Step B 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 2 of PK_Compare_height as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.G1 Step A 2",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of G1_Order_lengths_and_heights as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.G1 Step B 2",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of G1_Order_lengths_and_heights as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.G4 Step A 2",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of G4_Kilograms_and_kilometres as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.G4 Step A 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 2 of G4_Measurement_word_problems as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.G4 Step B 2",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 2 of G4_Kilograms_and_kilometres as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.G4 Step B 3",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 2 of G4_Measurement_word_problems as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.G5 Step A 1",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 2 of G5_Convert_metric_measures as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.G5 Step A 2",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 2 of G5_Volume_counting_cubes as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.G5 Step A 3",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of G5_Volume_of_composite_solids as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.G5 Step B 1",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of G5_Convert_metric_measures as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.G5 Step B 2",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of G5_Volume_counting_cubes as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.measurement.G5 Step B 3",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 2 of G5_Volume_of_composite_solids as the lesson has it"
+   }
+  ]
+ },
  "forms": {
   "A": {
    "name": "Form A",
@@ -34,77 +159,100 @@
      "title": "PK4",
      "items": [
       {
-       "id": "MEA-PK-A1",
+       "id": "STRAND_measurement_PK-rung-A-1",
        "n": 1,
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Choose the bigger ball.",
-       "form_prompt": "Choose the bigger ball.",
-       "help": "Look at the balls. Which ball is bigger? A or B?",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B"
-       ],
-       "answer": "B",
+       "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
+       "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "help": "Say: \"Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
+       "choices": [],
+       "answer": "left",
        "accept": [
-        "B",
-        "b"
+        "left"
        ],
-       "read_aloud": "Look at the balls. Which ball is bigger? A or B?",
-       "picture": "Two balls side by side on the same line: ball A is small, ball B is big",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-PK-A1.png",
-       "source_lesson": "pk-compare-size"
+       "paper_answer": "the left apple is bigger; the right apple is smaller",
+       "read_aloud": "Say: \"Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_PK-rung-A-1.png",
+       "step": "pk-compare-size",
+       "step_title": "Compare size",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "PK_Compare_size",
+        "title": "Compare size",
+        "url": "/lessons/pk-compare-size/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MEA-PK-A2",
+       "id": "STRAND_measurement_PK-rung-A-2",
        "n": 2,
        "ccss": [
-        "K.MD.A.2"
+        "K.MD.A.1"
        ],
-       "prompt": "Choose the heavier fruit.",
-       "form_prompt": "Choose the heavier fruit.",
-       "help": "Look at the balance. Which is heavier, the strawberry or the melon?",
-       "kind": "choice",
-       "choices": [
-        "Strawberry",
-        "Melon"
-       ],
-       "answer": "Melon",
+       "prompt": "1. Fill a real cup with stones. Count. 2. Circle the one that holds more.",
+       "form_prompt": "1. Fill a real cup with stones. Count. 2. Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"1. Fill a real cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "Melon",
-        "melon"
+        "1"
        ],
-       "read_aloud": "Look at the balance. Which is heavier, the strawberry or the melon?",
-       "picture": "A balance scale: a strawberry on the left pan that is up high, a melon on the right pan that hangs low",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-PK-A2.png",
-       "source_lesson": "pk-compare-mass"
+       "paper_answer": "The cup holds about 3 or 4 stones",
+       "read_aloud": "Say: \"1. Fill a real cup with stones. Count. 2. Circle the one that holds more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_PK-rung-A-2.png",
+       "step": "pk-explore-capacity",
+       "step_title": "Explore capacity",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MEA-PK-A3",
+       "id": "STRAND_measurement_PK-rung-A-3",
        "n": 3,
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Choose the longest ribbon.",
-       "form_prompt": "Choose the longest ribbon.",
-       "help": "Look at the ribbons. They start at the same line. Which ribbon is the longest? A, B or C?",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B",
-        "C"
-       ],
-       "answer": "B",
+       "prompt": "Circle the taller one.",
+       "form_prompt": "Circle the taller one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "B",
-        "b"
+        "1"
        ],
-       "read_aloud": "Look at the ribbons. They start at the same line. Which ribbon is the longest? A, B or C?",
-       "picture": "Three ribbons stacked, all starting at one dashed start line: A is middle length, B is the longest, C is the shortest",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-PK-A3.png",
-       "source_lesson": "pk-compare-length"
+       "paper_answer": "the tree",
+       "read_aloud": "Say: \"Circle the taller one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_PK-rung-A-3.png",
+       "step": "pk-compare-height",
+       "step_title": "Compare height",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
+        "problem": "You Do 1"
+       }
       }
      ]
     },
@@ -113,79 +261,101 @@
      "title": "Kindergarten",
      "items": [
       {
-       "id": "MEA-K-A1",
-       "n": 1,
+       "id": "STRAND_measurement_K-rung-A-1",
+       "n": 4,
        "ccss": [
-        "K.MD.A.2"
+        "K.MD.B.3",
+        "K.CC.B.5"
        ],
-       "prompt": "How many cubes balance the apple?",
-       "form_prompt": "How many cubes balance the apple?",
-       "help": "The apple and the cubes balance. How many cubes balance the apple?",
-       "kind": "measure",
+       "prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total.",
+       "form": "as on paper",
+       "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "balls 3, bears 2, total 5",
        "accept": [
-        "4",
-        "4 cubes",
-        "4cubes",
-        "four",
-        "four cubes"
+        "balls 3, bears 2, total 5"
        ],
-       "read_aloud": "The apple and the cubes balance. How many cubes balance the apple?",
-       "picture": "A level seesaw scale: an apple on the left, a tower of 4 cubes on the right",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-K-A1.png",
-       "source_lesson": "k-compare-mass"
+       "paper_answer": "balls 3, bears 2, total 5",
+       "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_K-rung-A-1.png",
+       "step": "k-sort-into-categories-count-each-group-and-find-the-total",
+       "step_title": "Sort into categories, count each group and find the total",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "K_Sort_count_find_total",
+        "title": "Sort into categories, count each group and find the total",
+        "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MEA-K-A2",
-       "n": 2,
-       "ccss": [
-        "K.MD.A.1",
-        "K.MD.A.2"
-       ],
-       "prompt": "Choose the longer cube train.",
-       "form_prompt": "Choose the longer cube train.",
-       "help": "Both trains start at the line. Which train is longer, A or B?",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B"
-       ],
-       "answer": "B",
-       "accept": [
-        "B",
-        "b"
-       ],
-       "read_aloud": "Both trains start at the line. Which train is longer, A or B?",
-       "picture": "Two cube trains lying flat, both starting at the same start line: train A is 5 cubes, train B is 8 cubes",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-K-A2.png",
-       "source_lesson": "k-compare-lengths-and-heights"
-      },
-      {
-       "id": "MEA-K-A3",
-       "n": 3,
+       "id": "STRAND_measurement_K-rung-A-2",
+       "n": 5,
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Circle the container with the greater capacity.",
-       "form_prompt": "Choose the container with the greater capacity.",
-       "help": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B"
-       ],
-       "answer": "B",
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes. ___ cubes",
+       "form": "as on paper",
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
        "accept": [
-        "B",
-        "b",
-        "the bucket",
-        "bucket"
+        "5"
        ],
-       "read_aloud": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
-       "picture": "holds_row([('mug', 3, 'A'), ('bucket', 6, 'B')]): a mug (3 cups) and a bucket (6 cups), letters A and B",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-K-A3.png",
-       "source_lesson": "k-compare-capacity"
+       "paper_answer": "5",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_K-rung-A-2.png",
+       "step": "k-compare-mass",
+       "step_title": "Compare mass",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "K_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/k-compare-mass/",
+        "problem": "You Do 3"
+       }
+      },
+      {
+       "id": "STRAND_measurement_K-rung-A-3",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Count the cups. Write <, > or =.",
+       "form_prompt": "Count the cups. Write <, > or =. 3 ___ 3",
+       "form": "as on paper",
+       "help": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 3\". The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
+       "choices": [],
+       "answer": "=",
+       "accept": [
+        "="
+       ],
+       "paper_answer": "=",
+       "read_aloud": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"3 blank 3\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_K-rung-A-3.png",
+       "step": "k-compare-capacity",
+       "step_title": "Compare capacity",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "K_Compare_capacity",
+        "title": "Compare capacity",
+        "url": "/lessons/k-compare-capacity/",
+        "problem": "You Do 4"
+       }
       }
      ]
     },
@@ -194,79 +364,105 @@
      "title": "Grade 1",
      "items": [
       {
-       "id": "MEA-G1-A1",
-       "n": 1,
+       "id": "STRAND_measurement_G1-rung-A-1",
+       "n": 7,
        "ccss": [
-        "1.MD.A.2"
+        "1.MD.A.2",
+        "1.MD.A.1"
        ],
-       "prompt": "How long is the crayon?",
-       "form_prompt": "How long is the crayon?",
-       "help": "Look at the ruler. How long is the crayon in centimeters?",
+       "prompt": "How many cubes long is the marker?",
+       "form_prompt": "How many cubes long is the marker?",
+       "form": "as on paper",
+       "help": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "kind": "measure",
        "choices": [],
-       "answer": "9 cm",
+       "answer": "8 cubes",
        "accept": [
-        "9 cm",
-        "9cm",
-        "9 centimeters",
-        "9",
-        "nine",
-        "nine centimeters"
+        "8 cubes",
+        "8"
        ],
-       "read_aloud": "Look at the ruler. How long is the crayon in centimeters?",
-       "picture": "A crayon lying on a centimeter ruler; the crayon starts at 0 and ends at 9",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G1-A1.png",
-       "source_lesson": "g1-compare-lengths-and-heights"
+       "paper_answer": "8 cubes",
+       "read_aloud": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G1-rung-A-1.png",
+       "step": "g1-measure-in-centimetres",
+       "step_title": "Measure length with cubes",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Measure_in_centimetres",
+        "title": "Measure length with cubes",
+        "url": "/lessons/g1-measure-in-centimetres/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MEA-G1-A2",
-       "n": 2,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "prompt": "Write the time on the clock.",
-       "form_prompt": "Write the time on the clock.",
-       "help": "Look at the clock. What time is it?",
-       "kind": "time",
-       "choices": [],
-       "answer": "4:30",
-       "accept": [
-        "4:30",
-        "4 30",
-        "four thirty",
-        "half past 4",
-        "half past four"
-       ],
-       "read_aloud": "Look at the clock. What time is it?",
-       "picture": "A clock face: the hour hand is halfway between 4 and 5, the minute hand points to 6",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G1-A2.png",
-       "source_lesson": "g1-o-clock-and-half-past"
-      },
-      {
-       "id": "MEA-G1-A3",
-       "n": 3,
+       "id": "STRAND_measurement_G1-rung-A-2",
+       "n": 8,
        "ccss": [
         "1.MD.A.1"
        ],
-       "prompt": "Order the towers, starting with the tallest.",
-       "form_prompt": "Order the towers, starting with the tallest.",
-       "help": "Look at towers A, B and C. Write the letters in order. Start with the tallest.",
+       "prompt": "Order the lines from longest to shortest. Write the letters.",
+       "form_prompt": "Order the lines from longest to shortest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "B, C, A",
+       "answer": "B; A; C",
        "accept": [
-        "B, C, A",
-        "B C A",
-        "BCA",
-        "B,C,A",
-        "b, c, a",
-        "b c a",
-        "bca"
+        "B; A; C",
+        "B, A, C",
+        "b; a; c"
        ],
-       "read_aloud": "Look at towers A, B and C. Write the letters in order. Start with the tallest.",
-       "picture": "towers([5, 9, 7]): three cube towers A, B and C on one line (5, 9 and 7 cubes); 3 letter boxes",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G1-A3.png",
-       "source_lesson": "g1-order-lengths-and-heights"
+       "paper_answer": "B, A, C",
+       "read_aloud": "Say: \"Order the lines from longest to shortest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G1-rung-A-2.png",
+       "step": "g1-order-lengths-and-heights",
+       "step_title": "Order lengths and heights",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "problem": "Exit ticket 1"
+       }
+      },
+      {
+       "id": "STRAND_measurement_G1-rung-A-3",
+       "n": 9,
+       "ccss": [
+        "1.MD.B.3"
+       ],
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "half past 7; 7:30",
+       "accept": [
+        "half past 7; 7:30",
+        "half past 7, 7:30"
+       ],
+       "paper_answer": "half past 7; 7:30",
+       "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G1-rung-A-3.png",
+       "step": "g1-o-clock-and-half-past",
+       "step_title": "O'clock and half past",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Oclock_and_half_past",
+        "title": "O'clock and half past",
+        "url": "/lessons/g1-o-clock-and-half-past/",
+        "problem": "Exit ticket 2"
+       }
       }
      ]
     },
@@ -275,85 +471,102 @@
      "title": "Grade 2",
      "items": [
       {
-       "id": "MEA-G2-A1",
-       "n": 1,
+       "id": "STRAND_measurement_G2-rung-A-1",
+       "n": 10,
        "ccss": [
-        "2.MD.A.1"
+        "2.MD.A.1",
+        "2.MD.A.2"
        ],
-       "prompt": "Measure the crayon to the nearest centimeter.",
-       "form_prompt": "Measure the crayon to the nearest centimeter.",
-       "help": "The crayon starts at 0. Which centimeter mark is the end closest to?",
-       "kind": "measure",
+       "prompt": "Find the length of the red line.",
+       "form_prompt": "Find the length of the red line. ___ cm",
+       "form": "as on paper",
+       "help": "Say: \"Find the length of the red line.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "6 cm",
+       "answer": "6",
        "accept": [
-        "6 cm",
-        "6cm",
-        "6 centimeters",
-        "about 6 cm",
-        "about 6",
-        "6",
-        "six",
-        "six centimeters"
+        "6"
        ],
-       "read_aloud": "The crayon starts at 0. Which centimeter mark is the end closest to?",
-       "picture": "A crayon on a centimeter ruler from 0 to 8; the crayon starts at 0 and ends between 5 and 6, much closer to 6",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G2-A1.png",
-       "source_lesson": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit"
+       "paper_answer": "6 cm",
+       "read_aloud": "Say: \"Find the length of the red line.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G2-rung-A-1.png",
+       "step": "g2-measure-in-metres-and-centimetres",
+       "step_title": "Measure in meters and centimeters",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G2_Measure_in_metres_and_centimetres",
+        "title": "Measure in meters and centimeters",
+        "url": "/lessons/g2-measure-in-metres-and-centimetres/",
+        "problem": "You Do 1"
+       }
       },
       {
-       "id": "MEA-G2-A2",
-       "n": 2,
+       "id": "STRAND_measurement_G2-rung-A-2",
+       "n": 11,
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "How many cm longer is the red ribbon than the blue ribbon?",
-       "form_prompt": "How many cm longer is the red ribbon than the blue ribbon?",
-       "help": "The red ribbon is 63 centimeters. The blue ribbon is 38 centimeters. How many centimeters longer is the red ribbon?",
-       "kind": "measure",
+       "prompt": "The mat is 70 inches. The rug is 16 inches longer. Find the length of the rug.",
+       "form_prompt": "The mat is 70 inches. The rug is 16 inches longer. Find the length of the rug. 70 + / − 16 = ? ? = ___ in",
+       "form": "as on paper",
+       "help": "Say: \"The mat is 70 inches. The rug is 16 inches longer. Find the length of the rug.\" Point to the picture. Read the answer line: \"70 + / − 16 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "25 cm",
+       "answer": "86",
        "accept": [
-        "25 cm",
-        "25cm",
-        "25 centimeters",
-        "25",
-        "twenty-five",
-        "twenty five",
-        "twenty-five centimeters",
-        "twenty five centimeters"
+        "86"
        ],
-       "read_aloud": "The red ribbon is 63 centimeters. The blue ribbon is 38 centimeters. How many centimeters longer is the red ribbon?",
-       "picture": "A comparison bar model: a bar for the blue ribbon (38 cm) and a longer bar for the red ribbon (63 cm), both from one start line, the gap marked ?",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G2-A2.png",
-       "source_lesson": "g2-solve-longer-by-problems-using-bar-models"
+       "paper_answer": "70 + 16 = ?",
+       "read_aloud": "Say: \"The mat is 70 inches. The rug is 16 inches longer. Find the length of the rug.\" Point to the picture. Read the answer line: \"70 + / − 16 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G2-rung-A-2.png",
+       "step": "g2-solve-longer-by-problems-using-bar-models",
+       "step_title": "Solve 'longer by' problems using bar models",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G2_Solve_longer_by_problems_bar_models",
+        "title": "Solve 'longer by' problems using bar models",
+        "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
+        "problem": "Exit ticket 2"
+       }
       },
       {
-       "id": "MEA-G2-A3",
-       "n": 3,
+       "id": "STRAND_measurement_G2-rung-A-3",
+       "n": 12,
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "How much money is there?",
-       "form_prompt": "How much money is there?",
-       "help": "Here are 2 notes and 3 coins. How much money is there altogether, in riyals and dirhams?",
-       "kind": "money",
+       "prompt": "Complete the bar model. Write the total at the top.",
+       "form_prompt": "Complete the bar model. Write the total at the top. QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Complete the bar model. Write the total at the top.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
        "choices": [],
-       "answer": "6 QR 85 dh",
+       "answer": "7; 90",
        "accept": [
-        "6 QR 85 dh",
-        "6QR 85dh",
-        "6 QR and 85 dh",
-        "6 riyals 85 dirhams",
-        "6 riyals and 85 dirhams",
-        "six riyals and eighty-five dirhams",
-        "685 dh",
-        "685 dirhams"
+        "7; 90",
+        "7, 90"
        ],
-       "read_aloud": "Here are 2 notes and 3 coins. How much money is there altogether, in riyals and dirhams?",
-       "picture": "A 5 QR note, a 1 QR note, a 50 dh coin, a 25 dh coin and a 10 dh coin, each labeled with its value",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G2-A3.png",
-       "source_lesson": "g2-pounds-and-pence-us-dollars-cents"
+       "paper_answer": "QR 7 and 90 dh",
+       "read_aloud": "Say: \"Complete the bar model. Write the total at the top.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G2-rung-A-3.png",
+       "step": "g2-add-money-us-dollars-cents",
+       "step_title": "Add money (riyals and dirhams)",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G2_Add_money",
+        "title": "Add money (riyals and dirhams)",
+        "url": "/lessons/g2-add-money-us-dollars-cents/",
+        "problem": "You Do 4"
+       }
       }
      ]
     },
@@ -362,83 +575,101 @@
      "title": "Grade 3",
      "items": [
       {
-       "id": "MEA-G3-A1",
-       "n": 1,
+       "id": "STRAND_measurement_G3-rung-A-1",
+       "n": 13,
        "ccss": [
-        "3.MD.A.1"
+        "3.MD.C.7",
+        "3.MD.C.7.A"
        ],
-       "prompt": "Write the time on the clock.",
-       "form_prompt": "Write the time on the clock.",
-       "help": "Look at the clock. What time is it?",
-       "kind": "time",
+       "prompt": "Find the area.",
+       "form_prompt": "Find the area. Area = ___ square units",
+       "form": "as on paper",
+       "help": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "8:35",
+       "answer": "20",
        "accept": [
-        "8:35",
-        "8 35",
-        "eight thirty-five",
-        "eight thirty five",
-        "25 to 9",
-        "twenty-five to nine"
+        "20"
        ],
-       "read_aloud": "Look at the clock. What time is it?",
-       "picture": "A clock face with minute marks: the hour hand is between 8 and 9, the minute hand points to 7",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G3-A1.png",
-       "source_lesson": "g3-convert-between-analogue-and-digital-times"
+       "paper_answer": "20 square units",
+       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G3-rung-A-1.png",
+       "step": "g3-area-as-multiplication",
+       "step_title": "Area as multiplication",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G3_Area_as_multiplication",
+        "title": "Area as multiplication",
+        "url": "/lessons/g3-area-as-multiplication/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MEA-G3-A2",
-       "n": 2,
+       "id": "STRAND_measurement_G3-rung-A-2",
+       "n": 14,
        "ccss": [
-        "3.MD.A.1"
+        "3.MD.A.2"
        ],
-       "prompt": "Find the time 35 minutes after 2:45 p.m.",
-       "form_prompt": "Find the time 35 minutes after 2:45 p.m.",
-       "help": "It is 2:45 in the afternoon. What time is it 35 minutes later?",
-       "kind": "time",
+       "prompt": "Read the mass.",
+       "form_prompt": "Read the mass. ___ g",
+       "form": "as on paper",
+       "help": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "3:20 p.m.",
+       "answer": "150",
        "accept": [
-        "3:20 p.m.",
-        "3:20 pm",
-        "3:20pm",
-        "3:20 PM",
-        "3:20",
-        "3 20",
-        "twenty past 3",
-        "twenty past three"
+        "150"
        ],
-       "read_aloud": "It is 2:45 in the afternoon. What time is it 35 minutes later?",
-       "picture": "A time number line: 2:45 at the start, a jump of 15 minutes to 3:00, then a jump of 20 minutes to a blank end box",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G3-A2.png",
-       "source_lesson": "g3-convert-between-analogue-and-digital-times"
+       "paper_answer": "150 g",
+       "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G3-rung-A-2.png",
+       "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+       "step_title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MEA-G3-A3",
-       "n": 3,
+       "id": "STRAND_measurement_G3-rung-A-3",
+       "n": 15,
        "ccss": [
-        "3.MD.D.8"
+        "3.MD.B.4"
        ],
-       "prompt": "Find the perimeter of the rectangle.",
-       "form_prompt": "Find the perimeter of the rectangle.",
-       "help": "The rectangle is 8 centimeters long and 5 centimeters wide. What is the perimeter?",
-       "kind": "measure",
+       "prompt": "Measure the pencil to the nearest half inch.",
+       "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
+       "form": "as on paper",
+       "help": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "kind": "fraction",
        "choices": [],
-       "answer": "26 cm",
+       "answer": "3 1/2",
        "accept": [
-        "26 cm",
-        "26cm",
-        "26 centimeters",
-        "26",
-        "twenty-six",
-        "twenty six",
-        "twenty-six centimeters",
-        "twenty six centimeters"
+        "3 1/2"
        ],
-       "read_aloud": "The rectangle is 8 centimeters long and 5 centimeters wide. What is the perimeter?",
-       "picture": "A rectangle with sides labeled 8 cm and 5 cm",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G3-A3.png",
-       "source_lesson": "g3-perimeter-of-a-rectangle"
+       "paper_answer": "3 1/2 inches",
+       "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G3-rung-A-3.png",
+       "step": "g3-measure-to-the-half-and-quarter-inch",
+       "step_title": "Measure to the half and quarter inch",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G3_Measure_to_the_half_and_quarter_inch",
+        "title": "Measure to the half and quarter inch",
+        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
+        "problem": "Exit ticket 1"
+       }
       }
      ]
     },
@@ -447,93 +678,102 @@
      "title": "Grade 4",
      "items": [
       {
-       "id": "MEA-G4-A1",
-       "n": 1,
+       "id": "STRAND_measurement_G4-rung-A-1",
+       "n": 16,
        "ccss": [
         "4.MD.A.3"
        ],
-       "prompt": "Find the area of the shaded rectangle.",
-       "form_prompt": "Find the area of the shaded rectangle.",
-       "help": "Each square is 1 square centimeter. What is the area of the shaded rectangle?",
-       "kind": "measure",
+       "prompt": "Find the area of the rectangle.",
+       "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
        "choices": [],
-       "answer": "20 cm²",
+       "answer": "5; 4; 20; 20",
        "accept": [
-        "20 cm²",
-        "20 cm2",
-        "20 sq cm",
-        "20 square cm",
-        "20 square centimeters",
-        "20cm²",
-        "20cm2",
-        "20 squares",
-        "20",
-        "twenty",
-        "twenty square centimeters"
+        "5; 4; 20; 20",
+        "5, 4, 20, 20"
        ],
-       "read_aloud": "Each square is 1 square centimeter. What is the area of the shaded rectangle?",
-       "picture": "A grid of 1 cm squares with a shaded rectangle 5 squares long and 4 squares wide",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G4-A1.png",
-       "source_lesson": "g4-area-of-rectangles"
+       "paper_answer": "20 square cm",
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G4-rung-A-1.png",
+       "step": "g4-area-of-rectangles",
+       "step_title": "Area of rectangles",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MEA-G4-A2",
-       "n": 2,
+       "id": "STRAND_measurement_G4-rung-A-2",
+       "n": 17,
        "ccss": [
         "4.MD.A.1"
        ],
-       "prompt": "Convert 3 kg 450 g to grams.",
-       "form_prompt": "Convert 3 kg 450 g to grams.",
-       "help": "1 kilogram is 1,000 grams. Write 3 kilograms 450 grams in grams.",
-       "kind": "measure",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 5 kg = ___ g",
+       "form": "as on paper",
+       "help": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "3,450 g",
+       "answer": "5,000",
        "accept": [
-        "3,450 g",
-        "3,450g",
-        "3450 g",
-        "3450g",
-        "3,450 grams",
-        "3450 grams",
-        "3,450",
-        "3450",
-        "three thousand four hundred fifty",
-        "three thousand four hundred fifty grams"
+        "5,000",
+        "5000"
        ],
-       "read_aloud": "1 kilogram is 1,000 grams. Write 3 kilograms 450 grams in grams.",
-       "picture": "A bar split into 4 parts: 1,000 g, 1,000 g, 1,000 g and 450 g, with the whole labeled 3 kg 450 g",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G4-A2.png",
-       "source_lesson": "g4-kilograms-and-kilometres"
+       "paper_answer": "5,000 g",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G4-rung-A-2.png",
+       "step": "g4-kilograms-and-kilometres",
+       "step_title": "Kilograms and kilometers",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G4_Kilograms_and_kilometres",
+        "title": "Kilograms and kilometers",
+        "url": "/lessons/g4-kilograms-and-kilometres/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MEA-G4-A3",
-       "n": 3,
+       "id": "STRAND_measurement_G4-rung-A-3",
+       "n": 18,
        "ccss": [
-        "4.MD.A.3"
+        "4.MD.A.2"
        ],
-       "prompt": "Find the area of the shape.",
-       "form_prompt": "Find the area of the shape.",
-       "help": "The dashed line splits the shape into rectangle A and rectangle B. What is the area of the whole shape?",
-       "kind": "measure",
+       "prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples.",
+       "form_prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples. ___ g",
+       "form": "as on paper",
+       "help": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "39 cm²",
+       "answer": "600",
        "accept": [
-        "39 cm²",
-        "39 cm2",
-        "39 sq cm",
-        "39 square cm",
-        "39 square centimeters",
-        "39cm²",
-        "39cm2",
-        "39",
-        "thirty-nine",
-        "thirty nine",
-        "thirty-nine square centimeters"
+        "600"
        ],
-       "read_aloud": "The dashed line splits the shape into rectangle A and rectangle B. What is the area of the whole shape?",
-       "picture": "An L-shape with all 6 sides labeled (going round: 3 cm, 4 cm, 6 cm, 3 cm, 9 cm, 7 cm); a dashed line splits it into rectangle A (3 cm by 7 cm) and rectangle B (6 cm by 3 cm)",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G4-A3.png",
-       "source_lesson": "g4-area-of-compound-shapes"
+       "paper_answer": "600 g",
+       "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G4-rung-A-3.png",
+       "step": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+       "step_title": "Measurement word problems: distance, time, mass, money and capacity",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G4_Measurement_word_problems",
+        "title": "Measurement word problems: distance, time, mass, money and capacity",
+        "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+        "problem": "You Do 2"
+       }
       }
      ]
     },
@@ -542,90 +782,105 @@
      "title": "Grade 5",
      "items": [
       {
-       "id": "MEA-G5-A1",
-       "n": 1,
+       "id": "STRAND_measurement_G5-rung-A-1",
+       "n": 19,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "prompt": "Which is greater: 15 cm or 1.5 m? Show how you know.",
+       "form_prompt": "Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Which is greater: 15 cm or 1.5 m? Show how you know.\" Read the answer line: \"1.5 m = blank cm blank is greater.\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "150; . 1.5 m",
+       "accept": [
+        "150; . 1.5 m",
+        "150, . 1.5 m"
+       ],
+       "paper_answer": "1.5 m = 150 cm",
+       "read_aloud": "Say: \"Which is greater: 15 cm or 1.5 m? Show how you know.\" Read the answer line: \"1.5 m = blank cm blank is greater.\". Do not read out numbers that are only in the picture.",
+       "scoring": "teacher",
+       "picture": false,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G5-rung-A-1.png",
+       "step": "g5-convert-metric-measures",
+       "step_title": "Convert metric measures",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G5_Convert_metric_measures",
+        "title": "Convert metric measures",
+        "url": "/lessons/g5-convert-metric-measures/",
+        "problem": "Exit ticket 2"
+       }
+      },
+      {
+       "id": "STRAND_measurement_G5-rung-A-2",
+       "n": 20,
        "ccss": [
         "5.MD.C.3",
         "5.MD.C.4"
        ],
-       "prompt": "Count the cubes in the prism.",
-       "form_prompt": "Count the cubes in the prism.",
-       "help": "Look at the prism and its layers. How many cubes make the prism?",
+       "prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume.",
+       "form_prompt": "Each cube is 1 cm³. 1 cube is hidden. Find the volume. ___ cm³",
+       "form": "as on paper",
+       "help": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "16",
+       "answer": "7",
        "accept": [
-        "16",
-        "16 cubes",
-        "16cubes",
-        "16 cubic units",
-        "16 cm³",
-        "sixteen",
-        "sixteen cubes",
-        "sixteen cubic units"
+        "7"
        ],
-       "read_aloud": "Look at the prism and its layers. How many cubes make the prism?",
-       "picture": "A rectangular prism built from unit cubes, 4 long, 2 wide and 2 high, shown next to its 2 layers set apart so every cube can be seen",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G5-A1.png",
-       "source_lesson": "g5-volume-counting-cubes"
+       "paper_answer": "7 cm³",
+       "read_aloud": "Say: \"Each cube is 1 cm³. 1 cube is hidden. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G5-rung-A-2.png",
+       "step": "g5-volume-counting-cubes",
+       "step_title": "Volume - counting cubes",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G5_Volume_counting_cubes",
+        "title": "Volume - counting cubes",
+        "url": "/lessons/g5-volume-counting-cubes/",
+        "problem": "Exit ticket 2"
+       }
       },
       {
-       "id": "MEA-G5-A2",
-       "n": 2,
+       "id": "STRAND_measurement_G5-rung-A-3",
+       "n": 21,
        "ccss": [
         "5.MD.C.5",
-        "5.MD.C.5.A",
-        "5.MD.C.5.B"
+        "5.MD.C.5.C"
        ],
-       "prompt": "Find the volume of the prism.",
-       "form_prompt": "Find the volume of the prism.",
-       "help": "The prism is 7 centimeters long, 2 centimeters wide and 3 centimeters high. What is the volume?",
-       "kind": "measure",
+       "prompt": "Find the volume of the solid.",
+       "form_prompt": "Find the volume of the solid.",
+       "form": "as on paper",
+       "help": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "kind": "text",
        "choices": [],
-       "answer": "42 cm³",
+       "answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
        "accept": [
-        "42 cm³",
-        "42 cm3",
-        "42 cubic cm",
-        "42 cubic centimeters",
-        "42cm³",
-        "42cm3",
-        "42",
-        "forty-two",
-        "forty two",
-        "forty-two cubic centimeters"
+        "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
+        "A: 3 × 2 × 4 = 24 cm³, B: 2 × 2 × 2 = 8 cm³, Total: 32 cm³",
+        "a: 3 × 2 × 4 = 24 cm³; b: 2 × 2 × 2 = 8 cm³; total: 32 cm³"
        ],
-       "read_aloud": "The prism is 7 centimeters long, 2 centimeters wide and 3 centimeters high. What is the volume?",
-       "picture": "A rectangular prism with edges labeled 7 cm, 2 cm and 3 cm",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G5-A2.png",
-       "source_lesson": "g5-volume-of-a-cuboid"
-      },
-      {
-       "id": "MEA-G5-A3",
-       "n": 3,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "Convert 3,600 m to kilometers.",
-       "form_prompt": "Convert 3,600 m to kilometers.",
-       "help": "1 kilometer is 1,000 meters. Write 3,600 meters in kilometers.",
-       "kind": "measure",
-       "choices": [],
-       "answer": "3.6 km",
-       "accept": [
-        "3.6 km",
-        "3.6km",
-        "3.6 kilometers",
-        "3.60 km",
-        "3.6",
-        "3.60",
-        "3 and 6 tenths km",
-        "three and six tenths kilometers"
-       ],
-       "read_aloud": "1 kilometer is 1,000 meters. Write 3,600 meters in kilometers.",
-       "picture": "A conversion ladder: km, m, cm, mm from top to bottom, with × 1,000, × 100, × 10 going down and ÷ going up",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G5-A3.png",
-       "source_lesson": "g5-convert-metric-measures"
+       "paper_answer": "A: 3 × 2 × 4 = 24 cm³; B: 2 × 2 × 2 = 8 cm³; Total: 32 cm³",
+       "read_aloud": "Say: \"Find the volume of the solid.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G5-rung-A-3.png",
+       "step": "g5-volume-of-composite-solids",
+       "step_title": "Volume of composite solids",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G5_Volume_of_composite_solids",
+        "title": "Volume of composite solids",
+        "url": "/lessons/g5-volume-of-composite-solids/",
+        "problem": "Exit ticket 1"
+       }
       }
      ]
     }
@@ -639,77 +894,100 @@
      "title": "PK4",
      "items": [
       {
-       "id": "MEA-PK-B1",
+       "id": "STRAND_measurement_PK-rung-B-1",
        "n": 1,
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Choose the smaller camel.",
-       "form_prompt": "Choose the smaller camel.",
-       "help": "Look at the camels. Which camel is smaller? A or B?",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B"
-       ],
-       "answer": "B",
+       "prompt": "Circle the big ball.",
+       "form_prompt": "Circle the big ball. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Circle the big ball.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "B",
-        "b"
+        "1"
        ],
-       "read_aloud": "Look at the camels. Which camel is smaller? A or B?",
-       "picture": "Two camels side by side on the same line: camel A is big, camel B is small",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-PK-B1.png",
-       "source_lesson": "pk-compare-size"
+       "paper_answer": "the big ball",
+       "read_aloud": "Say: \"Circle the big ball.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_PK-rung-B-1.png",
+       "step": "pk-compare-size",
+       "step_title": "Compare size",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "PK_Compare_size",
+        "title": "Compare size",
+        "url": "/lessons/pk-compare-size/",
+        "problem": "You Do 1"
+       }
       },
       {
-       "id": "MEA-PK-B2",
+       "id": "STRAND_measurement_PK-rung-B-2",
        "n": 2,
        "ccss": [
-        "K.MD.A.2"
+        "K.MD.A.1"
        ],
-       "prompt": "Choose the lighter one.",
-       "form_prompt": "Choose the lighter one.",
-       "help": "Look at the balance. Which is lighter, the feather or the book?",
-       "kind": "choice",
-       "choices": [
-        "Feather",
-        "Book"
-       ],
-       "answer": "Feather",
+       "prompt": "Color the water. Fill the glass to the top.",
+       "form_prompt": "Color the water. Fill the glass to the top. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "help": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
+       "choices": [],
+       "answer": "right",
        "accept": [
-        "Feather",
-        "feather"
+        "right"
        ],
-       "read_aloud": "Look at the balance. Which is lighter, the feather or the book?",
-       "picture": "A balance scale: a feather on the left pan that is up high, a book on the right pan that hangs low",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-PK-B2.png",
-       "source_lesson": "pk-compare-mass"
+       "paper_answer": "the glass colored blue right to the top",
+       "read_aloud": "Say: \"Color the water. Fill the glass to the top.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_PK-rung-B-2.png",
+       "step": "pk-explore-capacity",
+       "step_title": "Explore capacity",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "PK_Explore_capacity",
+        "title": "Explore capacity",
+        "url": "/lessons/pk-explore-capacity/",
+        "problem": "You Do 1"
+       }
       },
       {
-       "id": "MEA-PK-B3",
+       "id": "STRAND_measurement_PK-rung-B-3",
        "n": 3,
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Choose the tallest tower.",
-       "form_prompt": "Choose the tallest tower.",
-       "help": "Look at the towers. Which tower is the tallest? A, B or C?",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B",
-        "C"
-       ],
-       "answer": "C",
+       "prompt": "Circle the shorter tower.",
+       "form_prompt": "Circle the shorter tower. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "C",
-        "c"
+        "1"
        ],
-       "read_aloud": "Look at the towers. Which tower is the tallest? A, B or C?",
-       "picture": "Three cube towers standing on the same line: A is 5 cubes, B is 3 cubes, C is 8 cubes",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-PK-B3.png",
-       "source_lesson": "pk-compare-height"
+       "paper_answer": "the blue tower",
+       "read_aloud": "Say: \"Circle the shorter tower.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_PK-rung-B-3.png",
+       "step": "pk-compare-height",
+       "step_title": "Compare height",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "PK_Compare_height",
+        "title": "Compare height",
+        "url": "/lessons/pk-compare-height/",
+        "problem": "You Do 2"
+       }
       }
      ]
     },
@@ -718,79 +996,101 @@
      "title": "Kindergarten",
      "items": [
       {
-       "id": "MEA-K-B1",
-       "n": 1,
+       "id": "STRAND_measurement_K-rung-B-1",
+       "n": 4,
        "ccss": [
-        "K.MD.A.2"
+        "K.MD.B.3",
+        "K.CC.B.5"
        ],
-       "prompt": "How many cubes balance the car?",
-       "form_prompt": "How many cubes balance the car?",
-       "help": "The car and the cubes balance. How many cubes balance the car?",
-       "kind": "measure",
+       "prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total.",
+       "form": "as on paper",
+       "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
        "choices": [],
-       "answer": "9",
+       "answer": "balls 5, bears 2, total 7",
        "accept": [
-        "9",
-        "9 cubes",
-        "9cubes",
-        "nine",
-        "nine cubes"
+        "balls 5, bears 2, total 7"
        ],
-       "read_aloud": "The car and the cubes balance. How many cubes balance the car?",
-       "picture": "A level seesaw scale: a toy car on the left, 9 cubes on the right (a column of 5 and a column of 4)",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-K-B1.png",
-       "source_lesson": "k-compare-mass"
+       "paper_answer": "balls 5, bears 2, total 7",
+       "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_K-rung-B-1.png",
+       "step": "k-sort-into-categories-count-each-group-and-find-the-total",
+       "step_title": "Sort into categories, count each group and find the total",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "K_Sort_count_find_total",
+        "title": "Sort into categories, count each group and find the total",
+        "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MEA-K-B2",
-       "n": 2,
-       "ccss": [
-        "K.MD.A.1",
-        "K.MD.A.2"
-       ],
-       "prompt": "Choose the longer cube train.",
-       "form_prompt": "Choose the longer cube train.",
-       "help": "Both trains start at the line. Which train is longer, A or B?",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B"
-       ],
-       "answer": "A",
-       "accept": [
-        "A",
-        "a"
-       ],
-       "read_aloud": "Both trains start at the line. Which train is longer, A or B?",
-       "picture": "Two cube trains lying flat, both starting at the same start line: train A is 9 cubes, train B is 6 cubes",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-K-B2.png",
-       "source_lesson": "k-compare-lengths-and-heights"
-      },
-      {
-       "id": "MEA-K-B3",
-       "n": 3,
+       "id": "STRAND_measurement_K-rung-B-2",
+       "n": 5,
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Circle the container with the greater capacity.",
-       "form_prompt": "Choose the container with the greater capacity.",
-       "help": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
-       "kind": "choice",
-       "choices": [
-        "A",
-        "B"
-       ],
-       "answer": "A",
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes. ___ cubes",
+       "form": "as on paper",
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
        "accept": [
-        "A",
-        "a",
-        "the pot",
-        "pot"
+        "6"
        ],
-       "read_aloud": "Look at A and B. Count the cups each one holds. Circle the container with the greater capacity.",
-       "picture": "holds_row([('pot', 5, 'A'), ('glass', 2, 'B')]): a pot (5 cups) and a glass (2 cups), letters A and B",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-K-B3.png",
-       "source_lesson": "k-compare-capacity"
+       "paper_answer": "6",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_K-rung-B-2.png",
+       "step": "k-compare-mass",
+       "step_title": "Compare mass",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "K_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/k-compare-mass/",
+        "problem": "You Do 3"
+       }
+      },
+      {
+       "id": "STRAND_measurement_K-rung-B-3",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Count the cups. Write <, > or =.",
+       "form_prompt": "Count the cups. Write <, > or =. 4 ___ 4",
+       "form": "as on paper",
+       "help": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 4\". The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
+       "choices": [],
+       "answer": "=",
+       "accept": [
+        "="
+       ],
+       "paper_answer": "=",
+       "read_aloud": "Say: \"Count the cups. Write <, > or =.\" Point to the picture. Read the answer line: \"4 blank 4\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_K-rung-B-3.png",
+       "step": "k-compare-capacity",
+       "step_title": "Compare capacity",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "K_Compare_capacity",
+        "title": "Compare capacity",
+        "url": "/lessons/k-compare-capacity/",
+        "problem": "You Do 4"
+       }
       }
      ]
     },
@@ -799,79 +1099,105 @@
      "title": "Grade 1",
      "items": [
       {
-       "id": "MEA-G1-B1",
-       "n": 1,
+       "id": "STRAND_measurement_G1-rung-B-1",
+       "n": 7,
        "ccss": [
-        "1.MD.A.2"
+        "1.MD.A.2",
+        "1.MD.A.1"
        ],
-       "prompt": "How long is the crayon?",
-       "form_prompt": "How long is the crayon?",
-       "help": "Look at the ruler. How long is the crayon in centimeters?",
+       "prompt": "How many cubes long is the marker?",
+       "form_prompt": "How many cubes long is the marker?",
+       "form": "as on paper",
+       "help": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
        "kind": "measure",
        "choices": [],
-       "answer": "8 cm",
+       "answer": "7 cubes",
        "accept": [
-        "8 cm",
-        "8cm",
-        "8 centimeters",
-        "8",
-        "eight",
-        "eight centimeters"
+        "7 cubes",
+        "7"
        ],
-       "read_aloud": "Look at the ruler. How long is the crayon in centimeters?",
-       "picture": "A crayon lying on a centimeter ruler; the crayon starts at 0 and ends at 8",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G1-B1.png",
-       "source_lesson": "g1-compare-lengths-and-heights"
+       "paper_answer": "7 cubes",
+       "read_aloud": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G1-rung-B-1.png",
+       "step": "g1-measure-in-centimetres",
+       "step_title": "Measure length with cubes",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Measure_in_centimetres",
+        "title": "Measure length with cubes",
+        "url": "/lessons/g1-measure-in-centimetres/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MEA-G1-B2",
-       "n": 2,
-       "ccss": [
-        "1.MD.B.3"
-       ],
-       "prompt": "Write the time on the clock.",
-       "form_prompt": "Write the time on the clock.",
-       "help": "Look at the clock. What time is it?",
-       "kind": "time",
-       "choices": [],
-       "answer": "7:30",
-       "accept": [
-        "7:30",
-        "7 30",
-        "seven thirty",
-        "half past 7",
-        "half past seven"
-       ],
-       "read_aloud": "Look at the clock. What time is it?",
-       "picture": "A clock face: the hour hand is halfway between 7 and 8, the minute hand points to 6",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G1-B2.png",
-       "source_lesson": "g1-o-clock-and-half-past"
-      },
-      {
-       "id": "MEA-G1-B3",
-       "n": 3,
+       "id": "STRAND_measurement_G1-rung-B-2",
+       "n": 8,
        "ccss": [
         "1.MD.A.1"
        ],
-       "prompt": "Order the towers, starting with the tallest.",
-       "form_prompt": "Order the towers, starting with the tallest.",
-       "help": "Look at towers A, B and C. Write the letters in order. Start with the tallest.",
+       "prompt": "Order the lines from shortest to longest. Write the letters.",
+       "form_prompt": "Order the lines from shortest to longest. Write the letters. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Order the lines from shortest to longest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
        "kind": "text",
        "choices": [],
-       "answer": "A, C, B",
+       "answer": "A; C; B",
        "accept": [
+        "A; C; B",
         "A, C, B",
-        "A C B",
-        "ACB",
-        "A,C,B",
-        "a, c, b",
-        "a c b",
-        "acb"
+        "a; c; b"
        ],
-       "read_aloud": "Look at towers A, B and C. Write the letters in order. Start with the tallest.",
-       "picture": "towers([8, 4, 6]): three cube towers A, B and C on one line (8, 4 and 6 cubes); 3 letter boxes",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G1-B3.png",
-       "source_lesson": "g1-order-lengths-and-heights"
+       "paper_answer": "A, C, B",
+       "read_aloud": "Say: \"Order the lines from shortest to longest. Write the letters.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G1-rung-B-2.png",
+       "step": "g1-order-lengths-and-heights",
+       "step_title": "Order lengths and heights",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G1_Order_lengths_and_heights",
+        "title": "Order lengths and heights",
+        "url": "/lessons/g1-order-lengths-and-heights/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_measurement_G1-rung-B-3",
+       "n": 9,
+       "ccss": [
+        "1.MD.B.3"
+       ],
+       "prompt": "Write the time.",
+       "form_prompt": "Write the time. It is half past (a) ___ . (b) ___ : (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "half past 9; 9:30",
+       "accept": [
+        "half past 9; 9:30",
+        "half past 9, 9:30"
+       ],
+       "paper_answer": "half past 9; 9:30",
+       "read_aloud": "Say: \"Write the time.\" Point to the picture. Read the answer line: \"It is half past blank . blank : blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G1-rung-B-3.png",
+       "step": "g1-o-clock-and-half-past",
+       "step_title": "O'clock and half past",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Oclock_and_half_past",
+        "title": "O'clock and half past",
+        "url": "/lessons/g1-o-clock-and-half-past/",
+        "problem": "Exit ticket 2"
+       }
       }
      ]
     },
@@ -880,85 +1206,102 @@
      "title": "Grade 2",
      "items": [
       {
-       "id": "MEA-G2-B1",
-       "n": 1,
+       "id": "STRAND_measurement_G2-rung-B-1",
+       "n": 10,
        "ccss": [
-        "2.MD.A.1"
+        "2.MD.A.1",
+        "2.MD.A.2"
        ],
-       "prompt": "Measure the crayon to the nearest centimeter.",
-       "form_prompt": "Measure the crayon to the nearest centimeter.",
-       "help": "The crayon starts at 0. Which centimeter mark is the end closest to?",
-       "kind": "measure",
+       "prompt": "Find the length of the red line.",
+       "form_prompt": "Find the length of the red line. ___ cm",
+       "form": "as on paper",
+       "help": "Say: \"Find the length of the red line.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "8 cm",
+       "answer": "4",
        "accept": [
-        "8 cm",
-        "8cm",
-        "8 centimeters",
-        "about 8 cm",
-        "about 8",
-        "8",
-        "eight",
-        "eight centimeters"
+        "4"
        ],
-       "read_aloud": "The crayon starts at 0. Which centimeter mark is the end closest to?",
-       "picture": "A crayon on a centimeter ruler from 0 to 10; the crayon starts at 0 and ends between 8 and 9, closer to 8",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G2-B1.png",
-       "source_lesson": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit"
+       "paper_answer": "4 cm",
+       "read_aloud": "Say: \"Find the length of the red line.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G2-rung-B-1.png",
+       "step": "g2-measure-in-metres-and-centimetres",
+       "step_title": "Measure in meters and centimeters",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G2_Measure_in_metres_and_centimetres",
+        "title": "Measure in meters and centimeters",
+        "url": "/lessons/g2-measure-in-metres-and-centimetres/",
+        "problem": "You Do 1"
+       }
       },
       {
-       "id": "MEA-G2-B2",
-       "n": 2,
+       "id": "STRAND_measurement_G2-rung-B-2",
+       "n": 11,
        "ccss": [
         "2.MD.B.5"
        ],
-       "prompt": "How many cm shorter is Hamad's ribbon than Mariam's ribbon?",
-       "form_prompt": "How many cm shorter is Hamad's ribbon than Mariam's ribbon?",
-       "help": "Hamad's ribbon is 45 centimeters. Mariam's ribbon is 82 centimeters. How many centimeters shorter is Hamad's ribbon?",
-       "kind": "measure",
+       "prompt": "The mat is 60 inches. The rug is 16 inches longer. Find the length of the rug.",
+       "form_prompt": "The mat is 60 inches. The rug is 16 inches longer. Find the length of the rug. 60 + / − 16 = ? ? = ___ in",
+       "form": "as on paper",
+       "help": "Say: \"The mat is 60 inches. The rug is 16 inches longer. Find the length of the rug.\" Point to the picture. Read the answer line: \"60 + / − 16 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "37 cm",
+       "answer": "76",
        "accept": [
-        "37 cm",
-        "37cm",
-        "37 centimeters",
-        "37",
-        "thirty-seven",
-        "thirty seven",
-        "thirty-seven centimeters",
-        "thirty seven centimeters"
+        "76"
        ],
-       "read_aloud": "Hamad's ribbon is 45 centimeters. Mariam's ribbon is 82 centimeters. How many centimeters shorter is Hamad's ribbon?",
-       "picture": "A comparison bar model: a bar for Hamad's ribbon (45 cm) and a longer bar for Mariam's ribbon (82 cm), both from one start line, the gap marked ?",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G2-B2.png",
-       "source_lesson": "g2-solve-shorter-by-problems-using-bar-models"
+       "paper_answer": "60 + 16 = ?",
+       "read_aloud": "Say: \"The mat is 60 inches. The rug is 16 inches longer. Find the length of the rug.\" Point to the picture. Read the answer line: \"60 + / − 16 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G2-rung-B-2.png",
+       "step": "g2-solve-longer-by-problems-using-bar-models",
+       "step_title": "Solve 'longer by' problems using bar models",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G2_Solve_longer_by_problems_bar_models",
+        "title": "Solve 'longer by' problems using bar models",
+        "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
+        "problem": "Exit ticket 2"
+       }
       },
       {
-       "id": "MEA-G2-B3",
-       "n": 3,
+       "id": "STRAND_measurement_G2-rung-B-3",
+       "n": 12,
        "ccss": [
         "2.MD.C.8"
        ],
-       "prompt": "How much money is there?",
-       "form_prompt": "How much money is there?",
-       "help": "Here are 3 notes and 3 coins. How much money is there altogether, in riyals and dirhams?",
-       "kind": "money",
+       "prompt": "Complete the bar model. Write the total at the top.",
+       "form_prompt": "Complete the bar model. Write the total at the top. QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Complete the bar model. Write the total at the top.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
        "choices": [],
-       "answer": "12 QR 55 dh",
+       "answer": "8; 90",
        "accept": [
-        "12 QR 55 dh",
-        "12QR 55dh",
-        "12 QR and 55 dh",
-        "12 riyals 55 dirhams",
-        "12 riyals and 55 dirhams",
-        "twelve riyals and fifty-five dirhams",
-        "1255 dh",
-        "1255 dirhams"
+        "8; 90",
+        "8, 90"
        ],
-       "read_aloud": "Here are 3 notes and 3 coins. How much money is there altogether, in riyals and dirhams?",
-       "picture": "A 10 QR note, two 1 QR notes, two 25 dh coins and a 5 dh coin, each labeled with its value",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G2-B3.png",
-       "source_lesson": "g2-pounds-and-pence-us-dollars-cents"
+       "paper_answer": "QR 8 and 90 dh",
+       "read_aloud": "Say: \"Complete the bar model. Write the total at the top.\" Point to the picture. Read the answer line: \"QR blank and blank dh\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G2-rung-B-3.png",
+       "step": "g2-add-money-us-dollars-cents",
+       "step_title": "Add money (riyals and dirhams)",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G2_Add_money",
+        "title": "Add money (riyals and dirhams)",
+        "url": "/lessons/g2-add-money-us-dollars-cents/",
+        "problem": "You Do 4"
+       }
       }
      ]
     },
@@ -967,82 +1310,101 @@
      "title": "Grade 3",
      "items": [
       {
-       "id": "MEA-G3-B1",
-       "n": 1,
+       "id": "STRAND_measurement_G3-rung-B-1",
+       "n": 13,
        "ccss": [
-        "3.MD.A.1"
+        "3.MD.C.7",
+        "3.MD.C.7.A"
        ],
-       "prompt": "Write the time on the clock.",
-       "form_prompt": "Write the time on the clock.",
-       "help": "Look at the clock. What time is it?",
-       "kind": "time",
+       "prompt": "Find the area.",
+       "form_prompt": "Find the area. Area = ___ square units",
+       "form": "as on paper",
+       "help": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "11:50",
+       "answer": "42",
        "accept": [
-        "11:50",
-        "11 50",
-        "eleven fifty",
-        "10 to 12",
-        "ten to twelve"
+        "42"
        ],
-       "read_aloud": "Look at the clock. What time is it?",
-       "picture": "A clock face with minute marks: the hour hand is almost at 12, the minute hand points to 10",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G3-B1.png",
-       "source_lesson": "g3-convert-between-analogue-and-digital-times"
+       "paper_answer": "42 square units",
+       "read_aloud": "Say: \"Find the area.\" Point to the picture. Read the answer line: \"Area = blank square units\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G3-rung-B-1.png",
+       "step": "g3-area-as-multiplication",
+       "step_title": "Area as multiplication",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G3_Area_as_multiplication",
+        "title": "Area as multiplication",
+        "url": "/lessons/g3-area-as-multiplication/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MEA-G3-B2",
-       "n": 2,
+       "id": "STRAND_measurement_G3-rung-B-2",
+       "n": 14,
        "ccss": [
-        "3.MD.A.1"
+        "3.MD.A.2"
        ],
-       "prompt": "Find the time 40 minutes after 4:35 p.m.",
-       "form_prompt": "Find the time 40 minutes after 4:35 p.m.",
-       "help": "It is 4:35 in the afternoon. What time is it 40 minutes later?",
-       "kind": "time",
+       "prompt": "Read the mass.",
+       "form_prompt": "Read the mass. ___ g",
+       "form": "as on paper",
+       "help": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "5:15 p.m.",
+       "answer": "250",
        "accept": [
-        "5:15 p.m.",
-        "5:15 pm",
-        "5:15pm",
-        "5:15 PM",
-        "5:15",
-        "5 15",
-        "quarter past 5",
-        "quarter past five"
+        "250"
        ],
-       "read_aloud": "It is 4:35 in the afternoon. What time is it 40 minutes later?",
-       "picture": "A time number line: 4:35 at the start, a jump of 25 minutes to 5:00, then a jump of 15 minutes to a blank end box",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G3-B2.png",
-       "source_lesson": "g3-convert-between-analogue-and-digital-times"
+       "paper_answer": "250 g",
+       "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G3-rung-B-2.png",
+       "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+       "step_title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+        "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+        "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MEA-G3-B3",
-       "n": 3,
+       "id": "STRAND_measurement_G3-rung-B-3",
+       "n": 15,
        "ccss": [
-        "3.MD.D.8"
+        "3.MD.B.4"
        ],
-       "prompt": "Find the perimeter of the rectangle.",
-       "form_prompt": "Find the perimeter of the rectangle.",
-       "help": "The rectangle is 12 centimeters long and 5 centimeters wide. What is the perimeter?",
-       "kind": "measure",
+       "prompt": "Measure the pencil to the nearest half inch.",
+       "form_prompt": "Measure the pencil to the nearest half inch. ___ inches",
+       "form": "as on paper",
+       "help": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "kind": "fraction",
        "choices": [],
-       "answer": "34 cm",
+       "answer": "7 1/2",
        "accept": [
-        "34 cm",
-        "34cm",
-        "34 centimeters",
-        "34",
-        "thirty-four",
-        "thirty four",
-        "thirty-four centimeters",
-        "thirty four centimeters"
+        "7 1/2"
        ],
-       "read_aloud": "The rectangle is 12 centimeters long and 5 centimeters wide. What is the perimeter?",
-       "picture": "A rectangle with sides labeled 12 cm and 5 cm",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G3-B3.png",
-       "source_lesson": "g3-perimeter-of-a-rectangle"
+       "paper_answer": "7 1/2 inches",
+       "read_aloud": "Say: \"Measure the pencil to the nearest half inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G3-rung-B-3.png",
+       "step": "g3-measure-to-the-half-and-quarter-inch",
+       "step_title": "Measure to the half and quarter inch",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G3_Measure_to_the_half_and_quarter_inch",
+        "title": "Measure to the half and quarter inch",
+        "url": "/lessons/g3-measure-to-the-half-and-quarter-inch/",
+        "problem": "Exit ticket 1"
+       }
       }
      ]
     },
@@ -1051,96 +1413,101 @@
      "title": "Grade 4",
      "items": [
       {
-       "id": "MEA-G4-B1",
-       "n": 1,
+       "id": "STRAND_measurement_G4-rung-B-1",
+       "n": 16,
        "ccss": [
         "4.MD.A.3"
        ],
-       "prompt": "Find the area of the shaded rectangle.",
-       "form_prompt": "Find the area of the shaded rectangle.",
-       "help": "Each square is 1 square centimeter. What is the area of the shaded rectangle?",
-       "kind": "measure",
+       "prompt": "Find the area of the rectangle.",
+       "form_prompt": "Find the area of the rectangle. (a) ___ × (b) ___ = (c) ___ Area = (d) ___ square cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
        "choices": [],
-       "answer": "21 cm²",
+       "answer": "6; 5; 30; 30",
        "accept": [
-        "21 cm²",
-        "21 cm2",
-        "21 sq cm",
-        "21 square cm",
-        "21 square centimeters",
-        "21cm²",
-        "21cm2",
-        "21 squares",
-        "21",
-        "twenty-one",
-        "twenty one",
-        "twenty-one square centimeters"
+        "6; 5; 30; 30",
+        "6, 5, 30, 30"
        ],
-       "read_aloud": "Each square is 1 square centimeter. What is the area of the shaded rectangle?",
-       "picture": "A grid of 1 cm squares with a shaded rectangle 7 squares long and 3 squares wide",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G4-B1.png",
-       "source_lesson": "g4-area-of-rectangles"
+       "paper_answer": "30 square cm",
+       "read_aloud": "Say: \"Find the area of the rectangle.\" Point to the picture. Read the answer line: \"blank × blank = blank Area = blank square cm\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G4-rung-B-1.png",
+       "step": "g4-area-of-rectangles",
+       "step_title": "Area of rectangles",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G4_Area_of_rectangles",
+        "title": "Area of rectangles",
+        "url": "/lessons/g4-area-of-rectangles/",
+        "problem": "Exit ticket 1"
+       }
       },
       {
-       "id": "MEA-G4-B2",
-       "n": 2,
+       "id": "STRAND_measurement_G4-rung-B-2",
+       "n": 17,
        "ccss": [
         "4.MD.A.1"
        ],
-       "prompt": "Convert 2 L 650 mL to milliliters.",
-       "form_prompt": "Convert 2 L 650 mL to milliliters.",
-       "help": "1 liter is 1,000 milliliters. Write 2 liters 650 milliliters in milliliters.",
-       "kind": "measure",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 3,000 m = ___ km",
+       "form": "as on paper",
+       "help": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
        "choices": [],
-       "answer": "2,650 mL",
+       "answer": "3",
        "accept": [
-        "2,650 mL",
-        "2,650mL",
-        "2650 mL",
-        "2650mL",
-        "2,650 ml",
-        "2650 ml",
-        "2,650 milliliters",
-        "2650 milliliters",
-        "2,650",
-        "2650",
-        "two thousand six hundred fifty",
-        "two thousand six hundred fifty milliliters"
+        "3"
        ],
-       "read_aloud": "1 liter is 1,000 milliliters. Write 2 liters 650 milliliters in milliliters.",
-       "picture": "A bar split into 3 parts: 1,000 mL, 1,000 mL and 650 mL, with the whole labeled 2 L 650 mL",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G4-B2.png",
-       "source_lesson": "g4-millimetres-and-millilitres"
+       "paper_answer": "3 km",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"3,000 m = blank km\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G4-rung-B-2.png",
+       "step": "g4-kilograms-and-kilometres",
+       "step_title": "Kilograms and kilometers",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G4_Kilograms_and_kilometres",
+        "title": "Kilograms and kilometers",
+        "url": "/lessons/g4-kilograms-and-kilometres/",
+        "problem": "Exit ticket 2"
+       }
       },
       {
-       "id": "MEA-G4-B3",
-       "n": 3,
+       "id": "STRAND_measurement_G4-rung-B-3",
+       "n": 18,
        "ccss": [
-        "4.MD.A.3"
+        "4.MD.A.2"
        ],
-       "prompt": "Find the area of the shape.",
-       "form_prompt": "Find the area of the shape.",
-       "help": "The dashed line splits the shape into rectangle A and rectangle B. What is the area of the whole shape?",
-       "kind": "measure",
+       "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
+       "form_prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes. ___ a.m.",
+       "form": "as on paper",
+       "help": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "kind": "time",
        "choices": [],
-       "answer": "44 cm²",
+       "answer": "6:55",
        "accept": [
-        "44 cm²",
-        "44 cm2",
-        "44 sq cm",
-        "44 square cm",
-        "44 square centimeters",
-        "44cm²",
-        "44cm2",
-        "44",
-        "forty-four",
-        "forty four",
-        "forty-four square centimeters"
+        "6:55"
        ],
-       "read_aloud": "The dashed line splits the shape into rectangle A and rectangle B. What is the area of the whole shape?",
-       "picture": "An L-shape with all 6 sides labeled (going round: 4 cm, 2 cm, 5 cm, 4 cm, 9 cm, 6 cm); a dashed line splits it into rectangle A (4 cm by 6 cm) and rectangle B (5 cm by 4 cm)",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G4-B3.png",
-       "source_lesson": "g4-area-of-compound-shapes"
+       "paper_answer": "6:55 a.m",
+       "read_aloud": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G4-rung-B-3.png",
+       "step": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+       "step_title": "Measurement word problems: distance, time, mass, money and capacity",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G4_Measurement_word_problems",
+        "title": "Measurement word problems: distance, time, mass, money and capacity",
+        "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+        "problem": "Exit ticket 2"
+       }
       }
      ]
     },
@@ -1149,90 +1516,106 @@
      "title": "Grade 5",
      "items": [
       {
-       "id": "MEA-G5-B1",
-       "n": 1,
+       "id": "STRAND_measurement_G5-rung-B-1",
+       "n": 19,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 2 km = (a) ___ m 7 m = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Convert.\" Read the answer line: \"2 km = blank m 7 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "2,000; 700",
+       "accept": [
+        "2,000; 700",
+        "2000; 700",
+        "2,000, 700"
+       ],
+       "paper_answer": "700 cm",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"2 km = blank m 7 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G5-rung-B-1.png",
+       "step": "g5-convert-metric-measures",
+       "step_title": "Convert metric measures",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G5_Convert_metric_measures",
+        "title": "Convert metric measures",
+        "url": "/lessons/g5-convert-metric-measures/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_measurement_G5-rung-B-2",
+       "n": 20,
        "ccss": [
         "5.MD.C.3",
         "5.MD.C.4"
        ],
-       "prompt": "Count the cubes in the prism.",
-       "form_prompt": "Count the cubes in the prism.",
-       "help": "Look at the prism and its layers. How many cubes make the prism?",
+       "prompt": "Each cube is 1 cm³. Find the volume.",
+       "form_prompt": "Each cube is 1 cm³. Find the volume. ___ cm³",
+       "form": "as on paper",
+       "help": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
        "kind": "number",
        "choices": [],
-       "answer": "24",
+       "answer": "8",
        "accept": [
-        "24",
-        "24 cubes",
-        "24cubes",
-        "24 cubic units",
-        "twenty-four",
-        "twenty four",
-        "twenty-four cubic units",
-        "twenty four cubic units"
+        "8"
        ],
-       "read_aloud": "Look at the prism and its layers. How many cubes make the prism?",
-       "picture": "A rectangular prism built from unit cubes, 4 long, 2 wide and 3 high, shown next to its 3 layers set apart so every cube can be seen",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G5-B1.png",
-       "source_lesson": "g5-volume-counting-cubes"
+       "paper_answer": "8 cm³",
+       "read_aloud": "Say: \"Each cube is 1 cm³. Find the volume.\" Point to the picture. Read the answer line: \"blank cm³\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G5-rung-B-2.png",
+       "step": "g5-volume-counting-cubes",
+       "step_title": "Volume - counting cubes",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G5_Volume_counting_cubes",
+        "title": "Volume - counting cubes",
+        "url": "/lessons/g5-volume-counting-cubes/",
+        "problem": "You Do 1"
+       }
       },
       {
-       "id": "MEA-G5-B2",
-       "n": 2,
+       "id": "STRAND_measurement_G5-rung-B-3",
+       "n": 21,
        "ccss": [
         "5.MD.C.5",
-        "5.MD.C.5.A",
-        "5.MD.C.5.B"
+        "5.MD.C.5.C"
        ],
-       "prompt": "Find the volume of the prism.",
-       "form_prompt": "Find the volume of the prism.",
-       "help": "The prism is 6 meters long, 2 meters wide and 4 meters high. What is the volume?",
-       "kind": "measure",
+       "prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form_prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form": "as on paper",
+       "help": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "kind": "text",
        "choices": [],
-       "answer": "48 m³",
+       "answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
        "accept": [
-        "48 m³",
-        "48 m3",
-        "48 cubic m",
-        "48 cubic meters",
-        "48m³",
-        "48m3",
-        "48",
-        "forty-eight",
-        "forty eight",
-        "forty-eight cubic meters"
+        "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
+        "A: 5 × 3 × 2 = 30 cm³, B: 3 × 3 × 2 = 18 cm³, Total: 48 cm³",
+        "a: 5 × 3 × 2 = 30 cm³; b: 3 × 3 × 2 = 18 cm³; total: 48 cm³"
        ],
-       "read_aloud": "The prism is 6 meters long, 2 meters wide and 4 meters high. What is the volume?",
-       "picture": "A rectangular prism with edges labeled 6 m, 2 m and 4 m",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G5-B2.png",
-       "source_lesson": "g5-volume-of-a-cuboid"
-      },
-      {
-       "id": "MEA-G5-B3",
-       "n": 3,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "Convert 5,200 m to kilometers.",
-       "form_prompt": "Convert 5,200 m to kilometers.",
-       "help": "1 kilometer is 1,000 meters. Write 5,200 meters in kilometers.",
-       "kind": "measure",
-       "choices": [],
-       "answer": "5.2 km",
-       "accept": [
-        "5.2 km",
-        "5.2km",
-        "5.2 kilometers",
-        "5.20 km",
-        "5.2",
-        "5.20",
-        "5 and 2 tenths km",
-        "five and two tenths kilometers"
-       ],
-       "read_aloud": "1 kilometer is 1,000 meters. Write 5,200 meters in kilometers.",
-       "picture": "A conversion ladder: km, m, cm, mm from top to bottom, with × 1,000, × 100, × 10 going down and ÷ going up",
-       "image": "/lessons/tests/strand-measurement/paper/MEA-G5-B3.png",
-       "source_lesson": "g5-convert-metric-measures"
+       "paper_answer": "A: 5 × 3 × 2 = 30 cm³; B: 3 × 3 × 2 = 18 cm³; Total: 48 cm³",
+       "read_aloud": "Say: \"Split the solid into 2 prisms. Find the volume.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-measurement/img/STRAND_measurement_G5-rung-B-3.png",
+       "step": "g5-volume-of-composite-solids",
+       "step_title": "Volume of composite solids",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G5_Volume_of_composite_solids",
+        "title": "Volume of composite solids",
+        "url": "/lessons/g5-volume-of-composite-solids/",
+        "problem": "Exit ticket 2"
+       }
       }
      ]
     }

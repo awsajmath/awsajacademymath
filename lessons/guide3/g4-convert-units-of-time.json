@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Last lesson we learned to convert mm, cm, m and km, and today we convert units of time.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to convert mm, cm, m and km.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the missing number in 1 hour = ___ minutes?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "What is the missing number in 1 hour = ___ minutes?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "What do we do to change to a smaller unit?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Time does not count in tens, so let's learn each fact.",
    "ask": "How many hours are in 1 day?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Days are a smaller unit than weeks, so multiply by 7.",
    "ask": "How many days are in 3 weeks?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Count in 7s and see how many days are left over.",
    "ask": "How many weeks and days are in 52 days?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Each year is 12 months, so multiply by 12.",
    "ask": "What are the missing months?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Each minute is 60 seconds.",
    "ask": "How many seconds are in 5 minutes?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "60 minutes make 1 hour, so divide by 60.",
    "ask": "How many hours are in 180 minutes?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Check each fact: time does not use 100.",
    "ask": "Is 1 hour equal to 100 minutes?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
@@ -128,43 +137,43 @@
    }
   },
   {
-   "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "n": 16,
+   "say": "1 week is 7 days, so multiply 4 by 7.",
+   "ask": "How many days are in 4 weeks?",
    "look_for": {
     "right": "28 (4 × 7).",
-    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
-   }
-  },
-  {
-   "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
-   "look_for": {
-    "right": "180 (3 × 60).",
-    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+    "mistake": "Writes 11: adds 4 + 7 instead of multiplying."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "1 hour is 60 minutes, so multiply 3 by 60.",
+   "ask": "How many minutes are in 3 hours?",
    "look_for": {
-    "right": "4 (240 ÷ 60).",
-    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+    "right": "180 (3 × 60).",
+    "mistake": "Writes 300: uses 1 hour = 100 minutes."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "60 seconds is 1 minute, so divide 240 by 60.",
+   "ask": "How many minutes are 240 seconds?",
    "look_for": {
-    "right": "No. 52 days = 7 weeks and 3 days. Some days are left over.",
-    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+    "right": "4 (240 ÷ 60).",
+    "mistake": "Writes 2.4 or 24: divides by 100 or 10, not 60."
    }
   },
   {
    "n": 19,
+   "say": "Count in 7s to 52 and see what is left over.",
+   "ask": "How many weeks and days are in 52 days?",
+   "look_for": {
+    "right": "No. 52 days = 7 weeks and 3 days. Some days are left over.",
+    "mistake": "Agrees with Jo: forgets that days left over can stay as days."
+   }
+  },
+  {
+   "n": 20,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "How many seconds are in 7 minutes?",
    "look_for": {
@@ -182,25 +191,25 @@
    }
   },
   {
-   "n": 21,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "n": 22,
+   "say": "Count in 7s: 7, 14, 21, 28, then 2 days are left.",
+   "ask": "How many weeks and days are in 30 days?",
    "look_for": {
     "right": "4 weeks and 2 days.",
-    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
-   }
-  },
-  {
-   "n": 22,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
-   "look_for": {
-    "right": "c) 6 hours",
-    "mistake": "Uses 100 for time, like 1 hour = 100 minutes."
+    "mistake": "Writes 3 weeks and 9 days: leaves more than 7 days over."
    }
   },
   {
    "n": 23,
+   "say": "Think about how long you stay at school each day.",
+   "ask": "Is a school day closer to 6 minutes or 6 hours?",
+   "look_for": {
+    "right": "c) 6 hours",
+    "mistake": "Picks b) 6 minutes: does not picture how long the day is."
+   }
+  },
+  {
+   "n": 24,
    "say": "Change to the same unit first, then compare.",
    "ask": "Who is faster?",
    "look_for": {

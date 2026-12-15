@@ -1,0 +1,30 @@
+{
+ "slug": "g5-circles",
+ "lines": {
+  "7d372feb69": "Give the fact: 8 × 10 = 80 is written. Student adds 8 × 2 = 16.",
+  "ad42ee51ae": "Prerequisite first: count in 25s to 100: 25, 50, 75, 100. Then say it in hundredths.",
+  "e8e026d3ba": "Smaller: 1 fifth of 10 first (2). Then 1 fifth of 40.",
+  "1343f27a5d": "Choice of 2: is 3.47 closer to 3.4 or 3.5? Show 3.45 as the middle first.",
+  "0749e6cb65": "Prerequisite first: count in 25s to 100: 25, 50, 75, 100. Then say it in hundredths.",
+  "62b51382f5": "Give the split: 154 is 150 and 4 is written. Student doubles each part.",
+  "03605bb681": "Give the split: 74 is 70 and 4 is written. Student halves each part.",
+  "dbc52f64ee": "Act it out: 2 bars of 5 km side by side. Ask, how far in all?",
+  "7c1f46b938": "Act it out: student holds a string at the center and turns it. Say, same distance all the way around.",
+  "4bd9deb6b5": "Fewer: name the center and the radius only. Then the diameter, then the edge.",
+  "da75986d85": "Act it out: draw 2 radii of 5 cm end to end through the center. Ask, how long?",
+  "9e328986ae": "Prerequisite first: half of 8 is 4. Then show 1 radius is half the diameter.",
+  "d44da1c78b": "Choice of 2: show only A and B. Ask, which one starts at the center dot?",
+  "29573f00cf": "Fewer: do the 2 whole-number rows only (8 cm, 14 mm). Then 8.4 and 16.",
+  "9742674833": "Give the first step: 2 radii of 12 cm are drawn end to end. Student adds them.",
+  "034bede315": "Act it out: draw 2 radii of 4 cm end to end through the center. Ask, how long?",
+  "44d2c62fae": "Prerequisite first: half of 12 is 6. Then show 1 radius is half the diameter.",
+  "9e65f52e9d": "Fewer: do the 2 whole-number rows only (9 mm, 4 cm). Then 3.5 and 12.6.",
+  "702c19ea76": "Act it out: draw a radius, then draw a second one to make a diameter. Ask, how many radii?",
+  "5b6c802cf0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d8ffb37556": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "86ef85785d": "Choice of 2: show only B and one line that misses the center. Ask, which goes through the dot?",
+  "276b5acfa2": "Choice of 2: show only b) 15 cm and c) 30 cm. Ask, is the diameter longer than the radius?",
+  "6bf7d5f2e9": "Fewer: do the first 2 sentences only. Find the center dot first.",
+  "8d4bc042f7": "Give the first step: big radius 5 + 2 = 7 cm is written. Student doubles it."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "k-sort-3-d-shapes",
+ "scripts": {
+  "66b759bffd": "Counting in 5s / adds *5* each time. | 5, 10, [15].",
+  "2872e849b6": "5 and 5 *make 10*. | 5 + 5 = [10].",
+  "065ff43508": "A cube has / 6 *square* faces. | The cube is [B].",
+  "b60400dea3": "The *tens* tell more. / 51 has 5 tens. / 15 has 1 ten. | 51 is [greater] / than 15.",
+  "57a1a1a1c7": "A sphere is / *round all over*, / like a ball. | The sphere is [B].",
+  "5e72895666": "A cylinder has / 2 flat circles / and a *curved surface*. | The cylinder is [A].",
+  "ddf4c1d406": "A *curved surface* rolls. | The sphere rolls. / I circle [B].",
+  "057ce6c28e": "*Curved* surfaces roll. / Flat faces stack. | Sort means put things / that are the same / in a [group].",
+  "140692983b": "The *rule* is / the surface. | Only flat faces: [B], [D]. / Curved surface: [A], [C].",
+  "c9bc6cf324": "3 are cubes. / The sphere has / a *curved surface*. | The odd one out / is [C], the sphere.",
+  "36b8c74d79": "*Flat faces* stack. | I circle [A] and [C]. / They have [flat faces].",
+  "9a7ff42d09": "Each hoop has / *one shape*. / The colors are mixed. | Cones and cylinders. / I circle [b), by name].",
+  "f9e61e3149": "A turned cylinder / is still a *cylinder*. | Same faces, same curved surface. / I circle [False].",
+  "79457b3986": "I *name* each shape. / 2 are cylinders. | The odd one out / is [B], the cuboid.",
+  "da7a74f3ba": "A *curved surface* rolls. | The can and the ball. / I circle [A] and [C].",
+  "2ba94c9f78": "This hoop is *spheres*. / I check each shape. | The [cube] is / in the wrong group.",
+  "b754f6fd26": "The *rule* is / the surface. | Only flat faces: [B], [D]. / Curved surface: [A], [C].",
+  "27c835a41b": "I *name* each shape. / 2 are cones. | The odd one out / is [C], the cube.",
+  "f193bb0261": "I name each object's *shape*. | The [party hat] / is a cone: [B].",
+  "3b602d9147": "Flat shapes / lie on the page. / *Solid* shapes stand out. | Blue: [A], [C], [E]. / Red: [B], [D], [F].",
+  "fdcd400936": "Hoop 1: *only flat faces*. / Hoop 2: curved surfaces. | I circle / [b), flat or curved].",
+  "9f72fc5076": "A *sphere* is / round all over, / like a ball. | The balls are spheres. / I ring [A] and [C].",
+  "2b1b545072": "A *curved surface* rolls. | The ball and the can. / I circle [A] and [C]."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g2-odd-and-even-numbers",
+ "lines": {
+  "dfb66b2208": "Smaller: 2 × 5 first (10). Then one more 5.",
+  "8e07178c54": "Prerequisite first: 6 + 4 = 10. Then say it as tens: 6 tens + 4 tens = 10 tens.",
+  "5e8192dd39": "Smaller: count the corners of a triangle first (3). Then the quadrilateral.",
+  "4edc659a93": "Give the first step: 7 + 8 = 15 is written. Student exchanges 10 ones, then adds the tens.",
+  "1cc27569cf": "Prerequisite first: count 2, 4 together on fingers. Then 6, and the next.",
+  "944d64d6bd": "Prerequisite first: show 5 fingers on each hand. Say: double 5.",
+  "65ef390ddf": "Smaller: 1 counter and 1 counter first. Ask, the same? Then 3 and 3.",
+  "3681c79435": "Smaller: 2 counters, then 3 counters. Make pairs. Ask, is one left over?",
+  "dbf889750f": "Smaller: 5 counters first (2 pairs, 1 left over). Then 9.",
+  "0d1a04ef97": "Smaller: 4 cubes in 2 rows first (4 = 2 + 2). Then 12.",
+  "21783b3d3c": "Smaller: 5 counters first (2 pairs, 1 left over). Then 11.",
+  "62bdc393a4": "Pattern first: say 0, 2, 4 together. Ask, what comes next? Then fill the rest.",
+  "4aa1af7a1d": "Smaller: share 6 into 2 groups first (3 + 3). Then 14.",
+  "40c6ed9892": "Choice of 2: show 2 rows of 8 and 2 rows with 1 sticking out. Ask, which end is flat?",
+  "4798801988": "Smaller: 3 apples first (1 pair, 1 left over). Then 7.",
+  "a11f18459f": "Smaller: 4 cubes in 2 rows first (4 = 2 + 2). Then 8.",
+  "249d7ffe3b": "Fewer: do 4 and 6 only. Share counters into 2 equal groups.",
+  "5c1d1b4d9a": "Prerequisite first: make pairs with 13 counters. Ask, is one left over? Then look at 6 + 7.",
+  "2683f5caa9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "863cbe9a08": "Fewer: do 4 only first. Make 2 pairs. Ask, is one left over?",
+  "38dc1c7654": "Choice of 2: 3 or 8? Make pairs with counters. Then look at the last digit of the rest.",
+  "ea0a7fb0f7": "Smaller: 4 children in 2 lines first (2 + 2). Then 10.",
+  "2d3c9e3a6b": "Choice of 2: 13 or 14? Ask, which one is even?",
+  "ba794f8c86": "Prerequisite first: double 9 is 18. Say: 9 + 9 = 18."
+ }
+}

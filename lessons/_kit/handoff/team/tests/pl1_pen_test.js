@@ -8,11 +8,11 @@ let fails = 0; const ok = (c, m) => { if (!c) { fails++; console.log('FAIL', m);
   for (const [W, H] of [[1920, 1080], [3840, 2160]]) {
     const ctx = await b.newContext({ viewport: { width: W, height: H }, hasTouch: true, isMobile: false });
     const p = await ctx.newPage(); const errs = []; p.on('pageerror', e => errs.push(e.message));
-    await p.goto(`http://localhost:${PORT}/lessons/g4-multiples/index.html#slide=7`); await p.waitForTimeout(900);
+    await p.goto(`http://localhost:${PORT}/lessons/g4-multiples/index.html#slide=8`); await p.waitForTimeout(900);
     await p.evaluate(() => { localStorage.clear(); });
     const cdp = await ctx.newCDPSession(p);
     const touch = async (type, pts) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: pts.map((q, i) => ({ x: q[0], y: q[1], id: q[2] == null ? i : q[2], radiusX: q[3] || 4, radiusY: q[3] || 4 })) });
-    const st = () => p.evaluate(() => { const L = JSON.parse(localStorage.getItem('lesson:G4_Multiples:ink') || '{}'); const s = L[6] || []; return { n: s.length, pts: s.map(x => x.p.length), w: s.map(x => x.w) }; });
+    const st = () => p.evaluate(() => { const L = JSON.parse(localStorage.getItem('lesson:G4_Multiples:ink') || '{}'); const s = L[7] || []; return { n: s.length, pts: s.map(x => x.p.length), w: s.map(x => x.w) }; });
     const R = await p.evaluate(() => { const r = document.getElementById('ink').getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height, cw: document.getElementById('ink').width, dpr: devicePixelRatio, pal: getComputedStyle(document.getElementById('penpal')).display }; });
     ok(R.pal !== 'none', `${W}: pen palette shown on a touch screen`);
     // palette buttons >= 56 px

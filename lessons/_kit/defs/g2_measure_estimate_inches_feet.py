@@ -159,7 +159,7 @@ for p, g in zip(L["wedo"], [
         point="Estimate with a sense of size: 7 paper clips is too short for a door; 7 rulers is about right.", say="“Is a door as short as 7 paper clips?”", student="“A door is about 7 feet tall.”", ell="Show 7 paper clips.", tier2="Hold up a 1-foot strip.",
         watch="Circling 7 inches. Response: “7 inches is shorter than a pencil.”"),
     _gd(intro="In this problem the ribbon starts at 1.", steps=["Find the start: 1. Find the end: 5.", "Count the spaces: 4.", "Or subtract: 5 − 1 = 4."], tools=[RU(4, start=1), NL(1, 5)],
-        point="Measure when not at 0: the length is the spaces covered, from 1 to 5 is 4 spaces (5 − 1).", say="“Count the spaces, not the marks.”", student="“The ribbon is 4 inches long.”", ell="Frame: “It starts at 1. It ends at 5.”", tier2="Hop a finger across each space.",
+        point="Measure when not at 0: the length is the spaces covered, from 1 to 5 is 4 spaces (5 − 1).", say="“Count the spaces, not the marks.”", student="“The ribbon is 4 inches long.”", ell="Frame: “It starts at 1. It ends at 5.”", tier2="Jump a finger across each space.",
         watch="Writing 5. Response: “It does not start at 0. Count the spaces.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -170,7 +170,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we choose a unit for a pencil.", steps=["A pencil is small.", "Small things: inches.", "Circle inches."], tools=[{"k": "ruler"}],
         point="★ Choose the unit: a pencil is shorter than 1 foot ruler, so inches.", tell="“Small thing: inches.”", ell="Gesture: small.", tier2="Hold a pencil by a ruler.", watch="Circling feet. Response: “Is a pencil as long as a ruler?”"),
     _gd(intro="In this problem the spoon starts at 2.", steps=["Start: 2. End: 5.", "Count the spaces: 3.", "Or: 5 − 2 = 3."], tools=[RU(3, start=2), NL(2, 5)],
-        point="★★ Measure when not at 0: count the spaces covered, from 2 to 5 is 3 (5 − 2).", tell="“Count the spaces.”", ell="Frame: “It starts at 2.”", tier2="Hop a finger across each space.", watch="Writing 5. Response: “Subtract the start: 5 − 2.”"),
+        point="★★ Measure when not at 0: count the spaces covered, from 2 to 5 is 3 (5 − 2).", tell="“Count the spaces.”", ell="Frame: “It starts at 2.”", tier2="Jump a finger across each space.", watch="Writing 5. Response: “Subtract the start: 5 − 2.”"),
     _gd(intro="In this problem we estimate a teacher's desk.", steps=["A desk is big.", "4 rulers long, not 4 paper clips.", "Circle 4 feet."], tools=[{"k": "ruler", "length": 12}],
         point="★★ Estimate in feet: a desk is about 4 rulers long; 4 inches is only 4 paper clips.", tell="“Think: paper clips or rulers?”", ell="Read the choices aloud.", tier2="Lay 4 rulers along a desk.", watch="Circling 4 inches. Response: “4 inches is shorter than your hand.”"),
     _gd(intro="In this problem we estimate a pencil.", steps=["A pencil is small.", "About 6 paper clips.", "Circle 6 inches."], tools=[RU(6)],

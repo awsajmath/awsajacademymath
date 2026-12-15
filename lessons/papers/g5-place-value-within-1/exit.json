@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Place value within 1",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Place_value_within_1-exit-1",
+   "n": 1,
+   "prompt": "Write the number.",
+   "kind": "text",
+   "answer_line": "The number is ___ .",
+   "read_aloud": "Say: \"Write the number.\" Point to the picture.",
+   "ccss": "5.NBT.A.1, 5.NBT.A.3",
+   "source_lesson": {
+    "title": "Place value within 1",
+    "url": "lessons/g5-place-value-within-1/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.463",
+   "answer_full": "0.463",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 224\" width=\"480\" height=\"224\"><rect x=\"4\" y=\"2\" width=\"118\" height=\"46\" fill=\"#f8cfca\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"63.0\" y=\"33.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Ones</text><rect x=\"4\" y=\"48\" width=\"118\" height=\"174\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><rect x=\"122\" y=\"2\" width=\"118\" height=\"46\" fill=\"#fadbe8\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"181.0\" y=\"33.0\" font-family=\"Andika, sans-serif\" font-size=\"24\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Tenths</text><rect x=\"122\" y=\"48\" width=\"118\" height=\"174\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"155.0\" cy=\"83.0\" r=\"23\" fill=\"#e86fa6\" stroke=\"#222\" stroke-width=\"1.5\" data-cell=\"0\"/><text x=\"155.0\" y=\"89.0\" font-family=\"Andika, sans-serif\" font-size=\"16.56\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">0.1</text><circle cx=\"207.0\" cy=\"83.0\" r=\"23\" fill=\"#e86fa6\" stroke=\"#222\" stroke-width=\"1.5\" data-cell=\"0\"/><text x=\"207.0\" y=\"89.0\" font-family=\"Andika, sans-serif\" font-size=\"16.56\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">0.1</text><circle cx=\"155.0\" cy=\"135.0\" r=\"23\" fill=\"#e86fa6\" stroke=\"#222\" stroke-width=\"1.5\" data-cell=\"0\"/><text x=\"155.0\" y=\"141.0\" font-family=\"Andika, sans-serif\" font-size=\"16.56\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">0.1</text><circle cx=\"207.0\" cy=\"135.0\" r=\"23\" fill=\"#e86fa6\" stroke=\"#222\" stroke-width=\"1.5\" data-cell=\"0\"/><text x=\"207.0\" y=\"141.0\" font-family=\"Andika, sans-serif\" font-size=\"16.56\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">0.1</text><rect x=\"240\" y=\"2\" width=\"118\" height=\"46\" fill=\"#e4ddf0\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"299.0\" y=\"33.0\" font-family=\"Andika, sans-serif\" font-size=\"19.285714285714285\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Hundredths</text><rect x=\"240\" y=\"48\" width=\"118\" height=\"174\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"273.0\" cy=\"83.0\" r=\"23\" fill=\"#7d5ba6\" stroke=\"#222\" stroke-width=\"1.5\" data-cell=\"0\"/><text x=\"273.0\" y=\"88.1\" font-family=\"Andika, sans-serif\" font-size=\"14.26\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">0.01</text><circle cx=\"325.0\" cy=\"83.0\" r=\"23\" fill=\"#7d5ba6\" stroke=\"#222\" stroke-width=\"1.5\" data-cell=\"0\"/><text x=\"325.0\" y=\"88.1\" font-family=\"Andika, sans-serif\" font-size=\"14.26\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">0.01</text><circle cx=\"273.0\" cy=\"135.0\" r=\"23\" fill=\"#7d5ba6\" stroke=\"#222\" stroke-width=\"1.5\" data-cell=\"0\"/><text x=\"273.0\" y=\"140.1\" font-family=\"Andika, sans-serif\" font-size=\"14.26\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">0.01</text><circle cx=\"325.0\" cy=\"135.0\" r=\"23\" fill=\"#7d5ba6\" stroke=\"#222\" stroke-width=\"1.5\" data-cell=\"0\"/><text x=\"325.0\" y=\"140.1\" font-family=\"Andika, sans-serif\" font-size=\"14.26\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">0.01</text><circle cx=\"273.0\" cy=\"187.0\" r=\"23\" fill=\"#7d5ba6\" stroke=\"#222\" stroke-width=\"1.5\" data-cell=\"0\"/><text x=\"273.0\" y=\"192.1\" font-family=\"Andika, sans-serif\" font-size=\"14.26\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">0.01</text><circle cx=\"325.0\" cy=\"187.0\" r=\"23\" fill=\"#7d5ba6\" stroke=\"#222\" stroke-width=\"1.5\" data-cell=\"0\"/><text x=\"325.0\" y=\"192.1\" font-family=\"Andika, sans-serif\" font-size=\"14.26\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">0.01</text><rect x=\"358\" y=\"2\" width=\"118\" height=\"46\" fill=\"#d2ecef\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"417.0\" y=\"33.0\" font-family=\"Andika, sans-serif\" font-size=\"17.532467532467532\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Thousandths</text><rect x=\"358\" y=\"48\" width=\"118\" height=\"174\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><circle cx=\"391.0\" cy=\"83.0\" r=\"23\" fill=\"#2e9fb0\" stroke=\"#222\" stroke-width=\"1.5\" data-cell=\"0\"/><text x=\"391.0\" y=\"87.4\" font-family=\"Andika, sans-serif\" font-size=\"12.190000000000001\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">0.001</text><circle cx=\"443.0\" cy=\"83.0\" r=\"23\" fill=\"#2e9fb0\" stroke=\"#222\" stroke-width=\"1.5\" data-cell=\"0\"/><text x=\"443.0\" y=\"87.4\" font-family=\"Andika, sans-serif\" font-size=\"12.190000000000001\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">0.001</text><circle cx=\"417.0\" cy=\"135.0\" r=\"23\" fill=\"#2e9fb0\" stroke=\"#222\" stroke-width=\"1.5\" data-cell=\"0\"/><text x=\"417.0\" y=\"139.4\" font-family=\"Andika, sans-serif\" font-size=\"12.190000000000001\" font-weight=\"700\" fill=\"white\" text-anchor=\"middle\">0.001</text><circle data-cell=\"0\" cx=\"122\" cy=\"206\" r=\"14\" fill=\"#222\"/></svg>",
+   "work": "<p class=\"frame\">The number is <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we read a chart.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Place_value_within_1-exit-2",
+   "n": 2,
+   "prompt": "Partition 0.573.",
+   "kind": "text",
+   "answer_line": "0.573 = ___ + ___ + ___",
+   "read_aloud": "Say: \"Partition 0.573.\"",
+   "ccss": "5.NBT.A.1, 5.NBT.A.3",
+   "source_lesson": {
+    "title": "Place value within 1",
+    "url": "lessons/g5-place-value-within-1/",
+    "problem": "Exit 2"
+   },
+   "answer": "0.5 + 0.07 + 0.003",
+   "answer_full": "0.5 + 0.07 + 0.003",
+   "work": "<p class=\"big\">0.573 = <span class=\"box sm\"></span> + <span class=\"box sm\"></span> + <span class=\"box sm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we partition.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

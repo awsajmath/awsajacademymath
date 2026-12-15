@@ -1,0 +1,27 @@
+{
+ "slug": "k-number-bonds-within-10",
+ "scripts": {
+  "ac54e2c776": "The *last number* / tells how many. | There are [8] balls.",
+  "48f7fdbcb4": "Line up the ends. / The line that goes *further* / is longer. | The [bottom line] / is longer.",
+  "874b923fde": "Counting back is / *1 less* each time. | 8, 7, 6, [5].",
+  "3098a03707": "7 comes *after* 4 / when we count. | [7] is greater / than 4.",
+  "64ab08c87d": "I touch each cube *once*. | There are [4] cubes.",
+  "015e1a7bac": "5 and 3 / are the *parts*. / I find the whole. | 5 + 3 = [8]. / The whole is [8].",
+  "743f61ab48": "I start at 7, / the *greater* part. | 8, 9, 10. / 3 + 7 = [10].",
+  "982f4f02ce": "2 parts make a whole: / a *number bond*. | Part means / [some of it].",
+  "a86e0b658e": "3 and 1 are / a *number bond*. | 3 + 1 = [4].",
+  "36c03f46a1": "*0* can be a part. / 0 adds nothing. | 8 + 0 = [8].",
+  "a4b4e08ab2": "I see *2 parts*: / 4 and 5. | 4 + 5 = [9].",
+  "d6369712a8": "I count the *counters*, / not the squares. | 8 + 1 = [9].",
+  "0e777cac09": "The parts change. / The *whole stays* 4. | [3] + [1] = 4. / [2] + [2] = 4.",
+  "810a8b0d84": "Is the *whole* 5? / I check each one. | [1 + 4] makes 5. / [4 + 1] makes 5.",
+  "d431d43a71": "I see *2 parts*: / 4 and 3. | 4 + 3 = [7].",
+  "704cca8fc0": "Red is 1 part. / Yellow is the *other part*. | 4 + 2 = [6].",
+  "4ae5e78b13": "The parts change. / The *whole stays* 6. | [5] + [1] = 6. / [4] + [2] = 6.",
+  "ce5f4f57da": "The *whole* is 8. / One part is 6. | 6 + [2] = 8. / The other part is [2].",
+  "e9c3730188": "Is the *whole* 6? / I check each one. | [0 + 6] makes 6. / [5 + 1] makes 6.",
+  "ff022d4fdf": "Is the *whole* 9? / I check each one. | [2 + 7], [7 + 2], / [0 + 9], [9 + 0] / make 9.",
+  "f020a7ad70": "One part is *all* 7. / Nothing is left. | 7 + [0] = 7. / The other part is [0].",
+  "40b3e038ba": "I check the *whole*. | 5 + 1 = [6], not 5. / I circle [No]."
+ }
+}

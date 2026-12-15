@@ -1,258 +1,268 @@
-"""Weekly quizzes (SPED_ELL_DECISIONS.md, "Weekly assessment quizzes"; pilot: Counting and Place Value, both pathways).
+#!/usr/bin/env python3
+"""Weekly quizzes from the locked pacing and the new pathway (Tim, 13 Dec; approved look: L8 assess-rebuild mockups 1 and 2).
 
-One quiz per week: grade level units in three pacings (Standard, Priority, Essential) and every Intervention rung.
-6 questions (PK4) or 7 (K to G5), about 10 minutes. Most are on the lessons taught that week in that pacing; 2 or 3 are
-spaced review of the same strand (lessons taught about 1, 2 and 4 weeks before).
+Two kinds, both built from the one sequence (assess/sequence.json, made by assess/sequence.py from index.html PACING and
+lessons/intervention/pathways.json):
 
-    python3 render_weekly_quiz.py --plan                 # the week plan only (no items, fast)
-    python3 render_weekly_quiz.py --check-only           # items + gate, no PDFs
-    python3 render_weekly_quiz.py [--only quiz-cpv-g2-place-value ...]   # render: one JSON per quiz + items.json
-    python3 render_weekly_quiz.py --page                 # lessons/tests/quiz-cpv-list/ (the quiz list + index.json)
+1. Grade level, PK to G5, each pacing on its own (Standard, Priority, Essential): one quiz per calendar week that teaches
+   at least one new lesson in that pacing (Enrichment block weeks too). "This week": 1 question per new lesson (decision
+   3). "Review": 2 questions from lessons the same pacing taught about 1, 2 and 4 weeks before (any domain). Never more
+   than 8 questions (a week with more new lessons is spread out). A week whose new lessons give no usable problem joins
+   the week before (reported).
+2. Pathway review-day quiz: per strand and grade rung, the rung's core steps in order (optional steps only when the rung
+   has too few), 3 new lessons a week (pathway pace: 3 new lessons + 1 review day; the quiz is given on review day),
+   2 questions per lesson = 6, no review section.
 
-What it writes (Tim, 4 Dec, "File limit": papers are built in the player, nothing else is committed): one small
-awsaj-paper/1 JSON per quiz (<pacing>-wNN.json, handoff/assessment-player/PAPER_ITEM_FORMAT.md) and items.json for the
-Google Forms. No HTML, PDF or cut-out: the paper player (lessons/paper/) makes the slides, the key and the printable
-paper (Print or Save as PDF) from the JSON. Old HTML, PDF and PNG files in the folder are deleted.
+Questions: real lesson You Do / exit ticket problems via render_unit_test.py and tests/lesson_items.py, drawn by the
+lesson's own picture helper, new numbers where the problem has numbers to change (own SALT, so not the unit assessment's
+numbers), problems already used by unit / domain / rung assessment items avoided where the lesson has others.
 
-Where the weeks come from
-- Grade level: the pacing calendar (index.html PACING, tests/tracks.py). A lesson belongs to the Counting and Place Value
-  strand when its owner unit (lessons/intervention/intervention_units.json lesson_unit, supplements -> their test_with
-  unit) is a strand unit in strands/units.json. First time on the calendar = the week it is taught. One quiz per calendar
-  week that teaches a new strand lesson; it goes in the folder of the unit that owns most of that week's lessons.
-- Intervention rungs: there is no rung calendar. The rung's core steps (lessons/intervention/pathways.json, ladder order)
-  with a published lesson, 2 new lessons a week (the rung assessment pace). Week 1 = the first 2 lessons, and so on.
-- Review (Tim, 4 Dec, "Weekly quiz answers"): 2 or 3 spaced review questions. The first week of a grade's strand reviews
-  last year's same strand (the end of the grade below, same pacing); a rung's first week reviews the rung below. PK4
-  has no grade below, so its first week has no review.
+    python3 lessons/_kit/assess/sequence.py               # the sequence (first, after a pacing change)
+    python3 lessons/_kit/render_weekly_quiz.py --plan     # the week plan only (fast)
+    python3 lessons/_kit/render_weekly_quiz.py --check-only            # items + gate, no PDFs
+    python3 lessons/_kit/render_weekly_quiz.py quiz-g3-standard:3      # one quiz (folder:week)  or a folder, or nothing = all
+    python3 lessons/_kit/render_weekly_quiz.py --jobs 4                # every folder, 4 processes
+    python3 lessons/_kit/render_weekly_quiz.py --check-pdfs            # the 2 PDFs per week the site serves: open, pages, size, gate
+    python3 lessons/_kit/render_weekly_quiz.py --page                  # weekly-quizzes.html / .json and WEEKLY_QUIZ_REPORT.md
 
-Where the questions come from: the same item method as the unit and rung assessments (render_unit_test.py,
-tests/lesson_items.py): a real lesson problem drawn by the lesson's own picture helper, with new numbers (answers
-recomputed and checked). Numbers never equal those of an existing unit or rung assessment question.
-Writes only lessons/tests/quiz-cpv-*/ (never an existing assessment, index.json or the Forms manifest).
+Output per folder (lessons/tests/quiz-<grade>-<pacing>/ and lessons/tests/quiz-path-<strand>-<grade>/): wNN.html/.pdf
+(student), wNN-key.html/.pdf (answers in red on the same pages, then the teacher table), items.json (unit-test Forms
+format; the picture is referenced in the wNN.html cell, no PNG cut-outs), gate.json (gate and layout findings).
 """
-import os, re, sys, json, time, glob, zlib, html as H
+import os, re, sys, json, time, math, glob, collections, html as H
 
 B = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, B)
 import render_unit_test as RU
 import render_test as RT
-import render_sheet2 as R2
-import render_html as RH
 from tests import tracks as T
 
 OUT = RU.OUT
-STRAND = 'counting-place-value'
-SNAME = 'Counting and Place Value'
-TEAL = '#0F7C7A'
-TOTAL = {'PK': 6}                     # questions per quiz; 7 for K to G5
-REVIEW_GAPS = (1, 2, 4)               # weeks back: last week, 2 weeks ago, about a month ago
-RUNG_PACE = 2                         # new rung lessons a week
-VNAME = dict(RU.VNAME, rung='Intervention rung')
-LIST_DIR = os.path.join(OUT, 'quiz-cpv-list')
+SEQ = os.path.join(B, 'assess', 'sequence.json')
+GR = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']
+TRS = ('standard', 'priority', 'essential')
+PNAME = {'standard': 'Standard', 'priority': 'Priority', 'essential': 'Essential', 'pathway': 'Pathway'}
+PCOLOR = {'standard': '#1f5fa8', 'priority': '#a86a00', 'essential': '#2e7d4f', 'pathway': '#7b3fa0'}
+STEP_COLOR = '#e0a100'
+BLUE = '#1f5fa8'; GRAY = '#5b6b7b'; PURPLE = '#7b3fa0'
+TARGET = {'PK': 6}                 # questions per grade-level quiz (K-G5: 7)
+CAP_Q = 8
+REVIEW_N = 2
+REVIEW_GAPS = (1, 2, 4)
+PATH_PACE = 3                      # new pathway lessons a week (+ 1 review day: the quiz)
+PATH_PER = 2                       # questions per pathway lesson
+DNAME = {'CC': 'Counting and cardinality', 'OA': 'Operations and algebraic thinking', 'NBT': 'Number and operations in base ten',
+         'NF': 'Fractions', 'MD': 'Measurement and data', 'G': 'Geometry', 'E': 'Enrichment'}
+WORD_FIX = [(r'\blots of\b', 'groups of'), (r'\bLots of\b', 'Groups of'), (r'\bhopped\b', 'jumped'), (r'\bhopping\b', 'jumping'),
+            (r'\bhops\b', 'jumps'), (r'\bhop\b', 'jump'), (r'\bHops\b', 'Jumps'), (r'\bHop\b', 'Jump')]
+NOT_STUDENT = re.compile(r'\b(test|tests|intervention|reteach|TA)\b|\blots of\b|\bhops?\b|—', re.I)
+SALT = 'weekly|'
+
+_DEFS = _STRAND = None
+
+
+def wk(w): return int(str(w)[1:])
+
+
+def seq():
+    return json.load(open(SEQ, encoding='utf-8'))
+
+
+def defs_by_slug():
+    global _DEFS
+    if _DEFS is None:
+        RU.load_lessons()
+        import lessons as LS
+        _DEFS = {}
+        for L in LS.LESSONS: _DEFS.setdefault(T.lesson_slug(L), L)
+    return _DEFS
+
+
+def strand_of():
+    """lesson slug -> pathway strand id (the first strand that lists it as a step)."""
+    global _STRAND
+    if _STRAND is None:
+        _STRAND = {}
+        for s in seq()['pathway']:
+            for r in s['rungs']:
+                for x in r['steps']:
+                    _STRAND.setdefault(x['slug'], s['id'])
+    return _STRAND
+
+
+def strand_names():
+    return {s['id']: s['name'] for s in seq()['pathway']}
+
+
+def strand_label(sid, g):
+    n = strand_names().get(sid, '')
+    if sid == 'fractions-decimals-percentages': return 'Fractions' if g in ('K', 'G1', 'G2', 'G3') else 'Fractions and decimals'
+    return n[:1] + n[1:].lower()
+
+
+def published(slug):
+    return os.path.isfile(os.path.join(RT.SITE, slug, 'index.html'))
+
+
+def make_lesson(slug, week, codes):
+    L = defs_by_slug().get(slug)
+    if not L or not published(slug): return None
+    if L.get('enrichment'): L = {k: v for k, v in L.items() if k != 'enrichment'}
+    cs = [c.strip() for c in (L.get('ccss') or '').split(',') if c.strip()]
+    cs += [c for c in codes if c and c not in cs]
+    return T.Lesson(L['title'], week, L, True, cs)
+
+
+def pseudo(folder, g, sid):
+    """one pseudo unit per folder and strand (render_unit_test.EXTRA_UNITS): its grade sets the numbers and codes."""
+    uid = f'QUIZ.{folder}.{sid or "x"}'
+    if uid not in RU.EXTRA_UNITS:
+        RU.EXTRA_UNITS[uid] = dict(unit=uid, grade=g, strand=strand_names().get(sid, ''), kind='quiz', kind_title='Weekly quiz',
+                                   name=folder, code=folder, slug=folder, ccss=[], weeks='')
+    return uid
 
 
 class Les:
-    """a lesson on a quiz timeline: the T.Lesson fields plus its owner (pseudo) unit and grade."""
-    def __init__(self, L, week, codes, uid, g):
-        self.L, self.title, self.week, self.codes, self.uid, self.g, self.published = L, L['title'], week, codes, uid, g, True
+    """a lesson on a quiz timeline."""
+    def __init__(self, l, week, uid, g, slug, extra=None):
+        self.l, self.week, self.uid, self.g, self.slug = l, week, uid, g, slug
+        self.extra = extra or {}
+
+    @property
+    def id(self): return self.l.L['id']
 
 
-def norm(t):
-    return re.sub(r'[^a-z0-9]+', ' ', (t or '').lower()).strip()
-
-
-def gkey(L):
-    return {'PK4': 'PK', 'Kindergarten': 'K'}.get(L['grade'], L['grade'].replace('Grade ', 'G'))
-
-
-def strand_units():
-    return [u for u in RU.units_list() if u['strand_slug'] == STRAND]
-
-
-_LU = None
-
-
-def owner(g, title):
-    """the strand unit that owns a calendar lesson, or None (another strand)."""
-    global _LU
-    if _LU is None: _LU = json.load(open(os.path.join(RT.SITE, 'intervention', 'intervention_units.json'), encoding='utf-8'))['lesson_unit']
-    u = (_LU.get(g) or {}).get(norm(title))
-    if not u: return None
-    u = (T.unit_map().get(u) or {}).get('test_with') or u
-    return u if u in {x['unit'] for x in strand_units()} else None
-
-
-def published(L):
-    return os.path.isfile(os.path.join(RT.SITE, T.lesson_slug(L), 'index.html'))
-
-
-# ------------------------------------------------------------------ week plans
-def grade_timeline(g, tr):
-    """[Les] of one grade and pacing, in calendar order (first time taught), strand lessons only."""
-    out, seen = [], set()
-    for wk, st in T._week_entries(g, tr):
-        if st.get('f') in ('exam', 'map') or (st.get('g') and st.get('g') != g): continue
-        uid = owner(g, st.get('n'))
-        if not uid: continue
-        n = T.norm(st['n'])
-        if n in seen: continue
-        L = T.defs().get((g, n))
-        if not L or L.get('enrichment') or not published(L): continue
-        seen.add(n)
-        codes = [c.strip() for c in (L.get('ccss') or '').split(',') if c.strip()]
-        codes += [c for c in st.get('c') or [] if c not in codes]
-        out.append(Les(L, wk, codes, uid, g))
+# ------------------------------------------------------------------ plans
+def grade_plans(S=None):
+    """[folder plan] for the grade level quizzes: {folder, kind, grade, tr, timeline [Les], weeks {wk: [Les]}, block {wk: name}}"""
+    S = S or seq()
+    out = []
+    for g in GR:
+        G = S['grades'][g]
+        bname = {b['id']: b for b in G['blocks']}
+        for tr in TRS:
+            folder = f'quiz-{g.lower()}-{tr}'
+            seen, tl, weeks, blk, left = set(), [], {}, {}, []
+            for w in G['weeks']:
+                n = wk(w['wk'])
+                for it in w[tr]:
+                    s = it.get('slug')
+                    if not s or it.get('review') or s in seen: continue
+                    seen.add(s)
+                    l = make_lesson(s, n, it.get('ccss') or [])
+                    if l is None: left.append((s, n, 'no lesson def or not published')); continue
+                    sid = strand_of().get(s, '')
+                    x = Les(l, n, pseudo(folder, g, sid), g, s, dict(strand=sid, name=it.get('name')))
+                    tl.append(x); weeks.setdefault(n, []).append(x)
+                b = bname.get(w['block']) or {}
+                blk[n] = b
+            out.append(dict(folder=folder, kind='grade', grade=g, tr=tr, timeline=tl, weeks=weeks, block=blk, left=left, merged={}, sampled={}))
     return out
 
 
-def unit_pseudo(uid):
-    """quiz folder of a grade level unit: registered as a pseudo unit (render_unit_test.EXTRA_UNITS), slug quiz-cpv-..."""
-    u = RU.unit_info(uid)
-    qid = f'QUIZ.{uid}'
-    if qid not in RU.EXTRA_UNITS:
-        RU.EXTRA_UNITS[qid] = dict(unit=qid, grade=u['grade'], strand=u['strand'], strand_slug=STRAND, kind='quiz', kind_title='Weekly quiz',
-                                   name=u['name'], code=uid, slug='quiz-cpv-' + RT.slug(dict(unit=uid)), ccss=u.get('ccss') or [],
-                                   weeks=u.get('weeks'), of=uid)
-    return qid
+def path_plans(S=None):
+    """[folder stub] per strand and grade rung; prepare() fills it (the steps' problems are read then)."""
+    S = S or seq()
+    out = []
+    for s in S['pathway']:
+        for r in s['rungs']:
+            g = r['grade']
+            out.append(dict(folder=f'quiz-path-{s["id"]}-{g.lower()}', kind='path', grade=g, tr='pathway', strand=s['id'],
+                            strand_name=s['name'], rung=r, timeline=[], weeks={}, left=[], skipped_optional=[], merged={}, sampled={},
+                            ready=False))
+    return out
 
 
-def _lessons():
-    import lessons as LS
-    return {L['id']: L for L in LS.LESSONS}
+def prepare_path(Q):
+    g, r, sid, folder = Q['grade'], Q['rung'], Q['strand'], Q['folder']
+    core = [x for x in r['steps'] if x['kind'] != 'optional']
+    opt = [x for x in r['steps'] if x['kind'] == 'optional']
+    tl, left, seen = [], [], set()
+    pos = [0]                                     # place in the taught order: unusable lessons are still taught that week (QC 15 Dec: weeks drifted)
+    def add(x):
+        if x['slug'] in seen: return
+        seen.add(x['slug'])
+        codes = [c.strip() for c in re.split(r'[,;]', x.get('ccss') or '') if c.strip()]
+        l = make_lesson(x['slug'], 0, codes)
+        if l is None: left.append((x['slug'], 'no lesson def or not published')); return
+        le = Les(l, 0, pseudo(folder, g, sid), g, x['slug'], dict(strand=sid, critical=x.get('critical'), kind=x['kind']))
+        le.pos = pos[0]; pos[0] += 1
+        if not usable(le): left.append((x['slug'], 'no problem that makes a quiz item')); return
+        tl.append(le)
+    for x in core: add(x)
+    if len(tl) < PATH_PACE:                       # optional steps only when the rung needs them
+        for x in opt:
+            if len(tl) >= PATH_PACE: break
+            add(x)
+    Q['skipped_optional'] = [x['slug'] for x in opt if x['slug'] not in seen]
+    Q['left'] = left; Q['timeline'] = tl
+    weeks = {}
+    for le in tl:
+        le.week = le.pos // PATH_PACE + 1
+        weeks.setdefault(le.week, []).append(le)
+    if weeks:
+        last = max(weeks)
+        if last > 1 and len(weeks[last]) == 1:         # a lone last lesson joins the week before
+            for le in weeks[last]: le.week = last - 1
+            weeks[last - 1] += weeks.pop(last)
+            Q['merged'][last - 1] = [last]
+    Q['weeks'] = weeks
+    return Q
 
 
-def rung_pseudo(r):
-    g = r['grade']
-    qid = f'QUIZ.RUNG.{STRAND}.{g}'
-    if qid not in RU.EXTRA_UNITS:
-        RU.EXTRA_UNITS[qid] = dict(unit=qid, grade=g, strand=SNAME, strand_slug=STRAND, kind='quiz', kind_title='Weekly quiz',
-                                   name=f'{SNAME}, {RU.GNAME[g]} rung', code=f'Intervention rung {g}', slug=f'quiz-cpv-rung-{g.lower()}',
-                                   ccss=[], weeks='', of=f'RUNG.{STRAND}.{g}')
-    return qid
+def prepare(Q):
+    if Q.get('ready', True) is True and Q.get('_done'): return Q
+    if Q['kind'] == 'path': prepare_path(Q)
+    else: merge_thin(Q)
+    Q['_done'] = True
+    return Q
 
 
-def rung_timeline(r, LID, CM):
-    """[Les] of one rung: its core steps in ladder order with a published lesson of the rung's grade, 2 a week."""
-    g = r['grade']; qid = rung_pseudo(r)
-    out, seen, left = [], set(), []
-    for st in r['steps']:
-        if st.get('kind') != 'core': continue
-        for lid in st.get('lessons') or []:
-            if lid in seen: continue
-            L = LID.get(lid)
-            why = None if L else 'no lesson def'
-            if L and L.get('enrichment'): why = 'enrichment'
-            elif L and gkey(L) != g: why = f'a {gkey(L)} lesson'
-            elif L and not published(L): why = 'not published'
-            if why: left.append((lid, why)); continue
-            seen.add(lid)
-            codes = [c.strip() for c in (L.get('ccss') or '').split(',') if c.strip()]
-            codes += [c for c in re.split(r'[,;]\s*', st.get('ccss') or '') if c and c not in codes]
-            codes += [c for c in CM.get(lid, []) if c not in codes]           # the pacing calendar's codes for the lesson
-            out.append(Les(L, len(out) // RUNG_PACE + 1, codes, qid, g))
-    return out, left
+def merge_thin(Q):
+    """a grade-level week whose new lessons give no usable problem joins the week before (the first week: the next)."""
+    for n in sorted(list(Q['weeks'])):
+        if n not in Q['weeks']: continue
+        if any(usable(x) for x in Q['weeks'][n]): continue
+        ws = sorted(Q['weeks'])
+        prev = [w for w in ws if w < n]; nxt = [w for w in ws if w > n]
+        if not prev and not nxt: continue
+        into = prev[-1] if prev else nxt[0]
+        Q['weeks'][into] = sorted(Q['weeks'][into] + Q['weeks'].pop(n), key=lambda x: x.week)
+        Q['merged'].setdefault(into, []).append(n)
+    return Q
 
 
 def plans():
-    """[quiz set]: {qid, slug, kind, grade, versions: {version: {weeks: {wk: [Les]}, timeline: [Les], prior: [Les]}}}"""
-    RU.load_lessons()
-    sets, CM = {}, {}
-    GR = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5']
-    last_year = {}                                  # pacing -> the grade below's strand timeline (first-week review)
-    for g in GR:
-        this_year = {}
-        for tr in RU.VERSIONS:
-            tl = grade_timeline(g, tr); this_year[tr] = tl
-            for l in tl: CM.setdefault(l.L['id'], []).extend(c for c in l.codes if c not in CM[l.L['id']])
-            weeks = {}
-            for l in tl: weeks.setdefault(l.week, []).append(l)
-            for wk, ls in sorted(weeks.items()):
-                cnt = {}
-                for l in ls: cnt[l.uid] = cnt.get(l.uid, 0) + 1
-                order = [u['unit'] for u in strand_units()]
-                def inrange(uid):
-                    m = re.findall(r'W(\d+)', RU.unit_info(uid).get('weeks') or '')
-                    return bool(m) and int(m[0]) <= wk <= int(m[-1])
-                uid = max(cnt, key=lambda u: (cnt[u], inrange(u), -order.index(u)))
-                qid = unit_pseudo(uid)
-                S = sets.setdefault(qid, dict(qid=qid, kind='unit', grade=g, unit=uid, versions={}))
-                V = S['versions'].setdefault(tr, dict(weeks={}, timeline=tl, prior=last_year.get(tr, [])[-6:]))
-                V['weeks'][wk] = ls
-        last_year = this_year
-    P = json.load(open(os.path.join(RT.SITE, 'intervention', 'pathways.json'), encoding='utf-8'))
-    s = next(x for x in P['strands'] if x['id'] == STRAND)
-    LID = _lessons()
-    prev = []
-    for r in s['rungs']:
-        tl, left = rung_timeline(r, LID, CM)
-        if not tl:
-            print(f'NO QUIZ  rung {r["grade"]}: no core step with a published {r["grade"]} lesson ({len(left)} left out)', flush=True)
-            prev_r = []
-            continue
-        qid = rung_pseudo(r)
-        weeks = {}
-        for l in tl: weeks.setdefault(l.week, []).append(l)
-        sets[qid] = dict(qid=qid, kind='rung', grade=r['grade'], unit=None, left_out=left,
-                         versions={'rung': dict(weeks=weeks, timeline=tl, prior=prev[-6:])})
-        prev = tl
-    for S in sets.values():                         # a thin week (too few problems for most of a quiz) joins the week before
-        for tr, V in S['versions'].items():
-            need = 4
-            ws = sorted(V['weeks'])
-            V['merged'] = {}
-            for i, wk in enumerate(ws):
-                if wk not in V['weeks'] or len(V['weeks']) < 2: continue
-                ls = [l for l in V['weeks'][wk] if usable(l)]
-                if sum(len({sig(v[1]) for v in variants(l)}) for l in ls) >= need: continue
-                prev = [w for w in sorted(V['weeks']) if w < wk]
-                nxt = [w for w in sorted(V['weeks']) if w > wk]
-                into = prev[-1] if prev else nxt[0]
-                V['weeks'][into] = V['weeks'][into] + V['weeks'].pop(wk)
-                V['merged'][into] = V['merged'].get(into, []) + [wk]
-                print(f'MERGED  {RU.slug(S["qid"])} {tr} W{wk:02d} into W{into:02d} (too few problems for a quiz of its own)', flush=True)
-    for u in strand_units():
-        if f'QUIZ.{u["unit"]}' not in sets:
-            print(f'NO QUIZ  {u["unit"]} {u["name"]}: no lesson of its own on any pacing calendar', flush=True)
-    return list(sets.values())
+    """every folder (not prepared: call prepare(Q) before its weeks are used)."""
+    S = seq()
+    return grade_plans(S) + path_plans(S)
 
 
-# ------------------------------------------------------------------ choosing the questions
-_USED = {}            # (quiz set, version, lesson id) -> how many questions this lesson already gave (the next one is new)
+# ------------------------------------------------------------------ items
+_USED = {}
 _EXIST = None
 
 
-def existing_items():
-    """the visible text of every existing assessment question of the strand (unit, rung and strand assessments)."""
+def existing():
+    """the problems and visible questions of every other assessment (unit, domain, rung, strand, placement)."""
     global _EXIST
     if _EXIST is None:
         _EXIST = {'sig': set(), 'src': set()}
         for p in glob.glob(os.path.join(OUT, '*', 'items.json')):
             if os.path.basename(os.path.dirname(p)).startswith('quiz-'): continue
-            d = json.load(open(p, encoding='utf-8'))
-            def walk(o):
+            try: d = json.load(open(p, encoding='utf-8'))
+            except Exception: continue
+            stack = [d]
+            while stack:
+                o = stack.pop()
                 if isinstance(o, dict):
-                    if 'id' in o and 'prompt' in o:
+                    if 'prompt' in o and 'id' in o:
                         sl = o.get('source_lesson')
                         if isinstance(sl, dict) and sl.get('id'): _EXIST['src'].add((sl['id'], sl.get('problem')))
                         _EXIST['sig'].add(sig2(o.get('prompt'), o.get('answer_full') or o.get('answer'), o.get('answer_line')))
-                    for v in o.values(): walk(v)
-                elif isinstance(o, list):
-                    for v in o: walk(v)
-            walk(d)
+                    stack.extend(o.values())
+                elif isinstance(o, list): stack.extend(o)
     return _EXIST
-
-
-def variants(l):
-    """every (P, d, info) this lesson can give, the best first: each problem's A numbers, then each problem's B numbers."""
-    RU.SALT = 'quiz|'
-    cands = RU.lesson_candidates(l, l.uid)
-    out = [(x[1], x[2][0], x[2][1]) for x in cands] + [((x[4] if len(x) > 4 else x[1]), x[3][0], x[3][1]) for x in cands]
-    num = [v for v in out if v[2]['how'] == 'numbers']
-    return num + [v for v in out if v[2]['how'] != 'numbers']
-
-
-def usable(l):
-    return bool(RU.item_codes(l, l.g, l.uid)) and bool(variants(l))
 
 
 def sig2(prompt, ans, line):
@@ -260,7 +270,6 @@ def sig2(prompt, ans, line):
 
 
 def isig(d):
-    """what an existing assessment question shows in its items.json: prompt, full answer, answer line."""
     return sig2(d.get('prompt'), RU.plain(d.get('a')), RU.answer_line(d.get('work')))
 
 
@@ -268,471 +277,892 @@ def sig(d):
     return re.sub(r'\s+', ' ', ' '.join(str(d.get(k) or '') for k in ('prompt', 'work', 'svg')))
 
 
-def take(S, tr, l, in_quiz):
-    """the next unused variant of lesson l for this quiz set and version, not already in the quiz."""
-    vs = variants(l)
+def _variant_wrap(orig):
+    """lesson_items.variant: when the numbers that avoid the unit assessment's cannot be found, new numbers from another seed."""
+    def variant(P, grade, strand, title, form_seed, avoid=()):
+        d, i = orig(P, grade, strand, title, form_seed, avoid=avoid)
+        if avoid and (d is None or i.get('how') != 'numbers'):
+            for av in (list(avoid)[-1:], []):
+                d2, i2 = orig(P, grade, strand, title, form_seed ^ 0x5BD1E995, avoid=av)
+                if d2 is not None and i2.get('how') == 'numbers': return d2, i2
+        return d, i
+    variant.wrapped = True
+    return variant
+
+
+def variants(le):
+    """every (P, d, info) the lesson gives, best first: numbers changed first, problems no assessment uses first."""
+    from tests import lesson_items as LI
+    if not getattr(LI.variant, 'wrapped', False): LI.variant = _variant_wrap(LI.variant)
+    RU.SALT = SALT
+    try: cands = RU.lesson_candidates(le.l, le.uid)
+    except Exception as e:
+        print(f'    lesson_candidates failed for {le.slug}: {type(e).__name__}: {e}', flush=True); cands = []
+    if not RU.item_codes(le.l, le.g, le.uid): return []
+    out = [(x[1], x[2][0], x[2][1]) for x in cands] + [((x[4] if len(x) > 4 else x[1]), x[3][0], x[3][1]) for x in cands]
+    ex = existing()['src']
+    key = lambda v: (v[2]['how'] != 'numbers', (le.id, v[0].label) in ex)
+    return sorted(out, key=key)
+
+
+def usable(le):
+    return bool(variants(le))
+
+
+def take(Q, le, in_quiz):
+    vs = variants(le)
     if not vs: return None
-    k = (S['qid'], tr, l.L['id'])
+    k = (Q['folder'], le.id)
     n0 = _USED.get(k, 0)
-    for allow in (False, True):                     # a question the same as an existing assessment one only when nothing else is left
+    ex = existing()
+    for allow in (0, 1, 2):
         for i in range(len(vs)):
             P, d, info = vs[(n0 + i) % len(vs)]
-            if sig(d) in in_quiz or (not allow and isig(d) in existing_items()['sig']): continue
+            if sig(d) in in_quiz or isig(d) in in_quiz: continue   # never the same question twice in a quiz (audit 2)
+            if allow == 0 and ((le.id, P.label) in ex['src'] or isig(d) in ex['sig']): continue
+            if allow == 1 and isig(d) in ex['sig']: continue
             _USED[k] = n0 + i + 1
             return P, d, info
     return None
 
 
-def review_lessons(V, wk, n):
-    """n lessons taught before week wk (same pacing or rung, same strand), nearest to 1, 2 and 4 weeks before."""
-    here = {l.L['id'] for l in V['weeks'][wk]}
-    tl = [l for l in V['timeline'] if l.week < wk and usable(l) and l.L['id'] not in here]
-    pool = tl or [l for l in V['prior'] if usable(l)]
-    if not pool: return []
-    if not tl:                                      # a first week: the end of last year's strand (grade) or the rung below
-        return [(l, 'prior') for l in pool[-n:]][::-1]
+def fix_words(it):
+    for key in ('prompt', 'work', 'a', 'svg', 'answer', 'answer_full', 'form_prompt', 'form_answer', 'read_aloud'):
+        v = it.get(key)
+        if isinstance(v, str):
+            for a, b in WORD_FIX: v = re.sub(a, b, v)
+            it[key] = v
+    it['accept'] = [re.sub(r'\bhops?\b', 'jumps', a) for a in it.get('accept') or []]
+    it['form_accept'] = [re.sub(r'\bhops?\b', 'jumps', a) for a in it.get('form_accept') or []]
+    return it
+
+
+def review_pick(Q, n, k, exclude):
+    """k lessons taught before week n in this pacing, nearest 1, 2 and 4 weeks before (rotating)."""
+    tl = [x for x in Q['timeline'] if x.week < n and x.id not in exclude and usable(x)]
+    if not tl: return []
+    gaps = list(REVIEW_GAPS)
+    # 2 questions from 3 gaps: always about a month ago, and last week or 2 weeks ago in turn
+    order = ([1, 4, 2] if n % 2 else [2, 4, 1])
     out, used = [], set()
-    for gap in REVIEW_GAPS:
-        if len(out) >= n: break
-        target = wk - gap
-        c = [l for l in tl if l.week <= target and l.L['id'] not in used] or [l for l in tl if l.L['id'] not in used]
+    for gap in order + gaps:
+        if len(out) >= k: break
+        target = n - gap
+        c = [x for x in tl if x.id not in used]
         if not c: break
-        best = max(c, key=lambda l: (l.week if l.week <= target else -l.week, -tl.index(l)))
-        # rotate among a week's lessons so each one comes back
-        same = [l for l in c if l.week == best.week]
-        best = same[(wk + gap) % len(same)]
-        out.append((best, gap)); used.add(best.L['id'])
+        exact = [x for x in c if x.week == target]
+        if exact: pool = exact
+        else:
+            before = [x for x in c if x.week <= target]
+            best = max(before, key=lambda x: x.week).week if before else min(c, key=lambda x: abs(x.week - target)).week
+            pool = [x for x in c if x.week == best]
+        x = pool[(n + gap) % len(pool)]
+        out.append((x, n - x.week)); used.add(x.id)
     return out
 
 
-def build_quiz(S, tr, wk):
-    V = S['versions'][tr]
-    g = S['grade']
-    total = TOTAL.get(g, 7)
-    ls = [l for l in V['weeks'][wk] if usable(l)] or V['weeks'][wk]
-    nrev = 3 if total >= 7 and len(ls) < 3 else 2
-    rev = review_lessons(V, wk, nrev)
-    slots = total - len(rev)
-    plan = []
-    i = 0
-    while len(plan) < slots and i < slots * 4:      # this week's lessons in turn
-        plan.append(ls[i % len(ls)]); i += 1
+def form_answer_ok(it):
+    """an online answer cut short or with an empty slot ("(2, 4)," or "8; ; 5") falls back to the full answer (13 Dec)."""
+    def broken(x):
+        return isinstance(x, str) and (re.search(r'[,;·]\s*$', x.strip()) or any(not y.strip(' ,·') for y in x.split(';')))
+    if broken(it.get('form_answer')):
+        full = it.get('answer_full') or it.get('answer')
+        it['form_answer'] = full
+        it['form_accept'] = [full] + [a for a in it.get('form_accept') or [] if not broken(a) and a != full]
+
+
+def bare_prompt(it):
+    """a problem that is only a number sentence ("9 + 2 + 1 =") gets a short prompt on the student page (audit 2)."""
+    if RU.plain(it.get('prompt') or '').strip(): return
+    w = RU.plain(it.get('work') or '').strip()
+    if w and re.fullmatch(r'[\d,./\s+−×÷=<>()_-]+', w) and re.search(r'[+−×÷]', w):
+        ops = set(re.findall(r'[+−×÷]', w))
+        it['prompt'] = {frozenset('+'): 'Add.', frozenset('−'): 'Subtract.', frozenset('×'): 'Multiply.', frozenset('÷'): 'Divide.'}.get(frozenset(ops), 'Work it out.')
+
+
+def why_out(le):
+    """why a lesson of the week has no question on its quiz, in words for the teacher key."""
+    codes = [c for c in le.l.codes if RU.CODE_RE.match(c)]
+    if not RU.item_codes(le.l, le.g, le.uid):
+        if codes: return f'Its CCSS code ({", ".join(codes[:2])}) is above {gname(le.g)}, so a quiz question would be off grade.'
+        return 'It has no CCSS code (CCSS has no standard for it at this grade), so it has no quiz question.'
+    return 'None of its lesson problems works as a written quiz question.'
+
+
+def build_quiz(Q, n):
+    """the items of one quiz (week n)."""
+    g = Q['grade']
+    ls = [x for x in Q['weeks'][n] if usable(x)]
+    miss = [(x, why_out(x)) for x in Q['weeks'][n] if not usable(x)]
     its, seen = [], set()
-    def add(l, section, gap):
-        got = take(S, tr, l, seen)
-        if not got: return False
-        P, d, info = got
-        seen.add(sig(d))
-        it = RU.make_item(l.uid, tr, 'w', len(its) + 1, l, P, d, info, l.g, wk)
-        f = f'w{wk:02d}'
-        it.update(id=f'{RU.slug(S["qid"])}-{tr}-{f}-{len(its) + 1}', unit=S['qid'], form=f, section=section,
-                  review_of=None if section == 'week' else dict(week=l.week, gap='prior' if gap == 'prior' else wk - l.week, lesson=l.L['id']))
-        if gap == 'prior': it['review_of'].update({'from': 'rung' if S['kind'] == 'rung' else 'grade', 'grade': l.g})
-        ex = existing_items()
-        if isig(d) in ex['sig']: it['reuse'] = 'reused: the same question as an existing assessment'; its.append(it); return True
-        it['reuse'] = 'same lesson problem as an assessment question, new numbers' if (l.L['id'], P.label) in ex['src'] else 'new: a lesson problem no assessment uses'
-        if info['how'] != 'numbers': it['reuse'] = it['reuse'].split(',')[0] + (', as the lesson has it' if 'same' in it['reuse'] else '')
+
+    def add(le, section, gap=None):
+        for _try in range(12):
+            got = take(Q, le, seen)
+            if not got: return False
+            P, d, info = got
+            seen.add(sig(d)); seen.add(isig(d))
+            it = RU.make_item(le.uid, Q['tr'], f'w{n:02d}', len(its) + 1, le.l, P, d, info, g, n)
+            v = 'V|' + sig2(it.get('prompt'), it.get('answer_full') or it.get('answer'), it.get('answer_line'))
+            if v not in seen: seen.add(v); break             # the same words and answer as a question already on this quiz: try another
+        else: return False
+        fix_words(it)
+        form_answer_ok(it)
+        bare_prompt(it)
+        it['read_aloud'] = say_line(it)
+        ex = existing()
+        reuse = ('same question as another assessment' if isig(d) in ex['sig'] else
+                 'same lesson problem as another assessment, ' + ('new numbers' if info['how'] == 'numbers' else 'as the lesson has it')
+                 if (le.id, P.label) in ex['src'] else 'a lesson problem no other assessment uses')
+        it.update(section=section, slug=le.slug, taught_week=le.week, reuse=reuse,
+                  review_of=None if section == 'week' else dict(week=le.week, gap=gap, lesson=le.id))
         its.append(it)
         return True
-    for l in plan: add(l, 'week', None)
-    if len(its) < slots:                             # a lesson ran out of problems: more of the others
-        for l in ls * 3:
-            if len(its) >= slots: break
-            add(l, 'week', None)
-    for l, gap in rev: add(l, 'review', gap)
-    if len(its) < total:                             # still short: one more review lesson (never more than 3 review)
-        more = [x for x in review_lessons(V, wk, 3) if x[0].L['id'] not in {y[0].L['id'] for y in rev}]
-        for l, gap in more:
-            if len(its) >= total or sum(1 for x in its if x['section'] == 'review') >= 3: break
-            add(l, 'review', gap)
-    # this week's questions first, in lesson order, then review
-    wk_its = sorted([x for x in its if x['section'] == 'week'], key=lambda x: [l.L['id'] for l in ls].index(x['lesson']))
-    its = wk_its + [x for x in its if x['section'] == 'review']
-    f = f'w{wk:02d}'
-    for n, it in enumerate(its, 1):
-        it['n'] = n; it['id'] = f'{RU.slug(S["qid"])}-{tr}-{f}-{n}'
-        it['read_aloud'] = nice_read(it)
+
+    if Q['kind'] == 'path':
+        per = PATH_PER if len(ls) >= 3 else 3
+        for r in range(per):
+            for le in ls: add(le, 'week')
+        its.sort(key=lambda it: [x.id for x in ls].index(it['lesson']))
+    else:
+        # decision 3 (Tim): 1 question per new lesson this week, then a 2-question Review from lessons this pacing taught
+        # 1, 2 and 4 weeks before. Never more than CAP_Q in all: a week with more new lessons than room is spread out.
+        rev = review_pick(Q, n, REVIEW_N, {x.id for x in ls})
+        room = CAP_Q - len(rev)
+        wl = ls
+        if len(ls) > room:                                # more new lessons than room: spread over the week
+            step = len(ls) / room
+            wl = [ls[int(i * step)] for i in range(room)]
+            Q['sampled'][n] = [x.slug for x in ls if x not in wl]
+        per = 2 if os.environ.get('WQ_THIN_DOUBLE') and len(wl) <= 2 else 1   # (mockup of the other choice for thin weeks only)
+        for r in range(per):
+            for le in wl: add(le, 'week')
+        its.sort(key=lambda it: [x.id for x in wl].index(it['lesson']))
+        for le, gap in rev: add(le, 'review', gap)
+        if len(rev) < REVIEW_N:                           # a lesson had no problem left: the next nearest lesson instead
+            more = [x for x in review_pick(Q, n, REVIEW_N + 2, {x.id for x in ls}) if x[0].id not in {y[0].id for y in rev}]
+            for le, gap in more:
+                if sum(1 for it in its if it['section'] == 'review') >= REVIEW_N: break
+                add(le, 'review', gap)
+    got = {it['slug'] for it in its if it['section'] == 'week'}
+    for x in ls:
+        if x.slug in got: continue
+        if x.slug in (Q['sampled'].get(n) or []): miss.append((x, 'This week has more new lessons than fit on one quiz.'))
+        else: miss.append((x, 'Its lesson problems are already on this quiz, so it has no question of its own.'))
+    if Q['kind'] == 'grade':
+        mw = set([n] + (Q['merged'].get(n) or []))
+        miss += [(None, s, why) for s, w, why in Q['left'] if w in mw]
+    Q.setdefault('missing', {})[n] = [dict(slug=m[1], title=m[1], why='The lesson is not on the site yet.') if m[0] is None else
+                                      dict(slug=m[0].slug, title=m[0].l.title, why=m[1]) for m in miss]
+    for i, it in enumerate(its, 1):
+        it['n'] = i
+        it['id'] = f'{Q["folder"]}-w{n:02d}-{i}'
     return its
 
 
-def nice_read(it):
-    """the read-aloud line, as a teacher says it: the question; the child's sentence frame on its own ("Then the child
-    says: ..."), never a second "Say:" inside the first; each answer line in order with a pause (…) for each box."""
-    ra = str(it.get('read_aloud') or '')
-    pr = RU.plain(it.get('prompt'))
-    frame = None
-    m = re.search(r'\s*Say:\s*[“"](.+?)[”"]\s*$', pr)
-    if m: frame, pr = m.group(1), pr[:m.start()].strip()
-    rest = re.sub(r'^Say:\s*".*?"(?=\s+[A-Z]|$)', '', ra.strip(), flags=re.S)
-    rest = re.sub(r'\s*Read the answer line:\s*".*?"\.?', '', rest, flags=re.S).strip()
-    lines = []
-    for ln in re.findall(r'<p\b[^>]*class="(?:frame|big)"[^>]*>.*?</p>', str(it.get('work') or ''), flags=re.S):
-        if 'class="box' not in ln: continue
-        t = RU.plain(re.sub(r'<span class="box[^"]*"[^>]*></span>', ' ___ ', ln))
-        t = re.sub(r'\s*_{3}\s*', ' … ', t).strip()
-        t = re.sub(r'\s+([.,])', r'\1', t).replace('….', '…').strip()
-        lines.append(t if re.search(r'[.?!…]$', t) else t + '.')
-    pause = lambda x: re.sub(r'\s+([.,])', r'\1', re.sub(r'\s*_{2,}\s*', ' … ', x)).replace('….', '…').strip()
-    out = f'Say: "{pr}"'
-    if frame: out += f' Then the child says: "{pause(frame)}"'
-    if lines:
-        pt = 'Point to the picture.'
-        if rest.startswith(pt): out += ' ' + pt; rest = rest[len(pt):].strip()
-        out += ' Point to each box as you read: "' + ' '.join(lines) + '"'
-    return (out + (' ' + rest if rest else '')).strip()
+# ------------------------------------------------------------------ read-aloud line (short, natural)
+OPW = {'+': 'plus', '−': 'minus', '-': 'minus', '×': 'times', '÷': 'divided by', '=': 'equals', '<': 'is less than', '>': 'is greater than'}
+
+
+def _eq_words(s):
+    s = re.sub(r'\s*([+−×÷=<>])\s*', lambda m: f' {OPW.get(m.group(1), m.group(1))} ', s)
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def _blank_q(line):
+    """a sentence with blanks (___) as a short question, or None."""
+    l = line.strip().rstrip('.').strip()
+    nb = l.count('___')
+    if not nb: return None
+    if re.fullmatch(r'[\d,./\s+−×÷=<>()_-]+', l):                 # a number sentence
+        if nb == 1 and re.search(r'=\s*___$', l): return f'What is {_eq_words(l[:l.rindex("=")])}?'
+        if nb == 1 and re.match(r'^___\s*=', l): return f'What is {_eq_words(l[l.index("=") + 1:])}?'
+        if nb == 1 and re.fullmatch(r'[\d,./\s]+___[\d,./\s]+', l):     # QC 15 Dec: "56 ___ 65" asks for a sign, not a number
+            a, b = [x.strip() for x in l.split('___')]
+            return f'Which sign goes between {a} and {b}: greater than, less than or equal to?'
+        if nb == 1: return f'What number is missing in {_eq_words(l.replace("___", "box"))}?'
+        return 'What numbers are missing in the number sentence?'
+    m = re.fullmatch(r'(.+?)\s+(is|are)\s+___', l)
+    if m and nb == 1:
+        sub = m.group(1)
+        sub = sub[0].lower() + sub[1:] if sub[:2] not in ('I ',) and not re.match(r'[A-Z]{2}', sub) else sub
+        return f'What {m.group(2)} {sub}?'
+    m = re.fullmatch(r'There (are|is) ___ (.+)', l)
+    if m and nb == 1: return f'How many {m.group(2)}?' if not m.group(2).startswith(('altogether', 'in ', 'left', 'more')) else f'How many are there {m.group(2)}?'
+    parts = re.findall(r'___\s+([A-Za-z][A-Za-z ]*?)(?=\s+and\s+___|\s*$|\s*,)', l)
+    if parts and len(parts) == nb and re.fullmatch(r'(___\s+[A-Za-z ]+?)(\s*(,|and)\s*___\s+[A-Za-z ]+?)*', l):
+        return 'How many ' + ' and how many '.join(p.strip() for p in parts) + '?'
+    if nb == 1 and re.fullmatch(r'___\s+[A-Za-z ]+', l): return f'How many {l.replace("___", "").strip()}?'
+    return None
+
+
+def say_line(it):
+    """what the teacher reads: the prompt, then the answer line as a short question (never "blank")."""
+    pr = RU.plain(it.get('prompt')).strip()
+    out = [pr] if pr else []
+    wh = str(it.get('work') or '')
+    lines = [RU.plain(x) for x in re.split(r'<br\s*/?>|</p>|</div>|<p\b[^>]*>|<div\b[^>]*>', wh)]
+    w = RU.plain(wh)
+    ch = it.get('choices') or []
+    if ch and len(ch) <= 4 and all(len(c) <= 16 for c in ch):
+        out.append(('Is it ' + ', '.join(ch[:-1]) + ' or ' + ch[-1] + '?') if len(ch) > 1 else '')
+    elif w and '___' in w:
+        qs = []
+        for s in [y for x in lines for y in re.split(r'(?<=[.?])\s+(?=[A-Z0-9])', x)]:
+            if '___' not in s: continue
+            q = _blank_q(s)
+            if q and q.lower().rstrip('?') not in pr.lower(): qs.append(q)
+        out += qs[:2]
+    if not any(out) and w:                              # no prompt and no blank: a bare number sentence ("9 + 2 + 1 =")
+        l = w.strip().rstrip('.').strip()
+        if re.fullmatch(r'[\d,./\s+−×÷=<>()-]+', l) and re.search(r'[+−×÷]', l):
+            out.append(f'What is {_eq_words(l.rstrip("=").strip())}?' if l.endswith('=') else f'Solve {_eq_words(l)}.')
+    s = ' '.join(x for x in out if x).replace('___', '').strip()
+    s = re.sub(r'\s+', ' ', s).replace(' ?', '?').replace(' .', '.')
+    if s and s[-1] not in '.?!': s += '.'
+    return s
 
 
 # ------------------------------------------------------------------ gate
-def gate(S, tr, wk, its):
+def gate(Q, n, its):
     from tests import lesson_items as LI
     F = []
     def add(level, where, rule, msg): F.append(dict(level=level, where=where, rule=rule, msg=msg))
-    g = S['grade']; name = f'{RU.slug(S["qid"])} {tr} W{wk:02d}'
-    V = S['versions'][tr]
-    week_ids = {l.L['id'] for l in V['weeks'][wk]}
-    before = ({l.L['id'] for l in V['timeline'] if l.week < wk} | {l.L['id'] for l in V['prior']}) - week_ids
-    total = TOTAL.get(g, 7)
-    if not 6 <= len(its) <= 8: add('FAIL', name, 'count', f'{len(its)} questions (6 to 8)')
+    g = Q['grade']; name = f'{Q["folder"]} W{n:02d}'
+    week_ids = {x.id for x in Q['weeks'][n]}
+    before = {x.id for x in Q['timeline'] if x.week < n} - week_ids
     nw = sum(1 for it in its if it['section'] == 'week'); nr = len(its) - nw
-    if nw <= nr: add('FAIL', name, 'balance', f'{nw} on this week, {nr} review: most must be on this week')
-    if nr > 3: add('FAIL', name, 'review', f'{nr} review questions (2 or 3)')
-    if nr < 2 and before: add('WARN', name, 'review', f'only {nr} review question(s)')
-    if not before: add('WARN', name, 'review', 'nothing taught before this week in the strand: no review')
+    lo = 4
+    if not its: add('FAIL', name, 'count', 'no question')
+    elif len(its) > CAP_Q: add('FAIL', name, 'count', f'{len(its)} questions (at most {CAP_Q})')
+    elif len(its) < lo: add('WARN', name, 'count', f'only {len(its)} questions')
+    if Q['kind'] == 'path':
+        if nr: add('FAIL', name, 'review', 'a pathway quiz has no review section')
+        if len(its) != PATH_PACE * PATH_PER: add('WARN', name, 'count', f'{len(its)} questions (pathway: {PATH_PACE * PATH_PER})')
+    else:
+        if nw <= nr: add('WARN', name, 'balance', f'{nw} on this week, {nr} review (decision 3: 1 per new lesson + 2 review)')
+        if nr > 3: add('FAIL', name, 'review', f'{nr} review questions (2, at most 3)')
+        if nr < 2 and before: add('WARN', name, 'review', f'only {nr} review question(s)')
+        if not before: add('WARN', name, 'review', 'nothing taught before this week in this pacing: no review')
+        if len(its) < TARGET.get(g, 7) - 1: add('WARN', name, 'count', f'{len(its)} questions (aim {TARGET.get(g, 7)})')
     if len({sig(it) for it in its}) != len(its): add('FAIL', name, 'repeat', 'the same question twice')
-    LID = {l.L['id']: l for l in V['timeline'] + V['prior']}
+    vis = [sig2(it.get('prompt'), it.get('answer_full') or it.get('answer'), it.get('answer_line')) for it in its]
+    if len(set(vis)) != len(vis): add('FAIL', name, 'repeat', 'the same question twice (same words and answer, choices in another order)')
+    LID = {x.id: x for x in Q['timeline']}
     for it in its:
         w = f'{name} {it["n"]}'
         if it['section'] == 'week' and it['lesson'] not in week_ids: add('FAIL', w, 'alignment', f'{it["lesson"]} not taught this week')
         if it['section'] == 'review' and it['lesson'] not in before: add('FAIL', w, 'alignment', f'{it["lesson"]} not taught before this week')
-        l = LID[it['lesson']]
+        le = LID.get(it['lesson'])
         if not it['ccss']: add('FAIL', w, 'ccss', 'no CCSS code')
         for c in it['ccss']:
             if not RU.CODE_RE.match(c): add('FAIL', w, 'ccss', f'{c} is not a CCSS code')
             if RU.code_g(c) > RU.gnum(g): add('FAIL', w, 'ccss', f'{c} is above {g}')
-        P = next((p for p in LI.problems(l.L) if p.label == it['source']), None)
-        if P is None: add('FAIL', w, 'source', f'{it["source"]} of {l.L["id"]} not found')
-        else:
+        P = next((p for p in LI.problems(le.l.L) if p.label == it['source']), None) if le else None
+        # a written parallel problem (render_unit_test.PARALLEL_POST) is not in the lesson file: its source is right
+        par = P is None and bool(le) and any(k[0] == le.id and v['sibling'] == it['source'] for k, v in RU.PARALLEL_POST.items())
+        if P is None and not par: add('FAIL', w, 'source', f'{it["source"]} of {it["lesson"]} not found')
+        elif P is not None:
             e0 = [t for _x, t in LI.equations(LI.filled_text(P.orig))]
             e1 = [t for _x, t in LI.equations(LI.filled_text(it))]
+            if it.get('split') and all(e1): e1 = e0
             if e0 != e1: add('FAIL', w, 'answer', f'a number sentence changed truth ({e0} -> {e1})')
         if not str(it.get('a') or '').strip() or not str(it.get('answer') or '').strip(): add('FAIL', w, 'answer', 'no answer')
-        if not it.get('read_aloud'): add('FAIL', w, 'read-aloud', 'no read-aloud line')
-        txt = ' '.join(RU.plain(it.get(k)) for k in ('prompt', 'work', 'a')) + ' ' + it['read_aloud']
-        if '—' in txt or '–' in txt and re.search(r'[A-Za-z] – [A-Za-z]', txt): add('FAIL', w, 'language', 'dash')
+        ra = it.get('read_aloud') or ''
+        if not ra: add('FAIL', w, 'read-aloud', 'no read-aloud line')
+        if re.search(r'\bblank\b|___', ra): add('FAIL', w, 'read-aloud', f'"blank" in the read-aloud line: {ra}')
+        txt = ' '.join(RU.plain(it.get(k)) for k in ('prompt', 'work', 'a')) + ' ' + ra
+        if '—' in txt: add('FAIL', w, 'language', 'em dash')
         if RU.MONEY_US.search(txt): add('FAIL', w, 'language', 'US money words')
         if RU.BANNED.search(txt): add('FAIL', w, 'language', 'banned word')
-        if re.search(r'\b(test|TA|intervention|reteach)\b', txt): add('FAIL', w, 'language', 'a word not for students')
-        if not RU.text_ok(it, l.g): add('FAIL', w, 'language', 'text rules (render_unit_test.text_ok)')
+        m = NOT_STUDENT.search(txt + ' ' + re.sub(r'<[^>]+>', ' ', str(it.get('svg') or '')))
+        if m: add('FAIL', w, 'language', f'"{m.group(0)}" on the page')
+        if not RU.text_ok(it, g): add('FAIL', w, 'language', 'text rules (render_unit_test.text_ok)')
         if it['how'].startswith('as in the lesson'): add('WARN', w, 'numbers', 'no number to change: as the lesson has it')
-        if isig(it) in existing_items()['sig']: add('WARN', w, 'repeat', 'the same as an existing assessment question (the lesson has no other)')
+        if it['reuse'].startswith('same question'): add('WARN', w, 'repeat', 'the same as another assessment question (the lesson has no other)')
     return F
 
 
-# ------------------------------------------------------------------ the paper JSON (awsaj-paper/1), built in the player
-def week_label(S, wk):
-    return f'Week {wk}' if S['kind'] == 'rung' else f'W{wk:02d}'
+# ------------------------------------------------------------------ page
+QCSS = """
+.phead .hdr > .pn { visibility: hidden; } .phead .hdr > .hdate { margin-right: 0; } .pfoot .pnslot { visibility: visible; }
+.qtitle { display: flex; align-items: center; justify-content: center; gap: 2.6mm; margin-top: 2.6mm; }
+.qtitle h1 { font: 700 21pt Lexend, sans-serif; margin: 0 0 0 1mm; color: #111; line-height: 1.1; }
+.qchip { display: inline-block; font: 700 9.5pt Lexend, sans-serif; color: #fff; border-radius: 4mm; padding: 0.7mm 3mm; white-space: nowrap; }
+.qchip.key { background: #c62828; }
+.qsub { text-align: center; font: 12.5pt Andika, sans-serif; color: #333; margin: 1mm 0 2.6mm; padding-bottom: 2.4mm; border-bottom: 3px solid #1f5fa8; }
+.scorestrip { border: 1.5px solid #b9c0c8 !important; border-radius: 2.2mm !important; padding: 1.6mm 3.5mm !important; }
+.scorestrip .sbox { width: 12mm !important; height: 8mm !important; border: 2px solid #333 !important; border-radius: 1.3mm; }
+.scorestrip .ra { font-size: 10.5pt !important; color: #333 !important; }
+.bar.sec-new, .bar.sec-rev, .bar.sec-path { color: #fff; border-radius: 1.6mm; font-size: 13pt; }
+.bar.sec-new { background: #1f5fa8; border-color: #1f5fa8; } .bar.sec-rev { background: #5b6b7b; border-color: #5b6b7b; }
+.bar.sec-path { background: #7b3fa0; border-color: #7b3fa0; }
+.bar .hint { color: #fff !important; opacity: 1 !important; font-weight: 400; }
+.row > .cell, .cell.full { border: 2px solid #1f5fa8 !important; border-radius: 3mm !important; }
+.row > .cell.rvc { border-color: #5b6b7b !important; }
+/* 7 mm blue circled numbers on every assessment (Tim, 13 Dec) */
+.qh > .num, .cband > .num { width: 7mm; height: 7mm; line-height: 7mm; font-size: 12.5pt; background: #1f5fa8; flex: none; margin-right: 2.2mm; }
+.qh > .prompt { padding-top: 0.5mm; font-weight: 700; }
+/* a narrow cell (2 a row): the prompt keeps its own column beside the number, never wrapping under it */
+.row > .cell:not(:only-child) > .qh > .num { float: left; }
+.row > .cell:not(:only-child) > .qh > .prompt { display: block; margin-left: 9.2mm; }
+.cell.calcA .cband { padding-left: 11mm !important; padding-top: 2mm !important; }
+.cell.calcA .cband > .ccss { float: none !important; display: table; margin: 0 -9mm 1mm auto !important; }
+.cell.calcA .cband > .cpr { font-weight: 700; text-align: left; }
+.pick.kc { outline: 0.9mm solid #c62828; outline-offset: 0.6mm; border-radius: 2mm; color: #c62828; }
+"""
 
 
-def gap_words(it):
-    r = it.get('review_of') or {}
-    gp = r.get('gap')
-    if gp == 'prior': return 'review from last year' if r.get('from') == 'grade' else 'review from the rung below'
-    return 'last week' if gp == 1 else 'about a month ago' if gp in (4, 5) else f'{gp} weeks ago'
+def gname(g): return RU.GNAME[g]
 
 
-NUM_RE = re.compile(r'\d{1,3}(,\d{3})+|\d+')
+_PKU = None
 
 
-def box_answers(it):
-    """each answer box's answer, in order (the same reading as the paper's own key and the Form)."""
-    w = str(it.get('work') or '')
-    nbox = len(re.findall(r'<span class="box', w))
-    if not nbox: return []
-    ann = R2.annotate_answers({k: it.get(k) for k in ('prompt', 'work', 'a') if it.get(k) is not None})
-    an = re.findall(r'data-an="([^"]*)"', str(ann.get('work') or ''))
-    wtxt = RU.plain(w)
-    if wtxt.count('___') == nbox:                   # read each blank off the answer text by the frame
-        pat = r'\s*'.join(re.escape(x) for x in re.split(r'\s+', wtxt.strip())).replace(re.escape('___'), r'(.+?)')
-        for src in (RU.plain(it.get('a')), str(it.get('answer') or '')):
-            m = re.search('^' + pat + r'(?=$|[.;,·(]|\s)', src) or re.search(pat + r'(?=$|[.;,·(]|\s)', src)
-            if m and all(x.strip() for x in m.groups()):
-                an = [x.strip() for x in m.groups()]; break
-    if len(an) != nbox and nbox == 1 and it.get('answer'): an = [str(it['answer']).strip()]
-    if len(an) != nbox:
-        parts = [x.strip() for x in str(it.get('form_answer') or '').split(';')]
-        an = parts if len(parts) == nbox and all(parts) else [''] * nbox
-    an = [H.unescape(x) for x in an]
-    # a number in a box must be a whole number of the answer text (never a piece of 8,550): else the key gives the note only
-    full = ' '.join([RU.plain(it.get('a')), str(it.get('answer') or ''), str(it.get('form_answer') or '')])
-    toks = set(re.findall(r'(?<![\d,])\d{1,3}(?:,\d{3})+(?![\d])|(?<![\d,])\d+(?![\d,])|(?<![\d,])\d+(?=,\s)', full))
-    if any(NUM_RE.fullmatch(x) and x not in toks for x in an): an = [''] * nbox
-    return an
+def pk_unit_of():
+    """PK lesson title (lower case) -> its site unit name (unit_map.json step_titles)."""
+    global _PKU
+    if _PKU is None:
+        _PKU = {}
+        try:
+            um = json.load(open(os.path.join(B, 'handoff', 'team', 'tests', 'unit_map.json'), encoding='utf-8'))
+            for u in um['units']:
+                if u.get('grade') != 'PK': continue
+                for t in u.get('step_titles') or []: _PKU.setdefault(t.strip().lower(), u['name'].replace(' & ', ' and '))
+        except Exception: pass
+    return _PKU
 
 
-def paper_work(it):
-    """the answer area as the paper prints it, for the player: answer lines (p.frame / p.big) with each box marked by its
-    number of digit spaces only (data-n; 0 = a box for a word or a sign), words to circle in place (span.pick), choices
-    to circle (p.choices span.ch), write lines (div.wline) and drawings (div.vis svg). No answer is in it."""
-    w = str(it.get('work') or '')
-    if not w.strip(): return '', []
-    an = box_answers(it)
-    k = iter(range(len(an)))
-    def box(m):
-        x = an[next(k)]
-        n = len(x.replace(',', '')) if NUM_RE.fullmatch(x) and len(x.replace(',', '')) <= 9 else 0
-        return f'<span class="box" data-n="{n}"></span>'
-    w = re.sub(r'<span class="box[^"]*"[^>]*></span>', box, w)
-    # an inline bordered word (the lessons' "900 / 1,000" to circle) is a word to circle in place, like span.pick
-    w = re.sub(r'<span style="display:inline-block;border:[^"]*">', '<span class="pick">', w)
-    w = re.sub(r'\s(?:style|data-aw|data-an)="[^"]*"', '', w)
-    return w, an
+def dark(hx, f=0.72):
+    h = hx.lstrip('#'); r, gg, b = (int(h[i:i + 2], 16) for i in (0, 2, 4))
+    return '#%02x%02x%02x' % (int(r * f), int(gg * f), int(b * f))
 
 
-def item_json(it, S):
-    """one question in the paper player's generic shape (PAPER_ITEM_FORMAT.md); KEY fields are only shown in the key."""
-    t = teacher_item(it, S)
-    ch = list(it.get('choices') or [])
-    work, an = paper_work(it)
-    pa = str(it['answer'])
-    o = dict(id=it['id'], n=it['n'], prompt=RU.plain(it['prompt']), svg=it.get('svg') or '', ccss=it['ccss'],
-             kind='circle' if ch else ('number' if NUM_RE.fullmatch(pa) else 'text'), choices=ch, work=work,
-             answer_line=RU.answer_line(it.get('work')) or '', read_aloud=it['read_aloud'],
-             source_lesson=dict(title=it['lesson_title'], url=f'/lessons/{it["lesson_slug"]}/', problem=it['source']),
-             teacher=dict(introduce=('This week: ' if it['section'] == 'week' else 'Review (' + gap_words(it) + '): ') + it['lesson_title'] + '.',
-                          say=it['read_aloud'], if_stuck='Read the question again. "Show me with your finger." Then move on. '
-                          + t['if_few_miss'] + ' ' + t['if_most_miss']),
-             nowrite=dict(mode='point' if ch or 'class="pick"' in work else 'say'),
-             # KEY (never in the student view)
-             answer=pa, paper_answer=pa, answer_full=it['answer_full'] or pa, accept=it['form_accept'])
-    if an: o['box_answers'] = an
-    if len(an) >= 2 and all(an):                    # Show steps: one box at a time, in the paper's order (no made-up working)
-        labels = []
-        for line in re.findall(r'<p\b.*?</p>', str(it.get('work') or ''), flags=re.S):
-            segs = RU.plain(line).split('___')
-            for i in range(len(segs) - 1):
-                after = re.split(r'\s+and\s+|[.;:]\s|,\s|[.;:]$', segs[i + 1])[0].strip()
-                before = re.split(r'[.;:]\s|,\s|\s+and\s+', segs[i])[-1].strip().rstrip(' =')
-                lab = after if re.match(r'^[A-Za-z]', after) else before
-                labels.append(lab if re.search(r'[A-Za-z0-9]', lab) and not re.fullmatch(r'[\d,]+', lab) else '')
-        st = [dict(do=(labels[i] if i < len(labels) and labels[i] else f'Box {i + 1}')[:40], change=a) for i, a in enumerate(an)]
-        st.append(dict(do='The answer', change=pa))
-        o['steps'] = st
-    if 'class="pick"' in work:                      # the right word(s) to circle
-        picks = [RU.plain(x) for x in re.findall(r'<span class="pick">(.*?)</span>', work)]
-        low = ' ' + RU.plain(it.get('a') or pa).lower() + ' '
-        right = [i for i, x in enumerate(picks) if re.search(r'(?<![a-z])' + re.escape(x.lower()) + r'(?![a-z])', low)]
-        if right: o['pick_answers'] = right
-    return o
+def unit_week(Q, n):
+    """Tim 15 Dec: a grade-level quiz belongs to its domain block and is numbered by the block's own weeks (unit week 1,
+    unit week 2 ...), so it moves with its unit when the pacing changes. Pathway quizzes: their own week n."""
+    if Q['kind'] == 'path': return n
+    b = (Q['block'].get(n) or {}).get('id')
+    ws = sorted(m for m in Q['weeks'] if (Q['block'].get(m) or {}).get('id') == b)
+    return ws.index(n) + 1 if n in ws else n
 
 
-def paper_json(S, tr, wk, its):
-    u = RU.unit_info(S['qid']); g = u['grade']
+def qname(Q, n):
+    return f'Week {unit_week(Q, n)} quiz'
+
+
+def subtitle(Q, n, its=None):
+    g = Q['grade']
+    if Q['kind'] == 'path': return f'{strand_label(Q["strand"], g)} pathway · review day'
+    ls = Q['weeks'][n]
+    if g == 'PK':                                   # the site unit most of this week's lessons belong to (a week on a block
+        c = collections.Counter(pk_unit_of().get(x.l.title.strip().lower()) for x in ls)   # boundary can teach the next block)
+        c.pop(None, None)
+        if c: return c.most_common(1)[0][0]
+        return (Q['block'].get(n) or {}).get('name', '')
+    c = collections.Counter(x.extra.get('strand') for x in ls if x.extra.get('strand'))
+    if c:
+        top = c.most_common()
+        names = [strand_label(s, g) for s, k in top if k == top[0][1]][:2]
+        return ' · '.join(names)
+    b = Q['block'].get(n) or {}
+    return DNAME.get(b.get('domain'), b.get('name', ''))
+
+
+def chips(Q):
+    g = Q['grade']
+    if Q['kind'] == 'path':
+        return [(f'{gname(g)} step', STEP_COLOR), ('Pathway', PURPLE)]
+    return [(gname(g), dark(RT.GRADE_COLOR[g])), (PNAME[Q['tr']], PCOLOR[Q['tr']])]
+
+
+def foot_text(Q, n, sub):
+    g = Q['grade']
+    if Q['kind'] == 'path': return f'{strand_label(Q["strand"], g)} pathway · {gname(g)} step · Week {n} quiz · Awsaj Academy'
+    return f'{gname(g)} · {sub} · {qname(Q, n)} (calendar week {n}) · {PNAME[Q["tr"]]} · Awsaj Academy'
+
+
+def qrange(a, b):
+    return f'Question {a}' if a == b else f'Questions {a} and {b}' if b == a + 1 else f'Questions {a} to {b}'
+
+
+def build_html(Q, n, its, key=False):
+    import render_sheet2 as R2, render_html as RH
+    g = Q['grade']; G_ = gname(g)
+    R2.GRADE = G_; R2.MSTEP_COMPACT = False
+    css = re.sub(r'@page\s*\{.*?\}\s*\}', '', RT.RS.css(R2.STYLE), flags=re.S)
+    sub = subtitle(Q, n)
+    ch = ''.join(f'<span class="qchip" style="background:{c}">{H.escape(t)}</span>' for t, c in chips(Q))
+    if key: ch += '<span class="qchip key">Answer key</span>'
+    head = (f'<div class="hdr"><div>Name: <span style="width:96mm">&nbsp;</span></div>'
+            f'<div>Date: <span style="width:44mm">&nbsp;</span></div></div>'
+            f'<div class="qtitle">{ch}<h1>{qname(Q, n)}</h1></div><div class="qsub">{H.escape(sub)}{"" if Q["kind"] == "path" else f" · calendar week {n}"}</div>')
+    foot = f'<span>{H.escape(foot_text(Q, n, sub))}</span>'
+    blocks = []
+    def blk(inner, grow=False):
+        inner = R2._num_space(inner, G_, 1, 180)
+        inner = RH.stack_fracs(R2.flatten_svgs(R2.flexcells(inner)))
+        inner = R2._cap_minh(inner)
+        blocks.append(f'<div class="blk{" grow" if grow else ""}">{inner}</div>')
+    blk(f'<div class="scorestrip"><span class="sc"><b>Score</b> <span class="sbox"></span>/ {len(its)}</span>'
+        f'<span class="ra">Your teacher reads every question.</span></div>')
+    secs = (('week', 'This week', 'sec-path' if Q['kind'] == 'path' else 'sec-new'), ('review', 'Review', 'sec-rev'))
+    for sec, label, cls in secs:
+        idx = [i for i, it in enumerate(its) if it['section'] == sec]
+        if not idx: continue
+        cells = []
+        for i in idx:
+            c = RU.cell(its[i], i + 1, i, key)
+            if sec == 'review': c = re.sub(r'class="((?:hasgrid )?)cell\b', r'class="\1cell rvc', c, count=1)
+            cells.append(c)
+        rs = RT.rows_of(cells, G_)
+        if Q['kind'] == 'path':
+            nl = len({its[i]['lesson'] for i in idx}); per = round(len(idx) / max(1, nl))
+            hint = f'{nl} lesson{"s" if nl != 1 else ""} · {per} questions each'
+        else:
+            hint = qrange(idx[0] + 1, idx[-1] + 1)
+        bar = f'<div class="bar {cls}">{label}<span class="hint">{hint}</span></div>'
+        blk(bar + rs[0], grow=True)
+        for r in rs[1:]: blk(r, grow=True)
+    pool = ''.join(blocks)
+    if key: pool = fill_keys(pool, its)
+    pk = g == 'PK'
+    style = (css + R2.LAYOUT_CSS + R2.GRADE_CSS + (R2.PK_CSS if pk else '') + RH.FRAC_CSS + R2.FRAC_SHEET_CSS + RT.TEST_CSS + RU.CSS3
+             + (RU.KEY_DGT_CSS if key else '') + QCSS)
+    body = f'pk fillg {R2.GRADE_SCALE["PK4"]}' if pk else RT._grade_body(g)
+    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>{qname(Q, n)} · {H.escape(G_)}</title><style>{style}</style></head>'
+            f'<body class="{body}"><template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
+            f'<div id="pages"></div><div id="pool">{pool}</div><script>{R2.PAGINATE_JS}</script></body></html>')
+
+
+BOX_OPEN = RU.BOX_OPEN
+
+
+def _span_end(h, start):
+    """index just after the </span> that closes the <span ...> opened at start."""
+    return RU._span_end(h, start)
+
+
+def _box_answers(it, k):
+    """the item's answer split into k box answers, or None (render_unit_test.box_answers)."""
+    return RU.box_answers(it, k)
+
+
+def fill_keys(pool, its):
+    """the key: each item's answers in red in its own boxes, picks and picture cells (render_unit_test.fill_keys,
+    shared by every assessment since QC 15 Dec); the red note stays only when something could not be filled, on its
+    own row at the bottom of the card."""
+    return RU.fill_keys(pool, its)
+
+
+# ------------------------------------------------------------------ key notes
+NX_CSS = ('table.nx { width: 100%; border-collapse: collapse; table-layout: fixed; margin-top: 2mm; } '
+          'table.nx th { background: #2e7d4f; color: #fff; font: 700 8.5pt Lexend, sans-serif; text-align: left; padding: 1.2mm 1.5mm; } '
+          'table.nx td { border-bottom: 0.8px solid #c9d3de; padding: 1.2mm 1.5mm; vertical-align: top; } table.nx tr { break-inside: avoid; } '
+          'h2.nx { font: 700 11pt Lexend, sans-serif; color: #2e7d4f; margin: 4mm 0 0; } .sec { font: 700 7.5pt Lexend, sans-serif; color: #fff; '
+          'border-radius: 1.5mm; padding: 0.2mm 1.4mm; } h2.nx { break-after: avoid; } ')
+
+
+def when_text(Q, it):
+    if Q['kind'] == 'path': return f'Week {it["taught_week"]} of the pathway'
+    if it['section'] == 'week': return f'This week (W{it["taught_week"]:02d})'
+    gp = (it.get('review_of') or {}).get('gap')
+    ago = 'last week' if gp == 1 else f'{gp} weeks ago'
+    return f'Review: taught W{it["taught_week"]:02d} ({ago})'
+
+
+def notes_html(Q, n, its):
+    import render_html as RH
+    g = Q['grade']
+    rows = []
+    for it in its:
+        acc = ' · '.join(H.escape(a) for a in RU.key_accept(it))
+        link = f'<a href="../../{it["slug"]}/">{H.escape(it["lesson_title"])}</a>'
+        sc = BLUE if it['section'] == 'week' else GRAY
+        rows.append(f'<tr><td class="n">{it["n"]}</td><td class="ans">{RH.stack_fracs(H.escape(it["answer_full"] or it["answer"]))}</td>'
+                    f'<td>{RH.stack_fracs(acc)}</td><td>{"<br>".join(it["ccss"])}</td>'
+                    f'<td>{link}<br><span style="color:#555">{when_text(Q, it)} · {H.escape(it["source"])}</span></td>'
+                    f'<td>{PNAME[Q["tr"]]}</td><td>{H.escape(it["read_aloud"])}</td></tr>')
+    head = ('<tr><th style="width:7mm">#</th><th style="width:30mm">Answer</th><th style="width:34mm">Accepted forms</th>'
+            '<th style="width:20mm">CCSS</th><th style="width:62mm">Source lesson</th><th style="width:17mm">Pacing</th><th>Read aloud</th></tr>')
+    nx, groups = [], {}
+    for it in its: groups.setdefault(it['lesson'], []).append(it)
+    for lid, grp in groups.items():
+        it = grp[0]
+        link = f'<a href="../../{it["slug"]}/">{H.escape(it["lesson_title"])}</a>'
+        qs = ', '.join(str(x['n']) for x in grp)
+        few = f'Review {link} in the Short lesson Review part, or use its support pills with those students.'
+        most = f'Teach {link} again to the whole class before going on.'
+        nx.append(f'<tr><td><b>{qs}</b></td><td>{link}<br><span style="color:#555">{when_text(Q, it)}</span></td><td>{few}</td><td>{most}</td></tr>')
     nw = sum(1 for it in its if it['section'] == 'week')
-    young = g in RU.READ_ALOUD
-    groups = {}
-    for it in its: groups.setdefault((it['section'], it['lesson']), []).append(it)
-    nxt = []
-    for (sec, _l), grp in groups.items():
-        t = teacher_item(grp[0], S)
-        nxt.append(f'Questions {", ".join(str(x["n"]) for x in grp)} ({"this week" if sec == "week" else "review"}): '
-                   f'a few miss it: {t["if_few_miss"]} Most miss it: {t["if_most_miss"]}')
-    sec = [dict(title='This week', color=TEAL, items=[item_json(it, S) for it in its if it['section'] == 'week']),
-           dict(title='Review', color='#0b5755', items=[item_json(it, S) for it in its if it['section'] == 'review'])]
-    return {'format': 'awsaj-paper/1',
-            'about': 'A weekly quiz. The paper player (lessons/paper/) makes the slides, the key and the printable paper from this '
-                     'file. Built by lessons/_kit/render_weekly_quiz.py; blank items and keys only, no student data.',
-            'paper': dict(kind='weekly-quiz', title=f'Weekly quiz: {u["name"]}', subtitle=f'{VNAME[tr]} · {week_label(S, wk)}',
-                          grade=g, unit=u.get('code', ''), pacing=VNAME[tr], week=week_label(S, wk), color=TEAL,
-                          minutes=round(len(its) * RU.MIN_PER_ITEM[g] * 1.4), read_aloud_all=young,
-                          lessons=[l.title for l in S['versions'][tr]['weeks'][wk]],
-                          teacher=dict(
-                              launch=['Say: "Today is our weekly quiz. It is short. It shows me what you know."',
-                                      f'Say: "Questions 1 to {nw} are about this week. The last questions are review."',
-                                      'Say: "I read every question. Listen. Look at the picture."' if young
-                                      else 'Say: "Put up your hand. I can read a question to you."',
-                                      'Say: "You can point, say or write your answer. Do your best."'],
-                              routine=[('Read every question aloud' if young else 'Read a question aloud when a student asks')
-                                       + ', one at a time. Point to the picture. Do not read out numbers that are only in the picture.',
-                                       'No timer, no calculator. Give it on the last day of the week.'],
-                              access='Point, say or write: every answer counts. Write down what the student shows; do not help with the math.',
-                              going_over='After the quiz: go over each question with Show steps, then Show answer.',
-                              next=['Mark with the key: 1 point per question. Score this week out of '
-                                    f'{nw} and review out of {len(its) - nw}.',
-                                    'Enter the answers in the Google Form (Teacher entered paper copy), first names or class numbers only.'] + nxt)),
-            'sections': [x for x in sec if x['items']]}
+    sub = subtitle(Q, n)
+    if Q['kind'] == 'path':
+        lead = (f'<p class="lead"><b>Pathway review-day quiz</b>, {H.escape(strand_label(Q["strand"], g))} pathway, {gname(g)} step, week {n}. '
+                f'The pathway teaches 3 new lessons a week and then a review day: give this quiz on the review day. '
+                f'{len(its)} questions, 2 on each lesson of the week. About {round(len(its) * 1.5)} minutes. No timer, no calculator.</p>')
+    else:
+        lead = (f'<p class="lead"><b>Weekly quiz</b>, {gname(g)}, {PNAME[Q["tr"]]} pacing, W{n:02d} ({H.escape(sub)}). '
+                f'Questions 1 to {nw} check the new lessons this pacing taught this week'
+                + (f'; questions {nw + 1} to {len(its)} review lessons taught about 1, 2 and 4 weeks ago' if nw < len(its) else '')
+                + f'. Give it on the last day of the week. About {round(len(its) * 1.5)} minutes. No timer, no calculator.</p>')
+    lead += ('<ul class="rules"><li>Read every question aloud (the read-aloud line below). Point to the picture; do not read out numbers '
+             'that are only in the picture. The student may point, say or write the answer.</li>'
+             '<li><b>Score:</b> 1 point per question; a question with 2 or more boxes scores 1 only when every box is right.</li></ul>')
+    title = (f'Week {n} quiz · {H.escape(strand_label(Q["strand"], g))} pathway · {gname(g)} step · Key' if Q['kind'] == 'path'
+             else f'{qname(Q, n)} · {gname(g)} · {PNAME[Q["tr"]]} · Key')
+    return (f'<style>{NX_CSS}</style><h1>{title}<small>answers, accepted forms, CCSS, source lessons, read-aloud</small></h1>'
+            f'{lead}<table class="kt">{head}{"".join(rows)}</table>'
+            f'<h2 class="nx">What to do next</h2><table class="nx"><tr><th style="width:16mm">Questions</th><th style="width:62mm">Lesson</th>'
+            f'<th>A few students miss it</th><th style="width:70mm">Most of the class misses it</th></tr>{"".join(nx)}</table>'
+            + missing_html(Q, n))
 
 
-def build_files(S, tr, wk, its):
-    """<pacing>-wNN.json in the quiz's folder (nothing else: no HTML, PDF or cut-out)."""
-    d = os.path.join(OUT, RU.slug(S['qid'])); os.makedirs(d, exist_ok=True)
-    f = f'{tr}-w{wk:02d}'
-    json.dump(paper_json(S, tr, wk, its), open(os.path.join(d, f + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    return f + '.json'
+def missing_html(Q, n):
+    """the week's lessons that have no question on this quiz, and why (teacher key only; audit 2)."""
+    ms = (Q.get('missing') or {}).get(n) or []
+    if not ms: return ''
+    rows = ''.join(f'<tr><td><a href="../../{H.escape(m["slug"])}/">{H.escape(m["title"])}</a></td><td>{H.escape(m["why"])}</td>'
+                   f'<td>Check it in class with the lesson\'s own exit ticket.</td></tr>' for m in ms)
+    return (f'<h2 class="nx">Lessons this week with no quiz question</h2><table class="nx"><tr><th style="width:62mm">Lesson</th>'
+            f'<th>Why</th><th style="width:62mm">What to do</th></tr>{rows}</table>')
 
 
-def clean_folder(sl):
-    """delete the old HTML, PDF and cut-out PNG files of a quiz folder (papers are built in the player)."""
-    d = os.path.join(OUT, sl); n = 0
-    for p in glob.glob(os.path.join(d, '*.html')) + glob.glob(os.path.join(d, '*.pdf')) + glob.glob(os.path.join(d, 'paper', '*.png')):
-        os.remove(p); n += 1
-    if os.path.isdir(os.path.join(d, 'paper')) and not os.listdir(os.path.join(d, 'paper')): os.rmdir(os.path.join(d, 'paper'))
-    return n
+# ------------------------------------------------------------------ files
+def build_files(Q, n, its, fc, report):
+    g = Q['grade']
+    d = os.path.join(OUT, Q['folder']); os.makedirs(d, exist_ok=True)
+    f = f'w{n:02d}'
+    design = max(1, math.ceil(len(its) / 4)); cap = design + 1
+    sh, kh = build_html(Q, n, its), build_html(Q, n, its, key=True)
+    pdf = os.path.join(d, f'{f}.pdf'); kpdf = os.path.join(d, f'{f}-key-answers.pdf')
+    rep, krep, doc, kdoc = RT.print_pair(sh, kh, cap, pdf, kpdf, fc, design)
+    npdf = os.path.join(d, f'{f}-key-notes.pdf')
+    ndoc = RT.render_notes(notes_html(Q, n, its), npdf, fc)
+    RT.merge_pdfs([kpdf, npdf], os.path.join(d, f'{f}-key.pdf'))
+    os.replace(os.path.join(d, f'{f}-key-answers.html'), os.path.join(d, f'{f}-key.html'))
+    RT.append_notes_to_html(os.path.join(d, f'{f}-key.html'), ndoc)
+    os.remove(kpdf); os.remove(npdf)
+    import assessment_space as AS
+    for x in (f'{f}.html', f'{f}-key.html'):
+        try: AS.one(os.path.join(d, x), fc, pdf=True)
+        except Exception as e: print(f'    assessment_space {x}: {type(e).__name__}: {e}', flush=True)
+    import check_test_layout as CL
+    r = CL.check_one(dict(unit=Q['folder'], test=f, pdf=pdf, html=sh, pages=rep['pages'], cap=cap, design=design, rep=rep,
+                          doc=doc, kdoc=kdoc, items=len(its), grade=gname(g), its=its))
+    for x in r['findings']:
+        if x['rule'] == 'calc' and x['level'] == 'FAIL': x['level'] = 'WARN'; x['msg'] += ' (quiz: WARN)'
+    report.append(r)
+    del doc, kdoc
+    import gc; gc.collect()
+    return rep['pages'], r
 
 
-def items_json(S, built):
-    u = RU.unit_info(S['qid'])
-    sl = RU.slug(S['qid'])
-    out = dict(about='Weekly quiz items for the Forms generator (one Google Form per quiz): blank items and keys only, no student '
-                     'data. One quiz per week of the unit or rung, in each pacing. Every item has section ("week" or "review") and '
-                     'review_of. The paper, its key and the slides are built by the paper player from each form\'s JSON (paper). '
-                     'Built by lessons/_kit/render_weekly_quiz.py.',
-               kind='quiz', quiz_of=S['kind'], unit=u.get('of'), name=u['name'], grade=u['grade'], strand=SNAME, strand_slug=STRAND, slug=sl,
+def item_json(Q, n, it):
+    f = f'w{n:02d}'
+    return dict(id=it['id'], n=it['n'], section=it['section'], review_of=it['review_of'], ccss=it['ccss'],
+                prompt=RU.plain(it['prompt']), form_prompt=it['form_prompt'], form=it['form_how'] or 'as on paper', kind=it['form_kind'],
+                choices=it['choices'], answer=it['form_answer'], accept=it['form_accept'], paper_answer=it['answer'],
+                answer_full=it['answer_full'], points=1, help=it['read_aloud'], read_aloud=it['read_aloud'], model_boxes=it['model_boxes'],
+                answer_line=RU.answer_line(it.get('work')), scoring=it.get('scoring', 'auto'),
+                picture=bool(RU.picture_svg(it)), image=None,
+                picture_ref=(dict(html=f'{Q["folder"]}/{f}.html', cell=f'youdo-{it["n"] - 1}') if RU.picture_svg(it) else None),
+                source_lesson=dict(id=it['lesson'], title=it['lesson_title'], url=f'/lessons/{it["slug"]}/', slug=it['slug'],
+                                   week=(f'W{it["taught_week"]:02d}' if Q['kind'] == 'grade' else f'Week {it["taught_week"]}'),
+                                   problem=it['source'], helper=it['helper']),
+                how=it['how'], reuse=it['reuse'], numbers_changed=it['mapping'],
+                next=dict(few_miss='Review it in the Short lesson Review part or with its support pills.',
+                          most_miss='Teach the lesson again to the whole class.'))
+
+
+def write_items(Q, built):
+    sl = Q['folder']
+    g = Q['grade']
+    out = dict(about='Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every '
+                     'item has section ("week" or "review"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py '
+                     'from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.',
+               kind='quiz', quiz_of='pathway' if Q['kind'] == 'path' else 'grade', grade=g, slug=sl,
                ways=['Student online', 'Teacher entered paper copy', 'Teacher read aloud'],
                normalize=['strip', 'lowercase', 'collapse_spaces', 'remove_commas_in_numbers', 'unicode_fractions',
                           'units_long_or_short', 'money_QR_either_side'], versions={})
-    if S.get('left_out'): out['left_out'] = [dict(lesson=a, why=b) for a, b in S['left_out']]
-    for tr, W in built.items():
-        V = S['versions'][tr]
-        v = dict(name=VNAME[tr], lessons_per_week=RU.VPACE[tr] if S['kind'] == 'unit' else RUNG_PACE, forms={})
-        for wk, (its, js, F) in sorted(W.items()):
-            fk = f'w{wk:02d}'
-            # paper: the quiz's own JSON; the paper player prints the paper and the key from it (no PDF is committed)
-            v['forms'][fk] = dict(name=f'Weekly quiz {week_label(S, wk)}', week=wk, paper=f'{sl}/{js}', key=f'{sl}/{js}',
-                                  player=f'lessons/paper/?src=lessons/tests/{sl}/{js}', minutes=round(len(its) * RU.MIN_PER_ITEM[u['grade']] * 1.4),
-                                  lessons=[dict(id=l.L['id'], title=l.title) for l in V['weeks'][wk]],
-                                  gate=dict(fail=sum(f['level'] == 'FAIL' for f in F), warn=sum(f['level'] == 'WARN' for f in F), findings=F),
-                                  items=[dict(id=it['id'], n=it['n'], section=it['section'], review_of=it['review_of'], ccss=it['ccss'],
-                                              prompt=RU.plain(it['prompt']), form_prompt=it['form_prompt'], form=it['form_how'] or 'as on paper',
-                                              kind=it['form_kind'], choices=it['choices'], answer=it['form_answer'], accept=it['form_accept'],
-                                              paper_answer=it['answer'], answer_full=it['answer_full'], points=1,
-                                              help=it['read_aloud'], read_aloud=it['read_aloud'], model_boxes=it['model_boxes'],
-                                              answer_line=RU.answer_line(it.get('work')), scoring=it.get('scoring', 'auto'),
-                                              picture=bool(RU.picture_svg(it)), image=None,   # no cut-out: the Form picture comes from the player
-                                              source_lesson=dict(id=it['lesson'], title=it['lesson_title'], url=f'/lessons/{it["lesson_slug"]}/',
-                                                                 problem=it['source'], helper=it['helper']),
-                                              how=it['how'], reuse=it['reuse'], numbers_changed=it['mapping'])
-                                         for it in its])
-        out['versions'][tr] = v
-    for v in out['versions'].values():             # a "choice" whose answer is several of its choices (order them, pick 2)
-        for f in v['forms'].values():
-            for x in f['items']:
-                if x['kind'] != 'choice': continue
-                n = lambda t: re.sub(r'\s+', ' ', str(t)).strip().lower()
-                if any(n(a) in [n(c) for c in x['choices']] for a in x['accept']): continue
-                parts = [p for p in re.split(r',\s+(?=\d)|\s+and\s+|;\s*', str(x['answer'])) if p.strip()]
-                if len(parts) >= 2 and all(n(p) in [n(c) for c in x['choices']] for p in parts):
-                    if ' and ' in str(x['answer']) and len(parts) < len(x['choices']):
-                        x.update(multi=True, accept=parts, form_prompt=x['form_prompt'] + ' Tick every right answer.')
-                    else:                          # put them in order: the student types the list
-                        x.update(kind='text', choices=[], form='rephrased',
-                                 form_prompt=x['prompt'] + ' ' + ', '.join(x['choices']) + '. Type them in order, with a comma between them.')
-    return out
+    if Q['kind'] == 'path':
+        out.update(strand=Q['strand'], strand_name=Q['strand_name'], lessons_per_week=PATH_PACE,
+                   skipped_optional=Q.get('skipped_optional', []), left_out=[dict(lesson=a, why=b) for a, b in Q['left']])
+    else:
+        out.update(pacing=Q['tr'], left_out=[dict(lesson=a, week=w, why=b) for a, w, b in Q['left']])
+    v = dict(name=PNAME[Q['tr']] + ('' if Q['kind'] == 'path' else ' pacing'), forms={})
+    for n, (its, pages, F, L) in sorted(built.items()):
+        fk = f'w{n:02d}'
+        v['forms'][fk] = dict(name=qname(Q, n), week=n, unit_week=unit_week(Q, n), block=(Q.get('block', {}).get(n) or {}).get('name'), subtitle=subtitle(Q, n), paper=f'{sl}/{fk}.pdf', key=f'{sl}/{fk}-key.pdf',
+                              html=f'{sl}/{fk}.html', key_html=f'{sl}/{fk}-key.html', pages=pages, minutes=round(len(its) * 1.5),
+                              merged_weeks=Q['merged'].get(n, []), sampled_out=Q['sampled'].get(n, []), left_out=(Q.get('missing') or {}).get(n, []),
+                              lessons=[dict(slug=x.slug, id=x.id, title=x.l.title) for x in Q['weeks'][n]],
+                              gate=dict(fail=sum(f['level'] == 'FAIL' for f in F), warn=sum(f['level'] == 'WARN' for f in F), findings=F,
+                                        layout_fail=sum(f['level'] == 'FAIL' for f in L), layout_warn=sum(f['level'] == 'WARN' for f in L)),
+                              items=[item_json(Q, n, it) for it in its])
+    out['versions'][Q['tr']] = v
+    json.dump(out, open(os.path.join(OUT, sl, 'items.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 
 # ------------------------------------------------------------------ run
-def teacher_item(it, S):
-    """teacher wording for one question, for the player (the same words as the key's teacher page)."""
-    t = it['lesson_title']
-    if it['section'] == 'week':
-        few = f'Reteach {t} in a small group next week (Group view; the instructional assistant can lead it).'
-        most = f'Teach {t} again to the whole class (its I Do and We Do) before new lessons.'
-    else:
-        r = it.get('review_of') or {}
-        pre = 'from last year' if r.get('from') == 'grade' else 'preskill from the rung below' if r.get('gap') == 'prior' else 'taught earlier'
-        few = f'A short warm-up on {t} ({pre}): 1 or 2 of its You Do problems.'
-        most = f'Put {t} in the warm-up every day next week.'
-    return dict(say=it['read_aloud'], access='The student may point, say or write the answer.', if_few_miss=few, if_most_miss=most,
-                lesson_url=f'/lessons/{it["lesson_slug"]}/', lesson_problem=it['source'])
+def run_folder(Q, weeks, check_only, fc, report):
+    res = []
+    built = {}
+    p = os.path.join(OUT, Q['folder'], 'items.json')
+    old = {}
+    if weeks and os.path.isfile(p):                      # one week rebuilt: keep the others in items.json
+        try: old = json.load(open(p, encoding='utf-8'))['versions'][Q['tr']]['forms']
+        except Exception: old = {}
+    for n in sorted(Q['weeks']):
+        its = build_quiz(Q, n)                            # every week in order (the problem rotation depends on the weeks before)
+        if weeks and n not in weeks: continue
+        F = gate(Q, n, its)
+        nf = sum(f['level'] == 'FAIL' for f in F)
+        nr = sum(1 for it in its if it['section'] == 'review')
+        print(f"{'FAIL' if nf else 'PASS'}  {Q['folder']:<44} W{n:02d}  {len(Q['weeks'][n])} lessons, {len(its)} questions ({nr} review)  "
+              f"({nf} FAIL, {len(F) - nf} WARN)", flush=True)
+        for f in F:
+            if f['level'] == 'FAIL': print(f"    FAIL {f['rule']:<10} {f['where']:<40} {f['msg']}", flush=True)
+        pages, L = None, []
+        if not check_only and its and not nf:
+            pages, r = build_files(Q, n, its, fc, report)
+            L = r['findings']
+            while any(f['level'] == 'FAIL' and f['rule'] == 'pages' for f in L) and len(its) > 3:
+                # over the page cap: one question fewer (a second review question first, then a lesson's extra question,
+                # never a lesson's only question) and print it again
+                cnt = collections.Counter(it['lesson'] for it in its if it['section'] == 'week')
+                drop = next((i for i in range(len(its) - 1, -1, -1) if its[i]['section'] == 'review'), None) if nr >= 2 else None
+                if drop is None:
+                    drop = next((i for i in range(len(its) - 1, -1, -1) if its[i]['section'] == 'week' and cnt[its[i]['lesson']] > 1), None)
+                if drop is None: break
+                print(f"    over the page cap: dropped Q{its[drop]['n']} ({its[drop]['section']}) and printed again", flush=True)
+                its.pop(drop)
+                for i, it in enumerate(its, 1): it['n'] = i; it['id'] = f'{Q["folder"]}-w{n:02d}-{i}'
+                F = gate(Q, n, its); nf = sum(f['level'] == 'FAIL' for f in F)
+                nr = sum(1 for it in its if it['section'] == 'review')
+                report.pop()
+                if nf: break
+                pages, r = build_files(Q, n, its, fc, report)
+                L = r['findings']
+        built[n] = (its, pages, F, L)
+        res.append(dict(folder=Q['folder'], week=n, items=len(its), review=nr, fail=nf, warn=len(F) - nf,
+                        layout_fail=sum(f['level'] == 'FAIL' for f in L), layout_warn=sum(f['level'] == 'WARN' for f in L)))
+    if not check_only and built:
+        write_items(Q, built)
+        if old:
+            d = json.load(open(p, encoding='utf-8'))
+            forms = d['versions'][Q['tr']]['forms']
+            for k, x in old.items(): forms.setdefault(k, x)
+            d['versions'][Q['tr']]['forms'] = dict(sorted(forms.items()))
+            json.dump(d, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    return res
+
+
+def plan_print(all_q):
+    n = 0
+    for Q in all_q:
+        ws = ' '.join(f'W{w:02d}:{len(ls)}' + (f'+{Q["merged"][w]}' if w in Q['merged'] else '') for w, ls in sorted(Q['weeks'].items()))
+        print(f'{Q["folder"]:<44} {len(Q["weeks"]):2d} quizzes  {ws}')
+        n += len(Q['weeks'])
+    print('quizzes:', n)
+
+
+def check_pdfs():
+    """The site serves wNN.pdf and wNN-key.pdf for every quiz week (Tim, 13 Dec: one PDF per week, student and key).
+    FAIL: a week in items.json without both PDFs, a PDF that does not open, a page count that is not the built one
+    (student) or is fewer (key), a file over the host's 25 MiB, a gate or layout FAIL, or a PDF with no week in items.json."""
+    import pypdf
+    fails, n, size = [], 0, 0
+    for p in sorted(glob.glob(os.path.join(OUT, 'quiz-*', 'items.json'))):
+        d = json.load(open(p, encoding='utf-8'))
+        want = set()
+        for tr, v in d['versions'].items():
+            for fk, f in v['forms'].items():
+                g = f['gate']
+                if g['fail'] or g.get('layout_fail'): fails.append(f'{d["slug"]}/{fk}: gate {g["fail"]} FAIL, layout {g.get("layout_fail", 0)} FAIL')
+                pg = {}
+                for kind in ('paper', 'key'):
+                    rel = f[kind]; want.add(os.path.basename(rel)); fp = os.path.join(OUT, rel)
+                    if not os.path.isfile(fp): fails.append(f'{rel}: missing'); continue
+                    n += 1; sz = os.path.getsize(fp); size += sz
+                    if sz > 25 * 1024 * 1024: fails.append(f'{rel}: {sz / 1e6:.1f} MB, over 25 MiB')
+                    try:
+                        r = pypdf.PdfReader(fp); pg[kind] = len(r.pages)
+                        if not r.pages[0].extract_text().strip(): fails.append(f'{rel}: first page has no text')
+                    except Exception as e: fails.append(f'{rel}: does not open ({e.__class__.__name__})')
+                if 'paper' in pg and f.get('pages') and pg['paper'] != f['pages']: fails.append(f'{f["paper"]}: {pg["paper"]} pages, built {f["pages"]}')
+                if 'paper' in pg and 'key' in pg and pg['key'] < pg['paper']: fails.append(f'{f["key"]}: {pg["key"]} pages, fewer than the student {pg["paper"]}')
+        for fp in glob.glob(os.path.join(os.path.dirname(p), '*.pdf')):
+            if os.path.basename(fp) not in want: fails.append(f'{d["slug"]}/{os.path.basename(fp)}: no week in items.json')
+    for x in fails: print('FAIL', x)
+    print(f'quiz PDFs: {n} files, {size / 1e6:.1f} MB, {len(fails)} FAIL')
+    return 1 if fails else 0
 
 
 def main(argv):
     if '--page' in argv: return write_page()
+    if '--check-pdfs' in argv: return check_pdfs()
+    if '--jobs' in argv: return run_jobs(int(argv[argv.index('--jobs') + 1]), [a for a in argv if a in ('--check-only',)])
     t0 = time.time()
-    S_all = plans()
+    RU.load_lessons()
+    all_q = plans()
     if '--plan' in argv:
-        n = 0
-        for S in S_all:
-            for tr, V in S['versions'].items():
-                print(RU.slug(S['qid']), tr, ' '.join(f'W{w:02d}:{len(ls)}' for w, ls in sorted(V['weeks'].items())))
-                n += len(V['weeks'])
-        print('quizzes:', n); return 0
-    only = argv[argv.index('--only') + 1:] if '--only' in argv else None
+        for Q in all_q: prepare(Q)
+        plan_print(all_q); return 0
+    want = {}
+    for a in argv:
+        if a.startswith('--') or a.isdigit(): continue
+        f, _, w = a.partition(':')
+        want.setdefault(f, set())
+        if w: want[f].add(int(w))
     check_only = '--check-only' in argv
-    existing_items()
-    nfail, nq, gone = 0, 0, 0
-    for S in S_all:
-        sl = RU.slug(S['qid'])
-        if only and sl not in only: continue
-        built = {}
-        for tr in [v for v in ('standard', 'priority', 'essential', 'rung') if v in S['versions']]:
-            V = S['versions'][tr]
-            for wk in sorted(V['weeks']):
-                its = build_quiz(S, tr, wk)
-                F = gate(S, tr, wk, its)
-                nf = sum(f['level'] == 'FAIL' for f in F); nfail += nf; nq += 1
-                nr = sum(1 for it in its if it['section'] == 'review')
-                print(f"{'FAIL' if nf else 'PASS'}  {sl:<38} {tr:<9} {week_label(S, wk):<7} {len(V['weeks'][wk])} lessons, "
-                      f"{len(its)} questions ({nr} review)  ({nf} FAIL, {len(F) - nf} WARN)", flush=True)
-                for f in F:
-                    if f['level'] == 'FAIL': print(f"    FAIL {f['rule']:<10} {f['where']:<40} {f['msg']}")
-                js = None
-                if not check_only and not nf:
-                    js = build_files(S, tr, wk, its)
-                built.setdefault(tr, {})[wk] = (its, js, F)
-        if not check_only:
-            d = os.path.join(OUT, sl); os.makedirs(d, exist_ok=True)
-            gone += clean_folder(sl)
-            json.dump(items_json(S, built), open(os.path.join(d, 'items.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    print(f'{nq} quizzes, {nfail} FAIL, {gone} old HTML/PDF/PNG files deleted, {time.time() - t0:.0f}s')
-    return 1 if nfail else 0
+    fc = None
+    if not check_only:
+        from weasyprint.text.fonts import FontConfiguration
+        fc = FontConfiguration()
+    existing()
+    report, res = [], []
+    for Q in all_q:
+        if want and Q['folder'] not in want: continue
+        prepare(Q)
+        if not Q['weeks']: print(f'NO QUIZ  {Q["folder"]}: no usable lesson ({len(Q["left"])} left out)', flush=True); continue
+        res += run_folder(Q, want.get(Q['folder']) if want else None, check_only, fc, report)
+    nf = sum(r['fail'] for r in res); lf = sum(r['layout_fail'] for r in res)
+    if not check_only:
+        import check_test_layout as CL
+        txt = CL.report_text(report)
+        print('\n'.join(l for l in txt.split('\n') if not l.startswith('PASS')))
+    print(f'{len(res)} quizzes, {sum(r["items"] for r in res)} questions, gate {nf} FAIL, layout {lf} FAIL, {time.time() - t0:.0f}s', flush=True)
+    return 1 if nf or lf else 0
 
 
+def run_jobs(k, extra):
+    """every folder in k processes (a folder is never split: its weeks share the problem rotation)."""
+    import subprocess
+    RU.load_lessons()
+    all_q = plans()
+    size = lambda Q: len({x.week for x in Q['timeline']}) if Q['kind'] == 'grade' else len(Q['rung']['steps']) / 3
+    all_q.sort(key=lambda Q: -size(Q))
+    buckets = [[] for _ in range(k)]; load = [0] * k
+    for Q in all_q:
+        i = load.index(min(load)); buckets[i].append(Q['folder']); load[i] += size(Q)
+    logs = []
+    procs = []
+    for i, b in enumerate(buckets):
+        lg = open(f'/tmp/weekly-quiz-job{i}.log', 'w'); logs.append(lg)
+        procs.append(subprocess.Popen([sys.executable, os.path.abspath(__file__)] + b + extra, stdout=lg, stderr=subprocess.STDOUT))
+    rc = [p.wait() for p in procs]
+    for lg in logs: lg.close()
+    print('job exit codes', rc, 'logs /tmp/weekly-quiz-job*.log')
+    return max(rc)
+
+
+# ------------------------------------------------------------------ review page, index json, report
 def write_page():
-    """lessons/tests/quiz-cpv-list/index.html (review page) and index.json (the list, for the assessment strip later)."""
-    os.makedirs(LIST_DIR, exist_ok=True)
-    rows, idx, stats = [], [], dict(quizzes=0, questions=0, week=0, review=0, reused=0, new=0, as_is=0)
-    order = {'PK': 0, 'K': 1, 'G1': 2, 'G2': 3, 'G3': 4, 'G4': 5, 'G5': 6}
-    ds = [json.load(open(p, encoding='utf-8')) for p in glob.glob(os.path.join(OUT, 'quiz-cpv-*', 'items.json'))]
-    ds.sort(key=lambda d: (d['quiz_of'] == 'rung', order[d['grade']], d['slug']))
+    S = seq()
+    ds = []
+    for p in sorted(glob.glob(os.path.join(OUT, 'quiz-*', 'items.json'))):
+        try: ds.append(json.load(open(p, encoding='utf-8')))
+        except Exception: pass
+    order = {g: i for i, g in enumerate(GR)}
+    sname = strand_names()
+    sorder = {s['id']: i for i, s in enumerate(S['pathway'])}
+    ds.sort(key=lambda d: (d['quiz_of'] == 'pathway', sorder.get(d.get('strand'), 0), order[d['grade']], TRS.index(d['pacing']) if d.get('pacing') in TRS else 0))
+    idx, rows = [], []
+    st = collections.Counter()
+    per = collections.defaultdict(lambda: collections.Counter())
+    thin, sampled = [], []
     for d in ds:
         for tr, v in d['versions'].items():
             links = []
             for fk, f in v['forms'].items():
                 its = f['items']
-                stats['quizzes'] += 1; stats['questions'] += len(its)
+                st['quizzes'] += 1; st['questions'] += len(its)
+                key = (d['grade'], tr) if d['quiz_of'] == 'grade' else ('path', d['strand'])
+                per[key]['quizzes'] += 1; per[key]['questions'] += len(its)
                 for it in its:
-                    stats['week' if it['section'] == 'week' else 'review'] += 1
-                    if it['reuse'].startswith('same'): stats['reused'] += 1
-                    else: stats['new'] += 1
-                    if it['how'].startswith('as in'): stats['as_is'] += 1
-                # the paper player: Slides (student view), Key slides, and the printable paper and key (Print or Save as PDF)
-                pl = f'../../paper/?src=lessons/tests/{f["paper"]}'
-                links.append(f'<span class="q"><b>{H.escape(f["name"].replace("Weekly quiz ", ""))}</b> <a href="{pl}">Slides</a>'
-                             f'<a href="{pl}&amp;view=key">Key slides</a><a href="{pl}&amp;print=sheet.html" target="_blank" rel="noopener">Print</a>'
-                             f'<a href="{pl}&amp;view=key&amp;print=sheet.html" target="_blank" rel="noopener">Print key</a></span>')
-                idx.append(dict(kind='quiz', quiz_of=d['quiz_of'], unit=d['unit'], grade=d['grade'], strand=STRAND, version=tr, week=f['week'],
-                                label=f['name'], paper=f'lessons/tests/{f["paper"]}', player=f['player'],
-                                items_json=f'lessons/tests/{d["slug"]}/items.json', path=f'versions.{tr}.forms.{fk}.items',
-                                questions=len(its), lessons=[l['title'] for l in f['lessons']]))
+                    st['week' if it['section'] == 'week' else 'review'] += 1
+                    st['numbers' if it['how'] == 'numbers changed' else 'as_is'] += 1
+                    st['new_problem' if it['reuse'].startswith('a lesson problem') else 'same_problem' if it['reuse'].startswith('same lesson') else 'same_question'] += 1
+                g = f['gate']
+                st['gate_fail'] += g['fail']; st['gate_warn'] += g['warn']; st['layout_fail'] += g.get('layout_fail', 0); st['layout_warn'] += g.get('layout_warn', 0)
+                if f.get('merged_weeks'): thin.append((d['slug'], fk, f['merged_weeks']))
+                if f.get('sampled_out'): sampled.append((d['slug'], fk, f['sampled_out']))
+                links.append(f'<a href="{f["paper"]}">{f["week"]}</a><a class="k" href="{f["key"]}">key</a>')
+                idx.append(dict(kind=d['quiz_of'], grade=d['grade'], pacing=tr if d['quiz_of'] == 'grade' else 'pathway',
+                                strand=d.get('strand'), week=f['week'], title=f['name'], subtitle=f.get('subtitle'),
+                                files=dict(paper=f'lessons/tests/{f["paper"]}', key=f'lessons/tests/{f["key"]}'),
+                                # on GitHub only (the site serves the two PDFs per week: Tim, 13 Dec)
+                                git_only=dict(html=f'lessons/tests/{f["html"]}', key_html=f'lessons/tests/{f["key_html"]}',
+                                              items=f'lessons/tests/{d["slug"]}/items.json'),
+                                path=f'versions.{tr}.forms.{fk}.items', questions=len(its),
+                                review=sum(1 for it in its if it['section'] == 'review'),
+                                lessons=[x['slug'] for x in f['lessons']],
+                                ccss=sorted({c for it in its for c in it['ccss']}), merged_weeks=f.get('merged_weeks', []),
+                                gate=dict(fail=g['fail'], warn=g['warn'], layout_fail=g.get('layout_fail', 0))))
+            label = (f'{d["grade"]} · {PNAME[tr]}' if d['quiz_of'] == 'grade' else f'{sname.get(d["strand"], d["strand"])} · {gname(d["grade"])} step')
             rows.append(f'<tr><td><span class="g" style="background:{RT.GRADE_COLOR[d["grade"]]}">{d["grade"]}</span></td>'
-                        f'<td>{H.escape(d["name"])}<br><span class="muted">{H.escape(d["unit"] or "")}</span></td><td>{H.escape(v["name"])}</td>'
-                        f'<td class="files">{" ".join(links)}<br><span class="muted"><a href="../{d["slug"]}/items.json">items.json</a></span></td></tr>')
+                        f'<td>{H.escape(label)}<br><span class="muted">{d["slug"]}</span></td><td>{len(v["forms"])}</td>'
+                        f'<td class="files">{" ".join(links)}</td></tr>')
     page = (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
             f'<title>Weekly Quizzes Review</title><meta name="robots" content="noindex"><style>{RT.PILOT_CSS}'
-            f'.files .q{{display:inline-block;margin:0 .9em .35em 0;white-space:nowrap}} .files .q a{{display:inline-block;margin-left:.35em;'
-            f'padding:.35em .6em;min-height:44px;box-sizing:border-box;line-height:2;border:1px solid #0F7C7A;border-radius:6px;text-decoration:none}}</style></head><body><main>'
-            f'<h1>Weekly quizzes: Counting and Place Value (pilot)</h1><p class="sub">One weekly quiz per week of each unit (in each pacing) '
-            f'and each Intervention rung. 6 or 7 questions, about 10 minutes: most on that week\'s lessons, 2 or 3 spaced review. '
-            f'Each quiz opens in the paper player: Slides, Key slides, and Print (the paper or the key, to print or save as a PDF). '
-            f'{stats["quizzes"]} quizzes, {stats["questions"]} questions. Built {time.strftime("%Y-%m-%d")}.</p>'
-            f'<div class="wrap"><table><tr><th>Grade</th><th>Unit or rung</th><th>Pacing</th><th>Weekly quizzes</th></tr>{"".join(rows)}</table></div>'
+            f'a.k{{font-size:.85em;margin-right:.7em;margin-left:.15em}} .files a{{white-space:nowrap}}</style></head><body><main>'
+            f'<h1>Weekly quizzes</h1><p class="sub">Grade level (PK to Grade 5, one quiz per week in each pacing: this week\'s new lessons, '
+            f'then 2 review questions from about 1, 2 and 4 weeks before) and pathway review-day quizzes (3 lessons a week, 2 questions '
+            f'each). {st["quizzes"]} quizzes, {st["questions"]} questions. Built {time.strftime("%Y-%m-%d")} from lessons/_kit/assess/sequence.json. '
+            f'Report: <a href="WEEKLY_QUIZ_REPORT.md">WEEKLY_QUIZ_REPORT.md</a>.</p>'
+            f'<div class="wrap"><table><tr><th>Grade</th><th>Pacing or pathway</th><th>Quizzes</th><th>Week (paper, key)</th></tr>{"".join(rows)}</table></div>'
             f'</main></body></html>')
-    open(os.path.join(LIST_DIR, 'index.html'), 'w', encoding='utf-8').write(page)
-    json.dump(dict(about='Weekly quizzes (pilot, Counting and Place Value). Not read by assess.js yet: see handoff/WEEKLY_QUIZ_PILOT_REPORT.md.',
-                   generated=time.strftime('%Y-%m-%d'), counts=stats, quizzes=idx),
-              open(os.path.join(LIST_DIR, 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    print(stats)
+    open(os.path.join(OUT, 'weekly-quizzes.html'), 'w', encoding='utf-8').write(page)
+    json.dump(dict(about='Weekly quizzes: grade level (per grade, pacing and week) and pathway review-day quizzes (per strand, grade step '
+                         'and week). Built by lessons/_kit/render_weekly_quiz.py. Not read by assess.js yet. The site serves one student PDF and one key PDF per '
+                         'week (files); the HTML sources and items.json stay on GitHub (git_only).',
+                   generated=time.strftime('%Y-%m-%d'), counts=dict(st), quizzes=idx),
+              open(os.path.join(OUT, 'weekly-quizzes.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    write_report(ds, st, per, thin, sampled, S)
+    print(dict(st))
     return 0
+
+
+def write_report(ds, st, per, thin, sampled, S):
+    sname = strand_names()
+    L = ['# Weekly quizzes: report', '',
+         f'Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence.json` ({time.strftime("%Y-%m-%d")}). '
+         'Review page: `lessons/tests/weekly-quizzes.html`; index: `lessons/tests/weekly-quizzes.json`.', '',
+         '## Totals', '',
+         f'- **{st["quizzes"]} quizzes, {st["questions"]} questions** ({st["week"]} on the week\'s lessons, {st["review"]} review).',
+         f'- Numbers changed: {st["numbers"]}; the lesson problem as printed (no number to change): {st["as_is"]}.',
+         f'- Problem source: {st["new_problem"]} use a lesson problem no other assessment uses; {st["same_problem"]} the same lesson problem '
+         f'as a unit/domain/rung item (mostly with new numbers); {st["same_question"]} the same question as another assessment (the lesson had nothing else).',
+         f'- Gate: {st["gate_fail"]} FAIL, {st["gate_warn"]} WARN. Layout (check_test_layout.py): {st["layout_fail"]} FAIL, {st["layout_warn"]} WARN.', '',
+         '## Grade level (one folder per grade and pacing)', '', '| Grade | Standard | Priority | Essential |', '|---|---|---|---|']
+    for g in GR:
+        cells = []
+        for tr in TRS:
+            c = per.get((g, tr)) or {}
+            cells.append(f'{c.get("quizzes", 0)} quizzes, {c.get("questions", 0)} q' if c else 'none')
+        L.append(f'| {g} | ' + ' | '.join(cells) + ' |')
+    L += ['', '## Pathway review-day quizzes (one folder per strand and grade step)', '', '| Strand | Quizzes | Questions | Folders (weeks) |', '|---|---|---|---|']
+    for s in S['pathway']:
+        c = per.get(('path', s['id'])) or {}
+        fl = [f'{d["grade"]} ({len(d["versions"]["pathway"]["forms"])})' for d in ds if d.get('strand') == s['id'] and d['quiz_of'] == 'pathway']
+        L.append(f'| {s["name"]} | {c.get("quizzes", 0)} | {c.get("questions", 0)} | {", ".join(fl) or "none"} |')
+    L += ['', '## Thin weeks (joined the week before)', '']
+    L += [f'- `{a}` {b}: took in week(s) {", ".join(str(x) for x in c)}' for a, b, c in thin] or ['- none']
+    L += ['', '## Weeks with more new lessons than room (sampled)', '']
+    L += [f'- `{a}` {b}: no question on {", ".join(c)}' for a, b, c in sampled] or ['- none']
+    L += ['', '## Lessons and steps left out', '']
+    for d in ds:
+        lo = d.get('left_out') or []
+        so = d.get('skipped_optional') or []
+        if lo: L.append(f'- `{d["slug"]}`: ' + '; '.join(f'{x["lesson"]} ({x["why"]})' for x in lo))
+        if so: L.append(f'- `{d["slug"]}`: optional steps not used: {len(so)}')
+    L.append('')
+    p = os.path.join(OUT, 'WEEKLY_QUIZ_REPORT.md')
+    extra = ''
+    if os.path.isfile(p):
+        old = open(p, encoding='utf-8').read()
+        if '<!-- manual -->' in old: extra = old[old.index('<!-- manual -->'):]
+    open(p, 'w', encoding='utf-8').write('\n'.join(L) + '\n' + extra)
 
 
 if __name__ == '__main__':

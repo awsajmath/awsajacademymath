@@ -1,0 +1,30 @@
+{
+ "slug": "g5-area-of-a-right-angled-triangle",
+ "lines": {
+  "7ff020700e": "Give the fact: 10 × 6 = 60 is written. Student adds 1 more 6.",
+  "73171d6a9e": "Choice of 2: is 6,482 closer to 6,400 or 6,500? Show 6,450 as the middle first.",
+  "ba423f3d44": "Partly done: the ones are done (11: write 1, exchange 1 ten). Student adds tens, hundreds, thousands.",
+  "dd11bce045": "Smaller: 1 half of 8 first, then 1 half of 10. Then 18.",
+  "99a7d78c33": "Smaller: 1 row of 6 first, then 2 rows. Then 4 rows.",
+  "f955e2d809": "Smaller: half of 4 first, then half of 20. Then 24 is 20 and 4.",
+  "700ed34aeb": "Prerequisite first: half of 3 tens is not whole tens. Give the split: 30 is 20 and 10, halves 10 and 5.",
+  "8709f5ed8b": "Act it out: fold a paper rectangle on its diagonal and cut. Ask, are the 2 triangles the same?",
+  "7df6351498": "Give the first step: the rectangle 6 × 4 = 24 is written. Student halves it.",
+  "73df9bc010": "Give the first step: 8 × 6 = 48 is written. Student halves it.",
+  "51abd93411": "Choice of 2: show 4 × 3 and 4 × 5. Ask, which sides meet at the square corner?",
+  "fe8980b3f7": "Give the first step: the rectangle 6 × 3 = 18 is written. Student halves it.",
+  "ecd06857cb": "Give the first step: 12 × 5 = 60 is written. Student halves it.",
+  "9248901203": "Choice of 2: show only a) and one wrong choice. Find the square corner first.",
+  "9dcd017dae": "Give the first step: 10 × 4 = 40 is written. Ask, is the triangle all of it or half?",
+  "8369e24576": "Give the first step: the rectangle 4 × 2 = 8 is written. Student halves it.",
+  "6f70e8bfeb": "Give the first step: 9 × 6 = 54 is written. Student halves it.",
+  "bdf5c5c7b3": "Fewer: find the first 2 areas only (1 × 6 ÷ 2, 2 × 6 ÷ 2). Ask, what changed?",
+  "196276c5f5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "74c4dd942a": "Give the first step: 6 × 4 = 24 is written. Student halves it.",
+  "bf1d346bba": "Prerequisite first: half of 4, half of 6, then half of 10.",
+  "88c4412ca4": "Give the first step: 7 × 4 = 28 is written. Student halves it.",
+  "cbd26a87c3": "Fewer: check a) and d) only. Multiply, then halve.",
+  "5e7f733955": "Give the first step: the rectangle is 40 square cm is written. Student finds 8 × ? = 40.",
+  "3f95801aec": "Give the first step: 5 × 4 = 20 is written. Student halves it."
+ }
+}

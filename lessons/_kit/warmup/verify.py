@@ -107,6 +107,7 @@ def words(it):
     t = ' '.join([it.get('prompt', ''), it.get('read_aloud', ''), it.get('mistakes', '') if isinstance(it.get('mistakes'), str) else '',
                   ' '.join(str(v) for v in (it.get('teacher') or {}).values()),
                   ' '.join(plain(o) for o in it['answer'].get('options', []) if not str(o).lstrip().startswith('<svg'))])
+    if re.search(r'\bounces?\b|\boz\b|\blb\b', t): t = re.sub(r'\bpounds?\b', 'lb', t)     # US customary weight (pounds and ounces), not UK money
     return [w for p, w in BAD if p.search(t)]
 
 

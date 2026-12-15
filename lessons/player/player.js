@@ -1,3 +1,310 @@
+/* per-lesson data from one file per lesson: the source and notes are in lessons/player/databundles.js */
+/* databundles:start */
+(function () {
+  'use strict';
+  if (typeof window === 'undefined' || window.__awsajBundles || !window.fetch) return;
+  window.__awsajBundles = true;
+  var real = window.fetch, pending = {}, data = {};
+  var G = '((?:pk|k|g[1-5])-[^/]+)';
+  var RULES = [   // [path pattern, the key in the lesson's file]
+    [new RegExp('/lessons/papers/' + G + '/([a-z0-9-]+)\\.json$'), function (m) { return 'papers/' + m[2]; }],
+    [new RegExp('/lessons/guide3/' + G + '\\.json$'), function () { return 'guide3'; }],
+    [new RegExp('/lessons/player/res/' + G + '\\.json$'), function () { return 'res'; }],
+    [new RegExp('/lessons/player/paper_matches/' + G + '\\.json$'), function () { return 'paper_matches'; }]
+  ];
+  // tiny-inflate 1.0.3 (MIT, (c) 2015-present Devon Govett, https://github.com/foliojs/tiny-inflate), comments taken out
+  var TINF_OK = 0;
+  var TINF_DATA_ERROR = -3;
+  function Tree() {
+    this.table = new Uint16Array(16);   
+    this.trans = new Uint16Array(288);  
+  }
+  function Data(source, dest) {
+    this.source = source;
+    this.sourceIndex = 0;
+    this.tag = 0;
+    this.bitcount = 0;
+    this.dest = dest;
+    this.destLen = 0;
+    this.ltree = new Tree();  
+    this.dtree = new Tree();  
+  }
+  var sltree = new Tree();
+  var sdtree = new Tree();
+  var length_bits = new Uint8Array(30);
+  var length_base = new Uint16Array(30);
+  var dist_bits = new Uint8Array(30);
+  var dist_base = new Uint16Array(30);
+  var clcidx = new Uint8Array([
+    16, 17, 18, 0, 8, 7, 9, 6,
+    10, 5, 11, 4, 12, 3, 13, 2,
+    14, 1, 15
+  ]);
+  var code_tree = new Tree();
+  var lengths = new Uint8Array(288 + 32);
+  function tinf_build_bits_base(bits, base, delta, first) {
+    var i, sum;
+    for (i = 0; i < delta; ++i) bits[i] = 0;
+    for (i = 0; i < 30 - delta; ++i) bits[i + delta] = i / delta | 0;
+    for (sum = first, i = 0; i < 30; ++i) {
+      base[i] = sum;
+      sum += 1 << bits[i];
+    }
+  }
+  function tinf_build_fixed_trees(lt, dt) {
+    var i;
+    for (i = 0; i < 7; ++i) lt.table[i] = 0;
+    lt.table[7] = 24;
+    lt.table[8] = 152;
+    lt.table[9] = 112;
+    for (i = 0; i < 24; ++i) lt.trans[i] = 256 + i;
+    for (i = 0; i < 144; ++i) lt.trans[24 + i] = i;
+    for (i = 0; i < 8; ++i) lt.trans[24 + 144 + i] = 280 + i;
+    for (i = 0; i < 112; ++i) lt.trans[24 + 144 + 8 + i] = 144 + i;
+    for (i = 0; i < 5; ++i) dt.table[i] = 0;
+    dt.table[5] = 32;
+    for (i = 0; i < 32; ++i) dt.trans[i] = i;
+  }
+  var offs = new Uint16Array(16);
+  function tinf_build_tree(t, lengths, off, num) {
+    var i, sum;
+    for (i = 0; i < 16; ++i) t.table[i] = 0;
+    for (i = 0; i < num; ++i) t.table[lengths[off + i]]++;
+    t.table[0] = 0;
+    for (sum = 0, i = 0; i < 16; ++i) {
+      offs[i] = sum;
+      sum += t.table[i];
+    }
+    for (i = 0; i < num; ++i) {
+      if (lengths[off + i]) t.trans[offs[lengths[off + i]]++] = i;
+    }
+  }
+  function tinf_getbit(d) {
+    if (!d.bitcount--) {
+      d.tag = d.source[d.sourceIndex++];
+      d.bitcount = 7;
+    }
+    var bit = d.tag & 1;
+    d.tag >>>= 1;
+    return bit;
+  }
+  function tinf_read_bits(d, num, base) {
+    if (!num)
+      return base;
+    while (d.bitcount < 24) {
+      d.tag |= d.source[d.sourceIndex++] << d.bitcount;
+      d.bitcount += 8;
+    }
+    var val = d.tag & (0xffff >>> (16 - num));
+    d.tag >>>= num;
+    d.bitcount -= num;
+    return val + base;
+  }
+  function tinf_decode_symbol(d, t) {
+    while (d.bitcount < 24) {
+      d.tag |= d.source[d.sourceIndex++] << d.bitcount;
+      d.bitcount += 8;
+    }
+    var sum = 0, cur = 0, len = 0;
+    var tag = d.tag;
+    do {
+      cur = 2 * cur + (tag & 1);
+      tag >>>= 1;
+      ++len;
+      sum += t.table[len];
+      cur -= t.table[len];
+    } while (cur >= 0);
+    d.tag = tag;
+    d.bitcount -= len;
+    return t.trans[sum + cur];
+  }
+  function tinf_decode_trees(d, lt, dt) {
+    var hlit, hdist, hclen;
+    var i, num, length;
+    hlit = tinf_read_bits(d, 5, 257);
+    hdist = tinf_read_bits(d, 5, 1);
+    hclen = tinf_read_bits(d, 4, 4);
+    for (i = 0; i < 19; ++i) lengths[i] = 0;
+    for (i = 0; i < hclen; ++i) {
+      var clen = tinf_read_bits(d, 3, 0);
+      lengths[clcidx[i]] = clen;
+    }
+    tinf_build_tree(code_tree, lengths, 0, 19);
+    for (num = 0; num < hlit + hdist;) {
+      var sym = tinf_decode_symbol(d, code_tree);
+      switch (sym) {
+        case 16:
+          var prev = lengths[num - 1];
+          for (length = tinf_read_bits(d, 2, 3); length; --length) {
+            lengths[num++] = prev;
+          }
+          break;
+        case 17:
+          for (length = tinf_read_bits(d, 3, 3); length; --length) {
+            lengths[num++] = 0;
+          }
+          break;
+        case 18:
+          for (length = tinf_read_bits(d, 7, 11); length; --length) {
+            lengths[num++] = 0;
+          }
+          break;
+        default:
+          lengths[num++] = sym;
+          break;
+      }
+    }
+    tinf_build_tree(lt, lengths, 0, hlit);
+    tinf_build_tree(dt, lengths, hlit, hdist);
+  }
+  function tinf_inflate_block_data(d, lt, dt) {
+    while (1) {
+      var sym = tinf_decode_symbol(d, lt);
+      if (sym === 256) {
+        return TINF_OK;
+      }
+      if (sym < 256) {
+        d.dest[d.destLen++] = sym;
+      } else {
+        var length, dist, offs;
+        var i;
+        sym -= 257;
+        length = tinf_read_bits(d, length_bits[sym], length_base[sym]);
+        dist = tinf_decode_symbol(d, dt);
+        offs = d.destLen - tinf_read_bits(d, dist_bits[dist], dist_base[dist]);
+        for (i = offs; i < offs + length; ++i) {
+          d.dest[d.destLen++] = d.dest[i];
+        }
+      }
+    }
+  }
+  function tinf_inflate_uncompressed_block(d) {
+    var length, invlength;
+    var i;
+    while (d.bitcount > 8) {
+      d.sourceIndex--;
+      d.bitcount -= 8;
+    }
+    length = d.source[d.sourceIndex + 1];
+    length = 256 * length + d.source[d.sourceIndex];
+    invlength = d.source[d.sourceIndex + 3];
+    invlength = 256 * invlength + d.source[d.sourceIndex + 2];
+    if (length !== (~invlength & 0x0000ffff))
+      return TINF_DATA_ERROR;
+    d.sourceIndex += 4;
+    for (i = length; i; --i)
+      d.dest[d.destLen++] = d.source[d.sourceIndex++];
+    d.bitcount = 0;
+    return TINF_OK;
+  }
+  function tinf_uncompress(source, dest) {
+    var d = new Data(source, dest);
+    var bfinal, btype, res;
+    do {
+      bfinal = tinf_getbit(d);
+      btype = tinf_read_bits(d, 2, 0);
+      switch (btype) {
+        case 0:
+          res = tinf_inflate_uncompressed_block(d);
+          break;
+        case 1:
+          res = tinf_inflate_block_data(d, sltree, sdtree);
+          break;
+        case 2:
+          tinf_decode_trees(d, d.ltree, d.dtree);
+          res = tinf_inflate_block_data(d, d.ltree, d.dtree);
+          break;
+        default:
+          res = TINF_DATA_ERROR;
+      }
+      if (res !== TINF_OK)
+        throw new Error('Data error');
+    } while (!bfinal);
+    if (d.destLen < d.dest.length) {
+      if (typeof d.dest.slice === 'function')
+        return d.dest.slice(0, d.destLen);
+      else
+        return d.dest.subarray(0, d.destLen);
+    }
+    return d.dest;
+  }
+  tinf_build_fixed_trees(sltree, sdtree);
+  tinf_build_bits_base(length_bits, length_base, 4, 3);
+  tinf_build_bits_base(dist_bits, dist_base, 2, 1);
+  length_bits[28] = 0;
+  length_base[28] = 258;
+  // a lesson file is "AWZ1", the JSON's byte length (4 bytes, little-endian), then the JSON deflated (raw deflate)
+  function decode(bytes) {
+    if (bytes.length > 8 && bytes[0] === 65 && bytes[1] === 87 && bytes[2] === 90 && bytes[3] === 49) {
+      var n = bytes[4] | (bytes[5] << 8) | (bytes[6] << 16) | (bytes[7] << 24) >>> 0, out = new Uint8Array(n);
+      bytes = tinf_uncompress(bytes.subarray(8), out);
+    }
+    return JSON.parse(new TextDecoder('utf-8').decode(bytes));
+  }
+  function load(url) {
+    if (data[url]) return Promise.resolve(data[url]);
+    if (!pending[url]) pending[url] = real.call(window, url).then(function (r) { return r.ok ? r.arrayBuffer() : null; })
+      .then(function (b) { return (data[url] = b ? decode(new Uint8Array(b)) : {}); })
+      .catch(function () { delete pending[url]; return {}; });
+    return pending[url];
+  }
+  function loadSync(url) {
+    if (!data[url]) {
+      var x = new XMLHttpRequest(); x.open('GET', url, false); x.overrideMimeType('text/plain; charset=x-user-defined'); x.send();
+      if (x.status !== 200) return (data[url] = {});
+      var s = x.responseText, b = new Uint8Array(s.length);
+      for (var i = 0; i < s.length; i++) b[i] = s.charCodeAt(i) & 255;
+      data[url] = decode(b);
+    }
+    return data[url];
+  }
+  function match(url) {
+    var u = new URL(url, location.href);
+    if (u.origin !== location.origin || u.search) return null;
+    var p = decodeURIComponent(u.pathname);
+    for (var i = 0; i < RULES.length; i++) {
+      var m = RULES[i][0].exec(p);
+      if (m) return { bundle: new URL(p.slice(0, m.index) + '/lessons/bundles/' + m[1] + '.z', u.href).href, key: RULES[i][1](m) };
+    }
+    return null;
+  }
+  // the same answer for code that must read synchronously (the paper player's print view): the lesson's JSON text,
+  // or null when it is not in the lesson's file (then read the per-lesson path as before)
+  window.awsajBundleText = function (url) {
+    try {
+      var t = match(url); if (!t) return null;
+      var d = loadSync(t.bundle);
+      return Object.prototype.hasOwnProperty.call(d, t.key) ? JSON.stringify(d[t.key]) : null;
+    } catch (e) { return null; }
+  };
+  window.fetch = function (input, init) {
+    try {
+      var t = match(typeof input === 'string' ? input : (input && input.url) || String(input)), args = arguments, self = this;
+      if (t) return load(t.bundle).then(function (d) {
+        if (d && Object.prototype.hasOwnProperty.call(d, t.key))
+          return new Response(JSON.stringify(d[t.key]), { status: 200, headers: { 'Content-Type': 'application/json' } });
+        return real.apply(self, args);
+      });
+    } catch (e) { }
+    return real.apply(this, arguments);
+  };
+})();
+/* databundles:end */
+/* offline:start: keep pages working when the school network drops the connection; see sw.js at the site root */
+(function () {
+  'use strict';
+  try {
+    if (typeof navigator === 'undefined' || !('serviceWorker' in navigator) || !window.isSecureContext) return;
+    if (window.__awsajSW || /[?&]nosw\b/.test(location.search)) return;
+    window.__awsajSW = true;
+    var s = document.currentScript && document.currentScript.src;
+    var m = s && s.match(/^(.*\/)(?:lessons\/player\/player|home\/home|lessons\/paper\/paper)\.js(?:[?#].*)?$/);
+    if (!m) return;
+    var go = function () { navigator.serviceWorker.register(m[1] + 'sw.js', { scope: m[1] }).catch(function () {}); };
+    if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+  } catch (e) {}
+})();
+/* offline:end */
 /* Awsaj lesson player: one shared script for every customized lesson.
    A lesson page holds its slides (<section data-sec="...">) and sets window.LESSON:
      { id, grade, gradeName, title, wrm, ccss, tools: [...], notes: [...per slide],
@@ -83,7 +390,7 @@
   <span id="lessonTools" hidden></span>
   <button id="moreBtn" class="toolsbtn" title="Math tools for this lesson and the tool library">${LUW('toolbox', 'Tools')}${LU('chevron-down', 'lu-s')}</button>
   <span class="sep"></span>
-  <span class="grp" id="slideBtns"><button id="prtBtn" title="Print: the student sheet, the guide, the checklist">${LUW('printer', 'Print')}</button><button id="ansBtn">${LUW('eye', 'Answer')}</button><button id="notesBtn" title="Teacher notes (N)">${LU('notepad-text')}</button></span>
+  <span class="grp" id="slideBtns"><button id="prtBtn" title="Print: the student sheet, the guide, the checklist">${LUW('printer', 'Print')}</button><button id="ansBtn">${LUW('eye', 'Answer')}</button><button id="notesBtn" hidden title="Teacher notes (N)">${LU('notepad-text')}</button></span>
   <span class="grp" id="sheetBtns" style="display:none"><button id="printBtn" title="Print, or save the marked sheet as a PDF">${LUW('printer', 'Print')}</button><a id="pdfLink" target="_blank" rel="noopener" title="Open the PDF: the blank student sheet, in a new tab"><button>${LUW('file-down', 'Open the PDF')}</button></a></span>
   <button id="xpBtn" hidden title="Extra Practice: the problems that did not fit on the sheet (X)">${LU('plus')}<span class="xl"> Extra</span></button>
   <button id="guideBtn" title="Guide D teaching notes (G)">${LUW('notebook-text', 'Guide')}</button>
@@ -219,13 +526,23 @@
     // answer slides: moving onto a problem shows its answer
     const el = probs()[pick], a = el && el.querySelector(STEP_SEL); if (a) a.classList.remove('stephide');
   }
+  /* the Short lesson (short.js, Tim 12 Dec): a slide left out of the short path is stepped over by Next, Back and the
+     arrows (a jump from Contents still opens it); the count reads "4 / 9" */
+  let skipSlide = null;
+  const nextSlide = d => { let j = cur + d; while (skipSlide && j >= 0 && j < slides.length && skipSlide(j)) j += d; return j; };
+  const stepSlide = d => { const j = nextSlide(d); if (j >= 0 && j < slides.length) show(j); };
+  function countText() {
+    if (!skipSlide) return (cur + 1) + ' / ' + slides.length;
+    const keep = slides.map((s, k) => k).filter(k => !skipSlide(k)), k = keep.indexOf(cur);
+    return (k >= 0 ? k + 1 : '·') + ' / ' + keep.length;
+  }
   function stepProblem(d) {
     if (mode === 'sheet') return stepSheetProblem(d);
     if (pop >= 0) return stepPop(d);
     const ps = probs();
     if (ps.length && pick + d >= 0 && pick + d < ps.length) return setPick(pick === -1 ? (d > 0 ? 0 : ps.length - 1) : pick + d);
     if (ps.length && pick === -1) return setPick(d > 0 ? 0 : ps.length - 1);
-    const j = cur + d; if (j < 0 || j >= slides.length) return;
+    const j = nextSlide(d); if (j < 0 || j >= slides.length) return;
     show(j); const n = probs().length; if (n) setPick(d > 0 ? 0 : n - 1);
   }
   function show(i) {
@@ -235,7 +552,7 @@
     steps().forEach(x => x.classList.toggle('stephide', !back));
     slides.forEach((s, k) => s.classList.toggle('on', k === cur));
     if (!slides[cur].dataset.unclip) { slides[cur].dataset.unclip = '1'; unclipSvgs(slides[cur]); fitSvgs(slides[cur]); }
-    $('count').textContent = (cur + 1) + ' / ' + slides.length;
+    $('count').textContent = countText();
     const a = slides[cur].querySelector('.answer');
     if (a) a.hidden = true;
     try { if (window.AwsajMagic && window.AwsajMagic.ans) window.AwsajMagic.ans.reset(); } catch (e) { }
@@ -283,7 +600,7 @@
   const picCap = e => e.querySelector('img') && !e.querySelector('svg') ? FILL_MAX : FILL_PICMAX;
   // .wside: a warm-up picture with its choice cards beside it ("Circle the time.": the clock, "9 o'clock", "half past 9"):
   // the picture rule grows them together, so the cards scale with the picture (Tim, 6 Dec)
-  const FILL_INSTR = '.prompt, .etxt, .lead, .tick, .rule, .say', FILL_PIC = '.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn, .wside';
+  const FILL_INSTR = '.prompt, .etxt, .lead, .tick, .rule, .say', FILL_PIC = '.pvis, .evis, .cvis, .wvis, .avis, .lvis, .learn:has(> .lvis), .wside';
   const FILL_CELLS = '.w4grid > .wcell, .agrid > .acell, .cgrid > .ccell, .egrid > .ecell';
   const FILL_SKIP = '.badge, .wtag, .answer, template, style, script, .fillwork, .enrbadge';
   // the content's own box (text lines, pictures, answer boxes, table cells), in slide px
@@ -301,8 +618,40 @@
   }
   const slideRect = el => { const t = stage.getBoundingClientRect(), k = t.width / 1600 || 1, r = el.getBoundingClientRect();
     return { x: (r.left - t.left) / k, y: (r.top - t.top) / k, w: r.width / k, h: r.height / k }; };
+  /* M13 (Tim, 10 Dec, option B): in a sequence or counting pattern with a missing number, the answer box sits IN the
+     sequence and stays on one line with the numbers ("3, 6, 9, [box]", "35, [box], 45, 50"): the run of numbers and
+     boxes is one no-wrap piece (.seqglue), so a line may break before the run ("Count in 3s:" / "3, 6, 9, [box]") but
+     never inside it; a run too wide for its box shrinks with the box's words (fillBlocks, fillSide). No space between a
+     box and the comma after it ("[box], 45", not "[box] , 45"). */
+  const SEQ_NUM = '(?:\\d{1,3}(?:,\\d{3})+|\\d+(?:\\.\\d+)?)';
+  const SEQ_BEFORE = new RegExp('(?:' + SEQ_NUM + '\\s*,\\s*)+$'), SEQ_AFTER = new RegExp('^(?:\\s*,\\s*' + SEQ_NUM + ')+(?:\\s*,)?');
+  function seqGlue(root) {
+    const isBox = n => !!n && n.nodeType === 1 && n.matches('.jbox, .sbox'), isSep = n => !!n && n.nodeType === 3 && /^\s*,\s*$/.test(n.nodeValue);
+    root.querySelectorAll('.jbox, .sbox').forEach(j => {
+      const nx = j.nextSibling;                          // any box: no space before the comma after it
+      if (nx && nx.nodeType === 3 && !j.closest('svg')) nx.nodeValue = nx.nodeValue.replace(/^[ \u00a0]+(?=,)/, '');
+      if (j.closest('.seqglue, svg, .ylist')) return;
+      const run = [j];                                   // the boxes in a row ("[ ], [ ]") and the commas between them
+      for (let t = j.nextSibling; isSep(t) && isBox(t.nextSibling); t = t.nextSibling.nextSibling) run.push(t, t.nextSibling);
+      for (let t = j.previousSibling; isSep(t) && isBox(t.previousSibling); t = t.previousSibling.previousSibling) run.unshift(t.previousSibling, t);
+      const pre = run[0].previousSibling, post = run[run.length - 1].nextSibling;
+      const mb = pre && pre.nodeType === 3 ? SEQ_BEFORE.exec(pre.nodeValue) : null, ma = post && post.nodeType === 3 ? SEQ_AFTER.exec(post.nodeValue) : null;
+      // a box after a run already glued ("10, 11, [ ], 13, [ ]"): it joins that run
+      const prev = pre && pre.nodeType === 3 && !pre.nodeValue.trim() && pre.previousSibling && pre.previousSibling.nodeType === 1 && pre.previousSibling.classList.contains('seqglue') ? pre.previousSibling : null;
+      if (!mb && !ma && !prev) return;                   // not a sequence ("12 - 5 = [ ]"): as before
+      let g = prev;
+      if (g) g.appendChild(pre);
+      else { g = document.createElement('span'); g.className = 'seqglue'; g.style.whiteSpace = 'nowrap'; run[0].before(g); }
+      if (mb) { pre.nodeValue = pre.nodeValue.slice(0, mb.index); g.appendChild(document.createTextNode(mb[0])); }
+      run.forEach(n => g.appendChild(n));
+      const m2 = ma || (post && post.nodeType === 3 ? /^[.;:?!)]+/.exec(post.nodeValue) : null);   // the mark after it stays with it
+      if (m2) { post.nodeValue = post.nodeValue.slice(m2[0].length); g.appendChild(document.createTextNode(m2[0])); }
+      g.childNodes.forEach(n => { if (n.nodeType === 3 && isBox(n.previousSibling)) n.nodeValue = n.nodeValue.replace(/^\s+(?=,)/, ''); });
+    });
+  }
   // move the flowing children of box into .fillarea > .fillin (once)
   function fillWrap(box, keep) {
+    seqGlue(box);
     let area = box.querySelector(':scope > .fillarea');
     if (area) return area;
     const kids = [...box.childNodes].filter(n => n.nodeType === 3 ? n.nodeValue.trim() : n.nodeType === 1 && !n.matches(keep));
@@ -333,7 +682,9 @@
     const over = () => { const r = slideRect(inn), i = inkBox(inn) || r;
       // the box and its ink together (stacked fractions hang past their line box), and nothing past the area's edges
       const span = Math.max(i.y + i.h, r.y + r.h) - Math.min(i.y, r.y), past = Math.max(0, i.y + i.h - (A.y + A.h), A.y - i.y);
-      return Math.max(span / H, (i.h + 2 * past) / H, i.w / W, kids.some(e => e.scrollWidth > e.clientWidth + 2) ? 1.02 : 0); };
+      // a picture's own box may be wider than what it draws (an svg sized by fitSvgs before the fill): its ink counts, not
+      // its scroll width (Tim, 6 Dec: Check pictures shrank to half size for it)
+      return Math.max(span / H, (i.h + 2 * past) / H, i.w / W, kids.some((e, k) => !isPic[k] && e.scrollWidth > e.clientWidth + 2) ? 1.02 : 0); };
     set(1, 1); if (over() <= 1.005) return;
     set(0, 1);
     // a sentence kept on one line (an answer box in it) that is wider than the box even at its own size: it may wrap
@@ -402,7 +753,32 @@
     inn.querySelectorAll(':scope > .wside > *').forEach(e => { e.style.zoom = ''; e.style.width = ''; e.style.whiteSpace = ''; });
   }
   // the stacked layout, or the side layout when its picture is clearly bigger (and the words still read at full size)
-  function fillCellBox(area) { fillPicture(area, area.querySelector('.fillin > .wside') ? [0.6, 0.7, 0.8] : [0.6, 0.7]); }
+  function fillCellBox(area) {
+    fillPicture(area, area.querySelector('.fillin > .wside') ? [0.6, 0.7, 0.8] : [0.6, 0.7]);
+    if (area.parentElement && area.parentElement.matches('.cgrid:not(.fillone) > .ccell')) fillStack(area);
+  }
+  // a narrow Check box (three across) with one picture (Ana, 11 Dec, M3 option A, "the wording on the top"): the words
+  // wrap at their own size across the top, the picture fills the box's width under them, the answer box below. The
+  // layout fillPicture chose stays only when this one cannot fit.
+  function fillStack(area) {
+    const inn = area.querySelector(':scope > .fillin'); if (!inn) return;
+    const pic = [...inn.children].filter(e => e.matches(FILL_PIC));
+    if (pic.length !== 1 || inn.children.length < 2 || pic[0].matches('.wside')) return;
+    const P = pic[0], words = [...inn.children].filter(e => e !== P && !e.matches('style, script, template'));
+    const save = [inn, ...inn.children].map(e => [e, e.style.cssText]), cls = inn.className;
+    const pb0 = inkBox(P);
+    const A = slideRect(area), W = A.w, H = A.h; if (!W || !H || !pb0) return;
+    inn.classList.remove('fillside', 'wsplit'); inn.style.zoom = ''; inn.style.width = W + 'px';
+    words.forEach(e => { e.style.zoom = ''; e.style.width = W + 'px'; if (getComputedStyle(e).whiteSpace === 'nowrap') { e.style.whiteSpace = 'normal'; glue(e); } });
+    P.style.zoom = ''; P.style.width = '';
+    const fits = () => { const i = inkBox(inn), r = slideRect(inn); if (!i) return true;
+      return Math.max(i.y + i.h, r.y + r.h) - Math.min(i.y, r.y) <= H + 1 && i.y >= A.y - 1 && i.y + i.h <= A.y + A.h + 1 && i.w <= W + 1 && !words.some(e => e.scrollWidth > e.clientWidth + 2); };
+    const b = inkBox(P); let lo = 0, hi = b ? Math.min(picCap(P), (W * 0.95) / b.w) : 0, ok = 0;
+    const set = z => { P.style.zoom = z; P.style.width = (W / z) + 'px'; };
+    for (let n = 0; n < 9 && hi > 0; n++) { const m = (lo + hi) / 2 || hi; set(m); if (fits()) { ok = m; lo = m; } else hi = m; }
+    const pb = ok ? (set(ok), inkBox(P)) : null;
+    if (!pb || !fits()) { save.forEach(([e, c]) => { e.style.cssText = c; }); inn.className = cls; }
+  }
   // the picture rule (Tim, 5 Dec, night; replaces "40% of the card"): one picture with words either fills the height
   // beside the words (square and tall pictures) or the full width under them (wide pictures). Each layout is tried (under
   // the words; under them with the words nearer their own size; beside them at the widths given) and the one that meets
@@ -427,7 +803,7 @@
   }
   // a box and the mark right after it ("□." "□?") stay on one line when the sentence wraps
   function glue(e) {
-    e.querySelectorAll('.jbox').forEach(j => { const n = j.nextSibling; if (!n || n.nodeType !== 3 || j.parentElement.classList.contains('fillglue')) return;
+    e.querySelectorAll('.jbox').forEach(j => { const n = j.nextSibling; if (!n || n.nodeType !== 3 || j.parentElement.classList.contains('fillglue') || j.closest('.seqglue')) return;
       const m = /^[.,;:?!)]+/.exec(n.nodeValue); if (!m) return;
       const g = document.createElement('span'); g.className = 'fillglue'; g.style.whiteSpace = 'nowrap';
       j.before(g); g.appendChild(j); g.appendChild(document.createTextNode(m[0])); n.nodeValue = n.nodeValue.slice(m[0].length); });
@@ -462,7 +838,7 @@
   // where students work out numbers; blank for drawing (and for a prompt with no numbers).
   const workGrid = t => !/\b(draw|in words)\b/i.test(t) && /\d/.test(t);
   function fillSlide(sec) {
-    if (sec.dataset.sec === 'Title') return;
+    if (sec.dataset.sec === 'Title' || sec.dataset.sec === 'Where we are') return;   // laid out already (Where we are: M15, its own path of cards)
     const cells = [...sec.querySelectorAll(FILL_CELLS)];
     if (cells.length) {
       // grid slides: each problem grows in its own box; one exit problem gets the full width
@@ -505,7 +881,7 @@
       av.style.zoom = ''; const lim = 0.3 * slideRect(c).h, h = slideRect(av).h;
       if (h > lim) av.style.zoom = Math.max(0.35, lim / h).toFixed(3);
     }
-    a.style.top = a.style.bottom = a.style.left = '';
+    a.style.top = a.style.bottom = a.style.left = a.style.right = '';
     // the problem starts under the box's number badge and topic label (nothing on top of them; Tim, 5 Dec, night); a box
     // that takes the full row (short and wide) keeps its height: the problem starts right of the badge, under the label
     const cr = slideRect(c), low = r => Math.ceil(r.y + r.h - cr.y + 6);
@@ -521,8 +897,20 @@
     fillCellBox(a);                                      // centered in the whole box, like the warm-up (the picture beside the words when that makes it bigger)
     if (av) {                                            // only if it would touch the answer: keep clear of its band at the bottom
       const i = inkBox(a), r = slideRect(av);
-      if (i && i.x < r.x + r.w && i.x + i.w > r.x && i.y < r.y + r.h + 8 && i.y + i.h > r.y - 8) {
-        a.style.bottom = (Math.round(r.h) + (c.matches('.ccell') ? 56 : 30)) + 'px'; fillCellBox(a); }
+      const hits = (i, r) => i && i.x < r.x + r.w && i.x + i.w > r.x && i.y < r.y + r.h + 8 && i.y + i.h > r.y - 8;
+      if (hits(i, r)) {
+        // a band clear of the answer at the bottom; or, when the answer is short and sits in the bottom-right corner
+        // (warm-up answers: "= 7"), a column left of it, so the problem keeps the box's full height (M3, 11 Dec: K and
+        // PK answer boxes shrank their problem to a third). The layout with the bigger problem is kept.
+        const size = () => { const p = a.querySelector(':scope > .fillin > :is(' + FILL_PIC + ')'), b = inkBox(p || a); return b ? b.w * b.h : 0; };
+        a.style.bottom = (Math.round(r.h) + (c.matches('.ccell') ? 56 : 30)) + 'px'; fillCellBox(a);
+        const ai = inkBox(av) || r, cr2 = slideRect(c);
+        if (a.querySelector(':scope > .fillin > :is(' + FILL_PIC + ')') && ai.w < 0.35 * cr2.w && ai.x > cr2.x + 0.5 * cr2.w) {
+          const s1 = size(), keepB = a.style.bottom;
+          a.style.bottom = ''; a.style.right = Math.ceil(cr2.x + cr2.w - ai.x + 14) + 'px'; fillCellBox(a);
+          if (hits(inkBox(a), ai) || size() <= s1 * 1.05) { a.style.right = ''; a.style.bottom = keepB; fillCellBox(a); }
+        }
+      }
     }
   }
   // warm-up boxes (Tim, 5 Dec, night): a picture problem whose picture cannot fill its half box (a number line, a strip of
@@ -553,25 +941,88 @@
     const after = own.map(fit), grew = own.every((c, i) => !want[i] || (after[i] && after[i].a >= before[i].a * 1.25));
     if (!grew) apply(false);
   }
-  // the left edge (slide px) of the button column of a one-problem slide (Steps, Regenerate), or 0
+  // the left edge (slide px) of a button column on the right of a one-problem slide, or 0. The problem's corner pair
+  // (probmenu.js: Feedback and +) sits in the slide's bottom-right corner and keeps its own band at the bottom (--pmh),
+  // so it takes no column (Tim, 10 Dec, S2)
   function btnCol(sec) {
     let x = 0;
-    sec.querySelectorAll(':scope > .pm').forEach(c => { if (getComputedStyle(c).display === 'none') return;
+    sec.querySelectorAll(':scope > .pm:not(.pm-page):not(.pm-slide)').forEach(c => { if (getComputedStyle(c).display === 'none') return;
       const r = slideRect(c); if (r.w > 1 && r.x > 800) x = x ? Math.min(x, r.x) : r.x; });
     return x;
   }
   // one problem on the slide (I Do, We Do, You Do one at a time): a square or tall picture (a grid, a clock, an array, a
   // shape) sits the full height beside the words (words left, picture right) when that makes it bigger; a wide strip
   // (a number line, a bar, a row of counters) stays under the words and grows to the full width (Tim, 4 and 5 Dec)
-  function fillOne(area) { fillPicture(area, [0.66, 0.74, 0.8]); }
+  function fillOne(area) {
+    area.querySelectorAll(':scope > .fillin.fillearn').forEach(e => { e.classList.remove('fillearn'); e.style.zoom = ''; e.style.width = ''; e.querySelectorAll(':scope > .learn').forEach(x => { x.style.maxWidth = ''; }); const v = e.querySelector(':scope > .lvis'), sv = v && [...v.querySelectorAll('svg, img')].find(x => !x.parentElement.closest('svg'));
+      if (sv && sv.dataset.ls != null) { sv.style.cssText = sv.dataset.ls; delete sv.dataset.ls; } });
+    area.querySelectorAll('.learn > .lvis [data-gl]').forEach(e => { e.style.cssText = e.dataset.gl; delete e.dataset.gl; });   // growLearn's size off first
+    fillPicture(area, [0.66, 0.74, 0.8]); growLearn(area); learnSide(area); }
+  // a Learn slide built with the picture as its own block (.learn.lsplit, M8): besides the picture rule's layouts, try the
+  // key words beside the picture with the rule and "Say it" lines under both, the picture grown into all the room left.
+  // The layout with the bigger picture is kept (the rule's layouts keep the words big, but leave the picture small when
+  // there are many key words)
+  function learnSide(area) {
+    const inn = area.querySelector(':scope > .fillin'), L = inn && inn.querySelector(':scope > .learn.lsplit'), pic = inn && inn.querySelector(':scope > .lvis');
+    const sv = pic && [...pic.querySelectorAll('svg, img')].find(e => !e.parentElement.closest('svg')); if (!L || !sv) return;
+    const A = slideRect(area); if (!A.w || !A.h) return;
+    const size = () => { const r = slideRect(sv); return r.w && r.h ? Math.min(1, Math.max(r.h / A.h, r.w / A.w)) : 0; };
+    const s0 = size(), side = [...inn.classList].filter(c => /^fill(side|split)$/.test(c)), z = [...inn.children].map(e => [e, e.style.cssText]), keep = sv.style.cssText;
+    unSide(area); inn.classList.add('fillearn'); [...inn.children].forEach(e => { e.style.zoom = ''; e.style.width = ''; });
+    inn.style.zoom = ''; inn.style.width = A.w + 'px'; sv.style.maxWidth = 'none'; sv.style.maxHeight = 'none';
+    const r0 = sv.getBoundingClientRect(), k = (stage.getBoundingClientRect().width / 1600) || 1, w0 = r0.width / k, h0 = r0.height / k;
+    const fits = () => { const i = inkBox(inn); return i && i.y >= A.y - 1 && i.y + i.h <= A.y + A.h + 1 && i.w <= A.w + 1 && !(L.scrollWidth > L.clientWidth + 2); };
+    const set = f => { sv.style.width = (w0 * f) + 'px'; sv.style.height = (h0 * f) + 'px'; };
+    // the words at their own size, or smaller down to the 0.75x floor; for each, the biggest picture that still fits
+    // and the key words' column at half the width, or wider (fewer lines, so more height for the picture)
+    const zw = (z, cw) => { inn.style.zoom = z; inn.style.width = (A.w / z) + 'px'; L.style.maxWidth = (A.w * cw / z) + 'px'; };
+    let best = null;
+    // a slide whose key words do not fit at the floor beside any picture (many words, Arabic lines, a long rule): the
+    // words go smaller, as on the old Learn block, so the picture keeps its size there (Ana, 11 Dec: G3 numerators)
+    const zs = [1, 0.9, 0.8, 0.75, 0.65, 0.55, 0.45, 0.38];
+    if (w0 && h0) for (const z of zs) for (const cw of [0.5, 0.6, 0.7]) {
+      if (z < 0.75 && best && best.sz > s0 + 0.01) break;
+      zw(z, cw); set(0.05); if (!fits()) continue;
+      let lo = 0.05, hi = Math.min(picCap(pic), 6) / z;
+      for (let n = 0; n < 10; n++) { const m = (lo + hi) / 2; set(m); if (fits()) lo = m; else hi = m; }
+      set(lo); const sz = fits() ? size() : 0;
+      if (sz && (!best || sz > best.sz + 0.02)) best = { sz, z, cw, lo };
+    }
+    if (best && best.sz > s0 + 0.01) { zw(best.z, best.cw); set(best.lo); sv.dataset.ls = keep; return; }
+    inn.style.zoom = ''; inn.style.width = ''; L.style.maxWidth = '';
+    // the rule's layout was bigger: put it back
+    inn.classList.remove('fillearn'); side.forEach(c => inn.classList.add(c)); z.forEach(([e, c]) => { e.style.cssText = c; }); sv.style.cssText = keep;
+  }
+  // a Learn slide (.learn: key words beside a picture): the block shrinks to fit the words' width, and its picture keeps
+  // its own size cap, leaving the slide's lower part empty. The picture grows into the free height and width, as big as
+  // still fits with the rule and "Say it" lines (Tim, 6 Dec: "the picture takes up most of the box")
+  function growLearn(area) {
+    const inn = area.querySelector(':scope > .fillin'), L = inn && inn.querySelector(':scope > .learn'); if (!L) return;
+    const pic = L.querySelector(':scope > .lvis'), sv = pic && [...pic.querySelectorAll('svg, img')].find(e => !e.parentElement.closest('svg')); if (!sv) return;
+    const A = slideRect(area), r0 = sv.getBoundingClientRect(); if (!r0.width || !r0.height) return;
+    const st = stage.getBoundingClientRect(), k = (st.width / 1600 || 1) * (parseFloat(L.style.zoom) || 1);
+    const w0 = r0.width / k, h0 = r0.height / k, ar = w0 / h0, keep = sv.style.cssText;
+    const fits = () => { const i = inkBox(inn), lr = slideRect(L); return i && i.y >= A.y - 1 && i.y + i.h <= A.y + A.h + 1 && i.w <= A.w + 1 && lr.x + lr.w <= A.x + A.w + 1 && !(L.scrollWidth > L.clientWidth + 2); };
+    const set = f => { sv.style.maxWidth = 'none'; sv.style.maxHeight = 'none'; sv.style.width = (w0 * f) + 'px'; sv.style.height = (h0 * f) + 'px'; };
+    let lo = 1, hi = Math.min(picCap(pic), 3);
+    for (let n = 0; n < 8; n++) { const m = (lo + hi) / 2; set(m); if (fits()) lo = m; else hi = m; }
+    if (lo > 1.04) { set(lo); sv.dataset.gl = keep; } else sv.style.cssText = keep;
+  }
   function fillAgain(sec) {      // pictures and fonts that arrive late change the size: fill again
     sec.querySelectorAll('img').forEach(im => { if (!im.complete) im.addEventListener('load', () => { if (sec.classList.contains('on')) fitSlide(sec); }, { once: true }); });
+    // a font this slide is the first to use starts loading only now (the page's fonts.ready came earlier): the fill was
+    // measured with the fallback font, so fill again once it is in (Tim, 6 Dec: Check pictures and words at half size)
+    if (document.fonts && document.fonts.status === 'loading') document.fonts.ready.then(() => { if (sec.classList.contains('on')) fitSlide(sec); });
   }
   if (FILL && document.fonts && document.fonts.ready) document.fonts.ready.then(() => { const s = slides[cur]; if (s) fitSlide(s); });
 
   function fitSlide(sec) {
     if (!sec || !sec.classList.contains('on')) return;
-    if (FILL) { try { fillSlide(sec); fillAgain(sec); return; } catch (e) { } }
+    if (FILL) { try { fillSlide(sec); fillAgain(sec);
+      // the first fill of a slide can be measured before its pictures settle (fitSvgs, unclipSvgs on its first show):
+      // fill it once more on the next frame (Tim, 6 Dec: Check pictures and words at half size until the slide is revisited)
+      if (!sec.dataset.fill2) { sec.dataset.fill2 = '1'; requestAnimationFrame(() => requestAnimationFrame(() => fitSlide(sec))); }
+      return; } catch (e) { } }
     try {
       sec.querySelectorAll(PROB_SEL).forEach(c => fitBox(c, () => c.clientHeight, () => c.clientWidth));
       // the slide itself: everything inside 1600 × 900
@@ -679,16 +1130,17 @@
     popEl.hidden = false; popHead.hidden = false; document.body.classList.add('popopen');
     fitPop(); redraw(); return true;
   }
-  /* the big view of a box: a SMALL corner button in the box's top-right corner (Tim, 6 Dec), outside the scaled copy so
-     it keeps its size. Its buttons are the box's own corner menu (Steps, Answer, Easier, Same, Harder, Practice,
-     Feedback): a touch closes the big view and runs that button on the slide's box. */
-  const POPM = 34;                          // its size on screen (px)
+  /* the big view of a box: the box's corner pair (Feedback and +) in the box's top-right corner (Tim, 6 Dec), outside
+     the scaled copy so it keeps its size. Its buttons are the box's own (Feedback, and in the + group Steps, Answer,
+     Easier, Same, Harder, Practice): a touch closes the big view and runs that button on the slide's box. */
+  const POPM = 22, POPW = 2 * POPM + 4;     // one button's size on screen (px), and the pair's width
   let popM = null, popSrc = null;
   function popMenu(src) {
     if (popM) { popM.remove(); popM = null; }
     popSrc = src; const orig = src && src.querySelector(':scope > .pm'); if (!orig || !orig.querySelector('.pm-g [data-pm]')) return;
     popM = orig.cloneNode(true); popM.removeAttribute('id');
-    popM.className = 'pm pm-pop pm-at-l'; popM.style.cssText = `--pmu:${(POPM / 46 / (scale || 1)).toFixed(4)}`;      // the stage is scaled: POPM screen px
+    popM.className = 'pm pm-pop pm-at-d'; popM.style.cssText = `--pmu:${(1 / (scale || 1)).toFixed(4)}`;      // the stage is scaled: POPM screen px
+    const fb = popM.querySelector(':scope > .pm-fb'); if (fb) fb.onclick = e => { e.stopPropagation(); const t = orig.querySelector(':scope > .pm-fb'); closePop(); if (t) t.click(); };
     popM.querySelector('.pm-b').onclick = e => { e.stopPropagation(); const o = !popM.classList.contains('open'); popM.classList.toggle('open', o); popM.querySelector('.pm-b').setAttribute('aria-expanded', String(o)); };
     popM.querySelectorAll('.pm-g [data-pm]').forEach(b => b.onclick = e => {
       e.stopPropagation(); const k = b.dataset.pm, t = orig.querySelector(`.pm-g [data-pm="${k}"]`);
@@ -699,10 +1151,8 @@
     if (!popM) return;
     const c = popEl.querySelector('.ypi .ypgrid > *'), bx = popEl.querySelector('.ypb'); if (!c) return;
     const r = c.getBoundingClientRect(), b = bx.getBoundingClientRect();
-    const z = scale || 1; popM.style.setProperty('--pmu', (POPM / 46 / z).toFixed(4));
-    popM.style.top = Math.max(4, (r.top - b.top) / z + 6) + 'px'; popM.style.left = Math.min(b.width / z - POPM / z - 4, (r.right - b.left) / z - POPM / z - 6) + 'px';
-    // the box's content keeps clear of it (--pmw is in the box's own px)
-    const k = r.width / (c.offsetWidth || 1); c.style.setProperty('--pmw', Math.round((POPM + 8) / (k || 1)) + 'px');
+    const z = scale || 1; popM.style.setProperty('--pmu', (1 / z).toFixed(4));
+    popM.style.top = Math.max(4, (r.top - b.top) / z + 6) + 'px'; popM.style.left = Math.min(b.width / z - POPW / z - 4, (r.right - b.left) / z - POPW / z - 6) + 'px';
   }
   popEl.addEventListener('click', e => { if (popM && popM.classList.contains('open') && !e.target.closest('.pm')) popM.classList.remove('open'); });
   function closePop(quiet) {
@@ -763,7 +1213,128 @@
   function paint(cv, list) {
     const c = cv.getContext('2d'); c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, cv.width, cv.height);
     c.setTransform(cv.width / cv._lw, 0, 0, cv.height / cv._lh, 0, 0);
-    (list || []).forEach(s => drawStroke(c, s));
+    (list || []).forEach(s => { if (s.f) drawInkFill(c, s, list, cv._lw, cv._lh, cv._wall); });     // S13: Magic color fills, under the ink
+    (list || []).forEach(s => { if (!s.f) drawStroke(c, s); });
+  }
+  /* ---------- S13: Magic color inside a closed shape the teacher drew with the pen ----------
+     A fill is kept in the ink list as { f: 1, c, a, p: [[x, y]] } (the tap): its area is worked out from the pen strokes
+     around it each time it is drawn, so it is tiny to save, and Undo, Redo, Clear and the Eraser treat it as a stroke.
+     Gaps in the drawn line up to 2 × INK_GAP are closed (each stroke is drawn INK_GAP fatter on each side, the area is
+     flooded inside, then grown back by INK_GAP under the line). A tap where the flood reaches the edge is not inside.
+     Tim (10 Dec): a fill is always at least 50 % see-through (INK_A), so what is inside the shape stays in view; the gap
+     closed stays small (about 1 cm on the board). Slides, the You Do pop-up and the sheet / PDF view pages. */
+  const INK_GAP = 12, INK_Q = 0.5, INK_A = 0.5;    // logical px (a slide is 1600 wide); the area is worked out at half size
+  // a sheet page is 1240 wide and its pen is 1240 / 1600 × 1.1 of the slide's: its gap is the same share
+  const inkGap = lw => lw === 1600 ? INK_GAP : INK_GAP * 1240 / 1600 * 1.1;
+  // a PDF-only sheet page (wall: its picture canvas): the page's own dark lines are walls too, so a tap inside a shape
+  // printed on the page fills it (Tim 14 Dec item 7). Worked out once per page at the fill's half size
+  function wallOf(base, W, H) {
+    if (base._wd && base._wd.W === W) return base._wd.m;
+    const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d');
+    g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); g.drawImage(base, 0, 0, W, H);
+    const d = g.getImageData(0, 0, W, H).data, m = new Uint8Array(W * H);
+    for (let i = 0; i < m.length; i++) if (d[i * 4] * 0.3 + d[i * 4 + 1] * 0.59 + d[i * 4 + 2] * 0.11 < 200) m[i] = 1;
+    Object.defineProperty(base, '_wd', { value: { W, m }, writable: true, configurable: true, enumerable: false });
+    return m;
+  }
+  function inkFillMask(list, x, y, lw, lh, wall) {
+    const GAP = inkGap(lw);
+    const W = Math.round(lw * INK_Q), H = Math.round(lh * INK_Q), lines = list.filter(s => !s.f && !s.hl && s.p.length > 1);
+    if (!lines.length && !wall) return null;
+    const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+    const g = cv.getContext('2d'); g.setTransform(INK_Q, 0, 0, INK_Q, 0, 0);
+    lines.forEach(s => drawStroke(g, { c: '#000', w: s.w + 2 * GAP, p: s.p }));
+    const d = g.getImageData(0, 0, W, H).data, wm = wall ? wallOf(wall, W, H) : null;
+    const isWall = j => d[j * 4 + 3] > 100 || (wm && wm[j]);
+    const sx = Math.round(x * INK_Q), sy = Math.round(y * INK_Q); if (sx < 0 || sy < 0 || sx >= W || sy >= H) return null;
+    if (isWall(sy * W + sx)) return null;                                // on the line
+    const reg = new Uint8Array(W * H), st = [sy * W + sx]; reg[st[0]] = 1;
+    let x0 = W, y0 = H, x1 = 0, y1 = 0, n = 0;
+    while (st.length) {
+      const i = st.pop(), px = i % W, py = (i - px) / W;
+      if (px === 0 || py === 0 || px === W - 1 || py === H - 1) return null;   // reaches the edge: not a closed shape
+      if (wm && ++n > W * H * 0.3) return null;                          // a page's open white space (a frame round the page) is not a shape
+      if (px < x0) x0 = px; if (px > x1) x1 = px; if (py < y0) y0 = py; if (py > y1) y1 = py;
+      for (const j of [i - 1, i + 1, i - W, i + W]) if (!reg[j] && !isWall(j)) { reg[j] = 1; st.push(j); }
+    }
+    // grow back under the line (a square of the gap: rows, then columns)
+    const r = Math.round(GAP * INK_Q), a = new Uint8Array(W * H), b = new Uint8Array(W * H);
+    for (let py = Math.max(0, y0 - 1); py <= Math.min(H - 1, y1 + 1); py++) for (let px = Math.max(0, x0 - 1); px <= Math.min(W - 1, x1 + 1); px++)
+      if (reg[py * W + px]) for (let k = Math.max(0, px - r); k <= Math.min(W - 1, px + r); k++) a[py * W + k] = 1;
+    for (let px = Math.max(0, x0 - r); px <= Math.min(W - 1, x1 + r); px++) for (let py = Math.max(0, y0 - 1); py <= Math.min(H - 1, y1 + 1); py++)
+      if (a[py * W + px]) for (let k = Math.max(0, py - r); k <= Math.min(H - 1, py + r); k++) b[k * W + px] = 1;
+    // a page's own line is not crossed: the grown edge stops on the far side of a printed line (only pen lines are grown under)
+    if (wm) for (let j = 0; j < b.length; j++) if (b[j] && !reg[j] && !(d[j * 4 + 3] > 100) && !wm[j]) b[j] = 0;
+    // bb: the area's box in the page's own units (a new pen line far from it cannot change it)
+    return { m: b, W, H, bb: [(x0 - r - 1) / INK_Q, (y0 - r - 1) / INK_Q, (x1 + r + 1) / INK_Q, (y1 + r + 1) / INK_Q] };
+  }
+  const inkSig = list => list.filter(s => !s.f && !s.hl).map(s => s.p.length).join(',');
+  // a pen line's box (kept with it while its points stay the same; not saved)
+  function inkBox(s) {
+    if (s._bb && s._bb.n === s.p.length) return s._bb;
+    let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+    s.p.forEach(q => { if (q[0] < x0) x0 = q[0]; if (q[0] > x1) x1 = q[0]; if (q[1] < y0) y0 = q[1]; if (q[1] > y1) y1 = q[1]; });
+    Object.defineProperty(s, '_bb', { value: { n: s.p.length, x0, y0, x1, y1 }, writable: true, configurable: true, enumerable: false });
+    return s._bb;
+  }
+  // what a fill's area depends on: the pen lines near it only (Tim, 14 Dec: pen lag). Before, any new line anywhere on
+  // the page made every fill work its area out again, on every frame of the stroke.
+  function inkSigNear(list, bb, lw) {
+    const m = 2 * inkGap(lw) + 2;
+    return list.filter(s => !s.f && !s.hl && s.p.length > 1).filter(s => { const b = inkBox(s), e = s.w / 2 + m;
+      return b.x1 + e >= bb[0] && b.x0 - e <= bb[2] && b.y1 + e >= bb[1] && b.y0 - e <= bb[3]; }).map(s => s.p.length + '@' + s.p[0]).join(',');
+  }
+  const fillSig = (list, v, lw) => (v ? inkSigNear(list, v.bb, lw) : 'all:' + inkSig(list)) + '|' + lw;
+  function inkMaskOf(s, list, lw, lh, wall) {
+    if (!s._m || s._m.lw !== lw || s._m.sig !== fillSig(list, s._m.v, lw)) {
+      const v = inkFillMask(list, s.p[0][0], s.p[0][1], lw, lh, wall);
+      Object.defineProperty(s, '_m', { value: { sig: fillSig(list, v, lw), v, lw }, writable: true, configurable: true, enumerable: false });   // not saved
+    }
+    return s._m.v;
+  }
+  // the fill's coloured picture is kept with it (not saved) until its area or colour changes: building it walks every
+  // pixel, and the page is redrawn on every frame of a highlighter stroke (Tim, 14 Dec: pen lag with fills on the slide)
+  function drawInkFill(c, s, list, lw, lh, wall) {
+    const v = inkMaskOf(s, list, lw, lh, wall); if (!v) return;              // its line was rubbed out: the fill waits, unseen
+    let cv = s._fc && s._fc.v === v && s._fc.c === s.c ? s._fc.cv : null;
+    if (!cv) {
+      cv = document.createElement('canvas'); cv.width = v.W; cv.height = v.H;
+      const g = cv.getContext('2d'), im = g.createImageData(v.W, v.H), n = parseInt(s.c.slice(1), 16);
+      for (let i = 0; i < v.m.length; i++) if (v.m[i]) { im.data[i * 4] = n >> 16 & 255; im.data[i * 4 + 1] = n >> 8 & 255; im.data[i * 4 + 2] = n & 255; im.data[i * 4 + 3] = 255; }
+      g.putImageData(im, 0, 0);
+      Object.defineProperty(s, '_fc', { value: { v, c: s.c, cv }, writable: true, configurable: true, enumerable: false });
+    }
+    c.save(); c.globalAlpha = Math.min(INK_A, s.a == null ? 1 : s.a); c.imageSmoothingEnabled = true; c.drawImage(cv, 0, 0, lw, lh); c.restore();
+  }
+  // a Magic color tap (magic.js): inside a closed pen shape on the slide, the You Do pop-up or a sheet / PDF view page,
+  // fill it (or clear or recolour the fill already there). Returns true when the tap was inside one.
+  function inkFillAt(clientX, clientY, col, a) {
+    if (rgInk() || (inkOv && !inkOv.cv)) return false;
+    let cv, get, set, draw, save;
+    // another view's own ink that gives its canvas (board.js: the Board): fills there, inside its closed shapes
+    if (inkOv) { const o = inkOv; cv = o.cv; get = () => o.get() || []; set = l => o.set(l); draw = () => o.redraw(); save = () => o.save(); }
+    else if (mode === 'sheet') {
+      const i = sheetPages.findIndex(pg => { if (!pg || !pg.cv) return false; const r = pg.cv.getBoundingClientRect(); return r.width && clientX >= r.left && clientX <= r.right && clientY >= r.top && clientY <= r.bottom; });
+      if (i < 0) return false;
+      cv = sheetPages[i].cv; get = () => sheetInk[i] || []; set = l => { sheetInk[i] = l; }; draw = () => redrawSheetPage(i); save = () => store('sheet', sheetInk);
+    } else {
+      const k = inkKey(); cv = ink; get = () => strokes[k] || []; set = l => { strokes[k] = l; }; draw = redraw; save = () => store('ink', strokes);
+    }
+    const r = cv.getBoundingClientRect(); if (!r.width || clientX < r.left || clientX > r.right || clientY < r.top || clientY > r.bottom) return false;
+    const x = (clientX - r.left) * cv._lw / r.width, y = (clientY - r.top) * cv._lh / r.height;
+    const list = get().slice();
+    const put = l => { set(l); draw(); save(); };
+    const at = list.filter(s => s.f).reverse().find(s => { const v = inkMaskOf(s, list, cv._lw, cv._lh, cv._wall); if (!v) return false;
+      const px = Math.round(x * INK_Q), py = Math.round(y * INK_Q); return !!v.m[py * v.W + px]; });
+    if (!at && !inkFillMask(list, x, y, cv._lw, cv._lh, cv._wall)) return false;
+    const before = list.slice();
+    let after;
+    if (at && at.c === col) after = list.filter(s => s !== at);                                   // same colour: clear it
+    else if (at) after = list.map(s => s === at ? Object.assign({}, at, { c: col, a }) : s);   // recolour
+    else after = list.concat([{ f: 1, c: col, a, p: [[Math.round(x * 10) / 10, Math.round(y * 10) / 10]] }]);
+    put(after.slice());
+    hpush(() => put(before.slice()), () => put(after.slice()));
+    return true;
   }
   function redraw() { paint(ink, strokes[inkKey()]); }
   function sizeInk() { if (sizeCanvas(ink)) redraw(); }
@@ -797,7 +1368,7 @@
   const H = { u: [], r: [] };
   let hGrp = null;                             // an eraser drag or a Clear: what is pushed meanwhile is one entry
   function hscope() {
-    if (inkOv) return 'steps';
+    if (inkOv) return inkOv.scope || 'steps';
     if (rgInk()) return 'rg';
     if (mode === 'sheet') return 'sheet';
     return pop >= 0 ? 's' + cur + ':y' + pop : 's' + cur;
@@ -836,13 +1407,28 @@
     const fingers = new Map();                // touch pointers down now (two on the sheet: scroll it)
     const pos = e => { const r = cv.getBoundingClientRect(); return [(e.clientX - r.left) * cv._lw / r.width, (e.clientY - r.top) * cv._lh / r.height]; };
     const isPalm = e => e.pointerType === 'touch' && (performance.now() - penAt < 1500 || (e.width > 60 && e.height > 60));
-    const frame = () => {                     // draw what is new since the last frame (the highlighter redraws, so it stays even)
+    /* Tim (14 Dec): pen lag. Each frame draws only what is new. A see-through stroke (the highlighter, a see-through
+       pen) has to be drawn whole each frame so it stays even where it crosses itself: it used to redraw the WHOLE page
+       (every stroke, every Magic fill) each frame. Now the page as it was when the stroke began is kept as a picture
+       (base) and each frame is that picture plus the one stroke. An opaque pen's first dot no longer redraws the page. */
+    let base = null;
+    const frame = () => {
       raf = 0; if (!drawing || drawing.erase) return;
-      if (drawing.hl || drawing.a != null || drawing.p.length < 3) { redrawFn(); drawn = drawing.p.length - 1; return; }
-      const c = cv.getContext('2d'); c.setTransform(cv.width / cv._lw, 0, 0, cv.height / cv._lh, 0, 0);
+      const c = cv.getContext('2d');
+      if (drawing.hl || drawing.a != null) {
+        if (!base || base.width !== cv.width || base.height !== cv.height) { redrawFn(); drawn = drawing.p.length - 1; return; }
+        c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, cv.width, cv.height); c.drawImage(base, 0, 0);
+        c.setTransform(cv.width / cv._lw, 0, 0, cv.height / cv._lh, 0, 0); drawStroke(c, drawing); drawn = drawing.p.length - 1; return;
+      }
+      c.setTransform(cv.width / cv._lw, 0, 0, cv.height / cv._lh, 0, 0);
+      if (drawing.p.length < 3) { drawStroke(c, drawing); drawn = drawing.p.length - 1; return; }
       const from = Math.max(1, drawn - 1); drawStroke(c, { c: drawing.c, w: drawing.w, hl: false, p: drawing.p.slice(from - 1) }, 1); drawn = drawing.p.length - 1;
     };
-    const cancel = () => { if (drawing && !drawing.erase) { setList(getList().filter(s => s !== drawing)); redrawFn(); } drawing = null; act = null; };
+    // the page now, as a picture (before a see-through stroke is added to it)
+    const snap = () => {
+      try { if (!cv.width || !cv.height) return null; const b = document.createElement('canvas'); b.width = cv.width; b.height = cv.height; b.getContext('2d').drawImage(cv, 0, 0); return b; } catch (x) { return null; }
+    };
+    const cancel = () => { if (drawing && !drawing.erase) { setList(getList().filter(s => s !== drawing)); redrawFn(); } drawing = null; act = null; base = null; };
     cv.addEventListener('pointerdown', e => {
       if (tool === 'point' || spaceDown) return;           // Space held: the drag moves the page (aplus.js)
       e.preventDefault();
@@ -863,7 +1449,8 @@
       act = { id: e.pointerId, type: e.pointerType, t: performance.now() };
       const p = pos(e);
       if (tool === 'eraser') { const before = getList().slice(); setList(hit(getList(), p, eraseR() * k)); redrawFn(); drawing = { erase: true, before }; return; }
-      drawing = newStroke(p, k); drawn = 0; const l = getList(); l.push(drawing); setList(l); onDraw(cv); frame();
+      drawing = newStroke(p, k); drawn = 0; base = drawing.hl || drawing.a != null ? snap() : null;
+      const l = getList(); l.push(drawing); setList(l); onDraw(cv); frame();
     });
     cv.addEventListener('pointermove', e => {
       if (e.pointerType === 'pen') penAt = performance.now();
@@ -886,7 +1473,7 @@
       if (!act || e.pointerId !== act.id) return;
       if (raf) { cancelAnimationFrame(raf); raf = 0; }
       if (drawing && !drawing.erase) redrawFn();
-      act = null; if (drawing) { const d = drawing; drawing = null; save(); remember(d); }
+      act = null; base = null; if (drawing) { const d = drawing; drawing = null; save(); remember(d); }
     };
     // Undo and Redo: a stroke drawn, or the strokes one eraser drag rubbed out
     function remember(d) {
@@ -992,8 +1579,8 @@
     put([], []);
     if (was.length || wasP.length) hpush(() => put(was.slice(), wasP.slice()), () => put([], []));
   };
-  $('prev').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() - 1) : pop >= 0 ? stepPop(-1) : show(cur - 1);
-  $('next').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() + 1) : pop >= 0 ? stepPop(1) : (revealNext() || show(cur + 1));
+  $('prev').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() - 1) : pop >= 0 ? stepPop(-1) : stepSlide(-1);
+  $('next').onclick = () => mode === 'sheet' ? scrollToPage(visiblePage() + 1) : pop >= 0 ? stepPop(1) : (revealNext() || stepSlide(1));
   // click a question on an answer slide to show just its answer
   slides.forEach(sl => sl.querySelectorAll(STEP_SEL).forEach(a => {
     const box = a.closest('.acell, .ccell, li') || a;
@@ -1706,7 +2293,7 @@
       showPieces('grid', [Object.assign({ k: 'gridp', c: cc, r: rr, sq, sh }, placeAt(cc * sq + 4, rr * sq + 4))], (c.label ? c.label + ': ' : '') + `Grid paper ${cc} × ${rr}: tap a square to shade it`);
     }],
     // area tiles: a grid of square tiles to shade (cols, rows; 6 × 4 when not given)
-    areatiles: ['▦ Area tiles', cfg => { const c = cfgOf(cfg) || {}; TOOLS.grid[1](Object.assign({ cols: c.w != null ? c.w : 6, rows: c.h != null ? c.h : 4 }, c, { k: 'areatiles' })); }],   // w, h: other names for cols, rows
+    areatiles: ['▦ Area tiles', cfg => { const c = cfgOf(cfg) || {}; TOOLS.grid[1](Object.assign({ cols: c.w != null ? c.w : 6, rows: c.h != null ? c.h : 4 }, c.w == null && c.h == null && c.cols == null && c.rows == null ? { _dflt: 1 } : {}, c, { k: 'areatiles' })); }],   // w, h: other names for cols, rows
     dots: ['⠿ Dot paper', () => { paper.className = paper.className === 'dots' ? '' : 'dots'; }],
   };
   // Lesson-specific tools can be added by a lesson: window.LESSON_TOOLS_EXTRA = { key: [label, fn] }
@@ -1777,13 +2364,13 @@
       try { await loadHtmlSheet(box, hsrc); } catch (e) { box.innerHTML = `<div class="sheetmsg">The student sheet could not be shown here (${e.message}).<br><a href="${L.sheet}" target="_blank">Open the student sheet</a></div>`; }
       return;
     }
-    // no sheet.html: the sheet PDF's pages are shown here instead (the pens write on them; the magic pens are off)
+    // no sheet.html: the sheet PDF's pages are shown here instead (the pens write on them; Magic answer is off, Magic color fills pen shapes)
     if (!window.pdfjsLib) { box.innerHTML = `<div class="sheetmsg">The sheet viewer could not load.<br><a href="${L.sheet}" target="_blank">Open the student sheet PDF</a></div>`; return; }
     box.innerHTML = '<div class="sheetmsg">Loading the student sheet…</div>';
     try {
       pdfjsLib.GlobalWorkerOptions.workerSrc = PLAYER_DIR + 'vendor/pdf.worker.min.js';
       const pdf = await pdfjsLib.getDocument(L.sheet).promise;
-      box.innerHTML = '<div class="sheetnote">This lesson\'s sheet is a PDF only: you can write on it, but the magic pens are off.</div>';
+      box.innerHTML = '<div class="sheetnote">This lesson\'s sheet is a PDF only: you can write on it, and Magic color fills shapes on the page and shapes you draw. Magic answer is off.</div>';
       for (let n = 1; n <= pdf.numPages; n++) {
         const page = await pdf.getPage(n);
         const vp = page.getViewport({ scale: 1240 / page.getViewport({ scale: 1 }).width });
@@ -1793,7 +2380,7 @@
         el.innerHTML = `<span class="plabel">Page ${n} of ${pdf.numPages}</span>`;
         el.appendChild(base); el.appendChild(cv); box.appendChild(el);
         await page.render({ canvasContext: base.getContext('2d'), viewport: vp }).promise;
-        const i = n - 1; sheetPages[i] = { el, cv, ctx: cv.getContext('2d') }; cv._lw = vp.width; cv._lh = vp.height; watchPage(i);
+        const i = n - 1; sheetPages[i] = { el, cv, ctx: cv.getContext('2d') }; cv._lw = vp.width; cv._lh = vp.height; cv._wall = base; watchPage(i);
         bindInk(cv, () => sheetInk[i] || [], l => sheetInk[i] = l, () => redrawSheetPage(i), 1240 / 1600 * 1.1, () => store('sheet', sheetInk));
         redrawSheetPage(i);
       }
@@ -1808,6 +2395,45 @@
   async function loadHtmlSheet(box, src) {
     src = src || L.sheet;
     box.innerHTML = '<div class="sheetmsg">Loading the student sheet…</div>';
+    const S = await readHtmlPages(src);
+    if (!S.pages.length) throw new Error('no pages');
+    // Extra Practice (Tim, 15 Dec): its pages (extra.html) follow the sheet's pages in this view, so the teacher keeps
+    // teaching the same lesson; their problems have their own data-q keys (the Extra Practice guide problems)
+    let X = null;
+    if (L.extraHtml) { try { X = await readHtmlPages(new URL(L.extraHtml, location.href).href); } catch (e) { X = null; } }
+    const all = S.pages.map(pg => ({ pg, R: S })).concat(X ? X.pages.map(pg => ({ pg, R: X, xp: true })) : []);
+    const yd = S.pages.findIndex(pg => pg.querySelector('.sec-youdo'));
+    // where each problem sits (as the PDF's map gives it): the arrow keys and the guide follow the sheet's problems
+    if (!SMAP.length) S.pages.forEach((pg, pi) => { const pr = pg.getBoundingClientRect();
+      pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
+        SMAP.push({ q: el.dataset.q, p: pi, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
+    // the Extra Practice problems: on the pages after the sheet's (measured again once each page is shown)
+    if (X) X.pages.forEach((pg, xi) => { const pr = pg.getBoundingClientRect(), pi = S.pages.length + xi;
+      pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
+        SMAP.push({ q: el.dataset.q, p: pi, xp: true, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
+    if (yd >= 0) document.querySelectorAll('.slide .lead').forEach(x => { x.innerHTML = x.innerHTML.replace(/Turn to page \d+\./, `Turn to page ${yd + 1}.`); });
+    box.innerHTML = '';
+    xpPage0 = X ? S.pages.length : -1;
+    all.forEach(({ pg, R, xp }, i) => {
+      const el = document.createElement('div'); el.className = 'spage hpage' + (xp ? ' xppage' : '');
+      el.innerHTML = xp ? `<span class="plabel">Extra Practice · page ${i - S.pages.length + 1} of ${X.pages.length}</span>` : `<span class="plabel">Page ${i + 1} of ${S.pages.length}</span>`;
+      const f = document.createElement('iframe'); f.className = 'hframe'; f.tabIndex = -1; f.setAttribute('scrolling', 'no');
+      f.srcdoc = `<!doctype html><html${R.hAttr}><head><meta charset="utf-8"><base href="${R.base}">${R.css}<style>html,body{margin:0;padding:0;overflow:hidden;background:#fff}.page{margin:0!important;box-shadow:none!important}</style></head><body${R.lvlAttr}${R.bAttr}>${R.wrapped(pg)}</body></html>`;
+      const cv = document.createElement('canvas'); cv.className = 'sink' + (tool !== 'point' ? ' active' : '');
+      cv.width = 1240; cv.height = Math.round(1240 * 296.5 / 210); cv.dataset.page = i;
+      el.appendChild(f); el.appendChild(cv); box.appendChild(el);
+      sheetPages[i] = { el, cv, ctx: cv.getContext('2d') }; cv._lw = 1240; cv._lh = Math.round(1240 * 296.5 / 210); watchPage(i); watchHtmlPage(i, f);
+      bindInk(cv, () => sheetInk[i] || [], l => sheetInk[i] = l, () => redrawSheetPage(i), 1240 / 1600 * 1.1, () => store('sheet', sheetInk));
+      redrawSheetPage(i);
+    });
+    S.fr.remove(); if (X) X.fr.remove(); fitHtmlPages(); updateSheetCount();
+    // the sheet view may be hidden while it loads, and the guide panel changes its width: fit the pages whenever the box resizes
+    if (window.ResizeObserver) new ResizeObserver(() => fitHtmlPages()).observe(box);
+  }
+  // the first Extra Practice page in the sheet view (-1: none)
+  let xpPage0 = -1;
+  // an HTML paper's A4 pages, laid out in a hidden frame: its pages, its style and the attributes they need
+  async function readHtmlPages(src) {
     const fr = document.createElement('iframe');
     fr.style.cssText = 'position:absolute;left:-10000px;top:0;width:210mm;height:297mm;border:0;visibility:hidden';
     fr.src = src; document.body.appendChild(fr);
@@ -1816,39 +2442,20 @@
     for (let t = 0; t < 150 && !w.__report; t++) await new Promise(r => setTimeout(r, 100));
     const pages = [...d.querySelectorAll('#pages > .page, .page')].filter((x, i, a) => a.indexOf(x) === i);
     if (!pages.length) { fr.remove(); throw new Error('no pages'); }
-    const css = [...d.querySelectorAll('style')].map(x => x.outerHTML).join('');
+    // its style blocks and the shared style file it links (lessons/styles/; the frame below has <base href> = the sheet)
+    const css = [...d.querySelectorAll('style, link[data-shared-style]')].map(x => x.outerHTML).join('');
     const base = new URL(src, location.href).href, lvl = d.body.dataset.level || '';
     // the sheet's own <body> class and style (e.g. "fillg g2"): its CSS sizes the pictures and answer boxes by them, so a
     // page shown without them lays out differently from the sheet (pictures spilled out of their problem)
     const esc = v => String(v).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
     const bAttr = (d.body.className ? ` class="${esc(d.body.className)}"` : '') + (d.body.getAttribute('style') ? ` style="${esc(d.body.getAttribute('style'))}"` : '');
     const hAttr = (d.documentElement.className ? ` class="${esc(d.documentElement.className)}"` : '') + (d.documentElement.getAttribute('style') ? ` style="${esc(d.documentElement.getAttribute('style'))}"` : '');
+    const lvlAttr = d.body.hasAttribute('data-level') ? ` data-level="${esc(lvl)}"` : '';
     // and the page's own wrappers (e.g. <div id="pages" data-level="2">): rules such as div[data-level="2"] .cell .vis size
     // the pictures, so the page goes back inside a copy of each wrapper it sat in
     const wrapped = pg => { let h = pg.outerHTML; for (let a = pg.parentElement; a && a !== d.body && a !== d.documentElement; a = a.parentElement) {
       const c = a.cloneNode(false); ['margin', 'padding', 'border'].forEach(k => c.style.setProperty(k, '0', 'important')); c.innerHTML = '\u0001'; h = c.outerHTML.replace('\u0001', () => h); } return h; };
-    const yd = pages.findIndex(pg => pg.querySelector('.sec-youdo'));
-    // where each problem sits (as the PDF's map gives it): the arrow keys and the guide follow the sheet's problems
-    if (!SMAP.length) pages.forEach((pg, pi) => { const pr = pg.getBoundingClientRect();
-      pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
-        SMAP.push({ q: el.dataset.q, p: pi, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
-    if (yd >= 0) document.querySelectorAll('.slide .lead').forEach(x => { x.innerHTML = x.innerHTML.replace(/Turn to page \d+\./, `Turn to page ${yd + 1}.`); });
-    box.innerHTML = '';
-    pages.forEach((pg, i) => {
-      const el = document.createElement('div'); el.className = 'spage hpage';
-      el.innerHTML = `<span class="plabel">Page ${i + 1} of ${pages.length}</span>`;
-      const f = document.createElement('iframe'); f.className = 'hframe'; f.tabIndex = -1; f.setAttribute('scrolling', 'no');
-      f.srcdoc = `<!doctype html><html${hAttr}><head><meta charset="utf-8"><base href="${base}">${css}<style>html,body{margin:0;padding:0;overflow:hidden;background:#fff}.page{margin:0!important;box-shadow:none!important}</style></head><body${d.body.hasAttribute('data-level') ? ` data-level="${esc(lvl)}"` : ''}${bAttr}>${wrapped(pg)}</body></html>`;
-      const cv = document.createElement('canvas'); cv.className = 'sink' + (tool !== 'point' ? ' active' : '');
-      cv.width = 1240; cv.height = Math.round(1240 * 296.5 / 210); cv.dataset.page = i;
-      el.appendChild(f); el.appendChild(cv); box.appendChild(el);
-      sheetPages[i] = { el, cv, ctx: cv.getContext('2d') }; cv._lw = 1240; cv._lh = Math.round(1240 * 296.5 / 210); watchPage(i); watchHtmlPage(i, f);
-      bindInk(cv, () => sheetInk[i] || [], l => sheetInk[i] = l, () => redrawSheetPage(i), 1240 / 1600 * 1.1, () => store('sheet', sheetInk));
-      redrawSheetPage(i);
-    });
-    fr.remove(); fitHtmlPages(); updateSheetCount();
-    // the sheet view may be hidden while it loads, and the guide panel changes its width: fit the pages whenever the box resizes
-    if (window.ResizeObserver) new ResizeObserver(() => fitHtmlPages()).observe(box);
+    return { fr, pages, css, base, bAttr, hAttr, lvlAttr, wrapped };
   }
   let sheetW = 0;
   function fitHtmlPages() {
@@ -1901,7 +2508,7 @@
   // Shows, for the current slide: "This problem" (L.guideSlides[i]) then the notes for that part of the lesson
   // (L.guide[section]). "Whole guide" lists every part, with a link to the Guide D PDF.
   const G = L.guide || {}, GS = L.guideSlides || [];
-  const ORDER = ['Title', 'Warm-up', 'Check', 'Learn', 'I Do', 'We Do', 'You Do', 'Exit', 'Sheet'];
+  const ORDER = ['Title', 'Warm-up', 'Where we are', 'Check', 'Learn', 'I Do', 'We Do', 'You Do', 'Exit', 'Sheet'];
   const PART = { Title: 'Lesson snapshot', Sheet: 'Student sheet' };
   let guideWhole = false;
   // sheet view: which problem the guide is showing (follows scrolling, or a click on a problem)
@@ -2072,8 +2679,37 @@
      The current problem's row goes at the TOP of the guide (side, top or bottom; one guide only). A note with no best
      uses its first 3 built tools ("Tools"). A planned tool (not built yet) is a grey "coming soon" chip: a tap shows what
      it will do and a 💬 button to ask for it (the feedback dialog, with the tool and problem filled in). */
+  /* M18 (11 Dec): 16 of the 32 "coming soon" tool names are jobs a built tool already does. Their set-ups are translated here
+     so the chip opens that tool with the problem's numbers (map and checks: handoff/tool-demos/SWAPS.md). A set-up the built
+     tool cannot show (a side over 10 pegs, a 3-rule Venn, "draw the other half") stays a coming-soon chip. */
+  const SWAP = {
+    flashdots: c => c.style === 'fingers' ? { k: 'fingers', n: c.n, flash: c.seconds }
+      : Object.assign({ k: 'dotcards', n: c.n, flash: c.seconds }, c.style ? { layout: { tenframe: 'frame', random: 'scatter' }[c.style] || c.style } : {}, c.parts ? { parts: c.parts } : {}),
+    percentgrid: c => ({ k: 'decimalgrid', grid: 100, shaded: c.shaded }),
+    thousandgrid: c => Object.assign({ k: 'decimalgrid', grid: 1000, shaded: c.shaded }, c.shaded2 != null ? { shaded2: c.shaded2 } : {}),
+    estimateline: c => { const f = +c.from, t = +c.to; if (!(t > f)) return null;
+      const m = c.n === '?' || c.n == null ? (c.at != null ? { at: c.at, show: '?' } : null) : { at: c.n, label: String(c.n) };
+      return Object.assign({ k: 'numberline', from: f, to: t, step: (t - f) / (c.ticks === 'none' ? 2 : 10), labels: 'ends' }, m ? { marks: [m] } : {}); },
+    thermometer: c => Object.assign({ k: 'numberline', from: c.min, to: c.max, step: c.step, marks: [{ at: c.value, show: '?' }] }, c.value2 != null ? { jumps: [[c.value, c.value + c.value2]] } : {}),
+    ratiotable: c => { const P = Array.isArray(c.pairs) ? c.pairs : [], R = Array.isArray(c.rows) ? c.rows : [];
+      if (!P.length || R.length < 2 || !(+P[0][0])) return null; return { k: 'convert', from: R[0], to: R[1], factor: P[0][1] / P[0][0], rows: P.map(p => p[0]) }; },
+    perimeter: c => { const S = (c.sides || []).map(Number); if (S.length !== 4 || S[0] !== S[2] || S[1] !== S[3] || Math.max(...S) > 10 || !(Math.min(...S) > 0)) return null;
+      const a = S[0], b = S[1]; return { k: 'geoboard', shapes: [[[0, 0], [a, 0], [a, b], [0, b]]], show: c.show === 'both' ? ['perimeter', 'area'] : ['perimeter'] }; },
+    venn: c => { const R = c.rules || []; if (R.length !== 1 || !Array.isArray(c.items)) return null; return { k: 'sorter', items: c.items, groups: [R[0], 'not ' + R[0]] }; },
+    timeline: c => c.start && c.end ? { k: 'clock', time: c.start, to: c.end } : null,
+    fractionofset: c => +c.total > 0 && +c.total <= 100 && +c.den >= 2 ? { k: 'sharemat', total: +c.total, groups: +c.den, mode: 'share' } : null,
+    nets: c => c.shape ? { k: 'shapes3d', shape: c.shape, show: ['net'] } : null,
+    numrods: c => Array.isArray(c.rods) && !c.trains ? { k: 'cube', towers: c.rods } : null,
+    symmetry: c => c.shape && !c.complete && !c.cells ? { k: 'shapes2d', shape: c.shape, show: ['symmetry'] } : null,
+  };
+  const toolSwap = c => { if (!c || TOOLS[c.k] || !SWAP[c.k]) return c; let o = null; try { o = SWAP[c.k](c); } catch (e) { o = null; }
+    if (!o || !TOOLS[o.k]) return c; if (c.label) o.label = c.label; o.swapped = c.k; return o; };
   const bestParse = el => { let list = [], meta = {}; try { list = JSON.parse(el.dataset.best || '[]'); } catch (e) { }
-    try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { } return { list: Array.isArray(list) ? list.filter(c => c && typeof c.k === 'string') : [], meta, src: el.dataset.src || 'best' }; };
+    try { meta = JSON.parse(el.dataset.meta || '{}') || {}; } catch (e) { }
+    list = Array.isArray(list) ? list.filter(c => c && typeof c.k === 'string').map(toolSwap) : [];
+    // a swapped chip that repeats a tool already in the row adds nothing
+    list = list.filter((c, i) => !c.swapped || !list.some((d, j) => j !== i && d.k === c.k && (!d.swapped || j < i)));
+    return { list, meta, src: el.dataset.src || 'best' }; };
   // the button names the TOOL (its catalogue name); a set-up label (cfg.label, e.g. "Lunch things: apple, drink") is only
   // the small line under it (Tim, 27 Nov: a label shown as the tool's name)
   const bestName = (cfg, meta) => { const t = TOOLS[cfg.k]; return t ? t[0] : (meta[cfg.k] && meta[cfg.k].name) || cfg.k; };
@@ -2094,7 +2730,7 @@
     const { list, meta, src } = bestParse(el), sup = el.classList.contains('gstool');
     el.textContent = ''; if (!sup) el.dataset.src = src;
     const h = document.createElement('div'); h.className = 'gbh2';
-    h.textContent = sup ? (el.dataset.role === 'visual' ? '👁 Visual tool' : '✋ Concrete tool') : (src === 'best' ? '★ Best tools' : 'Tools') + (label ? ' · ' + label : '');
+    h.textContent = sup ? (el.dataset.role === 'visual' ? '👁 Visual tool' : '✋ Concrete tool') : (src === 'best' ? '★ Best tools for this problem' : 'Tools for this problem') + (label ? ' · ' + label : '');   // M18: the row says what it is
     el.appendChild(h);
     const row = document.createElement('div'); row.className = 'gbrow'; el.appendChild(row);
     list.slice(0, sup ? 2 : 3).forEach((cfg, i) => {
@@ -2119,7 +2755,7 @@
     const put = el => box.insertBefore(el, band ? gb : gb.firstChild);
     document.querySelectorAll('#guide > .gbest-top[data-copy], #guideBody > .gbest-top[data-copy]').forEach(x => x.remove());
     const mine = document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top');
-    if (mine) { if (mine.parentElement !== box) put(mine); return; }      // a one-problem note: its own row is already on top
+    if (mine) { if (mine.parentElement !== box) put(mine); try { window.AwsajStems && window.AwsajStems.chip && window.AwsajStems.chip(); } catch (e) { } return; }      // a one-problem note: its own row is already on top
     if (guideWhole) return;
     const th = gb.querySelector('.gthis'); if (!th) return;
     const qs = [...th.querySelectorAll('.gq')];
@@ -2135,13 +2771,16 @@
     else if (own) { el = document.createElement('div'); el.className = 'gbest'; el.dataset.best = own.dataset.best; el.dataset.src = own.dataset.src || 'best';
       if (own.dataset.meta) el.dataset.meta = own.dataset.meta; el.dataset.copy = '1'; }
     else {
-      const g = [...host.querySelectorAll('.gtools')].find(out); if (!g) return;
-      let l = []; try { l = JSON.parse(g.dataset.tools || '[]'); } catch (e) { }
-      l = (Array.isArray(l) ? l : []).filter(c => c && TOOLS[c.k]).slice(0, 3); if (!l.length) return;
+      // no tools: the row still comes when the problem has a Class echo script (its button is the row's chip, Tim 14 Dec)
+      const S = window.AwsajStems, echo = !!(S && S.hasScript && S.hasScript());
+      const g = [...host.querySelectorAll('.gtools')].find(out); if (!g && !echo) return;
+      let l = []; try { l = JSON.parse((g && g.dataset.tools) || '[]'); } catch (e) { }
+      l = (Array.isArray(l) ? l : []).filter(c => c && TOOLS[c.k]).slice(0, 3); if (!l.length && !echo) return;
       el = document.createElement('div'); el.className = 'gbest'; el.dataset.src = 'tools'; el.dataset.best = JSON.stringify(l); el.dataset.copy = '1';
     }
     el.classList.add('gbest-top'); bestFill(el, label); put(el);
     npChip(el, host);
+    try { window.AwsajStems && window.AwsajStems.chip && window.AwsajStems.chip(); } catch (e) { }     // Class echo: tool 4
   }
   // the problem has a ✋ No-pencil way: a small chip on its best-tools top row opens it in Additional supports (Tim, 28 Nov)
   function npChip(el, host) {
@@ -2153,7 +2792,7 @@
     b.onclick = e => { e.stopPropagation(); const N = window.AwsajNav; if (N && N.openSupport) N.openSupport(host, 'np'); };
     (el.querySelector('.gbrow') || el).appendChild(b);
   }
-  Object.assign(window.AwsajPlayer, { bestFill, bestParse });
+  Object.assign(window.AwsajPlayer, { bestFill, bestParse, toolSwap });
   function renderGuide() {
     if (!$('guide').classList.contains('open')) return;
     const link = L.guideUrl ? ` <a href="${L.guideUrl}" target="_blank" rel="noopener">Open the Guide D PDF ↗</a>` : '';
@@ -2220,6 +2859,8 @@
   if (L.extra || XP0 >= 0) $('xpBtn').hidden = false;
   function extraPractice() {
     if ($('xpBtn').hidden) return;
+    // the sheet view: its Extra Practice pages follow the sheet's (Tim, 15 Dec), so it scrolls to them
+    if (mode === 'sheet' && xpPage0 >= 0 && sheetPages[xpPage0]) { const m = SMAP.find(x => x.p === xpPage0); if (m) focusSheet(m); scrollToPage(xpPage0); return; }
     if (mode === 'sheet' || XP0 < 0) {
       if (L.extra) window.open(L.extra, '_blank', 'noopener'); else { setMode('slides'); show(XP0); }
       return;
@@ -2388,6 +3029,7 @@
       tl = T && T.cfg && cfgText(T.cfg) ? 'Settings: ' + cfgText(T.cfg) : '';      // the label already names the tool
       txt = T && T.q ? 'Opened for: ' + T.q.label + (T.q.text ? ' · ' + T.q.text : '') : '';
     } else if (s === 'slide') lab = w.label;
+    else if (fb.part) { lab = fb.part; txt = 'Ideas, bugs, or anything about this part of the lesson player.'; }
     else { lab = 'The site and the lesson player overall'; txt = 'Ideas, bugs, or anything that is not about one problem or tool.'; }
     $('fbOnLabel').textContent = lab; $('fbOnText').textContent = txt; $('fbOnTool').textContent = tl;
     $('fbOnSent').textContent = s === 'tool' && T ? 'Sent with your note: this tool' + (T.cfg ? ', its settings' : '') + (T.state ? ', what it shows now' : '') +
@@ -2400,7 +3042,7 @@
   // opt: { type: 'problem' | 'tool' | 'slide' | 'general', problem: { key, label, text }, tool: { k, cfg, q, state }, title, planned }
   function openFb(opt) {
     opt = opt && typeof opt === 'object' && !(opt instanceof Event) ? opt : {};
-    fbVerLoad(); fb = { where: where(), planned: !!opt.planned, title: opt.title || '' };
+    fbVerLoad(); fb = { where: where(), planned: !!opt.planned, title: opt.title || '', part: opt.part || '' };   // part: a panel's name (panelfb.js)
     const ot = opt.tool ? { tool: opt.tool, title: opt.title } : openTool();
     fb.tool = ot ? ot.tool : null; if (!opt.tool && ot) fb.title = ot.title;
     fb.prob = opt.problem || (opt.tool && opt.tool.q) || currentProblem();
@@ -2409,8 +3051,9 @@
     document.querySelectorAll('#fbScope button').forEach(b => {
       const s = b.dataset.s; b.hidden = (s === 'problem' && !fb.prob) || (s === 'tool' && !fb.tool);
       if (s === 'slide') b.textContent = sheet ? 'This page' : 'This slide';
+      if (s === 'general') b.textContent = fb.part || 'General';
     });
-    let type = opt.type || (opt.tool ? 'tool' : fb.prob ? 'problem' : 'slide');
+    let type = opt.type || (opt.part ? 'general' : opt.tool ? 'tool' : fb.prob ? 'problem' : 'slide');
     if ((type === 'tool' && !fb.tool) || (type === 'problem' && !fb.prob)) type = 'slide';
     fbScope(type, type === 'tool' && fb.planned ? ['Need a feature'] : []);
     $('fbNameRow').style.display = trkAuth().teacher ? 'none' : '';
@@ -2431,7 +3074,7 @@
     const Tl = s === 'tool' ? fb.tool : null;
     const ctx = [P ? 'Problem: ' + P.label + (P.key ? ' [' + P.key + ']' : '') + (P.text ? ' · ' + P.text : '') : '',
       Tl ? 'Tool: ' + Tl.k + (fb.planned ? ' (planned)' : '') + (Tl.cfg ? ' · ' + JSON.stringify(Tl.cfg) : '') + (Tl.state ? ' · now ' + JSON.stringify(Tl.state) : '') : '',
-      s === 'general' ? 'General feedback (the site / player)' : ''].filter(Boolean).join('\n');
+      s === 'general' ? (fb.part ? 'Part: ' + fb.part : 'General feedback (the site / player)') : ''].filter(Boolean).join('\n');
     const item = Object.assign({ type: s, lesson: L.id || location.pathname, grade: L.grade || null, title: L.title || null,
       kind: tags.join(', ') || 'Other', note: (note || '(no note)') + (ctx ? '\n\n' + ctx : ''),
       name: T ? (T.name || T.email || '') : $('fbName').value.trim(), teacher: T ? (T.name || T.email || null) : null, teacherId: T ? (T.id || null) : null,
@@ -2556,7 +3199,7 @@
     else if (e.key === 'PageUp') $('prev').click();
     else if (e.key === 'p') setTool('pen'); else if (e.key === 'h') setTool('hl'); else if (e.key === 'e') setTool('eraser');
     else if (e.key === 'Escape') { if (!closePop()) setTool('point'); }
-    else if (e.key === 'Enter' && mode === 'slides' && popList().length) { e.preventDefault(); $('pkBig').click(); } else if (e.key === 'n' && mode === 'slides') $('notesBtn').click();
+    else if (e.key === 'Enter' && mode === 'slides' && popList().length) { e.preventDefault(); $('pkBig').click(); }   // N (Teacher notes box) retired 10 Dec: notes live in the Guide panel
     else if (e.key === 'f') $('fs').click(); else if (e.key === 'a') ansToggle();
     else if (e.key === 's') $('modeBtn').click(); else if (e.key === 'g') toggleGuide(); else if (e.key === 'k') openFb(); else if (e.key === 'x') extraPractice();
     else if ((e.key === 'y' || e.key === 'Z') && (e.ctrlKey || e.metaKey)) { e.preventDefault(); $('redo').click(); }
@@ -2593,9 +3236,10 @@
     openPop, closePop, openGen, fitPop: () => fitPop(), btnCol: sec => btnCol(sec), refit: () => { try { fitSlide(slides[cur]); } catch (e) { } }, unpick: () => { pick = -1; slides.forEach(s => s.querySelectorAll('.picked').forEach(x => x.classList.remove('picked'))); applyGuidePick(false); },
     probs: () => probs(), slides, guideOpen: () => $('guide').classList.contains('open'), renderGuide: () => renderGuide(), extraPractice,
     hist: { push: hpush, undo: () => hstep(true), redo: () => hstep(false), can: hasHist, scope: hscope },
-    inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; } }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
+    inkApi: { bind: bindInk, size: sizeCanvas, paint, override: h => { inkOv = h || null; }, current: () => inkOv, fillAt: inkFillAt }, sheetPages: () => sheetPages, sheetMap: SMAP, focusSheet: m => focusSheet(m),
     answer: { has: ansHas, shown: ansShown, toggle: ansToggle, sync: () => syncAns() },
     color: () => color, size: () => size, setSize, penW: curPenW, setPenW, penT: () => penT, setPenT, penRange: { w: PEN_W, t: PEN_T }, redraw: () => { redraw(); sheetPages.forEach((pg, i) => redrawSheetPage(i)); } });
+  window.AwsajPlayer.skip = fn => { skipSlide = typeof fn === 'function' ? fn : null; $('count').textContent = countText(); };
   window.AwsajPlayer.nav = { mode: () => mode, cur: () => cur, sheetQ: () => sheetQ, toast, fit,
     go: (i, n) => { if (mode === 'sheet') setMode('slides'); show(i); if (n != null && n >= 0) setPick(n); },
     sheet: m => { if (mode !== 'sheet') setMode('sheet'); else loadSheet();
@@ -2609,8 +3253,12 @@
   if (APLUS && PLAYER_DIR && !window.AwsajAplus) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'aplus.js'; document.body.appendChild(sc); }
   // the full-screen link (fullscreen-link.js, Tim 5 Dec): the exact page, slide and view in a new tab
   if (PLAYER_DIR && !window.AwsajFullLink) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'fullscreen-link.js'; document.body.appendChild(sc); }
+  // the Short lesson (short.js, Tim 12 Dec): a review part and a 9-slide teaching part, the Lesson menu's "Short lesson"
+  if (PLAYER_DIR && !window.AwsajShort) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'short.js'; document.body.appendChild(sc); }
   // the station timer (stationtimer.js, Tim 5 Dec): the same rotation timer as the Stations page, a chip in the top bar
   if (PLAYER_DIR && !window.AwsajStationTimer) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'stationtimer.js'; document.body.appendChild(sc); }
+  // a Feedback button on every panel that has none (panelfb.js, Tim 14 Dec: feedback everywhere)
+  if (PLAYER_DIR && !window.AwsajPanelFb) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'panelfb.js'; document.body.appendChild(sc); }
   // the simple toolbar (simplebar.js, Tim 4 Dec, Simplify item 3): 7 big buttons + More, over either layout's bar
   if (PLAYER_DIR && !window.AwsajBar) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'simplebar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'simplebar.js'; document.body.appendChild(sc); }
@@ -2636,4 +3284,6 @@
   // the lesson sequence timeline under the tool bar (seqbar.js, Tim 5 Dec): units, lessons and assessments of the pathway
   if (PLAYER_DIR && APLUS && !window.AwsajSeq) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = PLAYER_DIR + 'seqbar.css'; document.head.appendChild(l);
     const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'seqbar.js'; document.body.appendChild(sc); }
+  // every hover hint in the black tip of the sequence bar, title in gold (tips.js, Tim 12-13 Dec); it loads its own tips.css
+  if (PLAYER_DIR && !window.AwsajTips) { const sc = document.createElement('script'); sc.src = PLAYER_DIR + 'tips.js'; document.body.appendChild(sc); }
 })();

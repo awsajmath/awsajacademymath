@@ -51,7 +51,7 @@ L = dict(
         dict(prompt="Alex says 567 + 345 has only one exchange. True or false?", svg=colm("567", "345", "+"), work=TF, a="False: 2 exchanges (ones 12, tens 11). 912",
              notes="ASK: 'Ones: 7 + 5 = 12: exchange. Tens: 6 + 4 = 10, plus the small 1 is 11: exchange again.' SAY: 'The small 1 made a new exchange.' 912."),
         dict(prompt="A farm has 368 chickens and 456 ducks. How many birds are there altogether?", svg="", work=fr("368 + 456 = {B} birds"), a="824 birds", calc=False,
-             notes="ASK: 'Altogether: add.' Ones 14, tens 6 + 5 + 1 = 12, hundreds 3 + 4 + 1 = 8. Two exchanges: 824."),
+             notes="ASK: 'Put together: add.' Ones 14, tens 6 + 5 + 1 = 12, hundreds 3 + 4 + 1 = 8. Two exchanges: 824."),
     ],
     youdo=[
         dict(stars=1, prompt="Complete the column addition.", svg=colm("457", "365", "+"), work="", a="822"),
@@ -152,8 +152,8 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we check Alex's idea.", steps=["Ones: 7 + 5 = 12: exchange.", "Tens: 6 + 4 + 1 = 11: exchange.", "2 exchanges: circle False.", "The answer is 912."], tools=[C(567, 345)],
         point="Alex forgot the small 1: 6 + 4 is 10 on its own, and the small 1 makes 11.", student="“False. The tens make 11, so there is a second exchange.”",
         ell="Pre-teach “true” and “false” with a thumbs up and down.", tier2="Counters for the ones and tens.", watch="Agreeing with Alex. Response: “Is the tens column 10 or more?”"),
-    _gd(intro="In this problem we add chickens and ducks.", steps=["Altogether: add.", "Ones 14, tens 12.", "Hundreds 3 + 4 + 1 = 8.", "Write 824 birds."], tools=[C(368, 456)],
-        point="Altogether means add the parts.", student="“There are 824 birds.”",
+    _gd(intro="In this problem we add chickens and ducks.", steps=["Put together: add.", "Ones 14, tens 12.", "Hundreds 3 + 4 + 1 = 8.", "Write 824 birds."], tools=[C(368, 456)],
+        point="Put together: add the parts.", student="“There are 824 birds.”",
         ell="Pre-teach chickens, ducks, birds with pictures.", tier2="Bar model: 368 and 456.", watch="714 (missed exchanges). Response: “Say the stem in every column.”"),
 ]): p["guide"] = g
 

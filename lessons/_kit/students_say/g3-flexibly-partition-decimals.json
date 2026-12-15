@@ -1,0 +1,31 @@
+{
+ "slug": "g3-flexibly-partition-decimals",
+ "scripts": {
+  "dc5d308018": "8 × 4 is / 8 *groups of* 4. | 4 × 4 = 16. / 16 + 16 = [32]. / So 8 × 4 = [32].",
+  "24820e0c64": "A *0 holds* / an empty place. | 2 ones, 0 tenths, 6 hundredths / is [2.06].",
+  "eca307ba6a": "10 ones make 1 ten. / I *exchange* / in the ones. | 6 + 8 = 14. / 456 + 238 = [694].",
+  "21343e5403": "*1 fourth* is / 1 of 4 equal parts. | 20 shared into 4 / is [5] each. / 1 fourth of 20 is [5].",
+  "bd55f4c1fa": "*1 fourth* is / 1 of 4 equal parts. | 20 shared into 4 / is [5] each. / 1 fourth of 20 is [5].",
+  "3993c51f0a": "68 is / 6 tens and 8 ones. | 68 = 60 + [8].",
+  "f6bbdafc51": "The digit's *place* / gives its value. / The 7 is in the tenths. | 0.73 has [7] tenths.",
+  "d2bfd79231": "1 tenth is / *10 hundredths*. / 7 tenths is 70 hundredths. | 70 + 3 = [73]. / 0.73 is [73] hundredths.",
+  "9e22073510": "1 tenth is / *10 hundredths*. / The *whole stays* the same. | 0.73 = 0.7 + [0.03]. / 0.73 = 0.6 + [0.13].",
+  "13e655edc3": "I split 0.73 / into *tenths* / and hundredths. | 7 tenths and 3 hundredths. / 0.73 = [0.7] + [0.03].",
+  "b09fea34f6": "I *move* 1 tenth / to the other group. / The whole stays the same. | 1 tenth and 3 hundredths / is [0.13]. / 0.73 = [0.6] + [0.13].",
+  "7c5b055cea": "I move another tenth. / The *whole stays* the same. | 0.73 = [0.5] + [0.23].",
+  "78eea8270d": "1 tenth is / *10 hundredths*. | 0.35 = 0.3 + [0.05]. / 0.35 = 0.2 + [0.15].",
+  "9095b6afe2": "I find / what is *left*. | 0.52 = 0.5 + [0.02]. / 0.52 = 0.51 + [0.01].",
+  "f2b8a7454d": "No tenths, / so the tenths part / is *0*. | 3.06 = 3 + [0] + 0.06.",
+  "1051784cbf": "I find / what is *left*. / The parts make 0.68. | 0.6 + [0.08] = 0.68. / 0.15 + [0.53] = 0.68.",
+  "844e4602df": "I count / the *tenths* in each group. | 0.85 = [0.7] + [0.15].",
+  "334a3e430d": "1 tenth is / *10 hundredths*. | 0.47 = 0.4 + [0.07]. / 0.47 = 0.3 + [0.17].",
+  "fde0411353": "I add the parts I know. / Then I find / what is *left*. | 1.53 = 1.1 + [0.4] + 0.03. / 2.78 = 1 + 0.08 + [1.7].",
+  "ca5997884e": "1 tenth is / *10 hundredths*. | 0.62 = [0.6] + [0.02]. / 0.62 = [0.5] + [0.12].",
+  "2b7aab1903": "I find / what is *left*. | 0.7 + [0.21] = 0.91.",
+  "582ca0d90f": "I count / the *tenths* in each group. | 0.85 = [0.4] + [0.45].",
+  "e4953684d4": "1 tenth is / *10 hundredths*. | 0.74 = 0.7 + [0.04]. / 0.74 = 0.6 + [0.14].",
+  "ecd44561ea": "I take away / the part I *know*. | 0.25 = 0.1 + [0.15]. / 0.73 = 0.5 + [0.23].",
+  "93d8300fb5": "I take away / the part I *know*. | [0.7] + 0.16 = 0.86. / 0.95 = [0.25] + 0.7.",
+  "fb8586eb70": "0.01 is 1 hundredth. / 0.1 is *1 tenth*. | Tiny's parts make [0.48]. / 0.57 = 0.4 + [0.1] + 0.07. / Tiny is [not right]."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "g5-compare-and-order-any-integers",
+ "lines": {
+  "a2b189e5c9": "Give the fact: 7 × 10 = 70 is written. Student takes away 7.",
+  "dc9d5693f6": "Smaller: 1 m = 100 cm, then 2 m = 200 cm. Then 3 m.",
+  "133a5c8c40": "Partly done: ones, tens and hundreds are done (9, 3, exchange 10 hundreds). Student adds the thousands.",
+  "412cb9b724": "Point: student touches each corner with a paper square corner and counts aloud: 1, 2, 3, 4.",
+  "147bb8bc47": "Fewer: cover the first 3 places (they are the same). Compare 12 and 21 only.",
+  "7a2263185e": "Fewer: compare 96,211 and 92,611 only. Then 96,211 and 96,121.",
+  "75116dba96": "Prerequisite first: say the places of 1,000,000 from the right: ones, tens, hundreds, up to millions.",
+  "3ef12a3cf7": "Prerequisite first: count the digits of each number. Then show the hundred thousands place in a chart.",
+  "8ec0fbd5f1": "Prerequisite first: count the digits: 5 and 6. Ask, which has more?",
+  "0eed005bde": "Fewer: cover the first 3 places (they are the same). Compare 612 and 162 only.",
+  "a9444bedfb": "Fewer: order A, C and D only (all 7 digits). Then place B.",
+  "5ad01c75d0": "Give the first step: millions and hundred thousands are ticked as the same. Student compares 8 and 2.",
+  "77d7856489": "Prerequisite first: count the digits of each number aloud. Ask, which has more?",
+  "4fd1391a67": "Choice of 2: try 5 and 8 in the box. Ask, is 127,345 still greater?",
+  "9d9faeff7e": "Fewer: order B and D first (6 and 5 thousands). Then A and C.",
+  "d2d22e6e3f": "Prerequisite first: 99 + 1 = 100 and 999 + 1 = 1,000. Ask, how many digits now?",
+  "570c0eefd3": "Fewer: cover the first 2 places (they are the same). Compare 6 and 5 thousands.",
+  "7fb2c2a254": "Fewer: cover the first 2 places (they are the same). Compare 1 and 2 hundreds.",
+  "a6ece30cc8": "Point: student points to each digit pair from the left and says same, same, same.",
+  "82ac8481c3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "fd4f6c17ca": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c5d1c856d3": "Fewer: order the 6-digit numbers B and D first. Then the 7-digit numbers A and C.",
+  "703541037d": "Fewer: compare 999,999 and 3,000,000 only. Count the digits first.",
+  "cd6b44e5ea": "Choice of 2: compare only a) and b). Cover the millions, then look at the next place.",
+  "b79b527880": "Prerequisite first: order 4, 40 and 400 descending. Then look at Mona's list.",
+  "dcafc7add0": "Choice of 2: try 5 and 8 in the box. Ask, is it still greater than 5,648,000?"
+ }
+}

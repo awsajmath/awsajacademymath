@@ -1,0 +1,29 @@
+{
+ "slug": "g5-understand-percentages",
+ "lines": {
+  "e406f07ed7": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
+  "eb270830a8": "Smaller: a + 5 = 12 first (7). Then a + 15 = 42.",
+  "c1029b4fc1": "Prerequisite first: 2 fourths = 1 half (divide by 2). Then 6 eighths.",
+  "40dcb97622": "Smaller: 0.6 × 10 first (6). Then 3.6 × 10.",
+  "a53a1b63fc": "Give the fact: 100 × 2 = 200 is written. Student says 200 ÷ 100.",
+  "52a0864b98": "Smaller: 5 out of 100 = 0.05 first. Then 23 out of 100.",
+  "ef9e1b4964": "Prerequisite first: 1 tenth = 10 hundredths. Then 6 tenths.",
+  "84ea31de60": "Point: point to 1 small square and say 1%. Then point to the whole and say 100%.",
+  "ae7d9d02e4": "Smaller: 10 squares first (10%). Then 49 squares.",
+  "d5c88a6c7b": "Prerequisite first: 2 equal parts of 100% are 50% each. Then 4 equal parts.",
+  "d503f1ba31": "Prerequisite first: 100 ÷ 10 = 10, so each part is 10%. Then count 6 parts in tens.",
+  "e5dedfcae4": "Give the first step: 38% shaded is written. Student does 100 − 38.",
+  "bda986d0ff": "Give the first step: each part is 20% is written. Student counts 3 parts.",
+  "7d0971650c": "Fewer: do the first one only, 50% + 25%. Then 3 × 25%.",
+  "77433b052f": "Smaller: 1 column first (10%). Then count all 81 squares.",
+  "dc182ef16c": "Give the first step: 3 columns are shaded. Student shades 6 more squares.",
+  "a11700527a": "Give the first step: 45% + 30% = 75% is written. Student does 100 − 75.",
+  "c9ab9e72ee": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e1b9b1981c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "61c41e14f8": "Smaller: 3 parts shaded first (30%). Then 9 parts.",
+  "302d5518bf": "Give the first step: 8 parts are shaded (80%). Student shades half a part for 5%.",
+  "d16a6679e1": "Prerequisite first: a bar of 2 parts has 50% in each. Then a bar of 10 parts.",
+  "34c6f655f2": "Fewer: do the first 2 only, 4 × 20% and 100% − 20%.",
+  "620e3d1d56": "Give the first step: 65% = 50% + ? is written. Student finds 15%. Then 100% − ?."
+ }
+}

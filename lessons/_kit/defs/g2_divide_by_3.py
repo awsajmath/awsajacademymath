@@ -136,7 +136,7 @@ attach(L, {
     ],
     "wedo": [
         N("In this problem we count jumps of 3.", "Each jump is a box of 3 tarts. 8 jumps reach 24, so 24 ÷ 3 = 8.", ["Start at 0.", "Touch each jump: 1, 2 ... 8.", "24 ÷ 3 = 8."],
-          "Frame: “There are 8 jumps of 3.”", "Hop a finger along the line.", "Counting the numbers 3, 6, 9. Response: “Count the jumps.”", tools=[NL(24)]),
+          "Frame: “There are 8 jumps of 3.”", "Jump a finger along the line.", "Counting the numbers 3, 6, 9. Response: “Count the jumps.”", tools=[NL(24)]),
         N("In this problem we circle groups of 3.", "18 in groups of 3 makes 6 groups: each row of 6 holds 2 groups.", ["Circle 3.", "Circle 3 more.", "Count the circles: 6."],
           "Frame: “6 groups of 3 can be made from 18.”", "Move real counters into groups of 3.", "Missing a counter. Response: “Cross out each one you circle.”", tools=[GRP(18)]),
         N("In this problem we use a bar model.", "The bar is 30 shared into 3 equal parts: each part is 10, because 3 × 10 = 30.", ["The whole is 30.", "3 equal parts.", "Each part: 10."],

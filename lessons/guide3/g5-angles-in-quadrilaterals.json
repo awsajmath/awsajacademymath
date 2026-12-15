@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we find a missing angle in a quadrilateral.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to find missing angles in steps and give a reason for each step.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 360 − 285?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is x when the triangle has 70° and 50°?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "One line splits a quadrilateral into 2 triangles, so 2 × 180° = 360°.",
    "ask": "What do the angles add to?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "A square has 4 right angles.",
    "ask": "What is 4 × 90°?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "One line makes 2 triangles.",
    "ask": "What is 2 × 180°?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Add the 3 angles we know, then subtract from 360.",
    "ask": "What is x?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Add 87, 113 and 91 first.",
    "ask": "What is y?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Opposite angles in a parallelogram are equal.",
    "ask": "What is x?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "3 right angles make 270°.",
    "ask": "What is the 4th angle?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Add each set and look for 360°.",
    "ask": "Which set adds to 360°?",
    "look_for": {
@@ -119,25 +128,61 @@
    }
   },
   {
-   "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What do the angles add to?",
-   "look_for": {
-    "right": "1: 117 · 2: 100 · 3: 57 · 4: 45 · 5: 90°, 90°, 90°, 90° and 100°, 100°, 80°, 80° and 150°, 30°, 150°, 30° (each sum is 360°) · 6: 104 + 68 = 172; 360 − 172 = 188; 188 ÷ 2 = 94",
-    "mistake": "Using 180° for the sum."
-   }
-  },
-  {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "How do you find x in the kite?",
+   "say": "Now try this one on your own.",
+   "ask": "What is a?",
    "look_for": {
-    "right": "1: 117 · 2: 100 · 3: 57 · 4: 45 · 5: 90°, 90°, 90°, 90° and 100°, 100°, 80°, 80° and 150°, 30°, 150°, 30° (each sum is 360°) · 6: 104 + 68 = 172; 360 − 172 = 188; 188 ÷ 2 = 94",
-    "mistake": "Forgetting to halve 188."
+    "right": "117",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is x?",
+   "look_for": {
+    "right": "100",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "57",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "45",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "104 + 68 = 172",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How do you find x in the kite?",
+   "look_for": {
+    "right": "1: 117 · 2: 100 · 3: 57 · 4: 45 · 5: 104 + 68 = 172",
+    "mistake": "Forgetting to halve 188."
+   }
+  },
+  {
+   "n": 21,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is a?",
    "look_for": {
@@ -146,7 +191,16 @@
    }
   },
   {
-   "n": 17,
+   "n": 22,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "90°, 90°, 90°, 90° and 100°, 100°, 80°, 80° and 150°, 30°, 150°, 30°",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 23,
    "say": "Add 85, 95 and 120.",
    "ask": "What is x?",
    "look_for": {
@@ -155,7 +209,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 24,
    "say": "A rhombus has 4 equal sides but its angles are not all 90°.",
    "ask": "Is Tiny right?",
    "look_for": {

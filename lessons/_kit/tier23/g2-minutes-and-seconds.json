@@ -1,0 +1,30 @@
+{
+ "slug": "g2-minutes-and-seconds",
+ "lines": {
+  "e5615c4035": "Smaller: 2 × 10 = 20 first (2 tens). Then 6 tens.",
+  "6b3727e75e": "Say it first: the class counts in 5s from 30 to 50 on the clock. Then says the next.",
+  "d967d2a754": "Give the first step: 60 + 10 = 70 is written. Student adds the 7 ones.",
+  "ec6e4ec6bb": "Give the fact: day is 12 hours, night is 12 hours, is written. Student does 12 + 12.",
+  "565b1ddc05": "Smaller: count in 10s to 30 first, then on to 60.",
+  "662ab5c4cf": "Prerequisite first: 6 + 6 = 12. Then say it as tens: 6 tens + 6 tens.",
+  "4b07beb9a6": "Act it out: clap once, then clap while counting to 60. Ask, which was shorter?",
+  "881619d6a1": "Prerequisite first: 1 minute = 60 seconds alone. Then 2 minutes is 60 + 60.",
+  "e8844c58b1": "Fewer: cover the seconds and read the minutes only. Then read the seconds.",
+  "3b0b4a92af": "Give the first step: 60 + 60 = 120 is written. Student adds the 17.",
+  "c2dbf17a2c": "Give the first step: 75 is 60 and 15 is written. Student says 1 minute and 15 seconds.",
+  "94e1932111": "Prerequisite first: 6 tens + 3 tens = 9 tens. Then 60 + 30.",
+  "73d0138f7c": "Give the first step: 1 minute 23 seconds = 83 seconds is written. Student compares 83 and 81.",
+  "9ab9f116bc": "Prerequisite first: count in 60s, 60, 120, 180. So 3 minutes is 180, not 300.",
+  "564c24b120": "Fewer: compare Sara and Ali only, 3 and 40. Then place Omar.",
+  "21d8f16b60": "Say it first: the class says 1 minute is 60 seconds three times. Then writes it.",
+  "85a3f4a8a1": "Give the first step: 4 minutes = 240 seconds is written. Student adds 42.",
+  "8e05e7de7d": "Give the first step: 2 minutes = 120 seconds is written. Student adds 10, then compares.",
+  "1cd1523198": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e1fb06b9dc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0e4f589d93": "Fewer: cover the seconds and read the minutes only. Then read the seconds.",
+  "ec4c58f519": "Prerequisite first: 6 + 6 = 12, so 6 tens + 6 tens = 12 tens.",
+  "a3bf7f427b": "Choice of 2: show only b and one wrong answer. Give 100 = 60 + 40 first.",
+  "68aa275d5d": "Give the first step: 1 minute 34 seconds = 94 seconds is written. Student compares 89 and 94.",
+  "a3fe44e7d1": "Act it out: one child runs for 5 seconds, one for 10. Ask, who finished first?"
+ }
+}

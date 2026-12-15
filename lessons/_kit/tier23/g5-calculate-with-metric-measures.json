@@ -1,0 +1,29 @@
+{
+ "slug": "g5-calculate-with-metric-measures",
+ "lines": {
+  "4088eef092": "Give the fact: 10 × 7 = 70 is written. Student takes away one 7.",
+  "696e8b884f": "Partly done: the ones are done (13: write 3, exchange 1 ten). Student adds tens, hundreds, thousands.",
+  "e2b8b7c9a7": "Prerequisite first: 1 fourth of 100 is 25. Then 1 fourth of 1,000.",
+  "0f2974e820": "Partly done: 17 hundreds ÷ 4 = 4 hundreds, 1 left, is written. Student shares the tens, then the ones.",
+  "0d67bdf5aa": "Smaller: 1 km = 1,000 m first, then 2 km. Then 1.5 km is 1,000 + 500.",
+  "7689a1dfc4": "Smaller: 2,000 g = 2 kg first. Then 400 g more is 0.4 kg.",
+  "7ea99dde71": "Prerequisite first: half of 10, half of 100. Then half of 1,000.",
+  "44391f2149": "Prerequisite first: 1 L = 1,000 mL, so 2 L = 2,000 mL. Then 2,000 − 200.",
+  "9b4c73b25b": "Fewer: find the meters only, 3 × 400. Then convert: 1,000 m = 1 km.",
+  "c2dfbf3eea": "Give the first step: 4 × 400 = 1,600 is written. Student adds 4 × 26, then converts.",
+  "60561e0c31": "Give the first step: 2 L = 2,000 mL is written. Student subtracts, then shares into 6.",
+  "27aa622e9f": "Give the first step: 1 L = 1,000 mL and 0.5 L = 500 mL are written. Student subtracts both.",
+  "9e74ce6496": "Fewer: find the cm only, 3 × 76. Then convert: 100 cm = 1 m.",
+  "9291e79fa9": "Fewer: do the first 2 sentences only. Convert to 1 unit first.",
+  "9167ca4047": "Give the first step: 3 kg = 3,000 g is written. Student subtracts 500.",
+  "56e8e337d4": "Give the first step: 10 × 350 = 3,500 is written. Student adds 2 × 350, then converts.",
+  "8467326840": "Smaller: whole 47, part 34. Find the other part. Then 47.2 − 34.5.",
+  "f8ebca8d59": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "60349789f6": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5679c15199": "Give the first step: 1.5 L = 1,500 mL is written. Student multiplies by 3.",
+  "59c3c3108c": "Pattern first: 4 × 25 = 100. Then double it for 8 × 25.",
+  "6bb756463c": "Give the first step: 1 fourth of a liter = 250 mL is written. Student adds 220.",
+  "ac568d97c7": "Give the first step: 1.2 kg = 1,200 g is written. Student adds 800, then converts.",
+  "28c599c44d": "Give the first step: 24 is 3 × 8 is written. Student multiplies 120 by 3."
+ }
+}

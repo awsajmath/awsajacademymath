@@ -1,0 +1,30 @@
+{
+ "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-flexible-partitioning",
+ "lines": {
+  "09955e5dc2": "Smaller: 2 groups of 5 first (10). Then 4 groups of 5.",
+  "aafd95954d": "Smaller: half of 8 first (4 and 4). Then half of 18.",
+  "218a372a66": "Give the first step: 30 + 20 = 50 is written. Student adds the ones.",
+  "28a61fd659": "Give the fact: 60 + 26 = 86 is written. Ask, 86 − ? = 60.",
+  "4ef781d928": "Say it first: count in 3s to 30 together. Then check 12, 18, 20 and 30.",
+  "84b187f011": "Smaller: 6 ÷ 3 first (2). Then 12 ÷ 3.",
+  "f1e3224b7c": "Prerequisite first: 6 ÷ 3 = 2, so 60 ÷ 3 = 20. Then 3 ÷ 3.",
+  "bd6e2bb49b": "Prerequisite first: count in 3s to 12. Then show 42 as 30 and 12.",
+  "de2e16da43": "Give the split: 42 is 30 and 12 is written. Student divides each part by 3.",
+  "8a16ef38a4": "Give the first step: 30 ÷ 3 = 10 is written. Student does 21 ÷ 3.",
+  "4929a04d15": "Give the first step: 80 ÷ 4 = 20 is written. Student does 16 ÷ 4.",
+  "4b922cf131": "Smaller: 30 ÷ 3 and 6 ÷ 3 first (36 ÷ 3 = 12). Then 48 ÷ 3.",
+  "b893d356ac": "Give the split: 72 is 40 and 32 is written. Student divides each part by 4.",
+  "5faadc2536": "Choice of 2: a) 50 and 4 or b) 30 and 24. Ask, are both in the 3 times table?",
+  "48859c63ed": "Prerequisite first: is 70 in the 3 times table? Then give 60 and 18.",
+  "05da38c670": "Give the first step: 30 ÷ 3 = 10 is written. Student does 15 ÷ 3.",
+  "b15ca0c0f5": "Give the first step: 40 ÷ 4 = 10 is written. Student does 16 ÷ 4.",
+  "716a6ed961": "Fewer: test a) and b) only. Ask, are both parts in the 4 times table?",
+  "60caf866a1": "Prerequisite first: Huda and 3 friends, how many girls? Then give 92 is 80 and 12.",
+  "354a0bc063": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9cc0df892e": "Give the first step: 38 − 20 = 18 is written. Student halves 20 and 18.",
+  "3cc5cec061": "Give the split: 57 is 30 and 27 is written. Student divides each part by 3.",
+  "a221ad8b6c": "Give the split: 75 is 50 and 25 is written. Student divides each part by 5.",
+  "bb343d16e6": "Choice of 2: 70 and 5, or 60 and 15. Ask, which are both multiples of 3?",
+  "de43c5e3df": "Choice of 2: show only a) and b). Count in 3s to 27 first."
+ }
+}

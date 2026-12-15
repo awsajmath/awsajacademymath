@@ -15,21 +15,30 @@
    "say": "Do the 4 warm-up boxes on your own.",
    "ask": "What is 360 − 90 − 90 − 100?",
    "look_for": {
-    "right": "1: 84 · 2: 4,700 · 3: 80° · 4: 3 quarters",
+    "right": "1: 84 · 2: 4,700 · 3: 80° · 4: 3 fourths",
     "mistake": "Writes 4,600 for 2: rounds down, but 50 rounds up."
    }
   },
   {
    "n": 3,
    "say": "Check each box and fix any mistake.",
-   "ask": "What is 1 quarter + 2 quarters?",
+   "ask": "What is 1 fourth + 2 fourths?",
    "look_for": {
-    "right": "1: 84 · 2: 4,700 · 3: 80° · 4: 3 quarters",
+    "right": "1: 84 · 2: 4,700 · 3: 80° · 4: 3 fourths",
     "mistake": "Writing 3 eighths: adds the denominators."
    }
   },
   {
    "n": 4,
+   "say": "Look at our path: today we tell if 2 shapes are similar and find a missing side.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to read and plot points (x, y) on a coordinate grid.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 5 × 2?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What times 3 makes 6?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Every side is multiplied by the same scale factor.",
    "ask": "Is 6 by 4 similar to 3 by 2?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Compare the matching sides.",
    "ask": "What times 3 makes 6, and what times 2 makes 4?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Match each side of A to a side of B.",
    "ask": "What is the scale factor from 4 cm to 8 cm?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Find the scale factor from 10 cm to 5 cm.",
    "ask": "What is half of 6 cm?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Check both sides of each rectangle.",
    "ask": "Which rectangle has both sides × the same number?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Let's match each side of A to a side of B.",
    "ask": "Is every side of A × 2 in B?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Compare the matching sides of A and B.",
    "ask": "What is 4 × 2?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Every side must be × the same number.",
    "ask": "Which triangle has every side × 2?",
    "look_for": {
@@ -119,16 +128,61 @@
    }
   },
   {
-   "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What times 4 makes 8?",
+   "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 2 · 2: Similar · 3: Not similar · 4: 12 cm and 6 cm · 5: 4 by 6, 6 by 9 and 10 by 15 · 6: 40 cm (B is 12 cm by 8 cm)",
-    "mistake": "Writing 10 cm for 6: finds the perimeter of A only."
+    "right": "2",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
-   "n": 15,
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "Are A and B similar?",
+   "look_for": {
+    "right": "Similar",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "Are A and B similar?",
+   "look_for": {
+    "right": "Not similar",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "12 cm and 6 cm",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "4 by 6, 6 by 9 and 10 by 15",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "40 cm",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
    "say": "Check your answers and fix any mistakes.",
    "ask": "Is 3 cm by 4 cm similar to 2 cm by 3 cm?",
    "look_for": {
@@ -137,16 +191,16 @@
    }
   },
   {
-   "n": 16,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is the scale factor from 4 cm to 12 cm?",
+   "n": 22,
+   "say": "Work on your own now.",
+   "ask": "Are they similar?",
    "look_for": {
-    "right": "1: Yes · 2 · 2: 18 cm (scale factor 3)",
-    "mistake": "Writing 14 cm for 2: adds 8."
+    "right": "1: Yes; 2 · 2: 18 cm",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
-   "n": 17,
+   "n": 23,
    "say": "Compare the 6 cm side of A with the 3 cm side of B.",
    "ask": "What is half of 8 cm?",
    "look_for": {
@@ -155,7 +209,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 24,
    "say": "Every side of a square is the same length.",
    "ask": "If one side of a square is × 3, what are the others?",
    "look_for": {

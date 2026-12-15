@@ -1,0 +1,30 @@
+{
+ "slug": "g3-partition-a-mixed-number",
+ "scripts": {
+  "9f627eacee": "6 × 8 is / 6 *groups* of 8. | 8, 16, 24, 32, 40, 48. / 6 × 8 = [48].",
+  "04030b21bc": "I start with the *note*, / then count on the coins. | 50, 75, 85 dirhams. / It is [QR 1 and 85 dh].",
+  "a90ad49b96": "I *exchange* 10 ones / for 1 ten. | 6 + 8 = 14. / 5 + 3 + 1 = [9]. / 456 + 238 = [694].",
+  "28b2046700": "The short hand / shows the *hour*. / I count the minutes in 5s. | The long hand is on 9: / [45] minutes. / It is [7:45].",
+  "e1a9ae8299": "*Parts* make the whole. / 52 is 5 tens, 2 ones. | 52 = 50 + [2].",
+  "7c46517b8b": "I count on / in *thirds* past 1. | 2 thirds, 1, / [1 and 1 third].",
+  "0973f2555a": "*Equal parts*. / 5 parts, 3 shaded. | [3 fifths] is shaded.",
+  "e4c90ab20f": "A *mixed number* is / wholes and a fraction. / The amount stays the same. | 2 3/4 = 2 + 3/4. / 2 3/4 = 1 + [1 3/4].",
+  "c9f4e321f1": "Each full bar / is *1 whole*. / I count the wholes first. | [2] wholes / and [3 fifths]. / It is [2 and 3 fifths].",
+  "bf0ce98c11": "A *mixed number* is / wholes and a fraction. | The whole number part is [3]. / The fraction part is [1 fourth]. / 3 1/4 = 3 + 1/4.",
+  "3a35cbb469": "I can split / the *wholes* in other ways. / The amount stays the same. | 4 2/5 = [4] + [2/5]. / 4 2/5 = 3 + [1 2/5].",
+  "ecf4f8d3e3": "Each full bar / is *1 whole*. / I count the wholes first. | [1] whole / and [5 sixths]. / It is [1 and 5 sixths].",
+  "cf90492330": "A *mixed number* is / wholes and a fraction. | The whole number part is [5]. / The fraction part is [6 sevenths].",
+  "3fba01da2e": "A *mixed number* is / wholes and a fraction. / I find the missing part. | 6 5/8 = 6 + [5/8]. / 4 + [1/3] = 4 1/3.",
+  "a75d30fa63": "I take *1 whole*. / The fraction stays. | 3 2/5 − 1 = [2 2/5]. / The missing part is [2 2/5].",
+  "5d7ceaeb44": "Each full bar / is *1 whole*. / I count the wholes first. | [3] wholes / and [1 sixth]. / It is [3 and 1 sixth].",
+  "db4b2eddab": "*Parts* make the whole. / I find the missing part. | 3 1/2 = 3 + [1/2]. / 1 7/9 = [1] + 7/9.",
+  "ce5caa2a91": "A *mixed number* is / wholes and a fraction. / I find the missing part. | 7 1/5 = [7] + 1/5. / 8 + [2/9] = 8 2/9.",
+  "b02ff2f409": "I take *3 wholes*. / The fraction stays. | 5 − 3 = [2] wholes. / The missing part is [2 7/9].",
+  "d24a64f190": "I can split / the *wholes* in other ways. / The amount stays the same. | 6 + 4/7 = 6 4/7. / 2 + 4 4/7 = 6 4/7. / [Both] are right.",
+  "b7ddeb3632": "A *mixed number* is / wholes and a fraction. | The whole number part is [4]. / The fraction part is [2 thirds].",
+  "5298cdfa91": "I split the *wholes*. / The fraction stays. | 4 3/4 = 3 + [1 3/4]. / 2 + [3 1/3] = 5 1/3.",
+  "6842e3277d": "I add the *wholes*, / then the eighths. / It must be 3 and 5 eighths. | I circle [3 + 5/8], / [2 + 1 5/8] / and [3 1/8 + 4/8].",
+  "a4fd87993a": "I can split / the wholes or the *fraction*. / The amount stays the same. | [2] + [5/8]. / [1] + [1 5/8]. / [2 1/8] + [4/8].",
+  "0374ee81ac": "I take *1 whole*. / The fraction stays. | 2 4/5 = 1 + [1 4/5]."
+ }
+}

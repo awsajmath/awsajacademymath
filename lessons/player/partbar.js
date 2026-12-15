@@ -19,7 +19,7 @@
   const icon = n => window.AwsajIcons && window.AwsajIcons.has(n) ? window.AwsajIcons.svg(n, { cls: 'lu' })
     : `<svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${OWN[n] || ''}</svg>`;
   const PARTS = ['Warm-up', 'I Do', 'We Do', 'You Do', 'Exit'];
-  const FOLD = { 'Check': 'Warm-up', 'Learn': 'I Do', 'Exit ticket': 'Exit' };
+  const FOLD = { 'Check': 'Warm-up', 'Where we are': 'Warm-up', 'Learn': 'I Do', 'Exit ticket': 'Exit' };   // Where we are (M15) sits between the warm-up and the check
   const COL = { 'Warm-up': '#D9731A', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#C0392B', 'Exit': '#4A4F5A' };
   // (parts.json may also list the exit ticket, key "exit": a paper icon on the Exit part, like the warm-up)
   const PILLS = [['homework', 'Homework', 'house'], ['practice', 'Practice', 'copy'], ['assessment', 'Assessment', 'square-check']];
@@ -27,12 +27,13 @@
   const siteRoot = new URL('../../', location.href);
 
   let P, el, decks = null, warmPaper = null, exitPaper = null;
-  // the lesson's slides, part by part (the title and Extra Practice have no dot)
+  // the lesson's slides, part by part (the title has no dot). Extra Practice is the last part, with a dot per slide
+  // (Tim, 15 Dec: its slides were hidden after the exit ticket, and the "Practice: coming" pill did not open them)
   function plan() {
-    const out = PARTS.map(n => ({ name: n, idx: [], col: COL[n] }));
+    const out = PARTS.concat(['Extra Practice']).map(n => ({ name: n, idx: [], col: COL[n] || '#C0392B', xp: n === 'Extra Practice' }));
     (P.slides || []).forEach((s, i) => {
-      const sec = FOLD[s.dataset.sec] || s.dataset.sec;
-      if (/Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '')) return;
+      let sec = FOLD[s.dataset.sec] || s.dataset.sec;
+      if (/Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '')) sec = 'Extra Practice';
       const part = out.find(p => p.name === sec); if (!part) return;
       part.idx.push(i);
       const bar = s.querySelector('.bar'); if (bar && part.idx.length === 1) { const c = getComputedStyle(bar).backgroundColor; if (c && !/rgba\(0, 0, 0, 0\)|transparent/.test(c)) part.col = c; }
@@ -47,12 +48,29 @@
     const it = items.find(x => x.sheet === m) || items.find(x => x.key && x.key === m.q) || items.find(x => x.key && m.q && m.q.startsWith(x.key + '-'));
     return it && it.slide != null ? it.slide : -1;
   }
+  // S9 (Tim, 10 Dec): every top-bar dot whose problem is on the PDF stays on the PDF. The problem map (AwsajNav.toc) points
+  // a part's problems at ONE slide (You Do 1, 2, 3 at the You Do slide that shows all three), so the one-problem slides
+  // (You Do 1, You Do 2 ...) and the answers slides (Warm-up answers, Check answers) found nothing and went to the slides.
+  // Now: the toc item of the slide itself; else the slide's first problem number (its badge) matched to the item with that
+  // number in the same part ("You Do 1", "Check 5"). A slide with no problem on the PDF (Learn, a We Do that is Extra
+  // Practice) still opens on the slides (Tim, 10 Dec, decision a).
   function sheetOfSlide(i) {
     const toc = (window.AwsajNav && window.AwsajNav.toc) || [], items = [].concat(...toc.map(pt => pt.items || []));
-    const it = items.find(x => x.slide === i && x.sheet); return it ? it.sheet : null;
+    const it = items.find(x => x.slide === i && x.sheet); if (it) return it.sheet;
+    // an Extra Practice slide: its problem on the Extra Practice pages that follow the sheet (player.js loadHtmlSheet)
+    const xi = items.find(x => x.xp && x.slide === i && x.key);
+    if (xi) return (P.sheetMap || []).find(m => m.xp && m.q === xi.key) || null;
+    const s = (P.slides || [])[i], pt = toc.find(p => !p.xp && (p.slides || []).includes(i));
+    const b = s && pt && s.querySelector('.badge'), n = b && (b.textContent || '').trim();
+    if (!n || !/^\d+$/.test(n)) return null;
+    const hit = pt.items.find(x => x.sheet && !/^Extra Practice/i.test(x.label || '') && ((x.label || '').match(/(\d+)\D*$/) || [])[1] === n);
+    return hit ? hit.sheet : null;
   }
   const sheetMode = () => { try { return P.nav.mode() === 'sheet'; } catch (e) { return false; } };
-  const cur = () => { try { return sheetMode() ? slideOfSheet(P.nav.sheetQ()) : P.nav.cur(); } catch (e) { return -1; } };
+  // the dot the teacher picked on the PDF stays ringed while its problem is in focus (You Do 1 is its own slide's dot,
+  // not the dot of the You Do slide that shows all three)
+  let picked = null;
+  const cur = () => { try { if (!sheetMode()) return P.nav.cur(); const q = P.nav.sheetQ(); return picked && picked.m === q ? picked.i : slideOfSheet(q); } catch (e) { return -1; } };
   // writing on a problem (pen or highlighter, on the slide or on the sheet) marks its dot and every dot before it done;
   // just focusing a problem does not (the dots before it fill, as on the slides). Kept for this visit (sessionStorage).
   const WK = 'awsajParts:written:' + (location.pathname || '');
@@ -93,7 +111,7 @@
     let h = '<div class="pb-track" role="navigation" aria-label="Lesson parts"><span class="pb-lab">Lesson</span>';
     parts.forEach(p => {
       const last = p.idx[p.idx.length - 1], at = p.idx.indexOf(c), here = at >= 0, done = (c >= 0 && c > last) || written >= last;
-      h += `<div class="pb-part${here ? ' here' : ''}${done ? ' done' : ''}" style="--pc:${esc(p.col)}"><div class="pb-top">` +
+      h += `<div class="pb-part${here ? ' here' : ''}${done ? ' done' : ''}" data-part="${p.idx.join(' ')}" title="Go to ${esc(p.name)}" style="--pc:${esc(p.col)}"><div class="pb-top">` +
         `<button type="button" class="pb-name" data-go="${p.idx[0]}" title="Go to ${esc(p.name)}">${esc(p.name)}</button>` +
         (here ? `<span class="pb-badge">slide ${at + 1} of ${p.idx.length}</span>` : '') +
         '</div><div class="pb-dots">' +
@@ -106,6 +124,7 @@
     PILLS.forEach(([k, name, ic]) => {
       const d = (decks || []).find(x => x.key === k);
       if (k === 'assessment' && !(d && d.today)) return;     // only when one is due today
+      if (k === 'practice' && !(d && d.url)) return;         // no Practice deck yet: no grey "coming" pill (Extra Practice is a lesson part)
       const sub = d && d.url ? (k === 'assessment' ? '<b class="pb-today">Today</b> · ' : '') + (d.slides ? d.slides + ' slides' : 'open') : (decks === null ? '...' : 'coming');
       h += d && d.url
         ? `<a class="pb-pill pk-${k}" href="${esc(d.url)}" title="Open the ${esc(name)} deck">${icon(ic)}<span class="pb-pt"><b>${esc(name)}</b><small>${sub}</small></span>${icon('chevron-right')}</a>`
@@ -113,12 +132,17 @@
     });
     el.innerHTML = h + '</div>';
   }
+  // a click anywhere on a part (its name or its empty space, Tim 6 Dec) goes to its first slide; in the PDF view, to the
+  // part's first problem on the sheet (its first slide that has one). A dot goes to its own slide or problem.
   function onClick(e) {
-    const g = e.target.closest('[data-go]'); if (!g) return;
-    const i = +g.dataset.go;
-    // the PDF view: a dot (or a part's name) focuses its problem on the sheet and zooms in to it, like a tap on the
-    // problem; a slide with no problem on the sheet opens on the slides
+    if (e.target.closest('a')) return;                       // the Paper link opens its deck
+    const g = e.target.closest('.pb-dot'), pt = e.target.closest('.pb-part'); if (!g && !pt) return;
+    let i = g ? +g.dataset.go : +pt.dataset.part.split(' ')[0];
+    if (!g && sheetMode()) { const k = pt.dataset.part.split(' ').map(Number).find(x => sheetOfSlide(x)); if (k != null) i = k; }
+    // the PDF view: the problem is focused on the sheet and zoomed in to, like a tap on the problem; a slide with no
+    // problem on the sheet opens on the slides
     const m = sheetMode() && sheetOfSlide(i);
+    picked = m ? { i, m } : null;
     try { if (m) { P.nav.sheet(m); const A = window.AwsajAplus; if (A && A.refocus) setTimeout(() => A.refocus(), 60); } else P.nav.go(i); } catch (x) { }
     setTimeout(render, 30);
   }
@@ -152,5 +176,6 @@
     addEventListener('pointerup', e => { if (!down) return; const d = down; down = null;
       if (sheetMode()) noteWritten(slideOfSheet(sheetSpot(d.x, d.y) || P.nav.sheetQ())); else noteWritten(P.nav.cur()); }, true);
   })();
-  Object.assign(A, { render, decks: () => decks, plan: () => (P ? plan() : []), cur: () => (P ? cur() : -1), written: () => written });
+  Object.assign(A, { render, decks: () => decks, plan: () => (P ? plan() : []), cur: () => (P ? cur() : -1), written: () => written,
+    pickedSlide: q => (picked && q && picked.m === q ? picked.i : -1) });
 })();

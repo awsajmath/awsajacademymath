@@ -1,0 +1,27 @@
+{
+ "slug": "pk-match-objects",
+ "scripts": {
+  "3c65a7ae7f": "I look / at the *color*. | The [middle] ball / is red.",
+  "8623e5f35b": "A *circle* is round. / No corners. | The circle / is on the [right].",
+  "c3e34718ff": "The last number / is *how many*. | 1, 2. / [2] dots.",
+  "7764c4054b": "*Big* takes up / more space. | The teddy / on the [right] / is big.",
+  "0aefdcc7d8": "I *name* it first. | I can see / a [cow].",
+  "ee642c3a36": "*Same* means / nothing changed. | They are / the [same].",
+  "094f9a48ef": "2 things *match* / when they / are the same. | [Yes]. / The frogs / are the same.",
+  "56b5b669cc": "The match / is the *same*. | The cow [matches] / the cow.",
+  "e68cac9cec": "Same color, / same shape. / They *match*. | The frog [matches] / the frog.",
+  "f19caca10a": "Not the same: / *no*. / The same: *yes*. | The duck [matches] / the duck.",
+  "a2e2dece79": "Same color, / same shape. / They *match*. | The button [matches] / the button.",
+  "1c3f4a7e8a": "Same color, / same shape. / They *match*. | The pencil [matches] / the pencil.",
+  "53b40caed7": "The match / is the *same* / in every way. | The [fork] matches / the [fork].",
+  "4306854802": "Different means / *not the same*. | The [blue] car / is different.",
+  "468876de98": "Same color, / same shape. / They *match*. | The car [matches] / the car.",
+  "b28d6266be": "Same color, / same shape. / They *match*. | The ball [matches] / the ball.",
+  "90d190eaa4": "Same color, / same shape. / They *match*. | The fish [matches] / the fish.",
+  "5a1eada2d4": "Same color, / same shape. / They *match*. | The pencil [matches] / the pencil.",
+  "d390d29a47": "Same color, / same shape. / They *match*. | The duck [matches] / the duck.",
+  "505b752df3": "A line joins / 2 the *same*. | [Ball] and ball. / [Cat] and cat. / [Apple] and apple.",
+  "563d071ab2": "Same shape / *and* same color. | The [red] apple / matches.",
+  "ae6576739c": "Different means / *not the same*. | The [blue] star / is different."
+ }
+}

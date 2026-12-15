@@ -198,7 +198,7 @@ finish(L, {
         dict(intro="The pencil starts at 2. Find its length.", point="From 2 to about 6 is 4 inches.",
              steps=["1. Find the start: 2.", "2. Find the end: about 6.", "3. Count the inch spaces: 4."],
              tell="“It does not start at 0. Count the spaces.”", ell="Frame: “It starts at ___. It ends at about ___. It is about ___ inches.”",
-             tier2="Hop a finger from 2: 1, 2, 3, 4.", watch="Writing 6 (the end number). Response: “Start at 2. Count the jumps.”",
+             tier2="Jump a finger from 2: 1, 2, 3, 4.", watch="Writing 6 (the end number). Response: “Start at 2. Count the jumps.”",
              tools=[{"k": "numberline", "from": 0, "to": 7, "step": 1, "labels": "all", "jumps": [[2, 3, ""], [3, 4, ""], [4, 5, ""], [5, 6, ""]]}],
              reveals="Measures when the object does not start at 0."),
         dict(intro="Find each length. Then circle the longest.", point="Round each end to the closer mark: A 4, B 4, C 5. 5 is the biggest, so C is the longest.",

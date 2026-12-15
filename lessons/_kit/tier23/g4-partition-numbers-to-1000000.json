@@ -1,0 +1,33 @@
+{
+ "slug": "g4-partition-numbers-to-1000000",
+ "lines": {
+  "6fe740368b": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
+  "e6ab32826d": "Smaller: 1,000 more than 6,301 first. Then 256,301.",
+  "9ff844ebf0": "Smaller: 5 − 3 = 2 first. Then 5 hundreds − 3 hundreds, then 520 − 300.",
+  "f177ca1ce8": "Smaller: 10 less than 64 first. Then 10,000 less than 64,309.",
+  "9ce8e092ee": "Smaller: the 3 in 31,465 first. Then the 3 in 231,465.",
+  "2f37b99f64": "Smaller: 80 + 9 = 89 first. Then 700 + 89.",
+  "874e827d8e": "Pattern first: 10 ones = 10, 10 tens = 100. Then 10 hundreds.",
+  "db56b045f2": "Smaller: partition 67 = 60 + 7 first. Then 21,067.",
+  "b5e55adeda": "Smaller: 1,067 = 1,000 + 60 + 7 first. Then add the 20,000.",
+  "f81c51fd97": "Partly done: 200,000 and 4,000 are in the model. Student fills 500, 30 and 9.",
+  "e9e80981c0": "Prerequisite first: 1 thousand = 10 hundreds. Then 3 hundreds + 10 hundreds = 13 hundreds.",
+  "c669dcf3e7": "Point: student points to the 5 and the 4 in the chart and says each value.",
+  "04cb4cc62a": "Smaller: 923 = 900 + 20 + 3 first. Then 134,923.",
+  "e96868dac7": "Say it first: read 134 thousand. Then read 923.",
+  "00c3762865": "Smaller: 100 + 60 + 3 = 163 first. Then 82,163.",
+  "713243a8b0": "Prerequisite first: the 4 in 45,627 is worth 40,000. Ask, did Aisha write 40,000?",
+  "458b23ae92": "Smaller: 182 = 100 + 80 + 2 first. Then 74,182.",
+  "0944fe5398": "Smaller: 640 = 600 + 40 first. Then 351,640.",
+  "1845d66c11": "Point: student points to the 2 and the 1 in 52,318 and says each place.",
+  "f05074d037": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c3ee840cde": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "23bdadf228": "Smaller: 200 + 7 = 207 first. Then 645,207.",
+  "155fbea755": "Smaller: the 4 in 4,627 first. Then the 4 in 45,627.",
+  "b59460a8e2": "Smaller: 674 = 500 + ? + 4 first: 170. Then the thousands.",
+  "1633c7595d": "Prerequisite first: 1 thousand = 10 hundreds. Then 4 hundreds + 10 hundreds.",
+  "5d8cb67b4b": "Smaller: 8,056 = 8,000 + 50 + 6 first. Then 408,056.",
+  "d8bb4f2584": "Choice of 2: a) or b) only. Ask, what is the 3 worth?",
+  "7fa412b4c1": "Say it first: read 26 thousand. Then 045 is forty-five."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g4-estimate-area",
+ "lines": {
+  "5d05575834": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
+  "87e8981b7e": "Partly done: the ones are done (14, exchange 1 ten). Student adds the tens and hundreds.",
+  "078f0f03b7": "Choice of 2: 340 or 350? Ask, is 347 past 345?",
+  "0a1df722b9": "Smaller: 1 third = 2 sixths first. Then 2 thirds.",
+  "d7c3e119f1": "Smaller: count the top row only first. Then the rest.",
+  "9948885aac": "Act it out: cut a paper square in half and put it back. Say, 2 halves make 1.",
+  "3f075f6e01": "Smaller: 1 row of 4 first. Then count in 4s for 3 rows: 4, 8, 12.",
+  "fee79c8e36": "Say it first: point to a whole square and a part square. Students say whole or part.",
+  "b6ab857fc4": "Fewer: count the whole squares only (10). Then pair the part squares.",
+  "83fe196339": "Give the first step: 6 whole squares is written. Student pairs the 4 halves.",
+  "2a1590af64": "Prerequisite first: 3 squares = 300 m². Then 27 squares.",
+  "dbdc8655d0": "Fewer: count the whole squares only. Then pair the part squares.",
+  "2604efe288": "Choice of 2: is the area more or less than 16? Count the 4 whole squares first.",
+  "4679258b16": "Choice of 2: 10 cm² or 20 cm²? Count the whole squares first.",
+  "4cc6208aa6": "Fewer: count the whole squares only. Then pair the part squares.",
+  "90345846db": "Fewer: count the whole squares in the top 2 rows only. Then the rest.",
+  "4bf7eace15": "Give the first step: a 3 by 3 block (9 squares) is drawn. Student curves round it to make about 10.",
+  "f384b58f67": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b525ad8bb5": "Smaller: 2 halves = 1 whole first. Then 3 halves = 1 and a half.",
+  "5cb1cd307b": "Choice of 2: 4 cm² or 12 cm²? Count the whole squares first.",
+  "fe69d4e64b": "Fewer: estimate island A only. Then ask, does B look greater?",
+  "0a85d83da0": "Fewer: do sentence 1 only. Then sentence 2.",
+  "4ea3996f41": "Prerequisite first: 4 × 100 = 400. Then 14 × 100.",
+  "716eb53466": "Smaller: estimate the area of 5 whole squares first (500 m²), then count the rest."
+ }
+}

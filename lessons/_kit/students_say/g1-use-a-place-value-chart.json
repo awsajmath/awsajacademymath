@@ -1,0 +1,32 @@
+{
+ "slug": "g1-use-a-place-value-chart",
+ "scripts": {
+  "c19120c83a": "8 needs 2 / to *make 10*. / 5 is 2 and 3. | 8 + 2 = 10. / 10 + 3 = [13].",
+  "db46a774e9": "A rod is *1 ten*. / A cube is 1 one. | [3] tens / and [4] ones.",
+  "ef9c166c9a": "*Ones under ones*. / Take away the ones. / The ten stays. | 5 − 4 = [1]. / 15 − 4 = [11].",
+  "4d91520a14": "I *count in tens*. / Each ten is 10 more. | 10, 20, 30, [40].",
+  "603c0252ae": "A rod is *1 ten*. / A cube is 1 one. | 2 tens and 6 ones / is [26].",
+  "2642f24d9f": "A rod is *1 ten*. / A cube is 1 one. | [4] tens / and [3] ones.",
+  "9a62bb07e9": "Each ten / is *10 more*. | 50, 60, [70].",
+  "dce1b0db24": "The *column* / gives the digit its value. / 1 digit in each column. | 6 tens and 4 ones. / The number is [64].",
+  "6a7a19a756": "Rods go in *Tens*. / Cubes go in Ones. | [5] tens and [3] ones. / The number is [53].",
+  "d7b564f80d": "25 is / 2 *tens* and 5 *ones*. | I draw [2] rods in Tens / and [5] cubes in Ones.",
+  "41a67ba2f9": "No cubes / is *0 ones*. / The 0 holds the place. | 4 in Tens, [0] in Ones. / The number is [40].",
+  "9da240f3fc": "Rods go in *Tens*. / Cubes go in Ones. | [3] tens and [8] ones. / The number is [38].",
+  "7a3eca962d": "The digit's *place* / gives its value. | 3 tens and 2 ones / is [32].",
+  "682b1a1ec4": "47 is / 4 *tens* and 7 *ones*. | I draw [4] rods in Tens / and [7] cubes in Ones.",
+  "7a8b7c4497": "The *column* says tens. / So I write 7, / not 70. | Hamad is [not correct]. / The number is [75].",
+  "af20f69c15": "A rod is *1 ten*. / A cube is 1 one. | 6 tens and 2 ones / is [62].",
+  "19cdb68402": "A rod is *1 ten*. / A cube is 1 one. | 7 tens and 1 one / is [71].",
+  "cd6154686c": "A rod is *1 ten*. / A cube is 1 one. | 2 tens and 9 ones / is [29].",
+  "22443cdd74": "A rod is *1 ten*. / A cube is 1 one. | [4] tens and [7] ones. / The number is [47].",
+  "ad5c0b9c69": "The digit's *place* / gives its value. | 2 tens and 6 ones / is [26].",
+  "b9a20a4991": "*0 tens* / means no tens. | 0 tens and 9 ones. / The number is [9].",
+  "2ae7deafb4": "36 is / 3 *tens* and 6 *ones*. | I draw [3] rods in Tens / and [6] cubes in Ones.",
+  "93e2ec26d9": "1 digit / in each *column*. | [9] in Tens, [4] in Ones. / The number is [94].",
+  "2d64c51901": "The *tens* digit / comes first. | 8 tens and 1 one / is [81]. / I circle [b)].",
+  "1f712cf2c4": "The digit's *place* / gives its value. | 6 is 6 tens: [true]. / 0 shows no ones: [true]. / 3 tens, 5 ones is 53: [false].",
+  "a7ddce8b7d": "60 is / 6 tens and *0 ones*. | [6] in Tens, / [0] in Ones.",
+  "9fe0469196": "The *tens* digit / comes first. | 6 tens and 3 ones / is [63]. / Tiny is [correct]."
+ }
+}

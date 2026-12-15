@@ -57,12 +57,12 @@
    "answer": "a dot in the 3rd square",
    "answer_full": "a dot in the 3rd square",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 392 98\" width=\"392\" height=\"98\"><rect x=\"4\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"68\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"132\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"196\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"260\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><rect x=\"324\" y=\"4\" width=\"64\" height=\"64\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"1\"/><g transform=\"translate(584.0,0) scale(-1,1)\"><rect x=\"263.2\" y=\"37.001599999999996\" width=\"57.599999999999994\" height=\"19.52256\" rx=\"8\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"266.656\" y=\"39.382400000000004\" width=\"8.064\" height=\"7.142399999999999\" fill=\"#cfe8fb\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"278.176\" y=\"39.382400000000004\" width=\"8.064\" height=\"7.142399999999999\" fill=\"#cfe8fb\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"289.69599999999997\" y=\"39.382400000000004\" width=\"8.064\" height=\"7.142399999999999\" fill=\"#cfe8fb\" stroke=\"#222\" stroke-width=\"1.4\"/><rect x=\"301.216\" y=\"39.382400000000004\" width=\"8.064\" height=\"7.142399999999999\" fill=\"#cfe8fb\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"319.072\" cy=\"52.000640000000004\" r=\"2.304\" fill=\"#fff6a0\" stroke=\"#222\" stroke-width=\"1.4\"/><circle cx=\"277.024\" cy=\"57.2384\" r=\"5.376\" fill=\"#333\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"306.976\" cy=\"57.2384\" r=\"5.376\" fill=\"#333\" stroke=\"#222\" stroke-width=\"1.6\"/></g></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem the bus moves forwards.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud."
-   },
-   "inline_answer": true
+   }
   }
  ]
 }

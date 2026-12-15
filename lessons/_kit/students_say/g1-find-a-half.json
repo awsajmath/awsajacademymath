@@ -1,0 +1,30 @@
+{
+ "slug": "g1-find-a-half",
+ "scripts": {
+  "23a396f00c": "6 + 6 is / *double* 6. | 6 + 6 = [12].",
+  "73965b79e9": "I count / each *side* once. | The shape has / [6] sides.",
+  "43b1d28626": "I add *tens*. / The ones stay. | 3 tens + 2 tens / = 5 tens. / 34 + 20 = [54].",
+  "98ef93139d": "*Equal parts* are / the same size. | One part is bigger. / I circle [no].",
+  "437020944a": "2 equal parts, / 1 shaded, / is *1 half*. | I circle [yes].",
+  "041da3a25e": "I share / *one at a time*. | 3 and 3. / [3] on each plate.",
+  "81f9a57bfe": "*Equal* groups have / the same number. | 3 and 4 / are not equal. / I circle [no].",
+  "6b4af6abc0": "*Half* is 1 of / 2 equal groups. | 8 shared into 2 / is 4 each. / Half of 8 is [4].",
+  "6c58e557ba": "I *share* / into 2 equal groups. | 4 and 4. / Half of 8 is [4].",
+  "1de033574a": "The bar is the *whole*. / 2 equal parts. | 5 and 5. / Half of 10 is [5].",
+  "0ebb1a2755": "The line makes / *2 equal parts*. | 9 and 9 make 18. / Half of 18 is [9].",
+  "dfc9da01dd": "The line makes / *2 equal parts*. | 6 and 6 make 12. / Half of 12 is [6].",
+  "f3bd7112e9": "*Equal* groups have / the same number. | 3 and 4. / 1 is left over. / I circle [No].",
+  "714ea1fdf7": "*Half* is 1 of / 2 equal parts. | I color [1] part.",
+  "7f75cba393": "2 equal parts, / 1 shaded, / is *1 half*. | I circle [C], / [one half].",
+  "125bb8286f": "*Half* is 1 of / 2 equal groups. | 3 and 3. / Half of 6 is [3].",
+  "6939db7847": "The bar has / *2 equal parts*. | 5 and 5. / Half of 10 is [5].",
+  "8e9bb35bf0": "The line makes / *2 equal parts*. | 8 and 8 make 16. / Half of 16 is [8].",
+  "5ce7f6a7d0": "*Half* is 5, / so the other half is 5. | 5 and 5 make [10]. / The number is [10].",
+  "d6ced89e1f": "I *share* / into 2 equal groups. | 8 and 8. / Half of 16 is [8].",
+  "81fb2c6266": "2 equal parts, / 1 shaded, / is *1 half*. | I circle [B], / [one half].",
+  "a59588aafc": "I *share* 20 / into 2 equal parts. | 10 and 10. / Half of 20 is [10].",
+  "e90343514b": "*Half* needs / 2 equal parts, / 1 shaded. | I circle [A] and [C].",
+  "9e0c467bfe": "4 and 4 make 8, / *not 9*. | 9 has 1 left over. / I circle [No].",
+  "6dd048e6a9": "*Half* is 6, / so the other half is 6. | 6 and 6 make [12]. / The number is [12]."
+ }
+}

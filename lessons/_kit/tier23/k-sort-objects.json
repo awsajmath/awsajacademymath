@@ -1,0 +1,31 @@
+{
+ "slug": "k-sort-objects",
+ "lines": {
+  "5692bb1d4c": "Smaller: count 2 stars first, then 4.",
+  "4c8f3a4501": "Choice of 2: show only the circle and one shape with corners. Ask, which is round?",
+  "3c91ded575": "Smaller: 1 and 3 first. Ask, which has more?",
+  "30c35d9464": "Smaller: 1, 2, what comes next? Then 6, 7.",
+  "7f0ff06510": "Choice of 2: show the red and the blue ball only. Ask, which is blue?",
+  "a47a788321": "Say it first: name each one aloud: apple, star, apple. Then find the same.",
+  "452975198c": "Choice of 2: 1 blue car and the red car. Ask, which is different?",
+  "4940f4fafd": "Fewer: sort 4 cubes, 2 red and 2 yellow. Then say the word rule.",
+  "37f8c1a026": "Fewer: sort 2 red and 2 yellow cubes first. Then all of them.",
+  "8c037b9553": "Choice of 2: ask, same kind? Then ask, same color?",
+  "0d3c6a575e": "Partly done: circles is said. Student names the other hoop, then circles shape.",
+  "e879ec5455": "Fewer: ring the cars only. Then the balls.",
+  "335e81f71d": "Choice of 2: ask, same color? Then ask, same shape?",
+  "2258747e76": "Fewer: draw the blue circles only. Then the rest.",
+  "17767fdb81": "Choice of 2: ask, same color? Then ask, count the holes.",
+  "f9fa6affc9": "Choice of 2: show only color and size. Ask, is each hoop one color?",
+  "048b778d4f": "Say it first: name each animal aloud, dog or cat. Then circle the rule.",
+  "be157e1d60": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0ded00647d": "Choice of 2: ask, same kind? Then ask, same color?",
+  "713d7fc8ef": "Fewer: ring the apples only. Then the pears.",
+  "c2b3863bcf": "Choice of 2: a red ball and the blue ball. Ask, which is not red?",
+  "0bc5922c05": "Fewer: draw the triangles only. Then the circles.",
+  "1612af3700": "Choice of 2: ask, same shape? Then ask, same color?",
+  "60ce4ca758": "Fewer: check the first hoop only. Ask, all red?",
+  "dba1d32157": "Smaller: count 2 green leaves first, then all 4.",
+  "0cd7205e2e": "Choice of 2: ask, same color? Then ask, same size?"
+ }
+}

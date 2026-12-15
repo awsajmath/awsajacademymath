@@ -1,0 +1,30 @@
+{
+ "slug": "g3-convert-between-pounds-and-pence",
+ "scripts": {
+  "6876f8e4a8": "9 groups of 6 / is *1 group less* / than 10 groups. | 10 × 6 = 60. / 60 − 6 = [54]. / So 9 × 6 = [54].",
+  "d0484682b9": "I read the *hour hand*, / then count minutes in 5s. | 45 minutes past 7 / is [7:45].",
+  "b209b753a7": "68 is between / 60 and 70. / 8 ones: 5 or more *rounds up*. | 68 rounds to [70].",
+  "8b753e2a20": "Ones under ones. / I *exchange* 10 ones / and 10 tens. | 5 + 7 = [12]. / 3 + 8 + 1 = [12]. / 435 + 287 = [722].",
+  "a8552f30e1": "522 is / 5 *hundreds* and 22. | 522 = 500 + [22].",
+  "d216b7422a": "300 is / 3 *hundreds*. | 300 ÷ 100 = [3].",
+  "588dc7f5de": "QR 1 is / *100 dirhams*. | [100] dirhams / make QR 1.",
+  "1d4d5dd561": "QR 1 is *100 dh*. / I convert each part. | QR 2 = [200] dh. / 200 + 15 = [215] dh.",
+  "826e27dbf2": "Each QR 1 / is *100 dh*. | 100, 200, 300, 400. / QR 4 = [400] dh.",
+  "25f967d2be": "Convert the *riyals*, / then add the dirhams. | QR 2 = [200] dh. / 200 + 15 = [215] dh.",
+  "1ebfe035f0": "I *split* 387 / into 300 and 87. / 300 dh is QR 3. | 387 dh is / [QR 3 and 87 dh].",
+  "31f9b8eb5d": "Convert the *riyals*, / then add the dirhams. | QR 3 = [300] dh. / 300 + 65 = [365] dh.",
+  "4714e593c2": "405 has *0 tens*. / So it is 5 dh, / not 50 dh. | 405 = 400 + [5]. / [QR 4 and 5 dh].",
+  "0cb53fa18d": "I *split* 250 / into 200 and 50. | 250 dh is / [QR 2 and 50 dh]. / I circle [b].",
+  "0b89a097fa": "I count from / the *greatest* coin. / 100 dh is QR 1. | 50, 100, 125, 150, [160] dh. / [QR 1 and 60 dh].",
+  "f659a30b47": "Each QR 1 / is *100 dh*. | QR 6 = [600] dh.",
+  "f4db6856f6": "QR 1 is *100 dh*. / I convert each part. | 200 + 30 = [230] dh. / 905 dh is / [QR 9 and 5 dh].",
+  "7fb28a261c": "First *convert* 250 dh. / Then add QR 3. | 250 dh is / [QR 2 and 50 dh]. / Ali has [QR 5 and 50 dh].",
+  "cb84393f20": "Convert the *riyals*, / then add the dirhams. | QR 3 = [300] dh. / 300 + 65 = [365] dh.",
+  "6d169e4e82": "I *split* 458 / into 400 and 58. | 458 dh is / [QR 4 and 58 dh].",
+  "276a0f3be0": "Convert the *riyals*, / then add the dirhams. | QR 5 = [500] dh. / 500 + 40 = [540] dh.",
+  "3812e2e9af": "I *split* 724 / into 700 and 24. / 700 dh is QR 7. | 724 dh is / [QR 7 and 24 dh].",
+  "7b65fa56b6": "QR 4 is *400 dh*. | 400 + 5 = [405] dh, / not 450 dh. / It is [false].",
+  "518ab54837": "120 dh is / 100 dh *and* 20 dh. | [100 dh + 20 dh] / and [QR 1 and 20 dh].",
+  "cd5a902596": "I change all / to *dirhams* first. | [305], 315, [350]. / [QR 3 and 5 dh], [315 dh], / [QR 3 and 50 dh]."
+ }
+}

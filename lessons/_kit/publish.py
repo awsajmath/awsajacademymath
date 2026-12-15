@@ -7,9 +7,12 @@ and on Cloudflare; work and pushes stay on GitHub, nothing is deployed from here
   python3 lessons/_kit/publish.py --stage DIR   copies the published files to DIR (for a Cloudflare deploy, when Tim asks)
 
 Edit EXCLUDE here, then run --write and commit _config.yml and .assetsignore with it.
+--write also rebuilds lessons/bundles/ (one file per lesson from the per-lesson papers, guide3, res and paper_matches
+files, which the site does not publish): after a builder changes those files, run --write and commit lessons/bundles/.
+--check fails while lessons/bundles/ is out of date.
 Jekyll also skips every path part that starts with "_" or "." by itself: a RUNTIME folder whose name starts with "_"
 must be added to INCLUDE (e.g. "lessons/_pp" if a pilot folder ever goes live)."""
-import fnmatch, os, shutil, subprocess, sys
+import fnmatch, json, os, posixpath, re, shutil, struct, subprocess, sys, zlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -19,6 +22,19 @@ EXCLUDE = [
     'lessons/tests/*/img',
     # Google Form cut-outs (Tim, 4 Dec): kept on GitHub, read from RAW_BASE by the Forms builder and the paper player
     'lessons/tests/*/paper',
+    # per-lesson data: the site serves one file per lesson from lessons/bundles/ instead (10 files become 1) (Tim, 13 Dec, file limit;
+    # made by bundle() below, read through lessons/player/databundles.js). The per-lesson files stay on GitHub.
+    'lessons/papers/pk-*', 'lessons/papers/k-*', 'lessons/papers/g[1-5]-*',
+    'lessons/guide3', 'lessons/player/res', 'lessons/player/paper_matches',
+    # build scripts, tests, notes and review pages nothing on the site links to (Tim, 13 Dec)
+    '*.py', '*_test.js', 'lessons/HANDOFF.md', 'lessons/player/PROBSTEPS.md', 'lessons/tests/FORM_REPHRASED.md',
+    'tracker/DEPLOY.md', 'tracker/test', 'lessons/draft-check.html', 'lessons/player/xpsheet_preview.html', 'lessons/tests/pilot.html',
+    # weekly quizzes (Tim, 13 Dec): the site serves one PDF per week, student and key; HTML sources and items.json stay in git
+    'lessons/tests/quiz-*/*.html', 'lessons/tests/quiz-*/items.json',
+    # size (Tim, 14 Dec: GitHub Pages 1 GB): nothing on the site opens these; they stay in git (Forms and tests read them there)
+    #  - assessment key HTML: Key slides rebuild from the student HTML twin and write the answers in red (lessons/paper/paper.js)
+    #  - lesson answer-card HTML: the player opens cards.pdf (L.cards)
+    'lessons/tests/*/*-key.html', 'lessons/*/cards.html',
     '*.bundle', '*.lock', 'README.md', '_config.yml', '.assetsignore', '.gitignore', '.nojekyll',
 ]
 RAW_BASE = 'https://raw.githubusercontent.com/timjmills/awsajacademymath/main/'   # public repo: cut-outs live here
@@ -42,6 +58,119 @@ def excluded(path):
     return False
 
 
+# per-lesson data folders served as ONE file per lesson (lessons/bundles/<slug>.z, deflated): (folder, how a lesson's files sit in it, bundle folder)
+BUNDLES = [('lessons/papers', 'dir', 'papers'), ('lessons/guide3', 'file', 'guide3'),
+           ('lessons/player/res', 'file', 'res'), ('lessons/player/paper_matches', 'file', 'paper_matches')]
+BUNDLE_DIR = 'lessons/bundles'
+GRADE_RE = re.compile(r'^(pk|k|g[1-5])-')
+
+
+def bundle_files():
+    """{path under lessons/bundles: JSON text} from the per-lesson files git tracks: one file per lesson,
+    {"papers/<kind>": ..., "guide3": ..., "res": ..., "paper_matches": ...} (only the parts the lesson has)."""
+    tracked = subprocess.run(['git', 'ls-files'] + [b[0] for b in BUNDLES], cwd=ROOT, capture_output=True, text=True,
+                             check=True).stdout.split('\n')
+    out = {}
+    for folder, how, name in BUNDLES:
+        for f in tracked:
+            if not f.startswith(folder + '/') or not f.endswith('.json') or not os.path.isfile(os.path.join(ROOT, f)):
+                continue
+            rest = f[len(folder) + 1:].split('/')
+            if how == 'dir' and len(rest) == 2:
+                slug, key = rest[0], name + '/' + rest[1][:-5]
+            elif how == 'file' and len(rest) == 1:
+                slug, key = rest[0][:-5], name
+            else:
+                continue
+            if GRADE_RE.match(slug):
+                out.setdefault(slug + '.z', {})[key] = json.load(open(os.path.join(ROOT, f), encoding='utf-8'))
+    # stored deflated (Tim, 14 Dec: GitHub Pages' 1 GB limit): "AWZ1", the JSON's byte length (4 bytes, little-endian),
+    # then raw deflate; lessons/player/databundles.js reads it
+    res = {}
+    for k, v in sorted(out.items()):
+        raw = json.dumps(dict(sorted(v.items())), ensure_ascii=False, separators=(',', ':')).encode('utf-8')
+        c = zlib.compressobj(9, zlib.DEFLATED, -15)
+        res[k] = b'AWZ1' + struct.pack('<I', len(raw)) + c.compress(raw) + c.flush()
+    return res
+
+
+def bundle(write=True):
+    """Write lessons/bundles/ (write=True) or list what is out of date (write=False)."""
+    want, stale = bundle_files(), []
+    have = set()
+    for dp, _, fs in os.walk(os.path.join(ROOT, BUNDLE_DIR)):
+        have |= {os.path.relpath(os.path.join(dp, x), os.path.join(ROOT, BUNDLE_DIR)).replace(os.sep, '/') for x in fs}
+    for k, txt in want.items():
+        p = os.path.join(ROOT, BUNDLE_DIR, k)
+        if not os.path.isfile(p) or open(p, 'rb').read() != txt:
+            stale.append(k)
+            if write:
+                os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'wb').write(txt)
+    for k in sorted(have - set(want)):
+        stale.append(k)
+        if write:
+            os.remove(os.path.join(ROOT, BUNDLE_DIR, k))
+    return stale
+
+
+# Each lesson's sheet.html and extra.html carried its own copy of a big style block (about 40 KB; only 27 different
+# blocks across the 1,870 pages). publish.py --write moves each into one shared file, lessons/styles/<kind>-<hash>.css,
+# and links it in the same place (Tim, 14 Dec: GitHub Pages' 1 GB limit). The builders still write the style inline:
+# run --write after a rebuild; --check fails while a page holds the inline copy again. Readers that copy a sheet's
+# style (nav.js, shortprint.js, player.js) also read the linked file.
+STYLE_DIR = 'lessons/styles'
+# lesson sheet / extra pages, and the assessments' HTML twins (Tim, 14 Dec, option 2b; the paper player reads only their
+# drawings, not their style)
+STYLE_PAGES = re.compile(r'^lessons/(?:tests/.+/[^/]+|[^/]+/(?:sheet|extra))\.html$')
+STYLE_RE = re.compile(r'<style>([^<]{4000,})</style>')
+STYLE_LINK_RE = re.compile(r'<link rel="stylesheet" href="(?:\.\./)+styles/([\w.-]+\.css)" data-shared-style>')
+
+
+def share_styles(write=True):
+    """Move big inline style blocks of lesson sheet/extra pages into lessons/styles/ (write) or list what is out of date."""
+    import hashlib
+    tracked = subprocess.run(['git', 'ls-files', 'lessons'], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split('\n')
+    stale, used, want = [], set(), {}
+    for f in tracked:
+        m = STYLE_PAGES.match(f); p = os.path.join(ROOT, f)
+        if not m or not os.path.isfile(p) or excluded(f):
+            continue
+        h = open(p, encoding='utf-8').read()
+        used |= set(STYLE_LINK_RE.findall(h))
+        kind = 'test' if f.startswith('lessons/tests/') else f.rsplit('/', 1)[1][:-5]
+        pdir = f.rsplit('/', 1)[0]
+        up = '../' * (f.count('/') - 1)                       # from the page's folder back to lessons/
+        def rebase(u):                                        # a url() relative to the page, made relative to lessons/styles
+            v = u.group(2)
+            if re.match(r'^(?:[a-z]+:|/|#)', v, re.I):
+                return u.group(0)
+            return f"url({u.group(1)}{posixpath.relpath(posixpath.normpath(posixpath.join(pdir, v)), STYLE_DIR)}{u.group(1)})"
+        def link(mm):
+            css = re.sub(r'url\((["\']?)([^)"\']+)\1\)', rebase, mm.group(1))
+            name = f'{kind}-{hashlib.sha1(css.encode("utf-8")).hexdigest()[:10]}.css'
+            want[name] = css; used.add(name)
+            return f'<link rel="stylesheet" href="{up}styles/{name}" data-shared-style>'
+        h2 = STYLE_RE.sub(link, h)
+        if h2 != h:
+            stale.append(f)
+            if write:
+                open(p, 'w', encoding='utf-8').write(h2)
+    d = os.path.join(ROOT, STYLE_DIR)
+    for name, css in want.items():
+        q = os.path.join(d, name)
+        if not os.path.isfile(q) or open(q, encoding='utf-8').read() != css:
+            if write:
+                os.makedirs(d, exist_ok=True); open(q, 'w', encoding='utf-8').write(css)
+    have = set(os.listdir(d)) if os.path.isdir(d) else set()
+    for name in sorted(used - have - set(want)):
+        stale.append(STYLE_DIR + '/' + name + ' (missing)')
+    for name in sorted(have - used):
+        stale.append(STYLE_DIR + '/' + name + ' (not used)')
+        if write:
+            os.remove(os.path.join(d, name))
+    return stale
+
+
 def published():
     files = subprocess.run(['git', 'ls-files'], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split('\n')
     return [f for f in files if f and not excluded(f) and os.path.isfile(os.path.join(ROOT, f))]
@@ -60,6 +189,10 @@ def write():
     ign += ['_*/', '**/_*/', '.*'] + [f'!{p}/' for p in INCLUDE]
     open(os.path.join(ROOT, '.assetsignore'), 'w').write('\n'.join(ign) + '\n')
     print('wrote _config.yml and .assetsignore')
+    n = share_styles(write=True)
+    print(f'moved the style of {len(n)} sheet, extra and assessment pages to {STYLE_DIR}/' if n else f'{STYLE_DIR}/ already up to date')
+    n = bundle(write=True)
+    print(f'wrote {len(n)} changed lesson files in {BUNDLE_DIR}/' if n else f'{BUNDLE_DIR}/ already up to date')
 
 
 def check():
@@ -74,6 +207,16 @@ def check():
     print(f"cloudflare: {len(files)} of {c['files']} files, largest under 25 MiB: {'OK' if r else 'OVER'}"); ok &= r
     r = total <= g['bytes'] and big[1] <= g['file_bytes']
     print(f"github pages: {total / 1e9:.3f} of 1.000 GB: {'OK' if r else 'OVER'}"); ok &= r
+    if r and total > 900_000_000:   # Tim, 14 Dec: compress the Guide notes in lesson pages once the site passes 900 MB
+        print('WARNING: over 900 MB. Time for the size plan option 3 (Guide notes compressed): handoff/SITE_SIZE_OPTION3.md')
+    stale = share_styles(write=False)
+    r = not stale
+    print(f"{STYLE_DIR}: {'up to date' if r else 'OUT OF DATE (' + str(len(stale)) + ', e.g. ' + stale[0] + '): run publish.py --write and commit'}")
+    ok &= r
+    stale = bundle(write=False)
+    r = not stale
+    print(f"{BUNDLE_DIR}: {'up to date' if r else 'OUT OF DATE (' + str(len(stale)) + ' files, e.g. ' + stale[0] + '): run publish.py --write and commit'}")
+    ok &= r
     return ok
 
 

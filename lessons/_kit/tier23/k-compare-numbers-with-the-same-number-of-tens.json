@@ -1,0 +1,30 @@
+{
+ "slug": "k-compare-numbers-with-the-same-number-of-tens",
+ "lines": {
+  "205f32c1e6": "Smaller: count 4 stars first, then all 8. Say the last number again.",
+  "336eb27259": "Smaller: 1 more than 6 first, then 1 more than 46. Say the next number.",
+  "2e9f6ffa51": "Smaller: 1 ten and 4 ones first (14). Then 3 tens and 4 ones.",
+  "d91d2271da": "Prerequisite first: 1 more than 5, then 6, then 7. Then 5 and 4.",
+  "0ac1b0417f": "Smaller: 2 tens and 8 ones first (28). Then 6 tens and 8 ones.",
+  "1d58e44f64": "Prerequisite first: build towers of 3 and 6. Ask, which is taller? Then the numbers.",
+  "915291d982": "Choice of 2: show 2 < 7 and 2 > 7. Ask, which opens to 7?",
+  "2a2bfaf78a": "Say it first: teach only greater than and less than with 2 cube towers. Then cover the tens.",
+  "4fdc4634ad": "Prerequisite first: compare 2 and 5 alone. Then 52 and 55: both have 5 tens.",
+  "fe50d688d8": "Prerequisite first: compare 8 and 6 loose straws only. Then the bundles.",
+  "dc2989d068": "Choice of 2: = or >? Match the tens, then the ones.",
+  "60c3c6f0e8": "Prerequisite first: compare 3 and 7 alone. Then 43 and 47: both have 4 tens.",
+  "3a83bbf68b": "Fewer: do 26 and 29 only. Build them, then cover the tens.",
+  "12a358bc85": "Prerequisite first: compare 4 and 6 alone. Then ask, is Tiny right about 34 and 36?",
+  "21340fdde0": "Fewer: compare 74 and 79 only first. Then add 77.",
+  "a0d62ef862": "Prerequisite first: compare 2 and 5 alone. Then 32 and 35: both have 3 tens.",
+  "6a1c8e0211": "Prerequisite first: compare 6 and 3 loose straws only. Then the bundles.",
+  "977cb287cc": "Prerequisite first: compare 7 and 4 alone. Then 27 and 24: both have 2 tens.",
+  "ca3af5be19": "Fewer: do 54 and 58 only. Build them, then cover the tens.",
+  "6031ad6124": "Give the first step: 7 tens 5 ones is 75 is written. Student compares 72 and 75.",
+  "4dbbb22dd7": "Prerequisite first: compare 8 and 9 alone. Then ask, is Max right about 38 and 39?",
+  "b7eb89186a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "46365bb6d1": "Fewer: try only 65 and 62. Ask, more ones than 3?",
+  "b4eae24a28": "Choice of 2: 56 or 59? Which is between 54 and 58? Count on from 54.",
+  "98c5d92f04": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

@@ -1,0 +1,1583 @@
+{
+ "gate": [
+  {
+   "rung": "RUNG.counting-place-value.PK",
+   "test": true,
+   "fail": 0,
+   "skills": 4,
+   "n_crit": 4,
+   "n_crit_all": 4,
+   "roles": [
+    "key skill"
+   ],
+   "items": 8,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.counting-place-value.K",
+   "test": true,
+   "fail": 0,
+   "skills": 5,
+   "n_crit": 5,
+   "n_crit_all": 5,
+   "roles": [
+    "key skill"
+   ],
+   "items": 10,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.counting-place-value.G1",
+   "test": true,
+   "fail": 0,
+   "skills": 5,
+   "n_crit": 5,
+   "n_crit_all": 5,
+   "roles": [
+    "key skill"
+   ],
+   "items": 10,
+   "warn": 15,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.counting-place-value.G2",
+   "test": true,
+   "fail": 0,
+   "skills": 6,
+   "n_crit": 6,
+   "n_crit_all": 6,
+   "roles": [
+    "key skill"
+   ],
+   "items": 12,
+   "warn": 10,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.counting-place-value.G3",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 2,
+   "n_crit_all": 2,
+   "roles": [
+    "key skill",
+    "prerequisite"
+   ],
+   "items": 6,
+   "warn": 21,
+   "dropped": {},
+   "not_used": [
+    {
+     "step": "g3-round-to-the-nearest-10-100-or-1000",
+     "role": "prerequisite",
+     "why": "G3_Round_to_nearest_10_100_or_1000: no problem makes a parallel item"
+    }
+   ]
+  },
+  {
+   "rung": "RUNG.counting-place-value.G4",
+   "test": true,
+   "fail": 0,
+   "skills": 6,
+   "n_crit": 6,
+   "n_crit_all": 6,
+   "roles": [
+    "key skill"
+   ],
+   "items": 12,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.counting-place-value.G5",
+   "test": false,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 15,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.addition-subtraction.PK",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.addition-subtraction.K",
+   "test": true,
+   "fail": 0,
+   "skills": 5,
+   "n_crit": 5,
+   "n_crit_all": 5,
+   "roles": [
+    "key skill"
+   ],
+   "items": 10,
+   "warn": 21,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.addition-subtraction.G1",
+   "test": true,
+   "fail": 0,
+   "skills": 6,
+   "n_crit": 6,
+   "n_crit_all": 6,
+   "roles": [
+    "key skill"
+   ],
+   "items": 12,
+   "warn": 30,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.addition-subtraction.G2",
+   "test": true,
+   "fail": 0,
+   "skills": 6,
+   "n_crit": 6,
+   "n_crit_all": 6,
+   "roles": [
+    "key skill"
+   ],
+   "items": 12,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.addition-subtraction.G3",
+   "test": true,
+   "fail": 0,
+   "skills": 5,
+   "n_crit": 5,
+   "n_crit_all": 5,
+   "roles": [
+    "key skill"
+   ],
+   "items": 10,
+   "warn": 24,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.addition-subtraction.G4",
+   "test": true,
+   "fail": 0,
+   "skills": 5,
+   "n_crit": 5,
+   "n_crit_all": 5,
+   "roles": [
+    "key skill"
+   ],
+   "items": 10,
+   "warn": 21,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.multiplication-division-operations.PK",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.multiplication-division-operations.K",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 2,
+   "n_crit_all": 2,
+   "roles": [
+    "earlier step",
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 24,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.multiplication-division-operations.G1",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 1,
+   "n_crit_all": 1,
+   "roles": [
+    "earlier step",
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 28,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.multiplication-division-operations.G2",
+   "test": true,
+   "fail": 0,
+   "skills": 4,
+   "n_crit": 4,
+   "n_crit_all": 4,
+   "roles": [
+    "key skill"
+   ],
+   "items": 8,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.multiplication-division-operations.G3",
+   "test": true,
+   "fail": 0,
+   "skills": 7,
+   "n_crit": 7,
+   "n_crit_all": 7,
+   "roles": [
+    "key skill"
+   ],
+   "items": 14,
+   "warn": 33,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.multiplication-division-operations.G4",
+   "test": true,
+   "fail": 0,
+   "skills": 7,
+   "n_crit": 7,
+   "n_crit_all": 7,
+   "roles": [
+    "key skill"
+   ],
+   "items": 14,
+   "warn": 33,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.multiplication-division-operations.G5",
+   "test": true,
+   "fail": 0,
+   "skills": 6,
+   "n_crit": 6,
+   "n_crit_all": 6,
+   "roles": [
+    "key skill"
+   ],
+   "items": 12,
+   "warn": 35,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.fractions-decimals-percentages.K",
+   "test": true,
+   "fail": 0,
+   "skills": 1,
+   "n_crit": 0,
+   "n_crit_all": 0,
+   "roles": [
+    "prerequisite"
+   ],
+   "items": 2,
+   "warn": 7,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.fractions-decimals-percentages.G1",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.fractions-decimals-percentages.G2",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 2,
+   "n_crit_all": 2,
+   "roles": [
+    "earlier step",
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 30,
+   "dropped": {},
+   "not_used": [
+    {
+     "step": "g1-find-the-whole",
+     "role": "earlier step",
+     "why": "G1_Find_the_whole: no problem makes a parallel item"
+    }
+   ]
+  },
+  {
+   "rung": "RUNG.fractions-decimals-percentages.G3",
+   "test": true,
+   "fail": 0,
+   "skills": 5,
+   "n_crit": 5,
+   "n_crit_all": 5,
+   "roles": [
+    "key skill"
+   ],
+   "items": 10,
+   "warn": 24,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.fractions-decimals-percentages.G4",
+   "test": true,
+   "fail": 0,
+   "skills": 5,
+   "n_crit": 5,
+   "n_crit_all": 7,
+   "roles": [
+    "key skill"
+   ],
+   "items": 10,
+   "warn": 30,
+   "dropped": {},
+   "not_used": [
+    {
+     "step": "g4-add-two-mixed-numbers",
+     "role": "key skill",
+     "why": "only one problem makes an item"
+    },
+    {
+     "step": "g4-subtract-from-a-mixed-number",
+     "role": "key skill",
+     "why": "only one problem makes an item"
+    }
+   ]
+  },
+  {
+   "rung": "RUNG.decimals-percents.G4",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 4,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 12,
+   "dropped": {},
+   "not_used": [
+    {
+     "step": "g4-order-and-compare-decimals-same-number-of-decimal-places",
+     "role": "key skill",
+     "why": "only one problem makes an item"
+    }
+   ]
+  },
+  {
+   "rung": "RUNG.fractions-decimals-percentages.G5",
+   "test": true,
+   "fail": 0,
+   "skills": 6,
+   "n_crit": 6,
+   "n_crit_all": 7,
+   "roles": [
+    "key skill"
+   ],
+   "items": 12,
+   "warn": 36,
+   "dropped": {},
+   "not_used": [
+    {
+     "step": "g5-add-and-subtract-any-two-fractions",
+     "role": "key skill",
+     "why": "only one problem makes an item"
+    }
+   ]
+  },
+  {
+   "rung": "RUNG.decimals-percents.G5",
+   "test": true,
+   "fail": 0,
+   "skills": 7,
+   "n_crit": 7,
+   "n_crit_all": 7,
+   "roles": [
+    "key skill"
+   ],
+   "items": 14,
+   "warn": 21,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.measurement.PK",
+   "test": true,
+   "fail": 0,
+   "skills": 4,
+   "n_crit": 4,
+   "n_crit_all": 4,
+   "roles": [
+    "key skill"
+   ],
+   "items": 8,
+   "warn": 24,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.measurement.K",
+   "test": true,
+   "fail": 0,
+   "skills": 4,
+   "n_crit": 4,
+   "n_crit_all": 4,
+   "roles": [
+    "key skill"
+   ],
+   "items": 8,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.measurement.G1",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 9,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.measurement.G2",
+   "test": true,
+   "fail": 0,
+   "skills": 6,
+   "n_crit": 6,
+   "n_crit_all": 6,
+   "roles": [
+    "key skill"
+   ],
+   "items": 12,
+   "warn": 21,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.measurement.G3",
+   "test": true,
+   "fail": 0,
+   "skills": 7,
+   "n_crit": 7,
+   "n_crit_all": 7,
+   "roles": [
+    "key skill"
+   ],
+   "items": 14,
+   "warn": 31,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.measurement.G4",
+   "test": true,
+   "fail": 0,
+   "skills": 7,
+   "n_crit": 7,
+   "n_crit_all": 7,
+   "roles": [
+    "key skill"
+   ],
+   "items": 14,
+   "warn": 36,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.measurement.G5",
+   "test": false,
+   "fail": 0,
+   "skills": 7,
+   "n_crit": 7,
+   "n_crit_all": 7,
+   "roles": [
+    "key skill"
+   ],
+   "items": 14,
+   "warn": 45,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.geometry.PK",
+   "test": true,
+   "fail": 0,
+   "skills": 4,
+   "n_crit": 4,
+   "n_crit_all": 4,
+   "roles": [
+    "key skill"
+   ],
+   "items": 8,
+   "warn": 24,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.geometry.K",
+   "test": true,
+   "fail": 0,
+   "skills": 5,
+   "n_crit": 5,
+   "n_crit_all": 5,
+   "roles": [
+    "key skill"
+   ],
+   "items": 10,
+   "warn": 30,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.geometry.G1",
+   "test": true,
+   "fail": 0,
+   "skills": 5,
+   "n_crit": 5,
+   "n_crit_all": 5,
+   "roles": [
+    "key skill"
+   ],
+   "items": 10,
+   "warn": 30,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.geometry.G2",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.geometry.G3",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 19,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.geometry.G4",
+   "test": true,
+   "fail": 0,
+   "skills": 6,
+   "n_crit": 6,
+   "n_crit_all": 6,
+   "roles": [
+    "key skill"
+   ],
+   "items": 12,
+   "warn": 22,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.geometry.G5",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 2,
+   "n_crit_all": 2,
+   "roles": [
+    "core step",
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 22,
+   "dropped": {
+    "G5_Calculate_angles You Do 1": "parallel"
+   },
+   "not_used": [
+    {
+     "step": "g5-calculate-angles",
+     "role": "core step",
+     "why": "only one problem makes an item"
+    }
+   ]
+  },
+  {
+   "rung": "RUNG.statistics-data.G1",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 12,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.statistics-data.G2",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.statistics-data.G3",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 15,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.statistics-data.G4",
+   "test": false,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 28,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.statistics-data.G5",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 2,
+   "n_crit_all": 2,
+   "roles": [
+    "earlier step",
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 36,
+   "dropped": {},
+   "not_used": [
+    {
+     "step": "g5-the-mean",
+     "role": "core step",
+     "why": "G5_The_mean: no problem makes a parallel item"
+    }
+   ]
+  },
+  {
+   "rung": "RUNG.operations-algebra.PK",
+   "test": true,
+   "fail": 0,
+   "skills": 2,
+   "n_crit": 2,
+   "n_crit_all": 2,
+   "roles": [
+    "key skill"
+   ],
+   "items": 4,
+   "warn": 12,
+   "dropped": {
+    "PK_Patterns_and_relationships You Do 1": "ccss"
+   },
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.operations-algebra.G2",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 2,
+   "n_crit_all": 2,
+   "roles": [
+    "earlier step",
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 40,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.operations-algebra.G3",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 13,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.operations-algebra.G4",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.operations-algebra.G5",
+   "test": true,
+   "fail": 0,
+   "skills": 5,
+   "n_crit": 5,
+   "n_crit_all": 5,
+   "roles": [
+    "key skill"
+   ],
+   "items": 10,
+   "warn": 21,
+   "dropped": {
+    "G5_Write_and_interpret_numerical_expressions Exit ticket 1": "answer",
+    "G5_Write_and_interpret_numerical_expressions You Do 1": "answer",
+    "G5_Write_and_interpret_numerical_expressions You Do 2": "answer"
+   },
+   "not_used": []
+  }
+ ],
+ "layout": {
+  "RUNG.counting-place-value.PK rung-pre": {
+   "pages": 4,
+   "fail": [],
+   "warn": 6
+  },
+  "RUNG.counting-place-value.PK rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.counting-place-value.PK rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 6
+  },
+  "RUNG.counting-place-value.K rung-pre": {
+   "pages": 5,
+   "fail": [],
+   "warn": 6
+  },
+  "RUNG.counting-place-value.K rung-post": {
+   "pages": 5,
+   "fail": [],
+   "warn": 7
+  },
+  "RUNG.counting-place-value.K rung-postb": {
+   "pages": 5,
+   "fail": [],
+   "warn": 8
+  },
+  "RUNG.counting-place-value.G1 rung-pre": {
+   "pages": 4,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.counting-place-value.G1 rung-post": {
+   "pages": 4,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.counting-place-value.G1 rung-postb": {
+   "pages": 5,
+   "fail": [],
+   "warn": 6
+  },
+  "RUNG.counting-place-value.G2 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.counting-place-value.G2 rung-post": {
+   "pages": 4,
+   "fail": [],
+   "warn": 12
+  },
+  "RUNG.counting-place-value.G2 rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 6
+  },
+  "RUNG.counting-place-value.G3 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 5
+  },
+  "RUNG.counting-place-value.G3 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 6
+  },
+  "RUNG.counting-place-value.G3 rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 7
+  },
+  "RUNG.counting-place-value.G4 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.counting-place-value.G4 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.counting-place-value.G4 rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.addition-subtraction.PK rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.addition-subtraction.PK rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.addition-subtraction.PK rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.addition-subtraction.K rung-pre": {
+   "pages": 5,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.addition-subtraction.K rung-post": {
+   "pages": 5,
+   "fail": [],
+   "warn": 6
+  },
+  "RUNG.addition-subtraction.K rung-postb": {
+   "pages": 5,
+   "fail": [],
+   "warn": 6
+  },
+  "RUNG.addition-subtraction.G1 rung-pre": {
+   "pages": 6,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.addition-subtraction.G1 rung-post": {
+   "pages": 6,
+   "fail": [],
+   "warn": 5
+  },
+  "RUNG.addition-subtraction.G1 rung-postb": {
+   "pages": 5,
+   "fail": [],
+   "warn": 8
+  },
+  "RUNG.addition-subtraction.G2 rung-pre": {
+   "pages": 4,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.addition-subtraction.G2 rung-post": {
+   "pages": 5,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.addition-subtraction.G2 rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 5
+  },
+  "RUNG.addition-subtraction.G3 rung-pre": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.addition-subtraction.G3 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 6
+  },
+  "RUNG.addition-subtraction.G3 rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 5
+  },
+  "RUNG.addition-subtraction.G4 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.addition-subtraction.G4 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.addition-subtraction.G4 rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.multiplication-division-operations.PK rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.multiplication-division-operations.PK rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.multiplication-division-operations.PK rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.multiplication-division-operations.K rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.multiplication-division-operations.K rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.multiplication-division-operations.K rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.multiplication-division-operations.G1 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.multiplication-division-operations.G1 rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.multiplication-division-operations.G1 rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.multiplication-division-operations.G2 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.multiplication-division-operations.G2 rung-post": {
+   "pages": 4,
+   "fail": [],
+   "warn": 6
+  },
+  "RUNG.multiplication-division-operations.G2 rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.multiplication-division-operations.G3 rung-pre": {
+   "pages": 5,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.multiplication-division-operations.G3 rung-post": {
+   "pages": 5,
+   "fail": [],
+   "warn": 5
+  },
+  "RUNG.multiplication-division-operations.G3 rung-postb": {
+   "pages": 6,
+   "fail": [],
+   "warn": 10
+  },
+  "RUNG.multiplication-division-operations.G4 rung-pre": {
+   "pages": 4,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.multiplication-division-operations.G4 rung-post": {
+   "pages": 4,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.multiplication-division-operations.G4 rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.multiplication-division-operations.G5 rung-pre": {
+   "pages": 5,
+   "fail": [],
+   "warn": 5
+  },
+  "RUNG.multiplication-division-operations.G5 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.multiplication-division-operations.G5 rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 5
+  },
+  "RUNG.fractions-decimals-percentages.K rung-pre": {
+   "pages": 1,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.fractions-decimals-percentages.K rung-post": {
+   "pages": 1,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.fractions-decimals-percentages.K rung-postb": {
+   "pages": 1,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.fractions-decimals-percentages.G1 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.fractions-decimals-percentages.G1 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.fractions-decimals-percentages.G1 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.fractions-decimals-percentages.G2 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.fractions-decimals-percentages.G2 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.fractions-decimals-percentages.G2 rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 5
+  },
+  "RUNG.fractions-decimals-percentages.G3 rung-pre": {
+   "pages": 4,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.fractions-decimals-percentages.G3 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.fractions-decimals-percentages.G3 rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.fractions-decimals-percentages.G4 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.fractions-decimals-percentages.G4 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.fractions-decimals-percentages.G4 rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.decimals-percents.G4 rung-pre": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.decimals-percents.G4 rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.decimals-percents.G4 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.fractions-decimals-percentages.G5 rung-pre": {
+   "pages": 5,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.fractions-decimals-percentages.G5 rung-post": {
+   "pages": 4,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.fractions-decimals-percentages.G5 rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.decimals-percents.G5 rung-pre": {
+   "pages": 4,
+   "fail": [],
+   "warn": 6
+  },
+  "RUNG.decimals-percents.G5 rung-post": {
+   "pages": 4,
+   "fail": [],
+   "warn": 9
+  },
+  "RUNG.decimals-percents.G5 rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 7
+  },
+  "RUNG.measurement.PK rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.measurement.PK rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.measurement.PK rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.measurement.K rung-pre": {
+   "pages": 4,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.measurement.K rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.measurement.K rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.measurement.G1 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.measurement.G1 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.measurement.G1 rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.measurement.G2 rung-pre": {
+   "pages": 6,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.measurement.G2 rung-post": {
+   "pages": 6,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.measurement.G2 rung-postb": {
+   "pages": 5,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.measurement.G3 rung-pre": {
+   "pages": 5,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.measurement.G3 rung-post": {
+   "pages": 5,
+   "fail": [],
+   "warn": 5
+  },
+  "RUNG.measurement.G3 rung-postb": {
+   "pages": 5,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.measurement.G4 rung-pre": {
+   "pages": 4,
+   "fail": [],
+   "warn": 5
+  },
+  "RUNG.measurement.G4 rung-post": {
+   "pages": 4,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.measurement.G4 rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.geometry.PK rung-pre": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.geometry.PK rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.geometry.PK rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.geometry.K rung-pre": {
+   "pages": 4,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.geometry.K rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.geometry.K rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.geometry.G1 rung-pre": {
+   "pages": 5,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.geometry.G1 rung-post": {
+   "pages": 4,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.geometry.G1 rung-postb": {
+   "pages": 5,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.geometry.G2 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.geometry.G2 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.geometry.G2 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.geometry.G3 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.geometry.G3 rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.geometry.G3 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.geometry.G4 rung-pre": {
+   "pages": 4,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.geometry.G4 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.geometry.G4 rung-postb": {
+   "pages": 4,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.geometry.G5 rung-pre": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.geometry.G5 rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.geometry.G5 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.statistics-data.G1 rung-pre": {
+   "pages": 2,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.statistics-data.G1 rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.statistics-data.G1 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.statistics-data.G2 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.statistics-data.G2 rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.statistics-data.G2 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.statistics-data.G3 rung-pre": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.statistics-data.G3 rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.statistics-data.G3 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.statistics-data.G5 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.statistics-data.G5 rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.statistics-data.G5 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.operations-algebra.PK rung-pre": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.operations-algebra.PK rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.operations-algebra.PK rung-postb": {
+   "pages": 1,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.operations-algebra.G2 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.operations-algebra.G2 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.operations-algebra.G2 rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.operations-algebra.G3 rung-pre": {
+   "pages": 2,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.operations-algebra.G3 rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.operations-algebra.G3 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.operations-algebra.G4 rung-pre": {
+   "pages": 2,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.operations-algebra.G4 rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.operations-algebra.G4 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.operations-algebra.G5 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.operations-algebra.G5 rung-post": {
+   "pages": 3,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.operations-algebra.G5 rung-postb": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  }
+ }
+}

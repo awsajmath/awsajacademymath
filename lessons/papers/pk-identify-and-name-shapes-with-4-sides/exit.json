@@ -34,12 +34,12 @@
    "answer": "the square and the rectangle; the child counts 4 sides on the rectangle",
    "answer_full": "the square and the rectangle; the child counts 4 sides on the rectangle",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 630.8 118.0\" width=\"630.8\" height=\"118.0\"><svg x=\"0\" y=\"11.0\" width=\"96.0\" height=\"96.0\" viewBox=\"0 0 96.0 96.0\"><rect x=\"4.0\" y=\"4.0\" width=\"88.0\" height=\"88.0\" fill=\"#5b8def\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg><svg x=\"146.0\" y=\"0.0\" width=\"118.0\" height=\"118.0\" viewBox=\"0 0 118 118\"><circle cx=\"59.0\" cy=\"59.0\" r=\"52.8\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg><svg x=\"314.0\" y=\"15.399999999999999\" width=\"148.8\" height=\"87.2\" viewBox=\"0 0 148.8 87.2\"><rect x=\"4.0\" y=\"4.0\" width=\"140.8\" height=\"79.2\" fill=\"#3fae5a\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg><svg x=\"512.8\" y=\"6.600000000000001\" width=\"118.0\" height=\"104.8\" viewBox=\"0 0 118 104.8\"><polygon points=\"59.0,4 114,100.8 4,100.8\" fill=\"#e8524a\" stroke=\"#222\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "Find the shapes with 4 sides.",
     "ell": "Frame: “This shape is a ___. It has 4 sides.”",
     "tier2": "Let the child hold real tiles."
-   },
-   "inline_answer": true
+   }
   }
  ]
 }

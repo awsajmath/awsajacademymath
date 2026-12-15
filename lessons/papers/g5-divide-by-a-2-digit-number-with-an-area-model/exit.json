@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Divide by a 2-digit number with an area model",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Divide_by_a_2digit_number_with_an_area_model-exit-1",
+   "n": 1,
+   "prompt": "Find 1,656 ÷ 36. Use the area model.",
+   "kind": "number",
+   "answer_line": "1,656 ÷ 36 = ___",
+   "read_aloud": "Say: \"Find 1,656 ÷ 36. Use the area model.\" Point to the picture.",
+   "ccss": "5.NBT.B.6",
+   "source_lesson": {
+    "title": "Divide by a 2-digit number with an area model",
+    "url": "lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
+    "problem": "Exit 1"
+   },
+   "answer": "46 (40 + 6)",
+   "answer_full": "46 (40 + 6)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 926 394\" width=\"926\" height=\"394\"><text x=\"52.0\" y=\"194.8\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#1565c0\" text-anchor=\"middle\">36</text><rect x=\"106.0\" y=\"84\" width=\"420.0\" height=\"190\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"5\"/><line x1=\"256.0\" y1=\"70.0\" x2=\"376.0\" y2=\"70.0\" stroke=\"#111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"246.0\" y1=\"205.0\" x2=\"386.0\" y2=\"205.0\" stroke=\"#555\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"526.0\" y=\"84\" width=\"140.0\" height=\"190\" fill=\"#fbd9b0\" stroke=\"#222\" stroke-width=\"5\"/><line x1=\"546.0\" y1=\"70.0\" x2=\"646.0\" y2=\"70.0\" stroke=\"#111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"546.0\" y1=\"205.0\" x2=\"646.0\" y2=\"205.0\" stroke=\"#555\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"231.4\" y1=\"366.0\" x2=\"287.4\" y2=\"366.0\" stroke=\"#111\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"319.2\" y=\"359.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">+</text><line x1=\"351.0\" y1=\"366.0\" x2=\"407.0\" y2=\"366.0\" stroke=\"#111\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"438.8\" y=\"359.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><line x1=\"466.6\" y1=\"366.0\" x2=\"536.6\" y2=\"366.0\" stroke=\"#111\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"916.0\" y=\"50.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#465365\" text-anchor=\"end\">What is left?</text><text x=\"904.0\" y=\"99.3\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">1,656</text><rect x=\"754.0\" y=\"109.0\" width=\"162.0\" height=\"49.3\" fill=\"#cfe3f7\"/><text x=\"736.0\" y=\"148.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#1f5fa8\" text-anchor=\"middle\">−</text><line x1=\"754.0\" y1=\"158.4\" x2=\"916.0\" y2=\"158.4\" stroke=\"#222\" stroke-width=\"4\"/><rect x=\"754.0\" y=\"207.5\" width=\"162.0\" height=\"49.3\" fill=\"#fbd9b0\"/><text x=\"736.0\" y=\"247.1\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#b26a00\" text-anchor=\"middle\">−</text><line x1=\"754.0\" y1=\"257.0\" x2=\"916.0\" y2=\"257.0\" stroke=\"#222\" stroke-width=\"4\"/></svg>",
+   "work": "<p class=\"frame\">1,656 ÷ 36 = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "We find 1,656 ÷ 36 with an area model.",
+    "ell": "Frame: “36 times 40 is 1,440. 216 is left.”",
+    "tier2": "Write the multiples of 36 (× 1, 2, 5, 10) first. Fill one part at a time with the teacher."
+   }
+  },
+  {
+   "id": "G5_Divide_by_a_2digit_number_with_an_area_model-exit-2",
+   "n": 2,
+   "prompt": "Find 896 ÷ 28. Use the area model.",
+   "kind": "number",
+   "answer_line": "896 ÷ 28 = ___",
+   "read_aloud": "Say: \"Find 896 ÷ 28. Use the area model.\" Point to the picture.",
+   "ccss": "5.NBT.B.6",
+   "source_lesson": {
+    "title": "Divide by a 2-digit number with an area model",
+    "url": "lessons/g5-divide-by-a-2-digit-number-with-an-area-model/",
+    "problem": "Exit 2"
+   },
+   "answer": "32 (30 + 2)",
+   "answer_full": "32 (30 + 2)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 873 394\" width=\"873\" height=\"394\"><text x=\"52.0\" y=\"194.8\" font-family=\"Andika, sans-serif\" font-size=\"52\" font-weight=\"700\" fill=\"#1565c0\" text-anchor=\"middle\">28</text><rect x=\"106.0\" y=\"84\" width=\"420.0\" height=\"190\" fill=\"#cfe3f7\" stroke=\"#222\" stroke-width=\"5\"/><line x1=\"256.0\" y1=\"70.0\" x2=\"376.0\" y2=\"70.0\" stroke=\"#111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"246.0\" y1=\"205.0\" x2=\"386.0\" y2=\"205.0\" stroke=\"#555\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"526.0\" y=\"84\" width=\"140.0\" height=\"190\" fill=\"#fbd9b0\" stroke=\"#222\" stroke-width=\"5\"/><line x1=\"546.0\" y1=\"70.0\" x2=\"646.0\" y2=\"70.0\" stroke=\"#111\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"546.0\" y1=\"205.0\" x2=\"646.0\" y2=\"205.0\" stroke=\"#555\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"231.4\" y1=\"366.0\" x2=\"287.4\" y2=\"366.0\" stroke=\"#111\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"319.2\" y=\"359.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">+</text><line x1=\"351.0\" y1=\"366.0\" x2=\"407.0\" y2=\"366.0\" stroke=\"#111\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"438.8\" y=\"359.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">=</text><line x1=\"466.6\" y1=\"366.0\" x2=\"536.6\" y2=\"366.0\" stroke=\"#111\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"863.2\" y=\"50.0\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#465365\" text-anchor=\"end\">What is left?</text><text x=\"851.2\" y=\"99.3\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">896</text><rect x=\"754.0\" y=\"109.0\" width=\"109.2\" height=\"49.3\" fill=\"#cfe3f7\"/><text x=\"736.0\" y=\"148.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#1f5fa8\" text-anchor=\"middle\">−</text><line x1=\"754.0\" y1=\"158.4\" x2=\"863.2\" y2=\"158.4\" stroke=\"#222\" stroke-width=\"4\"/><rect x=\"754.0\" y=\"207.5\" width=\"109.2\" height=\"49.3\" fill=\"#fbd9b0\"/><text x=\"736.0\" y=\"247.1\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#b26a00\" text-anchor=\"middle\">−</text><line x1=\"754.0\" y1=\"257.0\" x2=\"863.2\" y2=\"257.0\" stroke=\"#222\" stroke-width=\"4\"/></svg>",
+   "work": "<p class=\"frame\">896 ÷ 28 = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "We find 896 ÷ 28 with an area model.",
+    "ell": "Frame: “28 times 30 is 840. 56 is left.”",
+    "tier2": "Write the multiples of 28 (× 1, 2, 5, 10) first. Fill one part at a time with the teacher."
+   }
+  }
+ ]
+}

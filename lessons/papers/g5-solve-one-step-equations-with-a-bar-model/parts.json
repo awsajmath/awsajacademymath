@@ -1,0 +1,32 @@
+{
+ "format": "awsaj-parts/1",
+ "lesson": "g5-solve-one-step-equations-with-a-bar-model",
+ "parts": [
+  {
+   "key": "warmup",
+   "name": "Warm-up",
+   "slides": 11,
+   "levels": {
+    "core": "lessons/papers/g5-solve-one-step-equations-with-a-bar-model/warmup-core.json",
+    "support": "lessons/papers/g5-solve-one-step-equations-with-a-bar-model/warmup-support.json"
+   }
+  },
+  {
+   "key": "exit",
+   "name": "Exit ticket",
+   "slides": 3,
+   "levels": {
+    "core": "lessons/papers/g5-solve-one-step-equations-with-a-bar-model/exit.json"
+   }
+  },
+  {
+   "key": "homework",
+   "name": "Homework",
+   "slides": 15,
+   "levels": {
+    "core": "lessons/papers/g5-solve-one-step-equations-with-a-bar-model/homework-core.json",
+    "support": "lessons/papers/g5-solve-one-step-equations-with-a-bar-model/homework-support.json"
+   }
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g5-multiply-fractions-by-integers",
+ "lines": {
+  "050037524e": "Give the fact: 5 × 8 = 40 is written. Student adds 1 more 8.",
+  "b8c7c9cbd3": "Give the first step: 3 divides 9 and 12 is written. Student divides both.",
+  "bf9f6f4b35": "Prerequisite first: write 1.2 as 1.20 under 3.45. Then add each column.",
+  "8ddf08a3ee": "Smaller: 1 eighth + 2 eighths first. Then 3 eighths + 4 eighths.",
+  "38085feea9": "Smaller: 2 sevenths + 2 sevenths first (4 sevenths). Then add 2 more.",
+  "b2d28fb2fa": "Give the first step: 10 fifths = 2 wholes is written. Student finds what is left.",
+  "4f96073a18": "Smaller: 2 × 1 sixth first (2 sixths). Then 4 × 1 sixth.",
+  "57d8760aba": "Prerequisite first: 2 fifths + 2 fifths = 4 fifths. Then say 4 groups of 2 fifths.",
+  "13a0ebf420": "Smaller: 2 fifths × 2 first (4 fifths, no whole). Then 2 fifths × 4.",
+  "44b76122e5": "Give the first step: 2 × 3 = 6 is written. Student does 1 fifth × 3, then adds.",
+  "8e07e4de01": "Give the first step: 6 fourths is written. Student finds 1 whole and what is left.",
+  "961029d271": "Give the first step: 20 twelfths = 1 and 8 twelfths is written. Student divides 8 and 12 by 4.",
+  "f519a60fb2": "Give the first step: 1 × 3 = 3 is written. Student does 1 half × 3, then adds.",
+  "8c990071a1": "Smaller: 3 tins × 4 weeks first (12). Then 1 half × 4.",
+  "d796b7ccb1": "Smaller: 2 sevenths × 2 first (4 sevenths). Then × 3.",
+  "9819ab695f": "Give the first step: 18 fourths is written. Student finds the wholes (4 fourths each).",
+  "32a0ff7b81": "Give the first step: 12 eighths = 1 and 4 eighths is written. Ask, is 4 eighths 1 half?",
+  "c6aa3e5113": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "596553227e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "89d040a166": "Smaller: 1 fifth × 2 first (2 fifths). Then 3 fifths × 2.",
+  "092c53053c": "Smaller: 2 × 2 ninths first (4 ninths). Then 4 × 2 ninths.",
+  "664598c062": "Give the first step: 2 × 3 = 6 is written. Student does 2 fifths × 3, then adds.",
+  "b73146117d": "Give the first step: 6 ninths is written. Student divides 6 and 9 by 3.",
+  "c6306da20f": "Fewer: find the 4 gray blocks only (2 and 1 fourth × 4 = 9 cm). Then add 3 cm for red."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-solve-shorter-by-problems-using-bar-models",
+ "scripts": {
+  "d804d82e07": "I count the *biggest coin* first. / Then I count on. | 50, 75. / There are [75] dirhams.",
+  "b61e7de3f6": "*Multiply* is equal groups. / 6 groups of 10. | 10, 20, 30, 40, 50, 60. / 10 × 6 = [60].",
+  "d5456c545e": "The line goes / *in 100s*. | 100, 200, 300, / 400, 500, 600. / The arrow is at [600].",
+  "cafe60c5d6": "Not enough ones: / I *exchange* 1 ten / for 10 ones. | 15 − 7 = [8]. / 7 − 3 = [4]. / 85 − 37 = [48].",
+  "5637a0b363": "50 is 5 tens. / I take away *3 tens*. | 5 tens − 3 tens / = [2] tens. / 50 − 30 = [20].",
+  "fd711b668e": "*Same unit*: / the number that is less / is shorter. | 14 is less than 19. / I circle [14 cm].",
+  "8f5f0e0515": "Same start: / the *gap* is long / take away short. | 6 + [4] = 10. / 10 − 6 = [4].",
+  "c5cf46865e": "The *gap* / is the difference. | 30 − 21 = [9]. / A is [9] shorter than B.",
+  "13ca313cc8": "The *gap* / is the difference. / I subtract. | 18 − 11 = [7]. / The crayon is [7] cm shorter.",
+  "758380c418": "The string is the rope / *take away the gap*. / I subtract. | 40 − 12 = [28]. / The string is [28] inches.",
+  "b8d3a36feb": "I read / *both lengths*. / The gap is the difference. | 8 − 3 = [5]. / The crayon is [5] inches shorter.",
+  "e9828572c3": "Same start: / the *gap* / is how much shorter. | 43 − 27 = [16]. / Hamad's ribbon is [16] cm shorter.",
+  "e0f25b989d": "Both start at 0. / The *gap* / is how much shorter. | 7 − 3 = [4]. / The eraser is [4] inches shorter.",
+  "fc7d662dae": "The straw is the stick / *take away the gap*. / I subtract. | 35 − 14 = [21]. / The straw is [21] cm.",
+  "bc26fd5dbd": "The shorter object / gets the *shorter bar*. | Strip [55], board [90]. / 90 − 55 = [35]. / The strip is [35] cm shorter.",
+  "ad519f64b8": "Same start: / the *gap* / is how much shorter. | 12 − 5 = [7]. / The eraser is [7] cm shorter.",
+  "71a24c10df": "Both start at 0. / The *gap* / is how much shorter. | 6 − 4 = [2]. / The crayon is [2] inches shorter.",
+  "da565030ab": "Same start: / the *gap* / is how much shorter. | 70 − 40 = [30]. / The blue ribbon is [30] cm shorter.",
+  "823f8cd406": "Same start: / the *gap* / is how much shorter. | 83 − 46 = [37]. / Sara's rope is [37] inches shorter.",
+  "b493520b65": "The bench is the table / *take away the gap*. / I subtract. | 64 − 25 = [39]. / The bench is [39] inches.",
+  "10d37198a0": "Red is shorter, / so blue is red / *plus the gap*. | 52 + 16 = [68]. / The blue ribbon is [68] cm.",
+  "96d0adcf23": "Same start: / the *gap* / is how much shorter. | 71 − 36 = [35]. / The black rope is [35] inches shorter.",
+  "b5859ce605": "The straw is the stick / *take away the gap*. / I subtract. | 58 − 24 = [34]. / The straw is [34] cm.",
+  "125b4b27b8": "The shorter object / gets the *shorter bar*. | Card [38], poster [75]. / 75 − 38 = [37]. / The card is [37] cm shorter.",
+  "3ec7401bc6": "I compare only / the crayon and the pencil. / The marker is *not needed*. | 19 − 9 = [10]. / The crayon is [10] cm shorter."
+ }
+}

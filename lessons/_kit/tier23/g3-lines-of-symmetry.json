@@ -1,0 +1,30 @@
+{
+ "slug": "g3-lines-of-symmetry",
+ "lines": {
+  "dc5d308018": "Give the fact: 4 × 4 = 16. Student doubles it for 8 × 4.",
+  "48ad465eaa": "Act it out: put a finger on (2, 3) and move 1 square right. Say the new point. Then 3 squares.",
+  "386ee6c252": "Prerequisite first: QR 1 is 100 dh, QR 2 is 200 dh. Then add 5 dh.",
+  "00d23b7be3": "Smaller: 53 − 28 first (1 exchange). Then 503 − 268.",
+  "c546ad65ba": "Act it out: fold a paper heart on the line. Ask, do the halves match?",
+  "7f7eaef348": "Choice of 2: show only the slanted line and the vertical line. Ask, which is slanted?",
+  "757133f5e9": "Point: student traces each side of a pentagon picture and counts.",
+  "abfc30fc0c": "Act it out: fold a paper square on a line. Open it. Say: the halves match.",
+  "77b2e721df": "Act it out: fold a paper rectangle corner to corner. Ask, do the corners meet?",
+  "24c02b8d7f": "Act it out: fold a paper copy on the slanted line. Ask, do the arms match?",
+  "7816687941": "Fewer: fold a paper square up and down, then across (2 lines). Then try corner to corner.",
+  "08e8a83d85": "Fewer: check shapes A and B only. Fold each in your head or with paper.",
+  "78c751bda4": "Fewer: draw on A and B only. Give the first step: find the top point and go straight down.",
+  "a781c783a3": "Pattern first: count sides and lines of the triangle, then the pentagon. Ask, what do you notice?",
+  "7d2cda2efa": "Act it out: fold a paper circle through the center 3 different ways. Ask, do they all match?",
+  "c9be021674": "Give the first step: the top vertex is marked. Student draws straight down.",
+  "dfeb608325": "Act it out: fold a paper square corner to corner. Ask, do the halves match?",
+  "7091ed2f93": "Give the first step: 1 line from the top vertex is drawn. Student draws from the other 2.",
+  "126a9dc509": "Choice of 2: vertical or diagonal. Fold a paper copy both ways.",
+  "d02a68b808": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "198aa21202": "Act it out: fold a paper rectangle up and down, then across, then corner to corner. Count the folds that match.",
+  "1cebfc6ebf": "Fewer: shade the partners of 3 squares only. Count to the line, then the same past it.",
+  "f1cffa2a93": "Fewer: check the rectangle and the kite only. Ask, how many lines on each?",
+  "04b88a4406": "Pattern first: square 4 sides, 4 lines; hexagon 6 sides, 6 lines. Then the octagon.",
+  "48efa597c3": "Fewer: draw on B and C only. Fold a paper copy to check."
+ }
+}

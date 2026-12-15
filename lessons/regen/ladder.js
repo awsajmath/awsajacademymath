@@ -19,7 +19,8 @@
  *   Regen.ladder.problem(level, level, seed) -> a problem at a ladder level ({type, params} with params.tier set)
  *   Regen.ladder.page(levels, at, opts, seed) -> a practice page CENTRED on level `at`: 8 problems, 2 from the level below,
  *                                              4 at the level, 2 from the level above (a neighbour only when it is the same
- *                                              type and model; otherwise the level itself), easy to hard, with its key.
+ *                                              type and model, or a word problem's edge tier; otherwise the level itself),
+ *                                              easy to hard, with its key.
  */
 (function (root) {
   'use strict';
@@ -34,7 +35,7 @@
     return s;
   }
 
-  var SKIP = { grade: 1, story: 1, avoid: 1, form: 1, which: 1, tier: 1 };
+  var SKIP = { grade: 1, story: 1, avoid: 1, form: 1, which: 1, tier: 1, af: 1 };   // af: the answer form of a formLadder tier
   var CORE = {};
   // the tiers of the lesson's own kind whose problems keep the lesson problem's model (3 codes each)
   function core(type, params) {
@@ -49,7 +50,9 @@
       for (var s = 1; s <= 3 && good; s++) {
         try {
           var q = R.generate(type, Object.assign({}, P, { tier: i }), 'same', 'v' + s), k = measure(q);
-          if (i !== at && modelOf(q) !== model) good = false;
+          // a type whose tiers step through answer forms (def.formLadder: lettered choices, digit boxes, a writing line)
+          // keeps its model when only the answer form changes
+          if (i !== at && (R.TYPES[type].formLadder ? modelOf(q).split('+')[0] !== model.split('+')[0] : modelOf(q) !== model)) good = false;
           mx = Math.max(mx, k.max); dp = Math.max(dp, k.dp);
         } catch (e) { good = false; }
       }
@@ -58,7 +61,8 @@
     // easy to hard by size (the band of the biggest number, then decimal places), the type's own order within a band;
     // a level below the lesson's own that is bigger than the grade (and the lesson problem) is not an easier level: left out
     var b = function (i) { return band(size[i].max) * 10 + size[i].dp; };
-    tiers.sort(function (x, y) { return (b(x) - b(y)) || (x - y); });
+    // (def.formLadder: the type's own tier order is already easy to hard, form by form)
+    if (!R.TYPES[type].formLadder) tiers.sort(function (x, y) { return (b(x) - b(y)) || (x - y); });
     var r = rangeOf(P.grade), own = size[at] || { max: 0, dp: 0 };
     var ai = tiers.indexOf(at);
     tiers = tiers.filter(function (i, j) { return j >= ai || (size[i].max <= Math.max(r.max, own.max) && size[i].dp <= Math.max(r.dp, own.dp) && size[i].max <= Math.max(own.max, 10) * 10); });
@@ -99,7 +103,8 @@
   function page(levels, at, opts, seed) {
     opts = opts || {};
     var count = opts.count || 8, code = R.codeOf(seed == null ? 1 : seed), L = levels[at];
-    var ok = function (j) { var x = levels[j]; return x && x.kind === 'core' && L.kind === 'core' && x.type === L.type; };
+    // a word problem's edge tiers (wp_*: K within 3 and 5, Grade 6 above Grade 5) are the same type and routine: they are neighbours too
+    var ok = function (j) { var x = levels[j]; return x && x.type === L.type && (x.kind === 'core' && L.kind === 'core' || /^wp_/.test(L.type)); };
     var below = ok(at - 1) ? at - 1 : at, above = ok(at + 1) ? at + 1 : at;
     var q = Math.max(1, Math.round(count / 4)), plan = [];
     for (var i = 0; i < count; i++) plan.push(i < q ? below : i >= count - q ? above : at);

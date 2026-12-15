@@ -1,0 +1,29 @@
+{
+ "slug": "g5-volume-of-composite-solids",
+ "scripts": {
+  "78011ff0ed": "9 groups of 6 / is 10 groups *take away 1 group*. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "16714e8bae": "I share 20 into / *4 equal parts*. / Then I take 3 parts. | 20 ÷ 4 = [5]. / 5 × 3 = [15]. / 3 fourths of 20 is [15].",
+  "142ec2cc5d": "0.9 = 0.90. / I compare the *tenths* first. | 9 tenths is greater / than 8 tenths. / 0.9 [>] 0.85.",
+  "8ca8681307": "I *exchange* across the zeros. / 6,003 is 5 thousands, 9 hundreds, / 9 tens, 13 ones. | 6,003 − 2,478 / = [3,525].",
+  "957505e100": "Cubes in 1 layer / *× the layers*. | 6 × 2 = [12]. / There are [12] cubes.",
+  "71b61e53ed": "*Volume* = length × width × height. | 4 × 3 = [12]. / 12 × 2 = [24]. / The volume is [24] cubic cm.",
+  "956c68a489": "I multiply *2 numbers*, / then the third. | 5 × 2 = [10]. / 10 × 6 = [60].",
+  "ad1bc2b142": "I *split* the solid / into 2 prisms. / I find each volume and add. | The solid is [2] prisms, / [A] and [B].",
+  "b2d8330422": "I count each part, / then I *add*. | A is [12], B is [4]. / 12 + 4 = [16] cubes.",
+  "640596a71e": "I find *each volume*, / then I add. | 3 × 4 × 5 = [60]. / 4 × 4 × 2 = [32]. / 60 + 32 = [92] cubic cm.",
+  "09aa669c8c": "I count each part, / then I *add*. | A is [12], B is [6]. / 12 + 6 = [18] cubes.",
+  "9849141013": "I find *each volume*, / then I add. | 2 × 3 × 4 = [24]. / 5 × 3 × 2 = [30]. / 24 + 30 = [54] cubic cm.",
+  "d247214fe5": "B is *on top* of A. / I find each volume, then add. | 5 × 3 × 2 = [30]. / 2 × 3 × 2 = [12]. / 30 + 12 = [42] cubic cm.",
+  "88c22e98f9": "I *split* the stage / into 2 prisms, then add. | 6 × 3 × 1 = [18]. / 3 × 3 × 1 = [9]. / 18 + 9 = [27] cubic m.",
+  "4ee44b3931": "I count each part, / then I *add*. | A is [8], B is [4]. / 8 + 4 = [12] cubes.",
+  "b3c6d7b55b": "I find *each volume*, / then I add. | A is [12] cubic cm. / B is [6] cubic cm. / 12 + 6 = [18] cubic cm.",
+  "f0949c559b": "I find *each volume*, / then I add. | A is [8] cubic cm. / B is [8] cubic cm. / 8 + 8 = [16] cubic cm.",
+  "7082cdec38": "I *split* the solid / into 2 prisms. / I find each volume and add. | A is [60], B is [40]. / 60 + 40 = [100] cubic cm.",
+  "4796d0cd2e": "I *split* the solid / into 2 prisms. / I find each volume and add. | A is [40], B is [30]. / 40 + 30 = [70] cubic m.",
+  "58be4a727b": "The top height is *missing*. / 5 − 2 = 3 cm. | 4 × 3 × 2 = [24]. / 2 × 3 × 3 = [18]. / 24 + 18 = [42] cubic cm.",
+  "813bc5419b": "I find *each volume*, / then I add. | 3 × 2 × 4 = [24]. / 2 × 2 × 2 = [8]. / 24 + 8 = [32] cubic cm.",
+  "1431331242": "I *split* the solid / into 2 prisms. / I find each volume and add. | A is [30], B is [18]. / 30 + 18 = [48] cubic cm.",
+  "0655247b2f": "I find the lengths / in the words. / I find *each volume*, then add. | 4 × 3 × 2 = [24]. / 5 × 2 × 2 = [20]. / 24 + 20 = [44] cubic cm.",
+  "aade34bf6a": "The solid is *not one box*. / I split it into 2 prisms. | 4 × 3 × 5 = [60]. / 3 × 3 × 2 = [18]. / 60 + 18 = [78] cubic cm."
+ }
+}

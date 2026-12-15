@@ -135,7 +135,7 @@ for p, g in zip(L["ido"], [
     _gd(intro="In this problem there are 4 shelves of 24 rolls.",
         steps=["Partition 24 into 20 and 4.", "Ones: 4 × 4 = 16.", "Tens: 20 × 4 = 80.", "Add: 80 + 16 = 96."],
         tools=[{"k": "equalgroups", "groups": 4, "each": 24, "total": "?", "answer": 96}, {"k": "pvchart", "digits": 96}],
-        point="Each shelf is a row of 2 tens and 4 ones, so 4 shelves give 4 lots of each part.", say="“How many ones in all? Can we exchange?”",
+        point="Each shelf is a row of 2 tens and 4 ones, so 4 shelves give 4 groups of each part.", say="“How many ones in all? Can we exchange?”",
         student="“4 × 4 = 16. 20 × 4 = 80. 80 + 16 = 96.”",
         ell="Point to one row: “one shelf, 24.” Frame: “4 × 4 is ___.”", tier2="Build 4 rows of 24 with counters.",
         watch="Writing 84 (multiplying only the ones). Response: “Every row has 2 tens too.”"),

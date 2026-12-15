@@ -29,7 +29,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     times: 'M5 5l6 6M11 5l-6 6M14 15h7M17.5 12v.01M17.5 18v.01', algebra: 'M8 21s-4-3-4-9 4-9 4-9M16 3s4 3 4 9-4 9-4 9M15 9l-6 6M9 9l6 6', bars: 'M4 6h16v4H4zM4 14h7v4H4zM13 14h7v4h-7z', ruler: 'M3 17L17 3l4 4L7 21zM7 13l2 2M10 10l2 2M13 7l2 2',
     shape: 'M12 3l9 16H3z', sheet: 'M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7zM14 2v4a2 2 0 0 0 2 2h4M10 9H8M16 13H8M16 17H8',
     print: 'M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6M7 14h10v8H7z', group: 'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75', chart: 'M4 20V10M10 20V4M16 20v-7M2 20h20', play: 'M7 4l13 8-13 8z', home: 'M3 11l9-7 9 7M5 10v10h14V10', prev: 'M15 5l-7 7 7 7', info: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 11v5M12 8v.01', 'chevron-down': 'M6 9l6 6 6-6', 'chevrons-up-down': 'M7 15l5 5 5-5 M7 9l5-5 5 5', 'chevrons-down-up': 'M7 20l5-5 5 5 M7 4l5 5 5-5',
-    clip: 'M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48', parts: 'M4 5h16M4 12h16M4 19h10'
+    clip: 'M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l8.57-8.57A4 4 0 1 1 18 8.84l-8.59 8.57a2 2 0 0 1-2.83-2.83l8.49-8.48', parts: 'M4 5h16M4 12h16M4 19h10',
+    eyeoff: 'M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6 0 10 7 10 7a17 17 0 0 1-3.2 3.9M6.5 6.6C3.7 8.4 2 12 2 12s4 7 10 7c1.6 0 3-.4 4.3-1'
   };
   const ic = (n, s = 22) => `<svg viewBox="0 0 24 24" width="${s}" height="${s}" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${P[n] || P.dots}"/></svg>`;
   const GNAME = { PK: 'PK4', K: 'Kindergarten', G1: 'Grade 1', G2: 'Grade 2', G3: 'Grade 3', G4: 'Grade 4', G5: 'Grade 5' };
@@ -38,6 +39,157 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const plural = (n, w) => n + ' ' + w + (n === 1 ? '' : 's');
   const slugOf = p => String(p || '').replace(/\/$/, '').split('/').pop();
   const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : v; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) { } } };
+
+  // ---- at a glance (B2 progress bars, Tim 13 Dec): the colours and the "taught" marks. Shared with the home app's
+  // "This domain at a glance" (index.html, MaGradeLessons) as window.AwsajPathway.glance.
+  // darker(fill): the same hue made darker until it has 5.5:1 on white (the outline of a block); tint(fill): a pale mix with white
+  const rgbOf = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+  const lumOf = h => { const [r, g, b] = rgbOf(h).map(v => { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }); return .2126 * r + .7152 * g + .0722 * b; };
+  const contrast = (a, b) => { const x = lumOf(a), y = lumOf(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
+  const hexOf = (h, s, l) => { const c = (1 - Math.abs(2 * l - 1)) * s, x = c * (1 - Math.abs((h / 60) % 2 - 1)), m = l - c / 2;
+    const [r, g, b] = h < 60 ? [c, x, 0] : h < 120 ? [x, c, 0] : h < 180 ? [0, c, x] : h < 240 ? [0, x, c] : h < 300 ? [x, 0, c] : [c, 0, x];
+    return '#' + [r, g, b].map(v => Math.round((v + m) * 255).toString(16).padStart(2, '0')).join('').toUpperCase(); };
+  const dk = {};
+  function darker(fill) {
+    if (!/^#[0-9a-f]{6}$/i.test(fill)) return '#4D5B6B'; if (dk[fill]) return dk[fill];
+    let [r, g, b] = rgbOf(fill).map(v => v / 255); const M = Math.max(r, g, b), m = Math.min(r, g, b), d = M - m; let l = (M + m) / 2, h = 0, sat = 0, c = fill;
+    if (d) { sat = d / (1 - Math.abs(2 * l - 1)); h = M === r ? ((g - b) / d) % 6 : M === g ? (b - r) / d + 2 : (r - g) / d + 4; h *= 60; if (h < 0) h += 360; }
+    while (contrast(c, '#FFFFFF') < 5.5 && l > 0) { l -= .005; c = hexOf(h, sat, Math.max(l, 0)); }
+    return (dk[fill] = c);
+  }
+  const tint = (fill, k = .62) => (/^#[0-9a-f]{6}$/i.test(fill) ? '#' + rgbOf(fill).map(v => Math.round(v + (255 - v) * k).toString(16).padStart(2, '0')).join('').toUpperCase() : '#E8ECF1');
+  const glanceVars = (fill, pale) => `--sf:${fill};--sd:${darker(fill)};--st:${pale || tint(fill)}`;
+  // the marks come from the shared class Progress page (window.AwsajProgress, contract in lessons/player/progress_api.js);
+  // nothing is stored here. The class whose marks show: the open class, else the first class, else none.
+  const NOAP = { classes: () => [], current: () => null, isTaught: () => false, mark: () => Promise.resolve(false), startGrade: () => null, setStartGrade: () => Promise.resolve(false) };
+  const AP = () => window.AwsajProgress || NOAP;
+  const shownClass = () => { const L = AP().classes() || [], c = AP().current(); return L.find(x => x.id === c) || L[0] || null; };
+  const taught = key => { const c = shownClass(); return !!(c && key && AP().isTaught(c.id, key)); };
+  // "Mark as taught" and "Open lesson" in a lesson's pop-up. o: {key: the lesson's folder slug ('' = not built), open: html}.
+  // Mark as taught asks "Taught for which class?" (tick one or more, Save); with no class it says where to set one up.
+  function markBox(host, o) {
+    const draw = (step, msg) => {
+      const P = AP(), L = P.classes() || [], cur = shownClass(), on = L.filter(c => o.key && P.isTaught(c.id, o.key)), mine = !!(cur && on.includes(cur));
+      host.dataset.markStep = step;
+      if (step === 'ask') host.innerHTML = `<p class="gb-q">Taught for which class?</p><div class="gb-cl" role="group" aria-label="Taught for which class?">` +
+        L.map(c => `<label><input type="checkbox" value="${esc(c.id)}"${(on.length ? on.includes(c) : cur && c.id === cur.id) ? ' checked' : ''}><span>${esc(c.name)}</span>${cur && c.id === cur.id ? '<small>open now</small>' : ''}</label>`).join('') +
+        `</div><div class="gb-bt"><button type="button" class="gb-sv" data-mark-save>Save</button><button type="button" class="gb-op" data-mark-back>Cancel</button></div>` +
+        `<p class="gb-fine">Tick one or more. Each class's Progress page shows it too.${on.length ? ' Untick a class to undo.' : ''}</p>`;
+      else if (step === 'none') host.innerHTML = `<p class="gb-setup" role="status">Set up a class on the Progress page to mark lessons taught.</p><div class="gb-bt">${typeof AP().pageUrl === 'function' ? `<a class="ll-b gb-sv" href="${esc(AP().pageUrl())}" data-progress-page>Open the Progress page</a>` : ''}<button type="button" class="gb-op" data-mark-back>OK</button></div>`;
+      else host.innerHTML = `<div class="gb-bt">` + (o.key ? `<button type="button" class="gb-mk${mine ? ' on' : ''}" data-mark aria-pressed="${mine}" aria-label="${mine ? 'Taught. Tap to undo or change the class' : 'Mark as taught'}">${mine ? 'Taught ✓' : 'Mark as taught'}</button>` : '') + (o.open || '') + `</div>` +
+        (msg || on.length ? `<p class="gb-fine" role="status">${esc(msg || 'Taught for ' + on.map(c => c.name).join(', ') + '. Tap “' + (mine ? 'Taught ✓' : 'Mark as taught') + '” to undo or change the class.')}</p>` : '');
+    };
+    host.onclick = e => {
+      const t = e.target.closest ? e.target.closest('[data-mark],[data-mark-save],[data-mark-back]') : null; if (!t || !host.contains(t)) return;
+      e.preventDefault(); e.stopPropagation();          // the box is drawn again: the tapped button leaves the page, and the pop-up must stay
+      const focus = sel => { const f = host.querySelector(sel); if (f) f.focus({ preventScroll: true }); };
+      if (t.hasAttribute('data-mark')) { const n = (AP().classes() || []).length; draw(n ? 'ask' : 'none'); focus(n ? 'input' : '[data-mark-back]'); return; }
+      if (t.hasAttribute('data-mark-back')) { draw('main'); focus('[data-mark],a'); return; }
+      const P = AP(), jobs = [...host.querySelectorAll('.gb-cl input')].filter(i => i.checked !== !!P.isTaught(i.value, o.key)).map(i => P.mark(i.value, o.key, i.checked));
+      t.disabled = true;
+      Promise.all(jobs).then(() => { draw('main'); focus('[data-mark],a'); }, () => { draw('main', 'Could not save. Please try again.'); focus('[data-mark],a'); });
+    };
+    draw('main');
+  }
+  // a test (strand assessment, rung Pre / Post) is only ticked "given" for the open class (Progress page store: isGiven / give;
+  // keys strand:<strand>, pre:<strand>:<grade>, post:<strand>:<grade>). A store without them: no tick, no button.
+  // (Tim, 13 Dec, v4) also postb:<strand>:<grade> (After B) and quiz:<strand>:<grade>:<week> (the review-day weekly quiz)
+  const giveKey = (strand, a) => { const x = String(a).split(':'), w = x.shift(); return w === 'strand' ? 'strand:' + strand : w + ':' + strand + ':' + x.join(':'); };
+  const given = key => { const c = shownClass(), P = AP(); let v = false; try { v = !!(c && typeof P.isGiven === 'function' && P.isGiven(c.id, key)); } catch (e) { } return v; };
+  // "Mark as given" (v4: like "Mark as taught"): "Given for which instructional group?", tick one or more, Save
+  function giveBox(host, key, label) {
+    const draw = (step, msg) => { const c = shownClass(), P = AP(), L = P.classes() || [], ok = typeof P.give === 'function';
+      const on = ok ? L.filter(x => { try { return P.isGiven(x.id, key); } catch (e) { return false; } }) : [], mine = !!(c && on.some(x => x.id === c.id));
+      host.dataset.giveStep = step;
+      if (!c || !ok) { host.innerHTML = ''; return; }
+      if (step === 'ask') host.innerHTML = (label ? `<p class="gb-lab">${esc(label)}</p>` : '') + `<p class="gb-q">Given for which instructional group?</p><div class="gb-cl" role="group" aria-label="Given for which instructional group?">` +
+        L.map(x => `<label><input type="checkbox" value="${esc(x.id)}"${(on.length ? on.some(y => y.id === x.id) : x.id === c.id) ? ' checked' : ''}><span>${esc(x.name)}</span>${x.id === c.id ? '<small>open now</small>' : ''}</label>`).join('') +
+        `</div><div class="gb-bt"><button type="button" class="gb-sv" data-give-save>Save</button><button type="button" class="gb-op" data-give-back>Cancel</button></div>` +
+        `<p class="gb-fine">Tick one or more. Each instructional group's Progress page shows it too.${on.length ? ' Untick a group to undo.' : ''}</p>`;
+      else host.innerHTML = (label ? `<p class="gb-lab">${esc(label)}</p>` : '') + `<div class="gb-bt"><button type="button" class="gb-mk${mine ? ' on' : ''}" data-give aria-pressed="${mine}">${mine ? 'Given ✓' : 'Mark as given'}</button></div>` +
+        `<p class="gb-fine" role="status">${esc(msg || (on.length ? 'Given for ' + on.map(x => x.name).join(', ') + '. Only a tick: no dates and no scores are kept.' : 'Only a tick: no names, no dates and no scores are kept.'))}</p>`; };
+    host.onclick = e => { const t = e.target.closest ? e.target.closest('[data-give],[data-give-save],[data-give-back]') : null; if (!t || !host.contains(t)) return; e.preventDefault(); e.stopPropagation();
+      const focus = sel => { const f = host.querySelector(sel); if (f) f.focus({ preventScroll: true }); };
+      if (t.hasAttribute('data-give')) { draw('ask'); focus('input'); return; }
+      if (t.hasAttribute('data-give-back')) { draw('main'); focus('[data-give]'); return; }
+      const P = AP(), jobs = [...host.querySelectorAll('.gb-cl input')].filter(i => i.checked !== !!P.isGiven(i.value, key)).map(i => P.give(i.value, key, i.checked));
+      t.disabled = true;
+      Promise.all(jobs).then(() => { draw('main'); focus('[data-give]'); }, () => { draw('main', 'Could not save. Please try again.'); focus('[data-give]'); }); };
+    draw('main');
+  }
+  // ---- "Starting at" (Tim, 13 Dec, option A; mockups: handoff L8 startgrade): where this class starts in this strand.
+  // The start is the store's (AwsajProgress.startGrade(classId, strandId), strandId = the strand's slug; a store without
+  // the function = no start). Grades before the start (in PK, K, G1 ... G5) fold into one dashed line in the panel and one
+  // above the grade cards; "Show" brings them back faded. Whether they are shown is a view state (el.__sgPeek): never saved.
+  const ORDER = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
+  const startOf = strand => { const c = shownClass(), P = AP(); let g = null; try { g = c && typeof P.startGrade === 'function' ? P.startGrade(c.id, strand) : null; } catch (e) { } return ORDER.includes(g) ? g : null; };
+  const listAnd = a => (a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]);
+  const rungsOf = el => [...el.querySelectorAll('.pw-ladder .pw-rung')].map(x => x.dataset.grade);
+  const belowOf = (el, start) => (start ? rungsOf(el).filter(g => ORDER.indexOf(g) < ORDER.indexOf(start)) : []);
+  // m: a strand panel ([data-pw-glance]); its ladder is next to it, in the same mount element
+  function sgApply(m) {
+    const chip = m.querySelector('[data-sg-chip]'), el = m.parentElement; if (!chip || !el) return;
+    const c = shownClass(), start = startOf(m.dataset.pwGlance), below = belowOf(el, start), key = (c ? c.id : '') + '|' + (start || '');
+    if (el.__sgKey !== key) { el.__sgKey = key; let st = null; try { st = /^#step-/.test(location.hash) ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null; } catch (e) { }
+      const li = st && el.contains(st) && el.__sgSeen !== st.id ? st.closest('.pw-rung') : null; el.__sgPeek = !!(li && below.includes(li.dataset.grade)); if (el.__sgPeek) el.__sgSeen = st.id; }   // the page's #step- address, once: a step below the start keeps its grade in view (the store may answer late)
+    const peek = !!(el.__sgPeek && below.length);
+    chip.dataset.sgChip = start || '';
+    chip.querySelector('[data-sg-label]').innerHTML = start ? `Starting at <b>${esc(GNAME[start])}</b>` : 'Starting at: <b>all grades</b>';
+    el.querySelectorAll('.pwg-row[data-glance-row], .pw-ladder .pw-rung').forEach(r => { const off = below.includes(r.dataset.glanceRow || r.dataset.grade);
+      r.classList.toggle('sg-off', off && !peek); r.classList.toggle('sg-peek', off && peek); });
+    const names = listAnd(below.map(g => GNAME[g] || g));
+    el.querySelectorAll('[data-sg-fold]').forEach(f => { f.hidden = !below.length; f.dataset.sgFold = peek ? 'shown' : 'hidden';
+      if (!below.length) { f.innerHTML = ''; return; }
+      if (!f.firstChild) f.innerHTML = `${ic('eyeoff', 18)}<span data-sg-text></span><button type="button" data-sg-toggle aria-expanded="false">Show</button>`;
+      f.querySelector('[data-sg-text]').innerHTML = below.length ? `<b>${esc(names)}</b> ` + (peek ? `shown faded: below this group's start (${esc(GNAME[start])})` : `hidden (starting at ${esc(GNAME[start])})`) : '';
+      const b = f.querySelector('[data-sg-toggle]'); b.textContent = peek ? 'Hide' : 'Show'; b.setAttribute('aria-expanded', String(peek));
+      b.setAttribute('aria-label', (peek ? 'Hide ' : 'Show ') + names); });
+  }
+  // a step in a folded grade (a "Builds on" link, a #step- address): open the fold
+  function sgReveal(el, st) { const li = st && el.contains(st) ? st.closest('.pw-rung.sg-off') : null; if (!li) return; el.__sgPeek = true; el.__sgSeen = st.id; paint(el); }
+  const sgFold = cls => `<div class="sg-fold${cls ? ' ' + cls : ''}" data-sg-fold="hidden" hidden></div>`;   // sgApply() fills it when grades are folded
+  // the picker under the chip: "Where does this group start?" One tap saves it for the open class, in this strand only
+  function sgPicker(el, chip) {
+    const m = chip.closest('[data-pw-glance]'), strand = m.dataset.pwGlance, c = shownClass(), P = AP(), start = startOf(strand), rungs = rungsOf(el);
+    const hint = t => `<p class="sg-hint" role="status">${ic('info', 18)}<span>${t}</span></p>`;
+    const opt = (g, on, note, off) => `<li${g === 'PK' ? ' class="sep"' : ''}><button type="button" role="radio" aria-checked="${on}" data-sg-pick="${g}"${off ? ' disabled' : ''}><i></i><span>${g ? GNAME[g] : 'All grades'}</span>${note ? `<small>${note}</small>` : ''}</button></li>`;
+    const html = `<h3>Where does this group start?</h3>` + (!c ? hint('Set up a class on the Progress page to choose a starting grade. Until then every grade shows.')
+      : typeof P.setStartGrade !== 'function' ? hint('A starting grade cannot be saved here yet. Until then every grade shows.')
+      : `<p class="sg-for">${esc(c.name)} · this strand only</p><ul role="radiogroup" aria-label="Where does this group start?">` +
+        opt('', !start, 'nothing hidden') + ORDER.map(g => opt(g, g === start, rungs.includes(g) ? (g === start ? 'start here' : '') : 'no lessons in this strand', !rungs.includes(g) && g !== start)).join('') + `</ul>` +
+        hint('<b>Use the strand assessment to choose.</b> Grades below the start are folded away, never deleted. Change it any time.') + '<p class="sg-err" role="alert" hidden></p>');
+    openPop(chip, html, 'sg-pop', 'Starting at');
+    const me = pop, R = () => [...me.querySelectorAll('[data-sg-pick]:not(:disabled)')];
+    me.style.setProperty('--sg-t', getComputedStyle(m).getPropertyValue('--st') || '#FFF1C9');
+    const f0 = me.querySelector('[aria-checked="true"]:not(:disabled)') || R()[0]; if (f0) f0.focus({ preventScroll: true });
+    me.addEventListener('keydown', e => { const d = /^Arrow(Down|Right)$/.test(e.key) ? 1 : /^Arrow(Up|Left)$/.test(e.key) ? -1 : 0, L = R(), i = L.indexOf(document.activeElement);
+      if (d && L.length) { e.preventDefault(); L[(i + d + L.length) % L.length].focus(); } });
+    me.addEventListener('click', e => { const b = e.target.closest('[data-sg-pick]'); if (!b || b.disabled) return;
+      const g = b.dataset.sgPick || null, all = R(), err = me.querySelector('.sg-err'); all.forEach(x => { x.disabled = true; });
+      Promise.resolve().then(() => P.setStartGrade(c.id, strand, g)).then(() => { if (pop === me) closePop(); paint(document); if (chip.isConnected) chip.focus({ preventScroll: true }); },
+        () => { all.forEach(x => { x.disabled = false; }); if (err) { err.hidden = false; err.textContent = 'Could not save. Please try again.'; } }); });
+  }
+  // paint the marks on every strand panel on the page (the blocks carry their lesson key: data-lk)
+  function paint(root) {
+    (root || document).querySelectorAll('[data-pw-glance]').forEach(m => {
+      const c = shownClass(), chip = m.querySelector('[data-gb-class]');
+      if (chip) { chip.hidden = !c; chip.lastChild.textContent = c ? c.name : ''; chip.dataset.gbClass = c ? c.id : ''; }
+      sgApply(m);
+      m.querySelectorAll('.gb-c[data-al]:not(.gb-qz)').forEach(b => { const on = taught(b.dataset.lk); b.classList.toggle('done', on); b.setAttribute('aria-label', b.dataset.al + (on ? ', taught' : '')); });
+      // an assessment end (Placement check, Before, After A, After B): a green check badge when given; a quiz cell: filled when given
+      const isG = b => String(b.dataset.giveKeys || giveKey(m.dataset.pwGlance, b.dataset.glanceAssess)).split(' ').every(given);
+      m.querySelectorAll('.gb-as[data-glance-assess]').forEach(b => { const on = isG(b);
+        if (!b.dataset.al) b.dataset.al = b.getAttribute('aria-label') || '';
+        b.classList.toggle('given', on); b.setAttribute('aria-label', b.dataset.al + (on ? ', given' : '')); });
+      m.querySelectorAll('.gb-qz[data-glance-assess]').forEach(b => { const on = isG(b); b.classList.toggle('done', on); b.setAttribute('aria-label', b.dataset.qal + (on ? ', given' : '')); });
+      m.querySelectorAll('[data-glance-row]').forEach(r => { const B = [...r.querySelectorAll('.gb-c:not(.gb-qz)')], n = B.filter(b => b.classList.contains('done')).length, g = r.querySelector('[data-glance-rung]');
+        const A = [...r.querySelectorAll('.gb-as[data-glance-assess]:not(.k-postb), .gb-qz[data-glance-assess]')], ng = A.filter(b => b.classList.contains('given') || b.classList.contains('done')).length;
+        const t = B.length ? n + ' of ' + B.length + ' taught' : 'no lessons', sm = r.querySelector('[data-gb-count]'), sg = r.querySelector('[data-gb-given]'); if (sm) sm.textContent = t;
+        if (sg) sg.textContent = A.length ? ng + ' of ' + A.length + ' given' : '';
+        if (g) g.setAttribute('aria-label', g.dataset.al + ', ' + t + (A.length ? ', ' + ng + ' of ' + A.length + ' assessments given' : '')); });
+    });
+  }
+  window.addEventListener('awsaj-progress-change', () => paint(document));
 
   // ---- data shared by every ladder on the page
   const cache = {};
@@ -68,6 +220,18 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       `<p class="pwl-pn">${c.src ? `The same resources as this lesson's paperclip in the grade level Weekly Pacing (${esc(c.src)}). ` : ''}The lesson itself (Slides, Sheet, Print, extra practice) is on the row.</p></div>`;
   }
 
+  // ---- place a pop-up under its button (above it when there is no room below and room above, under a sticky top bar).
+  // Shared with the home app's at-a-glance pop-ups (index.html, MaGlancePop). The page may be zoomed (the A- / A+ text size
+  // zooms the page) or offset, so the box is placed by measuring where it really shows.
+  function place(pop, b) {
+    const r = b.getBoundingClientRect(), VW = Math.min(window.innerWidth, document.documentElement.getBoundingClientRect().width || window.innerWidth), VH = window.innerHeight;
+    const top0 = [document.getElementById('maTop'), document.querySelector('.pw-switch')].reduce((m, x) => (x && /sticky|fixed/.test(getComputedStyle(x).position) ? Math.max(m, x.getBoundingClientRect().bottom + 6) : m), 8);
+    pop.style.left = '0px'; pop.style.top = '0px'; const a = pop.getBoundingClientRect();
+    pop.style.left = '100px'; pop.style.top = '100px'; const c = pop.getBoundingClientRect();
+    const zx = (c.left - a.left) / 100 || 1, zy = (c.top - a.top) / 100 || 1, W = a.width, H = a.height;
+    const x = Math.max(8, Math.min(r.left, VW - W - 8)), below = r.bottom + 6, y = below + H > VH - 8 && r.top - H - 6 >= top0 ? r.top - H - 6 : below;
+    pop.style.left = (x - a.left) / zx + 'px'; pop.style.top = (y - a.top) / zy + 'px';
+  }
   // ---- one pop-up at a time, anchored to its button
   let pop = null, popBtn = null;
   function closePop() { if (window.AwsajWs) window.AwsajWs.hide(); if (pop) { pop.remove(); pop = null; } if (popBtn) { popBtn.setAttribute('aria-expanded', 'false'); const b = popBtn; popBtn = null; return b; } return null; }
@@ -75,10 +239,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     closePop();
     pop = document.createElement('div'); pop.className = 'pwl-pop' + (cls ? ' ' + cls : ''); pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', label);
     pop.innerHTML = html; document.body.appendChild(pop);
-    const r = b.getBoundingClientRect(), W = pop.offsetWidth, sx = window.scrollX || 0, sy = window.scrollY || 0, VW = document.documentElement.clientWidth;
-    pop.style.left = Math.max(8 + sx, Math.min(r.right + sx - W, sx + VW - W - 8)) + 'px';
-    const below = r.bottom + 6, H = pop.offsetHeight, VH = window.innerHeight;
-    pop.style.top = (below + H > VH - 8 && r.top - H - 6 > 8 ? r.top - H - 6 + sy : below + sy) + 'px';
+    place(pop, b);
     popBtn = b; b.setAttribute('aria-expanded', 'true');
     const x = pop.querySelector('[data-pop-close]'); if (x) x.focus({ preventScroll: true });
   }
@@ -90,7 +251,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       if (e.target.closest && e.target.closest('[data-pop-close]')) { const b = closePop(); if (b) b.focus(); return; }
       if (!pop.contains(e.target) && !(popBtn && popBtn.contains(e.target))) closePop();
     });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape' && pop) { const b = closePop(); if (b) b.focus(); } });
+    // Escape closes only the pop-up (in the home app it would also leave the page): caught first, then stopped
+    window.addEventListener('keydown', e => { if (e.key === 'Escape' && pop) { e.stopPropagation(); const b = closePop(); if (b) b.focus(); } }, true);
   }
 
   // ---- Parts on the strand pages (Tim, round 2): a link to the home app's full Parts dialog for the lesson
@@ -106,7 +268,10 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const links = (lab, l) => (l && l.length ? `<small class="pwl-bo">${lab} ${l.map(x => `<a href="${esc(href(x))}">${esc(x.title)}${x.strand !== s.id ? ` (${esc(sname(x.strand))})` : ''}</a>`).join(', ')}</small>` : '');
     const full = store.get('awsajPathway:view', 'crit') === 'full';
     const isC = st => !!(st.critical || st.connection);
-    const nX = s.rungs.reduce((a, r) => a + r.steps.filter(t => t.connection).length, 0), nC = s.rungs.reduce((a, r) => a + r.steps.filter(t => t.critical).length, 0), nA = s.rungs.reduce((a, r) => a + r.steps.length, 0);
+    // a grade's lessons in chain order ({st: its step, id: the lesson}); crit: the Critical path view's lessons only
+    const lessonsOf = (r, crit) => { const out = []; r.steps.forEach(st => { if (crit && !isC(st)) return; (st.lessons.length ? st.lessons : [st.step]).forEach(id => out.push({ st, id })); }); return out; };
+    const allOf = crit => s.rungs.reduce((a, r) => a.concat(lessonsOf(r, crit)), []);
+    const nLP = allOf(true).length, nLA = allOf(false).length, nLC = allOf(false).filter(x => x.st.critical).length;
     const nLes = (r, crit) => r.steps.filter(st => !crit || isC(st)).reduce((a, st) => a + Math.max(1, st.lessons.length), 0);
     const cnt = (r, w) => `<span class="pwl-nc">${plural(nLes(r, true), w)}</span><span class="pwl-nf">${plural(nLes(r, false), w)}</span>`;
     // a lesson row: the grade level row (MA_ROW_BTNS in index.html) plus Parts and the paperclip
@@ -134,40 +299,156 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     };
     const step = (st, r) => `<div id="step-${esc(st.step)}" class="pw-step ${esc(st.kind)}${isC(st) ? ' crit' : ''}" data-step="${st.level}" data-kind="${esc(st.kind)}" data-critical="${st.critical ? 1 : st.connection ? 2 : 0}">${st.lessons.length ? st.lessons.map(id => row(st, id, r)).join('') : row(st, st.step, r)}</div>`;
     const stepBox = (num, kind, when, what, html) => `<div class="as-step as-${kind}"><div class="as-when"><span class="as-num">${num}</span>${esc(when)}</div>${what ? `<div class="as-what">${esc(what)}</div>` : ''}<div class="as-btns">${html || '<span class="as-none">coming</span>'}</div></div>`;
-    // 1 Before the unit: the strand assessment, Form A and Form B alternating from unit to unit
+    // the rebuilt assessments (Tim, 13 Dec; mockups handoff/mockups/assess-wiring 5-7, decisions 5a/5b v4): the placement check once
+    // per strand; on each grade the step check Before (first day), a weekly quiz on each review day, After A (last day) and
+    // After B (only for students who missed After A). Fractions at Grades 4 and 5 also has the Decimals and Percents check.
+    const W = (ctx.AT && ctx.AT.W) || {};
+    const checksOf = r => (A && A.stepChecks ? A.stepChecks(T, s.id, r.grade) : []);
+    const quizzesOf = r => (A && A.pathQuizzes ? A.pathQuizzes(W, s.id, r.grade) : []);
+    const keysOf = (r, w) => { const C = checksOf(r); return (C.length ? C : [{ slug: s.id }]).map(c => w + ':' + c.slug + ':' + r.grade).join(' '); };
+    // every paper: the paper, Slides, Key, Key slides, Print (mockup 6)
+    const paperBtns = (label, paper, key) => (paper && A ? A.btn(label, paper) + A.keys([['Key', key]]) + A.printBtn('Print', paper) : '<span class="as-none">not built yet</span>');
+    const EXIT = `<p class="pwl-exit" data-exit-bar><b>Exit:</b> 80% overall <u>and</u> every key skill passed (1 of 2 right)</p>`;
+    const qWeeks = r => { const Q = quizzesOf(r); return Q.length ? `<div class="as-btns pwl-qw">${Q.map(q => `<button type="button" class="as-b as-q" data-glance-pop data-glance-assess="quiz:${r.grade}:${q.week}" aria-haspopup="dialog" aria-expanded="false" aria-label="Weekly quiz, week ${q.week}">Week ${q.week}</button>`).join('')}</div>` : '<div class="as-btns"><span class="as-none">not built yet</span></div>'; };
+    // 1 Once per strand: the placement check (Form A or Form B)
     const sf = A && A.pick ? A.pick(A.strandTest(T, s.id)) : {};
-    const sHtml = A && A.strandStep ? A.strandStep(T, s.id).html : '';
-    const before = `<section class="ll-wk pwl-wk pwl-strand" data-before="${esc(s.id)}"><div class="rail"><b class="mono pwl-mk">Start</b><small>Before each unit</small></div><div class="ll-items">` +
-      `<div class="ll-ub pwl-before pwl-strand" data-strand-test="${esc(s.id)}"><div class="k">Strand assessment · ${esc(s.name)}</div>` +
-      `<div class="as-strip">${stepBox(1, 'strand', 'Before the unit', 'Strand assessment: ' + s.name, sHtml)}</div>` +
-      `<p class="n">Alternate the forms from unit to unit: Form A before one unit, Form B before the next. The result tells you which grade below each student starts at.</p></div></div></section>`;
+    const sHtml = sf.A || sf.B ? A.btn('Form A', sf.A, 'as-v') + A.btn('Form B', sf.B, 'as-v') + A.keys([['Form A key', sf.AKey], ['Form B key', sf.BKey]]) : '';
+    const before = `<section class="ll-wk pwl-wk pwl-strand" data-before="${esc(s.id)}"><div class="rail"><b class="mono pwl-mk">Start</b><small>Once per strand</small></div><div class="ll-items">` +
+      `<div class="ll-ub pwl-before pwl-strand" data-strand-test="${esc(s.id)}"><div class="k">Placement check · ${esc(s.name)}</div>` +
+      `<div class="as-strip">${stepBox(1, 'strand', 'Once per strand, at the start', 'Placement check: ' + s.name, sHtml)}</div>` +
+      `<p class="n">Give it once, before the first lesson of this strand: Form A or Form B. The result tells you the grade where each student starts.</p></div>${sgFold('sg-lad')}</div></section>`;
     // one card per grade: First day (rung pre-assessment), the lessons, Last day · STOP (rung post-assessment)
     const nR = s.rungs.length;
     const card = (r, i) => {
-      const rt = A && A.rungTests ? A.rungTests(T, s.id, r.grade, s.name) : [], f = A && A.pick ? A.pick(rt) : {};
-      const pp = A && A.prePostSteps ? A.prePostSteps(rt, 'Rung') : [{}, {}];
+      const C = checksOf(r), two = C.length > 1, c0 = C[0] || {}, gname = GNAME[r.grade] || r.grade, Q = quizzesOf(r);
       const ut = A && A.unitIds ? A.unitIds(T, s.id, r.grade).map(id => A.unitTests(T, id, 'Standard')[0]).filter(Boolean) : [];
-      const ck = A && A.ckBtn ? A.ckBtn('rung:' + s.id + ':' + r.grade, [{ label: 'Strand assessment', when: 'Before the unit (Form A or Form B)', href: sf.A || sf.B, kind: 'strand' },
-        { label: 'Rung pre-assessment', when: 'First day', href: f.pre, kind: 'unit' }, { label: 'Rung post-assessment', when: 'Last day', href: f.post, kind: 'stop' }]) : '';
+      const ck = A && A.ckBtn ? A.ckBtn('rung:' + s.id + ':' + r.grade, [{ label: 'Step check: Before', when: 'First day', href: c0.before, kind: 'unit' },
+        { label: 'Weekly quizzes', when: 'Review day, each week', href: (Q[0] || {}).paper, kind: 'quiz' },
+        { label: 'Step check: After A', when: 'Last day', href: c0.afterA, kind: 'stop' }, { label: 'Step check: After B', when: 'Only for students who missed After A', href: c0.afterB, kind: 'stop' }]) : '';
       const more = ut.length && A ? `<details class="as-more" data-more-tests="${r.grade}"><summary>More assessments: grade level rung assessments (${ut.length})</summary>` +
         ut.map(u => { const g = A.pick(u.links); return `<div class="as-mrow"><b>${esc(u.unit)}${u.name ? ' · ' + esc(u.name) : ''}</b>${A.btn('Pre-assessment', g.pre)}${A.btn('Post-assessment', g.post)}${A.keys([['Pre-assessment key', g.preKey], ['Post-assessment key', g.postKey]])}</div>`; }).join('') + '</details>' : '';
       const crit = r.steps.filter(x => x.critical).length, conn = r.steps.filter(x => x.connection).length;
+      const cell = (kind, when, what, html) => `<div class="as-step as-${kind}"><div class="as-when">${esc(when)}</div><div class="as-what">${esc(what)}</div><div class="as-btns">${html}</div></div>`;
+      // two step checks (mockup 7): Part 1 and Part 2, each with Before, After A and After B in teaching order
+      const top = two ? C.map((c, k) => `<p class="pwl-part" data-step-part="${esc(c.slug)}">Part ${k + 1}: ${esc(c.name)}</p><div class="as-strip pwl-3" data-rung-tests="${r.grade}" data-step-checks="${esc(c.slug)}">` +
+          cell('unit', 'First day', 'Before', paperBtns('Before', c.before, c.beforeKey)) + cell('stop', 'Last day · STOP', 'After A', paperBtns('After A', c.afterA, c.afterAKey)) +
+          cell('stop pwl-b', 'Only if missed', 'Redo missed key skills, then After B', paperBtns('After B', c.afterB, c.afterBKey)) + '</div>').join('') + EXIT
+        : `<div class="as-strip" data-rung-tests="${r.grade}">${stepBox(1, 'unit', 'First day', 'Step check: Before', paperBtns('Before', c0.before, c0.beforeKey))}</div>`;
+      const review = `<div class="ll-ub pwl-review" data-review-quizzes="${r.grade}"><div class="as-strip"><div class="as-step as-quiz"><div class="as-when"><span class="as-num">2</span>Review day · each week</div><div class="as-what">Pathway quiz: the week's new lessons</div>${qWeeks(r)}</div></div>` +
+        `<p class="n">${Q.length ? 'Tap a week to open its quiz, Key, Slides and Print.' : 'The weekly quizzes of this grade are not built yet.'}</p></div>`;
+      const stop = two ? `<div class="ll-ue pwl-g${r.grade}" data-rung-stop="${r.grade}"><div class="as-strip"><div class="as-step as-stop pwl-slim"><div class="as-when">Last day · STOP</div><div class="as-what">End of ${esc(gname)}. Give After A for the part you just finished (at the top of this grade).</div></div></div></div>`
+        : `<div class="ll-ue pwl-g${r.grade}" data-rung-stop="${r.grade}"><div class="as-strip">${stepBox(3, 'stop', 'Last day · STOP', 'End of ' + gname + (r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ': ' + r.name : '') + '. Step check: After A', paperBtns('After A', c0.afterA, c0.afterAKey))}</div>` +
+          EXIT + `<div class="pwl-afterb" data-after-b="${r.grade}"><div class="k">Only for students who missed</div><div class="as-what">Redo the missed key skills, then After B</div><div class="as-btns">${paperBtns('After B', c0.afterB, c0.afterBKey)}</div></div></div>`;
       return `<section class="ll-wk pwl-wk pw-rung pwl-g${r.grade}" data-grade="${r.grade}" data-rung="${r.grade}" data-open="0"><div class="rail"><b class="mono pwl-mk">${esc(GSHORT(r.grade))}</b><small>${cnt(r, 'lesson')}</small></div><div class="ll-items">` +
         `<div class="ll-ub pwl-card pwl-g${r.grade}" data-rung-card="${r.grade}"><div class="k"><span>Grade rung ${i + 1} of ${nR} · First day to Last day</span>${ck}</div>` +
-        `<button type="button" class="pw-rh" aria-expanded="false" title="Open or close this grade: its lessons"><span class="pwl-h"><span>${esc(GNAME[r.grade] || r.grade)}${r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ':' : ''}</span>${r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ' ' + esc(r.name) : ''}</span><span class="pw-chev">${ic('chevron-down', 24)}</span></button>` +
+        `<button type="button" class="pw-rh" aria-expanded="false" title="Open or close this grade: its lessons"><span class="pwl-h"><span>${esc(gname)}${r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ':' : ''}</span>${r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ' ' + esc(r.name) : ''}</span><span class="pw-chev">${ic('chevron-down', 24)}</span></button>` +
         `<div class="s"><b>${cnt(r, 'lesson')}</b> · ${crit} critical + ${plural(conn, 'connection')} · ${r.steps.length} in the full chain</div>` +
-        `<div class="as-strip" data-rung-tests="${r.grade}">${stepBox(2, 'unit', 'First day', 'Rung pre-assessment', pp[0].html)}</div>${more}</div>` +
+        top + `${more}</div>` +
         `<button type="button" class="pwl-fold" data-open-rung="${r.grade}">${ic('chevrons-up-down', 20)}<span>${cnt(r, 'lesson')} <small>· open to see them, in order</small></span></button>` +
-        `<div class="pw-body"><div class="pw-ls">${r.steps.map(st => step(st, r)).join('')}</div></div>` +
-        `<div class="ll-ue pwl-g${r.grade}" data-rung-stop="${r.grade}"><div class="as-strip">${stepBox(3, 'stop', 'Last day · STOP', 'End of ' + (GNAME[r.grade] || r.grade) + (r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ': ' + r.name : '') + '. Rung post-assessment', pp[1].html)}</div></div>` +
+        `<div class="pw-body"><div class="pw-ls">${r.steps.map(st => step(st, r)).join('')}</div></div>` + review + stop +
         `</div></section>`;
     };
     const when = A && A.WHEN ? `<section class="pw-when" id="pw-when"><h2>${ic('info', 20)} When to give the assessments</h2>
       <p><b>Intervention pathway</b> (this page): ${A.WHEN.intervention.map(esc).join(' ')}</p>
       <p><b>Grade level pathway</b>: ${A.WHEN.grade.map(esc).join(' ')}</p></section>` : '';
-    const ctl = `<div class="pwl-ctl"><div class="pw-views" role="group" aria-label="Which steps"><button type="button" data-view="crit" aria-pressed="${!full}"><b>Critical path</b><span>${nC} power standards + ${nX} connections</span></button><button type="button" data-view="full" aria-pressed="${full}"><b>Full chain</b><span>all ${nA} steps</span></button></div>` +
+    const ctl = `<div class="pwl-ctl"><div class="pw-views" role="group" aria-label="Which steps"><button type="button" data-view="crit" aria-pressed="${!full}"><b>Critical path</b><span>${plural(nLP, 'lesson')} · ${nLC} critical</span></button><button type="button" data-view="full" aria-pressed="${full}"><b>Full chain</b><span>all ${plural(nLA, 'lesson')} · ${nLC} critical</span></button></div>` +
       `<div class="pw-oc" role="group" aria-label="Grades"><button type="button" data-oc="1">${ic('chevrons-up-down', 18)} Open all</button><button type="button" data-oc="0">${ic('chevrons-down-up', 18)} Close all</button></div></div>`;
-    return when + ctl + `<div class="ll-tl pw-ladder">${before}${s.rungs.map(card).join('')}</div>`;
+    // ---- at a glance (Tim, 13 Dec: B2 progress bar; mockups handoff L8 glance3): the strand assessment, then one bar per grade
+    // rung: Pre and Post are its two ends, one numbered block per lesson in chain order between them (a long Full chain
+    // wraps every 20 lessons; Post follows the last lesson). Taught = solid strand colour, not taught = white with an outline
+    // in a darker shade of the strand colour. Gold dot = Critical (a power standard), in the Full chain view only.
+    // Connections are not shown here (they stay in the lesson rows below). The taught marks come from the class Progress
+    // page (window.AwsajProgress); paint() fills them in. Every block, grade and end opens its pop-up on a tap or click.
+    const F = (ctx.AT && ctx.AT.F) || {};
+    const lt = x => (by[x.id] ? US(by[x.id].title) : x.st.title);
+    const keyOf = id => (by[id] ? slugOf(by[id].path) : '');
+    const COL = SC(s.id) || ['#9AA5B4', '#1A1614', '#E8ECF1'], gvars = glanceVars(COL[0], COL[2]);
+    // an assessment end of a bar; label is site HTML (constant words), keys: the Progress keys it stands for (all given = given)
+    const am = (kind, label, full, data, keys) => `<button type="button" class="gb-as k-${kind}" data-glance-pop data-glance-assess="${data}"${keys ? ` data-give-keys="${esc(keys)}"` : ''} aria-haspopup="dialog" aria-expanded="false" aria-label="${esc(full)}">${label}</button>`;
+    // the weekly quiz cells (v4): one more box in the row of lessons, after the last lesson the quiz covers, a black circled Q in place of a number
+    // the quiz goes after the last lesson of the bar that comes, in the full chain, no later than the quiz's own last lesson
+    const quizAfter = (r, L) => { const at = {}, pos = {}; lessonsOf(r, false).forEach((x, n) => { const k = keyOf(x.id) || x.id; if (!(k in pos)) pos[k] = n; });
+      quizzesOf(r).forEach(q => { const qp = Math.max(-1, ...q.lessons.map(l => (l in pos ? pos[l] : -1))); let k = -1;
+        L.forEach((x, n) => { const p0 = pos[keyOf(x.id) || x.id]; if (p0 != null && p0 <= qp) k = n; }); if (qp < 0) k = L.length - 1; (at[k] = at[k] || []).push(q); }); return at; };
+    const qCell = (r, q) => { const al = GSHORT(r.grade) + ' weekly quiz, week ' + q.week + ' (review day)';
+      return `<button type="button" class="pwg-sq gb-c gb-qz" data-glance-pop data-glance-assess="quiz:${r.grade}:${q.week}" data-qal="${esc(al)}" aria-haspopup="dialog" aria-expanded="false" aria-label="${esc(al)}"><i class="gb-qb" aria-hidden="true">Q</i></button>`; };
+    const glance = crit => { const cols = (m => (m <= 24 ? m : 20))(Math.max(1, ...s.rungs.map(r => lessonsOf(r, crit).length + quizzesOf(r).length)));
+      return `<div class="pwg pwg-${crit ? 'crit' : 'full'}" data-glance-view="${crit ? 'crit' : 'full'}" style="--gb-n:${cols}">` +
+      `<div class="pwg-row pwg-start"><span class="pwg-lab">Start</span><div class="gb-srow">${am('strand', 'Placement check<small>Form A or Form B</small>', 'Placement check: ' + s.name + ', once per strand', 'strand')}<small>once per strand, at the start: it shows where each student starts</small></div></div>` + sgFold('') +
+      s.rungs.map(r => { const L = lessonsOf(r, crit), gn = GSHORT(r.grade), gal = (GNAME[r.grade] || r.grade) + ' rung: ' + plural(L.length, 'lesson') + ' and its assessments';
+        return `<div class="pwg-row" data-glance-row="${r.grade}">` +
+          `<button type="button" class="pwg-rung" data-glance-pop data-glance-rung="${r.grade}" aria-haspopup="dialog" aria-expanded="false" data-al="${esc(gal)}" aria-label="${esc(gal)}"><b>${esc(gn)}</b><small data-gb-count>${L.length ? '0 of ' + L.length + ' taught' : 'no lessons'}</small><small data-gb-given></small></button>` +
+          `<div class="gb-line">${am('pre', 'Before', gn + ' step check Before, first day', 'pre:' + r.grade, keysOf(r, 'pre'))}<div class="pwg-ls gb-ls">` +
+          (((QA, k = { c: 0 }) => { const br = () => (k.c++ && (k.c - 1) % cols === 0 ? '<i class="gb-br"></i>' : '');     // a long bar wraps every cols boxes (lessons and quizzes)
+            const qc = q => br() + qCell(r, q);
+            return (L.length ? (QA[-1] || []).map(qc).join('') : '') + L.map((x, n) => { const al = gn + ' lesson ' + (n + 1) + ' of ' + L.length + ': ' + lt(x) + (!crit && x.st.critical ? ', critical, a power standard' : '') + (by[x.id] ? '' : ', not built yet');
+            return br() + `<button type="button" class="pwg-sq gb-c${by[x.id] ? '' : ' nb'}" data-glance-pop data-glance-lesson="${esc(x.id)}" data-glance-step="${esc(x.st.step)}" data-glance-grade="${r.grade}" data-glance-n="${n}" data-lk="${esc(keyOf(x.id))}" aria-haspopup="dialog" aria-expanded="false" data-al="${esc(al)}" aria-label="${esc(al)}">${n + 1}${!crit && x.st.critical ? '<i class="gb-dot" data-critical-dot></i>' : ''}</button>` +
+              (QA[n] || []).map(qc).join(''); }).join(''); })(quizAfter(r, L)) ||
+            '<span class="pwg-none">No critical lessons at this grade</span>') +
+          am('post', 'After A', gn + ' step check After A, last day', 'post:' + r.grade, keysOf(r, 'post')) +
+          am('postb', 'After B<small>if needed</small>', gn + ' step check After B, only for students who missed After A', 'postb:' + r.grade, keysOf(r, 'postb')) + '</div></div></div>'; }).join('') + '</div>'; };
+    const anyNb = allOf(false).some(x => !by[x.id]);
+    const map = `<section class="ll-map pwl-map gb" data-pw-glance="${esc(s.id)}" style="${gvars}"><h2><div>This strand at a glance <span>· one bar per grade, one block per lesson in order, and each assessment where it happens. Tap a block to open it and mark it.</span></div>` +
+      `<span class="sg-chips"><button type="button" class="sg-chip" data-sg-chip="" aria-haspopup="dialog" aria-expanded="false" title="Where this class starts in this strand: grades below it are folded away"><span data-sg-label>Starting at: <b>all grades</b></span>${ic('chevron-down', 16)}</button>` +
+      `<span class="gb-cc" data-gb-class="" hidden title="The class whose taught lessons are shown"><i></i> </span></span></h2>` +
+      glance(true) + glance(false) +
+      `<div class="ll-key gb-key"><span><i class="gb-sw t"></i><b>Taught</b></span><span><i class="gb-sw n"></i><b>Not taught yet</b></span>` +
+      `<span class="pwl-nf"><i class="gb-dot"></i><b>Critical</b> (power standard)</span>` + (anyNb ? `<span><i class="gb-sw nb"></i><b>Not built yet</b></span>` : '') +
+      `<span><i class="gb-sw sa"></i><b>Placement check</b> start of the strand</span><span><i class="gb-sw pr"></i><b>Before</b> step check, first day</span><span><i class="gb-sw po"></i><b>After A</b> step check, last day</span>` +
+      `<span><i class="gb-sw pb"></i><b>After B</b> only for students who missed After A</span><span><i class="gb-sw qz"><i class="gb-qb">Q</i></i><i class="gb-sw qz done"><i class="gb-qb">Q</i></i><b>Weekly quiz</b> on each review day: filled when given</span>` +
+      `<span><i class="gb-sw ok"></i><b>Given</b> for this instructional group</span></div></section>`;
+    // the pop-ups (wire() opens them): {kind: 'lesson'|'rung'|'assess', ...} -> {html, cls, label}
+    const print = (lab, h) => (A && A.printBtn ? A.printBtn(lab, h) : '');
+    const form = (q, lab) => (A && A.formBtn ? A.formBtn(A.formOf(F, q), lab) : '');
+    // a step check of one grade (which: pre = Before, post = After A, postb = After B), every part, with its CCSS codes (filled in by glanceOpen)
+    const WN = { pre: ['Before', 'First day', 'before', 'beforeKey', 'unit'], post: ['After A', 'Last day · STOP', 'afterA', 'afterAKey', 'stop'], postb: ['After B', 'Only for students who missed After A', 'afterB', 'afterBKey', 'stop'] };
+    const rungAs = (r, which, give) => { const C = checksOf(r), w = WN[which] || WN.pre;
+      if (!C.length) return stepBox(which === 'pre' ? 1 : 3, w[4], w[1], 'Step check: ' + w[0], '');
+      return C.map((c, k) => `<div class="as-step as-${w[4]}" data-step-check="${which}:${esc(c.slug)}"><div class="as-when">${esc(w[1])}</div><div class="as-what">Step check: ${esc(w[0])}${C.length > 1 ? ' · Part ' + (k + 1) + ': ' + esc(c.name) : ''}</div>` +
+        (which === 'postb' ? '<p class="gl-note">Only for students who missed After A. They practice the missed key skills first.</p>' : '') +
+        `<p class="gl-ccss" data-ccss-of="${esc(c[w[2]] || '')}"></p><div class="as-btns">${paperBtns(w[0], c[w[2]], c[w[3]])}${c[w[2]] ? form({ type: 'rung', strand: s.name, grade: r.grade }) : ''}</div>` +
+        (give ? `<div class="gb-mark" data-give-box="${esc(which + ':' + c.slug + ':' + r.grade)}"${C.length > 1 ? ` data-give-label="Part ${k + 1}: ${esc(c.name)}"` : ''}></div>` : '') + '</div>').join(''); };
+    const strandAs = () => stepBox(1, 'strand', 'Once per strand, at the start', 'Placement check: ' + s.name, sHtml + print('Print Form A', sf.A) + print('Print Form B', sf.B) +
+      (sf.A || sf.B ? form({ type: 'strand', strand: s.name, which: 'A' }, 'Google Form A') + form({ type: 'strand', strand: s.name, which: 'B' }, 'Google Form B') : ''));
+    const head = (kicker, title) => `<div class="pwl-ph"><div><small>${esc(kicker)}</small><b>${esc(title)}</b></div><button type="button" class="pwl-x" data-pop-close aria-label="Close">×</button></div>`;
+    ctx.glancePop = q => {
+      const view = (store.get('awsajPathway:view', 'crit') === 'full') ? 'full' : 'crit';
+      const r = q.grade ? s.rungs.find(x => x.grade === q.grade) : null;
+      if (q.kind === 'lesson' && r) {
+        const L = lessonsOf(r, view === 'crit'); let n = L.findIndex(x => x.id === q.id && x.st.step === q.step); if (n < 0) n = L.findIndex(x => x.id === q.id); const x = L[n]; if (!x) return null;
+        const l = by[x.id], why = view === 'full' && x.st.critical;      // Critical shows in the Full chain view only
+        return { cls: 'pwl gb-pop pwl-g' + r.grade, label: lt(x), vars: gvars, key: keyOf(x.id),
+          open: l ? `<a class="ll-b gb-open" href="${esc(root + l.path + '#slides&pw=' + encodeURIComponent(s.id))}" target="_blank" rel="noreferrer" title="The lesson slides, with pens, tools and teacher notes" data-lesson="${esc(x.id)}" data-open-lesson="${esc(l.path)}">Open lesson</a>`
+            : `<span class="ll-b ll-off" aria-disabled="true">Not built yet</span>`,
+          html: head(`${GNAME[r.grade] || r.grade} · Lesson ${n + 1} of ${L.length}`, lt(x)) +
+            `<div class="pwl-pb">${why ? '<p class="gb-why" data-critical-line><i class="gb-dot"></i><span><b>Critical:</b> a power standard</span></p>' : ''}<div class="gb-mark" data-mark-box></div></div>` };
+      }
+      if (q.kind === 'rung' && r) {
+        const L = lessonsOf(r, view === 'crit'), i = s.rungs.indexOf(r);
+        return { cls: 'pwl pwl-g' + r.grade, label: (GNAME[r.grade] || r.grade) + ' rung',
+          html: head(`Grade rung ${i + 1} of ${nR} · ${view === 'crit' ? 'Critical path' : 'Full chain'} · ${plural(L.length, 'lesson')}`, (GNAME[r.grade] || r.grade) + (r.name && r.name !== GNAME[r.grade] && r.name !== r.grade ? ': ' + r.name : '')) +
+            `<div class="pwl-pb"><h3>Lessons</h3><ol class="gl-ls" data-glance-rung-lessons="${r.grade}">${L.map((x, n) => `<li><button type="button" class="gl-lt" data-glance-go="lesson" data-id="${esc(x.id)}" data-step="${esc(x.st.step)}" data-grade="${r.grade}"><small>${n + 1}${view === 'full' && x.st.critical ? ' · Critical' : ''}</small>${esc(lt(x))}</button>` +
+              (by[x.id] ? lb(root + by[x.id].path + '#slides&pw=' + encodeURIComponent(s.id), 'play', 'Slides', 'The lesson slides, with pens, tools and teacher notes', 'pri', ` data-open-lesson="${esc(by[x.id].path)}"`) : '<span class="ll-none">Not built yet</span>') + '</li>').join('') || '<li class="ll-none">No critical lessons at this grade</li>'}</ol>` +
+            `<h3>Assessments</h3><div class="as-strip">${rungAs(r, 'pre')}${rungAs(r, 'post')}${rungAs(r, 'postb')}</div>` +
+            `<button type="button" class="gl-go" data-glance-go="rung-open" data-grade="${r.grade}">Show these lessons in the ladder below</button></div>` };
+      }
+      if (q.kind === 'assess') {
+        if (q.which === 'strand') return { cls: 'pwl gl-k-strand pwl-strand', label: 'Placement check',
+          html: head('Once per strand · ' + s.name, 'Placement check') + `<div class="pwl-pb"><div class="as-strip">${strandAs()}</div><div class="gb-mark" data-give-box="${esc(giveKey(s.id, 'strand'))}"></div><p class="gl-note">Give it once, at the start of the strand: Form A or Form B. It shows the grade where each student starts.</p></div>` };
+        if (r && q.which === 'quiz') { const Q = quizzesOf(r).find(x => String(x.week) === String(q.n));
+          return { cls: 'pwl gl-k-quiz pwl-g' + r.grade, label: 'Weekly quiz, week ' + q.n,
+            html: head((GNAME[r.grade] || r.grade) + ' · Review day · week ' + q.n, 'Weekly quiz · Week ' + q.n) + `<div class="pwl-pb"><div class="as-strip"><div class="as-step as-quiz"><div class="as-when"><i class="gb-qb" aria-hidden="true">Q</i> Review day</div>` +
+              `<div class="as-what">${Q ? esc(Q.sub || 'Pathway quiz') + (Q.questions ? ' · ' + plural(Q.questions, 'question') : '') : 'Pathway quiz'}</div>` +
+              (Q && Q.ccss.length ? `<p class="gl-ccss">CCSS <b>${Q.ccss.map(esc).join(' · ')}</b></p>` : '') + `<div class="as-btns">${paperBtns('Quiz', Q && Q.paper, Q && Q.key)}</div></div></div>` +
+              `<div class="gb-mark" data-give-box="${esc(giveKey(s.id, 'quiz:' + r.grade + ':' + q.n))}"></div></div>` }; }
+        if (r) { const w = WN[q.which] || WN.pre;
+          return { cls: 'pwl gl-k-' + q.which + ' pwl-g' + r.grade, label: 'Step check: ' + w[0],
+          html: head((GNAME[r.grade] || r.grade) + ' · step check · ' + (q.which === 'pre' ? 'first day' : q.which === 'post' ? 'after the last lesson' : 'only if needed'), 'Step check: ' + w[0]) +
+            `<div class="pwl-pb"><div class="as-strip">${rungAs(r, q.which, true)}</div><button type="button" class="gl-go" data-glance-go="rung" data-grade="${r.grade}">The ${esc(GSHORT(r.grade))} rung: its lessons and assessments</button></div>` }; }
+      }
+      return null;
+    };
+    return when + ctl + map + `<div class="ll-tl pw-ladder">${before}${s.rungs.map(card).join('')}</div>`;
   }
 
   // ---- the events of one ladder (el holds it)
@@ -187,18 +468,54 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         el.querySelectorAll('.pw-views [data-view]').forEach(x => x.setAttribute('aria-pressed', String(x === v))); store.set('awsajPathway:view', f ? 'full' : 'crit'); return; }
       const h = e.target.closest('.pw-rh, [data-open-rung]'); if (h) { const li = h.closest('.pw-rung'); setOpen(li, li.dataset.open !== '1'); saveOpen(); return; }
       const oc = e.target.closest('[data-oc]'); if (oc) { el.querySelectorAll('.pw-rung').forEach(li => setOpen(li, oc.dataset.oc === '1')); saveOpen(); return; }
-      const c = e.target.closest('[data-clip]');
-      if (c) { e.preventDefault(); if (popBtn === c) { closePop(); return; } const k = c.dataset.clip, cl = ctx.clips[k];
-        const t = (c.closest('.ll-ls').querySelector('.t b') || {}).textContent || k; openPop(c, clipHtml(cl, t), '', 'Paperclip: ' + t);
-        if (window.AwsajWs) pop.querySelectorAll('[data-ws-lists]').forEach(window.AwsajWs.wire); return; }
-      const pb = e.target.closest('[data-parts]');
-      if (pb && ctx.parts) { e.preventDefault(); const l = Object.values(ctx.by).find(x => x.path === pb.dataset.parts); if (!l) return;
-        closePop(); ctx.parts({ path: l.path, sheet: l.sheet, extra: l.extra, title: US(l.title), kind: 'intervention', grade: pb.dataset.grade }); }
+      const sc = e.target.closest('[data-sg-chip]'); if (sc && el.contains(sc)) { if (popBtn === sc) closePop(); else sgPicker(el, sc); return; }
+      const sf = e.target.closest('[data-sg-toggle]'); if (sf && el.contains(sf)) { el.__sgPeek = !el.__sgPeek; paint(el); return; }
+      const sl = e.target.closest('a[href*="#step-"]'); if (sl && el.contains(sl)) { let st = null; try { st = document.getElementById(decodeURIComponent(sl.getAttribute('href').split('#')[1])); } catch (x) { } sgReveal(el, st); }
+      const g = e.target.closest('[data-glance-pop]');
+      if (g && el.contains(g)) { e.preventDefault(); if (popBtn === g) { closePop(); return; } glanceOpen(g, glanceQ(g)); return; }
+      act(e, null);
     });
+    // the paperclip and Parts, on a lesson row of the ladder or of an at-a-glance pop-up (anchor: the strip button for a pop-up)
+    const act = (e, at) => {
+      const c = e.target.closest('[data-clip]');
+      if (c) { e.preventDefault(); if (popBtn === c) { closePop(); return true; } const k = c.dataset.clip, cl = ctx.clips[k];
+        const t = (c.closest('.ll-ls').querySelector('.t b') || {}).textContent || k; openPop(at || c, clipHtml(cl, t), '', 'Paperclip: ' + t);
+        if (window.AwsajWs) pop.querySelectorAll('[data-ws-lists]').forEach(window.AwsajWs.wire); return true; }
+      const pb = e.target.closest('[data-parts]');
+      if (pb && ctx.parts) { e.preventDefault(); const l = Object.values(ctx.by).find(x => x.path === pb.dataset.parts); if (!l) return true;
+        closePop(); ctx.parts({ path: l.path, sheet: l.sheet, extra: l.extra, title: US(l.title), kind: 'intervention', grade: pb.dataset.grade }); return true; }
+      return false;
+    };
+    // ---- the at-a-glance pop-ups: what a square, grade or marker stands for (ladder() builds them: ctx.glancePop)
+    const glanceQ = b => b.dataset.glanceLesson != null ? { kind: 'lesson', id: b.dataset.glanceLesson, step: b.dataset.glanceStep, grade: b.dataset.glanceGrade }
+      : b.dataset.glanceRung != null ? { kind: 'rung', grade: b.dataset.glanceRung }
+      : { kind: 'assess', which: String(b.dataset.glanceAssess).split(':')[0], grade: String(b.dataset.glanceAssess).split(':')[1], n: String(b.dataset.glanceAssess).split(':')[2] };
+    const shown = sel => [...el.querySelectorAll('.pwg-' + el.dataset.view + ' ' + sel)][0] || null;
+    const glanceOpen = (b, q) => {
+      ctx = el.__pwlCtx || ctx; const P = ctx.glancePop && ctx.glancePop(q); if (!P) return;
+      openPop(b, P.html, 'gl-pop ' + P.cls, P.label);
+      const me = pop, mb = pop.querySelector('[data-mark-box]');
+      if (P.vars) String(P.vars).split(';').forEach(v => { const i = v.indexOf(':'); if (i > 0) pop.style.setProperty(v.slice(0, i), v.slice(i + 1)); });
+      if (mb) markBox(mb, { key: P.key, open: P.open });
+      pop.querySelectorAll('[data-give-box]').forEach(gv => { const k = gv.dataset.giveBox; giveBox(gv, k, gv.dataset.giveLabel || ''); });
+      const AA = window.AwsajAssess; pop.querySelectorAll('[data-ccss-of]').forEach(x => { if (!x.dataset.ccssOf || !AA || !AA.ccssOf) return;
+        AA.ccssOf(x.dataset.ccssOf).then(L => { if (L.length) x.innerHTML = 'CCSS <b>' + L.map(esc).join(' · ') + '</b>'; }); });
+      pop.addEventListener('click', ev => {
+        const go = ev.target.closest('[data-glance-go]');
+        if (go) { ev.preventDefault(); ev.stopPropagation(); const d = go.dataset, k = d.glanceGo;
+          if (k === 'lesson') { const at = shown(`[data-glance-lesson="${CSS.escape(d.id)}"][data-glance-step="${CSS.escape(d.step)}"]`) || b; glanceOpen(at, { kind: 'lesson', id: d.id, step: d.step, grade: d.grade }); }
+          else if (k === 'rung') glanceOpen(shown(`[data-glance-rung="${d.grade}"]`) || b, { kind: 'rung', grade: d.grade });
+          else if (k === 'rung-open') { closePop(); const li = el.querySelector(`.pw-rung[data-grade="${d.grade}"]`); if (li) { sgReveal(el, li); setOpen(li, true); saveOpen(); li.scrollIntoView({ block: 'start' }); } }
+          return; }
+        if (act(ev, b)) ev.stopPropagation();
+        else if (pop === me && ev.target.closest('a[href]')) { /* a link: opens in a new tab, the pop-up stays */ }
+      });
+    };
   }
   // a #step- link opens its grade and shows the step
   function goStep(el) {
     if (!/^#step-/.test(location.hash)) return; const st = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (!st || !el.contains(st)) return;
+    sgReveal(el, st);
     const li = st.closest('.pw-rung'); if (li && li.dataset.open !== '1') { const h = li.querySelector('.pw-rh'); if (h) h.click(); }
     if (!st.classList.contains('crit') && el.dataset.view === 'crit') { const fb = el.querySelector('.pw-views [data-view=full]'); if (fb) fb.click(); }
     setTimeout(() => st.scrollIntoView({ block: 'center' }), 50);
@@ -209,7 +526,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   function mount(el, ctx) {
     const root = ctx.root || '', key = el.__pwlKey = {};
     const draw = () => { const c = Object.assign({ root, clips: got['c' + root] || {}, hw: got['h' + root] || {}, strandHref: id => root + 'lessons/intervention/' + id + '/' }, ctx);
-      el.__pwlCtx = c; el.innerHTML = ladder(c); wire(el, c); };
+      el.__pwlCtx = c; el.innerHTML = ladder(c); wire(el, c); paint(el); };
     const had = !!(got['c' + root] && got['h' + root]);
     draw();
     return Promise.all([clipsOf(root), hwOf(root)]).then(([clips, hw]) => {
@@ -219,7 +536,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       return el;
     });
   }
-  window.AwsajPathway = { mount, ladder, clipHtml };
+  window.AwsajPathway = { mount, ladder, clipHtml, place, closePop, glance: { darker, tint, vars: glanceVars, shownClass, taught, markBox, paint, startOf, given, giveBox } };
 
   // ---- the static pages
   const main = document.getElementById('pw');
@@ -234,7 +551,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const assess = new Promise(res => { const sc = document.createElement('script'); sc.src = ROOT + 'lessons/tests/assess.js'; sc.onload = () => res(window.AwsajAssess.load(ROOT)); sc.onerror = () => res({ T: {}, IU: {} }); document.head.appendChild(sc); });
   Promise.all([fetch(up + 'pathways.json').then(r => r.json()), fetch(ROOT + 'lessons/index.json').then(r => (r.ok ? r.json() : { lessons: [] })).catch(() => ({ lessons: [] })), assess]).then(([pw, ix, AT]) => {
     const by = {}; (ix.lessons || []).forEach(l => { by[l.id] = l; });
-    const banner = `<p class="pw-banner">${ic('info')}<span><b>Give the strand assessment${slug ? '' : ' (on each strand page)'}.</b> The result tells you where to start each student.${slug ? ' <a href="#pw-when">When to give each assessment</a>' : ''}</span></p>`;
+    const banner = `<p class="pw-banner">${ic('info')}<span><b>Give the placement check once per strand${slug ? '' : ' (on each strand page)'}.</b> The result tells you where to start each student.${slug ? ' <a href="#pw-when">When to give each assessment</a>' : ''}</span></p>`;
     const s = slug && pw.strands.find(x => x.id === slug);
     if (!s) {
       document.title = 'Intervention pathway';

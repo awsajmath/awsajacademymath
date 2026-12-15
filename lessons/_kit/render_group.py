@@ -7,6 +7,11 @@
 Light: reads lessons.py only and writes group.html next to the lesson's index.html. It never re-renders slides or
 sheets. The same view works for a teacher or an instructional assistant: the group's level, the small step, the model,
 the key questions, the exit ticket and a short script. Large on screen (Promethean board), one page when printed.
+
+RETIRED (Tim, 12 Dec): the Short lesson in the player (lessons/player/short.js) replaces the Group view. Old links keep
+working: every lessons/<slug>/group.html is now a tiny page that opens the lesson's Short lesson (index.html#short, the
+address's ?pw= kept). Run this script to write them; the old page builder (page()) is kept below for reference only.
+    cd lessons/_kit && python3 render_group.py            # every lesson folder with an index.html
 """
 import html, os, re, sys
 
@@ -14,8 +19,11 @@ KIT = os.path.dirname(os.path.abspath(__file__))
 LESSONS_DIR = os.path.dirname(KIT)
 os.chdir(KIT)
 sys.path.insert(0, KIT)
-import lessons
-from render_site import slug
+try:
+    import lessons                       # only the retired page builder needs these
+    from render_site import slug
+except Exception:                        # pragma: no cover
+    lessons = slug = None
 
 GID = {'PK4': 'PK', 'Kindergarten': 'K', 'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5'}
 
@@ -79,7 +87,7 @@ section{{background:var(--paper);border:1px solid var(--line);border-radius:14px
 h2{{font-size:22px;margin:0 0 6px}} p{{margin:4px 0}}
 .model{{display:flex;gap:14px;align-items:flex-start}} .model .pic{{flex:0 0 34%}} .pic>svg{{display:block;width:100%;height:240px}}
 .rule{{font-weight:700;background:var(--hi);border-radius:8px;padding:4px 8px}} .voc b{{font-weight:700}}
-ol.q{{list-style:none;margin:0;padding:0;display:grid;gap:8px}} ol.q li{{display:flex;gap:10px}} ol.q .n{{font-weight:700;min-width:26px;height:26px;border-radius:13px;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:15px}}
+ol.q{{list-style:none;margin:0;padding:0;display:grid;gap:8px}} ol.q li{{display:flex;gap:10px}} ol.q .n{{font-weight:700;min-width:30px;width:30px;height:30px;border-radius:50%;background:#1f4e8c;color:#fff;display:grid;place-items:center;font-size:16px;flex:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 ol.q .pic{{max-width:420px}} ol.q .pic>svg{{height:150px}} .a{{color:#2E5D34}}
 .script p{{margin:3px 0}} .script b{{display:inline-block;min-width:110px}} .time{{color:var(--ink2);font-size:17px}}
 .bar{{display:flex;gap:10px;margin:0 0 10px}} .bar a,.bar button{{font:inherit;font-size:17px;min-height:48px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}}
@@ -94,7 +102,7 @@ body:not(.long) .l{{display:none}} body.long .s{{display:none}}
  body{{background:#fff;font-size:10.5pt;line-height:1.3}} main{{padding:0;max-width:none}} .bar{{display:none}} .more{{font-size:9pt;margin:0 0 4px}} .more a{{text-decoration:none}}
  h1{{font-size:17pt}} .lv{{font-size:12pt}} .meta{{font-size:9pt}} .ican{{font-size:11.5pt}} h2{{font-size:12pt;margin-bottom:3px}}
  header{{margin-bottom:6px;padding-bottom:4px}} .grid{{gap:6px}} section{{padding:5px 8px;border-radius:8px;break-inside:avoid}}
- .grid{{grid-template-columns:1fr 1fr}} .pic>svg{{height:110px}} ol.q .pic{{float:right;margin:0 0 2px 6px;width:36%}} ol.q .pic>svg{{height:66px}} ol.q li>div{{flex:1;overflow:hidden}} ol.q{{gap:3px}} .model{{flex-direction:column;gap:4px}} .model .pic{{flex:none;width:60%}} ol.q .n{{min-width:18px;height:18px;font-size:9pt}}
+ .grid{{grid-template-columns:1fr 1fr}} .pic>svg{{height:110px}} ol.q .pic{{float:right;margin:0 0 2px 6px;width:36%}} ol.q .pic>svg{{height:66px}} ol.q li>div{{flex:1;overflow:hidden}} ol.q{{gap:3px}} .model{{flex-direction:column;gap:4px}} .model .pic{{flex:none;width:60%}} ol.q .n{{min-width:6mm;width:6mm;height:6mm;font-size:10pt}}
  .time{{font-size:9pt}} .script b{{min-width:0}}
 }}
 </style>
@@ -160,17 +168,29 @@ def page(L):
         watch=f'<p><b>Watch for:</b> {html.escape(watch_t)}</p>' if watch_t else '')
 
 
+REDIRECT = """<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>{title} · Short lesson</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="0; url=index.html#short">
+<script>location.replace('index.html' + location.search + '#short');</script>
+<style>body{{font:20px Lexend,'Segoe UI',sans-serif;padding:40px;color:#1a1614}}a{{color:#1F4E8C;font-weight:700}}</style>
+</head><body><p>The Group view is now the <b>Short lesson</b>. Opening it: <a href="index.html#short">{title}, Short lesson</a></p></body></html>
+"""
+
+
 def main():
-    only = sys.argv[1] if len(sys.argv) > 1 else ''
+    import glob, json
     n = 0
-    for L in lessons.LESSONS:
-        if only and not L['id'].startswith(only): continue
-        d = os.path.join(LESSONS_DIR, slug(L))
-        if not os.path.exists(os.path.join(d, 'index.html')): continue
+    for ix in sorted(glob.glob(os.path.join(LESSONS_DIR, '*', 'index.html'))):
+        d = os.path.dirname(ix)
+        t = open(ix, encoding='utf-8').read()
+        if 'window.LESSON = ' not in t: continue
+        m = re.search(r'window\.LESSON = \{"id": "[^"]*", "grade": "[^"]*", "gradeName": "[^"]*", "title": ("(?:[^"\\]|\\.)*")', t)
+        title = json.loads(m.group(1)) if m else os.path.basename(d)
         with open(os.path.join(d, 'group.html'), 'w', encoding='utf-8') as f:
-            f.write(page(L))
+            f.write(REDIRECT.format(title=html.escape(title)))
         n += 1
-    print(f'{n} group views written')
+    print(f'{n} group.html pages now open the Short lesson')
 
 
 if __name__ == '__main__':

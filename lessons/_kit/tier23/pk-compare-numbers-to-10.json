@@ -1,0 +1,26 @@
+{
+ "slug": "pk-compare-numbers-to-10",
+ "lines": {
+  "e7de6ad66c": "Smaller: count 3 fingers first, then the whole hand: 5.",
+  "ff9f656a78": "Choice of 2: show only the empty cup and a full cup. Ask, which has nothing inside?",
+  "e876d2cf8b": "Choice of 2: show only the circle and a square. Ask, which is round?",
+  "e11f542f69": "Fewer: compare 2 towers first, 2 and 5 cubes. Then add the tower of 3.",
+  "8bc7c95af0": "Fewer: 3 apples and 1 apple. Match; ask, which has some left over?",
+  "f81f9f113e": "Give the first step: the top row is 5. Child counts on: 6, 7, 8, 9.",
+  "a62d350e04": "Prerequisite first: match 2 cups to 3 children. Ask, who has no cup? Then say more and fewer.",
+  "9f24e47ea3": "Fewer: 3 apples and 2 pears. Match; ask, which is left over? Then 10 and 8.",
+  "b58adce9bd": "Give the first step: this side is 6. Child counts on: 7, 8, 9.",
+  "770ca70e91": "Smaller: 3 fish and 4 ducks. Match; point to the duck with no fish. Then 7 and 9.",
+  "8fb5945115": "Fewer: sort only 2 dominoes, 3 and 3, and 5 and 5. Ask, before or after 9?",
+  "09ee8ec242": "Pair it: point to the 1 empty box. Ask, which frame has a gap? That one is 9.",
+  "4f0594c551": "Give the first step: count the towers together, 6 and 8. Child points to the taller one.",
+  "f3e9721535": "Smaller: 3 buttons and 3 buttons. Match; ask, any left over? Then 7 and 7.",
+  "91a4fbf7b8": "Fewer: 3 balls and 2 cars. Match; find the one left over. Then 9 and 6.",
+  "5ed9490c2a": "Partly done: 5 match lines are drawn. Child points to the pears with no partner.",
+  "a278a8b13c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b97f7fb584": "Fewer: 4 ducks and 2 fish. Match; ask, which are left over? Then 10 and 7.",
+  "28512ebd02": "Pair it: count the empty boxes in each frame, 0 and 3. Ask, which frame has fewer counters?",
+  "7e3464a701": "Give the first step: count the first domino together: 7. Child finds another 7.",
+  "fd8dad344d": "Partly done: 8 dots are drawn. Child adds 1 more and counts: 9."
+ }
+}

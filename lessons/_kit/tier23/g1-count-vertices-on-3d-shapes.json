@@ -1,0 +1,30 @@
+{
+ "slug": "g1-count-vertices-on-3d-shapes",
+ "lines": {
+  "10541c88cd": "Prerequisite first: bonds to 10 with 9 + 1 and 5 + 5. Then 7 + 3.",
+  "619523b6f4": "Smaller: count the 3 sides of a triangle first. Then the hexagon.",
+  "e959cc663a": "Smaller: 2 rods and 2 cubes (22) first. Then 5 rods and 2 cubes.",
+  "8e87be732b": "Prerequisite first: 3 + 2 = 5. Then say it as tens: 3 tens + 2 tens.",
+  "7ec0511b81": "Smaller: count the top and bottom faces (2) first. Then the 4 around.",
+  "53149b0338": "Prerequisite first: show a circle face. Ask, which shape has 2 circle faces?",
+  "bf5d60ef64": "Point: point to where 2 sides meet. Then count all 3 vertices.",
+  "b2364ac10d": "Smaller: count the 3 vertices of a flat triangle first. Then the solid.",
+  "a077454fb3": "Fewer: count the 4 on the top only. Then the 4 on the bottom: 4 + 4.",
+  "c8ec513209": "Fewer: count the front triangle only (3). Then the back: 3 + 3.",
+  "d2e6d7d3ec": "Pair it: a cube has corner points, a sphere has none. Then the cylinder.",
+  "0734da0e3c": "Prerequisite first: count the cube's top 4, then bottom 4. Ask, is it 7 or 8?",
+  "fd50b0a6bc": "Point: point to the top of the cone. Ask, is it a corner point?",
+  "95359cd8e1": "Give the first step: the counts 0, 8, 5, 6 are written. Student finds the one out of order.",
+  "c409516b9c": "Pair it: count a cube's vertices (8), then the cuboid's. Ask, same or different?",
+  "5a11886f5c": "Fewer: count the bottom triangle only (3). Then add the top: 3 + 1.",
+  "9bb82115f2": "Fewer: count and order 2 shapes only, D (4) and A (8). Then add C and B.",
+  "382b019317": "Smaller: a triangular prism first, 3 + 3. Then the hexagonal prism, 6 + 6.",
+  "6b5edd6604": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0f485e764d": "Fewer: do the cuboid only (8). Then the cylinder: any corner points?",
+  "83f824b549": "Choice of 2: show only the cone and the sphere. Ask, which has no point?",
+  "aa0cdd8610": "Give the fact: cube 8, sphere 0 is written. Student says more or fewer.",
+  "133efe4009": "Fewer: count 2 shapes only, the cone (1) and the cube (8). Ask, fewer than 5?",
+  "d1f63485dd": "Give the fact: cylinder 0, cube 8 is written. Student says more or fewer.",
+  "0d9464c437": "Give the fact: sphere 0, cone 1 is written. Student says more or fewer."
+ }
+}

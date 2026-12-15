@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Metric measures",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Metric_measures-exit-1",
+   "n": 1,
+   "prompt": "Circle the best unit for the capacity of a glass.",
+   "kind": "text",
+   "answer_line": "mL L g cm",
+   "read_aloud": "Say: \"Circle the best unit for the capacity of a glass.\"",
+   "ccss": "5.MD.A.1",
+   "source_lesson": {
+    "title": "Metric measures",
+    "url": "lessons/g5-metric-measures/",
+    "problem": "Exit 1"
+   },
+   "answer": "mL",
+   "answer_full": "mL",
+   "work": "<p class=\"choices\"><span class=\"ch\">mL</span><span class=\"ch\">L</span><span class=\"ch\">g</span><span class=\"ch\">cm</span></p>",
+   "teacher": {
+    "introduce": "In this problem we choose a unit of capacity.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow the unit chart."
+   }
+  },
+  {
+   "id": "G5_Metric_measures-exit-2",
+   "n": 2,
+   "prompt": "Circle the best unit for the length of a soccer field. Explain why.",
+   "kind": "text",
+   "answer_line": "m km",
+   "read_aloud": "Say: \"Circle the best unit for the length of a soccer field. Explain why.\"",
+   "ccss": "5.MD.A.1",
+   "source_lesson": {
+    "title": "Metric measures",
+    "url": "lessons/g5-metric-measures/",
+    "problem": "Exit 2"
+   },
+   "answer": "m (about 100 m). A km is 1,000 m: too long.",
+   "answer_full": "m (about 100 m). A km is 1,000 m: too long.",
+   "work": "<p class=\"choices\"><span class=\"ch\">m</span><span class=\"ch\">km</span></p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we choose a unit of length and explain.",
+    "ell": "Frame: “m, because ___.”",
+    "tier2": "Allow the unit chart."
+   }
+  }
+ ]
+}

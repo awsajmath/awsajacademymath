@@ -1,0 +1,154 @@
+{
+ "slug": "g5-solve-one-step-equations-with-a-bar-model",
+ "title": "Solve one-step equations with a bar model",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "counters",
+  "cubes",
+  "mult_chart",
+  "paper_to_fold",
+  "balance"
+ ],
+ "materials": [
+  {
+   "id": "counters",
+   "item": "Two-color counters",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Balance: 4 cubes on one side, 20 counters on the other.",
+   "sources": [
+    "Check 5",
+    "Check 6",
+    "Check 7",
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 15)",
+    "... 5 more"
+   ]
+  },
+  {
+   "id": "cubes",
+   "item": "Linking cubes (2 or more colors)",
+   "amount": "5 cubes per student (55 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 5,
+   "class_total": 55,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Balance: 4 cubes on one side, 20 counters on the other.",
+   "sources": [
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "Exit 1",
+    "You Do (slide 20)",
+    "... 2 more"
+   ]
+  },
+  {
+   "id": "mult_chart",
+   "item": "Multiplication chart",
+   "amount": "1 chart per student (11 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 1,
+   "class_total": 11,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "A cube balance (or a drawn one) with cubes and counters, printed blank bar models, and a multiplication chart.",
+   "sources": [
+    "Support line (Student sheet note)"
+   ]
+  },
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Paper strip: cut off 5. 9 is left.",
+   "sources": [
+    "I Do (slide 10)",
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "You Do (slide 16)",
+    "You Do (slide 17)",
+    "2 · ★★",
+    "3 · ★★★",
+    "Exit 2",
+    "... 5 more"
+   ]
+  },
+  {
+   "id": "balance",
+   "item": "Balance scale",
+   "amount": "1 per group of 3 or 4 (4 for the class with the teacher set)",
+   "per": "group",
+   "per_amount": 1,
+   "class_total": 4,
+   "type": "real",
+   "print_instead": "picture card of the scale (no real weighing)",
+   "used_in": "lesson",
+   "example": "Share the counters into 3 equal groups: 1 cube balances 4.",
+   "sources": [
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "You Do (slide 15)",
+    "1 · ★",
+    "Exit 1",
+    "You Do (slide 20)",
+    "... 2 more"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-solve-one-step-equations-with-a-bar-model/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-solve-one-step-equations-with-a-bar-model/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "barmodel",
+   "name": "Bar model (tape diagram)"
+  },
+  {
+   "id": "scale",
+   "name": "Weighing scale"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "numberline",
+   "name": "Number line (open, fractions, decimals, jumps)"
+  }
+ ],
+ "support_line": "A cube balance (or a drawn one) with cubes and counters, printed blank bar models, and a multiplication chart.",
+ "problems_scanned": 28
+}

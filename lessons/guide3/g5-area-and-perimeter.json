@@ -13,7 +13,7 @@
   {
    "n": 2,
    "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "What is 1 quarter as a decimal?",
+   "ask": "What is 1 fourth as a decimal?",
    "look_for": {
     "right": "1: 84 · 2: 36 · 3: 0.25 · 4: 2,070",
     "mistake": "Writes 0.4 for 3: sees the 4 in 1/4 and writes it as 4 tenths."
@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we find the area and the perimeter of rectangles and rectilinear shapes.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to find the area of shapes and draw shapes with the same area.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is the perimeter of a 5 cm by 4 cm rectangle?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "Is the distance around a shape the area or the perimeter?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Area is length × width, and perimeter adds every side.",
    "ask": "What is the area of a 6 cm by 4 cm rectangle?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Multiply for area, add all 4 sides for perimeter.",
    "ask": "What is the perimeter?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Split the shape into 2 rectangles.",
    "ask": "What is the area?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "The area is 32 and the length is 8.",
    "ask": "What is the width?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Multiply for area and add for perimeter.",
    "ask": "What is the area of the 7 cm by 5 cm rectangle?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Split the shape into 2 rectangles.",
    "ask": "What is the area?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Both rectangles have area 12, but different perimeters.",
    "ask": "Which has the longer perimeter?",
    "look_for": {
@@ -110,25 +119,43 @@
    }
   },
   {
-   "n": 13,
-   "say": "Read each sentence and decide if it is true or false.",
+   "n": 14,
+   "say": "Let's finish this one together.",
    "ask": "Is the first sentence true?",
    "look_for": {
-    "right": "False (see A and B) · True",
-    "mistake": "Says true for the first: thinks the same area always gives the same perimeter."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is the area of the first rectangle?",
-   "look_for": {
-    "right": "1: Area: 24 square cm. Perimeter: 22 cm. · 2: Area: 9 × 3 = 27 and 5 × 3 = 15, so 42 square m. Perimeter: 9 + 3 + 4 + 3 + 5 + 6 = 30 m. · 3: Length + width = 10: e.g. 9 by 1 (9), 7 by 3 (21), 5 by 5 (25 square m, the greatest).",
-    "mistake": "Writes 22 for the area in 1: adds the sides instead of multiplying."
+    "right": "False (see A and B); True",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the perimeter?",
+   "look_for": {
+    "right": "Area: 24 square cm",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the area?",
+   "look_for": {
+    "right": "Area: 9 × 3 = 27 and 5 × 3 = 15, so 42 square m",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "Which way has the greatest area?",
+   "look_for": {
+    "right": "Length + width = 10: e.g",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
    "say": "Check your answers and fix any mistakes.",
    "ask": "Which fence shape has the greatest area?",
    "look_for": {
@@ -137,7 +164,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is the perimeter of 7 cm by 4 cm?",
    "look_for": {
@@ -146,16 +173,16 @@
    }
   },
   {
-   "n": 17,
-   "say": "Read each sentence and decide if it is true or false.",
+   "n": 20,
+   "say": "Now try this one on your own.",
    "ask": "Is the first sentence true?",
    "look_for": {
-    "right": "False (see A and B) · True",
-    "mistake": "Says true for the first: thinks the same area always gives the same perimeter."
+    "right": "False (see A and B); True",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
-   "n": 18,
+   "n": 21,
    "say": "A square has 4 equal sides.",
    "ask": "What is the area?",
    "look_for": {
@@ -164,7 +191,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "A fence goes around the outside.",
    "ask": "Do we need the area or the perimeter?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "The area is 36 and the length is 9.",
    "ask": "What is the width?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Check both the area and the perimeter.",
    "ask": "Which rectangles work?",
    "look_for": {
@@ -191,7 +218,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 25,
    "say": "Multiply for area and add for perimeter.",
    "ask": "What is the area of the classroom?",
    "look_for": {
@@ -200,7 +227,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 26,
    "say": "Split the shape into 2 rectangles.",
    "ask": "What is the area?",
    "look_for": {

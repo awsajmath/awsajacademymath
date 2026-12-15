@@ -1,0 +1,30 @@
+{
+ "slug": "g4-compare-calculations",
+ "lines": {
+  "e7dd823748": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
+  "0fc6f7fd84": "Smaller: count back in 1s first: 3, 2, 1. Then 300, 200, 100.",
+  "19f78c90de": "Choice of 2: is 4,372 closer to 4,300 or 4,400? Point on a line with 4,350 marked.",
+  "c1c250bfcf": "Smaller: a 2 cm by 1 cm rectangle first (2 + 1 + 2 + 1 = 6). Then 8 cm by 3 cm.",
+  "5c825db673": "Prerequisite first: say the tens in each number, 4 tens and 7 tens. Then say less or greater.",
+  "15a913f52d": "Choice of 2: point to the hundreds digits, 3 and 2. Ask, which is greater?",
+  "8a59763d4d": "Prerequisite first: 4 + 3 = 7, so 40 + 30 = 70. Then 45 + 30.",
+  "bd1cf61744": "Say it first: student repeats the rule, find the number that is the same. Then cover 983 and compare 410 and 510.",
+  "a9ec00a87e": "Smaller: compare 3 + 4 and 3 + 5 first. Then 983 + 410 and 983 + 510.",
+  "3fa868e206": "Fewer: do 47 + 28 and 37 + 28 only. Cover the 28 in both.",
+  "41c781ea8c": "Smaller: 10 − 2 and 10 − 5 first. Ask, which leaves more? Then 983 − 410 and 983 − 510.",
+  "a888c7b441": "Smaller: 10 − 6 and 10 − 3 first. Then 651 − 286 and 651 − 283.",
+  "4ecfedbcde": "Choice of 2: compare only b) and c). Underline the digit that changes in each.",
+  "8e3ae068ec": "Act it out: 5 + 4 with counters. Move 1 counter from one pile to the other. Ask, is the total the same?",
+  "4561d066e2": "Fewer: compare 478 + 217 with 478 + 218 and 477 + 217 only. Ask, 1 more or 1 less?",
+  "fa1b7cbb0e": "Smaller: 3 + 1 and 3 + 5 first. Then cover 345 and compare 120 and 150.",
+  "7ad6d955ee": "Prerequisite first: 2 + 3 and 3 + 2 with counters. Ask, same total? Then 72 + 19.",
+  "5643341cb9": "Smaller: 8 − 2 and 8 − 3 first. Then 800 − 250 and 800 − 350.",
+  "378d130bc5": "Fewer: compare a) and b) only. Point to the hundreds, 4 and 5.",
+  "4bfe85068b": "Smaller: 7 − 5 and 8 − 5 first. Then 789 − 593 and 889 − 593.",
+  "63efd21d50": "Fewer: compare 5,618 − 3,257 with 5,618 − 4,257 and 5,618 − 1,257 only. Ask, takes away more or less?",
+  "eeefc8e031": "Give the first step: 16,953 is 100 more than 16,853 is written. Student adds 100 to 40,524.",
+  "ec0cf32432": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "54f758872c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8f18f80925": "Smaller: 10 − 7 and 10 − 5 first. Ask, which leaves more? Then 2,168 − 437 and 2,168 − 435."
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Convert customary units of length (inches, feet, yards, miles)",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Convert_customary_units_of_length-exit-1",
+   "n": 1,
+   "prompt": "Convert feet to inches.",
+   "kind": "number",
+   "answer_line": "8 feet = ___ inches",
+   "read_aloud": "Say: \"Convert feet to inches.\"",
+   "ccss": "5.MD.A.1",
+   "source_lesson": {
+    "title": "Convert customary units of length (inches, feet, yards, miles)",
+    "url": "lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
+    "problem": "Exit 1"
+   },
+   "answer": "96",
+   "answer_full": "96",
+   "work": "<p class=\"frame\">8 feet = <span class=\"box\"></span> inches</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "We convert 8 feet to inches.",
+    "ell": "Remind once: “Big to small?”",
+    "tier2": "Allow the fact card."
+   }
+  },
+  {
+   "id": "G5_Convert_customary_units_of_length-exit-2",
+   "n": 2,
+   "prompt": "Convert feet to yards.",
+   "kind": "number",
+   "answer_line": "24 feet = ___ yards",
+   "read_aloud": "Say: \"Convert feet to yards.\"",
+   "ccss": "5.MD.A.1",
+   "source_lesson": {
+    "title": "Convert customary units of length (inches, feet, yards, miles)",
+    "url": "lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
+    "problem": "Exit 2"
+   },
+   "answer": "8",
+   "answer_full": "8",
+   "work": "<p class=\"frame\">24 feet = <span class=\"box\"></span> yards</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "We convert 24 feet to yards.",
+    "ell": "Read the problem aloud once.",
+    "tier2": "Allow the fact card."
+   }
+  }
+ ]
+}

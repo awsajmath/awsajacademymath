@@ -1,0 +1,708 @@
+{
+ "strand": "measurement",
+ "about": "Coverage rules for the Measurement strand (lessons/regen/strands/measure.js), round 1: the kinds with no picture. Built by measure_rules_build.py. First match wins; case-insensitive; each pattern is the whole row text.",
+ "rules": [
+  {
+   "type": "measure_convert",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^Convert \\d[\\d,]*(?:\\.\\d+)? (?:(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)|(?:mm|cm|m|km|g|kg|mL|L)|(?:inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?)) to (?:seconds|minutes|hours|days|weeks|months|years|millimeters|centimeters|meters|kilometers|grams|kilograms|milliliters|liters|inches|feet|yards|ounces|pounds|cups|pints|quarts|gallons)\\. \\| \\d[\\d,]*(?:\\.\\d+)? (?:(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)|(?:mm|cm|m|km|g|kg|mL|L)|(?:inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?)) = (?:(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)|(?:mm|cm|m|km|g|kg|mL|L)|(?:inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?))$",
+   "note": "Convert 3 minutes to seconds. | 3 minutes = seconds"
+  },
+  {
+   "type": "measure_convert",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^(?:Convert|Complete)\\. \\| \\d[\\d,]*(?:\\.\\d+)? (?:(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)|(?:mm|cm|m|km|g|kg|mL|L)|(?:inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?)) = (?:(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)|(?:mm|cm|m|km|g|kg|mL|L)|(?:inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?))(?: \\d[\\d,]*(?:\\.\\d+)? (?:(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)|(?:mm|cm|m|km|g|kg|mL|L)|(?:inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?)) = (?:(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)|(?:mm|cm|m|km|g|kg|mL|L)|(?:inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?))){0,2}$",
+   "note": "Convert. | 6 kg = g (1 to 3 lines)"
+  },
+  {
+   "type": "measure_convert",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^(?:Complete\\. )?\\| (?:Complete\\. )?\\d[\\d,]*(?:\\.\\d+)? (?:(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)|(?:mm|cm|m|km|g|kg|mL|L)|(?:inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?)) = (?:(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)|(?:mm|cm|m|km|g|kg|mL|L)|(?:inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?))$",
+   "note": "the Check: | 1 hour = minutes"
+  },
+  {
+   "type": "measure_convert",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^Find the (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?) in \\d[\\d,]* (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)\\. \\| \\d[\\d,]* (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?) = (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)$",
+   "note": "Find the hours in 2 days. | 2 days = hours"
+  },
+  {
+   "type": "measure_convert",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^(?:Change|Convert) \\d[\\d,]* (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?) to (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)\\. \\| (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)$",
+   "note": "Change 2 minutes to seconds. | seconds"
+  },
+  {
+   "type": "measure_convert",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^How many (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?) in \\d[\\d,]* (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)\\? \\| (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)$",
+   "note": "How many hours in 1 day? | hours"
+  },
+  {
+   "type": "measure_convert",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^(?:\\| )?(?:How many (?:(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)|(?:mm|cm|m|km|g|kg|mL|L)|(?:inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?)) are in \\d[\\d,]* (?:(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)|(?:mm|cm|m|km|g|kg|mL|L)|(?:inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?))\\?|Write how many (?:(?:(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)|(?:mm|cm|m|km|g|kg|mL|L)|(?:inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?))|(?:seconds|minutes|hours|days|weeks|months|years|millimeters|centimeters|meters|kilometers|grams|kilograms|milliliters|liters|inches|feet|yards|ounces|pounds|cups|pints|quarts|gallons)) are in \\d[\\d,]* (?:(?:(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)|(?:mm|cm|m|km|g|kg|mL|L)|(?:inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?))|meter|centimeter)\\.) (?:\\| )?(?:(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)|(?:mm|cm|m|km|g|kg|mL|L)|(?:inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?))$",
+   "note": "How many cm are in 1 m? | cm"
+  },
+  {
+   "type": "measure_convert",
+   "grades": "G2 G3 G4 G5",
+   "pattern": "^(?:\\| )?How many dirhams make QR \\d+\\? (?:\\| )?dh$",
+   "note": "How many dirhams make QR 1? | dh"
+  },
+  {
+   "type": "measure_convert",
+   "grades": "G2 G3 G4 G5",
+   "pattern": "^\\| QR \\d+ = dh$",
+   "note": "| QR 1 = dh"
+  },
+  {
+   "type": "measure_convert",
+   "grades": "G4 G5",
+   "pattern": "^Convert (?:seconds|minutes|hours|days|weeks|months|years|millimeters|centimeters|meters|kilometers|grams|kilograms|milliliters|liters|inches|feet|yards|ounces|pounds|cups|pints|quarts|gallons) to (?:seconds|minutes|hours|days|weeks|months|years|millimeters|centimeters|meters|kilometers|grams|kilograms|milliliters|liters|inches|feet|yards|ounces|pounds|cups|pints|quarts|gallons)\\. \\| \\d[\\d,]* (?:(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)|(?:mm|cm|m|km|g|kg|mL|L)|(?:inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?)) = (?:(?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)|(?:mm|cm|m|km|g|kg|mL|L)|(?:inch(?:es)?|foot|feet|yards?|ounces?|pounds?|cups?|pints?|quarts?|gallons?))$",
+   "note": "Convert inches to feet. | 48 inches = feet"
+  },
+  {
+   "type": "measure_compare",
+   "grades": "K G1 G2 G3 G4 G5",
+   "pattern": "^(?:Compare\\. )?Write <, > or =\\. \\| (?:\\d[\\d,]* (?:mm|cm|m|km) \\d[\\d,]* (?:mm|cm|m|km)|\\d[\\d,]* (?:g|kg) \\d[\\d,]* (?:g|kg)|\\d[\\d,]* (?:mL|L) \\d[\\d,]* (?:mL|L)|\\d[\\d,]* (?:seconds?|minutes?|hours?|days?|weeks?) \\d[\\d,]* (?:seconds?|minutes?|hours?|days?|weeks?)|\\d[\\d,]* (?:months?|years?) \\d[\\d,]* (?:months?|years?)|\\d[\\d,]* (?:inch(?:es)?|foot|feet|yards?) \\d[\\d,]* (?:inch(?:es)?|foot|feet|yards?)|\\d[\\d,]* (?:ounces?|pounds?) \\d[\\d,]* (?:ounces?|pounds?)|\\d[\\d,]* (?:cups?|pints?|quarts?|gallons?) \\d[\\d,]* (?:cups?|pints?|quarts?|gallons?))$",
+   "note": "Write <, > or =. | 3 m 3 cm"
+  },
+  {
+   "type": "measure_compare",
+   "grades": "G2 G3",
+   "pattern": "^(?:Compare\\. )?Write <, > or =\\. \\| QR \\d+ and \\d+ dh QR \\d+ and \\d+ dh$",
+   "note": "Write <, > or =. | QR 7 and 43 dh QR 7 and 34 dh"
+  },
+  {
+   "type": "measure_join",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^Convert QR \\d+ and \\d+ dh to dirhams\\. \\| QR \\d+ and \\d+ dh = dh$",
+   "note": "Convert QR 3 and 7 dh to dirhams."
+  },
+  {
+   "type": "measure_join",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^Convert to dirhams\\. \\| QR \\d+ and \\d+ dh = dh$",
+   "note": "Convert to dirhams. | QR 3 and 52 dh = dh"
+  },
+  {
+   "type": "measure_join",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^Convert (\\d+) ((?:mm|cm|m|km|g|kg|mL|L)) (\\d+) ((?:mm|cm|m|km|g|kg|mL|L)) to (?:seconds|minutes|hours|days|weeks|months|years|millimeters|centimeters|meters|kilometers|grams|kilograms|milliliters|liters|inches|feet|yards|ounces|pounds|cups|pints|quarts|gallons)\\. \\| \\1 \\2 \\3 \\4 = \\4$",
+   "note": "Convert 2 kg 300 g to grams."
+  },
+  {
+   "type": "measure_join",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^Change \\d+ (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?) and \\d+ (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?) to (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)\\. \\| (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)$",
+   "note": "Change 2 minutes and 17 seconds to seconds."
+  },
+  {
+   "type": "measure_join",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^\\d+ (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?) and \\d+ (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)\\. How many (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)\\? \\| (?:seconds?|minutes?|hours?|days?|weeks?|months?|years?)$",
+   "note": "1 hour and 20 minutes. How many minutes?"
+  },
+  {
+   "type": "measure_split",
+   "grades": "G2 G3 G4 G5",
+   "pattern": "^Convert (?:\\d[\\d,]* dh )?to riyals and dirhams\\. \\| \\d[\\d,]* dh = QR and dh$",
+   "note": "718 dh = QR [] and [] dh"
+  },
+  {
+   "type": "measure_split",
+   "grades": "G2 G3 G4 G5",
+   "pattern": "^How many weeks and days are in \\d[\\d,]* days\\? \\| \\d[\\d,]* days = weeks and days$",
+   "note": "52 days = [] weeks and [] days"
+  },
+  {
+   "type": "measure_split",
+   "grades": "G2 G3 G4 G5",
+   "pattern": "^Convert \\d[\\d,]* days to weeks and days\\. \\| \\d[\\d,]* days = weeks and days$",
+   "note": "45 days = [] weeks and [] days"
+  },
+  {
+   "type": "measure_split",
+   "grades": "G2 G3 G4 G5",
+   "pattern": "^Change \\d[\\d,]* seconds to minutes and seconds\\. \\| \\d[\\d,]* seconds = minutes? and seconds$",
+   "note": "75 seconds = [] minute and [] seconds"
+  },
+  {
+   "type": "measure_split",
+   "grades": "G2 G3 G4 G5",
+   "pattern": "^Write \\d[\\d,]* ((?:mm|cm|m|km|g|kg|mL|L)) in ((?:mm|cm|m|km|g|kg|mL|L)) and \\1\\. \\| \\d[\\d,]* \\1 = \\2 \\1$",
+   "note": "Write 4,750 g in kg and g."
+  },
+  {
+   "type": "measure_money",
+   "grades": "G2 G3",
+   "pattern": "^(?:Add|Subtract) the money\\. \\| QR \\d+ and \\d+ dh [+−] QR \\d+ and \\d+ dh = QR and dh$",
+   "note": "Add the money. | ... = QR [] and [] dh"
+  },
+  {
+   "type": "measure_money",
+   "grades": "G2 G3",
+   "pattern": "^(?:Add|Subtract)\\. QR \\d+ and \\d+ dh [+−] QR \\d+ and \\d+ dh \\| (?:riyals: QR dirhams: dh (?:total: )?)?QR and dh$",
+   "note": "Add. QR 3 and 19 dh + QR 1 and 54 dh"
+  },
+  {
+   "type": "measure_money",
+   "grades": "G2 G3",
+   "pattern": "^An? [a-z ]+ costs? QR \\d+ and \\d+ dh\\. You pay (?:with )?QR \\d+\\. How much change\\? \\| QR and dh$",
+   "note": "A teddy costs QR 8 and 50 dh. You pay with QR 10."
+  },
+  {
+   "type": "measure_time24",
+   "grades": "G3 G4",
+   "pattern": "^(?:\\| )?Write \\d{1,2}:\\d\\d [ap]\\.m\\. on the 24-hour clock\\.(?: \\|)?$",
+   "note": "Write 8:45 a.m. on the 24-hour clock."
+  },
+  {
+   "type": "measure_time24",
+   "grades": "G3 G4",
+   "pattern": "^Write \\d\\d:\\d\\d as a 12-hour time\\. \\| [ap]\\.m\\.$",
+   "note": "Write 18:10 as a 12-hour time. | p.m."
+  },
+  {
+   "type": "measure_perimeter",
+   "grades": "G3 G4",
+   "pattern": "^A rectangle is \\d+ (cm|m) long and \\d+ \\1 wide\\. Find the perimeter\\. \\| Perimeter = \\1$",
+   "note": "A rectangle is 7 cm long and 5 cm wide."
+  },
+  {
+   "type": "measure_perimeter",
+   "grades": "G3 G4",
+   "pattern": "^A rectangle has a perimeter of \\d+ (cm|m)\\. The length is \\d+ \\1\\. Find the width\\. \\| Width = \\1$",
+   "note": "the width from the perimeter"
+  },
+  {
+   "type": "measure_perimeter",
+   "grades": "G3 G4",
+   "pattern": "^A (?:regular )?(?:triangle|square|pentagon|hexagon|octagon) has a perimeter of \\d+ (cm|m)\\. Find the length of 1 side\\. \\| (?:\\d+ ÷ \\d+ = |1 side is )\\1\\.?$",
+   "note": "1 side from the perimeter"
+  },
+  {
+   "type": "count",
+   "grades": "PK K G1",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| (?:Count the (?:counters|dots|cubes|apples|buns|shells)|Count them all|How many\\?)\\.(?: Circle how many\\.)? (?:\\[PIC\\])+$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "compare",
+   "grades": "G1 G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| (?:Circle the greater number|Write <, > or =)\\. [\\d,]+ [\\d,]+$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "digitvalue",
+   "grades": "G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| What is the value of the \\d in [\\d,]+\\?$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "round",
+   "grades": "G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| Round [\\d,]+ to the nearest [\\d,]+\\.(?: \\[PIC\\])?$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "sequence",
+   "grades": "K G1 G2",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| Count in 10s\\. [\\d, ]*\\d,?$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "moreless",
+   "grades": "G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| Find (?:1|10|100|1,000) (?:more|less) than [\\d,]+\\.$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_kcolumn",
+   "grades": "K",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^Count\\. Write the answer\\. \\|$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_doubleis",
+   "grades": "K G1",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^Complete the sentence\\. \\| Double \\d+ is \\.$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_doubleis2",
+   "grades": "K",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^Complete the sentences\\. \\| Double \\d+ is \\. \\d+ \\+ \\d+ =$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_wholefirst",
+   "grades": "K G1",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?:Put the whole first\\. Complete\\.|Find the whole\\. Write it first\\.) \\| = \\d+ \\+ \\d+$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_wholeparts",
+   "grades": "K",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| \\d+ red\\. \\d+ yellow\\. The whole is \\[PIC\\]$|^The parts are \\d+ and \\d+\\. Write the whole(?: in the top circle)?\\. \\|$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_whole",
+   "grades": "K G1 G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| Find the whole\\. ?\\[PIC\\]$|^Write the whole in the circle\\. \\|$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_bondwf",
+   "grades": "K G1 G2",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?:Complete the sentence\\. |The whole is first\\. Complete\\. )?\\| \\d{1,2} = (?:\\d{1,2} \\+|\\+ \\d{1,2})$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_bondmake",
+   "grades": "K",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| \\d+ and ___ make \\d+\\.(?: \\[PIC\\])?$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_bond",
+   "grades": "K",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?:Complete the number sentence\\. |Count on to find the missing number\\. )?\\| \\d \\+ = \\d{1,2}$|^\\| Find the part\\. \\[PIC\\]$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_counton",
+   "grades": "K G1 G2",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^Start at [\\d,]+\\. Count on \\d+\\. Where do you end\\? \\|(?: I end (?:at|on) \\.)?$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_countback",
+   "grades": "K G1 G2",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^Start at [\\d,]+\\. Count back \\d+\\. Where do you end\\? \\|(?: I end (?:at|on) \\.)?$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_diffis",
+   "grades": "K G1 G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^Find the difference\\. \\| The difference between \\d+ and \\d+ is \\.$|^\\| Find the difference between \\d+ and \\d+\\.$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_numberline",
+   "grades": "G1",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^Find \\d+ − \\d+\\. Draw the jumps\\. \\| \\d+ − \\d+ =$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_column",
+   "grades": "G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^Find [\\d,]{5,} [+−] [\\d,]{4,}\\. (?:Start with the ones\\.|Is there an exchange\\?|There is a 0\\. Exchange across it\\.) \\|)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_factfamily",
+   "grades": "G2",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^Write the fact family\\. \\| \\+ = \\+ = − = − =$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_balance",
+   "grades": "G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:[\\d,]+ (\\+|−) [\\d,]+ = ([\\d,]+ (\\+|−) □|□ (\\+|−) [\\d,]+))",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_estimate",
+   "grades": "G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:Estimate [\\d,]+ (\\+|−) [\\d,]+\\.)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_factfamily",
+   "grades": "K G1 G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:fact family[^|]*\\|.*\\d)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_lessmore",
+   "grades": "K G1 G2",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:\\b(1|10|100) less and \\1 more than [\\d,]+)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_moreless",
+   "grades": "K G1 G2",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:\\b(1|10|100) (more|less) than [\\d,]+)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_change",
+   "grades": "PK K",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:First (\\w+ had |there (is|are|was|were) )?\\d+\\b[^.]*\\. Now (there (is|are) )?\\d+)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_objects",
+   "grades": "PK K G1",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:First (there (was|were) )?\\d+\\b[^.]*\\. Then (\\d+ (more|(was|were) taken away)|take away \\d+)|First \\d+ \\w+\\. Take away \\d+)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_double",
+   "grades": "K G1 G2",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:\\bDouble \\d)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_compare",
+   "grades": "G1 G2 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:(Compare|or =).*[\\d,]+ (\\+|−) [\\d,]+ +[\\d,]+ (\\+|−) [\\d,]+)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_three",
+   "grades": "G1 G2",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:(Find |\\| )\\d+ \\+ \\d+ \\+ \\d+)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_tens",
+   "grades": "G1 G2",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:\\b\\d{2,3} (\\+|−) [1-9]0{0,2} =)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_column",
+   "grades": "G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:column|Line up|Work out [\\d,]{3,} (\\+|−) (?![1-9]0*\\b)\\d{2,}|Subtract [\\d,]{3,} − \\d|Use the columns)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_numberline",
+   "grades": "K G1 G2",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:(number line|jumps|hops|Count (on|back)).*\\d+ (\\+|−) \\d+)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_bond",
+   "grades": "K G1 G2",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:bond|part-whole|missing part|other part|make 10|makes? 100|complement|= 10$|= 100$|whole is \\d)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_missing",
+   "grades": "G1 G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:missing number|(\\+|−) = [\\d,]+|^\\s*\\|?\\s*(\\+|−) [\\d,]+ =|Find the missing)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_column",
+   "grades": "G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:[\\d,]{3,} (\\+|−) [\\d,]{2,} =)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_objects",
+   "grades": "PK K G1",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:How many (in all|now|are left|left|in total)|take away|Cross out|\\| \\d (\\+|−) \\d =)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_objects",
+   "grades": "PK K",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:(Count|Write the (subtraction|addition))\\..*\\d (\\+|−) \\d =$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_numberline",
+   "grades": "K G1 G2",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:\\| \\d{1,2} (\\+|−) \\d =)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_bond",
+   "grades": "K",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?:\\w+ thinks of a number\\. Find the number\\.|Use the number line\\. Find the missing number\\.) \\| (?:\\d \\+ = \\d{1,2}|\\+ \\d = \\d{1,2})$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_numberline",
+   "grades": "K",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^Circle the start\\. Draw the jumps back\\. Complete\\. \\| \\d{1,2} − \\d =$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_add",
+   "grades": "K G1 G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?:\\| |Find \\d{1,2} \\+ \\d{1,2}\\. \\| )(?:\\d \\+ \\d{1,2}|\\d{1,2} \\+ \\d)(?: =)?$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_sub",
+   "grades": "K G1 G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?:\\| |Find \\d{1,2} − \\d{1,2}\\. \\| )\\d{1,2} − \\d(?: =)?$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_add2",
+   "grades": "G1 G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?:\\| |(?:Use base 10\\. )?(?:Work out|Find) \\d\\d [+−] \\d\\d\\.(?: Add the ones, then the tens\\.| Show the exchange\\.)? \\| |Find the difference between \\d\\d and \\d\\d\\. \\| )(?:[1-9]1 \\+ [1-9][12345678]|[1-9]2 \\+ [1-9][1234567]|[1-9]3 \\+ [1-9][123456]|[1-9]4 \\+ [1-9][12345]|[1-9]5 \\+ [1-9][1234]|[1-9]6 \\+ [1-9][123]|[1-9]7 \\+ [1-9][12]|[1-9]8 \\+ [1-9][1])(?: =)?$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_add2x",
+   "grades": "G1 G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?:\\| |(?:Use base 10\\. )?(?:Work out|Find) \\d\\d [+−] \\d\\d\\.(?: Add the ones, then the tens\\.| Show the exchange\\.)? \\| |Find the difference between \\d\\d and \\d\\d\\. \\| )(?:[1-9]1 \\+ [1-9][9]|[1-9]2 \\+ [1-9][89]|[1-9]3 \\+ [1-9][789]|[1-9]4 \\+ [1-9][6789]|[1-9]5 \\+ [1-9][56789]|[1-9]6 \\+ [1-9][456789]|[1-9]7 \\+ [1-9][3456789]|[1-9]8 \\+ [1-9][23456789]|[1-9]9 \\+ [1-9][123456789])(?: =)?$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_sub2",
+   "grades": "G1 G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?:\\| |(?:Use base 10\\. )?(?:Work out|Find) \\d\\d [+−] \\d\\d\\.(?: Add the ones, then the tens\\.| Show the exchange\\.)? \\| |Find the difference between \\d\\d and \\d\\d\\. \\| )(?:[1-9]1 − [1-9][1]|[1-9]2 − [1-9][12]|[1-9]3 − [1-9][123]|[1-9]4 − [1-9][1234]|[1-9]5 − [1-9][12345]|[1-9]6 − [1-9][123456]|[1-9]7 − [1-9][1234567]|[1-9]8 − [1-9][12345678]|[1-9]9 − [1-9][123456789])(?: =)?$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_sub2x",
+   "grades": "G1 G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?:\\| |(?:Use base 10\\. )?(?:Work out|Find) \\d\\d [+−] \\d\\d\\.(?: Add the ones, then the tens\\.| Show the exchange\\.)? \\| |Find the difference between \\d\\d and \\d\\d\\. \\| )(?:[1-9]1 − [1-9][23456789]|[1-9]2 − [1-9][3456789]|[1-9]3 − [1-9][456789]|[1-9]4 − [1-9][56789]|[1-9]5 − [1-9][6789]|[1-9]6 − [1-9][789]|[1-9]7 − [1-9][89]|[1-9]8 − [1-9][9])(?: =)?$)",
+   "note": "borrowed from addsub_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_family",
+   "grades": "G2 G3",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?!.*(?:Explain|\\bwhy\\b|How do you know|Circle|mistake|Tiny|True or False|Yes No))(?:Complete|Write) the fact family(?: for the array| for \\d+ rows of \\d+)?\\. \\| (?:\\[PIC\\] )?(\\d+) × (\\d+) = \\2 × \\1 = \\d+ ÷ \\d+ = \\d+ ÷ \\d+ =$)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_divfacts",
+   "grades": "G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?!.*(?:Explain|\\bwhy\\b|How do you know|Circle|mistake|Tiny|True or False|Yes No))\\d+ × \\d+ = \\d+\\. Write the 2 division facts\\. \\| \\d+ ÷ \\d+ = \\d+ ÷ \\d+ =$)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_twofacts",
+   "grades": "G2 G3",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?!.*(?:Explain|\\bwhy\\b|How do you know|Circle|mistake|Tiny|True or False|Yes No))(?:Write two multiplication(?:s| sentences) for the array|An array has \\d+ rows of \\d+\\. Write two × facts)[^|]*\\| (?:\\[PIC\\] )?× = × =$)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_fourfacts",
+   "grades": "G2",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?!.*(?:Explain|\\bwhy\\b|How do you know|Circle|mistake|Tiny|True or False|Yes No))Here is an array(?:: \\d+ (?:groups|rows) of \\d+)?\\. Write 4 facts\\. \\| (?:\\[PIC\\] )?× = × = ÷ = ÷ =$)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_doublefact",
+   "grades": "G2 G3",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?!.*(?:Explain|\\bwhy\\b|How do you know|Circle|mistake|Tiny|True or False|Yes No)).*\\| (?:(\\d+) × 2 = (?:Double it: )?\\1 × 4|(\\d+) × 3 = (?:Double it: )?\\2 × 6|(\\d+) × 4 = (?:Double it: )?\\3 × 8) =$)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_adjust",
+   "grades": "G3 G4 G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?!.*(?:Explain|\\bwhy\\b|How do you know|Circle|mistake|Tiny|True or False|Yes No))(?!.*÷)(?:(?:Find|Work out|work out) (\\d+) × (?:9|99|101|999)\\b[^|]*\\| (?:\\1 × (?:10|100|1,000) =|\\1 × (?:9|99) = [\\d,]+ [−+])|Use × 10\\. Take away 1 group\\. \\| \\d+ × 10 =))",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_split",
+   "grades": "G3",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?!.*(?:Explain|\\bwhy\\b|How do you know|Circle|mistake|Tiny|True or False|Yes No))(?:Split \\d+ into \\d+ \\+ \\d+\\.|Use 10 and 1\\.|Split the array\\. \\d+ = \\d+ \\+ \\d+\\.) \\| (?:\\[PIC\\] )?(\\d+) × (\\d+) = (\\d+) × \\2 = (\\d+) × \\2 (?:=|is))",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_related",
+   "grades": "G3 G4 G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?!.*(?:Explain|\\bwhy\\b|How do you know|Circle|mistake|Tiny|True or False|Yes No))(?:(?:I know|Use) [\\d,]+ × \\d+ = [\\d,]+\\. Complete\\. \\|(?!.*÷)|(?:I know [\\d,]+ ÷ \\d+ = \\d+\\. Complete\\.|\\d+ ÷ \\d+ = \\d+\\. Use this fact to work out [\\d,]+ ÷ \\d+\\.) \\|(?!.*×))(?!.*\\d\\.\\d))",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_timesas",
+   "grades": "G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?!.*(?:Explain|\\bwhy\\b|How do you know|Circle|mistake|Tiny|True or False|Yes No))(?:\\d+ = \\d+ × \\d+\\. (?:Write two sentences|Say it two ways|Finish the sentence)\\.|Write two sentences for \\d+ = \\d+ × \\d+\\.) \\| \\d+ is times as many as \\d+\\.)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_nextfact",
+   "grades": "G2 G3 G4 G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?!.*(?:Explain|\\bwhy\\b|How do you know|Circle|mistake|Tiny|True or False|Yes No))(?:\\w+ knows |Use |The bar shows )?\\d+ × \\d+ = [\\d,]+(?:\\.| to find)(?: Use (?:it|this) to (?:find|work out)| Work out)? \\d+ × \\d+\\. \\|(?!.*(?:Double|÷)))",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_divfactors",
+   "grades": "G4 G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?!.*(?:Explain|\\bwhy\\b|How do you know|Circle|mistake|Tiny|True or False|Yes No))(?:Use factors\\.(?: \\d+ = \\d+ × \\d+\\.)? \\| [\\d,]+ ÷ \\d+ =$|Divide by factors: [\\d,]+ ÷ \\d+\\.|Work out [\\d,]+ ÷ \\d\\. Split \\d into \\d × \\d|\\d+ ÷ \\d\\. Split the array in half, then into \\d rows\\.))",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_fact",
+   "grades": "G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| (?:[2-9]|1[0-2]) × (?:[2-9]|1[0-2]) =$|^\\| (?:42 ÷ 6|12 ÷ 4) =$)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_double",
+   "grades": "G3 G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| (?:Double|double) \\d+ =$)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_double",
+   "grades": "K G1 G2",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| (\\d+) \\+ \\1 =$)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_column",
+   "grades": "G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| \\d+ \\+ \\d{3} =$)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "addsub_column",
+   "grades": "G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| (?:\\d{1,3},)?\\d{3} [+−] (?:\\d{1,3},)?\\d{3} =$)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "partition",
+   "grades": "G3",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| Partition \\d+\\. \\d+ = \\+$)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "digitvalue",
+   "grades": "G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| (?:Write the value of the \\d in [\\d,]+\\.|What is the \\d worth in \\d+\\? Circle\\. \\d+ \\d+ \\d+)$)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "round",
+   "grades": "G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^\\| \\d+ rounded to the nearest 10 is$)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "fractions_dec_shift",
+   "grades": "G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:^(?!.*(?:Explain|\\bwhy\\b|How do you know|Circle|mistake|Tiny|True or False|Yes No))(?!.*(?:Compare|<|Which|missing|What do you notice|Yes No))(?:Find |Draw the arrows\\. (?:Find )?)?\\d+\\.?\\d* (?:×|÷) (?:10|100|1,000)(?:\\.| = \\?)? (?:Which columns? (?:is|are) empty\\? )?\\| \\d+\\.?\\d* (?:×|÷) (?:10|100|1,000) =$)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_primefactors",
+   "grades": "G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:prime factors of \\d+|factor tree for \\d+)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_factors",
+   "grades": "G3 G4 G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:factors of \\d+|factor pairs of \\d+|factor (bug|rainbow) for \\d+)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_orderops",
+   "grades": "G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:Number the steps\\. Then work it out|inside out|Three layers|value of each layer|Work it out: \\d|\\d+ [+−] \\d+ [×÷] \\d+|\\d+ [×÷] \\d+ [+−] \\d+ [×÷]|[(\\[{]\\d+ [+−×÷] \\d+[)\\]}]|^\\| \\d+ − \\d+ \\+ \\d+ =$)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_three",
+   "grades": "G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:\\b\\d+ × \\d+ × \\d+\\b)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_area",
+   "grades": "G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:area model|Partition 1\\d into 10 and|Partition 12 into 10 and 2|Split 1[12] into 10|Split each row into 10 and 1|Split 11 into 10|Split both numbers)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "times10",
+   "grades": "G3 G4 G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:(^|[^\\d,.])[\\d,.]+ (×|÷) (10|100|1,000)( ?=| ?\\?|\\.|$| \\|)|(×|÷) (10|100|1,000)\\. How many places|\\b(100|1,000) × \\d)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_tens",
+   "grades": "G3 G4 G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:\\b\\d{1,3}(,\\d00)? (×|÷) [2-9]0{1,3}\\b|\\b[2-9]0{1,3} × \\d+\\b|Find it in 2 steps|2 steps for)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_remainder",
+   "grades": "G3 G4 G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:÷ ?\\d+ = r\\b|Write the remainder|Multiples of \\d+: .*(\\d{3}|,\\d{3}) ÷|(?<![\\d,])(6\\,253 ÷ 4|2\\,357 ÷ 3|9\\,743 ÷ 6|3\\,947 ÷ 3|5\\,862 ÷ 5|7\\,415 ÷ 8|8\\,407 ÷ 4|637 ÷ 5|359 ÷ 16|764 ÷ 14|1\\,840 ÷ 18|760 ÷ 15|946 ÷ 15|834 ÷ 18|29 ÷ 6|26 ÷ 4)(?![\\d,]))",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_compare",
+   "grades": "G2 G3",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:Write <, > or =)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_divide",
+   "grades": "G3 G4 G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:\\b\\d{1,2},\\d{3} ÷ \\d|\\b\\d{3} ÷ \\d|long division|short division|Find \\d\\d ÷ \\d\\.|Partition \\d+\\. Then divide|Read one row\\. Find|partitions \\d+ into \\d+ and \\d+ to divide|one place at a time|part-whole model: \\d+ ÷|^[2-9]\\d ÷ \\d( \\||\\. Use the counters))",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_column",
+   "grades": "G3 G4 G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:column method|\\b\\d,\\d{3} × \\d+\\b|\\b\\d{3} × \\d+\\b|\\b[1-9]\\d × [1-9]\\d\\b|\\| (1[3-9]|[2-9]\\d) × [2-9] =)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_machine",
+   "grades": "G4 G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:Find the output|Find the input|function machine)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "sequence",
+   "grades": "K G1 G2 G3 G4 G5",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:Count (on |back )?(and back )?in \\d+s|Count back in|missing multiples|Fill (in )?the track|number track|Complete the track|Fill in the number line|Complete the number line|Write the next 3)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_double",
+   "grades": "K G1 G2",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:\\bDouble \\d+\\b|Half of \\d+|Halve \\d+|\\d+ ÷ 2 =|find double|Find double|Double it)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_missing",
+   "grades": "G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:(missing (number|value)s?|Fill in each blank|missing numbers).*(×|÷))",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_share",
+   "grades": "G1 G2 G3",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:\\bShare \\d+|into \\d+ equal groups|go into bags of|How many groups of \\d|Group into \\d+s|groups of \\d+\\?)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_array",
+   "grades": "G2 G3",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:\\barray|rows of|columns|towers of)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_groups",
+   "grades": "G1 G2 G3",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:equal groups|groups of \\d+ =|Find how many altogether|Count the groups|Count the (eggs|dice|counters)|How many counters|boxes in each box|groups ×|in each box|on each plate|How many apples\\?)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  },
+  {
+   "type": "multdiv_fact",
+   "grades": "G2 G3 G4",
+   "pattern": "^(?=\\| (?:Complete\\. )?(?:[\\d,]+ [+−×÷] )+[\\d,]+ =\\s*$|\\| Write <, > or =\\. [\\d,]+ [\\d,]+$).*?(?:\\b\\d+ (×|÷) \\d+ =|Find the answers?|Multiply or divide|Divide by \\d+\\.|Find the facts)",
+   "note": "borrowed from multdiv_rules.json: a bare sum"
+  }
+ ]
+}

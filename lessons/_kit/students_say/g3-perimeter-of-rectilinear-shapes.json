@@ -1,0 +1,30 @@
+{
+ "slug": "g3-perimeter-of-rectilinear-shapes",
+ "scripts": {
+  "c4fa55912d": "× 4 is *double*, / then double again. | Double 8 is [16]. / Double 16 is [32]. / 8 × 4 = [32].",
+  "3201ae0ff2": "*Area* is the squares / that cover the shape. | 2 rows of 5. / 5 + 5 = [10]. / It is [10] square cm.",
+  "e9b5d9418e": "*Divide* undoes multiply. | 4 × [7] = 28. / 28 ÷ 4 = [7].",
+  "098ab660f4": "*Halfway* rounds up. | 750 is halfway / between 700 and 800. / It rounds to [800].",
+  "7225ea905b": "*Opposite sides* are equal. | 6 + 3 = [9]. / 2 × 9 = [18] cm.",
+  "a978b56310": "Each straight edge / is *1 side*. | The shape has [6] sides.",
+  "b00637887a": "I add in *any order*. | 8 + 3 = [11]. / 11 + 5 = [16].",
+  "0725b8cb39": "I count the *sides*. / I add every side once. | [6] sides, / so I add [6] lengths. / The perimeter is [22] cm.",
+  "20564a3a49": "Each square edge / is *1 cm*. | 3 + 2 + 2 / + 2 + 5 + 4 / = [18] cm.",
+  "efbf51db06": "*6 sides* means 6 numbers. | 6 + 2 + 3 / + 3 + 3 + 5 / = [22] cm.",
+  "997d31032a": "*8 sides* means 8 numbers. / I tick each side. | The shape has [8] sides. / The perimeter is [24] cm.",
+  "888f9aab6d": "Each square edge / is *1 cm*. | 2 + 2 + 2 / + 2 + 4 + 4 / = [16] cm.",
+  "fa33b42434": "*6 sides* means 6 numbers. | 8 + 3 + 3 / + 3 + 5 + 6 / = [28] m.",
+  "067da71717": "*6 sides* means 6 numbers. / Tiny added 5. | Tiny missed [2] cm. / The perimeter is [18] cm. / It is [False].",
+  "79179a9696": "I add *every side* once. | 5 + 4 + 2 / + 2 + 3 + 2 / = [18] cm. I circle [c].",
+  "d068abcfea": "Each square edge / is *1 cm*. | 3 + 1 + 1 / + 2 + 4 + 3 / = [14] cm.",
+  "e09218a5ac": "*6 sides* means 6 numbers. | 7 + 3 + 4 / + 4 + 2 + 6 / = [26] m.",
+  "a397b183d2": "*8 sides* means 8 numbers. | The perimeter is [24] cm. / 24 − 21 = [3]. / Tiny missed a [3] cm side.",
+  "c02ded8b2f": "*6 sides* means 6 numbers. | 7 + 3 + 4 / + 3 + 2 + 5 / = [24] cm.",
+  "00ae93dddf": "I add *every side* once. / The shape has 6 sides. | 5 sides is not enough. / It is [False].",
+  "ac9bd12b58": "*6 sides* means 6 numbers. | 5 + 2 + 3 / + 2 + 2 + 4 / = [18] cm.",
+  "b58043786b": "Each straight edge / is *1 side*. | The shape has [8] sides.",
+  "e3f2a3e5f4": "*Rectilinear*: straight sides / and only right angles. | I circle [A] and [B].",
+  "92d89dde1d": "*6 sides* means 6 numbers. | 4 + 2 + 2 / + 3 + 2 + 5 / = [18] m.",
+  "e01758c992": "I find each *perimeter*, / then compare. | A is [16] cm. / B is [14] cm. / [A] is greater."
+ }
+}

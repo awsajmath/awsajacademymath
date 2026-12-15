@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Divide decimals by integers",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Divide_decimals_by_integers-exit-1",
+   "n": 1,
+   "prompt": "Work out 7.32 ÷ 3 using short division.",
+   "kind": "text",
+   "answer_line": "7.32 ÷ 3 = ___",
+   "read_aloud": "Say: \"Work out 7.32 ÷ 3 using short division.\" Point to the picture.",
+   "ccss": "5.NBT.B.7",
+   "source_lesson": {
+    "title": "Divide decimals by integers",
+    "url": "lessons/g5-divide-decimals-by-integers/",
+    "problem": "Exit 1"
+   },
+   "answer": "2.44",
+   "answer_full": "2.44",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 246 108\" width=\"246\" height=\"108\"><rect x=\"8\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"8\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"54\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"54\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"100\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"100\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"146\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"146\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"192\" y=\"8\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><rect x=\"192\" y=\"54\" width=\"46\" height=\"46\" fill=\"white\" stroke=\"#cfe0ef\" stroke-width=\"1.5\"/><path d=\"M 54 96 L 54 54 L 238 54\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"31.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"77.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7</text><circle cx=\"123.0\" cy=\"86.0\" r=\"4.5\" fill=\"#222\"/><circle cx=\"123.0\" cy=\"40.0\" r=\"4.5\" fill=\"#222\"/><text x=\"169.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">3</text><text x=\"215.0\" y=\"87.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text></svg>",
+   "work": "<p class=\"frame\">7.32 ÷ 3 = <span class=\"box\" style=\"min-width:32mm;min-height:14mm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we divide 7.32 by 3.",
+    "ell": "Read it aloud. Point to the grid.",
+    "tier2": "Counters allowed. No other help."
+   }
+  },
+  {
+   "id": "G5_Divide_decimals_by_integers-exit-2",
+   "n": 2,
+   "prompt": "8.24 ÷ 4 = 2.06. What is 82.4 ÷ 4? How do you know?",
+   "kind": "text",
+   "answer_line": "82.4 ÷ 4 = ___",
+   "read_aloud": "Say: \"8.24 ÷ 4 = 2.06. What is 82.4 ÷ 4? How do you know?\"",
+   "ccss": "5.NBT.B.7",
+   "source_lesson": {
+    "title": "Divide decimals by integers",
+    "url": "lessons/g5-divide-decimals-by-integers/",
+    "problem": "Exit 2"
+   },
+   "answer": "20.6. 82.4 is 10 times bigger than 8.24, so the answer is 10 times bigger.",
+   "answer_full": "20.6. 82.4 is 10 times bigger than 8.24, so the answer is 10 times bigger.",
+   "work": "<p class=\"frame\">82.4 ÷ 4 = <span class=\"box\" style=\"min-width:34mm;min-height:14mm\"></span></p><div class=\"wline\"></div>",
+   "teacher": {
+    "introduce": "In this problem we use 8.24 ÷ 4 to find 82.4 ÷ 4.",
+    "ell": "Read it aloud. Teach “how do you know?” = explain.",
+    "tier2": "Allow a place value chart."
+   }
+  }
+ ]
+}

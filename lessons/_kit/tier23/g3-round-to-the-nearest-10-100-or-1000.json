@@ -1,0 +1,31 @@
+{
+ "slug": "g3-round-to-the-nearest-10-100-or-1000",
+ "lines": {
+  "f14efe8388": "Give the fact: 6 × 8 = 48 is written. Student says 8 × 6 and why it is the same.",
+  "449b13e434": "Smaller: read 7:00 first (long hand on 12). Then move it to the 3 and count 5, 10, 15.",
+  "73fb5c3df9": "Fewer: count the pentagon only (5). Then the octagon, then add.",
+  "392bcb9af2": "Smaller: QR 1 and 50 dh first: QR 1 and 50 dh. Then count on 25 dh, then 5 dh.",
+  "4bf32d16e5": "Pattern first: count in thousands: 1,000, 2,000, 3,000. Ask, which comes after 2 thousands?",
+  "e78637e863": "Choice of 2: 620 or 630. Count the jumps: 8 back, 2 on.",
+  "120b563788": "Choice of 2: 3 or 8. Write 3,851 in a place value chart first and say each column.",
+  "012dc18a41": "Say it first: chant the 3 rules with a place value chart. Then point to the column for each one.",
+  "a7a59bbcc0": "Smaller: round 78 to the nearest 10 first (80). Then 2,478.",
+  "34fbd2e403": "Smaller: round 478 to the nearest 100 first (500). Then 2,478.",
+  "cb777a9bfa": "Choice of 2: 2,000 or 3,000. Ask, is 2,478 before or after 2,500?",
+  "fcf0c39d83": "Choice of 2: 5,830 or 5,840. Underline the ones digit, 6, first.",
+  "669f690202": "Give the first step: 9,515 is between 9,500 and 9,600 is written. Student says which is closer.",
+  "24113f3865": "Say it first: a 5 rounds up to the next ten. Then 15 rounds to 20, then 9,515.",
+  "6fb68f6a4c": "Choice of 2: 9,000 or 10,000. Prerequisite first: say 10 thousands make 10,000.",
+  "a4880b97dc": "Fewer: round to the nearest 10 and 100 only. Say the column to check first.",
+  "27c0a27236": "Smaller: round 52 to the nearest 10 first (50). Then 3,452.",
+  "15b4848233": "Choice of 2: 7,300 or 7,400. Halfway is 7,350: before or after?",
+  "178d8ba516": "Choice of 2: 6,000 or 7,000. Halfway is 6,500: before or after?",
+  "193d992e6c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "49a4e98ca5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "bd655c053f": "Fewer: nearest 10 only: 2,004 is between 2,000 and 2,010. Then the other two.",
+  "c78b3d27c6": "Fewer: do 8,962 only. Give the 2 hundreds: 8,900 and 9,000.",
+  "c18380eec6": "Fewer: check 3 numbers only: 4,499, 4,500 and 4,950. Ask, closer to 4,000 or 5,000?",
+  "2fe750df80": "Choice of 2: 4,500 or 4,600. Show 4,549 on a 4,500 to 4,600 line; mark halfway 4,550.",
+  "dad232657e": "Prerequisite first: list 3 numbers that round to 2,600 (2,580, 2,600, 2,620). Then round each to 1,000."
+ }
+}

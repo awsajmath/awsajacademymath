@@ -1,0 +1,30 @@
+{
+ "slug": "g5-divide-by-a-decimal",
+ "lines": {
+  "91afe7b25e": "Give the fact: 10 × 8 = 80 is written. Student takes away 1 eight.",
+  "ba350e031e": "Prerequisite first: 0.4 = 0.40. Then compare 40 and 38 hundredths.",
+  "00566db8c3": "Give the first step: 46 × 3 = 138 is written. Student does 46 × 20, then adds.",
+  "b17c700842": "Smaller: count the cubes in 1 layer first. Then 2 layers.",
+  "157d1f64d9": "Pattern first: count in 2s to 10. Count the steps.",
+  "da9febab87": "Prerequisite first: 6 tenths × 10 is 60 tenths. Then say 6.",
+  "6380075f54": "Smaller: 1.4 as tenths first (14). Then 2.4.",
+  "46c6db180c": "Say it first: student says 1 is 10 tenths. Then ring 2 tenths at a time.",
+  "b604f3b908": "Prerequisite first: 10 ÷ 2 = 5. Then 10 tenths in groups of 2 tenths.",
+  "005ae3acbd": "Give the fact: 12 ÷ 3 = 4. Then say 1.2 is 12 tenths.",
+  "3e0411c128": "Give the first step: 36 ÷ 4 is written. Student finds the answer.",
+  "310d2e578c": "Prerequisite first: 12 + 12 + 12 + 12 = 48. Then count the color groups.",
+  "b745f7373c": "Smaller: how many 0.5s in 1 first. Then in 2.",
+  "68214afe32": "Give the first step: 48 ÷ 6 is written. Student finds the answer.",
+  "608e2a65a9": "Smaller: how many QR 0.25 coins in QR 1 first. Then QR 3.",
+  "749bd0b027": "Prerequisite first: fold a strip in 2 and count the halves.",
+  "78a65e6e57": "Give the fact: 8 ÷ 2 = 4. Then say 0.8 is 8 tenths.",
+  "a9ca69319b": "Give the first step: 27 ÷ 9 is written. Student finds the answer.",
+  "16779924de": "Smaller: how many 0.5s in 1 first (2). Then in 3.",
+  "16c432fea3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d654188384": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "76a1835e8d": "Prerequisite first: 12 + 12 + 12 = 36. Then count the color groups.",
+  "1c32820228": "Fewer: check 5.6 ÷ 0.7 = 8 only. Give the first step: 56 ÷ 7.",
+  "1ec33203da": "Smaller: 1 ÷ 0.2 = 5 first. Then 6 ÷ 0.2.",
+  "803a30095b": "Give the first step: QR 2.80 left is written. Student does 280 ÷ 35."
+ }
+}

@@ -166,6 +166,11 @@
   const dropCoach = () => { if (coachEl) coachEl.remove(); if (ringEl) ringEl.remove(); coachEl = ringEl = coachCtx = null; };
   // a first-time tip stays while the tool is used; a press anywhere else (the title bar, the lesson, a dialog) puts it away for now
   document.addEventListener('pointerdown', e => { if (coachEl && coachCtx && !coachEl.contains(e.target) && !coachCtx.root.contains(e.target)) dropCoach(); }, true);
+  // Magic color over a tool's picture: magic.js (on window, first) colours the part; the tool's own tap (shade a part, add a
+  // counter) must not also run, so the press stops here, before it reaches the picture (Tim 14 Dec item 7)
+  ['pointerdown', 'pointerup'].forEach(t => document.addEventListener(t, e => {
+    if (document.body.classList.contains('mg-color') && e.target.closest && e.target.closest('.wyt .wy-svg')) e.stopPropagation();
+  }, true));
   const SKIP = ['ink'];
   const snap = s => JSON.stringify(s, function (k, v) { return this === s && SKIP.includes(k) ? undefined : v; });
   const hash = o => { const s = JSON.stringify(o || {}); let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
@@ -185,14 +190,15 @@
     // the shared tool frame (TOOLS_PLAN, 4 Dec): the picture fills the top; under it the step words, then the tool's own
     // readings and big buttons / steppers, then the frame's bottom bar (Load this problem, Start again, Show steps,
     // Show answer, Undo, pen, A− / A+, help, Feedback). The window's title bar keeps only the title and close.
-    root.innerHTML = `<div class="wy-main"><div class="wy-host"><div class="wy-pic"><div class="wy-head" style="height:${def.headH || 0}px"></div>` +
-      `<div class="wy-psvg"><div class="wy-svg"></div><div class="wy-pen" hidden></div></div></div></div></div>` +
+    root.innerHTML = `<div class="wy-mrow" hidden></div>` +
+      `<div class="wy-main"><div class="wy-host"><div class="wy-pic"><div class="wy-head" style="height:${def.headH || 0}px"></div>` +
+      `<div class="wy-psvg"><div class="wy-svg"></div><div class="wy-pen" hidden></div></div></div></div><div class="wy-dm" hidden></div></div>` +
       `<div class="wy-say" aria-live="polite" hidden></div><div class="wy-note" aria-live="polite"></div>` +
       `<div class="wy-top"><div class="wy-vals"></div><div class="wy-inkbar" hidden></div></div>` +
       `<div class="wy-bar" role="toolbar" aria-label="Tool buttons"></div><div class="wy-gear" hidden></div>`;
     host.appendChild(root);
     const q = x => root.querySelector(x);
-    const v = { root, vals: q('.wy-vals'), inkbar: q('.wy-inkbar'), note: q('.wy-note'), head: q('.wy-head'), box: q('.wy-svg'), pen: q('.wy-pen'), host: q('.wy-host'), pic: q('.wy-pic'), bar: q('.wy-bar'), say: q('.wy-say'), gear: q('.wy-gear') };
+    const v = { root, vals: q('.wy-vals'), inkbar: q('.wy-inkbar'), note: q('.wy-note'), head: q('.wy-head'), box: q('.wy-svg'), pen: q('.wy-pen'), host: q('.wy-host'), pic: q('.wy-pic'), bar: q('.wy-bar'), say: q('.wy-say'), gear: q('.wy-gear'), mrow: q('.wy-mrow'), dm: q('.wy-dm') };
     const pkey = opts.problem != null ? opts.problem : (Object.keys(cfg).length ? probKey() : 'menu');
     const store = opts.store || (K_STATE + lessonId() + ':' + pkey + ':' + def.key + ':' + hash(cfg));
     const pref = LS.get(K_PREF + def.key, {}) || {};
@@ -216,7 +222,7 @@
     ctx.act = fn => { leaveSteps(ctx); ctx.save(); let r; try { r = fn(); } catch (e) { ctx.hist.pop(); throw e; } if (r === false) ctx.hist.pop(); ctx.draw(); return r; };
     ctx.undo = () => { if (ctx.stp) { leaveSteps(ctx, true); return ctx.draw(); } const j = ctx.hist.pop(); if (!j) return; const ink = ctx.s.ink; restore(ctx, JSON.parse(j)); ctx.s.ink = ink; ctx.sel = null; ctx.draw(); };
     ctx.reset = () => { leaveSteps(ctx); ctx.save(); restore(ctx, JSON.parse(ctx.start)); ctx.s.ink = []; ctx.sel = null; ctx._sideNo = null; /* the layout is chosen again for the start */ if (def.onReset) def.onReset(ctx); ctx.draw(); };
-    ctx.draw = () => { ctx._rw = v.host.clientWidth; ctx._rh = v.host.clientHeight - HH(ctx); ctx.minFs = 0; ctx._hid = 0; def.draw(ctx); stepHi(ctx); paintInk(ctx); focusables(ctx); header(ctx); paintBar(ctx); persist(ctx); fit(ctx); };
+    ctx.draw = () => { ctx._rw = v.host.clientWidth; ctx._rh = v.host.clientHeight - HH(ctx); ctx.minFs = 0; ctx._hid = 0; def.draw(ctx); stepHi(ctx); paintInk(ctx); focusables(ctx); header(ctx); paintBar(ctx); paintDemo(ctx); persist(ctx); fit(ctx); if (ctx._anim) { const f = ctx._anim; ctx._anim = null; try { f(); } catch (e) { /* an animation that does not fit */ } } };
     // readable drawings (tool_read): the room the picture has (px), the size the smallest number students read should show
     // at (px, grows with A− / A+), and a tool's text scale. A tool sets ctx.minFs (drawing units) in draw: the kit then
     // never draws the picture so small that this text is under txtPx (the panel scrolls instead; a band asks for the height)
@@ -232,6 +238,8 @@
     ctx.partAt = el => (el && def.part) ? def.part(ctx, el) : null;
     ctx.getColour = id => def.getCol ? def.getCol(ctx, id) : null;
     ctx.setColour = (id, c) => { if (!def.setCol || !id) return false; ctx.save(); def.setCol(ctx, id, c || null); ctx.draw(); return true; };
+    // Magic color inside a closed loop drawn with the pen on the tool (Tim 14 Dec item 7): the loop fills; the same color again clears it
+    ctx.inkFillAt = (x, y, c) => inkFillAt(ctx, x, y, c);
     ctx.summary = () => def.summary ? def.summary(ctx) : JSON.parse(snap(ctx.s));
     ctx.setZoom = z => { const z0 = ctx.z; ctx.z = clamp(+(+z).toFixed(2), 0.7, 1.45); root.style.setProperty('--z', ctx.z); savePref(ctx); ctx.draw();
       if (ctx.win && ctx.win._wyZoom) ctx.win._wyZoom(z0, ctx.z); if (ctx.win && ctx.win._wyFit) ctx.win._wyFit();
@@ -251,6 +259,7 @@
     v.vals.addEventListener('click', e => headClick(ctx, e));
     v.vals.addEventListener('pointerdown', e => { const b = e.target.closest && e.target.closest('[data-cd]'); if (b && !b.disabled && !e.button) hold(ctx, b, e); });
     v.bar.addEventListener('click', e => barClick(ctx, e));
+    v.mrow.addEventListener('click', e => demoClick(ctx, e)); v.dm.addEventListener('click', e => demoClick(ctx, e));
     v.gear.addEventListener('click', e => { const b = e.target.closest && e.target.closest('button'); if (!b) return; if (b.dataset.cc) return headClick(ctx, e); barClick(ctx, e); });
     v.gear.addEventListener('pointerdown', e => { const b = e.target.closest && e.target.closest('[data-cd]'); if (b && !b.disabled && !e.button) hold(ctx, b, e); });
     v.gear.addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); gear(ctx, false); } });
@@ -265,17 +274,36 @@
       e.preventDefault(); def.tap(ctx, el, rectAt(el));
     });
     if (def.mount) def.mount(ctx);
+    replan(ctx);
     ctx.draw();
     ctx.pk = pkey; LIVE.add(ctx); syncPlayerPen();
+    // a tool with a Show me demo opens on the problem, loaded (Tim 11 Dec: easy, 1 to 3 steps to use)
+    if (!ctx.loaded && def.demo && opts.problem == null && !opts.store) { try { ctx._canLoad = null; if (canLoad(ctx)) loadThis(ctx); } catch (e) { /* nothing to load */ } }
     window.AwsajTK.last = ctx;
-    coach(ctx, false);
+    // no first-time tips pop up by themselves (Tim, 6 Dec: nothing about tools pops up unasked); the ? help shows them on a tap
     return ctx;
   }
   /* a new problem (Tim, 29 Nov): every open tool starts again for it: blank, or with the new problem's numbers when the
      "Open tools with this problem's numbers" setting is on. The last problem's work is kept, and comes back with that problem. */
   let lastPk = null;
+  function closeAllTools() {
+    document.querySelectorAll('body .panel').forEach(p => {
+      if (!(p._tk || p.classList.contains('wyp') || p.dataset.tool || p.classList.contains('wy'))) return;
+      try { if (p._tk) closeWin(p, false); else p.remove(); } catch (e) { p.remove(); }
+    });
+    closePops();
+  }
   function problemChanged() {
-    const pk = probKey(); if (pk === 'none') return;
+    const pk = probKey();
+    // where the class is: the problem, else (a slide with several problems and none picked) the slide or sheet page
+    let at = pk;
+    if (pk === 'none') { try { const N = window.AwsajPlayer.nav; at = 'none:' + N.mode() + ':' + (N.mode() === 'sheet' && N.sheetQ && N.sheetQ() ? N.sheetQ().q : N.cur()); } catch (e) { at = 'none'; } }
+    // only when the teacher moves on: not on the page's first problem (a reload keeps the tabs and the tab that was open)
+    const moved = lastPk != null && lastPk !== at; lastPk = at;
+    // a new problem closes EVERY open tool (Tim 14 Dec: "a rule to automatically close all tools when a new problem is
+    // got to"): the class starts the new problem clean; each tool's work for the last problem is saved and comes back with it
+    if (moved) { closeAllTools(); return; }
+    if (pk === 'none') return;
     LIVE.forEach(ctx => {
       if (!ctx.root.isConnected || ctx.opts.problem != null || ctx.opts.store || ctx.pk === pk) return;
       try {
@@ -291,13 +319,9 @@
         const saved = LS.get(store, null);
         if (saved && saved.v === 1 && saved.s && typeof saved.s === 'object') { restore(ctx, saved.s); ctx.s.ink = Array.isArray(saved.s.ink) ? saved.s.ink : []; }
         else if (def.load) def.load(ctx);
-        closePops(); ctx.draw();
+        closePops(); replan(ctx); ctx.draw();
       } catch (e) { }
     });
-    // a tool open in its tab: switch to this problem's first best tool, loaded (Tim, 4 Dec). Only when the teacher moves
-    // to another problem: not on the page's first problem (a reload keeps the tabs and the tab that was open)
-    const moved = lastPk != null && lastPk !== pk; lastPk = pk;
-    if (moved && window.AwsajAplus && [...LIVE].some(c => c.root.isConnected && c.root.closest && c.root.closest('.appane-tool'))) openBest(0);
   }
   function restore(ctx, o) { const s = ctx.s; Object.keys(s).forEach(x => delete s[x]); Object.assign(s, o); s.rev = s.rev || {}; s.col = s.col || {}; s.ink = s.ink || []; if (ctx.def.fix) ctx.def.fix(ctx); }
   let saveT = 0;
@@ -317,8 +341,9 @@
     const aw = v.host.clientWidth, ah = v.host.clientHeight - headH;
     // narrow / compact / slim in A+ units: a room that grew with A+ keeps the header's layout (it does not wrap to more rows)
     // (its fixed margins grow the room a little more than z: 20 px of slack)
-    const zr = Math.max(1, ctx.z || 1), rw = ctx.root.clientWidth / zr; ctx.root.classList.toggle('narrow', rw > 0 && rw < (zr > 1 ? 620 : 600)); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
+    const zr = Math.max(1, ctx.z || 1), rw = ctx.root.clientWidth / zr; ctx.root.classList.toggle('narrow', rw > 0 && rw < (zr > 1 ? 620 : 600)); ctx.root.classList.toggle('dmstack', rw > 0 && rw < 860); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
     ctx.root.classList.toggle('slim', rw > 0 && rw < 760);
+    if (!v.say.hidden || ctx.root.classList.contains('wy-sayon')) sayPlace(ctx);
     if (aw <= 0) return;
     if (ctx.v.bar.clientWidth !== ctx._bw) { ctx._bw = ctx.v.bar.clientWidth; barRow(ctx); }
     if (side(ctx, aw, ah)) return;          // the header moved beside (or back over) the picture: fit runs again for the new room
@@ -355,7 +380,7 @@
     // none = a grid or array (square fit): beside whenever that draws it bigger
     const L = typeof ctx.def.ctrlAt === 'function' ? ctx.def.ctrlAt(ctx) : ctx.def.ctrlAt,   // or by problem type: a function of ctx
     tall = L === 'side' && tab;
-    if ((z <= 1 && !tab) || (ctx.def.fluid && !tall) || ctx.def.noSide || L === 'under' || (!tall && !(ctx.W > 0 && ctx.H > 0))) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
+    if ((z <= 1 && !tab) || (ctx.def.fluid && !tall) || ctx.def.noSide || r.classList.contains('wy-dmon') || L === 'under' || (!tall && !(ctx.W > 0 && ctx.H > 0))) { if (on) { r.classList.remove('wy-side'); return true; } return false; }
     const sw = Math.round((tab ? 260 : 220) * z);      // the column beside the picture (its bar: two or three rows of big buttons)
     // the controls must fit their column without scrolling (a short band): else they stay under the picture at this size
     if (on) barRow(ctx);                 // the bar in the column takes its short words first, then the column is measured
@@ -374,7 +399,7 @@
   }
   const nCtl = ctx => ctx.v.vals.innerText.length + '.' + ctx.v.vals.querySelectorAll('button').length;   // which controls show
   // the height of everything under the picture: the step words, the note, the readings and buttons, the bottom bar
-  const ctrlH = ctx => ['say', 'note', 'bar'].reduce((a, k) => a + (ctx.v[k].offsetHeight || 0), ctx.v.vals.parentNode.offsetHeight || 0);
+  const ctrlH = ctx => (ctx.root.classList.contains('wy-sayon') ? ['note', 'bar'] : ['say', 'note', 'bar']).reduce((a, k) => a + (ctx.v[k].offsetHeight || 0), ctx.v.vals.parentNode.offsetHeight || 0);
   // the height (px) the tool would like for its picture at a readable size: its chrome + the picture
   function wantH(ctx) {
     const { v } = ctx; if (!ctx.root.isConnected) return 0;
@@ -386,7 +411,11 @@
   function ctxSize(ctx, W, H) { if (ctx.W !== W || ctx.H !== H) { ctx.W = W; ctx.H = H; } fit(ctx); }
   function toast(host, msg) {
     host.querySelectorAll('.wy-toast').forEach(t => t.remove());
-    const t = document.createElement('div'); t.className = 'wy-toast'; t.setAttribute('role', 'status'); t.textContent = msg; host.appendChild(t);
+    const t = document.createElement('div'); t.className = 'wy-toast'; t.setAttribute('role', 'status'); t.textContent = msg;
+    // in a window: the message sits in the title bar, beside the title, so it never covers the picture (tool audit fault 3)
+    const win = host.closest && host.closest('.wyp'), ph = win && win.querySelector('.ph');
+    if (ph) { ph.querySelectorAll('.wy-toast').forEach(x => x.remove()); t.classList.add('wy-toast-ph'); ph.appendChild(t); setTimeout(() => t.remove(), 2600); return; }
+    host.appendChild(t);
     // over the picture, never over the tool's bottom bar (Start again, Show answer) or its own buttons
     const bar = host.querySelector(':scope > .wy-bar'), top = host.querySelector(':scope > .wy-top');
     const say = host.querySelector(':scope > .wy-say:not([hidden])');
@@ -481,13 +510,17 @@
   // gear, in one large panel over the tool (never a small drop-down): the tool's options (opt: true), Undo, pen, A− / A+, help.
   function paintBar(ctx) {
     const { s, v } = ctx, all = !!s.all, ans = hasAnswer(ctx), st = ctx.stp, n = st ? st.list.length : 0;
-    const can = canLoad(ctx), playing = !!(st && st.play);
+    const can = canLoad(ctx), playing = !!(st && st.play), dmo = !!ctx.dplan;
+    // a tool with Show me plans, a problem loaded, and no plan for it: its general steps and its own readout may not fit
+    // this problem (design review, 12 Dec: "240 ÷ 60 = 4", "Squares 54" on a parallelogram), so no Show steps / Show answer
+    const nod = !!(ctx.def.demo && ctx.loaded && !ctx.dplan);
     v.bar.innerHTML = '<div class="wy-bl">' +
-      BB('load', 'download', 'Load this problem', { cls: 'wy-load' + (ctx.loaded ? ' done' : ''), adis: !can, ws: 'Load',
-        title: can ? (ctx.loaded ? 'Load this problem again: its numbers, the answer hidden' : 'Load this problem: its numbers, the answer hidden') : 'This problem has nothing to load in this tool' }) +
-      `<button type="button" class="wy-eye" data-t="eye"${ans ? '' : ' hidden'} aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}" aria-label="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span class="wl">${all ? 'Hide answer' : 'Show answer'}</span><span class="ws">${all ? 'Hide' : 'Answer'}</span></button>` +
-      BB('steps', 'list-ordered', st && st.i && st.i < n ? 'Next step' : 'Show steps', { cls: 'wy-steps', hid: !ans, title: 'Show the next step of how the answer is found', ws: 'Steps' }) +
-      BB('play', playing ? 'pause' : 'play', playing ? 'Pause' : 'Play', { cls: 'wy-play', hid: !(st && st.looped && n && !RM()), pr: playing, title: playing ? 'Pause the steps' : 'Play the steps again' }) +
+      (BB('load', 'download', 'Load this problem', { cls: 'wy-load' + (ctx.loaded ? ' done' : ''), adis: !can, ws: 'Load', hid: dmo,
+        title: can ? (ctx.loaded ? 'Load this problem again: its numbers, the answer hidden' : 'Load this problem: its numbers, the answer hidden') : 'This problem has nothing to load in this tool' })) +
+      `<button type="button" class="wy-eye" data-t="eye"${ans && !nod ? '' : ' hidden'} aria-pressed="${all}" title="${all ? 'Hide answer' : 'Show answer'}" aria-label="${all ? 'Hide answer' : 'Show answer'}">${icon(all ? 'eyeoff' : 'eye')}<span class="wl">${all ? 'Hide answer' : 'Show answer'}</span><span class="ws">${all ? 'Hide' : 'Answer'}</span></button>` +
+      // two step buttons (Tim, 12 Dec: "Next Step, Play Steps"): one step a tap, or the steps playing by themselves
+      (BB('steps', 'fwd', 'Next step', { cls: 'wy-steps', hid: !ans || dmo || nod, title: 'Show the next step of how the answer is found', ws: 'Next step' }) +
+      BB('play', playing ? 'pause' : 'play', playing ? 'Pause' : 'Play steps', { cls: 'wy-play', hid: !ans || dmo || nod || RM(), pr: playing, title: playing ? 'Pause the steps' : 'Play the steps one after another', ws: playing ? 'Pause' : 'Play steps' })) +
       // Clear: the tool's own clear and the drawing; a tool with no clear of its own has one button, Clear = Start again
       (clearCtl(ctx) ? BB('clear', 'eraser', 'Clear', { title: 'Clear: ' + (clearCtl(ctx).label || 'clear').replace(/^Clear:?\s*/i, '').toLowerCase() + ', and the drawing', ws: 'Clear' }) +
         BB('reset', 'reset', 'Start again', { title: ctx.loaded ? 'Start again: back to the problem as loaded' : 'Start again: back to how it opened', ws: 'Again' })
@@ -497,10 +530,30 @@
       BB('gear', 'settings', 'More', { cls: 'wy-gearb', pr: !!ctx.gearOn, title: 'More buttons: options, Undo, pen, bigger writing, help' });
     // the words of the step on show, big, under the picture
     const say = st && st.i > 0 ? st.list[st.i - 1].say : st && st.looped && st.i === 0 ? 'The problem' : '';
-    v.say.hidden = !say;
-    v.say.innerHTML = say ? `<span class="wy-sn">${st.i ? `Step ${st.i} of ${n}` : 'Start'}</span><span class="wy-st">${fracText(say)}</span>` : '';
+    v.say.hidden = !say || ctx.mode === 'show';
+    const sayH = st && st.i > 0 && st.list[st.i - 1].html ? say : fracText(say);     // html: the tool's own trusted markup (FJ)
+    v.say.innerHTML = say ? `<span class="wy-sn">${st.i ? `Step ${st.i} of ${n}` : 'Start'}</span><span class="wy-st">${sayH}</span>` : '';
+    sayPlace(ctx);
     if (ctx.gearOn) paintGear(ctx);
     barRow(ctx);
+  }
+  /* the step words beside the picture, not under it (tool audit fault 4, 11 Dec): under the picture they took its height and
+     the model shrank to a thumbnail. Whenever that draws the picture bigger, the words stand in a card on the right of the
+     picture, like the Show me step card; a slim room, the A+ / tab column layout (wy-side) and Show me keep their own place. */
+  function sayPlace(ctx) {
+    const { v, root } = ctx, main = root.querySelector(':scope > .wy-main');
+    let side = !v.say.hidden && main && !root.classList.contains('wy-hasdm') && !root.classList.contains('wy-side') && !root.classList.contains('slim');
+    if (side) {
+      // beside only when that draws the picture at least as big as under it (a tall picture: beside; a wide strip: under)
+      const on = root.classList.contains('wy-sayon'), z = ctx.z || 1, M = main.clientWidth - 32;
+      const Hm = main.clientHeight + (on ? Math.max(64, v.say.scrollHeight ? 70 : 64) : 0) - HH(ctx) - 20;
+      const sayH = on ? 70 : (v.say.offsetHeight || 70), cardW = Math.min(330 * z, M * 0.38) + 16;
+      const wOf = (w, h) => (w > 0 && h > 0 ? Math.min(w, h * ctx.W / ctx.H) : 0);
+      side = ctx.W > 0 && ctx.H > 0 && wOf(M - cardW, Hm) >= wOf(M, Hm - (on ? 70 : sayH)) * (on ? 0.97 : 1.03);
+    }
+    if (side && v.say.parentNode !== main) main.appendChild(v.say);
+    else if (!side && v.say.parentNode !== root) root.insertBefore(v.say, v.note);
+    root.classList.toggle('wy-sayon', !!side);
   }
   // the bar keeps to one row: long words, else short words, else no icons on the left, else Feedback as its icon only,
   // else (a narrow tab) two rows
@@ -544,6 +597,7 @@
     if (['ink', 'help', 'fb'].includes(t) && ctx.gearOn) gear(ctx, false);
     if (t === 'undo') return ctx.undo();
     if (t === 'reset') { stopLoop(ctx); ctx.stp = null; ctx.reset(); return ctx.toast(ctx.loaded ? 'Back to the problem as loaded' : 'Back to the start'); }
+    if (t === 'demo') return setMode(ctx, 'show');
     if (t === 'nexttool') { const L = bestList(), i = L.findIndex(x => defFor(x.k) === def); return void openBest(i < 0 ? 0 : (i + 1) % L.length); }
     if (t === 'clear') {
       const c = clearCtl(ctx); stopLoop(ctx); if (ctx.stp) leaveSteps(ctx, true);
@@ -551,9 +605,9 @@
       else { ctx.s.ink = []; ctx.draw(); }
       return ctx.toast('Cleared');
     }
-    if (t === 'load') return loadThis(ctx);
+    if (t === 'load') return loadThis(ctx, true);
     if (t === 'steps') return nextStep(ctx);
-    if (t === 'play') { if (!ctx.stp) return; if (ctx.stp.play) pauseLoop(ctx); else startLoop(ctx, true); return paintBar(ctx); }
+    if (t === 'play') { if (!ctx.stp) { ctx.stp = mkSteps(ctx); } if (ctx.stp.play) pauseLoop(ctx); else startLoop(ctx, true); return paintBar(ctx); }
     if (t === 'eye') {
       // showing or hiding the answer is not a move (tool audit, 29 Nov): Undo stays for the class's own moves
       if (s.all) { leaveSteps(ctx, true); s.all = false; if (s.revBefore) { s.rev = s.revBefore; delete s.revBefore; } if (def.answer) def.answer(ctx, false); return ctx.draw(); }
@@ -587,10 +641,13 @@
     if (!l.length && A && A.bestList) { try { l = A.bestList() || []; } catch (e) { l = []; } }
     return l.filter(t => t && t.k && !t.planned && defFor(t.k));
   };
-  function openBest(i) {
+  // auto: the player opens it for a new problem (marked data-tk-auto, replaced at the next problem); else a click (kept)
+  let AUTO = false;
+  function openBest(i, auto) {
     const A = window.AwsajAplus, L = bestList(), t = L[i]; if (!A || !A.openTool || !t) return false;
-    const d = defFor(t.k), cfg = Object.assign({}, t); ['why', 'covers', 'planned', 'role', 'steps', 'partial'].forEach(x => delete cfg[x]);
-    A.openTool(Object.keys(cfg).length > 1 ? cfg : d.key);
+    const d = defFor(t.k), cfg = Object.assign({}, t); ['why', 'covers', 'planned', 'role', 'steps', 'partial', 'swapped'].forEach(x => delete cfg[x]);
+    AUTO = !!auto;
+    try { A.openTool(Object.keys(cfg).length > 1 ? cfg : d.key, { auto: !!auto }); } finally { AUTO = false; }
     setTimeout(() => { const c = [...LIVE].find(x => x.def === d && x.root.isConnected); if (c && !c.loaded) { c._canLoad = null; if (canLoad(c)) loadThis(c); } }, 350);
     return true;
   }
@@ -604,10 +661,16 @@
     return cells.length === 1 ? cells[0] : sec;
   }
   // text with stacked fractions written a/b (nav.js cleanText loses the slash)
-  function textOf(el, keepAns) {
+  function textOf(el, keepAns, noPic) {
     if (!el) return '';
     const c = el.cloneNode(true);
+    // a picture's own labels ("6 7 8 9 10 +1 +1") run into the words ("+1" + "7 + 3 =" reads as 17 + 3)
+    if (noPic) c.querySelectorAll('svg, canvas').forEach(x => x.remove());
+    // a problem's own styles, its number badge and the player's buttons are not its words ("1" + "5 + 4 =" is not 15 + 4)
+    c.querySelectorAll('style, script, .badge, .wtag, .ps-btn, .psb, .pm, .kd, .np-strip').forEach(x => x.remove());
     if (!keepAns) c.querySelectorAll('.answer').forEach(x => x.remove());
+    // blocks are separate lines ("Find 7 + 3." then "7 + 3 =" is not 3.7 + 3)
+    c.querySelectorAll('div, p, li, td, th, h1, h2, h3, h4, br, button').forEach(x => x.after(document.createTextNode(' ')));
     c.querySelectorAll('.sfrac, .fr, .frac').forEach(f => { const p = [...f.children].map(x => x.textContent.trim()).filter(Boolean); if (p.length >= 2) f.textContent = ' ' + p[0] + '/' + p[p.length - 1] + ' '; });
     return c.textContent.replace(/\s+/g, ' ').trim();
   }
@@ -649,9 +712,11 @@
     if (t) { cfg = norm(t); src = 'best'; }
     else if (real(offer)) { cfg = norm(offer); src = 'offer'; }
     else { const su = setupFor(key); if (su) { cfg = norm(su); src = 'row'; } }
+    // a fraction tool on a problem with no set-up for it: the problem's own fractions (FJ, Tim 14 Dec)
+    if (!cfg && def.fromFJ) { try { const J = FJ.parse(); const c = J && def.fromFJ(J); if (c) { cfg = norm(Object.assign({ k: def.key }, c)); src = 'fj'; } } catch (e) { } }
     if (!cfg) return null;
     const steps = t && Array.isArray(t.steps) ? t.steps : null;
-    ['why', 'covers', 'planned', 'role', 'steps', 'partial'].forEach(x => { delete cfg[x]; });
+    ['why', 'covers', 'planned', 'role', 'steps', 'partial', 'swapped'].forEach(x => { delete cfg[x]; });
     cfg.k = cfg.k || key;
     return { cfg: prepare(key, cfg, rec), steps, src, rec };
   }
@@ -660,17 +725,22 @@
     if (!ctx._canLoad || ctx._canLoad.pk !== pk) { let ok = false; try { ok = !!resolve(ctx.key, ctx.offer); } catch (e) { ok = false; } ctx._canLoad = { pk, ok }; }
     return ctx._canLoad.ok;
   }
-  function loadThis(ctx) {
+  function loadThis(ctx, keep) {
     const r = resolve(ctx.key, ctx.offer);
     if (!r) return ctx.toast('This problem has nothing to load in this tool');
     stopLoop(ctx); ctx.stp = null; ctx.save();
+    // a set-up that misses the problem's own numbers (7 + 3 = loads only 7): the tool fills them in from the sum (TOOLS_HANDOFF job 2)
+    if (ctx.def.fromSum) { try { const ex = probInfo().ex, c2 = ex && ctx.def.fromSum(Object.assign({}, r.cfg), ex); if (c2) r.cfg = Object.assign({ k: ctx.key }, c2); } catch (e) { } }
+    // def.fromProb(cfg, P): the same for a problem with no sum ("Area of a 5 cm by 3 cm rectangle", grid.js)
+    if (ctx.def.fromProb) { try { const c3 = ctx.def.fromProb(Object.assign({}, r.cfg), probInfo()); if (c3) r.cfg = Object.assign({ k: r.cfg.k || ctx.key }, c3); } catch (e) { } }
     const def = ctx.def, s1 = fresh(ctx, def.init(r.cfg, ctx) || {});
     ctx.loaded = r.cfg; ctx.ldSteps = r.steps; ctx.sel = null;
     restore(ctx, JSON.parse(snap(s1))); ctx.s.ink = []; ctx.start = snap(ctx.s);
     LS.set(ctx.store + ':ld', { cfg: r.cfg, steps: r.steps || null });
     if (def.onReset) def.onReset(ctx);
-    closePops(); ctx.draw();
-    ctx.toast('This problem is loaded. The answer is hidden.');
+    closePops(); replan(ctx, keep); ctx.draw();
+    // no "This problem is loaded. The answer is hidden." toast (tool audit fault 3, Tim 11 Dec): it covered the picture and
+    // the first step, and a loaded tool is plain from its picture
   }
 
   /* ---------------- Show steps (Tim, 4 Dec): each tap shows the next step of how the answer is found, on the picture, with
@@ -687,7 +757,10 @@
     const def = ctx.def, base = snap(ctx.s), gs = guideSteps();
     let list = [];
     const data = ctx.ldSteps && ctx.ldSteps.length ? ctx.ldSteps : null;
-    if (data && def.step) list = data.map((st, i) => ({ say: st.say || gs[i] || '', run: s => def.step(ctx, s, st, i) }));
+    // a fraction add / subtract problem: the tool's own part-by-part steps win over the data's (Tim 14 Dec)
+    let fj = false; if (def.joinFirst && def.steps) { try { list = (FJ.parse() && def.steps(ctx) || []).filter(Boolean); fj = list.length > 0; } catch (e) { list = []; } }
+    if (fj) { /* the part-by-part steps */ }
+    else if (data && def.step) list = data.map((st, i) => ({ say: st.say || gs[i] || '', run: s => def.step(ctx, s, st, i) }));
     // the tool's own words: they name the part each step lights and its running result (Tim, 4 Dec), so the guide's
     // "How to do it" lines no longer replace them
     else if (def.steps) { try { list = (def.steps(ctx) || []).filter(Boolean); } catch (e) { list = []; } }
@@ -716,7 +789,7 @@
     pauseLoop(ctx);
     const n = ctx.stp.list.length, i = ctx.stp.i >= n ? 1 : ctx.stp.i + 1;
     goStep(ctx, i);
-    if (i === n) startLoop(ctx);
+    paintBar(ctx);
   }
   // leave the steps: keep what shows now (keep) or go back to the state under the steps
   function leaveSteps(ctx, back) {
@@ -739,7 +812,211 @@
     st.t = setTimeout(tick, now ? 60 : TKX.loopPause);
     paintBar(ctx);
   }
-  const TKX = { stepMs: 1500, loopPause: 2600 };
+  const TKX = { stepMs: 1500, loopPause: 2600, demoMs: 2600, demoHopMs: 3400 };
+
+  /* ---------------- Show me | Try it (M18, Tim 11 Dec; mockup /mnt/project-files/m18-tools/mockups/numberline-*.png).
+     A tool with def.demo(ctx, P) opens on the problem in Show me: the problem's equation big over the picture (the numbers
+     it gives in yellow, the answer box filling with the answer in blue on the last step), and beside the picture one step
+     card at a time (a numbered circle, the step's words, Back and a big round Next; All steps at the end). Try it is the
+     tool by touch, with few buttons. One switch at the top: ▶ Show me | ✋ Try it (the Demonstrate / Explore switch).
+     def.demo(ctx, P) -> { eq(done) -> html or '', steps: [{ say: html, run(S), anim(ctx) }] } or null (no demo for this
+     problem). P: { text, ex: { a, op, b, r, miss } (the problem's sum, when it has one), ans: [numbers], gives: [numbers] }.
+     A step's run(S) changes the state from the step before (the steps are applied in order from the loaded state, like
+     Show steps); anim(ctx) runs after the step is drawn going forward (the number line's hops). The last step is the
+     answer (everything shown). Spans in say: .dm-y (a number the problem gives), .dm-o / .dm-g (parts, matching their
+     colors in the picture), .dm-a (the answer, blue). */
+  const OPS = { '+': '+', '−': '-', '-': '-', '–': '-', '×': '*', 'x': '*', '÷': '/' };
+  function probExpr(t) {
+    // "12 − 5 =", "50 + = 100" (a missing number), "3 × 4 = ?" ; the first sum in the problem's text
+    t = String(t || '').replace(/[□_]+/g, ' ? ');
+    const N = '(?<![\\d/])(?<!\\d[.,])(\\d[\\d,]*(?:\\.\\d+)?)(?![\\d/]|[,.]\\d)', O = '\\s*([+\\-−–×÷x])\\s*', m = t.match(new RegExp('(?<![+\\-−–×÷]\\s*)' + N + O + N + '\\s*=\\s*(\\?|\\d[\\d,]*(?:\\.\\d+)?(?![\\d/]|[,.]\\d)(?!\\s*[+\\-−–×÷]))?'));
+    if (m) return { a: parseNum(m[1]), op: OPS[m[2]], b: parseNum(m[3]), r: m[4] && m[4] !== '?' ? parseNum(m[4]) : null };
+    const m2 = t.match(new RegExp(N + O + '\\?\\s*=\\s*' + N));
+    if (m2) return { a: parseNum(m2[1]), op: OPS[m2[2]], b: null, r: parseNum(m2[3]), miss: 'b' };
+    const m3 = t.match(new RegExp(N + O + '=\\s*' + N));        // "50 + = 100" (the box is not in the text)
+    if (m3) return { a: parseNum(m3[1]), op: OPS[m3[2]], b: null, r: parseNum(m3[3]), miss: 'b' };
+    return null;
+  }
+  function probInfo() {
+    const rec = probRec(), el = probEl(), text = textOf(el), words = textOf(el, false, true);
+    // exA: a missing FIRST number ("? × 2 = 14", "□ + 5 = 9"); kept apart from ex so the tools that read ex stay as they are
+    const ma = String(words).replace(/[□_]+/g, ' ? ').match(/(?<![\d.,])\?\s*([+\-−–×÷x])\s*(\d[\d,]*(?:\.\d+)?)\s*=\s*(\d[\d,]*(?:\.\d+)?)(?![\d.,]\d|\s*[+\-−–×÷])/);
+    const exA = ma ? { a: null, op: OPS[ma[1]], b: parseNum(ma[2]), r: parseNum(ma[3]), miss: 'a' } : null;
+    return { text, exA, ex: probExpr(words) || probExpr(text), ans: answersOf(rec), gives: givensOf(rec), grade: grade() };
+  }
+  function replan(ctx, keep) {
+    stopAnim(ctx);
+    let p = null;
+    if (ctx.def.demo && ctx.loaded) { try { p = ctx.def.demo(ctx, probInfo()); } catch (e) { p = null; } }
+    ctx.dplan = p && Array.isArray(p.steps) && p.steps.length ? p : null;
+    if (!ctx.dplan) { if (ctx.mode === 'show') { ctx.stp = null; } ctx.mode = 'try'; return; }
+    // a press on Load in Try it stays in Try it (the class works on the problem); opening the tool starts on Show me
+    ctx.mode = keep && ctx.mode === 'try' ? 'try' : LS.get(K_PREF + 'mode', 'show') === 'try' ? 'try' : 'show';
+    if (ctx.mode === 'show') startDemo(ctx, 1, true);
+  }
+  function startDemo(ctx, i, quiet) {
+    const p = ctx.dplan; if (!p) return;
+    stopLoop(ctx);
+    if (!ctx.stp || !ctx.stp.demo) ctx.stp = { base: ctx.start || snap(ctx.s), list: p.steps, i: 0, play: false, looped: false, t: 0, demo: true };
+    if (!quiet) goDemo(ctx, i); else { ctx.stp.i = 0; goStepQuiet(ctx, i); }
+  }
+  // goStep without drawing (mount and load draw once after)
+  function goStepQuiet(ctx, i) {
+    const st = ctx.stp, n = st.list.length; i = clamp(i, 0, n);
+    restore(ctx, JSON.parse(st.base)); ctx.s.ink = ctx.s.ink || [];
+    for (let k = 0; k < i; k++) { const f = st.list[k].run; if (f) { try { f(ctx.s); } catch (e) { /* */ } } }
+    if (i === n) { ctx.s.revBefore = Object.assign({}, ctx.s.rev); ctx.s.all = true; if (ctx.def.answer) ctx.def.answer(ctx, true); } else ctx.s.all = false;
+    st.i = i; ctx.stepI = i;
+  }
+  function goDemo(ctx, i) {
+    const st = ctx.stp; if (!st) return;
+    stopAnim(ctx);
+    const fwd = i === st.i + 1, step = st.list[i - 1];
+    if (fwd && step && step.anim && !RM()) ctx._anim = () => { ctx.hop = step.anim(ctx) || null; };
+    goStep(ctx, i);
+  }
+  // Play steps in Show me (Tim, 12 Dec): the steps go on by themselves, a step with a hop gets time to finish; it stops at
+  // the answer, and any other tap stops it
+  function demoPlay(ctx) {
+    const st = ctx.stp; if (!st) return;
+    ctx.allOn = false; clearTimeout(st.t); st.play = true;
+    if (st.i >= st.list.length) { restore(ctx, JSON.parse(st.base)); st.i = 0; }
+    const tick = () => {
+      if (!LIVE.has(ctx) || !ctx.root.isConnected || ctx.stp !== st || !st.play || ctx.mode !== 'show') return;
+      goDemo(ctx, st.i + 1);
+      if (st.i >= st.list.length) { st.play = false; return paintDemo(ctx); }
+      const nx = st.list[st.i]; st.t = setTimeout(tick, nx && nx.anim && !RM() ? TKX.demoHopMs : TKX.demoMs);
+    };
+    if (st.i === 0) tick(); else { paintDemo(ctx); st.t = setTimeout(tick, 400); }
+  }
+  function stopAnim(ctx) { ctx._anim = null; if (ctx.hop && ctx.hop.stop) { try { ctx.hop.stop(); } catch (e) { /* */ } } ctx.hop = null; }
+  function setMode(ctx, m) {
+    if (!ctx.dplan) m = 'try';
+    LS.set(K_PREF + 'mode', m);
+    stopAnim(ctx);
+    if (ctx.stp) stopLoop(ctx);
+    if (m === 'show') { ctx.mode = 'show'; ctx.stp = null; ctx.allOn = false; restore(ctx, JSON.parse(ctx.start)); startDemo(ctx, 1); return; }
+    ctx.mode = 'try'; leaveSteps(ctx, true); ctx.s.all = false; ctx.draw();
+  }
+  function paintDemo(ctx) {
+    const { v } = ctx, p = ctx.dplan;
+    // Show me needs its steps: a move on the picture leaves them (ctx.act), which is Try it
+    if (ctx.mode === 'show' && !(ctx.stp && ctx.stp.demo)) ctx.mode = 'try';
+    const show = !!p && ctx.mode === 'show', st = ctx.stp, n = show ? st.list.length : 0, i = show ? st.i : 0;
+    ctx.root.classList.toggle('wy-dmon', show);
+    ctx.root.classList.toggle('wy-hasdm', !!p);
+    v.mrow.hidden = !p; v.dm.hidden = !show;
+    v.bar.hidden = show; ctx.v.vals.parentNode.hidden = show;
+    if (!p) { v.mrow.innerHTML = ''; v.dm.innerHTML = ''; return; }
+    const eq = p.eq ? p.eq(show ? i >= n : !!ctx.s.all) : '';
+    v.mrow.innerHTML = `<div class="wy-eqn">${eq || ''}</div>` +
+      `<div class="wy-mode" role="group" aria-label="Show me or try it"><button type="button" data-mode="show" aria-pressed="${show}">${icon('play')}<span>Show me</span></button>` +
+      `<button type="button" data-mode="try" aria-pressed="${!show}"><span class="wy-hand" aria-hidden="true">✋</span><span>Try it</span></button></div>` +
+      (show ? `<button type="button" class="wy-mi" data-dm="fb" title="Feedback on this tool" aria-label="Feedback on this tool">${icon('chat')}</button>` +
+        `<button type="button" class="wy-mi" data-dm="gear" title="More: pen, bigger writing, help" aria-label="More">${icon('settings')}</button>` : '') +
+      // plan.hint: one short line on what to try (Try it only), e.g. "Drag counters into the two parts."
+      (!show && p.hint ? `<div class="wy-hint">${icon('hand') || ''}<span>${p.hint}</span></div>` : '');
+    if (!show) { v.dm.innerHTML = ''; return; }
+    if (ctx.allOn) {
+      v.dm.innerHTML = `<ol class="dm-all">${st.list.map((x, k) => `<li><button type="button" data-dm="go" data-i="${k + 1}" class="${k + 1 === i ? 'on' : ''}${k + 1 === n ? ' ans' : ''}"><span class="dm-n">${k + 1}</span><span class="dm-t">${x.say}</span></button></li>`).join('')}</ol>` +
+        `<div class="dm-nav"><button type="button" class="dm-back" data-dm="allx" aria-label="Back to the step">${icon('back')}</button><span></span><button type="button" class="dm-next" data-dm="replay" aria-label="Show me again">${icon('reset')}</button></div>`;
+      return;
+    }
+    const step = st.list[i - 1] || { say: '' }, last = i >= n;
+    v.dm.innerHTML = `<div class="dm-card${last ? ' ans' : ''}" aria-live="polite"><span class="dm-n">${i}</span><span class="dm-t">${step.say}</span></div>` +
+      (p.opt ? `<button type="button" class="dm-opt" data-dm="opt" aria-pressed="${!!p.opt.on}">${esc(p.opt.label)}</button>` : '') +
+      `<div class="dm-nav"><button type="button" class="dm-back" data-dm="back" aria-label="Back a step"${i <= 1 ? ' disabled' : ''}>${icon('back')}</button>` +
+      (last ? `<button type="button" class="dm-allb" data-dm="all">${icon('list-ordered')}<span>All steps</span></button>` : `<span class="dm-dots" aria-label="Step ${i} of ${n}">${st.list.map((_, k) => `<i class="${k < i ? 'on' : ''}"></i>`).join('')}</span>`) +
+      `<button type="button" class="dm-next" data-dm="${last ? 'replay' : 'next'}" aria-label="${last ? 'Show me again' : 'Next step'}">${icon(last ? 'reset' : 'fwd')}<span>${last ? 'Again' : 'Next step'}</span></button></div>` +
+      (last ? '' : `<button type="button" class="dm-play" data-dm="dplay" aria-pressed="${!!st.play}">${icon(st.play ? 'pause' : 'play')}<span>${st.play ? 'Pause' : 'Play steps'}</span></button>`);
+  }
+  function demoClick(ctx, e) {
+    const b = e.target.closest && e.target.closest('button'); if (!b) return;
+    if (b.dataset.mode) return setMode(ctx, b.dataset.mode);
+    const t = b.dataset.dm, st = ctx.stp; if (!t) return;
+    if (t === 'fb') return feedback(ctx, b);
+    if (t === 'gear') return gear(ctx);
+    if (!st) return;
+    if (t === 'dplay') { if (st.play) { stopLoop(ctx); return paintDemo(ctx); } return demoPlay(ctx); }
+    stopLoop(ctx);
+    if (t === 'next') return goDemo(ctx, st.i + 1);
+    if (t === 'back') return goDemo(ctx, st.i - 1);
+    if (t === 'replay') { ctx.allOn = false; restore(ctx, JSON.parse(st.base)); st.i = 0; return goDemo(ctx, 1); }
+    if (t === 'all') { ctx.allOn = true; return paintDemo(ctx); }
+    if (t === 'allx') { ctx.allOn = false; return paintDemo(ctx); }
+    if (t === 'go') { ctx.allOn = false; return goDemo(ctx, +b.dataset.i); }
+    if (t === 'opt' && ctx.dplan.opt) { const p = ctx.dplan; p.opt.set(!p.opt.on); const k = st.i; ctx.stp = null; replan(ctx); if (ctx.stp) goDemo(ctx, Math.min(k, ctx.stp.list.length)); else ctx.draw(); }
+  }
+  // the equation strip's parts: a given number (yellow), the answer box (empty, or the answer in blue), the sign
+  const EQ = {
+    g: x => `<span class="eq-g">${esc(x)}</span>`,
+    a: (x, on) => on ? `<span class="eq-a">${esc(x)}</span>` : `<span class="eq-box" aria-label="the answer"></span>`,
+    op: o => `<span class="eq-op">${o === '-' ? '−' : o === '*' ? '×' : o === '/' ? '÷' : o}</span>`,
+    // the end of a Show me (Tim, 11 Dec): a Why line (why the answer is right) and a Class echo line (short, numbers bold blue)
+    why: x => `<span class="dm-whyl"><span class="dm-tag dm-why-t">Why?</span> ${x}</span>`,
+    // Tim (11 Dec, later): plain Class echo wording, no rhymes; a rhyme argument is ignored
+    echo: x => `<span class="dm-echo"><span class="dm-tag dm-echo-t">Class echo</span> ${x}</span>`,
+    b: x => `<b>${x}</b>`,
+    end: (why, echo, rhyme) => (why ? EQ.why(why) : '') + (echo ? EQ.echo(echo, rhyme) : ''),
+  };
+
+  /* ---------------- fraction parts (Tim 14 Dec: "show each part and how they join", 3/8 + 4/8): the problem's own
+     fractions with ONE denominator, added (2 to 4 of them) or subtracted (2), read from the problem on screen. Every fraction
+     tool plays the same steps: part 1 in blue, part 2 in orange (part 3 green, part 4 purple), then they join (or the
+     second part is taken away) and the total is said. FJ.parse() -> { op: '+' | '-', d, n: [3, 4], total } or null. */
+  const FJ = {
+    fill: ['#90C2F5', '#FFC48A', '#A5D6A7', '#CDB4F0'],                // part fills, in order (blue, orange, green, purple)
+    ink: ['#0D47A1', '#B85600', '#1B6B32', '#5E35B1'],                 // the same parts' words
+    cls: ['dm-fb', 'dm-o', 'dm-g', 'dm-p'],
+    NAMES: { 1: ['whole', 'wholes'], 2: ['half', 'halves'], 3: ['third', 'thirds'], 4: ['fourth', 'fourths'], 5: ['fifth', 'fifths'], 6: ['sixth', 'sixths'], 7: ['seventh', 'sevenths'], 8: ['eighth', 'eighths'], 9: ['ninth', 'ninths'], 10: ['tenth', 'tenths'], 12: ['twelfth', 'twelfths'], 100: ['hundredth', 'hundredths'] },
+    unit(d, n) { const w = FJ.NAMES[d] || [d + 'th', d + 'ths']; return n === 1 ? w[0] : w[1]; },
+    words: (n, d) => `${n} ${FJ.unit(d, n)}`,
+    sp: (i, x) => `<span class="${FJ.cls[i % 4]}">${esc(x)}</span>`,
+    // stacked fractions drawn in a picture (a number over a short line over a number) -> "3/8 + 4/8", left to right
+    svgText(el) {
+      const out = [];
+      (el ? [...el.querySelectorAll('svg')].filter(v => !(v.parentElement && v.parentElement.closest('svg'))) : []).forEach(svg => {
+        const T = [...svg.querySelectorAll('text')].map(t => ({ t: t.textContent.trim(), x: +t.getAttribute('x') || 0, y: +t.getAttribute('y') || 0 })).filter(o => o.t);
+        [...svg.querySelectorAll('line')].forEach(l => {
+          const x1 = +l.getAttribute('x1'), x2 = +l.getAttribute('x2'), y = +l.getAttribute('y1');
+          if (Math.abs(y - +l.getAttribute('y2')) > 1 || Math.abs(x2 - x1) > 90 || Math.abs(x2 - x1) < 8) return;
+          const cx = (x1 + x2) / 2, w = Math.abs(x2 - x1) / 2 + 6, near = o => Math.abs(o.x - cx) <= w && /^\d{1,3}$/.test(o.t);
+          const up = T.filter(o => near(o) && o.y < y && y - o.y < 60).sort((a, b) => b.y - a.y)[0], dn = T.filter(o => near(o) && o.y > y && o.y - y < 60).sort((a, b) => a.y - b.y)[0];
+          if (up && dn) out.push({ x: cx, s: up.t + '/' + dn.t });
+        });
+        T.filter(o => /^[+\-−–=]$/.test(o.t)).forEach(o => out.push({ x: o.x, s: o.t }));
+      });
+      return out.sort((a, b) => a.x - b.x).map(o => o.s).join(' ');
+    },
+    parse(text) {
+      let t = text; if (t == null) { try { const el = probEl(); t = (textOf(el, false, true) || '') + ' ' + FJ.svgText(el); } catch (e) { return null; } }
+      t = String(t || '');
+      const fr = []; const re = /(\d{1,3})\s*\/\s*(\d{1,3})(?![\d\/])\s*([+\-−–])?/g; let m, ops = [];
+      while ((m = re.exec(t))) { if (/\d/.test(t[m.index - 1] || '')) continue; fr.push([+m[1], +m[2]]); if (m[3]) ops.push(m[3] === '+' ? '+' : '-'); }
+      const add = ops.length ? ops.every(o => o === '+') : /\badd\b|\bsum\b|\baltogether\b|\bin all\b/i.test(t);
+      const sub = ops.length ? ops.every(o => o === '-') : /\bsubtract\b|\btake away\b|\bdifference\b|\bleft\b/i.test(t);
+      if (fr.length < 2 || (!add && !sub)) return null;
+      const d = fr[0][1]; if (d < 2 || d > 100 || !fr.every(f => f[1] === d)) return null;
+      // the fractions before "=" are the parts; one after it (a given answer) is left out
+      let parts = fr; const eq = t.indexOf('='); if (eq > 0) { const before = t.slice(0, eq).match(/(\d{1,3})\s*\/\s*(\d{1,3})/g) || []; if (before.length >= 2) parts = fr.slice(0, before.length); }
+      if (add && parts.length >= 2 && parts.length <= 4) return { op: '+', d, n: parts.map(f => f[0]), total: parts.reduce((a, f) => a + f[0], 0) };
+      if (sub && parts.length === 2 && parts[0][0] >= parts[1][0]) return { op: '-', d, n: parts.map(f => f[0]), total: parts[0][0] - parts[1][0] };
+      return null;
+    },
+    // the step words, the same in every tool
+    say(J, k) {
+      const W = n => FJ.words(n, J.d), ord = ['first', 'second', 'third', 'fourth'];
+      if (J.op === '+') {
+        if (k < J.n.length) return k === 0 ? `Show the first part: ${FJ.sp(0, W(J.n[0]))}.` : `Show the ${ord[k]} part in a new color: ${FJ.sp(k, W(J.n[k]))}.`;
+        const sum = J.n.map((n, i) => FJ.sp(i, W(n))).join(' + ');
+        return `Put them together: ${sum} = ${EQ.a(W(J.total), true)}.` + EQ.end(`Same size parts: add the ${FJ.unit(J.d, 2)}.`, `${J.n.map(n => '<b>' + n + '</b> ' + FJ.unit(J.d, n)).join(' plus ')} is <b>${J.total}</b> ${FJ.unit(J.d, J.total)}.`);
+      }
+      if (k === 0) return `Show the whole amount: ${FJ.sp(0, W(J.n[0]))}.`;
+      if (k === 1) return `Mark the part to take away: ${FJ.sp(1, W(J.n[1]))}.`;
+      return `Take it away: ${FJ.sp(0, W(J.n[0]))} − ${FJ.sp(1, W(J.n[1]))} = ${EQ.a(W(J.total), true)} left.` + EQ.end(`Same size parts: take away the ${FJ.unit(J.d, 2)}.`, `<b>${J.n[0]}</b> ${FJ.unit(J.d, J.n[0])} take away <b>${J.n[1]}</b> is <b>${J.total}</b> ${FJ.unit(J.d, J.total)}.`);
+    },
+    count: J => J.op === '+' ? J.n.length + 1 : 3,
+  };
 
   /* ---------------- models (TOOLS_PLAN decision 5): a set-up with models: [cfg, cfg, ...] and align: 'stack' | 'side' |
      'overlay' draws them in ONE tool, lined up for comparison. models(cfg) gives the list (each model gets the set-up's
@@ -965,11 +1242,32 @@
     });
   }
   const pathD = d => d.map((p, i) => (i ? 'L' : 'M') + p[0] + ' ' + p[1]).join('') + (d.length === 1 ? 'l.1 0' : '');
+  // a pen stroke is a closed loop when it ends near where it began (a hand-drawn circle rarely closes exactly)
+  function closedLoop(d) {
+    if (!d || d.length < 8) return false;
+    let len = 0, x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+    d.forEach((p, i) => { if (i) len += Math.hypot(p[0] - d[i - 1][0], p[1] - d[i - 1][1]); x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); });
+    const gap = Math.hypot(d[0][0] - d[d.length - 1][0], d[0][1] - d[d.length - 1][1]);
+    return x1 - x0 > 12 && y1 - y0 > 12 && gap <= Math.max(30, len * 0.15);
+  }
+  function inPoly(d, x, y) { let o = false; for (let i = 0, j = d.length - 1; i < d.length; j = i++) { const [xi, yi] = d[i], [xj, yj] = d[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) o = !o; } return o; }
+  function inkFillAt(ctx, cx, cy, c) {
+    const svg = ctx.svg(), ink = ctx.s.ink || []; if (!svg || !ink.length) return false;
+    const [x, y] = svgPt(svg, { clientX: cx, clientY: cy });
+    // the smallest closed loop around the tap (a loop drawn inside another fills on its own)
+    let best = -1, ba = Infinity;
+    ink.forEach((st, i) => { if (st.t !== 'pen' && st.t !== 'hi' || !closedLoop(st.d) || !inPoly(st.d, x, y)) return;
+      let a = 0; st.d.forEach((p, k) => { const q = st.d[(k + 1) % st.d.length]; a += p[0] * q[1] - q[0] * p[1]; }); a = Math.abs(a); if (a < ba) { ba = a; best = i; } });
+    if (best < 0) return false;
+    ctx.save();
+    const st = ink[best]; if (st.f === c) delete st.f; else st.f = c;
+    paintInk(ctx); persist(ctx); return true;
+  }
   function paintInk(ctx) {
     const svg = ctx.svg(); if (!svg) return;
     const old = svg.querySelector('.wy-ink'); if (old) old.remove();
     const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'wy-ink');
-    g.innerHTML = (ctx.s.ink || []).map((st, i) => `<path data-ink="${i}" class="${st.t}" d="${pathD(st.d)}" style="stroke:${st.c === 'ink' ? 'var(--ink)' : esc(st.c)}"/>`).join('');
+    g.innerHTML = (ctx.s.ink || []).map((st, i) => st.f ? `<path class="wy-inkf" d="${pathD(st.d)}Z" style="fill:${esc(st.f)}"/>` : '').join('') + (ctx.s.ink || []).map((st, i) => `<path data-ink="${i}" class="${st.t}" d="${pathD(st.d)}" style="stroke:${st.c === 'ink' ? 'var(--ink)' : esc(st.c)}"/>`).join('');
     svg.appendChild(g);
   }
   function under(ctx, e) { const p = ctx.v.pen; p.style.pointerEvents = 'none'; const el = document.elementFromPoint(e.clientX, e.clientY); p.style.pointerEvents = ''; return el; }
@@ -1022,7 +1320,7 @@
         `<button type="button" data-h="next">${i < n - 1 ? 'Next' : 'Done'}${icon(i < n - 1 ? 'fwd' : 'check')}</button></div>` +
         `<div class="wy-dots">${steps.map((_, j) => `<i${j === i ? ' class="on"' : ''}></i>`).join('')}<span>Step ${i + 1} of ${n}</span></div>`
       : `<ul class="wy-tips">${(def.tips || []).map(t => `<li><span>${esc(t)}</span></li>`).join('')}</ul>` +
-        `<button type="button" class="wy-again" data-h="again">${icon('reset')}Show the first-time tips again</button>`;
+        `<button type="button" class="wy-again" data-h="again">${icon('reset')}Show the tips</button>`;
     const el = popup(`<div class="wy-hh"><b>How to use</b>${esc(def.title)}</div><div class="wy-htabs" role="tablist">` +
       `<button type="button" role="tab" data-ht="use" aria-selected="${tab === 'use'}">For students</button><button type="button" role="tab" data-ht="teach" aria-selected="${tab === 'teach'}">For the teacher</button></div>` + body,
     rectAt(anchor), 'wy-help', 'below');
@@ -1083,10 +1381,10 @@
     an.onfinish = () => setTimeout(() => { hand.remove(); tr.remove(); document.body.classList.remove('wy-showing'); if (after) after(); }, rm ? 100 : 400);
   }
 
-  /* ---------------- first-time coach marks: one at a time, remembered per tool, reset in ⚙ Settings or the help */
-  const tipsOn = () => LS.get(K_TIPS, 1) !== 0;
+  /* ---------------- the tool's tips: one at a time, only when asked (the ? help's "Show the tips"; Tim, 6 Dec: no tips pop
+     up by themselves) */
   function coach(ctx, force) {
-    if (!force && (!tipsOn() || LS.get(K_COACH + ctx.def.key, 0))) return;
+    if (!force) return;
     const marks = ctx.def.coach || [], n = marks.length; if (!n) return;
     let i = 0;
     const done = () => { dropCoach(); LS.set(K_COACH + ctx.def.key, 1); };
@@ -1141,7 +1439,7 @@
   }
   // the window's natural height for a width: title bar + header + the picture at its own shape
   function naturalH(p, ctx, w) {
-    const ph = (p.querySelector('.ph') || {}).offsetHeight || 64, top = (ctx.v.vals.parentNode.offsetHeight || 80) + (ctx.v.bar.offsetHeight || 76) + (ctx.v.say.offsetHeight || 0), note = ctx.v.note.offsetHeight || 0;
+    const ph = (p.querySelector('.ph') || {}).offsetHeight || 64, top = (ctx.v.vals.parentNode.offsetHeight || 80) + (ctx.v.bar.offsetHeight || 76) + (ctx.root.classList.contains('wy-sayon') ? 0 : (ctx.v.say.offsetHeight || 0)), note = ctx.v.note.offsetHeight || 0;
     const picW = Math.max(100, w - 34);
     return Math.round(ph + top + note + 22 + HH(ctx) + picW * ctx.H / ctx.W);
   }
@@ -1151,7 +1449,9 @@
       p.style.width = keep.width; p.style.height = keep.height; p.style.left = keep.left; p.style.top = keep.top; keepOn(p); return;
     }
     const band = def.place === 'band';
-    let w = clamp(def.winW ? def.winW(ctx, AW) : (band ? Math.min(1400, AW) : Math.min(860, AW * 0.5)), 420, AW);
+    // wide by default (tool audit fault 5, 11 Dec): at half the screen the picture was a thumbnail and the buttons wrapped
+    let w = clamp(def.winW ? def.winW(ctx, AW) : (band ? Math.min(1400, AW) : Math.min(1120, AW * 0.7)), 420, AW);
+    if (!band && !def.small) w = Math.max(w, Math.min(AW, 1000, AW * 0.75));   // never a thumbnail window (def.small: a timer, dice)
     p.style.width = Math.round(w) + 'px'; fit(ctx);
     let h = clamp(naturalH(p, ctx, w), 260, AH);
     const pr = problemRect(), MINH = Math.min(AH, band ? 380 : 420);
@@ -1161,8 +1461,10 @@
       const right = A.r - pr.right - 10, left = pr.left - A.l - 10, below = A.b - pr.bottom - 10, above = pr.top - A.t - 10;
       const ov = (xx, yy, ww, hh) => Math.max(0, Math.min(xx + ww, pr.right) - Math.max(xx, pr.left)) * Math.max(0, Math.min(yy + hh, pr.bottom) - Math.max(yy, pr.top));
       const opts = [];
-      if (!band && right >= 420) { const ww = Math.min(w, right), hh = clamp(naturalH(p, ctx, ww), 260, AH); opts.push([A.r - ww, A.t + Math.max(0, Math.min(pr.top - A.t, AH - hh)), ww, hh]); }
-      if (!band && left >= 420) { const ww = Math.min(w, left), hh = clamp(naturalH(p, ctx, ww), 260, AH); opts.push([A.l, A.t + Math.max(0, Math.min(pr.top - A.t, AH - hh)), ww, hh]); }
+      // beside the problem only when that leaves the tool most of its width (tool audit fault 5)
+      const side0 = Math.min(w, Math.max(600, w * 0.9));
+      if (!band && right >= side0) { const ww = Math.min(w, right), hh = clamp(naturalH(p, ctx, ww), 260, AH); opts.push([A.r - ww, A.t + Math.max(0, Math.min(pr.top - A.t, AH - hh)), ww, hh]); }
+      if (!band && left >= side0) { const ww = Math.min(w, left), hh = clamp(naturalH(p, ctx, ww), 260, AH); opts.push([A.l, A.t + Math.max(0, Math.min(pr.top - A.t, AH - hh)), ww, hh]); }
       if (below >= MINH) { const hh = Math.min(h, below); opts.push([A.r - w, A.b - hh, w, hh]); }
       if (above >= MINH) { const hh = Math.min(h, above); opts.push([A.r - w, A.t, w, hh]); }
       opts.push([x, y, w, h], [A.l, y, w, h], [x, band ? A.t : A.b - h, w, h], [A.l, band ? A.t : A.b - h, w, h]);
@@ -1221,9 +1523,10 @@
   const PIECES = ['pv100', 'pv10', 'pv1'];
   // Settings > Tools > "When a tool opens" (Tim, 28 Nov): blank (the default) or with this problem's numbers.
   // Automated test browsers keep the problem's numbers, as before.
-  const LOADP = 'awsajTK:loadProblem';
-  // OFF unless a teacher turns it on (TOOLS_PLAN, 4 Dec): opening a tool never loads the problem; "Load this problem" does
-  function loadProblem() { try { return localStorage.getItem(LOADP) === 'true'; } catch (e) { return false; } }
+  // ON for everyone (Tim 14 Dec: "always have the problems loaded on the tool when it opens"); a new key, so a teacher who
+  // had the old default (off) gets the problem loaded too. Settings > Tools can still turn it off on this device.
+  const LOADP = 'awsajTK:loadProblem2';
+  function loadProblem() { try { return localStorage.getItem(LOADP) !== 'false'; } catch (e) { return true; } }
   function setLoadProblem(on) { try { localStorage.setItem(LOADP, on ? 'true' : 'false'); } catch (e) { /* private mode */ } }
   function setupFor(key) {
     const def = DEFS[key]; if (!def) return null;
@@ -1250,11 +1553,20 @@
     return null;
   }
   // open (or replace) the tool's window; with no cfg a second press closes it, like every player tool
+  function closeOther(key) { const d = DEFS[key], el = d && document.getElementById(d.winId || ('p-' + d.key)); if (el) closeWin(el, false); return !!el; }
   function openWin(key, cfgRaw) {
     const AP = window.AwsajPlayer, def = DEFS[key]; if (!AP || !AP.panel || !def) return null;
+    // merged tools (tool audit, Tim 11 Dec): a tool can hand a set-up to the tool that now does its job (Share mat and
+    // Counters for a ÷ problem -> Share and group). def.redirect(cfg, problem) -> { k, ...cfg } or null
+    if (def.redirect && !(cfgRaw && cfgRaw._noRedirect)) {
+      let to = null; try { to = def.redirect(norm(cfgRaw), probInfo()); } catch (e) { to = null; }
+      if (to && to.k && to.k !== key && DEFS[to.k]) { const o = closeOther(key); void o; return openWin(to.k, Object.assign({}, to, { _noRedirect: true })); }
+    }
     let cfg = norm(cfgRaw), has = Object.keys(cfg).length > 0, steps = null;
     const offer = real(cfg) ? cfg : null;      // the ★ chip's set-up: "Load this problem" loads it (when the problem data has none)
     const id = def.winId || ('p-' + def.key), old = document.getElementById(id);
+    // opened by the player for a new problem: auto, unless the teacher had opened this tool (a clicked tool stays clicked)
+    const auto = AUTO && (!old || old.dataset.tkAuto === '1');
     // with the setting on, the tool opens loaded: the same set-up as "Load this problem" (whole problem, answer hidden)
     if (loadProblem() && (offer || !old)) { const r = resolve(key, offer); if (r) { cfg = r.cfg; steps = r.steps; has = true; } }
     else if (offer) cfg = { k: cfg.k || key };   // blank: the tool's own start
@@ -1273,6 +1585,7 @@
     });
     const p = document.getElementById(id);
     if (!p || !ctx) return ctx;
+    if (auto) p.dataset.tkAuto = '1'; else delete p.dataset.tkAuto;
     winChrome(p, ctx);          // after panel() has wired its own title-bar buttons: the kit's A− / A+ / 💬 / ✕ replace them
     const body = p.querySelector('.pb2'); if (body) body.style.zoom = '';
     placeWin(p, ctx, keep);
@@ -1305,15 +1618,12 @@
     const m = document.getElementById('dockMenu'); if (!m || m.querySelector('.wyset')) return !!m;
     const box = document.createElement('div'); box.className = 'wyset';
     box.innerHTML = `<div class="dmg">Tools:</div><label><input type="checkbox" data-wy="beta"> ✨ New tools (beta): the redesigned tools in the new touch design</label>` +
-      `<label><input type="checkbox" data-wy="tips"> Tool tips: show 3 first-time tips when a new tool opens</label>` +
       `<div class="dmg">Tool colors:</div><label class="dmi"><input type="radio" name="wyTheme" value="light"> Light</label><label class="dmi"><input type="radio" name="wyTheme" value="dark"> Dark</label><label class="dmi"><input type="radio" name="wyTheme" value="auto"> Like this device</label>` +
-      `<div><button type="button" data-wy="again">Show the tool tips again</button></div>`;
+      '';
     m.appendChild(box);
-    const sync = () => { box.querySelector('[data-wy="beta"]').checked = beta(); box.querySelector('[data-wy="tips"]').checked = tipsOn(); box.querySelectorAll('[name="wyTheme"]').forEach(r => { r.checked = r.value === theme.get(); }); };
+    const sync = () => { box.querySelector('[data-wy="beta"]').checked = beta(); box.querySelectorAll('[name="wyTheme"]').forEach(r => { r.checked = r.value === theme.get(); }); };
     box.querySelector('[data-wy="beta"]').onchange = e => { LS.set(K_BETA, e.target.checked ? 1 : 0); toastP(e.target.checked ? 'New tools on: open a tool again to see it' : 'Old tools on: open a tool again to see it'); };
-    box.querySelector('[data-wy="tips"]').onchange = e => LS.set(K_TIPS, e.target.checked ? 1 : 0);
     box.querySelectorAll('[name="wyTheme"]').forEach(r => { r.onchange = () => theme.set(r.value); });
-    box.querySelector('[data-wy="again"]').onclick = () => { resetCoach(); LS.set(K_TIPS, 1); sync(); toastP('The tips show again the next time each tool opens'); };
     const cfgBtn = document.getElementById('dockCfg'); if (cfgBtn) cfgBtn.addEventListener('click', sync);
     sync(); return true;
   }
@@ -1326,7 +1636,7 @@
     // for tool defs
     setupFor, loadProblem, setLoadProblem, problemChanged,
     // the shared frame (TOOLS_PLAN, 4 Dec): load config resolution, models, touch, steps timing (tests shorten it)
-    resolve, prepare, models, touch, guideSteps, probEl, textOf, numsIn, timing: TKX,
+    resolve, prepare, models, touch, guideSteps, probEl, textOf, numsIn, timing: TKX, probExpr, EQ, FJ,
     util: { esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS },
   };
 })();

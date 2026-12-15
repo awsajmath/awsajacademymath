@@ -1,0 +1,32 @@
+{
+ "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+ "lines": {
+  "b87d644dec": "Pattern first: 8 × 5 = 40, 8 × 6 = 48, 8 × 7 = 56. Then 56 ÷ 8.",
+  "6af1db6d6c": "Point: cover the 45 in both numbers. Compare 099 and 909: 0 hundreds or 9 hundreds?",
+  "ca9db932c1": "Smaller: 604 − 8 first (exchange through the 0). Then 604 − 278.",
+  "9cd2ef45ea": "Smaller: 1 eighth + 1 eighth first. Then 3 eighths + 4 eighths. Say: the denominator stays 8.",
+  "58459ea933": "Give the fact: 5 × 7 = 35. Student adds 1 more 7 for 6 × 7.",
+  "be3b985fea": "Smaller: 10 × 5 = 50 first, then 10 × 45.",
+  "1dbf8b585d": "Pattern first: 4 × 8 = 32, 4 × 9 = 36. Then 36 ÷ 4.",
+  "95018339f7": "Smaller: 3 × 1 ten = 3 tens = 30 first. Then 3 × 4 tens.",
+  "c940c34716": "Smaller: 3 × 1 ten = 30 first, then 3 × 2 tens = 60. Then 3 × 4 tens.",
+  "b476bd3f0c": "Prerequisite first: 1 ten × 1 ten = 1 hundred. Then 9 × 5 = 45, so 45 hundreds.",
+  "a20109a978": "Prerequisite first: 30 ÷ 3 = 10. Then say 300 as 30 tens and 30 as 3 tens.",
+  "9e187a020b": "Prerequisite first: count in 10s: 10 tens = 100, 15 tens = 150. Then 3 × 50.",
+  "a7d22c968a": "Give the fact: 4 × 6 = 24. Student says 24 tens and writes 240.",
+  "4d1ed07105": "Give the fact: 7 × 8 = 56. Student says 56 hundreds and writes 5,600.",
+  "44ee4a9e73": "Prerequisite first: 24 ÷ 6 = 4. Then say 2,400 as 24 hundreds.",
+  "0e0bb29040": "Pair it: 5 × 40 = 200 and 50 × 40 = 2,000. Ask, which one is 50 × 40?",
+  "24ec57d045": "Smaller: 3 × 1 ten = 3 tens first. Then 3 × 2 tens.",
+  "b44d289b91": "Give the fact: 6 × 4 = 24. Student says 24 tens and writes 240.",
+  "6196c7c74d": "Prerequisite first: 4 × 7 = 28. Then 4 × 7 tens = 28 tens.",
+  "3efb0480c7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e94c268150": "Prerequisite first: 8 ÷ 4 = 2. Then 8 tens ÷ 4 = 2 tens.",
+  "5a3ae1d515": "Give the fact: 4 × 3 = 12. Student says 12 hundreds and writes 1,200.",
+  "e32e5876e5": "Prerequisite first: 35 ÷ 7 = 5. Then say 3,500 as 35 hundreds.",
+  "166dd40a90": "Give the fact: 5 × 6 = 30. Student says 30 hundreds and writes 3,000.",
+  "1029a37132": "Prerequisite first: 48 ÷ 8 = 6. Then 480 ÷ 8 = 60. Then 4,800 ÷ 80.",
+  "aa97ec8813": "Smaller: 3 boxes of 4 pens first (12). Then 30 boxes of 40.",
+  "c9465dcd12": "Prerequisite first: 54 ÷ 9 = 6. Then 540 ÷ 9 = 60. Then 5,400 ÷ 90."
+ }
+}

@@ -1,0 +1,20 @@
+// measure the Learn picture (the svg/img in .lvis) against the fill area: max(h/H, w/W), and the key words' zoom
+const { chromium } = require('playwright'); const fs = require('fs');
+const [PORT, OUT, EVERY] = process.argv.slice(2);
+const L = fs.readdirSync(require('path').resolve(__dirname, '../../../..')).filter(d => /^(pk|k|g\d)-/.test(d) && fs.existsSync(require('path').resolve(__dirname, '../../../..', d, 'index.html'))).filter((d, i) => i % (+EVERY || 1) === 0);
+(async () => { const b = await chromium.launch(); const res = [];
+  const q = [...L]; await Promise.all([0,1,2,3].map(async () => { for (;;) { const s = q.shift(); if (!s) return;
+    const p = await (await b.newContext({ viewport: { width: 1366, height: 768 } })).newPage();
+    try { await p.goto(`http://localhost:${PORT}/lessons/${s}/index.html?stems=auto`, { waitUntil: 'load' });
+      await p.waitForFunction(() => window.AwsajPlayer && window.AwsajPlayer.slides, null, { timeout: 30000 });
+      await p.waitForTimeout(500);
+      const i = await p.evaluate(() => window.AwsajPlayer.slides.findIndex(x => x.dataset.sec === 'Learn'));
+      await p.evaluate(i => window.AwsajPlayer.show(i), i); await p.waitForTimeout(900);
+      const m = await p.evaluate(() => { const sec = window.AwsajPlayer.slides.find(x => x.dataset.sec === 'Learn');
+        const a = sec.querySelector('.fillarea'), v = sec.querySelector('.lvis'), sv = v && [...v.querySelectorAll('svg, img')].find(e => !e.parentElement.closest('svg'));
+        if (!a || !sv) return null; const A = a.getBoundingClientRect(), r = sv.getBoundingClientRect(), c = sec.querySelector('.chip b');
+        return { s: Math.min(1, Math.max(r.height / A.height, r.width / A.width)), area: r.width * r.height / (A.width * A.height), chip: c ? c.getBoundingClientRect().height : 0 }; });
+      if (m) res.push(Object.assign({ slug: s }, m)); } catch (e) { } await p.context().close(); } }));
+  await b.close(); fs.writeFileSync(OUT, JSON.stringify(res));
+  const n = res.length, pass = res.filter(r => r.s >= 0.845).length, avg = k => (res.reduce((t, r) => t + r[k], 0) / n).toFixed(3);
+  console.log(OUT, 'n', n, 'pass85', pass, 'avg s', avg('s'), 'avg area', avg('area'), 'avg chip h', avg('chip')); })();

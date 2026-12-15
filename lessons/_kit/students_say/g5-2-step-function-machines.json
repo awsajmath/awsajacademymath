@@ -1,0 +1,29 @@
+{
+ "slug": "g5-2-step-function-machines",
+ "scripts": {
+  "92c6c1ff98": "8 groups of 7 / is *double* 4 groups of 7. | 7 × 4 = 28. / 28 + 28 = [56]. / 7 × 8 = [56].",
+  "d1d216c2ef": "I *multiply first*, / then I add. | 3 × 5 = [15]. / 4 + 15 = [19].",
+  "144f5278cb": "I multiply / *each place* by 4. | 1,236 × 4 = [4,944].",
+  "557fd1ccb9": "3.47 is between 3.4 and 3.5. / 7 hundredths is 5 or more. / A 5 *rounds up*. | 3.47 rounds to [3.5]. / I circle [B].",
+  "402f3cc470": "To find the *output*, / I do the rule. | 5 × 3 = [15]. / The output is [15].",
+  "75227db1af": "*Divide undoes multiply*. | [÷ 5] undoes × 5. / I circle [B].",
+  "897af9478c": "To find the *input*, / I do the inverse. / Add undoes subtract. | 2 + 8 = [10]. / The input is [10].",
+  "7a421ae69d": "I do the boxes / *in order*. / I carry the number on. | 4 × 3 = [12]. / 12 − 2 = [10]. / The output is [10].",
+  "21af17ba63": "I do the first box, / then the *next box*. | 3 × 2 = [6]. / 6 + 1 = [7]. / The output is [7].",
+  "73d7887322": "To find the *input*, / I *undo the last box* first. | 11 − 1 = [10]. / 10 ÷ 2 = [5]. / The input is [5].",
+  "cdc32f8914": "The same steps / in a different *order* / can change the output. | 1 × 2 + 1 = [3]. / (1 + 1) × 2 = [4]. / I circle [No].",
+  "87145c1d32": "The *same machine* / works on every input. / I × 5, then + 2. | The outputs are / [7], [12], [17] / and [52].",
+  "ce2c2db196": "To find the *input*, / I *undo the last box* first. | 8 + 3 = [11]. / 11 − 10 = [1]. / The input is [1].",
+  "ad76d9b96e": "When I only multiply, / the *order does not matter*. / Both machines are × 24. | 2 × 4 × 6 = [48]. / 2 × 2 × 12 = [48]. / I circle [Yes]. One step: [× 24].",
+  "0d1d5a2b35": "I do the first box, / then the *next box*. | 2 × 5 = [10]. / 10 + 2 = [12]. / The output is [12].",
+  "24457476fd": "To find the *input*, / I *undo the last box* first. | 19 − 4 = [15]. / 15 ÷ 3 = [5]. / The input is [5].",
+  "863ea3622a": "*Two steps* can be / the same as one step. / I check with an input. | × 5, × 2 = [× 10]. / + 12, − 2 = [+ 10]. / × 8, ÷ 2 = [× 4].",
+  "7fa9587817": "I do the first box, / then the *next box*. | 3 × 5 = [15]. / 15 + 4 = [19]. / The output is [19].",
+  "66c8ba1329": "I do the first box, / then the *next box*. | 13 − 3 = [10]. / 10 ÷ 2 = [5]. / The output is [5].",
+  "b49b9b1d69": "The *same machine* / works on every row. / The last row goes backwards. | The outputs are [9], [29] and [44]. / 39 − 4 = 35. / 35 ÷ 5 = [7].",
+  "1ef0419a74": "To find the *input*, / I *undo the last box* first. | 40 ÷ 4 = [10]. / 10 + 3 = [13]. / The input is [13].",
+  "b08da886bf": "The same steps / in a different *order* / can change the output. | 1 × 5 + 2 = [7]. / (1 + 2) × 5 = [15]. / Teddy is [not correct].",
+  "ccff2501f1": "Each ticket is QR 3. / I *multiply*, then add / the QR 2 delivery. | 4 × 3 = [12]. / 12 + 2 = [14]. / Ali pays QR [14].",
+  "408d545b9a": "To find the *input*, / I *undo the last box* first. | 51 + 4 = [55]. / 55 ÷ 5 = [11]. / The input is [11]."
+ }
+}

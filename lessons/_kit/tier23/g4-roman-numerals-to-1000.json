@@ -1,0 +1,29 @@
+{
+ "slug": "g4-roman-numerals-to-1000",
+ "lines": {
+  "dfd3ce0f28": "Give the fact: 5 × 8 = 40 is written. Student adds 2 × 8.",
+  "8f088cb73c": "Smaller: 1 foot = 12 inches first. Then 12 + 12.",
+  "23afedbb42": "Choice of 2: 45° or 90°. Student holds a paper corner on the angle.",
+  "a678d11f2e": "Partly done: 605 is shown as 5 hundreds, 9 tens, 15 ones. Student subtracts each place.",
+  "16fa1f015b": "Give the fact: X = 10 and V = 5 are written. Student adds.",
+  "aaf6562ebb": "Smaller: 46 = 40 + 6 first. Then 346.",
+  "2a1d7be8d1": "Pair it: XI = 11 (after: add). Then IX (before: subtract).",
+  "1349d99188": "Pair it: VI = 6 and IV = 4 first. Then DC and CD.",
+  "d0aa454155": "Pair it: VI = 6 and IV = 4 first. Then DC and CD.",
+  "aefcb44620": "Give the split: 974 = 900 + 70 + 4 is written. Student writes 70 and 4 only.",
+  "1e9c196977": "Fewer: read CCL only (add). Then XC.",
+  "b587cc82a1": "Give the split: 238 = 200 + 30 + 8 is written. Student writes each part.",
+  "914e58f21a": "Give the split: 99 = 90 + 9 is written. Student writes XC and IX.",
+  "d46bc15e4b": "Give the split: 456 = 400 + 50 + 6 is written. Student writes 50 and 6 first.",
+  "f9fa9161bb": "Pair it: VI = 6 and IV = 4 first. Then LX and XL.",
+  "38ece3cacc": "Prerequisite first: C = 100, so CC = 200. Then 300.",
+  "309c30064c": "Fewer: read DCC only (500 + 100 + 100). Then CM.",
+  "9555c75b7b": "Give the split: 444 = 400 + 40 + 4 is written. Choice of 2: b) or d).",
+  "25eb87b166": "Fewer: check LXX = 70 and MC = 900 only.",
+  "eccfe903cf": "Give the first step: CDLXV = 465 and CL = 150 are written. Student subtracts.",
+  "07e69dd780": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "79dba19360": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c9dc29aeaa": "Give the first step: CCXL = 240 is written. Student reads CCLX, then compares.",
+  "73526482f6": "Pair it: IV = 4, not IIII. Then XL = 40, not XXXX."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-add-two-mixed-numbers",
+ "lines": {
+  "913f47b5cb": "Give the fact: 4 × 4 = 16 is written. Student doubles it.",
+  "b4f8af5ca9": "Give the first step: 1 × 20 = 20 is written. Student finds 2 × ? = 20, then 4 × ? = 20.",
+  "196e96d5ce": "Fewer: add the 2 long sides only, 7 + 7 = 14. Then the 2 short sides.",
+  "50959c946f": "Give the first step: the ones, 7 + 6 = 13, are done with the 1 ten written. Student adds the tens and hundreds.",
+  "b1cd3de17e": "Smaller: 4 + 2 first. Then put the 1 third back on.",
+  "2312aed3e8": "Prerequisite first: 2 + 3 = 5. Then say it in sevenths.",
+  "999fb2a315": "Prerequisite first: 9 ninths make 1 whole. Then ask, how many ninths are left from 13?",
+  "edfdc5b8bf": "Say it first: student says 2 and 1 fifth is 2 + 1 fifth. Then adds the wholes only: 2 + 3.",
+  "25bd5ed7ac": "Fewer: add the wholes only first, 2 + 3 = 5. Then add the parts.",
+  "629cb3144a": "Give the first step: 2 thirds = 6 ninths is written. Student adds the wholes, then the ninths.",
+  "b753edc1de": "Give the first step: 4 fifths = 8 tenths is written. Student adds the wholes, then the tenths.",
+  "09793a0f2e": "Fewer: add the wholes only first, 1 + 2 = 3. Then add the parts.",
+  "da77f9e8b9": "Give the first step: 1 third = 2 sixths is written. Student adds the wholes, then the sixths.",
+  "7f9605b45a": "Fewer: add the parts only first: 3 fourths + 3 fourths = 6 fourths = 1 and 2 fourths. Then the wholes.",
+  "d9461ba03b": "Prerequisite first: 10 tenths make 1 whole. Ask, is 13 tenths more than 1? Then fix Ron's answer.",
+  "6a7751bd89": "Fewer: add the wholes only first, 1 + 2 = 3. Then add the parts.",
+  "bb30c390ac": "Give the first step: 1 fourth = 2 eighths is written. Student adds the wholes, then the eighths.",
+  "a404a51f55": "Give the first step: 2 thirds = 4 sixths is written. Student adds the wholes, then the sixths.",
+  "3f63a97049": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "95116a7989": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b9d407283d": "Fewer: add the wholes only first, 2 + 1 = 3. Then add the parts.",
+  "98e40ad775": "Fewer: add the wholes only first, 3 + 1 = 4. Then add the parts.",
+  "c232f82fe4": "Give the first step: 1 half = 5 tenths is written. Student adds the wholes, then the tenths.",
+  "4a90d092c3": "Give the first step: 3 fourths = 6 eighths is written. Student adds the wholes, then the eighths.",
+  "d3143e0f9d": "Fewer: find the wholes only first: 1 + ? = 4. Then the fifths: 2 + ? = 4."
+ }
+}

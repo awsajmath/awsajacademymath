@@ -34,12 +34,12 @@
    "answer": "a line through the middle",
    "answer_full": "a line through the middle",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 228 228\" width=\"228\" height=\"228\"><polygon points=\"14.0,61.1 214.0,61.1 214.0,166.9 14.0,166.9\" fill=\"#cfe3f7\" stroke=\"none\"/><polygon points=\"14.0,61.1 214.0,61.1 214.0,166.9 14.0,166.9\" fill=\"none\" stroke=\"#222\" stroke-width=\"4\" stroke-linejoin=\"round\"/></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we split the rectangle in half.",
     "ell": "Read the task aloud once.",
     "tier2": "Read aloud; no other help."
-   },
-   "inline_answer": true
+   }
   },
   {
    "id": "K_Find_a_half_of_an_object_or_a_shape-exit-2",

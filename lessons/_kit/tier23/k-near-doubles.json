@@ -1,0 +1,29 @@
+{
+ "slug": "k-near-doubles",
+ "lines": {
+  "ff8e4bbca0": "Smaller: count 4 first, touching each one. Then all 8.",
+  "567c30ac6e": "Choice of 2: show only the circle and one shape with corners. Ask, which is round?",
+  "30549b55d4": "Pattern first: after 19 comes 20, after 29 comes 30. Then after 89.",
+  "39d18378e3": "Smaller: 1 ten or 5 tens first, with rods. Then 15 or 51.",
+  "e21b9f9ee1": "Smaller: double 2 first. Then double 4.",
+  "221c6fceb2": "Smaller: 1 more than 2 first. Then 1 more than 6.",
+  "eea6f7292e": "Smaller: 1 less than 3 first. Then 1 less than 9.",
+  "01594769fb": "Prerequisite first: say the doubles 1 + 1, 2 + 2, 3 + 3. Then add 1 more to 3 + 3.",
+  "75f5303b78": "Give the fact: double 3 is 6 is written. Student says 1 more for 3 + 4.",
+  "b2f2a1fd49": "Give the fact: double 5 is 10 is written. Student says 1 more for 5 + 6.",
+  "0dc187d9b3": "Prerequisite first: double 2 is 4 alone. Then 2 + 3 is 1 more.",
+  "029dc26b50": "Pair it: 4 + 4, then 4 + 5. Ask, what changed?",
+  "364fc66560": "Give the first step: double 6 is 12 is written. Student adds 1 more, then says true or false.",
+  "dd17d962da": "Choice of 2: show only 3 + 4 and 3 + 8. Ask, which numbers are 1 apart?",
+  "05aa8e6b81": "Prerequisite first: double 1 is 2 on fingers. Then 1 more.",
+  "b67f6f0183": "Give the fact: double 2 is 4 is written. Student says 1 more for 3 + 2.",
+  "763c61cfdb": "Smaller: 3 + 4 first (double 3 and 1 more). Then 8 + 9.",
+  "cd7cfd56a1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4f6bb38dc1": "Pair it: 4 + 4, then 5 + 4. Ask, what changed?",
+  "8f8ab2fda7": "Fewer: show only 2 + 3 and 1 + 4. Ask, which numbers are 1 apart?",
+  "43693bfd69": "Give the fact: double 6 is 12 is written. Student says 1 more for 7 + 6.",
+  "11b31f29ee": "Smaller: 4 + 5 first (double 4 and 1 more). Then 9 + 10.",
+  "ca4b50ac11": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a3c980972e": "Give the first step: double 7 is 14 is written. Student says 1 more, then true or false."
+ }
+}

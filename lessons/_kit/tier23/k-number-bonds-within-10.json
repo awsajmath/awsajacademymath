@@ -1,0 +1,27 @@
+{
+ "slug": "k-number-bonds-within-10",
+ "lines": {
+  "ac54e2c776": "Smaller: count 4 balls first, then all 8.",
+  "48f7fdbcb4": "Choice of 2: point to the 2 far ends only. Ask, which line goes further?",
+  "874b923fde": "Smaller: count back from 4 first: 4, 3, 2. Then 8, 7, 6.",
+  "3098a03707": "Smaller: 2 or 5 first. Ask, which comes later when we count? Then 4 or 7.",
+  "64ab08c87d": "Smaller: count 2 cubes first, then all 4.",
+  "015e1a7bac": "Smaller: parts 2 and 1 first. Then 5 and 3.",
+  "743f61ab48": "Prerequisite first: 1 more than 7, then 2 more than 7. Then 3 + 7.",
+  "982f4f02ce": "Act it out: snap 3 cubes into 2 and 1. Say part, part. Join them: whole.",
+  "a86e0b658e": "Smaller: 1 red and 1 yellow first: 1 and 1 make 2. Then 3 and 1.",
+  "36c03f46a1": "Pair it: 3 + 0, then 8 + 0. Ask, what stays the same?",
+  "a4b4e08ab2": "Smaller: 2 and 1 first. Then 4 and 5.",
+  "d6369712a8": "Choice of 2: is the whole 9 or 10? Touch-count the counters to check.",
+  "0e777cac09": "Give the first step: 3 + 1 = 4 is written. Student finds 1 more way.",
+  "810a8b0d84": "Fewer: check only 1 + 4 and 3 + 3. Ask, which makes 5?",
+  "d431d43a71": "Smaller: 2 and 1 first. Then 4 and 3.",
+  "704cca8fc0": "Smaller: 2 red and 1 yellow first. Then 4 and 2.",
+  "4ae5e78b13": "Fewer: find 1 way only. Give the first part: 5 and what make 6?",
+  "ce5f4f57da": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e9c3730188": "Fewer: check only 0 + 6 and 3 + 4. Ask, which makes 6?",
+  "ff022d4fdf": "Fewer: check only 2 + 7 and 8 + 2 first. Then the other 4.",
+  "f020a7ad70": "Prerequisite first: 3 + 0 = 3. Then the whole is 7 and one part is 7.",
+  "40b3e038ba": "Give the fact: 5 + 1 = 6 is written. Ask, is 6 the same as 5?"
+ }
+}

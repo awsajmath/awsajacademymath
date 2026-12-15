@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we compare and order numbers.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to count forwards and backwards in multiples through zero.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What number goes between 0 and −2?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "What number goes between 0 and −2?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "Which is greater, −7 or −4?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Find which number is further left on the number line.",
    "ask": "Which sign goes between −7 and −4?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "The warmer temperature is further right.",
    "ask": "Which temperature is warmer?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Start with the number furthest left.",
    "ask": "What is the order from smallest to greatest?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Find each number on the number line.",
    "ask": "Which signs go in the 2 boxes?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Find −10 and 5 on the number line.",
    "ask": "Is −10 greater than 5?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Descending means start with the greatest.",
    "ask": "What is the order from greatest to smallest?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Less than −3 means further left than −3.",
    "ask": "Which numbers are less than −3?",
    "look_for": {
@@ -119,52 +128,52 @@
    }
   },
   {
-   "n": 14,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "n": 15,
+   "say": "Find both numbers on the number line: the one on the left is less.",
+   "ask": "Is −5 less than −2?",
    "look_for": {
     "right": "−5 < −2",
     "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
    }
   },
   {
-   "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
-   "look_for": {
-    "right": "−3 < 2",
-    "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
-   }
-  },
-  {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Every negative number is less than 0 and less than every positive number.",
+   "ask": "Is −4 greater or less than 0?",
    "look_for": {
-    "right": "B: −2 °C",
-    "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
+    "right": "−3 < 2 · 0 > −4",
+    "mistake": "Writes 0 < −4: thinks −4 is bigger because 4 is bigger."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The warmer temperature is higher on the thermometer.",
+   "ask": "Which is warmer, −6 °C or −2 °C?",
    "look_for": {
-    "right": "−8, −2, 1, 4",
-    "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
+    "right": "B: −2 °C",
+    "mistake": "Circles A: thinks −6 °C is warmer because 6 is bigger."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Put the negative numbers first, starting with the one furthest from 0.",
+   "ask": "What is the order from smallest to greatest?",
    "look_for": {
-    "right": "True · False · False (−81, −45, 0, 56)",
-    "mistake": "Thinks −5 is greater than −2 because 5 is greater than 2."
+    "right": "−8, −2, 1, 4",
+    "mistake": "Writes 1, −2, 4, −8: orders the digits and ignores the minus signs."
    }
   },
   {
    "n": 19,
+   "say": "Picture a number line and check each statement.",
+   "ask": "Is −45 less than −81?",
+   "look_for": {
+    "right": "True · False · False (−81, −45, 0, 56)",
+    "mistake": "Circles True for the last one: thinks −45 is less than −81."
+   }
+  },
+  {
+   "n": 20,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "Which sign goes between −6 and −2?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Descending means start with the greatest.",
    "ask": "What is the order from greatest to smallest?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "The smallest number is furthest left.",
    "ask": "Which is the smallest number?",
    "look_for": {
@@ -200,7 +209,7 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Use the number line to explain.",
    "ask": "What 3 numbers are between −4 and 0?",
    "look_for": {

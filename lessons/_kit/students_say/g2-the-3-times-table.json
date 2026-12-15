@@ -1,0 +1,29 @@
+{
+ "slug": "g2-the-3-times-table",
+ "scripts": {
+  "69a545bd6e": "The long hand on 12 / means *o'clock*. | It is [2] o'clock.",
+  "18c43bb6ad": "I start with the *greatest* coin. / Then I count on. | 25, 35, 45, 46, 47. / There are [47] dirhams.",
+  "c80be8a88d": "I start at *0*. / I count the cm spaces. | The pencil is [7] cm long.",
+  "b070686506": "*Add* makes it more. / Ones, then tens. | 4 + 5 = [9]. / 30 + 20 = [50]. / 34 + 25 = [59].",
+  "48762c04fd": "Count in 3s: / *add 3* each time. | 12, 15, 18. / 18 + 3 = [21].",
+  "ce79304168": "5 × 3 is / 5 *groups of 3*. | 3, 6, 9, 12, [15]. / 5 × 3 = [15].",
+  "f8c32a022e": "Each circle is / *1 group* of 3. | There are [4] groups. / It is [4] × 3.",
+  "70ecbb3f47": "*Multiply* is equal groups. / Divide undoes multiply. | 4 groups of 3 = [12]. / 12 ÷ 3 = [4]. / 12 ÷ 4 = [3].",
+  "9373a13194": "*One array* gives 4 facts. / 4 × 3 = 3 × 4. | 4 × 3 = [12]. / 12 ÷ 3 = [4]. / 12 ÷ 4 = [3].",
+  "0cb3d2a877": "12 groups of 3 is / *10 groups and 2 groups*. | 10 × 3 = [30]. / 2 × 3 = [6]. / So 12 × 3 = [36].",
+  "37260e8528": "Count in 3s: / *add 3* each time. | The answers are [9], [15], [21], / [24], [30] and [36].",
+  "6a589d26da": "*Multiply* is equal groups. / 7 groups, 3 in each. | 7 × 3 = [21].",
+  "4f27ce147a": "Every third number / is a *multiple of 3*. | [3], [6], [9], [12], [15], / [18], [21], [24], [27], [30].",
+  "4c58652b78": "Divide *undoes* multiply. / I count in 3s. | [9] × 3 = 27. / 18 ÷ 3 = [6]. / 3 × [10] = 30.",
+  "5565aafee8": "*Multiply* is equal groups. / 5 groups, 3 in each. | 5 × 3 = [15].",
+  "340eff2f7a": "Count in 3s: / *add 3* each time. | 0, 3, 6, [9], [12], 15, / [18], [21].",
+  "d0c27c05d4": "Both facts use / the *same 3 numbers*. | 5 × 3 = [15]. / 15 ÷ 3 = [5].",
+  "28232705d6": "I find each total. / The *greater* number is more. | 7 × 3 = [21]. / 3 × 9 = [27]. / So [Eva] has more.",
+  "4babb2de69": "6 groups of 3. / Both facts use / the *same 3 numbers*. | 6 × 3 = [18]. / 18 ÷ 3 = [6].",
+  "651d941619": "*Count in 3s* / for each fact. | 2 × 3 = [6]. / 6 × 3 = [18]. / 10 × 3 = [30].",
+  "eed9991098": "Divide *undoes* multiply. / 0 groups of 3 is 0. | [15] ÷ 3 = 5. / 3 × [8] = 24. / [0] × 3 = 0.",
+  "4a389dfc21": "6 equal *parts* of 3. / The whole is 6 × 3. | 6 × 3 = [18].",
+  "258ec44d30": "13 × 3 is *1 more* 3. / 11 × 3 is *1 fewer* 3. | 36 + 3 = [39]. / 36 − 3 = [33]. / 3 × 15 = [45].",
+  "0ed998f63d": "14 groups is 12 groups / and *2 more groups*. | 2 × 3 = [6]. / 36 + 6 = [42]. / So 14 × 3 = [42]."
+ }
+}

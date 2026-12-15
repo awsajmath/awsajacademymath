@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Angles in polygons",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Angles_in_polygons-exit-1",
+   "n": 1,
+   "prompt": "Find the sum of the angles in an octagon (8 sides).",
+   "kind": "text",
+   "answer_line": "8 − 2 = ___ triangles\n___ × 180° = ___ °",
+   "read_aloud": "Say: \"Find the sum of the angles in an octagon (8 sides).\"",
+   "ccss": "4.MD.C.7, 5.G.B.3",
+   "source_lesson": {
+    "title": "Angles in polygons",
+    "url": "lessons/g5-angles-in-polygons/",
+    "problem": "Exit 1"
+   },
+   "answer": "6; 6, 1,080",
+   "answer_full": "6; 6, 1,080",
+   "work": "<p class=\"frame\">8 − 2 = <span class=\"box\"></span> triangles</p><p class=\"frame\"><span class=\"box\"></span> × 180° = <span class=\"box\"></span>°</p>",
+   "teacher": {
+    "introduce": "In this problem we find an octagon's angle sum.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Angles_in_polygons-exit-2",
+   "n": 2,
+   "prompt": "This is a regular octagon. The angles sum to 1,080°. Find angle a.",
+   "kind": "number",
+   "answer_line": "1,080° ÷ 8 = ___ °",
+   "read_aloud": "Say: \"This is a regular octagon. The angles sum to 1,080°. Find angle a.\" Point to the picture.",
+   "ccss": "4.MD.C.7, 5.G.B.3",
+   "source_lesson": {
+    "title": "Angles in polygons",
+    "url": "lessons/g5-angles-in-polygons/",
+    "problem": "Exit 2"
+   },
+   "answer": "135",
+   "answer_full": "135",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 218 218\" width=\"218\" height=\"218\"><polygon points=\"72.9,195.8 144.9,195.8 195.8,144.9 195.8,72.9 144.9,22.0 72.9,22.0 22.0,72.9 22.0,144.9\" fill=\"#cfe0f5\" stroke=\"#222\" stroke-width=\"5\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M98.9,195.8 A26,26 0 0 0 54.5,177.4\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.5\"/><text x=\"95.9\" y=\"156.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">a</text></svg>",
+   "work": "<p class=\"frame\">1,080° ÷ 8 = <span class=\"box\"></span>°</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem the octagon is regular.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

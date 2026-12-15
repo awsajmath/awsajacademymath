@@ -279,7 +279,7 @@ _add_support(L, {
     "prereq": [
         _S(["Put a straw or stick for each mark.", "Bundle the first 5. Count on: 6, 7, 8, 9."], ["Ring the group of 5.", "Count on the loose marks."], "“A gate is 5. Count on from 5.”",
            [{"k": "tally", "n": 9}, CT(9)]),
-        _S(["Make towers of 2 cubes.", "Count the cubes in 2s: 2, 4, 6, 8."], ["Draw a line 0 to 10. Hop in 2s."], "“Each hop is 2.”", [NL(0, 10, 2), CT(8)]),
+        _S(["Make towers of 2 cubes.", "Count the cubes in 2s: 2, 4, 6, 8."], ["Draw a line 0 to 10. Jump in 2s."], "“Each jump is 2.”", [NL(0, 10, 2), CT(8)]),
         _read(["Red", "Blue"], [5, 3], 6, "Red"),
     ],
     "ido": [_draw(["Green"], [3], 8), _draw(["Apple", "Pear", "Plum"], [5, 2, 4], 6), _draw2("Car", 7, 10)],
@@ -297,7 +297,7 @@ _add_support(L, {
                  [BC(["Bus", "Car", "Walk"], [4, 6, 3], 7), BC(["Bus", "Car", "Walk"], [4, 6, 5], 7)]),
               _draw(["Blue", "Yellow", "Green", "Red"], [6, 7, 5, 2], 8),
               _S(["Build towers: 6, 7, 5 and 2 cubes.", "Join all the towers and count: 20.", "Stand Yellow (7) by Red (2): 5 cubes are extra."],
-                 ["Add on a line: 6 + 7 = 13, + 5 = 18, + 2 = 20.", "Compare bars: 7 − 2 = 5."], "“In all means add. How many more means find the difference.”",
+                 ["Add on a line: 6 + 7 = 13, + 5 = 18, + 2 = 20.", "Compare bars: 7 − 2 = 5."], "“Put together: add. Compare: find the gap.”",
                  [BC(["Blue", "Yellow", "Green", "Red"], [6, 7, 5, 2], 8), {"k": "barmodel", "mode": "compare", "bars": [{"label": "Yellow", "value": 7}, {"label": "Red", "value": 2}], "diff": "?"}])],
     "exit": [_draw(["Pear"], [5], 6),
              _S(["Build towers of 7 and 4 cubes.", "Stand them side by side.", "Count the extra cubes on the 7 tower: 3."], ["Draw a line across from the top of the Blue bar.", "Count up to the top of Red: 3."],

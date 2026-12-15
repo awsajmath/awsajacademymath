@@ -70,7 +70,7 @@ L = dict(
         dict(stars=3, prompt="Ali writes one million, seventy thousand, twelve as 1,700,012. Circle True or False. Write the correct number.", work=TF + fr(bx("1,070,012")),
              a="False: 1,070,012. Seventy thousand is 070 in the thousands part."),
         dict(stars=3, prompt="Explain why 1,505,000 says “five hundred five thousand”, not “five hundred, five thousand”.",
-             work=fr("505 is one {B} part.") + WRD, a="thousands. The 3 digits between the commas make one number: 505 thousand."),
+             work=fr("505 is one {B} part.") + WRD, a="thousands. The three digits between the commas make one number: five hundred five thousand."),
     ],
     exit=[
         dict(wide=True, prompt="Write in digits: two million, eighty-three thousand, twelve. Then write half a million.", work=frs(f"Digits: {bx('2,083,012')}", f"Half a million: {bx('500,000')}"),

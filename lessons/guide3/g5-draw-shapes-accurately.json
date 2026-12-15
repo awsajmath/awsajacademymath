@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we draw shapes accurately with a ruler and a protractor.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to calculate missing angles.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "How long is the pencil?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What does the protractor read?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Draw the base, then the angles, then join and check.",
    "ask": "Where does the protractor center go?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Count the squares for each side.",
    "ask": "How many squares long is the rectangle?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Draw the 8 cm base first.",
    "ask": "Which angle goes at each end?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "The angles add to 180°.",
    "ask": "What is 180 − 30 − 80?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "The right angle is between the 2 short sides.",
    "ask": "How long are the 2 short sides?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Look at what the picture gives you.",
    "ask": "What do you draw first?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Draw the base, then 50° and 60°.",
    "ask": "What is the 3rd angle?",
    "look_for": {
@@ -110,52 +119,25 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "The angles in a triangle add to 180°.",
    "ask": "Is Tiny right?",
    "look_for": {
     "right": "False. 100 + 90 = 190. The angles in a triangle sum to 180°.",
     "mistake": "Agreeing that 100° and 90° can fit."
-   }
-  },
-  {
-   "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is the top angle when both base angles are 65°?",
-   "look_for": {
-    "right": "1: A 5 by 5 square on the squares. · 2: 80 · 3: 50 (180 − 65 − 65)",
-    "mistake": "Writing 115° by taking one 65 away."
    }
   },
   {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 180 − 40 − 60?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: A 5 by 5 square on the squares. · 2: 80 · 3: 50 (180 − 65 − 65)",
-    "mistake": "Writes 100: adds 40 + 60 and forgets to take it from 180."
+    "right": "A 5 by 5 square on the squares.",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "Which tool draws a 45° angle?",
-   "look_for": {
-    "right": "1: 65 · 2: b) a protractor",
-    "mistake": "Picks a) a ruler: a ruler draws lines but cannot measure angles."
-   }
-  },
-  {
-   "n": 17,
-   "say": "The angles in a triangle add to 180°.",
-   "ask": "Is Tiny right?",
-   "look_for": {
-    "right": "False. 100 + 90 = 190. The angles in a triangle sum to 180°.",
-    "mistake": "Agreeing that 100° and 90° can fit."
-   }
-  },
-  {
-   "n": 18,
    "say": "The right angle is between the short sides.",
    "ask": "How long are the short sides?",
    "look_for": {
@@ -164,7 +146,52 @@
    }
   },
   {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "80",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "50",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
    "n": 19,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 180 − 40 − 60?",
+   "look_for": {
+    "right": "1: A 5 by 5 square on the squares. · 2: A right triangle with sides 4 and 6 squares. · 3: 80 · 4: 50",
+    "mistake": "Writes 100: adds 40 + 60 and forgets to take it from 180."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "Which tool draws a 45° angle?",
+   "look_for": {
+    "right": "1: 65 · 2: b) a protractor",
+    "mistake": "Picks a) a ruler: a ruler draws lines but cannot measure angles."
+   }
+  },
+  {
+   "n": 21,
+   "say": "The angles in a triangle add to 180°.",
+   "ask": "Is Tiny right?",
+   "look_for": {
+    "right": "False. 100 + 90 = 190. The angles in a triangle sum to 180°.",
+    "mistake": "Agreeing that 100° and 90° can fit."
+   }
+  },
+  {
+   "n": 22,
    "say": "Use a ruler for the line and a protractor for the angle.",
    "ask": "Where do you line up the 0 on the protractor?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Two angles must add to less than 180°.",
    "ask": "Which triangle can you draw?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Find a rectangle with area 12 and perimeter 14.",
    "ask": "Which rectangle works?",
    "look_for": {
@@ -191,7 +218,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 25,
    "say": "Find the 3rd angle, then compare it with Mo's 80°.",
    "ask": "Why is Mo's drawing wrong?",
    "look_for": {

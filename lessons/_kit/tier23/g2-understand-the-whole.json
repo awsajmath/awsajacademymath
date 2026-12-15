@@ -1,0 +1,31 @@
+{
+ "slug": "g2-understand-the-whole",
+ "lines": {
+  "3108b4b1f5": "Smaller: 3 tens first (10, 20, 30), then 7 tens.",
+  "2376e46eca": "Give the first step: 1 ten is exchanged, 13 − 5 = 8 is written. Student does the tens.",
+  "acf1de31b4": "Smaller: count 50 and 25 first (75). Then add the 10.",
+  "80e96ae854": "Smaller: count the sides of a triangle first (3), then the pentagon.",
+  "79054d282a": "Smaller: show 2 parts first, one big and one small. Ask, equal? Then the circle.",
+  "e21ac8a8a4": "Smaller: a bar of 2 equal parts first, then 4. Touch each part, not the lines.",
+  "0bd51b1604": "Choice of 2: show only 1 half and 1 third. Count the equal parts: 2.",
+  "6d315b522d": "Smaller: show 2 parts first, one big and one small. Ask, equal? Then the circle.",
+  "3d443aa7fd": "Smaller: 2 halves make 1 whole first. Then 4 fourths.",
+  "fdd999499f": "Smaller: 2 halves make 1 whole first. Then 3 thirds.",
+  "fbadf09058": "Prerequisite first: count on from 1 to 4 on fingers. Ask, how many more?",
+  "9040bb89f8": "Fewer: check 2 halves and 1 third only. Ask, are all the parts there?",
+  "4906c38d7e": "Prerequisite first: 2 and 2 make 4. Then shade the 2 white parts.",
+  "ae74dc11bc": "Prerequisite first: 1 and 2 make 3. Then count the white parts.",
+  "c44b5c77ec": "Prerequisite first: count the equal parts in each square (4 and 4). Then compare.",
+  "433cd8a9ec": "Act it out: fold paper in 2, take 1 half away. Ask, how much is left?",
+  "d02722d0b1": "Prerequisite first: count all the parts (2), then the shaded parts (2). Are they all shaded?",
+  "6e971de841": "Prerequisite first: count on from 1 to 3 on fingers. Ask, how many more?",
+  "d0ece30d97": "Fewer: do 1 half and ? make 1 whole only.",
+  "c3ca0cfb29": "Prerequisite first: 1 and 2 make 3. Then count the thirds with no olives.",
+  "f60ab2ec4f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "cf61f20cd2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "198b5b3ea1": "Fewer: check the first 3 cards only. Ask, are all the parts there?",
+  "2194d66130": "Fewer: do fourths only. Fold a strip in 4 and count the parts.",
+  "eb52fa01a4": "Prerequisite first: name each part (1 fourth, 1 third). Then ask, same amount?",
+  "4ccf9bb417": "Prerequisite first: count the parts (4) and the shaded parts (4). Are all shaded?"
+ }
+}

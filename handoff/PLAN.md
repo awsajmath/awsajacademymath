@@ -1,653 +1,102 @@
-# Plan: finish the player, tools, menus, pictures and tests
-
-## NOW (4 Dec): make GitHub match the live Cloudflare site
-
-### Context
-Tim (4 Dec) wants GitHub to hold exactly what is live on Cloudflare. This reverses his earlier "don't do anything with GitHub" rule.
-- **What's live:** `awsaj-math`, version 2e37d8ef. It was deployed from commit **50e547ac** on branch `rel2`, in `/home/user/rel2-wt`. `deploy.sh` deploys committed HEAD only, so this commit is exactly what is live, minus the deploy exclusions.
-- **The GitHub remote:** it is renamed `old-github`, with push disabled (`no-push-github-retired-use-cloudflare`).
-- **GitHub access is blocked now.** `git ls-remote` returns 403 ("GitHub authentication required"). Tim must reconnect GitHub at https://claude.ai/connect-github before anything can be read or pushed.
-- **No workflow will fire.** The tree has no `.github` folder, so pushing will not start an old GitHub Pages or Actions deploy.
-
-### Steps (after Tim reconnects GitHub)
-1. **Fetch and compare.**
-   - Run `git fetch old-github main`, then compare `old-github/main` with `rel2` (50e547ac):
-     - `git merge-base --is-ancestor old-github/main rel2`;
-     - `git diff --stat old-github/main rel2 --ignore-cr-at-eol`.
-   - Report the size of the gap: commits and files.
-2. **Re-enable push** to the GitHub URL for this remote only: `git remote set-url --push old-github https://github.com/timjmills/awsajacademymath`. Optionally rename the remote back to `origin`.
-3. **Make main equal the live tree, without rewriting history:**
-   - **If GitHub main is an ancestor of rel2:** fast-forward push, `git push old-github rel2:main`.
-   - **If not:** make a merge commit on rel2, `git merge -s ours old-github/main -m "Bring GitHub in line with the live site"`. Its tree stays identical to 50e547ac, which is live. Then push `rel2:main`. Never force-push.
-4. **Guard rails before the push:**
-   - Never push CRLF noise or uncommitted files; only committed HEAD goes up.
-   - No real Qatar IDs or student data: grep the pushed range for 11-digit IDs and student fields.
-   - `lessons/index.json` and the `.gitignore`d files stay out.
-   - Tracker Worker untouched.
-5. **Going forward:** `deploy.sh` also pushes the same commit to GitHub main after a successful deploy, so the two stay in step. Add this only with Tim's OK, in one line.
-
-### Verification
-- `git rev-parse old-github/main^{tree}` equals `git rev-parse 50e547ac^{tree}`.
-- Spot-check 5 changed files: the GitHub raw content matches the live site, e.g. `/lessons/tests/assess.js` and `index.html`.
-- Tell Tim the commit and the GitHub link.
-
-### 4 Dec, later: GitHub synced. Then Tim said "OK stop work"
-- **Done.** GitHub main = live site, commit e9f5036b (tree dd1284f8 = the deploy-cur folder); push URL re-enabled on `old-github`.
-- **Uncommitted, not live, in rel2-wt:**
-  - `paper_cutouts.js`: the numbering fix, with the 7 strand folders re-cut;
-  - `defs/_w07_g5.py` pv_shift: the arrows now run into their heads;
-  - the FDP strand assessment re-rendered (0 FAIL).
-- **Still to do:**
-  - re-run `paper_cutouts.py 8977 strand-fractions-decimals-percentages` (the render replaced the paper pages);
-  - look at FDP-G5-A3;
-  - commit;
-  - deploy;
-  - push to GitHub the same way: commit-tree of deploy-cur on top of old-github/main.
-
-### ON HOLD until GitHub works (done 4 Dec) (Tim, 4 Dec: "dont do any work right now just record what needs done")
-- **Still blocked (4 Dec):** GitHub returns 403. The fix is the built-in GitHub connection, not a custom MCP connector:
-  - https://claude.ai/customize/connectors?auth_start=github&auth_start_force=1&auth_start_org=a8a0aaf1-059c-48c3-aa39-0c7e8fe31d69
-  - or https://claude.ai/connect-github
-- **Done in the working tree, NOT committed or deployed: strand assessment cut-out fix.**
-  - Strand Forms number each grade section from 1, but the paper numbers 1 to 21. So 252 of the 294 strand question pictures showed the wrong question; e.g. FDP Form A Q21 showed Q3.
-  - The fix is in `lessons/_kit/paper_cutouts.js`: when the count of printed numbers matches the items, it uses the position on the paper.
-  - All 7 strand folders were re-cut: 294 of 294, 0 problems.
-  - Next: spot-check 3 images, commit (`paper_cutouts.js` plus `lessons/tests/strand-*/items.json` and `paper/`), then deploy.
-  - Unit and rung tests have one numbering, so they are not affected; confirm with a spot-check.
-- **FDP Q21 arrows:** `pv_shift` does move each digit 2 places (T→Tth, O→Hth, Tth→Thth), so the maths is right. Ask Tim what looks off: arrowheads? start points? Maybe draw short arrows like the lesson.
-
-### Also waiting from Tim's recent messages (not started; next after this)
-- **Tool bar:** it docked on the right instead of the top right. Give 3 options: fixed top-right with no docking, plus a collapsible tool bar and teacher-wording bar.
-- **Audit:** every lesson assessment and every No-writing support card, checked for accuracy.
-- **PK4 Numbers 1, 2 & 3 pre-assessment Q1:** the hand card is ambiguous (it reads as 1 or 3 fingers, not 2). Fix the picture, then re-render the test.
-- **FDP strand assessment Form A Q21 (36.5 ÷ 10²):** the arrows shift only 1 place. They must move 2 places (to Hth). Fix the place value chart arrow drawing for ÷/× 10ⁿ.
-- **The scheduled check, 1 Dec:** check that the TEST record copy appeared in the TEST Archive folder in Drive, and report found or missing to Tim.
-
-## NOW: pathway buttons always visible at the top (Tim, 30 Nov)
-
-### Context
-Today the big Grade level / Intervention switch (`MaPathwaySwitch`, index.html) lives only in the home page's Lessons section.
-- Its `position: sticky; top: 0` slides under the site's own sticky top bar (`MaTopBar`, `#maTop`, z-index 900), so it disappears as you scroll.
-- It isn't there at all on grade pages, My Teaching or the other site pages.
-- The strand pages (`lessons/intervention/pathway.js`, `.pw-switch`) have no site top bar, so theirs works.
-
-Tim wants the two pathways always visible at the top, so you can switch anywhere.
-
-### Change (index.html only)
-1. **Add a compact two-part pathway switch inside `MaTopBar`.** It goes after the Grades chips, so it shows on every site page and stays at the top with the bar. The two parts are "Grade level pathway" and "Intervention pathway".
-   - The current one is filled: black for Grade level, violet #6B4FBB for Intervention.
-   - The current one is read from `awsaj_pathway` (maGet), on the home page and everywhere else.
-2. **Clicking a part does four things:**
-   - sets `awsaj_pathway` (maSet);
-   - dispatches a `window` event `awsaj-pathway`;
-   - goes home (`onGo(null)`);
-   - scrolls to `#maLessons`.
-
-   `MaLessons` listens for the event and updates its `pw` state, so the big switch and the content follow.
-3. **Keep the big switch in the Lessons section** as it is, but remove its `position: sticky`, so it no longer hides under the bar.
-4. **Phone (≤ 700 px):** the top-bar switch drops to its own full-width row in the bar (two equal buttons). Minimum height 44 px, no sideways scroll.
-
-### Verification
-- Playwright at 1366 and 390, on the home page, a grade page (G3) and after scrolling:
-  - the top-bar switch is visible and in view;
-  - clicking Intervention from G3 lands on the home Lessons view with Intervention selected;
-  - no page errors and no horizontal scroll.
-- `menus_test.js 8977` passes. Update it if it counts `[data-pathway]` buttons: give the top-bar buttons `data-top-pathway` instead.
-- Commit index.html only, deploy with `scratchpad/deploy.sh`, and check the tracker is unchanged.
-
-## NEXT WEEK: put the pictures into the Google Forms
-
-### Context
-Tim asked whether every Form question has its picture yet.
-- **Ready and live now:** a cut-out of the actual paper problem for all 3,974 questions, at `/lessons/tests/<test>/paper/<item id>.png`. Each item's `image` field in `items.json` points to its cut-out. `lessons/tests/forms-manifest.json` lists all 142 Forms.
-- **Not done:** the Forms themselves don't exist yet, apart from the earlier sample Multiplication, Division, Operations Form, which predates the cut-outs. The pictures get attached when Cowork builds each Form.
-
-### Steps
-1. Tim runs `scratchpad/COWORK_FORMS_PROMPT.md` in Claude Cowork. For every question, Cowork adds an image item showing `https://awsaj-math.tjm-my-worker.workers.dev` + `image`, then the question.
-2. Pilot of 3 Forms first (one strand, one rung, one unit). Check each picture shows the whole paper problem and reads at phone width.
-3. Rebuild the sample Form from the manifest, so it has the cut-outs too. PD mode links to it.
-4. After Tim's OK, Cowork builds the other 139.
-
-### Verification
-- In each pilot Form, every question shows its picture, and none is a broken image.
-- Spot-check that 20 image URLs from the manifest return 200.
-
-## STATUS UPDATE 8 (29 Nov, after the fourth restart): commit, push, Drive index
-
-### Context
-Tim: "keep going, make everything live asap". After the restart, the state is:
-- **Committed, not live:**
-  - Group view Short | Long;
-  - the strand test chart fixes (Counting and Place Value, Fractions/Decimals/Percentages);
-  - the assess-check merge (Form scoring of the final answer, answer line in the Form pictures, strand codes).
-- **Uncommitted in rel2-wt:**
-  - `tk.js`: Show answer is no longer an undoable move;
-  - `turns.js` and `w3.css`: the turns drag and tap fix;
-  - all unit tests re-rendered from the merged code (all 7 grades, 0 FAIL; 494 tests);
-  - the MDO and STA strand tests re-rendered (0 FAIL);
-  - the tests page and ALIGNMENT rebuilt.
-- **Tool suites:** all 0 failed, except tools_w4 `sorter` with 2 fails. Its test expects Undo after hiding the answer to bring the answers back, which is the behavior the tool audit removed.
-- **Drive:** folder "Assessments 2026-27" (1NubVVe8VchrcydTaoHEozRIeVobyWvFv) created. The index rows are built (`scratchpad/assess_rows.json`: 14 strand, 86 rung, 494 lesson tests, with links to the site PDFs and keys). The Sheet itself isn't made yet.
-
-### Steps
-1. **Sorter test:** update `lessons/_kit/handoff/team/tests/tools_w4_test.js` (sorterB) to the new rule. After 👁 then hide, Undo does not re-show the answers; it undoes the last real move.
-   - Re-run sorterB: `ONLY=B BF=sorterB`.
-2. **Commit, in pieces:**
-   - tk.js + test: "Show answer is not a move (tool audit)";
-   - turns.js + w3.css: "turns: drag and tap the picture (hit area tappable)";
-   - the re-rendered tests: lessons/tests, ALIGNMENT.md, index.json under lessons/tests.
-   - Before committing, check for no conflict markers: `git grep -I '^<<<<<<<' -- lessons`.
-   - Never commit lessons/index.json.
-3. **Deploy** with `scratchpad/deploy.sh` (awsaj-math only).
-   - Check live: the Group view Long switch, the strand test A.pdf, a unit test PDF, and the turns tool file.
-   - Check the tracker is still 60932605.
-4. **Drive index Sheet:**
-   - Write `scratchpad/Assessments index 2026-27.csv` from assess_rows.json.
-   - Upload it as a Google Sheet into the Assessments 2026-27 folder (create_file with text/csv, converted).
-5. **Tasks:** mark #11, #13 and #8 (Show answer part) done.
-   - #5 stays open for the Forms: Apps Script, run by Tim.
-6. **Tell Tim, briefly:** what is live, the Drive index link, and what remains:
-   - Forms generation (needs his Apps Script run);
-   - the 4 lesson-file assessment fixes;
-   - the other tool audit items;
-   - the 2 pacing moves in his Sheet.
-
-### Verification
-- sorterB passes.
-- The tool suites already pass.
-- The unit and strand gates are 0 FAIL.
-- Deploy prints "Deployed awsaj-math", the live pages return 200 with the new content, and the tracker is unchanged.
-- The Drive Sheet opens with 594 rows.
-
-### Done after update 8 (29 Nov)
-- **Live, version 3b30eb63:** sorter Undo test, the turns fix, Show answer not a move, and all tests re-rendered.
-- **Drive:** "Assessments index 2026-27" Sheet (1finZCUDyEfKKspYyQV4Z97Jkdet-iAW41VtYr_nKAJc), 594 tests.
-- **Live, version ca7cc33e:** every Form question (3,974) has a cut-out of the actual paper problem (`lessons/_kit/paper_cutouts.py`), set as `image` in items.json.
-  - Run it after any test re-render.
-  - tests/*/img are not deployed.
-
-### Live later on 29 Nov (versions 850c574e to f596ba2a)
-- Pathway lesson buttons: Sheet, Slides, Print, Group.
-- Group page: a Print menu (this page, or the lesson's print list) and a note pointing to the full lesson.
-- Tool audit fixes:
-  - A3 to A7: button words, A− and A+ in tabs, window titles, tab names, accent contrast;
-  - C11 and C12: All tools lists each tool once;
-  - D17: die and dice wording;
-  - E: dark mode borders;
-  - D14: Show answer only when something is hidden, invisible but keeping its place;
-  - A2: the tap bubble closes after an action, but repeat steps keep it open;
-  - D15: fraction strips readable; wide tools open in the band and squarer ones in the split (tools_catalog PLACE).
-- Forms manifest: lessons/tests/forms-manifest.json. The Cowork prompt is in scratchpad/COWORK_FORMS_PROMPT.md.
-
-### Not done yet
-- **US words (Tim said fix now).** The defs and lessons.py text pass is in the working tree, uncommitted.
-  - Re-rendering drifts content: render_site drops the later patches (data-meta), and the rung and unit test generators changed. So nothing was shipped.
-  - Waiting for Tim's OK to restore the published files and patch only their text, which then needs PDF re-print and new cut-outs.
-- **Kit-wide auto text size:** tried and reverted. It broke picture fitting in about 70 checks.
-- **Tool audit items left:**
-  - A8: A+ doesn't enlarge the picture in 22 tools;
-  - D16: Start again in the place value tools;
-  - item 18: the times chart scrolls at A+ ×2;
-  - equal groups and the protractor still have small text.
-
-### Later (Tim: not now)
-- **Regenerate button** on each problem, and a **"more like this" PDF**.
-  - Number and picture problems: number rules per problem type.
-  - Word problems and puzzle-type problems: a bank of 12 to 15 checked versions each, to cycle through (Tim, 29 Nov).
-  - Start with one strand pilot.
-
-## STATUS UPDATE 7 (29 Nov): Intervention pathway rungs collapsible; tests marked prominently
-
-### Context
-Tim's two requests:
-1. Each rung on an Intervention pathway strand page should be collapsible, and collapsed by default.
-2. Both kinds of test should be marked prominently (his choice: the strand test plus the rung tests):
-   - the strand test for the whole pathway;
-   - the rung tests for each rung.
-
-### Changes (only `lessons/intervention/pathway.js` and `pathway.css`)
-1. **Collapsible rungs.**
-   - Each `li.pw-rung` becomes `<details class="pw-rung">`, closed by default.
-   - Its `<summary>` holds the existing rung header: grade chip, name and counts, plus a chevron.
-   - The steps list sits inside.
-   - Each rung's open state is remembered per device (localStorage `awsajPathway:open:<strand>`, in try/catch).
-   - An `#step-…` link in the URL opens its rung and scrolls to the step.
-   - Add "Open all | Close all" buttons next to the Critical path | Full chain switch.
-2. **Rung tests, prominent.**
-   - Move the rung-test bar into the summary, so it is visible while the rung is collapsed.
-   - Style it as a colored band: "📝 Rung test", then big Pre / Post / Key buttons (at least 48 px).
-   - Clicking a test link must not toggle the rung.
-   - The optional grade-level unit tests stay inside, when open.
-3. **Strand test, prominent.**
-   - At the top of the strand page, the strand test becomes a large colored panel (accent border and background): "📝 Strand test: give it at the start of each unit".
-   - It has big Form A / Form B / Key buttons.
-   - Keep the existing "When to give the assessments" text under it.
-4. Light and dark both readable; no page sideways scroll at 390 px.
-
-### Verification
-- Playwright on a strand page (e.g. `lessons/intervention/counting-place-value/`), at 1366 and 390:
-  - rungs start closed and the rung test buttons are visible;
-  - clicking a summary opens the rung;
-  - a test link opens without toggling the rung;
-  - the open state persists after a reload;
-  - `#step-x` opens the right rung;
-  - no console errors.
-- Run `menus_test.js 8977`; it checks the ladder and may need a small update for the closed `details`.
-- Then commit, deploy with `scratchpad/deploy.sh` (awsaj-math only), and check the live page and that the tracker is unchanged.
-
-## STATUS UPDATE 6 (29 Nov, after the third container restart): what's live, what's waiting, finish and deploy
-
-### Context
-Tim asked for the status of all work: what is live and what still needs pushing. He also flagged that my sheet screenshot "looks like the old lesson viewer". That is true. The test browser (navigator.webdriver) opens the classic player on purpose (`player.js:29-31`), while real teachers get A+ by default. I'll re-take the screenshots in A+.
-
-### Live on awsaj-math now (release 1, version 028888db)
-- A+ is the default layout.
-- Tools redesigned (waves 0 to 4), plus 3 new tools.
-- Pictures rounds 1 and 2.
-- Menu A, with the Pathway switch and the strand ladders.
-
-Not live yet (confirmed by checking the live site):
-- the lesson tests page (`/lessons/tests/unit-tests.html` returns 404);
-- the new lesson-row buttons;
-- everything in release 2.
-
-### Release 2: built and committed locally (rel2-wt, head e74e1141), NOT live
-**Merged:**
-- icons (Lucide);
-- strand tests (Form A/B, one answer box, Form questions);
-- 482 unit tests and 43 rung tests;
-- No-pencil G1 batch 1.
-
-**Fixed this round:**
-- No-pencil zones no longer overlap;
-- 56 px tool buttons in the deck;
-- the nopencil test card rule;
-- 4 tools (place value chart, bundles, times chart, hundred square) reverted to their tested drawings, with US spelling kept.
-
-**Earlier in release 2:**
-- lesson fixes;
-- No-pencil K and G2;
-- Group view, PD page, planner;
-- the Essential relabel;
-- blank tools;
-- the sheet focus;
-- the critical path;
-- the tracker CORS mirror;
-- menu fixes.
-
-**Uncommitted:** index.html lesson rows now read **Sheet · Slides · Print · Group**.
-- Sheet opens `#sheet` in the lesson viewer.
-- Print opens `#print`, the print checklist.
-- It was checked at 1366. At 390 the page scrolls sideways, and I still have to check whether that predates this change.
-
-**Tests passing (0 FAIL):** menus 184, guide_tabs 828, tools_planned_a 1,985, besttools 244 (classic and A+), pl1.
-
-**Still to run or fix:**
-- tools_w0 to w4 after the revert. The run was stopped by the restart.
-- nopencil and fb2_feedback. The earlier nopencil crash was the browser being closed, and fb2 ran under the wrong file name.
-- aplus --quick.
-- **turns drag:** fails even with release 1's turns.js, tk.css, player.js and magic.js.
-
-### Cloud sessions
-| Session | State | What it needs |
-|---|---|---|
-| No-pencil G1 (…BrCEZ6FiYGW4nBex) | Done: all 128 G1 lessons, tests pass | Fetch its final bundle from R2 (I have only batch 1 of 4). Tim decides 3 things: adult-checked positions, the "Show missing number" wording, printing the master set |
-| No-pencil PK/K/G2 update (Tim asked a session) | Not visible among my child sessions | Ask Tim which session he messaged; collect its bundle from R2 when it lands |
-| Print builder (…MFq3rdkEvRGLaQAtX) | Review-ready; idle since 03:59, waiting on its own tests | Collect `results/print-builder.*` from R2; nudge it if it has nothing there |
-| Assessment checker (…LDEFZVf8Enyp135Li) | Blocked: asks whether to do all 8 fixes now or the online-scoring ones (1, 4, 5) first | Recommend 1, 4 and 5 now (budget), the rest after the reset |
-| D15 prerequisite review (…NhjZjZEKegzqxM5L4) | Blocked: keep or drop 15 skipped G4/G5 steps (11 percentages, 4 factors/multiples); approve pacing-order changes | Tim decides |
-| Tool audit (…N54SFQ8P45PT5LTUr) | Review-ready | Collect its report from R2 and merge the safe fixes later |
-
-### Steps
-1. **Finish the lesson-row change.**
-   - Check whether the 390 px overflow predates it; if not, let the row wrap.
-   - Re-take the screenshots in A+ (localStorage layout=aplus) to show Tim the real viewer: the lesson row, Sheet and Print.
-   - Commit.
-2. **Re-run the remaining suites, one at a time, in the background:** tools_w0 to w4, nopencil, fb2_feedback, aplus --quick.
-   - Fix any real failures.
-   - turns: one bounded attempt (swap aplus.js and tk.js together). If that doesn't fix it, ship and note it.
-3. **Pull from R2 and merge** (one at a time, then tests):
-   - the full G1 No-pencil bundle;
-   - print-builder, if ready.
-4. **Build and deploy.**
-   - Offline build onto main-wt.
-   - Deploy to **awsaj-math only** with wrangler@4.160.0.
-   - curl the home page, a lesson `#sheet`, `/lessons/tests/unit-tests.html` and a strand test.
-   - Check the tracker version is still 60932605.
-5. **Hand over to Tim:**
-   - the release bundle for his laptop;
-   - the A+ screenshots;
-   - the decision list from the cloud sessions.
-
-### Verification
-- Every suite reports 0 failed, except a turns failure noted openly.
-- Wrangler prints "Deployed awsaj-math".
-- The live lesson row shows Sheet, Slides, Print, and Sheet opens the A+ viewer on the sheet.
-- The tests page returns 200.
-- The tracker version is unchanged.
-
-## STATUS UPDATE 5 (29 Nov, after the second container restart)
-
-### Context
-- All three helpers finished before the restart. Their work is committed in their worktrees.
-- The No-pencil G1 cloud session also finished, and its bundle came back through R2, so the round trip works.
-- The release 2 test rerun was killed partway, at the nopencil suite. pl1 printed nothing, and aplus --quick never ran.
-
-### Ready to merge into rel2 (`/home/user/rel2-wt`, head c96dee78)
-
-| Branch | Worktree | Head | What it has |
-|---|---|---|---|
-| icons | icons-wt | f8e58d85 | Lucide icons on player, tools and site; A−/A+ kept as text; before/after screenshots in `lessons/_kit/handoff/team/qa/icons/` |
-| strand-tests | st-wt | 75ca4919 | Form A/B alternating unit to unit; one answer box below the picture; form_prompt/help on every item; menus_test fixed to prerequisite order |
-| lesson-tests | lt-wt | e377f288 | 482 unit tests (PK to G5) plus 43 rung tests across 7 strands; Form fields rephrased |
-| nopencil-g1 | `scratchpad/ex/ng1.bundle` | — | 13 G1 lessons; 287 nopencil tests pass |
-
-Open flag: the strand helper left the decimal place value charts and the long-division grid with an empty answer row. I'll leave them as they are and mention it to Tim.
-
-### Steps
-1. **Check out the NG1 bundle.** Verify ng1.bundle and fetch it into the branch `nopencil-g1`.
-2. **Merge one at a time** into rel2: icons, strand-tests, lesson-tests, nopencil-g1.
-   - Resolve rendered-lesson conflicts by re-rendering (render_site.py, then render_group.py), as before.
-   - Never commit lessons/index.json, and never commit CRLF noise.
-3. **Fix the known failures on the merged rel2:**
-   - **planned_a:** areamodel and zoomline openTool small text (6 and 5 small labels) at 1160 dark. Apply the tk.js fit/minFs to these tools.
-   - **besttools:** the null classList crash. Find the selector that is missing after the icons and menu changes, and guard it.
-   - **nopencil PK:** cards.pdf is missing card "9" in 2 lessons. Regenerate cards via nopencil_cards.py.
-   - **nopencil PK:** zone ✓ in pk-compare-numbers-to-10 (exit-0) and pk-find-0-to-5 (youdo-1). Check the zone answer data.
-   - **Earlier:** bundles magic, pvchart ? digit, multB, mount svg, turns bubble. Re-check these after the merges.
-   - **pl1:** rerun it alone to get its result.
-   - **guide_tabs:** 8 failures on g1-10-more-10-less (reported by NG1).
-4. **Full gate on port 8977**, run in the background with setsid so a restart loses less:
-   - `tools_w0`, `w1a`, `w1b`, `w2`, `w4`, `planned_a`;
-   - `besttools`, `pl1`, `nopencil`, `menus`, `guide_tabs`, `fb2`;
-   - `aplus --quick`.
-
-   All must pass with 0 FAIL.
-5. **Build and deploy.**
-   - Build offline with `AWSAJ_OFFLINE=1 python3 publish_main.py -j 3 --no-push` onto main-wt.
-   - Copy with `git archive`, using the exclusions.
-   - Deploy with `wrangler@4.160.0 deploy --name awsaj-math` only.
-   - Then curl the home page, one lesson, `tests/unit-tests.html` and a strand test.
-   - Check that the tracker version is still 60932605.
-6. **Hand over to Tim:** the release bundle for his laptop, and the icon screenshots.
-7. **Next jobs:**
-   - the tool-polish cloud job (D11 list plus A−/A+ on popup tools);
-   - the Drive Index Sheet and Forms for the assessments.
-
-### Verification
-- The gate reports 0 failed.
-- Wrangler prints "Deployed awsaj-math" with a version ID.
-- The live pages show the new icons and the tests pages.
-- The tracker version is unchanged.
-
-## STATUS UPDATE 4 (after the container restart, 28 Nov late)
-
-**What survived the restart:** all files.
-- `rel2-wt` (release 2, head `d87728ac`).
-- `icons-wt`: 27 uncommitted icon changes, not committed yet.
-- `lt-wt`: lesson tests, with G3 and G4 committed and 55 files uncommitted.
-- `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` are now visible, so deploys from here can work (only `awsaj-math`, and only when Tim says).
-
-**Lost:** the test rerun (`bc0afelm5`), and the helpers' test servers.
-
-**Next, in order:**
-1. **Resume the icons helper** (`a903af8900e68922f`) with SendMessage. Its 27 changes are intact. It should commit what works, finish the remaining areas, run its tests and take before/after screenshots. Then merge `icons` into `rel2` and send Tim the screenshots.
-2. **Resume the lesson tests helper** (`ac8165efce5c8c587`) with SendMessage. G3 and G4 are done; it continues with the other grades.
-3. **Re-run the release 2 test rerun** in the background on `rel2-wt`, on port 8977 (`tools_w0/w1a/w1b/w2/w4/planned_a`, `besttools`, `pl1`, `nopencil`, `aplus --quick`). Fix failures.
-4. **After the icons merge:** the tool-polish helper (Duet's D11 runs 2 to 4 list, plus A−/A+ on popup tools), then an automated re-check of all tools at 1366 and 1920, light and dark.
-5. **Deploy:** only when Tim says. Then `wrangler deploy --name awsaj-math`, check the tracker version is unchanged, and send Tim a bundle so his laptop matches.
-
-## STATUS UPDATE 3: deploy to Cloudflare automatically from this session
-
-### Context
-- Tim wants my updates to go live on https://awsaj-math.tjm-my-worker.workers.dev automatically, without him running `deploy-cloudflare.bat`.
-- Today that's impossible: the Cloudflare sign-in exists only on his laptop.
-- The secure key form couldn't be saved from this session (the session is too long), so Tim was told to add the key in the environment's settings himself.
-
-### What Tim does once (about 3 minutes)
-1. **Make the token.** In Cloudflare: My Profile → API Tokens → Create Token → template "Edit Cloudflare Workers".
-   - Account Resources: his account only.
-   - Zone Resources: none needed (the site is on workers.dev).
-2. **Save it in claude.ai.** Open the cloud environment settings → Default environment → Network secrets → add:
-   - host `api.cloudflare.com`
-   - header `Authorization`, value `Bearer <token>`
-3. **Start the next session.** A new session picks the key up right away. This long session may need a restart to see it. If that happens, a fresh session continues from this plan file and the handoff notes.
-
-The new personal environment "awsajacademymath" also exists: api.cloudflare.com and the site host are allowed, and it is tied to this repo. Tim can put the key there instead of Default and start new sessions on it. That keeps the key away from his other projects. **This is the recommended place.**
-
-### What I do after that, on every release
-1. **Build.** Run the release offline as now:
-   - `AWSAJ_OFFLINE=1 python3 publish_main.py -j 3 --no-push` onto `/home/user/main-wt` main;
-   - all test gates must pass first.
-2. **Mirror Tim's script.** Copy main-wt to a scratch folder, leaving out what `deploy-cloudflare.bat` leaves out:
-   - `.git`, `.github`, `node_modules`, `*.bundle`, `*.lock`, `.gitignore`, `.assetsignore`, `deploy-cloudflare.bat`, `deploy-log.txt`.
-
-   Also refuse any file over 25 MB, and stop if the count is over 19,000.
-3. **Deploy.**
-   - Get the account ID from `GET https://api.cloudflare.com/client/v4/accounts`; the proxy adds the key.
-   - Run `npx wrangler@<pinned version> deploy --name awsaj-math --assets <copy> --compatibility-date <fixed>`, with a dummy `CLOUDFLARE_API_TOKEN`; the proxy swaps in the real one.
-   - **The Worker name is hard-coded to `awsaj-math`. Never `awsaj-math-tracker-api`.**
-4. **Check it went live.**
-   - Look for "Deployed awsaj-math" and a Version ID.
-   - Then `curl` the live home page and 3 changed lessons, and check they show the new content.
-5. **Tell Tim in one line:** version ID, and what changed for teachers.
-6. **Keep his laptop the source of truth.**
-   - Still send a bundle of each release, for his laptop Claude to fast-forward his `main`.
-   - Once the device bridge works, write it straight into his folder instead.
-   - The live site is never ahead of what he's been sent.
-
-### Queue for the next releases
-- **Release 1** (sent as `release-1.bundle`): deploy it from here as soon as the key works, if Tim hasn't already run the .bat.
-- **Release 2:**
-  - `stranded-52.bundle` (No-pencil K and G2, `streams-p5` website remainder). I have its base `55d9ace1`; waiting for Tim to attach the file.
-  - `lesson-fixes` (`c0fc8ff1`), plus meter/metre and liter/litre matching so US titles keep their links.
-  - Then `tool-read` and `streams-p36` when their helpers report.
-  - Full suites (`aplus` full, `fb2`, `besttools`, `pl1`, `tools_w*`), then build and deploy.
-- **Then:** No-pencil G1 (redo), Group view, planner, Essential relabel, PD page, lesson tests Phase 4, UI button audit.
-
-### Verification
-- The first automatic deploy is checked three ways:
-  - wrangler output;
-  - the live pages;
-  - Tim opens one PK lesson and sees the ✋ chip and the "Additional supports" tab.
-- Check the tracker Worker was not touched: `GET` its version list before and after, and the version must be unchanged.
-
-## STATUS UPDATE 2 (28 Nov, about 12:50 UTC, after a worker restart)
-
-**Resume these immediately, in order:**
-1. **Publish check.** The background publish of the 12 planned tools, the w3.css tap fix and the 15 Enrichment moves (task b7eidpedv) may have been cut off by the restart. Check main for the new tool files (`lessons/player/tk/` on main-wt, or the publish cache time). If it isn't complete, re-run `publish_main.py -j 3 --every 60 --every-min 10` in the background.
-2. **Merge `guide-tabs`.** Guide = Teach; "Additional supports" deck tab with a count badge and the strip; classic folds supports. Its tests passed (828 / 0 plus the suites). Then run besttools, fb2, pl1 and aplus --quick on the combined drafts, then publish.
-3. **No-pencil K–G2.** The Grade K cloud session started (branch `nopencil-k`). **The G1 and G2 `create_session` calls did not run because of the restart: launch them again**, with the same prompts as the K session but for G1 and G2:
-   - source `nopencil-pk`; outcome branches `nopencil-g1` and `nopencil-g2`;
-   - Tim's defaults: adult ✓ for points with no position; fingers and cards; child-facing prompts read aloud; pictures on word cards; per-lesson cards plus a link to `lessons/cards/master.html`, which the K session creates.
-4. **Merge `nopencil-pk`.** Merge it after guide-tabs: guide-tabs already handles `.gnopencil` and the ✋ chip. Run the full suites, then publish. Send Tim the pilot screenshots.
-5. **Still running in the cloud:**
-   - `ui-audit`;
-   - `streams-p4` (lesson tests; afterwards convert `unit3-k2` with `P4_CONVERT_K2.md`);
-   - `streams-p5` (website remainder: unit panel, planner, Group view, Essential relabel, PD page, tracker, scans).
-
-   Merge each as it lands.
-6. **Claude Duet** (Tim drives it):
-   - D1 (TEST hub);
-   - D13 (Apps Script);
-   - D14 (strand-test questions);
-   - the PD style samples from `PD_HANDOFF.md`.
-
-**Budget:** 73% at Tim's last reading. Ask again after this merge batch; hard stop at 88%.
-
-## STATUS UPDATE (28 Nov, about 10:05 UTC): what is done, and the next steps
-
-**Live on the site (935 lessons, 0 failed):**
-- A+ is the default layout.
-- All built tools are redesigned (waves 0 to 4).
-- 3 new tools: base-ten blocks, fraction strips, counting mat.
-- Pictures rounds 1 and 2 (0 real clips).
-- Quick fixes: tray ➕, A−/A+ scales all text, no stray "=".
-- Menu A with the Pathway switch and the 7 strand ladder pages.
-
-**Finished on branches, waiting to merge (in this order, one merge at a time, combined tests, then publish):**
-1. `planned-a`: barbuilder, doublenumberline, areamodel, zoomline. Already merged with drafts and tested in its session (1,985 / 0). PR #14 was opened by the session.
-2. `planned-b`: arrowcards, countingstick, sharemat, partmat. Already merged with drafts.
-3. `planned-c`: geoboard, paperfold, partition, matchline. Already merged with drafts; PR #16. It flags a bug on the base branch: a `w3.css` rule switches off taps on wave 2 pictures. Fix this in the merge.
-4. `streams-p12`: Phase 1 coverage check and Phase 2 prerequisite chains. Read its report; Tim reviews `prereq_review.md` and coverage Leftovers; Duet D15 pre-reviews.
-5. `unit3-k2`: K–G2 tests in the old format. Convert with `P4_CONVERT_K2.md` (from streams-p4) after streams-p4 lands.
-
-**Still running:**
-- `ui-audit` (cloud session): the button and visual audit of all tools and the player.
-- `streams-p4` (cloud session): lesson tests, final run in progress.
-- Claude Duet: D1 (TEST hub) and then D13/D14 (Apps Script, strand-test questions).
-
-**Next jobs after the merges (Claude Code), in order:**
-1. Merge `ui-audit` when it lands, then a final UI pass over the 12 new tools (they were built before the audit rules) and the menus.
-2. Phase 3 strand tests: import Duet's D14 Sheet, check every answer, render paper, key and read-aloud, items.json. The test starts at PK (A2).
-3. Phase 5 website remainder:
-   - unit-page "Intervention stream for this unit" panel;
-   - `build_intervention_units.py`;
-   - planner by level only;
-   - printable Group view per lesson;
-   - Essential relabel (rename the pacing key `intervention` to `essential`; old key still readable);
-   - PD pages from Duet's D7 Docs;
-   - tracker refuses student fields;
-   - site scans.
-4. Phase 6: import Duet's Apps Script source into `apps-script/`, add Node tests on the SAMPLE fixtures, `config.example.json`, README.
-5. Planned tools batch 2: the next most-used of the remaining 29, as budget allows.
-
-**Budget:** Tim's last reading was 71%. Ask for a fresh reading after this merge batch. Hard stop at 88%.
-
-## Context
-Tim likes the new design and wants it to **replace** the old one. Still open:
-- Tools: 25 of ~71 built tools redesigned; ~46 still to do; 41 of 44 planned tools not built.
-- Button and visual quality is uneven across tools and the player UI (Tim's screenshot):
-  - a stray "=" in the Picture counters header;
-  - A−/A+ doesn't enlarge the header text ("How many?", "=");
-  - faint icons, empty-looking buttons, a tiny "Tray" label.
-- Picture counters: no way to add pictures to the tray. Fixed locally (➕ slot and picture chooser, browser-tested); its wave 2 test is still running.
-- Menus (⚙ settings, ▾ menu, site lesson lists, My Teaching) are not redesigned yet.
-- Pictures round 2 and models are in progress.
-- Unit tests: only the place value pilot exists (8 tests plus a diagnostic, out of 119 units).
-
-**Sheet answer for Tim:** the Student sheet and the sheet PDF are the same pages. The PDF is printed from the student sheet, so the two match. Slides are the separate one.
-
-**Speed fix:** this one cloud machine (4 cores) is the bottleneck; that is why work went in sequence. Heavy work moves into **separate cloud sessions**, each with its own machine. This session stays the coordinator: merge, test, publish.
-
-## Team
-
-### A. Quick fixes (this session, now)
-1. Picture counters:
-   - publish the ➕ tray chooser once `tools_w2_test` passes;
-   - the tray wraps or scrolls when the window is narrow, so every tray picture stays visible.
-2. Kit header (`lessons/player/tk/tk.js` ~line 277, `tk.css`):
-   - remove the stray "=" (shown when a big field is not first);
-   - make A−/A+ (`ctx.setZoom`, CSS `--z`) scale **all** tool text: header labels, fields, bubbles and the picture.
-3. Make A+ the default layout. Keep the classic layout under ⚙ as a fallback for now.
-
-### B. Already running (merge and publish as each passes)
-- Wave 3 tools: measures, shapes, fractions.
-- Wave 4 tools: everything else built.
-- New tools: base-ten blocks, fraction strips, counting mat.
-- Pictures and models round 2: clips to 0, every model family, shared colours, the last weak pictures.
-
-### C. New cloud sessions (each on its own machine, own branch, same test gates)
-1. **UI visual audit and fix.** Starts after waves 3 and 4 merge, to avoid file clashes.
-   - Screenshot every tool and all player and A+ chrome at 1160/1366/1920, light and dark.
-   - Score every button against the rubric (`handoff/fable/RUBRIC.md`): icon weight and contrast, filled vs empty states, ≥56 px, labels readable on the board, consistent icon set, disabled states visible.
-   - Fix in the shared kit/player CSS and icons first, then per tool.
-   - Before/after contact sheets for Tim.
-2. **Menus redesign.**
-   - Mockups first (2–3 options) for ⚙ settings, ▾ menu, lesson lists and My Teaching. Tim picks.
-   - Then build and test.
-3. **Planned tools, batch 2 and later:** the 41 remaining, 6–8 per session, 3 sessions at a time, in the order of the best-tools usage report (`best_tools_report.py`). Each session builds, tests and flips the tool from planned to built in `tools_catalog.py`.
-4. **Unit tests, the other strands.** Only after Tim answers: review the pilot first, or build all now. Same alignment gate (`render_test.py`, `lessons/tests/ALIGNMENT.md`).
-5. **Optional:** best tools for the 214 Enrichment lessons.
-
-### Rules for every helper
-- Branch from the latest `drafts-w09`; never push to `main`.
-- Never commit `lessons/index.json`.
-- Commit trailer as usual.
-- Tests that must pass: their own suite plus `tools_w*`, `besttools`, `pl1`, `aplus --quick`.
-- Merges are serial in this session; no merge while a publish runs.
-
-## Order
-1. Now: A.1–A.3. Merge B items as they finish, one publish per merge batch.
-2. After waves 3 and 4: C.1 (UI audit).
-3. Now in parallel: C.2 (menus mockups) and C.3 (first 3 planned-tool sessions).
-4. On Tim's answer: C.4 (unit tests).
-
-## Verification
-- Each branch passes the full tool, player and A+ test suites in a combined worktree before merge.
-- `publish_main.py` gate reports 0 failed.
-- Screenshots for Tim after each publish: tools, menus, before/after.
-
-## Paused helpers (plan mode stopped them partway; their work is safe, uncommitted, in their worktrees)
-Each has a written resume plan in `/root/.claude/plans/mutable-wondering-crown-agent-*.md`; resume each (SendMessage) instead of starting over:
-- **Wave 3 tools:** 5 tools working (converter, jug, angle/protractor, ruler, scale/balance); 5 written but not yet loaded; 5 not started; no tests yet.
-- **New tools:** base-ten blocks written (not yet opened in a browser). Fraction strips and the counting mat not started. Every lesson setup shape is already catalogued.
-- **Pictures round 2:**
-  - Clip causes fixed in source in 41 lessons. One reported clip was a measuring error, so the sweep tool was also corrected.
-  - Audit found what to fix:
-    - place-value colours don't match the tools;
-    - green ones on base-ten pictures, black ten-frame counters;
-    - scale pointers hiding numbers, "cm" labels colliding on rulers;
-    - thin thermometers and number lines.
-- **Wave 4 tools:** 9 of 12 written (dice, position, tally, line plot, rule table, function machine, factor pairs, sorter, bar chart); turns, volume, timer not started; no styles, loader or tests yet.
-
-## Usage rate (measured, 52% → 64%)
-- **Helper tokens:** 13 finished helper runs used about 4.37M tokens, from their own reports:
-
-  | Run | Tokens |
-  |---|---|
-  | Best tools G1 | 411k |
-  | Best tools G2 | 295k |
-  | Best tools G3 | 400k |
-  | Best tools G4 | 363k |
-  | Best tools G5 | 303k |
-  | Pictures round 1 | 441k |
-  | Answer-line fix | 141k |
-  | A+ gaps | 320k |
-  | Wave 2 tools | 503k |
-  | Session archive | 346k |
-  | Wave 3 (partial) | 337k |
-  | New tools (partial) | 277k |
-  | Pictures round 2 (partial) | 229k |
-  | Wave 4 (partial) | 304k |
-
-  Total 4.67M helper tokens, plus this coordinating session.
-- **12% ≈ $336.** So 1% ≈ 365k helper tokens including coordination, or about $77 per 1M helper tokens.
-- **An average helper run (~335k tokens) costs about 0.9% (about $25).** A large one (500k) costs about 1.4%.
-- **This session's own share is real:** every check-in re-reads a long conversation. To save, check in less often, merge in batches, and keep replies short.
-- I'll re-measure after each merge batch, using Tim's meter reading against the helper totals.
-
-## Budget (Tim: 64% now, was 52%; stop by 90%, so about 26% ≈ $730 left)
-Each job's cost is estimated from the measured runs above: 1% ≈ $28 ≈ 365k helper tokens, including coordination.
-
-| # | Job | Basis | Helper tokens | ≈ % | ≈ $ | Cumulative % |
-|---|---|---|---|---|---|---|
-| 1 | Quick fixes: tray, A−/A+ all text, stray "=", A+ default (this session) | small edits plus the w2/aplus tests | ~150k | 0.4 | 11 | 64.4 |
-| 2 | Finish wave 3 tools (10 of 15 left, plus tests) | wave 2 took 503k; part done | ~450k | 1.2 | 34 | 65.6 |
-| 3 | Finish wave 4 tools (3 tools, styles, tests) | about half done | ~350k | 1.0 | 27 | 66.6 |
-| 4 | Finish the new tools (base-ten blocks, fraction strips, counting mat, tests) | about 1/3 done | ~450k | 1.2 | 34 | 67.8 |
-| 5 | Finish pictures round 2 (7 families, re-render about 150 lessons, gate) | round 1 took 441k | ~450k | 1.2 | 34 | 69.0 |
-| 6 | Merge, combined tests, publish (×4, this session) | coordination | ~300k | 0.8 | 23 | 69.8 |
-| 7 | UI/button visual audit and fix, all tools and chrome | like wave 2 | ~600k | 1.6 | 46 | 71.4 |
-| 8 | Menus: 2–3 mockup options, then build | like the A+ gaps plus mockups | ~600k | 1.6 | 46 | 73.0 |
-| 9 | Planned tools, the next 12 most-used (3 helpers × 4 tools) | like the new tools: ~550k for 3 | ~1.8M | 4.9 | 138 | 77.9 |
-| 10 | Unit tests, all other strands (111 units, 4 helpers) | best-tools runs were ~350k per grade | ~1.6M | 4.4 | 123 | 82.3 |
-| 11 | Merge, test, publish for 7–10 (this session) | coordination | ~500k | 1.4 | 38 | 83.7 |
-| | **Total** | | **~7.3M** | **~20%** | **~$560** | **~84%** |
-
-Margin left: about 4–6% (about $110–170) before the 88% hard stop, for retries and fixes.
-
-Not covered by this budget:
-
-| Job | ≈ % | ≈ $ |
-|---|---|---|
-| The other ~26 planned tools | 7 | 200 |
-| Best tools for 214 Enrichment lessons | 3 | 85 |
-
-How I'll keep it accurate:
-- Each helper's actual tokens are logged when it reports.
-- After each merge batch I'll ask Tim for his meter reading and re-fit the $/% rate.
-- If the real rate is worse than planned, the bottom rows are cut, in this order: 10, then 9, then 8.
-- Run at most 3–4 helpers at a time; heavy rendering goes in separate cloud sessions.
-- This session checks in less often, merges in batches and keeps replies short.
-- Hard stop at 88%.
+# Plan: all open jobs, smallest first (re-ordered 10 Dec 2026)
+
+This is the ONE job list. It replaces the order in NEXT_SESSION.md, NEXT_JOBS.md and OTHER_ACCOUNT_PROMPT.md; use NEXT_SESSION.md only for the details of each job, the working rules, the test list and how to merge.
+
+How to run it:
+- Go top to bottom. Run one or two jobs at a time; start the next when one is merged or stopped.
+- Every job: its own branch from origin/main; merge only after the full test list in NEXT_SESSION.md passes ON THE MERGE; show Tim screenshots before anything visual goes live; write handoff/<job>/STATUS.md.
+- Mockups: every website mockup must follow handoff/STYLE_GUIDE.md (the site's colors, fonts, top bar, buttons); build them with handoff/mockup-kit/site.css (Tim, 13 Dec).
+- Rules: never commit lessons/index.json; lessons/tests/strand-measurement: the rebuilt placement check was kept as the default while Tim's go-ahead to continue stood (13 Dec) and rebuilt with the audit fixes (Q11 cell, off-grade G4 Q16 B); Tim can still choose the main version; "assessment" and "instructional assistant"; no em dashes; keep vocabulary lines like "Difference: take away."
+- Usage: stop starting new jobs at about 15% usage left; finish, merge and update this file.
+- When a job is merged, cross it out here, one by one: change "- [ ] S1. text" to "- [x] ~~S1. text~~ (merged <commit>, <date>)", then push.
+
+## Duet reports and Tim's decisions (8 Dec): plan first, then build
+- [x] ~~D0. Read-and-report work from Claude Duet is on branch duet-reports of awsajmath/awsajacademymath. Fetch it and read these four files (do NOT merge the branch into main):
+  - handoff/cpa-audit/REPORT.md (K-3 concrete, visual, abstract audit, incl. the existing Concrete/visual support card)
+  - handoff/materials/DRAFT.md (materials lists K-G3: per unit, per strand, 5 sample lessons per grade)
+  - handoff/steps-style/COVERAGE.md (Steps coverage vs the "We find" / "Why" model; 94% have Steps, about a third near the model; 2 small bugs)
+  - handoff/teacher-wording/AUDIT.md (teacher wording PK4-G5: Steps, guide SAY/ASK/LOOK, supports)
+  Each report has a "Tim's decisions, 8 Dec" section. Tim's decisions:
+  1. Concrete is teacher-led on Learn, I Do and the first We Do. On the exit ticket it is an option: students build or show, then record on paper.
+  2. The Concrete switch is remembered per class and per unit, with a default per unit.
+  3. Build the new concrete and visual steps from the existing Concrete/visual card text (trimmed) and retire the card. When Concrete is off, the steps go back to the support pill.
+  4. Redo Tier 2-3 so it changes the task or works on the prerequisite needed to access it. Never repeat the concrete steps.
+  5. Teacher wording: light touch in every grade PK4-G5; one merged script only for the K-3 Steps.
+  6. House word: exchange (replace swap, regroup, trade).
+  7. Students need both quarter and fourth (which leads is still open).
+  8. Assume teachers have no manipulatives. Build a printable concrete library by grade, unit, lesson and intervention pathway, with packs per lesson and per unit/rung, or one item alone. Lay printouts out in straight rows and columns so a paper cutter does most of the cutting.
+  9. Classes have 10 students. Amounts are per student: 10 sets plus 1 teacher demo set.
+  10. Materials buttons for lesson, unit and pathway rung, including on the Today lesson card; a Materials page on by default in the print pack for instructional assistants; the new list replaces the old "Support" line; no pop-up at lesson start.
+  FIRST: read the reports and give Tim a short plan: the order to build these in, what each step changes, and any questions. Do not change site files until Tim says go. Rules as always: US spelling, no em dashes, "assessment" not "test", "instructional assistant" not "TA".
+  This D0 plan then replaces the build details of S0, M9, L5 and L6 above where they differ (S0 is done by the Duet audit).~~ (plan given to Tim, 10 Dec)
+  D0 build order (Tim said go, 10 Dec): 1 Steps bugs, 2 light-touch teacher wording PK4-G5 (exchange, WATCH FOR bug, ELL frames, Tier 2-3), 3 card text edit pass K-3, 4 Build/See steps + Concrete switch (L6), 5 one materials list (M9), 6 printable concrete library, 7 L5 full Steps pass. Ask Tim the reports' open questions one at a time as each step starts.
+  - [x] ~~D0-1a. Steps: textOf() dropped numbers like "than 45." from problem words.~~ (merged 7fc35c08e, 10 Dec)
+  - [ ] D0-1b. Steps: guideSteps() loses a step after a step ending in a number. First fix (7fc35c08e) showed answers from another problem ("30 and 45" on a 90 - 60 card) and was undone (44ded4194); redo with a guard (only use guide steps whose answers are on the card) plus an assessment check. In progress on branch steps-guide-guard.
+  - [ ] D0-2. Light-touch teacher wording PK4-G5. WATCH FOR: builder fix merged 10 Dec; the 789-page patch dropped because the yellow Teacher notes box (the only place it showed) is retired (Tim, 10 Dec). Fraction word: fourth leads (Tim, 10 Dec).
+
+## Small (minutes to an hour each, smallest first)
+- [x] ~~S1. Test branch `pen-rail-44` (44 px touch targets on the pen rail and panel row); show Tim; merge if he agrees.~~ (merged 2d2e12ce1, 10 Dec)
+- [x] ~~S3. K extra page `lessons/k-add-or-subtract-1-or-2/extra.html` page 1: card 2 runs past the right margin. Fix at the source, re-print.~~ (K page was already fixed 5 Dec, 40a22cb7f; merged 2d2e12ce1 10 Dec, fixed 16 more extra pages: choices shrink to fit)
+- [x] ~~S9. Top navigation stays on the PDF (Tim, 9 Dec): when a PDF or sheet is open (with its own problem buttons) and the teacher clicks a problem/navigation button in the top bar, it must jump to that problem ON THE PDF, not switch back to the slides. Only switch to slides when no PDF is open or the teacher picks a slide. Find the top-bar navigation handler in lessons/player/ (aplus.js and the PDF/paper player), add a test in lessons/_kit/handoff/team/tests/paper_player_test.js (open a PDF, click a top-bar problem button, check the PDF scrolled to that problem and the view is still the PDF).~~ (merged ec1650cec, 10 Dec 2026; no new button, Tim: the existing Slides switch opens the focused problem's slide)
+- [x] ~~S12. "Clear annotations" button on the main bar (Tim, 10 Dec): one clear button on the main top bar that removes all annotations on the current slide or page (pen ink, highlighter, Magic colour fills, Magic answers), so the teacher does not have to open the pen tools to find it. Today Clear sits in the Writing group of the tool bar (lessons/player/simplebar.js id "clear") and magic.js has its own Clear (🗑). Make one button labelled "Clear" (word, no tooltip, see S7) that does both, keeps Undo working (player.js P.hist, one Undo brings it all back), and fits the S8 button order. Test: draw ink and a magic fill, press Clear, both gone; Undo, both back.~~ (merged 2d2e12ce1, 10 Dec; Clear between Next and Show answer, old Clear in More removed)
+- [x] ~~S2. Ask Tim: is the Feedback corner button OK on Learn slides (takes ~60 px) and on PDF-only sheet pages (sits over the header)? Fix if not.~~ (merged eeeb8d57b, 10 Dec 2026: small feedback bubble + "+" in each problem's bottom-right corner, slides and PDF)
+- [ ] S18. STANDING RULE, not a site-wide redo (Tim 11 Dec): whenever we change or re-print a problem, if a number sentence wraps onto 2 lines and the problem has room, give the lines clear space (line-height about 2.1, as on g5-numbers-to-1000000 p5). Do not go back over all sheets for this alone.
+- [ ] S4. Area-model problems (Tim, 10 Dec): the printed G4 item 3 was fixed 5 Dec. NEW LAYOUT for EVERY area-model problem on papers and screens: area model on the left, "Add the parts" column addition on the right (H T O boxes, one row per part, a line, the total), then "31 x 12 = [ ]" at the bottom. Mockup approved: handoff/mockups/area-model/columns.png. Also fix the Guide ASK line "What is 31 x 12. x 30110231 x 12?" (area model numbers read as text). [11 Dec: the Guide ASK line fix is merged (5428feb38); the new area-model layout is still to do]
+- [ ] S5. Warm-up boxes with small pictures. Tim picked option B (10 Dec): on Warm-up answers slides the answer shows in the top strip beside the box number so the problem fills the box; on question slides more pictures sit beside the words (words down to 0.6x). Then run picfill_audit.js on every lesson with before/after counts. Mockup diff: B option pictures s5-optB-*.
+- [x] ~~S10. Page number to the top right on every PDF/paper (Tim, 9 Dec): today the page number sits in the lower right and gets cut off, and it cannot stay there because the problems fill that corner. Move the page number to the top right, beside the date; move the date slightly left to make room. Both must sit clearly in the margin, not touching any problem. Do NOT resize, move or reflow any problem at all. Renderers: lessons/_kit/render_sheet.py, render_sheet2.py, render_test.py, render_unit_test.py, render_strand_test.py, warmup/render.py (find the page number and date code in each). Re-render, run land_papers.py --parts-only, then check every page by script: page number and date inside the top margin, no overlap with any problem box, problem positions and sizes byte-for-byte the same as before (compare the problem boxes before and after). Never touch lessons/tests/strand-measurement. Run the merge rule tests. PREVIEW (9 Dec): handoff/mockups/page-number/before-after.png and full-page-after.png (G3 6 times-table sheet; preview.js shows how it was made). Keep the page number as the big blue circle exactly as now, only moved: top right, its right edge lined up with the right edge of the problems, bottom lined up with the Name/Date line; the Date line moves left by the circle width plus a small gap. In the preview every problem box stayed in exactly the same place and size on all 5 pages. APPROVED by Tim (9 Dec, "it looks excellent"): build it exactly like the preview.~~ (merged 11 Dec 2026: 767 pages moved to the top right in place, page counts unchanged)
+- [ ] S6. Warm-up gear after the timer: Easier / Same / Harder / Print ("Only these problems" or "Fill the page", each with a key) / Lesson, plus tap-to-magnify. First check what the Options button already covers. [11 Dec check: already built (warm-up gear has Easier, Same, Harder, Print with "Only these problems" / "Fill the page" and a key, Lesson; boxes open in big view). Cross out when Tim agrees.]
+- [ ] S7. No pop-up tooltips anywhere (Tim, 8 Dec): remove every hover/pop-up tooltip on buttons, tools and pages (title attributes, custom tooltip bubbles). Instead each button/tool/panel gets a small "?" help button that opens a short how-to-use note (one or two lines plus a picture where useful). Keep aria-labels for screen readers. Audit all pages and tools; list in handoff/no-tooltips/LIST.md. Links to L7 (help pages): the "?" notes are the first piece of those.
+- [x] ~~S11. Every problem gets a big blue circle number (Tim, 9 Dec): Tim likes the blue circle numbers; today some problems on papers (and slides) had only small plain numbers with no circle and were hard to find. Audit every sheet, extra page, warm-up, fluency page, assessment and slide: every numbered problem must use the same big blue circle as the sheets (lessons/_kit/render_sheet2.py style). List each place that uses a plain number, switch it to the circle without resizing or moving any problem, re-render, run land_papers.py --parts-only and the merge rule tests. Same circle style is used for the page number (S10) and the Steps question badge (M11).~~ (merged 5428feb38, 11 Dec: audit handoff/circle-numbers/LIST.md; sheets, Extra Practice and assessments already had it; group view switched to the blue circle on 935 pages; slide badges keep their section colours, Ana 11 Dec)
+- [x] ~~S13. Magic colour pen colors through shapes (Tim, 10 Dec): when the teacher taps a part of a picture, the fill leaks past that part's outline (it colors across the shape edge or fills a bigger area than the part tapped). Find examples in several lessons (fraction bars, base ten, shapes, counters), fix in lessons/player/magic.js so only the exact smallest closed part under the finger fills and the fill stays inside its outline (the outline stays on top), then test by script on 20+ pictures across grades. Also (Tim, 10 Dec): the Magic colour pen must work on the teacher's own pen drawings. If the teacher draws a closed shape with the pen (a circle, a box, a ring around objects) and taps inside it with Magic colour, the inside fills with the chosen colour, staying inside the drawn line (small gaps in a hand-drawn line are closed so it does not leak). Tap again with the same colour to clear it; Undo and Clear (S12) include these fills. Works on slides, PDFs and the whiteboard (M21). Test: draw a circle, a rough square and a shape with a small gap; tap inside each; the fill stays inside.~~ (merged c43a1453e6, 11 Dec 2026)
+- [ ] S8. Tool button bar tidy (Tim, 8 Dec). Picture: handoff/steps-style/tool-buttons-messy.png (Part-whole model: Load, Clear, Next tool, Feedback and Settings scattered over two rows with uneven gaps). Fix in the shared tool frame so EVERY tool gets one neat bar: one row, same height buttons, a fixed order (Load problem (renamed from "Load", Tim 8 Dec), Clear, Next tool on the left; help "?", Feedback, Settings on the right), equal spacing; next to "Load problem" a tiny Auto-load switch (green = on, pink = off, with "Auto" text, not color alone): when on, every tool automatically loads the current problem whenever a tool opens or the problem changes, on all tools, remembered for the class, ON by default for a new class (Tim, 8 Dec); when off, nothing loads by itself, but pressing "Load problem" still loads it (Tim, 8 Dec); nothing wrapping at the narrow side-panel width (use icons with short labels when narrow). Screenshot every tool in the side panel and full screen before and after; check all 67+ tools.
+
+- [x] ~~S14. Long answer choices wrap onto two lines instead of shrinking (Tim, 10 Dec; G5 Read and interpret pie charts extra page, problem 1 got small). Mockups first.~~ (11 Dec: mockups on branch s14-long-choices-mockups; Ana: keep the choices as they are now)
+- [x] ~~S15. Margins still past the edge: 15 sheet.pdf pages (same choices cause; re-print moves problems the lesson pages point to) and 36 cards.pdf files (nopencil_cards builder, e.g. "square" cut off on g2-number-line-to-100 cards p3). Scan: lessons/_kit/handoff/team/tests/right_margin_scan.py.~~ (merged 3e3a200d29, 11 Dec 2026, with the decimal dot fix and the 2 G2 sheets)
+- [x] ~~S16. Old Steps errors found 10 Dec: g1-add-and-subtract-10s We Do 2 shows "80 - 30 = 50" on a 60 - 40 card; odd "So" lines ("So: what fraction drink juice? 728.", "So eva's number is 23."); g5-divide-by-a-decimal guide typo "2. 2. 2. In 3".~~ (merged 9ce51e4b7, 11 Dec; also "So" lines: names keep capitals, "So 7/28 drink juice.", "So 486 is greater.", "So the clock shows 4:25.")
+
+- [ ] S17. Fix Steps; the button stays on the site while we fix (Tim, 10 Dec). Live random check, 12 problems: 3 right. Fix in order, pictures first, then a random check after each fix: (1) [DONE a828f84cd, 10 Dec: flattened fractions 1,351 to 66, split decimals 465 to 5, no step or picture changes] fractions and decimals flattened ("334" for 3 3/4, "2 . 48"), branch steps-guide-guard has a fix to take on its own; (2) Steps picture that does not fit the problem (tens and ones chart for decimals or area, number line jumps unrelated); (3) Steps for a different problem (g4-multiply-a-2-digit-number-by-a-2-digit-number youdo-2: card 24 x 12, Steps 38 x 47); (4) last step must show the whole answer (g3-compare-areas youdo-5). Then rename the button: it demonstrates the problem step by step using visuals (name options with mockups).
+
+## Medium (a few hours each, smallest first)
+Keep M10 and M11 together, and do M11 before L5. Show Tim mockups first for M19, M20, M21.
+- [ ] M3. K/PK recheck (pictures and warm-up fit after all the picture work).
+- [x] ~~M4. 35 G4 Guide lines.~~ (merged 2eb2336784, 11 Dec 2026)
+- [x] ~~M5. Guide section pins.~~ (merged 10de5cd52f, 11 Dec 2026)
+- [x] ~~M1. Answer keys re-render (mostly machine time): `tests/key_plan_scan.py` finds 303 of 642 keys with the taller title and 172 with blocks off the student plan; run `assessment_space.py --pdf` on each (~20 s each).~~ (merged 2bf04fa831, 11 Dec 2026: 632 keys re-printed, 0 taller titles, 0 off plan; strand-measurement left alone)
+- [ ] M8. The 1d-2 Learn slides job.
+- [x] ~~M13. Show where the missing number goes (Tim, 8 Dec). Picture: handoff/steps-style/sequence-missing-blank.png ("Fill in the box. 4,000, 5,000, 6,000," with the joined answer box on the next line: it is not clear which number goes in the box). Fix: put a blank line (or a small empty slot) in the sequence itself where the answer goes, for example "4,000, 5,000, 6,000, ____", and keep the joined digit boxes below for students to write it. Audit every problem where the answer box is not in the place of the missing number (sequences and counting patterns with a trailing comma, "Fill in the box" with no box in the text, number lines, missing numbers in the middle of a sequence, equations where the box sits on the next line): scan slides, papers and assessments in all grades, list them in handoff/missing-slot/LIST.md with counts per grade, fix at the source (generator/defs), re-render and re-check.~~ (merged 10de5cd52f, 11 Dec 2026)
+- [x] ~~M6. Interactive strips.~~ (merged 10de5cd52f, 11 Dec 2026)
+- [x] ~~M7. G5 picture fixes (same route as G3/G4: source changes onto main, re-render, realign guide3) plus the shared picture patterns.~~ (merged 10de5cd52f, 11 Dec 2026)
+- [x] ~~M14. Rounding Steps teach the rule (Tim, 8 Dec). Mockups A, B, C in handoff/mockups/rounding/ (A digit line Rest/Up, B hill roll back/roll over, C rhyme card with place-value chart). Tim combined them (8 Dec): mockup D (D3.png step 3, D4.png step 4) = the rhyme from C, the Rounding mountain from B, the Rest/Up "You decide" buttons from A step 3, B step 4 (rolls up, digits after turn to 0) with C's tens/ones box layout for the answer, and the number line. LOCKED IN by Tim (8 Dec): build exactly mockup D. On EVERY rounding problem: the number written large; circle the digit in the place we round to; underline the digit next to it (the decider); students decide first (Rest or Up) before the answer shows; 4 or less rests, 5 or more goes up, shown with a memorable visual; every digit to the right becomes 0. KEEP the number line as well, as a second way to check the answer (both are shown). Find all rounding problems (to 10, 100, 1,000, decimals) in slides, Steps, papers and assessments; fix at the source; re-check.~~ (merged 10de5cd52f, 11 Dec 2026)
+- [ ] M16. Money and decimal add/subtract Steps use the column method (Tim, 8 Dec). Pictures: handoff/steps-style/money-column-steps.png and money-column-card.png (Warm-up 4, QR 2.50 + QR 1.25: today the Steps add riyals on a 0-10 number line, "2 + 1 = 3", then the fils separately; the answer QR 3.75 already shows next to the box at step 1; the Steps answer box does not match the card's box). Fix: line the numbers up in columns on the decimal point (riyals | . | fils, or ones . tenths hundredths), add (or subtract) from the right with the exchange shown when needed, bring the point straight down, then write QR 3.75 in the box; a Why line ("We line up the points so riyals add to riyals and fils to fils"). Never show the answer before the last step; the Steps box must match the card's box. Find every money and decimal addition and subtraction problem in all grades (slides, Steps, papers, assessments), list counts per grade in handoff/money-column/LIST.md, fix at the source, re-check. Same column model as M12.
+- [x] ~~M12. Missing-number problems use inverse operations (Tim, 8 Dec). Pictures: handoff/steps-style/missing-addend-q14-steps.png and missing-addend-q14-card.png (Before assessment, question 14, 58 + ? = 75: today the Steps show "Start at 58. Count on to 75." on a 0-100 line where 58 is not even marked, and a stray grey X button covers the Back button). Rule: for every missing-addend or missing-subtrahend problem (a + ? = c, ? + b = c, a - ? = c, and the "find the difference" kind), the Steps (and the guide SAY lines where they explain it) (1) say "We find the missing number: we use the inverse. 58 + ? = 75, so ? = 75 - 58", (2) solve it with column subtraction (tens and ones, with the exchange shown when needed), (3) check by adding back (58 + 17 = 75) with a short Why ("Addition and subtraction undo each other"). EXCEPT when the difference is 8 or less: then count on with small hops on a number line that shows both numbers. Find all such problems in every grade (slides, Steps data, papers, assessments) with a scan script, list counts per grade in handoff/inverse-ops/LIST.md, fix, re-check. Also fix the stray X button over the Steps header.~~ (merged 8e28c70 with PR 31, 13 Dec 2026)
+- [ ] M19. Print menu: simplify and redo (Tim, 9 Dec). Today it has too many choices and is hard to read. First list every option the current print menu offers (screenshot it), group them, and show Tim 2 or 3 mockups of a simpler menu (for example: one big "Print this" button for what is on screen, then a short list: student sheet, answer key, warm-up/fluency page, whole lesson pack; less used options under "More"). Tim picks one, then build it in lessons/player/ and re-run the merge rule tests.
+- [ ] M20. "More" button on the lesson display area (Tim, 9 Dec): add a clear "More" button on the lesson itself (slide/PDF area, not hidden in the top bar) that opens the same items as the paperclip menu in the top bar, so the teacher finds them without hunting for the paperclip. First screenshot the paperclip menu and list its items, then show Tim a mockup of where the More button sits (bottom corner of the lesson, away from the problem and the Steps button). Do this with M19 (print menu) and S8 (tool button bar) so the buttons stay tidy and nothing is listed twice in a confusing way. No tooltips (S7): the button says "More" in words.
+- [ ] M2. Fact routine "A1-class" (approved): whole class, optional 1-2 min timer, teacher marks each fact, 90% threshold changeable in Settings, class charts.
+- [ ] M15. "Where we are" opening slide in every lesson (Tim, 8 Dec), grade-level AND intervention pathway, PK4-G5. A new first slide (before the warm-up) that ties the lesson into the bigger picture: (1) Before: what we did in the last lesson(s), in one or two lines with a small picture; (2) Today: the essential question we are pursuing in this lesson; (3) Next: what comes after and how today helps. Written at the students' level (PK4/K: pictures and very few words; G1-G2: short sentences; G3-G5: full essential question). For the intervention pathway, Before/Next follow the rung order, not the grade order. Build it from the pacing order (previous and next lesson on Standard pacing, and the rung order for intervention), the unit and the lesson's own objective; add a guide SAY/ASK line for the teacher. Mockups first (2 or 3 looks, one PK4/K, one G3) for Tim to pick, then roll out with a generator and re-render. Keep it one slide, readable at a glance. Use Tim's sentence frames (8 Dec) as the three lines: "Last lesson we learned ...", "This lesson we will explore ...", "This will help us understand ..." (PK4/K: the same frames, read aloud by the teacher, with pictures).
+- [ ] M17. Part-whole model tool: make it actually help answer (Tim, 8 Dec). Example: Check 5 "Which number is the whole?" (10, 6, 4): the Part-whole model tool just repeats the picture, so it does not help. Fix: the tool lets students drag or tap counters/cubes into the two parts and sees them join in the whole (6 + 4 = 10), can hide the whole or a part to find it, and the Steps for "which is the whole" say what makes the whole (it is the total of both parts, joined to both) instead of "the big circle" when the circles are the same size. Check every lesson that lists the Part-whole model as a best tool and say what it adds for each problem kind; where it adds nothing, choose a better tool (cubes, ten frame, bar model).
+- [ ] M11. Steps view layout (Tim, 8 Dec), on EVERY Steps view: (a) the question number is shown like the blue circle on the PDF/slide card, never as underlined text in front of the problem (today "13 61 = 60 + ?" reads as part of the problem); (b) the problem text much larger; (c) the steps list sits BESIDE the visual (side column), not under it, so the problem, the visual and the steps are all visible at once with no scrolling at 1366x768 and on a projector. Example of the problem (picture: handoff/steps-style/bad-layout-q13.png): Before assessment, question 13 (61 = 60 + ?), base 10 picture fills the view and the steps fall below the fold; also the "1" answer tile is huge. Audit every problem's Steps view for these three points (script: open each Steps view in Chromium at 1366x768, check the number badge, the problem font size, and that the step list and the visual are fully inside the view without scrolling), list the failures, fix in lessons/player/probsteps.js (layout) and re-check. Same view on slides, the PDF/sheet pop-up and full screen. Formatting options A, B, C (Tim asked, 8 Dec) in handoff/mockups/steps-format/ (A visual left, step list right; B big current-step card left, visual right; C current step as a big caption on top, visual center, compact list right); LOCKED IN by Tim (8 Dec): option A for ALL step by step (Steps view and every tool demonstration): visual left, step list right with the current step highlighted, done steps grey, next steps pale, Why at the end. Add small A- and A+ buttons for the step text size (remembered per class), and when the list is taller than its column it auto-scrolls so the current step is always in view. Do this together with M10 and before L5, so the full Steps pass is built on the new layout. Second example (Tim, 8 Dec): handoff/steps-style/part-whole-check5.png (Check 5, part-whole model): the steps sit under the picture and need scrolling. Rule: steps ALWAYS on the left or right side, never below. Same picture shows a wording fault: "Find the big circle" but all three circles are the same size; Steps must describe what the picture really shows (for part-whole: "Find the whole: the top circle, joined to both parts"; parts add to the whole, 6 + 4 = 10, with a Why). Audit Steps text that names a feature the picture does not have (size, colour, position) together with this layout audit. Third example (Tim, 8 Dec, "still looks sloppy"): handoff/steps-style/bad-layout-thirds-4-wholes.png (We Do 1, "3 thirds in 1 whole, find the thirds in 4 wholes"): the picture shows only 1 whole while the steps count 4 wholes; the shading and the label "1 of 3 equal parts" mean nothing here; the "4 wholes" tag floats; no question badge; the step column is narrow so short steps wrap; big empty space. Fixed version to copy: handoff/mockups/steps-format/fix-thirds.png (4 bars labelled whole 1 to 4 with the running count 3, 6, 9, 12 beside them, one caption under the picture, wider step column, A-/A+, Why at the end). Rules from it: the picture must show every quantity the steps talk about; every label sits next to the thing it names; no decorative shading; the step column is at least 40% of the width. Problem line (Tim, 8 Dec, same screenshot): the numbers look squished and the underline and highlight are unclear. Fix: drop the underline on given numbers (probsteps.js C.given, roleTxt and the note renderer), keep them plain bold blue; mark the current step's number with a soft yellow background and padding, not a tight box; give the problem line more letter and line spacing so marked numbers do not crowd the words.
+- [ ] M10. 3D shape Steps (Tim, 8 Dec): "How many edges?" (triangular prism, a Before assessment, question 12) plays Steps on a number line (8 + 1 = 9) and ends with "Why? Point to the larger number", which does not match the problem. Pictures kept: handoff/steps-style/bad-3d-edges-steps.png and bad-3d-edges-card.png. Fix: a 3D counting model that draws the problem's OWN shape big and highlights one edge (or face, or vertex) per Next with a running count, hidden edges dashed and counted last, the total in the answer box, and a real Why ("Each edge is where 2 faces meet; a triangular prism has 3 + 3 + 3 = 9 edges"). Then scan every problem about faces, edges, vertices, sides or corners of 2D and 3D shapes (all grades, slides, papers and assessments) for the same mismatch and fix them all; also any Why line that does not fit its problem. If the shape pictures cannot be highlighted edge by edge, build a small set of 3D shape drawings (cube, cuboid, triangular and other prisms, square and triangular pyramids, cylinder, cone, sphere) with named edges, faces and vertices, kept as a reusable stock library (one shared file, used by Steps, slides, papers and assessments). Also make it a new touch tool, "2D and 3D shapes": a 2D tab (triangle, square, rectangle, pentagon, hexagon, octagon, circle, semicircle, quadrilaterals) and a 3D tab (the shapes above). Pick a shape, turn it (3D), tap to highlight and count sides, corners, edges, faces or vertices one by one (hidden ones dashed), with a running count; the stock library includes the 2D shapes too. Add it to the tools list and as a best tool on the 2D and 3D shape lessons. BUILD SAMPLES FIRST (Tim, 8 Dec): make the same small sample (for example the 2D tab with 3 shapes and the 3D tab with a cube and a triangular prism, counting edges) once at high effort and once at extra (xhigh) effort, in separate sessions, saved as handoff/shapes-tool/sample-high/ and sample-xhigh/ with screenshots; show Tim both, he picks the effort level, then the full tool is built at that level.
+- [ ] M21. Whiteboard button (Tim, 10 Dec): a "Whiteboard" button that opens a blank white page over the lesson for the teacher to write and draw on with the same pens (pen, highlighter, colors, eraser, Undo, Clear), with optional backgrounds (plain, grid, lined, dot) and several pages (add page, next/back). Close returns to the exact slide or PDF page. Show Tim a mockup first (where the button sits, what the board looks like), then build. Ink on the board is kept while the lesson is open.
+- [ ] M9. Materials list for every lesson (Tim, 7 Dec): the specific materials the teacher must prepare (manipulatives with amounts per group, e.g. "base 10 rods: 10 per pair"; printed papers; tools; whiteboards). Built from the lesson's slides, guide, papers and tool data, checked by hand per grade. Also a materials list per unit and per strand (reused objects and printouts, so teachers prepare once). Shown near the front of the lesson: a "Materials" button on the Today screen lesson card and a pop-up at the start of the lesson (also on the lesson row and in the print pack). Ask Tim to pick the place from 2 or 3 quick mockups first.
+- [ ] M18. Best-tool demonstrations (Tim, 8 Dec). Check the demonstration logic for every problem's best tool(s): (1) the tool chosen as "best" really helps solve THAT problem (not just repeat the picture, see M17); (2) each best tool has a short step-by-step demonstration on that problem (3 to 6 steps, one action per Next: load the problem's own numbers into the tool, show the moves, land on the answer), playable by the teacher and matching the Steps wording and colors. Audit: for every problem with a best tool, open the tool, run its demo, and record: no demo, demo does not load the problem's numbers, demo does not reach the answer, tool does not fit the problem. List in handoff/tool-demos/LIST.md with counts per tool and grade; fix the logic per tool (lessons/player tool code and the best-tool data), choosing a better tool where one does not fit, OR, where no existing tool helps students see the problem's logic AND the answer's logic (why the answer is right), design and build a new tool for it (Tim, 8 Dec). Keep a list of the problem kinds with no good tool in handoff/tool-demos/NEW_TOOLS.md (problem kind, example problems, what the tool must let students see or do, grades); show Tim a mockup of each new tool before building, and build the ones that cover the most problems first (as with the 2D/3D shapes tool, samples first if the tool is complex). Third example (Tim, 8 Dec): handoff/steps-style/compare-fractions-one-bar.png. Warm-up 3 "Circle the greater fraction" (2/6 and 5/6) loads only 2/6 into the fraction bar tool. Rule: any problem that compares or adds/subtracts two or more fractions loads ALL of them, stacked bars of the same whole length lined up at the left edge (a double or triple fraction bar), each with its own fraction label and Parts/Shaded controls, so students see which is greater; the demo ends by pointing to the longer shaded part. Check every fraction tool load for this. Fourth example (Tim, 8 Dec): handoff/steps-style/array-tool-unclear.png. Array tool on 3 x 4 = 3 x 1 + 3 x 3: the divider cannot be dragged all the way to the left edge, the two answer boxes under the array overlap ("3 x 1 = ? 3 x 3 = ?" run into each other), the side panel buttons are messy, and there is no clear demonstration. RULE FOR ALL VISUAL TOOLS: every tool has two modes: (1) Demonstrate: plays this problem step by step (one action per Next, with a short written step) and ends at the answer and why it is right; (2) Explore: free use, students and teachers change anything and try their own numbers. A clear switch between the two, the same on every tool. Fix the array divider range (any column, including 0) and the label overlap. Do with M17. Second example (Tim, 8 Dec): handoff/steps-style/part-whole-pizza-wrong.png. Check 7 "Circle the word. A slice is a ___ of the pizza." (part / whole) lists Part-whole model as best tool 1, and its demo puts "pizza" as the whole, "slice" as one part and ends "The missing part is ?.", which does not answer the question. For a vocabulary question like this the best tools should show the pizza cut into equal slices with one slice lifted out (Equal parts / fraction circle) and the words part and whole labelled on it. The Hide button is also blank (white text on grey). Also (picture handoff/steps-style/best-tools-row-no-title.png): the row of best-tool chips in the guide ("1 Part-whole model, 2 Equal parts") has no title: add a clear title such as "Best tools for this problem", and give every open tool panel a visible title of what it is and what it shows for this problem.
+
+## Large (a day or more each, smallest first)
+L5 waits for Tim's go and for M11. L7 is last, when the pages are final.
+- [x] ~~L3. Word problems for G1 and G3, the same rewrite as G2 (branch rewrite-wordprob was the model).~~ (merged 1252f3f375, 11 Dec)
+- [x] ~~L1. Word-problem bank G1-G5 (NEXT_SESSION job 2): by schema (Put together / Take away / Compare / Equal groups / Times as many), Qatari names and settings, Read, Circle, Draw, Write, Solve; connect to Regenerate and Practice. Can run alongside L2.~~ (merged f046ea49be, 11 Dec; edge levels as stories + full rows on every level, PR 48, 11 Dec)
+- [ ] L2. Regeneration coverage, number strands, 44% to 80%+ (NEXT_SESSION job 1, 4 agents, one per strand); fix the `{grade}`-only params gap; True/False follows the lesson's Yes/No wording.
+- [ ] L4. Regeneration coverage, other strands from near zero: measurement, geometry, time, money, statistics (NEXT_SESSION job 3).
+- [ ] L6. K-3 concrete and visual support inside every problem (Tim, 7 Dec): for K, G1, G2 and G3 the concrete step (manipulatives: counters, cubes, base 10, ten frames, bead strings, fraction pieces) and the visual step (picture, bar model, number line) are part of the normal progression of EACH problem, not an extra support option: concrete, then pictorial, then abstract, in the slides, the Steps and the guide SAY/ASK/LOOK lines. Keep the existing teacher wording as it is for the most part; ADD the concrete and visual steps before the existing abstract/written step, so the default flow is concrete, then visual, then abstract/written. Teachers can skip straight to the abstract step (a clear skip control) if they want. Where a problem cannot sensibly be done with concrete materials (for example numbers too large, mostly in G2 and G3), the flow is visual, then abstract. FIRST STEP (before any mockup or build): audit the K-3 curriculum and write handoff/cpa-audit/REPORT.md for Tim with detailed guidance and an opinion per grade (K, G1, G2, G3): for each domain/lesson type, which problems get concrete + visual + abstract, which get visual + abstract only, which manipulatives, where the concrete step stops being useful (number size, topic), how it fits the existing slides, Steps and guide lines, and the materials it adds to M9. Tim will discuss it at length before anything is built. Then 2 or 3 mockups on one G1 and one G3 problem for Tim, then roll out grade by grade (K, G1, G2, G3). Links with M9 (the materials list must list what these steps use) and with L5 (Steps).
+- [ ] L5. Steps full pass on EVERY problem (all 935 lessons), G1-G3 first, plus the new Steps models (NEXT_SESSION job 4). Target look = Tim's model picture handoff/steps-style/model-we-find-why.png: a "We find:" goal line, numbered short steps (one per Next), stacked fractions, and a final "Why?" pill with a one-line explanation. Today (steps-audit sample of 161 lessons, 3,729 problems): 197 problems have no Steps at all, about 1,048 end in a form the "So ..." line cannot handle, some Steps draw a different picture from the card; models missing: bar model, skip counting facts, division (sharing, DMSB), fraction of an amount. For K-3, build the concrete, visual, abstract flow (L6) into the same pass after the S0 audit, so each problem is rebuilt once. WAITS FOR TIM'S GO: ask first.
+- [ ] L8. "Build this skill" ladder in every lesson's paperclip (Tim, 10 Dec). Each lesson's paperclip gets a section listing existing lower-grade lessons for that lesson's skill in ascending grade order (PK, K, G1, ...), ending with "this lesson"; each row opens that lesson. Built from lessons/_kit/strands/prereq.json into a new lesson_ladder.json; shown in lessons/intervention/pathway.js (clipHtml) and index.html ResPanel. Advisor review (10 Dec): structure sound, math weak in Measurement and Fractions/Decimals (about 1 link in 4 weak or wrong in a 128-link sample; example g3-distributive-and-additive-area chains to g2-units-of-time); 43 chains ignore their reviewed requires link, 23 repeat a step, 2 have a null first step; 246 lessons have no entry; K has no fractions lesson (gap in 127 chains). Tim's decisions: release strand by strand only after a hand check; 1 lesson per grade, 2-3 where the hand check says the skill needs them; map each of the 246 missing lessons; build a K "equal parts" lesson before fractions ladders go live; pilot Counting and Place Value (G2.NBT.1 and G4.NBT.1 lessons first). Preskills review lessons (PRESKILLS_PLAN.md) draw from the same ladders. Mockup first. THREE LEVELS from the same map (Tim, 10 Dec): (1) lesson intervention = the paperclip ladder (teacher uses 1-2 rows, I Do/We Do slides, 10-15 min); (2) unit intervention = 3 to 6 prerequisite lessons per unit (cap 6; today median 4, max 34), about 20 min, 2-3 a week, for students whose unit pre-test breaks 1-2 grades below; (3) intervention pathway = a faster walk through the strand from where the student stops, for 3+ grades behind (unit pre-test or strand test; use whichever shows the bigger need), aim 6-12 critical lessons per grade per strand (today lopsided, e.g. Counting and Place Value PK 39 vs G1 3). Tiers re-checked at every unit pre-test. UNIT PRE-TEST: starts at PK on the unit's own 2-3 skill chains, 1 item per grade per chain, stop after 2 grades missed in a row, teachers may start higher from the strand result, then the unit's New items. UNIT POST-TEST: only the unit's content, matched item by item to the pre-test New section (new numbers) to show growth. AFTER EACH REMAP: re-run build_intervention_units.py and build_pathways.py (both read prereq.json), then re-print and check rung assessments (render_rung_test.py), warm-ups and weekly quizzes for that strand.
+- [ ] L7. Help pages for each tool and page: last, when the pages are final.
+
+Done earlier:
+- [x] ~~S0. FIRST: K-3 concrete/visual/abstract audit, report only (no site changes). Read the K, G1, G2 and G3 lessons (slides, guide SAY/ASK/LOOK, papers, Steps data) and write handoff/cpa-audit/REPORT.md for Tim: per grade and per domain/lesson type, which problems get concrete + visual + abstract and which get visual + abstract only (numbers too large or topic not suited), which manipulatives (simple objects found in most elementary schools, drawn style, plus printouts and cards reused across a whole unit or strand), where concrete stops being useful, how the added steps fit in front of the existing teacher wording (kept mostly as is, with a skip-to-abstract control), what each grade adds to the materials lists (M9: per lesson, per unit and per strand), how the Concrete on/off switch works (remembered per class; when off, the concrete step leaves the flow and shows as an extra support button on each problem) (the problems stay the same, only the approach changes), and your recommendation with examples (2 or 3 per grade). ALSO audit the EXISTING concrete/visual support button in the lessons: what it gives on each kind of problem (a picture, a manipulative, does it open a visual tool, which one, is it the same for every problem), how often it is there and how good it is; then recommend whether to keep it as it is, merge it into the new flow, or split it into separate Concrete and Visual supports, and how it fits the Concrete on/off switch. Then discuss with Tim before L6 starts. See L6 and SPED_ELL_DECISIONS.md "Concrete and visual in every K-3 problem".~~ (done by the Duet audit, see D0)
+
+## Needs Tim (no job until he decides)
+- ~~Short step checks: Fractions K (2 questions) and Operations and Algebra PK (4 questions).~~ Decided (Tim, 13 Dec): keep them as they are. They only check what those steps teach, and one miss keeps the student on the step. Do not fold them into the next check or write new questions.
+- Ops-algebra review (handoff/ops-algebra-strand/review/review.pdf), then the strand items build.
+- Printed steps key.
+- Unite the Steps and Guide wording (how, to be discussed).
+- Drive upload; Cloudflare token.

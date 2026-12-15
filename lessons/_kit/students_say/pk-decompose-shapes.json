@@ -1,0 +1,23 @@
+{
+ "slug": "pk-decompose-shapes",
+ "scripts": {
+  "c8a06e08e8": "I touch each dot / *once*. | 1, 2, 3. / [3] dots.",
+  "a29c4ad4d7": "Counting goes up / *1 more* each time. | 15, 16, [17], / 18, 19.",
+  "7f05bfee7f": "I count the *empty* boxes. | 1, 2, 3. / [3] empty boxes.",
+  "293cefe581": "At *night* it is dark. / I see the moon. | [The dark picture] / is night.",
+  "7fe6dbc333": "A *triangle* has 3 sides. | 1, 2, 3 sides. / [The triangle] / in the middle.",
+  "4332f1da9d": "Each color is / *1 piece*. | 1, 2. / [2] pieces.",
+  "5d3f25a24b": "A big shape has / small shapes *inside*. | I cut it. / I see [smaller shapes].",
+  "43342fc124": "I *cut* corner to corner. | 3 sides each. / I made / [2 triangles].",
+  "59db5b4e16": "2 pieces *join* / to make a new shape. | 1, 2, 3 sides. / [A big triangle].",
+  "acd52df0ee": "I join them / a *new way*. | 1, 2, 3, 4 sides. / [A shape with 4 sides].",
+  "f401fa403b": "A *fold* shows / the shapes inside. | Corner to corner. / I see [2 triangles].",
+  "eaf946cff9": "I *cut* down the middle. | 2 long sides, / 2 short sides. / [2 rectangles].",
+  "9303611b4d": "2 cuts make / *4* small squares. | 1, 2, 3, 4. / [4] small squares.",
+  "d3750f4534": "I *cut* on the line. / Each piece has 3 sides. | [2 triangles].",
+  "b1b4e58b7b": "I *cut* across the middle. | 2 long sides, / 2 short sides. / [2 rectangles].",
+  "52ff67a8d3": "2 triangles *join*. / The new shape / has 3 sides. | [A big triangle].",
+  "2a3e8bbb46": "I *cut* the rectangle. / The pieces join again. | [2 triangles].",
+  "fc36275c23": "A line from *corner to corner* / makes 2 triangles. | I draw [1 line], / corner to corner."
+ }
+}

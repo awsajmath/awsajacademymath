@@ -1,0 +1,28 @@
+{
+ "slug": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number",
+ "lines": {
+  "8b3ca7bd7a": "Give the fact: 10 × 7 = 70 is written. Student takes away one 7.",
+  "0c2205ba75": "Point: student points to each column of 365,021 from the ones and names it, up to the 6.",
+  "03f6a06a5f": "Give the first step: 12 + 5 = 17 is written. Student doubles it.",
+  "a2d3c4d089": "Smaller: 562 + 819 first (2 exchanges). Then 4,562 + 3,819.",
+  "1542e9935d": "Give the first step: 7 × 6 = 42, write 2, exchange 4, is written. Student goes on.",
+  "b20f5e992f": "Give the fact: 12 × 6 = 72 is written. Student says 72 tens.",
+  "e1555d5f99": "Smaller: 242 + 210 first. Then 7,242 + 36,210.",
+  "be96f85bb8": "Prerequisite first: 1,207 × 6 alone. Then say 36 = 6 + 30.",
+  "240c276d8a": "Give the first step: the ones row 7,242 is written. Student does the tens row, then adds.",
+  "0847dabe12": "Give the first step: the estimate 120,000 and the ones row 17,068 are written. Student does the tens row.",
+  "46302adeed": "Smaller: 356 × 7 first, alone. Then 356 × 40.",
+  "9e1dc1bbe1": "Give the first step: the ones row 3,705 is written. Student does the tens row, then adds.",
+  "dd25af9dff": "Prerequisite first: 7 × 4 = 28. Ask, does 13,024 end in 8?",
+  "513a02ec6d": "Give the first step: the ones row 16,144 is written. Student does the tens row, then adds.",
+  "66151219b1": "Smaller: 413 × 23 first. Then 2,413 × 23.",
+  "15caaf5230": "Give the first step: the ones row 29,748 is written. Student does the tens row, then adds.",
+  "a3e6041ab2": "Prerequisite first: 2 × 3 = 6. Then 2,000 × 30.",
+  "03e1ccfbb6": "Give the first step: 25 × 25 = 625 tiles is written. Student finds 625 × 18.",
+  "701944ce4a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f5edc7a912": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f041b55ad6": "Fewer: estimate only: 1,000 × 40 and 2,000 × 30. Ask, which is greater?",
+  "97d79dcc65": "Give the first step: 230 × 17 = 3,910 is written. Student subtracts 1,250.",
+  "ddfd247e15": "Prerequisite first: count the digits in 10,000. Then ask, is it 6 digits?"
+ }
+}

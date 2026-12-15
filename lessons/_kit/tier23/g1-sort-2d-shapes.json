@@ -1,0 +1,29 @@
+{
+ "slug": "g1-sort-2d-shapes",
+ "lines": {
+  "18ab57ee69": "Prerequisite first: 5 and 5 make 10, 9 and 1 make 10. Then 4 and 6.",
+  "642c33a80e": "Smaller: 3 rods first (30). Then 7 rods.",
+  "c055dadf4d": "Prerequisite first: say 15 is 10 and 5. Then take away the 5 ones.",
+  "e3858b8f3b": "Choice of 2: 6 or 10, which is greater? Then add 8.",
+  "40b7d48565": "Choice of 2: pentagon or hexagon? Count the sides first: 5 is pentagon.",
+  "d94cfced31": "Point: mark a start dot, then touch each side once and count.",
+  "9df6aac1b4": "Point: mark a start dot on 1 corner, then touch each corner once and count.",
+  "eda9851499": "Fewer: sort 2 shapes only, 1 triangle and 1 square. Say why each fits.",
+  "48abc20454": "Fewer: sort A and B only. Count the sides of each first.",
+  "50c0c707b8": "Give the first step: write the side count next to each shape. Ask, what is the same?",
+  "996e63ade1": "Fewer: check the squares group only. Count the sides and corners of each.",
+  "93ef7585a4": "Fewer: sort A and B only. Count the sides of each first.",
+  "eff71cc2c9": "Fewer: order 2 shapes, B and A. Count the sides of each first.",
+  "6a8e2c34eb": "Fewer: sort A and B only. Trace each edge first.",
+  "79b9167a68": "Give the first step: the side count is written under each shape. Student places the letters.",
+  "9d25f86f3c": "Choice of 2: point to the kite. Ask, 3 sides or 4 sides?",
+  "5001785ac8": "Prerequisite first: test 1 corner with a paper corner. Then check A and C only.",
+  "c437818c59": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b48589d827": "Fewer: sort A and B only. Count the sides of each first.",
+  "017d264cc7": "Choice of 2: hoop 1, squares or triangles? Then hoop 2.",
+  "89c260025b": "Fewer: order 3 shapes, E, D and B. Count the sides of each first.",
+  "147e43602a": "Partly done: a square is drawn. Student draws a different shape with 4 sides.",
+  "b5f4de1b54": "Choice of 2: pick the rule 3 sides or 4 sides. Then sort A and B first.",
+  "eaf5092955": "Fewer: check the triangles group only. Count the sides of each."
+ }
+}

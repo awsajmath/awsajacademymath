@@ -1,0 +1,30 @@
+{
+ "slug": "g3-multiply-three-numbers",
+ "lines": {
+  "4369d0ad64": "Smaller: 24 + 8 first (exchange 10 ones). Then 64 + 28.",
+  "c2c645ca2c": "Smaller: 1 seventh + 1 seventh first. Then 2 sevenths + 3 sevenths.",
+  "7585f2bfde": "Fewer: count the 2 coins only (25, 35). Then add the QR 1 note.",
+  "c6c3e1e1aa": "Give the first step: the hour is 4 is written. Student counts the minutes in 5s.",
+  "e20d70674c": "Smaller: 2 × 3 and 3 × 2 first. Ask, same or not? Then 5 × 6.",
+  "e0e8c542db": "Smaller: 2 rows of 4 first (4, 8). Then 3 rows.",
+  "b8aa8d418c": "Smaller: 4 × ? = 12 first (count in 4s: 3 jumps). Then 24.",
+  "dc1b1dbd2b": "Smaller: 2 groups of 3 × 2 first (6, 12). Then 4 groups.",
+  "cc19ebd88e": "Give the first step: 3 × 2 = 6 is written. Student finds 6 × 4.",
+  "15c1f3163e": "Fewer: do 2 × 5 × 3 only. Then give the new order and ask, same product?",
+  "baf0bcb75c": "Choice of 2: 2 × 9 or 2 × 5 first? Then finish with the 10.",
+  "41e835b5e9": "Give the first step: 2 × 4 = 8 is written. Student finds 8 × 3.",
+  "6e9dc1159d": "Give the first step: 2 × 5 = 10 is written. Student finds 10 × 4.",
+  "93b6c008fa": "Prerequisite first: 2 × 6 = 12 alone. Then ask, are both sides 12 × 4?",
+  "418257cd20": "Fewer: find the eggs in 1 box only (2 × 3). Then 4 boxes.",
+  "3d89a0de3e": "Give the first step: 2 × 5 = 10 is written. Student finds 10 × 2.",
+  "2e391e456f": "Give the first step: 3 × 6 = 18 is written. Student finds 18 × 10.",
+  "ecc8cc6eda": "Fewer: find the books in 1 bookcase only (4 × 5). Then 3 bookcases.",
+  "57b4af1385": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "67bc6bbfb3": "Give the first step: 2 × 3 = 6 is written. Student finds 6 × 6.",
+  "e1a6e98f1e": "Give the first step: 2 × 5 = 10 is written. Student finds 10 × 7.",
+  "3172fd831e": "Prerequisite first: 4 × 2 = 8 alone. Then ask, are both sides 7 × 8?",
+  "3f6007c410": "Partly done: 3 × 5 × 6 = 90 is written. Student moves the cards and checks the product.",
+  "5bea8da9af": "Fewer: find 1 way only. Give the start: 5 × 6 = 30, split 6.",
+  "ee7260afc4": "Point: match the factors on each side with lines. Ask, same factors?"
+ }
+}

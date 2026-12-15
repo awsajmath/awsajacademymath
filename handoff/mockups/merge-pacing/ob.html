@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><head><meta charset=utf-8><link rel=stylesheet href="../../mockup-kit/site.css"><script src="common.js"></script></head><body class=aw><div id=r></div><script>
+document.head.insertAdjacentHTML('beforeend',CSS+`<style>.sb{border:1.5px solid #6A4C93;color:#6A4C93;border-radius:10px;padding:9px 12px;font-weight:700;white-space:nowrap;background:#F4EFFA}.sb.on{background:#6A4C93;color:#fff}
+.drw{margin:-8px 0 8px 18px;background:#F4EFFA;border:1px solid #D9CCEA;border-top:0;border-radius:0 0 12px 12px;padding:12px 14px;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.drw .h{grid-column:1/5;font:700 11.5px var(--f-mono);letter-spacing:.1em;color:#6A4C93}.dc2{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 10px;display:flex;gap:8px;align-items:flex-start}
+.dc2 .cc{width:28px;height:28px;font-size:13px;flex:none}.dc2 b{font-size:14px;display:block}.dc2 .m{display:flex;gap:5px;margin-top:6px}.dc2 .m span{border:1px solid var(--line-2);border-radius:7px;padding:2px 7px;font-size:12.5px;font-weight:600}.dc2 .m .dk{background:var(--ink);color:#fff}</style>`);
+const row2=(l,open)=>{const r=row(l).replace(/<div class="chn.*?<\/div><\/div><\/div>$/s,'')
+ return `<div class="row${l[3]?' rev':''}"><div style="min-width:0"><b>${l[0]}</b><div class="u">${l[3]?'<span class="rv">Review</span> '+l[1]:'<span class="ug">'+l[1]+'</span>'} · ${l[2]}</div></div><div class=rr>${btns()}<span class="sb${open?' on':''}">${open?'▴':'▾'} Support · 4</span></div></div>`+
+ (open?`<div class=drw><div class=h>SUPPORT LESSONS · THE SAME SKILL, ONE GRADE AT A TIME DOWN TO PK</div>${CH[l[4]].map(([g,t])=>`<div class=dc2><span class="cc ${GC[g]}">${GL[g]}</span><div><b>${t}</b><div class=m><span class=dk>▷ Slides</span><span>Sheet</span></div></div></div>`).join('')}</div>`:'');};
+let h=head()+`<div class=ptabs><span class=on>Standard pacing · 17 lessons</span><span>Priority pacing · 14</span><span>Essential pacing · 16</span></div>
+<div class=prints><span class=mono style="align-self:center;color:var(--ink-3)">PRINT</span><span class=pr>↓ YEAR AT A GLANCE</span><span class=pr>↓ WEEKLY PACING GUIDE</span><span class=pr>↓ HANDBOOK</span><span class=pr>↓ PACING WORKBOOK</span></div>`;
+for(const w of W){h+=`<div class=wk><div class=wl><div class=w>${w.w}</div><div class=d><b>${w.date}</b><br>${w.wk}</div></div><div>`;
+ if(w.before)h+=`<div class=note>${w.before}. Then this domain starts.</div>`;
+ if(w.unit)h+=`<div class=unit><div class=mono>${w.unit.n.toUpperCase()}</div><b>Unit: ${w.unit.t}</b> <span>${w.unit.sub}</span></div>`;
+ h+=w.S.map((l,i)=>row2(l,w.w==='W10')).join('')+`</div></div>`;}
+r.innerHTML=h+'</div>';
+</script></body></html>

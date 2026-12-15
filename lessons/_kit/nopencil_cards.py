@@ -78,6 +78,33 @@ def _pair_svg(k):
     return f'<svg viewBox="0 0 120 100" width="150" height="125">{dots}</svg>'
 
 
+# S15 (Tim, 10 Dec): a word card's word never runs past its card. A card is half the page body (186 mm / 2 = 93 mm);
+# .wrow has 4 mm padding a side and the dashed border 0.4 mm, so 84 mm for the word (and its picture: 110 px = 29 mm,
+# then a 5 mm gap, when the picture sits beside it).
+WORD_ROOM, WPIC_MM = 84, 29.1
+_ADV = {}
+
+
+def _word_em(t):
+    """width in em of t in Andika Bold (the card font), from the font's own advance widths."""
+    if not _ADV:
+        try:
+            from fontTools.ttLib import TTFont
+            f = TTFont(os.path.join(B, 'fonts', 'andika-latin-700-normal.woff'))
+            cm, hm, u = f.getBestCmap(), f['hmtx'], f['head'].unitsPerEm
+            _ADV.update({chr(c): hm[g][0] / u for c, g in cm.items()})
+        except Exception:
+            _ADV[''] = 0                               # no fontTools: the estimate below
+    return sum(_ADV.get(c, .62 if c.isupper() else .56) for c in t)
+
+
+def _word_fit(label, fs, room):
+    """S15: shrink only a word too long for its card (like the extra pages' choices, _lch_fit in render_sheet2): the
+    largest size up to fs (pt) that keeps it on one line in room mm, with 3% to spare; 55% of fs at the least."""
+    need = _word_em(label) * fs * 25.4 / 72 * 1.03
+    return fs if need <= room else round(max(.55 * fs, fs * room / need), 1)
+
+
 def _card(kind, val, label):
     if kind == 'num':
         return f'<div class="card"><div class="big{" b2" if val > 10 else ""}">{val}</div>{_dots(val)}</div>'
@@ -88,6 +115,7 @@ def _card(kind, val, label):
         n = len(label)
         fs = 54 if n <= 6 else 40 if n <= 9 else 32 if n <= 13 else 24
         col = ' col' if n > 9 else ''                      # long words: the picture above the word
+        fs = _word_fit(label, fs, WORD_ROOM - (WPIC_MM + 5 if val and not col else 0))
         return f'<div class="card"><div class="wrow{col}">{pic}<div class="word" style="font-size:{fs}pt">{H.escape(label)}</div></div></div>'
     if kind == 'digit':
         return f'<div class="card dg"><div class="big">{val}</div></div>'

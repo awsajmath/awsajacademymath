@@ -1,0 +1,30 @@
+{
+ "slug": "g3-triangles",
+ "lines": {
+  "dc5d308018": "Give the fact: 4 × 4 = 16 is written. Double it for 8 × 4.",
+  "7ccbf978a3": "Smaller: 50 − 27 with one exchange first. Then 500 − 275.",
+  "8779cad067": "Smaller: a square with sides of 2 cm first, 2 + 2 + 2 + 2. Then 5 cm sides.",
+  "1098b4c342": "Give the fact: 8 × 3 = 24 is written. Student says 24 ÷ 3.",
+  "e7f3c9eba3": "Point: touch one side and say 1. Then 2, then 3.",
+  "ed4e80369a": "Choice of 2: show a square corner and a wide corner. Ask, which is a right angle?",
+  "a721022503": "Smaller: count the vertices of a triangle first (3). Then the square.",
+  "b88aa9d024": "Fewer: name one triangle only, the one with 3 marks. Then 2 marks, then none.",
+  "e2d1eaa396": "Choice of 2: show only C (4 sides) and D. Ask, which has 3 sides?",
+  "7447e65e63": "Choice of 2: isosceles or equilateral? Count the marks first.",
+  "92b3418a03": "Prerequisite first: ask, is 7 the same as 5? Is 5 the same as 4? Then name it.",
+  "1d752b1c66": "Say it first: a triangle has 3 straight sides. Then count the sides and marks.",
+  "ce3d0887c0": "Fewer: name it 1 way first, by the marks: isosceles. Then check the square corner.",
+  "86e93a0823": "Fewer: sort only B and C first. Then A and D.",
+  "8172936420": "Partly done: the across line of 4 squares is drawn. Student draws down 3 and joins the ends.",
+  "1b916c3716": "Fewer: check A, B and D only. Then C and E.",
+  "5021b4ae2b": "Choice of 2: equilateral or isosceles? Count the 3 marks.",
+  "b198aa5c2d": "Pair it: show a real triangle beside this shape. Ask, what is different?",
+  "55ab33fb02": "Fewer: draw 1 right triangle only, across 3 and down 2. Then a bigger one.",
+  "ec52f4a865": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "fd26390ed9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3fd97455af": "Prerequisite first: ask, which 2 numbers are the same? Then choose the name.",
+  "e816eff75a": "Fewer: check A and B only. Then C and D.",
+  "fca7ebaaec": "Choice of 2: show this shape and a closed triangle. Ask, which one has a gap?",
+  "ad5ee8180e": "Partly done: the base of 4 squares is drawn and the middle marked. Student goes up 3 and joins."
+ }
+}

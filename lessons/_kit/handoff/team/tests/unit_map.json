@@ -119,7 +119,7 @@
    ],
    "other_weeks": [],
    "steps": 6,
-   "built": 5,
+   "built": 6,
    "step_titles": [
     "Find 1, 2 and 3",
     "Subitize 1, 2 and 3",
@@ -162,7 +162,7 @@
    ],
    "other_weeks": [],
    "steps": 7,
-   "built": 6,
+   "built": 7,
    "step_titles": [
     "Find 4 and 5",
     "Subitize 4 and 5",
@@ -206,7 +206,7 @@
    ],
    "other_weeks": [],
    "steps": 8,
-   "built": 6,
+   "built": 8,
    "step_titles": [
     "Introduce zero",
     "Find 0 to 5",
@@ -253,7 +253,7 @@
    ],
    "other_weeks": [],
    "steps": 10,
-   "built": 9,
+   "built": 10,
    "step_titles": [
     "Find 6, 7 and 8",
     "Represent 6, 7 and 8",
@@ -304,7 +304,7 @@
    ],
    "other_weeks": [],
    "steps": 13,
-   "built": 12,
+   "built": 13,
    "step_titles": [
     "Find 9 and 10",
     "Compare numbers to 10",
@@ -466,8 +466,7 @@
    ],
    "flows_into": [
     "K.OA.1",
-    "PK.CC.8",
-    "K.OA.3"
+    "PK.CC.8"
    ]
   },
   {
@@ -780,7 +779,7 @@
    ],
    "other_weeks": [],
    "steps": 11,
-   "built": 10,
+   "built": 11,
    "step_titles": [
     "Identify units of repeating patterns",
     "Create own pattern rules",
@@ -857,10 +856,10 @@
     "W05"
    ],
    "other_weeks": [
-    "W21"
+    "W13"
    ],
    "steps": 16,
-   "built": 14,
+   "built": 15,
    "step_titles": [
     "Sort objects",
     "Count objects",
@@ -927,12 +926,9 @@
    ],
    "weeks": [
     "W05",
-    "W07"
+    "W11"
    ],
-   "other_weeks": [
-    "W18",
-    "W19"
-   ],
+   "other_weeks": [],
    "steps": 12,
    "built": 12,
    "step_titles": [
@@ -989,8 +985,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W10",
-    "W15"
+    "W21",
+    "W26"
    ],
    "other_weeks": [],
    "steps": 17,
@@ -1025,7 +1021,7 @@
     "1.OA.B.3",
     "1.OA.B.4"
    ],
-   "pacing_unit": "Operations & Algebraic Thinking (W10-W18)",
+   "pacing_unit": "Operations & Algebraic Thinking (W21-W30)",
    "domain_exam": "Operations & Algebraic Thinking test, W18",
    "exam_items": [
     "OA Q1: Subtraction shown with cube pictures: picture - picture = __ [write number]",
@@ -1039,6 +1035,7 @@
    ],
    "comes_from": [
     "PK.OA.1",
+    "K.NBT.1",
     "K.CC.2"
    ],
    "flows_into": [
@@ -1057,8 +1054,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W15",
-    "W17"
+    "W27",
+    "W29"
    ],
    "other_weeks": [],
    "steps": 5,
@@ -1078,15 +1075,18 @@
     "1.OA.C.6",
     "1.OA.D.8"
    ],
-   "pacing_unit": "Operations & Algebraic Thinking (W10-W18)",
+   "pacing_unit": "Operations & Algebraic Thinking (W21-W30)",
    "domain_exam": "Operations & Algebraic Thinking test, W18",
    "exam_items": [],
    "comes_from": [
     "K.OA.1",
+    "K.NBT.1",
     "K.CC.2"
    ],
    "flows_into": [
-    "G1.OA.1"
+    "G1.OA.1",
+    "K.OA.3",
+    "G1.MD.5"
    ]
   },
   {
@@ -1101,10 +1101,12 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W08",
-    "W17"
+    "W29",
+    "W29"
    ],
-   "other_weeks": [],
+   "other_weeks": [
+    "W08"
+   ],
    "steps": 2,
    "built": 2,
    "step_titles": [
@@ -1119,12 +1121,13 @@
     "1.OA.C.6",
     "2.NBT.A.2"
    ],
-   "pacing_unit": "Operations & Algebraic Thinking (W10-W18)",
+   "pacing_unit": "Operations & Algebraic Thinking (W21-W30)",
    "domain_exam": "Operations & Algebraic Thinking test, W18",
    "exam_items": [],
    "comes_from": [
     "PK.CC.8",
-    "PK.OA.1"
+    "K.OA.2",
+    "K.NBT.1"
    ],
    "flows_into": [
     "G1.OA.2",
@@ -1143,8 +1146,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W15",
-    "W15"
+    "W27",
+    "W27"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -1156,7 +1159,7 @@
     "K.OA.A.5"
    ],
    "ccss_other": [],
-   "pacing_unit": "Operations & Algebraic Thinking (W10-W18)",
+   "pacing_unit": "Operations & Algebraic Thinking (W21-W30)",
    "domain_exam": "Operations & Algebraic Thinking test, W18",
    "test_with": "K.OA.2",
    "exam_items": []
@@ -1173,14 +1176,13 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W19",
-    "W20"
+    "W10",
+    "W12"
    ],
    "other_weeks": [
     "W05",
     "W07",
-    "W08",
-    "W10"
+    "W08"
    ],
    "steps": 9,
    "built": 9,
@@ -1205,7 +1207,7 @@
     "1.NBT.A.1",
     "1.NBT.B.2"
    ],
-   "pacing_unit": "Number & Operations in Base Ten (W18-W21)",
+   "pacing_unit": "Number & Operations in Base Ten (W11-W13)",
    "domain_exam": "Number & Operations in Base Ten test, W21",
    "exam_items": [
     "NBT Q1: Base-ten blocks (1 ten rod + ones): How many tens? How many ones? write __ ten(s) __ ones [fill two blanks]",
@@ -1213,10 +1215,17 @@
     "NBT Q3: Two ten frames (full ten + partial) written as 10 + __ = __ (write the ones part / total) [fill blank]"
    ],
    "comes_from": [
+    "K.NBT.2",
     "K.CC.2"
    ],
    "flows_into": [
-    "K.NBT.2"
+    "G1.NBT.1",
+    "K.OA.1",
+    "K.OA.2",
+    "K.OA.3",
+    "K.MD.1",
+    "K.MD.2",
+    "K.MD.4"
    ]
   },
   {
@@ -1231,13 +1240,11 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W20",
-    "W20"
+    "W09",
+    "W12"
    ],
    "other_weeks": [
-    "W05",
-    "W09",
-    "W10"
+    "W05"
    ],
    "steps": 6,
    "built": 6,
@@ -1259,19 +1266,14 @@
     "1.NBT.A.1",
     "1.NBT.B.2"
    ],
-   "pacing_unit": "Number & Operations in Base Ten (W18-W21)",
+   "pacing_unit": "Number & Operations in Base Ten (W11-W13)",
    "domain_exam": "Number & Operations in Base Ten test, W21",
    "exam_items": [],
    "comes_from": [
-    "K.NBT.1",
     "K.CC.2"
    ],
    "flows_into": [
-    "G1.NBT.1",
-    "K.MD.1",
-    "K.MD.2",
-    "K.MD.4",
-    "G1.OA.1"
+    "K.NBT.1"
    ]
   },
   {
@@ -1286,8 +1288,8 @@
    "sub": "length",
    "also": [],
    "weeks": [
-    "W21",
-    "W21"
+    "W14",
+    "W14"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -1302,7 +1304,7 @@
    "ccss_other": [
     "1.MD.A.1"
    ],
-   "pacing_unit": "Measurement & Data (W21-W25)",
+   "pacing_unit": "Measurement & Data (W13-W17)",
    "domain_exam": "Measurement & Data test, W25",
    "exam_items": [
     "MD Q1: Circle all describing words (short/long/heavy/light/large/small) for a pictured object (barn) [circle several words (multi-select)]",
@@ -1312,7 +1314,7 @@
    ],
    "comes_from": [
     "PK.MD.2",
-    "K.NBT.2"
+    "K.NBT.1"
    ],
    "flows_into": [
     "G1.MD.2"
@@ -1330,8 +1332,8 @@
    "sub": "mass_capacity",
    "also": [],
    "weeks": [
-    "W22",
-    "W25"
+    "W14",
+    "W16"
    ],
    "other_weeks": [],
    "steps": 7,
@@ -1350,12 +1352,12 @@
     "K.MD.A.2"
    ],
    "ccss_other": [],
-   "pacing_unit": "Measurement & Data (W21-W25)",
+   "pacing_unit": "Measurement & Data (W13-W17)",
    "domain_exam": "Measurement & Data test, W25",
    "exam_items": [],
    "comes_from": [
     "PK.MD.1",
-    "K.NBT.2"
+    "K.NBT.1"
    ],
    "flows_into": [
     "G1.MD.3"
@@ -1388,12 +1390,12 @@
    "ccss_other": [
     "1.MD.B.3"
    ],
-   "pacing_unit": "Measurement & Data (W21-W25)",
+   "pacing_unit": "Measurement & Data (W13-W17)",
    "domain_exam": "Measurement & Data test, W25",
    "exam_items": [],
    "comes_from": [
     "K.CC.2",
-    "K.NBT.2"
+    "K.NBT.1"
    ],
    "flows_into": [
     "G1.MD.4"
@@ -1413,8 +1415,8 @@
     "counting"
    ],
    "weeks": [
-    "W21",
-    "W21"
+    "W14",
+    "W14"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -1427,7 +1429,7 @@
     "K.MD.B.3"
    ],
    "ccss_other": [],
-   "pacing_unit": "Measurement & Data (W21-W25)",
+   "pacing_unit": "Measurement & Data (W13-W17)",
    "domain_exam": "Measurement & Data test, W25",
    "test_with": "K.MD.1",
    "exam_items": []
@@ -1444,16 +1446,18 @@
    "sub": "shape",
    "also": [],
    "weeks": [
-    "W27",
-    "W29"
+    "W18",
+    "W20"
    ],
    "other_weeks": [],
-   "steps": 5,
-   "built": 4,
+   "steps": 7,
+   "built": 5,
    "step_titles": [
     "Recognize and name 3D shapes",
     "Sort 3D shapes",
     "Recognize and name 2D shapes",
+    "Count sides on 2D shapes",
+    "Count vertices on 2D shapes",
     "Sort 2D shapes",
     "Patterns with 2D and 3D shapes"
    ],
@@ -1462,8 +1466,10 @@
     "K.G.A.3",
     "K.G.B.4"
    ],
-   "ccss_other": [],
-   "pacing_unit": "Geometry (W25-W30)",
+   "ccss_other": [
+    "1.G.A.1"
+   ],
+   "pacing_unit": "Geometry (W17-W21)",
    "domain_exam": "Geometry test, W30",
    "exam_items": [
     "G Q2: Colour-by-shape: triangles red, squares blue, rectangles green, circles yellow (shapes in different orientations/sizes) [colour]",
@@ -1489,10 +1495,12 @@
    "sub": "position",
    "also": [],
    "weeks": [
-    "W25",
-    "W27"
+    "W17",
+    "W18"
    ],
-   "other_weeks": [],
+   "other_weeks": [
+    "W30"
+   ],
    "steps": 5,
    "built": 5,
    "step_titles": [
@@ -1506,7 +1514,7 @@
     "K.G.A.1"
    ],
    "ccss_other": [],
-   "pacing_unit": "Geometry (W25-W30)",
+   "pacing_unit": "Geometry (W17-W21)",
    "domain_exam": "Geometry test, W30",
    "exam_items": [
     "G Q1: Position words: circle the correct word (below / behind) for a picture [circle word]"
@@ -1530,8 +1538,8 @@
    "sub": "shape",
    "also": [],
    "weeks": [
-    "W29",
-    "W29"
+    "W20",
+    "W20"
    ],
    "other_weeks": [],
    "steps": 2,
@@ -1545,7 +1553,7 @@
     "K.G.B.6"
    ],
    "ccss_other": [],
-   "pacing_unit": "Geometry (W25-W30)",
+   "pacing_unit": "Geometry (W17-W21)",
    "domain_exam": "Geometry test, W30",
    "test_with": "K.G.1",
    "exam_items": [
@@ -1565,19 +1573,21 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W01",
-    "W03"
+    "W19",
+    "W23"
    ],
    "other_weeks": [
-    "W09",
-    "W10",
-    "W11",
-    "W12"
+    "W07",
+    "W30",
+    "W31",
+    "W36"
    ],
-   "steps": 17,
+   "steps": 19,
    "built": 17,
    "step_titles": [
     "Bonds to 10",
+    "Add by counting on within 10",
+    "Subtraction - counting back",
     "Bonds to 100 (tens)",
     "Fact families - addition and subtraction bonds within 20",
     "Related facts",
@@ -1610,9 +1620,10 @@
     "1.OA.D.8"
    ],
    "ccss_other": [
+    "K.OA.A.1",
     "K.OA.A.4"
    ],
-   "pacing_unit": "Operations & Algebraic Thinking (W01-W04)",
+   "pacing_unit": "Operations & Algebraic Thinking (W19-W25)",
    "domain_exam": "Operations & Algebraic Thinking test, W04",
    "exam_items": [
     "NBT Q7: Add 2-digit + 1-digit and 2-digit + multiple of 10, vertical column format (with regroup 27+6) [write under bar]",
@@ -1636,13 +1647,12 @@
    ],
    "comes_from": [
     "K.OA.2",
-    "K.NBT.2",
+    "G1.NBT.1",
     "K.CC.2"
    ],
    "flows_into": [
     "G2.NBT.2",
-    "G1.OA.2",
-    "G1.MD.5"
+    "G1.OA.2"
    ]
   },
   {
@@ -1672,7 +1682,7 @@
     "3.OA.A.1",
     "3.OA.A.2"
    ],
-   "pacing_unit": "Operations & Algebraic Thinking (W01-W04)",
+   "pacing_unit": "Operations & Algebraic Thinking (W19-W25)",
    "domain_exam": "Operations & Algebraic Thinking test, W04",
    "exam_items": [],
    "comes_from": [
@@ -1681,7 +1691,8 @@
     "G1.NBT.1"
    ],
    "flows_into": [
-    "G2.OA.2"
+    "G2.OA.1",
+    "G2.G.1"
    ]
   },
   {
@@ -1696,8 +1707,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W03",
-    "W03"
+    "W23",
+    "W23"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -1709,7 +1720,7 @@
     "1.OA.A.1"
    ],
    "ccss_other": [],
-   "pacing_unit": "Operations & Algebraic Thinking (W01-W04)",
+   "pacing_unit": "Operations & Algebraic Thinking (W19-W25)",
    "domain_exam": "Operations & Algebraic Thinking test, W04",
    "test_with": "G1.OA.1",
    "exam_items": []
@@ -1726,8 +1737,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W04",
-    "W08"
+    "W01",
+    "W05"
    ],
    "other_weeks": [],
    "steps": 16,
@@ -1760,7 +1771,7 @@
     "2.NBT.A.2",
     "2.NBT.A.3"
    ],
-   "pacing_unit": "Number & Operations in Base Ten (W04-W12)",
+   "pacing_unit": "Number & Operations in Base Ten (W01-W08)",
    "domain_exam": "Number & Operations in Base Ten test, W12",
    "exam_items": [
     "NBT Q1: Continue a counting sequence: write the next 3 numbers (incl. crossing 100 to 115) [fill blanks]",
@@ -1771,11 +1782,12 @@
     "NBT Q6: Compare two base-ten block pictures with <, >, = [symbol in circle]"
    ],
    "comes_from": [
-    "K.NBT.2",
+    "K.NBT.1",
     "K.CC.2"
    ],
    "flows_into": [
     "G2.NBT.1",
+    "G1.OA.1",
     "G1.OA.2",
     "G1.MD.2",
     "G1.MD.3",
@@ -1794,8 +1806,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W09",
-    "W09"
+    "W05",
+    "W05"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -1807,7 +1819,7 @@
     "1.NBT.A.1"
    ],
    "ccss_other": [],
-   "pacing_unit": "Number & Operations in Base Ten (W04-W12)",
+   "pacing_unit": "Number & Operations in Base Ten (W01-W08)",
    "domain_exam": "Number & Operations in Base Ten test, W12",
    "test_with": "G1.NBT.1",
    "exam_items": []
@@ -1824,13 +1836,14 @@
    "sub": "length",
    "also": [],
    "weeks": [
-    "W20",
-    "W21"
+    "W15",
+    "W16"
    ],
    "other_weeks": [],
-   "steps": 3,
+   "steps": 4,
    "built": 3,
    "step_titles": [
+    "Measure length using objects",
     "Measure length with cubes",
     "Compare lengths and heights",
     "Order lengths and heights"
@@ -1841,9 +1854,10 @@
    ],
    "ccss_other": [
     "2.MD.A.1",
-    "2.MD.A.4"
+    "2.MD.A.4",
+    "K.MD.A.1"
    ],
-   "pacing_unit": "Measurement & Data (W20-W25)",
+   "pacing_unit": "Measurement & Data (W15-W18)",
    "domain_exam": "Measurement & Data test, W25",
    "exam_items": [
     "MD Q1: Order three lines (dotted segments) by length smallest to largest, letters A/B/C [write letter order]",
@@ -1872,12 +1886,10 @@
    "sub": "mass_capacity",
    "also": [],
    "weeks": [
-    "W22",
-    "W22"
-   ],
-   "other_weeks": [
+    "W35",
     "W35"
    ],
+   "other_weeks": [],
    "steps": 3,
    "built": 3,
    "step_titles": [
@@ -1890,7 +1902,7 @@
     "3.MD.A.2",
     "K.MD.A.2"
    ],
-   "pacing_unit": "Measurement & Data (W20-W25)",
+   "pacing_unit": "Measurement & Data (W15-W18)",
    "domain_exam": "Measurement & Data test, W25",
    "exam_items": [],
    "comes_from": [
@@ -1911,8 +1923,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W22",
-    "W23"
+    "W16",
+    "W17"
    ],
    "other_weeks": [],
    "steps": 3,
@@ -1928,7 +1940,7 @@
    "ccss_other": [
     "4.MD.A.1"
    ],
-   "pacing_unit": "Measurement & Data (W20-W25)",
+   "pacing_unit": "Measurement & Data (W15-W18)",
    "domain_exam": "Measurement & Data test, W25",
    "exam_items": [
     "MD Q6: Read an analog clock to the hour and half hour (10:30, 2:00) [write time]",
@@ -1955,8 +1967,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W23",
-    "W25"
+    "W17",
+    "W18"
    ],
    "other_weeks": [],
    "steps": 5,
@@ -1974,14 +1986,14 @@
    "ccss_other": [
     "2.MD.D.10"
    ],
-   "pacing_unit": "Measurement & Data (W20-W25)",
+   "pacing_unit": "Measurement & Data (W15-W18)",
    "domain_exam": "Measurement & Data test, W25",
    "exam_items": [
     "MD Q8: Count a picture set of shapes into a tally table (square/triangle/circle), then: which is more, total, how many more [fill table + 3 answers]"
    ],
    "comes_from": [
     "K.CC.2",
-    "G1.OA.1"
+    "K.OA.2"
    ],
    "flows_into": [
     "G2.MD.5"
@@ -1999,12 +2011,12 @@
    "sub": "shape",
    "also": [],
    "weeks": [
-    "W12",
-    "W15"
+    "W09",
+    "W14"
    ],
    "other_weeks": [],
-   "steps": 10,
-   "built": 9,
+   "steps": 12,
+   "built": 11,
    "step_titles": [
     "Count sides on 2D shapes",
     "Count vertices on 2D shapes",
@@ -2015,10 +2027,13 @@
     "Count vertices on 3D shapes",
     "Sort 3D shapes",
     "Make patterns with 2D and 3D shapes",
-    "Recognize 2D and 3D shapes"
+    "Recognize 2D and 3D shapes",
+    "Compose and recompose shapes",
+    "Shape patterns with turns"
    ],
    "ccss_grade": [
-    "1.G.A.1"
+    "1.G.A.1",
+    "1.G.A.2"
    ],
    "ccss_other": [
     "2.G.A.1",
@@ -2026,12 +2041,14 @@
     "K.G.B.4",
     "K.G.B.5"
    ],
-   "pacing_unit": "Geometry (W12-W20)",
+   "pacing_unit": "Geometry (W09-W14)",
    "domain_exam": "Geometry test, W20",
    "exam_items": [
     "G Q1: Count the number of sides of a shape (pentagon, rhombus) [write number]",
     "G Q2: Circle all the rectangles among mixed shapes (incl. rotated square, parallelogram distractor) [circle]",
-    "G Q3: Multiple choice: what word best describes this shape (triangle/trapezoid/square) [circle letter]"
+    "G Q3: Multiple choice: what word best describes this shape (triangle/trapezoid/square) [circle letter]",
+    "G Q4: Draw lines inside a hexagon to show it made from given shapes (triangles + rhombus) [draw lines]",
+    "G Q5: Draw lines inside a circle to show it made from a half circle and two quarter circles [draw lines]"
    ],
    "comes_from": [
     "K.G.1"
@@ -2052,8 +2069,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W16",
-    "W18"
+    "W11",
+    "W14"
    ],
    "other_weeks": [],
    "steps": 9,
@@ -2075,7 +2092,7 @@
    "ccss_other": [
     "3.NF.A.1"
    ],
-   "pacing_unit": "Geometry (W12-W20)",
+   "pacing_unit": "Geometry (W09-W14)",
    "domain_exam": "Geometry test, W20",
    "exam_items": [
     "G Q6: Multiple choice: portion shaded (one quarter/two quarters/three quarters/one whole) [circle letter]",
@@ -2100,27 +2117,21 @@
    "strand": "geometry",
    "sub": "position",
    "also": [],
-   "weeks": [
-    "W18",
-    "W20"
-   ],
+   "weeks": null,
    "other_weeks": [],
-   "steps": 5,
-   "built": 5,
+   "steps": 4,
+   "built": 4,
    "step_titles": [
     "Describe movement",
     "Describe turns",
     "Describe movement and turns",
-    "Language of position",
-    "Shape patterns with turns"
+    "Language of position"
    ],
-   "ccss_grade": [
-    "1.G.A.1"
-   ],
+   "ccss_grade": [],
    "ccss_other": [
     "K.G.A.1"
    ],
-   "pacing_unit": "Geometry (W12-W20)",
+   "pacing_unit": "Geometry (W09-W14)",
    "domain_exam": "Geometry test, W20",
    "exam_items": [],
    "comes_from": [
@@ -2141,27 +2152,17 @@
    "strand": "geometry",
    "sub": "shape",
    "also": [],
-   "weeks": [
-    "W16",
-    "W16"
-   ],
+   "weeks": null,
    "other_weeks": [],
-   "steps": 1,
-   "built": 1,
-   "step_titles": [
-    "Compose and recompose shapes"
-   ],
-   "ccss_grade": [
-    "1.G.A.2"
-   ],
+   "steps": 0,
+   "built": 0,
+   "step_titles": [],
+   "ccss_grade": [],
    "ccss_other": [],
-   "pacing_unit": "Geometry (W12-W20)",
+   "pacing_unit": "Geometry (W09-W14)",
    "domain_exam": "Geometry test, W20",
    "test_with": "G1.G.3",
-   "exam_items": [
-    "G Q4: Draw lines inside a hexagon to show it made from given shapes (triangles + rhombus) [draw lines]",
-    "G Q5: Draw lines inside a circle to show it made from a half circle and two quarter circles [draw lines]"
-   ]
+   "exam_items": []
   },
   {
    "id": "G2.OA.1",
@@ -2175,11 +2176,11 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W10",
-    "W11"
+    "W27",
+    "W28"
    ],
    "other_weeks": [],
-   "steps": 8,
+   "steps": 11,
    "built": 8,
    "step_titles": [
     "Multiplication - equal groups",
@@ -2189,7 +2190,10 @@
     "Multiply by 3",
     "The 3 times-table",
     "Multiply by 4",
-    "The 4 times-table"
+    "The 4 times-table",
+    "Make equal groups",
+    "Add equal groups",
+    "Make arrays"
    ],
    "ccss_grade": [
     "2.NBT.A.2",
@@ -2200,7 +2204,7 @@
     "3.OA.A.1",
     "3.OA.C.7"
    ],
-   "pacing_unit": "Operations & Algebraic Thinking (W09-W12)",
+   "pacing_unit": "Operations & Algebraic Thinking (W27-W30)",
    "domain_exam": "Operations & Algebraic Thinking test, W13",
    "exam_items": [
     "OA Q6: Count a picture group and tell if the number is even or odd [write even/odd]",
@@ -2210,14 +2214,13 @@
     "OA Q10: Draw an array for a repeated addition sentence (3+3+3+3+3=15) [draw array]"
    ],
    "comes_from": [
-    "G2.OA.2",
+    "G1.OA.2",
     "G2.NBT.2",
     "G2.NBT.1"
    ],
    "flows_into": [
-    "G3.OA.1",
-    "G2.OA.4",
-    "G2.G.1"
+    "G2.OA.2",
+    "G2.OA.4"
    ]
   },
   {
@@ -2231,10 +2234,7 @@
    "strand": "mult_div",
    "sub": null,
    "also": [],
-   "weeks": [
-    "W09",
-    "W12"
-   ],
+   "weeks": null,
    "other_weeks": [],
    "steps": 2,
    "built": 2,
@@ -2250,16 +2250,16 @@
     "3.NBT.A.3",
     "3.OA.B.5"
    ],
-   "pacing_unit": "Operations & Algebraic Thinking (W09-W12)",
+   "pacing_unit": "Operations & Algebraic Thinking (W27-W30)",
    "domain_exam": "Operations & Algebraic Thinking test, W13",
    "exam_items": [],
    "comes_from": [
-    "G1.OA.2",
+    "G2.OA.1",
     "G2.NBT.2",
     "G2.NBT.1"
    ],
    "flows_into": [
-    "G2.OA.1"
+    "G3.OA.1"
    ]
   },
   {
@@ -2274,8 +2274,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W12",
-    "W12"
+    "W28",
+    "W28"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -2287,7 +2287,7 @@
     "2.OA.C.3"
    ],
    "ccss_other": [],
-   "pacing_unit": "Operations & Algebraic Thinking (W09-W12)",
+   "pacing_unit": "Operations & Algebraic Thinking (W27-W30)",
    "domain_exam": "Operations & Algebraic Thinking test, W13",
    "test_with": "G2.OA.1",
    "exam_items": []
@@ -2305,7 +2305,7 @@
    "also": [],
    "weeks": [
     "W29",
-    "W30"
+    "W29"
    ],
    "other_weeks": [],
    "steps": 2,
@@ -2318,7 +2318,7 @@
     "2.OA.A.1"
    ],
    "ccss_other": [],
-   "pacing_unit": "Operations & Algebraic Thinking (W09-W12)",
+   "pacing_unit": "Operations & Algebraic Thinking (W27-W30)",
    "domain_exam": "Operations & Algebraic Thinking test, W13",
    "exam_items": [
     "OA Q1: Two-step word problem: total and two known parts, find the third part (83 - 22 - 37) [answer + label]",
@@ -2346,16 +2346,15 @@
    "also": [],
    "weeks": [
     "W01",
-    "W03"
-   ],
-   "other_weeks": [
     "W12"
    ],
-   "steps": 14,
+   "other_weeks": [],
+   "steps": 15,
    "built": 14,
    "step_titles": [
     "Represent numbers to 100",
     "Partition numbers to 100",
+    "Count in 2s, 5s and 10s",
     "Number line to 100",
     "Hundreds",
     "Represent numbers to 1,000",
@@ -2378,9 +2377,10 @@
     "2.NBT.B.8"
    ],
    "ccss_other": [
+    "1.NBT.A.1",
     "1.NBT.B.2"
    ],
-   "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
+   "pacing_unit": "Number & Operations in Base Ten (W01-W10)",
    "domain_exam": "Number & Operations in Base Ten test, W09",
    "exam_items": [
     "NBT Q1: Create a number from hundreds/tens/ones in words (5 hundreds, 3 tens, 6 ones) [write numeral]",
@@ -2403,9 +2403,7 @@
     "G2.NBT.2",
     "G2.MD.1",
     "G2.MD.3",
-    "G2.MD.4",
-    "G3.OA.1",
-    "G3.OA.2"
+    "G2.MD.4"
    ]
   },
   {
@@ -2421,12 +2419,15 @@
    "also": [],
    "weeks": [
     "W04",
-    "W09"
+    "W08"
    ],
-   "other_weeks": [],
-   "steps": 21,
+   "other_weeks": [
+    "W27"
+   ],
+   "steps": 22,
    "built": 21,
    "step_titles": [
+    "Subtract two 2-digit numbers (across a 10)",
     "Apply number bonds within 10",
     "Add and subtract 1s",
     "Add and subtract 10s",
@@ -2459,7 +2460,7 @@
    "ccss_other": [
     "3.NBT.A.2"
    ],
-   "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
+   "pacing_unit": "Number & Operations in Base Ten (W01-W10)",
    "domain_exam": "Number & Operations in Base Ten test, W09",
    "exam_items": [
     "NBT Q8: Vertical 2-digit add with regroup and subtract with regroup (47+25, 82-39) [write under bar]",
@@ -2477,9 +2478,7 @@
     "G2.OA.1",
     "G2.OA.2",
     "G2.MD.3",
-    "G2.MD.5",
-    "G3.OA.1",
-    "G3.OA.2"
+    "G2.MD.5"
    ]
   },
   {
@@ -2507,7 +2506,7 @@
     "2.NBT.B.6"
    ],
    "ccss_other": [],
-   "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
+   "pacing_unit": "Number & Operations in Base Ten (W01-W10)",
    "domain_exam": "Number & Operations in Base Ten test, W09",
    "test_with": "G2.NBT.2",
    "exam_items": [
@@ -2539,7 +2538,7 @@
     "2.NBT.A.3"
    ],
    "ccss_other": [],
-   "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
+   "pacing_unit": "Number & Operations in Base Ten (W01-W10)",
    "domain_exam": "Number & Operations in Base Ten test, W09",
    "test_with": "G2.NBT.1",
    "exam_items": []
@@ -2556,8 +2555,8 @@
    "sub": "length",
    "also": [],
    "weeks": [
-    "W13",
-    "W15"
+    "W12",
+    "W14"
    ],
    "other_weeks": [],
    "steps": 7,
@@ -2580,7 +2579,7 @@
    "ccss_other": [
     "4.MD.A.1"
    ],
-   "pacing_unit": "Measurement & Data (W12-W24)",
+   "pacing_unit": "Measurement & Data (W10-W22)",
    "domain_exam": "Measurement & Data test, W25",
    "exam_items": [
     "MD Q1: Measure a pictured object in inches with a ruler (whole inches) [write length + unit]",
@@ -2610,13 +2609,14 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W18",
-    "W19"
+    "W17",
+    "W18"
    ],
    "other_weeks": [],
-   "steps": 5,
+   "steps": 6,
    "built": 5,
    "step_titles": [
+    "Count money - dirhams",
     "Riyals and dirhams",
     "Convert riyals and dirhams",
     "Add money (riyals and dirhams)",
@@ -2627,7 +2627,7 @@
     "2.MD.C.8"
    ],
    "ccss_other": [],
-   "pacing_unit": "Measurement & Data (W12-W24)",
+   "pacing_unit": "Measurement & Data (W10-W22)",
    "domain_exam": "Measurement & Data test, W25",
    "exam_items": [
     "MD Q9: Money: total of dollar bills, quarters, dimes, nickel, pennies (written list, no pictures) in $ notation [write $ amount]"
@@ -2652,8 +2652,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W19",
-    "W21"
+    "W18",
+    "W20"
    ],
    "other_weeks": [],
    "steps": 7,
@@ -2671,7 +2671,7 @@
     "2.MD.C.7"
    ],
    "ccss_other": [],
-   "pacing_unit": "Measurement & Data (W12-W24)",
+   "pacing_unit": "Measurement & Data (W10-W22)",
    "domain_exam": "Measurement & Data test, W25",
    "exam_items": [
     "MD Q8: Draw hands on an analog clock for a digital time to 5 minutes (10:40) [draw hands]"
@@ -2696,15 +2696,17 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W22",
-    "W24"
+    "W21",
+    "W22"
    ],
    "other_weeks": [],
-   "steps": 6,
-   "built": 6,
+   "steps": 8,
+   "built": 8,
    "step_titles": [
     "Interpret pictograms",
     "Draw pictograms",
+    "Interpret pictograms (1-1)",
+    "Draw pictograms (1-1)",
     "Interpret bar charts",
     "Draw bar charts",
     "Collect and represent data",
@@ -2714,7 +2716,7 @@
     "2.MD.D.10"
    ],
    "ccss_other": [],
-   "pacing_unit": "Measurement & Data (W12-W24)",
+   "pacing_unit": "Measurement & Data (W10-W22)",
    "domain_exam": "Measurement & Data test, W25",
    "exam_items": [
     "MD Q11: Draw a picture graph from a table (1 symbol = 1 vote), then: total surveyed and how many more [draw + 2 answers]"
@@ -2741,8 +2743,8 @@
     "data"
    ],
    "weeks": [
-    "W16",
-    "W17"
+    "W15",
+    "W16"
    ],
    "other_weeks": [],
    "steps": 6,
@@ -2761,7 +2763,7 @@
     "2.MD.D.9"
    ],
    "ccss_other": [],
-   "pacing_unit": "Measurement & Data (W12-W24)",
+   "pacing_unit": "Measurement & Data (W10-W22)",
    "domain_exam": "Measurement & Data test, W25",
    "test_with": "G2.MD.1",
    "exam_items": [
@@ -2783,8 +2785,8 @@
     "add_sub"
    ],
    "weeks": [
-    "W13",
-    "W16"
+    "W12",
+    "W15"
    ],
    "other_weeks": [],
    "steps": 2,
@@ -2800,7 +2802,7 @@
     "2.NBT.B.5"
    ],
    "ccss_other": [],
-   "pacing_unit": "Measurement & Data (W12-W24)",
+   "pacing_unit": "Measurement & Data (W10-W22)",
    "domain_exam": "Measurement & Data test, W25",
    "test_with": "G2.MD.1",
    "exam_items": []
@@ -2817,8 +2819,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W26",
-    "W26"
+    "W23",
+    "W23"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -2832,7 +2834,7 @@
    "ccss_other": [
     "3.NF.A.1"
    ],
-   "pacing_unit": "Geometry (W25-W29)",
+   "pacing_unit": "Geometry (W22-W26)",
    "domain_exam": "Geometry test, W30",
    "exam_items": [
     "G Q5: Name the partition: is the shape split into halves, thirds, or fourths? [write word]",
@@ -2841,7 +2843,7 @@
    ],
    "comes_from": [
     "G1.G.2",
-    "G2.OA.1"
+    "G1.OA.2"
    ],
    "flows_into": [
     "G3.NF.1"
@@ -2859,12 +2861,10 @@
    "sub": "shape",
    "also": [],
    "weeks": [
-    "W27",
-    "W28"
+    "W20",
+    "W25"
    ],
-   "other_weeks": [
-    "W22"
-   ],
+   "other_weeks": [],
    "steps": 7,
    "built": 5,
    "step_titles": [
@@ -2888,7 +2888,7 @@
     "K.G.A.2",
     "K.G.B.5"
    ],
-   "pacing_unit": "Geometry (W25-W29)",
+   "pacing_unit": "Geometry (W22-W26)",
    "domain_exam": "Geometry test, W30",
    "exam_items": [
     "G Q1: Identify/name shapes (rectangle, pentagon, cube, square) [write name]",
@@ -2913,8 +2913,8 @@
    "sub": "area_perimeter_volume",
    "also": [],
    "weeks": [
-    "W25",
-    "W25"
+    "W22",
+    "W22"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -2926,7 +2926,7 @@
     "2.G.A.2"
    ],
    "ccss_other": [],
-   "pacing_unit": "Geometry (W25-W29)",
+   "pacing_unit": "Geometry (W22-W26)",
    "domain_exam": "Geometry test, W30",
    "test_with": "G2.G.1",
    "exam_items": [
@@ -2946,14 +2946,30 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W02",
-    "W05"
+    "W03",
+    "W09"
    ],
    "other_weeks": [],
-   "steps": 11,
-   "built": 11,
+   "steps": 27,
+   "built": 12,
    "step_titles": [
+    "Multiplication - equal groups",
+    "Introduce the multiplication symbol",
+    "Make equal groups – grouping",
+    "Make equal groups – sharing",
+    "Sharing and grouping",
+    "Link multiplication and division",
+    "The 5 and 10 times-tables",
+    "Divide by 5",
+    "Divide by 10",
+    "The 8 times-table",
+    "The 2, 4 and 8 times-tables",
+    "The 4 times-table",
+    "Divide by 4",
+    "Divide by 8",
     "Multiples of 3",
+    "The 3 times table",
+    "Divide by 3",
     "Multiply and divide by 6",
     "6 times-table and division facts",
     "Multiply and divide by 9",
@@ -2966,17 +2982,25 @@
     "Multiply three numbers"
    ],
    "ccss_grade": [
+    "3.OA.A.1",
+    "3.OA.A.2",
     "3.OA.B.5",
     "3.OA.B.6",
     "3.OA.C.7",
     "3.OA.D.9"
    ],
    "ccss_other": [
+    "2.NBT.A.2",
+    "2.OA.C.4",
     "4.OA.B.4"
    ],
-   "pacing_unit": "Operations & Algebraic Thinking (W01-W06)",
-   "domain_exam": "Operations & Algebraic Thinking test, W07",
+   "pacing_unit": "Operations & Algebraic Thinking (W03-W14)",
+   "domain_exam": "Operations & Algebraic Thinking test, W30",
    "exam_items": [
+    "OA Q1: Write a multiplication equation for a repeated addition expression (4+4+4+4+4; 8 sevens) [write equation]",
+    "OA Q2: Write a multiplication expression for a picture of equal groups (4 groups of 3 cubes) [write expression]",
+    "OA Q3: How many groups of 6 can be made from 30 items (picture) [write number]",
+    "OA Q4: How many groups of n can be made from N (28/4, 54/9, 21/7) without picture [write number]",
     "OA Q7: Properties without calculating: commutative (8x9 -> 9x8), identity (65x1), distributive (4x(7+5) -> (4x7)+(4x5)) [write number]",
     "OA Q8: Solve for b using associative property and zero property ((3x6)x8 = b x (6x8); 37 x b = 0) [write b]",
     "OA Q9: Fact-family pairs: 5 x __ = 25 with 64 / __ = 8 (division as unknown factor) [fill blank]",
@@ -2984,9 +3008,9 @@
     "OA Q12: Input/output table X->Y: identify the rule (x 9) [write rule]"
    ],
    "comes_from": [
-    "G2.OA.1",
-    "G2.NBT.2",
-    "G2.NBT.1"
+    "G2.OA.2",
+    "G3.NBT.2",
+    "G3.NBT.1"
    ],
    "flows_into": [
     "G3.OA.2"
@@ -3004,17 +3028,15 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W04",
-    "W06"
+    "W03",
+    "W12"
    ],
-   "other_weeks": [
-    "W16",
-    "W17"
-   ],
-   "steps": 9,
-   "built": 9,
+   "other_weeks": [],
+   "steps": 10,
+   "built": 10,
    "step_titles": [
     "Multiply by 1 and 0",
+    "One-step multiplication and division word problems",
     "Factor pairs",
     "Use factor pairs",
     "Divide a number by 1 and itself",
@@ -3037,8 +3059,8 @@
     "4.NBT.B.6",
     "4.OA.B.4"
    ],
-   "pacing_unit": "Operations & Algebraic Thinking (W01-W06)",
-   "domain_exam": "Operations & Algebraic Thinking test, W07",
+   "pacing_unit": "Operations & Algebraic Thinking (W03-W14)",
+   "domain_exam": "Operations & Algebraic Thinking test, W30",
    "exam_items": [
     "NBT Q9: Vertical column: multiple of 10 x 1-digit (40x3, 70x6) [write under bar]",
     "NBT Q10: Horizontal: multiple of 10 x 1-digit (80x2, 60x5, 30x9, 90x4) [fill blank]",
@@ -3050,11 +3072,11 @@
    ],
    "comes_from": [
     "G3.OA.1",
-    "G2.NBT.2",
-    "G2.NBT.1"
+    "G3.NBT.2",
+    "G3.NBT.1"
    ],
    "flows_into": [
-    "G4.OA.1",
+    "G4.NBT.3",
     "G3.OA.4",
     "G3.NF.1",
     "G3.MD.1"
@@ -3072,8 +3094,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W29",
-    "W30"
+    "W13",
+    "W14"
    ],
    "other_weeks": [],
    "steps": 4,
@@ -3091,8 +3113,8 @@
     "3.OA.D.9"
    ],
    "ccss_other": [],
-   "pacing_unit": "Operations & Algebraic Thinking (W01-W06)",
-   "domain_exam": "Operations & Algebraic Thinking test, W07",
+   "pacing_unit": "Operations & Algebraic Thinking (W03-W14)",
+   "domain_exam": "Operations & Algebraic Thinking test, W30",
    "exam_items": [],
    "comes_from": [
     "G2.OA.4",
@@ -3114,8 +3136,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W10",
-    "W13"
+    "W01",
+    "W01"
    ],
    "other_weeks": [],
    "steps": 6,
@@ -3137,7 +3159,7 @@
     "2.NBT.A.3",
     "4.NBT.A.3"
    ],
-   "pacing_unit": "Number & Operations in Base Ten (W10-W18)",
+   "pacing_unit": "Number & Operations in Base Ten (W01-W03)",
    "domain_exam": "Number & Operations in Base Ten test, W19",
    "exam_items": [
     "NBT Q1: Round 3-digit numbers to the nearest ten (incl. 505 -> 510) [write rounded number]",
@@ -3150,6 +3172,8 @@
    ],
    "flows_into": [
     "G4.NBT.1",
+    "G3.OA.1",
+    "G3.OA.2",
     "G3.NBT.2",
     "G3.MD.1",
     "G3.MD.2",
@@ -3169,8 +3193,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W14",
-    "W15"
+    "W01",
+    "W02"
    ],
    "other_weeks": [],
    "steps": 4,
@@ -3187,7 +3211,7 @@
    "ccss_other": [
     "4.NBT.B.4"
    ],
-   "pacing_unit": "Number & Operations in Base Ten (W10-W18)",
+   "pacing_unit": "Number & Operations in Base Ten (W01-W03)",
    "domain_exam": "Number & Operations in Base Ten test, W19",
    "exam_items": [
     "NBT Q5: Vertical column 3-digit add and subtract with regrouping (486+163; 837-659 with exchanges across) [write under bar]",
@@ -3201,6 +3225,8 @@
    ],
    "flows_into": [
     "G4.NBT.2",
+    "G3.OA.1",
+    "G3.OA.2",
     "G3.MD.3",
     "G3.MD.5"
    ]
@@ -3219,8 +3245,8 @@
     "mult_div"
    ],
    "weeks": [
-    "W16",
-    "W16"
+    "W02",
+    "W02"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -3233,7 +3259,7 @@
     "3.OA.D.8"
    ],
    "ccss_other": [],
-   "pacing_unit": "Number & Operations in Base Ten (W10-W18)",
+   "pacing_unit": "Number & Operations in Base Ten (W01-W03)",
    "domain_exam": "Number & Operations in Base Ten test, W19",
    "test_with": "G3.NBT.2",
    "exam_items": []
@@ -3250,15 +3276,18 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W06",
-    "W09"
+    "W15",
+    "W18"
    ],
    "other_weeks": [],
-   "steps": 5,
+   "steps": 8,
    "built": 5,
    "step_titles": [
+    "Understand the denominators of unit fractions",
     "Understand the whole",
+    "Compare and order unit fractions",
     "Understand improper fractions",
+    "Equivalent fractions as bar models",
     "Equivalent fraction families",
     "Fractions on a number line",
     "Equivalent fractions on a number line"
@@ -3268,12 +3297,13 @@
     "3.NF.A.2",
     "3.NF.A.3.A",
     "3.NF.A.3.B",
-    "3.NF.A.3.C"
+    "3.NF.A.3.C",
+    "3.NF.A.3.D"
    ],
    "ccss_other": [
     "4.NF.A.1"
    ],
-   "pacing_unit": "Number & Operations: Fractions (W06-W10)",
+   "pacing_unit": "Number & Operations: Fractions (W15-W19)",
    "domain_exam": "Number & Operations: Fractions test, W11",
    "exam_items": [
     "NF Q1: How many equal parts and what could you name each part (pentagon in 2, hexagon in 6) [number + unit fraction]",
@@ -3303,8 +3333,8 @@
    "sub": "area_perimeter_volume",
    "also": [],
    "weeks": [
-    "W18",
-    "W18"
+    "W19",
+    "W20"
    ],
    "other_weeks": [],
    "steps": 4,
@@ -3322,7 +3352,7 @@
    "ccss_other": [
     "2.G.A.2"
    ],
-   "pacing_unit": "Measurement & Data (W18-W27)",
+   "pacing_unit": "Measurement & Data (W19-W29)",
    "domain_exam": "Measurement & Data test, W28",
    "exam_items": [
     "MD Q5: Area by counting unit squares in a gridded rectangle [area in units squared]",
@@ -3349,28 +3379,36 @@
    "sub": "length",
    "also": [],
    "weeks": [
-    "W19",
-    "W21"
+    "W20",
+    "W23"
    ],
    "other_weeks": [],
-   "steps": 7,
+   "steps": 13,
    "built": 7,
    "step_titles": [
+    "What is perimeter?",
     "Perimeter on a grid",
     "Perimeter of a rectangle",
     "Perimeter of rectilinear shapes",
     "Find missing lengths in rectilinear shapes",
     "Calculate the perimeter of rectilinear shapes",
     "Perimeter of regular polygons",
-    "Perimeter of polygons"
+    "Perimeter of polygons",
+    "Use scales",
+    "Measure mass in kilograms and grams",
+    "Measure capacity and volume in liters and milliliters",
+    "Add and subtract mass",
+    "Four operations with volume and capacity"
    ],
    "ccss_grade": [
+    "3.MD.A.2",
     "3.MD.D.8"
    ],
    "ccss_other": [],
-   "pacing_unit": "Measurement & Data (W18-W27)",
+   "pacing_unit": "Measurement & Data (W19-W29)",
    "domain_exam": "Measurement & Data test, W28",
    "exam_items": [
+    "MD Q2: Mass word problem in grams (164 g - 96 g) [answer + unit]",
     "MD Q10: Perimeter word problem: regular octagon, side 4 in [perimeter + unit]"
    ],
    "comes_from": [
@@ -3395,10 +3433,13 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W21",
-    "W22"
+    "W30",
+    "W30"
    ],
-   "other_weeks": [],
+   "other_weeks": [
+    "W03",
+    "W12"
+   ],
    "steps": 6,
    "built": 4,
    "step_titles": [
@@ -3418,7 +3459,7 @@
     "4.MD.A.1",
     "4.MD.A.2"
    ],
-   "pacing_unit": "Measurement & Data (W18-W27)",
+   "pacing_unit": "Measurement & Data (W19-W29)",
    "domain_exam": "Measurement & Data test, W28",
    "exam_items": [],
    "comes_from": [
@@ -3441,15 +3482,17 @@
    "also": [],
    "weeks": [
     "W23",
-    "W25"
+    "W26"
    ],
    "other_weeks": [],
-   "steps": 6,
+   "steps": 8,
    "built": 5,
    "step_titles": [
     "Hours, minutes and seconds",
     "Years, months, weeks and days",
+    "Tell the time to the minute",
     "Convert between analogue and digital times",
+    "Hours and minutes - use start and end times",
     "Convert to the 24 hour clock",
     "Convert from the 24 hour clock",
     "Solve problems with time"
@@ -3458,7 +3501,7 @@
     "3.MD.A.1"
    ],
    "ccss_other": [],
-   "pacing_unit": "Measurement & Data (W18-W27)",
+   "pacing_unit": "Measurement & Data (W19-W29)",
    "domain_exam": "Measurement & Data test, W28",
    "exam_items": [
     "MD Q1: Elapsed time across the hour: it is 11:49, draw hands for the time 52 minutes later [draw hands]"
@@ -3481,24 +3524,25 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W25",
-    "W26"
+    "W26",
+    "W27"
    ],
    "other_weeks": [],
-   "steps": 5,
-   "built": 2,
+   "steps": 6,
+   "built": 3,
    "step_titles": [
     "Draw pictograms",
     "Interpret pictograms",
     "Draw bar charts",
     "Interpret charts",
+    "Draw scaled picture and bar graphs",
     "Comparison, sum and difference"
    ],
    "ccss_grade": [
     "3.MD.B.3"
    ],
    "ccss_other": [],
-   "pacing_unit": "Measurement & Data (W18-W27)",
+   "pacing_unit": "Measurement & Data (W19-W29)",
    "domain_exam": "Measurement & Data test, W28",
    "exam_items": [
     "MD Q3: Draw a scaled bar graph (scale of 2) from a table, then total and how many more [draw bars + 2 answers]"
@@ -3526,12 +3570,10 @@
     "fractions"
    ],
    "weeks": [
-    "W19",
-    "W27"
+    "W20",
+    "W28"
    ],
-   "other_weeks": [
-    "W06"
-   ],
+   "other_weeks": [],
    "steps": 6,
    "built": 6,
    "step_titles": [
@@ -3553,11 +3595,10 @@
     "3.MD.C.7.D"
    ],
    "ccss_other": [],
-   "pacing_unit": "Measurement & Data (W18-W27)",
+   "pacing_unit": "Measurement & Data (W19-W29)",
    "domain_exam": "Measurement & Data test, W28",
    "test_with": "G3.MD.2",
    "exam_items": [
-    "MD Q2: Mass word problem in grams (164 g - 96 g) [answer + unit]",
     "MD Q4: Measure 5 lines to the nearest half/quarter inch, record in a table, plot on a line plot 0-2 in halves [table + X marks]",
     "MD Q7: Area of a labelled rectangle (7 m x 5 m) using multiplication [area with unit squared]",
     "MD Q8: Area word problem (room 9 ft by 8 ft) [area with unit squared]",
@@ -3578,8 +3619,8 @@
    "sub": "shape",
    "also": [],
    "weeks": [
-    "W27",
-    "W28"
+    "W29",
+    "W29"
    ],
    "other_weeks": [],
    "steps": 3,
@@ -3595,7 +3636,7 @@
    "ccss_other": [
     "5.G.B.3"
    ],
-   "pacing_unit": "Geometry (W27-W29)",
+   "pacing_unit": "Geometry (W29-W30)",
    "domain_exam": "Geometry test, W30",
    "exam_items": [
     "G Q1: List two attributes of a shape (trapezoid; rectangle) [written attributes]",
@@ -3622,11 +3663,12 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W06",
-    "W09"
+    "W28",
+    "W29"
    ],
    "other_weeks": [
-    "W05"
+    "W05",
+    "W06"
    ],
    "steps": 6,
    "built": 6,
@@ -3645,20 +3687,22 @@
    "ccss_other": [
     "5.NBT.A.2"
    ],
-   "pacing_unit": "Operations & Algebraic Thinking (W08-W10)",
-   "domain_exam": "Operations & Algebraic Thinking test, W11",
+   "pacing_unit": "Operations & Algebraic Thinking (W28-W32)",
+   "domain_exam": "Operations & Algebraic Thinking test, W32",
    "exam_items": [
     "OA Q8: List all the factors of a number (16, 40, 28) [list]",
     "OA Q9: List the first five multiples of a number (6, 3, 17) [list]",
     "OA Q10: Write five prime numbers and five composite numbers [two lists]"
    ],
    "comes_from": [
-    "G3.OA.2",
+    "G4.NBT.3",
     "G4.NBT.2",
     "G4.NBT.1"
    ],
    "flows_into": [
-    "G4.NBT.3"
+    "G5.NBT.2",
+    "G4.OA.3",
+    "G4.MD.4"
    ]
   },
   {
@@ -3673,8 +3717,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W09",
-    "W09"
+    "W29",
+    "W29"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -3686,8 +3730,8 @@
     "4.OA.A.1"
    ],
    "ccss_other": [],
-   "pacing_unit": "Operations & Algebraic Thinking (W08-W10)",
-   "domain_exam": "Operations & Algebraic Thinking test, W11",
+   "pacing_unit": "Operations & Algebraic Thinking (W28-W32)",
+   "domain_exam": "Operations & Algebraic Thinking test, W32",
    "test_with": "G4.OA.1",
    "exam_items": [
     "OA Q1: Fill in: '40 is 5 times as many as __' (multiplicative comparison statements) [fill blank]",
@@ -3725,8 +3769,8 @@
    "ccss_other": [
     "5.NBT.B.6"
    ],
-   "pacing_unit": "Operations & Algebraic Thinking (W08-W10)",
-   "domain_exam": "Operations & Algebraic Thinking test, W11",
+   "pacing_unit": "Operations & Algebraic Thinking (W28-W32)",
+   "domain_exam": "Operations & Algebraic Thinking test, W32",
    "exam_items": [
     "OA Q6: Multi-step word problem with remainder: 13 pizzas x 8 slices shared by 23 students (each gets, left over) [2 answers]",
     "OA Q7: Multi-step word problem interpreting remainder (round up): 386 students + 27 teachers, 72 per bus -> 6 buses (answer key misprinted) [answer + label]",
@@ -3735,10 +3779,10 @@
    ],
    "comes_from": [
     "G3.OA.4",
-    "G4.NBT.3"
+    "G4.OA.1"
    ],
    "flows_into": [
-    "G5.OA.2"
+    "G5.OA.1"
    ]
   },
   {
@@ -3753,8 +3797,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W09",
-    "W09"
+    "W30",
+    "W30"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -3766,8 +3810,8 @@
     "4.OA.A.2"
    ],
    "ccss_other": [],
-   "pacing_unit": "Operations & Algebraic Thinking (W08-W10)",
-   "domain_exam": "Operations & Algebraic Thinking test, W11",
+   "pacing_unit": "Operations & Algebraic Thinking (W28-W32)",
+   "domain_exam": "Operations & Algebraic Thinking test, W32",
    "test_with": "G4.OA.1",
    "exam_items": []
   },
@@ -3787,9 +3831,10 @@
     "W03"
    ],
    "other_weeks": [],
-   "steps": 13,
+   "steps": 14,
    "built": 13,
    "step_titles": [
+    "Thousands",
     "Numbers to 10,000",
     "Numbers to 100,000",
     "Numbers to 1,000,000",
@@ -3812,7 +3857,7 @@
    "ccss_other": [
     "5.NBT.A.2"
    ],
-   "pacing_unit": "Number & Operations in Base Ten (W01-W08)",
+   "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
    "domain_exam": "Number & Operations in Base Ten test, W08",
    "exam_items": [
     "NBT Q1: Multiply/divide by multiples of 10 using place value (300 / 30; 90 x 50) [fill blank]",
@@ -3848,9 +3893,11 @@
    "also": [],
    "weeks": [
     "W03",
-    "W10"
+    "W05"
    ],
-   "other_weeks": [],
+   "other_weeks": [
+    "W30"
+   ],
    "steps": 8,
    "built": 8,
    "step_titles": [
@@ -3869,7 +3916,7 @@
     "4.OA.A.3"
    ],
    "ccss_other": [],
-   "pacing_unit": "Number & Operations in Base Ten (W01-W08)",
+   "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
    "domain_exam": "Number & Operations in Base Ten test, W08",
    "exam_items": [
     "NBT Q6: Column add and subtract 4-digit numbers with regrouping (8,113+3,926; 4,214-2,539) [write under bar]",
@@ -3900,16 +3947,23 @@
    "also": [],
    "weeks": [
     "W06",
-    "W10"
+    "W08"
    ],
-   "other_weeks": [],
-   "steps": 9,
-   "built": 9,
+   "other_weeks": [
+    "W30"
+   ],
+   "steps": 14,
+   "built": 10,
    "step_titles": [
+    "Multiply a 2-digit number by a 1-digit number",
+    "Multiply a 3-digit number by a 1-digit number",
     "Multiply up to a 4-digit number by a 1-digit number",
     "Multiply a 2-digit number by a 2-digit number (area model)",
     "Multiply a 2-digit number by a 2-digit number",
+    "Divide a 3-digit number by a 1-digit number",
+    "Divide a 2-digit number by a 1-digit number - with remainders",
     "Solve problems with multiplication",
+    "Divide with an area model",
     "Short division",
     "Divide a 4-digit number by a 1-digit number",
     "Divide with remainders",
@@ -3923,7 +3977,7 @@
     "4.OA.A.3"
    ],
    "ccss_other": [],
-   "pacing_unit": "Number & Operations in Base Ten (W01-W08)",
+   "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
    "domain_exam": "Number & Operations in Base Ten test, W08",
    "exam_items": [
     "NBT Q8: Column multiply 4-digit x 1-digit and 3-digit x 1-digit (5,193x4; 872x6) [write under bar]",
@@ -3935,18 +3989,16 @@
     "OA Q5: Multiplicative comparison word problem with money ($6, 5 times as much) [answer + label]"
    ],
    "comes_from": [
-    "G4.OA.1",
+    "G3.OA.2",
     "G4.NBT.2",
     "G4.NBT.1"
    ],
    "flows_into": [
-    "G5.NBT.2",
-    "G4.OA.3",
+    "G4.OA.1",
     "G4.NF.1",
     "G4.NF.2",
     "G4.MD.1",
-    "G4.MD.3",
-    "G4.MD.4"
+    "G4.MD.3"
    ]
   },
   {
@@ -3981,7 +4033,7 @@
    "ccss_other": [
     "5.NBT.A.1"
    ],
-   "pacing_unit": "Number & Operations in Base Ten (W01-W08)",
+   "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
    "domain_exam": "Number & Operations in Base Ten test, W08",
    "test_with": "G4.NBT.1",
    "exam_items": []
@@ -3998,11 +4050,11 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W10",
-    "W14"
+    "W09",
+    "W13"
    ],
    "other_weeks": [],
-   "steps": 18,
+   "steps": 19,
    "built": 17,
    "step_titles": [
     "Recognize equivalent fractions",
@@ -4018,6 +4070,7 @@
     "Add fractions with total greater than 1",
     "Add to a mixed number",
     "Add two or more fractions",
+    "Subtract two fractions",
     "Add two mixed numbers",
     "Subtract fractions",
     "Subtract two mixed numbers",
@@ -4027,10 +4080,11 @@
    "ccss_grade": [
     "4.NF.A.1",
     "4.NF.A.2",
-    "4.NF.B.3"
+    "4.NF.B.3",
+    "4.NF.B.3.A"
    ],
    "ccss_other": [],
-   "pacing_unit": "Number & Operations: Fractions (W10-W20)",
+   "pacing_unit": "Number & Operations: Fractions (W09-W18)",
    "domain_exam": "Number & Operations: Fractions test, W21",
    "exam_items": [
     "NF Q1: List two equivalent fractions for a given fraction (1/8, 2/5) [write fractions]",
@@ -4060,8 +4114,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W15",
-    "W16"
+    "W13",
+    "W14"
    ],
    "other_weeks": [],
    "steps": 7,
@@ -4079,7 +4133,7 @@
     "4.NF.B.4"
    ],
    "ccss_other": [],
-   "pacing_unit": "Number & Operations: Fractions (W10-W20)",
+   "pacing_unit": "Number & Operations: Fractions (W09-W18)",
    "domain_exam": "Number & Operations: Fractions test, W21",
    "exam_items": [
     "NF Q7: Multiply fraction x whole number, answer as mixed number (1/2 x 7; 3 x 5/8) [mixed number]"
@@ -4106,11 +4160,13 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W16",
-    "W19"
+    "W15",
+    "W18"
    ],
-   "other_weeks": [],
-   "steps": 15,
+   "other_weeks": [
+    "W21"
+   ],
+   "steps": 26,
    "built": 15,
    "step_titles": [
     "Y4/Gr.3 · Tenths as fractions",
@@ -4120,6 +4176,13 @@
     "Y4/Gr.3 · Hundredths as fractions",
     "Y4/Gr.3 · Hundredths as decimals",
     "Y4/Gr.3 · Hundredths on a place value chart",
+    "Tenths as fractions",
+    "Tenths as decimals",
+    "Tenths on a place value chart",
+    "Tenths on a number line",
+    "Hundredths as fractions",
+    "Hundredths as decimals",
+    "Hundredths on a place value chart",
     "Decimals up to 2 decimal places",
     "Equivalent fractions and decimals (tenths)",
     "Equivalent fractions and decimals (hundredths)",
@@ -4127,7 +4190,11 @@
     "Y4/Gr.3 · Halves and quarters as decimals",
     "Y4/Gr.3 · Compare decimals",
     "Y4/Gr.3 · Order decimals",
-    "Y4/Gr.3 · Write money using decimals"
+    "Y4/Gr.3 · Write money using decimals",
+    "Halves and quarters as decimals",
+    "Compare decimals",
+    "Order decimals",
+    "Write money using decimals"
    ],
    "ccss_grade": [
     "4.MD.A.2",
@@ -4136,7 +4203,7 @@
     "4.NF.C.7"
    ],
    "ccss_other": [],
-   "pacing_unit": "Number & Operations: Fractions (W10-W20)",
+   "pacing_unit": "Number & Operations: Fractions (W09-W18)",
    "domain_exam": "Number & Operations: Fractions test, W21",
    "exam_items": [
     "NF Q8: Equivalent tenths and hundredths: write missing numerator (__/10 = 20/100; 9/10 = __/100) [fill numerator]",
@@ -4168,8 +4235,8 @@
     "decimals"
    ],
    "weeks": [
-    "W12",
-    "W18"
+    "W11",
+    "W17"
    ],
    "other_weeks": [],
    "steps": 2,
@@ -4183,7 +4250,7 @@
     "4.NF.C.5"
    ],
    "ccss_other": [],
-   "pacing_unit": "Number & Operations: Fractions (W10-W20)",
+   "pacing_unit": "Number & Operations: Fractions (W09-W18)",
    "domain_exam": "Number & Operations: Fractions test, W21",
    "test_with": "G4.NF.1",
    "exam_items": []
@@ -4200,10 +4267,12 @@
    "sub": "area_perimeter_volume",
    "also": [],
    "weeks": [
-    "W25",
-    "W26"
+    "W22",
+    "W22"
    ],
-   "other_weeks": [],
+   "other_weeks": [
+    "W32"
+   ],
    "steps": 6,
    "built": 6,
    "step_titles": [
@@ -4222,7 +4291,7 @@
     "3.MD.C.7",
     "3.MD.D.8"
    ],
-   "pacing_unit": "Measurement & Data (W25-W31)",
+   "pacing_unit": "Measurement & Data (W21-W28)",
    "domain_exam": "Measurement & Data test, W32",
    "exam_items": [
     "MD Q4: Find area AND perimeter of a labelled rectangle (9 cm x 3 cm) [two answers with units]"
@@ -4249,10 +4318,12 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W26",
-    "W27"
+    "W23",
+    "W23"
    ],
-   "other_weeks": [],
+   "other_weeks": [
+    "W31"
+   ],
    "steps": 3,
    "built": 3,
    "step_titles": [
@@ -4265,7 +4336,7 @@
     "4.OA.A.3"
    ],
    "ccss_other": [],
-   "pacing_unit": "Measurement & Data (W25-W31)",
+   "pacing_unit": "Measurement & Data (W21-W28)",
    "domain_exam": "Measurement & Data test, W32",
    "exam_items": [
     "MD Q3: Word problem: 6 books weigh 12 pounds, each book in ounces (divide then convert lb -> oz) [answer + unit]"
@@ -4290,8 +4361,8 @@
    "sub": "conversion",
    "also": [],
    "weeks": [
-    "W28",
-    "W30"
+    "W25",
+    "W28"
    ],
    "other_weeks": [],
    "steps": 7,
@@ -4312,7 +4383,7 @@
    "ccss_other": [
     "5.MD.A.1"
    ],
-   "pacing_unit": "Measurement & Data (W25-W31)",
+   "pacing_unit": "Measurement & Data (W21-W28)",
    "domain_exam": "Measurement & Data test, W32",
    "exam_items": [
     "MD Q1: Complete a feet/inches conversion table (both directions: given feet or given inches) [fill table]",
@@ -4339,10 +4410,7 @@
    "strand": "measurement",
    "sub": "area_perimeter_volume",
    "also": [],
-   "weeks": [
-    "W31",
-    "W31"
-   ],
+   "weeks": null,
    "other_weeks": [],
    "steps": 1,
    "built": 1,
@@ -4353,13 +4421,13 @@
    "ccss_other": [
     "3.MD.A.2"
    ],
-   "pacing_unit": "Measurement & Data (W25-W31)",
+   "pacing_unit": "Measurement & Data (W21-W28)",
    "domain_exam": "Measurement & Data test, W32",
    "exam_items": [],
    "comes_from": [
     "G4.MD.1",
     "G4.NBT.1",
-    "G4.NBT.3",
+    "G4.OA.1",
     "G3.MD.2"
    ],
    "flows_into": [
@@ -4380,8 +4448,8 @@
     "data"
    ],
    "weeks": [
-    "W27",
-    "W30"
+    "W23",
+    "W27"
    ],
    "other_weeks": [],
    "steps": 4,
@@ -4398,9 +4466,9 @@
     "4.MD.B.4"
    ],
    "ccss_other": [],
-   "pacing_unit": "Measurement & Data (W25-W31)",
+   "pacing_unit": "Measurement & Data (W21-W28)",
    "domain_exam": "Measurement & Data test, W32",
-   "test_with": "G4.MD.3",
+   "test_with": "G4.MD.1",
    "exam_items": [
     "MD Q5: Read a line plot in eighths (0/8-8/8): total laps of all who ran 6/8; total of all data [fraction/mixed number]"
    ]
@@ -4417,8 +4485,8 @@
    "sub": "shape",
    "also": [],
    "weeks": [
-    "W27",
-    "W27"
+    "W24",
+    "W24"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -4430,7 +4498,7 @@
     "4.MD.C.7"
    ],
    "ccss_other": [],
-   "pacing_unit": "Measurement & Data (W25-W31)",
+   "pacing_unit": "Measurement & Data (W21-W28)",
    "domain_exam": "Measurement & Data test, W32",
    "test_with": "G4.MD.2",
    "exam_items": []
@@ -4447,17 +4515,20 @@
    "sub": "shape",
    "also": [],
    "weeks": [
-    "W20",
-    "W22"
+    "W18",
+    "W21"
    ],
    "other_weeks": [
-    "W27",
-    "W28"
+    "W23",
+    "W25"
    ],
-   "steps": 10,
+   "steps": 13,
    "built": 10,
    "step_titles": [
+    "Understand angles as turns",
+    "Identify angles",
     "Understand and use degrees",
+    "Parallel and perpendicular",
     "Lengths and angles in shapes",
     "3D shapes",
     "Classify angles",
@@ -4471,16 +4542,21 @@
    "ccss_grade": [
     "4.G.A.1",
     "4.G.A.2",
+    "4.MD.C.5",
     "4.MD.C.6",
     "4.MD.C.7"
    ],
    "ccss_other": [
     "1.G.A.1",
+    "2.G.A.1",
+    "3.G.A.1",
     "5.G.B.3"
    ],
-   "pacing_unit": "Geometry (W20-W24)",
+   "pacing_unit": "Geometry (W18-W20)",
    "domain_exam": "Geometry test, W25",
    "exam_items": [
+    "MD Q6: Draw two acute angles; draw two right angles [draw]",
+    "MD Q7: Classify an angle from its degree measure as acute, obtuse or right (89, 174, 15, 91) [write word]",
     "MD Q8: Read a protractor picture: measure angle to nearest 5 degrees [write degrees]",
     "MD Q9: Use a protractor to draw a given angle (65 degrees) [draw]",
     "MD Q10: Find unknown angle A in a diagram where adjacent angles add up to a given total (155 - 75; 70 - 30) [write degrees]",
@@ -4512,8 +4588,8 @@
    "sub": "position",
    "also": [],
    "weeks": [
-    "W24",
-    "W24"
+    "W20",
+    "W20"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -4525,7 +4601,7 @@
     "4.G.A.3"
    ],
    "ccss_other": [],
-   "pacing_unit": "Geometry (W20-W24)",
+   "pacing_unit": "Geometry (W18-W20)",
    "domain_exam": "Geometry test, W25",
    "exam_items": [
     "G Q9: Circle the figures that can have lines of symmetry [circle]",
@@ -4550,8 +4626,8 @@
    "sub": "shape",
    "also": [],
    "weeks": [
-    "W20",
-    "W20"
+    "W18",
+    "W18"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -4563,7 +4639,7 @@
     "4.G.A.1"
    ],
    "ccss_other": [],
-   "pacing_unit": "Geometry (W20-W24)",
+   "pacing_unit": "Geometry (W18-W20)",
    "domain_exam": "Geometry test, W25",
    "test_with": "G4.G.1",
    "exam_items": []
@@ -4582,8 +4658,8 @@
     "mult_div"
    ],
    "weeks": [
-    "W29",
-    "W29"
+    "W16",
+    "W16"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -4597,18 +4673,18 @@
    "ccss_other": [
     "4.OA.A.2"
    ],
-   "pacing_unit": "Operations & Algebraic Thinking (W09-W11)",
-   "domain_exam": "Operations & Algebraic Thinking test, W13",
+   "pacing_unit": "Operations & Algebraic Thinking (W26-W29)",
+   "domain_exam": "Operations & Algebraic Thinking test, W30",
    "exam_items": [
     "NF Q9: Without multiplying, choose which product is greater (3/8 x 1/2 vs 3/8 x 1/3) and explain (scaling) [choice + explanation]",
     "NF Q10: Will the product be more or less than 2 1/3? (2 1/3 x 1 1/2) - scaling by factor >1 [write more/less]"
    ],
    "comes_from": [
-    "G5.OA.2",
+    "G4.OA.3",
     "G5.NBT.2"
    ],
    "flows_into": [
-    "G5.OA.3"
+    "G5.OA.2"
    ]
   },
   {
@@ -4623,18 +4699,19 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W28",
+    "W27",
     "W30"
    ],
    "other_weeks": [],
-   "steps": 8,
-   "built": 8,
+   "steps": 9,
+   "built": 9,
    "step_titles": [
     "Solve multi-step problems",
     "Order of operations",
     "Evaluate expressions with parentheses, brackets and braces",
     "Write and interpret numerical expressions (words to expressions, expressions to words)",
     "1-step function machines",
+    "Solve one-step equations with a bar model",
     "2-step function machines",
     "Form ordered pairs from corresponding terms",
     "Generate two sequences using two different rules"
@@ -4645,10 +4722,11 @@
     "5.OA.B.3"
    ],
    "ccss_other": [
-    "4.OA.A.3"
+    "4.OA.A.3",
+    "6.EE.B.7"
    ],
-   "pacing_unit": "Operations & Algebraic Thinking (W09-W11)",
-   "domain_exam": "Operations & Algebraic Thinking test, W13",
+   "pacing_unit": "Operations & Algebraic Thinking (W26-W29)",
+   "domain_exam": "Operations & Algebraic Thinking test, W30",
    "exam_items": [
     "OA Q1: Evaluate expressions with parentheses and brackets (45/(17-8); [51-(18+14)] x 3), show steps [write value]",
     "OA Q2: Evaluate expression with braces, brackets and parentheses {6+[(23-9)/7]} x 11 [write value]",
@@ -4658,11 +4736,11 @@
     "OA Q6: Two rules table: X add 3, Y add 2 from (0,0): fill the table, write ordered pairs, plot on a coordinate grid [table + pairs + plot]"
    ],
    "comes_from": [
-    "G4.OA.3",
+    "G5.OA.1",
     "G5.NBT.2"
    ],
    "flows_into": [
-    "G5.OA.1"
+    "G5.OA.3"
    ]
   },
   {
@@ -4693,11 +4771,11 @@
     "5.OA.A.1"
    ],
    "ccss_other": [],
-   "pacing_unit": "Operations & Algebraic Thinking (W09-W11)",
-   "domain_exam": "Operations & Algebraic Thinking test, W13",
+   "pacing_unit": "Operations & Algebraic Thinking (W26-W29)",
+   "domain_exam": "Operations & Algebraic Thinking test, W30",
    "exam_items": [],
    "comes_from": [
-    "G5.OA.1",
+    "G5.OA.2",
     "G5.NBT.2"
    ],
    "flows_into": []
@@ -4717,7 +4795,9 @@
     "W01",
     "W02"
    ],
-   "other_weeks": [],
+   "other_weeks": [
+    "W29"
+   ],
    "steps": 7,
    "built": 7,
    "step_titles": [
@@ -4768,21 +4848,25 @@
    ],
    "weeks": [
     "W02",
-    "W10"
+    "W07"
    ],
-   "other_weeks": [],
-   "steps": 16,
-   "built": 15,
+   "other_weeks": [
+    "W26"
+   ],
+   "steps": 18,
+   "built": 16,
    "step_titles": [
     "Add and subtract integers",
     "Rules of divisibility",
     "Primes to 100",
+    "Multiply a 3-digit number by a 2-digit number",
     "Multiply by 10, 100 and 1,000",
     "Divide by 10, 100 and 1,000",
     "Multiply up to a 4-digit number by a 1-digit number",
     "Factors",
     "Short division",
     "Division using factors",
+    "Divide by a 2-digit number with an area model",
     "Introduction to long division",
     "Long division with remainders",
     "Solve problems with multiplication",
@@ -4813,7 +4897,7 @@
     "NBT Q8: Decimal four operations horizontal: add/subtract to hundredths, multiply 85.3 x 24.6, divide 462.96 / 7.2 [fill blank]"
    ],
    "comes_from": [
-    "G4.NBT.3",
+    "G4.OA.1",
     "G4.NBT.2",
     "G5.NBT.1"
    ],
@@ -4841,19 +4925,22 @@
    "also": [],
    "weeks": [
     "W05",
-    "W09"
+    "W08"
    ],
    "other_weeks": [
     "W35",
     "W36",
     "W37"
    ],
-   "steps": 17,
+   "steps": 20,
    "built": 17,
    "step_titles": [
     "Place value within 1",
     "Place value - integers and decimals",
+    "Order and compare any decimals with up to 3 decimal places",
     "Round decimals",
+    "Add decimals with the same number of decimal places",
+    "Subtract decimals with the same number of decimal places",
     "Add and subtract decimals",
     "Multiply by 10, 100 and 1,000",
     "Divide by 10, 100 and 1,000",
@@ -4877,7 +4964,9 @@
     "5.NBT.B.7",
     "5.OA.B.3"
    ],
-   "ccss_other": [],
+   "ccss_other": [
+    "4.NF.C.7"
+   ],
    "pacing_unit": "Number & Operations in Base Ten (W01-W09)",
    "domain_exam": "Number & Operations in Base Ten test, W09",
    "exam_items": [
@@ -4908,7 +4997,7 @@
     "place_value"
    ],
    "weeks": [
-    "W06",
+    "W05",
     "W08"
    ],
    "other_weeks": [],
@@ -4945,8 +5034,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W12",
-    "W14"
+    "W09",
+    "W11"
    ],
    "other_weeks": [],
    "steps": 9,
@@ -4970,7 +5059,7 @@
     "4.NF.A.1",
     "4.NF.A.2"
    ],
-   "pacing_unit": "Number & Operations: Fractions (W12-W17)",
+   "pacing_unit": "Number & Operations: Fractions (W09-W16)",
    "domain_exam": "Number & Operations: Fractions test, W19",
    "exam_items": [
     "NF Q1: Add fractions with unlike denominators (1/4 + 5/6 = 1 1/12) [mixed number]",
@@ -4998,8 +5087,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W14",
-    "W16"
+    "W12",
+    "W14"
    ],
    "other_weeks": [],
    "steps": 7,
@@ -5019,7 +5108,7 @@
     "5.NF.B.7"
    ],
    "ccss_other": [],
-   "pacing_unit": "Number & Operations: Fractions (W12-W17)",
+   "pacing_unit": "Number & Operations: Fractions (W09-W16)",
    "domain_exam": "Number & Operations: Fractions test, W19",
    "exam_items": [
     "NF Q7: Multiply fraction x fraction and fraction x whole number (2/3 x 4/5; 2/5 x 6) [fraction/mixed number]",
@@ -5049,23 +5138,27 @@
     "decimals"
    ],
    "weeks": [
-    "W17",
-    "W17"
+    "W15",
+    "W15"
    ],
-   "other_weeks": [],
-   "steps": 2,
-   "built": 2,
+   "other_weeks": [
+    "W30"
+   ],
+   "steps": 3,
+   "built": 3,
    "step_titles": [
     "Decimal and fraction equivalents",
-    "Fractions as division"
+    "Fractions as division",
+    "Find a percent of a number with a percent bar"
    ],
    "ccss_grade": [
     "5.NF.B.3"
    ],
    "ccss_other": [
-    "4.NF.C.6"
+    "4.NF.C.6",
+    "6.RP.A.3c"
    ],
-   "pacing_unit": "Number & Operations: Fractions (W12-W17)",
+   "pacing_unit": "Number & Operations: Fractions (W09-W16)",
    "domain_exam": "Number & Operations: Fractions test, W19",
    "exam_items": [
     "NF Q5: Convert an improper fraction to a mixed number (29/6) [mixed number]",
@@ -5089,14 +5182,17 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W14",
-    "W16"
+    "W13",
+    "W15"
    ],
-   "other_weeks": [],
-   "steps": 2,
-   "built": 2,
+   "other_weeks": [
+    "W30"
+   ],
+   "steps": 3,
+   "built": 3,
    "step_titles": [
     "Multiplication as scaling",
+    "Solve ratio problems with a ratio table",
     "Divide a whole number by a unit fraction"
    ],
    "ccss_grade": [
@@ -5107,8 +5203,10 @@
     "5.NF.B.7.B",
     "5.NF.B.7.C"
    ],
-   "ccss_other": [],
-   "pacing_unit": "Number & Operations: Fractions (W12-W17)",
+   "ccss_other": [
+    "6.RP.A.3a"
+   ],
+   "pacing_unit": "Number & Operations: Fractions (W09-W16)",
    "domain_exam": "Number & Operations: Fractions test, W19",
    "test_with": "G5.NF.2",
    "exam_items": []
@@ -5125,8 +5223,8 @@
    "sub": null,
    "also": [],
    "weeks": [
-    "W15",
-    "W15"
+    "W13",
+    "W13"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -5138,7 +5236,7 @@
     "5.NF.B.4.B"
    ],
    "ccss_other": [],
-   "pacing_unit": "Number & Operations: Fractions (W12-W17)",
+   "pacing_unit": "Number & Operations: Fractions (W09-W16)",
    "domain_exam": "Number & Operations: Fractions test, W19",
    "test_with": "G5.NF.2",
    "exam_items": []
@@ -5155,8 +5253,8 @@
    "sub": "conversion",
    "also": [],
    "weeks": [
-    "W18",
-    "W19"
+    "W16",
+    "W17"
    ],
    "other_weeks": [],
    "steps": 5,
@@ -5174,7 +5272,7 @@
    "ccss_other": [
     "4.MD.A.1"
    ],
-   "pacing_unit": "Measurement & Data (W18-W26)",
+   "pacing_unit": "Measurement & Data (W16-W22)",
    "domain_exam": "Measurement & Data test, W28",
    "exam_items": [
     "MD Q1: Convert units within a system: km -> m, m -> cm, ft -> in, miles -> feet (3 mi = 15,840 ft) [fill blank]",
@@ -5200,20 +5298,25 @@
    "sub": "area_perimeter_volume",
    "also": [],
    "weeks": [
-    "W19",
-    "W21"
+    "W17",
+    "W20"
    ],
    "other_weeks": [],
-   "steps": 5,
-   "built": 5,
+   "steps": 8,
+   "built": 7,
    "step_titles": [
     "Area and perimeter",
     "Area of a triangle (counting squares)",
     "Shapes - same area",
+    "Convert customary units of weight and capacity",
+    "Cubic centimeters",
     "Volume - counting cubes",
-    "Volume of a cuboid"
+    "Volume of a cuboid",
+    "The mean"
    ],
    "ccss_grade": [
+    "5.MD.A.1",
+    "5.MD.C.3",
     "5.MD.C.4",
     "5.MD.C.5"
    ],
@@ -5222,9 +5325,11 @@
     "3.MD.D.8",
     "4.MD.A.3"
    ],
-   "pacing_unit": "Measurement & Data (W18-W26)",
+   "pacing_unit": "Measurement & Data (W16-W22)",
    "domain_exam": "Measurement & Data test, W28",
    "exam_items": [
+    "MD Q4: Find volume by counting unit cubes in an irregular stacked-cube figure [cubic units]",
+    "MD Q5: Draw (isometric/dot) a figure with a given volume of 11 unit cubes [draw]",
     "MD Q6: Volume of a cube-built rectangular prism in cubic inches (count/multiply layers) [cubic inches]",
     "MD Q7: Given a volume (48 cubic in), give one possible set of dimensions [l x w x h]",
     "MD Q8: Volume of a labelled rectangular prism (3 cm x 6 cm x 7 cm) using formula [cm cubed]",
@@ -5248,25 +5353,18 @@
    "strand": "data",
    "sub": null,
    "also": [],
-   "weeks": [
-    "W23",
-    "W26"
-   ],
+   "weeks": null,
    "other_weeks": [],
-   "steps": 3,
-   "built": 3,
+   "steps": 1,
+   "built": 1,
    "step_titles": [
-    "Dual bar charts",
-    "The mean",
-    "Line graphs"
+    "Dual bar charts"
    ],
-   "ccss_grade": [
-    "5.G.A.2"
-   ],
+   "ccss_grade": [],
    "ccss_other": [
     "3.MD.B.3"
    ],
-   "pacing_unit": "Measurement & Data (W18-W26)",
+   "pacing_unit": "Measurement & Data (W16-W22)",
    "domain_exam": "Measurement & Data test, W28",
    "exam_items": [],
    "comes_from": [
@@ -5289,8 +5387,8 @@
     "data"
    ],
    "weeks": [
-    "W22",
-    "W23"
+    "W20",
+    "W20"
    ],
    "other_weeks": [],
    "steps": 2,
@@ -5305,7 +5403,7 @@
     "5.MD.C.5.C"
    ],
    "ccss_other": [],
-   "pacing_unit": "Measurement & Data (W18-W26)",
+   "pacing_unit": "Measurement & Data (W16-W22)",
    "domain_exam": "Measurement & Data test, W28",
    "test_with": "G5.MD.2",
    "exam_items": [
@@ -5324,8 +5422,8 @@
    "sub": "conversion",
    "also": [],
    "weeks": [
-    "W19",
-    "W19"
+    "W17",
+    "W17"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -5337,7 +5435,7 @@
     "5.MD.A.1"
    ],
    "ccss_other": [],
-   "pacing_unit": "Measurement & Data (W18-W26)",
+   "pacing_unit": "Measurement & Data (W16-W22)",
    "domain_exam": "Measurement & Data test, W28",
    "test_with": "G5.MD.2",
    "exam_items": []
@@ -5354,29 +5452,33 @@
    "sub": "shape",
    "also": [],
    "weeks": [
-    "W24",
-    "W26"
+    "W25",
+    "W25"
    ],
-   "other_weeks": [
-    "W23"
-   ],
-   "steps": 3,
-   "built": 3,
+   "other_weeks": [],
+   "steps": 5,
+   "built": 4,
    "step_titles": [
     "Measure and classify angles",
     "Calculate angles",
-    "Draw shapes accurately"
+    "Draw shapes accurately",
+    "Line graphs",
+    "Draw line graphs"
    ],
-   "ccss_grade": [],
+   "ccss_grade": [
+    "5.G.A.2"
+   ],
    "ccss_other": [
     "4.G.A.1",
     "4.MD.C.5",
     "4.MD.C.6",
     "4.MD.C.7"
    ],
-   "pacing_unit": "Geometry (W26-W28)",
+   "pacing_unit": "Geometry (W23-W26)",
    "domain_exam": "Geometry test, W30",
-   "exam_items": [],
+   "exam_items": [
+    "G Q2: Graph real-world data from a table (day vs miles run) on a coordinate grid and give the graph axis titles [axis titles + 10 points]"
+   ],
    "comes_from": [
     "G4.G.1"
    ],
@@ -5394,25 +5496,26 @@
    "sub": "position",
    "also": [],
    "weeks": [
-    "W37",
-    "W37"
+    "W23",
+    "W24"
    ],
    "other_weeks": [],
-   "steps": 1,
+   "steps": 3,
    "built": 1,
    "step_titles": [
-    "The first quadrant"
+    "Read and plot coordinates",
+    "The first quadrant",
+    "Problem solving with coordinates"
    ],
    "ccss_grade": [
     "5.G.A.1",
     "5.G.A.2"
    ],
    "ccss_other": [],
-   "pacing_unit": "Geometry (W26-W28)",
+   "pacing_unit": "Geometry (W23-W26)",
    "domain_exam": "Geometry test, W30",
    "exam_items": [
-    "G Q1: Label the x-axis, y-axis and origin of a blank grid, number the axes in ones, give origin coordinates, plot and label 8 points incl. points on an axis (0,5) [labels + plotted points]",
-    "G Q2: Graph real-world data from a table (day vs miles run) on a coordinate grid and give the graph axis titles [axis titles + 10 points]"
+    "G Q1: Label the x-axis, y-axis and origin of a blank grid, number the axes in ones, give origin coordinates, plot and label 8 points incl. points on an axis (0,5) [labels + plotted points]"
    ],
    "comes_from": [
     "G4.G.2"
@@ -5431,8 +5534,8 @@
    "sub": "shape",
    "also": [],
    "weeks": [
-    "W27",
-    "W27"
+    "W26",
+    "W26"
    ],
    "other_weeks": [],
    "steps": 1,
@@ -5445,7 +5548,7 @@
     "5.G.B.4"
    ],
    "ccss_other": [],
-   "pacing_unit": "Geometry (W26-W28)",
+   "pacing_unit": "Geometry (W23-W26)",
    "domain_exam": "Geometry test, W30",
    "test_with": "G5.G.1",
    "exam_items": [

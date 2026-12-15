@@ -22,6 +22,7 @@ import re
 from . import addsub_grade_k_pics as KP
 from . import geometry as base
 from . import geometry_draw as GD
+from . import muldiv_pics as MP
 
 SKILLS = {
     'k_ordinal': 'a line of shapes from the front: which place is the shape in (1st, 2nd, 3rd ...)',
@@ -34,6 +35,7 @@ SKILLS = {
     'k_turn': 'a start arrow and an end arrow: circle the turn (quarter, half, full)',
     'k_sort2d': 'a group of one kind of 2D shape: circle the label for the group',
     'k_sort3d': 'three 3D shapes: circle the odd one out',
+    'k_equalparts': 'equal parts: circle the shape with equal parts (the same size), or 2 groups: equal or not equal',
 }
 READ = 'The instructional assistant reads the question aloud and points to the picture.'
 ORD = ['1st', '2nd', '3rd', '4th', '5th']
@@ -42,7 +44,7 @@ FLAT = ['circle', 'triangle', 'square', 'star', 'heart']
 
 def skill_of(title, grade):
     t = title.lower()
-    for k, v in [('sort 2d', 'k_sort2d'), ('sort 2-d', 'k_sort2d'), ('sort 3', 'k_sort3d'), ('ordinal', 'k_ordinal'), ('compose', 'k_compose'), ('forwards', 'k_fwdback'), ('left and right', 'k_leftright'),
+    for k, v in [('equal parts', 'k_equalparts'), ('sort 2d', 'k_sort2d'), ('sort 2-d', 'k_sort2d'), ('sort 3', 'k_sort3d'), ('ordinal', 'k_ordinal'), ('compose', 'k_compose'), ('forwards', 'k_fwdback'), ('left and right', 'k_leftright'),
                  ('pattern', 'k_pattern'), ('build and draw', 'k_build'), ('above', 'k_rel'), ('turn', 'k_turn'),
                  ('3d', 'name3d'), ('3-d', 'name3d'), ('2d', 'name2d'), ('2-d', 'name2d')]:
         if k in t: return v
@@ -310,6 +312,63 @@ def sort3d(level, rng):
               steps=[S('Name each shape.', ', '.join(ks)), S('Two are the same.', same), S(f'The {odd} is the odd one out.', odd)])
 
 
+# ---------------------------------------------------------------- equal parts (the K lesson before the half lessons)
+EQ_KIND = {'rect': 'rectangle', 'square': 'square', 'circle': 'circle'}
+
+
+def _plates(o):
+    return [len(re.findall(r'data-obj="', p)) for p in re.split(r'data-grp="', o)[1:]]
+
+
+def equalparts(level, rng):
+    """the lesson's two ideas: equal parts are the same size (a shape cut on a line), equal groups have the same number
+    (2 plates). The word "half" is never used: that is the next lesson."""
+    s = level == 'Support'
+    if rng.random() < .5:
+        kind = rng.choice(['rect', 'square', 'circle'])
+        W, H = (150, 100) if kind == 'rect' else (110, 110)
+        four = not s and kind != 'circle' and rng.random() < .4
+        d = 4 if four else 2
+        opts = [KP.cut_shape(kind, d, 0, True, W, H), KP.cut_shape(kind, d, 0, False, W, H)]
+        if not s: opts.append(KP.cut_shape(kind, 2, 0, True, W, H) if four else KP.cut_shape(kind, 4, 0, False, W, H))   # Core: 3 to choose from
+        order = list(range(len(opts))); rng.shuffle(order)
+        opts, right = [opts[i] for i in order], order.index(0)
+        name = EQ_KIND[kind]
+        it = mk('k_equalparts', level, f'Circle the {name} with 4 equal parts.' if four else 'Circle the shape with equal parts.', circle(opts, right),
+                read=(f'Look at each {name}. Circle the one with 4 equal parts: 4 parts the same size.' if four else
+                      'Look at the parts of each shape. Circle the shape with equal parts: parts the same size.'),
+                mistakes=('Picked 4 parts that are not the same size, or the shape with 2 parts: count the parts, then check the size.' if four else
+                          'Picked a shape with parts that are not the same size: look at the size of each part.'),
+                say='Equal parts are the same size. Is one part bigger?',
+                stuck='Cut a paper shape on its line. Lay one part on the other. Do they match?',
+                ell='Say "equal: the same size". Point to each part. Student says "equal" or "not equal".',
+                tier2='Fold and cut paper shapes. Lay the parts on top of each other.',
+                calc=dict(v='eqshape', d=d),
+                steps=[S('Look at the parts of each shape.'), S('Are the parts the same size?', 'same size = equal'), S('Circle the shape with equal parts.')])
+        it['min_h_mm'] = 26 if s else 30
+        return it
+    thing = rng.choice(['apple', 'cookie', 'star'])
+    a = rng.randint(1, 3) if s else rng.randint(2, 5)
+    b_ = a if rng.random() < .5 else a + rng.choice([-1, 1, 2] if a > 1 else [1, 2])
+    pair = [a, b_]; rng.shuffle(pair)
+    eq = pair[0] == pair[1]
+    pic = MP.groups(pair, thing, s=40, cell=(2, max(1, -(-max(pair) // 2))))
+    opts = ['equal', 'not equal']
+    many = KP.NOUN[thing][1]
+    it = mk('k_equalparts', level, 'Are the groups equal?', circle(opts, 0 if eq else 1), pic,
+            read=f'Count the {many} on each plate. Are the groups equal or not equal?',
+            mistakes='Counted all the ' + many + ', not each plate. Equal groups have the same number.',
+            say='Count each plate. Is it the same number?',
+            stuck='Put real counters on 2 plates. Count each plate.',
+            ell='Say "equal: the same number". Count each plate with the student.',
+            tier2='Share real counters onto 2 paper plates, then count each plate.',
+            calc=dict(v='eqgroups'),
+            steps=[S('Count each plate.', f'{pair[0]} and {pair[1]}'), S('The same number?', 'yes' if eq else 'no'),
+                   S('The groups are equal.' if eq else 'The groups are not equal.', opts[0 if eq else 1])])
+    it['min_h_mm'] = 24
+    return it
+
+
 def _mix(it, rng):
     """the base's Support turn has its right arrow always in the middle: put the choices in a random order."""
     a = it['answer']
@@ -319,7 +378,7 @@ def _mix(it, rng):
 
 
 MAKERS = {'k_ordinal': ordinal, 'k_compose': compose, 'k_fwdback': fwdback, 'k_leftright': leftright, 'k_pattern': pattern,
-          'k_build': build, 'k_rel': rel, 'k_turn': turn, 'k_sort2d': sort2d, 'k_sort3d': sort3d,
+          'k_build': build, 'k_rel': rel, 'k_turn': turn, 'k_sort2d': sort2d, 'k_sort3d': sort3d, 'k_equalparts': equalparts,
           'rel': lambda l, r: base.rel('K', l, r), 'turnsize': lambda l, r: _mix(base.turnsize('K', l, r), r),
           'name2d': lambda l, r: base.name2d('K', l, r), 'name3d': lambda l, r: base.name3d('K', l, r)}
 
@@ -383,4 +442,12 @@ def solve(it):
         odd = [i for i, k in enumerate(ks) if ks.count(k) == 1]
         if len(odd) != 1: raise ValueError('odd')
         return odd[0]
+    if v == 'eqshape':
+        good = [i for i, o in enumerate(a['options']) if len(KP.parts_of(o)) == c['d'] and KP.equal_parts(KP.parts_of(o))]
+        if len(good) != 1: raise ValueError(f'{len(good)} shapes have {c["d"]} equal parts')
+        return good[0]
+    if v == 'eqgroups':
+        g = _plates(pic)
+        if len(g) != 2: raise ValueError('not 2 plates')
+        return a['options'].index('equal' if g[0] == g[1] else 'not equal')
     raise KeyError(v)

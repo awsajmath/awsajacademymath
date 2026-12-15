@@ -1,0 +1,23 @@
+{
+ "slug": "pk-use-3-d-shapes-for-tasks",
+ "scripts": {
+  "387de7e2e1": "I count / the fingers *up*. | 1, 2, 3. / [3] fingers.",
+  "935210c2f0": "At *night* / the sky is dark. | I circle / [the picture on the right].",
+  "4f97b4e459": "I match / *1 to 1*. / Some are left over. | I circle / [the group of 9].",
+  "15997972e1": "A *cylinder* / has 2 round flat faces. | I circle / [the cylinder].",
+  "c15c8b9f6f": "A *cone* / has a point. | I circle / [the cone].",
+  "eb21d68812": "*Flat* faces / do not bend. | I circle / [the cuboid].",
+  "f6198dac96": "A *curved* surface rolls. / *Flat* faces stack. | It stacks. / It has [flat faces].",
+  "3d1e4913d0": "A *curved* surface / can roll. | All these shapes / have [curved surfaces].",
+  "ffdb2ca951": "*Flat* faces / do not roll. | All these shapes / have [flat faces].",
+  "9a6aeeab18": "A *curved* surface / rolls. | The [sphere] rolls. / The [cube] stays.",
+  "030abd5ee7": "A *curved* surface / does not stack. | [No]. / The sphere / [rolls off].",
+  "b99b1b4cbb": "The bottom needs / a *flat* top and bottom. | I choose / the [cuboid].",
+  "4b54ea1937": "A cone sits / on its *flat face*. | I choose / the [cone].",
+  "7919bcbea9": "A *curved* surface / rolls. | I circle / the [cylinder].",
+  "e082a7b0a4": "A sphere is / *curved all over*. | I circle / the [sphere].",
+  "a7515b6e2d": "*Curved* rolls. / *Flat* stacks. | The sphere [rolls]. / The cube and cuboid / [stack].",
+  "d3b7f37590": "*Flat* faces / stack. | I chose the [cube]. / It has / [flat faces].",
+  "2acdf1a3ed": "*Flat* faces / go at the bottom. | I draw / [cubes] / and [cuboids]."
+ }
+}

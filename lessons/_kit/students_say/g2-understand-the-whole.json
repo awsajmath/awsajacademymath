@@ -1,0 +1,31 @@
+{
+ "slug": "g2-understand-the-whole",
+ "scripts": {
+  "3108b4b1f5": "10 ones make *1 ten*. / I count in 10s. | 7 tens = [70].",
+  "2376e46eca": "Not enough ones: / I *exchange* 1 ten / for 10 ones. | 13 − 5 = [8]. / 70 − 30 = [40]. / 83 − 35 = [48].",
+  "acf1de31b4": "I start with the *greatest* coin. / Then I count on. | 50, 75, [85]. / There are [85] dirhams.",
+  "80e96ae854": "A *pentagon* has / 5 straight sides. | A pentagon has [5] sides.",
+  "79054d282a": "Halves, thirds, fourths / need *equal parts*. | The parts are [not] equal. / I say [No].",
+  "e21ac8a8a4": "I count the *parts*, / not the lines. | The bar has [4] equal parts.",
+  "0bd51b1604": "1 of 2 equal parts / is *1 half*. | It is [a half].",
+  "6d315b522d": "Halves, thirds, fourths / need *equal parts*. | The parts are [not] equal. / I say [No].",
+  "3d443aa7fd": "All the parts shaded / is *1 whole*. | [4] fourths make 1 whole.",
+  "fdd999499f": "All the parts shaded / is *1 whole*. | [3] thirds = [1] whole.",
+  "fbadf09058": "*4 fourths* make 1 whole. / 1 is shaded. | I shade [3] more. / 1 fourth and [3] fourths / make 1 whole.",
+  "9040bb89f8": "It is *1 whole* / when all the parts / are there. | I circle [2 halves], / [4 fourths] and [3 thirds].",
+  "4906c38d7e": "*4 fourths* make 1 whole. / 2 are shaded. | I shade [2] more. / 2 fourths and [2] fourths / make 1 whole.",
+  "ae74dc11bc": "The whole is *3 thirds*. / 1 third is shaded. | [2] thirds are / not shaded.",
+  "c44b5c77ec": "Same size squares, / 4 *equal parts* each. | Each shows [1 fourth]. / It is [true].",
+  "433cd8a9ec": "The whole is *2 halves*. / Ali eats 1 half. | [1 half] is left.",
+  "d02722d0b1": "All the parts shaded / is *1 whole*. | [2] halves = [1] whole.",
+  "6e971de841": "*3 thirds* make 1 whole. / 1 is shaded. | I shade [2] more. / 1 third and [2] thirds / make 1 whole.",
+  "d0ece30d97": "*4 fourths* make 1 whole. / *2 halves* make 1 whole. | 3 fourths and [1] fourth. / 1 half and [1] half.",
+  "c3ca0cfb29": "The whole is *3 thirds*. / 1 third has olives. | [2] thirds have / no olives.",
+  "f60ab2ec4f": "All the parts shaded / is *1 whole*. | [3] thirds = 1 whole.",
+  "cf61f20cd2": "*2 halves* make 1 whole. / 1 half is shaded. | [1 half] more / makes 1 whole.",
+  "198b5b3ea1": "It is *1 whole* / when all the parts / are there. | I circle [3 thirds], / [2 halves] and [4 fourths].",
+  "2194d66130": "All the equal parts / make *1 whole*. | [4] fourths make 1 whole. / [3] thirds make 1 whole.",
+  "eb52fa01a4": "More equal parts means / *smaller parts*. | 1 fourth and 1 third / are [not] the same. / It is [false].",
+  "4ccf9bb417": "*4 fourths* / make 1 whole. | 4 fourths = [1] whole. / Tiny is [not] right. / I circle [No]."
+ }
+}

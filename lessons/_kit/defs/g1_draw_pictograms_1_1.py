@@ -176,11 +176,11 @@ attach(L, {
           "Frame: “No. Sam needs 7 circles.”", "Count with a finger.", "Circling Yes. Response: “Count the circles.”",
           tell="“Count every circle.”", tools=[CT(7)]),
         N("In this problem we read a clue.", "★★★ 1 fewer than 4 is 3: draw 3 stars.", ["Sunflowers: 4.", "1 fewer: 3.", "Draw 3 stars."],
-          "Frame: “1 fewer than 4 is 3.”", "4 counters; take 1 away.", "Drawing 5 (1 more). Response: “Fewer means take away.”",
+          "Frame: “1 fewer than 4 is 3.”", "4 counters; take 1 away.", "Drawing 5 (1 more). Response: “Compare: find the gap.”",
           tell="“Fewer means less.”", reveals="Uses a clue to draw. Skip if overloaded.", tools=[CT(4)]),
         N("In this problem we find the total.", "★★★ Add the 3 rows: 4 + 3 + 5 = 12.", ["Count each row: 4, 3, 5.", "4 + 3 = 7.", "7 + 5 = 12."],
           "Frame: “There are 12 flowers in total.”", "Number track: jump each number.", "Adding only 2 rows. Response: “In total: every row.”",
-          tell="“In total means add every row.”", reveals="Totals a pictogram. Skip if overloaded.",
+          tell="“Put together: add every row.”", reveals="Totals a pictogram. Skip if overloaded.",
           tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 3, 5], "answer": 12}]),
     ],
     "exit": [

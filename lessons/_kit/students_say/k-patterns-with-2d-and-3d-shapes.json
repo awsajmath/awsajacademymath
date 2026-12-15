@@ -1,0 +1,29 @@
+{
+ "slug": "k-patterns-with-2d-and-3d-shapes",
+ "scripts": {
+  "100484f33a": "The *last number* / tells how many. | There are [7] balls.",
+  "632469c402": "Line up the ends. / The pencil that goes *further* / is longer. | Pencil [A] / is longer.",
+  "ffa6e6afd6": "I start at 7 / and *count on* 2. | 8, 9. / 7 + 2 = [9].",
+  "f3472efee0": "A *sphere* is round / all over, like a ball. | I circle [the sphere].",
+  "14b2226359": "A *3D shape* is solid. / A 2D shape is flat. | [B] is 3D. / It is a [pyramid].",
+  "3fa640868e": "A *cube* has / 6 square faces. | It is a [cube].",
+  "bc36e0a1e0": "Up, down / *repeats*. | Up, down, up, down, / [up].",
+  "d8e8e68e3a": "A *pattern* has a part / that repeats. | Pattern means / [shapes in an order].",
+  "3d9c64d682": "Square, triangle / *repeats*. | After triangle / comes [square].",
+  "a1e19f928a": "Cube, pyramid, sphere / *repeats*. | Next comes [pyramid], [sphere]. / I pick [A].",
+  "dfd8c698b3": "Cylinder, cone / *repeats*. | Next comes [cone].",
+  "b1b29e4331": "Circle, circle, square / *repeats*. | Next comes [circle].",
+  "281a32381f": "A pattern repeats / in the *same order*. | The order [changed]. / I circle [No].",
+  "1f46533dfe": "Rectangle, square, triangle / *repeats*. | Rectangle, square, triangle, / [rectangle], [square], [triangle].",
+  "8e0a5071ad": "Blue, yellow / *repeats*. | Next comes [blue], / then [yellow].",
+  "b8941b5940": "Rectangle, square / *repeats*. | Next comes [square].",
+  "3d0a7e85f4": "Triangle, square / *repeats*. | Next comes [square]. / I circle [B].",
+  "338cc79e9c": "Triangle, circle / *repeats*. | The gap is [triangle], [circle]. / I circle [A].",
+  "b3360c39e5": "Circle, circle, square / *repeats*. | Next comes [circle], [circle].",
+  "cdefb82c1e": "Cube, cylinder / *repeats*. | Next comes [cylinder].",
+  "6614f0f623": "Circle, circle, square / *repeats*. | I draw it [2] times: / [6] shapes.",
+  "8dd7128bd1": "A pattern repeats / in the *same order*. | Square, square / [breaks] the pattern. / I circle [No].",
+  "d919ea117f": "I pick 2 shapes. / I *repeat* them / in the same order. | [Circle, square], / [circle, square].",
+  "2940eeb598": "The *repeating part* / comes again and again. | [Square, triangle] / repeats."
+ }
+}

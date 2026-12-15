@@ -1,0 +1,22 @@
+{
+ "slug": "pk-find-a-balance",
+ "scripts": {
+  "144ba10ed7": "Touch each dot / *once*. | 1, 2, 3, 4, [5]. / [5] dots.",
+  "30d3e9679b": "*Zero* means / none. | The [empty] plate / has zero.",
+  "cdf5525354": "A *square* has 4 sides. / All the same. | I circle / the [square].",
+  "b297b4906e": "A *pattern* / goes again and again. | Apple, banana, / apple, banana, / [apple].",
+  "b84fb21451": "The *heavier* side / goes down. | The [teddy] / is heavier.",
+  "8a0e7a4a19": "Touch each cube / *once*. | 1, 2, 3, 4, [5]. / [5] cubes.",
+  "cb11d2928b": "*Balanced* means / level. | The scale is balanced / when the line / is [level].",
+  "ea6768ef9e": "Add cubes / until it is *level*. | 1, 2, [3]. / The apple / is [3] cubes.",
+  "df590e171e": "A *tipped* scale / is not balanced. | The [second] scale / is balanced.",
+  "fb7ac32b83": "A *light* thing / needs few cubes. | The strawberry / is [1] cube.",
+  "b45a2f0958": "*Heavier* things / need more cubes. | 1, 2, 3, 4, [5]. / The ball / is [5] cubes.",
+  "bb1f38bb4e": "Big is not / always *heavier*. | The [shell] / needs more cubes. / It is [heavier].",
+  "ee3fa24cb5": "It is level. / *Count* the cubes. | 1, [2]. / The pear / is [2] cubes.",
+  "6a82b92a32": "*Balanced* means / level. | The [bottom] scale / is balanced.",
+  "5a6dac3327": "It is level. / *Count* the cubes. | 1, 2, 3, [4]. / The teddy / is [4] cubes.",
+  "4c075c21e9": "*More* cubes / means heavier. | Apple 3, ball 5. / The [ball] / is heavier.",
+  "92a0b17b1b": "It is level. / *Count* the cubes. | 1, 2, [3]. / The plum / is [3] cubes."
+ }
+}

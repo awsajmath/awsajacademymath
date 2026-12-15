@@ -36,7 +36,7 @@ L = dict(
     wrm="WRM Year 1 · Spring Block 1 · Step 6",
     prereq=[
         dict(q=wq("How many in a full ten frame?", tf1(10, cell=44), "{B}"), a="10", slide="How many counters fill a ten frame?"),
-        dict(q=f'What comes next?<p class="big">16, 17, 18,</p><p class="big">{SBOX}</p>', a="19", slide="16, 17, 18, ___"),
+        dict(q=f'What comes next?<p class="big">16, 17, 18, {SBOX}</p>', a="19", slide="16, 17, 18, ___"),
         dict(q=wq("Write the number.", teen_v(14, cell=40), "{B}"), a="14", slide="1 full ten and 4 ones. Write the number."),
     ],
     intro=dict(
@@ -94,7 +94,7 @@ L["guide"] = guide(
     model="Two full ten frames; 2 ten rods beside 20 single cubes; a bead string to 20.",
     avoid="The number line to 20 and 1 more / 1 less (later steps).",
     strands=["counting (fluency)", "shape (last term)", "fractions (last week)", "subtraction (last month)"],
-    checks=["A full ten frame: 10.", "16, 17, 18, 19.", "1 ten and 4 ones: 14."],
+    checks=["A full ten frame: 10.", "1 ten and 4 ones: 14.", "16, 17, 18, 19."],
     gate="if “a full ten frame is 10” is not secure, fill one frame together and count to 10 before 20.",
     vocab=[("ten", "1 full ten frame"), ("ones", "single counters"), ("twenty", "2 full tens")],
     words=["“19 and 1 more: now both frames are full.”", "“How many tens are in 20? How many ones?”",
@@ -425,3 +425,6 @@ fill_teacher(L, {
     "exit": [("“Read it yourself. How many tens? How many ones?”", _Z), ("“Read it yourself. Are both frames full?”", _F)],
 })
 for _p in L["youdo"][3:]: _p["extra"] = True       # the main sheet's You Do: the 3 ★ "How many tens?" problems
+# M13 (option B): "16, 17, 18, [box]" stays on one line, so on the K sheet it takes a whole row; as the last check it shares
+# no row with a later one (checks 5 and 6 share a row, 7 has its own), so page 1 keeps its height
+move(L, "prereq", 1, 2)        # (checks= above lists them in this order too)

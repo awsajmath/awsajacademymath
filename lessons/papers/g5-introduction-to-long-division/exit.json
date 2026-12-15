@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Introduction to long division",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Introduction_to_long_division-exit-1",
+   "n": 1,
+   "prompt": "Divide 714 ÷ 42. Use long division.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Divide 714 ÷ 42. Use long division.\" Point to the picture.",
+   "ccss": "5.NBT.B.6",
+   "source_lesson": {
+    "title": "Introduction to long division",
+    "url": "lessons/g5-introduction-to-long-division/",
+    "problem": "Exit 1"
+   },
+   "answer": "17",
+   "answer_full": "17",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 268 320\" width=\"268\" height=\"320\"><rect data-cell=\"0\" x=\"4\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"56\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"108\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"160\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"212\" y=\"4\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"4\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"56\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"108\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"160\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"212\" y=\"56\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"4\" y=\"108\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"56\" y=\"108\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"108\" y=\"108\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"160\" y=\"108\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"212\" y=\"108\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"4\" y=\"160\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"56\" y=\"160\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"108\" y=\"160\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"160\" y=\"160\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"212\" y=\"160\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"4\" y=\"212\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"56\" y=\"212\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"108\" y=\"212\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"160\" y=\"212\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"212\" y=\"212\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"4\" y=\"264\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"56\" y=\"264\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"108\" y=\"264\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"160\" y=\"264\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><rect data-cell=\"0\" x=\"212\" y=\"264\" width=\"52\" height=\"52\" fill=\"white\" stroke=\"#b9d3ea\" stroke-width=\"1.5\"/><text x=\"30.0\" y=\"93.2\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text><text x=\"82.0\" y=\"93.2\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">2</text><path d=\"M 108 105 Q 117 82.0 108 56 L 266 56\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.6\"/><text x=\"134.0\" y=\"93.2\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">7</text><text x=\"186.0\" y=\"93.2\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">1</text><text x=\"238.0\" y=\"93.2\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">4</text></svg>",
+   "inline_answer": true,
+   "teacher": {
+    "introduce": "In this problem we divide 714 by 42.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Introduction_to_long_division-exit-2",
+   "n": 2,
+   "prompt": "6,120 ÷ 17 = 360. Find the missing number. 6,480 ÷ ___ = 360.",
+   "kind": "number",
+   "answer_line": "___",
+   "read_aloud": "Say: \"6,120 ÷ 17 = 360. Find the missing number. 6,480 ÷ ___ = 360.\"",
+   "ccss": "5.NBT.B.6",
+   "source_lesson": {
+    "title": "Introduction to long division",
+    "url": "lessons/g5-introduction-to-long-division/",
+    "problem": "Exit 2"
+   },
+   "answer": "18 (360 × 18 = 6,480)",
+   "answer_full": "18 (360 × 18 = 6,480)",
+   "work": "<p class=\"frame\"><span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we reason from a known division.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

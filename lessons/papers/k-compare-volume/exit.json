@@ -57,12 +57,12 @@
    "answer": "water halfway up",
    "answer_full": "water halfway up",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 132 186\" width=\"132\" height=\"186\"><path d=\"M10,10 L10,178.0 L118.0,178.0 L118.0,10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3.4\"/></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we draw half full.",
     "ell": "Read the words aloud.",
     "tier2": "Read aloud."
-   },
-   "inline_answer": true
+   }
   }
  ]
 }

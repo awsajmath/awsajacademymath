@@ -1,0 +1,72 @@
+{
+ "strand": "statistics-data",
+ "about": "The timetable types' rules for G4_Read_and_interpret_timetables (its lesson sits in the statistics-data strand): the same types and picture check as timetable_rules.part.json (strand measurement), with the Read lesson's own questions.",
+ "rules": [
+  {
+   "type": "tt_read",
+   "grades": "G4",
+   "pattern": "^The \\d\\d:\\d\\d (?:bus|train) leaves (?:the )?[A-Za-z][\\w ]+\\. (?:Write the time it arrives at|Circle the time it is at) (?:the )?[A-Z][\\w ]+\\. \\|",
+   "note": "The 12:30 bus leaves the bus station. Write the time it arrives at the Pool. | (or Circle the time it is at the Market. a) ... d))"
+  },
+  {
+   "type": "tt_read",
+   "grades": "G4",
+   "pattern": "^[A-Z]\\w+ is at (?:the )?[A-Z][\\w ]+\\. (?:He|She) gets on the \\d\\d:\\d\\d (?:bus|train)\\. Write the time it arrives at (?:the )?[A-Z][\\w ]+\\. \\|",
+   "note": "Omar is at Souq Road. He gets on the 10:01 train. Write the time it arrives at the Museum."
+  },
+  {
+   "type": "tt_read",
+   "grades": "G4",
+   "pattern": "^[A-Z]\\w+ must be at (?:the )?[A-Z][\\w ]+ by \\d\\d:\\d\\d\\. (?:She|He) waits at (?:the )?[A-Z][\\w ]+\\. Find the latest (?:bus|train) (?:she|he) can take\\. \\|",
+   "note": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take. | The bus at"
+  },
+  {
+   "type": "tt_long",
+   "grades": "G4",
+   "pattern": "^Find how long the \\d\\d:\\d\\d (?:bus|train) takes from (?:the )?[A-Z][\\w ]+ to (?:the )?[A-Z][\\w ]+\\. \\|",
+   "note": "Find how long the 07:20 bus takes from Palm Street to School. | minutes (a table; the same words with a time line go to tt_line)"
+  },
+  {
+   "type": "tt_long",
+   "grades": "G4",
+   "pattern": "^The \\d\\d:\\d\\d (?:bus|train) is at (?:the )?[A-Z][\\w ]+ at \\d\\d:\\d\\d\\. Find how long the trip from (?:the )?[A-Z][\\w ]+ to (?:the )?[A-Z][\\w ]+ takes\\. \\|",
+   "note": "The 09:30 train is at the Park at 10:22. Find how long the trip from the Park to City Center takes. | minutes"
+  },
+  {
+   "type": "tt_long",
+   "grades": "G4",
+   "pattern": "^[A-Z]\\w+ takes the \\d\\d:\\d\\d (?:bus|train) from (?:the )?[A-Z][\\w ]+ to (?:the )?[A-Z][\\w ]+\\. Find how long the trip takes\\. \\|",
+   "note": "Ali takes the 09:10 train from Al Bahar to City Center. Find how long the trip takes. | hour minutes"
+  },
+  {
+   "type": "tt_line",
+   "grades": "G4",
+   "pattern": "^The \\d\\d:\\d\\d (?:bus|train) leaves (?:the )?[A-Z][\\w ]+\\. Find how long the trip to (?:the )?[A-Z][\\w ]+ takes\\. \\|",
+   "note": "The 08:10 train leaves Al Bahar. Find how long the trip to the Museum takes. | hour minutes (a time line with boxes)"
+  },
+  {
+   "type": "tt_read",
+   "grades": "G4",
+   "pattern": "^[A-Z]\\w+ is at (?:the )?[A-Z][\\w ]+ at \\d\\d:\\d\\d\\. 1\\. Find the next (?:bus|train)\\. 2\\. (?:Find when it gets to|Write the time it arrives at) (?:the )?[A-Z][\\w ]+\\. \\|",
+   "note": "Huda is at the Health center at 13:55. 1. Find the next bus. 2. Write the time it arrives at the Library."
+  },
+  {
+   "type": "tt_line",
+   "grades": "G4",
+   "pattern": "^Find the duration from \\d\\d:\\d\\d to \\d\\d:\\d\\d\\. \\|",
+   "note": "Find the duration from 10:45 to 11:10. | The duration is minutes. (the time line: _yb63.tline)"
+  },
+  {
+   "type": "tt_line",
+   "grades": "G4",
+   "pattern": "^Find how long (?:Bus \\w|the \\d\\d:\\d\\d (?:bus|train)) takes from (?:the )?[A-Z][\\w ]+ to (?:the )?[A-Z][\\w ]+\\. \\|",
+   "note": "Find how long Bus B takes from School to the Park. (a time line, both times on it)"
+  },
+  {
+   "type": "tt_line",
+   "grades": "G4",
+   "pattern": "^A train leaves at \\d\\d:\\d\\d\\. It arrives at \\d\\d:\\d\\d\\. Find how long the (?:trip takes|journey is)\\. \\|",
+   "note": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. | The journey is h min."
+  }
+ ]
+}

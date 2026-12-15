@@ -1,0 +1,404 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "G2",
+ "slug": "quiz-path-fractions-decimals-percentages-g2",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Fractions pathway · review day",
+     "paper": "quiz-path-fractions-decimals-percentages-g2/w01.pdf",
+     "key": "quiz-path-fractions-decimals-percentages-g2/w01-key.pdf",
+     "html": "quiz-path-fractions-decimals-percentages-g2/w01.html",
+     "key_html": "quiz-path-fractions-decimals-percentages-g2/w01-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+       "id": "G2_Partition_rectangle_rows_columns_squares",
+       "title": "Partition a rectangle into rows and columns of squares"
+      },
+      {
+       "slug": "g2-understand-the-whole",
+       "id": "G2_Understand_the_whole",
+       "title": "Understand the whole"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g2 W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g2 W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g2 W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g2 W01 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g2 W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g2 W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g2 W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-fractions-decimals-percentages-g2 W01 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g2-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "Are these same-size squares? Circle.",
+       "form_prompt": "Are these same-size squares? Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes",
+       "points": 1,
+       "help": "Are these same-size squares? Circle.",
+       "read_aloud": "Are these same-size squares? Circle.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g2/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g2-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "1. Draw the lines down to make 3 columns. 2. Count the squares.",
+       "form_prompt": "1. Draw the lines down to make 3 columns. 2. Count the squares. ___ squares",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12 squares",
+       "answer_full": "12 squares (4 rows of 3)",
+       "points": 1,
+       "help": "1. Draw the lines down to make 3 columns. 2. Count the squares. How many squares?",
+       "read_aloud": "1. Draw the lines down to make 3 columns. 2. Count the squares. How many squares?",
+       "model_boxes": false,
+       "answer_line": "___ squares",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g2/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g2-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+       "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 5; 10",
+       "accept": [
+        "2; 5; 10",
+        "2, 5, 10"
+       ],
+       "paper_answer": "2 rows of 5",
+       "answer_full": "2 rows of 5 · 10 squares",
+       "points": 1,
+       "help": "Count the rows. Count the squares in one row. Count all the squares. How many rows? How many in each row?",
+       "read_aloud": "Count the rows. Count the squares in one row. Count all the squares. How many rows? How many in each row?",
+       "model_boxes": false,
+       "answer_line": "___ rows ___ in each row ___ squares",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g2/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Partition_rectangle_rows_columns_squares",
+        "title": "Partition a rectangle into rows and columns of squares",
+        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+        "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "rect_grid"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g2-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "Complete to make 1 whole.",
+       "form_prompt": "Complete to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1 and 1",
+       "answer_full": "1 and 1 (1 quarter; 1 half)",
+       "points": 1,
+       "help": "Complete to make 1 whole.",
+       "read_aloud": "Complete to make 1 whole.",
+       "model_boxes": false,
+       "answer_line": "3 quarters and ___ quarter make 1 whole. 1 half and ___ half make 1 whole.",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "slug": "g2-understand-the-whole",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g2-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "How many equal parts make 1 whole?",
+       "form_prompt": "How many equal parts make 1 whole? (a) ___ quarters = 1 whole (b) ___ thirds = 1 whole Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 3",
+       "accept": [
+        "4; 3",
+        "4, 3"
+       ],
+       "paper_answer": "3 thirds",
+       "answer_full": "4 quarters; 3 thirds",
+       "points": 1,
+       "help": "How many equal parts make 1 whole?",
+       "read_aloud": "How many equal parts make 1 whole?",
+       "model_boxes": false,
+       "answer_line": "___ quarters = 1 whole ___ thirds = 1 whole",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "slug": "g2-understand-the-whole",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-fractions-decimals-percentages-g2-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "All 3 parts are shaded. Complete.",
+       "form_prompt": "All 3 parts are shaded. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 thirds = 1 whole",
+       "answer_full": "3 thirds = 1 whole",
+       "points": 1,
+       "help": "All 3 parts are shaded. Complete.",
+       "read_aloud": "All 3 parts are shaded. Complete.",
+       "model_boxes": false,
+       "answer_line": "___ thirds = 1 whole",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-fractions-decimals-percentages-g2/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g2-understand-the-whole/",
+        "slug": "g2-understand-the-whole",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "fractions-decimals-percentages",
+ "strand_name": "Fractions, Decimals and Percentages",
+ "lessons_per_week": 3,
+ "skipped_optional": [],
+ "left_out": []
+}

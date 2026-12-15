@@ -1,0 +1,31 @@
+{
+ "slug": "g1-estimate-numbers-on-a-number-line",
+ "lines": {
+  "e76b21c8f2": "Give the fact: 6 and 4 make 10. Student says 10 − 6.",
+  "7aa7d98be7": "Point: student puts a finger on each corner as the class counts.",
+  "13800a9dc6": "Prerequisite first: show 7 o'clock. Move the long hand to 6. Say half past 7.",
+  "8b5d63f292": "Smaller: 1 ten and 6 ones first, then 2 tens and 6 ones.",
+  "b71192d1b7": "Smaller: is 1 closer to 0 or 10? Then 9.",
+  "7951b3a6c9": "Smaller: halfway between 0 and 4 first (2). Then 0 and 10.",
+  "52f258c7ab": "Say it first: class counts 10, 20 on the line. Student counts on to the arrow.",
+  "e5566c7e39": "Give the first step: 38 is between 30 and 40 is written. Student says which is closer.",
+  "f3d73d1193": "Prerequisite first: halfway between 0 and 10 is 5. Then 40 and 50.",
+  "2af06f8718": "Give the first step: between 50 and 60 is written. Student says about which number.",
+  "3e0640d147": "Choice of 2: about 72 or about 78? Point to halfway (75) first.",
+  "86b15636f2": "Prerequisite first: halfway between 20 and 30 is 25. Is the arrow past it?",
+  "b815ae10e0": "Fewer: draw 43 only. Find 40 and 50 first.",
+  "425a6b44c7": "Prerequisite first: point to 30 and 40. Then find the middle.",
+  "4292cd0bc4": "Give the first step: the arrow is between 20 and 30 is written. Ask, can it be 35?",
+  "8ccab43198": "Choice of 2: about 3 or about 8? Point to 5 first.",
+  "bb82a90a6b": "Choice of 2: about 52 or about 58? Point to halfway (55) first.",
+  "8dedb22ad3": "Choice of 2: about 83 or about 87? Point to halfway (85) first.",
+  "d93c859b63": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f457db092f": "Fewer: draw 15 only. Find 10 and 20, then the middle.",
+  "ae2c6f5f8b": "Fewer: do 38 only. Is it past the red 35?",
+  "648cae8bee": "Give the first step: between 30 and 40 is written. Student says about which number.",
+  "c9a78cb258": "Fewer: match 84 only. Then 36.",
+  "a2f992b08b": "Give the first step: the paint is between 40 and 60 is written. Student says 1 number.",
+  "892638bb98": "Fewer: check Rami only. Is the arrow just past 55?",
+  "962634a6cf": "Fewer: draw 23 only. Find 20 and 30 first."
+ }
+}

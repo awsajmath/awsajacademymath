@@ -1,0 +1,26 @@
+{
+ "slug": "pk-compare-numbers-to-10",
+ "scripts": {
+  "e7de6ad66c": "One hand / is *5* fingers. | 1, 2, 3, 4, 5. / [5] fingers.",
+  "ff9f656a78": "*Empty* means / nothing inside. | The [right] cup / is empty.",
+  "e876d2cf8b": "A circle is *round*. / No corners. | The [circle] / is round.",
+  "e11f542f69": "The *tallest* / reaches highest. | The [orange] tower / is the tallest.",
+  "8bc7c95af0": "I *match* one to one. / Left over has more. | 5 and 2. / [5] apples / is more.",
+  "f81f9f113e": "One number / for *each* counter. | 1, 2, 3, 4, 5. / 6, 7, 8, 9. / [9] counters.",
+  "a62d350e04": "I *match* / one to one. / Left over has more. | The other group / has [fewer].",
+  "9f24e47ea3": "I *match* one to one. | [2] apples / are left over. / 10 is [more] than 8.",
+  "b58adce9bd": "The domino has / 2 *parts*. | 6 and 3. / [9] dots in all.",
+  "770ca70e91": "Each fish / *matches* a duck. | [2] ducks / have no fish. / 9 is [more] than 7.",
+  "8fb5945115": "*Fewer* comes before 9. / *More* comes after 9. | 3 and 3: [fewer]. / 4 and 5: [9]. / 5 and 5: [more].",
+  "09ee8ec242": "The full frame / has *no gap*. | 10 is [more] / than 9.",
+  "4f0594c551": "Each cube is / *one vote*. | 6 and 8. / Book [B] has more. / 8 is [more] than 6.",
+  "f3e9721535": "*None* left over / means the same. | 7 and 7. / They have [the same].",
+  "91a4fbf7b8": "I *match* one to one. / Left over has more. | 9 is [more] than 6. / The [balls] have more.",
+  "5ed9490c2a": "I *match* one to one. | [3] pears / are left over. / 8 is [more] than 5.",
+  "a278a8b13c": "Left over has *more*. / None left over: *the same*. | 8 is [more] than 6. / The stars / are [the same].",
+  "b97f7fb584": "I *match* one to one. | [3] ducks / are left over. / 10 is [more] than 7.",
+  "28512ebd02": "*Fewer* has / more empty boxes. | 7 is [fewer] / than 10.",
+  "7e3464a701": "The same number / can *look different*. | 2 and 5 make [7]. / 3 and 4 make [7].",
+  "fd8dad344d": "*More* than 8 / comes after 8. | [9] or [10] dots."
+ }
+}

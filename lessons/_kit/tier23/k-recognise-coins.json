@@ -1,0 +1,25 @@
+{
+ "slug": "k-recognise-coins",
+ "lines": {
+  "b13ad6d048": "Smaller: count 3 apples first, then 7. Say one number for each apple.",
+  "6d101f1375": "Choice of 2: show only the square and a circle. Ask, which has 4 sides?",
+  "e2e889308d": "Say it first: chant 10, 20, 30 together. Then ask, 31 or 40?",
+  "943bc75208": "Prerequisite first: compare 2 tens and 5 tens with rods. Then 25 and 52.",
+  "55916f4925": "Prerequisite first: show 2 rods and 5 cubes. Say: 2 tens, 5 ones is 25. Then find 25.",
+  "4f2d1717d1": "Say it first: count in 10s to 50 together. Then ask, which card says 50?",
+  "df2dda4d29": "Act it out: show 1 cube and a rod of 10. Ask, which has more?",
+  "356b05dcb5": "Prerequisite first: teach coin and note with 1 real coin and 1 note. Then value: read the number.",
+  "3ed0c6e5ae": "Choice of 2: show only the 10 dh and 1 dh coins. Ask, which has the number 10?",
+  "19175b988b": "Fewer: count only the coins first. Then count the notes.",
+  "d5e1cb5b0f": "Choice of 2: show only the 25 dh and 5 dh coins. Ask, which says 25?",
+  "8a26d5a849": "Give the first step: cover the other coins. Student counts the 5 dh coins.",
+  "dca5201a72": "Pair it: compare 10 and 50 first. Ask, which is greater? Then add the 5 dh coin.",
+  "9719d2edee": "Choice of 2: show only the 1 dh and 10 dh coins. Ask, which says 1?",
+  "f66107b3e3": "Give the first step: cover the other coins. Student counts the 10 dh coins.",
+  "9ae0f4ba28": "Fewer: use only the first 3 coins. Ask, which say 50?",
+  "56bae0c52c": "Smaller: compare only 5 and 1 first. Ask, which is less? Then all 4 coins.",
+  "34a1a3fec4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "313771b4cd": "Act it out: feel a real coin and a paper note. Ask, round or paper? Then QR 1.",
+  "14df5239ed": "Give the first step: cover the other coin. Student counts the 25 dh coins."
+ }
+}

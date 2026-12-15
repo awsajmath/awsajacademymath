@@ -1,0 +1,30 @@
+{
+ "slug": "g2-compare-capacity-and-volume",
+ "lines": {
+  "e2dd6ebfdc": "Smaller: 2 groups of 5, then 3 groups of 5. Count in 5s each time.",
+  "2768c9ada0": "Fewer: add the ones only, 6 + 2. Then the tens, 5 + 3.",
+  "490eb1c906": "Give the first step: all 4 sides are labeled 5, 3, 5, 3. Student adds.",
+  "a15a17634b": "Choice of 2: 10 inches or 12 inches. Student counts the inches on a foot ruler.",
+  "42efdfd202": "Prerequisite first: compare 3 and 4. Then 3 hundreds and 4 hundreds.",
+  "898e32bc29": "Say it first: 1 liter is 1,000 milliliters. Student says it, then writes 1,000.",
+  "211e915b21": "Point: student points to the water line, then to the number beside it.",
+  "0293cd7a13": "Point: student points to the top mark (capacity), then to the water line (volume).",
+  "77bbe9dd81": "Fewer: find the volume only (the water line). Then the top mark.",
+  "b573016dd4": "Prerequisite first: compare 4 and 7. Then 400 mL and 700 mL.",
+  "ad3741967a": "Give the first step: 3 L = 3,000 mL is written. Student compares 3,000 and 300.",
+  "6945249567": "Prerequisite first: what is halfway between 20 and 30? Then 200 and 300.",
+  "01b4904348": "Fewer: read jug A only, then jug B. Then compare.",
+  "401810b36c": "Give the fact: 1 L = 1,000 mL is written. Ask, which is more, 500 or 1,000?",
+  "dd6dddecf9": "Give the first step: 1 L = 1,000 mL is written. Student orders 1,000, 750, 300.",
+  "d683d37308": "Point: student points to the water line, then to the number beside it.",
+  "bc0d61ec98": "Fewer: read jug A only, then jug B. Then say which is more.",
+  "6c392ce3d4": "Give the fact: half a liter is 500 mL. Student compares 500 and 600.",
+  "e8bbe76493": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "495714d1ec": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0a540cfc9d": "Prerequisite first: compare 2 and 5. Then 200 mL and 500 mL.",
+  "88cb4d2b2e": "Point: student points to the top mark, then reads it.",
+  "c06d7ece27": "Give the first step: 1 L = 1,000 mL is written. Student compares 1,000 and 900.",
+  "a956f6d5a8": "Fewer: compare 2 only: 800 mL and 1 L. Give the fact: 1 L = 1,000 mL.",
+  "c28e622511": "Fewer: do the first one only: 2 L = 2,000 mL."
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Divide by a decimal",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Divide_by_a_decimal-exit-1",
+   "n": 1,
+   "prompt": "Work out 2.4 ÷ 0.3.",
+   "kind": "text",
+   "answer_line": "___ ÷ ___\n= ___",
+   "read_aloud": "Say: \"Work out 2.4 ÷ 0.3.\"",
+   "ccss": "5.NBT.B.7",
+   "source_lesson": {
+    "title": "Divide by a decimal",
+    "url": "lessons/g5-divide-by-a-decimal/",
+    "problem": "Exit 1"
+   },
+   "answer": "24 ÷ 3 = 8",
+   "answer_full": "24 ÷ 3 = 8",
+   "work": "<p class=\"frame\"><span class=\"box\" style=\"min-width:24mm;min-height:14mm\"></span> ÷ <span class=\"box\" style=\"min-width:24mm;min-height:14mm\"></span></p><p class=\"frame\">= <span class=\"box\" style=\"min-width:24mm;min-height:14mm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 2.4 ÷ 0.3.",
+    "ell": "Read it aloud.",
+    "tier2": "Place value chart allowed. No other help."
+   }
+  },
+  {
+   "id": "G5_Divide_by_a_decimal-exit-2",
+   "n": 2,
+   "prompt": "How many 0.2s are in 0.6? Draw or explain.",
+   "kind": "number",
+   "answer_line": "0.6 ÷ 0.2 = ___",
+   "read_aloud": "Say: \"How many 0.2s are in 0.6? Draw or explain.\"",
+   "ccss": "5.NBT.B.7",
+   "source_lesson": {
+    "title": "Divide by a decimal",
+    "url": "lessons/g5-divide-by-a-decimal/",
+    "problem": "Exit 2"
+   },
+   "answer": "3 (6 tenths ÷ 2 tenths = 3)",
+   "answer_full": "3 (6 tenths ÷ 2 tenths = 3)",
+   "work": "<p class=\"frame\">0.6 ÷ 0.2 = <span class=\"box\" style=\"min-width:24mm;min-height:14mm\"></span></p><div class=\"wline\"></div>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find how many 0.2s are in 0.6.",
+    "ell": "Read it aloud. Teach “draw or explain”.",
+    "tier2": "Allow a tenths strip."
+   }
+  }
+ ]
+}

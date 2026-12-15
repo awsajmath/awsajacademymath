@@ -235,7 +235,7 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(point="Count in 4s: add 4 each time.", say="“What comes after 12? How do you know?”",
         ell="Count aloud together, pointing to each box. Frame: “___ and 4 more is ___.”",
-        tier2="Students hop a finger along the track, saying each number.",
+        tier2="Students jump a finger along the track, saying each number.",
         watch="Steps of 2 or 5 (writing 14 or 15 after 12). Response: “Check with 24: is it 4 more each time?”"),
     _gd(point="Equal groups to a × 4 fact.", say="“How many groups? How many in each group?”", student="“There are 7 groups of 4. 7 × 4 = 28.”",
         ell="Partners say the stem together, then one alone.",

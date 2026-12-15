@@ -1,0 +1,30 @@
+{
+ "slug": "g2-show-measurement-data-on-a-line-plot",
+ "lines": {
+  "b31d52feff": "Give the first step: start at 25 is written. Student counts on 10, then 5.",
+  "1673ea5fe9": "Pattern first: 10 more than 16 is 26, 10 more than 36 is 46. Then 10 more than 56.",
+  "ceb75eed1a": "Prerequisite first: double 5 is 10. Then double 9: 9 + 9.",
+  "473852952d": "Prerequisite first: 3 + 9 = 12 alone. Then add the tens and the new ten.",
+  "d884a60590": "Point: student points to the word pencil, then slides a finger across to the length.",
+  "152dca3c5e": "Say it first: count 2, 3, 4 aloud with a finger on each mark. Then ask, what is next?",
+  "07d6969959": "Smaller: count the 4s in 4, 6, 4 first (2). Then the whole list.",
+  "5c7b90be13": "Act it out: stand 3 sticky notes above a number on the floor line. Then draw the Xs.",
+  "a1bff30d16": "Point: student points to 6, then touches and counts each X above it.",
+  "235afd8655": "Fewer: plot 3 and 4 only first. Then the other 4s and 5.",
+  "3cb75c69e6": "Choice of 2: show only the tallest stack and one short stack. Ask, which has more Xs?",
+  "4785406978": "Fewer: plot 5 and 6 only first. Then the rest.",
+  "44c4e07b97": "Point: student points to 5, then touches and counts each X above it.",
+  "6f9ebb1c92": "Fewer: count 2 stacks first (1 + 2 = 3). Then count on the rest.",
+  "3ea1cb2f66": "Fewer: plot Omar only first (6). Then Sara and Ali.",
+  "2ec9a4f2a5": "Point: student points to 5, then touches and counts each X above it.",
+  "2de0150cf0": "Fewer: plot 2 and 3 only first. Then the second 3 and 4.",
+  "fe58f0d6bf": "Fewer: plot the first 3 markers only (6, 8, 7). Then the rest.",
+  "1c14272cd3": "Fewer: count above 7 only first (3). Then above 5 (1), then 3 − 1.",
+  "9054e46c23": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "16e34b76ae": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8b20b74b76": "Point: student points to 6, then touches and counts each X above it.",
+  "474481ddf9": "Choice of 2: show only the tallest stack and one short stack. Ask, which has more Xs?",
+  "0a0cfbffea": "Fewer: plot Noor and Yusuf only first. Then Fatima and Hamad.",
+  "d9958eaef6": "Prerequisite first: point to the numbers greater than 5 (6, 7, 8). Then count their Xs."
+ }
+}

@@ -335,7 +335,7 @@ def _use12(n):
 
 sup(L, {
     "prereq": [
-        S(["Hop a counter on a number line in 3s: 12, 15, 18, 21."], ["Draw jumps of 3 from 12."], "“3 more each time.”",
+        S(["Jump a counter on a number line in 3s: 12, 15, 18, 21."], ["Draw jumps of 3 from 12."], "“3 more each time.”",
           [NL(12, 21, 1, labels=[12, 15, 18, 21], jumps=[[12, 15, "+3"], [15, 18, "+3"], [18, 21, "+3"]])]),
         _g3(5), _g3(4),
     ],
@@ -343,7 +343,7 @@ sup(L, {
               ["Draw the array. Write 4 × 3, 3 × 4, 12 ÷ 3, 12 ÷ 4."], "“One array, 4 facts.”", [ARR(3, 4), MCH(3, 4)]),
             S(["Make 10 groups of 3: 30. Make 2 more groups of 3: 6.", "Put them together: 36."], ["Draw an array 3 × 12. Split it after 10 columns.", "30 + 6 = 36."],
               "“12 is 10 and 2.”", [ARR(3, 12, split=10), MCH(3, 12)])],
-    "wedo": [S(["Hop in 3s on a floor number line from 0 to 36.", "Say the missing numbers: 9, 15, 21, 24, 30, 36."], ["Draw jumps of 3. Write each number."],
+    "wedo": [S(["Jump in 3s on a floor number line from 0 to 36.", "Say the missing numbers: 9, 15, 21, 24, 30, 36."], ["Draw jumps of 3. Write each number."],
                "“3 more each time.”", [NL(0, 36, 3, labels="all", jumps=_j3(12)), MCH(3)]),
              _g3(7),
              S(["Put a counter on every 3rd square of a 1 to 30 square: 3, 6, 9 ...", "Say them as you go."], ["Shade 3, 6, 9 ... 30."], "“Skip 2, shade the 3rd.”",
@@ -351,7 +351,7 @@ sup(L, {
              S(["Count in 3s on fingers to 27: 9 fingers.", "Share 18 into 3s: 6 groups. Count in 3s to 30: 10."], ["Use a 3s number line for each one."], "“Count in 3s to find the missing number.”",
                [MCH(3), NL(0, 30, 3, labels="all")])],
     "youdo": [_g3(5),
-              S(["Hop in 3s from 0: 3, 6, 9, 12, 15, 18, 21."], ["Draw jumps of 3. Write the missing numbers."], "“3 more each time.”",
+              S(["Jump in 3s from 0: 3, 6, 9, 12, 15, 18, 21."], ["Draw jumps of 3. Write the missing numbers."], "“3 more each time.”",
                 [NL(0, 21, 3, labels="all", jumps=_j3(7)), MCH(3)]),
               S(["Make 2, 6 and 10 groups of 3.", "Count each: 6, 18, 30."], ["Draw a 3s number line. Mark 2, 6 and 10 jumps."], "“Count in 3s.”",
                 [MCH(3), NL(0, 30, 3, labels="all", marks=[6, 18, 30])]),
@@ -381,8 +381,8 @@ warm(L, [
     W("In this box we measure the pencil.", ["Put one end on 0.", "Read the number at the other end.", "7 cm."], "Start at 0, count the cm spaces.",
       "Frame: “The pencil is ___ cm long.”", "Measure a real pencil.", "Starting at 1. Response: “Line up the end with 0.”", [RUL(7, obj="pencil")],
       S(["Lay a real pencil on a ruler at 0.", "Count the cm spaces: 7."], ["Draw a ruler line. Shade 7 spaces."], "“Start at 0. Count the spaces.”", [RUL(7, obj="pencil")])),
-    W("In this box we add 25 stickers to 34.", ["34 + 25.", "Ones: 4 + 5 = 9. Tens: 3 + 2 = 5.", "59 stickers."], "Gets more means add.",
-      "Frame: “Ali has ___ stickers now.”", "Build 34 and 25 with base 10.", "Subtracting. Response: “More: add.”", [COL("+", 34, 25), PW("?", [34, 25], "stickers", answer=59)],
+    W("In this box we add 25 stickers to 34.", ["34 + 25.", "Ones: 4 + 5 = 9. Tens: 3 + 2 = 5.", "59 stickers."], "Put together: add.",
+      "Frame: “Ali has ___ stickers now.”", "Build 34 and 25 with base 10.", "Subtracting. Response: “Put together: add.”", [COL("+", 34, 25), PW("?", [34, 25], "stickers", answer=59)],
       S(["Build 34 and 25. Count the tens: 5. Count the ones: 9."], ["Draw a bar of 34 and a bar of 25 end to end. The whole is 59."], "“More stickers: add.”",
         [BUN(59), PW("?", [34, 25], "stickers", answer=59)])),
 ])

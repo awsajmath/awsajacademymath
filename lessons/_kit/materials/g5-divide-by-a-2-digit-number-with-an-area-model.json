@@ -1,0 +1,83 @@
+{
+ "slug": "g5-divide-by-a-2-digit-number-with-an-area-model",
+ "title": "Divide by a 2-digit number with an area model",
+ "grade": "G5",
+ "class_size": 10,
+ "manipulatives": [
+  "paper_to_fold",
+  "pv_counters"
+ ],
+ "materials": [
+  {
+   "id": "paper_to_fold",
+   "item": "Paper strips, squares or circles to fold and cut",
+   "amount": "3 pieces per student (33 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 3,
+   "class_total": 33,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "lesson",
+   "example": "Cut a paper rectangle and write 1,035 on it. Write 23 on its side.",
+   "sources": [
+    "I Do (slide 8)",
+    "I Do (slide 9)",
+    "I Do (slide 10)",
+    "We Do (slide 11)",
+    "We Do (slide 12)",
+    "We Do (slide 13)",
+    "We Do (slide 14)",
+    "You Do (slide 15)",
+    "... 14 more"
+   ]
+  },
+  {
+   "id": "pv_counters",
+   "item": "Place value counters (1s, 10s, 100s, 1000s, decimals)",
+   "amount": "20 counters per student (220 for the class with the teacher set)",
+   "per": "student",
+   "per_amount": 20,
+   "class_total": 220,
+   "type": "print",
+   "print_instead": null,
+   "used_in": "warm-up or check only",
+   "example": "Place value counters: 23 rows of 4 tens is too many. Do 20 rows and 3 rows on the area model.",
+   "sources": [
+    "Check 5",
+    "Check 6"
+   ]
+  }
+ ],
+ "printouts": [
+  {
+   "item": "Student sheet",
+   "file": "lessons/g5-divide-by-a-2-digit-number-with-an-area-model/sheet.pdf",
+   "amount": "1 per student"
+  },
+  {
+   "item": "Extra practice",
+   "file": "lessons/g5-divide-by-a-2-digit-number-with-an-area-model/extra.pdf",
+   "amount": "1 per student who needs it"
+  }
+ ],
+ "screen_tools": [
+  {
+   "id": "areamodel",
+   "name": "Area model (grid method)"
+  },
+  {
+   "id": "multchart",
+   "name": "Multiplication chart"
+  },
+  {
+   "id": "pvchart",
+   "name": "Place value chart (with counters / disks)"
+  },
+  {
+   "id": "column",
+   "name": "Column method (+, −, ×, ÷)"
+  }
+ ],
+ "support_line": "Multiples lists, a calculator to check multiples (not the answer), and a printed blank area model (2 and 3 parts).",
+ "problems_scanned": 28
+}

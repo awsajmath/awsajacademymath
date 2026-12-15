@@ -1,0 +1,29 @@
+{
+ "slug": "g4-draw-line-graphs",
+ "scripts": {
+  "94215dcde9": "79 needs 1 / to *make 80*. / 31 is 1 and 30. | 79 + 1 = 80. / 80 + 30 = [110].",
+  "e7a0b31a10": "1 km is 1,000 m. / Big to small: I *multiply*. | 3 × 1,000 = [3,000]. / 3 km = [3,000] m.",
+  "4415a2f18c": "I *count on* / from 125 to 180. | 5 + 50 = [55]. / 180° − 125° = [55°].",
+  "ede4f32c95": "734 is below 735. / I *round down* to 730. | 734 rounds / to [730].",
+  "85ed48b3fd": "A scale has / *equal jumps*. / I add 5 each time. | 15, [20], [25].",
+  "543606658e": "I go *across* first, / then *up*. | (3, 4) is / [3] across, [4] up.",
+  "21f6fdc18a": "I find 10 am. / I *read down*. | At 10 am / there are [51].",
+  "49a65ebe8f": "Time goes *across*. / The amount goes *up*. / I join the points. | Time goes [across], / on the [horizontal] axis.",
+  "2b4de0c7a0": "Week goes *across*. / Mass goes *up*. / Across, then up. | Week 3 is [70] kg. / Week 8 is [120] kg. / I join with a [ruler].",
+  "2b00de4502": "The greatest is 90. / Jumps of 10 / *fit* to 90. | The best scale / is [10s].",
+  "9113a23147": "Each day is *1 point*. / Day goes across. / Distance goes up. | Day 1 is [8] km. / Titles: [day] / and [distance in km].",
+  "456dc1d384": "The greatest is 75. / Jumps of 10 / *fit* to 80. | The best scale / is [10s].",
+  "db80963b36": "Each line is *10*. / 51 is 1 more than 50. | 51 is [a little above] / the 50 line. / Tiny is [not right].",
+  "bb57158b85": "Time goes *across*. / Scales go up in equal jumps. | [False]. [False]. / Join with a ruler: [true].",
+  "27afb49db6": "Week goes *across*. / Height goes *up*. / The scale is in 2s. | Week 2 is [7] cm. / Week 5 is [14] cm.",
+  "936b321f44": "Time goes *across*. | Time is on the / [horizontal] axis.",
+  "dc844fb437": "A scale has / *equal jumps* of 20. | 40, [60], [80].",
+  "7f8c00c28c": "The scale starts at *20*. / Each line is 2°. | 24, 27, 30, / 33, 35, 34. / I plot and [join] them.",
+  "0f88d2993c": "The greatest is 900. / Jumps of 100 / *fit* to 900. | The best scale / is [100s].",
+  "6c3c2556bf": "I number the axis / in *5s* first. / Then titles, plot, join. | 0, [5], [10] up to [50]. / The line goes [down].",
+  "173cc1bcd2": "The greatest is 12. / Jumps of 1 / *fit* to 12. | The best scale / is [1s].",
+  "01ad7ddbdc": "I go *across* first, / then *up*. | (1, [3]), (2, [5]), / (3, [4]), (4, [8]).",
+  "836ef5067e": "A scale has / *equal jumps*. / 20 to 40 skips one. | Ali missed [30]. / The jumps are [10s].",
+  "21d1ac5fe3": "I *take away* 10 / each hour. | [40], [30], [20] liters. / 50 ÷ 10 = [5]. / Empty at hour [5]."
+ }
+}

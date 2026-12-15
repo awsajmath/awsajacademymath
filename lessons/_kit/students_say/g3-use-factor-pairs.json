@@ -1,0 +1,30 @@
+{
+ "slug": "g3-use-factor-pairs",
+ "scripts": {
+  "233af6dca2": "9 is 1 less than 10. / 4 × 10 = 40, / take away 4. | 4 × 9 = [36].",
+  "260e7a7dab": "A *factor pair* / multiplies to make / the number. | [3] × [4] = 12. / Or 2 × 6.",
+  "d749eb120b": "I multiply 2 numbers / at a time, / in *any order*. | 2 × 3 = [6]. / 6 × 4 = [24].",
+  "3aaf4f38aa": "14 ones is / 1 ten, 4 ones. / I *exchange* 10 ones. | 6 + 8 = [14]. / 4 + 3 + 1 = [8]. / 46 + 38 = [84].",
+  "e91cb27bc5": "A *factor pair* / multiplies to make / the number. | 18 = [2] × [9]. / Or 3 × 6.",
+  "52b9422285": "7 rows of 2 / is the same as / 2 rows of 7. | 7 × 2 = 2 × [7].",
+  "1dd84a8494": "*Multiply* is equal groups. / 3 groups of 9. | 9, 18, 27. / 9 × 3 = [27].",
+  "b37bb7c9a8": "I *split* 6 / into 3 × 2. / Same counters, same total. | 7 × 6 / = 7 × [3] × [2].",
+  "b62633e49b": "I *split* 6 / into 3 × 2. | 7 × 3 = [21]. / 21 × 2 = [42]. / So 7 × 6 = [42].",
+  "f0b761803a": "I *split* 16 / into 8 × 2. / Then 2 × 3 first. | 2 × 3 = [6]. / 8 × 6 = [48]. / So 16 × 3 = [48].",
+  "9ba1028f02": "I *split* 14 / into 7 × 2. / I multiply in *any order*. | 2 × 6 = [12]. / 7 × 12 = [84]. / So 14 × 6 = [84].",
+  "2015c63435": "I *split* 6 / into 3 × 2. | 4 × 3 = [12]. / 12 × 2 = [24]. / So 4 × 6 = [24].",
+  "f901a5d88d": "I *split* 6 / into 3 × 2. | 13 × 3 = [39]. / 39 × 2 = [78]. / So 13 × 6 = [78].",
+  "69a06696c5": "A *factor pair* multiplies. / 10 + 8 = 18, / but 10 × 8 = 80. | It is [false]. / 18 = [9] × [2]. / 18 × 7 = [126].",
+  "bb98dc24cf": "*Same factors*, / any order, / same answer. | 2 × 6 × 4 = [48]. / I circle [b].",
+  "a1a2a7fd0c": "I *split* 9 / into 3 × 3. | 7 × 3 = [21]. / 21 × 3 = [63]. / So 7 × 9 = [63].",
+  "c795f6e351": "I *split* 16 / into 8 × 2. / Then 2 × 5 first. | 2 × 5 = [10]. / 8 × 10 = [80]. / So 16 × 5 = [80].",
+  "2fb38218bb": "I multiply in *any order*. / 6 × 2 = 12. / 2 × 3 = 6. | [12] × 3 = [36]. / [6] × 6 = [36].",
+  "0f642378a5": "I *split* 6 / into 3 × 2. | 8 × 3 = [24]. / 24 × 2 = [48]. / So 8 × 6 = [48].",
+  "d85bcca772": "*Divide undoes multiply*. | 3 × [7] = 21. / [24] ÷ 6 = 4.",
+  "f61166da3c": "I *split* 12 / into 2 × 6. | 6 × 7 = [42]. / 2 × 42 = [84]. / So 12 × 7 = [84].",
+  "58dcd3288c": "*Divide undoes multiply*. / 5 × 9 = 45. | 3 × [6] = 18. / [45] ÷ 9 = 5.",
+  "33778e830a": "*Divide undoes multiply*. / 10 × 7 = 70. | [70] ÷ 7 = 10. / 4 × [8] = 32.",
+  "fa2f9dd9e1": "8 boxes of 15. / I *split* 8 / into 2 × 4. | 15 × 2 = [30]. / 30 × 4 = [120]. / There are [120] crayons.",
+  "a4ed75ecf1": "*Same factors* / on both sides: / 3, 6 and 8. | b = [3]."
+ }
+}

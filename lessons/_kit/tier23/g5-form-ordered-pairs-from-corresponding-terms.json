@@ -1,0 +1,29 @@
+{
+ "slug": "g5-form-ordered-pairs-from-corresponding-terms",
+ "lines": {
+  "590b188c86": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
+  "78db10226f": "Choice of 2: is 3,452 nearer 3,400 or 3,500? Say: a 5 rounds up.",
+  "d6360332ab": "Give the first step: 1 fourth of 24 = 6 is written. Student does 3 × 6.",
+  "848d5e6ca8": "Give the fact: 2 L = 2,000 mL is written. Student adds 400.",
+  "709e1602aa": "Give the first step: 1 fourth of 24 = 6 is written. Student does 3 × 6.",
+  "cd4adbfbd6": "Act it out: walk across 2 steps, then up 6. Say: across first, then up.",
+  "4d7d83176f": "Give the fact: the rule is add 3. Student says 6 + 3.",
+  "e4e6964061": "Choice of 2: in (4, 8), is y the 4 or the 8? Say: x first, y second.",
+  "4442dd1463": "Fewer: cover all but one column. Say x first, y second: (1, 2).",
+  "857b6704ef": "Fewer: do the first 2 columns only. Cover the rest.",
+  "0226ef63d2": "Fewer: plot (0, 0), (1, 2), (2, 4) only. Ask, what do you notice?",
+  "503b39776e": "Fewer: do the first 2 columns only. Say x first: (2, 1).",
+  "ecedd9f574": "Choice of 2: is the pair (1, 2) or (2, 1)? Point to x, then y.",
+  "858ae943a5": "Prerequisite first: count the y-axis in 2s to 24. Then plot (3, 6).",
+  "54b57cdbf8": "Fewer: do the first 2 columns only. Cover the rest.",
+  "b493876e44": "Fewer: plot (0, 0) and (3, 2) only. Say across 3, up 2.",
+  "71d479cad7": "Partly done: the x row 0, 1, 2 is written. Student fills y: 0, 4, 8.",
+  "7903eef647": "Point: touch the 3rd column. Say the top (x), then the bottom (y).",
+  "600693357a": "Give the fact: each y is 3 times x. Student does 3 × 7.",
+  "5245dedee7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a966e9f6c7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8d3cbb3564": "Fewer: read 2 points only, (0, 0) and (2, 3). Say across, then up.",
+  "5dca18e955": "Fewer: do weeks 0, 1 and 2 only. Say: each week adds QR 5.",
+  "af12d96b9a": "Give the first step: the pairs (2, 4) and (4, 8) are plotted. Student plots the rest."
+ }
+}

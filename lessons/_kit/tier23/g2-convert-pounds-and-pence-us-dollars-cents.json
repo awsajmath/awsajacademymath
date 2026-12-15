@@ -1,0 +1,29 @@
+{
+ "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
+ "lines": {
+  "851e488bf7": "Prerequisite first: 7 + 3 = 10. Then say it as tens: 7 tens + 3 tens = 10 tens.",
+  "b3586d41f7": "Pattern first: count 1, 2, 3, 4, 5. Then say hundred after each: 100, 200, 300.",
+  "7ee257dcc3": "Smaller: 4 tens and 5 ones first (45). Then add 3 hundreds: 345.",
+  "dbca5e4d3b": "Smaller: 2 groups of 5 first (10). Then 4 groups of 5.",
+  "7ab74f3cd6": "Prerequisite first: 5 + 5 = 10. Then say it as tens: 5 tens + 5 tens.",
+  "cecbe292c6": "Fewer: count only 50 dh and 25 dh first (75). Then add 10 dh.",
+  "22376f0dff": "Smaller: 40 and ? make 100 first (60). Then 45 and ?.",
+  "e5c32f618a": "Act it out: give 2 coins of 50 dh, take QR 1. Say: same value.",
+  "3c2b8a5c03": "Give the first step: 50, 25 and 25 are circled as QR 1. Student counts the rest.",
+  "481d83be58": "Give the fact: QR 1 = 100 dh is written. Student does 100 + 65.",
+  "a038235f7a": "Fewer: do the notes only (QR 2 = 200 dh). Then count the coins.",
+  "5634154df8": "Smaller: QR 3 is how many dirhams? Then add 7.",
+  "7686eb865d": "Choice of 2: show only a and one wrong choice. Ask, which has QR 1?",
+  "24f46fe163": "Prerequisite first: QR 5 is how many dirhams? Then ask, true or false, 51 dh?",
+  "71fa3a8422": "Give the fact: QR 3 = 300 dh is written. Student does 300 + 52.",
+  "00958f3e5e": "Smaller: 118 dh first (QR 1 and 18 dh). Then 718 dh.",
+  "b43c3aa6c9": "Give the first step: the two 50 dh coins are circled as QR 1. Student counts the rest.",
+  "c443135abb": "Fewer: do the notes only (QR 6). Then count the coins: 50, 75, 85, 86.",
+  "2593389be2": "Smaller: 109 dh first (QR 1 and 9 dh). Then 409 dh.",
+  "d5cd6e6bca": "Choice of 2: show only b and one wrong choice. Give the fact: QR 5 = 500 dh.",
+  "a9d79e9a89": "Fewer: convert QR 1 and 65 dh only. Then ask, which is more, 165 dh or 650 dh?",
+  "6f7ea5b9f4": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5b499bde18": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "40bc002cc9": "Smaller: how many 50 dh coins make QR 1? Then QR 2, then QR 3."
+ }
+}

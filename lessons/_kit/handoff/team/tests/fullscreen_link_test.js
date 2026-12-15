@@ -17,6 +17,10 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
 
 (async () => {
   const b = await chromium.launch();
+  // the home's Today panels are empty on the school weekend (Friday, Saturday) and outside the pacing weeks, so every
+  // context sees a fixed school day (Tuesday 8 Dec 2026, 9:00); timers still run
+  const nc = b.newContext.bind(b);
+  b.newContext = async (...o) => { const c = await nc(...o); await c.clock.setSystemTime(new Date('2026-12-08T09:00:00')); return c; };
   for (const [lay, bar] of [['aplus', 'simple'], ['classic', 'simple'], ['classic', 'full']]) {
     const tag = `${lay} bar=${bar}`;
     const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage(); const errs = [];
@@ -28,7 +32,7 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
     if (bar === 'simple') {
       ok(!(await p.$('#awFullLink')), `${tag}: no corner icon (the toolbar's Full screen is the link)`);
       await p.evaluate(() => { window.__o = []; window.open = (u, t) => { window.__o.push([u, t]); return null; }; });
-      await p.click('#sbar [data-sb=fs]');
+      await p.click('#sbar [data-sb=fs], [data-pa="fs"]');   // layout C: Full screen at the foot of the pen rail
     } else {
       const ic = await p.evaluate(() => { const e = document.getElementById('awFullLink'); if (!e) return null; const r = e.getBoundingClientRect(); return { w: r.width, h: r.height, r: r.right, b: r.bottom, t: e.title }; });
       ok(ic && ic.w >= 44 && ic.h >= 44 && ic.r <= 1366 && ic.b <= 768 && /full screen/i.test(ic.t), `${tag}: the corner icon, 44 px, with a tooltip ${JSON.stringify(ic)}`);
@@ -100,7 +104,7 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
       const cr = (lum('rgb(255,255,255)') + 0.05) / (lum(cs.color) + 0.05);
       return { w: r.width, h: r.height, l: r.left, t: r.top, r: r.right, b: r.bottom, vw: innerWidth, vh: innerHeight, title: e.title, aria: e.getAttribute('aria-label'), cr,
         clear: !fr || !fr.width || r.bottom <= fr.top || r.right <= fr.left || r.left >= fr.right || r.top >= fr.bottom, bodyPad: parseFloat(getComputedStyle(document.body).paddingBottom) }; });
-    ok(ic && ic.w >= 44 && ic.h >= 44 && ic.r <= ic.vw && ic.b <= ic.vh && ic.r > ic.vw - 80 && ic.b > ic.vh - 140, `${tag}: the icon in the bottom-right corner, at least 44 px ${JSON.stringify(ic && { w: ic.w, r: ic.r, b: ic.b })}`);
+    ok(ic && ic.w >= 44 && ic.h >= 44 && ic.r <= ic.vw && ic.b <= ic.vh && ic.l >= 0 && ic.l < 80 && ic.b > ic.vh - 140, `${tag}: the icon in the bottom-left corner (Tim, 6 Dec), at least 44 px ${JSON.stringify(ic && { w: ic.w, l: ic.l, b: ic.b })}`);
     ok(ic && ic.title === TIP && ic.aria === TIP, `${tag}: tooltip and label "${TIP}"`);
     ok(ic && ic.clear && ic.cr >= 4.5, `${tag}: clear of the Feedback pill, AA contrast (${ic && ic.cr.toFixed(1)}:1)`);
     ok(ic && ic.bodyPad >= 70, `${tag}: room at the bottom, so the page's end scrolls clear of the icon (${ic && ic.bodyPad})`);
@@ -221,15 +225,13 @@ const state = p => p.evaluate(() => ({ cur: AwsajPlayer.nav.cur(), mode: AwsajPl
     ok(s3.t === 'tool' && s3.st === 'all' && s3.q === 'ruler', `feedback: the new tab keeps the filters (${JSON.stringify(s3)})`);
     await f3.c.close(); await ctx.close();
   }
-  // a lesson's Group page: Long
+  // a lesson's Group page: retired (Tim, 12 Dec), group.html opens the lesson's Short lesson (index.html#short)
   {
     const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage();
-    await p.goto(`${B}/lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/group.html`); await p.waitForTimeout(500);
-    await p.click('[data-len=long]'); await icon(p, 'group page');
-    const u = await clickLink(p);
-    const f = await fresh(u); await f.n.waitForTimeout(500);
-    ok(await f.n.evaluate(() => document.body.classList.contains('long')), 'group page: the new tab shows Long');
-    await f.c.close(); await ctx.close();
+    await p.goto(`${B}/lessons/g3-add-and-subtract-1s-10s-100s-and-1000s/group.html`);
+    await p.waitForFunction(() => /index\.html#short$/.test(location.href) && window.AwsajShort && document.querySelector('#shBox.open'), null, { timeout: 20000 }).catch(() => { });
+    ok(await p.evaluate(() => /index\.html#short$/.test(location.href) && !!document.querySelector('#shBox.open')), 'group page: it opens the lesson with the Short lesson panel open');
+    await ctx.close();
   }
   // a tool page (the Regenerate demo): the type, example, version code and view
   {

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-compare-and-order-negative-numbers",
+ "scripts": {
+  "3abe91d18c": "9 sixes is / *1 six less* / than 10 sixes. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "f795285b5e": "1 hour is / *60 minutes*. | 60 + 60 = [120]. / 2 hours is [120] minutes.",
+  "ce67699e99": "*Area* is rows / times squares in a row. | 3 × 5 = [15]. / The area is [15] square cm.",
+  "ba73932e7a": "I *exchange* 10 ones / for 1 ten. | 5 + 8 = 13. / 4 + 7 + 1 = 12. / 345 + 278 = [623].",
+  "7117ddbb77": "I compare the *tens*. / 2 tens is less / than 4 tens. | 24 [<] 42. / 24 is [less than] 42.",
+  "d2c6e9d95d": "1 less than 0 / is *−1*. | 1, 0, [−1], −2.",
+  "cd926c3ed4": "I compare the *tens*. / 53 has 5 tens. | [53] is / the greatest.",
+  "b8365ab578": "Further *right* / on the number line / is greater. | −4 is [greater] / than −7.",
+  "f7a767cfbd": "Further *left* / is less. / −7 is left of −4. | −7 [<] −4. / −7 is [less than] −4.",
+  "1cbc975f8c": "*Higher* on the thermometer / is warmer and greater. | −3 [<] −1. / [Tuesday] is warmer.",
+  "b5f3f280d7": "*Ascending* means / least to greatest. / I start at the left. | [−5], [−1], / [0], [3].",
+  "12d2f9cb57": "Further *right* / on the number line / is greater. | −2 [<] 1. / −6 [>] −9.",
+  "b52b8f6239": "−10 is left of 0. / 5 is right of 0. / *Further left* is less. | −10 [<] 5. / It is [false].",
+  "3dd854ee66": "*Descending* means / greatest to least. / I start at the right. | [6], [3], [0], / [−4], [−7].",
+  "9c5f741793": "Less than −3 / means *further left*. | I circle [−8] / and [−5].",
+  "4fc78b3bb4": "Further *left* / is less. / −5 is left of −2. | −5 [<] −2.",
+  "4cadc32897": "Further *right* / on the number line / is greater. | −3 [<] 2. / 0 [>] −4.",
+  "f5fb7be939": "*Higher* on the thermometer / is warmer. | −2 °C is [warmer]. / I circle [B].",
+  "2045ff849b": "*Ascending* means / least to greatest. / I start at the left. | [−8], [−2], / [1], [4].",
+  "d5502d671e": "Further *left* / is less. | −8 < −3: [true]. / −1 > 0: [false]. / −45 first: [false].",
+  "4fabbc5b85": "Further *left* / is less. / −6 is left of −2. | −6 [<] −2.",
+  "16dd6d4159": "*Ascending* means / least to greatest. / I start at the left. | [−6], [−3], / [0], [2].",
+  "8b07d08488": "*Descending* means / greatest to least. / I start at the right. | [5], [−1], / [−3], [−9].",
+  "5465fbc7c0": "The *least* number / is furthest left. | [−10] is the least. / I circle [c].",
+  "224175a9a1": "*Between* means / right of −4 / and left of 0. | [−3], [−2] / and [−1]."
+ }
+}

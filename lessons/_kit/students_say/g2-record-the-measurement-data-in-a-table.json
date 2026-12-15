@@ -1,0 +1,30 @@
+{
+ "slug": "g2-record-the-measurement-data-in-a-table",
+ "scripts": {
+  "34ff3af8e6": "I start with the *greatest* coin / and count on. | 25, 30, [31]. / There are [31] dirhams.",
+  "03cac2f29c": "Each number is / *5 more*. | 25, 30, 35, [40].",
+  "98cb90b5ef": "*Multiply* is equal groups. / 7 groups of 5. | 5, 10, 15, 20, / 25, 30, 35. / 5 × 7 = [35].",
+  "e1aee96357": "I take away *tens*. / The *ones stay*. | 6 tens − 4 tens / = [2] tens. / 65 − 40 = [25].",
+  "e598eb5985": "Each *row* is one child. / I find the name, / then read across. | Noor has [6] toys.",
+  "d2afca4727": "I start at *0*. / The end number / is the length. | The crayon is / [3] inches long.",
+  "b5ae833208": "I pick / the *closer* mark. | It is about / [4] inches long.",
+  "9d9050f558": "A table keeps / our *data*. / One row for each object. | The crayon is about / [3] inches.",
+  "f3a258d5cd": "Each object has / *its own row*. | Pencil: [6] inches. / Crayon: [3] inches. / Eraser: [2] inches.",
+  "d4e584c890": "*Same unit*: / the greatest number / is the longest. | 6 is the greatest. / The [pencil] is longest.",
+  "23f6b68c63": "Each *row* is one child. / I count the 9s. | [3] children / write 9 inches.",
+  "dbd2d5c70f": "I pick the *closer* mark. / Each object has its own row. | Ribbon: [8] cm. / Stick: [5] cm. / Glue: [7] cm.",
+  "9f7a14ce90": "*Same unit*: / the least number / is the shortest. | 4 is the least. / [Ali] has the shortest pencil.",
+  "ed4e88175a": "Each *row* is one pencil. / I count the 7s. | [2] pencils / are 7 inches.",
+  "d8c65fb4fe": "I count / *each length*. / 5 lengths in all. | 4: [1]. 5: [1]. / 6: [3]. / 1 + 1 + 3 = 5.",
+  "55fa465541": "I pick the *closer* mark. / Each object has its own row. | Straw: [4] inches. / Crayon: [3] inches.",
+  "d18fc1d924": "*Same unit*: / the greatest number / is the longest. | 10 is the greatest. / The [ribbon] is longest.",
+  "65ce72a89e": "I pick the *closer* mark. / Each object has its own row. | A: [4] cm. / B: [7] cm. / C: [9] cm.",
+  "20835536e0": "Each *row* is one child. / I count each length. | 24 is there [3] times. / Most write [24] inches.",
+  "3acee1fbe2": "I pick the *closer* mark. / Each object has its own row. | Pencil: [5] inches. / Crayon: [4] inches.",
+  "d3287d42e3": "I find the *row*, / then read across. | The marker is / [5] inches.",
+  "f5fdcca5b7": "I count / *each length*. / 5 lengths in all. | 3: [3]. 4: [1]. / 5: [1]. / 3 + 1 + 1 = 5.",
+  "568e782b11": "*Same unit*: / I subtract to compare. | 8 − 6 = [2]. / Mariam's is [2] inches longer.",
+  "37d4c82d94": "*Same unit*: / I subtract to compare. | 7 − 4 = [3]. / The crayon is [3] inches shorter.",
+  "ced2163d46": "*Same unit*: / the least number / is the shortest. | 3 is the least. / The [key] is shortest."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-solve-problems-with-multiplication-and-division",
+ "lines": {
+  "d01d1e1c49": "Give the fact: 5 × 9 = 45 is written. Student adds 1 more 9.",
+  "99f1c2593e": "Give the first step: 47 + 38 = 85 is written. Student finds 50 + ? = 85.",
+  "7da25134d1": "Choice of 2: 3,400 or 3,500. Ask, is 3,482 before or after 3,450?",
+  "4f54f9424c": "Give the split: 46 is 40 and 6 is written. Student does 40 × 3, then 6 × 3.",
+  "9f96be9f8d": "Act it out: draw 4 bags with 6 dots each. Ask, are we finding the total?",
+  "6674f67cd9": "Prerequisite first: 8 ÷ 4 and 4 ÷ 4. Then 84 ÷ 4.",
+  "64adebda5e": "Smaller: 24 ÷ 4 first (6). Then 26 ÷ 4: ask, how many are left?",
+  "a8041d9c5f": "Choice of 2: × or ÷. Show 4 bags of 6; ask, do we know the total?",
+  "abc68df4b0": "Smaller: 3 teams of 15 first (45). Then 32 teams.",
+  "0e86bc65cd": "Smaller: 10 players, 7 scored. How many scored 0? Then 480 and 378.",
+  "ca23b72eb2": "Smaller: 15 candies, 4 in a bag first (3 bags, 3 left). Then 615.",
+  "ab92c17afb": "Smaller: 15 pencils in boxes of 6 first (2 boxes, 3 left). Then 735.",
+  "059bca46ce": "Smaller: 10 people, 8 at a table first (2 tables). Then 150.",
+  "e0d3ea329d": "Fewer: find the bottles in 1 box only (18). Then 24 boxes.",
+  "8fd9801e2c": "Fewer: find the crayons only (13 × 5 = 65). Then share into pots of 8.",
+  "3f84b5c612": "Give the split: 24 is 20 and 4 is written. Student multiplies each by 7.",
+  "3de632bd0a": "Smaller: 8 stickers shared by 4 first (2). Then 96.",
+  "d80c041c0f": "Act it out: 10 children, 4 in a car. Ask, how many cars for all? Then 30.",
+  "d6bd02e254": "Act it out: count Amir and 3 friends on fingers: 4 people. Then 60 ÷ 4.",
+  "253cc84256": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "630d0b4447": "Smaller: 12 apples, 5 in a bag first (2 full bags). Then 47.",
+  "882569ee73": "Give the first step: 8 × 25 = 200 is written. Student takes away 64.",
+  "125ae3e798": "Smaller: 12 notebooks, 5 in a pack first (3 packs). Then 243.",
+  "0621ae63c8": "Give the first step: 40 ÷ 6 = 6 r 4, so 7 boxes, is written. Student finds 7 × QR 4.",
+  "529b472b07": "Give the first step: 6 × 24 = 144 is written. Student shares by 3."
+ }
+}

@@ -1,0 +1,239 @@
+{
+ "slug": "g5-find-a-percent-of-a-number-with-a-percent-bar",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we find a percent of a number with a percent bar.",
+   "ask": "What do you think a key word in our title means?",
+   "look_for": {
+    "right": "Students say the I can line.",
+    "mistake": "Says a word from an earlier lesson."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 450 ÷ 10?",
+   "look_for": {
+    "right": "1: 6 · 2: 24 · 3: 45 · 4: 18",
+    "mistake": "Writes 4,500 for 450 ÷ 10: multiplies."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check the warm-up answers.",
+   "ask": "What is 450 ÷ 10?",
+   "look_for": {
+    "right": "1: 6 · 2: 24 · 3: 45 · 4: 18",
+    "mistake": "Writes 4,500 for 450 ÷ 10: multiplies."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Look at our path: today we find a percent of a number with a percent bar.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to solve a ratio problem with a ratio table.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Do the 3 check problems on your own.",
+   "ask": "What is 90 ÷ 10?",
+   "look_for": {
+    "right": "5: 9 · 6: 28 · 7: 20",
+    "mistake": "Writes 900 for 90 ÷ 10."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Let's check the answers together.",
+   "ask": "What is 90 ÷ 10?",
+   "look_for": {
+    "right": "5: 9 · 6: 28 · 7: 20",
+    "mistake": "Writes 900 for 90 ÷ 10."
+   }
+  },
+  {
+   "n": 7,
+   "say": "100% is the whole, so find 10% first and count the parts.",
+   "ask": "How many parts make 30%?",
+   "look_for": {
+    "right": "3 parts of 8: 24.",
+    "mistake": "Stops at 10% and says 8."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Watch me use the percent bar.",
+   "ask": "What is 60 ÷ 10?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Writes 10: thinks 10% is always 10."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Watch me use the percent bar.",
+   "ask": "How many 10% parts make 40%?",
+   "look_for": {
+    "right": "20",
+    "mistake": "Writes 5: stops at one part."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Watch me use the percent bar.",
+   "ask": "What is 80 ÷ 4?",
+   "look_for": {
+    "right": "20",
+    "mistake": "Writes 8: finds 10%, not 25%."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Work it out with your partner.",
+   "ask": "How many 10% parts make 20%?",
+   "look_for": {
+    "right": "14",
+    "mistake": "Writes 7: stops at one part."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Work it out with your partner.",
+   "ask": "How many 10% parts make 60%?",
+   "look_for": {
+    "right": "24",
+    "mistake": "Writes 4: stops at one part."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Work it out with your partner.",
+   "ask": "How many 10% parts make 90%?",
+   "look_for": {
+    "right": "180",
+    "mistake": "Writes 20: stops at one part."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Work it out with your partner.",
+   "ask": "What is 36 ÷ 4?",
+   "look_for": {
+    "right": "9",
+    "mistake": "Writes 3.6: finds 10%, not 25%."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Use the percent bar on your own.",
+   "ask": "What is 90 ÷ 10?",
+   "look_for": {
+    "right": "9",
+    "mistake": "Writes 10: thinks 10% is always 10."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Use the percent bar on your own.",
+   "ask": "What is 60 ÷ 4?",
+   "look_for": {
+    "right": "45",
+    "mistake": "Writes 6: finds 10%, not 25%."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Use the percent bar on your own.",
+   "ask": "How many 10% parts make 20%?",
+   "look_for": {
+    "right": "QR 12",
+    "mistake": "Writes 6: stops at one part."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Let's check your answers.",
+   "ask": "What did you find first for 70% of 120?",
+   "look_for": {
+    "right": "1: 9 · 2: 45 · 3: QR 12",
+    "mistake": "Writes 12 for 70% of 120: stops at 10%."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Do the exit ticket on your own.",
+   "ask": "What is 10% of 90?",
+   "look_for": {
+    "right": "1: 27 · 2: 15",
+    "mistake": "Writes 9 for 30% of 90: stops at 10%."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Use the percent bar on your own.",
+   "ask": "What is 36 ÷ 4?",
+   "look_for": {
+    "right": "9",
+    "mistake": "Writes 3.6: finds 10%, not 25%."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Use the percent bar on your own.",
+   "ask": "How many 10% parts make 30%?",
+   "look_for": {
+    "right": "15",
+    "mistake": "Writes 5: stops at one part."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Use the percent bar on your own.",
+   "ask": "How many 10% parts make 20%?",
+   "look_for": {
+    "right": "24",
+    "mistake": "Writes 12: stops at one part."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Use the percent bar on your own.",
+   "ask": "How many 10% parts make 70%?",
+   "look_for": {
+    "right": "84",
+    "mistake": "Writes 12: stops at one part."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Use the percent bar on your own.",
+   "ask": "How many 10% parts make 80%?",
+   "look_for": {
+    "right": "280",
+    "mistake": "Writes 35: stops at one part."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Use the percent bar on your own.",
+   "ask": "What is 40 ÷ 4?",
+   "look_for": {
+    "right": "30",
+    "mistake": "Writes 4: finds 10%, not 25%."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Use the percent bar on your own.",
+   "ask": "What is 50 ÷ 10?",
+   "look_for": {
+    "right": "5 (False: 10% of 50 = 50 ÷ 10 = 5)",
+    "mistake": "Circles True: thinks 10% is always 10."
+   }
+  }
+ ]
+}

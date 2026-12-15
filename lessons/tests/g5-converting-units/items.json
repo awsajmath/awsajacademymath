@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W21",
+   "test_week": "W17",
    "lessons": [
     {
      "id": "G5_Metric_measures",
      "title": "Metric measures",
-     "week": "W20",
+     "week": "W16",
      "codes": [
       "5.MD.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G5_Convert_metric_measures",
      "title": "Convert metric measures",
-     "week": "W20",
+     "week": "W17",
      "codes": [
       "5.MD.A.1",
       "4.MD.A.1"
@@ -51,7 +51,7 @@
     {
      "id": "G5_Calculate_with_metric_measures",
      "title": "Calculate with metric measures",
-     "week": "W20",
+     "week": "W17",
      "codes": [
       "5.MD.A.1"
      ],
@@ -60,25 +60,16 @@
     {
      "id": "G5_Miles_and_kilometres",
      "title": "Miles and kilometers",
-     "week": "W21",
+     "week": "W17",
      "codes": [
       "5.MD.A.1"
      ],
-     "tested": true
-    },
-    {
-     "id": "G5_Imperial_measures",
-     "title": "Imperial measures",
-     "week": "W21",
-     "codes": [
-      "5.MD.A.1"
-     ],
-     "tested": true
+     "tested": false
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 11,
     "findings": [
      {
       "level": "WARN",
@@ -90,55 +81,61 @@
       "level": "WARN",
       "where": "G5.MD.1 Standard pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Convert_metric_measures as the lesson has it"
+      "msg": "no number to change: You Do 5 of G5_Metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.MD.1 Standard pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G5_Calculate_with_metric_measures as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Convert_metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.MD.1 Standard pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Miles_and_kilometres as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Convert_metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.MD.1 Standard pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Imperial_measures as the lesson has it"
+      "msg": "no number to change: You Do 6 of G5_Calculate_with_metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.MD.1 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G5_Metric_measures as the lesson has it"
+      "msg": "no number to change: You Do 6 of G5_Metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.MD.1 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Convert_metric_measures as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.MD.1 Standard post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G5_Calculate_with_metric_measures as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Convert_metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.MD.1 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Miles_and_kilometres as the lesson has it"
+      "msg": "no number to change: You Do 4 of G5_Convert_metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G5.MD.1 Standard post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Imperial_measures as the lesson has it"
+      "msg": "no number to change: You Do 6 of G5_Calculate_with_metric_measures as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.1 Standard",
+      "rule": "sampled",
+      "msg": "\"Miles and kilometers\" (G5_Miles_and_kilometres, W17) has no problem that makes an assessment item"
      }
     ]
    },
@@ -147,7 +144,7 @@
      "name": "Pre-assessment",
      "paper": "g5-converting-units/standard-pre.pdf",
      "key": "g5-converting-units/standard-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 5,
      "items": [
       {
@@ -156,6 +153,8 @@
        "ccss": [
         "5.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
        "prompt": "Circle the best unit for the capacity of a bucket.",
        "form_prompt": "Circle the best unit for the capacity of a bucket.",
        "form": "as on paper",
@@ -179,12 +178,12 @@
        "answer_line": "kg mL L",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-pre-1.png",
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Metric_measures",
         "title": "Metric measures",
         "url": "/lessons/g5-metric-measures/",
-        "week": "W20",
+        "week": "W16",
         "problem": "You Do 3",
         "helper": "icon"
        },
@@ -197,33 +196,33 @@
        "ccss": [
         "5.MD.A.1"
        ],
-       "prompt": "Convert.",
-       "form_prompt": "Convert. 4 km = (a) ___ m 9 m = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Circle True or False for each one.",
+       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4,000; 900",
+       "answer": "1",
        "accept": [
-        "4,000; 900",
-        "4000; 900",
-        "4,000, 900"
+        "1"
        ],
-       "paper_answer": "900 cm",
-       "answer_full": "4,000 m. 900 cm.",
+       "paper_answer": "True",
+       "answer_full": "True. False (about 2 m). True.",
        "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"4 km = blank m 9 m = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"4 km = blank m 9 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False for each one.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False for each one.\" Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4 km = ___ m 9 m = ___ cm",
+       "answer_line": "A spoon holds about 5 mL. True False A door is about 2 km tall. True False A car has a mass of about 1 t. True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-pre-2.png",
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-pre-2.png",
        "source_lesson": {
-        "id": "G5_Convert_metric_measures",
-        "title": "Convert metric measures",
-        "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W20",
-        "problem": "Exit ticket 1",
+        "id": "G5_Metric_measures",
+        "title": "Metric measures",
+        "url": "/lessons/g5-metric-measures/",
+        "week": "W16",
+        "problem": "You Do 5",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -235,6 +234,87 @@
        "ccss": [
         "5.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Which is greater: 15 cm or 1.5 m? Show how you know.",
+       "form_prompt": "Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "150; . 1.5 m",
+       "accept": [
+        "150; . 1.5 m",
+        "150, . 1.5 m"
+       ],
+       "paper_answer": "1.5 m = 150 cm",
+       "answer_full": "1.5 m = 150 cm. 1.5 m is greater.",
+       "points": 1,
+       "help": "Say: \"Which is greater: 15 cm or 1.5 m? Show how you know.\" Read the answer line: \"1.5 m = blank cm blank is greater.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which is greater: 15 cm or 1.5 m? Show how you know.\" Read the answer line: \"1.5 m = blank cm blank is greater.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1.5 m = ___ cm ___ is greater.",
+       "scoring": "teacher",
+       "picture": false,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-pre-3.png",
+       "source_lesson": {
+        "id": "G5_Convert_metric_measures",
+        "title": "Convert metric measures",
+        "url": "/lessons/g5-convert-metric-measures/",
+        "week": "W17",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_1-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 2 km = (a) ___ m 7 m = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2,000; 700",
+       "accept": [
+        "2,000; 700",
+        "2000; 700",
+        "2,000, 700"
+       ],
+       "paper_answer": "700 cm",
+       "answer_full": "2,000 m. 700 cm.",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"2 km = blank m 7 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"2 km = blank m 7 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2 km = ___ m 7 m = ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-pre-4.png",
+       "source_lesson": {
+        "id": "G5_Convert_metric_measures",
+        "title": "Convert metric measures",
+        "url": "/lessons/g5-convert-metric-measures/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_1-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
        "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
        "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
        "form": "as on paper",
@@ -260,91 +340,21 @@
        "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-pre-3.png",
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
         "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W20",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "G5_MD_1-standard-pre-4",
-       "n": 4,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "Use the double number line.",
-       "form_prompt": "Use the double number line. 20 miles ≈ ___ km",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "32",
-       "accept": [
-        "32"
-       ],
-       "paper_answer": "32",
-       "answer_full": "32",
-       "points": 1,
-       "help": "Say: \"Use the double number line.\" Point to the picture. Read the answer line: \"20 miles ≈ blank km\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the double number line.\" Point to the picture. Read the answer line: \"20 miles ≈ blank km\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "20 miles ≈ ___ km",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-pre-4.png",
-       "source_lesson": {
-        "id": "G5_Miles_and_kilometres",
-        "title": "Miles and kilometers",
-        "url": "/lessons/g5-miles-and-kilometres/",
-        "week": "W21",
-        "problem": "You Do 2",
-        "helper": "dnl2"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_MD_1-standard-pre-5",
-       "n": 5,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "1 foot = 12 inches. Convert 7 feet to inches.",
-       "form_prompt": "1 foot = 12 inches. Convert 7 feet to inches. 7 feet = ___ inches",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "84",
-       "accept": [
-        "84"
-       ],
-       "paper_answer": "84",
-       "answer_full": "84",
-       "points": 1,
-       "help": "Say: \"1 foot = 12 inches. Convert 7 feet to inches.\" Read the answer line: \"7 feet = blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 foot = 12 inches. Convert 7 feet to inches.\" Read the answer line: \"7 feet = blank inches\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "7 feet = ___ inches",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-pre-5.png",
-       "source_lesson": {
-        "id": "G5_Imperial_measures",
-        "title": "Imperial measures",
-        "url": "/lessons/g5-imperial-measures/",
-        "week": "W21",
-        "problem": "Exit ticket 1",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
     },
     "post": {
      "name": "Post-assessment",
@@ -359,39 +369,36 @@
        "ccss": [
         "5.MD.A.1"
        ],
-       "prompt": "Circle the best estimate for the mass of an apple.",
-       "form_prompt": "Circle the best estimate for the mass of an apple.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 150 g",
-        "b) 150 kg",
-        "c) 15 kg",
-        "d) 2 t"
-       ],
-       "answer": "a) 150 g",
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Write the best unit for each one: m, km, kg or L.",
+       "form_prompt": "Write the best unit for each one: m, km, kg or L. the length of a road: (a) ___ the mass of a child: (b) ___ the water in a bath: (c) ___ the length of a classroom: (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "km; kg; L; m",
        "accept": [
-        "a) 150 g",
-        "a",
-        "150 g"
+        "km; kg; L; m",
+        "km, kg, L, m",
+        "km; kg; l; m"
        ],
-       "paper_answer": "a) 150 g",
-       "answer_full": "a) 150 g",
+       "paper_answer": "km. kg",
+       "answer_full": "km. kg. L. m.",
        "points": 1,
-       "help": "Say: \"Circle the best estimate for the mass of an apple.\" Point to the picture. Read the choices: \"a) 150 g\", \"b) 150 kg\", \"c) 15 kg\", \"d) 2 t\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the best estimate for the mass of an apple.\" Point to the picture. Read the choices: \"a) 150 g\", \"b) 150 kg\", \"c) 15 kg\", \"d) 2 t\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the best unit for each one: m, km, kg or L.\" Read the answer line: \"the length of a road: blank the mass of a child: blank the water in a bath: blank the length of a classroom: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the best unit for each one: m, km, kg or L.\" Read the answer line: \"the length of a road: blank the mass of a child: blank the water in a bath: blank the length of a classroom: blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) 150 g b) 150 kg c) 15 kg d) 2 t",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-post-1.png",
+       "answer_line": "the length of a road: ___ the mass of a child: ___ the water in a bath: ___ the length of a classroom: ___",
+       "scoring": "teacher",
+       "picture": false,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Metric_measures",
         "title": "Metric measures",
         "url": "/lessons/g5-metric-measures/",
-        "week": "W20",
-        "problem": "You Do 4",
-        "helper": "icon"
+        "week": "W16",
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -402,632 +409,8 @@
        "ccss": [
         "5.MD.A.1"
        ],
-       "prompt": "Which is greater: 15 cm or 1.5 m? Show how you know.",
-       "form_prompt": "Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "150; 1.5 m",
-       "accept": [
-        "150; 1.5 m",
-        "150, 1.5 m",
-        "150; 1.5",
-        "150, 1.5"
-       ],
-       "paper_answer": "1.5 m = 150 cm",
-       "answer_full": "1.5 m = 150 cm. 1.5 m is greater.",
-       "points": 1,
-       "help": "Say: \"Which is greater: 15 cm or 1.5 m? Show how you know.\" Read the answer line: \"1.5 m = blank cm blank is greater.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which is greater: 15 cm or 1.5 m? Show how you know.\" Read the answer line: \"1.5 m = blank cm blank is greater.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1.5 m = ___ cm ___ is greater.",
-       "scoring": "teacher",
-       "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-post-2.png",
-       "source_lesson": {
-        "id": "G5_Convert_metric_measures",
-        "title": "Convert metric measures",
-        "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W20",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_MD_1-standard-post-3",
-       "n": 3,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
-       "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 2 kg",
-        "b) 1,208 g",
-        "c) 9.2 kg",
-        "d) 2,000 kg"
-       ],
-       "answer": "a) 2 kg",
-       "accept": [
-        "a) 2 kg",
-        "a",
-        "2 kg"
-       ],
-       "paper_answer": "a) 2 kg",
-       "answer_full": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
-       "points": 1,
-       "help": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-post-3.png",
-       "source_lesson": {
-        "id": "G5_Calculate_with_metric_measures",
-        "title": "Calculate with metric measures",
-        "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W20",
-        "problem": "You Do 6",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_MD_1-standard-post-4",
-       "n": 4,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "5 miles ≈ 8 km. Convert 20 miles to km.",
-       "form_prompt": "5 miles ≈ 8 km. Convert 20 miles to km. 20 miles ≈ ___ km",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "32",
-       "accept": [
-        "32"
-       ],
-       "paper_answer": "32",
-       "answer_full": "32",
-       "points": 1,
-       "help": "Say: \"5 miles ≈ 8 km. Convert 20 miles to km.\" Read the answer line: \"20 miles ≈ blank km\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"5 miles ≈ 8 km. Convert 20 miles to km.\" Read the answer line: \"20 miles ≈ blank km\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "20 miles ≈ ___ km",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-post-4.png",
-       "source_lesson": {
-        "id": "G5_Miles_and_kilometres",
-        "title": "Miles and kilometers",
-        "url": "/lessons/g5-miles-and-kilometres/",
-        "week": "W21",
-        "problem": "Exit ticket 1",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_MD_1-standard-post-5",
-       "n": 5,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "1 pound = 16 ounces. Convert 160 ounces to pounds.",
-       "form_prompt": "1 pound = 16 ounces. Convert 160 ounces to pounds. 160 ounces = ___ pounds",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "10",
-       "accept": [
-        "10"
-       ],
-       "paper_answer": "10",
-       "answer_full": "10",
-       "points": 1,
-       "help": "Say: \"1 pound = 16 ounces. Convert 160 ounces to pounds.\" Read the answer line: \"160 ounces = blank pounds\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 pound = 16 ounces. Convert 160 ounces to pounds.\" Read the answer line: \"160 ounces = blank pounds\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "160 ounces = ___ pounds",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-standard-post-5.png",
-       "source_lesson": {
-        "id": "G5_Imperial_measures",
-        "title": "Imperial measures",
-        "url": "/lessons/g5-imperial-measures/",
-        "week": "W21",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      }
-     ]
-    }
-   }
-  },
-  "priority": {
-   "name": "Priority pacing",
-   "lessons_per_week": 3,
-   "test_week": "W21",
-   "lessons": [
-    {
-     "id": "G5_Metric_measures",
-     "title": "Metric measures",
-     "week": "W20",
-     "codes": [
-      "5.MD.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G5_Convert_metric_measures",
-     "title": "Convert metric measures",
-     "week": "W20",
-     "codes": [
-      "5.MD.A.1",
-      "4.MD.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G5_Calculate_with_metric_measures",
-     "title": "Calculate with metric measures",
-     "week": "W21",
-     "codes": [
-      "5.MD.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G5_Imperial_measures",
-     "title": "Imperial measures",
-     "week": "W21",
-     "codes": [
-      "5.MD.A.1"
-     ],
-     "tested": true
-    }
-   ],
-   "gate": {
-    "fail": 0,
-    "warn": 14,
-    "findings": [
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Priority pre 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Metric_measures as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Priority pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Metric_measures as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Priority pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Convert_metric_measures as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Priority pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Convert_metric_measures as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Priority pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G5_Calculate_with_metric_measures as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Priority pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Imperial_measures as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Priority pre 7",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Imperial_measures as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Priority post 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G5_Metric_measures as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Priority post 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Metric_measures as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Priority post 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Convert_metric_measures as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Priority post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Convert_metric_measures as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Priority post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G5_Calculate_with_metric_measures as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Priority post 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 7 of G5_Imperial_measures as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Priority post 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Imperial_measures as the lesson has it"
-     }
-    ]
-   },
-   "forms": {
-    "pre": {
-     "name": "Pre-assessment",
-     "paper": "g5-converting-units/priority-pre.pdf",
-     "key": "g5-converting-units/priority-pre-key.pdf",
-     "pages": 2,
-     "minutes": 7,
-     "items": [
-      {
-       "id": "G5_MD_1-priority-pre-1",
-       "n": 1,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "Circle the best unit for the capacity of a bucket.",
-       "form_prompt": "Circle the best unit for the capacity of a bucket.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "kg",
-        "mL",
-        "L"
-       ],
-       "answer": "L",
-       "accept": [
-        "L",
-        "l"
-       ],
-       "paper_answer": "L",
-       "answer_full": "L",
-       "points": 1,
-       "help": "Say: \"Circle the best unit for the capacity of a bucket.\" Point to the picture. Read the choices: \"kg\", \"mL\", \"L\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the best unit for the capacity of a bucket.\" Point to the picture. Read the choices: \"kg\", \"mL\", \"L\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "kg mL L",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-pre-1.png",
-       "source_lesson": {
-        "id": "G5_Metric_measures",
-        "title": "Metric measures",
-        "url": "/lessons/g5-metric-measures/",
-        "week": "W20",
-        "problem": "You Do 3",
-        "helper": "icon"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_MD_1-priority-pre-2",
-       "n": 2,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "Circle the best unit for the capacity of a glass.",
-       "form_prompt": "Circle the best unit for the capacity of a glass.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "mL",
-        "cm",
-        "L",
-        "g"
-       ],
-       "answer": "mL",
-       "accept": [
-        "mL",
-        "ml"
-       ],
-       "paper_answer": "mL",
-       "answer_full": "mL",
-       "points": 1,
-       "help": "Say: \"Circle the best unit for the capacity of a glass.\" Read the choices: \"mL\", \"cm\", \"L\", \"g\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the best unit for the capacity of a glass.\" Read the choices: \"mL\", \"cm\", \"L\", \"g\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "mL cm L g",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-pre-2.png",
-       "source_lesson": {
-        "id": "G5_Metric_measures",
-        "title": "Metric measures",
-        "url": "/lessons/g5-metric-measures/",
-        "week": "W20",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_MD_1-priority-pre-3",
-       "n": 3,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "Convert.",
-       "form_prompt": "Convert. 4 km = (a) ___ m 9 m = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4,000; 900",
-       "accept": [
-        "4,000; 900",
-        "4000; 900",
-        "4,000, 900"
-       ],
-       "paper_answer": "900 cm",
-       "answer_full": "4,000 m. 900 cm.",
-       "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"4 km = blank m 9 m = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"4 km = blank m 9 m = blank cm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "4 km = ___ m 9 m = ___ cm",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-pre-3.png",
-       "source_lesson": {
-        "id": "G5_Convert_metric_measures",
-        "title": "Convert metric measures",
-        "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W20",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_MD_1-priority-pre-4",
-       "n": 4,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "Which is greater: 15 cm or 1.5 m? Show how you know.",
-       "form_prompt": "Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "150; 1.5 m",
-       "accept": [
-        "150; 1.5 m",
-        "150, 1.5 m",
-        "150; 1.5",
-        "150, 1.5"
-       ],
-       "paper_answer": "1.5 m = 150 cm",
-       "answer_full": "1.5 m = 150 cm. 1.5 m is greater.",
-       "points": 1,
-       "help": "Say: \"Which is greater: 15 cm or 1.5 m? Show how you know.\" Read the answer line: \"1.5 m = blank cm blank is greater.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which is greater: 15 cm or 1.5 m? Show how you know.\" Read the answer line: \"1.5 m = blank cm blank is greater.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1.5 m = ___ cm ___ is greater.",
-       "scoring": "teacher",
-       "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-pre-4.png",
-       "source_lesson": {
-        "id": "G5_Convert_metric_measures",
-        "title": "Convert metric measures",
-        "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W20",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_MD_1-priority-pre-5",
-       "n": 5,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
-       "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 2 kg",
-        "b) 1,208 g",
-        "c) 9.2 kg",
-        "d) 2,000 kg"
-       ],
-       "answer": "a) 2 kg",
-       "accept": [
-        "a) 2 kg",
-        "a",
-        "2 kg"
-       ],
-       "paper_answer": "a) 2 kg",
-       "answer_full": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
-       "points": 1,
-       "help": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-pre-5.png",
-       "source_lesson": {
-        "id": "G5_Calculate_with_metric_measures",
-        "title": "Calculate with metric measures",
-        "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W21",
-        "problem": "You Do 6",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_MD_1-priority-pre-6",
-       "n": 6,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "1 foot = 12 inches. Convert 7 feet to inches.",
-       "form_prompt": "1 foot = 12 inches. Convert 7 feet to inches. 7 feet = ___ inches",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "84",
-       "accept": [
-        "84"
-       ],
-       "paper_answer": "84",
-       "answer_full": "84",
-       "points": 1,
-       "help": "Say: \"1 foot = 12 inches. Convert 7 feet to inches.\" Read the answer line: \"7 feet = blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 foot = 12 inches. Convert 7 feet to inches.\" Read the answer line: \"7 feet = blank inches\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "7 feet = ___ inches",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-pre-6.png",
-       "source_lesson": {
-        "id": "G5_Imperial_measures",
-        "title": "Imperial measures",
-        "url": "/lessons/g5-imperial-measures/",
-        "week": "W21",
-        "problem": "Exit ticket 1",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_MD_1-priority-pre-7",
-       "n": 7,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "1 pound = 16 ounces. Convert 160 ounces to pounds.",
-       "form_prompt": "1 pound = 16 ounces. Convert 160 ounces to pounds. 160 ounces = ___ pounds",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "10",
-       "accept": [
-        "10"
-       ],
-       "paper_answer": "10",
-       "answer_full": "10",
-       "points": 1,
-       "help": "Say: \"1 pound = 16 ounces. Convert 160 ounces to pounds.\" Read the answer line: \"160 ounces = blank pounds\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 pound = 16 ounces. Convert 160 ounces to pounds.\" Read the answer line: \"160 ounces = blank pounds\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "160 ounces = ___ pounds",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-pre-7.png",
-       "source_lesson": {
-        "id": "G5_Imperial_measures",
-        "title": "Imperial measures",
-        "url": "/lessons/g5-imperial-measures/",
-        "week": "W21",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      }
-     ]
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "g5-converting-units/priority-post.pdf",
-     "key": "g5-converting-units/priority-post-key.pdf",
-     "pages": 2,
-     "minutes": 7,
-     "items": [
-      {
-       "id": "G5_MD_1-priority-post-1",
-       "n": 1,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "Circle the best estimate for the mass of an apple.",
-       "form_prompt": "Circle the best estimate for the mass of an apple.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 150 g",
-        "b) 150 kg",
-        "c) 15 kg",
-        "d) 2 t"
-       ],
-       "answer": "a) 150 g",
-       "accept": [
-        "a) 150 g",
-        "a",
-        "150 g"
-       ],
-       "paper_answer": "a) 150 g",
-       "answer_full": "a) 150 g",
-       "points": 1,
-       "help": "Say: \"Circle the best estimate for the mass of an apple.\" Point to the picture. Read the choices: \"a) 150 g\", \"b) 150 kg\", \"c) 15 kg\", \"d) 2 t\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the best estimate for the mass of an apple.\" Point to the picture. Read the choices: \"a) 150 g\", \"b) 150 kg\", \"c) 15 kg\", \"d) 2 t\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) 150 g b) 150 kg c) 15 kg d) 2 t",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-post-1.png",
-       "source_lesson": {
-        "id": "G5_Metric_measures",
-        "title": "Metric measures",
-        "url": "/lessons/g5-metric-measures/",
-        "week": "W20",
-        "problem": "You Do 4",
-        "helper": "icon"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_MD_1-priority-post-2",
-       "n": 2,
-       "ccss": [
-        "5.MD.A.1"
-       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
        "prompt": "Circle the best unit for the length of a soccer field. Explain why.",
        "form_prompt": "Circle the best unit for the length of a soccer field. Explain why.",
        "form": "as on paper",
@@ -1049,12 +432,12 @@
        "answer_line": "km m",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-post-2.png",
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Metric_measures",
         "title": "Metric measures",
         "url": "/lessons/g5-metric-measures/",
-        "week": "W20",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1062,87 +445,92 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_MD_1-priority-post-3",
+       "id": "G5_MD_1-standard-post-3",
        "n": 3,
        "ccss": [
         "5.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
        "prompt": "Convert.",
-       "form_prompt": "Convert. 2 km = (a) ___ m 7 m = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form_prompt": "Convert. 6,000 g = (a) ___ kg 80 mm = (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2,000; 700",
+       "answer": "6; 8",
        "accept": [
-        "2,000; 700",
-        "2000; 700",
-        "2,000, 700"
+        "6; 8",
+        "6, 8"
        ],
-       "paper_answer": "700 cm",
-       "answer_full": "2,000 m. 700 cm.",
+       "paper_answer": "8 cm",
+       "answer_full": "6 kg. 8 cm.",
        "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"2 km = blank m 7 m = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"2 km = blank m 7 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert.\" Read the answer line: \"6,000 g = blank kg 80 mm = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"6,000 g = blank kg 80 mm = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "2 km = ___ m 7 m = ___ cm",
+       "answer_line": "6,000 g = ___ kg 80 mm = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-post-3.png",
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
         "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W20",
-        "problem": "You Do 1",
+        "week": "W17",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G5_MD_1-priority-post-4",
+       "id": "G5_MD_1-standard-post-4",
        "n": 4,
        "ccss": [
         "5.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
        "prompt": "Convert.",
-       "form_prompt": "Convert. 5 kg = (a) ___ g 3 L = (b) ___ mL Type the answers in order, with a ; between them.",
+       "form_prompt": "Convert. 2.5 kg = (a) ___ g 0.5 L = (b) ___ mL 1.25 m = (c) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "5,000; 3,000",
+       "answer": "2,500; 500; 125",
        "accept": [
-        "5,000; 3,000",
-        "5000; 3000",
-        "5,000, 3,000"
+        "2,500; 500; 125",
+        "2500; 500; 125",
+        "2,500, 500, 125"
        ],
-       "paper_answer": "3,000 mL",
-       "answer_full": "5,000 g. 3,000 mL.",
+       "paper_answer": "125 cm",
+       "answer_full": "2,500 g. 500 mL. 125 cm.",
        "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g 3 L = blank mL\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g 3 L = blank mL\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Convert.\" Read the answer line: \"2.5 kg = blank g 0.5 L = blank mL 1.25 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"2.5 kg = blank g 0.5 L = blank mL 1.25 m = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "5 kg = ___ g 3 L = ___ mL",
+       "answer_line": "2.5 kg = ___ g 0.5 L = ___ mL 1.25 m = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-post-4.png",
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-post-4.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
         "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W20",
-        "problem": "You Do 2",
+        "week": "W17",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G5_MD_1-priority-post-5",
+       "id": "G5_MD_1-standard-post-5",
        "n": 5,
        "ccss": [
         "5.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
        "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
        "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
        "form": "as on paper",
@@ -1168,86 +556,14 @@
        "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-post-5.png",
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
         "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W21",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_MD_1-priority-post-6",
-       "n": 6,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "Convert 7 pounds to ounces.",
-       "form_prompt": "Convert 7 pounds to ounces. ___ ounces",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "112",
-       "accept": [
-        "112"
-       ],
-       "paper_answer": "112",
-       "answer_full": "112",
-       "points": 1,
-       "help": "Say: \"Convert 7 pounds to ounces.\" Point to the picture. Read the answer line: \"blank ounces\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 7 pounds to ounces.\" Point to the picture. Read the answer line: \"blank ounces\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ ounces",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-post-6.png",
-       "source_lesson": {
-        "id": "G5_Imperial_measures",
-        "title": "Imperial measures",
-        "url": "/lessons/g5-imperial-measures/",
-        "week": "W21",
-        "problem": "You Do 7",
-        "helper": "TBL"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_MD_1-priority-post-7",
-       "n": 7,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1 foot = ___ inches",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "12",
-       "accept": [
-        "12"
-       ],
-       "paper_answer": "12",
-       "answer_full": "12",
-       "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1 foot = blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 foot = blank inches\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1 foot = ___ inches",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-priority-post-7.png",
-       "source_lesson": {
-        "id": "G5_Imperial_measures",
-        "title": "Imperial measures",
-        "url": "/lessons/g5-imperial-measures/",
-        "week": "W21",
-        "problem": "You Do 1",
-        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1256,15 +572,24 @@
     }
    }
   },
-  "essential": {
-   "name": "Essential pacing",
-   "lessons_per_week": 2,
-   "test_week": "W21",
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W17",
    "lessons": [
+    {
+     "id": "G5_Metric_measures",
+     "title": "Metric measures",
+     "week": "W16",
+     "codes": [
+      "5.MD.A.1"
+     ],
+     "tested": true
+    },
     {
      "id": "G5_Convert_metric_measures",
      "title": "Convert metric measures",
-     "week": "W20",
+     "week": "W16",
      "codes": [
       "5.MD.A.1",
       "4.MD.A.1"
@@ -1274,16 +599,7 @@
     {
      "id": "G5_Calculate_with_metric_measures",
      "title": "Calculate with metric measures",
-     "week": "W20",
-     "codes": [
-      "5.MD.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G5_Imperial_measures",
-     "title": "Imperial measures",
-     "week": "W21",
+     "week": "W17",
      "codes": [
       "5.MD.A.1"
      ],
@@ -1296,129 +612,172 @@
     "findings": [
      {
       "level": "WARN",
-      "where": "G5.MD.1 Essential pre 1",
+      "where": "G5.MD.1 Priority pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Convert_metric_measures as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G5.MD.1 Essential pre 2",
+      "where": "G5.MD.1 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G5_Metric_measures as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.1 Priority pre 3",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Convert_metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G5.MD.1 Essential pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G5_Calculate_with_metric_measures as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Essential pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Imperial_measures as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Essential pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Imperial_measures as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Essential post 1",
+      "where": "G5.MD.1 Priority pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Convert_metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G5.MD.1 Essential post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Convert_metric_measures as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G5.MD.1 Essential post 3",
+      "where": "G5.MD.1 Priority pre 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 6 of G5_Calculate_with_metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G5.MD.1 Essential post 4",
+      "where": "G5.MD.1 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 7 of G5_Imperial_measures as the lesson has it"
+      "msg": "no number to change: You Do 6 of G5_Metric_measures as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G5.MD.1 Essential post 5",
+      "where": "G5.MD.1 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Imperial_measures as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Metric_measures as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.1 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Convert_metric_measures as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.1 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G5_Convert_metric_measures as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.1 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_Calculate_with_metric_measures as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
      "name": "Pre-assessment",
-     "paper": "g5-converting-units/essential-pre.pdf",
-     "key": "g5-converting-units/essential-pre-key.pdf",
-     "pages": 2,
+     "paper": "g5-converting-units/priority-pre.pdf",
+     "key": "g5-converting-units/priority-pre-key.pdf",
+     "pages": 3,
      "minutes": 5,
      "items": [
       {
-       "id": "G5_MD_1-essential-pre-1",
+       "id": "G5_MD_1-priority-pre-1",
        "n": 1,
        "ccss": [
         "5.MD.A.1"
        ],
-       "prompt": "Convert.",
-       "form_prompt": "Convert. 4 km = (a) ___ m 9 m = (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4,000; 900",
-       "accept": [
-        "4,000; 900",
-        "4000; 900",
-        "4,000, 900"
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Circle the best unit for the capacity of a bucket.",
+       "form_prompt": "Circle the best unit for the capacity of a bucket.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "kg",
+        "mL",
+        "L"
        ],
-       "paper_answer": "900 cm",
-       "answer_full": "4,000 m. 900 cm.",
+       "answer": "L",
+       "accept": [
+        "L",
+        "l"
+       ],
+       "paper_answer": "L",
+       "answer_full": "L",
        "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"4 km = blank m 9 m = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"4 km = blank m 9 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the best unit for the capacity of a bucket.\" Point to the picture. Read the choices: \"kg\", \"mL\", \"L\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the best unit for the capacity of a bucket.\" Point to the picture. Read the choices: \"kg\", \"mL\", \"L\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4 km = ___ m 9 m = ___ cm",
+       "answer_line": "kg mL L",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G5_Metric_measures",
+        "title": "Metric measures",
+        "url": "/lessons/g5-metric-measures/",
+        "week": "W16",
+        "problem": "You Do 3",
+        "helper": "icon"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Circle True or False for each one.",
+       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True. False (about 2 m). True.",
+       "points": 1,
+       "help": "Say: \"Circle True or False for each one.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False for each one.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A spoon holds about 5 mL. True False A door is about 2 km tall. True False A car has a mass of about 1 t. True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-pre-1.png",
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-pre-2.png",
        "source_lesson": {
-        "id": "G5_Convert_metric_measures",
-        "title": "Convert metric measures",
-        "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W20",
-        "problem": "Exit ticket 1",
+        "id": "G5_Metric_measures",
+        "title": "Metric measures",
+        "url": "/lessons/g5-metric-measures/",
+        "week": "W16",
+        "problem": "You Do 5",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G5_MD_1-essential-pre-2",
-       "n": 2,
+       "id": "G5_MD_1-priority-pre-3",
+       "n": 3,
        "ccss": [
         "5.MD.A.1"
        ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
        "prompt": "Which is greater: 15 cm or 1.5 m? Show how you know.",
        "form_prompt": "Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "150; 1.5 m",
+       "answer": "150; . 1.5 m",
        "accept": [
-        "150; 1.5 m",
-        "150, 1.5 m",
-        "150; 1.5",
-        "150, 1.5"
+        "150; . 1.5 m",
+        "150, . 1.5 m"
        ],
        "paper_answer": "1.5 m = 150 cm",
        "answer_full": "1.5 m = 150 cm. 1.5 m is greater.",
@@ -1429,12 +788,12 @@
        "answer_line": "1.5 m = ___ cm ___ is greater.",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-pre-2.png",
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
         "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W20",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1442,135 +801,13 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_MD_1-essential-pre-3",
-       "n": 3,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
-       "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 2 kg",
-        "b) 1,208 g",
-        "c) 9.2 kg",
-        "d) 2,000 kg"
-       ],
-       "answer": "a) 2 kg",
-       "accept": [
-        "a) 2 kg",
-        "a",
-        "2 kg"
-       ],
-       "paper_answer": "a) 2 kg",
-       "answer_full": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
-       "points": 1,
-       "help": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-pre-3.png",
-       "source_lesson": {
-        "id": "G5_Calculate_with_metric_measures",
-        "title": "Calculate with metric measures",
-        "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W20",
-        "problem": "You Do 6",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_MD_1-essential-pre-4",
+       "id": "G5_MD_1-priority-pre-4",
        "n": 4,
        "ccss": [
         "5.MD.A.1"
        ],
-       "prompt": "1 foot = 12 inches. Convert 7 feet to inches.",
-       "form_prompt": "1 foot = 12 inches. Convert 7 feet to inches. 7 feet = ___ inches",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "84",
-       "accept": [
-        "84"
-       ],
-       "paper_answer": "84",
-       "answer_full": "84",
-       "points": 1,
-       "help": "Say: \"1 foot = 12 inches. Convert 7 feet to inches.\" Read the answer line: \"7 feet = blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 foot = 12 inches. Convert 7 feet to inches.\" Read the answer line: \"7 feet = blank inches\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "7 feet = ___ inches",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-pre-4.png",
-       "source_lesson": {
-        "id": "G5_Imperial_measures",
-        "title": "Imperial measures",
-        "url": "/lessons/g5-imperial-measures/",
-        "week": "W21",
-        "problem": "Exit ticket 1",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_MD_1-essential-pre-5",
-       "n": 5,
-       "ccss": [
-        "5.MD.A.1"
-       ],
-       "prompt": "1 pound = 16 ounces. Convert 160 ounces to pounds.",
-       "form_prompt": "1 pound = 16 ounces. Convert 160 ounces to pounds. 160 ounces = ___ pounds",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "10",
-       "accept": [
-        "10"
-       ],
-       "paper_answer": "10",
-       "answer_full": "10",
-       "points": 1,
-       "help": "Say: \"1 pound = 16 ounces. Convert 160 ounces to pounds.\" Read the answer line: \"160 ounces = blank pounds\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1 pound = 16 ounces. Convert 160 ounces to pounds.\" Read the answer line: \"160 ounces = blank pounds\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "160 ounces = ___ pounds",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-pre-5.png",
-       "source_lesson": {
-        "id": "G5_Imperial_measures",
-        "title": "Imperial measures",
-        "url": "/lessons/g5-imperial-measures/",
-        "week": "W21",
-        "problem": "Exit ticket 2",
-        "helper": "Constant"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      }
-     ]
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "g5-converting-units/essential-post.pdf",
-     "key": "g5-converting-units/essential-post-key.pdf",
-     "pages": 2,
-     "minutes": 5,
-     "items": [
-      {
-       "id": "G5_MD_1-essential-post-1",
-       "n": 1,
-       "ccss": [
-        "5.MD.A.1"
-       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
        "prompt": "Convert.",
        "form_prompt": "Convert. 2 km = (a) ___ m 7 m = (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1591,12 +828,12 @@
        "answer_line": "2 km = ___ m 7 m = ___ cm",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-post-1.png",
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G5_Convert_metric_measures",
         "title": "Convert metric measures",
         "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W20",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1604,49 +841,13 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_MD_1-essential-post-2",
-       "n": 2,
+       "id": "G5_MD_1-priority-pre-5",
+       "n": 5,
        "ccss": [
         "5.MD.A.1"
        ],
-       "prompt": "Convert.",
-       "form_prompt": "Convert. 5 kg = (a) ___ g 3 L = (b) ___ mL Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5,000; 3,000",
-       "accept": [
-        "5,000; 3,000",
-        "5000; 3000",
-        "5,000, 3,000"
-       ],
-       "paper_answer": "3,000 mL",
-       "answer_full": "5,000 g. 3,000 mL.",
-       "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g 3 L = blank mL\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"5 kg = blank g 3 L = blank mL\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "5 kg = ___ g 3 L = ___ mL",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-post-2.png",
-       "source_lesson": {
-        "id": "G5_Convert_metric_measures",
-        "title": "Convert metric measures",
-        "url": "/lessons/g5-convert-metric-measures/",
-        "week": "W20",
-        "problem": "You Do 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G5_MD_1-essential-post-3",
-       "n": 3,
-       "ccss": [
-        "5.MD.A.1"
-       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
        "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
        "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
        "form": "as on paper",
@@ -1672,12 +873,63 @@
        "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-post-3.png",
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
         "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W20",
+        "week": "W17",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "g5-converting-units/priority-post.pdf",
+     "key": "g5-converting-units/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 5,
+     "items": [
+      {
+       "id": "G5_MD_1-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Write the best unit for each one: m, km, kg or L.",
+       "form_prompt": "Write the best unit for each one: m, km, kg or L. the length of a road: (a) ___ the mass of a child: (b) ___ the water in a bath: (c) ___ the length of a classroom: (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "km; kg; L; m",
+       "accept": [
+        "km; kg; L; m",
+        "km, kg, L, m",
+        "km; kg; l; m"
+       ],
+       "paper_answer": "km. kg",
+       "answer_full": "km. kg. L. m.",
+       "points": 1,
+       "help": "Say: \"Write the best unit for each one: m, km, kg or L.\" Read the answer line: \"the length of a road: blank the mass of a child: blank the water in a bath: blank the length of a classroom: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the best unit for each one: m, km, kg or L.\" Read the answer line: \"the length of a road: blank the mass of a child: blank the water in a bath: blank the length of a classroom: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "the length of a road: ___ the mass of a child: ___ the water in a bath: ___ the length of a classroom: ___",
+       "scoring": "teacher",
+       "picture": false,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-post-1.png",
+       "source_lesson": {
+        "id": "G5_Metric_measures",
+        "title": "Metric measures",
+        "url": "/lessons/g5-metric-measures/",
+        "week": "W16",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -1685,73 +937,504 @@
        "numbers_changed": {}
       },
       {
-       "id": "G5_MD_1-essential-post-4",
-       "n": 4,
+       "id": "G5_MD_1-priority-post-2",
+       "n": 2,
        "ccss": [
         "5.MD.A.1"
        ],
-       "prompt": "Convert 7 pounds to ounces.",
-       "form_prompt": "Convert 7 pounds to ounces. ___ ounces",
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Circle the best unit for the length of a soccer field. Explain why.",
+       "form_prompt": "Circle the best unit for the length of a soccer field. Explain why.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "112",
-       "accept": [
-        "112"
+       "kind": "choice",
+       "choices": [
+        "km",
+        "m"
        ],
-       "paper_answer": "112",
-       "answer_full": "112",
+       "answer": "m",
+       "accept": [
+        "m"
+       ],
+       "paper_answer": "m",
+       "answer_full": "m (about 100 m). A km is 1,000 m: too long.",
        "points": 1,
-       "help": "Say: \"Convert 7 pounds to ounces.\" Point to the picture. Read the answer line: \"blank ounces\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert 7 pounds to ounces.\" Point to the picture. Read the answer line: \"blank ounces\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the best unit for the length of a soccer field. Explain why.\" Read the choices: \"km\", \"m\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the best unit for the length of a soccer field. Explain why.\" Read the choices: \"km\", \"m\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ ounces",
+       "answer_line": "km m",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-post-4.png",
+       "picture": false,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-post-2.png",
        "source_lesson": {
-        "id": "G5_Imperial_measures",
-        "title": "Imperial measures",
-        "url": "/lessons/g5-imperial-measures/",
-        "week": "W21",
-        "problem": "You Do 7",
-        "helper": "TBL"
+        "id": "G5_Metric_measures",
+        "title": "Metric measures",
+        "url": "/lessons/g5-metric-measures/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_1-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 6,000 g = (a) ___ kg 80 mm = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 8",
+       "accept": [
+        "6; 8",
+        "6, 8"
+       ],
+       "paper_answer": "8 cm",
+       "answer_full": "6 kg. 8 cm.",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"6,000 g = blank kg 80 mm = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"6,000 g = blank kg 80 mm = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6,000 g = ___ kg 80 mm = ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-post-3.png",
+       "source_lesson": {
+        "id": "G5_Convert_metric_measures",
+        "title": "Convert metric measures",
+        "url": "/lessons/g5-convert-metric-measures/",
+        "week": "W16",
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G5_MD_1-essential-post-5",
+       "id": "G5_MD_1-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 2.5 kg = (a) ___ g 0.5 L = (b) ___ mL 1.25 m = (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2,500; 500; 125",
+       "accept": [
+        "2,500; 500; 125",
+        "2500; 500; 125",
+        "2,500, 500, 125"
+       ],
+       "paper_answer": "125 cm",
+       "answer_full": "2,500 g. 500 mL. 125 cm.",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"2.5 kg = blank g 0.5 L = blank mL 1.25 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"2.5 kg = blank g 0.5 L = blank mL 1.25 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2.5 kg = ___ g 0.5 L = ___ mL 1.25 m = ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-post-4.png",
+       "source_lesson": {
+        "id": "G5_Convert_metric_measures",
+        "title": "Convert metric measures",
+        "url": "/lessons/g5-convert-metric-measures/",
+        "week": "W16",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_1-priority-post-5",
        "n": 5,
        "ccss": [
         "5.MD.A.1"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 1 foot = ___ inches",
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
+       "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "12",
-       "accept": [
-        "12"
+       "kind": "choice",
+       "choices": [
+        "a) 2 kg",
+        "b) 1,208 g",
+        "c) 9.2 kg",
+        "d) 2,000 kg"
        ],
-       "paper_answer": "12",
-       "answer_full": "12",
+       "answer": "a) 2 kg",
+       "accept": [
+        "a) 2 kg",
+        "a",
+        "2 kg"
+       ],
+       "paper_answer": "a) 2 kg",
+       "answer_full": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
        "points": 1,
-       "help": "Say: \"Complete.\" Read the answer line: \"1 foot = blank inches\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1 foot = blank inches\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1 foot = ___ inches",
+       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-converting-units/paper/G5_MD_1-essential-post-5.png",
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-priority-post-5.png",
        "source_lesson": {
-        "id": "G5_Imperial_measures",
-        "title": "Imperial measures",
-        "url": "/lessons/g5-imperial-measures/",
-        "week": "W21",
+        "id": "G5_Calculate_with_metric_measures",
+        "title": "Calculate with metric measures",
+        "url": "/lessons/g5-calculate-with-metric-measures/",
+        "week": "W17",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W17",
+   "lessons": [
+    {
+     "id": "G5_Convert_metric_measures",
+     "title": "Convert metric measures",
+     "week": "W16",
+     "codes": [
+      "5.MD.A.1",
+      "4.MD.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G5_Calculate_with_metric_measures",
+     "title": "Calculate with metric measures",
+     "week": "W17",
+     "codes": [
+      "5.MD.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G5.MD.1 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G5_Convert_metric_measures as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.1 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G5_Convert_metric_measures as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.1 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_Calculate_with_metric_measures as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.1 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Convert_metric_measures as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.1 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G5_Convert_metric_measures as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.MD.1 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G5_Calculate_with_metric_measures as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "g5-converting-units/essential-pre.pdf",
+     "key": "g5-converting-units/essential-pre-key.pdf",
+     "pages": 3,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G5_MD_1-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Which is greater: 15 cm or 1.5 m? Show how you know.",
+       "form_prompt": "Which is greater: 15 cm or 1.5 m? Show how you know. 1.5 m = (a) ___ cm (b) ___ is greater. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "150; . 1.5 m",
+       "accept": [
+        "150; . 1.5 m",
+        "150, . 1.5 m"
+       ],
+       "paper_answer": "1.5 m = 150 cm",
+       "answer_full": "1.5 m = 150 cm. 1.5 m is greater.",
+       "points": 1,
+       "help": "Say: \"Which is greater: 15 cm or 1.5 m? Show how you know.\" Read the answer line: \"1.5 m = blank cm blank is greater.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which is greater: 15 cm or 1.5 m? Show how you know.\" Read the answer line: \"1.5 m = blank cm blank is greater.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1.5 m = ___ cm ___ is greater.",
+       "scoring": "teacher",
+       "picture": false,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G5_Convert_metric_measures",
+        "title": "Convert metric measures",
+        "url": "/lessons/g5-convert-metric-measures/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_1-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 2 km = (a) ___ m 7 m = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2,000; 700",
+       "accept": [
+        "2,000; 700",
+        "2000; 700",
+        "2,000, 700"
+       ],
+       "paper_answer": "700 cm",
+       "answer_full": "2,000 m. 700 cm.",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"2 km = blank m 7 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"2 km = blank m 7 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2 km = ___ m 7 m = ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G5_Convert_metric_measures",
+        "title": "Convert metric measures",
+        "url": "/lessons/g5-convert-metric-measures/",
+        "week": "W16",
         "problem": "You Do 1",
-        "helper": "Constant"
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_1-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
+       "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 2 kg",
+        "b) 1,208 g",
+        "c) 9.2 kg",
+        "d) 2,000 kg"
+       ],
+       "answer": "a) 2 kg",
+       "accept": [
+        "a) 2 kg",
+        "a",
+        "2 kg"
+       ],
+       "paper_answer": "a) 2 kg",
+       "answer_full": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
+       "points": 1,
+       "help": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G5_Calculate_with_metric_measures",
+        "title": "Calculate with metric measures",
+        "url": "/lessons/g5-calculate-with-metric-measures/",
+        "week": "W17",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 9"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "g5-converting-units/essential-post.pdf",
+     "key": "g5-converting-units/essential-post-key.pdf",
+     "pages": 1,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G5_MD_1-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 6,000 g = (a) ___ kg 80 mm = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 8",
+       "accept": [
+        "6; 8",
+        "6, 8"
+       ],
+       "paper_answer": "8 cm",
+       "answer_full": "6 kg. 8 cm.",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"6,000 g = blank kg 80 mm = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"6,000 g = blank kg 80 mm = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6,000 g = ___ kg 80 mm = ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-post-1.png",
+       "source_lesson": {
+        "id": "G5_Convert_metric_measures",
+        "title": "Convert metric measures",
+        "url": "/lessons/g5-convert-metric-measures/",
+        "week": "W16",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_1-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 2.5 kg = (a) ___ g 0.5 L = (b) ___ mL 1.25 m = (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2,500; 500; 125",
+       "accept": [
+        "2,500; 500; 125",
+        "2500; 500; 125",
+        "2,500, 500, 125"
+       ],
+       "paper_answer": "125 cm",
+       "answer_full": "2,500 g. 500 mL. 125 cm.",
+       "points": 1,
+       "help": "Say: \"Convert.\" Read the answer line: \"2.5 kg = blank g 0.5 L = blank mL 1.25 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Convert.\" Read the answer line: \"2.5 kg = blank g 0.5 L = blank mL 1.25 m = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2.5 kg = ___ g 0.5 L = ___ mL 1.25 m = ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-post-2.png",
+       "source_lesson": {
+        "id": "G5_Convert_metric_measures",
+        "title": "Convert metric measures",
+        "url": "/lessons/g5-convert-metric-measures/",
+        "week": "W16",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G5_MD_1-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.MD.A.1",
+       "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
+       "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 2 kg",
+        "b) 1,208 g",
+        "c) 9.2 kg",
+        "d) 2,000 kg"
+       ],
+       "answer": "a) 2 kg",
+       "accept": [
+        "a) 2 kg",
+        "a",
+        "2 kg"
+       ],
+       "paper_answer": "a) 2 kg",
+       "answer_full": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
+       "points": 1,
+       "help": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total of 1.2 kg and 800 g. Circle it.\" Read the choices: \"a) 2 kg\", \"b) 1,208 g\", \"c) 9.2 kg\", \"d) 2,000 kg\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-essential-post-3.png",
+       "source_lesson": {
+        "id": "G5_Calculate_with_metric_measures",
+        "title": "Calculate with metric measures",
+        "url": "/lessons/g5-calculate-with-metric-measures/",
+        "week": "W17",
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1760,5 +1443,363 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "G2",
+   "G3",
+   "G4"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (Grade 2) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 2; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": false,
+  "notes": [],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G5_Convert_metric_measures",
+    "key_title": "Convert metric measures",
+    "key_slug": "g5-convert-metric-measures",
+    "ccss": [
+     "5.MD.A.1"
+    ],
+    "rungs": {
+     "G2": {
+      "slug": "g2-equivalent-lengths-metres-and-centimetres",
+      "lesson": "G2_Equivalent_lengths_m_and_cm",
+      "title": "Equivalent lengths (meters and centimeters)"
+     },
+     "G3": {
+      "slug": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+      "lesson": "G3_Measure_and_estimate_mass_and_liquid_volume",
+      "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)"
+     },
+     "G4": {
+      "slug": "g4-convert-units-of-length",
+      "lesson": "G4_Convert_units_of_length",
+      "title": "Convert units of length"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G5_Calculate_with_metric_measures",
+    "key_title": "Calculate with metric measures",
+    "key_slug": "g5-calculate-with-metric-measures",
+    "ccss": [
+     "5.MD.A.1"
+    ],
+    "rungs": {
+     "G2": {
+      "slug": "g2-add-lengths",
+      "lesson": "G2_Add_lengths",
+      "title": "Add lengths"
+     },
+     "G3": {
+      "slug": "g3-hours-minutes-and-seconds",
+      "lesson": "G3_Hours_minutes_and_seconds",
+      "title": "Hours, minutes and seconds"
+     },
+     "G4": {
+      "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+      "lesson": "G4_Measurement_word_problems",
+      "title": "Measurement word problems: distance, time, mass, money and capacity"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 4,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G5.MD.1 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G2_Equivalent_lengths_m_and_cm as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.MD.1 Part 1 4",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 3 of G3_Hours_minutes_and_seconds as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.MD.1 Part 1 5",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 3 of G4_Convert_units_of_length as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.MD.1 Part 1 6",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 2 of G4_Measurement_word_problems as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G5_MD_1-part1-G2-1",
+    "n": 1,
+    "ccss": [
+     "2.MD.A.1"
+    ],
+    "review": false,
+    "ccss_label": "2.MD.A.1",
+    "prompt": "Complete the double number line.",
+    "form_prompt": "Complete the double number line. How many do you complete? Type the number. Type the 2 answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "200; 400",
+    "accept": [
+     "200; 400",
+     "200, 400"
+    ],
+    "paper_answer": "200",
+    "answer_full": "200 · 400",
+    "points": 1,
+    "help": "Say: \"Complete the double number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Complete the double number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-part1-G2-1.png",
+    "source_lesson": {
+     "id": "G2_Equivalent_lengths_m_and_cm",
+     "title": "Equivalent lengths (meters and centimeters)",
+     "url": "/lessons/g2-equivalent-lengths-metres-and-centimetres/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "dnl"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 1,
+    "rung": "g2-equivalent-lengths-metres-and-centimetres"
+   },
+   {
+    "id": "G5_MD_1-part1-G2-2",
+    "n": 2,
+    "ccss": [
+     "2.MD.B.5"
+    ],
+    "review": false,
+    "ccss_label": "2.MD.B.5",
+    "prompt": "Complete the column addition. The lengths are in cm.",
+    "form_prompt": "Complete the column addition. The lengths are in cm. How many do you complete? Type the number.",
+    "form": "rephrased",
+    "kind": "number",
+    "choices": [],
+    "answer": "93",
+    "accept": [
+     "93"
+    ],
+    "paper_answer": "93 cm",
+    "answer_full": "93 cm",
+    "points": 1,
+    "help": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Complete the column addition. The lengths are in cm.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-part1-G2-2.png",
+    "source_lesson": {
+     "id": "G2_Add_lengths",
+     "title": "Add lengths",
+     "url": "/lessons/g2-add-lengths/",
+     "week": "W00",
+     "problem": "You Do 2",
+     "helper": "colc"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "35": "25",
+     "48": "68",
+     "83": "93"
+    },
+    "grade": "G2",
+    "skill": 2,
+    "rung": "g2-add-lengths"
+   },
+   {
+    "id": "G5_MD_1-part1-G3-1",
+    "n": 3,
+    "ccss": [
+     "3.MD.A.2"
+    ],
+    "review": false,
+    "ccss_label": "3.MD.A.2",
+    "prompt": "Read the mass.",
+    "form_prompt": "Read the mass. ___ g",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "150",
+    "accept": [
+     "150"
+    ],
+    "paper_answer": "150 g",
+    "answer_full": "150 g",
+    "points": 1,
+    "help": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Read the mass.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ g",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-part1-G3-1.png",
+    "source_lesson": {
+     "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
+     "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
+     "url": "/lessons/g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "dial"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "450": "150",
+     "500": "200"
+    },
+    "grade": "G3",
+    "skill": 1,
+    "rung": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   },
+   {
+    "id": "G5_MD_1-part1-G3-2",
+    "n": 4,
+    "ccss": [
+     "3.MD.A.1"
+    ],
+    "review": false,
+    "ccss_label": "3.MD.A.1",
+    "prompt": "Circle the time it takes to brush your teeth.",
+    "form_prompt": "Circle the time it takes to brush your teeth.",
+    "form": "as on paper",
+    "kind": "choice",
+    "choices": [
+     "2 hours",
+     "2 minutes",
+     "2 seconds"
+    ],
+    "answer": "2 minutes",
+    "accept": [
+     "2 minutes"
+    ],
+    "paper_answer": "2 minutes",
+    "answer_full": "2 minutes",
+    "points": 1,
+    "help": "Say: \"Circle the time it takes to brush your teeth.\" Read the choices: \"2 hours\", \"2 minutes\", \"2 seconds\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the time it takes to brush your teeth.\" Read the choices: \"2 hours\", \"2 minutes\", \"2 seconds\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "2 hours 2 minutes 2 seconds",
+    "scoring": "auto",
+    "picture": false,
+    "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-part1-G3-2.png",
+    "source_lesson": {
+     "id": "G3_Hours_minutes_and_seconds",
+     "title": "Hours, minutes and seconds",
+     "url": "/lessons/g3-hours-minutes-and-seconds/",
+     "week": "W00",
+     "problem": "You Do 3",
+     "helper": "Constant"
+    },
+    "how": "as in the lesson, no number to change, choices in a new order",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 2,
+    "rung": "g3-hours-minutes-and-seconds"
+   },
+   {
+    "id": "G5_MD_1-part1-G4-1",
+    "n": 5,
+    "ccss": [
+     "4.MD.A.1"
+    ],
+    "review": false,
+    "ccss_label": "4.MD.A.1",
+    "prompt": "Write the length of the pencil.",
+    "form_prompt": "Write the length of the pencil. (a) ___ cm = (b) ___ mm Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "6; 60",
+    "accept": [
+     "6; 60",
+     "6, 60"
+    ],
+    "paper_answer": "6 cm = 60 mm",
+    "answer_full": "6 cm = 60 mm",
+    "points": 1,
+    "help": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Write the length of the pencil.\" Point to the picture. Read the answer line: \"blank cm = blank mm\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ cm = ___ mm",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-part1-G4-1.png",
+    "source_lesson": {
+     "id": "G4_Convert_units_of_length",
+     "title": "Convert units of length",
+     "url": "/lessons/g4-convert-units-of-length/",
+     "week": "W00",
+     "problem": "You Do 3",
+     "helper": "ruler_mm"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G4",
+    "skill": 1,
+    "rung": "g4-convert-units-of-length"
+   },
+   {
+    "id": "G5_MD_1-part1-G4-2",
+    "n": 6,
+    "ccss": [
+     "4.MD.A.2"
+    ],
+    "review": false,
+    "ccss_label": "4.MD.A.2",
+    "prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples.",
+    "form_prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples. ___ g",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "600",
+    "accept": [
+     "600"
+    ],
+    "paper_answer": "600 g",
+    "answer_full": "600 g",
+    "points": 1,
+    "help": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ g",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-converting-units/img/G5_MD_1-part1-G4-2.png",
+    "source_lesson": {
+     "id": "G4_Measurement_word_problems",
+     "title": "Measurement word problems: distance, time, mass, money and capacity",
+     "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+     "week": "W00",
+     "problem": "You Do 2",
+     "helper": "bm"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G4",
+    "skill": 2,
+    "rung": "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   }
+  ]
  }
 }

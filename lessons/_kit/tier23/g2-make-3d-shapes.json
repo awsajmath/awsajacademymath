@@ -1,0 +1,30 @@
+{
+ "slug": "g2-make-3d-shapes",
+ "lines": {
+  "9a5d1722c3": "Prerequisite first: 9 + 1 = 10. Then 6 is 1 and 5, so 10 + 5.",
+  "1c7404adf6": "Point: student points to each dog picture as the class counts. Then says the number.",
+  "15494f95d2": "Give the fact: 5 − 2 = 3 is written. Student says 5 tens − 2 tens.",
+  "6483579a92": "Give the first step: ones 4 + 5 = 9 is written. Student adds the tens.",
+  "71665a7d8a": "Choice of 2: cube or rectangular prism? Ask, are all the faces the same square?",
+  "009e4c4ba7": "Smaller: count the faces you can see first (3). Then turn it and count all 6.",
+  "97d66c52de": "Choice of 2: cube or rectangular prism? Ask, are the faces squares or rectangles?",
+  "113a5b1645": "Point: hold up a straw (edge), then a clay ball (vertex). Student points and says the word.",
+  "35da6e8b07": "Fewer: count the 4 edges of the top square only. Then the bottom 4, then the 4 up.",
+  "5a7baf2fa6": "Smaller: 1 layer of 4 first. Then add a layer of 4 on top.",
+  "045a614e82": "Fewer: count the 4 base straws first. Then the 4 going up.",
+  "9166001f2c": "Give the first step: top 4 edges and bottom 4 edges are marked. Student counts the 4 between.",
+  "0dafde15f3": "Smaller: 1 layer of 3 first. Then add a layer of 3.",
+  "a47b030f71": "Say it first: straws are edges. Then count the pyramid's 8 edges together.",
+  "368fecfa73": "Choice of 2: show a cube and a cone. Ask, which has a curved surface?",
+  "95b4581585": "Fewer: count the 3 base straws first. Then the 3 going up.",
+  "8ae6892e54": "Give the first step: front triangle 3, back triangle 3 are written. Student counts the 3 between.",
+  "ce49da643b": "Give the first step: a pyramid needs 8 straws and 5 balls is written. Student compares 10 and 6.",
+  "333a17a050": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1d8d2c4b2e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "968f5cda88": "Smaller: 1 layer of 2 first. Then add a layer of 2.",
+  "49e12ab587": "Choice of 2: show only b) and one wrong kit. Count the cube's edges first.",
+  "0b8e433668": "Smaller: the bottom row of 4 first. Then add 1 on top.",
+  "91cc2403e2": "Give the first step: 1 prism has 12 edges is written. Student adds 12 + 12.",
+  "442995d191": "Act it out: turn a real box on the desk. Ask, did any edge change?"
+ }
+}

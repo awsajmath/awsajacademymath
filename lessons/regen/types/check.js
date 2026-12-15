@@ -92,7 +92,7 @@
           if (String(Math.max(a, b)).length !== D || Math.max(a, b) <= 20) continue;
         }
         var c = add ? a + b : a - b, wrong, why;
-        if (t.k === 'w5' || t.k === 'w10' || t.k === 'w20') { wrong = c + (r() < 0.5 ? 1 : -1); why = fmt(wrong) + ' = counted the start number as a hop.'; }
+        if (t.k === 'w5' || t.k === 'w10' || t.k === 'w20') { wrong = c + (r() < 0.5 ? 1 : -1); why = fmt(wrong) + ' = counted the start number as a jump.'; }
         else if (t.k === 'tens') {
           if (r() < 0.5) { wrong = c / 10; why = fmt(wrong) + ' = left off the 0 of the tens.'; } else { wrong = c + (r() < 0.5 ? 10 : -10); why = fmt(wrong) + ' = counted the tens wrong.'; }
         } else if (t.k === '2d') { wrong = c + (r() < 0.5 ? 10 : -10); why = fmt(wrong) + ' = counted the tens wrong.'; }

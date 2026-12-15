@@ -46,6 +46,7 @@ main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
 .pic svg{width:100%;height:100%}
 .ans{display:flex;justify-content:center;align-items:flex-end;gap:7px;flex-wrap:nowrap;margin-top:auto;padding-top:6px;font-size:24px;white-space:nowrap}
 .pic.focus{flex-direction:column;font-weight:700;flex:1 0 auto}
+.pic.focus>.flines{align-self:stretch}
 .src{font-size:11.5px;color:#666;border-top:1px dashed #bbb;margin-top:8px;padding-top:4px;line-height:1.3}
 .src b{color:#333}
 .ans:has(.cm){padding-bottom:.95em}
@@ -134,11 +135,12 @@ main{flex:1;min-height:0;padding:12px 14px;overflow:hidden}
 <main id="main"><p class="note">Loading ...</p></main>
 <script src="../player/fullscreen-link.js"></script>
 <script src="regen.js"></script>
+<script src="../paper/clock.js"></script>
 <script>
 'use strict';
 // Strand plug-ins live in lessons/regen/strands/<name>.js. A file that is not there yet is skipped.
 // Add ?strands=a,b to load other names. Every type they register shows in the Type menu.
-const STRAND_FILES = ['addsub', 'multdiv', 'fractions'];
+const STRAND_FILES = ['addsub', 'multdiv', 'fractions', 'measure', 'clockmoney', 'rulerjug', 'charts', 'balance', 'compare', 'timetable', 'heavy'];
 const CPV = new Set(Object.keys(Regen.TYPES));
 const owner = {};
 const LEVEL_NAME = { original: 'Original', same: 'Same', easier: 'Easier', harder: 'Harder' };
@@ -206,7 +208,7 @@ function frameHTML(p, key, cm, avail) {
       const h = line.split('[]').length - 1;
       const sub = Object.assign({}, p, { frame: line, boxes: p.boxes.slice(k, k + h), answerParts: p.answerParts.slice(k, k + h), answer: '', meta: Object.assign({}, p.meta, { format: 'number' }) });
       k += h;
-      return '<div class="fl">' + frameHTML(sub, key, cm, avail) + '</div>';
+      return '<div class="fl">' + (h ? frameHTML(sub, key, cm, avail) : '<div class="frame">' + textHTML(line) + '</div>') + '</div>';
     }).join('') + '</div>';
   }
   const holes = p.frame.split('[]').length - 1;
@@ -245,9 +247,29 @@ function problemHTML(p, opts) {
   return (p.story ? '<div class="story">' + esc(p.story) + '</div>' : '') +
     '<div class="prompt">' + esc(p.prompt) + '</div>' + (big ? '' : fr) +
     (p.picture ? '<div class="pic">' + p.picture + '</div>' : '<div class="pic focus" style="--fs:1.6">' + fr + (p.focus ? '<div class="frame">' + textHTML(p.focus) + '</div>' : '') + '</div>') +
-    (inFrame(p) || slotted ? '' : '<div class="ans">' + answerHTML(p, opts.key, cm, null) + '</div>') +
+    // a drawing (meta.check 'teacher': draw the hands): no boxes; the key draws the right clock and the teacher checks
+    (p.meta && p.meta.check === 'teacher' ? (opts.key ? '<div class="keynote">' + esc(p.meta.checkNote || 'Teacher check: the drawing matches this clock.') + '</div>' : '') :
+      p.choices && p.choices.style === 'picture' ? '' /* circle the picture (compare.js): the key picture loops it */ : p.choices ? choicesHTML(p, opts.key, cm) : p.line ? lineHTML(p, opts.key, cm) : inFrame(p) || slotted ? '' : '<div class="ans">' + answerHTML(p, opts.key, cm, null) + '</div>') +
     (opts.key && opts.answerLine ? '<div class="keynote keyans">Answer: ' + esc(p.key.answer) + '</div>' : '') +
     (opts.key && p.key.mistake ? '<div class="keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '');
+}
+// lettered choices (the Easier rung of the answer-style ladder): a letter circle and the choice, one per line; the key rings the right one
+function choicesHTML(p, key, cm) {
+  // circle in place (choices.style 'circle'): the items on one line, no letters; pre / post: the sentence around them
+  if (p.choices.style === 'circle') {
+    const c = p.choices, ring = (it, i) => '<span style="display:inline-block;padding:.1em .45em;border-radius:1em;font-weight:700;border:2px solid ' + (key && i === c.right ? '#c62828;color:#c62828' : '#9aa5b1') + '">' + esc(it) + '</span>';
+    return '<div class="ans" style="display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.3em;font-size:' + (cm * 22).toFixed(1) + 'px">' +
+      (c.pre ? '<span>' + esc(c.pre) + '</span>' : '') + c.items.map((it, i) => (i && c.pre != null ? '<span>/</span>' : '') + ring(it, i)).join(c.pre != null ? '' : '<span style="width:.8em"></span>') +
+      (c.post ? '<span>' + esc(c.post) + '</span>' : '') + '</div>';
+  }
+  return '<div class="ans" style="display:block;font-size:' + (cm * 20).toFixed(1) + 'px">' + p.choices.items.map((it, i) =>
+    '<div style="display:flex;align-items:center;gap:.5em;margin:.25em 0' + (key && i === p.choices.right ? ';color:#c62828;font-weight:700' : '') + '"><span style="display:inline-flex;align-items:center;justify-content:center;width:1.5em;height:1.5em;border-radius:50%;background:#1565c0;color:#fff;font-weight:700;flex:none' + (key && i === p.choices.right ? ';box-shadow:0 0 0 3px #c62828' : '') + '">' + 'ABCD'[i] + '</span><span>' + esc(it) + '</span></div>').join('') + '</div>';
+}
+// a writing line (the Harder rung): the key writes the usual way and lists every other right way
+function lineHTML(p, key, cm) {
+  const a = p.line.accept;
+  return '<div class="ans" style="display:block;width:100%;max-width:14em;margin:.4em auto 0;font-size:' + (cm * 20).toFixed(1) + 'px"><div style="border-bottom:2px solid #1f2d3d;min-height:1.5em;line-height:1.5em;text-align:center' + (key ? ';color:#c62828;font-weight:700' : '') + '">' + (key ? esc(a[0]) : '&nbsp;') + '</div>' +
+    (key && a.length > 1 ? '<div class="keynote" style="text-align:center;white-space:normal">Also right: ' + a.slice(1).map(esc).join(' · ') + '</div>' : '') + '</div>';
 }
 // Options: def.demo = [{label, params, values, src}] (the lesson's own problems); else one option per grade.
 function optionsOf(type) {

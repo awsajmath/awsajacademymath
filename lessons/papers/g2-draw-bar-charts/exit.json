@@ -34,12 +34,12 @@
    "answer": "a bar up to 5",
    "answer_full": "a bar up to 5",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 394 284\" width=\"394\" height=\"284\"><line x1=\"70\" y1=\"238.0\" x2=\"386\" y2=\"238.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"247.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">0</text><line x1=\"70\" y1=\"201.3\" x2=\"386\" y2=\"201.3\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"210.7\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">1</text><line x1=\"70\" y1=\"164.7\" x2=\"386\" y2=\"164.7\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"174.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">2</text><line x1=\"70\" y1=\"128.0\" x2=\"386\" y2=\"128.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"137.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">3</text><line x1=\"70\" y1=\"91.3\" x2=\"386\" y2=\"91.3\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"100.7\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">4</text><line x1=\"70\" y1=\"54.7\" x2=\"386\" y2=\"54.7\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"64.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">5</text><line x1=\"70\" y1=\"18.0\" x2=\"386\" y2=\"18.0\" stroke=\"#b9c6d3\" stroke-width=\"1.6\"/><text x=\"60.0\" y=\"27.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"end\">6</text><rect x=\"106\" y=\"128.0\" width=\"104\" height=\"110.0\" fill=\"#5fb5ee\" stroke=\"#222\" stroke-width=\"2.4\" data-cell=\"0\"/><text x=\"158.0\" y=\"274.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Apple</text><text x=\"298.0\" y=\"274.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">Pear</text><line x1=\"70\" y1=\"12\" x2=\"70\" y2=\"238.0\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"70\" y1=\"238.0\" x2=\"386\" y2=\"238.0\" stroke=\"#222\" stroke-width=\"3\"/></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we draw one bar.",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; no prompting."
-   },
-   "inline_answer": true
+   }
   },
   {
    "id": "G2_Draw_bar_charts-exit-2",

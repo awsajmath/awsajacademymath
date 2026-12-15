@@ -13,7 +13,7 @@
   {
    "n": 2,
    "say": "Do the 4 warm-up boxes on your own.",
-   "ask": "What is 3 quarters of 12?",
+   "ask": "What is 3 fourths of 12?",
    "look_for": {
     "right": "1: 63 · 2: 6,500 · 3: 50° · 4: 9",
     "mistake": "Writes 3 for 4: finds 1/4 of 12 and stops, not taking 3 parts."
@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Last lesson we learned to substitute a number for a letter, and today we use a formula.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to substitute a number for a letter.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "If a = 10 and b = 4, what is 3a + b?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is the rule for squares and circles?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say what each letter stands for, then substitute.",
    "ask": "What does l stand for in l = 8s?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Each square has 2 circles.",
    "ask": "What is the formula for c?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Put 5 in place of s.",
    "ask": "What is 8 × 5?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Multiply first, then add 3.",
    "ask": "What is the cost for 4 hours?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Put 6 in place of t.",
    "ask": "What is 4 × 6?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Let's remember what a formula must have.",
    "ask": "Which is a formula?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Try it with 1 spider.",
    "ask": "Is Sam right?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "QR 5 to start, then QR 2 each day.",
    "ask": "What is the formula?",
    "look_for": {
@@ -119,16 +128,79 @@
    }
   },
   {
-   "n": 14,
-   "say": "Turn to page 3, start at ★, and go as far as you can.",
-   "ask": "What is l when s = 3?",
+   "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 24 · 2: 21 cm² · 3: 8 · 20 · 50 · 4: 6a · 5: 18; 21 · 6: 50; QR 70 · 7: 39 · False: 9 times 4 is 36, then add 3 · 8: P = 4t and A = t × t",
-    "mistake": "Writes 83 for 1: puts the 8 and the 3 side by side, not 8 × 3."
+    "right": "24",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
-   "n": 15,
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "21 cm²",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "8",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "6a",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "18",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "50",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "39",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "P = 4t and A = t × t",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 23,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is c when h = 2?",
    "look_for": {
@@ -137,7 +209,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 24,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is c when h = 5?",
    "look_for": {

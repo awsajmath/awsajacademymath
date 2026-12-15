@@ -34,12 +34,12 @@
    "answer": "4 eighths",
    "answer_full": "4 eighths",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 265 98\" width=\"265\" height=\"98\"><line x1=\"16.05\" y1=\"48.2\" x2=\"46.45\" y2=\"48.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"31.25\" y=\"39.7\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"31.25\" y=\"81.52000000000001\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">8</text><text x=\"80.85\" y=\"60.1\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">+</text><line x1=\"115.24999999999999\" y1=\"48.2\" x2=\"145.64999999999998\" y2=\"48.2\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"130.45\" y=\"39.7\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">1</text><text x=\"130.45\" y=\"81.52000000000001\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">8</text><text x=\"180.04999999999998\" y=\"60.1\" font-family=\"Andika, sans-serif\" font-size=\"34\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"206.39999999999998\" y1=\"48.2\" x2=\"257.2\" y2=\"48.2\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"210.54999999999998\" y=\"7.5\" width=\"42.5\" height=\"35.7\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"210.54999999999998\" y=\"53.2\" width=\"42.5\" height=\"35.7\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "Add 3 eighths + 1 eighth.",
     "ell": "Read the problem aloud once; point to “add”.",
     "tier2": "Fraction strips on the table; no adult prompting."
-   },
-   "inline_answer": true
+   }
   },
   {
    "id": "G3_Add_two_or_more_fractions-exit-2",
@@ -57,12 +57,12 @@
    "answer": "7 fifths = 1 and 2 fifths",
    "answer_full": "7 fifths = 1 and 2 fifths",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 390 88\" width=\"390\" height=\"88\"><line x1=\"14.75\" y1=\"43.0\" x2=\"42.75\" y2=\"43.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"28.75\" y=\"35.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">3</text><text x=\"28.75\" y=\"72.4\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"74.75\" y=\"53.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">+</text><line x1=\"106.75\" y1=\"43.0\" x2=\"134.75\" y2=\"43.0\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"120.75\" y=\"35.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">4</text><text x=\"120.75\" y=\"72.4\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"166.75\" y=\"53.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">=</text><line x1=\"192.0\" y1=\"43.0\" x2=\"238.0\" y2=\"43.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"196.25\" y=\"6.5\" width=\"37.5\" height=\"31.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><text x=\"215.0\" y=\"72.4\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">5</text><text x=\"263.25\" y=\"53.5\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" text-anchor=\"middle\">=</text><rect x=\"290.5\" y=\"17.5\" width=\"38.0\" height=\"51.0\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><line x1=\"336.5\" y1=\"43.0\" x2=\"382.5\" y2=\"43.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"340.75\" y=\"6.5\" width=\"37.5\" height=\"31.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/><rect x=\"340.75\" y=\"48.0\" width=\"37.5\" height=\"31.5\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\" rx=\"3\"/></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "Add 3 fifths + 4 fifths. Write a mixed number too.",
     "ell": "Point to “mixed number” on the word wall before students start.",
     "tier2": "Allow a fifths strip to fill one whole; no adult prompting."
-   },
-   "inline_answer": true
+   }
   }
  ]
 }

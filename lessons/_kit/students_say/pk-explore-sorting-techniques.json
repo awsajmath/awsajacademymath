@@ -1,0 +1,25 @@
+{
+ "slug": "pk-explore-sorting-techniques",
+ "scripts": {
+  "56b438e09d": "I look at the *color*. | I circle / [the green apple].",
+  "6720ebde23": "One touch, / *one number*. | 1, 2. / [2] fingers.",
+  "35d6a8416d": "*Match* means / find the same. | A cat and a cat. / I circle [the cat].",
+  "aebe57e35a": "I *sort*. / Stones go together. | I circle / [the 3 stones].",
+  "64f6aaec27": "I *sort* by color. / Is it red? | I touch / [the 2 red buttons].",
+  "999b811947": "Same color. / *Different* shape. | The color is [the same]. / The shape is [different].",
+  "cb7e9c4728": "I can sort / *different ways*. | I sorted / by [color].",
+  "2bd80a4bf5": "What is the *same* / in this hoop? | Red and not red. / I sorted by [color].",
+  "313e9d7eaa": "Same buttons. / *Another way*. | Big and small. / I sorted by [size].",
+  "5e4a4f5f1b": "Red and not red. / I sorted by *color*. | The last button is red. / It goes / [with the red buttons].",
+  "3dc6ac1a82": "I look at / the *holes*. | 2 holes and 4 holes. / I sorted by [holes].",
+  "341d953b78": "I look at / the *shape*. | Round and not round. / I sorted by [shape].",
+  "76a14f11d0": "I can sort / *another way*. | [Can fly] / and [cannot fly].",
+  "172c15a03c": "The *rule* tells me / where to stand. | [Hat] / and [no hat].",
+  "e552f96324": "I *sort* by size. / Is it big? | I circle / [the 3 big buttons].",
+  "f6ed145c07": "I *sort* by shape. / Is it round? | I circle / [the 3 round buttons].",
+  "f3090be58a": "I can sort / *different ways*. | I sorted / by [color]. / Another way is [size].",
+  "6142706486": "I *sort* by color. / Is it red? | I circle / [the 3 red buttons].",
+  "5bbb4d0685": "I *sort* by holes. / 2 holes or 4? | I circle / [the 3 buttons] / with 2 holes.",
+  "b5bcf6e031": "What is the *same* / in each hoop? | A [red] button here. / A [blue] button there."
+ }
+}

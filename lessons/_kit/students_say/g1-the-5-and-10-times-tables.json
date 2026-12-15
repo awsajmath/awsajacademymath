@@ -1,0 +1,29 @@
+{
+ "slug": "g1-the-5-and-10-times-tables",
+ "scripts": {
+  "27e60ba34b": "6 and 4 *make 10*. | 6 + 4 = [10].",
+  "85e4861669": "Each coin is 5 dh. / I *count in 5s*. | 5, 10, 15. / That is [15] dirhams.",
+  "76b995271c": "46 has 4 tens. / 64 has 6 tens. / *Fewer tens* is less. | [46] is less / than 64.",
+  "d0f9ac47e1": "4 × 5 is / 4 *groups of 5*. | 5, 10, 15, 20. / 4 × 5 = [20].",
+  "192dc98d5d": "I *count in 10s*. | 10, 20, 30, [40].",
+  "309b19a6b4": "3 × 5 is / 3 *groups of 5*. | 5, 10, 15. / 3 × 5 = [15].",
+  "81fa57d50f": "A rod is *1 ten*. / 4 rods are 4 tens. | 10, 20, 30, 40. / 4 × 10 = [40].",
+  "3ce63ffdf3": "*10 is double 5*. / 2 fives make 1 ten. | 4 × 5 = [20]. / 2 × 10 = [20].",
+  "a92ea25e2f": "2 fives make *1 ten*. / So 6 fives / make 3 tens. | 6 × 5 = [30]. / 3 × 10 = [30].",
+  "a70aa08b12": "*Multiples of 10* / are also multiples of 5. | 5s: [20], [25], [30]. / 10s: [40], [50], [60]. / Both: [10], [20], [30].",
+  "cf217021c0": "Ends in 0: / *both* tables. / Ends in 5: 5s only. | 35: [5s only]. / 80: [both]. / 65: [5s only].",
+  "6cdf0742d6": "4 fives make / *2 tens*. | 2 × 10 = [20]. / 4 × 5 = [20].",
+  "b7ea7f6d38": "6 groups each. / 5 is *less* than 10. | 6 × 5 is [less] / than 6 × 10.",
+  "626b122af0": "Each ten / is *2 fives*. | 3 × 10 = 30. / 3 × 10 = [6] × 5.",
+  "f0bd1fb0bf": "Each coin is 10 dh. / I *count in 10s*. | 10, 20, 30, 40. / 4 × 10 = [40] dirhams.",
+  "52c2ddced6": "*Multiples of 5* / end in 0 or 5. | The answers are / [25], [30], [45] and [50].",
+  "03d6512f93": "*Multiply*, / then add. | 3 × 5 = [15]. / 2 × 10 = [20]. / 15 + 20 = [35] dh.",
+  "50194d4662": "7 *fives*, / then 7 *tens*. | 7 × 5 = [35]. / 7 × 10 = [70].",
+  "bf6461c3a4": "Each ten / is *2 fives*. | 4 × 10 = 40. / 4 × 10 = [8] × 5.",
+  "194e805279": "5 *fives*, / then 5 *tens*. | 5 × 5 = [25]. / 5 × 10 = [50].",
+  "0002d47024": "*Multiples of 10* / end in 0. | The answers are / [20], [40] and [60].",
+  "befd5093c8": "2 fives make *1 ten*. | [1] × 10 = 2 × 5. / 5 × 10 = [10] × 5.",
+  "658d6933c5": "Only *multiples of 10* / are in both. | 40 ends in 0. / I circle [b) 40].",
+  "6b4020b290": "I *check* each fact. / 10s end in 0. | 7 × 10 = 70: [true]. / Both are 50: [true]. / 35 ends in 5: [false]."
+ }
+}

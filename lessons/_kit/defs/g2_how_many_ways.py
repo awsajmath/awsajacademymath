@@ -159,7 +159,7 @@ for p, g in zip(L["prereq"], [
         steps=["Read 4, 8, 12.", "Add 4 more.", "Write 16."],
         tools=[{"k": "numberline", "from": 0, "to": 20, "step": 4, "labels": [0, 4, 8, 12]}, {"k": "hundred", "multiples": 4}],
         point="Counting in 4s for the ×4 facts.", say="“4, 8, 12 … what comes next?”",
-        ell="Choral count with a clap on each 4.", tier2="Hop on a number line in 4s.",
+        ell="Choral count with a clap on each 4.", tier2="Jump on a number line in 4s.",
         watch="Writing 13. Response: “We count in 4s, not 1s.”"),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
@@ -407,3 +407,22 @@ set_nopencil(L, {
 # g2-sheet-pictures (5 Dec): the hats, scarves and table print large on paper (defs/_pic_size.py).
 from defs._pic_size import focus_on_paper as _focus  # noqa: E402
 _focus(L, 75, 120, which=[('ido', 0)])
+
+# ---------- rewrite-wordprob (Tim, 6 Dec, mockup rewrite-2): Read, Circle, Draw, Write, Solve with the schema name
+# (Equal groups), skip counting for the fact, one action per line, ending with a Why prompt answered by pointing ----------
+import defs._wordprob as WP  # noqa: E402
+
+
+def _eg(g, e, what, per):
+    run = ", ".join(str(e * i) for i in range(1, g + 1))
+    return dict(steps=["Read it two times.", f"Circle {g} and {e}.", f"Draw {g} groups of {e}.", f"Write {g} × {e} = ?",
+                       f"Skip count in {e}s: {run}.", f"Solve: {g} × {e} = {g * e} {what}.", f"Why? Point to one {per}'s group."])
+
+
+WP.rcdws(L, {}, {
+    ("ido", 0): _eg(3, 2, "ways", "hat"), ("ido", 1): _eg(4, 3, "ways", "hat"),
+    ("wedo", 0): _eg(4, 2, "ways", "fruit"), ("wedo", 1): _eg(3, 2, "outfits", "shirt"),
+    ("youdo", 0): _eg(2, 2, "ways", "hat"), ("youdo", 1): _eg(3, 2, "ways", "fruit"),
+    ("youdo", 3): _eg(4, 2, "outfits", "shirt"), ("youdo", 4): _eg(5, 3, "ways", "sandwich"),
+    ("exit", 0): _eg(3, 2, "ways", "hat"),
+})

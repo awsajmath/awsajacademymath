@@ -85,7 +85,7 @@ L = dict(
              a="3 counters in the empty frame: 10 and 3 is 13"),
     ],
     exit=[
-        dict(wide=True, prompt="Count on: 10, 11, 12, ___. Say what comes next.", svg=ntrack(10, 13, s=96, hide=(13,)), work="",
+        dict(wide=True, prompt="Count on: 10, 11, 12. Say what comes next.", svg=ntrack(10, 13, s=96, hide=(13,)), work="",
              a="13: 10, 11, 12, 13"),
     ],
 )

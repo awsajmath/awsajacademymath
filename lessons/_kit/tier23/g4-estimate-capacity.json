@@ -1,0 +1,28 @@
+{
+ "slug": "g4-estimate-capacity",
+ "lines": {
+  "367d9acc72": "Give the first step: 10 × 6 = 60 is written. Student takes away 1 six.",
+  "e5ddb46dc8": "Smaller: 1 gallon = 4 quarts first. Then count 4, 8, 12 for 3 gallons.",
+  "265f995c8f": "Choice of 2: 200 or 2,000? Say 1 km = 1,000 m first.",
+  "e1c3477fcf": "Smaller: 1 row of 6 first. Then count in 6s for 4 rows: 6, 12, 18, 24.",
+  "a3fd369358": "Choice of 2: 100 or 1,000? Say, kilo means 1,000, so 1 L = 1,000 mL.",
+  "994df0f577": "Prerequisite first: half of 10 is 5, half of 100 is 50. Then half of 1,000.",
+  "c076394ea2": "Pattern first: count in 250s together: 250, 500, 750, 1,000.",
+  "1e5ff66be1": "Say it first: point to half, say 500 mL. Point to full, say 1,000 mL.",
+  "d4445d3783": "Prerequisite first: double 2 is 4, so double 200 is 400.",
+  "83abfbd5b3": "Pattern first: count 250, 500, 750, 1,000 on 4 fingers.",
+  "4a65a1523f": "Smaller: half full with 100 mL first (200 mL). Then a fourth full.",
+  "08fd18fed1": "Choice of 2: which is nearly full, A or B? Then ask, which holds more?",
+  "63abd156e0": "Choice of 2: 5 mL or 5 L? Ask, is a spoon small or big?",
+  "7d77f877f1": "Prerequisite first: double 3 is 6, so double 300 is 600.",
+  "b8b01a7d63": "Fewer: read the water level only (600 mL). Then point to the top.",
+  "ead967e43f": "Choice of 2: 10 mL or 10 L? Ask, is a bucket small or big?",
+  "52054c77bc": "Pattern first: count in 250s on 4 fingers: 250, 500, 750, 1,000.",
+  "793b454a7b": "Give the first step: 3 × 200 = 600 is written. Student finds 1,000 − 600.",
+  "d964ec79e8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "30f2672c91": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0f42d32e59": "Fewer: do sentence 3 only (1,000 mL = 1 L). Then sentence 1.",
+  "2039f8dd54": "Fewer: order spoon and bucket only. Then put the cup between.",
+  "a746fe4e35": "Prerequisite first: half full with 200 mL, so full is 2 × 200. Then ask, is Tiny right?"
+ }
+}

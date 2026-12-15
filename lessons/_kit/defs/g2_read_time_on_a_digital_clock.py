@@ -239,7 +239,7 @@ warm(L, [
     Wn("In this box we find the bond to 60.", ["Start at 45.", "Count on in 5s to 60: 50, 55, 60.", "That is 15."],
        "Count on from 45 to 60 to find the missing part.", "Frame: “45 and ___ make 60.”", "Use a number line from 40 to 60.",
        "Writing 25. Response: “Count on to 60, not 70.”", [NL(40, 60, 5, jumps=[[45, 60, "+15"]]), PW(60, [45, "?"], answer=15)],
-       S(["Put a counter on 45. Hop in 5s to 60: 3 hops.", "3 fives is 15."], ["Draw a bar of 60. Mark 45. The rest is 15."], "“Count on to 60.”",
+       S(["Put a counter on 45. Jump in 5s to 60: 3 jumps.", "3 fives is 15."], ["Draw a bar of 60. Mark 45. The rest is 15."], "“Count on to 60.”",
          [NL(40, 60, 5, jumps=[[45, 50, "+5"], [50, 55, "+5"], [55, 60, "+5"]]), PW(60, [45, "?"], answer=15)])),
     Wn("In this box we add 30 and 45.", ["30 is 3 tens.", "45 is 4 tens and 5 ones.", "7 tens and 5 ones: 75."],
        "Add the tens, then the ones.", "Frame: “3 tens and 4 tens is 7 tens.”", "Build both numbers with base 10.",

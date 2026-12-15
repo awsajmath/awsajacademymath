@@ -1,0 +1,70 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Angles in quadrilaterals",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Angles_in_quadrilaterals-exit-1",
+   "n": 1,
+   "prompt": "Find angle a.",
+   "kind": "number",
+   "answer_line": "a = ___ °",
+   "read_aloud": "Say: \"Find angle a.\" Point to the picture.",
+   "ccss": "4.MD.C.7, 5.G.B.3",
+   "source_lesson": {
+    "title": "Angles in quadrilaterals",
+    "url": "lessons/g5-angles-in-quadrilaterals/",
+    "problem": "Exit 1"
+   },
+   "answer": "97",
+   "answer_full": "97",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 728 420\" width=\"728\" height=\"420\"><polygon points=\"478.3,397.7 706.3,397.7 523.1,22.0 22.0,194.5\" fill=\"#cfe0f5\" stroke=\"#222\" stroke-width=\"5\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M504.3,397.7 A26,26 0 0 0 454.6,387.1\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.5\"/><text x=\"490.8\" y=\"354.8\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">156°</text><path d=\"M691.4,367.1 A34,34 0 0 0 672.3,397.7\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.5\"/><text x=\"639.3\" y=\"371.7\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">64°</text><path d=\"M498.5,30.5 A26,26 0 0 0 534.5,45.4\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.5\"/><text x=\"500.1\" y=\"93.3\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">a</text><path d=\"M53.1,208.4 A34,34 0 0 0 54.1,183.5\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.5\"/><text x=\"132.5\" y=\"215.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">43°</text></svg>",
+   "work": "<p class=\"frame\">a = <span class=\"box\"></span>°</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find a missing angle.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Angles_in_quadrilaterals-exit-2",
+   "n": 2,
+   "prompt": "Find angle x.",
+   "kind": "number",
+   "answer_line": "x = ___ °",
+   "read_aloud": "Say: \"Find angle x.\" Point to the picture.",
+   "ccss": "4.MD.C.7, 5.G.B.3",
+   "source_lesson": {
+    "title": "Angles in quadrilaterals",
+    "url": "lessons/g5-angles-in-quadrilaterals/",
+    "problem": "Exit 2"
+   },
+   "answer": "50",
+   "answer_full": "50",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 292 385\" width=\"292\" height=\"385\"><polygon points=\"22.0,363.0 270.0,363.0 270.0,22.0 22.0,230.1\" fill=\"#cfe0f5\" stroke=\"#222\" stroke-width=\"5\" stroke-linejoin=\"round\" data-cell=\"0\"/><path d=\"M42.0,363.0 L42.0,343.0 L22.0,343.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><text x=\"65.3\" y=\"335.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">90°</text><path d=\"M270.0,343.0 L250.0,343.0 L250.0,363.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3\"/><text x=\"226.7\" y=\"335.6\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">90°</text><path d=\"M244.0,43.9 A34,34 0 0 0 270.0,56.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.5\"/><text x=\"244.6\" y=\"92.2\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">x</text><path d=\"M22.0,256.1 A26,26 0 0 0 41.9,213.4\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.5\"/><text x=\"79.4\" y=\"272.7\" font-family=\"Andika, sans-serif\" font-size=\"44\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">130°</text></svg>",
+   "work": "<p class=\"frame\">x = <span class=\"box\"></span>°</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we find a missing angle.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "g2-compare-angles",
+ "lines": {
+  "01bbe17266": "Prerequisite first: double 5 is 10. Then double 7.",
+  "7130f34ed3": "Act it out: find a square corner on a book. Then hold it on the angle.",
+  "d6023aa024": "Smaller: double 40 first (80). Then 5 + 5. Then put them together.",
+  "aaa30d5996": "Smaller: half of 6 first. Then half of 12.",
+  "c679273d90": "Act it out: find a square corner on a book. Then hold it on the angle.",
+  "823356abb5": "Prerequisite first: which is greater, 8 or 5? Then point the open side at 8.",
+  "657f754791": "Prerequisite first: compare 4 tens and 3 tens. Then 43 and 34.",
+  "8c970779ee": "Act it out: arms make a square corner, then close (acute), then open wide (obtuse).",
+  "865c285d4d": "Choice of 2: show a very closed angle and a very wide one. Ask, which is acute?",
+  "9e6f05282c": "Choice of 2: show a very closed angle and a very wide one. Ask, which is obtuse?",
+  "8bd5dc490a": "Act it out: open 2 pencils and 2 rulers to the same turn. Ask, is the turn the same?",
+  "2cdebf370a": "Fewer: check A and B only. Ask, smaller or greater than a right angle?",
+  "d13d78d458": "Fewer: order 2 angles first: B and A. Then add the right angle C.",
+  "fcc0314aa9": "Choice of 2: show 2 o'clock and 4 o'clock. Ask, which hands are closer?",
+  "eff427b34e": "Point: student points to the right angle on the page, then to this angle. Ask, smaller?",
+  "cdf3439728": "Prerequisite first: name A, then name B. Then ask, which is less?",
+  "b607fbd7d9": "Fewer: draw the acute angle only. Start from a square corner and close it.",
+  "53014122bb": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "04d25b3e98": "Point: student points to the right angle on the page, then to this angle. Ask, greater?",
+  "47ab441e0d": "Fewer: check A and B only. Ask, smaller or greater than a right angle?",
+  "8efc351dce": "Choice of 2: show 2 o'clock and 4 o'clock. Ask, which hands are wider apart?",
+  "d92e651d5f": "Fewer: do sentences 1 and 3 only.",
+  "a526a15d7a": "Fewer: order 3 angles first: B, A, C. Then place D.",
+  "1d5226997b": "Say it first: acute is less than obtuse. Then write the sign."
+ }
+}

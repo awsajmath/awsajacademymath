@@ -1,0 +1,269 @@
+/* Kit tool: placescene (Position scene). New tool (Job 3, 13 Dec; design: Fable 5.2 brief). Its own file: tk/position.js stays as it is.
+   What it does: shows where things are. A thing and a place (on, under, in, next to, in front of, behind, above, below the table,
+   box, chair, bench ...), or places along a road or path (what comes first, what comes after), from the side or from above (a map).
+   Why it was made: 401 lesson set-ups named placescene, and the Position tool only has one teddy and one table.
+   Set-ups (as the lessons write them):
+     { scene: 'table' | 'park' | 'classroom' | 'bedroom', items: [[thing, word, place], ...], ask: word | 'first' | 'after X' | a question, hide }
+     A road or path: items [[place, 'on', 'road' | 'path'], ...] in order, path: [start, end], above: true (seen from above, a map).
+   Two items with the same thing (a ball on the table and a ball under it): two balls; the ask word says which one is the answer.
+   Touch (Try it): drag a thing to a dashed circle (it settles on the nearest); tap a thing = its position word shows (tap again: ?).
+   On a road: tap a place = the walker goes there. Show me: find the place, find the thing, the word in blue; Why and Class echo. */
+(function () {
+  'use strict';
+  const TK = window.AwsajTK, P1 = window.AwsajP1; if (!TK) return;
+  const { esc, NS, HELPBTN, size } = TK.util;
+  const BLUE = '#1857b8', INK = '#1d2733', GREY = '#8a93a0', C_Y = '#fde68a', C_YB = '#d4a514', C_O = '#ffd8b5', C_OB = '#e07a1f';
+  const SW = `stroke="${INK}" stroke-width="3" stroke-linejoin="round"`;
+  const SP = (c, x) => `<span class="dm-${c}">${esc(x)}</span>`;
+  const B = x => `<b>${esc(x)}</b>`;
+  const lc = w => String(w == null ? '' : w).trim().toLowerCase();
+  const cap = w => String(w).charAt(0).toUpperCase() + String(w).slice(1);
+  const the = w => /^[A-Z]/.test(String(w)) ? String(w) : 'the ' + w;
+
+  /* ---------------- pictures in a 100 x 100 box (the kit's own first: tools2 ICON, p1 MORE) */
+  const OWN = {
+    cat: c => `<path d="M24 40 l6 -26 l16 16 h8 l16 -16 l6 26" fill="${c}" ${SW}/><ellipse cx="50" cy="52" rx="28" ry="24" fill="${c}" ${SW}/><ellipse cx="50" cy="84" rx="26" ry="12" fill="${c}" ${SW}/><circle cx="40" cy="48" r="4" fill="${INK}"/><circle cx="60" cy="48" r="4" fill="${INK}"/><path d="M46 58 q4 4 8 0" fill="none" ${SW}/>`,
+    dog: c => `<ellipse cx="50" cy="54" rx="26" ry="24" fill="${c}" ${SW}/><ellipse cx="24" cy="50" rx="9" ry="20" fill="#7a4a24" ${SW}/><ellipse cx="76" cy="50" rx="9" ry="20" fill="#7a4a24" ${SW}/><circle cx="42" cy="48" r="4" fill="${INK}"/><circle cx="58" cy="48" r="4" fill="${INK}"/><ellipse cx="50" cy="62" rx="7" ry="5" fill="${INK}"/><ellipse cx="50" cy="88" rx="22" ry="9" fill="${c}" ${SW}/>`,
+    bird: c => `<ellipse cx="50" cy="58" rx="32" ry="24" fill="${c}" ${SW}/><circle cx="72" cy="38" r="16" fill="${c}" ${SW}/><path d="M86 38 l12 4 l-12 4z" fill="#f5a623" ${SW}/><circle cx="75" cy="34" r="3" fill="${INK}"/>`,
+    house: () => `<path d="M12 48 L50 14 L88 48z" fill="#c0504d" ${SW}/><rect x="20" y="48" width="60" height="44" fill="#f3d9a4" ${SW}/><rect x="42" y="64" width="16" height="28" fill="#8a5a2b" ${SW}/>`,
+    school: () => `<path d="M8 44 L50 16 L92 44z" fill="#c0504d" ${SW}/><rect x="14" y="44" width="72" height="48" fill="#e8b973" ${SW}/><rect x="44" y="64" width="12" height="28" fill="#6b4423" ${SW}/><rect x="22" y="54" width="14" height="12" fill="#dff1ff" ${SW}/><rect x="64" y="54" width="14" height="12" fill="#dff1ff" ${SW}/><path d="M50 16 V4 h14 v8 h-14" fill="#e53935" ${SW}/>`,
+    shop: () => `<rect x="14" y="36" width="72" height="56" fill="#fff" ${SW}/><path d="M10 36 h80 l-6 -16 h-68z" fill="#3b82f6" ${SW}/><rect x="24" y="52" width="24" height="18" fill="#dff1ff" ${SW}/><rect x="58" y="56" width="16" height="36" fill="#8a5a2b" ${SW}/>`,
+    tree: () => `<rect x="44" y="58" width="12" height="34" fill="#8a5a2b" ${SW}/><circle cx="50" cy="40" r="28" fill="#5cb85c" ${SW}/>`,
+    palms: () => `<path d="M46 92 q-2 -36 6 -60" fill="none" stroke="#8a5a2b" stroke-width="8"/><path d="M52 32 q-22 -10 -36 6 M52 32 q20 -14 36 2 M52 32 q-8 -20 -26 -20 M52 32 q10 -20 28 -18" fill="none" stroke="#2f9e44" stroke-width="7" stroke-linecap="round"/>`,
+    forest: () => [18, 50, 82].map((x, i) => `<path d="M${x} ${16 + (i % 2) * 8} L${x + 18} 70 H${x - 18}z" fill="#2f9e44" ${SW}/><rect x="${x - 4}" y="70" width="8" height="20" fill="#8a5a2b"/>`).join(''),
+    ducks: () => `<ellipse cx="50" cy="74" rx="44" ry="14" fill="#5bb8e8" ${SW}/>` + [30, 66].map(x => `<ellipse cx="${x}" cy="62" rx="14" ry="10" fill="#f5c518" ${SW}/><circle cx="${x + 10}" cy="50" r="7" fill="#f5c518" ${SW}/><path d="M${x + 16} 50 l7 2 l-7 2z" fill="#f28c28"/>`).join(''),
+    wolf: () => `<path d="M26 34 l8 -22 l10 16 h12 l10 -16 l8 22" fill="#8d99a6" ${SW}/><ellipse cx="50" cy="52" rx="26" ry="22" fill="#8d99a6" ${SW}/><path d="M50 56 l-10 18 h20z" fill="#cfd6de" ${SW}/><circle cx="41" cy="46" r="4" fill="${INK}"/><circle cx="59" cy="46" r="4" fill="${INK}"/>`,
+    grandma: () => `<circle cx="50" cy="28" r="16" fill="#f1c9a0" ${SW}/><path d="M34 22 q16 -18 32 0" fill="#d9d9d9" ${SW}/><path d="M30 92 l8 -46 h24 l8 46z" fill="#8e5bd6" ${SW}/>`,
+    park: () => `<rect x="6" y="70" width="88" height="22" rx="8" fill="#9bd47a" ${SW}/><path d="M26 70 V34 M74 70 V34 M22 34 H78" stroke="${INK}" stroke-width="5"/><path d="M40 34 V56 M60 34 V56 M36 56 h28" stroke="${INK}" stroke-width="3"/>`,
+    grass: () => `<rect x="6" y="64" width="88" height="28" rx="10" fill="#9bd47a" ${SW}/>` + [18, 34, 50, 66, 82].map(x => `<path d="M${x} 66 l-6 -18 M${x} 66 l0 -22 M${x} 66 l6 -18" stroke="#2f9e44" stroke-width="4" stroke-linecap="round"/>`).join(''),
+    river: () => `<path d="M2 50 q24 -16 48 0 t48 0 v30 q-24 -16 -48 0 t-48 0z" fill="#5bb8e8" ${SW}/>`,
+    mud: () => `<ellipse cx="50" cy="70" rx="44" ry="18" fill="#8a5a2b" ${SW}/><circle cx="34" cy="66" r="5" fill="#a9744a"/><circle cx="62" cy="74" r="6" fill="#a9744a"/>`,
+    cave: () => `<path d="M4 92 Q16 20 50 16 Q84 20 96 92z" fill="#9aa5b1" ${SW}/><path d="M30 92 Q34 50 50 48 Q66 50 70 92z" fill="#2b2f36"/>`,
+    cow: () => `<rect x="18" y="38" width="60" height="34" rx="14" fill="#fff" ${SW}/><circle cx="36" cy="52" r="7" fill="${INK}"/><circle cx="62" cy="60" r="6" fill="${INK}"/><rect x="72" y="26" width="22" height="22" rx="8" fill="#fff" ${SW}/><path d="M24 72 v18 M70 72 v18" ${SW}/>`,
+    cone: () => `<path d="M50 6 L78 84 H22z" fill="#f28c28" ${SW}/><path d="M38 44 h24 l5 14 h-34z" fill="#fff"/><rect x="12" y="84" width="76" height="12" rx="4" fill="#f28c28" ${SW}/>`,
+    bush: () => `<circle cx="32" cy="62" r="24" fill="#3fae5a" ${SW}/><circle cx="68" cy="62" r="24" fill="#3fae5a" ${SW}/><circle cx="50" cy="44" r="26" fill="#4cbf68" ${SW}/>`,
+    pond: () => `<ellipse cx="50" cy="70" rx="46" ry="20" fill="#5bb8e8" ${SW}/>`,
+    sun: () => `<circle cx="50" cy="50" r="22" fill="#ffc21a" stroke="#f28c28" stroke-width="3"/>` + Array.from({ length: 8 }, (_, i) => `<path d="M50 14 v-10" stroke="#ffc21a" stroke-width="6" stroke-linecap="round" transform="rotate(${i * 45} 50 50)"/>`).join(''),
+  };
+  const COL = { ball: '#3b82f6', teddy: '#9c6b3f', cat: '#f28c28', dog: '#c98a4a', duck: '#f5c518', frog: '#3fae5a', car: '#e53935', bird: '#4a90e2', square: '#3b82f6', circle: '#f5c518', triangle: '#e53935', cube: '#e53935', star: '#f5c518', apple: '#e53935' };
+  const ALIAS = { trees: 'forest', palm: 'palms', grandma: 'grandma', children: 'child', bananas: 'banana', apples: 'apple', strawberries: 'strawberry', plums: 'apple', pears: 'apple' };
+  function pic(kind, x, y, s) {
+    const k0 = lc(kind), k = ALIAS[k0] || k0, T2 = (window.AwsajTools2 || {}).ICON || {};
+    const c = COL[k] || (P1 ? P1.kindCol(k) : '#e53935');
+    let body = OWN[k] ? OWN[k](c) : T2[k] ? T2[k](c) : null;
+    if (body) return `<svg x="${x}" y="${y}" width="${s}" height="${s}" viewBox="0 0 100 100" overflow="visible">${body}</svg>`;
+    if (P1 && P1.hasKind(k)) return P1.pic(k, c, x, y, s);
+    // a sign with the word (a place the kit has no picture of)
+    return `<g><rect x="${x + s * 0.06}" y="${y + s * 0.3}" width="${s * 0.88}" height="${s * 0.4}" rx="10" fill="#fff" ${SW}/><text x="${x + s / 2}" y="${y + s * 0.58}" text-anchor="middle" font-size="${Math.min(26, s * 0.8 / Math.max(3, k.length) * 1.6)}" font-weight="800" fill="${INK}">${esc(kind)}</text></g>`;
+  }
+
+  /* ---------------- the places around a reference thing (feet x, y; scale; drawn behind it) */
+  const W = 760, H = 560, FLOOR = 470;
+  const REF = {                     // x0, x1, top (the surface), the floor; under: room under it
+    cone: { w: 130, top: 300, pic: 'cone' }, bush: { w: 220, top: 300, pic: 'bush' }, tree: { w: 220, top: 200, pic: 'tree' },
+    table: { w: 320, top: 290, under: true }, chair: { w: 170, top: 330, under: true, back: true }, bench: { w: 300, top: 360, under: true },
+    box: { w: 220, top: 340 }, school: { w: 300, top: 220, pic: 'school' }, bus: { w: 340, top: 300, pic: 'bus' }, swing: { w: 220, top: 230, pic: 'swing', under: true },
+    slide: { w: 240, top: 260, pic: 'slide' }, pond: { w: 300, top: 430, pic: 'pond' }, door: { w: 150, top: 200 }, cup: { w: 120, top: 380 },
+  };
+  const SING = { cones: 'cone', trees: 'tree', boxes: 'box', chairs: 'chair', bushes: 'bush' };
+  function refOf(name, cx = W / 2, sc = 1) {
+    const k0 = lc(name), k = SING[k0] || k0, r = REF[k] || { w: 200, top: 330, pic: k }, w = r.w * sc;
+    return Object.assign({}, r, { k, two: !!SING[k0], name: String(name), x0: cx - w / 2, x1: cx + w / 2, cx, w, sc, floor: FLOOR, top: FLOOR - (FLOOR - r.top) * sc });
+  }
+  // the reference things of a scene: each its own part of the picture (a chair on the left, a box on the right)
+  function refsOf(s) { const n = s.refs.length, sc = s.split ? (n > 2 ? 0.8 : 0.95) : n > 1 ? 0.62 : 1; return s.refs.map((r, j) => refOf(r, W * (j + 0.5) / n, sc)); }
+  function spotXY(R, w, n) {
+    const k = R.sc, o = (q) => Object.assign(q, { s: q.s * k });
+    switch (w) {
+      case 'on': return o({ x: R.cx, y: R.top, s: 1 });
+      case 'under': case 'below': return R.under ? o({ x: R.cx, y: R.floor, s: 0.85 }) : o({ x: R.cx, y: R.floor + 70 * k, s: 0.85, low: true });
+      case 'in': return o({ x: R.cx, y: R.top + 36 * k, s: 0.9, inside: true });
+      case 'next to': return o({ x: R.x1 + 100 * k, y: R.floor, s: 1 });
+      case 'in front of': return o({ x: R.cx + 30 * k, y: R.floor + 70 * k, s: 1.15 });
+      case 'behind': return o({ x: R.cx - 40 * k, y: R.top + 30 * k, s: 0.75, back: true });
+      case 'above': return o({ x: R.cx, y: R.top - 150 * k, s: 0.9 });
+      case 'between': return o({ x: R.cx, y: R.floor, s: 1 });
+      default: return o({ x: R.x0 - 100 * k, y: R.floor, s: 1 });
+    }
+  }
+  const WORDS = ['on', 'under', 'in', 'next to', 'in front of', 'behind', 'above'];
+
+  function refSVG(R, open) {
+    if (R.two) { const d = 170 * R.sc, one = x => refSVG(Object.assign({}, R, { two: false, cx: x, x0: x - R.w / 2, x1: x + R.w / 2 }), open); return one(R.cx - d) + one(R.cx + d); }
+    const st = `fill="#c98a4a" ${SW}`;
+    if (R.k === 'table') return `<rect x="${R.x0}" y="${R.top}" width="${R.w}" height="24" rx="6" ${st}/><rect x="${R.x0 + 16}" y="${R.top + 24}" width="22" height="${R.floor - R.top - 24}" ${st}/><rect x="${R.x1 - 38}" y="${R.top + 24}" width="22" height="${R.floor - R.top - 24}" ${st}/>`;
+    if (R.k === 'chair') return `<rect x="${R.x1 - 26}" y="${R.top - 140}" width="22" height="160" ${st}/><rect x="${R.x0}" y="${R.top}" width="${R.w}" height="22" rx="5" ${st}/><rect x="${R.x0 + 8}" y="${R.top + 22}" width="18" height="${R.floor - R.top - 22}" ${st}/><rect x="${R.x1 - 26}" y="${R.top + 22}" width="18" height="${R.floor - R.top - 22}" ${st}/>`;
+    if (R.k === 'bench') return `<rect x="${R.x0}" y="${R.top - 70}" width="${R.w}" height="18" rx="5" ${st}/><rect x="${R.x0}" y="${R.top}" width="${R.w}" height="20" rx="5" ${st}/><rect x="${R.x0 + 20}" y="${R.top + 20}" width="16" height="${R.floor - R.top - 20}" fill="#555"/><rect x="${R.x1 - 36}" y="${R.top + 20}" width="16" height="${R.floor - R.top - 20}" fill="#555"/>`;
+    if (R.k === 'box') return open ? `<path d="M${R.x0} ${R.top} l-30 -40 M${R.x1} ${R.top} l30 -40" stroke="#b0743c" stroke-width="10" stroke-linecap="round"/><rect x="${R.x0}" y="${R.top}" width="${R.w}" height="${R.floor - R.top}" fill="#d9a05b" ${SW}/>`
+      : `<rect x="${R.x0}" y="${R.top}" width="${R.w}" height="${R.floor - R.top}" fill="#d9a05b" ${SW}/><rect x="${R.x0 - 8}" y="${R.top - 4}" width="${R.w + 16}" height="22" fill="#c98a4a" ${SW}/>`;
+    if (R.k === 'swing') return `<path d="M${R.x0} ${R.floor} L${R.x0 + 30} ${R.top - 40} H${R.x1 - 30} L${R.x1} ${R.floor}" fill="none" stroke="#3b82f6" stroke-width="10"/><path d="M${R.cx - 40} ${R.top - 40} V${R.top + 60} M${R.cx + 40} ${R.top - 40} V${R.top + 60}" stroke="${INK}" stroke-width="3"/><rect x="${R.cx - 50}" y="${R.top + 60}" width="100" height="14" rx="4" fill="#e53935" ${SW}/>`;
+    if (R.k === 'slide') return `<path d="M${R.x0 + 40} ${R.floor} V${R.top - 20} M${R.x0 + 80} ${R.floor} V${R.top - 20}" stroke="${INK}" stroke-width="5"/><path d="M${R.x0 + 80} ${R.top - 10} L${R.x1} ${R.floor - 10}" stroke="#e53935" stroke-width="18" stroke-linecap="round"/>`;
+    if (R.k === 'bus') return `<rect x="${R.x0}" y="${R.top}" width="${R.w}" height="${R.floor - R.top - 30}" rx="24" fill="#ffd23f" ${SW}/>` + [0, 1, 2, 3].map(i => `<rect x="${R.x0 + 24 + i * 76}" y="${R.top + 20}" width="56" height="44" rx="8" fill="#dff1ff" ${SW}/>`).join('') + `<circle cx="${R.x0 + 70}" cy="${R.floor - 26}" r="24" fill="#333"/><circle cx="${R.x1 - 70}" cy="${R.floor - 26}" r="24" fill="#333"/>`;
+    if (R.k === 'door') return `<rect x="${R.x0}" y="${R.top}" width="${R.w}" height="${R.floor - R.top}" fill="#8a5a2b" ${SW}/><circle cx="${R.x1 - 24}" cy="${(R.top + R.floor) / 2}" r="8" fill="#f5c518"/>`;
+    const s = Math.min(R.w, R.floor - R.top + 20);
+    return pic(R.pic || R.k, R.cx - s / 2, R.floor - s, s);
+  }
+
+  /* ---------------- the set-up */
+  function parse(cfg) {
+    const items = (Array.isArray(cfg.items) ? cfg.items : []).filter(x => Array.isArray(x) && x.length >= 3).map(x => [String(x[0]), lc(x[1]), String(x[2])]);
+    const isPath = Array.isArray(cfg.path) || (items.length > 1 && items.every(x => /^(road|path)$/.test(lc(x[2]))));
+    const ask = String(cfg.ask == null ? '' : cfg.ask);
+    if (isPath) return { m: 'path', places: items.map(x => x[0]), road: lc((items[0] || [])[2]) || 'road', above: !!cfg.above, ask: lc(ask), at: 0, seen: {}, lit: [] };
+    if (items.length) {
+      // one picture each when the places would crowd one thing (in, on and behind the same box): A, B, C side by side
+      const split = items.length >= 3 || (items.length > 1 && items.some(x => x[1] === 'in'));
+      const refs = split ? items.slice(0, 3).map(x => x[2]) : [...new Set(items.map(x => x[2]))].slice(0, 2);
+      const things = (split ? items.slice(0, 3) : items.filter(x => refs.includes(x[2]))).map((x, i) => ({ k: x[0], w: x[1], r: split ? i : refs.indexOf(x[2]), i }));
+      // the asked words (one, or a list: "in, behind, on"); a thing's name asks where that thing is
+      const asks = lc(ask).split(/\s*,\s*/).filter(Boolean);
+      let ans = asks.map(a => things.findIndex(t => t.w === a)).filter(i => i >= 0);
+      if (!ans.length && things.length === 1 && lc(things[0].k) === lc(ask)) ans = [0];
+      return { m: 'spot', split, refs, things, ask: lc(ask), ans: [...new Set(ans)], seen: {}, lit: [], open: things.some(t => t.w === 'in') };
+    }
+    // only a question: the two things it names, in a row (no Show me: the picture is on the slide)
+    const m = ask.match(/(?:the|a)\s+(\w+)\s+.*?(?:the|a)\s+(\w+)\?*$/i);
+    return { m: 'row', names: m ? [m[1], m[2]] : ['ball', 'box'], ask, seen: {}, lit: [] };
+  }
+
+  const def = {
+    key: 'placescene', title: 'Position scene', icon: '🧭', place: 'tab', kit: 'Shapes', headH: 0, winId: 'p-place', ctrlAt: 'under',
+    winW: (ctx, AW) => Math.min(AW * 0.6, 900),
+    init(cfg) { const s = parse(cfg || {}); s.rev = {}; s.hide = (cfg || {}).hide !== false; return s; },
+    fix(ctx) { const s = ctx.s; s.rev = s.rev || {}; s.lit = s.lit || []; s.seen = s.seen || {}; },
+    hideAnswer(cfg) { return Object.assign({}, cfg, { hide: true }); },
+    read() { return []; },
+    controls(ctx) {
+      const s = ctx.s;
+      return [{ t: 'btn', k: 'clear', label: 'Start again', ic: 'rotate-ccw', clear: true, run: () => { const n = JSON.parse(ctx.start || 'null'); if (n) Object.keys(n).forEach(k => { if (k !== 'ink') s[k] = n[k]; }); s.all = false; } }];
+    },
+    shows(ctx) { const s = ctx.s, out = []; if (s.m === 'spot') s.things.forEach((t, i) => { if (s.seen[i] || !s.hide || (s.all && s.ans.includes(i))) out.push(t.w); }); return out; },
+    steps(ctx) { const p = def.demo(ctx, {}); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
+    demo(ctx) { const s0 = JSON.parse(ctx.start || 'null'); return s0 && PLAN[s0.m] ? PLAN[s0.m](s0) : null; },
+    draw(ctx) {
+      const s = ctx.s, g = DRAW[s.m](ctx, s), h = s.m === 'path' ? 420 : H;
+      ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${h}" xmlns="${NS}" role="img" aria-label="Position scene">${g}</svg>`;
+      size(ctx, W, h);
+    },
+    parts: '[data-th], [data-sp], [data-pl]',
+    partLabel: (ctx, el) => el.dataset.sp != null ? 'A place' : el.dataset.pl != null ? 'A place on the road' : 'A thing',
+    tap(ctx, el) {
+      TK.closePops(); const s = ctx.s, q = x => el.closest && el.closest(x);
+      const th = q('[data-th]'), sp = q('[data-sp]'), pl = q('[data-pl]');
+      if (s.m === 'spot') {
+        if (th) { const i = +th.dataset.th; return ctx.act(() => { s.seen[i] = !s.seen[i]; s.pick = i; }); }
+        if (sp && s.things.length === 1) return ctx.act(() => { s.things[0].w = sp.dataset.sp; s.seen = {}; });
+      }
+      if (s.m === 'path' && pl) return ctx.act(() => { s.at = +pl.dataset.pl; s.seen[s.at] = true; });
+      if (s.m === 'row' && th) return ctx.act(() => { s.names.reverse(); });
+    },
+    mount(ctx) {
+      if (!window.AwsajW1 || !window.AwsajW1.gestures) return;
+      const near = (p, i) => { const s = ctx.s, R = refsOf(s)[s.things[i].r]; let b = null, bd = 1e9; WORDS.forEach(w => { if (w === 'in' && R.k !== 'box') return; const q = spotXY(R, w); const d = Math.hypot(p[0] - q.x, p[1] - (q.y - 60 * q.s)); if (d < bd) { bd = d; b = w; } }); return b; };
+      window.AwsajW1.gestures(ctx, {
+        grab: el => { const s = ctx.s, t = el.closest && el.closest('[data-th]'); return s.m === 'spot' && t ? { i: +t.dataset.th } : null; },
+        over: (ref, p) => { const s = ctx.s, w = near(p, ref.i); return { text: s.hide && !s.seen[ref.i] ? 'Put it here' : `${w} ${the(s.refs[s.things[ref.i].r])}`, go: true }; },
+        drop: (ref, p) => { const s = ctx.s, w = near(p, ref.i); if (!w || s.things[ref.i].w === w) return ctx.draw(); ctx.act(() => { s.things[ref.i].w = w; s.seen[ref.i] = false; }); },
+        noRing: () => true,
+      });
+    },
+    summary: ctx => ({ m: ctx.s.m }),
+    help: [{ demo: 'drag', say: 'Drag the thing to a new place. Tap it to see the word.', show: () => ({ pts: [] }) }],
+    tips: ['Ask "Where is the ball?" Students answer in a full sentence: "The ball is under the table."', 'Give directions: "Put the cat in the box."'],
+    coach: [HELPBTN],
+    parse, refOf, refsOf, spotXY,
+  };
+
+  /* ---------------- drawing */
+  const DRAW = {
+    spot(ctx, s) {
+      const RS = refsOf(s), Rof = t => RS[t.r];
+      let g = `<rect x="0" y="0" width="${W}" height="${FLOOR}" fill="#eef6fd"/><rect x="0" y="${FLOOR}" width="${W}" height="${H - FLOOR}" fill="#e9dfcf"/>`;
+      // dashed circles: the places a single thing can go (Try it)
+      if (s.things.length === 1 && ctx.mode !== 'show') { const R = RS[0]; WORDS.forEach(w => { if (w === 'in' && R.k !== 'box') return; if (w === s.things[0].w) return; const q = spotXY(R, w); g += `<g data-sp="${w}"><circle cx="${q.x}" cy="${q.y - 60 * q.s}" r="34" fill="#fff" fill-opacity=".5" stroke="#9aa5b1" stroke-width="3" stroke-dasharray="7 6"/></g>`; }); }
+      const isAns = i => s.all && s.ans.includes(i);
+      const thing = (t, i) => {
+        const q = spotXY(Rof(t), t.w), z = 130 * q.s, x = q.x - z / 2, y = q.y - z, lit = s.lit.includes(i), ans = isAns(i) || (s.seen[i] && s.ans.includes(i) && ctx.mode === 'show'), pk = s.pick === i;
+        return `<g data-th="${i}"><rect class="w2-hit" x="${x - 8}" y="${y - 8}" width="${z + 16}" height="${z + 16}" rx="18" fill="${lit ? C_O : 'transparent'}" stroke="${ans || pk ? BLUE : lit ? C_OB : 'none'}" stroke-width="${ans || pk ? 6 : 3}"/>${pic(t.k, x, y, z)}</g>`;
+      };
+      const L = s.things.map((t, i) => [t, i]), at = ([t]) => spotXY(Rof(t), t.w);
+      RS.forEach((R, j) => {
+        const mine = L.filter(([t]) => t.r === j), back = mine.filter(x => at(x).back), inn = mine.filter(x => at(x).inside), front = mine.filter(x => !at(x).back && !at(x).inside);
+        g += back.map(([t, i]) => thing(t, i)).join('');
+        if (inn.length) g += `<rect x="${R.x0 + 6}" y="${R.top - 6}" width="${R.w - 12}" height="30" fill="#8a5a2b"/>` + inn.map(([t, i]) => thing(t, i)).join('');
+        const lit = s.lit.includes('ref' + j);
+        g += `<g data-ref="${j}">${lit ? `<rect x="${R.x0 - 18 - (R.two ? 170 * R.sc : 0)}" y="${R.top - 18}" width="${R.w + 36 + (R.two ? 340 * R.sc : 0)}" height="${R.floor - R.top + 22}" rx="18" fill="${C_Y}" stroke="${C_YB}" stroke-width="3" opacity=".7"/>` : ''}${refSVG(R, inn.length > 0)}</g>`;
+        g += front.map(([t, i]) => thing(t, i)).join('');
+      });
+      // the word under each thing that shows it (tap a thing; Show me)
+      s.things.forEach((t, i) => {
+        const q = spotXY(Rof(t), t.w), on = s.seen[i] || !s.hide || isAns(i);
+        if (!on) return;
+        const x = Math.min(W - 90, Math.max(90, q.x)), y = Math.min(H - 8, q.y + 40), A = isAns(i) || (s.ans.includes(i) && ctx.mode === 'show');
+        g += `<g pointer-events="none"><rect x="${x - 80}" y="${y - 34}" width="160" height="42" rx="12" fill="#fff" stroke="${A ? BLUE : '#b9c2cc'}" stroke-width="${A ? 4 : 2.5}"/><text x="${x}" y="${y - 5}" text-anchor="middle" font-size="26" font-weight="800" fill="${A ? BLUE : INK}">${esc(t.w)}</text></g>`;
+      });
+      return g;
+    },
+    path(ctx, s) {
+      const n = s.places.length, x0 = 70, x1 = W - 70, step = n > 1 ? (x1 - x0) / (n - 1) : 0, ry = s.above ? 210 : 300;
+      let g = s.above ? `<rect x="0" y="0" width="${W}" height="420" fill="#cfe9b8"/>` : `<rect x="0" y="0" width="${W}" height="250" fill="#eef6fd"/><rect x="0" y="250" width="${W}" height="170" fill="#cfe9b8"/>`;
+      // the road (from above: a band across the map with a dashed middle line)
+      g += s.above ? `<path d="M20 ${ry} C ${W * 0.3} ${ry - 60}, ${W * 0.6} ${ry + 60}, ${W - 20} ${ry}" fill="none" stroke="#b9b2a5" stroke-width="44" stroke-linecap="round"/><path d="M20 ${ry} C ${W * 0.3} ${ry - 60}, ${W * 0.6} ${ry + 60}, ${W - 20} ${ry}" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="14 12"/>`
+        : `<rect x="10" y="${ry - 20}" width="${W - 20}" height="40" rx="20" fill="#b9b2a5"/><path d="M30 ${ry} H${W - 30}" stroke="#fff" stroke-width="4" stroke-dasharray="14 12"/>`;
+      const yAt = x => s.above ? (() => { const t = (x - 20) / (W - 40); return ry + (1 - t) ** 3 * 0 + 3 * (1 - t) ** 2 * t * -60 + 3 * (1 - t) * t * t * 60; })() : ry;
+      s.places.forEach((p, i) => {
+        const x = x0 + i * step, y = yAt(x), z = Math.min(110, step * 0.8 || 110), up = i % 2 === 0 || !s.above, py = up ? y - 34 - z : y + 34;
+        const lit = s.lit.includes(i), isA = s.all && s.ans === i;
+        g += `<g data-pl="${i}"><rect class="w2-hit" x="${x - z / 2 - 6}" y="${py - 6}" width="${z + 12}" height="${z + 44}" rx="14" fill="${lit ? C_Y : 'transparent'}" stroke="${isA ? BLUE : lit ? C_YB : 'none'}" stroke-width="${isA ? 6 : 3}"/>${pic(p, x - z / 2, py, z)}` +
+          `<text x="${x}" y="${py + z + 28}" text-anchor="middle" font-size="22" font-weight="800" fill="${isA ? BLUE : INK}" pointer-events="none">${esc(p)}</text></g>`;
+      });
+      // the walker (a child) on the road at its place
+      const wx = x0 + s.at * step, wy = yAt(wx);
+      g += `<g class="ps-walk" pointer-events="none">${pic('child', wx - 28, wy - 50, 56)}</g>`;
+      g += `<text x="16" y="${ry + 52}" font-size="20" font-weight="800" fill="${GREY}">start</text>`;
+      return g;
+    },
+    row(ctx, s) {
+      let g = `<rect x="0" y="0" width="${W}" height="${H}" fill="#eef6fd"/><rect x="40" y="380" width="${W - 80}" height="16" rx="6" fill="#c98a4a"/>`;
+      s.names.forEach((n, i) => { const x = 170 + i * 280; g += `<g data-th="${i}"><rect class="w2-hit" x="${x - 10}" y="${180}" width="200" height="210" fill="transparent"/>${pic(n, x, 190, 180)}<text x="${x + 90}" y="440" text-anchor="middle" font-size="26" font-weight="800" fill="${INK}">${esc(n)}</text></g>`; });
+      g += `<text x="40" y="500" font-size="22" font-weight="800" fill="${GREY}">left</text><text x="${W - 40}" y="500" text-anchor="end" font-size="22" font-weight="800" fill="${GREY}">right</text>`;
+      return g;
+    },
+  };
+
+  /* ---------------- Show me plans */
+  const EQ = TK.EQ;
+  const WHY = { between: 'It is in the middle of them.', on: 'It sits on the top.', under: 'It is lower, below the top.', below: 'It is lower down.', in: 'It is inside.', 'next to': 'It is beside it.', 'in front of': 'It is closer to us.', behind: 'It is at the back, half hidden.', above: 'It is higher up, not touching.' };
+  const PLAN = {
+    spot(s) {
+      if (!s.ans.length) return null;
+      const many = s.things.length > 1, ref = t => s.refs[t.r], A = s.ans.map(i => s.things[i]);
+      const t0 = A[0], steps = [{ say: `Find ${s.refs.map(r => the(r)).join(' and ')}.`, run: S => { S.lit = S.refs.map((_, j) => 'ref' + j); } }];
+      if (A.length === 1) {
+        const w = t0.w;
+        steps.push(many ? { say: `Look at each ${t0.k}. Which one is ${w} ${the(ref(t0))}?`, run: S => { S.lit = S.things.map((_, i) => i); } } : { say: `Find ${the(t0.k)}.`, run: S => { S.lit = [s.ans[0]]; } });
+        steps.push({ say: `${cap(the(t0.k))} is ${SP('a', w)} ${the(ref(t0))}.` + EQ.end(WHY[w] || 'Look where it is.', `${cap(the(t0.k))} is ${B(w)} ${the(ref(t0))}.`), run: S => { S.lit = []; S.seen = {}; S.seen[s.ans[0]] = true; } });
+      } else {
+        A.forEach((t, k) => { const i = s.ans[k], last = k === A.length - 1;
+          steps.push({ say: `This ${t.k} is ${SP('a', t.w)} ${the(ref(t))}.` + (last ? EQ.end('Each word tells where it is.', A.map(x => `${B(x.w)} ${the(ref(x))}`).join(', ') + '.') : ''), run: S => { S.lit = [i]; S.seen[i] = true; } }); });
+      }
+      const eq = d => A.length > 1 ? `<span class="eq-op">Where is ${esc(the(t0.k))}?</span>${EQ.a(A.map(t => t.w).join(', '), d)}` : many ? `<span class="eq-op">Which ${esc(t0.k)} is ${esc(t0.w)} ${esc(the(ref(t0)))}?</span>` : `<span class="eq-op">${esc(cap(the(t0.k)))} is</span>${EQ.a(t0.w, d)}<span class="eq-op">${esc(the(ref(t0)))}.</span>`;
+      return { eq, steps, hint: 'Drag it to a place. Tap it to see the word.', hidden: true };
+    },
+    path(s) {
+      const P = s.places, n = P.length; let ans = -1, q = '';
+      if (s.ask === 'first') { ans = Math.min(1, n - 1); q = `What do we pass first?`; }
+      else if (/^after /.test(s.ask)) { const k = P.findIndex(p => lc(p) === s.ask.slice(6)); if (k >= 0 && k < n - 1) { ans = k + 1; q = `What comes after ${P[k]}?`; } }
+      else if (/^before /.test(s.ask)) { const k = P.findIndex(p => lc(p) === s.ask.slice(7)); if (k > 0) { ans = k - 1; q = `What comes before ${P[k]}?`; } }
+      if (ans < 0) return null;
+      const from = s.ask === 'first' ? 0 : ans - 1;
+      const steps = [{ say: `Start at ${the(P[0])}.`, run: S => { S.at = 0; S.lit = [0]; } }];
+      if (from > 0) steps.push({ say: `Go along the ${s.road} to ${the(P[from])}.`, run: S => { S.at = from; S.lit = [from]; } });
+      steps.push({ say: `The next place is ${SP('a', P[ans])}.` + EQ.end(`${cap(P[ans])} comes next on the ${s.road}.`, `${cap(the(P[from]))}, then ${B(P[ans])}.`), run: S => { S.at = ans; S.lit = []; S.ans = ans; } });
+      return { eq: d => `<span class="eq-op">${esc(q)}</span>${EQ.a(P[ans], d)}`, steps, hint: 'Tap a place: the child walks there.', hidden: true };
+    },
+  };
+
+  TK.define(def);
+  window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { placescene: ['🧭 Position scene', c => TK.open('placescene', c)] });
+})();

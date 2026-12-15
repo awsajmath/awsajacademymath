@@ -249,6 +249,11 @@ FIXES = {
         multi=True, right=['quadrilateral', 'parallelogram', 'rhombus'],
         mistakes={'rectangle': 'any 4-sided shape is a rectangle (a rhombus has no right angles)',
                   'square': 'equal sides make it a square (a square also needs right angles)'}),
+    ('G5_Classify_two_dimensional_figures_in_a_hierarchy', 'You Do 7'): dict(        # the parallelogram (PARALLEL_POST)
+        multi=True, right=['quadrilateral', 'parallelogram'],
+        mistakes={'rectangle': 'any 4-sided shape is a rectangle (a parallelogram needs no right angles)',
+                  'rhombus': 'any slanted shape is a rhombus (a rhombus needs 4 equal sides)',
+                  'square': 'a square needs 4 equal sides and 4 right angles'}),
     ('K_Heavier_and_lighter', 'You Do 1'): dict(
         right=['book'], mistakes={'clip': 'mixes up heavier and lighter'}),
     ('K_Heavier_and_lighter', 'You Do 2'): dict(

@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "The mean",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_The_mean-exit-1",
+   "n": 1,
+   "prompt": "Find the mean of 4, 8, 9 and 3.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Find the mean of 4, 8, 9 and 3.\"",
+   "ccss": "5.MD.B.2",
+   "source_lesson": {
+    "title": "The mean",
+    "url": "lessons/g5-the-mean/",
+    "problem": "Exit 1"
+   },
+   "answer": "24 ÷ 4 = 6",
+   "answer_full": "24 ÷ 4 = 6",
+   "teacher": {
+    "introduce": "In this problem we find a mean.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_The_mean-exit-2",
+   "n": 2,
+   "prompt": "The mean of 4 numbers is 11. What is their total?",
+   "kind": "number",
+   "answer_line": "Total = ___",
+   "read_aloud": "Say: \"The mean of 4 numbers is 11. What is their total?\"",
+   "ccss": "5.MD.B.2",
+   "source_lesson": {
+    "title": "The mean",
+    "url": "lessons/g5-the-mean/",
+    "problem": "Exit 2"
+   },
+   "answer": "44",
+   "answer_full": "44",
+   "work": "<p class=\"frame\">Total = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we work back.",
+    "ell": "Read aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

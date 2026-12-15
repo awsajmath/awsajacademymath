@@ -1,0 +1,30 @@
+{
+ "slug": "g3-perimeter-of-a-rectangle",
+ "lines": {
+  "7b127c6e92": "Give the fact: 5 × 7 = 35 is written. Student adds 1 more 7.",
+  "9822876627": "Smaller: 2 rows of 4 first (8). Then 3 rows of 4.",
+  "c497698bf5": "Give the split: 43 is 40 and 3 is written. Student does 40 × 3 and 3 × 3.",
+  "55eb67c602": "Prerequisite first: round 362 to the nearest 100. Then 4,362.",
+  "f0a3493dc1": "Smaller: a 2 by 1 rectangle first (2 + 1 + 2 + 1). Then 5 by 3.",
+  "714ab98a55": "Give the split: 14 is 10 and 4 is written. Student doubles each part.",
+  "9e08cc257b": "Point: student points to the side opposite 5 cm, then says its length.",
+  "b9b6f3a4b4": "Smaller: a 3 cm by 1 cm rectangle first (3 + 1 + 3 + 1 = 8). Then 8 by 4.",
+  "2b12b08a62": "Smaller: a 2 cm by 1 cm rectangle first. Then 5 + 4 + 5 + 4.",
+  "f1e3d9ad36": "Give the first step: 2 × 8 = 16 is written. Student does 2 × 4, then adds.",
+  "fd5e40b2bc": "Give the first step: 8 + 4 = 12 is written. Student doubles 12.",
+  "2cf9a10d59": "Partly done: 2 × 7 = 14 is written. Student does 2 × 5, then 14 + 10.",
+  "62b8776e30": "Give the first step: 9 + 2 = 11 is written. Student doubles 11.",
+  "db1f787944": "Prerequisite first: label all 4 sides of the square 6 m. Then add or do 4 × 6.",
+  "d59112a4cd": "Choice of 2: show only a) and c). Ask, which goes all the way around?",
+  "fbb45959e1": "Smaller: 3 + 1 + 3 + 1 first. Then 6 + 2 + 6 + 2.",
+  "817c721855": "Partly done: the rectangle is drawn and labeled 15 m and 6 m. Student adds, then doubles.",
+  "21d1868c36": "Give the first step: 2 × 9 = 18 is written. Student finds 26 − 18, then halves.",
+  "a28991ae08": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d0125de7ec": "Give the first step: 2 × 9 = 18 is written. Student does 2 × 4, then adds.",
+  "3ea38c718c": "Give the first step: 12 + 3 = 15 is written. Student doubles 15.",
+  "00811fd7c3": "Give the fact: the perimeter is 20 cm is written. Student checks each line against 20.",
+  "a362d1a54e": "Fewer: check a) and c) only. Give length + width first: 10 and 11.",
+  "2eb4640399": "Give the first step: A is 2 × 10 = 20 cm is written. Student finds B.",
+  "403314de54": "Give the first step: 2 × 11 = 22 is written. Student does 30 − 22, then halves."
+ }
+}

@@ -1,0 +1,195 @@
+/* Decisions 4, 5 and 6 (progress pages, pathway summary, results options). Not loaded by the site.
+   The site's own look comes from home/fonts.css, home/lessonlist.css, lessons/tests/assess.css and home/home.css (linked in the HTML).
+   This file adds the site variables index.html sets, WeasyPrint fixes, the mockup frame, and the proposed pieces (mk-). */
+:root{--bg:#FBF7EF;--ink:#1A1614;--ink-2:#3B322A;--ink2:#4F473F;--ink-3:#6B6158;--paper:#fff;--line:#E5DED1;--line-2:#D6CDBD;--yellow:#F6C96A;
+  --note:#FFF4DC;--note-ink:#5A3D00;--ok:#2E7D52;--ok-bg:#E8F2EB;--ok-line:#B4D3C1;--q-bg:#FFF6DC;--q-edge:#B98A14;--q-ink:#6E4B00;--v:#6B4FBB;--v-bg:#F0ECFA;--red:#B3261E}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink);background:#EDE8DE;font-size:16px;line-height:1.35;padding:26px 28px 8px}
+.mono{font-family:"JetBrains Mono","DejaVu Sans Mono",monospace}
+.serif{font-family:"Archivo",sans-serif}
+a{text-decoration:none;color:inherit}
+p{margin:0}
+
+/* ---- frame ---- */
+.mk-top h1{margin:0;font-size:34px;line-height:1.1}
+.mk-top p{margin:4px 0 14px;font-size:19px;color:var(--ink-2)}
+.mk-lead{font-size:17px;color:var(--ink-2);margin:0 0 18px;padding:10px 16px;background:#fff;border:1px solid var(--line-2);border-left:6px solid var(--ink);border-radius:10px}
+.mk-lead b{color:var(--ink)}
+.mk-sec{font-size:25px;font-weight:800;margin:26px 0 10px}
+.mk-sec small{display:block;font-size:17px;font-weight:500;color:var(--ink-2)}
+.mk-panel{margin-bottom:18px}
+.mk-h{font-size:24px;font-weight:800;padding:8px 18px;border-radius:14px 14px 0 0;color:#fff}
+.mk-h small{font-size:16px;font-weight:500;opacity:.95;margin-left:10px}
+.mk-hb{background:#5B5148}.mk-ha{background:#0F7C7A}
+.mk-site{background:var(--bg);border:2px solid #5B5148;border-top:0;border-radius:0 0 14px 14px;padding:16px 22px 16px}
+.mk-pa .mk-site{border-color:#0F7C7A}
+.mk-new{display:inline-block;background:#1A1614;color:#fff;border-radius:6px;font-size:11.5px;font-weight:800;letter-spacing:.06em;padding:1px 7px;text-transform:uppercase;margin-right:6px;vertical-align:middle}
+.mk-note{font-size:16px;color:var(--ink-2);margin:0 0 14px;padding:8px 14px;background:#fff;border:1px solid var(--line-2);border-radius:10px}
+.mk-note b{color:var(--ink)}
+.mk-what{margin:10px 0 20px;background:#fff;border:2px solid var(--line-2);border-radius:14px;padding:12px 22px 14px}
+.mk-what h2{margin:0 0 6px;font-size:23px}
+.mk-what ul{margin:0;padding-left:22px}
+.mk-what li{font-size:17px;line-height:1.35;margin:5px 0}
+.mk-pick{display:inline-block;background:var(--yellow);color:#1A1614;border-radius:999px;font-size:15px;font-weight:800;padding:2px 12px;margin-left:8px;vertical-align:middle}
+.mk-skip{font-size:15px;color:var(--ink-3);text-align:center;margin:2px 0}
+
+/* ---- WeasyPrint fixes for the site's CSS ---- */
+.hm-cal{position:static !important;display:block !important;border:1px solid var(--line-2);border-radius:14px;overflow:hidden}
+.hm-calb{display:block !important;padding:12px 18px 14px !important;overflow:visible !important}
+.hm-calwk{display:flex !important;margin-bottom:8px}
+.hm-calrail{flex:none;width:130px}
+.hm-calwk>ul,.hm-calwk>.hm-sub2{flex:1;min-width:0}
+.hm-arow{display:flex !important}
+.hm-aday{flex:none;width:62px}
+.hm-aname{flex:1}
+.hm-alinks{flex:none;align-items:center}
+.hm-x{display:block !important;text-align:center;line-height:48px;font-size:22px}
+.hm-ph .hm-btn{flex:none}
+.hm-today{display:flex !important}
+.hm-big{flex:none;width:150px}
+.hm-main{flex:1}
+.hm-btn svg,.pw-btn svg,.pw-banner svg,.pw-sh svg{flex:none}
+.pw-switch{position:static !important}
+.as-num{display:inline-block !important;text-align:center;line-height:26px;font-weight:800}
+.as-b{cursor:default;white-space:nowrap}
+
+/* ---- the "given" mark (proposed), in the tracker's own green (index.html TrackControls: #2E7D52 / #E8F2EB / #B4D3C1) ---- */
+.mk-giv{flex:none;display:inline-block;min-width:132px;min-height:48px;line-height:44px;text-align:center;padding:0 14px;margin-left:8px;border-radius:10px;border:2px solid var(--ok-line);background:var(--ok-bg);color:var(--ok);font-size:16px;font-weight:700}
+.mk-giv.on{background:var(--ok);border-color:var(--ok);color:#fff}
+.hm-arow.mk-done .hm-aname span{color:var(--ink-3)}
+.mk-res{font-size:14.5px;font-weight:700;text-decoration:underline;color:var(--ok)}
+
+/* the domain summary at the top of the calendar (proposed) */
+.mk-sum{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:12px 18px;margin:0 0 12px}
+.mk-sumh{display:flex;align-items:center;gap:14px}
+.mk-sumh .t{flex:1}
+.mk-sumh .t small{display:block;font:700 12px/1.3 "JetBrains Mono","DejaVu Sans Mono",monospace;letter-spacing:.1em;color:var(--ink-3);text-transform:uppercase}
+.mk-sumh .t b{font-size:22px}
+.mk-prog{flex:none;width:330px;display:flex;align-items:center;gap:10px}
+.mk-prog .n{font-size:20px;font-weight:800;white-space:nowrap}
+.mk-prog .n i{font-style:normal;font-weight:500;color:var(--ink-3);font-size:15px}
+.mk-prog .bar{flex:1;height:10px;border-radius:5px;background:#E5DED1;overflow:hidden}
+.mk-prog .bar i{display:block;height:10px;background:var(--ok)}
+.mk-ur{display:flex;align-items:center;gap:8px;padding:7px 0 0;margin-top:7px;border-top:1px solid var(--line)}
+.mk-ur .u{flex:none;width:238px;font-size:16px;font-weight:700}
+.mk-ur .u small{display:block;font-size:13px;font-weight:500;color:var(--ink-3)}
+.mk-chip{display:inline-block;min-height:38px;line-height:34px;padding:0 12px;border-radius:999px;border:2px solid var(--line-2);background:#fff;font-size:15px;font-weight:700;color:var(--ink-2);white-space:nowrap}
+.mk-chip.on{background:var(--ok);border-color:var(--ok);color:#fff}
+.mk-chip.due{border-color:var(--red);color:var(--red)}
+.mk-chip.now{border-color:var(--ink);color:var(--ink);background:var(--yellow)}
+.mk-key{display:flex;gap:16px;align-items:center;font-size:14.5px;color:var(--ink-2);margin-top:9px}
+.mk-key .mk-chip{min-height:26px;line-height:22px;font-size:13px;padding:0 9px;margin-right:5px}
+
+/* ---- My Teaching (index.html TrackingPage), drawn from its inline styles ---- */
+.tk{max-width:900px;margin:0 auto;padding:6px 0 0}
+.tk-hd{display:flex;align-items:center;gap:10px}
+.tk-hd .k{font:11px/1.3 "JetBrains Mono","DejaVu Sans Mono",monospace;letter-spacing:.14em;color:var(--ink-3)}
+.tk-hd h2{font-size:27px;margin:8px 0 0;font-weight:700}
+.tk-hd h2 span{color:var(--ink-3);font-size:18px}
+.tk-set{white-space:nowrap;margin-left:auto;display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 16px;border-radius:12px;border:1px solid var(--line-2);background:#fff;font-size:16px;font-weight:600}
+.tk-wk{display:flex;align-items:center;gap:8px;margin-top:16px;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:10px 12px}
+.tk-wk .b{flex:none;font:600 15px/48px "JetBrains Mono","DejaVu Sans Mono",monospace;min-height:50px;border:1px solid var(--line-2);background:#fff;border-radius:10px;padding:0 14px}
+.tk-wk .c{flex:1;text-align:center}
+.tk-wk .c b{font:700 14px "JetBrains Mono","DejaVu Sans Mono",monospace}
+.tk-wk .c span{font:10.5px "JetBrains Mono","DejaVu Sans Mono",monospace;color:var(--ink-3);margin-left:8px}
+.tk-wk .c i{font:700 8.5px "JetBrains Mono","DejaVu Sans Mono",monospace;font-style:normal;letter-spacing:.08em;background:var(--yellow);border:1px solid var(--line-2);border-radius:4px;padding:2px 7px;margin-left:8px}
+.tk-cnt{display:flex;align-items:baseline;margin:14px 0 10px;font:10.5px "JetBrains Mono","DejaVu Sans Mono",monospace;color:var(--ink-3)}
+.tk-cnt b{font-weight:700;color:var(--ok)}
+.tk-cnt .g{margin-left:auto;font-size:9.5px;border:1px solid var(--line-2);background:#fff;color:var(--ink-2);border-radius:6px;padding:4px 9px;letter-spacing:.05em}
+.tk-row{border:1px solid var(--line);border-radius:9px;padding:10px 12px;background:#fff;margin-bottom:8px}
+.tk-t{display:flex;align-items:center;gap:8px}
+.tk-t .c{font:9.5px "JetBrains Mono","DejaVu Sans Mono",monospace;color:var(--ink-3)}
+.tk-t .n{font-size:13.5px;font-weight:500;flex:1}
+.tk-t .rm{font:700 8.5px "JetBrains Mono","DejaVu Sans Mono",monospace;letter-spacing:.06em;border:1px solid #E3BDB6;background:#FBF0EE;color:#9A4034;border-radius:5px;padding:2px 6px}
+.tk-t .op{white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 16px;border-radius:12px;background:var(--ink);color:#FBF7EF;font-size:15px;font-weight:700}
+.tk-q{margin-top:6px;border-top:1px dotted var(--line-2);padding-top:7px;font-size:14px;color:var(--ink-2)}
+.tk-bt{display:flex;gap:5px;margin-top:6px}
+.tk-bt span{flex:1;text-align:center;font:700 15px/50px "JetBrains Mono","DejaVu Sans Mono",monospace;min-height:52px;border-radius:10px}
+.tk-w{border:1px solid #B4D3C1;background:#E8F2EB;color:#2E7D52}
+.tk-w.on{border-color:#2E7D52;background:#2E7D52;color:#fff}
+.tk-p{border:1px solid #E4CBA5;background:#FAF0E2;color:#8A5A1E}
+.tk-use{margin-top:6px;font:8.5px "JetBrains Mono","DejaVu Sans Mono",monospace;letter-spacing:.1em;color:var(--ink-3)}
+.tk-parts{margin-top:4px}
+.tk-parts span{display:inline-block;font:9px "JetBrains Mono","DejaVu Sans Mono",monospace;border-radius:5px;padding:3px 7px;margin-right:4px;border:1px solid #CFDBE8;background:#F2F6FA;color:#3D6491}
+.tk-parts span.on{border-color:#3D6491;background:#3D6491;color:#fff}
+.tk-add{margin-top:14px;border:1px dashed var(--line-2);border-radius:10px;padding:12px 14px;font:700 11px "JetBrains Mono","DejaVu Sans Mono",monospace;letter-spacing:.06em;color:var(--ink-2)}
+/* proposed: the week's assessments under the lessons */
+.tk-ah{font:700 10.5px "JetBrains Mono","DejaVu Sans Mono",monospace;letter-spacing:.1em;color:var(--ink-3);margin:16px 0 8px}
+.tk-row.mk-as{border-left:6px solid var(--red)}
+.tk-row.mk-qz{border-left:6px solid var(--yellow);background:var(--q-bg);border-color:#E9C25A}
+.tk-row.mk-as .n,.tk-row.mk-qz .n{font-size:15px;font-weight:700}
+.tk-row .n small{display:block;font-size:12.5px;font-weight:500;color:var(--ink-2)}
+.tk-t .lk{font-size:14.5px;font-weight:700;text-decoration:underline;padding:0 6px}
+
+/* ---- the pathway page top (lessons/intervention/pathway.css classes) and the Today card ---- */
+.pw{font-size:17px;line-height:1.45}
+.pw-switch a{flex:1 1 0 !important}
+.pw-top{margin-bottom:12px}
+.pw-btn{white-space:nowrap}
+.pw-sh{font-size:32px;margin:0 0 8px;line-height:1.15}
+.mk-fade{margin-top:12px;padding:10px 14px;border:1px dashed var(--line-2);border-radius:12px;font-size:15px;color:var(--ink-3);text-align:center}
+.hm-teach{display:inline-flex;align-items:center;gap:10px;min-height:72px;padding:0 26px;border-radius:16px;background:var(--ink);color:#fff;font-size:22px;font-weight:800}
+.hm-track{margin:0 0 8px}
+.hm-title{font-weight:700}
+/* proposed: My class on this strand */
+.mk-mc{border:3px solid var(--v);border-radius:18px;background:#fff;overflow:hidden;margin:12px 0}
+.mk-mch{display:flex;align-items:stretch}
+.mk-mcb{flex:none;width:150px;background:var(--v);color:#fff;padding:14px 16px}
+.mk-mcb span{display:block;font-size:76px;font-weight:800;line-height:.95;letter-spacing:-.03em}
+.mk-mcb small{display:block;white-space:nowrap;font-size:14px;font-weight:700;margin-top:8px}
+.mk-mcm{flex:1;padding:14px 20px 12px}
+.mk-mcm .hm-k{color:var(--v)}
+.mk-mcm h3{margin:0 0 2px;font-size:26px;line-height:1.15}
+.mk-mcm .below{font-size:18px;color:var(--ink-2);margin:0 0 10px}
+.mk-mcm .below b{color:var(--ink)}
+.mk-lad{display:flex;align-items:flex-start;gap:0;margin:4px 0 2px}
+.mk-st{flex:1 1 0;text-align:center;position:relative}
+.mk-st b{display:block;margin:0 3px;min-height:44px;line-height:40px;border-radius:10px;border:2px solid var(--line-2);background:#fff;font-size:17px;font-weight:800;color:var(--ink-2)}
+.mk-st.done b{background:var(--ok-bg);border-color:var(--ok-line);color:var(--ok)}
+.mk-st.now b{background:var(--v);border-color:var(--v);color:#fff;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--v)}
+.mk-st.gl b{border-style:dashed;background:var(--bg)}
+.mk-st small{display:block;font-size:13px;line-height:1.25;color:var(--ink-2);margin-top:6px;padding:0 2px}
+.mk-st.now small{color:var(--v);font-weight:700}
+.mk-rows{border-top:1px solid var(--line)}
+.mk-r{display:flex;align-items:center;gap:12px;padding:10px 20px;border-bottom:1px solid var(--line)}
+.mk-r:last-child{border-bottom:0}
+.mk-r .l{flex:none;width:190px;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+.mk-r .m{flex:1;font-size:17px}
+.mk-r .m small{display:block;font-size:14.5px;color:var(--ink-2)}
+.mk-r .mk-chip{margin-right:4px}
+.mk-r.exit{background:#FCE8E6}
+.mk-r.exit .l{color:var(--red)}
+.mk-r.rej{background:var(--ok-bg)}
+.mk-r.rej .l{color:var(--ok)}
+.mk-foot{font-size:14.5px;color:var(--ink-2);padding:8px 20px 10px;background:var(--bg);border-top:1px solid var(--line)}
+.mk-stat{margin:0 0 10px;padding:8px 12px;border:2px solid var(--v);border-radius:12px;background:var(--v-bg);font-size:16px}
+.mk-stat b{color:var(--v)}
+
+/* ---- decision 6: three options side by side ---- */
+.mk-opts{display:flex;gap:16px;align-items:stretch}
+.mk-opt{flex:1 1 0;display:block}
+.mk-oh{font-size:20px;font-weight:800;line-height:1.2;padding:10px 16px;border-radius:14px 14px 0 0;color:#fff;min-height:96px}
+.mk-oh small{display:block;font-size:15px;font-weight:500;opacity:.95;margin-top:2px}
+.mk-oa .mk-oh{background:#0F7C7A}.mk-ob .mk-oh{background:#3F4E63}.mk-oc .mk-oh{background:#7A2E28}
+.mk-ob2{min-height:540px;background:var(--bg);border:2px solid #0F7C7A;border-top:0;border-radius:0 0 14px 14px;padding:14px 14px 12px}
+.mk-ob .mk-ob2{border-color:#3F4E63}.mk-oc .mk-ob2{border-color:#7A2E28}
+.mk-card{background:#fff;border:1px solid var(--line-2);border-radius:12px;padding:10px 12px;margin-bottom:10px}
+.mk-card .ty{font-size:13.5px;color:var(--ink-2)}
+.mk-card .nm{font-size:18px;font-weight:700;margin-bottom:8px}
+.mk-card .lk{font-size:15px;font-weight:700;text-decoration:underline;margin-right:12px}
+.mk-card .mk-giv{margin:0 0 8px 0;display:block}
+.mk-line{font-size:14.5px;color:var(--ink-2);margin-top:6px}
+.mk-tal{display:flex;align-items:center;gap:8px;margin:8px 0 2px;font-size:16px;font-weight:700}
+.mk-stp{display:inline-block;width:44px;height:44px;line-height:40px;text-align:center;border:2px solid var(--line-2);border-radius:10px;font-size:22px;font-weight:800;background:#fff}
+.mk-val{display:inline-block;min-width:52px;height:44px;line-height:40px;text-align:center;border:2px solid var(--ink);border-radius:10px;font-size:20px;font-weight:800;background:var(--bg)}
+.mk-tb{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:4px}
+.mk-tb th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);text-align:left;padding:4px 6px;border-bottom:2px solid var(--line-2)}
+.mk-tb td{padding:6px;border-bottom:1px solid var(--line)}
+.mk-tb .no{color:var(--red);font-weight:700}.mk-tb .ok{color:var(--ok);font-weight:700}
+.mk-stamp{margin:8px 0 0;padding:6px 10px;border:2px solid var(--red);border-radius:10px;color:var(--red);font-size:14.5px;font-weight:800;text-align:center;background:#FCE8E6}
+.mk-facts{margin:4px 0 0;padding:0;list-style:none;font-size:15.5px}
+.mk-facts li{padding:7px 0;border-top:1px solid var(--line-2)}
+.mk-facts b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+.mk-ask{margin:16px 0 20px;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:12px 22px 14px;font-size:18px}
+.mk-ask b{font-size:21px}

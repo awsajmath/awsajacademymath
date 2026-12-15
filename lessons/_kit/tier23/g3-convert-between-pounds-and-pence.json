@@ -1,0 +1,30 @@
+{
+ "slug": "g3-convert-between-pounds-and-pence",
+ "lines": {
+  "6876f8e4a8": "Prerequisite first: 10 × 6 = 60. Then take away 1 six for 9 × 6.",
+  "d0484682b9": "Prerequisite first: count in 5s to the 9: 5, 10, 15, up to 45. Then read the hour.",
+  "b209b753a7": "Choice of 2: is 68 nearer 60 or 70? Then say the rounded number.",
+  "8b753e2a20": "Smaller: 35 + 87 first, exchange 10 ones and 10 tens. Then 435 + 287.",
+  "a8552f30e1": "Smaller: 122 = 100 + ? first. Then 522 = 500 + ?",
+  "d216b7422a": "Smaller: how many 100s in 100? In 200? Then 300.",
+  "588dc7f5de": "Say it first: QR 1 is 100 dirhams. Then fill in the number.",
+  "1d4d5dd561": "Smaller: QR 1 and 15 dh first, 100 + 15 = 115. Then QR 2 and 15 dh.",
+  "826e27dbf2": "Smaller: QR 2 = 200 dh first. Then QR 4.",
+  "25f967d2be": "Give the first step: QR 2 = 200 dh is written. Student adds 15 dh.",
+  "1ebfe035f0": "Give the split: 387 = 300 + 87 is written. Student says how many riyals.",
+  "31f9b8eb5d": "Give the first step: QR 3 = 300 dh is written. Student adds 65 dh.",
+  "4714e593c2": "Pair it: 450 dh, then 405 dh. Ask, how many dirhams are left in each?",
+  "0cb53fa18d": "Give the split: 250 = 200 + 50 is written. Student picks the answer.",
+  "0b89a097fa": "Fewer: count the 2 coins of 50 dh first; 100 dh is QR 1. Then add the rest.",
+  "f659a30b47": "Pattern first: QR 1 = 100 dh, QR 2 = 200 dh, QR 3 = 300 dh. Then QR 6.",
+  "f4db6856f6": "Fewer: do row 1 only, QR 2 and 30 dh. Then row 2.",
+  "7fb28a261c": "Give the first step: 250 dh = QR 2 and 50 dh is written. Student adds QR 3.",
+  "cb84393f20": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6d169e4e82": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "276a0f3be0": "Give the first step: QR 5 = 500 dh is written. Student adds 40 dh.",
+  "3812e2e9af": "Give the split: 724 = 700 + 24 is written. Student says how many riyals.",
+  "7b65fa56b6": "Pair it: QR 4 and 50 dh, then QR 4 and 5 dh. Ask, which is 450 dh?",
+  "518ab54837": "Fewer: check only QR 1 and 20 dh and QR 1 and 2 dh. Convert each to dirhams.",
+  "cd5a902596": "Give the first step: QR 3 and 50 dh = 350 dh and QR 3 and 5 dh = 305 dh are written. Student orders."
+ }
+}

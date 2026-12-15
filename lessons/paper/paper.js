@@ -1,3 +1,310 @@
+/* per-lesson data from one file per lesson: the source and notes are in lessons/player/databundles.js */
+/* databundles:start */
+(function () {
+  'use strict';
+  if (typeof window === 'undefined' || window.__awsajBundles || !window.fetch) return;
+  window.__awsajBundles = true;
+  var real = window.fetch, pending = {}, data = {};
+  var G = '((?:pk|k|g[1-5])-[^/]+)';
+  var RULES = [   // [path pattern, the key in the lesson's file]
+    [new RegExp('/lessons/papers/' + G + '/([a-z0-9-]+)\\.json$'), function (m) { return 'papers/' + m[2]; }],
+    [new RegExp('/lessons/guide3/' + G + '\\.json$'), function () { return 'guide3'; }],
+    [new RegExp('/lessons/player/res/' + G + '\\.json$'), function () { return 'res'; }],
+    [new RegExp('/lessons/player/paper_matches/' + G + '\\.json$'), function () { return 'paper_matches'; }]
+  ];
+  // tiny-inflate 1.0.3 (MIT, (c) 2015-present Devon Govett, https://github.com/foliojs/tiny-inflate), comments taken out
+  var TINF_OK = 0;
+  var TINF_DATA_ERROR = -3;
+  function Tree() {
+    this.table = new Uint16Array(16);   
+    this.trans = new Uint16Array(288);  
+  }
+  function Data(source, dest) {
+    this.source = source;
+    this.sourceIndex = 0;
+    this.tag = 0;
+    this.bitcount = 0;
+    this.dest = dest;
+    this.destLen = 0;
+    this.ltree = new Tree();  
+    this.dtree = new Tree();  
+  }
+  var sltree = new Tree();
+  var sdtree = new Tree();
+  var length_bits = new Uint8Array(30);
+  var length_base = new Uint16Array(30);
+  var dist_bits = new Uint8Array(30);
+  var dist_base = new Uint16Array(30);
+  var clcidx = new Uint8Array([
+    16, 17, 18, 0, 8, 7, 9, 6,
+    10, 5, 11, 4, 12, 3, 13, 2,
+    14, 1, 15
+  ]);
+  var code_tree = new Tree();
+  var lengths = new Uint8Array(288 + 32);
+  function tinf_build_bits_base(bits, base, delta, first) {
+    var i, sum;
+    for (i = 0; i < delta; ++i) bits[i] = 0;
+    for (i = 0; i < 30 - delta; ++i) bits[i + delta] = i / delta | 0;
+    for (sum = first, i = 0; i < 30; ++i) {
+      base[i] = sum;
+      sum += 1 << bits[i];
+    }
+  }
+  function tinf_build_fixed_trees(lt, dt) {
+    var i;
+    for (i = 0; i < 7; ++i) lt.table[i] = 0;
+    lt.table[7] = 24;
+    lt.table[8] = 152;
+    lt.table[9] = 112;
+    for (i = 0; i < 24; ++i) lt.trans[i] = 256 + i;
+    for (i = 0; i < 144; ++i) lt.trans[24 + i] = i;
+    for (i = 0; i < 8; ++i) lt.trans[24 + 144 + i] = 280 + i;
+    for (i = 0; i < 112; ++i) lt.trans[24 + 144 + 8 + i] = 144 + i;
+    for (i = 0; i < 5; ++i) dt.table[i] = 0;
+    dt.table[5] = 32;
+    for (i = 0; i < 32; ++i) dt.trans[i] = i;
+  }
+  var offs = new Uint16Array(16);
+  function tinf_build_tree(t, lengths, off, num) {
+    var i, sum;
+    for (i = 0; i < 16; ++i) t.table[i] = 0;
+    for (i = 0; i < num; ++i) t.table[lengths[off + i]]++;
+    t.table[0] = 0;
+    for (sum = 0, i = 0; i < 16; ++i) {
+      offs[i] = sum;
+      sum += t.table[i];
+    }
+    for (i = 0; i < num; ++i) {
+      if (lengths[off + i]) t.trans[offs[lengths[off + i]]++] = i;
+    }
+  }
+  function tinf_getbit(d) {
+    if (!d.bitcount--) {
+      d.tag = d.source[d.sourceIndex++];
+      d.bitcount = 7;
+    }
+    var bit = d.tag & 1;
+    d.tag >>>= 1;
+    return bit;
+  }
+  function tinf_read_bits(d, num, base) {
+    if (!num)
+      return base;
+    while (d.bitcount < 24) {
+      d.tag |= d.source[d.sourceIndex++] << d.bitcount;
+      d.bitcount += 8;
+    }
+    var val = d.tag & (0xffff >>> (16 - num));
+    d.tag >>>= num;
+    d.bitcount -= num;
+    return val + base;
+  }
+  function tinf_decode_symbol(d, t) {
+    while (d.bitcount < 24) {
+      d.tag |= d.source[d.sourceIndex++] << d.bitcount;
+      d.bitcount += 8;
+    }
+    var sum = 0, cur = 0, len = 0;
+    var tag = d.tag;
+    do {
+      cur = 2 * cur + (tag & 1);
+      tag >>>= 1;
+      ++len;
+      sum += t.table[len];
+      cur -= t.table[len];
+    } while (cur >= 0);
+    d.tag = tag;
+    d.bitcount -= len;
+    return t.trans[sum + cur];
+  }
+  function tinf_decode_trees(d, lt, dt) {
+    var hlit, hdist, hclen;
+    var i, num, length;
+    hlit = tinf_read_bits(d, 5, 257);
+    hdist = tinf_read_bits(d, 5, 1);
+    hclen = tinf_read_bits(d, 4, 4);
+    for (i = 0; i < 19; ++i) lengths[i] = 0;
+    for (i = 0; i < hclen; ++i) {
+      var clen = tinf_read_bits(d, 3, 0);
+      lengths[clcidx[i]] = clen;
+    }
+    tinf_build_tree(code_tree, lengths, 0, 19);
+    for (num = 0; num < hlit + hdist;) {
+      var sym = tinf_decode_symbol(d, code_tree);
+      switch (sym) {
+        case 16:
+          var prev = lengths[num - 1];
+          for (length = tinf_read_bits(d, 2, 3); length; --length) {
+            lengths[num++] = prev;
+          }
+          break;
+        case 17:
+          for (length = tinf_read_bits(d, 3, 3); length; --length) {
+            lengths[num++] = 0;
+          }
+          break;
+        case 18:
+          for (length = tinf_read_bits(d, 7, 11); length; --length) {
+            lengths[num++] = 0;
+          }
+          break;
+        default:
+          lengths[num++] = sym;
+          break;
+      }
+    }
+    tinf_build_tree(lt, lengths, 0, hlit);
+    tinf_build_tree(dt, lengths, hlit, hdist);
+  }
+  function tinf_inflate_block_data(d, lt, dt) {
+    while (1) {
+      var sym = tinf_decode_symbol(d, lt);
+      if (sym === 256) {
+        return TINF_OK;
+      }
+      if (sym < 256) {
+        d.dest[d.destLen++] = sym;
+      } else {
+        var length, dist, offs;
+        var i;
+        sym -= 257;
+        length = tinf_read_bits(d, length_bits[sym], length_base[sym]);
+        dist = tinf_decode_symbol(d, dt);
+        offs = d.destLen - tinf_read_bits(d, dist_bits[dist], dist_base[dist]);
+        for (i = offs; i < offs + length; ++i) {
+          d.dest[d.destLen++] = d.dest[i];
+        }
+      }
+    }
+  }
+  function tinf_inflate_uncompressed_block(d) {
+    var length, invlength;
+    var i;
+    while (d.bitcount > 8) {
+      d.sourceIndex--;
+      d.bitcount -= 8;
+    }
+    length = d.source[d.sourceIndex + 1];
+    length = 256 * length + d.source[d.sourceIndex];
+    invlength = d.source[d.sourceIndex + 3];
+    invlength = 256 * invlength + d.source[d.sourceIndex + 2];
+    if (length !== (~invlength & 0x0000ffff))
+      return TINF_DATA_ERROR;
+    d.sourceIndex += 4;
+    for (i = length; i; --i)
+      d.dest[d.destLen++] = d.source[d.sourceIndex++];
+    d.bitcount = 0;
+    return TINF_OK;
+  }
+  function tinf_uncompress(source, dest) {
+    var d = new Data(source, dest);
+    var bfinal, btype, res;
+    do {
+      bfinal = tinf_getbit(d);
+      btype = tinf_read_bits(d, 2, 0);
+      switch (btype) {
+        case 0:
+          res = tinf_inflate_uncompressed_block(d);
+          break;
+        case 1:
+          res = tinf_inflate_block_data(d, sltree, sdtree);
+          break;
+        case 2:
+          tinf_decode_trees(d, d.ltree, d.dtree);
+          res = tinf_inflate_block_data(d, d.ltree, d.dtree);
+          break;
+        default:
+          res = TINF_DATA_ERROR;
+      }
+      if (res !== TINF_OK)
+        throw new Error('Data error');
+    } while (!bfinal);
+    if (d.destLen < d.dest.length) {
+      if (typeof d.dest.slice === 'function')
+        return d.dest.slice(0, d.destLen);
+      else
+        return d.dest.subarray(0, d.destLen);
+    }
+    return d.dest;
+  }
+  tinf_build_fixed_trees(sltree, sdtree);
+  tinf_build_bits_base(length_bits, length_base, 4, 3);
+  tinf_build_bits_base(dist_bits, dist_base, 2, 1);
+  length_bits[28] = 0;
+  length_base[28] = 258;
+  // a lesson file is "AWZ1", the JSON's byte length (4 bytes, little-endian), then the JSON deflated (raw deflate)
+  function decode(bytes) {
+    if (bytes.length > 8 && bytes[0] === 65 && bytes[1] === 87 && bytes[2] === 90 && bytes[3] === 49) {
+      var n = bytes[4] | (bytes[5] << 8) | (bytes[6] << 16) | (bytes[7] << 24) >>> 0, out = new Uint8Array(n);
+      bytes = tinf_uncompress(bytes.subarray(8), out);
+    }
+    return JSON.parse(new TextDecoder('utf-8').decode(bytes));
+  }
+  function load(url) {
+    if (data[url]) return Promise.resolve(data[url]);
+    if (!pending[url]) pending[url] = real.call(window, url).then(function (r) { return r.ok ? r.arrayBuffer() : null; })
+      .then(function (b) { return (data[url] = b ? decode(new Uint8Array(b)) : {}); })
+      .catch(function () { delete pending[url]; return {}; });
+    return pending[url];
+  }
+  function loadSync(url) {
+    if (!data[url]) {
+      var x = new XMLHttpRequest(); x.open('GET', url, false); x.overrideMimeType('text/plain; charset=x-user-defined'); x.send();
+      if (x.status !== 200) return (data[url] = {});
+      var s = x.responseText, b = new Uint8Array(s.length);
+      for (var i = 0; i < s.length; i++) b[i] = s.charCodeAt(i) & 255;
+      data[url] = decode(b);
+    }
+    return data[url];
+  }
+  function match(url) {
+    var u = new URL(url, location.href);
+    if (u.origin !== location.origin || u.search) return null;
+    var p = decodeURIComponent(u.pathname);
+    for (var i = 0; i < RULES.length; i++) {
+      var m = RULES[i][0].exec(p);
+      if (m) return { bundle: new URL(p.slice(0, m.index) + '/lessons/bundles/' + m[1] + '.z', u.href).href, key: RULES[i][1](m) };
+    }
+    return null;
+  }
+  // the same answer for code that must read synchronously (the paper player's print view): the lesson's JSON text,
+  // or null when it is not in the lesson's file (then read the per-lesson path as before)
+  window.awsajBundleText = function (url) {
+    try {
+      var t = match(url); if (!t) return null;
+      var d = loadSync(t.bundle);
+      return Object.prototype.hasOwnProperty.call(d, t.key) ? JSON.stringify(d[t.key]) : null;
+    } catch (e) { return null; }
+  };
+  window.fetch = function (input, init) {
+    try {
+      var t = match(typeof input === 'string' ? input : (input && input.url) || String(input)), args = arguments, self = this;
+      if (t) return load(t.bundle).then(function (d) {
+        if (d && Object.prototype.hasOwnProperty.call(d, t.key))
+          return new Response(JSON.stringify(d[t.key]), { status: 200, headers: { 'Content-Type': 'application/json' } });
+        return real.apply(self, args);
+      });
+    } catch (e) { }
+    return real.apply(this, arguments);
+  };
+})();
+/* databundles:end */
+/* offline:start: keep pages working when the school network drops the connection; see sw.js at the site root */
+(function () {
+  'use strict';
+  try {
+    if (typeof navigator === 'undefined' || !('serviceWorker' in navigator) || !window.isSecureContext) return;
+    if (window.__awsajSW || /[?&]nosw\b/.test(location.search)) return;
+    window.__awsajSW = true;
+    var s = document.currentScript && document.currentScript.src;
+    var m = s && s.match(/^(.*\/)(?:lessons\/player\/player|home\/home|lessons\/paper\/paper)\.js(?:[?#].*)?$/);
+    if (!m) return;
+    var go = function () { navigator.serviceWorker.register(m[1] + 'sw.js', { scope: m[1] }).catch(function () {}); };
+    if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+  } catch (e) {}
+})();
+/* offline:end */
 /* Paper player (Tim, 4 Dec): any paper a teacher goes over on the board (unit, rung and strand assessments, short
    pre-assessments, weekly quizzes, warm-ups, homework, review lesson sheets) opens in the lesson player, one question
    per slide, with the same options as lesson problems. This file is only an adapter: it reads the paper's items
@@ -194,11 +501,17 @@
       run.appendChild(n);
     });
     endRun();
+    // M13: a sequence line followed by a line with only its box ("2, 4, 6," / [box], data from before 10 Dec): one line
+    for (let i = 0; i + 1 < blocks.length; i++) { const a = blocks[i], b = blocks[i + 1];
+      if (a === pic || b === pic || a.tagName !== 'P' || b.tagName !== 'P' || !/(?:\d[\d,.]*\s*,\s*){2,}$/.test(a.textContent.trim())) continue;
+      if (!b.querySelector('.box') || b.textContent.trim() || [...b.children].some(c => !c.matches('.box'))) continue;
+      a.appendChild(doc.createTextNode(' ')); while (b.firstChild) a.appendChild(b.firstChild); a.normalize(); blocks.splice(i + 1, 1); }
     blocks.forEach(el => {
       if (el.matches('.vis') || el.matches('svg')) { (el.matches('svg') ? [el] : [...el.querySelectorAll('svg')].filter(sv => !sv.parentElement.closest('svg'))).forEach(sv => { const f = fitSvg(sv); if (f) parts.push(f); }); return; }
       if (el.matches('.choices')) { parts.push({ t: 'chs', list: [...el.querySelectorAll('.ch')].map(x => x.textContent.trim()) }); return; }
       if (el.matches('.wline')) { parts.push({ t: 'wl' }); return; }
       const cl = el.cloneNode(true);
+      seqWrapDom(cl, '.box');                       // M13: a sequence and its box in the missing place stay on one line
       cl.querySelectorAll('.box').forEach(b => {
         const n = +b.getAttribute('data-n') || 0, an = isKey ? String(BA[bi] || '') : null; bi++;
         const t = doc.createElement('span'); t.innerHTML = n ? digitBox(n, an || null, true) : wideBox(an || null);
@@ -325,7 +638,7 @@
       choices: Array.isArray(it.choices) ? it.choices.map(c => isSvg(c) ? clocksIn(c) : c) : [], boxes: it.boxes || 0, frac_boxes: Array.isArray(it.frac_boxes) ? it.frac_boxes : null, answer_line: it.answer_line || '',
       read_aloud: ra, ccss: it.ccss || [], source_lesson: it.source_lesson || null,
       teacher: it.teacher || {}, supports: it.supports || {}, nowrite: it.nowrite || null, sec: it._sec || '', col: it._col || '',
-      work: typeof it.work === 'string' ? it.work : null, pic_mm: +it.pic_mm || 0, pic_span: +it.pic_span || 0,
+      work: typeof it.work === 'string' ? it.work : null, pic_mm: +it.pic_mm || 0, pic_span: +it.pic_span || 0, display: it.display || '',
       inline: !!it.inline_answer && /\bdata-(?:qf?|write)="/.test(it.svg || '') };
     if (typeof o.source_lesson === 'string') o.source_lesson = { title: o.source_lesson.replace(/-/g, ' '), url: '/lessons/' + o.source_lesson + '/' };
     // a drawing's key-only parts (class "pp-add": the ten that is added on a step) are left out of the student view
@@ -391,6 +704,47 @@
   }
 
   /* ---------------------------------------------------------------- 3. drawing */
+  /* M13 (Tim, 10 Dec, option B): in a sequence or counting pattern with a missing number, the answer box sits IN the
+     sequence at the missing place ("4,000, 5,000, 6,000, [box]"; "35, [box], 45, 50") and stays on one line with the
+     numbers: the run of numbers and blanks is one unbreakable piece (.pp-seq, white-space: nowrap), so the box never
+     wraps off alone; a card too narrow for it takes more columns (lay() reads its min-content width), else the run goes
+     under the words as a whole. No space between a box and the comma after it ("[box], 45", not "[box] , 45").
+     warmup/fit.py Card measures the run the same way (('seq', ...) answer-line items). */
+  const SEQ_TOK = '(?:\\d{1,3}(?:,\\d{3})+|\\d+(?:\\.\\d+)?|_{3,})';
+  const SEQ_RUN = new RegExp(SEQ_TOK + '(?:\\s*,\\s*' + SEQ_TOK + ')+(?:\\s*,)?', 'g');
+  // a line split into [text, is a sequence run with a blank in it]
+  const seqSplit = line => { const out = []; let at = 0; String(line).replace(SEQ_RUN, (m, i) => {
+    if (!/_{3,}/.test(m)) return m;
+    if (i > at) out.push([line.slice(at, i), false]); out.push([m.replace(/(_{3,})\s+(?=,)/g, '$1'), true]); at = i + m.length; return m; });
+    if (at < line.length) out.push([line.slice(at), false]); return out; };
+  // a quick fact that is a sequence with its blank at the end ("20, 30, 40,": K warm-up facts, warmup/render.py form seq):
+  // its line with the blank, drawn in the question line itself (no answer line under it)
+  const seqFact = o => !o.choices.length && !o.svg && !o.image && !o.parts && !o.column && o.kind !== 'fraction' &&
+    (o.display === 'seq' && /_{3,}/.test(o.answer_line) ? o.answer_line : !o.answer_line && /^(?:\d[\d,.]*\s*,\s*){2,}$/.test(o.prompt) ? o.prompt + ' ___' : '');
+  // the same in a work line (the paper's own HTML, workParts): the run of numbers and boxes (boxSel) round each box
+  // becomes one span.pp-seq; player.js seqGlue does this on the slides
+  const SEQ_NUM = '(?:\\d{1,3}(?:,\\d{3})+|\\d+(?:\\.\\d+)?)';
+  const SEQ_BEFORE = new RegExp('(?:' + SEQ_NUM + '\\s*,\\s*)+$'), SEQ_AFTER = new RegExp('^(?:\\s*,\\s*' + SEQ_NUM + ')+(?:\\s*,)?');
+  function seqWrapDom(root, boxSel) {
+    const isBox = n => !!n && n.nodeType === 1 && n.matches(boxSel), isSep = n => !!n && n.nodeType === 3 && /^\s*,\s*$/.test(n.nodeValue);
+    root.querySelectorAll(boxSel).forEach(j => {
+      if (j.closest('.pp-seq, svg')) return;
+      const run = [j];
+      for (let t = j.nextSibling; isSep(t) && isBox(t.nextSibling); t = t.nextSibling.nextSibling) run.push(t, t.nextSibling);
+      for (let t = j.previousSibling; isSep(t) && isBox(t.previousSibling); t = t.previousSibling.previousSibling) run.unshift(t.previousSibling, t);
+      const pre = run[0].previousSibling, post = run[run.length - 1].nextSibling;
+      const mb = pre && pre.nodeType === 3 ? SEQ_BEFORE.exec(pre.nodeValue) : null, ma = post && post.nodeType === 3 ? SEQ_AFTER.exec(post.nodeValue) : null;
+      const prev = pre && pre.nodeType === 3 && !pre.nodeValue.trim() && pre.previousSibling && pre.previousSibling.nodeType === 1 && pre.previousSibling.classList.contains('pp-seq') ? pre.previousSibling : null;
+      if (!mb && !ma && !prev) return;
+      let g = prev;
+      if (g) g.appendChild(pre);
+      else { g = root.ownerDocument.createElement('span'); g.className = 'pp-seq'; run[0].before(g); }
+      if (mb) { pre.nodeValue = pre.nodeValue.slice(0, mb.index); g.appendChild(root.ownerDocument.createTextNode(mb[0])); }
+      run.forEach(n => g.appendChild(n));
+      if (ma) { post.nodeValue = post.nodeValue.slice(ma[0].length); g.appendChild(root.ownerDocument.createTextNode(ma[0])); }
+      g.childNodes.forEach(n => { if (n.nodeType === 3 && isBox(n.previousSibling)) n.nodeValue = n.nodeValue.replace(/^\s+(?=,)/, ''); });
+    });
+  }
   // the joined answer box (DESIGN_RULES 1, Option 2): one box, dashed dividers, one space per digit; keys in red
   function digitBox(n, digits, hide) {
     const d = digits == null ? [] : String(digits).replace(/,/g, '').split('');
@@ -423,7 +777,9 @@
     }
     // a fraction answer (frac_boxes: digits in the whole number, the top, the bottom): stacked boxes with a fraction bar
     const fb = o.kind === 'fraction' && o.frac_boxes, fk = key ? /^\s*(?:(\d+)\s+)?(\d+)\s*\/\s*(\d+)\s*$/.exec(String(o.paper_answer || o.answer || '')) || [] : [];
-    if (o.inline && !o.choices.length) ans = '';            // the picture holds the answer box: no second box
+    const sqf = seqFact(o);
+    if (sqf) ans = '';                                      // a sequence fact (M13): its box is in the question line
+    else if (o.inline && !o.choices.length) ans = '';            // the picture holds the answer box: no second box
     else if (fb) ans = `<div class="pp-aline">${fb[0] ? digitBox(fb[0], fk[1], true) : ''}<span class="pp-fbox">${digitBox(fb[1], fk[2], true)}<b></b>${digitBox(fb[2], fk[3], true)}</span></div>`;
     else if (o.column) {
       const C = o.column, kdig = kd ? String(kd).replace(/,/g, '') : '';
@@ -442,16 +798,20 @@
       const nb = (o.answer_line.match(/_{3,}/g) || []).length, nums = key ? String(o.paper_answer || o.answer || '').match(/\d[\d,]*/g) || [] : [];
       const xy = nb === 2 && /\(\s*_{3,}\s*,\s*_{3,}\s*\)/.test(o.answer_line);
       let bi = 0;
-      ans = `<div class="pp-aline${xy ? ' pp-xyline' : ''}">${esc(o.answer_line).replace(/_{3,}/g, () => { const i = bi++;
+      const boxes = t => esc(t).replace(/_{3,}/g, () => { const i = bi++;
         const n = Array.isArray(o.boxes) ? o.boxes[i] : i ? 1 : o.boxes, d = nb > 1 ? (nums.length === nb ? nums[i] : null) : kd;
         const b = digitBox(n || (d ? String(d).replace(/,/g, '').length : 1), d, true);
-        return xy ? `<span class="pp-xy ${i ? 'pp-y' : 'pp-x'}">${b}<small>${i ? 'y up' : 'x across'}</small></span>` : b; })}</div>`;
+        return xy ? `<span class="pp-xy ${i ? 'pp-y' : 'pp-x'}">${b}<small>${i ? 'y up' : 'x across'}</small></span>` : b; });
+      // a sequence with a blank (M13): the run of numbers and boxes is one unbreakable piece, the box in its place
+      const segs = xy ? [[o.answer_line, false]] : seqSplit(o.answer_line);
+      ans = `<div class="pp-aline${xy ? ' pp-xyline' : ''}">${segs.map(([t, q]) => q ? `<span class="pp-seq">${boxes(t)}</span>` : boxes(t)).join('')}</div>`;
     }
     else ans = `<div class="pp-aline">${digitBox(o.boxes, kd, true)}</div>`;
     if (o.side) cls += ' pp-side';
     if (o.inline && !ans) cls += ' pp-inl';           // the answer is written in the picture: the picture may grow more
     const pr = o.column ? (o.column.op === '+' ? 'Add.' : 'Subtract.') : o.prompt;
-    return `<div class="pp-card${cls}"${o.svg && o.pic_mm && o.pic_span > 1 ? ` data-span="${Math.round(o.pic_span)}"` : ''}><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${esc(pr)}</span></div>` +
+    const prH = sqf ? `<span class="pp-seq">${esc(sqf.replace(/(_{3,})\s+(?=,)/g, '$1')).replace(/_{3,}/, () => digitBox(o.boxes, kd, true))}</span>` : esc(pr);
+    return `<div class="pp-card${cls}${sqf ? ' pp-seqf' : ''}"${o.svg && o.pic_mm && o.pic_span > 1 ? ` data-span="${Math.round(o.pic_span)}"` : ''}><div class="pp-ch"><span class="pp-n">${esc(o.n)}</span><span class="pp-pr">${prH}</span></div>` +
       // a quick fact's picture (pic_mm: its height): drawn small, so the card stays a quick fact; --pw its width at that
       // height (PK4 to G2 print it beside the answer box when both fit the card's width, else above it: PRINT_CSS .pfside);
       // pic_span 2 (data-span): the fact takes 2 columns of the facts grid, so a wide picture has its box beside it
@@ -639,7 +999,8 @@
     // the Sheet view and Print: the paper's PDF when it has one; otherwise the printable paper (or key) this player builds
     // from the same file (print view below; the URL ends in sheet.html so the player treats it as an HTML sheet)
     const pf = isKey ? F.key || F.paper : F.paper;
-    if (/\.pdf$/i.test(pf || '')) L.sheet = site(pf);
+    // a test folder's file names are relative to lessons/tests/ (as in paperCells); the Sheet view showed "Missing PDF"
+    if (/\.pdf$/i.test(pf || '')) L.sheet = site(/^(\/?lessons\/|https?:)/.test(pf) ? pf : 'lessons/tests/' + pf);
     else L.sheet = L.sheetHtml = printUrl(srcPath, F, isKey);
     // the page, written the way a lesson page is: the slides, window.LESSON, then the player's scripts in order (tools.js
     // adds its own scripts with document.write, so they must be parsed, not inserted)
@@ -693,6 +1054,17 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
 /* the footer stays one line (a long lesson title is cut with an ellipsis): "Page 1 of 1" is filled in after the layout, and a
    footer that then wrapped pushed the last cards past the page body (warmups-all-2) */
 .pfoot > span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.pfoot .pn{white-space:nowrap;flex:none;margin-left:3mm}
+/* student papers (warm-ups, homework, exit tickets; Tim, 6 Dec, style B; not assessments): the page number alone, big and
+   white in a blue circle (lessons/_kit/page_numbers.py); assessments keep "Page n of N".
+   S10 (Tim, 9 Dec): the page number at the TOP right: the last thing in the Name / Date line, placed absolutely so nothing
+   else moves, its right edge on the cards' right edge and its bottom on the Name / Date line; the score box moves left by
+   its width and a small gap. A later page (title only) has it at the top right of its title. The footer keeps a hidden
+   copy of the number (.pnslot), so the footer, and so the room for the cards, is exactly as before. */
+.pfoot .pnslot{white-space:nowrap;flex:none;margin-left:3mm;visibility:hidden}.pkid .pfoot .pnslot{display:none}
+.pkid .pfoot{position:relative;padding-right:14mm}
+.phead,.phead .hdr{position:relative}.phead .pn{position:absolute;right:0;bottom:0;margin:0;border:0;white-space:nowrap;font:400 8pt Lexend,sans-serif;color:#555}.phead > .pn{top:0;bottom:auto}
+.phead .hdr .hsc{margin-right:calc(14mm + 22px)}.pkid .phead .hdr .hsc{margin-right:calc(12mm + 22px)}
+.pkid .phead .pn{bottom:-3px;width:12mm;height:12mm;border-radius:50%;background:#2b6cb0;color:#fff;font:700 7.5mm/12mm Lexend,Arial,sans-serif;text-align:center;letter-spacing:-0.02em;-webkit-print-color-adjust:exact;print-color-adjust:exact}.pkid .phead > .pn{top:0;bottom:auto}
 .pp-card{border:0.5mm solid #1F4E8C;border-radius:2mm;padding:2mm 3mm;display:flex;flex-direction:column;gap:1.2mm;break-inside:avoid;min-width:0}
 .pp-card.full{grid-column:1 / -1}
 .pp-ch{display:flex;align-items:flex-start;gap:2.5mm}
@@ -709,6 +1081,8 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
 .pbside > .pp-fig{flex:0 0 auto;width:calc(var(--fh,0px) * var(--far,1))}.pbside > .pp-aline,.pbside > .pp-choices,.pbside > .pp-circle{flex:1 1 0;min-width:0}.pbside > .pp-aline{justify-content:flex-start}
 .gstretch .pp-card.pbside{align-content:center}.gstretch .pp-card.pbside > *{margin-top:0;margin-bottom:0}
 .pp-aline{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:1mm 2mm;font:400 var(--lf) Andika,sans-serif}
+/* M13: a sequence with its box in the missing place is one piece on one line (paper.js seqSplit, seqFact) */
+.pp-seq{display:inline-block;white-space:nowrap}.pp-seq .pp-box{margin:0 .3mm}.pp-seqf .pp-ch{align-items:center}
 .pp-fbox{display:inline-flex;flex-direction:column;align-items:center;gap:1mm;margin-left:1.5mm;vertical-align:middle}.pp-fbox b{display:block;width:100%;border-top:.6mm solid #111}
 /* a quick fact's fraction answer: the two boxes one over the other, a little smaller, so the facts row stays low */
 .gf .pp-fbox{gap:.5mm}.gf .pp-fbox .pp-box i{height:calc(var(--dw) * .78)}
@@ -785,7 +1159,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       list.forEach(o => { const last = secs[secs.length - 1]; if (last && last.t === o.sec) last.items.push(o); else secs.push({ t: o.sec, col: o.col, items: [o] }); }); return secs; };
     // one line: Name, Class, Date and the score box; then the title (the read-aloud note sits on the title line)
     const headOf = (n, title, sub) => `<div class="hdr"><div>Name:<span style="width:56mm">&nbsp;</span></div><div>Class:<span style="width:16mm">&nbsp;</span></div><div>Date:<span style="width:22mm">&nbsp;</span></div>` +
-      `<div class="hsc"><b>Score</b><span class="sbox"></span>/ ${n}</div></div>` +
+      `<div class="hsc"><b>Score</b><span class="sbox"></span>/ ${n}</div><span class="pn"></span></div>` +
       `<div class="ttl">${g ? `<span class="chip" style="background:#5B7F95">${esc(gname(g))}</span>` : ''}${esc(title)}${isKey ? ' <span class="keyc">· ANSWER KEY</span>' : ''}` +
       `<small>${esc(sub)} · ${G.read_aloud_all || young ? 'The teacher reads every question aloud.' : 'You may ask for any question to be read aloud.'}</small></div>`;
     const head = headOf(mainI.length, A.title, [A.sub, G.unit, 'Awsaj Academy'].filter(Boolean).join(' · '));
@@ -801,7 +1175,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
       const a = it.paper_answer != null && it.paper_answer !== '' ? it.paper_answer : it.answer; return a == null ? '' : plain(a); };
     const stripOf = list => A.kind === 'homework' && !isKey ? `<div class="pans" aria-label="Answers (upside down)"><div><b>Answers</b> ${list.map(o => F.items[o._qi - 1]).map(it => `<span>${esc(it.n)}: ${esc(ansText(it))}</span>`).join(' · ')}</div></div>` : '';
     const strip = stripOf(mainI);
-    const foot = `<span>${esc([gname(g), A.title, A.sub].filter(Boolean).join(' · '))} · Awsaj Academy</span><span class="pn"></span>`;
+    const foot = `<span>${esc([gname(g), A.title, A.sub].filter(Boolean).join(' · '))} · Awsaj Academy</span><span class="pnslot" aria-hidden="true"></span>`;
     const xpage = xI.length ? `<div class="page pextra"><div class="phead">${headOf(xI.length, 'Page 2: extra (optional)', [A.title, A.sub, 'Awsaj Academy'].filter(Boolean).join(' · ') + '. Do this page if you have time')}</div>` +
       `<div class="pbody">${bodyOf(xI)}${stripOf(xI)}</div><div class="pfoot">${foot}</div></div>` : '';
     document.title = A.title + (isKey ? ' (key)' : '');
@@ -809,7 +1183,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     const st = document.createElement('style');
     st.textContent = PRINT_CSS(PLAYER + 'fonts/') + `\n.page{--pc:${pc};--dw:${dw}mm;--fdw:${young ? 20 : 12}mm;--pf:${young ? 17 : 15}pt;--lf:${young ? 19 : 17}pt}`;
     document.head.appendChild(st);
-    document.body.className = 'pprint' + (isKey ? ' pkey' : '') + (young ? ' pyoung' : '') + (/^(PK|K|G1|G2)$/.test(g) ? ' pfside' : '');
+    document.body.className = 'pprint' + (isKey ? ' pkey' : '') + (young ? ' pyoung' : '') + (/^(PK|K|G1|G2)$/.test(g) ? ' pfside' : '') + (/assess|quiz|preskills/i.test(A.kind || '') ? '' : ' pkid');
     document.body.innerHTML = `<div class="ptools"><button type="button" onclick="print()">Print or save as PDF</button><span>${isKey ? 'The key: answers in red.' : 'The student paper.'} A4 or Letter.</span>${fluencyBar(flu, true)}</div>` +
       `<div id="pages"><div class="page"><div class="phead">${head}</div><div class="pbody">${body}${strip}</div><div class="pfoot">${foot}</div></div>${xpage}</div>`;
     fitPrint();
@@ -1036,7 +1410,7 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
         const pg1 = pagesEl.querySelector('.page'), cs = [...pg1.querySelectorAll('.pp-card')], B = [0, ...bounds, cs.length], made = [];
         for (let p = 1; p < B.length - 1; p++) {
           const pg = pg1.cloneNode(false);
-          pg.innerHTML = `<div class="phead">${pg1.querySelector('.ttl').outerHTML}</div><div class="pbody"></div>${pg1.querySelector('.pfoot').outerHTML}`;
+          pg.innerHTML = `<div class="phead">${pg1.querySelector('.ttl').outerHTML}<span class="pn"></span></div><div class="pbody"></div>${pg1.querySelector('.pfoot').outerHTML}`;
           const pb = pg.querySelector('.pbody');
           [...pg1.querySelectorAll('.pbody > .grid')].forEach(g => {
             const bar = g.previousElementSibling && g.previousElementSibling.matches('.sbar') ? g.previousElementSibling : null;
@@ -1072,7 +1446,18 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
     const all = pagesEl.querySelectorAll('.page');
     window.__fit = [...all].map(pg => { const r = best(pg); return { cols: r.cols, grow: +r.t.toFixed(2), need_mm: Math.round(r.need), room_mm: Math.round(r.room), text: tk }; });
     const mainP = [...all].filter(pg => !pg.matches('.pextra'));
-    all.forEach(pg => { const pn = pg.querySelector('.pn'), i = mainP.indexOf(pg); if (pn) pn.textContent = i < 0 ? 'Page 2: extra (optional)' : `Page ${i + 1} of ${mainP.length}`; });
+    all.forEach(pg => { const pn = pg.querySelector('.phead .pn'), i = mainP.indexOf(pg); if (!pn) return;
+      // a student paper: the number alone (the extra page is 2; its title says it is optional); an assessment: Page n of N
+      pn.textContent = document.body.classList.contains('pkid') ? String(i < 0 ? mainP.length + 1 : i + 1) : i < 0 ? 'Page 2: extra (optional)' : `Page ${i + 1} of ${mainP.length}`;
+      const slot = pg.querySelector('.pfoot .pnslot'); if (slot) slot.textContent = pn.textContent;
+      // the score box moves left by the number's own width and a small gap (S10)
+      const sc = pn.parentElement.querySelector(':scope > .hsc'); if (sc) sc.style.marginRight = (pn.getBoundingClientRect().width + 22) + 'px';
+      // a later page (title only): the number's bottom on the bottom of the title's first line (it reaches up into the
+      // page's top margin), so it stays clear of the line under the title
+      const ttl = pn.parentElement.matches('.phead') && pn.parentElement.querySelector(':scope > .ttl');
+      if (ttl) { const sm = ttl.querySelector(':scope > small'), ph = pn.parentElement.getBoundingClientRect();
+        const line = sm ? sm.getBoundingClientRect().top - parseFloat(getComputedStyle(ttl).rowGap || 0) : ttl.getBoundingClientRect().bottom;
+        pn.style.top = (line - ph.top - pn.getBoundingClientRect().height) + 'px'; } });
   }
 
   /* ---------------------------------------------------------------- 7. key view: Show steps and Show answer */
@@ -1138,7 +1523,9 @@ body:not(.pyoung) .gf .pp-card[data-fact="2"]{flex-direction:row;flex-wrap:wrap;
   if (Q.get('print')) {
     const src = Q.get('src') || '', isKey = Q.get('view') === 'key';
     if (!src || /^(https?:)?\/\//i.test(src) || /\.\./.test(src)) return fail('Only papers on this website can be printed.');
-    let d; try { const x = new XMLHttpRequest(); x.open('GET', site(src), false); x.send(); if (x.status !== 200) throw new Error('not found'); d = JSON.parse(x.responseText); }
+    // a lesson's paper comes from its one lesson file on the live site (databundles block at the top of this file)
+    let d; try { const bt = window.awsajBundleText && window.awsajBundleText(site(src));
+      if (bt) d = JSON.parse(bt); else { const x = new XMLHttpRequest(); x.open('GET', site(src), false); x.send(); if (x.status !== 200) throw new Error('not found'); d = JSON.parse(x.responseText); } }
     catch (e) { return fail('The paper\'s questions were not found (' + src + ').'); }
     const all = forms(d), F = all.find(f => f.id === (Q.get('form') || '')) || (all.length === 1 ? all[0] : null);
     if (!F || !F.items.length) return fail('This paper has no questions yet.');

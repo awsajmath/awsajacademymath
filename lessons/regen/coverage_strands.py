@@ -1,5 +1,5 @@
 """Coverage of the strand plug-ins (Addition and Subtraction, Multiplication and
-Division, Fractions) on their lesson problems.
+Division, Fractions, Measurement, Statistics and Data) on their lesson problems.
 
 Same method as coverage.py (its lesson reader, copied with a guard for non-text fields): every lesson
 problem (Check, I Do, We Do, You Do, Exit ticket; not the warm-up review) of the
@@ -23,6 +23,16 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 sys.path.insert(0, str(HERE))
 import coverage as cpv  # noqa: E402  (read only: KIT path; its reader is copied below)
+sys.path.insert(0, str(HERE / "strands"))
+import multdiv_params  # noqa: E402  (the Multiplication and Division types' own wording and size-class params)
+import measure_params  # noqa: E402  (the Measurement types' and the mean's own wording and size-class params)
+import clockmoney_params  # noqa: E402  (clock_read and money_count: the lesson's own question, frame and size)
+import rulerjug_params  # noqa: E402  (the Measurement picture types: the lesson's wording and its ruler, jug, dial or thermometer style)
+import compare_params  # noqa: E402  (the PK / K picture comparisons: the lesson's words, objects and Harder kind)
+import charts_params  # noqa: E402  (the chart types' params, read from the lesson problem's own picture and words)
+import balance_params  # noqa: E402  (the balance types: the lesson's own balance, read from its picture; heavier / lighter, cubes)
+import timetable_params  # noqa: E402  (the timetable types: the lesson's own timetable or time line, its question and answer form)
+import heavy_params  # noqa: E402  (heavier / lighter without a balance: two pictures or a child's hands; the lesson's look and words)
 
 GRADE_ORDER = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
 
@@ -67,17 +77,71 @@ def strand_rows(strand_id):
                 if not isinstance(p, dict):
                     continue
                 t = _text(p.get("prompt")) + " | " + _text(p.get("work") or p.get("q"))
+                svg = _text(p.get("svg")) + " " + " ".join(re.findall(r"<svg.*?</svg>", t, flags=re.S))
+                pic = PicNums(pic_numbers(svg))
+                pic.svg = svg
                 t = re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)
                 t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
-                out.append(dict(grade=grade, lesson=lid, part=part, n=k, text=t))
+                ans = p.get("a")
+                out.append(dict(grade=grade, lesson=lid, part=part, n=k, text=t, answer="" if ans is None else html.unescape(_text(ans) if not isinstance(ans, (int, float)) else str(ans)),
+                                pic=pic, pictext=PicText(pic_text(svg), svg)))
     return out, skipped
 
 
+class PicNums(list):
+    """pic_numbers, and the picture itself (.svg) for the chart types, which read their params from it"""
+    svg = ""
+
+
+class PicText(str):
+    """pic_text, and the picture itself (.svg): a chart rule's match stands only when the picture reads as a chart"""
+    def __new__(cls, text, svg=""):
+        o = str.__new__(cls, text)
+        o.svg = svg
+        return o
+
+
+class PicRule:
+    """a rule that also reads the lesson problem's picture: "pattern" on the words and "pic" on the picture's own text
+    (its SVG labels in order, pic_text: "1 3 6 = × 2 × 2" for 1/3 = ?/6). Its search() on the words alone never matches,
+    so a caller that has no picture (a paper problem) never gets it; classify(..., pic=row["pictext"]) does."""
+    def __init__(self, pattern, pic):
+        self.rx, self.pic = re.compile(pattern, re.I), re.compile(pic)
+
+    def search(self, text):
+        return None
+
+    def match(self, text, pic):
+        return bool(pic) and self.rx.search(text) is not None and self.pic.search(pic) is not None
+
+
+def _rules(d):
+    return [(r["type"], PicRule(r["pattern"], r["pic"]) if r.get("pic") else re.compile(r["pattern"], re.I),
+             set(r.get("grades", " ".join(GRADE_ORDER)).split())) for r in d["rules"]]
+
+
 def load_rules(f):
+    """a strand's rules; an add-on rules file's ("addon_for": the chart types) go first in each strand it names"""
     d = json.loads(f.read_text())
+    # a strand's extra rules files (strands/<name>_rules.part.json, "strand" the same): read with it, first, so a strand
+    # keeps one rules file name (and one row) in every report while its picture families live in their own files
+    for x in sorted(f.parent.glob("*_rules.part.json")):
+        e = json.loads(x.read_text())
+        if e.get("strand") == d.get("strand"):
+            d = dict(d, rules=e["rules"] + d["rules"])
     nyet = re.compile(d["not_yet"], re.I) if d.get("not_yet") else None
-    rules = [(r["type"], re.compile(r["pattern"], re.I), set(r.get("grades", " ".join(GRADE_ORDER)).split())) for r in d["rules"]]
+    rules = _rules(d)
+    for g in sorted(f.parent.glob("*_rules.json")):
+        if g != f:
+            e = json.loads(g.read_text())
+            if d["strand"] in e.get("addon_for", ()):
+                rules = _rules(e) + rules
     return d["strand"], nyet, rules
+
+
+def rules_files(folder=None):
+    """the strands' own rules files (an add-on rules file is read through load_rules of the strands it names)"""
+    return [f for f in sorted((folder or HERE / "strands").glob("*_rules.json")) if not json.loads(f.read_text()).get("addon_for")]
 
 
 # "Circle True or False for each one." (also "Circle True or False." with 2 to 4 lines): the checkall_* types (3 lines
@@ -191,17 +255,40 @@ def story_kind(text, grade):
     return None
 
 
-def classify(text, grade, nyet, rules):
+def classify(text, grade, nyet, rules, pic=""):
+    """the strand's own rules (_classify), then the shared Yes / No and True / False family (coverage.yesno_rule, L2 round 2)"""
+    return _classify(text, grade, nyet, rules, pic) or cpv.yesno_rule(text, grade)
+
+
+def _classify(text, grade, nyet, rules, pic=""):
+    """pic: the picture's own text (row["pictext"]), for the rules with a "pic" pattern (read first: they are narrow, the
+    words alone are only "Complete. [PIC]")"""
     fe = for_each(text, grade)
     if fe:
         return fe
+    if pic:
+        for t, rx, grades in rules:
+            if isinstance(rx, PicRule) and grade in grades and rx.match(text, pic) and _chart_ok(t, text, pic):
+                return t
     story = "multdiv_story" if any(t == "multdiv_story" for t, rx, g in rules) and story_kind(text, grade) else None
     if nyet and nyet.search(text):
         return story
     for t, rx, grades in rules:
-        if t != "multdiv_story" and rx.search(text) and grade in grades:
+        if t != "multdiv_story" and rx.search(text) and grade in grades and _chart_ok(t, text, pic):
             return t
     return story
+
+
+def _chart_ok(t, text, pic):
+    """a chart type's match stands only when its params read from the picture (a dual bar chart, a chart of one bar
+    and a question the generator does not ask are left out)"""
+    if t.startswith("bal_"):
+        return balance_params.ok(t, text, getattr(pic, "svg", ""))  # one tipped (or level) balance of the lesson's own kind
+    if t.startswith("tt_"):
+        return timetable_params.ok(t, text, getattr(pic, "svg", ""))  # one of the lessons' timetables, or a time line
+    if t.startswith("hv_"):
+        return heavy_params.ok(t, text, getattr(pic, "svg", ""))  # no balance; hv_hands: the child holding two things
+    return not t.startswith("chart_") or bool(charts_params.wording(t, text, getattr(pic, "svg", "")))
 
 
 # ---------------------------------------------------------------- level rules (like coverage.py params_for / tiers_for)
@@ -217,9 +304,22 @@ def band(n):
     return 0 if n <= 5 else 1 if n <= 10 else 2 if n <= 20 else 3 if n <= 99 else 2 + len(str(int(n)))
 
 
+def pic_numbers(svg):
+    """the numbers a lesson problem's picture shows (its SVG text labels: 3/10, 0.96, 5 ...), for a problem whose words have
+    none ("What fraction is shaded?", a part-whole model)"""
+    labels = re.findall(r"<text\b[^>]*>(.*?)</text>", svg or "", flags=re.S)
+    return [x for lab in labels for x in NUM_RX.findall(html.unescape(re.sub(r"<[^>]+>", " ", lab)))]
+
+
+def pic_text(svg):
+    """the picture's own text, its SVG labels in order ("1 3 6 = × 2 × 2"), for the rules with a "pic" pattern"""
+    labels = re.findall(r"<text\b[^>]*>(.*?)</text>", svg or "", flags=re.S)
+    return " ".join(x for x in (re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", lab))).strip() for lab in labels) if x)
+
+
 def size_key(text):
     """"band of the biggest number | most decimal places" of the lesson problem's numbers (regen.js sizeKey)"""
-    tk = NUM_RX.findall(text.replace("[PIC]", " "))
+    tk = NUM_RX.findall(re.sub(r"\b1 whole\b", " ", text.replace("[PIC]", " ")))  # "1 whole" is the unit, not the size
     if not tk:
         return None
     mx = max(float(x.replace(",", "")) for x in tk)
@@ -263,7 +363,7 @@ def wording_params(t, text):
         if t == "fractions_addsub" and len(fr) >= 2:
             P["mix"] = 1 if any(w for w, n, d in fr[:2]) else 0
             a, b = fr[0][2], fr[1][2]
-            P["rel"] = "same" if a == b else "related" if max(a, b) % min(a, b) == 0 else "any"
+            P["rel"] = "same" if a == b else "tenhund" if {a, b} == {10, 100} else "related" if max(a, b) % min(a, b) == 0 else "any"
     elif t in ("multdiv_fact", "multdiv_tens", "fractions_dec_muldiv"):
         m = re.search(r"\d\s*(×|÷)\s*\d", text)
         if m:
@@ -278,6 +378,8 @@ def wording_params(t, text):
     elif t in ("fractions_order", "fractions_dec_order"):
         if re.search(r"greatest to (smallest|least)|largest to smallest|greatest first|descending", text, re.I):
             P["dir"] = "down"
+        if t == "fractions_order" and re.search(r"\b(?:ascending|descending) order", text, re.I):
+            P["word"] = "order"  # keep the lesson's word: "Write the fractions in ascending order."
     elif t == "fractions_dec_convert":
         if re.search(r"as a fraction|to a fraction|fraction form", text, re.I):
             P["dir"] = "tofrac"
@@ -285,6 +387,8 @@ def wording_params(t, text):
         # the lesson's own words (Tim, 5 Dec): "Is Tiny right?" regenerates as Yes / No, otherwise True or False
         if re.search(r"\bIs \w+ (right|correct)\?", text) and not re.search(r"True or False", text, re.I):
             P["ask"] = "yesno"
+        elif t.startswith("check_as") and re.search(r"\bYes\b", text):
+            P["ask"] = "yesno"  # "Are 18 and 92 complements to 100? | Yes / No"
         if t.endswith("_fraction") and re.search(r"\d+ \d+/\d+ × \d", text):
             P["k"] = "mixtimes"  # a mixed number times a whole number
         elif t.endswith("_fraction") and re.search(r"\d/\d+ ÷ \d", text):
@@ -355,16 +459,93 @@ def card_params(t, lines):
     return P
 
 
-def params_for(t, text, grade):
-    """grade, the wording's parameters and key (the lesson problem's size; tiers_for turns it into params.tier)"""
+def params_for(t, text, grade, answer="", pic=()):
+    """grade, the wording's parameters and key (the lesson problem's size; tiers_for turns it into params.tier).
+    When the words have no numbers (they live in the picture: "What fraction is shaded?", a part-whole model, a column
+    sum drawn as an SVG), the size is read from the picture's numbers and the lesson's own answer, as CPV reads its
+    answer (coverage.key_number) and as regen.js sizeKey falls back to a generated problem's answer."""
     P = dict(grade=grade)
-    if t in cpv.GRADES:  # a CPV type in a strand's rules (sequence, times10 ...) reads its wording like the CPV lessons do
+    if t in cpv.GRADES or t.startswith("yn_"):  # a CPV type in a strand's rules (sequence, times10 ...) reads its wording like the CPV lessons do
         P.update(cpv.wording_params(t, text))
-        P["n"] = cpv.key_number(t, text, "")
+        P["n"] = cpv.key_number(t, text, "" if re.search(r"\d", text) else answer or "")  # the answer only when the words have no number
+        if t.startswith("yn_"):
+            P["key"] = None  # sized by n (Regen.tierFor), as the CPV types are
         return P
     P.update(wording_params(t, text))
-    P["key"] = size_key(text)
+    if t.startswith("multdiv_"):
+        P.update(multdiv_params.wording(t, text))  # h, m, factor/parts, op, dir and the size class (c, k, big)
+    if t.startswith("chart_"):
+        P.update(charts_params.wording(t, text, getattr(pic, "svg", ""), answer))  # the chart's look, values' scale, question
+    if t.startswith("measure_") or t == "stats_mean":
+        P.update(measure_params.wording(t, text))  # units, question words, kind and the size class (s; af for the ladder types)
+    if t in ("clock_read", "money_count", "clock_match", "time_words", "time_digital", "time_ampm"):
+        P.update(clockmoney_params.wording(t, text, answer, pic))  # the lesson's question, answer frame and size (s, af)
+    if t.startswith("rj_"):
+        P.update(rulerjug_params.wording(t, text, answer, pic))  # the lesson's ruler, jug, dial or thermometer style; af, st
+    if t.startswith("bal_"):
+        P.update(balance_params.wording(t, text, answer, pic, grade))  # the lesson's balance style, question and tier
+        P["key"] = None  # the tier is set here (no numbers to size it by)
+        return P
+    if t.startswith("tt_"):
+        P.update(timetable_params.wording(t, text, answer, pic, grade))  # the lesson's timetable or time line, question, form tier
+        P["key"] = None
+        return P
+    if t.startswith("hv_"):
+        P.update(heavy_params.wording(t, text, answer, pic, grade))  # the lesson's look (K boxes, PK lettered boxes, side by side), ask, tier
+        P["key"] = None  # the tier is set here (no numbers to size it by)
+        return P
+    if t in ("cmp_length", "cmp_height", "cmp_capacity"):
+        P.update(compare_params.wording(t, text, answer, pic, grade))  # the lesson's words, objects, K letters, Harder kind (tier)
+    P.update(cpv.strand_words(t, text, P))  # a yesno rule's own params, the lesson's own instruction (L2 round 2)
+    if t in ("fractions_compare", "fractions_order"):
+        k = frac_kind(t, _fracs(text) if len(_fracs(text)) >= 2 else _fracs(answer or ""))
+        if k:
+            P["kind"] = k
+    P["key"] = size_key(_size_text(t, text)) or size_key(" ".join(pic or ()) + " " + (answer or ""))
+    if t == "fractions_dec_shaded" and answer:
+        # the picture is the problem: its size is the answer's (a decimal, or a fraction when it asks for one), as
+        # regen.js sizeKey reads a generated picture problem's answer; the words' "1 hundredth", "/100" are not its size
+        toks = [x for x in NUM_RX.findall(re.sub(r"\(.*?\)", " ", answer))]
+        dec = [x for x in toks if "." in x]
+        frac = [x for x in re.findall(r"\d+/\d+", answer)]
+        k = size_key(" ".join(frac)) if P.get("as") == "fraction" and frac else size_key(" ".join(dec)) if dec else None
+        P["key"] = k or P["key"]
     return P
+
+
+def frac_kind(t, fr):
+    """the kind of fractions compared or ordered (the tier field kind, so Same keeps it): the same denominator (3/10 and
+    7/10), the same numerator (2/9, 2/7), related denominators (3/4 and 5/8), any, or (compare) more than 1. From the words'
+    fractions, else the lesson's answer (a picture problem: "Use the bars. Write < or >.", answer 3/10 < 7/10)."""
+    fr = fr[:2] if t == "fractions_compare" else fr
+    if len(fr) < 2:
+        return None
+    if t == "fractions_compare" and any(w or n >= d for w, n, d in fr):
+        return "big"
+    if any(w for w, n, d in fr):
+        return None
+    ds, ns = {d for w, n, d in fr}, {n for w, n, d in fr}
+    if len(ds) == 1:
+        return "den"
+    if len(ns) == 1:
+        return "num"
+    if all(max(ds) % d == 0 for d in ds):
+        return "rel"
+    return "any" if t == "fractions_compare" else None
+
+
+# a whole-number fact or bond a decimal problem leans on ("I know 34 + 15 = 49. Use it to add. 0.34 + 0.15",
+# "75 + [] = 100. 0.75 + [] = 1", "13 × 2 = [], 1.3 × 0.2 = []"): a help, not the problem's size
+_WHOLE_SENTENCE = re.compile(r"(?<![\d.,])\d[\d,]*(?: [+−×÷] (?:\d[\d,]*(?![\d,]|\.\d))?)+ ?=(?: ?\d[\d,]*(?![\d,]|\.\d))?|\bbonds? to [\d,]+")
+
+
+def _size_text(t, text):
+    text = re.sub(r"\b(?:next|missing|first|last) \d (?:terms|numbers)\b", " ", text)  # "Find the next 2 terms": a count, not a size
+    if t.startswith("fractions_dec_") and re.search(r"\d\.\d", text):
+        cut = _WHOLE_SENTENCE.sub(" ", text)
+        if re.search(r"\d", cut):
+            return cut
+    return text
 
 
 def tiers_for(items):
@@ -391,7 +572,7 @@ def run(f, nsamples):
     by_type, by_grade, total_grade, lessons = Counter(), defaultdict(Counter), Counter(), defaultdict(set)
     samples = defaultdict(list)
     for r in rs:
-        t = classify(r["text"], r["grade"], nyet, rules)
+        t = classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
         key = t or "not yet"
         total_grade[r["grade"]] += 1
         by_type[key] += 1
@@ -416,7 +597,7 @@ def main():
     ap.add_argument("--samples", type=int, default=4)
     a = ap.parse_args()
     out = {}
-    for f in sorted((HERE / "strands").glob("*_rules.json")):
+    for f in rules_files():
         res = run(f, a.samples)
         out[res["strand"]] = res
         print(f"{res['strand']}: {res['covered']} of {res['problems']} lesson problems ({res['percent']}%) match a generator; "

@@ -1,0 +1,29 @@
+{
+ "slug": "g2-solve-longer-by-problems-using-bar-models",
+ "lines": {
+  "4dc3c4e5f1": "Give the split: 6 is 3 and 3 is written. Student makes 10, then adds 3.",
+  "2e84c81927": "Point: student puts a finger on each corner once and counts aloud.",
+  "b1cfcfb992": "Smaller: 7 in pairs first (3 pairs, 1 left: odd). Then 17.",
+  "d760189eb9": "Choice of 2: < or >. Say the tens first: 6 tens, 7 tens.",
+  "7418b5e0ed": "Smaller: 45 take away 1 ten first (35). Then take away 2 tens.",
+  "ee262c80f5": "Prerequisite first: which number is greater, 12 or 9? Then circle the longer one.",
+  "80a89940cb": "Smaller: whole 10, one part 6 first (4). Then whole 20, part 12.",
+  "6ee84b5ea2": "Act it out: build cube trains of 20 and 32 side by side. Point to the gap and count it.",
+  "924895af8b": "Smaller: 15 and 8 first (gap 7). Then 45 and 28.",
+  "c6e9eda49d": "Smaller: red 10, blue 5 longer first (15). Then 30 and 15.",
+  "15cca17356": "Point: student puts a finger at 5, then counts the inch spaces to 9.",
+  "10c3db27e5": "Smaller: 12 and 6 first (gap 6). Then 52 and 36.",
+  "9ff3f236e5": "Point: student puts a finger at 2, then counts the inch spaces to 7.",
+  "084ad99d57": "Give the first step: the bar 24 + 18 = ? is drawn. Student solves it.",
+  "c362fd4e4c": "Partly done: 48 is in the desk bar. Student writes 60 in the table bar, then finds the gap.",
+  "07dd7ed30b": "Prerequisite first: count on from 8 to 15 on fingers. Then write 15 − 8.",
+  "1dd91b5421": "Point: student puts a finger at 2, then counts the inch spaces to 6.",
+  "6bed968c45": "Give the first step: 17 + 3 = 20 is written. Student jumps 20 to 50, then 50 to 54.",
+  "47cefe6973": "Smaller: 10 cm, 2 cm longer than Yusuf first (8). Then 47 and 9.",
+  "454f83956d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b4a41d1ad9": "Smaller: 5 and 2 first (3). Then 50 and 20.",
+  "5180381416": "Give the first step: 34 + 6 = 40 is written. Student counts on from 40 to 61.",
+  "00da508c88": "Smaller: 6 and 7 longer first (13). Then 56 + 17.",
+  "09cf0660ba": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

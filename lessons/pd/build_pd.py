@@ -102,7 +102,7 @@ def page(title, body, up=''):
     return (f'<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n'
             f'<title>{html.escape(title)}</title>\n<link rel="stylesheet" href="{up}pd.css">\n</head>\n<body>\n{NOTE}\n<main>\n'
             f'<nav><a class="b" href="{up}../../index.html">Awsaj Math</a>{"" if not up and title.startswith("Professional") else f"<a class=b href=index.html>All PD guides</a>"}<a class="b" href="{up}../../pd-mode.html" title="The PD slides and the site, each keeping its place">PD mode: slides + site</a></nav>\n'
-            f'{body}\n</main>\n<script src="../player/fullscreen-link.js"></script>\n</body>\n</html>\n')
+            f'{body}\n</main>\n<script src="../player/fullscreen-link.js"></script>\n<script src="../player/sitefb.js" defer></script>\n</body>\n</html>\n')
 
 
 FLOW = '''<!doctype html>
@@ -134,6 +134,7 @@ table{border-collapse:collapse;width:100%;font-size:17px;margin:6px 0 0} td,th{b
 <div class="row"><div class="min">Board</div><div><h2>Promethean keys</h2><ul><li>F full screen · arrows move · A shows the answer · N shows the notes.</li><li>Lesson menu: tools, Group view, the sheet.</li></ul></div></div>
 </main>
 <script src="../player/fullscreen-link.js"></script>
+<script src="../player/sitefb.js" defer></script>
 </body>
 </html>
 '''

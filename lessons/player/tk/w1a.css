@@ -63,6 +63,26 @@ html[data-tk-theme="dark"] .wy {
 .wyt .pw-c.q { fill: var(--q-soft); stroke: var(--q); stroke-dasharray: 12 7; }
 .wyt .pw-c.hi { stroke: var(--accent); stroke-width: 6; }
 .wyt .pw-dot { fill: var(--w1-red); stroke: var(--w1-red-edge); stroke-width: 2; cursor: grab; }
+/* part-whole Show me | Try it (M17, Tim 11 Dec; mockups m17a / m17b): parts orange / green / purple like the step words,
+   the whole blue; counters only when every number is 20 or less; a blank whole (dashed, no number) before the parts join */
+.wy { --pw-w: #e8f1fb; --pw-p0: #fff1e3; --pw-p1: #e6f6ec; --pw-p2: #f1ebfd; --pw-p3: #fdf5d6; --pw-c0: #e07a1f; --pw-c1: #1e8a4c; --pw-c2: #7b4fd1; --pw-c3: #c99a06; --pw-cn: #7d8a99; }
+html[data-tk-theme="dark"] .wy { --pw-w: #1f3550; --pw-p0: #4a3420; --pw-p1: #1e3b2a; --pw-p2: #33284d; --pw-p3: #46401c; --pw-cn: #9aa7b6; }
+.wyt .pw-c.w { fill: var(--pw-w); } .wyt .pw-c.p.c0 { fill: var(--pw-p0); } .wyt .pw-c.p.c1 { fill: var(--pw-p1); } .wyt .pw-c.p.c2 { fill: var(--pw-p2); } .wyt .pw-c.p.c3 { fill: var(--pw-p3); }
+.wyt .pw-c.blank { fill: var(--win); stroke-dasharray: 12 9; }
+.wyt .pw-c.ans { stroke: var(--dm-gb, #1e8a4c); stroke-width: 7; }
+.wyt .pw-dot { stroke: rgba(0, 0, 0, .35); stroke-width: 1.5; }
+.wyt .pw-dot.c0 { fill: var(--pw-c0); } .wyt .pw-dot.c1 { fill: var(--pw-c1); } .wyt .pw-dot.c2 { fill: var(--pw-c2); } .wyt .pw-dot.c3 { fill: var(--pw-c3); } .wyt .pw-dot.cn { fill: var(--pw-cn); }
+.wyt .pw-dot.fade { opacity: .28; }
+.wyt .pw-lab { font: 700 22px var(--ui); pointer-events: none; }
+.wyt .pw-lab.w { fill: var(--dm-gb, #1e8a4c); } .wyt .pw-lab.c0 { fill: #b35a0c; } .wyt .pw-lab.c1 { fill: #1e7a44; }
+.wyt .pw-abox { fill: var(--win); stroke: var(--dm-blue, #1857b8); stroke-width: 3.5; }
+.wyt .pw-atxt { fill: var(--dm-blue, #1857b8); }
+.wyt .pw-arrow { fill: none; stroke: var(--dm-gb, #1e8a4c); stroke-width: 4; stroke-dasharray: 9 7; stroke-linecap: round; pointer-events: none; }
+.wyt .pw-arrowh { fill: var(--dm-gb, #1e8a4c); pointer-events: none; }
+.wyt .pw-tray { fill: var(--win2); stroke: var(--line); stroke-width: 2; }
+.wyt .pw-src { cursor: grab; }
+.wyt .pw-ghost { pointer-events: none; opacity: 0; }
+.wyt .dm-why { display: inline-block; margin-top: 6px; color: var(--dm-gb, #1e8a4c); font-size: .84em; line-height: 1.35; }
 .wyt .pw-fact { fill: var(--win2); stroke: var(--line); stroke-width: 2; cursor: pointer; }
 .wyt .pw-fact.q { fill: var(--q-soft); stroke: var(--q); stroke-dasharray: 8 6; }
 

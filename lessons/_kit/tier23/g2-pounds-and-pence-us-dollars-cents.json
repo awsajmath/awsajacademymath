@@ -1,0 +1,30 @@
+{
+ "slug": "g2-pounds-and-pence-us-dollars-cents",
+ "lines": {
+  "6fa400ba62": "Smaller: 4 × 2 first (2, 4, 6, 8). Then count on to 8 × 2.",
+  "2f222c5b00": "Prerequisite first: 5 + 1 = 6. Then 5 tens + 1 ten.",
+  "16dae79103": "Give the first step: 75 + 5 = 80 is written. Student does 80 + 20.",
+  "ff35c1ec7c": "Prerequisite first: 10 − 3 = 7. Then 10 tens − 3 tens.",
+  "e9880738d0": "Point: point to the number on the coin and say it. Then say dirhams.",
+  "411dd38df1": "Fewer: count the 10 dh coins only (30). Then add the 5.",
+  "495577ddca": "Prerequisite first: which is greater, 50 or 5? Then the coins.",
+  "618b82a8d1": "Say it first: 1 riyal is 100 dirhams, echo 3 times. Then sort notes and coins.",
+  "5b5e4f15fb": "Smaller: QR 1 or 50 dh first (100 or 50). Then QR 5 or 50 dh.",
+  "9b0f9c4783": "Fewer: 3 coins only, 50, 25, 10 (85). Then add 5 and 1.",
+  "34749dc69c": "Fewer: count the notes only first (6 riyals). Then the coins.",
+  "36fd4dc5e2": "Fewer: the 25s only first (50). Then add 10, 10, 5.",
+  "a63d7a5a17": "Fewer: count the notes only first (2 riyals). Then the coins.",
+  "e0f57027b5": "Fewer: count Mo only first, 50, 100, 150. Then count Jo.",
+  "7e948aba83": "Give the first step: 50 dh is circled. Student finds the coin that makes 75.",
+  "b499b4c8ec": "Fewer: the 10s only first (20). Then add 5, 1, 1.",
+  "04e6aabe4c": "Say it first: 1 riyal is 100 dirhams. Then ask, 100 or 50, which is greater?",
+  "038f4c9680": "Fewer: count the notes only first (15 riyals). Then the coins.",
+  "a2706604a8": "Fewer: count to 110 dirhams only. Then say 100 dirhams is 1 riyal.",
+  "9d26ba5994": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "703b112195": "Smaller: QR 5 and QR 1 first (6). Then add QR 1.",
+  "9d32d7f696": "Give the first step: 50 dh is circled. Student finds the coin that makes 60.",
+  "a07c1cee33": "Fewer: check A only. Count the riyals, then the dirhams.",
+  "4488c3bad0": "Pair it: 1 coin of 1 dh and 1 coin of 25 dh. Ask, which is more money? Then the 6 and 3 coins.",
+  "7080e84708": "Prerequisite first: 25 + 25 = 50, 50 + 50 = 100. Then say 100 dirhams is 1 riyal."
+ }
+}

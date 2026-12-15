@@ -1,0 +1,32 @@
+{
+ "slug": "g1-compare-numbers",
+ "lines": {
+  "d72c4c6872": "Choice of 2: show only the square and a triangle. Count the sides together.",
+  "30515f9ee5": "Give the split: 4 is 1 and 3 is written. Student does 9 + 1, then 10 + 3.",
+  "3ccbbdf9e2": "Smaller: 32 first (2 jumps to 30). Then 38. Ask, which ten is fewer jumps?",
+  "b4fe497238": "Smaller: 1 ten and 2 ones first (12). Then 2 tens and 5 ones.",
+  "2e863403ed": "Smaller: split 23 first (2 tens and 3 ones). Then 45.",
+  "f45f6710b2": "Smaller: count from 30 to 33 aloud, touching each mark. Then read the arrow.",
+  "fe2f898548": "Prerequisite first: compare 2 rods and 1 rod. Then 20 and 14.",
+  "c8e7f0d09a": "Say it first: point and say greater than, less than with 6 and 3. Then 63 and 36.",
+  "4c5bff71f0": "Prerequisite first: compare 6 and 2. Then 6 tens and 2 tens: 65 and 25.",
+  "6e640a2ebc": "Prerequisite first: compare 8 tens and 1 ten with rods. Then 81 and 18.",
+  "ee3aee7e3a": "Give the first step: 7 tens and 3 tens are written. Student writes the sign.",
+  "ca1d935d24": "Smaller: 39 and 38 first. Ask, which is further along? Then 41 and 38.",
+  "697e1a0a29": "Fewer: do 47 and 91 only. Then 47 and 39.",
+  "ab2aef0d02": "Prerequisite first: compare 4 and 2. Then 54 and 52.",
+  "1cd8cecfc2": "Fewer: do 60 + 7 and 87 only. Give the first step: 60 + 7 = 67.",
+  "90b2c17a8c": "Prerequisite first: compare 4 and 2. Then 4 tens and 2 tens: 42 and 24.",
+  "cc82d9f649": "Prerequisite first: compare 6 and 9. Then 36 and 39.",
+  "33c26a5e74": "Fewer: do 56 and 65 only. Then 71 and 70.",
+  "3ccc61a5d7": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5062fbc32c": "Smaller: 24 and 23 first. Ask, which is further along? Then 27 and 23.",
+  "d4ddba2b88": "Fewer: do 31 and 34 only. Then 16 and 6.",
+  "ad8585ded7": "Fewer: do 19 and 90 only. Then say 8 tens is 80.",
+  "7deae99c51": "Point: point to 32 and 35 on the line. Then point to each number in between.",
+  "d65e2db720": "Act it out: show 9 rods and 9 cubes. Ask, which is more?",
+  "5c1c6bb1a2": "Prerequisite first: 13 ones is 1 ten and 3 ones. Then 2 tens and 1 ten is 3 tens.",
+  "0f789ee01a": "Fewer: do 50 and 50 + 7 only. Give the first step: 50 + 7 = 57.",
+  "ba2b2e3476": "Fewer: do 6 tens = ? only. Then pick a number less than 15."
+ }
+}

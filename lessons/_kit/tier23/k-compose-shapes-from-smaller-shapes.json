@@ -1,0 +1,29 @@
+{
+ "slug": "k-compose-shapes-from-smaller-shapes",
+ "lines": {
+  "264e8701b7": "Smaller: 3 take away 1 first, then 5 take away 1.",
+  "065e63785d": "Prerequisite first: 4 or 9, which is smaller? Then 14 or 19.",
+  "d85b654935": "Choice of 2: a very short and a very long line first. Then these 2.",
+  "8be174dc0a": "Smaller: 10 and 2 first (12), then 10 and 9. Start at 10 and count on.",
+  "a65b8626f0": "Choice of 2: show only the triangle and a square. Ask, which has 3 sides?",
+  "59392154ff": "Smaller: count the sides of a triangle (3) first, then the rectangle.",
+  "bc21c5ac1e": "Choice of 2: show 1 triangle and 2 shapes to match. Ask, which is the same?",
+  "5ac86e490b": "Fewer: teach join first. Add piece and larger shape after.",
+  "6085768765": "Choice of 2: square or triangle only. Count the sides first.",
+  "ba5557ffe0": "Smaller: count the 2 pieces of a split square first, then the hexagon.",
+  "047f7404aa": "Choice of 2: square or rectangle only. Ask, are all 4 sides the same?",
+  "9fa720cd31": "Smaller: 1 dashed line (2 squares) first, then 2 lines (3 squares).",
+  "cf8df8b23a": "Say it first: count only the outside sides. Then choose the shape.",
+  "75aa99d3ee": "Give the first step: 2 corners across from each other are marked. Student draws the line.",
+  "bbe4046cfa": "Choice of 2: square or rectangle only. Ask, are all 4 sides the same?",
+  "2dd7246905": "Point: student touches each piece and says 1, 2. Then writes 2.",
+  "ab2972e5ea": "Smaller: cover half and count 2 squares first, then all 4.",
+  "dcd7e4f034": "Give the first step: the middle triangle is shaded. Student counts it and the rest.",
+  "cd6ddcb132": "Give the first step: the middle of the top side is marked. Student draws down.",
+  "ffaeea05ce": "Smaller: count the top row (2) first, then the bottom row.",
+  "e62eac3758": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "395ce2b113": "Prerequisite first: a triangle has 3 sides. Count the new shape's sides, then say true or false.",
+  "a4f6322e0d": "Smaller: count the triangles in 1 square (2) first, then both squares.",
+  "29f5a89f39": "Smaller: cover half and count those squares first, then all 4."
+ }
+}

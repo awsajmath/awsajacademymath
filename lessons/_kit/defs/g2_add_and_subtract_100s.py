@@ -238,7 +238,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we solve a cakes story in 2 steps.",
         steps=["Step 1: bakes 400 more. 295 + 400 = 695.", "Step 2: sells 100. 695 − 100 = 595.", "Write 595 cakes."],
         tools=[PV(295)],
-        point="★★★ Add 100s, then subtract 100s; only the hundreds change.", tell="“Bakes means more: add. Sells means fewer: subtract.”",
+        point="★★★ Add 100s, then subtract 100s; only the hundreds change.", tell="“Baked: put together, add. Sold: take away, subtract.”",
         ell="Pre-teach “bakes” and “sells” with a picture. Frame: “The shop has ___ cakes.”", tier2="Act it out with flats on the chart.",
         watch="295 + 400 = 299 (adds 4 ones). Response: “400 is 4 hundreds.”",
         reveals="Applies 100s in a 2-step story. Skip if overloaded."),

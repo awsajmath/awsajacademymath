@@ -1,0 +1,30 @@
+{
+ "slug": "g4-solve-problems-with-multiplication",
+ "scripts": {
+  "d791b5e8bc": "7 groups of 8 / is *5 groups* and 2 groups. | 40 + 16 = [56]. / 7 × 8 = [56].",
+  "60ad170854": "A *multiple* of 4 / is in the 4 times table. | 4, 8, 12, 16, 20. / I circle [12] and [20].",
+  "1d2d629849": "16 tens: I *exchange* / 10 tens for 1 hundred. | 470 + 299 = [769].",
+  "ca7369328f": "I *count on* / in 10 minutes. / 5:15, 5:25, 5:35. | 40 minutes after 5:05 / is [5:45].",
+  "914ff299cb": "× 100: each digit / moves *2 places* / to the left. | 100 × 35 = [3,500].",
+  "8318ea4054": "*Factors* come in pairs. / 1 × 12, 2 × 6, / 3 × 4. | The factors are [1], [2], [3], / [4], [6] and [12].",
+  "525e6e8a5e": "The same miles each time / is *equal groups*. / Multiply is equal groups. | The operation is [×].",
+  "b0ce38db7f": "99 is 1 less than 100. / × 99 is × 100, / then *take away 1 lot*. | 37 × 99: / I take away [1 lot of 37].",
+  "270ad577ee": "12 is 10 and 2. / I multiply by *10*, / then by 2, then add. | 14,970 + 2,994 / = [17,964] miles.",
+  "dbcfc7a7a7": "99 is 1 less than 100. / × 99 is × 100, / then *take away 1 lot*. | 37 × 100 = 3,700. / 3,700 − 37 = [3,663].",
+  "9bb032eba0": "18 is 6 × 3. / I use a *factor pair*: / × 6, then × 3. | 152 × 6 = [912]. / 912 × 3 = [2,736].",
+  "1c6ea67ee4": "× 99 is × 100, / then *take away 1 lot*. | 23 × 100 = [2,300]. / 2,300 − 23 = [2,277].",
+  "7a3c0c4bc1": "× 101 is × 100, / then *add 1 lot*. | 43 × 100 = [4,300]. / 4,300 + 43 = [4,343].",
+  "79769e9424": "12 is 3 × 4. / I use a *factor pair*: / × 3, then × 4. | 121 × 3 = [363]. / 363 × 4 = [1,452].",
+  "411af10fa4": "I find *2 totals*, / then add. | 12 × 85 = [1,020]. / 8 × 40 = [320]. / The total is QR [1,340].",
+  "54fda1973a": "× 99 is × 100, / then *take away 1 lot*. | 41 × 100 = [4,100]. / 4,100 − 41 = [4,059].",
+  "22583c9160": "999 is 1 less than 1,000. / × 999 is × 1,000, / then *take away 1 lot*. | 21 × 1,000 = [21,000]. / 21,000 − 21 = [20,979].",
+  "e292734557": "× 99 is × 100, / then take away *1 lot of 45*, / not 1. | 4,500 − 45 = [4,455]. / It is [false].",
+  "7d1d9e1572": "× 99 is × 100, / then *take away 1 lot*. | 51 × 100 = [5,100]. / 5,100 − 51 = [5,049].",
+  "162538ffa0": "28 is *1 more lot* / than 27. / I add 1 lot of 1,462. | 39,474 + [1,462] / = [40,936].",
+  "21e3a4c63e": "× 99 is × 100, / then *take away 1 lot*. | 3,200 − 32 = [3,168]. / I circle [b].",
+  "c19320bab8": "5 days of 134 / is *equal groups*. / I multiply. | 500 + 150 + 20 = [670]. / 134 × 5 = [670] dinners.",
+  "a07df58de8": "8 is 2 × 4. / I use a *factor pair*: / × 2, then × 4. | 235 × 2 = [470]. / 470 × 4 = [1,880].",
+  "5bfb71dd71": "26 × 16 is / *1 more lot* of 26 / than 26 × 15. | 390 + [26] = [416]. / 26 × 16 = [416].",
+  "4d74eb91c1": "I find *2 products*, / then compare / and subtract. | Truck: [5,289] km. / Train: [4,488] km. / The truck goes [801] km further."
+ }
+}

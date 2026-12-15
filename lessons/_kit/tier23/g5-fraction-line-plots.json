@@ -1,0 +1,31 @@
+{
+ "slug": "g5-fraction-line-plots",
+ "lines": {
+  "590b188c86": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
+  "ae217c76e2": "Smaller: 1 layer only first (4 × 2 = 8). Then add the second layer.",
+  "17ae23bd0e": "Give the first step: 1 third of 12 is 4 is written. Student finds 2 thirds.",
+  "6d0efb3343": "Smaller: round 750 to the nearest thousand first (1,000). Then 6,750.",
+  "28ba083739": "Smaller: a line in halves first. Ask, where is 1 half? Then count fourths: 1, 2, 3.",
+  "7bf19c5a79": "Smaller: a line in halves first. Ask, where is 1 half? Then count fourths: 1, 2, 3.",
+  "e6eaf077ca": "Smaller: 1 fourth + 1 fourth first (2 fourths). Then add 1 more fourth.",
+  "a7f46a0179": "Prerequisite first: 1 half is 2 fourths. Then cut each fourth in 2: 4 eighths.",
+  "1c653af370": "Point: touch one X and say one cup. Then count the X's above one fraction only.",
+  "7a2171da4a": "Smaller: cover all columns but 2. Count those X's only.",
+  "81509bb604": "Fewer: plot the 3 cards of 3 fourths only. Then the rest of the cards.",
+  "b14b22b50e": "Prerequisite first: 2 halves make 1 whole. Then 3 halves is 1 whole and 1 half.",
+  "286560c992": "Point: point to 5 eighths together, counting 5 steps from 0. Then count only those X's.",
+  "5835a9a6ae": "Fewer: plot the 1 and 1 half cards only. Then the rest. Check: 7 cards, 7 X's.",
+  "63a85fe78b": "Give the first step: heaviest 1 and 1 half kg and lightest 1 half kg are marked. Student subtracts.",
+  "27fa54744c": "Prerequisite first: 4 fourths make 1 whole. Then count the X's above 1 fourth.",
+  "3c4cfad611": "Smaller: cover all columns but 1. Count those X's only.",
+  "46051152d8": "Give the first step: longest 1 and 3 fourths and shortest 3 fourths are marked. Student subtracts.",
+  "b57b93738f": "Partly done: 2 fourths = 1 half and 3 halves = 1 and 1 half are written. Student adds them with the 1.",
+  "ddc63b3db8": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6ad397cd5f": "Smaller: count the X's in one column first. Then count on across the line.",
+  "588cd6d19d": "Fewer: plot the 1 and 1 half cards only. Then the rest. Check: 6 cards, 6 X's.",
+  "8b91dfda5d": "Prerequisite first: 2 halves make 1 whole. Then 4 halves make 2 wholes.",
+  "aa86eeb4ef": "Give the first step: 4 X's and 2 X's are written. Student does 4 − 2.",
+  "ad6dfd2fce": "Give the first step: the total, 4 liters, is written. Student shares 4 ÷ 8.",
+  "d8cd65d34a": "Give the first step: longest 1 and 3 fourths, shortest 1 fourth are marked. Student subtracts."
+ }
+}

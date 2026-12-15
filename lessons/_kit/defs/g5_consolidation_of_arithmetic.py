@@ -358,3 +358,7 @@ _sst(L, {
         ({"k": "pvchart", "digits": "47", "cols": ["T", "O"]}, {"k": "array", "rows": 23, "cols": 47, "split": 40}),
     ],
 })
+
+# picture fixes (G5): the You Do list slide shows each expression, not just "Find the value."
+from defs._g5_pics import ylist_prompts
+ylist_prompts(L, "Find the value of")

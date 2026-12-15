@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we read line graphs.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to use coordinates we know to find missing coordinates.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What are the coordinates of P?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 32 − 18?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Go across, up to the line, then across to the scale.",
    "ask": "What is one square worth on the distance axis?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Go up from 2 hours to the line.",
    "ask": "How far has the bike gone?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "The line is flat from 2 to 3 hours.",
    "ask": "What is the bike doing?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Go up from 3 weeks to the line.",
    "ask": "How tall is the plant?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Go up from 1 minute to the line.",
    "ask": "How much water is in the tank?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Go up from 3 minutes to the line, then across.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Plot each day, then join the points in order.",
    "ask": "Where does the point for day 1 go?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much did the plant grow?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much did the plant grow?",
    "look_for": {
@@ -128,30 +137,21 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much did the plant grow?",
    "look_for": {
-    "right": "27",
+    "right": "30",
     "mistake": "Writing 9, the height at week 4."
    }
   },
   {
+   "n": 17,
    "say": "Read the heights at week 1 and week 4 on the graph.",
    "ask": "How much did the plant grow?",
    "look_for": {
     "right": "9 − 4 = 5 cm",
     "mistake": "Writes 9, the height at week 4."
-   },
-   "n": 16
-  },
-  {
-   "n": 17,
-   "say": "Look at how the line moves in each minute.",
-   "ask": "When does the tank stop losing water?",
-   "look_for": {
-    "right": "b) from 2 to 3 minutes",
-    "mistake": "Chooses a): thinks the line going down means the water stops."
    }
   },
   {
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "How much did the plant grow?",
    "look_for": {
-    "right": "1: 4 · 2: 14 · 3: 27 · 4: 9 − 4 = 5 · 5: b) from 2 to 3 minutes · 6: Points at 20, 24, 30, 32, 28 joined in order. x axis: Time. y axis: Temperature (°C).",
+    "right": "1: 4 · 2: 14 · 3: 30 · 4: 9 − 4 = 5 · 5: Points at 20, 24, 30, 32, 28 joined in order",
     "mistake": "Writing 9, the height at week 4."
    }
   },
@@ -183,15 +183,24 @@
   },
   {
    "n": 21,
-   "say": "Follow the London line.",
-   "ask": "When is London 11°C?",
+   "say": "Look at how the line moves in each minute.",
+   "ask": "When does the tank stop losing water?",
    "look_for": {
-    "right": "b) April",
-    "mistake": "Reading the Doha line."
+    "right": "b) from 2 to 3 minutes",
+    "mistake": "Chooses a): thinks the line going down means the water stops."
    }
   },
   {
    "n": 22,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "b) April",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 23,
    "say": "Find what one square is worth on the distance axis.",
    "ask": "Why is Mo wrong?",
    "look_for": {
@@ -200,11 +209,11 @@
    }
   },
   {
-   "n": 23,
+   "n": 24,
    "say": "Read both lines for March and subtract.",
    "ask": "How much colder is London?",
    "look_for": {
-    "right": "22 − 8 = 14",
+    "right": "25 − 10 = 15",
     "mistake": "Adding: 30."
    }
   }

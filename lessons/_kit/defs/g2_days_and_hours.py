@@ -133,7 +133,7 @@ attach(L, {
           say="“How many times does the hour hand go around in 1 day?”", tools=[CV([1])]),
         N("In this problem we change 2 days to hours.", "Each day is 24 hours, so 2 days is 24 + 24 = 48 hours.", ["1 day = 24 hours.", "Add 24 more.", "Write 48."],
           "Frame: “2 days = 48 hours.”", "Use base 10 for 24 + 24.", "Writing 26 (24 + 2). Response: “Add a whole day: 24.”", tools=[CV([1, 2])]),
-        N("In this problem we change hours to days.", "48 is 2 lots of 24, so 48 hours is 2 days.", ["Find 48 in the table.", "Count the 24s: 24, 48.", "Write 2."],
+        N("In this problem we change hours to days.", "48 is 2 groups of 24, so 48 hours is 2 days.", ["Find 48 in the table.", "Count the 24s: 24, 48.", "Write 2."],
           "Frame: “48 hours = 2 days.”", "Point to each row.", "Writing 48. Response: “How many 24s?”", tools=[CV([1, 2])]),
     ],
     "wedo": [
@@ -154,7 +154,7 @@ attach(L, {
           "Cover 7 and 60 first.", "Circling 12. Response: “12 is half a day.”", tell="“Read all 4 answers first.”", tools=[CV([1])]),
         N("In this problem we change 2 days to hours.", "Each day is 24 hours, so 2 days is 24 and 24 more: 48.", ["Add the tens.", "Add the ones.", "Write 48."], "Frame: “2 days = 48 hours.”",
           "Use base 10.", "Writing 44. Response: “Add the tens too.”", tell="“Add 24 for each day.”", tools=[CV([1, 2])]),
-        N("In this problem we change hours to days.", "72 hours is 3 lots of 24: 3 days.", ["Read the table.", "Find 72.", "Write 3."], "Frame: “72 hours = 3 days.”",
+        N("In this problem we change hours to days.", "72 hours is 3 groups of 24: 3 days.", ["Read the table.", "Find 72.", "Write 3."], "Frame: “72 hours = 3 days.”",
           "Count the rows.", "Writing 72. Response: “How many days?”", tell="“Count the rows to 72.”", tools=[CV([1, 2, 3])]),
         N("In this problem we compare hours and a day.", "1 day = 24 hours; 30 is more than 24.", ["Change 1 day to 24 hours.", "Compare 30 and 24.", "Write &gt;."],
           "Frame: “30 hours is more than 1 day.”", "Use the day line.", "Writing &lt; (1 is less than 30). Response: “Change the day to hours first.”",

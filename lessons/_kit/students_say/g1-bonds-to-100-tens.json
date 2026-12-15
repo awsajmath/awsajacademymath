@@ -1,0 +1,30 @@
+{
+ "slug": "g1-bonds-to-100-tens",
+ "scripts": {
+  "89f626cff9": "7 and 3 *make 10*. | 7 + 3 = [10].",
+  "48ac87e77b": "A rod is *1 ten*. / Count the tens in 10s. | 10, 20, 30. / There are [30].",
+  "fc553c84ff": "A rod is *1 ten*. / A cube is *1 one*. | [3] tens / and [6] ones / is [36].",
+  "61e5429804": "*Double* means / the same number again. | 4 + 4 = [8]. / Double 4 is [8].",
+  "a85daa15e0": "3 and 7 *make 10*. | 3 + [7] = 10.",
+  "b142918089": "10 ones make *1 ten*. | 1 ten = [10] ones.",
+  "5ce4ba024f": "I count / in *10s*. | 60, 70, 80, / [90], [100].",
+  "55b55e9d3d": "A *bond to 10* / in ones / is a bond to 100 in tens. | 6 + 4 = 10. / So 60 + [40] = 100.",
+  "2f64e2e85e": "3 tens + 7 tens / = *10 tens*. / 10 tens is 100. | 3 + 7 = [10]. / So 30 + 70 = [100].",
+  "097ace7b2c": "1 ten and 9 tens / make *10 tens*. | 1 + 9 = [10]. / So 10 + 90 = [100].",
+  "d3f6b42251": "7 tens and 3 tens / make *10 tens*. | 7 + 3 = 10. / So 70 + [30] = 100.",
+  "105689680b": "5 tens and 5 tens / make *10 tens*. | 5 + 5 = 10. / So 50 + [50] = 100.",
+  "c61074dd15": "9 tens needs 1 ten / to *make 100*. | 9 + 1 = 10. / So 90 + [10] = 100.",
+  "dbf4dffb40": "*Both numbers* / must be tens. | 30 + 7 is not 100. / 30 + [70] = 100.",
+  "ab8d6bc01d": "I check each one / with its *bond to 10*. | 2 + 9 = 11, not 10. / [20 + 90] / is not 100.",
+  "08b74ba4ff": "6 tens and 4 tens / make *10 tens*. | 6 + 4 = 10. / So 60 + [40] = 100.",
+  "075175ef84": "I use the *bond to 10*. / Then I write tens. | [90] + 10 = 100. / 100 = 40 + [60]. / [80] + 20 = 100.",
+  "8a8f346c1f": "6 is not 60. / *Both numbers* / must be tens. | 6 + 40 = [46]. / I circle [No]. / 60 + 40 = 100.",
+  "30646a73e2": "4 tens and 6 tens / make *10 tens*. | 4 + 6 = 10. / So 40 + [60] = 100.",
+  "76ce94d1dc": "2 tens and 8 tens / make *10 tens*. | 2 + 8 = [10]. / 20 + 80 = [100].",
+  "9856842330": "5 tens and 5 tens / make *10 tens*. | 5 + [5] = 10. / 50 + [50] = 100.",
+  "18d4472fd8": "Cover the 0s. / Is it a *bond to 10*? | 40 + 60 is [True]. / 20 + 70 is [False]. / 50 + 50 is [True].",
+  "3b20635d38": "One number goes up 10. / The other goes down 10. / The *whole stays* 100. | 20 + [80], / 30 + [70], / 40 + [60].",
+  "b42fa50ef1": "I think of a *bond to 10*. / Then I make both tens. | [10 + 90], / [50 + 50], / [70 + 30].",
+  "5cb6fc1085": "8 tens and 2 tens / make *10 tens*. | 8 + 2 = 10. / So 80 + [20] = 100."
+ }
+}

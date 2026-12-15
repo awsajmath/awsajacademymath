@@ -1,0 +1,29 @@
+{
+ "slug": "k-compare-lengths-and-heights",
+ "scripts": {
+  "81ee32e26b": "The *last number* / tells how many. | There are [9] balls.",
+  "5a1e12ba59": "*Add* puts 2 parts / together. | 3 and 2 / make [5].",
+  "b7b9be04be": "More cubes / make a *taller* tower. | [8] is greater / than 5.",
+  "a11277007b": "A square has / 4 sides / the *same* length. | The square is / [on the right].",
+  "f9363d9d50": "*Tall* means / it goes high up. | [B] is tall.",
+  "55d5e4ce8b": "*Long* means / it goes far. | [B] is long.",
+  "7bd5f439e6": "*Height* is how high. / Tall is a height word. | I circle [tall].",
+  "6be60d4b18": "Start at / the *same place*. / Then I compare. | The pen is [longer] / than the pencil.",
+  "a9f8082661": "Same start. / Further is *longer*. | The pen is [longer] / than the pencil.",
+  "dcc3b68af2": "Same floor. / Higher is *taller*. | [Sara] is taller / than Mo.",
+  "ed7af0aff2": "Same start. / Further is *longer*. | [A] is longer.",
+  "5375072464": "Same line. / Higher is *taller*. | [B] is taller.",
+  "50c9181adc": "I *line up* / the starts first. | Then B goes further. / Tiny is [not] correct.",
+  "3db1c34e3d": "If A is *longer*, / then B is *shorter*. | A is [longer] than B. / B is [shorter] than A.",
+  "592cca0ac2": "Same line. / Higher is *taller*. | [B] is taller.",
+  "16a3cc2292": "Not as high / is *shorter*. | [B] is shorter.",
+  "56c7c24242": "*More* than 1 word / can fit. | An elephant is / [heavy], [large] / and [long].",
+  "42721610cc": "*More* than 1 word / can fit. | A butterfly is / [light], [small] / and [short].",
+  "28d105e503": "Same start. / Further is *longer*. | [B] is longer.",
+  "32d6c7fa27": "B goes further. / A is *shorter*. | A is [shorter] than B. / B is [longer] than A.",
+  "39f47b80b6": "Same ground. / Higher is *taller*. | The [tree] / is taller than Ali.",
+  "d0918ad66e": "I *line up* / the starts first. | Lined up, / [A] is longer.",
+  "0b5fda3425": "Same start. / Further is *longer*. | My ribbon / goes [further]. / It is [longer].",
+  "03c3639667": "Same start. / The crayon stops first. | The crayon is [shorter]."
+ }
+}

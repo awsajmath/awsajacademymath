@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Problem solving across strands",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Problem_solving_across_strands-exit-1",
+   "n": 1,
+   "prompt": "3 tickets cost QR 7.50 each. Find the total cost.",
+   "kind": "text",
+   "answer_line": "QR ___",
+   "read_aloud": "Say: \"3 tickets cost QR 7.50 each. Find the total cost.\"",
+   "ccss": "5.MD.A.1, 5.NBT.B.7, 5.NF.B.6",
+   "source_lesson": {
+    "title": "Problem solving across strands",
+    "url": "lessons/g5-problem-solving-across-strands/",
+    "problem": "Exit 1"
+   },
+   "answer": "QR 22.50",
+   "answer_full": "QR 22.50",
+   "work": "<p class=\"frame\">QR <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we multiply money.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Problem_solving_across_strands-exit-2",
+   "n": 2,
+   "prompt": "A ribbon is 2 m long. 35 cm is cut off. How much is left in cm?",
+   "kind": "number",
+   "answer_line": "___ cm",
+   "read_aloud": "Say: \"A ribbon is 2 m long. 35 cm is cut off. How much is left in cm?\"",
+   "ccss": "5.MD.A.1, 5.NBT.B.7, 5.NF.B.6",
+   "source_lesson": {
+    "title": "Problem solving across strands",
+    "url": "lessons/g5-problem-solving-across-strands/",
+    "problem": "Exit 2"
+   },
+   "answer": "165 cm (200 − 35)",
+   "answer_full": "165 cm (200 − 35)",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> cm</p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we change units, then subtract.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

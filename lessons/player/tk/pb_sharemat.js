@@ -54,6 +54,17 @@
     return pos;
   }
   const def = {
+    // merged into Share and group (equalgroups.js, tool audit merge, Tim 11 Dec): a plain share or group of counters opens
+    // there; pictures, pairs and Fair keep this tool until the new one has them
+    redirect(c) {
+      const it = String(c.item || c.kind || 'counter'), mode = c.mode === 'groups' ? 'group' : c.mode || 'share', t = c.total != null ? c.total : c.n;
+      if (c.pairs || c.start || mode === 'fair' || !['counter', 'counters', 'sweet', 'sweets'].includes(it) || (c.plate && c.plate !== 'plate')) return null;
+      const T = +t, G = +c.groups, E = +(c.each != null ? c.each : c.size);
+      if (!(T >= 1 && T <= 120)) return null;
+      if (mode === 'share' && G >= 1 && G <= 20) return { k: 'equalgroups', total: T, groups: G, each: '?', answer: c.answer };
+      if (mode === 'group' && E >= 1) return { k: 'equalgroups', total: T, each: E, groups: '?', answer: c.answer };
+      return null;
+    },
     key: 'sharemat', title: 'Share and group', icon: '🍽️', place: 'split', kit: 'Counting', headH: 0, winId: 'p-sharemat', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.58, 1000),
     init(cfg) {

@@ -1,0 +1,31 @@
+{
+ "slug": "k-order-numbers-to-20",
+ "lines": {
+  "857e336ad4": "Smaller: 1 row of 3 first. Then 2 rows: 3, then 6.",
+  "fe274b926e": "Choice of 2: show only the triangle and one other shape. Ask, which has 3 corners?",
+  "f8156ac992": "Smaller: 1 more than 2 first. Then 1 more than 5.",
+  "9758c248e8": "Give the first step: point to 15. Student counts on to the arrow: 16, 17, 18.",
+  "cb3edff8eb": "Smaller: 4 or 6 first. Ask, which comes later? Then 14 or 16.",
+  "fb7f97a949": "Give the first step: the full frame is 10. Student counts on: 11, 12, up to 19.",
+  "86ddf6179d": "Fewer: compare 2 towers, 5 and 2. Ask, which has fewer? Then add the 7.",
+  "19ff119f86": "Act it out: 3 students hold 2, 5 and 9. Line up smallest to greatest.",
+  "3aa4767422": "Smaller: order 8 and 11 first. Then add 19.",
+  "c5db624c5c": "Fewer: smallest first only: 13, 15, 18. Then read it back from the right.",
+  "b50a74e7c2": "Give the first step: 7 is written first. Student compares 12 and 16.",
+  "9e3f2edc85": "Give the first step: 0, 15 and 19 are written under the words. Student orders them.",
+  "414b08c13a": "Fewer: order 8 and 14 first. Then add 17.",
+  "bb7b7afb88": "Smaller: 3, ?, 1 first. Find the number between. Then 17, ?, 13.",
+  "aba341135b": "Partly done: 3, 10, 15 is written. Student writes it greatest first, then says true or false.",
+  "c7d018e980": "Fewer: order 8 and 12 first. Then add 15.",
+  "9ceba73845": "Fewer: order 9 and 13 first. Then add 20.",
+  "71245e89b2": "Give the first step: 6 is written first. Student compares 11 and 14.",
+  "57df6973dd": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a656d1050a": "Choice of 2: 7 or 15 first. Then 12 or 15.",
+  "de23d4fd3d": "Fewer: count 1 row with the teacher, in fives. Then the other 2 rows.",
+  "5228e30392": "Fewer: order 16 and 7 greatest first. Then put 13 between.",
+  "b9e308141a": "Give the first step: 11 and 18 are written under the words. Student orders 11, 18, 19.",
+  "0474a4adc5": "Smaller: a number between 3 and 6 first. Then between 9 and 17.",
+  "5620b3b24f": "Prerequisite first: say the tens in 9, 15 and 12. Then check Tiny's order.",
+  "3599471d43": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

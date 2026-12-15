@@ -15,7 +15,7 @@ DEG = "{B} °"
 
 WARM4 = [
     calc("6 × 7 =", "42", "Multiplication facts", "fluency"),
-    Wm(wq("Circle the acute angle.", angles_row([120, 90, 35], R=80)), "C", "Which angle is acute: A, B or C?", "Classify angles", "last week"),
+    Wm(wq("Circle the acute angle.", angles_row([120, 90, 35], R=80, cols=3)), "C", "Which angle is acute: A, B or C?", "Classify angles", "last week"),
     Wm(wq("A rectangle is 7 cm long and 4 cm wide. Find the area.") + big("{B} square cm"), "28 square cm",
        "7 cm by 4 cm. Find the area.", "Area and perimeter", "last month"),
     calc("5/9 + 2/9 =", "7/9", "Add fractions", "last term"),
@@ -64,7 +64,7 @@ L = dict(
         dict(stars=2, prompt="Find d.", svg=tri(35, 75, ["35°", "75°", "d"]), work=fr("d = " + DEG), a="d = 180° − 110° = 70°", multistep=True),
         dict(stars=2, prompt="Circle all the sets that can be the angles of a triangle.",
              work=choices(["50°, 60°, 70°", "90°, 80°, 20°", "100°, 40°, 40°", "60°, 60°, 60°"]),
-             a="50°, 60°, 70° · 100°, 40°, 40° · 60°, 60°, 60° (each adds to 180°)"),
+             a="50°, 60°, 70°; 100°, 40°, 40°; 60°, 60°, 60° (each adds to 180°)"),
         dict(stars=2, prompt="Tiny says: “x = 135° because 180 − 45 = 135.” Circle True or False. Find x.", svg=tri(45, 60, ["45°", "60°", "x"]),
              work=TF + fr("x = " + DEG), a="False. Tiny left out 60°: x = 180 − 105 = 75°.", multistep=True),
         dict(stars=3, prompt="The triangle has a right angle. The other 2 angles are equal. Find a.", svg=tri(90, 45, [None, "a", "a"], right=0),

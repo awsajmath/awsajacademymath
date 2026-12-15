@@ -1,0 +1,30 @@
+{
+ "slug": "g3-quadrilaterals",
+ "lines": {
+  "24c1b41d91": "Prerequisite first: count in 4s to 20 (5 × 4). Then count on 4 more times to 9 × 4.",
+  "bfa7fb3b68": "Smaller: 100 − 65 first (count on 5, then 30). Then 1,000 − 650.",
+  "0920904b71": "Smaller: a square with sides of 2 cm first: 2 + 2 + 2 + 2 = 8. Then sides of 5 cm.",
+  "17c4929ea5": "Give the first step: 4,385 is between 4,300 and 4,400 is written. Student says which is nearer.",
+  "2c38f7ed7f": "Smaller: count the sides of a triangle (3) first, then this shape.",
+  "69104a223b": "Prerequisite first: find 1 square corner in the room. Then count the corners of a rectangle.",
+  "7c5d8a0669": "Choice of 2: triangle or square. Count the sides first.",
+  "9f60dbb4e6": "Say it first: say quadrilateral, parallel, right angle with a gesture for each. Then match each word to a picture.",
+  "06208b2da0": "Fewer: check shape A only. Count its straight sides: 4, so Yes. Then B and C.",
+  "b9b964b52c": "Choice of 2: rectangle or square. Check the sides: are all 4 equal?",
+  "be130b194b": "Choice of 2: rhombus or square. Check 1 corner: is it a right angle?",
+  "bf62235b22": "Fewer: show only 3 shapes, A, B and C. Count the sides of each, then do the rest.",
+  "ac29f43840": "Prerequisite first: show 2 parallel pencils, then 2 that meet. Then find the 1 pair on the shape.",
+  "91ddce309a": "Prerequisite first: say what a rectangle needs: 4 right angles. Then ask, does a square have 4?",
+  "3abdd95e69": "Give the first step: It has 4 sides is written. Student counts the right angles.",
+  "a0537a7f63": "Choice of 2: square or rhombus. Check 1 corner for a right angle.",
+  "e0b6bbf1b9": "Choice of 2: parallelogram or trapezoid. Count the pairs of arrows first.",
+  "29e5336ee9": "Point: student points to each corner and says yes or no. Then count the yes corners.",
+  "a9f70efdcb": "Fewer: check A, B and C only: right angles? equal sides? Then D, E and F.",
+  "a382a530cc": "Fewer: draw 1 quadrilateral and 1 triangle. Join 4 dots, then 3 dots.",
+  "978982350c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8373d5652a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "94f2e9dc6d": "Give the first step: It has 4 sides is written. Student counts the pairs of arrows.",
+  "81074cd09f": "Choice of 2: square or rhombus. Check 1 corner: is it a right angle?",
+  "0314329b32": "Fewer: one clue at a time. 4 right angles: square or rectangle. Not all equal: which one?"
+ }
+}

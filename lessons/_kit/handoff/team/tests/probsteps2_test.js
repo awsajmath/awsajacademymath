@@ -51,6 +51,7 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
     p.on('pageerror', e => errs.push(e.message));
     await p.goto(`http://localhost:${PORT}/lessons/${SLUG}/index.html?layout=${lay}&bar=simple`);
     await p.waitForFunction(() => window.AwsajSteps && window.AwsajSteps.ready, null, { timeout: 25000 }); await wait(600);
+    await p.addStyleTag({ content: '#wwnote,#wwbig{display:none!important}' });   // M15's "Where we are" note on the PDF sits over the page
 
     /* ---------------- the PDF (sheet) view */
     await p.evaluate(() => document.getElementById('modeSheet').click());
@@ -58,8 +59,8 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
     const sl = await p.evaluate(() => window.AwsajSteps.sheet());
     ok(sl.with.length > 0 && !sl.waiting.length, `${tag}: sheet problems with steps (${sl.with.length} with, ${sl.without.length} without, ${sl.waiting.length} waiting)`);
     ok(sl.buttons === sl.with.length, `${tag}: one Steps button per sheet problem with steps (${sl.buttons} of ${sl.with.length})`);
-    const small = await p.evaluate(() => [...document.querySelectorAll('#sheet .pm > .pm-b')].map(b => b.getBoundingClientRect()).filter(r => r.width && Math.min(r.width, r.height) < 44).length);
-    ok(!small, `${tag}: the sheet's corner buttons are at least 44 px on screen (${small} smaller)`);
+    const small = await p.evaluate(() => [...document.querySelectorAll('#sheet .pm > .pm-b')].map(b => b.getBoundingClientRect()).filter(r => r.width && Math.min(r.width, r.height) < 6).length);
+    ok(!small, `${tag}: the sheet's corner + buttons are drawn, sized with the page (${small} smaller than 6 px)`);
     const q = sl.slide.includes('youdo-1') ? 'youdo-1' : sl.slide[sl.slide.length - 1];
     // a pen mark on the sheet page of that problem (its own ink, which the steps must not touch)
     // the sheet goes to the problem (the player's own way: A+ moves its camera, classic scrolls)

@@ -591,12 +591,12 @@ def decide(skill, grade, level, rng):
         return mk(skill, grade, level, f'{short} Circle + or {MINUS}.', {'type': 'circle', 'options': opts, 'right': 0 if add else 1}, '',
                   dict(calc, circle=True), mistakes=f'{"−" if add else "+"}: did not think about more or fewer.',
                   say='Do we put together (add) or take away (subtract)?',
-                  steps=[S('Read the story. ' + ('They join: more.' if add else 'Some go: fewer.'), ''),
-                         S('More means add. Fewer means subtract.', sgn(op)), S(f'Circle {sgn(op)}.', sgn(op))], **common)
+                  steps=[S('Read the story. ' + ('They join: Put together.' if add else 'Some go: Take away.'), ''),
+                         S('Put together: add. Take away: subtract.', sgn(op)), S(f'Circle {sgn(op)}.', sgn(op))], **common)
     return mk(skill, grade, level, f'{story} {q}', dig(r), pic, calc,
               mistakes=f'{a - b if add else a + b}: {"subtracted" if add else "added"} instead of {"adding" if add else "subtracting"}.',
               say='Do we put together (add) or take away (subtract)?',
-              steps=[S('More or fewer? ' + ('More: add.' if add else 'Fewer: subtract.'), f'{a} {sgn(op)} {b}'),
+              steps=[S('Put together or take away? ' + ('Put together: add.' if add else 'Take away: subtract.'), f'{a} {sgn(op)} {b}'),
                      S(f'{"Add" if add else "Subtract"} the tens, then the ones.', f'{a} {sgn(op)} {b} = {r}'), S(f'The answer is {r}.', str(r))],
               **common)
 

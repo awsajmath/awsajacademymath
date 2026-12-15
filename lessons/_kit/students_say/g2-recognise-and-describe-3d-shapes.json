@@ -1,0 +1,29 @@
+{
+ "slug": "g2-recognise-and-describe-3d-shapes",
+ "scripts": {
+  "a57dcc045d": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, 20. / 4 × 5 = [20].",
+  "6e55e0a563": "Each step / adds *4 more*. | 4, 8, 12, [16].",
+  "0df0bc1635": "A hexagon has / *6 sides*. | 1, 2, 3, 4, 5, 6. / It has [6] sides.",
+  "c3c98b3236": "I add the *tens* first, / then make the next ten. | 45 + 30 = [75]. / 75 + 5 = [80]. / 80 + 3 = [83].",
+  "9dacd0e560": "A *3D* shape is solid. / A 2D shape is flat. | The cube is [3D]. / I circle [b].",
+  "d230035928": "4 equal sides / is a *square*. | The face is / a [square].",
+  "5c2c1a26e0": "I count / *each side* once. | 1, 2, 3, 4. / A rectangle has [4] sides.",
+  "b4eb4df162": "2 faces meet / at an *edge*. / Edges meet at a vertex. | An edge is / where [2 faces meet].",
+  "f278fc5761": "I count / the *hidden ones* too. | [6] faces, / [12] edges, / [8] vertices.",
+  "7ba443371d": "I count / the *hidden faces* too. | 3 I see, 3 hidden. / It has [6] faces.",
+  "d02777d1da": "I look at / the *faces* and *curved surfaces*. | A is a [cube]. / B is a [sphere]. / C is a [cylinder].",
+  "19f44510c5": "I count / the *hidden ones* too. | [5] faces, / [8] edges, / [5] vertices.",
+  "0ea4447638": "A *curved surface* / can roll. | [B], [C] and [E] / have a curved surface.",
+  "861374711e": "Edges: 4 top, 4 bottom, / 4 sides. / A cube has *12 edges*. | 12, not 9. / It is [false].",
+  "a8b0268eb2": "Round all over, / no flat faces / is a *sphere*. | It is a [sphere].",
+  "55922a235a": "I count / the *hidden ones* too. | [5] faces, / [9] edges, / [6] vertices.",
+  "f7a17c1749": "A cube is *3D*. / Its faces are 2D. | It is [false]. / A cube is [3D]. / Its faces are [squares].",
+  "5d3db45011": "I count / the *hidden ones* too. | [6] faces, / [12] edges, / [8] vertices.",
+  "6d2f9a224c": "A *curved surface* / is not a face. | Top and bottom circles. / A cylinder has [2] flat faces.",
+  "cec775dc49": "A cylinder has / *2 circle faces* / and a curved surface. | [B] is the cylinder. / I circle [b].",
+  "d169bd83ff": "I count / the *hidden ones* too. | Prism: [6], [12], [8]. / Pyramid: [5], [8], [5].",
+  "b77c2e4041": "*Only flat faces*: / no curved surface. | [A], [C] and [E] / have only flat faces.",
+  "56aa73d1f6": "6 square faces, / 12 edges, 8 vertices / is a *cube*. | It is a [cube]. / I circle [a].",
+  "855514a876": "1 circle face, / a curved surface, / 1 point. | It is a [cone]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-compare-and-order-non-unit-fractions",
+ "lines": {
+  "60b6d0514d": "Give the split: 5 is 2 and 3 is written. Student does 8 + 2, then 10 + 3.",
+  "37605d6f70": "Fewer: count the two 25 dh coins first (25, 50). Then add 10 and 1.",
+  "f461b1e3fb": "Smaller: what is the 4 worth in 47? Then in 347.",
+  "e499664f27": "Give the first step: 52 − 10 = 42 is written. Student takes away 2, then 5.",
+  "04fd594edf": "Prerequisite first: count all the equal parts (7). Then count the shaded parts.",
+  "d36bff65b7": "Point: student points to the top number. Say: top number is the numerator.",
+  "24b480a719": "Act it out: fold one paper strip into 4 and one into 6. Ask, which part is bigger?",
+  "8e00032f7a": "Act it out: fold one paper strip into 4 and one into 6. Ask, which part is bigger?",
+  "c99bdef21d": "Smaller: 2 sevenths and 1 seventh first. Ask, which has more parts?",
+  "7cefa4b655": "Smaller: 2 sevenths and 1 seventh first. Then 4 sevenths and 2 sevenths.",
+  "c0490c492b": "Prerequisite first: 1 eighth or 1 fifth, which part is bigger? Then 3 of each.",
+  "f4ce57862e": "Point: student points to the longer shaded bar. Then says less or greater.",
+  "f0576c5093": "Prerequisite first: 1 third or 1 fifth, which part is bigger? Then 2 of each.",
+  "2576ee9d21": "Prerequisite first: 1 eighth or 1 sixth, which part is bigger? Then ask about Dexter.",
+  "96057afdab": "Fewer: order 3 fractions: 1 tenth, 7 tenths, 3 tenths.",
+  "13485f6801": "Point: student points to the longer shaded bar. Then says greater or less.",
+  "e7859a13a4": "Point: student points to the shorter shaded bar. Then says greater or less.",
+  "61083e5e19": "Fewer: do 5 sevenths and 2 sevenths only.",
+  "76d583f73b": "Prerequisite first: 1 fourth or 1 eighth, which part is bigger? Then 3 of each.",
+  "f3523b88ea": "Fewer: do 2 ninths and 2 fifths only. Ask first, which part is bigger?",
+  "b1a1499f97": "Fewer: order 3 fractions: 2 thirds, 2 ninths, 2 fifths.",
+  "dfd3d523a2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4a216a0344": "Choice of 2: 5 eighths or 1 eighth. Ask, which is greater than 3 eighths?",
+  "b791ad2b52": "Say it first: sixths are bigger parts than ninths. Then choose the greater fraction.",
+  "e855ddce9a": "Prerequisite first: 1 fifth or 1 seventh, which part is bigger? Then 3 of each."
+ }
+}

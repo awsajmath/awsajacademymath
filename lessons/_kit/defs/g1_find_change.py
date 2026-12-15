@@ -299,3 +299,36 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['34 dh', '35 dh', '36 dh'], answer='35 dh', correct_when='Points to or taps 35 dh: 35 dh', tool={'k': 'numberline', 'from': 60, 'to': 100, 'step': 5, 'labels': 'all', 'jumps': [[65, 70, '+5'], [70, 100, '+30']]}),
     ],
 })
+
+# ---------- L3 word problems (Tim, 11 Dec): Read, Circle, Draw, Write, Solve; G1 reads as a class echo. The change is
+# a missing part (cost + ? = what we pay), so M12: count on in small jumps when it is 8 or less, otherwise the inverse
+# in columns, checked by adding back ----------
+import defs._wordprob as WP  # noqa: E402
+_g = "g1"
+Q1 = ["QR 1 is 100 dh."]
+_chg = lambda c, w, circ, pre=(): dict(steps=WP.mis(_g, c, w, "Take away", circ, pre, "Point to the change."))
+WP.rcdws(L, {}, {
+    ("ido", 0): _chg(63, 70, "63 dh", ["Count Ali's money: 70 dh."]),
+    ("ido", 1): _chg(28, 100, "28 dh and QR 1", Q1),
+    ("wedo", 0): _chg(30, 100, "30 dh and QR 1", Q1),
+    ("wedo", 1): _chg(6, 10, "QR 6 and QR 10"),
+    ("wedo", 2): _chg(45, 100, "45 dh and QR 1", Q1),
+    ("wedo", 3): dict(steps=WP.mis(_g, 35, 100, "Take away", "35 dh and QR 1", Q1) + ["False: the change is 65 dh."]),
+    ("youdo", 0): _chg(40, 100, "40 dh and QR 1", Q1),
+    ("youdo", 1): _chg(8, 10, "QR 8 and QR 10"),
+    ("youdo", 2): dict(steps=WP.R(_g, "56 dh and QR 1", *Q1, "Draw a Take away bar.", "Write 56 + ? = 100.",
+                                  "Count on: 56 + 4 = 60.", "Count on: 60 + 40 = 100.", "Solve: 4 + 40 = 44 dh.",
+                                  "Why? Point to the change.")),
+    ("youdo", 3): _chg(72, 100, "72 dh and QR 1", Q1),
+    ("youdo", 4): _chg(64, 100, "64 dh and QR 1", Q1),
+    ("youdo", 5): _chg(40, 50, "QR 40 and QR 50"),
+    ("youdo", 6): dict(steps=WP.mis(_g, 36, 100, "Take away", "36 dh and QR 1", Q1) + ["False: the change is 64 dh."]),
+    ("youdo", 7): dict(steps=WP.R(_g, "36, 18 and QR 1", *Q1, "Draw a Put together bar.", "Step 1: 36 + 18 = 54.",
+                                  "Draw a Take away bar.", "Step 2: 100 − 54 = 46.", "Why? Point to the change.")),
+    ("exit", 0): _chg(40, 100, "QR 1 and 40 dh", Q1),
+    ("exit", 1): dict(steps=WP.R(_g, "65 dh and QR 1", *Q1, "Draw a Take away bar.", "Write 65 + ? = 100.",
+                                 "Count on: 65 + 5 = 70.", "Count on: 70 + 30 = 100.", "Solve: 5 + 30 = 35 dh.",
+                                 "Why? Point to the change.")),
+})
+WP.learn(L, _g, "Read, Circle, Draw, Write, Solve.<br>QR 1 is 100 dh.<br>Cost + change = what we pay.")
+WP.vpics(L)

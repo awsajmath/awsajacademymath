@@ -1,0 +1,31 @@
+{
+ "slug": "g5-solve-2-step-equations",
+ "lines": {
+  "a802e76717": "Give the fact: 7 × 10 = 70 is written. Student takes away one 7.",
+  "c0d1c6e046": "Give the first step: 3 × 5 = 15 is written. Student adds 2.",
+  "cb6ec1bafc": "Prerequisite first: 1 fourth of 8 is 2 (8 ÷ 4). Then 80 ÷ 4.",
+  "ae2fd340c4": "Partly done: 2,000 × 3 = 6,000 and 400 × 3 = 1,200 are written. Student does 6 × 3 and adds.",
+  "a19c75d65b": "Prerequisite first: 1 fourth of 8 is 2 (8 ÷ 4). Then 80 ÷ 4.",
+  "239c9e1fdc": "Give the first step: the inverse is − 4 is written. Student does 20 − 4.",
+  "dbf999aa68": "Give the fact: 3 × 10 = 30 is written. Student says a.",
+  "e9fd6e0637": "Choice of 2: + 5 or − 5. Start at 10, add 5, ask which gets back to 10?",
+  "fe3d9c396e": "Act it out: take 2 counters off each pan of a balance. Ask, is it still level?",
+  "1d74c3e394": "Give the first step: 2s = 8 is written. Student shares 8 into 2 cups.",
+  "6ba3e02fca": "Give the first step: 21 − 3 = 18 is written. Student does 18 ÷ 3.",
+  "d911b488a0": "Prerequisite first: t − 4 = 6, so t = 10 (add 4). Then 4t − 4 = 36.",
+  "b2ec65ff26": "Give the first step: 2y = 12 is written. Student shares 12 into 2 cups.",
+  "3c1a6c0bb7": "Give the first step: 46 − 10 = 36 is written. Student does 36 ÷ 3.",
+  "40dced8c1f": "Give the first step: 5x = 30 is written. Student does 30 ÷ 5, then circles.",
+  "ead22c5aa8": "Prerequisite first: substitute 4: 2 × 4 + 6 = 14. Ask, is it 20? Then subtract 6 first.",
+  "49b4a75199": "Give the first step: 3x = 12 is written. Student does 12 ÷ 3.",
+  "9e8dde2411": "Give the first step: 21 − 9 = 12 is written. Student does 12 ÷ 2.",
+  "b6f6832797": "Give the first step: 3n = 15 is written. Student shares 15 into 3 cups.",
+  "4ac7c699df": "Give the first step: 10g = 48 is written. Student does 48 ÷ 10.",
+  "d4cdae62a7": "Fewer: test 2x + 1 = 9 and 5x + 4 = 20 only (9 and 24). Ask, which is true?",
+  "bf8fceb00d": "Give the first step: 2 lengths are 30 cm, so 1 length is 15 cm. Student solves 2x + 1 = 15.",
+  "00e434dea2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1e4a180878": "Give the first step: 2n + 3 = 15 is written. Student does 15 − 3, then ÷ 2.",
+  "fe919096ee": "Smaller: Alex is 5, Brett is 3 older. Ask, how old is Brett? Then the age problem.",
+  "279af9fd1e": "Give the first step: 4b = 24 is written. Student does 24 ÷ 4, then checks."
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "strand": "statistics-data",
+ "addon_for": [
+  "statistics-data",
+  "measurement"
+ ],
+ "about": "Coverage rules for the chart types (lessons/regen/strands/charts.js): problems that READ a bar chart, a block diagram, a pictogram or tally marks. An add-on rules file: coverage_strands.load_rules puts these rules first in each strand named in addon_for. Every rule reads the words (anchored on the whole row) and, but for tally marks alone, the picture's own text (pic): a bar chart's scale, a pictogram's key, a tally chart's heading. Tiny, True or False and two-question problems are left out. Params: charts_params.py (the lesson's own chart). G5 double bar charts (_yb56.dbar: two series and a key) read as chart_bar with S.f 'd'; round 3 adds its most, difference of g, use both grades, Mo's claim and draw the bars (teacher-checked).",
+ "rules": [
+  {
+   "type": "chart_bar",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^(?:\\| )?(?!.*\\b(?:more|fewer|in all|altogether|total|class|voted|sentence|explain|why|Tiny|true|false|or|and)\\b)(?!.*how many.*how many)(?:The scale goes up in \\d+s\\. |1 circle = \\d+ [a-z]+\\. )?(?:(?:Find how many|How many) [\\w' -]+?(?:\\.|\\?)|Read the bar for [a-z]+\\.|Read the bar\\.|Count the blocks\\.)(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?$",
+   "pic": "(?:^|\\s)0 (?:1 2 3|2 4 6|4 8 12|5 10 15|10 20 30|200 400)\\b",
+   "note": "one: the lesson's bar picture ((?:^|\\s)0 (?:1 2 3|2 4 6|4 8 1...)"
+  },
+  {
+   "type": "chart_bar",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^(?!.*how many.*how many)(?:Find how many|How many) (?:more|fewer) [\\w' -]+? than [\\w' -]+?(?:\\.|\\?)(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?(?: [−-] =)?$",
+   "pic": "(?:^|\\s)0 (?:1 2 3|2 4 6|4 8 12|5 10 15|10 20 30|200 400)\\b",
+   "note": "more: the lesson's bar picture ((?:^|\\s)0 (?:1 2 3|2 4 6|4 8 1...)"
+  },
+  {
+   "type": "chart_bar",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^(?:Use the [a-z]+ chart\\. )?(?:Find how many|How many) [\\w' -]*?(?:in all|altogether|in total|are in the class)(?: [a-z]+)?(?:\\.|\\?)(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?$",
+   "pic": "(?:^|\\s)0 (?:1 2 3|2 4 6|4 8 12|5 10 15|10 20 30|200 400)\\b",
+   "note": "total: the lesson's bar picture ((?:^|\\s)0 (?:1 2 3|2 4 6|4 8 1...)"
+  },
+  {
+   "type": "chart_bar",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^(?!.*how many.*how many)(?:Find how many|How many) [\\w', -]+?\\b(?:or|and)\\b [\\w' -]+?(?:\\.|\\?)(?: Write the number\\.)?(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?$",
+   "pic": "(?:^|\\s)0 (?:1 2 3|2 4 6|4 8 12|5 10 15|10 20 30|200 400)\\b",
+   "note": "sum: the lesson's bar picture ((?:^|\\s)0 (?:1 2 3|2 4 6|4 8 1...)"
+  },
+  {
+   "type": "chart_bar",
+   "grades": "G1 G2 G3 G4 G5",
+   "pattern": "^(?:\\| )?(?:Circle the [\\w -]*?\\b(?:most|fewest|least|tallest)\\b[\\w -]*\\.|(?:Which|On which) [\\w -]*?\\b(?:most|least)\\b[\\w -]*\\? Circle\\.)(?: \\[PIC\\])? (?:\\| )?(?:[a-d]\\) [A-Za-z]+(?: [a-d]\\) [A-Za-z]+)+|[A-Za-z]+(?: [A-Za-z]+)+)$",
+   "pic": "(?:^|\\s)0 (?:1 2 3|2 4 6|4 8 12|5 10 15|10 20 30|200 400)\\b",
+   "note": "most: the lesson's bar picture ((?:^|\\s)0 (?:1 2 3|2 4 6|4 8 1...)"
+  },
+  {
+   "type": "chart_bar",
+   "grades": "G5",
+   "pattern": "^Find the difference between [\\w' -]+? and [\\w' -]+? (?:in|on|for) [\\w' -]+?\\.(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?$",
+   "pic": "(?:^|\\s)0 (?:2 4 6|200 400)\\b",
+   "note": "diff: a double bar chart (_yb56.dbar), the difference between the 2 series on one label"
+  },
+  {
+   "type": "chart_bar",
+   "grades": "G5",
+   "pattern": "^\\| Read the bar for [a-z]+\\. \\[PIC\\] [a-z]+$",
+   "pic": "(?:^|\\s)0 (?:2 4 6|200 400)\\b",
+   "note": "one: the Check box of the double bar chart lesson (_yb56.dbar with 1 series; the printed word after the picture)"
+  },
+  {
+   "type": "chart_bar",
+   "grades": "G5",
+   "pattern": "^(?:On which|Which) [a-z]+ did the most [\\w' -]+?\\?(?: Circle one\\.)? \\| [A-Za-z]+(?: [A-Za-z]+)+$",
+   "pic": "(?:^|\\s)0 (?:2 4 6|200 400)\\b",
+   "note": "dmost: a double bar chart (_yb56.dbar), the label with the most of one series (the label names to circle)"
+  },
+  {
+   "type": "chart_bar",
+   "grades": "G5",
+   "pattern": "^Which [a-z]+ has a difference of \\d+ between the [a-z]+\\? Circle one\\. \\| (?:[a-f]\\) [A-Za-z]+ ?)+$",
+   "pic": "(?:^|\\s)0 (?:2 4 6|200 400)\\b",
+   "note": "dgap: a double bar chart, the label whose 2 bars differ by g (a) b) c) d) to circle)"
+  },
+  {
+   "type": "chart_bar",
+   "grades": "G5",
+   "pattern": "^How many more [a-z]+ chose [a-z]+ than [a-z]+\\? Use both [a-z]+\\. \\|$",
+   "pic": "(?:^|\\s)0 (?:2 4 6|200 400)\\b",
+   "note": "both: a double bar chart, how many more on one label than another, both series added first (the lesson's working space)"
+  },
+  {
+   "type": "chart_bar",
+   "grades": "G5",
+   "pattern": "^[A-Z][a-z]+ says: “More [\\w ]+ chose [a-z]+ than [\\w ]+\\.” Explain why [A-Z][a-z]+ is wrong\\. \\| [\\w ]+: [\\w ]+: [A-Za-z]+ has more\\.$",
+   "pic": "(?:^|\\s)0 (?:2 4 6|200 400)\\b",
+   "note": "mo: a double bar chart, Mo's claim explained with 3 boxes (Grade 4: [] Grade 5: [] Grade [] has more.)"
+  },
+  {
+   "type": "chart_bar",
+   "grades": "G5",
+   "pattern": "^Draw the [\\w ]+ bars\\. [\\w ]+: (?:[A-Za-z]+ \\d+, )*[A-Za-z]+ \\d+\\. \\|$",
+   "pic": "(?:^|\\s)0 (?:2 4 6|200 400)\\b",
+   "note": "draw: a double bar chart, draw the bars of one series (teacher-checked: the key is the finished chart)"
+  },
+  {
+   "type": "chart_pict",
+   "grades": "G1 G2 G3",
+   "pattern": "^(?:\\| )?(?!.*\\b(?:more|fewer|in all|altogether|total|class|voted|sentence|explain|why|Tiny|true|false|or|and)\\b)(?!.*how many.*how many)(?:The scale goes up in \\d+s\\. |1 circle = \\d+ [a-z]+\\. )?(?:(?:Find how many|How many) [\\w' -]+?(?:\\.|\\?)|Read the bar for [a-z]+\\.|Read the bar\\.|Count the blocks\\.)(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?$",
+   "pic": "Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(?: [\\w-]+)? Key:",
+   "note": "one: the lesson's pict picture (Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(...)"
+  },
+  {
+   "type": "chart_pict",
+   "grades": "G1 G2 G3",
+   "pattern": "^(?!.*how many.*how many)(?:Find how many|How many) (?:more|fewer) [\\w' -]+? than [\\w' -]+?(?:\\.|\\?)(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?(?: [−-] =)?$",
+   "pic": "Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(?: [\\w-]+)? Key:",
+   "note": "more: the lesson's pict picture (Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(...)"
+  },
+  {
+   "type": "chart_pict",
+   "grades": "G1 G2 G3",
+   "pattern": "^(?:Use the [a-z]+ chart\\. )?(?:Find how many|How many) [\\w' -]*?(?:in all|altogether|in total|are in the class)(?: [a-z]+)?(?:\\.|\\?)(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?$",
+   "pic": "Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(?: [\\w-]+)? Key:",
+   "note": "total: the lesson's pict picture (Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(...)"
+  },
+  {
+   "type": "chart_pict",
+   "grades": "G1 G2 G3",
+   "pattern": "^(?!.*how many.*how many)(?:Find how many|How many) [\\w', -]+?\\b(?:or|and)\\b [\\w' -]+?(?:\\.|\\?)(?: Write the number\\.)?(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?$",
+   "pic": "Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(?: [\\w-]+)? Key:",
+   "note": "sum: the lesson's pict picture (Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(...)"
+  },
+  {
+   "type": "chart_pict",
+   "grades": "G1 G2 G3",
+   "pattern": "^(?:\\| )?(?:Circle the [\\w -]*?\\b(?:most|fewest|least|tallest)\\b[\\w -]*\\.|(?:Which|On which) [\\w -]*?\\b(?:most|least)\\b[\\w -]*\\? Circle\\.)(?: \\[PIC\\])? (?:\\| )?(?:[a-d]\\) [A-Za-z]+(?: [a-d]\\) [A-Za-z]+)+|[A-Za-z]+(?: [A-Za-z]+)+)$",
+   "pic": "Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(?: [\\w-]+)? Key:",
+   "note": "most: the lesson's pict picture (Key: = \\d+ [\\w-]|= \\d+ [\\w-]+(...)"
+  },
+  {
+   "type": "chart_tally",
+   "grades": "G1 G2 G3",
+   "pattern": "^(?:\\| )?Count the tally marks\\.(?: \\[PIC\\])?(?: \\|)?$",
+   "note": "Count the tally marks. (tally marks alone; the warm-up boxes too)"
+  },
+  {
+   "type": "chart_tally",
+   "grades": "G1 G2 G3",
+   "pattern": "^(?!.*how many.*how many)(?:Find how many|How many) (?:more|fewer) [\\w' -]+? than [\\w' -]+?(?:\\.|\\?)(?: \\[PIC\\])?(?: \\|(?: [A-Za-z][\\w-]*(?: [a-z-]+)?)?)?(?: [−-] =)?$",
+   "pic": "\\bTally\\b",
+   "note": "more: a tally chart"
+  },
+  {
+   "type": "chart_tally",
+   "grades": "G1 G2 G3",
+   "pattern": "^Are there more [a-z]+ or [a-z]+\\? Circle\\. \\| [a-z]+ [a-z]+$",
+   "pic": "\\bTally\\b",
+   "note": "more2: a tally chart"
+  }
+ ]
+}

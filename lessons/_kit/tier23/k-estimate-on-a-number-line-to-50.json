@@ -1,0 +1,32 @@
+{
+ "slug": "k-estimate-on-a-number-line-to-50",
+ "lines": {
+  "ed4e7952bd": "Smaller: count 4 stars first, then all 8. Say the last number.",
+  "b251af21e9": "Choice of 2: show only the circle and a square. Ask, which is round?",
+  "3419c7984f": "Smaller: 4 + 1 first, then 4 + 3. Count on from 4.",
+  "0269d2f0de": "Pattern first: 1 more than 9 is 10. Then 1 more than 19.",
+  "81ea2927b1": "Smaller: count 1, 2, 3, then 41, 42, 43. Ask, what comes next?",
+  "c9fc8ef015": "Prerequisite first: halfway from 0 to 4 is 2. Then 0 to 10.",
+  "9dd63ae0d6": "Choice of 2: point left or right. Say \"more goes right\" first.",
+  "8e640ce402": "Say it first: echo \"halfway is the middle\" with 2 hands meeting. Then show 5 on a 0 to 10 line.",
+  "2385e88e92": "Smaller: place 24 only. Find 4 on the 0 to 10 line, then go straight down.",
+  "1eaea3fdf9": "Give the first step: 35 is marked. Ask, is 32 left or right of 35?",
+  "66a0eda733": "Give the first step: 45 is marked. Ask, is 47 more or less than 45?",
+  "6b9a1d2c82": "Choice of 2: cover arrow A. Ask, which is just before 25?",
+  "0672418f40": "Fewer: write 1 number between 40 and 45. Count on from 40.",
+  "4d565f63f4": "Smaller: count back from 40: 39, 38. Then point at the arrow.",
+  "84c8f17dba": "Give the first step: 25 is marked. Ask, is 28 more or less than 25?",
+  "5675fc1662": "Pair it: 3 on a 0 to 10 line, left of 5. Then 43, left of 45.",
+  "cbbff1e381": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2a1eb78d2d": "Pair it: 3 on a 0 to 10 line, left of 5. Then 23, left of 25.",
+  "f198b545cd": "Pair it: 8 on a 0 to 10 line, right of 5. Then 48, right of 45.",
+  "f466c7a861": "Prerequisite first: halfway on 0 to 20 is 10. Then 20 to 40.",
+  "20007ab79c": "Fewer: draw the arrow for 22 only. Then 27.",
+  "c87b761afc": "Give the first step: halfway is 30 is written. Ask, is 31 before or after 30?",
+  "e321fd4c3a": "Smaller: count on from 40: 41, 42. Then point at the arrow.",
+  "e9eaf9b62f": "Fewer: do B only (on halfway, 40). Then A.",
+  "e000e2f55e": "Choice of 2: cover one wrong arrow. Ask, which is just after 45?",
+  "4418f05d39": "Fewer: do the first arrow only, close to 30. Then the second.",
+  "c7751a701e": "Smaller: count the marks from 30 to 35 aloud first. Then write 1."
+ }
+}

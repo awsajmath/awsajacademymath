@@ -1,0 +1,29 @@
+{
+ "slug": "g2-the-3-times-table",
+ "lines": {
+  "69a545bd6e": "Smaller: show 3 o'clock first. Ask, where is the long hand? Then 2 o'clock.",
+  "18c43bb6ad": "Smaller: count 25 and one 10 first (25, 35). Then count on the rest.",
+  "c80be8a88d": "Point: student puts a finger on 0, then on the end of the pencil, and says the number there.",
+  "b070686506": "Give the first step: 4 + 5 = 9 is written. Student adds the tens, 3 tens + 2 tens.",
+  "48762c04fd": "Smaller: count in 3s from 0 to 12 first. Then 12, 15, 18 and one more.",
+  "ce79304168": "Smaller: 2 × 3 first (2 groups of 3 is 6), then 5 × 3.",
+  "f8c32a022e": "Smaller: show 2 groups of 3 first. Ask, how many groups? Then 4 groups.",
+  "70ecbb3f47": "Say it first: student says 1 group of 3 is 3, 2 groups of 3 is 6. Then 4 groups of 3.",
+  "9373a13194": "Fewer: write only 4 × 3 = 12 and 12 ÷ 3 = 4.",
+  "0cb3d2a877": "Prerequisite first: 10 × 3 = 30 alone, then 2 × 3 = 6. Then add 30 + 6.",
+  "37260e8528": "Partly done: 3, 6, 9, 12 are written. Student adds 3 to fill the rest to 36.",
+  "6a589d26da": "Smaller: 3 groups of 3 first, then 7 groups of 3.",
+  "4f27ce147a": "Fewer: shade the multiples of 3 up to 15 only. Say each one aloud.",
+  "4c58652b78": "Fewer: do 18 ÷ 3 only. Ask, how many 3s make 18?",
+  "5565aafee8": "Smaller: 2 groups of 3 first, then 5 groups of 3.",
+  "340eff2f7a": "Partly done: 9 is written. Student adds 3 to find each next box.",
+  "d0c27c05d4": "Give the fact: 5 × 3 = 15 is written. Student writes 15 ÷ 3 = 5.",
+  "28232705d6": "Smaller: Mo has 2 packets of 3, Eva has 1 packet of 9. Who has more?",
+  "4babb2de69": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "651d941619": "Smaller: 1 × 3 and 2 × 3 first, then 6 × 3 and 10 × 3.",
+  "eed9991098": "Fewer: do 3 × ? = 24 only. Count in 3s to 24 and count the groups.",
+  "4a389dfc21": "Smaller: a bar of 3 parts of 3 first (9). Then 6 parts.",
+  "258ec44d30": "Fewer: do 13 × 3 only. 12 × 3 = 36 is written; add 1 more 3.",
+  "0ed998f63d": "Prerequisite first: 2 × 3 = 6 alone. Then 36 + 6."
+ }
+}

@@ -240,7 +240,7 @@ close_gaps(L, {
          support=S(["Build 92. Swap 1 rod for 10 cubes.", "Take 7 cubes and 4 rods: 45."], ["Draw sticks and dots. Break 1 stick."], "“1 ten is 10 ones.”", [BUN(92), COL("-", 92, 47)])),
     dict(intro="In this box we say how many hours in a day.", steps=["The hour hand goes round 2 times in a day.", "12 + 12 = 24."], point="1 day is 24 hours: 12 a.m. hours and 12 p.m. hours.",
          ell="Frame: “1 day = ___ hours.”", tier2="Count the hours on a clock twice.", watch="Writing 12. Response: “The clock goes round twice in a day.”", tools=[CONV("d-h", [1])],
-         support=S(["Move the hour hand round a clock twice. Count: 24."], ["Draw 2 clocks: a.m. and p.m. 12 + 12."], "“2 lots of 12 hours.”", [CONV("d-h", [1])])),
+         support=S(["Move the hour hand round a clock twice. Count: 24."], ["Draw 2 clocks: a.m. and p.m. 12 + 12."], "“2 groups of 12 hours.”", [CONV("d-h", [1])])),
 ])
 
 # Off-grade audit (Tim, 27 Nov: "all off grade level material must be moved into enrichment and cannot be tested")

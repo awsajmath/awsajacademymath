@@ -1,0 +1,30 @@
+{
+ "slug": "g3-compare-amounts-of-money",
+ "lines": {
+  "6876f8e4a8": "Give the fact: 10 × 6 = 60 is written. Student takes away 1 group of 6.",
+  "3438c2e71e": "Smaller: QR 5 = 500 dh first. Then QR 5 and 8 dh. Ask, which place does the 8 go in?",
+  "b4388e8dc0": "Give the first step: the 4 sides 5, 3, 5, 3 are labeled. Student adds 5 + 3 twice.",
+  "a880848bf8": "Prerequisite first: round 48 to the nearest 10 (50). Then 2,748.",
+  "2024ef08b3": "Prerequisite first: compare 6 and 3. Then 600 and 300, then 651 and 372.",
+  "5559eddd7a": "Prerequisite first: 24 is 2 tens and 4 ones. Ask, what is the 2 worth? Then say it in dh.",
+  "e5f548dbbd": "Choice of 2: do 10 dh or 100 dh make QR 1? Student points.",
+  "d79016fde1": "Prerequisite first: compare 19 and 75 alone. Then put QR 6 with each amount.",
+  "243c176806": "Fewer: do QR 3 and 24 dh and QR 5 and 35 dh only. Ask, riyals or dirhams? Ones or tens?",
+  "4f7b7cd34b": "Partly done: the riyals in each box are counted (QR 6). Student counts only the dirhams.",
+  "f7bf04f08d": "Smaller: 2 notes of QR 1 or 4 coins of 25 dh first (QR 2 > QR 1). Then 4 notes and 10 coins.",
+  "62879c4609": "Prerequisite first: compare 40 and 4 alone. Ask, which is greater? Then the full amounts.",
+  "eb9e92830a": "Fewer: place QR 6 and QR 4 and 50 dh only. Ask, on 6? Halfway between 4 and 5?",
+  "e06d0f962b": "Fewer: order B and D only (QR 3 and 4 dh, QR 3 and 44 dh). Then C and A.",
+  "b53d4d6aa9": "Prerequisite first: compare 24 and 27 alone. Then ask, which class has more riyals?",
+  "ca0ffac48b": "Prerequisite first: compare 43 and 34 (4 tens and 3 tens). Then the full amounts.",
+  "f586d96721": "Prerequisite first: compare 7 and 70 (7 ones and 7 tens). Then the full amounts.",
+  "ae86019299": "Partly done: box A is counted (QR 10 and 55 dh). Student counts box B, then compares.",
+  "dfd76d6b1f": "Choice of 2: show only b) QR 46 and 50 dh and d) QR 45 and 60 dh. Compare the riyals.",
+  "03c71fca1f": "Fewer: count Noor's money only first (QR 5 is 500 dh, + 100 dh). Then Omar's.",
+  "182f3c3f02": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9a2cef7117": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5980df022a": "Fewer: order D and B first (QR 55, QR 50). Then C and A by the dirhams.",
+  "f30df6cfee": "Prerequisite first: compare 8 and 80 alone. Then ask, is QR 3 and 8 dh greater?",
+  "63ce52dbf4": "Smaller: numbers between 55 and 73 first: 50? 60? 70? 80? Then the money amounts."
+ }
+}

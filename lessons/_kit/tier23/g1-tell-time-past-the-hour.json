@@ -1,0 +1,29 @@
+{
+ "slug": "g1-tell-time-past-the-hour",
+ "lines": {
+  "0931fb1d4f": "Give the split: 7 is 2 and 5 is written. Student does 8 + 2, then 10 + 5.",
+  "b19a59ebeb": "Prerequisite first: the short hand tells the hour. Student points to it and says 9.",
+  "9c57951d97": "Act it out: the class makes a quarter turn, then a half turn. Then choose.",
+  "e1820c7093": "Prerequisite first: 3 + 2 = 5. Then say it as tens: 3 tens + 2 tens.",
+  "3c2129bfb8": "Prerequisite first: the short hand tells the hour. Student points to it and says 6.",
+  "cdaac8424f": "Smaller: count 5, 10 on 2 hands first. Then 15, 20, 25.",
+  "428110c7b5": "Choice of 2: a long and a short pencil on a clock. Ask, which is the minute hand?",
+  "ec8cd048d4": "Say it first: student counts 5 to 60 round the clock with you. Then reads one time.",
+  "719213e68a": "Point: student points to 1, then to the 5 beside it. Then says the time.",
+  "4d9c32c0f9": "Smaller: the minute hand on 1 first (5 minutes past 10). Then on 4.",
+  "3b6a370ac9": "Choice of 2: show only A and one other clock. Count to 25 first.",
+  "d8b6ca5f7c": "Point: student points to the minute hand on 2. Count 5, 10 together.",
+  "a57405980f": "Give the first step: the short hand is drawn. Student draws the long hand on 4.",
+  "a34fe532e3": "Prerequisite first: point to 1 and say 5 minutes. Then ask, 1 minute or 5?",
+  "cb1dbbd0a5": "Point: student points to the minute hand on 2. Count 5, 10 together.",
+  "5c010e0603": "Smaller: the minute hand on 2 first (10 minutes past). Then on 4.",
+  "79cd3208c0": "Choice of 2: the minute hand on 2 or on 10? Count 5, 10 first.",
+  "3108ca11aa": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e55089d4f6": "Smaller: the minute hand on 2 first (10 minutes past). Then on 5.",
+  "8e205e0966": "Give the first step: the short hand is drawn. Student draws the long hand on 1.",
+  "18a6bd636c": "Choice of 2: show only a and b. Count to the 5 first.",
+  "6bbf8c1038": "Prerequisite first: 15 minutes past is quarter past. Then choose from a and b.",
+  "49d5e6a004": "Prerequisite first: count 5s to the 6: 30. Then ask, is the 6 half past?",
+  "9b0e03015d": "Choice of 2: quarter past 9 or half past 9. Count 5, 10, 15 first."
+ }
+}

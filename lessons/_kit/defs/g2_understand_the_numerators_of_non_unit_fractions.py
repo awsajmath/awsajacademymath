@@ -3,7 +3,7 @@ Sources: WRM Year 3 Spring Block 3 (Fractions A) Step 3 teaching slides, workshe
 Guide D teaching guide (Curriculum Hub). Pictures are redrawn for SPED/ELL: circles, bars and grids cut into equal
 parts with some parts shaded, blank bars to shade, fraction cards. Route (Guide D): count ALL the equal parts (the
 denominator), then the shaded parts (the numerator), say the stem, write the fraction, name it unit or non-unit,
-then "lots of" a unit fraction. No comparing or ordering (later step)."""
+then "groups of" a unit fraction. No comparing or ordering (later step)."""
 from defs._yb20 import (NC, BOX, choices, finish, sheet_guide, warm_guide, _gd, big, fr, xeq, cards2, barsm, pies, gshape,
                         rparts, cparts, row, col, lab)
 from defs._w07_g3 import clock
@@ -14,9 +14,9 @@ BAR = lambda d, k, w=260, h=112, write=False: barsm(d, k, n=1, w=w, h=h, write=w
 PIE = lambda d, k, r=64: pies(d, k, n=1, r=r)
 GRID = lambda rows, cols, k, s=50: NC(gshape([[(r, c)] for r in range(rows) for c in range(cols)], s=s, shade=range(k)))
 SENT = lambda: fr(f'There are {BOX} equal parts.') + fr(f'{BOX} parts are shaded.')
-LOTS = lambda n, d, k=None: xeq([(n, d), "is", "box" if k is None else str(k), "lots of", (1, d)], fs=34, write=k is None)
+LOTS = lambda n, d, k=None: xeq([(n, d), "is", "box" if k is None else str(k), "groups of", (1, d)], fs=34, write=k is None)
 # the same sentence as text, for a problem that also has a picture (the slide drops a picture-style sentence)
-LOTF = lambda n, d: fr(f"<span style=\"white-space:nowrap\">{n}/{d} is {BOX} lots of 1/{d}</span>")
+LOTF = lambda n, d: fr(f"<span style=\"white-space:nowrap\">{n}/{d} is {BOX} groups of 1/{d}</span>")
 FB = lambda d, k: {"k": "fractionbar", "den": d, "shaded": k}
 
 L = dict(
@@ -101,8 +101,8 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Denominator = white parts:</b> “The denominator is ALL the equal parts.”</li></ul>
 <h4>If stuck</h4><p>Fold a paper strip, shade, then count.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: count all the parts, count the shaded parts, write the fraction. Leave “lots of” and the ★★★ problems until this is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 of 7 shaded: 5/7. Shows: reads a non-unit fraction.</li><li>5/6 is 5 lots of 1/6. Shows: links the numerator to unit fractions.</li></ul>
+<h4>Skip if overloaded</h4><p>Protect: count all the parts, count the shaded parts, write the fraction. Leave “groups of” and the ★★★ problems until this is secure.</p>""",
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 of 7 shaded: 5/7. Shows: reads a non-unit fraction.</li><li>5/6 is 5 groups of 1/6. Shows: links the numerator to unit fractions.</li></ul>
 <h4>Show call</h4><p>A bar with 3 of 7 shaded. “Whitney says 3/7, Rosie says 3/4. Who is right?” (Whitney: 7 equal parts in all.)</p>""",
     "Sheet": sheet_guide("“There are ___ equal parts. ___ parts are shaded. The fraction is ___.” “It is a non-unit fraction because the numerator is more than 1.”",
                          "Fraction strips, paper circles, colored pencils, pattern blocks."),
@@ -133,7 +133,7 @@ finish(L, {
              say="“How many equal parts altogether? That is the denominator.”", student="“There are 3 equal parts. 2 parts are shaded.”",
              ell="Point and count with students. Echo the stem.", tier2="A paper circle cut in 3. Shade 2.",
              watch="Writing 1/3 (only-1-part thinking). Response: “The top can be more than 1. Count the shaded parts.”", tools=T(3, 2)),
-        dict(intro="In this problem we find the fraction of a bar.", point="All 5 equal parts go on the bottom; the 2 shaded parts go on top: 2/5 is 2 lots of 1/5.",
+        dict(intro="In this problem we find the fraction of a bar.", point="All 5 equal parts go on the bottom; the 2 shaded parts go on top: 2/5 is 2 groups of 1/5.",
              steps=["Count all the parts: 5.", "Count the shaded parts: 2.", "Write 2/5."],
              say="“First ALL the parts. Then the shaded parts.”", student="“2/5 is shaded.”",
              ell="Frame: “___ parts are shaded.”", tier2="Cover the white parts, count the shaded ones.",
@@ -151,9 +151,9 @@ finish(L, {
         dict(intro="In this problem we shade a fraction.", point="The 8 says 8 equal parts (the bar has them). The 3 says shade 3.",
              steps=["Read 3/8: 3 of 8 parts.", "Shade 3 parts.", "Count to check."],
              ell="Frame: “I shade ___ parts.”", tier2="Count the parts with a finger first.", watch="Shading 8 parts. Response: “The top number tells how many to shade.”", tools=T(8, 3)),
-        dict(intro="In this problem we see 3/4 as 3 lots of 1/4.", point="Each shaded part is 1/4. 3 of them make 3/4.",
+        dict(intro="In this problem we see 3/4 as 3 groups of 1/4.", point="Each shaded part is 1/4. 3 of them make 3/4.",
              steps=["Touch each shaded part: “1/4”.", "Count: 1, 2, 3 quarters.", "Write 3."],
-             ell="Chorus: “3/4 is 3 lots of 1/4.”", tier2="3 quarter pieces from a fraction set.", watch="Writing 4. Response: “How many quarters are shaded?”", tools=T(4, 3)),
+             ell="Chorus: “3/4 is 3 groups of 1/4.”", tier2="3 quarter pieces from a fraction set.", watch="Writing 4. Response: “How many quarters are shaded?”", tools=T(4, 3)),
         dict(intro="In this problem we decide true or false.", point="2 of the 3 parts are shaded: 2/3. A numerator can be more than 1.",
              steps=["Look at the bar.", "Count the shaded parts: 2.", "Circle False."],
              ell="Frame: “False, because ___ parts are shaded.”", tier2="Shade 2 of 3 parts on a strip.", watch="Circling True. Response: “How many parts are shaded here?”"),
@@ -179,9 +179,9 @@ finish(L, {
              steps=["1. Look at each top number.", "2. More than 1? Circle it.", "3. Check all 6 cards."],
              tell="“Look at the top number only.”", ell="Forced choice: “1 or more than 1?”",
              tier2="Cover the bottom numbers with a strip of paper.", watch="Circling 1/9 (big denominator). Response: “Is the top number 1?”"),
-        dict(intro="Write how many lots of the unit fraction.", point="The numerator says how many unit fractions: 4/5 is 4 lots of 1/5.",
+        dict(intro="Write how many groups of the unit fraction.", point="The numerator says how many unit fractions: 4/5 is 4 groups of 1/5.",
              steps=["1. Read the numerator.", "2. That is how many lots.", "3. Write it."],
-             tell="“The top number tells how many.”", ell="Frame: “4/5 is ___ lots of 1/5.”",
+             tell="“The top number tells how many.”", ell="Frame: “4/5 is ___ groups of 1/5.”",
              tier2="Draw the bar and count the parts.", watch="Writing 5. Response: “How many fifths? Look at the top.”", tools=T(5, 4)),
         dict(intro="Choose the fraction shaded.", point="8 equal parts, 3 shaded: 3/8. 3/5 uses the white parts; 5/8 counts the white parts.",
              steps=["1. Count all the parts: 8.", "2. Count the shaded parts: 3.", "3. Circle 3/8."],
@@ -197,7 +197,7 @@ finish(L, {
     "exit": [
         dict(intro="Write the fraction.", point="7 equal parts, 5 shaded: 5/7.",
              ell="Read the task aloud once.", tier2="No prompting.", watch="Writing 5/2. Note it for tomorrow.", reveals="Reads a non-unit fraction."),
-        dict(intro="Write how many lots of 1/6.", point="5/6 is 5 lots of 1/6.",
+        dict(intro="Write how many groups of 1/6.", point="5/6 is 5 groups of 1/6.",
              ell="Read the task aloud once.", tier2="Bar on the sheet; no prompting.", watch="Writing 6. Note it for tomorrow.", reveals="Links the numerator to unit fractions."),
     ],
 })
@@ -222,11 +222,11 @@ for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
     (["Take a strip folded into 6.", "Touch and count each part: 6."], ["Draw the bar.", "Put a dot in each part, then count the dots."], "“Count the spaces, not the lines.”", [FB(6, 0)]),
     (["Cut 3 parts of a strip in different sizes.", "Lay one part on the other: not the same size."], ["Draw the bar.", "Mark the big part and the small part."], "“Fraction parts must be equal.”", [{"k": "partition", "label": "Equal or not equal parts"}, FB(3, 0)]),
     (["Cut a paper circle into 3 equal parts.", "Color 2 parts.", "Count all (3), then colored (2)."], DRAW(3, 2), "“3 equal parts. 2 parts are shaded: 2 thirds.”", [FB(3, 2), {"k": "fractioncircles", "den": 3, "shaded": 2}]),
-    (FOLD(5, 2), DRAW(5, 2), "“2 fifths is 2 lots of 1 fifth.”", [FB(5, 2)]),
+    (FOLD(5, 2), DRAW(5, 2), "“2 fifths is 2 groups of 1 fifth.”", [FB(5, 2)]),
     (["Make each fraction with fraction strips.", "1 piece: unit fraction. More than 1 piece: non-unit."], ["Draw a bar for each card.", "Shade the top number of parts.", "More than 1 shaded part: circle it."], "“Look at the top number: is it 1?”", [FB(6, 4), FB(8, 5), FB(3, 1)]),
     (["Fold a square paper into 4 equal parts.", "Color 3 parts.", "Count all (4), then colored (3)."], DRAW(4, 3), "“3 of 4 equal parts: 3 quarters.”", [FB(4, 3)]),
     (["Fold a strip into 8 equal parts.", "Color 3 parts, saying 1, 2, 3."], ["Shade 3 parts of the 8.", "Count the shaded parts to check."], "“The bottom number says 8 parts. The top number says shade 3.”", [FB(8, 3)]),
-    (["Take 3 quarter pieces from a fraction set.", "Put them on a whole: 3 quarters."], ["Draw the bar in 4 parts. Shade 3.", "Write 1 quarter in each shaded part."], "“3 quarters is 3 lots of 1 quarter.”", [FB(4, 3), {"k": "fractionstrips", "label": "Quarters"}]),
+    (["Take 3 quarter pieces from a fraction set.", "Put them on a whole: 3 quarters."], ["Draw the bar in 4 parts. Shade 3.", "Write 1 quarter in each shaded part."], "“3 quarters is 3 groups of 1 quarter.”", [FB(4, 3), {"k": "fractionstrips", "label": "Quarters"}]),
     (FOLD(3, 2), ["Draw the bar in 3 parts.", "Shade 2. Count the shaded parts: 2."], "“2 parts are shaded, so a fraction can have more than 1 part.”", [FB(3, 2)]),
     (FOLD(8, 5), DRAW(8, 5), "“5 out of 8 parts are shaded.”", [FB(8, 5)]),
     (["Cut a paper circle into 5 equal parts.", "Color 2 parts.", "Count all (5), then colored (2)."], DRAW(5, 2), "“2 of 5 equal parts: 2 fifths.”", [FB(5, 2), {"k": "fractioncircles", "den": 5, "shaded": 2}]),
@@ -237,7 +237,7 @@ for p, s in zip(L["prereq"] + L["ido"] + L["wedo"] + L["youdo"] + L["exit"], [
     (FOLD(8, 3), ["Draw the bar in 8 parts. Shade 3.", "Bottom: all 8. Top: shaded 3."], "“3 eighths: all 8 parts on the bottom.”", [FB(8, 3)]),
     (FOLD(8, 3) + ["The white parts are 5: Rosie used them."], ["Draw the bar. Count all 8 parts.", "Rosie wrote 5 (the white parts) on the bottom."], "“The bottom number is all the parts: 8.”", [FB(8, 3)]),
     (FOLD(7, 5), DRAW(7, 5), "“7 equal parts, 5 shaded: 5 sevenths.”", [FB(7, 5)]),
-    (["Take 5 sixth pieces from a fraction set.", "Count them: 5 lots of 1 sixth."], ["Draw the bar in 6 parts. Shade 5.", "Write 1 sixth in each shaded part."], "“5 sixths is 5 lots of 1 sixth.”", [FB(6, 5)]),
+    (["Take 5 sixth pieces from a fraction set.", "Count them: 5 groups of 1 sixth."], ["Draw the bar in 6 parts. Shade 5.", "Write 1 sixth in each shaded part."], "“5 sixths is 5 groups of 1 sixth.”", [FB(6, 5)]),
 ]):
     _sup(p, *s)
 

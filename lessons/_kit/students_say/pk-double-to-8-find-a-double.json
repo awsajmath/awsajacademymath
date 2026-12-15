@@ -1,0 +1,25 @@
+{
+ "slug": "pk-double-to-8-find-a-double",
+ "scripts": {
+  "3756c23598": "I touch each finger / *once*. | 1, 2, 3. / [3] fingers.",
+  "117b3b6590": "*1 more* is / the next number. | 7, [8]. / 1 more is [8].",
+  "baf6a43feb": "*Full* means water / to the top. | [The jug on the left] / is full.",
+  "b56a1918ae": "A *triangle* has / 3 sides, 3 corners. | 1, 2, 3 corners. / [The triangle].",
+  "f25339d50b": "The last number / tells *how many*. | 1, 2, 3, 4, 5, 6. / There are [6].",
+  "61a17ae4af": "*The same* means / the same number. | 3 and 3. / [Yes], the same.",
+  "b5e8c7f824": "A *double* is / 2 groups the same. | 2 and 2. / Double 2 is [4].",
+  "9abe0dc35a": "A *double* is / the same again. | 2 and 2 make [4]. / Double 2 is [4].",
+  "ced9aa93e3": "1 and 3 / are *not the same*. | [Not double].",
+  "04ef29290e": "2 and 2 / are *the same*. | It is [a double]. / Double 2 is [4].",
+  "27245cfe80": "4 and 4 / are *the same*. | It is [a double]. / Double 4 is [8].",
+  "98619d235e": "3 and 2 / are *not the same*. | [Not double].",
+  "4ab7c3fc5f": "3 and 3 / are *the same*. | It is [a double]. / Double 3 is [6].",
+  "958f52fb0c": "3 and 3 / are *the same*. | It is [a double]. / [Thumbs up].",
+  "595a8e625f": "2 and 2 / are *the same*. | It is [a double]. / [Thumbs up].",
+  "3040b58777": "A *double* is / the same again. | [3 and 3] is the double. / Double 4 is [8].",
+  "5d9965b07b": "2 and 3 / are *not the same*. | [Not double]. / [Thumbs down].",
+  "bca2218877": "A *double* is / the same on both sides. | 2 and 2. / [The top domino].",
+  "7eaf15caf0": "Both dice / must be *the same*. | 4 and 4. / [The bottom pair].",
+  "92a27cdca2": "*Double* 3 is / 3 and 3. | 3 and 3 make [6]. / Double 3 is [6]."
+ }
+}

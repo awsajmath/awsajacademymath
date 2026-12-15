@@ -1,0 +1,29 @@
+{
+ "slug": "k-build-and-draw-shapes",
+ "lines": {
+  "9887124384": "Smaller: 1 add 1, then 2 add 1. Then 4 add 1: say the next number.",
+  "c0834272a6": "Prerequisite first: line up 2 cube trains, one much longer. Ask, which goes further? Then the picture.",
+  "c9cddc28e0": "Smaller: count back from 5 first: 5, 4, 3, 2. Then from 20.",
+  "4ea5436225": "Prerequisite first: 10 and 1 is 11, 10 and 2 is 12. Then 10 and 5.",
+  "71e46cb175": "Choice of 2: show only the square and the circle. Ask, which has 4 sides?",
+  "b733cd851e": "Prerequisite first: trace 1 side and say side. Then count all 3.",
+  "1da4648414": "Prerequisite first: pinch 1 corner and say corner. Then count all 4.",
+  "345f0dcca0": "Say it first: teach only side and corner with 1 stick and 1 clay ball. Then build.",
+  "1baf079321": "Prerequisite first: count 3 real sticks. Then ask, how many sides?",
+  "a60351f515": "Choice of 2: show a closed square and one with a gap. Ask, which is finished?",
+  "b3c449ebdb": "Choice of 2: square or triangle? Count the 4 sticks first.",
+  "41fc42275e": "Choice of 2: show a square and a rectangle. Ask, which has 2 long sides?",
+  "db1ff946e7": "Partly done: 2 sides are drawn. Student draws the last 2, then counts 4 sides.",
+  "6e4eb3f7a8": "Prerequisite first: count 3 sticks, mark the first one. Then count all 6.",
+  "88e011546b": "Prerequisite first: count the triangle sticks the right way up. Then turn it.",
+  "30c083a810": "Choice of 2: show a closed triangle and one with a gap. Ask, which is finished?",
+  "3f232dbced": "Choice of 2: triangle or square? Count the 3 sticks first.",
+  "b18ce56f4a": "Partly done: 2 sides are drawn. Student draws the last 2, then counts 4 sides.",
+  "f3ceb7b5b5": "Prerequisite first: count 3 sticks, mark the first one. Then count all 5.",
+  "b75d48f890": "Give the first step: 3 dots are circled. Student joins them.",
+  "1e6dc1ee52": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "6924d993e1": "Act it out: try to build a square with 3 sticks. Ask, does it close? Then give the 4th.",
+  "ae22020562": "Partly done: 2 long sides are drawn. Student draws 2 short sides.",
+  "593335b06f": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

@@ -1,0 +1,46 @@
+// node tracker/test/progress_test.mjs   (Node 22+)   The Progress sign-in and save routes (tracker/progress.js).
+import { createRequire } from 'node:module';
+import { handleProgress } from '../progress.js';
+import { refuseStudentFields } from '../student_guard.js';
+const { fakeD1 } = createRequire(import.meta.url)('./d1_fake.cjs');
+const env = { DB: fakeD1() };
+let pass = 0, fail = 0;
+const ok = (c, m) => { if (c) pass++; else { fail++; console.log('  FAIL', m); } };
+const call = async (path, method = 'GET', body, token) => {
+  const mk = () => new Request('https://t.example/api/progress' + path, { method, headers: { ...(body ? { 'content-type': 'application/json' } : {}), ...(token ? { authorization: 'Bearer ' + token } : {}) }, body: body ? JSON.stringify(body) : undefined });
+  const refused = await refuseStudentFields(mk()); ok(!refused, `${method} ${path}: the student-data guard lets the body through`);
+  const r = await handleProgress(mk(), env); return { s: r.status, d: await r.json().catch(() => null) };
+};
+const T = { first: 'Tim', initial: 'M', klass: '5T', pin: '4821' };
+ok(await handleProgress(new Request('https://t.example/api/feedback'), env) === null, 'other routes are left alone');
+let r = await call('/signin', 'POST', { ...T, initial: 'M.' }); ok(r.s === 400 && /one letter/.test(r.d.error), 'initial "M." is refused: one letter only');
+r = await call('/signin', 'POST', { ...T, initial: 'Mi' }); ok(r.s === 400, 'two letters are refused');
+r = await call('/signin', 'POST', { ...T, pin: '48' }); ok(r.s === 400, 'a short PIN is refused');
+r = await call('/signin', 'POST', { ...T, klass: '' }); ok(r.s === 400, 'no class is refused');
+r = await call('/signin', 'POST', T); ok(r.s === 200 && r.d.need === 'again' && r.d.made === true, 'a new name asks for the PIN again');
+r = await call('/signin', 'POST', { ...T, again: '0000' }); ok(r.s === 400, 'two different PINs are refused');
+r = await call('/signin', 'POST', { ...T, again: '4821' }); ok(r.s === 200 && r.d.token && r.d.made && r.d.first === 'Tim' && r.d.admin === true && r.d.blob === null && r.d.rev === 0, 'the second PIN makes the sign-in (Tim M is an admin)');
+const tok = r.d.token;
+r = await call('/signin', 'POST', { first: ' tim ', initial: 'm', klass: '5 t', pin: '4821' }); ok(r.s === 200 && r.d.token && !r.d.made, 'capital letters and spaces do not matter');
+r = await call('/signin', 'POST', { ...T, pin: '1111' }); ok(r.s === 401 && r.d.wrong, 'a wrong PIN is refused');
+r = await call('/state', 'GET'); ok(r.s === 401, 'no token: sign in first');
+const blob = JSON.stringify({ v: 1, classes: [{ id: 'c1', name: 'Tigers' }], marks: { c1: { 'g3-x': 1 } } });
+r = await call('/state', 'PUT', { blob, rev: 0 }, tok); ok(r.s === 200 && r.d.rev === 1, 'save: rev 0 -> 1');
+r = await call('/state', 'GET', null, tok); ok(r.d.blob === blob && r.d.rev === 1, 'load gives the same text back');
+r = await call('/state', 'PUT', { blob: '{"v":1}', rev: 0 }, tok); ok(r.s === 409 && r.d.rev === 1 && r.d.blob === blob, 'an old rev is refused with the newer copy');
+r = await call('/state', 'PUT', { blob: 'not json', rev: 1 }, tok); ok(r.s === 400, 'text that is not JSON is refused');
+// a second teacher with the same name in another class has their own sign-in
+const S1 = { first: 'Sara', initial: 'A', klass: '3B', pin: '1234' }, S2 = { ...S1, klass: '2A', pin: '9999' };
+await call('/signin', 'POST', S1); r = await call('/signin', 'POST', { ...S1, again: '1234' }); const sTok = r.d.token; ok(r.d.admin === false, 'Sara A is not an admin');
+await call('/signin', 'POST', S2); r = await call('/signin', 'POST', { ...S2, again: '9999' }); ok(r.s === 200 && r.d.made, 'Sara A in 2A is a separate sign-in');
+r = await call('/admin/list', 'GET', null, sTok); ok(r.s === 403, 'the admin list is for admins only');
+r = await call('/admin/list', 'GET', null, tok); ok(r.s === 200 && r.d.items.length === 3 && r.d.items.find(x => x.klass === '5T').groups === 1, 'the admin list: 3 sign-ins, Tim has 1 group');
+ok(!JSON.stringify(r.d).includes('pin_hash') && !JSON.stringify(r.d).includes('4821'), 'the list never shows a PIN');
+r = await call('/admin/reset', 'POST', { key: 'sara|a|3b' }, tok); ok(r.s === 200, 'reset Sara A 3B');
+r = await call('/state', 'GET', null, sTok); ok(r.s === 401, 'her old sign-in stops working');
+r = await call('/signin', 'POST', { ...S1, pin: '5555' }); ok(r.d.need === 'again' && r.d.made === false, 'after a reset the next PIN is asked twice');
+r = await call('/signin', 'POST', { ...S1, pin: '5555', again: '5555' }); ok(r.s === 200 && r.d.token, 'and it becomes hers');
+for (let i = 0; i < 5; i++) r = await call('/signin', 'POST', { ...S2, pin: '0000' });
+r = await call('/signin', 'POST', S2); ok(r.s === 429, '5 wrong PINs: wait 5 minutes');
+r = await call('/signout', 'POST', { bye: 1 }, tok); r = await call('/state', 'GET', null, tok); ok(r.s === 401, 'sign out ends the token');
+console.log(`progress_test: ${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);

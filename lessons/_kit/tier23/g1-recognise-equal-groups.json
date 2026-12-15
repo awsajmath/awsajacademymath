@@ -1,0 +1,29 @@
+{
+ "slug": "g1-recognise-equal-groups",
+ "lines": {
+  "154cd40371": "Prerequisite first: bonds to 10 with 9 + 1 and 8 + 2. Then 7 + 3.",
+  "e61c2b406e": "Prerequisite first: say 46 is 4 tens and 64 is 6 tens. Then ask, which has more tens?",
+  "394e5318ca": "Pattern first: say 2, 4, 6 with claps. Then ask, what comes next?",
+  "754bc68fe3": "Smaller: count the sides of a triangle (3) first. Then this shape.",
+  "db53f772e3": "Smaller: count 3 counters first. Then 5.",
+  "f9fd886ab1": "Pattern first: say 3, 6, 9 with claps. Then ask, what comes next?",
+  "5244448abe": "Choice of 2: show 4 and 4, then 4 and 3. Ask, which plates have the same number?",
+  "3301e12c39": "Smaller: 2 groups first, 3 and 3, then 3 and 2. Ask, same number?",
+  "dc30ab2578": "Fewer: 2 plates first, 3 and 2. Ask, equal or unequal? Then all 4.",
+  "afb0f7fc05": "Partly done: 3 equal groups is written. Student finds 4 in each, then 12 altogether.",
+  "52407ec551": "Prerequisite first: count 2 joined cubes and 2 apart cubes: both are 2. Then the groups.",
+  "0855571eb9": "Give the first step: count a full plate together: 3. Student draws 3 in the empty plate.",
+  "65210c1aa1": "Fewer: compare A and C only. Count each. Then B and D.",
+  "542843e7dd": "Prerequisite first: count the plates (2), then one plate (5). Then say 2 groups of 5.",
+  "e7877907b3": "Smaller: 2 groups of 2 first. Then 4 groups of 2.",
+  "b77bf7a7ac": "Give the first step: 3 groups is written. Student finds 5 in each, then counts 5, 10, 15.",
+  "9afe0e636e": "Fewer: check A and B only. Count every plate. Then C.",
+  "6c3ddb9b00": "Smaller: 2 groups of 1 and 1 group of 2 first: both are 2. Then 4 groups of 2 and 2 groups of 4.",
+  "ee1f690035": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2dbaf2018c": "Give the first step: count a full plate together: 2. Student draws 2 in the empty plate.",
+  "c86a879ad1": "Choice of 2: show only A and B. Ask, which has 2 plates?",
+  "16934174f5": "Give the first step: the 2 circles are drawn. Student draws 5 dots in each.",
+  "99490d6568": "Fewer: compare 2 plates first, 5 and 4. Ask, same number? Then the third.",
+  "c5af097971": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

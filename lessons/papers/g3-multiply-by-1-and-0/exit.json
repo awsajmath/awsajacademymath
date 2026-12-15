@@ -53,8 +53,8 @@
     "url": "lessons/g3-multiply-by-1-and-0/",
     "problem": "Exit 2"
    },
-   "answer": "False. 15 lots of 0 = 0.",
-   "answer_full": "False. 15 lots of 0 = 0.",
+   "answer": "False. 15 groups of 0 = 0.",
+   "answer_full": "False. 15 groups of 0 = 0.",
    "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p><p class=\"frame\">15 × 0 = <span class=\"box\"></span></p>",
    "teacher": {
     "introduce": "In this problem we check 15 × 0 = 15.",

@@ -1,0 +1,29 @@
+{
+ "slug": "g1-count-faces-on-3d-shapes",
+ "lines": {
+  "3bea92b5b8": "Prerequisite first: bonds to 10 with 9 + 1 and 5 + 5. Then 8 + 2.",
+  "98de8999d1": "Smaller: 1 ten and 6 ones first (16). Then 4 tens and 6 ones.",
+  "d5f6daf152": "Smaller: 4 + 2 by counting on first. Then 14 + 5.",
+  "5bc319dec4": "Prerequisite first: compare 60 and 70. Then 67 and 76.",
+  "e42d41a31d": "Prerequisite first: say a cube has all square faces. Then point to it.",
+  "22d60f89e7": "Prerequisite first: count the 6 sides on one hexagon. Then choose A or B.",
+  "2b48cab6c6": "Smaller: count the 3 sides of a triangle first. Then the pentagon.",
+  "eb6c483c1e": "Prerequisite first: sort flat and curved with 2 real objects. Then count the 6 faces.",
+  "c6d4dfedb6": "Fewer: count the 3 faces we can see first. Then turn it and count the 3 at the back.",
+  "3753b62e4d": "Give the first step: 1 square on the bottom is written. Student counts the 4 triangles.",
+  "cefe53bfec": "Give the first step: 3 faces we can see is written. Student counts the 3 hidden faces.",
+  "db8aea317e": "Fewer: name the 2 triangles only. Then count the rectangles.",
+  "d341778712": "Choice of 2: point to a flat face and the curved side. Ask, which is a face?",
+  "19d0e08613": "Choice of 2: show only the cone and the sphere. Ask, which has 1 circle face?",
+  "d5ea8d6c27": "Fewer: count the 3 faces we can see first. Then the 3 at the back.",
+  "e15e9df2e4": "Pair it: cube 6 faces first. Ask, does a tall box have the same?",
+  "bd91f556d5": "Give the first step: 1 face on the bottom is written. Student counts the 3 going up.",
+  "928fd0f781": "Give the fact: a cube has 6 faces is written. Student counts the rectangular prism only.",
+  "4f9069c1c2": "Smaller: 2 cylinders first: 2, 4 circle faces. Then 5 cylinders.",
+  "f8266f8bfa": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "94d5788aab": "Fewer: do 2 of the 4 shapes: A and B.",
+  "7f9954622d": "Smaller: 12 stickers first: 6, 12 is 2 cubes. Then 18.",
+  "2e66109cd5": "Give the first step: 4 triangles is written. Student finds the face on the bottom.",
+  "cde693c29c": "Fewer: match the sphere only (no faces). Then the cone and the cylinder."
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Reason from known facts",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Reason_from_known_facts-exit-1",
+   "n": 1,
+   "prompt": "Use 8 × 9 = 72.",
+   "kind": "text",
+   "answer_line": "720 ÷ 9 = ___\n720 ÷ 8 = ___",
+   "read_aloud": "Say: \"Use 8 × 9 = 72.\"",
+   "ccss": "5.NBT.B.5, 3.OA.B.5",
+   "source_lesson": {
+    "title": "Reason from known facts",
+    "url": "lessons/g5-reason-from-known-facts/",
+    "problem": "Exit 1"
+   },
+   "answer": "80; 90",
+   "answer_full": "80; 90",
+   "work": "<p class=\"frame\">720 ÷ 9 = <span class=\"box\"></span></p><p class=\"frame\">720 ÷ 8 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we use the inverse.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Reason_from_known_facts-exit-2",
+   "n": 2,
+   "prompt": "The bar shows 85 × 5 = 425. Work out 85 × 6.",
+   "kind": "number",
+   "answer_line": "85 × 6 = ___",
+   "read_aloud": "Say: \"The bar shows 85 × 5 = 425. Work out 85 × 6.\" Point to the picture.",
+   "ccss": "5.NBT.B.5, 3.OA.B.5",
+   "source_lesson": {
+    "title": "Reason from known facts",
+    "url": "lessons/g5-reason-from-known-facts/",
+    "problem": "Exit 2"
+   },
+   "answer": "510",
+   "answer_full": "510",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 528 181\" width=\"528\" height=\"181\"><rect x=\"6\" y=\"58\" width=\"86\" height=\"64\" fill=\"#cfe6fa\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><text x=\"49.0\" y=\"100.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">85</text><rect x=\"92\" y=\"58\" width=\"86\" height=\"64\" fill=\"#cfe6fa\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><text x=\"135.0\" y=\"100.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">85</text><rect x=\"178\" y=\"58\" width=\"86\" height=\"64\" fill=\"#cfe6fa\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><text x=\"221.0\" y=\"100.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">85</text><rect x=\"264\" y=\"58\" width=\"86\" height=\"64\" fill=\"#cfe6fa\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><text x=\"307.0\" y=\"100.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">85</text><rect x=\"350\" y=\"58\" width=\"86\" height=\"64\" fill=\"#cfe6fa\" stroke=\"#222\" stroke-width=\"2.6\" data-cell=\"0\"/><text x=\"393.0\" y=\"100.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">85</text><rect x=\"436\" y=\"58\" width=\"86\" height=\"64\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2.6\" stroke-dasharray=\"8 5\" data-cell=\"0\"/><text x=\"479.0\" y=\"100.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">85</text><path d=\"M6,50 L6,40 L436,40 L436,50\" fill=\"none\" stroke=\"#222\" stroke-width=\"2.4\"/><text x=\"221.0\" y=\"32.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">425</text><path d=\"M6,130 L6,140 L522,140 L522,130\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"2.4\"/><text x=\"264.0\" y=\"173.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">?</text></svg>",
+   "work": "<p class=\"frame\">85 × 6 = <span class=\"box\"></span></p>",
+   "boxes": 3,
+   "teacher": {
+    "introduce": "In this problem we add 1 more group.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -184,11 +184,12 @@ def frame(inner, pad=14, rx=14, stroke="#777", fill="white", label=None, write=F
     return _w(out) if write else out
 
 
-def lettered(*cards, gap=30, vertical=False):
+def lettered(*cards, gap=30, vertical=False, first=0):
     """picture choices (Tim, 4 Dec; handoff/mockups/stacking/option-4): each boxed picture with a lettered bubble
-    (A, B, C) beside it, so a child can circle or fill in the letter. vertical: one choice a line (left-aligned)."""
+    (A, B, C) beside it, so a child can circle or fill in the letter. vertical: one choice a line (left-aligned).
+    first: the first letter's index, for choices split over two rows (A, B on one row, C on the next)."""
     out = []
-    for k, c in enumerate(cards):
+    for k, c in enumerate(cards, first):
         w, h = _size(c)
         r = max(16, min(24, h * .16))
         bub = svg._svg(2 * r + 6, 2 * r + 6,

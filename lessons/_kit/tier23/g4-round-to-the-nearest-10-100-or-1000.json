@@ -1,0 +1,32 @@
+{
+ "slug": "g4-round-to-the-nearest-10-100-or-1000",
+ "lines": {
+  "dfd3ce0f28": "Give the fact: 5 × 8 = 40 is written. Student adds 2 more eights.",
+  "196eddbaae": "Smaller: the value of the 6 in 6,213 first. Then in 46,213.",
+  "304181dee0": "Smaller: compare 72 and 71 first. Then the full numbers.",
+  "1ebd232e6f": "Smaller: 46 + 78 first (one exchange). Then 346 + 278.",
+  "02024af89d": "Choice of 2: 720 or 730. Ask, is 728 before or after 725?",
+  "0342fa47e9": "Pattern first: count 100, 200, 300 together. Then go on from 700.",
+  "b85bb98eae": "Smaller: halfway between 0 and 100 first (50). Then 700 and 800.",
+  "c6ae43761b": "Say it first: say multiple, halfway, multiple while pointing to 700, 750, 800. Then ask, is 728 before or after 750?",
+  "f6caa0a30d": "Fewer: nearest 10 only (60). Then nearest 100: is 62 before or after 50?",
+  "8cba3fc67f": "Fewer: nearest 10 only (2,760). Then nearest 100, then 1,000.",
+  "a91befcfe9": "Smaller: round 35 to the nearest 10 first (40). Then 3,500 to the nearest 1,000.",
+  "f9d91772d0": "Choice of 2: 0 or 100. Ask, is 86 before or after 50?",
+  "b76f70805c": "Smaller: round 143 to the nearest 100 first (100). Then 6,143.",
+  "393b09d75b": "Fewer: check 653 and 655 only. Say: 655 rounds up to 660.",
+  "e623182964": "Prerequisite first: say multiples of 1,000: 4,000, 5,000, 6,000. Ask, is 5,025 one of them?",
+  "2abcd393cf": "Smaller: round 639 to the nearest 10 and 100 first (640, 600). Then 547,639.",
+  "1f7acc122a": "Smaller: round 4 to the nearest 10 first (0). Then 74.",
+  "80bf0dcf4a": "Smaller: round 552 to the nearest 100 first (600). Then 1,552.",
+  "3f3acadb59": "Choice of 2: 4,000 or 5,000. Ask, is 4,630 before or after 4,500?",
+  "b8399a5ece": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1fb0b5cb4f": "Prerequisite first: say 10 thousands make 10,000. Then round 9,867 to the nearest 1,000.",
+  "2df7556e16": "Fewer: check 5,430 and 5,450 only. Say: 5,450 rounds up to 5,500.",
+  "326268c2e5": "Choice of 2: 21,000 or 22,000. Ask, is 21,075 before or after 21,500?",
+  "f9e6dcfdd7": "Smaller: round 482 to the nearest 1,000 first (0). Then 36,482.",
+  "b91b949a76": "Choice of 2: 0 or 100. Ask, is 37 before or after 50?",
+  "a63fc45a06": "Partly done: 365 rounds to 370 is written. Student tries 374, then 375.",
+  "40c5794737": "Smaller: round 85 to the nearest 10 first (90). Then 8,500 to the nearest 1,000."
+ }
+}

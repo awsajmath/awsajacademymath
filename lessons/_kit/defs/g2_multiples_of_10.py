@@ -72,7 +72,7 @@ L = dict(
              work=eqn("42 × 10 = {B}") + eqn("10 × 35 = {B}") + eqn("{B} = 28 × 10"), a="420 · 350 · 280"),
         dict(stars=3, prompt="Fill in the missing numbers.", svg="",
              work=eqn("{B} × 10 = 230") + eqn("10 × {B} = 580"), a="23 · 58"),
-        dict(stars=3, prompt="Omar saves 10 dh each week. How many weeks to save 120 dirhams?", svg="",
+        dict(stars=3, prompt="Omar saves QR 10 each week. How many weeks to save 120 riyals?", svg="",
              work=eqn("10 × {B} = 120") + frame(f'{BOX} weeks'), a="10 × 12 = 120. 12 weeks"),
     ],
     exit=[
@@ -211,12 +211,12 @@ for p, g in zip(L["youdo"], [
         tier2="Build 230 with tens counters on ten frames and count them.",
         watch="Writing 230 or 2300. Response: “What times 10 is 230? How many tens?”",
         reveals="Whether × 10 can be reversed."),
-    _gd(point="120 dirhams is 12 tens: 12 weeks.",
-        steps="1. Each week is 10 dh. 2. Count in tens to 120. 3. Count the weeks.",
+    _gd(point="120 riyals is 12 tens: 12 weeks.",
+        steps="1. Each week is QR 10. 2. Count in tens to 120. 3. Count the weeks.",
         tell="“Each 10 is one week. 120 is 12 tens.”",
         ell="Pre-teach “saves” and “week”. Frame: “It takes ___ weeks.”",
         tier2="Put one tens counter down for each week while counting 10, 20 … 120.",
-        watch="Answering 120 dirhams. Response: “The question asks how many weeks.”",
+        watch="Answering 120 riyals. Response: “The question asks how many weeks.”",
         reveals="Uses × 10 in a money story."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -356,7 +356,7 @@ _add_support(L, {
               _S(["Put 230 as tens counters: count them in tens.", "There are 23 tens."], ["Draw 230 as 2 hundreds and 3 tens.", "2 hundreds are 20 tens. 20 + 3 = 23 tens."],
                  "“230 is 23 tens, so 23 × 10 = 230.”", [{"k": "bundles", "tens": 23, "ones": 0}, MC]),
               _S(["Put down 1 tens counter for each week.", "Count in tens to 120: 12 counters."], ["Draw a line 0 to 120. Jump 10 each week.", "Count the jumps: 12."],
-                 "“Each week is 1 ten. 120 is 12 tens.”", [NL(0, 120), {"k": "coins", "coins": [10] * 12}])],
+                 "“Each week is 1 ten. 120 is 12 tens.”", [NL(0, 120), {"k": "coins", "bills": [10] * 12, "coins": []}])],
     "exit": [_x10(24), _mult([70, 55, 300, 806], [70])],
 })
 # the sheet places the full-width check first: keep the letters in order (A = 7 tens)
@@ -435,7 +435,7 @@ set_support_tools(L, {
         ({"k": "numberline", "from": 300, "to": 400, "step": 10, "labels": "all"}, {"k": "hundred", "multiples": 10}),
         ({"k": "bundles", "tens": 42, "ones": 0}, {"k": "multchart", "col": 10}),
         ({"k": "bundles", "tens": 23, "ones": 0}, {"k": "multchart", "col": 10}),
-        ({"k": "coins", "coins": [10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]}, {"k": "numberline", "from": 0, "to": 120, "step": 10, "labels": "all"}),
+        ({"k": "coins", "bills": [10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10], "coins": []}, {"k": "numberline", "from": 0, "to": 120, "step": 10, "labels": "all"}),
     ],
     "exit": [
         ({"k": "bundles", "tens": 24, "ones": 0}, {"k": "multchart", "col": 10}),

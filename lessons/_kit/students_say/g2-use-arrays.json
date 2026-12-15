@@ -1,0 +1,29 @@
+{
+ "slug": "g2-use-arrays",
+ "scripts": {
+  "6a3968476f": "6 is 4 and 2. / I *stop at 10*. | 14 − 4 = 10. / 10 − 2 = [8]. / 14 − 6 = [8].",
+  "4aeb2eff04": "The digit's *place* / gives its value. | 2 hundreds, 5 tens, 3 ones / is [253].",
+  "31f854f402": "I start with the *greatest* coin. / Then I count on. | 10, 20, 25, / 26, 27, [28]. / There are [28] dirhams.",
+  "efd2653080": "The long hand on 12 / means *o'clock*. | The short hand is on 11. / It is [11] o'clock.",
+  "7deafbd3fc": "*Groups of* / means equal groups. | 2, 4, 6, [8]. / 4 groups of 2 = [8].",
+  "b10490e963": "I add the *same number* / again and again. | 5, 10, [15]. / 5 + 5 + 5 = [15].",
+  "1ae82594e4": "A *row* goes across. / A *column* goes down. | It goes across. / It is a [row].",
+  "cfdc024148": "*One array*, / two multiplications. / The total stays the same. | 3 × 5 = [15]. / 5 × 3 = [15].",
+  "17919e47fc": "Each *row* / is an equal group. | 3 rows of 5. / 5 + 5 + 5 = [15]. / 3 × 5 = [15].",
+  "57a79fd1b2": "Each *column* / is an equal group. | 5 columns of 3. / 5 threes = [15]. / 5 × 3 = [15].",
+  "19a9215e9b": "*One array*, / two multiplications. | Rows: 3 × 4 = [12]. / Columns: 4 × 3 = [12].",
+  "6296617687": "An array needs / *equal rows*. | 4 rows of 3 is 12. / 2 are left over. / I circle [No].",
+  "b9db5fe5ed": "The first number / is the *rows*. | [2] rows of [6]. / 2 × 6 = [12].",
+  "9bb8edaa5f": "An array needs / *equal rows*. | The rows are [not equal]. / 5 × 5 = [25].",
+  "b47220c074": "Each *row* / is an equal group. | [4] rows of [6]. / 4 × 6 = [24].",
+  "b14161de98": "Each *column* / is an equal group. | [4] columns of [3]. / 4 × 3 = [12].",
+  "9dfe058f72": "Each 3 is / *1 row*. / There are 5 threes. | [5] rows of 3. / 5 × 3 = [15].",
+  "d5ac768f10": "An array is / *filled in*. | The middle is [empty]. / 4 × 5 = [20].",
+  "71dee8a97f": "*One array*, / two multiplications. | 4 × 10 = [40]. / 10 × 4 = [40].",
+  "891e3c2844": "2 rows of 4. / 4 columns of 2. / *One array*, two facts. | 2 × 4 = [8]. / 4 × 2 = [8].",
+  "8e1b807c01": "*One array*, / two multiplications. | 3 rows of 10. / 3 × 10 = [30]. / 10 × 3 = [30].",
+  "5759aac940": "4 rows of 5. / *Every way* / gives the same total. | I circle [4 × 5], / [5 × 4] and both [additions]. / The total is [20].",
+  "e693f5732a": "An array needs / *equal rows*. / 8 + 10 = 18. | 2 rows of 9: / 2 × 9 = [18]. / 3 × 6 = [18].",
+  "1f59b29e44": "An array needs / *equal rows*. | 5 rows of 2 is 10. / The rows are [not equal]. / I circle [No]."
+ }
+}

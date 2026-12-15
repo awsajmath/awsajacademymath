@@ -1,0 +1,30 @@
+{
+ "slug": "g3-convert-improper-fractions-to-mixed-numbers",
+ "scripts": {
+  "e8ae3e81b4": "Start with the *greatest* note, / then count on. | 10, 15, [20]. / The total is [QR 20].",
+  "2a33f016dc": "6 groups of 8 / is 5 groups / and *1 more 8*. | 5 × 8 = 40. / 40 + 8 = [48]. / So 6 × 8 = [48].",
+  "b496da8bc6": "No tens, so I / *exchange* 1 hundred, / then 1 ten. | Ones [5], tens [2], hundreds [2]. / So 503 − 278 = [225].",
+  "2d1bb3114e": "*2 steps*: / multiply, then subtract. | 4 × 6 = [24]. / 24 − 5 = [19]. / [19] cakes are left.",
+  "1d75c73fb0": "A *mixed number* / is a whole number / and a fraction. | [2 and 3 fourths] / is the mixed number. / I circle [b].",
+  "8648c7b35a": "4 groups of 5 is 20. / *3 left over*. | 23 ÷ 5 = [4] r [3].",
+  "1b3881a369": "The *denominator* tells / how many parts / make 1 whole. | [5] fifths make 1 whole.",
+  "17e1a8c895": "*6 sixths* make 1 whole. / The parts left make the fraction. / The denominator stays. | 1 whole and [2] sixths left. / 8 sixths = [1 and 2 sixths].",
+  "97812e1824": "*3 thirds* make 1 whole. | 10 thirds is [3] groups / and [1] third left. / [3 and 1 third].",
+  "e09e0109f6": "Each full bar is / *4 fourths*, 1 whole. | [3] full bars / and [3] fourths more. / 15 fourths = [3 and 3 fourths].",
+  "55ba33f3e8": "*Divide* does the grouping. / The remainder is / the parts left. | 17 ÷ 5 = [3] r [2]. / 17 fifths = [3 and 2 fifths].",
+  "c594c7ebdd": "*5 fifths* make 1 whole. | 12 fifths is [2] groups / and [2] fifths left. / [2 and 2 fifths].",
+  "55dacd5785": "*6 sixths* fill a bar. | 13 sixths is [2] bars / and [1] sixth. / [2 and 1 sixth].",
+  "9066de9b50": "*8 fourths* is 2. / I count 2 more fourths. | 10 fourths is / at [2 and 2 fourths].",
+  "5889c8bb5f": "8 sixths is / *more than* 1 whole. / Amir did not finish. | 32 ÷ 6 = [5] r [2]. / [5 and 2 sixths]. / Amir is [not right].",
+  "338f4fb08d": "*3 thirds* make 1 whole. | 7 thirds is [2] groups / and [1] third left. / [2 and 1 third].",
+  "3ae0050f44": "The fraction part / must be *less than* 1 whole. / 5 fourths is more. | [True], [false], [true]. / 9 fourths is / [2 and 1 fourth].",
+  "17b06b288f": "7 fifths is / *more than* 1 whole. | 22 ÷ 5 = [4] r [2]. / [4 and 2 fifths]. / Kim is [not right].",
+  "2c333d4c28": "*4 fourths* / make 1 cake. | 18 ÷ 4 = [4] r [2]. / [4] whole cakes / and [2] fourths of a cake.",
+  "5f6db600b5": "*4 fourths* make 1 whole. | 11 ÷ 4 = [2] r [3]. / 11 fourths = [2 and 3 fourths].",
+  "7c4cde5c76": "*No remainder* / means a whole number. | 24 ÷ 6 = [4]. / 24 sixths = [4]. / I circle [Yes].",
+  "71c34caa03": "*3 thirds* fill a bar. | 11 thirds is [3] bars / and [2] thirds. / [3 and 2 thirds].",
+  "1378a6eabf": "*Divide*: / the remainder is / the parts left. | 23 ÷ 6 = [3] r [5]. / 23 sixths = [3 and 5 sixths].",
+  "845a299ef5": "The *denominator* / stays 8. | 19 ÷ 8 = [2] r [3]. / [2 and 3 eighths]. / I circle [a].",
+  "2d50117690": "*No remainder* / means a whole number. | 12 fourths = [3]. / 15 fifths = [3]. / I circle [a] and [c]."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-area-of-compound-shapes",
+ "scripts": {
+  "7411baace7": "8 × 7 is / 8 × 5 and 8 × 2. | 40 + 16 = [56]. / 8 × 7 = [56].",
+  "c9712413b5": "*Regular* means / all sides equal / and all angles equal. | The sides are / [not all equal]. / I circle [no].",
+  "08250d352a": "Same denominator / means *same size parts*. | 5 eighths is [greater] / than 2 eighths.",
+  "ee30f5c7df": "*Perimeter* is / the distance all the way around. | 6 + 4 + 6 + 4 / = [20]. / The perimeter is [20] cm.",
+  "88495d99c8": "*Area* is rows / times squares in a row. | 5 × 3 = [15]. / The area is [15] cm².",
+  "bf291cd5b8": "6 × 7 is / 6 *groups* of 7. | 6 × 7 = [42].",
+  "724a8ceee9": "*Area* is length / times width. | 9 × 4 = [36]. / The area is [36] m².",
+  "0fa2f14ab0": "A *compound shape* / is made of rectangles. / I split, then add. | 16 + 30 = [46]. / The area is [46] cm².",
+  "6cf834c0b6": "I *split* the shape / into 2 rectangles. | A: 2 × 8 = [16]. / B: 6 × 5 = [30]. / 16 + 30 = [46] cm².",
+  "d151bda0ca": "A new split / gives the *same total*. | A: 2 × 3 = [6]. / B: 8 × 5 = [40]. / 6 + 40 = [46] cm².",
+  "738cf62f4d": "Whole rectangle / *take away* the cut-out. | 8 × 6 = [48]. / 3 × 4 = [12]. / 48 − 12 = [36] m².",
+  "4e32a40e93": "I *split* the shape / into 2 rectangles. | 6 × 2 = [12]. / 2 × 3 = [6]. / 12 + 6 = [18] cm².",
+  "f701dae1c9": "I *split* the shape / into 2 rectangles. | 4 × 9 = [36]. / 6 × 3 = [18]. / 36 + 18 = [54] m².",
+  "3972465a87": "*Opposite sides* / have the same total. / 7 − 3 = 4. | The step is [4] cm. / 21 + 12 = [33]. / The area is [33] cm².",
+  "12c824a9fc": "Each part is / a *rectangle*. / 10 × 9 counts the empty corner. | 4 × 9 + 6 × 3. / I circle [a].",
+  "7e533a55f3": "I *split* the shape / into 2 rectangles. | 3 × 8 = [24]. / 4 × 3 = [12]. / 24 + 12 = [36] cm².",
+  "fa9c13835c": "8 × 8 counts / the *empty corner*. | 16 + 30 = [46] cm². / It is [false].",
+  "b07fe80300": "Grass is garden / *take away* pond. | 12 × 8 = [96]. / 4 × 3 = [12]. / 96 − 12 = [84] m².",
+  "cea724a680": "I *split* the shape / into 2 rectangles. | 16 + 30 = [46]. / The area is [46] cm².",
+  "1aec9c7eec": "Whole rectangle / *take away* the cut-out. | 48 − 12 = [36]. / The area is [36] m².",
+  "01545b8170": "I *split* the shape / into 2 rectangles. | 2 × 5 = [10]. / 3 × 2 = [6]. / 10 + 6 = [16] cm².",
+  "ce3d00cf47": "Whole rectangle / *take away* the cut-out. | 10 × 7 = [70]. / 4 × 3 = [12]. / 70 − 12 = [58] m².",
+  "a3056cc250": "*Opposite sides* / have the same total. / 9 − 5 = 4. | The step is [4] cm. / 35 + 16 = [51]. / The area is [51] cm².",
+  "9e3c9ef833": "Any split / gives the *same area*. | 24 + 12 = [36]. / 21 + 15 = [36]. / 56 − 20 = [36].",
+  "58c016b689": "2 rectangles / *add* to 20 squares. | 4 × 4 = [16]. / 2 × 2 = [4]. / 16 + 4 = [20]."
+ }
+}

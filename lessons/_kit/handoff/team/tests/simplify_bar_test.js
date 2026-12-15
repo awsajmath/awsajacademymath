@@ -26,9 +26,9 @@ async function lesson(b, slug, layout) {
     const old = document.querySelector(document.documentElement.classList.contains('aplus') ? '#apbar' : '#bar');
     return { bs, oldVis: old ? getComputedStyle(old).visibility : 'none', sw: document.querySelector('#sbar .sb-in').scrollWidth, cw: document.querySelector('#sbar').clientWidth };
   });
-  ok(geo.bs.length === 9, `${tag}: 9 buttons on the bar (${geo.bs.length})`);
+  ok(geo.bs.length === 10, `${tag}: 10 buttons on the bar (Clear on the bar, S12) (${geo.bs.length})`);
   ok(await p.$$eval('#sbar #sbView [data-v]', x => x.map(b => b.textContent.trim()).join()) === 'Slides,PDF', `${tag}: the Slides | PDF switch is on the bar`);
-  ['Full screen', 'Back', 'Next', 'Pen', 'Eraser', 'Magic color', 'Magic answer', 'Show answer', 'More'].forEach((w, i) => ok(geo.bs[i] && geo.bs[i].t === w, `${tag}: button ${i + 1} reads ${w} (${geo.bs[i] && geo.bs[i].t})`));
+  ['Full screen', 'Back', 'Next', 'Pen', 'Eraser', 'Magic color', 'Magic answer', 'Clear', 'Show answer', 'More'].forEach((w, i) => ok(geo.bs[i] && geo.bs[i].t === w, `${tag}: button ${i + 1} reads ${w} (${geo.bs[i] && geo.bs[i].t})`));
   ok(geo.bs.every(x => x.h >= 48 && x.l >= 0 && x.r <= 1366), `${tag}: big (48 px+) and inside 1366 px`);
   ok(geo.bs.every((x, i) => i === 0 || x.l >= geo.bs[i - 1].r - 0.5), `${tag}: no two buttons overlap`);
   ok(geo.oldVis === 'hidden', `${tag}: the old bar is hidden (${geo.oldVis})`);

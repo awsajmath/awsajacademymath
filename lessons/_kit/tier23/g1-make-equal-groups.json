@@ -1,0 +1,30 @@
+{
+ "slug": "g1-make-equal-groups",
+ "lines": {
+  "520154b0ab": "Prerequisite first: 10 + 1 = 11, 10 + 2 = 12. Then 10 + 7.",
+  "9fdeb60f91": "Fewer: the two 10 dh coins only: 10, 20. Then add the 5 dh.",
+  "53aaa991b7": "Say it first: count 5, 10, 15 together on hands. Student says the next one.",
+  "7c132f3733": "Prerequisite first: 8 − 6 = 2 alone. Then 18 − 6.",
+  "1c87650a01": "Choice of 2: show 2 plates of 3 and 2 plates of 3 and 1. Ask, which are equal?",
+  "c645c092b7": "Smaller: 1 row of 5 first. Then count on the second row.",
+  "06fc1dd17a": "Say it first: 2, 4, 6 together. Student says the next two.",
+  "9ba038fcf5": "Act it out: 3 plates, 4 counters on each. Tap each plate to count groups, then count 1 plate.",
+  "c94ecd6cf1": "Give the first step: there are 3 groups is written. Student counts 1 plate.",
+  "c1e944c769": "Prerequisite first: count the plates in A, then in B. Ask, which has 5 groups?",
+  "83b207b4e1": "Smaller: ring groups of 3 in 6 counters first. Then the 12.",
+  "5647a10a6a": "Give the first step: there are 2 groups is written. Student counts the dots on 1 die.",
+  "e7eda205ce": "Partly done: the 4 plates are drawn. Student draws 2 on each.",
+  "879823a7dc": "Point: student touches and counts each plate aloud: 4, 4, 3. Then true or false.",
+  "30f37e299b": "Smaller: 2 groups of 10 first. Then the 3.",
+  "579773a57f": "Give the first step: there are 5 groups is written. Student counts 1 plate.",
+  "db1233e170": "Fewer: pictures A and B only. Ask, 4 groups? 3 in each?",
+  "5b3db09213": "Fewer: Ali's 2 bags first, 2 groups of 5. Then add Sara's bags and count in 5s.",
+  "80ec8d9154": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5ca0cc7ea1": "Give the first step: there are 2 groups is written. Student counts 1 ring.",
+  "2d2e596fa1": "Partly done: the 3 plates are drawn. Student draws 4 on each.",
+  "5bb71c0f41": "Smaller: ring groups of 2 in 4 counters first. Then the 10.",
+  "5c9dd86f5c": "Give the first step: the plate with 4 and the plate with 2 are pointed to. Student moves 1.",
+  "4f1b869ba1": "Fewer: picture A only, 3 groups of 5. Then picture B. Ask, are the groups the same?",
+  "c6b7d68920": "Partly done: the 2 plates are drawn. Student draws 6 on each."
+ }
+}

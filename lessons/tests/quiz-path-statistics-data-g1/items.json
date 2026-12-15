@@ -1,0 +1,404 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "G1",
+ "slug": "quiz-path-statistics-data-g1",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Statistics and data pathway · review day",
+     "paper": "quiz-path-statistics-data-g1/w01.pdf",
+     "key": "quiz-path-statistics-data-g1/w01-key.pdf",
+     "html": "quiz-path-statistics-data-g1/w01.html",
+     "key_html": "quiz-path-statistics-data-g1/w01-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g1-make-tally-charts",
+       "id": "G1_Make_tally_charts",
+       "title": "Make tally charts"
+      },
+      {
+       "slug": "g1-draw-pictograms-1-1",
+       "id": "G1_Draw_pictograms_1_1",
+       "title": "Draw pictograms (1-1)"
+      },
+      {
+       "slug": "g1-interpret-pictograms-1-1",
+       "id": "G1_Interpret_pictograms_1_1",
+       "title": "Interpret pictograms (1-1)"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g1 W01 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g1 W01 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g1 W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g1 W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-path-statistics-data-g1-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Count the tally marks.",
+       "form_prompt": "Count the tally marks.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Count the tally marks. What number is missing in box?",
+       "read_aloud": "Count the tally marks. What number is missing in box?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g1/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G1_Make_tally_charts",
+        "title": "Make tally charts",
+        "url": "/lessons/g1-make-tally-charts/",
+        "slug": "g1-make-tally-charts",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "tally"
+       },
+       "how": "numbers changed",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {
+        "9": "8",
+        "18": "16"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g1-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Count the tally marks.",
+       "form_prompt": "Count the tally marks.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "7",
+       "points": 1,
+       "help": "Count the tally marks. What number is missing in box?",
+       "read_aloud": "Count the tally marks. What number is missing in box?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g1/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G1_Make_tally_charts",
+        "title": "Make tally charts",
+        "url": "/lessons/g1-make-tally-charts/",
+        "slug": "g1-make-tally-charts",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "tally"
+       },
+       "how": "numbers changed",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {
+        "9": "7",
+        "18": "14"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g1-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Complete the pictogram. Use the numbers.",
+       "form_prompt": "Complete the pictogram. Use the numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "cat 2, dog 3 circles",
+       "answer_full": "cat 2, dog 3 circles",
+       "points": 1,
+       "help": "Complete the pictogram. Use the numbers.",
+       "read_aloud": "Complete the pictogram. Use the numbers.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g1/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G1_Draw_pictograms_1_1",
+        "title": "Draw pictograms (1-1)",
+        "url": "/lessons/g1-draw-pictograms-1-1/",
+        "slug": "g1-draw-pictograms-1-1",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "blank"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "3": "2",
+        "5": "3"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g1-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "1 circle = 1 vote. How many circles do you draw for 6 votes?",
+       "form_prompt": "1 circle = 1 vote. How many circles do you draw for 6 votes? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "6 circles",
+       "answer_full": "6 circles",
+       "points": 1,
+       "help": "1 circle = 1 vote. How many circles do you draw for 6 votes?",
+       "read_aloud": "1 circle = 1 vote. How many circles do you draw for 6 votes?",
+       "model_boxes": false,
+       "answer_line": "___ circles",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Draw_pictograms_1_1",
+        "title": "Draw pictograms (1-1)",
+        "url": "/lessons/g1-draw-pictograms-1-1/",
+        "slug": "g1-draw-pictograms-1-1",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "8": "6"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g1-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Circle all the colors chosen by more than 4 children.",
+       "form_prompt": "Circle all the colors chosen by more than 4 children.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "blue",
+        "purple",
+        "yellow",
+        "green"
+       ],
+       "answer": "yellow and purple",
+       "accept": [
+        "yellow and purple"
+       ],
+       "paper_answer": "yellow and purple",
+       "answer_full": "yellow and purple",
+       "points": 1,
+       "help": "Circle all the colors chosen by more than 4 children. Is it blue, purple, yellow or green?",
+       "read_aloud": "Circle all the colors chosen by more than 4 children. Is it blue, purple, yellow or green?",
+       "model_boxes": false,
+       "answer_line": "blue purple yellow green",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g1/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret pictograms (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "slug": "g1-interpret-pictograms-1-1",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g1-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Tiny says: “4 more children chose yellow than green.” Is Tiny right? Explain why.",
+       "form_prompt": "Tiny says: “4 more children chose yellow than green.” Is Tiny right? Explain why. Yes No 6 − 1 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. 6 − 1 = 5 more.",
+       "points": 1,
+       "help": "Tiny says: “4 more children chose yellow than green.” Is Tiny right? Explain why. What is 6 minus 1?",
+       "read_aloud": "Tiny says: “4 more children chose yellow than green.” Is Tiny right? Explain why. What is 6 minus 1?",
+       "model_boxes": false,
+       "answer_line": "Yes No 6 − 1 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g1/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G1_Interpret_pictograms_1_1",
+        "title": "Interpret pictograms (1-1)",
+        "url": "/lessons/g1-interpret-pictograms-1-1/",
+        "slug": "g1-interpret-pictograms-1-1",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "statistics-data",
+ "strand_name": "Statistics and Data",
+ "lessons_per_week": 3,
+ "skipped_optional": [
+  "g1-tables",
+  "g1-block-diagrams"
+ ],
+ "left_out": []
+}

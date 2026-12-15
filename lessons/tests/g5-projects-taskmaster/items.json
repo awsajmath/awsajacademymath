@@ -78,13 +78,25 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
       "where": "G5.OA.3 Standard pre 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 6 of G5_Consolidation_of_arithmetic as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.OA.3 Standard pre 4",
+      "rule": "ccss",
+      "msg": "4.NF.A.1 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.OA.3 Standard pre 5",
+      "rule": "ccss",
+      "msg": "4.MD.A.3 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
@@ -96,13 +108,31 @@
       "level": "WARN",
       "where": "G5.OA.3 Standard pre 7",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Reasoning_tasks as the lesson has it"
+      "msg": "no number to change: You Do 6 of G5_Reasoning_tasks as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.OA.3 Standard",
+      "rule": "coverage",
+      "msg": "5.MD.B.2: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
       "where": "G5.OA.3 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G5_Consolidation_of_arithmetic as the lesson has it"
+      "msg": "no number to change: You Do 9 of G5_Consolidation_of_arithmetic as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.OA.3 Standard post 4",
+      "rule": "ccss",
+      "msg": "4.NF.A.1 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.OA.3 Standard post 5",
+      "rule": "ccss",
+      "msg": "4.MD.A.3 is below G5 (the lesson has no G5 code)"
      },
      {
       "level": "WARN",
@@ -113,8 +143,14 @@
      {
       "level": "WARN",
       "where": "G5.OA.3 Standard post 7",
+      "rule": "ccss",
+      "msg": "4.OA.C.5 is below G5 (the lesson has no G5 code)"
+     },
+     {
+      "level": "WARN",
+      "where": "G5.OA.3 Standard post 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Reasoning_tasks as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G5_Reasoning_tasks as the lesson has it"
      }
     ]
    },
@@ -123,7 +159,7 @@
      "name": "Pre-assessment",
      "paper": "g5-projects-taskmaster/standard-pre.pdf",
      "key": "g5-projects-taskmaster/standard-pre-key.pdf",
-     "pages": 2,
+     "pages": 4,
      "minutes": 7,
      "items": [
       {
@@ -159,7 +195,7 @@
        "answer_line": "A 30 − 3 × 2 B 2 + 4 × 4 C 48 ÷ (4 − 2) D (2 + 4) × 4",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-1.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-1.png",
        "source_lesson": {
         "id": "G5_Consolidation_of_arithmetic",
         "title": "Consolidation of arithmetic",
@@ -202,7 +238,7 @@
        "answer_line": "QR ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-2.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-2.png",
        "source_lesson": {
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
@@ -245,7 +281,7 @@
        "answer_line": "QR ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-3.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-3.png",
        "source_lesson": {
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
@@ -265,11 +301,10 @@
        "id": "G5_OA_3-standard-pre-4",
        "n": 4,
        "ccss": [
-        "5.NBT.B.7",
-        "5.MD.B.2"
+        "4.NF.A.1"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.B.7 · 5.MD.B.2",
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.1",
        "prompt": "30 students chose a color. 6 chose red. What fraction chose red?",
        "form_prompt": "30 students chose a color. 6 chose red. What fraction chose red?",
        "form": "as on paper",
@@ -288,7 +323,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
@@ -308,11 +343,10 @@
        "id": "G5_OA_3-standard-pre-5",
        "n": 5,
        "ccss": [
-        "5.NBT.B.7",
-        "5.MD.B.2"
+        "4.MD.A.3"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.B.7 · 5.MD.B.2",
+       "review": true,
+       "ccss_label": "Review · 4.MD.A.3",
        "prompt": "A garden bed is 6 m long and 4 m wide. Find the area.",
        "form_prompt": "A garden bed is 6 m long and 4 m wide. Find the area. ___ m²",
        "form": "as on paper",
@@ -331,7 +365,7 @@
        "answer_line": "___ m²",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-5.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-5.png",
        "source_lesson": {
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
@@ -371,7 +405,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-6.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-6.png",
        "source_lesson": {
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",
@@ -395,41 +429,44 @@
        ],
        "review": false,
        "ccss_label": "5.NBT.A.3.B · 5.NF.B.5",
-       "prompt": "The sum of 3 odd numbers is odd. Circle always, sometimes or never.",
-       "form_prompt": "The sum of 3 odd numbers is odd. Circle always, sometimes or never.",
+       "prompt": "Circle all the numbers equal to 1/4.",
+       "form_prompt": "Circle all the numbers equal to 1/4.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "always",
-        "sometimes",
-        "never"
+        "2/8",
+        "0.4",
+        "0.25",
+        "25/100"
        ],
-       "answer": "always",
+       "answer": "0.25, 25/100 and 2/8",
        "accept": [
-        "always"
+        "0.25, 25/100 and 2/8"
        ],
-       "paper_answer": "always",
-       "answer_full": "always",
+       "paper_answer": "0.25, 25/100 and 2/8",
+       "answer_full": "0.25, 25/100 and 2/8",
        "points": 1,
-       "help": "Say: \"The sum of 3 odd numbers is odd. Circle always, sometimes or never.\" Read the choices: \"always\", \"sometimes\", \"never\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The sum of 3 odd numbers is odd. Circle always, sometimes or never.\" Read the choices: \"always\", \"sometimes\", \"never\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle all the numbers equal to 1/4.\" Read the choices: \"2/8\", \"0.4\", \"0.25\", \"25/100\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the numbers equal to 1/4.\" Read the choices: \"2/8\", \"0.4\", \"0.25\", \"25/100\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "always sometimes never",
+       "answer_line": "2/8 0.4 0.25 25/100",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-pre-7.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-pre-7.png",
        "source_lesson": {
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",
         "url": "/lessons/g5-reasoning-tasks/",
         "week": "W38",
-        "problem": "Exit ticket 1",
+        "problem": "You Do 6",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 13"
     },
     "post": {
      "name": "Post-assessment",
@@ -446,46 +483,35 @@
        ],
        "review": false,
        "ccss_label": "5.OA.A.1",
-       "prompt": "Circle all the expressions with a value of 24.",
-       "form_prompt": "Circle all the expressions with a value of 24.",
+       "prompt": "A school buys 28 boxes of 36 pencils. It gives out 450 pencils. How many pencils are left?",
+       "form_prompt": "A school buys 28 boxes of 36 pencils. It gives out 450 pencils. How many pencils are left? ___ pencils",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "2 + 4 × 4",
-        "30 − 3 × 2",
-        "48 ÷ (4 − 2)",
-        "(2 + 4) × 4"
-       ],
-       "answer": "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4",
+       "kind": "number",
+       "choices": [],
+       "answer": "558",
        "accept": [
-        "30 − 3 × 2",
-        "48 ÷ (4 − 2)",
-        "(2 + 4) × 4"
+        "558"
        ],
-       "paper_answer": "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4",
-       "answer_full": "30 − 3 × 2 and 48 ÷ (4 − 2) and (2 + 4) × 4 (2 + 4 × 4 = worked left to right (gets 24); its value is 18)",
+       "paper_answer": "558",
+       "answer_full": "558 (28 × 36 = 1,008; 1,008 − 450 = 558)",
        "points": 1,
-       "help": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"2 + 4 × 4\", \"30 − 3 × 2\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the expressions with a value of 24.\" Read the choices: \"2 + 4 × 4\", \"30 − 3 × 2\", \"48 ÷ (4 − 2)\", \"(2 + 4) × 4\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"A school buys 28 boxes of 36 pencils. It gives out 450 pencils. How many pencils are left?\" Read the answer line: \"blank pencils\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A school buys 28 boxes of 36 pencils. It gives out 450 pencils. How many pencils are left?\" Read the answer line: \"blank pencils\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A 2 + 4 × 4 B 30 − 3 × 2 C 48 ÷ (4 − 2) D (2 + 4) × 4",
+       "answer_line": "___ pencils",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-1.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-1.png",
        "source_lesson": {
         "id": "G5_Consolidation_of_arithmetic",
         "title": "Consolidation of arithmetic",
         "url": "/lessons/g5-consolidation-of-arithmetic/",
         "week": "W38",
-        "problem": "You Do 6",
+        "problem": "You Do 9",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {},
-       "multi": true,
-       "mistakes": {
-        "2 + 4 × 4": "worked left to right (gets 24); its value is 18"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G5_OA_3-standard-post-2",
@@ -514,7 +540,7 @@
        "answer_line": "QR ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-2.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-2.png",
        "source_lesson": {
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
@@ -557,7 +583,7 @@
        "answer_line": "QR ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-3.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-3.png",
        "source_lesson": {
         "id": "G5_Problem_solving_across_strands",
         "title": "Problem solving across strands",
@@ -577,11 +603,10 @@
        "id": "G5_OA_3-standard-post-4",
        "n": 4,
        "ccss": [
-        "5.NBT.B.7",
-        "5.MD.B.2"
+        "4.NF.A.1"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.B.7 · 5.MD.B.2",
+       "review": true,
+       "ccss_label": "Review · 4.NF.A.1",
        "prompt": "12 students chose a color. 4 chose red. What fraction chose red?",
        "form_prompt": "12 students chose a color. 4 chose red. What fraction chose red?",
        "form": "as on paper",
@@ -600,7 +625,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
@@ -620,11 +645,10 @@
        "id": "G5_OA_3-standard-post-5",
        "n": 5,
        "ccss": [
-        "5.NBT.B.7",
-        "5.MD.B.2"
+        "4.MD.A.3"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.B.7 · 5.MD.B.2",
+       "review": true,
+       "ccss_label": "Review · 4.MD.A.3",
        "prompt": "Find the perimeter of the garden bed.",
        "form_prompt": "Find the perimeter of the garden bed. ___ m",
        "form": "as on paper",
@@ -643,7 +667,7 @@
        "answer_line": "___ m",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-5.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-5.png",
        "source_lesson": {
         "id": "G5_Endofyear_investigation_projects",
         "title": "End-of-year investigation projects",
@@ -683,7 +707,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-6.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-6.png",
        "source_lesson": {
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",
@@ -702,13 +726,12 @@
        "id": "G5_OA_3-standard-post-7",
        "n": 7,
        "ccss": [
-        "5.NBT.A.3.B",
-        "5.NF.B.5"
+        "4.OA.C.5"
        ],
-       "review": false,
-       "ccss_label": "5.NBT.A.3.B · 5.NF.B.5",
-       "prompt": "An even number ends in 0, 2, 4, 6 or 8. Circle always, sometimes or never.",
-       "form_prompt": "An even number ends in 0, 2, 4, 6 or 8. Circle always, sometimes or never.",
+       "review": true,
+       "ccss_label": "Review · 4.OA.C.5",
+       "prompt": "The sum of 3 odd numbers is odd. Circle always, sometimes or never.",
+       "form_prompt": "The sum of 3 odd numbers is odd. Circle always, sometimes or never.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -723,19 +746,19 @@
        "paper_answer": "always",
        "answer_full": "always",
        "points": 1,
-       "help": "Say: \"An even number ends in 0, 2, 4, 6 or 8. Circle always, sometimes or never.\" Read the choices: \"always\", \"sometimes\", \"never\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"An even number ends in 0, 2, 4, 6 or 8. Circle always, sometimes or never.\" Read the choices: \"always\", \"sometimes\", \"never\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The sum of 3 odd numbers is odd. Circle always, sometimes or never.\" Read the choices: \"always\", \"sometimes\", \"never\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The sum of 3 odd numbers is odd. Circle always, sometimes or never.\" Read the choices: \"always\", \"sometimes\", \"never\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": "always sometimes never",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g5-projects-taskmaster/paper/G5_OA_3-standard-post-7.png",
+       "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-standard-post-7.png",
        "source_lesson": {
         "id": "G5_Reasoning_tasks",
         "title": "Reasoning tasks",
         "url": "/lessons/g5-reasoning-tasks/",
         "week": "W38",
-        "problem": "You Do 1",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -745,5 +768,368 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "G2",
+   "G3",
+   "G4"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (Grade 2) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 2; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": false,
+  "notes": [
+   "no key lesson (map tag \"key\" or pathway critical) among the unit's lessons: the unit's lessons used"
+  ],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G5_Consolidation_of_arithmetic",
+    "key_title": "Consolidation of arithmetic",
+    "key_slug": "g5-consolidation-of-arithmetic",
+    "ccss": [
+     "5.OA.A.1"
+    ],
+    "rungs": {
+     "G2": {
+      "slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+      "lesson": "G2_Two_step_word_problems",
+      "title": "Solve two-step word problems identifying both operations"
+     },
+     "G3": {
+      "slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+      "lesson": "G3_Properties_of_multiplication",
+      "title": "Properties of multiplication: commutative, identity and distributive"
+     },
+     "G4": {
+      "slug": "g4-multi-step-addition-and-subtraction-problems",
+      "lesson": "G4_Multi_step_addition_and_subtraction_problems",
+      "title": "Multi-step addition and subtraction problems"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G5_Problem_solving_across_strands",
+    "key_title": "Problem solving across strands",
+    "key_slug": "g5-problem-solving-across-strands",
+    "ccss": [
+     "5.MD.A.1",
+     "5.NBT.B.7",
+     "5.NF.B.6",
+     "5.OA.A.1"
+    ],
+    "rungs": {
+     "G2": {
+      "slug": "g2-find-change-us-dollars-cents",
+      "lesson": "G2_Find_change",
+      "title": "Find change (riyals and dirhams)"
+     },
+     "G3": {
+      "slug": "g3-two-step-word-problems-with-the-four-operations",
+      "lesson": "G3_Two_step_word_problems_with_the_four_operations",
+      "title": "Two-step word problems with the four operations"
+     },
+     "G4": {
+      "slug": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+      "lesson": "G4_Divide_and_interpret_the_remainder",
+      "title": "Multi-step word problems: divide and interpret the remainder"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 5,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G5.OA.3 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G2_Two_step_word_problems as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.OA.3 Part 1 4",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.OA.3 Part 1 5",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 3 of G4_Multi_step_addition_and_subtraction_problems as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.OA.3 Part 1 6",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G4_Divide_and_interpret_the_remainder as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G5.OA.3 Part 1",
+     "rule": "thin",
+     "msg": "no key lesson (map tag \"key\" or pathway critical) among the unit's lessons: the unit's lessons used"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G5_OA_3-part1-G2-1",
+    "n": 1,
+    "ccss": [
+     "2.OA.A.1"
+    ],
+    "review": false,
+    "ccss_label": "2.OA.A.1",
+    "prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
+    "form_prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "25",
+    "accept": [
+     "25"
+    ],
+    "paper_answer": "25",
+    "answer_full": "35 · 25",
+    "points": 1,
+    "help": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-part1-G2-1.png",
+    "source_lesson": {
+     "id": "G2_Two_step_word_problems",
+     "title": "Solve two-step word problems identifying both operations",
+     "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "steps2"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 1,
+    "rung": "g2-solve-two-step-word-problems-identifying-both-operations"
+   },
+   {
+    "id": "G5_OA_3-part1-G2-2",
+    "n": 2,
+    "ccss": [
+     "2.MD.C.8"
+    ],
+    "review": false,
+    "ccss_label": "2.MD.C.8",
+    "prompt": "A ball costs QR 2. You pay with a QR 10 note. How much change?",
+    "form_prompt": "A ball costs QR 2. You pay with a QR 10 note. How much change? QR 10 − QR 2 = QR ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "8",
+    "accept": [
+     "8"
+    ],
+    "paper_answer": "QR 8",
+    "answer_full": "QR 8",
+    "points": 1,
+    "help": "Say: \"A ball costs QR 2. You pay with a QR 10 note. How much change?\" Point to the picture. Read the answer line: \"QR 10 − QR 2 = QR blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"A ball costs QR 2. You pay with a QR 10 note. How much change?\" Point to the picture. Read the answer line: \"QR 10 − QR 2 = QR blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "QR 10 − QR 2 = QR ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-part1-G2-2.png",
+    "source_lesson": {
+     "id": "G2_Find_change",
+     "title": "Find change (riyals and dirhams)",
+     "url": "/lessons/g2-find-change-us-dollars-cents/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "shop"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "4": "2",
+     "6": "8"
+    },
+    "grade": "G2",
+    "skill": 2,
+    "rung": "g2-find-change-us-dollars-cents"
+   },
+   {
+    "id": "G5_OA_3-part1-G3-1",
+    "n": 3,
+    "ccss": [
+     "3.OA.B.5"
+    ],
+    "review": false,
+    "ccss_label": "3.OA.B.5",
+    "prompt": "Complete.",
+    "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "85",
+    "answer_full": "85",
+    "points": 1,
+    "help": "Say: \"Complete.\" Read the answer line: \"85 × 1 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Complete.\" Read the answer line: \"85 × 1 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "85 × 1 = ___",
+    "scoring": "auto",
+    "picture": false,
+    "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-part1-G3-1.png",
+    "source_lesson": {
+     "id": "G3_Properties_of_multiplication",
+     "title": "Properties of multiplication: commutative, identity and distributive",
+     "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
+     "week": "W00",
+     "problem": "You Do 2",
+     "helper": ""
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "65": "85"
+    },
+    "grade": "G3",
+    "skill": 1,
+    "rung": "g3-properties-of-multiplication-commutative-identity-and-distributive"
+   },
+   {
+    "id": "G5_OA_3-part1-G3-2",
+    "n": 4,
+    "ccss": [
+     "3.OA.D.8"
+    ],
+    "review": false,
+    "ccss_label": "3.OA.D.8",
+    "prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left.",
+    "form_prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left. 5 × 4 = (a) ___ (b) ___ − 6 = (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "2; 0. 20; 14",
+    "accept": [
+     "2; 0. 20; 14",
+     "2, 0. 20, 14"
+    ],
+    "paper_answer": "14 oranges",
+    "answer_full": "5 × 4 = 20. 20 − 6 = 14 oranges.",
+    "points": 1,
+    "help": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "5 × 4 = ___ ___ − 6 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-part1-G3-2.png",
+    "source_lesson": {
+     "id": "G3_Two_step_word_problems_with_the_four_operations",
+     "title": "Two-step word problems with the four operations",
+     "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "bar"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 2,
+    "rung": "g3-two-step-word-problems-with-the-four-operations"
+   },
+   {
+    "id": "G5_OA_3-part1-G4-1",
+    "n": 5,
+    "ccss": [
+     "4.NBT.B.4",
+     "4.OA.A.3"
+    ],
+    "review": false,
+    "ccss_label": "4.NBT.B.4 · 4.OA.A.3",
+    "prompt": "Find the missing part. Then find the difference between the parts.",
+    "form_prompt": "Find the missing part. Then find the difference between the parts. Difference = ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "550",
+    "accept": [
+     "550"
+    ],
+    "paper_answer": "550",
+    "answer_full": "550. Difference 200.",
+    "points": 1,
+    "help": "Say: \"Find the missing part. Then find the difference between the parts.\" Point to the picture. Read the answer line: \"Difference = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find the missing part. Then find the difference between the parts.\" Point to the picture. Read the answer line: \"Difference = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Difference = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-part1-G4-1.png",
+    "source_lesson": {
+     "id": "G4_Multi_step_addition_and_subtraction_problems",
+     "title": "Multi-step addition and subtraction problems",
+     "url": "/lessons/g4-multi-step-addition-and-subtraction-problems/",
+     "week": "W00",
+     "problem": "You Do 3",
+     "helper": "bars"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G4",
+    "skill": 1,
+    "rung": "g4-multi-step-addition-and-subtraction-problems"
+   },
+   {
+    "id": "G5_OA_3-part1-G4-2",
+    "n": 6,
+    "ccss": [
+     "4.OA.A.3"
+    ],
+    "review": false,
+    "ccss_label": "4.OA.A.3",
+    "prompt": "22 eggs. A box holds 6. How many full boxes?",
+    "form_prompt": "22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ full boxes Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "22 ÷ 6 = 3 r 4",
+    "accept": [
+     "22 ÷ 6 = 3 r 4"
+    ],
+    "paper_answer": "22 ÷ 6 = 3 r 4",
+    "answer_full": "22 ÷ 6 = 3 r 4. Drop it: 3 full boxes.",
+    "points": 1,
+    "help": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "22 ÷ 6 = ___ Round up Drop it The answer Share it Answer: ___ full boxes",
+    "scoring": "teacher",
+    "picture": true,
+    "image": "/lessons/tests/g5-projects-taskmaster/img/G5_OA_3-part1-G4-2.png",
+    "source_lesson": {
+     "id": "G4_Divide_and_interpret_the_remainder",
+     "title": "Multi-step word problems: divide and interpret the remainder",
+     "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "groups"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G4",
+    "skill": 2,
+    "rung": "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+   }
+  ]
  }
 }

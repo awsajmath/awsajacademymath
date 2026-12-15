@@ -16,6 +16,7 @@ import json, os, re, subprocess, sys, tempfile, html as H
 B = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, B)
 import render_sheet as RS
+import center_short as CS
 from lessons import LESSONS
 
 PRINT_JS = os.path.join(B, 'print_sheet.js')
@@ -31,6 +32,16 @@ html, body { margin: 0; padding: 0; background: #fff; }
 .phead { flex: none; }
 .phead .hdr { display: flex; justify-content: space-between; align-items: flex-end; font-size: 10.5pt; margin-bottom: 1mm; }
 .phead .hdr span { display: inline-block; border-bottom: 1.2px solid #111; }
+/* the page number at the top right (S10, Tim 9 Dec): the last thing in the Name / Date line, placed absolutely so nothing
+   else moves; its right edge on the problems' right edge, its bottom on the Name / Date line; the Date moves left by its
+   width and a small gap. A student page's number is the blue circle (page_numbers.PN_CSS); an assessment keeps
+   "Page n of N" (and a hidden copy in the footer, .pn.pnslot, which keeps the footer's .pn rules, so the footer
+   is laid out exactly as before). */
+.phead .hdr { position: relative; }
+.phead .hdr > .pn { position: absolute; right: 0; bottom: 0; margin: 0; border: 0; white-space: nowrap; font: 7.5pt Andika, sans-serif; color: #777; }
+.phead .hdr > .hdate { margin-right: calc(14mm + 22px); }
+.phead .hdr > .hdate.hkid { margin-right: calc(11.5mm + 22px); }
+.pfoot .pnslot { visibility: hidden; }
 .pbody { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 0; }
 .pfoot { flex: none; display: flex; justify-content: space-between; font: 7.5pt Andika, sans-serif; color: #777; padding-top: 1.5mm; }
 .blk { flex: none; }
@@ -114,7 +125,11 @@ function paginate(){
   const pool = document.getElementById('pool'), pages = document.getElementById('pages');
   const HEAD = document.getElementById('headTpl').innerHTML, FOOT = document.getElementById('footTpl').innerHTML;
   function newPage(){ const p = document.createElement('div'); p.className = 'page';
-    p.innerHTML = '<div class="phead">' + HEAD + '</div><div class="pbody"></div><div class="pfoot">' + FOOT + '<span class="pn"></span></div>';
+    p.innerHTML = '<div class="phead">' + HEAD + '</div><div class="pbody"></div><div class="pfoot">' + FOOT + '<span class="pn pnslot"></span></div>';
+    // the page number at the top right (S10), after the Date, which moves left to make room (LAYOUT_CSS)
+    const hd = p.querySelector('.phead .hdr'), dt = hd && [...hd.children].reverse().find(d => /^\s*Date:/.test(d.textContent));
+    if (dt) { dt.classList.add('hdate'); hd.insertAdjacentHTML('beforeend', '<span class="pn"></span>'); }
+    else p.querySelector('.pfoot .pnslot').className = 'pn';   // no Date: the number stays in the footer
     pages.appendChild(p); return p.querySelector('.pbody'); }
   const blocks = [...pool.children];
   // drawn pictures: when something in a picture reaches past the edge of its drawing (a label, the end of a bar,
@@ -190,7 +205,7 @@ function paginate(){
     });
   });
   const all = document.querySelectorAll('.page');
-  all.forEach((p, i) => p.querySelector('.pn').textContent = 'Page ' + (i + 1) + ' of ' + all.length);
+  all.forEach((p, i) => p.querySelectorAll('.pn, .pnslot').forEach(e => e.textContent = 'Page ' + (i + 1) + ' of ' + all.length));
   // report: how full each page was before stretching (for the build log)
   window.__report = { pages: all.length, level: best };
   window.__done = true;
@@ -797,16 +812,41 @@ def _top_spans(s):
 AB = 'ABCDEFGHIJKL'
 
 
-def _lettered(p_inner, bottom):
+# the choices' type size before --k: .lch is 20pt * --fs (each grade's --fs is in STYLE: body.g1 ... body.gpk)
+LCH_FS = {'PK4': 1.5, 'Kindergarten': 1.4, 'Grade 1': 1.3, 'Grade 2': 1.2, 'Grade 3': 1.12}
+# the text width (mm) inside a card: the page body is 188 mm, cards in a row have 3 mm gaps and 2.5 mm padding a side
+CELL_W = {'full': 183, 'half': 87.5, 'third': 55.5}
+
+
+def _lch_fit(items, width, lettered=True, cols=1, gap=7, pad=1):
+    """Width cap (S3, 10 Dec): the scale (<= 1) that keeps the widest choice on one line inside its card. Choices do
+    not wrap (white-space: nowrap), so a long one ("c) half past 10 at night" at G1 size) ran past its card and the
+    page margin (16 Extra Practice pages). 1 when it fits (most cards: nothing changes); 0.55 at the least."""
+    if not width: return 1
+    f = 20 * 25.4 / 72 * LCH_FS.get(GRADE, 1)
+    room = (width - pad - gap * (cols - 1)) / cols
+    need = max((_em(_text(x)) + (2.1 * .575 + .55 if lettered else 0)) * 1.05 for x in items) * f
+    return max(.55, min(1, room / need)) if need else 1
+
+
+def _lch_style(k):
+    return f'font-size:calc(20pt * var(--fs) * var(--k) * {k:.3f})' if k < 1 else ''
+
+
+def _lettered(p_inner, bottom, width=None):
     """a choice list (p.choices) as lettered choices (Tim, 4 Dec; handoff/mockups/stacking/option-5): numbers and words
     bare beside a blue letter circle (A, B, C, D); a picture choice keeps its box and gets a lettered bubble beside it
-    (option 4). bottom: the choices end the card, so they sit at its bottom and leave work room above them."""
+    (option 4). bottom: the choices end the card, so they sit at its bottom and leave work room above them.
+    width: the card's text width in mm (CELL_W): a list too wide for it gets a smaller type size (_lch_fit)."""
     items = [x for t, x in _top_spans(p_inner) if re.search(r'class="(?:ch|pick)\b', t)]
     if not items: return None
     if not bottom:
         # in the middle of a problem ("41 is [less than] [greater than] 38", "Circle <, > or ="): the choices ARE the
         # question, so they are circled in place, bare and big, with no letters (DESIGN_RULES 2, Tim, 4 Dec)
-        return '<div class="lch mid inplace">' + ''.join(f'<span class="lc"><span class="v">{x}</span></span>' for x in items) + '</div>'
+        pic = any('<svg' in x or '<img' in x for x in items)
+        st = '' if pic else _lch_style(_lch_fit(items, width, lettered=False, pad=0))
+        return (f'<div class="lch mid inplace"' + (f' style="{st}"' if st else '') + '>'
+                + ''.join(f'<span class="lc"><span class="v">{x}</span></span>' for x in items) + '</div>')
     pic = any('<svg' in x or '<img' in x for x in items)
     n = len(items)
     longest = max(len(_text(x)) for x in items)
@@ -816,7 +856,12 @@ def _lettered(p_inner, bottom):
     rows = -(-n // cols)
     cells = ''.join(f'<span class="lc"><span class="L">{AB[k]}</span><span class="v">{x}</span></span>' for k, x in enumerate(items))
     cls = 'lch' + (' pic' if pic else '') + (' bot' if bottom else ' mid') + (f' cols{cols}' if bottom and not pic else '')
-    sty = f' style="grid-template-rows:repeat({rows}, auto)"' if bottom and not pic else ''
+    st = '' if pic else _lch_style(_lch_fit(items, width, cols=cols))
+    # S15: 2 or 3 columns get fixed column tracks (letter + widest choice, in em); with auto tracks WeasyPrint sized each
+    # column from its first choice, so a wider choice below it ran into the next column (g4-common-multiples p4: "10" over "E")
+    cw = max((_em(_text(x)) for x in items), default=1) + 2.1 * .575 + .55
+    gc = f';grid-template-columns:repeat({cols}, {cw * 1.05:.2f}em)' if cols > 1 else ''
+    sty = f' style="grid-template-rows:repeat({rows}, auto){gc}{";" + st if st else ""}"' if bottom and not pic else ''
     return f'<div class="{cls}"{sty}>{cells}</div>'
 
 
@@ -835,10 +880,12 @@ def lettered_choices(html):
         if 'class="choices' not in inner:
             out.append(html[pos:end]); pos = end; continue
         open_ = m.group(0)
+        kls = re.search(r'class="([^"]*)"', open_).group(1).split()
+        width = CELL_W['full' if 'full' in kls else 'third' if 'third' in kls else 'half']
         def one(c):
             rest = inner[c.end():]
             bottom = not re.sub(r'<div class="gapfill"></div>|</div>|\s', '', rest)
-            new = _lettered(c.group(1), bottom)
+            new = _lettered(c.group(1), bottom, width)
             if new is None: return c.group(0)
             return ('<div class="gapfill"></div>' + new) if bottom else new
         inner2 = re.sub(r'<p class="choices[^"]*">((?:(?!</p>).)*)</p>', one, inner, flags=re.S)
@@ -1063,7 +1110,7 @@ def build_html(L, youdo=None, extra=None, wedo=None, exits=None, exit_small=Fals
     else: _main(L, blk, rows, G_, youdo, wedo, exits, exit_small)
     pk = L.get('grade') == 'PK4'; pk_css = GRADE_CSS + (PK_CSS if pk else '') + RH.FRAC_CSS + FRAC_SHEET_CSS
     pk_cls = f' class="{"pk " if pk else ""}{"fillg " if G_ in FILL_GRADES else ""}{GRADE_SCALE.get(L.get("grade"), "g4")}"'
-    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{LAYOUT_CSS}{pk_css}</style></head><body{pk_cls}>'
+    return (f'<!doctype html><html><head><meta charset="utf-8"><style>{css}{LAYOUT_CSS}{pk_css}</style>{CS.TAG}</head><body{pk_cls}>'
             f'<template id="headTpl">{head}</template><template id="footTpl">{foot}</template>'
             f'<div id="pages"></div><div id="pool">{"".join(B_)}</div><script>{PAGINATE_JS}</script></body></html>')
 
@@ -1108,7 +1155,8 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
             continue
         c = f'<div data-q="warm-{i}" class="cell wcell"><span class="num">{i + 1}</span>{tag}{_vis(_pull(RH.frac_box(w["q"], w.get("a"))))}</div>'
         c, fits = _answers(gridify(c), G_, 84, .72, True)
-        if _half_too_small(c, G_):                         # Tim, Q2: a whole row only when the picture needs it
+        # PK4 (2-page sheet): warm-ups stay 2 per row, so page 1 keeps the Check with big pictures (Ana, 11 Dec)
+        if L.get('grade') != 'PK4' and _half_too_small(c, G_):   # Tim, Q2: a whole row only when the picture needs it
             c = re.sub(r'class="((?:hasgrid )?)cell\b', r'class="\1cell full', c, count=1)
             c = _answers(gridify(f'<div data-q="warm-{i}" class="cell wcell full"><span class="num">{i + 1}</span>{tag}{_vis(_pull(w["q"]))}</div>'), G_, 176, .72, True)[0]
             wc.append(_num_space(c, G_, avail=176, hmax=48))
@@ -1161,8 +1209,11 @@ def _main(L, blk, rows, G_, youdo=None, wedo=None, exits=None, exit_small=False)
     if FULL_CHK >= 0:
         p0 = L['prereq'][FULL_CHK]; q0 = _vis(_pull(p0['q']))
         top = _num_space(_answers(f'<div data-q="pre-{FULL_CHK}" class="cell third full{" vcell" if 'class="vis"' in q0 else ""}"><span class="num">{CHKN(FULL_CHK)}</span>{q0}</div>', G_, 170, floor=True)[0], G_, avail=172, hmax=22)
-        rest = ''.join(chk(i, p) for i, p in enumerate(L['prereq']) if i != FULL_CHK)
-        checkrows = f'<div class="row checkrow">{top}</div><div class="row checkrow">{rest}</div>'
+        # S15: the checks keep their reading order (5, 6, 7): the checks before the full-row one, its row, then the rest
+        # (it went on top before, so "6" printed above "5" on g5-read-and-write-numbers-to-10000000)
+        pre = ''.join(chk(i, p) for i, p in enumerate(L['prereq']) if i < FULL_CHK)
+        post = ''.join(chk(i, p) for i, p in enumerate(L['prereq']) if i > FULL_CHK)
+        checkrows = ''.join(f'<div class="row checkrow">{r}</div>' for r in (pre, top, post) if r)
     else:
         checkrows = f'<div class="row checkrow">{"".join(chk(i, p) for i, p in enumerate(L["prereq"]))}</div>'
     blk(f'<div class="ican">I can: {ican}</div><div class="bar sec-warmup">Warm-up<span class="hint">{"Do 1. Then try 2." if len(wc) <= 2 else "Do 1 and 2. Then try 3 and 4."}</span></div>'
@@ -1477,6 +1528,8 @@ def annotate_answers(p):
         for key in ('work', 'q'):
             if isinstance(p.get(key), str): p[key] = re.sub(r'(<span class="box(?: sm)?") data-aw="\d+"', r'\1', p[key])
     if not a or '/' in a or re.search(r'\d\s*[a-z]\b(?!\w)', a) and not re.search(r'\d\s*(?:cm|mm|km|kg|g|m|ml|l|h|r|s|a\.m|p\.m)\b', a): return p
+    # a letter for the unknown with no number before it ("x + 5 = 9"): the box holds the expression, not 5 (merge with main, 11 Dec)
+    if re.search(r"(?:^|[=+\-−×÷(]\s*)[a-fi-kn-qt-z](?![A-Za-z.])\s*[+\-−×÷=]", a): return p
     # an open answer ("Any number less than 48"): the number of digits is the student's choice, so no digit spaces
     # (the one exception to DESIGN_RULES 1: the box cannot know how many digits the answer has)
     if re.search(r'\bany (?:number|answer)\b|more than one answer', a + ' ' + str(p.get('prompt') or ''), re.I): return p

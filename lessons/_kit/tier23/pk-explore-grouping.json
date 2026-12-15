@@ -1,0 +1,22 @@
+{
+ "slug": "pk-explore-grouping",
+ "lines": {
+  "71b6994670": "Smaller: count 2 dots first, then 4.",
+  "a2f913ac23": "Point: touch the door, roof and window on the top house first. Then check one copy at a time.",
+  "cdbe126ffd": "Smaller: 1, 2, ?, 4 first. Then 20, 21, ?, 23.",
+  "546643bb69": "Choice of 2: show only the double and one other domino. Ask, same on both sides?",
+  "e84ce17dfa": "Smaller: 1 and 1 on 2 plates first. Ask, equal? Then 3 and 3.",
+  "6564d7f0dc": "Smaller: cover half. Count 4 sheep, then all 8.",
+  "28ee23c013": "Smaller: 4 sheep, 2 in each field first: 2 fields. Then 8 sheep.",
+  "47328cbdc0": "Choice of 2: show 2 and 2, then 3 and 1. Ask, which is equal?",
+  "5b24c241ee": "Smaller: 4 cows in groups of 4 first: 1 field. Then 8 cows.",
+  "f19801a223": "Smaller: 4 chicks in groups of 3 first: 1 group, 1 left over. Then 10.",
+  "b2598c19d6": "Act it out: put 3 real cakes on a plate, then 3 more on the next. Count the plates.",
+  "10f89f0ac2": "Give the first step: make groups of 2 together: 3 groups. Child makes groups of 3 and compares.",
+  "7a58494177": "Fewer: cover 1 loop. Count 2 loops, then show all 3.",
+  "a62c8e0b06": "Fewer: show only 2 fields from each row. Ask, the same in each?",
+  "f3bd6c921b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "da01f10b7e": "Fewer: 4 balls first: 2 loops. Then 6 balls.",
+  "157b0b45b1": "Smaller: 4 apples first: 1 group of 3, 1 left over. Then 7."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-add-fractions-within-1",
+ "scripts": {
+  "232b3f9e22": "*Multiply* is equal groups. / 7 groups of 8. / 5 eights and 2 eights. | 40 + 16 = 56. / 7 × 8 = [56].",
+  "3136f8779d": "A *prime* number has / exactly 2 factors: / 1 and itself. | [17] is prime. / Its only factors are 1 and 17.",
+  "7c1244a1c2": "Same denominator: / the parts are the *same size*. | 5 eighths is [greater] / than 3 eighths.",
+  "3c83d2b751": "4 − 7: I *exchange* / 1 ten for 10 ones. / Then 1 hundred for 10 tens. | 524 − 187 = [337].",
+  "e7f8c99d83": "3 × 2 = 6. / I multiply *top and bottom* by 2. | 1 third = [2] sixths.",
+  "30235c12cf": "Same denominator: / I add the *numerators*. / The denominator stays. | 2 sixths + 1 sixth / = [3] sixths.",
+  "2e3ddb9aa5": "Divide *undoes* multiply. / 5 × 4 = 20. | 20 ÷ 5 = [4].",
+  "41576cadaa": "I add parts / of the *same size*. / 1 third = 2 sixths. | 2 sixths + 1 sixth / = [3] sixths.",
+  "7afbaf965b": "6 is a multiple of 3. / I make the *same denominator*. / 1 third = 2 sixths. | 2 sixths + 1 sixth / = [3 sixths].",
+  "63bf6f4a2d": "12 is a multiple of 4. / I make the *same denominator*. / 3 fourths = 9 twelfths. | 9 twelfths + 1 twelfth / = [10 twelfths].",
+  "e9bcd8624b": "20 is a multiple of 5. / I make the *same denominator*. / 2 fifths = 8 twentieths. | 7 twentieths + 8 twentieths / = [15 twentieths].",
+  "46def8cce3": "8 is a multiple of 4. / I make the *same denominator*. / 1 fourth = 2 eighths. | 2 eighths + 3 eighths / = [5 eighths].",
+  "260593569d": "10 is a multiple of 5. / I make the *same denominator*. / 2 fifths = 4 tenths. | 4 tenths + 3 tenths / = [7 tenths].",
+  "4a1834499b": "9 is a multiple of 3. / I make the *same denominator*. / 1 third = 3 ninths. | 3 ninths + 1 ninth / = [4 ninths].",
+  "227278db2c": "Tiny added the denominators. / I make the *same denominator*. / 1 half = 2 fourths. | 2 fourths + 1 fourth / = [3 fourths], not 2 sixths. / I circle [No].",
+  "c428a6690b": "4 is a multiple of 2. / I make the *same denominator*. / 1 half = 2 fourths. | 2 fourths + 1 fourth / = [3 fourths].",
+  "3b0c783e15": "10 is a multiple of 5. / I make the *same denominator*. / 1 fifth = 2 tenths. | 2 tenths + 2 tenths / = [4 tenths].",
+  "580ca5ee29": "8 is a multiple of 4. / I make the *same denominator*. / 1 fourth = 2 eighths. | 3 eighths + 2 eighths / = [5 eighths].",
+  "bacbef9698": "1 third = 4 twelfths. / The denominator stays 12. / I find the *missing numerator*. | 4 + [7] = 11. / The missing numerator is [7].",
+  "54d679667a": "8 is a multiple of 4. / I make the *same denominator*. / 1 fourth = 2 eighths. | 2 eighths + 1 eighth / = [3 eighths].",
+  "80edf1aaab": "9 is a multiple of 3. / I make the *same denominator*. / 2 thirds = 6 ninths. | 6 ninths + 2 ninths / = [8 ninths].",
+  "8059907b05": "6 is a multiple of 3. / I make the *same denominator*. / 2 thirds = 4 sixths. | 4 sixths + 1 sixth / = [5 sixths].",
+  "ca4ea1e7b9": "6 is a multiple of 2. / I make the *same denominator*. / 1 half = 3 sixths. | 1 sixth + 3 sixths / = [4 sixths].",
+  "c5216d86c7": "8 is a multiple of 4. / I make the *same denominator*. / 1 fourth = 2 eighths. | 2 eighths + 5 eighths / = [7] eighths. / The jug has [7 eighths] liter.",
+  "4a6add0cdc": "2 fifths = 4 tenths. / *5 tenths* is the same / as 1 half. | 4 tenths + 1 tenth / = [5] tenths = [1 half]. / Mo is right. I circle [Yes]."
+ }
+}

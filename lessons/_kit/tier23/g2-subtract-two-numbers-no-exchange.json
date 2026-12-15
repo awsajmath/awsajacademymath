@@ -1,0 +1,29 @@
+{
+ "slug": "g2-subtract-two-numbers-no-exchange",
+ "lines": {
+  "6e36e1b72e": "Smaller: 5 − 1 first. Then 9 − 4.",
+  "59a5277536": "Give the first step: the ones, 1 + 6 = 7, are done. Student adds the tens.",
+  "fcad82376b": "Fewer: count the two 25s only (50). Then add the 10 and the 1.",
+  "a1ff237965": "Choice of 2: show 36 and 306. Ask, which has 3 hundreds?",
+  "6cfb29356a": "Smaller: 69 has how many tens? Then 769.",
+  "0c52d06a46": "Smaller: 4 − 2 first. Then 8 − 4.",
+  "062fc24b1e": "Give the first step: the ones, 9 − 4 = 5, are done. Student subtracts the tens.",
+  "23ac41b50f": "Act it out: make 438 with blocks, then take 325 away from it. Ask, did we make 325?",
+  "e472e4af29": "Give the first step: the ones, 8 − 5 = 3, are done. Student does the tens and hundreds.",
+  "099711dd4d": "Smaller: 52 − 40 first. Then 652 − 340.",
+  "af8f5a6ab4": "Give the first step: the ones, 6 − 3 = 3, are done. Student does the tens and hundreds.",
+  "6070c5da80": "Prerequisite first: write 52 under 476, ones under ones. Then subtract.",
+  "1e6120de15": "Fewer: find the ones digit only. Ask, 8 take away what is 5?",
+  "e7eeaf1a50": "Give the first step: the ones, 5 − 2 = 3, are done. Student does the tens and hundreds.",
+  "93d4f9691b": "Give the first step: the ones, 4 − 1 = 3, are done. Student does the tens and hundreds.",
+  "b5ee17d626": "Prerequisite first: write 36 under 849, ones under ones. Then subtract.",
+  "0333742f31": "Give the first step: the ones digit 4 is written. Student finds the tens digit.",
+  "e474358645": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e87ceee88b": "Fewer: do 58 − 23 only. Then 697 − 254.",
+  "485ef89372": "Give the first step: the ones, 5 − 5 = 0, are done. Student does the tens and hundreds.",
+  "1910401868": "Fewer: show only 685 − 432 and 571 − 238. Check the ones only.",
+  "1899878000": "Give the first step: the ones, 6 − 4 = 2, are done. Student does the tens and hundreds.",
+  "0106ef00f6": "Fewer: do the first step only, 486 − 125. Then the second.",
+  "afd210ade3": "Point: point to each pair, 9 and 6, 7 and 3, 5 and 2. Ask, is the top greater?"
+ }
+}

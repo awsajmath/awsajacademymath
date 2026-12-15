@@ -1,0 +1,32 @@
+{
+ "slug": "g2-partition-numbers-to-100",
+ "lines": {
+  "9c59c43f84": "Prerequisite first: 6 + 1 = 7. Then say it as tens: 6 tens + 1 ten = 7 tens.",
+  "a51438e6f4": "Give the split: 7 is 5 and 2 is written. Student does 15 − 5, then 10 − 2.",
+  "83b9ce06eb": "Prerequisite first: 10 + 10 = 20. Then add 5.",
+  "6c1f64d948": "Pattern first: say 3 tens, 4 tens, 5 tens. Then the next ten.",
+  "dca29be6ad": "Smaller: 27 first (2 tens). Then 47.",
+  "818488e08a": "Smaller: whole 10, part 5 first (5). Then whole 20, part 5.",
+  "2b5923a2ec": "Smaller: 3 tens first (10, 20, 30). Then count on to 6 tens.",
+  "51176412a4": "Smaller: partition 23 first (20 and 3). Then 53.",
+  "fb92855b0b": "Smaller: partition 12 first (10 and 2). Then 32.",
+  "6a142de462": "Prerequisite first: 1 ten is 10 ones. Then 3 ones + 10 ones = 13 ones.",
+  "ad6f164342": "Give the first step: 50 is written. Student counts the 7 ones.",
+  "63a93f3e80": "Smaller: partition 25 first (20 and 5). Then 65.",
+  "4da9a76bc1": "Fewer: write only 70 + 8 = 78 first. Then turn it round: 78 = 70 + 8.",
+  "c7bfcf01ed": "Prerequisite first: 1 ten and 4 ones is 14. Then 34 = 20 + 14.",
+  "7a6c84bd7a": "Prerequisite first: say 43 is 4 tens and 3 ones. Ask, what is 4 tens worth?",
+  "7c46a790df": "Smaller: partition 16 first (10 and 6). Then 46.",
+  "9627aee87e": "Smaller: partition 22 first (20 and 2). Then 72.",
+  "c080218ff4": "Smaller: partition 19 first (10 and 9). Then 39.",
+  "d09af7d37c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "14f6a951b9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9ded04feb1": "Smaller: whole 21, part 20 first (1). Then 91.",
+  "91ba52b8be": "Prerequisite first: say 7 tens and 4 ones. Then 70 + 4.",
+  "e46c996d04": "Choice of 2: show only a) 5 + 8 and b) 50 + 8. Ask, what is the 5 worth?",
+  "84cfc052fc": "Fewer: do 62 = 50 + ? only. Exchange 1 ten for 10 ones first.",
+  "2f7a87bfee": "Fewer: do 45 = 40 + ? and 45 = 30 + ? only. Ask, what changed?",
+  "63885ade40": "Prerequisite first: 16 ones is 1 ten and 6 ones. Then add the other ten.",
+  "31194d81d0": "Fewer: do 30 + 15 only first. Then 20 + 15."
+ }
+}

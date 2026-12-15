@@ -61,7 +61,7 @@ L = dict(
         dict(prompt="Measure your book in cm. Find the difference.", wide=True,
              work=fr(f"Length {BOX} cm") + fr(f"Width {BOX} cm") + fr(f"Difference {BOX} cm"),
              a="Answers vary. Example: length 28 cm, width 21 cm, difference 7 cm",
-             notes="Line the ruler up at 0. Measure the long side, then the short side. Difference: subtract the shorter from the longer."),
+             notes="Line the ruler up at 0. Measure the long side, then the short side. Compare: take the shorter from the longer."),
     ],
     youdo=[
         dict(stars=1, prompt="Circle the longer length.", work=big("5 m or 50 cm") + choices(["5 m", "50 cm"]), a="5 m (500 cm)"),
@@ -168,7 +168,7 @@ finish(L, {
           tools=[CV("cm-mm", [39])]),
         N("In this problem we measure a desk and find the difference.", "Two real lengths in cm; the difference is longer minus shorter.",
           ["1. Measure the length.", "2. Measure the width.", "3. Length − width."], "Frame: “The length is ___ cm. The width is ___ cm.”",
-          "Use a meter stick for long sides.", "Adding. Response: “Difference means subtract.”", tell="“Start at 0. Write cm.”", tools=[RU],
+          "Use a meter stick for long sides.", "Adding. Response: “Compare: the gap is the difference.”", tell="“Start at 0. Write cm.”", tools=[RU],
           reveals="Measures two lengths and subtracts (assessment format)."),
         N("In this problem we decide if Huda is right and explain.", "Huda compared 9 and 85 in different units. 9 cm = 90 mm, and 90 &gt; 85, so 9 cm is longer.",
           ["1. 9 cm = 90 mm.", "2. 90 &gt; 85.", "3. Circle 9 cm is longer. Explain."], "Frame: “9 cm is longer because ___.”",

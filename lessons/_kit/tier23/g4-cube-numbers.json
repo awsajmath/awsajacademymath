@@ -1,0 +1,31 @@
+{
+ "slug": "g4-cube-numbers",
+ "lines": {
+  "53cdd28dd6": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
+  "e56da1f199": "Smaller: 3 squared first (3 rows of 3 = 9). Then 6 squared.",
+  "2fd0412fb3": "Smaller: 76 + 15 first (one exchange). Then 476 + 315.",
+  "1934ac9484": "Act it out: share 8 counters into 4 cups first. Then 20.",
+  "fae4c61b4f": "Act it out: share 8 counters into 4 cups first. Then 20.",
+  "11c7ce5f97": "Prerequisite first: 2 squared = 2 rows of 2 = 4. Then 3 squared.",
+  "6f6e28d4bb": "Give the fact: 5 × 6 = 30 is written. Student adds 1 more 6.",
+  "0074a223e8": "Give the split: 10 × 4 = 40 is written. Student finds 6 × 4 and adds.",
+  "487ffa8466": "Act it out: build a flat 2 by 2 square with cubes. Then stack a 2nd layer on top and count.",
+  "e4e14e2f60": "Act it out: try to make a cube with 6 cubes, then with 8. Ask, which works?",
+  "477060cc67": "Give the first step: 1 layer = 16 is written. Student multiplies by 4 layers.",
+  "4ebcb06629": "Give the first step: 8 × 8 = 64 is written. Student finds 64 × 8.",
+  "c367a438e2": "Prerequisite first: 3 × 3 = 9 alone. Then 9 × 3.",
+  "90558f2006": "Choice of 2: is 5 cubed 5 × 3 or 5 × 5 × 5? Then find 5 × 5 first.",
+  "783f8abd0f": "Choice of 2: show only a) 2 × 3 and c) 2 × 2 × 2. Count the 2s.",
+  "16ac851e55": "Give the first step: 3 squared = 9 is written. Student finds 2 cubed, then compares.",
+  "cdb0458077": "Give the first step: 1 layer = 9 cubes is written. Student counts the 3 layers.",
+  "b4239c5054": "Choice of 2: is 1 cubed 1 or 3? Hold up 1 cube.",
+  "c4f0f5b188": "Give the first step: 5 × 5 = 25 is written. Student counts in 25s 5 times.",
+  "1d35c4252d": "Give the first step: 6 × 6 = 36 is written. Student finds 36 × 6.",
+  "632e26c9ed": "Prerequisite first: list 1, 8, 27 (1 cubed, 2 cubed, 3 cubed). Then circle.",
+  "bad0c142c3": "Act it out: build 3 × 3 × 3 with cubes, layer by layer. Count 9, 18, 27.",
+  "5c9a52f11b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e150f86247": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9919495442": "Give the first step: 1 layer = 25 cubes is written. Student multiplies by 5 layers.",
+  "4bad8755e3": "Choice of 2: is it 10 or 100? Check 10 × 10 × 10."
+ }
+}

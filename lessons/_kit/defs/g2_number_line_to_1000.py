@@ -114,7 +114,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count in 100s.", steps=["200, 300 ...", "Add 100: 400."], tools=[NLT(0, 1000, 100, labels="all")],
         point="Count in 100s.", say="“What comes after 300?”", ell="Choral count in 100s.", tier2="Use flats: add one each time.", watch="Writing 301. Response: “Count in 100s, not 1s.”"),
     _gd(intro="In this problem we count in 50s.", steps=["50, 100 ...", "Add 50: 150."], tools=[NLT(0, 300, 50, labels="all")],
-        point="Count in 50s.", say="“50 more than 100?”", ell="Choral count in 50s.", tier2="Count 50 dh coins: 50, 100, 150.", watch="Writing 200. Response: “50 more, not 100 more.”"),
+        point="Count in 50s.", say="“50 more than 100?”", ell="Choral count in 50s.", tier2="Count QR 50 notes: 50, 100, 150.", watch="Writing 200. Response: “50 more, not 100 more.”"),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this part we learn 3 words: number line, interval and halfway.",
                        point="Each interval is the same size. Start to end is shared equally into the intervals, so 1,000 in 10 intervals makes 100 each.",
@@ -132,7 +132,7 @@ for p, g in zip(L["ido"], [
     _gd(intro="In this problem the line is 0 to 500.", steps=["Start 0. End 500.", "10 intervals.", "Each interval is 50.", "Count in 50s: 150, 350."],
         tools=[NLT(0, 500, 50, labels=[0, 500], marks=[{"at": 150, "show": "?"}, {"at": 350, "show": "?"}])],
         point="Not every line counts in 100s.", say="“Does it count in 100s? How do you know?”", student="“The number line is counting up in 50s.”",
-        ell="Forced choice: “100s or 50s?”", tier2="Count 50 dh coins along the marks.", watch="Writing 300 and 700 (100s). Response: “The end is 500. Read both ends.”"),
+        ell="Forced choice: “100s or 50s?”", tier2="Count QR 50 notes along the marks.", watch="Writing 300 and 700 (100s). Response: “The end is 500. Read both ends.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem the line is 200 to 300.", steps=["10 intervals.", "Each interval is 10.", "Count in 10s: 240, 270."], tools=[NLT(200, 300, 10, labels=[200, 300], marks=[{"at": 240, "show": "?"}, {"at": 270, "show": "?"}])],
@@ -190,7 +190,7 @@ def _int(a, b, n):
 
 def _miss(a, b, step, vals):
     v = " and ".join(str(x) for x in vals)
-    return S([f"Put a counter on {a}. Hop along the marks in {step}s.", f"Say each number. Stop at {v}."],
+    return S([f"Put a counter on {a}. Jump along the marks in {step}s.", f"Say each number. Stop at {v}."],
              [f"Draw the line {a} to {b}. Write the {step}s under the marks.", f"Circle {v}."], f"“Each jump is {step}.”",
              [NL(a, b, step, labels=[a, b], marks=[{"at": x, "show": "?"} for x in vals]), PV(vals[0])])
 
@@ -208,11 +208,11 @@ def _arrow(a, b, step, v):
 
 sup(L, {
     "prereq": [
-        S(["Put a counter on 0. Hop in 10s to the arrow: 70."], ["Draw 0 to 100 in 10s. Write the 10s under the marks."], "“Each jump is 10.”",
+        S(["Put a counter on 0. Jump in 10s to the arrow: 70."], ["Draw 0 to 100 in 10s. Write the 10s under the marks."], "“Each jump is 10.”",
           [NL(0, 100, 10, labels=[0, 50, 100], marks=[{"at": 70, "show": "?"}]), BUN(70)]),
         S(["Lay out hundred flats one at a time: 100, 200, 300, 400."], ["Draw jumps of 100 on a line from 0 to 1,000."], "“Count in 100s.”",
           [NL(0, 1000, 100), PV(400)]),
-        S(["Lay out 50 dh coins: 50, 100, 150."], ["Draw jumps of 50 on a line from 0."], "“Each jump is 50.”", [NL(0, 300, 50), PV(150)]),
+        S(["Lay out QR 50 notes: 50, 100, 150."], ["Draw jumps of 50 on a line from 0."], "“Each jump is 50.”", [NL(0, 300, 50), PV(150)]),
     ],
     "ido": [_miss(0, 1000, 100, [400, 700]), _half(600, 700), _miss(0, 500, 50, [150, 350])],
     "wedo": [_miss(200, 300, 10, [240, 270]), _arrow(0, 1000, 100, 600), _half(500, 900),
@@ -220,7 +220,7 @@ sup(L, {
                "“Each jump is 1.”", [NL(210, 220, 1, labels="ends", marks=[{"at": 214, "show": "?"}]), PV(214)])],
     "youdo": [_miss(0, 1000, 100, [200, 500, 800]), _half(300, 400), _int(400, 500, 10), _miss(100, 200, 10, [130, 180]),
               _arrow(400, 500, 10, 480), _int(0, 200, 10),
-              S(["Count the gaps from 0 to 1,000: 20.", "1,000 ÷ 20 is 50, not 100.", "Hop in 50s to check."], ["Draw 0 to 1,000 with 20 gaps.", "Jump in 50s: 50, 100, 150 ..."],
+              S(["Count the gaps from 0 to 1,000: 20.", "1,000 ÷ 20 is 50, not 100.", "Jump in 50s to check."], ["Draw 0 to 1,000 with 20 gaps.", "Jump in 50s: 50, 100, 150 ..."],
                 "“Count the gaps. Each gap is 50.”", [NL(0, 1000, 50, labels=[0, 1000]), NL(0, 1000, 100)]),
               S(["Put a counter on 450.", "Jump back 100: 350."], ["Draw 0 to 1,000 in 50s. Mark 450. Jump back 2 marks to 350."], "“100 less: the hundreds go down by 1.”",
                 [NL(0, 1000, 50, labels=[0, 500, 1000], marks=[450, 350], jumps=[[450, 350, "−100"]]), PV(350)])],
@@ -232,9 +232,9 @@ warm(L, [
       "4 × 5 is 4 equal groups of 5.", "Frame: “4 groups of 5 is ___.”", "Hold up 4 hands. Count the fingers in 5s.",
       "Writing 9 (4 + 5). Response: “× means groups. Count in 5s.”", [EQ(4, 5), ARR(4, 5)],
       S(["Make 4 groups of 5 counters.", "Count in 5s: 5, 10, 15, 20."], ["Draw 4 rows of 5 dots."], "“4 fives is 20.”", [ARR(4, 5)])),
-    W("In this box we double 7.", ["Double means 2 lots of the same.", "7 + 7.", "Write 14."],
+    W("In this box we double 7.", ["Double means 2 groups of the same.", "7 + 7.", "Write 14."],
       "Double 7 is 7 + 7 = 14.", "Frame: “Double 7 is ___.”", "Show 7 fingers, then 7 more.",
-      "Writing 9 (7 + 2). Response: “Double is 2 lots of 7.”", [TF(7, 7)],
+      "Writing 9 (7 + 2). Response: “Double is 2 groups of 7.”", [TF(7, 7)],
       S(["Put 7 counters in each ten frame.", "Move 3 to fill the first frame: 10 and 4."], ["Draw 2 ten frames with 7 dots each. Count: 14."],
         "“7 and 7 is 14.”", [TF(7, 7)])),
     W("In this box we find 3 rows of 4.", ["Count one row: 4.", "There are 3 rows.", "4, 8, 12. Write 12."],

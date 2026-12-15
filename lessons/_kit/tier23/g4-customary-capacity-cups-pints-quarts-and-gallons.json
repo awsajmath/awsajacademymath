@@ -1,0 +1,30 @@
+{
+ "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
+ "lines": {
+  "1f72932f85": "Give the first step: 5 × 7 = 35 is written. Student adds 2 more sevens.",
+  "28c501c2aa": "Choice of 2: show only a ray and a line. Ask, which has 1 end point?",
+  "bb62863a69": "Prerequisite first: 305 − 8, exchanging through the zero. Then 605 − 238.",
+  "f761b703c9": "Prerequisite first: write 0.6 as 0.60. Then compare 60 hundredths and 45 hundredths.",
+  "9a7e138821": "Smaller: 2 × 5 first, then 4 × 5. Count in 5s.",
+  "5b5eb469eb": "Choice of 2: 1 hour = 60 minutes or 100 minutes?",
+  "c3dace449c": "Choice of 2: show only the gallon and the cup. Ask, which holds more?",
+  "62e90ec734": "Say it first: 1 gallon = 4 quarts, 1 quart = 2 pints, 1 pint = 2 cups. Then the rule.",
+  "fd8ba77142": "Act it out: pour 4 quarts into 1 gallon jug, counting each quart aloud.",
+  "7a76d273af": "Pattern first: count in 4s: 4, 8, 12, 16. Then match each to 1, 2, 3, 4 gallons.",
+  "57881554d5": "Smaller: 1 quart = 2 pints first, then 2 quarts. Then 3 quarts.",
+  "f90e289cb4": "Act it out: pour 1 pint into 2 cups, counting each cup aloud.",
+  "0f062b056a": "Pattern first: count in 2s: 2, 4, 6, 8, 10. Then match each to the pints.",
+  "69c307b257": "Smaller: 1 gallon = 4 quarts first. Then 2 gallons: 4 + 4.",
+  "5aab6c644a": "Prerequisite first: 1 quart = 2 pints. Then 3 quarts. Then say yes or no to Tiny.",
+  "bce6c808e5": "Choice of 2: 1 quart = 2 pints or 4 pints?",
+  "36d13bf3d9": "Smaller: 2 pints to cups first (2 × 2), then 4 pints.",
+  "c531e94bc3": "Give the fact: 1 quart = 2 pints is written. Student fills 2 quarts, then 4 quarts.",
+  "0ebb3d0678": "Smaller: 2 gallons to quarts first (2 × 4), then 5 gallons.",
+  "49d644522c": "Give the first step: 1 quart = 2 pints is written. Student changes 2 pints to cups.",
+  "af4ec1ba35": "Give the first step: 1 gallon = 4 quarts is written. Student changes 4 quarts to pints.",
+  "0cf0a13a89": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "daa974e045": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1501e70abe": "Give the first step: 3 quarts = 6 pints is written. Student compares 6 pints and 10 pints.",
+  "66f7762dda": "Give the first step: 3 quarts = 6 pints is written. Student does 6 − 2."
+ }
+}

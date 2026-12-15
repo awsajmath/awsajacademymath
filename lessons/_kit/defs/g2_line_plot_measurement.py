@@ -191,7 +191,7 @@ finish(L, {
              tier2="Tick each row.", watch="Skipping Fatima. Response: “Tick each row after the X.”", tools=[D(4, 8, [5, 6, 7])]),
         dict(intro="Compare two stacks.", point="Each X is one pencil. 7 has 3, 5 has 1. The difference is 3 − 1 = 2 more.",
              steps=["1. Count above 7: 3.", "2. Count above 5: 1.", "3. Subtract: 3 − 1."],
-             tell="“How many more means the difference.”", ell="Frame: “___ more pencils are 7 inches.”",
+             tell="“Compare: find the gap.”", ell="Frame: “___ more pencils are 7 inches.”",
              tier2="Line up counters for each stack.", watch="Writing 3. Response: “More than the 5s: subtract.”",
              reveals="Compares data on a line plot."),
         dict(intro="Count the objects longer than 5 inches.", point="Count the Xs above 6, 7 and 8: 4.",
@@ -240,7 +240,7 @@ sup(L, {
     "prereq": [
         S(["Find the pencil row in the table.", "Read across: 6 inches."], ["Point to pencil. Slide your finger right: 6."], "“Find the row. Read across.”",
           [TABLE(["Length (in)"], ["pencil", "crayon"], [[6], [3]], corner="Object"), RUL(6, unit="in", length=8, obj="pencil")]),
-        S(["Put a counter on 2. Hop along the marks: 3, 4, 5."], ["Draw 2 to 7. Write the number at each mark."], "“Count on from the first number.”", [NL(2, 7, 1, marks=[5])]),
+        S(["Put a counter on 2. Jump along the marks: 3, 4, 5."], ["Draw 2 to 7. Write the number at each mark."], "“Count on from the first number.”", [NL(2, 7, 1, marks=[5])]),
         S(["Write the 5 numbers on cards: 4, 6, 4, 5, 4.", "Pick out the 4s: 3 cards."], ["Tick each 4 in the list. Count the ticks: 3."], "“Touch each 4 and count.”",
           [LPLOT(3, 7, [4, 6, 4, 5, 4])]),
     ],

@@ -1,0 +1,30 @@
+{
+ "slug": "g3-area-as-multiplication",
+ "scripts": {
+  "02cac9b7e4": "*Divide* is sharing equally. / Divide undoes multiply. | 4 × [12] = 48, / so 48 ÷ 4 = [12].",
+  "4d0e6c9780": "30 is *3 tens*. | 4 × 3 tens = [12] tens. / So 4 × 30 = [120].",
+  "de177864be": "The bar has / 4 *equal parts*. | [3] parts are shaded. / That is [3 fourths].",
+  "be8e8d4e50": "2 − 7? Not enough ones. / I *exchange* 1 ten / for 10 ones. | 12 − 7 = [5]. / 4 − 2 = [2] tens. / So 52 − 27 = [25].",
+  "2337e5d0d3": "4 × 6 is / 4 *groups* of 6. | 6, 12, 18, [24]. / 4 × 6 = [24].",
+  "1ea6d75a4d": "*Area* is the squares inside. / I count each square once. | There are [6] squares.",
+  "f17e189b64": "3 rows of 5 / is 3 *groups* of 5. | 3 × 5 = [15].",
+  "d4f6f09eac": "*Area* is / rows × squares in each row. | 3 rows of 5. / 3 × 5 = [15] square cm.",
+  "9a36a5cd1c": "3 *rows* of 5 squares. / Rows × squares in a row. | 3 × 5 = [15] / square units.",
+  "2fd1083538": "The *side lengths* / tell the rows. / 4 rows of 6 squares. | 4 × 6 = [24] / square cm.",
+  "a8e05d508c": "No squares are drawn. / The *sides* tell me / 3 rows of 7. | 3 × 7 = [21] / square m.",
+  "92cc6f73ec": "5 *rows* of 4 squares. | 5 × 4 = [20] / square units.",
+  "c05a996e30": "No grid. / The *sides* tell me / 2 rows of 8. | 2 × 8 = [16] / square cm.",
+  "50348def03": "3 + 6 counts *sides* only. / Area is 3 rows of 6. | 3 × 6 = [18] square units. / I circle [No].",
+  "396431650f": "The rug is 4 *rows* / of 5 square meters. | 4 × 5 = [20] / square m.",
+  "e0da2618bb": "2 *rows* of 5 squares. | 2 × 5 = [10] / square units.",
+  "6f880d1ecf": "The *sides* tell me / 3 rows of 4. | 3 × 4 = [12] / square cm.",
+  "2af865d2ba": "No squares. / The *sides* tell me / 2 rows of 7. | 2 × 7 = [14] / square cm.",
+  "f3727bc614": "Different rows can make / the *same area*. / C is 3 × 5 = 15. | 3 × 4 = [12]. / 2 × 6 = [12]. / I circle [A and B].",
+  "712a3264b1": "5 *rows* of 6 squares. | 5 × 6 = [30] / square units.",
+  "02436f5fd3": "No picture. / The *sides* tell me / 9 rows of 8. | 9 × 8 = [72] / square feet.",
+  "e6b922bb15": "A *square* is / the same each way. / 4 rows of 4. | 4 × 4 = [16] / square units.",
+  "a25b4248e5": "The garden is 5 *rows* / of 7 square meters. | 5 × 7 = [35] / square m.",
+  "179b40c752": "*Divide* undoes multiply. / 3 rows of what / make 24? | 3 × [8] = 24. / 24 ÷ 3 = [8]. / The side is [8] cm.",
+  "1a9373fa13": "Each tile is / 1 *square meter*. / 6 rows of 9 tiles. | 6 × 9 = [54]. / [54] tiles cover the floor."
+ }
+}

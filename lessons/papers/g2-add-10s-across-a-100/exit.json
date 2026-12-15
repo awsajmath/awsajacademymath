@@ -35,12 +35,12 @@
    "answer_full": "+30 to 406 · +20 to 426 · 426",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 156\" width=\"600\" height=\"156\"><line x1=\"18\" y1=\"98\" x2=\"582\" y2=\"98\" stroke=\"#222\" stroke-width=\"3\"/><line x1=\"40.0\" y1=\"86\" x2=\"40.0\" y2=\"110\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"40.0\" y=\"140\" font-family=\"Andika, sans-serif\" font-size=\"23\" text-anchor=\"middle\">376</text><line x1=\"352.0\" y1=\"86\" x2=\"352.0\" y2=\"110\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"325.0\" y=\"116\" width=\"54\" height=\"34\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><line x1=\"560.0\" y1=\"86\" x2=\"560.0\" y2=\"110\" stroke=\"#222\" stroke-width=\"2.6\"/><rect x=\"533.0\" y=\"116\" width=\"54\" height=\"34\" rx=\"5\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><path d=\"M40.0,93 Q196.0,-11.0 352.0,93\" fill=\"none\" stroke=\"#2e8b3a\" stroke-width=\"3\"/><polygon points=\"352.0,93.0 337.3,91.6 345.1,80.0\" fill=\"#2e8b3a\" stroke=\"#2e8b3a\" stroke-width=\"1\" stroke-linejoin=\"round\"/><rect x=\"170.0\" y=\"9.0\" width=\"52\" height=\"30\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/><path d=\"M352.0,93 Q456.0,-11.0 560.0,93\" fill=\"none\" stroke=\"#2e8b3a\" stroke-width=\"3\"/><polygon points=\"560.0,93.0 545.9,88.8 555.8,78.9\" fill=\"#2e8b3a\" stroke=\"#2e8b3a\" stroke-width=\"1\" stroke-linejoin=\"round\"/><rect x=\"430.0\" y=\"9.0\" width=\"52\" height=\"30\" rx=\"4\" fill=\"white\" stroke=\"#555\" stroke-width=\"1.8\"/></svg>",
    "work": "<div class=\"vis\"></div>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we jump past 400 to work out 376 + 50.",
     "ell": "Read it aloud. Frame: “I add ___ to get to ___.”",
     "tier2": "Allow base 10 or a 10s track."
-   },
-   "inline_answer": true
+   }
   },
   {
    "id": "G2_Add_10s_across_a_100-exit-2",

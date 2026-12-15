@@ -1,0 +1,29 @@
+{
+ "slug": "g5-metric-measures",
+ "lines": {
+  "5b9e46a64c": "Give the fact: 8 × 10 = 80 is written. Student takes away one 8.",
+  "76cf6e8bc1": "Smaller: 1 half of 4 first, then 1 half of 8.",
+  "3694a6cfad": "Smaller: 4,500 ÷ 10 = 450 first (1 place). Then ÷ 100 (2 places).",
+  "c9202e80ee": "Give the split: 34 × 20 and 34 × 6 are written. Student does 34 × 6 first.",
+  "6de6b40d5a": "Choice of 2: cm or kg only. Ask, which tells how heavy?",
+  "4b56d82ed1": "Say it first: 1 km is 1,000 m. Then ask, which is longer, 1 step or 1,000 steps?",
+  "03577382f5": "Smaller: a bar from 0 to 3 first. Point to 0, then read the end.",
+  "fd715999ea": "Fewer: sort only the length units first (mm, cm, m, km). Then mass, then capacity.",
+  "a2a44412b5": "Fewer: sort only the length units first. Ask for each card, does it tell how long?",
+  "e66a8c8b8d": "Choice of 2: apple or car only, with g or t. Ask, which is very heavy?",
+  "21d325418b": "Choice of 2: a glass or a big bottle. Ask, which holds 1 liter? Then the glass.",
+  "48e38d2870": "Choice of 2: show only 2 cm and 2 m. Ask, is a door longer than a finger?",
+  "f12f9eab02": "Choice of 2: cm or km for the desk. Ask, which is a long walk?",
+  "5051121c80": "Act it out: fill a glass to the top, then pour out half. Ask, which amount is the most it holds?",
+  "2761b71e3a": "Choice of 2: cm or kg first. Ask, which tells how long? Then the rest.",
+  "3dafa3e0b7": "Choice of 2: cm or km only. Ask, is a pencil short or a long walk?",
+  "a0c5b7b2aa": "Pair it: a spoon (mL), then a bucket. Choice of 2: mL or L.",
+  "478cb93a58": "Choice of 2: 150 g or 150 kg only. Ask, can you lift 150 kg?",
+  "846909303a": "Prerequisite first: 1 km is 1,000 m, a long walk. Then ask, is a field that long?",
+  "fe8b67b35a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e9f9d2834b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3dd0338494": "Fewer: do the door only. Choice of 2: about 2 m or 2 km?",
+  "f93d73a017": "Fewer: do the road and the bath only. Ask first, length or capacity?",
+  "a42b358010": "Prerequisite first: 1 g is a paper clip, 1 t is a car. Then ask, which unit fits a car?"
+ }
+}

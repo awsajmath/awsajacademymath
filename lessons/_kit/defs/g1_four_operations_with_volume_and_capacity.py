@@ -42,16 +42,16 @@ L = dict(
         vocab=[("volume", "how much liquid is in a container"), ("total", "all of it added together"),
                ("difference", "how much more one has than the other")],
         svg=bk([40, 25], label_every=20, h=220, w=130),
-        rule="Read each scale first. Total: add. Difference: subtract. Equal groups: multiply. Share equally: divide.",
+        rule="Read each scale first. Put together: add. Difference: subtract. Equal groups: multiply. Share equally: divide.",
         stem="To find the total volume, I add the volumes. The difference is ___ mL.",
     ),
     ido=[
         dict(prompt="Find the total volume of water.", svg=bk([40, 25], label_every=20, h=220, w=130),
              work=fr("40 mL + 25 mL = {B} mL"), a="65 mL",
-             notes="A has 40 mL. B has 25 mL. Total means add: 4 tens and 2 tens are 6 tens, and 5 ones: 65 mL."),
+             notes="A has 40 mL. B has 25 mL. Put together: add. 4 tens and 2 tens are 6 tens, and 5 ones: 65 mL."),
         dict(prompt="How much more water is in A than in B?", svg=bk([40, 25], label_every=20, h=220, w=130),
              work=fr("40 mL − 25 mL = {B} mL"), a="15 mL",
-             notes="How much more means the difference: subtract. 40 − 25 = 15. Or count up from 25 to 40: 15 mL."),
+             notes="Compare: find the gap, subtract. 40 − 25 = 15. Or count up from 25 to 40: 15 mL."),
         dict(prompt="Sam pours 3 bottles of water into a bucket. Each bottle has 2&nbsp;L. Find the total volume.", svg=bottles(3, "2 L"),
              work=fr("3 × 2 L = {B} L"), a="6 L",
              notes="3 equal groups of 2 L: we multiply. 2, 4, 6. 3 × 2 = 6 L."),
@@ -106,7 +106,7 @@ L["guide"] = guide(
     words=["“Read the scale first. What is each line worth?”", "“Are we finding the total, the difference, or how much each?”",
            "“Which operation? Why that one?”", "“Say the number and the unit.”"],
     routine="Read the scale, say the amount, choose + − × or ÷, solve, say the answer with the unit.",
-    route=["Read 2 beakers in 10s.", "Total: add with base 10 (40 + 25).", "Difference: subtract or count up (40 − 25).",
+    route=["Read 2 beakers in 10s.", "Put together: add with base 10 (40 + 25).", "Difference: subtract or count up (40 − 25).",
            "Equal bottles: multiply (3 × 2 L).", "2 steps: add, then subtract (70 + 15 − 50).", "Share equally: divide (30 ÷ 2)."],
     ido_watch=["<b>Reads every line as 1:</b> “Count the lines in 10s: 10, 20, 30, 40.”", "<b>Adds for “how much more”:</b> “How much more means the difference. Subtract.”"],
     talk="Partner A reads the scale. Partner B says the operation and why. Together they solve and say the unit.",
@@ -137,12 +137,12 @@ attach(L, {
           "Frame: “Half of 30 is ___.”", "Share 30 counters into 2 groups.", "Writing 10. Response: “Check: 10 + 10 is 20, not 30.”", tools=[CT(30)]),
     ],
     "ido": [
-        N("In this problem we find the total.", "Total means add. 40 + 25: 4 tens + 2 tens = 6 tens, and 5 ones: 65 mL.",
-          ["Read A: 40 mL. Read B: 25 mL.", "Total means add.", "40 + 25 = 65 mL."], "Frame: “To find the total volume, I add the volumes.”",
+        N("In this problem we find the total.", "Put together: add. 40 + 25: 4 tens + 2 tens = 6 tens, and 5 ones: 65 mL.",
+          ["Read A: 40 mL. Read B: 25 mL.", "Put together: add.", "40 + 25 = 65 mL."], "Frame: “To find the total volume, I add the volumes.”",
           "Base 10 for each beaker, then push them together.", "Writing 65 with no unit. Response: “Say the unit: mL.”",
           say="“Read the scale first. What is each line worth?”", tools=[JUG(65)]),
         N("In this problem we find the difference.", "How much more means compare: 40 − 25 = 15. Count up from 25 to 40: 5 to 30, 10 to 40: 15 mL.",
-          ["Read both beakers.", "How much more: subtract.", "40 − 25 = 15 mL."], "Frame: “The difference is ___ mL.”",
+          ["Read both beakers.", "Compare: find the gap, subtract.", "40 − 25 = 15 mL."], "Frame: “The difference is ___ mL.”",
           "Hold the beakers side by side; count up from 25 to 40.", "Adding (65). Response: “How much more means the difference.”",
           tools=[BAR(40, [25, "?"])]),
         N("In this problem we multiply.", "3 bottles, 2 L in each: 3 equal groups of 2. 2, 4, 6: 6 L.",
@@ -151,7 +151,7 @@ attach(L, {
     ],
     "wedo": [
         N("In this problem we find the total.", "60 + 30: 6 tens + 3 tens = 9 tens: 90 mL.", ["Read A: 60 mL.", "Read B: 30 mL.", "Add: 90 mL."],
-          "Frame: “The total is ___ mL.”", "Base 10: 6 tens and 3 tens.", "Writing 30 (the difference). Response: “Total means add.”", tools=[JUG(90)]),
+          "Frame: “The total is ___ mL.”", "Base 10: 6 tens and 3 tens.", "Writing 30 (the difference). Response: “Put together: add.”", tools=[JUG(90)]),
         N("In this problem we multiply.", "4 bottles of 5 L: 4 equal groups of 5. 5, 10, 15, 20: 20 L.", ["Count the bottles: 4.", "Count in 5s: 20.", "20 L."],
           "Frame: “4 groups of 5 L is ___ L.”", "Count in 5s on fingers.", "Writing 9 (4 + 5). Response: “Count in 5s.”", tools=[EQG(4, 5)]),
         N("In this problem we do 2 steps.", "First he adds: 70 + 15 = 85 mL. Then he drinks: 85 − 50 = 35 mL. A bar model shows both steps.",
@@ -164,11 +164,11 @@ attach(L, {
     ],
     "youdo": [
         N("In this problem we find the total.", "30 + 50: 3 tens + 5 tens = 8 tens: 80 mL.", ["Read A and B.", "Add the volumes.", "Write the unit."],
-          "Frame: “The total is ___ mL.”", "Base 10 for each beaker.", "Writing 20 (the difference). Response: “Total means add.”",
+          "Frame: “The total is ___ mL.”", "Base 10 for each beaker.", "Writing 20 (the difference). Response: “Put together: add.”",
           tell="“Read each scale first. Count in 10s.”", tools=[JUG(80)]),
         N("In this problem we find the difference.", "70 − 20 = 50 mL. A has 5 tens more.", ["Read A: 70 mL. Read B: 20 mL.", "Subtract: 70 − 20.", "50 mL."],
-          "Frame: “A has ___ mL more than B.”", "Line up the beakers; count up from 20 to 70 in 10s.", "Adding (90). Response: “How much more: subtract.”",
-          tell="“How much more means subtract.”", tools=[BAR(70, [20, "?"])]),
+          "Frame: “A has ___ mL more than B.”", "Line up the beakers; count up from 20 to 70 in 10s.", "Adding (90). Response: “Compare: find the gap, subtract.”",
+          tell="“Compare: find the gap, subtract.”", tools=[BAR(70, [20, "?"])]),
         N("In this problem we multiply.", "10 bottles of 2 L: count in 2s 10 times: 20 L.", ["Count the bottles: 10.", "Count in 2s: 20.", "20 L."],
           "Frame: “10 groups of 2 L is ___ L.”", "Count in 2s, touching each bottle.", "Writing 12 (10 + 2). Response: “10 groups of 2.”",
           tell="“Each bottle has 2 L. Count in 2s.”", tools=[EQG(10, 2)]),
@@ -253,7 +253,7 @@ SUP = {
               S(["Make 12 cubes (1 cube = 1 L).", "Take 7 away: 5. Add 6: 11.", "11, not 13."], ["Draw a number line: jump back 7 from 12, then on 6.", "Land on 11."], "“Do each step in order and check.”",
                 [{"k": "numberline", "from": 0, "to": 15, "jumps": [[12, 5, "−7"], [5, 11, "+6"]]}])],
     "exit": [S(["Fill jug A to 50 mL and jug B to 35 mL.", "Pour them together: 85 mL.", "Stand them side by side: the gap is 15 mL."], ["Draw a bar model for the total.", "Draw 2 bars for the difference."],
-               "“Total: add. Difference: subtract.”", [BAR("?", [50, 35]), BAR(50, [35, "?"])]),
+               "“Put together: add. Difference: subtract.”", [BAR("?", [50, 35]), BAR(50, [35, "?"])]),
              MUL(4, 2)],
 }
 for sec in SUP:
@@ -326,3 +326,15 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8 L', tool={'k': 'equalgroups', 'groups': 4, 'each': 2, 'total': 8, 'item': 'liters'}),
     ],
 })
+
+# ---------- L3 word problems (Tim, 11 Dec): Read, Circle, Draw, Write, Solve; G1 reads as a class echo ----------
+import defs._wordprob as WP  # noqa: E402
+_g = "g1"
+WP.rcdws(L, {"wedo": [None, None, None, ("Equal groups", "30 ÷ 2 = ? · ? = 15")]}, {
+    ("wedo", 2): dict(steps=WP.two(_g, "70, 15 and 50", "Put together", "70 + 15 = 85", "Take away", "85 − 50 = 35", "Point to 85 in both bars.")),
+    ("youdo", 6): dict(steps=WP.two(_g, "15, 68 and 34", "Put together", "15 + 68 = 83", "Take away", "83 − 34 = 49", "Point to 83 in both bars.")),
+    ("exit", 0): dict(steps=WP.R(_g, "50 mL and 35 mL", "Draw a Put together bar.", "Total: 50 + 35 = 85.", "Draw a Compare bar.",
+                                 "Difference: 50 − 35 = 15.", "Why? Point to the whole, then the gap.")),
+}, g=_g)
+WP.learn(L, _g, "Read each scale first.<br>Read, Circle, Draw, Write, Solve.<br>Difference: subtract. Share equally: divide.")
+WP.vpics(L)

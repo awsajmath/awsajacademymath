@@ -1,0 +1,28 @@
+{
+ "slug": "g3-divide-a-3-digit-number-by-a-1-digit-number",
+ "lines": {
+  "9dd541902c": "Give the split: 5 × 8 = 40 is written. Student finds 2 × 8, then adds.",
+  "ec3a938e1a": "Smaller: compare 35 and 53 first. Then 435 and 453.",
+  "6a0aec6282": "Smaller: count the sides of a triangle first. Then the hexagon.",
+  "dff218aa6a": "Smaller: 10 minutes after 3:30 first. Then 20 minutes.",
+  "68bc88d5ca": "Prerequisite first: 8 ÷ 4 = 2. Then say 8 tens ÷ 4.",
+  "ff8fefd74a": "Prerequisite first: 6 ÷ 3 = 2. Then say 6 hundreds ÷ 3.",
+  "3573dc840d": "Smaller: 44 = 40 + 4 first. Then 844.",
+  "6536ef49a4": "Smaller: 84 ÷ 4 first, tens and ones. Then add the hundreds.",
+  "efa72198c1": "Give the first step: 800 ÷ 4 = 200 is written. Student does the tens and ones.",
+  "db3cc95a20": "Give the split: 576 = 400 + 160 + 16 is written. Student divides each part.",
+  "d23b99470b": "Give the split: 639 = 600 + 30 + 9 is written. Student divides each part.",
+  "2f1b507d04": "Prerequisite first: 15 ÷ 3 = 5, so 150 ÷ 3 = 50. Then 456 ÷ 3.",
+  "fba4fc350e": "Prerequisite first: 8 ÷ 3 = 2 r 2. Then 638 ÷ 3.",
+  "8e6c8ebb6e": "Give the split: 486 = 400 + 80 + 6 is written. Student halves each part.",
+  "4c48f5197e": "Fewer: do 963 ÷ 3 only. Give the split 900 + 60 + 3.",
+  "de8a3ef184": "Give the first step: 500 ÷ 5 = 100 is written. Student finds 25 ÷ 5.",
+  "217262360f": "Choice of 2: show only b) 104 and a) 14. Do 700 ÷ 7 first.",
+  "1513fad908": "Give the first step: 365 ÷ 5 = 73 is written. Student finds 73 − 20.",
+  "8fc1c0a04c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3f8e725f05": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "cc490fac15": "Fewer: check 862 ÷ 2 and 408 ÷ 4 only.",
+  "b00eed47fd": "Give the first step: 300 ÷ 3 = 100 is written. Student does 60 and 15.",
+  "e5f8872720": "Give the fact: 5 × 63 = 315 is written. Student adds 2 and compares with 317."
+ }
+}

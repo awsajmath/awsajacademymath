@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Angles in a triangle - missing angles",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Angles_in_a_triangle_missing_angles-exit-1",
+   "n": 1,
+   "prompt": "Find d. Write the reason.",
+   "kind": "text",
+   "answer_line": "d = ___ ° because angles on a straight ___ add to 180°.",
+   "read_aloud": "Say: \"Find d. Write the reason.\" Point to the picture.",
+   "ccss": "4.MD.C.7",
+   "source_lesson": {
+    "title": "Angles in a triangle - missing angles",
+    "url": "lessons/g5-angles-in-a-triangle-missing-angles/",
+    "problem": "Exit 1"
+   },
+   "answer": "d = 43°; line",
+   "answer_full": "d = 43°; line",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 392 193\" width=\"392\" height=\"193\"><line x1=\"366.0\" y1=\"167.0\" x2=\"26.0\" y2=\"167.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"196.0\" y1=\"167.0\" x2=\"81.6\" y2=\"60.4\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><g transform=\"translate(196.0,167.0)\"><path d=\"M40.0,0.0 A40,40 0 0 0 -29.3,-27.3\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M-41.0,-38.2 A56,56 0 0 0 -56.0,-0.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/></g><circle cx=\"196.0\" cy=\"167.0\" r=\"6\" fill=\"#222\" data-cell=\"0\"/><text x=\"240.2\" y=\"72.1\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">137°</text><text x=\"88.8\" y=\"142.1\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">d</text></svg>",
+   "work": "<p class=\"frame\">d = <span class=\"box\"></span> ° because angles on a straight <span class=\"box\"></span> add to 180°.</p>",
+   "teacher": {
+    "introduce": "In this problem we find d with a reason.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Angles_in_a_triangle_missing_angles-exit-2",
+   "n": 2,
+   "prompt": "Find a. Then find b.",
+   "kind": "text",
+   "answer_line": "a = ___ °   b = ___ °",
+   "read_aloud": "Say: \"Find a. Then find b.\" Point to the picture.",
+   "ccss": "4.MD.C.7",
+   "source_lesson": {
+    "title": "Angles in a triangle - missing angles",
+    "url": "lessons/g5-angles-in-a-triangle-missing-angles/",
+    "problem": "Exit 2"
+   },
+   "answer": "a = 40°; b = 50°",
+   "answer_full": "a = 40°; b = 50°",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 603 729\" width=\"603\" height=\"729\"><line x1=\"197.0\" y1=\"703.3\" x2=\"577.0\" y2=\"703.3\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"577.0\" y1=\"703.3\" x2=\"197.0\" y2=\"250.4\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"197.0\" y1=\"250.4\" x2=\"197.0\" y2=\"703.3\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"197.0\" y1=\"250.4\" x2=\"197.0\" y2=\"46.6\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"197.0\" y1=\"250.4\" x2=\"26.0\" y2=\"46.6\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><g transform=\"translate(197.0,703.3)\"><path d=\"M32.2,0.0 L32.2,-32.2 L0.0,-32.2\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M346.6,-39.8 A52,52 0 0 0 328.0,-0.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M0.0,-400.9 A52,52 0 0 0 33.4,-413.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M0.0,-508.9 A56,56 0 0 0 -36.0,-495.8\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/></g><text x=\"471.3\" y=\"674.1\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">b</text><text x=\"246.3\" y=\"405.9\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">a</text><text x=\"127.6\" y=\"79.8\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">40°</text></svg>",
+   "work": "<p class=\"frame\">a = <span class=\"box\"></span> °&nbsp;&nbsp; b = <span class=\"box\"></span> °</p>",
+   "teacher": {
+    "introduce": "In this problem we carry an angle into a triangle.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

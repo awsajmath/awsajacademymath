@@ -1,0 +1,30 @@
+{
+ "slug": "g4-calculate-angles-around-a-point",
+ "lines": {
+  "5f40dcb8bd": "Give the fact: 8 × 5 = 40 is written. Student adds 8 × 2.",
+  "27d662370d": "Smaller: a 2 cm by 1 cm rectangle first: 2 + 1 + 2 + 1. Then 9 by 4.",
+  "45c510f94a": "Smaller: 0.3 is 3 tenths first. Then 0.7.",
+  "3573fec515": "Partly done: 502 is shown as 4 hundreds, 9 tens, 12 ones. Student subtracts each place.",
+  "210a5be51d": "Pattern first: 1 right angle 90°, 2 is 180°, 3 is 270°, then 4.",
+  "2ddb248511": "Prerequisite first: 18 − 7 = 11, so 180 − 70 = 110.",
+  "401417d075": "Give the first step: 130 + 70 = 200 is written. Student counts on from 200 to 360.",
+  "00328c7326": "Act it out: turn all the way round on the spot in 4 right angle turns. Say 90, 180, 270, 360.",
+  "49c780749f": "Give the first step: 130 + 70 = 200 is written. Student counts on to 360.",
+  "3a2bdba8df": "Fewer: give the sum 294°. Student does 360 − 294 only.",
+  "2ec33d0e91": "Prerequisite first: 36 ÷ 3 = 12, so 360 ÷ 3 = 120.",
+  "845626bff4": "Give the first step: 75 + 25 = 100 is written. Student counts on from 100 to 360.",
+  "9844604247": "Fewer: give the sum 290°. Student does 360 − 290 only.",
+  "d7ba1717e3": "Smaller: whole 15, part 7. Find the missing part. Then 155° − 75°.",
+  "b94ac663e1": "Choice of 2: is it a straight line (180°) or a full turn (360°)? Then 360 − 130.",
+  "bd40762de6": "Prerequisite first: 36 − 6 = 30, so 360 − 60 = 300.",
+  "9fb23dc7a3": "Give the first step: 170 + 30 = 200 is written. Student counts on to 360.",
+  "549a63b39c": "Pattern first: count right angles in 90s: 90, 180, 270, 360. Ask, how many are missing?",
+  "5bdf60db4a": "Fewer: give the sum 215°. Student does 360 − 215 only.",
+  "390d86fcbe": "Prerequisite first: 7 − 3 = 4, so 70 − 30 = 40.",
+  "fb5b30a88b": "Fewer: check 2 sets only: 200, 160 and 100, 100, 100. Ask, which makes 360?",
+  "b60db218fc": "Partly done: 190 + 65 = 255 is written. Student adds 48, then subtracts from 360.",
+  "eca2b45477": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "cafa29ffa3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "cae3df48e1": "Give the first step: 360 − 220 = 140 is written. Student halves 140."
+ }
+}

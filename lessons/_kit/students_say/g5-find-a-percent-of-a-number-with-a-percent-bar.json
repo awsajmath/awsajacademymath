@@ -1,0 +1,31 @@
+{
+ "slug": "g5-find-a-percent-of-a-number-with-a-percent-bar",
+ "scripts": {
+  "cd12471631": "Divide by 10: / *one place right*. | 60 ÷ 10 = [6].",
+  "2732c82042": "3 *groups* of 8. | 3 × 8 = [24].",
+  "df3686aea5": "Divide by 10: / *one place right*. | 450 ÷ 10 = [45].",
+  "374417c71a": "Half is *2 equal parts*. | Half of 30 is 15. / Half of 36 = [18].",
+  "fa20b6b2b5": "Divide by 10: / *one place right*. | 90 ÷ 10 = [9].",
+  "1f3e81bf25": "4 *groups* of 7. | 4 × 7 = [28].",
+  "3595a67729": "Divide is *sharing equally*. | 8 tens ÷ 4 = 2 tens. / 80 ÷ 4 = [20].",
+  "cb01377a41": "100% is *the whole*. / Find 10% first. | 80 ÷ 10 = [8]. / 30% of 80 = [24].",
+  "d05b2d6682": "100% is 60. / *10% is ÷ 10*. | 60 ÷ 10 = [6]. / 10% of 60 = [6].",
+  "1c24f9fea9": "100% is 50. / *Find 10% first*: [5]. | 40% is 4 parts. / 40% of 50 = [20].",
+  "004c869ea7": "25% is *1 of 4 equal parts*. | 80 ÷ 4 = [20]. / 25% of 80 = [20].",
+  "c9e5409f1c": "100% is 70. / *Find 10% first*: [7]. | 20% is 2 parts. / 20% of 70 = [14].",
+  "c13440d2b2": "100% is 40. / *Find 10% first*: [4]. | 60% is 6 parts. / 60% of 40 = [24].",
+  "c941561a64": "100% is 200. / *Find 10% first*: [20]. | 90% is 9 parts. / 90% of 200 = [180].",
+  "559fdbeb57": "25% is *1 of 4 equal parts*. | 36 ÷ 4 = [9]. / 25% of 36 = [9].",
+  "c1b015ab57": "100% is 90. / *10% is ÷ 10*. | 90 ÷ 10 = [9]. / 10% of 90 = [9].",
+  "8c83d4e0bc": "25% is *1 of 4 equal parts*. | 60 ÷ 4 = [15]. / 75% of 60 = [45].",
+  "941d1ce1cb": "100% is 60. / *Find 10% first*: [6]. | 20% is 2 parts. / 20% of 60 = [12].",
+  "f8bddc15b0": "100% is 90. / *Find 10% first*: [9]. | 30% is 3 parts. / 30% of 90 = [27].",
+  "bc56c866e9": "25% is *1 of 4 equal parts*. | 60 ÷ 4 = [15]. / 25% of 60 = [15].",
+  "1476acfe69": "100% is 50. / *Find 10% first*: [5]. | 30% is 3 parts. / 30% of 50 = [15].",
+  "109c9f9197": "100% is 120. / *Find 10% first*: [12]. | 20% is 2 parts. / 20% of 120 = [24].",
+  "5703ae9bf5": "100% is 120. / *Find 10% first*: [12]. | 70% is 7 parts. / 70% of 120 = [84].",
+  "5b4b723aa2": "100% is 350. / *Find 10% first*: [35]. | 80% is 8 parts. / 80% of 350 = [280].",
+  "ea0384a650": "25% is *1 of 4 equal parts*. | 40 ÷ 4 = [10]. / 75% of 40 = [30].",
+  "40f3ba1cb6": "*10% is ÷ 10*. / It is not always 10. | 50 ÷ 10 = [5]. / Tiny is [not right]."
+ }
+}

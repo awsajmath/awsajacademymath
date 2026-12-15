@@ -1,0 +1,24 @@
+{
+ "slug": "k-count-in-coins",
+ "scripts": {
+  "82707993a7": "The last number / tells *how many*. | There are [8] balls.",
+  "bc3d3ff760": "A triangle has / *3 sides*. | The triangle is / [the 2nd shape].",
+  "34fb108c19": "The number on a coin / is its *value*. | I circle / [the 10 dh coin].",
+  "26e80ecb62": "The *greater* number / comes later / when we count. | [7] is greater / than 4.",
+  "ffa32106f5": "In *10s*, / I add a whole ten. | After 30 / comes [40], not 31.",
+  "f8c1276e57": "In *5s*, / each number is 5 more. | After 15 / comes [20], not 16.",
+  "31fa2ed49a": "The number on a coin / is its *value*. | I circle / [the 5 dh coin].",
+  "2bc6e8491b": "The *value* / tells me how to count. / 10 dh coins: count in 10s. | Coin means / [round money].",
+  "9f3f6b7246": "The *value* is 5, / so I count in 5s. | 5, 10, 15, 20, 25, 30. / The total is [30] dirhams.",
+  "6de1ef8f0d": "The *value* is 10, / so I count in 10s. | 10, 20, 30, 40. / The total is [40] dirhams.",
+  "243d38eb65": "I find each *total*, / then compare. | 5 is more than 3. / [5 dirhams] is more.",
+  "6f968f6f42": "I count in 10s / and *stop* at 20. | 10, 20. / I need [2] coins.",
+  "011b8c719a": "The *value* is 1, / so I count in 1s. | 1, 2, 3, 4, 5. / The total is [5] dirhams.",
+  "fb01db5111": "The *value* is 10, / so I count in 10s. | 10, 20, 30. / The total is [30] dirhams.",
+  "2520886371": "The *value* is 5, / so I count in 5s. | 5, 10, 15, 20. / The total is [20] dirhams.",
+  "9be27757aa": "The *value* is 10, / so I count in 10s. | 10, 20, 30, 40, 50. / The total is [50] dirhams.",
+  "87bc5a3866": "I find each *total*, / then compare. | 10, [20]. / 5, 10, [15]. / [20 dirhams] is more.",
+  "b96798b546": "The *value* is 5, / so I count in 5s. / Not 1 each. | 6 coins is [30] dirhams, / not 6. / I circle [No].",
+  "26ed9e0d14": "*Fewer coins* / can be more money. | Two 5 dh coins: 5, [10]. / Four 1 dh coins: [4]. / [10 dirhams] is more."
+ }
+}

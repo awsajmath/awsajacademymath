@@ -59,6 +59,19 @@ def check_one(r):
     kd = r.get('kdoc')
     if kd is None: F.append(dict(level='FAIL', page=0, label='', rule='key', msg='no answer key printed'))
     elif len(kd.pages) != n: F.append(dict(level='WARN', page=0, label='', rule='key', msg=f'key has {len(kd.pages)} answer pages, test has {n}'))
+    # QC 15 Dec: a last page with one question on it, mostly empty (render_test.balance should have evened it out)
+    mp = [m for m in r['rep'].get('map', []) if m['q'].startswith('youdo-')]
+    if n > 1 and mp:
+        last = [m for m in mp if m['p'] == n - 1]
+        if len(last) == 1 and last[0]['b'] - last[0]['t'] < .5:
+            F.append(dict(level='WARN', page=n, label='', rule='last-page', msg='the last page holds one question and is mostly empty'))
+    # QC 15 Dec: a wide picture (number line, ruler, track, bar model) shrunk into a half-width cell
+    import render_test as RT
+    for i, it in enumerate(r['its']):
+        hit = [m for m in mp if m['q'] == f'youdo-{i}']
+        if hit and hit[0]['r'] - hit[0]['l'] < .6 and RT.wide_pic(str(it.get('svg') or '') + str(it.get('work') or '')):
+            F.append(dict(level='WARN', page=hit[0]['p'] + 1, label=f'You Do {i + 1}', rule='pic-size',
+                          msg='a wide picture in a half-width cell (it is hard to read)'))
     # every item cell is there once, in order
     got = [m['q'] for m in r['rep'].get('map', []) if m['q'].startswith('youdo-')]
     want = [f'youdo-{i}' for i in range(len(r['its']))]

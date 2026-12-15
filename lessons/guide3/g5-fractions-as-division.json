@@ -22,14 +22,23 @@
   {
    "n": 3,
    "say": "Check each box and fix any mistake.",
-   "ask": "What is 3 quarters of 12?",
+   "ask": "What is 3 fourths of 12?",
    "look_for": {
     "right": "1: 7 · 2: 7 ninths · 3: 9 · 4: 369",
-    "mistake": "Writes 3: finds only 1 quarter of 12."
+    "mistake": "Writes 3: finds only 1 fourth of 12."
    }
   },
   {
    "n": 4,
+   "say": "Look at our path: today we write a fraction as a division and find its decimal.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to write a fraction as a decimal and a decimal as a fraction.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "How many tenths are in 1 one?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 3/4 as a decimal?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "The numerator is divided by the denominator.",
    "ask": "If 4 children share 3 pizzas, how much does each get?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Each child gets 1 slice of each pizza.",
    "ask": "What is 3 ÷ 4?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Exchange 1 one for 10 tenths.",
    "ask": "What is 1 ÷ 2?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Exchange, then keep dividing.",
    "ask": "What is 3 ÷ 4?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "The top is divided by the bottom.",
    "ask": "What is 2/3 as a division?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Use short division.",
    "ask": "What is 4 ÷ 5?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Share the 22 dates equally, then share the dates that are left.",
    "ask": "How many dates does each child get?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Look at which number Tiny divides by.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -119,25 +128,43 @@
    }
   },
   {
-   "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is 1/3 as a division?",
-   "look_for": {
-    "right": "1: 1 ÷ 3. 5 ÷ 8. · 2: 2/9. 7/10. · 3: 0.25 · 4: 0.375 · 5: 12 ÷ 5 = 12/5 = 2 2/5 cakes. Between 2 and 3.",
-    "mistake": "Writes 3 ÷ 1: divides the bottom by the top."
-   }
-  },
-  {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "What is 12 ÷ 5 as a mixed number?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 1 ÷ 3. 5 ÷ 8. · 2: 2/9. 7/10. · 3: 0.25 · 4: 0.375 · 5: 12 ÷ 5 = 12/5 = 2 2/5 cakes. Between 2 and 3.",
-    "mistake": "Writes 5/12: puts the children on top."
+    "right": "1 ÷ 3",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "0.375",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "Between which 2 whole numbers is the answer?",
+   "look_for": {
+    "right": "12 ÷ 5 = 12/5 = 2 2/5 cakes",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "What is 12 ÷ 5 as a mixed number?",
+   "look_for": {
+    "right": "1: 1 ÷ 3 · 2: 0.375 · 3: 12 ÷ 5 = 12/5 = 2 2/5 cakes",
+    "mistake": "Writes 5/12: puts the children on top."
+   }
+  },
+  {
+   "n": 19,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is 1 ÷ 8 as a decimal?",
    "look_for": {
@@ -146,25 +173,25 @@
    }
   },
   {
-   "n": 17,
-   "say": "Share the 22 dates equally, then share the dates that are left.",
-   "ask": "How many dates does each child get?",
+   "n": 20,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "5 2/4 = 5 1/2 dates. Between 5 and 6.",
-    "mistake": "Writing 5 r 2 and stopping."
+    "right": "2/9",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
-   "n": 18,
-   "say": "Look at which number Tiny divides by.",
-   "ask": "Is Tiny right?",
+   "n": 21,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "No. The numerator is divided by the denominator: 3/5 = 3 ÷ 5.",
-    "mistake": "Agreeing with 5 ÷ 3."
+    "right": "0.25",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
-   "n": 19,
+   "n": 22,
    "say": "Turn the division into a fraction.",
    "ask": "Which is the same as 7 ÷ 8?",
    "look_for": {
@@ -173,7 +200,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 23,
    "say": "Check each one.",
    "ask": "What is 5 ÷ 8?",
    "look_for": {
@@ -182,7 +209,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 24,
    "say": "Find each share as a decimal.",
    "ask": "Who gets more pizza each?",
    "look_for": {

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-perimeter-of-rectangles",
+ "lines": {
+  "564b8b9360": "Give the fact: 6 × 10 = 60 is written. Student takes away 6.",
+  "d120f1cf68": "Act it out: make a square corner with 2 arms. Say, a right angle is 90 degrees.",
+  "715514ddce": "Smaller: 2 hundreds + 5 hundreds first. Then 250 + 500.",
+  "da4477fe31": "Smaller: 30 − 17 first, one exchange. Then 530 − 147.",
+  "e5e8fe8262": "Point: student puts a finger on 0, then on the end of the line, and reads 5.",
+  "78d022868a": "Give the first step: 8 + 8 = 16 is written. Student adds 3 + 3, then joins.",
+  "11de5c44b4": "Smaller: 2 × 3 = 3 + 3 first. Then 2 × 7.",
+  "b829a749c8": "Act it out: walk around a rectangle drawn on the floor. Say each side as you walk it.",
+  "4cd787d7de": "Give the first step: the other 2 sides are labeled 8 and 5. Student adds all 4.",
+  "9d38d517ea": "Fewer: do 12 + 3 + 12 + 3 only. Then show 2 × 12 + 2 × 3.",
+  "4dcba36922": "Prerequisite first: 7 + 7 + 7 + 7, then say it is 4 × 7.",
+  "efd73c4b27": "Give the first step: 10 + 10 = 20 is written. Student adds 2 + 2.",
+  "103c13c798": "Smaller: a square with 2 m sides first. Then 9 m.",
+  "7d41117a62": "Give the first step: 26 − 20 = 6 is written. Student halves 6.",
+  "8960e16825": "Fewer: do the 5 cm by 3 cm one only. Add all 4 sides.",
+  "46e11ebc6f": "Give the first step: 6 + 6 = 12 is written. Student adds 3 + 3.",
+  "f5a6ee8686": "Prerequisite first: 5 + 5 + 5 + 5, then say it is 4 × 5.",
+  "97a108b7f3": "Give the first step: 9 + 9 = 18 is written. Student adds 3 + 3.",
+  "b77aa87b7c": "Smaller: a square with perimeter 20 mm first. Then 100 mm.",
+  "c31b7e7702": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "45e4c961a9": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1ea36ff8f5": "Smaller: a 2 by 1 rectangle first. Then 4 by 2.",
+  "ac31917dca": "Give the first step: 2 × 15 = 30 is written. Student does 2 × 4 and adds.",
+  "05788e7849": "Fewer: check a) and d) only. Add all 4 sides of each.",
+  "fbee0677a2": "Give the first step: length + width = 9 is written. Student says 2 numbers that make 9."
+ }
+}

@@ -85,10 +85,11 @@
   const pdfOnlySheet = () => !!L.sheet && !L.sheetHtml && !/\.html?$/i.test(L.sheet) && pmode() === 'sheet';
   function setMagic(m) {
     if (m === mode) m = null;
-    if (m && pdfOnlySheet()) { toast('Magic pens are off: this lesson\'s sheet is a PDF only.'); m = null; }
+    // a PDF-only sheet: Magic answer is off; Magic color fills shapes printed on the page and shapes drawn with the pen (S13, Tim 10 Dec; item 7, 14 Dec)
+    if (m === 'answer' && pdfOnlySheet()) { toast('Magic answer is off: this lesson\'s sheet is a PDF only.'); m = null; }
     if (m) { try { if (P.tool && P.tool() !== 'point') P.setTool('point'); } catch (e) { } }
     mode = m; sync();
-    if (m === 'color') toast('Magic color: tap part of a picture, a number, a box or a word. Tap it again to clear it.');
+    if (m === 'color') toast(pdfOnlySheet() ? 'Magic color: tap inside a shape on the page or one you drew with the pen. Tap it again to clear it.' : 'Magic color: tap part of a picture, a number, a box or a word. Tap it again to clear it.');
     if (m === 'answer') toast('Magic answer: tap an empty box to show its answer. Tap again to hide it.');
   }
   function off() { if (mode) { mode = null; sync(); try { if (P.setTool && P.tool && P.tool() === 'point') P.setTool('point'); } catch (e) { } } }
@@ -140,38 +141,92 @@
   const popIdx = () => { const m = (($('ydhead') || {}).textContent || '').match(/You Do (\d+) of/); return m ? +m[1] - 1 : -1; };
   const rgOpen = () => { const o = $('rgpop'); return o && !o.hidden ? o.querySelector('.rgp-i') : null; };
 
-  /* ---------- taps: act on pointerup of a short, still press (a drag still scrolls the sheet) ---------- */
+  /* ---------- taps: act on pointerup of a short press (a drag still scrolls the sheet) ----------
+     Tim (14 Dec): on the board the wand only worked with a hard press. A light finger drifts a few pixels while it
+     touches, and the browser took that drift as the start of a scroll: it cancelled the touch (pointercancel), so the
+     tap never came. Now, while a magic tool is on, the browser does not scroll under it (touch-action:none in
+     magic.css; a one-finger drag still scrolls what it is on, done here), a finger may drift up to TAP_TOUCH px, and a
+     tap that just misses a thin line or a small number takes the nearest thing within NEAR px (touch and stylus). */
+  const TAP_MOUSE = 16, TAP_TOUCH = 30, TAP_MS = 1500, NEAR = [10, 20];
+  const UI_SEL = '#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, .pm, .rgp-head, .ps-head';
+  // player buttons and bars; a kit tool's picture is not one, even where the A+ layout docks the tool inside .ap-ui (Tim 14 Dec item 7)
+  const isUI = el => !!(el && el.closest && el.closest(UI_SEL)) && !el.closest('.wyt .wy-pic');
   let down = null, swallow = null;
+  // the box a one-finger drag scrolls (the Steps view, the You Do pop-up, the Regenerate pop-up); the slide and the
+  // A+ sheet move with their own camera (aplus.js), so they are left to it
+  function scroller(el) {
+    for (let e = el; e && e !== document.body && e.nodeType === 1; e = e.parentElement) {
+      if (e.id === 'sheet' || e.id === 'wrap' || e.id === 'stage') return null;
+      const cs = getComputedStyle(e);
+      if (/(auto|scroll)/.test(cs.overflowY + cs.overflowX) && (e.scrollHeight > e.clientHeight + 2 || e.scrollWidth > e.clientWidth + 2)) return e;
+    }
+    return null;
+  }
   window.addEventListener('pointerdown', e => {
-    if (!mode || !e.isPrimary || e.button > 0) { down = null; return; }
+    if (!mode || e.button > 0) { down = null; return; }
+    if (down && !e.isPrimary) return;                        // a second finger (or a palm) does not undo the first
     // where the finger really is (a touch can be "adjusted" onto a nearby button: e.target may be that button)
     const at = document.elementFromPoint(e.clientX, e.clientY);
-    if (!at || at.closest('#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, .pm, .rgp-head, .ps-head')) { down = null; return; }
-    down = { id: e.pointerId, x: e.clientX, y: e.clientY, t: performance.now() };
+    if (!at || isUI(at)) { down = null; return; }
+    down = { id: e.pointerId, type: e.pointerType, x: e.clientX, y: e.clientY, lx: e.clientX, ly: e.clientY, t: performance.now(), drag: false, sc: e.pointerType === 'mouse' ? null : scroller(at) };
   }, true);
+  window.addEventListener('pointermove', e => {
+    if (!mode || !down || e.pointerId !== down.id) return;
+    const tol = down.type === 'mouse' ? TAP_MOUSE : TAP_TOUCH;
+    if (!down.drag && Math.hypot(e.clientX - down.x, e.clientY - down.y) > tol) down.drag = true;
+    if (down.drag && down.sc) { down.sc.scrollTop -= e.clientY - down.ly; down.sc.scrollLeft -= e.clientX - down.lx; }
+    down.lx = e.clientX; down.ly = e.clientY;
+  }, true);
+  window.addEventListener('pointercancel', e => { if (down && e.pointerId === down.id) down = null; }, true);
+  // no long-press menu under the wand (a slow, firm tap on a touch board is a long press)
+  window.addEventListener('contextmenu', e => { if (mode && e.pointerType !== 'mouse' && !isUI(e.target)) e.preventDefault(); }, true);
   window.addEventListener('pointerup', e => {
     if (!mode || !down || e.pointerId !== down.id) return;
     const d = down; down = null;
-    if (Math.hypot(e.clientX - d.x, e.clientY - d.y) > 16 || performance.now() - d.t > 1200) return;
+    const tol = d.type === 'mouse' ? TAP_MOUSE : TAP_TOUCH;
+    if (d.drag || Math.hypot(e.clientX - d.x, e.clientY - d.y) > tol || performance.now() - d.t > TAP_MS) return;
+    // the tap is where the finger first touched (a light touch drifts as it lifts)
+    const x0 = d.type === 'mouse' ? e.clientX : d.x, y0 = d.type === 'mouse' ? e.clientY : d.y;
+    const r0 = tapAt(x0, y0);
+    if (r0) { if (r0 === true) swallow = { t: performance.now(), x: x0, y: y0 }; return; }
+    if (d.type === 'mouse') return;
+    // just missed: the nearest thing around the tap (rings of 8 points), as a finger is wider than a thin line
+    for (const r of NEAR) for (let k = 0; k < 8; k++) {
+      const a = k * Math.PI / 4, x = x0 + r * Math.cos(a), y = y0 + r * Math.sin(a);
+      const at = document.elementFromPoint(x, y); if (!at || isUI(at)) continue;
+      if (tapAt(x, y, true) === true) { swallow = { t: performance.now(), x: x0, y: y0 }; return; }
+    }
+  }, true);
+  // one tap at (x, y): true when it coloured or revealed something, 'stop' on a kit tool's window with nothing to colour. near: a try around a missed tap (no pen-shape fill,
+  // which is a whole area and would fill from the wrong place)
+  function tapAt(x, y, near) {
     // a kit tool window (lessons/player/tk): the colour belongs to the tool's part (stable id), so it survives redraws
     if (mode === 'color') {
-      const at = document.elementFromPoint(e.clientX, e.clientY), w = at && at.closest && at.closest('.wyt');
+      const at = document.elementFromPoint(x, y), w = at && at.closest && at.closest('.wyt');
       if (w && w._tk) {
         const T = w._tk, id = T.partAt(at);
-        if (id) { T.setColour(id, T.getColour(id) === col ? null : col); swallow = { t: performance.now(), x: e.clientX, y: e.clientY }; }
-        return;
+        // a closed pen loop drawn on the tool fills first (drawn on top, as on the slides); then the tool's part
+        if (!near && T.inkFillAt && T.inkFillAt(x, y, col)) return true;
+        if (id) { T.setColour(id, T.getColour(id) === col ? null : col); return true; }
+        return near ? false : 'stop';                        // a tap on the tool's own window does nothing else
+      }
+      // S13: inside a closed shape the teacher drew with the pen (the slide's ink): that shape fills, under the ink
+      if (!near) {
+        let inked = false;
+        try { inked = !!(P.inkApi && P.inkApi.fillAt && !(at && at.closest && at.closest('#bar, #sbar, #penpal, #mgPal, .ap-ui, #guide, .panel')) && P.inkApi.fillAt(x, y, col, alpha())); } catch (err) { console.warn('magic ink', err); }
+        if (inked) return true;
       }
     }
-    const ctx = locate(e.clientX, e.clientY); if (!ctx) return;
+    const ctx = locate(x, y); if (!ctx) return false;
     let done = false;
     try { done = mode === 'color' ? colorAt(ctx) : answerAt(ctx); } catch (err) { console.warn('magic', err); }
-    if (done) swallow = { t: performance.now(), x: e.clientX, y: e.clientY };
-  }, true);
+    return !!done;
+  }
   // the click after a handled tap does not also pick a problem, open the pop-up or press a button it was snapped to
   window.addEventListener('click', e => {
     if (!mode || !swallow || performance.now() - swallow.t > 700) return;
     const near = Math.hypot(e.clientX - swallow.x, e.clientY - swallow.y) < 48;
-    if (near || !(e.target.closest && e.target.closest('#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, .pm, .rgp-head, .ps-head'))) { e.stopPropagation(); e.preventDefault(); }
+    if (near || !isUI(e.target)) { e.stopPropagation(); e.preventDefault(); }
   }, true);
 
   /* ---------- history (Undo and Redo): the player's one history for the pen and the Magic pen (player.js P.hist) ---------- */
@@ -253,22 +308,175 @@
     if (tx && svg.contains(tx) && tx.textContent.trim() && !tx.dataset.mg && hitsBox(tx, ctx.x, ctx.y)) { toggleFill(ctx, tx); return true; }
     if (!svg.closest('#stage section, #ydpop, .page, .ps-layer, #rgpop')) return false;
     const sr = svg.getBoundingClientRect(), sa = sr.width * sr.height || 1;
-    const all = [...svg.querySelectorAll(SHAPES)].filter(s => !inDefs(s));
+    const all = [...svg.querySelectorAll(SHAPES)].filter(s => !inDefs(s) && !s.closest('[data-mgk="part"]'));
     const real = all.filter(s => !s.dataset.mg);
     // every shape under the tap; the smallest one wins (a counter over its ten-frame square, a part under an outline)
+    // S13: a part already coloured by a part fill (below) under the tap: tap it again to clear it, or recolour it
+    const pf = [...svg.querySelectorAll('g[data-mgk="part"]')].reverse().find(m => m._hit && m._hit(ctx.x, ctx.y));
+    if (pf) { togglePart(ctx, pf); return true; }
     let best = null;
     for (let i = all.length - 1; i >= 0; i--) {
       const s = all[i];
       const r = s.getBoundingClientRect(), ar = r.width * r.height; if (!r.width && !r.height) continue;
       if (!hits(s, ctx.x, ctx.y)) continue;
-      if (s.dataset.mg === 'cell') { toggleCell(ctx, s); return true; }
       if (real.length >= 3 && ar >= 0.9 * sa) continue;      // a background panel behind the picture
       if (!best || ar < best.ar * 0.98) best = { s, ar };
     }
     if (!best) return false;
-    const s = best.s;
-    if (s.tagName.toLowerCase() === 'rect') { const c = cellOf(svg, s, ctx.x, ctx.y); if (c) { addCell(ctx, s, c); return true; } }
-    toggleFill(ctx, s); return true;
+    partFill(ctx, svg, best.s, all);
+    return true;
+  }
+
+  /* ---------- S13: fill only the closed part under the finger, inside its outline, the outline on top ----------
+     The shape under the tap is often bigger than the part the teacher sees: a circle cut into slices by lines, a shape
+     with a square grid drawn over it, a bar cut by lines. And an outline drawn last with no fill (fill="none") would be
+     filled on top of everything, hiding the lines inside it. So: draw the picture's lines (every stroke: open lines and
+     the outlines of unfilled shapes, plus the tapped shape's own outline) to a hidden canvas, flood from the tap inside
+     the tapped shape up to those lines, and put that area in as a coloured picture under the lines (never over them).
+     When the area is the whole shape and the shape has its own fill, the shape itself is filled, as before. */
+  const PART_K = 2;                                  // the part's picture: 2 pixels for each screen pixel (sharp edges)
+  const cssOf = el => el.ownerDocument.defaultView.getComputedStyle(el);
+  const paints = (cs, k) => cs[k] !== 'none' && !/rgba\([^)]*,\s*0\)$/.test(cs[k]) && +cs[k + 'Opacity'] > 0.05 && +cs.opacity > 0.05;
+  const before = (a, b) => !!(a.compareDocumentPosition(b) & Node.DOCUMENT_POSITION_FOLLOWING);
+  // a line of the picture: anything drawn with a stroke. Tim (10 Dec, option B): the outline of a filled counter on a
+  // plate is a line too, so only the open space tapped fills, not the whole plate under its counters.
+  function isLine(el, s) {
+    if (el === s) return true;
+    const cs = cssOf(el); if (cs.display === 'none' || cs.visibility === 'hidden' || !paints(cs, 'stroke') || !(parseFloat(cs.strokeWidth) > 0)) return false;
+    const t = el.tagName.toLowerCase();
+    // an open curve is a drawing detail (the shine on a counter, a smile), not a cut: the part stays whole
+    if (t === 'path') { const d = el.getAttribute('d') || ''; if (/[CcSsQqTtAa]/.test(d) && !/[Zz]\s*$/.test(d.trim())) return false; }
+    return true;
+  }
+  // the picture drawn on a canvas, each element as role(el) says: 'line' (its stroke only), 'solid' (its fill only) or hidden
+  function raster(svg, role, W, H) {
+    const cl = svg.cloneNode(true), O = [...svg.querySelectorAll('*')], C = [...cl.querySelectorAll('*')];
+    cl.setAttribute('width', W); cl.setAttribute('height', H); cl.removeAttribute('style'); cl.removeAttribute('class');
+    cl.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+    if (!cl.getAttribute('viewBox')) { const r = svg.getBoundingClientRect(), m = svg.getScreenCTM(); if (m) cl.setAttribute('viewBox', `${-m.e + r.left} ${-m.f + r.top} ${r.width / m.a} ${r.height / m.d}`); }
+    O.forEach((o, i) => {
+      const c = C[i]; if (!c) return;
+      const t = o.tagName.toLowerCase();
+      if (/^(text|tspan|image|foreignobject|use|style|script)$/.test(t) || (o.dataset && o.dataset.mg)) { c.setAttribute('display', 'none'); return; }
+      if (!/^(rect|circle|ellipse|polygon|polyline|line|path)$/.test(t) || inDefs(o)) return;
+      const r = role(o), cs = cssOf(o);
+      let st = 'opacity:1;fill-opacity:1;stroke-opacity:1;';
+      if (r === 'line') st += `fill:none;stroke:#000;stroke-width:${cs.strokeWidth};stroke-linecap:${cs.strokeLinecap};stroke-linejoin:${cs.strokeLinejoin};stroke-dasharray:none;`;
+      else if (r === 'solid') st += 'fill:#000;stroke:none;';
+      else st = 'display:none;';
+      c.setAttribute('style', st);
+    });
+    const url = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(cl));
+    return new Promise((ok, no) => {
+      const im = new Image(); im.onload = () => {
+        const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+        const g = cv.getContext('2d'); g.drawImage(im, 0, 0, W, H);
+        const d = g.getImageData(0, 0, W, H).data, a = new Uint8ClampedArray(W * H);
+        for (let i = 0; i < a.length; i++) a[i] = d[i * 4 + 3];
+        ok(a);
+      }; im.onerror = no; im.src = url;
+    });
+  }
+  async function partFill(ctx, svg, s, all) {
+    const sr = svg.getBoundingClientRect(), W = Math.max(1, Math.round(sr.width * PART_K)), H = Math.max(1, Math.round(sr.height * PART_K));
+    const sFilled = paints(cssOf(s), 'fill'), sb = s.getBoundingClientRect();
+    // the lines that can cut the part: drawn after the tapped shape, or under it when it lets them show (no fill,
+    // or a see-through fill: a grid drawn under a pale shape)
+    const see = !sFilled || +cssOf(s).fillOpacity < 0.95 || +cssOf(s).opacity < 0.95;
+    const lines = new Set(all.concat([...svg.querySelectorAll('line, polyline')]).filter(el => !inDefs(el) && !(el.dataset && el.dataset.mg) && isLine(el, s) && (el === s || see || before(s, el))));
+    // where the colour goes: right after the filled part under the tap, with a copy of that part's outline on top; for
+    // an outline with no fill, right after the filled shape under it, else first in the picture (under every line)
+    let anchor = s;
+    if (!sFilled) anchor = all.find(el => !(el.dataset && el.dataset.mg) && paints(cssOf(el), 'fill') && hits(el, ctx.x, ctx.y) && el.getBoundingClientRect().width * el.getBoundingClientRect().height <= sb.width * sb.height * 1.02) || null;
+    // the lines drawn over the colour: it can go under them, up to their middle (no white seam at the edge)
+    const up = new Set([...lines].filter(el => el === s ? (anchor === s || !anchor || before(anchor, s)) : (!anchor || before(anchor, el))));
+    let inA, lnA, upA;
+    try { [inA, lnA, upA] = await Promise.all([raster(svg, el => el === s ? 'solid' : null, W, H), raster(svg, el => lines.has(el) ? 'line' : null, W, H), raster(svg, el => up.has(el) ? 'line' : null, W, H)]); }
+    catch (e) { toggleFill(ctx, s); return; }
+    const tx = Math.round((ctx.x - sr.left) * PART_K), ty = Math.round((ctx.y - sr.top) * PART_K);
+    // flood from the tap: inside the shape, not on a line (a tap on a line itself: the nearest open pixel)
+    const open = i => inA[i] > 127 && lnA[i] < 128;
+    let seed = -1;
+    for (let r = 0; r <= 4 * PART_K && seed < 0; r++) for (let dy = -r; dy <= r && seed < 0; dy++) for (let dx = -r; dx <= r; dx++) {
+      const x = tx + dx, y = ty + dy; if (x < 0 || y < 0 || x >= W || y >= H) continue;
+      if (open(y * W + x)) { seed = y * W + x; break; }
+    }
+    if (seed < 0) { toggleFill(ctx, s); return; }
+    const reg = new Uint8Array(W * H), st = [seed]; reg[seed] = 1; let n = 0, inside = 0;
+    while (st.length) {
+      const i = st.pop(), x = i % W; n++;
+      if (x > 0 && !reg[i - 1] && open(i - 1)) { reg[i - 1] = 1; st.push(i - 1); }
+      if (x < W - 1 && !reg[i + 1] && open(i + 1)) { reg[i + 1] = 1; st.push(i + 1); }
+      if (i >= W && !reg[i - W] && open(i - W)) { reg[i - W] = 1; st.push(i - W); }
+      if (i < W * (H - 1) && !reg[i + W] && open(i + W)) { reg[i + W] = 1; st.push(i + W); }
+    }
+    for (let i = 0; i < inA.length; i++) if (inA[i] > 127) inside++;
+    let x0 = W, y0 = H, x1 = 0, y1 = 0;
+    const box = i => { const x = i % W, y = (i - x) / W; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; };
+    for (let i = 0; i < reg.length; i++) if (reg[i]) box(i);
+    const whole = n >= 0.95 * inside;
+    // a rod of squares (a ten in base ten: one long bar cut into 5 or more squares) is coloured whole, as before
+    const long = Math.max(sb.width, sb.height) / Math.max(1, Math.min(sb.width, sb.height));
+    const rw = (x1 - x0 + 1), rh = (y1 - y0 + 1), sq = rw / rh > 0.7 && rw / rh < 1.4;
+    const rod = long >= 4 && sq && n <= 0.22 * inside;
+    if ((whole || rod) && sFilled) { toggleFill(ctx, s); return; }
+    // the colour: the area, grown under the lines drawn over it (up to 3 screen pixels), then 1 soft pixel at the edge
+    for (let k = 0; k < 3 * PART_K; k++) {
+      const add = [];
+      for (let y = Math.max(0, y0 - 1); y <= Math.min(H - 1, y1 + 1); y++) for (let x = Math.max(0, x0 - 1); x <= Math.min(W - 1, x1 + 1); x++) {
+        const i = y * W + x; if (reg[i] || upA[i] < 64 || inA[i] < 8) continue;
+        // only while the line gets darker (towards its middle): never past it into the next part
+        const up = j => reg[j] && upA[i] >= upA[j] - 8;
+        if ((x > 0 && up(i - 1)) || (x < W - 1 && up(i + 1)) || (y > 0 && up(i - W)) || (y < H - 1 && up(i + W))) add.push(i);
+      }
+      if (!add.length) break;
+      add.forEach(i => { reg[i] = 2; box(i); });
+    }
+    const bx = Math.max(0, x0 - 1), by = Math.max(0, y0 - 1), bw = Math.min(W - 1, x1 + 1) - bx + 1, bh = Math.min(H - 1, y1 + 1) - by + 1;
+    const m = new Uint8ClampedArray(bw * bh);
+    for (let y = 0; y < bh; y++) for (let x = 0; x < bw; x++) {
+      const i = (y + by) * W + x + bx;
+      if (reg[i]) { m[y * bw + x] = 255; continue; }
+      if (inA[i] < 8) continue;
+      const nb = (x + bx > 0 && reg[i - 1]) || (x + bx < W - 1 && reg[i + 1]) || (y + by > 0 && reg[i - W]) || (y + by < H - 1 && reg[i + W]);
+      if (nb) m[y * bw + x] = Math.min(inA[i], 255 - lnA[i]);
+    }
+    const doc = svg.ownerDocument, NS = 'http://www.w3.org/2000/svg';
+    const gp = doc.createElementNS(NS, 'g'), im = doc.createElementNS(NS, 'image');
+    gp.dataset.mg = 'cell'; gp.dataset.mgk = 'part'; gp.style.pointerEvents = 'none'; gp._base = s; gp.appendChild(im);
+    gp._m = { m, bw, bh, im };
+    const par = anchor ? anchor.parentNode : svg, M = par.getScreenCTM && par.getScreenCTM(); if (!M) return;
+    const I = M.inverse();
+    im.setAttribute('transform', `matrix(${I.a} ${I.b} ${I.c} ${I.d} ${I.e} ${I.f})`);
+    im.setAttribute('x', sr.left + bx / PART_K); im.setAttribute('y', sr.top + by / PART_K);
+    im.setAttribute('width', bw / PART_K); im.setAttribute('height', bh / PART_K); im.setAttribute('preserveAspectRatio', 'none');
+    // the tapped part's own outline, drawn again over the colour (the outline stays on top)
+    if (anchor === s && paints(cssOf(s), 'stroke')) {
+      const o = s.cloneNode(false), cs = cssOf(s);
+      ['id', 'class', 'data-mg-fill', 'data-mg-c', 'data-mg-a'].forEach(k => o.removeAttribute(k));
+      o.setAttribute('style', `fill:none;stroke:${cs.stroke};stroke-width:${cs.strokeWidth};stroke-opacity:${cs.strokeOpacity};stroke-linejoin:${cs.strokeLinejoin};stroke-linecap:${cs.strokeLinecap};stroke-dasharray:${cs.strokeDasharray}`);
+      gp.appendChild(o);
+    }
+    gp._hit = (x, y) => { const r = im.getBoundingClientRect(); if (!r.width) return false; const px = Math.floor((x - r.left) / r.width * bw), py = Math.floor((y - r.top) / r.height * bh); return px >= 0 && py >= 0 && px < bw && py < bh && m[py * bw + px] > 127; };
+    paintPart(gp, col, alpha());
+    if (anchor) anchor.after(gp); else { const f = [...svg.children].find(c => !/^(defs|style|title|desc)$/i.test(c.tagName)); svg.insertBefore(gp, f || null); }
+    const p2 = gp.parentNode, nx = gp.nextSibling;
+    push(ctx, () => p2.isConnected, () => gp.remove(), () => { if (!gp.isConnected) p2.insertBefore(gp, nx && nx.parentNode === p2 ? nx : null); });
+  }
+  // gp: a part's group (its picture and its outline copy)
+  function paintPart(gp, c, a) {
+    const { m, bw, bh, im } = gp._m, cv = document.createElement('canvas'); cv.width = bw; cv.height = bh;
+    const g = cv.getContext('2d'), d = g.createImageData(bw, bh), n = parseInt(c.slice(1), 16);
+    for (let i = 0; i < m.length; i++) { if (!m[i]) continue; d.data[i * 4] = n >> 16 & 255; d.data[i * 4 + 1] = n >> 8 & 255; d.data[i * 4 + 2] = n & 255; d.data[i * 4 + 3] = Math.round(m[i] * a); }
+    g.putImageData(d, 0, 0);
+    im.setAttribute('href', cv.toDataURL()); gp.setAttribute('data-mg-c', c); gp.setAttribute('data-mg-a', a);
+  }
+  function togglePart(ctx, im) {
+    const was = im.getAttribute('data-mg-c'), wa = +im.getAttribute('data-mg-a'), par = im.parentNode, next = im.nextSibling;
+    const gone = was === col, nc = col, na = alpha();
+    const put = () => { if (!im.isConnected) par.insertBefore(im, next && next.parentNode === par ? next : null); };
+    if (gone) im.remove(); else paintPart(im, nc, na);
+    push(ctx, () => par.isConnected, () => { put(); paintPart(im, was, wa); }, () => { if (gone) im.remove(); else { put(); paintPart(im, nc, na); } });
   }
   function fill(s, c, a) {
     if (!s.hasAttribute('data-mg-fill')) s.setAttribute('data-mg-fill', s.getAttribute('style') || '');
@@ -427,52 +635,6 @@
   window.addEventListener('pointermove', e => { if (erasing === e.pointerId && eraserOn()) eraseAt(e.clientX, e.clientY, eraseR()); }, true);
   const stopErase = e => { if (erasing === e.pointerId) erasing = null; };
   window.addEventListener('pointerup', stopErase, true); window.addEventListener('pointercancel', stopErase, true);
-
-  // a rect cut by lines into squares (a hundred flat, a ten frame) or parts (a fraction bar): the cell under the tap.
-  // A long thin rect cut into squares is a rod: the whole rod is coloured.
-  function cellOf(svg, rect, x, y) {
-    const R = { x: rect.x.baseVal.value, y: rect.y.baseVal.value, w: rect.width.baseVal.value, h: rect.height.baseVal.value };
-    if (!(R.w > 0 && R.h > 0)) return null;
-    const M = rect.getScreenCTM(); if (!M) return null; const Mi = M.inverse();
-    const xs = [], ys = [], tol = Math.min(R.w, R.h) * 0.1;
-    svg.querySelectorAll('line').forEach(l => {
-      const m = l.getScreenCTM(); if (!m) return;
-      const a = new DOMPoint(l.x1.baseVal.value, l.y1.baseVal.value).matrixTransform(m).matrixTransform(Mi);
-      const b = new DOMPoint(l.x2.baseVal.value, l.y2.baseVal.value).matrixTransform(m).matrixTransform(Mi);
-      if (Math.abs(a.x - b.x) < 0.5 && a.x > R.x + 0.5 && a.x < R.x + R.w - 0.5 && Math.min(a.y, b.y) <= R.y + tol && Math.max(a.y, b.y) >= R.y + R.h - tol) xs.push(a.x);
-      else if (Math.abs(a.y - b.y) < 0.5 && a.y > R.y + 0.5 && a.y < R.y + R.h - 0.5 && Math.min(a.x, b.x) <= R.x + tol && Math.max(a.x, b.x) >= R.x + R.w - tol) ys.push(a.y);
-    });
-    const u = v => [...new Set(v.map(q => Math.round(q * 100) / 100))].sort((p, q) => p - q);
-    const X = [R.x, ...u(xs), R.x + R.w], Y = [R.y, ...u(ys), R.y + R.h];
-    if (X.length === 2 && Y.length === 2) return null;
-    if (X.length === 2 || Y.length === 2) {                  // cut one way only: a rod of squares stays whole
-      const n = Math.max(X.length, Y.length) - 1, cw = (X[X.length - 1] - X[0]) / (X.length - 1), ch = (Y[Y.length - 1] - Y[0]) / (Y.length - 1);
-      if (n >= 5 && cw / ch > 0.75 && cw / ch < 1.33) return null;
-    }
-    const p = new DOMPoint(x, y).matrixTransform(Mi);
-    let i = X.findIndex((v, k) => k < X.length - 1 && p.x >= v && p.x <= X[k + 1]), j = Y.findIndex((v, k) => k < Y.length - 1 && p.y >= v && p.y <= Y[k + 1]);
-    if (i < 0 || j < 0) return null;
-    return { x: X[i], y: Y[j], w: X[i + 1] - X[i], h: Y[j + 1] - Y[j], key: i + ',' + j };
-  }
-  function addCell(ctx, rect, c) {
-    const ex = [...rect.parentNode.children].find(n => n.dataset && n.dataset.mg === 'cell' && n._base === rect && n.dataset.mgk === c.key);
-    if (ex) return toggleCell(ctx, ex);
-    const o = rect.ownerDocument.createElementNS('http://www.w3.org/2000/svg', 'rect');
-    ['x', 'y', 'w', 'h'].forEach(k => o.setAttribute({ w: 'width', h: 'height' }[k] || k, c[k]));
-    if (rect.getAttribute('transform')) o.setAttribute('transform', rect.getAttribute('transform'));
-    o.setAttribute('fill', col); o.setAttribute('fill-opacity', alpha()); o.setAttribute('stroke', 'none'); o.dataset.mg = 'cell'; o.dataset.mgk = c.key; o._base = rect;
-    o.style.pointerEvents = 'none';
-    rect.after(o);
-    const par = o.parentNode, next = o.nextSibling;
-    push(ctx, () => par.isConnected, () => o.remove(), () => { if (!o.isConnected) par.insertBefore(o, next && next.parentNode === par ? next : null); });
-  }
-  function toggleCell(ctx, o) {
-    const was = o.getAttribute('fill'), wa = o.getAttribute('fill-opacity') || '1', par = o.parentNode, next = o.nextSibling;
-    const gone = was === col, nc = col, na = String(alpha());
-    if (gone) o.remove(); else { o.setAttribute('fill', nc); o.setAttribute('fill-opacity', na); }
-    push(ctx, () => par.isConnected, () => { o.setAttribute('fill', was); o.setAttribute('fill-opacity', wa); if (!o.isConnected) par.insertBefore(o, next && next.parentNode === par ? next : null); },
-      () => { if (gone) o.remove(); else { o.setAttribute('fill', nc); o.setAttribute('fill-opacity', na); } });
-  }
 
   /* ---------- ✨ magic answer ---------- */
   // a problem's words: stacked fractions read "3/4", no pictures, no answers
@@ -899,7 +1061,7 @@
   }
   function auditSlide(i) {                   // the current slide (the caller shows each in turn)
     const sl = slides[i], o = { boxes: 0, ok: 0, choices: 0, chOk: 0 };
-    if (!sl || /^(Title|Learn)$/.test(sl.dataset.sec) || /answers/i.test((sl.querySelector('.bar span') || {}).textContent || '')) return o;
+    if (!sl || /^(Title|Learn|Where we are)$/.test(sl.dataset.sec) || /answers/i.test((sl.querySelector('.bar span') || {}).textContent || '')) return o;
     const cells = [...sl.querySelectorAll(PROB_SEL)].filter(c => !c.matches('.ylist > li'));
     const probs = cells.length ? cells : [sl];
     probs.forEach(pr => {

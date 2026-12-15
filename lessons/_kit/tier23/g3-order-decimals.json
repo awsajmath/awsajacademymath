@@ -1,0 +1,28 @@
+{
+ "slug": "g3-order-decimals",
+ "lines": {
+  "616634d882": "Say it first: count in 6s to 54 together. Ask, how many 6s?",
+  "0124683ebd": "Smaller: 0.1 = 1 tenth first, then 0.7. Point to the tenths column.",
+  "05132cc508": "Give the first step: the 4 sides 6, 3, 6, 3 are written. Student adds them.",
+  "a422500621": "Smaller: 62 − 45 first (exchange 1 ten). Then 602 − 245.",
+  "ed55655111": "Smaller: 6 > 4 first. Then 6.19 and 4.76. Ask, which ones are greater?",
+  "61ac3636cf": "Point: cover the ones and tenths. Compare only 1 and 8 hundredths.",
+  "afdaa1c9ef": "Fewer: compare 207 and 252 only. Ask, which has fewer tens?",
+  "09d4802a2a": "Smaller: order 3 whole numbers first: 5, 3, 4. Then decimals.",
+  "b4cf2571ea": "Fewer: order 1.68, 1.35 and 1.18 only. The tenths decide.",
+  "842d57b708": "Fewer: order 3.36, 4.23 and 5.21 only. The ones decide.",
+  "4538530b20": "Fewer: read A and B only. Count in tenths from 0.",
+  "fd5f530c5a": "Prerequisite first: which has 1 one? Point to 1.56. Then order the rest.",
+  "151d788a9d": "Fewer: order 4.12, 2.41 and 1.24 only. The ones decide.",
+  "4b03919761": "Fewer: order 0.97, 1.45 and 2.38 only. The ones decide.",
+  "036536d9ff": "Fewer: do 3.2 and 3.8 only. Then ask, getting greater or less?",
+  "5b3ac44d58": "Choice of 2: show only a) and b). Ask, which starts with the least?",
+  "761023f28c": "Fewer: order 0.71, 0.46 and 0.09 only. The tenths decide.",
+  "8bd317d426": "Fewer: check 1.05, 1.62 and 2.1 only. Ask, 1 one and more than 5 tenths?",
+  "dbf4384fb5": "Fewer: order Amir, Omar and Huda only. The tenths decide.",
+  "c7d738a597": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c9a8314ee5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c3aa90ec02": "Prerequisite first: say the tenths: 9, 4, 3. Ask, getting greater or less?",
+  "6b3cc72f27": "Choice of 2: 1.3 or 1.5? Check each is between 1.25 and 1.4."
+ }
+}

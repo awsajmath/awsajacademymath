@@ -1,0 +1,30 @@
+{
+ "slug": "g3-estimate-on-a-number-line-to-10000",
+ "lines": {
+  "7c559d069a": "Smaller: 3 × 3 first, then 9 × 3. Count in 3s on fingers.",
+  "83b7064dbf": "Prerequisite first: count in 5s from 12 to 9 on a clock. Then read the hour.",
+  "28bf07ba61": "Fewer: count all the parts only (10). Then count the white parts.",
+  "6a2360e571": "Fewer: count the notes only, QR 2. Then add the 2 coins.",
+  "bac2e47f2f": "Prerequisite first: half of 10 is 5. Then half of 10 hundreds.",
+  "2c4888d59d": "Prerequisite first: half of 10 is 5. Then half of 10 thousands.",
+  "b63b701ec3": "Give the first step: half of 100 = 50 is written. Student halves 50.",
+  "ee1c5da245": "Say it first: midpoint, estimate, closer. Fold a paper strip and point to the fold.",
+  "81a36153bd": "Act it out: fold a 0 to 100 strip in half. Read the number at the fold.",
+  "133cb0bdce": "Give the first step: mark 1,000 and 2,000 near the arrow. Student says the halfway number.",
+  "c69bc4b545": "Prerequisite first: count the jumps on the line: 2,000, 4,000, 6,000. Then find the arrow.",
+  "93ae541aea": "Choice of 2: point to 2,500 and 5,000. Ask, which is 4,500 closer to?",
+  "a2efd46c07": "Choice of 2: point to 5,000 and 7,500. Ask, which is 7,300 closer to?",
+  "53fa7668dc": "Fewer: match C only: which number is nearly 10,000? Then A.",
+  "6fecdb398a": "Smaller: midpoint 4, so the end is 8. Then midpoint 4,000.",
+  "1f99d731fb": "Prerequisite first: half of 10 is 5. Then half of 1,000.",
+  "3e7f17786e": "Fewer: do the first arrow only. Count in 100s from 6,000.",
+  "1970c22e5b": "Choice of 2: point to where 900 and 9,000 go. Ask, which is near the arrow?",
+  "1d29789175": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "51e33e0471": "Smaller: count jumps on a 0 to 10 line first. Then count in 1,000s.",
+  "d5ed2a4256": "Fewer: do 3,000 only. Ask, is 3,000 less or more than 5,000?",
+  "033ecdc46a": "Fewer: do 3,900 only. Ask, is it near 3,500 or 4,000?",
+  "f59e9fd4b8": "Fewer: estimate C only (nearly 10,000). Then A.",
+  "f82e2a81ef": "Smaller: midpoint 3, so the end is 6. Then midpoint 3,000.",
+  "8592e010d9": "Choice of 2: point to 5,000 and 10,000. Ask, which is the arrow closer to?"
+ }
+}

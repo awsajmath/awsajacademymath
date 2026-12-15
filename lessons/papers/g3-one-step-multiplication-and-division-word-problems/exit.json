@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "One-step multiplication and division word problems",
+  "grade": "G3",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G3_One_step_multiplication_and_division_word_problems-exit-1",
+   "n": 1,
+   "prompt": "There are 3 boxes. Each box has 8 pencils. How many pencils are there?",
+   "kind": "text",
+   "answer_line": "___ × ___ = ___",
+   "read_aloud": "Say: \"There are 3 boxes. Each box has 8 pencils. How many pencils are there?\" Point to the picture.",
+   "ccss": "3.OA.A.3",
+   "source_lesson": {
+    "title": "One-step multiplication and division word problems",
+    "url": "lessons/g3-one-step-multiplication-and-division-word-problems/",
+    "problem": "Exit 1"
+   },
+   "answer": "3 × 8 = 24 pencils",
+   "answer_full": "3 × 8 = 24 pencils",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 122\" width=\"330\" height=\"122\"><path d=\"M6 46 v-10 H324 v10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"165.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">n</text><rect x=\"6.0\" y=\"52\" width=\"106.0\" height=\"62\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"59.0\" y=\"94.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><rect x=\"112.0\" y=\"52\" width=\"106.0\" height=\"62\" fill=\"#f6b26b\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"165.0\" y=\"94.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text><rect x=\"218.0\" y=\"52\" width=\"106.0\" height=\"62\" fill=\"#a8d98a\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"271.0\" y=\"94.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">8</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> × <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "3 boxes of 8 pencils.",
+    "ell": "Read the problem aloud once.",
+    "tier2": "Counters allowed."
+   }
+  },
+  {
+   "id": "G3_One_step_multiplication_and_division_word_problems-exit-2",
+   "n": 2,
+   "prompt": "A 30 cm ribbon is cut into pieces. Each piece is 5 cm long. How many pieces?",
+   "kind": "text",
+   "answer_line": "___ ÷ ___ = ___",
+   "read_aloud": "Say: \"A 30 cm ribbon is cut into pieces. Each piece is 5 cm long. How many pieces?\" Point to the picture.",
+   "ccss": "3.OA.A.3",
+   "source_lesson": {
+    "title": "One-step multiplication and division word problems",
+    "url": "lessons/g3-one-step-multiplication-and-division-word-problems/",
+    "problem": "Exit 2"
+   },
+   "answer": "30 ÷ 5 = 6 pieces",
+   "answer_full": "30 ÷ 5 = 6 pieces",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 122\" width=\"330\" height=\"122\"><path d=\"M6 46 v-10 H324 v10\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"165.0\" y=\"28.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">30 cm</text><rect x=\"6.0\" y=\"52\" width=\"53.0\" height=\"62\" fill=\"#8ec5ee\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"32.5\" y=\"94.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"59.0\" y=\"52\" width=\"53.0\" height=\"62\" fill=\"#f6b26b\" stroke=\"#222\" stroke-width=\"3\"/><text x=\"85.5\" y=\"94.0\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5</text><rect x=\"112.0\" y=\"52\" width=\"212.0\" height=\"62\" fill=\"none\" stroke=\"#222\" stroke-width=\"3\" stroke-dasharray=\"9 6\"/><text x=\"218.0\" y=\"94.0\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">n groups</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> ÷ <span class=\"box\"></span> = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "A 30 cm ribbon in 5 cm pieces.",
+    "ell": "Read the problem aloud once.",
+    "tier2": "Allow a ruler."
+   }
+  }
+ ]
+}

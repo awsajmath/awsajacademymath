@@ -1,0 +1,24 @@
+{
+ "slug": "g1-subtract-from-a-10",
+ "lines": {
+  "57091810d9": "Smaller: double 2 first, 2 + 2. Then double 4.",
+  "b99c600fb5": "Choice of 2: Tuesday or Sunday? Say the days from Sunday first.",
+  "083ef15301": "Smaller: 10 dh + 5 dh first. Then 10 dh + 10 dh + 5 dh.",
+  "f2e7497150": "Give the split: 6 is 3 and 3 is written. Student does 47 + 3, then 50 + 3.",
+  "0caeae10da": "Prerequisite first: 5 + 5 and 9 + 1 make 10. Then 4 + ? = 10.",
+  "cf58e1e906": "Smaller: 10 − 1 first, then 10 − 5.",
+  "6a027299b0": "Smaller: how many tens in 20? Then 50. Count in tens on fingers.",
+  "51a8ca238b": "Prerequisite first: 10 − 4 = 6 alone. Then say 20 − 4 has 1 ten and 6 ones.",
+  "106dbf49ec": "Give the fact: 10 − 4 = 6 is written. Student says 20 − 4.",
+  "aa8694ed9b": "Smaller: 20 − 4 first. Then 80 − 4. Ask, what is the same?",
+  "a965f13642": "Choice of 2: is 20 − 7 more or less than 20? Then 10 − 7 = 3.",
+  "90f2441d3c": "Fewer: do only step 1, 3 + 4 = 7. Then give 10 − 7 = 3 for step 2.",
+  "5bce79dc9d": "Give the fact: 10 − 2 = 8 is written. Student says 20 − 2.",
+  "5bd0d06793": "Smaller: 10 − 1 first, then 40 − 1. Then 40 − 4.",
+  "9ad161947c": "Give the fact: 6 and 4 make 10. Student says 10 − 6, then 70 − 6.",
+  "8b979448d3": "Choice of 2: 56 or 46? Ask, which is less than 50?",
+  "0cb9a4c4aa": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7a09e9fe5b": "Fewer: do only step 1, count the boxes in tens. Then give 10 − 6 = 4.",
+  "00750fff34": "Choice of 2: is 30 − 9 more or less than 30? Then 10 − 9 = 1."
+ }
+}

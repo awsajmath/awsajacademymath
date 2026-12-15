@@ -1,0 +1,30 @@
+{
+ "slug": "g5-add-and-subtract-integers",
+ "scripts": {
+  "fe670668fa": "6,000 is *60 hundreds*. / 2,500 is 25 hundreds. | 60 − 25 = 35. / 6,000 − 2,500 = [3,500].",
+  "f048d64d52": "The digit's *place* / gives its value. / The 4 is in the hundred thousands. | The 4 is worth [400,000].",
+  "465b710365": "4,682 is between 4,000 and 5,000. / A 5 *rounds up* / to the next thousand. | 6 hundreds is 5 or more. / 4,682 rounds to [5,000].",
+  "4dd57d6f55": "*÷ 10* moves each digit / 1 place to the right. | 1,000,000 ÷ 10 = [100,000].",
+  "7f2c9404c8": "Ones under ones. / 3 + 8 = 11. / I *exchange* 10 ones for 1 ten. | 623 + 358 = [981].",
+  "01b6b41897": "10 ones make *1 ten*. | 10 ones = [1] ten.",
+  "6b566c4437": "The digit's *place* / gives its value. / O, T, H, Th, TTh, HTh, M. | The 3 is in the [millions] column.",
+  "55bf8aba09": "Ones under ones, / tens under tens. / 8 + 7 = 15. | I write [5]. / I *exchange* 10 ones / for [1] ten.",
+  "1249a44c2b": "Ones under ones, / *tens under tens*. | 40,367 + 23,412 / = [63,779].",
+  "7237519a7d": "8 + 7 = 15 ones. / I *exchange* 10 ones / for 1 ten. | 34,608 + 29,087 / = [63,695]. / The estimate is 64,000.",
+  "b10c2de8fb": "The top digit is smaller. / I *exchange* 1 / from the next column. | 11 − 4 = [7]. / 12 − 8 = [4]. / 52,316 − 18,245 = [34,071].",
+  "f21cfec9eb": "*Ones under ones*, / not under the first digit. | 438,321 + 421 = [438,742]. / It is [false].",
+  "8e24bc34d1": "Ones under ones. / I *exchange* 10 for 1 / in the next column. | 245,872 + 136,519 / = [382,391].",
+  "085268b74b": "0 − 5: I *exchange* / 1 ten for 10 ones. | 703,450 − 268,125 / = [435,325].",
+  "25b8f23fc9": "299,999 is *1 less* / than 300,000. / I take 300,000, add 1 back. | 834,501 − 300,000 = 534,501. / 534,501 + 1 = [534,502]. / I circle [a].",
+  "8e5e6819ff": "1 + 9 = 10 hundreds. / I *exchange* 10 hundreds / for 1 thousand. | 8,113 + 3,926 = [12,039].",
+  "f1bb8f4686": "5 − 8: I *exchange* / 1 ten for 10 ones. | 640,215 − 312,108 / = [328,107].",
+  "9f83fab2b6": "I *estimate* to check. / 40,000 + 40,000 = 80,000. | 70,128 is [false]. / 38,621 + 41,507 / = [80,128].",
+  "b0de56e6c1": "Ones under ones. / 10 or more: / I *exchange*. | 46,729 + 28,456 / = [75,185].",
+  "cda5494f54": "The top digit is smaller. / I *exchange* 1 / from the next column. | 4,214 − 2,539 = [1,675].",
+  "0be3696fd8": "Ones under ones, / *tens under tens*. | 56,307 + 21,452 / = [77,759].",
+  "4fe501fc64": "*Ones under ones*. / The millions digit / has nothing under it. | 1,245,630 + 368,452 / = [1,614,082].",
+  "d8882ea2ea": "Money in: I *add*. / Money spent: I *subtract*. | 12,450 + 9,875 = [22,325]. / 22,325 − 15,000 = [7,325]. / QR [7,325] is left.",
+  "ff8441d84f": "9,999 is *1 less* / than 10,000. / I add 10,000, take away 1. | 72,000 + 10,000 = 82,000. / 82,000 − 1 = [81,999].",
+  "530d38fcca": "199,999 is *1 less* / than 200,000. / I take 200,000, add 1 back. | 625,300 − 200,000 = 425,300. / 425,300 + 1 = [425,301]. / I circle [a]."
+ }
+}

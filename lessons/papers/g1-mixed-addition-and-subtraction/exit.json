@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Mixed addition and subtraction",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Mixed_addition_and_subtraction-exit-1",
+   "n": 1,
+   "prompt": "Use base 10. Read the symbol first.",
+   "kind": "text",
+   "answer_line": "45 + 16 = ___    45 − 16 = ___",
+   "read_aloud": "Say: \"Use base 10. Read the symbol first.\" Point to the picture.",
+   "ccss": "1.NBT.C.4, 1.OA.A.1",
+   "source_lesson": {
+    "title": "Mixed addition and subtraction",
+    "url": "lessons/g1-mixed-addition-and-subtraction/",
+    "problem": "Exit 1"
+   },
+   "answer": "61 · 29",
+   "answer_full": "61 · 29",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 136 138\" width=\"136\" height=\"138\"><rect x=\"4\" y=\"4\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"4\" y=\"17\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"4\" y=\"30\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"4\" y=\"43\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"4\" y=\"56\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"4\" y=\"69\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"4\" y=\"82\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"4\" y=\"95\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"4\" y=\"108\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"4\" y=\"121\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"24\" y=\"4\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"24\" y=\"17\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"24\" y=\"30\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"24\" y=\"43\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"24\" y=\"56\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"24\" y=\"69\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"24\" y=\"82\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"24\" y=\"95\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"24\" y=\"108\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"24\" y=\"121\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"44\" y=\"4\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"44\" y=\"17\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"44\" y=\"30\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"44\" y=\"43\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"44\" y=\"56\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"44\" y=\"69\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"44\" y=\"82\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"44\" y=\"95\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"44\" y=\"108\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"44\" y=\"121\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"64\" y=\"4\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"64\" y=\"17\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"64\" y=\"30\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"64\" y=\"43\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"64\" y=\"56\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"64\" y=\"69\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"64\" y=\"82\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"64\" y=\"95\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"64\" y=\"108\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"64\" y=\"121\" width=\"13\" height=\"13\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"94\" y=\"121\" width=\"13\" height=\"13\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"113\" y=\"121\" width=\"13\" height=\"13\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"94\" y=\"102\" width=\"13\" height=\"13\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"113\" y=\"102\" width=\"13\" height=\"13\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/><rect x=\"94\" y=\"83\" width=\"13\" height=\"13\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"1.3\"/></svg>",
+   "work": "<p class=\"frame\">45 + 16 = <span class=\"box\"></span> &nbsp;&nbsp; 45 − 16 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we add and subtract with base 10.",
+    "ell": "Read each symbol aloud first.",
+    "tier2": "Base 10 on the table; one at a time, the other covered."
+   }
+  },
+  {
+   "id": "G1_Mixed_addition_and_subtraction-exit-2",
+   "n": 2,
+   "prompt": "Fatima says: “11 more than my number is 68.” What is Fatima's number?",
+   "kind": "text",
+   "answer_line": "68 ___ 11 = ___",
+   "read_aloud": "Say: \"Fatima says: “11 more than my number is 68.” What is Fatima's number?\" Point to the picture.",
+   "ccss": "1.NBT.C.4, 1.OA.A.1",
+   "source_lesson": {
+    "title": "Mixed addition and subtraction",
+    "url": "lessons/g1-mixed-addition-and-subtraction/",
+    "problem": "Exit 2"
+   },
+   "answer": "68 − 11 = 57",
+   "answer_full": "68 − 11 = 57",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 328 104\" width=\"328\" height=\"104\"><rect x=\"4\" y=\"4\" width=\"320\" height=\"48\" fill=\"#fff1c9\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"164.0\" y=\"36.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" text-anchor=\"middle\">68</text><rect x=\"4\" y=\"52\" width=\"268.2352941176471\" height=\"48\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"272.2352941176471\" y=\"52\" width=\"51.76470588235294\" height=\"48\" fill=\"#dcebfa\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"298.11764705882354\" y=\"84.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" text-anchor=\"middle\">11</text></svg>",
+   "work": "<p class=\"frame\">68 <span class=\"box sm\"></span> 11 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find Fatima's number.",
+    "ell": "Frame: “68 is the whole, so I subtract.”",
+    "tier2": "Point to the bar: whole and parts."
+   }
+  }
+ ]
+}

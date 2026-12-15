@@ -1,0 +1,33 @@
+{
+ "slug": "g1-count-in-2s-5s-and-10s",
+ "scripts": {
+  "df029cba9f": "7 and 3 *make 10*. | 10 − 7 = [3].",
+  "d45eee213d": "A hexagon has *6 sides*. / I count each side once. | The hexagon is / [in the middle].",
+  "6cc69c0b72": "I look at the *tens* first. / 64 has 6 tens. / 46 has 4 tens. | [64] is greater / than 46.",
+  "388db13647": "A rod is *1 ten*. / Count tens, then ones. | 3 tens and 5 ones / is [35].",
+  "a3c3301368": "Count in *5s*: / add 5 each time. | 5, 10, 15, / [20].",
+  "ae47e21de0": "Count on in *1s*: / 1 more each time. | 86, 87, / [88], [89].",
+  "6903cd2a26": "*Equal groups* / have the same amount. | Each plate has / [2] counters.",
+  "3859f2f0cf": "Count in *2s*: / add 2 each time. | 2, 4, 6. / 6 + 2 = [8].",
+  "65f5d657d5": "Each tower is *2*. / Count in 2s: / add 2 each time. | 2, 4, 6, 8, 10, / [12], [14].",
+  "79a203e9dc": "Each plate is *5*. / Count in 5s: / add 5 each time. | 5, 10, [15], / [20], [25], [30].",
+  "d80f13e03e": "Each rod is *10*. / Count in 10s: / add 10 each time. | 10, 20, [30], / [40], [50].",
+  "79ad0c0637": "Each tower is *2*. / The last tower / is 2 more. | 2, 4, 6, 8, 10, / [12].",
+  "e7e359750b": "Count in *2s*: / add 2 each time. | 4, 6, [8], [10], [12], / [14], [16], [18], 20.",
+  "bdf02f4d6a": "Count in *5s*: / add 5 each time. | 5, 10, [15], [20], [25], / [30], [35], [40], 45.",
+  "922257ace6": "Count *back* in 2s: / take away 2 each time. | 18, 16, [14], [12], [10], / [8], [6], [4], 2.",
+  "4eccc18dcb": "Count in *5s*. / The 5s end / in 5 or 0. | [5], [10], [15], [20], [25], / [30], [35], [40], [45], [50].",
+  "2b975669cf": "Each plate has *2*. / Count in 2s. | 2, 4, [6], [8], / [10], [12], [14].",
+  "eb7ecfe1f4": "Each plate is *5*. / Count in 5s. | 5, 10, [15], [20].",
+  "f156dff8ac": "Each rod is *10*. / Count in 10s. | 10, 20, [30], / [40], [50], [60].",
+  "37c1f4cb62": "Count in *5s*: / add 5 each time. | 60, 65, 70, / [75], [80], 85.",
+  "9e682810b7": "Count *back* in 10s: / take away 10 each time. | 82, [72], / [62], [52].",
+  "1aaa90670e": "Count in *2s*: / add 2 each time. | 0, 2, [4], [6], / 8, [10], 12.",
+  "790704402e": "Count in *5s*: / add 5 each time. | 20, 25, [30], / [35], 40, [45].",
+  "1761249ae0": "Count in *10s*: / add 10 each time. | 30, 40, [50], [60], / 70, [80], 90.",
+  "589ad28bfa": "Count *back* in 5s: / take away 5 each time. | 55, 50, [45], / [40], 35, [30].",
+  "c5455d1b40": "2s go 2, 4, 6, 8. / The 5s end / in *5 or 0*. | [9] does not belong. / [26] does not belong.",
+  "e27ae7b033": "10 more or 10 less: / the *ones stay* 7. | [47], [57], [67]. / [27], [17], [7].",
+  "0f8e24371f": "Counting in 5s from 0, / every number ends / in *5 or 0*. | 32 ends in 2. / I circle [No]."
+ }
+}

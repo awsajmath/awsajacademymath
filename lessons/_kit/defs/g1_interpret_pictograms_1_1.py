@@ -93,7 +93,7 @@ L["guide"] = guide(
            "“Does more mean add here? Show me.”", "“Which is most popular? How can you tell without counting?”"],
     routine="Read the key, count the row, say the total; to compare, find the gap.",
     route=["Read the key.", "Count one row: cheese 7.", "Most and least: longest and shortest row.", "How many more: ring the gap (7 − 5 = 2).",
-           "An empty row is 0.", "Total: add the rows."],
+           "An empty row is 0.", "Put together: add the rows."],
     ido_watch=["<b>Adds for how many more (12):</b> “More is the gap. Ring the extra squares.”",
                "<b>Recounts every symbol:</b> “Count on from the shorter row.”"],
     talk="Partner A says a row total. Partner B finds the gap to the next row and says “___ more chose ___ than ___.”",

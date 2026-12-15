@@ -78,8 +78,8 @@ L = dict(
         dict(stars=1, prompt="Order from smallest to greatest.", work=choices([670, 760, 607]) + fr(O3), a="607, 670, 760"),
         dict(stars=1, prompt="Order from greatest to smallest.", work=choices([384, 438, 348]) + fr(O3), a="438, 384, 348"),
         dict(stars=2, prompt="Order from smallest to greatest.", work=choices([516, 165, 561, 156]) + fr(O4), a="156, 165, 516, 561"),
-        dict(stars=2, prompt="Order the prices from most to least.", work=choices(["250 dirhams", "205 dirhams", "520 dirhams"]) + fr(O3 + " dirhams"),
-             a="520, 250, 205 dirhams"),
+        dict(stars=2, prompt="Order the prices from most to least.", work=choices(["250 riyals", "205 riyals", "520 riyals"]) + fr(O3 + " riyals"),
+             a="520, 250, 205 riyals"),
         dict(stars=2, prompt="Circle all the numbers greater than 450.", work=choices([405, 504, 499, 450, 540]), a="504, 499 and 540"),
         dict(stars=3, prompt="The numbers are in ascending order. Write the missing digit.", work=big(f"325, 3{SBOX}5, 345"), a="3 (335)"),
         dict(stars=3, prompt="Order from smallest to greatest.", work=choices([909, 99, 990, 900]) + fr(O4),
@@ -87,8 +87,8 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Order from smallest to greatest.", work=choices([412, 718, 429, 405]) + fr(O4), a="405, 412, 429, 718"),
-        dict(wide=True, prompt="Order the prices from most to least.", work=choices(["195 dirhams", "179 dirhams", "279 dirhams", "199 dirhams"]) + fr(O4),
-             a="279, 199, 195, 179 dirhams"),
+        dict(wide=True, prompt="Order the prices from most to least.", work=choices(["195 riyals", "179 riyals", "279 riyals", "199 riyals"]) + fr(O4),
+             a="279, 199, 195, 179 riyals"),
     ],
 )
 L["student_intro"] = "In this lesson we will order numbers to 1,000. We compare the hundreds first, then the tens, then the ones."
@@ -167,7 +167,7 @@ attach(L, {
           "Frame: “438 is the greatest.”", "H T O chart.", "Smallest first. Response: “Greatest first.”", tell="“Greatest to smallest.”", tools=[PV(438)]),
         N("In this problem we order 4 numbers.", "156, 165 (1 hundred), then 516, 561 (5 hundreds).", ["Group by hundreds.", "Then the tens.", "156, 165, 516, 561."],
           "Frame: “156 is the smallest.”", "Write them in a H T O chart.", "Missing a number. Response: “Cross off each one.”", tell="“Cross off as you go.”"),
-        N("In this problem we order prices.", "520 dirhams is the most, then 250, then 205.", ["Hundreds: 520.", "250 before 205."], "Frame: “520 dirhams is the most.”",
+        N("In this problem we order prices.", "520 riyals is the most, then 250, then 205.", ["Hundreds: 520.", "250 before 205."], "Frame: “520 riyals is the most.”",
           "H T O chart.", "Least first. Response: “Most first.”", tell="“Most to least: greatest first.”", tools=[PV(520)]),
         N("In this problem we circle all greater than 450.", "504 and 540 have 5 hundreds. 499 has 4 hundreds and 9 tens: greater than 450.",
           ["Compare each with 450.", "Circle 504, 499, 540."], "Frame: “499 is greater than 450.”", "Number line 400 to 600.",
@@ -237,14 +237,14 @@ _add_support(L, {
              S(["Write each list on number cards.", "Check: does each number get bigger? Use a H T O chart."], ["Number line 100 to 300: mark 123, 132, 213. They go left to right."],
                "“Ascending means each number is greater than the one before.”", [{"k": "numcards", "from": 1, "to": 3}, NL(100, 300, 10)])],
     "youdo": [_ord([152, 125, 215]), _ord([670, 760, 607]), _ord([384, 438, 348], desc=True), _ord([516, 165, 561, 156]),
-              _ord([250, 205, 520], desc=True, unit="dirhams"),
+              _ord([250, 205, 520], desc=True, unit="riyals"),
               S(["Build 450 on a chart. Build each number below it.", "More hundreds, or same hundreds and more tens: greater."],
                 ["Number line 400 to 550: mark 450. Circle the numbers to its right."], "“Greater than 450 means to the right of 450. 450 itself is not greater.”",
                 [NL(400, 550, 10), PV(450)]),
               S(["Number cards 325 and 345.", "Try 3_5 with tens 2, 3, 4. Only 335 fits between."], ["Number line 320 to 350: mark 325 and 345. 335 is in the middle."],
                 "“The middle number must be between the other two.”", [NL(320, 350, 5)]),
               _ord([909, 99, 990, 900])],
-    "exit": [_ord([412, 718, 429, 405]), _ord([195, 179, 279, 199], desc=True, unit="dirhams")],
+    "exit": [_ord([412, 718, 429, 405]), _ord([195, 179, 279, 199], desc=True, unit="riyals")],
 })
 
 L["warm4_guides"] = [
@@ -382,14 +382,14 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [606, 607, 608], 'answer': 607, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [669, 670, 671], 'answer': 670, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [759, 760, 761], 'answer': 760, 'card': 'number'}], correct_when='Says it (or points while the adult says it): 607, 670, 760', tool={'k': 'pvchart', 'cols': ['H', 'T', 'O'], 'digits': '607'}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [437, 438, 439], 'answer': 438, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [383, 384, 385], 'answer': 384, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [347, 348, 349], 'answer': 348, 'card': 'number'}], correct_when='Says it (or points while the adult says it): 438, 384, 348', tool={'k': 'pvchart', 'cols': ['H', 'T', 'O'], 'digits': '438'}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [155, 156, 157], 'answer': 156, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [164, 165, 166], 'answer': 165, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [515, 516, 517], 'answer': 516, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [560, 561, 562], 'answer': 561, 'card': 'number'}], correct_when='Says it (or points while the adult says it): 156, 165, 516, 561', tool={'k': 'pvchart', 'cols': ['H', 'T', 'O'], 'digits': '516'}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [519, 520, 521], 'answer': 520, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [249, 250, 251], 'answer': 250, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [204, 205, 206], 'answer': 205, 'card': 'number'}], correct_when='Says it (or points while the adult says it): 520, 250, 205 dirhams', tool={'k': 'pvchart', 'cols': ['H', 'T', 'O'], 'digits': '520'}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [519, 520, 521], 'answer': 520, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [249, 250, 251], 'answer': 250, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [204, 205, 206], 'answer': 205, 'card': 'number'}], correct_when='Says it (or points while the adult says it): 520, 250, 205 riyals', tool={'k': 'pvchart', 'cols': ['H', 'T', 'O'], 'digits': '520'}),
         dict(mode='tap', card='number', prompt='Point to all the numbers greater than 450.', choices=[405, 504, 499, 450, 540], answers=[504, 499, 540], correct_when='Points to 504, 499 and 540', tool={'k': 'pvchart', 'cols': ['H', 'T', 'O'], 'digits': '450'}),
         dict(mode='say', prompt='Tell me the missing digits.', frame='The missing digits are ___ and ___ and ___.', correct_when='Says them (or holds up the digit cards): 3 (335)', tool={'k': 'numberline', 'from': 320, 'to': 350, 'step': 5, 'labels': 'all'}),
         dict(mode='say', prompt='Tell me the order, from the start.', frame='___, then ___, then ___, then ___.', correct_when='Says it (or points while the adult says it): 99, 900, 909, 990. 99 has no hundreds; then compare the tens.', tool={'k': 'pvchart', 'cols': ['H', 'T', 'O'], 'digits': '909'}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [404, 405, 406], 'answer': 405, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [411, 412, 413], 'answer': 412, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [428, 429, 430], 'answer': 429, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [717, 718, 719], 'answer': 718, 'card': 'number'}], correct_when='Says it (or points while the adult says it): 405, 412, 429, 718', tool={'k': 'pvchart', 'cols': ['H', 'T', 'O'], 'digits': '412'}),
-        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [278, 279, 280], 'answer': 279, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [198, 199, 200], 'answer': 199, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [194, 195, 196], 'answer': 195, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [178, 179, 180], 'answer': 179, 'card': 'number'}], correct_when='Says it (or points while the adult says it): 279, 199, 195, 179 dirhams', tool={'k': 'pvchart', 'cols': ['H', 'T', 'O'], 'digits': '195'}),
+        dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [278, 279, 280], 'answer': 279, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [198, 199, 200], 'answer': 199, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [194, 195, 196], 'answer': 195, 'card': 'number'}, {'prompt': 'then ___.', 'choices': [178, 179, 180], 'answer': 179, 'card': 'number'}], correct_when='Says it (or points while the adult says it): 279, 199, 195, 179 riyals', tool={'k': 'pvchart', 'cols': ['H', 'T', 'O'], 'digits': '195'}),
     ],
 })
 

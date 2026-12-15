@@ -29,6 +29,9 @@ def entry(x):
     e = {'path': x['path'], 'sheet': x['sheet'], 'title': us_title(x['title']), 'grade': x['grade']}
     if x.get('extra'):
         e['extra'] = x['extra']            # Extra Practice PDF: a 3rd choice in the READY popup
+    ak = x['path'].rstrip('/') + '/answers.pdf'
+    if os.path.isfile(os.path.join(os.path.dirname(os.path.abspath(idx)), '..', ak)):
+        e['answers'] = ak                  # answer key PDF (12 Dec, area model division lessons): a READY choice too
     if x.get('enrichment'):
         e['enr'] = 1                       # beyond CCSS: listed under "Enrichment (beyond CCSS)", ENRICHMENT tag
     m = re.search(r'WRM (Reception|Year \d) · (Autumn|Spring|Summer) Block (\d+) · Step (\d+)', x.get('wrm') or '')
@@ -194,7 +197,7 @@ insert('agg.sups.map((s,i)=>React.createElement("span",{key:i},i>0?" · ":"",s.t
 #      The paperclip's READY box (first in the list) shows the same 3 buttons.
 READY_MENU = (r'''/*READY_MENU*/function readyOpts(cl){const o=[{k:"slides",href:cl.path+"#slides",icon:"🖥",t:"Presentation",s:"The lesson slides, with pens, tools and teacher notes",bg:"#2E7D32",fg:"#fff",bd:"#1B5E20"},'''
               r'''{k:"sheet",href:cl.sheet,icon:"📄",t:"Student sheet",s:"PDF, ready to print",bg:"#fff",fg:"#1B5E20",bd:"#2E7D32"}];'''
-              r'''if(cl.extra)o.push({k:"extra",href:cl.extra,icon:"➕",t:"Extra Practice",s:"PDF, more problems for early finishers",bg:"#fff",fg:"#5B2A86",bd:"#8E5BB5"});o.push({k:"print",href:cl.path+"#print",icon:"🖨",t:"Print…",s:"Tick parts: warm-up, lesson, Extra Practice, teacher wording",bg:"#fff",fg:"#7a5400",bd:"#e0a800"});return o;}'''
+              r'''if(cl.extra)o.push({k:"extra",href:cl.extra,icon:"➕",t:"Extra Practice",s:"PDF, more problems for early finishers",bg:"#fff",fg:"#5B2A86",bd:"#8E5BB5"});if(cl.answers)o.push({k:"answers",href:cl.answers,icon:"✅",t:"Answer key",s:"PDF, the student sheet and Extra Practice with every answer filled in",bg:"#fff",fg:"#B71C1C",bd:"#C62828"});o.push({k:"print",href:cl.path+"#print",icon:"🖨",t:"Print…",s:"Tick parts: warm-up, lesson, Extra Practice, teacher wording",bg:"#fff",fg:"#7a5400",bd:"#e0a800"});return o;}'''
               r'''function ReadyBtn({o,onPick}){return React.createElement("a",{href:o.href,target:"_blank",rel:"noreferrer","data-ready-opt":o.k,onClick:e=>{e.stopPropagation();if(onPick)onPick();},onMouseDown:e=>e.stopPropagation(),'''
               r'''style:{display:"flex",alignItems:"center",gap:12,padding:"10px 13px",minHeight:58,borderRadius:10,textDecoration:"none",background:o.bg,color:o.fg,border:"2px solid "+o.bd,boxShadow:"0 1px 2px rgba(0,0,0,.08)",textAlign:"left"}},'''
               r'''React.createElement("span",{style:{fontSize:25,lineHeight:1,flex:"none",width:30,textAlign:"center"}},o.icon),'''

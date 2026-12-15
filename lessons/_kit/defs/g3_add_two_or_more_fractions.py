@@ -225,7 +225,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="Add 3 walks. Write the total in km.",
         point="★★★ Add three distances: 15/8 km = 1 7/8 km.",
         steps="1. Write the three fractions: 5/8 + 7/8 + 3/8. 2. Add the numerators: 15. 3. 15/8 km. 4. 8/8 is 1 km, so 1 7/8 km.",
-        tell="“Altogether means add all three. Check if your answer is more than 1 km.”",
+        tell="“Put together: add all three. Check if your answer is more than 1 km.”",
         ell="Pre-teach “altogether” (add them all) and “km” (kilometer). Frame: “They walk ___ km.”",
         tier2="Draw two bars of eighths.",
         watch="Adding only two walks, or writing 15/24. Response: “Who walks? Add all three. The parts stay eighths.”",

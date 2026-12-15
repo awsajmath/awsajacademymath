@@ -37,9 +37,10 @@ def _u(p, q):
     return dx / L, dy / L
 
 
-def _amark(V, P1, P2, label=None, right=False, r=34, fs=28, col=BLU, lr=None):
+def _amark(V, P1, P2, label=None, right=False, r=34, fs=28, col=BLU, lr=None, fit=False):
     """the mark for the angle at V between rays V->P1 and V->P2 (the smaller turn): a square when right, else an arc;
-    the label sits on the bisector, just outside the arc."""
+    the label sits on the bisector, just outside the arc. fit=True (picture fixes, G5): a narrow angle pushes its
+    label further along the bisector until the label fits between the two sides (default off: unchanged)."""
     u1, u2 = _u(V, P1), _u(V, P2)
     b = ""
     if right:
@@ -59,6 +60,10 @@ def _amark(V, P1, P2, label=None, right=False, r=34, fs=28, col=BLU, lr=None):
         L = math.hypot(bx, by) or 1
         bx, by = bx / L, by / L
         d = lr or (r + fs * 0.95)
+        if fit and not lr:
+            th = math.acos(max(-1.0, min(1.0, u1[0] * u2[0] + u1[1] * u2[1])))
+            half = max(0.3 * fs * len(str(label)), 0.42 * fs) + 6
+            d = max(d, half / max(math.sin(th / 2), 0.2))
         b += T(V[0] + bx * d, V[1] + by * d + fs * 0.35, label, fs, fill=RED if label in ("a", "b", "c", "d", "?") else col)
     return b
 
@@ -76,7 +81,7 @@ def _ticks(P, Q, n, L=13, col=INK):
 
 
 def fig(pts, sides=None, angs=None, right=(), ticks=None, lines=(), marks=(), fill=FILL, fs=28, ar=34, pad=None,
-        verts=None, write=False, dashed=(), closed=True, afs=None):
+        verts=None, write=False, dashed=(), closed=True, afs=None, afit=False):
     """a labeled figure. pts: polygon corners (x, y), y down. sides: {i: "8 cm"} on side i (pts[i] to pts[i+1]),
     written outside the shape. angs: {i: "60°" or "a"} at corner i (inside, with an arc). right: corners with a
     right-angle square. ticks: {i: n} equal-side dashes. lines: extra segments ((x, y), (x, y)) such as diagonals.
@@ -113,7 +118,7 @@ def fig(pts, sides=None, angs=None, right=(), ticks=None, lines=(), marks=(), fi
             if lab:
                 b += _amark(V, A, B_, lab, False, 0.01, afs, lr=ar + afs)
         elif lab:
-            b += _amark(V, A, B_, lab, False, ar, afs)
+            b += _amark(V, A, B_, lab, False, ar, afs, fit=afit)
     for m in marks:
         V, P1, P2 = [(q[0] + ox, q[1] + oy) for q in m[:3]]
         lab = m[3] if len(m) > 3 else None
@@ -187,7 +192,7 @@ def sline(degs, labels, R=200, fs=42, right=(), letters=None):
     return nc(uniq(svg._svg(round(2 * R + 60), round(O[1] + 20), b)))
 
 
-def tri(A, B, base=320, labels=("", "", ""), ticks=None, right=(), sides=None, fs=32, verts=None, flip=False):
+def tri(A, B, base=320, labels=("", "", ""), ticks=None, right=(), sides=None, fs=32, verts=None, flip=False, afit=False):
     """a triangle drawn from its base angles A (left) and B (right), base horizontal at the bottom. labels: at
     (left, right, top). ticks: {side: n} with sides 0 = base, 1 = right side, 2 = left side."""
     A, B = min(max(A, 33), 62), min(max(B, 33), 62)       # drawn not to scale: no very thin triangles
@@ -200,7 +205,7 @@ def tri(A, B, base=320, labels=("", "", ""), ticks=None, right=(), sides=None, f
     if flip:
         pts = [(x, -y) for x, y in pts]
     angs = {i: t for i, t in enumerate(labels) if t}
-    return fig(pts, angs=angs, ticks=ticks, right=right, sides=sides, fs=fs, verts=verts, ar=40)
+    return fig(pts, angs=angs, ticks=ticks, right=right, sides=sides, fs=fs, verts=verts, ar=40, afit=afit)
 
 
 # ---------------------------------------------------------------- tables

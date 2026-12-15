@@ -1,0 +1,30 @@
+{
+ "slug": "g4-subtract-decimals-with-different-numbers-of-decimal-places",
+ "lines": {
+  "60d5375615": "Give the fact: 9 × 7 = 63 is written. Student says 63 ÷ 7.",
+  "71cd714894": "Smaller: 1 hour = 60 minutes first. Then add 60 more.",
+  "33e0dfed41": "Choice of 2: 360 or 370. Ask, is 367 before or after 365?",
+  "c24e7e7c2e": "Smaller: a 3 by 2 rectangle first (6 squares). Then 6 by 4.",
+  "abde31ed16": "Prerequisite first: 6 − 3 and 8 − 4. Then say them as tenths and ones.",
+  "40de51ec17": "Choice of 2: 4.07 or 4.70. Ask, which has 7 tenths?",
+  "6f6258ba09": "Prerequisite first: 1 ten is 10 ones. Then 1 tenth is 10 hundredths.",
+  "6f96249790": "Say it first: 1.3 is the same as 1.30. Then point to each column: 1 one, 3 tenths, 0 hundredths.",
+  "3e1aaccbe3": "Give the first step: 1.30 is written under 6.73. Student subtracts each column.",
+  "cc48aeaf71": "Smaller: 3.1 − 1.6 first (one exchange). Then 3.18 − 1.60.",
+  "5a0c0c5167": "Prerequisite first: 1 tenth = 10 hundredths. Then write 7.2 as 7.20.",
+  "fd70995fb0": "Give the first step: 1.20 is written under 5.36. Student subtracts each column.",
+  "d5d87076a4": "Smaller: 0.60 − 0.38 first (0.22). Then 7.60 − 2.38.",
+  "8e92c235a5": "Choice of 2: A or B. Point to the decimal points only. Ask, are they in one line?",
+  "482f8e4d04": "Smaller: QR 10 − QR 5.50 first (QR 4.50). Then QR 10.00 − QR 5.55.",
+  "732b840ea4": "Give the first step: 3.50 is written under 5.36. Student subtracts with one exchange.",
+  "e81f0a62bd": "Choice of 2: show only a) 5.35 and b) 4.35. Check with + 3.65.",
+  "5ea8d89743": "Fewer: do step 1 only: 54.3 − 7.2 = 47.1. Then step 2.",
+  "4ac6366c75": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0225a16227": "Give the first step: 4.70 is written under the points. Student subtracts with one exchange.",
+  "de2d048c41": "Give the first step: 1.80 is written under 9.59. Student subtracts each column.",
+  "473f77d050": "Fewer: check a) 5 − 2.5 and b) 4.75 − 2.2 only. Write 5.0 and 2.20 first.",
+  "fc0bd46a74": "Give the first step: 2.60 is written. Student subtracts 0.52 with one exchange.",
+  "afb88dddef": "Pair it: 4.90 − 3.84 next to Tiny's 1.14. Ask, what did Tiny do with the 0?",
+  "01a26e8277": "Smaller: 9.50 − 3.80 first (no hundredths exchange). Then 9.50 − 3.82."
+ }
+}

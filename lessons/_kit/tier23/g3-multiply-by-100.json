@@ -1,0 +1,31 @@
+{
+ "slug": "g3-multiply-by-100",
+ "lines": {
+  "24c26d8dd0": "Give the first step: 10 × 6 = 60 is written. Student takes away 1 group of 6.",
+  "56fcac0bee": "Smaller: 4 × 10 first (4 ones become 4 tens). Then 34 × 10.",
+  "45bdc9a88b": "Fewer: count the notes only (QR 10). Then name the coin.",
+  "733c389565": "Give the first step: the hour is 2 is written. Student counts the minutes in 5s.",
+  "9867e2fa4f": "Smaller: 2 hundreds first (100, 200). Then 4 hundreds.",
+  "954e4e9be4": "Say it first: count in 10s to 100 together. Ask, how many tens?",
+  "ae2d91b28c": "Smaller: the 3 in 350 first (3 hundreds). Then the 3 in 1,350.",
+  "3daa4ee2c1": "Smaller: 4 × 100 first (4 ones become 4 hundreds). Then 14 × 100.",
+  "7286098450": "Smaller: 2 hundreds first (100, 200). Then 4.",
+  "6b9c169a98": "Give the first step: 14 × 10 = 140 is written. Student does × 10 again.",
+  "9e37b92619": "Choice of 2: show only 7 × 100 and 7 + 100. Ask, which is 7 groups of 100?",
+  "4d4f059770": "Fewer: do 5 × 1 and 5 × 10 only. Ask, where did the 5 move?",
+  "df17435479": "Give the first step: 29 × 10 = 290 is written. Student does × 10 again.",
+  "3baf4e7abf": "Smaller: 3 notes first (100, 200, 300). Then 6 notes.",
+  "71462616cf": "Give the first step: 45 × 10 = 450 is written. Student finds 45 × 100, then compares.",
+  "bae697397c": "Fewer: do 2 × 100 only. Count in 100s on fingers.",
+  "bddeefede9": "Fewer: do ? × 100 = 6,500 only. Choice of 2: 65 or 650?",
+  "4273b3e7ce": "Fewer: try 34 and 36 only. Write each × 100 under the card.",
+  "60e1667573": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "38878db69a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a90b448c3e": "Give the first step: 32 × 10 = 320 is written. Student does × 10 again.",
+  "46168dcd24": "Smaller: 3 boxes first (100, 200, 300). Then 8 boxes.",
+  "e7e3830098": "Smaller: 3 × 100 and 100 × 3 first. Ask, same or not? Then 36.",
+  "524ea91a06": "Fewer: do 9 × 100 only. Say 9 hundreds.",
+  "137432730a": "Fewer: write both numbers only (1,700 and 1,580). Ask, who has more?",
+  "dcf1c7e2e8": "Smaller: 3 boxes first (100, 200, 300). Then 8 boxes."
+ }
+}

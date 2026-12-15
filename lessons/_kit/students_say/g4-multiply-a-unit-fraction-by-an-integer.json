@@ -1,0 +1,30 @@
+{
+ "slug": "g4-multiply-a-unit-fraction-by-an-integer",
+ "scripts": {
+  "5de27cd8cf": "9 is 1 *less* than 10. / 6 × 10 = 60. | 60 − 6 = [54]. / 6 × 9 = [54].",
+  "ab187b139a": "I jump to / the *next hour* first. | To 4:00 is [35] minutes. / Then [10] more minutes. / 35 + 10 = [45] minutes.",
+  "b6debcb0ed": "*Perimeter* is the distance / all the way around. | 6 + 6 = [12]. / 4 + 4 = [8]. / The perimeter is [20] cm.",
+  "786cf11e4b": "3,684 is between / 3,600 and 3,700. / It is *past halfway*, 3,650. | 3,684 rounds / to [3,700].",
+  "d01fdfbb2f": "The parts are all *fifths*. / I add the numerators. | 1 + 1 + 1 = [3]. / So [3] fifths.",
+  "434d12df92": "*4 fourths* make 1 whole. | 7 fourths = / 1 and [3] fourths.",
+  "f524260b02": "*Lots of* means / equal groups. | 3 + 3 + 3 + 3 / = [4] × 3.",
+  "a073006e83": "*4 fourths* make 1 whole. | 7 fourths = / 1 and [3] fourths.",
+  "285c55011f": "A *unit fraction* / has numerator 1. / The *denominator stays* the same. | 3 × 1 fifth / = [3] fifths.",
+  "2230a9d43c": "3 lots of 1 eighth. / The *parts stay* eighths. | Adding: [3] eighths. / 3 × 1 eighth = [3] eighths.",
+  "29b0aa2d5f": "I multiply the *numerator*. / 2 halves make 1 whole. | 1 half × 7 = [7] halves / = [3 and 1 half].",
+  "55e8d13de1": "Each part is *1 tenth*. / I count the shaded parts. | 4 × 1 tenth / = [4] tenths.",
+  "145ea288ca": "I multiply the *numerator*. / The denominator stays the same. | 6 × 1 seventh / = [6] sevenths.",
+  "c09eff3423": "I multiply the *numerator*. / 8 eighths make 1 whole. | 3 × 5 eighths = [15] eighths / = [1 and 7 eighths].",
+  "12ad5a4adb": "The parts *stay tenths*. / The denominator stays 10. | 5 × 1 tenth / = [5] tenths m. / I circle [No].",
+  "75cf2e1f3e": "I multiply the *numerator*. / The denominator stays the same. | 2 × 1 fifth / = [2] fifths.",
+  "07db2bbbe6": "Each part is *1 seventh*. / I count the shaded parts. | [4] × 1 seventh / = [4] sevenths.",
+  "b7bdd3fae4": "Each hop is *1 fourth*. / 4 fourths make 1 whole. | 6 × 1 fourth = [6] fourths / = [1 and 2 fourths].",
+  "085d59ab40": "I multiply the *numerator*. / 5 fifths make 1 whole. | 3 × 2 fifths = [6] fifths / = [1 and 1 fifth].",
+  "98a43fb972": "I multiply the *numerator*. / 3 thirds make 1 whole. | 5 × 1 third = [5] thirds / = [1 and 2 thirds].",
+  "b0dd501242": "I multiply the *numerator*. / 4 fourths make 1 whole. | 3 × 3 fourths = [9] fourths / = [2 and 1 fourth].",
+  "0aaaeea90d": "I count the *ninths* added. | [4] lots of 1 ninth / = [4] × 1 ninth.",
+  "962c120da1": "The *denominator stays* 3. | 7 × 1 third = [7] thirds. / I circle [a].",
+  "8a26bf6bf2": "I multiply the *numerator*. / 2 halves make 1 whole. | 1 half × 9 = [9] halves / = [4 and 1 half].",
+  "5459189762": "First the *pieces left*. / Then I multiply. | 9 − 5 = [4] pieces. / 4 × 1 fourth = [4] fourths / = [1] m."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "strand": "measurement",
+ "about": "Coverage rules for heavier / lighter WITHOUT a balance (lessons/regen/strands/heavy.js), PK and K: two pictures to circle the heavy (light) one, and a child holding one thing in each hand. Each rule reads the words; coverage_strands._chart_ok then keeps the match only when the lesson's picture is the one the type draws (heavy_params.ok: no balance; hv_hands: the child holding two things). \"Is the big box heavy?\", \"Big or heavy? Test it.\", \"Circle all the words\" and the drawing stay uncovered (Tim, L4 round 3).",
+ "rules": [
+  {
+   "type": "hv_pics",
+   "grades": "PK K",
+   "pattern": "^\\| Circle the (?:heavy|light) one\\.(?: ?(?:\\[PIC\\]|A|B))+$",
+   "note": "| Circle the heavy one. [PIC][PIC] (PK, side by side); | Circle the heavy one. [PIC][PIC] [PIC][PIC] (PK, circled letters); | Circle the light one. [PIC] A [PIC] B (K boxes)"
+  },
+  {
+   "type": "hv_hands",
+   "grades": "PK",
+   "pattern": "^Which is (?:heavier|lighter)\\? \\|$",
+   "note": "Which is heavier? | ; Which is lighter? | (the child holding two things; a balance picture is the balance rule's)"
+  }
+ ]
+}

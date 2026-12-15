@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Volume of a cuboid",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Volume_of_a_cuboid-exit-1",
+   "n": 1,
+   "prompt": "Find the volume.",
+   "kind": "text",
+   "answer_line": "___ × ___ × ___ = ___ cm³",
+   "read_aloud": "Say: \"Find the volume.\" Point to the picture.",
+   "ccss": "5.MD.C.5, 5.MD.C.5.A, 5.MD.C.5.B",
+   "source_lesson": {
+    "title": "Volume of a cuboid",
+    "url": "lessons/g5-volume-of-a-cuboid/",
+    "problem": "Exit 1"
+   },
+   "answer": "5 × 4 × 6 = 120 cm³",
+   "answer_full": "5 × 4 × 6 = 120 cm³",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-21.3 24.0 262.6 201.6\" width=\"263\" height=\"202\"><polygon points=\"40.0,193.6 140.0,193.6 140.0,73.6 40.0,73.6\" fill=\"#8fc1ee\" stroke=\"#222\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"40.0,73.6 140.0,73.6 180.0,40.0 80.0,40.0\" fill=\"#c4dff7\" stroke=\"#222\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"140.0,193.6 180.0,160.0 180.0,40.0 140.0,73.6\" fill=\"#5f97c9\" stroke=\"#222\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"90.0\" y=\"219.6\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">5 cm</text><text x=\"32.0\" y=\"140.6\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"end\">6 cm</text><text x=\"188.0\" y=\"183.8\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#222\" text-anchor=\"start\">4 cm</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> × <span class=\"box\"></span> × <span class=\"box\"></span> = <span class=\"box\"></span> cm³</p>",
+   "teacher": {
+    "introduce": "In this problem we find the volume.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G5_Volume_of_a_cuboid-exit-2",
+   "n": 2,
+   "prompt": "A classroom is 7 m tall, 8 m wide and 9 m long. Find its volume.",
+   "kind": "text",
+   "answer_line": "___ m³",
+   "read_aloud": "Say: \"A classroom is 7 m tall, 8 m wide and 9 m long. Find its volume.\"",
+   "ccss": "5.MD.C.5, 5.MD.C.5.A, 5.MD.C.5.B",
+   "source_lesson": {
+    "title": "Volume of a cuboid",
+    "url": "lessons/g5-volume-of-a-cuboid/",
+    "problem": "Exit 2"
+   },
+   "answer": "9 × 8 × 7 = 504 m³",
+   "answer_full": "9 × 8 × 7 = 504 m³",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> m³</p>",
+   "teacher": {
+    "introduce": "In this problem there is no picture.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

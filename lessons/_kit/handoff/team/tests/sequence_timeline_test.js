@@ -101,9 +101,9 @@ const geom = (p, sel) => p.evaluate(s => { const e = document.querySelector(s); 
   s = { row: await geom(p, '#seqbar'), sheet: await geom(p, '#sheet'), sb: await geom(p, '#sbar'), mode: await p.evaluate(() => AwsajPlayer.nav.mode()) };
   ok(s.mode === 'sheet' && s.row.d === 'flex' && s.sheet.b <= s.row.t + 1 && Math.abs(s.sb.b - s.row.t) <= 1, 'the Sheet view: the row under the tool bar, the sheet above ' + JSON.stringify(s));
   await p.close();
-  p = await page(`lessons/paper/${Q}&src=lessons/papers/g2-use-arrays/homework-core.json&back=lessons/g2-use-arrays/`);
+  p = await page(`lessons/paper/${Q}&src=lessons/papers/g2-turns-and-angles/homework-core.json&back=lessons/g2-turns-and-angles/`);
   s = await p.evaluate(() => { const q = AwsajSeq.seq(); return q && { k: q.kind, path: q.items[q.cur].it.l != null ? document.querySelector('#seqbar [aria-current]').getAttribute('href') : '' }; });
-  ok(s && s.k === 'grade' && /g2-use-arrays\//.test(s.path), 'a homework paper in the player: the timeline is on its lesson ' + JSON.stringify(s));
+  ok(s && s.k === 'grade' && /g2-turns-and-angles\//.test(s.path), 'a homework paper in the player: the timeline is on its lesson ' + JSON.stringify(s));
   await p.close();
 
   // ---- the intervention pathway: from a strand (?pw=<strand>), through the rungs grade to grade

@@ -1,0 +1,30 @@
+{
+ "slug": "g5-subtract-mixed-numbers",
+ "lines": {
+  "577d7d3a33": "Give the fact: 7 × 10 = 70 is written. Student takes away one 7.",
+  "93570d7a75": "Fewer: add the wholes only, 2 + 1. Then 2 sixths + 3 sixths.",
+  "826b7d30f0": "Smaller: 375 + 846 first (1,221). Then add the thousands: 4 + 2 + 1.",
+  "769ad2e6df": "Smaller: 216 ÷ 6 first (36). Then 2,016 ÷ 6.",
+  "ba87cc549f": "Prerequisite first: 1 whole = 4 fourths. Then 1 and 1 fourth = 5 fourths. Then 3 and 1 fourth.",
+  "235722872e": "Give the first step: 5 sixths = 10 twelfths and 1 fourth = 3 twelfths are written. Student subtracts.",
+  "e55d9b648d": "Prerequisite first: 1 half = 4 eighths. Then ask, is 3 eighths enough to take 4 eighths?",
+  "03410b9e71": "Smaller: 2 and 1 sixth − 1 and 3 sixths first. Break 1 whole into 6 sixths.",
+  "293ae916a2": "Fewer: subtract the wholes only, 5 − 1. Then give 3 fourths = 6 eighths.",
+  "b6f5693688": "Give the first step: 3 and 2 sixths = 2 and 8 sixths is written. Student subtracts.",
+  "d60f83bb2d": "Give the first step: 7 tenths = 14 twentieths and 4 and 7 twentieths = 3 and 27 twentieths are written.",
+  "7ec2d24eda": "Give the first step: 5 sixths = 10 twelfths and 1 fourth = 3 twelfths are written. Student subtracts.",
+  "fff4545cab": "Give the first step: 5 and 3 twelfths = 4 and 15 twelfths is written. Student subtracts.",
+  "ecf23d1163": "Prerequisite first: 1 whole = 10 tenths. Then show 3 and 2 tenths = 2 and 12 tenths. Ask, is it possible?",
+  "cc386af802": "Smaller: 2 and 1 fourth − 1 and 3 fourths first (same parts). Then 6 and 2 thirds − 3 and 3 fourths.",
+  "eabcb1943a": "Fewer: subtract the wholes only, 3 − 1. Then give 1 half = 2 fourths.",
+  "de9d623f35": "Give the first step: 1 third = 3 ninths is written. Student breaks 1 whole, then subtracts.",
+  "9f09ed6b34": "Fewer: do step 1 only, 4 and 2 fifths − 1 and 1 half. Then compare with 2 and 3 fourths.",
+  "db5b191763": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d2a3b8dd48": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0903f9ae5b": "Fewer: subtract the wholes only, 4 − 1. Then give 1 third = 2 sixths.",
+  "466592900d": "Choice of 2: show only 3 and 1 fourth and one wrong answer. Give 1 half = 2 fourths.",
+  "19115a14fe": "Give the first step: 1 fifth = 4 twentieths and 3 fourths = 15 twentieths are written. Student breaks 1 whole.",
+  "7dd403c84e": "Smaller: 4 and 1 half − 2 and 1 half first (2). Then 4 and 1 eighth − 2 and 1 half.",
+  "367362149b": "Prerequisite first: 7 − 2 = 5, so the answer is near 5. Then ask, is 1 sixth enough to take 4 sixths?"
+ }
+}

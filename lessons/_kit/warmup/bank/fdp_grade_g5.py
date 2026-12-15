@@ -1414,7 +1414,7 @@ def m_pct1(g, sup, rng, lv):
     v = N * p // 100
     what = f'QR {N:,}' if money else f'{N:,}'
     return item(sk, g, lv, f'Find {p}% of {what}.', DGs(f'{v:,}', prefix='QR' if money else None), kind='pct', focus=False,
-                mistakes=f'Divided by {p}, not by {100 // p}.' if p != 20 else 'Divided by 20: 20% is 2 lots of 10%.',
+                mistakes=f'Divided by {p}, not by {100 // p}.' if p != 20 else 'Divided by 20: 20% is 2 groups of 10%.',
                 say_={50: 'Halve it.', 25: 'Halve it, then halve again.', 10: 'Divide by 10.', 1: 'Divide by 100.', 20: 'Find 10%, then double it.'}[p],
                 stuck='Use a bar model of 100% split into equal parts. Reteach: percent of an amount.',
                 calc=dict(p=p, n=N),
@@ -1431,13 +1431,13 @@ def m_pctm(g, sup, rng, lv):
                     mistakes=f'{N // 10}: found 10% only. {N - v}: found the rest.',
                     say_=f'Find 10%: {N} ÷ 10 = {N // 10}. Then {p // 10} lots.', stuck='Write 10% in each part of the bar. Reteach: percent of an amount (multi-step).',
                     calc=dict(p=p, n=N),
-                    steps=[S('Find 10%.', f'{N} ÷ 10 = {N // 10}'), S(f'{p}% is {p // 10} lots of 10%.', f'{N // 10} × {p // 10} = {v}'), S(f'{p}% of {N} is {v}.', v)])
+                    steps=[S('Find 10%.', f'{N} ÷ 10 = {N // 10}'), S(f'{p}% is {p // 10} groups of 10%.', f'{N // 10} × {p // 10} = {v}'), S(f'{p}% of {N} is {v}.', v)])
     while True:
         p = rng.choice([5, 15, 30, 40, 60, 70, 75, 90, 99, 45, 35])
         N = rng.choice([20 * rng.randint(3, 50), 100 * rng.randint(2, 90)])
         if (p * N) % 100 == 0: break
     v = p * N // 100
-    how = {5: 'Find 10%, then halve it.', 15: '10% + 5%.', 30: '3 lots of 10%.', 40: '4 lots of 10%.', 60: '6 lots of 10%.', 70: '7 lots of 10%.',
+    how = {5: 'Find 10%, then halve it.', 15: '10% + 5%.', 30: '3 groups of 10%.', 40: '4 groups of 10%.', 60: '6 groups of 10%.', 70: '7 groups of 10%.',
            75: '50% + 25%.', 90: '100% − 10%.', 99: '100% − 1%.', 45: '50% − 5%.', 35: '25% + 10%.'}[p]
     return item(sk, g, lv, f'Find {p}% of {N:,}.', DGs(f'{v:,}'), kind='pct', focus=False,
                 mistakes=f'{N // 10:,}: found 10% only. Divided by {p}.',

@@ -1,12 +1,153 @@
 {
  "strand": "addition-subtraction",
- "not_yet": "^(?!(?:(?:^(?=.*(?:True or False|Is \\w+ (?:right|correct)\\?))(?!.*(?:for each|Estimate|\\bso\\b|fact family|Find|mistake|\\bthen\\b|because|Fix|Try|Color|Has \\w+|think|Look at|always|bond|whole|part|difference|double|counters|left|more than|less than|Now|Ron has|eats|eaten|drive|check|\\d [+−×÷] [\\d,]+ = [\\d,]+ [+−×÷]|(?!x)x))(?=(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) [+−] (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) = (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d))(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) [+−] (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) = (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d))(?![\\d/]|[.,]\\d| [+−×÷=r] )(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) [+−] (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) = (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d))(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*$))))[\\s\\S]*?(?:^(?!\\W*(?:[\\w' ]+: )?first (?:\\w+ had |there (?:is|are|was|were) )?\\d+\\b[^.]*\\. (?:now|then) (?:there (?:is|are) )?\\d+\\b[^.]*\\. (?:how many|circle how many|find how many))(?:.*?(?:True or False|Tiny|Is .* (right|correct)|Explain|why|Draw (?!\\d+ jumps)|Build|Make a|Use the cards|fingers|Circle (all|the (answer|number|bonds|take|start|difference))|Sort|Color|pattern|machine|Estimate(?! [\\d,]+ (\\+|−) [\\d,]+\\.|:)|exchanges?\\?|exchanges|missing digits?|\\?0|\\d\\?\\d|Write \\d (facts|different|bonds)|Write the fact(?! family)|write a|Write 2|Find the wholes|Swap|Yes No|Yes / No|Do you|Who |closer|enough|reasonable|has|have|gets|buys|costs|eats|gives|drives|runs|scores|sells|spends|farm|library|school|bus|children|stickers|dirhams|dh\\b|QR|\\bkm\\b|\\bcm\\b|\\bm\\b|Throw|Frogs|apples|marbles|candies|cookies|cars|bears|ducks|fish|balloons|cups|shells|fruit|crayons|pens|dates|stars|ways|table|bar models|pyramid|both|Start with|Count the (yellow|green)|Complete the sentences?\\.|Round(?! to the nearest [\\d,]+\\.)|Circle the addition|inverse|Circle \\d+\\.(?! Draw)|Then find the difference|Circle the right|Say how|Count them|How many counters|How many\\?|^(?!.*[\\d,]+ (\\+|−) [\\d,]+ = ([\\d,]+ (\\+|−) □|□ (\\+|−) [\\d,]+)).*□)))",
+ "not_yet": "^(?![\\s\\S]*?(?:(?:^The difference between [\\d,]+ and [\\d,]+ is [\\d,]+\\. Circle True or False\\. \\|)|(?:^(?:\\w+ says )?[\\d,]+ and [\\d,]+ are (?:a bond to (?:5|10)|complements to (?:100|1,000))\\. (?:True or false\\?|Is \\w+ right\\?) \\||^Are [\\d,]+ and [\\d,]+ complements to (?:100|1,000)\\? \\|)|(?:^\\| (?:Count the (?:counters|dots|cubes|apples|buns|shells)|Count them all|How many\\?)\\.(?: Circle how many\\.)? (?:\\[PIC\\])+$)|(?:^\\| (?:Circle the greater number|Write <, > or =)\\. [\\d,]+ [\\d,]+$)|(?:^\\| What is the value of the \\d in [\\d,]+\\?$)|(?:^\\| Round [\\d,]+ to the nearest [\\d,]+\\.(?: \\[PIC\\])?$)|(?:^\\| Count in 10s\\. [\\d, ]*\\d,?$)|(?:^\\| Find (?:1|10|100|1,000) (?:more|less) than [\\d,]+\\.$)|(?:^Count\\. Write the answer\\. \\|$)|(?:^Complete the sentence\\. \\| Double \\d+ is \\.$)|(?:^Complete the sentences\\. \\| Double \\d+ is \\. \\d+ \\+ \\d+ =$)|(?:^(?:Put the whole first\\. Complete\\.|Find the whole\\. Write it first\\.) \\| = \\d+ \\+ \\d+$)|(?:^\\| \\d+ red\\. \\d+ yellow\\. The whole is \\[PIC\\]$|^The parts are \\d+ and \\d+\\. Write the whole(?: in the top circle)?\\. \\|$)|(?:^\\| Find the whole\\. ?\\[PIC\\]$|^Write the whole in the circle\\. \\|$)|(?:^(?:Complete the sentence\\. |The whole is first\\. Complete\\. )?\\| \\d{1,2} = (?:\\d{1,2} \\+|\\+ \\d{1,2})$)|(?:^\\| \\d+ and ___ make \\d+\\.(?: \\[PIC\\])?$)|(?:^(?:Complete the number sentence\\. |Count on to find the missing number\\. )?\\| \\d \\+ = \\d{1,2}$|^\\| Find the part\\. \\[PIC\\]$)|(?:^Start at [\\d,]+\\. Count on \\d+\\. Where do you end\\? \\|(?: I end (?:at|on) \\.)?$)|(?:^Start at [\\d,]+\\. Count back \\d+\\. Where do you end\\? \\|(?: I end (?:at|on) \\.)?$)|(?:^Find the difference\\. \\| The difference between \\d+ and \\d+ is \\.$|^\\| Find the difference between \\d+ and \\d+\\.$)|(?:^Find \\d+ − \\d+\\. Draw the jumps\\. \\| \\d+ − \\d+ =$)|(?:^Find [\\d,]{5,} [+−] [\\d,]{4,}\\. (?:Start with the ones\\.|Is there an exchange\\?|There is a 0\\. Exchange across it\\.) \\|)|(?:^Write the fact family\\. \\| \\+ = \\+ = − = − =$)|(?:^(?:\\w+ thinks of a number\\. Find the number\\.|Use the number line\\. Find the missing number\\.) \\| (?:\\d \\+ = \\d{1,2}|\\+ \\d = \\d{1,2})$)|(?:^Circle the start\\. Draw the jumps back\\. Complete\\. \\| \\d{1,2} − \\d =$)|(?:^(?:\\| |Find \\d{1,2} \\+ \\d{1,2}\\. \\| )(?:\\d \\+ \\d{1,2}|\\d{1,2} \\+ \\d)(?: =)?$)|(?:^(?:\\| |Find \\d{1,2} − \\d{1,2}\\. \\| )\\d{1,2} − \\d(?: =)?$)|(?:^(?:\\| |(?:Use base 10\\. )?(?:Work out|Find) \\d\\d [+−] \\d\\d\\.(?: Add the ones, then the tens\\.| Show the exchange\\.)? \\| |Find the difference between \\d\\d and \\d\\d\\. \\| )(?:[1-9]1 \\+ [1-9][12345678]|[1-9]2 \\+ [1-9][1234567]|[1-9]3 \\+ [1-9][123456]|[1-9]4 \\+ [1-9][12345]|[1-9]5 \\+ [1-9][1234]|[1-9]6 \\+ [1-9][123]|[1-9]7 \\+ [1-9][12]|[1-9]8 \\+ [1-9][1])(?: =)?$)|(?:^(?:\\| |(?:Use base 10\\. )?(?:Work out|Find) \\d\\d [+−] \\d\\d\\.(?: Add the ones, then the tens\\.| Show the exchange\\.)? \\| |Find the difference between \\d\\d and \\d\\d\\. \\| )(?:[1-9]1 \\+ [1-9][9]|[1-9]2 \\+ [1-9][89]|[1-9]3 \\+ [1-9][789]|[1-9]4 \\+ [1-9][6789]|[1-9]5 \\+ [1-9][56789]|[1-9]6 \\+ [1-9][456789]|[1-9]7 \\+ [1-9][3456789]|[1-9]8 \\+ [1-9][23456789]|[1-9]9 \\+ [1-9][123456789])(?: =)?$)|(?:^(?:\\| |(?:Use base 10\\. )?(?:Work out|Find) \\d\\d [+−] \\d\\d\\.(?: Add the ones, then the tens\\.| Show the exchange\\.)? \\| |Find the difference between \\d\\d and \\d\\d\\. \\| )(?:[1-9]1 − [1-9][1]|[1-9]2 − [1-9][12]|[1-9]3 − [1-9][123]|[1-9]4 − [1-9][1234]|[1-9]5 − [1-9][12345]|[1-9]6 − [1-9][123456]|[1-9]7 − [1-9][1234567]|[1-9]8 − [1-9][12345678]|[1-9]9 − [1-9][123456789])(?: =)?$)|(?:^(?:\\| |(?:Use base 10\\. )?(?:Work out|Find) \\d\\d [+−] \\d\\d\\.(?: Add the ones, then the tens\\.| Show the exchange\\.)? \\| |Find the difference between \\d\\d and \\d\\d\\. \\| )(?:[1-9]1 − [1-9][23456789]|[1-9]2 − [1-9][3456789]|[1-9]3 − [1-9][456789]|[1-9]4 − [1-9][56789]|[1-9]5 − [1-9][6789]|[1-9]6 − [1-9][789]|[1-9]7 − [1-9][89]|[1-9]8 − [1-9][9])(?: =)?$)))^(?!(?:(?:^(?=.*(?:True or False|Is \\w+ (?:right|correct)\\?))(?!.*(?:for each|Estimate|\\bso\\b|fact family|Find|mistake|\\bthen\\b|because|Fix|Try|Color|Has \\w+|think|Look at|always|bond|whole|part|difference|double|counters|left|more than|less than|Now|Ron has|eats|eaten|drive|check|\\d [+−×÷] [\\d,]+ = [\\d,]+ [+−×÷]|(?!x)x))(?=(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) [+−] (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) = (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d))(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) [+−] (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) = (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d))(?![\\d/]|[.,]\\d| [+−×÷=r] )(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) [+−] (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) = (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d))(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*$))))[\\s\\S]*?(?:^(?!\\W*(?:[\\w' ]+: )?first (?:\\w+ had |there (?:is|are|was|were) )?\\d+\\b[^.]*\\. (?:now|then) (?:there (?:is|are) )?\\d+\\b[^.]*\\. (?:how many|circle how many|find how many))(?:.*?(?:True or False|Tiny|Is .* (right|correct)|Explain|why|Draw (?!\\d+ jumps)|Build|Make a|Use the cards|fingers|Circle (all|the (answer|number|bonds|take|start|difference))|Sort|Color|pattern|machine|Estimate(?! [\\d,]+ (\\+|−) [\\d,]+\\.|:)|exchanges?\\?|exchanges|missing digits?|\\?0|\\d\\?\\d|Write \\d (facts|different|bonds)|Write the fact(?! family)|write a|Write 2|Find the wholes|Swap|Yes No|Yes / No|Do you|Who |closer|enough|reasonable|has|have|gets|buys|costs|eats|gives|drives|runs|scores|sells|spends|farm|library|school|bus|children|stickers|dirhams|dh\\b|QR|\\bkm\\b|\\bcm\\b|\\bm\\b|Throw|Frogs|apples|marbles|candies|cookies|cars|bears|ducks|fish|balloons|cups|shells|fruit|crayons|pens|dates|stars|ways|table|bar models|pyramid|both|Start with|Count the (yellow|green)|Complete the sentences?\\.|Round(?! to the nearest [\\d,]+\\.)|Circle the addition|inverse|Circle \\d+\\.(?! Draw)|Then find the difference|Circle the right|Say how|Count them|How many counters|How many\\?|^(?!.*[\\d,]+ (\\+|−) [\\d,]+ = ([\\d,]+ (\\+|−) □|□ (\\+|−) [\\d,]+)).*□)))",
  "not_yet_note": "Starts with an exception for the check_* rules (True or False for one number sentence, lessons/regen/types/check.js): those problems are matched, the rest of not_yet is unchanged.",
+ "not_yet_base": "^(?!(?:(?:^(?=.*(?:True or False|Is \\w+ (?:right|correct)\\?))(?!.*(?:for each|Estimate|\\bso\\b|fact family|Find|mistake|\\bthen\\b|because|Fix|Try|Color|Has \\w+|think|Look at|always|bond|whole|part|difference|double|counters|left|more than|less than|Now|Ron has|eats|eaten|drive|check|\\d [+−×÷] [\\d,]+ = [\\d,]+ [+−×÷]|(?!x)x))(?=(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) [+−] (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) = (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d))(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) [+−] (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) = (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d))(?![\\d/]|[.,]\\d| [+−×÷=r] )(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) [+−] (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) = (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d))(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*$))))[\\s\\S]*?(?:^(?!\\W*(?:[\\w' ]+: )?first (?:\\w+ had |there (?:is|are|was|were) )?\\d+\\b[^.]*\\. (?:now|then) (?:there (?:is|are) )?\\d+\\b[^.]*\\. (?:how many|circle how many|find how many))(?:.*?(?:True or False|Tiny|Is .* (right|correct)|Explain|why|Draw (?!\\d+ jumps)|Build|Make a|Use the cards|fingers|Circle (all|the (answer|number|bonds|take|start|difference))|Sort|Color|pattern|machine|Estimate(?! [\\d,]+ (\\+|−) [\\d,]+\\.|:)|exchanges?\\?|exchanges|missing digits?|\\?0|\\d\\?\\d|Write \\d (facts|different|bonds)|Write the fact(?! family)|write a|Write 2|Find the wholes|Swap|Yes No|Yes / No|Do you|Who |closer|enough|reasonable|has|have|gets|buys|costs|eats|gives|drives|runs|scores|sells|spends|farm|library|school|bus|children|stickers|dirhams|dh\\b|QR|\\bkm\\b|\\bcm\\b|\\bm\\b|Throw|Frogs|apples|marbles|candies|cookies|cars|bears|ducks|fish|balloons|cups|shells|fruit|crayons|pens|dates|stars|ways|table|bar models|pyramid|both|Start with|Count the (yellow|green)|Complete the sentences?\\.|Round(?! to the nearest [\\d,]+\\.)|Circle the addition|inverse|Circle \\d+\\.(?! Draw)|Then find the difference|Circle the right|Say how|Count them|How many counters|How many\\?|^(?!.*[\\d,]+ (\\+|−) [\\d,]+ = ([\\d,]+ (\\+|−) □|□ (\\+|−) [\\d,]+)).*□)))",
  "rules": [
   {
    "type": "check_addsub",
    "grades": "K G1 G2 G3 G4",
    "pattern": "^(?=.*(?:True or False|Is \\w+ (?:right|correct)\\?))(?!.*(?:for each|Estimate|\\bso\\b|fact family|Find|mistake|\\bthen\\b|because|Fix|Try|Color|Has \\w+|think|Look at|always|bond|whole|part|difference|double|counters|left|more than|less than|Now|Ron has|eats|eaten|drive|check|\\d [+−×÷] [\\d,]+ = [\\d,]+ [+−×÷]|(?!x)x))(?=(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) [+−] (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) = (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d))(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) [+−] (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) = (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d))(?![\\d/]|[.,]\\d| [+−×÷=r] )(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) [+−] (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d)) = (?:\\d[\\d,]*(?<!,)(?![\\d/]|[.,]\\d))(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*$)"
+  },
+  {
+   "type": "check_asdiff",
+   "grades": "K G1 G2",
+   "rescue": true,
+   "pattern": "^The difference between [\\d,]+ and [\\d,]+ is [\\d,]+\\. Circle True or False\\. \\|",
+   "note": "True or False for a difference said in words (strands/addsub.js check_asdiff)"
+  },
+  {
+   "type": "check_asbond",
+   "grades": "K G1 G2",
+   "rescue": true,
+   "pattern": "^(?:\\w+ says )?[\\d,]+ and [\\d,]+ are (?:a bond to (?:5|10)|complements to (?:100|1,000))\\. (?:True or false\\?|Is \\w+ right\\?) \\||^Are [\\d,]+ and [\\d,]+ complements to (?:100|1,000)\\? \\|",
+   "note": "True or False / Yes or No for a bond or complement said in words (strands/addsub.js check_asbond)"
+  },
+  {
+   "type": "count",
+   "pattern": "^\\| (?:Count the (?:counters|dots|cubes|apples|buns|shells)|Count them all|How many\\?)\\.(?: Circle how many\\.)? (?:\\[PIC\\])+$",
+   "grades": "PK K G1",
+   "rescue": true
+  },
+  {
+   "type": "compare",
+   "pattern": "^\\| (?:Circle the greater number|Write <, > or =)\\. [\\d,]+ [\\d,]+$",
+   "grades": "G1 G2 G3 G4",
+   "rescue": true
+  },
+  {
+   "type": "digitvalue",
+   "pattern": "^\\| What is the value of the \\d in [\\d,]+\\?$",
+   "grades": "G2 G3 G4",
+   "rescue": true
+  },
+  {
+   "type": "round",
+   "pattern": "^\\| Round [\\d,]+ to the nearest [\\d,]+\\.(?: \\[PIC\\])?$",
+   "grades": "G2 G3 G4",
+   "rescue": true
+  },
+  {
+   "type": "sequence",
+   "pattern": "^\\| Count in 10s\\. [\\d, ]*\\d,?$",
+   "grades": "K G1 G2",
+   "rescue": true
+  },
+  {
+   "type": "moreless",
+   "pattern": "^\\| Find (?:1|10|100|1,000) (?:more|less) than [\\d,]+\\.$",
+   "grades": "G2 G3 G4",
+   "rescue": true
+  },
+  {
+   "type": "addsub_kcolumn",
+   "pattern": "^Count\\. Write the answer\\. \\|$",
+   "grades": "K",
+   "rescue": true
+  },
+  {
+   "type": "addsub_doubleis",
+   "pattern": "^Complete the sentence\\. \\| Double \\d+ is \\.$",
+   "grades": "K G1",
+   "rescue": true
+  },
+  {
+   "type": "addsub_doubleis2",
+   "pattern": "^Complete the sentences\\. \\| Double \\d+ is \\. \\d+ \\+ \\d+ =$",
+   "grades": "K",
+   "rescue": true
+  },
+  {
+   "type": "addsub_wholefirst",
+   "pattern": "^(?:Put the whole first\\. Complete\\.|Find the whole\\. Write it first\\.) \\| = \\d+ \\+ \\d+$",
+   "grades": "K G1",
+   "rescue": true
+  },
+  {
+   "type": "addsub_wholeparts",
+   "pattern": "^\\| \\d+ red\\. \\d+ yellow\\. The whole is \\[PIC\\]$|^The parts are \\d+ and \\d+\\. Write the whole(?: in the top circle)?\\. \\|$",
+   "grades": "K",
+   "rescue": true
+  },
+  {
+   "type": "addsub_whole",
+   "pattern": "^\\| Find the whole\\. ?\\[PIC\\]$|^Write the whole in the circle\\. \\|$",
+   "grades": "K G1 G2 G3 G4",
+   "rescue": true
+  },
+  {
+   "type": "addsub_bondwf",
+   "pattern": "^(?:Complete the sentence\\. |The whole is first\\. Complete\\. )?\\| \\d{1,2} = (?:\\d{1,2} \\+|\\+ \\d{1,2})$",
+   "grades": "K G1 G2",
+   "rescue": true
+  },
+  {
+   "type": "addsub_bondmake",
+   "pattern": "^\\| \\d+ and ___ make \\d+\\.(?: \\[PIC\\])?$",
+   "grades": "K",
+   "rescue": true
+  },
+  {
+   "type": "addsub_bond",
+   "pattern": "^(?:Complete the number sentence\\. |Count on to find the missing number\\. )?\\| \\d \\+ = \\d{1,2}$|^\\| Find the part\\. \\[PIC\\]$",
+   "grades": "K",
+   "rescue": true
+  },
+  {
+   "type": "addsub_counton",
+   "pattern": "^Start at [\\d,]+\\. Count on \\d+\\. Where do you end\\? \\|(?: I end (?:at|on) \\.)?$",
+   "grades": "K G1 G2",
+   "rescue": true
+  },
+  {
+   "type": "addsub_countback",
+   "pattern": "^Start at [\\d,]+\\. Count back \\d+\\. Where do you end\\? \\|(?: I end (?:at|on) \\.)?$",
+   "grades": "K G1 G2",
+   "rescue": true
+  },
+  {
+   "type": "addsub_diffis",
+   "pattern": "^Find the difference\\. \\| The difference between \\d+ and \\d+ is \\.$|^\\| Find the difference between \\d+ and \\d+\\.$",
+   "grades": "K G1 G2 G3 G4",
+   "rescue": true
+  },
+  {
+   "type": "addsub_numberline",
+   "pattern": "^Find \\d+ − \\d+\\. Draw the jumps\\. \\| \\d+ − \\d+ =$",
+   "grades": "G1",
+   "rescue": true
+  },
+  {
+   "type": "addsub_column",
+   "pattern": "^Find [\\d,]{5,} [+−] [\\d,]{4,}\\. (?:Start with the ones\\.|Is there an exchange\\?|There is a 0\\. Exchange across it\\.) \\|",
+   "grades": "G3 G4",
+   "rescue": true
+  },
+  {
+   "type": "addsub_factfamily",
+   "pattern": "^Write the fact family\\. \\| \\+ = \\+ = − = − =$",
+   "grades": "G2",
+   "rescue": true
   },
   {
    "type": "addsub_balance",
@@ -102,6 +243,54 @@
    "type": "addsub_numberline",
    "pattern": "\\| \\d{1,2} (\\+|−) \\d =",
    "grades": "K G1 G2"
+  },
+  {
+   "type": "addsub_bond",
+   "grades": "K",
+   "rescue": true,
+   "pattern": "^(?:\\w+ thinks of a number\\. Find the number\\.|Use the number line\\. Find the missing number\\.) \\| (?:\\d \\+ = \\d{1,2}|\\+ \\d = \\d{1,2})$"
+  },
+  {
+   "type": "addsub_numberline",
+   "grades": "K",
+   "rescue": true,
+   "pattern": "^Circle the start\\. Draw the jumps back\\. Complete\\. \\| \\d{1,2} − \\d =$"
+  },
+  {
+   "type": "addsub_add",
+   "pattern": "^(?:\\| |Find \\d{1,2} \\+ \\d{1,2}\\. \\| )(?:\\d \\+ \\d{1,2}|\\d{1,2} \\+ \\d)(?: =)?$",
+   "grades": "K G1 G2 G3 G4",
+   "rescue": true
+  },
+  {
+   "type": "addsub_sub",
+   "pattern": "^(?:\\| |Find \\d{1,2} − \\d{1,2}\\. \\| )\\d{1,2} − \\d(?: =)?$",
+   "grades": "K G1 G2 G3 G4",
+   "rescue": true
+  },
+  {
+   "type": "addsub_add2",
+   "pattern": "^(?:\\| |(?:Use base 10\\. )?(?:Work out|Find) \\d\\d [+−] \\d\\d\\.(?: Add the ones, then the tens\\.| Show the exchange\\.)? \\| |Find the difference between \\d\\d and \\d\\d\\. \\| )(?:[1-9]1 \\+ [1-9][12345678]|[1-9]2 \\+ [1-9][1234567]|[1-9]3 \\+ [1-9][123456]|[1-9]4 \\+ [1-9][12345]|[1-9]5 \\+ [1-9][1234]|[1-9]6 \\+ [1-9][123]|[1-9]7 \\+ [1-9][12]|[1-9]8 \\+ [1-9][1])(?: =)?$",
+   "grades": "G1 G2 G3 G4",
+   "rescue": true
+  },
+  {
+   "type": "addsub_add2x",
+   "pattern": "^(?:\\| |(?:Use base 10\\. )?(?:Work out|Find) \\d\\d [+−] \\d\\d\\.(?: Add the ones, then the tens\\.| Show the exchange\\.)? \\| |Find the difference between \\d\\d and \\d\\d\\. \\| )(?:[1-9]1 \\+ [1-9][9]|[1-9]2 \\+ [1-9][89]|[1-9]3 \\+ [1-9][789]|[1-9]4 \\+ [1-9][6789]|[1-9]5 \\+ [1-9][56789]|[1-9]6 \\+ [1-9][456789]|[1-9]7 \\+ [1-9][3456789]|[1-9]8 \\+ [1-9][23456789]|[1-9]9 \\+ [1-9][123456789])(?: =)?$",
+   "grades": "G1 G2 G3 G4",
+   "rescue": true
+  },
+  {
+   "type": "addsub_sub2",
+   "pattern": "^(?:\\| |(?:Use base 10\\. )?(?:Work out|Find) \\d\\d [+−] \\d\\d\\.(?: Add the ones, then the tens\\.| Show the exchange\\.)? \\| |Find the difference between \\d\\d and \\d\\d\\. \\| )(?:[1-9]1 − [1-9][1]|[1-9]2 − [1-9][12]|[1-9]3 − [1-9][123]|[1-9]4 − [1-9][1234]|[1-9]5 − [1-9][12345]|[1-9]6 − [1-9][123456]|[1-9]7 − [1-9][1234567]|[1-9]8 − [1-9][12345678]|[1-9]9 − [1-9][123456789])(?: =)?$",
+   "grades": "G1 G2 G3 G4",
+   "rescue": true
+  },
+  {
+   "type": "addsub_sub2x",
+   "pattern": "^(?:\\| |(?:Use base 10\\. )?(?:Work out|Find) \\d\\d [+−] \\d\\d\\.(?: Add the ones, then the tens\\.| Show the exchange\\.)? \\| |Find the difference between \\d\\d and \\d\\d\\. \\| )(?:[1-9]1 − [1-9][23456789]|[1-9]2 − [1-9][3456789]|[1-9]3 − [1-9][456789]|[1-9]4 − [1-9][56789]|[1-9]5 − [1-9][6789]|[1-9]6 − [1-9][789]|[1-9]7 − [1-9][89]|[1-9]8 − [1-9][9])(?: =)?$",
+   "grades": "G1 G2 G3 G4",
+   "rescue": true
   }
  ]
 }

@@ -9,6 +9,7 @@ True / False with "Explain", a table to complete, 2-step items with a working gr
 Simplified for Grade 5 (SPED / ELL). Pictures are our own. Year build yb59. The site lists this title in G5 W27."""
 from defs._yb59_ang import (N, attach, finish_warm, guide, gd, big, fr, frs, choices, TF, wq, Wm, calc, mc, poly, polys_row,
                             square_tris, ttable)
+from defs._yb56 import big_pic  # picture fixes (G5): the meeting-point picture prints large
 
 AN = lambda d: {"k": "angle", "deg": d}
 SH = lambda *k: {"k": "shapes2d", "shapes": list(k)}
@@ -61,13 +62,15 @@ L = dict(
              work="", a="heptagon: 5, 900°; octagon: 6, 1,080°"),
         dict(prompt="Tiny says: “I drew lines from the center. 5 triangles, so the pentagon is 5 × 180° = 900°.” Circle True or False. Explain.",
              svg=None, work=TF + fr("From 1 vertex: {B} triangles. {B}°."), a="False. Lines from the center add 360° extra. From 1 vertex: 3 triangles, 540°."),
-        dict(prompt="A pentagon has angles 96°, 128°, 135°, 109° and p. Find p.", svg=None, work=True, multistep=True,
+        dict(prompt="A pentagon has angles 96°, 128°, 135°, 109° and p. Find p.", multistep=True,
+             svg=poly([96, 128, 135, 109, 72], [1.2, 1.0, 1.1], labels=[96, 128, 135, 109, "p"], s=150, fs=34),
+             work=fr("p = {B}°"),
              a="96 + 128 + 135 + 109 = 468; 540 − 468 = 72"),
         dict(prompt="Circle the sum of the angles in a hexagon.", svg=None, work=mc(["540°", "720°", "1,080°", "360°"]), a="b) 720°"),
     ],
     youdo=[
         dict(stars=1, prompt="Draw lines from A to split the hexagon into triangles. Write the number of triangles.",
-             svg=REG(6, side=1.0, vlabels=["A", "", "", "", "", ""], write=True), work=fr("{B} triangles"), a="4"),
+             svg=REG(6, side=1.0, s=170, vlabels=["A", "", "", "", "", ""], write=True, vdots=True), work=fr("{B} triangles"), a="4"),
         dict(stars=1, prompt="Find the sum of the angles in a heptagon (7 sides).", svg=None,
              work=frs("7 − 2 = {B} triangles", "{B} × 180° = {B}°"), a="5; 5, 900"),
         dict(stars=1, prompt="This is a regular hexagon. The angles sum to 720°. Find angle y.", svg=REG(6, side=1.0, labels=["y"] + [None] * 5, ticks=[tuple(range(6))]),
@@ -79,7 +82,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="A is a regular pentagon. B is not regular. Circle the angle you can find: a or b. Explain.",
              svg=polys_row([REG(5, labels=["a"] + [None] * 4, ticks=[(0, 1, 2, 3, 4)]), poly(PENT, [1.2, 1.1, 1.0], labels=["b"] + [None] * 4, s=120)]),
              work=choices(["a", "b"]) + fr("a = 540° ÷ 5 = {B}°"), a="a; 108 (A is regular: equal angles)"),
-        dict(stars=3, prompt="A square and 2 equilateral triangles meet at a point. Find angle x.", svg=square_tris(s=120, fs=40),
+        dict(stars=3, prompt="A square and 2 equilateral triangles meet at a point. Find angle x.", svg=big_pic(square_tris(s=210, fs=46, lr=62), 5),
              work=fr("360° − {B}° = {B}°"), a="210, 150 (90 + 60 + 60 = 210)"),
         dict(stars=3, prompt="Dani says: “A decagon has 10 sides, so its angles sum to 10 × 180° = 1,800°.” Explain why Dani is wrong.", svg=None,
              work=fr("Triangles = sides − 2 = {B}.") + fr("{B} × 180° = {B}°"), a="8; 8, 1,440"),

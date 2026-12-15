@@ -1,0 +1,32 @@
+{
+ "slug": "g1-partition-numbers-to-100",
+ "lines": {
+  "154cd40371": "Prerequisite first: bonds to 10 with 9 + 1 and 8 + 2. Then 7 + 3.",
+  "721af54d40": "Pattern first: 18, 19, 20 and 28, 29, 30. Then 88, 89, what comes next?",
+  "6b6fbff4e1": "Choice of 2: point to the end of each line together. Ask, which one goes further?",
+  "98f6362b34": "Prerequisite first: 5 − 2 = 3. Then say it as tens: 5 tens − 2 tens.",
+  "252d9d47b5": "Smaller: 1 ten and 5 ones (15) first. Then 3 tens and 5 ones.",
+  "6b787c3db5": "Choice of 2: point to the 6 and the 7. Ask, which digit tells the tens?",
+  "e5dfdf0ea0": "Smaller: whole 7, one part 5, find the other part. Then whole 17.",
+  "5c542507ee": "Say it first: student echoes 6 tens is 60, 3 ones is 3. Then says 63 = 60 + 3.",
+  "9ca2564a3d": "Smaller: partition 15 first (10 and 5). Then 25.",
+  "514cd3585c": "Pattern first: 1 ten is 10, 2 tens is 20, 3 tens is 30. Then 6 tens.",
+  "71d9057c54": "Give the first step: 50 is written. Student counts only the cubes.",
+  "151515c7fe": "Smaller: partition 18 first (10 and 8). Then 48.",
+  "96aad0bc6d": "Smaller: 19 has 1 ten and 9 ones first. Then 79.",
+  "f9ecebdac3": "Prerequisite first: 3 tens is 30. Then ask, do 3 and 2 make 32?",
+  "d53bce1c16": "Choice of 2: show only 80 + 7 and 8 + 7. Ask, which makes 87?",
+  "436fcadf57": "Smaller: partition 14 first (10 and 4). Then 34.",
+  "7ada0b5efd": "Pair it: partition 11 (10 and 1), then 41. Ask, what changed?",
+  "dee611040d": "Give the first step: 7 tens is 70 is written. Student writes the ones part.",
+  "75f1792a89": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b1da2d1b3b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "469cd00c62": "Smaller: 1 ten and 2 ones (12) first. Then 5 tens and 2 ones.",
+  "49a42ce6dd": "Smaller: 16 = 10 + ? first. Then 86 = 80 + ?",
+  "f9f1e76688": "Fewer: do 93 only first. Then 8 tens and 5 ones.",
+  "313cd93412": "Smaller: 10 + 9 = 19 first. Then 50 + 9.",
+  "1fd32deb60": "Fewer: check A and C only. Ask, is it 40 and 5? Then B and D.",
+  "becd76c8f2": "Partly done: 15 = 10 + 5 is written. Student makes one more number, like 51, and partitions it.",
+  "8dee837a78": "Prerequisite first: 90 is 9 tens. Then ask, is 9 tens and 3 ones 39 or 93?"
+ }
+}

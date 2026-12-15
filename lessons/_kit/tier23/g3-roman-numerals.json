@@ -1,0 +1,30 @@
+{
+ "slug": "g3-roman-numerals",
+ "lines": {
+  "57f314e2c6": "Give the fact: 6 × 8 = 48 is written. Student says 48 ÷ 6.",
+  "4cb642a565": "Smaller: count the vertices of a triangle (3) first. Then this shape.",
+  "f5181ea0d1": "Smaller: 50 dh and 10 dh first: 60 dh. Then add 5 dh.",
+  "8820f4dfbe": "Smaller: compare 1 fourth and 3 fourths first. Ask, which has more parts?",
+  "7b44bd2bf7": "Prerequisite first: say V is 5 and I is 1. Then ask, is I before or after V?",
+  "fd52e21200": "Prerequisite first: compare VI (5 + 1) and IV (5 − 1). Then IX.",
+  "f323e10976": "Smaller: 32 = 30 + ? first. Then 72.",
+  "b2bcce836d": "Say it first: chant I 1, V 5, X 10, L 50, C 100. Then read XL.",
+  "e8b19c7c14": "Smaller: LX (60) first, then LXX, then LXXVI.",
+  "6b47698ad4": "Give the first step: XL = 40 is written. Student reads VI and adds.",
+  "0358e6aef6": "Give the split: 94 = 90 + 4 is written. Student writes each part.",
+  "44dc17b931": "Fewer: I, V and X first. Then L and C.",
+  "13327cf6ce": "Fewer: do 59 only. Give the split: 50 is L and 9 is IX.",
+  "9a08550467": "Give the first step: XLI = 41 is written. Student adds 2 and writes it back.",
+  "baf6435977": "Prerequisite first: VI and IV on cards, read each one. Then add.",
+  "dd0b180680": "Fewer: 7 and 12 only. Give the split for 12: 10 and 2.",
+  "8bee8031eb": "Give the split: XX | IV is shown. Student reads each part, then adds.",
+  "44c30f6fdd": "Fewer: 55 and 72 only. Give the split: 55 = 50 + 5.",
+  "e041d12884": "Give the split: 49 = 40 + 9 is written. Student writes 40 and 9 in Roman numerals.",
+  "3e4b0e686c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2805714dc5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b6c12aa8c4": "Fewer: do XVIII only. Write the value under each letter first.",
+  "32e941e12a": "Give the first step: LXI = 61 and LXXV = 75 are written. Student adds or takes away, then writes it back.",
+  "4e8b20c7a8": "Fewer: do 26 only. Give the split: 20 and 6, XX and VI.",
+  "0a56957034": "Prerequisite first: list pairs that make 7 (6 and 1, 4 and 3). Then write one pair in Roman numerals."
+ }
+}

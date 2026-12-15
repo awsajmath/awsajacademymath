@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Last lesson we learned to read line graphs, and today we draw a line graph from a table.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to read line graphs.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "Where do you plot (3, 4)?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "Where do you plot (3, 4)?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "Which way does time go on a line graph?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Go across to the week, then up to the mass.",
    "ask": "How do we plot each week's mass?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Find the biggest value, then pick a scale that fits.",
    "ask": "Which is the best scale for the data?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Plot each point, join them, then add the axis titles.",
    "ask": "What titles go on the axes?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Find the biggest value, then pick a scale.",
    "ask": "Which is the best scale?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Look closely at where 51 goes on this scale.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Read each sentence, then circle True or False.",
    "ask": "Does time go on the vertical axis?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Start at one star and go as far as you can.",
    "ask": "What did you get for problem 1?",
    "look_for": {
@@ -119,52 +128,52 @@
    }
   },
   {
-   "n": 14,
-   "say": "Let's work this one out together, step by step.",
-   "ask": "What is your answer, and how do you know?",
+   "n": 15,
+   "say": "Time always goes across, on the horizontal axis.",
+   "ask": "Which axis shows time?",
    "look_for": {
     "right": "a) horizontal",
-    "mistake": "Answers without using the picture or the numbers in the problem."
-   }
-  },
-  {
-   "n": 15,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
-   "look_for": {
-    "right": "60, 80",
-    "mistake": "Plots up first, then across."
+    "mistake": "Picks b) vertical: mixes up across and up."
    }
   },
   {
    "n": 16,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The scale goes up by 20 each time.",
+   "ask": "What comes after 40?",
    "look_for": {
-    "right": "points 24, 27, 30, 33, 35, 34 joined",
-    "mistake": "Plots up first, then across."
+    "right": "60, 80",
+    "mistake": "Writes 50, 60: counts in 10s, not 20s."
    }
   },
   {
    "n": 17,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "Go across to the time first, then up to the temperature.",
+   "ask": "Where does the 2 pm point go?",
    "look_for": {
-    "right": "c) 100s",
-    "mistake": "Plots up first, then across."
+    "right": "points 24, 27, 30, 33, 35, 34 joined",
+    "mistake": "Plots 27 on 26 or 28: does not go halfway between the marks."
    }
   },
   {
    "n": 18,
-   "say": "Mark your own work with a colored pen.",
-   "ask": "What did you get for each problem?",
+   "say": "The biggest number is 900, so choose a scale that reaches it in few steps.",
+   "ask": "Which scale fits 200 to 900?",
    "look_for": {
-    "right": "axis 0 to 50 in 5s, titles hour and water, points going down",
-    "mistake": "Plots up first, then across."
+    "right": "c) 100s",
+    "mistake": "Picks a) 1s: the axis would need 900 steps."
    }
   },
   {
    "n": 19,
+   "say": "Number the axis 0, 5, 10 up to 50, then plot each hour.",
+   "ask": "Where does the point for hour 2 go?",
+   "look_for": {
+    "right": "axis 0 to 50 in 5s, titles hour and water, points going down",
+    "mistake": "Numbers the axis in 1s, so 50 does not fit, or plots up first."
+   }
+  },
+  {
+   "n": 20,
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Work alone and show me what you learned today.",
    "ask": "Which scale is best for 4, 7, 9 and 12?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Look at the jump between each pair of numbers on Ali's scale.",
    "ask": "What did Ali miss?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "First make the table, then find when it is 0.",
    "ask": "When is the tank empty?",
    "look_for": {

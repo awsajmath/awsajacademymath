@@ -1,0 +1,30 @@
+{
+ "slug": "g4-3d-shapes",
+ "lines": {
+  "a0fc72f8c4": "Give the fact: 5 × 8 = 40 is written. Student adds 2 more eights: 40 + 16.",
+  "3b7c42ec5c": "Choice of 2: right or obtuse? Show a 90° corner next to the 130° angle first.",
+  "e7ea7a85d3": "Smaller: 1 half or 1 fourth first. Ask, which has fewer equal parts? Then 1 third or 1 fifth.",
+  "979729782c": "Give the first step: ones 6 + 8 = 14 is done with the 1 ten written. Student adds tens, then hundreds.",
+  "c60465f288": "Choice of 2: cube or pyramid? Ask, are all the faces squares?",
+  "9c9f8ae443": "Prerequisite first: count the sides of a square, 4. Then count the pentagon.",
+  "ecc115a443": "Choice of 2: square or triangle? Point to one face of the cube.",
+  "b2ccb571a3": "Say it first: student points and says face, edge, vertex. Then counts only the 8 vertices: 4 top, 4 bottom.",
+  "9c2c7dad41": "Fewer: count only the faces: 1 top, 1 bottom, 4 around. Then edges next.",
+  "db1d475584": "Fewer: count only the faces: 2 triangles + 3 rectangles = 5. Then edges.",
+  "33b31a3a4e": "Fewer: name A and B only. Ask, how many circle faces? 1 is a cone, 2 is a cylinder.",
+  "63b46f8e38": "Fewer: count only the faces: 1 square + 4 triangles = 5. Then the vertices: 4 + 1.",
+  "18111ac52a": "Prerequisite first: count the 6 faces of a cube, 1 top, 1 bottom, 4 around. Then the prism counts the same way.",
+  "0e4e093a08": "Choice of 2: show a cube and a sphere. Ask, which one has corners?",
+  "7420fc01b3": "Choice of 2: cone or cylinder? Ask, how many circle faces?",
+  "e45ba66241": "Choice of 2: rectangular prism or cube? Ask, are all the faces squares?",
+  "5e00091057": "Fewer: count only the faces: 1 base + 3 sides = 4. Then the vertices: 3 + 1.",
+  "18b8163691": "Choice of 2: show only a) 4 and b) 6. Count top and bottom first, then around.",
+  "8ae2e5e8e8": "Fewer: do the cube edges only: 4 top + 4 bottom + 4 up = 12.",
+  "ee147f58c6": "Choice of 2: triangular prism or triangular pyramid? Ask, how many rectangle faces?",
+  "d7dd6e1856": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "df4806fd9a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4d43b3ecb0": "Choice of 2: show a cube and a sphere. Ask, which one has no corners? Then say true or false.",
+  "d045d23a97": "Fewer: do A and B only. Count the vertices, then ask, is it even?",
+  "1e44027bba": "Give the first step: 3 + 3 = 6 triangle edges is written. Student finds the 3 joining edges."
+ }
+}

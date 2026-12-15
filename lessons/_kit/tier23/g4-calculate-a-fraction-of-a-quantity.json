@@ -1,0 +1,30 @@
+{
+ "slug": "g4-calculate-a-fraction-of-a-quantity",
+ "lines": {
+  "232b3f9e22": "Give the fact: 5 × 8 = 40 is written. Student adds 2 more eights.",
+  "77bc432c43": "Give the first step: 400, 450 and 500 are marked on a line. Student places 482.",
+  "b6bfbd890d": "Smaller: a 2 cm by 1 cm rectangle first: 2 + 1 + 2 + 1. Then 5 by 3.",
+  "a18e0795bd": "Partly done: the ones are done (13: write 3, exchange 1 ten). Student adds tens and hundreds.",
+  "c7ffba3f90": "Smaller: share 10 into 5 groups first. Then 20.",
+  "0c5512af32": "Choice of 2: point to the top or bottom number. Ask, which tells the equal parts?",
+  "119e022a1f": "Give the fact: 5 × 4 = 20 is written. Student adds 1 more 4.",
+  "fb457a6a1f": "Fewer: 1 fifth of 20 only first. Then take 2 of those parts.",
+  "68a5cdf2d2": "Smaller: 1 third of 6 first. Then 1 third of 15.",
+  "0a6ce35169": "Fewer: 1 fifth of 20 only. Then double it.",
+  "c22788c5d7": "Smaller: 1 fourth of 8 first, then 1 fourth of 80, then 84.",
+  "52327defa5": "Give the first step: 1 third of 12 = 4 is written. Student takes 2 parts.",
+  "38490ec62a": "Give the first step: 1 fourth of 28 = 7 is written. Student takes 3 parts.",
+  "ff09b26314": "Prerequisite first: show 4 eighths next to 1 half on strips. Then half of 20.",
+  "272a72dc14": "Fewer: do row 2 only first, 30 ÷ 6. Then row 1.",
+  "35d13c376c": "Smaller: 1 third of 9 first. Then 1 third of 18.",
+  "eb155fcbef": "Give the first step: 1 fourth of 24 = 6 is written. Student takes 3 parts.",
+  "e891538949": "Give the first step: 32 ÷ 8 = 4 is written. Student finds 3 × 4.",
+  "bd1d7c2250": "Fewer: find 1 third of 60 only. Then ask, how many parts are left?",
+  "acd744beff": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e2c648f2f9": "Pattern first: count in 5s to 35 on fingers. Count the fingers.",
+  "37327538fd": "Choice of 2: show only b) 6 and one wrong choice. Do 21 ÷ 7 first.",
+  "39ebe8ee56": "Give the first step: 42 ÷ 6 = 7 is written. Student finds 5 × 7.",
+  "3a7cb79f3c": "Fewer: find 3 fourths of 20 only. Then give 16 and compare.",
+  "4b99e479b7": "Smaller: 1 fifth of 15 first. Then 3 fifths of 15."
+ }
+}

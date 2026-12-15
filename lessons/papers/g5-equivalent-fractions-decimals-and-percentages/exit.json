@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Equivalent fractions, decimals and percentages",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Equivalent_fractions_decimals_and_percentages-exit-1",
+   "n": 1,
+   "prompt": "Write 36% as a decimal and as a fraction out of 100.",
+   "kind": "text",
+   "answer_line": "36% = ___ = ___ /100",
+   "read_aloud": "Say: \"Write 36% as a decimal and as a fraction out of 100.\"",
+   "ccss": "4.NF.C.6, 6.RP.A.3",
+   "source_lesson": {
+    "title": "Equivalent fractions, decimals and percentages",
+    "url": "lessons/g5-equivalent-fractions-decimals-and-percentages/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.36 = 36/100",
+   "answer_full": "0.36 = 36/100",
+   "work": "<p class=\"big\">36% = <span class=\"box\"></span> = <span class=\"sfrac\"><span class=\"fn\"><span class=\"box\"></span></span><span class=\"fd\">100</span></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write 36% 2 ways.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a place value chart."
+   }
+  },
+  {
+   "id": "G5_Equivalent_fractions_decimals_and_percentages-exit-2",
+   "n": 2,
+   "prompt": "Which is greater, 35% or 0.6? Circle it.",
+   "kind": "text",
+   "answer_line": "35% 0.6\n0.6 = ___ %",
+   "read_aloud": "Say: \"Which is greater, 35% or 0.6? Circle it.\"",
+   "ccss": "4.NF.C.6, 6.RP.A.3",
+   "source_lesson": {
+    "title": "Equivalent fractions, decimals and percentages",
+    "url": "lessons/g5-equivalent-fractions-decimals-and-percentages/",
+    "problem": "Exit 2"
+   },
+   "answer": "0.6 (0.6 = 60%, which is greater than 35%).",
+   "answer_full": "0.6 (0.6 = 60%, which is greater than 35%).",
+   "work": "<p class=\"frame\"><span class=\"pick\">35%</span> <span class=\"pick\">0.6</span></p><p class=\"big\">0.6 = <span class=\"box\"></span>%</p>",
+   "teacher": {
+    "introduce": "In this problem we compare 35% and 0.6.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a hundred square."
+   }
+  }
+ ]
+}

@@ -82,6 +82,10 @@
     // (player.js + magic.js decide); off only where none has one
     // Magic answer on the bar by default too (Tim, 5 Dec, night)
     { id: 'mganswer', label: 'Magic answer', ic: 'scan-eye', el: pick('#apTeach [data-ink="answer"]', '#mgAns'), title: 'Magic answer: tap an answer box to reveal its answer. Tap again to hide it' },
+    // Clear on the bar (Tim, 10 Dec, S12): one tap takes every mark off this slide or PDF page: pen and highlighter ink,
+    // Magic color fills and Magic answers. It presses the player's own Clear (player.js clears the ink and magic.js its
+    // marks in that same click), so one Undo brings it all back. A word and an icon, no tooltip (S7).
+    { id: 'clear', label: 'Clear', ic: 'trash-2', el: () => $('#clear'), avail: () => !!$('#clear'), noTip: true, cls: 'clr' },
     { id: 'answer', label: 'Show answer', ic: 'eye', el: pick('#apHdrAns', '#ansBtn'), title: 'Show the answer to the problem on screen (A)', cls: 'ans',
       avail: () => { const a = P().answer; return a ? !!a.has() : shown(pick('#apHdrAns', '#ansBtn')()); },
       // it toggles (Tim, 6 Dec): pressed while answers show, "Hide answer" then
@@ -99,21 +103,19 @@
     { id: 'hl', g: 'Writing', label: 'Highlight', ic: 'highlighter', el: inkSel('hl'), title: 'Highlighter (H)' },
     { id: 'colors', g: 'Writing', label: 'Color and size', ic: 'palette', special: 'colors', title: 'Pen color and pencil size ([ and ])' },
     { id: 'undo', g: 'Writing', label: 'Undo', ic: 'undo-2', el: pick('#apUndo', '#undo'), title: 'Undo (Ctrl+Z)' },
-    { id: 'clear', g: 'Writing', label: 'Clear', ic: 'trash-2', el: () => $('#clear'), title: 'Clear the ink on this slide or page' },
+    // Clear is on the bar itself now (S12), so it is not in More
     // Lesson
     { id: 'pkup', g: 'Lesson', label: 'Last problem', ic: 'chevron-up', el: () => $('#pkUp'), title: 'Pick the last problem (↑)' },
     { id: 'pkdn', g: 'Lesson', label: 'Next problem', ic: 'chevron-down', el: () => $('#pkDn'), title: 'Pick the next problem (↓)' },
     { id: 'big', g: 'Lesson', label: 'Show problem big', ic: 'maximize-2', el: () => $('#pkBig'), title: 'Show the picked You Do problem big (Enter)' },
-    { id: 'notes', g: 'Lesson', label: 'Teacher notes', ic: 'notepad-text', el: () => $('#notesBtn'), title: 'Teacher notes (N)' },
     { id: 'guide', g: 'Lesson', label: 'Guide', ic: 'notebook-text', el: () => $('#guideBtn'), title: 'Guide D teaching notes (G)', active: () => document.body.classList.contains('guideopen') },
     { id: 'xp', g: 'Lesson', label: 'Extra Practice', ic: 'plus', el: pick('#apHdrXp', '#xpBtn'), title: 'Extra Practice (X)' },
     { id: 'np', g: 'Lesson', label: 'No writing access', ic: 'hand', el: pick('#apNp', '#npBtn'), title: 'No writing access: answer this problem on the board (W)' },
-    { id: 'cards', g: 'Lesson', label: 'Answer cards', ic: 'printer', el: () => $('#npCardsBtn'), title: 'No writing access cards to print' },
     { id: 'lesson', g: 'Lesson', label: 'Lesson menu', ic: 'menu', el: () => AP() ? $('#apLesson') : null, title: 'Lesson menu: this slide, the side deck, tools, print' },
     { id: 'tools', g: 'Lesson', label: 'Tools', ic: 'toolbox', el: pick('#apAll', '#moreBtn'), avail: () => !!pick('#apAll', '#moreBtn')(), title: 'Math tools for this problem and the tool library' },
     { id: 'tidy', g: 'Lesson', label: 'Tidy tools', ic: 'shrink', el: () => AP() ? $('#apbar [data-tidy]') : null, title: 'Bring every tool back into its tab' },
     // Other
-    { id: 'print', g: 'Other', label: 'Print', ic: 'printer', el: () => AP() ? $('#apHdrPrint') : $(mode() === 'sheet' ? '#printBtn' : '#prtBtn'), title: 'Print: the student sheet, the guide, the checklist' },
+    { id: 'print', g: 'Other', label: 'Print', ic: 'printer', el: () => AP() ? $('#apHdrPrint') : $('#navPrint') || $(mode() === 'sheet' ? '#printBtn' : '#prtBtn'), title: 'Print: the student sheet, Extra Practice, cards, the teacher wording' },
     { id: 'settings', g: 'Other', label: 'Settings', ic: 'settings', el: pick('#apSetB', '#dockCfg'), title: 'Settings' },
     // layout C (Tim, 6 Dec): Magic answer leaves the A+ row for More (the pens, the eraser and Magic color are on the rail)
     { id: 'mgans', g: 'Writing', label: 'Magic answer', ic: 'scan-eye', el: () => AP() ? $('#apTeach [data-ink="answer"]') : null, title: 'Magic answer: tap an answer box to reveal its answer. Tap again to hide it' },
@@ -139,7 +141,7 @@
 
   /* ---------------------------------------------------------------- build */
   let bar, menu;
-  const btnHtml = (it, extraCls) => `<button type="button" class="sb-b${it.cls ? ' ' + it.cls : ''}${extraCls || ''}" data-sb="${it.id}" title="${esc(it.title || it.label)}">${icon(it.ic)}<span class="sb-w">${esc(it.label)}</span></button>`;
+  const btnHtml = (it, extraCls) => `<button type="button" class="sb-b${it.cls ? ' ' + it.cls : ''}${extraCls || ''}" data-sb="${it.id}" ${it.noTip ? `aria-label="${esc(it.label)}"` : `title="${esc(it.title || it.label)}"`}>${icon(it.ic)}<span class="sb-w">${esc(it.label)}</span></button>`;
   function build() {
     if (!bar) {
       bar = document.createElement('div'); bar.id = 'sbar'; bar.setAttribute('role', 'toolbar'); bar.setAttribute('aria-label', 'Lesson toolbar');
@@ -147,13 +149,16 @@
       menu = document.createElement('div'); menu.id = 'sbMore'; menu.setAttribute('role', 'menu'); menu.setAttribute('aria-label', 'More buttons'); menu.hidden = true;
       document.body.appendChild(menu);
       bar.addEventListener('click', onBar); menu.addEventListener('click', onMenu);
+      quickTap();
+      // the A+ deck can be made narrower: refit the row (Clear drops its word first) whenever the bar's width changes
+      if (window.ResizeObserver) { let rw = 0; new ResizeObserver(() => { if (bar.clientWidth !== rw) { rw = bar.clientWidth; fitBar(); } }).observe(bar); }
     }
     // layout C (Tim, 6 Dec): no bottom bar in A+: the row is one compact icon row at the foot of the right panel (the side
     // deck); Pen, Eraser and Magic color are on the pen rail at the left, Magic answer is in More
     const dk = AP() && $('#apdeck');
     if (dk && bar.parentElement !== dk) dk.appendChild(bar);
     root.classList.toggle('sb-foot', !!dk);
-    const RAILED = ['pen', 'eraser', 'mgcolor', 'mganswer', 'fs'];   // Full screen sits at the foot of the pen rail (Tim, 6 Dec)
+    const RAILED = ['pen', 'eraser', 'mgcolor', 'mganswer', 'fs', 'view'];   // Full screen sits at the foot of the pen rail (Tim, 6 Dec); Slides | PDF just above it (Tim, 13 Dec)
     let h = '<div class="sb-in">';
     const hasPdf = !!(window.LESSON || {}).sheet;
     CORE.filter(it => !(dk && RAILED.includes(it.id))).forEach(it => {
@@ -165,7 +170,7 @@
     });
     // A+: a pinned No writing access goes up to the top bar, next to Print (its own button there)
     root.classList.toggle('sb-pin-np', pins.includes('np'));
-    pins.map(byId).filter(it => it && !(it.id === 'np' && AP())).forEach(it => { h += btnHtml(it, ' pinned'); });
+    pins.map(byId).filter(it => it && !CORE.includes(it) && !(it.id === 'np' && AP())).forEach(it => { h += btnHtml(it, ' pinned'); });
     h += `<button type="button" class="sb-b sb-more" id="sbMoreBtn" aria-haspopup="menu" aria-expanded="false" title="More buttons">${icon('ellipsis')}<span class="sb-w">More</span></button></div>`;
     bar.innerHTML = h;
     let m = '';
@@ -191,7 +196,27 @@
   }
 
   /* ---------------------------------------------------------------- events */
+  /* Back and Next answer a light, quick or slightly moving touch (Tim 14 Dec: "needs to be more sensitive"). A board's
+     browser drops the click when the finger drifts a few pixels or lifts slowly; here the press counts on pointerup
+     when the finger stayed within 40 px of where it went down, and the click that may follow is skipped. */
+  const QUICK = { back: 1, next: 1 };
+  let tapRec = null, tapSkip = 0;
+  function quickTap() {
+    bar.addEventListener('pointerdown', e => {
+      const b = e.target.closest('[data-sb]'); if (!b || !QUICK[b.dataset.sb] || b.disabled || (e.button && e.button !== 0)) return;
+      tapRec = { id: b.dataset.sb, x: e.clientX, y: e.clientY, pid: e.pointerId }; b.classList.add('sb-press');
+    });
+    const end = e => {
+      const r = tapRec; if (!r || e.pointerId !== r.pid) return; tapRec = null;
+      bar.querySelectorAll('.sb-press').forEach(x => x.classList.remove('sb-press'));
+      if (Math.hypot(e.clientX - r.x, e.clientY - r.y) > 40 && e.type !== 'pointercancel') return;
+      const it = byId(r.id); if (!it) return;
+      tapSkip = Date.now() + 600; run(it); later();
+    };
+    document.addEventListener('pointerup', end, true); document.addEventListener('pointercancel', end, true);
+  }
   function onBar(e) {
+    const q = e.target.closest('[data-sb]'); if (q && QUICK[q.dataset.sb] && Date.now() < tapSkip) return;
     const v = e.target.closest('#sbView [data-v]'); if (v) { if (!v.disabled) setView(v.dataset.v); later(); return; }
     const b = e.target.closest('[data-sb], #sbMoreBtn'); if (!b) return;
     if (b.id === 'sbMoreBtn') return openMenu(menu.hidden);
@@ -262,11 +287,12 @@
   }
   function fitBar() {
     if (!bar) return;
-    bar.classList.remove('tight', 'tighter');
+    bar.classList.remove('tight', 'tighter', 'tightest');
     const inn = bar.querySelector('.sb-in'); if (!inn) return;
     const cs = getComputedStyle(bar), room = () => bar.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
     if (inn.scrollWidth > room()) bar.classList.add('tight');
     if (inn.scrollWidth > room()) bar.classList.add('tighter');
+    if (inn.scrollWidth > room()) bar.classList.add('tightest');
   }
   addEventListener('resize', () => { fitBar(); if (menu && !menu.hidden) placeMenu(); later(); });
 

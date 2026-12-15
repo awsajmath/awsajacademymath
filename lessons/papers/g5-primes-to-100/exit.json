@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Primes to 100",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Primes_to_100-exit-1",
+   "n": 1,
+   "prompt": "Is 2 prime? Circle. Explain.",
+   "kind": "text",
+   "answer_line": "Yes No\n2 has ___ factors: ___ and ___ .",
+   "read_aloud": "Say: \"Is 2 prime? Circle. Explain.\"",
+   "ccss": "4.OA.B.4",
+   "source_lesson": {
+    "title": "Primes to 100",
+    "url": "lessons/g5-primes-to-100/",
+    "problem": "Exit 1"
+   },
+   "answer": "Yes. Its only factors are 1 and 2. It is the only even prime.",
+   "answer_full": "Yes. Its only factors are 1 and 2. It is the only even prime.",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">2 has <span class=\"box\"></span> factors: <span class=\"box\"></span> and <span class=\"box\"></span>.</p>",
+   "teacher": {
+    "introduce": "In this problem we explain if 2 is prime.",
+    "ell": "Read it aloud. Frame: “2 is prime because ___.”",
+    "tier2": "Counters allowed. No other help: this is the check."
+   }
+  },
+  {
+   "id": "G5_Primes_to_100-exit-2",
+   "n": 2,
+   "prompt": "Write the prime factors of 30. Use a factor tree.",
+   "kind": "text",
+   "answer_line": "30 = ___ × ___ × ___",
+   "read_aloud": "Say: \"Write the prime factors of 30. Use a factor tree.\" Point to the picture.",
+   "ccss": "4.OA.B.4",
+   "source_lesson": {
+    "title": "Primes to 100",
+    "url": "lessons/g5-primes-to-100/",
+    "problem": "Exit 2"
+   },
+   "answer": "30 = 2 × 3 × 5",
+   "answer_full": "30 = 2 × 3 × 5",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 242 230\" width=\"242\" height=\"230\"><line x1=\"121.0\" y1=\"56.0\" x2=\"43.0\" y2=\"92.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"12.0\" y=\"92.0\" width=\"62\" height=\"46\" rx=\"12\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"121.0\" y1=\"56.0\" x2=\"160.0\" y2=\"92.0\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"160.0\" y1=\"138.0\" x2=\"121.0\" y2=\"174.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"90.0\" y=\"174.0\" width=\"62\" height=\"46\" rx=\"12\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><line x1=\"160.0\" y1=\"138.0\" x2=\"199.0\" y2=\"174.0\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"168.0\" y=\"174.0\" width=\"62\" height=\"46\" rx=\"12\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"129.0\" y=\"92.0\" width=\"62\" height=\"46\" rx=\"12\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><rect x=\"90.0\" y=\"10.0\" width=\"62\" height=\"46\" rx=\"12\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.5\"/><text x=\"121.0\" y=\"42.4\" font-family=\"Andika, sans-serif\" font-size=\"26\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">30</text></svg>",
+   "work": "<p class=\"frame\">30 = <span class=\"box\"></span> × <span class=\"box\"></span> × <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find the prime factors of 30.",
+    "ell": "Read it aloud. Point to “prime factors”.",
+    "tier2": "Times table square allowed."
+   }
+  }
+ ]
+}

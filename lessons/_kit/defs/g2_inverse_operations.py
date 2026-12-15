@@ -142,7 +142,7 @@ for p, g in zip(L["prereq"], [
         watch="Writing 21 (adding). Response: “It is take away. Start at 13.”"),
     _gd(point="− 10 undoes + 10.", say="“We added 10. Now take 10 away.”",
         ell="Frame: “We are back at ___.”",
-        tier2="Hop on a hundred square: down 1 row, up 1 row.",
+        tier2="Jump on a hundred square: down 1 row, up 1 row.",
         watch="Writing 65. Response: “Take away 10. Go back.”"),
 ]): p["guide"] = g
 for p, g in zip(L["ido"], [
@@ -196,7 +196,7 @@ for p, g in zip(L["youdo"], [
         steps="1. Read the first fact. 2. Undo it. 3. Write the start number.",
         tell="“The answer is a number you can already see.”",
         ell="Frame: “It undoes, so it is ___.”",
-        tier2="Hop on a hundred square.",
+        tier2="Jump on a hundred square.",
         watch="Writing 46 for 36 − 10. Response: “Take away. Go back 10.”"),
     _gd(point="Check a subtraction with addition.",
         steps="1. Add the two parts. 2. Is it the whole? 3. Circle Yes or No.",

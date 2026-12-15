@@ -73,6 +73,23 @@ def money(amount_dirhams, grade, short=False):
     return f'{n:,} dirham' + ('' if n == 1 else 's')
 
 
+# dirham coins (Ana 13 Dec, "improved coins", same as the printables library): copper 1, 5, 10 dh; silver 25, 50 dh; an inner
+# ring; the value big with "dh" under it (Grade 4 and up: the riyal decimal "0.25"). Plain value coins, not copies of real coins.
+COIN_C = {1: '#eab98a', 5: '#eab98a', 10: '#eab98a', 25: '#dfe3e8', 50: '#dfe3e8'}
+
+
+def _coin(cx, cy, r, v, label):
+    f = COIN_C.get(v, '#e6e6e6')
+    t = lambda yy, s, sz, b=True: (f'<text x="{cx}" y="{yy:.1f}" font-size="{sz:.1f}" font-family="Andika" font-weight="{700 if b else 400}" '
+                                     f'text-anchor="middle" fill="#1b1b1b">{s}</text>')
+    out = (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{f}" stroke="#1b1b1b" stroke-width="{max(1.2, r * 0.06):.1f}"/>'
+           f'<circle cx="{cx}" cy="{cy}" r="{r * 0.82:.1f}" fill="#ffffff" fill-opacity=".45" stroke="#1b1b1b" stroke-width="{max(0.6, r * 0.025):.2f}"/>')
+    if str(label).endswith(' dh'):
+        n = str(label)[:-3]
+        return out + t(cy + r * 0.2, n, r * (0.78 if len(n) < 2 else 0.66)) + t(cy + r * 0.58, 'dh', r * 0.36, False)
+    return out + t(cy + r * 0.19, label, r * 0.55)
+
+
 def coin_label(v, grade=None):
     """The text on a coin: K to G3 whole dirhams ("25 dh"); from Grade 4 riyal decimals ("0.25") (Tim, 24 and 27 Nov)."""
     return f'{v / 100:.2f}' if grade is not None and _gnum(grade) >= 4 else f'{v} dh'
@@ -90,18 +107,29 @@ def coins_svg(groups, gap=14, sep=34, grade=None):
                 w, h = 92, 50
                 parts.append(_note(x, (H - h) / 2, v // 100, w, h)); x += w + gap; continue
             r = _COIN.get(v, 30)
-            parts.append(f'<circle cx="{x + r}" cy="{H / 2}" r="{r}" fill="{COIN_FILL}" stroke="#333" stroke-width="2"/>'
-                         f'<text x="{x + r}" y="{H / 2 + 5.5}" font-size="15" font-family="Andika" font-weight="700" text-anchor="middle">{coin_label(v, grade)}</text>')
+            parts.append(_coin(x + r, H / 2, r, v, coin_label(v, grade)))
             x += 2 * r + gap
         x += sep - gap if gi < len(groups) - 1 else -gap
     W = x + 6
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" style="min-height:14mm">{"".join(parts)}</svg>'
 
 
+# riyal notes (Ana 13 Dec, "improved riyal notes", same as the printables library): a color for each value (never blue,
+# blue is for answers), a light inner frame, a big "QR 5", the word "5 riyals" and corner numbers. Plain value cards.
+NOTE_C = {1: '#e3d3b0', 5: '#f3bf98', 10: '#b5dcaa', 50: '#f4b3ac', 100: '#cfbfea', 200: '#acdcd5', 500: '#f2da82'}
+
+
 def _note(x, y, riyals, w=110, h=58):
-    fs = h * 0.42
-    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="5" fill="{NOTE_FILL}" stroke="#333" stroke-width="2"/>'
-            f'<text x="{x + w / 2}" y="{y + h / 2 + fs * .36}" font-size="{fs:.0f}" font-family="Andika" font-weight="700" text-anchor="middle">QR {riyals}</text>')
+    k, v = h / 40, riyals
+    try: n = int(str(v).replace(',', ''))
+    except ValueError: n = None
+    big = h * (0.36 if len(str(v)) > 2 else 0.42)          # as big as the old plain note
+    t = lambda xx, yy, s, sz, b=True: (f'<text x="{xx:.1f}" y="{yy:.1f}" font-size="{sz:.1f}" font-family="Andika" font-weight="{700 if b else 400}" '
+                                         f'text-anchor="middle" fill="#1b1b1b">{s}</text>')
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{2.5 * k:.1f}" fill="{NOTE_C.get(n, "#e6e6e6")}" stroke="#1b1b1b" stroke-width="{0.7 * k:.2f}"/>'
+            f'<rect x="{x + 3 * k:.1f}" y="{y + 3 * k:.1f}" width="{w - 6 * k:.1f}" height="{h - 6 * k:.1f}" rx="{1.6 * k:.1f}" fill="#ffffff" fill-opacity=".55" stroke="#1b1b1b" stroke-width="{0.3 * k:.2f}"/>'
+            + t(x + w / 2, y + h * 0.58, f'QR {v}', big) + t(x + w / 2, y + h * 0.86, '1 riyal' if n == 1 else f'{v} riyals', 5.6 * k, False)
+            + (t(x + 9 * k, y + 10.5 * k, v, 5.6 * k) + t(x + w - 9 * k, y + h - 5.5 * k, v, 5.6 * k) if 0.6 * big * len(f'QR {v}') <= w - 2 * (9 * k + 2.4 * k * len(str(v))) else ''))   # corner numbers only where the value leaves room
 
 
 def notes_svg(groups, gap=14, sep=34, w=110, h=58):
@@ -1196,6 +1224,26 @@ def _fix_pictures():
     except Exception as _e:                      # never stop a build over this
         import sys as _s; print(f'  picture fix skipped: {type(_e).__name__}: {_e}', file=_s.stderr)
 _fix_pictures()
+
+
+# ---------- word problems G1 and G3 (L3, Tim 11 Dec): the same rewrite as G2 ----------
+# Read, Circle, Draw, Write, Solve on every one-step story the routine can write (defs/_wordprob.auto; lessons that
+# set it by hand keep theirs), and the house words "groups of" (not "lots of") and "jump" (not "hop") in every text.
+# The multiply and divide by 10 and 100 lessons keep "hops": that is the name of their digit pictures (DESIGN_RULES 4).
+def _wordprob_g1_g3():
+    import re as _re
+    try:
+        import defs._wordprob as _WP
+    except Exception as _e:
+        import sys as _s; print(f'  word problems skipped: {type(_e).__name__}: {_e}', file=_s.stderr); return
+    for _L in LESSONS:
+        g = {'Grade 1': 'g1', 'Grade 3': 'g3'}.get(_L.get('grade'))
+        if not g:
+            continue
+        _WP.auto(_L, g)
+        keep = g == 'g3' and _re.search(r'(?i)\b(multiply|divide)\b.*\bby 10', _L.get('title', ''))
+        _WP.house(_L, hops=not keep)
+_wordprob_g1_g3()
 
 
 # ---------- spaced warm-ups (spaced.py, SPACED.md): rows from last week, last month, last term and a fluency fact.

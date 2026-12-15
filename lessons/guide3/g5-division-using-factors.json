@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we divide by a 2-digit number using a factor pair.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to divide a 4-digit number by a 1-digit number with short division.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What are the factor pairs of 30?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What is 840 ÷ 4?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Split the divisor into a factor pair and divide twice.",
    "ask": "Why does 10 × 3 help with ÷ 30?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "List the factor pairs of 30.",
    "ask": "Which pair is easiest?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Divide by 10, then by 3.",
    "ask": "What is 390 ÷ 30?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Two factor pairs give the same answer.",
    "ask": "What is 720 ÷ 24?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Divide by 10, then by 2.",
    "ask": "What is 260 ÷ 20?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "Let's check Tiny's factor pair.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Check that each pair multiplies to 32.",
    "ask": "Which ways work?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Divide by 10, then by 4.",
    "ask": "What is 360 ÷ 40?",
    "look_for": {
@@ -119,34 +128,16 @@
    }
   },
   {
-   "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is 360 ÷ 30?",
-   "look_for": {
-    "right": "1: 36, 12. 360 ÷ 30 = 12 · 2: 25 (625 ÷ 5 = 125, 125 ÷ 5 = 25) · 3: QR 400 (7,200 ÷ 2 = 3,600, 3,600 ÷ 9 = 400); QR 1,200",
-    "mistake": "Writes 36 for 1: divides by 10 and forgets to divide by 3."
-   }
-  },
-  {
    "n": 15,
-   "say": "Check your answers and fix any mistakes.",
-   "ask": "How much is 1 laptop?",
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: 36, 12. 360 ÷ 30 = 12 · 2: 25 (625 ÷ 5 = 125, 125 ÷ 5 = 25) · 3: QR 400 (7,200 ÷ 2 = 3,600, 3,600 ÷ 9 = 400); QR 1,200",
-    "mistake": "Divides 7,200 by 10, then by 8: splits 18 into 10 + 8."
+    "right": "36, 12",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
    "n": 16,
-   "say": "Do the exit ticket on your own, then tick how you feel.",
-   "ask": "What is 864 ÷ 24?",
-   "look_for": {
-    "right": "36 (÷ 4, then ÷ 6: 216, then 36)",
-    "mistake": "Divides by 20, then by 4: splits 24 into 20 + 4, not a factor pair."
-   }
-  },
-  {
-   "n": 17,
    "say": "Divide by 4, then by 6.",
    "ask": "What is 480 ÷ 24?",
    "look_for": {
@@ -155,12 +146,21 @@
    }
   },
   {
-   "n": 18,
+   "n": 17,
    "say": "Divide by 10, then by 6.",
    "ask": "What is 240 ÷ 60?",
    "look_for": {
     "right": "24, 4. 240 ÷ 60 = 4",
     "mistake": "Writes 24: divides by 10 and forgets to divide by 6."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "25",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
@@ -183,6 +183,33 @@
   },
   {
    "n": 21,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "QR 400",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Check your answers and fix any mistakes.",
+   "ask": "How much is 1 laptop?",
+   "look_for": {
+    "right": "1: 36, 12 · 2: 120, 20 · 3: 24, 4 · 4: 25 · 5: 85 · 6: 3,024 ÷ 6 ÷ 6 and 3,024 ÷ 9 ÷ 4 · 7: QR 400",
+    "mistake": "Divides 7,200 by 10, then by 8: splits 18 into 10 + 8."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Do the exit ticket on your own, then tick how you feel.",
+   "ask": "What is 864 ÷ 24?",
+   "look_for": {
+    "right": "36 (÷ 4, then ÷ 6: 216, then 36)",
+    "mistake": "Divides by 20, then by 4: splits 24 into 20 + 4, not a factor pair."
+   }
+  },
+  {
+   "n": 24,
    "say": "Check that each pair of numbers multiplies to 16.",
    "ask": "Who is correct?",
    "look_for": {
@@ -191,7 +218,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 25,
    "say": "Check if Tommy's numbers multiply to 15.",
    "ask": "Is Tommy correct?",
    "look_for": {

@@ -608,3 +608,83 @@ Whenever a bug or problem is found, fix the root cause. Then SPOT-CHECK the same
 - every grade, PK4 to G5, and intervention;
 - every form: lesson slides, the sheet/PDF view, papers (warm-up, practice, homework, exit), assessments and keys, the big view, the Guide, and Steps.
 Spot-check a sample from each grade and each form (not only the example Tim showed). Report what was checked and the counts before and after. Keep any scan tool in lessons/_kit/handoff/team/tests/ so it can be re-run.
+- Word-problem vocabulary lines such as 'Less means take away.', 'Difference: take away.' and '135 fewer: subtract.' are GOOD vocabulary instruction. Keep them (Tim, 6 Dec). 'No key-word tricks' does not mean removing these.
+
+## Concrete and visual in every K-3 problem; materials list (Tim, 7 Dec)
+- K to G3: the concrete step (manipulatives) and the visual step (picture, bar model, number line) are part of the normal progression of every problem (concrete, pictorial, abstract), not an optional support. Mockups first. PLAN.md L6.
+- Every lesson has a materials list (what the teacher must prepare, with amounts), opening near the front of the lesson: the Today screen, a pop-up at the start of the lesson, or similar. Mockups first. PLAN.md M9.
+- Keep the teacher wording mostly as is; add the concrete and visual steps in front of it. The default flow is concrete, then visual, then abstract/written; teachers can skip straight to the abstract step if they want (Tim, 7 Dec).
+- If a problem cannot be done with concrete materials (for example numbers too large, likely in G2 and G3), the flow is visual, then abstract. Before building, audit the K-3 curriculum and give Tim detailed guidance and an opinion per grade; discuss at length first (Tim, 7 Dec). PLAN.md L6.
+- Materials are simple math objects found in most elementary schools (counters, linking cubes, base 10, ten frames, bead strings, number lines, fraction pieces, clocks, coins) plus printouts and cards that are reused across a whole unit or strand, not one-off items per lesson. Besides the lesson materials list (M9), make a materials list per unit and per strand so teachers prepare once (Tim, 7 Dec).
+- The problems stay the same; only the teaching approach changes to suit the students. Skipping the concrete step must be easy, one tap, and remembered for the class (especially G2 and G3) (Tim, 7 Dec).
+- The skip is a Concrete on/off switch (remembered per class). When it is off, the concrete step is not in the flow but appears as an extra support button on each problem, so the teacher can still show it for one problem or one group (Tim, 7 Dec).
+- The site already has a concrete/visual support button. The S0 audit checks what it gives (picture, manipulative, which visual tool it opens) and recommends keep, merge into the new flow, or split into separate Concrete and Visual supports, before anything changes (Tim, 7 Dec).
+- Missing-number problems (a + ? = c and the like): solve with the inverse operation and column subtraction, then check by adding back; only when the difference is 8 or less, count on with hops (Tim, 8 Dec). PLAN.md M12.
+- Rounding (Tim, 8 Dec): every rounding problem shows the rule (circle the rounding digit, underline the decider, students decide Rest or Up first, 4 or less rests, 5 or more goes up, digits to the right become 0) AND the number line as a second way to check. Mockups A/B/C in handoff/mockups/rounding/; Tim to pick. PLAN.md M14.
+- Rounding look LOCKED IN (Tim, 8 Dec): mockup D (handoff/mockups/rounding/D3.png, D4.png).
+
+## Concrete, materials and wording decisions (Tim, 8 Dec, after the Duet reports)
+1. Concrete is teacher-led on Learn, I Do and the first We Do; on the exit ticket it is an option (students build or show, then record on paper).
+2. The Concrete switch is remembered per class and per unit, with a default per unit.
+3. New concrete and visual steps are built from the existing Concrete/visual card text (trimmed); the card is retired. When Concrete is off, the steps go back to the support pill.
+4. Tier 2-3 changes the task or works on the prerequisite needed to access it; it never repeats the concrete steps.
+5. Teacher wording: light touch in every grade PK4-G5; one merged script only for the K-3 Steps.
+6. House word: exchange (not swap, regroup or trade).
+7. Students need both quarter and fourth (which leads is open).
+8. Teachers have no manipulatives: a printable concrete library by grade, unit, lesson and intervention pathway; packs per lesson and per unit/rung, or one item alone; printouts in straight rows and columns for a paper cutter.
+9. Classes have 10 students: amounts per student, 10 sets plus 1 teacher demo set.
+10. Materials buttons for lesson, unit and pathway rung (also on the Today lesson card); a Materials page on by default in the print pack for instructional assistants; replaces the old "Support" line; no pop-up at lesson start.
+- Every lesson (grade level and intervention pathway, PK4-G5) opens with a slide that reviews what came before, states today's essential question and previews what comes next, at the students' level (Tim, 8 Dec). PLAN.md M15.
+- Opening slide frames (Tim, 8 Dec): "Last lesson we learned ...", "This lesson we will explore ...", "This will help us understand ...".
+- Money and decimal addition and subtraction: explain with the column method, points lined up, from the right, exchange shown; never show the answer early (Tim, 8 Dec). PLAN.md M16.
+- No pop-up tooltips anywhere; a small help (?) button per button/tool explains how to use it (Tim, 8 Dec). PLAN.md S7.
+- When no existing tool helps students see a problem's logic and the answer's logic, build a new tool for it (mockup first, the most-used ones first) (Tim, 8 Dec). PLAN.md M18.
+- Tools: "Load problem" button plus a tiny Auto-load switch beside it (green on, pink off). On: every tool loads the current problem automatically; off: only the button loads it. On by default (Tim, 8 Dec). PLAN.md S8.
+- Every visual tool has two modes: Demonstrate (this problem step by step to the answer and why) and Explore (free use). Same switch on every tool (Tim, 8 Dec). PLAN.md M18.
+- Step by step look LOCKED IN (Tim, 8 Dec): mockup A (handoff/mockups/steps-format/A.png) for all Steps and tool demonstrations, plus small A- / A+ buttons for the step text and auto-scroll to the current step. PLAN.md M11.
+- 8 Dec: Steps problem line: no underline on given numbers (plain bold blue), current-step number gets a soft padded yellow background, more spacing (PLAN M11).
+- 9 Dec: Page number stays the big blue circle, moved to the top right beside the date (date shifts left); no problem resized or moved. Every problem gets a big blue circle number (PLAN S10, S11).
+- 10 Dec: Fraction word: "fourth" leads (the CCSS word); students still learn "quarter" as the same thing, e.g. "fourth (quarter)" on first use in each G2-G5 fractions lesson (D0 step 2).
+- 10 Dec: Steps must never show an answer that is not on the problem card. Guide steps written for two problems are used only when they fit the card (D0 step 1 redo, with a check in the probsteps assessment).
+- 10 Dec: Retire the yellow Teacher notes box (N key). All teacher notes live in the Guide panel, never one big block of text: the SAY, ASK, LOOK FOR cards per step (keep these, no new DO or WATCH FOR cards), and Watch for, ELL, Tier 2-3 under the support tabs.
+- 10 Dec (working rule): Before starting ANY job or part of a job, ask Tim questions about it (one at a time, each with a suggestion) and show mockups of anything new: before/after, or 2-3 options to pick from. Build only after Tim picks; merge only after Tim says yes.
+- 10 Dec: Extra pages: long answer choices shrink to fit the card (not below 55%). Later job: wrap long choices instead of shrinking (mockups first).
+- 10 Dec: A random check of 12 live problems found the Steps fully right on only 3. Tim: keep the Steps button and the Guide panel step dots on the site, and fix them (PLAN S17). (A hide switch was built on branch hide-steps and not merged.)
+- 10 Dec: Two different things: the Guide panel step dots walk the problem in teacher wording; the problem button DEMONSTRATES the problem step by step using visuals (a picture such as a number line, place-value chart, fraction bars or column layout, plus the written steps with a Why tag). Both use the same list of steps (the dots' SAY is mostly the same sentence as the button's step; the link button keeps them on the same step), so a fix to the steps fixes both. The button gets a new name ("Demonstration" may be too long; bring name options with mockups).
+- 10 Dec (Steps fraction and decimal display, PLAN S17 fix 1): fractions stacked like the slide in the demonstration AND in the Guide panel SAY/ASK/LOOK FOR; mixed numbers as a whole number beside a stacked fraction; when an answer can be improper or mixed, the last step shows both (15/4 = 3 3/4); decimals and money shown whole like the slide (2.48, QR 0.25); SAY lines read decimals in place-value words (4.62 = "4 and 62 hundredths"); the quarter/fourth words are not changed in this job.
+- 10 Dec (S10 page number): re-print only 6 sample pages first (sheet, extra page, warm-up, assessment, unit assessment, strand assessment) for before/after pictures; the rest only after Tim says yes.
+- 10 Dec (S9 top bar on the PDF): problems that are on the PDF stay on the PDF; a top-bar item with no PDF page (for example the Learn slide) switches to that slide. The PDF view gets a clear "Back to slides" button (in words) that returns to the slide for the same problem.
+- 10 Dec (S15 margins): cards.pdf: shrink only the long word until it fits (like the extra pages). sheet.pdf: shrink long choices, re-print those pages, run land_papers --parts-only, then check by script that every lesson problem link still lands on its problem.
+- 10 Dec (S9 change): no "Back to slides" button (the Slides/PDF switch already does it). The existing Slides switch opens the slide of the problem in focus on the PDF.
+- 10 Dec (S10): assessments keep the small gray "Page n of N" text, moved to the top right (no circle). Roll out to all papers after the 6 samples passed.
+- 10 Dec (S15): G3 perimeter choice "the distance all the way around" becomes "the distance around". Sheets where a re-print would move a problem keep their published copy (left for S14). The 3 pages not caused by choices (g4-common-multiples p4, g5-numbers-to-1000000 p5, g5-read-and-write-numbers-to-10000000 p1) are fixed in S15. Fix the "10:11 p.m" card typo.
+- 10 Dec ("Build this skill" ladders, PLAN L8): per-lesson intervention list in the paperclip, existing lessons in ascending grade; release a strand only after its chains are hand-checked; 1 lesson per grade, 2-3 where needed; map every lesson missing from prereq.json; build a K "equal parts" lesson before fractions ladders go live; pilot Counting and Place Value. Strand assessments stay as they are.
+- 10 Dec (S4): every area-model problem, papers and screens: area model left, column addition of the parts right, then the equation line. Approved from mockup.
+- 10 Dec (S5): Warm-up option B: answer in the top strip; pictures beside words on question slides.
+- 10 Dec (S2, open): Tim wants a small Feedback button on every question (slides and PDFs); asked for one more mockup: a small feedback bubble plus a "+" for more options in the bottom right corner of each problem.
+- 10 Dec (intervention levels): lesson intervention (paperclip ladder), unit intervention (3-6 prerequisite lessons per unit) for 1-2 grades behind, intervention pathway (faster strand walk) for 3+ grades behind; tier cut stays at 3 grades. Unit pre-test starts at PK on the unit's own chains with a stop rule; unit post-test covers only the unit and matches the pre-test New items. Details in PLAN L8.
+- 10 Dec (S2): every problem gets a small pair in its bottom-right corner: a speech-bubble Feedback button and a "+" for the other options (Steps, Answer, Easier, Same, Harder, Practice); bubble alone where there are no other options and on Learn/title slides; size S (22 px drawn), thin outline. PDF: inside the corner when clear of content, else beside the page with the problem number. The old top-right Options button goes.
+- 10 Dec (S13 Magic colour pen): fills only the tapped part (fraction circles, area grids, base ten flats); fills closed pen shapes, see-through (at least 50%); counters on a plate: only the open space tapped fills; gaps up to about 1 cm in a drawn line count as closed; ten rods still fill whole. Slides and PDFs (whiteboard later with M21).
+- 11 Dec (Tim): S15, S13 and S10 approved to go live (each after the full test list passes on the merge). S15's 3 pages (g4-common-multiples p4, g5-numbers-to-1000000 p5, g5-read-and-write-numbers-to-10000000 p1) are OK.
+- 11 Dec (Tim): the stray dot above decimals on PDFs is fixed now (one bigger decimal point on the line). The 2 G2 sheets S15 skipped (g2-turns-and-angles, g2-read-and-write-numbers-to-1000...) are fixed now, not in S14, with every problem kept.
+- 11 Dec (Tim): a long number sentence that wraps onto 2 lines gets clear space between the lines (line-height about 2.1, as on g5-numbers-to-1000000 p5), wherever the problem has room. Not a site-wide redo: apply it only when we change or re-print problems (S18 standing rule).
+
+## Short lesson: groups, My setup, homework box, one labeled packet, folded pages (Tim, 13 Dec)
+Plan: /mnt/project-files/short-homework/PLAN.md (mockups 1-5). Built in lessons/player/short.js and shortprint.js.
+- Groups switch: 2 groups (2 parts x 20 min) or 3 groups (3 tables x 15 min, rotate Review with the instructional
+  assistant / Teach with the teacher / Practice on their own). The Stations timer follows when it is not running.
+- 3 groups: Teach = the same 9 slides, Learn + I Do 5, We Do 5, You Do 1 3, Exit 2. Review A 5 + 10; B 5 + 5 + 5;
+  C 4 + 7 + 4. Practice = the practice sheet (warm-up paper front, fluency page back; Get it, Answer, Check).
+- D Teach + Practice: 2 groups as before; 3 groups = the Review / Teach / Practice rotation.
+- My setup: tick grid (rows = lesson parts with a picture each, columns Review / Teach / Practice / Home, one tick per
+  row, no tick = skip today); teaching parts never Home; minutes per group, over turns red; named, saved (awsajShort).
+- Homework and practice box: the problems not reached by label (You Do 2, 3), the homework paper, "the rest the
+  teacher says out loud", it comes back for the next day's Review; Practice this = the I can line. Only what was taught
+  goes home: a cut teaching part moves to tomorrow's review. After class "What did we reach?" ticks change only
+  tomorrow's Review (saved per lesson on the device), never today's print.
+- Papers: Core / Support switch (default Core, saved).
+- Print: ONE student packet = the long lesson's sheet pages, labeled at print time only (Review orange loop arrow,
+  Teach blue board, Practice purple pencil, Homework green house, Not today gray dashed), then yesterday's practice,
+  the practice sheet, the homework paper, the Extra practice sheet (when on) and the Extra Practice pages (when on).
+  Adult set: teaching slides, folded pages (Review and Teach, several problems per page, page strip), the Practice
+  table card, the homework note, keys. Double-sided: each paper starts on a new sheet. Show all prints unlabeled.

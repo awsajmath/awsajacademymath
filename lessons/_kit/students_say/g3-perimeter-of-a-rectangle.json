@@ -1,0 +1,30 @@
+{
+ "slug": "g3-perimeter-of-a-rectangle",
+ "scripts": {
+  "7b127c6e92": "6 × 7 is / 6 *groups* of 7. | 6 × 7 = [42].",
+  "9822876627": "*Area*: rows × squares / in a row. | 3 × 4 = [12]. / It is [12] square cm.",
+  "c497698bf5": "I *split* 43 into 40 and 3. | 40 × 3 = [120]. / 3 × 3 = [9]. / 43 × 3 = [129].",
+  "55eb67c602": "4,362 is between / 4,300 and 4,400. / The tens digit 6 *rounds up*. | 4,362 rounds to [4,400].",
+  "f0a3493dc1": "Each square side is 1 cm. / I count *every side*. | 5 + 3 + 5 + 3 / = [16] cm.",
+  "714ab98a55": "*Double* means 2 groups. | Double 10 is [20]. / Double 4 is [8]. / Double 14 is [28].",
+  "9e08cc257b": "*Opposite sides* / of a rectangle are equal. | The bottom is [5] cm.",
+  "b9b6f3a4b4": "*Perimeter* is the distance / all the way around. / Opposite sides are equal. | 2 × 8 + 2 × 4 / = [24] cm.",
+  "2b12b08a62": "*Perimeter*: I add / every side once. | 5 + 4 + 5 + 4 / = [18] cm.",
+  "f1e3d9ad36": "2 lengths and *2 widths*. | 2 × 8 = [16]. / 2 × 4 = [8]. / 16 + 8 = [24] cm.",
+  "fd5e40b2bc": "1 length + 1 width / is *half* the way around. | 8 + 4 = [12]. / 2 × 12 = [24] cm.",
+  "2cf9a10d59": "2 lengths and *2 widths*. | 2 × 7 = [14]. / 2 × 5 = [10]. / 14 + 10 = [24] cm.",
+  "62b8776e30": "Length + width / is *half* the way around. | 9 + 2 = [11]. / 2 × 11 = [22] cm.",
+  "db1f787944": "A square has / 4 *equal* sides. | 4 × 6 = [24] m. / It is [False].",
+  "d59112a4cd": "Perimeter needs / 2 lengths and *2 widths*. | 2 × (10 + 3) / = [26] cm. / I circle [c].",
+  "fbb45959e1": "I add / *every side* once. | 6 + 2 + 6 + 2 / = [16] cm.",
+  "817c721855": "Length + width, / then *double*. | 15 + 6 = [21]. / 2 × 21 = [42] m.",
+  "21d1868c36": "2 lengths + 2 widths / = the *perimeter*. | 2 × 9 = [18]. / 26 − 18 = [8]. / 8 ÷ 2 = [4] cm.",
+  "a28991ae08": "Length + width, / then *double*. | 7 + 4 = [11]. / 2 × 11 = [22] cm.",
+  "d0125de7ec": "2 lengths and *2 widths*. | 2 × 9 = [18]. / 2 × 4 = [8]. / 18 + 8 = [26] cm.",
+  "3ea38c718c": "Length + width, / then *double*. | 12 + 3 = [15]. / 2 × 15 = [30] cm.",
+  "00811fd7c3": "7 + 3 is only *half* / the way around. | 7 + 3: [False]. / 2 × (7 + 3): [True]. / 20 cm: [True].",
+  "a362d1a54e": "Length + width, / then *double*. | a: [20], b: [20], / c: [22], d: [20]. / I circle [a], [b] and [d].",
+  "2eb4640399": "*Different* shapes can have / the same perimeter. | 6 + 4 = 10. / 8 + 2 = 10. / A and B are both [20] cm.",
+  "403314de54": "Take away the 2 lengths, / then *halve*. | 2 × 11 = [22]. / 30 − 22 = [8]. / 8 ÷ 2 = [4] cm."
+ }
+}

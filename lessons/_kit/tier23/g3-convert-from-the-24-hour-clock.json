@@ -1,0 +1,30 @@
+{
+ "slug": "g3-convert-from-the-24-hour-clock",
+ "lines": {
+  "289b368ad7": "Prerequisite first: 10 × 4 = 40. Then take away 1 four for 9 × 4.",
+  "b697fa6724": "Pattern first: 1 p.m. is 13:00, 2 p.m. is 14:00. Then 3:15 p.m.",
+  "2d1c25f2df": "Smaller: pay QR 1 for 40 dh first, change 60 dh. Then pay QR 5 for QR 3 and 40 dh.",
+  "6cfe0e0277": "Smaller: 100 − 25 first, exchange through the 0s. Then 500 − 125.",
+  "987ee8f19d": "Pattern first: 1 p.m. is 13:00, 2 p.m. is 14:00. Then 3 p.m.",
+  "84ed77aa05": "Prerequisite first: 12 + 6 = 18. Then ask, 18 − 12 = ?",
+  "1a3660f211": "Choice of 2: is p.m. before or after noon? Then circle morning or evening.",
+  "4d164fa7f4": "Say it first: 13 or more, subtract 12. Then do 13:00 is 1 p.m., then 18:10.",
+  "e93f5e86b8": "Choice of 2: is 09 before 12, or 13 or more? Then keep the hour.",
+  "4ff811b406": "Prerequisite first: 18 − 12 = 6 alone. Then write the time with the same minutes.",
+  "3ea4c27c99": "Say it first: 00 is midnight, midnight is 12 a.m. Then write 00:45.",
+  "9393e56ed2": "Give the first step: 21 − 12 = 9 is written. Student keeps the minutes and adds p.m.",
+  "66ec2c70dd": "Choice of 2: is 12:30 before or after noon? Then check Dani.",
+  "36c61cd967": "Give the first step: 19:50 is 7:50 p.m. is written. Student draws the hands.",
+  "9661bf4f65": "Give the first step: 16:45 + 30 minutes = 17:15 is written. Student converts.",
+  "a660027420": "Pattern first: 13 is 1, 14 is 2. Then 15 − 12.",
+  "dd76a85a39": "Choice of 2: is 07 before 12, or 13 or more? Then keep the hour.",
+  "e784c4b5ed": "Give the first step: 23 − 12 = 11 is written. Student keeps 05 and adds p.m.",
+  "5d70359762": "Fewer: cross out the a.m. choice. Then 20 − 12 = 8 and pick.",
+  "dd5a51403a": "Choice of 2: is 07 before or after 12? Then check Tiny.",
+  "0804a4d9a7": "Give the first step: 14:25 is 2:25 p.m. is written. Student draws the hands.",
+  "9f6c3fb962": "Give the first step: 11:50 + 10 minutes = 12:00 is written. Student adds 30 more.",
+  "111fd6fa87": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ba751a9884": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "bc0d9a6fac": "Pair it: 09:00 and 21:00. Ask, which one needs subtract 12?"
+ }
+}

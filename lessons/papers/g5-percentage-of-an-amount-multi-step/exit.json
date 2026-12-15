@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Percentage of an amount – multi-step",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Percentage_of_an_amount_multi_step-exit-1",
+   "n": 1,
+   "prompt": "Find 30% of 600 and 75% of 320.",
+   "kind": "text",
+   "answer_line": "30% of 600 = ___     75% of 320 = ___",
+   "read_aloud": "Say: \"Find 30% of 600 and 75% of 320.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Percentage of an amount – multi-step",
+    "url": "lessons/g5-percentage-of-an-amount-multi-step/",
+    "problem": "Exit 1"
+   },
+   "answer": "180; 240",
+   "answer_full": "180; 240",
+   "work": "<p class=\"frame\">30% of 600 = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp; 75% of 320 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 30% and 75%.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Percentage_of_an_amount_multi_step-exit-2",
+   "n": 2,
+   "prompt": "Find 99% of 6,000. Show how.",
+   "kind": "text",
+   "answer_line": "1% = ___     99% = ___",
+   "read_aloud": "Say: \"Find 99% of 6,000. Show how.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Percentage of an amount – multi-step",
+    "url": "lessons/g5-percentage-of-an-amount-multi-step/",
+    "problem": "Exit 2"
+   },
+   "answer": "60; 5,940",
+   "answer_full": "60; 5,940",
+   "work": "<p class=\"frame\">1% = <span class=\"box\"></span>&nbsp;&nbsp;&nbsp; 99% = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 99%.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

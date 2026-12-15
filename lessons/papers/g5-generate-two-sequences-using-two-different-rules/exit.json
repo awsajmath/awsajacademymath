@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Generate two sequences using two different rules",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Generate_two_sequences-exit-1",
+   "n": 1,
+   "prompt": "Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.",
+   "kind": "text",
+   "answer_line": "",
+   "read_aloud": "Say: \"Add 4 and Add 8. Both start at 0. Write the first 4 terms of each.\" Point to the picture.",
+   "ccss": "5.OA.B.3",
+   "source_lesson": {
+    "title": "Generate two sequences using two different rules",
+    "url": "lessons/g5-generate-two-sequences-using-two-different-rules/",
+    "problem": "Exit 1"
+   },
+   "answer": "0, 4, 8, 12; 0, 8, 16, 24",
+   "answer_full": "0, 4, 8, 12; 0, 8, 16, 24",
+   "svg": "<i class=\"gspace\" style=\"float:left;flex:none;width:0;min-height:26mm\"></i><svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 356 208\" width=\"356\" height=\"208\"><text x=\"66.0\" y=\"18\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#666\" text-anchor=\"middle\">Term</text><text x=\"156.0\" y=\"18\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#666\" text-anchor=\"middle\">1</text><text x=\"212.0\" y=\"18\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#666\" text-anchor=\"middle\">2</text><text x=\"268.0\" y=\"18\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#666\" text-anchor=\"middle\">3</text><text x=\"324.0\" y=\"18\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#666\" text-anchor=\"middle\">4</text><rect x=\"4\" y=\"56\" width=\"124\" height=\"56\" fill=\"#dbe8fb\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"21\" cy=\"84.0\" r=\"11\" fill=\"#2f6fd0\"/><text x=\"21\" y=\"90.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">A</text><text x=\"82.0\" y=\"92.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#2f6fd0\" text-anchor=\"middle\">Add 4</text><rect x=\"128\" y=\"56\" width=\"56\" height=\"56\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"156.0\" y=\"94.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><rect x=\"184\" y=\"56\" width=\"56\" height=\"56\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"240\" y=\"56\" width=\"56\" height=\"56\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"296\" y=\"56\" width=\"56\" height=\"56\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"4\" y=\"112\" width=\"124\" height=\"56\" fill=\"#f8d7d4\" stroke=\"#222\" stroke-width=\"2\"/><circle cx=\"21\" cy=\"140.0\" r=\"11\" fill=\"#d62828\"/><text x=\"21\" y=\"146.0\" font-family=\"Andika, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">B</text><text x=\"82.0\" y=\"148.0\" font-family=\"Andika, sans-serif\" font-size=\"23\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">Add 8</text><rect x=\"128\" y=\"112\" width=\"56\" height=\"56\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"156.0\" y=\"150.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">0</text><rect x=\"184\" y=\"112\" width=\"56\" height=\"56\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"240\" y=\"112\" width=\"56\" height=\"56\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><rect x=\"296\" y=\"112\" width=\"56\" height=\"56\" fill=\"#fff\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M160.48 54 Q184.0 32 207.52 52\" fill=\"none\" stroke=\"#2f6fd0\" stroke-width=\"2\"/><polygon points=\"207.5,52.0 195.3,49.4 203.0,40.3\" fill=\"#2f6fd0\" stroke=\"#2f6fd0\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"184.0\" y=\"37\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#2f6fd0\" text-anchor=\"middle\">+ 4</text><path d=\"M216.48 54 Q240.0 32 263.52 52\" fill=\"none\" stroke=\"#2f6fd0\" stroke-width=\"2\"/><polygon points=\"263.5,52.0 251.3,49.4 259.0,40.3\" fill=\"#2f6fd0\" stroke=\"#2f6fd0\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"240.0\" y=\"37\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#2f6fd0\" text-anchor=\"middle\">+ 4</text><path d=\"M272.48 54 Q296.0 32 319.52 52\" fill=\"none\" stroke=\"#2f6fd0\" stroke-width=\"2\"/><polygon points=\"319.5,52.0 307.3,49.4 315.0,40.3\" fill=\"#2f6fd0\" stroke=\"#2f6fd0\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"296.0\" y=\"37\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#2f6fd0\" text-anchor=\"middle\">+ 4</text><path d=\"M160.48 170 Q184.0 192 207.52 172\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"2\"/><polygon points=\"207.5,172.0 203.0,183.7 195.3,174.6\" fill=\"#d62828\" stroke=\"#d62828\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"184.0\" y=\"200\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">+ 8</text><path d=\"M216.48 170 Q240.0 192 263.52 172\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"2\"/><polygon points=\"263.5,172.0 259.0,183.7 251.3,174.6\" fill=\"#d62828\" stroke=\"#d62828\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"240.0\" y=\"200\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">+ 8</text><path d=\"M272.48 170 Q296.0 192 319.52 172\" fill=\"none\" stroke=\"#d62828\" stroke-width=\"2\"/><polygon points=\"319.5,172.0 315.0,183.7 307.3,174.6\" fill=\"#d62828\" stroke=\"#d62828\" stroke-width=\"1\" stroke-linejoin=\"round\"/><text x=\"296.0\" y=\"200\" font-family=\"Andika, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">+ 8</text></svg>",
+   "inline_answer": true,
+   "teacher": {
+    "introduce": "In this problem we write the first 4 terms of two patterns.",
+    "ell": "Point to the rule in each row label before starting.",
+    "tier2": "Allow a number line."
+   }
+  },
+  {
+   "id": "G5_Generate_two_sequences-exit-2",
+   "n": 2,
+   "prompt": "Each Add 8 term is ___ times the Add 4 term.",
+   "kind": "number",
+   "answer_line": "___ times",
+   "read_aloud": "Say: \"Each Add 8 term is ___ times the Add 4 term.\"",
+   "ccss": "5.OA.B.3",
+   "source_lesson": {
+    "title": "Generate two sequences using two different rules",
+    "url": "lessons/g5-generate-two-sequences-using-two-different-rules/",
+    "problem": "Exit 2"
+   },
+   "answer": "2 times",
+   "answer_full": "2 times",
+   "work": "<p class=\"frame\"><span class=\"box sm\"></span> times</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we compare the two patterns.",
+    "ell": "Frame: “Each Add 8 term is ___ times the Add 4 term.”",
+    "tier2": "Allow the times chart."
+   }
+  }
+ ]
+}

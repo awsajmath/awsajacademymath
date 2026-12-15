@@ -1,0 +1,29 @@
+{
+ "slug": "g5-2-step-function-machines",
+ "lines": {
+  "92c6c1ff98": "Give the fact: 7 × 4 = 28 is written. Student doubles it.",
+  "d1d216c2ef": "Give the first step: 3 × 5 = 15 is written. Student adds 4.",
+  "144f5278cb": "Smaller: 236 × 4 first (944). Then add 1,000 × 4.",
+  "557fd1ccb9": "Choice of 2: 3.4 or 3.5? Ask, is 7 hundredths 5 or more?",
+  "402f3cc470": "Pattern first: count in 3s to 15 on fingers. Then say the output.",
+  "75227db1af": "Choice of 2: × 5 or ÷ 5? Test it: 1 × 5 = 5, which takes 5 back to 1?",
+  "897af9478c": "Smaller: rule − 1, output 2 first (input 3). Then − 8.",
+  "7a421ae69d": "Fewer: cover box 2. Do 4 × 3 only, write 12, then uncover.",
+  "21af17ba63": "Fewer: cover box 2. Do 3 × 2 only, write 6, then uncover.",
+  "73d7887322": "Give the first step: 11 − 1 = 10 is written. Student undoes × 2.",
+  "cdc32f8914": "Fewer: run the top machine only. Then the bottom. Ask, same or different?",
+  "87145c1d32": "Fewer: do inputs 1 and 2 only. Write the middle number for each.",
+  "ce2c2db196": "Give the first step: 8 + 3 = 11 is written. Student undoes + 10.",
+  "ad76d9b96e": "Prerequisite first: 4 × 6 = 24 and 2 × 12 = 24. Then run both machines with 2.",
+  "0d1d5a2b35": "Give the first step: 2 × 5 = 10 is written. Student does + 2.",
+  "24457476fd": "Give the first step: 19 − 4 = 15 is written. Student undoes × 3.",
+  "863ea3622a": "Fewer: do × 5 then × 2 only. Run input 1: 5, then 10.",
+  "7fa9587817": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "66c8ba1329": "Give the first step: 13 − 3 = 10 is written. Student does ÷ 2.",
+  "b49b9b1d69": "Fewer: do inputs 1 and 5 only. Then the backwards row with 39 − 4 = 35 given.",
+  "1ef0419a74": "Choice of 2: ÷ 4 or × 4 to undo × 4? Then + 3 or − 3?",
+  "b08da886bf": "Fewer: run the top machine only (7). Then the bottom. Ask, same or different?",
+  "ccff2501f1": "Smaller: 1 ticket first: 1 × 3 + 2 = 5. Then 4 tickets.",
+  "408d545b9a": "Give the first step: 51 + 4 = 55 is written. Student undoes × 5."
+ }
+}

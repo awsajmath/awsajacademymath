@@ -1,0 +1,30 @@
+{
+ "slug": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+ "lines": {
+  "92698b7956": "Give the fact: 7 × 8 = 56 is written. Student says 56 ÷ 7.",
+  "bffbff8c6b": "Pattern first: count in 7s to 42 with the teacher. Ask, did we land on 42?",
+  "e5e5a4ace6": "Smaller: 4 hundreds, 0 tens, 5 ones first (405). Then add the 3 thousands.",
+  "bd4c1f1ba5": "Prerequisite first: 47 + 38 = 85. Then ask, 50 + what = 85?",
+  "56149c5912": "Smaller: 9 ÷ 4 first (2 groups, 1 left). Then 14 ÷ 4.",
+  "97f600aa71": "Give the fact: 4 × 6 = 24 is written. Student finds what is left from 29.",
+  "abd871f1f3": "Smaller: 1 pizza shared by 2 first (1 half each). Then by 4.",
+  "9811176608": "Fewer: teach 2 cards first, round up and drop it. Add the other 2 cards next lesson.",
+  "297348c4fa": "Smaller: 6 children, 4 in a car first (1 r 2, so 2 cars). Then 26 children.",
+  "20c6ff06b7": "Smaller: 8 muffins, boxes of 6 first (1 r 2, so 1 full box). Then 32.",
+  "201ab41fe3": "Choice of 2: does it ask how many each, or how many left? Then 30 ÷ 4.",
+  "92bb7d09f9": "Smaller: 1 pizza for 2 people first (1 half each). Then 5 pizzas.",
+  "04a28cd121": "Prerequisite first: count in 40s, 40, 80, 120. Ask, are 10 people left? Then 130 ÷ 40.",
+  "bc4a6dd1e4": "Give the first step: c = 3 × 15 = 45 is written. Student divides 45 ÷ 6.",
+  "b41148f0fd": "Give the first step: n = 4 × 23 = 92 is written. Student divides by 6.",
+  "0eec3cf54f": "Smaller: 8 eggs, boxes of 6 first (1 full box). Then 22 eggs.",
+  "1f4ffb1b86": "Smaller: 5 children, 3 in a tent first (1 r 2, so 2 tents). Then 17.",
+  "fe8cebe05f": "Smaller: 3 cakes for 2 children first (1 and 1 half each). Then 7 cakes.",
+  "751ee27aa5": "Act it out: 7 vans of 5 dots, then the 3 left. Ask, who drives the 3?",
+  "1f761989d3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b207ea8b63": "Choice of 2: does it ask how many each, or how many left? Then 25 ÷ 4.",
+  "92ba511234": "Give the fact: 7 × 8 = 56 is written. Student finds what is left, then rounds up.",
+  "7c0be145fd": "Give the first step: b = 5 × 10 = 50 is written. Student divides 50 ÷ 8.",
+  "93e9b6ae28": "Fewer: find the buses only (75 ÷ 30, round up to 3). Then the empty seats.",
+  "fffaabfd36": "Give the first step: 4 × 12 = 48 is written. Student divides 48 ÷ 5."
+ }
+}

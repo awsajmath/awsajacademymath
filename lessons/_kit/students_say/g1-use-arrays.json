@@ -1,0 +1,29 @@
+{
+ "slug": "g1-use-arrays",
+ "scripts": {
+  "7428ea73cb": "7 and 3 *make 10*. | 7 + 3 = [10].",
+  "a497eeef01": "Each coin is 10 dh. / I *count in 10s*. | 10, 20, 30. / That is [30] dirhams.",
+  "9996463836": "68 has 6 tens. / 86 has 8 tens. / *Fewer tens* is less. | [68] is less / than 86.",
+  "4bec5bd14b": "Add *tens* like ones. / 3 + 4 = 7. | 3 tens + 4 tens / = [7] tens / = [70].",
+  "0ad275d79f": "*Add* 5 / three times. | 5 + 5 = 10. / 10 + 5 = [15].",
+  "8c8994e59a": "Each plate has 2. / *Equal groups* of 2. | 2, 4, 6. / 3 groups of 2 / is [6].",
+  "0a51043c14": "A *row* goes across. / A column goes down. | It goes across. / It is a [row].",
+  "251f8bea9f": "An *array* / has equal rows / and equal columns. | 5 + 5 + 5 = [15]. / 3 × 5 = [15].",
+  "6a72375cc1": "3 rows of 5 / is 5 added 3 times. / *Multiply* is equal groups. | 5 + 5 + 5 = [15]. / 3 × 5 = [15].",
+  "e2ab3cb7d9": "Same array, / read the *columns*. / 5 columns of 3. | 5 × 3 = [15]. / The total is [the same].",
+  "780f2fbe25": "Each *row* / is a group of 6. | 6 + 6 = [12]. / 2 × 6 = [12].",
+  "c4a60a19c8": "One array, / *two* multiplications, / same total. | 3 × 4 = [12]. / 4 × 3 = [12].",
+  "a5414bf62c": "Each 3 / is one *row* of 3. | I draw [5] rows of 3. / 5 × 3 = [15].",
+  "8bad5b08d2": "7 × 3 is / 7 *rows* of 3. | I draw [7] rows of 3. / 7 × 3 = [21].",
+  "d9031bbb9d": "Each *row* / is a group of 5. | 5 + 5 = [10]. / 2 × 5 = [10].",
+  "2bcd9bf22a": "*Columns* go down. / 4 columns of 2. | 2, 4, 6, [8]. / 4 × 2 = [8].",
+  "99647c59f8": "One array, / *two* multiplications. | 2 × 9 = [18]. / 9 × 2 = [18].",
+  "fa42a473b3": "*Multiply*, / then take away. | 3 × 4 = [12]. / 12 − 2 = [10]. / [10] cakes are left.",
+  "82c6d03d69": "Each *row* / is a group of 6. | 6 + 6 + 6 = [18]. / 3 × 6 = [18].",
+  "5524bb7921": "Each *row* / is a group of 3. | 2 rows of 3. / 2 × 3 = [6].",
+  "4e8a56ccec": "Each *row* / is a group of 3. / 4 rows of 3. | 4 × 3 = [12]. / I circle [a)].",
+  "838160ac95": "Each 2 / is one *row* of 2. | I draw [3] rows of 2. / 3 × 2 = [6].",
+  "8a47b7d6b9": "One array, / *two* multiplications. | 4 × 5 = [20]. / 5 × 4 = [20]. / I circle [Yes].",
+  "36cba1f1e9": "*Multiply* is equal groups. / I check with an array. | [True], [true]. / 3 × 3 = 9, / so [false]."
+ }
+}

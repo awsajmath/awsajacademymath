@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we read and write thousandths as decimals.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to read, write and partition thousandths as fractions.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 23 hundredths as a decimal?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Tick each answer you got right.",
    "ask": "What is 23 hundredths as a decimal?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "Say each new word with me, then we read the rule.",
    "ask": "How many thousandths make 1 hundredth?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "Write one digit for each column.",
    "ask": "What decimal is on the chart?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Count on from 0.770 in thousandths.",
    "ask": "What number is at the arrow?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "Let's read each column of the chart.",
    "ask": "What are the missing parts?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Add the parts to check they make 0.137.",
    "ask": "What is the missing part?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "There are no ones, so the tenths start after the point.",
    "ask": "What is the sum as a decimal?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Check which column the 1 is in.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "Mark your own work with a colored pen.",
    "ask": "What decimal is on the chart in problem 1?",
    "look_for": {
@@ -119,7 +128,7 @@
    }
   },
   {
-   "n": 14,
+   "n": 15,
    "say": "Mark your own work with a colored pen.",
    "ask": "What decimal is on the chart in problem 1?",
    "look_for": {
@@ -128,7 +137,7 @@
    }
   },
   {
-   "n": 15,
+   "n": 16,
    "say": "Mark your own work with a colored pen.",
    "ask": "What decimal is on the chart in problem 1?",
    "look_for": {
@@ -137,7 +146,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 17,
    "say": "Mark your own work with a colored pen.",
    "ask": "What decimal is on the chart in problem 1?",
    "look_for": {
@@ -146,7 +155,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 18,
    "say": "Mark your own work with a colored pen.",
    "ask": "What decimal is on the chart in problem 1?",
    "look_for": {
@@ -155,7 +164,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 19,
    "say": "Mark your own work with a colored pen.",
    "ask": "What decimal is on the chart in problem 1?",
    "look_for": {
@@ -164,7 +173,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 20,
    "say": "Work alone and show me what you learned today.",
    "ask": "What is the sum as a decimal?",
    "look_for": {
@@ -173,7 +182,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 21,
    "say": "Write 0 in any empty column.",
    "ask": "What is each sum as a decimal?",
    "look_for": {
@@ -182,7 +191,7 @@
    }
   },
   {
-   "n": 21,
+   "n": 22,
    "say": "Write one digit for each place.",
    "ask": "What goes in the boxes?",
    "look_for": {
@@ -191,7 +200,7 @@
    }
   },
   {
-   "n": 22,
+   "n": 23,
    "say": "Add each pair to check.",
    "ask": "Who is right?",
    "look_for": {

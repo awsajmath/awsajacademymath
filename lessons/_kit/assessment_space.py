@@ -43,7 +43,12 @@ CSS = (f'<style>{MARK} .qh > .ccss.qc {{ float: right; display: inline-block; fo
        ' .qh { display: flex; align-items: flex-start; } .qh > .ccss.qc { float: none; order: 3; flex: none; } .qh > .prompt { flex: 1 1 auto; min-width: 0; }'
        ' .row > .cell:not(:only-child) > .qh { display: block; } .row > .cell:not(:only-child) > .qh > .ccss.qc { display: table; float: none; margin: 0 0 0.6mm auto; }'
        ' .cell > .vis, .cell > .pw > .vis { align-items: center; } .cell > .vis { margin-top: 0; } .cell > .gapb { flex: 0 1 auto; min-height: 0; }'
-       ' .ccssl.kline { justify-content: flex-start; } .title small .frm { margin: 0 2mm 0 0; vertical-align: 0.1em; }</style>')
+       ' .ccssl.kline { justify-content: flex-start; } .title small .frm { margin: 0 2mm 0 0; vertical-align: 0.1em; }'
+       # a key's answer note keeps a line of its own, which its student page does not have: under it, the picture's box
+       # may shrink to the picture itself (not to the fixed minimum height --pic), so the key fits its student page's
+       # plan (g4-fractions-a priority and standard pre keys, page 2: the choices ran 11 px past the page body)
+       ' .ccssl.kline ~ .vis { min-height: auto !important; }'
+       ' .title small .frm.kk { display: inline-block; background: #c62828; color: #fff; font-weight: 700; padding: 0 1.6mm; border-radius: 1.2mm; line-height: 1.3; }</style>')
 CSS_AT = re.compile(r'<style>' + re.escape(MARK) + r'.*?</style>', re.S)
 SIZE = re.compile(r'max-height:none !important;max-width:none !important;width:[0-9.]+px;height:[0-9.]+px;?'
                   r'(?:min-height:0 !important;)?(?:margin-left:auto !important;margin-right:auto !important;?)?')
@@ -148,6 +153,46 @@ def overflow(doc):
         for b, el, _ in RW._first_boxes(pg._page_box):
             if 'pbody' in RW._classes(el) and RW._bottom(b) - b.content_box_y() > b.height + 2: bad.append(pi + 1)
     return bad
+
+
+def cell_over(doc):
+    """[(page, overflow px, [data-wp of the cell's pictures])]: a problem cell whose content runs past its bottom edge
+    (a picture grown to fill the room pushed the answer row out of the cell)."""
+    import render_sheet_weasy as RW
+    bad = []
+    for pi, pg in enumerate(doc.pages):
+        for b, el, _ in RW._first_boxes(pg._page_box):
+            if 'cell' not in RW._classes(el): continue
+            d = RW._bottom(b) - (b.position_y + b.margin_height())
+            if d > 2:
+                wps = [x.get('data-wp') for x in el.iter() if isinstance(x.tag, str) and x.get('data-wp') is not None]
+                bad.append((pi + 1, d, wps))
+    return bad
+
+
+def cell_over_q(doc):
+    """[(page, overflow px, data-q of the cell)]: as cell_over, with the cell's question id."""
+    import render_sheet_weasy as RW
+    bad = []
+    for pi, pg in enumerate(doc.pages):
+        for b, el, _ in RW._first_boxes(pg._page_box):
+            if 'cell' not in RW._classes(el): continue
+            d = RW._bottom(b) - (b.position_y + b.margin_height())
+            if d > 2: bad.append((pi + 1, d, el.get('data-q')))
+    return bad
+
+
+def shrink_rows(h, q, f):
+    """the answer rows of question cell q (data-q) printed f times as big: their font sizes and boxes."""
+    i = h.find(f'data-q="{q}"')
+    if i < 0: return h
+    j = h.find('data-q="', i + 8); j = len(h) if j < 0 else j
+    seg = h[i:j]
+    seg = re.sub(r'font-size:calc\(([0-9.]+)mm', lambda m: f'font-size:calc({float(m.group(1)) * f:.2f}mm', seg)
+    seg = re.sub(r'(height|width|--dsq):([0-9.]+)mm', lambda m: f'{m.group(1)}:{float(m.group(2)) * f:.2f}mm', seg)
+    seg = re.sub(r'line-height:calc\(var\(--fl\) \* var\(--k\) \* ([0-9.]+)\)', lambda m: f'line-height:calc(var(--fl) * var(--k) * {float(m.group(1)) * f:.3f})', seg)
+    seg = re.sub(r'<p class="ans frame" style="(?!line-height)', f'<p class="ans frame" style="line-height:calc(var(--fl) * var(--k) * {f:.3f});', seg)
+    return h[:i] + seg + h[j:]
 
 
 def page_divs(h):
@@ -294,10 +339,18 @@ def refill(h, base, fc):
 
 
 # ------------------------------------------------------------------ 5. the header (Tim, 6 Dec)
+KEY_PILL = '<span class="frm kk">Answer key</span>'
+KEY_TITLE = re.compile(r' · ANSWER KEY((?:<span class="trk"[^>]*>[^<]*</span>)?)<small>((?:<span class="frm">[^<]*</span>)?)')
+
+
 def fix_head(h):
     """the form pill (Post-assessment) goes onto the subtitle line ("Grade 2 · G2.NBT.2 · Awsaj Academy"), so the
-    header is the Name line, the title line and one line under it."""
-    return re.sub(r'(<span class="frm">[^<]*</span>)<small>', r'<small>\1', h)
+    header is the Name line, the title line and one line under it. A key's " · ANSWER KEY" leaves the title for a red
+    "Answer key" pill on the subtitle line (6 Dec): on the title it wrapped a long title onto a second line, so the key's
+    body started 26 px lower than its student page's and the key no longer fit its student page's plan (304 keys;
+    g1-addition-and-subtraction standard-post-key page 2 ran 17 px into the margin)."""
+    h = re.sub(r'(<span class="frm">[^<]*</span>)<small>', r'<small>\1', h)
+    return KEY_TITLE.sub(lambda m: f'{m.group(1)}<small>{m.group(2)}{KEY_PILL}', h)
 
 
 PBODY = re.compile(r'<div class="pbody fill" style="height:([0-9.]+)px;top:([0-9.]+)px">')
@@ -345,6 +398,25 @@ def set_top(h, top):
             new = new.replace(f'<div style="height:{hh}px" data-bi="{bi}"', f'<div style="height:{float(hh) + d / len(g):.3f}px" data-bi="{bi}"', 1)
         h = h.replace(pg, new, 1)
     return h, d
+
+
+def match_student(h, f):
+    """a key takes its student page's plan: when the key's page body starts where its student page's does, each growing
+    block gets the student block's height (same data-bi). (6 Dec: g1-addition-and-subtraction standard-post-key page 2
+    kept blocks 17 px taller than its body after the header moved.) Returns (html, blocks changed, on plan): on plan is
+    True when the key has a student page whose body starts where the key's does (then space() must not share room
+    between blocks, or the key's blocks drift off the student heights again: M1, 11 Dec)."""
+    s = f[:-len('-key.html')] + '.html' if f.endswith('-key.html') else None
+    if not s or not os.path.exists(s): return h, 0, False
+    sh = open(s, encoding='utf-8').read()
+    a, b = PBODY.search(sh), PBODY.search(h)
+    if not a or not b or abs(float(a.group(2)) - float(b.group(2))) > 0.5: return h, 0, False
+    want = {bi: hh for hh, bi in GROW.findall(sh)}
+    n = 0
+    for hh, bi in GROW.findall(h):
+        if bi in want and abs(float(want[bi]) - float(hh)) > 0.05:
+            h = h.replace(f'<div style="height:{hh}px" data-bi="{bi}"', f'<div style="height:{want[bi]}px" data-bi="{bi}"', 1); n += 1
+    return h, n, True
 
 
 # ------------------------------------------------------------------ 6. centre if there is room, else pack (Tim, 6 Dec)
@@ -498,6 +570,7 @@ def one(f, fc, hops=None, pdf=False, tops=None):
     page = strip_sizes(page)
     grew = 0
     if tops and f in tops: page, grew = set_top(page, tops[f])
+    page, matched, onplan = match_student(page, f)
     moved = []
     if need:
         force = None
@@ -510,11 +583,37 @@ def one(f, fc, hops=None, pdf=False, tops=None):
     sizes = RW._picture_sizes(doc0)
     if sizes: page = setsizes(page, sizes)
     sized = page
-    page, sp = space(sized, doc0, sizes)
+    page, sp = space(sized, doc0, sizes, share=not onplan)
     doc = render(page, base, fc)
     ov = overflow(doc)
-    if ov:                                            # the room shared over the page did not fit: spacers only
+    if ov and not onplan:                                            # the room shared over the page did not fit: spacers only
         page, sp = space(sized, doc0, sizes, share=False)
+        doc = render(page, base, fc)
+        ov = overflow(doc)
+    if cell_over(doc) and not onplan:     # the room shared over the row ran a cell with a longer prompt out of its box (re-audit 13 Dec,
+        p2, sp2 = space(sized, doc0, sizes, share=False)   # G2 MD exam Q4 line at half size): spacers only, before any picture shrinks
+        d2 = render(p2, base, fc)
+        if not cell_over(d2) and not overflow(d2): page, sp, doc, ov = p2, sp2, d2, []
+    for _ in range(4):                    # a cell whose answer row ran out of it: its pictures shrink by the overflow
+        co = cell_over(doc)
+        if not co or not sizes: break
+        hit = False
+        for _pg, d, wps in co:
+            for k in wps:
+                if k in sizes and sizes[k][1] > 40:
+                    f_ = max(.5, (sizes[k][1] - d - 6) / sizes[k][1])
+                    # min-height 0: a least height from the picture's def (number space, detail) would keep its box as
+                    # tall, so the shrink never cleared the overflow and ran 4 times (QC 15 Dec: key pictures at 1/5 size)
+                    sizes[k] = (sizes[k][0] * f_, sizes[k][1] * f_, sizes[k][2] if len(sizes[k]) > 2 else None, True); hit = True
+        if not hit: break
+        sized = setsizes(strip_sizes(sized), sizes)
+        page, sp = space(sized, doc0, sizes, share=False)
+        doc = render(page, base, fc)
+        ov = overflow(doc)
+    for _ in range(3):                    # still out of its cell (no picture left to shrink): its answer rows a size smaller
+        co = [(pg_, d, q) for pg_, d, q in cell_over_q(doc) if q]
+        if not co: break
+        for _pg, d, q in co: page = shrink_rows(page, q, .85)
         doc = render(page, base, fc)
         ov = overflow(doc)
     after = cur_sizes(page)
@@ -523,10 +622,10 @@ def one(f, fc, hops=None, pdf=False, tops=None):
     pp = print_pdf(f, doc, notes, fc) if pdf else None
     smaller = [k for k in after if k in before and after[k][1] < before[k][1] - 0.5 and k not in charts]
     bigger = [k for k in after if k in before and after[k][1] > before[k][1] + 0.5]
-    return dict(file=os.path.relpath(f, TESTS), chips=n, pages=len(doc.pages), overflow=ov, pictures=len(after),
+    return dict(file=os.path.relpath(f, TESTS), chips=n, pages=len(doc.pages), overflow=ov, cell_over=[(p_, round(d / 3.78, 1)) for p_, d, _w in cell_over(doc)], pictures=len(after),
                 bigger=len(bigger), smaller=smaller, short=sorted(short), charts=sorted(charts),
                 chart_h={k: round(after[k][1], 1) for k in charts if k in after},
-                need={k: round(v, 1) for k, v in need.items() if k in charts}, moved=moved, changed=out != h, pdf=pp,
+                need={k: round(v, 1) for k, v in need.items() if k in charts}, moved=moved, matched=matched, changed=out != h, pdf=pp,
                 head=round(grew, 1), **sp)
 
 

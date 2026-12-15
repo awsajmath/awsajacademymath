@@ -1,0 +1,30 @@
+{
+ "slug": "g5-square-and-cube-numbers",
+ "lines": {
+  "bf064635b7": "Give the fact: 7 × 5 = 35 is written. Student adds 2 more 7s.",
+  "788bdb8f50": "Give the first step: 3 × 4 = 12 is written. Student does 12 × 2.",
+  "b84b7afaac": "Choice of 2: 9 or 13. Ask, which has only the factors 1 and itself?",
+  "d218434483": "Give the first step: 1,000 × 4 = 4,000 is written. Student does 250 × 4 and adds.",
+  "e1edd44f34": "Smaller: 2 rows of 2 first (4). Then 4 rows of 4.",
+  "94326928b2": "Give the first step: 2 × 2 = 4 is written. Student does 4 × 2.",
+  "cc79af59b8": "Point: student touches each row and counts in 4s: 4, 8, 12.",
+  "5a112d2e54": "Act it out: build 2 by 2 with cubes (4), then add a layer (8). Say 2 cubed.",
+  "fadffce459": "Smaller: 2 squared first (2 rows of 2 = 4). Then 4 squared.",
+  "2cea3430f8": "Give the first step: 1 layer is 2 × 2 = 4 is written. Student adds a layer.",
+  "e53cf83c0d": "Give the first step: 1 layer is 3 × 3 = 9 is written. Student does 9 × 3.",
+  "965e5374ed": "Act it out: put 9 counters in 3 rows of 3. Ask, is it a full square?",
+  "ec321fd308": "Fewer: find 5 squared only (25). Then 25 × 5.",
+  "237266431f": "Choice of 2: 3 × 2 or 3 × 3. Ask, which is 3 squared?",
+  "bf40be90d9": "Prerequisite first: say the squares 1, 4, 9, 16, 25, 36. Then find them in the list.",
+  "a525417b9f": "Give the fact: 5 × 6 = 30 is written. Student adds 1 more 6.",
+  "361ebc466d": "Fewer: do 10 squared only (100). Then 7 squared.",
+  "13d373c542": "Give the first step: 4 × 4 = 16 is written. Student does 16 × 4.",
+  "f012ca08e9": "Fewer: compare 3 squared and 2 cubed only (9 and 8).",
+  "e2c4d1a76e": "Prerequisite first: list 1 cubed = 1, 2 cubed = 8, 3 cubed = 27. Then find them.",
+  "26e7d57c4a": "Choice of 2: 1 or 3. Ask, what is 1 × 1 × 1?",
+  "e56f591e6e": "Give the first step: 10 squared = 100 is written. Student does 100 × 10, then subtracts.",
+  "8d3b93bef1": "Give the first step: 11 × 11 = 121 is written. Student tries 12, 13, 14.",
+  "310019770f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9222f8ca26": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

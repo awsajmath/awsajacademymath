@@ -1,0 +1,29 @@
+{
+ "slug": "g5-read-and-interpret-pie-charts",
+ "lines": {
+  "4bfef3b80d": "Pattern first: 8 × 8 = 64, 8 × 9 = 72. Then ask, 72 ÷ 8?",
+  "82ee77d7d8": "Smaller: 1 tenth of 50 first (5). Then 1 tenth of 250.",
+  "b70dee8421": "Smaller: 180 − 100 first, then 180 − 130.",
+  "dccc2e0d1e": "Prerequisite first: a square has 4 equal sides. Say 6, 12, 18, 24 together.",
+  "920a3fb27a": "Give the first step: 1 eighth of 56 is 7 is written. Student takes 3 of them.",
+  "321a3b65a9": "Say it first: say \"5 parts in all, 2 are blue\". Then write 2 fifths.",
+  "e25f7ee25e": "Prerequisite first: half of 8 is 4. Then ask, is 3 less than 4?",
+  "3654b93ae1": "Smaller: 1 fifth of 30 first (6). Then 3 fifths.",
+  "f77a62b457": "Fewer: do part 1 only (football and half). Then part 2.",
+  "bb16354eab": "Give the first step: 1 fifth of 30 is 6 is written. Student takes 3 of them.",
+  "bfa92ec603": "Give the first step: 1 part is 7 is written. Student finds 5 parts.",
+  "ca885d9cae": "Smaller: 1 part is 5, so 2 parts? Then 6 parts.",
+  "4ae758d7fe": "Smaller: a circle of 4 parts, 1 lemon. Not lemon is 3 fourths. Then 8 parts.",
+  "c5de91d884": "Smaller: 1 half of 10 and 1 half of 20. Ask, same fraction, same amount?",
+  "6a13a07da8": "Choice of 2: show only banana and apple. Ask, which sector is greater?",
+  "687a226800": "Say it first: say \"8 parts in all, 2 are grapes\". Then write 2 eighths.",
+  "08e2dc445d": "Prerequisite first: 1 fourth of 8 parts is 2 parts. Then compare apple's 1 part.",
+  "e5614e4908": "Smaller: 3 tenths of 100 first (30). Then 3 tenths of 1,200.",
+  "035b957c15": "Smaller: 1 half of 10 and 1 half of 20. Ask, same fraction, same amount?",
+  "c9c97dd1e0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9aae206e56": "Give the first step: 1 part is 5 children is written. Student checks a) and b) only.",
+  "0551a49e58": "Fewer: find 1 TV and 2 TVs only (2 tenths and 3 tenths). Then add.",
+  "a77dc71226": "Give the first step: 1 part is 15 is written. Student finds yellow.",
+  "fa741f5c50": "Smaller: 1 eighth of 80 and 1 eighth of 56 first (10 and 7). Then × 3."
+ }
+}

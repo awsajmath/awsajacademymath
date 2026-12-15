@@ -1,0 +1,30 @@
+{
+ "slug": "g3-checking-strategies",
+ "lines": {
+  "be55f40bf4": "Prerequisite first: double 6 alone (12). Then double 12.",
+  "ff5086d634": "Prerequisite first: is 62 closer to 0 or 100? Then 462: closer to 400 or 500?",
+  "72fe660a27": "Smaller: 34 − 25 first (one exchange). Then 534 − 245.",
+  "0798246b09": "Choice of 2: show only 2 fourths and 1 third next to 1 half. Ask, which covers the same part?",
+  "150ded959f": "Prerequisite first: 15 + 5 = 20. Then 150 + 50.",
+  "cb76f768a3": "Act it out: 5 counters, add 3, then take 3 away. Ask, what took us back to 5?",
+  "40fb6c0f52": "Smaller: 2 + 1 and 1 + 2 first. Ask, same or different? Then 5 + 3 and 3 + 5.",
+  "cc2823965a": "Smaller: a bar with whole 10 and parts 7 and 3 first. Say the 4 facts, then the big numbers.",
+  "ca05550def": "Smaller: whole 10, parts 7 and 3 first: 7 + 3, 3 + 7, 10 − 7, 10 − 3. Then the big numbers.",
+  "32a62fafd7": "Give the first step: 5,803 − 4,484 is written. Student works it out and compares with 1,319.",
+  "42cab69e00": "Prerequisite first: round 2,358 to 2,400 and 1,209 to 1,200. Then 24 − 12 = 12, so 2,400 − 1,200.",
+  "b190e4f1d8": "Choice of 2: show only 787 − 271 and 271 − 787. Ask, which starts from the whole?",
+  "ed2f2cd9de": "Choice of 2: show only 1,162 + 1,202 and 2,364 + 1,202. Ask, which adds the 2 parts?",
+  "e4d7720bb2": "Prerequisite first: line up 325 with ones under ones. Ask, did Teddy do this? Then circle.",
+  "9f18f8855f": "Partly done: the 2 add facts are written. Student writes the 2 subtract facts.",
+  "69f76316ac": "Smaller: check 3 + 5 = 8 with 8 − 5 first. Then 836 − 465.",
+  "79d04e4389": "Smaller: check 9 − 3 = 6 with 6 + 3 first. Then add 1,105 + 1,306.",
+  "50c420611b": "Choice of 2: is the missing number about 300 or about 1,500? Round 943 and 627 first.",
+  "8480e49b17": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "5c1bb2e087": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4953b7060d": "Smaller: check 7 − 2 = 5 with 5 + 2 first. Then 415 + 152.",
+  "300a124800": "Choice of 2: show only a) and b). Ask, which starts from the whole, 5,006?",
+  "36460f9828": "Fewer: do the third one only: work out 1,860 + 623, then compare with 2,493.",
+  "ca5f4ba945": "Smaller: 203 − 189 first (exchange across the 0: 14). Then 5,203 − 1,189.",
+  "8acea8de6e": "Smaller: 1,004 − 729 first (275). Then 6,004 − 729."
+ }
+}

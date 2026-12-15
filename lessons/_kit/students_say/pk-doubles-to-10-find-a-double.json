@@ -1,0 +1,26 @@
+{
+ "slug": "pk-doubles-to-10-find-a-double",
+ "scripts": {
+  "b962e53c5d": "The *next* number / is 1 more. | 4, 5, 6. / Next is [7].",
+  "92e9536ce2": "*Full* means / to the top. | [This cup] / is full.",
+  "3939780a73": "Line up the ends. / *Longer* goes further. | The [pink] ribbon / is longer.",
+  "6e52b6c32b": "6 and 4 / *make 10*. | 6. 7, 8, 9, 10. / [10] strawberries.",
+  "2a8fe22bf4": "I touch each / finger *once*. | 1, 2, 3, 4. / [4] fingers.",
+  "1735755b24": "A *double* / is the same twice. | 2 and 2. / Double 2 is [4].",
+  "ea5c60e9f9": "A *double* has / the same on each side. | The sides are different. / It is [not a double].",
+  "f1e5551acb": "5 and 5. / The same on each hand. / A *double*. | Double 5 / is [10].",
+  "c0cc2c8e62": "4 and 4. / The same on each hand. / A *double*. | Double 4 / is [8].",
+  "45fd347abb": "The *same* / on the other hand. | 2 and 2. / Double 2 is [4].",
+  "551af14c6b": "3 and 3. / The same on each hand. / A *double*. | Double 3 / is [6].",
+  "7b664617be": "2 spots here. / 2 spots there. / A *double*. | Double 2 / is [4].",
+  "265ff6e2be": "A *double* has / the same on each side. | 3 and 3 / is [a double]. / 3 and 4 is [not].",
+  "eb4dbcc4b9": "I find the *same* number. | 4 and 4. / Double 4 is [8].",
+  "46fa07560a": "3 and the *same* 3. | 3 and 3. / Double 3 is [6].",
+  "fa6005ab7c": "4 and the *same* 4. | 4 and 4. / Double 4 is [8].",
+  "57729a45b2": "5 and the *same* 5. | 5 and 5. / Double 5 is [10].",
+  "b4047a1865": "A *double* has / the same on each side. | Double 4 / is [8]. / [2 and 2] is a double.",
+  "d15259971b": "A *double* has / the same on each side. | [3 and 3] / is a double.",
+  "43bd127d8d": "*Same* on both sides. / I circle it. | [1 and 1]. / [5 and 5]. / They are doubles.",
+  "e8d0735c20": "2 cards the *same* / make a double. | [5 and 5]. / Double 5 is [10]."
+ }
+}

@@ -1,0 +1,638 @@
+[
+ {
+  "slug": "g2-compare-units-inches-feet-yards-and-centimetres",
+  "q": "exit-1",
+  "flagged_tool": "numberline",
+  "status": "none",
+  "key": null,
+  "cfg": null,
+  "branch": null,
+  "note": "Needs one pencil on an inch ruler and a cm ruler together (6 in, about 15 cm).",
+  "new_model": "ruler with inch and cm edges, same pencil: 6 in about 15 cm"
+ },
+ {
+  "slug": "g2-use-am-and-pm",
+  "q": "pre-2",
+  "flagged_tool": "numberline",
+  "status": "planned",
+  "key": "sequencecards",
+  "cfg": {
+   "k": "sequencecards",
+   "mode": "sort",
+   "cards": [
+    "eat breakfast",
+    "go to bed"
+   ],
+   "groups": [
+    "morning",
+    "night"
+   ]
+  },
+  "branch": null,
+  "note": "Sort mode: morning / night columns; breakfast goes in morning.",
+  "new_model": "day timeline with sun and moon: breakfast morning, bed night (timeline)"
+ },
+ {
+  "slug": "g4-customary-capacity-cups-pints-quarts-and-gallons",
+  "q": "warm-1",
+  "flagged_tool": "array",
+  "status": "none",
+  "key": null,
+  "cfg": null,
+  "branch": null,
+  "note": "Needs line / segment / ray cards: count endpoints and arrowheads; no tool draws a ray.",
+  "new_model": "line / segment / ray cards: count endpoints and arrows"
+ },
+ {
+  "slug": "g4-estimate-capacity",
+  "q": "youdo-5",
+  "flagged_tool": "numberline",
+  "status": "none",
+  "key": null,
+  "cfg": null,
+  "branch": null,
+  "note": "Needs container pictures with capacities: spoon 5 mL, cup 250 mL, bucket 10 L; pour has no spoon.",
+  "new_model": "containers side by side: spoon 5 mL, cup 250 mL, bucket 10 L (pour may fit)"
+ },
+ {
+  "slug": "g4-points-lines-line-segments-and-rays",
+  "q": "exit-0",
+  "flagged_tool": "numberline",
+  "status": "none",
+  "key": null,
+  "cfg": null,
+  "branch": null,
+  "note": "Needs line / segment / ray cards: count endpoints and arrowheads; no tool draws a ray.",
+  "new_model": "line / segment / ray cards: count endpoints and arrows"
+ },
+ {
+  "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+  "q": "ido-1",
+  "flagged_tool": "equalgroups",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "{20 − [2 × (3 + 1)]} ÷ 4",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "layered expression peeled inside out, one value per layer (expression)"
+ },
+ {
+  "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+  "q": "wedo-0",
+  "flagged_tool": "array",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "[(6 + 4) × 3] − 5",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "layered expression peeled inside out, one value per layer (expression)"
+ },
+ {
+  "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+  "q": "youdo-1",
+  "flagged_tool": "array",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "[10 − (2 + 3)] × 4",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "layered expression peeled inside out, one value per layer (expression)"
+ },
+ {
+  "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+  "q": "youdo-3",
+  "flagged_tool": "equalgroups",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "[(9 − 3) × 5] ÷ 3",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "layered expression peeled inside out, one value per layer (expression)"
+ },
+ {
+  "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+  "q": "youdo-4",
+  "flagged_tool": "barmodel",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "{50 − [4 × (2 + 3)]} ÷ 3",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "layered expression peeled inside out, one value per layer (expression)"
+ },
+ {
+  "slug": "k-days-of-the-week",
+  "q": "warm-1",
+  "flagged_tool": "numberline",
+  "status": "planned",
+  "key": "sequencecards",
+  "cfg": {
+   "k": "sequencecards",
+   "cards": [
+    "school",
+    "wake up"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "slots": [
+    "First",
+    "Then"
+   ],
+   "mode": "order"
+  },
+  "branch": null,
+  "note": "First / Then slots; wake up first, then school.",
+  "new_model": "sequencecards: wake up, school in First / Then slots"
+ },
+ {
+  "slug": "g4-common-factors",
+  "q": "wedo-2",
+  "flagged_tool": "array",
+  "status": "planned",
+  "key": "venn",
+  "cfg": {
+   "k": "venn",
+   "rules": [
+    "factor of 9",
+    "factor of 10"
+   ],
+   "items": [
+    1,
+    2,
+    3,
+    5,
+    9,
+    10
+   ],
+   "type": "venn"
+  },
+  "branch": null,
+  "note": "2-rule Venn stays coming soon (swap takes 1 rule); only 1 in overlap.",
+  "new_model": "factors of each number in a Venn, only 1 in the overlap (key: venn)"
+ },
+ {
+  "slug": "g4-points-lines-line-segments-and-rays",
+  "q": "wedo-0",
+  "flagged_tool": "numberline",
+  "status": "none",
+  "key": null,
+  "cfg": null,
+  "branch": null,
+  "note": "Needs line / segment / ray cards: count endpoints and arrowheads; no tool draws a ray.",
+  "new_model": "line, segment and ray drawn with endpoints and arrows, to sort and name"
+ },
+ {
+  "slug": "k-before-and-after",
+  "q": "pre-0",
+  "flagged_tool": "numbertrack",
+  "status": "planned",
+  "key": "sequencecards",
+  "cfg": {
+   "k": "sequencecards",
+   "cards": [
+    "bed",
+    "wake up"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "slots": [
+    "First",
+    "Then"
+   ],
+   "mode": "order"
+  },
+  "branch": null,
+  "note": "Morning order: wake up first, then bed later.",
+  "new_model": "first/then picture cards: wake up, bed (key: sequencecards)"
+ },
+ {
+  "slug": "k-before-and-after",
+  "q": "wedo-3",
+  "flagged_tool": "numbertrack",
+  "status": "planned",
+  "key": "sequencecards",
+  "cfg": {
+   "k": "sequencecards",
+   "cards": [
+    "brush teeth",
+    "bed"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "slots": [
+    "First",
+    "Then"
+   ],
+   "mode": "order"
+  },
+  "branch": null,
+  "note": "Brush teeth, then bed: brushing is before bed.",
+  "new_model": "first/then picture cards: brush teeth, bed (key: sequencecards)"
+ },
+ {
+  "slug": "k-before-and-after",
+  "q": "youdo-7",
+  "flagged_tool": "numbertrack",
+  "status": "planned",
+  "key": "sequencecards",
+  "cfg": {
+   "k": "sequencecards",
+   "cards": [
+    "school",
+    "play",
+    "dinner"
+   ],
+   "order": [
+    0,
+    1,
+    2
+   ],
+   "slots": [
+    "First",
+    "Then",
+    "Finally"
+   ],
+   "mode": "order"
+  },
+  "branch": null,
+  "note": "School then after-school events; any sensible drawing is right.",
+  "new_model": "first/then/finally cards: school, play, dinner (key: sequencecards)"
+ },
+ {
+  "slug": "pk-order-and-sequence-time",
+  "q": "pre-0",
+  "flagged_tool": "numbertrack",
+  "status": "planned",
+  "key": "sequencecards",
+  "cfg": {
+   "k": "sequencecards",
+   "cards": [
+    "flower",
+    "seed"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "slots": [
+    "First",
+    "Then"
+   ],
+   "mode": "order"
+  },
+  "branch": null,
+  "note": "Seed first, then flower.",
+  "new_model": "first/then picture cards: seed, flower (key: sequencecards)"
+ },
+ {
+  "slug": "pk-order-and-sequence-time",
+  "q": "wedo-2",
+  "flagged_tool": "numbertrack",
+  "status": "planned",
+  "key": "sequencecards",
+  "cfg": {
+   "k": "sequencecards",
+   "cards": [
+    "egg",
+    "crack",
+    "chick"
+   ],
+   "order": [
+    0,
+    1,
+    2
+   ],
+   "slots": [
+    "First",
+    "Then",
+    "Finally"
+   ],
+   "mode": "order"
+  },
+  "branch": null,
+  "note": "Cards start shuffled; egg, crack, chick.",
+  "new_model": "first/then/finally cards: egg, crack, chick (key: sequencecards)"
+ },
+ {
+  "slug": "pk-order-and-sequence-time",
+  "q": "youdo-3",
+  "flagged_tool": "numbertrack",
+  "status": "planned",
+  "key": "sequencecards",
+  "cfg": {
+   "k": "sequencecards",
+   "cards": [
+    "egg",
+    "crack"
+   ],
+   "order": [
+    0,
+    1
+   ],
+   "slots": [
+    "First",
+    "Then",
+    "Finally"
+   ],
+   "mode": "order"
+  },
+  "branch": null,
+  "note": "Finally slot left empty for the drawn chick.",
+  "new_model": "first/then/finally cards with last card blank to draw (key: sequencecards)"
+ },
+ {
+  "slug": "g1-hours-in-a-day",
+  "q": "pre-2",
+  "flagged_tool": "numberline",
+  "status": "planned",
+  "key": "sequencecards",
+  "cfg": {
+   "k": "sequencecards",
+   "mode": "sort",
+   "cards": [
+    "sun up",
+    "moon up"
+   ],
+   "groups": [
+    "day",
+    "night"
+   ]
+  },
+  "branch": null,
+  "note": "Sort mode: day / night columns; moon up goes in night.",
+  "new_model": "day/night strip: sun half and moon half of 24 hours (timeline)"
+ },
+ {
+  "slug": "g4-points-lines-line-segments-and-rays",
+  "q": "youdo-0",
+  "flagged_tool": "numberline",
+  "status": "none",
+  "key": null,
+  "cfg": null,
+  "branch": null,
+  "note": "Needs line / segment / ray cards: count endpoints and arrowheads; no tool draws a ray.",
+  "new_model": "line, ray and segment cards: arrowheads vs endpoints"
+ },
+ {
+  "slug": "g5-consolidation-of-arithmetic",
+  "q": "youdo-0",
+  "flagged_tool": "pvchart",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "3 × (5 + 2)",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "bracket expression steps: (5 + 2) then x 3 (expression)"
+ },
+ {
+  "slug": "g5-consolidation-of-arithmetic",
+  "q": "youdo-9",
+  "flagged_tool": "pvchart",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "5 + 3 × 4",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Steps give 17, not 32; then try (5 + 3) × 4 = 32.",
+  "new_model": "bracket expression steps: (5 + 3) x 4 vs 5 + 3 x 4 (expression)"
+ },
+ {
+  "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+  "q": "ido-0",
+  "flagged_tool": "equalgroups",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "2 × [3 + (10 − 4)]",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "layered bracket expression, inside out (expression)"
+ },
+ {
+  "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+  "q": "ido-1",
+  "flagged_tool": "array",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "{20 − [2 × (3 + 1)]} ÷ 4",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "layered bracket expression, 3 layers (expression)"
+ },
+ {
+  "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+  "q": "wedo-1",
+  "flagged_tool": "equalgroups",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "40 ÷ [2 × (7 − 2)]",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "layered bracket expression, / waits outside (expression)"
+ },
+ {
+  "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+  "q": "youdo-2",
+  "flagged_tool": "numberline",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "2 × [12 − (4 + 5)]",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "layered bracket expression: 2 x [12 - (4 + 5)] (expression)"
+ },
+ {
+  "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+  "q": "youdo-3",
+  "flagged_tool": "array",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "[(9 − 3) × 5] ÷ 3",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "layered bracket expression: [(9 - 3) x 5] / 3 (expression)"
+ },
+ {
+  "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+  "q": "youdo-6",
+  "flagged_tool": "equalgroups",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "{[(3 + 5) × 2] − 6} × 5",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "layered bracket expression, 3 layers then x 5 (expression)"
+ },
+ {
+  "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+  "q": "ido-0",
+  "flagged_tool": "array",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "2 × [3 + (10 − 4)]",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "nested brackets peeled one layer at a time (inside out), each layer's value shown; key expression"
+ },
+ {
+  "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+  "q": "wedo-0",
+  "flagged_tool": "equalgroups",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "[(6 + 4) × 3] − 5",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "nested brackets peeled one layer at a time (inside out), each layer's value shown; key expression"
+ },
+ {
+  "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+  "q": "youdo-1",
+  "flagged_tool": "equalgroups",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "[10 − (2 + 3)] × 4",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "nested brackets peeled one layer at a time (inside out), each layer's value shown; key expression"
+ },
+ {
+  "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+  "q": "youdo-2",
+  "flagged_tool": "array",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "2 × [12 − (4 + 5)]",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "nested brackets peeled one layer at a time (inside out), each layer's value shown; key expression"
+ },
+ {
+  "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+  "q": "youdo-4",
+  "flagged_tool": "equalgroups",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "{50 − [4 × (2 + 3)]} ÷ 3",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "nested brackets peeled one layer at a time (inside out), each layer's value shown; key expression"
+ },
+ {
+  "slug": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+  "q": "youdo-6",
+  "flagged_tool": "array",
+  "status": "planned",
+  "key": "expression",
+  "cfg": {
+   "k": "expression",
+   "expr": "{[(3 + 5) × 2] − 6} × 5",
+   "steps": true
+  },
+  "branch": null,
+  "note": "Stepper peels brackets inside out, one value per line; coming-soon chip.",
+  "new_model": "nested brackets peeled one layer at a time (inside out), each layer's value shown; key expression"
+ },
+ {
+  "slug": "k-days-of-the-week",
+  "q": "warm-1",
+  "flagged_tool": "numbertrack",
+  "status": "planned",
+  "key": "sequencecards",
+  "cfg": {
+   "k": "sequencecards",
+   "cards": [
+    "school",
+    "wake up"
+   ],
+   "order": [
+    1,
+    0
+   ],
+   "slots": [
+    "First",
+    "Then"
+   ],
+   "mode": "order"
+  },
+  "branch": null,
+  "note": "First / Then slots; wake up first, then school.",
+  "new_model": "two picture cards to order first/then; key sequencecards"
+ }
+]

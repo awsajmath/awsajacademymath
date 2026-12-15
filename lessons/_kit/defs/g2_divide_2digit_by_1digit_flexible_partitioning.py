@@ -257,7 +257,7 @@ L["warm4_guides"] = [
 _add_support(L, {
     "prereq": [
         _S(["Count in 3s with cubes: make towers of 3.", "Stop at 12, 18 and 30: these are multiples.", "20 cubes leave 2 over: not a multiple."],
-           ["Draw a number line 0 to 30. Hop in 3s.", "Ring the numbers you land on."], "“A multiple of 3 is a number we land on when we count in 3s.”",
+           ["Draw a number line 0 to 30. Jump in 3s.", "Ring the numbers you land on."], "“A multiple of 3 is a number we land on when we count in 3s.”",
            [MC(3), {"k": "numberline", "from": 0, "to": 30, "step": 3, "marks": [12, 18, 20, 30]}]),
         _S(["Share 12 counters onto 3 plates, 1 at a time.", "Count 1 plate: 4."], ["Draw 3 circles. Put 12 dots in turn.", "Each has 4."], "“12 shared into 3 is 4 each.”",
            [SH(12, 3), {"k": "equalgroups", "groups": 3, "each": 4, "total": 12}]),

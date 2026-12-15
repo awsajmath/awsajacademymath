@@ -1,0 +1,26 @@
+{
+ "slug": "pk-composition",
+ "lines": {
+  "c51ecf89db": "Give the first step: count the 4 corners together. Child counts the middle: 5.",
+  "d46e671bd1": "Choice of 2: show only the 0 card and one other card. Ask, which means none?",
+  "abc8ab96b6": "Choice of 2: show only the rectangle and a circle. Count the sides together.",
+  "c7cf3d601b": "Act it out: fill a real cup to the top and say full. Then find the full cup.",
+  "1829410996": "Choice of 2: 2 or 3? Child shows fingers, then counts the dots to check.",
+  "3768bf5cfa": "Smaller: count 3 apples first, cover the rest. Then all 5.",
+  "a0273bc38b": "Act it out: 4 children stand together, the whole. Split them into 2 groups, the parts.",
+  "83f5c612e4": "Fewer: parts of 3 first, 1 and 2. Then parts of 5.",
+  "a3b099cf9a": "Act it out: 4 children; 1 steps away. Ask, how many in each part?",
+  "762f2e6aa4": "Smaller: whole 3, one part 2. Count the other part: 1. Then whole 5.",
+  "35169b05eb": "Fewer: 3 bean bags, 2 in and 1 out. Then the 5.",
+  "5646035845": "Fewer: drop 3 beans first. Count each color, then all.",
+  "d5ba4ce261": "Prerequisite first: 2 parts of 5, 3 and 2. Then split the 3 into 2 and 1.",
+  "ef994d5096": "Act it out: move all the dates to one plate. Ask, how many on the empty plate? 0.",
+  "f90bda81eb": "Give the first step: count the first part together: 1. Child counts on: 2, 3.",
+  "2ae0cf7cae": "Smaller: 1 and 1 first, the whole is 2. Then 2 and 2.",
+  "4c6a6dfcd2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "483cd56475": "Give the first step: count the 3 together. Child counts on: 4, 5.",
+  "b996c7d18f": "Partly done: one loop is drawn. Child draws a loop round the other group.",
+  "0773d19c05": "Smaller: color 1 red and 2 yellow first, the whole is 3. Then 1 and 4.",
+  "619c9efd81": "Smaller: make 3 first. 1 date is drawn; child draws 2 more. Then make 5."
+ }
+}

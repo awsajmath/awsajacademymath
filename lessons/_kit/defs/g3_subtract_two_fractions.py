@@ -213,7 +213,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Multiple choice: the difference is 5 tenths (a). The denominator stays 10.",
         steps=["Count the gap: 9 − 4 = 5.", "Keep tenths: 5 tenths.", "Circle a."], tell="“Look out: b, c and d change the denominator or add.”",
         ell="Read the 4 choices aloud.", tier2="Cross out the choices that are not tenths first.",
-        watch="Circling c (adding). Response: “Difference means subtract.”"),
+        watch="Circling c (adding). Response: “Difference: subtract.”"),
     _gd(point="★★ Count back 6 eighths from 13 eighths: land on 7 eighths.",
         steps=["Put a finger on 13 eighths.", "Jump back 6 eighths.", "Read where you land: 7 eighths."],
         tell="“Count the jumps, not the ticks.”", ell="Count back aloud: 12, 11, 10, 9, 8, 7 eighths.",
@@ -308,10 +308,10 @@ for _sec, _ss in SUP.items():
 
 L["warm4_guides"] = [
     _gd(intro="In this box we find what is left.", steps=["You have QR 20.", "You spend QR 7.", "20 − 7 = 13: QR 13."], point="Spending takes money away, so we subtract: QR 20 − QR 7 = QR 13.",
-        ell="Frame: “QR ___ is left.”", tier2="Give play QR notes.", watch="Writing QR 27 (adds). Response: “Spend means take away.”",
+        ell="Frame: “QR ___ is left.”", tier2="Give play QR notes.", watch="Writing QR 27 (adds). Response: “Take away: the money spent goes.”",
         tools=[{"k": "coins", "bills": [10, 10], "price": "QR 7"}, {"k": "numberline", "from": 0, "to": 20, "step": 1, "jumps": [[20, 13, "−7"]]}],
         support=S(["Put down 2 QR 10 notes.", "Swap 1 for QR 1 notes.", "Take away QR 7: count what is left."], ["Draw a number line from 0 to 20.", "Jump back 7 from 20."],
-                  "“Spend means take away.”", "Count on from 7 to 20 instead.", [{"k": "numberline", "from": 0, "to": 20, "step": 1, "jumps": [[20, 13, "−7"]]}])),
+                  "“Take away: the money spent goes.”", "Count on from 7 to 20 instead.", [{"k": "numberline", "from": 0, "to": 20, "step": 1, "jumps": [[20, 13, "−7"]]}])),
     _gd(intro="In this box we multiply.", steps=["Read 9 × 3.", "Count in 3s 9 times, or 10 × 3 − 3.", "Write 27."], point="9 × 3 is 9 groups of 3: 10 groups is 30, take 1 group away: 27.",
         ell="Frame: “9 × 3 = ___.”", tier2="Give a multiplication chart.", watch="Writing 12 (9 + 3). Response: “9 groups of 3.”",
         tools=[{"k": "multchart", "col": 3, "hit": [9, 3]}, {"k": "array", "rows": 9, "cols": 3, "showTotal": True}],

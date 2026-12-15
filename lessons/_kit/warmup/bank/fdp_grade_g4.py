@@ -718,7 +718,7 @@ def mulfr(skill, g, level, rng):
               + (f' {k * t[0]} {t[1]}/{d}: multiplied only the whole.' if t[0] else ''),
               say=f'Multiply the numerator by {k}. The denominator stays {d}.' + (' Multiply the whole and the fraction, then add.' if t[0] else ''),
               stuck=f'Write it as an addition: {" + ".join([txt(t)] * min(k, 4))}{" ..." if k > 4 else ""}. Reteach: multiply fractions by a whole number.',
-              ell=f'Say "{k} lots of {words(txt(t))}". Students repeat and count the parts.', t2='Use fraction pieces: make the same piece ' + str(k) + ' times.',
+              ell=f'Say "{k} groups of {words(txt(t))}". Students repeat and count the parts.', t2='Use fraction pieces: make the same piece ' + str(k) + ' times.',
               calc=dict(k='mul', t=list(t), by=k, mixed=True),
               steps=([S('Partition the mixed number.', f'{k} × {t[0]} = {k * t[0]}, {k} × {t[1]}/{d} = {k * t[1]}/{d}')] if t[0] else
                      [S('Multiply the numerator.', f'{k} × {t[1]} = {k * t[1]}'), S(f'The denominator stays {d}.', f'{k * t[1]}/{d}')])

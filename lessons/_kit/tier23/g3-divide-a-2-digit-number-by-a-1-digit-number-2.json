@@ -1,0 +1,31 @@
+{
+ "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-2",
+ "lines": {
+  "2b49e554bd": "Give the fact: 8 × 5 = 40 is written. Student adds 8 × 2.",
+  "a6bab0e666": "Choice of 2: show only 3 fourths and 5 fourths. Ask, which is more than 1 whole?",
+  "c12f33cba9": "Prerequisite first: 5 + 6 = 11, 1 ten and 1 one. Then the whole sum.",
+  "510c09b2a5": "Give the first step: the hour 9 is given. Student counts in 5s to the 8.",
+  "a919a251e0": "Choice of 2: show only 3 fourths and 5 fourths. Ask, which is more than 1 whole?",
+  "498a8ed377": "Smaller: 63 ÷ 3 first, no exchange. Then 72 ÷ 3.",
+  "172c62060d": "Pattern first: count 10 ones in a row, then say 1 ten.",
+  "5b7ae34d28": "Give the first step: 60 is written. Student finds 73 − 60.",
+  "f16e89e767": "Act it out: put 7 cubes in groups of 3. Ask, can the 1 left make a group?",
+  "c172ab31cb": "Smaller: 11 cubes in groups of 5 first. Then 16.",
+  "7512ee8c60": "Smaller: 13 ÷ 3 first (4 r 1). Then 73 ÷ 3.",
+  "7d7cf0cf4b": "Give the first step: 80 ÷ 4 = 20 is written. Student finds 7 ÷ 4.",
+  "bd71429649": "Smaller: 9 cubes in groups of 4 first. Then 23.",
+  "bf776431b0": "Give the first step: 1 ten each row and 28 ones left are given. Student shares 28 ones.",
+  "6285b59134": "Prerequisite first: 16 ÷ 4 = 4. Then ask, is there any left?",
+  "47e0412f2a": "Act it out: groups of 4 with 3, then 4, cubes left. Ask, does 4 make a group?",
+  "db2b6c81f9": "Smaller: 12 cubes in groups of 5 first. Then 17.",
+  "5d090a8896": "Give the first step: 60 ÷ 3 = 20 is written. Student finds 14 ÷ 3.",
+  "2b06383560": "Smaller: 15 eggs in boxes of 6 first. Then 75.",
+  "1e77aeb28c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "c219be4610": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "43a1f095d4": "Point: cover all rows but one. Count its tens and ones, then the left over.",
+  "669d82882f": "Smaller: 5 ÷ 2 first (2 r 1). Then 65 ÷ 2.",
+  "90d673c0e0": "Smaller: 9 ÷ 4 first (2 r 1). Then 89 ÷ 4.",
+  "30b48546fb": "Choice of 2: show only a) 8 r 2 and b) 7 r 8. Ask, can the remainder be 8?",
+  "c3bacdf7a7": "Fewer: do 29 ÷ 4 only first. Then 38 ÷ 5."
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "slug": "g2-make-3d-shapes",
+ "scripts": {
+  "9a5d1722c3": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15]. / 6 + 9 = [15].",
+  "1c7404adf6": "Each picture is / *1 child*. | [5] children / chose dog.",
+  "15494f95d2": "5 *tens* take away / 2 *tens*. | 5 − 2 = 3, / so 50 − 20 = [30]. / [30] dirhams.",
+  "6483579a92": "*Ones* with ones, / *tens* with tens. | 4 + 5 = [9]. / 3 + 2 = [5]. / 34 + 25 = [59].",
+  "71665a7d8a": "6 square *faces*, / all the same. | It is a [cube].",
+  "009e4c4ba7": "A *face* is / a flat surface. | A cube has / [6] faces.",
+  "97d66c52de": "It has / 6 *rectangle* faces. | It is a / [rectangular prism].",
+  "113a5b1645": "Straws make the *edges*. / Clay balls make the *vertices*. | The [clay balls] / make the vertices.",
+  "35da6e8b07": "Straws are *edges*. / Clay balls are *vertices*. | A cube needs / [12] straws / and [8] clay balls.",
+  "5a7baf2fa6": "2 *layers* of 4. / 1 cube is *hidden*. | 4 + 4 = [8]. / [8] cubes.",
+  "045a614e82": "4 edges at the *base*, / 4 edges up. | 4 + 4 = [8] straws. / 4 + 1 = [5] clay balls.",
+  "9166001f2c": "Like a cube, / I count *every edge*. | [12] straws / and [8] clay balls.",
+  "0dafde15f3": "2 *layers* of 3. / I count the *hidden* ones. | 3 + 3 = [6]. / [6] cubes.",
+  "a47b030f71": "Straws are *edges*. / I count the edges. | The pyramid has [8] edges. / It is [false].",
+  "368fecfa73": "Cubes have *flat faces*. / A cone has / a *curved surface*. | You can not / make a cone. / It is [false].",
+  "95b4581585": "Straws are *edges*. / Clay balls are *vertices*. | [6] straws / and [4] clay balls.",
+  "8ae6892e54": "2 triangles, / then the *edges between*. | 3 + 3 + 3 = [9]. / [9] straws / and [6] clay balls.",
+  "ce49da643b": "A pyramid needs / 8 straws and 5 balls. | 10 is *greater* than 8. / 6 is *greater* than 5. / So [yes].",
+  "333a17a050": "Straws are *edges*. / Clay balls are *vertices*. | [8] straws / and [5] clay balls.",
+  "1d8d2c4b2e": "Straws are *edges*. | A rectangular prism / has [12] edges. / It is [true].",
+  "968f5cda88": "2 *layers* of 2. / I count the *hidden* ones. | 2 + 2 = [4]. / [4] cubes.",
+  "49e12ab587": "Straws are *edges*. / Clay balls are *vertices*. | A cube needs [12] straws / and [8] clay balls. / I circle [b].",
+  "0b8e433668": "4 in the bottom row, / 1 on *top*. | 4 + 1 = [5]. / [5] cubes.",
+  "91cc2403e2": "1 prism has *12 edges*. / 2 prisms is *double*. | 12 + 12 = [24]. / [24] straws.",
+  "442995d191": "*Turning* does not / change the edges. | It is the same shape, / turned. / New shape? [No]."
+ }
+}

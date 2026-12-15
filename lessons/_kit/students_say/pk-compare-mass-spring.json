@@ -1,0 +1,23 @@
+{
+ "slug": "pk-compare-mass-spring",
+ "scripts": {
+  "0a3f184301": "One number / for *each* fish. | 1, 2, 3, 4. / [4] fish.",
+  "9605ec0672": "*0* means none. | The [empty plate] / has 0.",
+  "1a2a9c7f43": "At *night* / it is dark. / We sleep. | The [bed] picture / is night.",
+  "be8742f989": "A *triangle* has / 3 corners. | 1, 2, 3 corners. / It is the [triangle].",
+  "d2abee2214": "*Heavy* is hard / to lift. | The [brick] / is heavy.",
+  "164bcf5795": "*Big* is about size, / how much space. | The ball / on the [right] / is big.",
+  "6cdcfb532e": "The *heavier* side / goes down. | The lighter one / is [higher].",
+  "ab5618b859": "The *lower* side / is heavier. | The [apple] / is heavier.",
+  "506cc244d9": "The *higher* side / is lighter. | The [feather] / is lighter.",
+  "19c0ad79d2": "I *feel* it, / then I check. | The [teddy] / is heavier.",
+  "c6918ba4be": "The *higher* side / is lighter. | The [pencil] / is lighter.",
+  "27c8060905": "Big is *not always* / heavier. | The small [shell] / is heavier.",
+  "08add9855d": "*More* apples / pull down more. | The side / with [2] apples / goes down.",
+  "446239f2d2": "The *lower* side / is heavier. | The [bucket] / is heavier.",
+  "ea4ac454e3": "Look at the scale, / *not the size*. | The [shell] / is heavier.",
+  "e2fe8575ea": "The heavier one / pulls its side *down*. | The [brick]. / It went [down].",
+  "47f346cd97": "The *higher* side / is lighter. | The [teddy] / is lighter.",
+  "1ae01030d3": "*Heavier* is harder / to lift. | A [book] is heavier / than the feather."
+ }
+}

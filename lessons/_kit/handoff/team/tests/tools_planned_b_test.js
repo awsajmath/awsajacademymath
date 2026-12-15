@@ -265,6 +265,15 @@ async function partA(b) {
         if (row) ok(!row.planned && !row.soon, `${L}: the best-tools row shows the tool as built ${JSON.stringify(row)}`);
         const how = await openFromGuide(pg, k); await pg.waitForTimeout(450);
         const info = await pg.evaluate(k => { const p = document.querySelector(`.panel.wyp[data-tk="${k}"]`); return p ? { tk: p.dataset.tk } : null; }, k);
+        // a plain share / group of counters opens the merged Share and group tool (equalgroups, tool audit merge 11 Dec)
+        if (!info && k === 'sharemat' && await pg.evaluate(() => !!document.querySelector('.panel.wyp[data-tk="equalgroups"]'))) {
+          ok(true, `${L}: opened the merged Share and group tool (${how})`);
+          SEEN[k + W] = (SEEN[k + W] || 0) + 1; if (how === 'best') SEEN['row' + k + W] = (SEEN['row' + k + W] || 0) + 1;
+          const lay = await layout(pg, '.panel.wyp[data-tk="equalgroups"]');
+          ok(lay.on, `${L}: window on screen`); ok(!lay.hscroll, `${L}: no page horizontal scroll`);
+          await pg.evaluate(() => document.querySelectorAll('.panel').forEach(p => { const x = p.querySelector('.ph .x'); if (x) x.click(); else p.remove(); }));
+          continue;
+        }
         ok(info && info.tk === k, `${L}: opened the kit window (${how}) ${JSON.stringify(info)}`);
         if (!info) continue;
         SEEN[k + W] = (SEEN[k + W] || 0) + 1; if (how === 'best') SEEN['row' + k + W] = (SEEN['row' + k + W] || 0) + 1;

@@ -230,7 +230,7 @@ def _tot(cats, vals, a, b, unit="children"):
     i, j = cats.index(a), cats.index(b)
     return _S(["Make each row with cubes: one tower for each row.", "Join all the towers. Count them all.", f"Stand the {a} and {b} towers side by side. Count the extra cubes."],
               ["Write the number at the end of each row.", "Add the numbers for the total.", f"Ring the extra {a} symbols: that is how many more."],
-              "“Total: add every row. How many more: the difference.”",
+              "“Put together every row: add. Compare: find the gap.”",
               {"k": "barchart", "cats": cats, "vals": vals, "showValues": True}, {"k": "barmodel", "mode": "compare", "bars": [{"label": a, "value": vals[i]}, {"label": b, "value": vals[j]}], "diff": "?", "answer": vals[i] - vals[j], "unit": unit})
 
 

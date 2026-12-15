@@ -1,0 +1,31 @@
+{
+ "slug": "g5-fraction-of-an-amount",
+ "lines": {
+  "14a24de6c7": "Prerequisite first: count in 8s to 56 on fingers. The number of fingers is the answer.",
+  "986058a1ac": "Smaller: 1 kg = 1,000 g first, then 2 kg, then 3 kg.",
+  "9d00a75f7d": "Smaller: 5 fourths first (1 and 1 fourth). Then 11 fourths.",
+  "bf31309328": "Smaller: 5 fourths first (1 and 1 fourth). Then 11 fourths.",
+  "2f21ac6179": "Give the first step: 2:45 to 3:00 is 15 minutes is written. Student adds 3:00 to 3:30.",
+  "46ece53fb1": "Give the fact: 21 ÷ 7 = 3. Student says 21 hundreds ÷ 7 = 3 hundreds.",
+  "ef6a43b425": "Smaller: 1 third of 6 first (2). Then 1 third of 12.",
+  "3b71ef6aec": "Choice of 2: point to the 5 or the 6. Ask, which tells the number of equal parts?",
+  "225e09e1d4": "Say it first: the bottom number tells the parts. Find 1 sixth of 30 only.",
+  "ab9ae49ef8": "Smaller: 1 sixth of 12 first (2). Then 1 sixth of 30.",
+  "dee542f4b6": "Give the first step: 1 sixth of 30 is 5 is written. Student finds 5 parts.",
+  "9fb0a4c773": "Give the first step: 176 ÷ 8 = 22 is written. Student finds 3 parts.",
+  "b7298d8bb4": "Smaller: 2 thirds of 6 first (2, then 4). Then 2 thirds of 36.",
+  "ed860a7886": "Give the fact: 30 ÷ 5 = 6, so 300 ÷ 5 = 60. Student finds 4 parts.",
+  "7dae814081": "Give the first step: 490 ÷ 10 = 49 is written. Student does 49 × 7.",
+  "301b31d70c": "Give the first step: 1 half of 120 = 60, so 60 is left, is written. Student does step 2.",
+  "9534bc648a": "Smaller: 1 fourth of 8 first (2). Then 1 fourth of 28.",
+  "1cd1db58e8": "Give the first step: 96 ÷ 8 = 12 is written. Student does 12 × 5.",
+  "9e40923bc4": "Give the first step: 240 girls is written. Student finds the boys, then half.",
+  "8b829a9a80": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9ed07a5b9e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9abea82f93": "Give the first step: 1 fourth of 28 is 7 is written. Student finds 3 parts.",
+  "80fbe451aa": "Smaller: 2 fifths of 10 first (2, then 4). Then 2 fifths of 45.",
+  "cd18d97d3a": "Choice of 2: show only a) 27 and b) 9. Do 63 ÷ 7 = 9 first.",
+  "00a1b363aa": "Give the first step: 1 part is 80 is written. Student counts in 80s to 560.",
+  "82c358aa82": "Fewer: do 2 thirds of 18 only (18 ÷ 3 = 6, 6 × 2 = 12). Then the second one."
+ }
+}

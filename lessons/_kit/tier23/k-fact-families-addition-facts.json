@@ -1,0 +1,25 @@
+{
+ "slug": "k-fact-families-addition-facts",
+ "lines": {
+  "da01f8c9ed": "Smaller: 1, 2, 3 and the next number first. Then 4, 5, 6.",
+  "aa86e74b3d": "Smaller: 3 and 2 counters first. Match them; ask, which row has 1 left?",
+  "a1b680a855": "Prerequisite first: 7 or 2, which is bigger? Then 17 or 12.",
+  "7884ac5c37": "Prerequisite first: count in 10s to 30 together. Then point along the line to 70.",
+  "1f47ba291e": "Smaller: parts 2 and 1 first. Then parts 4 and 2.",
+  "0ddba5a03e": "Smaller: 1 + 1 first, then 3 + 1. Say: 1 more is the next number.",
+  "34088411ea": "Prerequisite first: read 5 + 1 = 6. Then show 6 = 5 + 1 and ask, is it the same?",
+  "853241a2f8": "Say it first: point and echo \"part, part, whole\" on a model of 2, 1 and 3. Then name the 4 facts.",
+  "575eaf250f": "Pair it: 2 + 1 = 3, then 1 + 2. Ask, what stays the same?",
+  "0de07aea63": "Give the first step: 5 + 3 = 8 is written. Student says it with the whole first: 8 = 5 + 3.",
+  "c37df7d59c": "Pair it: 2 + 1 = 3, then 1 + 2. Then 5 + 4 and 4 + 5.",
+  "55b27ffe29": "Give the first step: point to the whole, 10, and part 6. Ask, 6 and what make 10?",
+  "1be7bbf905": "Choice of 2: is the whole 4 or 9? Then write 9 first.",
+  "41258b7b2c": "Smaller: double 1 first. 1 + 1 = 2 and 2 = 1 + 1. Ask, can the parts change places?",
+  "10cc2865ca": "Pair it: 2 + 1 = 3, then 1 + 2. Then 4 + 2 and 2 + 4.",
+  "7cd7cbca7e": "Give the first step: 2 + 1 = 3 is written. Student changes the parts' places.",
+  "ca5faaa534": "Partly done: 3 = 2 + 1 is written. Student writes 3 = 1 + 2.",
+  "6227a47fea": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4927f7a808": "Give the first step: point to 9 and say \"9 is the whole\". Student places 6 and 3.",
+  "fee37d61d5": "Assessment: no change to the task. Read it aloud; student points to the whole first."
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Odd and even numbers",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Odd_and_even_numbers-exit-1",
+   "n": 1,
+   "prompt": "1. Draw loops round pairs. 2. Is 18 odd or even?",
+   "kind": "text",
+   "answer_line": "odd even",
+   "read_aloud": "Say: \"1. Draw loops round pairs. 2. Is 18 odd or even?\" Point to the picture.",
+   "ccss": "2.OA.C.3",
+   "source_lesson": {
+    "title": "Odd and even numbers",
+    "url": "lessons/g1-odd-and-even-numbers/",
+    "problem": "Exit 1"
+   },
+   "answer": "even (9 groups of 2, none left over)",
+   "answer_full": "even (9 groups of 2, none left over)",
+   "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 378 84\" width=\"378\" height=\"84\"><circle cx=\"21\" cy=\"21\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"63\" cy=\"21\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"21\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"147\" cy=\"21\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"189\" cy=\"21\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"231\" cy=\"21\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"273\" cy=\"21\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"315\" cy=\"21\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"357\" cy=\"21\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"21\" cy=\"63\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"63\" cy=\"63\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"105\" cy=\"63\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"147\" cy=\"63\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"189\" cy=\"63\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"231\" cy=\"63\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"273\" cy=\"63\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"315\" cy=\"63\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/><circle cx=\"357\" cy=\"63\" r=\"15\" fill=\"#2f86d6\" stroke=\"#222\" stroke-width=\"1.6\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">odd</span> <span class=\"pick\">even</span></p>",
+   "teacher": {
+    "introduce": "In this problem we loop 18 counters.",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow counters."
+   }
+  },
+  {
+   "id": "G1_Odd_and_even_numbers-exit-2",
+   "n": 2,
+   "prompt": "A number ends in 5. Is it odd or even?",
+   "kind": "text",
+   "answer_line": "odd even",
+   "read_aloud": "Say: \"A number ends in 5. Is it odd or even?\"",
+   "ccss": "2.OA.C.3",
+   "source_lesson": {
+    "title": "Odd and even numbers",
+    "url": "lessons/g1-odd-and-even-numbers/",
+    "problem": "Exit 2"
+   },
+   "answer": "odd",
+   "answer_full": "odd",
+   "work": "<p class=\"frame\"><span class=\"pick\">odd</span> <span class=\"pick\">even</span></p>",
+   "teacher": {
+    "introduce": "In this problem a number ends in 5.",
+    "ell": "Read the prompt aloud.",
+    "tier2": "Allow 5 counters to pair."
+   }
+  }
+ ]
+}

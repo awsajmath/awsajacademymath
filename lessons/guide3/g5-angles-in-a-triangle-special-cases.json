@@ -30,6 +30,15 @@
   },
   {
    "n": 4,
+   "say": "Look at our path: today we find missing angles in isosceles and equilateral triangles.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to find a missing angle in a triangle because the angles add to 180°.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
    "say": "Answer the 3 checks on your own.",
    "ask": "What is 140 ÷ 2?",
    "look_for": {
@@ -38,7 +47,7 @@
    }
   },
   {
-   "n": 5,
+   "n": 6,
    "say": "Check your answers and tick the ones you got right.",
    "ask": "What do the angles in a triangle add to?",
    "look_for": {
@@ -47,7 +56,7 @@
    }
   },
   {
-   "n": 6,
+   "n": 7,
    "say": "The dashes show equal sides, and equal sides face equal angles.",
    "ask": "What is angle a in this triangle?",
    "look_for": {
@@ -56,7 +65,7 @@
    }
   },
   {
-   "n": 7,
+   "n": 8,
    "say": "All 3 angles are equal.",
    "ask": "What is 180 ÷ 3?",
    "look_for": {
@@ -65,7 +74,7 @@
    }
   },
   {
-   "n": 8,
+   "n": 9,
    "say": "Take 40 from 180, then halve it.",
    "ask": "What is a?",
    "look_for": {
@@ -74,7 +83,7 @@
    }
   },
   {
-   "n": 9,
+   "n": 10,
    "say": "The two base angles are both 65°.",
    "ask": "What is a?",
    "look_for": {
@@ -83,7 +92,7 @@
    }
   },
   {
-   "n": 10,
+   "n": 11,
    "say": "Take 100 from 180, then halve.",
    "ask": "What is a?",
    "look_for": {
@@ -92,7 +101,7 @@
    }
   },
   {
-   "n": 11,
+   "n": 12,
    "say": "The two base angles are equal.",
    "ask": "What is a?",
    "look_for": {
@@ -101,7 +110,7 @@
    }
   },
   {
-   "n": 12,
+   "n": 13,
    "say": "Let's check Tiny's work on this isosceles triangle.",
    "ask": "Is Tiny right?",
    "look_for": {
@@ -110,7 +119,7 @@
    }
   },
   {
-   "n": 13,
+   "n": 14,
    "say": "The right angle is 90°, and the other 2 are equal.",
    "ask": "What is a?",
    "look_for": {
@@ -119,16 +128,43 @@
    }
   },
   {
-   "n": 14,
-   "say": "Turn to page 4, start at ★, and go as far as you can.",
-   "ask": "What is each angle in an equilateral triangle?",
+   "n": 15,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
    "look_for": {
-    "right": "1: b) 60° · 2: 80 · 3: 62 · 4: 80° is the top angle: 50° and 50°. Or 80° is a base angle: 80° and 20°.",
-    "mistake": "Finding only one answer for the 80° triangle."
+    "right": "b) 60°",
+    "mistake": "Guesses without looking at the picture."
    }
   },
   {
-   "n": 15,
+   "n": 16,
+   "say": "Now try this one on your own.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "80",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Now try this one on your own.",
+   "ask": "What is a?",
+   "look_for": {
+    "right": "62",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Now try this one on your own.",
+   "ask": "What is the answer?",
+   "look_for": {
+    "right": "80° is the top angle: 50° and 50°",
+    "mistake": "Guesses without looking at the picture."
+   }
+  },
+  {
+   "n": 19,
    "say": "Check your answers and fix any mistakes.",
    "ask": "What are the 2 ways for the 80° angle?",
    "look_for": {
@@ -137,7 +173,7 @@
    }
   },
   {
-   "n": 16,
+   "n": 20,
    "say": "Do the exit ticket on your own, then tick how you feel.",
    "ask": "What is a?",
    "look_for": {
@@ -146,7 +182,7 @@
    }
   },
   {
-   "n": 17,
+   "n": 21,
    "say": "Both base angles are 35°.",
    "ask": "What is a?",
    "look_for": {
@@ -155,7 +191,7 @@
    }
   },
   {
-   "n": 18,
+   "n": 22,
    "say": "Find the angle that matches 72°, then find b.",
    "ask": "What is b?",
    "look_for": {
@@ -164,7 +200,7 @@
    }
   },
   {
-   "n": 19,
+   "n": 23,
    "say": "The two equal angles share 90°.",
    "ask": "What is a?",
    "look_for": {
@@ -173,7 +209,7 @@
    }
   },
   {
-   "n": 20,
+   "n": 24,
    "say": "Add the 3 angles Mo gives.",
    "ask": "What is 70 + 70 + 50?",
    "look_for": {

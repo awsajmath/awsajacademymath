@@ -59,9 +59,7 @@ POINT_CSS = (" /* joined box v2: big commas, decimal circles */"
     " .box.dstrip .dpt.on::after { background: #c62828; border-color: #c62828; }"
     " .box.dstrip .dpt + .dc { border-left: 2px dashed #888; }"
     " .pfoot { gap: 4mm; } .pfoot > span:first-child { flex: 1 1 auto; min-width: 0; } .pfoot .pn { flex: none; white-space: nowrap; }"
-    " b.gdp { font-weight: inherit; position: relative; -webkit-text-fill-color: transparent; }"
-    " b.gdp::after { content: ''; position: absolute; left: 50%; bottom: 0.3em; width: 0.24em; height: 0.24em; margin-left: -0.12em;"
-    " border-radius: 50%; background: currentColor; }")
+    " b.gdp { display: inline-block; font-weight: 700; transform: scale(1.45); transform-origin: 50% 78%; }")
 POINT_MARK = '/* joined box v2'
 MARK = '/* joined answer box (Option 2'
 ANCHOR = '.cell:not(.calcA) .sfrac > .fd { padding-bottom: 0.2em; }'      # the end of render_sheet2.FRAC_SHEET_CSS

@@ -1,0 +1,30 @@
+{
+ "slug": "g4-factors",
+ "lines": {
+  "1e54da64bb": "Give the first step: 10 × 6 = 60 is written. Student takes away 1 six.",
+  "cbebfc13fc": "Smaller: 4 × 10 = 40 first. Then 47 × 10.",
+  "eb290f50ef": "Partly done: the ones are done (exchange 1 ten, 16 − 8 = 8). Student does the tens and hundreds.",
+  "9ede4c9751": "Fewer: add 0.50 + 0.25 only. Then add the two 0.10 coins.",
+  "5394e442ec": "Pattern first: count in 3s on 9 fingers: 3, 6, 9 ... 27.",
+  "44822a3110": "Choice of 2: 2 × 7 or 3 × 5? Say each product first.",
+  "6c23a3edaf": "Smaller: 16 ÷ 4 first (no remainder). Then 18 ÷ 4.",
+  "9e1780ba89": "Act it out: 8 counters in 2 rows of 4. Say, 2 and 4 are a factor pair.",
+  "5acb19f2e8": "Smaller: the factors of 6 first (1, 2, 3, 6). Then 21.",
+  "2170e7abe1": "Give the first step: 1 × 28 and 2 × 14 are written. Student tries 3, 4, 5, 6.",
+  "c2b926b8f0": "Partly done: 1 and 36, 2 and 18, 3 and 12 are written. Student finds 4 and 9, and 6.",
+  "e5d897a94f": "Give the first step: 1 × 22 is written. Student tries 2.",
+  "412532d57e": "Pattern first: count in 6s to 42: 6, 12, 18, 24, 30, 36, 42.",
+  "7696671558": "Partly done: 1 × 45 and 3 × 15 are written. Student tries 5.",
+  "2486c72088": "Prerequisite first: list the factors of 9 (1, 3, 9). Then ask, is 18 a factor?",
+  "517bfec6f8": "Fewer: count the rows only (3). Then count in each row.",
+  "271dda2364": "Give the first step: 1 × 26 is written. Student tries 2.",
+  "7e2e428ead": "Fewer: check 1, 3 and 5 only. Then 7, 10, 35 and 70.",
+  "8af742156b": "Partly done: 1 × 50 and 2 × 25 are written. Student tries 5.",
+  "bf801b3afd": "Smaller: does 7 have exactly 2 factors? Then check 31.",
+  "fd1be61977": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ece87cbdbc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9e51e62545": "Pattern first: count in 7s to 56: 7, 14, 21, 28, 35, 42, 49, 56.",
+  "286eea23db": "Fewer: do 3 is a factor of 27 only. Then 5 and 32.",
+  "1f405e77a2": "Give the first step: 2 × 3 × 7 = 42 is written. Student doubles it."
+ }
+}

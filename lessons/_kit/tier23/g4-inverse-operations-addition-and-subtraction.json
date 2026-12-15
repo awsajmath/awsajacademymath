@@ -1,0 +1,30 @@
+{
+ "slug": "g4-inverse-operations-addition-and-subtraction",
+ "lines": {
+  "8fcd98cb46": "Give the first step: 5 × 6 = 30 is written. Student adds 2 more sixes (12).",
+  "2c0a41145c": "Smaller: a 2 cm by 1 cm rectangle first (2 + 1 + 2 + 1 = 6). Then 6 cm by 4 cm.",
+  "f78cc997f1": "Give the first step: 2:40 to 3:00 is 20 minutes is written. Student adds 5 more.",
+  "bded087760": "Choice of 2: show only 6 and 5. Count in 6s: 6, 12, 18. Ask, do we land on 18?",
+  "886b5125b7": "Choice of 2: is 6,212 closer to 6,200 or 6,300? Point on a line from 6,200 to 6,300.",
+  "cc3c9af589": "Give the first step: 5,993 rounds to 6,000 is written. Student rounds 4,011, then adds.",
+  "a37a2ab552": "Smaller: 8 = 5 + ? first (3). Then 800 = 500 + ?.",
+  "869e4bdb89": "Smaller: 2 + 3 = 5 first. Say its 4 facts. Then the big numbers.",
+  "540cfea6c2": "Smaller: 3 + 4 = 7 first. Write its 4 facts. Then use 2,417 + 6,834 = 9,251.",
+  "49d81b6573": "Choice of 2: show only 1,641 + 5,484 and 7,125 + 1,641. Point to the whole on the bar first.",
+  "bf8fcd88ee": "Smaller: whole 10, parts 3 and 2 first (10 − 3 = 7, 7 − 2 = 5). Then the bar.",
+  "470908aa47": "Smaller: check 5 + 4 = 9 first with 9 − 4 = 5. Then check 5,485 + 4,410.",
+  "9e112c7d9c": "Choice of 2: show only 1,039 − 719 and 320 − 1,039. Ask, which starts with the whole?",
+  "330651285a": "Give the first step: 3,253 − 1,903 = 1,350 is written. Student compares it with 2,350.",
+  "b4c61ab2be": "Smaller: I subtract 12 and get 12 first (12 + 12 = 24). Then 1,210.",
+  "33ed263b54": "Choice of 2: show only 1,740 + 2,356 and 4,096 + 2,356. Point to the whole first.",
+  "310fee9bfa": "Partly done: the ones are added (3 + 2 = 5). Student adds the tens, hundreds and thousands, then checks.",
+  "8dfa6a36fe": "Smaller: I add 45 and get 74 first (74 − 45 = 29). Then 4,550 and 7,460.",
+  "2ed7ca81cb": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e919bfbfb0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "05d4b27bcc": "Smaller: 18 + 12 = 30 first. Say its 4 facts. Then 1,800 + 1,200.",
+  "9379184e72": "Smaller: 60 − 25 first (35). Then 6,000 − 2,500.",
+  "9a6f6953f4": "Give the first step: point to the whole, 8,711. Student writes part + part = 8,711.",
+  "5110350940": "Smaller: ? − 2 = 3 first (5). Then ? − 2,450 = 3,600.",
+  "8a5fa344f7": "Give the first step: 1,250 + 4,600 = 5,850 is written. Student does 9,000 − 5,850."
+ }
+}

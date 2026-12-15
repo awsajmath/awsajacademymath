@@ -1,0 +1,30 @@
+{
+ "slug": "g4-compare-and-order-numbers-to-1000000",
+ "lines": {
+  "4150f474af": "Prerequisite first: count the 3 sides of a triangle. Then count the 6 sides of the hexagon, touching each one.",
+  "e883b4e4ce": "Give the split: 8 × 5 = 40 and 8 × 2 = 16 are written. Student adds 40 + 16.",
+  "ce1edbeef2": "Smaller: a square with sides of 2 cm first (2 + 2 + 2 + 2 = 8). Then sides of 5 cm.",
+  "fe43932f75": "Smaller: 52 − 38 first (one exchange). Then 612 − 348.",
+  "dceeab4fa2": "Prerequisite first: say how many digits each number has, 4 and 3. Then compare.",
+  "85ed70591c": "Smaller: what is the 4 worth in 45 and in 345? Then in 345,120.",
+  "1899b1867c": "Smaller: 10,000 + 5,000 = 15,000 first. Then add 120.",
+  "f8f6af986f": "Say it first: student says the rule with the teacher, compare from the left. Then point to the first column that is different.",
+  "2305a329f4": "Smaller: compare 110 and 102 first. Then 110,010 and 102,320.",
+  "43bd235eb1": "Prerequisite first: compare 100 and 64 by counting digits. Then 100,001 and 64,032.",
+  "6521afb4a3": "Give the first step: point to the thousands, 2 and 6. Student says which is less.",
+  "8f69e2984d": "Smaller: compare 380 and 308 first. Then 477,380 and 477,308.",
+  "a78b461f5f": "Fewer: do the first pair only. Point to the thousands: 6 and 5.",
+  "a8d39411d7": "Fewer: order 3 numbers, 45,985, 45,006 and 4,923. Then place 45,590.",
+  "21f0d79dae": "Smaller: is 74 > 740 because 7 > 4? Count the digits. Then 7,489 and 74,890.",
+  "b74998d71a": "Give the first step: point to the ten thousands, 6 and 5. Student says greater or less.",
+  "b5d22a29fb": "Fewer: do 52,400 and 52,040 only. Point to the hundreds first.",
+  "731e1bc95a": "Prerequisite first: 40,000 + 6 = 40,006 alone. Then compare.",
+  "d2e95fff1f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "68d0451ae5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "0e1c1f1a3d": "Fewer: order 7,069 and 7,906 first (hundreds). Then add 7,096 and 7,960.",
+  "8f1fb33bc1": "Choice of 2: compare only 100,010 and 100,001. Point to the tens.",
+  "113368cc85": "Fewer: do the first and last only. Count the digits in each number first.",
+  "8c7c4bf89f": "Choice of 2: for 43_,500 > 438,500, try 7 or 9. Ask, which makes it true?",
+  "e46384c0d2": "Smaller: compare 240 and 420 first. Then 318,240 and 318,420."
+ }
+}

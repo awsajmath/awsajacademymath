@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Understand percentages",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Understand_percentages-exit-1",
+   "n": 1,
+   "prompt": "54 squares are shaded on a hundred square.",
+   "kind": "text",
+   "answer_line": "Shaded: ___ %\nNot shaded: ___ %",
+   "read_aloud": "Say: \"54 squares are shaded on a hundred square.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Understand percentages",
+    "url": "lessons/g5-understand-percentages/",
+    "problem": "Exit 1"
+   },
+   "answer": "54%. 46%.",
+   "answer_full": "54%. 46%.",
+   "work": "<p class=\"frame\">Shaded: <span class=\"box\"></span>%</p><p class=\"frame\">Not shaded: <span class=\"box\"></span>%</p>",
+   "teacher": {
+    "introduce": "In this problem we read a hundred square.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a hundred square."
+   }
+  },
+  {
+   "id": "G5_Understand_percentages-exit-2",
+   "n": 2,
+   "prompt": "A bar has 5 equal parts. 2 parts are shaded. What percent is shaded?",
+   "kind": "number",
+   "answer_line": "___ %",
+   "read_aloud": "Say: \"A bar has 5 equal parts. 2 parts are shaded. What percent is shaded?\" Point to the picture.",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Understand percentages",
+    "url": "lessons/g5-understand-percentages/",
+    "problem": "Exit 2"
+   },
+   "answer": "40% (each part is 20%).",
+   "answer_full": "40% (each part is 20%).",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 66\" width=\"520\" height=\"66\"><rect x=\"8.0\" y=\"8\" width=\"100.8\" height=\"50\" fill=\"#bfe0f5\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"108.8\" y=\"8\" width=\"100.8\" height=\"50\" fill=\"#bfe0f5\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"209.6\" y=\"8\" width=\"100.8\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"310.4\" y=\"8\" width=\"100.8\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/><rect x=\"411.2\" y=\"8\" width=\"100.8\" height=\"50\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.4\"/></svg>",
+   "work": "<p class=\"frame\"><span class=\"box\"></span>%</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we read a 5-part bar.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a hundred square."
+   }
+  }
+ ]
+}

@@ -1,0 +1,1045 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.G3.G",
+ "name": "Geometry",
+ "grade": "G3",
+ "strand": "Geometry",
+ "slug": "domain-g3-g",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "G3_Partition_shapes_into_equal_areas",
+     "title": "Partition shapes into equal areas",
+     "week": "W29",
+     "codes": [
+      "3.G.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Polygons",
+     "title": "Polygons",
+     "week": "W29",
+     "codes": [
+      "3.G.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Triangles",
+     "title": "Triangles",
+     "week": "W29",
+     "codes": [
+      "3.G.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Quadrilaterals",
+     "title": "Quadrilaterals",
+     "week": "W29",
+     "codes": [
+      "3.G.A.1",
+      "5.G.B.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 15,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.G Domain pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Partition_shapes_into_equal_areas as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.G Domain pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Partition_shapes_into_equal_areas as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.G Domain pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.G Domain pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.G Domain pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.G Domain pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G3_Triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.G Domain pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Quadrilaterals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.G Domain pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Quadrilaterals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.G Domain post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_Partition_shapes_into_equal_areas as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.G Domain post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G3_Partition_shapes_into_equal_areas as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.G Domain post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.G Domain post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_Polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.G Domain post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G3_Triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.G Domain post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Quadrilaterals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.G Domain post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_Quadrilaterals as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-g3-g/domain-pre.pdf",
+     "key": "domain-g3-g/domain-pre-key.pdf",
+     "pages": 3,
+     "minutes": 15,
+     "items": [
+      {
+       "id": "DOMAIN_G3_G-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "3.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.2",
+       "prompt": "What fraction of the area is the shaded part?",
+       "form_prompt": "What fraction of the area is the shaded part?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6 equal parts",
+       "accept": [
+        "6 equal parts"
+       ],
+       "paper_answer": "6 equal parts",
+       "answer_full": "6 equal parts. The shaded part is 1/6 of the area.",
+       "points": 1,
+       "help": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-g/img/DOMAIN_G3_G-domain-pre-1.png",
+       "source_lesson": {
+        "id": "G3_Partition_shapes_into_equal_areas",
+        "title": "Partition shapes into equal areas",
+        "url": "/lessons/g3-partition-shapes-into-equal-areas/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "rparts",
+        "slug": "g3-partition-shapes-into-equal-areas"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W29-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_G-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "3.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.2",
+       "prompt": "What fraction of the area is the shaded part?",
+       "form_prompt": "What fraction of the area is the shaded part?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "8 equal parts",
+       "accept": [
+        "8 equal parts"
+       ],
+       "paper_answer": "8 equal parts",
+       "answer_full": "8 equal parts. The shaded part is 1/8 of the area.",
+       "points": 1,
+       "help": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What fraction of the area is the shaded part?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-g/img/DOMAIN_G3_G-domain-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Partition_shapes_into_equal_areas",
+        "title": "Partition shapes into equal areas",
+        "url": "/lessons/g3-partition-shapes-into-equal-areas/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "cparts",
+        "slug": "g3-partition-shapes-into-equal-areas"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W29-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_G-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
+       "prompt": "This polygon has 8 straight sides. Write the name.",
+       "form_prompt": "This polygon has 8 straight sides. Write the name. It is an ___ . Its sides are equal different",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "octagon; equal",
+       "accept": [
+        "octagon; equal",
+        "octagon, equal"
+       ],
+       "paper_answer": "octagon; equal",
+       "answer_full": "octagon; equal",
+       "points": 1,
+       "help": "Say: \"This polygon has 8 straight sides. Write the name.\" Point to the picture. Read the answer line: \"It is an blank . Its sides are equal different\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"This polygon has 8 straight sides. Write the name.\" Point to the picture. Read the answer line: \"It is an blank . Its sides are equal different\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is an ___ . Its sides are equal different",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-g/img/DOMAIN_G3_G-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "pshape",
+        "slug": "g3-polygons"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W29-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_G-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
+       "prompt": "Count the sides. Write the name.",
+       "form_prompt": "Count the sides. Write the name. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "pentagon",
+       "accept": [
+        "pentagon"
+       ],
+       "paper_answer": "pentagon",
+       "answer_full": "pentagon",
+       "points": 1,
+       "help": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-g/img/DOMAIN_G3_G-domain-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "pshape",
+        "slug": "g3-polygons"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W29-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_G-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
+       "prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+       "form_prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. Sides must be straight.",
+       "points": 1,
+       "help": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? A shape with 3 sides and one curved side is a triangle.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g3-g/img/DOMAIN_G3_G-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g3-triangles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W29-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_G-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
+       "prompt": "True or false? This shape has 3 sides, so it is a triangle. Explain why.",
+       "form_prompt": "True or false? This shape has 3 sides, so it is a triangle. Explain why.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. One side is curved. Triangle sides are straight.",
+       "points": 1,
+       "help": "Say: \"True or false? This shape has 3 sides, so it is a triangle. Explain why.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? This shape has 3 sides, so it is a triangle. Explain why.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "True False because",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-g/img/DOMAIN_G3_G-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "You Do 4",
+        "helper": "curvy",
+        "slug": "g3-triangles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W29-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_G-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
+       "prompt": "Circle all the rectangles, rhombuses and squares.",
+       "form_prompt": "Circle all the rectangles, rhombuses and squares. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
+       "points": 1,
+       "help": "Say: \"Circle all the rectangles, rhombuses and squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the rectangles, rhombuses and squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-g/img/DOMAIN_G3_G-domain-pre-7.png",
+       "source_lesson": {
+        "id": "G3_Quadrilaterals",
+        "title": "Quadrilaterals",
+        "url": "/lessons/g3-quadrilaterals/",
+        "week": "W29",
+        "problem": "Exit ticket 1",
+        "helper": "qgrid",
+        "slug": "g3-quadrilaterals"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W29-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_G-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
+       "prompt": "Circle the best name for the shape.",
+       "form_prompt": "Circle the best name for the shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "square",
+       "answer_full": "square",
+       "points": 1,
+       "help": "Say: \"Circle the best name for the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the best name for the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "square rectangle rhombus",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-g/img/DOMAIN_G3_G-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G3_Quadrilaterals",
+        "title": "Quadrilaterals",
+        "url": "/lessons/g3-quadrilaterals/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "qshape",
+        "slug": "g3-quadrilaterals"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W29-W30"
+        }
+       ]
+      }
+     ],
+     "week": "W29"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-g3-g/domain-post.pdf",
+     "key": "domain-g3-g/domain-post-key.pdf",
+     "pages": 2,
+     "minutes": 15,
+     "items": [
+      {
+       "id": "DOMAIN_G3_G-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "3.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.2",
+       "prompt": "Which shapes are split into equal parts?",
+       "form_prompt": "Which shapes are split into equal parts?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "answer": "A and C",
+       "accept": [
+        "A and C",
+        "a and c"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
+       "points": 1,
+       "help": "Say: \"Which shapes are split into equal parts?\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which shapes are split into equal parts?\" Point to the picture. Read the choices: \"A\", \"B\", \"C\", \"D\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A B C D",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-g/img/DOMAIN_G3_G-domain-post-1.png",
+       "source_lesson": {
+        "id": "G3_Partition_shapes_into_equal_areas",
+        "title": "Partition shapes into equal areas",
+        "url": "/lessons/g3-partition-shapes-into-equal-areas/",
+        "week": "W29",
+        "problem": "You Do 3",
+        "helper": "row",
+        "slug": "g3-partition-shapes-into-equal-areas"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W29-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_G-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "3.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.2",
+       "prompt": "Split the rectangle into 4 equal parts. Shade 1/4.",
+       "form_prompt": "Split the rectangle into 4 equal parts. Shade 1/4.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Each part has 4 squares",
+       "accept": [
+        "Each part has 4 squares",
+        "each part has 4 squares"
+       ],
+       "paper_answer": "Each part has 4 squares",
+       "answer_full": "Each part has 4 squares (e.g. 4 squares of 2 by 2). Shade 1 part.",
+       "points": 1,
+       "help": "Say: \"Split the rectangle into 4 equal parts. Shade 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Split the rectangle into 4 equal parts. Shade 1/4.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-g/img/DOMAIN_G3_G-domain-post-2.png",
+       "source_lesson": {
+        "id": "G3_Partition_shapes_into_equal_areas",
+        "title": "Partition shapes into equal areas",
+        "url": "/lessons/g3-partition-shapes-into-equal-areas/",
+        "week": "W29",
+        "problem": "You Do 5",
+        "helper": "gshape",
+        "slug": "g3-partition-shapes-into-equal-areas"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W29-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_G-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
+       "prompt": "Is this shape a polygon? Circle.",
+       "form_prompt": "Is this shape a polygon? Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. It has a curved side.",
+       "points": 1,
+       "help": "Say: \"Is this shape a polygon? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is this shape a polygon? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-g/img/DOMAIN_G3_G-domain-post-3.png",
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "pshape",
+        "slug": "g3-polygons"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W29-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_G-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
+       "prompt": "Count the sides. Write the name.",
+       "form_prompt": "Count the sides. Write the name. It is a ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "hexagon",
+       "answer_full": "hexagon (6 straight sides)",
+       "points": 1,
+       "help": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the sides. Write the name.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-g/img/DOMAIN_G3_G-domain-post-4.png",
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "week": "W29",
+        "problem": "You Do 3",
+        "helper": "pshape",
+        "slug": "g3-polygons"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W29-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_G-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
+       "prompt": "Explain why this is not a triangle.",
+       "form_prompt": "Explain why this is not a triangle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "It is not closed",
+       "accept": [
+        "It is not closed",
+        "it is not closed"
+       ],
+       "paper_answer": "It is not closed",
+       "answer_full": "It is not closed.",
+       "points": 1,
+       "help": "Say: \"Explain why this is not a triangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Explain why this is not a triangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It is not a triangle because",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-g/img/DOMAIN_G3_G-domain-post-5.png",
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "You Do 6",
+        "helper": "opened",
+        "slug": "g3-triangles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W29-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_G-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
+       "prompt": "Draw 3 different right triangles on the grid.",
+       "form_prompt": "Draw 3 different right triangles on the grid. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 triangles, each with one right angle, different sizes or sides",
+       "answer_full": "3 triangles, each with one right angle, different sizes or sides",
+       "points": 1,
+       "help": "Say: \"Draw 3 different right triangles on the grid.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw 3 different right triangles on the grid.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "week": "W29",
+        "problem": "You Do 7",
+        "helper": "",
+        "slug": "g3-triangles"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W29-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_G-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
+       "prompt": "Circle the name of the shape.",
+       "form_prompt": "Circle the name of the shape. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "parallelogram",
+       "answer_full": "parallelogram",
+       "points": 1,
+       "help": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the name of the shape.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "rhombus parallelogram trapezoid",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-g/img/DOMAIN_G3_G-domain-post-7.png",
+       "source_lesson": {
+        "id": "G3_Quadrilaterals",
+        "title": "Quadrilaterals",
+        "url": "/lessons/g3-quadrilaterals/",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "qshape",
+        "slug": "g3-quadrilaterals"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W29-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_G-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.G.A.1",
+       "prompt": "Count the right angles.",
+       "form_prompt": "Count the right angles. ___ right angles",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Count the right angles.\" Point to the picture. Read the answer line: \"blank right angles\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the right angles.\" Point to the picture. Read the answer line: \"blank right angles\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ right angles",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-g/img/DOMAIN_G3_G-domain-post-8.png",
+       "source_lesson": {
+        "id": "G3_Quadrilaterals",
+        "title": "Quadrilaterals",
+        "url": "/lessons/g3-quadrilaterals/",
+        "week": "W29",
+        "problem": "You Do 3",
+        "helper": "qshape",
+        "slug": "g3-quadrilaterals"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W29-W30"
+        }
+       ]
+      }
+     ],
+     "week": "W30"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "G",
+ "domain_name": "Geometry",
+ "blocks": [
+  {
+   "id": "5",
+   "weeks": "W29-W30"
+  }
+ ],
+ "pre_week": "W29",
+ "post_week": "W30",
+ "standards_taught": [
+  "3.G.A.1",
+  "3.G.A.2"
+ ],
+ "standards_covered": [
+  "3.G.A.1",
+  "3.G.A.2"
+ ],
+ "standards_uncovered": {},
+ "left_out": {},
+ "dropped": {}
+}

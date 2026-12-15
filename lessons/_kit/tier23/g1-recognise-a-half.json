@@ -1,0 +1,30 @@
+{
+ "slug": "g1-recognise-a-half",
+ "lines": {
+  "7d1e691271": "Give the split: 6 is 4 and 2 is written. Student does 14 − 4, then 10 − 2.",
+  "38ae7f592c": "Smaller: count the equal parts of a square split in 2 first. Then this square.",
+  "a3b197079b": "Prerequisite first: say 43 is 4 tens and 34 is 3 tens. Then ask, which has more tens?",
+  "d36ae02e04": "Give the first step: count in 10s along the line together. Student reads where the arrow points.",
+  "62100a885e": "Choice of 2: show these 2 parts and 2 parts that are clearly not equal. Ask, which match?",
+  "2b4957233f": "Say it first: touch each part and say 1, 2 with the student. Then the student writes how many.",
+  "d9d611f81d": "Smaller: share 4 onto 2 plates first (2 each). Then 10.",
+  "63187e46d0": "Choice of 2: show 2 equal parts and 2 unequal parts. Ask, which shows halves?",
+  "fa798cc548": "Prerequisite first: ask, are the 2 parts equal? Then count the shaded part.",
+  "9e88f31e50": "Partly done: the 2 on the bottom is written. Student counts the shaded part and writes the top.",
+  "31e0afe282": "Choice of 2: put this shape beside one cut into 2 equal parts. Ask, which shows halves?",
+  "aaa8a7eff0": "Fewer: check A and C only. Count the parts. Then B.",
+  "042150f161": "Prerequisite first: count the 2 equal parts together. Then color 1.",
+  "561a1245df": "Smaller: draw the other half of a square first. Then the house.",
+  "0ce4fc6d5a": "Prerequisite first: fold a paper strip and ask, are the halves the same size? Then judge Tiny.",
+  "ff8e1da872": "Give the first step: say the 2 parts are equal. Student counts the shaded part.",
+  "e8ff5d957c": "Choice of 2: show only one half and one whole. Ask, how many equal parts?",
+  "518302e977": "Smaller: draw the other half of a square first. Then the triangle.",
+  "dd1edadfc2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9f21780565": "Prerequisite first: count the 2 equal parts of the circle. Then color 1.",
+  "13d2526483": "Partly done: the 1 on top is written. Student counts the equal parts and writes the bottom.",
+  "5814f4077a": "Pair it: show 2 equal parts, then 3 parts. Ask, which can show a half?",
+  "4efdd36b25": "Smaller: split a square in half first. Then the rectangle.",
+  "a7fa1751ce": "Smaller: one half of 4 first (2 each). Then one half of 8.",
+  "e2d63cf6e8": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

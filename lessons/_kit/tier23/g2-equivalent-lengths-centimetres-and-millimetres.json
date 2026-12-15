@@ -1,0 +1,30 @@
+{
+ "slug": "g2-equivalent-lengths-centimetres-and-millimetres",
+ "lines": {
+  "086171f7c7": "Pattern first: 2 × 10, 3 × 10, then 7 × 10. Ask, what do you notice?",
+  "3f31a067ea": "Smaller: 1 m = 100 cm, then 2 m = 200 cm. Then 4 m.",
+  "0dbb5b9b34": "Give the first step: 6 − 3 = 3 is written. Student does the tens: 8 − 4.",
+  "6c967c95dd": "Say it first: count in 10s from 10 to 60 together. Then fill the box.",
+  "95ab08d3ef": "Point: touch each small mark from 0 to 1 cm and count to 10.",
+  "aff58b615f": "Pattern first: 20 ÷ 10 = 2, 30 ÷ 10 = 3. Then 60 ÷ 10.",
+  "5c7d7df8bc": "Smaller: 12 is 10 and ? first. Then 52 is 50 and ?",
+  "586f2a40df": "Say it first: millimeter, centimeter, equivalent. Count each cm in 10s on the bars.",
+  "c5e8d14c55": "Give the first step: 8 cm is read on the top ruler. Student reads straight down in mm.",
+  "8e1c542a01": "Smaller: 1 cm = 10 mm, 2 cm = 20 mm. Then 4 cm.",
+  "f5035c25de": "Give the split: 52 is 50 and 2 is written. Student says 50 mm = 5 cm.",
+  "be7380aeee": "Smaller: 1 bar first, 1 cm = 10 mm. Then 3 bars.",
+  "249a2ad2df": "Pattern first: 10 mm = 1 cm. Then 20 mm.",
+  "b8514b928a": "Give the first step: 5 cm = 50 mm is written. Student adds 3.",
+  "6a05e5e645": "Prerequisite first: 70 mm = 7 cm. Then ask, is 72 mm 70 cm?",
+  "a048e3a69d": "Point: finger on the end of the line. Student reads the mm number under it.",
+  "cb9091e410": "Give the first step: 7 cm = 70 mm is written. Student adds 5.",
+  "3e06ccf1f1": "Fewer: check 2 cards only, 50 mm and 5 mm. Ask, which is 5 cm?",
+  "0b98d469ac": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "03a7509e47": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1e0a307bf4": "Smaller: 2 cm = 20 mm first. Then 9 cm.",
+  "07abc50e8c": "Pattern first: 10 mm = 1 cm, 20 mm = 2 cm. Then 40 mm.",
+  "0b6af120c5": "Give the split: 38 is 30 and 8 is written. Student says 30 mm = 3 cm.",
+  "3c5727e612": "Prerequisite first: 4 cm = 40 mm. Then ask, is 4 cm 6 mm 46 or 406?",
+  "fabd0e970a": "Give the first step: 9 cm = 90 mm is written. Student does 90 − 65."
+ }
+}

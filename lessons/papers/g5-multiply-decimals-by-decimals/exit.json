@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Multiply decimals by decimals",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Multiply_decimals_by_decimals-exit-1",
+   "n": 1,
+   "prompt": "Find 0.6 × 0.3. Use a fact.",
+   "kind": "text",
+   "answer_line": "6 × 3 = ___\n0.6 × 0.3 = ___",
+   "read_aloud": "Say: \"Find 0.6 × 0.3. Use a fact.\"",
+   "ccss": "5.NBT.B.7",
+   "source_lesson": {
+    "title": "Multiply decimals by decimals",
+    "url": "lessons/g5-multiply-decimals-by-decimals/",
+    "problem": "Exit 1"
+   },
+   "answer": "0.18",
+   "answer_full": "0.18",
+   "work": "<p class=\"frame\">6 × 3 = <span class=\"box\"></span></p><p class=\"frame\">0.6 × 0.3 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 0.6 × 0.3.",
+    "ell": "Read it aloud. Point to the grid.",
+    "tier2": "Grid allowed. No other help."
+   }
+  },
+  {
+   "id": "G5_Multiply_decimals_by_decimals-exit-2",
+   "n": 2,
+   "prompt": "Work out 1.4 × 0.2.",
+   "kind": "text",
+   "answer_line": "14 × 2 = ___\n1.4 × 0.2 = ___",
+   "read_aloud": "Say: \"Work out 1.4 × 0.2.\"",
+   "ccss": "5.NBT.B.7",
+   "source_lesson": {
+    "title": "Multiply decimals by decimals",
+    "url": "lessons/g5-multiply-decimals-by-decimals/",
+    "problem": "Exit 2"
+   },
+   "answer": "28. 0.28.",
+   "answer_full": "28. 0.28.",
+   "work": "<p class=\"frame\">14 × 2 = <span class=\"box\" style=\"min-width:34mm;min-height:14mm\"></span></p><p class=\"frame\">1.4 × 0.2 = <span class=\"box\" style=\"min-width:34mm;min-height:14mm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we find 1.4 × 0.2.",
+    "ell": "Read it aloud.",
+    "tier2": "Allow a place value chart."
+   }
+  }
+ ]
+}

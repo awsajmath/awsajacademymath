@@ -431,8 +431,9 @@ html.aplus #apBody.two.stack::after{top:calc(50% - 1px);bottom:auto;left:12px;ri
 html.aplus .ap-tab.second{background:var(--c-panel2);color:var(--c-ink);box-shadow:inset 0 -4px 0 var(--c-acc)}
 html.aplus #apTwo.on{background:var(--c-acc-soft);box-shadow:inset 0 0 0 2px var(--c-acc)}
 html.aplus #apdeck.collapsed #apTwo,html.aplus #apTwo[hidden]{display:none}
-/* a lesson with only a sheet PDF: a small note on the Sheet view (the magic pens are off there); classic's own note hides */
-html.aplus #apPdfNote{display:none;position:fixed;left:96px;top:calc(var(--ap-hdr) + 8px);z-index:30;max-width:min(560px,calc(100vw - 112px));padding:6px 12px;border-radius:8px;background:var(--c-panel);color:var(--c-ink);border:1px solid var(--c-line);font:13px Lexend,sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+/* a lesson with only a sheet PDF: a small note on the Sheet view (the magic pens are off there), in the gray margin
+   beside the page (aplus.js placePdfNote sets left, top and max-width); classic's own note hides */
+html.aplus #apPdfNote{display:none;position:fixed;left:96px;top:calc(var(--ap-hdr) + 8px);z-index:30;max-width:200px;box-sizing:border-box;line-height:1.35;padding:6px 12px;border-radius:8px;background:var(--c-panel);color:var(--c-ink);border:1px solid var(--c-line);font:13px Lexend,sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.12)}
 html.aplus body.ap-v-sheet #apPdfNote.on{display:block}
 html.aplus #sheet .sheetnote{display:none}
 
@@ -565,9 +566,9 @@ html.aplus[data-theme=dark] .gbnp{background:#18301E;color:#8FE3B0;border-color:
 @media (max-width:1100px){html.aplus #aphdr #apNp .bl{font-size:0}html.aplus #aphdr #apNp .bl::after{content:'No writing';font-size:17px}}
 /* the pen rail (Tim, 6 Dec, layout C): one thin 48 px column at the left (aplus.js camW reserves it): Pointer, Pen and Magic
    pen (each with its colour dot; tapped again, its own flyout), Zoom + −, Focus, Undo, Redo */
-html.aplus #apPen.ap-rail{position:fixed;left:0;top:var(--ap-hdr);bottom:var(--ap-bar);width:48px;z-index:47;background:var(--c-panel);border-right:1px solid var(--c-line);display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px 0;box-sizing:border-box;overflow-y:auto;scrollbar-width:none}
+html.aplus #apPen.ap-rail{position:fixed;left:0;top:var(--ap-hdr);bottom:var(--ap-bar);width:48px;z-index:47;background:var(--c-panel);border-right:1px solid var(--c-line);display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 0;box-sizing:border-box;overflow-y:auto;scrollbar-width:none}
 html.aplus #apPen hr{width:28px;border:0;border-top:1px solid var(--c-line);margin:3px 0;flex:none}
-html.aplus .ap-rb{position:relative;width:40px;height:40px;flex:none;padding:0;border-radius:11px;color:var(--c-ink)}
+html.aplus .ap-rb{position:relative;width:44px;height:44px;flex:none;padding:0;border-radius:11px;color:var(--c-ink)}
 html.aplus .ap-rb .ap-ic{width:21px;height:21px}
 html.aplus .ap-rb.on{background:var(--c-acc-soft);border-color:var(--c-acc)}
 html.aplus .ap-rb.open{border-color:var(--c-acc);box-shadow:0 0 0 2px var(--c-acc)}
@@ -593,4 +594,41 @@ html.aplus body.space-pan #wrap,html.aplus body.space-pan #sheet{cursor:grab}
 @media print{html.aplus #apPen{display:none!important}}
 
 /* Full screen at the foot of the pen rail (Tim, 6 Dec) */
-html.aplus #apPen .ap-rfs{margin-top:auto;flex:none}
+html.aplus #apPen .ap-rfs{margin-top:3px;flex:none}
+/* Slides | Sheet in the rail, just above Full screen (Tim, 13 Dec); the bottom bar's copy is hidden */
+html.aplus #apViews{display:none!important}
+html.aplus #apPen .ap-rviews{margin-top:auto;flex:none;display:flex;flex-direction:column;gap:2px;padding:2px;border-radius:12px;background:rgba(0,0,0,.06)}
+html.aplus[data-theme=dark] #apPen .ap-rviews{background:rgba(255,255,255,.07)}
+html.aplus #apPen .ap-rviews button{width:40px;height:38px;min-height:0;padding:0;border:0;border-radius:9px;background:transparent;color:var(--c-mute);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:700;font-size:10px;line-height:1}
+html.aplus #apPen .ap-rviews button .ap-ic{width:17px;height:17px}
+html.aplus #apPen .ap-rviews button.on{background:#FFC400;color:#1b1b1f;box-shadow:0 1px 4px rgba(0,0,0,.15)}
+html.aplus #apPen .ap-rviews button:disabled{opacity:.4}
+/* Sides (Tim 11 Dec, option A): Settings > Screen > Sides puts the pen rail and the Guide each on the left or the right.
+   aplus.js sets html.ap-penR (rail on the right) and html.ap-deckL (Guide on the left); the stage fits between them. */
+html.aplus.ap-penR #apPen.ap-rail{left:auto;right:0;border-right:0;border-left:1px solid var(--c-line)}
+html.aplus.ap-penR .ap-fly{left:auto;right:54px}
+html.aplus.ap-penR #apdeck{right:48px}
+html.aplus.ap-deckL #apdeck{right:auto;left:48px;border-left:0;border-right:1px solid var(--c-line)}
+html.aplus.ap-deckL.ap-penR #apdeck{left:0}
+html.aplus.ap-deckL #apEdge{left:auto;right:-14px}
+html.aplus.ap-penR #pspop{left:0!important;right:48px!important}
+html.aplus .ap-sides .ap-sd-row{display:flex;align-items:center;gap:14px;margin:6px 0}
+html.aplus .ap-sides .ap-sd-row>b{min-width:64px;font-size:17px}
+html.aplus .ap-sides .ap-seg button{display:inline-flex;align-items:center;gap:6px}
+html.aplus .ap-sides .ap-seg .ap-ic{width:18px;height:18px}
+html.aplus.ap-deckL #apCollapse{transform:rotate(180deg)}
+html.aplus.ap-deckL #apdeck.collapsed #apCollapse{transform:none}
+
+/* Aa: the panel's size, 70% to 150% (Tim, 12 Dec) */
+html.aplus #apTszPop{width:300px}
+html.aplus #apTszPop .hd{font:700 17px/1.2 var(--f-ui,system-ui,sans-serif);margin-bottom:10px}
+html.aplus #apTszPop .row.tz-row b{flex:1;text-align:center;font:800 26px/1 var(--f-ui,system-ui,sans-serif);color:var(--c-acc,#1d4ed8);min-width:0}
+html.aplus #apTszPop .tz-b{width:52px;height:52px;border-radius:26px;border:2px solid var(--c-line,#c9d3e0);background:var(--c-card,#fff);color:var(--c-ink,#1d3557);font:700 26px/1 var(--f-ui,system-ui,sans-serif);cursor:pointer}
+html.aplus #apTszPop input{width:100%;margin-top:10px}
+html.aplus #apTszPop .ticks{display:flex;justify-content:space-between;font-size:13px;opacity:.7}
+html.aplus #apTszPop .row.tz-row{min-height:58px;justify-content:space-between}
+html.aplus #apTszPop .tz-b{flex:none;padding:0;display:grid;place-items:center}
+html.aplus #apTszPop input[type=range]{display:block;flex:none;height:28px;margin:14px 0 2px}
+/* short screens: the rail keeps every button, Slides | Sheet and Full screen in view (no scrolling) */
+@media (max-height:800px){html.aplus #apPen .ap-rb{height:41px}html.aplus #apPen hr{margin:1px 0}}
+@media (max-height:740px){html.aplus #apPen .ap-rb{height:38px}html.aplus #apPen .ap-rviews button{height:36px}}

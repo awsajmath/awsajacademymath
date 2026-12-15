@@ -1,0 +1,239 @@
+{
+ "note": "L2 round 2 (11 Dec): the shared Yes / No and True / False family (types/yesno.js). Read by coverage.py family_rule (CPV lessons, after the other families) and coverage.yesno_rule (strand lessons, when the strand's own rules find nothing). soft: a match with another grade lets the other rules try.",
+ "rules": [
+  {
+   "type": "yn_multiple",
+   "grades": "K G1 G2 G3 G4 G5",
+   "soft": true,
+   "answer": "^\\W{0,3}(?:Yes|No)\\b",
+   "match": "^\\|? ?(?:Circle(?: Yes or No)?\\. )?Is ([\\d,]+) a multiple of (\\d+)\\?(?: (?:Circle(?: Yes or No| yes or no| one| it| the answer)?\\.|Explain(?: why)?\\.|How do you know\\?|Look at the ones digit\\.|Use a divisibility rule\\.|Complete\\.))*(?: \\|)?(?: \\[PIC\\])?(?: (?:(?:tens ones|Factors:|The ones digit is \\.|1 has factor\\.|[\\d,]+ = (?:\\d+ )?× ?(?:\\d+)?|\\d+ × = [\\d,]+|\\d \\+ \\d =|\\d+ × \\d+ =)|Yes No|yes no|Yes / No))*$",
+   "exclude": "Is it a multiple|Is it|Tiny|says",
+   "number": "Is ([\\d,]+) a multiple",
+   "params": {
+    "ask": "multiple",
+    "m": [
+     "a multiple of (\\d+)\\?",
+     1,
+     "int"
+    ]
+   }
+  },
+  {
+   "type": "yn_multiple",
+   "grades": "G3 G4 G5",
+   "soft": true,
+   "answer": "^\\W{0,3}(?:Yes|No)\\b",
+   "match": "^\\|? ?(?:Circle(?: Yes or No)?\\. )?Is (\\d+) a factor of ([\\d,]+)\\?(?: (?:Circle(?: Yes or No| yes or no| one| it| the answer)?\\.|Explain(?: why)?\\.|How do you know\\?|Look at the ones digit\\.|Use a divisibility rule\\.|Complete\\.))*(?: \\|)?(?: \\[PIC\\])?(?: (?:(?:tens ones|Factors:|The ones digit is \\.|1 has factor\\.|[\\d,]+ = (?:\\d+ )?× ?(?:\\d+)?|\\d+ × = [\\d,]+|\\d \\+ \\d =|\\d+ × \\d+ =)|Yes No|yes no|Yes / No))*$",
+   "exclude": "Tiny|says",
+   "number": "a factor of ([\\d,]+)",
+   "params": {
+    "ask": "factor"
+   }
+  },
+  {
+   "type": "yn_multiple",
+   "grades": "G3 G4 G5",
+   "soft": true,
+   "answer": "^\\W{0,3}(?:True|False)\\b",
+   "match": "^(?:True or false\\? Circle one\\.|Circle True or False\\.) \\| (\\d+) is a factor of ([\\d,]+)\\. True False$",
+   "number": "a factor of ([\\d,]+)",
+   "params": {
+    "ask": "factor",
+    "words": "tf"
+   }
+  },
+  {
+   "type": "yn_multiple",
+   "grades": "G3 G4 G5",
+   "soft": true,
+   "answer": "^\\W{0,3}(?:Yes|No)\\b",
+   "match": "^Circle Yes or No: (\\d+) is a factor of ([\\d,]+)\\.",
+   "number": "a factor of ([\\d,]+)",
+   "params": {
+    "ask": "factor"
+   }
+  },
+  {
+   "type": "yn_multiple",
+   "grades": "G4 G5",
+   "soft": true,
+   "answer": "^\\W{0,3}(?:Yes|No)\\b",
+   "match": "^\\|? ?Is ([\\d,]+) divisible by (\\d+)\\?(?: (?:Circle(?: Yes or No| yes or no| one| it| the answer)?\\.|Explain(?: why)?\\.|How do you know\\?|Look at the ones digit\\.|Use a divisibility rule\\.|Complete\\.))*(?: \\|)?(?: \\[PIC\\])?(?: (?:(?:tens ones|Factors:|The ones digit is \\.|1 has factor\\.|[\\d,]+ = (?:\\d+ )?× ?(?:\\d+)?|\\d+ × = [\\d,]+|\\d \\+ \\d =|\\d+ × \\d+ =)|Yes No|yes no|Yes / No))*$",
+   "exclude": "Tiny|says|a\\)",
+   "number": "Is ([\\d,]+) divisible",
+   "params": {
+    "ask": "divisible",
+    "m": [
+     "divisible by (\\d+)\\?",
+     1,
+     "int"
+    ]
+   }
+  },
+  {
+   "type": "yn_multiple",
+   "grades": "G3 G4 G5",
+   "soft": true,
+   "answer": "^\\W{0,3}(?:Yes|No)\\b",
+   "match": "^\\|? ?Does ([\\d,]+) ÷ (\\d+) have a remainder\\?(?: (?:Circle(?: Yes or No| yes or no| one| it| the answer)?\\.|Explain(?: why)?\\.|How do you know\\?|Look at the ones digit\\.|Use a divisibility rule\\.|Complete\\.))*(?: \\|)?(?: \\[PIC\\])?(?: (?:(?:tens ones|Factors:|The ones digit is \\.|1 has factor\\.|[\\d,]+ = (?:\\d+ )?× ?(?:\\d+)?|\\d+ × = [\\d,]+|\\d \\+ \\d =|\\d+ × \\d+ =)|Yes No|yes no|Yes / No))*$",
+   "number": "Does ([\\d,]+) ÷",
+   "params": {
+    "ask": "remainder",
+    "m": [
+     "÷ (\\d+) have",
+     1,
+     "int"
+    ]
+   }
+  },
+  {
+   "type": "yn_multiple",
+   "grades": "G2 G3 G4 G5",
+   "soft": true,
+   "answer": "^\\W{0,3}(?:Yes|No)\\b",
+   "match": "^\\|? ?Share ([\\d,]+) into (\\d+) equal groups\\. Is any left over\\?(?: (?:Circle(?: Yes or No| yes or no| one| it| the answer)?\\.|Explain(?: why)?\\.|How do you know\\?|Look at the ones digit\\.|Use a divisibility rule\\.|Complete\\.))*(?: \\|)?(?: \\[PIC\\])?(?: (?:(?:tens ones|Factors:|The ones digit is \\.|1 has factor\\.|[\\d,]+ = (?:\\d+ )?× ?(?:\\d+)?|\\d+ × = [\\d,]+|\\d \\+ \\d =|\\d+ × \\d+ =)|Yes No|yes no|Yes / No))*$",
+   "number": "Share ([\\d,]+) into",
+   "params": {
+    "ask": "left",
+    "m": [
+     "into (\\d+) equal",
+     1,
+     "int"
+    ]
+   }
+  },
+  {
+   "type": "yn_multiple",
+   "grades": "G1 G2 G3",
+   "soft": true,
+   "answer": "^\\W{0,3}(?:Yes|No)\\b",
+   "match": "^\\|? ?Can ([\\d,]+) be shared into (\\d+) equal groups\\?(?: (?:Circle(?: Yes or No| yes or no| one| it| the answer)?\\.|Explain(?: why)?\\.|How do you know\\?|Look at the ones digit\\.|Use a divisibility rule\\.|Complete\\.))*(?: \\|)?(?: \\[PIC\\])?(?: (?:(?:tens ones|Factors:|The ones digit is \\.|1 has factor\\.|[\\d,]+ = (?:\\d+ )?× ?(?:\\d+)?|\\d+ × = [\\d,]+|\\d \\+ \\d =|\\d+ × \\d+ =)|Yes No|yes no|Yes / No))*$",
+   "number": "Can ([\\d,]+) be shared",
+   "params": {
+    "ask": "share",
+    "m": [
+     "into (\\d+) equal",
+     1,
+     "int"
+    ]
+   }
+  },
+  {
+   "type": "yn_multiple",
+   "grades": "G2 G3",
+   "soft": true,
+   "answer": "^\\W{0,3}(?:Yes|No)\\b",
+   "match": "^(?:Can you make (\\d+) equal rows with (\\d+) counters\\?|(\\d+) counters\\. Can you make (\\d+) equal rows\\?)(?: (?:Circle(?: Yes or No| yes or no| one| it| the answer)?\\.|Explain(?: why)?\\.|How do you know\\?|Look at the ones digit\\.|Use a divisibility rule\\.|Complete\\.))*(?: Circle why\\.)?(?: \\|)?(?: \\[PIC\\])?(?: (?:(?:tens ones|Factors:|The ones digit is \\.|1 has factor\\.|[\\d,]+ = (?:\\d+ )?× ?(?:\\d+)?|\\d+ × = [\\d,]+|\\d \\+ \\d =|\\d+ × \\d+ =)|Yes No|yes no|Yes / No))*$",
+   "number": "(\\d+) counters",
+   "params": {
+    "ask": "rows",
+    "m": [
+     "make (\\d+) equal rows",
+     1,
+     "int"
+    ]
+   }
+  },
+  {
+   "type": "yn_prime",
+   "grades": "G4 G5",
+   "soft": true,
+   "answer": "^\\W{0,3}(?:Yes|No)\\b",
+   "match": "^\\|? ?(?:(?:Write|List) the factors of (\\d+)\\. )?Is (\\d+) (?:a )?prime(?: number)?\\?(?: (?:Circle(?: Yes or No| yes or no| one| it| the answer)?\\.|Explain(?: why)?\\.|How do you know\\?|Look at the ones digit\\.|Use a divisibility rule\\.|Complete\\.))*(?: \\|)?(?: \\[PIC\\])?(?: (?:(?:tens ones|Factors:|The ones digit is \\.|1 has factor\\.|[\\d,]+ = (?:\\d+ )?× ?(?:\\d+)?|\\d+ × = [\\d,]+|\\d \\+ \\d =|\\d+ × \\d+ =)|Yes No|yes no|Yes / No))*$",
+   "exclude": "Tiny|says",
+   "number": "Is (\\d+) (?:a )?prime",
+   "params": {
+    "short": [
+     "Is \\d+ (prime)\\?",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "yn_equiv",
+   "grades": "G3 G4 G5",
+   "soft": true,
+   "answer": "^\\W{0,3}(?:Yes|No)\\b",
+   "match": "^(?:(?:Divide to check|Write the missing numbers|Divide\\. Write the missing numbers)\\. )?Is (\\d+)/(\\d+) equivalent to (\\d+)/(\\d+)\\?(?: (?:Circle(?: Yes or No| yes or no| one| it| the answer)?\\.|Explain(?: why)?\\.|How do you know\\?|Look at the ones digit\\.|Use a divisibility rule\\.|Complete\\.))*(?: \\|)?(?: \\[PIC\\])?(?: (?:(?:tens ones|Factors:|The ones digit is \\.|1 has factor\\.|[\\d,]+ = (?:\\d+ )?× ?(?:\\d+)?|\\d+ × = [\\d,]+|\\d \\+ \\d =|\\d+ × \\d+ =)|Yes No|yes no|Yes / No))*$",
+   "number": "equivalent to \\d+/(\\d+)",
+   "params": {}
+  },
+  {
+   "type": "check_addsub",
+   "grades": "G1 G2 G3 G4",
+   "soft": true,
+   "strands": true,
+   "match": "^(?:[A-Z][a-z]+) (?:says|writes):? “?(?:(?!\\d{1,2} \\+ \\d = )\\d{1,3}(?:,\\d{3})* ([+−]) \\d{1,3}(?:,\\d{3})* = \\d{1,3}(?:,\\d{3})*)\\.?”?\\.? (?:Circle Yes or No\\.|Is \\w+ (?:right|correct)\\?)(?: Explain(?: why)?\\.)? \\|(?: (?:True False|Yes No))?(?: [\\d,.]+ [+−×÷] (?:[\\d,.]+ )?= ?(?:[\\d,.]+)?)?$",
+   "params": {
+    "ask": "yesno",
+    "op": [
+     "“?[\\d,./]+ ([+−×÷]) [\\d,./]+ =",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "check_addsub",
+   "grades": "G1 G2 G3 G4",
+   "soft": true,
+   "strands": true,
+   "match": "^(?:[A-Z][a-z]+) (?:says|writes):? “?(?:(?!\\d{1,2} \\+ \\d = )\\d{1,3}(?:,\\d{3})* ([+−]) \\d{1,3}(?:,\\d{3})* = \\d{1,3}(?:,\\d{3})*)\\.?”?\\.? Circle True or False\\.(?: Explain(?: why)?\\.)? \\|(?: (?:True False|Yes No))?(?: [\\d,.]+ [+−×÷] (?:[\\d,.]+ )?= ?(?:[\\d,.]+)?)?$",
+   "params": {
+    "op": [
+     "“?[\\d,./]+ ([+−×÷]) [\\d,./]+ =",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "check_decimal",
+   "grades": "G4 G5",
+   "soft": true,
+   "strands": true,
+   "match": "^(?:[A-Z][a-z]+) (?:says|writes):? “?(?:(?=[^“]*\\d\\.\\d)(?!\\S+ ÷ \\d+\\.\\d)(?:\\d+\\.\\d+|\\d+) ([+−×÷]) (?:\\d+\\.\\d+|\\d+) = (?:\\d+\\.\\d+|\\d+))\\.?”?\\.? (?:Circle Yes or No\\.|Is \\w+ (?:right|correct)\\?)(?: Explain(?: why)?\\.)? \\|(?: (?:True False|Yes No))?(?: [\\d,.]+ [+−×÷] (?:[\\d,.]+ )?= ?(?:[\\d,.]+)?)?$",
+   "params": {
+    "ask": "yesno",
+    "op": [
+     "“?[\\d,./]+ ([+−×÷]) [\\d,./]+ =",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "check_decimal",
+   "grades": "G4 G5",
+   "soft": true,
+   "strands": true,
+   "match": "^(?:[A-Z][a-z]+) (?:says|writes):? “?(?:(?=[^“]*\\d\\.\\d)(?!\\S+ ÷ \\d+\\.\\d)(?:\\d+\\.\\d+|\\d+) ([+−×÷]) (?:\\d+\\.\\d+|\\d+) = (?:\\d+\\.\\d+|\\d+))\\.?”?\\.? Circle True or False\\.(?: Explain(?: why)?\\.)? \\|(?: (?:True False|Yes No))?(?: [\\d,.]+ [+−×÷] (?:[\\d,.]+ )?= ?(?:[\\d,.]+)?)?$",
+   "params": {
+    "op": [
+     "“?[\\d,./]+ ([+−×÷]) [\\d,./]+ =",
+     1,
+     "str"
+    ]
+   }
+  },
+  {
+   "type": "check_fraction",
+   "grades": "G4 G5",
+   "soft": true,
+   "strands": true,
+   "match": "^(?:[A-Z][a-z]+) (?:says|writes):? “?(?:\\d+/\\d+ (?:[+−] \\d+/\\d+|[×÷] \\d+) = \\d+/\\d+)\\.?”?\\.? (?:Circle Yes or No\\.|Is \\w+ (?:right|correct)\\?)(?: Explain(?: why)?\\.)? \\|(?: (?:True False|Yes No))?(?: [\\d,.]+ [+−×÷] (?:[\\d,.]+ )?= ?(?:[\\d,.]+)?)?$",
+   "params": {
+    "ask": "yesno"
+   }
+  },
+  {
+   "type": "check_fraction",
+   "grades": "G4 G5",
+   "soft": true,
+   "strands": true,
+   "match": "^(?:[A-Z][a-z]+) (?:says|writes):? “?(?:\\d+/\\d+ (?:[+−] \\d+/\\d+|[×÷] \\d+) = \\d+/\\d+)\\.?”?\\.? Circle True or False\\.(?: Explain(?: why)?\\.)? \\|(?: (?:True False|Yes No))?(?: [\\d,.]+ [+−×÷] (?:[\\d,.]+ )?= ?(?:[\\d,.]+)?)?$",
+   "params": {}
+  }
+ ]
+}

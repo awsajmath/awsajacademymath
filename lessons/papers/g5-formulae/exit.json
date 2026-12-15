@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Formulae",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Formulae-exit-1",
+   "n": 1,
+   "prompt": "A taxi costs QR 3. Then it costs QR 2 for each km (k). Write a formula for the cost (c).",
+   "kind": "text",
+   "answer_line": "c = ___",
+   "read_aloud": "Say: \"A taxi costs QR 3. Then it costs QR 2 for each km (k). Write a formula for the cost (c).\"",
+   "ccss": "5.OA.A.2, 6.EE.A.2.C",
+   "source_lesson": {
+    "title": "Formulae",
+    "url": "lessons/g5-formulae/",
+    "problem": "Exit 1"
+   },
+   "answer": "2k + 3",
+   "answer_full": "2k + 3",
+   "work": "<p class=\"frame\">c = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we write a formula.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Formulae-exit-2",
+   "n": 2,
+   "prompt": "c = 9h + 3. Find c when h = 5.",
+   "kind": "text",
+   "answer_line": "9 × 5 = ___\nc = ___",
+   "read_aloud": "Say: \"c = 9h + 3. Find c when h = 5.\"",
+   "ccss": "5.OA.A.2, 6.EE.A.2.C",
+   "source_lesson": {
+    "title": "Formulae",
+    "url": "lessons/g5-formulae/",
+    "problem": "Exit 2"
+   },
+   "answer": "45; 48",
+   "answer_full": "45; 48",
+   "work": "<p class=\"frame\">9 × 5 = <span class=\"box\"></span></p><p class=\"frame\">c = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we substitute into a formula.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

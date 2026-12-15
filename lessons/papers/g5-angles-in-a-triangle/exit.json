@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Angles in a triangle",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Angles_in_a_triangle-exit-1",
+   "n": 1,
+   "prompt": "Find x. Write the reason.",
+   "kind": "text",
+   "answer_line": "x = ___ ° because angles in a triangle add to 180°.",
+   "read_aloud": "Say: \"Find x. Write the reason.\" Point to the picture.",
+   "ccss": "4.MD.C.7",
+   "source_lesson": {
+    "title": "Angles in a triangle",
+    "url": "lessons/g5-angles-in-a-triangle/",
+    "problem": "Exit 1"
+   },
+   "answer": "x = 85°",
+   "answer_full": "x = 85°",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 612 339\" width=\"612\" height=\"339\"><line x1=\"26.0\" y1=\"312.9\" x2=\"586.0\" y2=\"312.9\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"586.0\" y1=\"312.9\" x2=\"205.3\" y2=\"26.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"205.3\" y1=\"26.0\" x2=\"26.0\" y2=\"312.9\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><g transform=\"translate(26.0,312.9)\"><path d=\"M52.0,0.0 A52,52 0 0 0 27.6,-44.1\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M518.5,-31.3 A52,52 0 0 0 508.0,-0.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M151.7,-242.8 A52,52 0 0 0 220.8,-255.6\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/></g><text x=\"151.3\" y=\"263.6\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">58°</text><text x=\"378.5\" y=\"263.6\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">37°</text><text x=\"223.6\" y=\"145.2\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">x</text></svg>",
+   "work": "<p class=\"frame\">x = <span class=\"box\"></span> ° because angles in a triangle add to 180°.</p>",
+   "teacher": {
+    "introduce": "In this problem we find x with a reason.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Angles_in_a_triangle-exit-2",
+   "n": 2,
+   "prompt": "Find p.",
+   "kind": "text",
+   "answer_line": "p = ___ °",
+   "read_aloud": "Say: \"Find p.\" Point to the picture.",
+   "ccss": "4.MD.C.7",
+   "source_lesson": {
+    "title": "Angles in a triangle",
+    "url": "lessons/g5-angles-in-a-triangle/",
+    "problem": "Exit 2"
+   },
+   "answer": "p = 53°",
+   "answer_full": "p = 53°",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 412 323\" width=\"412\" height=\"323\"><line x1=\"26.0\" y1=\"297.3\" x2=\"386.0\" y2=\"297.3\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"386.0\" y1=\"297.3\" x2=\"26.0\" y2=\"26.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"26.0\" y1=\"26.0\" x2=\"26.0\" y2=\"297.3\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><g transform=\"translate(26.0,297.3)\"><path d=\"M32.2,0.0 L32.2,-32.2 L0.0,-32.2\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M318.5,-31.3 A52,52 0 0 0 308.0,-0.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M0.0,-219.3 A52,52 0 0 0 41.5,-240.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/></g><text x=\"178.5\" y=\"248.0\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">37°</text><text x=\"75.3\" y=\"145.0\" font-family=\"Andika, sans-serif\" font-size=\"56\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">p</text></svg>",
+   "work": "<p class=\"frame\">p = <span class=\"box\"></span> °</p>",
+   "teacher": {
+    "introduce": "In this problem one angle is a right angle.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

@@ -14,9 +14,9 @@ MC = lambda col: {"k": "multchart", "col": col, "upTo": 12}
 
 
 def D(top, bot, ut, ub, w=None):
-    # the step fits the longest label ("1.00" at size 42 needs about 115), so labels never run together (G5 read, slide 6)
+    # picture fixes (G5): marks to scale. The step fits the longest label ("1.00" at size 42 needs about 115), so labels never run together (G5 read, slide 6)
     longest = max(len(str(x)) for x in list(top) + list(bot) if x is not None)
-    return dnl2(top, bot, ut, ub, step=max(92 if len(top) > 3 else 112, int(longest * .6 * 42) + 14), fs=42, gap=66)
+    return dnl2(top, bot, ut, ub, step=max(92 if len(top) > 3 else 112, int(longest * .6 * 42) + 14), fs=42, gap=66, scale=True)
 
 
 WARM4 = [
@@ -79,13 +79,13 @@ L = dict(
              work=fr("QR {B}"), a="QR 75", multistep=True),
         dict(stars=2, prompt="1 kg of rice costs QR 6. Circle all the true sentences.",
              work=choices(["2 kg cost QR 12", "3 kg cost QR 9", "10 kg cost QR 60", "5 kg cost QR 30"]),
-             a="2 kg cost QR 12 · 10 kg cost QR 60 · 5 kg cost QR 30"),
+             a="2 kg cost QR 12; 10 kg cost QR 60; 5 kg cost QR 30"),
         dict(stars=2, prompt="6 eggs cost QR 4.80. Find the cost of 9 eggs.", svg=D([0, 3, 6, 9], [0, "?", "4.80", "?"], "eggs", "QR"),
              work=fr("QR {B}"), a="QR 7.20", multistep=True),
         dict(stars=3, prompt="5 cakes need 0.5 kg of sugar. Find the sugar for 3 cakes in grams.", svg=D([0, 1, 3, 5], [0, "?", "?", "500"], "cakes", "g"),
              work=fr("{B} g"), a="300 g", multistep=True),
         dict(stars=3, prompt="Shop A: 4 pens for QR 6. Shop B: 6 pens for QR 8.40. Which shop is cheaper for 1 pen? Explain.",
-             work=fr("Shop {B} is cheaper. 1 pen costs QR {B}"), a="Shop B. A: QR 1.50 for 1 pen. B: QR 1.40 for 1 pen.", multistep=True),
+             work=choices(["Shop A", "Shop B"]) + fr("At the cheaper shop, 1 pen costs QR {B}"), a="QR 1.40 at Shop B (QR 8.40 ÷ 6); Shop A: QR 1.50 (QR 6 ÷ 4).", multistep=True),
     ],
     exit=[
         dict(wide=True, prompt="3 juices cost QR 2.40. Find the cost of 5 juices.", work=fr("QR {B}"), a="QR 4.00 (1 juice: QR 0.80)", multistep=True),

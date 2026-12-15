@@ -8,6 +8,8 @@
 //  - the strand (Form A) and rung shapes and the generic format (the warm-up sample) open too
 //  - the assessment strip on a strand page has Slides and Key slides links that open
 //  - no console errors or failed requests; no "test" in the shown text
+//  - S9: on a lesson's PDF (Sheet view) a top-bar problem dot stays on the PDF and focuses its problem (Learn and Extra Practice
+//    open their slides); the Slides switch then opens that problem's own slide
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -177,7 +179,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
   { // the one shared clock (Tim, 4 Dec): lessons/paper/clock.js is the same file as lessons/_kit/clock.js (not on the live site),
     // and every clock in a paper is drawn with it (hour hand blue, minute hand red), on slides and in print, at 4.5 cm or more
     ok(fs.readFileSync(path.join(ROOT, 'lessons/paper/clock.js'), 'utf8') === fs.readFileSync(path.join(ROOT, 'lessons/_kit/clock.js'), 'utf8'), 'clock.js: the paper player copy is the same as lessons/_kit/clock.js');
-    const C = 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/homework-core.json';  // warmups-all G2 paper: two "What time is it?" clocks
+    const C = 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/homework-core.json';  // warmups-all G2 paper: a "What time is it?" clock (one since the Base Ten first re-render, 15 Dec)
     const p = await open(b, C + '&layout=aplus');
     const r = await p.evaluate(() => { const s = [...document.querySelectorAll('#stage section')].find(x => /What time is it\?/.test(x.textContent));
       return s ? { n: s.querySelectorAll('svg.aclock').length, old: s.querySelectorAll('svg:not(.aclock) circle[r="62"]').length, blue: !!s.querySelector('svg.aclock line[stroke="#1565C0"]'), red: !!s.querySelector('svg.aclock line[stroke="#D32F2F"]') } : null; });
@@ -186,7 +188,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
     const ctx = await b.newContext({ viewport: { width: 1000, height: 1200 } }), q = await ctx.newPage();
     await q.goto(BASE + C + '&print=sheet.html'); await q.waitForFunction(() => window.__report, null, { timeout: 10000 }).catch(() => { });
     const w = await q.evaluate(() => [...document.querySelectorAll('.page svg.aclock')].map(x => Math.round(x.getBoundingClientRect().width * 25.4 / 96)));
-    ok(w.length === 2 && w.every(x => x >= 45), `print: clocks at 4.5 cm or more ${JSON.stringify(w)} mm`);
+    ok(w.length >= 1 && w.every(x => x >= 45), `print: clocks at 4.5 cm or more ${JSON.stringify(w)} mm`);
     await ctx.close();
   }
   { // small grids, graphs and charts (Tim, 4 Dec, mockup C, question left): question and boxes left, drawing right at
@@ -234,7 +236,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
   }
   { // the text step (Tim, 4 Dec): a paper that needs 2 pages at full text size fits one with its text a little smaller
     const ctx = await b.newContext({ viewport: { width: 1000, height: 1300 } }), p = await ctx.newPage();
-    await p.goto(BASE + 'lessons/paper/?src=lessons/papers/g1-describe-movement/homework-core.json&print=sheet.html');
+    await p.goto(BASE + 'lessons/paper/?src=lessons/papers/g1-block-diagrams/homework-core.json&print=sheet.html');
     await p.waitForFunction(() => window.__done, null, { timeout: 15000 }).catch(() => { });
     const r = await p.evaluate(() => ({ pages: document.querySelectorAll('.page').length, text: (window.__fit || [{}])[0].text, pt: parseFloat(getComputedStyle(document.querySelector('.pp-pr')).fontSize) * 72 / 96 }));
     ok(r.pages === 1 && r.text < 1 && r.text >= 0.85 && r.pt >= 11, `text step: one page with the text at ${r.text} (${r.pt.toFixed(1)} pt) ${JSON.stringify(r)}`);
@@ -285,7 +287,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
         return { n: s.querySelectorAll('span').length, text: s.textContent, rot: getComputedStyle(s.firstElementChild).transform, last: pg === all[all.length - 1],
           inside: s.getBoundingClientRect().bottom <= pg.querySelector('.pbody').getBoundingClientRect().bottom + 1 }; });
       if (key) ok(r === null, 'homework key: no upside-down strip (the key has the answers in red)');
-      else ok(r && r.n === N && /^matrix\(-1/.test(r.rot) && r.last && r.inside && /9: 9:36/.test(r.text) && /1: 36/.test(r.text),
+      else ok(r && r.n === N && /^matrix\(-1/.test(r.rot) && r.last && r.inside && /11: 9:36/.test(r.text) && /9: 2nd/.test(r.text),
         `homework paper: an upside-down answer strip with all ${N} answers (circle answers as the number to circle), inside the last page ${JSON.stringify(r)}`);
       await ctx.close();
     }
@@ -385,7 +387,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
       ok(r.rep && r.rep.pages === 1 && r.rep.extra === 1 && r.main === 1 && r.last, `${tag}: the paper is one page, then its extra page ${JSON.stringify(r.rep)}`);
       ok(new RegExp('/\\s*' + ms.length + '$').test(r.mainScore.trim()), `${tag}: the main paper's score counts its own ${ms.length} questions (${r.mainScore})`);
       ok(new RegExp('/\\s*' + xs.length + '$').test(r.xScore.trim()), `${tag}: the extra page has its own score out of ${xs.length} (${r.xScore})`);
-      ok(/Page 2: extra \(optional\)/.test(r.xTitle) && /Page 2: extra \(optional\)/.test(r.xFoot) && (!key || /ANSWER KEY/.test(r.xTitle)), `${tag}: labelled "Page 2: extra (optional)" (${r.xTitle} / ${r.xFoot})`);
+      ok(/Page 2: extra \(optional\)/.test(r.xTitle) && r.xFoot === '2' && (!key || /ANSWER KEY/.test(r.xTitle)), `${tag}: labelled "Page 2: extra (optional)", its page number 2 alone in the kid circle (${r.xTitle} / ${r.xFoot})`);
       ok(!r.over, `${tag}: the extra page's questions fit on it`);
       ok(!/extra|optional/i.test(r.mainText), `${tag}: the main paper says nothing about an extra page`);
     }
@@ -411,7 +413,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
     const c0 = await p.evaluate(s => { const c = document.querySelector(s), b = c.querySelector('.pm-b').getBoundingClientRect(), card = c.parentElement.querySelector('.pp-card, .pp-body > *');
       const r = card ? card.getBoundingClientRect() : null; const hit = r && b.left < r.right && b.right > r.left && b.top < r.bottom && b.bottom > r.top && false;
       return { open: c.classList.contains('open'), min: Math.min(b.width, b.height), q: c.dataset.q }; }, sel);
-    ok(!c0.open && c0.min >= 44 && c0.q === 'q-9', `paper slides: question 9's corner button, closed, 44 px or more ${JSON.stringify(c0)}`);
+    ok(!c0.open && c0.min >= 20 && c0.min <= 24 && c0.q === 'q-9', `paper slides: question 9's corner + button, closed, about 22 px (Tim, 10 Dec, S2) ${JSON.stringify(c0)}`);
     await p.click(sel + ' > .pm-b'); await p.waitForTimeout(300);
     if (SHOTS) await p.screenshot({ path: path.join(SHOTS, 'corner-open-paper-slide.png') });
     await p.click(sel + ' [data-pm="steps"]');
@@ -422,8 +424,8 @@ const shown = p => p.evaluate(() => document.body.innerText);
     await p.evaluate(() => window.AwsajPlayer.setMode('sheet'));
     await p.waitForFunction(() => document.querySelectorAll('#sheet .pm').length > 0, null, { timeout: 15000 }).catch(() => { }); await p.waitForTimeout(2500);
     const sh = await p.evaluate(() => { const m = window.AwsajProbMenu.list().filter(x => x.kind === 'sheet' && document.querySelector(`#sheet .pm[data-q="${x.q}"]`));
-      return { n: m.length, steps: m.filter(x => x.items.includes('steps')).length, q9: (m.find(x => x.q === 'q-9') || {}).items, small: [...document.querySelectorAll('#sheet .pm > .pm-b')].filter(b => { const r = b.getBoundingClientRect(); return r.width && Math.min(r.width, r.height) < 44; }).length }; });
-    ok(sh.n >= 14 && sh.steps === sh.n && !sh.small, `paper PDF view: a corner button on every question, with Steps, 44 px or more ${JSON.stringify(sh)}`);
+      return { n: m.length, steps: m.filter(x => x.items.includes('steps')).length, q9: (m.find(x => x.q === 'q-9') || {}).items, small: [...document.querySelectorAll('#sheet .pm > .pm-b')].filter(b => { const r = b.getBoundingClientRect(); return r.width && Math.min(r.width, r.height) < 6; }).length }; });
+    ok(sh.n >= 14 && sh.steps === sh.n && !sh.small, `paper PDF view: a corner pair on every question, with Steps, sized with the page (Tim, 10 Dec, S2) ${JSON.stringify(sh)}`);
     const ss = '#sheet .pm[data-q="q-9"]';
     await p.evaluate(s => document.querySelector(s).scrollIntoView({ block: 'center' }), ss); await p.waitForTimeout(800);
     await p.click(ss + ' > .pm-b'); await p.waitForTimeout(300);
@@ -437,7 +439,53 @@ const shown = p => p.evaluate(() => document.body.innerText);
     await p.context().close();
   }
 
+  // S9 (Tim, 10 Dec): on the PDF (Sheet view), a top-bar problem dot stays on the PDF and focuses its problem; Learn (no
+  // problem on the PDF) and a We Do that is Extra Practice open their slide; the Slides switch opens the problem's own slide
+  {
+    const L = 'S9 top bar on the PDF';
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } });
+    const p = await ctx.newPage(); const errs = [];
+    p.on('pageerror', e => errs.push(String(e)));
+    await p.goto(BASE + 'lessons/g3-6-times-table-and-division-facts/index.html?layout=aplus&bar=simple', { waitUntil: 'load' });
+    await p.waitForFunction(() => window.AwsajAplus && window.AwsajAplus.ready && document.querySelector('#partbar .pb-dot') && document.querySelector('#sbView [data-v="pdf"]'), null, { timeout: 20000 }).catch(() => { });
+    const st = () => p.evaluate(() => { const N = window.AwsajPlayer.nav, q = N.sheetQ(); return { mode: N.mode(), q: q && q.q, slide: N.cur(), sheetView: document.body.classList.contains('ap-v-sheet') }; });
+    const toPdf = async () => { if ((await st()).mode !== 'sheet') { await p.click('#sbView [data-v="pdf"]'); await p.waitForTimeout(1500); } };
+    const badge = i => p.evaluate(i => { const s = window.AwsajPlayer.slides[i]; return s.dataset.sec + ' ' + ((s.querySelector('.badge') || {}).textContent || '').trim(); }, i);
+    // You Do 1 (its own slide, index 12) and You Do 3 (index 14): on the PDF as youdo-0 and youdo-6
+    for (const [dot, q] of [[12, 'youdo-0'], [14, 'youdo-6']]) {
+      await toPdf();
+      await p.click(`#partbar .pb-dot[data-go="${dot}"]`); await p.waitForTimeout(1200);
+      const a = await st();
+      ok(a.mode === 'sheet' && a.sheetView && a.q === q, `${L}: the dot of slide ${dot} stays on the PDF with ${q} in focus ${JSON.stringify(a)}`);
+      ok(await p.evaluate(() => !!document.querySelector('#sheet .sfocus')), `${L}: the problem's focus frame is drawn on the PDF`);
+      ok(await p.evaluate(d => !!document.querySelector(`#partbar .pb-dot.c[data-go="${d}"]`), dot), `${L}: the clicked dot ${dot} is the current dot`);
+      await p.click('#sbView [data-v="slides"]'); await p.waitForTimeout(1200);
+      const s = await st();
+      ok(s.mode === 'slides' && s.slide === dot, `${L}: the Slides switch opens the dot's own slide ${dot} ${JSON.stringify(s)} ${await badge(s.slide)}`);
+    }
+    // the problem in focus with no dot clicked (Next on the PDF): the Slides switch opens its own one-problem slide
+    await toPdf();
+    await p.evaluate(() => { const m = window.AwsajPlayer.sheetMap.find(x => x.q === 'youdo-3'); window.AwsajPlayer.nav.sheet(m); }); await p.waitForTimeout(1000);
+    await p.click('#sbView [data-v="slides"]'); await p.waitForTimeout(1200);
+    const y2 = await st();
+    ok(y2.mode === 'slides' && (await badge(y2.slide)) === 'You Do 2', `${L}: You Do 2 in focus on the PDF, Slides opens the You Do 2 slide ${JSON.stringify(y2)}`);
+    // no problem on the PDF: Learn (index 5) and We Do 4, an Extra Practice problem (index 11), open their slides
+    for (const dot of [5, 11]) {
+      await toPdf();
+      await p.click(`#partbar .pb-dot[data-go="${dot}"]`); await p.waitForTimeout(1200);
+      const a = await st();
+      ok(a.mode === 'slides' && a.slide === dot, `${L}: the dot of slide ${dot} (not on the PDF) opens its slide ${JSON.stringify(a)}`);
+    }
+    // the Warm-up answers slide (index 2): its problems are on the PDF, so it stays there
+    await toPdf();
+    await p.click('#partbar .pb-dot[data-go="2"]'); await p.waitForTimeout(1200);
+    const w = await st();
+    ok(w.mode === 'sheet' && w.q === 'warm-0', `${L}: Warm-up answers stays on the PDF at Warm-up 1 ${JSON.stringify(w)}`);
+    ok(!errs.length, `${L}: no page errors ${JSON.stringify(errs.slice(0, 5))}`);
+    await ctx.close();
+  }
+
   await b.close();
-  console.log(`paper_player_test: ${passes} passed, ${fails} failed`);
+  console.log(`paper_player_test:${passes} passed, ${fails} failed`);
   process.exit(fails ? 1 : 0);
 })();

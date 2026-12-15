@@ -1,0 +1,29 @@
+{
+ "slug": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+ "lines": {
+  "ae07a8147c": "Give the fact: 9 × 9 = 81 is written. Student says 81 ÷ 9.",
+  "5bd4979fbb": "Prerequisite first: 7 is prime (only 1 × 7), 9 is not (3 × 3). Then 21, 23, 27.",
+  "2fbe75a87e": "Prerequisite first: 4,820 rounds to 4,800 and 4,880 rounds to 4,900. Then 4,850.",
+  "55ccf0717f": "Give the first step: 7,003 is shown as 6 thousands, 9 hundreds, 9 tens, 13 ones. Student subtracts.",
+  "d36f74890f": "Give the first step: 5 + 7 = 12 is written. Student does 12 × 2.",
+  "210d63d59f": "Smaller: double 4 first (8). Then double 9.",
+  "e80e30d4eb": "Choice of 2: show only 4 + 5 and 4 × 5. Say sum means add.",
+  "e86a0dcbb8": "Act it out: one card shows 8 + 7. Put out 3 of the same card. Say 3 of them.",
+  "fc0357659a": "Give the first step: (8 + 7) is written. Student writes × 2 outside.",
+  "6862505317": "Act it out: one card shows 18,932 + 921. Put out 3 of the same card. Ask, how many of them?",
+  "5019454c13": "Give the first step: (10 − 3) is written. Student writes × 4 outside.",
+  "73f8ee00ee": "Give the first step: (6 + 9) is written. Student writes ÷ 3 outside.",
+  "74257a332c": "Point: cover the 5 × and read only (12 − 4). Then uncover. Choice of A or B.",
+  "96edc13a00": "Act it out: fold a strip labeled 562 + 438 in half. Ask, is one part larger or smaller?",
+  "d117a223fa": "Give the first step: (4 + 5) is written. Student writes × 3 outside.",
+  "382644e2fa": "Give the first step: (9 − 2) is written. Student writes × 6 outside.",
+  "adb807b22a": "Choice of 2: show only B and one wrong expression. Say sum means add, double means × 2.",
+  "49d474b56a": "Say it first: read (15 − 6) aloud as subtract 6 from 15. Then read × 2.",
+  "4d49286fb2": "Point: touch each bar of 2,345 + 678 and count them.",
+  "dd238330f5": "Give the first step: (12 + 8) is written. Student writes ÷ 4 outside, then works it out.",
+  "4eee64dc72": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "45a61ccd74": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "68e2ae80ce": "Point: cover the inside of both. Ask, which is more, 7 of them or 5 of them?",
+  "cb79768efc": "Pair it: 3 × (10) and (10) + 3. Ask, which one is 3 of them?"
+ }
+}

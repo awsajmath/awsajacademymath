@@ -1,0 +1,45 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add two 2-digit numbers (not across a 10)",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Add_two_2digit_not_across_10-exit-1",
+   "n": 1,
+   "prompt": "Work out 43 + 25. Add the ones, then the tens.",
+   "kind": "number",
+   "answer_line": "43 + 25 = ___",
+   "read_aloud": "Say: \"Work out 43 + 25. Add the ones, then the tens.\"",
+   "ccss": "1.NBT.C.4",
+   "source_lesson": {
+    "title": "Add two 2-digit numbers (not across a 10)",
+    "url": "lessons/g1-add-two-2-digit-numbers-not-across-a-10/",
+    "problem": "Exit 1"
+   },
+   "answer": "8 ones · 6 tens · 43 + 25 = 68",
+   "answer_full": "8 ones · 6 tens · 43 + 25 = 68",
+   "work": "<p class=\"frame\">43 + 25 = <span class=\"box\"></span></p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we add 43 and 25: the ones, then the tens.",
+    "ell": "Say it first: “3 ones + 5 ones = ___ ones. 4 tens + 2 tens = ___ tens.”",
+    "tier2": "Base 10 and a Tens / Ones chart on the table: build 43 and 25, then push the ones together, then the tens."
+   }
+  }
+ ]
+}

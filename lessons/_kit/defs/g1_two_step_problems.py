@@ -168,7 +168,7 @@ attach(L, {
         N("In this problem we find a missing part.", "50 − 20 − 20 = 10.", ["1. 20 + 20 = 40.", "2. 50 − 40 = 10.", "3. QR 10."], "Frame: “The missing part is QR 10.”",
           "Lay 5 QR 10 notes, cover 4.", "Writing QR 30 (one 20 only). Response: “There are 2 parts of QR 20.”", tell="“Use both parts.”", tools=[BM(50, [20, 20, None])]),
         N("In this problem Sara gets money, then spends.", "Step 1: 20 + 5 = 25. Step 2: 25 − 10 = 15.", ["1. 20 + 5 = 25.", "2. Ring 25.", "3. 25 − 10 = 15."],
-          "Frame: “First ___. Then ___.”", "Use play notes.", "Writing QR 35 (adds all). Response: “Sara spends: take away.”",
+          "Frame: “First ___. Then ___.”", "Use play notes.", "Writing QR 35 (adds all). Response: “Take away: Sara spends some.”",
           tell="“Step 1: add. Step 2: take away.”", tools=[BM(25, [20, 5]), BM(25, [10, None])]),
         N("In this problem Omar gets change.", "Step 1: 6 + 3 = 9. Step 2: 10 − 9 = 1.", ["1. 6 + 3 = 9.", "2. 10 − 9 = 1.", "3. QR 1."], "Frame: “The change is QR 1.”",
           "Count on from 9 to 10.", "Writing QR 9. Response: “QR 9 is the cost. What is the change?”", tell="“Total first. Then change.”", tools=[CO((10,)), BM(10, [9, None])]),
@@ -236,7 +236,7 @@ _add("wedo", [
 ])
 _add("youdo", [
     _s(["Lay 5 QR 10 notes.", "Cover 2 notes for each QR 20 part.", "1 note is left: QR 10."], ["Draw a bar of 50: 20, 20, ?."], "“The 3 parts make 50.”", [BM(50, [20, 20, None]), CO((10, 10, 10, 10, 10))]),
-    _two(["Give Sara QR 20, then QR 5: QR 25. Ring it.", "Take QR 10 away.", "QR 15 left."], ["Step 1 bar: 20 and 5. Step 2 bar: 25 whole, 10 and ?."], "“Sara gets money: add. Sara spends: take away.”", [BM(25, [20, 5]), BM(25, [10, None])]),
+    _two(["Give Sara QR 20, then QR 5: QR 25. Ring it.", "Take QR 10 away.", "QR 15 left."], ["Step 1 bar: 20 and 5. Step 2 bar: 25 whole, 10 and ?."], "“Sara gets money: add. Take away: Sara spends some.”", [BM(25, [20, 5]), BM(25, [10, None])]),
     _two(["Put out the ball QR 6 and the kite QR 3: QR 9.", "Pay with a QR 10 note.", "Count on from 9 to 10: QR 1 change."], ["Draw a number line 0 to 10.", "Mark 9. The gap to 10 is 1."], "“Total first. The change is the gap to 10.”", [CO((10,)), BM(10, [9, None])]),
     _s(["Build 47 and 26 with base 10.", "Join the ones: 13. Exchange 10 ones for 1 ten.", "Count: 7 tens and 3 ones, 73."], ["Draw sticks and dots for both.", "Ring 10 dots: a new ten."], "“10 ones make 1 ten, so we exchange.”", [{"k": "column", "op": "+", "a": 47, "b": 26}, {"k": "bundles", "tens": 6, "ones": 13}]),
     _two(["Put out 80 dh in 10 dh coins.", "Pay 25 dh, then 30 dh.", "Count what is left: 25 dh."], ["Draw a bar of 80: 25, 30, ?."], "“Spend 2 times, then see what is left.”", [CO((), (10, 10, 10, 10, 10, 10, 10, 10)), BM(80, [25, 30, None], "dh")]),
@@ -317,3 +317,33 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='8 + 5 = ___, 20 − ___ = ___', correct_when='Says 13 and 7 (or holds up the cards): QR 13; QR 7', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 13, 'parts': [8, 5], 'unit': 'QR'}),
     ],
 })
+
+# ---------- L3 word problems (Tim, 11 Dec): Read, Circle, Draw, Write, Solve, the same routine as G2; G1 reads as a
+# class echo (the teacher reads a short chunk, the class says it back); one bar per step ----------
+import defs._wordprob as WP  # noqa: E402
+_g = "g1"
+WP.rcdws(L, {}, {
+    ("ido", 0): dict(steps=WP.two(_g, "15, 12 and 17", "Put together", "15 + 12 = 27", "Take away", "27 − 17 = 10", "Point to 27 in both bars.")),
+    ("ido", 1): dict(steps=WP.R(_g, "36, 25 and QR 1", "Draw a Put together bar.", "Step 1: 36 + 25 = 61.", "QR 1 is 100 dh.",
+                                "Draw a Take away bar.", "Step 2: 100 − 61 = 39.", "Why? Point to the 61 spent.")),
+    ("wedo", 0): dict(steps=WP.two(_g, "2 notes of QR 10 and 12", "Put together", "10 + 10 = 20", "Take away", "20 − 12 = 8", "Point to QR 20 in both bars.")),
+    ("wedo", 1): dict(steps=WP.R(_g, "45, 30 and QR 1", "Draw a Put together bar.", "Step 1: 45 + 30 = 75.", "Draw a Take away bar.",
+                                 "Step 2: 100 − 75 = 25.", "False: 75 dh is the cost.", "Why? Point to the change.")),
+    ("wedo", 2): dict(steps=WP.R(_g, "25, 32 and 19", "Draw a Put together bar.", "Step 1: 25 + 32 = 57.", "Step 2: 57 + 19 = 76.",
+                                 "Why? Point to the whole.")),
+    ("wedo", 3): dict(steps=WP.R(_g, "64 and 28", "Draw a Take away bar.", "Write 64 − 28 = ?", "Subtract in columns: 64 − 28 = 36.",
+                                 "Check: 36 + 28 = 64.", "Why? Point to the part left.")),
+    ("youdo", 1): dict(steps=WP.two(_g, "20, 5 and 10", "Put together", "20 + 5 = 25", "Take away", "25 − 10 = 15", "Point to 25 in both bars.")),
+    ("youdo", 2): dict(steps=WP.two(_g, "6, 3 and QR 10", "Put together", "6 + 3 = 9", "Take away", "10 − 9 = 1", "Point to the 9 spent.")),
+    ("youdo", 3): dict(steps=WP.R(_g, "47 and 26", "Draw a Put together bar.", "Write 47 + 26 = ?", "Add in columns: 47 + 26 = 73.",
+                                  "Check: 73 − 26 = 47.", "Why? Point to the whole.")),
+    ("youdo", 4): dict(steps=WP.two(_g, "80, 25 and 30", "Put together", "25 + 30 = 55", "Take away", "80 − 55 = 25", "Point to the 55 spent.")),
+    ("youdo", 5): dict(steps=WP.two(_g, "83, 22 and 37", "Take away", "83 − 22 = 61", "Take away", "61 − 37 = 24", "Point to 61 in both bars.")),
+    ("youdo", 6): dict(steps=WP.R(_g, "20, 9 and 7", "Draw a Put together bar.", "Step 1: 9 + 7 = 16.", "Draw a Take away bar.",
+                                  "Step 2: 20 − 16 = 4.", "Ben is wrong: QR 16 is the cost.", "Why? Point to the change.")),
+    ("youdo", 7): dict(steps=WP.two(_g, "6, 12 and 9", "Put together", "6 + 12 = 18", "Compare", "18 − 9 = 9", "Point to the gap.")),
+    ("exit", 0): dict(steps=WP.two(_g, "30, 15 and 20", "Put together", "30 + 15 = 45", "Take away", "45 − 20 = 25", "Point to 45 in both bars.")),
+    ("exit", 1): dict(steps=WP.two(_g, "8, 5 and QR 20", "Put together", "8 + 5 = 13", "Take away", "20 − 13 = 7", "Point to the 13 spent.")),
+})
+WP.learn(L, _g, "Read, Circle, Draw, Write, Solve.<br>Step 1: find the hidden number.<br>Step 2: use that answer.")
+WP.vpics(L)

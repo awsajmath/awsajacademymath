@@ -110,3 +110,56 @@
 /* when to give the assessments (lessons/tests/assess.js), at the top of the ladder */
 .pwl .pw-when{border:1px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink);padding:12px 14px;margin:0 0 12px}
 .pwl .pw-when h2{display:flex;align-items:center;gap:8px;font-size:20px;margin:0 0 6px}.pwl .pw-when p{margin:4px 0;font-size:15.5px}
+/* the at-a-glance pop-ups (pathway.js glancePop): the rung assessments in the ladder's green, as on the grade cards */
+.gl-pop.pwl{--as-t:var(--pwl-green);--as-t-bg:var(--pwl-green-bg)}
+.gl-pop.pwl .as-unit .as-when{color:var(--pwl-green-ink)}
+.gl-pop.pwl .as-unit .as-b.as-key,.gl-pop.pwl .as-unit .as-b.as-sl{color:var(--pwl-green-ink) !important}
+/* ---- the rebuilt assessments on a strand (Tim, 13 Dec, v4: handoff/mockups/decisions/5a-pathway-progress-before-after-v4.png;
+   assess-wiring 6 and 7). The bars: Before | lessons with a weekly quiz box (black circled Q) after each review day's lessons |
+   After A | After B (dashed, "if needed"). Given = a green check badge on an end, a filled box for a quiz (never colour alone). */
+.pwl-map .gb-as.k-pre,.pwl-map .gb-as.k-post,.pwl-map .gb-as.k-postb{position:relative;flex-direction:column;gap:0;width:auto;min-width:62px;padding:0 10px;background:#fff;box-shadow:0 0 0 2px #1A1614}
+.pwl-map .gb-as.k-pre{border-radius:14px 0 0 14px}
+.pwl-map .gb-as.k-post{border-radius:0 14px 14px 0;box-shadow:0 0 0 2px #B3261E;color:#8C1D17;white-space:normal;width:64px;text-align:center}
+.pwl-map .gb-as.k-post::before{display:none}
+.pwl-map .gb-as.k-postb{margin-left:10px;border-radius:10px;box-shadow:none;outline:2px dashed #B3261E;outline-offset:-2px;color:#8C1D17;font-size:13.5px}
+.pwl-map .gb-as small{display:block;font-size:11.5px;font-weight:600}
+.pwl-map .gb-as.k-strand{border-color:#6B4FBB;background:#F1EDFB;flex-direction:column;align-items:flex-start;gap:0}
+.pwl-map .gb-as.given{background:#fff;color:#1A1614}
+.pwl-map .gb-as.k-post.given,.pwl-map .gb-as.k-postb.given{color:#8C1D17}
+.pwl-map .gb-as.k-strand.given{background:#F1EDFB}
+.pwl-map .gb-as.given::after{content:"✓";position:absolute;top:-9px;right:-9px;width:22px;height:22px;border-radius:50%;background:#2E7D52;color:#fff;font-size:13px;font-weight:800;line-height:22px;text-align:center;box-shadow:0 0 0 2px #fff}
+.gb-qb{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#1A1614;color:#fff;font-style:normal;font-size:13px;font-weight:800;line-height:1;vertical-align:middle}
+.pwl-map .gb-c.gb-qz{padding:0;display:inline-grid;place-items:center}
+.pwl-map .gb-sw.qz{display:inline-grid;place-items:center;width:30px;height:30px;background:#fff;border:2px solid var(--sd)}
+.pwl-map .gb-sw.qz.done{background:var(--sf)}
+.pwl-map .gb-sw.qz .gb-qb{width:18px;height:18px;font-size:11px}
+.pwl-map .gb-sw.pr{background:#fff;border:2px solid #1A1614}
+.pwl-map .gb-sw.po{background:#fff;border:2px solid #B3261E}.pwl-map .gb-sw.po::after{display:none}
+.pwl-map .gb-sw.pb{background:#fff;border:2px dashed #B3261E}
+.pwl-map .gb-sw.sa{background:#F1EDFB;border:2px solid #6B4FBB}
+.pwl-map .gb-sw.ok{width:22px;height:22px;border-radius:50%;background:#2E7D52}
+.pwl-map .gb-sw.ok::after{content:"✓";position:absolute;inset:0;color:#fff;font-size:13px;font-weight:800;line-height:22px;text-align:center}
+.pwl-map .pwg-rung small[data-gb-given]:empty{display:none}
+/* the rung card: Part 1 and Part 2 (two step checks), the review day quizzes, the exit bar, After B */
+.pwl-part{margin:12px 0 6px;font-size:16.5px;font-weight:800;color:var(--ink)}
+.pwl .ll-ub .as-strip.pwl-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.pwl-3 .as-btns{gap:6px}
+@media (max-width:900px){.pwl .ll-ub .as-strip.pwl-3{grid-template-columns:1fr}}
+.as-step.pwl-b{border-left-style:dashed}
+.as-step.as-quiz .as-when{color:var(--as-t)}
+.pwl-qw .as-q{min-height:44px}
+.pwl-review{margin-top:8px}
+.pwl-review .n{margin:6px 0 0;font-size:14px;color:var(--ink-2)}
+.pwl-exit{margin:8px 0 0;padding:10px 14px;border-left:6px solid var(--as-r,#B3261E);background:var(--paper);font-size:16px;color:var(--ink)}
+.pwl-exit b{color:#B3261E}
+.pwl-afterb{margin-top:8px;padding:10px 12px 12px;border-left:6px dashed var(--as-r,#B3261E);background:var(--as-r-bg,#FBE9E7)}
+.pwl-afterb .k{font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#B3261E}
+.pwl-slim .as-what{margin:0}
+.gl-ccss{margin:0 0 8px;font-size:14px;color:var(--ink-2)}
+.gl-ccss b{font-family:"JetBrains Mono","DejaVu Sans Mono",ui-monospace,monospace;font-size:13.5px;color:var(--ink);letter-spacing:-.02em}
+.gl-ccss:empty{display:none}
+.gb-mark .gb-lab{margin:0 0 6px;font-size:14.5px;font-weight:800}
+.pwl-map .gb-as small{flex:none}
+.pwl-map .pwg-rung{flex-direction:column;align-items:flex-start;justify-content:center;gap:2px}
+.pwl-map .pwg-rung small{white-space:nowrap}
+.pwl-qw .as-b.as-q{background:var(--paper) !important;color:var(--as-t) !important;box-shadow:inset 0 0 0 2px var(--as-t)}

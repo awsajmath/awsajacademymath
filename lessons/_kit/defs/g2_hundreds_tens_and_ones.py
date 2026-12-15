@@ -291,8 +291,8 @@ close_gaps(L, {
     dict(intro="In this box we count the money.", steps=["25.", "35, 45.", "46, 47."], point="Count the biggest coins first, then count on.",
          ell="Frame: “There are ___ dirhams.”", tier2="Use play coins.", watch="Writing 5. Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 10, 10, 1, 1]}],
          support=S(["Use play coins. Count on: 25, 35, 45, 46, 47."], ["Write the total under each coin."], "“Count the value.”", [{"k": "coins", "coins": [25, 10, 10, 1, 1]}])),
-    dict(intro="In this box we solve a story: Ali gets more cards.", steps=["Gets more means add.", "38 + 24: ones 8 + 4 = 12, exchange.", "Tens: 3 + 2 + 1 = 6. 62."], point="More cards: the total gets bigger, so add.",
-         ell="Frame: “Ali has ___ cards now.”", tier2="Act it out with cubes.", watch="Writing 14 (subtracts) or 52. Response: “Gets more: add. Add the exchanged ten.”", tools=[BAR_PW("?", [38, 24], "cards"), COL("+", 38, 24)],
+    dict(intro="In this box we solve a story: Ali gets more cards.", steps=["Put together: add.", "38 + 24: ones 8 + 4 = 12, exchange.", "Tens: 3 + 2 + 1 = 6. 62."], point="More cards: the total gets bigger, so add.",
+         ell="Frame: “Ali has ___ cards now.”", tier2="Act it out with cubes.", watch="Writing 14 (subtracts) or 52. Response: “Put together: add. Add the exchanged ten.”", tools=[BAR_PW("?", [38, 24], "cards"), COL("+", 38, 24)],
          support=S(["Build 38 and 24 with base 10. Swap 10 cubes for a rod: 62."], ["Draw a bar: 38 and 24, ? on top."], "“The parts make the whole.”", [BAR_PW("?", [38, 24], "cards"), BUN(62)])),
 ])
 

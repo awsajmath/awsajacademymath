@@ -50,6 +50,16 @@
     var tight = Math.min(top, w / ems(0.6, 0.5));
     if (tight > fs * 1.15) { pad = 0.6; gap = 0.5; fs = tight; }
     fs = Math.max(13, fs);
+    var ch = p.choices;
+    if (ch.pre != null || ch.post != null) {
+      // circle a word in a printed sentence: the words around the items sit on the same line ("The melon is heavier / lighter than the apple.")
+      var len = (ch.pre || '').length + (ch.post || '').length + it.join(' / ').length + 4;
+      var sfs = Math.max(13, Math.min(cm * 37.8 * 0.62, w / (len * 0.55)));
+      return '<div class="rg-circ' + (tap && !key ? ' tap' : '') + '" role="group" aria-label="Circle one" style="font-size:' + sfs.toFixed(1) + 'px;--cg:.35em;flex-wrap:wrap;font-weight:400">' +
+        (ch.pre ? '<span>' + esc(ch.pre) + '</span>' : '') + it.map(function (x, i) {
+          return (i ? '<span>/</span>' : '') + '<span class="rg-ci' + (key && i === ch.right ? ' key' : '') + '"' + (tap && !key ? ' tabindex="0" role="button" aria-pressed="false"' : '') +
+            ' style="padding:.15em .3em;font-weight:700">' + esc(x) + LOOP + '</span>'; }).join('') + (ch.post ? '<span>' + esc(ch.post) + '</span>' : '') + '</div>';
+    }
     return '<div class="rg-circ' + (tap && !key ? ' tap' : '') + '" role="group" aria-label="Circle one" style="font-size:' + fs.toFixed(1) + 'px;--cg:' + gap + 'em">' +
       it.map(function (x, i) {
         return '<span class="rg-ci' + (key && i === p.choices.right ? ' key' : '') + '"' + (tap && !key ? ' tabindex="0" role="button" aria-pressed="false"' : '') +
@@ -101,9 +111,55 @@
       '<div class="rg-pic rg-focus" style="--fs:1.6"><div class="rg-frame rg-tf' + (tap ? ' rg-tftap' : '') + '" role="group" aria-label="Circle one on each line">' + cells + '</div></div>' +
       (key && p.key.mistake ? '<div class="rg-keynote">Key: ' + esc(p.key.mistake) + '</div>' : '');
   }
+  /* ================================================================ the word-problem bank (lessons/regen/types/wp.js; L1, Tim 11 Dec)
+     Read, Circle, Draw, Write, Solve at EVERY level: easy, medium, hard and the edge tiers (Tim, 11 Dec: "we want to follow
+     the same Read, Circle, Write, Draw (using bar models) and Solve"; no fade). Laid out for students with room to work:
+     Read and Circle side by side, then Draw with a clear bar area, then Write and Solve side by side. The vocabulary line ("How many more: find the difference.") shows
+     on screen and in the key, never on the printed student page. The key circles the numbers and the unit in red, fills
+     the bar, the number sentence and the answer, and names the common mistake. K: the teacher reads aloud; the objects
+     are the picture. */
+  function wpStory(p, key) {
+    var w = p.meta.wp, t = esc((p.story ? p.story + ' ' : '') + p.prompt);
+    if (!key) return t;
+    var done = {};
+    w.known.forEach(function (n) {                   // circle each number once, where the story gives it
+      if (done[n]) return; done[n] = 1;
+      t = t.replace(new RegExp('(^|[^\\d,.])(' + n.replace(/[.,]/g, '\\$&') + ')(?![\\d,]|\\.\\d)'), '$1<span class="rg-wp-c">$2</span>');
+    });
+    var u = esc(w.unit), i = t.lastIndexOf(u);       // and the unit in the question
+    return i >= 0 ? t.slice(0, i) + '<span class="rg-wp-c">' + u + '</span>' + t.slice(i + u.length) : t;
+  }
+  function wpHTML(p, opts) {
+    var w = p.meta.wp, key = !!opts.key, paper = !!opts.paper, K = w.grade === 'K', pics = K || !!w.pics;
+    var row = function (tag, body, cls) { return '<div class="rg-wp-row rg-wp-' + cls + '"><span class="rg-wp-tag">' + tag + '</span>' + body + '</div>'; };
+    var blankEq = '<span class="rg-wp-eq"><span class="rg-wp-ln"></span><span class="rg-wp-op"></span><span class="rg-wp-ln"></span><span>=</span><span class="rg-wp-ln"></span></span>';
+    var eq = key ? '<span class="rg-wp-eq rg-wp-key">' + esc(w.eq) + '</span>' : blankEq;
+    var cm = p.boxSize * (opts.scale || 1) * (paper ? 0.95 : 1);
+    var ans = '<span class="rg-ans rg-wp-ans">' + p.boxes.map(function (b, i) { return boxHTML(b, p.answerParts[i], cm, key); }).join('') + '<span class="rg-wp-unit">' + esc(w.unit) + '</span></span>';
+    // the Draw space: on screen the bar with its numbers and ?; on the student page an outline (easy) or an empty box
+    // (medium and hard); the key fills it. K and the Grade 1 style edge tier: the objects everywhere.
+    var pic = pics ? p.picture : key ? w.pictureKey : !paper ? p.picture : w.band === 0 && !/^g6/.test(w.edge || '') ? w.pictureBlank : '';
+    var read = K ? 'Teacher reads it two times. Class says it back.' : w.grade === 'G1' ? 'Read it two times. Class echo.' : 'Read it two times.';
+    var draw = w.draw || (K ? 'Show it with counters.' : 'Draw ' + (/^[AEIOU]/.test(w.schema) ? 'an ' : 'a ') + w.schema + ' bar.');
+    // a long answer (Grade 6: 6 digits and more) gets Write and Solve on rows of their own, so the boxes and the unit fit
+    var long = String(p.answer).replace(/[^0-9]/g, '').length >= (paper ? 6 : 5);
+    var h = '<div class="rg-wp' + (long ? ' rg-wp-long' : '') + (K ? ' rg-wp-k' : '') + (pics ? ' rg-wp-pics' : '') + (paper ? ' rg-wp-paper' : '') + '">' +
+      '<div class="rg-wp-head">' + (opts.number != null ? '<span class="rg-n rg-wp-n">' + opts.number + '</span>' : '') +
+      '<div class="rg-wp-story">' + (K ? '<span class="rg-wp-ra">Teacher reads aloud.</span> ' : '') + wpStory(p, key) + '</div></div>' +
+      (!paper || key ? '<div class="rg-wp-vocab">' + esc(w.vocab) + '</div>' : '');
+    h += '<div class="rg-wp-grid">' +
+      row('Read', '<span class="rg-wp-do">' + read + '</span><span class="rg-wp-tick"></span><span class="rg-wp-tick"></span>', 'read') +
+      row('Circle', '<span class="rg-wp-do">Circle the numbers and the unit.</span>', 'circle') +
+      '<div class="rg-wp-draw"><div class="rg-wp-drawl"><span class="rg-wp-tag">Draw</span><span class="rg-wp-do">' + esc(draw) + '</span></div>' +
+      '<div class="rg-wp-bar' + (pic ? '' : ' rg-wp-empty') + '">' + pic + '</div></div>' +
+      row('Write', eq, 'write') + row('Solve', ans, 'solve') + '</div>';
+    if (key) h += '<div class="rg-keynote">' + (p.key.mistake ? 'Common mistake: ' + esc(p.key.mistake) + ' ' : '') + esc(w.why) + '</div>';
+    return h + '</div>';
+  }
   function problemHTML(p, opts) {
+    if (p.meta && p.meta.wp) return wpHTML(p, opts || {});
     if (p.choices && p.choices.style === 'rows') return rowsHTML(p, opts || {});
-    if (STRAND[p.type]) return S.problemHTML(p, opts);
+    if (STRAND[p.type] && !(p.choices && p.choices.style === 'circle')) return S.problemHTML(p, opts);  // a boxed type's circle form draws the circle way
     opts = opts || {};
     var cm = opts.scale || 1;
     // with no picture, the numbers are the focus: big and centered (DESIGN_RULES 3)
@@ -161,7 +217,8 @@
           var h = line.split('[]').length - 1;
           var sub = Object.assign({}, p, { frame: line, boxes: p.boxes.slice(k, k + h), answerParts: p.answerParts.slice(k, k + h), answer: '', meta: Object.assign({}, p.meta, { format: 'number' }) });
           k += h;
-          return '<div class="rg-fl">' + frameS(sub, key, cm, avail) + '</div>';
+          // a line with no box (the sum above its answer line: "QR 3 and 60 dh + QR 3 and 10 dh =") keeps the frame's size
+          return '<div class="rg-fl">' + (h ? frameS(sub, key, cm, avail) : '<div class="rg-frame">' + textHTML(line) + '</div>') + '</div>';
         }).join('') + '</div>';
       }
       var holes = p.frame.split('[]').length - 1, bits;
@@ -184,6 +241,14 @@
       }
       return '<div class="rg-frame' + (p.frame.length > 28 ? ' rg-words' : '') + '">' + textHTML(p.frame) + '</div>';
     }
+    // a writing line (the Harder rung of the answer-style ladder: p.line.accept = every right way to write it); the key
+    // writes the usual way on the line and lists the other right ways under it
+    function lineHTML(p, key, cm) {
+      var a = p.line.accept, fs = (p.boxSize * cm * 22).toFixed(1);
+      return '<div class="rg-ans rg-wline" style="display:block;width:100%;max-width:14em;margin:.5em auto 0;font-size:' + fs + 'px">' +
+        '<div style="border-bottom:2px solid #1f2d3d;min-height:1.5em;text-align:center;line-height:1.5em' + (key ? ';color:#c62828;font-weight:700' : '') + '">' + (key ? esc(a[0]) : '&nbsp;') + '</div>' +
+        (key && a.length > 1 ? '<div class="rg-keynote" style="font-size:.6em;text-align:center;white-space:normal">Also right: ' + a.slice(1).map(esc).join(' · ') + '</div>' : '') + '</div>';
+    }
     function inFrameS(p) { var h = p.frame ? p.frame.split('[]').length - 1 : 0; return h === 1 || (h > 1 && h === p.boxes.length); }
     function problemS(p, opts) {
       opts = opts || {};
@@ -200,7 +265,12 @@
         // several lines of facts with a picture (a fact family and its part-whole model): lines left, picture right, both big
         (side ? '<div class="rg-side">' + fr + '<div class="rg-pic">' + p.picture + '</div></div>' : (big ? '' : fr) +
         (p.picture ? '<div class="rg-pic">' + p.picture + '</div>' : '<div class="rg-pic rg-focus" style="--fs:1.6">' + fr + (p.focus ? '<div class="rg-frame">' + textHTML(p.focus) + '</div>' : '') + '</div>')) +
-        (inFrameS(p) || slotted ? '' : '<div class="rg-ans">' + answerS(p, opts.key, cm, null) + '</div>') +
+        // a drawing (meta.check 'teacher': draw the hands): no boxes; the key draws the right clock and the teacher checks
+        // circle the picture (choices.style 'picture', strands/compare.js): the things drawn are the choices; no answer
+        // row; the key's picture (meta.keyPicture) loops the right one in red
+        (p.meta && p.meta.check === 'teacher' ? (opts.key ? '<div class="rg-keynote">' + esc(p.meta.checkNote || 'Teacher check: the drawing matches this clock.') + '</div>' : '') :
+          p.choices && p.choices.style === 'picture' ? '' : p.choices ? '<div class="rg-ans rg-list">' + choicesHTML(p, opts.key, p.boxSize * cm / 1.2) + '</div>' : p.line ? lineHTML(p, opts.key, cm) :
+          inFrameS(p) || slotted ? '' : '<div class="rg-ans">' + answerS(p, opts.key, cm, null) + '</div>') +
         (opts.key && p.key.mistake ? '<div class="rg-keynote">Common mistake: ' + esc(p.key.mistake) + '</div>' : '') + '</div>';
     }
     return { problemHTML: problemS };
@@ -212,7 +282,27 @@
   // (Tim, 6 Dec), 3 problems to a page in one column
   var WIDE = 330, WIDE_PER = 3;
   function picWidth(p) { var m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(String((p && p.picture) || '')); return m ? +m[1] : 0; }
+  // word problems (meta.wp): one column, 3 to a page, every problem with all its rows and room to write (Tim, 11 Dec)
+  var WP_PER = 3;
+  function wpSheets(ps) {
+    var out = [];
+    for (var i = 0; i < ps.length; i += WP_PER) out.push(ps.slice(i, i + WP_PER));
+    return out;
+  }
   function pageHTML(pg, meta, key) {
+    if (pg.problems[0] && pg.problems[0].meta && pg.problems[0].meta.wp) {
+      var ws = wpSheets(pg.problems);
+      return ws.map(function (ps, si) {
+        var of = ws.length > 1 ? ' · page ' + (si + 1) + ' of ' + ws.length : '';
+        return '<div class="rg-pagewrap"><div class="rg-page rg-wpp">' +
+          '<div class="rg-top">Name:<span class="rg-l"></span>Date:<span class="rg-d"></span></div>' +
+          (key ? '<span class="rg-keytag">Key</span>' : '') + '<span class="rg-lvl">' + esc(pg.level === 'mixed' ? 'Mixed' : pg.level === 'ladder' ? (meta.level || 'Level') : LEVEL_NAME[pg.level]) + '</span>' +
+          '<h2>' + esc(meta.heading || 'Practice page') + '</h2><div class="rg-sub">' + esc(meta.title) + (meta.sub ? ' · ' + esc(meta.sub) : '') + ' · ' + pg.count + ' problems, easy to hard' + esc(of) + '</div>' +
+          '<div class="rg-rule"></div><div class="rg-grid" style="grid-template-columns:1fr;grid-template-rows:repeat(' + WP_PER + ',minmax(0,1fr))">' +   // a short last page keeps the same cell size
+          ps.map(function (p) { return '<div class="rg-wpc"><span class="rg-stars">' + '★'.repeat(p.stars) + '</span>' + wpHTML(p, { key: key, paper: true, scale: 0.85, number: p.number }) + '</div>'; }).join('') +
+          '</div><div class="rg-foot"><span>' + esc(meta.grade || '') + ' · ' + esc(meta.heading || 'Practice page') + (key ? ' · Key' : '') + esc(of) + ' · version ' + esc(pg.code) + '</span><span>Awsaj Academy</span></div></div></div>';
+      }).join('');
+    }
     var wide = pg.problems.some(function (p) { return picWidth(p) > WIDE; });
     var per = wide ? WIDE_PER : pg.count, sheets = [];
     for (var i = 0; i < pg.problems.length; i += per) sheets.push(pg.problems.slice(i, i + per));
@@ -296,6 +386,14 @@
     for (var i = 0; box.scrollHeight > box.clientHeight + 1 && z > minZ && i < 16; i++) { z *= 0.92; setAll(box, z); }
     return z;
   }
+  // a word-problem cell (pageHTML, meta.wp): the whole problem shrinks together until it fits its share of the page
+  function fitWP(root) {
+    root.querySelectorAll('.rg-wpc').forEach(function (c) {
+      var w = c.querySelector('.rg-wp'); if (!w) return;
+      w.style.zoom = ''; var z = 1;
+      for (var i = 0; c.scrollHeight > c.clientHeight + 1 && i < 12; i++) { z *= 0.95; w.style.zoom = z.toFixed(3); }
+    });
+  }
   function fitBodies(root) {
     root.querySelectorAll('.rgv .rg-body').forEach(function (b) {
       kidsOf(b, []).forEach(function (k) { if (!k.matches('.rg-frame, .rg-ans')) k.style.zoom = ''; });
@@ -313,6 +411,6 @@
   window.AwsajRegenView = {
     problemHTML: problemHTML, pageHTML: pageHTML,
     strand: function (t, on) { if (on !== undefined) STRAND[t] = !!on; return !!STRAND[t]; },
-    fit: function (root) { root = root || document; fitPictures(root); fitLines(root); fitCells(root); fitBodies(root); }
+    fit: function (root) { root = root || document; fitPictures(root); fitLines(root); fitCells(root); fitWP(root); fitBodies(root); }
   };
 })();

@@ -44,9 +44,9 @@ L = dict(
         dict(wide=True, prompt="Share 3 pizzas between 4 children. Each child gets 1 slice of each pizza.",
              svg=pizzas(3, 4, give=1, r=62), work=fr("3 ÷ 4 = {F} of a pizza"), a="3/4 of a pizza"),
         dict(prompt="Find 1 ÷ 2. Exchange 1 one for 10 tenths.", svg=sdiv("2", "1.0", "0.5", ex={1: "1"}),
-             work=fr(sf(1, 2) + " = 1 ÷ 2 = {B}"), a="0.5"),
+             work=fr('<span class="nw">' + sf(1, 2) + " = 1 ÷ 2 = {B}</span>"), a="0.5"),  # picture fixes (G5): one line
         dict(prompt="Find 3 ÷ 4. Exchange. Then keep dividing.", svg=sdiv("4", "3.00", "0.75", ex={1: "3", 2: "2"}),
-             work=fr(sf(3, 4) + " = 3 ÷ 4 = {B}"), a="0.75"),
+             work=fr('<span class="nw">' + sf(3, 4) + " = 3 ÷ 4 = {B}</span>"), a="0.75"),
     ],
     wedo=[
         dict(prompt="Complete.", work=frs(sf(2, 3) + " = {B} ÷ {B}", sf(4, 7) + " = {B} ÷ {B}", "3 ÷ 5 = {F}"),

@@ -93,7 +93,7 @@ function common(it, L, tag, msg) {
     ok(at, `${slug}: a guide problem heading with 💬`);
     if (at) {
       await p.waitForTimeout(200);
-      await p.click('#guideBody .gthis .gqfb >> nth=0'); await p.waitForTimeout(200);
+      await p.click('#guide .g3fb, #guideBody .gthis .gqfb >> visible=true >> nth=0');   await p.waitForTimeout(200);   // M5: the note's heading is hidden; the Guide heading's 💬 clicks it
       const d = await dlg(p);
       ok(d.open && d.scope === 'problem' && d.tags.includes('Wrong answer') && d.tags.includes('Love it') && d.tags.includes('Picture problem'), `${slug}: guide 💬 opens problem feedback ${JSON.stringify(d)}`);
       await p.screenshot({ path: path.join(OUT, `${slug}_problem_dialog.png`) });
@@ -111,7 +111,7 @@ function common(it, L, tag, msg) {
     ok(tw && tw.k, `${slug}: a tool window opened from the guide`);
     if (tw) {
       await p.waitForTimeout(400);
-      await p.click('.panel .ph .pfb, .panel .wy-bar .wyfb >> visible=true >> nth=-1');   // the new tool windows (wy): the 💬 is on their bar await p.waitForTimeout(200);
+      await p.click('.panel .ph .pfb, .panel .wy-bar .wyfb, .panel .wy-mrow [data-dm="fb"] >> visible=true >> nth=-1');   // Show me (M18): the 💬 is on the Show me row   // the new tool windows (wy): the 💬 is on their bar await p.waitForTimeout(200);
       const d = await dlg(p);
       ok(d.open && d.scope === 'tool' && /^(Tool|Settings):/.test(d.tool) && d.tags.includes('Love it') && d.scopes.includes('general'), `${slug}: tool window 💬 ${JSON.stringify(d)}`);
       await p.screenshot({ path: path.join(OUT, `${slug}_tool_dialog.png`) });

@@ -1,0 +1,30 @@
+{
+ "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+ "lines": {
+  "bab9ab1b94": "Smaller: 1 and 1 first, then 3 and 2.",
+  "fd81429c9b": "Smaller: compare 2 and 8 first. Then 12 and 18.",
+  "237e156aaa": "Smaller: 5, 4, 3, what comes next? Then 15, 14, 13.",
+  "9bd8fcf3fc": "Prerequisite first: 10 and 1 make 11, 10 and 2 make 12. Then 10 and 6.",
+  "348a516517": "Smaller: count 3 bears first, then 6.",
+  "d881bec1e5": "Choice of 2: 1 apple and the car. Ask, which is different?",
+  "f417671947": "Give the first step: say 3 for the first group. Student counts on 4, 5.",
+  "b5546e9f98": "Fewer: sort 2 apples and 1 car first. Then say group and total.",
+  "e64293df03": "Fewer: 2 apples and 1 car first. Then the full picture.",
+  "6f0a08594e": "Give the first step: red 4 is written. Student counts blue, then counts on from 4.",
+  "540a100241": "Smaller: 2 yellow and 1 red first. Then 5 and 3.",
+  "52272e5cad": "Give the first step: cookies 6 and balls 4 are written. Student counts on from 6.",
+  "90bcbd88ad": "Smaller: 1 car and 3 bears first. Ask, which group has fewer?",
+  "2f6a598185": "Choice of 2: an apple and the ball. Ask, which is not an apple?",
+  "8a5f61fec4": "Smaller: 1 apple and 1 ball first. Then 3 and 2.",
+  "a43719fc8e": "Fewer: color the cars only and count them. Then the balls.",
+  "2c246b0a02": "Give the first step: say 4 for the frogs. Student counts on 5, 6.",
+  "88db471742": "Fewer: a row of 2 cars and 1 boat first. Color, then count.",
+  "54b2c1e43b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f39f111840": "Fewer: sort bears and balls only, total 7. Then add the cars.",
+  "52e1be1e06": "Smaller: 1 balloon and 3 bananas first. Ask, which has more?",
+  "b7d1dcaefb": "Give the first step: say 7 for the cookies. Student counts on 8, 9, 10, 11, 12.",
+  "3569cbab7a": "Choice of 2: a cat and the dog. Ask, which is not a cat?",
+  "fff609db97": "Fewer: apples and pears only, total 9. Then add the oranges.",
+  "d56227f96c": "Give the first step: say 5 for the frogs. Student counts on 6, 7, 8."
+ }
+}

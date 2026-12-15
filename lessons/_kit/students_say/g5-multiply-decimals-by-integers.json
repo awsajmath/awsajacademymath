@@ -1,0 +1,30 @@
+{
+ "slug": "g5-multiply-decimals-by-integers",
+ "scripts": {
+  "30bc3e2734": "7 × 7 is 7 × 5 / and *2 more* 7s. | 35 + 14 = [49]. / 7 × 7 = [49].",
+  "5c8c39759f": "I look at the *tens*. / 5 or more rounds up / to the next hundred. | 3,762 is between / 3,700 and 3,800. / It rounds to [3,800].",
+  "d38dae9b23": "36 is *30 and 6*. / I multiply by each part. | 47 × 6 = [282]. / 47 × 30 = [1,410]. / 47 × 36 = [1,692].",
+  "aa490b4cd5": "1 hour is *60 minutes*. | 60 + 60 = [120]. / 2 hours = [120] minutes.",
+  "961f845c55": "I multiply the ones, / then the *tens*. | 28 × 3 = [84].",
+  "4e2bb9c07f": "I *exchange* 10 tenths / for 1 one. | 10 tenths = [1] one.",
+  "5c90d70d83": "The 1st place after the point / is *tenths*. | 0.4 = [4] tenths.",
+  "e9c6872126": "*Multiply* is equal groups. / I exchange 10 tenths / for 1 one. | 3 groups of 4 tenths / is [12] tenths. / 0.4 × 3 = [1.2].",
+  "7cc9af5480": "4 groups of 6 tenths. / I *exchange* 20 tenths / for 2 ones. | 6 × 4 = 24. / 24 tenths = [2.4]. / 0.6 × 4 = [2.4].",
+  "c67b6b9f76": "I multiply the ones, / then the *tenths*. / I exchange 10 tenths. | 2 × 3 = [6]. / 4 tenths × 3 = [12] tenths. / 2.4 × 3 = [7.2].",
+  "88ea9272a9": "The points are *in line*. / I exchange 10 tenths / for 1 one. | 2.83 × 3 = [8.49].",
+  "76f8f7ad9c": "I use the *fact* / 7 × 6 = 42. | 6 tenths × 7 = 42 tenths. / 0.6 × 7 = [4.2]. / 0.06 × 7 = [0.42].",
+  "f6a6694aea": "3 groups of 3.3 km. / *Multiply* is equal groups. | 3.3 × 3 = [9.9]. / Alex runs [9.9] km.",
+  "2ed0916b94": "A 0 in the tenths / *holds the place*. | 4.01 × 6 = [24.06].",
+  "0eb3c12f83": "I use the *fact* / 213 × 4 = 852. / Then I place the point. | 21.3 × 4 = [85.2]. / 2.13 × 4 = [8.52].",
+  "a46012d0af": "2 groups of 7 tenths. / I *exchange* 10 tenths / for 1 one. | 14 tenths = [1.4]. / 0.7 × 2 = [1.4].",
+  "05cce2d1a2": "I multiply the ones, / then the *tenths*. | 3 × 3 = [9]. / 2 tenths × 3 = [6] tenths. / 3.2 × 3 = [9.6].",
+  "76f91e54b0": "The points are *in line*. / I exchange 10 for 1. | 4.86 × 4 = [19.44].",
+  "f0c6707958": "3.4 is 34 *÷ 10*. / So I divide by 10, / not multiply. | 34 × 4 = 136. / 3.4 × 4 = [13.6]. / Amir is [not correct].",
+  "e24dcb9152": "The points are *in line*. / I exchange 10 tenths / for 1 one. | 4.3 × 4 = [17.2].",
+  "724e479b43": "I use the *fact* / 5 × 3 = 15. | 0.5 × 3 = [1.5]. / 0.05 × 3 = [0.15].",
+  "8209f23f5e": "I use the *fact*, / then keep the place value. | 0.08 × 3 = 0.24: [true]. / 0.6 × 7 = 42: [false]. / 1.5 × 2 = 3: [true].",
+  "e6399760e2": "A 0 in the tenths / *holds the place*. / I exchange 10 hundredths. | 2.09 × 6 = [12.54].",
+  "10960a6738": "5.2 is *52 tenths*. / I estimate: 5 × 4 = 20. | 52 × 4 = [208]. / 5.2 × 4 = [20.8]. / I circle [a].",
+  "f82a6d17a2": "I *multiply* for 4 jars. / Then I add the rice. | 3.25 × 4 = [13] kg. / 13 + 2.5 = [15.5] kg."
+ }
+}

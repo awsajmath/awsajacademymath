@@ -1,0 +1,24 @@
+{
+ "slug": "g1-subtract-a-1-digit-number-from-a-2-digit-number-across-a-10",
+ "lines": {
+  "6d1522b203": "Smaller: 5 − 3 first, then 9 − 3.",
+  "3ddbdb754e": "Choice of 2: show only the circle and a square. Ask, which has no corners?",
+  "efb0f16153": "Prerequisite first: 1 coin can be worth 25. Say 25, then count on 5.",
+  "a90abe9da8": "Give the split: 7 is 2 and 5 is written. Student does 8 + 2, then 10 + 5.",
+  "7ac7f2432e": "Give the fact: 10 − 6 = 4 is written. Student says 40 − 6.",
+  "e338db8322": "Smaller: split 4 into 3 and ? first. Then 8 into 6 and ?.",
+  "00ada6c3a5": "Prerequisite first: say 15 is 10 and 5. Then take away the 5.",
+  "fd10922cc7": "Give the split: 7 is 5 and 2 is written. Student does 35 − 5, then 30 − 2.",
+  "6bf5f41e39": "Prerequisite first: how many from 45 back to 40? Then split 8.",
+  "0d424df8de": "Smaller: 13 − 7 first. Then show 23 as 1 ten and 13 ones.",
+  "bc419965bf": "Give the split: 7 is 3 and 4 is written. Student does 43 − 3, then 40 − 4.",
+  "c538875692": "Give the first step: 32 − 2 = 30 is written. Student does 30 − 3.",
+  "94d11af212": "Fewer: do 22 − 2 only. Then 22 − 7.",
+  "35d6d114a2": "Smaller: 11 − 4 first. Then show 31 as 2 tens and 11 ones.",
+  "5c8380116c": "Give the split: 7 is 4 and 3 is written. Student does 34 − 4, then 30 − 3.",
+  "665484ef60": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2a3e78a189": "Give the split: 9 is 2 and 7 is written. Student does 12 − 2, then 10 − 7.",
+  "c398239fdd": "Fewer: do 31 − 7 and 64 − 9 only. Give the split: 7 is 1 and 6.",
+  "f696bd86bc": "Give the split: 9 is 6 and 3 is written. Student does 46 − 6, then 40 − 3."
+ }
+}

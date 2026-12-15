@@ -1,0 +1,30 @@
+{
+ "slug": "g2-scaling",
+ "scripts": {
+  "3eed80e056": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, 15. / 5 × 3 = [15].",
+  "bfebfa2cfa": "*Double* means 2 groups. / Double the tens, / double the ones. | 20 + 10 = [30]. / Double 15 is [30].",
+  "53824a64fe": "I count the *biggest coins* first. / Then I count on. | 25, 50, 60. / There are [60] dirhams.",
+  "fcd96b8594": "Not enough ones: / I *exchange* 1 ten / for 10 ones. | 13 − 8 = [5]. / 5 − 2 = [3]. / 63 − 28 = [35].",
+  "ac9f10c7ec": "*Multiply* is equal groups. / 2 groups of 5. | 5, 10. / 2 × 5 = [10].",
+  "d0d894eeff": "*Multiply* is equal groups. / 3 groups of 10. | 10, 20, 30. / 3 × 10 = [30].",
+  "5d050163f9": "I touch / each *equal part*. | The bar has / [3] equal parts.",
+  "6b58bb8a0f": "*Times as many* / means multiply. / Each time is 1 equal part. | Alex has 2 parts of 3. / Alex has [2] times as many.",
+  "7faefa2ec2": "*Twice as many* / is 2 equal parts. | 2 × 3 = [6]. / Alex has [6] snowballs.",
+  "9850ab1348": "*3 times as many* / is 3 equal parts. | 3 × 10 = [30]. / Ron has [30] stickers.",
+  "2575fc26f7": "I ring the red / in *groups of 3*. | [3] yellow, [9] red. / There are [3] times / as many red.",
+  "f162f72774": "I fit the spotted ribbon / *along* the plain one. | 4 × 4 = 16. / It is [4] times as long.",
+  "4f91e7d6c7": "*4 times as many* / is 4 equal parts. | 4 × 3 = [12]. / There are [12] pink balloons.",
+  "287dd1655c": "*3 times as many* boys / means 3 equal parts / for the boys. | I circle [B].",
+  "6ee76a6d60": "*Twice as many* / means 2 × 6, / not 6 + 2. | 2 × 6 = [12]. / Tiny is [not right].",
+  "09cefa75fc": "I ring the dogs / in *groups of 2*. | There are [3] times / as many dogs as cats.",
+  "8cd5b40205": "*5 times as long* / is 5 equal parts. | 5 × 8 = [40]. / The blue rope is [40] m.",
+  "39937b6ed8": "Ron has / *3 equal parts* of 10. / The gap is 2 parts. | 3 × 10 = [30]. / 30 − 10 = [20]. / Ron has [20] more.",
+  "9062433ca2": "*6 times as many* / is 6 equal parts. | 6 × 5 = [30]. / Esther has [30] bananas.",
+  "f182e83094": "*Twice as long* / is 2 equal parts. | 2 × 5 = [10]. / The blue rope is [10] m.",
+  "b18e86ec57": "*3 times as many* / is 3 equal parts. | 3 × 4 = [12]. / Lee has [12] cards.",
+  "4f441c6407": "Ron has 1 part. / Esther has *5 equal parts*. | 5 × 4 = [20]. / Esther has [20] apples.",
+  "51808ee257": "*3 times* means multiply, / not add 3. | 3 × 4 = [12]. / I circle [12], not 7.",
+  "d99e34038d": "Ron 1 part, Amir 2 parts: / *3 equal parts* make 24. | 24 ÷ 3 = [8]. / 2 × 8 = [16]. / Amir has [16] cards.",
+  "61d87833e6": "*3 times* means multiply, / not add 3. | 3 × 4 = [12]. / 7 is 3 more. / Tiny is [not right]."
+ }
+}

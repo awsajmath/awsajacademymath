@@ -1,0 +1,29 @@
+{
+ "slug": "g1-o-clock-and-half-past",
+ "lines": {
+  "9d2e8ee50a": "Give the split: 5 is 2 and 3 is written. Student makes 10, then adds 3.",
+  "4549ed4580": "Prerequisite first: count the 4 parts and ask, are they equal? Then count the shaded part.",
+  "d5604b7b1e": "Choice of 2: move a clock hand clockwise, then follow this arrow. Ask, same way or the other way?",
+  "7a5131645f": "Prerequisite first: 5 + 3 = 8. Then say it as tens: 5 tens + 3 tens.",
+  "f3888bf511": "Give the first step: point to the long hand on 12, o’clock. Student reads only the short hand.",
+  "394c7315e3": "Say it first: student echoes, hour hand is short, minute hand is long. Then circles.",
+  "277c1979a1": "Smaller: find 12 at the top first. Then point down to the bottom number.",
+  "299d4c62a1": "Say it first: long hand up, o’clock; long hand down, half past. Student echoes, then reads half past 2.",
+  "a862af8156": "Prerequisite first: read 2 o’clock. Then turn to half past 2 and ask, which number did the hour hand pass?",
+  "4f6afd6dc3": "Partly done: the long hand to 6 is drawn. Student draws the short hand between 4 and 5.",
+  "af17b3fc5e": "Choice of 2: show only A and B. Ask, which hour hand has passed 7?",
+  "b60a445b1c": "Partly done: half past 10 is written. Student writes 10:30 from a card.",
+  "7d44efff5d": "Smaller: draw 3 o’clock first. Then 11 o’clock.",
+  "bd255c8d55": "Choice of 2: show an hour hand on 11 and one between 11 and 12. Ask, which is half past 11?",
+  "bf089bb064": "Prerequisite first: show 1 o’clock. Then turn the long hand to 6: half past 1.",
+  "8f081b2d70": "Give the first step: point to the long hand on 12, o’clock. Student reads only the short hand.",
+  "4ec74b1872": "Partly done: the long hand to 6 is drawn. Student draws the short hand between 9 and 10.",
+  "0617da637d": "Fewer: order 2 o’clock and 3 o’clock first. Then place half past 3.",
+  "1d96f82d62": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "809baca13f": "Partly done: 2 : is written. Student writes 00 for o’clock.",
+  "a84f298676": "Fewer: check A and B only. Ask, is the long hand on 6?",
+  "f3aab74cef": "Prerequisite first: show 12 o’clock. Turn to half past 12 and ask, which number did the hour hand pass?",
+  "5934a26a63": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "78efd96035": "Choice of 2: show only b and c. Ask, which number has the hour hand passed?"
+ }
+}

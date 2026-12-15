@@ -1,0 +1,28 @@
+{
+ "slug": "g5-multiply-and-divide-decimals-in-context",
+ "scripts": {
+  "dfc0f1da9f": "6 groups of 7 is / 5 sevens and *1 more seven*. | 5 × 7 = 35. / 35 + 7 = [42]. / 6 × 7 = [42].",
+  "2586770788": "A *prime* number / has exactly 2 factors: / 1 and itself. | 15 = 3 × 5. / 21 = 3 × 7. / [17] and [23] are prime.",
+  "774703845f": "I multiply *each place* by 3. / 10 of a place / make 1 of the next. | 6 × 3 = 18: / I exchange 1 ten. / 3,456 × 3 = [10,368].",
+  "a9870cb081": "To find *1 fifth*, / I divide by 5. / 2 fifths is 2 of those. | 30 ÷ 5 = [6]. / 6 × 2 = [12]. / 2 fifths of 30 is [12].",
+  "7fa4cdb123": "0.3 is *3 tenths*. / I use 3 × 6 = 18. | 18 tenths = [1.8]. / 0.3 × 6 = [1.8].",
+  "7c737c8b67": "I *share* each place by 4. | 8 ÷ 4 = 2. / 4 tenths ÷ 4 = 1 tenth. / 8.4 ÷ 4 = [2.1].",
+  "2864d2547d": "The *whole* is unknown. / Whole unknown: multiply. | I choose [×].",
+  "12a07ae9ff": "I draw the *bar*. / Whole unknown: multiply. / One part unknown: divide. | Whole unknown: I [multiply].",
+  "c12c3dfb42": "The *whole* is unknown, / so I multiply. | 18 hundredths × 7 / = [126] hundredths. / 0.18 × 7 = [1.26] kg.",
+  "0e6604b2e7": "One *part* is unknown, / so I divide. | QR 29.40 ÷ 7 = QR [4.20]. / Ron got QR [4.20] each time.",
+  "5b4a596dad": "Box is 4 parts, / bar is 1 part: / *5 equal parts*. | QR 7.55 ÷ 5 = QR [1.51]. / 3 parts: 1.51 × 3 = [4.53]. / The box costs QR [4.53] more.",
+  "ddefd77e52": "One *part* is unknown, / so I divide. | 12.6 ÷ 3 = [4.2]. / One marble is [4.2] g.",
+  "94ba65d51f": "The *whole* is unknown, / so I multiply. | 7 tenths × 8 = [56] tenths. / 0.7 × 8 = [5.6] m.",
+  "67977d2ef1": "*2 steps*: / multiply, then subtract. | QR 3.29 × 5 = QR [16.45]. / 20 − 16.45 = [3.55]. / Sam gets QR [3.55] change.",
+  "7c445ee98a": "The *whole* is unknown, / so I multiply. | 3 tenths × 6 = [18] tenths. / 0.3 × 6 = [1.8] kg.",
+  "3f3f0c200c": "I use a *known fact* / and place value. | Line 1 [True]. Line 2 [True]. / 7 tenths × 8 = 56 tenths. / Line 3 [False], it is [5.6].",
+  "d4be16f915": "The whole is known. / *One part* is unknown, / so I divide. | I circle [b], 19.80 ÷ 4. / 1 can is QR [4.95].",
+  "510c526c96": "Cost of 1, price of 1, / then *profit* is the difference. | 2.32 ÷ 8 = [0.29]. / 3.20 ÷ 5 = [0.64]. / 0.64 − 0.29 = QR [0.35].",
+  "4ee645329e": "One *part* is unknown, / so I divide. | 0.84 ÷ 7 = [0.12]. / One rod is [0.12] m.",
+  "226126ba77": "The *whole* is unknown, / so I multiply. | QR 1.09 × 5 = QR [5.45].",
+  "56ef5e453f": "One *part* is unknown, / so I divide. | QR 16.65 ÷ 5 = QR [3.33]. / Huan saved QR [3.33] each week.",
+  "1dc1cb6be9": "Twice as far: / Eva is *2 parts*, / Jack is 1 part. | 4.6 ÷ 2 = [2.3]. / Jack jumped [2.3] m.",
+  "621c92b278": "I find *1 can* / at each shop, / then compare. | A: 23.40 ÷ 5 = [4.68]. / B: 14.01 ÷ 3 = [4.67]. / Shop [B] is cheaper."
+ }
+}

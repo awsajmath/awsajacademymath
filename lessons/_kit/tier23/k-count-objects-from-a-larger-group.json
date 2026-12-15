@@ -1,0 +1,30 @@
+{
+ "slug": "k-count-objects-from-a-larger-group",
+ "lines": {
+  "75445155e0": "Pattern first: 1 and 1, then 2 and 1, then 3 and 1. Ask, what is the next number?",
+  "2b0fc158c3": "Choice of 2: show only the circle and a square. Ask, which is round?",
+  "5c53536468": "Choice of 2: point to the 2 far ends only. Ask, which one goes further?",
+  "ea4ccdc5d5": "Choice of 2: point to the low side, then the high side. Ask, which side is heavier?",
+  "72df9ff8ee": "Smaller: count 3 balls first, then 5.",
+  "d40e86e073": "Say it first: count 1 to 5 together, then say the next number.",
+  "6da0bd7fcf": "Smaller: count 2 cubes first, then 4.",
+  "9c9c9ee812": "Smaller: 2 red cubes and 1 yellow first. Count only red. Then 4 red cubes.",
+  "abfae0a18b": "Smaller: 2 red and 1 yellow first. Then the full line: count only red.",
+  "afa9dd377b": "Smaller: circle 2 cars first and stop. Then circle 3.",
+  "3f93d1d8bd": "Give the first step: point to red cube 3. Student goes on: 4, 5.",
+  "5bfa0f8410": "Smaller: 2 yellow and 1 red first. Count only yellow, then the full line.",
+  "0b110b6adb": "Smaller: 4 apples, circle 1, count the rest: 3. Then 8 apples.",
+  "275b72c8b6": "Act it out: 5 children stand inside a hoop. Ask, is the group 1 or 5? Then the frogs.",
+  "12f9126203": "Assessment: no change to the task. Read it aloud; answer by pointing or saying.",
+  "a3c4558d9a": "Smaller: count only red in a line of 3 cubes first, then the full line.",
+  "9d50cc1b3b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "9cebc4f54b": "Smaller: count only yellow in a line of 3 cubes first, then the full line.",
+  "106cf94b64": "Point: point to each yellow counter and say yellow. Then count them.",
+  "c9531cb97a": "Smaller: circle 2 balls and stop. Then circle 4.",
+  "f29c62efd3": "Smaller: circle 3 cars and stop. Then circle 6.",
+  "e07c948816": "Smaller: 3 frogs, circle 1, count the rest: 2. Then 6 frogs.",
+  "edbc4ab4be": "Smaller: 5 balls, circle 1, count the rest: 4. Then 9 balls.",
+  "f8b05df092": "Act it out: put 7 cubes out. Student counts out 4 and stops. Then say true or false.",
+  "8c9c76d35d": "Assessment: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

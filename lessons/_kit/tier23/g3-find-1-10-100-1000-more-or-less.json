@@ -1,0 +1,29 @@
+{
+ "slug": "g3-find-1-10-100-1000-more-or-less",
+ "lines": {
+  "cb66f51931": "Give the first step: double 9 = 18 is written. Student doubles 18.",
+  "4be9ffb9fc": "Give the first step: count in 4s to 28 on fingers. Student counts the fingers.",
+  "81dec3ed09": "Prerequisite first: 13 − 8 = 5 alone. Then 73 − 28.",
+  "491a0464ce": "Prerequisite first: count in 5s from 12 to 5 on a clock. Then read the hour.",
+  "ebef0f95b6": "Point: say thousands, hundreds, tens, ones while touching each digit of 3,615.",
+  "3f1df3701e": "Smaller: 10 more than 32 first, then 132.",
+  "3ff1700338": "Prerequisite first: count in 10s to 100 on fingers. Then ask, how many tens?",
+  "3c3caf850b": "Say it first: place, more, less, exchange. Point to each place on the chart.",
+  "f890665fa4": "Fewer: do 1,000 more and 1,000 less only. Then 100 more and 100 less.",
+  "b0e1acd58c": "Prerequisite first: 100 more than 900 is 1,000. Then 4,907.",
+  "d0c471697f": "Prerequisite first: 1 more than 39 is 40. Then 1,239.",
+  "081402f656": "Prerequisite first: 10 less than 302 is 292. Then 1,302.",
+  "6d95de0b39": "Fewer: do 10 more and 10 less only. Then the hundreds.",
+  "5677ba5317": "Smaller: 5 is 1 more than what? Then 3,562 is 1,000 more than what?",
+  "74f102009f": "Give the first step: the number 2,436 is written. Student adds 1 hundred.",
+  "afdea393b3": "Give the first step: the number 3,251 is written. Student takes away 1 ten.",
+  "126d22e1dc": "Fewer: do 1,000 more only. Then 1,000 less.",
+  "6fd233a854": "Prerequisite first: 100 more than 900 is 1,000. Then 2,942.",
+  "b2e9825178": "Fewer: do 10 less than 5,813 only (no 0 there). Then 9,101.",
+  "959b4d5f06": "Prerequisite first: 100 more than 950 is 1,050. Then 8,950.",
+  "564dd5741a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "78b8abe28e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "2527bd8efb": "Fewer: do 10 more and 100 less only. Then the rest.",
+  "8234f68812": "Fewer: add a 1,000 counter only and say 2,314. Then a 10 counter."
+ }
+}

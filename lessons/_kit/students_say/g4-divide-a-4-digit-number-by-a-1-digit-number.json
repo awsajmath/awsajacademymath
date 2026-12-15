@@ -1,0 +1,30 @@
+{
+ "slug": "g4-divide-a-4-digit-number-by-a-1-digit-number",
+ "scripts": {
+  "69cc8f9b5f": "9 sixes is 10 sixes / *take away 1 six*. | 60 − 6 = [54]. / 9 × 6 = [54].",
+  "baeafddf1c": "*Divide undoes multiply*. / 6 × 9 = 54. | 54 ÷ 6 = [9].",
+  "60bd295e0e": "462 is past 450. / I round up / to the *next hundred*. | 462 rounds / to [500].",
+  "6f4a4aea7d": "I make *1 riyal* first. / Then I add the rest. | QR 1 + QR 0.30 / = [QR 1.30].",
+  "a4abbebc40": "48 ÷ 4 = 12. / 480 is *10 times* 48. | 480 ÷ 4 = [120].",
+  "f1ec39332a": "I *divide* each place, / hundreds first. | 846 ÷ 3 = [282].",
+  "026fff3fcd": "I *exchange* 1 thousand / for 10 hundreds. | 1 thousand = [10] hundreds.",
+  "d7bc99c8c9": "I *start* with the thousands. / Divide, multiply, / subtract, bring down. | I start [with the thousands], / [on the left].",
+  "30838106e0": "I *divide* each place, / thousands first. | [2] thousands, [1] hundred, / [3] tens, [2] ones. / 6,396 ÷ 3 = [2,132].",
+  "53c47100e4": "1 ten has no groups of 4. / I write a *0*. / I exchange 1 ten. | 16 ÷ 4 = [4]. / 8,416 ÷ 4 = [2,104].",
+  "20bf5f897c": "I *exchange* in every place. / 5 ÷ 4 = 1 r 1. / 13 ÷ 4 = 3 r 1. | 17 ÷ 4 = [4] r 1. / 12 ÷ 4 = [3]. / 5,372 ÷ 4 = [1,343].",
+  "e46a3d7b6e": "I *divide* each place, / thousands first. | 4,862 ÷ 2 = [2,431].",
+  "0d7a384338": "1 ten has no groups of 3. / I write a *0*. / I exchange 1 ten. | 18 ÷ 3 = [6]. / 6,318 ÷ 3 = [2,106].",
+  "1eed52b9a5": "5 tens has no groups of 6. / I write a *0*. / I exchange 5 tens. | 54 ÷ 6 = [9]. / 7,254 ÷ 6 = [1,209].",
+  "2724123a5a": "3 is less than 7, / so I *exchange* / 3 thousands for 30 hundreds. | 31 ÷ 7 = 4 r 3. / 3,150 ÷ 7 = [450]. / I circle [No].",
+  "0469b83c5a": "I *divide* each place, / thousands first. | [2] thousands, [3] hundreds, / [1] ten, [4] ones. / 4,628 ÷ 2 = [2,314].",
+  "1e72abe66c": "I *divide* each place, / thousands first. | 3,696 ÷ 3 = [1,232].",
+  "f251d04ddc": "0 hundreds has no groups. / I write a *0*. | 8,048 ÷ 4 = [2,012]. / It is [true].",
+  "586eaba060": "I *exchange* in 3 places. / 9 ÷ 5 = 1 r 4. / 43 ÷ 5 = 8 r 3. | 34 ÷ 5 = [6] r 4. / 45 ÷ 5 = [9]. / 9,345 ÷ 5 = [1,869].",
+  "8b2b6a33a4": "*2 steps*: / dates to boxes, / then boxes to trucks. | 8,532 ÷ 9 = [948] boxes. / 948 ÷ 4 = [237]. / [237] boxes on each truck.",
+  "be296c0780": "I *exchange* / in 3 places. | 6,115 ÷ 5 = [1,223].",
+  "fcd89bbd9b": "No groups of 7 / in 4 thousands. / I *exchange*. | 49 ÷ 7 = [7]. / 1 ten: I write [0]. / 4,914 ÷ 7 = [702].",
+  "915892dec1": "5 *equal parts*, / so I divide by 5. | 7,365 ÷ 5 = [1,473].",
+  "86b6eddbb6": "*Multiply undoes divide*. / The number ÷ 6 = 1,045. | 1,045 × 6 = [6,270]. / The number is [6,270].",
+  "0db4e985d3": "0 tens has no groups. / I write a *0*. | The tens digit is [0]. / 9,306 ÷ 3 = [3,102]."
+ }
+}

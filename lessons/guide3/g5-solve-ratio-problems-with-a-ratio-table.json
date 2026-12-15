@@ -1,0 +1,239 @@
+{
+ "slug": "g5-solve-ratio-problems-with-a-ratio-table",
+ "slides": [
+  {
+   "n": 1,
+   "say": "Today we solve ratio problems with a ratio table.",
+   "ask": "What do you think a key word in our title means?",
+   "look_for": {
+    "right": "Students say the I can line.",
+    "mistake": "Says a word from an earlier lesson."
+   }
+  },
+  {
+   "n": 2,
+   "say": "Do the 4 warm-up boxes on your own.",
+   "ask": "What is 4 × 7?",
+   "look_for": {
+    "right": "1: 18 · 2: 28 · 3: 8 · 4: 20",
+    "mistake": "Writes 11 for 4 × 7: adds."
+   }
+  },
+  {
+   "n": 3,
+   "say": "Let's check the warm-up answers.",
+   "ask": "What is 4 × 7?",
+   "look_for": {
+    "right": "1: 18 · 2: 28 · 3: 8 · 4: 20",
+    "mistake": "Writes 11 for 4 × 7: adds."
+   }
+  },
+  {
+   "n": 4,
+   "say": "Look at our path: today we solve a ratio problem with a ratio table.",
+   "ask": "What did we learn last lesson?",
+   "look_for": {
+    "right": "We learned to round any whole number to the nearest 10, 100, 1,000.",
+    "mistake": "Names today’s lesson, not last lesson."
+   }
+  },
+  {
+   "n": 5,
+   "say": "Do the 3 check problems on your own.",
+   "ask": "3 times what is 15?",
+   "look_for": {
+    "right": "5: 8 · 6: 5 · 7: 30",
+    "mistake": "Writes 12 for 3 × ? = 15: subtracts."
+   }
+  },
+  {
+   "n": 6,
+   "say": "Let's check the answers together.",
+   "ask": "3 times what is 15?",
+   "look_for": {
+    "right": "5: 8 · 6: 5 · 7: 30",
+    "mistake": "Writes 12 for 3 × ? = 15: subtracts."
+   }
+  },
+  {
+   "n": 7,
+   "say": "For every 2 cups of juice, there are 3 cups of water.",
+   "ask": "What do we do to both rows?",
+   "look_for": {
+    "right": "Multiply both rows by 3: 6 and 9.",
+    "mistake": "Adds 2 to both rows: 4 and 5."
+   }
+  },
+  {
+   "n": 8,
+   "say": "Watch me use the ratio table.",
+   "ask": "What did we do to 1 to get 3?",
+   "look_for": {
+    "right": "15 students (× 3)",
+    "mistake": "Adds 2 to 5: writes 7."
+   }
+  },
+  {
+   "n": 9,
+   "say": "Watch me use the ratio table.",
+   "ask": "What did we do to 3 to get 12?",
+   "look_for": {
+    "right": "8 blue beads (× 4)",
+    "mistake": "Adds 9 to 2: writes 11."
+   }
+  },
+  {
+   "n": 10,
+   "say": "Watch me use the ratio table.",
+   "ask": "What did we do to 5 to get 10?",
+   "look_for": {
+    "right": "4 eggs (× 2)",
+    "mistake": "Adds 5 to 2: writes 7."
+   }
+  },
+  {
+   "n": 11,
+   "say": "Work it out with your partner.",
+   "ask": "What did we do to 4 to get 12?",
+   "look_for": {
+    "right": "9 erasers (× 3)",
+    "mistake": "Adds 8 to 3: writes 11."
+   }
+  },
+  {
+   "n": 12,
+   "say": "Work it out with your partner.",
+   "ask": "What did we do to 5 to get 20?",
+   "look_for": {
+    "right": "16 girls (× 4)",
+    "mistake": "Adds 15 to 4: writes 19."
+   }
+  },
+  {
+   "n": 13,
+   "say": "Work it out with your partner.",
+   "ask": "What did we do to 2 to get 6?",
+   "look_for": {
+    "right": "21 minutes (× 3)",
+    "mistake": "Adds 4 to 7: writes 11."
+   }
+  },
+  {
+   "n": 14,
+   "say": "Work it out with your partner.",
+   "ask": "What did we do to 2 to get 8?",
+   "look_for": {
+    "right": "12 cups of rice (× 4)",
+    "mistake": "Adds 6 to 3: writes 9."
+   }
+  },
+  {
+   "n": 15,
+   "say": "Use the ratio table on your own.",
+   "ask": "What did we do to 1 to get 5?",
+   "look_for": {
+    "right": "20 wheels (× 5)",
+    "mistake": "Adds 4 to 4: writes 8."
+   }
+  },
+  {
+   "n": 16,
+   "say": "Use the ratio table on your own.",
+   "ask": "What did we do to 5 to get 30?",
+   "look_for": {
+    "right": "36 boys (× 6)",
+    "mistake": "Adds 25 to 6: writes 31."
+   }
+  },
+  {
+   "n": 17,
+   "say": "Use the ratio table on your own.",
+   "ask": "What did we do to 2 to get 8?",
+   "look_for": {
+    "right": "12 cups of milk (× 4)",
+    "mistake": "Adds 6 to 3: writes 9."
+   }
+  },
+  {
+   "n": 18,
+   "say": "Let's check your answers.",
+   "ask": "What did you multiply by for 20 blue?",
+   "look_for": {
+    "right": "1: 20 wheels (× 5) · 2: 36 boys (× 6) · 3: 12 cups of milk (× 4)",
+    "mistake": "Adds 16 to 7 instead of multiplying by 5."
+   }
+  },
+  {
+   "n": 19,
+   "say": "Do the exit ticket on your own.",
+   "ask": "What did you multiply 3 by?",
+   "look_for": {
+    "right": "1: 20 yellow (× 5) · 2: 20 stickers (× 4)",
+    "mistake": "Adds 12 to 4: writes 16."
+   }
+  },
+  {
+   "n": 20,
+   "say": "Use the ratio table on your own.",
+   "ask": "What did we do to 2 to get 8?",
+   "look_for": {
+    "right": "12 cups of rice (× 4)",
+    "mistake": "Adds 6 to 3: writes 9."
+   }
+  },
+  {
+   "n": 21,
+   "say": "Use the ratio table on your own.",
+   "ask": "What did we do to 2 to get 6?",
+   "look_for": {
+    "right": "9 blue cubes (× 3)",
+    "mistake": "Adds 4 to 3: writes 7."
+   }
+  },
+  {
+   "n": 22,
+   "say": "Use the ratio table on your own.",
+   "ask": "What did we do to 3 to get 9?",
+   "look_for": {
+    "right": "15 oranges (× 3)",
+    "mistake": "Adds 6 to 5: writes 11."
+   }
+  },
+  {
+   "n": 23,
+   "say": "Use the ratio table on your own.",
+   "ask": "What did we do to 4 to get 20?",
+   "look_for": {
+    "right": "35 green cubes (× 5)",
+    "mistake": "Adds 16 to 7: writes 23."
+   }
+  },
+  {
+   "n": 24,
+   "say": "Use the ratio table on your own.",
+   "ask": "What did we do to 3 to get 21?",
+   "look_for": {
+    "right": "56 dogs (× 7)",
+    "mistake": "Adds 18 to 8: writes 26."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Use the ratio table on your own.",
+   "ask": "What did we do to 3 to get 12?",
+   "look_for": {
+    "right": "8 boys (× 4)",
+    "mistake": "Adds 9 to 2: writes 11."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Use the ratio table on your own.",
+   "ask": "What is 2 × 2, and 3 × 2?",
+   "look_for": {
+    "right": "6 (False: 2 × 2 = 4, so 3 × 2 = 6: 4 to 6)",
+    "mistake": "Circles True: thinks adding 2 keeps the ratio."
+   }
+  }
+ ]
+}

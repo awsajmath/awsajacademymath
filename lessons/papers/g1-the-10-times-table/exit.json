@@ -1,0 +1,69 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "The 10 times-table",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_The_10_times_table-exit-1",
+   "n": 1,
+   "prompt": "How many cookies are there?",
+   "kind": "number",
+   "answer_line": "4 × 10 = ___",
+   "read_aloud": "Say: \"How many cookies are there?\" Point to the picture.",
+   "ccss": "2.NBT.A.2, 3.OA.C.7",
+   "source_lesson": {
+    "title": "The 10 times-table",
+    "url": "lessons/g1-the-10-times-table/",
+    "problem": "Exit 1"
+   },
+   "answer": "40",
+   "answer_full": "40",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 268 81.8\" width=\"268\" height=\"81.8\"><rect x=\"6\" y=\"14\" width=\"52\" height=\"59.8\" rx=\"10\" fill=\"#eef3f6\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><rect x=\"10\" y=\"4\" width=\"44\" height=\"14\" rx=\"4\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"32.0\" y=\"46.24\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">10</text><circle cx=\"32.0\" cy=\"61.84\" r=\"5.72\" fill=\"#c98b4a\" stroke=\"#222\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"74\" y=\"14\" width=\"52\" height=\"59.8\" rx=\"10\" fill=\"#eef3f6\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><rect x=\"78\" y=\"4\" width=\"44\" height=\"14\" rx=\"4\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"100.0\" y=\"46.24\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">10</text><circle cx=\"100.0\" cy=\"61.84\" r=\"5.72\" fill=\"#c98b4a\" stroke=\"#222\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"142\" y=\"14\" width=\"52\" height=\"59.8\" rx=\"10\" fill=\"#eef3f6\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><rect x=\"146\" y=\"4\" width=\"44\" height=\"14\" rx=\"4\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"168.0\" y=\"46.24\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">10</text><circle cx=\"168.0\" cy=\"61.84\" r=\"5.72\" fill=\"#c98b4a\" stroke=\"#222\" stroke-width=\"1.2\" data-cell=\"0\"/><rect x=\"210\" y=\"14\" width=\"52\" height=\"59.8\" rx=\"10\" fill=\"#eef3f6\" stroke=\"#222\" stroke-width=\"2.2\" data-cell=\"0\"/><rect x=\"214\" y=\"4\" width=\"44\" height=\"14\" rx=\"4\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2\" data-cell=\"0\"/><text x=\"236.0\" y=\"46.24\" font-family=\"Andika, sans-serif\" font-size=\"22\" font-weight=\"700\" text-anchor=\"middle\">10</text><circle cx=\"236.0\" cy=\"61.84\" r=\"5.72\" fill=\"#c98b4a\" stroke=\"#222\" stroke-width=\"1.2\" data-cell=\"0\"/></svg>",
+   "work": "<p class=\"frame\">4 × 10 = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we count jars of 10.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  },
+  {
+   "id": "G1_The_10_times_table-exit-2",
+   "n": 2,
+   "prompt": "Kim is 6. Gran is 10 times as old. How old is Gran?",
+   "kind": "number",
+   "answer_line": "6 × 10 = ___",
+   "read_aloud": "Say: \"Kim is 6. Gran is 10 times as old. How old is Gran?\"",
+   "ccss": "2.NBT.A.2, 3.OA.C.7",
+   "source_lesson": {
+    "title": "The 10 times-table",
+    "url": "lessons/g1-the-10-times-table/",
+    "problem": "Exit 2"
+   },
+   "answer": "60 years old",
+   "answer_full": "60 years old",
+   "work": "<p class=\"frame\">6 × 10 = <span class=\"box\"></span></p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem Gran is 10 times as old.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

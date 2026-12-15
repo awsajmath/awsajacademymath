@@ -62,7 +62,7 @@ L = dict(
         dict(stars=1, prompt="Find 6 squared.", svg=sq_array(6, size=200), work=big("6² = {B}"), a="36"),
         dict(stars=1, prompt="Complete.", work=big("7² = 7 × 7 = {B}") + big("10² = {B}"), a="49 and 100"),
         dict(stars=1, prompt="Find 4 cubed.", svg=cube_stack(4, size=200), work=big("4³ = 4 × 4 × 4 = {B}"), a="64"),
-        dict(stars=2, prompt="Write &lt;, &gt; or =.", work=big("3² {B} 2³") + big("4² {B} 2⁴"), a="9 > 8 · 16 = 16"),
+        dict(stars=2, prompt="Write &lt;, &gt; or =.", work=big("3² {B} 2³") + big("4² {B} 2⁴"), a="9 > 8; 16 = 16"),
         dict(stars=2, wide=True, prompt="Which are cube numbers? Circle all that apply.", work=mc(["1", "9", "27", "100"]), a="a) 1 and c) 27"),
         dict(stars=2, prompt="What is 1³? Circle 1 answer.", work=mc(["0", "1", "3", "13"]), a="b) 1"),
         dict(stars=3, wide=True, work=True, multistep=True, prompt="1. Find 10² and 10³. 2. Find the difference.",

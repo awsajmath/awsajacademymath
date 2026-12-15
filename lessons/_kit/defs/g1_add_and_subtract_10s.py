@@ -312,7 +312,7 @@ upall(L, {
     "wedo": [
         dict(intro="In this problem we compare 2 calculations.", tools=[PV(93)], steps=["93 − 30: take 3 rods: 63.", "13 + 50: add 5 rods: 63.", "Both are 6 tens and 3 ones."]),
         dict(intro="In this problem we subtract tens in columns.", tools=[COL(60, 40), COL(80, 30)],
-             steps=["Tens under tens, ones under ones.", "Ones: 0 − 0 = 0.", "Tens: 6 − 4 = 2.", "Write 20. Then 80 − 30 = 50."]),
+             steps=["Tens under tens, ones under ones.", "Ones: 0 − 0 = 0.", "Tens: 6 − 4 = 2.", "Write 20. So 60 − 40 = 20."]),
         dict(intro="In this problem we jump in 10s.", tools=[NL(23, 5, 10)], steps=["50 is 5 tens.", "Make 5 jumps of 10 from 23.", "33, 43, 53, 63, 73."]),
     ],
     "youdo": [

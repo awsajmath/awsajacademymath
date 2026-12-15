@@ -1,0 +1,30 @@
+{
+ "slug": "g4-millimetres-and-millilitres",
+ "lines": {
+  "2153e9e610": "Give the fact: 5 × 8 = 40 is written. Student adds 1 more 8.",
+  "e55263df4f": "Smaller: 0.2 as hundredths first (20). Then 0.25.",
+  "f68cccee56": "Prerequisite first: 1 tenth is 10 hundredths. Then ask, is 0.4 the same as 0.40?",
+  "7792bbd833": "Smaller: 35 − 8 first (exchange 1 ten). Then 635 − 248.",
+  "4feee1c585": "Prerequisite first: 3 × 10 = 30 and 3 × 100 = 300. Then 3 × 1,000.",
+  "dc07ee02f1": "Choice of 2: is 9,000 ÷ 1,000 equal to 9 or 90?",
+  "59ea6a4fd9": "Point: show 1 cm on a ruler and count the 10 small marks. Student says 1 cm = 10 mm.",
+  "8cfb65dbda": "Say it first: 1 L = 1,000 mL and 1 m = 1,000 mm. Then fill only the 1 and 2 rows of the table.",
+  "7aad62b16c": "Smaller: 1 L = 1,000 mL first, then 2 L, then 3 L.",
+  "6bbf5effde": "Smaller: 1,000 mm = 1 m first. Then 5,000 mm.",
+  "d92ebc1893": "Give the first step: 2 L = 2,000 mL is written. Student adds 400 mL.",
+  "a75a3597f3": "Fewer: do 2 m only (2,000 mm). Then 6 m. Then 9,000 mm.",
+  "2265b30ce1": "Fewer: do 4 L to mL only first. Then 7,000 mL to L.",
+  "c7d254c1bc": "Give the first step: 1.5 L = 1,500 mL is written. Student compares 1,500 and 1,400.",
+  "bab051889b": "Choice of 2: is 1 m equal to 100 mm or 1,000 mm? Then say true or false.",
+  "5cbbd0b289": "Smaller: 1 L to mL first, then 8 L.",
+  "a054b2caa7": "Smaller: 1,000 mm = 1 m first. Then 3,000 mm.",
+  "408e59f6df": "Fewer: do the first line only. Ask, 5 L is how many mL? Then true or false.",
+  "7df571af7e": "Give the first step: 3 × 300 = 900 and 2 L = 2,000 mL are written. Student subtracts.",
+  "f064cb7375": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "db3c18c65e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "eed4d989bb": "Smaller: 2 m to mm first (2,000). Then 12 m.",
+  "cf4ac5260d": "Choice of 2: show only 250 mL and 25 L. Ask, which fits in a cup?",
+  "a82c1dd705": "Give the split: 2.5 L is 2 L and 0.5 L. Student changes each part to mL.",
+  "6e7ca55752": "Give the split: 4,000 mm = 4 m and 500 mm = 0.5 m are written. Student adds them."
+ }
+}

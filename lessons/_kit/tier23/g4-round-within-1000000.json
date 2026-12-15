@@ -1,0 +1,32 @@
+{
+ "slug": "g4-round-within-1000000",
+ "lines": {
+  "1a19135f58": "Smaller: 1 kg = 1,000 g first, then 2 kg. Then 3 kg.",
+  "d593918b47": "Smaller: 45 + 68 first (two exchanges). Then 245 + 368.",
+  "885fc6b64a": "Smaller: compare 407 and 470 first. Then the full numbers.",
+  "dfd3ce0f28": "Give the fact: 5 × 8 = 40 is written. Student adds 2 more eights.",
+  "311821343b": "Choice of 2: 20,000 or 30,000. Ask, is 23,000 before or after 25,000?",
+  "d39c96e7d0": "Pattern first: count 3, 4, 5. Then say it as hundred thousands.",
+  "db2159e41d": "Smaller: halfway between 20 and 30 first (25). Then 20,000 and 30,000.",
+  "ab9c5a5141": "Say it first: point to 700,000, 750,000, 800,000 and say multiple, halfway, multiple. Then place 704,872.",
+  "e1c847ac26": "Smaller: round 37 to the nearest 10 first (40). Then 370,000.",
+  "6e3eec5d3f": "Smaller: round 35 to the nearest 10 first (40). Then 350,931 to the nearest 100,000.",
+  "18e0809ff0": "Choice of 2: 600,000 or 700,000. Ask, is 620,000 before or after 650,000?",
+  "62913b7065": "Choice of 2: 700,000 or 800,000. Ask, is 704,872 before or after 750,000?",
+  "a239716bcc": "Fewer: nearest hundred and thousand only. Underline the digit to the right first.",
+  "2fbc01ed72": "Choice of 2: show only a) 82,000 and b) 83,000. Point to the hundreds digit, 5.",
+  "aaf1c8b78d": "Act it out: count 8 tens: 10, 20 ... 80. Ask, is 80 enough for 84?",
+  "202c9f63f3": "Smaller: round 23 to the nearest 10 first (20). Then 230,000.",
+  "7f9dfd0e2e": "Smaller: round 48 to the nearest 10 first (50). Then 480,000.",
+  "38eea2ac5c": "Choice of 2: 800,000 or 900,000. Ask, is 815,000 before or after 850,000?",
+  "9d3c9e1eee": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "cc832e5887": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "fdbfdab0e4": "Fewer: round 64,500 only (60,000). Then 185,000: say a 5 rounds up.",
+  "72e558bcd2": "Fewer: round 612,000 only (600,000). Then 450,000: say a 5 rounds up.",
+  "72c51fc869": "Fewer: nearest hundred and thousand only. Underline the digit to the right first.",
+  "eb42b6c58f": "Choice of 2: show only a) 249,999 and c) 275,600. Ask, which is between 250,000 and 350,000?",
+  "8daeecf8e1": "Fewer: do 96,000 only. Then 849,999: point to the ten thousands digit, 4.",
+  "b4375146b1": "Partly done: 550,000 rounds to 600,000 is written. Student tests 649,999 and 650,000.",
+  "c844907b0e": "Give the fact: 8 × 12 = 96 is written. Ask, is 96 enough for 100? Then try 9 boxes."
+ }
+}

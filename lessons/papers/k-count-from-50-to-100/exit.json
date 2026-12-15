@@ -34,14 +34,14 @@
    "answer": "59, 60, 61, 62, 63",
    "answer_full": "59, 60, 61, 62, 63",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 442 64\" width=\"442\" height=\"64\"><rect x=\"4\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"35.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">57</text><rect x=\"66\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><text x=\"97.0\" y=\"41.72\" font-family=\"Andika, sans-serif\" font-size=\"27\" text-anchor=\"middle\">58</text><rect x=\"128\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"190\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"252\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"314\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/><rect x=\"376\" y=\"4\" width=\"62\" height=\"56\" fill=\"white\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
+   "inline_answer": true,
    "teacher": {
     "introduce": "In this problem we count forwards from 57, past 60.",
     "say": "“Read it yourself. Say each number as you write it.”",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud; allow the hundred square.",
     "if_stuck": "Reteach the prerequisite: cross a ten: 39, 40. Build 39 with rods and cubes, add 1 cube, swap 10 cubes for a rod."
-   },
-   "inline_answer": true
+   }
   },
   {
    "id": "K_Count_from_50_to_100-exit-2",

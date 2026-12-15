@@ -71,7 +71,7 @@ L = dict(
              a="red 6, blue 11, green 3"),
         dict(stars=3, prompt="Find how many children there are in all. Write the number.", svg=FRUIT, work=True, a="7 + 4 + 9 + 5 = 25 children"),
         dict(stars=3, prompt="Tiny says: “To find how many more, I add.” Is Tiny right? Explain why.", svg=FRUIT,
-             work=yes_no() + fr("9 − 4 = {S}"), a="No. How many more is the difference: subtract. 9 − 4 = 5."),
+             work=yes_no() + fr("9 − 4 = {S}"), a="No. Compare: find the gap, subtract. 9 − 4 = 5."),
     ],
     exit=[
         dict(wide=True, prompt="Find how many more chose chocolate than vanilla.", svg=dtable(["Flavor", "Children"], [["chocolate", 13], ["vanilla", 7]], widths=[190, 160]),
@@ -87,7 +87,7 @@ L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 3 · Step 2 · Tables"
 L["guide_url"] = "https://drive.google.com/file/d/1f9ccDtyoQiiMbmMorxc3zapbvg83MCZ9/view"
 L["guide"] = guide(
     one="A table pairs each thing (left column) with its number (right column), so we read across the row: “The table shows ___. There are ___ (cows).”",
-    dnm="finger on the word, slide straight across the row to its number. Most is the biggest number, least the smallest. How many more is the difference: subtract, never add.",
+    dnm="finger on the word, slide straight across the row to its number. Most is the biggest number, least the smallest. Compare: find the gap, subtract, never add.",
     model="The two-column table itself: finger on the word, slide across, read the number.",
     avoid="Calling a table a tally chart (a table shows numbers). Block diagrams and pictograms (later lessons).",
     strands=["addition (fluency)", "data (last week)", "fractions (last month)", "subtract tens (last term)"],
@@ -98,7 +98,7 @@ L["guide"] = guide(
            "“Which number is biggest? So which is most popular?”", "“How many more: is that add, or find the difference?”"],
     routine="Point to the word, slide across the row, read the number, say the sentence.",
     route=["Count animals and write each number in its row (build a table).", "Turn tallies into totals: gates in 5s, then ones.",
-           "Read a row: tennis 8.", "Most and least: biggest and smallest number.", "How many more: subtract (16 − 8)."],
+           "Read a row: tennis 8.", "Most and least: biggest and smallest number.", "Compare: find the gap, subtract (16 − 8)."],
     ido_watch=["<b>Writes the number in the wrong row:</b> “Finger on the word, slide straight across.”",
                "<b>Miscounts the tally (cloud 14):</b> “Gates in 5s: 5, 10, then 11, 12, 13, 14.”"],
     talk="Partner A points to the word. Partner B slides across and says the number in a full sentence. Swap.",
@@ -167,8 +167,8 @@ attach(L, {
           "Frame: “Banana is least popular.”", "Cube towers: the shortest.", "Circling orange (most). Response: “Least: the smallest number.”",
           tell="“Least: the smallest number.”", tools=[{"k": "datatable", "cols": ["Children"], "rows": ["apple", "banana", "orange", "grapes"], "data": [[7], [4], [9], [5]], "corner": "Fruit"}, {"k": "compare", "a": 4, "b": 5}]),
         N("In this problem we find how many more chose orange than banana.", "★★ The difference: 9 − 4 = 5.", ["Orange: 9.", "Banana: 4.", "9 − 4 = 5."],
-          "Frame: “5 more chose orange.”", "Two cube towers; count the extra.", "Adding (13). Response: “How many more: subtract.”",
-          tell="“How many more: subtract.”", tools=[{"k": "datatable", "cols": ["Children"], "rows": ["apple", "banana", "orange", "grapes"], "data": [[7], [4], [9], [5]], "corner": "Fruit"}, CMP(9, 4, "orange", "banana")]),
+          "Frame: “5 more chose orange.”", "Two cube towers; count the extra.", "Adding (13). Response: “Compare: find the gap, subtract.”",
+          tell="“Compare: find the gap, subtract.”", tools=[{"k": "datatable", "cols": ["Children"], "rows": ["apple", "banana", "orange", "grapes"], "data": [[7], [4], [9], [5]], "corner": "Fruit"}, CMP(9, 4, "orange", "banana")]),
         N("In this problem we turn tally marks into totals.", "★★ Gates in 5s, then the ones: 6, 11, 3.", ["red: 5, 6.", "blue: 5, 10, 11.", "green: 1, 2, 3."],
           "Frame: “The tally shows ___.”", "Lay cubes on the marks.", "blue as 7 (gates counted as 1). Response: “Each gate is 5.”",
           tell="“Each gate is 5.”", tools=[{"k": "tally", "cats": ["red", "blue", "green"], "counts": [6, 11, 3], "hide": True}, CT(11)]),
@@ -409,7 +409,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 after the steps: 9 − 4 = 5 more', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'orange', 'value': 9}, {'label': 'banana', 'value': 4}], 'diff': '?', 'answer': 5}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'red ___.', 'choices': [5, 6, 7], 'answer': 6, 'card': 'fingers'}, {'prompt': 'blue ___.', 'choices': [10, 11, 12], 'answer': 11, 'card': 'number'}, {'prompt': 'green ___.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says it (or points while the adult says it): red 6, blue 11, green 3', tool={'k': 'tally', 'cats': ['red', 'blue', 'green'], 'counts': [6, 11, 3], 'hide': True}),
         dict(mode='hold_up', card='number', prompt='Show the number with your number cards.', choices=[24, 25, 26], answer=25, correct_when='Shows 25 after the steps: 7 + 4 + 9 + 5 = 25 children', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': '?', 'parts': [7, 4, 9, 5], 'answer': 25}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. How many more is the difference: subtract. 9 − 4 = 5.', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'orange', 'value': 9}, {'label': 'banana', 'value': 4}], 'diff': '?', 'answer': 5}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Compare: find the gap, subtract. 9 − 4 = 5.', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'orange', 'value': 9}, {'label': 'banana', 'value': 4}], 'diff': '?', 'answer': 5}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 after the steps: 13 − 7 = 6 more', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'chocolate', 'value': 13}, {'label': 'vanilla', 'value': 7}], 'diff': '?', 'answer': 6}),

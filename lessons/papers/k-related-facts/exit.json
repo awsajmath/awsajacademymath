@@ -33,7 +33,7 @@
    },
    "answer": "True · True · False",
    "answer_full": "True · True · False",
-   "work": "<p class=\"frame\">2 + 6 = 8&nbsp;&nbsp; <span class=\"pick\">True</span> <span class=\"pick\">False</span></p><p class=\"frame\">8 − 6 = 2&nbsp;&nbsp; <span class=\"pick\">True</span> <span class=\"pick\">False</span></p><p class=\"frame\">6 − 8 = 2&nbsp;&nbsp; <span class=\"pick\">True</span> <span class=\"pick\">False</span></p>",
+   "work": "<p class=\"frame\">2 + 6 = 8&nbsp;&nbsp; <span style=\"white-space:nowrap\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></span></p><p class=\"frame\">8 − 6 = 2&nbsp;&nbsp; <span style=\"white-space:nowrap\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></span></p><p class=\"frame\">6 − 8 = 2&nbsp;&nbsp; <span style=\"white-space:nowrap\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></span></p>",
    "teacher": {
     "introduce": "In this problem we decide true or false.",
     "ell": "Teach “true” (thumbs up) and “false” (thumbs down).",

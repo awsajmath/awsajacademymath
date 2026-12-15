@@ -1,0 +1,30 @@
+{
+ "slug": "g5-multiply-fractions-by-fractions",
+ "scripts": {
+  "577d7d3a33": "7 × 9 is 7 × 10 / *take away* one 7. | 70 − 7 = [63]. / 7 × 9 = [63].",
+  "3ada895006": "2 groups of 3 fifths. / The parts *stay fifths*. | 3 × 2 = 6. / 3 fifths × 2 = [6 fifths].",
+  "43a59c8197": "Not enough in a place? / I *exchange* 1 / from the next place. | 4,600 − 1,250 = [3,350].",
+  "fc220aa413": "I divide the top and bottom / by the *same number*. | 6 ÷ 2 = [3]. / 8 ÷ 2 = [4]. / 6 eighths = [3 fourths].",
+  "5e542040e2": "I divide the top and bottom / by the *same number*. | 6 ÷ 2 = [3]. / 8 ÷ 2 = [4]. / 6 eighths = [3 fourths].",
+  "334ae12837": "1 third of 6 / is 6 split into / *3 equal groups*. | 6 ÷ 3 = [2]. / 1 third of 6 = [2].",
+  "f346ef5ec5": "4 groups of 2 thirds. / The parts *stay thirds*. | 2 × 4 = 8. / 2 thirds × 4 = [8 thirds].",
+  "22b5f466f8": "I divide the top and bottom / by the *same number*. | 6 ÷ 2 = [3]. / 40 ÷ 2 = [20]. / 6 fortieths = [3 twentieths].",
+  "4f35856464": "1 half × 1 third / means 1 half *of* 1 third. | Numerators: 1 × 1 = [1]. / Denominators: 2 × 3 = [6]. / The product is [1 sixth].",
+  "b611b4786e": "1 row is 1 third. / *Half* of that row / is 1 of 6 parts. | 1 half × 1 third / = [1 sixth].",
+  "19e8343799": "2 thirds × 4 fifths / means 2 thirds *of* 4 fifths. | Numerators: 2 × 4 = [8]. / Denominators: 3 × 5 = [15]. / The product is [8 fifteenths].",
+  "5d4192b1c1": "1 fourth × 1 third / means 1 fourth *of* 1 third. | Numerators: 1 × 1 = [1]. / Denominators: 4 × 3 = [12]. / The product is [1 twelfth].",
+  "f3399b343f": "3 fourths × 1 half / means 3 fourths *of* 1 half. | Numerators: 3 × 1 = [3]. / Denominators: 4 × 2 = [8]. / The product is [3 eighths].",
+  "76a82b676d": "6 groups of 2 fifths. / 5 fifths make *1 whole*. | 2 × 6 = [12] fifths. / 12 fifths = [2 and 2 fifths].",
+  "eee48a8757": "I divide the top and bottom / by the *same number*. / 6 ÷ 6 and 12 ÷ 6. | 6 twelfths = [1 half]. / Tiny is [right].",
+  "ae86fe7752": "1 half × 1 fourth / means 1 half *of* 1 fourth. | Numerators: 1 × 1 = [1]. / Denominators: 2 × 4 = [8]. / The product is [1 eighth].",
+  "e8de212f5d": "I multiply the *numerators*. / I multiply the *denominators*. | Numerators: 2 × 4 = [8]. / Denominators: 3 × 5 = [15]. / [8 fifteenths]. I circle [a].",
+  "508b11f8b4": "*Area* = length × width. | Numerators: 4 × 2 = [8]. / Denominators: 5 × 3 = [15]. / Area: [8 fifteenths] square meters.",
+  "ab4f574dd0": "1 fifth × 1 half / means 1 fifth *of* 1 half. | Numerators: 1 × 1 = [1]. / Denominators: 5 × 2 = [10]. / The product is [1 tenth].",
+  "804e854907": "3 × 2 = 6. / 4 × 9 = 36. / Then I *simplify*. | 3 fourths × 2 ninths / = [6 thirty-sixths] / = [1 sixth].",
+  "0702360af3": "1 third × 1 fifth / means 1 third *of* 1 fifth. | Numerators: 1 × 1 = [1]. / Denominators: 3 × 5 = [15]. / The product is [1 fifteenth].",
+  "85019170d6": "2 thirds × 1 half / means 2 thirds *of* 1 half. | Numerators: 2 × 1 = [2]. / Denominators: 3 × 2 = [6]. / The product is [2 sixths].",
+  "b7bfd1f8cd": "3 × 2 = 6. / 8 × 5 = 40. / Then I *simplify*. | 3 eighths × 2 fifths / = [6 fortieths] / = [3 twentieths].",
+  "29403bfeaf": "I multiply the *denominators*. | 10 × [5] = 50. / The missing number is [5].",
+  "c5e5cc6306": "First the *garden* area. / Then 2 thirds of it. | Garden: [3 eighths] square meter. / 2 thirds of 3 eighths / = [1 fourth] square meter."
+ }
+}

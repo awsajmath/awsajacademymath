@@ -1,0 +1,617 @@
+{
+ "about": "Hand tags (L1, Tim 11 Dec): which lesson word problems get the word-problem bank Regenerate button, with their schema (type), unknown and band (0 easy, 1 medium, 2 hard). Read by lessons/player/build_regen_matches.py; checked by lessons/regen/wp_audit.py. Key = lessonId|part|n. A word problem that is not here keeps its old match (or none). Left out on purpose: two-step problems, money in dirhams or change, remainders, 1 more and 1 less, unit changes, combinations, and two-question problems.",
+ "tags": {
+  "K_Number_bonds_to_10|wedo|1": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "2 are red. How many more to make 10?"
+  },
+  "K_Number_bonds_to_10|wedo|3": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "10 swings. 5 children sit on them. How many swings are empty?"
+  },
+  "K_Number_bonds_to_10|youdo|5": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "10 candies. Sam has 4. Mo has the rest. How many candies does Mo have?"
+  },
+  "K_Addition_add_together|wedo|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "3 red cars. 6 yellow cars. How many cars in all?"
+  },
+  "K_Addition_add_together|youdo|5": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "Ron has 1 dog and 4 cats. How many pets?"
+  },
+  "K_Addition_add_more|wedo|3": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "Mo has 4 stickers. Mo gets some more. Now Mo has 7. How many more?"
+  },
+  "K_Addition_add_more|youdo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "2 frogs. 4 more frogs jump in. How many now?"
+  },
+  "K_Addition_add_more|youdo|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "5 children on the bus. 2 more get on. How many now?"
+  },
+  "K_Addition_add_more|youdo|4": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "Mo has 4 coins. Ben gives Mo 5 more coins. How many coins now?"
+  },
+  "K_Addition_add_more|exit|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "First there were 6. Then 2 more. How many now?"
+  },
+  "K_Addition_problems|ido|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "Kim has 2 stickers. Ron has 4. How many in all?"
+  },
+  "K_Addition_problems|ido|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "Mo has 4 cookies. Mo gets 3 more. How many in total?"
+  },
+  "K_Addition_problems|wedo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "Ann has 3 cats. Ben has 2 cats. How many cats in total?"
+  },
+  "K_Addition_problems|wedo|2": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "Dan has 7 pens. Kay has 3 pens. How many pens in all?"
+  },
+  "K_Addition_problems|youdo|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "Ron has 6 marbles in one hand and 1 in the other. How many in total?"
+  },
+  "K_Addition_problems|youdo|2": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "Sam has 3 stickers. Sam gets 4 more. How many now?"
+  },
+  "K_Addition_problems|youdo|5": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "Jo scores 7 points, then 2 points. How many in total?"
+  },
+  "K_Addition_problems|exit|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "Dan has 5 stickers. Fay has 3 stickers. How many in total?"
+  },
+  "K_Addition_problems|exit|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "6 children are on a bus. Then 2 more get on. How many now?"
+  },
+  "K_Subtraction_find_a_part|ido|0": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "6 balloons. 2 are red. How many are not red?"
+  },
+  "K_Subtraction_find_a_part|wedo|0": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "5 tanks. 3 have fish. How many do not have fish?"
+  },
+  "K_Subtraction_find_a_part|wedo|3": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "6 shirts. 4 are blue. How many are not blue?"
+  },
+  "K_Subtraction_find_a_part|youdo|0": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "5 children. 2 have hats. How many do not have hats?"
+  },
+  "K_Subtraction_find_a_part|youdo|1": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "7 ice creams. 4 have sprinkles. How many do not have sprinkles?"
+  },
+  "K_Add_by_counting_on_within_20|ido|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "First 5 cars. Then 3 more cars. How many now?"
+  },
+  "K_Add_by_counting_on_within_20|ido|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "First Sara has 4 candies. Then Sara gets 3 more. How many now?"
+  },
+  "K_Add_by_counting_on_within_20|ido|2": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "Ali has 6 marbles. Then Ali gets 3 more. How many now?"
+  },
+  "K_Add_by_counting_on_within_20|youdo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "First 6 children on the bus. Then 2 more get on. How many now?"
+  },
+  "K_Add_by_counting_on_within_20|youdo|2": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "Sam has 5 shells. Then Sam gets 2 more. How many now?"
+  },
+  "K_Subtraction_counting_back|youdo|7": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 0,
+   "q": "There are 8 birds. 3 fly away. Count back. How many are left?"
+  },
+  "G1_Fact_families_addition_and_subtraction_bonds_within_20|wedo|3": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "There are 6 girls and 9 boys in a class. How many children?"
+  },
+  "G1_Subtract_across_10|youdo|5": {
+   "type": "wp_takeaway",
+   "unknown": "change",
+   "band": 1,
+   "q": "Eva sees 15 birds. Some fly away. Now there are 7. How many fly away?"
+  },
+  "G1_Add_two_2digit_not_across_10|wedo|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 2,
+   "q": "Omar has 46 pencils. Ali has 23. How many pencils altogether?"
+  },
+  "G1_Mixed_addition_and_subtraction|wedo|3": {
+   "type": "wp_compare",
+   "unknown": "bigger",
+   "band": 1,
+   "q": "Mariam scored 23 goals. Omar scored 14 more than Mariam. How many goals did Omar score?"
+  },
+  "G1_Mixed_addition_and_subtraction|youdo|5": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "Ali has 34 counters. 17 are blue. The rest are green. How many are green?"
+  },
+  "G1_Mixed_addition_and_subtraction|youdo|6": {
+   "type": "wp_compare",
+   "unknown": "bigger",
+   "band": 1,
+   "q": "Yousef has 34 blue. Yousef has 17 more green than blue. How many green?"
+  },
+  "G2_Add_two_numbers_across_a_100|ido|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 2,
+   "q": "Omar scores 371 points. Mariam scores 263 points. How many points altogether?"
+  },
+  "G2_Add_two_numbers_across_a_100|youdo|3": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 2,
+   "q": "Omar has 248 stickers. Mariam has 390. How many altogether?"
+  },
+  "G2_Subtract_two_numbers_across_a_10|wedo|2": {
+   "type": "wp_compare",
+   "unknown": "smaller",
+   "band": 2,
+   "q": "Ahmed has 243 marbles. Ahmed has 135 more than Khalid. How many marbles does Khalid have?"
+  },
+  "G2_Add_2digit_and_3digit_numbers|ido|1": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "Sara saves QR 105. Ali saves QR 87. How much do they save altogether?"
+  },
+  "G2_Add_2digit_and_3digit_numbers|wedo|4": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 2,
+   "q": "A shop has 168 dates. It gets 42 more. How many dates does it have now?"
+  },
+  "G2_Add_2digit_and_3digit_numbers|youdo|4": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 2,
+   "q": "A bike costs QR 739. A helmet costs QR 68. How much do they cost altogether?"
+  },
+  "G2_Add_2digit_and_3digit_numbers|youdo|5": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 2,
+   "q": "Mona has 286 beads. Mona gets 69 more beads. How many beads does Mona have now?"
+  },
+  "G3_Add_two_4digit_numbers_one_exchange|youdo|3": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "A school has 346 books. It buys 528 more books. How many books does it have now?"
+  },
+  "G3_Add_two_4digit_numbers_more_than_one_exchange|wedo|3": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "A farm has 368 chickens and 456 ducks. How many birds are there altogether?"
+  },
+  "G3_Subtract_two_4digit_numbers_one_exchange|wedo|3": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "A school has QR 450. It spends QR 280 on books. How much money is left?"
+  },
+  "G4_Subtract_whole_numbers_more_than_four_digits|wedo|2": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "A family has QR 22,658. They spend QR 3,600 on a holiday. How much money is left?"
+  },
+  "G4_Subtract_whole_numbers_more_than_four_digits|youdo|5": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 1,
+   "q": "Plane A flies 14,825 km. Plane B flies 9,968 km. How much farther does plane A fly?"
+  },
+  "G2_Multiples_of_10|wedo|3": {
+   "type": "wp_equalgroups",
+   "unknown": "groups",
+   "band": 1,
+   "q": "Pencils come in packs of 10. A class has 40 pencils. How many packs?"
+  },
+  "G2_Multiples_of_2|ido|1": {
+   "type": "wp_equalgroups",
+   "unknown": "groups",
+   "band": 1,
+   "q": "16 counters. How many groups of 2?"
+  },
+  "G2_Multiply_by_4|youdo|1": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 0,
+   "q": "4 towers of 3 cubes. How many cubes?"
+  },
+  "G2_Odd_and_even_numbers|youdo|5": {
+   "type": "wp_equalgroups",
+   "unknown": "share",
+   "band": 1,
+   "q": "10 children stand in 2 equal lines. How many in each line?"
+  },
+  "G3_Multiply_and_divide_by_6|wedo|0": {
+   "type": "wp_equalgroups",
+   "unknown": "share",
+   "band": 1,
+   "q": "Share 24 strawberries into 6 equal groups. How many in each group?"
+  },
+  "G3_Multiply_and_divide_by_6|youdo|1": {
+   "type": "wp_equalgroups",
+   "unknown": "groups",
+   "band": 1,
+   "q": "30 apples go into bags of 6. How many bags?"
+  },
+  "G3_Multiply_and_divide_by_6|youdo|5": {
+   "type": "wp_equalgroups",
+   "unknown": "groups",
+   "band": 1,
+   "q": "There are 66 children. 6 children sit in each row. How many rows?"
+  },
+  "G3_Multiply_and_divide_by_9|wedo|0": {
+   "type": "wp_equalgroups",
+   "unknown": "share",
+   "band": 1,
+   "q": "Share 27 fish into 9 tanks. How many fish in each tank?"
+  },
+  "G3_Multiply_and_divide_by_9|youdo|1": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 1,
+   "q": "There are 9 players in a team. How many players are in 7 teams?"
+  },
+  "G3_Multiply_and_divide_by_9|youdo|3": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 1,
+   "q": "A prism has 9 edges. How many edges do 5 prisms have?"
+  },
+  "G3_Multiply_and_divide_by_9|youdo|4": {
+   "type": "wp_equalgroups",
+   "unknown": "groups",
+   "band": 1,
+   "q": "There are 81 players. 9 players are in each team. How many teams?"
+  },
+  "G3_Multiply_and_divide_by_9|exit|0": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 1,
+   "q": "A prism has 9 edges. How many edges do 8 prisms have?"
+  },
+  "G3_Divide_2digit_by_1digit_1|youdo|5": {
+   "type": "wp_equalgroups",
+   "unknown": "share",
+   "band": 2,
+   "q": "Kim has 84 beads. Kim shares them equally between 6 friends. How many beads does each friend get?"
+  },
+  "G4_Multiply_2digit_by_2digit|youdo|6": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 2,
+   "q": "A school trip uses 28 buses. Each bus holds 52 students. How many students can go? |"
+  },
+  "G4_Short_division|youdo|7": {
+   "type": "wp_equalgroups",
+   "unknown": "share",
+   "band": 2,
+   "q": "Noor and 4 friends share 145 stickers equally. How many stickers does each person get? |"
+  },
+  "G4_Short_division|exit|0": {
+   "type": "wp_equalgroups",
+   "unknown": "share",
+   "band": 2,
+   "q": "Ali has 236 marbles. He shares them equally with himself and his 3 friends. How many marbles does each person get? |"
+  },
+  "G4_Divide_4digit_by_1digit|ido|0": {
+   "type": "wp_equalgroups",
+   "unknown": "share",
+   "band": 2,
+   "q": "6,396 pencils are packed equally into 3 boxes. How many in each box? |"
+  },
+  "G4_Multiplicative_comparison_times_as_many|wedo|2": {
+   "type": "wp_timesmany",
+   "unknown": "product",
+   "band": 0,
+   "q": "A pen costs QR 4. A book costs 5 times as much as the pen. How much is the book?"
+  },
+  "G4_Multiplicative_comparison_times_as_many|youdo|4": {
+   "type": "wp_timesmany",
+   "unknown": "product",
+   "band": 0,
+   "q": "Kim has QR 8. Joe has 4 times as much money. How much does Joe have?"
+  },
+  "G4_Multiplicative_comparison_times_as_many|exit|1": {
+   "type": "wp_timesmany",
+   "unknown": "product",
+   "band": 0,
+   "q": "A puppy weighs 9 pounds. A big dog weighs 4 times as much. Write an equation. How much does the big dog weigh?"
+  },
+  "G4_Multiplicative_comparison_word_problems|ido|0": {
+   "type": "wp_timesmany",
+   "unknown": "times",
+   "band": 1,
+   "q": "Red ribbon: 6 inches. Blue ribbon: 18 inches. How many times as long is the blue ribbon?"
+  },
+  "G4_Multiplicative_comparison_word_problems|ido|2": {
+   "type": "wp_timesmany",
+   "unknown": "one",
+   "band": 1,
+   "q": "A bike costs QR 72. It costs 8 times as much as a ball. How much does the ball cost?"
+  },
+  "G4_Multiplicative_comparison_word_problems|wedo|0": {
+   "type": "wp_timesmany",
+   "unknown": "times",
+   "band": 1,
+   "q": "A tree is 35 feet tall. A bush is 5 feet tall. How many times as tall is the tree?"
+  },
+  "G4_Multiplicative_comparison_word_problems|wedo|3": {
+   "type": "wp_timesmany",
+   "unknown": "one",
+   "band": 1,
+   "q": "A game costs QR 40. That is 5 times as much as a book. How much is the book?"
+  },
+  "G4_Multiplicative_comparison_word_problems|youdo|1": {
+   "type": "wp_timesmany",
+   "unknown": "times",
+   "band": 1,
+   "q": "Ella has 9 apples. Sam has 27. How many times as many does Sam have?"
+  },
+  "G4_Multiplicative_comparison_word_problems|youdo|2": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 0,
+   "q": "Ty has 15 cards. Al has 5. How many more cards does Ty have?"
+  },
+  "G4_Multiplicative_comparison_word_problems|youdo|4": {
+   "type": "wp_timesmany",
+   "unknown": "one",
+   "band": 1,
+   "q": "A bike costs QR 90. That is 9 times as much as a helmet. How much is the helmet?"
+  },
+  "G4_Multiplicative_comparison_word_problems|youdo|5": {
+   "type": "wp_timesmany",
+   "unknown": "times",
+   "band": 1,
+   "q": "Mia read 6 books. Tom read 42. How many times as many did Tom read? Use n."
+  },
+  "G4_Multiplicative_comparison_word_problems|exit|0": {
+   "type": "wp_timesmany",
+   "unknown": "times",
+   "band": 1,
+   "q": "A rope is 45 feet long. A string is 9 feet long. How many times as long is the rope?"
+  },
+  "G4_Multiplicative_comparison_word_problems|exit|1": {
+   "type": "wp_timesmany",
+   "unknown": "one",
+   "band": 1,
+   "q": "Lily has QR 28. That is 4 times as much as Sam has. How much does Sam have?"
+  },
+  "G4_Solve_problems_with_multiplication|youdo|2": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 2,
+   "q": "134 dinners a day. How many in 5 days?"
+  },
+  "G4_Solve_problems_mult_and_div|ido|0": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 2,
+   "q": "A sports team has 15 players. There are 32 teams. How many players are there altogether?"
+  },
+  "G4_Solve_problems_mult_and_div|youdo|0": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 1,
+   "q": "7 boxes of 24 eggs. How many eggs?"
+  },
+  "G4_Solve_problems_mult_and_div|youdo|1": {
+   "type": "wp_equalgroups",
+   "unknown": "share",
+   "band": 1,
+   "q": "4 children share 96 stickers. How many each?"
+  },
+  "G5_Solve_problems_with_multiplication|youdo|5": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 0,
+   "q": "A bus has 44 seats. There are 6 buses. How many seats in all?"
+  },
+  "G5_Introduction_to_long_division|youdo|5": {
+   "type": "wp_equalgroups",
+   "unknown": "share",
+   "band": 1,
+   "q": "A bus trip costs QR 3,264. 32 students share the cost equally. How much does each student pay?"
+  },
+  "G1_Temperature|youdo|6": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 2,
+   "q": "It is 32 °C in Doha. It is 14 °C in London. How much warmer is Doha?"
+  },
+  "G2_Subtract_lengths|wedo|0": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 1,
+   "q": "A rope is 74 cm. A string is 38 cm. How much longer is the rope?"
+  },
+  "G5_Multiply_and_divide_decimals_in_context|ido|1": {
+   "type": "wp_equalgroups",
+   "unknown": "share",
+   "band": 2,
+   "q": "Ron helped wash the car 7 times. Ron earned QR 29.40 and got the same amount each time. How much did Ron get each time?"
+  },
+  "G5_Multiply_and_divide_decimals_in_context|youdo|2": {
+   "type": "wp_equalgroups",
+   "unknown": "share",
+   "band": 2,
+   "q": "Huan saved the same amount each week for 5 weeks. Huan saved QR 16.65 in all. How much did Huan save each week?"
+  },
+  "G5_Multiply_and_divide_decimals_in_context|exit|1": {
+   "type": "wp_equalgroups",
+   "unknown": "product",
+   "band": 2,
+   "q": "A bottle of milk costs QR 1.09. How much do 5 bottles cost?"
+  },
+  "G2_One_step_word_problems_bar_models|ido|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "There are 24 red apples and 15 green apples. How many apples altogether?"
+  },
+  "G2_One_step_word_problems_bar_models|ido|1": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 0,
+   "q": "There are 48 balloons. 23 pop. How many balloons are left?"
+  },
+  "G2_One_step_word_problems_bar_models|ido|2": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 1,
+   "q": "Sam has 36 stickers. Ana has 52 stickers. How many more stickers does Ana have?"
+  },
+  "G2_One_step_word_problems_bar_models|wedo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 1,
+   "q": "27 children are on a bus. 18 more get on. How many children are on the bus now?"
+  },
+  "G2_One_step_word_problems_bar_models|wedo|1": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "Jo had 30 cards. Then Jo got some more. Now Jo has 47. How many cards did Jo get?"
+  },
+  "G2_One_step_word_problems_bar_models|wedo|3": {
+   "type": "wp_takeaway",
+   "unknown": "start",
+   "band": 2,
+   "q": "Some birds are in a tree. 12 fly away. 25 are left. How many birds were there at first?"
+  },
+  "G2_One_step_word_problems_bar_models|youdo|0": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "There are 34 cats and 25 dogs. How many animals altogether?"
+  },
+  "G2_One_step_word_problems_bar_models|youdo|2": {
+   "type": "wp_puttogether",
+   "unknown": "result",
+   "band": 0,
+   "q": "23 boys and 14 girls are in a class. How many children? Fill in the bar."
+  },
+  "G2_One_step_word_problems_bar_models|youdo|5": {
+   "type": "wp_compare",
+   "unknown": "difference",
+   "band": 1,
+   "q": "A red ribbon is 45 cm. A blue ribbon is 28 cm. How much longer is the red ribbon?"
+  },
+  "G2_One_step_word_problems_bar_models|exit|0": {
+   "type": "wp_takeaway",
+   "unknown": "result",
+   "band": 1,
+   "q": "There are 63 fish in a tank. 28 are sold. How many fish are left? Fill in the bar. Use ? for the unknown."
+  },
+  "G2_One_step_word_problems_bar_models|exit|1": {
+   "type": "wp_puttogether",
+   "unknown": "part",
+   "band": 1,
+   "q": "There were some apples. Mom bought 25 more. Now there are 61. How many apples were there at first?"
+  },
+  "G5_Endofyear_investigation_projects|ido|1": {
+   "type": "wp_equalgroups",
+   "unknown": "groups",
+   "band": 1,
+   "q": "QR 140 of the budget is left. A pizza costs QR 35. How many pizzas can we buy?"
+  },
+  "G5_Problem_solving_across_strands|youdo|3": {
+   "type": "wp_equalgroups",
+   "unknown": "share",
+   "band": 2,
+   "q": "4 friends share QR 50 equally. How much does each friend get?"
+  }
+ }
+}

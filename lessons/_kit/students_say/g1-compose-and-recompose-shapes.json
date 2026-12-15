@@ -1,0 +1,32 @@
+{
+ "slug": "g1-compose-and-recompose-shapes",
+ "scripts": {
+  "fc08c579a7": "9 needs 1 / to *make 10*. / 6 is 1 and 5. | 9 + 1 = 10. / 10 + 5 = [15].",
+  "9e3730c333": "I count in *5s*. / Each step is 5 more. | 10, 15, [20].",
+  "c214b394b8": "A rod is *1 ten*. / A cube is *1 one*. | 4 tens and 7 ones / is [47].",
+  "ebf097f509": "Add *tens* like ones. / 5 + 3 = 8. | 5 tens + 3 tens / = [8] tens / = [80].",
+  "9d6d07a790": "A *rectangle* has 4 sides: / 2 long, 2 short. | I circle / [the rectangle].",
+  "6d8292902a": "I touch / each side *once*. | A hexagon has / [6] sides.",
+  "7b2031e291": "A *cube* has / 6 square faces. | I circle / [the cube].",
+  "db734ddfe1": "I *compose*: / I join shapes / to make a new shape. | I joined [2 shapes]. / I made a [rectangle].",
+  "f673d9855d": "I join / the *straight sides*, / with no gap. | I joined 2 half circles. / I made a [circle].",
+  "abe435d365": "I count / each cube *once*, / even the ones on top. | 3 on the bottom, / 1 on top. / I see [4] cubes.",
+  "b1fd1479a9": "2 squares make / a rectangle. / I join *2 rectangles*. | I joined 2 rectangles. / I made a [square].",
+  "1e4e445b5e": "I join / the *long sides*. / Then I count the sides. | I joined 2 trapezoids. / I made a [hexagon]. / It has [6] sides.",
+  "a4d6c5d1c1": "2 triangles / make *1 rhombus*. | I see [2] triangles / and [2] rhombuses.",
+  "030975dd67": "2 triangles / make *1 rhombus*. / No gaps. | I see [4] triangles / and [1] rhombus. / They make the hexagon.",
+  "4bf8d5a374": "I count / each cube *once*, / even the ones on top. | 3 on the bottom, / 2 more up. / I see [5] cubes.",
+  "7478379d50": "A line / from *corner to corner* / makes 2 triangles. | I draw a line / [from corner to corner]. / I made [2] triangles.",
+  "775aa0752f": "2 squares side by side: / 2 long sides, / 2 short sides. | I joined 2 squares. / I made a [rectangle].",
+  "92fb46a723": "A *composite shape* / is made / of smaller shapes. | The square has / [4] triangles.",
+  "c2e804f036": "I join / the *straight sides*. | 2 fourths of a circle / make a [half circle].",
+  "22c8f51e92": "2 triangles make / a square. / I join *2 squares*. | I joined 2 squares. / I made a [rectangle].",
+  "6489eca6c8": "I join / the *long sides*. | I joined 2 triangles. / I made a [square].",
+  "39e8a68f31": "I count / each cube *once*, / even the ones on top. | I count from the bottom. / I see [5] cubes.",
+  "c2a969250f": "2 fourths make / *1 half*. / 2 halves make 1 circle. | I see [1] half circle / and [2] fourths.",
+  "09e2062c23": "1 line through the *center* / makes 2 equal parts. | I trace [1 line] across. / I see [2] half circles.",
+  "03a5c10da8": "3 triangles / make *1 trapezoid*. | I see [1] trapezoid / and [3] triangles.",
+  "8378862af9": "The same pieces / can make *different shapes*. | Tiny's shape has 3 sides. / It is a [triangle]. / It is [False].",
+  "66d97a0652": "I count / each cube *once*, / even the ones on top. | 2 on the bottom, / 2 on top. / I see [4] cubes."
+ }
+}

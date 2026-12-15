@@ -256,7 +256,7 @@ warm_guides(L, [
          watch="Writing 99 or 19. Response: “Show 9 and 9. Count them.”", tools=[{"k": "tenframe", "count": 9, "count2": 9, "frames": 2}],
          support=S(["Put 9 counters in each ten frame.", "1 space is empty in each. 20 take away 2 is 18."], ["Draw 2 ten frames with 9 dots each.", "Count: 10 and 8 is 18."],
                    "“9 and 9 is 18.”", [{"k": "tenframe", "count": 9, "count2": 9, "frames": 2}])),
-    dict(intro="In this box we change mm to cm.", steps=["10 mm is 1 cm.", "40 mm is 4 lots of 10 mm.", "Write 4 cm."],
+    dict(intro="In this box we change mm to cm.", steps=["10 mm is 1 cm.", "40 mm is 4 groups of 10 mm.", "Write 4 cm."],
          point="Every 10 mm is 1 cm, so 40 mm = 4 cm.", ell="Frame: “40 mm = 4 cm.”", tier2="Count 10 small marks for each cm on a ruler.",
          watch="Writing 40 cm. Response: “mm are small. Count the cm on the ruler.”", tools=[CONV("cm-mm", [1, 2, 3, 4])],
          support=S(["Look at a ruler. Find 40 mm.", "It ends at the 4 cm mark."], ["Draw 4 cm. Write 10 mm under each cm.", "Count in 10s to 40."],

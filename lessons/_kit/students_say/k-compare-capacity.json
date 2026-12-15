@@ -1,0 +1,29 @@
+{
+ "slug": "k-compare-capacity",
+ "scripts": {
+  "346a46f29e": "The *last number* / tells how many. | There are [8] dots.",
+  "442cdb2d1b": "*Add* makes it more. / I count on from 5. | 5 and 2 more / is [7].",
+  "5bb43a35ed": "The *heavier* side / goes down. | The [melon] / is heavier.",
+  "22daeed7a9": "A full frame / is *10*. / I count on from 10. | 10 and 6 / is [16].",
+  "10e4289eb1": "*Full* means / water to the top. | [A] is full.",
+  "3f42b76c09": "I count the cups / that *fill* the glass. | [3] cups / fill the glass.",
+  "d61ed6fda7": "*Greater* comes later / when we count. | [5] is greater / than 3.",
+  "6396354b9b": "*Capacity* means / how much it holds. / I count the same cup. | 5 cups is more. / A has [greater] capacity.",
+  "9033494d56": "More cups / means it *holds more*. | 5 is more than 3. / [A] has greater capacity.",
+  "86d1b46b02": "I *count cups*, / not height. | 4 cups is more / than 2 cups. / [B] has greater capacity.",
+  "a579fd6f8c": "More cups / means it *holds more*. | 6 is more than 3. / [B] has greater capacity.",
+  "b68ef3f35b": "The open side / faces the *greater* number. | 4 is [less than] 6. / 4 [<] 6.",
+  "80515e6d3a": "Fewer cups / means it *holds less*. | 2 is less than 5. / [A] has smaller capacity.",
+  "960d67fc24": "To compare, / I use the *same* unit. | Marbles and cubes / are not the same. / I circle [No].",
+  "f85c0f0b3c": "More cups / means it *holds more*. | 5 is more than 2. / [B] has greater capacity.",
+  "89cd6083b3": "More cups / means it *holds more*. | 6 is more than 3. / [A] has greater capacity.",
+  "396e7f102e": "I *count cups*, / not width. | 2 is less than 4. / [B] has smaller capacity.",
+  "1cce640770": "*Equal* means / the same amount. | 5 is [equal to] 5. / 5 [=] 5.",
+  "e79aae9328": "The open side / faces the *greater* number. | 3 is [less than] 6. / 3 [<] 6.",
+  "9e98634fb1": "More cups / means it *holds more*. | [A] has greater capacity.",
+  "8c919719df": "The *most* cups / holds the most. | [B] has the / greatest capacity.",
+  "8ea6492fd7": "The *same* capacity / means the same cups. | A holds 4 cups. / B holds [4] cups.",
+  "7506d697f1": "*Tall* does not / always hold more. | B holds 5 cups. / It is [false].",
+  "d1f079d9fc": "The open side / faces the *greater* number. | 7 cups [>] 2 cups."
+ }
+}

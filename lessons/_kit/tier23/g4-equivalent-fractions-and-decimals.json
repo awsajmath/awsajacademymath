@@ -1,0 +1,30 @@
+{
+ "slug": "g4-equivalent-fractions-and-decimals",
+ "lines": {
+  "60bd999087": "Prerequisite first: 8 × 2 = 16. Then double it: 8 × 4 = 32.",
+  "d7de32e1d2": "Give the fact: 7 × 8 = 56 is written. Student says 56 ÷ 7.",
+  "71e1733f8e": "Partly done: 9 + 4 = 13 is written for one long side and one short side. Student doubles it.",
+  "6cec8539ee": "Smaller: half of 4 fourths is 2 fourths first. Then half of 8 eighths.",
+  "e340e93d28": "Choice of 2: 0.25 or 2.5? Say 25 hundredths first.",
+  "106c21c8c8": "Prerequisite first: 1 half = 5 tenths. Then 1 half = 50 hundredths.",
+  "f88738be53": "Smaller: a line from 0 to 1 with 2 gaps first. Then count the 4 gaps.",
+  "ee1a942ffc": "Prerequisite first: 1 half = 5 tenths = 0.5. Then 1 half = 50 hundredths.",
+  "798f010d30": "Smaller: half of 10 is 5, so 1 half = 5 tenths first. Then half of 100.",
+  "ce8f5a9382": "Give the first step: 4 × 25 = 100 is written. Student finds 1 × 25.",
+  "02433f1c65": "Prerequisite first: 1 fifth = 0.2. Count on 0.2, 0.4, 0.6 for 3 fifths.",
+  "a7654dfd7c": "Smaller: 1 fourth = 25 hundredths first. Then count 25, 50, 75 for 3 fourths.",
+  "2441413ab4": "Smaller: a line in 2 halves first (each 0.5). Then the line in 5 fifths.",
+  "75dfe5b6a1": "Give the first step: 20 × 5 = 100 is written. Student finds 3 × 5, then agrees or disagrees.",
+  "195c3d2f95": "Fewer: match 1 half = 0.5 only. Then 1 fourth, then 1 fifth.",
+  "b81400f746": "Give the first step: 5 × 2 = 10 is written. Student finds 2 × 2.",
+  "6047595701": "Pattern first: count in 0.25s: 0, 0.25, 0.5, 0.75, 1. Then fill the line.",
+  "a3f37bb620": "Smaller: 1 twentieth = 5 hundredths first. Then 9 twentieths.",
+  "d898226b07": "Fewer: do 1 fifth = 0.5 only. Say 1 fifth = 20 hundredths first.",
+  "4d428e39aa": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "add7e3248d": "Prerequisite first: 1 fifth = 0.2. Count on 0.2, 0.4, 0.6, 0.8 for 4 fifths.",
+  "2797ccbc02": "Choice of 2: 0.34 or 0.75? Say 1 fourth = 0.25 first.",
+  "c38f3c4338": "Fewer: write 0.5 = 5 tenths only. Then ask, is that 1 half?",
+  "adf025d43f": "Prerequisite first: 1 fourth = 25 hundredths. Then ask, is 0.4 the same as 0.25?",
+  "6dfaac1245": "Smaller: count 1 fifth on a 0 to 1 line with 5 equal jumps first; then say 1 fifth = 2 tenths = 0.2."
+ }
+}

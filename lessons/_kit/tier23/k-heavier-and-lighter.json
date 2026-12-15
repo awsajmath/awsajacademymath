@@ -1,0 +1,30 @@
+{
+ "slug": "k-heavier-and-lighter",
+ "lines": {
+  "d032b37fc7": "Smaller: 1 + 1 first, then 2 + 2.",
+  "f40456db34": "Pattern first: 18, 19, 20, then 28, 29, 30. Then 48, 49, ?",
+  "0662940148": "Smaller: 3 take away 1 first, then 6 take away 1. Say the number before.",
+  "cde692a5df": "Smaller: towers of 3 and 2 first, 1 extra. Then 7 and 4.",
+  "b32581e42e": "Act it out: student pretends to lift a melon, then a paper clip. Ask, which was hard?",
+  "bdbb656db6": "Smaller: 3 red and 2 blue first. Match, then ask, which has extra?",
+  "c516736192": "Act it out: student pretends to lift a pencil, then a book. Ask, which was easy?",
+  "8a7edfc2b4": "Act it out: arms are a scale. The heavy hand goes down, the light hand goes up.",
+  "62f00bf699": "Point: student points to the low side, says down is heavier, then circles.",
+  "abba46ac40": "Point: student points to the high side, says up is lighter, then circles.",
+  "2c99d3a9b4": "Choice of 2: down or level? Ask, is one side lower?",
+  "2c5989bb40": "Point: student points to the low side, says down is heavier, then circles.",
+  "6b382156f8": "Say it first: down is heavier. Then ask, which side is down?",
+  "8bfa4c04ad": "Say it first: up is lighter. Then ask, is the ball up or down?",
+  "09c951aeb1": "Fewer: ask 1 word at a time. Is a car heavy? Is a car large?",
+  "ced969563f": "Point: student points to the low side, says down is heavier, then circles.",
+  "8c36aa03ea": "Point: student points to the high side, says up is lighter, then circles.",
+  "0aa8b5b859": "Choice of 2: heavier or lighter? Point to the car side first.",
+  "e78afd0187": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "ae9db43840": "Choice of 2: down or level? Ask, is one side lower?",
+  "9081c4ebc5": "Fewer: show only picture A. Ask, is the ball side up?",
+  "58986826e6": "Say it first: down is heavier. Then ask, which side is down?",
+  "fadb2ca86b": "Fewer: ask 1 word at a time. Is a paper clip light? Is it small?",
+  "1591dbb479": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1c81c76bcf": "Prerequisite first: book or pencil, which is heavier? Then find the scale with the book down."
+ }
+}

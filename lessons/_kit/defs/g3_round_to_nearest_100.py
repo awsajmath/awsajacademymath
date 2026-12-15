@@ -273,7 +273,7 @@ done(L, warm=[
       "Writing 7/3 (shaded over white). Response: “Count ALL the parts for the bottom.”", [FB(10, 7)],
       S(["Fold a strip into 10 parts. Shade 7.", "7 out of 10 parts."], ["Draw the bar. Write 1 to 10 in the parts.", "Circle the shaded ones: 7."], "“7 out of 10 equal parts is 7 tenths.”", [FB(10, 7)])),
     W("In this box we find how much longer the desk is: 76 cm and 48 cm.", ["Longer means the difference.", "Count on from 48 to 50: 2. From 50 to 76: 26.", "2 + 26 = 28 cm."],
-      "How much longer: subtract or count on.", "Frame: “The desk is ___ cm longer.”", "Use a number line from 48 to 76.",
+      "Compare: find the gap, subtract or count on.", "Frame: “The desk is ___ cm longer.”", "Use a number line from 48 to 76.",
       "Writing 124 (adds). Response: “How much LONGER? Find the difference.”", [NL(40, 80, 2, labels=[40, 48, 50, 60, 70, 76, 80], jumps=[[48, 50, "+2"], [50, 76, "+26"]])],
       S(["Lay a 76 cm strip next to a 48 cm strip.", "Measure the extra part: 28 cm."], ["Draw a number line from 48 to 76.", "Jump +2 to 50, then +26 to 76: 28."], "“The difference is the extra part.”",
         [{"k": "barmodel", "mode": "compare", "a": 76, "b": 48, "diff": "?", "unit": "cm"}])),

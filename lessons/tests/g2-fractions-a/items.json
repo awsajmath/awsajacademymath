@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W27",
+   "test_week": "W23",
    "lessons": [
     {
      "id": "G2_Partition_rectangle_rows_columns_squares",
      "title": "Partition a rectangle into rows and columns of squares",
-     "week": "W26",
+     "week": "W22",
      "codes": [
       "2.G.A.2"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G2_Understand_the_whole",
      "title": "Understand the whole",
-     "week": "W27",
+     "week": "W23",
      "codes": [
       "2.G.A.3",
       "3.NF.A.1"
@@ -108,7 +108,7 @@
      "name": "Pre-assessment",
      "paper": "g2-fractions-a/standard-pre.pdf",
      "key": "g2-fractions-a/standard-pre-key.pdf",
-     "pages": 2,
+     "pages": 4,
      "minutes": 4,
      "items": [
       {
@@ -138,12 +138,12 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-pre-1.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W26",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "rect_grid"
        },
@@ -176,12 +176,12 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-pre-2.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W26",
+        "week": "W22",
         "problem": "You Do 2",
         "helper": "rect_grid"
        },
@@ -214,12 +214,12 @@
        "answer_line": "___ thirds = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-pre-3.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W27",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "BAR"
        },
@@ -256,19 +256,21 @@
        "answer_line": "1 third 1 half 2 halves",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-pre-4.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W27",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "BAR"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
      "name": "Post-assessment",
@@ -304,12 +306,12 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-post-1.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W26",
+        "week": "W22",
         "problem": "You Do 3",
         "helper": "rect_grid"
        },
@@ -342,12 +344,12 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-post-2.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W26",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -380,12 +382,12 @@
        "answer_line": "___ halves = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-post-3.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W27",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "PIE"
        },
@@ -401,13 +403,13 @@
        "review": false,
        "ccss_label": "2.G.A.3",
        "prompt": "Shade more parts to make 1 whole.",
-       "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "form_prompt": "Shade more parts to make 1 whole. I shade ___ more thirds.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2"
        ],
        "paper_answer": "Shade 2 more",
        "answer_full": "Shade 2 more. 1 third and 2 thirds make 1 whole.",
@@ -418,12 +420,12 @@
        "answer_line": "I shade ___ more thirds.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-standard-post-4.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W27",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "BAR"
        },
@@ -437,12 +439,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W28",
+   "test_week": "W23",
    "lessons": [
     {
      "id": "G2_Partition_rectangle_rows_columns_squares",
      "title": "Partition a rectangle into rows and columns of squares",
-     "week": "W26",
+     "week": "W22",
      "codes": [
       "2.G.A.2"
      ],
@@ -451,7 +453,7 @@
     {
      "id": "G2_Understand_the_whole",
      "title": "Understand the whole",
-     "week": "W28",
+     "week": "W23",
      "codes": [
       "2.G.A.3",
       "3.NF.A.1"
@@ -518,7 +520,7 @@
      "name": "Pre-assessment",
      "paper": "g2-fractions-a/priority-pre.pdf",
      "key": "g2-fractions-a/priority-pre-key.pdf",
-     "pages": 2,
+     "pages": 4,
      "minutes": 4,
      "items": [
       {
@@ -548,12 +550,12 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-pre-1.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W26",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "rect_grid"
        },
@@ -586,12 +588,12 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-pre-2.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W26",
+        "week": "W22",
         "problem": "You Do 2",
         "helper": "rect_grid"
        },
@@ -624,12 +626,12 @@
        "answer_line": "___ thirds = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-pre-3.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W28",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "BAR"
        },
@@ -666,19 +668,21 @@
        "answer_line": "1 third 1 half 2 halves",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-pre-4.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W28",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "BAR"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
      "name": "Post-assessment",
@@ -714,12 +718,12 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-post-1.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W26",
+        "week": "W22",
         "problem": "You Do 3",
         "helper": "rect_grid"
        },
@@ -752,12 +756,12 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-post-2.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W26",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -790,12 +794,12 @@
        "answer_line": "___ halves = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-post-3.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W28",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "PIE"
        },
@@ -811,13 +815,13 @@
        "review": false,
        "ccss_label": "2.G.A.3",
        "prompt": "Shade more parts to make 1 whole.",
-       "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "form_prompt": "Shade more parts to make 1 whole. I shade ___ more thirds.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2"
        ],
        "paper_answer": "Shade 2 more",
        "answer_full": "Shade 2 more. 1 third and 2 thirds make 1 whole.",
@@ -828,12 +832,12 @@
        "answer_line": "I shade ___ more thirds.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-priority-post-4.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W28",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "BAR"
        },
@@ -847,12 +851,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W28",
+   "test_week": "W23",
    "lessons": [
     {
      "id": "G2_Partition_rectangle_rows_columns_squares",
      "title": "Partition a rectangle into rows and columns of squares",
-     "week": "W26",
+     "week": "W22",
      "codes": [
       "2.G.A.2"
      ],
@@ -861,7 +865,7 @@
     {
      "id": "G2_Understand_the_whole",
      "title": "Understand the whole",
-     "week": "W28",
+     "week": "W23",
      "codes": [
       "2.G.A.3",
       "3.NF.A.1"
@@ -928,7 +932,7 @@
      "name": "Pre-assessment",
      "paper": "g2-fractions-a/essential-pre.pdf",
      "key": "g2-fractions-a/essential-pre-key.pdf",
-     "pages": 2,
+     "pages": 4,
      "minutes": 4,
      "items": [
       {
@@ -958,12 +962,12 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-pre-1.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W26",
+        "week": "W22",
         "problem": "You Do 1",
         "helper": "rect_grid"
        },
@@ -996,12 +1000,12 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-pre-2.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W26",
+        "week": "W22",
         "problem": "You Do 2",
         "helper": "rect_grid"
        },
@@ -1034,12 +1038,12 @@
        "answer_line": "___ thirds = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-pre-3.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W28",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "BAR"
        },
@@ -1076,19 +1080,21 @@
        "answer_line": "1 third 1 half 2 halves",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-pre-4.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W28",
+        "week": "W23",
         "problem": "Exit ticket 2",
         "helper": "BAR"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
      "name": "Post-assessment",
@@ -1124,12 +1130,12 @@
        "answer_line": "___ rows ___ in each row ___ squares",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-post-1.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-1.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W26",
+        "week": "W22",
         "problem": "You Do 3",
         "helper": "rect_grid"
        },
@@ -1162,12 +1168,12 @@
        "answer_line": "___ squares",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-post-2.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-2.png",
        "source_lesson": {
         "id": "G2_Partition_rectangle_rows_columns_squares",
         "title": "Partition a rectangle into rows and columns of squares",
         "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "week": "W26",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1200,12 +1206,12 @@
        "answer_line": "___ halves = 1 whole",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-post-3.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W28",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "PIE"
        },
@@ -1221,13 +1227,13 @@
        "review": false,
        "ccss_label": "2.G.A.3",
        "prompt": "Shade more parts to make 1 whole.",
-       "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "form_prompt": "Shade more parts to make 1 whole. I shade ___ more thirds.",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2"
        ],
        "paper_answer": "Shade 2 more",
        "answer_full": "Shade 2 more. 1 third and 2 thirds make 1 whole.",
@@ -1238,12 +1244,12 @@
        "answer_line": "I shade ___ more thirds.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-fractions-a/paper/G2_G_1-essential-post-4.png",
+       "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g2-understand-the-whole/",
-        "week": "W28",
+        "week": "W23",
         "problem": "You Do 2",
         "helper": "BAR"
        },
@@ -1254,5 +1260,369 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "PK",
+   "K",
+   "G1"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (PK4) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below PK4; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": false,
+  "notes": [],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G2_Partition_rectangle_rows_columns_squares",
+    "key_title": "Partition a rectangle into rows and columns of squares",
+    "key_slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+    "ccss": [
+     "2.G.A.2"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-decompose-shapes",
+      "lesson": "PK_Decompose_shapes",
+      "title": "Decompose shapes"
+     },
+     "K": {
+      "slug": "k-compose-shapes-from-smaller-shapes",
+      "lesson": "K_Compose_shapes",
+      "title": "Compose shapes from smaller shapes"
+     },
+     "G1": {
+      "slug": "g1-equal-and-unequal-parts",
+      "lesson": "G1_Equal_and_unequal_parts",
+      "title": "Equal and unequal parts"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G2_Understand_the_whole",
+    "key_title": "Understand the whole",
+    "key_slug": "g2-understand-the-whole",
+    "ccss": [
+     "2.G.A.3"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-compose-shapes",
+      "lesson": "PK_Compose_shapes",
+      "title": "Compose shapes"
+     },
+     "K": {
+      "slug": "k-recognise-and-name-2d-shapes",
+      "lesson": "K_Recognise_and_name_2D_shapes",
+      "title": "Recognize and name 2D shapes"
+     },
+     "G1": {
+      "slug": "g1-compose-and-recompose-shapes",
+      "lesson": "G1_Compose_and_recompose_shapes",
+      "title": "Compose and recompose shapes"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 6,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G2.G.1 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Decompose_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.G.1 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of PK_Compose_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.G.1 Part 1 3",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of K_Compose_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.G.1 Part 1 4",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of K_Recognise_and_name_2D_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.G.1 Part 1 5",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G1_Equal_and_unequal_parts as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.G.1 Part 1 6",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G1_Compose_and_recompose_shapes as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G2_G_1-part1-PK-1",
+    "n": 1,
+    "ccss": [
+     "K.G.B.6"
+    ],
+    "review": false,
+    "ccss_label": "K.G.B.6",
+    "prompt": "Cut the rectangle on the line. Circle the shapes you make.",
+    "form_prompt": "Cut the rectangle on the line. Circle the shapes you make.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "the 2 triangles",
+    "accept": [
+     "the 2 triangles"
+    ],
+    "paper_answer": "the 2 triangles",
+    "answer_full": "the 2 triangles (in the middle); then the child puts them together to make a new shape",
+    "points": 1,
+    "help": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Cut the rectangle on the line. Circle the shapes you make.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-part1-PK-1.png",
+    "source_lesson": {
+     "id": "PK_Decompose_shapes",
+     "title": "Decompose shapes",
+     "url": "/lessons/pk-decompose-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "side"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 1,
+    "rung": "pk-decompose-shapes"
+   },
+   {
+    "id": "G2_G_1-part1-PK-2",
+    "n": 2,
+    "ccss": [
+     "K.G.B.6"
+    ],
+    "review": false,
+    "ccss_label": "K.G.B.6",
+    "prompt": "Count the pieces. Circle the number.",
+    "form_prompt": "Count the pieces. Circle the number.",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "3",
+    "accept": [
+     "3"
+    ],
+    "paper_answer": "3",
+    "answer_full": "3",
+    "points": 1,
+    "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-part1-PK-2.png",
+    "source_lesson": {
+     "id": "PK_Compose_shapes",
+     "title": "Compose shapes",
+     "url": "/lessons/pk-compose-shapes/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "stack"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 2,
+    "rung": "pk-compose-shapes"
+   },
+   {
+    "id": "G2_G_1-part1-K-1",
+    "n": 3,
+    "ccss": [
+     "K.G.B.6"
+    ],
+    "review": false,
+    "ccss_label": "K.G.B.6",
+    "prompt": "Circle the shape the 2 triangles make.",
+    "form_prompt": "Circle the shape the 2 triangles make.",
+    "form": "as on paper",
+    "kind": "choice",
+    "choices": [
+     "circle",
+     "rectangle"
+    ],
+    "answer": "rectangle",
+    "accept": [
+     "rectangle"
+    ],
+    "paper_answer": "rectangle",
+    "answer_full": "rectangle",
+    "points": 1,
+    "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "circle rectangle",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-part1-K-1.png",
+    "source_lesson": {
+     "id": "K_Compose_shapes",
+     "title": "Compose shapes from smaller shapes",
+     "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "join"
+    },
+    "how": "as in the lesson, no number to change, choices in a new order",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 1,
+    "rung": "k-compose-shapes-from-smaller-shapes"
+   },
+   {
+    "id": "G2_G_1-part1-K-2",
+    "n": 4,
+    "ccss": [
+     "K.G.A.2",
+     "K.G.A.3"
+    ],
+    "review": false,
+    "ccss_label": "K.G.A.2 · K.G.A.3",
+    "prompt": "Circle the triangles.",
+    "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "B and C",
+    "answer_full": "B and C",
+    "points": 1,
+    "help": "Say: \"Circle the triangles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the triangles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-part1-K-2.png",
+    "source_lesson": {
+     "id": "K_Recognise_and_name_2D_shapes",
+     "title": "Recognize and name 2D shapes",
+     "url": "/lessons/k-recognise-and-name-2d-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "row"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 2,
+    "rung": "k-recognise-and-name-2d-shapes"
+   },
+   {
+    "id": "G2_G_1-part1-G1-1",
+    "n": 5,
+    "ccss": [
+     "1.G.A.3"
+    ],
+    "review": false,
+    "ccss_label": "1.G.A.3",
+    "prompt": "Draw 1 line. Split the square into 2 equal parts.",
+    "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "middle",
+    "accept": [
+     "middle"
+    ],
+    "paper_answer": "A line down the middle, across the middle or corner to corner",
+    "answer_full": "A line down the middle, across the middle or corner to corner.",
+    "points": 1,
+    "help": "Say: \"Draw 1 line. Split the square into 2 equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Draw 1 line. Split the square into 2 equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-part1-G1-1.png",
+    "source_lesson": {
+     "id": "G1_Equal_and_unequal_parts",
+     "title": "Equal and unequal parts",
+     "url": "/lessons/g1-equal-and-unequal-parts/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "blank"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 1,
+    "rung": "g1-equal-and-unequal-parts"
+   },
+   {
+    "id": "G2_G_1-part1-G1-2",
+    "n": 6,
+    "ccss": [
+     "1.G.A.2"
+    ],
+    "review": false,
+    "ccss_label": "1.G.A.2",
+    "prompt": "Circle the shape the 2 triangles make.",
+    "form_prompt": "Circle the shape the 2 triangles make.",
+    "form": "as on paper",
+    "kind": "choice",
+    "choices": [
+     "circle",
+     "square"
+    ],
+    "answer": "square",
+    "accept": [
+     "square"
+    ],
+    "paper_answer": "square",
+    "answer_full": "square",
+    "points": 1,
+    "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"square\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"square\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "circle square",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-fractions-a/img/G2_G_1-part1-G1-2.png",
+    "source_lesson": {
+     "id": "G1_Compose_and_recompose_shapes",
+     "title": "Compose and recompose shapes",
+     "url": "/lessons/g1-compose-and-recompose-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "join"
+    },
+    "how": "as in the lesson, no number to change, choices in a new order",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 2,
+    "rung": "g1-compose-and-recompose-shapes"
+   }
+  ]
  }
 }

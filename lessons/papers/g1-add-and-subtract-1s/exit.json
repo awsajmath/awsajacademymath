@@ -1,0 +1,67 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Add and subtract 1s",
+  "grade": "G1",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G1_Add_and_subtract_1s-exit-1",
+   "n": 1,
+   "prompt": "Find the answers.",
+   "kind": "text",
+   "answer_line": "34 + 5 = ___\n78 − 6 = ___",
+   "read_aloud": "Say: \"Find the answers.\"",
+   "ccss": "1.OA.C.5, 1.NBT.C.4",
+   "source_lesson": {
+    "title": "Add and subtract 1s",
+    "url": "lessons/g1-add-and-subtract-1s/",
+    "problem": "Exit 1"
+   },
+   "answer": "39; 72",
+   "answer_full": "39; 72",
+   "work": "<p class=\"frame\">34 + 5 = <span class=\"box\"></span></p><p class=\"frame\">78 − 6 = <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we add and subtract ones.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; base 10 allowed."
+   }
+  },
+  {
+   "id": "G1_Add_and_subtract_1s-exit-2",
+   "n": 2,
+   "prompt": "Start at 18. Count back 5. Where do you end?",
+   "kind": "number",
+   "answer_line": "I end at ___ .",
+   "read_aloud": "Say: \"Start at 18. Count back 5. Where do you end?\"",
+   "ccss": "1.OA.C.5, 1.NBT.C.4",
+   "source_lesson": {
+    "title": "Add and subtract 1s",
+    "url": "lessons/g1-add-and-subtract-1s/",
+    "problem": "Exit 2"
+   },
+   "answer": "13",
+   "answer_full": "13",
+   "work": "<p class=\"frame\">I end at <span class=\"box\"></span>.</p>",
+   "boxes": 2,
+   "teacher": {
+    "introduce": "In this problem we count back.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

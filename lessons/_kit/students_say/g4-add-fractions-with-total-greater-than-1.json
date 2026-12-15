@@ -1,0 +1,30 @@
+{
+ "slug": "g4-add-fractions-with-total-greater-than-1",
+ "scripts": {
+  "f0eb759b14": "Divide *undoes* multiply. / 6 × 9 = 54. | 54 ÷ 6 = [9].",
+  "c6805b1475": "4,682 is between / 4,600 and 4,700. / It is *closer* to 4,700. | 4,682 rounds to [4,700].",
+  "90b0b73a86": "3 *times as many* / means 3 groups of 4. | 4 × 3 = [12]. / Sara has [12] pens.",
+  "605a635d5e": "23 is 20 and 3. / I *multiply* each part by 4. | 80 + 12 = 92. / 23 × 4 = [92].",
+  "24a55a83ca": "12 is a multiple of 4. / I make the *same denominator*. / 3 fourths = 9 twelfths. | 9 twelfths + 1 twelfth / = [10] twelfths.",
+  "08ea8e309c": "6 sixths make / *1 whole*. | 9 − 6 = 3. / 9 sixths = [1 and 3 sixths].",
+  "fb0716de97": "3 × 2 = 6. / I multiply *top and bottom* by 2. | 2 thirds = [4] sixths.",
+  "01c6a5653f": "6 sixths make *1 whole*. / 9 sixths is 6 sixths / and 3 sixths more. | 4 sixths + 5 sixths / = [9] sixths / = [1 and 3 sixths].",
+  "00d6127613": "6 is a multiple of 3. / I make the *same denominator*. / 2 thirds = 4 sixths. | 4 sixths + 5 sixths / = [9 sixths] / = [1 and 3 sixths].",
+  "81785115a8": "12 is a multiple of 4. / *Same denominator*: / 3 fourths = 9 twelfths. | 9 twelfths + 7 twelfths / = [16 twelfths] / = [1 and 4 twelfths].",
+  "1b60fe9121": "20 is a multiple of 5. / *Same denominator*: / 4 fifths = 16 twentieths. | 11 twentieths + 16 twentieths / = [27 twentieths] / = [1 and 7 twentieths].",
+  "99a0c786e2": "4 is a multiple of 2. / I make the *same denominator*. / 1 half = 2 fourths. | 2 fourths + 3 fourths / = [5 fourths] / = [1 and 1 fourth].",
+  "c05f20d422": "10 is a multiple of 5. / I make the *same denominator*. / 4 fifths = 8 tenths. | 8 tenths + 7 tenths / = [15 tenths] / = [1 and 5 tenths].",
+  "93423bc08e": "8 is a multiple of 2. / I make the *same denominator*. / 1 half = 4 eighths. | 7 eighths + 4 eighths / = [11 eighths] / = [1 and 3 eighths].",
+  "fcb8547ac0": "1 half = 3 sixths. / 5 sixths + 3 sixths. / 6 sixths make *1 whole*. | [8] sixths = [1 and 2 sixths], / not 2 and 2 sixths. / I circle [No].",
+  "84af3edaab": "8 is a multiple of 2. / I make the *same denominator*. / 1 half = 4 eighths. | 4 eighths + 5 eighths / = [9 eighths] / = [1 and 1 eighth].",
+  "ce200b46fe": "6 is a multiple of 3. / I make the *same denominator*. / 1 third = 2 sixths. | 5 sixths + 2 sixths / = [7 sixths] / = [1 and 1 sixth].",
+  "8541456eb8": "12 is a multiple of 6. / *Same denominator*: / 5 sixths = 10 twelfths. | 10 twelfths + 5 twelfths / = [15 twelfths] / = [1 and 3 twelfths].",
+  "8a0a8093c6": "3 fifths = 6 tenths. / 1 half = 5 tenths. / All the denominators are *10*. | 6 + 5 + 6 = 17. / 17 tenths = [1 and 7 tenths].",
+  "1dcab36720": "12 is a multiple of 4. / *Same denominator*: / 3 fourths = 9 twelfths. | 9 twelfths + 5 twelfths / = [14 twelfths] / = [1 and 2 twelfths].",
+  "56ac76db10": "20 is a multiple of 5. / *Same denominator*: / 4 fifths = 16 twentieths. | 16 twentieths + 7 twentieths / = [23 twentieths] / = [1 and 3 twentieths].",
+  "912b08566d": "10 is a multiple of 5. / I make the *same denominator*. / 3 fifths = 6 tenths. | 6 tenths + 7 tenths / = [13 tenths] / = [1 and 3 tenths].",
+  "9743e1f830": "9 is a multiple of 3. / I make the *same denominator*. / 2 thirds = 6 ninths. | 7 ninths + 6 ninths / = [13 ninths] / = [1 and 4 ninths].",
+  "975c1330c0": "8 is a multiple of 4. / I make the *same denominator*. / 3 fourths = 6 eighths. | 6 eighths + 5 eighths / = [11] eighths. / Ali walks [1 and 3 eighths] km.",
+  "b7de733b46": "2 thirds = 6 ninths. / 1 and 2 ninths / = *11 ninths*. | 6 + [5] = 11. / The missing numerator is [5]."
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "slug": "g5-round-decimals",
+ "lines": {
+  "82126d6fd0": "Give the fact: 7 × 10 = 70 is written. Student takes away 1 seven.",
+  "4cb6775f15": "Smaller: compare 0.68 and 0.7 first (68 and 70 hundredths). Then the full numbers.",
+  "cb19ac4440": "Give the first step: 1 fourth of 24 is 6 is written. Student takes 3 of them.",
+  "88db493590": "Give the split: 56 × 40 = 2,240 and 56 × 7 = 392 are written. Student adds them.",
+  "6ba882ac11": "Give the first step: 1 fourth of 24 is 6 is written. Student takes 3 of them.",
+  "c292399808": "Smaller: round 72 to the nearest 10 first. Then 4,372 to the nearest 100.",
+  "b6d7a27602": "Smaller: 0 to 1 in tenths first. Point to 0.7. Then 2 to 3.",
+  "eed7bcde5c": "Smaller: 5.2 first (1 decimal place). Then 5.213.",
+  "064da590e4": "Smaller: round 24 to the nearest 10 first. Then 2.4 to the nearest whole.",
+  "c4aaea4dd3": "Choice of 2: 6 or 7? Count the steps from 6.7 to each end.",
+  "ad265ed11b": "Give the first step: the ends 5.4 and 5.5 are written. Student marks 5.45.",
+  "01747171fd": "Give the first step: the ends 3.82 and 3.83 are written. Student marks 3.825.",
+  "ff4448c90b": "Choice of 2: 2 or 3? Count the steps from 2.8 to each end.",
+  "084002503c": "Prerequisite first: 25 rounds to 30. Then ask, 2.5 rounds to 2 or 3?",
+  "639feb2c62": "Fewer: round to the nearest whole and tenth only. Cover the digits after the place.",
+  "316e95b483": "Fewer: round to the nearest whole only. Then the tenth.",
+  "313b55ba3f": "Choice of 2: 3 or 4? Count the steps from 3.3 to each end.",
+  "4ef7126e88": "Give the first step: the ends 5.6 and 5.7 are written. Student marks 5.65.",
+  "1fa74dcf42": "Give the first step: the ends 0.8 and 0.9 are written. Student marks 0.85.",
+  "55e39a70cf": "Give the first step: 2.46 + 1.38 = 3.84 is written. Student rounds it.",
+  "3cde002265": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "decdf77d04": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "931438c6a0": "Fewer: round 7.5 and 7.09 only. Then 8.49 and 8.5.",
+  "bbdeea1c9e": "Smaller: round 2.94 to the nearest tenth first. Then 2.094.",
+  "a8b566e7ae": "Fewer: round to the nearest whole and tenth only. Then the hundredth.",
+  "38d5a91248": "Pattern first: count on in tenths: 4.8, 4.9, 5.0. Then round 4.96."
+ }
+}

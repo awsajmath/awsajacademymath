@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Scale drawing",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Scale_drawing-exit-1",
+   "n": 1,
+   "prompt": "Each square represents 2 cm. A square has sides of 8 cm. Find the squares on each side.",
+   "kind": "number",
+   "answer_line": "___ squares",
+   "read_aloud": "Say: \"Each square represents 2 cm. A square has sides of 8 cm. Find the squares on each side.\"",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Scale drawing",
+    "url": "lessons/g5-scale-drawing/",
+    "problem": "Exit 1"
+   },
+   "answer": "4",
+   "answer_full": "4",
+   "work": "<p class=\"frame\"><span class=\"box\"></span> squares</p>",
+   "boxes": 1,
+   "teacher": {
+    "introduce": "In this problem we find squares.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Scale_drawing-exit-2",
+   "n": 2,
+   "prompt": "Is B a scale drawing of A? Circle Yes or No. Explain.",
+   "kind": "text",
+   "answer_line": "Yes No",
+   "read_aloud": "Say: \"Is B a scale drawing of A? Circle Yes or No. Explain.\" Point to the picture.",
+   "ccss": "6.RP.A.3",
+   "source_lesson": {
+    "title": "Scale drawing",
+    "url": "lessons/g5-scale-drawing/",
+    "problem": "Exit 2"
+   },
+   "answer": "No. Only the height changed.",
+   "answer_full": "No. Only the height changed.",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 272\" width=\"360\" height=\"272\"><rect x=\"4\" y=\"4\" width=\"352\" height=\"264\" fill=\"white\"/><rect x=\"48\" y=\"48\" width=\"44\" height=\"44\" fill=\"#bfe0f5\"/><rect x=\"48\" y=\"92\" width=\"44\" height=\"44\" fill=\"#bfe0f5\"/><rect x=\"92\" y=\"48\" width=\"44\" height=\"44\" fill=\"#bfe0f5\"/><rect x=\"92\" y=\"92\" width=\"44\" height=\"44\" fill=\"#bfe0f5\"/><rect x=\"224\" y=\"48\" width=\"44\" height=\"44\" fill=\"#ffd98a\"/><rect x=\"224\" y=\"92\" width=\"44\" height=\"44\" fill=\"#ffd98a\"/><rect x=\"224\" y=\"136\" width=\"44\" height=\"44\" fill=\"#ffd98a\"/><rect x=\"224\" y=\"180\" width=\"44\" height=\"44\" fill=\"#ffd98a\"/><rect x=\"268\" y=\"48\" width=\"44\" height=\"44\" fill=\"#ffd98a\"/><rect x=\"268\" y=\"92\" width=\"44\" height=\"44\" fill=\"#ffd98a\"/><rect x=\"268\" y=\"136\" width=\"44\" height=\"44\" fill=\"#ffd98a\"/><rect x=\"268\" y=\"180\" width=\"44\" height=\"44\" fill=\"#ffd98a\"/><line x1=\"4\" y1=\"4\" x2=\"4\" y2=\"268\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"48\" y1=\"4\" x2=\"48\" y2=\"268\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"92\" y1=\"4\" x2=\"92\" y2=\"268\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"136\" y1=\"4\" x2=\"136\" y2=\"268\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"180\" y1=\"4\" x2=\"180\" y2=\"268\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"224\" y1=\"4\" x2=\"224\" y2=\"268\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"268\" y1=\"4\" x2=\"268\" y2=\"268\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"312\" y1=\"4\" x2=\"312\" y2=\"268\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"356\" y1=\"4\" x2=\"356\" y2=\"268\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"4\" y1=\"4\" x2=\"356\" y2=\"4\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"4\" y1=\"48\" x2=\"356\" y2=\"48\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"4\" y1=\"92\" x2=\"356\" y2=\"92\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"4\" y1=\"136\" x2=\"356\" y2=\"136\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"4\" y1=\"180\" x2=\"356\" y2=\"180\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"4\" y1=\"224\" x2=\"356\" y2=\"224\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><line x1=\"4\" y1=\"268\" x2=\"356\" y2=\"268\" stroke=\"#b9c7d6\" stroke-width=\"1.3\"/><path d=\"M48,136 H92 M48,92 V136 M92,48 H136 M136,48 V92 M92,136 H136 M136,92 V136 M48,48 H92 M48,48 V92 \" stroke=\"#222\" stroke-width=\"3.4\" stroke-linecap=\"square\" fill=\"none\"/><path d=\"M224,92 V136 M312,136 V180 M224,48 H268 M224,48 V92 M312,92 V136 M224,224 H268 M224,180 V224 M224,136 V180 M268,48 H312 M312,48 V92 M268,224 H312 M312,180 V224 \" stroke=\"#222\" stroke-width=\"3.4\" stroke-linecap=\"square\" fill=\"none\"/><text x=\"92.0\" y=\"37.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">A</text><text x=\"268.0\" y=\"37.5\" font-family=\"Andika, sans-serif\" font-size=\"32\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">B</text></svg>",
+   "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p>",
+   "teacher": {
+    "introduce": "In this problem we spot a stretch.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

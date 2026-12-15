@@ -319,3 +319,8 @@ set_support_tools(L, {
         ({"k": "equalgroups", "groups": 6, "each": 10, "total": 60}, {"k": "barmodel", "mode": "share", "total": 60, "groups": 6, "each": 10}),
     ],
 })
+
+# ---------- L3 word problems (Tim, 11 Dec): Read, Circle, Draw, Write, Solve; a Times as many bar for step 1 ----------
+import defs._wordprob as WP  # noqa: E402
+WP.rcdws(L, {}, {("youdo", 6): dict(steps=WP.two("g3", "6 cm and 7 times", "Times as many", "6 × 7 = 42", "Put together", "42 + 6 = 48", "Point to the whole."))})
+WP.put_pic(L["youdo"][6], WP.bar_svg("Times as many", 7, 6, "?", ("red", "blue")))

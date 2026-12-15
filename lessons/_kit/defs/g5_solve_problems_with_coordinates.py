@@ -68,7 +68,7 @@ L = dict(
              work=fr("{B} units"), multistep=False, a="4 (3 − (−1) = 4)"),
     ],
     youdo=[
-        dict(stars=1, prompt="A point is on the line. Its x-coordinate is 3. Find the point.", svg=G(lines=[((-5, -2), (5, -2), BLU)], pts={"P": (-3, -2)}),
+        dict(stars=1, prompt="A point is on the line. Its x-coordinate is 3. Find the point.", svg=G(lines=[((-5, -2), (5, -2), BLU)]),  # picture fixes (G5): no point P (it is not the point asked for)
              work=XY, a="(3, −2)"),
         dict(stars=1, prompt="The 2 lines cross at M. Find M.", svg=G(lines=[((-5, -1), (5, -1), BLU), ((2, -5), (2, 5), RED)]), work=XY, a="(2, −1)"),
         dict(stars=1, prompt="ABCD is a rectangle. Find D.", svg=G(lines=[((-4, 2), (1, 2), BLU), ((1, 2), (1, -3), BLU)], pts={"A": (-4, 2), "B": (1, 2), "C": (1, -3)}),

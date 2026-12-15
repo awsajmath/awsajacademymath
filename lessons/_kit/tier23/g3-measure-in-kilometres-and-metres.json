@@ -1,0 +1,28 @@
+{
+ "slug": "g3-measure-in-kilometres-and-metres",
+ "lines": {
+  "5f21056a31": "Give the fact: 6 × 10 = 60. Student takes away 1 group of 6.",
+  "3463b52060": "Smaller: 40 ÷ 10 first (4 tens). Then 460 is 46 tens.",
+  "684b779fce": "Point: student puts a finger on one side and marks it. Count each side once, back to the mark.",
+  "66012aec02": "Give the first step: ones 5 + 8 = 13 is done, 1 ten exchanged. Student adds tens, then hundreds.",
+  "5054533815": "Choice of 2: 10 or 100. Show a meter stick and count the 10s.",
+  "67942c1fb5": "Prerequisite first: 10 − 3 = 7. Then 10 hundreds − 3 hundreds.",
+  "49be74e7cc": "Choice of 2: cm or km. Hold up a pencil and ask, short or long?",
+  "27079a601d": "Say it first: kilo means 1,000. Class says 1 km = 1,000 m three times.",
+  "98913ebed5": "Smaller: 1 km = 1,000 m first, then 2 km. Then 3 km.",
+  "5c37bcfcbd": "Give the first step: 4 km = 4,000 m is written. Student adds 800.",
+  "b5032ddd59": "Choice of 2: m or km. Ask, a short walk or a long drive?",
+  "11665b3e8e": "Fewer: do 7 km 350 m only. Give the first step: 7 km = 7,000 m.",
+  "32df7c83a9": "Prerequisite first: which is more, 2 km or 1 km? Then check Tiny.",
+  "09ba389973": "Fewer: do 5 km to m only. Then 6,000 m to km.",
+  "f7543dcb4c": "Give the first step: 2 km = 2,000 m is written. Student adds 400.",
+  "f14ad8ae6f": "Give the first step: 3 km = 3,000 m is written. Student compares with 3,100.",
+  "890af4bf68": "Prerequisite first: 15 + 28 = 43. Then 1,500 + 2,800.",
+  "c347959910": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "327ce907b6": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8c668ea46f": "Choice of 2: m or km. Ask, can you walk it in 1 minute?",
+  "4c3ec49174": "Fewer: check the first fact only. Say 1 km = 1,000 m first.",
+  "6c2fcc4ad2": "Give the first step: all 3 are written in meters (1,200, 900, 2,000). Student orders them.",
+  "08baaa55bb": "Prerequisite first: 65 + ? = 100. Then 650 + ? = 1,000."
+ }
+}

@@ -149,7 +149,7 @@ for p, g in zip(L["ido"], [
     _gd(intro="In this problem we find how many dates are left.", steps=["The whole is 15.", "One part is 6 (eaten).", "A part is missing: subtract.", "15 − 6 = 9."],
         tools=[BAR(15, [6, "?"]), {"k": "numberline", "from": 0, "to": 20, "jumps": [[15, 9, "−6"]]}], point="Take from: the whole and 1 part are known, so we subtract to find the other part.", say="“Is 15 the whole or a part?”",
         student="“A part is missing, so I subtract.”", ell="Teach “left”: what is still there.", tier2="Act it out with 15 counters.", watch="Writing 21 (adds). Response: “15 is all of them. Some are eaten. Subtract.”"),
-    _gd(intro="In this problem we compare Omar and Mona.", steps=["Draw 2 bars: Mona 7, Omar 12.", "Find the gap.", "How many more: subtract.", "12 − 7 = 5."],
+    _gd(intro="In this problem we compare Omar and Mona.", steps=["Draw 2 bars: Mona 7, Omar 12.", "Find the gap.", "Compare: find the gap, subtract.", "12 − 7 = 5."],
         tools=[CMPT("Mona", 7, "Omar", 12), {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 12, "+5"]]}], point="Compare: the 2 bars start together; the extra piece of the longer bar is the difference, so we subtract.", say="“How many more is the gap.”",
         student="“Omar has 5 more stickers.”", ell="Teach “more than” with two cube towers.", tier2="Line up 7 and 12 cubes; count the extra.", watch="Writing 19 (adds). Response: “How many more is the gap. Subtract.”"),
 ]): p["guide"] = g
@@ -166,7 +166,7 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find how many apples in all.", steps=["Parts: 7 and 6.", "Whole missing: add.", "7 + 6 = 13."], tools=[BAR("?", [7, 6])],
-        point="★ The 2 parts are known and the whole is missing, so we add the parts.", tell="“In all: add the parts.”", ell="Frame: “The whole is 13.”", tier2="Use cubes in 2 colors.", watch="Writing 12. Response: “Make 10: 7 + 3, then 3 more.”"),
+        point="★ The 2 parts are known and the whole is missing, so we add the parts.", tell="“Put together: add the parts.”", ell="Frame: “The whole is 13.”", tier2="Use cubes in 2 colors.", watch="Writing 12. Response: “Make 10: 7 + 3, then 3 more.”"),
     _gd(intro="In this problem some birds fly away.", steps=["The whole is 12.", "One part is 4.", "Subtract: 12 − 4 = 8."], tools=[BAR(12, [4, "?"])],
         point="★ The whole is 12 and 4 fly away, so the part left is 12 − 4.", tell="“Fly away: they leave. Subtract.”", ell="Gesture “fly away”.", tier2="Count back 4 on a number line.", watch="Writing 16. Response: “A part is missing. Subtract.”"),
     _gd(intro="In this problem we find how many cubes in all.", steps=["Parts: 5 and 9.", "Whole missing: add.", "5 + 9 = 14."], tools=[BAR("?", [5, 9])],
@@ -413,3 +413,9 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show how many cups on your fingers or a card.', choices=[8, 9, 10], answer=9, correct_when='Shows 9 after the steps: 16 − 7 = 9 cups', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 16, 'parts': [7, '?']}),
     ],
 })
+
+# ---------- L3 word problems (Tim, 11 Dec): Read, Circle, Draw, Write, Solve, the same as G2. Every story here gets its
+# lines from the automatic pass (lessons.py, defs/_wordprob.auto): G1 class echo, M12 for missing numbers ----------
+import defs._wordprob as WP  # noqa: E402
+WP.learn(L, "g1", "Read, Circle, Draw, Write, Solve.<br>? on the whole: add.<br>? on a part: subtract.")
+WP.vpics(L)

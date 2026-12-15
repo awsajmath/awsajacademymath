@@ -1,0 +1,68 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Vertically opposite angles",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Vertically_opposite_angles-exit-1",
+   "n": 1,
+   "prompt": "Find x and y.",
+   "kind": "text",
+   "answer_line": "x = ___ °   y = ___ °",
+   "read_aloud": "Say: \"Find x and y.\" Point to the picture.",
+   "ccss": "4.MD.C.7",
+   "source_lesson": {
+    "title": "Vertically opposite angles",
+    "url": "lessons/g5-vertically-opposite-angles/",
+    "problem": "Exit 1"
+   },
+   "answer": "x = 48° (straight line); y = 132° (vertically opposite)",
+   "answer_full": "x = 48° (straight line); y = 132° (vertically opposite)",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 302\" width=\"352\" height=\"302\"><line x1=\"326.0\" y1=\"165.0\" x2=\"26.0\" y2=\"165.0\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"75.6\" y1=\"53.5\" x2=\"276.4\" y2=\"276.5\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><g transform=\"translate(176.0,165.0)\"><path d=\"M40.0,0.0 A40,40 0 0 0 -26.8,-29.7\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M-37.5,-41.6 A56,56 0 0 0 -56.0,-0.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M-40.0,-0.0 A40,40 0 0 0 26.8,29.7\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/></g><circle cx=\"176.0\" cy=\"165.0\" r=\"6\" fill=\"#222\" data-cell=\"0\"/><text x=\"225.1\" y=\"72.1\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">132°</text><text x=\"81.1\" y=\"140.1\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">x</text><text x=\"142.7\" y=\"257.0\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">y</text></svg>",
+   "work": "<p class=\"frame\">x = <span class=\"box\"></span> °&nbsp;&nbsp; y = <span class=\"box\"></span> °</p>",
+   "teacher": {
+    "introduce": "In this problem we find 2 angles.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud; no prompting."
+   }
+  },
+  {
+   "id": "G5_Vertically_opposite_angles-exit-2",
+   "n": 2,
+   "prompt": "Find a.",
+   "kind": "text",
+   "answer_line": "a = ___ °",
+   "read_aloud": "Say: \"Find a.\" Point to the picture.",
+   "ccss": "4.MD.C.7",
+   "source_lesson": {
+    "title": "Vertically opposite angles",
+    "url": "lessons/g5-vertically-opposite-angles/",
+    "problem": "Exit 2"
+   },
+   "answer": "a = 140° because vertically opposite angles are equal",
+   "answer_full": "a = 140° because vertically opposite angles are equal",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 330\" width=\"352\" height=\"330\"><line x1=\"326.0\" y1=\"146.7\" x2=\"26.0\" y2=\"146.7\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"290.9\" y1=\"50.2\" x2=\"61.1\" y2=\"243.1\" stroke=\"#222\" stroke-width=\"5\" stroke-linecap=\"round\"/><g transform=\"translate(176.0,146.7)\"><path d=\"M42.9,-36.0 A56,56 0 0 0 -56.0,-0.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/><path d=\"M-42.9,36.0 A56,56 0 0 0 56.0,0.0\" fill=\"none\" stroke=\"#2f6fd1\" stroke-width=\"3.4\"/></g><circle cx=\"176.0\" cy=\"146.7\" r=\"6\" fill=\"#222\" data-cell=\"0\"/><text x=\"142.6\" y=\"72.1\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#d62828\" text-anchor=\"middle\">a</text><text x=\"222.7\" y=\"292.3\" font-family=\"Andika, sans-serif\" font-size=\"48\" font-weight=\"700\" fill=\"#222\" text-anchor=\"middle\">140°</text></svg>",
+   "work": "<p class=\"frame\">a = <span class=\"box\"></span> °</p>",
+   "teacher": {
+    "introduce": "In this problem we find an opposite angle.",
+    "ell": "Read the question aloud.",
+    "tier2": "Read aloud."
+   }
+  }
+ ]
+}

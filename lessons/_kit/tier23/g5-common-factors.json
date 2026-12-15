@@ -1,0 +1,30 @@
+{
+ "slug": "g5-common-factors",
+ "lines": {
+  "c8eddafa22": "Give the fact: 8 × 5 = 40 is written. Student adds 1 more 8.",
+  "73b1516d56": "Choice of 2: is 7.46 closer to 7.4 or 7.5? Show 7.45 as the middle first.",
+  "75f624a63d": "Partly done: 6,000 is written as 5 thousands, 9 hundreds, 10 tens. Student subtracts each place.",
+  "ff2dc028f0": "Act it out: fold a paper square across, then corner to corner. Count the folds that match.",
+  "e6df774942": "Choice of 2: test 2 and 3 only. Ask, does it divide 16 with no remainder?",
+  "7d884a48bf": "Pattern first: count in 7s to 21: 7, 14, 21. Ask, do we land on 21?",
+  "e71783c752": "Smaller: the factors of 5 first (1 and 5). Then 11.",
+  "a16a9dcb59": "Prerequisite first: list the factors of 4 (1, 2, 4) and 6 (1, 2, 3, 6). Point to the ones in both.",
+  "c1c02e943c": "Partly done: the factors of 10 are ringed. Student finds each one in the 20 list.",
+  "7a486a0192": "Fewer: sort 1, 3 and 8 only. Ask, factor of 12? factor of 8?",
+  "b0b7aaebc3": "Choice of 2: is it 30 or 45? Give the factors of 45 and ask, which share only 1, 3, 5, 15?",
+  "e2869c1dd2": "Fewer: sort 1, 3, 5 and 8 only. Ask, factor of 15? factor of 24?",
+  "4ffefbfbda": "Partly done: factors of 12 (1, 2, 3, 4, 6, 12) are written. Student lists 20 and rings.",
+  "78f14eb748": "Smaller: 10 candies and 6 balloons first. Ask, how many equal bags? Then 35 and 25.",
+  "bd352b012a": "Pattern first: 1 × 5 = 5, 1 × 9 = 9, 1 × 13 = 13. Ask, is 1 always a factor?",
+  "ebd94d09fc": "Point: student points to each number in the 6 row and finds it in the 9 row.",
+  "5b3632eb26": "Fewer: sort 1, 4 and 5 only. Ask, factor of 8? factor of 10?",
+  "f003e7eb16": "Partly done: factors of 20 (1, 2, 4, 5, 10, 20) are written. Student lists 50 and rings.",
+  "7b290a20af": "Partly done: the common factors 1, 2, 3, 4, 6, 12 are written. Student picks the greatest.",
+  "0392e13eac": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "733feabf5e": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7319932c2d": "Fewer: test 32 ÷ 4 only. Then 44 ÷ 4.",
+  "89ce79dc98": "Fewer: do the first 2 sentences only. Divide each number.",
+  "361b67ed74": "Partly done: common factors 1, 2, 3, 6 are written. Student picks the greatest, then divides.",
+  "1f99651974": "Choice of 2: test only b) 5 and c) 6 with 20. Ask, no remainder?"
+ }
+}

@@ -7,7 +7,7 @@
 import { refuseStudentFields } from './student_guard.js';
 
 /* The same allow-list as the Worker's cors() helper (in the dashboard source): the site, the old address, and env.ALLOW_ORIGIN. */
-const ALLOWED = ['https://awsaj-math.tjm-my-worker.workers.dev', 'https://timjmills.github.io'];
+const ALLOWED = ['https://awsaj-math.tjm-my-worker.workers.dev', 'https://awsajmath.cultivatingthedigital.org', 'https://awsajmath.github.io', 'https://timjmills.github.io'];
 function allowOriginFor(o, env) {
   const list = env && env.ALLOW_ORIGIN && !ALLOWED.includes(env.ALLOW_ORIGIN) ? [...ALLOWED, env.ALLOW_ORIGIN] : ALLOWED;
   return list.includes(o) ? o : list[0];

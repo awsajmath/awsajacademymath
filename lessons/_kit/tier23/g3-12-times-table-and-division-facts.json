@@ -1,0 +1,30 @@
+{
+ "slug": "g3-12-times-table-and-division-facts",
+ "lines": {
+  "c35ead71aa": "Give the first step: double 7 is 14 is written. Student doubles 14.",
+  "5efd97c1a7": "Smaller: 10 more than 45 first, then 10 more than 485. Ask, which digit changed?",
+  "3289bb1203": "Partly done: the ones column is done (13, exchange 1 ten). Student does tens and hundreds.",
+  "ace78d30ac": "Choice of 2: is 467 closer to 460 or 470? Point on a line from 460 to 470.",
+  "83ad2c5e42": "Pattern first: 2 × 10 = 20, 3 × 10 = 30. Then 7 × 10.",
+  "c9096e3297": "Prerequisite first: double 3 is 6, double 5 is 10. Then double 7.",
+  "215c3d327f": "Give the split: 18 is 10 and 8 is written. Student doubles each part.",
+  "32c9722157": "Smaller: 1 × 12 = 10 + 2 first, then 2 × 12 = 20 + 4. Then 3 × 12.",
+  "3d83522ec3": "Smaller: 2 × 12 first (2 tens and 4 ones). Then 3 × 12.",
+  "6e4ce48704": "Give the first step: 6 × 10 = 60 is written. Student finds 6 × 2 and adds.",
+  "c233f7c772": "Prerequisite first: 12 + 12 = 24. Then ask, how many 12s in 24?",
+  "49c64baa0a": "Give the fact: 3 × 6 = 18 is written. Student doubles 18.",
+  "176b1082ab": "Choice of 2: show only bars A and B. Count in 12s along bar B.",
+  "917d5780db": "Smaller: 24 ÷ 12 first (2 tens and 4 ones). Then 48 ÷ 12.",
+  "e9c9773379": "Smaller: 2 × 12 first. 2 × 10 = 20 and 2 × 2 = 4, not 2. Then 7 × 12.",
+  "5fa881d42e": "Give the first step: 5 × 10 = 50 is written. Student finds 5 × 2 and adds.",
+  "3e2460a2fc": "Fewer: check 8 × 12 and 9 × 12 only. Then ask, is 12 × 8 the same as 8 × 12?",
+  "13d5588092": "Give the first step: 13 × 10 = 130 is written. Student finds 13 × 2 and adds.",
+  "8281015486": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "bafa8f20ef": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "df1d0b6d1c": "Smaller: 2 × 12 first (20 + 4). Then 4 × 12.",
+  "b7836ef684": "Prerequisite first: 12 + 12 + 12 = 36. Then ask, how many 12s in 36?",
+  "3d0892eccf": "Give the first step: 9 × 10 = 90 is written. Student finds 9 × 2 and adds.",
+  "951b93121d": "Fewer: do step 1 only, 6 × 12 = 72. Then give 72 − 20.",
+  "617d24157e": "Fewer: do step 1 only, 3 × 12 = 36. Then give 50 − 36."
+ }
+}

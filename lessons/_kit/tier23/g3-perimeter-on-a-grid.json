@@ -1,0 +1,30 @@
+{
+ "slug": "g3-perimeter-on-a-grid",
+ "lines": {
+  "6bd420d915": "Pattern first: count in 3s to 21: 3, 6, 9, 12, 15, 18, 21.",
+  "81b1284132": "Give the split: 150 is 100 and 50 is written. Student takes away 100, then 50.",
+  "3b34581992": "Prerequisite first: count the equal parts (4). Then count the shaded parts (3).",
+  "33c4eb9f8e": "Smaller: 56 + 28 first (exchange 10 ones for 1 ten). Then 356 + 128.",
+  "da48c5c24f": "Prerequisite first: count the equal parts (4). Then count the shaded parts (3).",
+  "f796752f92": "Smaller: a strip of 2 squares first (2 cm). Then the strip of 5.",
+  "14f4c3fb2c": "Give the first step: 8 + 8 = 16 is written. Student does 2 + 2, then adds.",
+  "7d10a75172": "Act it out: student traces around a book, then pats the cover. Ask, which one is perimeter?",
+  "0de9809c0f": "Smaller: a 2 by 1 rectangle first (2 + 1 + 2 + 1 = 6). Then 6 by 3.",
+  "807f285c44": "Give the first step: 9 + 9 = 18 is written. Student does 3 + 3, then adds.",
+  "84862a00ad": "Partly done: the top (4) and one side (2) are labeled. Student labels the others, then adds.",
+  "e992126b63": "Partly done: each side is labeled (1, 3, 2, 1, 3, 4). Student adds.",
+  "2833a0a0e3": "Partly done: 5 and 2 are labeled. Student labels the opposite sides, then adds.",
+  "92b5caa6a5": "Prerequisite first: count along the top edge only (4 cm). Then each other side.",
+  "14e34a179b": "Smaller: a 3 by 2 rectangle first (10 cm). Then the L shape.",
+  "b4a04868ef": "Smaller: a 1 cm square first (4 cm). Then the 3 cm square.",
+  "baca923c91": "Give the first step: 5 + 2 = 7 is half the way around. Student adds the other 2 sides.",
+  "f19dc05abc": "Pattern first: count in 4s to 32. Then say 8 × 4 = 32.",
+  "00ac683813": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "fd4240ab8b": "Partly done: 6 and 2 are labeled. Student labels the opposite sides, then adds.",
+  "69f64c027a": "Give the first step: the other 2 sides, 7 and 4, are written. Student adds all 4.",
+  "e11c8d1959": "Partly done: each side is labeled. Student adds the 6 numbers.",
+  "bd6d1961ba": "Partly done: each side is labeled. Student adds the 8 numbers, then circles.",
+  "312df37c36": "Smaller: draw a 3 by 3 square first (12 cm). Then cut 1 corner square to make an L.",
+  "1be53573ef": "Partly done: each side is labeled. Student adds the 6 numbers."
+ }
+}

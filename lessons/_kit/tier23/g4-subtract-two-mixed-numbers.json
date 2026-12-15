@@ -1,0 +1,30 @@
+{
+ "slug": "g4-subtract-two-mixed-numbers",
+ "lines": {
+  "8432c05063": "Give the fact: 5 × 7 = 35 is written. Student adds 1 more 7.",
+  "646ea2c1ed": "Prerequisite first: 4 + 5 = 9. Then ask, 9 − 4 = ?",
+  "a770cb56f3": "Smaller: 2 rows of 7 first (14). Then 3 rows of 7.",
+  "230b8dcd79": "Give the first step: 50 × 4 = 200 is written. Student does 8 × 4, then adds.",
+  "05f681794a": "Smaller: 2 − 1 first, then 4 − 1.",
+  "1d2d6828e8": "Give the fact: 1 fourth = 2 eighths is written. Student does 7 eighths − 2 eighths.",
+  "4d18f23cab": "Prerequisite first: 1 whole = 6 sixths. Then 1 sixth + 6 sixths = 7 sixths.",
+  "a2c5100802": "Fewer: subtract the wholes only, 3 − 1 = 2. Then the fifths, 4 − 1.",
+  "c1a5178db2": "Give the first step: 2 thirds = 6 ninths is written. Student subtracts wholes, then ninths.",
+  "47946b3afa": "Give the first step: 2 sevenths = 4 fourteenths is written. Student subtracts wholes, then parts.",
+  "3c6d47e521": "Give the first step: 3 and 2 eighths = 2 and 10 eighths is written. Student does wholes, then parts.",
+  "9bca515029": "Fewer: subtract the wholes only, 4 − 2 = 2. Then the sixths, 5 − 1.",
+  "189d5e27e8": "Give the first step: 1 half = 3 sixths is written. Student subtracts wholes, then sixths.",
+  "6c07bfc74a": "Prerequisite first: ask, is 6 fourteenths enough to take 11 fourteenths? Then show 4 and 6 fourteenths = 3 and 20 fourteenths.",
+  "52bd48bea4": "Smaller: 2 and 1 third − 2 thirds first (break 1 whole). Then 3 and 1 third − 1 and 2 thirds.",
+  "e072fdec8b": "Fewer: subtract the wholes only, 5 − 2 = 3. Then the eighths, 7 − 3.",
+  "84849d5f3c": "Fewer: subtract the wholes only, 4 − 1 = 3. Then the fifths, 4 − 1.",
+  "9e9950b13e": "Give the first step: 3 fourths = 6 eighths is written. Student subtracts wholes, then eighths.",
+  "0f0bb9d5db": "Fewer: do cut 1 only, with 6 and 1 fourth = 5 and 5 fourths written. Then cut 2.",
+  "516a46c606": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "1abf8a72b2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "44a290de0a": "Fewer: subtract the wholes only, 3 − 1 = 2. Then the sixths, 5 − 1.",
+  "356654584d": "Give the first step: 2 and 2 eighths = 1 and 10 eighths is written. Student does wholes, then parts.",
+  "cca56a5e84": "Give the first step: 4 and 1 third = 3 and 4 thirds is written. Student does wholes, then parts.",
+  "ddb2b44c68": "Fewer: do A and B only. Ask, is the first part less than the second?"
+ }
+}

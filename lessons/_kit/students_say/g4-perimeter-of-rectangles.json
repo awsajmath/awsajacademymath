@@ -1,0 +1,30 @@
+{
+ "slug": "g4-perimeter-of-rectangles",
+ "scripts": {
+  "564b8b9360": "6 nines is 6 tens / take away *1 group of 6*. | 60 − 6 = [54]. / 6 × 9 = [54].",
+  "d120f1cf68": "A *right angle* is / a square corner. / It is a quarter turn. | A right angle / is [90] degrees.",
+  "715514ddce": "I add / the *same places*. | 200 + 500 = [700]. / 250 + 500 = [750].",
+  "da4477fe31": "I *exchange* / when a column / does not have enough. | 530 − 147 = [383].",
+  "e5e8fe8262": "I start / at *0*. | The line ends at 5. / It is [5] cm.",
+  "78d022868a": "I add the *same numbers* / together first. | 8 + 8 = [16]. / 3 + 3 = [6]. / 16 + 6 = [22].",
+  "11de5c44b4": "*2 times* / is double. | 7 + 7 = [14]. / 2 × 7 = [14].",
+  "b829a749c8": "*Perimeter* is the distance / around the shape. / Each side counts once. | Opposite sides are [equal]. / 6 + 4 + 6 + 4 / = [20] cm.",
+  "4cd787d7de": "*Opposite sides* / of a rectangle are equal. / I add all 4 sides. | 8 + 5 + 8 + 5 / = [26] cm.",
+  "9d38d517ea": "2 long sides / and *2 short sides*. | 2 × 12 = [24]. / 2 × 3 = [6]. / 24 + 6 = [30] cm.",
+  "4dcba36922": "A *square* has / 4 equal sides. / So I multiply by 4. | 4 × 7 / = [28] cm.",
+  "efd73c4b27": "*Opposite sides* / of a rectangle are equal. / I add all 4 sides. | 10 + 2 + 10 + 2 / = [24] cm.",
+  "103c13c798": "A *square* has / 4 equal sides. / So I multiply by 4. | 4 × 9 / = [36] m.",
+  "7d41117a62": "I take away / *both lengths*, / then share the rest. | 26 − 20 = [6]. / 6 ÷ 2 = [3]. / The width is [3] cm.",
+  "8960e16825": "I add / *all 4 sides* / each time. | 16 cm is [true]. / 4 by 2 is 12, so [false]. / 24 cm is [true].",
+  "46e11ebc6f": "*Opposite sides* / of a rectangle are equal. / I add all 4 sides. | 6 + 3 + 6 + 3 / = [18] cm.",
+  "f5a6ee8686": "A *square* has / 4 equal sides. / So I multiply by 4. | 4 × 5 / = [20] cm.",
+  "97a108b7f3": "*Opposite sides* / of a rectangle are equal. / I add all 4 sides. | 9 + 3 + 9 + 3 / = [24] cm.",
+  "b77aa87b7c": "*Divide* undoes multiply. / 4 equal sides / make 100 mm. | 100 ÷ 4 = [25]. / 1 side is [25] mm.",
+  "c31b7e7702": "*Opposite sides* / of a rectangle are equal. / I add all 4 sides. | 7 + 4 + 7 + 4 / = [22] cm.",
+  "45e4c961a9": "*Divide* undoes multiply. / 4 equal sides / make 36 cm. | 36 ÷ 4 = [9]. / 1 side is [9] cm.",
+  "1ea36ff8f5": "*Opposite sides* / of a rectangle are equal. / I add all 4 sides. | 4 + 2 + 4 + 2 / = [12] cm.",
+  "ac31917dca": "2 long sides / and *2 short sides*. | 2 × 15 = [30]. / 2 × 4 = [8]. / 30 + 8 = [38] m.",
+  "05788e7849": "Length + width / is *half* the perimeter. / Half of 20 is 10. | 6 + 4, 8 + 2 / and 5 + 5 make 10. / I circle [a], [b] and [c].",
+  "fbee0677a2": "Length + width / is *half* the perimeter. / Half of 18 is 9. | [5] by [4] / and [6] by [3]."
+ }
+}

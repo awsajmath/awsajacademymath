@@ -549,13 +549,18 @@ def _fact_item(n, f, slug, kind):
         if line.endswith('= ___') and line.count('___') == 1: prompt, display = line[:-4].rstrip(), 'sign'
         elif '___' in line: prompt, display = ('Write <, > or =.' if str(f['answer']) in ('<', '>', '=') else 'Fill in the box.'), 'sentence'
         else: prompt, display = line, 'sign'
+    elif form == 'seq':
+        # a counting sequence ("20, 30, 40,"; M13, Tim 10 Dec, option B): the answer box sits IN the sequence at the
+        # missing place, on one line with the numbers ("20, 30, 40, [box]"), never apart from them; the paper player draws
+        # the line with its box in the question line (paper.js seqFact)
+        prompt, display = e, 'seq'
     else:
-        prompt, display = (e if form == 'seq' else f'{e} ='), 'sign'
-    line = e.replace('□', '___').strip() if form == 'mental' else prompt
+        prompt, display = f'{e} =', 'sign'
+    line = e.replace('□', '___').strip() if form == 'mental' else f'{e.rstrip()} ___' if form == 'seq' else prompt
     said = line if display == 'sentence' else prompt
     it = {'id': f'{slug}-{kind}-f{n}', 'n': n, 'prompt': prompt, 'kind': 'number', 'boxes': ndig(f['answer']),
           'display': display, 'read_aloud': f'Say: "{said.replace("___", "blank").replace("=", "equals").replace("÷", "divided by").replace("×", "times")}"',
-          'teacher': {'say': f'{f["stage_name"]} ({f["role"]}).'}, 'answer_line': line if display == 'sentence' else None,
+          'teacher': {'say': f'{f["stage_name"]} ({f["role"]}).'}, 'answer_line': line if display in ('sentence', 'seq') else None,
           'fluency': {'stage': f['stage'], 'name': f['stage_name'], 'source': f['src'], 'role': f['role']},
           'answer': f['answer'], 'paper_answer': f['answer']}
     svg, ph = fact_pic_paper(f, slug.split('-')[0] in ('pk', 'k'))

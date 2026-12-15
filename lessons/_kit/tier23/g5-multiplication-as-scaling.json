@@ -1,0 +1,32 @@
+{
+ "slug": "g5-multiplication-as-scaling",
+ "lines": {
+  "0e8bdbda35": "Give the fact: 10 × 7 = 70 is written. Student takes away one 7.",
+  "7b2116eab5": "Say it first: 3 apples and 2 apples is 5 apples. Then 3 eighths and 2 eighths.",
+  "136a2b216f": "Partly done: the ones are done (exchange 1 ten, 14 − 8 = 6). Student does the tens, hundreds and thousands.",
+  "d81c94dc64": "Smaller: a 4 cm by 3 cm rectangle first (12 cm²). Then 8 cm by 3 cm.",
+  "d9a072022c": "Pattern first: 1 half of 2, then 1 half of 4. Then 1 half of 6.",
+  "7190790e9a": "Give the first step: 3 × 1 = 3 is written. Student multiplies the denominators.",
+  "eabfdecd7a": "Choice of 2: 3 fourths or 5 fourths. Ask, which is more than 4 fourths, 1 whole?",
+  "d71415d06a": "Prerequisite first: 4 fourths = 1 whole. Then ask, is 5 fourths greater or less than 1?",
+  "4ff1bccf99": "Pair it: 2 × 6 = 12, then 1 half × 6 = 3. Ask, which made 6 greater, which made it less?",
+  "9ec470a012": "Pair it: 1 × 6 = 6, then 2 × 6 = 12. Ask, did it get greater?",
+  "88f4b84938": "Pair it: 1 × 6 = 6, then 1 half × 6 = 3. Ask, did it get less?",
+  "0d8230b638": "Choice of 2: show only < and >. Ask first, is 3 fourths a whole bar?",
+  "7a0b99d379": "Prerequisite first: 4 fourths = 1 whole, so 5 fourths is more than 1. Then compare.",
+  "137b8fa973": "Choice of 2: is 2 thirds more or less than 1 whole? Then circle < or >.",
+  "22fa27cd36": "Prerequisite first: 1 × 12 = 12. Then show 4 fourths make 1 whole.",
+  "b7969f47b0": "Smaller: 2 times as long first (8 × 2 = 16). Then 3 times as long.",
+  "9baffdde52": "Pair it: 1 × 4 = 4, then 3 × 4 = 12. Ask, did it get greater?",
+  "e26408f668": "Pair it: 1 × 10 = 10, then 1 half × 10 = 5. Ask, did it get less?",
+  "7376091a43": "Choice of 2: is 1 third more or less than 1 whole? Then circle < or >.",
+  "0ff752fdd4": "Prerequisite first: 5 fifths = 1 whole, so 6 fifths is more than 1. Then compare.",
+  "ce1a12c237": "Fewer: compare 3 fourths and 5 thirds only. Ask, which is more than 1 whole?",
+  "e03d33f94e": "Prerequisite first: compare 1 half of 6 and 1 third of 6 (3 and 2). Then compare A and B.",
+  "eecda9a63f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "4464d798cb": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d63597d5de": "Prerequisite first: compare 1 half of 8 and 1 fourth of 8 (4 and 2). Then compare A and B.",
+  "726c384338": "Give the first step: 1 third of 30 = 10 is written. Student finds 2 thirds.",
+  "de46262455": "Partly done: 8 × 1 half is written. Student finds the product and compares it with 8."
+ }
+}

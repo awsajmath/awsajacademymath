@@ -1,0 +1,30 @@
+{
+ "slug": "g4-multiples-of-10-100-and-1000",
+ "lines": {
+  "eca2006012": "Give the fact: 5 × 8 = 40 and 2 × 8 = 16 are written. Student adds them.",
+  "ab0d27197e": "Smaller: 56 + 78 first (exchange 1 ten). Then 456 + 378.",
+  "81e9571fd9": "Choice of 2: is 6,482 closer to 6,400 or 6,500? Point on a line from 6,400 to 6,500.",
+  "5501e7bf6a": "Smaller: a 3 cm by 2 cm rectangle first (6 squares). Then 6 cm by 4 cm.",
+  "cc0c9a5fbe": "Prerequisite first: 2 × 10 = 20 and 4 × 10 = 40. Then 24 × 10.",
+  "ae0683d58f": "Choice of 2: is 480 ÷ 10 equal to 48 or 4,800?",
+  "0740ac2267": "Give the fact: 5 × 4 = 20 is written. Student adds 1 more 4.",
+  "094a322cff": "Say it first: 20 is 2 × 10. Then do only 3 × 20 as 3 × 2, then × 10.",
+  "81d33b8206": "Give the split: 20 = 2 × 10 is written. Student does 342 × 2 first.",
+  "1175b3d6f4": "Give the split: 300 = 3 × 100 is written. Student does 14 × 100 first.",
+  "b1d06855df": "Give the fact: 56 ÷ 8 = 7 is written. Student does 5,600 ÷ 10, then ÷ 8.",
+  "141a37957c": "Smaller: 12 × 2 first (24). Then × 10.",
+  "a9eab5d336": "Give the fact: 12 × 6 = 72 is written. Student does × 100.",
+  "1eb27b0264": "Give the first step: 6,400 ÷ 100 = 64 is written. Student halves 64.",
+  "5d9add0174": "Choice of 2: 350 × 7 or 350 ÷ 7? Ask, which one divides?",
+  "23917a1a05": "Smaller: 7 × 2 first (14). Then × 10.",
+  "4ae64fd287": "Choice of 2: for each line, is it 10 or 100? Do 50 = 5 × ? first.",
+  "d04b8313ff": "Give the split: 500 = 5 × 100 is written. Student finds that choice.",
+  "fc534fa38a": "Fewer: do 6,000 × 8 only (6 × 8 = 48 is written). Then 300 × 90.",
+  "bbf37b5c72": "Give the fact: 3 × 3 = 9 is written. Student finds 300 × ? = 9,000 only.",
+  "78463786d5": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7c11fe7353": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3bb907e80b": "Fewer: do 42 × 30 only (126 × 10). Then the other 2.",
+  "68014060b0": "Fewer: check 60 × 30 only. Give the fact 6 × 3 = 18, then × 100.",
+  "e4f0cad9f1": "Fewer: match the 2 multiply ones first (8 × 40, 4 × 800). Then the 2 divide ones."
+ }
+}

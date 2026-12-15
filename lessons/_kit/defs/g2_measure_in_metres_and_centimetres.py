@@ -155,7 +155,7 @@ finish(L, {
         dict(intro="In this problem we check Tiny's answer.", point="The eraser starts at 1, so 6 is not its length. From 1 to 6 is 5 cm.",
              steps=["Find the start: 1.", "Find the end: 6.", "Count the spaces: 5.", "Circle No."],
              say="“Tiny says 6 cm. Where does the eraser start?”", student="“No. It starts at 1, so it is 5 cm long.”",
-             ell="Frame: “Tiny is not right because it starts at ___.”", tier2="Hop a finger from 1 to 6 and count the hops.",
+             ell="Frame: “Tiny is not right because it starts at ___.”", tier2="Jump a finger from 1 to 6 and count the jumps.",
              watch="Agreeing with Tiny. Response: “Is the start at 0? Count the centimeters.”", tools=[RU(1, 6, "stick")]),
         dict(intro="In this problem we measure the plant.", point="Past 1 m by 3 tens of cm: 1 m and 30 cm.",
              steps=["Follow the red line to the stick.", "Find 1 m.", "Count on in 10s: 10, 20, 30."],
@@ -197,7 +197,7 @@ finish(L, {
         dict(intro="The straw starts at 4. Find its length.", point="The straw does not start at 0, so count the spaces it covers: from 4 to 13 is 9 cm (13 − 4).",
              steps=["1. Find the start: 4.", "2. Find the end: 13.", "3. Count the spaces: 9."],
              tell="“It does not start at 0. Count the centimeters.”", ell="Frame: “It starts at ___. It ends at ___. It is ___ cm long.”",
-             tier2="Hop a finger from 4 and count the hops.", watch="Writing 13 (the end number). Response: “Start at 4. Count the jumps.”",
+             tier2="Jump a finger from 4 and count the jumps.", watch="Writing 13 (the end number). Response: “Start at 4. Count the jumps.”",
              tools=[RU(4, 13, "stick")], reveals="Measures when the object does not start at 0."),
     ],
     "exit": [

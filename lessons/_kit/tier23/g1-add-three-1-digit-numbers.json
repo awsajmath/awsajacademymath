@@ -1,0 +1,31 @@
+{
+ "slug": "g1-add-three-1-digit-numbers",
+ "lines": {
+  "12a165a7b8": "Prerequisite first: bonds to 10 with 9 + 1 and 5 + 5. Then 8 + 2.",
+  "2492615232": "Choice of 2: show 1 half and 1 fourth shaded. Ask, which has 4 equal parts?",
+  "a5c93294c5": "Smaller: compare 5 tens and 6 tens first (50 and 60). Then 56 and 65.",
+  "e2109c6b9b": "Smaller: 1 ten and 4 ones first. Then 3 tens and 4 ones.",
+  "a1d232dc37": "Choice of 2: show 1 half and 1 fourth shaded. Ask, which has 4 equal parts?",
+  "d9b72b26c4": "Prerequisite first: bonds to 10 with 9 + 1 and 8 + 2. Then 7 + 3.",
+  "72129ce994": "Prerequisite first: say 10 + 1 = 11, 10 + 2 = 12. Then 10 + 6.",
+  "3547afdddd": "Choice of 2: show only 4 and 5, then 4 and 6. Ask, which pair makes 10?",
+  "7e8e8394bc": "Fewer: give 7 + 3 only. Then add the 6.",
+  "806664a531": "Give the first step: 9 + 1 = 10 is written. Student does 10 + 5.",
+  "6855b48d59": "Smaller: 2 + 1 and 1 + 2 first. Ask, same total? Then 1 + 5 + 9.",
+  "1d328912bd": "Fewer: give 6 + 4 = 10 first. Student adds the 5.",
+  "0cb711c7c9": "Point: point to 7 and 3. Say they make 10. Student adds the 6.",
+  "4ba7616c5d": "Give the first step: 8 + 2 = 10 is written. Student does 10 + 4.",
+  "a05e7775b8": "Point: point to 3 and 7. Say they make 10. Student adds the 5.",
+  "4e44fd3457": "Fewer: find 4 + 3 + 6 only. Then ask, same numbers, same total?",
+  "930bdad6d8": "Give the first step: 2 + 8 = 10 is written. Student does 10 + 5.",
+  "fa4b11da93": "Give the first step: 2 + 3 = 5 is written. Student does 9 + 5.",
+  "cd3e99dfa0": "Fewer: do 3 + 7 + 4 = 15 only. Make 10 first.",
+  "99ef3e3dfe": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "b519ff137d": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "92b7ccf7b1": "Give the first step: 9 + 1 = 10 is written. Student does 10 + 2.",
+  "9d03ede2eb": "Give the first step: 6 + 4 = 10 is written. Student does 10 + 7.",
+  "6820da6ce4": "Smaller: 9 + ? = 10 first. Then 9 + ? = 14.",
+  "b17a17b2a4": "Give the first step: 6 + 6 = 12 is written. Student does 12 + 5.",
+  "66437f816c": "Choice of 2: show only 9 + 1 + 5 and 9 + 1 + 4. Ask, which makes 15?"
+ }
+}

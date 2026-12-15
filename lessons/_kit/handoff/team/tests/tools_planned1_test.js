@@ -607,11 +607,7 @@ async function partC(b) {
         await shot(pg, `C-1160-${theme}-${k}`);
         await pg.click(`${P_(k)} .ph .x`); continue;
       }
-      ok(await pg.isVisible('.wy-coach'), `${L} ${k}: first-time tip shows`);
-      ok(/Tip 1 of 3/.test(await pg.textContent('.wy-coach').catch(() => '')), `${L} ${k}: tip 1 of 3`);
-      await pg.click('.wy-coach [data-c="ok"]'); ok(/Tip 2 of/.test(await pg.textContent('.wy-coach').catch(() => '')), `${L} ${k}: tip 2`);
-      await shot(pg, `C-coach-${W}-${k}`);
-      await pg.click('.wy-coach [data-c="skip"]'); ok(await pg.isHidden('.wy-coach'), `${L} ${k}: skip tips`);
+      ok(await pg.isHidden('.wy-coach'), `${L} ${k}: no tip pops up by itself (Tim, 6 Dec)`);
       await pg.click(`${P_(k)} .ph .x`);
       // New tools (beta) off: a new tool has no old one, so the kit tool still opens
       await pg.evaluate(() => localStorage.setItem('awsajPlayer:newTools', '0'));

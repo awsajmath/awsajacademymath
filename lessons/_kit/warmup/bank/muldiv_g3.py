@@ -51,9 +51,10 @@ SKILLS = {
     'patterns': 'patterns on the multiplication chart: columns, odd and even products',
     'inout': 'input-output tables: the missing output or the rule',
     'twostep4': 'two-step word problems with the four operations',
+    'onestep': 'one-step × and ÷ word problems: equal groups, arrays, sharing, grouping, riyals and lengths (facts within 100)',
 }
 
-RULES = [('times-table and division facts', 'tablefacts'), ('3, 6 and 9 times', 'tablefacts'), ('multiply and divide by', 'muldivby'),
+RULES = [('one-step multiplication and division', 'onestep'), ('times-table and division facts', 'tablefacts'), ('3, 6 and 9 times', 'tablefacts'), ('multiply and divide by', 'muldivby'),
          ('multiples of', 'mult3'), ('multiply by 1 and 0', 'mul01'), ('multiply by 10', 'times10'), ('divide by 10', 'div10'),
          ('by 1 and itself', 'div1'), ('multiply three', 'mul3n'), ('properties of multiplication', 'props'),
          ('related facts', 'related'), ('informal written', 'informal'), ('multiply a 2-digit', 'mul2d'),
@@ -101,20 +102,20 @@ def _strategy(grade, level, rng, t, k, skill):
         say, mis = f'The 6s are double the 3s. Double {3 * k}.', f'{3 * k + 3}: added 3, not doubled.'
     elif t == 7:
         pr, steps = f'5 × {k} = {5 * k}. 2 × {k} = {2 * k}. 7 × {k} =', [('7 is 5 and 2.', f'7 × {k} = 5 × {k} + 2 × {k}'), ('Add the parts.', f'{5 * k} + {2 * k} = {7 * k}')]
-        say, mis = f'7 lots of {k} is 5 lots and 2 lots. Add them.', f'{5 * k * 2 * k}: multiplied the parts. {5 * k}: only the 5s.'
+        say, mis = f'7 groups of {k} is 5 lots and 2 lots. Add them.', f'{5 * k * 2 * k}: multiplied the parts. {5 * k}: only the 5s.'
     elif t == 9:
         pr, steps = f'10 × {k} = {10 * k}, so 9 × {k} =', [(f'9 lots is 10 lots take away 1 lot.', f'10 × {k} − {k}'), ('Subtract.', f'{10 * k} − {k} = {9 * k}')]
-        say, mis = f'9 lots of {k} is 1 lot less than 10 lots.', f'{10 * k - 1}: took away 1, not {k}.'
+        say, mis = f'9 groups of {k} is 1 lot less than 10 lots.', f'{10 * k - 1}: took away 1, not {k}.'
     elif t == 11:
         pr, steps = f'10 × {k} = {10 * k}, so 11 × {k} =', [(f'11 lots is 10 lots and 1 lot.', f'10 × {k} + {k}'), ('Add.', f'{10 * k} + {k} = {11 * k}')]
-        say, mis = f'11 lots of {k} is 10 lots and 1 more lot.', f'{10 * k + 1}: added 1, not {k}.'
+        say, mis = f'11 groups of {k} is 10 lots and 1 more lot.', f'{10 * k + 1}: added 1, not {k}.'
     elif t == 12:
         pr, steps = f'10 × {k} = {10 * k}. 2 × {k} = {2 * k}. 12 × {k} =', [('12 is 10 and 2.', f'12 × {k} = 10 × {k} + 2 × {k}'), ('Add the parts.', f'{10 * k} + {2 * k} = {12 * k}')]
-        say, mis = f'12 lots of {k} is 10 lots and 2 lots. Add them.', f'{10 * k + 2}: added 2, not 2 lots of {k}.'
+        say, mis = f'12 groups of {k} is 10 lots and 2 lots. Add them.', f'{10 * k + 2}: added 2, not 2 groups of {k}.'
     else:                                               # 3: the 9s are treble the 3s, the 6s double
         u = rng.choice([6, 9])
         pr = f'{k} × 3 = {3 * k}, so {k} × {u} ='
-        steps = [(f'{u} is {"double" if u == 6 else "treble"} 3.', f'{"2" if u == 6 else "3"} lots of {3 * k}'), ('Work it out.', f'{" + ".join([str(3 * k)] * (u // 3))} = {u * k}')]
+        steps = [(f'{u} is {"double" if u == 6 else "treble"} 3.', f'{"2" if u == 6 else "3"} groups of {3 * k}'), ('Work it out.', f'{" + ".join([str(3 * k)] * (u // 3))} = {u * k}')]
         say, mis = f'The {u}s are {"double" if u == 6 else "3 times"} the 3s.', f'{3 * k + u - 3}: added, not {"doubled" if u == 6 else "trebled"}.'
         return mk(skill, grade, level, pr, dig(k * u), mistakes=mis, say=say, stuck=f'Build {k} × 3 with counters, then make it {u // 3} times (the 3, 6 and 9 times tables).',
                   steps=steps + [(f'{k} × {u} = {k * u}.', k * u)], calc=dict(v='mul', a=k, b=u), focus=False)
@@ -153,7 +154,7 @@ def _t_story(grade, level, rng, t, k, skill, div=False):
     return mk(skill, grade, level, f'{phrase} How many {things} in {k} {many}?', dig(n),
               mistakes=f'{t + k}: added. {n - t}: one {one} short.', say=f'{k} {many} of {t}: {k} × {t}.',
               stuck=f'Draw {k} {many} with {t} in each. Count in {t}s (equal groups).',
-              steps=[(f'{k} lots of {t}.', f'{k} × {t}'), (f'Count in {t}s.', counts(t, k)), (f'{k} × {t} = {n} {things}.', n)],
+              steps=[(f'{k} groups of {t}.', f'{k} × {t}'), (f'Count in {t}s.', counts(t, k)), (f'{k} × {t} = {n} {things}.', n)],
               calc=dict(v='mul', a=k, b=t))
 
 
@@ -305,9 +306,9 @@ def g_times10(grade, level, sup, rng, title):
     k = rng.randint(3, 9) if m == 100 else rng.randint(12, 45)
     thing, box = rng.choice([('pencils', 'box'), ('dates', 'box'), ('cards', 'pack')])
     return mk('times10', grade, level, f'1 {box} has {m} {thing}. How many {thing} in {k} {box}{"es" if box == "box" else "s"}?', dig(k * m),
-              mistakes=f'{k + m}: added. {k * (m // 10) if m == 100 else k}: lost a zero.', say=f'{k} lots of {m}: {k} × {m}.',
+              mistakes=f'{k + m}: added. {k * (m // 10) if m == 100 else k}: lost a zero.', say=f'{k} groups of {m}: {k} × {m}.',
               stuck=f'Count in {m}s, or write {k} and move the digits {"1 place" if m == 10 else "2 places"} left (multiply by {m}).',
-              steps=[(f'{k} lots of {m}.', f'{k} × {m}'), (f'{k} {w}.', nm(k * m)), (f'There are {nm(k * m)} {thing}.', nm(k * m))],
+              steps=[(f'{k} groups of {m}.', f'{k} × {m}'), (f'{k} {w}.', nm(k * m)), (f'There are {nm(k * m)} {thing}.', nm(k * m))],
               calc=dict(v='mul', a=k, b=m))
 
 
@@ -626,9 +627,9 @@ def g_mul2d(grade, level, sup, rng, title):
         return M._mul21_item(grade, level, rng, a, k, False, 'mul2d') if rng.random() < .6 else _swap_mul(grade, level, rng, a, k)
     thing, box = rng.choice([('pencils', 'box'), ('dates', 'bag'), ('marbles', 'jar')])
     return mk('mul2d', grade, level, f'{k} {box}{"es" if box == "box" else "s"}. {a} {thing} in each. How many {thing}?', dig(a * k),
-              mistakes=f'{a + k}: added. {t * k * 10 + (o * k) % 10}: lost the exchanged ten.', say=f'{k} lots of {a}: {a} × {k}.',
+              mistakes=f'{a + k}: added. {t * k * 10 + (o * k) % 10}: lost the exchanged ten.', say=f'{k} groups of {a}: {a} × {k}.',
               stuck=f'Partition {a} into tens and ones and multiply each part (2-digit × 1-digit).',
-              steps=[(f'{k} lots of {a}.', f'{a} × {k}'), ('Ones, then tens.', f'{o} × {k} = {o * k}, {t * 10} × {k} = {t * 10 * k}'), ('Add.', f'{t * 10 * k} + {o * k} = {a * k}')],
+              steps=[(f'{k} groups of {a}.', f'{a} × {k}'), ('Ones, then tens.', f'{o} × {k} = {o * k}, {t * 10} × {k} = {t * 10 * k}'), ('Add.', f'{t * 10 * k} + {o * k} = {a * k}')],
               calc=dict(v='mul', a=a, b=k))
 
 
@@ -673,7 +674,7 @@ def g_mul3d(grade, level, sup, rng, title):
                   calc=dict(v='g3_claim', e=f'{a} × {k}', claim=claim))
     km = rng.randint(102, 249) if k <= 3 else rng.randint(102, 199)
     return mk('mul3d', grade, level, f'A bus goes {km} km each day. How far in {k} days?', {**dig(km * k), 'unit': 'km'},
-              mistakes=f'{km + k}: added. A lost exchange.', say=f'{k} lots of {km}: {km} × {k}.',
+              mistakes=f'{km + k}: added. A lost exchange.', say=f'{k} groups of {km}: {km} × {k}.',
               stuck=f'Partition {km} into hundreds, tens and ones (3-digit × 1-digit).',
               steps=[(f'{k} days of {km} km.', f'{km} × {k}'), ('Multiply each part.', f'{km // 100 * 100 * k} + {km // 10 % 10 * 10 * k} + {km % 10 * k}'), (f'{nm(km * k)} km.', nm(km * k))],
               calc=dict(v='mul', a=km, b=k))
@@ -822,7 +823,7 @@ def g_corresp(grade, level, sup, rng, title):
     return mk('corresp', grade, level, f'{a} {things[0]}. {b} {things[1]}. Pick 1 of each. How many {things[2]}?', dig(a * b),
               mistakes=f'{a + b}: added.', say=f'For each of the {a}, there are {b} {things[1]}.',
               stuck=f'Draw a table: {a} rows, {b} columns. Count the boxes (combinations).',
-              steps=[(f'For each one there are {b} {things[1]}.', b), (f'{a} lots of {b}.', f'{a} × {b}'), (f'{a} × {b} = {a * b} {things[2]}.', a * b)],
+              steps=[(f'For each one there are {b} {things[1]}.', b), (f'{a} groups of {b}.', f'{a} × {b}'), (f'{a} × {b} = {a * b} {things[2]}.', a * b)],
               calc=dict(v='mul', a=a, b=b))
 
 
@@ -1107,13 +1108,77 @@ def g_twostep4(grade, level, sup, rng, title):
               calc=dict(v='g3_steps', start=a, ops=ops), focus=False)
 
 
+# ---------------------------------------------------------------- one-step × and ÷ word problems (3.OA.A.3)
+ONE_NAMES = ['Sara', 'Omar', 'Ali', 'Noor', 'Huda', 'Mariam', 'Ahmed', 'Mona']
+ONE_HOLD = [('bags', 'bag', 'dates'), ('plates', 'plate', 'dates'), ('boxes', 'box', 'pencils'), ('packs', 'pack', 'stickers'), ('bags', 'bag', 'cookies')]
+
+
+def g_onestep(grade, level, sup, rng, title):
+    """the lesson's stories: choose × or ÷, one step. g groups of e (g × e = t), facts within 100. Support: the 2, 5 and
+    10 facts and small groups, with the Equal groups bar that shows the numbers (? for the unknown)."""
+    nm = rng.choice(ONE_NAMES)
+    if sup:
+        e = rng.choice([2, 5, 10]); g = rng.randint(2, 5)
+        kind = rng.choice(['groups', 'share'])
+    else:
+        g = rng.randint(3, 9); e = rng.randint(3, 9)
+        kind = rng.choice(['groups', 'array', 'riyals', 'share', 'group', 'cut'])
+    t = g * e
+    holds, hold, thing = rng.choice(ONE_HOLD)
+    unit = prefix = None
+    if kind == 'groups':
+        op = '×'
+        pr = f'{nm} has {g} {holds}. Each {hold} has {e} {thing}. How many {thing} in all?'
+        pic, end = P.bar_equal(g, str(e), '?'), f'{t} {thing} in all.'
+    elif kind == 'array':
+        op, row_thing = '×', rng.choice(['chairs', 'eggs', 'trees', 'desks'])
+        pr = f'There are {g} rows of {row_thing}. Each row has {e} {row_thing}. How many {row_thing} are there?'
+        pic, end = '', f'{t} {row_thing}.'
+    elif kind == 'riyals':
+        op, prefix, buy = '×', 'QR', rng.choice(['packs of pens', 'books', 'boxes of dates', 'toy cars'])
+        one = {'packs of pens': 'pack', 'books': 'book', 'boxes of dates': 'box', 'toy cars': 'car'}[buy]
+        pr = f'{nm} buys {g} {buy}. Each {one} costs QR {e}. How much does {nm} pay?'
+        pic, end = '', f'{nm} pays QR {t}.'
+    elif kind == 'share':
+        op = '÷'
+        on = 'on' if hold == 'plate' else 'in'
+        pr = f'{nm} shares {t} {thing} equally {on}to {g} {holds}. How many {thing} are {on} each {hold}?'
+        pic, end = (P.bar_equal(g, '?', str(t)) if sup else ''), f'{e} {thing} {on} each {hold}.'
+    elif kind == 'group':
+        op = '÷'
+        pr = f'There are {t} {thing}. {e} {thing} go {"on" if hold == "plate" else "in"} each {hold}. How many {holds}?'
+        pic, end = '', f'{g} {holds}.'
+    else:
+        op, unit = '÷', 'cm'
+        pr = f'A ribbon is {t} cm long. {nm} cuts it into {g} equal pieces. How long is each piece?'
+        pic, end = '', f'Each piece is {e} cm long.'
+    if op == '×':
+        ans, sent, mis = t, f'{g} × {e} = {t}', f'{g + e}: added the two numbers. Equal groups: multiply.'
+        say, stuck = f'{g} equal groups of {e}. Equal groups put together: multiply.', f'Draw {g} groups of {e} dots, or count in {e}s: ' + counts(e, g) + '.'
+    else:
+        d, ans = (g, e) if kind in ('share', 'cut') else (e, g)
+        sent, mis = f'{t} ÷ {d} = {ans}', f'{t - d}: took away, not shared. {t * d}: multiplied.'
+        say = (f'{t} shared equally into {d}: divide.' if kind != 'group' else f'How many groups of {d} are in {t}? Divide.')
+        stuck = f'Share {t} counters into {d} equal groups, one at a time.' if kind != 'group' else f'Count in {d}s up to {t}: ' + counts(d, ans) + '. Count the jumps.'
+    answer = dict(dig(ans))
+    if unit: answer['unit'] = unit
+    if prefix: answer['prefix'] = prefix
+    return mk('onestep', grade, level, pr, answer, pic, mistakes=mis, say=say, stuck=stuck,
+              ell='Read the story twice. Circle the two numbers. Ask: "Put equal groups together, or share?"',
+              tier2='Act it out with counters and paper plates. Then draw the Equal groups bar.',
+              steps=[('Read. Circle the numbers.', f'{t if op == "÷" else g} and {(d if op == "÷" else e)}'),
+                     ('Equal groups together: ×.' if op == '×' else 'Shared or grouped equally: ÷.', op), ('Write and solve.', sent), (end, ans)],
+              calc=dict(v='g3_onestep', op=op), focus=bool(pic))
+
+
 def _step(x, op, k): return {'×': x * k, '÷': x // k, '+': x + k, '−': x - k}[op]
 
 
 GEN = {'tablefacts': g_tablefacts, 'muldivby': g_muldivby, 'mult3': g_mult3, 'times10': g_times10, 'div10': g_div10, 'mul01': g_mul01,
        'div1': g_div1, 'mul3n': g_mul3n, 'props': g_props, 'related': g_related, 'informal': g_informal, 'mul2d': g_mul2d,
        'mul3d': g_mul3d, 'div2d': g_div2d, 'div2dr': g_div2dr, 'div3d': g_div3d, 'corresp': g_corresp, 'efficient': g_efficient,
-       'factors': g_factors, 'usefactors': g_usefactors, 'patterns': g_patterns, 'inout': g_inout, 'twostep4': g_twostep4}
+       'factors': g_factors, 'usefactors': g_usefactors, 'patterns': g_patterns, 'inout': g_inout, 'twostep4': g_twostep4,
+       'onestep': g_onestep}
 
 
 # ---------------------------------------------------------------- solve: worked out again from calc and the picture
@@ -1147,6 +1212,12 @@ def solve_g3(it):
     c, a, pic = it['calc'], it['answer'], it.get('picture') or ''
     v = c['v']
     num = M._num
+    if v == 'g3_onestep':                                   # read the story again: its two numbers, × or ÷
+        n = [int(x) for x in re.findall(r'\d+', M.plain(it['prompt']))]
+        if len(n) != 2: return 'not two numbers'
+        if c['op'] == '×': return num(n[0] * n[1])
+        hi, lo = max(n), min(n)
+        return num(hi // lo) if hi % lo == 0 else 'not exact'
     if v == 'g3_findx':
         x = findx(c['eq']); return num(x) if x is not None else 'none'
     if v == 'g3_expr': return num(ev(c['e']))

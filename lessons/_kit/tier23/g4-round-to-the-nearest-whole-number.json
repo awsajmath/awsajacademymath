@@ -1,0 +1,30 @@
+{
+ "slug": "g4-round-to-the-nearest-whole-number",
+ "lines": {
+  "0bf21b1acd": "Give the fact: 5 × 8 = 40 is written. Student adds 1 more 8.",
+  "b10b6c43c6": "Prerequisite first: 4 × 3 = 12. Then say it as tens: 4 tens × 3 = 12 tens.",
+  "18393dc1dc": "Prerequisite first: write 0.5 as 0.50. Then compare 45 and 50.",
+  "fcd7c92688": "Smaller: round 481 to the nearest 100 first (500). Then 6,481.",
+  "76dc4d6779": "Choice of 2: 30 or 40. Ask, is 36 before or after 35?",
+  "6a5136f25a": "Smaller: a line from 0 to 1 in tenths first; arrow on 0.3. Then 4 to 5.",
+  "d74d2d758d": "Choice of 2: 9 or 10. Count the tenths to 9 (2), then to 10 (8).",
+  "bf22f15945": "Say it first: point to 12, 12.5, 13 and say whole, halfway, whole. Then ask, is 12.3 before or after 12.5?",
+  "e8bf2c5384": "Choice of 2: 12 or 13. Ask, is 12.3 before or after 12.5?",
+  "ca5ad48029": "Choice of 2: 7 or 8. Ask, is 7.9 before or after 7.5?",
+  "078ebbe73f": "Say it first: halfway rounds up. Then round 85 to the nearest 10 (90), then 8.5.",
+  "0b51652954": "Choice of 2: 4 or 5. Ask, is 4.6 before or after 4.5?",
+  "d0998fc009": "Smaller: round 6.9 first (7). Then 6.97: look only at the tenths.",
+  "c4e727f3dd": "Choice of 2: 4 or 5. Ask, is 5.2 between 4 and 5, or 5 and 6?",
+  "d66e821767": "Choice of 2: show only a) 3 and b) 4. Ask, is 3.28 before or after 3.5?",
+  "a7921556e8": "Choice of 2: 2 or 3. Ask, is 2.4 before or after 2.5?",
+  "836732a6bb": "Smaller: round 5.8 first (6). Then 15.8.",
+  "f27ff3b545": "Fewer: round 3.6 only (4). Then 10.2.",
+  "33710c2a4a": "Fewer: test 7.5 and 8.5 only. Say: halfway rounds up.",
+  "653d95da85": "Smaller: round 6.1 first (6). Then 3,086.157: look only at the tenths, 1.",
+  "b67015778b": "Smaller: round 2.7 first (3). Then QR 12.75.",
+  "e6e0693b2f": "Partly done: 5.5 rounds to 6 is written. Student tests 6.4 and 6.5.",
+  "6da1887ce0": "Say it first: halfway rounds up. Then round 95 to the nearest 10 (100), then 9.5.",
+  "cd5c6667a3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "8fe07c0084": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+ }
+}

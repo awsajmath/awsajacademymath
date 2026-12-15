@@ -42,7 +42,9 @@ PAGE = '''<!doctype html>
 <main id="pw"><p class="pw-load">Loading the Intervention pathway…</p></main>
 <script src="{up}../player/fullscreen-link.js"></script>
 <script src="{up}../../home/wsprev.js"></script>
+<script src="{up}../player/progress_api.js"></script>
 <script src="{up}pathway.js"></script>
+<script src="{up}../player/sitefb.js" defer></script>
 </body>
 </html>
 '''
@@ -84,6 +86,10 @@ def build():
         st.sort(key=lambda s: pos[s['step']])     # prerequisite order: the critical path and the full chain read the same way
         if not any(x['critical'] for x in st):   # no power standards marked for this grade (PK4): its Essential pacing steps
             for x in st: x['critical'] = x['kind'] == 'core'; x['critical_from'] = 'essential'
+        ovr = S.jload(os.path.join(HERE, 'key_skill_overrides.json'))['steps'] if os.path.exists(os.path.join(HERE, 'key_skill_overrides.json')) else {}
+        for x in st:     # assessment quality check (Tim, 15 Dec): power standards spread over the rung, off-standard steps not key
+            o = ovr.get(f"{x['grade'] if 'grade' in x else k[1]}|{x['step']}")
+            if o: x.update(o); x.pop('critical_from', None) if 'critical' in o else None
         for i, s in enumerate(st):
             s['level'] = i + 1
         rungs[k] = st

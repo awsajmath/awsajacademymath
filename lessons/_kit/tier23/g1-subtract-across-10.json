@@ -1,0 +1,30 @@
+{
+ "slug": "g1-subtract-across-10",
+ "lines": {
+  "a96a2d43c0": "Smaller: 6 + 1, then 6 + 2. Then 6 + 3. Start at 6 each time.",
+  "7090347904": "Give the split: 5 is 2 and 3 is written. Student does 8 + 2, then 10 + 3.",
+  "d080290c04": "Smaller: 12 = 10 + ? first. Then 15.",
+  "d61fe5b738": "Prerequisite first: 9 + 1 and 8 + 2 make 10. Then what goes with 7?",
+  "1598d012e3": "Smaller: split 3 first: 3 is 2 and 1. Then 5 is 4 and ?",
+  "28acac5b31": "Prerequisite first: 9 + 1 = 10. Then 10 = ? + 8.",
+  "6d64f544d0": "Smaller: 12 − 2 first. Ask, what is left? Then 14 − 4.",
+  "d61fcc0bfc": "Say it first: student says 14 is 10 and 4. Then take only the 4 ones.",
+  "b94962e7ba": "Smaller: 13 − 3 first. Then 18 − 8. Ask, what is left?",
+  "d53c479810": "Give the split: 6 is 4 and 2 is written. Student does 14 − 4, then 10 − 2.",
+  "9da19bd451": "Give the first step: the jump 13 − 3 = 10 is drawn. Student jumps back 4 more.",
+  "13332ff32d": "Give the split: 4 is 2 and 2 is written. Student does 12 − 2, then 10 − 2.",
+  "bbd6cd6908": "Give the split: 8 is 2 and 6 is written. Student does 12 − 2, then 10 − 6.",
+  "fc4262fb38": "Give the first step: the jump 16 − 6 = 10 is drawn. Student jumps back 1 more.",
+  "1304fe18d7": "Choice of 2: is the answer more or less than 13? Then do 13 − 3 = 10 together.",
+  "4f057d22e8": "Give the split: 7 is 5 and 2 is written. Student does 15 − 5, then 10 − 2.",
+  "cf20bcba34": "Fewer: do 11 − 4 only. Then ask, what is 13 − 6?",
+  "16019e25e0": "Give the first step: 17 − 7 = 10 is written. Student does 10 − 1, then says true or false.",
+  "25b2ec9947": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "570094826a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "50d6dd3513": "Give the split: 4 is 1 and 3 is written. Student does 11 − 1, then 10 − 3.",
+  "201c972731": "Give the first step: the jump 14 − 4 = 10 is drawn. Student jumps back 1 more.",
+  "de9f3606ba": "Fewer: do 14 − 8 only. Give the first step: 14 − 4 = 10.",
+  "03e61a2e15": "Smaller: 12 birds, now 10. How many fly away? Then 15 birds, now 7.",
+  "22bb904e81": "Fewer: do only the first part, 12 − 3. Then take away 5."
+ }
+}

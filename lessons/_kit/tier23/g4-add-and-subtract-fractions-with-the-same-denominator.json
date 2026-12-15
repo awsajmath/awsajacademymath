@@ -1,0 +1,31 @@
+{
+ "slug": "g4-add-and-subtract-fractions-with-the-same-denominator",
+ "lines": {
+  "605a635d5e": "Give the split: 23 is 20 and 3 is written. Student does 20 × 4 and 3 × 4, then adds.",
+  "bc9e42e48a": "Smaller: compare 2 fourths and 3 fourths first. Ask, same size parts, so which has more parts?",
+  "4aae544b1c": "Give the first step: 3:35 to 4:00 is 25 minutes is written. Student adds 4:00 to 4:20.",
+  "3175f233d0": "Fewer: find the cost of 2 waters only: 3 + 3 = 6. Then 10 − 6.",
+  "9cc84fa30f": "Smaller: compare 2 fourths and 3 fourths first. Ask, same size parts, so which has more parts?",
+  "8329cf282d": "Point: student touches each shaded part and says 1 fifth, 2 fifths, 3 fifths.",
+  "d95a93b271": "Prerequisite first: 5 fifths make 1 whole. Then ask, how many fifths are left over from 6?",
+  "1c4b1cfdcf": "Prerequisite first: 1 whole is 4 fourths, 5 fifths. Then ask, how many sevenths?",
+  "3c7c62a20f": "Say it first: student says the rule. Then 2 fifths + 1 fifth = 3 fifths, then 2 fifths + 4 fifths.",
+  "53b1fc35ef": "Smaller: 2 fifths + 1 fifth first. Then 2 fifths + 4 fifths.",
+  "864eda14c2": "Fewer: add the first 2 fractions only: 3 eighths + 3 eighths = 6 eighths. Then add 7 eighths.",
+  "9e9f2133fe": "Prerequisite first: 11 − 2 = 9. Then say it in eighths.",
+  "dc88e59462": "Prerequisite first: 4 + 5 = 9. Then 7 sevenths make 1 whole, so 2 sevenths are left.",
+  "3f25b3554c": "Prerequisite first: 7 − 1 = 6. Then 4 fourths make 1 whole, so 2 fourths are left.",
+  "3600f16533": "Prerequisite first: say 1 whole is 5 fifths. Then 5 fifths − 3 fifths.",
+  "29c10514c6": "Prerequisite first: 1 fourth + 1 fourth = 2 fourths, not 2 eighths. Then check Tiny.",
+  "322e980424": "Prerequisite first: 3 + 4 = 7. Then 5 fifths make 1 whole, so 2 fifths are left.",
+  "b302bceda1": "Fewer: do 5 sixths + 4 sixths only. Give the fact: 6 sixths make 1 whole.",
+  "38d5f2d3ce": "Give the first step: 2 and 3 eighths = 19 eighths is written. Student does 19 eighths − 9 eighths.",
+  "1ac02d7dc1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "16f5b96de0": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "f1101090bb": "Prerequisite first: 9 − 3 = 6. Then 5 fifths make 1 whole, so 1 fifth is left.",
+  "9f9c8fab18": "Fewer: do 4 sevenths + 2 sevenths only. Ask, what stays the same?",
+  "d8c1b12463": "Prerequisite first: 3 + ? = 13 and 13 − ? = 7 with whole numbers. Then write each over 8.",
+  "43ffe41e80": "Fewer: do the ninths only, 7 ninths + 2 ninths first, then add 8 ninths.",
+  "bba54129f0": "Give the first card: 9 eighths. Student finds the card that makes 16 eighths: 9 + 7."
+ }
+}

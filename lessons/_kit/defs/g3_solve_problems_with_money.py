@@ -58,7 +58,7 @@ L = dict(
              work=QR, a="QR 3 and 10 dh", notes="Share means divide. Riyals: 15 ÷ 5 = 3. Dirhams: 50 ÷ 5 = 10. QR 3 and 10 dh. Check: 5 × QR 3 and 10 dh = QR 15 and 50 dh."),
         dict(prompt="Huda has QR 10. She buys a bag for QR 6 and 75 dh. Which calculation finds her change? Circle it.",
              work=mc(["1,000 dh + 675 dh", "1,000 dh − 675 dh", "675 dh − 1,000 dh"]) + fr("Her change is QR {B} and {B} dh"), a="b) 1,000 dh − 675 dh; QR 3 and 25 dh",
-             notes="Change is what is left: subtract the price from what she pays. Count up: + 25 dh to QR 7, + QR 3 to QR 10: QR 3 and 25 dh (325 dh)."),
+             notes="Change is the missing part: price + ? = what she pays. Count up: + 25 dh to QR 7, + QR 3 to QR 10: QR 3 and 25 dh (325 dh)."),
         dict(prompt="A toy costs QR 7 and 95 dh. A book costs QR 4 and 50 dh. Tiny says the book is QR 3 and 45 dh cheaper. Is Tiny right? Explain.",
              work=fr(pick("yes", "no")) + fr("because") + lines(1), a="Yes. QR 7 and 95 dh − QR 4 and 50 dh = QR 3 and 45 dh.",
              notes="Cheaper by: find the difference. Riyals 7 − 4 = 3, dirhams 95 − 50 = 45: QR 3 and 45 dh. Tiny is right."),
@@ -156,9 +156,9 @@ attach(L, {
           "Frame: “Tiny is right because ___.”", "Draw 2 bars to compare.", "Adding the prices. Response: “Cheaper: how much less?”", tools=[CMP(795, 450)]),
     ],
     "youdo": [
-        N("In this problem we find a total.", "Total: add the 2 prices.", ["Riyals: 2 + 3 = 5.", "Dirhams: 25 + 50 = 75.", "QR 5 and 75 dh."], "Frame: “The total is ___.”",
-          "Use notes and coins.", "Writing QR 1 and 25 dh (subtracts). Response: “Total: all together.”", tell="“Total means add.”", tools=[PW("?", [225, 350])]),
-        N("In this problem Omar spends money.", "Left: subtract. Count up from QR 6 and 40 dh to QR 10.", ["+ 60 dh to QR 7.", "+ QR 3 to QR 10.", "QR 3 and 60 dh."],
+        N("In this problem we find a total.", "Put together: add the 2 prices.", ["Riyals: 2 + 3 = 5.", "Dirhams: 25 + 50 = 75.", "QR 5 and 75 dh."], "Frame: “The total is ___.”",
+          "Use notes and coins.", "Writing QR 1 and 25 dh (subtracts). Response: “Total: all together.”", tell="“Put together: add.”", tools=[PW("?", [225, 350])]),
+        N("In this problem Omar spends money.", "Take away: find the part left. Count up from QR 6 and 40 dh to QR 10.", ["+ 60 dh to QR 7.", "+ QR 3 to QR 10.", "QR 3 and 60 dh."],
           "Frame: “___ is left.”", "Draw the bar: QR 10, QR 6 and 40 dh, ?", "Writing QR 4 and 60 dh. Response: “Count up from QR 6 and 40 dh.”", tell="“Left: count up to QR 10.”", tools=[PW(1000, [640, "?"])]),
         N("In this problem we buy 4 pencils.", "Each: 4 equal parts. 4 × QR 1 and 25 dh.", ["4 × QR 1 = QR 4.", "4 × 25 dh = 100 dh = QR 1.", "QR 5."],
           "Frame: “4 × QR 1 and 25 dh = ___.”", "Use 4 sets of QR 1 and 25 dh.", "Writing QR 4 and 100 dh. Response: “100 dh is QR 1.”", tell="“Each: equal parts.”", tools=[EQ(4, 125)]),
@@ -179,7 +179,7 @@ attach(L, {
     ],
     "exit": [
         N("In this problem we find a difference.", "QR 4 and 75 dh.", ["Count up 30 dh, QR 4, 45 dh."], "Read the question aloud.", "Read aloud.",
-          "Writing QR 12 and 15 dh (adds). Note it; do not correct now.", reveals="Difference means subtract."),
+          "Writing QR 12 and 15 dh (adds). Note it; do not correct now.", reveals="Difference: subtract."),
         N("In this problem Rosie buys 3 things.", "QR 7 and 25 dh.", ["2 × QR 1 and 50 dh = QR 3.", "QR 3 + QR 4 and 25 dh."], "Read the question aloud.", "Read aloud.",
           "Writing QR 5 and 75 dh (one drink). Note it for tomorrow.", reveals="Plans 2 steps."),
     ],
@@ -339,3 +339,47 @@ set_support_tools(L, {
         ({"k": "barmodel", "unit": "dh", "mode": "partwhole", "whole": "?", "parts": [150, 150, 425]}, {"k": "barmodel", "unit": "dh", "mode": "partwhole", "whole": "?", "parts": [150, 150, 425]}),
     ],
 })
+
+# ---------- L3 word problems (Tim, 11 Dec): Read, Circle, Draw, Write, Solve, the same routine as G2. Riyals and
+# dirhams are worked one after the other; change is a missing part (M12: the inverse in columns, then add back) ----------
+import defs._wordprob as WP  # noqa: E402
+_g = "g3"
+_R = lambda c, *xs: dict(steps=WP.R(_g, c, *xs))
+_diff = lambda a, b, c1, c2, ans: _R(f"{a} and {b}", "Draw a Compare bar.", f"Count on from {a} to {c1}.",
+                                     f"Then count on to {b}: {c2}.", f"Solve: {ans}.", "Why? Point to the gap.")
+WP.rcdws(L, {}, {
+    ("ido", 0): _R("QR 2 and 40 dh, and QR 3 more", "Draw a Compare bar.", "Riyals: 2 + 3 = 5.", "The dirhams stay: 40 dh.",
+                   "Solve: QR 5 and 40 dh.", "Why? Point to the longer bar."),
+    ("ido", 1): _R("QR 3 and 60 dh, and 3 caps", "Draw an Equal groups bar.", "Riyals: 3 × 3 = 9.",
+                   "Dirhams: 3 × 60 = 180 = QR 1 and 80 dh.", "Solve: QR 10 and 80 dh.", "Why? Point to one group."),
+    ("ido", 2): _diff("QR 3 and 70 dh", "QR 8 and 45 dh", "QR 4", "30 dh and QR 4 and 45 dh", "QR 4 and 75 dh"),
+    ("wedo", 0): _R("2 drinks, QR 1 and 50 dh, and QR 4 and 25 dh", "Draw an Equal groups bar.", "Step 1: 2 × QR 1 and 50 dh = QR 3.",
+                    "Draw a Put together bar.", "Step 2: QR 3 + QR 4 and 25 dh.", "Solve: QR 7 and 25 dh.", "Why? Point to the whole."),
+    ("wedo", 1): _R("5 and QR 15 and 50 dh", "Draw an Equal groups bar.", "Riyals: 15 ÷ 5 = 3.", "Dirhams: 50 ÷ 5 = 10.",
+                    "Solve: QR 3 and 10 dh.", "Why? Point to one group."),
+    ("wedo", 2): _R("QR 10 and QR 6 and 75 dh", "QR 10 is 1,000 dh.", "Draw a Take away bar.", "Write 675 + ? = 1,000.",
+                    "Solve: use the inverse, ? = 1,000 − 675.", "Circle b: 1,000 dh − 675 dh.", "Check: add back, 675 + 325 = 1,000.",
+                    WP.UNDO),
+    ("wedo", 3): _R("QR 7 and 95 dh, and QR 4 and 50 dh", "Draw a Compare bar.", "Riyals: 7 − 4 = 3.", "Dirhams: 95 − 50 = 45.",
+                    "Solve: QR 3 and 45 dh. Tiny is right.", "Why? Point to the gap."),
+    ("youdo", 0): _R("QR 2 and 25 dh, and QR 3 and 50 dh", "Draw a Put together bar.", "Riyals: 2 + 3 = 5.", "Dirhams: 25 + 50 = 75.",
+                     "Solve: QR 5 and 75 dh.", "Why? Point to the whole."),
+    ("youdo", 1): _R("QR 10 and QR 6 and 40 dh", "QR 10 is 1,000 dh.", "Draw a Take away bar.", "Write 640 + ? = 1,000.",
+                     "Solve: use the inverse, ? = 1,000 − 640.", "Subtract in columns: 1,000 − 640 = 360.",
+                     "Check: add back, 640 + 360 = 1,000.", WP.UNDO),
+    ("youdo", 2): _R("QR 1 and 25 dh, and 4 pencils", "Draw an Equal groups bar.", "Riyals: 4 × 1 = 4.", "Dirhams: 4 × 25 = 100 = QR 1.",
+                     "Solve: QR 5.", "Why? Point to one group."),
+    ("youdo", 3): _diff("QR 8 and 20 dh", "QR 15 and 50 dh", "QR 9", "80 dh and QR 6 and 50 dh", "QR 7 and 30 dh"),
+    ("youdo", 4): _R("QR 6 and 50 dh, and half", "Draw a Times as many bar.", "Riyals: 6 ÷ 2 = 3.", "Dirhams: 50 ÷ 2 = 25.",
+                     "Solve: QR 3 and 25 dh. Ali is wrong.", "Why? Point to one bar."),
+    ("youdo", 6): dict(steps=WP.two(_g, "3 caps, QR 3 and 60 dh, and QR 5", "Equal groups", "3 × QR 3 and 60 dh = QR 10 and 80 dh",
+                                    "Take away", "QR 10 and 80 dh − QR 5 = QR 5 and 80 dh", "Point to QR 10 and 80 dh in both bars.")),
+    ("youdo", 7): _R("QR 15, 2 books and QR 4 and 75 dh", "Draw an Equal groups bar.", "Step 1: 2 × QR 4 and 75 dh = QR 9 and 50 dh.",
+                     "Draw a Take away bar.", "Step 2: QR 15 − QR 9 and 50 dh = QR 5 and 50 dh.", "Draw an Equal groups bar.",
+                     "Step 3: QR 5 and 50 dh ÷ 2 = QR 2 and 75 dh.", "Why? Point to one share."),
+    ("exit", 0): _diff("QR 3 and 70 dh", "QR 8 and 45 dh", "QR 4", "30 dh and QR 4 and 45 dh", "QR 4 and 75 dh"),
+    ("exit", 1): _R("2 drinks, QR 1 and 50 dh, and QR 4 and 25 dh", "Draw an Equal groups bar.", "Step 1: 2 × QR 1 and 50 dh = QR 3.",
+                    "Draw a Put together bar.", "Step 2: QR 3 + QR 4 and 25 dh.", "Solve: QR 7 and 25 dh.", "Why? Point to the whole."),
+})
+WP.learn(L, _g, "Read, Circle, Draw, Write, Solve.<br>" + L["intro"]["rule"])
+WP.vpics(L)

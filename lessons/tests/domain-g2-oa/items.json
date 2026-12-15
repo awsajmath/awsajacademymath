@@ -1,0 +1,1131 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.G2.OA",
+ "name": "Operations and Algebraic Thinking",
+ "grade": "G2",
+ "strand": "Operations and Algebraic Thinking",
+ "slug": "domain-g2-oa",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "G2_Apply_number_bonds_within_10",
+     "title": "Apply number bonds within 10",
+     "week": "W26",
+     "codes": [
+      "2.OA.B.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Multiplication_equal_groups",
+     "title": "Multiplication - equal groups",
+     "week": "W27",
+     "codes": [
+      "2.OA.C.4",
+      "3.OA.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Make_equal_groups",
+     "title": "Make equal groups",
+     "week": "W27",
+     "codes": [
+      "2.OA.C.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Add_equal_groups",
+     "title": "Add equal groups",
+     "week": "W28",
+     "codes": [
+      "2.OA.C.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Make_arrays",
+     "title": "Make arrays",
+     "week": "W28",
+     "codes": [
+      "2.OA.C.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Odd_and_even_numbers",
+     "title": "Odd and even numbers",
+     "week": "W28",
+     "codes": [
+      "2.OA.C.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_One_step_word_problems_bar_models",
+     "title": "Solve one-step word problems using bar models",
+     "week": "W29",
+     "codes": [
+      "2.OA.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Two_step_word_problems",
+     "title": "Solve two-step word problems identifying both operations",
+     "week": "W29",
+     "codes": [
+      "2.OA.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 17,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Apply_number_bonds_within_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Apply_number_bonds_within_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain pre 3",
+      "rule": "alignment",
+      "msg": "G1_Make_equal_groups is a G1 lesson, not G2 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain pre 4",
+      "rule": "alignment",
+      "msg": "K_Make_arrays is a K lesson, not G2 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Odd_and_even_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Odd_and_even_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Two_step_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain",
+      "rule": "coverage",
+      "msg": "2.OA.B.2: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G2_Apply_number_bonds_within_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G2_Apply_number_bonds_within_10 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain post 3",
+      "rule": "alignment",
+      "msg": "G1_Make_equal_groups is a G1 lesson, not G2 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain post 4",
+      "rule": "alignment",
+      "msg": "K_Make_arrays is a K lesson, not G2 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Odd_and_even_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Odd_and_even_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Two_step_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain",
+      "rule": "sampled",
+      "msg": "\"Multiplication - equal groups\" (G2_Multiplication_equal_groups, W27) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.OA Domain",
+      "rule": "sampled",
+      "msg": "\"Add equal groups\" (G1_Add_equal_groups, W28) has no item: the exam samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-g2-oa/domain-pre.pdf",
+     "key": "domain-g2-oa/domain-pre-key.pdf",
+     "pages": 3,
+     "minutes": 14,
+     "items": [
+      {
+       "id": "DOMAIN_G2_OA-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
+       "prompt": "Count the hundreds. Find 200 + 500.",
+       "form_prompt": "Count the hundreds. Find 200 + 500.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "700",
+       "accept": [
+        "700"
+       ],
+       "paper_answer": "700",
+       "answer_full": "700 (2 hundreds + 5 hundreds = 7 hundreds)",
+       "points": 1,
+       "help": "Say: \"Count the hundreds. Find 200 + 500.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the hundreds. Find 200 + 500.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-pre-1.png",
+       "source_lesson": {
+        "id": "G2_Apply_number_bonds_within_10",
+        "title": "Apply number bonds within 10",
+        "url": "/lessons/g2-apply-number-bonds-within-10/",
+        "week": "W26",
+        "problem": "You Do 2",
+        "helper": "join",
+        "slug": "g2-apply-number-bonds-within-10"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W27-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_OA-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
+       "prompt": "Use 8 − 5 = 3.",
+       "form_prompt": "Use 8 − 5 = 3. 80 − 50 = (a) ___ 800 − 500 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "30; 300",
+       "accept": [
+        "30; 300",
+        "30, 300"
+       ],
+       "paper_answer": "300",
+       "answer_full": "30 · 300",
+       "points": 1,
+       "help": "Say: \"Use 8 − 5 = 3.\" Read the answer line: \"80 − 50 = blank 800 − 500 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use 8 − 5 = 3.\" Read the answer line: \"80 − 50 = blank 800 − 500 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "80 − 50 = ___ 800 − 500 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-pre-2.png",
+       "source_lesson": {
+        "id": "G2_Apply_number_bonds_within_10",
+        "title": "Apply number bonds within 10",
+        "url": "/lessons/g2-apply-number-bonds-within-10/",
+        "week": "W26",
+        "problem": "You Do 3",
+        "helper": "",
+        "slug": "g2-apply-number-bonds-within-10"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W27-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_OA-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Draw 3 equal groups of 7.",
+       "form_prompt": "Draw 3 equal groups of 7. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 plates with 7 counters on each",
+       "answer_full": "3 plates with 7 counters on each",
+       "points": 1,
+       "help": "Say: \"Draw 3 equal groups of 7.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw 3 equal groups of 7.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Make_equal_groups",
+        "title": "Make equal groups",
+        "url": "/lessons/g1-make-equal-groups/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "plates",
+        "slug": "g1-make-equal-groups"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "6": "7"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W27-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_OA-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Circle each row of candies.",
+       "form_prompt": "Circle each row of candies. ___ rows",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2 rows",
+       "answer_full": "2 rows (of 6)",
+       "points": 1,
+       "help": "Say: \"Circle each row of candies.\" Point to the picture. Read the answer line: \"blank rows\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle each row of candies.\" Point to the picture. Read the answer line: \"blank rows\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ rows",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-pre-4.png",
+       "source_lesson": {
+        "id": "K_Make_arrays",
+        "title": "Make arrays",
+        "url": "/lessons/k-make-arrays/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "objarr",
+        "slug": "k-make-arrays"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "4": "6"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W27-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_OA-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "2.OA.C.3"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.3",
+       "prompt": "Circle the pairs. Is 15 odd or even?",
+       "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is odd even Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 1",
+       "accept": [
+        "7; 1",
+        "7, 1"
+       ],
+       "paper_answer": "15 is odd",
+       "answer_full": "7 pairs. 1 left over. 15 is odd.",
+       "points": 1,
+       "help": "Say: \"Circle the pairs. Is 15 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 15 is odd even\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the pairs. Is 15 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 15 is odd even\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ pairs. ___ left over. 15 is odd even",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Odd_and_even_numbers",
+        "title": "Odd and even numbers",
+        "url": "/lessons/g2-odd-and-even-numbers/",
+        "week": "W28",
+        "problem": "Exit ticket 1",
+        "helper": "pairs",
+        "slug": "g2-odd-and-even-numbers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W27-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_OA-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "2.OA.C.3"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.3",
+       "prompt": "Circle the pairs. Is 7 odd or even?",
+       "form_prompt": "Circle the pairs. Is 7 odd or even? (a) ___ pairs. (b) ___ left over. 7 is odd even Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 1",
+       "accept": [
+        "3; 1",
+        "3, 1"
+       ],
+       "paper_answer": "7 is odd",
+       "answer_full": "3 pairs. 1 left over. 7 is odd.",
+       "points": 1,
+       "help": "Say: \"Circle the pairs. Is 7 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 7 is odd even\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the pairs. Is 7 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 7 is odd even\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ pairs. ___ left over. 7 is odd even",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Odd_and_even_numbers",
+        "title": "Odd and even numbers",
+        "url": "/lessons/g2-odd-and-even-numbers/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "pairs",
+        "slug": "g2-odd-and-even-numbers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W27-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_OA-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
+       "prompt": "There are 24 cats and 15 dogs. How many animals altogether?",
+       "form_prompt": "There are 24 cats and 15 dogs. How many animals altogether? 24 + 15 = ? ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "39",
+       "accept": [
+        "39"
+       ],
+       "paper_answer": "24 + 15 = ?",
+       "answer_full": "24 + 15 = ? · ? = 39",
+       "points": 1,
+       "help": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "24 + 15 = ? ? = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-pre-7.png",
+       "source_lesson": {
+        "id": "G2_One_step_word_problems_bar_models",
+        "title": "Solve one-step word problems using bar models",
+        "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "bm",
+        "slug": "g2-solve-one-step-word-problems-using-bar-models"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "25": "15",
+        "34": "24",
+        "59": "39"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W27-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_OA-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
+       "prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
+       "form_prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "25",
+       "answer_full": "35 · 25",
+       "points": 1,
+       "help": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G2_Two_step_word_problems",
+        "title": "Solve two-step word problems identifying both operations",
+        "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "steps2",
+        "slug": "g2-solve-two-step-word-problems-identifying-both-operations"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W27-W30"
+        }
+       ]
+      }
+     ],
+     "week": "W27"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-g2-oa/domain-post.pdf",
+     "key": "domain-g2-oa/domain-post-key.pdf",
+     "pages": 3,
+     "minutes": 14,
+     "items": [
+      {
+       "id": "DOMAIN_G2_OA-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. (a) ___ + 300 = 700 900 − (b) ___ = 600 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "400; 300",
+       "accept": [
+        "400; 300",
+        "400, 300"
+       ],
+       "paper_answer": "300",
+       "answer_full": "400 · 300",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"blank + 300 = 700 900 − blank = 600\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"blank + 300 = 700 900 − blank = 600\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ + 300 = 700 900 − ___ = 600",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-post-1.png",
+       "source_lesson": {
+        "id": "G2_Apply_number_bonds_within_10",
+        "title": "Apply number bonds within 10",
+        "url": "/lessons/g2-apply-number-bonds-within-10/",
+        "week": "W26",
+        "problem": "You Do 6",
+        "helper": "",
+        "slug": "g2-apply-number-bonds-within-10"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W27-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_OA-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5",
+       "prompt": "Write one addition and one subtraction.",
+       "form_prompt": "Write one addition and one subtraction. (a) ___ + (b) ___ = 60 60 − (c) ___ = (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "20; 40; 20; 40",
+       "accept": [
+        "20; 40; 20; 40",
+        "20, 40, 20, 40"
+       ],
+       "paper_answer": "20 + 40 = 60",
+       "answer_full": "20 + 40 = 60 (or 40 + 20) · 60 − 20 = 40 (or 60 − 40 = 20)",
+       "points": 1,
+       "help": "Say: \"Write one addition and one subtraction.\" Point to the picture. Read the answer line: \"blank + blank = 60 60 − blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write one addition and one subtraction.\" Point to the picture. Read the answer line: \"blank + blank = 60 60 − blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ + ___ = 60 60 − ___ = ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-post-2.png",
+       "source_lesson": {
+        "id": "G2_Apply_number_bonds_within_10",
+        "title": "Apply number bonds within 10",
+        "url": "/lessons/g2-apply-number-bonds-within-10/",
+        "week": "W26",
+        "problem": "You Do 5",
+        "helper": "bm",
+        "slug": "g2-apply-number-bonds-within-10"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W27-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_OA-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Draw 3 equal groups of 4.",
+       "form_prompt": "Draw 3 equal groups of 4. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 plates with 4 counters on each",
+       "answer_full": "3 plates with 4 counters on each",
+       "points": 1,
+       "help": "Say: \"Draw 3 equal groups of 4.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw 3 equal groups of 4.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-post-3.png",
+       "source_lesson": {
+        "id": "G1_Make_equal_groups",
+        "title": "Make equal groups",
+        "url": "/lessons/g1-make-equal-groups/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "plates",
+        "slug": "g1-make-equal-groups"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "6": "4"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W27-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_OA-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "2.OA.C.4"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.4",
+       "prompt": "Circle each row of candies.",
+       "form_prompt": "Circle each row of candies. ___ rows",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 rows",
+       "answer_full": "4 rows (of 6)",
+       "points": 1,
+       "help": "Say: \"Circle each row of candies.\" Point to the picture. Read the answer line: \"blank rows\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle each row of candies.\" Point to the picture. Read the answer line: \"blank rows\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ rows",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-post-4.png",
+       "source_lesson": {
+        "id": "K_Make_arrays",
+        "title": "Make arrays",
+        "url": "/lessons/k-make-arrays/",
+        "week": "W28",
+        "problem": "You Do 1",
+        "helper": "objarr",
+        "slug": "k-make-arrays"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "4": "6"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W27-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_OA-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "2.OA.C.3"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.3",
+       "prompt": "Is 8 odd or even? Write the doubles fact.",
+       "form_prompt": "Is 8 odd or even? Write the doubles fact. 8 is odd even 8 = (a) ___ + (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 4",
+       "accept": [
+        "4; 4",
+        "4, 4"
+       ],
+       "paper_answer": "Even",
+       "answer_full": "Even. 8 = 4 + 4",
+       "points": 1,
+       "help": "Say: \"Is 8 odd or even? Write the doubles fact.\" Point to the picture. Read the answer line: \"8 is odd even 8 = blank + blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Is 8 odd or even? Write the doubles fact.\" Point to the picture. Read the answer line: \"8 is odd even 8 = blank + blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8 is odd even 8 = ___ + ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-post-5.png",
+       "source_lesson": {
+        "id": "G2_Odd_and_even_numbers",
+        "title": "Odd and even numbers",
+        "url": "/lessons/g2-odd-and-even-numbers/",
+        "week": "W28",
+        "problem": "You Do 2",
+        "helper": "tower",
+        "slug": "g2-odd-and-even-numbers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W27-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_OA-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "2.OA.C.3"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.C.3",
+       "prompt": "18 is even. Write it as a doubles fact.",
+       "form_prompt": "18 is even. Write it as a doubles fact. 18 = (a) ___ + (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "9; 9",
+       "accept": [
+        "9; 9",
+        "9, 9"
+       ],
+       "paper_answer": "18 = 9 + 9",
+       "answer_full": "18 = 9 + 9",
+       "points": 1,
+       "help": "Say: \"18 is even. Write it as a doubles fact.\" Read the answer line: \"18 = blank + blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"18 is even. Write it as a doubles fact.\" Read the answer line: \"18 = blank + blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "18 = ___ + ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-post-6.png",
+       "source_lesson": {
+        "id": "G2_Odd_and_even_numbers",
+        "title": "Odd and even numbers",
+        "url": "/lessons/g2-odd-and-even-numbers/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g2-odd-and-even-numbers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W27-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_OA-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
+       "prompt": "There are 44 cats and 15 dogs. How many animals altogether?",
+       "form_prompt": "There are 44 cats and 15 dogs. How many animals altogether? 44 + 15 = ? ? = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "59",
+       "accept": [
+        "59"
+       ],
+       "paper_answer": "44 + 15 = ?",
+       "answer_full": "44 + 15 = ? · ? = 59",
+       "points": 1,
+       "help": "Say: \"There are 44 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"44 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 44 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"44 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "44 + 15 = ? ? = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-post-7.png",
+       "source_lesson": {
+        "id": "G2_One_step_word_problems_bar_models",
+        "title": "Solve one-step word problems using bar models",
+        "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
+        "week": "W29",
+        "problem": "You Do 1",
+        "helper": "bm",
+        "slug": "g2-solve-one-step-word-problems-using-bar-models"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "25": "15",
+        "34": "44"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W27-W30"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_OA-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.OA.A.1",
+       "prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
+       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "45",
+       "accept": [
+        "45"
+       ],
+       "paper_answer": "45",
+       "answer_full": "+, + · 18 + 9 = 27 · 18 + 27 = 45",
+       "points": 1,
+       "help": "Say: \"Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?\" Point to the picture. Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?\" Point to the picture. Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-oa/img/DOMAIN_G2_OA-domain-post-8.png",
+       "source_lesson": {
+        "id": "G2_Two_step_word_problems",
+        "title": "Solve two-step word problems identifying both operations",
+        "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
+        "week": "W29",
+        "problem": "You Do 3",
+        "helper": "cmp",
+        "slug": "g2-solve-two-step-word-problems-identifying-both-operations"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W27-W30"
+        }
+       ]
+      }
+     ],
+     "week": "W30"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "OA",
+ "domain_name": "Operations and Algebraic Thinking",
+ "blocks": [
+  {
+   "id": "2",
+   "weeks": "W27-W30"
+  }
+ ],
+ "pre_week": "W27",
+ "post_week": "W30",
+ "standards_taught": [
+  "2.OA.A.1",
+  "2.OA.B.2",
+  "2.OA.C.3",
+  "2.OA.C.4"
+ ],
+ "standards_covered": [
+  "2.NBT.B.7",
+  "2.OA.A.1",
+  "2.OA.C.3",
+  "2.OA.C.4"
+ ],
+ "standards_uncovered": {
+  "2.OA.B.2": "g2-apply-number-bonds-within-10: no problem makes a parallel pre/post item (no number to change and no sibling, or a draw/explain task)"
+ },
+ "left_out": {},
+ "dropped": {}
+}

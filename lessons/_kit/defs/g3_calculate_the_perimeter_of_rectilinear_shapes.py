@@ -43,8 +43,8 @@ L = dict(
     wrm="WRM Year 4 · Spring Block 2 · Step 7",
     prereq=[
         calc("8 + 5 + 8 + 5 =", "26", "Add", "check"),
-        dict(q=wq("Circle what perimeter means.", None, None) + choices(["the distance all the way around", "the space inside"]),
-             a="the distance all the way around", slide="Perimeter is ___"),
+        dict(q=wq("Circle what perimeter means.", None, None) + choices(["the distance around", "the space inside"]),
+             a="the distance around", slide="Perimeter is ___"),
         dict(q=wq("Find the missing side.", lsh(10, 7, 7, 3, show=(0, 3, 4, 5), hide=(2,), size=240), "{B} cm"), a="3", slide="Find the missing side."),
     ],
     intro=dict(

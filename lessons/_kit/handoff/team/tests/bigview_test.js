@@ -49,7 +49,7 @@ async function load(p, url, si) {
       ok(r.out === 0, `${tag}: nothing sticks out of the box (${r.out})`);
       ok(r.tagIn, `${tag}: the topic label is inside the box, not on its border`);
       ok(r.copiedMenu === 0, `${tag}: the slide's corner button is not copied into the big view`);
-      ok(!r.menu || (r.menu.w <= 44 && r.menu.h <= 44 && r.menu.w >= 24 && r.menu.inCorner), `${tag}: its corner button is small, in the box's top-right corner ${JSON.stringify(r.menu)}`);
+      ok(!r.menu || (r.menu.w <= 26 && r.menu.h <= 26 && r.menu.w >= 18 && r.menu.inCorner), `${tag}: its corner + button is small (22 px), in the box's top-right corner ${JSON.stringify(r.menu)}`);
     }
     // the big view's corner button works: Steps from it plays the box's steps on the slide
     const hasSteps = await p.evaluate(() => !!document.querySelector('#ydpop .pm-pop [data-pm="steps"]'));
@@ -124,25 +124,33 @@ async function load(p, url, si) {
     for (const q of qs) { await p.evaluate(q => window.AwsajPlayer.focusSheet(window.AwsajPlayer.sheetMap.find(m => m.q === q)), q); await p.waitForTimeout(120); worst = Math.max(worst, (await off()) ?? 99); }
     ok(qs.length >= 6 && worst <= 3, `PDF view: the focus frame matches each problem's box (${qs.length} problems, worst ${worst.toFixed(1)} px)`);
     await p.evaluate(q => window.AwsajPlayer.focusSheet(window.AwsajPlayer.sheetMap.find(m => m.q === q)), qs[5]); await p.waitForTimeout(300);
-    await p.click('#apCam [data-cam="in"]'); await p.waitForTimeout(450); await p.click('#apCam [data-cam="in"]'); await p.waitForTimeout(450);
+    await p.click('#apCam [data-cam="in"], [data-pa="zin"]'); await p.waitForTimeout(450); await p.click('#apCam [data-cam="in"], [data-pa="zin"]'); await p.waitForTimeout(450);
     const sb = await (await p.$('#sheet')).boundingBox(); await p.mouse.move(sb.x + sb.width / 2, sb.y + sb.height / 2); await p.mouse.wheel(300, 0); await p.waitForTimeout(800);
     const o = await off();
     ok(o != null && o <= 3, `PDF view: after a zoom-in and a sideways scroll the frame still matches Q6's box (${o && o.toFixed(1)} px)`);
   }
-  // the Guide never shows an empty box under Supports (Tim, 6 Dec: G1 Homework sheet, Facts Q4 at Step 3 of 3 showed an
+  // the Guide never shows an empty box under Supports (since M5: under the Guide part) (Tim, 6 Dec: G1 Homework sheet, Facts Q4 at Step 3 of 3 showed an
   // empty "This problem" box with a stray "(" once the Concrete/visual card had moved up)
   {
     await load(p, 'lessons/paper/?src=lessons/papers/g1-find-a-half/homework-core.json&layout=aplus');
     await p.evaluate(() => window.AwsajPlayer.setMode('sheet')); await p.waitForTimeout(3500);
-    const empties = async () => p.evaluate(() => { const gb = document.getElementById('guideBody'), s = gb && gb.querySelector(':scope > .g3sup'); if (!s) return -1; let n = 0;
-      for (let e = s.nextElementSibling; e && !e.matches('.g3more'); e = e.nextElementSibling) { const r = e.getBoundingClientRect(); if (r.height > 12 && getComputedStyle(e).display !== 'none' && (e.innerText || '').replace(/\s+/g, '').length <= 2) n++; }
+    // M5: the Guide part (.g3up, the sections switched on) sits right over More help (.g3mh, its four group boxes);
+    // count empty boxes between them, inside the Guide part, and among More help's groups
+    const empties = async () => p.evaluate(() => { const gb = document.getElementById('guideBody'), s = gb && gb.querySelector(':scope > .g3up'); let n = 0;
+      const empty = e => { const r = e.getBoundingClientRect(); return r.height > 12 && getComputedStyle(e).display !== 'none' && (e.innerText || '').replace(/\s+/g, '').length <= 2; };
+      // A+ (Tim, 15 Dec): one Teach it box: no empty box in it
+      const t = gb && gb.querySelector(':scope > .g3teach'); if (!s && t) { t.querySelectorAll(':scope > *, .g3secb, .g3tsub').forEach(e => { if (empty(e)) n++; }); return n; }
+      if (!s) return -1;
+      for (let e = s.nextElementSibling; e && !e.matches('.g3mh'); e = e.nextElementSibling) if (empty(e)) n++;
+      s.querySelectorAll(':scope > *, .g3secb').forEach(e => { if (empty(e)) n++; });
+      const m = gb.querySelector(':scope > .g3mh'); if (m) m.querySelectorAll(':scope > .g3grpbox, .g3secb').forEach(e => { if (empty(e)) n++; });
       return n; });
     let bad = 0, seen = 0;
     for (const qi of [0, 3, 8]) {
       await p.evaluate(i => window.AwsajPlayer.focusSheet(window.AwsajPlayer.sheetMap[i]), qi); await p.waitForTimeout(500);
       for (let st = 0; st <= 3; st++) { const e = await empties(); if (e >= 0) seen++; if (e > 0) bad++; await p.click('#guide .g3snext').catch(() => {}); await p.waitForTimeout(250); }
     }
-    ok(seen > 0 && bad === 0, `Guide: no empty box between Supports and More help, at every step of 3 sheet problems (${bad} of ${seen} views had one)`);
+    ok(seen > 0 && bad === 0, `Guide: no empty box in Teach it (A+), or between the Guide part and More help and in their groups, at every step of 3 sheet problems (${bad} of ${seen} views had one)`);
   }
   ok(!errs.length, `no page errors (${errs.slice(0, 3).join(' | ')})`);
   await b.close();

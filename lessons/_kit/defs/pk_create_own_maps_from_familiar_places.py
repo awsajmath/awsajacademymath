@@ -116,7 +116,7 @@ L["sheet_skip"] = ["learn", "ido", "wedo"]
 L["warm4"] = [
     dict(q=f'Count the dots. Circle the number.{V(stack(dice(6, s=120), numcards([5, 6, 7], w=64, h=76, fs=50, gap=22, write=False), gap=18))}',
          a="6", slide="Count the dots. Circle the number.", strand="Number", when="fluency", calc=False),
-    dict(q=f'Circle the <b>square</b>.{V(stack(opts(shape("circle", 90), shape("tri", 90), gap=24), opts(shape("square", 90)), gap=18))}',
+    dict(q=f'Circle the <b>square</b>.{V(stack(opts(shape("circle", 90), shape("tri", 90), gap=24), opts(shape("square", 90), first=2), gap=18))}',
          a="the square (at the bottom)", slide="Circle the square.", strand="Shape", when="last term", calc=False),
 ]
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][1])]

@@ -1,0 +1,23 @@
+{
+ "slug": "pk-create-own-maps-and-plans-from-story-situations",
+ "scripts": {
+  "0f2dc38016": "One touch, / *one number*. | 1, 2, 3, 4, 5. / [5] dots.",
+  "85025a13a1": "One touch, / *one number*. | 1, 2, 3, 4, 5, 6, 7. / [7] stars.",
+  "afe4663f79": "The *heavier* side / goes down. | The [teddy] / is heavier.",
+  "75abde87e3": "Apple, banana / *repeats*. | After apple, / the [banana] comes next.",
+  "2f1456abf1": "A route goes / *in order* / from the start. | First we pass / the [shop].",
+  "4fb7fca35e": "Stories go / *in order*. | The [egg] / comes first.",
+  "f93347d91d": "A *story map* / shows the route. | Finally is / the [last] part.",
+  "de57263c0c": "The *end* of the path / is where she goes. | She is going / to [Grandma's house].",
+  "607328825c": "I say the places / *in order*. | First [trees], next [ducks], / then the [wolf], / finally [Grandma's house].",
+  "4f71bdbaae": "*Next* is the next place / on the path. | After the ducks / is the [wolf].",
+  "14126357b1": "A new story / makes a *new map*. | The park goes / at the [end] / of the path.",
+  "8fbcc2ee60": "I follow the path / to the *end*. | It ends / at the [cave].",
+  "9aa4739637": "A story map / has a *path*. | I tell the places / [in order].",
+  "0586841000": "I follow the path / from start to *end*. | It leads to / [Grandma's house].",
+  "0878e115ce": "*After* is the next place / going forward. | After the river / is the [mud].",
+  "f9e66268c5": "I follow the map / from start to *end*. | It leads / to the [park].",
+  "e2a5b975c8": "The map ends / where the *path stops*. | It leads / to the [cave].",
+  "a3f74becbd": "The new place goes / at the *end* / of the path. | I draw my place / [in the box]."
+ }
+}

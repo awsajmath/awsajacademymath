@@ -1,0 +1,32 @@
+{
+ "slug": "g3-equivalent-lengths-kilometres-and-metres",
+ "lines": {
+  "cbacceeb48": "Give the fact: 8 × 5 = 40 is written. Student adds one more 8.",
+  "146927c7da": "Smaller: a 3 by 2 rectangle first (6 squares). Then 3 rows of 8.",
+  "5ea39db434": "Give the fact: 4 × 9 = 36 is written. Student says 36 ÷ 4.",
+  "c07196b6a5": "Prerequisite first: 5 + 7 = 12, so 5 tens + 7 tens = 12 tens. Then 450 + 270.",
+  "7a49c322e1": "Smaller: 4 × 10 first, then 4 × 100.",
+  "519481d4c3": "Prerequisite first: count in 1s to 4, then in 1,000s: 1 thousand, 2 thousand.",
+  "6adbe9c5dc": "Smaller: 3 thousands first (3,000). Then add 4 hundreds.",
+  "90f01209a2": "Say it first: kilometer, meter, convert. Point to 1 km and 1,000 m on the line.",
+  "39ae0ef451": "Prerequisite first: count in 1,000s to 4,000 aloud. Then match each km.",
+  "0b6cc206db": "Smaller: 2 km first (2,000 m), then 5 km.",
+  "06e976a337": "Give the first step: 2 km = 2,000 m is written. Student adds 400 m.",
+  "404085ac96": "Fewer: do 6 km = ? m only. Then 2,000 m.",
+  "fcc363f068": "Fewer: do 4 km = ? m only. Count in 1,000s.",
+  "1da1089648": "Give the first step: 3,500 has 3 thousands, 3 km, written. Student finds the meters left.",
+  "07fc46ae97": "Prerequisite first: 100 ÷ 4 = 25. Then 1,000 ÷ 4.",
+  "6e4c20ddf6": "Smaller: 1 km = 1,000 m first, then 3 km.",
+  "9806164aa0": "Prerequisite first: count in 1,000s to 8,000 on fingers. Then say the km.",
+  "b6736c85f0": "Fewer: check 4,000 m = 4 km only. Then 6 km = 600 m.",
+  "e9bc87b98f": "Give the first step: 1 km 200 m = 1,200 m is written. Student does 1,200 − 900.",
+  "eb99c07fda": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "28d147602c": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "3f7b78a3fc": "Give the first step: 1 km = 1,000 m is written. Student adds 600 m.",
+  "31155bf7a9": "Choice of 2: show only c) 5 km 300 m and d) 5 km 30 m. Find the 1,000s first.",
+  "f9898e8231": "Give the first step: 2 km = 2,000 m is written. Student compares 2,000 and 2,500.",
+  "2922c27af9": "Prerequisite first: 4 km = 4,000 m. Then add 70 m.",
+  "3a404b9cb0": "Smaller: 4 × 10 first, then 4 × 100.",
+  "8e9b6fff53": "Smaller: 2 km first (2,000 m), then 5 km."
+ }
+}

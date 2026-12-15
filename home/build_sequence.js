@@ -31,7 +31,7 @@ function serve() {
   const b = await chromium.launch(); const p = await b.newPage();
   p.on('pageerror', e => console.error('page error:', e.message));
   await p.goto(`http://127.0.0.1:${port}/index.html`);
-  await p.waitForFunction(() => typeof maGradePlan === 'function' && window.AwsajAssess && typeof customLesson === 'function', null, { timeout: 60000 });
+  await p.waitForFunction(() => typeof maGradePlan === 'function' && typeof maBlockExam === 'function' && window.AwsajAssess && typeof customLesson === 'function', null, { timeout: 60000 });
 
   /* ---------------------------------------------------------------- grade level */
   const grade = await p.evaluate(async () => {
@@ -52,11 +52,9 @@ function serve() {
         const startPill = (key, label, kind, unit) => { if (key === pillKey && pill >= 0) return; pillKey = key; pill = pills.length; pills.push({ t: label, k: kind, g: gid, u: unit || undefined }); };
         plan.order.forEach(bk => {
           const B = plan.blocks[bk], u = B.u;
-          const ex = (() => {               // the domain's CCSS assessment (as on the grade's Lessons)
-            if (u.kind !== 'domain' || u.part === 2) return null;
-            const exW = (pg.weeks || []).filter(w => w.exam && w.exam.t && maWn(w.wk) >= maWn(u.a) && maWn(w.wk) <= maWn(u.z) + 1);
-            return exW.find(w => (DOMAINS[u.dom] || {}).name && String(w.exam.n).indexOf((DOMAINS[u.dom] || {}).name) >= 0) || exW[exW.length - 1] || null;
-          })();
+          // the domain's CCSS assessment (as on the grade's Lessons: index.html maBlockExam). A domain taught in two blocks
+          // has it once, in the block where its exam week falls (Grades 3 to 5 Operations and Algebra: after part 2)
+          const ex = maBlockExam(pg, u);
           B.rows.forEach((r, j) => {
             const st = r.st, I = r.id && u.kind !== 'enrich' ? plan.unitInfo[r.id] : null, nm = r.id ? ((UN[r.id] || {}).name || r.id) : '';
             const inUnit = u.kind !== 'enrich' && r.id && I && (!r.other || r.finish);

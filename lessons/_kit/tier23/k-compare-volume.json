@@ -1,0 +1,30 @@
+{
+ "slug": "k-compare-volume",
+ "lines": {
+  "ec690cc8f1": "Smaller: 2 and 2 first, then 3 and 3. Count on from 3: 4, 5, 6.",
+  "9bf0b534aa": "Choice of 2: full or nearly full only. Ask, is the water at the top?",
+  "db5bbf5735": "Smaller: count 3 cubes first, then 6. Touch each cube once.",
+  "2f660fbdfa": "Smaller: 4 and 3 first (1 more). Then 9 and 6.",
+  "32395878ad": "Choice of 2: full or empty only. Ask, is the water at the top?",
+  "fb6c67aa64": "Choice of 2: nearly empty or full only. Ask, is the water near the bottom?",
+  "d02f8082a0": "Smaller: 2 or 4 first, then 4 or 7. Ask, which comes after?",
+  "8e60c604b2": "Fewer: teach more and less first. Add half full after.",
+  "5b6ab5588e": "Point: student points to the higher water first. Then says more.",
+  "dfc2256adc": "Say it first: lower water is less. Then point to glass A.",
+  "c55915e67e": "Choice of 2: show only B and an empty glass. Ask, which is halfway up?",
+  "a9a2b0a5e6": "Pair it: point to the higher bottle (more), then the lower bottle (less).",
+  "f712da4476": "Fewer: compare 2 glasses first, then all 4. Ask, which is highest?",
+  "361ba3e455": "Say it first: same height, wider glass, more water. Then ask, true or false?",
+  "9af9662c55": "Give the first step: A's level is marked across B. Student colors below it.",
+  "ab0c5b953f": "Say it first: higher water is more. Then circle.",
+  "2109e12cf1": "Say it first: lower water is less. Then circle.",
+  "38975a5477": "Choice of 2: show only B and a full glass. Ask, which is halfway up?",
+  "c65578e48e": "Fewer: compare 2 glasses first, then all 4. Ask, which is lowest?",
+  "771378ec21": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "53156b474a": "Point: student points to jug B first. Ask, is B higher or lower?",
+  "184cc55c0f": "Partly done: B (least) is placed. Student orders A and C.",
+  "86e3a6dbcb": "Say it first: same height, wider glass, more water. Then ask, true or false?",
+  "cb1cf5fe7e": "Give the first step: B's level is marked across A. Student colors below it.",
+  "5d795a775e": "Partly done: a line marks the middle. Student colors up to it."
+ }
+}

@@ -57,19 +57,20 @@ async function linkOk(href) {
     const st = await p.evaluate(() => {
       const tl = document.querySelector('.pw-ladder'), secs = [...tl.children];
       const pw = { first: secs[0] && secs[0].dataset.before !== undefined, grades: secs.slice(1).map(x => x.dataset.grade) };
-      pw.cards = secs.slice(1).map(sec => { const it = sec.querySelector('.ll-items'), kids = [...it.children].map(k => k.classList.contains('pwl-card') ? 'card' : k.classList.contains('pwl-fold') ? 'fold' : k.classList.contains('pw-body') ? 'body' : k.classList.contains('ll-ue') ? 'stop' : '?');
+      pw.cards = secs.slice(1).map(sec => { const it = sec.querySelector('.ll-items'), kids = [...it.children].map(k => k.classList.contains('pwl-card') ? 'card' : k.classList.contains('pwl-fold') ? 'fold' : k.classList.contains('pw-body') ? 'body' : k.classList.contains('pwl-review') ? 'review' : k.classList.contains('ll-ue') ? 'stop' : '?');
         const rows = [...sec.querySelectorAll('.pw-body .ll-ls')], u = getComputedStyle(sec.querySelector('.pwl-card')).getPropertyValue('--u').trim();
         const bar = rows.map(r => getComputedStyle(r).borderLeftColor), tint = getComputedStyle(sec.querySelector('.pwl-card')).backgroundColor;
         const steps = [...sec.querySelectorAll('[data-step]')].map(x => +x.dataset.step);
         return { g: sec.dataset.grade, kids: kids.join(','), mk: (sec.querySelector('.rail .pwl-mk') || {}).textContent, pre: /First day/i.test(sec.querySelector('.pwl-card .as-unit .as-when').textContent),
           stop: /Last day · STOP/i.test(sec.querySelector('.ll-ue .as-stop .as-when').textContent), n: rows.length, bars: new Set(bar).size, tint, u, steps };
       });
-      pw.strand = /Before the unit/i.test(secs[0].querySelector('.as-strand .as-when').textContent) && /Form A/.test(secs[0].textContent) && /Form B/.test(secs[0].textContent);
+      // 13 Dec (v4): the start is the Placement check, once per strand, Form A or Form B
+      pw.strand = /Once per strand/i.test(secs[0].querySelector('.as-strand .as-when').textContent) && /Placement check/.test(secs[0].textContent) && /Form A/.test(secs[0].textContent) && /Form B/.test(secs[0].textContent);
       return pw;
     });
-    ok(st.first && st.strand, `${L}: the strand assessment (1 Before the unit, Form A and Form B) comes first`);
+    ok(st.first && st.strand, `${L}: the Placement check (once per strand, Form A and Form B) comes first`);
     ok(st.grades.length >= 4 && st.grades.every((g, i) => !i || GO.indexOf(g) > GO.indexOf(st.grades[i - 1])), `${L}: one card per grade, low to high (${st.grades.join(' ')})`);
-    ok(st.cards.every(c => c.kids === 'card,fold,body,stop' && c.pre && c.stop), `${L}: each grade: First day card, its lessons, then Last day · STOP ${JSON.stringify(st.cards.map(c => c.kids))}`);
+    ok(st.cards.every(c => /^card,fold,body,(review,)?stop$/.test(c.kids) && c.pre && c.stop), `${L}: each grade: First day card, its lessons, then (13 Dec, v4: the review day card) Last day · STOP ${JSON.stringify(st.cards.map(c => c.kids))}`);
     ok(st.cards.every(c => c.mk && c.mk.trim() === (c.g === 'PK' ? 'PK4' : c.g)), `${L}: a grade marker on the left of each grade`);
     ok(st.cards.every(c => c.n > 0 && c.bars === 1 && c.u && !/rgba\(0, 0, 0, 0\)/.test(c.tint)), `${L}: every lesson row has its grade's side bar; the grade cards are tinted`);
     ok(st.cards.every(c => c.steps.every((n, i) => !i || n > c.steps[i - 1])), `${L}: lessons in chain order`);
@@ -216,7 +217,7 @@ async function linkOk(href) {
         return { id: v.dataset.wsPreview, txt: v.innerText.trim(), img: (v.querySelector('img') || {}).src || '', w: Math.round(r.width / k), fixed: cs.position === 'fixed', pe: cs.pointerEvents, z: cs.zIndex, inView: r.left >= 0 && r.right <= innerWidth }; }, ZK); };
     // the Weekly Pacing (grade K, Weekly Pacing tab): the lesson's paperclip, then its MW4K list
     const pp = await ctx.newPage(); pp.on('pageerror', e => errs.push('pacing ' + e));
-    await pp.addInitScript(g => { if (!sessionStorage.getItem('wrInit')) { localStorage.setItem('awsaj_grade_sub_' + g, JSON.stringify('weekly')); localStorage.setItem('awsaj_route', JSON.stringify({ g })); sessionStorage.setItem('wrInit', '1'); } }, GR);
+    await pp.addInitScript(g => { if (!sessionStorage.getItem('wrInit')) { localStorage.setItem('awsaj_grade_sub_' + g, JSON.stringify('weekly')); localStorage.setItem('awsaj_route', JSON.stringify({ g })); sessionStorage.setItem('wrInit', '1'); sessionStorage.setItem('awsajSeen', '1'); /* not a new visit: home.js opens a new visit on Today */ } }, GR);
     await pp.goto(B + 'index.html'); await pp.waitForSelector('#maTop', { timeout: 30000 }); await pp.waitForTimeout(800);
     const found = await pp.evaluate(t => { const sp = [...document.querySelectorAll('span,div')].find(e => e.childElementCount === 0 && e.textContent.trim() === t); if (!sp) return false;
       for (let x = sp; x; x = x.parentElement) { const bt = x.querySelector('button[title*="click to open"]'); if (bt) { bt.setAttribute('data-wr-test', '1'); return true; } } return false; }, TITLE);

@@ -3,7 +3,7 @@
 //   python3 -m http.server PORT   (at the repo root)   then   node lessons/_kit/handoff/team/tests/lessonlist_test.js PORT [--no-shots]
 // For every grade, every domain block and every pacing (Standard, Priority, Essential), at 1366 px:
 //  - units never interleave: once a unit's lessons stop, they never start again in the block; the at-a-glance unit bars
-//    sit one after another on one row, in the same order, without overlapping
+//    (B2 progress bars, 13 Dec) sit one under another, one row per unit, in the same order, without overlapping
 //  - each unit's start card comes right before its first lesson; its STOP card (post-assessment) after its last lesson
 //  - each lesson of the pacing appears in exactly one block (weeks shared by two domains are split at the domain exam)
 //  - the pacing tab counts equal the lessons listed (no domain exam or MAP entries are counted or listed)
@@ -78,7 +78,7 @@ const CONTRAST = () => {
   const cr = (f, bg) => { const a = lum(rgb(f)), d = lum(rgb(bg)); return (Math.max(a, d) + 0.05) / (Math.min(a, d) + 0.05); };
   const bgOf = e => { for (let x = e; x; x = x.parentElement) { const c = getComputedStyle(x).backgroundColor; if (c && !/rgba\(.*,\s*0\)$|transparent/.test(c)) return c; } return 'rgb(255,255,255)'; };
   const out = [], add = (label, e) => { if (e) out.push([label, +cr(getComputedStyle(e).color, bgOf(e)).toFixed(2)]); };
-  document.querySelectorAll('#maLessonList .ll-bar').forEach(e => add('bar ' + e.dataset.glanceUnit, e));
+  document.querySelectorAll('#maLessonList .gb-ub').forEach(e => add('bar ' + e.dataset.glanceUnit, e.querySelector('strong')));
   document.querySelectorAll('#maLessonList .ll-ub').forEach(e => { const id = e.dataset.unitCard; add('card kicker ' + id, e.querySelector('.k')); add('card title ' + id, e.querySelector('h2 span'));
     add('card line ' + id, e.querySelector('.s')); e.querySelectorAll('.as-unit .as-b').forEach(b => add('pre button ' + id, b)); e.querySelectorAll('.as-strand .as-b').forEach(b => add('strand button ' + id, b)); });
   document.querySelectorAll('#maLessonList .ll-ue .as-b').forEach(b => add('post button ' + b.closest('.ll-ue').dataset.unitStop, b));
@@ -106,9 +106,9 @@ async function desktop(b) {
         const done = new Set(); let prev = null, bad = [];
         R.rows.filter(r => r.u).forEach(r => { if (r.u !== prev) { if (done.has(r.u)) bad.push(r.u); if (prev) done.add(prev); prev = r.u; } });
         ok(!bad.length, `${L}: units interleave (${bad.join(', ')})`);
-        // the bars: one row, one after another, in lesson order, no overlap
-        ok(new Set(R.bars.map(x => x.t)).size <= 1, `${L}: unit bars on one row`);
-        ok(R.bars.every((x, i) => !i || (x.from > R.bars[i - 1].to && x.l >= R.bars[i - 1].r - 1)), `${L}: unit bars one after another ${JSON.stringify(R.bars.map(x => [x.u, x.from, x.to]))}`);
+        // the bars (B2 progress bars, 13 Dec): one row per unit, one under another, in lesson order, no overlap
+        ok(new Set(R.bars.map(x => x.t)).size === R.bars.length, `${L}: one row per unit bar`);
+        ok(R.bars.every((x, i) => !i || (x.from > R.bars[i - 1].to && x.t > R.bars[i - 1].t)), `${L}: unit bars one under another, in lesson order ${JSON.stringify(R.bars.map(x => [x.u, x.from, x.to]))}`);
         // start card right before the unit's first lesson, STOP card after its last
         for (const x of R.seq.filter(s => s.startsWith('card:'))) { const id = x.slice(5), i = R.seq.indexOf(x);
           ok(R.seq[i + 1] === 'row:' + id && R.seq.indexOf('row:' + id) === i + 1, `${L}: ${id} card right before its first lesson`); }

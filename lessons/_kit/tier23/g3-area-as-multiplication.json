@@ -1,0 +1,30 @@
+{
+ "slug": "g3-area-as-multiplication",
+ "lines": {
+  "02cac9b7e4": "Smaller: share 8 into 4 groups (2), then 40 into 4 groups (10). Put them together: 12.",
+  "4d0e6c9780": "Give the fact: 4 × 3 = 12 is written. Student says 4 × 3 tens = 12 tens = 120.",
+  "de177864be": "Smaller: a bar of 2 equal parts with 1 shaded (1 half) first. Then the bar of 4 parts.",
+  "be8e8d4e50": "Prerequisite first: show 52 as 4 tens and 12 ones. Then 12 − 7 and 4 tens − 2 tens.",
+  "2337e5d0d3": "Give the fact: 2 × 6 = 12 is written. Double it for 4 × 6.",
+  "1ea6d75a4d": "Smaller: count 1 row of 3 squares first. Then count all 6.",
+  "f17e189b64": "Pattern first: 1 row is 5, 2 rows is 10. Ask, how many in 3 rows?",
+  "d4f6f09eac": "Prerequisite first: count the squares in 1 row (5), then count the rows (3). Then say 3 × 5.",
+  "9a36a5cd1c": "Smaller: 2 rows of 5 first (2 × 5 = 10). Then 3 rows of 5.",
+  "2fd1083538": "Give the first step: 4 rows and 6 in each row are written. Student says 4 × 6.",
+  "a8e05d508c": "Partly done: 1 row of 7 squares is drawn. Student says 3 rows of 7, so 3 × 7.",
+  "92cc6f73ec": "Smaller: 2 rows of 4 first (8). Then 5 rows of 4.",
+  "c05a996e30": "Give the fact: 8 + 8 = 16. Student says 2 rows of 8 is 2 × 8 = 16.",
+  "50348def03": "Choice of 2: 3 + 6 or 3 × 6? Count 1 row of 6 squares, then decide.",
+  "396431650f": "Smaller: a 2 m by 5 m rug first (10 square m). Then 4 m by 5 m.",
+  "e0da2618bb": "Prerequisite first: count by 5s for 2 rows: 5, 10. Then say 2 × 5.",
+  "6f880d1ecf": "Give the first step: 3 rows and 4 in each row are written. Student says 3 × 4.",
+  "2af865d2ba": "Give the fact: 7 + 7 = 14. Student says 2 rows of 7 is 2 × 7 = 14.",
+  "f3727bc614": "Fewer: check only A (3 × 4) and C (3 × 5). Ask, which one is 12?",
+  "712a3264b1": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "02436f5fd3": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "e6b922bb15": "Smaller: a 2 by 2 square first (4 square units). Then 4 by 4.",
+  "a25b4248e5": "Prerequisite first: count by 7s five times: 7, 14, 21, 28, 35. Then say the area.",
+  "179b40c752": "Smaller: area 6, one side 3 cm first (3 × 2 = 6). Then area 24.",
+  "1a9373fa13": "Give the fact: 5 × 9 = 45 is written. Add 1 more row of 9 for 6 × 9."
+ }
+}

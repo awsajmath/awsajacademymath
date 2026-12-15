@@ -1,0 +1,30 @@
+{
+ "slug": "g2-measure-capacity-and-volume-in-millilitres",
+ "lines": {
+  "c1e78213bb": "Pattern first: count in 10s on fingers: 10, 20, 30, 40.",
+  "858e9e1dbd": "Smaller: share 6 into 2 equal groups first. Then 20.",
+  "ac9c8d1d5c": "Fewer: compare 615 and 651 only. Hundreds are the same, so look at the tens.",
+  "230be2450c": "Give the first step: ones 5 + 6 = 11 is written. Student exchanges 10 ones and adds the tens.",
+  "f4c81b6796": "Say it first: 1 liter is 1,000 milliliters. Student says it back, then writes 1,000.",
+  "6d19cd9689": "Prerequisite first: 10 ÷ 10 = 1, 100 ÷ 10 = 10. Then 1,000 ÷ 10.",
+  "2fc4777eac": "Pattern first: count in 5s to 20. Then in 50s: 50, 100, 150, next?",
+  "91dd7329b9": "Point: student points to the top (capacity), then the water (volume). Then 1 gap (interval).",
+  "0518f327a9": "Give the first step: each interval is 100 mL is written. Student counts 100s to the water.",
+  "3b9ed44d05": "Prerequisite first: half of 1,000 is 500, half of 500 is 250. Then count 250, 500, 750.",
+  "140e219531": "Prerequisite first: halfway between 60 and 70 is 65. Then 600 and 700.",
+  "4938c742fc": "Give the first step: each interval is 200 mL is written. Student counts 200s to the water.",
+  "dc397d70d0": "Prerequisite first: count in 20s to 100 on fingers. Then count the marks to the water.",
+  "02f3e4c44b": "Partly done: marks are labeled 100, 200. Student finds 300 and shades.",
+  "ce0e4cee88": "Give the first step: each interval is 250 mL is written. Student counts to the water and says true or false.",
+  "7c1e5ee43d": "Partly done: marks are labeled 100, 200. Student counts on to the water.",
+  "cdaa186b38": "Pattern first: count back from 1,000 in 100s: 900, 800. Then point to the water.",
+  "a160d004b9": "Give the first step: each interval is 250 mL is written. Student counts to the water.",
+  "ea16c957b7": "Prerequisite first: halfway between 4 and 6 is 5. Then 400 and 600.",
+  "2c641453eb": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d2397abb53": "Pattern first: count in 200s to 1,000. Ask, how many jumps?",
+  "72cd228b2d": "Prerequisite first: count in 20s to 140 on fingers. Then count the marks.",
+  "fecab8a828": "Choice of 2: show only b) 250 mL and a) 100 mL. Halve 1,000 first.",
+  "6c5c4e2913": "Fewer: do step 1 only: 1,000 − 300. Then take away 200.",
+  "78a0fef578": "Prerequisite first: halfway between 6 and 8 is 7. Then 60 and 80."
+ }
+}

@@ -381,7 +381,9 @@ let problems = 0;
 for (const type of Object.keys(R.TYPES)) {
   for (const grade of R.TYPES[type].grades) {
     for (const params of PARAMS[type] || [{}]) {
-      const P = Object.assign({ grade }, params), what = type + ' ' + grade + ' ' + JSON.stringify(params);
+      // params.grades (as strands_test.js): this setting is only made for those grades
+      if (params.grades && params.grades.split(' ').indexOf(grade) < 0) continue;
+      const P = Object.assign({ grade }, params), what = type + ' ' + grade + ' ' + JSON.stringify(params); delete P.grades;
       for (let seed = 1; seed <= RUNS; seed++) {
         const e = R.generate(type, P, 'easier', seed), s = R.generate(type, P, 'same', seed), h = R.generate(type, P, 'harder', seed);
         problems += 3;
@@ -407,7 +409,8 @@ for (const type of Object.keys(R.TYPES)) {
 for (const type of Object.keys(R.TYPES)) {
   for (const grade of R.TYPES[type].grades) {
     for (const params of PARAMS[type] || [{}]) {
-      const P = Object.assign({ grade }, params), what = 'canEasier ' + type + ' ' + grade + ' ' + JSON.stringify(params);
+      if (params.grades && params.grades.split(' ').indexOf(grade) < 0) continue;
+      const P = Object.assign({ grade }, params), what = 'canEasier ' + type + ' ' + grade + ' ' + JSON.stringify(params); delete P.grades;
       const n = R.tiers(type, P).length;
       ok(R.canEasier(type, P) === true, what + ': a default lesson problem can go easier');
       ok(R.canEasier(type, Object.assign({}, P, { tier: 0 })) === false, what + ': the lowest tier hides Easier');

@@ -36,7 +36,8 @@ L = dict(
     intro=dict(
         vocab=[("longer", "has more length"), ("difference", "how much longer or shorter"), ("bar model", "bars that show the lengths")],
         svg=cmp("A", 20, "B", 32, diff=12),
-        rule="Draw a bar for each length. The dashed gap is the difference. Longer − shorter = difference.",
+        rule="Read, Circle, Draw, Write, Solve.<br>Draw a bar for each length.<br>The gap is the difference.",
+
         stem="The ___ is ___ cm longer than the ___.",
     ),
     ido=[
@@ -422,3 +423,9 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[65, 66, 67], answer=66, correct_when='Shows 66 inches after the steps: 40 + 26 = ? · ? = 66 inches', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'mat', 'value': 40}, {'label': 'rug', 'value': '?'}], 'diff': '?', 'unit': 'inches', 'answer': 66}),
     ],
 })
+
+# ---------- rewrite-wordprob (Tim, 6 Dec, mockup rewrite-2): Read, Circle, Draw, Write, Solve with the schema name,
+# one action per line, ending with a Why prompt answered by pointing; Learn words with a picture first ----------
+import defs._wordprob as WP  # noqa: E402
+WP.rcdws(L, {"ido": ["Compare"] * 3, "wedo": ["Compare"] * 4, "youdo": ["Compare", "Compare", "Compare", "Put together", "Compare", "Compare", "Compare"], "exit": ["Compare"] * 2})
+WP.vpics(L)

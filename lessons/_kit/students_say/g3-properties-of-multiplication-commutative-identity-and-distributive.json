@@ -1,0 +1,32 @@
+{
+ "slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+ "scripts": {
+  "2f14c1e380": "74 is between 70 and 80. / The ones digit 4 *rounds down*. | 74 rounds to [70].",
+  "cf92d8b8c7": "*Divide* undoes multiply. | 3 × [8] = 24. / 24 ÷ 3 = [8].",
+  "3b7b2551a3": "1 of 4 *equal parts* / is shaded. | It is [1 fourth].",
+  "9c0551b9ab": "Not enough ones? / I *exchange* 1 ten / for 10 ones. | 12 − 7 = [5]. / 40 − 20 = [20]. / 352 − 27 = [325].",
+  "e448f29ab6": "6 × 4 is / 6 *groups* of 4. | 4, 8, 12, 16, 20, [24]. / 6 × 4 = [24].",
+  "73c590f402": "3 rows of 5 / is 3 *equal groups* of 5. | 3 × 5 = [15].",
+  "5fa996a340": "I *split* 7 / into 2 parts. | 5 + [2] = 7.",
+  "c5d193d2e1": "A number × 1 / is the *same number*. | 9 × 1 = [9].",
+  "ba708efa3b": "The factors change places. / The *product stays* the same. | 4 × 6 = [24], / so 6 × 4 = [24].",
+  "6c3b26db92": "A number × 1 / is the *same number*. | 1 × 9 = [9]. / 9 × 1 = [9].",
+  "f27990ac8e": "I *split* 7 rows / into 5 rows and 2 rows. | 5 × 6 = [30]. / 2 × 6 = [12]. / 7 × 6 = [42].",
+  "d2e6b55ea1": "The factors change places. / The *product stays* the same. | 3 × 8 = 24, / so 8 × 3 = [24].",
+  "ea357b6709": "A number × 1 / is the *same number*. | [12] × 1 = 12.",
+  "ab2ca93ac2": "I *split* 8 rows / into 5 rows and 3 rows. | 5 × 4 = [20]. / 3 × 4 = [12]. / 8 × 4 = [32].",
+  "16a276bcec": "The factors change places. / The *product stays* the same. | 6 × 9 = 9 × 6 / is [commutative].",
+  "e5f4cfa848": "The array is *turned*. / Same counters. | 2 × 5 = [10]. / 5 × 2 = [10].",
+  "53e61b3e2b": "A number × 1 / is the *same number*. | 65 × 1 = [65].",
+  "945cba03d9": "I *split* each row / into 5 and 2. / The dots do not change. | (3 × 5) + (3 × 2) / = [21].",
+  "e02cfff739": "I *split* 7 rows / into 5 rows and 2 rows. | 5 × 8 = [40]. / 2 × 8 = [16]. / 7 × 8 = [56].",
+  "d2552802c1": "I *split* 7 rows / into 5 rows and 2 rows. | 5 × 4 = [20]. / 2 × 4 = [8]. / 7 × 4 = [28].",
+  "2400358a87": "*Splitting* a factor / does not change the product. | (4 × 7) + (4 × 5) / = [48].",
+  "2505e31b39": "The factors change places. / The *product stays* the same. | 4 × 9 = 36, / so 9 × 4 = [36].",
+  "3b674758c1": "I *split* 6 rows / into 5 rows and 1 row. | 5 × 6 = [30]. / 1 × 6 = [6]. / 6 × 6 = [36].",
+  "c0773d2e9f": "*Splitting* a factor / does not change the product. | (3 × 4) + (3 × 5) / = [27].",
+  "4f924feaed": "A number × 1 / is the *same number*. | 9 × 1 = 9 / is [identity].",
+  "51bf7fc06e": "The factors change places. / The *product stays* the same. | 5 × 7 = 35, / so 7 × 5 = [35].",
+  "cd91767122": "I *split* 9 rows / into 5 rows and 4 rows. | 5 × 6 = [30]. / 4 × 6 = [24]. / 9 × 6 = [54]."
+ }
+}

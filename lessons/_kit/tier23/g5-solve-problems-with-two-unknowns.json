@@ -1,0 +1,30 @@
+{
+ "slug": "g5-solve-problems-with-two-unknowns",
+ "lines": {
+  "214640a10e": "Give the fact: 6 × 8 = 48 is written. Student says 48 ÷ 6.",
+  "72af6fcb2d": "Give the fact: 1 km = 1,000 m is written. Student doubles it.",
+  "45e3efa485": "Smaller: 32 − 19 first (exchange 1 ten). Then 6,432 − 2,519.",
+  "8f1a6b635e": "Choice of 2: is 4.68 nearer 4.6 or 4.7? Halfway is 4.65.",
+  "42abe727f6": "Act it out: share 12 counters into 2 equal groups. Count one group.",
+  "8953268bb5": "Choice of 2: show a bar 5 long and a bar 10 long. Ask, which is 5 more?",
+  "267737ea40": "Give the first step: 3d = 30 is written. Student does 30 ÷ 3.",
+  "ccb25db336": "Prerequisite first: 2 equal bars make 26. Ask, what is each bar? Then add the 4.",
+  "8a3bde85e6": "Give the first step: 30 − 4 = 26 is written. Student halves it.",
+  "35838c4ac9": "Point: student counts the equal parts (3), then shares 36 into 3.",
+  "a75c551436": "Give the first step: 2 bananas cost QR 4 is written. Student finds 1 banana, then 1 apple.",
+  "ca2e29306e": "Give the first step: 20 − 4 = 16 is written. Student halves it.",
+  "97c739c179": "Give the first step: the bar model with e 13 longer is drawn. Student does 51 − 13.",
+  "abd1e3599e": "Point: student counts the equal parts (4), then shares 16 into 4.",
+  "60cb666cb4": "Prerequisite first: is 20 six more than 20, yes or no? Then 40 − 6 = 34.",
+  "b8583f8215": "Give the first step: 17 − 5 = 12 is written. Student halves it.",
+  "13c357a199": "Point: student counts the equal parts (3), then shares 24 into 3.",
+  "0bc9e9621f": "Give the first step: the bar model with one bar 12 longer is drawn. Student does 40 − 12.",
+  "aa4bfe7bf5": "Give the first step: 2 parts = 240 g is written. Student finds 1 part.",
+  "94264787fa": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "7ae622aace": "Point: student counts the equal parts (3), then shares 18 into 3.",
+  "a57c2bbe81": "Choice of 2: x = 3, y = 6 or x = 4, y = 2. Ask, which y is 2 × x?",
+  "3c7978f83f": "Give the first step: 2 rulers cost QR 6 is written. Student finds 1 ruler, then 1 pen.",
+  "02b3636d8b": "Give the first step: the bar model with x 56 longer is drawn. Student does 184 − 56.",
+  "d3a9ae9995": "Point: student counts the equal parts (3), then shares 30 into 3."
+ }
+}

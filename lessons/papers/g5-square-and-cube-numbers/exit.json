@@ -1,0 +1,66 @@
+{
+ "format": "awsaj-paper/1",
+ "paper": {
+  "kind": "exit-ticket",
+  "title": "Exit ticket",
+  "subtitle": "Square and cube numbers",
+  "grade": "G5",
+  "minutes": 4,
+  "teacher": {
+   "launch": [
+    "Say: \"Show me what you learned today. Work alone.\""
+   ],
+   "access": "Point, say or write: every answer counts.",
+   "going_over": "Go over each answer with Show answer.",
+   "next": [
+    "A student misses a problem: use its If stuck reteach tomorrow."
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "G5_Square_and_cube_numbers-exit-1",
+   "n": 1,
+   "prompt": "Complete.",
+   "kind": "text",
+   "answer_line": "8² = ___\n6³ = ___",
+   "read_aloud": "Say: \"Complete.\"",
+   "ccss": "6.EE.A.1",
+   "source_lesson": {
+    "title": "Square and cube numbers",
+    "url": "lessons/g5-square-and-cube-numbers/",
+    "problem": "Exit 1"
+   },
+   "answer": "64 and 216",
+   "answer_full": "64 and 216",
+   "work": "<p class=\"big\">8² = <span class=\"box sm\"></span></p><p class=\"big\">6³ = <span class=\"box sm\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we square and cube.",
+    "ell": "Read the problem aloud.",
+    "tier2": "Allow the chart."
+   }
+  },
+  {
+   "id": "G5_Square_and_cube_numbers-exit-2",
+   "n": 2,
+   "prompt": "Circle True or False: 4² = 8. Explain.",
+   "kind": "text",
+   "answer_line": "True False\nbecause ___",
+   "read_aloud": "Say: \"Circle True or False: 4² = 8. Explain.\"",
+   "ccss": "6.EE.A.1",
+   "source_lesson": {
+    "title": "Square and cube numbers",
+    "url": "lessons/g5-square-and-cube-numbers/",
+    "problem": "Exit 2"
+   },
+   "answer": "False. 4² = 4 × 4 = 16.",
+   "answer_full": "False. 4² = 4 × 4 = 16.",
+   "work": "<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p><p class=\"frame\">because <span class=\"box\"></span></p>",
+   "teacher": {
+    "introduce": "In this problem we explain.",
+    "ell": "Read the problem aloud.",
+    "tier2": "Allow a sentence frame."
+   }
+  }
+ ]
+}
