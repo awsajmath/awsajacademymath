@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we split a rectangle into rows and columns of same-size squares.", "ask": "Which way does a row go?", "look_for": {"right": "Across.", "mistake": "Says down: mixes up rows and columns."}},
   {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 45 + 30?", "look_for": {"right": "1: 4 o’clock · 2: 7 · 3: 26 dirhams · 4: 75", "mistake": "Writing 48: adding 3 ones."}},
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "How many tally marks are there?", "look_for": {"right": "1: 4 o’clock · 2: 7 · 3: 26 dirhams · 4: 75", "mistake": "Writes 6: counts the gate as 4 marks, not 5."}},
-  {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to find the area of a shape by counting squares.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to read a two-way table and find totals.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 4 + 4 + 4?", "look_for": {"right": "5: 6 · 6: 12 · 7: No", "mistake": "Writing 8: only two 4s."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "Are the parts the same size?", "look_for": {"right": "5: 6 · 6: 12 · 7: No", "mistake": "Circling Yes because there are 3 parts."}},
   {"n": 7, "say": "Lines across make rows; lines down make columns.", "ask": "Which way does a column go?", "look_for": {"right": "Down.", "mistake": "Says across: mixes up rows and columns."}},

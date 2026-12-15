@@ -1,0 +1,15 @@
+<!DOCTYPE html><html><head><meta charset=utf-8><link rel=stylesheet href="../../mockup-kit/site.css"><script src="common.js"></script><script src="extra.js"></script><script src="domhead.js"></script><script src="v4.js"></script></head><body class=aw><div id=r></div><script>
+document.head.insertAdjacentHTML('beforeend',CSS+XCSS+DCSS+V4CSS);
+const codes={W10:'3 questions · 3.NF.A.3 · 3.NBT.A.1',W11:'3 questions · 3.OA.B.5 · 3.NBT.A.1',W12:'3 questions · 3.OA.B.5 · 3.OA.A.3 · 3.NBT.A.1'};
+let h=head4()+tiles()+sh(DOM4[0])+sh(DOM4[1])+sh(DOM4[2],1)+`<div style="margin-left:22px"><div class=ptabs><span class=on>Standard pacing · 17 lessons</span><span>Priority pacing · 14</span><span>Essential pacing · 16</span></div>
+<div class=prints><span class=mono style="align-self:center;color:var(--ink-3)">PRINT</span><span class=pr>↓ YEAR AT A GLANCE</span><span class=pr>↓ WEEKLY PACING GUIDE</span><span class=pr>↓ HANDBOOK</span><span class=pr>↓ PACING WORKBOOK</span></div>`;
+h+=ubar(1,'Place Value','3 lessons · W10 to W12',1);
+for(const w of W){h+=`<div class=wk><div class=wl><div class=w>${w.w}</div><div class=d><b>${w.date}</b><br>${w.wk}</div></div><div>`;
+ if(w.w==='W10')h+=`<div class=note>W10 also finishes D2 Fractions: its last lessons and the D2 domain assessment are in the D2 section.</div>`+aStr()+aPre(1);
+ h+=w.S.map(l=>row3(l,{open:w.w==='W10',noChain:1})).join('');
+ if(w.w==='W12')h+=aPost();
+ h+=aQ(w.w,codes[w.w])+`</div></div>`;}
+h+=ubar(2,'Addition and Subtraction','5 lessons · W13 to W16 · pre and post-assessment inside',0,1)+ubar(3,'Multiplication and Division B','3 lessons here · W16 to W17',0)+aEx()+`</div>`;
+h+=sh(DOM4[3])+sh(DOM4[4])+sh(DOM4[5])+sh(DOM4[6]);
+r.innerHTML=h+'</div>';
+</script></body></html>

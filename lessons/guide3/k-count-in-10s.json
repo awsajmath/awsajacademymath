@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we will count in 10s to 50 and back.", "ask": "What will we learn today?", "look_for": {"right": "I can count in 10s to 50 and back.", "mistake": "Says 4, not 40."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many stars?", "look_for": {"right": "1: 7 · 2: the circle (3rd shape) · 3: 39 · 4: the 2nd group (9 apples)", "mistake": "1: says 8: counts a star twice."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "What number is missing?", "look_for": {"right": "1: 7 · 2: the circle (3rd shape) · 3: 39 · 4: the 2nd group (9 apples)", "mistake": "3: writes 40: skips 39."}},
-  {"n": 4, "say": "Today we count in 10s to 50 and back.", "ask": "What did we learn last lesson?", "look_for": {"right": "Find 1 more and 1 less than a number to 50.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 4, "say": "Today we count in 10s to 50 and back.", "ask": "What did we learn last lesson?", "look_for": {"right": "Estimate where a number goes on a number line to 50.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "How many does a full ten frame hold?", "look_for": {"right": "5: 10 · 6: 50 · 7: 40", "mistake": "A: says 5: counts only one row."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "What comes after 10, 20, 30?", "look_for": {"right": "5: 10 · 6: 50 · 7: 40", "mistake": "C: says 31: counts on 1, not 10."}},
   {"n": 7, "say": "Let's learn the new words.", "ask": "What does “ten frame” mean?", "look_for": {"right": "A ten frame holds 10.", "mistake": "Says a ten frame holds 5: counts one row."}},

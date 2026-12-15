@@ -166,6 +166,11 @@
   const dropCoach = () => { if (coachEl) coachEl.remove(); if (ringEl) ringEl.remove(); coachEl = ringEl = coachCtx = null; };
   // a first-time tip stays while the tool is used; a press anywhere else (the title bar, the lesson, a dialog) puts it away for now
   document.addEventListener('pointerdown', e => { if (coachEl && coachCtx && !coachEl.contains(e.target) && !coachCtx.root.contains(e.target)) dropCoach(); }, true);
+  // Magic color over a tool's picture: magic.js (on window, first) colours the part; the tool's own tap (shade a part, add a
+  // counter) must not also run, so the press stops here, before it reaches the picture (Tim 14 Dec item 7)
+  ['pointerdown', 'pointerup'].forEach(t => document.addEventListener(t, e => {
+    if (document.body.classList.contains('mg-color') && e.target.closest && e.target.closest('.wyt .wy-svg')) e.stopPropagation();
+  }, true));
   const SKIP = ['ink'];
   const snap = s => JSON.stringify(s, function (k, v) { return this === s && SKIP.includes(k) ? undefined : v; });
   const hash = o => { const s = JSON.stringify(o || {}); let h = 5381; for (let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) | 0; return (h >>> 0).toString(36); };
@@ -233,6 +238,8 @@
     ctx.partAt = el => (el && def.part) ? def.part(ctx, el) : null;
     ctx.getColour = id => def.getCol ? def.getCol(ctx, id) : null;
     ctx.setColour = (id, c) => { if (!def.setCol || !id) return false; ctx.save(); def.setCol(ctx, id, c || null); ctx.draw(); return true; };
+    // Magic color inside a closed loop drawn with the pen on the tool (Tim 14 Dec item 7): the loop fills; the same color again clears it
+    ctx.inkFillAt = (x, y, c) => inkFillAt(ctx, x, y, c);
     ctx.summary = () => def.summary ? def.summary(ctx) : JSON.parse(snap(ctx.s));
     ctx.setZoom = z => { const z0 = ctx.z; ctx.z = clamp(+(+z).toFixed(2), 0.7, 1.45); root.style.setProperty('--z', ctx.z); savePref(ctx); ctx.draw();
       if (ctx.win && ctx.win._wyZoom) ctx.win._wyZoom(z0, ctx.z); if (ctx.win && ctx.win._wyFit) ctx.win._wyFit();
@@ -279,15 +286,24 @@
   /* a new problem (Tim, 29 Nov): every open tool starts again for it: blank, or with the new problem's numbers when the
      "Open tools with this problem's numbers" setting is on. The last problem's work is kept, and comes back with that problem. */
   let lastPk = null;
+  function closeAllTools() {
+    document.querySelectorAll('body .panel').forEach(p => {
+      if (!(p._tk || p.classList.contains('wyp') || p.dataset.tool || p.classList.contains('wy'))) return;
+      try { if (p._tk) closeWin(p, false); else p.remove(); } catch (e) { p.remove(); }
+    });
+    closePops();
+  }
   function problemChanged() {
-    const pk = probKey(); if (pk === 'none') return;
-    // a tool open (Tim, 4 Dec): the new problem's first best tool opens. Only when the teacher moves to another problem:
-    // not on the page's first problem (a reload keeps the tabs and the tab that was open)
-    const moved = lastPk != null && lastPk !== pk; lastPk = pk;
-    const auto = moved && window.AwsajAplus && [...LIVE].some(c => c.win && c.win.isConnected);
-    // a tool the player opened for the last problem (data-tk-auto) is replaced by this problem's (Tim, 6 Dec); a tool the
-    // teacher opened by clicking is never closed: the new problem's tool opens beside it
-    if (moved) document.querySelectorAll('.panel[data-tk-auto="1"]').forEach(p => closeWin(p, false));
+    const pk = probKey();
+    // where the class is: the problem, else (a slide with several problems and none picked) the slide or sheet page
+    let at = pk;
+    if (pk === 'none') { try { const N = window.AwsajPlayer.nav; at = 'none:' + N.mode() + ':' + (N.mode() === 'sheet' && N.sheetQ && N.sheetQ() ? N.sheetQ().q : N.cur()); } catch (e) { at = 'none'; } }
+    // only when the teacher moves on: not on the page's first problem (a reload keeps the tabs and the tab that was open)
+    const moved = lastPk != null && lastPk !== at; lastPk = at;
+    // a new problem closes EVERY open tool (Tim 14 Dec: "a rule to automatically close all tools when a new problem is
+    // got to"): the class starts the new problem clean; each tool's work for the last problem is saved and comes back with it
+    if (moved) { closeAllTools(); return; }
+    if (pk === 'none') return;
     LIVE.forEach(ctx => {
       if (!ctx.root.isConnected || ctx.opts.problem != null || ctx.opts.store || ctx.pk === pk) return;
       try {
@@ -306,7 +322,6 @@
         closePops(); replan(ctx); ctx.draw();
       } catch (e) { }
     });
-    if (auto) openBest(0, true);
   }
   function restore(ctx, o) { const s = ctx.s; Object.keys(s).forEach(x => delete s[x]); Object.assign(s, o); s.rev = s.rev || {}; s.col = s.col || {}; s.ink = s.ink || []; if (ctx.def.fix) ctx.def.fix(ctx); }
   let saveT = 0;
@@ -516,7 +531,8 @@
     // the words of the step on show, big, under the picture
     const say = st && st.i > 0 ? st.list[st.i - 1].say : st && st.looped && st.i === 0 ? 'The problem' : '';
     v.say.hidden = !say || ctx.mode === 'show';
-    v.say.innerHTML = say ? `<span class="wy-sn">${st.i ? `Step ${st.i} of ${n}` : 'Start'}</span><span class="wy-st">${fracText(say)}</span>` : '';
+    const sayH = st && st.i > 0 && st.list[st.i - 1].html ? say : fracText(say);     // html: the tool's own trusted markup (FJ)
+    v.say.innerHTML = say ? `<span class="wy-sn">${st.i ? `Step ${st.i} of ${n}` : 'Start'}</span><span class="wy-st">${sayH}</span>` : '';
     sayPlace(ctx);
     if (ctx.gearOn) paintGear(ctx);
     barRow(ctx);
@@ -696,6 +712,8 @@
     if (t) { cfg = norm(t); src = 'best'; }
     else if (real(offer)) { cfg = norm(offer); src = 'offer'; }
     else { const su = setupFor(key); if (su) { cfg = norm(su); src = 'row'; } }
+    // a fraction tool on a problem with no set-up for it: the problem's own fractions (FJ, Tim 14 Dec)
+    if (!cfg && def.fromFJ) { try { const J = FJ.parse(); const c = J && def.fromFJ(J); if (c) { cfg = norm(Object.assign({ k: def.key }, c)); src = 'fj'; } } catch (e) { } }
     if (!cfg) return null;
     const steps = t && Array.isArray(t.steps) ? t.steps : null;
     ['why', 'covers', 'planned', 'role', 'steps', 'partial', 'swapped'].forEach(x => { delete cfg[x]; });
@@ -739,7 +757,10 @@
     const def = ctx.def, base = snap(ctx.s), gs = guideSteps();
     let list = [];
     const data = ctx.ldSteps && ctx.ldSteps.length ? ctx.ldSteps : null;
-    if (data && def.step) list = data.map((st, i) => ({ say: st.say || gs[i] || '', run: s => def.step(ctx, s, st, i) }));
+    // a fraction add / subtract problem: the tool's own part-by-part steps win over the data's (Tim 14 Dec)
+    let fj = false; if (def.joinFirst && def.steps) { try { list = (FJ.parse() && def.steps(ctx) || []).filter(Boolean); fj = list.length > 0; } catch (e) { list = []; } }
+    if (fj) { /* the part-by-part steps */ }
+    else if (data && def.step) list = data.map((st, i) => ({ say: st.say || gs[i] || '', run: s => def.step(ctx, s, st, i) }));
     // the tool's own words: they name the part each step lights and its running result (Tim, 4 Dec), so the guide's
     // "How to do it" lines no longer replace them
     else if (def.steps) { try { list = (def.steps(ctx) || []).filter(Boolean); } catch (e) { list = []; } }
@@ -937,6 +958,64 @@
     echo: x => `<span class="dm-echo"><span class="dm-tag dm-echo-t">Class echo</span> ${x}</span>`,
     b: x => `<b>${x}</b>`,
     end: (why, echo, rhyme) => (why ? EQ.why(why) : '') + (echo ? EQ.echo(echo, rhyme) : ''),
+  };
+
+  /* ---------------- fraction parts (Tim 14 Dec: "show each part and how they join", 3/8 + 4/8): the problem's own
+     fractions with ONE denominator, added (2 to 4 of them) or subtracted (2), read from the problem on screen. Every fraction
+     tool plays the same steps: part 1 in blue, part 2 in orange (part 3 green, part 4 purple), then they join (or the
+     second part is taken away) and the total is said. FJ.parse() -> { op: '+' | '-', d, n: [3, 4], total } or null. */
+  const FJ = {
+    fill: ['#90C2F5', '#FFC48A', '#A5D6A7', '#CDB4F0'],                // part fills, in order (blue, orange, green, purple)
+    ink: ['#0D47A1', '#B85600', '#1B6B32', '#5E35B1'],                 // the same parts' words
+    cls: ['dm-fb', 'dm-o', 'dm-g', 'dm-p'],
+    NAMES: { 1: ['whole', 'wholes'], 2: ['half', 'halves'], 3: ['third', 'thirds'], 4: ['fourth', 'fourths'], 5: ['fifth', 'fifths'], 6: ['sixth', 'sixths'], 7: ['seventh', 'sevenths'], 8: ['eighth', 'eighths'], 9: ['ninth', 'ninths'], 10: ['tenth', 'tenths'], 12: ['twelfth', 'twelfths'], 100: ['hundredth', 'hundredths'] },
+    unit(d, n) { const w = FJ.NAMES[d] || [d + 'th', d + 'ths']; return n === 1 ? w[0] : w[1]; },
+    words: (n, d) => `${n} ${FJ.unit(d, n)}`,
+    sp: (i, x) => `<span class="${FJ.cls[i % 4]}">${esc(x)}</span>`,
+    // stacked fractions drawn in a picture (a number over a short line over a number) -> "3/8 + 4/8", left to right
+    svgText(el) {
+      const out = [];
+      (el ? [...el.querySelectorAll('svg')].filter(v => !(v.parentElement && v.parentElement.closest('svg'))) : []).forEach(svg => {
+        const T = [...svg.querySelectorAll('text')].map(t => ({ t: t.textContent.trim(), x: +t.getAttribute('x') || 0, y: +t.getAttribute('y') || 0 })).filter(o => o.t);
+        [...svg.querySelectorAll('line')].forEach(l => {
+          const x1 = +l.getAttribute('x1'), x2 = +l.getAttribute('x2'), y = +l.getAttribute('y1');
+          if (Math.abs(y - +l.getAttribute('y2')) > 1 || Math.abs(x2 - x1) > 90 || Math.abs(x2 - x1) < 8) return;
+          const cx = (x1 + x2) / 2, w = Math.abs(x2 - x1) / 2 + 6, near = o => Math.abs(o.x - cx) <= w && /^\d{1,3}$/.test(o.t);
+          const up = T.filter(o => near(o) && o.y < y && y - o.y < 60).sort((a, b) => b.y - a.y)[0], dn = T.filter(o => near(o) && o.y > y && o.y - y < 60).sort((a, b) => a.y - b.y)[0];
+          if (up && dn) out.push({ x: cx, s: up.t + '/' + dn.t });
+        });
+        T.filter(o => /^[+\-−–=]$/.test(o.t)).forEach(o => out.push({ x: o.x, s: o.t }));
+      });
+      return out.sort((a, b) => a.x - b.x).map(o => o.s).join(' ');
+    },
+    parse(text) {
+      let t = text; if (t == null) { try { const el = probEl(); t = (textOf(el, false, true) || '') + ' ' + FJ.svgText(el); } catch (e) { return null; } }
+      t = String(t || '');
+      const fr = []; const re = /(\d{1,3})\s*\/\s*(\d{1,3})(?![\d\/])\s*([+\-−–])?/g; let m, ops = [];
+      while ((m = re.exec(t))) { if (/\d/.test(t[m.index - 1] || '')) continue; fr.push([+m[1], +m[2]]); if (m[3]) ops.push(m[3] === '+' ? '+' : '-'); }
+      const add = ops.length ? ops.every(o => o === '+') : /\badd\b|\bsum\b|\baltogether\b|\bin all\b/i.test(t);
+      const sub = ops.length ? ops.every(o => o === '-') : /\bsubtract\b|\btake away\b|\bdifference\b|\bleft\b/i.test(t);
+      if (fr.length < 2 || (!add && !sub)) return null;
+      const d = fr[0][1]; if (d < 2 || d > 100 || !fr.every(f => f[1] === d)) return null;
+      // the fractions before "=" are the parts; one after it (a given answer) is left out
+      let parts = fr; const eq = t.indexOf('='); if (eq > 0) { const before = t.slice(0, eq).match(/(\d{1,3})\s*\/\s*(\d{1,3})/g) || []; if (before.length >= 2) parts = fr.slice(0, before.length); }
+      if (add && parts.length >= 2 && parts.length <= 4) return { op: '+', d, n: parts.map(f => f[0]), total: parts.reduce((a, f) => a + f[0], 0) };
+      if (sub && parts.length === 2 && parts[0][0] >= parts[1][0]) return { op: '-', d, n: parts.map(f => f[0]), total: parts[0][0] - parts[1][0] };
+      return null;
+    },
+    // the step words, the same in every tool
+    say(J, k) {
+      const W = n => FJ.words(n, J.d), ord = ['first', 'second', 'third', 'fourth'];
+      if (J.op === '+') {
+        if (k < J.n.length) return k === 0 ? `Show the first part: ${FJ.sp(0, W(J.n[0]))}.` : `Show the ${ord[k]} part in a new color: ${FJ.sp(k, W(J.n[k]))}.`;
+        const sum = J.n.map((n, i) => FJ.sp(i, W(n))).join(' + ');
+        return `Put them together: ${sum} = ${EQ.a(W(J.total), true)}.` + EQ.end(`Same size parts: add the ${FJ.unit(J.d, 2)}.`, `${J.n.map(n => '<b>' + n + '</b> ' + FJ.unit(J.d, n)).join(' plus ')} is <b>${J.total}</b> ${FJ.unit(J.d, J.total)}.`);
+      }
+      if (k === 0) return `Show the whole amount: ${FJ.sp(0, W(J.n[0]))}.`;
+      if (k === 1) return `Mark the part to take away: ${FJ.sp(1, W(J.n[1]))}.`;
+      return `Take it away: ${FJ.sp(0, W(J.n[0]))} − ${FJ.sp(1, W(J.n[1]))} = ${EQ.a(W(J.total), true)} left.` + EQ.end(`Same size parts: take away the ${FJ.unit(J.d, 2)}.`, `<b>${J.n[0]}</b> ${FJ.unit(J.d, J.n[0])} take away <b>${J.n[1]}</b> is <b>${J.total}</b> ${FJ.unit(J.d, J.total)}.`);
+    },
+    count: J => J.op === '+' ? J.n.length + 1 : 3,
   };
 
   /* ---------------- models (TOOLS_PLAN decision 5): a set-up with models: [cfg, cfg, ...] and align: 'stack' | 'side' |
@@ -1163,11 +1242,32 @@
     });
   }
   const pathD = d => d.map((p, i) => (i ? 'L' : 'M') + p[0] + ' ' + p[1]).join('') + (d.length === 1 ? 'l.1 0' : '');
+  // a pen stroke is a closed loop when it ends near where it began (a hand-drawn circle rarely closes exactly)
+  function closedLoop(d) {
+    if (!d || d.length < 8) return false;
+    let len = 0, x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+    d.forEach((p, i) => { if (i) len += Math.hypot(p[0] - d[i - 1][0], p[1] - d[i - 1][1]); x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]); y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]); });
+    const gap = Math.hypot(d[0][0] - d[d.length - 1][0], d[0][1] - d[d.length - 1][1]);
+    return x1 - x0 > 12 && y1 - y0 > 12 && gap <= Math.max(30, len * 0.15);
+  }
+  function inPoly(d, x, y) { let o = false; for (let i = 0, j = d.length - 1; i < d.length; j = i++) { const [xi, yi] = d[i], [xj, yj] = d[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) o = !o; } return o; }
+  function inkFillAt(ctx, cx, cy, c) {
+    const svg = ctx.svg(), ink = ctx.s.ink || []; if (!svg || !ink.length) return false;
+    const [x, y] = svgPt(svg, { clientX: cx, clientY: cy });
+    // the smallest closed loop around the tap (a loop drawn inside another fills on its own)
+    let best = -1, ba = Infinity;
+    ink.forEach((st, i) => { if (st.t !== 'pen' && st.t !== 'hi' || !closedLoop(st.d) || !inPoly(st.d, x, y)) return;
+      let a = 0; st.d.forEach((p, k) => { const q = st.d[(k + 1) % st.d.length]; a += p[0] * q[1] - q[0] * p[1]; }); a = Math.abs(a); if (a < ba) { ba = a; best = i; } });
+    if (best < 0) return false;
+    ctx.save();
+    const st = ink[best]; if (st.f === c) delete st.f; else st.f = c;
+    paintInk(ctx); persist(ctx); return true;
+  }
   function paintInk(ctx) {
     const svg = ctx.svg(); if (!svg) return;
     const old = svg.querySelector('.wy-ink'); if (old) old.remove();
     const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'wy-ink');
-    g.innerHTML = (ctx.s.ink || []).map((st, i) => `<path data-ink="${i}" class="${st.t}" d="${pathD(st.d)}" style="stroke:${st.c === 'ink' ? 'var(--ink)' : esc(st.c)}"/>`).join('');
+    g.innerHTML = (ctx.s.ink || []).map((st, i) => st.f ? `<path class="wy-inkf" d="${pathD(st.d)}Z" style="fill:${esc(st.f)}"/>` : '').join('') + (ctx.s.ink || []).map((st, i) => `<path data-ink="${i}" class="${st.t}" d="${pathD(st.d)}" style="stroke:${st.c === 'ink' ? 'var(--ink)' : esc(st.c)}"/>`).join('');
     svg.appendChild(g);
   }
   function under(ctx, e) { const p = ctx.v.pen; p.style.pointerEvents = 'none'; const el = document.elementFromPoint(e.clientX, e.clientY); p.style.pointerEvents = ''; return el; }
@@ -1423,9 +1523,10 @@
   const PIECES = ['pv100', 'pv10', 'pv1'];
   // Settings > Tools > "When a tool opens" (Tim, 28 Nov): blank (the default) or with this problem's numbers.
   // Automated test browsers keep the problem's numbers, as before.
-  const LOADP = 'awsajTK:loadProblem';
-  // OFF unless a teacher turns it on (TOOLS_PLAN, 4 Dec): opening a tool never loads the problem; "Load this problem" does
-  function loadProblem() { try { return localStorage.getItem(LOADP) === 'true'; } catch (e) { return false; } }
+  // ON for everyone (Tim 14 Dec: "always have the problems loaded on the tool when it opens"); a new key, so a teacher who
+  // had the old default (off) gets the problem loaded too. Settings > Tools can still turn it off on this device.
+  const LOADP = 'awsajTK:loadProblem2';
+  function loadProblem() { try { return localStorage.getItem(LOADP) !== 'false'; } catch (e) { return true; } }
   function setLoadProblem(on) { try { localStorage.setItem(LOADP, on ? 'true' : 'false'); } catch (e) { /* private mode */ } }
   function setupFor(key) {
     const def = DEFS[key]; if (!def) return null;
@@ -1535,7 +1636,7 @@
     // for tool defs
     setupFor, loadProblem, setLoadProblem, problemChanged,
     // the shared frame (TOOLS_PLAN, 4 Dec): load config resolution, models, touch, steps timing (tests shorten it)
-    resolve, prepare, models, touch, guideSteps, probEl, textOf, numsIn, timing: TKX, probExpr, EQ,
+    resolve, prepare, models, touch, guideSteps, probEl, textOf, numsIn, timing: TKX, probExpr, EQ, FJ,
     util: { esc, clamp, fmt, num, int, parseNum, norm, grade, fracHTML, fracText, T, icon, NS, COLORS, P2S, R2S, elC, elR, ellipse, HELPBTN, svgPt, hitAt, pt, rectAt, size: ctxSize, LS },
   };
 })();

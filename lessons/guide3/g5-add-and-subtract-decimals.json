@@ -30,10 +30,10 @@
   },
   {
    "n": 4,
-   "say": "Look at our path: today we add and subtract decimals.",
+   "say": "Last lesson we learned to subtract decimals in columns and exchange, and today we add and subtract decimals.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to round decimals to the nearest whole number, tenth and hundredth.",
+    "right": "We learned to subtract decimals in columns and exchange.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },

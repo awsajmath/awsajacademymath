@@ -125,3 +125,8 @@ html.sb.aplus #apdeck > #sbar.tight .sb-b.clr .sb-w{display:none}
 #sbar.tightest .sb-in{gap:4px}
 #sbar.tightest .sb-gap{width:2px}
 #sbar.tightest .sb-b.clr .sb-w{display:none}
+/* Back and Next: bigger targets that answer a light or slightly moving touch (Tim 14 Dec; simplebar.js quickTap) */
+#sbar [data-sb="back"], #sbar [data-sb="next"]{touch-action:none;-webkit-user-select:none;user-select:none}
+#sbar [data-sb="back"].sb-press, #sbar [data-sb="next"].sb-press{filter:brightness(.88);transform:scale(.97)}
+html.sb.aplus #apdeck > #sbar [data-sb="back"], html.sb.aplus #apdeck > #sbar [data-sb="next"]{width:64px;height:48px}
+html.sb.aplus #apdeck.collapsed > #sbar [data-sb="back"], html.sb.aplus #apdeck.collapsed > #sbar [data-sb="next"]{width:48px;height:56px}

@@ -149,6 +149,7 @@
       menu = document.createElement('div'); menu.id = 'sbMore'; menu.setAttribute('role', 'menu'); menu.setAttribute('aria-label', 'More buttons'); menu.hidden = true;
       document.body.appendChild(menu);
       bar.addEventListener('click', onBar); menu.addEventListener('click', onMenu);
+      quickTap();
       // the A+ deck can be made narrower: refit the row (Clear drops its word first) whenever the bar's width changes
       if (window.ResizeObserver) { let rw = 0; new ResizeObserver(() => { if (bar.clientWidth !== rw) { rw = bar.clientWidth; fitBar(); } }).observe(bar); }
     }
@@ -195,7 +196,27 @@
   }
 
   /* ---------------------------------------------------------------- events */
+  /* Back and Next answer a light, quick or slightly moving touch (Tim 14 Dec: "needs to be more sensitive"). A board's
+     browser drops the click when the finger drifts a few pixels or lifts slowly; here the press counts on pointerup
+     when the finger stayed within 40 px of where it went down, and the click that may follow is skipped. */
+  const QUICK = { back: 1, next: 1 };
+  let tapRec = null, tapSkip = 0;
+  function quickTap() {
+    bar.addEventListener('pointerdown', e => {
+      const b = e.target.closest('[data-sb]'); if (!b || !QUICK[b.dataset.sb] || b.disabled || (e.button && e.button !== 0)) return;
+      tapRec = { id: b.dataset.sb, x: e.clientX, y: e.clientY, pid: e.pointerId }; b.classList.add('sb-press');
+    });
+    const end = e => {
+      const r = tapRec; if (!r || e.pointerId !== r.pid) return; tapRec = null;
+      bar.querySelectorAll('.sb-press').forEach(x => x.classList.remove('sb-press'));
+      if (Math.hypot(e.clientX - r.x, e.clientY - r.y) > 40 && e.type !== 'pointercancel') return;
+      const it = byId(r.id); if (!it) return;
+      tapSkip = Date.now() + 600; run(it); later();
+    };
+    document.addEventListener('pointerup', end, true); document.addEventListener('pointercancel', end, true);
+  }
   function onBar(e) {
+    const q = e.target.closest('[data-sb]'); if (q && QUICK[q.dataset.sb] && Date.now() < tapSkip) return;
     const v = e.target.closest('#sbView [data-v]'); if (v) { if (!v.disabled) setView(v.dataset.v); later(); return; }
     const b = e.target.closest('[data-sb], #sbMoreBtn'); if (!b) return;
     if (b.id === 'sbMoreBtn') return openMenu(menu.hidden);
