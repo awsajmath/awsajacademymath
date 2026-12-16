@@ -898,7 +898,7 @@ const maStep = (num, kind, when, what, html) => '<div class="as-step as-' + kind
 // a lesson row's buttons, in order (Tim, 4 Dec: Sheet, Slides, Print, Group as before, and HW; the warm-up stays inside
 // the lesson: Slides opens on it and Print includes it). [key, label, icon, href(lesson), title, primary]
 const MA_ROW_BTNS = [
-  ["sheet", "Sheet", "sheet", cl => cl.path + "#sheet", "The student sheet, in the lesson (Sheet view)"],
+  ["sheet", "PDF", "play", cl => cl.path + "#sheet", "The student sheet PDF, in the lesson (Tim 16 Dec: green PDF button)"],
   ["open", "Slides", "play", cl => cl.path + "#slides", "The lesson slides, with pens, tools and teacher notes", true],
   ["print", "Print", "print", cl => cl.path + "#print", "Print: tick the parts you want, then print or save as PDF"],
   ["group", "Group", "group", cl => cl.path + "group.html", "Group view: one page for the adult leading one group"],
@@ -978,6 +978,40 @@ function MaGlancePop({ at, cls, kicker, title, onClose, children, style }) {
       h("button", { type: "button", className: "pwl-x", "data-pop-close": 1, "aria-label": "Close", onClick: () => closeRef.current(true) }, "\u00d7")),
     h("div", { className: "pwl-pb" }, children)), document.body);
 }
+// More resources (Tim 15-16 Dec, design B v4-B): a big panel that opens UNDER the lesson row, two columns.
+// Left: White Rose (teach, pupil practice, assistant pre-teach, extra), more practice (Twinkl), MathWorksheets4Kids
+// (named sheets with page previews, home/wsprev.js), IXL, For me (PD videos). Right: the support lessons, one per lower
+// grade down to PK. Not here any more (Tim): the READY lesson box, the tools pills, the standards line, the taught marks.
+const MA_CLIP = '<svg width="16" height="16" viewBox="0 0 12 12" fill="none"><path d="M8.4 3.2 4.3 7.3a1.3 1.3 0 0 0 1.8 1.8l4.2-4.2a2.5 2.5 0 0 0-3.5-3.5L2.5 5.7a3.7 3.7 0 0 0 5.2 5.2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function MaMoreRes({ gid, st, chain, onClose }) {
+  const h = React.createElement;
+  let items = [];
+  if (st.f !== "committee") { if (st.b != null) { const one = resFor(st.g || gid, st.b, st.s); if (one) items = [one]; } else items = resForCore(gid, " ", st.n); }
+  const files = [].concat(...items.map(d => d.files || [])), byG = {};
+  files.forEach(f => { (byG[f.g] = byG[f.g] || []).push(f); });
+  const blk = items.find(d => d.block);
+  const L = [["teach", "TEACH THE LESSON"], ["practise", "PUPIL PRACTICE"], ["ta", "ASSISTANT PRE-TEACH"], ["extra", "EXTRA"]];
+  const grp = (label, col, kids, key) => h("div", { key, className: "mr-g" }, h("div", { className: "mr-l", style: { color: col } }, label), h("div", { className: "mr-cs" }, kids));
+  const ws = wsFind(gid, "", st.n);
+  const ixl = typeof ixlForLesson === "function" ? ixlForLesson(gid, st.n) : [];
+  const cpd = blk && typeof cpdForLesson === "function" ? cpdForLesson(blk.grade.yn, blk.block.n, st.n) : [];
+  return h("div", { className: "ll-mrp", "data-more-res-panel": st.n },
+    h("div", { className: "mr-c1" },
+      h("div", { className: "mr-h" }, h("span", { dangerouslySetInnerHTML: { __html: MA_CLIP } }), "MORE RESOURCES",
+        h("button", { type: "button", className: "mr-x", "aria-label": "Close More resources", onClick: onClose }, "×")),
+      files.length ? L.map(([g, label]) => byG[g] ? grp(label, RES_TONE[g], byG[g].map(f => h(ResChip, { key: f.id, file: f, tone: RES_TONE[g], star: f.k === "guide" })), g) : null)
+        : h("p", { className: "mr-none" }, st.f === "committee" ? "Awsaj Common Core lesson: White Rose has no files for it. Use the lesson's own Slides and Sheet, and the practice below." : "White Rose has no files under this lesson title."),
+      grp("MORE PRACTICE", "#2E7D32", [h(TwinklChip, { key: "tw", title: st.n })], "tw"),
+      ws ? h("div", { key: "ws", className: "mr-g mr-ws" }, h("div", { className: "mr-l", style: { color: "#2E7D32" } }, "MATHWORKSHEETS4KIDS"),
+        h("div", { "data-ws-lists": 1, ref: el => el && window.AwsajWs && window.AwsajWs.wire(el), dangerouslySetInnerHTML: { __html: window.AwsajWs ? window.AwsajWs.lists(ws, WSD.s) : "" } })) : null,
+      ixl.length ? grp("IXL", "#1B7A3D", [h(IxlPills, { key: "ixl", gid, title: st.n, max: 6 })], "ixl") : null,
+      cpd.length ? grp("FOR ME · SHORT WHITE ROSE PD VIDEOS", "#00838F", cpd.map(it => h("a", { key: it.v, href: it.u, target: "_blank", rel: "noopener noreferrer", className: "mr-pd", title: it.tip }, "▶ ", it.l)), "pd") : null),
+    h("div", { className: "mr-c2" },
+      h("div", { className: "mr-h", style: { color: "#6A4C93" } }, "SUPPORT LESSONS · SAME SKILL DOWN TO PK"),
+      chain.length ? h("div", { className: "mr-lad" }, chain.map(([g, s2, t]) => h("a", { key: s2, href: "lessons/" + s2 + "/#slides", target: "_blank", rel: "noopener", "data-sup-grade": g },
+        h("i", { style: { background: (MA_SUP_COL[g] || [])[0], color: (MA_SUP_COL[g] || [])[1] } }, g === "PK" ? "P" : g.replace("G", "")), h("span", null, t || s2), h("u", null, "▷ Slides"))))
+        : h("p", { className: "mr-none" }, "No support lessons mapped for this lesson yet.")));
+}
 function MaGradeLessons({ grade }) {
   const h = React.createElement, pg = PAC.grades[grade.id];
   const units = pg ? maBlocks(pg) : [];
@@ -991,6 +1025,7 @@ function MaGradeLessons({ grade }) {
   const [sup, setSup] = React.useState(() => window.__maSup || null);
   // folding (Tim 15 Dec, design B): the open domain can close; each unit's lessons can fold away
   const [shut, setShut] = React.useState(false), [fold, setFold] = React.useState({});
+  const [mrOpen, setMrOpen] = React.useState(null);   // the lesson row whose More resources panel is open (one at a time)
   React.useEffect(() => { setShut(false); }, [sel, grade.id]);
   React.useEffect(() => { if (!sup) maSup().then(d => { window.__maSup = d; setSup(d); }); }, []);
   // the at-a-glance pop-up: {k: "l" (lesson j) | "u" (unit id) | "a" (assessment kind of unit id), src: what was tapped, at: its element}
@@ -1035,7 +1070,7 @@ function MaGradeLessons({ grade }) {
   const clOf = st => (typeof customLesson === "function" ? customLesson(st.g || grade.id, st.n, u.kind ? (st.b == null ? undefined : st.b) : b, st.s, st.wk) : null);
   const rowBtns = (cl, only) => MA_ROW_BTNS.filter(x => !only || only.includes(x[0])).map(([k, label, icon, href, title, pri]) => (k === "sheet" && !cl.sheet) ? null : k === "hw"
     ? h(React.Fragment, { key: k }, h(MaHwBtn, { path: cl.path }), h(MaXpBtn, { path: cl.path }))
-    : h("a", { key: k, className: "ll-b" + (pri ? " pri" : ""), href: href(cl), target: "_blank", rel: "noreferrer", ["data-" + (k === "group" ? "group-view" : k + "-lesson")]: cl.path, title }, h(MaIc, { n: icon, s: 18 }), label));
+    : h("a", { key: k, className: "ll-b" + (pri ? " pri" : "") + (k === "sheet" ? " ll-pdf" : ""), href: href(cl), target: "_blank", rel: "noreferrer", ["data-" + (k === "group" ? "group-view" : k + "-lesson")]: cl.path, title }, h(MaIc, { n: icon, s: 18 }), label));
   // ---- one lesson
   const row = (r, j) => { const st = r.st, cl = clOf(st);
     const meta = [];
@@ -1055,9 +1090,11 @@ function MaGradeLessons({ grade }) {
       // the row buttons (Tim, 4 Dec: the old look, plus HW): one list, so a button is one line here (MA_ROW_BTNS)
       // More resources (Tim 15 Dec, design B): the same panel as the Weekly Pacing paperclip and the player's Resources button
       h("div", { className: "ll-lb" }, ...(cl ? rowBtns(cl) : [h("span", { key: "nb", className: "ll-none" }, "Not built yet")]),
-        h(ResBadge, st.f === "committee" ? { key: "mr", gradeId: st.g || grade.id, title: st.n, unitName: "", flag: "committee", big: true, wk: r.wk }
-          : { key: "mr", gradeId: st.g || grade.id, block: st.b == null ? undefined : st.b, unitName: st.b == null ? " " : undefined, step: st.s, title: st.n, big: true, wk: r.wk }),
-        supChain(st))); };
+        h("button", { key: "mr", type: "button", className: "ll-mr" + (mrOpen === j ? " on" : ""), "aria-expanded": mrOpen === j, "data-more-res": j, onClick: () => setMrOpen(v => (v === j ? null : j)),
+          title: "More resources: White Rose files, MW4K sheets, IXL, Twinkl and support lessons" },
+          h("span", { "aria-hidden": "true", dangerouslySetInnerHTML: { __html: MA_CLIP } }), "More resources"),
+        supChain(st)),
+      mrOpen === j ? h(MaMoreRes, { gid: st.g || grade.id, st, chain: (() => { const c = clOf(st), sl = c ? String(c.path).replace(/\/$/, "").split("/").pop() : ""; return sup && sl ? sup[sl] || [] : []; })(), onClose: () => setMrOpen(null) }) : null); };
   // the support lessons at the end of the row: one per lower grade down to PK; each opens that lesson's slides
   const supChain = st => { const c = clOf(st), sl = c ? String(c.path).replace(/\/$/, "").split("/").pop() : "", ch = sup && sl ? sup[sl] : null;
     if (!ch || !ch.length) return null;
