@@ -6,7 +6,8 @@
    Writes home/ws_extra.json {slug: {r: [sheet], p: [sheet]}}, sheet = {i: Drive id, t: title, g: grade, k: key id, n: note};
    home/wsprev.js adds them to the lesson's lists (AwsajWs.lists(e, S, {slug})) in the More resources panel.
    usage: (python3 -m http.server 8811 from the repo root) node lessons/_kit/build_ws_extra.js [port]
-   Run after lessons/_kit/build_std_index.js. */
+   Also writes home/std_counts.json {code: [lessons, IXL skills, MW4K sheets]} for the Standards page.
+   Run after lessons/_kit/build_std_index.js and lessons/_kit/build_ixl_links.py. */
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 const ROOT = path.resolve(__dirname, '..', '..'), PORT = process.argv[2] || 8811, MIN = 3;
@@ -38,5 +39,14 @@ const tok = t => new Set((String(t).toLowerCase().match(/[a-z0-9]+/g) || []).fil
     if (have.size < MIN) still++;
   }
   fs.writeFileSync(path.join(ROOT, 'home', 'ws_extra.json'), JSON.stringify(out));
+  // the Standards page counts (Q7): for each CCSS / EE code, its lessons, the IXL skills on them (this skill) and their MW4K sheets
+  const X = JSON.parse(fs.readFileSync(path.join(ROOT, 'home', 'ixl_links.json'), 'utf8')).l, cnt = {};
+  for (const [code, ids] of Object.entries(STD.by)) {
+    const ix = new Set(), ws = new Set();
+    ids.forEach(i => { const s = STD.l[i][0]; ((X[s] || {}).c || []).forEach(([g, n]) => ix.add(g + n));
+      const w = W[s], e = out[s] || {}; [...w.c, ...w.p, ...w.r, ...(e.r || []), ...(e.p || [])].forEach(x => ws.add(x.t)); });
+    cnt[code] = [ids.length, ix.size, ws.size];
+  }
+  fs.writeFileSync(path.join(ROOT, 'home', 'std_counts.json'), JSON.stringify(cnt));
   console.log('lessons under', MIN, 'sheets:', n0, '| topped up:', n1, '| still under', MIN + ':', still);
 })();

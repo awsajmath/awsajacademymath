@@ -93,7 +93,7 @@
   function goStd(code, g) {
     try { localStorage.setItem('awsaj_grade_sub_' + g, JSON.stringify('ccss')); } catch (e) { }
     window.__awsajStdGo = code;
-    if (typeof window.__goto === 'function') { window.__goto({ g }); seek(); return true; }
+    if (typeof window.__goto === 'function') { window.__goto({ g }); window.dispatchEvent(new CustomEvent('awsaj-std-go', { detail: code })); seek(); return true; }
     return false;
   }
   // scroll the Standards page to the code's row (the app draws it a moment later)
@@ -121,10 +121,14 @@
   const hm = location.hash.match(/(?:^#|&)std=([^&]+)&g=(\w+)/);
   if (hm && /(^|\/)(index\.html)?$/.test(location.pathname)) {
     const code = decodeURIComponent(hm[1]), g = hm[2];
-    try { localStorage.setItem('awsaj_route', JSON.stringify({ g })); localStorage.setItem('awsaj_grade_sub_' + g, JSON.stringify('ccss')); } catch (e) { }
+    try { sessionStorage.setItem('awsajBack', '1'); localStorage.setItem('awsaj_route', JSON.stringify({ g })); localStorage.setItem('awsaj_grade_sub_' + g, JSON.stringify('ccss')); } catch (e) { }
     window.__awsajStdGo = code; history.replaceState(null, '', location.pathname + location.search);
     window.addEventListener('load', seek);
   }
-  window.AwsajStd = { load, chips, fill, ixl, loadX, gradeOf, close };
+  // the Standards page counts (home/std_counts.json, lessons/_kit/build_ws_extra.js): {code: [lessons, IXL, MW4K]}
+  let N = null, NP = null;
+  const counts = () => NP || (NP = fetch(ROOT + 'home/std_counts.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})).then(d => (N = d)));
+  const count = c => (N && N[eeKey(c)]) || null;
+  window.AwsajStd = { load, chips, fill, ixl, loadX, gradeOf, close, counts, count };
   load();
 })();
