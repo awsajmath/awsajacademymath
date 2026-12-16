@@ -402,6 +402,7 @@ def student_words(html):
     txt = re.sub(r'<(style|script|template)\b.*?</\1>', ' ', html, flags=re.S)
     heads = ' '.join(re.findall(r'<template id="(?:headTpl|footTpl)">(.*?)</template>', html, flags=re.S))
     txt = H.unescape(re.sub(r'<[^>]+>', ' ', txt + ' ' + heads))
+    txt = re.sub(r'\bStrand placement test\b', ' ', txt)     # Tim 16 Dec: the name he chose for the strand tests
     return sorted({m.group(0).lower() for m in STUDENT_BAN.finditer(txt)})
 
 

@@ -112,10 +112,10 @@ const make = async (p, name, grade, strand) => { await p.locator('[data-pg-add]'
   ok(await q.locator('.gb-cc').first().innerText().then(t => /Pathway group/.test(t)), 'strand panel names the open class');
   // given ticks on the strand panel: the same store (keys strand:, pre:, post:)
   await q.evaluate(() => { document.querySelectorAll('[data-sg-fold] [data-sg-toggle]').forEach(b => b.click()); });
-  // (13 Dec, v4: the strand assessment is the Placement check, Pre is the step check Before; "Mark as given" asks which
+  // (13 Dec, v4: the strand assessment is the Strand placement test, Pre is the step check Before; "Mark as given" asks which
   // instructional group, like "Mark as taught", and a given end shows a green check badge: class "given")
   await q.locator('.pwg-crit .gb-as.k-strand').click(); await q.click('[data-give]'); await q.check(`.gb-cl input[value="${c2}"]`); await q.click('[data-give-save]'); await q.waitForTimeout(150); S = await store(p);   // (an earlier given group stays ticked, as with Taught)
-  ok(S.given[c2]['strand:' + FDP] && await q.locator('.pwg-crit .gb-as.k-strand.given').count() === 1, 'strand panel: Placement check ticked given, saved as strand:<strand>');
+  ok(S.given[c2]['strand:' + FDP] && await q.locator('.pwg-crit .gb-as.k-strand.given').count() === 1, 'strand panel: Strand placement test ticked given, saved as strand:<strand>');
   await q.keyboard.press('Escape'); await q.locator('.pwg-crit [data-glance-assess="pre:G3"]').click(); await q.click('[data-give]'); await q.click('[data-give-save]'); await q.waitForTimeout(150); S = await store(p);
   ok(S.given[c2]['pre:' + FDP + ':G3'] && await q.locator('.pwg-crit [data-glance-assess="pre:G3"].given').count() === 1, 'strand panel: Before ticked given, saved as pre:<strand>:<grade>');
   await q.click('[data-give]'); await q.click('.gl-pop .gb-cl input:checked'); await q.click('[data-give-save]'); await q.waitForTimeout(150); S = await store(p); ok(!S.given[c2]['pre:' + FDP + ':G3'], 'untick and Save = not given');
