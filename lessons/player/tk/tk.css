@@ -215,6 +215,7 @@ html.aplus .wyt.slim .wy-eye { padding: 0 16px; }
 .wy-pen { position: absolute; inset: 0; z-index: 3; cursor: crosshair; touch-action: none; }
 .wy-pen[hidden] { display: none; }
 .wy-ink { pointer-events: none; }
+.wy-ink .wy-inkf { stroke: none; opacity: 0.5; }   /* Magic color inside a pen loop on a tool */
 .wy-ink path { fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 6; }
 .wy-ink path.hi { stroke-width: 28; opacity: .35; }
 
@@ -540,7 +541,7 @@ html.aplus .appane-tool.ap-host > .panel.wyp > .ph { display: none; }
 .wy-eqn:empty { visibility: hidden; }
 .eq-g { background: var(--dm-y); border: 2.5px solid var(--dm-yb); border-radius: 10px; padding: 0 12px; color: #1d2733; }
 .eq-op { padding: 0 2px; }
-.eq-a { color: var(--dm-blue); border: 3px solid var(--dm-blue); border-radius: 10px; padding: 0 12px; background: var(--win); font-weight: 800; }
+.eq-a { color: var(--dm-blue); border: 3px solid var(--dm-blue); border-radius: 10px; padding: 0 12px; background: var(--win); font-weight: 800; white-space: nowrap; }
 .eq-box { display: inline-block; width: 1.6em; height: 1.25em; border: 3px solid var(--ink); border-radius: 10px; vertical-align: middle; }
 .wy-mode { flex: none; white-space: nowrap; display: flex; background: var(--win2); border: 1px solid var(--line); border-radius: 30px; padding: 4px; }
 .wy-mode button { flex: none; white-space: nowrap; box-shadow: none; display: inline-flex; align-items: center; gap: 6px; min-height: 48px; padding: 6px 18px; border: 0; border-radius: 26px; background: none;
@@ -576,6 +577,7 @@ html.aplus .appane-tool.ap-host > .panel.wyp > .ph { display: none; }
 .dm-o { background: var(--dm-o); border: 2px solid var(--dm-ob); color: #1d2733; }
 .dm-g { background: var(--dm-g); border: 2px solid var(--dm-gb); color: #1d2733; }
 .dm-p { background: var(--dm-p); border: 2px solid var(--dm-pb); color: #1d2733; }
+.dm-fb { background: #CFE4FB; border: 2px solid #1857b8; color: #1d2733; border-radius: 8px; padding: 0 6px; white-space: nowrap; }
 .dm-a { color: var(--dm-blue); border: 2.5px solid var(--dm-blue); font-weight: 800; background: var(--win); }
 .dm-opt { align-self: flex-start; min-height: 44px; padding: 6px 16px; border-radius: 22px; border: 2px solid var(--line); background: var(--win); font: 700 17px var(--ui); color: var(--muted); cursor: pointer; }
 .dm-opt[aria-pressed="true"] { border-color: var(--dm-blue); color: var(--dm-blue); background: var(--accent-soft); }

@@ -27,14 +27,53 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W23",
+   "test_week": "W21",
    "lessons": [
     {
      "id": "G4_Points_lines_line_segments_and_rays",
      "title": "Points, lines, line segments and rays",
-     "week": "W21",
+     "week": "W18",
      "codes": [
       "4.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Classify_angles",
+     "title": "Classify angles",
+     "week": "W18",
+     "codes": [
+      "4.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Draw_lines_and_angles_accurately",
+     "title": "Draw lines and angles accurately",
+     "week": "W19",
+     "codes": [
+      "4.G.A.1",
+      "4.MD.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Regular_and_irregular_polygons",
+     "title": "Regular and irregular polygons",
+     "week": "W19",
+     "codes": [
+      "4.G.A.2",
+      "5.G.B.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Lengths_and_angles_in_shapes",
+     "title": "Lengths and angles in shapes",
+     "week": "W20",
+     "codes": [
+      "4.G.A.2",
+      "4.MD.C.7"
      ],
      "tested": true
     },
@@ -51,54 +90,16 @@
     {
      "id": "G4_Measure_angles_up_to_180",
      "title": "Measure angles up to 180°",
-     "week": "W22",
+     "week": "W21",
      "codes": [
       "4.MD.C.6"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Classify_angles",
-     "title": "Classify angles",
-     "week": "W22",
-     "codes": [
-      "4.G.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Draw_lines_and_angles_accurately",
-     "title": "Draw lines and angles accurately",
-     "week": "W22",
-     "codes": [
-      "4.G.A.1",
-      "4.MD.C.6"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_3D_shapes",
-     "title": "3D shapes",
-     "week": "W23",
-     "codes": [
-      "1.G.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Regular_and_irregular_polygons",
-     "title": "Regular and irregular polygons",
-     "week": "W23",
-     "codes": [
-      "4.G.A.2",
-      "5.G.B.3"
      ],
      "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 9,
     "findings": [
      {
       "level": "WARN",
@@ -110,31 +111,25 @@
       "level": "WARN",
       "where": "G4.G.1 Standard pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Understand_and_use_degrees as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Classify_angles as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.G.1 Standard pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Classify_angles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.G.1 Standard pre 6",
-      "rule": "ccss",
-      "msg": "1.G.A.1 is below G4 (the lesson has no G4 code)"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.G.1 Standard pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_3D_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.G.1 Standard pre 7",
-      "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Regular_and_irregular_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Standard pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Understand_and_use_degrees as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Standard",
+      "rule": "coverage",
+      "msg": "4.MD.C.7: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
@@ -146,31 +141,19 @@
       "level": "WARN",
       "where": "G4.G.1 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G4_Understand_and_use_degrees as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Classify_angles as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.G.1 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Classify_angles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.G.1 Standard post 6",
-      "rule": "ccss",
-      "msg": "1.G.A.1 is below G4 (the lesson has no G4 code)"
+      "msg": "no number to change: You Do 2 of G4_Regular_and_irregular_polygons as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.G.1 Standard post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_3D_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.G.1 Standard post 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G4_Regular_and_irregular_polygons as the lesson has it"
+      "msg": "no number to change: You Do 5 of G4_Understand_and_use_degrees as the lesson has it"
      }
     ]
    },
@@ -179,7 +162,7 @@
      "name": "Pre-assessment",
      "paper": "g4-shape/standard-pre.pdf",
      "key": "g4-shape/standard-pre-key.pdf",
-     "pages": 2,
+     "pages": 5,
      "minutes": 7,
      "items": [
       {
@@ -213,12 +196,12 @@
        "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-standard-pre-1.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G4_Points_lines_line_segments_and_rays",
         "title": "Points, lines, line segments and rays",
         "url": "/lessons/g4-points-lines-line-segments-and-rays/",
-        "week": "W21",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "lettered"
        },
@@ -228,85 +211,6 @@
       {
        "id": "G4_G_1-standard-pre-2",
        "n": 2,
-       "ccss": [
-        "4.MD.C.5",
-        "4.MD.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.C.5 · 4.MD.C.6",
-       "prompt": "The minute hand turns from 12 to 9. How many degrees does it turn?",
-       "form_prompt": "The minute hand turns from 12 to 9. How many degrees does it turn? It turns ___ °.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "270",
-       "accept": [
-        "270"
-       ],
-       "paper_answer": "270°",
-       "answer_full": "270°",
-       "points": 1,
-       "help": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It turns ___ °.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-standard-pre-2.png",
-       "source_lesson": {
-        "id": "G4_Understand_and_use_degrees",
-        "title": "Understand and use degrees",
-        "url": "/lessons/g4-understand-and-use-degrees/",
-        "week": "W21",
-        "problem": "You Do 2",
-        "helper": "clock_turn"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_G_1-standard-pre-3",
-       "n": 3,
-       "ccss": [
-        "4.MD.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.C.6",
-       "prompt": "Measure the angle.",
-       "form_prompt": "Measure the angle. The angle is ___ °.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "75",
-       "accept": [
-        "75"
-       ],
-       "paper_answer": "75°",
-       "answer_full": "75°",
-       "points": 1,
-       "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The angle is ___ °.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-standard-pre-3.png",
-       "source_lesson": {
-        "id": "G4_Measure_angles_up_to_180",
-        "title": "Measure angles up to 180°",
-        "url": "/lessons/g4-measure-angles-up-to-180/",
-        "week": "W22",
-        "problem": "Exit ticket 1",
-        "helper": "P"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "55": "75"
-       }
-      },
-      {
-       "id": "G4_G_1-standard-pre-4",
-       "n": 4,
        "ccss": [
         "4.G.A.1"
        ],
@@ -330,12 +234,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-standard-pre-4.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
         "url": "/lessons/g4-classify-angles/",
-        "week": "W22",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "W"
        },
@@ -343,8 +247,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_G_1-standard-pre-5",
-       "n": 5,
+       "id": "G4_G_1-standard-pre-3",
+       "n": 3,
        "ccss": [
         "4.G.A.1",
         "4.MD.C.6"
@@ -369,12 +273,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-standard-pre-5.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
         "url": "/lessons/g4-draw-lines-and-angles-accurately/",
-        "week": "W22",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "SL"
        },
@@ -384,46 +288,8 @@
        }
       },
       {
-       "id": "G4_G_1-standard-pre-6",
-       "n": 6,
-       "ccss": [
-        "1.G.A.1"
-       ],
-       "review": true,
-       "ccss_label": "Review · 1.G.A.1",
-       "prompt": "Name the shape.",
-       "form_prompt": "Name the shape. It is a ___",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "rectangular prism",
-       "accept": [
-        "rectangular prism"
-       ],
-       "paper_answer": "rectangular prism",
-       "answer_full": "rectangular prism",
-       "points": 1,
-       "help": "Say: \"Name the shape.\" Point to the picture. Read the answer line: \"It is a blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Name the shape.\" Point to the picture. Read the answer line: \"It is a blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It is a ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-standard-pre-6.png",
-       "source_lesson": {
-        "id": "G4_3D_shapes",
-        "title": "3D shapes",
-        "url": "/lessons/g4-3d-shapes/",
-        "week": "W23",
-        "problem": "You Do 1",
-        "helper": "solid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_G_1-standard-pre-7",
-       "n": 7,
+       "id": "G4_G_1-standard-pre-4",
+       "n": 4,
        "ccss": [
         "4.G.A.2"
        ],
@@ -447,19 +313,141 @@
        "answer_line": "regular irregular",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-standard-pre-7.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G4_Regular_and_irregular_polygons",
         "title": "Regular and irregular polygons",
         "url": "/lessons/g4-regular-and-irregular-polygons/",
-        "week": "W23",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "regpoly"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
+       "prompt": "Find the missing lengths a and b.",
+       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "42; 7",
+       "accept": [
+        "42; 7",
+        "42, 7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "42; 7",
+       "points": 1,
+       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a = ___ cm b = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Lengths_and_angles_in_shapes",
+        "title": "Lengths and angles in shapes",
+        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "rect"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "7",
+        "12": "42"
+       }
+      },
+      {
+       "id": "G4_G_1-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.5",
+       "prompt": "The minute hand turns from 12 to 9. How many degrees does it turn?",
+       "form_prompt": "The minute hand turns from 12 to 9. How many degrees does it turn? It turns ___ °.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "270",
+       "accept": [
+        "270"
+       ],
+       "paper_answer": "270°",
+       "answer_full": "270°",
+       "points": 1,
+       "help": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It turns ___ °.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Understand_and_use_degrees",
+        "title": "Understand and use degrees",
+        "url": "/lessons/g4-understand-and-use-degrees/",
+        "week": "W21",
+        "problem": "You Do 2",
+        "helper": "clock_turn"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.6",
+       "prompt": "Measure the angle.",
+       "form_prompt": "Measure the angle. The angle is ___ °.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "75",
+       "accept": [
+        "75"
+       ],
+       "paper_answer": "75°",
+       "answer_full": "75°",
+       "points": 1,
+       "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The angle is ___ °.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Measure_angles_up_to_180",
+        "title": "Measure angles up to 180°",
+        "url": "/lessons/g4-measure-angles-up-to-180/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "P"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "55": "75"
+       }
       }
-     ]
+     ],
+     "part1_items": 8,
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 15"
     },
     "post": {
      "name": "Post-assessment",
@@ -494,12 +482,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-standard-post-1.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-1.png",
        "source_lesson": {
         "id": "G4_Points_lines_line_segments_and_rays",
         "title": "Points, lines, line segments and rays",
         "url": "/lessons/g4-points-lines-line-segments-and-rays/",
-        "week": "W21",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "dotpaper"
        },
@@ -509,85 +497,6 @@
       {
        "id": "G4_G_1-standard-post-2",
        "n": 2,
-       "ccss": [
-        "4.MD.C.5",
-        "4.MD.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.C.5 · 4.MD.C.6",
-       "prompt": "The minute hand turns from 12 to 6. How many degrees does it turn?",
-       "form_prompt": "The minute hand turns from 12 to 6. How many degrees does it turn? It turns ___ °.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "180",
-       "accept": [
-        "180"
-       ],
-       "paper_answer": "180°",
-       "answer_full": "180°",
-       "points": 1,
-       "help": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It turns ___ °.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-standard-post-2.png",
-       "source_lesson": {
-        "id": "G4_Understand_and_use_degrees",
-        "title": "Understand and use degrees",
-        "url": "/lessons/g4-understand-and-use-degrees/",
-        "week": "W21",
-        "problem": "You Do 5",
-        "helper": "clock_turn"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_G_1-standard-post-3",
-       "n": 3,
-       "ccss": [
-        "4.MD.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.C.6",
-       "prompt": "Measure the angle.",
-       "form_prompt": "Measure the angle. The angle is ___ °.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "45",
-       "accept": [
-        "45"
-       ],
-       "paper_answer": "45°",
-       "answer_full": "45°",
-       "points": 1,
-       "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The angle is ___ °.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-standard-post-3.png",
-       "source_lesson": {
-        "id": "G4_Measure_angles_up_to_180",
-        "title": "Measure angles up to 180°",
-        "url": "/lessons/g4-measure-angles-up-to-180/",
-        "week": "W22",
-        "problem": "Exit ticket 1",
-        "helper": "P"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "55": "45"
-       }
-      },
-      {
-       "id": "G4_G_1-standard-post-4",
-       "n": 4,
        "ccss": [
         "4.G.A.1"
        ],
@@ -611,12 +520,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-standard-post-4.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-2.png",
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
         "url": "/lessons/g4-classify-angles/",
-        "week": "W22",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "W"
        },
@@ -624,8 +533,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_G_1-standard-post-5",
-       "n": 5,
+       "id": "G4_G_1-standard-post-3",
+       "n": 3,
        "ccss": [
         "4.G.A.1",
         "4.MD.C.6"
@@ -650,12 +559,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-standard-post-5.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-3.png",
        "source_lesson": {
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
         "url": "/lessons/g4-draw-lines-and-angles-accurately/",
-        "week": "W22",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "SL"
        },
@@ -665,40 +574,119 @@
        }
       },
       {
-       "id": "G4_G_1-standard-post-6",
-       "n": 6,
+       "id": "G4_G_1-standard-post-4",
+       "n": 4,
        "ccss": [
-        "1.G.A.1"
+        "4.G.A.2"
        ],
-       "review": true,
-       "ccss_label": "Review · 1.G.A.1",
-       "prompt": "Count the faces, edges and vertices of the triangular pyramid.",
-       "form_prompt": "Count the faces, edges and vertices of the triangular pyramid. faces (a) ___ edges (b) ___ vertices (c) ___ Type the answers in order, with a ; between them.",
+       "review": false,
+       "ccss_label": "4.G.A.2",
+       "prompt": "Circle regular or irregular for this rectangle.",
+       "form_prompt": "Circle regular or irregular for this rectangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "irregular",
+       "answer_full": "irregular",
+       "points": 1,
+       "help": "Say: \"Circle regular or irregular for this rectangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle regular or irregular for this rectangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "regular irregular",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-4.png",
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
+       "prompt": "Find the missing lengths a and b.",
+       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 6; 4",
+       "answer": "22; 6",
        "accept": [
-        "4; 6; 4",
-        "4, 6, 4"
+        "22; 6",
+        "22, 6"
        ],
-       "paper_answer": "4, 6, 4",
-       "answer_full": "4, 6, 4",
+       "paper_answer": "6",
+       "answer_full": "22; 6",
        "points": 1,
-       "help": "Say: \"Count the faces, edges and vertices of the triangular pyramid.\" Point to the picture. Read the answer line: \"faces blank edges blank vertices blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the faces, edges and vertices of the triangular pyramid.\" Point to the picture. Read the answer line: \"faces blank edges blank vertices blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "faces ___ edges ___ vertices ___",
+       "answer_line": "a = ___ cm b = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-standard-post-6.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-5.png",
        "source_lesson": {
-        "id": "G4_3D_shapes",
-        "title": "3D shapes",
-        "url": "/lessons/g4-3d-shapes/",
-        "week": "W23",
+        "id": "G4_Lengths_and_angles_in_shapes",
+        "title": "Lengths and angles in shapes",
+        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "week": "W20",
         "problem": "You Do 2",
-        "helper": "solid"
+        "helper": "rect"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6",
+        "12": "22"
+       }
+      },
+      {
+       "id": "G4_G_1-standard-post-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.5",
+       "prompt": "The minute hand turns from 12 to 6. How many degrees does it turn?",
+       "form_prompt": "The minute hand turns from 12 to 6. How many degrees does it turn? It turns ___ °.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "180",
+       "accept": [
+        "180"
+       ],
+       "paper_answer": "180°",
+       "answer_full": "180°",
+       "points": 1,
+       "help": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It turns ___ °.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-6.png",
+       "source_lesson": {
+        "id": "G4_Understand_and_use_degrees",
+        "title": "Understand and use degrees",
+        "url": "/lessons/g4-understand-and-use-degrees/",
+        "week": "W21",
+        "problem": "You Do 5",
+        "helper": "clock_turn"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -707,40 +695,41 @@
        "id": "G4_G_1-standard-post-7",
        "n": 7,
        "ccss": [
-        "4.G.A.2"
+        "4.MD.C.6"
        ],
        "review": false,
-       "ccss_label": "4.G.A.2",
-       "prompt": "A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.",
-       "form_prompt": "A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. (a) ___ sides (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "4.MD.C.6",
+       "prompt": "Measure the angle.",
+       "form_prompt": "Measure the angle. The angle is ___ °.",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8; 32",
+       "answer": "45",
        "accept": [
-        "8; 32",
-        "8, 32"
+        "45"
        ],
-       "paper_answer": "32 cm",
-       "answer_full": "8 sides; 32 cm",
+       "paper_answer": "45°",
+       "answer_full": "45°",
        "points": 1,
-       "help": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ sides ___ cm",
+       "answer_line": "The angle is ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-standard-post-7.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-standard-post-7.png",
        "source_lesson": {
-        "id": "G4_Regular_and_irregular_polygons",
-        "title": "Regular and irregular polygons",
-        "url": "/lessons/g4-regular-and-irregular-polygons/",
-        "week": "W23",
-        "problem": "You Do 6",
-        "helper": "regpoly"
+        "id": "G4_Measure_angles_up_to_180",
+        "title": "Measure angles up to 180°",
+        "url": "/lessons/g4-measure-angles-up-to-180/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "P"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "55": "45"
+       }
       }
      ]
     }
@@ -749,14 +738,53 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W23",
+   "test_week": "W22",
    "lessons": [
+    {
+     "id": "G4_Classify_angles",
+     "title": "Classify angles",
+     "week": "W18",
+     "codes": [
+      "4.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Draw_lines_and_angles_accurately",
+     "title": "Draw lines and angles accurately",
+     "week": "W18",
+     "codes": [
+      "4.G.A.1",
+      "4.MD.C.6"
+     ],
+     "tested": true
+    },
     {
      "id": "G4_Points_lines_line_segments_and_rays",
      "title": "Points, lines, line segments and rays",
-     "week": "W21",
+     "week": "W18",
      "codes": [
       "4.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Regular_and_irregular_polygons",
+     "title": "Regular and irregular polygons",
+     "week": "W19",
+     "codes": [
+      "4.G.A.2",
+      "5.G.B.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Lengths_and_angles_in_shapes",
+     "title": "Lengths and angles in shapes",
+     "week": "W20",
+     "codes": [
+      "4.G.A.2",
+      "4.MD.C.7"
      ],
      "tested": true
     },
@@ -778,88 +806,65 @@
       "4.MD.C.6"
      ],
      "tested": true
-    },
-    {
-     "id": "G4_Classify_angles",
-     "title": "Classify angles",
-     "week": "W22",
-     "codes": [
-      "4.G.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Draw_lines_and_angles_accurately",
-     "title": "Draw lines and angles accurately",
-     "week": "W22",
-     "codes": [
-      "4.G.A.1",
-      "4.MD.C.6"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Regular_and_irregular_polygons",
-     "title": "Regular and irregular polygons",
-     "week": "W23",
-     "codes": [
-      "4.G.A.2",
-      "5.G.B.3"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 9,
     "findings": [
      {
       "level": "WARN",
       "where": "G4.G.1 Priority pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Points_lines_line_segments_and_rays as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Classify_angles as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G4.G.1 Priority pre 2",
+      "where": "G4.G.1 Priority pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Understand_and_use_degrees as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Points_lines_line_segments_and_rays as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.G.1 Priority pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Classify_angles as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Regular_and_irregular_polygons as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.G.1 Priority pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Regular_and_irregular_polygons as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Understand_and_use_degrees as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Priority",
+      "rule": "coverage",
+      "msg": "4.MD.C.7: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
       "where": "G4.G.1 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Points_lines_line_segments_and_rays as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Classify_angles as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G4.G.1 Priority post 2",
+      "where": "G4.G.1 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G4_Understand_and_use_degrees as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Points_lines_line_segments_and_rays as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.G.1 Priority post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Classify_angles as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Regular_and_irregular_polygons as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.G.1 Priority post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G4_Regular_and_irregular_polygons as the lesson has it"
+      "msg": "no number to change: You Do 5 of G4_Understand_and_use_degrees as the lesson has it"
      }
     ]
    },
@@ -868,12 +873,91 @@
      "name": "Pre-assessment",
      "paper": "g4-shape/priority-pre.pdf",
      "key": "g4-shape/priority-pre-key.pdf",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 5,
+     "minutes": 7,
      "items": [
       {
        "id": "G4_G_1-priority-pre-1",
        "n": 1,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.1",
+       "prompt": "Circle all the shapes with an obtuse angle.",
+       "form_prompt": "Circle all the shapes with an obtuse angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "B, D, F and H",
+       "answer_full": "B, D, F and H (hexagon, parallelogram, obtuse triangle, pentagon)",
+       "points": 1,
+       "help": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Classify_angles",
+        "title": "Classify angles",
+        "url": "/lessons/g4-classify-angles/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "W"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.1 · 4.MD.C.6",
+       "prompt": "Draw a 30° angle. The vertex is the red dot.",
+       "form_prompt": "Draw a 30° angle. The vertex is the red dot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "An acute angle of 30°",
+       "answer_full": "An acute angle of 30°",
+       "points": 1,
+       "help": "Say: \"Draw a 30° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a 30° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Draw_lines_and_angles_accurately",
+        "title": "Draw lines and angles accurately",
+        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "SL"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "30"
+       }
+      },
+      {
+       "id": "G4_G_1-priority-pre-3",
+       "n": 3,
        "ccss": [
         "4.G.A.1"
        ],
@@ -902,12 +986,12 @@
        "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-priority-pre-1.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Points_lines_line_segments_and_rays",
         "title": "Points, lines, line segments and rays",
         "url": "/lessons/g4-points-lines-line-segments-and-rays/",
-        "week": "W21",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "lettered"
        },
@@ -915,166 +999,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_G_1-priority-pre-2",
-       "n": 2,
-       "ccss": [
-        "4.MD.C.5",
-        "4.MD.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.C.5 · 4.MD.C.6",
-       "prompt": "The minute hand turns from 12 to 9. How many degrees does it turn?",
-       "form_prompt": "The minute hand turns from 12 to 9. How many degrees does it turn? It turns ___ °.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "270",
-       "accept": [
-        "270"
-       ],
-       "paper_answer": "270°",
-       "answer_full": "270°",
-       "points": 1,
-       "help": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It turns ___ °.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-priority-pre-2.png",
-       "source_lesson": {
-        "id": "G4_Understand_and_use_degrees",
-        "title": "Understand and use degrees",
-        "url": "/lessons/g4-understand-and-use-degrees/",
-        "week": "W22",
-        "problem": "You Do 2",
-        "helper": "clock_turn"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_G_1-priority-pre-3",
-       "n": 3,
-       "ccss": [
-        "4.MD.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.C.6",
-       "prompt": "Measure the angle.",
-       "form_prompt": "Measure the angle. The angle is ___ °.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "75",
-       "accept": [
-        "75"
-       ],
-       "paper_answer": "75°",
-       "answer_full": "75°",
-       "points": 1,
-       "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The angle is ___ °.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-priority-pre-3.png",
-       "source_lesson": {
-        "id": "G4_Measure_angles_up_to_180",
-        "title": "Measure angles up to 180°",
-        "url": "/lessons/g4-measure-angles-up-to-180/",
-        "week": "W22",
-        "problem": "Exit ticket 1",
-        "helper": "P"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "55": "75"
-       }
-      },
-      {
        "id": "G4_G_1-priority-pre-4",
        "n": 4,
-       "ccss": [
-        "4.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "4.G.A.1",
-       "prompt": "Circle all the shapes with an obtuse angle.",
-       "form_prompt": "Circle all the shapes with an obtuse angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "B, D, F and H",
-       "answer_full": "B, D, F and H (hexagon, parallelogram, obtuse triangle, pentagon)",
-       "points": 1,
-       "help": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-priority-pre-4.png",
-       "source_lesson": {
-        "id": "G4_Classify_angles",
-        "title": "Classify angles",
-        "url": "/lessons/g4-classify-angles/",
-        "week": "W22",
-        "problem": "Exit ticket 1",
-        "helper": "W"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_G_1-priority-pre-5",
-       "n": 5,
-       "ccss": [
-        "4.G.A.1",
-        "4.MD.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.G.A.1 · 4.MD.C.6",
-       "prompt": "Draw a 30° angle. The vertex is the red dot.",
-       "form_prompt": "Draw a 30° angle. The vertex is the red dot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "An acute angle of 30°",
-       "answer_full": "An acute angle of 30°",
-       "points": 1,
-       "help": "Say: \"Draw a 30° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a 30° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-priority-pre-5.png",
-       "source_lesson": {
-        "id": "G4_Draw_lines_and_angles_accurately",
-        "title": "Draw lines and angles accurately",
-        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
-        "week": "W22",
-        "problem": "You Do 1",
-        "helper": "SL"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "60": "30"
-       }
-      },
-      {
-       "id": "G4_G_1-priority-pre-6",
-       "n": 6,
        "ccss": [
         "4.G.A.2"
        ],
@@ -1098,30 +1024,231 @@
        "answer_line": "regular irregular",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-priority-pre-6.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G4_Regular_and_irregular_polygons",
         "title": "Regular and irregular polygons",
         "url": "/lessons/g4-regular-and-irregular-polygons/",
-        "week": "W23",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "regpoly"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
+       "prompt": "Find the missing lengths a and b.",
+       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "42; 7",
+       "accept": [
+        "42; 7",
+        "42, 7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "42; 7",
+       "points": 1,
+       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a = ___ cm b = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Lengths_and_angles_in_shapes",
+        "title": "Lengths and angles in shapes",
+        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "rect"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "7",
+        "12": "42"
+       }
+      },
+      {
+       "id": "G4_G_1-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.5",
+       "prompt": "The minute hand turns from 12 to 9. How many degrees does it turn?",
+       "form_prompt": "The minute hand turns from 12 to 9. How many degrees does it turn? It turns ___ °.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "270",
+       "accept": [
+        "270"
+       ],
+       "paper_answer": "270°",
+       "answer_full": "270°",
+       "points": 1,
+       "help": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It turns ___ °.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Understand_and_use_degrees",
+        "title": "Understand and use degrees",
+        "url": "/lessons/g4-understand-and-use-degrees/",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": "clock_turn"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.6",
+       "prompt": "Measure the angle.",
+       "form_prompt": "Measure the angle. The angle is ___ °.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "75",
+       "accept": [
+        "75"
+       ],
+       "paper_answer": "75°",
+       "answer_full": "75°",
+       "points": 1,
+       "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The angle is ___ °.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Measure_angles_up_to_180",
+        "title": "Measure angles up to 180°",
+        "url": "/lessons/g4-measure-angles-up-to-180/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": "P"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "55": "75"
+       }
       }
-     ]
+     ],
+     "part1_items": 8,
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 15"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g4-shape/priority-post.pdf",
      "key": "g4-shape/priority-post-key.pdf",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 7,
      "items": [
       {
        "id": "G4_G_1-priority-post-1",
        "n": 1,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.1",
+       "prompt": "Circle all the acute angles.",
+       "form_prompt": "Circle all the acute angles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
+       "points": 1,
+       "help": "Say: \"Circle all the acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-1.png",
+       "source_lesson": {
+        "id": "G4_Classify_angles",
+        "title": "Classify angles",
+        "url": "/lessons/g4-classify-angles/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "W"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.1 · 4.MD.C.6",
+       "prompt": "Draw a 40° angle. The vertex is the red dot.",
+       "form_prompt": "Draw a 40° angle. The vertex is the red dot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "An acute angle of 40°",
+       "answer_full": "An acute angle of 40°",
+       "points": 1,
+       "help": "Say: \"Draw a 40° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a 40° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-2.png",
+       "source_lesson": {
+        "id": "G4_Draw_lines_and_angles_accurately",
+        "title": "Draw lines and angles accurately",
+        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "SL"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "40"
+       }
+      },
+      {
+       "id": "G4_G_1-priority-post-3",
+       "n": 3,
        "ccss": [
         "4.G.A.1"
        ],
@@ -1145,12 +1272,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-priority-post-1.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-3.png",
        "source_lesson": {
         "id": "G4_Points_lines_line_segments_and_rays",
         "title": "Points, lines, line segments and rays",
         "url": "/lessons/g4-points-lines-line-segments-and-rays/",
-        "week": "W21",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "dotpaper"
        },
@@ -1158,14 +1285,93 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_G_1-priority-post-2",
-       "n": 2,
+       "id": "G4_G_1-priority-post-4",
+       "n": 4,
        "ccss": [
-        "4.MD.C.5",
-        "4.MD.C.6"
+        "4.G.A.2"
        ],
        "review": false,
-       "ccss_label": "4.MD.C.5 · 4.MD.C.6",
+       "ccss_label": "4.G.A.2",
+       "prompt": "Circle regular or irregular for this rectangle.",
+       "form_prompt": "Circle regular or irregular for this rectangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "irregular",
+       "answer_full": "irregular",
+       "points": 1,
+       "help": "Say: \"Circle regular or irregular for this rectangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle regular or irregular for this rectangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "regular irregular",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-4.png",
+       "source_lesson": {
+        "id": "G4_Regular_and_irregular_polygons",
+        "title": "Regular and irregular polygons",
+        "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "week": "W19",
+        "problem": "You Do 2",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
+       "prompt": "Find the missing lengths a and b.",
+       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "22; 6",
+       "accept": [
+        "22; 6",
+        "22, 6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "22; 6",
+       "points": 1,
+       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a = ___ cm b = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-5.png",
+       "source_lesson": {
+        "id": "G4_Lengths_and_angles_in_shapes",
+        "title": "Lengths and angles in shapes",
+        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "rect"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6",
+        "12": "22"
+       }
+      },
+      {
+       "id": "G4_G_1-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.5",
        "prompt": "The minute hand turns from 12 to 6. How many degrees does it turn?",
        "form_prompt": "The minute hand turns from 12 to 6. How many degrees does it turn? It turns ___ °.",
        "form": "as on paper",
@@ -1184,7 +1390,7 @@
        "answer_line": "It turns ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-priority-post-2.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-6.png",
        "source_lesson": {
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
@@ -1197,8 +1403,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_G_1-priority-post-3",
-       "n": 3,
+       "id": "G4_G_1-priority-post-7",
+       "n": 7,
        "ccss": [
         "4.MD.C.6"
        ],
@@ -1222,7 +1428,7 @@
        "answer_line": "The angle is ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-priority-post-3.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-priority-post-7.png",
        "source_lesson": {
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
@@ -1235,124 +1441,6 @@
        "numbers_changed": {
         "55": "45"
        }
-      },
-      {
-       "id": "G4_G_1-priority-post-4",
-       "n": 4,
-       "ccss": [
-        "4.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "4.G.A.1",
-       "prompt": "Circle all the acute angles.",
-       "form_prompt": "Circle all the acute angles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C",
-       "points": 1,
-       "help": "Say: \"Circle all the acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-priority-post-4.png",
-       "source_lesson": {
-        "id": "G4_Classify_angles",
-        "title": "Classify angles",
-        "url": "/lessons/g4-classify-angles/",
-        "week": "W22",
-        "problem": "You Do 1",
-        "helper": "W"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_G_1-priority-post-5",
-       "n": 5,
-       "ccss": [
-        "4.G.A.1",
-        "4.MD.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.G.A.1 · 4.MD.C.6",
-       "prompt": "Draw a 40° angle. The vertex is the red dot.",
-       "form_prompt": "Draw a 40° angle. The vertex is the red dot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "An acute angle of 40°",
-       "answer_full": "An acute angle of 40°",
-       "points": 1,
-       "help": "Say: \"Draw a 40° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a 40° angle. The vertex is the red dot.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-priority-post-5.png",
-       "source_lesson": {
-        "id": "G4_Draw_lines_and_angles_accurately",
-        "title": "Draw lines and angles accurately",
-        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
-        "week": "W22",
-        "problem": "You Do 1",
-        "helper": "SL"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "60": "40"
-       }
-      },
-      {
-       "id": "G4_G_1-priority-post-6",
-       "n": 6,
-       "ccss": [
-        "4.G.A.2"
-       ],
-       "review": false,
-       "ccss_label": "4.G.A.2",
-       "prompt": "A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.",
-       "form_prompt": "A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. (a) ___ sides (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8; 32",
-       "accept": [
-        "8; 32",
-        "8, 32"
-       ],
-       "paper_answer": "32 cm",
-       "answer_full": "8 sides; 32 cm",
-       "points": 1,
-       "help": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ sides ___ cm",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-priority-post-6.png",
-       "source_lesson": {
-        "id": "G4_Regular_and_irregular_polygons",
-        "title": "Regular and irregular polygons",
-        "url": "/lessons/g4-regular-and-irregular-polygons/",
-        "week": "W23",
-        "problem": "You Do 6",
-        "helper": "regpoly"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
       }
      ]
     }
@@ -1364,37 +1452,18 @@
    "test_week": "W23",
    "lessons": [
     {
-     "id": "G4_Points_lines_line_segments_and_rays",
-     "title": "Points, lines, line segments and rays",
-     "week": "W21",
+     "id": "G4_Classify_angles",
+     "title": "Classify angles",
+     "week": "W18",
      "codes": [
       "4.G.A.1"
      ],
      "tested": true
     },
     {
-     "id": "G4_Understand_and_use_degrees",
-     "title": "Understand and use degrees",
-     "week": "W22",
-     "codes": [
-      "4.MD.C.5",
-      "4.MD.C.6"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Measure_angles_up_to_180",
-     "title": "Measure angles up to 180°",
-     "week": "W22",
-     "codes": [
-      "4.MD.C.6"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Classify_angles",
-     "title": "Classify angles",
-     "week": "W22",
+     "id": "G4_Points_lines_line_segments_and_rays",
+     "title": "Points, lines, line segments and rays",
+     "week": "W18",
      "codes": [
       "4.G.A.1"
      ],
@@ -1403,7 +1472,7 @@
     {
      "id": "G4_Draw_lines_and_angles_accurately",
      "title": "Draw lines and angles accurately",
-     "week": "W22",
+     "week": "W19",
      "codes": [
       "4.G.A.1",
       "4.MD.C.6"
@@ -1413,65 +1482,91 @@
     {
      "id": "G4_Regular_and_irregular_polygons",
      "title": "Regular and irregular polygons",
-     "week": "W23",
+     "week": "W20",
      "codes": [
       "4.G.A.2",
       "5.G.B.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Lengths_and_angles_in_shapes",
+     "title": "Lengths and angles in shapes",
+     "week": "W21",
+     "codes": [
+      "4.G.A.2",
+      "4.MD.C.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Understand_and_use_degrees",
+     "title": "Understand and use degrees",
+     "week": "W23",
+     "codes": [
+      "4.MD.C.5",
+      "4.MD.C.6"
      ],
      "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 9,
     "findings": [
      {
       "level": "WARN",
       "where": "G4.G.1 Essential pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Points_lines_line_segments_and_rays as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Classify_angles as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.G.1 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Understand_and_use_degrees as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Points_lines_line_segments_and_rays as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.G.1 Essential pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Classify_angles as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Regular_and_irregular_polygons as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.G.1 Essential pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Regular_and_irregular_polygons as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Understand_and_use_degrees as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.G.1 Essential",
+      "rule": "coverage",
+      "msg": "4.MD.C.7: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
       "where": "G4.G.1 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Points_lines_line_segments_and_rays as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Classify_angles as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.G.1 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G4_Understand_and_use_degrees as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Points_lines_line_segments_and_rays as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.G.1 Essential post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Classify_angles as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Regular_and_irregular_polygons as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.G.1 Essential post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G4_Regular_and_irregular_polygons as the lesson has it"
+      "msg": "no number to change: You Do 5 of G4_Understand_and_use_degrees as the lesson has it"
      }
     ]
    },
@@ -1480,12 +1575,50 @@
      "name": "Pre-assessment",
      "paper": "g4-shape/essential-pre.pdf",
      "key": "g4-shape/essential-pre-key.pdf",
-     "pages": 2,
+     "pages": 5,
      "minutes": 6,
      "items": [
       {
        "id": "G4_G_1-essential-pre-1",
        "n": 1,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.1",
+       "prompt": "Circle all the shapes with an obtuse angle.",
+       "form_prompt": "Circle all the shapes with an obtuse angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "B, D, F and H",
+       "answer_full": "B, D, F and H (hexagon, parallelogram, obtuse triangle, pentagon)",
+       "points": 1,
+       "help": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Classify_angles",
+        "title": "Classify angles",
+        "url": "/lessons/g4-classify-angles/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "W"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-essential-pre-2",
+       "n": 2,
        "ccss": [
         "4.G.A.1"
        ],
@@ -1514,12 +1647,12 @@
        "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-essential-pre-1.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G4_Points_lines_line_segments_and_rays",
         "title": "Points, lines, line segments and rays",
         "url": "/lessons/g4-points-lines-line-segments-and-rays/",
-        "week": "W21",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "lettered"
        },
@@ -1527,125 +1660,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_G_1-essential-pre-2",
-       "n": 2,
-       "ccss": [
-        "4.MD.C.5",
-        "4.MD.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.C.5 · 4.MD.C.6",
-       "prompt": "The minute hand turns from 12 to 9. How many degrees does it turn?",
-       "form_prompt": "The minute hand turns from 12 to 9. How many degrees does it turn? It turns ___ °.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "270",
-       "accept": [
-        "270"
-       ],
-       "paper_answer": "270°",
-       "answer_full": "270°",
-       "points": 1,
-       "help": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It turns ___ °.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-essential-pre-2.png",
-       "source_lesson": {
-        "id": "G4_Understand_and_use_degrees",
-        "title": "Understand and use degrees",
-        "url": "/lessons/g4-understand-and-use-degrees/",
-        "week": "W22",
-        "problem": "You Do 2",
-        "helper": "clock_turn"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
        "id": "G4_G_1-essential-pre-3",
        "n": 3,
-       "ccss": [
-        "4.MD.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.C.6",
-       "prompt": "Measure the angle.",
-       "form_prompt": "Measure the angle. The angle is ___ °.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "75",
-       "accept": [
-        "75"
-       ],
-       "paper_answer": "75°",
-       "answer_full": "75°",
-       "points": 1,
-       "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The angle is ___ °.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-essential-pre-3.png",
-       "source_lesson": {
-        "id": "G4_Measure_angles_up_to_180",
-        "title": "Measure angles up to 180°",
-        "url": "/lessons/g4-measure-angles-up-to-180/",
-        "week": "W22",
-        "problem": "Exit ticket 1",
-        "helper": "P"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "55": "75"
-       }
-      },
-      {
-       "id": "G4_G_1-essential-pre-4",
-       "n": 4,
-       "ccss": [
-        "4.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "4.G.A.1",
-       "prompt": "Circle all the shapes with an obtuse angle.",
-       "form_prompt": "Circle all the shapes with an obtuse angle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "B, D, F and H",
-       "answer_full": "B, D, F and H (hexagon, parallelogram, obtuse triangle, pentagon)",
-       "points": 1,
-       "help": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle all the shapes with an obtuse angle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-essential-pre-4.png",
-       "source_lesson": {
-        "id": "G4_Classify_angles",
-        "title": "Classify angles",
-        "url": "/lessons/g4-classify-angles/",
-        "week": "W22",
-        "problem": "Exit ticket 1",
-        "helper": "W"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_G_1-essential-pre-5",
-       "n": 5,
        "ccss": [
         "4.G.A.1",
         "4.MD.C.6"
@@ -1670,12 +1686,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-essential-pre-5.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
         "url": "/lessons/g4-draw-lines-and-angles-accurately/",
-        "week": "W22",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "SL"
        },
@@ -1685,8 +1701,8 @@
        }
       },
       {
-       "id": "G4_G_1-essential-pre-6",
-       "n": 6,
+       "id": "G4_G_1-essential-pre-4",
+       "n": 4,
        "ccss": [
         "4.G.A.2"
        ],
@@ -1710,19 +1726,101 @@
        "answer_line": "regular irregular",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-essential-pre-6.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G4_Regular_and_irregular_polygons",
         "title": "Regular and irregular polygons",
         "url": "/lessons/g4-regular-and-irregular-polygons/",
-        "week": "W23",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "regpoly"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
+       "prompt": "Find the missing lengths a and b.",
+       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "42; 7",
+       "accept": [
+        "42; 7",
+        "42, 7"
+       ],
+       "paper_answer": "7",
+       "answer_full": "42; 7",
+       "points": 1,
+       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a = ___ cm b = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Lengths_and_angles_in_shapes",
+        "title": "Lengths and angles in shapes",
+        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "week": "W21",
+        "problem": "You Do 2",
+        "helper": "rect"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "7",
+        "12": "42"
+       }
+      },
+      {
+       "id": "G4_G_1-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.5",
+       "prompt": "The minute hand turns from 12 to 9. How many degrees does it turn?",
+       "form_prompt": "The minute hand turns from 12 to 9. How many degrees does it turn? It turns ___ °.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "270",
+       "accept": [
+        "270"
+       ],
+       "paper_answer": "270°",
+       "answer_full": "270°",
+       "points": 1,
+       "help": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The minute hand turns from 12 to 9. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It turns ___ °.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Understand_and_use_degrees",
+        "title": "Understand and use degrees",
+        "url": "/lessons/g4-understand-and-use-degrees/",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": "clock_turn"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 8,
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 14"
     },
     "post": {
      "name": "Post-assessment",
@@ -1739,123 +1837,6 @@
        ],
        "review": false,
        "ccss_label": "4.G.A.1",
-       "prompt": "Draw a line segment from R to S.",
-       "form_prompt": "Draw a line segment from R to S. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "A straight segment from R to S, no arrows",
-       "answer_full": "A straight segment from R to S, no arrows",
-       "points": 1,
-       "help": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-essential-post-1.png",
-       "source_lesson": {
-        "id": "G4_Points_lines_line_segments_and_rays",
-        "title": "Points, lines, line segments and rays",
-        "url": "/lessons/g4-points-lines-line-segments-and-rays/",
-        "week": "W21",
-        "problem": "Exit ticket 2",
-        "helper": "dotpaper"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_G_1-essential-post-2",
-       "n": 2,
-       "ccss": [
-        "4.MD.C.5",
-        "4.MD.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.C.5 · 4.MD.C.6",
-       "prompt": "The minute hand turns from 12 to 6. How many degrees does it turn?",
-       "form_prompt": "The minute hand turns from 12 to 6. How many degrees does it turn? It turns ___ °.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "180",
-       "accept": [
-        "180"
-       ],
-       "paper_answer": "180°",
-       "answer_full": "180°",
-       "points": 1,
-       "help": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It turns ___ °.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-essential-post-2.png",
-       "source_lesson": {
-        "id": "G4_Understand_and_use_degrees",
-        "title": "Understand and use degrees",
-        "url": "/lessons/g4-understand-and-use-degrees/",
-        "week": "W22",
-        "problem": "You Do 5",
-        "helper": "clock_turn"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_G_1-essential-post-3",
-       "n": 3,
-       "ccss": [
-        "4.MD.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.C.6",
-       "prompt": "Measure the angle.",
-       "form_prompt": "Measure the angle. The angle is ___ °.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "45",
-       "accept": [
-        "45"
-       ],
-       "paper_answer": "45°",
-       "answer_full": "45°",
-       "points": 1,
-       "help": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The angle is ___ °.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-essential-post-3.png",
-       "source_lesson": {
-        "id": "G4_Measure_angles_up_to_180",
-        "title": "Measure angles up to 180°",
-        "url": "/lessons/g4-measure-angles-up-to-180/",
-        "week": "W22",
-        "problem": "Exit ticket 1",
-        "helper": "P"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "55": "45"
-       }
-      },
-      {
-       "id": "G4_G_1-essential-post-4",
-       "n": 4,
-       "ccss": [
-        "4.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "4.G.A.1",
        "prompt": "Circle all the acute angles.",
        "form_prompt": "Circle all the acute angles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1874,12 +1855,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-essential-post-4.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-1.png",
        "source_lesson": {
         "id": "G4_Classify_angles",
         "title": "Classify angles",
         "url": "/lessons/g4-classify-angles/",
-        "week": "W22",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "W"
        },
@@ -1887,8 +1868,46 @@
        "numbers_changed": {}
       },
       {
-       "id": "G4_G_1-essential-post-5",
-       "n": 5,
+       "id": "G4_G_1-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "4.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.G.A.1",
+       "prompt": "Draw a line segment from R to S.",
+       "form_prompt": "Draw a line segment from R to S. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A straight segment from R to S, no arrows",
+       "answer_full": "A straight segment from R to S, no arrows",
+       "points": 1,
+       "help": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw a line segment from R to S.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-2.png",
+       "source_lesson": {
+        "id": "G4_Points_lines_line_segments_and_rays",
+        "title": "Points, lines, line segments and rays",
+        "url": "/lessons/g4-points-lines-line-segments-and-rays/",
+        "week": "W18",
+        "problem": "Exit ticket 2",
+        "helper": "dotpaper"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-essential-post-3",
+       "n": 3,
        "ccss": [
         "4.G.A.1",
         "4.MD.C.6"
@@ -1913,12 +1932,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-essential-post-5.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-3.png",
        "source_lesson": {
         "id": "G4_Draw_lines_and_angles_accurately",
         "title": "Draw lines and angles accurately",
         "url": "/lessons/g4-draw-lines-and-angles-accurately/",
-        "week": "W22",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "SL"
        },
@@ -1928,40 +1947,119 @@
        }
       },
       {
-       "id": "G4_G_1-essential-post-6",
-       "n": 6,
+       "id": "G4_G_1-essential-post-4",
+       "n": 4,
        "ccss": [
         "4.G.A.2"
        ],
        "review": false,
        "ccss_label": "4.G.A.2",
-       "prompt": "A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.",
-       "form_prompt": "A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter. (a) ___ sides (b) ___ cm Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle regular or irregular for this rectangle.",
+       "form_prompt": "Circle regular or irregular for this rectangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "8; 32",
+       "answer": "1",
        "accept": [
-        "8; 32",
-        "8, 32"
+        "1"
        ],
-       "paper_answer": "32 cm",
-       "answer_full": "8 sides; 32 cm",
+       "paper_answer": "irregular",
+       "answer_full": "irregular",
        "points": 1,
-       "help": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A regular octagon has sides of 4 cm. 1. Write the number of sides. 2. Find the perimeter.\" Point to the picture. Read the answer line: \"blank sides blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle regular or irregular for this rectangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle regular or irregular for this rectangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ sides ___ cm",
+       "answer_line": "regular irregular",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-shape/paper/G4_G_1-essential-post-6.png",
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-4.png",
        "source_lesson": {
         "id": "G4_Regular_and_irregular_polygons",
         "title": "Regular and irregular polygons",
         "url": "/lessons/g4-regular-and-irregular-polygons/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "tri"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_G_1-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "4.MD.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.3",
+       "prompt": "Find the missing lengths a and b.",
+       "form_prompt": "Find the missing lengths a and b. a = (a) ___ cm b = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "22; 6",
+       "accept": [
+        "22; 6",
+        "22, 6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "22; 6",
+       "points": 1,
+       "help": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing lengths a and b.\" Point to the picture. Read the answer line: \"a = blank cm b = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a = ___ cm b = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-5.png",
+       "source_lesson": {
+        "id": "G4_Lengths_and_angles_in_shapes",
+        "title": "Lengths and angles in shapes",
+        "url": "/lessons/g4-lengths-and-angles-in-shapes/",
+        "week": "W21",
+        "problem": "You Do 2",
+        "helper": "rect"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6",
+        "12": "22"
+       }
+      },
+      {
+       "id": "G4_G_1-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.5",
+       "prompt": "The minute hand turns from 12 to 6. How many degrees does it turn?",
+       "form_prompt": "The minute hand turns from 12 to 6. How many degrees does it turn? It turns ___ °.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "180",
+       "accept": [
+        "180"
+       ],
+       "paper_answer": "180°",
+       "answer_full": "180°",
+       "points": 1,
+       "help": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The minute hand turns from 12 to 6. How many degrees does it turn?\" Point to the picture. Read the answer line: \"It turns blank °.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "It turns ___ °.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-shape/img/G4_G_1-essential-post-6.png",
+       "source_lesson": {
+        "id": "G4_Understand_and_use_degrees",
+        "title": "Understand and use degrees",
+        "url": "/lessons/g4-understand-and-use-degrees/",
         "week": "W23",
-        "problem": "You Do 6",
-        "helper": "regpoly"
+        "problem": "You Do 5",
+        "helper": "clock_turn"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1970,5 +2068,522 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "G1",
+   "G2",
+   "G3"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (Grade 1) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Grade 1; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [
+   "Skill 3 (Understand and use degrees): no G2 item of a G2 CCSS standard on its ladder, so G2 is skipped for it",
+   "Skill 3 (Understand and use degrees): no G3 item of a G3 CCSS standard on its ladder, so G3 is skipped for it",
+   "Skill 4 (Measure angles up to 180°): no G2 item of a G2 CCSS standard on its ladder, so G2 is skipped for it",
+   "Skill 4 (Measure angles up to 180°): no G3 item of a G3 CCSS standard on its ladder, so G3 is skipped for it"
+  ],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G4_Points_lines_line_segments_and_rays",
+    "key_title": "Points, lines, line segments and rays",
+    "key_slug": "g4-points-lines-line-segments-and-rays",
+    "ccss": [
+     "4.G.A.1"
+    ],
+    "rungs": {
+     "G1": {
+      "slug": "g1-draw-2d-shapes",
+      "lesson": "G1_Draw_2D_shapes",
+      "title": "Draw 2D shapes"
+     },
+     "G2": {
+      "slug": "g2-recognise-and-describe-2d-shapes",
+      "lesson": "G2_Recognise_and_describe_2D_shapes",
+      "title": "Recognize and describe 2D shapes"
+     },
+     "G3": {
+      "slug": "g3-quadrilaterals",
+      "lesson": "G3_Quadrilaterals",
+      "title": "Quadrilaterals"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G4_Regular_and_irregular_polygons",
+    "key_title": "Regular and irregular polygons",
+    "key_slug": "g4-regular-and-irregular-polygons",
+    "ccss": [
+     "4.G.A.2"
+    ],
+    "rungs": {
+     "G1": {
+      "slug": "g1-count-sides-on-2d-shapes",
+      "lesson": "G1_Count_sides_on_2D_shapes",
+      "title": "Count sides on 2D shapes"
+     },
+     "G2": {
+      "slug": "g2-draw-polygons",
+      "lesson": "G2_Draw_polygons",
+      "title": "Draw polygons"
+     },
+     "G3": {
+      "slug": "g3-polygons",
+      "lesson": "G3_Polygons",
+      "title": "Polygons"
+     }
+    }
+   },
+   {
+    "n": 3,
+    "key_lesson": "G4_Understand_and_use_degrees",
+    "key_title": "Understand and use degrees",
+    "key_slug": "g4-understand-and-use-degrees",
+    "ccss": [
+     "4.MD.C.5",
+     "4.MD.C.6"
+    ],
+    "rungs": {
+     "G1": {
+      "slug": "g1-measure-in-centimetres",
+      "lesson": "G1_Measure_in_centimetres",
+      "title": "Measure length with cubes"
+     },
+     "G2": null,
+     "G3": null
+    }
+   },
+   {
+    "n": 4,
+    "key_lesson": "G4_Measure_angles_up_to_180",
+    "key_title": "Measure angles up to 180°",
+    "key_slug": "g4-measure-angles-up-to-180",
+    "ccss": [
+     "4.MD.C.6"
+    ],
+    "rungs": {
+     "G1": {
+      "slug": "g1-count-vertices-on-2d-shapes",
+      "lesson": "G1_Count_vertices_on_2D_shapes",
+      "title": "Count vertices on 2D shapes"
+     },
+     "G2": null,
+     "G3": null
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 11,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G4.G.1 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of G1_Draw_2D_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.G.1 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of G1_Count_sides_on_2D_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.G.1 Part 1 4",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of G1_Count_vertices_on_2D_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.G.1 Part 1 5",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.G.1 Part 1 6",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G2_Draw_polygons as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.G.1 Part 1 7",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G3_Quadrilaterals as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.G.1 Part 1 8",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G3_Polygons as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.G.1 Part 1",
+     "rule": "thin",
+     "msg": "Skill 3 (Understand and use degrees): no G2 item of a G2 CCSS standard on its ladder, so G2 is skipped for it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.G.1 Part 1",
+     "rule": "thin",
+     "msg": "Skill 3 (Understand and use degrees): no G3 item of a G3 CCSS standard on its ladder, so G3 is skipped for it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.G.1 Part 1",
+     "rule": "thin",
+     "msg": "Skill 4 (Measure angles up to 180°): no G2 item of a G2 CCSS standard on its ladder, so G2 is skipped for it"
+    },
+    {
+     "level": "WARN",
+     "where": "G4.G.1 Part 1",
+     "rule": "thin",
+     "msg": "Skill 4 (Measure angles up to 180°): no G3 item of a G3 CCSS standard on its ladder, so G3 is skipped for it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G4_G_1-part1-G1-1",
+    "n": 1,
+    "ccss": [
+     "1.G.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.G.A.1",
+    "prompt": "Can you draw 2 rectangles that are the same?",
+    "form_prompt": "Can you draw 2 rectangles that are the same?",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "Yes",
+    "accept": [
+     "Yes",
+     "yes"
+    ],
+    "paper_answer": "Yes",
+    "answer_full": "Yes (true): draw the same rectangle twice.",
+    "points": 1,
+    "help": "Say: \"Can you draw 2 rectangles that are the same?\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Can you draw 2 rectangles that are the same?\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Yes No",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-shape/img/G4_G_1-part1-G1-1.png",
+    "source_lesson": {
+     "id": "G1_Draw_2D_shapes",
+     "title": "Draw 2D shapes",
+     "url": "/lessons/g1-draw-2d-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "paper"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 1,
+    "rung": "g1-draw-2d-shapes"
+   },
+   {
+    "id": "G4_G_1-part1-G1-2",
+    "n": 2,
+    "ccss": [
+     "1.G.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.G.A.1",
+    "prompt": "Kim says it is a square. Circle Yes or No.",
+    "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a ________.",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "6",
+    "accept": [
+     "6"
+    ],
+    "paper_answer": "No",
+    "answer_full": "No. It has 6 sides. It is a hexagon.",
+    "points": 1,
+    "help": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Yes No It has ___ sides. It is a ________.",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-shape/img/G4_G_1-part1-G1-2.png",
+    "source_lesson": {
+     "id": "G1_Count_sides_on_2D_shapes",
+     "title": "Count sides on 2D shapes",
+     "url": "/lessons/g1-count-sides-on-2d-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "shape"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 2,
+    "rung": "g1-count-sides-on-2d-shapes"
+   },
+   {
+    "id": "G4_G_1-part1-G1-3",
+    "n": 3,
+    "ccss": [
+     "1.MD.A.2",
+     "1.MD.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.MD.A.2 · 1.MD.A.1",
+    "prompt": "How many cubes long is the marker?",
+    "form_prompt": "How many cubes long is the marker?",
+    "form": "as on paper",
+    "kind": "measure",
+    "choices": [],
+    "answer": "8 cubes",
+    "accept": [
+     "8 cubes",
+     "8"
+    ],
+    "paper_answer": "8 cubes",
+    "answer_full": "8 cubes",
+    "points": 1,
+    "help": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"How many cubes long is the marker?\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-shape/img/G4_G_1-part1-G1-3.png",
+    "source_lesson": {
+     "id": "G1_Measure_in_centimetres",
+     "title": "Measure length with cubes",
+     "url": "/lessons/g1-measure-in-centimetres/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "hm"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "9": "8"
+    },
+    "grade": "G1",
+    "skill": 3,
+    "rung": "g1-measure-in-centimetres"
+   },
+   {
+    "id": "G4_G_1-part1-G1-4",
+    "n": 4,
+    "ccss": [
+     "1.G.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.G.A.1",
+    "prompt": "Circle each vertex. Count.",
+    "form_prompt": "Circle each vertex. Count. This shape has ___ vertices.",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "7",
+    "accept": [
+     "7"
+    ],
+    "paper_answer": "7 vertices",
+    "answer_full": "7 vertices",
+    "points": 1,
+    "help": "Say: \"Circle each vertex. Count.\" Point to the picture. Read the answer line: \"This shape has blank vertices.\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle each vertex. Count.\" Point to the picture. Read the answer line: \"This shape has blank vertices.\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "This shape has ___ vertices.",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-shape/img/G4_G_1-part1-G1-4.png",
+    "source_lesson": {
+     "id": "G1_Count_vertices_on_2D_shapes",
+     "title": "Count vertices on 2D shapes",
+     "url": "/lessons/g1-count-vertices-on-2d-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "pic"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 4,
+    "rung": "g1-count-vertices-on-2d-shapes"
+   },
+   {
+    "id": "G4_G_1-part1-G2-1",
+    "n": 5,
+    "ccss": [
+     "2.G.A.1"
+    ],
+    "review": false,
+    "ccss_label": "2.G.A.1",
+    "prompt": "Name the shape. How do you know?",
+    "form_prompt": "Name the shape. How do you know? It is a (a) ___ . It has (b) ___ straight sides. Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "hexagon, 6",
+    "accept": [
+     "hexagon, 6"
+    ],
+    "paper_answer": "hexagon, 6",
+    "answer_full": "hexagon, 6",
+    "points": 1,
+    "help": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Name the shape. How do you know?\" Point to the picture. Read the answer line: \"It is a blank . It has blank straight sides.\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "It is a ___ . It has ___ straight sides.",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-shape/img/G4_G_1-part1-G2-1.png",
+    "source_lesson": {
+     "id": "G2_Recognise_and_describe_2D_shapes",
+     "title": "Recognize and describe 2D shapes",
+     "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "pshape"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 1,
+    "rung": "g2-recognise-and-describe-2d-shapes"
+   },
+   {
+    "id": "G4_G_1-part1-G2-2",
+    "n": 6,
+    "ccss": [
+     "2.G.A.1"
+    ],
+    "review": false,
+    "ccss_label": "2.G.A.1",
+    "prompt": "Draw a rectangle that is not a square.",
+    "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "Any rectangle with 2 long and 2 short sides",
+    "answer_full": "Any rectangle with 2 long and 2 short sides.",
+    "points": 1,
+    "help": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-shape/img/G4_G_1-part1-G2-2.png",
+    "source_lesson": {
+     "id": "G2_Draw_polygons",
+     "title": "Draw polygons",
+     "url": "/lessons/g2-draw-polygons/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "dotpaper"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 2,
+    "rung": "g2-draw-polygons"
+   },
+   {
+    "id": "G4_G_1-part1-G3-1",
+    "n": 7,
+    "ccss": [
+     "3.G.A.1"
+    ],
+    "review": false,
+    "ccss_label": "3.G.A.1",
+    "prompt": "Circle all the rectangles, rhombuses and squares.",
+    "form_prompt": "Circle all the rectangles, rhombuses and squares. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "A and C",
+    "answer_full": "A and C",
+    "points": 1,
+    "help": "Say: \"Circle all the rectangles, rhombuses and squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle all the rectangles, rhombuses and squares.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-shape/img/G4_G_1-part1-G3-1.png",
+    "source_lesson": {
+     "id": "G3_Quadrilaterals",
+     "title": "Quadrilaterals",
+     "url": "/lessons/g3-quadrilaterals/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "qgrid"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 1,
+    "rung": "g3-quadrilaterals"
+   },
+   {
+    "id": "G4_G_1-part1-G3-2",
+    "n": 8,
+    "ccss": [
+     "3.G.A.1"
+    ],
+    "review": false,
+    "ccss_label": "3.G.A.1",
+    "prompt": "This polygon has 8 straight sides. Write the name.",
+    "form_prompt": "This polygon has 8 straight sides. Write the name. It is an ___ . Its sides are equal different",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "octagon; equal",
+    "accept": [
+     "octagon; equal",
+     "octagon, equal"
+    ],
+    "paper_answer": "octagon; equal",
+    "answer_full": "octagon; equal",
+    "points": 1,
+    "help": "Say: \"This polygon has 8 straight sides. Write the name.\" Point to the picture. Read the answer line: \"It is an blank . Its sides are equal different\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"This polygon has 8 straight sides. Write the name.\" Point to the picture. Read the answer line: \"It is an blank . Its sides are equal different\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "It is an ___ . Its sides are equal different",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g4-shape/img/G4_G_1-part1-G3-2.png",
+    "source_lesson": {
+     "id": "G3_Polygons",
+     "title": "Polygons",
+     "url": "/lessons/g3-polygons/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "pshape"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G3",
+    "skill": 2,
+    "rung": "g3-polygons"
+   }
+  ]
  }
 }

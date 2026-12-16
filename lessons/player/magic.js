@@ -85,11 +85,11 @@
   const pdfOnlySheet = () => !!L.sheet && !L.sheetHtml && !/\.html?$/i.test(L.sheet) && pmode() === 'sheet';
   function setMagic(m) {
     if (m === mode) m = null;
-    // a PDF-only sheet: Magic answer is off; Magic color fills only the shapes drawn with the pen (S13, Tim 10 Dec)
+    // a PDF-only sheet: Magic answer is off; Magic color fills shapes printed on the page and shapes drawn with the pen (S13, Tim 10 Dec; item 7, 14 Dec)
     if (m === 'answer' && pdfOnlySheet()) { toast('Magic answer is off: this lesson\'s sheet is a PDF only.'); m = null; }
     if (m) { try { if (P.tool && P.tool() !== 'point') P.setTool('point'); } catch (e) { } }
     mode = m; sync();
-    if (m === 'color') toast(pdfOnlySheet() ? 'Magic color: tap inside a shape you drew with the pen. Tap it again to clear it.' : 'Magic color: tap part of a picture, a number, a box or a word. Tap it again to clear it.');
+    if (m === 'color') toast(pdfOnlySheet() ? 'Magic color: tap inside a shape on the page or one you drew with the pen. Tap it again to clear it.' : 'Magic color: tap part of a picture, a number, a box or a word. Tap it again to clear it.');
     if (m === 'answer') toast('Magic answer: tap an empty box to show its answer. Tap again to hide it.');
   }
   function off() { if (mode) { mode = null; sync(); try { if (P.setTool && P.tool && P.tool() === 'point') P.setTool('point'); } catch (e) { } } }
@@ -149,6 +149,8 @@
      tap that just misses a thin line or a small number takes the nearest thing within NEAR px (touch and stylus). */
   const TAP_MOUSE = 16, TAP_TOUCH = 30, TAP_MS = 1500, NEAR = [10, 20];
   const UI_SEL = '#bar, #sbar, #sbMore, #coachRow, #coachPop, #coachPlan, #coachBarH, #penpal, #mgPal, .ap-ui, .rgb, .pm, .rgp-head, .ps-head';
+  // player buttons and bars; a kit tool's picture is not one, even where the A+ layout docks the tool inside .ap-ui (Tim 14 Dec item 7)
+  const isUI = el => !!(el && el.closest && el.closest(UI_SEL)) && !el.closest('.wyt .wy-pic');
   let down = null, swallow = null;
   // the box a one-finger drag scrolls (the Steps view, the You Do pop-up, the Regenerate pop-up); the slide and the
   // A+ sheet move with their own camera (aplus.js), so they are left to it
@@ -165,7 +167,7 @@
     if (down && !e.isPrimary) return;                        // a second finger (or a palm) does not undo the first
     // where the finger really is (a touch can be "adjusted" onto a nearby button: e.target may be that button)
     const at = document.elementFromPoint(e.clientX, e.clientY);
-    if (!at || at.closest(UI_SEL)) { down = null; return; }
+    if (!at || isUI(at)) { down = null; return; }
     down = { id: e.pointerId, type: e.pointerType, x: e.clientX, y: e.clientY, lx: e.clientX, ly: e.clientY, t: performance.now(), drag: false, sc: e.pointerType === 'mouse' ? null : scroller(at) };
   }, true);
   window.addEventListener('pointermove', e => {
@@ -177,7 +179,7 @@
   }, true);
   window.addEventListener('pointercancel', e => { if (down && e.pointerId === down.id) down = null; }, true);
   // no long-press menu under the wand (a slow, firm tap on a touch board is a long press)
-  window.addEventListener('contextmenu', e => { if (mode && e.pointerType !== 'mouse' && !(e.target.closest && e.target.closest(UI_SEL))) e.preventDefault(); }, true);
+  window.addEventListener('contextmenu', e => { if (mode && e.pointerType !== 'mouse' && !isUI(e.target)) e.preventDefault(); }, true);
   window.addEventListener('pointerup', e => {
     if (!mode || !down || e.pointerId !== down.id) return;
     const d = down; down = null;
@@ -191,7 +193,7 @@
     // just missed: the nearest thing around the tap (rings of 8 points), as a finger is wider than a thin line
     for (const r of NEAR) for (let k = 0; k < 8; k++) {
       const a = k * Math.PI / 4, x = x0 + r * Math.cos(a), y = y0 + r * Math.sin(a);
-      const at = document.elementFromPoint(x, y); if (!at || at.closest(UI_SEL)) continue;
+      const at = document.elementFromPoint(x, y); if (!at || isUI(at)) continue;
       if (tapAt(x, y, true) === true) { swallow = { t: performance.now(), x: x0, y: y0 }; return; }
     }
   }, true);
@@ -203,6 +205,8 @@
       const at = document.elementFromPoint(x, y), w = at && at.closest && at.closest('.wyt');
       if (w && w._tk) {
         const T = w._tk, id = T.partAt(at);
+        // a closed pen loop drawn on the tool fills first (drawn on top, as on the slides); then the tool's part
+        if (!near && T.inkFillAt && T.inkFillAt(x, y, col)) return true;
         if (id) { T.setColour(id, T.getColour(id) === col ? null : col); return true; }
         return near ? false : 'stop';                        // a tap on the tool's own window does nothing else
       }
@@ -222,7 +226,7 @@
   window.addEventListener('click', e => {
     if (!mode || !swallow || performance.now() - swallow.t > 700) return;
     const near = Math.hypot(e.clientX - swallow.x, e.clientY - swallow.y) < 48;
-    if (near || !(e.target.closest && e.target.closest(UI_SEL))) { e.stopPropagation(); e.preventDefault(); }
+    if (near || !isUI(e.target)) { e.stopPropagation(); e.preventDefault(); }
   }, true);
 
   /* ---------- history (Undo and Redo): the player's one history for the pen and the Magic pen (player.js P.hist) ---------- */

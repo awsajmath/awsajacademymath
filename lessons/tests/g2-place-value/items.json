@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W03",
+   "test_week": "W12",
    "lessons": [
     {
      "id": "G2_Represent_numbers_to_100",
@@ -47,7 +47,7 @@
       "2.NBT.A.3",
       "1.NBT.B.2"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Hundreds",
@@ -130,7 +130,7 @@
      "codes": [
       "2.NBT.A.4"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Count_in_50s",
@@ -140,47 +140,113 @@
       "2.NBT.A.2"
      ],
      "tested": true
+    },
+    {
+     "id": "G2_Number_line_to_100",
+     "title": "Number line to 100",
+     "week": "W10",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Number_line_to_1000",
+     "title": "Number line to 1,000",
+     "week": "W10",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G2_Estimate_on_a_number_line_to_1000",
+     "title": "Estimate on a number line to 1,000",
+     "week": "W11",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 12,
     "findings": [
      {
       "level": "WARN",
-      "where": "G2.NBT.1 Standard pre 3",
+      "where": "G2.NBT.1 Standard pre 2",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G2_Partition_numbers_to_1000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.NBT.1 Standard post 3",
+      "where": "G2.NBT.1 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Number_line_to_100 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.NBT.1 Standard",
+      "rule": "coverage",
+      "msg": "2.NBT.B.8: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.NBT.1 Standard post 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Partition_numbers_to_1000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.NBT.1 Standard",
-      "rule": "sampled",
-      "msg": "\"Represent numbers to 100\" (G2_Represent_numbers_to_100, W01) has no item: the 8-minute assessment samples the lessons"
+      "where": "G2.NBT.1 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Number_line_to_100 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Represent numbers to 1,000\" (G2_Represent_numbers_to_1000, W01) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Represent numbers to 100\" (G2_Represent_numbers_to_100, W01) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Flexible partitioning of numbers to 1,000\" (G2_Flexible_partitioning_of_numbers_to_1000, W02) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Partition numbers to 100\" (G2_Partition_numbers_to_100, W01) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Hundreds, tens and ones\" (G2_Hundreds_tens_and_ones, W02) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Represent numbers to 1,000\" (G2_Represent_numbers_to_1000, W01) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.NBT.1 Standard",
+      "rule": "sampled",
+      "msg": "\"Flexible partitioning of numbers to 1,000\" (G2_Flexible_partitioning_of_numbers_to_1000, W02) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.NBT.1 Standard",
+      "rule": "sampled",
+      "msg": "\"Hundreds, tens and ones\" (G2_Hundreds_tens_and_ones, W02) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.NBT.1 Standard",
+      "rule": "sampled",
+      "msg": "\"Order numbers to 1,000\" (G2_Order_numbers_to_1000, W03) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.NBT.1 Standard",
+      "rule": "sampled",
+      "msg": "\"Number line to 1,000\" (G2_Number_line_to_1000, W10) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -189,54 +255,12 @@
      "name": "Pre-assessment",
      "paper": "g2-place-value/standard-pre.pdf",
      "key": "g2-place-value/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 7,
      "minutes": 8,
      "items": [
       {
        "id": "G2_NBT_1-standard-pre-1",
        "n": 1,
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-       "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 60 + 4 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "64",
-       "accept": [
-        "64"
-       ],
-       "paper_answer": "64",
-       "answer_full": "64",
-       "points": 1,
-       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"60 + 4 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"60 + 4 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "60 + 4 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-1.png",
-       "source_lesson": {
-        "id": "G2_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
-        "url": "/lessons/g2-partition-numbers-to-100/",
-        "week": "W01",
-        "problem": "You Do 5",
-        "helper": "pwb"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "70": "60",
-        "74": "64"
-       }
-      },
-      {
-       "id": "G2_NBT_1-standard-pre-2",
-       "n": 2,
        "ccss": [
         "2.NBT.A.1"
        ],
@@ -260,7 +284,7 @@
        "answer_line": "___ balloons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-2.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_Hundreds",
         "title": "Hundreds",
@@ -276,8 +300,8 @@
        }
       },
       {
-       "id": "G2_NBT_1-standard-pre-3",
-       "n": 3,
+       "id": "G2_NBT_1-standard-pre-2",
+       "n": 2,
        "ccss": [
         "2.NBT.A.1",
         "2.NBT.A.3"
@@ -303,7 +327,7 @@
        "answer_line": "518 = ___ + ___ + ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-3.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -316,8 +340,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_NBT_1-standard-pre-4",
-       "n": 4,
+       "id": "G2_NBT_1-standard-pre-3",
+       "n": 3,
        "ccss": [
         "2.NBT.A.3"
        ],
@@ -341,7 +365,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Read_write_numbers_to_1000",
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
@@ -359,13 +383,13 @@
        }
       },
       {
-       "id": "G2_NBT_1-standard-pre-5",
-       "n": 5,
+       "id": "G2_NBT_1-standard-pre-4",
+       "n": 4,
        "ccss": [
-        "2.NBT.B.8"
+        "2.NBT.A.2"
        ],
        "review": false,
-       "ccss_label": "2.NBT.B.8",
+       "ccss_label": "2.NBT.A.2",
        "prompt": "Find 1 more than 399.",
        "form_prompt": "Find 1 more than 399. 1 more than 399 is ___",
        "form": "as on paper",
@@ -384,7 +408,7 @@
        "answer_line": "1 more than 399 is ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-5.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
@@ -400,8 +424,8 @@
        }
       },
       {
-       "id": "G2_NBT_1-standard-pre-6",
-       "n": 6,
+       "id": "G2_NBT_1-standard-pre-5",
+       "n": 5,
        "ccss": [
         "2.NBT.A.4"
        ],
@@ -412,9 +436,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "285 < 672",
+       "answer": "<",
        "accept": [
-        "285 < 672"
+        "<"
        ],
        "paper_answer": "285 < 672",
        "answer_full": "285 < 672",
@@ -425,7 +449,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-6.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",
@@ -441,51 +465,8 @@
        }
       },
       {
-       "id": "G2_NBT_1-standard-pre-7",
-       "n": 7,
-       "ccss": [
-        "2.NBT.A.4"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.4",
-       "prompt": "Order from smallest to greatest.",
-       "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "115; 182; 205",
-       "accept": [
-        "115; 182; 205",
-        "115, 182, 205"
-       ],
-       "paper_answer": "115, 182, 205",
-       "answer_full": "115, 182, 205",
-       "points": 1,
-       "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-7.png",
-       "source_lesson": {
-        "id": "G2_Order_numbers_to_1000",
-        "title": "Order numbers to 1,000",
-        "url": "/lessons/g2-order-numbers-to-1000/",
-        "week": "W03",
-        "problem": "You Do 1",
-        "helper": "chart"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "125": "115",
-        "152": "182",
-        "215": "205"
-       }
-      },
-      {
-       "id": "G2_NBT_1-standard-pre-8",
-       "n": 8,
+       "id": "G2_NBT_1-standard-pre-6",
+       "n": 6,
        "ccss": [
         "2.NBT.A.2"
        ],
@@ -509,7 +490,7 @@
        "answer_line": "___ cards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-pre-8.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G2_Count_in_50s",
         "title": "Count in 50s",
@@ -523,61 +504,103 @@
         "4": "2",
         "200": "100"
        }
+      },
+      {
+       "id": "G2_NBT_1-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "This line goes from 0 to 50 with 5 intervals. What is each interval worth?",
+       "form_prompt": "This line goes from 0 to 50 with 5 intervals. What is each interval worth? Each interval is worth (a) ___ It counts up in (b) ___ s. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10. The line counts up in 10s: 10, 20, 30, 40",
+       "points": 1,
+       "help": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Read the answer line: \"Each interval is worth blank It counts up in blank s.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Read the answer line: \"Each interval is worth blank It counts up in blank s.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": true,
+       "answer_line": "Each interval is worth ___ It counts up in ___ s.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-7.png",
+       "source_lesson": {
+        "id": "G2_Number_line_to_100",
+        "title": "Number line to 100",
+        "url": "/lessons/g2-number-line-to-100/",
+        "week": "W10",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_NBT_1-standard-pre-8",
+       "n": 8,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Find halfway between 700 and 900.",
+       "form_prompt": "Find halfway between 700 and 900. Halfway is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "800",
+       "accept": [
+        "800"
+       ],
+       "paper_answer": "800",
+       "answer_full": "800",
+       "points": 1,
+       "help": "Say: \"Find halfway between 700 and 900.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find halfway between 700 and 900.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Halfway is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-pre-8.png",
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "600": "700",
+        "800": "900",
+        "700": "800"
+       }
       }
-     ]
+     ],
+     "part1_items": 12,
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g2-place-value/standard-post.pdf",
      "key": "g2-place-value/standard-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {
        "id": "G2_NBT_1-standard-post-1",
        "n": 1,
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-       "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 80 + 4 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "84",
-       "accept": [
-        "84"
-       ],
-       "paper_answer": "84",
-       "answer_full": "84",
-       "points": 1,
-       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 4 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 4 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "80 + 4 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-post-1.png",
-       "source_lesson": {
-        "id": "G2_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
-        "url": "/lessons/g2-partition-numbers-to-100/",
-        "week": "W01",
-        "problem": "You Do 5",
-        "helper": "pwb"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "70": "80",
-        "74": "84"
-       }
-      },
-      {
-       "id": "G2_NBT_1-standard-post-2",
-       "n": 2,
        "ccss": [
         "2.NBT.A.1"
        ],
@@ -601,7 +624,7 @@
        "answer_line": "___ balloons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-post-2.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-1.png",
        "source_lesson": {
         "id": "G2_Hundreds",
         "title": "Hundreds",
@@ -617,8 +640,8 @@
        }
       },
       {
-       "id": "G2_NBT_1-standard-post-3",
-       "n": 3,
+       "id": "G2_NBT_1-standard-post-2",
+       "n": 2,
        "ccss": [
         "2.NBT.A.1",
         "2.NBT.A.3"
@@ -643,7 +666,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-post-3.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -656,8 +679,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_NBT_1-standard-post-4",
-       "n": 4,
+       "id": "G2_NBT_1-standard-post-3",
+       "n": 3,
        "ccss": [
         "2.NBT.A.3"
        ],
@@ -681,7 +704,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-post-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Read_write_numbers_to_1000",
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
@@ -699,13 +722,13 @@
        }
       },
       {
-       "id": "G2_NBT_1-standard-post-5",
-       "n": 5,
+       "id": "G2_NBT_1-standard-post-4",
+       "n": 4,
        "ccss": [
-        "2.NBT.B.8"
+        "2.NBT.A.2"
        ],
        "review": false,
-       "ccss_label": "2.NBT.B.8",
+       "ccss_label": "2.NBT.A.2",
        "prompt": "Find 1 more than 199.",
        "form_prompt": "Find 1 more than 199. 1 more than 199 is ___",
        "form": "as on paper",
@@ -724,7 +747,7 @@
        "answer_line": "1 more than 199 is ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-post-5.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
@@ -740,8 +763,8 @@
        }
       },
       {
-       "id": "G2_NBT_1-standard-post-6",
-       "n": 6,
+       "id": "G2_NBT_1-standard-post-5",
+       "n": 5,
        "ccss": [
         "2.NBT.A.4"
        ],
@@ -752,9 +775,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "195 < 272",
+       "answer": "<",
        "accept": [
-        "195 < 272"
+        "<"
        ],
        "paper_answer": "195 < 272",
        "answer_full": "195 < 272",
@@ -765,7 +788,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-post-6.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-5.png",
        "source_lesson": {
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",
@@ -781,51 +804,8 @@
        }
       },
       {
-       "id": "G2_NBT_1-standard-post-7",
-       "n": 7,
-       "ccss": [
-        "2.NBT.A.4"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.4",
-       "prompt": "Order from smallest to greatest.",
-       "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "135; 142; 315",
-       "accept": [
-        "135; 142; 315",
-        "135, 142, 315"
-       ],
-       "paper_answer": "135, 142, 315",
-       "answer_full": "135, 142, 315",
-       "points": 1,
-       "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-post-7.png",
-       "source_lesson": {
-        "id": "G2_Order_numbers_to_1000",
-        "title": "Order numbers to 1,000",
-        "url": "/lessons/g2-order-numbers-to-1000/",
-        "week": "W03",
-        "problem": "You Do 1",
-        "helper": "chart"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "125": "135",
-        "152": "142",
-        "215": "315"
-       }
-      },
-      {
-       "id": "G2_NBT_1-standard-post-8",
-       "n": 8,
+       "id": "G2_NBT_1-standard-post-6",
+       "n": 6,
        "ccss": [
         "2.NBT.A.2"
        ],
@@ -849,7 +829,7 @@
        "answer_line": "___ cards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-standard-post-8.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-6.png",
        "source_lesson": {
         "id": "G2_Count_in_50s",
         "title": "Count in 50s",
@@ -863,6 +843,89 @@
         "4": "6",
         "200": "300"
        }
+      },
+      {
+       "id": "G2_NBT_1-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Draw an arrow to estimate where 75 belongs.",
+       "form_prompt": "Draw an arrow to estimate where 75 belongs. 75 is between (a) ___ and (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 80",
+       "accept": [
+        "70; 80",
+        "70, 80"
+       ],
+       "paper_answer": "Halfway between 70 and 80",
+       "answer_full": "Halfway between 70 and 80. It is an estimate because 75 is not on a mark.",
+       "points": 1,
+       "help": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture. Read the answer line: \"75 is between blank and blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture. Read the answer line: \"75 is between blank and blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "75 is between ___ and ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-7.png",
+       "source_lesson": {
+        "id": "G2_Number_line_to_100",
+        "title": "Number line to 100",
+        "url": "/lessons/g2-number-line-to-100/",
+        "week": "W10",
+        "problem": "Exit ticket 2",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_NBT_1-standard-post-8",
+       "n": 8,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Find halfway between 500 and 700.",
+       "form_prompt": "Find halfway between 500 and 700. Halfway is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "600",
+       "accept": [
+        "600"
+       ],
+       "paper_answer": "600",
+       "answer_full": "600",
+       "points": 1,
+       "help": "Say: \"Find halfway between 500 and 700.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find halfway between 500 and 700.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Halfway is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-standard-post-8.png",
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "600": "500",
+        "800": "700",
+        "700": "600"
+       }
       }
      ]
     }
@@ -871,7 +934,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W04",
+   "test_week": "W12",
    "lessons": [
     {
      "id": "G2_Represent_numbers_to_100",
@@ -891,7 +954,7 @@
       "2.NBT.A.3",
       "1.NBT.B.2"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Hundreds",
@@ -905,12 +968,12 @@
     {
      "id": "G2_Represent_numbers_to_1000",
      "title": "Represent numbers to 1,000",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "2.NBT.A.1",
       "2.NBT.A.3"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G2_Partition_numbers_to_1000",
@@ -923,15 +986,6 @@
      "tested": true
     },
     {
-     "id": "G2_Flexible_partitioning_of_numbers_to_1000",
-     "title": "Flexible partitioning of numbers to 1,000",
-     "week": "W02",
-     "codes": [
-      "2.NBT.A.3"
-     ],
-     "tested": false
-    },
-    {
      "id": "G2_Read_write_numbers_to_1000",
      "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
      "week": "W02",
@@ -939,6 +993,15 @@
       "2.NBT.A.3"
      ],
      "tested": true
+    },
+    {
+     "id": "G2_Flexible_partitioning_of_numbers_to_1000",
+     "title": "Flexible partitioning of numbers to 1,000",
+     "week": "W03",
+     "codes": [
+      "2.NBT.A.3"
+     ],
+     "tested": false
     },
     {
      "id": "G2_Hundreds_tens_and_ones",
@@ -950,15 +1013,6 @@
      "tested": false
     },
     {
-     "id": "G2_Find_1_10_or_100_more_or_less",
-     "title": "Find 1, 10 or 100 more or less",
-     "week": "W03",
-     "codes": [
-      "2.NBT.B.8"
-     ],
-     "tested": true
-    },
-    {
      "id": "G2_Compare_numbers_to_1000",
      "title": "Compare numbers to 1,000",
      "week": "W03",
@@ -968,27 +1022,39 @@
      "tested": true
     },
     {
-     "id": "G2_Order_numbers_to_1000",
-     "title": "Order numbers to 1,000",
-     "week": "W03",
+     "id": "G2_Number_line_to_100",
+     "title": "Number line to 100",
+     "week": "W10",
      "codes": [
-      "2.NBT.A.4"
+      "2.MD.B.6",
+      "2.NBT.A.1"
      ],
      "tested": true
     },
     {
-     "id": "G2_Count_in_50s",
-     "title": "Count in 50s",
-     "week": "W04",
+     "id": "G2_Number_line_to_1000",
+     "title": "Number line to 1,000",
+     "week": "W10",
      "codes": [
-      "2.NBT.A.2"
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Estimate_on_a_number_line_to_1000",
+     "title": "Estimate on a number line to 1,000",
+     "week": "W10",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
      ],
      "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
@@ -998,33 +1064,45 @@
      },
      {
       "level": "WARN",
+      "where": "G2.NBT.1 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Number_line_to_100 as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G2.NBT.1 Priority post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Partition_numbers_to_1000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.NBT.1 Priority",
-      "rule": "sampled",
-      "msg": "\"Represent numbers to 100\" (G2_Represent_numbers_to_100, W01) has no item: the 8-minute assessment samples the lessons"
+      "where": "G2.NBT.1 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Number_line_to_100 as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Represent numbers to 1,000\" (G2_Represent_numbers_to_1000, W01) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Represent numbers to 100\" (G2_Represent_numbers_to_100, W01) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Flexible partitioning of numbers to 1,000\" (G2_Flexible_partitioning_of_numbers_to_1000, W02) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Partition numbers to 100\" (G2_Partition_numbers_to_100, W01) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Hundreds, tens and ones\" (G2_Hundreds_tens_and_ones, W03) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Flexible partitioning of numbers to 1,000\" (G2_Flexible_partitioning_of_numbers_to_1000, W03) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.NBT.1 Priority",
+      "rule": "sampled",
+      "msg": "\"Hundreds, tens and ones\" (G2_Hundreds_tens_and_ones, W03) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1033,54 +1111,12 @@
      "name": "Pre-assessment",
      "paper": "g2-place-value/priority-pre.pdf",
      "key": "g2-place-value/priority-pre-key.pdf",
-     "pages": 3,
+     "pages": 7,
      "minutes": 8,
      "items": [
       {
        "id": "G2_NBT_1-priority-pre-1",
        "n": 1,
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-       "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 60 + 4 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "64",
-       "accept": [
-        "64"
-       ],
-       "paper_answer": "64",
-       "answer_full": "64",
-       "points": 1,
-       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"60 + 4 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"60 + 4 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "60 + 4 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-pre-1.png",
-       "source_lesson": {
-        "id": "G2_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
-        "url": "/lessons/g2-partition-numbers-to-100/",
-        "week": "W01",
-        "problem": "You Do 5",
-        "helper": "pwb"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "70": "60",
-        "74": "64"
-       }
-      },
-      {
-       "id": "G2_NBT_1-priority-pre-2",
-       "n": 2,
        "ccss": [
         "2.NBT.A.1"
        ],
@@ -1104,7 +1140,7 @@
        "answer_line": "___ balloons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-pre-2.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_Hundreds",
         "title": "Hundreds",
@@ -1117,6 +1153,50 @@
        "numbers_changed": {
         "6": "8",
         "600": "800"
+       }
+      },
+      {
+       "id": "G2_NBT_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "638",
+       "accept": [
+        "638"
+       ],
+       "paper_answer": "638",
+       "answer_full": "638",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g2-represent-numbers-to-1000/",
+        "week": "W02",
+        "problem": "You Do 4",
+        "helper": "part_whole"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "8",
+        "20": "30",
+        "500": "600",
+        "527": "638"
        }
       },
       {
@@ -1147,7 +1227,7 @@
        "answer_line": "518 = ___ + ___ + ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-pre-3.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -1185,7 +1265,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-pre-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Read_write_numbers_to_1000",
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
@@ -1206,47 +1286,6 @@
        "id": "G2_NBT_1-priority-pre-5",
        "n": 5,
        "ccss": [
-        "2.NBT.B.8"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.B.8",
-       "prompt": "Find 1 more than 399.",
-       "form_prompt": "Find 1 more than 399. 1 more than 399 is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "400",
-       "accept": [
-        "400"
-       ],
-       "paper_answer": "400",
-       "answer_full": "400",
-       "points": 1,
-       "help": "Say: \"Find 1 more than 399.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1 more than 399.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1 more than 399 is ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-pre-5.png",
-       "source_lesson": {
-        "id": "G2_Find_1_10_or_100_more_or_less",
-        "title": "Find 1, 10 or 100 more or less",
-        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
-        "week": "W03",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "299": "399",
-        "300": "400"
-       }
-      },
-      {
-       "id": "G2_NBT_1-priority-pre-6",
-       "n": 6,
-       "ccss": [
         "2.NBT.A.4"
        ],
        "review": false,
@@ -1256,9 +1295,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "285 < 672",
+       "answer": "<",
        "accept": [
-        "285 < 672"
+        "<"
        ],
        "paper_answer": "285 < 672",
        "answer_full": "285 < 672",
@@ -1269,7 +1308,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-pre-6.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",
@@ -1285,143 +1324,144 @@
        }
       },
       {
-       "id": "G2_NBT_1-priority-pre-7",
-       "n": 7,
+       "id": "G2_NBT_1-priority-pre-6",
+       "n": 6,
        "ccss": [
-        "2.NBT.A.4"
+        "2.MD.B.6",
+        "2.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "2.NBT.A.4",
-       "prompt": "Order from smallest to greatest.",
-       "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "This line goes from 0 to 50 with 5 intervals. What is each interval worth?",
+       "form_prompt": "This line goes from 0 to 50 with 5 intervals. What is each interval worth? Each interval is worth (a) ___ It counts up in (b) ___ s. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "115; 182; 205",
+       "answer": "10",
        "accept": [
-        "115; 182; 205",
-        "115, 182, 205"
+        "10"
        ],
-       "paper_answer": "115, 182, 205",
-       "answer_full": "115, 182, 205",
+       "paper_answer": "10",
+       "answer_full": "10. The line counts up in 10s: 10, 20, 30, 40",
        "points": 1,
-       "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Read the answer line: \"Each interval is worth blank It counts up in blank s.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"This line goes from 0 to 50 with 5 intervals. What is each interval worth?\" Point to the picture. Read the answer line: \"Each interval is worth blank It counts up in blank s.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": true,
+       "answer_line": "Each interval is worth ___ It counts up in ___ s.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Number_line_to_100",
+        "title": "Number line to 100",
+        "url": "/lessons/g2-number-line-to-100/",
+        "week": "W10",
+        "problem": "Exit ticket 1",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_NBT_1-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Write the number halfway.",
+       "form_prompt": "Write the number halfway.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "250",
+       "accept": [
+        "250"
+       ],
+       "paper_answer": "250",
+       "answer_full": "250",
+       "points": 1,
+       "help": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-pre-7.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-7.png",
        "source_lesson": {
-        "id": "G2_Order_numbers_to_1000",
-        "title": "Order numbers to 1,000",
-        "url": "/lessons/g2-order-numbers-to-1000/",
-        "week": "W03",
-        "problem": "You Do 1",
-        "helper": "chart"
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "week": "W10",
+        "problem": "You Do 4",
+        "helper": "nl"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "125": "115",
-        "152": "182",
-        "215": "205"
+        "300": "200",
+        "350": "250",
+        "400": "300"
        }
       },
       {
        "id": "G2_NBT_1-priority-pre-8",
        "n": 8,
        "ccss": [
-        "2.NBT.A.2"
+        "2.MD.B.6",
+        "2.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "2.NBT.A.2",
-       "prompt": "Each pack has 50 cards. How many cards?",
-       "form_prompt": "Each pack has 50 cards. How many cards? ___ cards",
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Find halfway between 700 and 900.",
+       "form_prompt": "Find halfway between 700 and 900. Halfway is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "100",
+       "answer": "800",
        "accept": [
-        "100"
+        "800"
        ],
-       "paper_answer": "100 cards",
-       "answer_full": "100 cards",
+       "paper_answer": "800",
+       "answer_full": "800",
        "points": 1,
-       "help": "Say: \"Each pack has 50 cards. How many cards?\" Point to the picture. Read the answer line: \"blank cards\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Each pack has 50 cards. How many cards?\" Point to the picture. Read the answer line: \"blank cards\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find halfway between 700 and 900.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find halfway between 700 and 900.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ cards",
+       "answer_line": "Halfway is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-pre-8.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-pre-8.png",
        "source_lesson": {
-        "id": "G2_Count_in_50s",
-        "title": "Count in 50s",
-        "url": "/lessons/g2-count-in-50s/",
-        "week": "W04",
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "week": "W10",
         "problem": "You Do 1",
-        "helper": "packs"
+        "helper": "nl"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "2",
-        "200": "100"
+        "600": "700",
+        "800": "900",
+        "700": "800"
        }
       }
-     ]
+     ],
+     "part1_items": 12,
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g2-place-value/priority-post.pdf",
      "key": "g2-place-value/priority-post-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 8,
      "items": [
       {
        "id": "G2_NBT_1-priority-post-1",
        "n": 1,
-       "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-       "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 80 + 4 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "84",
-       "accept": [
-        "84"
-       ],
-       "paper_answer": "84",
-       "answer_full": "84",
-       "points": 1,
-       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 4 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 4 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "80 + 4 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-post-1.png",
-       "source_lesson": {
-        "id": "G2_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
-        "url": "/lessons/g2-partition-numbers-to-100/",
-        "week": "W01",
-        "problem": "You Do 5",
-        "helper": "pwb"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "70": "80",
-        "74": "84"
-       }
-      },
-      {
-       "id": "G2_NBT_1-priority-post-2",
-       "n": 2,
        "ccss": [
         "2.NBT.A.1"
        ],
@@ -1445,7 +1485,7 @@
        "answer_line": "___ balloons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-post-2.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-1.png",
        "source_lesson": {
         "id": "G2_Hundreds",
         "title": "Hundreds",
@@ -1458,6 +1498,50 @@
        "numbers_changed": {
         "6": "7",
         "600": "700"
+       }
+      },
+      {
+       "id": "G2_NBT_1-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "735",
+       "accept": [
+        "735"
+       ],
+       "paper_answer": "735",
+       "answer_full": "735",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-2.png",
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g2-represent-numbers-to-1000/",
+        "week": "W02",
+        "problem": "You Do 4",
+        "helper": "part_whole"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "5",
+        "20": "30",
+        "500": "700",
+        "527": "735"
        }
       },
       {
@@ -1487,7 +1571,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-post-3.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
@@ -1525,7 +1609,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-post-4.png",
+       "image": null,
        "source_lesson": {
         "id": "G2_Read_write_numbers_to_1000",
         "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
@@ -1546,47 +1630,6 @@
        "id": "G2_NBT_1-priority-post-5",
        "n": 5,
        "ccss": [
-        "2.NBT.B.8"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.B.8",
-       "prompt": "Find 1 more than 199.",
-       "form_prompt": "Find 1 more than 199. 1 more than 199 is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "200",
-       "accept": [
-        "200"
-       ],
-       "paper_answer": "200",
-       "answer_full": "200",
-       "points": 1,
-       "help": "Say: \"Find 1 more than 199.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1 more than 199.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1 more than 199 is ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-post-5.png",
-       "source_lesson": {
-        "id": "G2_Find_1_10_or_100_more_or_less",
-        "title": "Find 1, 10 or 100 more or less",
-        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
-        "week": "W03",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "299": "199",
-        "300": "200"
-       }
-      },
-      {
-       "id": "G2_NBT_1-priority-post-6",
-       "n": 6,
-       "ccss": [
         "2.NBT.A.4"
        ],
        "review": false,
@@ -1596,9 +1639,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "195 < 272",
+       "answer": "<",
        "accept": [
-        "195 < 272"
+        "<"
        ],
        "paper_answer": "195 < 272",
        "answer_full": "195 < 272",
@@ -1609,7 +1652,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-post-6.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-5.png",
        "source_lesson": {
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",
@@ -1625,87 +1668,129 @@
        }
       },
       {
-       "id": "G2_NBT_1-priority-post-7",
-       "n": 7,
+       "id": "G2_NBT_1-priority-post-6",
+       "n": 6,
        "ccss": [
-        "2.NBT.A.4"
+        "2.MD.B.6",
+        "2.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "2.NBT.A.4",
-       "prompt": "Order from smallest to greatest.",
-       "form_prompt": "Order from smallest to greatest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Draw an arrow to estimate where 75 belongs.",
+       "form_prompt": "Draw an arrow to estimate where 75 belongs. 75 is between (a) ___ and (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "135; 142; 315",
+       "answer": "70; 80",
        "accept": [
-        "135; 142; 315",
-        "135, 142, 315"
+        "70; 80",
+        "70, 80"
        ],
-       "paper_answer": "135, 142, 315",
-       "answer_full": "135, 142, 315",
+       "paper_answer": "Halfway between 70 and 80",
+       "answer_full": "Halfway between 70 and 80. It is an estimate because 75 is not on a mark.",
        "points": 1,
-       "help": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Order from smallest to greatest.\" Point to the picture. Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture. Read the answer line: \"75 is between blank and blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an arrow to estimate where 75 belongs.\" Point to the picture. Read the answer line: \"75 is between blank and blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "75 is between ___ and ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-6.png",
+       "source_lesson": {
+        "id": "G2_Number_line_to_100",
+        "title": "Number line to 100",
+        "url": "/lessons/g2-number-line-to-100/",
+        "week": "W10",
+        "problem": "Exit ticket 2",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G2_NBT_1-priority-post-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Write the number halfway.",
+       "form_prompt": "Write the number halfway.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "450",
+       "accept": [
+        "450"
+       ],
+       "paper_answer": "450",
+       "answer_full": "450",
+       "points": 1,
+       "help": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-post-7.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-7.png",
        "source_lesson": {
-        "id": "G2_Order_numbers_to_1000",
-        "title": "Order numbers to 1,000",
-        "url": "/lessons/g2-order-numbers-to-1000/",
-        "week": "W03",
-        "problem": "You Do 1",
-        "helper": "chart"
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "week": "W10",
+        "problem": "You Do 4",
+        "helper": "nl"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "125": "135",
-        "152": "142",
-        "215": "315"
+        "300": "400",
+        "350": "450",
+        "400": "500"
        }
       },
       {
        "id": "G2_NBT_1-priority-post-8",
        "n": 8,
        "ccss": [
-        "2.NBT.A.2"
+        "2.MD.B.6",
+        "2.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "2.NBT.A.2",
-       "prompt": "Each pack has 50 cards. How many cards?",
-       "form_prompt": "Each pack has 50 cards. How many cards? ___ cards",
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Find halfway between 500 and 700.",
+       "form_prompt": "Find halfway between 500 and 700. Halfway is ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "300",
+       "answer": "600",
        "accept": [
-        "300"
+        "600"
        ],
-       "paper_answer": "300 cards",
-       "answer_full": "300 cards",
+       "paper_answer": "600",
+       "answer_full": "600",
        "points": 1,
-       "help": "Say: \"Each pack has 50 cards. How many cards?\" Point to the picture. Read the answer line: \"blank cards\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Each pack has 50 cards. How many cards?\" Point to the picture. Read the answer line: \"blank cards\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find halfway between 500 and 700.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find halfway between 500 and 700.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ cards",
+       "answer_line": "Halfway is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-priority-post-8.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-priority-post-8.png",
        "source_lesson": {
-        "id": "G2_Count_in_50s",
-        "title": "Count in 50s",
-        "url": "/lessons/g2-count-in-50s/",
-        "week": "W04",
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "week": "W10",
         "problem": "You Do 1",
-        "helper": "packs"
+        "helper": "nl"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "6",
-        "200": "300"
+        "600": "500",
+        "800": "700",
+        "700": "600"
        }
       }
      ]
@@ -1715,7 +1800,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W04",
+   "test_week": "W12",
    "lessons": [
     {
      "id": "G2_Represent_numbers_to_100",
@@ -1735,30 +1820,20 @@
       "2.NBT.A.3",
       "1.NBT.B.2"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Hundreds",
      "title": "Hundreds",
-     "week": "W01",
-     "codes": [
-      "2.NBT.A.1"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G2_Represent_numbers_to_1000",
-     "title": "Represent numbers to 1,000",
      "week": "W02",
      "codes": [
-      "2.NBT.A.1",
-      "2.NBT.A.3"
+      "2.NBT.A.1"
      ],
      "tested": true
     },
     {
-     "id": "G2_Partition_numbers_to_1000",
-     "title": "Partition numbers to 1,000",
+     "id": "G2_Represent_numbers_to_1000",
+     "title": "Represent numbers to 1,000",
      "week": "W02",
      "codes": [
       "2.NBT.A.1",
@@ -1776,22 +1851,23 @@
      "tested": true
     },
     {
+     "id": "G2_Partition_numbers_to_1000",
+     "title": "Partition numbers to 1,000",
+     "week": "W03",
+     "codes": [
+      "2.NBT.A.1",
+      "2.NBT.A.3"
+     ],
+     "tested": true
+    },
+    {
      "id": "G2_Hundreds_tens_and_ones",
      "title": "Hundreds, tens and ones",
      "week": "W03",
      "codes": [
       "2.NBT.A.1"
      ],
-     "tested": true
-    },
-    {
-     "id": "G2_Find_1_10_or_100_more_or_less",
-     "title": "Find 1, 10 or 100 more or less",
-     "week": "W03",
-     "codes": [
-      "2.NBT.B.8"
-     ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Compare_numbers_to_1000",
@@ -1801,53 +1877,67 @@
       "2.NBT.A.4"
      ],
      "tested": true
+    },
+    {
+     "id": "G2_Number_line_to_1000",
+     "title": "Number line to 1,000",
+     "week": "W09",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G2_Estimate_on_a_number_line_to_1000",
+     "title": "Estimate on a number line to 1,000",
+     "week": "W10",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "findings": [
      {
       "level": "WARN",
       "where": "G2.NBT.1 Essential pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Represent_numbers_to_100 as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Represent_numbers_to_100 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.NBT.1 Essential pre 4",
+      "where": "G2.NBT.1 Essential pre 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G2_Partition_numbers_to_1000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.NBT.1 Essential pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Hundreds_tens_and_ones as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G2.NBT.1 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Represent_numbers_to_100 as the lesson has it"
+      "msg": "no number to change: You Do 5 of G2_Represent_numbers_to_100 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.NBT.1 Essential post 4",
+      "where": "G2.NBT.1 Essential post 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Partition_numbers_to_1000 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.NBT.1 Essential post 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Hundreds_tens_and_ones as the lesson has it"
+      "where": "G2.NBT.1 Essential",
+      "rule": "sampled",
+      "msg": "\"Partition numbers to 100\" (G2_Partition_numbers_to_100, W01) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G2.NBT.1 Essential",
       "rule": "sampled",
-      "msg": "\"Hundreds\" (G2_Hundreds, W01) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Hundreds, tens and ones\" (G2_Hundreds_tens_and_ones, W03) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1856,7 +1946,7 @@
      "name": "Pre-assessment",
      "paper": "g2-place-value/essential-pre.pdf",
      "key": "g2-place-value/essential-pre-key.pdf",
-     "pages": 3,
+     "pages": 7,
      "minutes": 8,
      "items": [
       {
@@ -1867,33 +1957,32 @@
        ],
        "review": false,
        "ccss_label": "2.NBT.A.1",
-       "prompt": "Draw 52 with lines and dots.",
-       "form_prompt": "Draw 52 with lines and dots. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Count the tens and ones.",
+       "form_prompt": "Count the tens and ones. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "5 lines, 2 dots. 5; 2",
+       "answer": "56",
        "accept": [
-        "5 lines, 2 dots. 5; 2",
-        "5 lines, 2 dots. 5, 2"
+        "56"
        ],
-       "paper_answer": "5 lines, 2 dots",
-       "answer_full": "5 lines, 2 dots. 5 tens and 2 ones.",
+       "paper_answer": "56",
+       "answer_full": "56",
        "points": 1,
-       "help": "Say: \"Draw 52 with lines and dots.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw 52 with lines and dots.\" Point to the picture. Read the answer line: \"blank tens and blank ones\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the tens and ones.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the tens and ones.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ tens and ___ ones",
-       "scoring": "teacher",
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-pre-1.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_Represent_numbers_to_100",
         "title": "Represent numbers to 100",
         "url": "/lessons/g2-represent-numbers-to-100/",
         "week": "W01",
-        "problem": "Exit ticket 1",
-        "helper": "drawbox"
+        "problem": "You Do 1",
+        "helper": "tens_rods"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1902,42 +1991,41 @@
        "id": "G2_NBT_1-essential-pre-2",
        "n": 2,
        "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
+        "2.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-       "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 60 + 4 = ___",
+       "ccss_label": "2.NBT.A.1",
+       "prompt": "There are 100 balloons in each bag. How many balloons?",
+       "form_prompt": "There are 100 balloons in each bag. How many balloons? ___ balloons",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "64",
+       "answer": "800",
        "accept": [
-        "64"
+        "800"
        ],
-       "paper_answer": "64",
-       "answer_full": "64",
+       "paper_answer": "800 balloons",
+       "answer_full": "800 balloons",
        "points": 1,
-       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"60 + 4 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"60 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Read the answer line: \"blank balloons\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Read the answer line: \"blank balloons\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "60 + 4 = ___",
+       "answer_line": "___ balloons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-pre-2.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-2.png",
        "source_lesson": {
-        "id": "G2_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
-        "url": "/lessons/g2-partition-numbers-to-100/",
-        "week": "W01",
-        "problem": "You Do 5",
-        "helper": "pwb"
+        "id": "G2_Hundreds",
+        "title": "Hundreds",
+        "url": "/lessons/g2-hundreds/",
+        "week": "W02",
+        "problem": "You Do 1",
+        "helper": "bags"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "70": "60",
-        "74": "64"
+        "6": "8",
+        "600": "800"
        }
       },
       {
@@ -1967,7 +2055,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-pre-3.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -1987,6 +2075,49 @@
       {
        "id": "G2_NBT_1-essential-pre-4",
        "n": 4,
+       "ccss": [
+        "2.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.3",
+       "prompt": "Write the numeral for 10 + 8 + 700.",
+       "form_prompt": "Write the numeral for 10 + 8 + 700.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "718",
+       "accept": [
+        "718"
+       ],
+       "paper_answer": "718",
+       "answer_full": "718",
+       "points": 1,
+       "help": "Say: \"Write the numeral for 10 + 8 + 700.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the numeral for 10 + 8 + 700.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Read_write_numbers_to_1000",
+        "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+        "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
+        "week": "W02",
+        "problem": "You Do 7",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "8",
+        "40": "10",
+        "900": "700",
+        "947": "718"
+       }
+      },
+      {
+       "id": "G2_NBT_1-essential-pre-5",
+       "n": 5,
        "ccss": [
         "2.NBT.A.1",
         "2.NBT.A.3"
@@ -2012,12 +2143,12 @@
        "answer_line": "518 = ___ + ___ + ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-pre-4.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
         "url": "/lessons/g2-partition-numbers-to-1000/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "base10_hto"
        },
@@ -2025,131 +2156,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_NBT_1-essential-pre-5",
-       "n": 5,
-       "ccss": [
-        "2.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.3",
-       "prompt": "Write the numeral for 10 + 8 + 700.",
-       "form_prompt": "Write the numeral for 10 + 8 + 700.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "718",
-       "accept": [
-        "718"
-       ],
-       "paper_answer": "718",
-       "answer_full": "718",
-       "points": 1,
-       "help": "Say: \"Write the numeral for 10 + 8 + 700.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the numeral for 10 + 8 + 700.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-pre-5.png",
-       "source_lesson": {
-        "id": "G2_Read_write_numbers_to_1000",
-        "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
-        "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
-        "week": "W02",
-        "problem": "You Do 7",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "8",
-        "40": "10",
-        "900": "700",
-        "947": "718"
-       }
-      },
-      {
        "id": "G2_NBT_1-essential-pre-6",
        "n": 6,
-       "ccss": [
-        "2.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.1",
-       "prompt": "Complete.",
-       "form_prompt": "Complete. (a) ___ hundreds (b) ___ tens (c) ___ ones The number is (d) ___ . Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 2; 8; 528",
-       "accept": [
-        "5; 2; 8; 528",
-        "5, 2, 8, 528"
-       ],
-       "paper_answer": "5 hundreds 2 tens 8 ones",
-       "answer_full": "5 hundreds 2 tens 8 ones. The number is 528",
-       "points": 1,
-       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"blank hundreds blank tens blank ones The number is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"blank hundreds blank tens blank ones The number is blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ hundreds ___ tens ___ ones The number is ___ .",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-pre-6.png",
-       "source_lesson": {
-        "id": "G2_Hundreds_tens_and_ones",
-        "title": "Hundreds, tens and ones",
-        "url": "/lessons/g2-hundreds-tens-and-ones/",
-        "week": "W03",
-        "problem": "Exit ticket 1",
-        "helper": "pv3"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_NBT_1-essential-pre-7",
-       "n": 7,
-       "ccss": [
-        "2.NBT.B.8"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.B.8",
-       "prompt": "Find 1 more than 399.",
-       "form_prompt": "Find 1 more than 399. 1 more than 399 is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "400",
-       "accept": [
-        "400"
-       ],
-       "paper_answer": "400",
-       "answer_full": "400",
-       "points": 1,
-       "help": "Say: \"Find 1 more than 399.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1 more than 399.\" Read the answer line: \"1 more than 399 is blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1 more than 399 is ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-pre-7.png",
-       "source_lesson": {
-        "id": "G2_Find_1_10_or_100_more_or_less",
-        "title": "Find 1, 10 or 100 more or less",
-        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
-        "week": "W03",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "299": "399",
-        "300": "400"
-       }
-      },
-      {
-       "id": "G2_NBT_1-essential-pre-8",
-       "n": 8,
        "ccss": [
         "2.NBT.A.4"
        ],
@@ -2160,9 +2168,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "285 < 672",
+       "answer": "<",
        "accept": [
-        "285 < 672"
+        "<"
        ],
        "paper_answer": "285 < 672",
        "answer_full": "285 < 672",
@@ -2173,7 +2181,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-pre-8.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",
@@ -2187,8 +2195,96 @@
         "295": "285",
         "372": "672"
        }
+      },
+      {
+       "id": "G2_NBT_1-essential-pre-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Write the number halfway.",
+       "form_prompt": "Write the number halfway.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "250",
+       "accept": [
+        "250"
+       ],
+       "paper_answer": "250",
+       "answer_full": "250",
+       "points": 1,
+       "help": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-7.png",
+       "source_lesson": {
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "week": "W09",
+        "problem": "You Do 4",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "300": "200",
+        "350": "250",
+        "400": "300"
+       }
+      },
+      {
+       "id": "G2_NBT_1-essential-pre-8",
+       "n": 8,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Find halfway between 700 and 900.",
+       "form_prompt": "Find halfway between 700 and 900. Halfway is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "800",
+       "accept": [
+        "800"
+       ],
+       "paper_answer": "800",
+       "answer_full": "800",
+       "points": 1,
+       "help": "Say: \"Find halfway between 700 and 900.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find halfway between 700 and 900.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Halfway is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-pre-8.png",
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "600": "700",
+        "800": "900",
+        "700": "800"
+       }
       }
-     ]
+     ],
+     "part1_items": 12,
+     "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
      "name": "Post-assessment",
@@ -2205,31 +2301,32 @@
        ],
        "review": false,
        "ccss_label": "2.NBT.A.1",
-       "prompt": "Count the tens and ones.",
-       "form_prompt": "Count the tens and ones. The number is ___ .",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Exchange 1 ten for 10 ones. Complete.",
+       "form_prompt": "Exchange 1 ten for 10 ones. Complete. 47 = 4 tens and (a) ___ ones 47 = 3 tens and (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "56",
+       "answer": "7; 17",
        "accept": [
-        "56"
+        "7; 17",
+        "7, 17"
        ],
-       "paper_answer": "56",
-       "answer_full": "56",
+       "paper_answer": "17",
+       "answer_full": "7; 17",
        "points": 1,
-       "help": "Say: \"Count the tens and ones.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the tens and ones.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Exchange 1 ten for 10 ones. Complete.\" Point to the picture. Read the answer line: \"47 = 4 tens and blank ones 47 = 3 tens and blank ones\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Exchange 1 ten for 10 ones. Complete.\" Point to the picture. Read the answer line: \"47 = 4 tens and blank ones 47 = 3 tens and blank ones\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The number is ___ .",
+       "answer_line": "47 = 4 tens and ___ ones 47 = 3 tens and ___ ones",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-post-1.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-1.png",
        "source_lesson": {
         "id": "G2_Represent_numbers_to_100",
         "title": "Represent numbers to 100",
         "url": "/lessons/g2-represent-numbers-to-100/",
         "week": "W01",
-        "problem": "You Do 1",
+        "problem": "You Do 5",
         "helper": "tens_rods"
        },
        "how": "as in the lesson, no number to change",
@@ -2239,42 +2336,41 @@
        "id": "G2_NBT_1-essential-post-2",
        "n": 2,
        "ccss": [
-        "2.NBT.A.1",
-        "2.NBT.A.3"
+        "2.NBT.A.1"
        ],
        "review": false,
-       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
-       "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 80 + 4 = ___",
+       "ccss_label": "2.NBT.A.1",
+       "prompt": "There are 100 balloons in each bag. How many balloons?",
+       "form_prompt": "There are 100 balloons in each bag. How many balloons? ___ balloons",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "84",
+       "answer": "700",
        "accept": [
-        "84"
+        "700"
        ],
-       "paper_answer": "84",
-       "answer_full": "84",
+       "paper_answer": "700 balloons",
+       "answer_full": "700 balloons",
        "points": 1,
-       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 4 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"80 + 4 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Read the answer line: \"blank balloons\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"There are 100 balloons in each bag. How many balloons?\" Point to the picture. Read the answer line: \"blank balloons\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "80 + 4 = ___",
+       "answer_line": "___ balloons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-post-2.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-2.png",
        "source_lesson": {
-        "id": "G2_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
-        "url": "/lessons/g2-partition-numbers-to-100/",
-        "week": "W01",
-        "problem": "You Do 5",
-        "helper": "pwb"
+        "id": "G2_Hundreds",
+        "title": "Hundreds",
+        "url": "/lessons/g2-hundreds/",
+        "week": "W02",
+        "problem": "You Do 1",
+        "helper": "bags"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "70": "80",
-        "74": "84"
+        "6": "7",
+        "600": "700"
        }
       },
       {
@@ -2304,7 +2400,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-post-3.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Represent_numbers_to_1000",
         "title": "Represent numbers to 1,000",
@@ -2324,6 +2420,49 @@
       {
        "id": "G2_NBT_1-essential-post-4",
        "n": 4,
+       "ccss": [
+        "2.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.3",
+       "prompt": "Write the numeral for 20 + 8 + 600.",
+       "form_prompt": "Write the numeral for 20 + 8 + 600.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "628",
+       "accept": [
+        "628"
+       ],
+       "paper_answer": "628",
+       "answer_full": "628",
+       "points": 1,
+       "help": "Say: \"Write the numeral for 20 + 8 + 600.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the numeral for 20 + 8 + 600.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Read_write_numbers_to_1000",
+        "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+        "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
+        "week": "W02",
+        "problem": "You Do 7",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "8",
+        "40": "20",
+        "900": "600",
+        "947": "628"
+       }
+      },
+      {
+       "id": "G2_NBT_1-essential-post-5",
+       "n": 5,
        "ccss": [
         "2.NBT.A.1",
         "2.NBT.A.3"
@@ -2348,12 +2487,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-post-4.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-5.png",
        "source_lesson": {
         "id": "G2_Partition_numbers_to_1000",
         "title": "Partition numbers to 1,000",
         "url": "/lessons/g2-partition-numbers-to-1000/",
-        "week": "W02",
+        "week": "W03",
         "problem": "You Do 1",
         "helper": "pw"
        },
@@ -2361,130 +2500,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_NBT_1-essential-post-5",
-       "n": 5,
-       "ccss": [
-        "2.NBT.A.3"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.3",
-       "prompt": "Write the numeral for 20 + 8 + 600.",
-       "form_prompt": "Write the numeral for 20 + 8 + 600.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "628",
-       "accept": [
-        "628"
-       ],
-       "paper_answer": "628",
-       "answer_full": "628",
-       "points": 1,
-       "help": "Say: \"Write the numeral for 20 + 8 + 600.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the numeral for 20 + 8 + 600.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-post-5.png",
-       "source_lesson": {
-        "id": "G2_Read_write_numbers_to_1000",
-        "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
-        "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
-        "week": "W02",
-        "problem": "You Do 7",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "8",
-        "40": "20",
-        "900": "600",
-        "947": "628"
-       }
-      },
-      {
        "id": "G2_NBT_1-essential-post-6",
        "n": 6,
-       "ccss": [
-        "2.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.A.1",
-       "prompt": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.",
-       "form_prompt": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No. Yes No The number is ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "326",
-       "accept": [
-        "326"
-       ],
-       "paper_answer": "No",
-       "answer_full": "No. The number is 326",
-       "points": 1,
-       "help": "Say: \"Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No The number is blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No The number is blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Yes No The number is ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-post-6.png",
-       "source_lesson": {
-        "id": "G2_Hundreds_tens_and_ones",
-        "title": "Hundreds, tens and ones",
-        "url": "/lessons/g2-hundreds-tens-and-ones/",
-        "week": "W03",
-        "problem": "Exit ticket 2",
-        "helper": "speech"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_NBT_1-essential-post-7",
-       "n": 7,
-       "ccss": [
-        "2.NBT.B.8"
-       ],
-       "review": false,
-       "ccss_label": "2.NBT.B.8",
-       "prompt": "Find 1 more than 199.",
-       "form_prompt": "Find 1 more than 199. 1 more than 199 is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "200",
-       "accept": [
-        "200"
-       ],
-       "paper_answer": "200",
-       "answer_full": "200",
-       "points": 1,
-       "help": "Say: \"Find 1 more than 199.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1 more than 199.\" Read the answer line: \"1 more than 199 is blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1 more than 199 is ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-post-7.png",
-       "source_lesson": {
-        "id": "G2_Find_1_10_or_100_more_or_less",
-        "title": "Find 1, 10 or 100 more or less",
-        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
-        "week": "W03",
-        "problem": "You Do 4",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "299": "199",
-        "300": "200"
-       }
-      },
-      {
-       "id": "G2_NBT_1-essential-post-8",
-       "n": 8,
        "ccss": [
         "2.NBT.A.4"
        ],
@@ -2495,9 +2512,9 @@
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "195 < 272",
+       "answer": "<",
        "accept": [
-        "195 < 272"
+        "<"
        ],
        "paper_answer": "195 < 272",
        "answer_full": "195 < 272",
@@ -2508,7 +2525,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-place-value/paper/G2_NBT_1-essential-post-8.png",
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-6.png",
        "source_lesson": {
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",
@@ -2522,10 +2539,780 @@
         "295": "195",
         "372": "272"
        }
+      },
+      {
+       "id": "G2_NBT_1-essential-post-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Write the number halfway.",
+       "form_prompt": "Write the number halfway.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "450",
+       "accept": [
+        "450"
+       ],
+       "paper_answer": "450",
+       "answer_full": "450",
+       "points": 1,
+       "help": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-7.png",
+       "source_lesson": {
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "week": "W09",
+        "problem": "You Do 4",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "300": "400",
+        "350": "450",
+        "400": "500"
+       }
+      },
+      {
+       "id": "G2_NBT_1-essential-post-8",
+       "n": 8,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Find halfway between 500 and 700.",
+       "form_prompt": "Find halfway between 500 and 700. Halfway is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "600",
+       "accept": [
+        "600"
+       ],
+       "paper_answer": "600",
+       "answer_full": "600",
+       "points": 1,
+       "help": "Say: \"Find halfway between 500 and 700.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find halfway between 500 and 700.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Halfway is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-essential-post-8.png",
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "600": "500",
+        "800": "700",
+        "700": "600"
+       }
       }
      ]
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "PK",
+   "K",
+   "G1"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (PK4) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below PK4; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": false,
+  "notes": [],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G2_Hundreds",
+    "key_title": "Hundreds",
+    "key_slug": "g2-hundreds",
+    "ccss": [
+     "2.NBT.A.1"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-build-numbers-beyond-10-10-13",
+      "lesson": "PK_Build_numbers_beyond_10_10_13",
+      "title": "Build numbers beyond 10 (10 -13)"
+     },
+     "K": {
+      "slug": "k-understand-10",
+      "lesson": "K_Understand_10",
+      "title": "Understand 10"
+     },
+     "G1": {
+      "slug": "g1-count-objects-to-100-by-making-10s",
+      "lesson": "G1_Count_objects_to_100_by_making_10s",
+      "title": "Count objects to 100 by making 10s"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G2_Read_write_numbers_to_1000",
+    "key_title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+    "key_slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+    "ccss": [
+     "2.NBT.A.3"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-represent-9-and-10",
+      "lesson": "PK_Represent_9_and_10",
+      "title": "Represent 9 and 10"
+     },
+     "K": {
+      "slug": "k-recognise-numbers-as-words",
+      "lesson": "K_Recognise_numbers_as_words",
+      "title": "Recognize numbers as words"
+     },
+     "G1": {
+      "slug": "g1-write-numbers-to-100-in-words",
+      "lesson": "G1_Write_numbers_to_100_in_words",
+      "title": "Write numbers to 100 in words"
+     }
+    }
+   },
+   {
+    "n": 3,
+    "key_lesson": "G2_Compare_numbers_to_1000",
+    "key_title": "Compare numbers to 1,000",
+    "key_slug": "g2-compare-numbers-to-1000",
+    "ccss": [
+     "2.NBT.A.4"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-compare-numbers-to-10",
+      "lesson": "PK_Compare_numbers_to_10",
+      "title": "Compare numbers to 10"
+     },
+     "K": {
+      "slug": "k-compare-numbers-to-20",
+      "lesson": "K_Compare_numbers_to_20",
+      "title": "Compare numbers to 20"
+     },
+     "G1": {
+      "slug": "g1-compare-numbers",
+      "lesson": "G1_Compare_numbers",
+      "title": "Compare numbers"
+     }
+    }
+   },
+   {
+    "n": 4,
+    "key_lesson": "G2_Number_line_to_1000",
+    "key_title": "Number line to 1,000",
+    "key_slug": "g2-number-line-to-1000",
+    "ccss": [
+     "2.MD.B.6",
+     "2.NBT.A.1"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-continue-patterns-beyond-10-14-20",
+      "lesson": "PK_Continue_patterns_beyond_10_14_20",
+      "title": "Continue patterns beyond 10 (14-20)"
+     },
+     "K": {
+      "slug": "k-the-number-line-to-20",
+      "lesson": "K_The_number_line_to_20",
+      "title": "The number line to 20"
+     },
+     "G1": {
+      "slug": "g1-10s-and-1s-on-the-number-line-to-100",
+      "lesson": "G1_10s_and_1s_on_the_number_line_to_100",
+      "title": "10s and 1s on the number line to 100"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 6,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G2.NBT.1 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of PK_Build_numbers_beyond_10_10_13 as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.NBT.1 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Represent_9_and_10 as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.NBT.1 Part 1 4",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of PK_Continue_patterns_beyond_10_14_20 as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.NBT.1 Part 1 6",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 4 of K_Recognise_numbers_as_words as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.NBT.1 Part 1 7",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of K_Compare_numbers_to_20 as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.NBT.1 Part 1 8",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of K_The_number_line_to_20 as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G2_NBT_1-part1-PK-1",
+    "n": 1,
+    "ccss": [
+     "K.CC.B.5",
+     "K.NBT.A.1"
+    ],
+    "review": false,
+    "ccss_label": "K.CC.B.5 · K.NBT.A.1",
+    "prompt": "Count the pom-poms. Circle the number.",
+    "form_prompt": "Count the pom-poms. Circle the number.",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "11",
+    "accept": [
+     "11"
+    ],
+    "paper_answer": "11",
+    "answer_full": "11 (10 and 1)",
+    "points": 1,
+    "help": "Say: \"Count the pom-poms. Circle the number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count the pom-poms. Circle the number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-part1-PK-1.png",
+    "source_lesson": {
+     "id": "PK_Build_numbers_beyond_10_10_13",
+     "title": "Build numbers beyond 10 (10 -13)",
+     "url": "/lessons/pk-build-numbers-beyond-10-10-13/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "stack"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 1,
+    "rung": "pk-build-numbers-beyond-10-10-13"
+   },
+   {
+    "id": "G2_NBT_1-part1-PK-2",
+    "n": 2,
+    "ccss": [
+     "K.CC.A.3",
+     "K.CC.B.5"
+    ],
+    "review": false,
+    "ccss_label": "K.CC.A.3 · K.CC.B.5",
+    "prompt": "Draw 9 counters on the ten frame.",
+    "form_prompt": "Draw 9 counters on the ten frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "9 counters: the top row full",
+    "answer_full": "9 counters: the top row full (5) and 4 below; 1 box is empty. Then with real counters: fill it (10), take 1 off (9)",
+    "points": 1,
+    "help": "Say: \"Draw 9 counters on the ten frame.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Draw 9 counters on the ten frame.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-part1-PK-2.png",
+    "source_lesson": {
+     "id": "PK_Represent_9_and_10",
+     "title": "Represent 9 and 10",
+     "url": "/lessons/pk-represent-9-and-10/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "tenframe"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 2,
+    "rung": "pk-represent-9-and-10"
+   },
+   {
+    "id": "G2_NBT_1-part1-PK-3",
+    "n": 3,
+    "ccss": [
+     "K.CC.C.6",
+     "K.CC.C.7"
+    ],
+    "review": false,
+    "ccss_label": "K.CC.C.6 · K.CC.C.7",
+    "prompt": "Circle the group with more.",
+    "form_prompt": "Circle the group with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "the balls",
+    "answer_full": "the balls (top row): 7 is more than 4",
+    "points": 1,
+    "help": "Say: \"Circle the group with more.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-part1-PK-3.png",
+    "source_lesson": {
+     "id": "PK_Compare_numbers_to_10",
+     "title": "Compare numbers to 10",
+     "url": "/lessons/pk-compare-numbers-to-10/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "_w"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "6": "4",
+     "9": "7"
+    },
+    "grade": "PK",
+    "skill": 3,
+    "rung": "pk-compare-numbers-to-10"
+   },
+   {
+    "id": "G2_NBT_1-part1-PK-4",
+    "n": 4,
+    "ccss": [
+     "K.CC.A.2",
+     "K.CC.B.4"
+    ],
+    "review": false,
+    "ccss_label": "K.CC.A.2 · K.CC.B.4",
+    "prompt": "Find the missing tower. Circle its number.",
+    "form_prompt": "Find the missing tower. Circle its number.",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "14",
+    "accept": [
+     "14"
+    ],
+    "paper_answer": "14",
+    "answer_full": "14",
+    "points": 1,
+    "help": "Say: \"Find the missing tower. Circle its number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find the missing tower. Circle its number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-part1-PK-4.png",
+    "source_lesson": {
+     "id": "PK_Continue_patterns_beyond_10_14_20",
+     "title": "Continue patterns beyond 10 (14-20)",
+     "url": "/lessons/pk-continue-patterns-beyond-10-14-20/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "stack"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 4,
+    "rung": "pk-continue-patterns-beyond-10-14-20"
+   },
+   {
+    "id": "G2_NBT_1-part1-K-1",
+    "n": 5,
+    "ccss": [
+     "K.NBT.A.1"
+    ],
+    "review": false,
+    "ccss_label": "K.NBT.A.1",
+    "prompt": "Does the ten frame show 10? Circle yes or no.",
+    "form_prompt": "Does the ten frame show 10? Circle yes or no.",
+    "form": "as on paper",
+    "kind": "choice",
+    "choices": [
+     "yes",
+     "no"
+    ],
+    "answer": "yes",
+    "accept": [
+     "yes"
+    ],
+    "paper_answer": "yes",
+    "answer_full": "yes. 4 and 6 fill it.",
+    "points": 1,
+    "help": "Say: \"Does the ten frame show 10? Circle yes or no.\" Point to the picture. Read the choices: \"yes\", \"no\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Does the ten frame show 10? Circle yes or no.\" Point to the picture. Read the choices: \"yes\", \"no\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "yes no",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-part1-K-1.png",
+    "source_lesson": {
+     "id": "K_Understand_10",
+     "title": "Understand 10",
+     "url": "/lessons/k-understand-10/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "tf1"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "2": "4",
+     "8": "6"
+    },
+    "grade": "K",
+    "skill": 1,
+    "rung": "k-understand-10"
+   },
+   {
+    "id": "G2_NBT_1-part1-K-2",
+    "n": 6,
+    "ccss": [
+     "K.CC.A.3"
+    ],
+    "review": false,
+    "ccss_label": "K.CC.A.3",
+    "prompt": "Draw two counters.",
+    "form_prompt": "Draw two counters. How many do you draw? Type the number.",
+    "form": "rephrased",
+    "kind": "number",
+    "choices": [],
+    "answer": "2",
+    "accept": [
+     "2"
+    ],
+    "paper_answer": "2 counters",
+    "answer_full": "2 counters",
+    "points": 1,
+    "help": "Say: \"Draw two counters.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Draw two counters.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-part1-K-2.png",
+    "source_lesson": {
+     "id": "K_Recognise_numbers_as_words",
+     "title": "Recognize numbers as words",
+     "url": "/lessons/k-recognise-numbers-as-words/",
+     "week": "W00",
+     "problem": "You Do 4",
+     "helper": "EMPTY"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 2,
+    "rung": "k-recognise-numbers-as-words"
+   },
+   {
+    "id": "G2_NBT_1-part1-K-3",
+    "n": 7,
+    "ccss": [
+     "K.CC.C.7"
+    ],
+    "review": false,
+    "ccss_label": "K.CC.C.7",
+    "prompt": "Who made the greater number? Circle the name.",
+    "form_prompt": "Who made the greater number? Circle the name.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "Ali 11, Noor 18",
+    "accept": [
+     "Ali 11, Noor 18",
+     "ali 11, noor 18"
+    ],
+    "paper_answer": "Ali 11, Noor 18",
+    "answer_full": "Ali 11, Noor 18. Noor made the greater number.",
+    "points": 1,
+    "help": "Say: \"Who made the greater number? Circle the name.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Who made the greater number? Circle the name.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Ali Noor",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-part1-K-3.png",
+    "source_lesson": {
+     "id": "K_Compare_numbers_to_20",
+     "title": "Compare numbers to 20",
+     "url": "/lessons/k-compare-numbers-to-20/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "nc"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 3,
+    "rung": "k-compare-numbers-to-20"
+   },
+   {
+    "id": "G2_NBT_1-part1-K-4",
+    "n": 8,
+    "ccss": [
+     "K.CC.A.3"
+    ],
+    "review": false,
+    "ccss_label": "K.CC.A.3",
+    "prompt": "Complete the number line.",
+    "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "9, 10, 12",
+    "answer_full": "9, 10, 12",
+    "points": 1,
+    "help": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-part1-K-4.png",
+    "source_lesson": {
+     "id": "K_The_number_line_to_20",
+     "title": "The number line to 20",
+     "url": "/lessons/k-the-number-line-to-20/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "nl"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 4,
+    "rung": "k-the-number-line-to-20"
+   },
+   {
+    "id": "G2_NBT_1-part1-G1-1",
+    "n": 9,
+    "ccss": [
+     "1.NBT.A.1",
+     "1.NBT.B.2"
+    ],
+    "review": false,
+    "ccss_label": "1.NBT.A.1 · 1.NBT.B.2",
+    "prompt": "Count the cubes. Write how many.",
+    "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "76",
+    "accept": [
+     "76"
+    ],
+    "paper_answer": "76",
+    "answer_full": "76",
+    "points": 1,
+    "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "There are ___ cubes.",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-part1-G1-1.png",
+    "source_lesson": {
+     "id": "G1_Count_objects_to_100_by_making_10s",
+     "title": "Count objects to 100 by making 10s",
+     "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "cube_rows"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "46": "76"
+    },
+    "grade": "G1",
+    "skill": 1,
+    "rung": "g1-count-objects-to-100-by-making-10s"
+   },
+   {
+    "id": "G2_NBT_1-part1-G1-2",
+    "n": 10,
+    "ccss": [
+     "1.NBT.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.NBT.A.1",
+    "prompt": "Count the cubes. Write how many.",
+    "form_prompt": "Count the cubes. Write how many. ___ cubes",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "26",
+    "accept": [
+     "26"
+    ],
+    "paper_answer": "26 cubes",
+    "answer_full": "26 cubes",
+    "points": 1,
+    "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"blank cubes\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"blank cubes\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ cubes",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-part1-G1-2.png",
+    "source_lesson": {
+     "id": "G1_Write_numbers_to_100_in_words",
+     "title": "Write numbers to 100 in words",
+     "url": "/lessons/g1-write-numbers-to-100-in-words/",
+     "week": "W00",
+     "problem": "You Do 5",
+     "helper": "cubes"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "36": "26"
+    },
+    "grade": "G1",
+    "skill": 2,
+    "rung": "g1-write-numbers-to-100-in-words"
+   },
+   {
+    "id": "G2_NBT_1-part1-G1-3",
+    "n": 11,
+    "ccss": [
+     "1.NBT.B.3"
+    ],
+    "review": false,
+    "ccss_label": "1.NBT.B.3",
+    "prompt": "Write <, > or =.",
+    "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "83 > 49",
+    "answer_full": "83 > 49 · 52 < 59",
+    "points": 1,
+    "help": "Say: \"Write <, > or =.\" Read the answer line: \"83 blank 49 52 blank 59\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"83 blank 49 52 blank 59\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "83 ___ 49 52 ___ 59",
+    "scoring": "teacher",
+    "picture": false,
+    "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-part1-G1-3.png",
+    "source_lesson": {
+     "id": "G1_Compare_numbers",
+     "title": "Compare numbers",
+     "url": "/lessons/g1-compare-numbers/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": ""
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "39": "49",
+     "62": "52",
+     "69": "59",
+     "93": "83"
+    },
+    "grade": "G1",
+    "skill": 3,
+    "rung": "g1-compare-numbers"
+   },
+   {
+    "id": "G2_NBT_1-part1-G1-4",
+    "n": 12,
+    "ccss": [
+     "1.NBT.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.NBT.A.1",
+    "prompt": "Write the number the arrow points to.",
+    "form_prompt": "Write the number the arrow points to. The arrow is on ___ .",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "63",
+    "accept": [
+     "63"
+    ],
+    "paper_answer": "63",
+    "answer_full": "63",
+    "points": 1,
+    "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
+    "model_boxes": true,
+    "answer_line": "The arrow is on ___ .",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-place-value/img/G2_NBT_1-part1-G1-4.png",
+    "source_lesson": {
+     "id": "G1_10s_and_1s_on_the_number_line_to_100",
+     "title": "10s and 1s on the number line to 100",
+     "url": "/lessons/g1-10s-and-1s-on-the-number-line-to-100/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "nl"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "50": "60",
+     "53": "63",
+     "60": "70"
+    },
+    "grade": "G1",
+    "skill": 4,
+    "rung": "g1-10s-and-1s-on-the-number-line-to-100"
+   }
+  ]
  }
 }

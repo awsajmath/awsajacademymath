@@ -1,0 +1,890 @@
+{
+ "strand": "Statistics and Data",
+ "skills": [
+  {
+   "id": "collect",
+   "name": "Sort, tally and record",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sort-objects-to-a-type",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-make-tally-charts",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-collect-and-represent-data",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-build-a-line-plot-from-inch-measurements",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "tables",
+   "name": "Read tables",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sort-objects-to-a-type",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-tables",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-two-way-tables",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-comparison-sum-and-difference",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-read-and-interpret-tables",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-two-way-tables",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-read-and-interpret-timetables",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "pict",
+   "name": "Read picture graphs",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-compare-numbers-to-10",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-interpret-pictograms-1-1",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-interpret-pictograms-2-5-and-10",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-interpret-pictograms",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-interpret-charts",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "bar",
+   "name": "Read bar graphs",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-compare-numbers-to-10",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-block-diagrams",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-interpret-bar-charts",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-interpret-charts",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-comparison-sum-and-difference",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-two-way-tables",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-dual-bar-charts",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "draw",
+   "name": "Draw graphs",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sort-objects-to-a-type",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-draw-pictograms-1-1",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-block-diagrams",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-draw-pictograms-2-5-and-10",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-draw-pictograms",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-draw-bar-charts",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "GAP:gap-g3-draw-scaled-graphs",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-draw-line-graphs",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-draw-line-graphs",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-line-graphs",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "line",
+   "name": "Read line graphs",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-compare-numbers-to-10",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-block-diagrams",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-interpret-bar-charts",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-interpret-line-graphs",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-read-and-interpret-line-graphs",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-line-graphs",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "summary",
+   "name": "Mean and pie charts",
+   "ladder": [
+    {
+     "grade": "G2",
+     "slug": "g2-sharing-and-grouping",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-comparison-sum-and-difference",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-read-and-interpret-tables",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-understand-percentages",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-read-and-interpret-pie-charts",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-the-mean",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-pie-charts-with-percentages",
+     "key": false
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "slug": "g1-make-tally-charts",
+   "grade": "G1",
+   "skills": [
+    "collect"
+   ],
+   "requires": [
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "k-count-in-5s"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-tables",
+   "grade": "G1",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g1-make-tally-charts",
+    "k-sort-into-categories-count-each-group-and-find-the-total"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-block-diagrams",
+   "grade": "G1",
+   "skills": [
+    "bar",
+    "draw"
+   ],
+   "requires": [
+    "g1-tables",
+    "k-sort-into-categories-count-each-group-and-find-the-total"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-sort-into-categories-count-each-group-and-find-the-total"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "First bar-style graph: 1 block for 1 thing."
+  },
+  {
+   "slug": "g1-draw-pictograms-1-1",
+   "grade": "G1",
+   "skills": [
+    "draw"
+   ],
+   "requires": [
+    "g1-tables",
+    "g1-make-tally-charts"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-interpret-pictograms-1-1",
+   "grade": "G1",
+   "skills": [
+    "pict"
+   ],
+   "requires": [
+    "g1-draw-pictograms-1-1",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "k-subtraction-finding-the-difference"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-sort-into-categories-count-each-group-and-find-the-total"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-draw-pictograms-2-5-and-10",
+   "grade": "G1",
+   "skills": [
+    "draw"
+   ],
+   "requires": [
+    "g1-draw-pictograms-1-1",
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Not in a unit. Taught again in g2-draw-pictograms."
+  },
+  {
+   "slug": "g1-interpret-pictograms-2-5-and-10",
+   "grade": "G1",
+   "skills": [
+    "pict"
+   ],
+   "requires": [
+    "g1-interpret-pictograms-1-1",
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-sort-into-categories-count-each-group-and-find-the-total"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Not in a unit. Bridge to g2-interpret-pictograms, which teaches the key again."
+  },
+  {
+   "slug": "g2-interpret-pictograms",
+   "grade": "G2",
+   "skills": [
+    "pict"
+   ],
+   "requires": [
+    "g1-interpret-pictograms-2-5-and-10",
+    "g1-interpret-pictograms-1-1",
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-interpret-pictograms-1-1",
+    "g1-interpret-pictograms-2-5-and-10"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Two G1 rungs: 1 symbol for 1, then 1 symbol for 2, 5 or 10."
+  },
+  {
+   "slug": "g2-draw-pictograms",
+   "grade": "G2",
+   "skills": [
+    "draw"
+   ],
+   "requires": [
+    "g2-interpret-pictograms",
+    "g1-draw-pictograms-1-1",
+    "g1-draw-pictograms-2-5-and-10"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-draw-pictograms-1-1"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-interpret-bar-charts",
+   "grade": "G2",
+   "skills": [
+    "bar"
+   ],
+   "requires": [
+    "g1-block-diagrams",
+    "g2-interpret-pictograms",
+    "g2-number-line-to-100"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-block-diagrams"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Reading the scale is reading a number line."
+  },
+  {
+   "slug": "g2-draw-bar-charts",
+   "grade": "G2",
+   "skills": [
+    "draw"
+   ],
+   "requires": [
+    "g2-interpret-bar-charts",
+    "g1-block-diagrams"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-block-diagrams"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-collect-and-represent-data",
+   "grade": "G2",
+   "skills": [
+    "collect",
+    "draw"
+   ],
+   "requires": [
+    "g1-make-tally-charts",
+    "g2-draw-bar-charts",
+    "g2-draw-pictograms"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-make-tally-charts"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Puts the unit together. Practice, not a new skill."
+  },
+  {
+   "slug": "g2-two-way-tables",
+   "grade": "G2",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g1-tables"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-tables"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Not a Grade 2 standard, but it is the only G2 table lesson and the G4 tables build on it."
+  },
+  {
+   "slug": "g3-interpret-charts",
+   "grade": "G3",
+   "skills": [
+    "pict",
+    "bar"
+   ],
+   "requires": [
+    "g2-interpret-bar-charts",
+    "g2-interpret-pictograms"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-interpret-pictograms-1-1",
+    "g1-block-diagrams",
+    "g2-interpret-pictograms",
+    "g2-interpret-bar-charts"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Covers picture graphs and bar graphs, so 2 rungs in G1 and in G2."
+  },
+  {
+   "slug": "g3-comparison-sum-and-difference",
+   "grade": "G3",
+   "skills": [
+    "bar",
+    "tables"
+   ],
+   "requires": [
+    "g3-interpret-charts",
+    "g2-interpret-bar-charts"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-interpret-pictograms-1-1",
+    "g2-interpret-bar-charts"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-interpret-line-graphs",
+   "grade": "G3",
+   "skills": [
+    "line"
+   ],
+   "requires": [
+    "g3-interpret-charts",
+    "g2-interpret-bar-charts"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-block-diagrams",
+    "g2-interpret-bar-charts"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Not in a unit and above the Grade 3 standards, but it is the first line graph rung for G4 and G5."
+  },
+  {
+   "slug": "g3-draw-line-graphs",
+   "grade": "G3",
+   "skills": [
+    "draw",
+    "line"
+   ],
+   "requires": [
+    "g3-interpret-line-graphs",
+    "g2-draw-bar-charts"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-block-diagrams",
+    "g2-draw-bar-charts"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Not in a unit. Taught again in g4-draw-line-graphs and g5-line-graphs."
+  },
+  {
+   "slug": "g4-read-and-interpret-tables",
+   "grade": "G4",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g3-comparison-sum-and-difference",
+    "g2-two-way-tables"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-tables",
+    "g2-two-way-tables",
+    "g3-comparison-sum-and-difference"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "G3 has no table lesson. The G3 rung is the closest: use data to find totals and differences."
+  },
+  {
+   "slug": "g4-two-way-tables",
+   "grade": "G4",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g4-read-and-interpret-tables",
+    "g2-two-way-tables"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-tables",
+    "g2-two-way-tables",
+    "g3-comparison-sum-and-difference"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Harder version of g2-two-way-tables."
+  },
+  {
+   "slug": "g4-read-and-interpret-timetables",
+   "grade": "G4",
+   "skills": [
+    "tables"
+   ],
+   "requires": [
+    "g4-read-and-interpret-tables",
+    "g3-convert-from-the-24-hour-clock",
+    "g2-hours-and-minutes-use-start-and-end-times"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-tables",
+    "g2-two-way-tables",
+    "g2-hours-and-minutes-use-start-and-end-times",
+    "g3-comparison-sum-and-difference",
+    "g3-convert-from-the-24-hour-clock"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Two skills (read a table, find a duration), so 2 rungs in G2 and G3. Overlaps g4-calculate-with-timetables (Measurement): keep one as the main lesson."
+  },
+  {
+   "slug": "g5-line-graphs",
+   "grade": "G5",
+   "skills": [
+    "line",
+    "draw"
+   ],
+   "requires": [
+    "g4-read-and-interpret-line-graphs",
+    "g4-draw-line-graphs",
+    "g4-read-and-plot-coordinates"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-block-diagrams",
+    "g2-interpret-bar-charts",
+    "g3-interpret-line-graphs",
+    "g4-read-and-interpret-line-graphs"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-dual-bar-charts",
+   "grade": "G5",
+   "skills": [
+    "bar"
+   ],
+   "requires": [
+    "g3-comparison-sum-and-difference",
+    "g3-interpret-charts",
+    "g4-two-way-tables"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-block-diagrams",
+    "g2-interpret-bar-charts",
+    "g3-comparison-sum-and-difference",
+    "g4-two-way-tables"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "G4 has no bar graph lesson. The G4 rung is the same two-group data as a table."
+  },
+  {
+   "slug": "g5-the-mean",
+   "grade": "G5",
+   "skills": [
+    "summary"
+   ],
+   "requires": [
+    "g4-read-and-interpret-tables",
+    "g5-short-division"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-sharing-and-grouping",
+    "g3-comparison-sum-and-difference",
+    "g4-read-and-interpret-tables"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "Grade 6 standard (6.SP), but it is in the G5 unit. Ladder: share equally (PK to G2), then find a total from data (G3, G4). Tim to decide if it stays in the unit test."
+  },
+  {
+   "slug": "g5-pie-charts-with-percentages",
+   "grade": "G5",
+   "skills": [
+    "summary"
+   ],
+   "requires": [
+    "g5-read-and-interpret-pie-charts",
+    "g5-percentage-of-an-amount-one-step"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-interpret-pictograms-1-1",
+    "g2-interpret-bar-charts",
+    "g3-interpret-charts",
+    "g4-read-and-interpret-tables",
+    "g4-understand-percentages"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "Grade 6 standard (6.RP), not in a unit. Two G4 rungs: read data and read percentages."
+  }
+ ],
+ "gaps": [
+  {
+   "id": "gap-g3-draw-scaled-graphs",
+   "grade": "G3",
+   "title": "Draw scaled picture and bar graphs",
+   "ccss": [
+    "3.MD.B.3"
+   ],
+   "why": "G3 only reads scaled graphs. The standard also asks students to draw them, and line graphs need a drawn scale.",
+   "needed_by": [
+    "g3-draw-line-graphs",
+    "g4-draw-line-graphs",
+    "g5-line-graphs"
+   ]
+  }
+ ],
+ "old_map_fixes": [
+  {
+   "slug": "g5-line-graphs",
+   "old": "requires g4-two-way-tables, g5-the-first-quadrant",
+   "new": "g4-read-and-interpret-line-graphs, g4-draw-line-graphs, g4-read-and-plot-coordinates",
+   "why": "The first quadrant unit (W27-28) comes after this unit (W23-26), and the two G4 line graph lessons were ignored."
+  },
+  {
+   "slug": "g5-the-mean",
+   "old": "requires g5-dual-bar-charts, g4-two-way-tables",
+   "new": "g4-read-and-interpret-tables, g5-short-division",
+   "why": "The mean is a total shared equally: it needs adding data and dividing, not bar graphs."
+  },
+  {
+   "slug": "g5-dual-bar-charts",
+   "old": "requires g4-two-way-tables only",
+   "new": "g3-comparison-sum-and-difference, g3-interpret-charts, then g4-two-way-tables",
+   "why": "The direct prerequisite is reading a scaled bar graph (G3)."
+  },
+  {
+   "slug": "g4-two-way-tables",
+   "old": "requires g3-interpret-charts first",
+   "new": "g4-read-and-interpret-tables, g2-two-way-tables",
+   "why": "The same skill exists two grades down and was not linked."
+  },
+  {
+   "slug": "g4-read-and-interpret-tables",
+   "old": "chain g3-interpret-charts > g2-interpret-bar-charts > g1-block-diagrams",
+   "new": "ladder g1-tables > g2-two-way-tables > g3-comparison-sum-and-difference",
+   "why": "A table ladder should run through table lessons, not bar graphs."
+  },
+  {
+   "slug": "g2-collect-and-represent-data",
+   "old": "requires g2-draw-bar-charts, g1-interpret-pictograms-1-1",
+   "new": "g1-make-tally-charts first",
+   "why": "Collecting data builds on tally charts."
+  },
+  {
+   "slug": "(all 19 old chains)",
+   "old": "K rung k-sort-objects",
+   "new": "K rung k-sort-into-categories-count-each-group-and-find-the-total",
+   "why": "That lesson is the K data standard (K.MD.B.3: sort, count each group). k-sort-objects only sorts."
+  },
+  {
+   "slug": "(5 lessons with no entry)",
+   "old": "no requires, no chain",
+   "new": "mapped: g1-draw-pictograms-2-5-and-10, g1-interpret-pictograms-2-5-and-10, g3-draw-line-graphs, g3-interpret-line-graphs, g5-pie-charts-with-percentages",
+   "why": "Left out of the old map."
+  }
+ ],
+ "strand_moves": [],
+ "suggested_moves_in": [
+  {
+   "slug": "g4-read-and-interpret-line-graphs",
+   "from": "Geometry",
+   "to": "Statistics and Data",
+   "why": "A statistics lesson (line graphs). It is the G4 rung for g5-line-graphs."
+  },
+  {
+   "slug": "g4-draw-line-graphs",
+   "from": "Geometry",
+   "to": "Statistics and Data",
+   "why": "A statistics lesson (line graphs)."
+  },
+  {
+   "slug": "g5-read-and-interpret-pie-charts",
+   "from": "Fractions, Decimals and Percentages",
+   "to": "Statistics and Data",
+   "why": "A statistics lesson (pie charts)."
+  },
+  {
+   "slug": "g5-draw-pie-charts",
+   "from": "Geometry",
+   "to": "Statistics and Data",
+   "why": "A statistics lesson (pie charts)."
+  },
+  {
+   "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+   "from": "Measurement",
+   "to": "Statistics and Data",
+   "why": "K.MD.B.3 is the K data standard. It is the K rung of every ladder here. Optional: the K unit is called Measurement."
+  }
+ ]
+}

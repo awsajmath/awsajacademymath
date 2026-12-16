@@ -321,9 +321,9 @@
   var KEY = "awsaj_class", PACE_KEY = "awsajAssess:pace";
   var PACES = ["Standard", "Priority", "Essential"];
   var PACE_HELP = { Standard: "every lesson", Priority: "a shorter path", Essential: "the shortest path" };
-  var ASSESS = [["strand", "Strand assessments", "Before each unit, Form A or Form B"], ["unit", "Unit assessments", "Pre-assessment on the first day, post-assessment on the last day"],
-    ["intervention", "Intervention assessments", "The Grade N Intervention pre- and post-assessments"], ["quiz", "Weekly quizzes", "One a week, for the pacing you teach"],
-    ["ccss", "CCSS domain assessments", "At the end of each domain"]];
+  var ASSESS = [["strand", "Strand placement tests", "Once per strand, Form A or Form B"], ["unit", "Unit assessments", "Pre-assessment on the first day, post-assessment on the last day"],
+    ["intervention", "Step checks", "On the pathway: Before, After A and After B (only for students who missed After A)"], ["quiz", "Weekly quizzes", "One a week, for the pacing you teach (on the pathway: each review day)"],
+    ["ccss", "CCSS domain assessments", "Pre on the first day of a domain, post at its end"]];
   var GRADE_IDS = ["PK", "K", "G1", "G2", "G3", "G4", "G5"];
   // groups in the class: the lesson Guide shows the support lines for these (simplify-player reads awsaj_class.groups)
   var GROUPS = [["ell", "ELL", "English language learners"], ["tier23", "Tier 2-3", "Students who need more support (Tier 2 and Tier 3)"]];
@@ -728,7 +728,7 @@
     var list = props.list, w = props.w, pk = usePick(props.id, w.today), auto = props.idx != null ? props.idx : dayLesson(list.length, w);
     var i = pk[0] != null && pk[0] < list.length ? pk[0] : auto, L = list[i];
     return h("article", { className: "hm-today", "data-today": props.id, "data-week": w.wk },
-      h("div", { className: "hm-big", style: { background: props.color, color: props.tone } }, h("span", null, props.big), h("small", null, props.bigSub)),
+      h("div", { className: "hm-big" + (props.group ? " named" : ""), style: { background: props.color, color: props.tone } }, h("span", { "data-group-name": props.group ? props.group.name : undefined }, props.group ? props.group.name : props.big), h("small", null, props.group ? "Instructional group" : props.bigSub)),
       h("div", { className: "hm-main" },
         h("p", { className: "hm-k" }, props.kicker),
         props.track || null,
@@ -744,9 +744,9 @@
               props.onTaught ? h("button", { type: "button", className: "hm-btn hm-taught", "data-act": "taught", onClick: function () { pk[1](null); props.onTaught(L); }, title: "Mark this lesson taught: Today moves to the next lesson" }, Ic("check", 20), "Mark taught") : null,
               h("button", { type: "button", className: "hm-link-btn", "data-act": "choose", onClick: props.onChoose }, "Choose another lesson")),
             props.extra ? props.extra(L, list) : null),
-          props.year ? (function () { var d = posDay(i, list.length, w.days), A = props.year.filter(function (e) { return e.wk === w.wk && e.day === d && e.path === props.id; });
-            return A.length ? h("div", { className: "hm-todayas", "data-today-assess": props.id }, h("p", { className: "hm-k" }, "Assessment" + (A.length > 1 ? "s" : "") + " on this day"),
-              h("ul", null, A.map(function (e, k) { return h(AssessRow, { key: k, e: e }); }))) : null; })() : null)
+          props.year ? (function () { var d = posDay(i, list.length, w.days), A = props.year.filter(function (e) { return e.wk === w.wk && e.day === d && e.path === props.id; }), isT = w.inWeek && d === w.day;
+            return A.length ? h("div", { className: "hm-todayas", "data-today-assess": props.id }, h("p", { className: "hm-k" }, "Assessment" + (A.length > 1 ? "s" : "") + (isT ? " today" : " on this day")),
+              h("ul", null, A.map(function (e, k) { return h(AssessRow, { key: k, e: e, group: props.group, noPath: true }); }))) : null; })() : null)
           : h("p", { className: "hm-sub2", "data-today-none": 1 }, props.empty || "No lessons this week."),
         list.length ? h("div", { className: "hm-week", "data-this-week": props.id },
           h("p", { className: "hm-k" }, "This week"),
@@ -757,6 +757,12 @@
                 j === auto ? h("span", { className: "hm-tag" }, props.marked ? "next" : "today") : null,
                 props.calJ === j && j !== auto ? h("span", { className: "hm-tag cal" }, "calendar") : null),
               h("span", { className: "hm-chipacts" }, h(TeachParts, { L: x })));
+          }), (props.year || []).filter(function (e) { return e.kind === "quiz" && e.path === props.id && e.wk === w.wk; }).map(function (e, k) {
+            var pr = (e.links[0] || {}).href, D = dayOf(e.wk, e.day), on = givenBy(e.key).length;
+            // the weekly quiz sits with the lessons (v4): a chip like a lesson chip, marked by the black circled Q, never by colour alone
+            return h("div", { key: "q" + k, className: "hm-chipw hm-qchip", "data-week-quiz": e.key },
+              pr ? h("a", { className: "hm-chip", href: pr, target: "_blank", rel: "noreferrer", title: e.name + " (" + e.type + ")" }, h(QBadge), props.id === "intervention" ? "Review day · " : "", h("b", null, "Weekly quiz"), " · " + D.label, on ? " ✓" : "")
+                : h("span", { className: "hm-chip" }, h(QBadge), h("b", null, "Weekly quiz"), " · " + D.label + " · not built yet"));
           }))) : null,
         props.after || null));
   }
@@ -905,7 +911,8 @@
   }
   function Today(props) {
     var c = props.c, w = when(), as = useIU(), pw = usePathways(), ix = useLessonIndex(), year = useYear(c);
-    var g = gradeOf(c.grade), hr = new Date().getHours();
+    var g = gradeOf(c.grade), hr = new Date().getHours(), tick = useProgressTick(), grpG = c.teach === "iv" ? null : groupFor(c, "grade"), grpI = c.iv.strand ? groupFor(c, "intervention") : null;
+    var gNames = [grpG, grpI].filter(function (x, i, a) { return x && a.findIndex(function (y) { return y && y.id === x.id; }) === i; }).map(function (x) { return x.name; });
     var gS = as ? gradeSeq(c, as) : null, iS = c.iv.strand && pw && ix ? ivSeq(c, pw, ix) : null;
     var gP = gS ? place(gS, c.taught.grade, w) : null, iP = iS ? place(iS, c.taught.iv, w) : null;
     React.useEffect(function () { if (ix && gS) checkTaught(ix, { grade: gS, iv: iS }); }, [!!ix, !!gS, !!iS]);
@@ -929,16 +936,17 @@
           return h("button", { key: id, type: "button", "data-class-chip": id, "aria-pressed": id === c.grade, title: "Today for " + gg.name, onClick: function () { if (id !== c.grade) switchGrade(id); },
             style: { background: gg.color, color: gg.tone } }, short(id));
         })) : null,
-        h("p", { className: "hm-classline" }, h("span", null, w.head + " · Week " + parseInt(w.wk.slice(1), 10) + " · My class: ", h("b", null, g.name), " · " + c.pace + " pacing"),
+        h("p", { className: "hm-classline" }, gNames.length ? h("span", null, w.head + " · Week " + parseInt(w.wk.slice(1), 10) + " · My instructional group" + (gNames.length > 1 ? "s" : "") + ": ", gNames.map(function (n, k) { return h(React.Fragment, { key: k }, k ? " and " : "", h("b", null, n)); }))
+          : h("span", null, w.head + " · Week " + parseInt(w.wk.slice(1), 10) + " · My class: ", h("b", null, g.name), " · " + c.pace + " pacing"),
           h("button", { type: "button", className: "hm-link-btn", "data-act": "setup", onClick: openSetup }, "change"))),
       c.teach === "group" && gW && gS ? h(GroupLine, { c: c, as: as, seq: gS, L: gS[gP.next] || null }) : null,
       c.teach === "iv" ? null : gl == null ? h("p", { className: "hm-sub2" }, "Loading today's lesson…")
-        : h(TodayCard, { id: "grade", w: gW || w, marked: !!(gP && gP.marked), idx: gW ? gW.idx : null, calJ: gW ? gW.calJ : null, year: year, list: gl,
+        : h(TodayCard, { id: "grade", group: grpG, w: gW || w, marked: !!(gP && gP.marked), idx: gW ? gW.idx : null, calJ: gW ? gW.calJ : null, year: year, list: gl,
           track: gP ? h(Track, { id: "grade", P: gP, pace: c.pace, seqFor: function (p) { return gradeSeq(c, as, p); }, onPace: function (v) { setPace("grade", v); }, onJump: function () { jump("grade", gP); } }) : null,
           onTaught: function (L) { setTaught("grade", tOf(L)); }, onTeach: function (L) { noteTeach("grade", L); }, big: short(c.grade), bigSub: "My class", color: g.color, tone: g.tone, kicker: "Grade level pathway", pills: [g.name, c.pace + " pacing"],
           onChoose: function () { choose(c.grade); }, empty: "No lessons on this pacing this week.", extra: function (L, list) { return h(PrintPack, { id: "grade", L: L, list: list }); }, after: props.after && props.after.grade }),
       c.iv.strand ? (iv == null ? h("p", { className: "hm-sub2" }, "Loading the intervention lesson…")
-        : h(TodayCard, { id: "intervention", w: iW || w, marked: !!(iP && iP.marked), idx: iW ? iW.idx : null, calJ: iW ? iW.calJ : null, year: year, list: iv.list,
+        : h(TodayCard, { id: "intervention", group: grpI, w: iW || w, marked: !!(iP && iP.marked), idx: iW ? iW.idx : null, calJ: iW ? iW.calJ : null, year: year, list: iv.list,
           track: iP ? h(Track, { id: "intervention", P: iP, pace: c.iv.pace, anyWeek: true, seqFor: function (p) { return ivSeq(c, pw, ix, p); }, onPace: function (v) { setPace("iv", v); }, onJump: function () { jump("iv", iP); } }) : null,
           onTaught: function (L) { setTaught("iv", tOf(L)); }, onTeach: function (L) { noteTeach("iv", L); }, big: short(c.iv.rung), bigSub: "Intervention", color: "#6B4FBB", tone: "#fff", kicker: "Intervention pathway · " + (iv.strand || ""),
           pills: [(iv.rung || "") + " Intervention", c.iv.pace + " pacing", "Intervention week " + iv.n + (iv.of ? " of " + iv.of : "")], onChoose: chooseIv,
@@ -947,96 +955,161 @@
       h(WeekAssessments, { c: c, w: w, gW: gW, iW: iW, gP: gP, iP: iP }));
   }
 
-  // ---------- Assessments (Tim, 4 Dec, Simplify 5; mockup handoff/simplify/05-assessment-week.png): by day, only the types
-  // the class includes; the name, the type in small gray, and Print plus Key (papers) or Slides (weekly quizzes).
-  // Files come from lessons/tests/assess.js (index.json) and the weekly quiz lists (papers built in the player, lessons/paper/).
-  var QUIZ_LISTS = ["lessons/tests/quiz-cpv-list/index.json"];   // one list per strand as the quizzes are built
-  var QZ = null;
-  function loadQuizzes() {
-    if (!QZ) QZ = Promise.all(QUIZ_LISTS.map(function (u) { return fetch(u).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); }))
-      .then(function (a) { return [].concat.apply([], a.map(function (d) { return d.quizzes || []; })); });
-    return QZ;
-  }
-  function useQuizzes() { var s = React.useState(null); React.useEffect(function () { var on = true; loadQuizzes().then(function (q) { if (on) s[1](q); }); return function () { on = false; }; }, []); return s[0]; }
+  // ---------- Assessments (Tim, 4 Dec, Simplify 5; rebuilt 13 Dec, v4): by day, only the types the class includes; the name,
+  // the type in small gray, the CCSS codes, Print plus Key, and "Mark given". Files come from lessons/tests/assess.js
+  // (index.json, weekly-quizzes.json, domain-exams.json): one PDF per weekly quiz (Tim, 13 Dec).
+  function loadQuizzes() { var A = window.AwsajAssess; return A ? A.load("").then(function (x) { return ((x && x.W) || {}).quizzes || []; }) : Promise.resolve([]); }
   var SHORT_DAY = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
   function weekInfo(wkKey) { var W = ((window.PACING || {}).weekDates || {})[wkKey] || {}; return { start: W.start, days: W.days || 5 }; }
   function dayOf(wkKey, d) { var W = weekInfo(wkKey); if (!W.start) return { d: d, label: "Day " + (d + 1) }; var x = new Date(W.start + "T00:00:00"); x.setDate(x.getDate() + d); return { d: d, label: SHORT_DAY[x.getDay()], date: iso(x) }; }
   // the school day a lesson falls on: lesson pos of n, spread over the week's days (the inverse of dayLesson)
   function posDay(pos, n, days) { return n ? Math.min(days - 1, Math.ceil(pos * days / n)) : 0; }
-  function quizHref(q, key, print) { var src = q.paper; return "lessons/paper/?src=" + encodeURIComponent(src) + (key ? "&view=key" : "") + (print ? "&print=sheet.html" : ""); }
   function wkKey(n) { return "W" + String(n).padStart(2, "0"); }
-  // every included assessment of the year for the class: [{wk, day, path, type, name, links}]
+  // ---------- the rebuilt assessments (Tim, 13 Dec, v4 approved: handoff/mockups/decisions/4-daily-panel-assessments-before-after-v4.png;
+  // decisions in handoff/mockups/assess-wiring/README.md). Grade level: the CCSS domain assessment (pre on day 1 of the domain,
+  // post at its end), the unit pre-assessment (first day of the unit, day 2 when the domain pre is on day 1) and post-assessment
+  // (last day), the weekly quiz (last day of each week), the placement check once per strand (the first unit of the strand).
+  // Pathway: the placement check at the start, the step check Before (first day), a weekly quiz on each review day, After A
+  // (last day) and After B (only for students who missed After A). Results stay on paper: the site keeps only "Given", per
+  // instructional group, in the class Progress store (window.AwsajProgress: give / isGiven; keys as home/progress.js).
+  // A file that is not built yet shows "not built yet".
+  var WQ_LESSONS = 3;       // a pathway review-day quiz covers 3 new lessons
+  // every included assessment of the year: [{wk, day, path, kind, type, name, links, key, ccss | src, order}]
   function yearAssessments(c, as, quizzes, pw) {
-    var out = [], A = window.AwsajAssess, T = (as && as.T) || {}, IU = (as && as.IU) || {}, UN = IU.units || {}, inc = c.assess;
+    var out = [], A = window.AwsajAssess, T = (as && as.T) || {}, IU = (as && as.IU) || {}, UN = IU.units || {}, W = (as && as.W) || {}, D = (as && as.D) || {}, inc = c.assess;
     var add = function (e) { e.links = (e.links || []).filter(function (l) { return l.href; }); out.push(e); };
+    var lk = function (a, b, c2, d) { return [{ label: a, href: b }, { label: c2, href: d }]; };
     var pg = (window.PACING || {}).grades && PACING.grades[c.grade];
     if (pg && typeof maGradePlan === "function" && A) {
       var LU = (IU.lesson_unit || {})[c.grade] || {}, pace = c.pace, plan = maGradePlan(pg, pace.toLowerCase(), LU, UN), byWk = {};
       plan.order.forEach(function (b) { plan.blocks[b].rows.forEach(function (r) { (byWk[r.wk] = byWk[r.wk] || []).push(r); }); });
-      var at = function (b, j) { var r = plan.blocks[b].rows[j], L = byWk[r.wk] || [], W = weekInfo(r.wk); return { wk: r.wk, day: posDay(L.indexOf(r), L.length, W.days) }; };
-      var formN = {};
-      Object.keys(plan.unitInfo).forEach(function (id) {
+      var at = function (b, j) { var r = plan.blocks[b].rows[j], L = byWk[r.wk] || [], W0 = weekInfo(r.wk); return { wk: r.wk, day: posDay(L.indexOf(r), L.length, W0.days) }; };
+      // the CCSS domain assessments: pre on the first day of the domain's first block, post on the last day of the block with its exam
+      var preAt = {}, doms = {};
+      plan.order.forEach(function (b) { var u = plan.blocks[b].u; if (u.kind === "domain" && u.dom) (doms[u.dom] = doms[u.dom] || []).push(b); });
+      Object.keys(doms).forEach(function (dom) {
+        var bs = doms[dom].filter(function (b) { return plan.blocks[b].rows.length; }); if (!bs.length) return;
+        var ex = A.domainExam ? A.domainExam(D, c.grade, dom) : null, b0 = bs[0], bE = bs.filter(function (b) { return typeof maBlockExam === "function" && maBlockExam(pg, plan.blocks[b].u); })[0] || bs[bs.length - 1];
+        var nm = (ex && ex.name) || (typeof DOMAINS !== "undefined" && (DOMAINS[dom] || {}).name) || dom, p0 = at(b0, 0), rE = plan.blocks[bE].rows, p1 = at(bE, rE.length - 1);
+        preAt[b0] = 1;
+        if (!inc.ccss) return;
+        add({ wk: p0.wk, day: p0.day, path: "grade", kind: "exam", type: "CCSS domain assessment · pre · first day of the domain", name: nm, order: 0, key: "exam:" + c.grade + ":" + bE + ":pre", ccss: ex ? ex.ccss : [], links: ex ? lk("Print", ex.pre, "Key", ex.preKey) : [] });
+        add({ wk: p1.wk, day: p1.day, path: "grade", kind: "exam", type: "CCSS domain assessment · post · end of the domain", name: nm, order: 5, key: "exam:" + c.grade + ":" + bE, ccss: ex ? ex.ccss : [], links: ex ? lk("Print", ex.post, "Key", ex.postKey) : [] });
+      });
+      var seenS = {};
+      Object.keys(plan.unitInfo).sort(function (x, y) { var X = plan.unitInfo[x].first, Y = plan.unitInfo[y].first; return X.wk < Y.wk ? -1 : X.wk > Y.wk ? 1 : plan.order.indexOf(X.b) - plan.order.indexOf(Y.b) || X.j - Y.j; }).forEach(function (id) {
         var I = plan.unitInfo[id], u = UN[id] || {}, nm = u.name || id, f = A.pick(((A.unitTests(T, id, pace)[0]) || {}).links || []);
-        var s0 = at(I.first.b, I.first.j), s1 = at(I.end.b, I.end.j);
-        if (inc.strand && u.strand_slug) {
-          var k = formN[u.strand_slug] = (formN[u.strand_slug] || 0) + 1, F = k % 2 ? "A" : "B", sf = A.pick(A.strandTest(T, u.strand_slug));
-          add({ wk: s0.wk, day: s0.day, path: "grade", type: "Strand assessment, Form " + F, name: (u.strand || u.strand_slug) + " (before Unit: " + nm + ")", order: 0,
-            links: [{ label: "Print", href: sf[F] }, { label: "Key", href: sf[F + "Key"] }] });
+        var day2 = preAt[I.first.b] && I.first.j === 0 && plan.blocks[I.first.b].rows.length > 1 && inc.ccss;      // the domain pre is on day 1
+        var s0 = at(I.first.b, I.first.j), s0b = day2 ? at(I.first.b, 1) : s0, s1 = at(I.end.b, I.end.j);
+        if (s0b.wk === s0.wk && s0b.day === s0.day && day2) s0b = { wk: s0.wk, day: Math.min(weekInfo(s0.wk).days - 1, s0.day + 1) };
+        if (inc.strand && u.strand_slug && !seenS[u.strand_slug]) {
+          seenS[u.strand_slug] = 1; var sf = A.pick(A.strandTest(T, u.strand_slug));
+          add({ wk: s0.wk, day: s0.day, path: "grade", kind: "placement", type: "Strand placement test · once per strand · Form A or Form B", name: u.strand || u.strand_slug, order: 1, key: "strand:" + u.strand_slug,
+            links: [{ label: "Form A", href: sf.A }, { label: "Form B", href: sf.B }, { label: "Key A", href: sf.AKey }, { label: "Key B", href: sf.BKey }] });
         }
         if (inc.unit) {
-          add({ wk: s0.wk, day: s0.day, path: "grade", type: "Unit pre-assessment · " + pace, name: nm, order: 1, links: [{ label: "Print", href: f.pre }, { label: "Key", href: f.preKey }] });
-          add({ wk: s1.wk, day: s1.day, path: "grade", type: "Unit post-assessment · " + pace, name: nm, order: 3, links: [{ label: "Print", href: f.post }, { label: "Key", href: f.postKey }] });
+          add({ wk: s0b.wk, day: s0b.day, path: "grade", kind: "unit", type: "Unit pre-assessment · " + pace + " · first day of the unit", name: "Unit: " + nm, order: 2, key: "upre:" + id, src: f.pre, links: lk("Print", f.pre, "Key", f.preKey) });
+          add({ wk: s1.wk, day: s1.day, path: "grade", kind: "unit", type: "Unit post-assessment · " + pace + " · last day of the unit", name: "Unit: " + nm, order: 4, key: "upost:" + id, src: f.post, links: lk("Print", f.post, "Key", f.postKey) });
         }
       });
-      if (inc.ccss) (pg.weeks || []).forEach(function (w) {
-        if (!w.exam || !w.exam.t) return;
-        add({ wk: w.wk, day: weekInfo(w.wk).days - 1, path: "grade", type: "CCSS domain assessment", name: String(w.exam.n || "Domain assessment").replace(/^domain exam:?\s*/i, ""), order: 4,
-          links: [{ label: "Print", href: "https://drive.google.com/file/d/" + w.exam.t[1] + "/view" }] });
-      });
-      if (inc.quiz) (quizzes || []).forEach(function (q) {
-        if (q.quiz_of !== "unit" || q.grade !== c.grade || q.version !== pace.toLowerCase()) return;
-        var wk = wkKey(q.week);
-        add({ wk: wk, day: weekInfo(wk).days - 1, path: "grade", type: "Weekly quiz · " + pace, name: wk + ": " + ((UN[q.unit] || {}).name || q.unit), order: 2,
-          links: [{ label: "Print", href: quizHref(q, false, true) }, { label: "Slides", href: quizHref(q, false, false) }] });
+      if (inc.quiz && A.weeklyQuiz) Object.keys(byWk).sort().forEach(function (wk) {
+        var q = A.weeklyQuiz(W, c.grade, pace, parseInt(wk.slice(1), 10));
+        add({ wk: wk, day: weekInfo(wk).days - 1, path: "grade", kind: "quiz", type: "Weekly quiz · " + pace, name: "Week " + parseInt(wk.slice(1), 10) + " quiz", order: 3, key: "wq:" + c.grade + ":" + wk,
+          ccss: q ? q.ccss : [], links: q ? lk("Print", q.paper, "Key", q.key) : [] });
       });
     }
-    // the Intervention pathway: from the start week, 2 rung lessons a week (rungWeek)
+    // the pathway (Intervention): from the start week, RUNG_PER_WEEK lessons a week (rungWeek)
     var S = c.iv.strand && pw ? (pw.strands || []).find(function (x) { return x.id === c.iv.strand; }) : null, R = S ? S.rungs.find(function (r) { return r.grade === c.iv.rung; }) : null;
     if (R && A) {
       var p = c.iv.pace.toLowerCase(), nSteps = R.steps.filter(function (st) { return st.kind === "core" && (!st.pacings || st.pacings.indexOf(p) >= 0); }).length;
-      var wks = weeks(), i0 = Math.max(0, wks.indexOf(c.iv.start || curWeek())), nW = Math.max(1, Math.ceil(nSteps / RUNG_PER_WEEK)), rn = gradeOf(R.grade).name + " Intervention";
-      var wEnd = wks[Math.min(wks.length - 1, i0 + nW - 1)], rf = A.pick(A.rungTests(T, S.id, R.grade, S.name));
-      if (inc.strand) { var sf2 = A.pick(A.strandTest(T, S.id)); add({ wk: wks[i0], day: 0, path: "intervention", type: "Strand assessment, Form A", name: S.name + " (where to start each student)", order: 0, links: [{ label: "Print", href: sf2.A }, { label: "Key", href: sf2.AKey }] }); }
+      var wks = weeks(), i0 = Math.max(0, wks.indexOf(c.iv.start || curWeek())), nW = Math.max(1, Math.ceil(nSteps / RUNG_PER_WEEK)), gn = gradeOf(R.grade).name;
+      var wEnd = wks[Math.min(wks.length - 1, i0 + nW - 1)], wB = wks[Math.min(wks.length - 1, i0 + nW)];
+      if (inc.strand) { var sf2 = A.pick(A.strandTest(T, S.id));
+        add({ wk: wks[i0], day: 0, path: "intervention", kind: "placement", type: "Strand placement test · once per strand · Form A or Form B", name: S.name + " (where each student starts)", order: 0, key: "strand:" + S.id,
+          links: [{ label: "Form A", href: sf2.A }, { label: "Form B", href: sf2.B }, { label: "Key A", href: sf2.AKey }, { label: "Key B", href: sf2.BKey }] }); }
       if (inc.intervention) {
-        add({ wk: wks[i0], day: 0, path: "intervention", type: "Intervention pre-assessment", name: S.name + ", " + rn, order: 1, links: [{ label: "Print", href: rf.pre || rf.one }, { label: "Key", href: rf.preKey || rf.oneKey }] });
-        add({ wk: wEnd, day: weekInfo(wEnd).days - 1, path: "intervention", type: "Intervention post-assessment", name: S.name + ", " + rn, order: 3, links: [{ label: "Print", href: rf.post || rf.one }, { label: "Key", href: rf.postKey || rf.oneKey }] });
+        var parts = A.stepChecks ? A.stepChecks(T, S.id, R.grade) : [];
+        if (!parts.length) parts = [{ slug: S.id, name: S.name }];
+        parts.forEach(function (P0, k) {
+          var two = parts.length > 1, nm = (two ? "Part " + (k + 1) + ": " + P0.name + " · " : "") + S.name + ", " + gn, ky = ":" + P0.slug + ":" + R.grade;
+          add({ wk: wks[i0], day: 0, path: "intervention", kind: "step", type: "Step check · Before · " + gn + " · first day", name: nm, order: 1 + k / 10, key: "pre" + ky, src: P0.before, items: P0.items, links: lk("Print", P0.before, "Key", P0.beforeKey) });
+          add({ wk: wEnd, day: weekInfo(wEnd).days - 1, path: "intervention", kind: "step", type: "Step check · After A · " + gn + " · last day", name: nm, order: 4 + k / 10, key: "post" + ky, src: P0.afterA, items: P0.items, links: lk("Print", P0.afterA, "Key", P0.afterAKey) });
+          add({ wk: wB, day: wB === wEnd ? weekInfo(wEnd).days - 1 : 0, path: "intervention", kind: "step", afterB: true, type: "Step check · After B · " + gn + " · only for students who missed After A", name: nm, order: 4.5 + k / 10, key: "postb" + ky, src: P0.afterB, items: P0.items, links: lk("Print", P0.afterB, "Key", P0.afterBKey) });
+        });
       }
-      if (inc.quiz) (quizzes || []).forEach(function (q) {
-        if (q.quiz_of !== "rung" || q.strand !== S.id || q.grade !== R.grade || q.week > nW) return;
-        var wk = wks[i0 + q.week - 1]; if (!wk) return;
-        add({ wk: wk, day: weekInfo(wk).days - 1, path: "intervention", type: "Weekly quiz · " + c.iv.pace, name: rn + ", week " + q.week, order: 2,
-          links: [{ label: "Print", href: quizHref(q, false, true) }, { label: "Slides", href: quizHref(q, false, false) }] });
+      if (inc.quiz && A.pathQuizzes) A.pathQuizzes(W, S.id, R.grade).forEach(function (q) {
+        var wk = wks[i0 + Math.min(nW - 1, Math.floor((q.week * WQ_LESSONS - 1) / RUNG_PER_WEEK))]; if (!wk) return;
+        add({ wk: wk, day: weekInfo(wk).days - 1, path: "intervention", kind: "quiz", type: "Weekly quiz · Pathway · review day", name: gn + ", week " + q.week + " quiz", order: 3, key: "quiz:" + S.id + ":" + R.grade + ":" + q.week,
+          ccss: q.ccss, links: lk("Print", q.paper, "Key", q.key) });
       });
     }
     out.sort(function (a, b) { return a.wk < b.wk ? -1 : a.wk > b.wk ? 1 : a.day - b.day || (a.path === b.path ? 0 : a.path === "grade" ? -1 : 1) || a.order - b.order; });
     return out;
   }
+  // the instructional groups (class Progress store) and "Given"
+  function AP() { return window.AwsajProgress || null; }
+  function groupsAll() { var P = AP(); try { return P ? P.classes() || [] : []; } catch (e) { return []; } }
+  function picksOf(g) { var P = AP(); try { return P && P.picks ? P.picks(g.id) : {}; } catch (e) { return {}; } }
+  // the instructional group that works on this pathway: the grade (grade level) or the strand (pathway); the open group first
+  function groupFor(c, path) {
+    var L = groupsAll(), P = AP(), cur = P && P.current ? P.current() : null;
+    var fit = L.filter(function (g) { var k = picksOf(g); return path === "intervention" ? (k.strands || []).indexOf(c.iv.strand) >= 0 : k.grade === c.grade; });
+    return fit.find(function (g) { return g.id === cur; }) || fit[0] || null;
+  }
+  function givenBy(key) { var P = AP(); if (!P || !key || typeof P.isGiven !== "function") return []; return groupsAll().filter(function (g) { try { return P.isGiven(g.id, key); } catch (e) { return false; } }); }
+  function useProgressTick() { var s = React.useState(0); React.useEffect(function () { var f = function () { s[1](function (n) { return n + 1; }); }; window.addEventListener("awsaj-progress-change", f); return function () { window.removeEventListener("awsaj-progress-change", f); }; }, []); return s[0]; }
+  var CCQ = {};
+  function useCcss(e) {
+    var A = window.AwsajAssess, k = e.src || "";
+    var s = React.useState(function () { return e.ccss || (k && CCQ[k]) || null; });
+    React.useEffect(function () { var on = true; if (e.ccss || !k || !A || !A.ccssOf) return; A.ccssOf(k, e.items).then(function (L) { CCQ[k] = L; if (on) s[1](L); }); return function () { on = false; }; }, [k]);
+    return e.ccss || s[0] || [];
+  }
+  function QBadge() { return h("i", { className: "hm-q", "aria-hidden": "true" }, "Q"); }
+  // "Mark given" (like "Mark taught"): "Given for which instructional group?", tick one or more, Save
+  function GiveBox(props) {
+    var e = props.e, P = AP(), o = React.useState(false), open = o[0], setOpen = o[1], L = groupsAll(), on = givenBy(e.key);
+    var ck = React.useState({}), pick = ck[0], setPick = ck[1], bz = React.useState(""), msg = bz[0], setMsg = bz[1];
+    useProgressTick();
+    if (!P || typeof P.give !== "function" || !e.key) return null;
+    var mine = props.group, start = function () { var d = {}; L.forEach(function (g) { d[g.id] = on.length ? on.some(function (x) { return x.id === g.id; }) : !!(mine && g.id === mine.id) || (!mine && L.length === 1); }); setPick(d); setMsg(""); setOpen(true); };
+    var save = function () { var jobs = L.filter(function (g) { return !!pick[g.id] !== on.some(function (x) { return x.id === g.id; }); }).map(function (g) { return P.give(g.id, e.key, !!pick[g.id]); });
+      Promise.all(jobs).then(function () { setOpen(false); }, function () { setMsg("Could not save. Please try again."); }); };
+    var cur = P.current ? P.current() : null;
+    return h(React.Fragment, null,
+      on.length ? h("button", { type: "button", className: "hm-given on", "data-give": e.key, "aria-pressed": true, "aria-expanded": open, onClick: function () { open ? setOpen(false) : start(); }, title: "Given. Tap to undo or change the group" },
+          "Given ✓", on.map(function (g) { return h("span", { key: g.id, className: "hm-gname" }, g.name); }))
+        : h("button", { type: "button", className: "hm-given", "data-give": e.key, "aria-pressed": false, "aria-expanded": open, onClick: function () { open ? setOpen(false) : start(); } }, "Mark given"),
+      open ? h("div", { className: "hm-givebox", "data-give-box": e.key, role: "group", "aria-label": "Given for which instructional group?" },
+        L.length ? h(React.Fragment, null,
+          h("p", { className: "hm-gq" }, "Given for which instructional group?"),
+          h("div", { className: "hm-gcl" }, L.map(function (g) { return h("label", { key: g.id }, h("input", { type: "checkbox", checked: !!pick[g.id], value: g.id, onChange: function (ev) { var d = Object.assign({}, pick); d[g.id] = ev.target.checked; setPick(d); } }),
+            h("span", null, g.name), g.id === cur ? h("small", null, "open now") : null); })),
+          h("div", { className: "hm-gbt" }, h("button", { type: "button", className: "hm-btn pri", "data-give-save": 1, onClick: save }, "Save"), h("button", { type: "button", className: "hm-btn", onClick: function () { setOpen(false); } }, "Cancel")),
+          h("p", { className: "hm-gfine", role: "status" }, msg || "Tick one or more. Untick a group to undo. Only “given” is kept: no names, no scores."))
+          : h(React.Fragment, null, h("p", { className: "hm-gq" }, "Make an instructional group first."),
+            h("p", { className: "hm-gfine" }, "An instructional group is one group you teach. Give it a name on the Progress page; then each assessment you mark shows there."),
+            h("div", { className: "hm-gbt" }, P.pageUrl ? h("a", { className: "hm-btn pri", href: P.pageUrl() }, "Open the Progress page") : null, h("button", { type: "button", className: "hm-btn", onClick: function () { setOpen(false); } }, "OK")))) : null);
+  }
   function AssessRow(props) {
-    var e = props.e, D = dayOf(e.wk, e.day);
-    return h("li", { className: "hm-arow" + (e.due ? " due" : ""), "data-assess-row": e.path + ":" + e.type, "data-day": D.label, "data-due": e.due ? 1 : undefined },
-      h("b", { className: "hm-aday" }, e.due ? h("span", { className: "hm-due" }, "due") : null, e.due && e.wk !== props.wk ? "W" + parseInt(e.wk.slice(1), 10) + " " : "", D.label),
-      h("span", { className: "hm-aname" }, h("small", null, (e.path === "intervention" ? "Intervention · " : "") + e.type), h("span", null, e.name)),
+    var e = props.e, D = dayOf(e.wk, e.day), cc = useCcss(e), quiz = e.kind === "quiz", today = props.today && D.date === props.today;
+    return h("li", { className: "hm-arow" + (e.due ? " due" : "") + (quiz ? " quiz" : "") + (e.afterB ? " afterb" : ""), "data-assess-row": e.path + ":" + e.type, "data-assess-kind": e.kind || "", "data-day": D.label, "data-due": e.due ? 1 : undefined, "data-is-today": today ? 1 : undefined },
+      h("b", { className: "hm-aday" }, today ? h("span", { className: "hm-tag hm-atoday" }, "today") : null, e.due ? h("span", { className: "hm-due" }, "due") : null, e.due && e.wk !== props.wk ? "W" + parseInt(e.wk.slice(1), 10) + " " : "", D.label),
+      h("span", { className: "hm-aname" }, h("small", null, quiz ? h(QBadge) : null, (props.noPath ? "" : e.path === "intervention" ? "Pathway · " : "") + e.type), h("span", null, e.name),
+        cc.length ? h("code", { className: "hm-accss", "data-ccss": 1 }, cc.join(" · ")) : null),
       h("span", { className: "hm-alinks" }, e.links.length ? e.links.map(function (l) { return h("a", { key: l.label, href: l.href, target: "_blank", rel: "noreferrer", "data-alink": l.label }, l.label); })
-        : h("small", null, "not built yet")));
+        : h("small", null, "not built yet")),
+      h("span", { className: "hm-agive" }, h(GiveBox, { e: e, group: props.group })));
   }
   function useYear(c) {
-    var as = useIU(), qz = useQuizzes(), pw = usePathways();
+    var as = useIU(), pw = usePathways();
     if (!c) return null;
     var need = !!c.iv.strand;
-    return as && qz && (!need || pw) ? yearAssessments(c, as, qz, pw) : null;
+    return as && (!need || pw) ? yearAssessments(c, as, null, pw) : null;
   }
   function WeekAssessments(props) {
-    var c = props.c, w = props.w, all = useYear(c);
+    var c = props.c, w = props.w, all = useYear(c), pw0 = usePathways();
+    useProgressTick();
     if (!all) return h("p", { className: "hm-sub2" }, "Loading this week's assessments…");
     // each pathway's own week (where the teacher is); behind the calendar, what the calendar has reached shows as due
     var at = { grade: props.gW, intervention: props.iW }, P = { grade: props.gP, intervention: props.iP };
@@ -1049,11 +1122,27 @@
       else if (e.wk === W.wk && here > mine && here <= cal) { var x = list.find(function (y) { return y.wk === e.wk && y.day === e.day && y.type === e.type && y.name === e.name; }); if (x) x.due = true; }
     });
     var on = ASSESS.filter(function (a) { return c.assess[a[0]]; }), hw = props.gW ? props.gW.wk : w.wk;
+    var paths = (c.teach === "iv" ? [] : ["grade"]).concat(c.iv.strand ? ["intervention"] : []);
+    var grp = {}; paths.forEach(function (p) { grp[p] = groupFor(c, p); });
+    var names = paths.map(function (p) { return grp[p] && grp[p].name; }).filter(function (x, i, a) { return x && a.indexOf(x) === i; });
+    var S = c.iv.strand ? ((pw0 || {}).strands || []).find(function (s) { return s.id === c.iv.strand; }) : null;
+    var sorted = list.sort(function (a, b) { return a.wk < b.wk ? -1 : a.wk > b.wk ? 1 : a.day - b.day || (a.order || 0) - (b.order || 0); });
+    var section = function (p) {
+      var L = sorted.filter(function (e) { return e.path === p; }), g = grp[p], cnt = L.filter(function (e) { return e.key && !e.afterB; }), done = g ? cnt.filter(function (e) { return givenBy(e.key).some(function (x) { return x.id === g.id; }); }).length : 0;
+      var label = p === "grade" ? "Grade level · " + gradeOf(c.grade).name + " · " + c.pace + " pacing" : "Pathway group · " + (S ? S.name : "") + " · " + gradeOf(c.iv.rung).name;
+      return h("div", { key: p, className: "hm-agrp", "data-assess-group": p },
+        h("div", { className: "hm-agh" + (p === "intervention" ? " iv" : "") }, h("b", { className: "hm-gname big" }, g ? g.name : p === "grade" ? short(c.grade) : "Pathway"), h("span", null, label),
+          g && cnt.length ? h("small", { "data-given-count": 1 }, done + " of " + cnt.length + " given" + (L.some(function (e) { return e.afterB; }) ? " · After B only if needed" : "")) : null),
+        L.length ? h("ul", null, L.map(function (e, i) { return h(AssessRow, { key: i, e: e, wk: hw, today: w.inWeek ? w.today : "", group: g, noPath: true }); }))
+          : h("p", { className: "hm-sub2", "data-assess-none": 1 }, "No assessments this week."));
+    };
     return h("section", { className: "hm-assess", id: "maWeekAssess", "data-week": w.wk },
-      h("div", { className: "hm-ahead" }, h("p", { className: "hm-k" }, "This week · Week " + parseInt(hw.slice(1), 10)), h("span", { className: "hm-sub2" }, "assessments for this class" + (hw !== w.wk ? " (calendar: Week " + parseInt(w.wk.slice(1), 10) + ")" : "")),
+      h("div", { className: "hm-ahead" }, h("p", { className: "hm-k" }, "Assessments this week · Week " + parseInt(hw.slice(1), 10)),
+        h("span", { className: "hm-sub2" }, (names.length ? "for my instructional groups: " + names.join(" and ") : "assessments for this class") + (hw !== w.wk ? " (calendar: Week " + parseInt(w.wk.slice(1), 10) + ")" : "")),
         h("button", { type: "button", className: "hm-link-btn", "data-act": "calendar", onClick: openCalendar }, "Assessment calendar")),
-      list.length ? h("ul", null, list.sort(function (a, b) { return a.wk < b.wk ? -1 : a.wk > b.wk ? 1 : a.day - b.day || (a.order || 0) - (b.order || 0); }).map(function (e, i) { return h(AssessRow, { key: i, e: e, wk: hw }); }))
-        : h("p", { className: "hm-sub2", "data-assess-none": 1 }, on.length ? "No assessments this week." : "No assessment types are switched on in My class."));
+      !on.length ? h("p", { className: "hm-sub2", "data-assess-none": 1 }, "No assessment types are switched on in My class.")
+        : !list.length ? h("p", { className: "hm-sub2", "data-assess-none": 1 }, "No assessments this week.")
+        : paths.map(section));
   }
   function Calendar(props) {
     var c = useClass(), all = useYear(c), ref = React.useRef(null), now = curWeek();

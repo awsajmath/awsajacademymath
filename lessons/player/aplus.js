@@ -185,7 +185,7 @@
 
     // the student sheet: its pages go into one column that the camera moves
     const sheetCam = h('div', 'apcam'); sheetEl.appendChild(sheetCam);
-    const pdfNote = h('div', 'ap-ui', 'This lesson\'s sheet is a PDF only: you can write on it, and Magic color fills shapes you draw. Magic answer is off.'); pdfNote.id = 'apPdfNote'; body.appendChild(pdfNote);
+    const pdfNote = h('div', 'ap-ui', 'This lesson\'s sheet is a PDF only: you can write on it, and Magic color fills shapes on the page and shapes you draw. Magic answer is off.'); pdfNote.id = 'apPdfNote'; body.appendChild(pdfNote);
     // the note sits in the gray margin beside the page (the wider side), never on the page (Tim, 10 Dec, S2)
     function placePdfNote() {
       if (!pdfNote.classList.contains('on')) return;
@@ -1216,20 +1216,23 @@
       const btn = $('#apTsz'), pop = h('div', 'ap-ui'); pop.id = 'apTszPop'; pop.setAttribute('role', 'dialog'); pop.setAttribute('aria-label', 'Text size of this panel'); pop.hidden = true;
       // Tim, 12 Dec: like the browser's zoom, smaller or bigger, and the whole panel (text, buttons, tools) together
       pop.innerHTML = '<div class="hd">Size of this panel</div><div class="row tz-row"><button type="button" class="tz-b" data-d="-1" aria-label="Smaller">−</button><b></b><button type="button" class="tz-b" data-d="1" aria-label="Bigger">+</button></div>' +
-        '<input type="range" min="70" max="150" step="5" aria-label="Size of this panel, percent"><div class="ticks"><span>70%</span><span>100%</span><span>150%</span></div><small>Text, buttons and tools grow or shrink together.</small>';
+        '<input type="range" min="60" max="180" step="5" aria-label="Size of this panel, percent"><div class="ticks"><span>60%</span><span>100%</span><span>180%</span></div><small>Text, buttons and tools grow or shrink together.</small>';
       body.appendChild(pop);
       const rng = $('input', pop), out = $('b', pop);
-      const apply = v => { v = Math.max(70, Math.min(150, Math.round(+v / 5) * 5 || 100)); deck.style.setProperty('--ap-tz', (v / 100).toFixed(2)); rng.value = v; out.textContent = v + '%';
-        btn.classList.toggle('on', v !== 100); tzNow = v / 100; Object.values(W).forEach(w => { try { fitTool(w); } catch (e) { /* */ } }); return v; };
-      pop.addEventListener('click', e => { const b = e.target.closest('.tz-b'); if (b) LS.set('textSize', apply(+rng.value + 10 * +b.dataset.d)); });
-      apply(LS.get('textSize', 100));
+      // Tim 14 Dec: the old 80% is the new 100% (the start size); the label is that new scale, the panel's real size is
+      // label x 0.8. Saved as textSize2; an old saved size moves over (old 80% -> 100%).
+      const BASE = 0.8;
+      const apply = v => { v = Math.max(60, Math.min(180, Math.round(+v / 5) * 5 || 100)); deck.style.setProperty('--ap-tz', (v / 100 * BASE).toFixed(3)); rng.value = v; out.textContent = v + '%';
+        btn.classList.toggle('on', v !== 100); tzNow = v / 100 * BASE; Object.values(W).forEach(w => { try { fitTool(w); } catch (e) { /* */ } }); return v; };
+      pop.addEventListener('click', e => { const b = e.target.closest('.tz-b'); if (b) LS.set('textSize2', apply(+rng.value + 10 * +b.dataset.d)); });
+      { const o = LS.get('textSize', null); apply(LS.get('textSize2', o != null && +o !== 100 ? Math.round(+o / BASE / 5) * 5 : 100)); }
       const place = () => { const r = btn.getBoundingClientRect(); pop.style.top = (r.bottom + 6) + 'px'; pop.style.left = Math.max(8, Math.min(innerWidth - 276, r.right - 268)) + 'px'; };
       const show = on => { pop.hidden = !on; btn.setAttribute('aria-expanded', on ? 'true' : 'false'); if (on) place(); };
       btn.onclick = e => { e.stopPropagation(); show(pop.hidden); };
-      rng.addEventListener('input', () => { LS.set('textSize', apply(rng.value)); });
+      rng.addEventListener('input', () => { LS.set('textSize2', apply(rng.value)); });
       document.addEventListener('pointerdown', e => { if (!pop.hidden && !pop.contains(e.target) && !btn.contains(e.target)) show(false); }, true);
       document.addEventListener('keydown', e => { if (e.key === 'Escape' && !pop.hidden) show(false); });
-      A.textSize = v => v == null ? +rng.value : LS.set('textSize', apply(v));
+      A.textSize = v => v == null ? +rng.value : LS.set('textSize2', apply(v));
     })();
     $('#apCollapse').onclick = () => { if (folded()) unfold(); else S.collapsed = true; lessonMenu(false); render(); schedule(); save(); };
     (function () {

@@ -32,7 +32,8 @@
       const nW = clamp(Math.ceil(c / d), 1, 8), reading = fc && c <= d ? 'fraction' : null;
       const wholeGiven = cfg.whole != null && !isQ(cfg.whole);
       const mixedQ = cfg.show === 'improper' || isQ(cfg.whole) || (isQ(cfg.num) && wholeGiven), impQ = cfg.show === 'mixed' || (isQ(cfg.num) && !wholeGiven && !isQ(cfg.whole));
-      return { d, nW, on: Array.from({ length: nW * d }, (_, i) => i < c), shape: cfg.shape === 'circle' ? 'circle' : 'square', reading, rev: { mx: !mixedQ, im: !impQ, fr: !fc } };
+      const fj = !!cfg.fj;   // loaded from the problem's own fractions (FJ): both readings are the "?" until the join step
+      return { d, nW, on: Array.from({ length: nW * d }, (_, i) => i < c), pc: {}, shape: cfg.shape === 'circle' ? 'circle' : 'square', reading: fj ? null : reading, rev: fj ? { mx: false, im: false, fr: false } : { mx: !mixedQ, im: !impQ, fr: !fc } };
     },
     // the readings are the numbers the problem is about: a "?" until shown (the picture shows only the shading)
     read(ctx) {
@@ -46,8 +47,8 @@
         { t: 'step', k: 'd', label: 'Parts in a whole', val: s.d, min: 1, max: 12, inc: () => def.reshape(s, s.d + 1, s.nW), dec: () => def.reshape(s, s.d - 1, s.nW) },
         { t: 'step', k: 'w', label: 'Wholes', val: s.nW, min: 1, max: 8, inc: () => def.reshape(s, s.d, s.nW + 1), dec: () => def.reshape(s, s.d, s.nW - 1) },
         { t: 'seg', k: 'sh', label: 'Shape', val: s.shape, opt: true, opts: [['square', 'Squares'], ['circle', 'Circles']], pick: v => { s.shape = v; } },
-        { t: 'btn', k: 'fill', label: 'Fill every whole', ic: 'fill', opt: true, dis: c === s.on.length, why: 'Every whole is full', run: () => { s.on = s.on.map(() => true); } },
-        { t: 'btn', k: 'clear', label: 'Clear', ic: 'trash', opt: true, dis: !c, why: 'Nothing is shaded', run: () => { s.on = s.on.map(() => false); s.col = {}; } },
+        { t: 'btn', k: 'fill', label: 'Fill every whole', ic: 'fill', opt: true, dis: c === s.on.length, why: 'Every whole is full', run: () => { s.on = s.on.map(() => true); s.pc = {}; } },
+        { t: 'btn', k: 'clear', label: 'Clear', ic: 'trash', opt: true, dis: !c, why: 'Nothing is shaded', run: () => { s.on = s.on.map(() => false); s.col = {}; s.pc = {}; } },
       ];
     },
     // what the model shows (tools_touch_test): the readings on show, the parts in a whole and the wholes
@@ -69,6 +70,7 @@
     // Show steps (Tim, 4 Dec): one whole lit a step with the parts (or wholes) so far ("4 + 4 = 8 parts"), then the parts left
     // over, with the answer. Circles with one reading: each shaded part lit in turn (1/4, 2/4, 3/4)
     steps(ctx) {
+      const J0 = TK.FJ && !ctx.s.reading ? TK.FJ.parse() : null, js = J0 && this.joinSteps(ctx, J0); if (js) return js;
       const s = ctx.s, c = cnt(s), d = s.d, w = Math.floor(c / d), r = c % d;
       const parts = (a, b) => { const l = []; for (let i = a; i < b; i++) l.push(`[data-part="${i}"] > *`); return l; };
       if (s.reading) {
@@ -87,7 +89,29 @@
       if (r) out.push({ say: `${pl(r, 'part')} left over. ${toMx ? `${pl(w, 'whole')} and ${r}/${d}` : w ? `${w * d} + ${r} = ${c} parts` : pl(r, 'part')}. ${fin}`, run: rev, hi: parts(w * d, c) });
       return out.length ? out : [{ say: fin, run: rev }];
     },
-    reshape(s, d, nW) { const c = Math.min(cnt(s), nW * d); s.d = d; s.nW = nW; s.on = Array.from({ length: nW * d }, (_, i) => i < c); s.col = {}; },
+    // 3/8 + 4/8 (Tim 14 Dec): each part shaded in its own color (part 1 blue, part 2 orange), then put together with the
+    // total; take away: the whole amount, the part to take away marked, then only what is left
+    joinSteps(ctx, J) {
+      const s = ctx.s, c = cnt(s), F = TK.FJ.fill, big = Math.max(J.total, J.n[0]);
+      if (s.reading || J.d !== s.d || big > s.on.length || (c !== J.total && !(J.op === '-' && c === J.n[0]))) return null;
+      const ids = (a, b) => { const l = []; for (let i = a; i < b; i++) l.push(`[data-part="${i}"] > *`); return l; };
+      const set = (S, n, cols) => { S.on = S.on.map((_, i) => i < n); S.pc = {}; cols.forEach(([a, b, f]) => { for (let i = a; i < b; i++) S.pc[i] = f; }); };
+      const rev = S => { S.rev.mx = true; S.rev.im = true; }, out = [];
+      if (J.op === '+') {
+        let at = 0; const rg = J.n.map((n, i) => { const r = [at, at + n, F[i % 4]]; at += n; return r; });
+        rg.forEach((r, k) => out.push({ say: TK.FJ.say(J, k), html: true, hi: ids(r[0], r[1]), run: S => set(S, r[1], rg.slice(0, k + 1)) }));
+        out.push({ say: TK.FJ.say(J, J.n.length), html: true, hi: ids(0, J.total), run: S => { set(S, J.total, rg); rev(S); } });
+      } else {
+        const a = J.n[0], b = J.n[1];
+        out.push({ say: TK.FJ.say(J, 0), html: true, hi: ids(0, a), run: S => set(S, a, [[0, a, F[0]]]) });
+        out.push({ say: TK.FJ.say(J, 1), html: true, hi: ids(a - b, a), run: S => set(S, a, [[0, a - b, F[0]], [a - b, a, F[1]]]) });
+        out.push({ say: TK.FJ.say(J, 2), html: true, hi: ids(0, J.total), run: S => { set(S, J.total, [[0, J.total, F[0]]]); rev(S); } });
+      }
+      return out;
+    },
+    joinFirst: true,
+    fromFJ: J => J.d <= 12 ? { den: J.d, num: J.op === '-' ? J.n[0] : J.total, fj: true } : null,
+    reshape(s, d, nW) { const c = Math.min(cnt(s), nW * d); s.d = d; s.nW = nW; s.on = Array.from({ length: nW * d }, (_, i) => i < c); s.col = {}; s.pc = {}; },
     summary: ctx => { const s = ctx.s, c = cnt(s); return { den: s.d, wholes: s.nW, shaded: c, whole: Math.floor(c / s.d), num: c % s.d, shape: s.shape, reading: s.reading, on: s.on.map(x => x ? 1 : 0).join(''), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     // the wholes in as many to a row as draw them biggest in the room
     perFor(ctx) {
@@ -112,7 +136,7 @@
       const G = this.geo(s, ctx._per), sel = ctx.sel || {};
       let g = '';
       for (let i = 0; i < s.on.length; i++) {
-        const P = this.partPath(s, G, i), k = Math.floor(i / s.d), cls = `mf-p${s.on[i] ? ' on' : ''}${sel.part === i ? ' hi' : ''}`, st = s.on[i] && s.col['w' + k] ? ` style="fill:${s.col['w' + k]}"` : '';
+        const P = this.partPath(s, G, i), k = Math.floor(i / s.d), cls = `mf-p${s.on[i] ? ' on' : ''}${sel.part === i ? ' hi' : ''}`, pf = s.on[i] && ((s.pc || {})[i] || s.col['w' + k]), st = pf ? ` style="fill:${pf}"` : '';
         g += `<g data-part="${i}">` + (P.rect ? `<rect class="${cls}" x="${P.rect[0]}" y="${P.rect[1]}" width="${P.rect[2]}" height="${P.rect[3]}"${st}/>` : P.circle ? `<circle class="${cls}" cx="${P.circle[0]}" cy="${P.circle[1]}" r="${P.circle[2]}"${st}/>` : `<path class="${cls}" d="${P.d}"${st}/>`) + '</g>';
       }
       for (let k = 0; k < s.nW; k++) {

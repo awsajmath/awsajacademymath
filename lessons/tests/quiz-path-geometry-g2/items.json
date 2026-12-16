@@ -1,0 +1,421 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "G2",
+ "slug": "quiz-path-geometry-g2",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Geometry pathway · review day",
+     "paper": "quiz-path-geometry-g2/w01.pdf",
+     "key": "quiz-path-geometry-g2/w01-key.pdf",
+     "html": "quiz-path-geometry-g2/w01.html",
+     "key_html": "quiz-path-geometry-g2/w01-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [
+      2
+     ],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-recognise-and-describe-2d-shapes",
+       "id": "G2_Recognise_and_describe_2D_shapes",
+       "title": "Recognize and describe 2D shapes"
+      },
+      {
+       "slug": "g2-recognise-and-describe-3d-shapes",
+       "id": "G2_Recognise_and_describe_3D_shapes",
+       "title": "Recognize and describe 3D shapes"
+      },
+      {
+       "slug": "g2-draw-polygons",
+       "id": "G2_Draw_polygons",
+       "title": "Draw polygons"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g2 W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g2 W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g2 W01 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g2 W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g2 W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g2 W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g2 W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-geometry-g2-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.B.4"
+       ],
+       "prompt": "Is this shape a triangle? Circle.",
+       "form_prompt": "Is this shape a triangle? Circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes. Straight.",
+       "points": 1,
+       "help": "Is this shape a triangle? Circle.",
+       "read_aloud": "Is this shape a triangle? Circle.",
+       "model_boxes": false,
+       "answer_line": "Yes No A triangle has 3 straight curved sides.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g2/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "slug": "g2-recognise-and-describe-2d-shapes",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g2-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "rectangle",
+       "accept": [
+        "rectangle"
+       ],
+       "paper_answer": "rectangle",
+       "answer_full": "rectangle",
+       "points": 1,
+       "help": "Write the name of the shape.",
+       "read_aloud": "Write the name of the shape.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g2/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "slug": "g2-recognise-and-describe-2d-shapes",
+        "week": "Week 1",
+        "problem": "You Do 3",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g2-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "cone",
+       "accept": [
+        "cone"
+       ],
+       "paper_answer": "cone",
+       "answer_full": "cone",
+       "points": 1,
+       "help": "Write the name of the shape.",
+       "read_aloud": "Write the name of the shape.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g2/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "slug": "g2-recognise-and-describe-3d-shapes",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "solid"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g2-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "sphere",
+       "accept": [
+        "sphere"
+       ],
+       "paper_answer": "sphere",
+       "answer_full": "sphere",
+       "points": 1,
+       "help": "Write the name of the shape.",
+       "read_aloud": "Write the name of the shape.",
+       "model_boxes": false,
+       "answer_line": "It is a ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g2/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "slug": "g2-recognise-and-describe-3d-shapes",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "solid"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g2-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "prompt": "Draw a hexagon. It has 6 sides.",
+       "form_prompt": "Draw a hexagon. It has 6 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "Any closed shape with 6 straight sides and 6 vertices",
+       "answer_full": "Any closed shape with 6 straight sides and 6 vertices.",
+       "points": 1,
+       "help": "Draw a hexagon. It has 6 sides.",
+       "read_aloud": "Draw a hexagon. It has 6 sides.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g2/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Draw_polygons",
+        "title": "Draw polygons",
+        "url": "/lessons/g2-draw-polygons/",
+        "slug": "g2-draw-polygons",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "dotpaper"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g2-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.G.A.1"
+       ],
+       "prompt": "Circle all the polygons.",
+       "form_prompt": "Circle all the polygons. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
+       "points": 1,
+       "help": "Circle all the polygons.",
+       "read_aloud": "Circle all the polygons.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g2/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_Draw_polygons",
+        "title": "Draw polygons",
+        "url": "/lessons/g2-draw-polygons/",
+        "slug": "g2-draw-polygons",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": "shapes_abc"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "geometry",
+ "strand_name": "Geometry",
+ "lessons_per_week": 3,
+ "skipped_optional": [
+  "g2-measure-and-draw-accurately",
+  "g2-make-3d-shapes"
+ ],
+ "left_out": [
+  {
+   "lesson": "g2-turns-and-angles",
+   "why": "no problem that makes a quiz item"
+  },
+  {
+   "lesson": "g2-right-angles",
+   "why": "no problem that makes a quiz item"
+  }
+ ]
+}

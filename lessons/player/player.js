@@ -1213,7 +1213,7 @@
   function paint(cv, list) {
     const c = cv.getContext('2d'); c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, cv.width, cv.height);
     c.setTransform(cv.width / cv._lw, 0, 0, cv.height / cv._lh, 0, 0);
-    (list || []).forEach(s => { if (s.f) drawInkFill(c, s, list, cv._lw, cv._lh); });     // S13: Magic color fills, under the ink
+    (list || []).forEach(s => { if (s.f) drawInkFill(c, s, list, cv._lw, cv._lh, cv._wall); });     // S13: Magic color fills, under the ink
     (list || []).forEach(s => { if (!s.f) drawStroke(c, s); });
   }
   /* ---------- S13: Magic color inside a closed shape the teacher drew with the pen ----------
@@ -1226,23 +1226,36 @@
   const INK_GAP = 12, INK_Q = 0.5, INK_A = 0.5;    // logical px (a slide is 1600 wide); the area is worked out at half size
   // a sheet page is 1240 wide and its pen is 1240 / 1600 × 1.1 of the slide's: its gap is the same share
   const inkGap = lw => lw === 1600 ? INK_GAP : INK_GAP * 1240 / 1600 * 1.1;
-  function inkFillMask(list, x, y, lw, lh) {
+  // a PDF-only sheet page (wall: its picture canvas): the page's own dark lines are walls too, so a tap inside a shape
+  // printed on the page fills it (Tim 14 Dec item 7). Worked out once per page at the fill's half size
+  function wallOf(base, W, H) {
+    if (base._wd && base._wd.W === W) return base._wd.m;
+    const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d');
+    g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); g.drawImage(base, 0, 0, W, H);
+    const d = g.getImageData(0, 0, W, H).data, m = new Uint8Array(W * H);
+    for (let i = 0; i < m.length; i++) if (d[i * 4] * 0.3 + d[i * 4 + 1] * 0.59 + d[i * 4 + 2] * 0.11 < 200) m[i] = 1;
+    Object.defineProperty(base, '_wd', { value: { W, m }, writable: true, configurable: true, enumerable: false });
+    return m;
+  }
+  function inkFillMask(list, x, y, lw, lh, wall) {
     const GAP = inkGap(lw);
     const W = Math.round(lw * INK_Q), H = Math.round(lh * INK_Q), lines = list.filter(s => !s.f && !s.hl && s.p.length > 1);
-    if (!lines.length) return null;
+    if (!lines.length && !wall) return null;
     const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
     const g = cv.getContext('2d'); g.setTransform(INK_Q, 0, 0, INK_Q, 0, 0);
     lines.forEach(s => drawStroke(g, { c: '#000', w: s.w + 2 * GAP, p: s.p }));
-    const d = g.getImageData(0, 0, W, H).data;
+    const d = g.getImageData(0, 0, W, H).data, wm = wall ? wallOf(wall, W, H) : null;
+    const isWall = j => d[j * 4 + 3] > 100 || (wm && wm[j]);
     const sx = Math.round(x * INK_Q), sy = Math.round(y * INK_Q); if (sx < 0 || sy < 0 || sx >= W || sy >= H) return null;
-    if (d[(sy * W + sx) * 4 + 3] > 100) return null;                     // on the line
+    if (isWall(sy * W + sx)) return null;                                // on the line
     const reg = new Uint8Array(W * H), st = [sy * W + sx]; reg[st[0]] = 1;
-    let x0 = W, y0 = H, x1 = 0, y1 = 0;
+    let x0 = W, y0 = H, x1 = 0, y1 = 0, n = 0;
     while (st.length) {
       const i = st.pop(), px = i % W, py = (i - px) / W;
       if (px === 0 || py === 0 || px === W - 1 || py === H - 1) return null;   // reaches the edge: not a closed shape
+      if (wm && ++n > W * H * 0.3) return null;                          // a page's open white space (a frame round the page) is not a shape
       if (px < x0) x0 = px; if (px > x1) x1 = px; if (py < y0) y0 = py; if (py > y1) y1 = py;
-      for (const j of [i - 1, i + 1, i - W, i + W]) if (!reg[j] && d[j * 4 + 3] <= 100) { reg[j] = 1; st.push(j); }
+      for (const j of [i - 1, i + 1, i - W, i + W]) if (!reg[j] && !isWall(j)) { reg[j] = 1; st.push(j); }
     }
     // grow back under the line (a square of the gap: rows, then columns)
     const r = Math.round(GAP * INK_Q), a = new Uint8Array(W * H), b = new Uint8Array(W * H);
@@ -1250,6 +1263,8 @@
       if (reg[py * W + px]) for (let k = Math.max(0, px - r); k <= Math.min(W - 1, px + r); k++) a[py * W + k] = 1;
     for (let px = Math.max(0, x0 - r); px <= Math.min(W - 1, x1 + r); px++) for (let py = Math.max(0, y0 - 1); py <= Math.min(H - 1, y1 + 1); py++)
       if (a[py * W + px]) for (let k = Math.max(0, py - r); k <= Math.min(H - 1, py + r); k++) b[k * W + px] = 1;
+    // a page's own line is not crossed: the grown edge stops on the far side of a printed line (only pen lines are grown under)
+    if (wm) for (let j = 0; j < b.length; j++) if (b[j] && !reg[j] && !(d[j * 4 + 3] > 100) && !wm[j]) b[j] = 0;
     // bb: the area's box in the page's own units (a new pen line far from it cannot change it)
     return { m: b, W, H, bb: [(x0 - r - 1) / INK_Q, (y0 - r - 1) / INK_Q, (x1 + r + 1) / INK_Q, (y1 + r + 1) / INK_Q] };
   }
@@ -1270,17 +1285,17 @@
       return b.x1 + e >= bb[0] && b.x0 - e <= bb[2] && b.y1 + e >= bb[1] && b.y0 - e <= bb[3]; }).map(s => s.p.length + '@' + s.p[0]).join(',');
   }
   const fillSig = (list, v, lw) => (v ? inkSigNear(list, v.bb, lw) : 'all:' + inkSig(list)) + '|' + lw;
-  function inkMaskOf(s, list, lw, lh) {
+  function inkMaskOf(s, list, lw, lh, wall) {
     if (!s._m || s._m.lw !== lw || s._m.sig !== fillSig(list, s._m.v, lw)) {
-      const v = inkFillMask(list, s.p[0][0], s.p[0][1], lw, lh);
+      const v = inkFillMask(list, s.p[0][0], s.p[0][1], lw, lh, wall);
       Object.defineProperty(s, '_m', { value: { sig: fillSig(list, v, lw), v, lw }, writable: true, configurable: true, enumerable: false });   // not saved
     }
     return s._m.v;
   }
   // the fill's coloured picture is kept with it (not saved) until its area or colour changes: building it walks every
   // pixel, and the page is redrawn on every frame of a highlighter stroke (Tim, 14 Dec: pen lag with fills on the slide)
-  function drawInkFill(c, s, list, lw, lh) {
-    const v = inkMaskOf(s, list, lw, lh); if (!v) return;              // its line was rubbed out: the fill waits, unseen
+  function drawInkFill(c, s, list, lw, lh, wall) {
+    const v = inkMaskOf(s, list, lw, lh, wall); if (!v) return;              // its line was rubbed out: the fill waits, unseen
     let cv = s._fc && s._fc.v === v && s._fc.c === s.c ? s._fc.cv : null;
     if (!cv) {
       cv = document.createElement('canvas'); cv.width = v.W; cv.height = v.H;
@@ -1309,9 +1324,9 @@
     const x = (clientX - r.left) * cv._lw / r.width, y = (clientY - r.top) * cv._lh / r.height;
     const list = get().slice();
     const put = l => { set(l); draw(); save(); };
-    const at = list.filter(s => s.f).reverse().find(s => { const v = inkMaskOf(s, list, cv._lw, cv._lh); if (!v) return false;
+    const at = list.filter(s => s.f).reverse().find(s => { const v = inkMaskOf(s, list, cv._lw, cv._lh, cv._wall); if (!v) return false;
       const px = Math.round(x * INK_Q), py = Math.round(y * INK_Q); return !!v.m[py * v.W + px]; });
-    if (!at && !inkFillMask(list, x, y, cv._lw, cv._lh)) return false;
+    if (!at && !inkFillMask(list, x, y, cv._lw, cv._lh, cv._wall)) return false;
     const before = list.slice();
     let after;
     if (at && at.c === col) after = list.filter(s => s !== at);                                   // same colour: clear it
@@ -2355,7 +2370,7 @@
     try {
       pdfjsLib.GlobalWorkerOptions.workerSrc = PLAYER_DIR + 'vendor/pdf.worker.min.js';
       const pdf = await pdfjsLib.getDocument(L.sheet).promise;
-      box.innerHTML = '<div class="sheetnote">This lesson\'s sheet is a PDF only: you can write on it, and Magic color fills shapes you draw. Magic answer is off.</div>';
+      box.innerHTML = '<div class="sheetnote">This lesson\'s sheet is a PDF only: you can write on it, and Magic color fills shapes on the page and shapes you draw. Magic answer is off.</div>';
       for (let n = 1; n <= pdf.numPages; n++) {
         const page = await pdf.getPage(n);
         const vp = page.getViewport({ scale: 1240 / page.getViewport({ scale: 1 }).width });
@@ -2365,7 +2380,7 @@
         el.innerHTML = `<span class="plabel">Page ${n} of ${pdf.numPages}</span>`;
         el.appendChild(base); el.appendChild(cv); box.appendChild(el);
         await page.render({ canvasContext: base.getContext('2d'), viewport: vp }).promise;
-        const i = n - 1; sheetPages[i] = { el, cv, ctx: cv.getContext('2d') }; cv._lw = vp.width; cv._lh = vp.height; watchPage(i);
+        const i = n - 1; sheetPages[i] = { el, cv, ctx: cv.getContext('2d') }; cv._lw = vp.width; cv._lh = vp.height; cv._wall = base; watchPage(i);
         bindInk(cv, () => sheetInk[i] || [], l => sheetInk[i] = l, () => redrawSheetPage(i), 1240 / 1600 * 1.1, () => store('sheet', sheetInk));
         redrawSheetPage(i);
       }

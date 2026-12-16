@@ -1,7 +1,7 @@
 // Tools on a new problem (Tim, 6 Dec; lessons/player/tk/tk.js problemChanged / openBest, aplus.js openTool):
 // - the tool the player opens AUTOMATICALLY for a new problem replaces the one it opened for the last problem
 //   (auto tool windows are marked data-tk-auto="1");
-// - a tool the teacher opened by CLICKING is never closed automatically: the new problem's tool opens beside it;
+// - Tim 14 Dec: REPLACED. A new problem closes every tool (clicked or automatic); see checks 1-3 below.
 // - a click always ADDS a tool (and a click on an auto tool makes it the teacher's, kept at the next problem).
 // Then a spot-check on a sample of lessons from every grade (PK4-G5) and the intervention pathway, on slides and the
 // sheet (PDF) view: click a best tool, Next three times, count the tools left open.
@@ -38,63 +38,19 @@ const clickBest = async (p, n = 0) => { const b = p.locator('#guideBody .gbest-t
 
   if (process.env.SPOT !== 'only') {
     const U = `lessons/g2-add-1s-across-a-10/index.html${Q}`;
-    // ---- 1. Next twice: only the current problem's auto tool is open
+    // ---- 1-3 (Tim 14 Dec, replaces the 6 Dec rule): a new problem closes EVERY tool, clicked or automatic
     let p = await open(U);
     let s = await toBest(p); ok(!!s, '1: a problem with best tools');
     await clickBest(p); s = await state(p);
-    const K = s.panels[0] && s.panels[0].id;
-    ok(s.panels.length === 1 && !s.panels[0].auto, `1: a clicked tool is not auto ${JSON.stringify(s.panels)}`);
-    await next(p); s = await state(p);
-    ok(s.panels.filter(x => x.auto).length === 1 && s.panels.some(x => x.id === K), `1: Next: the new problem's tool opens beside the clicked one ${JSON.stringify(s.panels)}`);
-    if (SHOTS) await p.screenshot({ path: path.join(SHOTS, 'after_1_next.png') });
-    // close the clicked tool (its tab's ✕): only the auto tool is left
-    await p.evaluate(K => document.querySelector(`.ap-tab[data-id="tool:${K}"] .tx`).click(), K); await p.waitForTimeout(500);
+    ok(s.panels.length === 1, `1: a clicked tool opens ${JSON.stringify(s.panels)}`);
+    await p.evaluate(() => window.AwsajAplus.openTool('ruler')); await p.waitForTimeout(600); s = await state(p);
+    ok(s.panels.length === 2, `2: a tool from All tools adds ${JSON.stringify(s.panels)}`);
+    if (SHOTS) await p.screenshot({ path: path.join(SHOTS, 'before_next.png') });
     for (let i = 1; i <= 2; i++) {
       await next(p); s = await state(p);
-      const want = 'p-' + s.best[0];
-      ok(s.panels.length === 1 && s.panels[0].auto && s.panels[0].id === want, `1: Next ${i}: only the current problem's auto tool (${want}) is open ${s.pk} ${JSON.stringify(s.panels)}`);
-      ok(s.tabs.length === s.panels.length, `1: Next ${i}: one tool tab per open tool ${JSON.stringify(s.tabs)}`);
+      ok(s.panels.length === 0 && s.tabs.length === 0, `3: Next ${i}: every tool closed ${s.pk} ${JSON.stringify(s.panels)} ${JSON.stringify(s.tabs)}`);
     }
-    await p.context().close();
-
-    // ---- 2. a clicked tool survives Next (twice), beside one auto tool
-    p = await open(U); await toBest(p); await clickBest(p);
-    let K2 = (await state(p)).panels[0].id;
-    for (let i = 1; i <= 3; i++) {
-      await next(p); s = await state(p);
-      ok(s.panels.some(x => x.id === K2 && !x.auto), `2: Next ${i}: the clicked tool ${K2} is still open ${JSON.stringify(s.panels)}`);
-      ok(s.panels.filter(x => x.auto).length <= 1, `2: Next ${i}: at most one auto tool ${JSON.stringify(s.panels)}`);
-      ok(s.panels.length <= 2, `2: Next ${i}: no pile of tools ${JSON.stringify(s.panels)}`);
-    }
-    if (SHOTS) await p.screenshot({ path: path.join(SHOTS, 'after_3_next.png') });
-
-    // ---- 3. a click adds: another best tool clicked while an auto tool is open; a click on the auto tool keeps it
-    s = await state(p); const n0 = s.panels.length, autoId = (s.panels.find(x => x.auto) || {}).id;
-    const ids0 = new Set(s.panels.map(x => x.id));
-    const nb = await p.locator('#guideBody .gbest-top .gbb:not(.planned)').count();
-    let added = false;
-    for (let i = 0; i < nb && !added; i++) {
-      const k = await p.locator('#guideBody .gbest-top .gbb:not(.planned)').nth(i).evaluate(e => e.dataset.k);
-      if (k && ids0.has('p-' + k)) continue;
-      await clickBest(p, i); s = await state(p);
-      added = s.panels.length === n0 + 1;
-    }
-    ok(added, `3: a click adds a tool (${n0} -> ${s.panels.length}) ${JSON.stringify(s.panels)}`);
-    ok(!autoId || s.panels.some(x => x.id === autoId), `3: the auto tool is still there after the click`);
-    ok(s.panels.filter(x => !x.auto).length >= 2, `3: the clicked tools are not auto ${JSON.stringify(s.panels)}`);
-    // the Tools menu (All tools) adds too
-    await p.evaluate(() => window.AwsajAplus.openTool('ruler')); await p.waitForTimeout(600); s = await state(p);
-    ok(s.panels.some(x => x.id === 'p-ruler' && !x.auto), `3: a tool from All tools adds (not auto) ${JSON.stringify(s.panels)}`);
-    const keep = s.panels.filter(x => !x.auto).map(x => x.id);
-    await next(p); s = await state(p);
-    ok(keep.every(id => s.panels.some(x => x.id === id)), `3: every clicked tool survives Next ${JSON.stringify(s.panels)}`);
-    // a click on the open auto tool (no set-up) makes it the teacher's
-    const a = s.panels.find(x => x.auto);
-    if (a) {
-      await p.evaluate(k => window.AwsajAplus.openTool(k), a.id.slice(2)); await p.waitForTimeout(400);
-      await next(p); s = await state(p);
-      ok(s.panels.some(x => x.id === a.id && !x.auto), `3: an auto tool the teacher clicked is kept at the next problem ${JSON.stringify(s.panels)}`);
-    }
+    if (SHOTS) await p.screenshot({ path: path.join(SHOTS, 'after_next.png') });
     await p.context().close();
   }
 
@@ -132,8 +88,7 @@ const clickBest = async (p, n = 0) => { const b = p.locator('#guideBody .gbest-t
         C.tested++; if (maxOther > 1) C.pile++; if (lost) C.lost++;
         console.log(`  ${sm.g} ${sm.u} ${view}: clicked ${K}; others open at most ${maxOther} (auto ${maxAuto})${lost ? ', CLICKED TOOL CLOSED' : ''}`);
         if (process.env.SPOT !== 'only') {
-          ok(maxOther <= 1 && maxAuto <= 1, `4: ${sm.u} ${view}: tools do not pile up (${maxOther})`);
-          ok(!lost, `4: ${sm.u} ${view}: the clicked tool is never closed`);
+          ok(maxOther === 0 && maxAuto === 0 && lost, `4: ${sm.u} ${view}: every tool closes on Next (${maxOther} others left)`);
         }
       } catch (e) { ok(false, `4: ${sm.u} ${view}: crashed ${String(e.message).split('\n')[0]}`); }
       if (p) await p.context().close();

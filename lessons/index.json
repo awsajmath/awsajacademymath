@@ -3483,8 +3483,8 @@
    "title": "Convert to the 24 hour clock",
    "path": "lessons/g3-convert-to-the-24-hour-clock/",
    "sheet": "lessons/g3-convert-to-the-24-hour-clock/sheet.pdf",
-   "extra": null,
-   "slides": 17,
+   "extra": "lessons/g3-convert-to-the-24-hour-clock/extra.pdf",
+   "slides": 29,
    "wrm": "WRM Year 4 · Summer Block 3 · Step 4",
    "ccss": "3.MD.A.1"
   },
@@ -3494,8 +3494,8 @@
    "title": "Correspondence problems",
    "path": "lessons/g3-correspondence-problems/",
    "sheet": "lessons/g3-correspondence-problems/sheet.pdf",
-   "extra": null,
-   "slides": 17,
+   "extra": "lessons/g3-correspondence-problems/extra.pdf",
+   "slides": 29,
    "wrm": "WRM Year 4 · Spring Block 1 · Step 14",
    "ccss": "3.OA.A.3, 3.OA.D.8"
   },
@@ -3824,7 +3824,7 @@
    "path": "lessons/g3-find-the-rule-in-an-input-output-table/",
    "sheet": "lessons/g3-find-the-rule-in-an-input-output-table/sheet.pdf",
    "extra": "lessons/g3-find-the-rule-in-an-input-output-table/extra.pdf",
-   "slides": 18,
+   "slides": 29,
    "wrm": "Custom CCSS lesson · #24",
    "ccss": "3.OA.D.9"
   },
@@ -3948,7 +3948,7 @@
    "path": "lessons/g3-interpret-charts/",
    "sheet": "lessons/g3-interpret-charts/sheet.pdf",
    "extra": "lessons/g3-interpret-charts/extra.pdf",
-   "slides": 15,
+   "slides": 26,
    "wrm": "WRM Year 4 · Summer Block 5 · Step 1",
    "ccss": "3.MD.B.3"
   },
@@ -4118,7 +4118,7 @@
    "path": "lessons/g3-multiply-by-1-and-0/",
    "sheet": "lessons/g3-multiply-by-1-and-0/sheet.pdf",
    "extra": "lessons/g3-multiply-by-1-and-0/extra.pdf",
-   "slides": 21,
+   "slides": 29,
    "wrm": "WRM Year 4 · Autumn Block 4 · Step 11",
    "ccss": "3.OA.B.5"
   },
@@ -4354,7 +4354,7 @@
    "path": "lessons/g3-plot-coordinates/",
    "sheet": "lessons/g3-plot-coordinates/sheet.pdf",
    "extra": "lessons/g3-plot-coordinates/extra.pdf",
-   "slides": 21,
+   "slides": 29,
    "wrm": "WRM Year 4 · Summer Block 6 · Step 2",
    "ccss": "5.G.A.1, 5.G.A.2",
    "enrichment": true
@@ -5536,8 +5536,9 @@
    "title": "Follow a given rule to extend a number pattern",
    "path": "lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
    "sheet": "lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/sheet.pdf",
-   "slides": 18,
-   "wrm": "Custom CCSS lesson · #21",
+   "extra": "lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/extra.pdf",
+   "slides": 29,
+   "wrm": "Custom CCSS lesson · #35",
    "ccss": "4.OA.C.5"
   },
   {
@@ -6143,8 +6144,8 @@
    "title": "Round to 1 decimal place",
    "path": "lessons/g4-round-to-1-decimal-place/",
    "sheet": "lessons/g4-round-to-1-decimal-place/sheet.pdf",
-   "extra": null,
-   "slides": 17,
+   "extra": "lessons/g4-round-to-1-decimal-place/extra.pdf",
+   "slides": 29,
    "wrm": "WRM Year 5 · Spring Block 3 · Step 11",
    "ccss": "5.NBT.A.4"
   },
@@ -6177,7 +6178,7 @@
    "path": "lessons/g4-round-to-the-nearest-whole-number/",
    "sheet": "lessons/g4-round-to-the-nearest-whole-number/sheet.pdf",
    "extra": "lessons/g4-round-to-the-nearest-whole-number/extra.pdf",
-   "slides": 18,
+   "slides": 29,
    "wrm": "WRM Year 5 · Spring Block 3 · Step 10",
    "ccss": "5.NBT.A.4"
   },
@@ -6373,8 +6374,8 @@
    "title": "Translation with coordinates",
    "path": "lessons/g4-translation-with-coordinates/",
    "sheet": "lessons/g4-translation-with-coordinates/sheet.pdf",
-   "extra": null,
-   "slides": 17,
+   "extra": "lessons/g4-translation-with-coordinates/extra.pdf",
+   "slides": 29,
    "wrm": "WRM Year 5 · Summer Block 2 · Step 4",
    "ccss": "4.G.A.1, 5.G.A.1",
    "enrichment": true
@@ -6727,7 +6728,7 @@
    "path": "lessons/g5-compare-and-order-denominator/",
    "sheet": "lessons/g5-compare-and-order-denominator/sheet.pdf",
    "extra": "lessons/g5-compare-and-order-denominator/extra.pdf",
-   "slides": 22,
+   "slides": 29,
    "wrm": "WRM Year 6 · Autumn Block 3 · Step 3",
    "ccss": "4.NF.A.2"
   },
@@ -6738,7 +6739,7 @@
    "path": "lessons/g5-compare-and-order-numerator/",
    "sheet": "lessons/g5-compare-and-order-numerator/sheet.pdf",
    "extra": "lessons/g5-compare-and-order-numerator/extra.pdf",
-   "slides": 18,
+   "slides": 29,
    "wrm": "WRM Year 6 · Autumn Block 3 · Step 4",
    "ccss": "4.NF.A.2"
   },
@@ -7079,8 +7080,8 @@
    "title": "Formulae",
    "path": "lessons/g5-formulae/",
    "sheet": "lessons/g5-formulae/sheet.pdf",
-   "extra": null,
-   "slides": 17,
+   "extra": "lessons/g5-formulae/extra.pdf",
+   "slides": 29,
    "wrm": "WRM Year 6 · Spring Block 2 · Step 5",
    "ccss": "5.OA.A.2, 6.EE.A.2.C",
    "enrichment": true
@@ -7168,8 +7169,8 @@
    "title": "Introduction to long division",
    "path": "lessons/g5-introduction-to-long-division/",
    "sheet": "lessons/g5-introduction-to-long-division/sheet.pdf",
-   "extra": null,
-   "slides": 17,
+   "extra": "lessons/g5-introduction-to-long-division/extra.pdf",
+   "slides": 29,
    "wrm": "WRM Year 6 · Autumn Block 2 · Step 11",
    "ccss": "5.NBT.B.6"
   },
@@ -7762,8 +7763,8 @@
    "title": "Solve 1-step equations",
    "path": "lessons/g5-solve-1-step-equations/",
    "sheet": "lessons/g5-solve-1-step-equations/sheet.pdf",
-   "extra": null,
-   "slides": 17,
+   "extra": "lessons/g5-solve-1-step-equations/extra.pdf",
+   "slides": 29,
    "wrm": "WRM Year 6 · Spring Block 2 · Step 7",
    "ccss": "6.EE.B.7",
    "enrichment": true
@@ -9982,8 +9983,8 @@
    "title": "Explore mapping",
    "path": "lessons/pk-explore-mapping/",
    "sheet": "lessons/pk-explore-mapping/sheet.pdf",
-   "extra": null,
-   "slides": 19,
+   "extra": "lessons/pk-explore-mapping/extra.pdf",
+   "slides": 24,
    "wrm": "WRM Reception · Summer Block 5 · Step 8",
    "ccss": "K.G.A.1"
   },
@@ -10015,8 +10016,8 @@
    "title": "Explore simple patterns",
    "path": "lessons/pk-explore-simple-patterns/",
    "sheet": "lessons/pk-explore-simple-patterns/sheet.pdf",
-   "extra": null,
-   "slides": 19,
+   "extra": "lessons/pk-explore-simple-patterns/extra.pdf",
+   "slides": 24,
    "wrm": "WRM Reception · Autumn Block 2 · Step 4",
    "ccss": "Pre-K readiness (patterns; leads to K.OA)"
   },
@@ -10114,8 +10115,8 @@
    "title": "Find a balance",
    "path": "lessons/pk-find-a-balance/",
    "sheet": "lessons/pk-find-a-balance/sheet.pdf",
-   "extra": null,
-   "slides": 18,
+   "extra": "lessons/pk-find-a-balance/extra.pdf",
+   "slides": 23,
    "wrm": "WRM Reception · Spring Block 2 · Step 2",
    "ccss": "K.MD.A.2"
   },

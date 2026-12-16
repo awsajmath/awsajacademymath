@@ -1,0 +1,5026 @@
+{
+ "strand": "Fractions, Decimals and Percentages",
+ "skills": [
+  {
+   "id": "equal-parts",
+   "name": "Equal parts of a whole",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sharing",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-decompose-shapes",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "GAP:gap-k-equal-parts",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-a-half-of-an-object-or-a-shape",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-a-quarter-of-an-object-or-a-shape",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-equal-and-unequal-parts",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-understand-the-whole",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-understand-the-whole",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "name-fractions",
+   "name": "Name and write fractions",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sharing",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-a-half-of-an-object-or-a-shape",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-a-quarter-of-an-object-or-a-shape",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-recognise-a-half",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-recognise-a-quarter",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-unit-fractions",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-non-unit-fractions",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-understand-the-denominators-of-unit-fractions",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-understand-the-numerators-of-non-unit-fractions",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-understand-the-numerators-of-non-unit-fractions",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "fraction-of-amount",
+   "name": "Fraction of an amount",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sharing",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-even-and-odd-sharing",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-find-a-half-of-a-quantity",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-find-a-half",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-find-a-quarter",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-unit-fractions-of-a-set-of-objects",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-non-unit-fractions-of-a-set-of-objects",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-calculate-a-fraction-of-a-quantity",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-fraction-of-an-amount",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "number-line",
+   "name": "Fractions on a number line",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sharing",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-the-number-line",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-count-in-fractions-up-to-a-whole",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-fractions-on-a-number-line",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-fractions-on-a-number-line",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-number-lines-with-mixed-numbers",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-equivalent-fractions-on-a-number-line",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "compare-fractions",
+   "name": "Compare and order fractions",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sharing",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-a-quarter-of-an-object-or-a-shape",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-unit-fractions",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-compare-and-order-unit-fractions",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-compare-and-order-non-unit-fractions",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-compare-and-order-non-unit-fractions",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-compare-fractions-less-than-1",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-compare-and-order-denominator",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "equivalent",
+   "name": "Equivalent fractions",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sharing",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-a-quarter-of-an-object-or-a-shape",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-equivalent-fractions-as-bar-models",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-equivalent-fractions-on-a-number-line",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-equivalent-fraction-families",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-find-fractions-equivalent-to-a-unit-fraction",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-recognise-equivalent-fractions",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-equivalent-fractions-and-simplifying",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "add-subtract",
+   "name": "Add and subtract fractions",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sharing",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-a-quarter-of-an-object-or-a-shape",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-non-unit-fractions",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-fractions",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-add-two-or-more-fractions",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-subtract-two-fractions",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-add-and-subtract-fractions-with-the-same-denominator",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-add-fractions-within-1",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-subtract-fractions",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-add-two-mixed-numbers",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-subtract-from-a-mixed-number-breaking-the-whole",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-add-and-subtract-simple-fractions",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-add-and-subtract-any-two-fractions",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-add-mixed-numbers",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-subtract-mixed-numbers",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "mixed-numbers",
+   "name": "Mixed numbers and improper fractions",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sharing",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-a-half-of-an-object-or-a-shape",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-count-in-fractions-up-to-a-whole",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-understand-the-whole",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-understand-improper-fractions",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-convert-improper-fractions-to-mixed-numbers",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-convert-mixed-numbers-to-improper-fractions",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "multiply-divide",
+   "name": "Multiply and divide fractions",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sharing",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-a-quarter-of-an-object-or-a-shape",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-non-unit-fractions",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-fractions",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-add-two-or-more-fractions",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-multiply-a-unit-fraction-by-an-integer",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-multiply-a-non-unit-fraction-by-an-integer",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-multiply-fractions-by-integers",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-multiply-fractions-by-fractions",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-multiplication-as-scaling",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-divide-a-fraction-by-an-integer",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-divide-any-fraction-by-an-integer",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-divide-a-whole-number-by-a-unit-fraction",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "decimal-notation",
+   "name": "Fractions as decimals",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sharing",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-a-quarter-of-an-object-or-a-shape",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-non-unit-fractions",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-understand-the-numerators-of-non-unit-fractions",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-tenths-as-fractions",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-tenths-as-decimals",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-hundredths-as-fractions",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-hundredths-as-decimals",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-equivalent-fractions-and-decimals-tenths",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-equivalent-fractions-and-decimals-hundredths",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-equivalent-fractions-and-decimals",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-decimal-and-fraction-equivalents",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-fractions-as-division",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "decimal-place-value",
+   "name": "Decimal place value",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-build-numbers-beyond-10-10-13",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-partition-into-tens-and-ones",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-partition-numbers-to-100",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-partition-numbers-to-1000",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-tenths-on-a-place-value-chart",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-hundredths-on-a-place-value-chart",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-decimals-up-to-2-decimal-places",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-thousandths-as-decimals",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-thousandths-on-a-place-value-chart",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-place-value-within-1",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-place-value-integers-and-decimals",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "compare-round-decimals",
+   "name": "Compare and round decimals",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-compare-numbers-to-10",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-compare-any-two-numbers",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-compare-numbers",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-compare-numbers-to-1000",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-compare-decimals",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-order-and-compare-decimals-same-number-of-decimal-places",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-round-to-the-nearest-whole-number",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-round-decimals",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "decimal-add-subtract",
+   "name": "Add and subtract decimals",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-add-more",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-add-ones-using-number-bonds",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-add-two-2-digit-numbers-across-a-10",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-add-two-numbers-across-a-10",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-add-two-4-digit-numbers-one-exchange",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-make-a-whole-with-tenths",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-add-decimals-with-the-same-number-of-decimal-places",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-add-and-subtract-decimals",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "decimal-multiply-divide",
+   "name": "Multiply and divide decimals",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-grouping",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-tens-to-100",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-the-10-times-table",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-multiples-of-10",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-divide-a-1-digit-number-by-10",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-multiply-and-divide-decimals-missing-values",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-multiply-decimals-by-integers",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-multiply-decimals-by-decimals",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-divide-decimals-by-integers",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-divide-by-a-decimal",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "percentages",
+   "name": "Percentages",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-sharing",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-a-quarter-of-an-object-or-a-shape",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-non-unit-fractions",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-understand-the-numerators-of-non-unit-fractions",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-hundredths-as-fractions",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-understand-percentages",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-understand-percentages",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-fractions-to-percentages",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-equivalent-fractions-decimals-and-percentages",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-percentage-of-an-amount-one-step",
+     "key": true
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "slug": "k-recognise-a-half-of-an-object-or-a-shape",
+   "grade": "K",
+   "skills": [
+    "equal-parts",
+    "name-fractions"
+   ],
+   "requires": [
+    "GAP:gap-k-equal-parts",
+    "pk-sharing",
+    "pk-decompose-shapes"
+   ],
+   "ladder": [
+    "pk-decompose-shapes",
+    "pk-sharing"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "K rung of most fraction ladders. Needs the K equal parts gap lesson first."
+  },
+  {
+   "slug": "k-find-a-half-of-an-object-or-a-shape",
+   "grade": "K",
+   "skills": [
+    "equal-parts"
+   ],
+   "requires": [
+    "k-recognise-a-half-of-an-object-or-a-shape"
+   ],
+   "ladder": [
+    "pk-decompose-shapes",
+    "pk-sharing"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-recognise-a-half-of-a-quantity",
+   "grade": "K",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "k-make-equal-groups-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape"
+   ],
+   "ladder": [
+    "pk-even-and-odd-sharing"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-find-a-half-of-a-quantity",
+   "grade": "K",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "k-recognise-a-half-of-a-quantity",
+    "k-make-equal-groups-sharing"
+   ],
+   "ladder": [
+    "pk-even-and-odd-sharing"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "K rung of the fraction of an amount ladder."
+  },
+  {
+   "slug": "k-recognise-a-quarter-of-an-object-or-a-shape",
+   "grade": "K",
+   "skills": [
+    "equal-parts",
+    "name-fractions"
+   ],
+   "requires": [
+    "k-find-a-half-of-an-object-or-a-shape",
+    "k-recognise-a-half-of-an-object-or-a-shape"
+   ],
+   "ladder": [
+    "pk-decompose-shapes",
+    "pk-sharing"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-find-a-quarter-of-an-object-or-a-shape",
+   "grade": "K",
+   "skills": [
+    "equal-parts"
+   ],
+   "requires": [
+    "k-recognise-a-quarter-of-an-object-or-a-shape"
+   ],
+   "ladder": [
+    "pk-decompose-shapes",
+    "pk-sharing"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-recognise-a-quarter-of-a-quantity",
+   "grade": "K",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "k-find-a-half-of-a-quantity"
+   ],
+   "ladder": [
+    "pk-sharing"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-find-a-quarter-of-a-quantity",
+   "grade": "K",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "k-recognise-a-quarter-of-a-quantity",
+    "k-make-equal-groups-sharing"
+   ],
+   "ladder": [
+    "pk-sharing"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-introduction-to-parts-and-whole",
+   "grade": "G1",
+   "skills": [
+    "equal-parts"
+   ],
+   "requires": [
+    "k-introduce-parts-and-wholes"
+   ],
+   "ladder": [
+    "pk-composition",
+    "k-introduce-parts-and-wholes"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Part and whole of objects and numbers, not yet equal parts."
+  },
+  {
+   "slug": "g1-equal-and-unequal-parts",
+   "grade": "G1",
+   "skills": [
+    "equal-parts"
+   ],
+   "requires": [
+    "g1-introduction-to-parts-and-whole",
+    "GAP:gap-k-equal-parts",
+    "k-recognise-a-half-of-an-object-or-a-shape"
+   ],
+   "ladder": [
+    "pk-decompose-shapes",
+    "pk-sharing",
+    "GAP:gap-k-equal-parts"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-recognise-a-half",
+   "grade": "G1",
+   "skills": [
+    "name-fractions"
+   ],
+   "requires": [
+    "g1-equal-and-unequal-parts",
+    "k-recognise-a-half-of-an-object-or-a-shape"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-find-a-half",
+   "grade": "G1",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "g1-recognise-a-half",
+    "k-find-a-half-of-a-quantity",
+    "g1-make-equal-groups-sharing"
+   ],
+   "ladder": [
+    "pk-even-and-odd-sharing",
+    "k-find-a-half-of-a-quantity"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-recognise-a-quarter",
+   "grade": "G1",
+   "skills": [
+    "name-fractions"
+   ],
+   "requires": [
+    "g1-recognise-a-half",
+    "k-recognise-a-quarter-of-an-object-or-a-shape"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-find-a-quarter",
+   "grade": "G1",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "g1-recognise-a-quarter",
+    "g1-find-a-half",
+    "k-find-a-quarter-of-a-quantity"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-find-a-quarter-of-a-quantity"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-recognise-a-third",
+   "grade": "G1",
+   "skills": [
+    "name-fractions"
+   ],
+   "requires": [
+    "g1-recognise-a-quarter",
+    "g1-equal-and-unequal-parts"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "No CCSS code in the inventory: it is 2.G.A.3 (thirds)."
+  },
+  {
+   "slug": "g1-find-a-third",
+   "grade": "G1",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "g1-recognise-a-third",
+    "g1-find-a-quarter"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-find-a-quarter-of-a-quantity"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-find-the-whole",
+   "grade": "G1",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "g1-find-a-quarter",
+    "g1-find-a-half"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-find-a-half-of-a-quantity"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Inverse problem (part to whole). The old map used it as the G1 rung of every fraction chain."
+  },
+  {
+   "slug": "g1-unit-fractions",
+   "grade": "G1",
+   "skills": [
+    "name-fractions"
+   ],
+   "requires": [
+    "g1-recognise-a-quarter",
+    "g1-recognise-a-half"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "k-recognise-a-quarter-of-an-object-or-a-shape"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-non-unit-fractions",
+   "grade": "G1",
+   "skills": [
+    "name-fractions"
+   ],
+   "requires": [
+    "g1-unit-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+   "grade": "G1",
+   "skills": [
+    "equivalent"
+   ],
+   "requires": [
+    "g1-non-unit-fractions",
+    "g1-recognise-a-quarter"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "G1 rung of the equivalent fractions ladder."
+  },
+  {
+   "slug": "g1-recognise-three-quarters",
+   "grade": "G1",
+   "skills": [
+    "name-fractions"
+   ],
+   "requires": [
+    "g1-non-unit-fractions",
+    "g1-recognise-a-quarter"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-find-three-quarters",
+   "grade": "G1",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "g1-recognise-three-quarters",
+    "g1-find-a-quarter"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-find-a-quarter-of-a-quantity"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-count-in-fractions-up-to-a-whole",
+   "grade": "G1",
+   "skills": [
+    "number-line",
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g1-non-unit-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "G1 rung for number line, whole and mixed number ladders."
+  },
+  {
+   "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+   "grade": "G2",
+   "skills": [
+    "equal-parts"
+   ],
+   "requires": [
+    "g1-equal-and-unequal-parts",
+    "g1-use-arrays"
+   ],
+   "ladder": [
+    "pk-decompose-shapes",
+    "k-make-arrays",
+    "g1-equal-and-unequal-parts"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "2.G.A.2: leads to arrays and area more than to fractions. See strand_moves."
+  },
+  {
+   "slug": "g2-understand-the-denominators-of-unit-fractions",
+   "grade": "G2",
+   "skills": [
+    "name-fractions"
+   ],
+   "requires": [
+    "g1-unit-fractions",
+    "g1-equal-and-unequal-parts"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "g1-unit-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-compare-and-order-unit-fractions",
+   "grade": "G2",
+   "skills": [
+    "compare-fractions"
+   ],
+   "requires": [
+    "g2-understand-the-denominators-of-unit-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-unit-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-understand-the-numerators-of-non-unit-fractions",
+   "grade": "G2",
+   "skills": [
+    "name-fractions"
+   ],
+   "requires": [
+    "g2-understand-the-denominators-of-unit-fractions",
+    "g1-non-unit-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-understand-the-whole",
+   "grade": "G2",
+   "skills": [
+    "equal-parts",
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g1-count-in-fractions-up-to-a-whole"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "g1-count-in-fractions-up-to-a-whole"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-compare-and-order-non-unit-fractions",
+   "grade": "G2",
+   "skills": [
+    "compare-fractions"
+   ],
+   "requires": [
+    "g2-compare-and-order-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-fractions-and-scales",
+   "grade": "G2",
+   "skills": [
+    "number-line"
+   ],
+   "requires": [
+    "g2-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "k-the-number-line",
+    "g1-count-in-fractions-up-to-a-whole"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "No CCSS code. Reading a scale between 0 and 1."
+  },
+  {
+   "slug": "g2-fractions-on-a-number-line",
+   "grade": "G2",
+   "skills": [
+    "number-line"
+   ],
+   "requires": [
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g2-understand-the-whole",
+    "g2-number-line-to-100"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "k-the-number-line",
+    "g1-count-in-fractions-up-to-a-whole"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-count-in-fractions-on-a-number-line",
+   "grade": "G2",
+   "skills": [
+    "number-line"
+   ],
+   "requires": [
+    "g2-fractions-on-a-number-line"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "k-the-number-line",
+    "g1-count-in-fractions-up-to-a-whole"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-equivalent-fractions-on-a-number-line",
+   "grade": "G2",
+   "skills": [
+    "equivalent",
+    "number-line"
+   ],
+   "requires": [
+    "g2-count-in-fractions-on-a-number-line"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-recognise-the-equivalence-of-a-half-and-two-quarters"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-equivalent-fractions-as-bar-models",
+   "grade": "G2",
+   "skills": [
+    "equivalent"
+   ],
+   "requires": [
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g2-equivalent-fractions-on-a-number-line"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-recognise-the-equivalence-of-a-half-and-two-quarters"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-add-fractions",
+   "grade": "G2",
+   "skills": [
+    "add-subtract"
+   ],
+   "requires": [
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g1-count-in-fractions-up-to-a-whole"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "4.NF.B.3 content taught early. G2 rung of the add and subtract ladder."
+  },
+  {
+   "slug": "g2-subtract-fractions",
+   "grade": "G2",
+   "skills": [
+    "add-subtract"
+   ],
+   "requires": [
+    "g2-add-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-partition-the-whole",
+   "grade": "G2",
+   "skills": [
+    "add-subtract",
+    "equal-parts"
+   ],
+   "requires": [
+    "g2-add-fractions",
+    "g2-understand-the-whole"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-unit-fractions-of-a-set-of-objects",
+   "grade": "G2",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "g2-understand-the-denominators-of-unit-fractions",
+    "g1-find-a-quarter",
+    "g2-sharing-and-grouping"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-find-a-half-of-a-quantity",
+    "g1-find-a-half"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-non-unit-fractions-of-a-set-of-objects",
+   "grade": "G2",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "g2-unit-fractions-of-a-set-of-objects",
+    "g2-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-find-a-half-of-a-quantity",
+    "g1-find-three-quarters"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-reasoning-with-fractions-of-an-amount",
+   "grade": "G2",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "g2-non-unit-fractions-of-a-set-of-objects",
+    "g1-find-the-whole"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-find-a-half-of-a-quantity",
+    "g1-find-the-whole"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-understand-the-whole",
+   "grade": "G3",
+   "skills": [
+    "equal-parts",
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g2-understand-the-whole"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "g1-count-in-fractions-up-to-a-whole",
+    "g2-understand-the-whole"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-understand-the-numerators-of-non-unit-fractions",
+   "grade": "G3",
+   "skills": [
+    "name-fractions"
+   ],
+   "requires": [
+    "g3-understand-the-whole",
+    "g2-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Same title as the G2 lesson; this is the paced G3 version."
+  },
+  {
+   "slug": "g3-compare-and-order-non-unit-fractions",
+   "grade": "G3",
+   "skills": [
+    "compare-fractions"
+   ],
+   "requires": [
+    "g3-understand-the-numerators-of-non-unit-fractions",
+    "g2-compare-and-order-non-unit-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-unit-fractions",
+    "g2-compare-and-order-non-unit-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-fractions-on-a-number-line",
+   "grade": "G3",
+   "skills": [
+    "number-line"
+   ],
+   "requires": [
+    "g3-understand-the-numerators-of-non-unit-fractions",
+    "g2-fractions-on-a-number-line"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "k-the-number-line",
+    "g1-count-in-fractions-up-to-a-whole",
+    "g2-fractions-on-a-number-line"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-count-beyond-1",
+   "grade": "G3",
+   "skills": [
+    "mixed-numbers",
+    "number-line"
+   ],
+   "requires": [
+    "g3-understand-the-whole",
+    "g2-count-in-fractions-on-a-number-line"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "g1-count-in-fractions-up-to-a-whole",
+    "g2-count-in-fractions-on-a-number-line"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-partition-a-mixed-number",
+   "grade": "G3",
+   "skills": [
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g3-count-beyond-1"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "g1-count-in-fractions-up-to-a-whole",
+    "g2-understand-the-whole"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-number-lines-with-mixed-numbers",
+   "grade": "G3",
+   "skills": [
+    "number-line",
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g3-partition-a-mixed-number",
+    "g3-fractions-on-a-number-line"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "k-the-number-line",
+    "g1-count-in-fractions-up-to-a-whole",
+    "g2-fractions-on-a-number-line"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-compare-and-order-mixed-numbers",
+   "grade": "G3",
+   "skills": [
+    "compare-fractions",
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g3-number-lines-with-mixed-numbers",
+    "g3-compare-and-order-non-unit-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-unit-fractions",
+    "g2-compare-and-order-non-unit-fractions"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-understand-improper-fractions",
+   "grade": "G3",
+   "skills": [
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g3-count-beyond-1",
+    "g3-understand-the-whole"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "g1-count-in-fractions-up-to-a-whole",
+    "g2-understand-the-whole"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-convert-mixed-numbers-to-improper-fractions",
+   "grade": "G3",
+   "skills": [
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g3-understand-improper-fractions",
+    "g3-partition-a-mixed-number"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "g1-count-in-fractions-up-to-a-whole",
+    "g2-understand-the-whole"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Taught again, paced, in G4."
+  },
+  {
+   "slug": "g3-convert-improper-fractions-to-mixed-numbers",
+   "grade": "G3",
+   "skills": [
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g3-convert-mixed-numbers-to-improper-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "g1-count-in-fractions-up-to-a-whole",
+    "g2-understand-the-whole"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Taught again, paced, in G4."
+  },
+  {
+   "slug": "g3-equivalent-fractions-on-a-number-line",
+   "grade": "G3",
+   "skills": [
+    "equivalent",
+    "number-line"
+   ],
+   "requires": [
+    "g3-fractions-on-a-number-line",
+    "g2-equivalent-fractions-on-a-number-line"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+    "g2-equivalent-fractions-on-a-number-line"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-equivalent-fraction-families",
+   "grade": "G3",
+   "skills": [
+    "equivalent"
+   ],
+   "requires": [
+    "g3-equivalent-fractions-on-a-number-line",
+    "g2-equivalent-fractions-as-bar-models"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+    "g2-equivalent-fractions-as-bar-models"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-add-two-or-more-fractions",
+   "grade": "G3",
+   "skills": [
+    "add-subtract"
+   ],
+   "requires": [
+    "g3-understand-the-numerators-of-non-unit-fractions",
+    "g2-add-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-add-fractions-and-mixed-numbers",
+   "grade": "G3",
+   "skills": [
+    "add-subtract",
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g3-add-two-or-more-fractions",
+    "g3-partition-a-mixed-number"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-subtract-two-fractions",
+   "grade": "G3",
+   "skills": [
+    "add-subtract"
+   ],
+   "requires": [
+    "g3-add-two-or-more-fractions",
+    "g2-subtract-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-subtract-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-subtract-from-whole-amounts",
+   "grade": "G3",
+   "skills": [
+    "add-subtract"
+   ],
+   "requires": [
+    "g3-subtract-two-fractions",
+    "g3-understand-the-whole"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-partition-the-whole"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-subtract-from-mixed-numbers",
+   "grade": "G3",
+   "skills": [
+    "add-subtract",
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g3-subtract-from-whole-amounts",
+    "g3-partition-a-mixed-number"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-subtract-fractions"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-tenths-as-fractions",
+   "grade": "G3",
+   "skills": [
+    "decimal-notation",
+    "name-fractions"
+   ],
+   "requires": [
+    "g3-understand-the-numerators-of-non-unit-fractions",
+    "g3-understand-the-whole"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-tenths-as-decimals",
+   "grade": "G3",
+   "skills": [
+    "decimal-notation"
+   ],
+   "requires": [
+    "g3-tenths-as-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-tenths-on-a-place-value-chart",
+   "grade": "G3",
+   "skills": [
+    "decimal-place-value"
+   ],
+   "requires": [
+    "g3-tenths-as-decimals",
+    "g3-partition-numbers-to-1000"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones",
+    "g1-partition-numbers-to-100",
+    "g2-partition-numbers-to-1000"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-tenths-on-a-number-line",
+   "grade": "G3",
+   "skills": [
+    "number-line",
+    "decimal-notation"
+   ],
+   "requires": [
+    "g3-tenths-as-decimals",
+    "g3-fractions-on-a-number-line"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "k-the-number-line",
+    "g1-count-in-fractions-up-to-a-whole",
+    "g2-fractions-on-a-number-line"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-divide-a-1-digit-number-by-10",
+   "grade": "G3",
+   "skills": [
+    "decimal-multiply-divide"
+   ],
+   "requires": [
+    "g3-tenths-on-a-place-value-chart",
+    "g3-divide-by-10"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-tens-to-100",
+    "g1-the-10-times-table",
+    "g2-multiples-of-10"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-divide-a-2-digit-number-by-10",
+   "grade": "G3",
+   "skills": [
+    "decimal-multiply-divide"
+   ],
+   "requires": [
+    "g3-divide-a-1-digit-number-by-10"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-tens-to-100",
+    "g1-the-10-times-table",
+    "g2-multiples-of-10"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-hundredths-as-fractions",
+   "grade": "G3",
+   "skills": [
+    "decimal-notation",
+    "name-fractions"
+   ],
+   "requires": [
+    "g3-tenths-as-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-hundredths-as-decimals",
+   "grade": "G3",
+   "skills": [
+    "decimal-notation"
+   ],
+   "requires": [
+    "g3-hundredths-as-fractions",
+    "g3-tenths-as-decimals"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-hundredths-on-a-place-value-chart",
+   "grade": "G3",
+   "skills": [
+    "decimal-place-value"
+   ],
+   "requires": [
+    "g3-hundredths-as-decimals",
+    "g3-tenths-on-a-place-value-chart"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones",
+    "g1-partition-numbers-to-100",
+    "g2-partition-numbers-to-1000"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-divide-a-1-or-2-digit-number-by-100",
+   "grade": "G3",
+   "skills": [
+    "decimal-multiply-divide"
+   ],
+   "requires": [
+    "g3-hundredths-on-a-place-value-chart",
+    "g3-divide-a-2-digit-number-by-10",
+    "g3-divide-by-100"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-tens-to-100",
+    "g1-the-10-times-table",
+    "g2-multiples-of-10"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-make-a-whole-with-tenths",
+   "grade": "G3",
+   "skills": [
+    "decimal-add-subtract"
+   ],
+   "requires": [
+    "g3-tenths-as-decimals",
+    "g1-bonds-to-10"
+   ],
+   "ladder": [
+    "pk-bonds-to-10-2-parts",
+    "k-number-bonds-to-10",
+    "g1-bonds-to-10",
+    "g2-complements-to-100"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-make-a-whole-with-hundredths",
+   "grade": "G3",
+   "skills": [
+    "decimal-add-subtract"
+   ],
+   "requires": [
+    "g3-make-a-whole-with-tenths",
+    "g3-hundredths-as-decimals",
+    "g2-complements-to-100"
+   ],
+   "ladder": [
+    "pk-bonds-to-10-2-parts",
+    "k-number-bonds-to-10",
+    "g1-bonds-to-100-tens",
+    "g2-complements-to-100"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-partition-decimals",
+   "grade": "G3",
+   "skills": [
+    "decimal-place-value"
+   ],
+   "requires": [
+    "g3-hundredths-on-a-place-value-chart"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones",
+    "g1-partition-numbers-to-100",
+    "g2-partition-numbers-to-1000"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-flexibly-partition-decimals",
+   "grade": "G3",
+   "skills": [
+    "decimal-place-value"
+   ],
+   "requires": [
+    "g3-partition-decimals"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones",
+    "g1-flexibly-partition-numbers-to-100",
+    "g2-flexible-partitioning-of-numbers-to-1000"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-compare-decimals",
+   "grade": "G3",
+   "skills": [
+    "compare-round-decimals"
+   ],
+   "requires": [
+    "g3-hundredths-on-a-place-value-chart",
+    "g2-compare-numbers-to-1000"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-compare-any-two-numbers",
+    "g1-compare-numbers",
+    "g2-compare-numbers-to-1000"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-order-decimals",
+   "grade": "G3",
+   "skills": [
+    "compare-round-decimals"
+   ],
+   "requires": [
+    "g3-compare-decimals"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-compare-any-two-numbers",
+    "g1-compare-numbers",
+    "g2-order-numbers-to-1000"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-round-to-the-nearest-whole-number",
+   "grade": "G3",
+   "skills": [
+    "compare-round-decimals"
+   ],
+   "requires": [
+    "g3-tenths-on-a-number-line",
+    "g3-round-to-the-nearest-10"
+   ],
+   "ladder": [
+    "pk-1-more",
+    "k-estimate-on-a-number-line-to-20",
+    "g1-estimate-numbers-on-a-number-line",
+    "g2-estimate-on-a-number-line-to-1000"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "No CCSS code in the inventory: 5.NBT.A.4. Same title as the paced G4 lesson. PK rung is a loose fit."
+  },
+  {
+   "slug": "g3-halves-and-quarters-as-decimals",
+   "grade": "G3",
+   "skills": [
+    "decimal-notation",
+    "equivalent"
+   ],
+   "requires": [
+    "g3-hundredths-as-decimals",
+    "g3-equivalent-fraction-families"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-find-fractions-equivalent-to-a-unit-fraction",
+   "grade": "G4",
+   "skills": [
+    "equivalent"
+   ],
+   "requires": [
+    "g3-equivalent-fraction-families"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+    "g2-equivalent-fractions-as-bar-models",
+    "g3-equivalent-fraction-families"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+   "grade": "G4",
+   "skills": [
+    "equivalent"
+   ],
+   "requires": [
+    "g4-find-fractions-equivalent-to-a-unit-fraction",
+    "g3-equivalent-fraction-families"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+    "g2-equivalent-fractions-as-bar-models",
+    "g3-equivalent-fraction-families"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-recognise-equivalent-fractions",
+   "grade": "G4",
+   "skills": [
+    "equivalent"
+   ],
+   "requires": [
+    "g4-find-fractions-equivalent-to-a-non-unit-fraction"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+    "g2-equivalent-fractions-as-bar-models",
+    "g3-equivalent-fraction-families"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-convert-improper-fractions-to-mixed-numbers",
+   "grade": "G4",
+   "skills": [
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g3-understand-improper-fractions",
+    "g3-convert-improper-fractions-to-mixed-numbers"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "g1-count-in-fractions-up-to-a-whole",
+    "g2-understand-the-whole",
+    "g3-understand-improper-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-convert-mixed-numbers-to-improper-fractions",
+   "grade": "G4",
+   "skills": [
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g4-convert-improper-fractions-to-mixed-numbers",
+    "g3-convert-mixed-numbers-to-improper-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "g1-count-in-fractions-up-to-a-whole",
+    "g2-understand-the-whole",
+    "g3-understand-improper-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-compare-fractions-less-than-1",
+   "grade": "G4",
+   "skills": [
+    "compare-fractions"
+   ],
+   "requires": [
+    "g4-recognise-equivalent-fractions",
+    "g3-compare-and-order-non-unit-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-unit-fractions",
+    "g2-compare-and-order-non-unit-fractions",
+    "g3-compare-and-order-non-unit-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-order-fractions-less-than-1",
+   "grade": "G4",
+   "skills": [
+    "compare-fractions"
+   ],
+   "requires": [
+    "g4-compare-fractions-less-than-1"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-unit-fractions",
+    "g2-compare-and-order-non-unit-fractions",
+    "g3-compare-and-order-non-unit-fractions"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-compare-and-order-fractions-greater-than-1",
+   "grade": "G4",
+   "skills": [
+    "compare-fractions",
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g4-order-fractions-less-than-1",
+    "g4-convert-mixed-numbers-to-improper-fractions",
+    "g3-compare-and-order-mixed-numbers"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-unit-fractions",
+    "g2-compare-and-order-non-unit-fractions",
+    "g3-compare-and-order-mixed-numbers"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
+   "grade": "G4",
+   "skills": [
+    "add-subtract",
+    "name-fractions"
+   ],
+   "requires": [
+    "g3-add-two-or-more-fractions",
+    "g3-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-add-and-subtract-fractions-with-the-same-denominator",
+   "grade": "G4",
+   "skills": [
+    "add-subtract"
+   ],
+   "requires": [
+    "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
+    "g3-add-two-or-more-fractions",
+    "g3-subtract-two-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions",
+    "g3-subtract-two-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-add-fractions-within-1",
+   "grade": "G4",
+   "skills": [
+    "add-subtract"
+   ],
+   "requires": [
+    "g4-add-and-subtract-fractions-with-the-same-denominator",
+    "g4-find-fractions-equivalent-to-a-non-unit-fraction"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Unlike but related denominators (one is a multiple of the other)."
+  },
+  {
+   "slug": "g4-add-fractions-with-total-greater-than-1",
+   "grade": "G4",
+   "skills": [
+    "add-subtract",
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g4-add-fractions-within-1",
+    "g4-convert-improper-fractions-to-mixed-numbers"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-add-to-a-mixed-number",
+   "grade": "G4",
+   "skills": [
+    "add-subtract",
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g4-add-fractions-with-total-greater-than-1",
+    "g3-add-fractions-and-mixed-numbers"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-fractions-and-mixed-numbers"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-add-two-mixed-numbers",
+   "grade": "G4",
+   "skills": [
+    "add-subtract",
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g4-add-to-a-mixed-number"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-fractions-and-mixed-numbers"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-subtract-fractions",
+   "grade": "G4",
+   "skills": [
+    "add-subtract"
+   ],
+   "requires": [
+    "g4-add-fractions-within-1",
+    "g4-add-and-subtract-fractions-with-the-same-denominator"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-subtract-fractions",
+    "g3-subtract-two-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-subtract-from-a-mixed-number",
+   "grade": "G4",
+   "skills": [
+    "add-subtract",
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g4-subtract-fractions",
+    "g3-subtract-from-mixed-numbers"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-subtract-fractions",
+    "g3-subtract-from-mixed-numbers"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-subtract-from-a-mixed-number-breaking-the-whole",
+   "grade": "G4",
+   "skills": [
+    "add-subtract",
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g4-subtract-from-a-mixed-number",
+    "g4-convert-mixed-numbers-to-improper-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-partition-the-whole",
+    "g3-subtract-from-whole-amounts"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-subtract-two-mixed-numbers",
+   "grade": "G4",
+   "skills": [
+    "add-subtract",
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g4-subtract-from-a-mixed-number-breaking-the-whole",
+    "g4-add-two-mixed-numbers"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-subtract-fractions",
+    "g3-subtract-from-mixed-numbers"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths",
+   "grade": "G4",
+   "skills": [
+    "add-subtract",
+    "decimal-notation"
+   ],
+   "requires": [
+    "g4-add-and-subtract-fractions-with-the-same-denominator",
+    "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+    "g3-hundredths-as-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions",
+    "g3-hundredths-as-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-multiply-a-unit-fraction-by-an-integer",
+   "grade": "G4",
+   "skills": [
+    "multiply-divide"
+   ],
+   "requires": [
+    "g4-add-and-subtract-fractions-with-the-same-denominator",
+    "g3-add-two-or-more-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Repeated addition of a unit fraction."
+  },
+  {
+   "slug": "g4-multiply-a-non-unit-fraction-by-an-integer",
+   "grade": "G4",
+   "skills": [
+    "multiply-divide"
+   ],
+   "requires": [
+    "g4-multiply-a-unit-fraction-by-an-integer",
+    "g4-convert-improper-fractions-to-mixed-numbers"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-multiply-a-mixed-number-by-an-integer",
+   "grade": "G4",
+   "skills": [
+    "multiply-divide",
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g4-multiply-a-non-unit-fraction-by-an-integer",
+    "g4-add-to-a-mixed-number"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-calculate-a-fraction-of-a-quantity",
+   "grade": "G4",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "g2-non-unit-fractions-of-a-set-of-objects",
+    "g2-unit-fractions-of-a-set-of-objects",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-find-a-half-of-a-quantity",
+    "g1-find-a-half",
+    "g2-non-unit-fractions-of-a-set-of-objects",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "G3 has no fraction of an amount lesson: the G3 rung is equal sharing (division)."
+  },
+  {
+   "slug": "g4-fraction-of-an-amount",
+   "grade": "G4",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "g4-calculate-a-fraction-of-a-quantity"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-find-a-half-of-a-quantity",
+    "g1-find-a-half",
+    "g2-non-unit-fractions-of-a-set-of-objects",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+   ],
+   "tag": "variant",
+   "confidence": "high",
+   "note": "Near duplicate of g4-calculate-a-fraction-of-a-quantity (same rule, with a bar model)."
+  },
+  {
+   "slug": "g4-find-the-whole",
+   "grade": "G4",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "g4-calculate-a-fraction-of-a-quantity",
+    "g2-reasoning-with-fractions-of-an-amount"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-find-a-half-of-a-quantity",
+    "g1-find-the-whole",
+    "g2-reasoning-with-fractions-of-an-amount",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-use-fractions-as-operators",
+   "grade": "G4",
+   "skills": [
+    "fraction-of-amount",
+    "multiply-divide"
+   ],
+   "requires": [
+    "g4-calculate-a-fraction-of-a-quantity",
+    "g4-multiply-a-non-unit-fraction-by-an-integer"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-find-a-half-of-a-quantity",
+    "g1-find-a-half",
+    "g2-non-unit-fractions-of-a-set-of-objects",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-decimals-up-to-2-decimal-places",
+   "grade": "G4",
+   "skills": [
+    "decimal-place-value"
+   ],
+   "requires": [
+    "g3-hundredths-on-a-place-value-chart",
+    "g3-partition-decimals"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones",
+    "g1-partition-numbers-to-100",
+    "g2-partition-numbers-to-1000",
+    "g3-hundredths-on-a-place-value-chart"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-equivalent-fractions-and-decimals-tenths",
+   "grade": "G4",
+   "skills": [
+    "decimal-notation"
+   ],
+   "requires": [
+    "g4-decimals-up-to-2-decimal-places",
+    "g3-tenths-as-decimals"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g3-tenths-as-decimals"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-equivalent-fractions-and-decimals-hundredths",
+   "grade": "G4",
+   "skills": [
+    "decimal-notation"
+   ],
+   "requires": [
+    "g4-equivalent-fractions-and-decimals-tenths",
+    "g3-hundredths-as-decimals"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g3-hundredths-as-decimals"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-equivalent-fractions-and-decimals",
+   "grade": "G4",
+   "skills": [
+    "decimal-notation",
+    "equivalent"
+   ],
+   "requires": [
+    "g4-equivalent-fractions-and-decimals-hundredths",
+    "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+    "g3-halves-and-quarters-as-decimals"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g3-halves-and-quarters-as-decimals"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-thousandths-as-fractions",
+   "grade": "G4",
+   "skills": [
+    "decimal-notation"
+   ],
+   "requires": [
+    "g4-equivalent-fractions-and-decimals-hundredths",
+    "g3-hundredths-as-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g3-hundredths-as-fractions"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-thousandths-as-decimals",
+   "grade": "G4",
+   "skills": [
+    "decimal-notation",
+    "decimal-place-value"
+   ],
+   "requires": [
+    "g4-thousandths-as-fractions",
+    "g4-decimals-up-to-2-decimal-places"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g3-hundredths-as-decimals"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-thousandths-on-a-place-value-chart",
+   "grade": "G4",
+   "skills": [
+    "decimal-place-value"
+   ],
+   "requires": [
+    "g4-thousandths-as-decimals",
+    "g4-decimals-up-to-2-decimal-places"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones",
+    "g1-partition-numbers-to-100",
+    "g2-partition-numbers-to-1000",
+    "g3-hundredths-on-a-place-value-chart"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-order-and-compare-decimals-same-number-of-decimal-places",
+   "grade": "G4",
+   "skills": [
+    "compare-round-decimals"
+   ],
+   "requires": [
+    "g4-decimals-up-to-2-decimal-places",
+    "g3-compare-decimals"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-compare-any-two-numbers",
+    "g1-compare-numbers",
+    "g2-compare-numbers-to-1000",
+    "g3-compare-decimals"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+   "grade": "G4",
+   "skills": [
+    "compare-round-decimals"
+   ],
+   "requires": [
+    "g4-order-and-compare-decimals-same-number-of-decimal-places",
+    "g4-thousandths-on-a-place-value-chart"
+   ],
+   "ladder": [
+    "pk-compare-numbers-to-10",
+    "k-compare-any-two-numbers",
+    "g1-compare-numbers",
+    "g2-compare-numbers-to-1000",
+    "g3-order-decimals"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-round-to-the-nearest-whole-number",
+   "grade": "G4",
+   "skills": [
+    "compare-round-decimals"
+   ],
+   "requires": [
+    "g4-decimals-up-to-2-decimal-places",
+    "g3-round-to-the-nearest-whole-number",
+    "g4-round-to-the-nearest-10-100-or-1000"
+   ],
+   "ladder": [
+    "pk-1-more",
+    "k-estimate-on-a-number-line-to-20",
+    "g1-estimate-numbers-on-a-number-line",
+    "g2-estimate-on-a-number-line-to-1000",
+    "g3-round-to-the-nearest-whole-number"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "PK rung is a loose fit (no PK rounding idea exists)."
+  },
+  {
+   "slug": "g4-round-to-1-decimal-place",
+   "grade": "G4",
+   "skills": [
+    "compare-round-decimals"
+   ],
+   "requires": [
+    "g4-round-to-the-nearest-whole-number"
+   ],
+   "ladder": [
+    "pk-1-more",
+    "k-estimate-on-a-number-line-to-20",
+    "g1-estimate-numbers-on-a-number-line",
+    "g2-estimate-on-a-number-line-to-1000",
+    "g3-round-to-the-nearest-whole-number"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g4-understand-percentages",
+   "grade": "G4",
+   "skills": [
+    "percentages"
+   ],
+   "requires": [
+    "g4-equivalent-fractions-and-decimals-hundredths",
+    "g3-hundredths-as-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g3-hundredths-as-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Beyond CCSS for G4 (6.RP) but paced in G4.NF.3."
+  },
+  {
+   "slug": "g4-percentages-as-fractions",
+   "grade": "G4",
+   "skills": [
+    "percentages"
+   ],
+   "requires": [
+    "g4-understand-percentages",
+    "g4-recognise-equivalent-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g3-hundredths-as-fractions"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-percentages-as-decimals",
+   "grade": "G4",
+   "skills": [
+    "percentages",
+    "decimal-notation"
+   ],
+   "requires": [
+    "g4-percentages-as-fractions",
+    "g4-equivalent-fractions-and-decimals-hundredths"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g3-hundredths-as-decimals"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-equivalent-fractions-decimals-and-percentages",
+   "grade": "G4",
+   "skills": [
+    "percentages",
+    "decimal-notation"
+   ],
+   "requires": [
+    "g4-percentages-as-decimals",
+    "g4-equivalent-fractions-and-decimals"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g3-halves-and-quarters-as-decimals"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
+   "grade": "G4",
+   "skills": [
+    "decimal-add-subtract"
+   ],
+   "requires": [
+    "g4-decimals-up-to-2-decimal-places",
+    "g3-make-a-whole-with-tenths"
+   ],
+   "ladder": [
+    "pk-composition-to-10",
+    "k-related-facts",
+    "g1-related-facts",
+    "g2-apply-number-bonds-within-10",
+    "g3-make-a-whole-with-tenths"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-complements-to-1",
+   "grade": "G4",
+   "skills": [
+    "decimal-add-subtract"
+   ],
+   "requires": [
+    "g3-make-a-whole-with-hundredths",
+    "g4-use-known-facts-to-add-and-subtract-decimals-within-1"
+   ],
+   "ladder": [
+    "pk-bonds-to-10-2-parts",
+    "k-number-bonds-to-10",
+    "g1-bonds-to-100-tens",
+    "g2-complements-to-100",
+    "g3-make-a-whole-with-hundredths"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-add-and-subtract-decimals-across-1",
+   "grade": "G4",
+   "skills": [
+    "decimal-add-subtract"
+   ],
+   "requires": [
+    "g4-complements-to-1"
+   ],
+   "ladder": [
+    "pk-bonds-to-10-2-parts",
+    "k-number-bonds-to-10",
+    "g1-add-across-a-10",
+    "g2-add-1s-across-a-10",
+    "g3-make-a-whole-with-tenths"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-add-decimals-with-the-same-number-of-decimal-places",
+   "grade": "G4",
+   "skills": [
+    "decimal-add-subtract"
+   ],
+   "requires": [
+    "g4-decimals-up-to-2-decimal-places",
+    "g3-add-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds",
+    "g1-add-two-2-digit-numbers-across-a-10",
+    "g2-add-two-numbers-across-a-10",
+    "g3-add-two-4-digit-numbers-one-exchange"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places",
+   "grade": "G4",
+   "skills": [
+    "decimal-add-subtract"
+   ],
+   "requires": [
+    "g4-add-decimals-with-the-same-number-of-decimal-places",
+    "g3-subtract-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "ladder": [
+    "pk-take-away",
+    "k-subtract-ones-using-number-bonds",
+    "g1-subtract-two-2-digit-numbers-across-a-10",
+    "g2-subtract-two-numbers-across-a-10",
+    "g3-subtract-two-4-digit-numbers-one-exchange"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-add-decimals-with-different-numbers-of-decimal-places",
+   "grade": "G4",
+   "skills": [
+    "decimal-add-subtract"
+   ],
+   "requires": [
+    "g4-add-decimals-with-the-same-number-of-decimal-places",
+    "g4-thousandths-on-a-place-value-chart"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds",
+    "g1-add-two-2-digit-numbers-across-a-10",
+    "g2-add-two-numbers-across-a-10",
+    "g3-add-two-4-digit-numbers-one-exchange"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-subtract-decimals-with-different-numbers-of-decimal-places",
+   "grade": "G4",
+   "skills": [
+    "decimal-add-subtract"
+   ],
+   "requires": [
+    "g4-subtract-decimals-with-the-same-number-of-decimal-places",
+    "g4-add-decimals-with-different-numbers-of-decimal-places"
+   ],
+   "ladder": [
+    "pk-take-away",
+    "k-subtract-ones-using-number-bonds",
+    "g1-subtract-two-2-digit-numbers-across-a-10",
+    "g2-subtract-two-numbers-across-a-10",
+    "g3-subtract-two-4-digit-numbers-one-exchange"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-efficient-strategies-for-adding-and-subtracting-decimals",
+   "grade": "G4",
+   "skills": [
+    "decimal-add-subtract"
+   ],
+   "requires": [
+    "g4-subtract-decimals-with-different-numbers-of-decimal-places",
+    "g4-add-and-subtract-decimals-across-1"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds",
+    "g1-add-two-2-digit-numbers-across-a-10",
+    "g2-add-two-numbers-across-a-10",
+    "g3-add-two-4-digit-numbers-one-exchange"
+   ],
+   "tag": "enrichment",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-decimal-sequences",
+   "grade": "G4",
+   "skills": [
+    "decimal-add-subtract"
+   ],
+   "requires": [
+    "g4-add-and-subtract-decimals-across-1",
+    "g4-use-known-facts-to-add-and-subtract-decimals-within-1"
+   ],
+   "ladder": [
+    "pk-1-more",
+    "k-add-or-subtract-1-or-2",
+    "g1-10-more-10-less",
+    "g2-find-1-10-or-100-more-or-less",
+    "g3-tenths-on-a-number-line"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "No CCSS code. Repeated add or subtract of a decimal step."
+  },
+  {
+   "slug": "g4-multiply-and-divide-decimals-missing-values",
+   "grade": "G4",
+   "skills": [
+    "decimal-multiply-divide"
+   ],
+   "requires": [
+    "g4-multiply-by-10-100-and-1000",
+    "g4-divide-by-10-100-and-1000"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-tens-to-100",
+    "g1-the-10-times-table",
+    "g2-multiples-of-10",
+    "g3-divide-a-1-or-2-digit-number-by-100"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-place-value-within-1",
+   "grade": "G5",
+   "skills": [
+    "decimal-place-value"
+   ],
+   "requires": [
+    "g4-thousandths-on-a-place-value-chart"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones",
+    "g1-partition-numbers-to-100",
+    "g2-partition-numbers-to-1000",
+    "g3-hundredths-on-a-place-value-chart",
+    "g4-thousandths-on-a-place-value-chart"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-place-value-integers-and-decimals",
+   "grade": "G5",
+   "skills": [
+    "decimal-place-value"
+   ],
+   "requires": [
+    "g5-place-value-within-1",
+    "g4-decimals-up-to-2-decimal-places"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones",
+    "g1-partition-numbers-to-100",
+    "g2-partition-numbers-to-1000",
+    "g3-hundredths-on-a-place-value-chart",
+    "g4-thousandths-on-a-place-value-chart"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
+   "grade": "G5",
+   "skills": [
+    "decimal-place-value"
+   ],
+   "requires": [
+    "g5-place-value-integers-and-decimals",
+    "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones",
+    "g1-partition-numbers-to-100",
+    "g2-partition-numbers-to-1000",
+    "g3-hundredths-on-a-place-value-chart",
+    "g4-thousandths-on-a-place-value-chart"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
+   "grade": "G5",
+   "skills": [
+    "decimal-place-value"
+   ],
+   "requires": [
+    "g5-place-value-integers-and-decimals",
+    "g4-thousandths-as-decimals"
+   ],
+   "ladder": [
+    "pk-build-numbers-beyond-10-10-13",
+    "k-partition-into-tens-and-ones",
+    "g1-partition-numbers-to-100",
+    "g2-partition-numbers-to-1000",
+    "g3-partition-decimals",
+    "g4-thousandths-as-decimals"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-round-decimals",
+   "grade": "G5",
+   "skills": [
+    "compare-round-decimals"
+   ],
+   "requires": [
+    "g5-place-value-integers-and-decimals",
+    "g4-round-to-1-decimal-place"
+   ],
+   "ladder": [
+    "pk-1-more",
+    "k-estimate-on-a-number-line-to-20",
+    "g1-estimate-numbers-on-a-number-line",
+    "g2-estimate-on-a-number-line-to-1000",
+    "g3-round-to-the-nearest-whole-number",
+    "g4-round-to-the-nearest-whole-number",
+    "g4-round-to-1-decimal-place"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "PK rung is a loose fit."
+  },
+  {
+   "slug": "g5-add-and-subtract-decimals",
+   "grade": "G5",
+   "skills": [
+    "decimal-add-subtract"
+   ],
+   "requires": [
+    "g4-add-decimals-with-the-same-number-of-decimal-places",
+    "g4-subtract-decimals-with-the-same-number-of-decimal-places",
+    "g5-place-value-integers-and-decimals"
+   ],
+   "ladder": [
+    "pk-add-more",
+    "k-add-ones-using-number-bonds",
+    "g1-add-two-2-digit-numbers-across-a-10",
+    "g2-add-two-numbers-across-a-10",
+    "g3-add-two-4-digit-numbers-one-exchange",
+    "g4-add-decimals-with-the-same-number-of-decimal-places",
+    "g4-subtract-decimals-with-the-same-number-of-decimal-places"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
+   "grade": "G5",
+   "skills": [
+    "decimal-multiply-divide"
+   ],
+   "requires": [
+    "g5-multiply-by-10-100-and-1000",
+    "g5-divide-by-10-100-and-1000",
+    "g5-powers-of-10"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-tens-to-100",
+    "g1-the-10-times-table",
+    "g2-multiples-of-10",
+    "g3-divide-a-1-digit-number-by-10",
+    "g4-multiply-by-10-100-and-1000",
+    "g4-divide-by-10-100-and-1000"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-multiply-decimals-by-integers",
+   "grade": "G5",
+   "skills": [
+    "decimal-multiply-divide"
+   ],
+   "requires": [
+    "g5-place-value-integers-and-decimals",
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-multiplication-sentences",
+    "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-multiply-decimals-by-decimals",
+   "grade": "G5",
+   "skills": [
+    "decimal-multiply-divide"
+   ],
+   "requires": [
+    "g5-multiply-decimals-by-integers",
+    "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-multiplication-sentences",
+    "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-divide-decimals-by-integers",
+   "grade": "G5",
+   "skills": [
+    "decimal-multiply-divide"
+   ],
+   "requires": [
+    "g5-multiply-decimals-by-integers",
+    "g5-short-division"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+    "g4-short-division"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-divide-by-a-decimal",
+   "grade": "G5",
+   "skills": [
+    "decimal-multiply-divide"
+   ],
+   "requires": [
+    "g5-divide-decimals-by-integers",
+    "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-make-equal-groups-sharing",
+    "g1-make-equal-groups-sharing",
+    "g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+    "g4-short-division"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-multiply-and-divide-decimals-in-context",
+   "grade": "G5",
+   "skills": [
+    "decimal-multiply-divide"
+   ],
+   "requires": [
+    "g5-divide-decimals-by-integers",
+    "g5-multiply-decimals-by-integers"
+   ],
+   "ladder": [
+    "pk-grouping",
+    "k-add-equal-groups",
+    "g1-multiplication-sentences",
+    "g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange",
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+    "g4-solve-problems-with-multiplication-and-division"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-equivalent-fractions-and-simplifying",
+   "grade": "G5",
+   "skills": [
+    "equivalent"
+   ],
+   "requires": [
+    "g4-recognise-equivalent-fractions",
+    "g5-common-factors"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+    "g2-equivalent-fractions-as-bar-models",
+    "g3-equivalent-fraction-families",
+    "g4-recognise-equivalent-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-equivalent-fractions-on-a-number-line",
+   "grade": "G5",
+   "skills": [
+    "equivalent",
+    "number-line"
+   ],
+   "requires": [
+    "g5-equivalent-fractions-and-simplifying",
+    "g3-equivalent-fractions-on-a-number-line"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-recognise-the-equivalence-of-a-half-and-two-quarters",
+    "g2-equivalent-fractions-on-a-number-line",
+    "g3-equivalent-fractions-on-a-number-line",
+    "g4-recognise-equivalent-fractions"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-compare-and-order-denominator",
+   "grade": "G5",
+   "skills": [
+    "compare-fractions"
+   ],
+   "requires": [
+    "g5-equivalent-fractions-and-simplifying",
+    "g4-compare-fractions-less-than-1",
+    "g5-common-multiples"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-unit-fractions",
+    "g2-compare-and-order-non-unit-fractions",
+    "g3-compare-and-order-non-unit-fractions",
+    "g4-compare-fractions-less-than-1"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-compare-and-order-numerator",
+   "grade": "G5",
+   "skills": [
+    "compare-fractions"
+   ],
+   "requires": [
+    "g5-compare-and-order-denominator"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-unit-fractions",
+    "g2-compare-and-order-non-unit-fractions",
+    "g3-compare-and-order-non-unit-fractions",
+    "g4-compare-fractions-less-than-1"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-add-and-subtract-simple-fractions",
+   "grade": "G5",
+   "skills": [
+    "add-subtract"
+   ],
+   "requires": [
+    "g4-add-fractions-within-1",
+    "g4-subtract-fractions",
+    "g5-compare-and-order-denominator"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions",
+    "g4-add-fractions-within-1",
+    "g4-subtract-fractions"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-add-and-subtract-any-two-fractions",
+   "grade": "G5",
+   "skills": [
+    "add-subtract"
+   ],
+   "requires": [
+    "g5-add-and-subtract-simple-fractions",
+    "g5-common-multiples"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions",
+    "g4-add-fractions-within-1",
+    "g4-subtract-fractions"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-add-mixed-numbers",
+   "grade": "G5",
+   "skills": [
+    "add-subtract",
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g5-add-and-subtract-any-two-fractions",
+    "g4-add-two-mixed-numbers"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-fractions-and-mixed-numbers",
+    "g4-add-two-mixed-numbers"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-subtract-mixed-numbers",
+   "grade": "G5",
+   "skills": [
+    "add-subtract",
+    "mixed-numbers"
+   ],
+   "requires": [
+    "g5-add-mixed-numbers",
+    "g4-subtract-from-a-mixed-number-breaking-the-whole"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-subtract-fractions",
+    "g3-subtract-from-mixed-numbers",
+    "g4-subtract-from-a-mixed-number-breaking-the-whole"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-multi-step-problems",
+   "grade": "G5",
+   "skills": [
+    "add-subtract"
+   ],
+   "requires": [
+    "g5-subtract-mixed-numbers",
+    "g5-add-mixed-numbers"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions",
+    "g4-add-two-mixed-numbers"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-multiply-fractions-by-integers",
+   "grade": "G5",
+   "skills": [
+    "multiply-divide"
+   ],
+   "requires": [
+    "g4-multiply-a-non-unit-fraction-by-an-integer",
+    "g4-multiply-a-mixed-number-by-an-integer"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions",
+    "g4-multiply-a-non-unit-fraction-by-an-integer"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-multiply-fractions-by-fractions",
+   "grade": "G5",
+   "skills": [
+    "multiply-divide"
+   ],
+   "requires": [
+    "g5-multiply-fractions-by-integers",
+    "g4-calculate-a-fraction-of-a-quantity"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions",
+    "g4-multiply-a-non-unit-fraction-by-an-integer"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths",
+   "grade": "G5",
+   "skills": [
+    "multiply-divide"
+   ],
+   "requires": [
+    "g5-multiply-fractions-by-fractions",
+    "g4-area-of-rectangles"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions",
+    "g4-multiply-a-non-unit-fraction-by-an-integer",
+    "g4-area-of-rectangles"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-multiplication-as-scaling",
+   "grade": "G5",
+   "skills": [
+    "multiply-divide"
+   ],
+   "requires": [
+    "g5-multiply-fractions-by-fractions",
+    "g5-multiply-fractions-by-integers",
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions",
+    "g4-multiply-a-non-unit-fraction-by-an-integer",
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-divide-a-fraction-by-an-integer",
+   "grade": "G5",
+   "skills": [
+    "multiply-divide"
+   ],
+   "requires": [
+    "g5-multiply-fractions-by-integers",
+    "g4-find-fractions-equivalent-to-a-unit-fraction"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions",
+    "g4-multiply-a-unit-fraction-by-an-integer"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Below G5 no lesson divides a fraction. Rungs are the inverse skill (multiply a fraction, repeated addition)."
+  },
+  {
+   "slug": "g5-divide-any-fraction-by-an-integer",
+   "grade": "G5",
+   "skills": [
+    "multiply-divide"
+   ],
+   "requires": [
+    "g5-divide-a-fraction-by-an-integer",
+    "g5-equivalent-fractions-and-simplifying"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions",
+    "g4-multiply-a-unit-fraction-by-an-integer"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g5-divide-a-whole-number-by-a-unit-fraction",
+   "grade": "G5",
+   "skills": [
+    "multiply-divide"
+   ],
+   "requires": [
+    "g4-convert-mixed-numbers-to-improper-fractions",
+    "g4-multiply-a-unit-fraction-by-an-integer"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "g1-count-in-fractions-up-to-a-whole",
+    "g2-understand-the-whole",
+    "g3-understand-improper-fractions",
+    "g4-convert-mixed-numbers-to-improper-fractions"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "How many unit fractions fit in the wholes: the ladder follows the mixed number / improper fraction skill."
+  },
+  {
+   "slug": "g5-mixed-questions-with-fractions",
+   "grade": "G5",
+   "skills": [
+    "multiply-divide",
+    "add-subtract"
+   ],
+   "requires": [
+    "g5-divide-any-fraction-by-an-integer",
+    "g5-multiply-fractions-by-fractions",
+    "g5-add-and-subtract-any-two-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-add-fractions",
+    "g3-add-two-or-more-fractions",
+    "g4-multiply-a-unit-fraction-by-an-integer"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-fraction-of-an-amount",
+   "grade": "G5",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "g4-calculate-a-fraction-of-a-quantity"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-find-a-half-of-a-quantity",
+    "g1-find-a-half",
+    "g2-non-unit-fractions-of-a-set-of-objects",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+    "g4-calculate-a-fraction-of-a-quantity"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Same rule as the G4 lesson with larger numbers."
+  },
+  {
+   "slug": "g5-fraction-of-an-amount-find-the-whole",
+   "grade": "G5",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "g5-fraction-of-an-amount",
+    "g4-find-the-whole"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-find-a-half-of-a-quantity",
+    "g1-find-the-whole",
+    "g2-reasoning-with-fractions-of-an-amount",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+    "g4-find-the-whole"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-decimal-and-fraction-equivalents",
+   "grade": "G5",
+   "skills": [
+    "decimal-notation"
+   ],
+   "requires": [
+    "g4-equivalent-fractions-and-decimals",
+    "g4-thousandths-as-decimals"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g3-hundredths-as-decimals",
+    "g4-equivalent-fractions-and-decimals"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-fractions-as-division",
+   "grade": "G5",
+   "skills": [
+    "decimal-notation",
+    "multiply-divide"
+   ],
+   "requires": [
+    "g5-decimal-and-fraction-equivalents",
+    "g5-divide-decimals-by-integers",
+    "g4-convert-improper-fractions-to-mixed-numbers"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g3-halves-and-quarters-as-decimals",
+    "g4-equivalent-fractions-and-decimals",
+    "g4-convert-improper-fractions-to-mixed-numbers"
+   ],
+   "tag": "key",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g5-understand-percentages",
+   "grade": "G5",
+   "skills": [
+    "percentages"
+   ],
+   "requires": [
+    "g4-understand-percentages",
+    "g5-decimal-and-fraction-equivalents"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g3-hundredths-as-fractions",
+    "g4-understand-percentages"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Percentages are beyond CCSS K-5 (6.RP). Same title as the G4 lesson."
+  },
+  {
+   "slug": "g5-fractions-to-percentages",
+   "grade": "G5",
+   "skills": [
+    "percentages",
+    "equivalent"
+   ],
+   "requires": [
+    "g5-understand-percentages",
+    "g5-equivalent-fractions-and-simplifying",
+    "g4-percentages-as-fractions"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g3-hundredths-as-fractions",
+    "g4-percentages-as-fractions"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-equivalent-fractions-decimals-and-percentages",
+   "grade": "G5",
+   "skills": [
+    "percentages",
+    "decimal-notation"
+   ],
+   "requires": [
+    "g5-fractions-to-percentages",
+    "g4-percentages-as-decimals"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g3-halves-and-quarters-as-decimals",
+    "g4-equivalent-fractions-decimals-and-percentages"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-order-fractions-decimals-and-percentages",
+   "grade": "G5",
+   "skills": [
+    "percentages",
+    "compare-fractions",
+    "compare-round-decimals"
+   ],
+   "requires": [
+    "g5-equivalent-fractions-decimals-and-percentages",
+    "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "g1-non-unit-fractions",
+    "g2-understand-the-numerators-of-non-unit-fractions",
+    "g3-compare-decimals",
+    "g4-equivalent-fractions-decimals-and-percentages",
+    "g4-order-and-compare-decimals-same-number-of-decimal-places"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-percentage-of-an-amount-one-step",
+   "grade": "G5",
+   "skills": [
+    "percentages",
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "g5-fraction-of-an-amount",
+    "g5-fractions-to-percentages"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-find-a-half-of-a-quantity",
+    "g1-find-a-half",
+    "g2-unit-fractions-of-a-set-of-objects",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+    "g4-calculate-a-fraction-of-a-quantity",
+    "g4-understand-percentages"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-percentage-of-an-amount-multi-step",
+   "grade": "G5",
+   "skills": [
+    "percentages",
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "g5-percentage-of-an-amount-one-step"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-find-a-half-of-a-quantity",
+    "g1-find-a-half",
+    "g2-non-unit-fractions-of-a-set-of-objects",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+    "g4-calculate-a-fraction-of-a-quantity",
+    "g4-understand-percentages"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-percentages-missing-values",
+   "grade": "G5",
+   "skills": [
+    "percentages",
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "g5-percentage-of-an-amount-multi-step",
+    "g5-fraction-of-an-amount-find-the-whole"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-find-a-half-of-a-quantity",
+    "g1-find-the-whole",
+    "g2-reasoning-with-fractions-of-an-amount",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+    "g4-find-the-whole"
+   ],
+   "tag": "enrichment",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-use-scale-factors",
+   "grade": "G5",
+   "skills": [
+    "multiply-divide"
+   ],
+   "requires": [
+    "g5-scale-drawing",
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "ladder": [
+    "pk-play-with-and-build-doubles",
+    "k-make-doubles",
+    "g1-doubling-and-halving",
+    "g2-scaling",
+    "g3-multiply-and-divide-by-6",
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "tag": "enrichment",
+   "confidence": "low",
+   "note": "Ratio and enlargement, not fractions. See strand_moves. G3 rung is a loose fit (no G3 times-as-many lesson)."
+  },
+  {
+   "slug": "g5-read-and-interpret-pie-charts",
+   "grade": "G5",
+   "skills": [
+    "fraction-of-amount"
+   ],
+   "requires": [
+    "g5-fraction-of-an-amount",
+    "g4-calculate-a-fraction-of-a-quantity"
+   ],
+   "ladder": [
+    "pk-sharing",
+    "k-find-a-half-of-a-quantity",
+    "g1-find-a-half",
+    "g2-non-unit-fractions-of-a-set-of-objects",
+    "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+    "g4-calculate-a-fraction-of-a-quantity"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "A statistics lesson that uses fraction of an amount. See strand_moves."
+  }
+ ],
+ "gaps": [
+  {
+   "id": "gap-k-equal-parts",
+   "grade": "K",
+   "title": "Equal parts",
+   "ccss": [
+    "1.G.A.3",
+    "K.G.B.6"
+   ],
+   "why": "K has halves and fourths lessons but no lesson that teaches equal and unequal parts first (cut a shape or share a group: same size or not). CCSS has no K fractions standard, so it pre-teaches 1.G.A.3.",
+   "needed_by": [
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "k-recognise-a-quarter-of-an-object-or-a-shape",
+    "k-recognise-a-half-of-a-quantity",
+    "g1-equal-and-unequal-parts"
+   ]
+  }
+ ],
+ "old_map_fixes": [
+  {
+   "slug": "g1-introduction-to-parts-and-whole",
+   "old": "requires: pk-composition-to-10; chain: pk-composition-to-10",
+   "new": "requires: k-introduce-parts-and-wholes; ladder: pk-composition > k-introduce-parts-and-wholes",
+   "why": "Old chain steps were a different skill; replaced by the same skill at a simpler level. Old chain had an empty K step."
+  },
+  {
+   "slug": "g1-equal-and-unequal-parts",
+   "old": "requires: g1-introduction-to-parts-and-whole, pk-sharing; chain: pk-sharing",
+   "new": "requires: g1-introduction-to-parts-and-whole, GAP:gap-k-equal-parts, k-recognise-a-half-of-an-object-or-a-shape; ladder: pk-decompose-shapes > pk-sharing > GAP:gap-k-equal-parts",
+   "why": "Old chain had an empty K step."
+  },
+  {
+   "slug": "g1-find-a-half",
+   "old": "requires: g1-recognise-a-half, pk-even-and-odd-sharing; chain: pk-even-and-odd-sharing",
+   "new": "requires: g1-recognise-a-half, k-find-a-half-of-a-quantity, g1-make-equal-groups-sharing; ladder: pk-even-and-odd-sharing > k-find-a-half-of-a-quantity",
+   "why": "Old chain had an empty K step."
+  },
+  {
+   "slug": "g1-recognise-a-quarter",
+   "old": "requires: g1-find-a-half; chain: pk-even-and-odd-sharing",
+   "new": "requires: g1-recognise-a-half, k-recognise-a-quarter-of-an-object-or-a-shape; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape",
+   "why": "Old map required finding half of an amount. Fourths of a shape need halves of a shape."
+  },
+  {
+   "slug": "g1-find-a-quarter",
+   "old": "requires: g1-recognise-a-quarter, pk-sharing; chain: pk-sharing",
+   "new": "requires: g1-recognise-a-quarter, g1-find-a-half, k-find-a-quarter-of-a-quantity; ladder: pk-sharing > k-find-a-quarter-of-a-quantity",
+   "why": "Old chain had an empty K step."
+  },
+  {
+   "slug": "g1-unit-fractions",
+   "old": "requires: g1-find-the-whole; chain: pk-sharing",
+   "new": "requires: g1-recognise-a-quarter, g1-recognise-a-half; ladder: pk-sharing > k-recognise-a-half-of-an-object-or-a-shape > k-recognise-a-quarter-of-an-object-or-a-shape",
+   "why": "Old map required find the whole (only the lesson before it). It needs recognising halves and fourths."
+  },
+  {
+   "slug": "g1-recognise-three-quarters",
+   "old": "requires: g1-unit-fractions; chain: pk-sharing",
+   "new": "requires: g1-non-unit-fractions, g1-recognise-a-quarter; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape",
+   "why": "Old same-grade link was only the lesson before it in teaching order. Old chain had an empty K step."
+  },
+  {
+   "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+   "old": "requires: g1-compose-and-recompose-shapes, g1-equal-and-unequal-parts; chain: g1-equal-and-unequal-parts > pk-sharing",
+   "new": "requires: g1-equal-and-unequal-parts, g1-use-arrays; ladder: pk-decompose-shapes > k-make-arrays > g1-equal-and-unequal-parts",
+   "why": "Old chain steps were a different skill; replaced by the same skill at a simpler level. Old chain had an empty K step."
+  },
+  {
+   "slug": "g2-understand-the-whole",
+   "old": "requires: g2-partition-a-rectangle-into-rows-and-columns-of-squares, g1-find-the-whole; chain: g1-find-the-whole > pk-sharing",
+   "new": "requires: g2-understand-the-numerators-of-non-unit-fractions, g1-count-in-fractions-up-to-a-whole; ladder: pk-sharing > k-recognise-a-half-of-an-object-or-a-shape > g1-count-in-fractions-up-to-a-whole",
+   "why": "Old steps were a rectangle grid lesson and g1-find-the-whole (a part-to-whole amount problem). The real prerequisite is naming non-unit fractions and counting unit fractions up to 1."
+  },
+  {
+   "slug": "g3-understand-the-whole",
+   "old": "requires: g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g2-understand-the-whole; ladder: pk-sharing > k-recognise-a-half-of-an-object-or-a-shape > g1-count-in-fractions-up-to-a-whole > g2-understand-the-whole",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g3-understand-the-numerators-of-non-unit-fractions",
+   "old": "requires: g3-equivalent-fraction-families, g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-understand-the-whole, g2-understand-the-numerators-of-non-unit-fractions; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions",
+   "why": "Old map required equivalent fraction families, which comes later. Numerator and denominator come first."
+  },
+  {
+   "slug": "g3-compare-and-order-non-unit-fractions",
+   "old": "requires: g3-understand-the-numerators-of-non-unit-fractions, g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-understand-the-numerators-of-non-unit-fractions, g2-compare-and-order-non-unit-fractions; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-unit-fractions > g2-compare-and-order-non-unit-fractions",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g3-fractions-on-a-number-line",
+   "old": "requires: g3-compare-and-order-non-unit-fractions, g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-understand-the-numerators-of-non-unit-fractions, g2-fractions-on-a-number-line; ladder: pk-sharing > k-recognise-a-half-of-an-object-or-a-shape > k-the-number-line > g1-count-in-fractions-up-to-a-whole > g2-fractions-on-a-number-line",
+   "why": "Old map required comparing fractions first. The number line needs numerator and denominator, and the G2 number line lesson."
+  },
+  {
+   "slug": "g3-understand-improper-fractions",
+   "old": "requires: g3-understand-the-whole, g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-count-beyond-1, g3-understand-the-whole; ladder: pk-sharing > k-recognise-a-half-of-an-object-or-a-shape > g1-count-in-fractions-up-to-a-whole > g2-understand-the-whole",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g3-equivalent-fractions-on-a-number-line",
+   "old": "requires: g3-understand-improper-fractions, g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-fractions-on-a-number-line, g2-equivalent-fractions-on-a-number-line; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-recognise-the-equivalence-of-a-half-and-two-quarters > g2-equivalent-fractions-on-a-number-line",
+   "why": "Old map required improper fractions. It needs fractions on a number line."
+  },
+  {
+   "slug": "g3-equivalent-fraction-families",
+   "old": "requires: g3-equivalent-fractions-on-a-number-line, g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-equivalent-fractions-on-a-number-line, g2-equivalent-fractions-as-bar-models; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-recognise-the-equivalence-of-a-half-and-two-quarters > g2-equivalent-fractions-as-bar-models",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g3-tenths-as-fractions",
+   "old": "requires: g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-understand-the-numerators-of-non-unit-fractions, g3-understand-the-whole; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g3-tenths-as-decimals",
+   "old": "requires: g3-tenths-as-fractions, g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-tenths-as-fractions; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g3-tenths-on-a-place-value-chart",
+   "old": "requires: g3-tenths-as-decimals, g2-draw-bar-charts; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-tenths-as-decimals, g3-partition-numbers-to-1000; ladder: pk-build-numbers-beyond-10-10-13 > k-partition-into-tens-and-ones > g1-partition-numbers-to-100 > g2-partition-numbers-to-1000",
+   "why": "Old map linked to g2-draw-bar-charts (word match on \"chart\"). It needs tenths as decimals and whole-number place value."
+  },
+  {
+   "slug": "g3-tenths-on-a-number-line",
+   "old": "requires: g3-tenths-on-a-place-value-chart, g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-tenths-as-decimals, g3-fractions-on-a-number-line; ladder: pk-sharing > k-recognise-a-half-of-an-object-or-a-shape > k-the-number-line > g1-count-in-fractions-up-to-a-whole > g2-fractions-on-a-number-line",
+   "why": "Old same-grade link was only the lesson before it in teaching order. Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g3-divide-a-1-digit-number-by-10",
+   "old": "requires: g3-tenths-on-a-number-line, g2-multiples-of-10; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-tenths-on-a-place-value-chart, g3-divide-by-10; ladder: pk-grouping > k-tens-to-100 > g1-the-10-times-table > g2-multiples-of-10",
+   "why": "Old same-grade link was only the lesson before it in teaching order. Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g3-divide-a-2-digit-number-by-10",
+   "old": "requires: g3-divide-a-1-digit-number-by-10, g2-partition-a-rectangle-into-rows-and-columns-of-squares; chain: g2-partition-a-rectangle-into-rows-and-columns-of-squares > g1-equal-and-unequal-parts > pk-sharing",
+   "new": "requires: g3-divide-a-1-digit-number-by-10; ladder: pk-grouping > k-tens-to-100 > g1-the-10-times-table > g2-multiples-of-10",
+   "why": "Old map linked to partitioning a rectangle into squares. It needs dividing a 1-digit number by 10."
+  },
+  {
+   "slug": "g3-hundredths-as-fractions",
+   "old": "requires: g3-divide-a-2-digit-number-by-10, g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-tenths-as-fractions; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions",
+   "why": "Old map required dividing a 2-digit number by 10. Hundredths as fractions needs tenths as fractions."
+  },
+  {
+   "slug": "g3-hundredths-as-decimals",
+   "old": "requires: g3-hundredths-as-fractions, g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-hundredths-as-fractions, g3-tenths-as-decimals; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g3-hundredths-on-a-place-value-chart",
+   "old": "requires: g3-hundredths-as-decimals, g2-draw-bar-charts; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-hundredths-as-decimals, g3-tenths-on-a-place-value-chart; ladder: pk-build-numbers-beyond-10-10-13 > k-partition-into-tens-and-ones > g1-partition-numbers-to-100 > g2-partition-numbers-to-1000",
+   "why": "Old map linked to g2-draw-bar-charts (word match on \"chart\"). It needs hundredths as decimals and the tenths chart."
+  },
+  {
+   "slug": "g3-divide-a-1-or-2-digit-number-by-100",
+   "old": "requires: g3-hundredths-on-a-place-value-chart, g2-partition-a-rectangle-into-rows-and-columns-of-squares; chain: g2-partition-a-rectangle-into-rows-and-columns-of-squares > g1-equal-and-unequal-parts > pk-sharing",
+   "new": "requires: g3-hundredths-on-a-place-value-chart, g3-divide-a-2-digit-number-by-10, g3-divide-by-100; ladder: pk-grouping > k-tens-to-100 > g1-the-10-times-table > g2-multiples-of-10",
+   "why": "Old map linked to partitioning a rectangle into squares. It needs dividing by 10 and the hundredths chart."
+  },
+  {
+   "slug": "g3-make-a-whole-with-tenths",
+   "old": "requires: g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-tenths-as-decimals, g1-bonds-to-10; ladder: pk-bonds-to-10-2-parts > k-number-bonds-to-10 > g1-bonds-to-10 > g2-complements-to-100",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g3-make-a-whole-with-hundredths",
+   "old": "requires: g3-make-a-whole-with-tenths, g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-make-a-whole-with-tenths, g3-hundredths-as-decimals, g2-complements-to-100; ladder: pk-bonds-to-10-2-parts > k-number-bonds-to-10 > g1-bonds-to-100-tens > g2-complements-to-100",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g3-partition-decimals",
+   "old": "requires: g3-make-a-whole-with-hundredths, g2-partition-numbers-to-100; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-hundredths-on-a-place-value-chart; ladder: pk-build-numbers-beyond-10-10-13 > k-partition-into-tens-and-ones > g1-partition-numbers-to-100 > g2-partition-numbers-to-1000",
+   "why": "Old same-grade link was only the lesson before it in teaching order. Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g3-flexibly-partition-decimals",
+   "old": "requires: g3-partition-decimals, g2-partition-numbers-to-100; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-partition-decimals; ladder: pk-build-numbers-beyond-10-10-13 > k-partition-into-tens-and-ones > g1-flexibly-partition-numbers-to-100 > g2-flexible-partitioning-of-numbers-to-1000",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g3-compare-decimals",
+   "old": "requires: g3-flexibly-partition-decimals, g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-hundredths-on-a-place-value-chart, g2-compare-numbers-to-1000; ladder: pk-compare-numbers-to-10 > k-compare-any-two-numbers > g1-compare-numbers > g2-compare-numbers-to-1000",
+   "why": "Old chain ran through understand the whole. Comparing decimals follows the place value and compare numbers ladder."
+  },
+  {
+   "slug": "g3-order-decimals",
+   "old": "requires: g3-compare-decimals, g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-compare-decimals; ladder: pk-compare-numbers-to-10 > k-compare-any-two-numbers > g1-compare-numbers > g2-order-numbers-to-1000",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g3-round-to-the-nearest-whole-number",
+   "old": "requires: g3-order-decimals, g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-tenths-on-a-number-line, g3-round-to-the-nearest-10; ladder: pk-1-more > k-estimate-on-a-number-line-to-20 > g1-estimate-numbers-on-a-number-line > g2-estimate-on-a-number-line-to-1000",
+   "why": "Old chain ran through understand the whole. Rounding follows the number line and rounding ladder."
+  },
+  {
+   "slug": "g3-halves-and-quarters-as-decimals",
+   "old": "requires: g3-round-to-the-nearest-whole-number, g2-understand-the-whole; chain: g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-hundredths-as-decimals, g3-equivalent-fraction-families; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions",
+   "why": "Old map required rounding decimals. It needs hundredths as decimals and equivalent fractions."
+  },
+  {
+   "slug": "g4-find-fractions-equivalent-to-a-unit-fraction",
+   "old": "requires: g3-equivalent-fraction-families; chain: g3-equivalent-fraction-families > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-equivalent-fraction-families; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-recognise-the-equivalence-of-a-half-and-two-quarters > g2-equivalent-fractions-as-bar-models > g3-equivalent-fraction-families",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+   "old": "requires: g4-find-fractions-equivalent-to-a-unit-fraction, g3-equivalent-fraction-families; chain: g3-equivalent-fraction-families > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-find-fractions-equivalent-to-a-unit-fraction, g3-equivalent-fraction-families; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-recognise-the-equivalence-of-a-half-and-two-quarters > g2-equivalent-fractions-as-bar-models > g3-equivalent-fraction-families",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-recognise-equivalent-fractions",
+   "old": "requires: g4-find-fractions-equivalent-to-a-non-unit-fraction, g3-equivalent-fraction-families; chain: g3-equivalent-fraction-families > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-find-fractions-equivalent-to-a-non-unit-fraction; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-recognise-the-equivalence-of-a-half-and-two-quarters > g2-equivalent-fractions-as-bar-models > g3-equivalent-fraction-families",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-convert-improper-fractions-to-mixed-numbers",
+   "old": "requires: g4-recognise-equivalent-fractions, g3-understand-improper-fractions; chain: g3-understand-improper-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-understand-improper-fractions, g3-convert-improper-fractions-to-mixed-numbers; ladder: pk-sharing > k-recognise-a-half-of-an-object-or-a-shape > g1-count-in-fractions-up-to-a-whole > g2-understand-the-whole > g3-understand-improper-fractions",
+   "why": "Old map required recognising equivalent fractions (only the lesson before it). It needs improper fractions."
+  },
+  {
+   "slug": "g4-convert-mixed-numbers-to-improper-fractions",
+   "old": "requires: g4-convert-improper-fractions-to-mixed-numbers, g3-understand-improper-fractions; chain: g3-understand-improper-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-convert-improper-fractions-to-mixed-numbers, g3-convert-mixed-numbers-to-improper-fractions; ladder: pk-sharing > k-recognise-a-half-of-an-object-or-a-shape > g1-count-in-fractions-up-to-a-whole > g2-understand-the-whole > g3-understand-improper-fractions",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-compare-fractions-less-than-1",
+   "old": "requires: g4-convert-mixed-numbers-to-improper-fractions, g3-fractions-on-a-number-line; chain: g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-recognise-equivalent-fractions, g3-compare-and-order-non-unit-fractions; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-unit-fractions > g2-compare-and-order-non-unit-fractions > g3-compare-and-order-non-unit-fractions",
+   "why": "Old map required converting mixed numbers (only the lesson before it). It needs equivalent fractions and comparing in G3."
+  },
+  {
+   "slug": "g4-order-fractions-less-than-1",
+   "old": "requires: g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings, g3-fractions-on-a-number-line; chain: g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-compare-fractions-less-than-1; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-unit-fractions > g2-compare-and-order-non-unit-fractions > g3-compare-and-order-non-unit-fractions",
+   "why": "Old map required decomposing a fraction. It needs comparing fractions."
+  },
+  {
+   "slug": "g4-compare-and-order-fractions-greater-than-1",
+   "old": "requires: g4-order-fractions-less-than-1, g3-fractions-on-a-number-line; chain: g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-order-fractions-less-than-1, g4-convert-mixed-numbers-to-improper-fractions, g3-compare-and-order-mixed-numbers; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-unit-fractions > g2-compare-and-order-non-unit-fractions > g3-compare-and-order-mixed-numbers",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings",
+   "old": "requires: g4-compare-fractions-less-than-1, g3-fractions-on-a-number-line; chain: g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g3-add-two-or-more-fractions, g3-understand-the-numerators-of-non-unit-fractions; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions",
+   "why": "Old same-grade link was only the lesson before it in teaching order. Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-add-and-subtract-fractions-with-the-same-denominator",
+   "old": "requires: g4-compare-and-order-fractions-greater-than-1, g3-fractions-on-a-number-line; chain: g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings, g3-add-two-or-more-fractions, g3-subtract-two-fractions; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions > g3-subtract-two-fractions",
+   "why": "Old map required comparing fractions greater than 1 and the number line. It needs G3 add and subtract with like denominators."
+  },
+  {
+   "slug": "g4-add-fractions-within-1",
+   "old": "requires: g4-add-and-subtract-fractions-with-the-same-denominator, g3-equivalent-fraction-families; chain: g3-equivalent-fraction-families > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-add-and-subtract-fractions-with-the-same-denominator, g4-find-fractions-equivalent-to-a-non-unit-fraction; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-add-fractions-with-total-greater-than-1",
+   "old": "requires: g4-add-fractions-within-1, g3-understand-improper-fractions; chain: g3-understand-improper-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-add-fractions-within-1, g4-convert-improper-fractions-to-mixed-numbers; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-add-to-a-mixed-number",
+   "old": "requires: g4-add-fractions-with-total-greater-than-1, g3-understand-improper-fractions; chain: g3-understand-improper-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-add-fractions-with-total-greater-than-1, g3-add-fractions-and-mixed-numbers; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-fractions-and-mixed-numbers",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-add-two-mixed-numbers",
+   "old": "requires: g4-add-to-a-mixed-number, g3-understand-improper-fractions; chain: g3-understand-improper-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-add-to-a-mixed-number; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-fractions-and-mixed-numbers",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-subtract-fractions",
+   "old": "requires: g4-add-two-mixed-numbers, g3-equivalent-fraction-families; chain: g3-equivalent-fraction-families > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-add-fractions-within-1, g4-add-and-subtract-fractions-with-the-same-denominator; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-subtract-fractions > g3-subtract-two-fractions",
+   "why": "Old map required adding two mixed numbers. It needs adding with related denominators."
+  },
+  {
+   "slug": "g4-subtract-from-a-mixed-number",
+   "old": "requires: g4-subtract-fractions, g3-understand-improper-fractions; chain: g3-understand-improper-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-subtract-fractions, g3-subtract-from-mixed-numbers; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-subtract-fractions > g3-subtract-from-mixed-numbers",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-subtract-from-a-mixed-number-breaking-the-whole",
+   "old": "requires: g4-subtract-from-a-mixed-number, g3-understand-the-whole; chain: g3-understand-the-whole > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-subtract-from-a-mixed-number, g4-convert-mixed-numbers-to-improper-fractions; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-partition-the-whole > g3-subtract-from-whole-amounts",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-subtract-two-mixed-numbers",
+   "old": "requires: g4-subtract-from-a-mixed-number-breaking-the-whole, g3-understand-improper-fractions; chain: g3-understand-improper-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-subtract-from-a-mixed-number-breaking-the-whole, g4-add-two-mixed-numbers; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-subtract-fractions > g3-subtract-from-mixed-numbers",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths",
+   "old": "requires: g4-subtract-two-mixed-numbers, g3-fractions-on-a-number-line; chain: g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-add-and-subtract-fractions-with-the-same-denominator, g4-find-fractions-equivalent-to-a-non-unit-fraction, g3-hundredths-as-fractions; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions > g3-hundredths-as-fractions",
+   "why": "Old map required subtracting two mixed numbers. It needs like-denominator addition, equivalent fractions and hundredths."
+  },
+  {
+   "slug": "g4-multiply-a-unit-fraction-by-an-integer",
+   "old": "requires: g3-compare-and-order-non-unit-fractions; chain: g3-compare-and-order-non-unit-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-add-and-subtract-fractions-with-the-same-denominator, g3-add-two-or-more-fractions; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions",
+   "why": "Old map required comparing fractions. Multiplying a unit fraction is repeated addition of fractions."
+  },
+  {
+   "slug": "g4-multiply-a-non-unit-fraction-by-an-integer",
+   "old": "requires: g4-multiply-a-unit-fraction-by-an-integer, g3-compare-and-order-non-unit-fractions; chain: g3-compare-and-order-non-unit-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-multiply-a-unit-fraction-by-an-integer, g4-convert-improper-fractions-to-mixed-numbers; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-multiply-a-mixed-number-by-an-integer",
+   "old": "requires: g4-multiply-a-non-unit-fraction-by-an-integer, g3-fractions-on-a-number-line; chain: g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-multiply-a-non-unit-fraction-by-an-integer, g4-add-to-a-mixed-number; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-calculate-a-fraction-of-a-quantity",
+   "old": "requires: g4-multiply-a-mixed-number-by-an-integer, g3-fractions-on-a-number-line; chain: g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g2-non-unit-fractions-of-a-set-of-objects, g2-unit-fractions-of-a-set-of-objects, g3-divide-a-2-digit-number-by-a-1-digit-number-1; ladder: pk-sharing > k-find-a-half-of-a-quantity > g1-find-a-half > g2-non-unit-fractions-of-a-set-of-objects > g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+   "why": "Old map required multiplying a mixed number and the number line. It needs fractions of a set (G2) and division."
+  },
+  {
+   "slug": "g4-fraction-of-an-amount",
+   "old": "requires: g4-calculate-a-fraction-of-a-quantity, g3-fractions-on-a-number-line; chain: g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-calculate-a-fraction-of-a-quantity; ladder: pk-sharing > k-find-a-half-of-a-quantity > g1-find-a-half > g2-non-unit-fractions-of-a-set-of-objects > g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-find-the-whole",
+   "old": "requires: g4-fraction-of-an-amount, g3-understand-the-whole; chain: g3-understand-the-whole > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-calculate-a-fraction-of-a-quantity, g2-reasoning-with-fractions-of-an-amount; ladder: pk-sharing > k-find-a-half-of-a-quantity > g1-find-the-whole > g2-reasoning-with-fractions-of-an-amount > g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+   "why": "Old same-grade link was only the lesson before it in teaching order. Old chain steps were a different skill; replaced by the same skill at a simpler level. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-use-fractions-as-operators",
+   "old": "requires: g4-find-the-whole, g3-fractions-on-a-number-line; chain: g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-calculate-a-fraction-of-a-quantity, g4-multiply-a-non-unit-fraction-by-an-integer; ladder: pk-sharing > k-find-a-half-of-a-quantity > g1-find-a-half > g2-non-unit-fractions-of-a-set-of-objects > g3-divide-a-2-digit-number-by-a-1-digit-number-1",
+   "why": "Old same-grade link was only the lesson before it in teaching order. Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-decimals-up-to-2-decimal-places",
+   "old": "requires: g3-write-money-using-decimals; chain: g3-write-money-using-decimals > g2-subtract-money-us-dollars-cents > g1-add-two-2-digit-numbers-across-a-10 > pk-build-numbers-beyond-10-14-20",
+   "new": "requires: g3-hundredths-on-a-place-value-chart, g3-partition-decimals; ladder: pk-build-numbers-beyond-10-10-13 > k-partition-into-tens-and-ones > g1-partition-numbers-to-100 > g2-partition-numbers-to-1000 > g3-hundredths-on-a-place-value-chart",
+   "why": "Old map linked only to money (other strand). The direct step is hundredths on a place value chart."
+  },
+  {
+   "slug": "g4-equivalent-fractions-and-decimals-tenths",
+   "old": "requires: g4-decimals-up-to-2-decimal-places, g3-equivalent-fraction-families; chain: g3-equivalent-fraction-families > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-decimals-up-to-2-decimal-places, g3-tenths-as-decimals; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions > g3-tenths-as-decimals",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-equivalent-fractions-and-decimals-hundredths",
+   "old": "requires: g4-equivalent-fractions-and-decimals-tenths, g3-equivalent-fraction-families; chain: g3-equivalent-fraction-families > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-equivalent-fractions-and-decimals-tenths, g3-hundredths-as-decimals; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions > g3-hundredths-as-decimals",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-equivalent-fractions-and-decimals",
+   "old": "requires: g4-equivalent-fractions-and-decimals-hundredths, g3-equivalent-fraction-families; chain: g3-equivalent-fraction-families > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-equivalent-fractions-and-decimals-hundredths, g4-find-fractions-equivalent-to-a-non-unit-fraction, g3-halves-and-quarters-as-decimals; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions > g3-halves-and-quarters-as-decimals",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-thousandths-as-fractions",
+   "old": "requires: g4-equivalent-fractions-and-decimals, g3-fractions-on-a-number-line; chain: g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-equivalent-fractions-and-decimals-hundredths, g3-hundredths-as-fractions; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions > g3-hundredths-as-fractions",
+   "why": "Old same-grade link was only the lesson before it in teaching order. Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-thousandths-as-decimals",
+   "old": "requires: g4-thousandths-as-fractions, g3-write-money-using-decimals; chain: g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-thousandths-as-fractions, g4-decimals-up-to-2-decimal-places; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions > g3-hundredths-as-decimals",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-thousandths-on-a-place-value-chart",
+   "old": "requires: g4-thousandths-as-decimals, g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models; chain: g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-thousandths-as-decimals, g4-decimals-up-to-2-decimal-places; ladder: pk-build-numbers-beyond-10-10-13 > k-partition-into-tens-and-ones > g1-partition-numbers-to-100 > g2-partition-numbers-to-1000 > g3-hundredths-on-a-place-value-chart",
+   "why": "Old map linked to G3 add and subtract word problems with bar models. It needs thousandths as decimals."
+  },
+  {
+   "slug": "g4-order-and-compare-decimals-same-number-of-decimal-places",
+   "old": "requires: g4-thousandths-on-a-place-value-chart, g3-compare-and-order-non-unit-fractions; chain: g3-compare-and-order-non-unit-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-decimals-up-to-2-decimal-places, g3-compare-decimals; ladder: pk-compare-numbers-to-10 > k-compare-any-two-numbers > g1-compare-numbers > g2-compare-numbers-to-1000 > g3-compare-decimals",
+   "why": "Old map linked to comparing fractions. It needs decimals to 2 places and comparing decimals in G3."
+  },
+  {
+   "slug": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+   "old": "requires: g4-order-and-compare-decimals-same-number-of-decimal-places, g3-compare-and-order-non-unit-fractions; chain: g3-compare-and-order-non-unit-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-order-and-compare-decimals-same-number-of-decimal-places, g4-thousandths-on-a-place-value-chart; ladder: pk-compare-numbers-to-10 > k-compare-any-two-numbers > g1-compare-numbers > g2-compare-numbers-to-1000 > g3-order-decimals",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-round-to-the-nearest-whole-number",
+   "old": "requires: g4-order-and-compare-any-decimals-with-up-to-3-decimal-places, g3-understand-the-whole; chain: g3-understand-the-whole > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-decimals-up-to-2-decimal-places, g3-round-to-the-nearest-whole-number, g4-round-to-the-nearest-10-100-or-1000; ladder: pk-1-more > k-estimate-on-a-number-line-to-20 > g1-estimate-numbers-on-a-number-line > g2-estimate-on-a-number-line-to-1000 > g3-round-to-the-nearest-whole-number",
+   "why": "Old chain went to g3-understand-the-whole (word match on \"whole\"). It needs decimals to 2 places and rounding."
+  },
+  {
+   "slug": "g4-round-to-1-decimal-place",
+   "old": "requires: g4-round-to-the-nearest-whole-number, g3-write-money-using-decimals; chain: g3-understand-the-whole > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-round-to-the-nearest-whole-number; ladder: pk-1-more > k-estimate-on-a-number-line-to-20 > g1-estimate-numbers-on-a-number-line > g2-estimate-on-a-number-line-to-1000 > g3-round-to-the-nearest-whole-number",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-understand-percentages",
+   "old": "requires: g4-round-to-1-decimal-place, g3-understand-the-whole; chain: g3-understand-the-whole > g2-understand-the-whole > g1-find-the-whole > pk-even-and-odd-sharing",
+   "new": "requires: g4-equivalent-fractions-and-decimals-hundredths, g3-hundredths-as-fractions; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions > g3-hundredths-as-fractions",
+   "why": "Old map required rounding to 1 decimal place and g3-understand-the-whole. Percent needs hundredths."
+  },
+  {
+   "slug": "g4-percentages-as-fractions",
+   "old": "requires: g4-understand-percentages, g3-fractions-on-a-number-line; chain: g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-even-and-odd-sharing",
+   "new": "requires: g4-understand-percentages, g4-recognise-equivalent-fractions; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions > g3-hundredths-as-fractions",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-percentages-as-decimals",
+   "old": "requires: g4-percentages-as-fractions, g3-write-money-using-decimals; chain: g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-even-and-odd-sharing",
+   "new": "requires: g4-percentages-as-fractions, g4-equivalent-fractions-and-decimals-hundredths; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions > g3-hundredths-as-decimals",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-equivalent-fractions-decimals-and-percentages",
+   "old": "requires: g4-percentages-as-decimals, g3-equivalent-fraction-families; chain: g3-equivalent-fraction-families > g2-understand-the-whole > g1-find-the-whole > pk-even-and-odd-sharing",
+   "new": "requires: g4-percentages-as-decimals, g4-equivalent-fractions-and-decimals; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions > g3-halves-and-quarters-as-decimals",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
+   "old": "requires: g3-write-money-using-decimals; chain: g3-write-money-using-decimals > g2-subtract-money-us-dollars-cents > g1-add-two-2-digit-numbers-across-a-10 > pk-build-numbers-beyond-10-14-20",
+   "new": "requires: g4-decimals-up-to-2-decimal-places, g3-make-a-whole-with-tenths; ladder: pk-composition-to-10 > k-related-facts > g1-related-facts > g2-apply-number-bonds-within-10 > g3-make-a-whole-with-tenths",
+   "why": "Old chain steps were a different skill; replaced by the same skill at a simpler level. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-complements-to-1",
+   "old": "requires: g4-use-known-facts-to-add-and-subtract-decimals-within-1, g3-number-line-to-1000; chain: g3-number-line-to-1000 > g2-number-line-to-1000 > g1-estimate-numbers-on-a-number-line > pk-verbal-counting-patterns",
+   "new": "requires: g3-make-a-whole-with-hundredths, g4-use-known-facts-to-add-and-subtract-decimals-within-1; ladder: pk-bonds-to-10-2-parts > k-number-bonds-to-10 > g1-bonds-to-100-tens > g2-complements-to-100 > g3-make-a-whole-with-hundredths",
+   "why": "Old chain went to whole-number number lines to 1,000. It needs make a whole with hundredths (bonds to 100)."
+  },
+  {
+   "slug": "g4-add-and-subtract-decimals-across-1",
+   "old": "requires: g4-complements-to-1, g3-write-money-using-decimals; chain: g3-write-money-using-decimals > g2-subtract-money-us-dollars-cents > g1-estimate-numbers-on-a-number-line > pk-build-numbers-beyond-10-14-20",
+   "new": "requires: g4-complements-to-1; ladder: pk-bonds-to-10-2-parts > k-number-bonds-to-10 > g1-add-across-a-10 > g2-add-1s-across-a-10 > g3-make-a-whole-with-tenths",
+   "why": "Old chain steps were a different skill; replaced by the same skill at a simpler level. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-add-decimals-with-the-same-number-of-decimal-places",
+   "old": "requires: g4-add-and-subtract-decimals-across-1, g3-write-money-using-decimals; chain: g3-write-money-using-decimals > g2-subtract-money-us-dollars-cents > g1-add-two-2-digit-numbers-across-a-10 > pk-build-numbers-beyond-10-14-20",
+   "new": "requires: g4-decimals-up-to-2-decimal-places, g3-add-two-4-digit-numbers-more-than-one-exchange; ladder: pk-add-more > k-add-ones-using-number-bonds > g1-add-two-2-digit-numbers-across-a-10 > g2-add-two-numbers-across-a-10 > g3-add-two-4-digit-numbers-one-exchange",
+   "why": "Old same-grade link was only the lesson before it in teaching order. Old chain steps were a different skill; replaced by the same skill at a simpler level. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places",
+   "old": "requires: g4-add-decimals-with-the-same-number-of-decimal-places, g3-write-money-using-decimals; chain: g3-write-money-using-decimals > g2-subtract-money-us-dollars-cents > g1-add-two-2-digit-numbers-across-a-10 > pk-build-numbers-beyond-10-14-20",
+   "new": "requires: g4-add-decimals-with-the-same-number-of-decimal-places, g3-subtract-two-4-digit-numbers-more-than-one-exchange; ladder: pk-take-away > k-subtract-ones-using-number-bonds > g1-subtract-two-2-digit-numbers-across-a-10 > g2-subtract-two-numbers-across-a-10 > g3-subtract-two-4-digit-numbers-one-exchange",
+   "why": "Old chain steps were a different skill; replaced by the same skill at a simpler level. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-add-decimals-with-different-numbers-of-decimal-places",
+   "old": "requires: g4-subtract-decimals-with-the-same-number-of-decimal-places, g3-write-money-using-decimals; chain: g3-write-money-using-decimals > g2-subtract-money-us-dollars-cents > g1-add-two-2-digit-numbers-across-a-10 > pk-build-numbers-beyond-10-14-20",
+   "new": "requires: g4-add-decimals-with-the-same-number-of-decimal-places, g4-thousandths-on-a-place-value-chart; ladder: pk-add-more > k-add-ones-using-number-bonds > g1-add-two-2-digit-numbers-across-a-10 > g2-add-two-numbers-across-a-10 > g3-add-two-4-digit-numbers-one-exchange",
+   "why": "Old same-grade link was only the lesson before it in teaching order. Old chain steps were a different skill; replaced by the same skill at a simpler level. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-subtract-decimals-with-different-numbers-of-decimal-places",
+   "old": "requires: g4-add-decimals-with-different-numbers-of-decimal-places, g3-write-money-using-decimals; chain: g3-write-money-using-decimals > g2-subtract-money-us-dollars-cents > g1-add-two-2-digit-numbers-across-a-10 > pk-build-numbers-beyond-10-14-20",
+   "new": "requires: g4-subtract-decimals-with-the-same-number-of-decimal-places, g4-add-decimals-with-different-numbers-of-decimal-places; ladder: pk-take-away > k-subtract-ones-using-number-bonds > g1-subtract-two-2-digit-numbers-across-a-10 > g2-subtract-two-numbers-across-a-10 > g3-subtract-two-4-digit-numbers-one-exchange",
+   "why": "Old chain steps were a different skill; replaced by the same skill at a simpler level. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-efficient-strategies-for-adding-and-subtracting-decimals",
+   "old": "requires: g4-subtract-decimals-with-different-numbers-of-decimal-places, g3-write-money-using-decimals; chain: g3-write-money-using-decimals > g2-subtract-money-us-dollars-cents > g1-add-two-2-digit-numbers-across-a-10 > pk-build-numbers-beyond-10-14-20",
+   "new": "requires: g4-subtract-decimals-with-different-numbers-of-decimal-places, g4-add-and-subtract-decimals-across-1; ladder: pk-add-more > k-add-ones-using-number-bonds > g1-add-two-2-digit-numbers-across-a-10 > g2-add-two-numbers-across-a-10 > g3-add-two-4-digit-numbers-one-exchange",
+   "why": "Old chain steps were a different skill; replaced by the same skill at a simpler level. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-decimal-sequences",
+   "old": "requires: g4-efficient-strategies-for-adding-and-subtracting-decimals, g3-write-money-using-decimals; chain: g3-write-money-using-decimals > g2-subtract-money-us-dollars-cents > g1-add-two-2-digit-numbers-across-a-10 > pk-build-numbers-beyond-10-14-20",
+   "new": "requires: g4-add-and-subtract-decimals-across-1, g4-use-known-facts-to-add-and-subtract-decimals-within-1; ladder: pk-1-more > k-add-or-subtract-1-or-2 > g1-10-more-10-less > g2-find-1-10-or-100-more-or-less > g3-tenths-on-a-number-line",
+   "why": "Old same-grade link was only the lesson before it in teaching order. Old chain steps were a different skill; replaced by the same skill at a simpler level. Old chain had an empty K step."
+  },
+  {
+   "slug": "g4-multiply-and-divide-decimals-missing-values",
+   "old": "requires: g4-decimal-sequences, g3-write-money-using-decimals; chain: g3-write-money-using-decimals > g2-subtract-money-us-dollars-cents > g1-add-two-2-digit-numbers-across-a-10 > pk-build-numbers-beyond-10-14-20",
+   "new": "requires: g4-multiply-by-10-100-and-1000, g4-divide-by-10-100-and-1000; ladder: pk-grouping > k-tens-to-100 > g1-the-10-times-table > g2-multiples-of-10 > g3-divide-a-1-or-2-digit-number-by-100",
+   "why": "Old same-grade link was only the lesson before it in teaching order. Old chain steps were a different skill; replaced by the same skill at a simpler level. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-place-value-within-1",
+   "old": "requires: g4-thousandths-on-a-place-value-chart; chain: g4-thousandths-on-a-place-value-chart > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-thousandths-on-a-place-value-chart; ladder: pk-build-numbers-beyond-10-10-13 > k-partition-into-tens-and-ones > g1-partition-numbers-to-100 > g2-partition-numbers-to-1000 > g3-hundredths-on-a-place-value-chart > g4-thousandths-on-a-place-value-chart",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-place-value-integers-and-decimals",
+   "old": "requires: g5-place-value-within-1, g4-thousandths-on-a-place-value-chart; chain: g4-thousandths-on-a-place-value-chart > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-place-value-within-1, g4-decimals-up-to-2-decimal-places; ladder: pk-build-numbers-beyond-10-10-13 > k-partition-into-tens-and-ones > g1-partition-numbers-to-100 > g2-partition-numbers-to-1000 > g3-hundredths-on-a-place-value-chart > g4-thousandths-on-a-place-value-chart",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left",
+   "old": "requires: g5-place-value-integers-and-decimals, g4-thousandths-on-a-place-value-chart; chain: g4-thousandths-on-a-place-value-chart > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-place-value-integers-and-decimals, g4-place-value-10-times-and-one-tenth-of-a-digit-s-value; ladder: pk-build-numbers-beyond-10-10-13 > k-partition-into-tens-and-ones > g1-partition-numbers-to-100 > g2-partition-numbers-to-1000 > g3-hundredths-on-a-place-value-chart > g4-thousandths-on-a-place-value-chart",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
+   "old": "requires: g5-compare-digit-values-a-digit-is-worth-10-times-the-place-to-its-right-and-1-10-of-the-place-to-its-left, g4-thousandths-as-decimals; chain: g4-thousandths-as-decimals > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-place-value-integers-and-decimals, g4-thousandths-as-decimals; ladder: pk-build-numbers-beyond-10-10-13 > k-partition-into-tens-and-ones > g1-partition-numbers-to-100 > g2-partition-numbers-to-1000 > g3-partition-decimals > g4-thousandths-as-decimals",
+   "why": "Old same-grade link was only the lesson before it in teaching order. Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-round-decimals",
+   "old": "requires: g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form, g4-round-to-1-decimal-place; chain: g4-round-to-1-decimal-place > g3-understand-the-whole > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-place-value-integers-and-decimals, g4-round-to-1-decimal-place; ladder: pk-1-more > k-estimate-on-a-number-line-to-20 > g1-estimate-numbers-on-a-number-line > g2-estimate-on-a-number-line-to-1000 > g3-round-to-the-nearest-whole-number > g4-round-to-the-nearest-whole-number > g4-round-to-1-decimal-place",
+   "why": "Old same-grade link was only the lesson before it in teaching order. Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-add-and-subtract-decimals",
+   "old": "requires: g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern, g4-thousandths-as-decimals; chain: g4-thousandths-as-decimals > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-add-decimals-with-the-same-number-of-decimal-places, g4-subtract-decimals-with-the-same-number-of-decimal-places, g5-place-value-integers-and-decimals; ladder: pk-add-more > k-add-ones-using-number-bonds > g1-add-two-2-digit-numbers-across-a-10 > g2-add-two-numbers-across-a-10 > g3-add-two-4-digit-numbers-one-exchange > g4-add-decimals-with-the-same-number-of-decimal-places > g4-subtract-decimals-with-the-same-number-of-decimal-places",
+   "why": "Old map required multiplying by powers of 10. It needs the G4 column add and subtract decimals lessons."
+  },
+  {
+   "slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern",
+   "old": "requires: g4-thousandths-on-a-place-value-chart, g5-powers-of-10, g5-divide-by-10-100-and-1000; chain: g4-thousandths-on-a-place-value-chart > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-multiply-by-10-100-and-1000, g5-divide-by-10-100-and-1000, g5-powers-of-10; ladder: pk-grouping > k-tens-to-100 > g1-the-10-times-table > g2-multiples-of-10 > g3-divide-a-1-digit-number-by-10 > g4-multiply-by-10-100-and-1000 > g4-divide-by-10-100-and-1000",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-multiply-decimals-by-integers",
+   "old": "requires: g5-multiply-decimals-by-decimals, g4-thousandths-as-decimals; chain: g4-thousandths-as-decimals > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-place-value-integers-and-decimals, g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number; ladder: pk-grouping > k-add-equal-groups > g1-multiplication-sentences > g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange > g3-multiply-a-2-digit-number-by-a-1-digit-number > g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+   "why": "Old map required decimals times decimals, which is harder and comes after."
+  },
+  {
+   "slug": "g5-multiply-decimals-by-decimals",
+   "old": "requires: g5-divide-by-a-decimal, g4-thousandths-as-decimals; chain: g4-thousandths-as-decimals > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-multiply-decimals-by-integers, g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern; ladder: pk-grouping > k-add-equal-groups > g1-multiplication-sentences > g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange > g3-multiply-a-2-digit-number-by-a-1-digit-number > g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+   "why": "Old map required dividing by a decimal, which comes after."
+  },
+  {
+   "slug": "g5-divide-decimals-by-integers",
+   "old": "requires: g5-multiply-decimals-by-integers, g4-thousandths-as-decimals; chain: g4-thousandths-as-decimals > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-multiply-decimals-by-integers, g5-short-division; ladder: pk-sharing > k-make-equal-groups-sharing > g1-make-equal-groups-sharing > g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange > g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g4-short-division",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-divide-by-a-decimal",
+   "old": "requires: g5-add-and-subtract-decimals, g4-thousandths-as-decimals; chain: g4-thousandths-as-decimals > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-divide-decimals-by-integers, g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern; ladder: pk-sharing > k-make-equal-groups-sharing > g1-make-equal-groups-sharing > g2-divide-a-2-digit-number-by-a-1-digit-number-no-exchange > g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g4-short-division",
+   "why": "Old map required add and subtract decimals. It needs dividing decimals by whole numbers and powers of 10."
+  },
+  {
+   "slug": "g5-multiply-and-divide-decimals-in-context",
+   "old": "requires: g5-divide-decimals-by-integers, g4-thousandths-as-decimals; chain: g4-thousandths-as-decimals > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-divide-decimals-by-integers, g5-multiply-decimals-by-integers; ladder: pk-grouping > k-add-equal-groups > g1-multiplication-sentences > g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange > g3-multiply-a-2-digit-number-by-a-1-digit-number > g4-solve-problems-with-multiplication-and-division",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-equivalent-fractions-and-simplifying",
+   "old": "requires: g4-recognise-equivalent-fractions; chain: g4-recognise-equivalent-fractions > g3-equivalent-fraction-families > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-recognise-equivalent-fractions, g5-common-factors; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-recognise-the-equivalence-of-a-half-and-two-quarters > g2-equivalent-fractions-as-bar-models > g3-equivalent-fraction-families > g4-recognise-equivalent-fractions",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-equivalent-fractions-on-a-number-line",
+   "old": "requires: g5-equivalent-fractions-and-simplifying, g4-recognise-equivalent-fractions; chain: g4-recognise-equivalent-fractions > g3-equivalent-fraction-families > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-equivalent-fractions-and-simplifying, g3-equivalent-fractions-on-a-number-line; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-recognise-the-equivalence-of-a-half-and-two-quarters > g2-equivalent-fractions-on-a-number-line > g3-equivalent-fractions-on-a-number-line > g4-recognise-equivalent-fractions",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-compare-and-order-denominator",
+   "old": "requires: g5-equivalent-fractions-on-a-number-line, g4-compare-and-order-fractions-greater-than-1; chain: g4-compare-and-order-fractions-greater-than-1 > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-equivalent-fractions-and-simplifying, g4-compare-fractions-less-than-1, g5-common-multiples; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-unit-fractions > g2-compare-and-order-non-unit-fractions > g3-compare-and-order-non-unit-fractions > g4-compare-fractions-less-than-1",
+   "why": "Old same-grade link was only the lesson before it in teaching order. Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-compare-and-order-numerator",
+   "old": "requires: g5-compare-and-order-denominator, g4-compare-and-order-fractions-greater-than-1; chain: g4-compare-and-order-fractions-greater-than-1 > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-compare-and-order-denominator; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-unit-fractions > g2-compare-and-order-non-unit-fractions > g3-compare-and-order-non-unit-fractions > g4-compare-fractions-less-than-1",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-add-and-subtract-simple-fractions",
+   "old": "requires: g5-compare-and-order-numerator, g4-recognise-equivalent-fractions; chain: g4-recognise-equivalent-fractions > g3-equivalent-fraction-families > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-add-fractions-within-1, g4-subtract-fractions, g5-compare-and-order-denominator; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions > g4-add-fractions-within-1 > g4-subtract-fractions",
+   "why": "Old map required same-numerator comparing. It needs the G4 add and subtract lessons with related denominators."
+  },
+  {
+   "slug": "g5-add-and-subtract-any-two-fractions",
+   "old": "requires: g5-add-and-subtract-simple-fractions, g4-recognise-equivalent-fractions; chain: g4-recognise-equivalent-fractions > g3-equivalent-fraction-families > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-add-and-subtract-simple-fractions, g5-common-multiples; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions > g4-add-fractions-within-1 > g4-subtract-fractions",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-add-mixed-numbers",
+   "old": "requires: g5-add-and-subtract-any-two-fractions, g4-add-to-a-mixed-number; chain: g4-add-to-a-mixed-number > g3-understand-improper-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-add-and-subtract-any-two-fractions, g4-add-two-mixed-numbers; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-fractions-and-mixed-numbers > g4-add-two-mixed-numbers",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-subtract-mixed-numbers",
+   "old": "requires: g5-add-mixed-numbers, g4-subtract-from-a-mixed-number; chain: g4-subtract-from-a-mixed-number > g3-understand-improper-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-add-mixed-numbers, g4-subtract-from-a-mixed-number-breaking-the-whole; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-subtract-fractions > g3-subtract-from-mixed-numbers > g4-subtract-from-a-mixed-number-breaking-the-whole",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-multi-step-problems",
+   "old": "requires: g5-subtract-mixed-numbers, g4-compare-and-order-fractions-greater-than-1; chain: g4-compare-and-order-fractions-greater-than-1 > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-subtract-mixed-numbers, g5-add-mixed-numbers; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions > g4-add-two-mixed-numbers",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-multiply-fractions-by-integers",
+   "old": "requires: g5-multiplication-as-scaling, g4-multiply-a-unit-fraction-by-an-integer; chain: g4-multiply-a-unit-fraction-by-an-integer > g3-compare-and-order-non-unit-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-multiply-a-non-unit-fraction-by-an-integer, g4-multiply-a-mixed-number-by-an-integer; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions > g4-multiply-a-non-unit-fraction-by-an-integer",
+   "why": "Old map required multiplication as scaling, which needs fraction multiplication first."
+  },
+  {
+   "slug": "g5-multiply-fractions-by-fractions",
+   "old": "requires: g5-multiply-fractions-by-integers, g4-multiply-a-unit-fraction-by-an-integer; chain: g4-multiply-a-unit-fraction-by-an-integer > g3-compare-and-order-non-unit-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-multiply-fractions-by-integers, g4-calculate-a-fraction-of-a-quantity; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions > g4-multiply-a-non-unit-fraction-by-an-integer",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-find-the-area-of-a-rectangle-with-fractional-side-lengths",
+   "old": "requires: g5-multiply-fractions-by-fractions, g4-order-and-compare-any-decimals-with-up-to-3-decimal-places; chain: g4-order-and-compare-any-decimals-with-up-to-3-decimal-places > g3-compare-and-order-non-unit-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-multiply-fractions-by-fractions, g4-area-of-rectangles; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions > g4-multiply-a-non-unit-fraction-by-an-integer > g4-area-of-rectangles",
+   "why": "Old map linked to ordering decimals. It needs fraction times fraction and area of rectangles."
+  },
+  {
+   "slug": "g5-multiplication-as-scaling",
+   "old": "requires: g4-thousandths-as-fractions; chain: g4-thousandths-as-fractions > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-multiply-fractions-by-fractions, g5-multiply-fractions-by-integers, g4-multiplicative-comparison-times-as-many; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions > g4-multiply-a-non-unit-fraction-by-an-integer > g4-multiplicative-comparison-times-as-many",
+   "why": "Old map required thousandths as fractions. It needs multiplying fractions."
+  },
+  {
+   "slug": "g5-divide-a-fraction-by-an-integer",
+   "old": "requires: g5-find-the-area-of-a-rectangle-with-fractional-side-lengths, g4-multiply-a-unit-fraction-by-an-integer; chain: g4-multiply-a-unit-fraction-by-an-integer > g3-compare-and-order-non-unit-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-multiply-fractions-by-integers, g4-find-fractions-equivalent-to-a-unit-fraction; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions > g4-multiply-a-unit-fraction-by-an-integer",
+   "why": "Old map required area with fraction sides. It needs multiplying fractions and splitting parts."
+  },
+  {
+   "slug": "g5-divide-any-fraction-by-an-integer",
+   "old": "requires: g5-divide-a-fraction-by-an-integer, g4-multiply-a-unit-fraction-by-an-integer; chain: g4-multiply-a-unit-fraction-by-an-integer > g3-compare-and-order-non-unit-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-divide-a-fraction-by-an-integer, g5-equivalent-fractions-and-simplifying; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions > g4-multiply-a-unit-fraction-by-an-integer",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-divide-a-whole-number-by-a-unit-fraction",
+   "old": "requires: g5-mixed-questions-with-fractions, g4-find-fractions-equivalent-to-a-unit-fraction; chain: g4-find-fractions-equivalent-to-a-unit-fraction > g3-equivalent-fraction-families > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-convert-mixed-numbers-to-improper-fractions, g4-multiply-a-unit-fraction-by-an-integer; ladder: pk-sharing > k-recognise-a-half-of-an-object-or-a-shape > g1-count-in-fractions-up-to-a-whole > g2-understand-the-whole > g3-understand-improper-fractions > g4-convert-mixed-numbers-to-improper-fractions",
+   "why": "Old map required a later mixed-questions lesson and equivalent unit fractions. It needs wholes as improper fractions."
+  },
+  {
+   "slug": "g5-mixed-questions-with-fractions",
+   "old": "requires: g5-divide-any-fraction-by-an-integer, g4-convert-mixed-numbers-to-improper-fractions; chain: g4-convert-mixed-numbers-to-improper-fractions > g3-understand-improper-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-divide-any-fraction-by-an-integer, g5-multiply-fractions-by-fractions, g5-add-and-subtract-any-two-fractions; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-add-fractions > g3-add-two-or-more-fractions > g4-multiply-a-unit-fraction-by-an-integer",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-fraction-of-an-amount",
+   "old": "requires: g5-divide-a-whole-number-by-a-unit-fraction, g4-fraction-of-an-amount; chain: g4-fraction-of-an-amount > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-calculate-a-fraction-of-a-quantity; ladder: pk-sharing > k-find-a-half-of-a-quantity > g1-find-a-half > g2-non-unit-fractions-of-a-set-of-objects > g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g4-calculate-a-fraction-of-a-quantity",
+   "why": "Old same-grade link was only the lesson before it in teaching order. Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-fraction-of-an-amount-find-the-whole",
+   "old": "requires: g5-fraction-of-an-amount, g4-fraction-of-an-amount; chain: g4-fraction-of-an-amount > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-fraction-of-an-amount, g4-find-the-whole; ladder: pk-sharing > k-find-a-half-of-a-quantity > g1-find-the-whole > g2-reasoning-with-fractions-of-an-amount > g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g4-find-the-whole",
+   "why": "Old chain steps were a different skill; replaced by the same skill at a simpler level. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-decimal-and-fraction-equivalents",
+   "old": "requires: g4-equivalent-fractions-and-decimals; chain: g4-equivalent-fractions-and-decimals > g3-equivalent-fraction-families > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g4-equivalent-fractions-and-decimals, g4-thousandths-as-decimals; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions > g3-hundredths-as-decimals > g4-equivalent-fractions-and-decimals",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-fractions-as-division",
+   "old": "requires: g5-decimal-and-fraction-equivalents, g4-convert-improper-fractions-to-mixed-numbers; chain: g4-convert-improper-fractions-to-mixed-numbers > g3-understand-improper-fractions > g2-understand-the-whole > g1-find-the-whole > pk-sharing",
+   "new": "requires: g5-decimal-and-fraction-equivalents, g5-divide-decimals-by-integers, g4-convert-improper-fractions-to-mixed-numbers; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions > g3-halves-and-quarters-as-decimals > g4-equivalent-fractions-and-decimals > g4-convert-improper-fractions-to-mixed-numbers",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-understand-percentages",
+   "old": "requires: g5-fractions-as-division, g4-understand-percentages; chain: g4-understand-percentages > g3-understand-the-whole > g2-understand-the-whole > g1-find-the-whole > pk-even-and-odd-sharing",
+   "new": "requires: g4-understand-percentages, g5-decimal-and-fraction-equivalents; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions > g3-hundredths-as-fractions > g4-understand-percentages",
+   "why": "Old map required fractions as division. It needs the G4 percent lesson and fraction-decimal equivalents."
+  },
+  {
+   "slug": "g5-fractions-to-percentages",
+   "old": "requires: g5-understand-percentages, g4-percentages-as-fractions; chain: g4-percentages-as-fractions > g3-fractions-on-a-number-line > g2-understand-the-whole > g1-find-the-whole > pk-even-and-odd-sharing",
+   "new": "requires: g5-understand-percentages, g5-equivalent-fractions-and-simplifying, g4-percentages-as-fractions; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions > g3-hundredths-as-fractions > g4-percentages-as-fractions",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-equivalent-fractions-decimals-and-percentages",
+   "old": "requires: g5-fractions-to-percentages, g4-equivalent-fractions-decimals-and-percentages; chain: g4-equivalent-fractions-decimals-and-percentages > g3-equivalent-fraction-families > g2-understand-the-whole > g1-find-the-whole > pk-even-and-odd-sharing",
+   "new": "requires: g5-fractions-to-percentages, g4-percentages-as-decimals; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions > g3-halves-and-quarters-as-decimals > g4-equivalent-fractions-decimals-and-percentages",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-order-fractions-decimals-and-percentages",
+   "old": "requires: g5-equivalent-fractions-decimals-and-percentages, g4-equivalent-fractions-decimals-and-percentages; chain: g4-equivalent-fractions-decimals-and-percentages > g3-equivalent-fraction-families > g2-understand-the-whole > g1-find-the-whole > pk-even-and-odd-sharing",
+   "new": "requires: g5-equivalent-fractions-decimals-and-percentages, g4-order-and-compare-any-decimals-with-up-to-3-decimal-places; ladder: pk-sharing > k-recognise-a-quarter-of-an-object-or-a-shape > g1-non-unit-fractions > g2-understand-the-numerators-of-non-unit-fractions > g3-compare-decimals > g4-equivalent-fractions-decimals-and-percentages > g4-order-and-compare-decimals-same-number-of-decimal-places",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-percentage-of-an-amount-one-step",
+   "old": "requires: g5-order-fractions-decimals-and-percentages, g4-understand-percentages; chain: g4-understand-percentages > g3-understand-the-whole > g2-understand-the-whole > g1-find-the-whole > pk-even-and-odd-sharing",
+   "new": "requires: g5-fraction-of-an-amount, g5-fractions-to-percentages; ladder: pk-sharing > k-find-a-half-of-a-quantity > g1-find-a-half > g2-unit-fractions-of-a-set-of-objects > g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g4-calculate-a-fraction-of-a-quantity > g4-understand-percentages",
+   "why": "Old map required ordering fractions, decimals and percents. It needs fraction of an amount."
+  },
+  {
+   "slug": "g5-percentage-of-an-amount-multi-step",
+   "old": "requires: g5-percentage-of-an-amount-one-step, g4-understand-percentages; chain: g4-understand-percentages > g3-understand-the-whole > g2-understand-the-whole > g1-find-the-whole > pk-even-and-odd-sharing",
+   "new": "requires: g5-percentage-of-an-amount-one-step; ladder: pk-sharing > k-find-a-half-of-a-quantity > g1-find-a-half > g2-non-unit-fractions-of-a-set-of-objects > g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g4-calculate-a-fraction-of-a-quantity > g4-understand-percentages",
+   "why": "Old chain ran through g1-find-the-whole and g2-understand-the-whole for every fraction lesson; the ladder now follows this lesson's own skill. Old chain had an empty K step."
+  },
+  {
+   "slug": "g5-percentages-missing-values",
+   "old": "requires: g5-percentage-of-an-amount-multi-step, g4-understand-percentages; chain: g4-understand-percentages > g3-understand-the-whole > g2-understand-the-whole > g1-find-the-whole > pk-even-and-odd-sharing",
+   "new": "requires: g5-percentage-of-an-amount-multi-step, g5-fraction-of-an-amount-find-the-whole; ladder: pk-sharing > k-find-a-half-of-a-quantity > g1-find-the-whole > g2-reasoning-with-fractions-of-an-amount > g3-divide-a-2-digit-number-by-a-1-digit-number-1 > g4-find-the-whole",
+   "why": "Old chain steps were a different skill; replaced by the same skill at a simpler level. Old chain had an empty K step."
+  }
+ ],
+ "strand_moves": [
+  {
+   "slug": "g5-use-scale-factors",
+   "from": "Fractions, Decimals and Percentages",
+   "to": "Multiplication and Division",
+   "why": "It is ratio and enlargement (WRM Ratio block, next to g5-scale-drawing and the ratio lessons, which sit in Multiplication and Division). No fraction skill is taught."
+  },
+  {
+   "slug": "g5-read-and-interpret-pie-charts",
+   "from": "Fractions, Decimals and Percentages",
+   "to": "Statistics and Data",
+   "why": "It is a data lesson (WRM Statistics block; g5-pie-charts-with-percentages is already in Statistics and Data). It only uses fraction of an amount."
+  },
+  {
+   "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+   "from": "Fractions, Decimals and Percentages",
+   "to": "Geometry",
+   "why": "2.G.A.2 is rows and columns of squares: it leads to arrays and area, not to fractions. Proposal only: it is paced inside unit G2.G.1 Fractions A, so Tim should decide."
+  }
+ ]
+}

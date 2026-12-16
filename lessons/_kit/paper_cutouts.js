@@ -12,7 +12,8 @@ const only = process.argv.slice(3);
 function groups(d) {            // [{file, items}] : which paper page each list of items is printed on
   const out = [];
   if (d.forms && !d.versions) for (const [f, F] of Object.entries(d.forms)) out.push({ file: `${f}.html`, items: (F.sections || []).flatMap(s => s.items || []).concat(F.items || []) });
-  for (const [v, V] of Object.entries(d.versions || {})) for (const [pp, P] of Object.entries(V.forms || {})) out.push({ file: `${v}-${pp}.html`, items: P.items || [] });
+  for (const [v, V] of Object.entries(d.versions || {})) for (const [pp, P] of Object.entries(V.forms || {})) out.push({ file: `${v}-${pp}.html`,
+    items: (pp === 'pre' && d.part1 && P.part1_items ? d.part1.items : []).concat(P.items || []) });   // unit PRE forms: Part 1 first
   return out;
 }
 

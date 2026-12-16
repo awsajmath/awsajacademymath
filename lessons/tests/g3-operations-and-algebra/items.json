@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W30",
+   "test_week": "W14",
    "lessons": [
     {
      "id": "G3_Patterns_on_the_multiplication_table",
      "title": "Patterns on the multiplication table",
-     "week": "W29",
+     "week": "W13",
      "codes": [
       "3.OA.D.9",
       "3.OA.C.7"
@@ -42,7 +42,7 @@
     {
      "id": "G3_Find_the_rule_in_an_input_output_table",
      "title": "Find the rule in an input-output table",
-     "week": "W29",
+     "week": "W13",
      "codes": [
       "3.OA.D.9"
      ],
@@ -51,7 +51,7 @@
     {
      "id": "G3_Properties_of_multiplication",
      "title": "Properties of multiplication: commutative, identity and distributive",
-     "week": "W30",
+     "week": "W14",
      "codes": [
       "3.OA.B.5"
      ],
@@ -60,7 +60,7 @@
     {
      "id": "G3_Two_step_word_problems_with_the_four_operations",
      "title": "Two-step word problems with the four operations",
-     "week": "W30",
+     "week": "W14",
      "codes": [
       "3.OA.D.8"
      ],
@@ -162,7 +162,7 @@
      "name": "Pre-assessment",
      "paper": "g3-operations-and-algebra/standard-pre.pdf",
      "key": "g3-operations-and-algebra/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 6,
      "minutes": 8,
      "items": [
       {
@@ -192,12 +192,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-standard-pre-1.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-standard-pre-1.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "mchart"
        },
@@ -231,12 +231,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-standard-pre-2.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "mchart"
        },
@@ -269,12 +269,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-standard-pre-3.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "IO"
        },
@@ -307,12 +307,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-standard-pre-4.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-standard-pre-4.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "IO"
        },
@@ -345,12 +345,12 @@
        "answer_line": "55 × 1 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-standard-pre-5.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-standard-pre-5.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -385,12 +385,12 @@
        "answer_line": "7 × 4 = (5 × 4) + (2 × 4) = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-standard-pre-6.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-standard-pre-6.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "arr"
        },
@@ -424,12 +424,12 @@
        "answer_line": "5 × 4 = ___ ___ − 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-standard-pre-7.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-standard-pre-7.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W14",
         "problem": "You Do 1",
         "helper": "bar"
        },
@@ -463,19 +463,21 @@
        "answer_line": "16 + 12 = ___ ___ ÷ 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-standard-pre-8.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-standard-pre-8.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": "bar"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 9,
+     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
      "name": "Post-assessment",
@@ -511,12 +513,12 @@
        "answer_line": "Every product ends in ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-standard-post-1.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-standard-post-1.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": "mchart"
        },
@@ -553,12 +555,12 @@
        "answer_line": "5 × 8 odd even",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-standard-post-2.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-standard-post-2.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -591,12 +593,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-standard-post-3.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-standard-post-3.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "IO"
        },
@@ -629,12 +631,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-standard-post-4.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-standard-post-4.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": "IO"
        },
@@ -667,12 +669,12 @@
        "answer_line": "95 × 1 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-standard-post-5.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-standard-post-5.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -708,12 +710,12 @@
        "answer_line": "2 × 5 = ___ 5 × 2 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-standard-post-6.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-standard-post-6.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W14",
         "problem": "You Do 1",
         "helper": "side"
        },
@@ -746,12 +748,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-standard-post-7.png",
+       "image": null,
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -771,10 +773,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "24.; 24; 16",
+       "answer": "24; 24; 16",
        "accept": [
-        "24.; 24; 16",
-        "24., 24, 16"
+        "24; 24; 16",
+        "24, 24, 16"
        ],
        "paper_answer": "3 × 8 = 24",
        "answer_full": "3 × 8 = 24. 40 − 24 = 16. n = QR 16.",
@@ -785,12 +787,12 @@
        "answer_line": "3 × 8 = ___ 40 − ___ = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-standard-post-8.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-standard-post-8.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W14",
         "problem": "You Do 3",
         "helper": "bar"
        },
@@ -804,12 +806,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W30",
+   "test_week": "W14",
    "lessons": [
     {
      "id": "G3_Patterns_on_the_multiplication_table",
      "title": "Patterns on the multiplication table",
-     "week": "W29",
+     "week": "W12",
      "codes": [
       "3.OA.D.9",
       "3.OA.C.7"
@@ -819,7 +821,7 @@
     {
      "id": "G3_Find_the_rule_in_an_input_output_table",
      "title": "Find the rule in an input-output table",
-     "week": "W29",
+     "week": "W13",
      "codes": [
       "3.OA.D.9"
      ],
@@ -828,7 +830,7 @@
     {
      "id": "G3_Properties_of_multiplication",
      "title": "Properties of multiplication: commutative, identity and distributive",
-     "week": "W30",
+     "week": "W13",
      "codes": [
       "3.OA.B.5"
      ],
@@ -837,7 +839,7 @@
     {
      "id": "G3_Two_step_word_problems_with_the_four_operations",
      "title": "Two-step word problems with the four operations",
-     "week": "W30",
+     "week": "W13",
      "codes": [
       "3.OA.D.8"
      ],
@@ -939,7 +941,7 @@
      "name": "Pre-assessment",
      "paper": "g3-operations-and-algebra/priority-pre.pdf",
      "key": "g3-operations-and-algebra/priority-pre-key.pdf",
-     "pages": 3,
+     "pages": 6,
      "minutes": 8,
      "items": [
       {
@@ -969,12 +971,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-priority-pre-1.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-priority-pre-1.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W12",
         "problem": "Exit ticket 1",
         "helper": "mchart"
        },
@@ -1008,12 +1010,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-priority-pre-2.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-priority-pre-2.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W12",
         "problem": "You Do 1",
         "helper": "mchart"
        },
@@ -1046,12 +1048,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-priority-pre-3.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "IO"
        },
@@ -1084,12 +1086,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-priority-pre-4.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": "IO"
        },
@@ -1122,12 +1124,12 @@
        "answer_line": "55 × 1 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-priority-pre-5.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-priority-pre-5.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1162,12 +1164,12 @@
        "answer_line": "7 × 4 = (5 × 4) + (2 × 4) = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-priority-pre-6.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-priority-pre-6.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "arr"
        },
@@ -1201,12 +1203,12 @@
        "answer_line": "5 × 4 = ___ ___ − 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-priority-pre-7.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-priority-pre-7.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "bar"
        },
@@ -1240,19 +1242,21 @@
        "answer_line": "16 + 12 = ___ ___ ÷ 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-priority-pre-8.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-priority-pre-8.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": "bar"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 9,
+     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
      "name": "Post-assessment",
@@ -1288,12 +1292,12 @@
        "answer_line": "Every product ends in ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-priority-post-1.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-priority-post-1.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W12",
         "problem": "You Do 2",
         "helper": "mchart"
        },
@@ -1330,12 +1334,12 @@
        "answer_line": "5 × 8 odd even",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-priority-post-2.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-priority-post-2.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W12",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1368,12 +1372,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-priority-post-3.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-priority-post-3.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "IO"
        },
@@ -1406,12 +1410,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-priority-post-4.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": "IO"
        },
@@ -1444,12 +1448,12 @@
        "answer_line": "95 × 1 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-priority-post-5.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-priority-post-5.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1485,12 +1489,12 @@
        "answer_line": "2 × 5 = ___ 5 × 2 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-priority-post-6.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-priority-post-6.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "side"
        },
@@ -1523,12 +1527,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-priority-post-7.png",
+       "image": null,
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1548,10 +1552,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "24.; 24; 16",
+       "answer": "24; 24; 16",
        "accept": [
-        "24.; 24; 16",
-        "24., 24, 16"
+        "24; 24; 16",
+        "24, 24, 16"
        ],
        "paper_answer": "3 × 8 = 24",
        "answer_full": "3 × 8 = 24. 40 − 24 = 16. n = QR 16.",
@@ -1562,12 +1566,12 @@
        "answer_line": "3 × 8 = ___ 40 − ___ = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-priority-post-8.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-priority-post-8.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W13",
         "problem": "You Do 3",
         "helper": "bar"
        },
@@ -1581,12 +1585,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W30",
+   "test_week": "W15",
    "lessons": [
     {
      "id": "G3_Patterns_on_the_multiplication_table",
      "title": "Patterns on the multiplication table",
-     "week": "W29",
+     "week": "W13",
      "codes": [
       "3.OA.D.9",
       "3.OA.C.7"
@@ -1596,7 +1600,7 @@
     {
      "id": "G3_Find_the_rule_in_an_input_output_table",
      "title": "Find the rule in an input-output table",
-     "week": "W29",
+     "week": "W14",
      "codes": [
       "3.OA.D.9"
      ],
@@ -1605,7 +1609,7 @@
     {
      "id": "G3_Properties_of_multiplication",
      "title": "Properties of multiplication: commutative, identity and distributive",
-     "week": "W30",
+     "week": "W15",
      "codes": [
       "3.OA.B.5"
      ],
@@ -1614,7 +1618,7 @@
     {
      "id": "G3_Two_step_word_problems_with_the_four_operations",
      "title": "Two-step word problems with the four operations",
-     "week": "W30",
+     "week": "W15",
      "codes": [
       "3.OA.D.8"
      ],
@@ -1716,7 +1720,7 @@
      "name": "Pre-assessment",
      "paper": "g3-operations-and-algebra/essential-pre.pdf",
      "key": "g3-operations-and-algebra/essential-pre-key.pdf",
-     "pages": 3,
+     "pages": 6,
      "minutes": 8,
      "items": [
       {
@@ -1746,12 +1750,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-essential-pre-1.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-essential-pre-1.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "Exit ticket 1",
         "helper": "mchart"
        },
@@ -1785,12 +1789,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-essential-pre-2.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "You Do 1",
         "helper": "mchart"
        },
@@ -1823,12 +1827,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-essential-pre-3.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "IO"
        },
@@ -1861,12 +1865,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-essential-pre-4.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-essential-pre-4.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "IO"
        },
@@ -1899,12 +1903,12 @@
        "answer_line": "55 × 1 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-essential-pre-5.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-essential-pre-5.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1939,12 +1943,12 @@
        "answer_line": "7 × 4 = (5 × 4) + (2 × 4) = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-essential-pre-6.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-essential-pre-6.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "arr"
        },
@@ -1978,12 +1982,12 @@
        "answer_line": "5 × 4 = ___ ___ − 6 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-essential-pre-7.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-essential-pre-7.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W15",
         "problem": "You Do 1",
         "helper": "bar"
        },
@@ -2017,19 +2021,21 @@
        "answer_line": "16 + 12 = ___ ___ ÷ 4 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-essential-pre-8.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-essential-pre-8.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": "bar"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 9,
+     "paper_numbers": "Part 1: 1 to 9; Part 2 (these items): 10 to 17"
     },
     "post": {
      "name": "Post-assessment",
@@ -2065,12 +2071,12 @@
        "answer_line": "Every product ends in ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-essential-post-1.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-essential-post-1.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "You Do 2",
         "helper": "mchart"
        },
@@ -2107,12 +2113,12 @@
        "answer_line": "5 × 8 odd even",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-essential-post-2.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-essential-post-2.png",
        "source_lesson": {
         "id": "G3_Patterns_on_the_multiplication_table",
         "title": "Patterns on the multiplication table",
         "url": "/lessons/g3-patterns-on-the-multiplication-table/",
-        "week": "W29",
+        "week": "W13",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -2145,12 +2151,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-essential-post-3.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W14",
         "problem": "You Do 1",
         "helper": "IO"
        },
@@ -2183,12 +2189,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-essential-post-4.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-essential-post-4.png",
        "source_lesson": {
         "id": "G3_Find_the_rule_in_an_input_output_table",
         "title": "Find the rule in an input-output table",
         "url": "/lessons/g3-find-the-rule-in-an-input-output-table/",
-        "week": "W29",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": "IO"
        },
@@ -2221,12 +2227,12 @@
        "answer_line": "95 × 1 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-essential-post-5.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-essential-post-5.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -2262,12 +2268,12 @@
        "answer_line": "2 × 5 = ___ 5 × 2 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-essential-post-6.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-essential-post-6.png",
        "source_lesson": {
         "id": "G3_Properties_of_multiplication",
         "title": "Properties of multiplication: commutative, identity and distributive",
         "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
-        "week": "W30",
+        "week": "W15",
         "problem": "You Do 1",
         "helper": "side"
        },
@@ -2300,12 +2306,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-essential-post-7.png",
+       "image": null,
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2325,10 +2331,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "24.; 24; 16",
+       "answer": "24; 24; 16",
        "accept": [
-        "24.; 24; 16",
-        "24., 24, 16"
+        "24; 24; 16",
+        "24, 24, 16"
        ],
        "paper_answer": "3 × 8 = 24",
        "answer_full": "3 × 8 = 24. 40 − 24 = 16. n = QR 16.",
@@ -2339,12 +2345,12 @@
        "answer_line": "3 × 8 = ___ 40 − ___ = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-operations-and-algebra/paper/G3_OA_4-essential-post-8.png",
+       "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-essential-post-8.png",
        "source_lesson": {
         "id": "G3_Two_step_word_problems_with_the_four_operations",
         "title": "Two-step word problems with the four operations",
         "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
-        "week": "W30",
+        "week": "W15",
         "problem": "You Do 3",
         "helper": "bar"
        },
@@ -2355,5 +2361,523 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "K",
+   "G1",
+   "G2"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (Kindergarten) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Kindergarten; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": false,
+  "notes": [],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G3_Patterns_on_the_multiplication_table",
+    "key_title": "Patterns on the multiplication table",
+    "key_slug": "g3-patterns-on-the-multiplication-table",
+    "ccss": [
+     "3.OA.D.9",
+     "3.OA.C.7"
+    ],
+    "rungs": {
+     "K": {
+      "slug": "k-count-in-10s",
+      "lesson": "K_Count_in_10s",
+      "title": "Count in 10s"
+     },
+     "G1": {
+      "slug": "g1-count-in-2s-5s-and-10s",
+      "lesson": "G1_Count_in_2s_5s_and_10s",
+      "title": "Count in 2s, 5s and 10s"
+     },
+     "G2": {
+      "slug": "g2-odd-and-even-numbers",
+      "lesson": "G2_Odd_and_even_numbers",
+      "title": "Odd and even numbers"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G3_Properties_of_multiplication",
+    "key_title": "Properties of multiplication: commutative, identity and distributive",
+    "key_slug": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+    "ccss": [
+     "3.OA.B.5"
+    ],
+    "rungs": {
+     "K": {
+      "slug": "k-make-arrays",
+      "lesson": "K_Make_arrays",
+      "title": "Make arrays"
+     },
+     "G1": {
+      "slug": "g1-doubling-and-halving",
+      "lesson": "G1_Doubling_and_halving",
+      "title": "Doubling and halving"
+     },
+     "G2": {
+      "slug": "g2-use-arrays",
+      "lesson": "G2_Use_arrays",
+      "title": "Use arrays"
+     }
+    }
+   },
+   {
+    "n": 3,
+    "key_lesson": "G3_Two_step_word_problems_with_the_four_operations",
+    "key_title": "Two-step word problems with the four operations",
+    "key_slug": "g3-two-step-word-problems-with-the-four-operations",
+    "ccss": [
+     "3.OA.D.8"
+    ],
+    "rungs": {
+     "K": {
+      "slug": "k-addition-problems",
+      "lesson": "K_Addition_problems",
+      "title": "Addition problems"
+     },
+     "G1": {
+      "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+      "lesson": "G1_Word_problems_within_20_bar_models",
+      "title": "Solve one-step word problems within 20 using bar models"
+     },
+     "G2": {
+      "slug": "g2-solve-two-step-word-problems-identifying-both-operations",
+      "lesson": "G2_Two_step_word_problems",
+      "title": "Solve two-step word problems identifying both operations"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 4,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G3.OA.4 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of K_Count_in_10s as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.OA.4 Part 1 4",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of G1_Count_in_2s_5s_and_10s as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.OA.4 Part 1 7",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G2_Odd_and_even_numbers as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.OA.4 Part 1 9",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G2_Two_step_word_problems as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G3_OA_4-part1-K-1",
+    "n": 1,
+    "ccss": [
+     "K.CC.A.1"
+    ],
+    "review": false,
+    "ccss_label": "K.CC.A.1",
+    "prompt": "Fill the track. Count back in 10s.",
+    "form_prompt": "Fill the track. Count back in 10s. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "30, 20",
+    "answer_full": "30, 20",
+    "points": 1,
+    "help": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Fill the track. Count back in 10s.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-part1-K-1.png",
+    "source_lesson": {
+     "id": "K_Count_in_10s",
+     "title": "Count in 10s",
+     "url": "/lessons/k-count-in-10s/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "trk"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 1,
+    "rung": "k-count-in-10s"
+   },
+   {
+    "id": "G3_OA_4-part1-K-2",
+    "n": 2,
+    "ccss": [
+     "K.CC.B.5"
+    ],
+    "review": false,
+    "ccss_label": "K.CC.B.5",
+    "prompt": "Complete. Count in 10s.",
+    "form_prompt": "Complete. Count in 10s. (a) ___ rows of 10 (b) ___ in all Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "2; . 20",
+    "accept": [
+     "2; . 20",
+     "2, . 20"
+    ],
+    "paper_answer": "20 in all",
+    "answer_full": "2 rows of 10. 20 in all.",
+    "points": 1,
+    "help": "Say: \"Complete. Count in 10s.\" Point to the picture. Read the answer line: \"blank rows of 10 blank in all\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Complete. Count in 10s.\" Point to the picture. Read the answer line: \"blank rows of 10 blank in all\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ rows of 10 ___ in all",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-part1-K-2.png",
+    "source_lesson": {
+     "id": "K_Make_arrays",
+     "title": "Make arrays",
+     "url": "/lessons/k-make-arrays/",
+     "week": "W00",
+     "problem": "You Do 4",
+     "helper": "arr"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "4": "2",
+     "40": "20"
+    },
+    "grade": "K",
+    "skill": 2,
+    "rung": "k-make-arrays"
+   },
+   {
+    "id": "G3_OA_4-part1-K-3",
+    "n": 3,
+    "ccss": [
+     "K.OA.A.2"
+    ],
+    "review": false,
+    "ccss_label": "K.OA.A.2",
+    "prompt": "Dan has 4 stickers. Fay has 2 stickers. How many in total?",
+    "form_prompt": "Dan has 4 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "4; 2; 6. 6",
+    "accept": [
+     "4; 2; 6. 6",
+     "4, 2, 6. 6"
+    ],
+    "paper_answer": "6 stickers",
+    "answer_full": "4 + 2 = 6. 6 stickers",
+    "points": 1,
+    "help": "Say: \"Dan has 4 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Dan has 4 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ + ___ = ___ stickers",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-part1-K-3.png",
+    "source_lesson": {
+     "id": "K_Addition_problems",
+     "title": "Addition problems",
+     "url": "/lessons/k-addition-problems/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "story"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "3": "2",
+     "5": "4",
+     "8": "6"
+    },
+    "grade": "K",
+    "skill": 3,
+    "rung": "k-addition-problems"
+   },
+   {
+    "id": "G3_OA_4-part1-G1-1",
+    "n": 4,
+    "ccss": [
+     "1.NBT.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.NBT.A.1",
+    "prompt": "Count back in 10s from 82.",
+    "form_prompt": "Count back in 10s from 82. 82, (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "72; 62; 52",
+    "accept": [
+     "72; 62; 52",
+     "72, 62, 52"
+    ],
+    "paper_answer": "72, 62, 52",
+    "answer_full": "72, 62, 52",
+    "points": 1,
+    "help": "Say: \"Count back in 10s from 82.\" Read the answer line: \"82, blank , blank , blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count back in 10s from 82.\" Read the answer line: \"82, blank , blank , blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "82, ___ , ___ , ___",
+    "scoring": "auto",
+    "picture": false,
+    "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-part1-G1-1.png",
+    "source_lesson": {
+     "id": "G1_Count_in_2s_5s_and_10s",
+     "title": "Count in 2s, 5s and 10s",
+     "url": "/lessons/g1-count-in-2s-5s-and-10s/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": ""
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 1,
+    "rung": "g1-count-in-2s-5s-and-10s"
+   },
+   {
+    "id": "G3_OA_4-part1-G1-2",
+    "n": 5,
+    "ccss": [
+     "1.OA.C.6"
+    ],
+    "review": false,
+    "ccss_label": "1.OA.C.6",
+    "prompt": "Draw the double. Complete.",
+    "form_prompt": "Draw the double. Complete. 2 + 2 = ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "4",
+    "accept": [
+     "4"
+    ],
+    "paper_answer": "Draw 2 more cubes",
+    "answer_full": "Draw 2 more cubes (4 in all). 2 + 2 = 4",
+    "points": 1,
+    "help": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Draw the double. Complete.\" Point to the picture. Read the answer line: \"2 + 2 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "2 + 2 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-part1-G1-2.png",
+    "source_lesson": {
+     "id": "G1_Doubling_and_halving",
+     "title": "Doubling and halving",
+     "url": "/lessons/g1-doubling-and-halving/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "pair"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "4": "2",
+     "8": "4"
+    },
+    "grade": "G1",
+    "skill": 2,
+    "rung": "g1-doubling-and-halving"
+   },
+   {
+    "id": "G3_OA_4-part1-G1-3",
+    "n": 6,
+    "ccss": [
+     "1.OA.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.OA.A.1",
+    "prompt": "There are 9 green apples and 5 red apples. Find how many apples in all.",
+    "form_prompt": "There are 9 green apples and 5 red apples. Find how many apples in all. ? = ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "14",
+    "accept": [
+     "14"
+    ],
+    "paper_answer": "9 + 5 = 14 apples",
+    "answer_full": "9 + 5 = 14 apples",
+    "points": 1,
+    "help": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-part1-G1-3.png",
+    "source_lesson": {
+     "id": "G1_Word_problems_within_20_bar_models",
+     "title": "Solve one-step word problems within 20 using bar models",
+     "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "bm"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "6": "5",
+     "7": "9",
+     "13": "14"
+    },
+    "grade": "G1",
+    "skill": 3,
+    "rung": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   },
+   {
+    "id": "G3_OA_4-part1-G2-1",
+    "n": 7,
+    "ccss": [
+     "2.OA.C.3"
+    ],
+    "review": false,
+    "ccss_label": "2.OA.C.3",
+    "prompt": "Circle the pairs. Is 15 odd or even?",
+    "form_prompt": "Circle the pairs. Is 15 odd or even? (a) ___ pairs. (b) ___ left over. 15 is odd even Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "7; 1",
+    "accept": [
+     "7; 1",
+     "7, 1"
+    ],
+    "paper_answer": "15 is odd",
+    "answer_full": "7 pairs. 1 left over. 15 is odd.",
+    "points": 1,
+    "help": "Say: \"Circle the pairs. Is 15 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 15 is odd even\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the pairs. Is 15 odd or even?\" Point to the picture. Read the answer line: \"blank pairs. blank left over. 15 is odd even\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ pairs. ___ left over. 15 is odd even",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-part1-G2-1.png",
+    "source_lesson": {
+     "id": "G2_Odd_and_even_numbers",
+     "title": "Odd and even numbers",
+     "url": "/lessons/g2-odd-and-even-numbers/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "pairs"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 1,
+    "rung": "g2-odd-and-even-numbers"
+   },
+   {
+    "id": "G3_OA_4-part1-G2-2",
+    "n": 8,
+    "ccss": [
+     "2.OA.C.4"
+    ],
+    "review": false,
+    "ccss_label": "2.OA.C.4",
+    "prompt": "Write the multiplication for the columns.",
+    "form_prompt": "Write the multiplication for the columns. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "5 columns of 4. 5; 4; 20",
+    "accept": [
+     "5 columns of 4. 5; 4; 20",
+     "5 columns of 4. 5, 4, 20"
+    ],
+    "paper_answer": "20",
+    "answer_full": "5 columns of 4. 5 × 4 = 20",
+    "points": 1,
+    "help": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Write the multiplication for the columns.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-part1-G2-2.png",
+    "source_lesson": {
+     "id": "G2_Use_arrays",
+     "title": "Use arrays",
+     "url": "/lessons/g2-use-arrays/",
+     "week": "W00",
+     "problem": "You Do 2",
+     "helper": "arr"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "3": "4",
+     "4": "5",
+     "12": "20"
+    },
+    "grade": "G2",
+    "skill": 2,
+    "rung": "g2-use-arrays"
+   },
+   {
+    "id": "G3_OA_4-part1-G2-3",
+    "n": 9,
+    "ccss": [
+     "2.OA.A.1"
+    ],
+    "review": false,
+    "ccss_label": "2.OA.A.1",
+    "prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
+    "form_prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "25",
+    "accept": [
+     "25"
+    ],
+    "paper_answer": "25",
+    "answer_full": "35 · 25",
+    "points": 1,
+    "help": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-operations-and-algebra/img/G3_OA_4-part1-G2-3.png",
+    "source_lesson": {
+     "id": "G2_Two_step_word_problems",
+     "title": "Solve two-step word problems identifying both operations",
+     "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "steps2"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 3,
+    "rung": "g2-solve-two-step-word-problems-identifying-both-operations"
+   }
+  ]
  }
 }

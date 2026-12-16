@@ -1,0 +1,5744 @@
+{
+"about": "Item-level CCSS check of every lesson problem used on the assessments (QC 15 Dec 2026, Tim: each item must truly test what it claims). Key: lesson id/slug letters+digits lower case | problem label. verdict: off_grade (skill of a higher grade than the test: not used on tests of a lower grade), too_easy (lower-grade task: used only when the lesson has nothing else, chipped with its real code), rechip (right grade, chip replaced), unclear (kept, to check by hand). Only problems that are not ok are listed. exclude: never used on a test (broken as a test item).",
+"items": {
+"g1addandsubtract1s|You Do 4": {
+"ccss": [
+"2.NBT.B.5"
+],
+"grade": "G2",
+"key": "g1-add-and-subtract-1s|You Do 4",
+"note": "2-digit minus 1-digit in columns; G1 subtraction is within 20.",
+"verdict": "off_grade"
+},
+"g1addthree1digitnumbers|Exit ticket 2": {
+"ccss": [
+"1.OA.D.8",
+"1.OA.C.6"
+],
+"grade": "G1",
+"key": "G1_Add_three_1digit_numbers|Exit ticket 2",
+"note": "8 + __ = 15 and 9 + __ = 14 have 2 addends: missing addend (1.OA.D.8), not 1.OA.A.2 (three addends). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g1addthree1digitnumbers|You Do 5": {
+"ccss": [
+"1.OA.D.8",
+"1.OA.C.6"
+],
+"grade": "G1",
+"key": "G1_Add_three_1digit_numbers|You Do 5",
+"note": "8 + __ = 15 and 9 + __ = 14 have 2 addends: missing addend (1.OA.D.8), not 1.OA.A.2 (three addends). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g1addtwo2digitnumbersacrossa10|Exit ticket 1": {
+"ccss": [
+"2.NBT.B.5"
+],
+"grade": "G2",
+"key": "g1-add-two-2-digit-numbers-across-a-10|Exit ticket 1",
+"note": "2-digit + 2-digit (35 + 26) is G2; G1 is 2-digit + 1-digit.",
+"verdict": "off_grade"
+},
+"g1addtwo2digitnumbersacrossa10|You Do 2": {
+"ccss": [
+"2.NBT.B.5"
+],
+"grade": "G2",
+"key": "g1-add-two-2-digit-numbers-across-a-10|You Do 2",
+"note": "47 + 15: two 2-digit numbers with regrouping is G2.",
+"verdict": "off_grade"
+},
+"g1comparelengthsandheights|Exit ticket 1": {
+"ccss": [
+"2.MD.A.1"
+],
+"grade": "G2",
+"key": "G1_Compare_lengths_and_heights|Exit ticket 1",
+"note": "Measure both with a cm ruler, then compare: measuring in cm is 2.MD.A.1; G1 measures with same-size units (cubes). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1comparelengthsandheights|Exit ticket 2": {
+"ccss": [],
+"grade": "G1",
+"key": "G1_Compare_lengths_and_heights|Exit ticket 2",
+"note": "Orders lengths that are printed on the picture (10 cm, 13 cm, 6 cm): number ordering, not 1.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "exclude"
+},
+"g1comparelengthsandheights|You Do 1": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "G1_Compare_lengths_and_heights|You Do 1",
+"note": "Lengths are printed (6 cm, 11 cm): compares 2 numbers, not the objects. (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g1comparelengthsandheights|You Do 2": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "G1_Compare_lengths_and_heights|You Do 2",
+"note": "Lengths are printed (6 cm, 11 cm): compares 2 numbers, not the objects. (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g1comparelengthsandheights|You Do 3": {
+"ccss": [
+"2.MD.A.1"
+],
+"grade": "G2",
+"key": "G1_Compare_lengths_and_heights|You Do 3",
+"note": "Measure both with a cm ruler, then compare: measuring in cm is 2.MD.A.1; G1 measures with same-size units (cubes). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1comparelengthsandheights|You Do 4": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "G1_Compare_lengths_and_heights|You Do 4",
+"note": "Lengths are printed (6 cm, 11 cm): compares 2 numbers, not the objects. (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g1comparelengthsandheights|You Do 5": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "G1_Compare_lengths_and_heights|You Do 5",
+"note": "Lengths are printed (6 cm, 11 cm): compares 2 numbers, not the objects. (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g1comparelengthsandheights|You Do 6": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "g1-compare-lengths-and-heights|You Do 6",
+"note": "Compares printed 2-digit numbers, not object lengths",
+"verdict": "rechip"
+},
+"g1comparelengthsandheights|You Do 7": {
+"ccss": [],
+"grade": "G1",
+"key": "G1_Compare_lengths_and_heights|You Do 7",
+"note": "Orders lengths that are printed on the picture (10 cm, 13 cm, 6 cm): number ordering, not 1.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "exclude"
+},
+"g1comparelengthsandheights|You Do 8": {
+"ccss": [
+"2.MD.A.2"
+],
+"grade": "G2",
+"key": "G1_Compare_lengths_and_heights|You Do 8",
+"note": "8 m against 10 cm: relating m and cm is G2. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1comparemass|Exit ticket 2": {
+"ccss": [
+"1.MD.A.2"
+],
+"grade": "G1",
+"key": "g1-compare-mass|Exit ticket 2",
+"note": "Mass measured in cube units, not direct K comparison.",
+"verdict": "rechip"
+},
+"g1comparevolumeandcapacity|You Do 3": {
+"ccss": [
+"K.MD.A.2"
+],
+"grade": "K",
+"key": "g1-compare-volume-and-capacity|You Do 3",
+"note": "Comparing capacity is K; 1.MD.A.1 is length",
+"verdict": "off_grade"
+},
+"g1composeandrecomposeshapes|Exit ticket 2": {
+"ccss": [
+"K.CC.B.5"
+],
+"grade": "K",
+"key": "G1_Compose_and_recompose_shapes|Exit ticket 2",
+"note": "Counting 4 cubes; no composing of shapes.",
+"verdict": "too_easy"
+},
+"g1composeandrecomposeshapes|You Do 3": {
+"ccss": [
+"K.CC.B.5"
+],
+"grade": "K",
+"key": "g1-compose-and-recompose-shapes|You Do 3",
+"note": "Counting 3-4 cubes; no composing of shapes asked.",
+"verdict": "too_easy"
+},
+"g1countin2s5sand10s|You Do 1": {
+"ccss": [
+"2.OA.C.3"
+],
+"grade": "G2",
+"key": "g1-count-in-2s-5s-and-10s|You Do 1",
+"note": "Counting in 2s; 2.NBT.A.2 is 5s, 10s, 100s.",
+"verdict": "rechip"
+},
+"g1countin3s|Exit ticket 1": {
+"ccss": [
+"3.OA.D.9"
+],
+"grade": "G3",
+"key": "G1_Count_in_3s|Exit ticket 1",
+"note": "Skip counting in 3s to 95 is not a G1 standard.",
+"verdict": "off_grade"
+},
+"g1countin3s|You Do 1": {
+"ccss": [
+"3.OA.C.7"
+],
+"grade": "G3",
+"key": "g1-count-in-3s|You Do 1",
+"note": "Counting in 3s; G1/G2 skip-count only 2s,5s,10s",
+"verdict": "off_grade"
+},
+"g1describeturns|Exit ticket 1": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "g1-describe-turns|Exit ticket 1",
+"note": "Half turn; K chip on G1 test; turns not K-2 CCSS",
+"verdict": "off_grade"
+},
+"g1describeturns|You Do 1": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "g1-describe-turns|You Do 1",
+"note": "Turns as fractions of a circle; no G1 standard.",
+"verdict": "off_grade"
+},
+"g1equalandunequalparts|You Do 3": {
+"ccss": [
+"3.G.A.2"
+],
+"grade": "G3",
+"key": "G1_Equal_and_unequal_parts|You Do 3",
+"note": "Count the equal parts of a shape in 5 (variants 6, 3) parts: 1.G.A.3 is halves and fourths only. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1equalandunequalparts|You Do 4": {
+"ccss": [
+"2.OA.C.4"
+],
+"grade": "G2",
+"key": "g1-equal-and-unequal-parts|You Do 4",
+"note": "Equal groups of objects, not equal shares of shapes",
+"verdict": "off_grade"
+},
+"g1findahalf|Exit ticket 1": {
+"ccss": [
+"1.OA.C.6"
+],
+"grade": "G1",
+"key": "G1_Find_a_half|Exit ticket 1",
+"note": "Half of 16 is a doubles fact; 1.G.A.3 is shapes.",
+"verdict": "rechip"
+},
+"g1findahalf|Exit ticket 2": {
+"ccss": [
+"1.OA.C.6"
+],
+"grade": "G1",
+"key": "G1_Find_a_half|Exit ticket 2",
+"note": "Doubling 6 (half of ? is 6); number fact, not shape partitioning",
+"verdict": "rechip"
+},
+"g1findahalf|You Do 1": {
+"ccss": [
+"1.OA.C.6"
+],
+"grade": "G1",
+"key": "G1_Find_a_half|You Do 1",
+"note": "Half of 6 via doubles fact; not shape partitioning",
+"verdict": "rechip"
+},
+"g1findaquarter|Exit ticket 1": {
+"ccss": [
+"3.OA.A.2"
+],
+"grade": "G3",
+"key": "G1_Find_a_quarter|Exit ticket 1",
+"note": "Quarter of a quantity is sharing/division; G1 halves shapes only",
+"verdict": "off_grade"
+},
+"g1findaquarter|Exit ticket 2": {
+"ccss": [
+"3.OA.A.2"
+],
+"grade": "G3",
+"key": "G1_Find_a_quarter|Exit ticket 2",
+"note": "Quarter of a number (set); G1 is shapes only.",
+"verdict": "off_grade"
+},
+"g1findaquarter|You Do 1": {
+"ccss": [
+"3.OA.A.2"
+],
+"grade": "G3",
+"key": "G1_Find_a_quarter|You Do 1",
+"note": "Fraction of a quantity (sharing); 1.G.A.3 is shapes only",
+"verdict": "off_grade"
+},
+"g1findaquarter|You Do 2": {
+"ccss": [
+"3.OA.A.2"
+],
+"grade": "G3",
+"key": "G1_Find_a_quarter|You Do 2",
+"note": "Quarter of 8 (set); G1 is shapes only.",
+"verdict": "off_grade"
+},
+"g1findaquarter|You Do 3": {
+"ccss": [
+"3.OA.A.2"
+],
+"grade": "G3",
+"key": "G1_Find_a_quarter|You Do 3",
+"note": "Quarter of 12 is sharing/division; G1 quarters shapes only",
+"verdict": "off_grade"
+},
+"g1findaquarter|You Do 4": {
+"ccss": [
+"3.OA.A.2"
+],
+"grade": "G3",
+"key": "G1_Find_a_quarter|You Do 4",
+"note": "Quarter of 16 is division; G1 fractions are shapes only.",
+"verdict": "off_grade"
+},
+"g1findaquarter|You Do 5": {
+"ccss": [
+"3.OA.A.2"
+],
+"grade": "G3",
+"key": "g1-find-a-quarter|You Do 5",
+"note": "Half/quarter of 8 and 16 is division; G1 fractions are shapes only.",
+"verdict": "off_grade"
+},
+"g1findthewhole|Exit ticket 1": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G1_Find_the_whole|Exit ticket 1",
+"note": "Find the whole from 1/2, 1/3 or 1/4 of a quantity (1/3 of __ = 5): a unit fraction of a set; 1.G.A.3 is halves and fourths of shapes (was unclear). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1findthewhole|Exit ticket 2": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G1_Find_the_whole|Exit ticket 2",
+"note": "Find whole from 1/2 of a length; G1 fractions are of shapes",
+"verdict": "off_grade"
+},
+"g1findthewhole|You Do 1": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G1_Find_the_whole|You Do 1",
+"note": "Find the whole from 1/2, 1/3 or 1/4 of a quantity (1/3 of __ = 5): a unit fraction of a set; 1.G.A.3 is halves and fourths of shapes (was unclear). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1findthewhole|You Do 2": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G1_Find_the_whole|You Do 2",
+"note": "Find the whole from 1/2, 1/3 or 1/4 of a quantity (1/3 of __ = 5): a unit fraction of a set; 1.G.A.3 is halves and fourths of shapes (was unclear). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1findthewhole|You Do 3": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G1_Find_the_whole|You Do 3",
+"note": "Find the whole from 1/2, 1/3 or 1/4 of a quantity (1/3 of __ = 5): a unit fraction of a set; 1.G.A.3 is halves and fourths of shapes (was unclear). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1findthewhole|You Do 4": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G1_Find_the_whole|You Do 4",
+"note": "Find the whole from 1/2, 1/3 or 1/4 of a quantity (1/3 of __ = 5): a unit fraction of a set; 1.G.A.3 is halves and fourths of shapes (was unclear). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1findthewhole|You Do 5": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G1_Find_the_whole|You Do 5",
+"note": "Find the whole from 1/2, 1/3 or 1/4 of a quantity (1/3 of __ = 5): a unit fraction of a set; 1.G.A.3 is halves and fourths of shapes (was unclear). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1findthewhole|You Do 6": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G1_Find_the_whole|You Do 6",
+"note": "Find the whole from 1/2, 1/3 or 1/4 of a quantity (1/3 of __ = 5): a unit fraction of a set; 1.G.A.3 is halves and fourths of shapes (was unclear). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1findthewhole|You Do 7": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G1_Find_the_whole|You Do 7",
+"note": "Find the whole from 1/2, 1/3 or 1/4 of a quantity (1/3 of __ = 5): a unit fraction of a set; 1.G.A.3 is halves and fourths of shapes (was unclear). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1findthewhole|You Do 8": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G1_Find_the_whole|You Do 8",
+"note": "Find the whole from 1/2, 1/3 or 1/4 of a quantity (1/3 of __ = 5): a unit fraction of a set; 1.G.A.3 is halves and fourths of shapes (was unclear). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1hoursinaday|Exit ticket 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G1_Hours_in_a_day|Exit ticket 1",
+"note": "Hours in a day is time-unit relationship; 1.MD.B.3 is clock reading",
+"verdict": "off_grade"
+},
+"g1hoursinaday|Exit ticket 2": {
+"ccss": [
+"2.MD.C.7"
+],
+"grade": "G2",
+"key": "G1_Hours_in_a_day|Exit ticket 2",
+"note": "Midnight/day start is a.m./p.m. concept, G2.",
+"verdict": "off_grade"
+},
+"g1hoursinaday|You Do 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G1_Hours_in_a_day|You Do 1",
+"note": "Time unit relationships; G1 only tells hour/half hour",
+"verdict": "off_grade"
+},
+"g1hoursinaday|You Do 2": {
+"ccss": [
+"2.MD.C.7"
+],
+"grade": "G2",
+"key": "G1_Hours_in_a_day|You Do 2",
+"note": "Noon (a.m./p.m.) is 2.MD.C.7, not 1.MD.B.3 (hour and half hour). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1hoursinaday|You Do 3": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G1_Hours_in_a_day|You Do 3",
+"note": "Choosing seconds as unit; G1 only hours/half hours.",
+"verdict": "off_grade"
+},
+"g1hoursinaday|You Do 4": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G1_Hours_in_a_day|You Do 4",
+"note": "Hours in a day / choosing the unit: relative size of time units is 4.MD.A.1, not 1.MD.B.3. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1hoursinaday|You Do 5": {
+"ccss": [
+"2.MD.C.7"
+],
+"grade": "G2",
+"key": "G1_Hours_in_a_day|You Do 5",
+"note": "Day vs night times (a.m./p.m.) is G2.",
+"verdict": "off_grade"
+},
+"g1hoursinaday|You Do 6": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G1_Hours_in_a_day|You Do 6",
+"note": "Hours in a day / choosing the unit: relative size of time units is 4.MD.A.1, not 1.MD.B.3. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1hoursinaday|You Do 7": {
+"ccss": [
+"4.MD.A.2"
+],
+"grade": "G4",
+"key": "G1_Hours_in_a_day|You Do 7",
+"note": "Hours left in a day (24 \u2212 11 \u2212 6): time word problem, 4.MD.A.2. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1hoursinaday|You Do 8": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G1_Hours_in_a_day|You Do 8",
+"note": "Hours in a day / choosing the unit: relative size of time units is 4.MD.A.1, not 1.MD.B.3. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1introductiontopartsandwhole|Exit ticket 1": {
+"ccss": [
+"1.OA.C.6"
+],
+"grade": "G1",
+"key": "G1_Introduction_to_parts_and_whole|Exit ticket 1",
+"note": "Number part-whole (7 = 4 + 3), not shape partitioning",
+"verdict": "rechip"
+},
+"g1introductiontopartsandwhole|Exit ticket 2": {
+"ccss": [
+"1.G.A.3"
+],
+"grade": "K",
+"key": "G1_Introduction_to_parts_and_whole|Exit ticket 2",
+"note": "Parts of a house picture; no equal shares, not a fraction skill",
+"verdict": "too_easy"
+},
+"g1introductiontopartsandwhole|You Do 1": {
+"ccss": [],
+"grade": "G1",
+"key": "G1_Introduction_to_parts_and_whole|You Do 1",
+"note": "Parts of a real car; not equal shares or a number standard.",
+"verdict": "rechip"
+},
+"g1introductiontopartsandwhole|You Do 2": {
+"ccss": [
+"K.OA.A.3"
+],
+"grade": "K",
+"key": "G1_Introduction_to_parts_and_whole|You Do 2",
+"note": "Circle the whole in a number part-whole model (9 = 5 + 4): number bonds, not 1.G.A.3 (was unclear). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g1introductiontopartsandwhole|You Do 3": {
+"ccss": [
+"1.OA.A.1"
+],
+"grade": "G1",
+"key": "G1_Introduction_to_parts_and_whole|You Do 3",
+"note": "Number bar model whole/parts, not shape partitioning",
+"verdict": "rechip"
+},
+"g1introductiontopartsandwhole|You Do 5": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "G1_Introduction_to_parts_and_whole|You Do 5",
+"note": "Comparing two number parts, not shapes.",
+"verdict": "rechip"
+},
+"g1introductiontopartsandwhole|You Do 6": {
+"ccss": [
+"1.G.A.3"
+],
+"grade": "K",
+"key": "g1-introduction-to-parts-and-whole|You Do 6",
+"note": "Parts of a hand; no equal shares, not a fraction skill",
+"verdict": "too_easy"
+},
+"g1languageofposition|Exit ticket 2": {
+"ccss": [
+"K.G.A.1"
+],
+"grade": "K",
+"key": "g1-language-of-position|Exit ticket 2",
+"note": "Position words; K chip on a G1-only test",
+"verdict": "too_easy"
+},
+"g1languageofposition|You Do 1": {
+"ccss": [
+"K.G.A.1"
+],
+"grade": "K",
+"key": "g1-language-of-position|You Do 1",
+"note": "Left/right position words are K; no G1 standard.",
+"verdict": "off_grade"
+},
+"g1makepatternswith2dand3dshapes|Exit ticket 2": {
+"ccss": [
+"1.G.A.1"
+],
+"grade": "G1",
+"key": "g1-make-patterns-with-2d-and-3d-shapes|Exit ticket 2",
+"note": "K chip on G1 test; repeating-pattern position has no CCSS",
+"verdict": "rechip"
+},
+"g1makepatternswith2dand3dshapes|You Do 2": {
+"ccss": [
+"K.G.A.2"
+],
+"grade": "K",
+"key": "g1-make-patterns-with-2d-and-3d-shapes|You Do 2",
+"note": "Naming next shape in a pattern is K.",
+"verdict": "off_grade"
+},
+"g1minutesinanhour|Exit ticket 1": {
+"ccss": [
+"2.MD.C.7"
+],
+"grade": "G2",
+"key": "G1_Minutes_in_an_hour|Exit ticket 1",
+"note": "Quarter hour = 15 minutes; G1 is hour and half hour.",
+"verdict": "off_grade"
+},
+"g1minutesinanhour|Exit ticket 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g1-minutes-in-an-hour|Exit ticket 2",
+"note": "Converting 1 h 15 min to minutes is unit conversion",
+"verdict": "off_grade"
+},
+"g1minutesinanhour|You Do 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G1_Minutes_in_an_hour|You Do 1",
+"note": "Time unit relationships; G1 only tells hour/half hour",
+"verdict": "off_grade"
+},
+"g1minutesinanhour|You Do 2": {
+"ccss": [
+"2.MD.C.7"
+],
+"grade": "G2",
+"key": "G1_Minutes_in_an_hour|You Do 2",
+"note": "Half an hour = 30 minutes: minutes are G2 (2.MD.C.7); 1.MD.B.3 is reading hour and half-hour clocks. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1minutesinanhour|You Do 3": {
+"ccss": [
+"2.MD.C.7"
+],
+"grade": "G2",
+"key": "g1-minutes-in-an-hour|You Do 3",
+"note": "Quarter hour = 15 minutes; G1 is hour and half hour.",
+"verdict": "off_grade"
+},
+"g1minutesinanhour|You Do 4": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G1_Minutes_in_an_hour|You Do 4",
+"note": "Converting 1 h 10 min to minutes.",
+"verdict": "off_grade"
+},
+"g1minutesinanhour|You Do 5": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G1_Minutes_in_an_hour|You Do 5",
+"note": "Converting 85 minutes to hours and minutes is unit conversion",
+"verdict": "off_grade"
+},
+"g1minutesinanhour|You Do 6": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G1_Minutes_in_an_hour|You Do 6",
+"note": "Compares durations in hours and minutes (1 h 5 min vs 70 min): 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1minutesinanhour|You Do 7": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G1_Minutes_in_an_hour|You Do 7",
+"note": "Compares durations in hours and minutes (1 h 5 min vs 70 min): 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1minutesinanhour|You Do 8": {
+"ccss": [
+"2.MD.C.7"
+],
+"grade": "G2",
+"key": "G1_Minutes_in_an_hour|You Do 8",
+"note": "Half an hour = 30 minutes: minutes are G2 (2.MD.C.7); 1.MD.B.3 is reading hour and half-hour clocks. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1missingnumberproblems|Exit ticket 2": {
+"ccss": [
+"2.NBT.B.5"
+],
+"grade": "G2",
+"key": "G1_Missing_number_problems|Exit ticket 2",
+"note": "2-digit numbers with regrouping (56 \u2212 9 = 50 \u2212 __, 53 \u2212 9, 32 + 17, 28 + 43): 2.NBT.B.5; G1 OA is within 20. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1missingnumberproblems|You Do 3": {
+"ccss": [
+"2.NBT.B.5"
+],
+"grade": "G2",
+"key": "G1_Missing_number_problems|You Do 3",
+"note": "2-digit numbers with regrouping (56 \u2212 9 = 50 \u2212 __, 53 \u2212 9, 32 + 17, 28 + 43): 2.NBT.B.5; G1 OA is within 20. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1missingnumberproblems|You Do 4": {
+"ccss": [
+"2.NBT.B.5"
+],
+"grade": "G2",
+"key": "G1_Missing_number_problems|You Do 4",
+"note": "2-digit numbers with regrouping (56 \u2212 9 = 50 \u2212 __, 53 \u2212 9, 32 + 17, 28 + 43): 2.NBT.B.5; G1 OA is within 20. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1missingnumberproblems|You Do 5": {
+"ccss": [
+"2.NBT.B.5"
+],
+"grade": "G2",
+"key": "G1_Missing_number_problems|You Do 5",
+"note": "2-digit numbers with regrouping (56 \u2212 9 = 50 \u2212 __, 53 \u2212 9, 32 + 17, 28 + 43): 2.NBT.B.5; G1 OA is within 20. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1mixedadditionandsubtraction|Exit ticket 1": {
+"ccss": [
+"2.NBT.B.5"
+],
+"grade": "G2",
+"key": "G1_Mixed_addition_and_subtraction|Exit ticket 1",
+"note": "45 + 16 and 45 \u2212 16: 2-digit \u00b1 2-digit with regrouping is 2.NBT.B.5 (was unclear). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1mixedadditionandsubtraction|Exit ticket 2": {
+"ccss": [
+"2.NBT.B.5"
+],
+"grade": "G2",
+"key": "g1-mixed-addition-and-subtraction|Exit ticket 2",
+"note": "68 - 11 is 2-digit subtraction (G2).",
+"verdict": "off_grade"
+},
+"g1mixedadditionandsubtraction|You Do 4": {
+"ccss": [
+"2.NBT.B.5"
+],
+"grade": "G2",
+"key": "g1-mixed-addition-and-subtraction|You Do 4",
+"note": "36 \u2212 13: 2-digit minus 2-digit subtraction is G2.",
+"verdict": "off_grade"
+},
+"g1mixedadditionandsubtraction|You Do 5": {
+"ccss": [
+"2.NBT.B.5"
+],
+"grade": "G2",
+"key": "g1-mixed-addition-and-subtraction|You Do 5",
+"note": "92 \u2212 16: 2-digit subtraction with exchange is G2.",
+"verdict": "off_grade"
+},
+"g1numbersto20|You Do 4": {
+"ccss": [
+"1.NBT.A.1"
+],
+"grade": "G1",
+"key": "G1_Numbers_to_20|You Do 4",
+"note": "Number track sequence is counting, not tens/ones.",
+"verdict": "rechip"
+},
+"g1orderlengthsandheights|Exit ticket 2": {
+"ccss": [],
+"grade": "G1",
+"key": "G1_Order_lengths_and_heights|Exit ticket 2",
+"note": "Orders printed cm values (number ordering), not the objects (1.MD.A.1); the lesson has picture ordering problems. (QC 15 Dec, round 2)",
+"verdict": "exclude"
+},
+"g1orderlengthsandheights|You Do 4": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "g1-order-lengths-and-heights|You Do 4",
+"note": "Compares printed 2-digit numbers, not object lengths",
+"verdict": "rechip"
+},
+"g1orderlengthsandheights|You Do 5": {
+"ccss": [
+"2.MD.A.1"
+],
+"grade": "G2",
+"key": "G1_Order_lengths_and_heights|You Do 5",
+"note": "Compares cm with m (1 m = 100 cm): standard units are G2. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1orderlengthsandheights|You Do 6": {
+"ccss": [
+"2.MD.A.1"
+],
+"grade": "G2",
+"key": "G1_Order_lengths_and_heights|You Do 6",
+"note": "Compares cm with m (1 m = 100 cm): standard units are G2. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1orderlengthsandheights|You Do 7": {
+"ccss": [
+"2.MD.B.5"
+],
+"grade": "G2",
+"key": "G1_Order_lengths_and_heights|You Do 7",
+"note": "Lengths in m with halving (22 m, half as tall): G2 standard units and calculation. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1orderlengthsandheights|You Do 8": {
+"ccss": [
+"2.MD.A.1"
+],
+"grade": "G2",
+"key": "G1_Order_lengths_and_heights|You Do 8",
+"note": "Compares cm with m (1 m = 100 cm): standard units are G2. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g1recognisethreequarters|Exit ticket 1": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "g1-recognise-three-quarters|Exit ticket 1",
+"note": "Part 2 writes fraction notation 3/4; G1 uses words only",
+"verdict": "off_grade"
+},
+"g1recognisethreequarters|You Do 4": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G1_Recognise_three_quarters|You Do 4",
+"note": "Non-unit fraction three quarters is beyond G1 halves/fourths.",
+"verdict": "off_grade"
+},
+"g1recognisethreequarters|You Do 6": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "g1-recognise-three-quarters|You Do 6",
+"note": "Writing fraction notation 3/4; G1 names quarters in words",
+"verdict": "off_grade"
+},
+"g1relatedfacts|You Do 5": {
+"ccss": [
+"1.NBT.C.4"
+],
+"grade": "G1",
+"key": "g1-related-facts|You Do 5",
+"note": "Picks 30+40=70: adding multiples of 10, not properties",
+"verdict": "rechip"
+},
+"g1shapepatternswithturns|Exit ticket 1": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "G1_Shape_patterns_with_turns|Exit ticket 1",
+"note": "Quarter-turn patterns; angle-as-turn is G4",
+"verdict": "off_grade"
+},
+"g1shapepatternswithturns|Exit ticket 2": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "G1_Shape_patterns_with_turns|Exit ticket 2",
+"note": "Equivalent turns (1/4 anticlockwise = 3/4 clockwise) is G4",
+"verdict": "off_grade"
+},
+"g1shapepatternswithturns|You Do 1": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "G1_Shape_patterns_with_turns|You Do 1",
+"note": "Pattern of rotating arrow relies on turns, not shape attributes.",
+"verdict": "off_grade"
+},
+"g1shapepatternswithturns|You Do 3": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "G1_Shape_patterns_with_turns|You Do 3",
+"note": "Turns as fractions of a circle; no G1 standard.",
+"verdict": "off_grade"
+},
+"g1shapepatternswithturns|You Do 4": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "G1_Shape_patterns_with_turns|You Do 4",
+"note": "Quarter turn clockwise is G4 angle-as-turn content.",
+"verdict": "off_grade"
+},
+"g1shapepatternswithturns|You Do 5": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "g1-shape-patterns-with-turns|You Do 5",
+"note": "Patterns of quarter turns; angle-as-turn is G4",
+"verdict": "off_grade"
+},
+"g1shapepatternswithturns|You Do 6": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "g1-shape-patterns-with-turns|You Do 6",
+"note": "Equivalent turns (3/4 clockwise = 1/4 anticlockwise) is G4",
+"verdict": "off_grade"
+},
+"g1unitfractions|Exit ticket 2": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G1_Unit_fractions|Exit ticket 2",
+"note": "Fraction notation 1/2, 1/4 and 'unit fraction' are G3.",
+"verdict": "off_grade"
+},
+"g1unitfractions|You Do 3": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "g1-unit-fractions|You Do 3",
+"note": "Writing 1/5 in notation; G1 has halves/fourths of shapes only.",
+"verdict": "off_grade"
+},
+"g1unitfractions|You Do 5": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "g1-unit-fractions|You Do 5",
+"note": "Unit fraction notation is G3.",
+"verdict": "off_grade"
+},
+"g1wordproblemswithin20barmodels|Exit ticket 1": {
+"ccss": [
+"1.NBT.C.4"
+],
+"grade": "G1",
+"key": "G1_Word_problems_within_20_bar_models|Exit ticket 1",
+"note": "41 + 2 with G1 chip on a G2-only test",
+"verdict": "too_easy"
+},
+"g2addandsubtract1s|Exit ticket 1": {
+"ccss": [
+"2.NBT.B.7"
+],
+"grade": "G2",
+"key": "g2-add-and-subtract-1s|Exit ticket 1",
+"note": "3-digit add/subtract; 2.NBT.B.5 is within 100",
+"verdict": "rechip"
+},
+"g2addandsubtract1s|You Do 1": {
+"ccss": [
+"2.NBT.B.7"
+],
+"grade": "G2",
+"key": "g2-add-and-subtract-1s|You Do 1",
+"note": "3-digit add/subtract; 2.NBT.B.5 is within 100",
+"verdict": "rechip"
+},
+"g2addandsubtract1s|You Do 2": {
+"ccss": [
+"2.NBT.B.7"
+],
+"grade": "G2",
+"key": "G2_Add_and_subtract_1s|You Do 2",
+"note": "3-digit number plus or minus ones: within 1,000 is 2.NBT.B.7, not 2.NBT.B.5 (within 100). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g2addandsubtract1s|You Do 3": {
+"ccss": [
+"2.NBT.B.7"
+],
+"grade": "G2",
+"key": "G2_Add_and_subtract_1s|You Do 3",
+"note": "3-digit add/subtract; 2.NBT.B.5 is within 100",
+"verdict": "rechip"
+},
+"g2addandsubtract1s|You Do 5": {
+"ccss": [
+"2.NBT.B.7"
+],
+"grade": "G2",
+"key": "G2_Add_and_subtract_1s|You Do 5",
+"note": "3-digit number plus or minus ones: within 1,000 is 2.NBT.B.7, not 2.NBT.B.5 (within 100). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g2addlengths|Exit ticket 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g2-add-lengths|Exit ticket 2",
+"note": "Converting 50 mm to cm; mm not in G2 CCSS",
+"verdict": "off_grade"
+},
+"g2addlengths|You Do 7": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Add_lengths|You Do 7",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2applynumberbondswithin10|Exit ticket 2": {
+"ccss": [],
+"grade": "G2",
+"key": "G2_Apply_number_bonds_within_10|Exit ticket 2",
+"note": "\"Tiny says 30 + 5 = 80\" with answer line 30 + __ = 80: QC found the misconception item confusing (must fix); wording cannot be fixed here. (QC 15 Dec, round 2)",
+"verdict": "exclude"
+},
+"g2applynumberbondswithin10|You Do 1": {
+"ccss": [
+"1.NBT.C.4"
+],
+"grade": "G1",
+"key": "G2_Apply_number_bonds_within_10|You Do 1",
+"note": "Adding multiples of 10 (50 + 40) is G1; chip 2.OA.B.2 wrong",
+"verdict": "too_easy"
+},
+"g2applynumberbondswithin10|You Do 2": {
+"ccss": [
+"2.NBT.B.7"
+],
+"grade": "G2",
+"key": "g2-apply-number-bonds-within-10|You Do 2",
+"note": "Adding hundreds 200 + 500, not number bonds within 20",
+"verdict": "rechip"
+},
+"g2applynumberbondswithin10|You Do 3": {
+"ccss": [
+"2.NBT.B.7"
+],
+"grade": "G2",
+"key": "G2_Apply_number_bonds_within_10|You Do 3",
+"note": "3-digit add/subtract; 2.NBT.B.5 is within 100",
+"verdict": "rechip"
+},
+"g2applynumberbondswithin10|You Do 4": {
+"ccss": [
+"1.NBT.C.4"
+],
+"grade": "G1",
+"key": "G2_Apply_number_bonds_within_10|You Do 4",
+"note": "Part-whole with multiples of 10; chip 2.OA.B.2 wrong",
+"verdict": "too_easy"
+},
+"g2applynumberbondswithin10|You Do 5": {
+"ccss": [
+"2.NBT.B.5"
+],
+"grade": "G2",
+"key": "G2_Apply_number_bonds_within_10|You Do 5",
+"note": "Adding/subtracting tens (20 + 40), not facts within 20.",
+"verdict": "rechip"
+},
+"g2applynumberbondswithin10|You Do 6": {
+"ccss": [
+"2.NBT.B.7"
+],
+"grade": "G2",
+"key": "G2_Apply_number_bonds_within_10|You Do 6",
+"note": "Adding hundreds, not bonds within 20.",
+"verdict": "rechip"
+},
+"g2calculateperimeter|You Do 8": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Calculate_perimeter|You Do 8",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2comparelengths|Exit ticket 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Compare_lengths|Exit ticket 1",
+"note": "Needs m-cm(-mm) conversion; G2 measures, does not convert",
+"verdict": "off_grade"
+},
+"g2comparelengths|Exit ticket 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g2-compare-lengths|Exit ticket 2",
+"note": "Millimetres / mm-cm conversion on G2 test",
+"verdict": "off_grade"
+},
+"g2comparelengths|You Do 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Compare_lengths|You Do 1",
+"note": "Compares lengths in different units (m and cm, cm and mm): unit conversion, 4.MD.A.1; 2.MD.A.4 is one unit. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2comparelengths|You Do 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Compare_lengths|You Do 2",
+"note": "Compares lengths in different units (m and cm, cm and mm): unit conversion, 4.MD.A.1; 2.MD.A.4 is one unit. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2comparelengths|You Do 3": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Compare_lengths|You Do 3",
+"note": "Compares lengths in different units (m and cm, cm and mm): unit conversion, 4.MD.A.1; 2.MD.A.4 is one unit. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2comparelengths|You Do 4": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Compare_lengths|You Do 4",
+"note": "Compares lengths in different units (m and cm, cm and mm): unit conversion, 4.MD.A.1; 2.MD.A.4 is one unit. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2comparelengths|You Do 5": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Compare_lengths|You Do 5",
+"note": "Compares lengths in different units (m and cm, cm and mm): unit conversion, 4.MD.A.1; 2.MD.A.4 is one unit. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2comparelengths|You Do 7": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Compare_lengths|You Do 7",
+"note": "Compares lengths in different units (m and cm, cm and mm): unit conversion, 4.MD.A.1; 2.MD.A.4 is one unit. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2comparelengths|You Do 8": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Compare_lengths|You Do 8",
+"note": "Compares lengths in different units (m and cm, cm and mm): unit conversion, 4.MD.A.1; 2.MD.A.4 is one unit. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2compareunitsinchesfeetyardsandcentimetres|You Do 5": {
+"ccss": [
+"2.MD.A.2"
+],
+"grade": "G2",
+"key": "g2-compare-units-inches-feet-yards-and-centimetres|You Do 5",
+"note": "Bar model 12 + 12 for 2 feet = __ inches: the parts are given, so it relates the units (2.MD.A.2), no G4 conversion needed (was unclear). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g2daysandhours|Exit ticket 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Days_and_hours|Exit ticket 1",
+"note": "Hours in a day/days in a week conversions.",
+"verdict": "off_grade"
+},
+"g2daysandhours|Exit ticket 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Days_and_hours|Exit ticket 2",
+"note": "Converting days to hours.",
+"verdict": "off_grade"
+},
+"g2daysandhours|You Do 4": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g2-days-and-hours|You Do 4",
+"note": "Hours-to-days conversion is G4",
+"verdict": "off_grade"
+},
+"g2equivalentlengthscmandmm|Exit ticket 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Equivalent_lengths_cm_and_mm|Exit ticket 1",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2equivalentlengthscmandmm|Exit ticket 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Equivalent_lengths_cm_and_mm|Exit ticket 2",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2equivalentlengthscmandmm|You Do 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Equivalent_lengths_cm_and_mm|You Do 1",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2equivalentlengthscmandmm|You Do 5": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Equivalent_lengths_cm_and_mm|You Do 5",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2equivalentlengthscmandmm|You Do 6": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Equivalent_lengths_cm_and_mm|You Do 6",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2equivalentlengthscmandmm|You Do 7": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Equivalent_lengths_cm_and_mm|You Do 7",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2equivalentlengthscmandmm|You Do 8": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Equivalent_lengths_cm_and_mm|You Do 8",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2estimateanswers|Exit ticket 1": {
+"ccss": [
+"3.NBT.A.1"
+],
+"grade": "G3",
+"key": "g2-estimate-answers|Exit ticket 1",
+"note": "Estimating by rounding to 100s is G3.",
+"verdict": "off_grade"
+},
+"g2estimateanswers|You Do 2": {
+"ccss": [
+"3.NBT.A.1"
+],
+"grade": "G3",
+"key": "g2-estimate-answers|You Do 2",
+"note": "Closer hundred is rounding (G3).",
+"verdict": "off_grade"
+},
+"g2estimateonanumberlineto1000|Exit ticket 1": {
+"ccss": [
+"3.NBT.A.1"
+],
+"grade": "G3",
+"key": "g2-estimate-on-a-number-line-to-1000|Exit ticket 1",
+"note": "Closer to 900 or 1,000 is rounding to nearest 100.",
+"verdict": "off_grade"
+},
+"g2find110or100moreorless|You Do 4": {
+"ccss": [
+"2.NBT.A.2"
+],
+"grade": "G2",
+"key": "g2-find-1-10-or-100-more-or-less|You Do 4",
+"note": "1 more across a hundred is counting, not 10/100 more",
+"verdict": "rechip"
+},
+"g2inverseoperations|You Do 1": {
+"ccss": [
+"2.OA.B.2"
+],
+"grade": "G2",
+"key": "G2_Inverse_operations|You Do 1",
+"note": "Fact family within 20, not 3-digit work",
+"verdict": "rechip"
+},
+"g2measureanddrawaccurately|You Do 4": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Measure_and_draw_accurately|You Do 4",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2measureanddrawaccurately|You Do 6": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Measure_and_draw_accurately|You Do 6",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2measureanddrawaccurately|You Do 8": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Measure_and_draw_accurately|You Do 8",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2measurecapacityandvolumeinlitresandmillilitres|You Do 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g2-measure-capacity-and-volume-in-litres-and-millilitres|You Do 1",
+"note": "Millilitres; G3 uses g, kg, L only",
+"verdict": "off_grade"
+},
+"g2measureincentimetresandmillimetres|Exit ticket 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Measure_in_centimetres_and_millimetres|Exit ticket 1",
+"note": "Millimeters not in G2 CCSS (cm, m, in, ft)",
+"verdict": "off_grade"
+},
+"g2measureincentimetresandmillimetres|Exit ticket 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g2-measure-in-centimetres-and-millimetres|Exit ticket 2",
+"note": "Converting cm to mm (85 mm) is G4+.",
+"verdict": "off_grade"
+},
+"g2measureincentimetresandmillimetres|You Do 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Measure_in_centimetres_and_millimetres|You Do 1",
+"note": "Measuring in cm and mm; mm not in G2 CCSS.",
+"verdict": "off_grade"
+},
+"g2measureincentimetresandmillimetres|You Do 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g2-measure-in-centimetres-and-millimetres|You Do 2",
+"note": "Measuring in cm and mm; mm not in G2 CCSS.",
+"verdict": "off_grade"
+},
+"g2measureincentimetresandmillimetres|You Do 3": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g2-measure-in-centimetres-and-millimetres|You Do 3",
+"note": "Millimetres / mm-cm conversion on G2 test",
+"verdict": "off_grade"
+},
+"g2measureincentimetresandmillimetres|You Do 4": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g2-measure-in-centimetres-and-millimetres|You Do 4",
+"note": "Measuring in cm and mm; mm not in G2 CCSS.",
+"verdict": "off_grade"
+},
+"g2measureincentimetresandmillimetres|You Do 5": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Measure_in_centimetres_and_millimetres|You Do 5",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2measureincentimetresandmillimetres|You Do 6": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Measure_in_centimetres_and_millimetres|You Do 6",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2measureincentimetresandmillimetres|You Do 7": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Measure_in_centimetres_and_millimetres|You Do 7",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2measureincentimetresandmillimetres|You Do 8": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Measure_in_centimetres_and_millimetres|You Do 8",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2measureinmillimetres|Exit ticket 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Measure_in_millimetres|Exit ticket 1",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2measureinmillimetres|Exit ticket 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Measure_in_millimetres|Exit ticket 2",
+"note": "Millimeters not in G2 CCSS (cm, m, in, ft)",
+"verdict": "off_grade"
+},
+"g2measureinmillimetres|You Do 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Measure_in_millimetres|You Do 1",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2measureinmillimetres|You Do 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Measure_in_millimetres|You Do 2",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2measureinmillimetres|You Do 4": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Measure_in_millimetres|You Do 4",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2measureinmillimetres|You Do 5": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g2-measure-in-millimetres|You Do 5",
+"note": "Millimetres / mm-cm conversion on G2 test",
+"verdict": "off_grade"
+},
+"g2measureinmillimetres|You Do 6": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g2-measure-in-millimetres|You Do 6",
+"note": "Drawing 49 mm; mm not in G2 CCSS.",
+"verdict": "off_grade"
+},
+"g2measureinmillimetres|You Do 7": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Measure_in_millimetres|You Do 7",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2measureinmillimetres|You Do 8": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Measure_in_millimetres|You Do 8",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2measuresetofobjectsnearestunit|Exit ticket 1": {
+"ccss": [
+"2.MD.A.1"
+],
+"grade": "G2",
+"key": "G2_Measure_set_of_objects_nearest_unit|Exit ticket 1",
+"note": "Measures one object with a ruler: 2.MD.A.1, not 2.MD.D.9 (line plot of measurements). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g2measuresetofobjectsnearestunit|Exit ticket 2": {
+"ccss": [
+"2.MD.A.1"
+],
+"grade": "G2",
+"key": "G2_Measure_set_of_objects_nearest_unit|Exit ticket 2",
+"note": "Measures one object with a ruler: 2.MD.A.1, not 2.MD.D.9 (line plot of measurements). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g2measuresetofobjectsnearestunit|You Do 1": {
+"ccss": [
+"2.MD.A.1"
+],
+"grade": "G2",
+"key": "G2_Measure_set_of_objects_nearest_unit|You Do 1",
+"note": "Measures one object with a ruler: 2.MD.A.1, not 2.MD.D.9 (line plot of measurements). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g2measuresetofobjectsnearestunit|You Do 2": {
+"ccss": [
+"2.MD.A.1"
+],
+"grade": "G2",
+"key": "G2_Measure_set_of_objects_nearest_unit|You Do 2",
+"note": "Measures one object with a ruler: 2.MD.A.1, not 2.MD.D.9 (line plot of measurements). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g2measuresetofobjectsnearestunit|You Do 3": {
+"ccss": [
+"2.MD.A.1"
+],
+"grade": "G2",
+"key": "G2_Measure_set_of_objects_nearest_unit|You Do 3",
+"note": "Measures one object with a ruler: 2.MD.A.1, not 2.MD.D.9 (line plot of measurements). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g2measuresetofobjectsnearestunit|You Do 5": {
+"ccss": [
+"2.MD.A.1"
+],
+"grade": "G2",
+"key": "G2_Measure_set_of_objects_nearest_unit|You Do 5",
+"note": "Measures one object with a ruler: 2.MD.A.1, not 2.MD.D.9 (line plot of measurements). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g2measuresetofobjectsnearestunit|You Do 7": {
+"ccss": [
+"2.MD.A.1"
+],
+"grade": "G2",
+"key": "G2_Measure_set_of_objects_nearest_unit|You Do 7",
+"note": "Measures one object with a ruler: 2.MD.A.1, not 2.MD.D.9 (line plot of measurements). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g2metrescentimetresandmillimetres|Exit ticket 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Metres_centimetres_and_millimetres|Exit ticket 2",
+"note": "Converting 8 cm to 80 mm is G4+.",
+"verdict": "off_grade"
+},
+"g2metrescentimetresandmillimetres|You Do 3": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Metres_centimetres_and_millimetres|You Do 3",
+"note": "Needs m-cm(-mm) conversion; G2 measures, does not convert",
+"verdict": "off_grade"
+},
+"g2metrescentimetresandmillimetres|You Do 5": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g2-metres-centimetres-and-millimetres|You Do 5",
+"note": "Needs m-cm(-mm) conversion; G2 measures, does not convert",
+"verdict": "off_grade"
+},
+"g2metrescentimetresandmillimetres|You Do 6": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Metres_centimetres_and_millimetres|You Do 6",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2metrescentimetresandmillimetres|You Do 8": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Metres_centimetres_and_millimetres|You Do 8",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2minutesandseconds|Exit ticket 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g2-minutes-and-seconds|Exit ticket 1",
+"note": "Converting min and s to seconds.",
+"verdict": "off_grade"
+},
+"g2minutesandseconds|You Do 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Minutes_and_seconds|You Do 2",
+"note": "Seconds/stopwatch beyond G2 time to 5 minutes",
+"verdict": "off_grade"
+},
+"g2minutesandseconds|You Do 3": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Minutes_and_seconds|You Do 3",
+"note": "Minutes-to-seconds conversion is G4",
+"verdict": "off_grade"
+},
+"g2multiplesof2|You Do 3": {
+"ccss": [
+"3.OA.A.1"
+],
+"grade": "G3",
+"key": "G2_Multiples_of_2|You Do 3",
+"note": "Writes 6 x 2 = 12; multiplication notation is G3",
+"verdict": "off_grade"
+},
+"g2multiplesof2|You Do 6": {
+"ccss": [
+"3.OA.B.5"
+],
+"grade": "G3",
+"key": "g2-multiples-of-2|You Do 6",
+"note": "Deriving x2 facts from known facts uses multiplication, G3",
+"verdict": "off_grade"
+},
+"g2multiplyby3|Exit ticket 2": {
+"ccss": [
+"3.OA.C.7"
+],
+"grade": "G3",
+"key": "g2-multiply-by-3|Exit ticket 2",
+"note": "Writes 6 x 3 = 18; multiplication notation is G3",
+"verdict": "off_grade"
+},
+"g2multiplyby4|Exit ticket 1": {
+"ccss": [
+"3.OA.B.5"
+],
+"grade": "G3",
+"key": "g2-multiply-by-4|Exit ticket 1",
+"note": "Writing two x facts (commutativity) is G3.",
+"verdict": "off_grade"
+},
+"g2multiplyby4|Exit ticket 2": {
+"ccss": [
+"3.OA.C.7"
+],
+"grade": "G3",
+"key": "g2-multiply-by-4|Exit ticket 2",
+"note": "Finds 6 x 4 by doubling; multiplication facts are G3",
+"verdict": "off_grade"
+},
+"g2numberlineto100|You Do 5": {
+"ccss": [],
+"grade": "G2",
+"key": "G2_Number_line_to_100|You Do 5",
+"note": "answer carries a stray 4th value \"1\" (QC 15 Dec)",
+"verdict": "exclude"
+},
+"g2partitionnumbersto100|Exit ticket 1": {
+"ccss": [
+"1.NBT.B.2"
+],
+"grade": "G1",
+"key": "G2_Partition_numbers_to_100|Exit ticket 1",
+"note": "2-digit tens and ones (70 + 4, partition 46): G1 work, not 2.NBT.A.1 (3-digit). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g2partitionnumbersto100|You Do 1": {
+"ccss": [
+"1.NBT.B.2"
+],
+"grade": "G1",
+"key": "G2_Partition_numbers_to_100|You Do 1",
+"note": "2-digit tens and ones (70 + 4, partition 46): G1 work, not 2.NBT.A.1 (3-digit). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g2partitionnumbersto100|You Do 5": {
+"ccss": [
+"1.NBT.B.2"
+],
+"grade": "G1",
+"key": "G2_Partition_numbers_to_100|You Do 5",
+"note": "2-digit tens and ones (70 + 4, partition 46): G1 work, not 2.NBT.A.1 (3-digit). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g2partitionnumbersto100|You Do 6": {
+"ccss": [
+"1.NBT.B.2"
+],
+"grade": "G1",
+"key": "G2_Partition_numbers_to_100|You Do 6",
+"note": "2-digit tens and ones (70 + 4, partition 46): G1 work, not 2.NBT.A.1 (3-digit). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g2recogniseanddescribe2dshapes|Exit ticket 2": {
+"ccss": [
+"K.G.B.4"
+],
+"grade": "K",
+"key": "G2_Recognise_and_describe_2D_shapes|Exit ticket 2",
+"note": "Is it a triangle (straight sides) is K level.",
+"verdict": "too_easy"
+},
+"g2recogniseanddescribe2dshapes|You Do 3": {
+"ccss": [
+"K.G.A.2"
+],
+"grade": "K",
+"key": "G2_Recognise_and_describe_2D_shapes|You Do 3",
+"note": "Naming a rectangle is K.",
+"verdict": "too_easy"
+},
+"g2recogniseanddescribe3dshapes|Exit ticket 2": {
+"ccss": [
+"K.G.A.2"
+],
+"grade": "K",
+"key": "G2_Recognise_and_describe_3D_shapes|Exit ticket 2",
+"note": "Naming a cone is K/G1; 2.MD.A.1 chip wrong",
+"verdict": "too_easy"
+},
+"g2recogniseanddescribe3dshapes|You Do 1": {
+"ccss": [
+"K.G.A.2"
+],
+"grade": "K",
+"key": "G2_Recognise_and_describe_3D_shapes|You Do 1",
+"note": "Naming a sphere is K.",
+"verdict": "too_easy"
+},
+"g2recordmeasurementdatainatable|Exit ticket 2": {
+"ccss": [
+"1.MD.C.4"
+],
+"grade": "G1",
+"key": "G2_Record_measurement_data_in_a_table|Exit ticket 2",
+"note": "Reads one length off a table: not 2.MD.D.9 (line plot of measurements). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g2recordmeasurementdatainatable|You Do 2": {
+"ccss": [
+"1.MD.C.4"
+],
+"grade": "G1",
+"key": "G2_Record_measurement_data_in_a_table|You Do 2",
+"note": "Reads one length off a table: not 2.MD.D.9 (line plot of measurements). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g2recordmeasurementdatainatable|You Do 3": {
+"ccss": [
+"1.MD.C.4"
+],
+"grade": "G1",
+"key": "G2_Record_measurement_data_in_a_table|You Do 3",
+"note": "Reads one length off a table: not 2.MD.D.9 (line plot of measurements). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g2recordmeasurementdatainatable|You Do 6": {
+"ccss": [
+"2.MD.B.5"
+],
+"grade": "G2",
+"key": "G2_Record_measurement_data_in_a_table|You Do 6",
+"note": "\"How much longer/shorter\" from the table: 2.MD.B.5 rather than 2.MD.D.9. (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g2recordmeasurementdatainatable|You Do 8": {
+"ccss": [
+"2.MD.B.5"
+],
+"grade": "G2",
+"key": "G2_Record_measurement_data_in_a_table|You Do 8",
+"note": "\"How much longer/shorter\" from the table: 2.MD.B.5 rather than 2.MD.D.9. (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g2recordthemeasurementdatainatable|You Do 3": {
+"ccss": [
+"2.MD.A.1"
+],
+"grade": "G2",
+"key": "g2-record-the-measurement-data-in-a-table|You Do 3",
+"note": "Measuring one object's length, not recording data.",
+"verdict": "rechip"
+},
+"g2recordthemeasurementdatainatable|You Do 6": {
+"ccss": [
+"2.MD.B.5"
+],
+"grade": "G2",
+"key": "g2-record-the-measurement-data-in-a-table|You Do 6",
+"note": "Length difference word problem, not recording data.",
+"verdict": "rechip"
+},
+"g2representnumbersto100|Exit ticket 1": {
+"ccss": [
+"1.NBT.B.2"
+],
+"grade": "G1",
+"key": "G2_Represent_numbers_to_100|Exit ticket 1",
+"note": "Tens and ones of 52 is G1 place value.",
+"verdict": "too_easy"
+},
+"g2representnumbersto100|Exit ticket 2": {
+"ccss": [
+"1.NBT.B.2"
+],
+"grade": "G1",
+"key": "G2_Represent_numbers_to_100|Exit ticket 2",
+"note": "6 tens 7 ones = 67 is G1.",
+"verdict": "too_easy"
+},
+"g2representnumbersto100|You Do 2": {
+"ccss": [
+"1.NBT.B.2"
+],
+"grade": "G1",
+"key": "G2_Represent_numbers_to_100|You Do 2",
+"note": "Tens and ones to 100 (37) is G1.",
+"verdict": "too_easy"
+},
+"g2rightangles|Exit ticket 1": {
+"ccss": [
+"4.G.A.1"
+],
+"grade": "G4",
+"key": "G2_Right_angles|Exit ticket 1",
+"note": "Right angles are 4.G.A.1/4.MD.C, not 2.G.A.1 (shapes by number of angles and faces). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2rightangles|Exit ticket 2": {
+"ccss": [
+"4.G.A.1"
+],
+"grade": "G4",
+"key": "g2-right-angles|Exit ticket 2",
+"note": "Identifying right angles is G4; 2.G.A.1 only counts angles",
+"verdict": "off_grade"
+},
+"g2rightangles|You Do 1": {
+"ccss": [
+"4.G.A.1"
+],
+"grade": "G4",
+"key": "g2-right-angles|You Do 1",
+"note": "Identifying right angles is G4; 2.G.A.1 only counts angles",
+"verdict": "off_grade"
+},
+"g2rightangles|You Do 2": {
+"ccss": [
+"4.G.A.1"
+],
+"grade": "G4",
+"key": "g2-right-angles|You Do 2",
+"note": "Identifying right angles is G4.",
+"verdict": "off_grade"
+},
+"g2rightangles|You Do 3": {
+"ccss": [
+"4.G.A.1"
+],
+"grade": "G4",
+"key": "g2-right-angles|You Do 3",
+"note": "Identifying right angles is G4; 2.G.A.1 only counts angles",
+"verdict": "off_grade"
+},
+"g2rightangles|You Do 4": {
+"ccss": [
+"4.G.A.1"
+],
+"grade": "G4",
+"key": "G2_Right_angles|You Do 4",
+"note": "Right angles are 4.G.A.1/4.MD.C, not 2.G.A.1 (shapes by number of angles and faces). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2rightangles|You Do 5": {
+"ccss": [
+"4.G.A.1"
+],
+"grade": "G4",
+"key": "G2_Right_angles|You Do 5",
+"note": "Right angles are 4.G.A.1/4.MD.C, not 2.G.A.1 (shapes by number of angles and faces). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2rightangles|You Do 6": {
+"ccss": [
+"4.G.A.1"
+],
+"grade": "G4",
+"key": "G2_Right_angles|You Do 6",
+"note": "Right angles are 4.G.A.1/4.MD.C, not 2.G.A.1 (shapes by number of angles and faces). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2rightangles|You Do 7": {
+"ccss": [
+"4.G.A.1"
+],
+"grade": "G4",
+"key": "G2_Right_angles|You Do 7",
+"note": "Right angles are 4.G.A.1/4.MD.C, not 2.G.A.1 (shapes by number of angles and faces). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2rightangles|You Do 8": {
+"ccss": [
+"4.G.A.1"
+],
+"grade": "G4",
+"key": "G2_Right_angles|You Do 8",
+"note": "Right angles are 4.G.A.1/4.MD.C, not 2.G.A.1 (shapes by number of angles and faces). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2solveproblemswithtime|You Do 2": {
+"ccss": [
+"2.MD.C.7"
+],
+"grade": "G2",
+"key": "g2-solve-problems-with-time|You Do 2",
+"note": "Showing 10:40 is 5-minute time, G2.",
+"verdict": "too_easy"
+},
+"g2subtract1sacrossa10|You Do 3": {
+"ccss": [
+"2.NBT.B.7"
+],
+"grade": "G2",
+"key": "g2-subtract-1s-across-a-10|You Do 3",
+"note": "3-digit minus ones (378, 376), beyond within-100.",
+"verdict": "rechip"
+},
+"g2subtractlengths|Exit ticket 1": {
+"ccss": [
+"4.MD.A.2"
+],
+"grade": "G4",
+"key": "g2-subtract-lengths|Exit ticket 1",
+"note": "Needs m-to-cm conversion (3 m 60 cm) before subtracting.",
+"verdict": "off_grade"
+},
+"g2subtractlengths|Exit ticket 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Subtract_lengths|Exit ticket 2",
+"note": "Millimeters are not a G2 CCSS unit (G2: in, ft, cm, m); cm/mm conversion is 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2tellthetimetotheminute|You Do 2": {
+"ccss": [
+"2.MD.C.7"
+],
+"grade": "G2",
+"key": "g2-tell-the-time-to-the-minute|You Do 2",
+"note": "5 past 7 is 5-minute time, G2.",
+"verdict": "too_easy"
+},
+"g2the3timestable|Exit ticket 1": {
+"ccss": [
+"3.OA.A.1",
+"3.OA.B.6"
+],
+"grade": "G3",
+"key": "g2-the-3-times-table|Exit ticket 1",
+"note": "Writing \u00d7 and \u00f7 facts from 6 \u00d7 3 is G3.",
+"verdict": "off_grade"
+},
+"g2the3timestable|Exit ticket 2": {
+"ccss": [
+"3.OA.B.5"
+],
+"grade": "G3",
+"key": "g2-the-3-times-table|Exit ticket 2",
+"note": "14 \u00d7 3 via distributive property; G2 is repeated addition",
+"verdict": "off_grade"
+},
+"g2the4timestable|Exit ticket 1": {
+"ccss": [
+"3.OA.A.1",
+"3.OA.B.6"
+],
+"grade": "G3",
+"key": "g2-the-4-times-table|Exit ticket 1",
+"note": "Writing \u00d7 and \u00f7 facts from 4 \u00d7 7 is G3.",
+"verdict": "off_grade"
+},
+"g2turnsandangles|Exit ticket 1": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "G2_Turns_and_angles|Exit ticket 1",
+"note": "Quarter turns with compass directions is G4",
+"verdict": "off_grade"
+},
+"g2turnsandangles|Exit ticket 2": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "G2_Turns_and_angles|Exit ticket 2",
+"note": "Turns as fractions of a circle; no G2 standard.",
+"verdict": "off_grade"
+},
+"g2turnsandangles|You Do 1": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "g2-turns-and-angles|You Do 1",
+"note": "Quarter/half turns are G4 angle-turn work; no G2 standard.",
+"verdict": "off_grade"
+},
+"g2turnsandangles|You Do 2": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "G2_Turns_and_angles|You Do 2",
+"note": "Turns as fractions of a circle; no G2 standard.",
+"verdict": "off_grade"
+},
+"g2turnsandangles|You Do 3": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "g2-turns-and-angles|You Do 3",
+"note": "Quarter/half turns not in K-2 CCSS; nearest 4.MD.C.5",
+"verdict": "off_grade"
+},
+"g2turnsandangles|You Do 4": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "g2-turns-and-angles|You Do 4",
+"note": "Three-quarter turns with compass directions is G4",
+"verdict": "off_grade"
+},
+"g2turnsandangles|You Do 5": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "G2_Turns_and_angles|You Do 5",
+"note": "Half turn clockwise is G4 angle-as-turn content.",
+"verdict": "off_grade"
+},
+"g2turnsandangles|You Do 6": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "G2_Turns_and_angles|You Do 6",
+"note": "Quarter/half turns not in K-2 CCSS; nearest 4.MD.C.5",
+"verdict": "off_grade"
+},
+"g2turnsandangles|You Do 7": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "G2_Turns_and_angles|You Do 7",
+"note": "Quarter, half and three-quarter turns: 4.MD.C.5, not G2. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2turnsandangles|You Do 8": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "G2_Turns_and_angles|You Do 8",
+"note": "Quarter, half and three-quarter turns: 4.MD.C.5, not G2. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2twowaytables|Exit ticket 1": {
+"ccss": [
+"8.SP.A.4"
+],
+"grade": "G8",
+"key": "G2_Two_way_tables|Exit ticket 1",
+"note": "Two-way tables are not G2 CCSS (8.SP.A.4); 2.MD.D.10 is picture and bar graphs. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2twowaytables|Exit ticket 2": {
+"ccss": [
+"1.OA.D.8"
+],
+"grade": "G1",
+"key": "g2-two-way-tables|Exit ticket 2",
+"note": "12 - 7 missing part within 20.",
+"verdict": "too_easy"
+},
+"g2twowaytables|You Do 1": {
+"ccss": [
+"8.SP.A.4"
+],
+"grade": "G8",
+"key": "G2_Two_way_tables|You Do 1",
+"note": "Two-way tables are not G2 CCSS (8.SP.A.4); 2.MD.D.10 is picture and bar graphs. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2twowaytables|You Do 2": {
+"ccss": [
+"8.SP.A.4"
+],
+"grade": "G8",
+"key": "G2_Two_way_tables|You Do 2",
+"note": "Two-way tables are not G2 CCSS (8.SP.A.4); 2.MD.D.10 is picture and bar graphs. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2twowaytables|You Do 3": {
+"ccss": [
+"8.SP.A.4"
+],
+"grade": "G8",
+"key": "G2_Two_way_tables|You Do 3",
+"note": "Two-way tables are not G2 CCSS (8.SP.A.4); 2.MD.D.10 is picture and bar graphs. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2twowaytables|You Do 4": {
+"ccss": [
+"8.SP.A.4"
+],
+"grade": "G8",
+"key": "G2_Two_way_tables|You Do 4",
+"note": "Two-way tables are not G2 CCSS (8.SP.A.4); 2.MD.D.10 is picture and bar graphs. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2twowaytables|You Do 5": {
+"ccss": [
+"8.SP.A.4"
+],
+"grade": "G8",
+"key": "G2_Two_way_tables|You Do 5",
+"note": "Two-way tables are not G2 CCSS (8.SP.A.4); 2.MD.D.10 is picture and bar graphs. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2twowaytables|You Do 6": {
+"ccss": [
+"8.SP.A.4"
+],
+"grade": "G8",
+"key": "G2_Two_way_tables|You Do 6",
+"note": "Two-way tables are not G2 CCSS (8.SP.A.4); 2.MD.D.10 is picture and bar graphs. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2twowaytables|You Do 7": {
+"ccss": [
+"8.SP.A.4"
+],
+"grade": "G8",
+"key": "G2_Two_way_tables|You Do 7",
+"note": "Two-way tables are not G2 CCSS (8.SP.A.4); 2.MD.D.10 is picture and bar graphs. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2twowaytables|You Do 8": {
+"ccss": [
+"8.SP.A.4"
+],
+"grade": "G8",
+"key": "G2_Two_way_tables|You Do 8",
+"note": "Two-way tables are not G2 CCSS (8.SP.A.4); 2.MD.D.10 is picture and bar graphs. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2understandthenumeratorsofnonunitfractions|Exit ticket 2": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G2_Understand_the_numerators_of_non_unit_fractions|Exit ticket 2",
+"note": "Fraction notation (2/5, 4/5 is __ groups of 1/5): 3.NF.A.1; 2.G.A.3 describes shares in words only. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2understandthenumeratorsofnonunitfractions|You Do 2": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G2_Understand_the_numerators_of_non_unit_fractions|You Do 2",
+"note": "Fraction notation (2/5, 4/5 is __ groups of 1/5): 3.NF.A.1; 2.G.A.3 describes shares in words only. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2understandthenumeratorsofnonunitfractions|You Do 3": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G2_Understand_the_numerators_of_non_unit_fractions|You Do 3",
+"note": "Fraction notation (2/5, 4/5 is __ groups of 1/5): 3.NF.A.1; 2.G.A.3 describes shares in words only. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2understandthenumeratorsofnonunitfractions|You Do 4": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G2_Understand_the_numerators_of_non_unit_fractions|You Do 4",
+"note": "Fraction notation (2/5, 4/5 is __ groups of 1/5): 3.NF.A.1; 2.G.A.3 describes shares in words only. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2understandthenumeratorsofnonunitfractions|You Do 5": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G2_Understand_the_numerators_of_non_unit_fractions|You Do 5",
+"note": "Fraction notation (2/5, 4/5 is __ groups of 1/5): 3.NF.A.1; 2.G.A.3 describes shares in words only. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2understandthenumeratorsofnonunitfractions|You Do 6": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G2_Understand_the_numerators_of_non_unit_fractions|You Do 6",
+"note": "Fraction notation (2/5, 4/5 is __ groups of 1/5): 3.NF.A.1; 2.G.A.3 describes shares in words only. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2understandthenumeratorsofnonunitfractions|You Do 7": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G2_Understand_the_numerators_of_non_unit_fractions|You Do 7",
+"note": "Fraction notation (2/5, 4/5 is __ groups of 1/5): 3.NF.A.1; 2.G.A.3 describes shares in words only. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2understandthenumeratorsofnonunitfractions|You Do 8": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "G2_Understand_the_numerators_of_non_unit_fractions|You Do 8",
+"note": "Fraction notation (2/5, 4/5 is __ groups of 1/5): 3.NF.A.1; 2.G.A.3 describes shares in words only. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2unitsoftime|Exit ticket 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Units_of_time|Exit ticket 2",
+"note": "Compares or orders durations in different units (1 day vs 20 hours; 2 minutes, 90 and 100 seconds): 4.MD.A.1 (was unclear). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2unitsoftime|You Do 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Units_of_time|You Do 2",
+"note": "Compares or orders durations in different units (1 day vs 20 hours; 2 minutes, 90 and 100 seconds): 4.MD.A.1 (was unclear). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g2usearrays|Exit ticket 1": {
+"ccss": [
+"3.OA.A.1"
+],
+"grade": "G3",
+"key": "g2-use-arrays|Exit ticket 1",
+"note": "6 x 10 array with x facts; G2 is arrays to 5x5 with addition.",
+"verdict": "off_grade"
+},
+"g2usearrays|You Do 5": {
+"ccss": [
+"3.OA.A.1"
+],
+"grade": "G3",
+"key": "g2-use-arrays|You Do 5",
+"note": "4 x 10 array with multiplication facts; G2 arrays to 5x5, addition",
+"verdict": "off_grade"
+},
+"g2yearsmonthsanddays|Exit ticket 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Years_months_and_days|Exit ticket 1",
+"note": "Calendar unit conversion; not in G2 CCSS (2.MD.C.7 is clocks)",
+"verdict": "off_grade"
+},
+"g2yearsmonthsanddays|Exit ticket 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g2-years-months-and-days|Exit ticket 2",
+"note": "Calendar unit conversion; not in G2 CCSS (2.MD.C.7 is clocks)",
+"verdict": "off_grade"
+},
+"g2yearsmonthsanddays|You Do 3": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G2_Years_months_and_days|You Do 3",
+"note": "Calendar unit conversion; not in G2 CCSS (2.MD.C.7 is clocks)",
+"verdict": "off_grade"
+},
+"g2yearsmonthsanddays|You Do 5": {
+"ccss": [],
+"grade": "G2",
+"key": "g2-years-months-and-days|You Do 5",
+"note": "Calendar reading has no CCSS; 2.MD.C.7 is clock time.",
+"verdict": "rechip"
+},
+"g312timestableanddivisionfacts|Exit ticket 1": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "G3_12_times_table_and_division_facts|Exit ticket 1",
+"note": "x12 facts go past 10 x 10 (3.OA.C.7 is within 100): 2-digit x 1-digit is 4.NBT.B.5. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g312timestableanddivisionfacts|Exit ticket 2": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "G3_12_times_table_and_division_facts|Exit ticket 2",
+"note": "11 x 12 = 132 exceeds G3 'within 100'",
+"verdict": "off_grade"
+},
+"g312timestableanddivisionfacts|You Do 2": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "G3_12_times_table_and_division_facts|You Do 2",
+"note": "x12 facts go past 10 x 10 (3.OA.C.7 is within 100): 2-digit x 1-digit is 4.NBT.B.5. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g312timestableanddivisionfacts|You Do 3": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "G3_12_times_table_and_division_facts|You Do 3",
+"note": "x12 facts go past 10 x 10 (3.OA.C.7 is within 100): 2-digit x 1-digit is 4.NBT.B.5. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g312timestableanddivisionfacts|You Do 4": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "G3_12_times_table_and_division_facts|You Do 4",
+"note": "x12 facts go past 10 x 10 (3.OA.C.7 is within 100): 2-digit x 1-digit is 4.NBT.B.5. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g312timestableanddivisionfacts|You Do 5": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "G3_12_times_table_and_division_facts|You Do 5",
+"note": "9 x 12 = 108 exceeds G3 'within 100'",
+"verdict": "off_grade"
+},
+"g312timestableanddivisionfacts|You Do 6": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "G3_12_times_table_and_division_facts|You Do 6",
+"note": "x12 facts go past 10 x 10 (3.OA.C.7 is within 100): 2-digit x 1-digit is 4.NBT.B.5. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g312timestableanddivisionfacts|You Do 7": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "G3_12_times_table_and_division_facts|You Do 7",
+"note": "x12 facts go past 10 x 10 (3.OA.C.7 is within 100): 2-digit x 1-digit is 4.NBT.B.5. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g312timestableanddivisionfacts|You Do 8": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "G3_12_times_table_and_division_facts|You Do 8",
+"note": "x12 facts go past 10 x 10 (3.OA.C.7 is within 100): 2-digit x 1-digit is 4.NBT.B.5. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g37timestableanddivisionfacts|You Do 5": {
+"ccss": [
+"3.NBT.A.3"
+],
+"grade": "G3",
+"key": "g3-7-times-table-and-division-facts|You Do 5",
+"note": "7 \u00d7 40 = 280 is multiplying by multiples of 10.",
+"verdict": "rechip"
+},
+"g3calculatewithmoneyusdollarscents|Exit ticket 1": {
+"ccss": [
+"2.MD.C.8"
+],
+"grade": "G2",
+"key": "g3-calculate-with-money-us-dollars-cents|Exit ticket 1",
+"note": "Money add/subtract; no G3 money standard, 3.OA.D.8 wrong",
+"verdict": "off_grade"
+},
+"g3calculatewithmoneyusdollarscents|Exit ticket 2": {
+"ccss": [
+"3.NBT.A.2"
+],
+"grade": "G3",
+"key": "g3-calculate-with-money-us-dollars-cents|Exit ticket 2",
+"note": "Money subtraction is 3-digit subtraction; 3.OA.D.8 is two-step problems.",
+"verdict": "rechip"
+},
+"g3calculatewithmoneyusdollarscents|You Do 1": {
+"ccss": [
+"3.NBT.A.2"
+],
+"grade": "G3",
+"key": "g3-calculate-with-money-us-dollars-cents|You Do 1",
+"note": "One-step money addition, not a two-step word problem.",
+"verdict": "rechip"
+},
+"g3calculatewithmoneyusdollarscents|You Do 2": {
+"ccss": [
+"2.MD.C.8"
+],
+"grade": "G2",
+"key": "g3-calculate-with-money-us-dollars-cents|You Do 2",
+"note": "Money add/subtract; no G3 money standard, 3.OA.D.8 wrong",
+"verdict": "off_grade"
+},
+"g3calculatewithmoneyusdollarscents|You Do 3": {
+"ccss": [
+"3.NBT.A.2"
+],
+"grade": "G3",
+"key": "g3-calculate-with-money-us-dollars-cents|You Do 3",
+"note": "845 - 378 column subtraction; not a two-step problem.",
+"verdict": "rechip"
+},
+"g3calculatewithmoneyusdollarscents|You Do 4": {
+"ccss": [
+"3.NBT.A.2"
+],
+"grade": "G3",
+"key": "g3-calculate-with-money-us-dollars-cents|You Do 4",
+"note": "One-step money addition, not a two-step word problem.",
+"verdict": "rechip"
+},
+"g3convertbetweenanalogueanddigitaltimes|Exit ticket 1": {
+"ccss": [
+"2.MD.C.7"
+],
+"grade": "G2",
+"key": "G3_Convert_between_analogue_and_digital_times|Exit ticket 1",
+"note": "Reads a clock at 5-minute times or half past (4:30, 5:15, 8:45 a.m.): 2.MD.C.7, below 3.MD.A.1 (nearest minute). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g3convertbetweenanalogueanddigitaltimes|Exit ticket 2": {
+"ccss": [
+"2.MD.C.7"
+],
+"grade": "G2",
+"key": "G3_Convert_between_analogue_and_digital_times|Exit ticket 2",
+"note": "Reads a clock at 5-minute times or half past (4:30, 5:15, 8:45 a.m.): 2.MD.C.7, below 3.MD.A.1 (nearest minute). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g3convertbetweenanalogueanddigitaltimes|You Do 1": {
+"ccss": [
+"2.MD.C.7"
+],
+"grade": "G2",
+"key": "G3_Convert_between_analogue_and_digital_times|You Do 1",
+"note": "Reads a clock at 5-minute times or half past (4:30, 5:15, 8:45 a.m.): 2.MD.C.7, below 3.MD.A.1 (nearest minute). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g3convertbetweenanalogueanddigitaltimes|You Do 2": {
+"ccss": [
+"2.MD.C.7"
+],
+"grade": "G2",
+"key": "G3_Convert_between_analogue_and_digital_times|You Do 2",
+"note": "Reads a clock at 5-minute times or half past (4:30, 5:15, 8:45 a.m.): 2.MD.C.7, below 3.MD.A.1 (nearest minute). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g3convertbetweenanalogueanddigitaltimes|You Do 3": {
+"ccss": [
+"1.MD.B.3"
+],
+"grade": "G1",
+"key": "G3_Convert_between_analogue_and_digital_times|You Do 3",
+"note": "Draw the hands at 4:30 (half past): G1 skill, not 3.MD.A.1 (nearest minute, elapsed time). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g3convertbetweenanalogueanddigitaltimes|You Do 4": {
+"ccss": [
+"2.MD.C.7"
+],
+"grade": "G2",
+"key": "G3_Convert_between_analogue_and_digital_times|You Do 4",
+"note": "Reads a clock at 5-minute times or half past (4:30, 5:15, 8:45 a.m.): 2.MD.C.7, below 3.MD.A.1 (nearest minute). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g3convertbetweenanalogueanddigitaltimes|You Do 5": {
+"ccss": [
+"2.MD.C.7"
+],
+"grade": "G2",
+"key": "G3_Convert_between_analogue_and_digital_times|You Do 5",
+"note": "Reads a clock at 5-minute times or half past (4:30, 5:15, 8:45 a.m.): 2.MD.C.7, below 3.MD.A.1 (nearest minute). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g3convertbetweenanalogueanddigitaltimes|You Do 6": {
+"ccss": [
+"2.MD.C.7"
+],
+"grade": "G2",
+"key": "G3_Convert_between_analogue_and_digital_times|You Do 6",
+"note": "Reads a clock at 5-minute times or half past (4:30, 5:15, 8:45 a.m.): 2.MD.C.7, below 3.MD.A.1 (nearest minute). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g3dividea2digitnumberbya1digitnumber1|You Do 1": {
+"ccss": [
+"4.NBT.B.6"
+],
+"grade": "G4",
+"key": "g3-divide-a-2-digit-number-by-a-1-digit-number-1|You Do 1",
+"note": "86 / 2 by partitioning is 2-digit by 1-digit division.",
+"verdict": "off_grade"
+},
+"g3dividea2digitnumberbya1digitnumber1|You Do 2": {
+"ccss": [
+"3.OA.C.7"
+],
+"grade": "G3",
+"key": "g3-divide-a-2-digit-number-by-a-1-digit-number-1|You Do 2",
+"note": "Division fact 48 / 4, not a property of operations",
+"verdict": "rechip"
+},
+"g3dividea2digitnumberbya1digitnumber1|You Do 3": {
+"ccss": [
+"4.NBT.B.6"
+],
+"grade": "G4",
+"key": "g3-divide-a-2-digit-number-by-a-1-digit-number-1|You Do 3",
+"note": "69 / 3 by partitioning is 2-digit by 1-digit division.",
+"verdict": "off_grade"
+},
+"g3dividea2digitnumberbya1digitnumber1|You Do 4": {
+"ccss": [
+"4.NBT.B.6"
+],
+"grade": "G4",
+"key": "g3-divide-a-2-digit-number-by-a-1-digit-number-1|You Do 4",
+"note": "72 / 3 by partitioning is 2-digit by 1-digit division.",
+"verdict": "off_grade"
+},
+"g3divideby10|Exit ticket 1": {
+"ccss": [
+"4.NBT.A.1"
+],
+"grade": "G4",
+"key": "g3-divide-by-10|Exit ticket 1",
+"note": "470 \u00f7 10 is place-value division; 3.OA.C.7 is facts",
+"verdict": "off_grade"
+},
+"g3equivalentfractionfamilies|You Do 6": {
+"ccss": [
+"4.NF.A.1"
+],
+"grade": "G4",
+"key": "g3-equivalent-fraction-families|You Do 6",
+"note": "Fifths/tenths/fifteenths beyond G3 denominators.",
+"verdict": "off_grade"
+},
+"g3equivalentfractionsonanumberline|You Do 3": {
+"ccss": [
+"4.NF.A.1"
+],
+"grade": "G4",
+"key": "G3_Equivalent_fractions_on_a_number_line|You Do 3",
+"note": "Fifths and tenths beyond G3 denominators (2,3,4,6,8)",
+"verdict": "off_grade"
+},
+"g3equivalentfractionsonanumberline|You Do 4": {
+"ccss": [
+"4.NF.A.1"
+],
+"grade": "G4",
+"key": "g3-equivalent-fractions-on-a-number-line|You Do 4",
+"note": "Equivalent mixed numbers; mixed-number notation is G4",
+"verdict": "off_grade"
+},
+"g3equivalentfractionsonanumberline|You Do 5": {
+"ccss": [
+"4.NF.A.1"
+],
+"grade": "G4",
+"key": "G3_Equivalent_fractions_on_a_number_line|You Do 5",
+"note": "Equivalent mixed numbers; mixed-number notation is G4",
+"verdict": "off_grade"
+},
+"g3equivalentfractionsonanumberline|You Do 6": {
+"ccss": [
+"4.NF.A.1"
+],
+"grade": "G4",
+"key": "G3_Equivalent_fractions_on_a_number_line|You Do 6",
+"note": "Equivalent mixed numbers; mixed-number notation is G4",
+"verdict": "off_grade"
+},
+"g3equivalentfractionsonanumberline|You Do 7": {
+"ccss": [
+"4.NF.A.1"
+],
+"grade": "G4",
+"key": "G3_Equivalent_fractions_on_a_number_line|You Do 7",
+"note": "Improper thirds = ninths (12/9): ninths are outside G3 denominators, and the item's picture shows no boxes to write in (domain exam QC 16 Dec)",
+"verdict": "exclude"
+},
+"g3factorpairs|Exit ticket 1": {
+"ccss": [
+"4.OA.B.4"
+],
+"grade": "G4",
+"key": "G3_Factor_pairs|Exit ticket 1",
+"note": "Factor pairs are G4.",
+"verdict": "off_grade"
+},
+"g3factorpairs|Exit ticket 2": {
+"ccss": [
+"4.OA.B.4"
+],
+"grade": "G4",
+"key": "g3-factor-pairs|Exit ticket 2",
+"note": "Finding all factor pairs is G4.",
+"verdict": "off_grade"
+},
+"g3factorpairs|You Do 2": {
+"ccss": [
+"4.OA.B.4"
+],
+"grade": "G4",
+"key": "g3-factor-pairs|You Do 2",
+"note": "Finding all factors is G4.",
+"verdict": "off_grade"
+},
+"g3factorpairs|You Do 5": {
+"ccss": [
+"4.OA.B.4"
+],
+"grade": "G4",
+"key": "G3_Factor_pairs|You Do 5",
+"note": "Finding all factor pairs is G4.",
+"verdict": "off_grade"
+},
+"g3hoursminutesandseconds|Exit ticket 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G3_Hours_minutes_and_seconds|Exit ticket 1",
+"note": "Minutes-to-seconds conversion is G4",
+"verdict": "off_grade"
+},
+"g3hoursminutesandseconds|Exit ticket 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G3_Hours_minutes_and_seconds|Exit ticket 2",
+"note": "Converting seconds to minutes is G4.",
+"verdict": "off_grade"
+},
+"g3hoursminutesandseconds|You Do 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G3_Hours_minutes_and_seconds|You Do 1",
+"note": "Converting minutes to seconds.",
+"verdict": "off_grade"
+},
+"g3hoursminutesandseconds|You Do 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G3_Hours_minutes_and_seconds|You Do 2",
+"note": "Days-to-hours conversion is G4",
+"verdict": "off_grade"
+},
+"g3hoursminutesandseconds|You Do 4": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G3_Hours_minutes_and_seconds|You Do 4",
+"note": "Seconds-to-minutes conversion is G4.",
+"verdict": "off_grade"
+},
+"g3hoursminutesandseconds|You Do 5": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g3-hours-minutes-and-seconds|You Do 5",
+"note": "Minutes-to-seconds conversion is G4.",
+"verdict": "off_grade"
+},
+"g3hoursminutesandseconds|You Do 6": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g3-hours-minutes-and-seconds|You Do 6",
+"note": "Hours-to-minutes conversion is G4",
+"verdict": "off_grade"
+},
+"g3identifyangles|You Do 4": {
+"ccss": [
+"4.G.A.1"
+],
+"grade": "G4",
+"key": "g3-identify-angles|You Do 4",
+"note": "Drawing angles is 4.G.A.1, not angle measurement",
+"verdict": "rechip"
+},
+"g3partitionnumbersto1000|You Do 1": {
+"ccss": [
+"2.NBT.A.3"
+],
+"grade": "G2",
+"key": "g3-partition-numbers-to-1000|You Do 1",
+"note": "Expanded form of 364 is a G2 chip on G3 test",
+"verdict": "off_grade"
+},
+"g3partitionnumbersto1000|You Do 4": {
+"ccss": [
+"2.NBT.A.3"
+],
+"grade": "G2",
+"key": "g3-partition-numbers-to-1000|You Do 4",
+"note": "Partitioning 491 into H T O is G2.",
+"verdict": "too_easy"
+},
+"g3polygons|Exit ticket 1": {
+"ccss": [
+"2.G.A.1"
+],
+"grade": "G2",
+"key": "g3-polygons|Exit ticket 1",
+"note": "Naming octagon by sides is G2 polygon naming.",
+"verdict": "off_grade"
+},
+"g3polygons|Exit ticket 2": {
+"ccss": [
+"3.MD.D.8"
+],
+"grade": "G3",
+"key": "g3-polygons|Exit ticket 2",
+"note": "Perimeter calculation, not shape attributes",
+"verdict": "rechip"
+},
+"g3polygons|You Do 1": {
+"ccss": [
+"2.G.A.1"
+],
+"grade": "G2",
+"key": "g3-polygons|You Do 1",
+"note": "Count sides, name pentagon is G2.",
+"verdict": "off_grade"
+},
+"g3relatedfactsmultiplicationanddivision|You Do 3": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "g3-related-facts-multiplication-and-division|You Do 3",
+"note": "Answers 5,400/2,400 exceed 1-digit x multiple of 10 range.",
+"verdict": "off_grade"
+},
+"g3representnumbersto1000|You Do 1": {
+"ccss": [
+"2.NBT.A.1"
+],
+"grade": "G2",
+"key": "g3-represent-numbers-to-1000|You Do 1",
+"note": "G2-chipped count of 243 on a G3-only test",
+"verdict": "too_easy"
+},
+"g3representnumbersto1000|You Do 4": {
+"ccss": [
+"2.NBT.A.1"
+],
+"grade": "G2",
+"key": "g3-represent-numbers-to-1000|You Do 4",
+"note": "Reading 3-digit place value (236) on a G3 test.",
+"verdict": "off_grade"
+},
+"g3roundtonearest10100or1000|Exit ticket 1": {
+"ccss": [
+"4.NBT.A.3"
+],
+"grade": "G4",
+"key": "G3_Round_to_nearest_10_100_or_1000|Exit ticket 1",
+"note": "4-digit rounding (to 10, 100 or 1,000): 4.NBT.A.3; 3.NBT.A.1 is within 1,000. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g3roundtonearest10100or1000|Exit ticket 2": {
+"ccss": [
+"4.NBT.A.3"
+],
+"grade": "G4",
+"key": "G3_Round_to_nearest_10_100_or_1000|Exit ticket 2",
+"note": "4-digit rounding (to 10, 100 or 1,000): 4.NBT.A.3; 3.NBT.A.1 is within 1,000. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g3roundtonearest10100or1000|You Do 1": {
+"ccss": [
+"4.NBT.A.3"
+],
+"grade": "G4",
+"key": "G3_Round_to_nearest_10_100_or_1000|You Do 1",
+"note": "Rounding 4-digit numbers; G3 rounding is within 1,000",
+"verdict": "off_grade"
+},
+"g3roundtonearest10100or1000|You Do 2": {
+"ccss": [
+"4.NBT.A.3"
+],
+"grade": "G4",
+"key": "G3_Round_to_nearest_10_100_or_1000|You Do 2",
+"note": "4-digit rounding (to 10, 100 or 1,000): 4.NBT.A.3; 3.NBT.A.1 is within 1,000. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g3roundtonearest10100or1000|You Do 3": {
+"ccss": [
+"4.NBT.A.3"
+],
+"grade": "G4",
+"key": "G3_Round_to_nearest_10_100_or_1000|You Do 3",
+"note": "4-digit rounding (to 10, 100 or 1,000): 4.NBT.A.3; 3.NBT.A.1 is within 1,000. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g3roundtonearest10100or1000|You Do 4": {
+"ccss": [
+"4.NBT.A.3"
+],
+"grade": "G4",
+"key": "G3_Round_to_nearest_10_100_or_1000|You Do 4",
+"note": "4-digit rounding (to 10, 100 or 1,000): 4.NBT.A.3; 3.NBT.A.1 is within 1,000. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g3roundtonearest10100or1000|You Do 5": {
+"ccss": [
+"4.NBT.A.3"
+],
+"grade": "G4",
+"key": "G3_Round_to_nearest_10_100_or_1000|You Do 5",
+"note": "4-digit rounding (to 10, 100 or 1,000): 4.NBT.A.3; 3.NBT.A.1 is within 1,000. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g3roundtonearest10100or1000|You Do 6": {
+"ccss": [
+"4.NBT.A.3"
+],
+"grade": "G4",
+"key": "G3_Round_to_nearest_10_100_or_1000|You Do 6",
+"note": "4-digit rounding (to 10, 100 or 1,000): 4.NBT.A.3; 3.NBT.A.1 is within 1,000. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g3roundtonearest10100or1000|You Do 7": {
+"ccss": [
+"4.NBT.A.3"
+],
+"grade": "G4",
+"key": "G3_Round_to_nearest_10_100_or_1000|You Do 7",
+"note": "4-digit rounding (to 10, 100 or 1,000): 4.NBT.A.3; 3.NBT.A.1 is within 1,000. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g3roundtonearest10100or1000|You Do 8": {
+"ccss": [
+"4.NBT.A.3"
+],
+"grade": "G4",
+"key": "G3_Round_to_nearest_10_100_or_1000|You Do 8",
+"note": "4-digit rounding (to 10, 100 or 1,000): 4.NBT.A.3; 3.NBT.A.1 is within 1,000. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g3roundtothenearest10100or1000|Exit ticket 1": {
+"ccss": [
+"4.NBT.A.3"
+],
+"grade": "G4",
+"key": "g3-round-to-the-nearest-10-100-or-1000|Exit ticket 1",
+"note": "Rounding a 4-digit number is G4.",
+"verdict": "off_grade"
+},
+"g3roundtothenearest10100or1000|Exit ticket 2": {
+"ccss": [
+"4.NBT.A.3"
+],
+"grade": "G4",
+"key": "g3-round-to-the-nearest-10-100-or-1000|Exit ticket 2",
+"note": "Rounding 4-digit numbers; G3 rounding is within 1,000",
+"verdict": "off_grade"
+},
+"g3roundtothenearest10100or1000|You Do 1": {
+"ccss": [
+"4.NBT.A.3"
+],
+"grade": "G4",
+"key": "g3-round-to-the-nearest-10-100-or-1000|You Do 1",
+"note": "Rounding 4-digit numbers; G3 rounding is within 1,000",
+"verdict": "off_grade"
+},
+"g3roundtothenearest10100or1000|You Do 4": {
+"ccss": [
+"4.NBT.A.3"
+],
+"grade": "G4",
+"key": "g3-round-to-the-nearest-10-100-or-1000|You Do 4",
+"note": "Rounds 4-digit number to nearest 1,000; G3 is within 1000",
+"verdict": "off_grade"
+},
+"g3tenthsasfractions|You Do 3": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G3",
+"key": "g3-tenths-as-fractions|You Do 3",
+"note": "Shading 4/10 of a bar is G3 fraction meaning.",
+"verdict": "too_easy"
+},
+"g3triangles|Exit ticket 1": {
+"ccss": [
+"4.G.A.2"
+],
+"grade": "G4",
+"key": "g3-triangles|Exit ticket 1",
+"note": "Classifying triangles by sides is beyond 3.G.A.1 quadrilaterals",
+"verdict": "off_grade"
+},
+"g3triangles|You Do 1": {
+"ccss": [
+"K.G.A.2"
+],
+"grade": "K",
+"key": "g3-triangles|You Do 1",
+"note": "Identifying triangles is a K shape skill.",
+"verdict": "too_easy"
+},
+"g3triangles|You Do 2": {
+"ccss": [
+"4.G.A.2"
+],
+"grade": "G4",
+"key": "g3-triangles|You Do 2",
+"note": "Classifying triangles by sides is beyond 3.G.A.1 quadrilaterals",
+"verdict": "off_grade"
+},
+"g3triangles|You Do 3": {
+"ccss": [
+"4.G.A.2"
+],
+"grade": "G4",
+"key": "G3_Triangles|You Do 3",
+"note": "Triangle type by sides; 3.G.A.1 is quadrilaterals",
+"verdict": "off_grade"
+},
+"g3triangles|You Do 5": {
+"ccss": [
+"4.G.A.2"
+],
+"grade": "G4",
+"key": "G3_Triangles|You Do 5",
+"note": "Classifying triangles by sides is beyond 3.G.A.1 quadrilaterals",
+"verdict": "off_grade"
+},
+"g3understandimproperfractions|Exit ticket 2": {
+"ccss": [],
+"grade": "G3",
+"key": "G3_Understand_improper_fractions|Exit ticket 2",
+"note": "Circle the improper fractions: the key counts 5/5 as improper; books differ, so 2 answers are defensible. (QC 15 Dec, round 2)",
+"verdict": "exclude"
+},
+"g3understandimproperfractions|You Do 3": {
+"ccss": [
+"3.NF.A.1"
+],
+"grade": "G4",
+"key": "G3_Understand_improper_fractions|You Do 3",
+"note": "12/5 uses fifths, beyond G3 denominators; 8/3 is fine",
+"verdict": "off_grade"
+},
+"g3understandthewhole|You Do 3": {
+"ccss": [],
+"grade": "G3",
+"key": "G3_Understand_the_whole|You Do 3",
+"note": "Equal-parts picture: triangle D is split only slightly off centre and looks equal; also G1/G2 equal-parts content. (QC 15 Dec, round 2)",
+"verdict": "exclude"
+},
+"g3yearsmonthsweeksanddays|Exit ticket 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G3_Years_months_weeks_and_days|Exit ticket 1",
+"note": "Weeks-to-days conversion is G4.",
+"verdict": "off_grade"
+},
+"g3yearsmonthsweeksanddays|Exit ticket 2": {
+"ccss": [
+"4.OA.B.4"
+],
+"grade": "G4",
+"key": "G3_Years_months_weeks_and_days|Exit ticket 2",
+"note": "Leap year via multiples of 4; not G3 time standard.",
+"verdict": "off_grade"
+},
+"g3yearsmonthsweeksanddays|You Do 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G3_Years_months_weeks_and_days|You Do 1",
+"note": "Converting weeks/days is a unit conversion.",
+"verdict": "off_grade"
+},
+"g3yearsmonthsweeksanddays|You Do 4": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G3_Years_months_weeks_and_days|You Do 4",
+"note": "Weeks/days conversion; 3.MD.A.1 is clock time and intervals",
+"verdict": "off_grade"
+},
+"g3yearsmonthsweeksanddays|You Do 5": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g3-years-months-weeks-and-days|You Do 5",
+"note": "Weeks/days conversion; 3.MD.A.1 is clock time and intervals",
+"verdict": "off_grade"
+},
+"g3yearsmonthsweeksanddays|You Do 6": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g3-years-months-weeks-and-days|You Do 6",
+"note": "Comparing mixed time units needs conversion, G4.",
+"verdict": "off_grade"
+},
+"g4addfractionswithin1|You Do 6": {
+"ccss": [
+"5.NF.A.1"
+],
+"grade": "G5",
+"key": "g4-add-fractions-within-1|You Do 6",
+"note": "Adds unlike denominators on G4 test",
+"verdict": "off_grade"
+},
+"g4addfractionswithin1|You Do 7": {
+"ccss": [
+"5.NF.A.1"
+],
+"grade": "G5",
+"key": "G4_Add_fractions_within_1|You Do 7",
+"note": "Unlike denominators (thirds and twelfths, fifths and tenths): 5.NF.A.1; 4.NF.B.3 is like denominators. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g4addfractionswithin1|You Do 8": {
+"ccss": [
+"5.NF.A.1"
+],
+"grade": "G5",
+"key": "G4_Add_fractions_within_1|You Do 8",
+"note": "Unlike denominators (thirds and twelfths, fifths and tenths): 5.NF.A.1; 4.NF.B.3 is like denominators. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g4addfractionswithtotalgreaterthan1|You Do 7": {
+"ccss": [
+"5.NF.A.1"
+],
+"grade": "G5",
+"key": "g4-add-fractions-with-total-greater-than-1|You Do 7",
+"note": "Adding fifths, halves, tenths = unlike denominators.",
+"verdict": "off_grade"
+},
+"g4addfractionswithtotalgreaterthan1|You Do 8": {
+"ccss": [
+"5.NF.A.1"
+],
+"grade": "G5",
+"key": "G4_Add_fractions_with_total_greater_than_1|You Do 8",
+"note": "Adds 2/3 + ?/9: unlike denominators",
+"verdict": "off_grade"
+},
+"g4addtoamixednumber|You Do 8": {
+"ccss": [
+"5.NF.A.1"
+],
+"grade": "G5",
+"key": "g4-add-to-a-mixed-number|You Do 8",
+"note": "Adds quarters and eighths: unlike denominators",
+"verdict": "off_grade"
+},
+"g4areaofcompoundshapes|Exit ticket 1": {
+"ccss": [
+"3.MD.C.7.D"
+],
+"grade": "G3",
+"key": "g4-area-of-compound-shapes|Exit ticket 1",
+"note": "Split rectilinear shape into rectangles is exactly 3.MD.C.7.D.",
+"verdict": "too_easy"
+},
+"g4areaofcompoundshapes|You Do 2": {
+"ccss": [
+"3.MD.C.6"
+],
+"grade": "G3",
+"key": "G4_Area_of_compound_shapes|You Do 2",
+"note": "Area by counting 1 cm\u00b2 squares.",
+"verdict": "too_easy"
+},
+"g4areaofrectangles|You Do 1": {
+"ccss": [
+"3.MD.C.7"
+],
+"grade": "G3",
+"key": "G4_Area_of_rectangles|You Do 1",
+"note": "Counts the squares of a 3 by 4 rectangle: 3.MD.C.6/C.7, not the 4.MD.A.3 formula. (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g4comparefractionslessthan1|Exit ticket 2": {
+"ccss": [
+"4.NF.A.2"
+],
+"grade": "G5",
+"key": "G4_Compare_fractions_less_than_1|Exit ticket 2",
+"note": "3/10 vs 3/23: denominator 23 is outside the G4 set (2, 3, 4, 5, 6, 8, 10, 12, 100). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g4convertbetweenmetricandimperialunits|Exit ticket 1": {
+"ccss": [
+"6.RP.A.3.D"
+],
+"grade": "G6",
+"key": "g4-convert-between-metric-and-imperial-units|Exit ticket 1",
+"note": "Inches to cm crosses systems; 4.MD.A.1 is within one system.",
+"verdict": "off_grade"
+},
+"g4convertbetweenmetricandimperialunits|Exit ticket 2": {
+"ccss": [
+"5.NBT.B.7"
+],
+"grade": "G5",
+"key": "g4-convert-between-metric-and-imperial-units|Exit ticket 2",
+"note": "Cross-system conversion needs \u00d7 2.2 decimal multiplication.",
+"verdict": "off_grade"
+},
+"g4convertbetweenmetricandimperialunits|You Do 1": {
+"ccss": [
+"5.NBT.B.7"
+],
+"grade": "G5",
+"key": "G4_Convert_between_metric_and_imperial_units|You Do 1",
+"note": "Cross-system conversion needs \u00d7 2.5 decimal multiplication.",
+"verdict": "off_grade"
+},
+"g4convertbetweenmetricandimperialunits|You Do 4": {
+"ccss": [
+"5.NBT.B.7"
+],
+"grade": "G5",
+"key": "G4_Convert_between_metric_and_imperial_units|You Do 4",
+"note": "cm to inches needs \u00f7 2.5; cross-system not in 4.MD.A.1.",
+"verdict": "off_grade"
+},
+"g4cubiccentimetres|Exit ticket 2": {
+"ccss": [],
+"grade": "G5",
+"key": "G4_Cubic_centimetres|Exit ticket 2",
+"note": "Draw a solid of N unit cubes on dot paper: heavy drawing task, hard to mark for SPED/ELL; use the count items. (QC 15 Dec, round 2)",
+"verdict": "exclude"
+},
+"g4cubiccentimetres|You Do 7": {
+"ccss": [],
+"grade": "G5",
+"key": "G4_Cubic_centimetres|You Do 7",
+"note": "Draw a solid of N unit cubes on dot paper: heavy drawing task, hard to mark for SPED/ELL; use the count items. (QC 15 Dec, round 2)",
+"verdict": "exclude"
+},
+"g4decomposeafraction|You Do 5": {
+"ccss": [
+"4.NF.B.3.B"
+],
+"grade": "G4",
+"key": "G4_Decompose_a_fraction|You Do 5",
+"note": "Lesson codes print a doubled chip \"4.NF.B.3.b \u00b7 4.NF.B.3.B\": one code. (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g4decomposeafraction|You Do 6": {
+"ccss": [
+"4.NF.B.3.B"
+],
+"grade": "G4",
+"key": "G4_Decompose_a_fraction|You Do 6",
+"note": "Lesson codes print a doubled chip \"4.NF.B.3.b \u00b7 4.NF.B.3.B\": one code. (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g4equivalenttoanonunitfraction|Exit ticket 1": {
+"ccss": [
+"4.NF.A.1"
+],
+"grade": "G5",
+"key": "G4_Equivalent_to_a_non_unit_fraction|Exit ticket 1",
+"note": "4/9 = 20/45: denominator 45 is outside the G4 set. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g4estimatearea|Exit ticket 1": {
+"ccss": [
+"3.MD.C.6"
+],
+"grade": "G3",
+"key": "G4_Estimate_area|Exit ticket 1",
+"note": "Estimating area by counting squares, no formula.",
+"verdict": "too_easy"
+},
+"g4estimatearea|You Do 4": {
+"ccss": [
+"3.MD.C.6"
+],
+"grade": "G3",
+"key": "g4-estimate-area|You Do 4",
+"note": "Estimating area by counting squares, no formula.",
+"verdict": "too_easy"
+},
+"g4findmissingnumbers|Exit ticket 1": {
+"ccss": [
+"3.NBT.A.2"
+],
+"grade": "G3",
+"key": "G4_Find_missing_numbers|Exit ticket 1",
+"note": "3-digit addition compensation; chip 4.OA.A.3 is multistep words",
+"verdict": "too_easy"
+},
+"g4findmissingnumbers|Exit ticket 2": {
+"ccss": [
+"4.NBT.B.4"
+],
+"grade": "G4",
+"key": "g4-find-missing-numbers|Exit ticket 2",
+"note": "Subtraction compensation, not a word problem.",
+"verdict": "rechip"
+},
+"g4findmissingnumbers|You Do 3": {
+"ccss": [
+"2.NBT.B.5"
+],
+"grade": "G2",
+"key": "G4_Find_missing_numbers|You Do 3",
+"note": "2-digit subtraction compensation; chip 4.OA.A.3 is multistep words",
+"verdict": "too_easy"
+},
+"g4lengthsandanglesinshapes|Exit ticket 2": {
+"ccss": [
+"4.MD.A.3"
+],
+"grade": "G4",
+"key": "g4-lengths-and-angles-in-shapes|Exit ticket 2",
+"note": "Missing side lengths, no angles or classification.",
+"verdict": "rechip"
+},
+"g4lengthsandanglesinshapes|You Do 2": {
+"ccss": [
+"4.MD.A.3"
+],
+"grade": "G4",
+"key": "G4_Lengths_and_angles_in_shapes|You Do 2",
+"note": "Missing side lengths in rectilinear shapes.",
+"verdict": "rechip"
+},
+"g4multiplesof10100and1000|Exit ticket 1": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "G4_Multiples_of_10_100_and_1000|Exit ticket 1",
+"note": "13 \u00d7 300 is multiplication, not factors and multiples.",
+"verdict": "rechip"
+},
+"g4multiplesof10100and1000|Exit ticket 2": {
+"ccss": [
+"5.NBT.B.6"
+],
+"grade": "G5",
+"key": "g4-multiples-of-10-100-and-1000|Exit ticket 2",
+"note": "Dividing by 70 is a 2-digit divisor.",
+"verdict": "off_grade"
+},
+"g4multiplesof10100and1000|You Do 4": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "g4-multiples-of-10-100-and-1000|You Do 4",
+"note": "6,000 \u00d7 8 and 300 \u00d7 90 are multiplication, not factors.",
+"verdict": "rechip"
+},
+"g4multiplicativecomparisonwordproblems|You Do 1": {
+"ccss": [
+"4.OA.A.1"
+],
+"grade": "G4",
+"key": "G4_Multiplicative_comparison_word_problems|You Do 1",
+"note": "Bar model with no story: interpret a multiplicative comparison (4.OA.A.1), not a word problem (4.OA.A.2). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"g4multiplyanddividemultiplesof10usingbasicfactseg90x5030030|Exit ticket 2": {
+"ccss": [
+"5.NBT.B.6"
+],
+"grade": "G5",
+"key": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30|Exit ticket 2",
+"note": "2-digit divisor (70, 90); G4 is 1-digit divisors",
+"verdict": "off_grade"
+},
+"g4numbersto10000|Exit ticket 2": {
+"ccss": [
+"2.NBT.B.8"
+],
+"grade": "G2",
+"key": "G4_Numbers_to_10000|Exit ticket 2",
+"note": "3,256 \u2212 100, circle the place that changes: a 100 less task (G2 level), not 4.NBT.A.2. (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g4orderandcompareanydecimalswithupto3decimalplaces|You Do 2": {
+"ccss": [
+"4.NF.C.7"
+],
+"grade": "G4",
+"key": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places|You Do 2",
+"note": "Compares 0.5 and 0.4 (tenths only)",
+"verdict": "too_easy"
+},
+"g4orderfractionslessthan1|Exit ticket 2": {
+"ccss": [
+"4.NF.A.2"
+],
+"grade": "G5",
+"key": "G4_Order_fractions_less_than_1|Exit ticket 2",
+"note": "Orders with 5/24: denominator 24 is outside the G4 set. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g4readandinterprettables|Exit ticket 1": {
+"ccss": [
+"2.MD.D.10"
+],
+"grade": "G2",
+"key": "G4_Read_and_interpret_tables|Exit ticket 1",
+"note": "Simple 'how many more' from a table.",
+"verdict": "too_easy"
+},
+"g4readandinterprettables|Exit ticket 2": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "G4_Read_and_interpret_tables|Exit ticket 2",
+"note": "Read smallest value in a table; chip 4.OA.A.3 is multistep",
+"verdict": "too_easy"
+},
+"g4readandinterprettables|You Do 1": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "G4_Read_and_interpret_tables|You Do 1",
+"note": "Reading one value from a table.",
+"verdict": "too_easy"
+},
+"g4readandinterprettables|You Do 2": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "G4_Read_and_interpret_tables|You Do 2",
+"note": "Read largest value from table; 4.OA.A.3 is multistep word problems",
+"verdict": "too_easy"
+},
+"g4readandinterprettables|You Do 3": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "G4_Read_and_interpret_tables|You Do 3",
+"note": "Read table, one subtraction (30 \u2212 14).",
+"verdict": "too_easy"
+},
+"g4readandinterprettables|You Do 4": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "G4_Read_and_interpret_tables|You Do 4",
+"note": "Simple table read plus small add/subtract; not 4.OA.A.3 multistep",
+"verdict": "too_easy"
+},
+"g4readandinterprettables|You Do 5": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "g4-read-and-interpret-tables|You Do 5",
+"note": "Comparing values in a table.",
+"verdict": "too_easy"
+},
+"g4readandinterprettables|You Do 6": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "g4-read-and-interpret-tables|You Do 6",
+"note": "Simple table read plus small add/subtract; not 4.OA.A.3 multistep",
+"verdict": "too_easy"
+},
+"g4regularandirregularpolygons|You Do 6": {
+"ccss": [
+"4.MD.A.3"
+],
+"grade": "G4",
+"key": "G4_Regular_and_irregular_polygons|You Do 6",
+"note": "Main task is perimeter of regular octagon",
+"verdict": "rechip"
+},
+"g4solveproblemswithmultiplication|Exit ticket 1": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "G4_Solve_problems_with_multiplication|Exit ticket 1",
+"note": "2-digit x 2-digit calculation, not a multistep word problem",
+"verdict": "rechip"
+},
+"g4solveproblemswithmultiplication|You Do 1": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "G4_Solve_problems_with_multiplication|You Do 1",
+"note": "Compensation 21 \u00d7 99 is a calculation strategy, not a word problem.",
+"verdict": "rechip"
+},
+"g4solveproblemswithmultiplication|You Do 4": {
+"ccss": [
+"5.NBT.B.5"
+],
+"grade": "G5",
+"key": "g4-solve-problems-with-multiplication|You Do 4",
+"note": "31 \u00d7 999: 3-digit by 2-digit multiplication is G5.",
+"verdict": "off_grade"
+},
+"g4subtractfractions|Exit ticket 2": {
+"ccss": [
+"5.NF.A.1"
+],
+"grade": "G5",
+"key": "g4-subtract-fractions|Exit ticket 2",
+"note": "3/5 \u2212 1/10 uses unlike denominators, G5.",
+"verdict": "off_grade"
+},
+"g4subtractfractions|You Do 5": {
+"ccss": [
+"5.NF.A.1"
+],
+"grade": "G5",
+"key": "g4-subtract-fractions|You Do 5",
+"note": "5/7 \u2212 4/21 needs unlike denominators, G5.",
+"verdict": "off_grade"
+},
+"g4subtractfractions|You Do 7": {
+"ccss": [
+"5.NF.A.1"
+],
+"grade": "G5",
+"key": "G4_Subtract_fractions|You Do 7",
+"note": "Unlike denominators (7/9 \u2212 2/3, 3/4 \u2212 ? = 5/12): 5.NF.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g4subtractfractions|You Do 8": {
+"ccss": [
+"5.NF.A.1"
+],
+"grade": "G5",
+"key": "G4_Subtract_fractions|You Do 8",
+"note": "Unlike denominators (7/9 \u2212 2/3, 3/4 \u2212 ? = 5/12): 5.NF.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g4subtractfromamixednumberbreakingthewhole|You Do 8": {
+"ccss": [],
+"grade": "G4",
+"key": "G4_Subtract_from_a_mixed_number_breaking_the_whole|You Do 8",
+"note": "Answer frame \"It is not, because ___\" gives away that the statement is false. (QC 15 Dec, round 2)",
+"verdict": "exclude"
+},
+"g4subtracttwomixednumbers|You Do 8": {
+"ccss": [
+"5.NF.A.1"
+],
+"grade": "G5",
+"key": "G4_Subtract_two_mixed_numbers|You Do 8",
+"note": "Includes mixed numbers with unlike denominators (1/2 and 1/4): 5.NF.A.1. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g4twowaytables|Exit ticket 1": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "G4_Two_way_tables|Exit ticket 1",
+"note": "Reading one cell of a two-way table.",
+"verdict": "too_easy"
+},
+"g4twowaytables|Exit ticket 2": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "G4_Two_way_tables|Exit ticket 2",
+"note": "Complete a two-way table by add/subtract; not multistep 4.OA.A.3",
+"verdict": "too_easy"
+},
+"g4twowaytables|You Do 1": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "G4_Two_way_tables|You Do 1",
+"note": "Reading one cell of a two-way table.",
+"verdict": "too_easy"
+},
+"g4twowaytables|You Do 2": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "G4_Two_way_tables|You Do 2",
+"note": "Total from a two-way table; simple addition, not 4.OA.A.3",
+"verdict": "too_easy"
+},
+"g4twowaytables|You Do 4": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "G4_Two_way_tables|You Do 4",
+"note": "Simple table read plus small add/subtract; not 4.OA.A.3 multistep",
+"verdict": "too_easy"
+},
+"g4twowaytables|You Do 6": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "g4-two-way-tables|You Do 6",
+"note": "'How many more' from a table; chip 4.OA.A.3 is multistep",
+"verdict": "too_easy"
+},
+"g4understandandusedegrees|Exit ticket 1": {
+"ccss": [
+"4.G.A.1"
+],
+"grade": "G4",
+"key": "g4-understand-and-use-degrees|Exit ticket 1",
+"note": "Naming acute/obtuse/right, not angle measure.",
+"verdict": "rechip"
+},
+"g4understandandusedegrees|You Do 2": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "g4-understand-and-use-degrees|You Do 2",
+"note": "Turn as fraction of 360\u00b0, no protractor measuring.",
+"verdict": "rechip"
+},
+"g4understandandusedegrees|You Do 5": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "g4-understand-and-use-degrees|You Do 5",
+"note": "Angle as fraction of turn; no protractor measuring",
+"verdict": "rechip"
+},
+"g51stepfunctionmachines|Exit ticket 2": {
+"ccss": [
+"2.OA.A.1"
+],
+"grade": "G2",
+"key": "G5_1_step_function_machines|Exit ticket 2",
+"note": "Inverse of +8 is a G2 missing-addend task.",
+"verdict": "too_easy"
+},
+"g51stepfunctionmachines|You Do 4": {
+"ccss": [
+"1.OA.D.8"
+],
+"grade": "G1",
+"key": "g5-1-step-function-machines|You Do 4",
+"note": "One-step inverse with small numbers; not writing expressions",
+"verdict": "too_easy"
+},
+"g5addandsubtractintegers|Exit ticket 2": {
+"ccss": [
+"4.NBT.B.4"
+],
+"grade": "G4",
+"key": "g5-add-and-subtract-integers|Exit ticket 2",
+"note": "Multi-digit whole-number subtraction is G4; chip itself is G4.",
+"verdict": "off_grade"
+},
+"g5addormultiply|Exit ticket 1": {
+"ccss": [
+"4.OA.A.2"
+],
+"grade": "G4",
+"key": "g5-add-or-multiply|Exit ticket 1",
+"note": "Additive vs multiplicative comparison of 3 and 9, not scaling",
+"verdict": "too_easy"
+},
+"g5addormultiply|Exit ticket 2": {
+"ccss": [
+"4.OA.C.5"
+],
+"grade": "G4",
+"key": "G5_Add_or_multiply|Exit ticket 2",
+"note": "Extend a sequence additively vs multiplicatively; not scaling",
+"verdict": "too_easy"
+},
+"g5addormultiply|You Do 1": {
+"ccss": [
+"1.NBT.C.5"
+],
+"grade": "G1",
+"key": "g5-add-or-multiply|You Do 1",
+"note": "Adding 10 to 5; no scaling or fraction.",
+"verdict": "too_easy"
+},
+"g5addormultiply|You Do 2": {
+"ccss": [
+"4.OA.A.1"
+],
+"grade": "G4",
+"key": "G5_Add_or_multiply|You Do 2",
+"note": "5 x 3 = 15 times-as-many, no fraction scaling.",
+"verdict": "too_easy"
+},
+"g5addormultiply|You Do 3": {
+"ccss": [
+"4.OA.A.1"
+],
+"grade": "G4",
+"key": "G5_Add_or_multiply|You Do 3",
+"note": "Bar model \"B is __ times the size of A\" (12 and 3): multiplicative comparison, 4.OA.A.1 (was unclear). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g5areaandperimeter|Exit ticket 1": {
+"ccss": [
+"4.MD.A.3"
+],
+"grade": "G4",
+"key": "g5-area-and-perimeter|Exit ticket 1",
+"note": "Rectangle area/perimeter is G3-G4.",
+"verdict": "off_grade"
+},
+"g5areaandperimeter|Exit ticket 2": {
+"ccss": [
+"4.MD.A.3"
+],
+"grade": "G4",
+"key": "g5-area-and-perimeter|Exit ticket 2",
+"note": "Rectilinear area and perimeter with G3/G4 chips on a G5 test",
+"verdict": "too_easy"
+},
+"g5calculateangles|You Do 1": {
+"ccss": [
+"4.MD.C.7"
+],
+"grade": "G4",
+"key": "g5-calculate-angles|You Do 1",
+"note": "Missing angle by subtraction is G4.",
+"verdict": "off_grade"
+},
+"g5classifytwodimensionalfiguresinahierarchy|You Do 1": {
+"ccss": [],
+"grade": "G5",
+"key": "G5_Classify_two_dimensional_figures_in_a_hierarchy|You Do 1",
+"note": "The rhombus is drawn with about 101/79 degree angles and looks like a turned square, so square/rectangle answers are defensible. (QC 15 Dec, round 2)",
+"verdict": "exclude"
+},
+"g5classifytwodimensionalfiguresinahierarchy|You Do 3": {
+"ccss": [
+"4.G.A.2"
+],
+"grade": "G4",
+"key": "G5_Classify_two_dimensional_figures_in_a_hierarchy|You Do 3",
+"note": "Counting right angles in a rectangle; no hierarchy reasoning",
+"verdict": "too_easy"
+},
+"g5compareandorderanyintegers|Exit ticket 1": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "G5_Compare_and_order_any_integers|Exit ticket 1",
+"note": "Compares 3,218,000 and 3,281,000: whole numbers only (no negatives), multi-digit comparison is 4.NBT.A.2 (was unclear). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g5compareandorderanyintegers|You Do 4": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "g5-compare-and-order-any-integers|You Do 4",
+"note": "Ordering whole numbers is G4.",
+"verdict": "too_easy"
+},
+"g5compareandorderanyintegers|You Do 5": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "G5_Compare_and_order_any_integers|You Do 5",
+"note": "Comparing whole numbers is G4 place value.",
+"verdict": "too_easy"
+},
+"g5compareandorderdenominator|Exit ticket 2": {
+"ccss": [
+"4.NF.A.2"
+],
+"grade": "G4",
+"key": "g5-compare-and-order-denominator|Exit ticket 2",
+"note": "Same-denominator comparison; G4 chip on G5 test",
+"verdict": "off_grade"
+},
+"g5compareandorderdenominator|You Do 6": {
+"ccss": [
+"4.NF.A.2"
+],
+"grade": "G4",
+"key": "g5-compare-and-order-denominator|You Do 6",
+"note": "Ordering thirds/ninths is G4; chip is G4 on a G5 test.",
+"verdict": "off_grade"
+},
+"g5consolidationofarithmetic|You Do 11": {
+"ccss": [
+"5.NBT.B.5"
+],
+"grade": "G5",
+"key": "G5_Consolidation_of_arithmetic|You Do 11",
+"note": "Multi-step multiply/subtract; no grouping symbols.",
+"verdict": "rechip"
+},
+"g5convertcustomaryunitsoflengthinchesfeetyardsmiles|You Do 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "g5-convert-customary-units-of-length-inches-feet-yards-miles|You Do 1",
+"note": "Single feet-to-inches conversion is G4.",
+"verdict": "too_easy"
+},
+"g5convertcustomaryunitsoflength|You Do 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G5_Convert_customary_units_of_length|You Do 1",
+"note": "One-step larger-to-smaller whole-number conversion (2 ft = 24 in, 1 yd = 36 in): 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g5convertcustomaryunitsoflength|You Do 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G5_Convert_customary_units_of_length|You Do 2",
+"note": "Single yards-to-feet whole-number conversion is G4.",
+"verdict": "too_easy"
+},
+"g5convertcustomaryunitsoflength|You Do 3": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G5_Convert_customary_units_of_length|You Do 3",
+"note": "One-step larger-to-smaller whole-number conversion (2 ft = 24 in, 1 yd = 36 in): 4.MD.A.1. (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g5convertmetricmeasures|Exit ticket 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G5_Convert_metric_measures|Exit ticket 1",
+"note": "km to m, m to cm whole-number conversions are G4.",
+"verdict": "too_easy"
+},
+"g5convertmetricmeasures|You Do 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G5_Convert_metric_measures|You Do 2",
+"note": "kg to g, L to mL whole-number conversions are G4.",
+"verdict": "too_easy"
+},
+"g5decimalandfractionequivalents|Exit ticket 1": {
+"ccss": [
+"4.NF.C.6"
+],
+"grade": "G4",
+"key": "g5-decimal-and-fraction-equivalents|Exit ticket 1",
+"note": "17/20 = 85/100 = 0.85 via equivalence; not fraction as division.",
+"verdict": "too_easy"
+},
+"g5decimalandfractionequivalents|You Do 1": {
+"ccss": [
+"4.NF.C.6"
+],
+"grade": "G4",
+"key": "G5_Decimal_and_fraction_equivalents|You Do 1",
+"note": "Hundredths as fraction and decimal is G4.",
+"verdict": "too_easy"
+},
+"g5decimalandfractionequivalents|You Do 3": {
+"ccss": [
+"4.NF.C.6"
+],
+"grade": "G4",
+"key": "G5_Decimal_and_fraction_equivalents|You Do 3",
+"note": "Tenths/hundredths decimals as fractions; not fractions as division",
+"verdict": "too_easy"
+},
+"g5divideafractionbyaninteger|Exit ticket 1": {
+"ccss": [
+"6.NS.A.1"
+],
+"grade": "G6",
+"key": "G5_Divide_a_fraction_by_an_integer|Exit ticket 1",
+"note": "Non-unit fraction \u00f7 whole number (6/11 \u00f7 3, 8/9 \u00f7 2): 5.NF.B.7.a is a unit fraction \u00f7 a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5divideafractionbyaninteger|You Do 1": {
+"ccss": [
+"6.NS.A.1"
+],
+"grade": "G6",
+"key": "G5_Divide_a_fraction_by_an_integer|You Do 1",
+"note": "Non-unit fraction \u00f7 whole number (6/11 \u00f7 3, 8/9 \u00f7 2): 5.NF.B.7.a is a unit fraction \u00f7 a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5divideafractionbyaninteger|You Do 2": {
+"ccss": [
+"6.NS.A.1"
+],
+"grade": "G6",
+"key": "G5_Divide_a_fraction_by_an_integer|You Do 2",
+"note": "Non-unit fraction \u00f7 whole number (6/11 \u00f7 3, 8/9 \u00f7 2): 5.NF.B.7.a is a unit fraction \u00f7 a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5divideafractionbyaninteger|You Do 3": {
+"ccss": [
+"6.NS.A.1"
+],
+"grade": "G6",
+"key": "G5_Divide_a_fraction_by_an_integer|You Do 3",
+"note": "Non-unit fraction \u00f7 whole number (6/11 \u00f7 3, 8/9 \u00f7 2): 5.NF.B.7.a is a unit fraction \u00f7 a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5divideafractionbyaninteger|You Do 5": {
+"ccss": [
+"6.NS.A.1"
+],
+"grade": "G6",
+"key": "G5_Divide_a_fraction_by_an_integer|You Do 5",
+"note": "Non-unit fraction \u00f7 whole number (6/11 \u00f7 3, 8/9 \u00f7 2): 5.NF.B.7.a is a unit fraction \u00f7 a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5divideafractionbyaninteger|You Do 6": {
+"ccss": [
+"6.NS.A.1"
+],
+"grade": "G6",
+"key": "G5_Divide_a_fraction_by_an_integer|You Do 6",
+"note": "Non-unit fraction \u00f7 whole number (6/11 \u00f7 3, 8/9 \u00f7 2): 5.NF.B.7.a is a unit fraction \u00f7 a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5divideafractionbyaninteger|You Do 7": {
+"ccss": [
+"6.NS.A.1"
+],
+"grade": "G6",
+"key": "G5_Divide_a_fraction_by_an_integer|You Do 7",
+"note": "Non-unit fraction \u00f7 whole number (6/11 \u00f7 3, 8/9 \u00f7 2): 5.NF.B.7.a is a unit fraction \u00f7 a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5divideafractionbyaninteger|You Do 8": {
+"ccss": [
+"6.NS.A.1"
+],
+"grade": "G6",
+"key": "G5_Divide_a_fraction_by_an_integer|You Do 8",
+"note": "Non-unit fraction \u00f7 whole number (6/11 \u00f7 3, 8/9 \u00f7 2): 5.NF.B.7.a is a unit fraction \u00f7 a whole number (was unclear; answers are right). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5divideanyfractionbyaninteger|You Do 2": {
+"ccss": [
+"6.NS.A.1"
+],
+"grade": "G6",
+"key": "G5_Divide_any_fraction_by_an_integer|You Do 2",
+"note": "Non-unit fraction \u00f7 whole (3/20); G5 is unit fractions only.",
+"verdict": "off_grade"
+},
+"g5divideanyfractionbyaninteger|You Do 4": {
+"ccss": [
+"6.NS.A.1"
+],
+"grade": "G6",
+"key": "g5-divide-any-fraction-by-an-integer|You Do 4",
+"note": "Non-unit fraction \u00f7 whole; 5.NF.B.7 is unit fractions only",
+"verdict": "off_grade"
+},
+"g5dualbarcharts|Exit ticket 1": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "G5_Dual_bar_charts|Exit ticket 1",
+"note": "Reading one bar value is G3; chip is G3.",
+"verdict": "off_grade"
+},
+"g5dualbarcharts|Exit ticket 2": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "G5_Dual_bar_charts|Exit ticket 2",
+"note": "Bar chart difference with G3 chip on a G5-only test",
+"verdict": "too_easy"
+},
+"g5dualbarcharts|You Do 1": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "G5_Dual_bar_charts|You Do 1",
+"note": "Bar-chart reading; G3 chip on G5 test",
+"verdict": "off_grade"
+},
+"g5dualbarcharts|You Do 2": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "G5_Dual_bar_charts|You Do 2",
+"note": "Reading one bar value is G3; chip is G3.",
+"verdict": "off_grade"
+},
+"g5dualbarcharts|You Do 3": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "G5_Dual_bar_charts|You Do 3",
+"note": "Reading the tallest bar is G3; chip is G3.",
+"verdict": "off_grade"
+},
+"g5dualbarcharts|You Do 4": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "G5_Dual_bar_charts|You Do 4",
+"note": "Bar-chart reading; G3 chip on G5 test",
+"verdict": "off_grade"
+},
+"g5dualbarcharts|You Do 5": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "g5-dual-bar-charts|You Do 5",
+"note": "Reading a difference from a bar chart is G3; chip is G3.",
+"verdict": "off_grade"
+},
+"g5dualbarcharts|You Do 6": {
+"ccss": [
+"3.MD.B.3"
+],
+"grade": "G3",
+"key": "g5-dual-bar-charts|You Do 6",
+"note": "Bar-chart reading; G3 chip on G5 test",
+"verdict": "off_grade"
+},
+"g5endofyearinvestigationprojects|Exit ticket 1": {
+"ccss": [
+"5.MD.C.5.B"
+],
+"grade": "G5",
+"key": "G5_Endofyear_investigation_projects|Exit ticket 1",
+"note": "Volume l x w x h.",
+"verdict": "rechip"
+},
+"g5endofyearinvestigationprojects|Exit ticket 2": {
+"ccss": [
+"4.NF.A.1"
+],
+"grade": "G4",
+"key": "G5_Endofyear_investigation_projects|Exit ticket 2",
+"note": "Fraction of a group simplified (6/30 = 1/5); not line plots.",
+"verdict": "too_easy"
+},
+"g5endofyearinvestigationprojects|You Do 1": {
+"ccss": [
+"4.MD.A.3"
+],
+"grade": "G4",
+"key": "G5_Endofyear_investigation_projects|You Do 1",
+"note": "Whole-number rectangle area/perimeter; chips (line plot, decimals) wrong",
+"verdict": "too_easy"
+},
+"g5endofyearinvestigationprojects|You Do 2": {
+"ccss": [
+"4.MD.A.3"
+],
+"grade": "G4",
+"key": "G5_Endofyear_investigation_projects|You Do 2",
+"note": "Whole-number rectangle area/perimeter; chips (line plot, decimals) wrong",
+"verdict": "too_easy"
+},
+"g5endofyearinvestigationprojects|You Do 4": {
+"ccss": [
+"3.OA.A.3"
+],
+"grade": "G3",
+"key": "g5-end-of-year-investigation-projects|You Do 4",
+"note": "24 / 3 division fact; chips 5.MD.B.2, 5.NBT.B.7 unrelated",
+"verdict": "too_easy"
+},
+"g5equivalentfractionsandsimplifying|Exit ticket 1": {
+"ccss": [
+"4.NF.A.1"
+],
+"grade": "G4",
+"key": "g5-equivalent-fractions-and-simplifying|Exit ticket 1",
+"note": "G4 equivalence chip on G5 test",
+"verdict": "off_grade"
+},
+"g5equivalentfractionsandsimplifying|Exit ticket 2": {
+"ccss": [
+"4.NF.A.1"
+],
+"grade": "G4",
+"key": "g5-equivalent-fractions-and-simplifying|Exit ticket 2",
+"note": "Simplifying/equivalence is G4; chip is G4 on a G5 test.",
+"verdict": "off_grade"
+},
+"g5equivalentfractionsonanumberline|Exit ticket 1": {
+"ccss": [
+"3.NF.A.3.A"
+],
+"grade": "G3",
+"key": "g5-equivalent-fractions-on-a-number-line|Exit ticket 1",
+"note": "4/6 = 2/3 on a number line on a G5 test",
+"verdict": "too_easy"
+},
+"g5equivalentfractionsonanumberline|Exit ticket 2": {
+"ccss": [
+"4.NF.A.1"
+],
+"grade": "G4",
+"key": "g5-equivalent-fractions-on-a-number-line|Exit ticket 2",
+"note": "Simplifying 6/10 is a G4 skill; chip itself is G4.",
+"verdict": "off_grade"
+},
+"g5fractionlineplots|Exit ticket 1": {
+"ccss": [
+"4.MD.B.4"
+],
+"grade": "G4",
+"key": "G5_Fraction_line_plots|Exit ticket 1",
+"note": "Only counts Xs on a line plot; no fraction operations",
+"verdict": "too_easy"
+},
+"g5fractionlineplots|You Do 1": {
+"ccss": [
+"2.MD.D.9"
+],
+"grade": "G2",
+"key": "g5-fraction-line-plots|You Do 1",
+"note": "Counting X's at a whole-inch value; no fraction work.",
+"verdict": "too_easy"
+},
+"g5fractionlineplots|You Do 2": {
+"ccss": [
+"2.MD.D.9"
+],
+"grade": "G2",
+"key": "g5-fraction-line-plots|You Do 2",
+"note": "Counting all X's on a line plot; no fraction work.",
+"verdict": "too_easy"
+},
+"g5fractionlineplots|You Do 4": {
+"ccss": [
+"4.MD.B.4"
+],
+"grade": "G4",
+"key": "g5-fraction-line-plots|You Do 4",
+"note": "Line-plot difference with like denominators (quarters) is G4",
+"verdict": "too_easy"
+},
+"g5fractionofanamount|You Do 1": {
+"ccss": [
+"4.NF.B.4"
+],
+"grade": "G4",
+"key": "g5-fraction-of-an-amount|You Do 1",
+"note": "Unit fraction of whole number is just 28 / 4",
+"verdict": "too_easy"
+},
+"g5generatetwosequencesusingtwodifferentrules|You Do 1": {
+"ccss": [
+"4.OA.C.5"
+],
+"grade": "G4",
+"key": "g5-generate-two-sequences-using-two-different-rules|You Do 1",
+"note": "One add-5 sequence only; no second rule or relationship.",
+"verdict": "too_easy"
+},
+"g5generatetwosequences|You Do 1": {
+"ccss": [
+"4.OA.C.5"
+],
+"grade": "G4",
+"key": "G5_Generate_two_sequences|You Do 1",
+"note": "One add-5 sequence only; no second rule or relationship.",
+"verdict": "too_easy"
+},
+"g5measureandclassifyangles|Exit ticket 2": {
+"ccss": [
+"4.MD.C.6"
+],
+"grade": "G4",
+"key": "G5_Measure_and_classify_angles|Exit ticket 2",
+"note": "Protractor measuring with G4 chips on a G5-only test",
+"verdict": "too_easy"
+},
+"g5measureandclassifyangles|You Do 2": {
+"ccss": [
+"4.MD.C.6"
+],
+"grade": "G4",
+"key": "G5_Measure_and_classify_angles|You Do 2",
+"note": "Measuring angles with protractor is G4; chip is G4.",
+"verdict": "off_grade"
+},
+"g5measureandclassifyangles|You Do 4": {
+"ccss": [
+"4.MD.C.6"
+],
+"grade": "G4",
+"key": "g5-measure-and-classify-angles|You Do 4",
+"note": "Protractor measuring; G4 chip on G5 test",
+"verdict": "off_grade"
+},
+"g5mentalcalculationsandestimation|Exit ticket 1": {
+"ccss": [
+"2.NBT.B.5"
+],
+"grade": "G2",
+"key": "G5_Mental_calculations_and_estimation|Exit ticket 1",
+"note": "57 + 35 mental addition is G2.",
+"verdict": "too_easy"
+},
+"g5mentalcalculationsandestimation|Exit ticket 2": {
+"ccss": [
+"3.NBT.A.1"
+],
+"grade": "G3",
+"key": "G5_Mental_calculations_and_estimation|Exit ticket 2",
+"note": "Rounding 3-digit numbers to estimate; chip 5.OA.A.2 wrong",
+"verdict": "too_easy"
+},
+"g5mentalcalculationsandestimation|You Do 1": {
+"ccss": [
+"2.NBT.B.5"
+],
+"grade": "G2",
+"key": "G5_Mental_calculations_and_estimation|You Do 1",
+"note": "Partitioning to add 2-digit numbers is G2.",
+"verdict": "too_easy"
+},
+"g5mentalcalculationsandestimation|You Do 2": {
+"ccss": [
+"2.NBT.B.5"
+],
+"grade": "G2",
+"key": "G5_Mental_calculations_and_estimation|You Do 2",
+"note": "2-digit addition by compensation; chip 5.OA.A.2 wrong",
+"verdict": "too_easy"
+},
+"g5mentalcalculationsandestimation|You Do 4": {
+"ccss": [
+"5.NBT.B.7"
+],
+"grade": "G5",
+"key": "g5-mental-calculations-and-estimation|You Do 4",
+"note": "Subtracting decimals (money); not writing expressions.",
+"verdict": "rechip"
+},
+"g5metricmeasures|Exit ticket 1": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G5_Metric_measures|Exit ticket 1",
+"note": "Choosing a unit (mL); 5.MD.A.1 is converting units",
+"verdict": "too_easy"
+},
+"g5metricmeasures|You Do 1": {
+"ccss": [
+"2.MD.A.1"
+],
+"grade": "G2",
+"key": "G5_Metric_measures|You Do 1",
+"note": "Identifying units of length; no conversion.",
+"verdict": "too_easy"
+},
+"g5metricmeasures|You Do 2": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G5_Metric_measures|You Do 2",
+"note": "Estimating/choosing unit; 5.MD.A.1 is conversion",
+"verdict": "too_easy"
+},
+"g5metricmeasures|You Do 4": {
+"ccss": [
+"4.MD.A.1"
+],
+"grade": "G4",
+"key": "G5_Metric_measures|You Do 4",
+"note": "Estimating/choosing unit; 5.MD.A.1 is conversion",
+"verdict": "too_easy"
+},
+"g5milesandkilometres|Exit ticket 1": {
+"ccss": [
+"6.RP.A.3.D"
+],
+"grade": "G6",
+"key": "G5_Miles_and_kilometres|Exit ticket 1",
+"note": "Miles-km conversion by rate; 5.MD.A.1 is within one system",
+"verdict": "off_grade"
+},
+"g5milesandkilometres|Exit ticket 2": {
+"ccss": [
+"6.RP.A.3.D"
+],
+"grade": "G6",
+"key": "G5_Miles_and_kilometres|Exit ticket 2",
+"note": "Cross-system conversion by given ratio; 5.MD.A.1 is within one system.",
+"verdict": "off_grade"
+},
+"g5milesandkilometres|You Do 1": {
+"ccss": [
+"6.RP.A.3.D"
+],
+"grade": "G6",
+"key": "G5_Miles_and_kilometres|You Do 1",
+"note": "Miles-km is between systems; 5.MD.A.1 is within one system",
+"verdict": "off_grade"
+},
+"g5milesandkilometres|You Do 2": {
+"ccss": [
+"6.RP.A.3.D"
+],
+"grade": "G6",
+"key": "G5_Miles_and_kilometres|You Do 2",
+"note": "Miles-km is between systems; 5.MD.A.1 is within one system",
+"verdict": "off_grade"
+},
+"g5milesandkilometres|You Do 3": {
+"ccss": [
+"6.RP.A.3.D"
+],
+"grade": "G6",
+"key": "G5_Miles_and_kilometres|You Do 3",
+"note": "Miles and km convert between systems (ratio reasoning, 6.RP.A.3.d); 5.MD.A.1 is within one system. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5milesandkilometres|You Do 4": {
+"ccss": [
+"6.RP.A.3.D"
+],
+"grade": "G6",
+"key": "G5_Miles_and_kilometres|You Do 4",
+"note": "Miles and km convert between systems (ratio reasoning, 6.RP.A.3.d); 5.MD.A.1 is within one system. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5milesandkilometres|You Do 5": {
+"ccss": [
+"6.RP.A.3.D"
+],
+"grade": "G6",
+"key": "G5_Miles_and_kilometres|You Do 5",
+"note": "Miles and km convert between systems (ratio reasoning, 6.RP.A.3.d); 5.MD.A.1 is within one system. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5milesandkilometres|You Do 6": {
+"ccss": [
+"6.RP.A.3.D"
+],
+"grade": "G6",
+"key": "G5_Miles_and_kilometres|You Do 6",
+"note": "Miles to km crosses systems; 5.MD.A.1 is within one system.",
+"verdict": "off_grade"
+},
+"g5milesandkilometres|You Do 7": {
+"ccss": [
+"6.RP.A.3.D"
+],
+"grade": "G6",
+"key": "G5_Miles_and_kilometres|You Do 7",
+"note": "Miles and km convert between systems (ratio reasoning, 6.RP.A.3.d); 5.MD.A.1 is within one system. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5milesandkilometres|You Do 8": {
+"ccss": [
+"6.RP.A.3.D"
+],
+"grade": "G6",
+"key": "G5_Miles_and_kilometres|You Do 8",
+"note": "Miles and km convert between systems (ratio reasoning, 6.RP.A.3.d); 5.MD.A.1 is within one system. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5mixedquestionswithfractions|Exit ticket 1": {
+"ccss": [
+"5.NF.A.2"
+],
+"grade": "G5",
+"key": "G5_Mixed_questions_with_fractions|Exit ticket 1",
+"note": "Adding mixed numbers for perimeter.",
+"verdict": "rechip"
+},
+"g5mixedquestionswithfractions|You Do 2": {
+"ccss": [
+"6.NS.A.1"
+],
+"grade": "G6",
+"key": "G5_Mixed_questions_with_fractions|You Do 2",
+"note": "3/4 \u00f7 3 = 1/4: non-unit fraction \u00f7 whole number; 5.NF.B.7.a is unit fractions (was unclear; answer is right). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5multiplyfractionsbyintegers|Exit ticket 1": {
+"ccss": [
+"4.NF.B.4"
+],
+"grade": "G4",
+"key": "G5_Multiply_fractions_by_integers|Exit ticket 1",
+"note": "Whole number \u00d7 fraction (12/7) is G4.",
+"verdict": "too_easy"
+},
+"g5multiplyfractionsbyintegers|Exit ticket 2": {
+"ccss": [
+"4.NF.B.4"
+],
+"grade": "G4",
+"key": "G5_Multiply_fractions_by_integers|Exit ticket 2",
+"note": "Fraction \u00d7 whole number product is G4.",
+"verdict": "too_easy"
+},
+"g5multiplyfractionsbyintegers|You Do 1": {
+"ccss": [
+"4.NF.B.4"
+],
+"grade": "G4",
+"key": "g5-multiply-fractions-by-integers|You Do 1",
+"note": "Whole number times a fraction (6/7) is G4; 5.NF.B.4 is fraction x fraction",
+"verdict": "too_easy"
+},
+"g5multiplyfractionsbyintegers|You Do 3": {
+"ccss": [
+"4.NF.B.4"
+],
+"grade": "G4",
+"key": "g5-multiply-fractions-by-integers|You Do 3",
+"note": "Whole number \u00d7 fraction (8/9) is G4.",
+"verdict": "too_easy"
+},
+"g5multistepproblems|You Do 6": {
+"ccss": [
+"4.NF.B.3.C"
+],
+"grade": "G4",
+"key": "g5-multi-step-problems|You Do 6",
+"note": "Subtracting like denominators is G4.",
+"verdict": "too_easy"
+},
+"g5multistepproblems|You Do 8": {
+"ccss": [
+"4.NF.B.3.C"
+],
+"grade": "G4",
+"key": "g5-multi-step-problems|You Do 8",
+"note": "Like denominators (quarters); 5.NF.A.2 needs unlike denominators",
+"verdict": "too_easy"
+},
+"g5numberlineto10000000|Exit ticket 1": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "G5_Number_line_to_10000000|Exit ticket 1",
+"note": "Whole-number number line work (midpoint, intervals): 4.NBT.A.2, not 5.NBT.A.1 (x10 place relationships). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g5numberlineto10000000|Exit ticket 2": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "G5_Number_line_to_10000000|Exit ticket 2",
+"note": "Whole-number number line work (midpoint, intervals): 4.NBT.A.2, not 5.NBT.A.1 (x10 place relationships). (QC 15 Dec, round 2)",
+"verdict": "too_easy"
+},
+"g5numberlineto10000000|You Do 1": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "G5_Number_line_to_10000000|You Do 1",
+"note": "Whole-number place value (millions); 5.NBT.A.1 is x10 relations/decimals",
+"verdict": "too_easy"
+},
+"g5numberlineto10000000|You Do 2": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "g5-number-line-to-10000000|You Do 2",
+"note": "Whole-number read/value within 1,000,000 is G4",
+"verdict": "too_easy"
+},
+"g5numbersto10000000|Exit ticket 1": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "g5-numbers-to-10000000|Exit ticket 1",
+"note": "Whole-number place value (millions); 5.NBT.A.1 is x10 relations/decimals",
+"verdict": "too_easy"
+},
+"g5numbersto10000000|Exit ticket 2": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "g5-numbers-to-10000000|Exit ticket 2",
+"note": "Digit value in whole numbers is G4.",
+"verdict": "too_easy"
+},
+"g5numbersto10000000|You Do 1": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "g5-numbers-to-10000000|You Do 1",
+"note": "Reading a whole number is G4 place value.",
+"verdict": "too_easy"
+},
+"g5numbersto10000000|You Do 5": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "G5_Numbers_to_10000000|You Do 5",
+"note": "Writing whole numbers with commas is G4 place value.",
+"verdict": "too_easy"
+},
+"g5numbersto1000000|Exit ticket 1": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "G5_Numbers_to_1000000|Exit ticket 1",
+"note": "Whole-number read/value within 1,000,000 is G4",
+"verdict": "too_easy"
+},
+"g5numbersto1000000|Exit ticket 2": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "G5_Numbers_to_1000000|Exit ticket 2",
+"note": "Whole-number partitioning is G4.",
+"verdict": "too_easy"
+},
+"g5numbersto1000000|You Do 1": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "G5_Numbers_to_1000000|You Do 1",
+"note": "Whole-number read/value within 1,000,000 is G4",
+"verdict": "too_easy"
+},
+"g5numbersto1000000|You Do 4": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "G5_Numbers_to_1000000|You Do 4",
+"note": "Digit value in 591,036 is G4.",
+"verdict": "too_easy"
+},
+"g5numbersto1000000|You Do 5": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "G5_Numbers_to_1000000|You Do 5",
+"note": "Expanded form of a 6-digit whole number is G4.",
+"verdict": "too_easy"
+},
+"g5numbersto1000000|You Do 6": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "g5-numbers-to-1000000|You Do 6",
+"note": "Digit value in 6-digit whole numbers is G4.",
+"verdict": "too_easy"
+},
+"g5numbersto1000000|You Do 8": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "G5_Numbers_to_1000000|You Do 8",
+"note": "Whole-number read/value within 1,000,000 is G4",
+"verdict": "too_easy"
+},
+"g5primesto100|Exit ticket 2": {
+"ccss": [
+"4.OA.B.4"
+],
+"grade": "G4",
+"key": "g5-primes-to-100|Exit ticket 2",
+"note": "Primes/factors are G4; factor trees beyond K-5 CCSS.",
+"verdict": "off_grade"
+},
+"g5primesto100|You Do 3": {
+"ccss": [
+"4.OA.B.4"
+],
+"grade": "G4",
+"key": "g5-primes-to-100|You Do 3",
+"note": "Prime check with G4 chip on a G5-only test",
+"verdict": "too_easy"
+},
+"g5problemsolvingacrossstrands|You Do 3": {
+"ccss": [
+"6.SP.B.5"
+],
+"grade": "G6",
+"key": "g5-problem-solving-across-strands|You Do 3",
+"note": "The mean is a G6 statistic.",
+"verdict": "off_grade"
+},
+"g5readandwritenumbersto10000000|Exit ticket 2": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "G5_Read_and_write_numbers_to_10000000|Exit ticket 2",
+"note": "Writing whole numbers in words is G4 skill.",
+"verdict": "too_easy"
+},
+"g5readandwritenumbersto10000000|You Do 5": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "G5_Read_and_write_numbers_to_10000000|You Do 5",
+"note": "Whole-number place value (millions); 5.NBT.A.1 is x10 relations/decimals",
+"verdict": "too_easy"
+},
+"g5readandwritenumbersto10000000|You Do 6": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "G5_Read_and_write_numbers_to_10000000|You Do 6",
+"note": "Matching number name to numeral is G4 skill.",
+"verdict": "too_easy"
+},
+"g5readandwritenumbersto10000000|You Do 7": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "g5-read-and-write-numbers-to-10000000|You Do 7",
+"note": "Comparing whole numbers is G4 place value.",
+"verdict": "too_easy"
+},
+"g5readandwritenumbersto10000000|You Do 8": {
+"ccss": [
+"4.NBT.A.2"
+],
+"grade": "G4",
+"key": "g5-read-and-write-numbers-to-10000000|You Do 8",
+"note": "Writing whole numbers in words is G4 skill.",
+"verdict": "too_easy"
+},
+"g5readwritedecimalsthousandths|You Do 1": {
+"ccss": [
+"4.NF.C.6"
+],
+"grade": "G4",
+"key": "G5_Read_write_decimals_thousandths|You Do 1",
+"note": "Word form of a tenth; no thousandths",
+"verdict": "too_easy"
+},
+"g5reasonfromknownfacts|Exit ticket 1": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "G5_Reason_from_known_facts|Exit ticket 1",
+"note": "Scaling 8 \u00d7 9 by 10 is G3/G4 place-value reasoning.",
+"verdict": "too_easy"
+},
+"g5reasonfromknownfacts|Exit ticket 2": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "G5_Reason_from_known_facts|Exit ticket 2",
+"note": "2-digit x 1-digit (85 x 6) is G4 multiplication",
+"verdict": "too_easy"
+},
+"g5reasonfromknownfacts|You Do 2": {
+"ccss": [
+"3.NBT.A.3"
+],
+"grade": "G3",
+"key": "G5_Reason_from_known_facts|You Do 2",
+"note": "Multiples of 10 from a times-table fact.",
+"verdict": "too_easy"
+},
+"g5reasonfromknownfacts|You Do 3": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "G5_Reason_from_known_facts|You Do 3",
+"note": "25 \u00d7 5 from 25 \u00d7 4: 2-digit by 1-digit is G4.",
+"verdict": "too_easy"
+},
+"g5reasonfromknownfacts|You Do 4": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "G5_Reason_from_known_facts|You Do 4",
+"note": "2-digit x 2-digit from known fact is G4",
+"verdict": "too_easy"
+},
+"g5reasonfromknownfacts|You Do 5": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "g5-reason-from-known-facts|You Do 5",
+"note": "12 \u00d7 16 from 12 \u00d7 15: 2-digit by 2-digit is G4.",
+"verdict": "too_easy"
+},
+"g5reasoningtasks|Exit ticket 1": {
+"ccss": [
+"4.OA.C.5"
+],
+"grade": "G4",
+"key": "G5_Reasoning_tasks|Exit ticket 1",
+"note": "Odd/even sum reasoning; chips 5.NBT.A.3.B, 5.NF.B.5 unrelated",
+"verdict": "too_easy"
+},
+"g5reasoningtasks|You Do 1": {
+"ccss": [
+"2.OA.C.3"
+],
+"grade": "G2",
+"key": "G5_Reasoning_tasks|You Do 1",
+"note": "Even numbers end in 0,2,4,6,8 is G2.",
+"verdict": "too_easy"
+},
+"g5reasoningtasks|You Do 4": {
+"ccss": [
+"4.OA.B.4"
+],
+"grade": "G4",
+"key": "G5_Reasoning_tasks|You Do 4",
+"note": "Multiples/even reasoning; chips 5.NBT.A.3.B, 5.NF.B.5 unrelated",
+"verdict": "too_easy"
+},
+"g5roundanyinteger|Exit ticket 1": {
+"ccss": [
+"4.NBT.A.3"
+],
+"grade": "G4",
+"key": "g5-round-any-integer|Exit ticket 1",
+"note": "Rounding a 5-digit whole number is G4.",
+"verdict": "too_easy"
+},
+"g5roundanyinteger|You Do 2": {
+"ccss": [
+"4.NBT.A.3"
+],
+"grade": "G4",
+"key": "G5_Round_any_integer|You Do 2",
+"note": "Rounding whole numbers is G4; 5.NBT.A.1 is place value",
+"verdict": "too_easy"
+},
+"g5roundanyinteger|You Do 4": {
+"ccss": [
+"4.NBT.A.3"
+],
+"grade": "G4",
+"key": "g5-round-any-integer|You Do 4",
+"note": "Rounding whole numbers is G4; 5.NBT.A.1 is place value",
+"verdict": "too_easy"
+},
+"g5shortdivision|Exit ticket 1": {
+"ccss": [
+"4.NBT.B.6"
+],
+"grade": "G4",
+"key": "G5_Short_division|Exit ticket 1",
+"note": "Dividing by a 1-digit number is G4.",
+"verdict": "too_easy"
+},
+"g5shortdivision|You Do 1": {
+"ccss": [
+"4.NBT.B.6"
+],
+"grade": "G4",
+"key": "g5-short-division|You Do 1",
+"note": "4-digit by 1-digit division is G4; G5 uses 2-digit divisors",
+"verdict": "too_easy"
+},
+"g5shortdivision|You Do 2": {
+"ccss": [
+"4.NBT.B.6"
+],
+"grade": "G4",
+"key": "G5_Short_division|You Do 2",
+"note": "Dividing by a 1-digit number is G4.",
+"verdict": "too_easy"
+},
+"g5shortdivision|You Do 3": {
+"ccss": [
+"4.NBT.B.6"
+],
+"grade": "G4",
+"key": "G5_Short_division|You Do 3",
+"note": "Short division by 1-digit divisor is G4.",
+"verdict": "too_easy"
+},
+"g5shortdivision|You Do 5": {
+"ccss": [
+"4.NBT.B.6"
+],
+"grade": "G4",
+"key": "G5_Short_division|You Do 5",
+"note": "3-digit by 1-digit division is G4; G5 uses 2-digit divisors",
+"verdict": "too_easy"
+},
+"g5solveproblemswithdivision|Exit ticket 1": {
+"ccss": [
+"4.NBT.B.6"
+],
+"grade": "G4",
+"key": "G5_Solve_problems_with_division|Exit ticket 1",
+"note": "3-digit by 1-digit division is G4; G5 uses 2-digit divisors",
+"verdict": "too_easy"
+},
+"g5solveproblemswithdivision|You Do 2": {
+"ccss": [
+"4.NBT.B.6"
+],
+"grade": "G4",
+"key": "g5-solve-problems-with-division|You Do 2",
+"note": "3-digit by 1-digit division is G4; G5 uses 2-digit divisors",
+"verdict": "too_easy"
+},
+"g5solveproblemswithdivision|You Do 3": {
+"ccss": [
+"4.NBT.B.6"
+],
+"grade": "G4",
+"key": "g5-solve-problems-with-division|You Do 3",
+"note": "1-digit divisor; 5.NBT.B.6 needs 2-digit divisors",
+"verdict": "too_easy"
+},
+"g5solveproblemswithdivision|You Do 4": {
+"ccss": [
+"4.NBT.B.6"
+],
+"grade": "G4",
+"key": "g5-solve-problems-with-division|You Do 4",
+"note": "1-digit divisor; 5.NBT.B.6 needs 2-digit divisors",
+"verdict": "too_easy"
+},
+"g5solveproblemswithmultiplication|Exit ticket 1": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "G5_Solve_problems_with_multiplication|Exit ticket 1",
+"note": "2-digit x 2-digit (83 x 99) is G4 multiplication",
+"verdict": "too_easy"
+},
+"g5solveproblemswithmultiplication|You Do 2": {
+"ccss": [
+"4.NBT.B.5"
+],
+"grade": "G4",
+"key": "g5-solve-problems-with-multiplication|You Do 2",
+"note": "2-digit x 1-digit (86 x 5) is G4 multiplication",
+"verdict": "too_easy"
+},
+"g5thefirstquadrant|Exit ticket 1": {
+"ccss": [],
+"grade": "G5",
+"key": "G5_The_first_quadrant|Exit ticket 1",
+"note": "Coordinates asked with no grid (5 across and 7 up): notation only, not graphing on the plane (5.G.A.1/A.2). (QC 15 Dec, round 2)",
+"verdict": "exclude"
+},
+"g5thefirstquadrant|Exit ticket 2": {
+"ccss": [],
+"grade": "G5",
+"key": "G5_The_first_quadrant|Exit ticket 2",
+"note": "Coordinates asked with no grid (5 across and 7 up): notation only, not graphing on the plane (5.G.A.1/A.2). (QC 15 Dec, round 2)",
+"verdict": "exclude"
+},
+"g5themean|Exit ticket 1": {
+"ccss": [
+"6.SP.B.5.C"
+],
+"grade": "G6",
+"key": "G5_The_mean|Exit ticket 1",
+"note": "The mean is 6.SP.B.5, not 5.MD.B.2 (line plots of fractional measurements). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5themean|Exit ticket 2": {
+"ccss": [
+"6.SP.B.5"
+],
+"grade": "G6",
+"key": "G5_The_mean|Exit ticket 2",
+"note": "The mean is a G6 statistic.",
+"verdict": "off_grade"
+},
+"g5themean|You Do 1": {
+"ccss": [
+"6.SP.B.5.C"
+],
+"grade": "G6",
+"key": "g5-the-mean|You Do 1",
+"note": "Mean is G6 statistics",
+"verdict": "off_grade"
+},
+"g5themean|You Do 2": {
+"ccss": [
+"6.SP.B.5.C"
+],
+"grade": "G6",
+"key": "G5_The_mean|You Do 2",
+"note": "The mean is 6.SP.B.5, not 5.MD.B.2 (line plots of fractional measurements). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5themean|You Do 3": {
+"ccss": [
+"6.SP.B.5.C"
+],
+"grade": "G6",
+"key": "G5_The_mean|You Do 3",
+"note": "The mean is 6.SP.B.5, not 5.MD.B.2 (line plots of fractional measurements). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5themean|You Do 4": {
+"ccss": [
+"6.SP.B.5.C"
+],
+"grade": "G6",
+"key": "G5_The_mean|You Do 4",
+"note": "The mean is 6.SP.B.5, not 5.MD.B.2 (line plots of fractional measurements). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5themean|You Do 5": {
+"ccss": [
+"6.SP.B.5.C"
+],
+"grade": "G6",
+"key": "G5_The_mean|You Do 5",
+"note": "The mean is 6.SP.B.5, not 5.MD.B.2 (line plots of fractional measurements). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5themean|You Do 6": {
+"ccss": [
+"6.SP.B.5.C"
+],
+"grade": "G6",
+"key": "G5_The_mean|You Do 6",
+"note": "The mean is G6; not in G5 CCSS",
+"verdict": "off_grade"
+},
+"g5themean|You Do 7": {
+"ccss": [
+"6.SP.B.5.C"
+],
+"grade": "G6",
+"key": "G5_The_mean|You Do 7",
+"note": "The mean is 6.SP.B.5, not 5.MD.B.2 (line plots of fractional measurements). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"g5themean|You Do 8": {
+"ccss": [
+"6.SP.B.5.C"
+],
+"grade": "G6",
+"key": "G5_The_mean|You Do 8",
+"note": "The mean is 6.SP.B.5, not 5.MD.B.2 (line plots of fractional measurements). (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"kaddbycountingonwithin20|Exit ticket 2": {
+"ccss": [],
+"grade": "K",
+"key": "K_Add_by_counting_on_within_20|Exit ticket 2",
+"note": "\"First 2 birds, then 6 more. Circle the number you count on from\": the story starts with 2 but the key wants 6, so 2 answers are defensible. (QC 15 Dec, round 2)",
+"verdict": "exclude"
+},
+"kaddorsubtract1or2|Exit ticket 2": {
+"ccss": [
+"1.OA.A.1"
+],
+"grade": "G1",
+"key": "K_Add_or_subtract_1_or_2|Exit ticket 2",
+"note": "Compare 'fewer than' problem; K covers add to/take from only",
+"verdict": "off_grade"
+},
+"kaddorsubtract1or2|You Do 3": {
+"ccss": [
+"1.OA.A.1"
+],
+"grade": "G1",
+"key": "k-add-or-subtract-1-or-2|You Do 3",
+"note": "\"2 more than\" compare problem; K covers add-to/put-together",
+"verdict": "off_grade"
+},
+"kcomparemass|Exit ticket 2": {
+"ccss": [
+"1.MD.A.2"
+],
+"grade": "G1",
+"key": "K_Compare_mass|Exit ticket 2",
+"note": "'How much heavier' measures with units; K compares only",
+"verdict": "off_grade"
+},
+"kcomparenumbersto20|Exit ticket 1": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "k-compare-numbers-to-20|Exit ticket 1",
+"note": "< > symbols with teen numbers; K.CC.C.7 is 1-10 without symbols",
+"verdict": "off_grade"
+},
+"kcomparenumbersto20|You Do 7": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "K_Compare_numbers_to_20|You Do 7",
+"note": "Writes < or >: 1.NBT.B.3. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"kcomparenumbers|Exit ticket 1": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "K_Compare_numbers|Exit ticket 1",
+"note": "Writes <, > or =: the symbols are 1.NBT.B.3; K.CC.C.7 compares in words. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"kcomparenumbers|You Do 1": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "K_Compare_numbers|You Do 1",
+"note": "Writes <, > or =: the symbols are 1.NBT.B.3; K.CC.C.7 compares in words. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"kcomparenumbers|You Do 5": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "K_Compare_numbers|You Do 5",
+"note": "Writes <, > or =: the symbols are 1.NBT.B.3; K.CC.C.7 compares in words. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"kcomparenumbers|You Do 6": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "K_Compare_numbers|You Do 6",
+"note": "Writes <, > or =: the symbols are 1.NBT.B.3; K.CC.C.7 compares in words. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"kcomparenumbers|You Do 7": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "K_Compare_numbers|You Do 7",
+"note": "Writes <, > or =: the symbols are 1.NBT.B.3; K.CC.C.7 compares in words. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"kcountbymakinggroupsoftens|Exit ticket 1": {
+"ccss": [
+"1.NBT.B.2"
+],
+"grade": "G1",
+"key": "k-count-by-making-groups-of-tens|Exit ticket 1",
+"note": "Tens and ones for 34; K.NBT.A.1 covers 11-19 only",
+"verdict": "off_grade"
+},
+"kcountbymakinggroupsoftens|Exit ticket 2": {
+"ccss": [
+"1.NBT.B.2"
+],
+"grade": "G1",
+"key": "k-count-by-making-groups-of-tens|Exit ticket 2",
+"note": "Tens and ones for 21-24; K.NBT.A.1 covers 11-19 only",
+"verdict": "off_grade"
+},
+"kcountbymakinggroupsoftens|You Do 2": {
+"ccss": [
+"1.NBT.B.2.C"
+],
+"grade": "G1",
+"key": "K_Count_by_making_groups_of_tens|You Do 2",
+"note": "Counting tens to 30/40; K.NBT.A.1 covers 11-19 only.",
+"verdict": "off_grade"
+},
+"kcountbymakinggroupsoftens|You Do 5": {
+"ccss": [
+"1.NBT.B.2"
+],
+"grade": "G1",
+"key": "k-count-by-making-groups-of-tens|You Do 5",
+"note": "Tens and ones beyond 19; K.NBT.A.1 covers 11-19 only",
+"verdict": "off_grade"
+},
+"kcountin10s|Exit ticket 2": {
+"ccss": [
+"1.NBT.C.5"
+],
+"grade": "G1",
+"key": "k-count-in-10s|Exit ticket 2",
+"note": "Counting by 10s from 6; K counts by 10s from 10",
+"verdict": "off_grade"
+},
+"kdescribeturns|Exit ticket 1": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "K_Describe_turns|Exit ticket 1",
+"note": "Quarter/half turns not in K-2 CCSS; nearest 4.MD.C.5",
+"verdict": "off_grade"
+},
+"kdescribeturns|You Do 2": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "K_Describe_turns|You Do 2",
+"note": "Quarter turn is not K positional language.",
+"verdict": "off_grade"
+},
+"kdescribeturns|You Do 3": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "K_Describe_turns|You Do 3",
+"note": "Full turn is not K positional language.",
+"verdict": "off_grade"
+},
+"kdescribeturns|You Do 4": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "K_Describe_turns|You Do 4",
+"note": "Quarter/half turns not in K-2 CCSS; nearest 4.MD.C.5",
+"verdict": "off_grade"
+},
+"kdescribeturns|You Do 6": {
+"ccss": [
+"4.MD.C.5"
+],
+"grade": "G4",
+"key": "k-describe-turns|You Do 6",
+"note": "Half turn of an arrow is not K positional language.",
+"verdict": "off_grade"
+},
+"kequalparts|Exit ticket 1": {
+"ccss": [
+"1.G.A.3"
+],
+"grade": "G1",
+"key": "k-equal-parts|Exit ticket 1",
+"note": "Equal parts of shapes is G1; K.G.B.6 is composing shapes",
+"verdict": "off_grade"
+},
+"kequalparts|Exit ticket 2": {
+"ccss": [
+"K.CC.C.6"
+],
+"grade": "K",
+"key": "K_Equal_parts|Exit ticket 2",
+"note": "Comparing two groups' counts, not shapes.",
+"verdict": "rechip"
+},
+"kequalparts|You Do 1": {
+"ccss": [
+"1.G.A.3"
+],
+"grade": "G1",
+"key": "K_Equal_parts|You Do 1",
+"note": "Equal parts of shapes is G1; K.G.B.6 is composing shapes",
+"verdict": "off_grade"
+},
+"kequalparts|You Do 2": {
+"ccss": [
+"K.CC.C.6"
+],
+"grade": "K",
+"key": "K_Equal_parts|You Do 2",
+"note": "Comparing two groups (2 and 2), not composing shapes.",
+"verdict": "rechip"
+},
+"kequalparts|You Do 3": {
+"ccss": [
+"1.G.A.3"
+],
+"grade": "G1",
+"key": "K_Equal_parts|You Do 3",
+"note": "Equal parts of shapes; K.G.B.6 is composing shapes",
+"verdict": "off_grade"
+},
+"kequalparts|You Do 4": {
+"ccss": [
+"K.CC.C.6"
+],
+"grade": "K",
+"key": "K_Equal_parts|You Do 4",
+"note": "Comparing two groups' counts, not shapes.",
+"verdict": "rechip"
+},
+"kequalparts|You Do 5": {
+"ccss": [
+"1.G.A.3"
+],
+"grade": "G1",
+"key": "k-equal-parts|You Do 5",
+"note": "Partitioning into 4 equal parts is G1.",
+"verdict": "off_grade"
+},
+"kestimateonanumberlineto20|You Do 1": {
+"ccss": [
+"2.MD.B.6"
+],
+"grade": "G2",
+"key": "k-estimate-on-a-number-line-to-20|You Do 1",
+"note": "Closeness on a number line (19 nearer 20); not K counting",
+"verdict": "off_grade"
+},
+"kestimateonanumberlineto20|You Do 2": {
+"ccss": [
+"3.NBT.A.1"
+],
+"grade": "G3",
+"key": "k-estimate-on-a-number-line-to-20|You Do 2",
+"note": "Closer to 10 or 20 is a rounding judgment",
+"verdict": "off_grade"
+},
+"kestimateonanumberlineto50|Exit ticket 1": {
+"ccss": [
+"2.MD.B.6"
+],
+"grade": "G2",
+"key": "K_Estimate_on_a_number_line_to_50|Exit ticket 1",
+"note": "Placing 38 on a 0-50 number line; number lines are G2",
+"verdict": "off_grade"
+},
+"kestimateonanumberlineto50|You Do 4": {
+"ccss": [
+"2.MD.B.6"
+],
+"grade": "G2",
+"key": "K_Estimate_on_a_number_line_to_50|You Do 4",
+"note": "Halfway on a number line; number lines are G2",
+"verdict": "off_grade"
+},
+"kgroupsoftensandones|Exit ticket 1": {
+"ccss": [
+"1.NBT.B.2"
+],
+"grade": "G1",
+"key": "k-groups-of-tens-and-ones|Exit ticket 1",
+"note": "Tens and ones beyond 19; K.NBT.A.1 covers 11-19 only",
+"verdict": "off_grade"
+},
+"kgroupsoftensandones|Exit ticket 2": {
+"ccss": [
+"1.NBT.B.2"
+],
+"grade": "G1",
+"key": "K_Groups_of_tens_and_ones|Exit ticket 2",
+"note": "Tens and ones beyond 19; K.NBT.A.1 covers 11-19 only",
+"verdict": "off_grade"
+},
+"kgroupsoftensandones|You Do 1": {
+"ccss": [
+"1.NBT.B.2"
+],
+"grade": "G1",
+"key": "K_Groups_of_tens_and_ones|You Do 1",
+"note": "2 tens 5 ones = 25 is beyond K 11-19.",
+"verdict": "off_grade"
+},
+"kgroupsoftensandones|You Do 4": {
+"ccss": [
+"1.NBT.B.2"
+],
+"grade": "G1",
+"key": "k-groups-of-tens-and-ones|You Do 4",
+"note": "Tens and ones for 43; K.NBT.A.1 covers 11-19 only",
+"verdict": "off_grade"
+},
+"kgroupsoftensandones|You Do 5": {
+"ccss": [
+"1.NBT.B.2"
+],
+"grade": "G1",
+"key": "k-groups-of-tens-and-ones|You Do 5",
+"note": "39 as tens and ones is G1; K is 11-19.",
+"verdict": "off_grade"
+},
+"klessthangreaterthanequalto|Exit ticket 1": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "K_Less_than_greater_than_equal_to|Exit ticket 1",
+"note": "Writes or reads the <, > and = symbols: 1.NBT.B.3; K.CC.C.6/C.7 compare in words. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"klessthangreaterthanequalto|Exit ticket 2": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "K_Less_than_greater_than_equal_to|Exit ticket 2",
+"note": "Writes or reads the <, > and = symbols: 1.NBT.B.3; K.CC.C.6/C.7 compare in words. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"klessthangreaterthanequalto|You Do 1": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "K_Less_than_greater_than_equal_to|You Do 1",
+"note": "Writes or reads the <, > and = symbols: 1.NBT.B.3; K.CC.C.6/C.7 compare in words. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"klessthangreaterthanequalto|You Do 2": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "K_Less_than_greater_than_equal_to|You Do 2",
+"note": "Writes or reads the <, > and = symbols: 1.NBT.B.3; K.CC.C.6/C.7 compare in words. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"klessthangreaterthanequalto|You Do 5": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "K_Less_than_greater_than_equal_to|You Do 5",
+"note": "Writes or reads the <, > and = symbols: 1.NBT.B.3; K.CC.C.6/C.7 compare in words. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"klessthangreaterthanequalto|You Do 6": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "K_Less_than_greater_than_equal_to|You Do 6",
+"note": "Writes or reads the <, > and = symbols: 1.NBT.B.3; K.CC.C.6/C.7 compare in words. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"klessthangreaterthanequalto|You Do 7": {
+"ccss": [
+"1.NBT.B.3"
+],
+"grade": "G1",
+"key": "K_Less_than_greater_than_equal_to|You Do 7",
+"note": "Writes or reads the <, > and = symbols: 1.NBT.B.3; K.CC.C.6/C.7 compare in words. (QC 15 Dec, round 2)",
+"verdict": "off_grade"
+},
+"kmakedoubles|You Do 5": {
+"ccss": [
+"1.OA.C.6"
+],
+"grade": "G1",
+"key": "k-make-doubles|You Do 5",
+"note": "Double 7 = 14 is beyond K within-10 addition.",
+"verdict": "off_grade"
+},
+"kmeasurecapacity|Exit ticket 2": {
+"ccss": [
+"1.MD.A.2"
+],
+"grade": "G1",
+"key": "K_Measure_capacity|Exit ticket 2",
+"note": "Measuring capacity in full-cup units is G1 iteration idea.",
+"verdict": "off_grade"
+},
+"kmeasuremass|You Do 2": {
+"ccss": [
+"1.MD.A.2"
+],
+"grade": "G1",
+"key": "K_Measure_mass|You Do 2",
+"note": "Measures mass in cube units; K compares directly.",
+"verdict": "off_grade"
+},
+"kmissingnumberproblems|Exit ticket 1": {
+"ccss": [
+"1.OA.D.8"
+],
+"grade": "G1",
+"key": "K_Missing_number_problems|Exit ticket 1",
+"note": "Unknown addend 3 + ? = 7 is a G1 problem type.",
+"verdict": "off_grade"
+},
+"kmissingnumberproblems|Exit ticket 2": {
+"ccss": [
+"1.OA.A.1"
+],
+"grade": "G1",
+"key": "k-missing-number-problems|Exit ticket 2",
+"note": "Take-from, change unknown; K covers result unknown only",
+"verdict": "off_grade"
+},
+"kpartitionintotensandones|You Do 6": {
+"ccss": [
+"1.NBT.B.2"
+],
+"grade": "G1",
+"key": "K_Partition_into_tens_and_ones|You Do 6",
+"note": "Tens and ones beyond 19; K.NBT.A.1 covers 11-19 only",
+"verdict": "off_grade"
+},
+"ksubtractionfindingthedifference|Exit ticket 1": {
+"ccss": [
+"1.OA.A.1"
+],
+"grade": "G1",
+"key": "K_Subtraction_finding_the_difference|Exit ticket 1",
+"note": "Compare 'how many more' problem; compare situations are G1",
+"verdict": "off_grade"
+},
+"ksubtractionfindingthedifference|Exit ticket 2": {
+"ccss": [
+"1.OA.A.1"
+],
+"grade": "G1",
+"key": "k-subtraction-finding-the-difference|Exit ticket 2",
+"note": "'Difference between' is a compare situation, G1",
+"verdict": "off_grade"
+},
+"ksubtractionfindingthedifference|You Do 1": {
+"ccss": [
+"1.OA.A.1"
+],
+"grade": "G1",
+"key": "k-subtraction-finding-the-difference|You Do 1",
+"note": "'How many more' compare problem is G1 type.",
+"verdict": "off_grade"
+},
+"pkcopyandcontinuepatterns|You Do 1": {
+"ccss": [],
+"grade": "PK",
+"key": "PK_Copy_and_continue_patterns|You Do 1",
+"note": "PK readiness, no CCSS standard (the K chips do not fit): print no CCSS chip, \"PK (no CCSS)\". With empty ccss the builder still falls back to the unit codes (builder change needed). Fine on PK tests (was unclear). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"pkcopyandcontinuepatterns|You Do 3": {
+"ccss": [],
+"grade": "PK",
+"key": "PK_Copy_and_continue_patterns|You Do 3",
+"note": "PK readiness, no CCSS standard (the K chips do not fit): print no CCSS chip, \"PK (no CCSS)\". With empty ccss the builder still falls back to the unit codes (builder change needed). Fine on PK tests (was unclear). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"pkcopyandcontinuesimplepatterns|Exit ticket 1": {
+"ccss": [],
+"grade": "K",
+"key": "PK_Copy_and_continue_simple_patterns|Exit ticket 1",
+"note": "Colour pattern; no K CCSS, shape/compare chips do not fit.",
+"verdict": "rechip"
+},
+"pkcopyandcontinuesimplepatterns|You Do 3": {
+"ccss": [],
+"grade": "PK",
+"key": "PK_Copy_and_continue_simple_patterns|You Do 3",
+"note": "PK readiness, no CCSS standard (the K chips do not fit): print no CCSS chip, \"PK (no CCSS)\". With empty ccss the builder still falls back to the unit codes (builder change needed). Fine on PK tests (was unclear). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"pkcreateownpatternrules|Exit ticket 1": {
+"ccss": [
+"K.MD.B.3"
+],
+"grade": "K",
+"key": "PK_Create_own_pattern_rules|Exit ticket 1",
+"note": "Repeating pattern; no K pattern standard; current chip unrelated",
+"verdict": "rechip"
+},
+"pkcreateownpatternrules|You Do 1": {
+"ccss": [],
+"grade": "PK",
+"key": "PK_Create_own_pattern_rules|You Do 1",
+"note": "PK readiness, no CCSS standard (the K chips do not fit): print no CCSS chip, \"PK (no CCSS)\". With empty ccss the builder still falls back to the unit codes (builder change needed). Fine on PK tests (was unclear). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"pkcreatesimplepatterns|Exit ticket 1": {
+"ccss": [
+"K.MD.B.3"
+],
+"grade": "K",
+"key": "PK_Create_simple_patterns|Exit ticket 1",
+"note": "Repeating pattern; no K pattern standard; current chip unrelated",
+"verdict": "rechip"
+},
+"pkcreatesimplepatterns|You Do 1": {
+"ccss": [],
+"grade": "PK",
+"key": "PK_Create_simple_patterns|You Do 1",
+"note": "PK readiness, no CCSS standard (the K chips do not fit): print no CCSS chip, \"PK (no CCSS)\". With empty ccss the builder still falls back to the unit codes (builder change needed). Fine on PK tests (was unclear). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"pkevenandoddsharing|Exit ticket 1": {
+"ccss": [
+"2.OA.C.3"
+],
+"grade": "G2",
+"key": "PK_Even_and_odd_sharing|Exit ticket 1",
+"note": "Odd/even classification on PK test",
+"verdict": "off_grade"
+},
+"pkevenandoddsharing|You Do 2": {
+"ccss": [
+"2.OA.C.3"
+],
+"grade": "G2",
+"key": "pk-even-and-odd-sharing|You Do 2",
+"note": "Even/odd is G2.",
+"verdict": "off_grade"
+},
+"pkevenandoddsharing|You Do 3": {
+"ccss": [
+"2.OA.C.3"
+],
+"grade": "G2",
+"key": "pk-even-and-odd-sharing|You Do 3",
+"note": "Odd/even is a G2 standard.",
+"verdict": "off_grade"
+},
+"pkexploresimplepatterns|Exit ticket 1": {
+"ccss": [],
+"grade": "PK",
+"key": "PK_Explore_simple_patterns|Exit ticket 1",
+"note": "PK readiness, no CCSS standard (the K chips do not fit): print no CCSS chip, \"PK (no CCSS)\". With empty ccss the builder still falls back to the unit codes (builder change needed). Fine on PK tests (was unclear). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"pkexploresimplepatterns|You Do 1": {
+"ccss": [
+"K.MD.B.3"
+],
+"grade": "K",
+"key": "PK_Explore_simple_patterns|You Do 1",
+"note": "Repeating pattern; no K pattern standard; current chip unrelated",
+"verdict": "rechip"
+},
+"pkexploresimplepatterns|You Do 3": {
+"ccss": [
+"K.MD.B.3"
+],
+"grade": "K",
+"key": "PK_Explore_simple_patterns|You Do 3",
+"note": "Repeating pattern; no K pattern standard; current chip unrelated",
+"verdict": "rechip"
+},
+"pkfindabalance|Exit ticket 1": {
+"ccss": [
+"1.MD.A.2"
+],
+"grade": "G1",
+"key": "PK_Find_a_balance|Exit ticket 1",
+"note": "Measures mass in cube units; K compares directly.",
+"verdict": "off_grade"
+},
+"pkfindabalance|You Do 1": {
+"ccss": [
+"1.MD.A.2"
+],
+"grade": "G1",
+"key": "PK_Find_a_balance|You Do 1",
+"note": "Measures mass in cube units; K compares directly.",
+"verdict": "off_grade"
+},
+"pkidentifymorecomplexpatterns|Exit ticket 1": {
+"ccss": [],
+"grade": "K",
+"key": "PK_Identify_more_complex_patterns|Exit ticket 1",
+"note": "Sound/action pattern; no K CCSS, shape chips do not fit.",
+"verdict": "rechip"
+},
+"pkidentifyunitsofrepeatingpatterns|Exit ticket 1": {
+"ccss": [
+"K.MD.B.3"
+],
+"grade": "K",
+"key": "PK_Identify_units_of_repeating_patterns|Exit ticket 1",
+"note": "Repeating pattern; no K pattern standard; current chip unrelated",
+"verdict": "rechip"
+},
+"pkidentifyunitsofrepeatingpatterns|You Do 2": {
+"ccss": [],
+"grade": "PK",
+"key": "PK_Identify_units_of_repeating_patterns|You Do 2",
+"note": "PK readiness, no CCSS standard (the K chips do not fit): print no CCSS chip, \"PK (no CCSS)\". With empty ccss the builder still falls back to the unit codes (builder change needed). Fine on PK tests (was unclear). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"pkidentifyunitsofrepeatingpatterns|You Do 3": {
+"ccss": [],
+"grade": "K",
+"key": "PK_Identify_units_of_repeating_patterns|You Do 3",
+"note": "Colour pattern; no K CCSS, position/compose chips do not fit.",
+"verdict": "rechip"
+},
+"pkmakepairsoddandeven|Exit ticket 1": {
+"ccss": [
+"2.OA.C.3"
+],
+"grade": "G2",
+"key": "PK_Make_pairs_odd_and_even|Exit ticket 1",
+"note": "Odd/even is a G2 standard.",
+"verdict": "off_grade"
+},
+"pkmydayandnight|Exit ticket 1": {
+"ccss": [],
+"grade": "PK",
+"key": "PK_My_day_and_night|Exit ticket 1",
+"note": "PK readiness, no CCSS standard (the K chips do not fit): print no CCSS chip, \"PK (no CCSS)\". With empty ccss the builder still falls back to the unit codes (builder change needed). Fine on PK tests (was unclear). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"pkmydayandnight|You Do 1": {
+"ccss": [],
+"grade": "PK",
+"key": "PK_My_day_and_night|You Do 1",
+"note": "PK readiness, no CCSS standard (the K chips do not fit): print no CCSS chip, \"PK (no CCSS)\". With empty ccss the builder still falls back to the unit codes (builder change needed). Fine on PK tests (was unclear). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"pkmydayandnight|You Do 2": {
+"ccss": [],
+"grade": "PK",
+"key": "PK_My_day_and_night|You Do 2",
+"note": "PK readiness, no CCSS standard (the K chips do not fit): print no CCSS chip, \"PK (no CCSS)\". With empty ccss the builder still falls back to the unit codes (builder change needed). Fine on PK tests (was unclear). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"pkmydayandnight|You Do 3": {
+"ccss": [],
+"grade": "K",
+"key": "PK_My_day_and_night|You Do 3",
+"note": "Day/night sorting; no K CCSS, shape/measure chips do not fit.",
+"verdict": "rechip"
+},
+"pkorderandsequencetime|Exit ticket 1": {
+"ccss": [],
+"grade": "PK",
+"key": "PK_Order_and_sequence_time|Exit ticket 1",
+"note": "PK readiness, no CCSS standard (the K chips do not fit): print no CCSS chip, \"PK (no CCSS)\". With empty ccss the builder still falls back to the unit codes (builder change needed). Fine on PK tests (was unclear). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"pkorderandsequencetime|You Do 1": {
+"ccss": [],
+"grade": "PK",
+"key": "PK_Order_and_sequence_time|You Do 1",
+"note": "PK readiness, no CCSS standard (the K chips do not fit): print no CCSS chip, \"PK (no CCSS)\". With empty ccss the builder still falls back to the unit codes (builder change needed). Fine on PK tests (was unclear). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+},
+"pkorderandsequencetime|You Do 2": {
+"ccss": [],
+"grade": "K",
+"key": "PK_Order_and_sequence_time|You Do 2",
+"note": "Sequencing events; no CCSS fits; measurement chips wrong",
+"verdict": "rechip"
+},
+"pkplaywithandbuilddoubles|You Do 2": {
+"ccss": [
+"1.OA.C.6"
+],
+"grade": "G1",
+"key": "PK_Play_with_and_build_doubles|You Do 2",
+"note": "K chip on G1 test; recognising doubles",
+"verdict": "rechip"
+},
+"pkplaywithandbuilddoubles|You Do 3": {
+"ccss": [
+"1.OA.C.6"
+],
+"grade": "G1",
+"key": "PK_Play_with_and_build_doubles|You Do 3",
+"note": "Double 3 is a G1 addition fact.",
+"verdict": "rechip"
+},
+"pkselectshapesforapurpose|You Do 1": {
+"ccss": [
+"K.MD.B.3"
+],
+"grade": "K",
+"key": "PK_Select_shapes_for_a_purpose|You Do 1",
+"note": "Odd one out by colour = sorting by attribute",
+"verdict": "rechip"
+},
+"pksubitise4and5|You Do 4": {
+"ccss": [],
+"grade": "PK",
+"key": "PK_Subitise_4_and_5|You Do 4",
+"note": "plate dots are text in the picture; changed numbers made the key wrong (QC 15 Dec)",
+"verdict": "exclude"
+},
+"pktalkabouttime|Exit ticket 1": {
+"ccss": [],
+"grade": "PK",
+"key": "PK_Talk_about_time|Exit ticket 1",
+"note": "PK readiness, no CCSS standard (the K chips do not fit): print no CCSS chip, \"PK (no CCSS)\". With empty ccss the builder still falls back to the unit codes (builder change needed). Fine on PK tests (was unclear). (QC 15 Dec, round 2)",
+"verdict": "rechip"
+}
+}
+}

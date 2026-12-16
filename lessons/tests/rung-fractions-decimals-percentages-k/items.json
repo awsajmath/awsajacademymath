@@ -1,0 +1,403 @@
+{
+ "about": "Pathway step check (rung) items for the Forms generator: blank items and keys only, no student data. Three parallel forms (pre optional, post Form A, post Form B); 2 items per key skill. Built by lessons/_kit/render_rung_test.py.",
+ "unit": "RUNG.fractions-decimals-percentages.K",
+ "name": "Fractions, Decimals and Percentages",
+ "grade": "K",
+ "strand": "Fractions, Decimals and Percentages",
+ "slug": "rung-fractions-decimals-percentages-k",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "rung": {
+   "name": "Pathway step check",
+   "lessons_per_week": 2,
+   "lessons": [
+    {
+     "id": "K_Equal_parts",
+     "title": "Equal parts",
+     "week": "W00",
+     "codes": [
+      "K.G.B.6",
+      "1.G.A.3"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 7,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Equal_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of K_Equal_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step",
+      "rule": "coverage",
+      "msg": "K.G.B.6: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of K_Equal_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Equal_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step postb 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of K_Equal_parts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.K Step postb 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of K_Equal_parts as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Before",
+     "paper": "rung-fractions-decimals-percentages-k/rung-pre.pdf",
+     "key": "rung-fractions-decimals-percentages-k/rung-pre-key.pdf",
+     "pages": 1,
+     "minutes": 2,
+     "items": [
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.C.6",
+       "prompt": "Are the groups equal? Circle.",
+       "form_prompt": "Are the groups equal? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes. 4 and 4.",
+       "points": 1,
+       "help": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-pre-1.png",
+       "source_lesson": {
+        "id": "K_Equal_parts",
+        "title": "Equal parts",
+        "url": "/lessons/k-equal-parts/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "plates"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "k-equal-parts"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.C.6",
+       "prompt": "Are the groups equal? Circle.",
+       "form_prompt": "Are the groups equal? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "equal",
+        "not equal"
+       ],
+       "answer": "equal",
+       "accept": [
+        "equal"
+       ],
+       "paper_answer": "equal",
+       "answer_full": "equal (2 and 2)",
+       "points": 1,
+       "help": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"equal\", \"not equal\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"equal\", \"not equal\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "equal not equal",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-pre-2.png",
+       "source_lesson": {
+        "id": "K_Equal_parts",
+        "title": "Equal parts",
+        "url": "/lessons/k-equal-parts/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "plates"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "k-equal-parts"
+      }
+     ]
+    },
+    "post": {
+     "name": "After · Form A",
+     "paper": "rung-fractions-decimals-percentages-k/rung-post.pdf",
+     "key": "rung-fractions-decimals-percentages-k/rung-post-key.pdf",
+     "pages": 1,
+     "minutes": 2,
+     "items": [
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.C.6",
+       "prompt": "Are the groups equal? Circle.",
+       "form_prompt": "Are the groups equal? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "equal",
+        "not equal"
+       ],
+       "answer": "not equal",
+       "accept": [
+        "not equal"
+       ],
+       "paper_answer": "not equal",
+       "answer_full": "not equal (4 and 3)",
+       "points": 1,
+       "help": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"equal\", \"not equal\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"equal\", \"not equal\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "equal not equal",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-post-1.png",
+       "source_lesson": {
+        "id": "K_Equal_parts",
+        "title": "Equal parts",
+        "url": "/lessons/k-equal-parts/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "plates"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "k-equal-parts"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.C.6",
+       "prompt": "Are the groups equal? Circle.",
+       "form_prompt": "Are the groups equal? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes. 4 and 4.",
+       "points": 1,
+       "help": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-post-2.png",
+       "source_lesson": {
+        "id": "K_Equal_parts",
+        "title": "Equal parts",
+        "url": "/lessons/k-equal-parts/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "plates"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "k-equal-parts"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-fractions-decimals-percentages-k/rung-postb.pdf",
+     "key": "rung-fractions-decimals-percentages-k/rung-postb-key.pdf",
+     "pages": 1,
+     "minutes": 2,
+     "items": [
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.C.6",
+       "prompt": "Are the groups equal? Circle.",
+       "form_prompt": "Are the groups equal? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "equal",
+        "not equal"
+       ],
+       "answer": "equal",
+       "accept": [
+        "equal"
+       ],
+       "paper_answer": "equal",
+       "answer_full": "equal (2 and 2)",
+       "points": 1,
+       "help": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"equal\", \"not equal\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"equal\", \"not equal\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "equal not equal",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-postb-1.png",
+       "source_lesson": {
+        "id": "K_Equal_parts",
+        "title": "Equal parts",
+        "url": "/lessons/k-equal-parts/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "plates"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "k-equal-parts"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_K-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.C.6",
+       "prompt": "Are the groups equal? Circle.",
+       "form_prompt": "Are the groups equal? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "equal",
+        "not equal"
+       ],
+       "answer": "not equal",
+       "accept": [
+        "not equal"
+       ],
+       "paper_answer": "not equal",
+       "answer_full": "not equal (4 and 3)",
+       "points": 1,
+       "help": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"equal\", \"not equal\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"equal\", \"not equal\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "equal not equal",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-k/img/RUNG_fractions-decimals-percentages_K-rung-postb-2.png",
+       "source_lesson": {
+        "id": "K_Equal_parts",
+        "title": "Equal parts",
+        "url": "/lessons/k-equal-parts/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "plates"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "k-equal-parts"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "kind": "rung",
+ "strand_slug": "fractions-decimals-percentages",
+ "rung": "K",
+ "part": "Fractions, Decimals and Percentages",
+ "exit_bar": {
+  "overall": 0.8,
+  "per_skill": "at least 1 of 2 right"
+ },
+ "key_skills": [
+  {
+   "skill": 1,
+   "step": "k-equal-parts",
+   "title": "Equal parts",
+   "ccss": "1.G.A.3",
+   "role": "prerequisite",
+   "lessons": [
+    "K_Equal_parts"
+   ]
+  }
+ ],
+ "not_used": [],
+ "dropped": {}
+}

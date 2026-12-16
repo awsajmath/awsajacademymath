@@ -1,0 +1,2475 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.G4.NF",
+ "name": "Number and Operations: Fractions",
+ "grade": "G4",
+ "strand": "Number and Operations: Fractions",
+ "slug": "domain-g4-nf",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "G4_Equivalent_to_a_unit_fraction",
+     "title": "Find fractions equivalent to a unit fraction",
+     "week": "W09",
+     "codes": [
+      "4.NF.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Equivalent_to_a_non_unit_fraction",
+     "title": "Find fractions equivalent to a non-unit fraction",
+     "week": "W09",
+     "codes": [
+      "4.NF.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Recognise_equivalent_fractions",
+     "title": "Recognize equivalent fractions",
+     "week": "W09",
+     "codes": [
+      "4.NF.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Convert_improper_fractions_to_mixed_numbers",
+     "title": "Convert improper fractions to mixed numbers",
+     "week": "W09",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Convert_mixed_numbers_to_improper_fractions",
+     "title": "Convert mixed numbers to improper fractions",
+     "week": "W10",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Compare_fractions_less_than_1",
+     "title": "Compare fractions less than 1",
+     "week": "W10",
+     "codes": [
+      "4.NF.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Order_fractions_less_than_1",
+     "title": "Order fractions less than 1",
+     "week": "W10",
+     "codes": [
+      "4.NF.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Compare_and_order_fractions_greater_than_1",
+     "title": "Compare and order fractions greater than 1",
+     "week": "W10",
+     "codes": [
+      "4.NF.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G4_Decompose_a_fraction",
+     "title": "Decompose a fraction into a sum of fractions (equations and drawings)",
+     "week": "W11",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Add_subtract_fractions_same_denominator",
+     "title": "Add and subtract fractions with the same denominator",
+     "week": "W11",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Add_fractions_within_1",
+     "title": "Add fractions within 1",
+     "week": "W11",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Add_fractions_with_total_greater_than_1",
+     "title": "Add fractions with total greater than 1",
+     "week": "W11",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G4_Add_to_a_mixed_number",
+     "title": "Add to a mixed number",
+     "week": "W11",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G3_Add_two_or_more_fractions",
+     "title": "Add two or more fractions",
+     "week": "W12",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G3_Subtract_two_fractions",
+     "title": "Subtract two fractions",
+     "week": "W12",
+     "codes": [
+      "4.NF.B.3.A"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Add_two_mixed_numbers",
+     "title": "Add two mixed numbers",
+     "week": "W12",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G4_Subtract_fractions",
+     "title": "Subtract fractions",
+     "week": "W12",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G4_Subtract_two_mixed_numbers",
+     "title": "Subtract two mixed numbers",
+     "week": "W13",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G4_Subtract_from_a_mixed_number_breaking_the_whole",
+     "title": "Subtract from a mixed number - breaking the whole",
+     "week": "W13",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G4_Subtract_from_a_mixed_number",
+     "title": "Subtract from a mixed number",
+     "week": "W13",
+     "codes": [
+      "4.NF.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+     "title": "Multiply a unit fraction by an integer",
+     "week": "W13",
+     "codes": [
+      "4.NF.B.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
+     "title": "Multiply a non-unit fraction by an integer",
+     "week": "W13",
+     "codes": [
+      "4.NF.B.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Multiply_a_mixed_number_by_an_integer",
+     "title": "Multiply a mixed number by an integer",
+     "week": "W14",
+     "codes": [
+      "4.NF.B.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Calculate_a_fraction_of_a_quantity",
+     "title": "Calculate a fraction of a quantity",
+     "week": "W14",
+     "codes": [
+      "4.NF.B.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G3_Tenths_on_a_number_line",
+     "title": "Tenths on a number line",
+     "week": "W14",
+     "codes": [
+      "4.NF.C.6",
+      "3.NF.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Fraction_of_an_amount",
+     "title": "Fraction of an amount",
+     "week": "W14",
+     "codes": [
+      "4.NF.B.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Find_the_whole",
+     "title": "Find the whole",
+     "week": "W14",
+     "codes": [
+      "4.NF.B.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Use_fractions_as_operators",
+     "title": "Use fractions as operators",
+     "week": "W14",
+     "codes": [
+      "4.NF.B.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G3_Tenths_as_fractions",
+     "title": "Tenths as fractions",
+     "week": "W15",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G3_Hundredths_as_fractions",
+     "title": "Hundredths as fractions",
+     "week": "W15",
+     "codes": [
+      "4.NF.C.5",
+      "4.NF.C.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Tenths_as_decimals",
+     "title": "Tenths as decimals",
+     "week": "W15",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Decimals_up_to_2_decimal_places",
+     "title": "Decimals up to 2 decimal places",
+     "week": "W15",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Tenths_on_a_place_value_chart",
+     "title": "Tenths on a place value chart",
+     "week": "W15",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Equivalent_fractions_and_decimals_tenths",
+     "title": "Equivalent fractions and decimals (tenths)",
+     "week": "W16",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Hundredths_as_decimals",
+     "title": "Hundredths as decimals",
+     "week": "W16",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+     "title": "Equivalent fractions and decimals (hundredths)",
+     "week": "W16",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Hundredths_on_a_place_value_chart",
+     "title": "Hundredths on a place value chart",
+     "week": "W16",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Add_tenths_and_hundredths",
+     "title": "Add tenths and hundredths (rename tenths as hundredths)",
+     "week": "W16",
+     "codes": [
+      "4.NF.C.5"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Equivalent_fractions_and_decimals",
+     "title": "Equivalent fractions and decimals",
+     "week": "W17",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Compare_decimals",
+     "title": "Compare decimals",
+     "week": "W17",
+     "codes": [
+      "4.NF.C.7"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Halves_and_quarters_as_decimals",
+     "title": "Halves and quarters as decimals",
+     "week": "W17",
+     "codes": [
+      "4.NF.C.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G3_Order_decimals",
+     "title": "Order decimals",
+     "week": "W18",
+     "codes": [
+      "4.NF.C.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Classify_angles",
+     "title": "Classify angles",
+     "week": "W18",
+     "codes": [
+      "4.G.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Draw_lines_and_angles_accurately",
+     "title": "Draw lines and angles accurately",
+     "week": "W18",
+     "codes": [
+      "4.G.A.1",
+      "4.MD.C.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "P"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 60,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Equivalent_to_a_non_unit_fraction as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Compare_fractions_less_than_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Order_fractions_less_than_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Add_subtract_fractions_same_denominator as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain pre 6",
+      "rule": "alignment",
+      "msg": "G3_Subtract_two_fractions is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Subtract_two_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain pre 9",
+      "rule": "alignment",
+      "msg": "G3_Hundredths_as_fractions is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain pre 13",
+      "rule": "alignment",
+      "msg": "G3_Compare_decimals is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain pre 13",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Compare_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain pre 14",
+      "rule": "alignment",
+      "msg": "G3_Compare_decimals is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain pre 14",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Compare_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "coverage",
+      "msg": "4.G.A.1: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "coverage",
+      "msg": "4.MD.C.6: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Equivalent_to_a_non_unit_fraction as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Compare_fractions_less_than_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Order_fractions_less_than_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Add_subtract_fractions_same_denominator as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain post 6",
+      "rule": "alignment",
+      "msg": "G3_Subtract_two_fractions is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Subtract_two_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain post 9",
+      "rule": "alignment",
+      "msg": "G3_Hundredths_as_fractions is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain post 13",
+      "rule": "alignment",
+      "msg": "G3_Compare_decimals is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain post 13",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Compare_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain post 14",
+      "rule": "alignment",
+      "msg": "G3_Compare_decimals is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain post 14",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Compare_decimals as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Find fractions equivalent to a unit fraction\" (G4_Equivalent_to_a_unit_fraction, W09) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Convert improper fractions to mixed numbers\" (G4_Convert_improper_fractions_to_mixed_numbers, W09) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Convert mixed numbers to improper fractions\" (G4_Convert_mixed_numbers_to_improper_fractions, W10) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Compare and order fractions greater than 1\" (G4_Compare_and_order_fractions_greater_than_1, W10) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Decompose a fraction into a sum of fractions (equations and drawings)\" (G4_Decompose_a_fraction, W11) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Add fractions within 1\" (G4_Add_fractions_within_1, W11) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Add fractions with total greater than 1\" (G4_Add_fractions_with_total_greater_than_1, W11) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Add to a mixed number\" (G4_Add_to_a_mixed_number, W11) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Add two or more fractions\" (G3_Add_two_or_more_fractions, W12) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Add two mixed numbers\" (G4_Add_two_mixed_numbers, W12) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Subtract fractions\" (G4_Subtract_fractions, W12) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Subtract two mixed numbers\" (G4_Subtract_two_mixed_numbers, W13) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Subtract from a mixed number - breaking the whole\" (G4_Subtract_from_a_mixed_number_breaking_the_whole, W13) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Subtract from a mixed number\" (G4_Subtract_from_a_mixed_number, W13) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Multiply a non-unit fraction by an integer\" (G4_Multiply_a_non_unit_fraction_by_an_integer, W13) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Multiply a mixed number by an integer\" (G4_Multiply_a_mixed_number_by_an_integer, W14) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Calculate a fraction of a quantity\" (G4_Calculate_a_fraction_of_a_quantity, W14) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Tenths on a number line\" (G3_Tenths_on_a_number_line, W14) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Fraction of an amount\" (G4_Fraction_of_an_amount, W14) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Find the whole\" (G4_Find_the_whole, W14) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Use fractions as operators\" (G4_Use_fractions_as_operators, W14) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Tenths as fractions\" (G3_Tenths_as_fractions, W15) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Tenths as decimals\" (G3_Tenths_as_decimals, W15) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Decimals up to 2 decimal places\" (G4_Decimals_up_to_2_decimal_places, W15) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Tenths on a place value chart\" (G3_Tenths_on_a_place_value_chart, W15) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Hundredths as decimals\" (G3_Hundredths_as_decimals, W16) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Hundredths on a place value chart\" (G3_Hundredths_on_a_place_value_chart, W16) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Equivalent fractions and decimals\" (G4_Equivalent_fractions_and_decimals, W17) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Halves and quarters as decimals\" (G3_Halves_and_quarters_as_decimals, W17) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Order decimals\" (G3_Order_decimals, W18) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Classify angles\" (G4_Classify_angles, W18) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Draw lines and angles accurately\" (G4_Draw_lines_and_angles_accurately, W18) has no problem that makes an assessment item"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-g4-nf/domain-pre.pdf",
+     "key": "domain-g4-nf/domain-pre-key.pdf",
+     "pages": 4,
+     "minutes": 28,
+     "items": [
+      {
+       "id": "DOMAIN_G4_NF-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.NF.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.A.1",
+       "prompt": "Use the bars. Complete 2/3 = ?/9.",
+       "form_prompt": "Use the bars. Complete 2/3 = ?/9.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2/3 = 6/9",
+       "accept": [
+        "2/3 = 6/9"
+       ],
+       "paper_answer": "2/3 = 6/9",
+       "answer_full": "2/3 = 6/9",
+       "points": 1,
+       "help": "Say: \"Use the bars. Complete 2/3 = ?/9.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the bars. Complete 2/3 = ?/9.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_to_a_non_unit_fraction",
+        "title": "Find fractions equivalent to a non-unit fraction",
+        "url": "/lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/",
+        "week": "W09",
+        "problem": "You Do 1",
+        "helper": "col",
+        "slug": "g4-find-fractions-equivalent-to-a-non-unit-fraction"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.NF.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.A.1",
+       "prompt": "Divide. Write the missing numbers. Circle Yes or No.",
+       "form_prompt": "Divide. Write the missing numbers. Circle Yes or No.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "÷ 5 and ÷ 5",
+       "accept": [
+        "÷ 5 and ÷ 5"
+       ],
+       "paper_answer": "÷ 5 and ÷ 5",
+       "answer_full": "÷ 5 and ÷ 5. Yes.",
+       "points": 1,
+       "help": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Recognise_equivalent_fractions",
+        "title": "Recognize equivalent fractions",
+        "url": "/lessons/g4-recognise-equivalent-fractions/",
+        "week": "W09",
+        "problem": "You Do 5",
+        "helper": "arrows",
+        "slug": "g4-recognise-equivalent-fractions"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "7": "8",
+        "21": "40"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.NF.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.A.2",
+       "prompt": "Compare 3/4 and 5/8. Write <, > or =.",
+       "form_prompt": "Compare 3/4 and 5/8. Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": "3/4 = 6/8, so 3/4 > 5/8",
+       "answer_full": "3/4 = 6/8, so 3/4 > 5/8",
+       "points": 1,
+       "help": "Say: \"Compare 3/4 and 5/8. Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare 3/4 and 5/8. Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G4_Compare_fractions_less_than_1",
+        "title": "Compare fractions less than 1",
+        "url": "/lessons/g4-compare-fractions-less-than-1/",
+        "week": "W10",
+        "problem": "Exit ticket 1",
+        "helper": "row",
+        "slug": "g4-compare-fractions-less-than-1"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.NF.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.A.2",
+       "prompt": "Write 4/5, 1/2, 2/5, 7/10 in ascending order.",
+       "form_prompt": "Write 4/5, 1/2, 2/5, 7/10 in ascending order.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2/5, 1/2, 7/10, 4/5",
+       "accept": [
+        "2/5, 1/2, 7/10, 4/5"
+       ],
+       "paper_answer": "2/5, 1/2, 7/10, 4/5",
+       "answer_full": "2/5, 1/2, 7/10, 4/5",
+       "points": 1,
+       "help": "Say: \"Write 4/5, 1/2, 2/5, 7/10 in ascending order.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 4/5, 1/2, 2/5, 7/10 in ascending order.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-pre-4.png",
+       "source_lesson": {
+        "id": "G4_Order_fractions_less_than_1",
+        "title": "Order fractions less than 1",
+        "url": "/lessons/g4-order-fractions-less-than-1/",
+        "week": "W10",
+        "problem": "Exit ticket 1",
+        "helper": "order",
+        "slug": "g4-order-fractions-less-than-1"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.NF.B.3"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.B.3",
+       "prompt": "Find 7/9 + 8/9. Write the answer as a mixed number.",
+       "form_prompt": "Find 7/9 + 8/9. Write the answer as a mixed number.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "15/9 = 1 6/9",
+       "accept": [
+        "15/9 = 1 6/9"
+       ],
+       "paper_answer": "15/9 = 1 6/9",
+       "answer_full": "15/9 = 1 6/9",
+       "points": 1,
+       "help": "Say: \"Find 7/9 + 8/9. Write the answer as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 7/9 + 8/9. Write the answer as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Add_subtract_fractions_same_denominator",
+        "title": "Add and subtract fractions with the same denominator",
+        "url": "/lessons/g4-add-and-subtract-fractions-with-the-same-denominator/",
+        "week": "W11",
+        "problem": "Exit ticket 1",
+        "helper": "xeq",
+        "slug": "g4-add-and-subtract-fractions-with-the-same-denominator"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.NF.B.3.A"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.B.3.A",
+       "prompt": "Subtract. Then write it as a whole number.",
+       "form_prompt": "Subtract. Then write it as a whole number.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6 sixths = 1",
+       "accept": [
+        "6 sixths = 1"
+       ],
+       "paper_answer": "6 sixths = 1",
+       "answer_full": "6 sixths = 1",
+       "points": 1,
+       "help": "Say: \"Subtract. Then write it as a whole number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract. Then write it as a whole number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_fractions",
+        "title": "Subtract two fractions",
+        "url": "/lessons/g3-subtract-two-fractions/",
+        "week": "W12",
+        "problem": "Exit ticket 1",
+        "helper": "EQ",
+        "slug": "g3-subtract-two-fractions"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.B.4",
+       "prompt": "Write the multiplication.",
+       "form_prompt": "Write the multiplication.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "4/7",
+       "accept": [
+        "4/7"
+       ],
+       "paper_answer": "4/7",
+       "answer_full": "4/7",
+       "points": 1,
+       "help": "Say: \"Write the multiplication.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the multiplication.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "week": "W13",
+        "problem": "You Do 2",
+        "helper": "BAR",
+        "slug": "g4-multiply-a-unit-fraction-by-an-integer"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "4.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.B.4",
+       "prompt": "Write the answer as an improper fraction and as a mixed number.",
+       "form_prompt": "Write the answer as an improper fraction and as a mixed number.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "5/3 = 1 2/3",
+       "accept": [
+        "5/3 = 1 2/3"
+       ],
+       "paper_answer": "5/3 = 1 2/3",
+       "answer_full": "5/3 = 1 2/3",
+       "points": 1,
+       "help": "Say: \"Write the answer as an improper fraction and as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the answer as an improper fraction and as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "Constant",
+        "slug": "g4-multiply-a-unit-fraction-by-an-integer"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-pre-9",
+       "n": 9,
+       "ccss": [
+        "4.NF.C.5",
+        "4.NF.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.5 · 4.NF.C.6",
+       "prompt": "Write as a fraction.",
+       "form_prompt": "Write as a fraction. 6 hundredths = (a) ___ / 85 hundredths = (b) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "85/100",
+       "accept": [
+        "85/100"
+       ],
+       "paper_answer": "85/100",
+       "answer_full": "6/100. 85/100.",
+       "points": 1,
+       "help": "Say: \"Write as a fraction.\" Read the answer line: \"6 hundredths = blank / 85 hundredths = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write as a fraction.\" Read the answer line: \"6 hundredths = blank / 85 hundredths = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 hundredths = ___ / 85 hundredths = ___ /",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-pre-9.png",
+       "source_lesson": {
+        "id": "G3_Hundredths_as_fractions",
+        "title": "Hundredths as fractions",
+        "url": "/lessons/g3-hundredths-as-fractions/",
+        "week": "W15",
+        "problem": "You Do 3",
+        "helper": "",
+        "slug": "g3-hundredths-as-fractions"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "6",
+        "65": "85"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-pre-10",
+       "n": 10,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
+       "prompt": "Write the fraction as a decimal.",
+       "form_prompt": "Write the fraction as a decimal. 4/10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.4",
+       "accept": [
+        "0.4"
+       ],
+       "paper_answer": "0.4",
+       "answer_full": "0.4",
+       "points": 1,
+       "help": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"4/10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"4/10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4/10 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-pre-10.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_tenths",
+        "title": "Equivalent fractions and decimals (tenths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g4-equivalent-fractions-and-decimals-tenths"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "0.3": "0.4"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-pre-11",
+       "n": 11,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
+       "prompt": "Write 4/100 as a decimal. Write 0.08 as a fraction.",
+       "form_prompt": "Write 4/100 as a decimal. Write 0.08 as a fraction. 4/100 = (a) ___ 0.08 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.04 and 8/100",
+       "accept": [
+        "0.04 and 8/100"
+       ],
+       "paper_answer": "0.04 and 8/100",
+       "answer_full": "0.04 and 8/100",
+       "points": 1,
+       "help": "Say: \"Write 4/100 as a decimal. Write 0.08 as a fraction.\" Read the answer line: \"4/100 = blank 0.08 = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 4/100 as a decimal. Write 0.08 as a fraction.\" Read the answer line: \"4/100 = blank 0.08 = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4/100 = ___ 0.08 = ___ /",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-pre-11.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g4-equivalent-fractions-and-decimals-hundredths"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "4",
+        "0.03": "0.04",
+        "0.06": "0.08",
+        "6": "8"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-pre-12",
+       "n": 12,
+       "ccss": [
+        "4.NF.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.5",
+       "prompt": "Find 1/10 + 8/100.",
+       "form_prompt": "Find 1/10 + 8/100.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "10/100 + 8/100 = 18/100",
+       "accept": [
+        "10/100 + 8/100 = 18/100"
+       ],
+       "paper_answer": "10/100 + 8/100 = 18/100",
+       "answer_full": "10/100 + 8/100 = 18/100",
+       "points": 1,
+       "help": "Say: \"Find 1/10 + 8/100.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1/10 + 8/100.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-pre-12.png",
+       "source_lesson": {
+        "id": "G4_Add_tenths_and_hundredths",
+        "title": "Add tenths and hundredths (rename tenths as hundredths)",
+        "url": "/lessons/g4-add-tenths-and-hundredths-rename-tenths-as-hundredths/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "pic",
+        "slug": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "8",
+        "16": "18"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-pre-13",
+       "n": 13,
+       "ccss": [
+        "4.NF.C.7"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.7",
+       "prompt": "Compare. Write < or >.",
+       "form_prompt": "Compare. Write < or >. 1.47 ___ 0.76",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": ">",
+       "answer_full": "> (1 one is more than 0 ones)",
+       "points": 1,
+       "help": "Say: \"Compare. Write < or >.\" Point to the picture. Read the answer line: \"1.47 blank 0.76\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare. Write < or >.\" Point to the picture. Read the answer line: \"1.47 blank 0.76\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1.47 ___ 0.76",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-pre-13.png",
+       "source_lesson": {
+        "id": "G3_Compare_decimals",
+        "title": "Compare decimals",
+        "url": "/lessons/g3-compare-decimals/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "pvpair",
+        "slug": "g3-compare-decimals"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-pre-14",
+       "n": 14,
+       "ccss": [
+        "4.NF.C.7"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.7",
+       "prompt": "Write >, < or =.",
+       "form_prompt": "Write >, < or =. 0.43 (a) ___ 0.6 7.04 (b) ___ 7.09 0.4 (c) ___ 0.40 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "<. <. =",
+       "accept": [
+        "<. <. ="
+       ],
+       "paper_answer": "<. <. =",
+       "answer_full": "<. <. =.",
+       "points": 1,
+       "help": "Say: \"Write >, < or =.\" Read the answer line: \"0.43 blank 0.6 7.04 blank 7.09 0.4 blank 0.40\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write >, < or =.\" Read the answer line: \"0.43 blank 0.6 7.04 blank 7.09 0.4 blank 0.40\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "0.43 ___ 0.6 7.04 ___ 7.09 0.4 ___ 0.40",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-pre-14.png",
+       "source_lesson": {
+        "id": "G3_Compare_decimals",
+        "title": "Compare decimals",
+        "url": "/lessons/g3-compare-decimals/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g3-compare-decimals"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      }
+     ],
+     "week": "W09"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-g4-nf/domain-post.pdf",
+     "key": "domain-g4-nf/domain-post-key.pdf",
+     "pages": 4,
+     "minutes": 28,
+     "items": [
+      {
+       "id": "DOMAIN_G4_NF-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "4.NF.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.A.1",
+       "prompt": "Use the bars. Complete 4/5 = ?/10.",
+       "form_prompt": "Use the bars. Complete 4/5 = ?/10.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "4/5 = 8/10",
+       "accept": [
+        "4/5 = 8/10"
+       ],
+       "paper_answer": "4/5 = 8/10",
+       "answer_full": "4/5 = 8/10",
+       "points": 1,
+       "help": "Say: \"Use the bars. Complete 4/5 = ?/10.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the bars. Complete 4/5 = ?/10.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-post-1.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_to_a_non_unit_fraction",
+        "title": "Find fractions equivalent to a non-unit fraction",
+        "url": "/lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/",
+        "week": "W09",
+        "problem": "You Do 2",
+        "helper": "col",
+        "slug": "g4-find-fractions-equivalent-to-a-non-unit-fraction"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "4.NF.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.A.1",
+       "prompt": "Divide. Write the missing numbers. Circle Yes or No.",
+       "form_prompt": "Divide. Write the missing numbers. Circle Yes or No.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "÷ 5 and ÷ 5",
+       "accept": [
+        "÷ 5 and ÷ 5"
+       ],
+       "paper_answer": "÷ 5 and ÷ 5",
+       "answer_full": "÷ 5 and ÷ 5. Yes.",
+       "points": 1,
+       "help": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Divide. Write the missing numbers. Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-post-2.png",
+       "source_lesson": {
+        "id": "G4_Recognise_equivalent_fractions",
+        "title": "Recognize equivalent fractions",
+        "url": "/lessons/g4-recognise-equivalent-fractions/",
+        "week": "W09",
+        "problem": "You Do 5",
+        "helper": "arrows",
+        "slug": "g4-recognise-equivalent-fractions"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "7": "6",
+        "21": "30"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "4.NF.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.A.2",
+       "prompt": "Shade the bars. Then write <, > or =.",
+       "form_prompt": "Shade the bars. Then write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "Shade 1 and 3 quarters: 1/4 < 3/4",
+       "answer_full": "Shade 1 and 3 quarters: 1/4 < 3/4",
+       "points": 1,
+       "help": "Say: \"Shade the bars. Then write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade the bars. Then write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-post-3.png",
+       "source_lesson": {
+        "id": "G4_Compare_fractions_less_than_1",
+        "title": "Compare fractions less than 1",
+        "url": "/lessons/g4-compare-fractions-less-than-1/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "col",
+        "slug": "g4-compare-fractions-less-than-1"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "4.NF.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.A.2",
+       "prompt": "Circle 3/8, 7/8 and 5/8 on the line. Write them in ascending order.",
+       "form_prompt": "Circle 3/8, 7/8 and 5/8 on the line. Write them in ascending order. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3/8, 5/8, 7/8",
+       "answer_full": "3/8, 5/8, 7/8",
+       "points": 1,
+       "help": "Say: \"Circle 3/8, 7/8 and 5/8 on the line. Write them in ascending order.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle 3/8, 7/8 and 5/8 on the line. Write them in ascending order.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-post-4.png",
+       "source_lesson": {
+        "id": "G4_Order_fractions_less_than_1",
+        "title": "Order fractions less than 1",
+        "url": "/lessons/g4-order-fractions-less-than-1/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "col",
+        "slug": "g4-order-fractions-less-than-1"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "4.NF.B.3"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.B.3",
+       "prompt": "Find 3 − 5/7. Use the bars.",
+       "form_prompt": "Find 3 − 5/7. Use the bars.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 − 5/7 = 2 2/7",
+       "accept": [
+        "3 − 5/7 = 2 2/7"
+       ],
+       "paper_answer": "3 − 5/7 = 2 2/7",
+       "answer_full": "3 − 5/7 = 2 2/7",
+       "points": 1,
+       "help": "Say: \"Find 3 − 5/7. Use the bars.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 3 − 5/7. Use the bars.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-post-5.png",
+       "source_lesson": {
+        "id": "G4_Add_subtract_fractions_same_denominator",
+        "title": "Add and subtract fractions with the same denominator",
+        "url": "/lessons/g4-add-and-subtract-fractions-with-the-same-denominator/",
+        "week": "W11",
+        "problem": "Exit ticket 2",
+        "helper": "col",
+        "slug": "g4-add-and-subtract-fractions-with-the-same-denominator"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "4.NF.B.3.A"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.B.3.A",
+       "prompt": "Subtract.",
+       "form_prompt": "Subtract.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 ninths",
+       "accept": [
+        "2 ninths"
+       ],
+       "paper_answer": "2 ninths",
+       "answer_full": "2 ninths",
+       "points": 1,
+       "help": "Say: \"Subtract.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-post-6.png",
+       "source_lesson": {
+        "id": "G3_Subtract_two_fractions",
+        "title": "Subtract two fractions",
+        "url": "/lessons/g3-subtract-two-fractions/",
+        "week": "W12",
+        "problem": "Exit ticket 2",
+        "helper": "EQ",
+        "slug": "g3-subtract-two-fractions"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "4.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.B.4",
+       "prompt": "Write the answer as a mixed number.",
+       "form_prompt": "Write the answer as a mixed number.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "9/4 = 2 1/4",
+       "accept": [
+        "9/4 = 2 1/4"
+       ],
+       "paper_answer": "9/4 = 2 1/4",
+       "answer_full": "9/4 = 2 1/4",
+       "points": 1,
+       "help": "Say: \"Write the answer as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the answer as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-post-7.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "Constant",
+        "slug": "g4-multiply-a-unit-fraction-by-an-integer"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "4.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.B.4",
+       "prompt": "Use the number line. Write the answer 2 ways.",
+       "form_prompt": "Use the number line. Write the answer 2 ways.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6/4 = 1 2/4",
+       "accept": [
+        "6/4 = 1 2/4"
+       ],
+       "paper_answer": "6/4 = 1 2/4",
+       "answer_full": "6/4 = 1 2/4",
+       "points": 1,
+       "help": "Say: \"Use the number line. Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the number line. Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-post-8.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "week": "W13",
+        "problem": "You Do 4",
+        "helper": "HOPS",
+        "slug": "g4-multiply-a-unit-fraction-by-an-integer"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-post-9",
+       "n": 9,
+       "ccss": [
+        "4.NF.C.5",
+        "4.NF.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.5 · 4.NF.C.6",
+       "prompt": "Write as a fraction.",
+       "form_prompt": "Write as a fraction. 6 hundredths = (a) ___ / 75 hundredths = (b) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "75/100",
+       "accept": [
+        "75/100"
+       ],
+       "paper_answer": "75/100",
+       "answer_full": "6/100. 75/100.",
+       "points": 1,
+       "help": "Say: \"Write as a fraction.\" Read the answer line: \"6 hundredths = blank / 75 hundredths = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write as a fraction.\" Read the answer line: \"6 hundredths = blank / 75 hundredths = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 hundredths = ___ / 75 hundredths = ___ /",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-post-9.png",
+       "source_lesson": {
+        "id": "G3_Hundredths_as_fractions",
+        "title": "Hundredths as fractions",
+        "url": "/lessons/g3-hundredths-as-fractions/",
+        "week": "W15",
+        "problem": "You Do 3",
+        "helper": "",
+        "slug": "g3-hundredths-as-fractions"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "6",
+        "65": "75"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-post-10",
+       "n": 10,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
+       "prompt": "Write the fraction as a decimal.",
+       "form_prompt": "Write the fraction as a decimal. 5/10 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "0.5",
+       "accept": [
+        "0.5"
+       ],
+       "paper_answer": "0.5",
+       "answer_full": "0.5",
+       "points": 1,
+       "help": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"5/10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fraction as a decimal.\" Read the answer line: \"5/10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5/10 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-post-10.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_tenths",
+        "title": "Equivalent fractions and decimals (tenths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g4-equivalent-fractions-and-decimals-tenths"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "0.3": "0.5"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-post-11",
+       "n": 11,
+       "ccss": [
+        "4.NF.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.6",
+       "prompt": "Write 2/100 as a decimal. Write 0.04 as a fraction.",
+       "form_prompt": "Write 2/100 as a decimal. Write 0.04 as a fraction. 2/100 = (a) ___ 0.04 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "0.02 and 4/100",
+       "accept": [
+        "0.02 and 4/100"
+       ],
+       "paper_answer": "0.02 and 4/100",
+       "answer_full": "0.02 and 4/100",
+       "points": 1,
+       "help": "Say: \"Write 2/100 as a decimal. Write 0.04 as a fraction.\" Read the answer line: \"2/100 = blank 0.04 = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 2/100 as a decimal. Write 0.04 as a fraction.\" Read the answer line: \"2/100 = blank 0.04 = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2/100 = ___ 0.04 = ___ /",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-post-11.png",
+       "source_lesson": {
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g4-equivalent-fractions-and-decimals-hundredths"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "0.03": "0.02",
+        "0.06": "0.04",
+        "6": "4"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-post-12",
+       "n": 12,
+       "ccss": [
+        "4.NF.C.5"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.5",
+       "prompt": "Find 1/10 + 5/100.",
+       "form_prompt": "Find 1/10 + 5/100.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "10/100 + 5/100 = 15/100",
+       "accept": [
+        "10/100 + 5/100 = 15/100"
+       ],
+       "paper_answer": "10/100 + 5/100 = 15/100",
+       "answer_full": "10/100 + 5/100 = 15/100",
+       "points": 1,
+       "help": "Say: \"Find 1/10 + 5/100.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 1/10 + 5/100.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-post-12.png",
+       "source_lesson": {
+        "id": "G4_Add_tenths_and_hundredths",
+        "title": "Add tenths and hundredths (rename tenths as hundredths)",
+        "url": "/lessons/g4-add-tenths-and-hundredths-rename-tenths-as-hundredths/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "pic",
+        "slug": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "5",
+        "16": "15"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-post-13",
+       "n": 13,
+       "ccss": [
+        "4.NF.C.7"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.7",
+       "prompt": "Compare. Write < or >.",
+       "form_prompt": "Compare. Write < or >. 6.73 (a) ___ 2.98 4.5 (b) ___ 4.8 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": ">. <",
+       "accept": [
+        ">. <"
+       ],
+       "paper_answer": ">. <",
+       "answer_full": ">. <.",
+       "points": 1,
+       "help": "Say: \"Compare. Write < or >.\" Read the answer line: \"6.73 blank 2.98 4.5 blank 4.8\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare. Write < or >.\" Read the answer line: \"6.73 blank 2.98 4.5 blank 4.8\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6.73 ___ 2.98 4.5 ___ 4.8",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-post-13.png",
+       "source_lesson": {
+        "id": "G3_Compare_decimals",
+        "title": "Compare decimals",
+        "url": "/lessons/g3-compare-decimals/",
+        "week": "W17",
+        "problem": "You Do 2",
+        "helper": "",
+        "slug": "g3-compare-decimals"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NF-domain-post-14",
+       "n": 14,
+       "ccss": [
+        "4.NF.C.7"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.C.7",
+       "prompt": "True or false? 0.5 < 0.72. Explain why.",
+       "form_prompt": "True or false? 0.5 < 0.72. Explain why.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True. 5 tenths are less than 7 tenths.",
+       "points": 1,
+       "help": "Say: \"True or false? 0.5 < 0.72. Explain why.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"True or false? 0.5 < 0.72. Explain why.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "0.5 < 0.72 True False because",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-nf/img/DOMAIN_G4_NF-domain-post-14.png",
+       "source_lesson": {
+        "id": "G3_Compare_decimals",
+        "title": "Compare decimals",
+        "url": "/lessons/g3-compare-decimals/",
+        "week": "W17",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g3-compare-decimals"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W18"
+        }
+       ]
+      }
+     ],
+     "week": "W18"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "NF",
+ "domain_name": "Number and Operations: Fractions",
+ "blocks": [
+  {
+   "id": "3",
+   "weeks": "W09-W18"
+  }
+ ],
+ "pre_week": "W09",
+ "post_week": "W18",
+ "standards_taught": [
+  "4.NF.A.1",
+  "4.NF.A.2",
+  "4.NF.B.3",
+  "4.NF.B.4",
+  "4.NF.C.5",
+  "4.NF.C.6",
+  "4.NF.C.7"
+ ],
+ "standards_covered": [
+  "4.NF.A.1",
+  "4.NF.A.2",
+  "4.NF.B.3",
+  "4.NF.B.4",
+  "4.NF.C.5",
+  "4.NF.C.6",
+  "4.NF.C.7"
+ ],
+ "standards_uncovered": {},
+ "left_out": {},
+ "dropped": {}
+}

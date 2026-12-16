@@ -1,0 +1,540 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "G5",
+ "slug": "quiz-path-geometry-g5",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Geometry pathway · review day",
+     "paper": "quiz-path-geometry-g5/w01.pdf",
+     "key": "quiz-path-geometry-g5/w01-key.pdf",
+     "html": "quiz-path-geometry-g5/w01.html",
+     "key_html": "quiz-path-geometry-g5/w01-key.html",
+     "pages": 3,
+     "minutes": 12,
+     "merged_weeks": [
+      2
+     ],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g5-the-first-quadrant",
+       "id": "G5_The_first_quadrant",
+       "title": "The first quadrant"
+      },
+      {
+       "slug": "g5-measure-and-classify-angles",
+       "id": "G5_Measure_and_classify_angles",
+       "title": "Measure and classify angles"
+      },
+      {
+       "slug": "g5-calculate-angles",
+       "id": "G5_Calculate_angles",
+       "title": "Calculate angles"
+      },
+      {
+       "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+       "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+       "title": "Classify two-dimensional figures in a hierarchy"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g5 W01",
+        "rule": "count",
+        "msg": "8 questions (pathway: 6)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g5 W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g5 W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g5 W01 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g5 W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g5 W01 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g5 W01 8",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-path-geometry-g5-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "J is (4, 2). K is (4, 7). Write a new point on the same line.",
+       "form_prompt": "J is (4, 2). K is (4, 7). Write a new point on the same line. New ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "(4, 2); (4, 7); (4, 9)",
+       "accept": [
+        "(4, 2); (4, 7); (4, 9)",
+        "(4, 2), (4, 7), (4, 9)"
+       ],
+       "paper_answer": "(4, 2); (4, 7); (4, 9)",
+       "answer_full": "J (4, 2), K (4, 7). Both have x = 4. Any (4, y), e.g. (4, 9).",
+       "points": 1,
+       "help": "J is (4, 2). K is (4, 7). Write a new point on the same line.",
+       "read_aloud": "J is (4, 2). K is (4, 7). Write a new point on the same line.",
+       "model_boxes": false,
+       "answer_line": "New ( ___ , ___ )",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g5/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "slug": "g5-the-first-quadrant",
+        "week": "Week 1",
+        "problem": "You Do 7",
+        "helper": "RG"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g5-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "prompt": "Write the coordinates of A and B.",
+       "form_prompt": "Write the coordinates of A and B. A ( (a) ___ , (b) ___ ) B ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "(4, 7); (8, 2)",
+       "accept": [
+        "(4, 7); (8, 2)",
+        "(4, 7), (8, 2)"
+       ],
+       "paper_answer": "(4, 7); (8, 2)",
+       "answer_full": "A (4, 7); B (8, 2)",
+       "points": 1,
+       "help": "Write the coordinates of A and B.",
+       "read_aloud": "Write the coordinates of A and B.",
+       "model_boxes": false,
+       "answer_line": "A ( ___ , ___ ) B ( ___ , ___ )",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g5/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "slug": "g5-the-first-quadrant",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "RG"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g5-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.C.6"
+       ],
+       "prompt": "Measure the angle.",
+       "form_prompt": "Measure the angle. ___ °",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20",
+       "answer_full": "20",
+       "points": 1,
+       "help": "Measure the angle.",
+       "read_aloud": "Measure the angle.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g5/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G5_Measure_and_classify_angles",
+        "title": "Measure and classify angles",
+        "url": "/lessons/g5-measure-and-classify-angles/",
+        "slug": "g5-measure-and-classify-angles",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "big_pic"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "2",
+        "40": "20"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g5-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.C.5",
+        "4.MD.C.6"
+       ],
+       "prompt": "Circle the type of angle.",
+       "form_prompt": "Circle the type of angle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "acute",
+        "right",
+        "obtuse",
+        "reflex"
+       ],
+       "answer": "obtuse",
+       "accept": [
+        "obtuse"
+       ],
+       "paper_answer": "obtuse",
+       "answer_full": "obtuse",
+       "points": 1,
+       "help": "Circle the type of angle. Is it acute, right, obtuse or reflex?",
+       "read_aloud": "Circle the type of angle. Is it acute, right, obtuse or reflex?",
+       "model_boxes": false,
+       "answer_line": "acute right obtuse reflex",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g5/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G5_Measure_and_classify_angles",
+        "title": "Measure and classify angles",
+        "url": "/lessons/g5-measure-and-classify-angles/",
+        "slug": "g5-measure-and-classify-angles",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "angle"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g5-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "prompt": "Find a.",
+       "form_prompt": "Find a. a = ___ °",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "90",
+       "accept": [
+        "90"
+       ],
+       "paper_answer": "a = 90° − 72° = 18°",
+       "answer_full": "a = 90° − 72° = 18°",
+       "points": 1,
+       "help": "Find a.",
+       "read_aloud": "Find a.",
+       "model_boxes": false,
+       "answer_line": "a = ___ °",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g5/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G5_Calculate_angles",
+        "title": "Calculate angles",
+        "url": "/lessons/g5-calculate-angles/",
+        "slug": "g5-calculate-angles",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "parts_at"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "62": "72",
+        "28": "18"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g5-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.C.7"
+       ],
+       "prompt": "Find a.",
+       "form_prompt": "Find a. a = ___ °",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "90",
+       "accept": [
+        "90"
+       ],
+       "paper_answer": "a = 90° − 52° = 38°",
+       "answer_full": "a = 90° − 52° = 38°",
+       "points": 1,
+       "help": "Find a.",
+       "read_aloud": "Find a.",
+       "model_boxes": false,
+       "answer_line": "a = ___ °",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g5/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G5_Calculate_angles",
+        "title": "Calculate angles",
+        "url": "/lessons/g5-calculate-angles/",
+        "slug": "g5-calculate-angles",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "parts_at"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "62": "52",
+        "28": "38"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g5-w01-7",
+       "n": 7,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Circle True or False. All squares are rhombuses.",
+       "form_prompt": "Circle True or False. All squares are rhombuses.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "answer": "True: a square has 4 equal sides",
+       "accept": [
+        "True: a square has 4 equal sides",
+        "true: a square has 4 equal sides"
+       ],
+       "paper_answer": "True: a square has 4 equal sides",
+       "answer_full": "True: a square has 4 equal sides.",
+       "points": 1,
+       "help": "Circle True or False. All squares are rhombuses. Is it True or False?",
+       "read_aloud": "Circle True or False. All squares are rhombuses. Is it True or False?",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g5/w01.html",
+        "cell": "youdo-6"
+       },
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "quads_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g5-w01-8",
+       "n": 8,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.G.B.3",
+        "5.G.B.4"
+       ],
+       "prompt": "Circle True or False. All rhombuses are parallelograms.",
+       "form_prompt": "Circle True or False. All rhombuses are parallelograms.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
+       ],
+       "answer": "True: a rhombus has 2 pairs of parallel sides",
+       "accept": [
+        "True: a rhombus has 2 pairs of parallel sides",
+        "true: a rhombus has 2 pairs of parallel sides"
+       ],
+       "paper_answer": "True: a rhombus has 2 pairs of parallel sides",
+       "answer_full": "True: a rhombus has 2 pairs of parallel sides.",
+       "points": 1,
+       "help": "Circle True or False. All rhombuses are parallelograms. Is it True or False?",
+       "read_aloud": "Circle True or False. All rhombuses are parallelograms. Is it True or False?",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g5/w01.html",
+        "cell": "youdo-7"
+       },
+       "source_lesson": {
+        "id": "G5_Classify_two_dimensional_figures_in_a_hierarchy",
+        "title": "Classify two-dimensional figures in a hierarchy",
+        "url": "/lessons/g5-classify-two-dimensional-figures-in-a-hierarchy/",
+        "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "quads_row"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "geometry",
+ "strand_name": "Geometry",
+ "lessons_per_week": 3,
+ "skipped_optional": [
+  "g5-draw-shapes-accurately"
+ ],
+ "left_out": []
+}

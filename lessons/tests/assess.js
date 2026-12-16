@@ -34,9 +34,72 @@
     if (!P) P = Promise.all([
       fetch(root + T0 + 'index.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
       fetch(root + 'lessons/intervention/intervention_units.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
-      fetch(root + T0 + 'forms-manifest.json').then(r => (r.ok ? r.json() : {})).catch(() => ({}))
-    ]).then(([T, IU, F]) => { paperDirs(T); return { T, IU, F }; });
+      fetch(root + T0 + 'forms-manifest.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
+      fetch(root + T0 + 'weekly-quizzes.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
+      fetch(root + T0 + 'domain-exams.json').then(r => (r.ok ? r.json() : {})).catch(() => ({}))
+    ]).then(([T, IU, F, W, D]) => { paperDirs(T); ROOT = root; return { T, IU, F, W, D }; });
     return P;
+  }
+  let ROOT = '';
+
+  /* ---------- the rebuilt assessments (Tim, 13 Dec, mockups handoff/mockups/decisions v4 and assess-wiring 1-7)
+     Weekly quiz: one PDF per week (weekly-quizzes.json; grade level per grade, pacing and week; pathway per strand, grade
+     and review-day week). Domain exam: pre on day 1 of the domain, post at its end (domain-exams.json). Strand placement test:
+     the strand test (Form A or B), once per strand. Step check: a rung's Before (rung-pre), After A (rung-post) and After B
+     (rung-postb, only for students who missed After A); Grades 4 and 5 of Fractions also have the Decimals and Percents
+     check (strand id decimals-percents). Every href is site-relative. */
+  const sRel = h => (h ? href(String(h).replace(/^lessons\/tests\//, '')) : '');
+  const keyOfPdf = h => (h ? String(h).replace(/\.pdf$/i, '-key.pdf') : '');
+  // the grade level weekly quiz of one grade, pacing and week (number), or null
+  function weeklyQuiz(W, grade, pacing, week) {
+    const g = normG(grade), p = String(pacing || '').toLowerCase();
+    const q = ((W && W.quizzes) || []).find(x => x.kind === 'grade' && normG(x.grade) === g && x.pacing === p && +x.week === +week);
+    return q ? quizOut(q) : null;
+  }
+  // the pathway review-day quizzes of one strand and grade, in week order
+  function pathQuizzes(W, strand, grade) {
+    const g = normG(grade);
+    return ((W && W.quizzes) || []).filter(x => x.kind === 'pathway' && x.strand === strand && normG(x.grade) === g).sort((a, b) => a.week - b.week).map(quizOut);
+  }
+  const quizOut = q => ({ week: +q.week, title: q.title || 'Week ' + q.week + ' quiz', sub: q.subtitle || '', paper: sRel((q.files || {}).paper), key: sRel((q.files || {}).key || keyOfPdf((q.files || {}).paper)),
+    ccss: (q.ccss || []).filter((c, i, a) => a.findIndex(y => y.toUpperCase() === c.toUpperCase()) === i), lessons: q.lessons || [], questions: q.questions || 0 });
+  // the CCSS domain exam of one grade and domain (CC, OA, NBT, NF, MD, G), or null
+  function domainExam(D, grade, dom) {
+    const g = normG(grade), e = ((D && D.exams) || []).find(x => normG(x.grade) === g && String(x.domain).toUpperCase() === String(dom || '').toUpperCase());
+    if (!e) return null;
+    const f = e.files || {};
+    return { name: e.name, slug: e.slug, pre: sRel(f.pre), preKey: sRel(f.pre_key), post: sRel(f.post), postKey: sRel(f.post_key), ccss: e.standards_covered || e.standards_taught || [], minutes: e.minutes || 0, preWeek: e.pre_week, postWeek: e.post_week };
+  }
+  // the placement check of a strand: {A, AKey, B, BKey}
+  const placement = (T, slug) => pick(strandTest(T, slug));
+  // a rung's step checks: [{part, slug, name, before, beforeKey, afterA, afterAKey, afterB, afterBKey, items}] (one, or two for
+  // Fractions at Grades 4 and 5: Part 1 Fractions, Part 2 Decimals and Percents)
+  const PART2 = { 'fractions-decimals-percentages': 'decimals-percents' };
+  function stepChecks(T, slug, grade) {
+    const g = normG(grade), R = ((T.rung_tests || {}).rungs || []), out = [];
+    [slug, PART2[slug]].filter(Boolean).forEach(sl => {
+      const o = R.find(x => (x.strand_slug || x.strand) === sl && normG(x.grade) === g); if (!o) return;
+      const f = o.files || {}, P = k => sRel((f[k] || {}).paper), K = k => sRel((f[k] || {}).key);
+      out.push({ slug: sl, name: o.part || o.strand_name || sl, before: P('pre'), beforeKey: K('pre'), afterA: P('post'), afterAKey: K('post'), afterB: P('post_B'), afterBKey: K('post_B'), items: o.items ? sRel(o.items) : '' });
+    });
+    return out;
+  }
+  // the CCSS codes of one paper (from the items.json beside it): Promise<[code]>, [] when there is no list
+  const CC = {};
+  function ccssOf(paper, items) {
+    if (!paper) return Promise.resolve([]);
+    const src = items || paper.replace(/[^/]*$/, 'items.json');
+    if (!(src in CC)) CC[src] = fetch(ROOT + src).then(r => (r.ok ? r.json() : null)).catch(() => null);
+    const want = paper.replace(/^lessons\/tests\//, '');
+    return CC[src].then(d => {
+      if (!d) return [];
+      let hit = null;
+      (function walk(o) { if (hit || !o || typeof o !== 'object') return; if (Array.isArray(o)) { o.forEach(walk); return; }
+        if (typeof o.paper === 'string' && o.paper.replace(/^lessons\/tests\//, '') === want && Array.isArray(o.items)) { hit = o; return; }
+        Object.keys(o).forEach(k => walk(o[k])); })(d.versions || d);
+      const L = []; ((hit && hit.items) || []).forEach(it => (it.ccss || []).forEach(c => { if (!L.some(y => y.toUpperCase() === c.toUpperCase())) L.push(c); }));
+      return L.sort();
+    });
   }
 
   // the strand test: Form A (pre), Form B (post) and their keys
@@ -99,11 +162,12 @@
     return ids.map(id => Object.assign({ unit: id }, (IU.units || {})[id] || {}));
   }
 
+  // Tim, 13 Dec: the rebuilt types. The strand assessment before every unit is gone: the placement check is given once per strand.
   const WHEN = {
-    grade: ['Day 1: the unit pre-assessment, in the version that matches the student\'s pacing (Standard, Priority or Essential).',
-            'Last day: the unit post-assessment, in the same version, and at the end of the domain the CCSS assessment.'],
-    intervention: ['Day 1: the strand assessment for this unit\'s strand (alternate Form A and Form B from unit to unit), then the rung pre-assessment at the grade where the strand assessment places the student.',
-                   'Last day: the rung post-assessment.']
+    grade: ['Day 1 of a domain: the CCSS domain assessment (pre). The unit pre-assessment on the unit\'s first day (day 2 when the domain assessment is on day 1), in the version that matches the pacing (Standard, Priority or Essential).',
+            'End of each week: the weekly quiz. Last day of the unit: the unit post-assessment, and at the end of the domain the CCSS domain assessment (post).'],
+    intervention: ['Once per strand, at the start: the strand placement test (Form A or Form B). It shows the grade where each student starts.',
+                   'Each grade: the step check Before on the first day, a weekly quiz on each review day, After A on the last day, and After B only for students who missed After A.']
   };
 
   /* ---------- one look for every assessment on the site (Tim, 30 Nov: layout E with F's checklist) ----------
@@ -228,6 +292,6 @@
     const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = me.src.replace(/assess\.js(\?.*)?$/, 'assess.css'); l.dataset.assessCss = '1'; document.head.appendChild(l);
   })();
 
-  window.AwsajAssess = { load, strandTest, unitIds, unitTests, rungTests, siteUnits, links, gname, WHEN,
+  window.AwsajAssess = { load, weeklyQuiz, pathQuizzes, domainExam, placement, stepChecks, ccssOf, strandTest, unitIds, unitTests, rungTests, siteUnits, links, gname, WHEN,
     pick, strip, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
 })();
