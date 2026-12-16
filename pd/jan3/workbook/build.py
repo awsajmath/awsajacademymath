@@ -135,7 +135,7 @@ page(head('Part 2 · Pathways', 'Two pathways',
           'Every student is on the grade level pathway or the intervention pathway. The switch is in the top bar.') +
      guess('How many strands does the Intervention pathway have?', [('A', '4 strands'), ('B', '8 strands'), ('C', '12 strands')]) +
      '<h2><span class="sq">A</span>Grade level pathway</h2>' +
-     shot('wb-grade1.png', (0, 0, 100, 34), [(1, 50.0, 5.0)]) + '<div style="height:5px"></div>' + shot('wb-grade1.png', (0, 76, 100, 24), [(2, 19.2, 88.5), (3, 37.4, 88.5), (4, 56.2, 88.5)], boxes=[(0.6, 87.8, 56.0, 7.0)]) +
+     shot('wb-grade1.png', (0, 0, 100, 34), [(1, 66.0, 5.4)]) + '<div style="height:5px"></div>' + shot('wb-grade1.png', (0, 76, 100, 24), [(2, 21.0, 88.6), (3, 40.6, 88.6), (4, 60.8, 88.6)]) +
      '<div class="cols" style="margin-top:6px"><div>' +
      onscreen([(1, 'This week', 'The domain you teach now. Grade 1: Measurement and Data.'),
                (2, 'Standard', 'Every lesson. About 4 new lessons a week.'),
@@ -143,7 +143,7 @@ page(head('Part 2 · Pathways', 'Two pathways',
                (4, 'Essential', 'About 2 new lessons a week.')]) +
      '<p style="margin-top:4px">All three paces finish the domain together. A class or group can move up or down when it needs to.</p></div><div>'
      '<h2 style="margin-top:0"><span class="sq">B</span>Intervention pathway</h2>' +
-     shot('wb-int.png', (0, 8, 62, 52), [(5, 4.0, 13.5), (6, 56.0, 19.5), (6, 12.0, 52.5)], boxes=[(50.3, 11.6, 11.4, 15.2)]) +
+     shot('wb-int.png', (0, 8, 62, 54), [(5, 1.6, 10.2), (6, 51.0, 10.2), (6, 1.6, 55.6)], boxes=[(50.3, 11.1, 11.4, 15.2)]) +
      onscreen([(5, '8 strands', 'Counting and Place Value to Operations and Algebra.'),
                (6, 'A ladder', 'One rung for each grade, PK4 to Grade 5. The strand assessment shows where a student starts.')]) +
      '<p>An intervention group ends when that topic ends in the grade calendar.</p></div></div>' +
