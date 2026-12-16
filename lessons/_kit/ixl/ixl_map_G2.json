@@ -1,0 +1,2598 @@
+{
+ "grade": "G2",
+ "skills": {
+  "0": {
+   "l": [
+    "g2-represent-numbers-to-100"
+   ],
+   "fit": "close"
+  },
+  "1": {
+   "l": [
+    "g2-number-line-to-100"
+   ],
+   "fit": "close"
+  },
+  "2": {
+   "l": [
+    "g2-number-line-to-1000"
+   ],
+   "fit": "close"
+  },
+  "3": {
+   "l": [
+    "g2-number-line-to-1000",
+    "g2-estimate-on-a-number-line-to-1000"
+   ],
+   "fit": "close"
+  },
+  "4": {
+   "l": [
+    "g2-find-1-10-or-100-more-or-less"
+   ],
+   "fit": "close"
+  },
+  "5": {
+   "l": [
+    "g2-compare-numbers-to-1000"
+   ],
+   "fit": "close"
+  },
+  "6": {
+   "l": [
+    "g2-order-numbers-to-1000"
+   ],
+   "fit": "close"
+  },
+  "7": {
+   "l": [
+    "g2-compare-numbers-to-1000",
+    "g2-number-line-to-1000"
+   ],
+   "fit": "close"
+  },
+  "8": {
+   "l": [
+    "g2-compare-numbers-to-1000"
+   ],
+   "fit": "close"
+  },
+  "9": {
+   "l": [
+    "g2-order-numbers-to-1000",
+    "g2-number-line-to-1000"
+   ],
+   "fit": "close"
+  },
+  "10": {
+   "l": [
+    "g2-order-numbers-to-1000"
+   ],
+   "fit": "close"
+  },
+  "11": {
+   "l": [
+    "g2-order-numbers-to-1000"
+   ],
+   "fit": "close"
+  },
+  "12": {
+   "l": [
+    "g2-order-numbers-to-1000"
+   ],
+   "fit": "close"
+  },
+  "13": {
+   "l": [
+    "g2-multiples-of-2"
+   ],
+   "fit": "close"
+  },
+  "14": {
+   "l": [
+    "g2-multiples-of-5-and-10"
+   ],
+   "fit": "close"
+  },
+  "15": {
+   "l": [
+    "g2-multiples-of-5-and-10",
+    "g2-multiples-of-10"
+   ],
+   "fit": "close"
+  },
+  "16": {
+   "l": [
+    "g2-multiples-of-5-and-10"
+   ],
+   "fit": "close"
+  },
+  "17": {
+   "l": [
+    "g2-multiples-of-2",
+    "g2-multiples-of-5-and-10"
+   ],
+   "fit": "close"
+  },
+  "18": {
+   "l": [
+    "g2-multiples-of-5-and-10",
+    "g2-multiplication-equal-groups"
+   ],
+   "fit": "close"
+  },
+  "19": {
+   "l": [
+    "g2-multiples-of-2",
+    "g2-multiples-of-5-and-10"
+   ],
+   "fit": "close"
+  },
+  "20": {
+   "l": [
+    "g2-multiples-of-5-and-10"
+   ],
+   "fit": "close"
+  },
+  "21": {
+   "l": [
+    "g2-multiples-of-2",
+    "g2-multiples-of-5-and-10"
+   ],
+   "fit": "close"
+  },
+  "22": {
+   "l": [
+    "g2-multiples-of-5-and-10"
+   ],
+   "fit": "close"
+  },
+  "23": {
+   "l": [
+    "g2-find-1-10-or-100-more-or-less"
+   ],
+   "fit": "close"
+  },
+  "24": {
+   "l": [
+    "g2-find-1-10-or-100-more-or-less",
+    "g2-multiples-of-5-and-10"
+   ],
+   "fit": "close"
+  },
+  "25": {
+   "l": [
+    "g2-find-1-10-or-100-more-or-less",
+    "g2-multiples-of-5-and-10"
+   ],
+   "fit": "close"
+  },
+  "26": {
+   "l": [
+    "g2-find-1-10-or-100-more-or-less",
+    "g2-multiples-of-2"
+   ],
+   "fit": "close"
+  },
+  "27": {
+   "l": [
+    "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
+   ],
+   "fit": "loose"
+  },
+  "28": {
+   "l": [
+    "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
+   ],
+   "fit": "close"
+  },
+  "29": {
+   "l": [
+    "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
+   ],
+   "fit": "close"
+  },
+  "30": {
+   "l": [
+    "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
+   ],
+   "fit": "close"
+  },
+  "31": {
+   "l": [
+    "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
+   ],
+   "fit": "close"
+  },
+  "32": {
+   "l": [
+    "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
+   ],
+   "fit": "close"
+  },
+  "33": {
+   "l": [
+    "g2-roman-numerals-to-12"
+   ],
+   "fit": "close"
+  },
+  "34": {
+   "l": [
+    "g2-odd-and-even-numbers"
+   ],
+   "fit": "close"
+  },
+  "35": {
+   "l": [
+    "g2-odd-and-even-numbers"
+   ],
+   "fit": "close"
+  },
+  "36": {
+   "l": [
+    "g2-odd-and-even-numbers"
+   ],
+   "fit": "close"
+  },
+  "37": {
+   "l": [
+    "g2-odd-and-even-numbers"
+   ],
+   "fit": "close"
+  },
+  "38": {
+   "l": [
+    "g2-odd-and-even-numbers"
+   ],
+   "fit": "close"
+  },
+  "39": {
+   "l": [
+    "g2-odd-and-even-numbers"
+   ],
+   "fit": "close"
+  },
+  "40": {
+   "l": [
+    "g2-odd-and-even-numbers"
+   ],
+   "fit": "close"
+  },
+  "41": {
+   "l": [
+    "g2-odd-and-even-numbers"
+   ],
+   "fit": "close"
+  },
+  "42": {
+   "l": [
+    "g2-doubling-and-halving"
+   ],
+   "fit": "close"
+  },
+  "43": {
+   "l": [
+    "g2-doubling-and-halving"
+   ],
+   "fit": "close"
+  },
+  "44": {
+   "l": [
+    "g2-doubling-and-halving"
+   ],
+   "fit": "close"
+  },
+  "45": {
+   "l": [
+    "g2-doubling-and-halving"
+   ],
+   "fit": "loose"
+  },
+  "46": {
+   "l": [
+    "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
+   ],
+   "fit": "close"
+  },
+  "47": {
+   "l": [
+    "g2-add-and-subtract-1s"
+   ],
+   "fit": "loose"
+  },
+  "48": {
+   "l": [
+    "g2-add-1s-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "49": {
+   "l": [
+    "g2-add-and-subtract-1s"
+   ],
+   "fit": "loose"
+  },
+  "50": {
+   "l": [
+    "g2-apply-number-bonds-within-10"
+   ],
+   "fit": "close"
+  },
+  "51": {
+   "l": [
+    "g2-add-1s-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "52": {
+   "l": [
+    "g2-apply-number-bonds-within-10"
+   ],
+   "fit": "loose"
+  },
+  "53": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "54": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "55": {
+   "l": [
+    "g2-apply-number-bonds-within-10"
+   ],
+   "fit": "close"
+  },
+  "56": {
+   "l": [
+    "g2-apply-number-bonds-within-10"
+   ],
+   "fit": "loose"
+  },
+  "57": {
+   "l": [
+    "g2-apply-number-bonds-within-10"
+   ],
+   "fit": "loose"
+  },
+  "58": {
+   "l": [
+    "g2-add-up-to-four-two-digit-numbers"
+   ],
+   "fit": "loose"
+  },
+  "59": {
+   "l": [
+    "g2-add-up-to-four-two-digit-numbers",
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "loose"
+  },
+  "60": {
+   "l": [
+    "g2-add-up-to-four-two-digit-numbers"
+   ],
+   "fit": "loose"
+  },
+  "61": {
+   "l": [
+    "g2-add-up-to-four-two-digit-numbers",
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "loose"
+  },
+  "62": {
+   "l": [
+    "g2-doubling-and-halving"
+   ],
+   "fit": "loose"
+  },
+  "63": {
+   "l": [
+    "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
+   ],
+   "fit": "close"
+  },
+  "64": {
+   "l": [
+    "g2-subtract-1s-across-a-10"
+   ],
+   "fit": "loose"
+  },
+  "65": {
+   "l": [
+    "g2-subtract-1s-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "66": {
+   "l": [
+    "g2-subtract-1s-across-a-10"
+   ],
+   "fit": "loose"
+  },
+  "67": {
+   "l": [
+    "g2-subtract-1s-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "68": {
+   "l": [
+    "g2-add-and-subtract-1s"
+   ],
+   "fit": "loose"
+  },
+  "69": {
+   "l": [
+    "g2-apply-number-bonds-within-10"
+   ],
+   "fit": "close"
+  },
+  "70": {
+   "l": [
+    "g2-subtract-1s-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "71": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "72": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "73": {
+   "l": [
+    "g2-apply-number-bonds-within-10"
+   ],
+   "fit": "close"
+  },
+  "74": {
+   "l": [
+    "g2-apply-number-bonds-within-10"
+   ],
+   "fit": "loose"
+  },
+  "75": {
+   "l": [
+    "g2-apply-number-bonds-within-10"
+   ],
+   "fit": "loose"
+  },
+  "76": {
+   "l": [
+    "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
+   ],
+   "fit": "close"
+  },
+  "77": {
+   "l": [
+    "g2-add-1s-across-a-10",
+    "g2-subtract-1s-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "78": {
+   "l": [
+    "g2-apply-number-bonds-within-10"
+   ],
+   "fit": "close"
+  },
+  "79": {
+   "l": [
+    "g2-apply-number-bonds-within-10"
+   ],
+   "fit": "loose"
+  },
+  "80": {
+   "l": [
+    "g2-apply-number-bonds-within-10"
+   ],
+   "fit": "loose"
+  },
+  "81": {
+   "l": [
+    "g2-spot-the-pattern"
+   ],
+   "fit": "loose"
+  },
+  "82": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "83": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "84": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "85": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "86": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "87": {
+   "l": [
+    "g2-solve-two-step-word-problems-identifying-both-operations"
+   ],
+   "fit": "close"
+  },
+  "88": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "loose"
+  },
+  "89": {
+   "l": [
+    "g2-represent-numbers-to-100"
+   ],
+   "fit": "close"
+  },
+  "90": {
+   "l": [
+    "g2-represent-numbers-to-1000",
+    "g2-hundreds-tens-and-ones"
+   ],
+   "fit": "close"
+  },
+  "91": {
+   "l": [
+    "g2-represent-numbers-to-1000"
+   ],
+   "fit": "loose"
+  },
+  "92": {
+   "l": [
+    "g2-hundreds-tens-and-ones"
+   ],
+   "fit": "close"
+  },
+  "93": {
+   "l": [
+    "g2-partition-numbers-to-100"
+   ],
+   "fit": "close"
+  },
+  "94": {
+   "l": [
+    "g2-hundreds-tens-and-ones"
+   ],
+   "fit": "close"
+  },
+  "95": {
+   "l": [
+    "g2-hundreds-tens-and-ones"
+   ],
+   "fit": "loose"
+  },
+  "96": {
+   "l": [
+    "g2-represent-numbers-to-100"
+   ],
+   "fit": "close"
+  },
+  "97": {
+   "l": [
+    "g2-flexible-partitioning-of-numbers-to-1000"
+   ],
+   "fit": "close"
+  },
+  "98": {
+   "l": [
+    "g2-flexible-partitioning-of-numbers-to-1000"
+   ],
+   "fit": "close"
+  },
+  "99": {
+   "l": [
+    "g2-hundreds-tens-and-ones"
+   ],
+   "fit": "close"
+  },
+  "100": {
+   "l": [
+    "g2-hundreds"
+   ],
+   "fit": "close"
+  },
+  "101": {
+   "l": [
+    "g2-hundreds",
+    "g2-flexible-partitioning-of-numbers-to-1000"
+   ],
+   "fit": "close"
+  },
+  "102": {
+   "l": [
+    "g2-partition-numbers-to-1000",
+    "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
+   ],
+   "fit": "close"
+  },
+  "103": {
+   "l": [
+    "g2-partition-numbers-to-1000",
+    "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
+   ],
+   "fit": "close"
+  },
+  "104": {
+   "l": [
+    "g2-flexible-partitioning-of-numbers-to-1000"
+   ],
+   "fit": "close"
+  },
+  "105": {
+   "l": [
+    "g2-hundreds-tens-and-ones"
+   ],
+   "fit": "close"
+  },
+  "106": {
+   "l": [
+    "g2-add-1s-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "107": {
+   "l": [
+    "g2-add-and-subtract-1s"
+   ],
+   "fit": "close"
+  },
+  "108": {
+   "l": [
+    "g2-add-1s-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "109": {
+   "l": [
+    "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
+   ],
+   "fit": "close"
+  },
+  "110": {
+   "l": [
+    "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
+   ],
+   "fit": "close"
+  },
+  "111": {
+   "l": [
+    "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+    "g2-make-decisions"
+   ],
+   "fit": "close"
+  },
+  "112": {
+   "l": [
+    "g2-make-decisions"
+   ],
+   "fit": "close"
+  },
+  "113": {
+   "l": [
+    "g2-add-two-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "114": {
+   "l": [
+    "g2-add-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "115": {
+   "l": [
+    "g2-add-two-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "116": {
+   "l": [
+    "g2-add-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "117": {
+   "l": [
+    "g2-add-and-subtract-1s"
+   ],
+   "fit": "close"
+  },
+  "118": {
+   "l": [
+    "g2-add-1s-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "119": {
+   "l": [
+    "g2-add-and-subtract-10s"
+   ],
+   "fit": "close"
+  },
+  "120": {
+   "l": [
+    "g2-add-two-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "121": {
+   "l": [
+    "g2-add-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "122": {
+   "l": [
+    "g2-add-two-numbers-no-exchange",
+    "g2-add-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "123": {
+   "l": [
+    "g2-add-two-numbers-no-exchange",
+    "g2-add-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "124": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "125": {
+   "l": [
+    "g2-add-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "126": {
+   "l": [
+    "g2-inverse-operations",
+    "g2-complements-to-100"
+   ],
+   "fit": "close"
+  },
+  "127": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "128": {
+   "l": [
+    "g2-inverse-operations"
+   ],
+   "fit": "loose"
+  },
+  "129": {
+   "l": [
+    "g2-add-two-numbers-across-a-100"
+   ],
+   "fit": "close"
+  },
+  "130": {
+   "l": [
+    "g2-add-two-numbers-across-a-100"
+   ],
+   "fit": "close"
+  },
+  "131": {
+   "l": [
+    "g2-add-up-to-four-two-digit-numbers"
+   ],
+   "fit": "close"
+  },
+  "132": {
+   "l": [
+    "g2-add-up-to-four-two-digit-numbers",
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "133": {
+   "l": [
+    "g2-add-up-to-four-two-digit-numbers"
+   ],
+   "fit": "close"
+  },
+  "134": {
+   "l": [
+    "g2-add-up-to-four-two-digit-numbers"
+   ],
+   "fit": "close"
+  },
+  "135": {
+   "l": [
+    "g2-add-up-to-four-two-digit-numbers"
+   ],
+   "fit": "close"
+  },
+  "136": {
+   "l": [
+    "g2-subtract-1s-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "137": {
+   "l": [
+    "g2-add-and-subtract-1s"
+   ],
+   "fit": "close"
+  },
+  "138": {
+   "l": [
+    "g2-subtract-1s-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "139": {
+   "l": [
+    "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
+   ],
+   "fit": "close"
+  },
+  "140": {
+   "l": [
+    "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
+   ],
+   "fit": "close"
+  },
+  "141": {
+   "l": [
+    "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+    "g2-make-decisions"
+   ],
+   "fit": "close"
+  },
+  "142": {
+   "l": [
+    "g2-make-decisions"
+   ],
+   "fit": "close"
+  },
+  "143": {
+   "l": [
+    "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones"
+   ],
+   "fit": "close"
+  },
+  "144": {
+   "l": [
+    "g2-subtract-two-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "145": {
+   "l": [
+    "g2-subtract-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "146": {
+   "l": [
+    "g2-subtract-two-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "147": {
+   "l": [
+    "g2-subtract-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "148": {
+   "l": [
+    "g2-add-and-subtract-1s"
+   ],
+   "fit": "close"
+  },
+  "149": {
+   "l": [
+    "g2-subtract-1s-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "150": {
+   "l": [
+    "g2-add-and-subtract-1s",
+    "g2-subtract-1s-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "151": {
+   "l": [
+    "g2-add-and-subtract-10s"
+   ],
+   "fit": "close"
+  },
+  "152": {
+   "l": [
+    "g2-subtract-two-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "153": {
+   "l": [
+    "g2-subtract-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "154": {
+   "l": [
+    "g2-subtract-two-numbers-no-exchange",
+    "g2-subtract-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "155": {
+   "l": [
+    "g2-subtract-two-numbers-no-exchange",
+    "g2-subtract-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "156": {
+   "l": [
+    "g2-subtract-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "157": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "158": {
+   "l": [
+    "g2-inverse-operations"
+   ],
+   "fit": "close"
+  },
+  "159": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "160": {
+   "l": [
+    "g2-inverse-operations"
+   ],
+   "fit": "loose"
+  },
+  "161": {
+   "l": [
+    "g2-add-two-numbers-across-a-10",
+    "g2-subtract-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "162": {
+   "l": [
+    "g2-add-two-numbers-across-a-10",
+    "g2-subtract-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "163": {
+   "l": [
+    "g2-inverse-operations"
+   ],
+   "fit": "loose"
+  },
+  "164": {
+   "l": [
+    "g2-make-connections"
+   ],
+   "fit": "loose"
+  },
+  "165": {
+   "l": [
+    "g2-inverse-operations"
+   ],
+   "fit": "close"
+  },
+  "166": {
+   "l": [
+    "g2-inverse-operations"
+   ],
+   "fit": "close"
+  },
+  "167": {
+   "l": [
+    "g2-inverse-operations"
+   ],
+   "fit": "loose"
+  },
+  "168": {
+   "l": [
+    "g2-inverse-operations"
+   ],
+   "fit": "loose"
+  },
+  "169": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "170": {
+   "l": [
+    "g2-make-connections"
+   ],
+   "fit": "loose"
+  },
+  "171": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "172": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "173": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "174": {
+   "l": [
+    "g2-solve-two-step-word-problems-identifying-both-operations"
+   ],
+   "fit": "close"
+  },
+  "175": {
+   "l": [
+    "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+    "g2-add-two-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "176": {
+   "l": [
+    "g2-add-two-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "177": {
+   "l": [
+    "g2-make-decisions"
+   ],
+   "fit": "close"
+  },
+  "178": {
+   "l": [
+    "g2-add-two-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "179": {
+   "l": [
+    "g2-add-two-numbers-across-a-10",
+    "g2-add-two-numbers-across-a-100"
+   ],
+   "fit": "close"
+  },
+  "180": {
+   "l": [
+    "g2-add-two-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "181": {
+   "l": [
+    "g2-add-two-numbers-across-a-10",
+    "g2-add-two-numbers-across-a-100"
+   ],
+   "fit": "close"
+  },
+  "182": {
+   "l": [
+    "g2-add-two-numbers-no-exchange",
+    "g2-add-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "183": {
+   "l": [
+    "g2-find-1-10-or-100-more-or-less"
+   ],
+   "fit": "close"
+  },
+  "184": {
+   "l": [
+    "g2-add-and-subtract-100s"
+   ],
+   "fit": "close"
+  },
+  "185": {
+   "l": [
+    "g2-add-10s-across-a-100",
+    "g2-add-and-subtract-100s"
+   ],
+   "fit": "close"
+  },
+  "186": {
+   "l": [
+    "g2-add-two-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "187": {
+   "l": [
+    "g2-add-two-numbers-across-a-10",
+    "g2-add-two-numbers-across-a-100"
+   ],
+   "fit": "close"
+  },
+  "188": {
+   "l": [
+    "g2-add-2-digit-and-3-digit-numbers",
+    "g2-add-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "189": {
+   "l": [
+    "g2-add-two-numbers-across-a-10",
+    "g2-add-two-numbers-across-a-100"
+   ],
+   "fit": "close"
+  },
+  "190": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models",
+    "g2-add-two-numbers-across-a-100"
+   ],
+   "fit": "close"
+  },
+  "191": {
+   "l": [
+    "g2-inverse-operations"
+   ],
+   "fit": "close"
+  },
+  "192": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "193": {
+   "l": [
+    "g2-add-two-numbers-across-a-10",
+    "g2-add-two-numbers-across-a-100"
+   ],
+   "fit": "close"
+  },
+  "194": {
+   "l": [
+    "g2-inverse-operations"
+   ],
+   "fit": "loose"
+  },
+  "195": {
+   "l": [
+    "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+    "g2-subtract-two-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "196": {
+   "l": [
+    "g2-subtract-two-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "197": {
+   "l": [
+    "g2-make-decisions"
+   ],
+   "fit": "close"
+  },
+  "198": {
+   "l": [
+    "g2-subtract-two-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "199": {
+   "l": [
+    "g2-subtract-two-numbers-across-a-10",
+    "g2-subtract-two-numbers-across-a-100"
+   ],
+   "fit": "close"
+  },
+  "200": {
+   "l": [
+    "g2-subtract-two-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "201": {
+   "l": [
+    "g2-subtract-two-numbers-across-a-10",
+    "g2-subtract-two-numbers-across-a-100"
+   ],
+   "fit": "close"
+  },
+  "202": {
+   "l": [
+    "g2-subtract-two-numbers-no-exchange",
+    "g2-subtract-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "203": {
+   "l": [
+    "g2-find-1-10-or-100-more-or-less"
+   ],
+   "fit": "close"
+  },
+  "204": {
+   "l": [
+    "g2-add-and-subtract-100s"
+   ],
+   "fit": "close"
+  },
+  "205": {
+   "l": [
+    "g2-subtract-10s-across-a-100",
+    "g2-add-and-subtract-100s"
+   ],
+   "fit": "close"
+  },
+  "206": {
+   "l": [
+    "g2-subtract-two-numbers-across-a-100"
+   ],
+   "fit": "close"
+  },
+  "207": {
+   "l": [
+    "g2-subtract-two-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "208": {
+   "l": [
+    "g2-subtract-two-numbers-across-a-10",
+    "g2-subtract-two-numbers-across-a-100"
+   ],
+   "fit": "close"
+  },
+  "209": {
+   "l": [
+    "g2-subtract-a-2-digit-number-from-a-3-digit-number",
+    "g2-subtract-two-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "210": {
+   "l": [
+    "g2-subtract-two-numbers-across-a-10",
+    "g2-subtract-two-numbers-across-a-100"
+   ],
+   "fit": "close"
+  },
+  "211": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models",
+    "g2-subtract-two-numbers-across-a-100"
+   ],
+   "fit": "close"
+  },
+  "212": {
+   "l": [
+    "g2-inverse-operations"
+   ],
+   "fit": "close"
+  },
+  "213": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "214": {
+   "l": [
+    "g2-inverse-operations"
+   ],
+   "fit": "loose"
+  },
+  "215": {
+   "l": [
+    "g2-add-two-numbers-no-exchange",
+    "g2-subtract-two-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "216": {
+   "l": [
+    "g2-make-decisions"
+   ],
+   "fit": "close"
+  },
+  "217": {
+   "l": [
+    "g2-add-two-numbers-across-a-100",
+    "g2-subtract-two-numbers-across-a-100"
+   ],
+   "fit": "close"
+  },
+  "218": {
+   "l": [
+    "g2-add-two-numbers-across-a-100",
+    "g2-subtract-two-numbers-across-a-100"
+   ],
+   "fit": "close"
+  },
+  "219": {
+   "l": [
+    "g2-solve-one-step-word-problems-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "220": {
+   "l": [
+    "g2-make-connections"
+   ],
+   "fit": "loose"
+  },
+  "221": {
+   "l": [
+    "g2-multiplication-equal-groups"
+   ],
+   "fit": "close"
+  },
+  "222": {
+   "l": [
+    "g2-multiplication-equal-groups"
+   ],
+   "fit": "close"
+  },
+  "223": {
+   "l": [
+    "g2-multiplication-equal-groups"
+   ],
+   "fit": "close"
+  },
+  "224": {
+   "l": [
+    "g2-use-arrays"
+   ],
+   "fit": "close"
+  },
+  "225": {
+   "l": [
+    "g2-use-arrays"
+   ],
+   "fit": "close"
+  },
+  "226": {
+   "l": [
+    "g2-multiplication-equal-groups"
+   ],
+   "fit": "close"
+  },
+  "227": {
+   "l": [
+    "g2-multiplication-equal-groups"
+   ],
+   "fit": "close"
+  },
+  "228": {
+   "l": [
+    "g2-inverse-operations"
+   ],
+   "fit": "close"
+  },
+  "229": {
+   "l": [
+    "g2-inverse-operations"
+   ],
+   "fit": "close"
+  },
+  "230": {
+   "l": [
+    "g2-inverse-operations"
+   ],
+   "fit": "close"
+  },
+  "231": {
+   "l": [
+    "g2-inverse-operations"
+   ],
+   "fit": "close"
+  },
+  "232": {
+   "l": [
+    "g2-inverse-operations"
+   ],
+   "fit": "loose"
+  },
+  "233": {
+   "l": [
+    "g2-estimate-answers"
+   ],
+   "fit": "loose"
+  },
+  "234": {
+   "l": [
+    "g2-estimate-answers"
+   ],
+   "fit": "loose"
+  },
+  "235": {
+   "l": [
+    "g2-estimate-answers"
+   ],
+   "fit": "loose"
+  },
+  "236": {
+   "l": [
+    "g2-estimate-answers"
+   ],
+   "fit": "close"
+  },
+  "237": {
+   "l": [
+    "g2-estimate-answers"
+   ],
+   "fit": "close"
+  },
+  "238": {
+   "l": [
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "239": {
+   "l": [
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "240": {
+   "l": [
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "241": {
+   "l": [
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "242": {
+   "l": [
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "243": {
+   "l": [
+    "g2-convert-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "244": {
+   "l": [
+    "g2-convert-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "245": {
+   "l": [
+    "g2-convert-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "246": {
+   "l": [
+    "g2-convert-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "247": {
+   "l": [
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "248": {
+   "l": [
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "249": {
+   "l": [
+    "g2-find-change-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "250": {
+   "l": [
+    "g2-find-change-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "251": {
+   "l": [
+    "g2-find-change-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "252": {
+   "l": [
+    "g2-add-money-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "253": {
+   "l": [
+    "g2-add-money-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "254": {
+   "l": [
+    "g2-subtract-money-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "255": {
+   "l": [
+    "g2-subtract-money-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "256": {
+   "l": [
+    "g2-add-money-us-dollars-cents",
+    "g2-subtract-money-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "257": {
+   "l": [
+    "g2-add-money-us-dollars-cents",
+    "g2-subtract-money-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "258": {
+   "l": [
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "259": {
+   "l": [
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "260": {
+   "l": [
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "261": {
+   "l": [
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "262": {
+   "l": [
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "263": {
+   "l": [
+    "g2-read-time-on-a-digital-clock"
+   ],
+   "fit": "close"
+  },
+  "264": {
+   "l": [
+    "g2-tell-the-time-to-5-minutes"
+   ],
+   "fit": "close"
+  },
+  "265": {
+   "l": [
+    "g2-read-time-on-a-digital-clock",
+    "g2-tell-the-time-to-5-minutes"
+   ],
+   "fit": "close"
+  },
+  "266": {
+   "l": [
+    "g2-tell-the-time-to-5-minutes"
+   ],
+   "fit": "loose"
+  },
+  "267": {
+   "l": [
+    "g2-tell-the-time-to-5-minutes"
+   ],
+   "fit": "close"
+  },
+  "268": {
+   "l": [
+    "g2-use-am-and-pm"
+   ],
+   "fit": "close"
+  },
+  "269": {
+   "l": [
+    "g2-tell-the-time-to-5-minutes"
+   ],
+   "fit": "close"
+  },
+  "270": {
+   "l": [
+    "g2-units-of-time",
+    "g2-days-and-hours"
+   ],
+   "fit": "close"
+  },
+  "271": {
+   "l": [
+    "g2-years-months-and-days"
+   ],
+   "fit": "close"
+  },
+  "272": {
+   "l": [
+    "g2-years-months-and-days"
+   ],
+   "fit": "close"
+  },
+  "273": {
+   "l": [
+    "g2-years-months-and-days"
+   ],
+   "fit": "close"
+  },
+  "274": {
+   "l": [
+    "g2-years-months-and-days"
+   ],
+   "fit": "close"
+  },
+  "275": {
+   "l": [
+    "g2-collect-and-represent-data"
+   ],
+   "fit": "close"
+  },
+  "276": {
+   "l": [
+    "g2-collect-and-represent-data"
+   ],
+   "fit": "close"
+  },
+  "277": {
+   "l": [
+    "g2-draw-pictograms"
+   ],
+   "fit": "close"
+  },
+  "278": {
+   "l": [
+    "g2-interpret-pictograms"
+   ],
+   "fit": "close"
+  },
+  "279": {
+   "l": [
+    "g2-collect-and-represent-data"
+   ],
+   "fit": "close"
+  },
+  "280": {
+   "l": [
+    "g2-collect-and-represent-data"
+   ],
+   "fit": "close"
+  },
+  "281": {
+   "l": [
+    "g2-draw-bar-charts"
+   ],
+   "fit": "close"
+  },
+  "282": {
+   "l": [
+    "g2-interpret-bar-charts"
+   ],
+   "fit": "close"
+  },
+  "283": {
+   "l": [
+    "g2-interpret-bar-charts"
+   ],
+   "fit": "close"
+  },
+  "284": {
+   "l": [
+    "g2-draw-bar-charts"
+   ],
+   "fit": "close"
+  },
+  "285": {
+   "l": [
+    "g2-show-measurement-data-on-a-line-plot",
+    "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit"
+   ],
+   "fit": "close"
+  },
+  "286": {
+   "l": [
+    "g2-show-measurement-data-on-a-line-plot"
+   ],
+   "fit": "close"
+  },
+  "287": {
+   "l": [
+    "g2-measure-and-estimate-in-inches-and-feet"
+   ],
+   "fit": "close"
+  },
+  "288": {
+   "l": [
+    "g2-measure-and-estimate-in-inches-and-feet"
+   ],
+   "fit": "close"
+  },
+  "289": {
+   "l": [
+    "g2-measure-and-estimate-in-inches-and-feet",
+    "g2-compare-lengths"
+   ],
+   "fit": "close"
+  },
+  "290": {
+   "l": [
+    "g2-measure-and-estimate-in-inches-and-feet"
+   ],
+   "fit": "close"
+  },
+  "291": {
+   "l": [
+    "g2-measure-and-estimate-in-inches-and-feet",
+    "g2-compare-units-inches-feet-yards-and-centimetres"
+   ],
+   "fit": "close"
+  },
+  "292": {
+   "l": [
+    "g2-compare-units-inches-feet-yards-and-centimetres"
+   ],
+   "fit": "close"
+  },
+  "293": {
+   "l": [
+    "g2-measure-and-estimate-in-inches-and-feet"
+   ],
+   "fit": "close"
+  },
+  "294": {
+   "l": [
+    "g2-compare-units-inches-feet-yards-and-centimetres"
+   ],
+   "fit": "close"
+  },
+  "295": {
+   "l": [
+    "g2-measure-and-estimate-in-inches-and-feet"
+   ],
+   "fit": "close"
+  },
+  "296": {
+   "l": [
+    "g2-compare-lengths"
+   ],
+   "fit": "close"
+  },
+  "297": {
+   "l": [
+    "g2-add-lengths",
+    "g2-subtract-lengths"
+   ],
+   "fit": "close"
+  },
+  "298": {
+   "l": [
+    "g2-measure-in-centimetres-and-millimetres",
+    "g2-measure-and-draw-accurately"
+   ],
+   "fit": "close"
+  },
+  "299": {
+   "l": [
+    "g2-compare-lengths",
+    "g2-measure-in-centimetres-and-millimetres"
+   ],
+   "fit": "close"
+  },
+  "300": {
+   "l": [
+    "g2-measure-in-metres-and-centimetres"
+   ],
+   "fit": "close"
+  },
+  "301": {
+   "l": [
+    "g2-metres-centimetres-and-millimetres",
+    "g2-compare-units-inches-feet-yards-and-centimetres"
+   ],
+   "fit": "close"
+  },
+  "302": {
+   "l": [
+    "g2-metres-centimetres-and-millimetres"
+   ],
+   "fit": "close"
+  },
+  "303": {
+   "l": [
+    "g2-measure-in-metres-and-centimetres"
+   ],
+   "fit": "close"
+  },
+  "304": {
+   "l": [
+    "g2-compare-lengths"
+   ],
+   "fit": "close"
+  },
+  "305": {
+   "l": [
+    "g2-add-lengths",
+    "g2-subtract-lengths"
+   ],
+   "fit": "close"
+  },
+  "306": {
+   "l": [
+    "g2-recognise-and-describe-2d-shapes"
+   ],
+   "fit": "close"
+  },
+  "307": {
+   "l": [
+    "g2-recognise-and-describe-2d-shapes"
+   ],
+   "fit": "close"
+  },
+  "308": {
+   "l": [
+    "g2-recognise-and-describe-2d-shapes"
+   ],
+   "fit": "close"
+  },
+  "309": {
+   "l": [
+    "g2-recognise-and-describe-2d-shapes"
+   ],
+   "fit": "close"
+  },
+  "310": {
+   "l": [
+    "g2-recognise-and-describe-2d-shapes"
+   ],
+   "fit": "close"
+  },
+  "311": {
+   "l": [
+    "g2-recognise-and-describe-2d-shapes"
+   ],
+   "fit": "close"
+  },
+  "312": {
+   "l": [
+    "g2-recognise-and-describe-2d-shapes"
+   ],
+   "fit": "close"
+  },
+  "313": {
+   "l": [
+    "g2-recognise-and-describe-2d-shapes"
+   ],
+   "fit": "close"
+  },
+  "314": {
+   "l": [
+    "g2-draw-polygons"
+   ],
+   "fit": "close"
+  },
+  "315": {
+   "l": [
+    "g2-recognise-and-describe-2d-shapes"
+   ],
+   "fit": "loose"
+  },
+  "316": {
+   "l": [
+    "g2-recognise-and-describe-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "317": {
+   "l": [
+    "g2-recognise-and-describe-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "318": {
+   "l": [
+    "g2-recognise-and-describe-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "319": {
+   "l": [
+    "g2-recognise-and-describe-3d-shapes",
+    "g2-make-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "320": {
+   "l": [
+    "g2-recognise-and-describe-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "321": {
+   "l": [
+    "g2-recognise-and-describe-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "322": {
+   "l": [
+    "g2-recognise-and-describe-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "323": {
+   "l": [
+    "g2-recognise-and-describe-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "324": {
+   "l": [
+    "g2-recognise-and-describe-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "325": {
+   "l": [
+    "g2-recognise-and-describe-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "326": {
+   "l": [
+    "g2-recognise-and-describe-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "327": {
+   "l": [
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
+   ],
+   "fit": "close"
+  },
+  "328": {
+   "l": [
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
+   ],
+   "fit": "close"
+  },
+  "329": {
+   "l": [
+    "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
+   ],
+   "fit": "close"
+  },
+  "330": {
+   "l": [
+    "g2-what-is-perimeter",
+    "g2-measure-perimeter"
+   ],
+   "fit": "close"
+  },
+  "331": {
+   "l": [
+    "g2-understand-the-denominators-of-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "332": {
+   "l": [
+    "g2-understand-the-denominators-of-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "333": {
+   "l": [
+    "g2-understand-the-denominators-of-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "334": {
+   "l": [
+    "g2-understand-the-denominators-of-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "335": {
+   "l": [
+    "g2-understand-the-denominators-of-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "336": {
+   "l": [
+    "g2-understand-the-denominators-of-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "337": {
+   "l": [
+    "g2-understand-the-denominators-of-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "338": {
+   "l": [
+    "g2-understand-the-denominators-of-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "339": {
+   "l": [
+    "g2-understand-the-denominators-of-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "340": {
+   "l": [
+    "g2-understand-the-denominators-of-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "341": {
+   "l": [
+    "g2-understand-the-denominators-of-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "342": {
+   "l": [
+    "g2-understand-the-denominators-of-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "343": {
+   "l": [
+    "g2-understand-the-denominators-of-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "344": {
+   "l": [
+    "g2-understand-the-whole"
+   ],
+   "fit": "close"
+  },
+  "345": {
+   "l": [
+    "g2-understand-the-whole"
+   ],
+   "fit": "close"
+  },
+  "346": {
+   "l": [
+    "g2-understand-the-denominators-of-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "347": {
+   "l": [
+    "g2-understand-the-denominators-of-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "348": {
+   "l": [
+    "g2-understand-the-whole",
+    "g2-count-in-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "349": {
+   "l": [
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "loose"
+  },
+  "350": {
+   "l": [
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "loose"
+  },
+  "351": {
+   "l": [
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "loose"
+  },
+  "352": {
+   "l": [
+    "g2-pounds-and-pence-us-dollars-cents"
+   ],
+   "fit": "loose"
+  },
+  "353": {
+   "l": [
+    "g2-add-money-us-dollars-cents"
+   ],
+   "fit": "loose"
+  }
+ },
+ "top": {
+  "g2-add-10s-across-a-100": [
+   185
+  ],
+  "g2-add-1s-across-a-10": [
+   118,
+   108,
+   106,
+   48
+  ],
+  "g2-add-2-digit-and-3-digit-numbers": [
+   188
+  ],
+  "g2-add-and-subtract-100s": [
+   184,
+   204,
+   185,
+   205
+  ],
+  "g2-add-and-subtract-10s": [
+   119,
+   151
+  ],
+  "g2-add-and-subtract-1s": [
+   117,
+   148,
+   107,
+   137
+  ],
+  "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones": [
+   109,
+   139,
+   110,
+   140
+  ],
+  "g2-add-lengths": [
+   297,
+   305
+  ],
+  "g2-add-money-us-dollars-cents": [
+   252,
+   253,
+   256,
+   257
+  ],
+  "g2-add-two-numbers-across-a-10": [
+   121,
+   187,
+   116,
+   181
+  ],
+  "g2-add-two-numbers-across-a-100": [
+   187,
+   129,
+   189,
+   190
+  ],
+  "g2-add-two-numbers-no-exchange": [
+   120,
+   186,
+   115,
+   180
+  ],
+  "g2-add-up-to-four-two-digit-numbers": [
+   131,
+   133,
+   134,
+   132
+  ],
+  "g2-apply-number-bonds-within-10": [
+   50,
+   69,
+   78,
+   55
+  ],
+  "g2-collect-and-represent-data": [
+   275,
+   276,
+   279,
+   280
+  ],
+  "g2-compare-lengths": [
+   296,
+   304,
+   299,
+   289
+  ],
+  "g2-compare-numbers-to-1000": [
+   5,
+   8,
+   7
+  ],
+  "g2-compare-units-inches-feet-yards-and-centimetres": [
+   292,
+   294,
+   291,
+   301
+  ],
+  "g2-complements-to-100": [
+   126
+  ],
+  "g2-convert-pounds-and-pence-us-dollars-cents": [
+   243,
+   244,
+   245,
+   246
+  ],
+  "g2-count-in-fractions-on-a-number-line": [
+   348
+  ],
+  "g2-days-and-hours": [
+   270
+  ],
+  "g2-doubling-and-halving": [
+   42,
+   43,
+   44
+  ],
+  "g2-draw-bar-charts": [
+   281,
+   284
+  ],
+  "g2-draw-pictograms": [
+   277
+  ],
+  "g2-draw-polygons": [
+   314
+  ],
+  "g2-estimate-answers": [
+   236,
+   237
+  ],
+  "g2-estimate-on-a-number-line-to-1000": [
+   3
+  ],
+  "g2-find-1-10-or-100-more-or-less": [
+   183,
+   203,
+   25,
+   23
+  ],
+  "g2-find-change-us-dollars-cents": [
+   249,
+   250,
+   251
+  ],
+  "g2-flexible-partitioning-of-numbers-to-1000": [
+   97,
+   98,
+   104,
+   101
+  ],
+  "g2-hundreds": [
+   100,
+   101
+  ],
+  "g2-hundreds-tens-and-ones": [
+   94,
+   99,
+   92,
+   90
+  ],
+  "g2-interpret-bar-charts": [
+   282,
+   283
+  ],
+  "g2-interpret-pictograms": [
+   278
+  ],
+  "g2-inverse-operations": [
+   165,
+   231,
+   166,
+   191
+  ],
+  "g2-make-3d-shapes": [
+   319
+  ],
+  "g2-make-connections": [
+   164,
+   170,
+   220
+  ],
+  "g2-make-decisions": [
+   216,
+   112,
+   142,
+   177
+  ],
+  "g2-measure-and-draw-accurately": [
+   298
+  ],
+  "g2-measure-and-estimate-in-inches-and-feet": [
+   288,
+   290,
+   293,
+   287
+  ],
+  "g2-measure-in-centimetres-and-millimetres": [
+   298,
+   299
+  ],
+  "g2-measure-in-metres-and-centimetres": [
+   300,
+   303
+  ],
+  "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit": [
+   285
+  ],
+  "g2-measure-perimeter": [
+   330
+  ],
+  "g2-metres-centimetres-and-millimetres": [
+   302,
+   301
+  ],
+  "g2-multiples-of-10": [
+   15
+  ],
+  "g2-multiples-of-2": [
+   13,
+   17,
+   19,
+   21
+  ],
+  "g2-multiples-of-5-and-10": [
+   16,
+   20,
+   14,
+   18
+  ],
+  "g2-multiplication-equal-groups": [
+   221,
+   223,
+   226,
+   222
+  ],
+  "g2-number-line-to-1000": [
+   2,
+   3,
+   7,
+   9
+  ],
+  "g2-number-line-to-100": [
+   1
+  ],
+  "g2-odd-and-even-numbers": [
+   39,
+   40,
+   34,
+   36
+  ],
+  "g2-order-numbers-to-1000": [
+   6,
+   10,
+   11,
+   12
+  ],
+  "g2-partition-a-rectangle-into-rows-and-columns-of-squares": [
+   327,
+   328,
+   329
+  ],
+  "g2-partition-numbers-to-1000": [
+   102,
+   103
+  ],
+  "g2-partition-numbers-to-100": [
+   93
+  ],
+  "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form": [
+   32,
+   30,
+   31,
+   103
+  ],
+  "g2-read-time-on-a-digital-clock": [
+   263,
+   265
+  ],
+  "g2-recognise-and-describe-2d-shapes": [
+   310,
+   306,
+   309,
+   313
+  ],
+  "g2-recognise-and-describe-3d-shapes": [
+   318,
+   319,
+   321,
+   326
+  ],
+  "g2-represent-numbers-to-1000": [
+   90
+  ],
+  "g2-represent-numbers-to-100": [
+   0,
+   89,
+   96
+  ],
+  "g2-pounds-and-pence-us-dollars-cents": [
+   242,
+   239,
+   258,
+   262
+  ],
+  "g2-roman-numerals-to-12": [
+   33
+  ],
+  "g2-show-measurement-data-on-a-line-plot": [
+   286,
+   285
+  ],
+  "g2-solve-one-step-word-problems-using-bar-models": [
+   172,
+   171,
+   84,
+   219
+  ],
+  "g2-solve-two-step-word-problems-identifying-both-operations": [
+   87,
+   174
+  ],
+  "g2-spot-the-pattern": [
+   81
+  ],
+  "g2-subtract-10s-across-a-100": [
+   205
+  ],
+  "g2-subtract-1s-across-a-10": [
+   149,
+   138,
+   136,
+   65
+  ],
+  "g2-subtract-a-2-digit-number-from-a-3-digit-number": [
+   209
+  ],
+  "g2-subtract-lengths": [
+   297,
+   305
+  ],
+  "g2-subtract-money-us-dollars-cents": [
+   254,
+   255,
+   256,
+   257
+  ],
+  "g2-subtract-two-numbers-across-a-10": [
+   153,
+   208,
+   147,
+   201
+  ],
+  "g2-subtract-two-numbers-across-a-100": [
+   208,
+   206,
+   210,
+   211
+  ],
+  "g2-subtract-two-numbers-no-exchange": [
+   152,
+   207,
+   146,
+   200
+  ],
+  "g2-tell-the-time-to-5-minutes": [
+   264,
+   267,
+   269,
+   265
+  ],
+  "g2-understand-the-denominators-of-unit-fractions": [
+   336,
+   342,
+   331,
+   346
+  ],
+  "g2-understand-the-whole": [
+   344,
+   345,
+   348
+  ],
+  "g2-units-of-time": [
+   270
+  ],
+  "g2-use-am-and-pm": [
+   268
+  ],
+  "g2-use-arrays": [
+   224,
+   225
+  ],
+  "g2-what-is-perimeter": [
+   330
+  ],
+  "g2-years-months-and-days": [
+   271,
+   272,
+   273,
+   274
+  ]
+ }
+}

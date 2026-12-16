@@ -77,7 +77,7 @@ async function linkOk(href) {
     ok(st.cards.every(c => c.steps.every((n, i) => !i || n > c.steps[i - 1])), `${L}: lessons in chain order`);
     // every row's buttons
     const rows = await p.evaluate(() => [...document.querySelectorAll('.pw-body .ll-ls')].map(r => ({ id: r.dataset.lessonRow, none: !!r.querySelector('.ll-none'),
-      btns: [...r.querySelectorAll('.ll-lb > *:not(.awp-t)')].map(x => (x.dataset.mrBtn !== undefined) ? 'More' : x.textContent.trim().replace(/ · coming$/, '')),
+      btns: [...r.querySelectorAll('.ll-lb > *:not(.awp-t):not(.ll-sup)')].map(x => (x.dataset.mrBtn !== undefined) ? 'More' : x.textContent.trim().replace(/ · coming$/, '')),
       bo: [...r.querySelectorAll('.pwl-bo a')].map(a => a.href) })));
     const built = rows.filter(r => !r.none);
     ok(built.length > 10, `${L}: ${built.length} lesson rows`);
