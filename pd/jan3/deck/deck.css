@@ -235,3 +235,11 @@ b { font-weight: 700; }
 .told td:first-child { border-left: 2px solid var(--line); border-radius: 14px 0 0 14px; width: 42%; color: var(--ink2); }
 .told td:last-child { border-right: 2px solid var(--line); border-radius: 0 14px 14px 0; background: #F3F8F1; }
 .ba { display: block; max-height: 540px; max-width: 100%; margin: 0 auto; border-radius: 14px; border: 2px solid var(--line2); }
+.jr.five { grid-template-columns: repeat(5, 1fr); gap: 20px; }
+.jr.five .st2 b { font-size: 33px; }
+.jr.five .st2 p { font-size: 25px; }
+.pcards.four { grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.pcards.four .pcard { flex-direction: column; gap: 8px; padding: 18px 18px; }
+.pcards.four .pcard b { font-size: 27px; }
+.pcards.four .pcard p { font-size: 22px; }
+.pcard.why .circ { background: #C25A3C; width: 44px; height: 44px; font-size: 22px; }
