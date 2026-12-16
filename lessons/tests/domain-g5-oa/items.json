@@ -36,7 +36,7 @@
       "5.OA.A.2",
       "4.NBT.A.3"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P"
@@ -143,13 +143,19 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 9,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.OA Domain pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G5_Order_of_operations as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.OA Domain pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Order_of_operations as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Order_of_operations as the lesson has it"
      },
      {
       "level": "WARN",
@@ -162,6 +168,12 @@
       "where": "DOMAIN.G5.OA Domain pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Generate_two_sequences as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.OA Domain post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Order_of_operations as the lesson has it"
      },
      {
       "level": "WARN",
@@ -180,6 +192,12 @@
       "where": "DOMAIN.G5.OA Domain post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G5_Generate_two_sequences as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.OA Domain",
+      "rule": "sampled",
+      "msg": "\"Mental calculations and estimation\" (G5_Mental_calculations_and_estimation, W26) has no problem that makes an assessment item"
      }
     ]
    },
@@ -194,61 +212,6 @@
       {
        "id": "DOMAIN_G5_OA-domain-pre-1",
        "n": 1,
-       "ccss": [
-        "5.NBT.B.7"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.B.7",
-       "prompt": "Work out QR 10 − QR 6.99. Count on.",
-       "form_prompt": "Work out QR 10 − QR 6.99. Count on. QR 6.99 → QR 7 is (a) ___ QR 7 → QR 10 is (b) ___ QR 10 − QR 6.99 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "0.01; 3; 3.01",
-       "accept": [
-        "0.01; 3; 3.01",
-        "0.01, 3, 3.01"
-       ],
-       "paper_answer": "QR 0.01 + QR 3 = QR 3.01",
-       "answer_full": "QR 0.01 + QR 3 = QR 3.01",
-       "points": 1,
-       "help": "Say: \"Work out QR 10 − QR 6.99. Count on.\" Read the answer line: \"QR 6.99 → QR 7 is blank QR 7 → QR 10 is blank QR 10 − QR 6.99 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work out QR 10 − QR 6.99. Count on.\" Read the answer line: \"QR 6.99 → QR 7 is blank QR 7 → QR 10 is blank QR 10 − QR 6.99 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "QR 6.99 → QR 7 is ___ QR 7 → QR 10 is ___ QR 10 − QR 6.99 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-1.png",
-       "source_lesson": {
-        "id": "G5_Mental_calculations_and_estimation",
-        "title": "Mental calculations and estimation",
-        "url": "/lessons/g5-mental-calculations-and-estimation/",
-        "week": "W26",
-        "problem": "You Do 4",
-        "helper": "",
-        "slug": "g5-mental-calculations-and-estimation"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5.99": "6.99",
-        "6": "7",
-        "4.01": "3.01",
-        "4": "3"
-       },
-       "pacings": [
-        "S",
-        "P"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W26-W29"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_OA-domain-pre-2",
-       "n": 2,
        "ccss": [
         "5.OA.A.1"
        ],
@@ -272,13 +235,63 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-2.png",
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-1.png",
        "source_lesson": {
         "id": "G5_Order_of_operations",
         "title": "Order of operations",
         "url": "/lessons/g5-order-of-operations/",
         "week": "W27",
         "problem": "Exit ticket 1",
+        "helper": "Q",
+        "slug": "g5-order-of-operations"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W26-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_OA-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "5.OA.A.1",
+       "prompt": "Number the steps. Then work it out.",
+       "form_prompt": "Number the steps. Then work it out.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 × 5 = 15, 4 + 15 = 19",
+       "accept": [
+        "3 × 5 = 15, 4 + 15 = 19"
+       ],
+       "paper_answer": "3 × 5 = 15, 4 + 15 = 19",
+       "answer_full": "3 × 5 = 15, 4 + 15 = 19",
+       "points": 1,
+       "help": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-pre-2.png",
+       "source_lesson": {
+        "id": "G5_Order_of_operations",
+        "title": "Order of operations",
+        "url": "/lessons/g5-order-of-operations/",
+        "week": "W27",
+        "problem": "You Do 1",
         "helper": "Q",
         "slug": "g5-order-of-operations"
        },
@@ -631,49 +644,44 @@
        "id": "DOMAIN_G5_OA-domain-post-1",
        "n": 1,
        "ccss": [
-        "5.NBT.B.7"
+        "5.OA.A.1"
        ],
        "review": false,
-       "ccss_label": "5.NBT.B.7",
-       "prompt": "Work out QR 10 − QR 7.99. Count on.",
-       "form_prompt": "Work out QR 10 − QR 7.99. Count on. QR 7.99 → QR 8 is (a) ___ QR 8 → QR 10 is (b) ___ QR 10 − QR 7.99 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "ccss_label": "5.OA.A.1",
+       "prompt": "Number the steps. Then work it out.",
+       "form_prompt": "Number the steps. Then work it out.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "0.01; 2; 2.01",
+       "answer": "4 + 3 = 7, 7 × 5 = 35",
        "accept": [
-        "0.01; 2; 2.01",
-        "0.01, 2, 2.01"
+        "4 + 3 = 7, 7 × 5 = 35"
        ],
-       "paper_answer": "QR 0.01 + QR 2 = QR 2.01",
-       "answer_full": "QR 0.01 + QR 2 = QR 2.01",
+       "paper_answer": "4 + 3 = 7, 7 × 5 = 35",
+       "answer_full": "4 + 3 = 7, 7 × 5 = 35",
        "points": 1,
-       "help": "Say: \"Work out QR 10 − QR 7.99. Count on.\" Read the answer line: \"QR 7.99 → QR 8 is blank QR 8 → QR 10 is blank QR 10 − QR 7.99 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Work out QR 10 − QR 7.99. Count on.\" Read the answer line: \"QR 7.99 → QR 8 is blank QR 8 → QR 10 is blank QR 10 − QR 7.99 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Number the steps. Then work it out.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "QR 7.99 → QR 8 is ___ QR 8 → QR 10 is ___ QR 10 − QR 7.99 = ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/domain-g5-oa/img/DOMAIN_G5_OA-domain-post-1.png",
        "source_lesson": {
-        "id": "G5_Mental_calculations_and_estimation",
-        "title": "Mental calculations and estimation",
-        "url": "/lessons/g5-mental-calculations-and-estimation/",
-        "week": "W26",
-        "problem": "You Do 4",
-        "helper": "",
-        "slug": "g5-mental-calculations-and-estimation"
+        "id": "G5_Order_of_operations",
+        "title": "Order of operations",
+        "url": "/lessons/g5-order-of-operations/",
+        "week": "W27",
+        "problem": "You Do 3",
+        "helper": "Q",
+        "slug": "g5-order-of-operations"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5.99": "7.99",
-        "6": "8",
-        "4.01": "2.01",
-        "4": "2"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
-        "P"
+        "P",
+        "E"
        ],
        "blocks": [
         {
@@ -1074,7 +1082,6 @@
   "5.OA.B.3"
  ],
  "standards_covered": [
-  "5.NBT.B.7",
   "5.OA.A.1",
   "5.OA.A.2",
   "5.OA.B.3"

@@ -36,7 +36,7 @@
       "4.MD.A.2",
       "4.NF.C.6"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -65,7 +65,7 @@
      "codes": [
       "4.MD.C.5"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -263,7 +263,7 @@
      "codes": [
       "4.MD.A.1"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -347,7 +347,7 @@
      "codes": [
       "4.MD.A.2"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -383,95 +383,53 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 42,
+    "warn": 32,
     "findings": [
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain pre 1",
-      "rule": "alignment",
-      "msg": "G3_Write_money_using_decimals is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain pre 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Write_money_using_decimals as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "DOMAIN.G4.MD Domain pre 2",
-      "rule": "alignment",
-      "msg": "G3_Write_money_using_decimals is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Write_money_using_decimals as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain pre 4",
-      "rule": "alignment",
-      "msg": "G3_Understand_angles_as_turns is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Understand_angles_as_turns as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain pre 5",
       "rule": "alignment",
       "msg": "G3_Identify_angles is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain pre 6",
-      "rule": "alignment",
-      "msg": "G3_Identify_angles is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain pre 7",
+      "where": "DOMAIN.G4.MD Domain pre 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G4_Understand_and_use_degrees as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain pre 11",
+      "where": "DOMAIN.G4.MD Domain pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Line_plots_with_fractions as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain pre 12",
+      "where": "DOMAIN.G4.MD Domain pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G4_Line_plots_with_fractions as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain pre 15",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Millimetres_and_millilitres as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain pre 16",
+      "where": "DOMAIN.G4.MD Domain pre 11",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Customary_capacity as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain pre 17",
+      "where": "DOMAIN.G4.MD Domain pre 12",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Customary_length_and_weight as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain pre 18",
+      "where": "DOMAIN.G4.MD Domain pre 13",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Measurement_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 14",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Calculate_with_timetables as the lesson has it"
      },
@@ -483,93 +441,75 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain post 1",
-      "rule": "alignment",
-      "msg": "G3_Write_money_using_decimals is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain post 1",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Write_money_using_decimals as the lesson has it"
+      "where": "DOMAIN.G4.MD Domain pre",
+      "rule": "coverage",
+      "msg": "4.NF.C.6 (another domain, taught by these lessons) has no item"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G4.MD Domain post 2",
       "rule": "alignment",
-      "msg": "G3_Write_money_using_decimals is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain post 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Write_money_using_decimals as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain post 4",
-      "rule": "alignment",
-      "msg": "G3_Understand_angles_as_turns is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Understand_angles_as_turns as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain post 5",
-      "rule": "alignment",
       "msg": "G3_Identify_angles is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain post 6",
-      "rule": "alignment",
-      "msg": "G3_Identify_angles is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain post 7",
+      "where": "DOMAIN.G4.MD Domain post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G4_Understand_and_use_degrees as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain post 11",
+      "where": "DOMAIN.G4.MD Domain post 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Line_plots_with_fractions as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain post 12",
+      "where": "DOMAIN.G4.MD Domain post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G4_Line_plots_with_fractions as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain post 15",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Millimetres_and_millilitres as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain post 16",
+      "where": "DOMAIN.G4.MD Domain post 11",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G4_Customary_capacity as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain post 17",
+      "where": "DOMAIN.G4.MD Domain post 12",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G4_Customary_length_and_weight as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain post 18",
+      "where": "DOMAIN.G4.MD Domain post 13",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Measurement_word_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 14",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Calculate_with_timetables as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post",
+      "rule": "coverage",
+      "msg": "4.NF.C.6 (another domain, taught by these lessons) has no item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Write money using decimals\" (G3_Write_money_using_decimals, W21) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Understand angles as turns\" (G3_Understand_angles_as_turns, W21) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -611,6 +551,12 @@
       "level": "WARN",
       "where": "DOMAIN.G4.MD Domain",
       "rule": "sampled",
+      "msg": "\"Millimeters and milliliters\" (G4_Millimetres_and_millilitres, W25) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain",
+      "rule": "sampled",
       "msg": "\"Convert units of length\" (G4_Convert_units_of_length, W26) has no item: the exam samples the lessons"
      },
      {
@@ -629,12 +575,6 @@
       "level": "WARN",
       "where": "DOMAIN.G4.MD Domain",
       "rule": "sampled",
-      "msg": "\"Measurement word problems: distance, time, mass, money and capacity\" (G4_Measurement_word_problems, W27) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain",
-      "rule": "sampled",
       "msg": "\"Metric measures\" (G5_Metric_measures, W28) has no item: the exam samples the lessons"
      }
     ]
@@ -644,114 +584,12 @@
      "name": "Pre-assessment",
      "paper": "domain-g4-md/domain-pre.pdf",
      "key": "domain-g4-md/domain-pre-key.pdf",
-     "pages": 5,
-     "minutes": 36,
+     "pages": 4,
+     "minutes": 28,
      "items": [
       {
        "id": "DOMAIN_G4_MD-domain-pre-1",
        "n": 1,
-       "ccss": [
-        "4.MD.A.2",
-        "4.NF.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.A.2 · 4.NF.C.6",
-       "prompt": "Count the money. Write the amount.",
-       "form_prompt": "Count the money. Write the amount. QR ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "QR 6.62",
-       "answer_full": "QR 6.62",
-       "points": 1,
-       "help": "Say: \"Count the money. Write the amount.\" Point to the picture. Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the money. Write the amount.\" Point to the picture. Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "QR ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-1.png",
-       "source_lesson": {
-        "id": "G3_Write_money_using_decimals",
-        "title": "Write money using decimals",
-        "url": "/lessons/g3-write-money-using-decimals/",
-        "week": "W21",
-        "problem": "You Do 1",
-        "helper": "mon",
-        "slug": "g3-write-money-using-decimals"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W21-W28"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G4_MD-domain-pre-2",
-       "n": 2,
-       "ccss": [
-        "4.MD.A.2",
-        "4.NF.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.A.2 · 4.NF.C.6",
-       "prompt": "The square is QR 1. Each small square is 1 dh. Write the shaded amount.",
-       "form_prompt": "The square is QR 1. Each small square is 1 dh. Write the shaded amount. QR ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "0",
-       "accept": [
-        "0"
-       ],
-       "paper_answer": "QR 0.76",
-       "answer_full": "QR 0.76",
-       "points": 1,
-       "help": "Say: \"The square is QR 1. Each small square is 1 dh. Write the shaded amount.\" Point to the picture. Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The square is QR 1. Each small square is 1 dh. Write the shaded amount.\" Point to the picture. Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "QR ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-2.png",
-       "source_lesson": {
-        "id": "G3_Write_money_using_decimals",
-        "title": "Write money using decimals",
-        "url": "/lessons/g3-write-money-using-decimals/",
-        "week": "W21",
-        "problem": "You Do 3",
-        "helper": "hsq",
-        "slug": "g3-write-money-using-decimals"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W21-W28"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G4_MD-domain-pre-3",
-       "n": 3,
        "ccss": [
         "4.MD.A.3"
        ],
@@ -776,7 +614,7 @@
        "answer_line": "a = ___ cm b = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-3.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-1.png",
        "source_lesson": {
         "id": "G4_Lengths_and_angles_in_shapes",
         "title": "Lengths and angles in shapes",
@@ -804,110 +642,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-pre-4",
-       "n": 4,
-       "ccss": [
-        "4.MD.C.5"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.C.5",
-       "prompt": "I face north. I make a half turn. Which way do I face now?",
-       "form_prompt": "I face north. I make a half turn. Which way do I face now? I face ___ .",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "south",
-       "accept": [
-        "south"
-       ],
-       "paper_answer": "south",
-       "answer_full": "south",
-       "points": 1,
-       "help": "Say: \"I face north. I make a half turn. Which way do I face now?\" Point to the picture. Read the answer line: \"I face blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"I face north. I make a half turn. Which way do I face now?\" Point to the picture. Read the answer line: \"I face blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "I face ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-4.png",
-       "source_lesson": {
-        "id": "G3_Understand_angles_as_turns",
-        "title": "Understand angles as turns",
-        "url": "/lessons/g3-understand-angles-as-turns/",
-        "week": "W21",
-        "problem": "Exit ticket 2",
-        "helper": "compass4",
-        "slug": "g3-understand-angles-as-turns"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W21-W28"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G4_MD-domain-pre-5",
-       "n": 5,
-       "ccss": [
-        "4.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "4.G.A.1",
-       "prompt": "Draw 4 acute angles.",
-       "form_prompt": "Draw 4 acute angles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "4 angles less than a right angle",
-       "answer_full": "4 angles less than a right angle",
-       "points": 1,
-       "help": "Say: \"Draw 4 acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw 4 acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-5.png",
-       "source_lesson": {
-        "id": "G3_Identify_angles",
-        "title": "Identify angles",
-        "url": "/lessons/g3-identify-angles/",
-        "week": "W21",
-        "problem": "You Do 4",
-        "helper": "draw_space",
-        "slug": "g3-identify-angles"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "4"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W21-W28"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G4_MD-domain-pre-6",
-       "n": 6,
+       "id": "DOMAIN_G4_MD-domain-pre-2",
+       "n": 2,
        "ccss": [
         "4.MD.C.5"
        ],
@@ -931,7 +667,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-6.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-2.png",
        "source_lesson": {
         "id": "G3_Identify_angles",
         "title": "Identify angles",
@@ -958,8 +694,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-pre-7",
-       "n": 7,
+       "id": "DOMAIN_G4_MD-domain-pre-3",
+       "n": 3,
        "ccss": [
         "4.MD.C.5"
        ],
@@ -983,7 +719,7 @@
        "answer_line": "It turns ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-7.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-3.png",
        "source_lesson": {
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
@@ -1008,8 +744,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-pre-8",
-       "n": 8,
+       "id": "DOMAIN_G4_MD-domain-pre-4",
+       "n": 4,
        "ccss": [
         "4.MD.C.6"
        ],
@@ -1033,7 +769,7 @@
        "answer_line": "The angle is ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-8.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-4.png",
        "source_lesson": {
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
@@ -1060,8 +796,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-pre-9",
-       "n": 9,
+       "id": "DOMAIN_G4_MD-domain-pre-5",
+       "n": 5,
        "ccss": [
         "4.MD.C.6"
        ],
@@ -1085,7 +821,7 @@
        "answer_line": "The angle is ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-9.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-5.png",
        "source_lesson": {
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
@@ -1112,8 +848,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-pre-10",
-       "n": 10,
+       "id": "DOMAIN_G4_MD-domain-pre-6",
+       "n": 6,
        "ccss": [
         "4.MD.A.3"
        ],
@@ -1138,7 +874,7 @@
        "answer_line": "___ × ___ = ___ Area = ___ square cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-10.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-6.png",
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -1167,8 +903,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-pre-11",
-       "n": 11,
+       "id": "DOMAIN_G4_MD-domain-pre-7",
+       "n": 7,
        "ccss": [
         "4.MD.B.4"
        ],
@@ -1192,7 +928,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-11.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-7.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -1217,8 +953,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-pre-12",
-       "n": 12,
+       "id": "DOMAIN_G4_MD-domain-pre-8",
+       "n": 8,
        "ccss": [
         "4.MD.B.4"
        ],
@@ -1242,7 +978,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-12.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-8.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -1267,8 +1003,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-pre-13",
-       "n": 13,
+       "id": "DOMAIN_G4_MD-domain-pre-9",
+       "n": 9,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -1292,7 +1028,7 @@
        "answer_line": "90 − 30 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-13.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-9.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -1320,8 +1056,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-pre-14",
-       "n": 14,
+       "id": "DOMAIN_G4_MD-domain-pre-10",
+       "n": 10,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -1345,7 +1081,7 @@
        "answer_line": "a = ___ °",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-14.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-10.png",
        "source_lesson": {
         "id": "G4_Calculate_angles_on_a_straight_line",
         "title": "Calculate angles on a straight line",
@@ -1373,59 +1109,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-pre-15",
-       "n": 15,
-       "ccss": [
-        "4.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.A.1",
-       "prompt": "Convert.",
-       "form_prompt": "Convert. 15 L = ___ mL",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "15,000",
-       "accept": [
-        "15,000",
-        "15000"
-       ],
-       "paper_answer": "15,000 mL",
-       "answer_full": "15,000 mL",
-       "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"15 L = blank mL\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"15 L = blank mL\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "15 L = ___ mL",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-15.png",
-       "source_lesson": {
-        "id": "G4_Millimetres_and_millilitres",
-        "title": "Millimeters and milliliters",
-        "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W25",
-        "problem": "Exit ticket 1",
-        "helper": "",
-        "slug": "g4-millimetres-and-millilitres"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W21-W28"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G4_MD-domain-pre-16",
-       "n": 16,
+       "id": "DOMAIN_G4_MD-domain-pre-11",
+       "n": 11,
        "ccss": [
         "4.MD.A.1"
        ],
@@ -1449,7 +1134,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-16.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-11.png",
        "source_lesson": {
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
@@ -1474,8 +1159,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-pre-17",
-       "n": 17,
+       "id": "DOMAIN_G4_MD-domain-pre-12",
+       "n": 12,
        "ccss": [
         "4.MD.A.1"
        ],
@@ -1499,7 +1184,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-17.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-12.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -1524,8 +1209,58 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-pre-18",
-       "n": 18,
+       "id": "DOMAIN_G4_MD-domain-pre-13",
+       "n": 13,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
+       "prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples.",
+       "form_prompt": "1 apple has a mass of 150 g. Find the mass of 4 apples. ___ g",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "600",
+       "accept": [
+        "600"
+       ],
+       "paper_answer": "600 g",
+       "answer_full": "600 g",
+       "points": 1,
+       "help": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"1 apple has a mass of 150 g. Find the mass of 4 apples.\" Point to the picture. Read the answer line: \"blank g\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ g",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-13.png",
+       "source_lesson": {
+        "id": "G4_Measurement_word_problems",
+        "title": "Measurement word problems: distance, time, mass, money and capacity",
+        "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+        "week": "W27",
+        "problem": "You Do 2",
+        "helper": "bm",
+        "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W21-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-14",
+       "n": 14,
        "ccss": [
         "4.MD.A.2"
        ],
@@ -1550,7 +1285,7 @@
        "answer_line": "The journey is ___ h ___ min.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-18.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-14.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
@@ -1581,114 +1316,12 @@
      "name": "Post-assessment",
      "paper": "domain-g4-md/domain-post.pdf",
      "key": "domain-g4-md/domain-post-key.pdf",
-     "pages": 5,
-     "minutes": 36,
+     "pages": 4,
+     "minutes": 28,
      "items": [
       {
        "id": "DOMAIN_G4_MD-domain-post-1",
        "n": 1,
-       "ccss": [
-        "4.MD.A.2",
-        "4.NF.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.A.2 · 4.NF.C.6",
-       "prompt": "There is QR 6 and 30 dh. Write it as a decimal.",
-       "form_prompt": "There is QR 6 and 30 dh. Write it as a decimal. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "QR 6.30",
-       "answer_full": "QR 6.30",
-       "points": 1,
-       "help": "Say: \"There is QR 6 and 30 dh. Write it as a decimal.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"There is QR 6 and 30 dh. Write it as a decimal.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "QR ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-1.png",
-       "source_lesson": {
-        "id": "G3_Write_money_using_decimals",
-        "title": "Write money using decimals",
-        "url": "/lessons/g3-write-money-using-decimals/",
-        "week": "W21",
-        "problem": "Exit ticket 1",
-        "helper": "",
-        "slug": "g3-write-money-using-decimals"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W21-W28"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G4_MD-domain-post-2",
-       "n": 2,
-       "ccss": [
-        "4.MD.A.2",
-        "4.NF.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.A.2 · 4.NF.C.6",
-       "prompt": "Write QR 9 and 4 dh as a decimal.",
-       "form_prompt": "Write QR 9 and 4 dh as a decimal. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "QR 9.04",
-       "answer_full": "QR 9.04",
-       "points": 1,
-       "help": "Say: \"Write QR 9 and 4 dh as a decimal.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write QR 9 and 4 dh as a decimal.\" Read the answer line: \"QR blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "QR ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-2.png",
-       "source_lesson": {
-        "id": "G3_Write_money_using_decimals",
-        "title": "Write money using decimals",
-        "url": "/lessons/g3-write-money-using-decimals/",
-        "week": "W21",
-        "problem": "Exit ticket 2",
-        "helper": "",
-        "slug": "g3-write-money-using-decimals"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W21-W28"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G4_MD-domain-post-3",
-       "n": 3,
        "ccss": [
         "4.MD.A.3"
        ],
@@ -1713,7 +1346,7 @@
        "answer_line": "a = ___ cm b = ___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-3.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-1.png",
        "source_lesson": {
         "id": "G4_Lengths_and_angles_in_shapes",
         "title": "Lengths and angles in shapes",
@@ -1741,110 +1374,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-post-4",
-       "n": 4,
-       "ccss": [
-        "4.MD.C.5"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.C.5",
-       "prompt": "Circle the size of the turn.",
-       "form_prompt": "Circle the size of the turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "half turn",
-       "answer_full": "half turn",
-       "points": 1,
-       "help": "Say: \"Circle the size of the turn.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the size of the turn.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "quarter half three-quarter",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-4.png",
-       "source_lesson": {
-        "id": "G3_Understand_angles_as_turns",
-        "title": "Understand angles as turns",
-        "url": "/lessons/g3-understand-angles-as-turns/",
-        "week": "W21",
-        "problem": "You Do 1",
-        "helper": "turn",
-        "slug": "g3-understand-angles-as-turns"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W21-W28"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G4_MD-domain-post-5",
-       "n": 5,
-       "ccss": [
-        "4.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "4.G.A.1",
-       "prompt": "Draw 3 acute angles.",
-       "form_prompt": "Draw 3 acute angles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "3 angles less than a right angle",
-       "answer_full": "3 angles less than a right angle",
-       "points": 1,
-       "help": "Say: \"Draw 3 acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw 3 acute angles.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-5.png",
-       "source_lesson": {
-        "id": "G3_Identify_angles",
-        "title": "Identify angles",
-        "url": "/lessons/g3-identify-angles/",
-        "week": "W21",
-        "problem": "You Do 4",
-        "helper": "draw_space",
-        "slug": "g3-identify-angles"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "2": "3"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W21-W28"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G4_MD-domain-post-6",
-       "n": 6,
+       "id": "DOMAIN_G4_MD-domain-post-2",
+       "n": 2,
        "ccss": [
         "4.MD.C.5"
        ],
@@ -1868,7 +1399,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-6.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-2.png",
        "source_lesson": {
         "id": "G3_Identify_angles",
         "title": "Identify angles",
@@ -1895,8 +1426,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-post-7",
-       "n": 7,
+       "id": "DOMAIN_G4_MD-domain-post-3",
+       "n": 3,
        "ccss": [
         "4.MD.C.5"
        ],
@@ -1920,7 +1451,7 @@
        "answer_line": "It turns ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-7.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-3.png",
        "source_lesson": {
         "id": "G4_Understand_and_use_degrees",
         "title": "Understand and use degrees",
@@ -1945,8 +1476,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-post-8",
-       "n": 8,
+       "id": "DOMAIN_G4_MD-domain-post-4",
+       "n": 4,
        "ccss": [
         "4.MD.C.6"
        ],
@@ -1970,7 +1501,7 @@
        "answer_line": "The angle is ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-8.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-4.png",
        "source_lesson": {
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
@@ -1997,8 +1528,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-post-9",
-       "n": 9,
+       "id": "DOMAIN_G4_MD-domain-post-5",
+       "n": 5,
        "ccss": [
         "4.MD.C.6"
        ],
@@ -2022,7 +1553,7 @@
        "answer_line": "The angle is ___ °.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-9.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-5.png",
        "source_lesson": {
         "id": "G4_Measure_angles_up_to_180",
         "title": "Measure angles up to 180°",
@@ -2049,8 +1580,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-post-10",
-       "n": 10,
+       "id": "DOMAIN_G4_MD-domain-post-6",
+       "n": 6,
        "ccss": [
         "4.MD.A.3"
        ],
@@ -2075,7 +1606,7 @@
        "answer_line": "___ × ___ = ___ Area = ___ square cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-10.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-6.png",
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -2104,8 +1635,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-post-11",
-       "n": 11,
+       "id": "DOMAIN_G4_MD-domain-post-7",
+       "n": 7,
        "ccss": [
         "4.MD.B.4"
        ],
@@ -2129,7 +1660,7 @@
        "answer_line": "___ shells",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-11.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-7.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -2154,8 +1685,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-post-12",
-       "n": 12,
+       "id": "DOMAIN_G4_MD-domain-post-8",
+       "n": 8,
        "ccss": [
         "4.MD.B.4"
        ],
@@ -2179,7 +1710,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-12.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-8.png",
        "source_lesson": {
         "id": "G4_Line_plots_with_fractions",
         "title": "Line plots with fractions",
@@ -2204,8 +1735,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-post-13",
-       "n": 13,
+       "id": "DOMAIN_G4_MD-domain-post-9",
+       "n": 9,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -2229,7 +1760,7 @@
        "answer_line": "90 − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-13.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-9.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -2257,8 +1788,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-post-14",
-       "n": 14,
+       "id": "DOMAIN_G4_MD-domain-post-10",
+       "n": 10,
        "ccss": [
         "4.MD.C.7"
        ],
@@ -2282,7 +1813,7 @@
        "answer_line": "a = ___ °",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-14.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-10.png",
        "source_lesson": {
         "id": "G4_Calculate_angles_on_a_straight_line",
         "title": "Calculate angles on a straight line",
@@ -2310,58 +1841,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-post-15",
-       "n": 15,
-       "ccss": [
-        "4.MD.A.1"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.A.1",
-       "prompt": "Convert.",
-       "form_prompt": "Convert. 47,500 mm = ___ m",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "47.5",
-       "accept": [
-        "47.5"
-       ],
-       "paper_answer": "47.5 m",
-       "answer_full": "47.5 m",
-       "points": 1,
-       "help": "Say: \"Convert.\" Read the answer line: \"47,500 mm = blank m\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Convert.\" Read the answer line: \"47,500 mm = blank m\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "47,500 mm = ___ m",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-15.png",
-       "source_lesson": {
-        "id": "G4_Millimetres_and_millilitres",
-        "title": "Millimeters and milliliters",
-        "url": "/lessons/g4-millimetres-and-millilitres/",
-        "week": "W25",
-        "problem": "Exit ticket 2",
-        "helper": "",
-        "slug": "g4-millimetres-and-millilitres"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W21-W28"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G4_MD-domain-post-16",
-       "n": 16,
+       "id": "DOMAIN_G4_MD-domain-post-11",
+       "n": 11,
        "ccss": [
         "4.MD.A.1"
        ],
@@ -2385,7 +1866,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-16.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-11.png",
        "source_lesson": {
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
@@ -2410,8 +1891,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-post-17",
-       "n": 17,
+       "id": "DOMAIN_G4_MD-domain-post-12",
+       "n": 12,
        "ccss": [
         "4.MD.A.1"
        ],
@@ -2435,7 +1916,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-17.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-12.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -2460,8 +1941,58 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-post-18",
-       "n": 18,
+       "id": "DOMAIN_G4_MD-domain-post-13",
+       "n": 13,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
+       "prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.",
+       "form_prompt": "School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes. ___ a.m.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "6:55",
+       "accept": [
+        "6:55"
+       ],
+       "paper_answer": "6:55 a.m",
+       "answer_full": "6:55 a.m.",
+       "points": 1,
+       "help": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"School starts at 7:15 a.m. Fatima comes 20 minutes early. Find the time Fatima comes.\" Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-13.png",
+       "source_lesson": {
+        "id": "G4_Measurement_word_problems",
+        "title": "Measurement word problems: distance, time, mass, money and capacity",
+        "url": "/lessons/g4-measurement-word-problems-distance-time-mass-money-and-capacity/",
+        "week": "W27",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W21-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-14",
+       "n": 14,
        "ccss": [
         "4.MD.A.2"
        ],
@@ -2485,7 +2016,7 @@
        "answer_line": "The duration is ___ minutes.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-18.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-14.png",
        "source_lesson": {
         "id": "G4_Calculate_with_timetables",
         "title": "Calculate with timetables",
@@ -2527,30 +2058,24 @@
  "pre_week": "W21",
  "post_week": "W28",
  "standards_taught": [
-  "4.G.A.2",
   "4.MD.A.1",
   "4.MD.A.2",
   "4.MD.A.3",
   "4.MD.B.4",
   "4.MD.C.5",
   "4.MD.C.6",
-  "4.MD.C.7",
-  "4.NF.C.6"
+  "4.MD.C.7"
  ],
  "standards_covered": [
-  "4.G.A.1",
   "4.MD.A.1",
   "4.MD.A.2",
   "4.MD.A.3",
   "4.MD.B.4",
   "4.MD.C.5",
   "4.MD.C.6",
-  "4.MD.C.7",
-  "4.NF.C.6"
+  "4.MD.C.7"
  ],
- "standards_uncovered": {
-  "4.G.A.2": "g4-lengths-and-angles-in-shapes: no problem makes a parallel pre/post item (no number to change and no sibling, or a draw/explain task)"
- },
+ "standards_uncovered": {},
  "left_out": {},
  "dropped": {}
 }

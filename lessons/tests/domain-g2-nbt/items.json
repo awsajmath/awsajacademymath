@@ -233,7 +233,7 @@
       "2.NBT.B.5",
       "2.NBT.B.8"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -493,7 +493,7 @@
       "2.NBT.B.7",
       "3.NBT.A.2"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -595,7 +595,7 @@
       "2.MD.A.2",
       "4.MD.A.1"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "E"
      ]
@@ -603,7 +603,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 34,
+    "warn": 41,
     "findings": [
      {
       "level": "WARN",
@@ -615,13 +615,37 @@
       "level": "WARN",
       "where": "DOMAIN.G2.NBT Domain pre 7",
       "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Add_and_subtract_10s as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain pre 8",
+      "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Add_and_subtract_100s as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G2.NBT Domain pre 11",
+      "where": "DOMAIN.G2.NBT Domain pre 10",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Make_connections as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain pre 12",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G2_Add_up_to_four_two_digit_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "coverage",
+      "msg": "2.MD.A.1: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "coverage",
+      "msg": "2.MD.A.2: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
@@ -633,11 +657,23 @@
       "level": "WARN",
       "where": "DOMAIN.G2.NBT Domain post 7",
       "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Add_and_subtract_10s as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain post 8",
+      "rule": "numbers",
       "msg": "no number to change: You Do 3 of G2_Add_and_subtract_100s as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G2.NBT Domain post 11",
+      "where": "DOMAIN.G2.NBT Domain post 10",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Make_connections as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain post 12",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G2_Add_up_to_four_two_digit_numbers as the lesson has it"
      },
@@ -694,12 +730,6 @@
       "where": "DOMAIN.G2.NBT Domain",
       "rule": "sampled",
       "msg": "\"Add and subtract 1s\" (G2_Add_and_subtract_1s, W04) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G2.NBT Domain",
-      "rule": "sampled",
-      "msg": "\"Add and subtract 10s\" (G2_Add_and_subtract_10s, W04) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -801,6 +831,12 @@
       "level": "WARN",
       "where": "DOMAIN.G2.NBT Domain",
       "rule": "sampled",
+      "msg": "\"Inverse operations\" (G2_Inverse_operations, W08) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
       "msg": "\"Number line to 100\" (G2_Number_line_to_100, W10) has no item: the exam samples the lessons"
      },
      {
@@ -808,6 +844,12 @@
       "where": "DOMAIN.G2.NBT Domain",
       "rule": "sampled",
       "msg": "\"Add and subtract within 100 on a number line (jumps of tens and ones)\" (G2_Add_and_subtract_on_a_number_line, W10) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W10) has no problem that makes an assessment item"
      }
     ]
    },
@@ -1151,6 +1193,57 @@
        "id": "DOMAIN_G2_NBT-domain-pre-7",
        "n": 7,
        "ccss": [
+        "2.NBT.B.5",
+        "2.NBT.B.8"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.8",
+       "prompt": "Use base 10. Complete.",
+       "form_prompt": "Use base 10. Complete. 146 + 30 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "176",
+       "accept": [
+        "176"
+       ],
+       "paper_answer": "176",
+       "answer_full": "176",
+       "points": 1,
+       "help": "Say: \"Use base 10. Complete.\" Point to the picture. Read the answer line: \"146 + 30 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use base 10. Complete.\" Point to the picture. Read the answer line: \"146 + 30 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "146 + 30 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-7.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_10s",
+        "title": "Add and subtract 10s",
+        "url": "/lessons/g2-add-and-subtract-10s/",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "plus_rods",
+        "slug": "g2-add-and-subtract-10s"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-8",
+       "n": 8,
+       "ccss": [
         "2.NBT.B.7",
         "2.NBT.B.8"
        ],
@@ -1174,7 +1267,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-7.png",
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-8.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
@@ -1199,8 +1292,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G2_NBT-domain-pre-8",
-       "n": 8,
+       "id": "DOMAIN_G2_NBT-domain-pre-9",
+       "n": 9,
        "ccss": [
         "2.NBT.B.5",
         "2.NBT.B.9"
@@ -1225,7 +1318,7 @@
        "answer_line": "90 − 50 = ___ 90 − 40 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-8.png",
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-9.png",
        "source_lesson": {
         "id": "G2_Make_connections",
         "title": "Make connections",
@@ -1253,51 +1346,49 @@
        ]
       },
       {
-       "id": "DOMAIN_G2_NBT-domain-pre-9",
-       "n": 9,
+       "id": "DOMAIN_G2_NBT-domain-pre-10",
+       "n": 10,
        "ccss": [
-        "2.OA.B.2"
+        "2.NBT.B.5",
+        "2.NBT.B.9"
        ],
        "review": false,
-       "ccss_label": "2.OA.B.2",
-       "prompt": "Write the fact family.",
-       "form_prompt": "Write the fact family.",
-       "form": "as on paper",
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.9",
+       "prompt": "I know 6 + 4 = 10. Complete.",
+       "form_prompt": "I know 6 + 4 = 10. Complete. 60 + 40 = (a) ___ 600 + 400 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8 + 6 = 14",
+       "answer": "100; 1,000",
        "accept": [
-        "8 + 6 = 14"
+        "100; 1,000",
+        "100; 1000",
+        "100, 1,000"
        ],
-       "paper_answer": "8 + 6 = 14",
-       "answer_full": "8 + 6 = 14 · 6 + 8 = 14 · 14 − 8 = 6 · 14 − 6 = 8",
+       "paper_answer": "1,000",
+       "answer_full": "100. 1,000.",
        "points": 1,
-       "help": "Say: \"Write the fact family.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the fact family.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"I know 6 + 4 = 10. Complete.\" Read the answer line: \"60 + 40 = blank 600 + 400 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"I know 6 + 4 = 10. Complete.\" Read the answer line: \"60 + 40 = blank 600 + 400 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "60 + 40 = ___ 600 + 400 = ___",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-9.png",
+       "picture": false,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-10.png",
        "source_lesson": {
-        "id": "G2_Inverse_operations",
-        "title": "Inverse operations",
-        "url": "/lessons/g2-inverse-operations/",
-        "week": "W08",
-        "problem": "You Do 1",
-        "helper": "WR",
-        "slug": "g2-inverse-operations"
+        "id": "G2_Make_connections",
+        "title": "Make connections",
+        "url": "/lessons/g2-make-connections/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g2-make-connections"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "8": "6",
-        "9": "8",
-        "17": "14"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
-        "P",
-        "E"
+        "P"
        ],
        "blocks": [
         {
@@ -1307,8 +1398,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G2_NBT-domain-pre-10",
-       "n": 10,
+       "id": "DOMAIN_G2_NBT-domain-pre-11",
+       "n": 11,
        "ccss": [
         "2.NBT.B.5",
         "2.NBT.B.7"
@@ -1334,7 +1425,7 @@
        "answer_line": "I need to add / subtract 65 ___ 22 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-10.png",
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-11.png",
        "source_lesson": {
         "id": "G2_Make_decisions",
         "title": "Make decisions",
@@ -1363,8 +1454,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G2_NBT-domain-pre-11",
-       "n": 11,
+       "id": "DOMAIN_G2_NBT-domain-pre-12",
+       "n": 12,
        "ccss": [
         "2.NBT.B.6"
        ],
@@ -1389,7 +1480,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-11.png",
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-12.png",
        "source_lesson": {
         "id": "G2_Add_up_to_four_two_digit_numbers",
         "title": "Add up to four two-digit numbers",
@@ -1414,8 +1505,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G2_NBT-domain-pre-12",
-       "n": 12,
+       "id": "DOMAIN_G2_NBT-domain-pre-13",
+       "n": 13,
        "ccss": [
         "2.MD.B.6",
         "2.NBT.A.1"
@@ -1440,7 +1531,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-12.png",
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-13.png",
        "source_lesson": {
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -1469,8 +1560,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G2_NBT-domain-pre-13",
-       "n": 13,
+       "id": "DOMAIN_G2_NBT-domain-pre-14",
+       "n": 14,
        "ccss": [
         "2.MD.B.6",
         "2.NBT.A.1"
@@ -1495,7 +1586,7 @@
        "answer_line": "Halfway is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-13.png",
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-14.png",
        "source_lesson": {
         "id": "G2_Estimate_on_a_number_line_to_1000",
         "title": "Estimate on a number line to 1,000",
@@ -1521,57 +1612,6 @@
          "weeks": "W01-W10"
         }
        ]
-      },
-      {
-       "id": "DOMAIN_G2_NBT-domain-pre-14",
-       "n": 14,
-       "ccss": [
-        "2.MD.A.1",
-        "2.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.A.1 · 2.MD.A.2",
-       "prompt": "Find the length of the red line.",
-       "form_prompt": "Find the length of the red line. ___ cm",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6 cm",
-       "answer_full": "6 cm",
-       "points": 1,
-       "help": "Say: \"Find the length of the red line.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the length of the red line.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ cm",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-14.png",
-       "source_lesson": {
-        "id": "G2_Measure_in_metres_and_centimetres",
-        "title": "Measure in meters and centimeters",
-        "url": "/lessons/g2-measure-in-metres-and-centimetres/",
-        "week": "W10",
-        "problem": "You Do 1",
-        "helper": "on_ruler",
-        "slug": "g2-measure-in-metres-and-centimetres"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "6"
-       },
-       "pacings": [
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "1",
-         "weeks": "W01-W10"
-        }
-       ]
       }
      ],
      "week": "W01"
@@ -1580,7 +1620,7 @@
      "name": "Post-assessment",
      "paper": "domain-g2-nbt/domain-post.pdf",
      "key": "domain-g2-nbt/domain-post-key.pdf",
-     "pages": 4,
+     "pages": 5,
      "minutes": 25,
      "items": [
       {
@@ -1915,6 +1955,58 @@
        "id": "DOMAIN_G2_NBT-domain-post-7",
        "n": 7,
        "ccss": [
+        "2.NBT.B.5",
+        "2.NBT.B.8"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.8",
+       "prompt": "Use the place value chart. Complete.",
+       "form_prompt": "Use the place value chart. Complete. 412 + 40 = (a) ___ 412 − 10 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "452; 402",
+       "accept": [
+        "452; 402",
+        "452, 402"
+       ],
+       "paper_answer": "402",
+       "answer_full": "452 · 402",
+       "points": 1,
+       "help": "Say: \"Use the place value chart. Complete.\" Point to the picture. Read the answer line: \"412 + 40 = blank 412 − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the place value chart. Complete.\" Point to the picture. Read the answer line: \"412 + 40 = blank 412 − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "412 + 40 = ___ 412 − 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-7.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_10s",
+        "title": "Add and subtract 10s",
+        "url": "/lessons/g2-add-and-subtract-10s/",
+        "week": "W04",
+        "problem": "You Do 2",
+        "helper": "roomy",
+        "slug": "g2-add-and-subtract-10s"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-8",
+       "n": 8,
+       "ccss": [
         "2.NBT.B.7",
         "2.NBT.B.8"
        ],
@@ -1938,7 +2030,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-7.png",
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-8.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_100s",
         "title": "Add and subtract 100s",
@@ -1963,8 +2055,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G2_NBT-domain-post-8",
-       "n": 8,
+       "id": "DOMAIN_G2_NBT-domain-post-9",
+       "n": 9,
        "ccss": [
         "2.NBT.B.5",
         "2.NBT.B.9"
@@ -1989,7 +2081,7 @@
        "answer_line": "80 − 60 = ___ 80 − 20 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-8.png",
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-9.png",
        "source_lesson": {
         "id": "G2_Make_connections",
         "title": "Make connections",
@@ -2017,51 +2109,48 @@
        ]
       },
       {
-       "id": "DOMAIN_G2_NBT-domain-post-9",
-       "n": 9,
+       "id": "DOMAIN_G2_NBT-domain-post-10",
+       "n": 10,
        "ccss": [
-        "2.OA.B.2"
+        "2.NBT.B.5",
+        "2.NBT.B.9"
        ],
        "review": false,
-       "ccss_label": "2.OA.B.2",
-       "prompt": "Write the fact family.",
-       "form_prompt": "Write the fact family.",
-       "form": "as on paper",
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.9",
+       "prompt": "Use 13 − 6 = 7. Find 130 − 60.",
+       "form_prompt": "Use 13 − 6 = 7. Find 130 − 60. 130 − 60 = (a) ___ I know because 13 tens − 6 tens = (b) ___ tens. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8 + 7 = 15",
+       "answer": "70; 7",
        "accept": [
-        "8 + 7 = 15"
+        "70; 7",
+        "70, 7"
        ],
-       "paper_answer": "8 + 7 = 15",
-       "answer_full": "8 + 7 = 15 · 7 + 8 = 15 · 15 − 8 = 7 · 15 − 7 = 8",
+       "paper_answer": "7 tens",
+       "answer_full": "70. 7 tens.",
        "points": 1,
-       "help": "Say: \"Write the fact family.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the fact family.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use 13 − 6 = 7. Find 130 − 60.\" Read the answer line: \"130 − 60 = blank I know because 13 tens − 6 tens = blank tens.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use 13 − 6 = 7. Find 130 − 60.\" Read the answer line: \"130 − 60 = blank I know because 13 tens − 6 tens = blank tens.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "130 − 60 = ___ I know because 13 tens − 6 tens = ___ tens.",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-9.png",
+       "picture": false,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-10.png",
        "source_lesson": {
-        "id": "G2_Inverse_operations",
-        "title": "Inverse operations",
-        "url": "/lessons/g2-inverse-operations/",
-        "week": "W08",
-        "problem": "You Do 1",
-        "helper": "WR",
-        "slug": "g2-inverse-operations"
+        "id": "G2_Make_connections",
+        "title": "Make connections",
+        "url": "/lessons/g2-make-connections/",
+        "week": "W06",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g2-make-connections"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "8": "7",
-        "9": "8",
-        "17": "15"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
-        "P",
-        "E"
+        "P"
        ],
        "blocks": [
         {
@@ -2071,8 +2160,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G2_NBT-domain-post-10",
-       "n": 10,
+       "id": "DOMAIN_G2_NBT-domain-post-11",
+       "n": 11,
        "ccss": [
         "2.NBT.B.5",
         "2.NBT.B.7"
@@ -2098,7 +2187,7 @@
        "answer_line": "I need to add / subtract 75 ___ 22 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-10.png",
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-11.png",
        "source_lesson": {
         "id": "G2_Make_decisions",
         "title": "Make decisions",
@@ -2127,8 +2216,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G2_NBT-domain-post-11",
-       "n": 11,
+       "id": "DOMAIN_G2_NBT-domain-post-12",
+       "n": 12,
        "ccss": [
         "2.NBT.B.6"
        ],
@@ -2152,7 +2241,7 @@
        "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-11.png",
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-12.png",
        "source_lesson": {
         "id": "G2_Add_up_to_four_two_digit_numbers",
         "title": "Add up to four two-digit numbers",
@@ -2177,8 +2266,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G2_NBT-domain-post-12",
-       "n": 12,
+       "id": "DOMAIN_G2_NBT-domain-post-13",
+       "n": 13,
        "ccss": [
         "2.MD.B.6",
         "2.NBT.A.1"
@@ -2203,7 +2292,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-12.png",
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-13.png",
        "source_lesson": {
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
@@ -2232,8 +2321,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G2_NBT-domain-post-13",
-       "n": 13,
+       "id": "DOMAIN_G2_NBT-domain-post-14",
+       "n": 14,
        "ccss": [
         "2.MD.B.6",
         "2.NBT.A.1"
@@ -2258,7 +2347,7 @@
        "answer_line": "Halfway is ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-13.png",
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-14.png",
        "source_lesson": {
         "id": "G2_Estimate_on_a_number_line_to_1000",
         "title": "Estimate on a number line to 1,000",
@@ -2276,57 +2365,6 @@
        },
        "pacings": [
         "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "1",
-         "weeks": "W01-W10"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G2_NBT-domain-post-14",
-       "n": 14,
-       "ccss": [
-        "2.MD.A.1",
-        "2.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "2.MD.A.1 · 2.MD.A.2",
-       "prompt": "Find the length of the red line.",
-       "form_prompt": "Find the length of the red line. ___ cm",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4 cm",
-       "answer_full": "4 cm",
-       "points": 1,
-       "help": "Say: \"Find the length of the red line.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the length of the red line.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ cm",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-14.png",
-       "source_lesson": {
-        "id": "G2_Measure_in_metres_and_centimetres",
-        "title": "Measure in meters and centimeters",
-        "url": "/lessons/g2-measure-in-metres-and-centimetres/",
-        "week": "W10",
-        "problem": "You Do 1",
-        "helper": "on_ruler",
-        "slug": "g2-measure-in-metres-and-centimetres"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "4"
-       },
-       "pacings": [
         "E"
        ],
        "blocks": [
@@ -2354,9 +2392,6 @@
  "pre_week": "W01",
  "post_week": "W10",
  "standards_taught": [
-  "2.MD.A.1",
-  "2.MD.A.2",
-  "2.MD.B.6",
   "2.NBT.A.1",
   "2.NBT.A.2",
   "2.NBT.A.3",
@@ -2368,9 +2403,6 @@
   "2.NBT.B.9"
  ],
  "standards_covered": [
-  "2.MD.A.1",
-  "2.MD.A.2",
-  "2.MD.B.6",
   "2.NBT.A.1",
   "2.NBT.A.2",
   "2.NBT.A.3",
@@ -2379,8 +2411,7 @@
   "2.NBT.B.6",
   "2.NBT.B.7",
   "2.NBT.B.8",
-  "2.NBT.B.9",
-  "2.OA.B.2"
+  "2.NBT.B.9"
  ],
  "standards_uncovered": {},
  "left_out": {},
