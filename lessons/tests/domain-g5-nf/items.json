@@ -73,25 +73,11 @@
     {
      "id": "G5_Subtract_mixed_numbers",
      "title": "Subtract mixed numbers",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "5.NF.A.1"
      ],
      "tested": true,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "G5_Multiply_fractions_by_integers",
-     "title": "Multiply fractions by integers",
-     "week": "W11",
-     "codes": [
-      "5.NF.B.4"
-     ],
-     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -111,13 +97,13 @@
      ]
     },
     {
-     "id": "G5_Multiply_fractions_by_fractions",
-     "title": "Multiply fractions by fractions",
+     "id": "G5_Multiply_fractions_by_integers",
+     "title": "Multiply fractions by integers",
      "week": "W11",
      "codes": [
       "5.NF.B.4"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -132,6 +118,20 @@
       "5.NF.B.5",
       "5.NF.B.5.A",
       "5.NF.B.5.B"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G5_Multiply_fractions_by_fractions",
+     "title": "Multiply fractions by fractions",
+     "week": "W13",
+     "codes": [
+      "5.NF.B.4"
      ],
      "tested": true,
      "pacings": [
@@ -157,11 +157,11 @@
     {
      "id": "G5_Divide_a_fraction_by_an_integer",
      "title": "Divide a fraction by an integer",
-     "week": "W13",
+     "week": "W14",
      "codes": [
       "5.NF.B.7"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -177,8 +177,7 @@
      ],
      "tested": false,
      "pacings": [
-      "S",
-      "P"
+      "S"
      ]
     },
     {
@@ -215,11 +214,9 @@
      "codes": [
       "5.NF.B.4"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
-      "S",
-      "P",
-      "E"
+      "S"
      ]
     },
     {
@@ -279,11 +276,38 @@
      "pacings": [
       "S"
      ]
+    },
+    {
+     "id": "G5_Metric_measures",
+     "title": "Metric measures",
+     "week": "W16",
+     "codes": [
+      "5.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G5_Convert_metric_measures",
+     "title": "Convert metric measures",
+     "week": "W16",
+     "codes": [
+      "5.MD.A.1",
+      "4.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "P",
+      "E"
+     ]
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 28,
+    "warn": 31,
     "findings": [
      {
       "level": "WARN",
@@ -311,7 +335,7 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.NF Domain pre 5",
+      "where": "DOMAIN.G5.NF Domain pre 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G5_Multiply_fractions_by_fractions as the lesson has it"
      },
@@ -325,31 +349,37 @@
       "level": "WARN",
       "where": "DOMAIN.G5.NF Domain pre 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Mixed_questions_with_fractions as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Divide_a_fraction_by_an_integer as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NF Domain pre 9",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Mixed_questions_with_fractions as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Mixed_questions_with_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NF Domain pre 10",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Fraction_of_an_amount as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Mixed_questions_with_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NF Domain pre 11",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Fraction_of_an_amount_find_the_whole as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G5_Fraction_of_an_amount as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NF Domain pre 13",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G5_Decimal_and_fraction_equivalents as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NF Domain",
+      "rule": "coverage",
+      "msg": "5.MD.A.1: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
@@ -377,7 +407,7 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.NF Domain post 5",
+      "where": "DOMAIN.G5.NF Domain post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G5_Multiply_fractions_by_fractions as the lesson has it"
      },
@@ -391,25 +421,25 @@
       "level": "WARN",
       "where": "DOMAIN.G5.NF Domain post 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Mixed_questions_with_fractions as the lesson has it"
+      "msg": "no number to change: You Do 4 of G5_Divide_a_fraction_by_an_integer as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NF Domain post 9",
       "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G5_Mixed_questions_with_fractions as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Mixed_questions_with_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NF Domain post 10",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G5_Fraction_of_an_amount as the lesson has it"
+      "msg": "no number to change: You Do 6 of G5_Mixed_questions_with_fractions as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NF Domain post 11",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G5_Fraction_of_an_amount_find_the_whole as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Fraction_of_an_amount as the lesson has it"
      },
      {
       "level": "WARN",
@@ -439,19 +469,31 @@
       "level": "WARN",
       "where": "DOMAIN.G5.NF Domain",
       "rule": "sampled",
-      "msg": "\"Divide a fraction by an integer\" (G5_Divide_a_fraction_by_an_integer, W13) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.NF Domain",
-      "rule": "sampled",
       "msg": "\"Divide any fraction by an integer\" (G5_Divide_any_fraction_by_an_integer, W14) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NF Domain",
       "rule": "sampled",
+      "msg": "\"Fraction of an amount - find the whole\" (G5_Fraction_of_an_amount_find_the_whole, W14) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NF Domain",
+      "rule": "sampled",
       "msg": "\"Add or multiply?\" (G5_Add_or_multiply, W16) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Metric measures\" (G5_Metric_measures, W16) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NF Domain",
+      "rule": "sampled",
+      "msg": "\"Convert metric measures\" (G5_Convert_metric_measures, W16) has no problem that makes an assessment item"
      }
     ]
    },
@@ -552,7 +594,7 @@
         "id": "G5_Subtract_mixed_numbers",
         "title": "Subtract mixed numbers",
         "url": "/lessons/g5-subtract-mixed-numbers/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 3",
         "helper": "E",
         "slug": "g5-subtract-mixed-numbers"
@@ -671,56 +713,6 @@
        "id": "DOMAIN_G5_NF-domain-pre-5",
        "n": 5,
        "ccss": [
-        "5.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "5.NF.B.4",
-       "prompt": "Use the grid. Find the product.",
-       "form_prompt": "Use the grid. Find the product.",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "1/8",
-       "accept": [
-        "1/8"
-       ],
-       "paper_answer": "1/8",
-       "answer_full": "1/8",
-       "points": 1,
-       "help": "Say: \"Use the grid. Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the grid. Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-5.png",
-       "source_lesson": {
-        "id": "G5_Multiply_fractions_by_fractions",
-        "title": "Multiply fractions by fractions",
-        "url": "/lessons/g5-multiply-fractions-by-fractions/",
-        "week": "W11",
-        "problem": "You Do 1",
-        "helper": "AR",
-        "slug": "g5-multiply-fractions-by-fractions"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "3",
-         "weeks": "W09-W16"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_NF-domain-pre-6",
-       "n": 6,
-       "ccss": [
         "5.NF.B.5",
         "5.NF.B.5.A"
        ],
@@ -748,7 +740,7 @@
        "answer_line": "4/7 × 40 ○ 40 < > =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-6.png",
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-5.png",
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
@@ -763,6 +755,56 @@
         "3": "4",
         "5": "7"
        },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W16"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NF-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "5.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.4",
+       "prompt": "Use the grid. Find the product.",
+       "form_prompt": "Use the grid. Find the product.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "1/8",
+       "accept": [
+        "1/8"
+       ],
+       "paper_answer": "1/8",
+       "answer_full": "1/8",
+       "points": 1,
+       "help": "Say: \"Use the grid. Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the grid. Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G5_Multiply_fractions_by_fractions",
+        "title": "Multiply fractions by fractions",
+        "url": "/lessons/g5-multiply-fractions-by-fractions/",
+        "week": "W13",
+        "problem": "You Do 1",
+        "helper": "AR",
+        "slug": "g5-multiply-fractions-by-fractions"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -829,6 +871,56 @@
        "id": "DOMAIN_G5_NF-domain-pre-8",
        "n": 8,
        "ccss": [
+        "5.NF.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer. 1/9 ÷ 3 = (a) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1/27",
+       "accept": [
+        "1/27"
+       ],
+       "paper_answer": "1/27",
+       "answer_full": "1/27",
+       "points": 1,
+       "help": "Say: \"Find the answer.\" Read the answer line: \"1/9 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answer.\" Read the answer line: \"1/9 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1/9 ÷ 3 = ___ /",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G5_Divide_a_fraction_by_an_integer",
+        "title": "Divide a fraction by an integer",
+        "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
+        "week": "W14",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g5-divide-a-fraction-by-an-integer"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W16"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NF-domain-pre-9",
+       "n": 9,
+       "ccss": [
         "5.NF.B.6"
        ],
        "review": false,
@@ -851,7 +943,7 @@
        "answer_line": "2/3 + 2/3 × 3 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-8.png",
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-9.png",
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
@@ -875,8 +967,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G5_NF-domain-pre-9",
-       "n": 9,
+       "id": "DOMAIN_G5_NF-domain-pre-10",
+       "n": 10,
        "ccss": [
         "5.NF.B.6"
        ],
@@ -900,7 +992,7 @@
        "answer_line": "2/5 × 3 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-9.png",
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-10.png",
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
@@ -924,8 +1016,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G5_NF-domain-pre-10",
-       "n": 10,
+       "id": "DOMAIN_G5_NF-domain-pre-11",
+       "n": 11,
        "ccss": [
         "5.NF.B.4"
        ],
@@ -949,7 +1041,7 @@
        "answer_line": "___ m",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-10.png",
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-11.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount",
         "title": "Fraction of an amount",
@@ -958,56 +1050,6 @@
         "problem": "Exit ticket 2",
         "helper": "fbar",
         "slug": "g5-fraction-of-an-amount"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "3",
-         "weeks": "W09-W16"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_NF-domain-pre-11",
-       "n": 11,
-       "ccss": [
-        "5.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "5.NF.B.4",
-       "prompt": "1/3 of an amount is 20. Find the whole.",
-       "form_prompt": "1/3 of an amount is 20. Find the whole. The whole is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "60",
-       "accept": [
-        "60"
-       ],
-       "paper_answer": "60",
-       "answer_full": "60",
-       "points": 1,
-       "help": "Say: \"1/3 of an amount is 20. Find the whole.\" Point to the picture. Read the answer line: \"The whole is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1/3 of an amount is 20. Find the whole.\" Point to the picture. Read the answer line: \"The whole is blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The whole is ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-pre-11.png",
-       "source_lesson": {
-        "id": "G5_Fraction_of_an_amount_find_the_whole",
-        "title": "Fraction of an amount - find the whole",
-        "url": "/lessons/g5-fraction-of-an-amount-find-the-whole/",
-        "week": "W14",
-        "problem": "Exit ticket 1",
-        "helper": "FW",
-        "slug": "g5-fraction-of-an-amount-find-the-whole"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1277,7 +1319,7 @@
         "id": "G5_Subtract_mixed_numbers",
         "title": "Subtract mixed numbers",
         "url": "/lessons/g5-subtract-mixed-numbers/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 8",
         "helper": "E",
         "slug": "g5-subtract-mixed-numbers"
@@ -1396,56 +1438,6 @@
        "id": "DOMAIN_G5_NF-domain-post-5",
        "n": 5,
        "ccss": [
-        "5.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "5.NF.B.4",
-       "prompt": "Use the grid. Find the product.",
-       "form_prompt": "Use the grid. Find the product.",
-       "form": "as on paper",
-       "kind": "fraction",
-       "choices": [],
-       "answer": "2/6",
-       "accept": [
-        "2/6"
-       ],
-       "paper_answer": "2/6",
-       "answer_full": "2/6",
-       "points": 1,
-       "help": "Say: \"Use the grid. Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the grid. Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-5.png",
-       "source_lesson": {
-        "id": "G5_Multiply_fractions_by_fractions",
-        "title": "Multiply fractions by fractions",
-        "url": "/lessons/g5-multiply-fractions-by-fractions/",
-        "week": "W11",
-        "problem": "You Do 3",
-        "helper": "AR",
-        "slug": "g5-multiply-fractions-by-fractions"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "3",
-         "weeks": "W09-W16"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_NF-domain-post-6",
-       "n": 6,
-       "ccss": [
         "5.NF.B.5",
         "5.NF.B.5.A"
        ],
@@ -1473,7 +1465,7 @@
        "answer_line": "2/3 × 40 ○ 40 < > =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-6.png",
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-5.png",
        "source_lesson": {
         "id": "G5_Multiplication_as_scaling",
         "title": "Multiplication as scaling",
@@ -1488,6 +1480,56 @@
         "3": "2",
         "5": "3"
        },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W16"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NF-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "5.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.4",
+       "prompt": "Use the grid. Find the product.",
+       "form_prompt": "Use the grid. Find the product.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "2/6",
+       "accept": [
+        "2/6"
+       ],
+       "paper_answer": "2/6",
+       "answer_full": "2/6",
+       "points": 1,
+       "help": "Say: \"Use the grid. Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the grid. Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-6.png",
+       "source_lesson": {
+        "id": "G5_Multiply_fractions_by_fractions",
+        "title": "Multiply fractions by fractions",
+        "url": "/lessons/g5-multiply-fractions-by-fractions/",
+        "week": "W13",
+        "problem": "You Do 3",
+        "helper": "AR",
+        "slug": "g5-multiply-fractions-by-fractions"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -1554,6 +1596,56 @@
        "id": "DOMAIN_G5_NF-domain-post-8",
        "n": 8,
        "ccss": [
+        "5.NF.B.7"
+       ],
+       "review": false,
+       "ccss_label": "5.NF.B.7",
+       "prompt": "Split every part. Find the answers.",
+       "form_prompt": "Split every part. Find the answers. 1/5 ÷ 2 = (a) ___ / 1/9 ÷ 3 = (b) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1/27",
+       "accept": [
+        "1/27"
+       ],
+       "paper_answer": "1/27",
+       "answer_full": "1/10. 1/27.",
+       "points": 1,
+       "help": "Say: \"Split every part. Find the answers.\" Point to the picture. Read the answer line: \"1/5 ÷ 2 = blank / 1/9 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Split every part. Find the answers.\" Point to the picture. Read the answer line: \"1/5 ÷ 2 = blank / 1/9 ÷ 3 = blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1/5 ÷ 2 = ___ / 1/9 ÷ 3 = ___ /",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-8.png",
+       "source_lesson": {
+        "id": "G5_Divide_a_fraction_by_an_integer",
+        "title": "Divide a fraction by an integer",
+        "url": "/lessons/g5-divide-a-fraction-by-an-integer/",
+        "week": "W14",
+        "problem": "You Do 4",
+        "helper": "split_bar",
+        "slug": "g5-divide-a-fraction-by-an-integer"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W09-W16"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NF-domain-post-9",
+       "n": 9,
+       "ccss": [
         "5.NF.B.6"
        ],
        "review": false,
@@ -1576,7 +1668,7 @@
        "answer_line": "1/2 × 3/5 = ___ /",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-8.png",
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-9.png",
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
@@ -1600,8 +1692,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G5_NF-domain-post-9",
-       "n": 9,
+       "id": "DOMAIN_G5_NF-domain-post-10",
+       "n": 10,
        "ccss": [
         "5.NF.B.6"
        ],
@@ -1632,7 +1724,7 @@
        "answer_line": "a) 3 m b) 3/16 m c) 1 1/2 m d) 9/16 m",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-9.png",
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-10.png",
        "source_lesson": {
         "id": "G5_Mixed_questions_with_fractions",
         "title": "Mixed questions with fractions",
@@ -1656,8 +1748,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G5_NF-domain-post-10",
-       "n": 10,
+       "id": "DOMAIN_G5_NF-domain-post-11",
+       "n": 11,
        "ccss": [
         "5.NF.B.4"
        ],
@@ -1681,7 +1773,7 @@
        "answer_line": "3/4 of 28 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-10.png",
+       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-11.png",
        "source_lesson": {
         "id": "G5_Fraction_of_an_amount",
         "title": "Fraction of an amount",
@@ -1690,57 +1782,6 @@
         "problem": "You Do 2",
         "helper": "fbar",
         "slug": "g5-fraction-of-an-amount"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "3",
-         "weeks": "W09-W16"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_NF-domain-post-11",
-       "n": 11,
-       "ccss": [
-        "5.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "5.NF.B.4",
-       "prompt": "4/5 of an amount is 20. Find one part. Then find the whole.",
-       "form_prompt": "4/5 of an amount is 20. Find one part. Then find the whole. One part is (a) ___ The whole is (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "5; 25",
-       "accept": [
-        "5; 25",
-        "5, 25"
-       ],
-       "paper_answer": "5 and 25",
-       "answer_full": "5 and 25",
-       "points": 1,
-       "help": "Say: \"4/5 of an amount is 20. Find one part. Then find the whole.\" Point to the picture. Read the answer line: \"One part is blank The whole is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"4/5 of an amount is 20. Find one part. Then find the whole.\" Point to the picture. Read the answer line: \"One part is blank The whole is blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "One part is ___ The whole is ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-nf/img/DOMAIN_G5_NF-domain-post-11.png",
-       "source_lesson": {
-        "id": "G5_Fraction_of_an_amount_find_the_whole",
-        "title": "Fraction of an amount - find the whole",
-        "url": "/lessons/g5-fraction-of-an-amount-find-the-whole/",
-        "week": "W14",
-        "problem": "Exit ticket 2",
-        "helper": "FW",
-        "slug": "g5-fraction-of-an-amount-find-the-whole"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},

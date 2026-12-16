@@ -148,20 +148,6 @@
      ]
     },
     {
-     "id": "G2_Add_lengths",
-     "title": "Add lengths",
-     "week": "W12",
-     "codes": [
-      "2.MD.B.5"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
      "id": "G2_Metres_centimetres_and_millimetres",
      "title": "Meters, centimeters and millimeters",
      "week": "W13",
@@ -175,8 +161,8 @@
      ]
     },
     {
-     "id": "G2_Subtract_lengths",
-     "title": "Subtract lengths",
+     "id": "G2_Add_lengths",
+     "title": "Add lengths",
      "week": "W13",
      "codes": [
       "2.MD.B.5"
@@ -196,6 +182,20 @@
       "2.MD.A.3"
      ],
      "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Subtract_lengths",
+     "title": "Subtract lengths",
+     "week": "W13",
+     "codes": [
+      "2.MD.B.5"
+     ],
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -260,6 +260,20 @@
      ]
     },
     {
+     "id": "G1_Count_money_pence",
+     "title": "Count money - dirhams",
+     "week": "W16",
+     "codes": [
+      "2.MD.C.8"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
      "id": "G2_Solve_longer_by_problems_bar_models",
      "title": "Solve 'longer by' problems using bar models",
      "week": "W16",
@@ -281,20 +295,6 @@
       "2.MD.B.5"
      ],
      "tested": true,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "G1_Count_money_pence",
-     "title": "Count money - dirhams",
-     "week": "W16",
-     "codes": [
-      "2.MD.C.8"
-     ],
-     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -512,7 +512,7 @@
      "codes": [
       "2.MD.D.10"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -526,11 +526,10 @@
      "codes": [
       "2.MD.D.10"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
-      "P",
-      "E"
+      "P"
      ]
     },
     {
@@ -554,9 +553,7 @@
      ],
      "tested": false,
      "pacings": [
-      "S",
-      "P",
-      "E"
+      "S"
      ]
     }
    ],
@@ -598,7 +595,7 @@
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain pre 14",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Draw_bar_charts as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G2_Interpret_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -640,7 +637,7 @@
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain post 14",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Draw_bar_charts as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G2_Interpret_bar_charts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -676,13 +673,13 @@
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Add lengths\" (G2_Add_lengths, W12) has no item: the exam samples the lessons"
+      "msg": "\"Meters, centimeters and millimeters\" (G2_Metres_centimetres_and_millimetres, W13) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Meters, centimeters and millimeters\" (G2_Metres_centimetres_and_millimetres, W13) has no item: the exam samples the lessons"
+      "msg": "\"Add lengths\" (G2_Add_lengths, W13) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -784,7 +781,7 @@
       "level": "WARN",
       "where": "DOMAIN.G2.MD Domain",
       "rule": "sampled",
-      "msg": "\"Interpret bar charts\" (G2_Interpret_bar_charts, W21) has no item: the exam samples the lessons"
+      "msg": "\"Draw bar charts\" (G2_Draw_bar_charts, W21) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -1498,33 +1495,33 @@
        ],
        "review": false,
        "ccss_label": "2.MD.D.10",
-       "prompt": "How many more chose Red than Blue?",
-       "form_prompt": "How many more chose Red than Blue? ___ more",
+       "prompt": "Find how many points Ali got.",
+       "form_prompt": "Find how many points Ali got. ___ points",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "45",
        "accept": [
-        "3"
+        "45"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "45",
+       "answer_full": "45 (halfway between 40 and 50)",
        "points": 1,
-       "help": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many more chose Red than Blue?\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ more",
+       "answer_line": "___ points",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-14.png",
        "source_lesson": {
-        "id": "G2_Draw_bar_charts",
-        "title": "Draw bar charts",
-        "url": "/lessons/g2-draw-bar-charts/",
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
         "week": "W21",
-        "problem": "Exit ticket 2",
-        "helper": "bar_graph",
-        "slug": "g2-draw-bar-charts"
+        "problem": "Exit ticket 1",
+        "helper": "C6",
+        "slug": "g2-interpret-bar-charts"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -2240,33 +2237,34 @@
        ],
        "review": false,
        "ccss_label": "2.MD.D.10",
-       "prompt": "Draw the bar for Fish. 4 children chose fish.",
-       "form_prompt": "Draw the bar for Fish. 4 children chose fish. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Find how many more points Sam got than Teddy.",
+       "form_prompt": "Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "70; 40; 30",
        "accept": [
-        "1"
+        "70; 40; 30",
+        "70, 40, 30"
        ],
-       "paper_answer": "a bar up to 4",
-       "answer_full": "a bar up to 4",
+       "paper_answer": "70 − 40 = 30 more",
+       "answer_full": "70 − 40 = 30 more",
        "points": 1,
-       "help": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the bar for Fish. 4 children chose fish.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-14.png",
        "source_lesson": {
-        "id": "G2_Draw_bar_charts",
-        "title": "Draw bar charts",
-        "url": "/lessons/g2-draw-bar-charts/",
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
         "week": "W21",
-        "problem": "You Do 1",
-        "helper": "bar_graph",
-        "slug": "g2-draw-bar-charts"
+        "problem": "Exit ticket 2",
+        "helper": "C6",
+        "slug": "g2-interpret-bar-charts"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},

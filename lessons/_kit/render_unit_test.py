@@ -636,7 +636,7 @@ def form_version(d, ans, ch, g):
             if mm and all(x.strip() for x in mm.groups()):
                 an = [x.strip() for x in mm.groups()]; break
     if nbox >= 2:
-        k = iter('abcdefghij')
+        k = iter('abcdefghijklmnopqrstuvwxyz')          # 16 Dec: a G3 quiz item had 11 blanks
         frame = re.sub(r'_{3}', lambda m: f'({next(k)}) ___', wtxt)
         an = [x.strip(' ,;·') for x in an]
         fa = '; '.join(an) if len(an) == nbox and all(an) else ans

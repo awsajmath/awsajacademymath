@@ -669,7 +669,7 @@
     {
      "id": "K_Doubles",
      "title": "Doubles",
-     "week": "W28",
+     "week": "W29",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.6"
@@ -870,7 +870,7 @@
         "id": "K_Doubles",
         "title": "Doubles",
         "url": "/lessons/k-doubles/",
-        "week": "W28",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -1076,7 +1076,7 @@
         "id": "K_Doubles",
         "title": "Doubles",
         "url": "/lessons/k-doubles/",
-        "week": "W28",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "domino"
        },
@@ -1177,102 +1177,35 @@
       "K.OA.A.5"
      ],
      "tested": true
-    },
-    {
-     "id": "K_Add_by_counting_on_within_20",
-     "title": "Add by counting on within 10",
-     "week": "W29",
-     "codes": [
-      "K.OA.A.2",
-      "K.OA.A.1",
-      "K.CC.A.2",
-      "1.OA.C.6"
-     ],
-     "tested": true
-    },
-    {
-     "id": "K_Doubles",
-     "title": "Doubles",
-     "week": "W29",
-     "codes": [
-      "K.OA.A.1",
-      "1.OA.C.6"
-     ],
-     "tested": true
-    },
-    {
-     "id": "K_Subtraction_counting_back",
-     "title": "Subtraction - counting back",
-     "week": "W29",
-     "codes": [
-      "K.OA.A.2",
-      "K.OA.A.1",
-      "1.OA.C.5"
-     ],
-     "tested": true
-    },
-    {
-     "id": "K_Subtraction_finding_the_difference",
-     "title": "Subtraction - finding the difference",
-     "week": "W29",
-     "codes": [
-      "K.OA.A.1",
-      "1.OA.C.5"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 4,
     "findings": [
      {
       "level": "WARN",
       "where": "K.OA.2 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Add_by_counting_on_within_20 as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Add_subtract_within_5_column as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.OA.2 Essential pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Doubles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.OA.2 Essential pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Subtraction_counting_back as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.OA.2 Essential pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Subtraction_finding_the_difference as the lesson has it"
+      "msg": "no number to change: You Do 4 of K_Add_subtract_within_5_column as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.OA.2 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Add_by_counting_on_within_20 as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Add_subtract_within_5_column as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.OA.2 Essential post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Doubles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.OA.2 Essential post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Subtraction_counting_back as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.OA.2 Essential post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Subtraction_finding_the_difference as the lesson has it"
+      "msg": "no number to change: You Do 7 of K_Add_subtract_within_5_column as the lesson has it"
      }
     ]
    },
@@ -1281,8 +1214,8 @@
      "name": "Pre-assessment",
      "paper": "k-addition-and-subtraction-within-20/essential-pre.pdf",
      "key": "k-addition-and-subtraction-within-20/essential-pre-key.pdf",
-     "pages": 4,
-     "minutes": 5,
+     "pages": 3,
+     "minutes": 3,
      "items": [
       {
        "id": "K_OA_2-essential-pre-1",
@@ -1328,37 +1261,36 @@
        "id": "K_OA_2-essential-pre-2",
        "n": 2,
        "ccss": [
-        "K.OA.A.2",
-        "K.OA.A.1"
+        "K.OA.A.5"
        ],
        "review": false,
-       "ccss_label": "K.OA.A.2 · K.OA.A.1",
-       "prompt": "Count on from 7. Find 7 + 3.",
-       "form_prompt": "Count on from 7. Find 7 + 3. 7 + 3 = ___",
+       "ccss_label": "K.OA.A.5",
+       "prompt": "Count. Write the answer.",
+       "form_prompt": "Count. Write the answer.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "10",
+       "answer": "2",
        "accept": [
-        "10"
+        "2"
        ],
-       "paper_answer": "10",
-       "answer_full": "10",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Say: \"Count on from 7. Find 7 + 3.\" Point to the picture. Read the answer line: \"7 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count on from 7. Find 7 + 3.\" Point to the picture. Read the answer line: \"7 + 3 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count. Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count. Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "7 + 3 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-pre-2.png",
        "source_lesson": {
-        "id": "K_Add_by_counting_on_within_20",
-        "title": "Add by counting on within 10",
-        "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W29",
-        "problem": "Exit ticket 1",
-        "helper": "line"
+        "id": "K_Add_subtract_within_5_column",
+        "title": "Add and subtract within 5 written vertically (column form)",
+        "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
+        "week": "W28",
+        "problem": "Exit ticket 2",
+        "helper": "col"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1367,128 +1299,50 @@
        "id": "K_OA_2-essential-pre-3",
        "n": 3,
        "ccss": [
-        "K.OA.A.1"
+        "K.OA.A.5"
        ],
        "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "I double a number. I get 8. Find the number.",
-       "form_prompt": "I double a number. I get 8. Find the number. Double ___ is 8.",
+       "ccss_label": "K.OA.A.5",
+       "prompt": "Write the answer.",
+       "form_prompt": "Write the answer.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "5",
        "accept": [
-        "4"
+        "5"
        ],
-       "paper_answer": "4",
-       "answer_full": "4. Double 4 is 8 (4 + 4 = 8).",
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "help": "Say: \"I double a number. I get 8. Find the number.\" Point to the picture. Read the answer line: \"Double blank is 8.\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"I double a number. I get 8. Find the number.\" Point to the picture. Read the answer line: \"Double blank is 8.\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "Double ___ is 8.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-pre-3.png",
        "source_lesson": {
-        "id": "K_Doubles",
-        "title": "Doubles",
-        "url": "/lessons/k-doubles/",
-        "week": "W29",
-        "problem": "Exit ticket 2",
-        "helper": "Name"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_OA_2-essential-pre-4",
-       "n": 4,
-       "ccss": [
-        "K.OA.A.2",
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.2 · K.OA.A.1",
-       "prompt": "Draw the jumps from 8 back to 4. Count them. Complete.",
-       "form_prompt": "Draw the jumps from 8 back to 4. Count them. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "4",
-       "answer_full": "4",
-       "points": 1,
-       "help": "Say: \"Draw the jumps from 8 back to 4. Count them. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw the jumps from 8 back to 4. Count them. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "8 − ___ = 4",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-pre-4.png",
-       "source_lesson": {
-        "id": "K_Subtraction_counting_back",
-        "title": "Subtraction - counting back",
-        "url": "/lessons/k-subtraction-counting-back/",
-        "week": "W29",
-        "problem": "Exit ticket 2",
-        "helper": "nl10"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_OA_2-essential-pre-5",
-       "n": 5,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "How many fewer balls are in row B?",
-       "form_prompt": "How many fewer balls are in row B? ___ fewer",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "B has 2",
-       "accept": [
-        "B has 2",
-        "b has 2"
-       ],
-       "paper_answer": "B has 2 fewer",
-       "answer_full": "B has 2 fewer.",
-       "points": 1,
-       "help": "Say: \"How many fewer balls are in row B?\" Point to the picture. Read the answer line: \"blank fewer\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many fewer balls are in row B?\" Point to the picture. Read the answer line: \"blank fewer\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "___ fewer",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-pre-5.png",
-       "source_lesson": {
-        "id": "K_Subtraction_finding_the_difference",
-        "title": "Subtraction - finding the difference",
-        "url": "/lessons/k-subtraction-finding-the-difference/",
-        "week": "W29",
-        "problem": "You Do 2",
-        "helper": "diff_rows"
+        "id": "K_Add_subtract_within_5_column",
+        "title": "Add and subtract within 5 written vertically (column form)",
+        "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
+        "week": "W28",
+        "problem": "You Do 4",
+        "helper": "col"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ],
      "part1_items": 2,
-     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 7"
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 5"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "k-addition-and-subtraction-within-20/essential-post.pdf",
      "key": "k-addition-and-subtraction-within-20/essential-post-key.pdf",
-     "pages": 3,
-     "minutes": 5,
+     "pages": 1,
+     "minutes": 3,
      "items": [
       {
        "id": "K_OA_2-essential-post-1",
@@ -1534,37 +1388,36 @@
        "id": "K_OA_2-essential-post-2",
        "n": 2,
        "ccss": [
-        "K.OA.A.2",
-        "K.OA.A.1"
+        "K.OA.A.5"
        ],
        "review": false,
-       "ccss_label": "K.OA.A.2 · K.OA.A.1",
-       "prompt": "First 6 children on the bus. Then 2 more get on. How many now?",
-       "form_prompt": "First 6 children on the bus. Then 2 more get on. How many now? 6 + 2 = ___",
+       "ccss_label": "K.OA.A.5",
+       "prompt": "Count. Write the answer.",
+       "form_prompt": "Count. Write the answer.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "2",
        "accept": [
-        "8"
+        "2"
        ],
-       "paper_answer": "8",
-       "answer_full": "8",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Say: \"First 6 children on the bus. Then 2 more get on. How many now?\" Point to the picture. Read the answer line: \"6 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"First 6 children on the bus. Then 2 more get on. How many now?\" Point to the picture. Read the answer line: \"6 + 2 = blank\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Count. Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count. Write the answer.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "6 + 2 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-post-2.png",
        "source_lesson": {
-        "id": "K_Add_by_counting_on_within_20",
-        "title": "Add by counting on within 10",
-        "url": "/lessons/k-add-by-counting-on-within-20/",
-        "week": "W29",
+        "id": "K_Add_subtract_within_5_column",
+        "title": "Add and subtract within 5 written vertically (column form)",
+        "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
+        "week": "W28",
         "problem": "You Do 1",
-        "helper": "nc"
+        "helper": "col"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1573,51 +1426,12 @@
        "id": "K_OA_2-essential-post-3",
        "n": 3,
        "ccss": [
-        "K.OA.A.1"
+        "K.OA.A.5"
        ],
        "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Complete the sentence.",
-       "form_prompt": "Complete the sentence. Double 1 is ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "Double 1 is 2",
-       "answer_full": "Double 1 is 2.",
-       "points": 1,
-       "help": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"Double 1 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"Double 1 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "Double 1 is ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-post-3.png",
-       "source_lesson": {
-        "id": "K_Doubles",
-        "title": "Doubles",
-        "url": "/lessons/k-doubles/",
-        "week": "W29",
-        "problem": "You Do 1",
-        "helper": "domino"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_OA_2-essential-post-4",
-       "n": 4,
-       "ccss": [
-        "K.OA.A.2",
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.2 · K.OA.A.1",
-       "prompt": "Start at 8. Count back 5. Where do you end?",
-       "form_prompt": "Start at 8. Count back 5. Where do you end? I end on ___ .",
+       "ccss_label": "K.OA.A.5",
+       "prompt": "Write the missing number.",
+       "form_prompt": "Write the missing number.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -1626,60 +1440,22 @@
         "3"
        ],
        "paper_answer": "3",
-       "answer_full": "3 (8 − 5 = 3)",
+       "answer_full": "3 (2 + 3 = 5)",
        "points": 1,
-       "help": "Say: \"Start at 8. Count back 5. Where do you end?\" Point to the picture. Read the answer line: \"I end on blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Start at 8. Count back 5. Where do you end?\" Point to the picture. Read the answer line: \"I end on blank .\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Write the missing number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the missing number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "I end on ___ .",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-post-4.png",
+       "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-post-3.png",
        "source_lesson": {
-        "id": "K_Subtraction_counting_back",
-        "title": "Subtraction - counting back",
-        "url": "/lessons/k-subtraction-counting-back/",
-        "week": "W29",
-        "problem": "You Do 5",
-        "helper": "line"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_OA_2-essential-post-5",
-       "n": 5,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.OA.A.1",
-       "prompt": "Find the difference.",
-       "form_prompt": "Find the difference. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "3",
-       "answer_full": "3",
-       "points": 1,
-       "help": "Say: \"Find the difference.\" Point to the picture. Read the answer line: \"The difference between 6 and 3 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Find the difference.\" Point to the picture. Read the answer line: \"The difference between 6 and 3 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "The difference between 6 and 3 is ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-addition-and-subtraction-within-20/img/K_OA_2-essential-post-5.png",
-       "source_lesson": {
-        "id": "K_Subtraction_finding_the_difference",
-        "title": "Subtraction - finding the difference",
-        "url": "/lessons/k-subtraction-finding-the-difference/",
-        "week": "W29",
-        "problem": "You Do 3",
-        "helper": "diff_rows"
+        "id": "K_Add_subtract_within_5_column",
+        "title": "Add and subtract within 5 written vertically (column form)",
+        "url": "/lessons/k-add-and-subtract-within-5-written-vertically-column-form/",
+        "week": "W28",
+        "problem": "You Do 7",
+        "helper": "col"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}

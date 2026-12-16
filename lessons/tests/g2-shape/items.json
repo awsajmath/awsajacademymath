@@ -604,7 +604,7 @@
     {
      "id": "G2_Turns_and_angles",
      "title": "Turns and angles",
-     "week": "W23",
+     "week": "W24",
      "codes": [
       "2.G.A.1"
      ],
@@ -613,26 +613,17 @@
     {
      "id": "G2_Right_angles",
      "title": "Right angles",
-     "week": "W24",
+     "week": "W25",
      "codes": [
       "2.G.A.1",
       "4.G.A.2"
      ],
      "tested": false
-    },
-    {
-     "id": "G2_Draw_polygons",
-     "title": "Draw polygons",
-     "week": "W25",
-     "codes": [
-      "2.G.A.1"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 14,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
@@ -660,18 +651,6 @@
      },
      {
       "level": "WARN",
-      "where": "G2.G.2 Priority pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Draw_polygons as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.G.2 Priority pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Draw_polygons as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G2.G.2 Priority post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
@@ -696,27 +675,15 @@
      },
      {
       "level": "WARN",
-      "where": "G2.G.2 Priority post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Draw_polygons as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.G.2 Priority post 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Draw_polygons as the lesson has it"
+      "where": "G2.G.2 Priority",
+      "rule": "sampled",
+      "msg": "\"Turns and angles\" (G2_Turns_and_angles, W24) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Priority",
       "rule": "sampled",
-      "msg": "\"Turns and angles\" (G2_Turns_and_angles, W23) has no problem that makes an assessment item"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.G.2 Priority",
-      "rule": "sampled",
-      "msg": "\"Right angles\" (G2_Right_angles, W24) has no problem that makes an assessment item"
+      "msg": "\"Right angles\" (G2_Right_angles, W25) has no problem that makes an assessment item"
      }
     ]
    },
@@ -725,8 +692,8 @@
      "name": "Pre-assessment",
      "paper": "g2-shape/priority-pre.pdf",
      "key": "g2-shape/priority-pre-key.pdf",
-     "pages": 5,
-     "minutes": 6,
+     "pages": 4,
+     "minutes": 4,
      "items": [
       {
        "id": "G2_G_2-priority-pre-1",
@@ -880,93 +847,17 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "G2_G_2-priority-pre-5",
-       "n": 5,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Draw a rectangle that is not a square.",
-       "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "Any rectangle with 2 long and 2 short sides",
-       "answer_full": "Any rectangle with 2 long and 2 short sides.",
-       "points": 1,
-       "help": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-5.png",
-       "source_lesson": {
-        "id": "G2_Draw_polygons",
-        "title": "Draw polygons",
-        "url": "/lessons/g2-draw-polygons/",
-        "week": "W25",
-        "problem": "Exit ticket 1",
-        "helper": "dotpaper"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_G_2-priority-pre-6",
-       "n": 6,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Write the name of the shape.",
-       "form_prompt": "Write the name of the shape. It is a ___ .",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "hexagon",
-       "accept": [
-        "hexagon"
-       ],
-       "paper_answer": "hexagon",
-       "answer_full": "hexagon",
-       "points": 1,
-       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It is a ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-6.png",
-       "source_lesson": {
-        "id": "G2_Draw_polygons",
-        "title": "Draw polygons",
-        "url": "/lessons/g2-draw-polygons/",
-        "week": "W25",
-        "problem": "Exit ticket 2",
-        "helper": "shape"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
       }
      ],
      "part1_items": 6,
-     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 12"
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g2-shape/priority-post.pdf",
      "key": "g2-shape/priority-post-key.pdf",
-     "pages": 3,
-     "minutes": 6,
+     "pages": 2,
+     "minutes": 4,
      "items": [
       {
        "id": "G2_G_2-priority-post-1",
@@ -1129,82 +1020,6 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "G2_G_2-priority-post-5",
-       "n": 5,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Draw the last side. Make a triangle.",
-       "form_prompt": "Draw the last side. Make a triangle. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "top",
-       "accept": [
-        "top"
-       ],
-       "paper_answer": "Join the top vertex to the bottom left vertex",
-       "answer_full": "Join the top vertex to the bottom left vertex.",
-       "points": 1,
-       "help": "Say: \"Draw the last side. Make a triangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the last side. Make a triangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-5.png",
-       "source_lesson": {
-        "id": "G2_Draw_polygons",
-        "title": "Draw polygons",
-        "url": "/lessons/g2-draw-polygons/",
-        "week": "W25",
-        "problem": "You Do 1",
-        "helper": "dotpaper"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_G_2-priority-post-6",
-       "n": 6,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Write the name of the shape.",
-       "form_prompt": "Write the name of the shape. It is a ___ .",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "rectangle",
-       "accept": [
-        "rectangle"
-       ],
-       "paper_answer": "rectangle",
-       "answer_full": "rectangle",
-       "points": 1,
-       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It is a ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-6.png",
-       "source_lesson": {
-        "id": "G2_Draw_polygons",
-        "title": "Draw polygons",
-        "url": "/lessons/g2-draw-polygons/",
-        "week": "W25",
-        "problem": "You Do 2",
-        "helper": "shape"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
       }
      ]
     }
@@ -1228,7 +1043,7 @@
     {
      "id": "G2_Recognise_and_describe_3D_shapes",
      "title": "Recognize and describe 3D shapes",
-     "week": "W23",
+     "week": "W24",
      "codes": [
       "2.G.A.1",
       "1.G.A.1"
@@ -1236,37 +1051,19 @@
      "tested": true
     },
     {
-     "id": "G2_Turns_and_angles",
-     "title": "Turns and angles",
-     "week": "W23",
-     "codes": [
-      "2.G.A.1"
-     ],
-     "tested": false
-    },
-    {
      "id": "G2_Right_angles",
      "title": "Right angles",
-     "week": "W24",
+     "week": "W25",
      "codes": [
       "2.G.A.1",
       "4.G.A.2"
      ],
      "tested": false
-    },
-    {
-     "id": "G2_Draw_polygons",
-     "title": "Draw polygons",
-     "week": "W25",
-     "codes": [
-      "2.G.A.1"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 14,
+    "warn": 9,
     "findings": [
      {
       "level": "WARN",
@@ -1294,18 +1091,6 @@
      },
      {
       "level": "WARN",
-      "where": "G2.G.2 Essential pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Draw_polygons as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.G.2 Essential pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Draw_polygons as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G2.G.2 Essential post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
@@ -1330,27 +1115,9 @@
      },
      {
       "level": "WARN",
-      "where": "G2.G.2 Essential post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Draw_polygons as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.G.2 Essential post 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G2_Draw_polygons as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G2.G.2 Essential",
       "rule": "sampled",
-      "msg": "\"Turns and angles\" (G2_Turns_and_angles, W23) has no problem that makes an assessment item"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.G.2 Essential",
-      "rule": "sampled",
-      "msg": "\"Right angles\" (G2_Right_angles, W24) has no problem that makes an assessment item"
+      "msg": "\"Right angles\" (G2_Right_angles, W25) has no problem that makes an assessment item"
      }
     ]
    },
@@ -1359,8 +1126,8 @@
      "name": "Pre-assessment",
      "paper": "g2-shape/essential-pre.pdf",
      "key": "g2-shape/essential-pre-key.pdf",
-     "pages": 5,
-     "minutes": 6,
+     "pages": 4,
+     "minutes": 4,
      "items": [
       {
        "id": "G2_G_2-essential-pre-1",
@@ -1470,7 +1237,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W23",
+        "week": "W24",
         "problem": "Exit ticket 1",
         "helper": "solid"
        },
@@ -1508,99 +1275,23 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W23",
+        "week": "W24",
         "problem": "You Do 2",
         "helper": "solid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_G_2-essential-pre-5",
-       "n": 5,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Draw a rectangle that is not a square.",
-       "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "Any rectangle with 2 long and 2 short sides",
-       "answer_full": "Any rectangle with 2 long and 2 short sides.",
-       "points": 1,
-       "help": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-5.png",
-       "source_lesson": {
-        "id": "G2_Draw_polygons",
-        "title": "Draw polygons",
-        "url": "/lessons/g2-draw-polygons/",
-        "week": "W25",
-        "problem": "Exit ticket 1",
-        "helper": "dotpaper"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_G_2-essential-pre-6",
-       "n": 6,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Write the name of the shape.",
-       "form_prompt": "Write the name of the shape. It is a ___ .",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "hexagon",
-       "accept": [
-        "hexagon"
-       ],
-       "paper_answer": "hexagon",
-       "answer_full": "hexagon",
-       "points": 1,
-       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It is a ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-6.png",
-       "source_lesson": {
-        "id": "G2_Draw_polygons",
-        "title": "Draw polygons",
-        "url": "/lessons/g2-draw-polygons/",
-        "week": "W25",
-        "problem": "Exit ticket 2",
-        "helper": "shape"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ],
      "part1_items": 6,
-     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 12"
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g2-shape/essential-post.pdf",
      "key": "g2-shape/essential-post-key.pdf",
-     "pages": 3,
-     "minutes": 6,
+     "pages": 2,
+     "minutes": 4,
      "items": [
       {
        "id": "G2_G_2-essential-post-1",
@@ -1718,7 +1409,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W23",
+        "week": "W24",
         "problem": "You Do 3",
         "helper": "solids"
        },
@@ -1757,85 +1448,9 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W23",
+        "week": "W24",
         "problem": "You Do 4",
         "helper": "solid"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_G_2-essential-post-5",
-       "n": 5,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Draw the last side. Make a triangle.",
-       "form_prompt": "Draw the last side. Make a triangle. Which one? Type top or bottom.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "top",
-       "accept": [
-        "top"
-       ],
-       "paper_answer": "Join the top vertex to the bottom left vertex",
-       "answer_full": "Join the top vertex to the bottom left vertex.",
-       "points": 1,
-       "help": "Say: \"Draw the last side. Make a triangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the last side. Make a triangle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-5.png",
-       "source_lesson": {
-        "id": "G2_Draw_polygons",
-        "title": "Draw polygons",
-        "url": "/lessons/g2-draw-polygons/",
-        "week": "W25",
-        "problem": "You Do 1",
-        "helper": "dotpaper"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_G_2-essential-post-6",
-       "n": 6,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Write the name of the shape.",
-       "form_prompt": "Write the name of the shape. It is a ___ .",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "rectangle",
-       "accept": [
-        "rectangle"
-       ],
-       "paper_answer": "rectangle",
-       "answer_full": "rectangle",
-       "points": 1,
-       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It is a ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-6.png",
-       "source_lesson": {
-        "id": "G2_Draw_polygons",
-        "title": "Draw polygons",
-        "url": "/lessons/g2-draw-polygons/",
-        "week": "W25",
-        "problem": "You Do 2",
-        "helper": "shape"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}

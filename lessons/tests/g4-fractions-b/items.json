@@ -735,39 +735,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W14",
+   "test_week": "W15",
    "lessons": [
     {
      "id": "G4_Multiply_a_unit_fraction_by_an_integer",
      "title": "Multiply a unit fraction by an integer",
-     "week": "W14",
-     "codes": [
-      "4.NF.B.4"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
-     "title": "Multiply a non-unit fraction by an integer",
-     "week": "W14",
-     "codes": [
-      "4.NF.B.4"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Calculate_a_fraction_of_a_quantity",
-     "title": "Calculate a fraction of a quantity",
-     "week": "W14",
-     "codes": [
-      "4.NF.B.4"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Fraction_of_an_amount",
-     "title": "Fraction of an amount",
-     "week": "W14",
+     "week": "W15",
      "codes": [
       "4.NF.B.4"
      ],
@@ -776,7 +749,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 16,
+    "warn": 6,
     "findings": [
      {
       "level": "WARN",
@@ -794,85 +767,25 @@
       "level": "WARN",
       "where": "G4.NF.2 Priority pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Multiply_a_non_unit_fraction_by_an_integer as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Priority pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Multiply_a_non_unit_fraction_by_an_integer as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Priority pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Calculate_a_fraction_of_a_quantity as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Priority pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Calculate_a_fraction_of_a_quantity as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Priority pre 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Fraction_of_an_amount as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Priority pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Fraction_of_an_amount as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.NF.2 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
+      "msg": "no number to change: You Do 4 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.NF.2 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
+      "msg": "no number to change: You Do 5 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.NF.2 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Multiply_a_non_unit_fraction_by_an_integer as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Priority post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G4_Multiply_a_non_unit_fraction_by_an_integer as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Priority post 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Calculate_a_fraction_of_a_quantity as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Priority post 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Calculate_a_fraction_of_a_quantity as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Priority post 7",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Fraction_of_an_amount as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Priority post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G4_Fraction_of_an_amount as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
      }
     ]
    },
@@ -881,8 +794,8 @@
      "name": "Pre-assessment",
      "paper": "g4-fractions-b/priority-pre.pdf",
      "key": "g4-fractions-b/priority-pre-key.pdf",
-     "pages": 6,
-     "minutes": 8,
+     "pages": 3,
+     "minutes": 3,
      "items": [
       {
        "id": "G4_NF_2-priority-pre-1",
@@ -915,7 +828,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W14",
+        "week": "W15",
         "problem": "You Do 2",
         "helper": "BAR"
        },
@@ -953,7 +866,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W14",
+        "week": "W15",
         "problem": "Exit ticket 1",
         "helper": "Constant"
        },
@@ -963,246 +876,6 @@
       {
        "id": "G4_NF_2-priority-pre-3",
        "n": 3,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "Use the bar. Complete.",
-       "form_prompt": "Use the bar. Complete. 2/7 × 3 = (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6/7",
-       "accept": [
-        "6/7"
-       ],
-       "paper_answer": "6/7",
-       "answer_full": "6/7",
-       "points": 1,
-       "help": "Say: \"Use the bar. Complete.\" Point to the picture. Read the answer line: \"2/7 × 3 = blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the bar. Complete.\" Point to the picture. Read the answer line: \"2/7 × 3 = blank /\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2/7 × 3 = ___ /",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-pre-3.png",
-       "source_lesson": {
-        "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
-        "title": "Multiply a non-unit fraction by an integer",
-        "url": "/lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
-        "week": "W14",
-        "problem": "You Do 1",
-        "helper": "frac_lots"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-priority-pre-4",
-       "n": 4,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "Multiply.",
-       "form_prompt": "Multiply. 2/9 × 4 = (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8/9",
-       "accept": [
-        "8/9"
-       ],
-       "paper_answer": "8/9",
-       "answer_full": "8/9",
-       "points": 1,
-       "help": "Say: \"Multiply.\" Read the answer line: \"2/9 × 4 = blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Multiply.\" Read the answer line: \"2/9 × 4 = blank /\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2/9 × 4 = ___ /",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-pre-4.png",
-       "source_lesson": {
-        "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
-        "title": "Multiply a non-unit fraction by an integer",
-        "url": "/lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
-        "week": "W14",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-priority-pre-5",
-       "n": 5,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "Find 1/3 of 18.",
-       "form_prompt": "Find 1/3 of 18. 1/3 of 18 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6",
-       "answer_full": "6",
-       "points": 1,
-       "help": "Say: \"Find 1/3 of 18.\" Point to the picture. Read the answer line: \"1/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1/3 of 18.\" Point to the picture. Read the answer line: \"1/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1/3 of 18 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-pre-5.png",
-       "source_lesson": {
-        "id": "G4_Calculate_a_fraction_of_a_quantity",
-        "title": "Calculate a fraction of a quantity",
-        "url": "/lessons/g4-calculate-a-fraction-of-a-quantity/",
-        "week": "W14",
-        "problem": "You Do 1",
-        "helper": "share_bar"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-priority-pre-6",
-       "n": 6,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "Find 3/4 of 24.",
-       "form_prompt": "Find 3/4 of 24. 1/4 of 24 = (a) ___ 3/4 of 24 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 18",
-       "accept": [
-        "6; 18",
-        "6, 18"
-       ],
-       "paper_answer": "18",
-       "answer_full": "6. 18.",
-       "points": 1,
-       "help": "Say: \"Find 3/4 of 24.\" Point to the picture. Read the answer line: \"1/4 of 24 = blank 3/4 of 24 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 3/4 of 24.\" Point to the picture. Read the answer line: \"1/4 of 24 = blank 3/4 of 24 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1/4 of 24 = ___ 3/4 of 24 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-pre-6.png",
-       "source_lesson": {
-        "id": "G4_Calculate_a_fraction_of_a_quantity",
-        "title": "Calculate a fraction of a quantity",
-        "url": "/lessons/g4-calculate-a-fraction-of-a-quantity/",
-        "week": "W14",
-        "problem": "You Do 2",
-        "helper": "share_bar"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-priority-pre-7",
-       "n": 7,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "Find 1/4 of 28. Use the bar model.",
-       "form_prompt": "Find 1/4 of 28. Use the bar model. 1/4 of 28 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7"
-       ],
-       "paper_answer": "7",
-       "answer_full": "7",
-       "points": 1,
-       "help": "Say: \"Find 1/4 of 28. Use the bar model.\" Point to the picture. Read the answer line: \"1/4 of 28 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1/4 of 28. Use the bar model.\" Point to the picture. Read the answer line: \"1/4 of 28 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1/4 of 28 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-pre-7.png",
-       "source_lesson": {
-        "id": "G4_Fraction_of_an_amount",
-        "title": "Fraction of an amount",
-        "url": "/lessons/g4-fraction-of-an-amount/",
-        "week": "W14",
-        "problem": "You Do 1",
-        "helper": "BM"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-priority-pre-8",
-       "n": 8,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "Find 2/3 of 18. Use the bar model.",
-       "form_prompt": "Find 2/3 of 18. Use the bar model. 2/3 of 18 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "12",
-       "accept": [
-        "12"
-       ],
-       "paper_answer": "12",
-       "answer_full": "12 (18 ÷ 3 = 6, 6 × 2 = 12)",
-       "points": 1,
-       "help": "Say: \"Find 2/3 of 18. Use the bar model.\" Point to the picture. Read the answer line: \"2/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 2/3 of 18. Use the bar model.\" Point to the picture. Read the answer line: \"2/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2/3 of 18 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-pre-8.png",
-       "source_lesson": {
-        "id": "G4_Fraction_of_an_amount",
-        "title": "Fraction of an amount",
-        "url": "/lessons/g4-fraction-of-an-amount/",
-        "week": "W14",
-        "problem": "You Do 2",
-        "helper": "BM"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      }
-     ],
-     "part1_items": 5,
-     "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 13"
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "g4-fractions-b/priority-post.pdf",
-     "key": "g4-fractions-b/priority-post-key.pdf",
-     "pages": 3,
-     "minutes": 8,
-     "items": [
-      {
-       "id": "G4_NF_2-priority-post-1",
-       "n": 1,
        "ccss": [
         "4.NF.B.4"
        ],
@@ -1226,21 +899,32 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-post-1.png",
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-pre-3.png",
        "source_lesson": {
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W14",
+        "week": "W15",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
+      }
+     ],
+     "part1_items": 5,
+     "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 8"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "g4-fractions-b/priority-post.pdf",
+     "key": "g4-fractions-b/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 3,
+     "items": [
       {
-       "id": "G4_NF_2-priority-post-2",
-       "n": 2,
+       "id": "G4_NF_2-priority-post-1",
+       "n": 1,
        "ccss": [
         "4.NF.B.4"
        ],
@@ -1264,14 +948,59 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-post-1.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "week": "W15",
+        "problem": "You Do 4",
+        "helper": "HOPS"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_2-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "4.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.B.4",
+       "prompt": "Circle the answer.",
+       "form_prompt": "Circle the answer.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 7/3",
+        "b) 7/21",
+        "c) 1/21",
+        "d) 8/3"
+       ],
+       "answer": "a) 7/3",
+       "accept": [
+        "a) 7/3",
+        "a",
+        "7/3"
+       ],
+       "paper_answer": "a) 7/3",
+       "answer_full": "a) 7/3 (= 2 1/3)",
+       "points": 1,
+       "help": "Say: \"Circle the answer.\" Point to the picture. Read the choices: \"a) 7/3\", \"b) 7/21\", \"c) 1/21\", \"d) 8/3\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the answer.\" Point to the picture. Read the choices: \"a) 7/3\", \"b) 7/21\", \"c) 1/21\", \"d) 8/3\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 7/3 b) 7/21 c) 1/21 d) 8/3",
+       "scoring": "auto",
+       "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-post-2.png",
        "source_lesson": {
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W14",
-        "problem": "You Do 4",
-        "helper": "HOPS"
+        "week": "W15",
+        "problem": "You Do 5",
+        "helper": "E"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1284,227 +1013,32 @@
        ],
        "review": false,
        "ccss_label": "4.NF.B.4",
-       "prompt": "Multiply. Write a mixed number.",
-       "form_prompt": "Multiply. Write a mixed number. 4/5 × 3 = (a) ___ / = (b) ___ (c) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "12/5 = 2 2/5",
-       "accept": [
-        "12/5 = 2 2/5"
-       ],
-       "paper_answer": "12/5 = 2 2/5",
-       "answer_full": "12/5 = 2 2/5",
-       "points": 1,
-       "help": "Say: \"Multiply. Write a mixed number.\" Read the answer line: \"4/5 × 3 = blank / = blank blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Multiply. Write a mixed number.\" Read the answer line: \"4/5 × 3 = blank / = blank blank /\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "4/5 × 3 = ___ / = ___ ___ /",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-post-3.png",
-       "source_lesson": {
-        "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
-        "title": "Multiply a non-unit fraction by an integer",
-        "url": "/lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
-        "week": "W14",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-priority-post-4",
-       "n": 4,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "Jump 3 times. Each jump is 3/5. Write a mixed number.",
-       "form_prompt": "Jump 3 times. Each jump is 3/5. Write a mixed number. 3/5 × 3 = (a) ___ / = (b) ___ (c) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "9/5 = 1 4/5",
-       "accept": [
-        "9/5 = 1 4/5"
-       ],
-       "paper_answer": "9/5 = 1 4/5",
-       "answer_full": "9/5 = 1 4/5",
-       "points": 1,
-       "help": "Say: \"Jump 3 times. Each jump is 3/5. Write a mixed number.\" Point to the picture. Read the answer line: \"3/5 × 3 = blank / = blank blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Jump 3 times. Each jump is 3/5. Write a mixed number.\" Point to the picture. Read the answer line: \"3/5 × 3 = blank / = blank blank /\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3/5 × 3 = ___ / = ___ ___ /",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-post-4.png",
-       "source_lesson": {
-        "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
-        "title": "Multiply a non-unit fraction by an integer",
-        "url": "/lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
-        "week": "W14",
-        "problem": "You Do 5",
-        "helper": "frac_jumps"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-priority-post-5",
-       "n": 5,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "1/5 of 15 = 3. Use this to find 2/5 of 15.",
-       "form_prompt": "1/5 of 15 = 3. Use this to find 2/5 of 15. 2/5 of 15 = ___",
+       "prompt": "Find the product.",
+       "form_prompt": "Find the product.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "fraction",
        "choices": [],
-       "answer": "6",
+       "answer": "2/5",
        "accept": [
-        "6"
+        "2/5"
        ],
-       "paper_answer": "6",
-       "answer_full": "6 (2 parts of 3)",
+       "paper_answer": "2/5",
+       "answer_full": "2/5",
        "points": 1,
-       "help": "Say: \"1/5 of 15 = 3. Use this to find 2/5 of 15.\" Read the answer line: \"2/5 of 15 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1/5 of 15 = 3. Use this to find 2/5 of 15.\" Read the answer line: \"2/5 of 15 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2/5 of 15 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-post-5.png",
-       "source_lesson": {
-        "id": "G4_Calculate_a_fraction_of_a_quantity",
-        "title": "Calculate a fraction of a quantity",
-        "url": "/lessons/g4-calculate-a-fraction-of-a-quantity/",
-        "week": "W14",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-priority-post-6",
-       "n": 6,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "True or false? 3/5 of 15 = 5. Circle. Then find 3/5 of 15.",
-       "form_prompt": "True or false? 3/5 of 15 = 5. Circle. Then find 3/5 of 15.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "False",
-        "True"
-       ],
-       "answer": "False",
-       "accept": [
-        "False",
-        "false"
-       ],
-       "paper_answer": "False",
-       "answer_full": "False. 15 ÷ 5 = 3, 3 × 3 = 9. 3/5 is more than half, so it must be more than 7.",
-       "points": 1,
-       "help": "Say: \"True or false? 3/5 of 15 = 5. Circle. Then find 3/5 of 15.\" Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"True or false? 3/5 of 15 = 5. Circle. Then find 3/5 of 15.\" Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "False True 3/5 of 15 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-post-6.png",
-       "source_lesson": {
-        "id": "G4_Calculate_a_fraction_of_a_quantity",
-        "title": "Calculate a fraction of a quantity",
-        "url": "/lessons/g4-calculate-a-fraction-of-a-quantity/",
-        "week": "W14",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-priority-post-7",
-       "n": 7,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "Find 4/5 of 40.",
-       "form_prompt": "Find 4/5 of 40. 40 ÷ 5 = (a) ___ 4/5 of 40 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8; 32",
-       "accept": [
-        "8; 32",
-        "8, 32"
-       ],
-       "paper_answer": "32",
-       "answer_full": "8. 32.",
-       "points": 1,
-       "help": "Say: \"Find 4/5 of 40.\" Read the answer line: \"40 ÷ 5 = blank 4/5 of 40 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 4/5 of 40.\" Read the answer line: \"40 ÷ 5 = blank 4/5 of 40 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "40 ÷ 5 = ___ 4/5 of 40 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-post-7.png",
-       "source_lesson": {
-        "id": "G4_Fraction_of_an_amount",
-        "title": "Fraction of an amount",
-        "url": "/lessons/g4-fraction-of-an-amount/",
-        "week": "W14",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-priority-post-8",
-       "n": 8,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "3/8 of 40 =",
-       "form_prompt": "3/8 of 40 =",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "15",
-       "accept": [
-        "15"
-       ],
-       "paper_answer": "15",
-       "answer_full": "15 (40 ÷ 8 = 5, 5 × 3 = 15)",
-       "points": 1,
-       "help": "Say: \"3/8 of 40 =\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"3/8 of 40 =\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-priority-post-3.png",
        "source_lesson": {
-        "id": "G4_Fraction_of_an_amount",
-        "title": "Fraction of an amount",
-        "url": "/lessons/g4-fraction-of-an-amount/",
-        "week": "W14",
-        "problem": "You Do 3",
-        "helper": ""
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "week": "W15",
+        "problem": "You Do 1",
+        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1521,34 +1055,7 @@
     {
      "id": "G4_Multiply_a_unit_fraction_by_an_integer",
      "title": "Multiply a unit fraction by an integer",
-     "week": "W13",
-     "codes": [
-      "4.NF.B.4"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
-     "title": "Multiply a non-unit fraction by an integer",
-     "week": "W13",
-     "codes": [
-      "4.NF.B.4"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Calculate_a_fraction_of_a_quantity",
-     "title": "Calculate a fraction of a quantity",
-     "week": "W13",
-     "codes": [
-      "4.NF.B.4"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Fraction_of_an_amount",
-     "title": "Fraction of an amount",
-     "week": "W13",
+     "week": "W14",
      "codes": [
       "4.NF.B.4"
      ],
@@ -1557,7 +1064,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 16,
+    "warn": 6,
     "findings": [
      {
       "level": "WARN",
@@ -1575,85 +1082,25 @@
       "level": "WARN",
       "where": "G4.NF.2 Essential pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Multiply_a_non_unit_fraction_by_an_integer as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Essential pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Multiply_a_non_unit_fraction_by_an_integer as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Essential pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Calculate_a_fraction_of_a_quantity as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Essential pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Calculate_a_fraction_of_a_quantity as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Essential pre 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Fraction_of_an_amount as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Essential pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Fraction_of_an_amount as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.NF.2 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
+      "msg": "no number to change: You Do 4 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.NF.2 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
+      "msg": "no number to change: You Do 5 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G4.NF.2 Essential post 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Multiply_a_non_unit_fraction_by_an_integer as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Essential post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G4_Multiply_a_non_unit_fraction_by_an_integer as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Essential post 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Calculate_a_fraction_of_a_quantity as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Essential post 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Calculate_a_fraction_of_a_quantity as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Essential post 7",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Fraction_of_an_amount as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G4.NF.2 Essential post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G4_Fraction_of_an_amount as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
      }
     ]
    },
@@ -1662,8 +1109,8 @@
      "name": "Pre-assessment",
      "paper": "g4-fractions-b/essential-pre.pdf",
      "key": "g4-fractions-b/essential-pre-key.pdf",
-     "pages": 6,
-     "minutes": 8,
+     "pages": 3,
+     "minutes": 3,
      "items": [
       {
        "id": "G4_NF_2-essential-pre-1",
@@ -1696,7 +1143,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W13",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": "BAR"
        },
@@ -1734,7 +1181,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W13",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "Constant"
        },
@@ -1744,246 +1191,6 @@
       {
        "id": "G4_NF_2-essential-pre-3",
        "n": 3,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "Use the bar. Complete.",
-       "form_prompt": "Use the bar. Complete. 2/7 × 3 = (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6/7",
-       "accept": [
-        "6/7"
-       ],
-       "paper_answer": "6/7",
-       "answer_full": "6/7",
-       "points": 1,
-       "help": "Say: \"Use the bar. Complete.\" Point to the picture. Read the answer line: \"2/7 × 3 = blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the bar. Complete.\" Point to the picture. Read the answer line: \"2/7 × 3 = blank /\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2/7 × 3 = ___ /",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-3.png",
-       "source_lesson": {
-        "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
-        "title": "Multiply a non-unit fraction by an integer",
-        "url": "/lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
-        "week": "W13",
-        "problem": "You Do 1",
-        "helper": "frac_lots"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-essential-pre-4",
-       "n": 4,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "Multiply.",
-       "form_prompt": "Multiply. 2/9 × 4 = (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8/9",
-       "accept": [
-        "8/9"
-       ],
-       "paper_answer": "8/9",
-       "answer_full": "8/9",
-       "points": 1,
-       "help": "Say: \"Multiply.\" Read the answer line: \"2/9 × 4 = blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Multiply.\" Read the answer line: \"2/9 × 4 = blank /\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2/9 × 4 = ___ /",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-4.png",
-       "source_lesson": {
-        "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
-        "title": "Multiply a non-unit fraction by an integer",
-        "url": "/lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
-        "week": "W13",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-essential-pre-5",
-       "n": 5,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "Find 1/3 of 18.",
-       "form_prompt": "Find 1/3 of 18. 1/3 of 18 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6",
-       "answer_full": "6",
-       "points": 1,
-       "help": "Say: \"Find 1/3 of 18.\" Point to the picture. Read the answer line: \"1/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1/3 of 18.\" Point to the picture. Read the answer line: \"1/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1/3 of 18 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-5.png",
-       "source_lesson": {
-        "id": "G4_Calculate_a_fraction_of_a_quantity",
-        "title": "Calculate a fraction of a quantity",
-        "url": "/lessons/g4-calculate-a-fraction-of-a-quantity/",
-        "week": "W13",
-        "problem": "You Do 1",
-        "helper": "share_bar"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-essential-pre-6",
-       "n": 6,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "Find 3/4 of 24.",
-       "form_prompt": "Find 3/4 of 24. 1/4 of 24 = (a) ___ 3/4 of 24 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 18",
-       "accept": [
-        "6; 18",
-        "6, 18"
-       ],
-       "paper_answer": "18",
-       "answer_full": "6. 18.",
-       "points": 1,
-       "help": "Say: \"Find 3/4 of 24.\" Point to the picture. Read the answer line: \"1/4 of 24 = blank 3/4 of 24 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 3/4 of 24.\" Point to the picture. Read the answer line: \"1/4 of 24 = blank 3/4 of 24 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1/4 of 24 = ___ 3/4 of 24 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-6.png",
-       "source_lesson": {
-        "id": "G4_Calculate_a_fraction_of_a_quantity",
-        "title": "Calculate a fraction of a quantity",
-        "url": "/lessons/g4-calculate-a-fraction-of-a-quantity/",
-        "week": "W13",
-        "problem": "You Do 2",
-        "helper": "share_bar"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-essential-pre-7",
-       "n": 7,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "Find 1/4 of 28. Use the bar model.",
-       "form_prompt": "Find 1/4 of 28. Use the bar model. 1/4 of 28 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7"
-       ],
-       "paper_answer": "7",
-       "answer_full": "7",
-       "points": 1,
-       "help": "Say: \"Find 1/4 of 28. Use the bar model.\" Point to the picture. Read the answer line: \"1/4 of 28 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 1/4 of 28. Use the bar model.\" Point to the picture. Read the answer line: \"1/4 of 28 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "1/4 of 28 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-7.png",
-       "source_lesson": {
-        "id": "G4_Fraction_of_an_amount",
-        "title": "Fraction of an amount",
-        "url": "/lessons/g4-fraction-of-an-amount/",
-        "week": "W13",
-        "problem": "You Do 1",
-        "helper": "BM"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-essential-pre-8",
-       "n": 8,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "Find 2/3 of 18. Use the bar model.",
-       "form_prompt": "Find 2/3 of 18. Use the bar model. 2/3 of 18 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "12",
-       "accept": [
-        "12"
-       ],
-       "paper_answer": "12",
-       "answer_full": "12 (18 ÷ 3 = 6, 6 × 2 = 12)",
-       "points": 1,
-       "help": "Say: \"Find 2/3 of 18. Use the bar model.\" Point to the picture. Read the answer line: \"2/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 2/3 of 18. Use the bar model.\" Point to the picture. Read the answer line: \"2/3 of 18 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2/3 of 18 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-8.png",
-       "source_lesson": {
-        "id": "G4_Fraction_of_an_amount",
-        "title": "Fraction of an amount",
-        "url": "/lessons/g4-fraction-of-an-amount/",
-        "week": "W13",
-        "problem": "You Do 2",
-        "helper": "BM"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      }
-     ],
-     "part1_items": 5,
-     "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 13"
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "g4-fractions-b/essential-post.pdf",
-     "key": "g4-fractions-b/essential-post-key.pdf",
-     "pages": 3,
-     "minutes": 8,
-     "items": [
-      {
-       "id": "G4_NF_2-essential-post-1",
-       "n": 1,
        "ccss": [
         "4.NF.B.4"
        ],
@@ -2007,21 +1214,32 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-1.png",
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W13",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
+      }
+     ],
+     "part1_items": 5,
+     "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 8"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "g4-fractions-b/essential-post.pdf",
+     "key": "g4-fractions-b/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 3,
+     "items": [
       {
-       "id": "G4_NF_2-essential-post-2",
-       "n": 2,
+       "id": "G4_NF_2-essential-post-1",
+       "n": 1,
        "ccss": [
         "4.NF.B.4"
        ],
@@ -2045,14 +1263,59 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-1.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "week": "W14",
+        "problem": "You Do 4",
+        "helper": "HOPS"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_2-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "4.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.B.4",
+       "prompt": "Circle the answer.",
+       "form_prompt": "Circle the answer.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 7/3",
+        "b) 7/21",
+        "c) 1/21",
+        "d) 8/3"
+       ],
+       "answer": "a) 7/3",
+       "accept": [
+        "a) 7/3",
+        "a",
+        "7/3"
+       ],
+       "paper_answer": "a) 7/3",
+       "answer_full": "a) 7/3 (= 2 1/3)",
+       "points": 1,
+       "help": "Say: \"Circle the answer.\" Point to the picture. Read the choices: \"a) 7/3\", \"b) 7/21\", \"c) 1/21\", \"d) 8/3\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the answer.\" Point to the picture. Read the choices: \"a) 7/3\", \"b) 7/21\", \"c) 1/21\", \"d) 8/3\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 7/3 b) 7/21 c) 1/21 d) 8/3",
+       "scoring": "auto",
+       "picture": true,
        "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-2.png",
        "source_lesson": {
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W13",
-        "problem": "You Do 4",
-        "helper": "HOPS"
+        "week": "W14",
+        "problem": "You Do 5",
+        "helper": "E"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -2065,227 +1328,32 @@
        ],
        "review": false,
        "ccss_label": "4.NF.B.4",
-       "prompt": "Multiply. Write a mixed number.",
-       "form_prompt": "Multiply. Write a mixed number. 4/5 × 3 = (a) ___ / = (b) ___ (c) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "12/5 = 2 2/5",
-       "accept": [
-        "12/5 = 2 2/5"
-       ],
-       "paper_answer": "12/5 = 2 2/5",
-       "answer_full": "12/5 = 2 2/5",
-       "points": 1,
-       "help": "Say: \"Multiply. Write a mixed number.\" Read the answer line: \"4/5 × 3 = blank / = blank blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Multiply. Write a mixed number.\" Read the answer line: \"4/5 × 3 = blank / = blank blank /\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "4/5 × 3 = ___ / = ___ ___ /",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-3.png",
-       "source_lesson": {
-        "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
-        "title": "Multiply a non-unit fraction by an integer",
-        "url": "/lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
-        "week": "W13",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-essential-post-4",
-       "n": 4,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "Jump 3 times. Each jump is 3/5. Write a mixed number.",
-       "form_prompt": "Jump 3 times. Each jump is 3/5. Write a mixed number. 3/5 × 3 = (a) ___ / = (b) ___ (c) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "9/5 = 1 4/5",
-       "accept": [
-        "9/5 = 1 4/5"
-       ],
-       "paper_answer": "9/5 = 1 4/5",
-       "answer_full": "9/5 = 1 4/5",
-       "points": 1,
-       "help": "Say: \"Jump 3 times. Each jump is 3/5. Write a mixed number.\" Point to the picture. Read the answer line: \"3/5 × 3 = blank / = blank blank /\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Jump 3 times. Each jump is 3/5. Write a mixed number.\" Point to the picture. Read the answer line: \"3/5 × 3 = blank / = blank blank /\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3/5 × 3 = ___ / = ___ ___ /",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-4.png",
-       "source_lesson": {
-        "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
-        "title": "Multiply a non-unit fraction by an integer",
-        "url": "/lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
-        "week": "W13",
-        "problem": "You Do 5",
-        "helper": "frac_jumps"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-essential-post-5",
-       "n": 5,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "1/5 of 15 = 3. Use this to find 2/5 of 15.",
-       "form_prompt": "1/5 of 15 = 3. Use this to find 2/5 of 15. 2/5 of 15 = ___",
+       "prompt": "Find the product.",
+       "form_prompt": "Find the product.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "fraction",
        "choices": [],
-       "answer": "6",
+       "answer": "2/5",
        "accept": [
-        "6"
+        "2/5"
        ],
-       "paper_answer": "6",
-       "answer_full": "6 (2 parts of 3)",
+       "paper_answer": "2/5",
+       "answer_full": "2/5",
        "points": 1,
-       "help": "Say: \"1/5 of 15 = 3. Use this to find 2/5 of 15.\" Read the answer line: \"2/5 of 15 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"1/5 of 15 = 3. Use this to find 2/5 of 15.\" Read the answer line: \"2/5 of 15 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2/5 of 15 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-5.png",
-       "source_lesson": {
-        "id": "G4_Calculate_a_fraction_of_a_quantity",
-        "title": "Calculate a fraction of a quantity",
-        "url": "/lessons/g4-calculate-a-fraction-of-a-quantity/",
-        "week": "W13",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-essential-post-6",
-       "n": 6,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "True or false? 3/5 of 15 = 5. Circle. Then find 3/5 of 15.",
-       "form_prompt": "True or false? 3/5 of 15 = 5. Circle. Then find 3/5 of 15.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "False",
-        "True"
-       ],
-       "answer": "False",
-       "accept": [
-        "False",
-        "false"
-       ],
-       "paper_answer": "False",
-       "answer_full": "False. 15 ÷ 5 = 3, 3 × 3 = 9. 3/5 is more than half, so it must be more than 7.",
-       "points": 1,
-       "help": "Say: \"True or false? 3/5 of 15 = 5. Circle. Then find 3/5 of 15.\" Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"True or false? 3/5 of 15 = 5. Circle. Then find 3/5 of 15.\" Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "False True 3/5 of 15 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-6.png",
-       "source_lesson": {
-        "id": "G4_Calculate_a_fraction_of_a_quantity",
-        "title": "Calculate a fraction of a quantity",
-        "url": "/lessons/g4-calculate-a-fraction-of-a-quantity/",
-        "week": "W13",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-essential-post-7",
-       "n": 7,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "Find 4/5 of 40.",
-       "form_prompt": "Find 4/5 of 40. 40 ÷ 5 = (a) ___ 4/5 of 40 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8; 32",
-       "accept": [
-        "8; 32",
-        "8, 32"
-       ],
-       "paper_answer": "32",
-       "answer_full": "8. 32.",
-       "points": 1,
-       "help": "Say: \"Find 4/5 of 40.\" Read the answer line: \"40 ÷ 5 = blank 4/5 of 40 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 4/5 of 40.\" Read the answer line: \"40 ÷ 5 = blank 4/5 of 40 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "40 ÷ 5 = ___ 4/5 of 40 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-7.png",
-       "source_lesson": {
-        "id": "G4_Fraction_of_an_amount",
-        "title": "Fraction of an amount",
-        "url": "/lessons/g4-fraction-of-an-amount/",
-        "week": "W13",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G4_NF_2-essential-post-8",
-       "n": 8,
-       "ccss": [
-        "4.NF.B.4"
-       ],
-       "review": false,
-       "ccss_label": "4.NF.B.4",
-       "prompt": "3/8 of 40 =",
-       "form_prompt": "3/8 of 40 =",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "15",
-       "accept": [
-        "15"
-       ],
-       "paper_answer": "15",
-       "answer_full": "15 (40 ÷ 8 = 5, 5 × 3 = 15)",
-       "points": 1,
-       "help": "Say: \"3/8 of 40 =\" Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"3/8 of 40 =\" Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
-       "picture": false,
-       "image": null,
+       "picture": true,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-3.png",
        "source_lesson": {
-        "id": "G4_Fraction_of_an_amount",
-        "title": "Fraction of an amount",
-        "url": "/lessons/g4-fraction-of-an-amount/",
-        "week": "W13",
-        "problem": "You Do 3",
-        "helper": ""
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "week": "W14",
+        "problem": "You Do 1",
+        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}

@@ -601,7 +601,7 @@
     {
      "id": "G5_Powers_of_10",
      "title": "Powers of 10",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "5.NBT.A.2"
      ],
@@ -838,7 +838,7 @@
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
         "url": "/lessons/g5-powers-of-10/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 1",
         "helper": "shift"
        },
@@ -1048,7 +1048,7 @@
         "id": "G5_Powers_of_10",
         "title": "Powers of 10",
         "url": "/lessons/g5-powers-of-10/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 1",
         "helper": "shift"
        },
@@ -1105,7 +1105,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W02",
+   "test_week": "W03",
    "lessons": [
     {
      "id": "G5_Numbers_to_1000000",
@@ -1130,7 +1130,7 @@
     {
      "id": "G5_Read_and_write_numbers_to_10000000",
      "title": "Read and write numbers to 10,000,000",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "5.NBT.A.1",
       "4.NBT.A.2"
@@ -1149,7 +1149,7 @@
     {
      "id": "G5_Number_line_to_10000000",
      "title": "Number line to 10,000,000",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "5.NBT.A.1"
      ],
@@ -1338,7 +1338,7 @@
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
         "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 1",
         "helper": "pwl"
        },
@@ -1418,7 +1418,7 @@
         "id": "G5_Number_line_to_10000000",
         "title": "Number line to 10,000,000",
         "url": "/lessons/g5-number-line-to-10000000/",
-        "week": "W02",
+        "week": "W03",
         "problem": "You Do 4",
         "helper": "nl"
        },
@@ -1548,7 +1548,7 @@
         "id": "G5_Read_and_write_numbers_to_10000000",
         "title": "Read and write numbers to 10,000,000",
         "url": "/lessons/g5-read-and-write-numbers-to-10000000/",
-        "week": "W01",
+        "week": "W02",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1630,7 +1630,7 @@
         "id": "G5_Number_line_to_10000000",
         "title": "Number line to 10,000,000",
         "url": "/lessons/g5-number-line-to-10000000/",
-        "week": "W02",
+        "week": "W03",
         "problem": "You Do 5",
         "helper": "nl"
        },

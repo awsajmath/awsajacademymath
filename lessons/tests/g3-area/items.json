@@ -809,7 +809,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W20",
+   "test_week": "W21",
    "lessons": [
     {
      "id": "G3_What_is_area",
@@ -843,7 +843,7 @@
     {
      "id": "G3_Compare_areas",
      "title": "Compare areas",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "3.MD.C.6"
      ],
@@ -1221,7 +1221,7 @@
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W20",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "shapes"
        },
@@ -1259,7 +1259,7 @@
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W20",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "shapes"
        },
@@ -1539,7 +1539,7 @@
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": "shapes"
        },
@@ -1577,7 +1577,7 @@
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": "shapes"
        },
@@ -1605,7 +1605,7 @@
     {
      "id": "G3_Count_squares",
      "title": "Count squares",
-     "week": "W21",
+     "week": "W20",
      "codes": [
       "3.MD.C.6",
       "2.G.A.2"
@@ -1815,7 +1815,7 @@
         "id": "G3_Count_squares",
         "title": "Count squares",
         "url": "/lessons/g3-count-squares/",
-        "week": "W21",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "area"
        },
@@ -1853,7 +1853,7 @@
         "id": "G3_Count_squares",
         "title": "Count squares",
         "url": "/lessons/g3-count-squares/",
-        "week": "W21",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "area"
        },
@@ -2054,7 +2054,7 @@
         "id": "G3_Count_squares",
         "title": "Count squares",
         "url": "/lessons/g3-count-squares/",
-        "week": "W21",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "area"
        },
@@ -2093,7 +2093,7 @@
         "id": "G3_Count_squares",
         "title": "Count squares",
         "url": "/lessons/g3-count-squares/",
-        "week": "W21",
+        "week": "W20",
         "problem": "You Do 3",
         "helper": "area"
        },

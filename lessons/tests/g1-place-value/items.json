@@ -1071,7 +1071,7 @@
     {
      "id": "G1_Order_objects_and_numbers",
      "title": "Order objects and numbers",
-     "week": "W04",
+     "week": "W05",
      "codes": [
       "1.NBT.B.3"
      ],
@@ -1088,15 +1088,6 @@
      "tested": true
     },
     {
-     "id": "G1_Count_in_3s",
-     "title": "Count in 3s",
-     "week": "W05",
-     "codes": [
-      "1.NBT.A.1"
-     ],
-     "tested": false
-    },
-    {
      "id": "G1_Count_on_to_120",
      "title": "Count on to 120",
      "week": "W05",
@@ -1108,7 +1099,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 9,
     "findings": [
      {
       "level": "WARN",
@@ -1156,13 +1147,7 @@
       "level": "WARN",
       "where": "G1.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Order objects and numbers\" (G1_Order_objects_and_numbers, W04) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.NBT.1 Priority",
-      "rule": "sampled",
-      "msg": "\"Count in 3s\" (G1_Count_in_3s, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Order objects and numbers\" (G1_Order_objects_and_numbers, W05) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1876,55 +1861,9 @@
    "test_week": "W05",
    "lessons": [
     {
-     "id": "G1_Numbers_to_20",
-     "title": "Numbers to 20",
-     "week": "W01",
-     "codes": [
-      "1.NBT.B.2"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G1_Count_objects_to_100_by_making_10s",
-     "title": "Count objects to 100 by making 10s",
-     "week": "W01",
-     "codes": [
-      "1.NBT.A.1",
-      "1.NBT.B.2"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G1_Recognise_tens_and_ones",
-     "title": "Recognize tens and ones",
-     "week": "W01",
-     "codes": [
-      "1.NBT.B.2"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G1_Use_a_place_value_chart",
-     "title": "Use a place value chart",
-     "week": "W01",
-     "codes": [
-      "1.NBT.B.2"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G1_Partition_numbers_to_100",
-     "title": "Partition numbers to 100",
-     "week": "W02",
-     "codes": [
-      "1.NBT.B.2"
-     ],
-     "tested": true
-    },
-    {
      "id": "G1_Write_numbers_to_100_in_words",
      "title": "Write numbers to 100 in words",
-     "week": "W02",
+     "week": "W01",
      "codes": [
       "1.NBT.A.1",
       "2.NBT.A.3"
@@ -1932,29 +1871,9 @@
      "tested": true
     },
     {
-     "id": "G1_Flexibly_partition_numbers_to_100",
-     "title": "Flexibly partition numbers to 100",
-     "week": "W03",
-     "codes": [
-      "1.NBT.B.2",
-      "2.NBT.A.1"
-     ],
-     "tested": false
-    },
-    {
      "id": "G1_10s_on_the_number_line_to_100",
      "title": "10s on the number line to 100",
-     "week": "W03",
-     "codes": [
-      "1.NBT.A.1",
-      "2.MD.B.6"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G1_10s_and_1s_on_the_number_line_to_100",
-     "title": "10s and 1s on the number line to 100",
-     "week": "W03",
+     "week": "W01",
      "codes": [
       "1.NBT.A.1",
       "2.MD.B.6"
@@ -1964,7 +1883,7 @@
     {
      "id": "G1_Compare_numbers",
      "title": "Compare numbers",
-     "week": "W04",
+     "week": "W02",
      "codes": [
       "1.NBT.B.3"
      ],
@@ -1973,16 +1892,16 @@
     {
      "id": "G1_Order_objects_and_numbers",
      "title": "Order objects and numbers",
-     "week": "W04",
+     "week": "W02",
      "codes": [
       "1.NBT.B.3"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "G1_Count_in_2s_5s_and_10s",
      "title": "Count in 2s, 5s and 10s",
-     "week": "W04",
+     "week": "W03",
      "codes": [
       "1.NBT.A.1",
       "2.NBT.A.2"
@@ -1996,54 +1915,24 @@
      "codes": [
       "1.NBT.A.1"
      ],
-     "tested": false
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 2,
     "findings": [
      {
       "level": "WARN",
-      "where": "G1.NBT.1 Essential pre 1",
+      "where": "G1.NBT.1 Essential pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Numbers_to_20 as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Count_on_to_120 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G1.NBT.1 Essential post 1",
+      "where": "G1.NBT.1 Essential post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Numbers_to_20 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.NBT.1 Essential",
-      "rule": "sampled",
-      "msg": "\"Recognize tens and ones\" (G1_Recognise_tens_and_ones, W01) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.NBT.1 Essential",
-      "rule": "sampled",
-      "msg": "\"Use a place value chart\" (G1_Use_a_place_value_chart, W01) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.NBT.1 Essential",
-      "rule": "sampled",
-      "msg": "\"Flexibly partition numbers to 100\" (G1_Flexibly_partition_numbers_to_100, W03) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.NBT.1 Essential",
-      "rule": "sampled",
-      "msg": "\"Order objects and numbers\" (G1_Order_objects_and_numbers, W04) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.NBT.1 Essential",
-      "rule": "sampled",
-      "msg": "\"Count on to 120\" (G1_Count_on_to_120, W04) has no item: the 8-minute test samples the lessons"
+      "msg": "no number to change: Exit ticket 2 of G1_Count_on_to_120 as the lesson has it"
      }
     ]
    },
@@ -2052,134 +1941,12 @@
      "name": "Pre-assessment",
      "paper": "g1-place-value/essential-pre.pdf",
      "key": "g1-place-value/essential-pre-key.pdf",
-     "pages": 6,
-     "minutes": 8,
+     "pages": 5,
+     "minutes": 6,
      "items": [
       {
        "id": "G1_NBT_1-essential-pre-1",
        "n": 1,
-       "ccss": [
-        "1.NBT.B.2"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.B.2",
-       "prompt": "Count. Use the full ten frame first.",
-       "form_prompt": "Count. Use the full ten frame first. 10 + (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "1; 11",
-       "accept": [
-        "1; 11",
-        "1, 11"
-       ],
-       "paper_answer": "10 + 1 = 11",
-       "answer_full": "10 + 1 = 11",
-       "points": 1,
-       "help": "Say: \"Count. Use the full ten frame first.\" Point to the picture. Read the answer line: \"10 + blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count. Use the full ten frame first.\" Point to the picture. Read the answer line: \"10 + blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "10 + ___ = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-1.png",
-       "source_lesson": {
-        "id": "G1_Numbers_to_20",
-        "title": "Numbers to 20",
-        "url": "/lessons/g1-numbers-to-20/",
-        "week": "W01",
-        "problem": "Exit ticket 1",
-        "helper": "nc"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_NBT_1-essential-pre-2",
-       "n": 2,
-       "ccss": [
-        "1.NBT.A.1",
-        "1.NBT.B.2"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.A.1 · 1.NBT.B.2",
-       "prompt": "Count the cubes. Write how many.",
-       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "16",
-       "accept": [
-        "16"
-       ],
-       "paper_answer": "16",
-       "answer_full": "16",
-       "points": 1,
-       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "There are ___ cubes.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-2.png",
-       "source_lesson": {
-        "id": "G1_Count_objects_to_100_by_making_10s",
-        "title": "Count objects to 100 by making 10s",
-        "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
-        "week": "W01",
-        "problem": "Exit ticket 2",
-        "helper": "cube_rows"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "46": "16"
-       }
-      },
-      {
-       "id": "G1_NBT_1-essential-pre-3",
-       "n": 3,
-       "ccss": [
-        "1.NBT.B.2"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.B.2",
-       "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 70 + 8 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "78",
-       "accept": [
-        "78"
-       ],
-       "paper_answer": "78",
-       "answer_full": "78",
-       "points": 1,
-       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"70 + 8 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"70 + 8 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "70 + 8 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-3.png",
-       "source_lesson": {
-        "id": "G1_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
-        "url": "/lessons/g1-partition-numbers-to-100/",
-        "week": "W02",
-        "problem": "You Do 7",
-        "helper": "PW"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "9": "8",
-        "50": "70",
-        "59": "78"
-       }
-      },
-      {
-       "id": "G1_NBT_1-essential-pre-4",
-       "n": 4,
        "ccss": [
         "1.NBT.A.1"
        ],
@@ -2203,12 +1970,12 @@
        "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-4.png",
+       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G1_Write_numbers_to_100_in_words",
         "title": "Write numbers to 100 in words",
         "url": "/lessons/g1-write-numbers-to-100-in-words/",
-        "week": "W02",
+        "week": "W01",
         "problem": "You Do 5",
         "helper": "cubes"
        },
@@ -2218,8 +1985,8 @@
        }
       },
       {
-       "id": "G1_NBT_1-essential-pre-5",
-       "n": 5,
+       "id": "G1_NBT_1-essential-pre-2",
+       "n": 2,
        "ccss": [
         "1.NBT.A.1"
        ],
@@ -2243,12 +2010,12 @@
        "answer_line": "The arrow is pointing to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-5.png",
+       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G1_10s_on_the_number_line_to_100",
         "title": "10s on the number line to 100",
         "url": "/lessons/g1-10s-on-the-number-line-to-100/",
-        "week": "W03",
+        "week": "W01",
         "problem": "Exit ticket 1",
         "helper": "NL"
        },
@@ -2258,50 +2025,8 @@
        }
       },
       {
-       "id": "G1_NBT_1-essential-pre-6",
-       "n": 6,
-       "ccss": [
-        "1.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.A.1",
-       "prompt": "Write the number the arrow points to.",
-       "form_prompt": "Write the number the arrow points to. The arrow is on ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "63",
-       "accept": [
-        "63"
-       ],
-       "paper_answer": "63",
-       "answer_full": "63",
-       "points": 1,
-       "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": true,
-       "answer_line": "The arrow is on ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-6.png",
-       "source_lesson": {
-        "id": "G1_10s_and_1s_on_the_number_line_to_100",
-        "title": "10s and 1s on the number line to 100",
-        "url": "/lessons/g1-10s-and-1s-on-the-number-line-to-100/",
-        "week": "W03",
-        "problem": "Exit ticket 1",
-        "helper": "nl"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "50": "60",
-        "53": "63",
-        "60": "70"
-       }
-      },
-      {
-       "id": "G1_NBT_1-essential-pre-7",
-       "n": 7,
+       "id": "G1_NBT_1-essential-pre-3",
+       "n": 3,
        "ccss": [
         "1.NBT.B.3"
        ],
@@ -2325,12 +2050,12 @@
        "answer_line": "83 ___ 29 72 ___ 79",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-7.png",
+       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
         "url": "/lessons/g1-compare-numbers/",
-        "week": "W04",
+        "week": "W02",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2343,8 +2068,51 @@
        }
       },
       {
-       "id": "G1_NBT_1-essential-pre-8",
-       "n": 8,
+       "id": "G1_NBT_1-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
+       "prompt": "Write from greatest to smallest: 93, 67, 90",
+       "form_prompt": "Write from greatest to smallest: 93, 67, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "93; 90; 67",
+       "accept": [
+        "93; 90; 67",
+        "93, 90, 67"
+       ],
+       "paper_answer": "93, 90, 67",
+       "answer_full": "93, 90, 67",
+       "points": 1,
+       "help": "Say: \"Write from greatest to smallest: 93, 67, 90\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write from greatest to smallest: 93, 67, 90\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Order_objects_and_numbers",
+        "title": "Order objects and numbers",
+        "url": "/lessons/g1-order-objects-and-numbers/",
+        "week": "W02",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "37": "67",
+        "70": "90",
+        "73": "93"
+       }
+      },
+      {
+       "id": "G1_NBT_1-essential-pre-5",
+       "n": 5,
        "ccss": [
         "1.NBT.A.1"
        ],
@@ -2369,12 +2137,12 @@
        "answer_line": "70, 75, 80, ___ , ___ , 95",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-8.png",
+       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G1_Count_in_2s_5s_and_10s",
         "title": "Count in 2s, 5s and 10s",
         "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "week": "W04",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2387,142 +2155,60 @@
         "75": "85",
         "80": "90"
        }
+      },
+      {
+       "id": "G1_NBT_1-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
+       "prompt": "Count on from 96.",
+       "form_prompt": "Count on from 96. Type the 4 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "98; 99; 100; 101",
+       "accept": [
+        "98; 99; 100; 101",
+        "98, 99, 100, 101"
+       ],
+       "paper_answer": "98, 99, 100, 101",
+       "answer_full": "98, 99, 100, 101",
+       "points": 1,
+       "help": "Say: \"Count on from 96.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count on from 96.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
+        "week": "W04",
+        "problem": "Exit ticket 1",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ],
      "part1_items": 6,
-     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 14"
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 12"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g1-place-value/essential-post.pdf",
      "key": "g1-place-value/essential-post-key.pdf",
-     "pages": 3,
-     "minutes": 8,
+     "pages": 2,
+     "minutes": 6,
      "items": [
       {
        "id": "G1_NBT_1-essential-post-1",
        "n": 1,
-       "ccss": [
-        "1.NBT.B.2"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.B.2",
-       "prompt": "Count. Write the number. Use the full ten frame first.",
-       "form_prompt": "Count. Write the number. Use the full ten frame first.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "13",
-       "accept": [
-        "13"
-       ],
-       "paper_answer": "13",
-       "answer_full": "13",
-       "points": 1,
-       "help": "Say: \"Count. Write the number. Use the full ten frame first.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count. Write the number. Use the full ten frame first.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-1.png",
-       "source_lesson": {
-        "id": "G1_Numbers_to_20",
-        "title": "Numbers to 20",
-        "url": "/lessons/g1-numbers-to-20/",
-        "week": "W01",
-        "problem": "You Do 1",
-        "helper": "nc"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_NBT_1-essential-post-2",
-       "n": 2,
-       "ccss": [
-        "1.NBT.A.1",
-        "1.NBT.B.2"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.A.1 · 1.NBT.B.2",
-       "prompt": "Count the cubes. Write how many.",
-       "form_prompt": "Count the cubes. Write how many. There are ___ cubes.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "26",
-       "accept": [
-        "26"
-       ],
-       "paper_answer": "26",
-       "answer_full": "26",
-       "points": 1,
-       "help": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the cubes. Write how many.\" Point to the picture. Read the answer line: \"There are blank cubes.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "There are ___ cubes.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-2.png",
-       "source_lesson": {
-        "id": "G1_Count_objects_to_100_by_making_10s",
-        "title": "Count objects to 100 by making 10s",
-        "url": "/lessons/g1-count-objects-to-100-by-making-10s/",
-        "week": "W01",
-        "problem": "Exit ticket 2",
-        "helper": "cube_rows"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "46": "26"
-       }
-      },
-      {
-       "id": "G1_NBT_1-essential-post-3",
-       "n": 3,
-       "ccss": [
-        "1.NBT.B.2"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.B.2",
-       "prompt": "Find the whole.",
-       "form_prompt": "Find the whole. 60 + 8 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "68",
-       "accept": [
-        "68"
-       ],
-       "paper_answer": "68",
-       "answer_full": "68",
-       "points": 1,
-       "help": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"60 + 8 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the whole.\" Point to the picture. Read the answer line: \"60 + 8 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "60 + 8 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-3.png",
-       "source_lesson": {
-        "id": "G1_Partition_numbers_to_100",
-        "title": "Partition numbers to 100",
-        "url": "/lessons/g1-partition-numbers-to-100/",
-        "week": "W02",
-        "problem": "You Do 7",
-        "helper": "PW"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "9": "8",
-        "50": "60",
-        "59": "68"
-       }
-      },
-      {
-       "id": "G1_NBT_1-essential-post-4",
-       "n": 4,
        "ccss": [
         "1.NBT.A.1"
        ],
@@ -2546,12 +2232,12 @@
        "answer_line": "___ cubes",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-4.png",
+       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-1.png",
        "source_lesson": {
         "id": "G1_Write_numbers_to_100_in_words",
         "title": "Write numbers to 100 in words",
         "url": "/lessons/g1-write-numbers-to-100-in-words/",
-        "week": "W02",
+        "week": "W01",
         "problem": "You Do 5",
         "helper": "cubes"
        },
@@ -2561,8 +2247,8 @@
        }
       },
       {
-       "id": "G1_NBT_1-essential-post-5",
-       "n": 5,
+       "id": "G1_NBT_1-essential-post-2",
+       "n": 2,
        "ccss": [
         "1.NBT.A.1"
        ],
@@ -2586,12 +2272,12 @@
        "answer_line": "The arrow is pointing to ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-5.png",
+       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-2.png",
        "source_lesson": {
         "id": "G1_10s_on_the_number_line_to_100",
         "title": "10s on the number line to 100",
         "url": "/lessons/g1-10s-on-the-number-line-to-100/",
-        "week": "W03",
+        "week": "W01",
         "problem": "Exit ticket 1",
         "helper": "NL"
        },
@@ -2601,50 +2287,8 @@
        }
       },
       {
-       "id": "G1_NBT_1-essential-post-6",
-       "n": 6,
-       "ccss": [
-        "1.NBT.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.A.1",
-       "prompt": "Write the number the arrow points to.",
-       "form_prompt": "Write the number the arrow points to. The arrow is on ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "73",
-       "accept": [
-        "73"
-       ],
-       "paper_answer": "73",
-       "answer_full": "73",
-       "points": 1,
-       "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"The arrow is on blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": true,
-       "answer_line": "The arrow is on ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-6.png",
-       "source_lesson": {
-        "id": "G1_10s_and_1s_on_the_number_line_to_100",
-        "title": "10s and 1s on the number line to 100",
-        "url": "/lessons/g1-10s-and-1s-on-the-number-line-to-100/",
-        "week": "W03",
-        "problem": "Exit ticket 1",
-        "helper": "nl"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "50": "70",
-        "53": "73",
-        "60": "80"
-       }
-      },
-      {
-       "id": "G1_NBT_1-essential-post-7",
-       "n": 7,
+       "id": "G1_NBT_1-essential-post-3",
+       "n": 3,
        "ccss": [
         "1.NBT.B.3"
        ],
@@ -2668,12 +2312,12 @@
        "answer_line": "73 ___ 49 52 ___ 59",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-7.png",
+       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-3.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
         "url": "/lessons/g1-compare-numbers/",
-        "week": "W04",
+        "week": "W02",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2686,8 +2330,51 @@
        }
       },
       {
-       "id": "G1_NBT_1-essential-post-8",
-       "n": 8,
+       "id": "G1_NBT_1-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
+       "prompt": "Write from greatest to smallest: 93, 27, 90",
+       "form_prompt": "Write from greatest to smallest: 93, 27, 90 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "93; 90; 27",
+       "accept": [
+        "93; 90; 27",
+        "93, 90, 27"
+       ],
+       "paper_answer": "93, 90, 27",
+       "answer_full": "93, 90, 27",
+       "points": 1,
+       "help": "Say: \"Write from greatest to smallest: 93, 27, 90\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write from greatest to smallest: 93, 27, 90\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G1_Order_objects_and_numbers",
+        "title": "Order objects and numbers",
+        "url": "/lessons/g1-order-objects-and-numbers/",
+        "week": "W02",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "37": "27",
+        "70": "90",
+        "73": "93"
+       }
+      },
+      {
+       "id": "G1_NBT_1-essential-post-5",
+       "n": 5,
        "ccss": [
         "1.NBT.A.1"
        ],
@@ -2712,12 +2399,12 @@
        "answer_line": "50, 55, 60, ___ , ___ , 75",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-8.png",
+       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-5.png",
        "source_lesson": {
         "id": "G1_Count_in_2s_5s_and_10s",
         "title": "Count in 2s, 5s and 10s",
         "url": "/lessons/g1-count-in-2s-5s-and-10s/",
-        "week": "W04",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2730,6 +2417,44 @@
         "75": "65",
         "80": "70"
        }
+      },
+      {
+       "id": "G1_NBT_1-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "1.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
+       "prompt": "Count the straws. Write the number.",
+       "form_prompt": "Count the straws. Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "113",
+       "accept": [
+        "113"
+       ],
+       "paper_answer": "113",
+       "answer_full": "113",
+       "points": 1,
+       "help": "Say: \"Count the straws. Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the straws. Write the number.\" Point to the picture. Read the answer line: \"The number is blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-place-value/img/G1_NBT_1-essential-post-6.png",
+       "source_lesson": {
+        "id": "G1_Count_on_to_120",
+        "title": "Count on to 120",
+        "url": "/lessons/g1-count-on-to-120/",
+        "week": "W04",
+        "problem": "Exit ticket 2",
+        "helper": "bundles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       }
      ]
     }

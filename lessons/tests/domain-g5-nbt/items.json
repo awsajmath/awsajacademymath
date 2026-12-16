@@ -80,7 +80,7 @@
      "codes": [
       "5.NBT.A.2"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -129,7 +129,7 @@
     {
      "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
      "title": "Multiply up to a 4-digit number by a 2-digit number",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "5.NBT.B.5"
      ],
@@ -143,7 +143,7 @@
     {
      "id": "G5_Solve_problems_with_multiplication",
      "title": "Solve problems with multiplication",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "5.NBT.B.5",
       "4.OA.A.3"
@@ -170,20 +170,6 @@
      ]
     },
     {
-     "id": "G5_Division_using_factors",
-     "title": "Division using factors",
-     "week": "W03",
-     "codes": [
-      "5.NBT.B.6",
-      "3.OA.B.5"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P"
-     ]
-    },
-    {
      "id": "G5_Divide_by_a_2digit_number_with_an_area_model",
      "title": "Divide by a 2-digit number with an area model",
      "week": "W03",
@@ -198,13 +184,27 @@
      ]
     },
     {
+     "id": "G5_Division_using_factors",
+     "title": "Division using factors",
+     "week": "W03",
+     "codes": [
+      "5.NBT.B.6",
+      "3.OA.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
      "id": "G5_Introduction_to_long_division",
      "title": "Introduction to long division",
      "week": "W04",
      "codes": [
       "5.NBT.B.6"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -348,7 +348,7 @@
      "codes": [
       "5.NBT.B.7"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -362,7 +362,7 @@
      "codes": [
       "5.NBT.B.7"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -379,8 +379,7 @@
      "tested": false,
      "pacings": [
       "S",
-      "P",
-      "E"
+      "P"
      ]
     },
     {
@@ -390,11 +389,9 @@
      "codes": [
       "5.NBT.A.2"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
-      "S",
-      "P",
-      "E"
+      "S"
      ]
     },
     {
@@ -405,11 +402,9 @@
       "5.NBT.A.2",
       "5.NBT.B.7"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
-      "S",
-      "P",
-      "E"
+      "S"
      ]
     },
     {
@@ -419,7 +414,7 @@
      "codes": [
       "5.NBT.A.2"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -435,9 +430,7 @@
      ],
      "tested": false,
      "pacings": [
-      "S",
-      "P",
-      "E"
+      "S"
      ]
     },
     {
@@ -461,11 +454,9 @@
      "codes": [
       "5.NBT.B.7"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
-      "S",
-      "P",
-      "E"
+      "S"
      ]
     },
     {
@@ -491,32 +482,38 @@
      ],
      "tested": false,
      "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G5_Add_and_subtract_simple_fractions",
+     "title": "Add and subtract simple fractions",
+     "week": "W09",
+     "codes": [
+      "5.NF.A.1"
+     ],
+     "tested": false,
+     "pacings": [
       "S",
-      "P"
+      "E"
      ]
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 40,
+    "warn": 46,
     "findings": [
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.NBT Domain pre 1",
+      "where": "DOMAIN.G5.NBT Domain pre 2",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.NBT Domain pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Solve_problems_with_multiplication as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G5_Introduction_to_long_division as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Solve_problems_with_multiplication as the lesson has it"
      },
      {
       "level": "WARN",
@@ -562,21 +559,39 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.NBT Domain post 1",
+      "where": "DOMAIN.G5.NBT Domain pre 12",
+      "rule": "alignment",
+      "msg": "G4_Add_decimals_with_the_same_number_of_decimal_places is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain pre 13",
+      "rule": "alignment",
+      "msg": "G4_Subtract_decimals_with_the_same_number_of_decimal_places is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain pre 14",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_Powers_of_10_with_exponents as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "coverage",
+      "msg": "5.NF.A.1: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G5_Solve_problems_with_multiplication as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G5_Introduction_to_long_division as the lesson has it"
+      "msg": "no number to change: You Do 3 of G5_Solve_problems_with_multiplication as the lesson has it"
      },
      {
       "level": "WARN",
@@ -622,6 +637,24 @@
      },
      {
       "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain post 12",
+      "rule": "alignment",
+      "msg": "G4_Add_decimals_with_the_same_number_of_decimal_places is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain post 13",
+      "rule": "alignment",
+      "msg": "G4_Subtract_decimals_with_the_same_number_of_decimal_places is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain post 14",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G5_Powers_of_10_with_exponents as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
       "msg": "\"Numbers to 1,000,000\" (G5_Numbers_to_1000000, W01) has no item: the exam samples the lessons"
@@ -637,12 +670,6 @@
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
       "msg": "\"Read and write numbers to 10,000,000\" (G5_Read_and_write_numbers_to_10000000, W01) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.NBT Domain",
-      "rule": "sampled",
-      "msg": "\"Powers of 10\" (G5_Powers_of_10, W01) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -672,13 +699,19 @@
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
+      "msg": "\"Divide by a 2-digit number with an area model\" (G5_Divide_by_a_2digit_number_with_an_area_model, W03) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
       "msg": "\"Division using factors\" (G5_Division_using_factors, W03) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Divide by a 2-digit number with an area model\" (G5_Divide_by_a_2digit_number_with_an_area_model, W03) has no item: the exam samples the lessons"
+      "msg": "\"Introduction to long division\" (G5_Introduction_to_long_division, W04) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -696,25 +729,19 @@
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Add decimals with the same number of decimal places\" (G4_Add_decimals_with_the_same_number_of_decimal_places, W06) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.NBT Domain",
-      "rule": "sampled",
-      "msg": "\"Subtract decimals with the same number of decimal places\" (G4_Subtract_decimals_with_the_same_number_of_decimal_places, W06) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.NBT Domain",
-      "rule": "sampled",
       "msg": "\"Add and subtract decimals\" (G5_Add_and_subtract_decimals, W07) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern\" (G5_Powers_of_10_with_exponents, W07) has no item: the exam samples the lessons"
+      "msg": "\"Multiply by 10, 100 and 1,000\" (G5_Multiply_by_10_100_and_1000, W07) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Divide by 10, 100 and 1,000\" (G5_Divide_by_10_100_and_1000, W07) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -732,6 +759,12 @@
       "level": "WARN",
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
+      "msg": "\"Divide decimals by integers\" (G5_Divide_decimals_by_integers, W08) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
       "msg": "\"Divide by a decimal\" (G5_Divide_by_a_decimal, W08) has no item: the exam samples the lessons"
      },
      {
@@ -739,6 +772,12 @@
       "where": "DOMAIN.G5.NBT Domain",
       "rule": "sampled",
       "msg": "\"Multiply and divide decimals in context\" (G5_Multiply_and_divide_decimals_in_context, W08) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Add and subtract simple fractions\" (G5_Add_and_subtract_simple_fractions, W09) has no problem that makes an assessment item"
      }
     ]
    },
@@ -753,6 +792,60 @@
       {
        "id": "DOMAIN_G5_NBT-domain-pre-1",
        "n": 1,
+       "ccss": [
+        "5.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.2",
+       "prompt": "Find 67 × 1,000.",
+       "form_prompt": "Find 67 × 1,000.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "67,000",
+       "accept": [
+        "67,000",
+        "67000"
+       ],
+       "paper_answer": "67,000",
+       "answer_full": "67,000",
+       "points": 1,
+       "help": "Say: \"Find 67 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 67 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-1.png",
+       "source_lesson": {
+        "id": "G5_Powers_of_10",
+        "title": "Powers of 10",
+        "url": "/lessons/g5-powers-of-10/",
+        "week": "W01",
+        "problem": "You Do 1",
+        "helper": "shift",
+        "slug": "g5-powers-of-10"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "47": "67",
+        "47000": "67000"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-pre-2",
+       "n": 2,
        "ccss": [
         "5.NBT.B.5"
        ],
@@ -778,12 +871,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-1.png",
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-2.png",
        "source_lesson": {
         "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
         "title": "Multiply up to a 4-digit number by a 2-digit number",
         "url": "/lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "G",
         "slug": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number"
@@ -803,8 +896,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G5_NBT-domain-pre-2",
-       "n": 2,
+       "id": "DOMAIN_G5_NBT-domain-pre-3",
+       "n": 3,
        "ccss": [
         "5.NBT.B.5"
        ],
@@ -830,65 +923,15 @@
        "answer_line": "514 × 10 = ___ ___ + ___ + 514 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-2.png",
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-3.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
         "url": "/lessons/g5-solve-problems-with-multiplication/",
-        "week": "W02",
+        "week": "W03",
         "problem": "You Do 1",
         "helper": "pbar",
         "slug": "g5-solve-problems-with-multiplication"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "1",
-         "weeks": "W01-W09"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_NBT-domain-pre-3",
-       "n": 3,
-       "ccss": [
-        "5.NBT.B.6"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.B.6",
-       "prompt": "Divide 714 ÷ 42. Use long division.",
-       "form_prompt": "Divide 714 ÷ 42. Use long division.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "17",
-       "accept": [
-        "17"
-       ],
-       "paper_answer": "17",
-       "answer_full": "17",
-       "points": 1,
-       "help": "Say: \"Divide 714 ÷ 42. Use long division.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Divide 714 ÷ 42. Use long division.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-3.png",
-       "source_lesson": {
-        "id": "G5_Introduction_to_long_division",
-        "title": "Introduction to long division",
-        "url": "/lessons/g5-introduction-to-long-division/",
-        "week": "W04",
-        "problem": "Exit ticket 1",
-        "helper": "ldiv",
-        "slug": "g5-introduction-to-long-division"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1326,42 +1369,43 @@
        "id": "DOMAIN_G5_NBT-domain-pre-12",
        "n": 12,
        "ccss": [
-        "5.NBT.A.2"
+        "5.NBT.B.7"
        ],
        "review": false,
-       "ccss_label": "5.NBT.A.2",
-       "prompt": "Follow the arrows. 7.7 × 10 = ?",
-       "form_prompt": "Follow the arrows. 7.7 × 10 = ? 7.7 × 10 = ___",
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Add. Use the column method.",
+       "form_prompt": "Add. Use the column method. 4.75 + 2.78 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "77",
+       "answer": "7.53",
        "accept": [
-        "77"
+        "7.53"
        ],
-       "paper_answer": "77",
-       "answer_full": "77",
+       "paper_answer": "7.53",
+       "answer_full": "7.53",
        "points": 1,
-       "help": "Say: \"Follow the arrows. 7.7 × 10 = ?\" Point to the picture. Read the answer line: \"7.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Follow the arrows. 7.7 × 10 = ?\" Point to the picture. Read the answer line: \"7.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Add. Use the column method.\" Point to the picture. Read the answer line: \"4.75 + 2.78 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add. Use the column method.\" Point to the picture. Read the answer line: \"4.75 + 2.78 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "7.7 × 10 = ___",
+       "answer_line": "4.75 + 2.78 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-12.png",
        "source_lesson": {
-        "id": "G5_Multiply_by_10_100_and_1000",
-        "title": "Multiply by 10, 100 and 1,000",
-        "url": "/lessons/g5-multiply-by-10-100-and-1000/",
-        "week": "W07",
-        "problem": "You Do 1",
-        "helper": "pv_shift",
-        "slug": "g5-multiply-by-10-100-and-1000"
+        "id": "G4_Add_decimals_with_the_same_number_of_decimal_places",
+        "title": "Add decimals with the same number of decimal places",
+        "url": "/lessons/g4-add-decimals-with-the-same-number-of-decimal-places/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "col",
+        "slug": "g4-add-decimals-with-the-same-number-of-decimal-places"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5.7": "7.7",
-        "57": "77"
+        "3.78": "2.78",
+        "4.45": "4.75",
+        "8.23": "7.53"
        },
        "pacings": [
         "S",
@@ -1379,43 +1423,43 @@
        "id": "DOMAIN_G5_NBT-domain-pre-13",
        "n": 13,
        "ccss": [
-        "5.NBT.A.2",
         "5.NBT.B.7"
        ],
        "review": false,
-       "ccss_label": "5.NBT.A.2 · 5.NBT.B.7",
-       "prompt": "Follow the arrows. 84 ÷ 10 = ?",
-       "form_prompt": "Follow the arrows. 84 ÷ 10 = ? 84 ÷ 10 = ___",
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Subtract in columns.",
+       "form_prompt": "Subtract in columns.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8.4",
+       "answer": "2.45",
        "accept": [
-        "8.4"
+        "2.45"
        ],
-       "paper_answer": "8.4",
-       "answer_full": "8.4",
+       "paper_answer": "2.45",
+       "answer_full": "2.45",
        "points": 1,
-       "help": "Say: \"Follow the arrows. 84 ÷ 10 = ?\" Point to the picture. Read the answer line: \"84 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Follow the arrows. 84 ÷ 10 = ?\" Point to the picture. Read the answer line: \"84 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "84 ÷ 10 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-13.png",
        "source_lesson": {
-        "id": "G5_Divide_by_10_100_and_1000",
-        "title": "Divide by 10, 100 and 1,000",
-        "url": "/lessons/g5-divide-by-10-100-and-1000/",
-        "week": "W07",
-        "problem": "You Do 1",
-        "helper": "pv_shift",
-        "slug": "g5-divide-by-10-100-and-1000"
+        "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
+        "title": "Subtract decimals with the same number of decimal places",
+        "url": "/lessons/g4-subtract-decimals-with-the-same-number-of-decimal-places/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "colsub",
+        "slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "64": "84",
-        "6.4": "8.4"
+        "2.18": "1.98",
+        "7.43": "4.43",
+        "5.25": "2.45"
        },
        "pacings": [
         "S",
@@ -1433,44 +1477,40 @@
        "id": "DOMAIN_G5_NBT-domain-pre-14",
        "n": 14,
        "ccss": [
-        "5.NBT.B.7"
+        "5.NBT.A.2"
        ],
        "review": false,
-       "ccss_label": "5.NBT.B.7",
-       "prompt": "Use short division: 11.2 ÷ 7",
-       "form_prompt": "Use short division: 11.2 ÷ 7 11.2 ÷ 7 = ___",
+       "ccss_label": "5.NBT.A.2",
+       "prompt": "Follow the arrows. 3.4 × 10² = ?",
+       "form_prompt": "Follow the arrows. 3.4 × 10² = ? 3.4 × 10² = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1.6",
+       "answer": "340",
        "accept": [
-        "1.6"
+        "340"
        ],
-       "paper_answer": "1.6",
-       "answer_full": "1.6",
+       "paper_answer": "340",
+       "answer_full": "340",
        "points": 1,
-       "help": "Say: \"Use short division: 11.2 ÷ 7\" Point to the picture. Read the answer line: \"11.2 ÷ 7 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use short division: 11.2 ÷ 7\" Point to the picture. Read the answer line: \"11.2 ÷ 7 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Follow the arrows. 3.4 × 10² = ?\" Point to the picture. Read the answer line: \"3.4 × 10² = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Follow the arrows. 3.4 × 10² = ?\" Point to the picture. Read the answer line: \"3.4 × 10² = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "11.2 ÷ 7 = ___",
+       "answer_line": "3.4 × 10² = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-pre-14.png",
        "source_lesson": {
-        "id": "G5_Divide_decimals_by_integers",
-        "title": "Divide decimals by integers",
-        "url": "/lessons/g5-divide-decimals-by-integers/",
-        "week": "W08",
-        "problem": "You Do 4",
-        "helper": "bus",
-        "slug": "g5-divide-decimals-by-integers"
+        "id": "G5_Powers_of_10_with_exponents",
+        "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+        "url": "/lessons/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/",
+        "week": "W07",
+        "problem": "You Do 2",
+        "helper": "pv_shift",
+        "slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "7",
-        "13.2": "11.2",
-        "2.2": "1.6"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -1497,6 +1537,60 @@
        "id": "DOMAIN_G5_NBT-domain-post-1",
        "n": 1,
        "ccss": [
+        "5.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.NBT.A.2",
+       "prompt": "Find 77 × 1,000.",
+       "form_prompt": "Find 77 × 1,000.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "77,000",
+       "accept": [
+        "77,000",
+        "77000"
+       ],
+       "paper_answer": "77,000",
+       "answer_full": "77,000",
+       "points": 1,
+       "help": "Say: \"Find 77 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 77 × 1,000.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-1.png",
+       "source_lesson": {
+        "id": "G5_Powers_of_10",
+        "title": "Powers of 10",
+        "url": "/lessons/g5-powers-of-10/",
+        "week": "W01",
+        "problem": "You Do 1",
+        "helper": "shift",
+        "slug": "g5-powers-of-10"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "47": "77",
+        "47000": "77000"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_NBT-domain-post-2",
+       "n": 2,
+       "ccss": [
         "5.NBT.B.5"
        ],
        "review": false,
@@ -1521,12 +1615,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-1.png",
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-2.png",
        "source_lesson": {
         "id": "G5_Multiply_up_to_a_4_digit_number_by_a_2_digit_number",
         "title": "Multiply up to a 4-digit number by a 2-digit number",
         "url": "/lessons/g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number/",
-        "week": "W02",
+        "week": "W03",
         "problem": "You Do 1",
         "helper": "G",
         "slug": "g5-multiply-up-to-a-4-digit-number-by-a-2-digit-number"
@@ -1546,8 +1640,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G5_NBT-domain-post-2",
-       "n": 2,
+       "id": "DOMAIN_G5_NBT-domain-post-3",
+       "n": 3,
        "ccss": [
         "5.NBT.B.5"
        ],
@@ -1571,65 +1665,15 @@
        "answer_line": "126 × 5 =",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-2.png",
+       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-3.png",
        "source_lesson": {
         "id": "G5_Solve_problems_with_multiplication",
         "title": "Solve problems with multiplication",
         "url": "/lessons/g5-solve-problems-with-multiplication/",
-        "week": "W02",
+        "week": "W03",
         "problem": "You Do 3",
         "helper": "",
         "slug": "g5-solve-problems-with-multiplication"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "1",
-         "weeks": "W01-W09"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_NBT-domain-post-3",
-       "n": 3,
-       "ccss": [
-        "5.NBT.B.6"
-       ],
-       "review": false,
-       "ccss_label": "5.NBT.B.6",
-       "prompt": "Divide 273 ÷ 13. Multiples of 13: 13, 26, 39, 52.",
-       "form_prompt": "Divide 273 ÷ 13. Multiples of 13: 13, 26, 39, 52.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "21",
-       "accept": [
-        "21"
-       ],
-       "paper_answer": "21",
-       "answer_full": "21",
-       "points": 1,
-       "help": "Say: \"Divide 273 ÷ 13. Multiples of 13: 13, 26, 39, 52.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Divide 273 ÷ 13. Multiples of 13: 13, 26, 39, 52.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-3.png",
-       "source_lesson": {
-        "id": "G5_Introduction_to_long_division",
-        "title": "Introduction to long division",
-        "url": "/lessons/g5-introduction-to-long-division/",
-        "week": "W04",
-        "problem": "You Do 1",
-        "helper": "ldiv",
-        "slug": "g5-introduction-to-long-division"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -2067,42 +2111,43 @@
        "id": "DOMAIN_G5_NBT-domain-post-12",
        "n": 12,
        "ccss": [
-        "5.NBT.A.2"
+        "5.NBT.B.7"
        ],
        "review": false,
-       "ccss_label": "5.NBT.A.2",
-       "prompt": "Follow the arrows. 8.7 × 10 = ?",
-       "form_prompt": "Follow the arrows. 8.7 × 10 = ? 8.7 × 10 = ___",
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Add. Use the column method.",
+       "form_prompt": "Add. Use the column method. 4.15 + 3.58 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "87",
+       "answer": "7.73",
        "accept": [
-        "87"
+        "7.73"
        ],
-       "paper_answer": "87",
-       "answer_full": "87",
+       "paper_answer": "7.73",
+       "answer_full": "7.73",
        "points": 1,
-       "help": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Follow the arrows. 8.7 × 10 = ?\" Point to the picture. Read the answer line: \"8.7 × 10 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Add. Use the column method.\" Point to the picture. Read the answer line: \"4.15 + 3.58 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add. Use the column method.\" Point to the picture. Read the answer line: \"4.15 + 3.58 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "8.7 × 10 = ___",
+       "answer_line": "4.15 + 3.58 = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-12.png",
        "source_lesson": {
-        "id": "G5_Multiply_by_10_100_and_1000",
-        "title": "Multiply by 10, 100 and 1,000",
-        "url": "/lessons/g5-multiply-by-10-100-and-1000/",
-        "week": "W07",
-        "problem": "You Do 1",
-        "helper": "pv_shift",
-        "slug": "g5-multiply-by-10-100-and-1000"
+        "id": "G4_Add_decimals_with_the_same_number_of_decimal_places",
+        "title": "Add decimals with the same number of decimal places",
+        "url": "/lessons/g4-add-decimals-with-the-same-number-of-decimal-places/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "col",
+        "slug": "g4-add-decimals-with-the-same-number-of-decimal-places"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5.7": "8.7",
-        "57": "87"
+        "3.78": "3.58",
+        "4.45": "4.15",
+        "8.23": "7.73"
        },
        "pacings": [
         "S",
@@ -2120,43 +2165,43 @@
        "id": "DOMAIN_G5_NBT-domain-post-13",
        "n": 13,
        "ccss": [
-        "5.NBT.A.2",
         "5.NBT.B.7"
        ],
        "review": false,
-       "ccss_label": "5.NBT.A.2 · 5.NBT.B.7",
-       "prompt": "Follow the arrows. 54 ÷ 10 = ?",
-       "form_prompt": "Follow the arrows. 54 ÷ 10 = ? 54 ÷ 10 = ___",
+       "ccss_label": "5.NBT.B.7",
+       "prompt": "Subtract in columns.",
+       "form_prompt": "Subtract in columns.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5.4",
+       "answer": "5.55",
        "accept": [
-        "5.4"
+        "5.55"
        ],
-       "paper_answer": "5.4",
-       "answer_full": "5.4",
+       "paper_answer": "5.55",
+       "answer_full": "5.55",
        "points": 1,
-       "help": "Say: \"Follow the arrows. 54 ÷ 10 = ?\" Point to the picture. Read the answer line: \"54 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Follow the arrows. 54 ÷ 10 = ?\" Point to the picture. Read the answer line: \"54 ÷ 10 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "54 ÷ 10 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-13.png",
        "source_lesson": {
-        "id": "G5_Divide_by_10_100_and_1000",
-        "title": "Divide by 10, 100 and 1,000",
-        "url": "/lessons/g5-divide-by-10-100-and-1000/",
-        "week": "W07",
-        "problem": "You Do 1",
-        "helper": "pv_shift",
-        "slug": "g5-divide-by-10-100-and-1000"
+        "id": "G4_Subtract_decimals_with_the_same_number_of_decimal_places",
+        "title": "Subtract decimals with the same number of decimal places",
+        "url": "/lessons/g4-subtract-decimals-with-the-same-number-of-decimal-places/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "colsub",
+        "slug": "g4-subtract-decimals-with-the-same-number-of-decimal-places"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "64": "54",
-        "6.4": "5.4"
+        "2.18": "2.08",
+        "7.43": "7.63",
+        "5.25": "5.55"
        },
        "pacings": [
         "S",
@@ -2174,44 +2219,40 @@
        "id": "DOMAIN_G5_NBT-domain-post-14",
        "n": 14,
        "ccss": [
-        "5.NBT.B.7"
+        "5.NBT.A.2"
        ],
        "review": false,
-       "ccss_label": "5.NBT.B.7",
-       "prompt": "Use short division: 23.2 ÷ 8",
-       "form_prompt": "Use short division: 23.2 ÷ 8 23.2 ÷ 8 = ___",
+       "ccss_label": "5.NBT.A.2",
+       "prompt": "Draw the arrows. 68 ÷ 10¹ = ?",
+       "form_prompt": "Draw the arrows. 68 ÷ 10¹ = ? 68 ÷ 10¹ = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2.9",
+       "answer": "6.8",
        "accept": [
-        "2.9"
+        "6.8"
        ],
-       "paper_answer": "2.9",
-       "answer_full": "2.9",
+       "paper_answer": "6.8",
+       "answer_full": "6.8",
        "points": 1,
-       "help": "Say: \"Use short division: 23.2 ÷ 8\" Point to the picture. Read the answer line: \"23.2 ÷ 8 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use short division: 23.2 ÷ 8\" Point to the picture. Read the answer line: \"23.2 ÷ 8 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw the arrows. 68 ÷ 10¹ = ?\" Point to the picture. Read the answer line: \"68 ÷ 10¹ = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw the arrows. 68 ÷ 10¹ = ?\" Point to the picture. Read the answer line: \"68 ÷ 10¹ = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "23.2 ÷ 8 = ___",
+       "answer_line": "68 ÷ 10¹ = ___",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g5-nbt/img/DOMAIN_G5_NBT-domain-post-14.png",
        "source_lesson": {
-        "id": "G5_Divide_decimals_by_integers",
-        "title": "Divide decimals by integers",
-        "url": "/lessons/g5-divide-decimals-by-integers/",
-        "week": "W08",
-        "problem": "You Do 4",
-        "helper": "bus",
-        "slug": "g5-divide-decimals-by-integers"
+        "id": "G5_Powers_of_10_with_exponents",
+        "title": "Multiply and divide decimals by powers of 10 written with exponents (10^1, 10^2, 10^3) and explain the pattern",
+        "url": "/lessons/g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern/",
+        "week": "W07",
+        "problem": "You Do 3",
+        "helper": "pv_shift",
+        "slug": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "8",
-        "13.2": "23.2",
-        "2.2": "2.9"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
