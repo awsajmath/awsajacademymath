@@ -212,3 +212,19 @@ b { font-weight: 700; }
 .compact .opt .ring { width: 50px; height: 50px; font-size: 26px; }
 .compact .why { margin-top: 14px; margin-bottom: 10px; }
 .talk .q { font-size: 56px; line-height: 1.2; margin-top: 30px; }
+/* Journey: problem and solution (added 16 Dec) */
+.jr { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; margin-top: 30px; position: relative; }
+.jr::before { content: ""; position: absolute; left: 40px; right: 40px; top: 27px; height: 5px; background: var(--line2); z-index: 0; }
+.jr .st2 { position: relative; z-index: 1; }
+.jr .st2 .circ { width: 58px; height: 58px; border: 5px solid var(--cream); box-sizing: content-box; }
+.jr .st2.now .circ { background: var(--gold); color: var(--ink); }
+.jr .st2 b { display: block; font: 400 34px/1.12 Fraunces, serif; margin: 18px 0 10px; font-size: 40px; }
+.jr .st2 p { margin: 0; font-size: 29px; line-height: 1.35; color: var(--ink2); }
+.jr .st2.now b { font-style: italic; color: var(--blue); }
+.pcards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.pcard { background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 26px 26px; display: flex; gap: 16px; align-items: flex-start; }
+.pcard b { display: block; font-size: 33px; margin-bottom: 4px; }
+.pcard p { margin: 0; font-size: 27px; line-height: 1.35; color: var(--ink2); }
+.pcard.sol .circ { background: var(--green); }
+.callout { margin-top: 26px; font-size: 29px !important; background: var(--gold); border-radius: 16px; padding: 16px 24px; font-size: 25px; line-height: 1.35; }
+.callout .lab { font: 600 18px/1 "JetBrains Mono", monospace; letter-spacing: .12em; text-transform: uppercase; margin-right: 10px; }
