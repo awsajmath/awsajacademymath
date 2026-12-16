@@ -228,3 +228,10 @@ b { font-weight: 700; }
 .pcard.sol .circ { background: var(--green); }
 .callout { margin-top: 26px; font-size: 29px !important; background: var(--gold); border-radius: 16px; padding: 16px 24px; font-size: 25px; line-height: 1.35; }
 .callout .lab { font: 600 18px/1 "JetBrains Mono", monospace; letter-spacing: .12em; text-transform: uppercase; margin-right: 10px; }
+.told { width: 100%; border-collapse: separate; border-spacing: 0 10px; font-size: 28px; line-height: 1.3; }
+.told th { font: 600 18px/1 "JetBrains Mono", monospace; letter-spacing: .12em; text-transform: uppercase; text-align: left; padding: 0 18px; }
+.told th.t { color: #C25A3C; } .told th.d { color: var(--green); }
+.told td { background: #fff; border-top: 2px solid var(--line); border-bottom: 2px solid var(--line); padding: 12px 18px; vertical-align: top; }
+.told td:first-child { border-left: 2px solid var(--line); border-radius: 14px 0 0 14px; width: 42%; color: var(--ink2); }
+.told td:last-child { border-right: 2px solid var(--line); border-radius: 0 14px 14px 0; background: #F3F8F1; }
+.ba { display: block; max-height: 540px; max-width: 100%; margin: 0 auto; border-radius: 14px; border: 2px solid var(--line2); }
