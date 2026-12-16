@@ -362,7 +362,8 @@
 /* More resources button and its big panel under the row (Tim 15-16 Dec, design B v4-B) */
 .ll-mr{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 13px;border:1.5px solid #1565C0;border-radius:10px;background:#E8F0FB;color:#1565C0;font:inherit;font-size:15px;font-weight:700;cursor:pointer;white-space:nowrap}
 .ll-mr.on{background:#1565C0;color:#fff}
-.ll-mrp{margin:-6px 0 8px 18px;background:#fff;border:2px solid #1565C0;border-top:0;border-radius:0 0 14px 14px;padding:14px 18px 16px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px}
+.ll-mrp{margin:-6px 0 8px 18px;background:#fff;border:2px solid #1565C0;border-top:0;border-radius:0 0 14px 14px;padding:14px 18px 16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start}
+.ll-mrp .mr-c2 .mr-ws{margin-top:14px}
 @media (max-width:900px){.ll-mrp{grid-template-columns:1fr}}
 .ll-mrp .mr-h{display:flex;align-items:center;gap:7px;font:700 12px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.1em;color:#1565C0;margin-bottom:8px}
 .ll-mrp .mr-x{margin-left:auto;width:36px;height:36px;border:1px solid var(--line);border-radius:9px;background:#fff;font-size:20px;line-height:1;cursor:pointer}

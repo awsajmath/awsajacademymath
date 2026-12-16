@@ -997,26 +997,43 @@ function MaMoreRes({ gid, st, chain, onClose }) {
   files.forEach(f => { (byG[f.g] = byG[f.g] || []).push(f); });
   const blk = items.find(d => d.block);
   const L = [["teach", "TEACH THE LESSON"], ["practise", "PUPIL PRACTICE"], ["ta", "ASSISTANT PRE-TEACH"], ["extra", "EXTRA"]];
-  const grp = (label, col, kids, key) => h("div", { key, className: "mr-g" }, h("div", { className: "mr-l", style: { color: col } }, label), h("div", { className: "mr-cs" }, kids));
+  const grp = (label, col, kids, key, tl) => h("div", { key, className: "mr-g", "data-mr-tail": tl ? 1 : undefined }, h("div", { className: "mr-l", style: { color: col } }, label), h("div", { className: "mr-cs" }, kids));
   const ws = wsFind(gid, "", st.n);
   const ixl = typeof ixlForLesson === "function" ? ixlForLesson(gid, st.n) : [];
   const cpd = blk && typeof cpdForLesson === "function" ? cpdForLesson(blk.grade.yn, blk.block.n, st.n) : [];
-  return h("div", { className: "ll-mrp", "data-more-res-panel": st.n },
+  // even columns (Tim 16 Dec): MW4K sits in the right column under the support lessons; while the right column is the
+  // taller one, its last sheet list moves to the bottom of the left column (as long as that makes the two more even)
+  const tail = [grp("MORE PRACTICE", "#2E7D32", [h(TwinklChip, { key: "tw", title: st.n })], "tw", 1),
+    ixl.length ? grp("IXL", "#1B7A3D", [h(IxlPills, { key: "ixl", gid, title: st.n, max: 6 })], "ixl", 1) : null,
+    cpd.length ? grp("FOR ME · SHORT WHITE ROSE PD VIDEOS", "#00838F", cpd.map(it => h("a", { key: it.v, href: it.u, target: "_blank", rel: "noopener noreferrer", className: "mr-pd", title: it.tip }, "▶ ", it.l)), "pd", 1) : null].filter(Boolean);
+  const pref = React.useRef(null), [mv, setMv] = React.useState(0);   // mv: how many of the left column's last groups (PD, IXL, Twinkl) sit on the right
+  const even = () => { const P = pref.current; if (!P) return; const c1 = P.querySelector(".mr-c1"), c2 = P.querySelector(".mr-c2"), to = P.querySelector("[data-ws-left]"), from = P.querySelector(".mr-c2 [data-ws-lists]");
+    if (!c1 || !c2 || !to || !from) return;
+    for (let i = 0; i < 4; i++) { const ls = from.querySelectorAll(":scope > .ws-list"); if (ls.length < 2) break; const last = ls[ls.length - 1], d = c2.offsetHeight - c1.offsetHeight;
+      if (d <= 0 || last.offsetHeight > d) break; to.insertBefore(last, to.firstChild); }
+    to.parentNode.hidden = !to.children.length;
+    // still taller on the left: the left column's last small group goes to the right, while that makes them more even
+    const d = c1.offsetHeight - c2.offsetHeight, g = c1.querySelectorAll(":scope > [data-mr-tail]"), lg = g[g.length - 1];
+    if (d > 0 && lg && lg.offsetHeight < d) setMv(v => v + 1); };
+  React.useLayoutEffect(() => { even(); const t = setTimeout(even, 400); return () => clearTimeout(t); });
+  return h("div", { ref: pref, className: "ll-mrp", "data-more-res-panel": st.n },
     h("div", { className: "mr-c1" },
       h("div", { className: "mr-h" }, h("span", { dangerouslySetInnerHTML: { __html: MA_CLIP } }), "MORE RESOURCES",
         h("button", { type: "button", className: "mr-x", "aria-label": "Close More resources", onClick: onClose }, "×")),
       files.length ? L.map(([g, label]) => byG[g] ? grp(label, RES_TONE[g], byG[g].map(f => h(ResChip, { key: f.id, file: f, tone: RES_TONE[g], star: f.k === "guide" })), g) : null)
         : h("p", { className: "mr-none" }, st.f === "committee" ? "Awsaj Common Core lesson: White Rose has no files for it. Use the lesson's own Slides and Sheet, and the practice below." : "White Rose has no files under this lesson title."),
-      grp("MORE PRACTICE", "#2E7D32", [h(TwinklChip, { key: "tw", title: st.n })], "tw"),
-      ws ? h("div", { key: "ws", className: "mr-g mr-ws" }, h("div", { className: "mr-l", style: { color: "#2E7D32" } }, "MATHWORKSHEETS4KIDS"),
-        h("div", { "data-ws-lists": 1, ref: el => el && window.AwsajWs && window.AwsajWs.wire(el), dangerouslySetInnerHTML: { __html: window.AwsajWs ? window.AwsajWs.lists(ws, WSD.s) : "" } })) : null,
-      ixl.length ? grp("IXL", "#1B7A3D", [h(IxlPills, { key: "ixl", gid, title: st.n, max: 6 })], "ixl") : null,
-      cpd.length ? grp("FOR ME · SHORT WHITE ROSE PD VIDEOS", "#00838F", cpd.map(it => h("a", { key: it.v, href: it.u, target: "_blank", rel: "noopener noreferrer", className: "mr-pd", title: it.tip }, "▶ ", it.l)), "pd") : null),
+      ...tail.slice(0, tail.length - mv),
+      ws ? h("div", { key: "wsl", className: "mr-g mr-ws", hidden: true }, h("div", { className: "mr-l", style: { color: "#2E7D32" } }, "MATHWORKSHEETS4KIDS · MORE"),
+        h("div", { "data-ws-left": 1, ref: el => el && window.AwsajWs && window.AwsajWs.wire(el), dangerouslySetInnerHTML: { __html: "" } })) : null),
     h("div", { className: "mr-c2" },
       h("div", { className: "mr-h", style: { color: "#6A4C93" } }, "SUPPORT LESSONS · SAME SKILL DOWN TO PK"),
       chain.length ? h("div", { className: "mr-lad" }, chain.map(([g, s2, t]) => h("a", { key: s2, href: "lessons/" + s2 + "/#slides", target: "_blank", rel: "noopener", "data-sup-grade": g },
         h("i", { style: { background: (MA_SUP_COL[g] || [])[0], color: (MA_SUP_COL[g] || [])[1] } }, g === "PK" ? "P" : g.replace("G", "")), h("span", null, t || s2), h("u", null, "▷ Slides"))))
-        : h("p", { className: "mr-none" }, "No support lessons mapped for this lesson yet.")));
+        : h("p", { className: "mr-none" }, "No support lessons mapped for this lesson yet."),
+      // MathWorksheets4Kids in the right column (Tim 16 Dec: use the right side too, columns even)
+      ws ? h("div", { key: "ws", className: "mr-g mr-ws" }, h("div", { className: "mr-l", style: { color: "#2E7D32" } }, "MATHWORKSHEETS4KIDS"),
+        h("div", { "data-ws-lists": 1, ref: el => el && window.AwsajWs && window.AwsajWs.wire(el), dangerouslySetInnerHTML: { __html: window.AwsajWs ? window.AwsajWs.lists(ws, WSD.s) : "" } })) : null,
+      ...tail.slice(tail.length - mv)));
 }
 function MaGradeLessons({ grade }) {
   const h = React.createElement, pg = PAC.grades[grade.id];
