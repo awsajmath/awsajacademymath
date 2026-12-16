@@ -1270,7 +1270,7 @@
   }
   const inkSig = list => list.filter(s => !s.f && !s.hl).map(s => s.p.length).join(',');
   // a pen line's box (kept with it while its points stay the same; not saved)
-  function inkBox(s) {
+  function penBox(s) {
     if (s._bb && s._bb.n === s.p.length) return s._bb;
     let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
     s.p.forEach(q => { if (q[0] < x0) x0 = q[0]; if (q[0] > x1) x1 = q[0]; if (q[1] < y0) y0 = q[1]; if (q[1] > y1) y1 = q[1]; });
@@ -1281,7 +1281,7 @@
   // the page made every fill work its area out again, on every frame of the stroke.
   function inkSigNear(list, bb, lw) {
     const m = 2 * inkGap(lw) + 2;
-    return list.filter(s => !s.f && !s.hl && s.p.length > 1).filter(s => { const b = inkBox(s), e = s.w / 2 + m;
+    return list.filter(s => !s.f && !s.hl && s.p.length > 1).filter(s => { const b = penBox(s), e = s.w / 2 + m;
       return b.x1 + e >= bb[0] && b.x0 - e <= bb[2] && b.y1 + e >= bb[1] && b.y0 - e <= bb[3]; }).map(s => s.p.length + '@' + s.p[0]).join(',');
   }
   const fillSig = (list, v, lw) => (v ? inkSigNear(list, v.bb, lw) : 'all:' + inkSig(list)) + '|' + lw;
