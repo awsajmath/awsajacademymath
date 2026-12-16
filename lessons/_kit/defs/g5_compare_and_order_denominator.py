@@ -82,6 +82,15 @@ L = dict(
              a="True (for example 3/5 &gt; 2/5)"),
     ],
 )
+# Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
+L["youdo"] += [
+    pcmp((1, 3), (4, 9), 9, stars=1, extra=True, a="3/9 &lt; 4/9, so 1/3 &lt; 4/9"),
+    pcmp((4, 5), (7, 10), 10, stars=1, extra=True, a="8/10 &gt; 7/10, so 4/5 &gt; 7/10"),
+    pcmp((5, 6), (7, 9), 18, stars=2, extra=True, bars=False, a="15/18 &gt; 14/18, so 5/6 &gt; 7/9"),
+    dict(stars=2, extra=True, prompt="Order from smallest to greatest.", svg=order3([(1, 2), (5, 12), (7, 12)], 12), a="6/12, 5/12, 7/12: 5/12, 1/2, 7/12"),
+    dict(stars=3, extra=True, prompt="Noor runs 3/4 of a km. Ali runs 4/5 of a km. Who runs farther?", **WORK,
+         svg=cmp_work((3, 4), (4, 5), 20), a="15/20 &lt; 16/20. Ali runs farther."),
+]
 markall(L)
 
 L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 3 · Step 3 · Compare and order (denominator)"
@@ -200,6 +209,12 @@ finish(L, {
         nc((5, 6), (4, 5), 30, intro="We find who eats more cake.", tell="“Find a common multiple of 6 and 5.”",
            ell="Frame: “___ eats more because ___ is greater than ___.”", reveals="Compares in a context with both fractions changed."),
         no([(3, 4), (5, 8), (7, 12)], 24, tell="“Find a common multiple of 4, 8 and 12: 24.”", reveals="Orders three fractions with a common denominator."),
+        nc((1, 3), (4, 9), 9),
+        nc((4, 5), (7, 10), 10),
+        nc((5, 6), (7, 9), 18, tell="“Find a common multiple of 6 and 9.”"),
+        no([(1, 2), (5, 12), (7, 12)], 12),
+        nc((3, 4), (4, 5), 20, intro="We find who runs farther.", tell="“Find a common multiple of 4 and 5.”",
+           ell="Frame: “___ runs farther because ___ is greater than ___.”", reveals="Compares in a context with both fractions changed."),
     ],
     "exit": [
         nc((3, 5), (2, 3), 15, you=False, reveals="Finds a common denominator and compares."),
@@ -268,7 +283,8 @@ _cards("prereq", [
 _cards("ido", [SC((2, 3), (11, 18), 18), SC((2, 3), (3, 4), 12), SO([(1, 2), (3, 8), (3, 4)], 8)])
 _cards("wedo", [SC((3, 5), (7, 10), 10), SC((5, 6), (7, 12), 12), SC((2, 3), (4, 5), 15), SC((7, 12), (2, 3), 12)])
 _cards("youdo", [SC((1, 2), (3, 8), 8), SC((2, 5), (3, 10), 10), SC((3, 4), (7, 8), 8), SC((5, 6), (2, 3), 6), SC((3, 4), (5, 6), 12),
-                 SO([(2, 3), (5, 9), (7, 9)], 9), SC((5, 6), (4, 5), 30), SO([(3, 4), (5, 8), (7, 12)], 24)])
+                 SO([(2, 3), (5, 9), (7, 9)], 9), SC((5, 6), (4, 5), 30), SO([(3, 4), (5, 8), (7, 12)], 24),
+                 SC((1, 3), (4, 9), 9), SC((4, 5), (7, 10), 10), SC((5, 6), (7, 9), 18), SO([(1, 2), (5, 12), (7, 12)], 12), SC((3, 4), (4, 5), 20)])
 _cards("exit", [SC((3, 5), (2, 3), 15),
                 _sup(["Take 2 strips cut into 5.", "Shade 3 and 2.", "The same size parts: 3 parts is more."], ["Two bars of 5: 3 shaded and 2 shaded."],
                      "“Same denominator, same size parts. More parts is greater.”", [FL([5], ["2/5", "3/5"])])])
@@ -333,6 +349,12 @@ _sb(L, {
         [{"k": "fractionstrips", "dens": [1, 3, 9], "line": "2/3"}, {"k": "fractionlines", "dens": [3, 9], "to": 1, "marks": ["2/3", "5/9", "7/9"]}, {"k": "fractionbar", "den": 9, "shaded": 9, "bars": 1}],
         [{"k": "fractionstrips", "dens": [1, 5, 6], "line": "5/6"}, {"k": "fractionlines", "dens": [5, 6], "to": 1, "marks": ["5/6", "4/5"]}, {"k": "fractionbar", "den": 30, "shaded": 25, "bars": 1}],
         [{"k": "fractionstrips", "dens": [1, 4, 8, 12], "line": "3/4"}, {"k": "fractionlines", "dens": [4, 8, 12], "to": 1, "marks": ["3/4", "5/8", "7/12"]}, {"k": "fractionbar", "den": 24, "shaded": 24, "bars": 1}],
+
+        [{"k": "fractionstrips", "dens": [1, 3, 9], "line": "1/3"}, {"k": "fractionlines", "dens": [3, 9], "to": 1, "marks": ["1/3", "4/9"]}, {"k": "fractionbar", "den": 9, "shaded": 3, "bars": 1}],
+        [{"k": "fractionstrips", "dens": [1, 5, 10], "line": "4/5"}, {"k": "fractionlines", "dens": [5, 10], "to": 1, "marks": ["4/5", "7/10"]}, {"k": "fractionbar", "den": 10, "shaded": 8, "bars": 1}],
+        [{"k": "fractionstrips", "dens": [1, 6, 9], "line": "5/6"}, {"k": "fractionlines", "dens": [6, 9], "to": 1, "marks": ["5/6", "7/9"]}, {"k": "fractionbar", "den": 18, "shaded": 15, "bars": 1}],
+        [{"k": "fractionstrips", "dens": [1, 2, 12], "line": "1/2"}, {"k": "fractionlines", "dens": [2, 12], "to": 1, "marks": ["1/2", "5/12", "7/12"]}, {"k": "fractionbar", "den": 12, "shaded": 6, "bars": 1}],
+        [{"k": "fractionstrips", "dens": [1, 4, 5], "line": "3/4"}, {"k": "fractionlines", "dens": [4, 5], "to": 1, "marks": ["3/4", "4/5"]}, {"k": "fractionbar", "den": 20, "shaded": 15, "bars": 1}],
     ],
     "exit": [
         [{"k": "fractionstrips", "dens": [1, 3, 5], "line": "3/5"}, {"k": "fractionlines", "dens": [3, 5], "to": 1, "marks": ["3/5", "2/3"]}, {"k": "fractionbar", "den": 15, "shaded": 9, "bars": 1}],
@@ -371,6 +393,12 @@ _sst(L, {
         ({"k": "fractionstrips", "dens": [1, 3, 9], "line": "2/3"}, {"k": "numberline", "from": 0, "to": 1, "den": 9, "marks": ["2/3", "5/9", "7/9"]}),
         ({"k": "fractionstrips", "dens": [1, 5, 6], "line": "5/6"}, {"k": "fractionbar", "den": 30, "shaded": 25, "bars": 1}),
         ({"k": "fractionstrips", "dens": [1, 4, 8, 12], "line": "3/4"}, {"k": "numberline", "from": 0, "to": 1, "den": 24, "marks": ["3/4", "5/8", "7/12"]}),
+
+        ({"k": "fractionstrips", "dens": [1, 3, 9], "line": "1/3"}, {"k": "fractionbar", "den": 9, "shaded": 3, "bars": 1}),
+        ({"k": "fractionstrips", "dens": [1, 5, 10], "line": "4/5"}, {"k": "fractionbar", "den": 10, "shaded": 8, "bars": 1}),
+        ({"k": "fractionstrips", "dens": [1, 6, 9], "line": "5/6"}, {"k": "fractionbar", "den": 18, "shaded": 15, "bars": 1}),
+        ({"k": "fractionstrips", "dens": [1, 2, 12], "line": "1/2"}, {"k": "numberline", "from": 0, "to": 1, "den": 12, "marks": ["1/2", "5/12", "7/12"]}),
+        ({"k": "fractionstrips", "dens": [1, 4, 5], "line": "3/4"}, {"k": "fractionbar", "den": 20, "shaded": 15, "bars": 1}),
     ],
     "exit": [
         ({"k": "fractionstrips", "dens": [1, 3, 5], "line": "3/5"}, {"k": "fractionbar", "den": 15, "shaded": 9, "bars": 1}),
