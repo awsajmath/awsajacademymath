@@ -250,7 +250,7 @@
   // ---------- one group's card
   function Card(props) {
     var v = props.v, g = v.g, D = props.D, t = today(), C = v.C;
-    var wkS = React.useState(false), allS = React.useState(false), backS = React.useState(false), lesS = React.useState(false);
+    var wkS = React.useState(true), allS = React.useState(false), backS = React.useState(false), lesS = React.useState(false);
     if (!C) return h("section", { className: "mt-card", style: { "--gc": g.color } }, h("header", null, h("h3", null, g.name)), h("p", { className: "mt-fine" }, "This group's pathway is not set yet. Open My groups to finish it."));
     var sub = v.iv ? ["Intervention", strandName(D, g.strand), "starts at " + GN[g.start || "PK"], "follows the " + GN[g.follow] + " calendar"]
       : ["Grade level", GN[g.grade], g.pace, C.name];
@@ -278,8 +278,8 @@
             h("span", { className: "mono" }, (b.d === t ? "Today · " : "") + nice(b.d)),
             b.tests.map(function (x) { return h("em", { key: x.key, className: "mt-tchip" }, x.name); }),
             b.items.length ? b.items.map(function (q) { var cl = clOf(q.x);
-              return h("div", { key: q.key, className: "mt-dl" }, h("b", null, q.x.title),
-                h("div", { className: "mt-db ll-lb" }, b.d === t && cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open"]) : null, h(TS, { g: g, k: q.key }))); })
+              return h("div", { key: q.key, className: "mt-dl" }, h("b", null, q.x.title), g.marks[q.key] ? h("span", { className: "mt-tag " + (g.marks[q.key][0] === "t" ? "taught" : "skipped") }, g.marks[q.key][0] === "t" ? "✓ Taught" : "Skipped") : null,
+                h("div", { className: "mt-db ll-lb" }, cl && typeof maRowBtns === "function" ? maRowBtns(cl, ["sheet", "open"]) : null)); })   // Tim 16 Dec: only PDF + Slides here; Taught | Skip is on the rows below
               : h("small", null, b.d < t ? "Nothing marked" : "No lesson left"));
         })),
         fold(wkS, "this week's lessons", shown.length),
