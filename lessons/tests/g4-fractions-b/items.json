@@ -1046,6 +1046,321 @@
      ]
     }
    }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W16",
+   "lessons": [
+    {
+     "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+     "title": "Multiply a unit fraction by an integer",
+     "week": "W16",
+     "codes": [
+      "4.NF.B.4"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G4.NF.2 Essential pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.2 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.2 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.2 Essential post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.2 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G4.NF.2 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Multiply_a_unit_fraction_by_an_integer as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "g4-fractions-b/essential-pre.pdf",
+     "key": "g4-fractions-b/essential-pre-key.pdf",
+     "pages": 3,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G4_NF_2-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.B.4",
+       "prompt": "Write the multiplication.",
+       "form_prompt": "Write the multiplication.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "4/7",
+       "accept": [
+        "4/7"
+       ],
+       "paper_answer": "4/7",
+       "answer_full": "4/7",
+       "points": 1,
+       "help": "Say: \"Write the multiplication.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the multiplication.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "week": "W16",
+        "problem": "You Do 2",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_2-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.B.4",
+       "prompt": "Write the answer as an improper fraction and as a mixed number.",
+       "form_prompt": "Write the answer as an improper fraction and as a mixed number.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "5/3 = 1 2/3",
+       "accept": [
+        "5/3 = 1 2/3"
+       ],
+       "paper_answer": "5/3 = 1 2/3",
+       "answer_full": "5/3 = 1 2/3",
+       "points": 1,
+       "help": "Say: \"Write the answer as an improper fraction and as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the answer as an improper fraction and as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-2.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "week": "W16",
+        "problem": "Exit ticket 1",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_2-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.B.4",
+       "prompt": "Write the answer as a mixed number.",
+       "form_prompt": "Write the answer as a mixed number.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "9/4 = 2 1/4",
+       "accept": [
+        "9/4 = 2 1/4"
+       ],
+       "paper_answer": "9/4 = 2 1/4",
+       "answer_full": "9/4 = 2 1/4",
+       "points": 1,
+       "help": "Say: \"Write the answer as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the answer as a mixed number.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ],
+     "part1_items": 5,
+     "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 8"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "g4-fractions-b/essential-post.pdf",
+     "key": "g4-fractions-b/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 3,
+     "items": [
+      {
+       "id": "G4_NF_2-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "4.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.B.4",
+       "prompt": "Use the number line. Write the answer 2 ways.",
+       "form_prompt": "Use the number line. Write the answer 2 ways.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6/4 = 1 2/4",
+       "accept": [
+        "6/4 = 1 2/4"
+       ],
+       "paper_answer": "6/4 = 1 2/4",
+       "answer_full": "6/4 = 1 2/4",
+       "points": 1,
+       "help": "Say: \"Use the number line. Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the number line. Write the answer 2 ways.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-1.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "week": "W16",
+        "problem": "You Do 4",
+        "helper": "HOPS"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_2-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "4.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.B.4",
+       "prompt": "Circle the answer.",
+       "form_prompt": "Circle the answer.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 7/3",
+        "b) 7/21",
+        "c) 1/21",
+        "d) 8/3"
+       ],
+       "answer": "a) 7/3",
+       "accept": [
+        "a) 7/3",
+        "a",
+        "7/3"
+       ],
+       "paper_answer": "a) 7/3",
+       "answer_full": "a) 7/3 (= 2 1/3)",
+       "points": 1,
+       "help": "Say: \"Circle the answer.\" Point to the picture. Read the choices: \"a) 7/3\", \"b) 7/21\", \"c) 1/21\", \"d) 8/3\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the answer.\" Point to the picture. Read the choices: \"a) 7/3\", \"b) 7/21\", \"c) 1/21\", \"d) 8/3\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 7/3 b) 7/21 c) 1/21 d) 8/3",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-2.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "week": "W16",
+        "problem": "You Do 5",
+        "helper": "E"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G4_NF_2-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "4.NF.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NF.B.4",
+       "prompt": "Find the product.",
+       "form_prompt": "Find the product.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "2/5",
+       "accept": [
+        "2/5"
+       ],
+       "paper_answer": "2/5",
+       "answer_full": "2/5",
+       "points": 1,
+       "help": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the product.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g4-fractions-b/img/G4_NF_2-essential-post-3.png",
+       "source_lesson": {
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
   }
  },
  "part1": {

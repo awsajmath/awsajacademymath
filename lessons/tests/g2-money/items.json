@@ -1069,7 +1069,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W18",
+   "test_week": "W19",
    "lessons": [
     {
      "id": "G2_Pounds_and_pence",
@@ -1092,7 +1092,7 @@
     {
      "id": "G2_Add_money",
      "title": "Add money (riyals and dirhams)",
-     "week": "W17",
+     "week": "W18",
      "codes": [
       "2.MD.C.8"
      ],
@@ -1110,7 +1110,7 @@
     {
      "id": "G2_Find_change",
      "title": "Find change (riyals and dirhams)",
-     "week": "W18",
+     "week": "W19",
      "codes": [
       "1.OA.A.1",
       "2.MD.C.8"
@@ -1266,7 +1266,7 @@
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 4",
         "helper": "bar2"
        },
@@ -1356,7 +1356,7 @@
         "id": "G2_Find_change",
         "title": "Find change (riyals and dirhams)",
         "url": "/lessons/g2-find-change-us-dollars-cents/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "shop"
        },
@@ -1484,7 +1484,7 @@
         "id": "G2_Add_money",
         "title": "Add money (riyals and dirhams)",
         "url": "/lessons/g2-add-money-us-dollars-cents/",
-        "week": "W17",
+        "week": "W18",
         "problem": "You Do 4",
         "helper": "bar2"
        },
@@ -1573,7 +1573,7 @@
         "id": "G2_Find_change",
         "title": "Find change (riyals and dirhams)",
         "url": "/lessons/g2-find-change-us-dollars-cents/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "shop"
        },

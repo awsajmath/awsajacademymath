@@ -843,7 +843,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W15",
+   "test_week": "W16",
    "lessons": [
     {
      "id": "G5_Decimal_and_fraction_equivalents",
@@ -858,7 +858,7 @@
     {
      "id": "G5_Fractions_as_division",
      "title": "Fractions as division",
-     "week": "W15",
+     "week": "W16",
      "codes": [
       "5.NF.B.3"
      ],
@@ -1023,7 +1023,7 @@
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W15",
+        "week": "W16",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1064,7 +1064,7 @@
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W15",
+        "week": "W16",
         "problem": "You Do 3",
         "helper": "sdiv"
        },
@@ -1196,7 +1196,7 @@
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W15",
+        "week": "W16",
         "problem": "You Do 2",
         "helper": ""
        },
@@ -1237,7 +1237,7 @@
         "id": "G5_Fractions_as_division",
         "title": "Fractions as division",
         "url": "/lessons/g5-fractions-as-division/",
-        "week": "W15",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": "sdiv"
        },

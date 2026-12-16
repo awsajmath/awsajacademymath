@@ -2633,7 +2633,7 @@
       }
      },
      "priority": {
-      "test_week": "W18",
+      "test_week": "W19",
       "lessons": [
        "K_Describe_turns",
        "K_Describe_position_left_and_right",
@@ -2656,7 +2656,7 @@
       }
      },
      "essential": {
-      "test_week": "W18",
+      "test_week": "W19",
       "lessons": [
        "K_Describe_turns",
        "K_Describe_position_left_and_right",
@@ -4002,7 +4002,7 @@
       }
      },
      "essential": {
-      "test_week": "W18",
+      "test_week": "W19",
       "lessons": [
        "G2_Pounds_and_pence",
        "G2_Convert_pounds_and_pence",
@@ -4963,7 +4963,7 @@
       }
      },
      "priority": {
-      "test_week": "W20",
+      "test_week": "W21",
       "lessons": [
        "G3_What_is_area",
        "G3_Count_squares",
@@ -5672,6 +5672,27 @@
         "pages": 2
        }
       }
+     },
+     "essential": {
+      "test_week": "W07",
+      "lessons": [
+       "G4_Mental_strategies",
+       "G4_Add_whole_numbers_more_than_four_digits"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-addition-and-subtraction/essential-pre.pdf",
+        "key": "g4-addition-and-subtraction/essential-pre-key.pdf",
+        "items": 4,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-addition-and-subtraction/essential-post.pdf",
+        "key": "g4-addition-and-subtraction/essential-post-key.pdf",
+        "items": 4,
+        "pages": 1
+       }
+      }
      }
     }
    },
@@ -6062,6 +6083,26 @@
         "pages": 2
        }
       }
+     },
+     "essential": {
+      "test_week": "W16",
+      "lessons": [
+       "G4_Multiply_a_unit_fraction_by_an_integer"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-fractions-b/essential-pre.pdf",
+        "key": "g4-fractions-b/essential-pre-key.pdf",
+        "items": 3,
+        "pages": 3
+       },
+       "post": {
+        "paper": "g4-fractions-b/essential-post.pdf",
+        "key": "g4-fractions-b/essential-post-key.pdf",
+        "items": 3,
+        "pages": 2
+       }
+      }
      }
     }
    },
@@ -6185,25 +6226,26 @@
       }
      },
      "essential": {
-      "test_week": "W21",
+      "test_week": "W23",
       "lessons": [
        "G4_Classify_angles",
        "G4_Points_lines_line_segments_and_rays",
        "G4_Draw_lines_and_angles_accurately",
        "G4_Regular_and_irregular_polygons",
-       "G4_Lengths_and_angles_in_shapes"
+       "G4_Lengths_and_angles_in_shapes",
+       "G4_Understand_and_use_degrees"
       ],
       "files": {
        "pre": {
         "paper": "g4-shape/essential-pre.pdf",
         "key": "g4-shape/essential-pre-key.pdf",
-        "items": 5,
-        "pages": 4
+        "items": 6,
+        "pages": 5
        },
        "post": {
         "paper": "g4-shape/essential-post.pdf",
         "key": "g4-shape/essential-post-key.pdf",
-        "items": 5,
+        "items": 6,
         "pages": 2
        }
       }
@@ -6414,10 +6456,10 @@
       }
      },
      "essential": {
-      "test_week": "W24",
+      "test_week": "W25",
       "lessons": [
-       "G4_Read_and_interpret_timetables",
-       "G4_Angles_are_additive"
+       "G4_Angles_are_additive",
+       "G4_Read_and_interpret_timetables"
       ],
       "files": {
        "pre": {
@@ -6691,7 +6733,7 @@
       }
      },
      "essential": {
-      "test_week": "W02",
+      "test_week": "W03",
       "lessons": [
        "G5_Numbers_to_1000000",
        "G5_Numbers_to_10000000",
@@ -7107,7 +7149,7 @@
       }
      },
      "essential": {
-      "test_week": "W11",
+      "test_week": "W12",
       "lessons": [
        "G5_Add_and_subtract_simple_fractions",
        "G5_Add_and_subtract_any_two_fractions",
@@ -7299,7 +7341,7 @@
       }
      },
      "essential": {
-      "test_week": "W15",
+      "test_week": "W16",
       "lessons": [
        "G5_Decimal_and_fraction_equivalents",
        "G5_Fractions_as_division"

@@ -599,7 +599,7 @@
     {
      "id": "G5_Subtract_mixed_numbers",
      "title": "Subtract mixed numbers",
-     "week": "W10",
+     "week": "W11",
      "codes": [
       "5.NF.A.1"
      ],
@@ -875,7 +875,7 @@
         "id": "G5_Subtract_mixed_numbers",
         "title": "Subtract mixed numbers",
         "url": "/lessons/g5-subtract-mixed-numbers/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -1084,7 +1084,7 @@
         "id": "G5_Subtract_mixed_numbers",
         "title": "Subtract mixed numbers",
         "url": "/lessons/g5-subtract-mixed-numbers/",
-        "week": "W10",
+        "week": "W11",
         "problem": "You Do 8",
         "helper": "E"
        },
@@ -1098,7 +1098,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W11",
+   "test_week": "W12",
    "lessons": [
     {
      "id": "G5_Add_and_subtract_simple_fractions",
@@ -1130,7 +1130,7 @@
     {
      "id": "G5_Subtract_mixed_numbers",
      "title": "Subtract mixed numbers",
-     "week": "W10",
+     "week": "W12",
      "codes": [
       "5.NF.A.1"
      ],
@@ -1406,7 +1406,7 @@
         "id": "G5_Subtract_mixed_numbers",
         "title": "Subtract mixed numbers",
         "url": "/lessons/g5-subtract-mixed-numbers/",
-        "week": "W10",
+        "week": "W12",
         "problem": "You Do 3",
         "helper": "E"
        },
@@ -1615,7 +1615,7 @@
         "id": "G5_Subtract_mixed_numbers",
         "title": "Subtract mixed numbers",
         "url": "/lessons/g5-subtract-mixed-numbers/",
-        "week": "W10",
+        "week": "W12",
         "problem": "You Do 8",
         "helper": "E"
        },
