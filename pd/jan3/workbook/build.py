@@ -126,9 +126,8 @@ page(head('Part 1 · The curriculum', 'The Awsaj site and <i>Today</i>',
      '<div class="lab">How to use it</div><ol><li>Open the site from Ma3loomat (box on the right).</li><li>Type your name. Tap your grade.</li><li>Today shows this week\'s lessons. Tap <b>Teach</b>.</li></ol>' +
      tip('Your set-up stays on this device. There is no student data on the site.') +
      why('One site, one calendar: every class in a grade teaches the same week.') + TRIED + '</div>'
-     '<div class="ph"><div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:5px"><b style="font-size:13.5px">Log in from Ma3loomat</b><span class="placeholder">Ma3loomat steps: Tim to add</span></div>'
-     '<div class="slot">SCREENSHOT: MA3LOOMAT · TIM TO ADD</div>'
-     '<ol style="margin-top:5px"><li class="wl" style="margin:0"></li><li class="wl" style="margin:0"></li><li class="wl" style="margin:0"></li></ol></div></div>' +
+     '<div class="ph"><div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:5px"><b style="font-size:13.5px">Log in from Ma3loomat</b></div>'
+     '<ol style="margin-top:5px;font-size:12px"><li>Sign in to your school Google account.</li><li>Open Ma3loomat, Elementary:<br><b style="font-size:11px">sites.google.com/edi.qfschools.qa/<br>ma3loomat/elementary</b></li><li>Tap the <b>Awsaj Math</b> link. The site opens on <b>Today</b>.</li><li>Bookmark it.</li></ol></div></div>' +
      find(1, 'Find it race. Open your grade. Find the unit you teach this week. Write its name. Then find your first lesson.', 'RACE · 2 MIN') + notes(3), 'p1')
 
 # ------------------------------------------------------------------------------------------------ part 2 (a)
