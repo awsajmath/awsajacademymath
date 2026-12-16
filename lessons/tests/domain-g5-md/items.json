@@ -203,7 +203,7 @@
      "codes": [
       "5.G.A.1"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "P"
      ]
@@ -211,7 +211,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 34,
+    "warn": 30,
     "findings": [
      {
       "level": "WARN",
@@ -287,21 +287,9 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain pre 11",
-      "rule": "alignment",
-      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain pre 12",
-      "rule": "alignment",
-      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain pre 12",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Read_and_plot_coordinates as the lesson has it"
+      "where": "DOMAIN.G5.MD Domain",
+      "rule": "coverage",
+      "msg": "5.G.A.1: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
@@ -377,24 +365,6 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain post 11",
-      "rule": "alignment",
-      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain post 12",
-      "rule": "alignment",
-      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.MD Domain post 12",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Read_and_plot_coordinates as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "DOMAIN.G5.MD Domain",
       "rule": "sampled",
       "msg": "\"Metric measures\" (G5_Metric_measures, W16) has no item: the exam samples the lessons"
@@ -416,6 +386,12 @@
       "where": "DOMAIN.G5.MD Domain",
       "rule": "sampled",
       "msg": "\"The mean\" (G5_The_mean, W20) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Read and plot coordinates\" (G4_Read_and_plot_coordinates, W22) has no problem that makes an assessment item"
      }
     ]
    },
@@ -425,7 +401,7 @@
      "paper": "domain-g5-md/domain-pre.pdf",
      "key": "domain-g5-md/domain-pre-key.pdf",
      "pages": 3,
-     "minutes": 24,
+     "minutes": 20,
      "items": [
       {
        "id": "DOMAIN_G5_MD-domain-pre-1",
@@ -939,105 +915,6 @@
          "weeks": "W16-W22"
         }
        ]
-      },
-      {
-       "id": "DOMAIN_G5_MD-domain-pre-11",
-       "n": 11,
-       "ccss": [
-        "5.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.1",
-       "prompt": "Plot (0, 5). Label it B.",
-       "form_prompt": "Plot (0, 5). Label it B. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "B on the y-axis at 5",
-       "answer_full": "B on the y-axis at 5.",
-       "points": 1,
-       "help": "Say: \"Plot (0, 5). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Plot (0, 5). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-pre-11.png",
-       "source_lesson": {
-        "id": "G4_Read_and_plot_coordinates",
-        "title": "Read and plot coordinates",
-        "url": "/lessons/g4-read-and-plot-coordinates/",
-        "week": "W22",
-        "problem": "Exit ticket 2",
-        "helper": "hstack",
-        "slug": "g4-read-and-plot-coordinates"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "5"
-       },
-       "pacings": [
-        "P"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W16-W22"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_MD-domain-pre-12",
-       "n": 12,
-       "ccss": [
-        "5.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.1",
-       "prompt": "Write the coordinates of A, B and C.",
-       "form_prompt": "Write the coordinates of A, B and C.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(1, 7); (6, 9); (8, 2)",
-       "accept": [
-        "(1, 7); (6, 9); (8, 2)",
-        "(1, 7), (6, 9), (8, 2)"
-       ],
-       "paper_answer": "(1, 7); (6, 9); (8, 2)",
-       "answer_full": "A (1, 7), B (6, 9), C (8, 2)",
-       "points": 1,
-       "help": "Say: \"Write the coordinates of A, B and C.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the coordinates of A, B and C.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-pre-12.png",
-       "source_lesson": {
-        "id": "G4_Read_and_plot_coordinates",
-        "title": "Read and plot coordinates",
-        "url": "/lessons/g4-read-and-plot-coordinates/",
-        "week": "W22",
-        "problem": "You Do 1",
-        "helper": "hstack",
-        "slug": "g4-read-and-plot-coordinates"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "P"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W16-W22"
-        }
-       ]
       }
      ],
      "week": "W16"
@@ -1047,7 +924,7 @@
      "paper": "domain-g5-md/domain-post.pdf",
      "key": "domain-g5-md/domain-post-key.pdf",
      "pages": 3,
-     "minutes": 24,
+     "minutes": 20,
      "items": [
       {
        "id": "DOMAIN_G5_MD-domain-post-1",
@@ -1562,105 +1439,6 @@
          "weeks": "W16-W22"
         }
        ]
-      },
-      {
-       "id": "DOMAIN_G5_MD-domain-post-11",
-       "n": 11,
-       "ccss": [
-        "5.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.1",
-       "prompt": "Plot (0, 6). Label it B.",
-       "form_prompt": "Plot (0, 6). Label it B. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "B on the y-axis at 6",
-       "answer_full": "B on the y-axis at 6.",
-       "points": 1,
-       "help": "Say: \"Plot (0, 6). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Plot (0, 6). Label it B.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-post-11.png",
-       "source_lesson": {
-        "id": "G4_Read_and_plot_coordinates",
-        "title": "Read and plot coordinates",
-        "url": "/lessons/g4-read-and-plot-coordinates/",
-        "week": "W22",
-        "problem": "Exit ticket 2",
-        "helper": "hstack",
-        "slug": "g4-read-and-plot-coordinates"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "7": "6"
-       },
-       "pacings": [
-        "P"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W16-W22"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_MD-domain-post-12",
-       "n": 12,
-       "ccss": [
-        "5.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.1",
-       "prompt": "Plot the 3 points. Label them.",
-       "form_prompt": "Plot the 3 points. Label them. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(3, 8); (6, 2); (0, 4)",
-       "accept": [
-        "(3, 8); (6, 2); (0, 4)",
-        "(3, 8), (6, 2), (0, 4)"
-       ],
-       "paper_answer": "(3, 8); (6, 2); (0, 4)",
-       "answer_full": "D (3, 8), E (6, 2), F (0, 4) on the y-axis.",
-       "points": 1,
-       "help": "Say: \"Plot the 3 points. Label them.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Plot the 3 points. Label them.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-md/img/DOMAIN_G5_MD-domain-post-12.png",
-       "source_lesson": {
-        "id": "G4_Read_and_plot_coordinates",
-        "title": "Read and plot coordinates",
-        "url": "/lessons/g4-read-and-plot-coordinates/",
-        "week": "W22",
-        "problem": "You Do 2",
-        "helper": "hstack",
-        "slug": "g4-read-and-plot-coordinates"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "P"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W16-W22"
-        }
-       ]
       }
      ],
      "week": "W22"
@@ -1680,7 +1458,6 @@
  "pre_week": "W16",
  "post_week": "W22",
  "standards_taught": [
-  "5.G.A.1",
   "5.MD.A.1",
   "5.MD.B.2",
   "5.MD.C.3",
@@ -1688,7 +1465,6 @@
   "5.MD.C.5"
  ],
  "standards_covered": [
-  "5.G.A.1",
   "5.MD.A.1",
   "5.MD.B.2",
   "5.MD.C.3",

@@ -148,7 +148,8 @@ def register(E):
     for x in E['lessons']:
         codes = [c for c in x['ccss'] if RU.CODE_RE.match(c)]
         og = [c for c in codes if RU.on_grade(c, g)]
-        for c in og: taught.setdefault(RT.base_code(c), []).append(x['slug'])
+        for c in og:
+            if in_dom(c, E['domain']): taught.setdefault(RT.base_code(c), []).append(x['slug'])
         L = defs_by_slug().get(x['slug'])
         if not og: left[x['slug']] = 'no code of this grade (off-grade lesson, D3)' if codes else 'no CCSS code'; continue
         if not L: left[x['slug']] = 'no lesson def'; continue
@@ -168,7 +169,7 @@ def chooser(E, info):
     g = E['grade']
     def choose(uid, tr, ls, g_):
         usable = [l for l in ls if RU.lesson_candidates(l, uid) and RU.item_codes(l, g, uid)]
-        bases = lambda l: [RT.base_code(c) for c in RU.top_codes(l, g, uid) if RU.on_grade(c, g)]
+        bases = lambda l: [RT.base_code(c) for c in RU.top_codes(l, g, uid) if RU.on_grade(c, g) and in_dom(c, E['domain'])]
         need = []
         for l in usable:
             for c in bases(l):
@@ -201,6 +202,26 @@ def chooser(E, info):
         pick = [(l, k[l.L['id']]) for l in usable if k[l.L['id']]]
         return pick, [l for l in ls if not k.get(l.L['id'])]
     return choose
+
+
+def in_dom(c, dom): return c.split('.')[1:2] == [dom]
+
+
+def dom_filter(E, orig=None):
+    """Tim 16 Dec: a domain exam asks only questions of its own domain. A lesson in the block can be another domain's lesson
+    (taught early), or one of its problems was re-chipped to another domain by the item check (item_standards.json): such a
+    problem is never a question on this exam. Returns a lesson_candidates replacement that keeps only on-domain problems."""
+    g, dom, orig = E['grade'], E['domain'], orig or RU.lesson_candidates
+    joined = {x['slug'] for x in E.get('joined') or []}
+    def ok(l, uid, P):
+        if T.lesson_slug(l.L) in joined:        # a lesson joined for one standard: only its problems the item check chipped so
+            e = RU.item_std(l, P.label)
+            return bool(e and e['verdict'] == 'rechip' and any(RU.on_grade(c, g) and in_dom(c, dom) for c in e.get('ccss') or []))
+        return any(RU.on_grade(c, g) and in_dom(c, dom) for c in RU.problem_codes(l, P.label, g, uid))
+    def cands(l, uid, wide=False):
+        return [x for x in orig(l, uid, wide) if ok(l, uid, x[1]) and (len(x) < 5 or ok(l, uid, x[4]))]
+    cands.orig = orig
+    return cands
 
 
 def fix_words(it):
@@ -238,7 +259,7 @@ def plan(E, drop=()):
         labels = {b for a, b in drop if a == l.L['id']}
         if labels:
             c = RU.lesson_candidates(l, E['uid'])
-            RU._CAND[(E['uid'], l.L['id'])] = [x for x in c if x[1].label not in labels and (len(x) < 5 or x[4].label not in labels)]
+            RU._CAND[(E['uid'], l.L['id'], False)] = [x for x in c if x[1].label not in labels and (len(x) < 5 or x[4].label not in labels)]
     info = {}
     for l in ls:
         x = next(x for x in E['lessons'] if x['slug'] == T.lesson_slug(l.L))
@@ -278,6 +299,8 @@ def gate(E, P):
             w = f'{E["uid"]} {form} {it["n"]}'
             for c in it['ccss']:
                 if not RU.on_grade(c, g): F.append(dict(level='FAIL', where=w, rule='ccss', msg=f'{c} is not a {g} code (D3)'))
+            if not any(in_dom(c, E['domain']) for c in it['ccss']):
+                F.append(dict(level='FAIL', where=w, rule='domain', msg=f'{", ".join(it["ccss"])} is not a {E["domain"]} standard (Tim 16 Dec)'))
             if not it['pacings']: F.append(dict(level='FAIL', where=w, rule='pacing', msg='no pacing taught this lesson by the post week'))
             txt = ' '.join(RU.plain(it.get(k)) for k in ('prompt', 'work', 'a'))
             m = DOM_EXTRA.search(txt)
@@ -340,7 +363,7 @@ def notes_html(E, form, its, P):
 
 
 def standards(E, P):
-    covered = sorted({RT.base_code(c) for it in P['forms']['pre'] for c in it['ccss']}, key=code_key)
+    covered = sorted({RT.base_code(c) for it in P['forms']['pre'] for c in it['ccss'] if in_dom(c, E['domain'])}, key=code_key)
     unc = {}
     for c, slugs in sorted(P['taught'].items(), key=lambda kv: code_key(kv[0])):
         if c in covered: continue
@@ -418,11 +441,50 @@ def write_items(E, P):
 
 
 def run(E, check_only, fc, report, images=True):
+    orig = RU.lesson_candidates
+    RU.lesson_candidates = dom_filter(E)       # on-domain problems only, for choosing, the gate and the key
+    try: return _run(E, check_only, fc, report, images)
+    finally: RU.lesson_candidates = orig
+
+
+def item_joins(E, want):
+    """lessons taught by the post week (any block) with a problem the item check re-chipped to a wanted standard of this
+    domain (Tim 16 Dec: every standard of the domain on its exam). [lesson dict] as exams() makes them."""
+    RU.item_std(type('L', (), {'L': {}})(), '')          # loads RU._ISTD
+    g = E['grade']; G = json.load(open(SEQ, encoding='utf-8'))['grades'][g]
+    have = {x['slug'] for x in E['lessons']}
+    key = lambda s: re.sub(r'[^a-z0-9]', '', s.lower())
+    codes = {}
+    for k, e in (RU._ISTD or {}).items():
+        if e.get('verdict') != 'rechip': continue
+        for c in e.get('ccss') or []:
+            if RU.on_grade(c, g) and in_dom(c, E['domain']) and RT.base_code(c) in want: codes.setdefault(k.split('|')[0], set()).add(c)
+    out = []
+    for wi, w in enumerate(G['weeks']):
+        if wk(w['wk']) > E['post_week']: continue
+        for tr in TRS:
+            for ii, it in enumerate(w[tr]):
+                sl = it.get('slug')
+                if not sl or it.get('review') or sl in have or key(sl) not in codes: continue
+                have.add(sl)
+                out.append(dict(slug=sl, name=it['name'], ccss=sorted(codes[key(sl)]), week=wk(w['wk']), pos=(wi, ii),
+                                pacings={FLAG[t] for t in TRS if any(x.get('slug') == sl and not x.get('review') and wk(v['wk']) <= E['post_week']
+                                                                     for v in G['weeks'] for x in v[t])}, item_join=True))
+    return out
+
+
+def _run(E, check_only, fc, report, images=True):
     drop, dropped = set(), {}
-    for _try in range(6):
+    for _try in range(7):
         P = plan(E, drop)
         F = gate(E, P)
         bad = bad_lessons(F, P)
+        unc = set(standards(E, P)['uncovered'])
+        if unc and not E.get('joined'):        # a standard no block lesson truly tests: a lesson elsewhere whose problem does
+            E['joined'] = item_joins(E, unc)
+            if E['joined']:
+                E['lessons'] = sorted(E['lessons'] + E['joined'], key=lambda x: x['pos'])
+                RU.lesson_candidates = dom_filter(E, RU.lesson_candidates.orig); continue
         if not bad or not P['forms']['pre']: break
         for lid, lab in bad:
             dropped[f"{T.lesson_slug(next(l.L for l in P['lessons'] if l.L['id'] == lid))} {lab}"] = '; '.join(
