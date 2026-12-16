@@ -107,7 +107,6 @@ page(head('Today', 'Two sessions, nine parts', 'Session 1 is the big picture, wi
 page(head('Part 1 · The curriculum', 'The Awsaj site and <i>Today</i>',
           'Every lesson for PK4 to Grade 5 is on one site. Today opens on your lesson for this week.') +
      truefalse(['Every lesson has the same five parts.',
-                'The site keeps your students\' names and scores.',
                 'The site has two pathways.']) +
      '<div style="display:grid;grid-template-columns:58% 1fr;gap:13px;align-items:start">' +
      shot('wb-today.png', (0, 0, 82, 88), [(1, 26.4, 10.4), (2, 61.0, 10.4), (3, 11.8, 31.6), (4, 40.6, 31.6), (5, 68.6, 32.0), (6, 11.0, 74.6), (7, 35.6, 23.4)]) +
@@ -447,7 +446,7 @@ FA = [('PK4', 'No PK4 lesson on the Week 15 calendar. Use the K lesson today: So
 page(head('Answers', 'Answers', 'Try first, then check. Ask Tim about anything that does not match your screen.') +
      '<div class="ans"><div class="cols" style="margin-top:0"><div>'
      '<h3>' + m('?') + 'Guess first and True or false</h3><table>'
-     '<tr><td><b>1</b></td><td>A True: Warm-up, I Do, We Do, You Do, Exit · B False: no student data; your set-up stays on your computer · C True: Grade level and Intervention</td></tr>'
+     '<tr><td><b>1</b></td><td>A True: Warm-up, I Do, We Do, You Do, Exit · B True: Grade level and Intervention</td></tr>'
      '<tr><td><b>2</b></td><td>B: 8 strands</td></tr>'
      '<tr><td><b>3</b></td><td>B: about 5 questions, about 8 minutes. Questions 1 to 3: this week. 4 and 5: review.</td></tr>'
      '<tr><td><b>4</b></td><td>A True · B False: an extra, after the Exit · C False: the Warm-up reviews; the I Do teaches the new idea</td></tr>'
