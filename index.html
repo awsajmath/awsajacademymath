@@ -514,7 +514,25 @@ const maShort = g => (g.id === "PK" ? "PK4" : g.id === "K" ? "K" : g.letter);
 function maOpenGrade(onGo, id) { maSet("awsaj_grade_sub_" + id, JSON.stringify("pick")); onGo({ g: id }); }
 const MA_PAGES = [["fluency", "Fluency Up!", "star"], ["boost", "Power Up!", "bolt"], ["assess", "Assessments", "check"], ["ccss", "Standards", "flag"], ["howto", "How we teach", "teach"]];
 
+// the top bar on the Intervention pathway shows the 8 strands in place of the grades (Tim, 16 Dec): picture + one short word
+const MA_TOP_STRANDS = [["counting-place-value", "dots", "Count"], ["addition-subtraction", "plusminus", "+ and \u2212"], ["multiplication-division-operations", "times", "\u00d7 and \u00f7"],
+  ["fractions-decimals-percentages", "bars", "Fractions"], ["measurement", "ruler", "Measure"], ["geometry", "shape", "Shapes"], ["statistics-data", "chart", "Data"], ["operations-algebra", "algebra", "Algebra"]];
+const MA_STRAND_NAME = { "counting-place-value": "Counting and Place Value", "addition-subtraction": "Addition and Subtraction", "multiplication-division-operations": "Multiplication and Division",
+  "fractions-decimals-percentages": "Fractions, Decimals and Percentages", "measurement": "Measurement", "geometry": "Geometry", "statistics-data": "Statistics and Data", "operations-algebra": "Operations and Algebra" };
+function maOpenStrand(onGo, id) {
+  maSet("awsaj_pathway", "intervention"); maSet("awsaj_strand", id);
+  window.dispatchEvent(new Event("awsaj-pathway")); window.dispatchEvent(new Event("awsaj-strand")); onGo(null);
+  setTimeout(() => { const e = document.getElementById("maStrand") || document.getElementById("maLessons"); if (e) e.scrollIntoView({ block: "start" }); }, 150);
+}
+function maUseTopPathway() {
+  const rd = () => ({ pw: maGet("awsaj_pathway", "grade") === "intervention" ? "intervention" : "grade", s: maGet("awsaj_strand", "") });
+  const [v, setV] = React.useState(rd);
+  React.useEffect(() => { const f = () => setV(rd()); window.addEventListener("awsaj-pathway", f); window.addEventListener("awsaj-strand", f);
+    return () => { window.removeEventListener("awsaj-pathway", f); window.removeEventListener("awsaj-strand", f); }; }, []);
+  return v;
+}
 function MaTopBar({ route, onGo }) {
+  const topPw = maUseTopPathway();
   const [open, setOpen] = React.useState(false);
   const ref = React.useRef(null);
   React.useEffect(() => {
@@ -534,7 +552,12 @@ function MaTopBar({ route, onGo }) {
       React.createElement(MaIc, { n: "user" }), "My Teaching"),
     window.AwsajProgressPage ? React.createElement(AwsajProgressPage.TopBtn, { on: curP === "progress", onClick: () => onGo({ p: "progress" }) }) : null,
     sep,
-    React.createElement("span", { style: { fontSize: 15, fontWeight: 600, color: "var(--ink-2)", marginRight: 2 } }, "Grades"),
+    React.createElement("span", { style: { fontSize: 15, fontWeight: 600, color: "var(--ink-2)", marginRight: 2 } }, topPw.pw === "intervention" ? "Strands" : "Grades"),
+    topPw.pw === "intervention" ? MA_TOP_STRANDS.map(([id, icon, word]) => { const on = !curG && !curP && topPw.s === id, c = maSC(id);
+      return React.createElement("button", { key: id, onClick: () => maOpenStrand(onGo, id), "data-top-strand": id, "aria-current": on ? "page" : undefined, "aria-label": MA_STRAND_NAME[id], title: MA_STRAND_NAME[id],
+        style: { minWidth: 62, height: 50, padding: "0 5px", borderRadius: 10, border: on ? "3px solid var(--ink)" : "1px solid rgba(26,22,20,0.3)", background: c[0], color: c[1], fontFamily: "inherit", cursor: "pointer",
+          display: "inline-flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 1 } },
+        React.createElement(MaIc, { n: icon, s: 22 }), React.createElement("span", { style: { fontSize: 12, fontWeight: 800, lineHeight: 1.05, whiteSpace: "nowrap" } }, word)); }) :
     GRADES.map(g => React.createElement("button", { key: g.id, onClick: () => maOpenGrade(onGo, g.id), "data-grade": g.id, "aria-current": curG === g.id ? "page" : undefined, "aria-label": g.name, title: `${g.name} · ${g.wr} · ages ${g.ages}`,
       style: { minWidth: 50, height: 50, padding: "0 8px", borderRadius: 10, border: curG === g.id ? "3px solid var(--ink)" : "1px solid rgba(26,22,20,0.3)", background: g.color, color: g.tone, fontFamily: "inherit", fontSize: 18, fontWeight: 800, cursor: "pointer" } }, maShort(g))),
     sep,
@@ -615,7 +638,8 @@ function MaIntervention() {
   const [d, setD] = React.useState(null), [err, setErr] = React.useState(null);
   const [sid, setSid] = React.useState(() => maGet("awsaj_strand", ""));
   React.useEffect(() => { maLoadPathways().then(setD).catch(e => setErr(e.message)); }, []);
-  const choose = id => { setSid(id); maSet("awsaj_strand", id); };
+  const choose = id => { setSid(id); maSet("awsaj_strand", id); window.dispatchEvent(new Event("awsaj-strand")); };
+  React.useEffect(() => { const f = () => setSid(maGet("awsaj_strand", "")); window.addEventListener("awsaj-strand", f); return () => window.removeEventListener("awsaj-strand", f); }, []);
   if (err) return React.createElement("p", { style: { fontSize: 16 } }, "Could not load the pathways (", err, ").");
   if (!d) return React.createElement("p", { style: { fontSize: 16, color: "var(--ink-2)" } }, "Loading the strands…");
   const strands = d.pw.strands || [], s = strands.find(x => x.id === sid);
