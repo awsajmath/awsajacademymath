@@ -983,6 +983,12 @@ function MaGlancePop({ at, cls, kicker, title, onClose, children, style }) {
 // (named sheets with page previews, home/wsprev.js), IXL, For me (PD videos). Right: the support lessons, one per lower
 // grade down to PK. Not here any more (Tim): the READY lesson box, the tools pills, the standards line, the taught marks.
 const MA_CLIP = '<svg width="16" height="16" viewBox="0 0 12 12" fill="none"><path d="M8.4 3.2 4.3 7.3a1.3 1.3 0 0 0 1.8 1.8l4.2-4.2a2.5 2.5 0 0 0-3.5-3.5L2.5 5.7a3.7 3.7 0 0 0 5.2 5.2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+// a lesson by its folder slug (the support lessons): its CUSTOM_LESSONS entry, so the row buttons get the right sheet
+let MA_CL_SLUG = null;
+function maClBySlug(sl) {
+  if (!MA_CL_SLUG) { MA_CL_SLUG = {}; try { Object.values(CUSTOM_LESSONS).forEach(v => { const k = v && v.path ? String(v.path).replace(/\/$/, "").split("/").pop() : ""; if (k && !MA_CL_SLUG[k]) MA_CL_SLUG[k] = v; }); } catch (e) {} }
+  return MA_CL_SLUG[sl] || { path: "lessons/" + sl + "/", sheet: "lessons/" + sl + "/sheet.pdf" };
+}
 function MaMoreRes({ gid, st, chain, onClose }) {
   const h = React.createElement;
   let items = [];
@@ -1026,7 +1032,9 @@ function MaGradeLessons({ grade }) {
   // folding (Tim 15 Dec, design B): the open domain can close; each unit's lessons can fold away
   const [shut, setShut] = React.useState(false), [fold, setFold] = React.useState({});
   const [mrOpen, setMrOpen] = React.useState(null);   // the lesson row whose More resources panel is open (one at a time)
-  React.useEffect(() => { setShut(false); }, [sel, grade.id]);
+  // a support lesson's row in a pop-up (Tim 16 Dec): {at: the chip, g, s2: slug, t: title, mr: its More resources open}
+  const [spop, setSpop] = React.useState(null);
+  React.useEffect(() => { setShut(false); setSpop(null); }, [sel, grade.id]);
   React.useEffect(() => { if (!sup) maSup().then(d => { window.__maSup = d; setSup(d); }); }, []);
   // the at-a-glance pop-up: {k: "l" (lesson j) | "u" (unit id) | "a" (assessment kind of unit id), src: what was tapped, at: its element}
   const [gp, setGp] = React.useState(null);
@@ -1099,9 +1107,19 @@ function MaGradeLessons({ grade }) {
   const supChain = st => { const c = clOf(st), sl = c ? String(c.path).replace(/\/$/, "").split("/").pop() : "", ch = sup && sl ? sup[sl] : null;
     if (!ch || !ch.length) return null;
     return h("span", { key: "sup", className: "ll-sup", "data-support-chain": sl }, h("small", null, "Support"),
-      ch.map(([g, s2, t]) => h("a", { key: s2, className: "ll-sc", href: "lessons/" + s2 + "/#slides", target: "_blank", rel: "noopener", "data-sup-grade": g,
-        style: { background: (MA_SUP_COL[g] || [])[0], color: (MA_SUP_COL[g] || [])[1] }, title: "Support lesson, " + (MA_SUP_NM[g] || g) + ": " + (t || s2) + " (opens its slides)" },
+      ch.map(([g, s2, t]) => h("button", { key: s2, type: "button", className: "ll-sc" + (spop && spop.s2 === s2 ? " on" : ""), "data-sup-grade": g, "data-sup-lesson": s2, "data-glance-pop": 1,
+        style: { background: (MA_SUP_COL[g] || [])[0], color: (MA_SUP_COL[g] || [])[1] }, title: "Support lesson, " + (MA_SUP_NM[g] || g) + ": " + (t || s2) + " (opens its lesson row)",
+        onClick: e => { const at = e.currentTarget; setSpop(v => (v && v.s2 === s2 && v.at === at ? null : { at, g, s2, t: t || s2, mr: false })); } },
         g === "PK" ? "P" : g.replace("G", "")))); };
+  // the support lesson's own row, in a pop-up under its chip: PDF, Slides, Print, Group, HW, Extra Practice, More resources
+  const supPop = () => { if (!spop) return null; const { g, s2, t } = spop, cl = maClBySlug(s2), chain = (sup && sup[s2]) || [];
+    return h(MaGlancePop, { at: spop.at, cls: "ll-suppop" + (spop.mr ? " wide" : ""), kicker: "Support lesson · " + (MA_SUP_NM[g] || g), title: t, onClose: () => setSpop(null) },
+      h("div", { className: "ll-ls ll-sprow", "data-support-row": s2 },
+        h("div", { className: "ll-lb" }, ...rowBtns(cl),
+          h("button", { key: "mr", type: "button", className: "ll-mr" + (spop.mr ? " on" : ""), "aria-expanded": spop.mr, "data-more-res": "sup", onClick: () => setSpop(v => v && Object.assign({}, v, { mr: !v.mr })),
+            title: "More resources: White Rose files, MW4K sheets, IXL, Twinkl and support lessons" },
+            h("span", { "aria-hidden": "true", dangerouslySetInnerHTML: { __html: MA_CLIP } }), "More resources"))),
+      spop.mr ? h(MaMoreRes, { gid: g, st: { n: t, g }, chain, onClose: () => setSpop(v => v && Object.assign({}, v, { mr: false })) }) : null); };
   // ---- a unit's start (or "continues") card, its STOP card, and the note when it goes on in a later domain
   const unitRows = id => rows.filter(r => !r.other && r.id === id);
   const ckOf = id => { const sl = (UN[id] || {}).strand_slug, ut = A ? A.unitTests(T, id, pace)[0] : null, L = ut ? ut.links : [], f = A ? A.pick(L) : {}, sfm = A && sl ? A.pick(A.strandTest(T, sl)) : {};
@@ -1293,7 +1311,7 @@ function MaGradeLessons({ grade }) {
         h("div", { className: "ll-pace", role: "tablist", "aria-label": "Pacing", "data-pace": pace }, ["Standard", "Priority", "Essential"].map(v => h("button", { key: v, type: "button", role: "tab", "data-pace-btn": v, "aria-selected": pace === v, onClick: () => setP(v) },
           v, h("i", null, " pacing"), " ", h("span", { "data-pace-count": v }, "· " + plural(maGradePlan(pg, v.toLowerCase(), LU, UN).blocks[b].rows.length, "lesson"))))),
         h("p", { className: "ll-help" }, "Pacing: pick the path for this class or group. Standard has every lesson; Priority and Essential are shorter paths for students who need more time. All three finish the domain together.")),
-      shut ? null : !asA ? h("p", { className: "ll-help" }, "Loading the lessons…") : N ? h(React.Fragment, null, timeline, glancePop()) : h("p", { className: "ll-help" }, "No lessons in this domain on this pacing."),
+      shut ? null : !asA ? h("p", { className: "ll-help" }, "Loading the lessons…") : N ? h(React.Fragment, null, timeline, glancePop(), supPop()) : h("p", { className: "ll-help" }, "No lessons in this domain on this pacing."),
       !shut && !enrich && asA && !ex && (u.part === 2 || exIn) ? h("p", { className: "ll-help", "data-block-note": b }, u.part === 2 ? "This block finishes " + ((DOMAINS[u.dom] || {}).name || "the domain") + ". Its CCSS assessment comes at the end of " + (exIn ? maBlockName(exIn) : "the domain") + "; the unit post-assessment checks these lessons." :
         "No CCSS assessment at the end of this block. " + ((DOMAINS[u.dom] || {}).name || "The domain") + " finishes in " + maBlockName(exIn) + " (" + exIn.u.a + " to " + exIn.u.z + "); its CCSS assessment comes at the end of that block. The unit post-assessments check these lessons.") :
       !shut && !enrich && asA ? h("div", { className: "as-stopline", "data-block-stop": b, dangerouslySetInnerHTML: { __html: "■ STOP: " + (nextB ? "before " + maBlockName(nextB) + ", give" : "at the end of this domain, give") + " the CCSS assessment for this domain." +
