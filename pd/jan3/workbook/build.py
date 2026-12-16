@@ -179,9 +179,9 @@ page(head('Part 3 · Assessments', 'Five kinds of assessment',
      guess('How long is a weekly quiz?', [('A', '2 questions'), ('B', 'about 5 questions'), ('C', '20 questions')]) +
      '<div style="display:grid;grid-template-columns:44mm 1fr;gap:12px;align-items:start">'
      '<div><img src="../img/wb-as-strand.png" style="width:100%;border:1px solid var(--line2);border-radius:5px;display:block" alt="">'
-     '<p class="cap" style="font-size:11.5px;color:var(--ink)"><b>5 The strand assessment</b> (you hold Form A). The site calls it the <b>Placement check</b>.</p></div>'
+     '<p class="cap" style="font-size:11.5px;color:var(--ink)"><b>5 The strand assessment</b> (you hold Form A). The site calls it the <b>Strand placement test</b>.</p></div>'
      '<div><div class="lab" style="margin-top:0">The strand assessment</div><ul>'
-     '<li>Once for each strand, at the start. Form A or Form B.</li><li>PK4 to Grade 5 on one paper: 3 questions for each grade.</li>'
+     '<li>Day 1 of each domain. Optional again after the domain exam. Form A or Form B.</li><li>PK4 to Grade 5 on one paper: 3 questions for each grade.</li>'
      '<li>The result shows the grade where each student starts.</li><li>Every student in a grade takes it at the same time.</li></ul>'
      '<div class="lab">Where to find them</div>' +
      shot('wb-g1w15.png', (0, 0, 100, 61), [(4, 13.0, 12.5), (5, 13.0, 44.8), (1, 55.5, 44.8)]) +
@@ -341,7 +341,7 @@ gpage('guide-pathways', 'Pathways', 'Two pathways. Every student is on one of th
       '<div class="gsec"><h3>' + m('B') + 'Intervention pathway</h3><ul>'
       '<li><b>8 strands:</b> Counting and Place Value, Addition and Subtraction, Multiplication and Division, Fractions, Decimals and Percentages, Measurement, Geometry, Statistics and Data, Operations and Algebra.</li>'
       '<li>Each strand is a <b>ladder</b>: one rung for each grade, PK4 to Grade 5.</li>'
-      '<li><b>Start:</b> the strand assessment (Placement check, Form A or B) shows the grade where each student starts.</li>'
+      '<li><b>Start:</b> the strand assessment (Strand placement test, Form A or B) shows the grade where each student starts.</li>'
       '<li><b>Each rung:</b> step check Before on the first day, a weekly quiz on review days, After on the last day.</li>'
       '<li><b>End:</b> the group ends when that topic ends in the grade calendar.</li></ul>'
       '<p><b>Where:</b> Intervention pathway at the top of any page. Pick a strand to see its ladder.</p></div>'
@@ -355,12 +355,12 @@ gpage('guide-pathways', 'Pathways', 'Two pathways. Every student is on one of th
 
 gpage('guide-assessments', 'Assessments', 'What to give, when, and where to find it. Every assessment has Print and Key on the site.',
       '<table><tr><th>Assessment</th><th>When</th><th>What it tells you</th></tr>'
-      '<tr><td><b>Strand assessment</b><br><span class="cap">site name: Placement check, Form A / B</span></td><td>Once for each strand, at the start. Every student in a grade at the same time.</td><td>The grade where each student starts. PK4 to Grade 5 on one paper, 3 questions for each grade. Read any question aloud.</td></tr>'
+      '<tr><td><b>Strand assessment</b><br><span class="cap">site name: Strand placement test, Form A / B</span></td><td>Day 1 of each domain; optional again after the domain exam. Every student in a grade at the same time.</td><td>The grade where each student starts. PK4 to Grade 5 on one paper, 3 questions for each grade. Read any question aloud.</td></tr>'
       '<tr><td><b>Domain assessment</b><br><span class="cap">CCSS domain pre / post</span></td><td>Day 1 of a domain (pre). End of the domain (post).</td><td>What the class knows before, and what it learned. Domain exams count for the semester report.</td></tr>'
       '<tr><td><b>Unit assessment</b><br><span class="cap">pre and post</span></td><td>Unit\'s first day (day 2 if the domain assessment is day 1). Post on the unit\'s last day.</td><td>Who needs re-teaching. The version matches the pace: Standard, Priority or Essential.</td></tr>'
       '<tr><td><b>Weekly quiz</b></td><td>End of each week.</td><td>About 5 questions. You read every question. Quick check of the week.</td></tr>'
       '<tr><td><b>Rung assessment</b><br><span class="cap">step check, intervention</span></td><td>Before: first day of a rung. After A: last day. After B: only for students who missed After A.</td><td>If an intervention student is ready for the next rung.</td></tr></table>'
-      '<div class="cols"><div class="gsec"><h3>' + m(1) + 'Where to find them</h3><ul><li><b>Today:</b> Assessments this week, with Print, Key and Mark given.</li><li><b>Grade page, Lessons tab:</b> each one sits in its week, in teaching order.</li><li><b>Grade page, Assessments tab:</b> the domain exams.</li><li><b>Intervention pathway:</b> the strand ladder, with the Placement check and step checks.</li></ul></div>'
+      '<div class="cols"><div class="gsec"><h3>' + m(1) + 'Where to find them</h3><ul><li><b>Today:</b> Assessments this week, with Print, Key and Mark given.</li><li><b>Grade page, Lessons tab:</b> each one sits in its week, in teaching order.</li><li><b>Grade page, Assessments tab:</b> the domain exams.</li><li><b>Intervention pathway:</b> the strand ladder, with the Strand placement test and step checks.</li></ul></div>'
       '<div class="gsec"><h3>' + m(2) + 'Giving one</h3><ol><li>Print it (Print). Print the Key for you.</li><li>Read questions aloud when the paper says so.</li><li>Mark it with the Key.</li><li>Press <b>Mark given</b> on Today.</li><li>Use the results to plan groups and re-teaching.</li></ol></div></div>'
       '<div class="thumbs" style="grid-template-columns:repeat(5,1fr)">' +
       ''.join(f'<figure><img src="../img/{f}" alt=""><figcaption><b>{t}</b></figcaption></figure>' for f, t in
