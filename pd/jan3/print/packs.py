@@ -18,8 +18,13 @@ for g, slug in GRADES:
     shutil.copy(os.path.join(ROOT, 'lessons', slug, 'sheet.pdf'), sheet)
     shutil.copy(os.path.join(TW, slug + '.pdf'), tw)
     w = PdfWriter(); counts = []
+    # Tim 16 Dec: not all the teacher wording, only the I Do + We Do pages the PD uses (pages 6-7: I Do 1-2, We Do 1-2)
+    TWPAGES = (5, 7)
     for f in [WB, sheet, tw, STRAND]:
         if len(w.pages) % 2: w.add_blank_page(595.28, 841.89)
-        n0 = len(w.pages); w.append(PdfReader(f)); counts.append((os.path.basename(f), n0 + 1, len(w.pages) - n0))
+        n0 = len(w.pages)
+        if f == tw: w.append(PdfReader(f), pages=TWPAGES)
+        else: w.append(PdfReader(f))
+        counts.append((os.path.basename(f), n0 + 1, len(w.pages) - n0))
     out = os.path.join(R, 'pack.pdf' if g == 'all' else f'pack-grade-{g}.pdf'); w.write(out)
     print(os.path.basename(out), len(w.pages), 'pages;', ' '.join(f'{n}@p{s}({c})' for n, s, c in counts))

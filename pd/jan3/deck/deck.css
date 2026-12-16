@@ -252,3 +252,18 @@ b { font-weight: 700; }
 .choice .ch.on { border-color: var(--blue); background: var(--tint); }
 .choice .ch.on .lab { color: var(--blue); }
 .choice .ch.on b { font-style: italic; color: var(--blue); }
+.gopts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.gopt { background: #fff; border: 2px solid var(--line); border-radius: 16px; padding: 20px 22px; }
+.gopt.pref { border: 3px solid var(--green); background: #F3F8F1; }
+.gopt .lab { font: 600 17px/1 "JetBrains Mono", monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--ink3); }
+.gopt.pref .lab { color: var(--green); }
+.gopt b.t { display: block; font: 400 36px/1.1 Fraunces, serif; margin: 10px 0 10px; }
+.gopt ul { margin: 0; padding-left: 22px; font-size: 22px; line-height: 1.35; color: var(--ink2); }
+.gopt li { margin-bottom: 6px; }
+.rot { display: flex; gap: 10px; margin: 8px 0 10px; }
+.rot span { flex: 1; text-align: center; border-radius: 10px; padding: 8px 4px; font: 700 19px/1.15 Archivo, sans-serif; color: #fff; }
+
+.gopt4 .pcard { padding: 16px 16px; gap: 10px; }
+.gopt4 .pcard b { font-size: 26px; }
+.gopt4 .pcard p { font-size: 21px; }
+.gopt4 .circ { width: 44px; height: 44px; font-size: 22px; }

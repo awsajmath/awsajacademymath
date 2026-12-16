@@ -2,7 +2,7 @@
 // PNG=1 also writes every page to png/NN.png for the visual check. Run: node render.js (after python3 build.py).
 const { chromium } = require('playwright'); const path = require('path'), fs = require('fs');
 const HERE = __dirname, F = 'file://' + path.join(HERE, 'workbook.html');
-const GUIDES = ['guide-pathways', 'guide-assessments', 'guide-lesson', 'guide-player', 'guide-tools', 'guide-groups', 'guide-teach', 'guide-start'];
+const GUIDES = ['guide-pathways', 'guide-assessments', 'guide-lesson', 'guide-player', 'guide-tools', 'guide-groups', 'guide-run', 'guide-teach', 'guide-start'];
 (async () => {
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 900, height: 1200 } });
   const go = async u => {

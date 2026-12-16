@@ -98,14 +98,14 @@ page(head('Today', 'Two sessions, nine parts', 'Session 1 is the big picture, wi
 <li><span class="m" style="background:var(--ink);border-radius:5px">G</span><span><b>Guess first or True or false</b> opens each part. Vote, then we check on the site.</span></li>
 <li>{m(1)}<span><b>Find it race</b> tasks have a blue number and lines to write on. Do them with your partner. They match the races on the screen.</span></li>
 </ul>
-{tip('The answers are on page 22. Try first, then check.')}
+{tip('The answers are on page 23. Try first, then check.')}
 </div>
 <div><div class="lab">Work with your partner</div>
 <p>Sit with your own instructional assistant (IA) at your grade table. One laptop for the two of you is fine.</p>
-<p>The guide sheets (pages 14 to 21) are for later. Keep them by your desk.</p>
+<p>The guide sheets (pages 14 to 22) are for later. Keep them by your desk.</p>
 <p>The last page is your exit ticket. Tear it off and hand it in at the door.</p>
 <div class="lab">In your pack</div>
-<p>This workbook · one shared lesson, Grade 3 Week 15: Understand the denominators of unit fractions (student sheet and teacher wording; the header says Grade 2 because Grades 2 and 3 share it) · the Measurement strand assessment, Form A.</p>
+<p>This workbook · one shared lesson, Grade 3 Week 15: Understand the denominators of unit fractions (student sheet, plus the teacher wording for the I Do and We Do; the header says Grade 2 because Grades 2 and 3 share it) · the Measurement strand assessment, Form A.</p>
 </div></div>''', 'agenda')
 
 # ------------------------------------------------------------------------------------------------ part 1
@@ -439,6 +439,25 @@ gpage('guide-groups', 'Groups + Progress', 'Set up your class once. Groups follo
       '<ul><li>Opens from <b>My Teaching</b>. Works in your browser only.</li><li>One card for each group: its pathway, pace, and domain or strand.</li>'
       '<li>This week: <b>Teach</b> and <b>Mark taught</b> for each lesson.</li><li>Lessons to the end of the domain, and the calendar.</li>'
       '<li>Assessment days that do not move. A strand ends when that topic ends in the calendar.</li></ul></div></div>')
+
+gpage('guide-run', 'Running groups', 'Whole class first. When you do need groups, the Short lesson sets them up for you.',
+      '<div class="gsec" style="border-color:#2E7D32;background:#F3F8F1"><h3>' + m(1) + 'Whole class (preferred)</h3><p>The full lesson, everyone together. More teaching time for every student. '
+      'The IA sits with students who need it and uses Concrete tools and the Support tab. Start a group only when students are low <b>and</b> cannot access the curriculum at that pathway level.</p></div>'
+      '<div class="cols" style="margin-top:0"><div class="gsec"><h3>' + m(2) + 'Two groups, about 20 minutes each</h3><ul>'
+      '<li>One after the other (one adult), or side by side and swap.</li><li><b>Teacher:</b> Teach at the board (Learn, I Do, We Do, You Do 1, Exit).</li>'
+      '<li><b>IA:</b> Review at a table, from the folded pages.</li><li>Option D (Teach + Practice): best one after the other, so no group practices before it is taught.</li></ul></div>'
+      '<div class="gsec"><h3>' + m(3) + 'Three groups, 15 minutes each</h3><table><tr><th>Group</th><th>Who</th><th>What</th></tr>'
+      '<tr><td><b style="color:#D9731A">Review</b></td><td>IA</td><td>Folded pages at a table: warm-up, yesterday\'s practice.</td></tr>'
+      '<tr><td><b style="color:#1F5FA8">Teach</b></td><td>Teacher</td><td>9 slides at the board.</td></tr>'
+      '<tr><td><b style="color:#2E7D32">Practice</b></td><td>On their own</td><td>The practice sheet. Nothing new: Get it, Answer, Check.</td></tr></table>'
+      '<p style="margin-top:4px">The <b>Stations timer</b> runs the rounds: 3 groups, 15 minutes, Repeat on.</p></div></div>'
+      '<div class="cols" style="margin-top:0"><div class="gsec"><h3>' + m(4) + 'Set it up</h3><ol>'
+      '<li>In the lesson: <b>Lesson</b> menu, then <b>Short lesson</b>.</li><li>Pick 2 or 3 groups.</li><li>Pick what Review does (right).</li>'
+      '<li><b>Print</b>: one student packet, one adult set with the folded pages.</li><li>Start the Stations timer.</li></ol></div>'
+      '<div class="gsec"><h3>' + m(5) + 'What Review does</h3><ul>'
+      '<li><b>A Review + Teach</b> (default): warm-up, then yesterday\'s practice.</li><li><b>B Get ready + Teach:</b> warm-up, Check slides, problems from 2 grades below.</li>'
+      '<li><b>C Mixed:</b> a bit of both.</li><li><b>D Teach + Practice:</b> teach first, then practice today\'s lesson.</li><li><b>My setup:</b> tick each part yourself and save it.</li></ul></div></div>' +
+      tip('What you do not reach goes home as homework and comes back in tomorrow\'s Review. Only what was taught goes home.'))
 
 gpage('guide-teach', 'How to teach', 'Each part of the lesson: what the teacher does, what the IA does, and what to use in the Guide.',
       '<table><tr><th>Part</th><th>Teacher</th><th>Instructional assistant</th><th>In the Guide</th></tr>'
