@@ -80,7 +80,7 @@
      "codes": [
       "K.MD.A.2"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -172,13 +172,19 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 9,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
       "where": "DOMAIN.K.MD Domain pre 1",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of K_Sort_objects as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.MD Domain pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Heavier_and_lighter as the lesson has it"
      },
      {
       "level": "WARN",
@@ -200,6 +206,12 @@
      },
      {
       "level": "WARN",
+      "where": "DOMAIN.K.MD Domain post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Heavier_and_lighter as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "DOMAIN.K.MD Domain post 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of K_Full_and_empty as the lesson has it"
@@ -215,12 +227,6 @@
       "where": "DOMAIN.K.MD Domain",
       "rule": "sampled",
       "msg": "\"Compare lengths and heights\" (K_Compare_lengths_and_heights, W14) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.K.MD Domain",
-      "rule": "sampled",
-      "msg": "\"Heavier and lighter\" (K_Heavier_and_lighter, W14) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -347,45 +353,40 @@
        "id": "DOMAIN_K_MD-domain-pre-3",
        "n": 3,
        "ccss": [
-        "K.MD.B.3",
-        "K.CC.B.5"
+        "K.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.B.3 · K.CC.B.5",
-       "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
+       "ccss_label": "K.MD.A.2",
+       "prompt": "The bucket side went down. Circle the word.",
+       "form_prompt": "The bucket side went down. Circle the word.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "frogs 3, cats 2, total 5",
+       "answer": "heavier",
        "accept": [
-        "frogs 3, cats 2, total 5"
+        "heavier"
        ],
-       "paper_answer": "frogs 3, cats 2, total 5",
-       "answer_full": "frogs 3, cats 2, total 5",
+       "paper_answer": "heavier",
+       "answer_full": "heavier",
        "points": 1,
-       "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The bucket side went down. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The bucket side went down. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "The bucket is heavier lighter than the ball.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-pre-3.png",
        "source_lesson": {
-        "id": "K_Sort_count_find_total",
-        "title": "Sort into categories, count each group and find the total",
-        "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+        "id": "K_Heavier_and_lighter",
+        "title": "Heavier and lighter",
+        "url": "/lessons/k-heavier-and-lighter/",
         "week": "W14",
-        "problem": "Exit ticket 2",
-        "helper": "HT",
-        "slug": "k-sort-into-categories-count-each-group-and-find-the-total"
+        "problem": "Exit ticket 1",
+        "helper": "balance",
+        "slug": "k-heavier-and-lighter"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "5": "3",
-        "8": "5"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -774,45 +775,40 @@
        "id": "DOMAIN_K_MD-domain-post-3",
        "n": 3,
        "ccss": [
-        "K.MD.B.3",
-        "K.CC.B.5"
+        "K.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "K.MD.B.3 · K.CC.B.5",
-       "prompt": "Count each group. Find the total.",
-       "form_prompt": "Count each group. Find the total.",
-       "form": "as on paper",
-       "kind": "text",
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle all the words for the melon.",
+       "form_prompt": "Circle all the words for the melon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "frogs 4, cats 2, total 6",
+       "answer": "1",
        "accept": [
-        "frogs 4, cats 2, total 6"
+        "1"
        ],
-       "paper_answer": "frogs 4, cats 2, total 6",
-       "answer_full": "frogs 4, cats 2, total 6",
+       "paper_answer": "heavy, large",
+       "answer_full": "heavy, large",
        "points": 1,
-       "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle all the words for the melon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle all the words for the melon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "heavy light large small",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-post-3.png",
        "source_lesson": {
-        "id": "K_Sort_count_find_total",
-        "title": "Sort into categories, count each group and find the total",
-        "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+        "id": "K_Heavier_and_lighter",
+        "title": "Heavier and lighter",
+        "url": "/lessons/k-heavier-and-lighter/",
         "week": "W14",
         "problem": "Exit ticket 2",
-        "helper": "HT",
-        "slug": "k-sort-into-categories-count-each-group-and-find-the-total"
+        "helper": "one",
+        "slug": "k-heavier-and-lighter"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "5": "4",
-        "8": "6"
-       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -1105,13 +1101,11 @@
  "pre_week": "W13",
  "post_week": "W17",
  "standards_taught": [
-  "K.CC.B.5",
   "K.MD.A.1",
   "K.MD.A.2",
   "K.MD.B.3"
  ],
  "standards_covered": [
-  "K.CC.B.5",
   "K.MD.A.1",
   "K.MD.A.2",
   "K.MD.B.3"

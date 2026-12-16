@@ -176,7 +176,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       if (chip) { chip.hidden = !c; chip.lastChild.textContent = c ? c.name : ''; chip.dataset.gbClass = c ? c.id : ''; }
       sgApply(m);
       m.querySelectorAll('.gb-c[data-al]:not(.gb-qz)').forEach(b => { const on = taught(b.dataset.lk); b.classList.toggle('done', on); b.setAttribute('aria-label', b.dataset.al + (on ? ', taught' : '')); });
-      // an assessment end (Placement check, Before, After A, After B): a green check badge when given; a quiz cell: filled when given
+      // an assessment end (Strand placement test, Before, After A, After B): a green check badge when given; a quiz cell: filled when given
       const isG = b => String(b.dataset.giveKeys || giveKey(m.dataset.pwGlance, b.dataset.glanceAssess)).split(' ').every(given);
       m.querySelectorAll('.gb-as[data-glance-assess]').forEach(b => { const on = isG(b);
         if (!b.dataset.al) b.dataset.al = b.getAttribute('aria-label') || '';
@@ -355,8 +355,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     const sf = A && A.pick ? A.pick(A.strandTest(T, s.id)) : {};
     const sHtml = sf.A || sf.B ? A.btn('Form A', sf.A, 'as-v') + A.btn('Form B', sf.B, 'as-v') + A.keys([['Form A key', sf.AKey], ['Form B key', sf.BKey]]) : '';
     const before = `<section class="ll-wk pwl-wk pwl-strand" data-before="${esc(s.id)}"><div class="rail"><b class="mono pwl-mk">Start</b><small>Once per strand</small></div><div class="ll-items">` +
-      `<div class="ll-ub pwl-before pwl-strand" data-strand-test="${esc(s.id)}"><div class="k">Placement check · ${esc(s.name)}</div>` +
-      `<div class="as-strip">${stepBox(1, 'strand', 'Once per strand, at the start', 'Placement check: ' + s.name, sHtml)}</div>` +
+      `<div class="ll-ub pwl-before pwl-strand" data-strand-test="${esc(s.id)}"><div class="k">Strand placement test · ${esc(s.name)}</div>` +
+      `<div class="as-strip">${stepBox(1, 'strand', 'Once per strand, at the start', 'Strand placement test: ' + s.name, sHtml)}</div>` +
       `<p class="n">Give it once, before the first lesson of this strand: Form A or Form B. The result tells you the grade where each student starts.</p></div>${sgFold('sg-lad')}</div></section>`;
     // one card per grade: First day (rung pre-assessment), the lessons, Last day · STOP (rung post-assessment)
     const nR = s.rungs.length;
@@ -415,7 +415,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       return `<button type="button" class="pwg-sq gb-c gb-qz" data-glance-pop data-glance-assess="quiz:${r.grade}:${q.week}" data-qal="${esc(al)}" aria-haspopup="dialog" aria-expanded="false" aria-label="${esc(al)}"><i class="gb-qb" aria-hidden="true">Q</i></button>`; };
     const glance = crit => { const cols = (m => (m <= 24 ? m : 20))(Math.max(1, ...s.rungs.map(r => lessonsOf(r, crit).length + quizzesOf(r).length)));
       return `<div class="pwg pwg-${crit ? 'crit' : 'full'}" data-glance-view="${crit ? 'crit' : 'full'}" style="--gb-n:${cols}">` +
-      `<div class="pwg-row pwg-start"><span class="pwg-lab">Start</span><div class="gb-srow">${am('strand', 'Placement check<small>Form A or Form B</small>', 'Placement check: ' + s.name + ', once per strand', 'strand')}<small>once per strand, at the start: it shows where each student starts</small></div></div>` + sgFold('') +
+      `<div class="pwg-row pwg-start"><span class="pwg-lab">Start</span><div class="gb-srow">${am('strand', 'Strand placement test<small>Form A or Form B</small>', 'Strand placement test: ' + s.name + ', once per strand', 'strand')}<small>once per strand, at the start: it shows where each student starts</small></div></div>` + sgFold('') +
       s.rungs.map(r => { const L = lessonsOf(r, crit), gn = GSHORT(r.grade), gal = (GNAME[r.grade] || r.grade) + ' rung: ' + plural(L.length, 'lesson') + ' and its assessments';
         return `<div class="pwg-row" data-glance-row="${r.grade}">` +
           `<button type="button" class="pwg-rung" data-glance-pop data-glance-rung="${r.grade}" aria-haspopup="dialog" aria-expanded="false" data-al="${esc(gal)}" aria-label="${esc(gal)}"><b>${esc(gn)}</b><small data-gb-count>${L.length ? '0 of ' + L.length + ' taught' : 'no lessons'}</small><small data-gb-given></small></button>` +
@@ -435,7 +435,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
       glance(true) + glance(false) +
       `<div class="ll-key gb-key"><span><i class="gb-sw t"></i><b>Taught</b></span><span><i class="gb-sw n"></i><b>Not taught yet</b></span>` +
       `<span class="pwl-nf"><i class="gb-dot"></i><b>Critical</b> (power standard)</span>` + (anyNb ? `<span><i class="gb-sw nb"></i><b>Not built yet</b></span>` : '') +
-      `<span><i class="gb-sw sa"></i><b>Placement check</b> start of the strand</span><span><i class="gb-sw pr"></i><b>Before</b> step check, first day</span><span><i class="gb-sw po"></i><b>After A</b> step check, last day</span>` +
+      `<span><i class="gb-sw sa"></i><b>Strand placement test</b> start of the strand</span><span><i class="gb-sw pr"></i><b>Before</b> step check, first day</span><span><i class="gb-sw po"></i><b>After A</b> step check, last day</span>` +
       `<span><i class="gb-sw pb"></i><b>After B</b> only for students who missed After A</span><span><i class="gb-sw qz"><i class="gb-qb">Q</i></i><i class="gb-sw qz done"><i class="gb-qb">Q</i></i><b>Weekly quiz</b> on each review day: filled when given</span>` +
       `<span><i class="gb-sw ok"></i><b>Given</b> for this instructional group</span></div></section>`;
     // the pop-ups (wire() opens them): {kind: 'lesson'|'rung'|'assess', ...} -> {html, cls, label}
@@ -449,7 +449,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         (which === 'postb' ? '<p class="gl-note">Only for students who missed After A. They practice the missed key skills first.</p>' : '') +
         `<p class="gl-ccss" data-ccss-of="${esc(c[w[2]] || '')}"></p><div class="as-btns">${paperBtns(w[0], c[w[2]], c[w[3]])}${c[w[2]] ? form({ type: 'rung', strand: s.name, grade: r.grade }) : ''}</div>` +
         (give ? `<div class="gb-mark" data-give-box="${esc(which + ':' + c.slug + ':' + r.grade)}"${C.length > 1 ? ` data-give-label="Part ${k + 1}: ${esc(c.name)}"` : ''}></div>` : '') + '</div>').join(''); };
-    const strandAs = () => stepBox(1, 'strand', 'Once per strand, at the start', 'Placement check: ' + s.name, sHtml + print('Print Form A', sf.A) + print('Print Form B', sf.B) +
+    const strandAs = () => stepBox(1, 'strand', 'Once per strand, at the start', 'Strand placement test: ' + s.name, sHtml + print('Print Form A', sf.A) + print('Print Form B', sf.B) +
       (sf.A || sf.B ? form({ type: 'strand', strand: s.name, which: 'A' }, 'Google Form A') + form({ type: 'strand', strand: s.name, which: 'B' }, 'Google Form B') : ''));
     const head = (kicker, title) => `<div class="pwl-ph"><div><small>${esc(kicker)}</small><b>${esc(title)}</b></div><button type="button" class="pwl-x" data-pop-close aria-label="Close">×</button></div>`;
     ctx.glancePop = q => {
@@ -474,8 +474,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
             `<button type="button" class="gl-go" data-glance-go="rung-open" data-grade="${r.grade}">Show these lessons in the ladder below</button></div>` };
       }
       if (q.kind === 'assess') {
-        if (q.which === 'strand') return { cls: 'pwl gl-k-strand pwl-strand', label: 'Placement check',
-          html: head('Once per strand · ' + s.name, 'Placement check') + `<div class="pwl-pb"><div class="as-strip">${strandAs()}</div><div class="gb-mark" data-give-box="${esc(giveKey(s.id, 'strand'))}"></div><p class="gl-note">Give it once, at the start of the strand: Form A or Form B. It shows the grade where each student starts.</p></div>` };
+        if (q.which === 'strand') return { cls: 'pwl gl-k-strand pwl-strand', label: 'Strand placement test',
+          html: head('Once per strand · ' + s.name, 'Strand placement test') + `<div class="pwl-pb"><div class="as-strip">${strandAs()}</div><div class="gb-mark" data-give-box="${esc(giveKey(s.id, 'strand'))}"></div><p class="gl-note">Give it once, at the start of the strand: Form A or Form B. It shows the grade where each student starts.</p></div>` };
         if (r && q.which === 'quiz') { const Q = quizzesOf(r).find(x => String(x.week) === String(q.n));
           return { cls: 'pwl gl-k-quiz pwl-g' + r.grade, label: 'Weekly quiz, week ' + q.n,
             html: head((GNAME[r.grade] || r.grade) + ' · Review day · week ' + q.n, 'Weekly quiz · Week ' + q.n) + `<div class="pwl-pb"><div class="as-strip"><div class="as-step as-quiz"><div class="as-when"><i class="gb-qb" aria-hidden="true">Q</i> Review day</div>` +
@@ -594,7 +594,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const assess = new Promise(res => { const sc = document.createElement('script'); sc.src = ROOT + 'lessons/tests/assess.js'; sc.onload = () => res(window.AwsajAssess.load(ROOT)); sc.onerror = () => res({ T: {}, IU: {} }); document.head.appendChild(sc); });
   Promise.all([fetch(up + 'pathways.json').then(r => r.json()), fetch(ROOT + 'lessons/index.json').then(r => (r.ok ? r.json() : { lessons: [] })).catch(() => ({ lessons: [] })), assess]).then(([pw, ix, AT]) => {
     const by = {}; (ix.lessons || []).forEach(l => { by[l.id] = l; });
-    const banner = `<p class="pw-banner">${ic('info')}<span><b>Give the placement check once per strand${slug ? '' : ' (on each strand page)'}.</b> The result tells you where to start each student.${slug ? ' <a href="#pw-when">When to give each assessment</a>' : ''}</span></p>`;
+    const banner = `<p class="pw-banner">${ic('info')}<span><b>Give the strand placement test once per strand${slug ? '' : ' (on each strand page)'}.</b> The result tells you where to start each student.${slug ? ' <a href="#pw-when">When to give each assessment</a>' : ''}</span></p>`;
     const s = slug && pw.strands.find(x => x.id === slug);
     if (!s) {
       document.title = 'Intervention pathway';

@@ -321,7 +321,7 @@
   var KEY = "awsaj_class", PACE_KEY = "awsajAssess:pace";
   var PACES = ["Standard", "Priority", "Essential"];
   var PACE_HELP = { Standard: "every lesson", Priority: "a shorter path", Essential: "the shortest path" };
-  var ASSESS = [["strand", "Placement checks", "Once per strand, Form A or Form B"], ["unit", "Unit assessments", "Pre-assessment on the first day, post-assessment on the last day"],
+  var ASSESS = [["strand", "Strand placement tests", "Once per strand, Form A or Form B"], ["unit", "Unit assessments", "Pre-assessment on the first day, post-assessment on the last day"],
     ["intervention", "Step checks", "On the pathway: Before, After A and After B (only for students who missed After A)"], ["quiz", "Weekly quizzes", "One a week, for the pacing you teach (on the pathway: each review day)"],
     ["ccss", "CCSS domain assessments", "Pre on the first day of a domain, post at its end"]];
   var GRADE_IDS = ["PK", "K", "G1", "G2", "G3", "G4", "G5"];
@@ -1004,7 +1004,7 @@
         if (s0b.wk === s0.wk && s0b.day === s0.day && day2) s0b = { wk: s0.wk, day: Math.min(weekInfo(s0.wk).days - 1, s0.day + 1) };
         if (inc.strand && u.strand_slug && !seenS[u.strand_slug]) {
           seenS[u.strand_slug] = 1; var sf = A.pick(A.strandTest(T, u.strand_slug));
-          add({ wk: s0.wk, day: s0.day, path: "grade", kind: "placement", type: "Placement check · once per strand · Form A or Form B", name: u.strand || u.strand_slug, order: 1, key: "strand:" + u.strand_slug,
+          add({ wk: s0.wk, day: s0.day, path: "grade", kind: "placement", type: "Strand placement test · once per strand · Form A or Form B", name: u.strand || u.strand_slug, order: 1, key: "strand:" + u.strand_slug,
             links: [{ label: "Form A", href: sf.A }, { label: "Form B", href: sf.B }, { label: "Key A", href: sf.AKey }, { label: "Key B", href: sf.BKey }] });
         }
         if (inc.unit) {
@@ -1025,7 +1025,7 @@
       var wks = weeks(), i0 = Math.max(0, wks.indexOf(c.iv.start || curWeek())), nW = Math.max(1, Math.ceil(nSteps / RUNG_PER_WEEK)), gn = gradeOf(R.grade).name;
       var wEnd = wks[Math.min(wks.length - 1, i0 + nW - 1)], wB = wks[Math.min(wks.length - 1, i0 + nW)];
       if (inc.strand) { var sf2 = A.pick(A.strandTest(T, S.id));
-        add({ wk: wks[i0], day: 0, path: "intervention", kind: "placement", type: "Placement check · once per strand · Form A or Form B", name: S.name + " (where each student starts)", order: 0, key: "strand:" + S.id,
+        add({ wk: wks[i0], day: 0, path: "intervention", kind: "placement", type: "Strand placement test · once per strand · Form A or Form B", name: S.name + " (where each student starts)", order: 0, key: "strand:" + S.id,
           links: [{ label: "Form A", href: sf2.A }, { label: "Form B", href: sf2.B }, { label: "Key A", href: sf2.AKey }, { label: "Key B", href: sf2.BKey }] }); }
       if (inc.intervention) {
         var parts = A.stepChecks ? A.stepChecks(T, S.id, R.grade) : [];

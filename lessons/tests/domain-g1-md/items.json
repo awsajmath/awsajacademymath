@@ -66,7 +66,7 @@
       "1.MD.A.1",
       "2.MD.A.4"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -203,7 +203,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 19,
+    "warn": 16,
     "findings": [
      {
       "level": "WARN",
@@ -221,29 +221,17 @@
       "level": "WARN",
       "where": "DOMAIN.G1.MD Domain pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Compare_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Order_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.MD Domain pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of G1_Compare_lengths_and_heights as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.MD Domain pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Order_lengths_and_heights as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.MD Domain pre 6",
-      "rule": "numbers",
       "msg": "no number to change: You Do 1 of G1_Order_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G1.MD Domain pre 8",
+      "where": "DOMAIN.G1.MD Domain pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Oclock_and_half_past as the lesson has it"
      },
@@ -263,31 +251,25 @@
       "level": "WARN",
       "where": "DOMAIN.G1.MD Domain post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Compare_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Order_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.MD Domain post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of G1_Compare_lengths_and_heights as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.MD Domain post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Order_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: You Do 3 of G1_Order_lengths_and_heights as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.MD Domain post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G1_Order_lengths_and_heights as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Oclock_and_half_past as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G1.MD Domain post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Oclock_and_half_past as the lesson has it"
+      "where": "DOMAIN.G1.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Compare lengths and heights\" (G1_Compare_lengths_and_heights, W15) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
@@ -326,8 +308,8 @@
      "name": "Pre-assessment",
      "paper": "domain-g1-md/domain-pre.pdf",
      "key": "domain-g1-md/domain-pre-key.pdf",
-     "pages": 4,
-     "minutes": 17,
+     "pages": 3,
+     "minutes": 14,
      "items": [
       {
        "id": "DOMAIN_G1_MD-domain-pre-1",
@@ -436,106 +418,6 @@
        "id": "DOMAIN_G1_MD-domain-pre-3",
        "n": 3,
        "ccss": [
-        "1.NBT.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.B.3",
-       "prompt": "Circle the word.",
-       "form_prompt": "Circle the word. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "shorter",
-       "answer_full": "shorter",
-       "points": 1,
-       "help": "Say: \"Circle the word.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the word.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "A is longer shorter than B.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-3.png",
-       "source_lesson": {
-        "id": "G1_Compare_lengths_and_heights",
-        "title": "Compare lengths and heights",
-        "url": "/lessons/g1-compare-lengths-and-heights/",
-        "week": "W15",
-        "problem": "You Do 1",
-        "helper": "strips",
-        "slug": "g1-compare-lengths-and-heights"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W15-W18"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_MD-domain-pre-4",
-       "n": 4,
-       "ccss": [
-        "1.NBT.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.B.3",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 60 cm ___ 60 cm",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "=",
-       "accept": [
-        "="
-       ],
-       "paper_answer": "=",
-       "answer_full": "=",
-       "points": 1,
-       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"60 cm blank 60 cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"60 cm blank 60 cm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "60 cm ___ 60 cm",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-4.png",
-       "source_lesson": {
-        "id": "G1_Compare_lengths_and_heights",
-        "title": "Compare lengths and heights",
-        "url": "/lessons/g1-compare-lengths-and-heights/",
-        "week": "W15",
-        "problem": "You Do 4",
-        "helper": "heights",
-        "slug": "g1-compare-lengths-and-heights"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W15-W18"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_MD-domain-pre-5",
-       "n": 5,
-       "ccss": [
         "1.MD.A.1"
        ],
        "review": false,
@@ -560,7 +442,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-5.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-3.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -585,8 +467,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_MD-domain-pre-6",
-       "n": 6,
+       "id": "DOMAIN_G1_MD-domain-pre-4",
+       "n": 4,
        "ccss": [
         "1.MD.A.1"
        ],
@@ -612,7 +494,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-6.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-4.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -637,8 +519,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_MD-domain-pre-7",
-       "n": 7,
+       "id": "DOMAIN_G1_MD-domain-pre-5",
+       "n": 5,
        "ccss": [
         "1.MD.B.3"
        ],
@@ -663,7 +545,7 @@
        "answer_line": "It is half past ___ . ___ : ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-7.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-5.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -690,8 +572,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_MD-domain-pre-8",
-       "n": 8,
+       "id": "DOMAIN_G1_MD-domain-pre-6",
+       "n": 6,
        "ccss": [
         "1.MD.B.3"
        ],
@@ -715,7 +597,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-8.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-6.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -740,8 +622,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_MD-domain-pre-9",
-       "n": 9,
+       "id": "DOMAIN_G1_MD-domain-pre-7",
+       "n": 7,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -765,7 +647,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-9.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-7.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -793,8 +675,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_MD-domain-pre-10",
-       "n": 10,
+       "id": "DOMAIN_G1_MD-domain-pre-8",
+       "n": 8,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -818,7 +700,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-10.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-pre-8.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -851,8 +733,8 @@
      "name": "Post-assessment",
      "paper": "domain-g1-md/domain-post.pdf",
      "key": "domain-g1-md/domain-post-key.pdf",
-     "pages": 4,
-     "minutes": 17,
+     "pages": 3,
+     "minutes": 14,
      "items": [
       {
        "id": "DOMAIN_G1_MD-domain-post-1",
@@ -962,106 +844,6 @@
        "id": "DOMAIN_G1_MD-domain-post-3",
        "n": 3,
        "ccss": [
-        "1.NBT.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.B.3",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 14 cm ___ 17 cm",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "<",
-       "accept": [
-        "<"
-       ],
-       "paper_answer": "<",
-       "answer_full": "<",
-       "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"14 cm blank 17 cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"14 cm blank 17 cm\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "14 cm ___ 17 cm",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-3.png",
-       "source_lesson": {
-        "id": "G1_Compare_lengths_and_heights",
-        "title": "Compare lengths and heights",
-        "url": "/lessons/g1-compare-lengths-and-heights/",
-        "week": "W15",
-        "problem": "You Do 2",
-        "helper": "Constant",
-        "slug": "g1-compare-lengths-and-heights"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W15-W18"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_MD-domain-post-4",
-       "n": 4,
-       "ccss": [
-        "1.NBT.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.B.3",
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 52 m ___ 25 m",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": ">",
-       "accept": [
-        ">"
-       ],
-       "paper_answer": ">",
-       "answer_full": ">",
-       "points": 1,
-       "help": "Say: \"Write <, > or =.\" Read the answer line: \"52 m blank 25 m\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"52 m blank 25 m\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "52 m ___ 25 m",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-4.png",
-       "source_lesson": {
-        "id": "G1_Compare_lengths_and_heights",
-        "title": "Compare lengths and heights",
-        "url": "/lessons/g1-compare-lengths-and-heights/",
-        "week": "W15",
-        "problem": "You Do 5",
-        "helper": "Constant",
-        "slug": "g1-compare-lengths-and-heights"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W15-W18"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_MD-domain-post-5",
-       "n": 5,
-       "ccss": [
         "1.MD.A.1"
        ],
        "review": false,
@@ -1089,7 +871,7 @@
        "answer_line": "A B C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-5.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-3.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -1114,8 +896,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_MD-domain-post-6",
-       "n": 6,
+       "id": "DOMAIN_G1_MD-domain-post-4",
+       "n": 4,
        "ccss": [
         "1.MD.A.1"
        ],
@@ -1141,7 +923,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-6.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-4.png",
        "source_lesson": {
         "id": "G1_Order_lengths_and_heights",
         "title": "Order lengths and heights",
@@ -1166,8 +948,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_MD-domain-post-7",
-       "n": 7,
+       "id": "DOMAIN_G1_MD-domain-post-5",
+       "n": 5,
        "ccss": [
         "1.MD.B.3"
        ],
@@ -1192,7 +974,7 @@
        "answer_line": "It is half past ___ . ___ : ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-7.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-5.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -1219,8 +1001,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_MD-domain-post-8",
-       "n": 8,
+       "id": "DOMAIN_G1_MD-domain-post-6",
+       "n": 6,
        "ccss": [
         "1.MD.B.3"
        ],
@@ -1244,7 +1026,7 @@
        "answer_line": "It is half past ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-8.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-6.png",
        "source_lesson": {
         "id": "G1_Oclock_and_half_past",
         "title": "O'clock and half past",
@@ -1269,8 +1051,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_MD-domain-post-9",
-       "n": 9,
+       "id": "DOMAIN_G1_MD-domain-post-7",
+       "n": 7,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -1294,7 +1076,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-9.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-7.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
@@ -1322,8 +1104,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_MD-domain-post-10",
-       "n": 10,
+       "id": "DOMAIN_G1_MD-domain-post-8",
+       "n": 8,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -1347,7 +1129,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-10.png",
+       "image": "/lessons/tests/domain-g1-md/img/DOMAIN_G1_MD-domain-post-8.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
@@ -1400,8 +1182,7 @@
   "1.MD.A.1",
   "1.MD.A.2",
   "1.MD.B.3",
-  "1.MD.C.4",
-  "1.NBT.B.3"
+  "1.MD.C.4"
  ],
  "standards_uncovered": {},
  "left_out": {},

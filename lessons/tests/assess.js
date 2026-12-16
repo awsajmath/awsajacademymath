@@ -44,7 +44,7 @@
 
   /* ---------- the rebuilt assessments (Tim, 13 Dec, mockups handoff/mockups/decisions v4 and assess-wiring 1-7)
      Weekly quiz: one PDF per week (weekly-quizzes.json; grade level per grade, pacing and week; pathway per strand, grade
-     and review-day week). Domain exam: pre on day 1 of the domain, post at its end (domain-exams.json). Placement check:
+     and review-day week). Domain exam: pre on day 1 of the domain, post at its end (domain-exams.json). Strand placement test:
      the strand test (Form A or B), once per strand. Step check: a rung's Before (rung-pre), After A (rung-post) and After B
      (rung-postb, only for students who missed After A); Grades 4 and 5 of Fractions also have the Decimals and Percents
      check (strand id decimals-percents). Every href is site-relative. */
@@ -166,7 +166,7 @@
   const WHEN = {
     grade: ['Day 1 of a domain: the CCSS domain assessment (pre). The unit pre-assessment on the unit\'s first day (day 2 when the domain assessment is on day 1), in the version that matches the pacing (Standard, Priority or Essential).',
             'End of each week: the weekly quiz. Last day of the unit: the unit post-assessment, and at the end of the domain the CCSS domain assessment (post).'],
-    intervention: ['Once per strand, at the start: the placement check (Form A or Form B). It shows the grade where each student starts.',
+    intervention: ['Once per strand, at the start: the strand placement test (Form A or Form B). It shows the grade where each student starts.',
                    'Each grade: the step check Before on the first day, a weekly quiz on each review day, After A on the last day, and After B only for students who missed After A.']
   };
 
