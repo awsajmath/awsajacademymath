@@ -313,7 +313,7 @@ page(head('Part 8 · Groups + Progress', 'Your class and <i>your groups</i>',
 
 # ------------------------------------------------------------------------------------------------ part 9
 page(head('Part 9 · Feedback + close', 'Tell us <i>what to fix</i>',
-          'The site gets better every week from your notes. Every pair sends one real note today.') +
+          'This is a pilot: expect errors and problems. Feedback buttons are everywhere, and the curriculum grows with your notes. Every pair sends one real note today.') +
      truefalse(['Feedback needs your name.', 'You can send feedback about one problem.', 'You can only send feedback from the home page.']) +
      '<div style="display:grid;grid-template-columns:92mm 1fr;gap:13px"><div>' + shot('wb-feedback.png', (31, 9, 38, 82), [(1, 32.2, 17.0), (2, 32.2, 22.2), (3, 32.2, 37.6), (4, 32.2, 55.5), (5, 67.6, 84.0)]) + '</div><div>' +
      '<div class="lab" style="margin-top:0">On the screen</div>' +
