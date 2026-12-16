@@ -71,6 +71,15 @@ L = dict(
         dict(wide=True, prompt="Write 6:10 a.m. on the 24-hour clock.", svg=None, work=fr("{B}"), a="06:10"),
     ],
 )
+# Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
+L["youdo"] += [
+    dict(stars=1, extra=True, prompt="Write 7:40 p.m. on the 24-hour clock.", svg=None, work=fr("{B}"), a="19:40"),
+    dict(stars=1, extra=True, prompt="It is morning. Write the time on the 24-hour clock.", svg=hstack(clock(10, 25, r=110), sky("day"), gap=30), work=fr("{B}"), a="10:25"),
+    dict(stars=2, extra=True, prompt="Which is 9:10 p.m.? Circle one.", svg=None, work=mc(["09:10", "19:10", "21:10", "22:10"]), a="c) 21:10"),
+    dict(stars=2, extra=True, prompt="Noor says: “3:45 p.m. is 03:45.” Circle True or False.", svg=None, work=TF, a="False. p.m., so add 12: 15:45."),
+    dict(stars=3, extra=True, prompt="A desert trip starts at 10:30 a.m. It ends 4 hours 15 minutes later. Write the end time on the 24-hour clock.", svg=None,
+         work=True, multistep=True, a="10:30 + 4 hours = 14:30. + 15 minutes = 14:45."),
+]
 L["student_intro"] = "In this lesson we will write times on the 24-hour clock. We use 4 digits and no a.m. or p.m."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, the conversion table for box 2, a number line in 50s for box 3 and grid paper for box 4.")
 
@@ -158,6 +167,17 @@ _NOTES = {
         N("In this problem Sara is wrong.", "a.m. times keep the hour (8:00 a.m. = 08:00); only p.m. times add 12.", ["8:00 a.m. = 08:00.", "Add 12 only for p.m.", "Write the words."],
           "Frame: “We add 12 only for p.m. times.”", "Show 8 a.m. and 8 p.m. on the day line.", "Writing 20:00. Response: “Is 8:00 a.m. in the evening?”",
           tell="“Use an a.m. example.”", reveals="Explains when to add 12. Skip if overloaded.", tools=[DL]),
+        N("In this problem we write a p.m. time.", "7 + 12 = 19: 19:40.", ["p.m.: add 12.", "7 + 12 = 19.", "Write 19:40."], "Frame: “7:40 p.m. is 19:40.”", "Use the day line.",
+          "Writing 07:40. Response: “p.m. adds 12.”", tell="“Check a.m. or p.m. first.”", tools=[DL]),
+        N("In this problem we read a clock in the morning.", "The clock shows 10:25; morning is a.m., so the hour stays 10: 10:25.", ["Read the clock: 10:25.", "Morning: a.m.", "Keep 10: write 10:25."],
+          "Frame: “10:25 a.m. is 10:25.”", "Read the clock first, then use the day line.", "Writing 22:25. Response: “It is morning.”", tell="“Read the clock. Then think a.m. or p.m.”", tools=[DL]),
+        N("In this problem we choose the 24-hour time.", "★★ 9:10 p.m.: 9 + 12 = 21, so 21:10.", ["p.m.: add 12.", "9 + 12 = 21.", "Circle c."], "Frame: “9:10 p.m. is 21:10.”",
+          "Cross out the a.m. looking answer 09:10.", "Circling 19:10. Response: “Count on 12 from 9.”", tell="“Read all 4 answers.”", tools=[DL]),
+        N("In this problem we check Noor.", "★★ 03:45 is in the night; 3:45 p.m. adds 12: 15:45.", ["It is p.m.: add 12.", "3 + 12 = 15.", "Circle False."], "Frame: “3:45 p.m. is 15:45.”",
+          "Point to 03:00 and 15:00 on the day line.", "Circling True. Response: “Is 03:45 in the afternoon?”", tell="“Check a.m. or p.m. first.”", tools=[DL]),
+        N("In this problem we find an end time.", "★★★ 10:30 + 4 hours = 14:30; + 15 minutes = 14:45.", ["10:30 + 4 hours = 14:30.", "+ 15 minutes = 14:45.", "Write 14:45."],
+          "Frame: “First I add the hours. Then I add the minutes.”", "Count the hours on the day line.", "Writing 2:45. Response: “Write it on the 24-hour clock.”",
+          tell="“Add the hours first.”", reveals="Adds time and converts. Skip if overloaded.", tools=[DL]),
     ],
     "exit": [
         N("In this problem we write a p.m. time.", "5 + 12 = 17: 17:50.", ["p.m.: add 12."], "Read the question aloud.", "Read aloud; no prompting.", "Writing 05:50. Note it.",
@@ -182,7 +202,8 @@ _TOOLS = {
     "ido": [[CL("8:45 a.m."), DLm(8)], [CL("8:45 p.m."), DLm(8, pm=True)], [CL("12:41 a.m."), DLm(0)]],
     "wedo": [[CL("3:15 p.m."), DLm(3, pm=True)], [CL("7:05 a.m."), DLm(7)], [CL("10:22 a.m."), DLm(10)], [CL("11:30 p.m.", "12:45 a.m."), DLm(23.5, to=24.75)]],
     "youdo": [[CL("4:00 p.m."), DLm(4, pm=True)], [CL("9:30 a.m."), DLm(9)], [CL("6:20 p.m."), DLm(6, pm=True)], [CL("2:35 p.m."), DLm(2, pm=True)],
-              [CL("12:15 p.m."), DLm(12)], [CL("12:00 a.m."), DLm(0)], [CL("7:30 a.m.", "2:00 p.m."), DLm(7.5, to=14)], [CL("8:00 a.m."), DLm(8), DLm(8, pm=True)]],
+              [CL("12:15 p.m."), DLm(12)], [CL("12:00 a.m."), DLm(0)], [CL("7:30 a.m.", "2:00 p.m."), DLm(7.5, to=14)], [CL("8:00 a.m."), DLm(8), DLm(8, pm=True)],
+              [CL("7:40 p.m."), DLm(7, pm=True)], [CL("10:25 a.m."), DLm(10)], [CL("9:10 p.m."), DLm(9, pm=True)], [CL("3:45 p.m."), DLm(3, pm=True)], [CL("10:30 a.m.", "2:45 p.m."), DLm(10.5, to=14.75)]],
     "exit": [[CL("5:50 p.m."), DLm(5, pm=True)], [CL("6:10 a.m."), DLm(6)]],
 }
 _SUP = {
@@ -215,6 +236,12 @@ _SUP = {
         S(["Set a geared clock to 7:30.", "Turn it 6 hours: 1:30 p.m. = 13:30.", "Turn it 30 more minutes: 14:00."], ["Draw a time line: 7:30, 13:30, 14:00.", "Write the jumps: 6 hours, 30 minutes."],
           "“Add the hours first. Then the minutes.”", "Count 6 hours on fingers.", _TOOLS["youdo"][6]),
         S(["Show 8:00 a.m. and 8:00 p.m. on 2 clocks.", "Find each on the day line."], ["Draw the day line.", "Mark 08:00 and 20:00."], "“Add 12 only for p.m. times.”", "Use the Show call: 8 a.m. and 8 p.m.", _TOOLS["youdo"][7]),
+        S(["Use digit cards: 7 + 12 = 19.", "Put 1, 9, 4, 0 in the boxes."], ["Find 7 p.m. on the day line.", "Look down: 19:00."], "“p.m.: add 12.”", "Count on 12 from 7.", _TOOLS["youdo"][8]),
+        S(["Set a geared clock to 10:25.", "It is morning: a.m.", "Keep 10."], ["Draw the clock and a sun.", "Find 10 a.m. on the day line. Look down: 10:00."], "“Read the clock first. Morning is a.m.”", "Read the hour, then count the minutes in 5s.", _TOOLS["youdo"][9]),
+        S(["Use digit cards: 9 + 12 = 21.", "Make 21:10. Find the same card."], ["Find 9 p.m. on the day line.", "Look down: 21:00."], "“p.m.: add 12. The minutes stay 10.”", "Cross out 09:10: that is a.m.", _TOOLS["youdo"][10]),
+        S(["Make Noor's 03:45 with digit cards.", "3 + 12 = 15: make 15:45.", "Compare the 2 times."], ["Find 3 a.m. and 3 p.m. on the day line.", "03:00 is at night."], "“p.m.: add 12. 03:45 is at night.”", "Ask: “Is 3:45 p.m. in the afternoon?”", _TOOLS["youdo"][11]),
+        S(["Set a geared clock to 10:30.", "Turn it 4 hours: 2:30 p.m. = 14:30.", "Turn it 15 more minutes: 14:45."], ["Draw a time line: 10:30, 14:30, 14:45.", "Write the jumps: 4 hours, 15 minutes."],
+          "“Add the hours first. Then the minutes.”", "Count 4 hours on fingers.", _TOOLS["youdo"][12]),
     ],
     "exit": [
         S(["Use digit cards: 5 + 12 = 17."], ["Find 5 p.m. on the day line."], "“p.m.: add 12.”", "Exit ticket: support only after the student tries alone.", _TOOLS["exit"][0]),
@@ -291,6 +318,12 @@ set_best(L, {
         [{"k": "clock", "time": "12:00 a.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "a.m."}, "bottom": {"from": 0, "to": 12, "step": 1, "label": "24-hour clock"}, "pairs": [[0, "?"]], "answers": [0]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [0]}],
         [{"k": "clock", "time": "7:30 a.m.", "to": "2:00 p.m."}, {"k": "timeline", "start": "7:30 a.m.", "end": "2:00 p.m.", "ticks": 5, "clock": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": ["7 1/2"], "jumps": [["7 1/2", 14, "later"]]}],
         [{"k": "clock", "time": "8:00 a.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "p.m."}, "bottom": {"from": 12, "to": 24, "step": 1, "label": "24-hour clock"}, "pairs": [[8, "?"]], "answers": [20]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [8]}],
+
+        [{"k": "clock", "time": "7:40 p.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "p.m."}, "bottom": {"from": 12, "to": 24, "step": 1, "label": "24-hour clock"}, "pairs": [[7, "?"]], "answers": [19]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [7], "jumps": [[7, 19, "+ 12"]]}],
+        [{"k": "clock", "time": "10:25 a.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "a.m."}, "bottom": {"from": 0, "to": 12, "step": 1, "label": "24-hour clock"}, "pairs": [[10, "?"]], "answers": [10]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [10]}],
+        [{"k": "clock", "time": "9:10 p.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "p.m."}, "bottom": {"from": 12, "to": 24, "step": 1, "label": "24-hour clock"}, "pairs": [[9, "?"]], "answers": [21]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [9], "jumps": [[9, 21, "+ 12"]]}],
+        [{"k": "clock", "time": "3:45 p.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "p.m."}, "bottom": {"from": 12, "to": 24, "step": 1, "label": "24-hour clock"}, "pairs": [[3, "?"]], "answers": [15]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [3], "jumps": [[3, 15, "+ 12"]]}],
+        [{"k": "clock", "time": "10:30 a.m.", "to": "2:45 p.m."}, {"k": "timeline", "start": "10:30 a.m.", "end": "2:45 p.m.", "ticks": 5, "clock": True}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": ["10 1/2"], "jumps": [["10 1/2", "14 3/4", "later"]]}],
     ],
     "exit": [
         [{"k": "clock", "time": "5:50 p.m."}, {"k": "doublenumberline", "top": {"from": 0, "to": 12, "step": 1, "label": "p.m."}, "bottom": {"from": 12, "to": 24, "step": 1, "label": "24-hour clock"}, "pairs": [[5, "?"]], "answers": [17]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [5], "jumps": [[5, 17, "+ 12"]]}],
@@ -329,6 +362,12 @@ set_support_tools(L, {
         ({"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [0]}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [0]}),
         ({"k": "clock", "time": "7:30 a.m.", "to": "2:00 p.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": ["7 1/2"], "jumps": [["7 1/2", 14, "later"]]}),
         ({"k": "clock", "time": "8:00 a.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [8]}),
+
+        ({"k": "clock", "time": "7:40 p.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [7], "jumps": [[7, 19, "+ 12"]]}),
+        ({"k": "clock", "time": "10:25 a.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [10]}),
+        ({"k": "clock", "time": "9:10 p.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [9], "jumps": [[9, 21, "+ 12"]]}),
+        ({"k": "clock", "time": "3:45 p.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [3], "jumps": [[3, 15, "+ 12"]]}),
+        ({"k": "clock", "time": "10:30 a.m.", "to": "2:45 p.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": ["10 1/2"], "jumps": [["10 1/2", "14 3/4", "later"]]}),
     ],
     "exit": [
         ({"k": "clock", "time": "5:50 p.m."}, {"k": "numberline", "from": 0, "to": 24, "step": 1, "labels": "all", "marks": [5], "jumps": [[5, 17, "+ 12"]]}),

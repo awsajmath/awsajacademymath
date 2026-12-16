@@ -82,6 +82,18 @@ L = dict(
         dict(prompt="Plot (0, 3). Label it Q.", svg=hstack(plotgrid(6, 6, cell=40), given([("Q", 0, 3)]), gap=30), a="Q on the y-axis at 3."),
     ],
 )
+# Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
+L["youdo"] += [
+    dict(stars=1, extra=True, prompt="Plot (2, 5). Label it A.", svg=hstack(plotgrid(6, 6, cell=40), given([("A", 2, 5)]), gap=30), a="A at 2 across, 5 up."),
+    dict(stars=1, extra=True, prompt="Plot (1, 4) and (5, 3). Label them B and C.", svg=hstack(plotgrid(6, 6, cell=40), given([("B", 1, 4), ("C", 5, 3)]), gap=30),
+         a="B at 1 across, 4 up. C at 5 across, 3 up."),
+    dict(stars=2, extra=True, prompt="Plot the 3 points. Label them.", svg=hstack(plotgrid(8, 8), given([("G", 0, 6), ("H", 7, 0), ("J", 5, 3)]), gap=30),
+         a="G on the y-axis at 6, H on the x-axis at 7, J (5, 3)."),
+    dict(stars=2, extra=True, prompt="Plot X, Y and Z. Join them.", svg=hstack(plotgrid(8, 8), given([("X", 1, 1), ("Y", 3, 2), ("Z", 5, 3)]), gap=30),
+         a="A straight line. Each point is 2 across and 1 up from the last."),
+    dict(stars=3, extra=True, prompt="Plot 3 points with y-coordinate 4. Write them.", svg=hstack(plotgrid(6, 6, cell=40), pboxes(["", "", ""], bh=70, fs=34), gap=30),
+         a="For example (1, 4), (3, 4), (5, 4): they make a horizontal line."),
+]
 
 L["guide_src"] = "Guide D · WRM Y4 · Summer · Block 6 · Step 2 · Plot coordinates"
 L["guide_url"] = "https://drive.google.com/file/d/1qdbCzSPre9nk0YyYVup102NlqExa3Jz6/view"
@@ -178,6 +190,21 @@ finish(L, {
         dict(intro="Plot 3 points with x-coordinate 2.", point="(2, 1), (2, 3), (2, 5): they make a vertical line.", steps=["1. Go across 2 each time.", "2. Choose 3 numbers for up.", "3. Plot and write each pair."],
              tell="“The first number is always 2.”", ell="Frame: “(2, ___).”", tier2="Draw a ruler line at x = 2 first.",
              watch="Writing (1, 2), (3, 2). Response: “x is the first number.”", tools=[{"k": "gridmap", "coords": True, "cols": 6, "rows": 6, "char": "none"}], reveals="Uses the x-coordinate to make a pattern."),
+        dict(intro="Plot (2, 5). Label it A.", point="2 across, 5 up.", steps=["1. Start at 0.", "2. Go across 2.", "3. Go up 5.", "4. Draw a cross. Write A."],
+             tell="“Across first. The cross goes on the lines.”", ell="Frame: “I go across ___ and up ___.”", tier2="Use a ruler.",
+             watch="Plotting (5, 2). Response: “Which number is across?”", tools=[{"k": "gridmap", "coords": True, "cols": 6, "rows": 6, "toPlot": [[2, 5, "A"]], "char": "none"}]),
+        dict(intro="Plot B and C.", point="B (1, 4) and C (5, 3).", steps=["1. Plot B: across 1, up 4.", "2. Plot C: across 5, up 3.", "3. Label both."],
+             tell="“One point at a time. Across first.”", ell="Frame: “B is ___ across and ___ up.”", tier2="Use 2 colors.",
+             watch="Plotting B at (4, 1). Response: “Across 1 first.”", tools=[{"k": "gridmap", "coords": True, "cols": 6, "rows": 6, "toPlot": [[1, 4, "B"], [5, 3, "C"]], "char": "none"}]),
+        dict(intro="Plot G, H and J.", point="★★ G (0, 6) on the y-axis, H (7, 0) on the x-axis, J (5, 3).", steps=["1. G: 0 across, up 6.", "2. H: across 7, 0 up.", "3. J: across 5, up 3."],
+             tell="“A 0 means do not move that way.”", ell="Frame: “G is on the ___-axis.”", tier2="Point to the axis first.",
+             watch="Plotting G on the x-axis. Response: “0 across. Stay on the y-axis.”", tools=[{"k": "gridmap", "coords": True, "cols": 8, "rows": 8, "toPlot": [[0, 6, "G"], [7, 0, "H"], [5, 3, "J"]], "char": "none"}]),
+        dict(intro="Plot X, Y and Z. Join them.", point="★★ A straight line: each point is 2 across and 1 up from the last.", steps=["1. Plot X, Y, Z.", "2. Join them with a ruler.", "3. Say what you notice."],
+             tell="“Use a ruler to join.”", ell="Frame: “x goes up by ___. y goes up by ___.”", tier2="Plot one point at a time.",
+             watch="Plotting Y at (2, 3). Response: “Across 3 first.”", tools=[{"k": "gridmap", "coords": True, "cols": 8, "rows": 8, "toPlot": [[1, 1, "X"], [3, 2, "Y"], [5, 3, "Z"]], "char": "none"}]),
+        dict(intro="Plot 3 points with y-coordinate 4.", point="★★★ (1, 4), (3, 4), (5, 4): they make a horizontal line.", steps=["1. Go up 4 each time.", "2. Choose 3 numbers for across.", "3. Plot and write each pair."],
+             tell="“The second number is always 4.”", ell="Frame: “(___, 4).”", tier2="Draw a ruler line at y = 4 first.",
+             watch="Writing (4, 1), (4, 3). Response: “y is the second number.”", tools=[{"k": "gridmap", "coords": True, "cols": 6, "rows": 6, "char": "none"}], reveals="Uses the y-coordinate to make a pattern."),
     ],
     "exit": [
         dict(intro="Plot (5, 2).", point="5 across, 2 up.", ell="Read aloud. Frame: “I go across ___ and up ___.”", tier2="Allow a ruler.",
@@ -217,6 +244,11 @@ _SUP = {
         S(["Put a counter on Tiny's cross: it is (3, 4).", "Walk the right way: across 4, up 3.", "Put a new counter there."], ["Draw the across arrow first, then up.", "Draw the right cross."], "“Across comes first.”", "Read Tiny's cross aloud: across ___, up ___.", [GM(6, [(4, 3, "")], items=[[3, 4, "cross"]])]),
         S(["Put counters on (1, 1) and (1, 5). Lay a ruler: a line straight up.", "Move the ruler across 2 squares.", "Read 2 points on it."], ["Draw the first line.", "Draw a line the same way next to it.", "Write 2 points."], "“A line straight up keeps the same x-coordinate.”", "Try x = 3: (3, 1) and (3, 5).", [GM(6, [(1, 1, ""), (1, 5, "")])]),
         S(["Lay a ruler straight up from 2 on the x-axis.", "Put 3 counters on the ruler line.", "Read each one: (2, ___)."], ["Draw a line up from x = 2.", "Mark 3 points on it.", "Write each pair."], "“The first number is always 2.”", "Choose the up numbers 1, 3, 5.", [GM(6, [(2, 1, ""), (2, 3, ""), (2, 5, "")])]),
+        S(WALK(2, 5), ["Draw an arrow across 2, then up 5.", "Draw the cross."], "“2 across, 5 up.”", "Use a ruler from 2 and from 5.", [GM(6, [(2, 5, "A")])]),
+        S(["Plot B with a red counter: across 1, up 4.", "Plot C with a blue counter: across 5, up 3."], ["Draw the arrows for each point.", "Label B and C."], "“Across first, then up.”", "Do B, check it, then C.", [GM(6, [(1, 4, "B"), (5, 3, "C")])]),
+        S(["Floor grid: G walk 0 across, up 6.", "H: across 7, 0 up.", "J: across 5, up 3."], ["Color the axes.", "G is on the y-axis, H on the x-axis."], "“0 means do not move that way.”", "Plot J first: it is not on an axis.", [GM(8, [(0, 6, "G"), (7, 0, "H"), (5, 3, "J")])]),
+        S(["Put counters on X, Y and Z.", "Lay a ruler on them."], ["Plot the points and join them.", "Draw the steps: 2 across, 1 up."], "“Each point is 2 across and 1 up from the last.”", "Plot the next point: (7, 4).", [GM(8, [(1, 1, "X"), (3, 2, "Y"), (5, 3, "Z")])]),
+        S(["Lay a ruler across from 4 on the y-axis.", "Put 3 counters on the ruler line.", "Read each one: (___, 4)."], ["Draw a line across from y = 4.", "Mark 3 points on it.", "Write each pair."], "“The second number is always 4.”", "Choose the across numbers 1, 3, 5.", [GM(6, [(1, 4, ""), (3, 4, ""), (5, 4, "")])]),
     ],
     "exit": [
         S(WALK(5, 2), ["Draw the arrows: across 5, up 2."], "“Across first, then up.”", "Exit ticket: support only after the student tries alone.", [GM(6, [(5, 2, "P")])]),
@@ -253,4 +285,4 @@ L["enrichment"] = "Beyond the Grade 3 CCSS: Plotting coordinates is Grade 5 (5.G
 
 # Picture fixes G3 (pattern 7): these pictures are read or counted on paper, so they print large (defs/_pic_size.py).
 from defs._pic_size import enlarge as _enlarge  # noqa: E402
-_enlarge(L, [('ido', 0), ('ido', 1), ('ido', 2), ('wedo', 0), ('wedo', 1), ('wedo', 2), ('wedo', 3), ('youdo', 0), ('youdo', 1), ('youdo', 2), ('youdo', 3), ('youdo', 4), ('youdo', 5), ('youdo', 6), ('youdo', 7), ('exit', 0), ('exit', 1)], 46, 150)
+_enlarge(L, [('ido', 0), ('ido', 1), ('ido', 2), ('wedo', 0), ('wedo', 1), ('wedo', 2), ('wedo', 3), ('youdo', 0), ('youdo', 1), ('youdo', 2), ('youdo', 3), ('youdo', 4), ('youdo', 5), ('youdo', 6), ('youdo', 7), ('youdo', 8), ('youdo', 9), ('youdo', 10), ('youdo', 11), ('youdo', 12), ('exit', 0), ('exit', 1)], 46, 150)
