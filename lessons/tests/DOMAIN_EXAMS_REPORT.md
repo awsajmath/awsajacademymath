@@ -28,7 +28,6 @@ Pre W17, post W21; blocks W17-W21.
 
 - Every standard taught in the block has a question.
 - Problem `k-build-and-draw-shapes Exit ticket 1` not used: split into parts on one form only (pre and post not parallel)
-- Problem `k-recognise-and-name-2d-shapes Exit ticket 1` not used: split into parts on one form only (pre and post not parallel)
 
 ## K OA (Operations and Algebraic Thinking): 10 questions, 5 of 5 standards
 
@@ -174,4 +173,6 @@ Pre W23, post W26; blocks W23-W26.
 Pre W26, post W29; blocks W26-W29.
 
 - Every standard taught in the block has a question.
+- Lesson `g5-compare-and-order-any-integers` left out: no code of this grade (off-grade lesson, D3)
+- Lesson `g5-round-any-integer` left out: no code of this grade (off-grade lesson, D3)
 

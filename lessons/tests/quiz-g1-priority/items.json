@@ -902,8 +902,8 @@
      "key": "quiz-g1-priority/w04-key.pdf",
      "html": "quiz-g1-priority/w04.html",
      "key_html": "quiz-g1-priority/w04-key.html",
-     "pages": 3,
-     "minutes": 9,
+     "pages": 2,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -922,17 +922,18 @@
        "slug": "g1-compare-numbers",
        "id": "G1_Compare_numbers",
        "title": "Compare numbers"
-      },
-      {
-       "slug": "g1-order-objects-and-numbers",
-       "id": "G1_Order_objects_and_numbers",
-       "title": "Order objects and numbers"
       }
      ],
      "gate": {
       "fail": 0,
       "warn": 4,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W04",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
+       },
        {
         "level": "WARN",
         "where": "quiz-g1-priority W04 3",
@@ -950,16 +951,10 @@
         "where": "quiz-g1-priority W04 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-priority W04 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 5
+      "layout_warn": 2
      },
      "items": [
       {
@@ -1124,52 +1119,6 @@
       {
        "id": "quiz-g1-priority-w04-4",
        "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.NBT.B.3"
-       ],
-       "prompt": "Write from smallest to greatest: 58, 85, 8",
-       "form_prompt": "Write from smallest to greatest: 58, 85, 8 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8; 58; 85",
-       "accept": [
-        "8; 58; 85",
-        "8, 58, 85"
-       ],
-       "paper_answer": "8, 58, 85",
-       "answer_full": "8, 58, 85",
-       "points": 1,
-       "help": "Write from smallest to greatest: 58, 85, 8 What numbers are missing in the number sentence?",
-       "read_aloud": "Write from smallest to greatest: 58, 85, 8 What numbers are missing in the number sentence?",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": false,
-       "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G1_Order_objects_and_numbers",
-        "title": "Order objects and numbers",
-        "url": "/lessons/g1-order-objects-and-numbers/",
-        "slug": "g1-order-objects-and-numbers",
-        "week": "W04",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g1-priority-w04-5",
-       "n": 5,
        "section": "review",
        "review_of": {
         "week": 2,
@@ -1201,7 +1150,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-priority/w04.html",
-        "cell": "youdo-4"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G1_Use_a_place_value_chart",
@@ -1221,8 +1170,8 @@
        }
       },
       {
-       "id": "quiz-g1-priority-w04-6",
-       "n": 6,
+       "id": "quiz-g1-priority-w04-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 1,
@@ -1281,36 +1230,36 @@
      "key": "quiz-g1-priority/w05-key.pdf",
      "html": "quiz-g1-priority/w05.html",
      "key_html": "quiz-g1-priority/w05-key.html",
-     "pages": 3,
+     "pages": 2,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
+       "slug": "g1-order-objects-and-numbers",
+       "id": "G1_Order_objects_and_numbers",
+       "title": "Order objects and numbers"
+      },
+      {
        "slug": "g1-count-in-2s-5s-and-10s",
        "id": "G1_Count_in_2s_5s_and_10s",
        "title": "Count in 2s, 5s and 10s"
       },
       {
-       "slug": "g1-count-in-3s",
-       "id": "G1_Count_in_3s",
-       "title": "Count in 3s"
+       "slug": "g1-bonds-to-100-tens",
+       "id": "G1_Bonds_to_100_tens",
+       "title": "Bonds to 100 (tens)"
       },
       {
        "slug": "g1-count-on-to-120",
        "id": "G1_Count_on_to_120",
        "title": "Count on to 120"
-      },
-      {
-       "slug": "g1-bonds-to-100-tens",
-       "id": "G1_Bonds_to_100_tens",
-       "title": "Bonds to 100 (tens)"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -1327,18 +1276,12 @@
        {
         "level": "WARN",
         "where": "quiz-g1-priority W05 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-priority W05 4",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
-        "where": "quiz-g1-priority W05 5",
+        "where": "quiz-g1-priority W05 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -1350,12 +1293,58 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 5
+      "layout_warn": 2
      },
      "items": [
       {
        "id": "quiz-g1-priority-w05-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "prompt": "Write from smallest to greatest: 58, 85, 8",
+       "form_prompt": "Write from smallest to greatest: 58, 85, 8 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 58; 85",
+       "accept": [
+        "8; 58; 85",
+        "8, 58, 85"
+       ],
+       "paper_answer": "8, 58, 85",
+       "answer_full": "8, 58, 85",
+       "points": 1,
+       "help": "Write from smallest to greatest: 58, 85, 8 What numbers are missing in the number sentence?",
+       "read_aloud": "Write from smallest to greatest: 58, 85, 8 What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G1_Order_objects_and_numbers",
+        "title": "Order objects and numbers",
+        "url": "/lessons/g1-order-objects-and-numbers/",
+        "slug": "g1-order-objects-and-numbers",
+        "week": "W05",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-priority-w05-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1383,7 +1372,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-priority/w05.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G1_Count_in_2s_5s_and_10s",
@@ -1403,56 +1392,62 @@
        }
       },
       {
-       "id": "quiz-g1-priority-w05-2",
-       "n": 2,
+       "id": "quiz-g1-priority-w05-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "1.NBT.A.1"
+        "1.NBT.B.2",
+        "1.NBT.C.4"
        ],
-       "prompt": "Circle the numbers you say when you count in 3s from 0.",
-       "form_prompt": "Circle the numbers you say when you count in 3s from 0. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 20 + ___ = 100",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "80",
        "accept": [
-        "1"
+        "80"
        ],
-       "paper_answer": "3, 6, 9, 12, 15",
-       "answer_full": "3, 6, 9, 12, 15",
+       "paper_answer": "80",
+       "answer_full": "80 (2 tens + 8 tens = 10 tens)",
        "points": 1,
-       "help": "Circle the numbers you say when you count in 3s from 0.",
-       "read_aloud": "Circle the numbers you say when you count in 3s from 0.",
+       "help": "Complete. What number is missing in 20 plus box equals 100?",
+       "read_aloud": "Complete. What number is missing in 20 plus box equals 100?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "20 + ___ = 100",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-priority/w05.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G1_Count_in_3s",
-        "title": "Count in 3s",
-        "url": "/lessons/g1-count-in-3s/",
-        "slug": "g1-count-in-3s",
+        "id": "G1_Bonds_to_100_tens",
+        "title": "Bonds to 100 (tens)",
+        "url": "/lessons/g1-bonds-to-100-tens/",
+        "slug": "g1-bonds-to-100-tens",
         "week": "W05",
-        "problem": "You Do 5",
-        "helper": "nl"
+        "problem": "Exit ticket 1",
+        "helper": "rek"
        },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {
+        "40": "20",
+        "4": "2",
+        "60": "80",
+        "6": "8"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
       },
       {
-       "id": "quiz-g1-priority-w05-3",
-       "n": 3,
+       "id": "quiz-g1-priority-w05-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1497,104 +1492,64 @@
        }
       },
       {
-       "id": "quiz-g1-priority-w05-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.NBT.B.2",
-        "1.NBT.C.4"
-       ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. 20 + ___ = 100",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "80",
-       "accept": [
-        "80"
-       ],
-       "paper_answer": "80",
-       "answer_full": "80 (2 tens + 8 tens = 10 tens)",
-       "points": 1,
-       "help": "Complete. What number is missing in 20 plus box equals 100?",
-       "read_aloud": "Complete. What number is missing in 20 plus box equals 100?",
-       "model_boxes": false,
-       "answer_line": "20 + ___ = 100",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-priority/w05.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G1_Bonds_to_100_tens",
-        "title": "Bonds to 100 (tens)",
-        "url": "/lessons/g1-bonds-to-100-tens/",
-        "slug": "g1-bonds-to-100-tens",
-        "week": "W05",
-        "problem": "Exit ticket 1",
-        "helper": "rek"
-       },
-       "how": "numbers changed",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {
-        "40": "20",
-        "4": "2",
-        "60": "80",
-        "6": "8"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-g1-priority-w05-5",
        "n": 5,
        "section": "review",
        "review_of": {
         "week": 4,
         "gap": 1,
-        "lesson": "G1_Compare_numbers"
+        "lesson": "G1_10s_and_1s_on_the_number_line_to_100"
        },
        "ccss": [
-        "1.NBT.B.3"
+        "1.NBT.A.1"
        ],
-       "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 19 (a) ___ 90 8 tens (b) ___ 9 ones 30 ones (c) ___ 3 tens Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Fill in the number line.",
+       "form_prompt": "Fill in the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "19; 80; 30",
+       "answer": "1",
        "accept": [
-        "19; 80; 30",
-        "19, 80, 30"
+        "1"
        ],
-       "paper_answer": "30",
-       "answer_full": "19 < 90 · 80 > 9 · 30 = 30",
+       "paper_answer": "23, 24",
+       "answer_full": "23, 24 · 26, 27, 28, 29",
        "points": 1,
-       "help": "Write <, > or =. Which sign goes between 19 and 90: greater than, less than or equal to?",
-       "read_aloud": "Write <, > or =. Which sign goes between 19 and 90: greater than, less than or equal to?",
+       "help": "Fill in the number line.",
+       "read_aloud": "Fill in the number line.",
        "model_boxes": false,
-       "answer_line": "19 ___ 90 8 tens ___ 9 ones 30 ones ___ 3 tens",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
-       "source_lesson": {
-        "id": "G1_Compare_numbers",
-        "title": "Compare numbers",
-        "url": "/lessons/g1-compare-numbers/",
-        "slug": "g1-compare-numbers",
-        "week": "W04",
-        "problem": "You Do 6",
-        "helper": ""
+       "picture_ref": {
+        "html": "quiz-g1-priority/w05.html",
+        "cell": "youdo-4"
        },
-       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G1_10s_and_1s_on_the_number_line_to_100",
+        "title": "10s and 1s on the number line to 100",
+        "url": "/lessons/g1-10s-and-1s-on-the-number-line-to-100/",
+        "slug": "g1-10s-and-1s-on-the-number-line-to-100",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "30": "20",
+        "31": "21",
+        "32": "22",
+        "35": "25",
+        "40": "30",
+        "33": "23",
+        "34": "24",
+        "36": "26",
+        "37": "27",
+        "38": "28",
+        "39": "29"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -1663,7 +1618,7 @@
      "html": "quiz-g1-priority/w06.html",
      "key_html": "quiz-g1-priority/w06-key.html",
      "pages": 3,
-     "minutes": 9,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -1682,17 +1637,18 @@
        "slug": "g1-10-more-10-less",
        "id": "G1_10_more_10_less",
        "title": "10 more, 10 less"
-      },
-      {
-       "slug": "g1-add-and-subtract-10s",
-       "id": "G1_Add_and_subtract_10s",
-       "title": "Add and subtract 10s"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 8,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W06",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
+       },
        {
         "level": "WARN",
         "where": "quiz-g1-priority W06 1",
@@ -1731,7 +1687,7 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g1-priority W06 6",
+        "where": "quiz-g1-priority W06 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -1891,46 +1847,46 @@
       {
        "id": "quiz-g1-priority-w06-4",
        "n": 4,
-       "section": "week",
-       "review_of": null,
+       "section": "review",
+       "review_of": {
+        "week": 4,
+        "gap": 2,
+        "lesson": "G1_Compare_numbers"
+       },
        "ccss": [
-        "1.NBT.C.4",
-        "1.NBT.C.6"
+        "1.NBT.B.3"
        ],
-       "prompt": "Circle True or False. 77 − 20 = 37 + 20",
-       "form_prompt": "Circle True or False. 77 − 20 = 37 + 20",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "False",
-        "True"
-       ],
-       "answer": "True: both are 57",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 19 (a) ___ 90 8 tens (b) ___ 9 ones 30 ones (c) ___ 3 tens Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "19; 80; 30",
        "accept": [
-        "True: both are 57",
-        "true: both are 57"
+        "19; 80; 30",
+        "19, 80, 30"
        ],
-       "paper_answer": "True: both are 57",
-       "answer_full": "True: both are 57",
+       "paper_answer": "30",
+       "answer_full": "19 < 90 · 80 > 9 · 30 = 30",
        "points": 1,
-       "help": "Circle True or False. 77 − 20 = 37 + 20 Is it False or True?",
-       "read_aloud": "Circle True or False. 77 − 20 = 37 + 20 Is it False or True?",
+       "help": "Write <, > or =. Which sign goes between 19 and 90: greater than, less than or equal to?",
+       "read_aloud": "Write <, > or =. Which sign goes between 19 and 90: greater than, less than or equal to?",
        "model_boxes": false,
-       "answer_line": "False True 77 − 20 = ___ 37 + 20 = ___",
+       "answer_line": "19 ___ 90 8 tens ___ 9 ones 30 ones ___ 3 tens",
        "scoring": "auto",
        "picture": false,
        "image": null,
        "picture_ref": null,
        "source_lesson": {
-        "id": "G1_Add_and_subtract_10s",
-        "title": "Add and subtract 10s",
-        "url": "/lessons/g1-add-and-subtract-10s/",
-        "slug": "g1-add-and-subtract-10s",
-        "week": "W06",
-        "problem": "Exit ticket 2",
+        "id": "G1_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/g1-compare-numbers/",
+        "slug": "g1-compare-numbers",
+        "week": "W04",
+        "problem": "You Do 6",
         "helper": ""
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -1941,70 +1897,6 @@
       {
        "id": "quiz-g1-priority-w06-5",
        "n": 5,
-       "section": "review",
-       "review_of": {
-        "week": 4,
-        "gap": 2,
-        "lesson": "G1_10s_and_1s_on_the_number_line_to_100"
-       },
-       "ccss": [
-        "1.NBT.A.1"
-       ],
-       "prompt": "Fill in the number line.",
-       "form_prompt": "Fill in the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "23, 24",
-       "answer_full": "23, 24 · 26, 27, 28, 29",
-       "points": 1,
-       "help": "Fill in the number line.",
-       "read_aloud": "Fill in the number line.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-priority/w06.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G1_10s_and_1s_on_the_number_line_to_100",
-        "title": "10s and 1s on the number line to 100",
-        "url": "/lessons/g1-10s-and-1s-on-the-number-line-to-100/",
-        "slug": "g1-10s-and-1s-on-the-number-line-to-100",
-        "week": "W04",
-        "problem": "You Do 1",
-        "helper": "nl"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "30": "20",
-        "31": "21",
-        "32": "22",
-        "35": "25",
-        "40": "30",
-        "33": "23",
-        "34": "24",
-        "36": "26",
-        "37": "27",
-        "38": "28",
-        "39": "29"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g1-priority-w06-6",
-       "n": 6,
        "section": "review",
        "review_of": {
         "week": 2,
@@ -2035,7 +1927,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-priority/w06.html",
-        "cell": "youdo-5"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G1_Partition_numbers_to_100",
@@ -2067,11 +1959,16 @@
      "html": "quiz-g1-priority/w07.html",
      "key_html": "quiz-g1-priority/w07-key.html",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
+      {
+       "slug": "g1-add-and-subtract-10s",
+       "id": "G1_Add_and_subtract_10s",
+       "title": "Add and subtract 10s"
+      },
       {
        "slug": "g1-add-two-2-digit-numbers-not-across-a-10",
        "id": "G1_Add_two_2digit_not_across_10",
@@ -2085,19 +1982,13 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g1-priority W07",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-priority W07",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "5 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -2116,15 +2007,76 @@
         "where": "quiz-g1-priority W07 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W07 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W07 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 1
      },
      "items": [
       {
        "id": "quiz-g1-priority-w07-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.C.4",
+        "1.NBT.C.6"
+       ],
+       "prompt": "Subtract. Write the answer under the line.",
+       "form_prompt": "Subtract. Write the answer under the line.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "90 − 60 = 30",
+       "accept": [
+        "90 − 60 = 30"
+       ],
+       "paper_answer": "90 − 60 = 30",
+       "answer_full": "90 − 60 = 30 · 75 − 30 = 45",
+       "points": 1,
+       "help": "Subtract. Write the answer under the line.",
+       "read_aloud": "Subtract. Write the answer under the line.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-priority/w07.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G1_Add_and_subtract_10s",
+        "title": "Add and subtract 10s",
+        "url": "/lessons/g1-add-and-subtract-10s/",
+        "slug": "g1-add-and-subtract-10s",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "cols"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-priority-w07-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2151,7 +2103,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-priority/w07.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G1_Add_two_2digit_not_across_10",
@@ -2171,8 +2123,8 @@
        }
       },
       {
-       "id": "quiz-g1-priority-w07-2",
-       "n": 2,
+       "id": "quiz-g1-priority-w07-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2199,7 +2151,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-priority/w07.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G1_Add_two_2digit_across_10",
@@ -2219,49 +2171,52 @@
        }
       },
       {
-       "id": "quiz-g1-priority-w07-3",
-       "n": 3,
+       "id": "quiz-g1-priority-w07-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 6,
         "gap": 1,
-        "lesson": "G1_Add_to_the_next_10"
+        "lesson": "G1_10_more_10_less"
        },
        "ccss": [
-        "1.NBT.C.4",
-        "1.OA.C.6"
+        "1.NBT.C.5"
        ],
-       "prompt": "Find the missing number. Say the bond.",
-       "form_prompt": "Find the missing number. Say the bond. (a) ___ + 53 = 60 The bond to 10 for 3 is (b) ___ . Type the answers in order, with a ; between them.",
+       "prompt": "Write 10 less and 10 more than 47.",
+       "form_prompt": "Write 10 less and 10 more than 47. 10 less: (a) ___ 10 more: (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "7",
+       "answer": "37; 57",
        "accept": [
-        "7"
+        "37; 57",
+        "37, 57"
        ],
-       "paper_answer": "7",
-       "answer_full": "7",
+       "paper_answer": "57",
+       "answer_full": "37 · 57",
        "points": 1,
-       "help": "Find the missing number. Say the bond. What number is missing in box plus 53 equals 60? What is the bond to 10 for 3?",
-       "read_aloud": "Find the missing number. Say the bond. What number is missing in box plus 53 equals 60? What is the bond to 10 for 3?",
+       "help": "Write 10 less and 10 more than 47.",
+       "read_aloud": "Write 10 less and 10 more than 47.",
        "model_boxes": false,
-       "answer_line": "___ + 53 = 60 The bond to 10 for 3 is ___ .",
+       "answer_line": "10 less: ___ 10 more: ___",
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g1-priority/w07.html",
+        "cell": "youdo-3"
+       },
        "source_lesson": {
-        "id": "G1_Add_to_the_next_10",
-        "title": "Add to the next 10",
-        "url": "/lessons/g1-add-to-the-next-10/",
-        "slug": "g1-add-to-the-next-10",
+        "id": "G1_10_more_10_less",
+        "title": "10 more, 10 less",
+        "url": "/lessons/g1-10-more-10-less/",
+        "slug": "g1-10-more-10-less",
         "week": "W06",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 3",
+        "helper": "hwin"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2269,8 +2224,8 @@
        }
       },
       {
-       "id": "quiz-g1-priority-w07-4",
-       "n": 4,
+       "id": "quiz-g1-priority-w07-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 3,
@@ -2301,7 +2256,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-priority/w07.html",
-        "cell": "youdo-3"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "G1_10s_on_the_number_line_to_100",
@@ -2399,7 +2354,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 5
      },
      "items": [
       {
@@ -2507,43 +2462,41 @@
        "review_of": {
         "week": 6,
         "gap": 2,
-        "lesson": "G1_10_more_10_less"
+        "lesson": "G1_Add_across_a_10"
        },
        "ccss": [
-        "1.NBT.C.5"
+        "1.NBT.C.4",
+        "1.OA.C.6"
        ],
-       "prompt": "Write 10 less and 10 more than 47.",
-       "form_prompt": "Write 10 less and 10 more than 47. 10 less: (a) ___ 10 more: (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Complete the additions.",
+       "form_prompt": "Complete the additions. 14 + 7 = (a) ___ 13 + 9 = (b) ___ 19 + 6 = (c) ___ 4 + 19 = (d) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "37; 57",
+       "answer": "21; 22; 25; 23",
        "accept": [
-        "37; 57",
-        "37, 57"
+        "21; 22; 25; 23",
+        "21, 22, 25, 23"
        ],
-       "paper_answer": "57",
-       "answer_full": "37 · 57",
+       "paper_answer": "23",
+       "answer_full": "21 · 22 · 25 · 23",
        "points": 1,
-       "help": "Write 10 less and 10 more than 47.",
-       "read_aloud": "Write 10 less and 10 more than 47.",
+       "help": "Complete the additions. What is 14 plus 7? What is 13 plus 9?",
+       "read_aloud": "Complete the additions. What is 14 plus 7? What is 13 plus 9?",
        "model_boxes": false,
-       "answer_line": "10 less: ___ 10 more: ___",
+       "answer_line": "14 + 7 = ___ 13 + 9 = ___ 19 + 6 = ___ 4 + 19 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-priority/w08.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G1_10_more_10_less",
-        "title": "10 more, 10 less",
-        "url": "/lessons/g1-10-more-10-less/",
-        "slug": "g1-10-more-10-less",
+        "id": "G1_Add_across_a_10",
+        "title": "Add across a 10",
+        "url": "/lessons/g1-add-across-a-10/",
+        "slug": "g1-add-across-a-10",
         "week": "W06",
-        "problem": "You Do 3",
-        "helper": "hwin"
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "same question as another assessment",
@@ -2619,7 +2572,7 @@
      "html": "quiz-g1-priority/w09.html",
      "key_html": "quiz-g1-priority/w09-key.html",
      "pages": 2,
-     "minutes": 9,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -2638,17 +2591,18 @@
        "slug": "g1-sort-2d-shapes",
        "id": "G1_Sort_2D_shapes",
        "title": "Sort 2D shapes"
-      },
-      {
-       "slug": "g1-count-faces-on-3d-shapes",
-       "id": "G1_Count_faces_on_3D_shapes",
-       "title": "Count faces on 3D shapes"
       }
      ],
      "gate": {
       "fail": 0,
       "warn": 6,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W09",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
+       },
        {
         "level": "WARN",
         "where": "quiz-g1-priority W09 1",
@@ -2676,12 +2630,6 @@
        {
         "level": "WARN",
         "where": "quiz-g1-priority W09 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-priority W09 6",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -2840,55 +2788,6 @@
       {
        "id": "quiz-g1-priority-w09-4",
        "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.G.A.1"
-       ],
-       "prompt": "How many faces?",
-       "form_prompt": "How many faces? ___ faces",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "A cube has 6",
-       "accept": [
-        "A cube has 6",
-        "a cube has 6"
-       ],
-       "paper_answer": "A cube has 6 faces",
-       "answer_full": "A cube has 6 faces.",
-       "points": 1,
-       "help": "How many faces?",
-       "read_aloud": "How many faces?",
-       "model_boxes": false,
-       "answer_line": "___ faces",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-priority/w09.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G1_Count_faces_on_3D_shapes",
-        "title": "Count faces on 3D shapes",
-        "url": "/lessons/g1-count-faces-on-3d-shapes/",
-        "slug": "g1-count-faces-on-3d-shapes",
-        "week": "W09",
-        "problem": "You Do 1",
-        "helper": "mh"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g1-priority-w09-5",
-       "n": 5,
        "section": "review",
        "review_of": {
         "week": 8,
@@ -2921,7 +2820,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-priority/w09.html",
-        "cell": "youdo-4"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G1_Mixed_addition_and_subtraction",
@@ -2941,45 +2840,48 @@
        }
       },
       {
-       "id": "quiz-g1-priority-w09-6",
-       "n": 6,
+       "id": "quiz-g1-priority-w09-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 5,
         "gap": 4,
-        "lesson": "G1_Count_in_3s"
+        "lesson": "G1_Count_in_2s_5s_and_10s"
        },
        "ccss": [
         "1.NBT.A.1"
        ],
-       "prompt": "Count back in 3s from 90.",
-       "form_prompt": "Count back in 3s from 90. 90, (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Count in 2s. Fill in the missing numbers.",
+       "form_prompt": "Count in 2s. Fill in the missing numbers. Type the 3 answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "87; 84; 81",
+       "answer": "4; 6; 10",
        "accept": [
-        "87; 84; 81",
-        "87, 84, 81"
+        "4; 6; 10",
+        "4, 6, 10"
        ],
-       "paper_answer": "87, 84, 81",
-       "answer_full": "87, 84, 81",
+       "paper_answer": "4, 6, 10",
+       "answer_full": "4, 6, 10",
        "points": 1,
-       "help": "Count back in 3s from 90. What numbers are missing in the number sentence?",
-       "read_aloud": "Count back in 3s from 90. What numbers are missing in the number sentence?",
+       "help": "Count in 2s. Fill in the missing numbers.",
+       "read_aloud": "Count in 2s. Fill in the missing numbers.",
        "model_boxes": false,
-       "answer_line": "90, ___ , ___ , ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-g1-priority/w09.html",
+        "cell": "youdo-4"
+       },
        "source_lesson": {
-        "id": "G1_Count_in_3s",
-        "title": "Count in 3s",
-        "url": "/lessons/g1-count-in-3s/",
-        "slug": "g1-count-in-3s",
+        "id": "G1_Count_in_2s_5s_and_10s",
+        "title": "Count in 2s, 5s and 10s",
+        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
+        "slug": "g1-count-in-2s-5s-and-10s",
         "week": "W05",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -3003,26 +2905,20 @@
      "html": "quiz-g1-priority/w10.html",
      "key_html": "quiz-g1-priority/w10-key.html",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
-     "left_out": [
-      {
-       "slug": "g1-recognise-2d-and-3d-shapes",
-       "title": "Recognize 2D and 3D shapes",
-       "why": "None of its lesson problems works as a written quiz question."
-      }
-     ],
+     "left_out": [],
      "lessons": [
+      {
+       "slug": "g1-count-faces-on-3d-shapes",
+       "id": "G1_Count_faces_on_3D_shapes",
+       "title": "Count faces on 3D shapes"
+      },
       {
        "slug": "g1-sort-3d-shapes",
        "id": "G1_Sort_3D_shapes",
        "title": "Sort 3D shapes"
-      },
-      {
-       "slug": "g1-recognise-2d-and-3d-shapes",
-       "id": "G1_Recognise_2D_and_3D_shapes",
-       "title": "Recognize 2D and 3D shapes"
       },
       {
        "slug": "g1-compose-and-recompose-shapes",
@@ -3037,14 +2933,8 @@
        {
         "level": "WARN",
         "where": "quiz-g1-priority W10",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-priority W10",
         "rule": "count",
-        "msg": "4 questions (aim 7)"
+        "msg": "5 questions (aim 7)"
        },
        {
         "level": "WARN",
@@ -3072,18 +2962,73 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g1-priority W10 4",
+        "where": "quiz-g1-priority W10 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W10 5",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 1
      },
      "items": [
       {
        "id": "quiz-g1-priority-w10-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "How many faces?",
+       "form_prompt": "How many faces? ___ faces",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "A cube has 6",
+       "accept": [
+        "A cube has 6",
+        "a cube has 6"
+       ],
+       "paper_answer": "A cube has 6 faces",
+       "answer_full": "A cube has 6 faces.",
+       "points": 1,
+       "help": "How many faces?",
+       "read_aloud": "How many faces?",
+       "model_boxes": false,
+       "answer_line": "___ faces",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-priority/w10.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G1_Count_faces_on_3D_shapes",
+        "title": "Count faces on 3D shapes",
+        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "slug": "g1-count-faces-on-3d-shapes",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "mh"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-priority-w10-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -3113,7 +3058,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-priority/w10.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G1_Sort_3D_shapes",
@@ -3133,8 +3078,8 @@
        }
       },
       {
-       "id": "quiz-g1-priority-w10-2",
-       "n": 2,
+       "id": "quiz-g1-priority-w10-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -3161,7 +3106,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-priority/w10.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G1_Compose_and_recompose_shapes",
@@ -3181,8 +3126,8 @@
        }
       },
       {
-       "id": "quiz-g1-priority-w10-3",
-       "n": 3,
+       "id": "quiz-g1-priority-w10-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 8,
@@ -3215,7 +3160,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-priority/w10.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G1_Mixed_addition_and_subtraction",
@@ -3235,8 +3180,8 @@
        }
       },
       {
-       "id": "quiz-g1-priority-w10-4",
-       "n": 4,
+       "id": "quiz-g1-priority-w10-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 6,
@@ -3296,12 +3241,23 @@
      "key": "quiz-g1-priority/w11-key.pdf",
      "html": "quiz-g1-priority/w11.html",
      "key_html": "quiz-g1-priority/w11-key.html",
-     "pages": 3,
-     "minutes": 9,
+     "pages": 1,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
-     "left_out": [],
+     "left_out": [
+      {
+       "slug": "g1-recognise-2d-and-3d-shapes",
+       "title": "Recognize 2D and 3D shapes",
+       "why": "None of its lesson problems works as a written quiz question."
+      }
+     ],
      "lessons": [
+      {
+       "slug": "g1-recognise-2d-and-3d-shapes",
+       "id": "G1_Recognise_2D_and_3D_shapes",
+       "title": "Recognize 2D and 3D shapes"
+      },
       {
        "slug": "g1-introduction-to-parts-and-whole",
        "id": "G1_Introduction_to_parts_and_whole",
@@ -3311,22 +3267,24 @@
        "slug": "g1-equal-and-unequal-parts",
        "id": "G1_Equal_and_unequal_parts",
        "title": "Equal and unequal parts"
-      },
-      {
-       "slug": "g1-recognise-a-half",
-       "id": "G1_Recognise_a_half",
-       "title": "Recognize a half"
-      },
-      {
-       "slug": "g1-find-a-half",
-       "id": "G1_Find_a_half",
-       "title": "Find a half"
       }
      ],
      "gate": {
       "fail": 0,
       "warn": 7,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W11",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W11",
+        "rule": "count",
+        "msg": "4 questions (aim 7)"
+       },
        {
         "level": "WARN",
         "where": "quiz-g1-priority W11 1",
@@ -3356,22 +3314,10 @@
         "where": "quiz-g1-priority W11 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-priority W11 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-priority W11 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 0
      },
      "items": [
       {
@@ -3478,6 +3424,191 @@
       {
        "id": "quiz-g1-priority-w11-3",
        "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 10,
+        "gap": 1,
+        "lesson": "G1_Count_faces_on_3D_shapes"
+       },
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "How many faces?",
+       "form_prompt": "How many faces? ___ faces",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "A rectangular prism has 6",
+       "accept": [
+        "A rectangular prism has 6",
+        "a rectangular prism has 6"
+       ],
+       "paper_answer": "A rectangular prism has 6 faces",
+       "answer_full": "A rectangular prism has 6 faces.",
+       "points": 1,
+       "help": "How many faces?",
+       "read_aloud": "How many faces?",
+       "model_boxes": false,
+       "answer_line": "___ faces",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-priority/w11.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G1_Count_faces_on_3D_shapes",
+        "title": "Count faces on 3D shapes",
+        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "slug": "g1-count-faces-on-3d-shapes",
+        "week": "W10",
+        "problem": "You Do 2",
+        "helper": "mh"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-priority-w11-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 7,
+        "gap": 4,
+        "lesson": "G1_Add_and_subtract_10s"
+       },
+       "ccss": [
+        "1.NBT.C.4",
+        "1.NBT.C.6"
+       ],
+       "prompt": "Subtract. Write the answer under the line.",
+       "form_prompt": "Subtract. Write the answer under the line.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "90 − 60 = 30",
+       "accept": [
+        "90 − 60 = 30"
+       ],
+       "paper_answer": "90 − 60 = 30",
+       "answer_full": "90 − 60 = 30 · 75 − 30 = 45",
+       "points": 1,
+       "help": "Subtract. Write the answer under the line.",
+       "read_aloud": "Subtract. Write the answer under the line.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-priority/w11.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G1_Add_and_subtract_10s",
+        "title": "Add and subtract 10s",
+        "url": "/lessons/g1-add-and-subtract-10s/",
+        "slug": "g1-add-and-subtract-10s",
+        "week": "W07",
+        "problem": "You Do 1",
+        "helper": "cols"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w12": {
+     "name": "Week 4 quiz",
+     "week": 12,
+     "unit_week": 4,
+     "block": "Geometry",
+     "subtitle": "Fractions",
+     "paper": "quiz-g1-priority/w12.pdf",
+     "key": "quiz-g1-priority/w12-key.pdf",
+     "html": "quiz-g1-priority/w12.html",
+     "key_html": "quiz-g1-priority/w12-key.html",
+     "pages": 2,
+     "minutes": 8,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g1-recognise-a-half",
+       "id": "G1_Recognise_a_half",
+       "title": "Recognize a half"
+      },
+      {
+       "slug": "g1-find-a-half",
+       "id": "G1_Find_a_half",
+       "title": "Find a half"
+      },
+      {
+       "slug": "g1-recognise-a-quarter",
+       "id": "G1_Recognise_a_quarter",
+       "title": "Recognize a quarter"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W12",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W12 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W12 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W12 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W12 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W12 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-g1-priority-w12-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -3507,15 +3638,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g1-priority/w11.html",
-        "cell": "youdo-2"
+        "html": "quiz-g1-priority/w12.html",
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G1_Recognise_a_half",
         "title": "Recognize a half",
         "url": "/lessons/g1-recognise-a-half/",
         "slug": "g1-recognise-a-half",
-        "week": "W11",
+        "week": "W12",
         "problem": "Exit ticket 2",
         "helper": "rect_parts"
        },
@@ -3528,151 +3659,44 @@
        }
       },
       {
-       "id": "quiz-g1-priority-w11-4",
-       "n": 4,
+       "id": "quiz-g1-priority-w12-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
-        "1.G.A.3"
+        "1.OA.C.6"
        ],
-       "prompt": "Circle all the shapes with half shaded.",
-       "form_prompt": "Circle all the shapes with half shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Find half of 6.",
+       "form_prompt": "Find half of 6. 1/2 of 6 = ___",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Circle all the shapes with half shaded.",
-       "read_aloud": "Circle all the shapes with half shaded.",
+       "help": "Find half of 6.",
+       "read_aloud": "Find half of 6.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "1/2 of 6 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-g1-priority/w11.html",
-        "cell": "youdo-3"
+        "html": "quiz-g1-priority/w12.html",
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "G1_Find_a_half",
         "title": "Find a half",
         "url": "/lessons/g1-find-a-half/",
         "slug": "g1-find-a-half",
-        "week": "W11",
-        "problem": "You Do 6",
-        "helper": "labeled"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g1-priority-w11-5",
-       "n": 5,
-       "section": "review",
-       "review_of": {
-        "week": 10,
-        "gap": 1,
-        "lesson": "G1_Sort_3D_shapes"
-       },
-       "ccss": [
-        "1.G.A.1"
-       ],
-       "prompt": "Which group does this prism go in? Circle it.",
-       "form_prompt": "Which group does this prism go in? Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "6 or more vertices",
-        "fewer than 6 vertices"
-       ],
-       "answer": "6 or more vertices",
-       "accept": [
-        "6 or more vertices"
-       ],
-       "paper_answer": "6 or more vertices",
-       "answer_full": "6 or more vertices (a triangular prism has 6)",
-       "points": 1,
-       "help": "Which group does this prism go in? Circle it.",
-       "read_aloud": "Which group does this prism go in? Circle it.",
-       "model_boxes": false,
-       "answer_line": "6 or more vertices fewer than 6 vertices",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-priority/w11.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "G1_Sort_3D_shapes",
-        "title": "Sort 3D shapes",
-        "url": "/lessons/g1-sort-3d-shapes/",
-        "slug": "g1-sort-3d-shapes",
-        "week": "W10",
-        "problem": "You Do 6",
-        "helper": "vsolid"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g1-priority-w11-6",
-       "n": 6,
-       "section": "review",
-       "review_of": {
-        "week": 7,
-        "gap": 4,
-        "lesson": "G1_Add_two_2digit_across_10"
-       },
-       "ccss": [
-        "1.NBT.C.4"
-       ],
-       "prompt": "Use base 10. Find 47 + 15.",
-       "form_prompt": "Use base 10. Find 47 + 15. 47 + 15 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "62",
-       "accept": [
-        "62"
-       ],
-       "paper_answer": "12 ones = 1 ten 2 ones",
-       "answer_full": "12 ones = 1 ten 2 ones · 62",
-       "points": 1,
-       "help": "Use base 10. Find 47 + 15. What is 47 plus 15?",
-       "read_aloud": "Use base 10. Find 47 + 15. What is 47 plus 15?",
-       "model_boxes": false,
-       "answer_line": "47 + 15 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-priority/w11.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "G1_Add_two_2digit_across_10",
-        "title": "Add two 2-digit numbers (across a 10)",
-        "url": "/lessons/g1-add-two-2-digit-numbers-across-a-10/",
-        "slug": "g1-add-two-2-digit-numbers-across-a-10",
-        "week": "W07",
-        "problem": "You Do 2",
-        "helper": "TC"
+        "week": "W12",
+        "problem": "You Do 1",
+        "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3681,106 +3705,10 @@
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
-      }
-     ]
-    },
-    "w12": {
-     "name": "Week 4 quiz",
-     "week": 12,
-     "unit_week": 4,
-     "block": "Geometry",
-     "subtitle": "Fractions",
-     "paper": "quiz-g1-priority/w12.pdf",
-     "key": "quiz-g1-priority/w12-key.pdf",
-     "html": "quiz-g1-priority/w12.html",
-     "key_html": "quiz-g1-priority/w12-key.html",
-     "pages": 3,
-     "minutes": 8,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [
-      {
-       "slug": "g1-find-the-whole",
-       "title": "Find the whole",
-       "why": "None of its lesson problems works as a written quiz question."
-      }
-     ],
-     "lessons": [
-      {
-       "slug": "g1-recognise-a-quarter",
-       "id": "G1_Recognise_a_quarter",
-       "title": "Recognize a quarter"
       },
       {
-       "slug": "g1-find-a-quarter",
-       "id": "G1_Find_a_quarter",
-       "title": "Find a quarter"
-      },
-      {
-       "slug": "g1-find-the-whole",
-       "id": "G1_Find_the_whole",
-       "title": "Find the whole"
-      },
-      {
-       "slug": "g1-unit-fractions",
-       "id": "G1_Unit_fractions",
-       "title": "Unit fractions"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 7,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-g1-priority W12",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-priority W12 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-priority W12 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-priority W12 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-priority W12 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-priority W12 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-priority W12 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 2
-     },
-     "items": [
-      {
-       "id": "quiz-g1-priority-w12-1",
-       "n": 1,
+       "id": "quiz-g1-priority-w12-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -3813,7 +3741,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g1-priority/w12.html",
-        "cell": "youdo-0"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "G1_Recognise_a_quarter",
@@ -3833,139 +3761,33 @@
        }
       },
       {
-       "id": "quiz-g1-priority-w12-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "prompt": "How much is shaded? Circle.",
-       "form_prompt": "How much is shaded? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A. one quarter",
-        "B. two quarters",
-        "C. one half",
-        "D. one whole"
-       ],
-       "answer": "A. one quarter",
-       "accept": [
-        "A. one quarter",
-        "a. one quarter"
-       ],
-       "paper_answer": "A. one quarter",
-       "answer_full": "A. one quarter",
-       "points": 1,
-       "help": "How much is shaded? Circle. Is it A. one quarter, B. two quarters, C. one half or D. one whole?",
-       "read_aloud": "How much is shaded? Circle. Is it A. one quarter, B. two quarters, C. one half or D. one whole?",
-       "model_boxes": false,
-       "answer_line": "A. one quarter B. two quarters C. one half D. one whole",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-priority/w12.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "G1_Find_a_quarter",
-        "title": "Find a quarter",
-        "url": "/lessons/g1-find-a-quarter/",
-        "slug": "g1-find-a-quarter",
-        "week": "W12",
-        "problem": "You Do 6",
-        "helper": "bar_parts"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-g1-priority-w12-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "prompt": "Write the fraction that is circled.",
-       "form_prompt": "Write the fraction that is circled. (a) ___ parts 1 (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4; 1/4",
-       "accept": [
-        "4; 1/4",
-        "4, 1/4"
-       ],
-       "paper_answer": "1/4 is circled",
-       "answer_full": "4 equal parts. 1/4 is circled.",
-       "points": 1,
-       "help": "Write the fraction that is circled. How many parts? What number is missing in 1 box?",
-       "read_aloud": "Write the fraction that is circled. How many parts? What number is missing in 1 box?",
-       "model_boxes": false,
-       "answer_line": "___ parts 1 ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-priority/w12.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G1_Unit_fractions",
-        "title": "Unit fractions",
-        "url": "/lessons/g1-unit-fractions/",
-        "slug": "g1-unit-fractions",
-        "week": "W12",
-        "problem": "You Do 2",
-        "helper": "ring_row"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-g1-priority-w12-4",
        "n": 4,
        "section": "review",
        "review_of": {
         "week": 10,
         "gap": 2,
-        "lesson": "G1_Sort_3D_shapes"
+        "lesson": "G1_Compose_and_recompose_shapes"
        },
        "ccss": [
-        "1.G.A.1"
+        "1.G.A.2"
        ],
-       "prompt": "Which group does this prism go in? Circle it.",
-       "form_prompt": "Which group does this prism go in? Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "6 or more vertices",
-        "fewer than 6 vertices"
-       ],
-       "answer": "6 or more vertices",
+       "prompt": "Draw lines on the dashed lines. Show 1 trapezoid and 3 triangles.",
+       "form_prompt": "Draw lines on the dashed lines. Show 1 trapezoid and 3 triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "6 or more vertices"
+        "1"
        ],
-       "paper_answer": "6 or more vertices",
-       "answer_full": "6 or more vertices (a triangular prism has 6)",
+       "paper_answer": "1 line across the middle",
+       "answer_full": "1 line across the middle (the trapezoid). 2 lines from the center in the other half (3 triangles).",
        "points": 1,
-       "help": "Which group does this prism go in? Circle it.",
-       "read_aloud": "Which group does this prism go in? Circle it.",
+       "help": "Draw lines on the dashed lines. Show 1 trapezoid and 3 triangles.",
+       "read_aloud": "Draw lines on the dashed lines. Show 1 trapezoid and 3 triangles.",
        "model_boxes": false,
-       "answer_line": "6 or more vertices fewer than 6 vertices",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -3974,15 +3796,15 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G1_Sort_3D_shapes",
-        "title": "Sort 3D shapes",
-        "url": "/lessons/g1-sort-3d-shapes/",
-        "slug": "g1-sort-3d-shapes",
+        "id": "G1_Compose_and_recompose_shapes",
+        "title": "Compose and recompose shapes",
+        "url": "/lessons/g1-compose-and-recompose-shapes/",
+        "slug": "g1-compose-and-recompose-shapes",
         "week": "W10",
-        "problem": "You Do 6",
-        "helper": "vsolid"
+        "problem": "You Do 7",
+        "helper": "tiles"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -4057,44 +3879,49 @@
      "html": "quiz-g1-priority/w13.html",
      "key_html": "quiz-g1-priority/w13-key.html",
      "pages": 2,
-     "minutes": 4,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g1-recognise-three-quarters",
-       "id": "G1_Recognise_three_quarters",
-       "title": "Recognize three quarters"
+       "slug": "g1-find-a-quarter",
+       "id": "G1_Find_a_quarter",
+       "title": "Find a quarter"
+      },
+      {
+       "slug": "g1-unit-fractions",
+       "id": "G1_Unit_fractions",
+       "title": "Unit fractions"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g1-priority W13",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g1-priority W13",
         "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
         "where": "quiz-g1-priority W13",
         "rule": "count",
-        "msg": "3 questions (aim 7)"
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
         "where": "quiz-g1-priority W13 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W13 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -4107,10 +3934,16 @@
         "where": "quiz-g1-priority W13 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W13 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 4
      },
      "items": [
       {
@@ -4121,22 +3954,28 @@
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Color three quarters of the square.",
-       "form_prompt": "Color three quarters of the square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
+       "prompt": "How much is shaded? Circle.",
+       "form_prompt": "How much is shaded? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A. one quarter",
+        "B. two quarters",
+        "C. one half",
+        "D. one whole"
        ],
-       "paper_answer": "any 3 of the 4 parts colored",
-       "answer_full": "any 3 of the 4 parts colored",
+       "answer": "A. one quarter",
+       "accept": [
+        "A. one quarter",
+        "a. one quarter"
+       ],
+       "paper_answer": "A. one quarter",
+       "answer_full": "A. one quarter",
        "points": 1,
-       "help": "Color three quarters of the square.",
-       "read_aloud": "Color three quarters of the square.",
+       "help": "How much is shaded? Circle. Is it A. one quarter, B. two quarters, C. one half or D. one whole?",
+       "read_aloud": "How much is shaded? Circle. Is it A. one quarter, B. two quarters, C. one half or D. one whole?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "A. one quarter B. two quarters C. one half D. one whole",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4145,16 +3984,16 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G1_Recognise_three_quarters",
-        "title": "Recognize three quarters",
-        "url": "/lessons/g1-recognise-three-quarters/",
-        "slug": "g1-recognise-three-quarters",
+        "id": "G1_Find_a_quarter",
+        "title": "Find a quarter",
+        "url": "/lessons/g1-find-a-quarter/",
+        "slug": "g1-find-a-quarter",
         "week": "W13",
-        "problem": "You Do 2",
-        "helper": "W"
+        "problem": "You Do 6",
+        "helper": "bar_parts"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4164,32 +4003,28 @@
       {
        "id": "quiz-g1-priority-w13-2",
        "n": 2,
-       "section": "review",
-       "review_of": {
-        "week": 12,
-        "gap": 1,
-        "lesson": "G1_Unit_fractions"
-       },
+       "section": "week",
+       "review_of": null,
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "1 group is circled. Write the fraction that is circled.",
-       "form_prompt": "1 group is circled. Write the fraction that is circled. (a) ___ groups 1 (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Write the fraction that is circled.",
+       "form_prompt": "Write the fraction that is circled. (a) ___ parts 1 (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3; 1/3",
+       "answer": "4; 1/4",
        "accept": [
-        "3; 1/3",
-        "3, 1/3"
+        "4; 1/4",
+        "4, 1/4"
        ],
-       "paper_answer": "1/3 is circled",
-       "answer_full": "3 equal groups. 1/3 is circled (the first group).",
+       "paper_answer": "1/4 is circled",
+       "answer_full": "4 equal parts. 1/4 is circled.",
        "points": 1,
-       "help": "1 group is circled. Write the fraction that is circled. How many groups? What number is missing in 1 box?",
-       "read_aloud": "1 group is circled. Write the fraction that is circled. How many groups? What number is missing in 1 box?",
+       "help": "Write the fraction that is circled. How many parts? What number is missing in 1 box?",
+       "read_aloud": "Write the fraction that is circled. How many parts? What number is missing in 1 box?",
        "model_boxes": false,
-       "answer_line": "___ groups 1 ___",
+       "answer_line": "___ parts 1 ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4202,9 +4037,9 @@
         "title": "Unit fractions",
         "url": "/lessons/g1-unit-fractions/",
         "slug": "g1-unit-fractions",
-        "week": "W12",
-        "problem": "You Do 6",
-        "helper": "ring_plates"
+        "week": "W13",
+        "problem": "You Do 2",
+        "helper": "ring_row"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4219,32 +4054,30 @@
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 9,
-        "gap": 4,
-        "lesson": "G1_Draw_2D_shapes"
+        "week": 12,
+        "gap": 1,
+        "lesson": "G1_Recognise_a_quarter"
        },
        "ccss": [
-        "1.G.A.1"
+        "1.G.A.3"
        ],
-       "prompt": "Draw a rectangle. Make the long sides 6 squares and the short sides 2 squares.",
-       "form_prompt": "Draw a rectangle. Make the long sides 6 squares and the short sides 2 squares. (a) ___ sides and (b) ___ vertices Type the answers in order, with a ; between them.",
+       "prompt": "Draw lines. Make 4 equal parts. Color 1 quarter.",
+       "form_prompt": "Draw lines. Make 4 equal parts. Color 1 quarter. How many do you draw? Type the number.",
        "form": "rephrased",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "a 6 by 2 rectangle. A rectangle has 4; 4",
+       "answer": "2",
        "accept": [
-        "a 6 by 2 rectangle. A rectangle has 4; 4",
-        "a 6 by 2 rectangle. A rectangle has 4, 4",
-        "a 6 by 2 rectangle. a rectangle has 4; 4"
+        "2"
        ],
-       "paper_answer": "a 6 by 2 rectangle",
-       "answer_full": "a 6 by 2 rectangle. A rectangle has 4 sides and 4 vertices.",
+       "paper_answer": "2 lines",
+       "answer_full": "2 lines (or 3 lines down): 4 equal parts, 1 colored.",
        "points": 1,
-       "help": "Draw a rectangle. Make the long sides 6 squares and the short sides 2 squares. How many sides and how many vertices?",
-       "read_aloud": "Draw a rectangle. Make the long sides 6 squares and the short sides 2 squares. How many sides and how many vertices?",
+       "help": "Draw lines. Make 4 equal parts. Color 1 quarter.",
+       "read_aloud": "Draw lines. Make 4 equal parts. Color 1 quarter.",
        "model_boxes": false,
-       "answer_line": "___ sides and ___ vertices",
-       "scoring": "teacher",
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -4252,12 +4085,64 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G1_Draw_2D_shapes",
-        "title": "Draw 2D shapes",
-        "url": "/lessons/g1-draw-2d-shapes/",
-        "slug": "g1-draw-2d-shapes",
+        "id": "G1_Recognise_a_quarter",
+        "title": "Recognize a quarter",
+        "url": "/lessons/g1-recognise-a-quarter/",
+        "slug": "g1-recognise-a-quarter",
+        "week": "W12",
+        "problem": "You Do 6",
+        "helper": "blank"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g1-priority-w13-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 9,
+        "gap": 4,
+        "lesson": "G1_Sort_2D_shapes"
+       },
+       "ccss": [
+        "1.G.A.1"
+       ],
+       "prompt": "Draw 2 different shapes with 4 sides.",
+       "form_prompt": "Draw 2 different shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "e.g. a square and a rectangle",
+       "answer_full": "e.g. a square and a rectangle (each has 4 vertices)",
+       "points": 1,
+       "help": "Draw 2 different shapes with 4 sides.",
+       "read_aloud": "Draw 2 different shapes with 4 sides.",
+       "model_boxes": false,
+       "answer_line": "They have ___ vertices.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g1-priority/w13.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G1_Sort_2D_shapes",
+        "title": "Sort 2D shapes",
+        "url": "/lessons/g1-sort-2d-shapes/",
+        "slug": "g1-sort-2d-shapes",
         "week": "W09",
-        "problem": "You Do 2",
+        "problem": "You Do 6",
         "helper": "paper"
        },
        "how": "as in the lesson, no number to change",
@@ -4280,7 +4165,7 @@
      "key": "quiz-g1-priority/w14-key.pdf",
      "html": "quiz-g1-priority/w14.html",
      "key_html": "quiz-g1-priority/w14-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -4294,7 +4179,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -4328,19 +4213,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-g1-priority W14 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-g1-priority W14 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -4351,20 +4230,20 @@
        "ccss": [
         "1.MD.A.2"
        ],
-       "prompt": "Count the cubes. How long is the ribbon?",
-       "form_prompt": "Count the cubes. How long is the ribbon? It is ___ cubes long.",
+       "prompt": "Count the cubes. How long is the crayon?",
+       "form_prompt": "Count the cubes. How long is the crayon? It is ___ cubes long.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "5",
+       "answer": "4",
        "accept": [
-        "5"
+        "4"
        ],
-       "paper_answer": "5",
-       "answer_full": "5",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Count the cubes. How long is the ribbon?",
-       "read_aloud": "Count the cubes. How long is the ribbon?",
+       "help": "Count the cubes. How long is the crayon?",
+       "read_aloud": "Count the cubes. How long is the crayon?",
        "model_boxes": false,
        "answer_line": "It is ___ cubes long.",
        "scoring": "auto",
@@ -4380,7 +4259,7 @@
         "url": "/lessons/k-measure-length-using-objects/",
         "slug": "k-measure-length-using-objects",
         "week": "W14",
-        "problem": "You Do 3",
+        "problem": "You Do 1",
         "helper": "meas"
        },
        "how": "as in the lesson, no number to change",
@@ -4398,33 +4277,27 @@
        "review_of": {
         "week": 12,
         "gap": 2,
-        "lesson": "G1_Find_a_quarter"
+        "lesson": "G1_Find_a_half"
        },
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "How much is shaded? Circle.",
-       "form_prompt": "How much is shaded? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A. one quarter",
-        "B. two quarters",
-        "C. one half",
-        "D. one whole"
-       ],
-       "answer": "A. one quarter",
+       "prompt": "Circle all the shapes with half shaded.",
+       "form_prompt": "Circle all the shapes with half shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "A. one quarter",
-        "a. one quarter"
+        "1"
        ],
-       "paper_answer": "A. one quarter",
-       "answer_full": "A. one quarter",
+       "paper_answer": "A and C",
+       "answer_full": "A and C",
        "points": 1,
-       "help": "How much is shaded? Circle. Is it A. one quarter, B. two quarters, C. one half or D. one whole?",
-       "read_aloud": "How much is shaded? Circle. Is it A. one quarter, B. two quarters, C. one half or D. one whole?",
+       "help": "Circle all the shapes with half shaded.",
+       "read_aloud": "Circle all the shapes with half shaded.",
        "model_boxes": false,
-       "answer_line": "A. one quarter B. two quarters C. one half D. one whole",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4433,16 +4306,16 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G1_Find_a_quarter",
-        "title": "Find a quarter",
-        "url": "/lessons/g1-find-a-quarter/",
-        "slug": "g1-find-a-quarter",
+        "id": "G1_Find_a_half",
+        "title": "Find a half",
+        "url": "/lessons/g1-find-a-half/",
+        "slug": "g1-find-a-half",
         "week": "W12",
         "problem": "You Do 6",
-        "helper": "bar_parts"
+        "helper": "labeled"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4456,30 +4329,28 @@
        "review_of": {
         "week": 10,
         "gap": 4,
-        "lesson": "G1_Sort_3D_shapes"
+        "lesson": "G1_Count_faces_on_3D_shapes"
        },
        "ccss": [
         "1.G.A.1"
        ],
-       "prompt": "Which group does this prism go in? Circle it.",
-       "form_prompt": "Which group does this prism go in? Circle it.",
+       "prompt": "How many faces?",
+       "form_prompt": "How many faces? ___ faces",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "6 or more vertices",
-        "fewer than 6 vertices"
-       ],
-       "answer": "6 or more vertices",
+       "kind": "text",
+       "choices": [],
+       "answer": "A triangular pyramid has 4",
        "accept": [
-        "6 or more vertices"
+        "A triangular pyramid has 4",
+        "a triangular pyramid has 4"
        ],
-       "paper_answer": "6 or more vertices",
-       "answer_full": "6 or more vertices (a triangular prism has 6)",
+       "paper_answer": "A triangular pyramid has 4 faces",
+       "answer_full": "A triangular pyramid has 4 faces.",
        "points": 1,
-       "help": "Which group does this prism go in? Circle it.",
-       "read_aloud": "Which group does this prism go in? Circle it.",
+       "help": "How many faces?",
+       "read_aloud": "How many faces?",
        "model_boxes": false,
-       "answer_line": "6 or more vertices fewer than 6 vertices",
+       "answer_line": "___ faces",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4488,15 +4359,15 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "G1_Sort_3D_shapes",
-        "title": "Sort 3D shapes",
-        "url": "/lessons/g1-sort-3d-shapes/",
-        "slug": "g1-sort-3d-shapes",
+        "id": "G1_Count_faces_on_3D_shapes",
+        "title": "Count faces on 3D shapes",
+        "url": "/lessons/g1-count-faces-on-3d-shapes/",
+        "slug": "g1-count-faces-on-3d-shapes",
         "week": "W10",
-        "problem": "You Do 6",
-        "helper": "vsolid"
+        "problem": "You Do 3",
+        "helper": "mh"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -4535,7 +4406,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -4566,10 +4437,16 @@
         "where": "quiz-g1-priority W15 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g1-priority W15 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -4687,22 +4564,22 @@
        "ccss": [
         "1.MD.A.2"
        ],
-       "prompt": "Count the paper clips. How long is the pen?",
-       "form_prompt": "Count the paper clips. How long is the pen? It is ___ paper clips long.",
+       "prompt": "Count the cubes. How long is the straw?",
+       "form_prompt": "Count the cubes. How long is the straw? It is ___ cubes long.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "7",
        "accept": [
-        "2"
+        "7"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "7",
+       "answer_full": "7",
        "points": 1,
-       "help": "Count the paper clips. How long is the pen?",
-       "read_aloud": "Count the paper clips. How long is the pen?",
+       "help": "Count the cubes. How long is the straw?",
+       "read_aloud": "Count the cubes. How long is the straw?",
        "model_boxes": false,
-       "answer_line": "It is ___ paper clips long.",
+       "answer_line": "It is ___ cubes long.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4716,7 +4593,7 @@
         "url": "/lessons/k-measure-length-using-objects/",
         "slug": "k-measure-length-using-objects",
         "week": "W14",
-        "problem": "You Do 4",
+        "problem": "You Do 2",
         "helper": "meas"
        },
        "how": "as in the lesson, no number to change",
@@ -4734,13 +4611,13 @@
        "review_of": {
         "week": 11,
         "gap": 4,
-        "lesson": "G1_Find_a_half"
+        "lesson": "G1_Equal_and_unequal_parts"
        },
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Circle all the shapes with half shaded.",
-       "form_prompt": "Circle all the shapes with half shaded. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle equal or unequal.",
+       "form_prompt": "Circle equal or unequal. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -4748,13 +4625,13 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "A and C",
-       "answer_full": "A and C",
+       "paper_answer": "Unequal",
+       "answer_full": "Unequal. The parts are different sizes.",
        "points": 1,
-       "help": "Circle all the shapes with half shaded.",
-       "read_aloud": "Circle all the shapes with half shaded.",
+       "help": "Circle equal or unequal.",
+       "read_aloud": "Circle equal or unequal.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "equal unequal",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4763,16 +4640,16 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G1_Find_a_half",
-        "title": "Find a half",
-        "url": "/lessons/g1-find-a-half/",
-        "slug": "g1-find-a-half",
+        "id": "G1_Equal_and_unequal_parts",
+        "title": "Equal and unequal parts",
+        "url": "/lessons/g1-equal-and-unequal-parts/",
+        "slug": "g1-equal-and-unequal-parts",
         "week": "W11",
-        "problem": "You Do 6",
-        "helper": "labeled"
+        "problem": "Exit ticket 2",
+        "helper": "rect_parts"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -4980,25 +4857,22 @@
        "ccss": [
         "1.MD.A.2"
        ],
-       "prompt": "Circle the longer one.",
-       "form_prompt": "Circle the longer one.",
+       "prompt": "Count the cubes. How long is the ribbon?",
+       "form_prompt": "Count the cubes. How long is the ribbon? It is ___ cubes long.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "straw",
-        "crayon"
-       ],
-       "answer": "the straw",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
        "accept": [
-        "the straw"
+        "5"
        ],
-       "paper_answer": "the straw",
-       "answer_full": "the straw (6 cubes is longer than 3 cubes)",
+       "paper_answer": "5",
+       "answer_full": "5",
        "points": 1,
-       "help": "Circle the longer one. Is it straw or crayon?",
-       "read_aloud": "Circle the longer one. Is it straw or crayon?",
+       "help": "Count the cubes. How long is the ribbon?",
+       "read_aloud": "Count the cubes. How long is the ribbon?",
        "model_boxes": false,
-       "answer_line": "straw crayon",
+       "answer_line": "It is ___ cubes long.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -5012,10 +4886,10 @@
         "url": "/lessons/k-measure-length-using-objects/",
         "slug": "k-measure-length-using-objects",
         "week": "W14",
-        "problem": "You Do 5",
-        "helper": "meas2"
+        "problem": "You Do 3",
+        "helper": "meas"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -5030,28 +4904,33 @@
        "review_of": {
         "week": 12,
         "gap": 4,
-        "lesson": "G1_Unit_fractions"
+        "lesson": "G1_Recognise_a_quarter"
        },
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Write the fraction that is circled.",
-       "form_prompt": "Write the fraction that is circled. (a) ___ parts 1 (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4; 1/4",
-       "accept": [
-        "4; 1/4",
-        "4, 1/4"
+       "prompt": "How much is shaded? Circle.",
+       "form_prompt": "How much is shaded? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A. one quarter",
+        "B. two quarters",
+        "C. one half",
+        "D. one whole"
        ],
-       "paper_answer": "1/4 is circled",
-       "answer_full": "4 equal parts. 1/4 is circled.",
+       "answer": "D. one whole",
+       "accept": [
+        "D. one whole",
+        "d. one whole"
+       ],
+       "paper_answer": "D. one whole",
+       "answer_full": "D. one whole",
        "points": 1,
-       "help": "Write the fraction that is circled. How many parts? What number is missing in 1 box?",
-       "read_aloud": "Write the fraction that is circled. How many parts? What number is missing in 1 box?",
+       "help": "How much is shaded? Circle. Is it A. one quarter, B. two quarters, C. one half or D. one whole?",
+       "read_aloud": "How much is shaded? Circle. Is it A. one quarter, B. two quarters, C. one half or D. one whole?",
        "model_boxes": false,
-       "answer_line": "___ parts 1 ___",
+       "answer_line": "A. one quarter B. two quarters C. one half D. one whole",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -5060,13 +4939,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G1_Unit_fractions",
-        "title": "Unit fractions",
-        "url": "/lessons/g1-unit-fractions/",
-        "slug": "g1-unit-fractions",
+        "id": "G1_Recognise_a_quarter",
+        "title": "Recognize a quarter",
+        "url": "/lessons/g1-recognise-a-quarter/",
+        "slug": "g1-recognise-a-quarter",
         "week": "W12",
-        "problem": "You Do 2",
-        "helper": "ring_row"
+        "problem": "You Do 5",
+        "helper": "bar_parts"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5369,34 +5248,28 @@
        "review_of": {
         "week": 13,
         "gap": 4,
-        "lesson": "G1_Recognise_three_quarters"
+        "lesson": "G1_Unit_fractions"
        },
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "How much is shaded? Circle it.",
-       "form_prompt": "How much is shaded? Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) one quarter",
-        "b) two quarters",
-        "c) three quarters",
-        "d) one whole"
-       ],
-       "answer": "d) one whole",
+       "prompt": "1 group is circled. Write the fraction that is circled.",
+       "form_prompt": "1 group is circled. Write the fraction that is circled. (a) ___ groups 1 (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 1/3",
        "accept": [
-        "d) one whole",
-        "d",
-        "one whole"
+        "3; 1/3",
+        "3, 1/3"
        ],
-       "paper_answer": "d) one whole",
-       "answer_full": "d) one whole",
+       "paper_answer": "1/3 is circled",
+       "answer_full": "3 equal groups. 1/3 is circled (the first group).",
        "points": 1,
-       "help": "How much is shaded? Circle it.",
-       "read_aloud": "How much is shaded? Circle it.",
+       "help": "1 group is circled. Write the fraction that is circled. How many groups? What number is missing in 1 box?",
+       "read_aloud": "1 group is circled. Write the fraction that is circled. How many groups? What number is missing in 1 box?",
        "model_boxes": false,
-       "answer_line": "a) one quarter b) two quarters c) three quarters d) one whole",
+       "answer_line": "___ groups 1 ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -5405,13 +5278,13 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G1_Recognise_three_quarters",
-        "title": "Recognize three quarters",
-        "url": "/lessons/g1-recognise-three-quarters/",
-        "slug": "g1-recognise-three-quarters",
+        "id": "G1_Unit_fractions",
+        "title": "Unit fractions",
+        "url": "/lessons/g1-unit-fractions/",
+        "slug": "g1-unit-fractions",
         "week": "W13",
-        "problem": "You Do 3",
-        "helper": "bar4"
+        "problem": "You Do 6",
+        "helper": "ring_plates"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5492,7 +5365,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -5668,23 +5541,22 @@
        "ccss": [
         "1.MD.A.2"
        ],
-       "prompt": "Tiny says: “The ribbon is 5 cubes long.” Is Tiny right? Circle Yes or No.",
-       "form_prompt": "Tiny says: “The ribbon is 5 cubes long.” Is Tiny right? Circle Yes or No.",
+       "prompt": "Count the paper clips. How long is the pen?",
+       "form_prompt": "Count the paper clips. How long is the pen? It is ___ paper clips long.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "No",
+       "answer": "2",
        "accept": [
-        "No",
-        "no"
+        "2"
        ],
-       "paper_answer": "No",
-       "answer_full": "No. There are gaps. With no gaps, the ribbon is 6 cubes long.",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Tiny says: “The ribbon is 5 cubes long.” Is Tiny right? Circle Yes or No.",
-       "read_aloud": "Tiny says: “The ribbon is 5 cubes long.” Is Tiny right? Circle Yes or No.",
+       "help": "Count the paper clips. How long is the pen?",
+       "read_aloud": "Count the paper clips. How long is the pen?",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": "It is ___ paper clips long.",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -5698,7 +5570,7 @@
         "url": "/lessons/k-measure-length-using-objects/",
         "slug": "k-measure-length-using-objects",
         "week": "W14",
-        "problem": "You Do 6",
+        "problem": "You Do 4",
         "helper": "meas"
        },
        "how": "as in the lesson, no number to change",
@@ -5990,7 +5862,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -6002,8 +5874,8 @@
         "1.OA.B.3",
         "1.OA.B.4"
        ],
-       "prompt": "Cross out the wrong facts.",
-       "form_prompt": "Cross out the wrong facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Write the fact family for 8, 7 and 15.",
+       "form_prompt": "Write the fact family for 8, 7 and 15. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -6011,14 +5883,14 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "Cross out 6 − 4 = 10 and 4 − 10 = 6",
-       "answer_full": "Cross out 6 − 4 = 10 and 4 − 10 = 6.",
+       "paper_answer": "8 + 7 = 15",
+       "answer_full": "8 + 7 = 15 · 7 + 8 = 15 · 15 − 8 = 7 · 15 − 7 = 8",
        "points": 1,
-       "help": "Cross out the wrong facts.",
-       "read_aloud": "Cross out the wrong facts.",
+       "help": "Write the fact family for 8, 7 and 15. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
+       "read_aloud": "Write the fact family for 8, 7 and 15. What numbers are missing in the number sentence? What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "4 + 6 = 10 10 = 6 + 4 6 − 4 = 10 4 − 10 = 6",
-       "scoring": "auto",
+       "answer_line": "8 + ___ = 15 7 + ___ = 15 15 − 8 = ___ 15 − 7 = ___",
+       "scoring": "teacher",
        "picture": false,
        "image": null,
        "picture_ref": null,
@@ -6028,14 +5900,15 @@
         "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
         "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
         "week": "W20",
-        "problem": "You Do 5",
+        "problem": "Exit ticket 1",
         "helper": ""
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "3": "4",
-        "7": "6"
+        "8": "7",
+        "9": "8",
+        "17": "15"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6051,38 +5924,35 @@
         "1.OA.B.4",
         "1.NBT.C.4"
        ],
-       "prompt": "Find 4 + 2. Then find 40 + 20.",
-       "form_prompt": "Find 4 + 2. Then find 40 + 20. 4 + 2 = (a) ___ 40 + 20 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Find 6 + 3. Then find 60 + 30.",
+       "form_prompt": "Find 6 + 3. Then find 60 + 30. 6 + 3 = (a) ___ 60 + 30 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 60",
+       "answer": "9; 90",
        "accept": [
-        "6; 60",
-        "6, 60"
+        "9; 90",
+        "9, 90"
        ],
-       "paper_answer": "60",
-       "answer_full": "6 · 60",
+       "paper_answer": "90",
+       "answer_full": "9 · 90",
        "points": 1,
-       "help": "Find 4 + 2. Then find 40 + 20. What is 4 plus 2? What is 40 plus 20?",
-       "read_aloud": "Find 4 + 2. Then find 40 + 20. What is 4 plus 2? What is 40 plus 20?",
+       "help": "Find 6 + 3. Then find 60 + 30. What is 6 plus 3? What is 60 plus 30?",
+       "read_aloud": "Find 6 + 3. Then find 60 + 30. What is 6 plus 3? What is 60 plus 30?",
        "model_boxes": false,
-       "answer_line": "4 + 2 = ___ 40 + 20 = ___",
+       "answer_line": "6 + 3 = ___ 60 + 30 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-priority/w20.html",
-        "cell": "youdo-1"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G1_Related_facts",
         "title": "Related facts",
         "url": "/lessons/g1-related-facts/",
         "slug": "g1-related-facts",
         "week": "W20",
-        "problem": "You Do 1",
-        "helper": "pair"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -6492,37 +6362,35 @@
         "1.OA.B.4",
         "1.NBT.C.4"
        ],
-       "prompt": "Find the wholes.",
-       "form_prompt": "Find the wholes.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Complete. Use the same 3 numbers.",
+       "form_prompt": "Complete. Use the same 3 numbers. (a) ___ + 4 = 11 11 − 4 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "8",
+       "answer": "7; 7",
        "accept": [
-        "8"
+        "7; 7",
+        "7, 7"
        ],
-       "paper_answer": "8",
-       "answer_full": "8 · 80",
+       "paper_answer": "7",
+       "answer_full": "7 · 7",
        "points": 1,
-       "help": "Find the wholes.",
-       "read_aloud": "Find the wholes.",
+       "help": "Complete. Use the same 3 numbers. What number is missing in box plus 4 equals 11? What is 11 minus 4?",
+       "read_aloud": "Complete. Use the same 3 numbers. What number is missing in box plus 4 equals 11? What is 11 minus 4?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ + 4 = 11 11 − 4 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g1-priority/w21.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G1_Related_facts",
         "title": "Related facts",
         "url": "/lessons/g1-related-facts/",
         "slug": "g1-related-facts",
         "week": "W20",
-        "problem": "You Do 3",
-        "helper": "side_by_side"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -6643,7 +6511,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 5
      },
      "items": [
       {
@@ -6652,25 +6520,25 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "1.OA.D.8",
-        "1.OA.C.6"
+        "1.OA.A.2",
+        "1.OA.B.3"
        ],
-       "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 8 + ___ = 15",
+       "prompt": "Work it out.",
+       "form_prompt": "Work it out.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "12",
        "accept": [
-        "7"
+        "12"
        ],
-       "paper_answer": "7",
-       "answer_full": "7",
+       "paper_answer": "12",
+       "answer_full": "12",
        "points": 1,
-       "help": "Find the missing number. What number is missing in 8 plus box equals 15?",
-       "read_aloud": "Find the missing number. What number is missing in 8 plus box equals 15?",
+       "help": "Work it out.",
+       "read_aloud": "Work it out.",
        "model_boxes": false,
-       "answer_line": "8 + ___ = 15",
+       "answer_line": "9 + 2 + 1 =",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -6681,7 +6549,7 @@
         "url": "/lessons/g1-add-three-1-digit-numbers/",
         "slug": "g1-add-three-1-digit-numbers",
         "week": "W22",
-        "problem": "Exit ticket 2",
+        "problem": "You Do 2",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -6705,8 +6573,8 @@
         "1.OA.B.3",
         "1.OA.B.4"
        ],
-       "prompt": "Use the bond to 10.",
-       "form_prompt": "Use the bond to 10. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Cross out the wrong facts.",
+       "form_prompt": "Cross out the wrong facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -6714,13 +6582,13 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "14",
-       "answer_full": "20 · 14",
+       "paper_answer": "Cross out 6 − 4 = 10 and 4 − 10 = 6",
+       "answer_full": "Cross out 6 − 4 = 10 and 4 − 10 = 6.",
        "points": 1,
-       "help": "Use the bond to 10. What is 14 plus 6? What is 20 minus 6?",
-       "read_aloud": "Use the bond to 10. What is 14 plus 6? What is 20 minus 6?",
+       "help": "Cross out the wrong facts.",
+       "read_aloud": "Cross out the wrong facts.",
        "model_boxes": false,
-       "answer_line": "4 + 6 = 10 14 + 6 = ___ 20 − 6 = ___",
+       "answer_line": "4 + 6 = 10 10 = 6 + 4 6 − 4 = 10 4 − 10 = 6",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -6731,15 +6599,14 @@
         "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
         "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
         "week": "W20",
-        "problem": "You Do 6",
+        "problem": "You Do 5",
         "helper": ""
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
         "3": "4",
-        "7": "6",
-        "13": "14"
+        "7": "6"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6935,21 +6802,21 @@
         "1.OA.D.7"
        ],
        "prompt": "Write <, > or =.",
-       "form_prompt": "Write <, > or =. 6 + 12 ___ 5 + 12",
+       "form_prompt": "Write <, > or =. 20 + 3 ___ 19 + 4",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": ">",
+       "answer": "=",
        "accept": [
-        ">"
+        "="
        ],
-       "paper_answer": "6 + 12 > 5 + 12",
-       "answer_full": "6 + 12 > 5 + 12",
+       "paper_answer": "20 + 3 = 19 + 4",
+       "answer_full": "20 + 3 = 19 + 4 (23 = 23)",
        "points": 1,
-       "help": "Write <, > or =. What number is missing in 6 plus 12 box 5 plus 12?",
-       "read_aloud": "Write <, > or =. What number is missing in 6 plus 12 box 5 plus 12?",
+       "help": "Write <, > or =. What number is missing in 20 plus 3 box 19 plus 4?",
+       "read_aloud": "Write <, > or =. What number is missing in 20 plus 3 box 19 plus 4?",
        "model_boxes": false,
-       "answer_line": "6 + 12 ___ 5 + 12",
+       "answer_line": "20 + 3 ___ 19 + 4",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -6960,15 +6827,17 @@
         "url": "/lessons/g1-compare-number-sentences/",
         "slug": "g1-compare-number-sentences",
         "week": "W23",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "4": "5",
-        "7": "6",
-        "22": "12"
+        "4": "3",
+        "5": "4",
+        "29": "19",
+        "34": "23",
+        "30": "20"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7090,17 +6959,17 @@
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "12",
+       "answer": "17",
        "accept": [
-        "12"
+        "17"
        ],
-       "paper_answer": "12",
-       "answer_full": "12",
+       "paper_answer": "17",
+       "answer_full": "17",
        "points": 1,
        "help": "Work it out.",
        "read_aloud": "Work it out.",
        "model_boxes": false,
-       "answer_line": "9 + 2 + 1 =",
+       "answer_line": "6 + 4 + 7 =",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -7111,7 +6980,7 @@
         "url": "/lessons/g1-add-three-1-digit-numbers/",
         "slug": "g1-add-three-1-digit-numbers",
         "week": "W22",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",

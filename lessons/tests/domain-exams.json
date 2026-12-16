@@ -52,7 +52,7 @@
    "lessons": 32,
    "gate": {
     "fail": 0,
-    "warn": 24
+    "warn": 27
    }
   },
   {
@@ -90,10 +90,10 @@
     "K.NBT.A.1"
    ],
    "standards_uncovered": [],
-   "lessons": 7,
+   "lessons": 8,
    "gate": {
     "fail": 0,
-    "warn": 12
+    "warn": 14
    }
   },
   {
@@ -186,10 +186,10 @@
     "K.G.B.6"
    ],
    "standards_uncovered": [],
-   "lessons": 13,
+   "lessons": 16,
    "gate": {
     "fail": 0,
-    "warn": 26
+    "warn": 36
    }
   },
   {
@@ -217,7 +217,7 @@
    "items": 10,
    "minutes": 15,
    "pages": {
-    "pre": 3,
+    "pre": 4,
     "post": 4
    },
    "standards_taught": [
@@ -318,7 +318,7 @@
    "minutes": 14,
    "pages": {
     "pre": 3,
-    "post": 3
+    "post": 4
    },
    "standards_taught": [
     "1.G.A.1",
@@ -436,7 +436,7 @@
    "lessons": 14,
    "gate": {
     "fail": 0,
-    "warn": 21
+    "warn": 19
    }
   },
   {
@@ -465,7 +465,7 @@
    "minutes": 25,
    "pages": {
     "pre": 4,
-    "post": 5
+    "post": 4
    },
    "standards_taught": [
     "2.NBT.A.1",
@@ -493,7 +493,7 @@
    "lessons": 41,
    "gate": {
     "fail": 0,
-    "warn": 41
+    "warn": 43
    }
   },
   {
@@ -594,10 +594,10 @@
     "2.G.A.3"
    ],
    "standards_uncovered": [],
-   "lessons": 8,
+   "lessons": 9,
    "gate": {
     "fail": 0,
-    "warn": 18
+    "warn": 20
    }
   },
   {
@@ -717,8 +717,8 @@
    "items": 16,
    "minutes": 30,
    "pages": {
-    "pre": 4,
-    "post": 4
+    "pre": 5,
+    "post": 5
    },
    "standards_taught": [
     "3.OA.A.1",
@@ -746,7 +746,7 @@
    "lessons": 39,
    "gate": {
     "fail": 0,
-    "warn": 55
+    "warn": 59
    }
   },
   {
@@ -820,7 +820,7 @@
    "minutes": 30,
    "pages": {
     "pre": 5,
-    "post": 4
+    "post": 5
    },
    "standards_taught": [
     "3.MD.A.1",
@@ -843,10 +843,10 @@
     "3.MD.D.8"
    ],
    "standards_uncovered": [],
-   "lessons": 36,
+   "lessons": 38,
    "gate": {
     "fail": 0,
-    "warn": 41
+    "warn": 46
    }
   },
   {
@@ -937,10 +937,10 @@
     "4.NBT.B.6"
    ],
    "standards_uncovered": [],
-   "lessons": 37,
+   "lessons": 40,
    "gate": {
     "fail": 0,
-    "warn": 35
+    "warn": 43
    }
   },
   {
@@ -990,10 +990,10 @@
     "4.NF.C.7"
    ],
    "standards_uncovered": [],
-   "lessons": 42,
+   "lessons": 44,
    "gate": {
     "fail": 0,
-    "warn": 52
+    "warn": 64
    }
   },
   {
@@ -1088,10 +1088,10 @@
     "4.MD.C.7"
    ],
    "standards_uncovered": [],
-   "lessons": 25,
+   "lessons": 26,
    "gate": {
     "fail": 0,
-    "warn": 32
+    "warn": 36
    }
   },
   {
@@ -1140,7 +1140,7 @@
    "lessons": 15,
    "gate": {
     "fail": 0,
-    "warn": 20
+    "warn": 18
    }
   },
   {
@@ -1190,10 +1190,10 @@
     "5.NBT.B.7"
    ],
    "standards_uncovered": [],
-   "lessons": 33,
+   "lessons": 34,
    "gate": {
     "fail": 0,
-    "warn": 40
+    "warn": 46
    }
   },
   {
@@ -1243,10 +1243,10 @@
     "5.NF.B.7"
    ],
    "standards_uncovered": [],
-   "lessons": 18,
+   "lessons": 20,
    "gate": {
     "fail": 0,
-    "warn": 28
+    "warn": 31
    }
   },
   {
@@ -1339,7 +1339,7 @@
     "5.G.B.4"
    ],
    "standards_uncovered": [],
-   "lessons": 6,
+   "lessons": 7,
    "gate": {
     "fail": 0,
     "warn": 20
@@ -1387,7 +1387,7 @@
    "lessons": 8,
    "gate": {
     "fail": 0,
-    "warn": 9
+    "warn": 7
    }
   }
  ]

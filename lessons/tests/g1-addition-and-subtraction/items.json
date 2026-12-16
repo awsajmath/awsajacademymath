@@ -1212,7 +1212,7 @@
     {
      "id": "G1_Add_and_subtract_10s",
      "title": "Add and subtract 10s",
-     "week": "W06",
+     "week": "W07",
      "codes": [
       "1.NBT.C.4",
       "1.NBT.C.6"
@@ -1585,7 +1585,7 @@
         "id": "G1_Add_and_subtract_10s",
         "title": "Add and subtract 10s",
         "url": "/lessons/g1-add-and-subtract-10s/",
-        "week": "W06",
+        "week": "W07",
         "problem": "Exit ticket 1",
         "helper": "to_chart"
        },
@@ -2005,7 +2005,7 @@
         "id": "G1_Add_and_subtract_10s",
         "title": "Add and subtract 10s",
         "url": "/lessons/g1-add-and-subtract-10s/",
-        "week": "W06",
+        "week": "W07",
         "problem": "You Do 2",
         "helper": "packs"
        },
@@ -2312,7 +2312,7 @@
     {
      "id": "G1_Bonds_to_100_tens",
      "title": "Bonds to 100 (tens)",
-     "week": "W05",
+     "week": "W03",
      "codes": [
       "1.NBT.B.2",
       "1.NBT.C.4",
@@ -2323,7 +2323,7 @@
     {
      "id": "G1_Add_across_a_10",
      "title": "Add across a 10",
-     "week": "W05",
+     "week": "W04",
      "codes": [
       "1.NBT.C.4",
       "1.OA.C.6"
@@ -2333,7 +2333,7 @@
     {
      "id": "G1_10_more_10_less",
      "title": "10 more, 10 less",
-     "week": "W05",
+     "week": "W04",
      "codes": [
       "1.NBT.C.5"
      ],
@@ -2342,7 +2342,7 @@
     {
      "id": "G1_Add_and_subtract_10s",
      "title": "Add and subtract 10s",
-     "week": "W06",
+     "week": "W05",
      "codes": [
       "1.NBT.C.4",
       "1.NBT.C.6"
@@ -2352,7 +2352,7 @@
     {
      "id": "G1_Add_two_2digit_not_across_10",
      "title": "Add two 2-digit numbers (not across a 10)",
-     "week": "W06",
+     "week": "W05",
      "codes": [
       "1.NBT.C.4"
      ],
@@ -2370,7 +2370,7 @@
     {
      "id": "G1_Mixed_addition_and_subtraction",
      "title": "Mixed addition and subtraction",
-     "week": "W07",
+     "week": "W06",
      "codes": [
       "1.NBT.C.4",
       "1.OA.A.1"
@@ -2399,18 +2399,6 @@
      "tested": true
     },
     {
-     "id": "G1_Related_facts",
-     "title": "Related facts",
-     "week": "W21",
-     "codes": [
-      "1.OA.B.4",
-      "1.NBT.C.4",
-      "1.NBT.C.6",
-      "1.OA.B.3"
-     ],
-     "tested": false
-    },
-    {
      "id": "G1_Add_and_subtract_1s",
      "title": "Add and subtract 1s",
      "week": "W21",
@@ -2424,7 +2412,7 @@
     {
      "id": "G1_Add_by_making_10",
      "title": "Add by making 10",
-     "week": "W23",
+     "week": "W22",
      "codes": [
       "1.OA.B.3",
       "1.OA.C.6"
@@ -2448,20 +2436,11 @@
       "1.OA.D.7"
      ],
      "tested": true
-    },
-    {
-     "id": "G1_Missing_number_problems",
-     "title": "Missing number problems",
-     "week": "W23",
-     "codes": [
-      "1.OA.D.8"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 14,
+    "warn": 11,
     "findings": [
      {
       "level": "WARN",
@@ -2483,12 +2462,6 @@
      },
      {
       "level": "WARN",
-      "where": "G1.OA.1 Essential pre 9",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Missing_number_problems as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G1.OA.1 Essential post 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 6 of G1_10_more_10_less as the lesson has it"
@@ -2507,21 +2480,15 @@
      },
      {
       "level": "WARN",
-      "where": "G1.OA.1 Essential post 9",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Missing_number_problems as the lesson has it"
+      "where": "G1.OA.1 Essential",
+      "rule": "sampled",
+      "msg": "\"Add across a 10\" (G1_Add_across_a_10, W04) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Add across a 10\" (G1_Add_across_a_10, W05) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.OA.1 Essential",
-      "rule": "sampled",
-      "msg": "\"Add two 2-digit numbers (not across a 10)\" (G1_Add_two_2digit_not_across_10, W06) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add two 2-digit numbers (not across a 10)\" (G1_Add_two_2digit_not_across_10, W05) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -2533,13 +2500,7 @@
       "level": "WARN",
       "where": "G1.OA.1 Essential",
       "rule": "sampled",
-      "msg": "\"Related facts\" (G1_Related_facts, W21) has no item: the 8-minute test samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.OA.1 Essential",
-      "rule": "sampled",
-      "msg": "\"Add by making 10\" (G1_Add_by_making_10, W23) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Add by making 10\" (G1_Add_by_making_10, W22) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -2555,7 +2516,7 @@
      "paper": "g1-addition-and-subtraction/essential-pre.pdf",
      "key": "g1-addition-and-subtraction/essential-pre-key.pdf",
      "pages": 7,
-     "minutes": 9,
+     "minutes": 8,
      "items": [
       {
        "id": "G1_OA_1-essential-pre-1",
@@ -2589,7 +2550,7 @@
         "id": "G1_Bonds_to_100_tens",
         "title": "Bonds to 100 (tens)",
         "url": "/lessons/g1-bonds-to-100-tens/",
-        "week": "W05",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "rek"
        },
@@ -2632,7 +2593,7 @@
         "id": "G1_10_more_10_less",
         "title": "10 more, 10 less",
         "url": "/lessons/g1-10-more-10-less/",
-        "week": "W05",
+        "week": "W04",
         "problem": "You Do 1",
         "helper": "ml_table"
        },
@@ -2672,7 +2633,7 @@
         "id": "G1_Add_and_subtract_10s",
         "title": "Add and subtract 10s",
         "url": "/lessons/g1-add-and-subtract-10s/",
-        "week": "W06",
+        "week": "W05",
         "problem": "Exit ticket 1",
         "helper": "to_chart"
        },
@@ -2712,7 +2673,7 @@
         "id": "G1_Mixed_addition_and_subtraction",
         "title": "Mixed addition and subtraction",
         "url": "/lessons/g1-mixed-addition-and-subtraction/",
-        "week": "W07",
+        "week": "W06",
         "problem": "You Do 1",
         "helper": "Name"
        },
@@ -2888,55 +2849,17 @@
         "4": "6",
         "5": "7"
        }
-      },
-      {
-       "id": "G1_OA_1-essential-pre-9",
-       "n": 9,
-       "ccss": [
-        "1.OA.D.8"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.D.8",
-       "prompt": "Find the missing number. Make both sides the same.",
-       "form_prompt": "Find the missing number. Make both sides the same. 10 + 4 = 12 + ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2",
-       "points": 1,
-       "help": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "10 + 4 = 12 + ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-9.png",
-       "source_lesson": {
-        "id": "G1_Missing_number_problems",
-        "title": "Missing number problems",
-        "url": "/lessons/g1-missing-number-problems/",
-        "week": "W23",
-        "problem": "You Do 1",
-        "helper": "frames"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
       }
      ],
      "part1_items": 8,
-     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 17"
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 16"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g1-addition-and-subtraction/essential-post.pdf",
      "key": "g1-addition-and-subtraction/essential-post-key.pdf",
      "pages": 4,
-     "minutes": 9,
+     "minutes": 8,
      "items": [
       {
        "id": "G1_OA_1-essential-post-1",
@@ -2970,7 +2893,7 @@
         "id": "G1_Bonds_to_100_tens",
         "title": "Bonds to 100 (tens)",
         "url": "/lessons/g1-bonds-to-100-tens/",
-        "week": "W05",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "rek"
        },
@@ -3013,7 +2936,7 @@
         "id": "G1_10_more_10_less",
         "title": "10 more, 10 less",
         "url": "/lessons/g1-10-more-10-less/",
-        "week": "W05",
+        "week": "W04",
         "problem": "You Do 6",
         "helper": "ml_table"
        },
@@ -3053,7 +2976,7 @@
         "id": "G1_Add_and_subtract_10s",
         "title": "Add and subtract 10s",
         "url": "/lessons/g1-add-and-subtract-10s/",
-        "week": "W06",
+        "week": "W05",
         "problem": "You Do 2",
         "helper": "packs"
        },
@@ -3093,7 +3016,7 @@
         "id": "G1_Mixed_addition_and_subtraction",
         "title": "Mixed addition and subtraction",
         "url": "/lessons/g1-mixed-addition-and-subtraction/",
-        "week": "W07",
+        "week": "W06",
         "problem": "You Do 2",
         "helper": "base10"
        },
@@ -3270,44 +3193,6 @@
         "4": "3",
         "5": "4"
        }
-      },
-      {
-       "id": "G1_OA_1-essential-post-9",
-       "n": 9,
-       "ccss": [
-        "1.OA.D.8"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.D.8",
-       "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 20 + 9 = 25 + ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "4",
-       "points": 1,
-       "help": "Say: \"Find the missing number.\" Read the answer line: \"20 + 9 = 25 + blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"20 + 9 = 25 + blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "20 + 9 = 25 + ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-9.png",
-       "source_lesson": {
-        "id": "G1_Missing_number_problems",
-        "title": "Missing number problems",
-        "url": "/lessons/g1-missing-number-problems/",
-        "week": "W23",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
       }
      ]
     }

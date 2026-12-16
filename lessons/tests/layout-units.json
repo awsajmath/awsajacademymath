@@ -1,98 +1,614 @@
 {
- "G5.G.1 standard-pre": {
-  "pages": 4,
-  "fail": 0,
-  "warn": 4,
-  "findings": []
- },
- "G5.G.1 standard-post": {
-  "pages": 2,
+ "G1.G.2 standard-pre": {
+  "pages": 5,
   "fail": 0,
   "warn": 3,
   "findings": []
  },
- "G5.G.1 priority-pre": {
-  "pages": 4,
-  "fail": 0,
-  "warn": 4,
-  "findings": []
- },
- "G5.G.1 priority-post": {
-  "pages": 2,
-  "fail": 0,
-  "warn": 3,
-  "findings": []
- },
- "G5.G.1 essential-pre": {
-  "pages": 4,
-  "fail": 0,
-  "warn": 4,
-  "findings": []
- },
- "G5.G.1 essential-post": {
-  "pages": 2,
-  "fail": 0,
-  "warn": 3,
-  "findings": []
- },
- "G5.G.2 standard-pre": {
-  "pages": 2,
+ "G1.G.2 standard-post": {
+  "pages": 3,
   "fail": 0,
   "warn": 2,
   "findings": []
  },
- "G5.G.2 standard-post": {
-  "pages": 2,
+ "G1.G.2 priority-pre": {
+  "pages": 5,
   "fail": 0,
-  "warn": 3,
+  "warn": 4,
   "findings": []
  },
- "G5.G.2 priority-pre": {
-  "pages": 2,
+ "G1.G.2 priority-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 1,
+  "findings": []
+ },
+ "G1.G.2 essential-pre": {
+  "pages": 5,
+  "fail": 0,
+  "warn": 4,
+  "findings": []
+ },
+ "G1.G.2 essential-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 1,
+  "findings": []
+ },
+ "G1.MD.5 standard-pre": {
+  "pages": 3,
   "fail": 0,
   "warn": 2,
   "findings": []
  },
- "G5.G.2 priority-post": {
+ "G1.MD.5 standard-post": {
   "pages": 2,
   "fail": 0,
-  "warn": 3,
+  "warn": 1,
   "findings": []
  },
- "G5.G.2 essential-pre": {
-  "pages": 2,
+ "G1.MD.5 priority-pre": {
+  "pages": 3,
   "fail": 0,
   "warn": 2,
   "findings": []
  },
- "G5.G.2 essential-post": {
+ "G1.MD.5 priority-post": {
   "pages": 2,
   "fail": 0,
-  "warn": 3,
+  "warn": 1,
   "findings": []
  },
- "G5.OA.1 standard-pre": {
-  "pages": 1,
+ "G1.MD.5 essential-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
+ "G1.MD.5 essential-post": {
+  "pages": 3,
   "fail": 0,
   "warn": 0,
   "findings": []
  },
- "G5.OA.1 standard-post": {
-  "pages": 1,
-  "fail": 0,
-  "warn": 0,
-  "findings": []
- },
- "G5.OA.3 standard-pre": {
-  "pages": 4,
+ "G1.NBT.1 standard-pre": {
+  "pages": 6,
   "fail": 0,
   "warn": 8,
   "findings": []
  },
- "G5.OA.3 standard-post": {
+ "G1.NBT.1 standard-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 4,
+  "findings": []
+ },
+ "G1.NBT.1 priority-pre": {
+  "pages": 6,
+  "fail": 0,
+  "warn": 7,
+  "findings": []
+ },
+ "G1.NBT.1 priority-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
+ "G1.NBT.1 essential-pre": {
+  "pages": 5,
+  "fail": 0,
+  "warn": 8,
+  "findings": []
+ },
+ "G1.NBT.1 essential-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 1,
+  "findings": []
+ },
+ "G1.OA.1 standard-pre": {
+  "pages": 7,
+  "fail": 0,
+  "warn": 3,
+  "findings": []
+ },
+ "G1.OA.1 standard-post": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 3,
+  "findings": []
+ },
+ "G1.OA.1 priority-pre": {
+  "pages": 7,
+  "fail": 0,
+  "warn": 3,
+  "findings": []
+ },
+ "G1.OA.1 priority-post": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 3,
+  "findings": []
+ },
+ "G1.OA.1 essential-pre": {
+  "pages": 7,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
+ "G1.OA.1 essential-post": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 1,
+  "findings": []
+ },
+ "G2.G.2 standard-pre": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 3,
+  "findings": []
+ },
+ "G2.G.2 standard-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 0,
+  "findings": []
+ },
+ "G2.G.2 priority-pre": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
+ "G2.G.2 priority-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 0,
+  "findings": []
+ },
+ "G2.G.2 essential-pre": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
+ "G2.G.2 essential-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 0,
+  "findings": []
+ },
+ "G2.MD.5 standard-pre": {
+  "pages": 5,
+  "fail": 0,
+  "warn": 3,
+  "findings": []
+ },
+ "G2.MD.5 standard-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 1,
+  "findings": []
+ },
+ "G2.MD.5 priority-pre": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
+ "G2.MD.5 priority-post": {
+  "pages": 1,
+  "fail": 0,
+  "warn": 0,
+  "findings": []
+ },
+ "G2.MD.5 essential-pre": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 3,
+  "findings": []
+ },
+ "G2.MD.5 essential-post": {
+  "pages": 1,
+  "fail": 0,
+  "warn": 0,
+  "findings": []
+ },
+ "G2.NBT.1 standard-pre": {
+  "pages": 7,
+  "fail": 0,
+  "warn": 6,
+  "findings": []
+ },
+ "G2.NBT.1 standard-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 6,
+  "findings": []
+ },
+ "G2.NBT.1 priority-pre": {
+  "pages": 7,
+  "fail": 0,
+  "warn": 8,
+  "findings": []
+ },
+ "G2.NBT.1 priority-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 5,
+  "findings": []
+ },
+ "G2.NBT.1 essential-pre": {
+  "pages": 7,
+  "fail": 0,
+  "warn": 8,
+  "findings": []
+ },
+ "G2.NBT.1 essential-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 5,
+  "findings": []
+ },
+ "G2.NBT.2 standard-pre": {
+  "pages": 7,
+  "fail": 0,
+  "warn": 3,
+  "findings": []
+ },
+ "G2.NBT.2 standard-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 0,
+  "findings": []
+ },
+ "G2.NBT.2 priority-pre": {
+  "pages": 7,
+  "fail": 0,
+  "warn": 4,
+  "findings": []
+ },
+ "G2.NBT.2 priority-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 1,
+  "findings": []
+ },
+ "G2.NBT.2 essential-pre": {
+  "pages": 7,
+  "fail": 0,
+  "warn": 5,
+  "findings": []
+ },
+ "G2.NBT.2 essential-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 3,
+  "findings": []
+ },
+ "G3.MD.2 standard-pre": {
+  "pages": 7,
+  "fail": 0,
+  "warn": 3,
+  "findings": []
+ },
+ "G3.MD.2 standard-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 1,
+  "findings": []
+ },
+ "G3.MD.2 priority-pre": {
+  "pages": 7,
+  "fail": 0,
+  "warn": 4,
+  "findings": []
+ },
+ "G3.MD.2 priority-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
+ "G3.MD.2 essential-pre": {
+  "pages": 7,
+  "fail": 0,
+  "warn": 3,
+  "findings": []
+ },
+ "G3.MD.2 essential-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 0,
+  "findings": []
+ },
+ "G3.NBT.1 standard-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 6,
+  "findings": []
+ },
+ "G3.NBT.1 standard-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
+ "G3.NBT.1 priority-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 6,
+  "findings": []
+ },
+ "G3.NBT.1 priority-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
+ "G3.NBT.2 standard-pre": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
+ "G3.NBT.2 standard-post": {
+  "pages": 1,
+  "fail": 0,
+  "warn": 0,
+  "findings": []
+ },
+ "G3.NBT.2 priority-pre": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
+ "G3.NBT.2 priority-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 1,
+  "findings": []
+ },
+ "G3.NBT.2 essential-pre": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
+ "G3.NBT.2 essential-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 1,
+  "findings": []
+ },
+ "G3.NF.1 standard-pre": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 4,
+  "findings": []
+ },
+ "G3.NF.1 standard-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 0,
+  "findings": []
+ },
+ "G3.NF.1 priority-pre": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 3,
+  "findings": []
+ },
+ "G3.NF.1 priority-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 3,
+  "findings": []
+ },
+ "G3.NF.1 essential-pre": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
+ "G3.NF.1 essential-post": {
+  "pages": 1,
+  "fail": 0,
+  "warn": 0,
+  "findings": []
+ },
+ "G3.OA.1 standard-pre": {
+  "pages": 5,
+  "fail": 0,
+  "warn": 10,
+  "findings": []
+ },
+ "G3.OA.1 standard-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 5,
+  "findings": []
+ },
+ "G3.OA.1 priority-pre": {
+  "pages": 5,
+  "fail": 0,
+  "warn": 9,
+  "findings": []
+ },
+ "G3.OA.1 priority-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
+ "G3.OA.1 essential-pre": {
+  "pages": 5,
+  "fail": 0,
+  "warn": 9,
+  "findings": []
+ },
+ "G3.OA.1 essential-post": {
   "pages": 2,
   "fail": 0,
   "warn": 6,
+  "findings": []
+ },
+ "G3.OA.2 standard-pre": {
+  "pages": 6,
+  "fail": 0,
+  "warn": 7,
+  "findings": []
+ },
+ "G3.OA.2 standard-post": {
+  "pages": 3,
+  "fail": 0,
+  "warn": 5,
+  "findings": []
+ },
+ "G3.OA.2 priority-pre": {
+  "pages": 6,
+  "fail": 0,
+  "warn": 8,
+  "findings": []
+ },
+ "G3.OA.2 priority-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 3,
+  "findings": []
+ },
+ "G3.OA.2 essential-pre": {
+  "pages": 5,
+  "fail": 0,
+  "warn": 6,
+  "findings": []
+ },
+ "G3.OA.2 essential-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 3,
+  "findings": []
+ },
+ "G4.G.1 standard-pre": {
+  "pages": 5,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
+ "G4.G.1 standard-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 1,
+  "findings": []
+ },
+ "G4.G.1 priority-pre": {
+  "pages": 5,
+  "fail": 0,
+  "warn": 3,
+  "findings": []
+ },
+ "G4.G.1 priority-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 1,
+  "findings": []
+ },
+ "G4.G.1 essential-pre": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
+ "G4.G.1 essential-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 1,
+  "findings": []
+ },
+ "G4.G.2 standard-pre": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 2,
+  "findings": []
+ },
+ "G4.G.2 standard-post": {
+  "pages": 1,
+  "fail": 0,
+  "warn": 0,
+  "findings": []
+ },
+ "G4.MD.1 standard-pre": {
+  "pages": 6,
+  "fail": 0,
+  "warn": 4,
+  "findings": []
+ },
+ "G4.MD.1 standard-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 0,
+  "findings": []
+ },
+ "G4.MD.1 priority-pre": {
+  "pages": 6,
+  "fail": 0,
+  "warn": 4,
+  "findings": []
+ },
+ "G4.MD.1 priority-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 0,
+  "findings": []
+ },
+ "G4.MD.1 essential-pre": {
+  "pages": 6,
+  "fail": 0,
+  "warn": 4,
+  "findings": []
+ },
+ "G4.MD.1 essential-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 1,
+  "findings": []
+ },
+ "G4.MD.3 standard-pre": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 7,
+  "findings": []
+ },
+ "G4.MD.3 standard-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 5,
+  "findings": []
+ },
+ "G4.MD.3 priority-pre": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 7,
+  "findings": []
+ },
+ "G4.MD.3 priority-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 5,
+  "findings": []
+ },
+ "G4.MD.3 essential-pre": {
+  "pages": 4,
+  "fail": 0,
+  "warn": 11,
+  "findings": []
+ },
+ "G4.MD.3 essential-post": {
+  "pages": 2,
+  "fail": 0,
+  "warn": 8,
   "findings": []
  }
 }

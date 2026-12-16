@@ -152,7 +152,7 @@
      "codes": [
       "3.MD.D.8"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -166,11 +166,10 @@
      "codes": [
       "3.MD.D.8"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
-      "P",
-      "E"
+      "P"
      ]
     },
     {
@@ -192,11 +191,10 @@
      "codes": [
       "3.MD.D.8"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
-      "P",
-      "E"
+      "P"
      ]
     },
     {
@@ -230,7 +228,7 @@
      "codes": [
       "3.MD.A.2"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -247,8 +245,7 @@
      "tested": false,
      "pacings": [
       "S",
-      "P",
-      "E"
+      "P"
      ]
     },
     {
@@ -258,11 +255,10 @@
      "codes": [
       "3.MD.A.2"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
-      "P",
-      "E"
+      "P"
      ]
     },
     {
@@ -288,9 +284,7 @@
      ],
      "tested": true,
      "pacings": [
-      "S",
-      "P",
-      "E"
+      "S"
      ]
     },
     {
@@ -302,8 +296,7 @@
      ],
      "tested": false,
      "pacings": [
-      "S",
-      "P"
+      "S"
      ]
     },
     {
@@ -519,11 +512,38 @@
       "P",
       "E"
      ]
+    },
+    {
+     "id": "G3_Polygons",
+     "title": "Polygons",
+     "week": "W29",
+     "codes": [
+      "3.G.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Triangles",
+     "title": "Triangles",
+     "week": "W29",
+     "codes": [
+      "3.G.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 41,
+    "warn": 46,
     "findings": [
      {
       "level": "WARN",
@@ -553,37 +573,49 @@
       "level": "WARN",
       "where": "DOMAIN.G3.MD Domain pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Perimeter_of_rectilinear_shapes as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G3_Perimeter_of_a_rectangle as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain pre 8",
+      "where": "DOMAIN.G3.MD Domain pre 7",
       "rule": "alignment",
-      "msg": "G2_Measure_capacity_and_volume_in_litres_and_millilitres is a G2 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
+      "msg": "G2_Use_scales is a G2 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain pre 10",
+      "where": "DOMAIN.G3.MD Domain pre 9",
       "rule": "alignment",
       "msg": "G2_Add_and_subtract_mass is a G2 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain pre 11",
+      "where": "DOMAIN.G3.MD Domain pre 10",
       "rule": "alignment",
       "msg": "G2_Tell_the_time_to_the_minute is a G2 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain pre 14",
+      "where": "DOMAIN.G3.MD Domain pre 13",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_Comparison_sum_and_difference as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain pre 16",
+      "where": "DOMAIN.G3.MD Domain pre 15",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain pre 16",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "coverage",
+      "msg": "3.G.A.1: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
@@ -613,37 +645,43 @@
       "level": "WARN",
       "where": "DOMAIN.G3.MD Domain post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Perimeter_of_rectilinear_shapes as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Perimeter_of_a_rectangle as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain post 8",
+      "where": "DOMAIN.G3.MD Domain post 7",
       "rule": "alignment",
-      "msg": "G2_Measure_capacity_and_volume_in_litres_and_millilitres is a G2 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
+      "msg": "G2_Use_scales is a G2 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain post 10",
+      "where": "DOMAIN.G3.MD Domain post 9",
       "rule": "alignment",
       "msg": "G2_Add_and_subtract_mass is a G2 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain post 11",
+      "where": "DOMAIN.G3.MD Domain post 10",
       "rule": "alignment",
       "msg": "G2_Tell_the_time_to_the_minute is a G2 lesson, not G3 (placed in this grade by the locked pacing, with an on-grade code)"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain post 14",
+      "where": "DOMAIN.G3.MD Domain post 13",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Comparison_sum_and_difference as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G3.MD Domain post 16",
+      "where": "DOMAIN.G3.MD Domain post 15",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G3_Build_a_line_plot_from_inch_measurements as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain post 16",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Polygons as the lesson has it"
      },
      {
       "level": "WARN",
@@ -673,13 +711,19 @@
       "level": "WARN",
       "where": "DOMAIN.G3.MD Domain",
       "rule": "sampled",
-      "msg": "\"Perimeter of a rectangle\" (G3_Perimeter_of_a_rectangle, W21) has no item: the exam samples the lessons"
+      "msg": "\"Perimeter of rectilinear shapes\" (G3_Perimeter_of_rectilinear_shapes, W21) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G3.MD Domain",
       "rule": "sampled",
       "msg": "\"Find missing lengths in rectilinear shapes\" (G3_Find_missing_lengths_in_rectilinear_shapes, W21) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Calculate the perimeter of rectilinear shapes\" (G3_Calculate_the_perimeter_of_rectilinear_shapes, W21) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -697,13 +741,13 @@
       "level": "WARN",
       "where": "DOMAIN.G3.MD Domain",
       "rule": "sampled",
-      "msg": "\"Use scales\" (G2_Use_scales, W22) has no item: the exam samples the lessons"
+      "msg": "\"Measure mass in kilograms and grams\" (G2_Measure_mass_in_kilograms_and_grams, W22) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G3.MD Domain",
       "rule": "sampled",
-      "msg": "\"Measure mass in kilograms and grams\" (G2_Measure_mass_in_kilograms_and_grams, W22) has no item: the exam samples the lessons"
+      "msg": "\"Measure capacity and volume in liters and milliliters\" (G2_Measure_capacity_and_volume_in_litres_and_millilitres, W23) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -770,6 +814,12 @@
       "where": "DOMAIN.G3.MD Domain",
       "rule": "sampled",
       "msg": "\"Interpret charts\" (G3_Interpret_charts, W27) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G3.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Triangles\" (G3_Triangles, W29) has no problem that makes an assessment item"
      }
     ]
    },
@@ -1044,33 +1094,33 @@
        ],
        "review": false,
        "ccss_label": "3.MD.D.8",
-       "prompt": "Find the perimeter.",
-       "form_prompt": "Find the perimeter. The perimeter is ___ cm.",
+       "prompt": "The perimeter is 30 cm. Find the width.",
+       "form_prompt": "The perimeter is 30 cm. Find the width. The width is ___ cm.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "24",
+       "answer": "4",
        "accept": [
-        "24"
+        "4"
        ],
-       "paper_answer": "24 cm",
-       "answer_full": "24 cm (6 sides)",
+       "paper_answer": "4 cm",
+       "answer_full": "4 cm",
        "points": 1,
-       "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The perimeter is 30 cm. Find the width.\" Point to the picture. Read the answer line: \"The width is blank cm.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The perimeter is 30 cm. Find the width.\" Point to the picture. Read the answer line: \"The width is blank cm.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The perimeter is ___ cm.",
+       "answer_line": "The width is ___ cm.",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-6.png",
        "source_lesson": {
-        "id": "G3_Perimeter_of_rectilinear_shapes",
-        "title": "Perimeter of rectilinear shapes",
-        "url": "/lessons/g3-perimeter-of-rectilinear-shapes/",
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
         "week": "W21",
-        "problem": "Exit ticket 1",
-        "helper": "lab",
-        "slug": "g3-perimeter-of-rectilinear-shapes"
+        "problem": "Exit ticket 2",
+        "helper": "rect",
+        "slug": "g3-perimeter-of-a-rectangle"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1090,43 +1140,42 @@
        "id": "DOMAIN_G3_MD-domain-pre-7",
        "n": 7,
        "ccss": [
-        "3.MD.D.8"
+        "3.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "3.MD.D.8",
-       "prompt": "A rectangle is 8 cm long and 3 cm wide. Find the perimeter.",
-       "form_prompt": "A rectangle is 8 cm long and 3 cm wide. Find the perimeter. Perimeter = ___ cm",
+       "ccss_label": "3.MD.A.2",
+       "prompt": "Write the number the arrow points to.",
+       "form_prompt": "Write the number the arrow points to.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "22",
+       "answer": "30",
        "accept": [
-        "22"
+        "30"
        ],
-       "paper_answer": "22 cm",
-       "answer_full": "22 cm",
+       "paper_answer": "30",
+       "answer_full": "30",
        "points": 1,
-       "help": "Say: \"A rectangle is 8 cm long and 3 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A rectangle is 8 cm long and 3 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Perimeter = ___ cm",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-7.png",
        "source_lesson": {
-        "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
-        "title": "Calculate the perimeter of rectilinear shapes",
-        "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
-        "week": "W21",
-        "problem": "Exit ticket 2",
-        "helper": "Constant",
-        "slug": "g3-calculate-the-perimeter-of-rectilinear-shapes"
+        "id": "G2_Use_scales",
+        "title": "Use scales",
+        "url": "/lessons/g2-use-scales/",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": "nline",
+        "slug": "g2-use-scales"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5": "3",
-        "7": "8",
-        "24": "22"
+        "4": "3",
+        "40": "30"
        },
        "pacings": [
         "S",
@@ -1143,58 +1192,6 @@
       {
        "id": "DOMAIN_G3_MD-domain-pre-8",
        "n": 8,
-       "ccss": [
-        "3.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.A.2",
-       "prompt": "Write the volume.",
-       "form_prompt": "Write the volume. ___ mL",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "400",
-       "accept": [
-        "400"
-       ],
-       "paper_answer": "400 mL",
-       "answer_full": "400 mL",
-       "points": 1,
-       "help": "Say: \"Write the volume.\" Point to the picture. Read the answer line: \"blank mL\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the volume.\" Point to the picture. Read the answer line: \"blank mL\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ mL",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-8.png",
-       "source_lesson": {
-        "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
-        "title": "Measure capacity and volume in liters and milliliters",
-        "url": "/lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/",
-        "week": "W23",
-        "problem": "You Do 2",
-        "helper": "J",
-        "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "600": "400"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W19-W29"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G3_MD-domain-pre-9",
-       "n": 9,
        "ccss": [
         "3.MD.A.2"
        ],
@@ -1218,7 +1215,7 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-9.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-8.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -1246,8 +1243,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-pre-10",
-       "n": 10,
+       "id": "DOMAIN_G3_MD-domain-pre-9",
+       "n": 9,
        "ccss": [
         "3.MD.A.2"
        ],
@@ -1271,7 +1268,7 @@
        "answer_line": "100 g + 800 g = ___ g",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-10.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-9.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_mass",
         "title": "Add and subtract mass",
@@ -1288,9 +1285,7 @@
         "800": "900"
        },
        "pacings": [
-        "S",
-        "P",
-        "E"
+        "S"
        ],
        "blocks": [
         {
@@ -1300,8 +1295,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-pre-11",
-       "n": 11,
+       "id": "DOMAIN_G3_MD-domain-pre-10",
+       "n": 10,
        "ccss": [
         "3.MD.A.1"
        ],
@@ -1326,7 +1321,7 @@
        "answer_line": "___ minutes past ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-11.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-10.png",
        "source_lesson": {
         "id": "G2_Tell_the_time_to_the_minute",
         "title": "Tell the time to the minute",
@@ -1354,8 +1349,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-pre-12",
-       "n": 12,
+       "id": "DOMAIN_G3_MD-domain-pre-11",
+       "n": 11,
        "ccss": [
         "3.MD.A.1"
        ],
@@ -1406,8 +1401,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-pre-13",
-       "n": 13,
+       "id": "DOMAIN_G3_MD-domain-pre-12",
+       "n": 12,
        "ccss": [
         "3.MD.B.3"
        ],
@@ -1431,7 +1426,7 @@
        "answer_line": "___ circles",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-13.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-12.png",
        "source_lesson": {
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
@@ -1460,8 +1455,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-pre-14",
-       "n": 14,
+       "id": "DOMAIN_G3_MD-domain-pre-13",
+       "n": 13,
        "ccss": [
         "3.MD.B.3"
        ],
@@ -1485,7 +1480,7 @@
        "answer_line": "___ more hours",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-14.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-13.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
@@ -1510,8 +1505,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-pre-15",
-       "n": 15,
+       "id": "DOMAIN_G3_MD-domain-pre-14",
+       "n": 14,
        "ccss": [
         "3.MD.B.4"
        ],
@@ -1535,7 +1530,7 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-15.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-14.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -1563,8 +1558,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-pre-16",
-       "n": 16,
+       "id": "DOMAIN_G3_MD-domain-pre-15",
+       "n": 15,
        "ccss": [
         "3.MD.B.4"
        ],
@@ -1588,7 +1583,7 @@
        "answer_line": "___ sticks",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-16.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-15.png",
        "source_lesson": {
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",
@@ -1611,6 +1606,56 @@
          "weeks": "W19-W29"
         }
        ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-pre-16",
+       "n": 16,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
+       "prompt": "A regular pentagon has sides of 5 cm. Find the perimeter.",
+       "form_prompt": "A regular pentagon has sides of 5 cm. Find the perimeter. ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "25",
+       "answer_full": "25",
+       "points": 1,
+       "help": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-pre-16.png",
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "week": "W29",
+        "problem": "Exit ticket 2",
+        "helper": "pshape",
+        "slug": "g3-polygons"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
       }
      ],
      "week": "W19"
@@ -1619,7 +1664,7 @@
      "name": "Post-assessment",
      "paper": "domain-g3-md/domain-post.pdf",
      "key": "domain-g3-md/domain-post-key.pdf",
-     "pages": 4,
+     "pages": 5,
      "minutes": 30,
      "items": [
       {
@@ -1885,33 +1930,33 @@
        ],
        "review": false,
        "ccss_label": "3.MD.D.8",
-       "prompt": "Find the perimeter. 1 square = 1 cm.",
-       "form_prompt": "Find the perimeter. 1 square = 1 cm. The perimeter is ___ cm.",
+       "prompt": "Find the perimeter.",
+       "form_prompt": "Find the perimeter. 6 + 2 + 6 + 2 = ___ cm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "16",
        "accept": [
-        "14"
+        "16"
        ],
-       "paper_answer": "14 cm",
-       "answer_full": "14 cm",
+       "paper_answer": "16 cm",
+       "answer_full": "16 cm",
        "points": 1,
-       "help": "Say: \"Find the perimeter. 1 square = 1 cm.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the perimeter. 1 square = 1 cm.\" Point to the picture. Read the answer line: \"The perimeter is blank cm.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 2 + 6 + 2 = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the perimeter.\" Point to the picture. Read the answer line: \"6 + 2 + 6 + 2 = blank cm\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "The perimeter is ___ cm.",
+       "answer_line": "6 + 2 + 6 + 2 = ___ cm",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-6.png",
        "source_lesson": {
-        "id": "G3_Perimeter_of_rectilinear_shapes",
-        "title": "Perimeter of rectilinear shapes",
-        "url": "/lessons/g3-perimeter-of-rectilinear-shapes/",
+        "id": "G3_Perimeter_of_a_rectangle",
+        "title": "Perimeter of a rectangle",
+        "url": "/lessons/g3-perimeter-of-a-rectangle/",
         "week": "W21",
         "problem": "You Do 1",
-        "helper": "gridshape",
-        "slug": "g3-perimeter-of-rectilinear-shapes"
+        "helper": "rect",
+        "slug": "g3-perimeter-of-a-rectangle"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1931,43 +1976,42 @@
        "id": "DOMAIN_G3_MD-domain-post-7",
        "n": 7,
        "ccss": [
-        "3.MD.D.8"
+        "3.MD.A.2"
        ],
        "review": false,
-       "ccss_label": "3.MD.D.8",
-       "prompt": "A rectangle is 9 cm long and 7 cm wide. Find the perimeter.",
-       "form_prompt": "A rectangle is 9 cm long and 7 cm wide. Find the perimeter. Perimeter = ___ cm",
+       "ccss_label": "3.MD.A.2",
+       "prompt": "Write the number the arrow points to.",
+       "form_prompt": "Write the number the arrow points to.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "32",
+       "answer": "60",
        "accept": [
-        "32"
+        "60"
        ],
-       "paper_answer": "32 cm",
-       "answer_full": "32 cm",
+       "paper_answer": "60",
+       "answer_full": "60",
        "points": 1,
-       "help": "Say: \"A rectangle is 9 cm long and 7 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A rectangle is 9 cm long and 7 cm wide. Find the perimeter.\" Read the answer line: \"Perimeter = blank cm\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number the arrow points to.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Perimeter = ___ cm",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-7.png",
        "source_lesson": {
-        "id": "G3_Calculate_the_perimeter_of_rectilinear_shapes",
-        "title": "Calculate the perimeter of rectilinear shapes",
-        "url": "/lessons/g3-calculate-the-perimeter-of-rectilinear-shapes/",
-        "week": "W21",
-        "problem": "Exit ticket 2",
-        "helper": "Constant",
-        "slug": "g3-calculate-the-perimeter-of-rectilinear-shapes"
+        "id": "G2_Use_scales",
+        "title": "Use scales",
+        "url": "/lessons/g2-use-scales/",
+        "week": "W22",
+        "problem": "You Do 2",
+        "helper": "nline",
+        "slug": "g2-use-scales"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5": "7",
-        "7": "9",
-        "24": "32"
+        "4": "6",
+        "40": "60"
        },
        "pacings": [
         "S",
@@ -1984,58 +2028,6 @@
       {
        "id": "DOMAIN_G3_MD-domain-post-8",
        "n": 8,
-       "ccss": [
-        "3.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "3.MD.A.2",
-       "prompt": "Write the volume.",
-       "form_prompt": "Write the volume. ___ mL",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "900",
-       "accept": [
-        "900"
-       ],
-       "paper_answer": "900 mL",
-       "answer_full": "900 mL",
-       "points": 1,
-       "help": "Say: \"Write the volume.\" Point to the picture. Read the answer line: \"blank mL\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the volume.\" Point to the picture. Read the answer line: \"blank mL\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ mL",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-8.png",
-       "source_lesson": {
-        "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
-        "title": "Measure capacity and volume in liters and milliliters",
-        "url": "/lessons/g2-measure-capacity-and-volume-in-litres-and-millilitres/",
-        "week": "W23",
-        "problem": "You Do 2",
-        "helper": "J",
-        "slug": "g2-measure-capacity-and-volume-in-litres-and-millilitres"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "600": "900"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "4",
-         "weeks": "W19-W29"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G3_MD-domain-post-9",
-       "n": 9,
        "ccss": [
         "3.MD.A.2"
        ],
@@ -2059,7 +2051,7 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-9.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-8.png",
        "source_lesson": {
         "id": "G3_Measure_and_estimate_mass_and_liquid_volume",
         "title": "Measure and estimate mass and liquid volume (g, kg, ml, l)",
@@ -2087,8 +2079,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-post-10",
-       "n": 10,
+       "id": "DOMAIN_G3_MD-domain-post-9",
+       "n": 9,
        "ccss": [
         "3.MD.A.2"
        ],
@@ -2112,7 +2104,7 @@
        "answer_line": "200 g + 700 g = ___ g",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-10.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-9.png",
        "source_lesson": {
         "id": "G2_Add_and_subtract_mass",
         "title": "Add and subtract mass",
@@ -2129,9 +2121,7 @@
         "800": "900"
        },
        "pacings": [
-        "S",
-        "P",
-        "E"
+        "S"
        ],
        "blocks": [
         {
@@ -2141,8 +2131,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-post-11",
-       "n": 11,
+       "id": "DOMAIN_G3_MD-domain-post-10",
+       "n": 10,
        "ccss": [
         "3.MD.A.1"
        ],
@@ -2167,7 +2157,7 @@
        "answer_line": "___ minutes past ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-11.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-10.png",
        "source_lesson": {
         "id": "G2_Tell_the_time_to_the_minute",
         "title": "Tell the time to the minute",
@@ -2195,8 +2185,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-post-12",
-       "n": 12,
+       "id": "DOMAIN_G3_MD-domain-post-11",
+       "n": 11,
        "ccss": [
         "3.MD.A.1"
        ],
@@ -2247,8 +2237,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-post-13",
-       "n": 13,
+       "id": "DOMAIN_G3_MD-domain-post-12",
+       "n": 12,
        "ccss": [
         "3.MD.B.3"
        ],
@@ -2272,7 +2262,7 @@
        "answer_line": "___ circles",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-13.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-12.png",
        "source_lesson": {
         "id": "G3_Draw_scaled_picture_and_bar_graphs",
         "title": "Draw scaled picture and bar graphs",
@@ -2301,8 +2291,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-post-14",
-       "n": 14,
+       "id": "DOMAIN_G3_MD-domain-post-13",
+       "n": 13,
        "ccss": [
         "3.MD.B.3"
        ],
@@ -2326,7 +2316,7 @@
        "answer_line": "___ hours",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-14.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-13.png",
        "source_lesson": {
         "id": "G3_Comparison_sum_and_difference",
         "title": "Comparison, sum and difference",
@@ -2351,8 +2341,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-post-15",
-       "n": 15,
+       "id": "DOMAIN_G3_MD-domain-post-14",
+       "n": 14,
        "ccss": [
         "3.MD.B.4"
        ],
@@ -2376,7 +2366,7 @@
        "answer_line": "___ inches",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-15.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-14.png",
        "source_lesson": {
         "id": "G3_Measure_to_the_half_and_quarter_inch",
         "title": "Measure to the half and quarter inch",
@@ -2404,8 +2394,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G3_MD-domain-post-16",
-       "n": 16,
+       "id": "DOMAIN_G3_MD-domain-post-15",
+       "n": 15,
        "ccss": [
         "3.MD.B.4"
        ],
@@ -2429,7 +2419,7 @@
        "answer_line": "___ crayons",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-16.png",
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-15.png",
        "source_lesson": {
         "id": "G3_Build_a_line_plot_from_inch_measurements",
         "title": "Build a line plot from inch measurements",
@@ -2438,6 +2428,56 @@
         "problem": "You Do 1",
         "helper": "lplot",
         "slug": "g3-build-a-line-plot-from-inch-measurements"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W19-W29"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G3_MD-domain-post-16",
+       "n": 16,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "review": false,
+       "ccss_label": "3.MD.D.8",
+       "prompt": "A regular pentagon has sides of 5 cm. Find the perimeter.",
+       "form_prompt": "A regular pentagon has sides of 5 cm. Find the perimeter. ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "25",
+       "answer_full": "25",
+       "points": 1,
+       "help": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A regular pentagon has sides of 5 cm. Find the perimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g3-md/img/DOMAIN_G3_MD-domain-post-16.png",
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "week": "W29",
+        "problem": "Exit ticket 2",
+        "helper": "pshape",
+        "slug": "g3-polygons"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
