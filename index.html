@@ -1027,7 +1027,7 @@ function MaMoreRes({ gid, st, chain, sl, onClose }) {
   const blk = items.find(d => d.block);
   const L = [["teach", "TEACH THE LESSON"], ["practise", "PUPIL PRACTICE"], ["ta", "ASSISTANT PRE-TEACH"], ["extra", "EXTRA"]];
   const grp = (label, col, kids, key, tl) => h("div", { key, className: "mr-g", "data-mr-tail": tl ? 1 : undefined }, h("div", { className: "mr-l", style: { color: col } }, label), h("div", { className: "mr-cs" }, kids));
-  const ws = wsFind(gid, "", st.n);
+  const ws = wsFind(gid, "", st.n) || (sl && window.AwsajWs && window.AwsajWs.extra && window.AwsajWs.extra(sl) ? { c: [], p: [], r: [] } : null);
   const ixl = typeof ixlForLesson === "function" ? ixlForLesson(gid, st.n) : [];
   const cpd = blk && typeof cpdForLesson === "function" ? cpdForLesson(blk.grade.yn, blk.block.n, st.n) : [];
   // even columns (Tim 16 Dec): MW4K sits in the right column under the support lessons; while the right column is the
@@ -1065,7 +1065,7 @@ function MaMoreRes({ gid, st, chain, sl, onClose }) {
         : h("p", { className: "mr-none" }, "No support lessons mapped for this lesson yet."),
       // MathWorksheets4Kids in the right column (Tim 16 Dec: use the right side too, columns even)
       ws ? h("div", { key: "ws", className: "mr-g mr-ws" }, h("div", { className: "mr-l", style: { color: "#2E7D32" } }, "MATHWORKSHEETS4KIDS"),
-        h("div", { "data-ws-lists": 1, ref: el => el && window.AwsajWs && window.AwsajWs.wire(el), dangerouslySetInnerHTML: { __html: window.AwsajWs ? window.AwsajWs.lists(ws, WSD.s, { grid: 1 }) : "" } })) : null,
+        h("div", { "data-ws-lists": 1, ref: el => el && window.AwsajWs && window.AwsajWs.wire(el), dangerouslySetInnerHTML: { __html: window.AwsajWs ? window.AwsajWs.lists(ws, WSD.s, { grid: 1, slug: sl }) : "" } })) : null,
       ...tail.slice(tail.length - mv)));
 }
 // ---- THE lesson row (Tim 16 Dec: "these lesson rows should be standardized across the whole site"): every lesson row on

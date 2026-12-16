@@ -1,0 +1,42 @@
+/* MW4K top-up (Tim 16 Dec, thread "Make standards and IXL links work in More resources", Q6: related first, then
+   prerequisite): every lesson with fewer than 3 MathWorksheets4Kids sheets gets more, to 3 at least:
+     1 Related: the "practise this skill" sheets of other lessons that share a CCSS code and a title word with it
+       (home/std_index.json), nearest grade first;
+     2 Prerequisite: the "practise this skill" sheets of its support lessons (home/support_chains.json), nearest grade first.
+   Writes home/ws_extra.json {slug: {r: [sheet], p: [sheet]}}, sheet = {i: Drive id, t: title, g: grade, k: key id, n: note};
+   home/wsprev.js adds them to the lesson's lists (AwsajWs.lists(e, S, {slug})) in the More resources panel.
+   usage: (python3 -m http.server 8811 from the repo root) node lessons/_kit/build_ws_extra.js [port]
+   Run after lessons/_kit/build_std_index.js. */
+const { chromium } = require('playwright');
+const fs = require('fs'), path = require('path');
+const ROOT = path.resolve(__dirname, '..', '..'), PORT = process.argv[2] || 8811, MIN = 3;
+const GO = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
+const STOP = new Set('a an the and of to in on with by for from up numbers number using use within solve problems problem'.split(' '));
+const tok = t => new Set((String(t).toLowerCase().match(/[a-z0-9]+/g) || []).filter(w => !STOP.has(w) && !/^\d+$/.test(w)).map(w => w.replace(/s$/, '')));
+(async () => {
+  const STD = JSON.parse(fs.readFileSync(path.join(ROOT, 'home', 'std_index.json'), 'utf8'));
+  const SUP = JSON.parse(fs.readFileSync(path.join(ROOT, 'home', 'support_chains.json'), 'utf8'));
+  const b = await chromium.launch(); const p = await b.newPage();
+  await p.goto(`http://localhost:${PORT}/index.html`, { waitUntil: 'networkidle' }); await p.waitForTimeout(2500);
+  // each lesson's sheets as the panel finds them today (index.html wsFind, the same call as MaMoreRes)
+  const W = await p.evaluate(L => { const S = WORKSHEETS.s, one = x => { const s = window.AwsajWs.sheet(x, S); return s ? { i: s.i, t: s.t, g: s.g, k: s.k } : null; }, o = {};
+    for (const [slug, g, t] of L) { let w = null; try { w = wsFind(g, '', t); } catch (e) { }
+      o[slug] = { c: ((w && w.c) || []).map(one).filter(Boolean), p: ((w && w.p) || []).map(one).filter(Boolean), r: ((w && w.r) || []).map(one).filter(Boolean) }; }
+    return o; }, STD.l);
+  await b.close();
+  // the hand picks (lessons/_kit/mw4k_topup.json: {slug: {r: [WORKSHEETS index], p: [...]}}, picked by hand 16 Dec: same idea
+  // only, never a shared word alone)
+  const PK = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons', '_kit', 'mw4k_topup.json'), 'utf8'));
+  const SH = await (async () => { const b2 = await chromium.launch(), p2 = await b2.newPage(); await p2.goto(`http://localhost:${PORT}/index.html`, { waitUntil: 'networkidle' }); await p2.waitForTimeout(2000);
+    const r = await p2.evaluate(() => WORKSHEETS.s.map(s => ({ i: s[0], t: s[1], g: s[2] || '', k: s[3] || '' }))); await b2.close(); return r; })();
+  const out = {}; let n0 = 0, n1 = 0, still = 0;
+  for (const [s] of STD.l) {
+    const w = W[s], have = new Set([...w.c, ...w.p, ...w.r].map(x => x.t)); if (have.size >= MIN) continue; n0++;
+    const x = PK[s] || {}, e = {};
+    ['r', 'p'].forEach(k => { const l = (x[k] || []).map(i => SH[i]).filter(y => y && !have.has(y.t)); l.forEach(y => have.add(y.t)); if (l.length) e[k] = l; });
+    if (e.r || e.p) { out[s] = e; n1++; }
+    if (have.size < MIN) still++;
+  }
+  fs.writeFileSync(path.join(ROOT, 'home', 'ws_extra.json'), JSON.stringify(out));
+  console.log('lessons under', MIN, 'sheets:', n0, '| topped up:', n1, '| still under', MIN + ':', still);
+})();

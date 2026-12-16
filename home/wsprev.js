@@ -48,10 +48,16 @@
 
   // the three lists of one lesson; e: {c, p, r}, each a list of sheets (any form sheet() reads); o.grid: big picture tiles,
   // 3 across, the first 3 of each list shown (the More resources panel)
+  // the hand-picked top-up for lessons with fewer than 3 sheets (Tim 16 Dec: related first, then prerequisite):
+  // home/ws_extra.json {slug: {r: [sheet], p: [sheet]}} (lessons/_kit/build_ws_extra.js), added when o.slug is given
+  const ME = (document.currentScript && document.currentScript.src) || '';
+  let XT = null; fetch(ME.replace(/home\/wsprev\.js.*$/, '') + 'home/ws_extra.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})).then(d => { XT = d; });
+  const extra = slug => (XT && slug && XT[slug]) || null;
   function lists(e, S, o) {
-    const grid = !!(o && o.grid);
-    if (!e) return '';
-    const L = k => (e[k] || []).map(x => sheet(x, S)).filter(Boolean);
+    const grid = !!(o && o.grid), xt = extra(o && o.slug);
+    if (!e && !xt) return '';
+    const L0 = k => (((e || {})[k]) || []).map(x => sheet(x, S)).filter(Boolean);
+    const L = k => { const a = L0(k), b = ((xt || {})[k] || []).filter(y => !a.some(x => x.t === y.t)); return a.concat(b); };
     const c = L('c'), p = L('p'), r = L('r');
     let h = !c.length ? `<div class="ws-none">No worksheet practises this exact skill yet${r.length || p.length ? ', try the related or prerequisite sheets.' : '.'}</div>` : '';
     LISTS.forEach(([k, label, tone, start]) => {
@@ -125,5 +131,5 @@
     el.addEventListener('error', e => { const t = e.target; if (t && t.matches && t.matches('img[data-ws-thumb]')) t.parentNode.innerHTML = '<span class="ws-pdf">PDF</span>'; }, true);
   }
 
-  window.AwsajWs = { sheet, card, lists, wire, fileUrl, thumbUrl, NOTE, hide };
+  window.AwsajWs = { sheet, card, lists, wire, fileUrl, thumbUrl, NOTE, hide, extra };
 })();

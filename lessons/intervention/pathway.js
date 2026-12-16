@@ -242,11 +242,12 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         : `<a class="mr-c${/^★/.test(l.t) || /TWINKL/.test(l.t) ? ' star' : ''}" href="${esc(l.u)}" target="_blank" rel="noopener noreferrer" title="${esc(iaTip(l.tip || ''))}">${esc(ia(l.t))}</a>`).join('')
         : (s.chips || []).map(t => `<span class="mr-c std">${esc(t)}</span>`).join('');
       return `<div class="mr-g" style="--tone:${tone}"${tail ? ' data-mr-tail' : ''} data-clip-sec="${esc(s.h)}"><div class="mr-l" style="color:${tone}">${esc(MR_LAB[s.h] || s.h)}</div><div class="mr-cs">${body}</div></div>`; };
-    const wr = secs.filter(s => !s.ws && /^(TEACH THE LESSON|PUPIL PRACTICE|INSTRUCTIONAL|EXTRA|WHITE ROSE MATHS)/.test(s.h)), rest = secs.filter(s => !s.ws && wr.indexOf(s) < 0), ws = secs.find(s => s.ws);
+    const wr = secs.filter(s => !s.ws && /^(TEACH THE LESSON|PUPIL PRACTICE|INSTRUCTIONAL|EXTRA|WHITE ROSE MATHS)/.test(s.h)), rest = secs.filter(s => !s.ws && wr.indexOf(s) < 0),
+      ws = secs.find(s => s.ws) || (window.AwsajWs && window.AwsajWs.extra && window.AwsajWs.extra(slug) ? { ws: { c: [], p: [], r: [] } } : null);
     const wsBox = (lists, left) => `<div class="mr-g mr-ws"${left ? ' hidden' : ''}><div class="mr-l" style="color:#2E7D32">MATHWORKSHEETS4KIDS${left ? ' · MORE' : ''}</div><div ${left ? 'data-ws-left ' : ''}data-ws-lists>${lists}</div></div>`;
     return `<div class="mr-c1"><div class="mr-h">${CLIP_SVG}MORE RESOURCES<button type="button" class="mr-x" data-mr-close aria-label="Close More resources">×</button></div>` +
       (secs.length ? wr.map(s => grp(s)).join('') + rest.map(s => grp(s, 1)).join('') : '<p class="mr-none">No outside resources for this lesson yet.</p>') + (ws ? wsBox('', 1) : '') + `</div>` +
-      `<div class="mr-c2">${ws ? wsBox(window.AwsajWs ? window.AwsajWs.lists(ws.ws, null, { grid: 1 }) : '') : ''}</div>`;
+      `<div class="mr-c2">${ws ? wsBox(window.AwsajWs ? window.AwsajWs.lists(ws.ws, null, { grid: 1, slug }) : '') : ''}</div>`;
   }
   // even columns: a sheet list moves left while the right is taller, a small group moves right while the left is taller
   function mrEven(P) {

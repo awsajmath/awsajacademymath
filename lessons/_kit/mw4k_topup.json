@@ -1,0 +1,1064 @@
+{
+ "pk-1-less": {
+  "r": [
+   19,
+   183,
+   20
+  ],
+  "p": []
+ },
+ "pk-1-more": {
+  "r": [
+   16,
+   182,
+   20
+  ],
+  "p": []
+ },
+ "pk-bonds-to-10-3-parts": {
+  "r": [
+   381,
+   341
+  ],
+  "p": []
+ },
+ "pk-build-numbers-beyond-10-10-13": {
+  "r": [
+   186,
+   72
+  ],
+  "p": []
+ },
+ "pk-combine-shapes-with-4-sides": {
+  "r": [],
+  "p": [
+   1843
+  ]
+ },
+ "pk-compare-capacity": {
+  "r": [
+   90,
+   296,
+   91
+  ],
+  "p": []
+ },
+ "pk-compare-capacity-spring": {
+  "r": [
+   90,
+   296,
+   91
+  ],
+  "p": []
+ },
+ "pk-compare-mass": {
+  "r": [
+   87,
+   85,
+   89
+  ],
+  "p": []
+ },
+ "pk-compare-mass-spring": {
+  "r": [
+   88,
+   86,
+   89
+  ],
+  "p": []
+ },
+ "pk-composition": {
+  "r": [
+   22
+  ],
+  "p": []
+ },
+ "pk-composition-of-1-5": {
+  "r": [
+   40,
+   52
+  ],
+  "p": []
+ },
+ "pk-composition-of-1-2-and-3": {
+  "r": [
+   40
+  ],
+  "p": []
+ },
+ "pk-composition-of-4-and-5": {
+  "r": [
+   40,
+   52
+  ],
+  "p": []
+ },
+ "pk-composition-of-6-7-and-8": {
+  "r": [
+   198,
+   199
+  ],
+  "p": []
+ },
+ "pk-conceptual-subitising": {
+  "r": [
+   32,
+   341
+  ],
+  "p": []
+ },
+ "pk-conceptual-subitising-to-5": {
+  "r": [
+   52
+  ],
+  "p": []
+ },
+ "pk-continue-patterns-beyond-10-10-13": {
+  "r": [
+   75
+  ],
+  "p": []
+ },
+ "pk-continue-patterns-beyond-10-14-20": {
+  "r": [
+   75
+  ],
+  "p": []
+ },
+ "pk-copy-2-d-shape-pictures": {
+  "r": [
+   140,
+   1842
+  ],
+  "p": []
+ },
+ "pk-copy-and-continue-simple-patterns": {
+  "r": [
+   110
+  ],
+  "p": []
+ },
+ "pk-create-own-maps-and-plans-from-story-situations": {
+  "r": [],
+  "p": [
+   168
+  ]
+ },
+ "pk-create-own-maps-from-familiar-places": {
+  "r": [],
+  "p": [
+   1841
+  ]
+ },
+ "pk-create-own-pattern-rules": {
+  "r": [
+   149
+  ],
+  "p": []
+ },
+ "pk-create-simple-patterns": {
+  "r": [
+   154
+  ],
+  "p": []
+ },
+ "pk-create-sorting-rules": {
+  "r": [
+   503
+  ],
+  "p": []
+ },
+ "pk-decompose-shapes": {
+  "r": [
+   1842,
+   140,
+   538
+  ],
+  "p": []
+ },
+ "pk-deepen-understanding": {
+  "r": [
+   110,
+   148
+  ],
+  "p": []
+ },
+ "pk-double-to-8-find-a-double": {
+  "r": [
+   51,
+   237
+  ],
+  "p": []
+ },
+ "pk-double-to-8-make-a-double": {
+  "r": [
+   237
+  ],
+  "p": []
+ },
+ "pk-doubles-to-10-find-a-double": {
+  "r": [
+   51
+  ],
+  "p": []
+ },
+ "pk-doubles-to-10-make-a-double": {
+  "r": [
+   51,
+   237
+  ],
+  "p": []
+ },
+ "pk-even-and-odd-sharing": {
+  "r": [
+   48,
+   271,
+   393
+  ],
+  "p": []
+ },
+ "pk-explain-shape-arrangements": {
+  "r": [
+   140,
+   1842
+  ],
+  "p": [
+   119
+  ]
+ },
+ "pk-explore-capacity": {
+  "r": [
+   296
+  ],
+  "p": []
+ },
+ "pk-explore-even-and-odd": {
+  "r": [
+   393
+  ],
+  "p": []
+ },
+ "pk-explore-grouping": {
+  "r": [
+   78,
+   49
+  ],
+  "p": []
+ },
+ "pk-explore-height": {
+  "r": [
+   99
+  ],
+  "p": []
+ },
+ "pk-explore-mapping": {
+  "r": [],
+  "p": [
+   1850,
+   1841
+  ]
+ },
+ "pk-explore-own-pattern-rules": {
+  "r": [
+   149
+  ],
+  "p": []
+ },
+ "pk-explore-sharing": {
+  "r": [
+   271,
+   556
+  ],
+  "p": [
+   49
+  ]
+ },
+ "pk-explore-simple-patterns": {
+  "r": [
+   110
+  ],
+  "p": []
+ },
+ "pk-explore-sorting-techniques": {
+  "r": [
+   7
+  ],
+  "p": []
+ },
+ "pk-find-1-2-and-3": {
+  "r": [
+   33
+  ],
+  "p": []
+ },
+ "pk-find-2-d-shapes-within-3-d-shapes": {
+  "r": [
+   118
+  ],
+  "p": [
+   145,
+   119
+  ]
+ },
+ "pk-find-2-d-shapes-within-3-d-shapes-summer": {
+  "r": [
+   118
+  ],
+  "p": [
+   145,
+   119
+  ]
+ },
+ "pk-find-6-7-and-8": {
+  "r": [
+   181
+  ],
+  "p": []
+ },
+ "pk-find-a-balance": {
+  "r": [
+   85
+  ],
+  "p": []
+ },
+ "pk-grouping": {
+  "r": [
+   49
+  ],
+  "p": []
+ },
+ "pk-how-many-did-i-add": {
+  "r": [
+   235
+  ],
+  "p": []
+ },
+ "pk-how-many-did-i-take-away": {
+  "r": [
+   256,
+   212
+  ],
+  "p": []
+ },
+ "pk-introduce-zero": {
+  "r": [
+   1778
+  ],
+  "p": []
+ },
+ "pk-make-arrangements-of-10": {
+  "r": [
+   22
+  ],
+  "p": []
+ },
+ "pk-make-pairs-odd-and-even": {
+  "r": [
+   393
+  ],
+  "p": []
+ },
+ "pk-manipulate-shapes": {
+  "r": [
+   1146
+  ],
+  "p": []
+ },
+ "pk-match-pictures-and-objects": {
+  "r": [
+   2
+  ],
+  "p": []
+ },
+ "pk-my-day-and-night": {
+  "r": [],
+  "p": []
+ },
+ "pk-order-and-sequence-time": {
+  "r": [
+   102,
+   301,
+   304
+  ],
+  "p": []
+ },
+ "pk-patterns-in-the-environment": {
+  "r": [
+   154
+  ],
+  "p": []
+ },
+ "pk-play-with-and-build-doubles": {
+  "r": [
+   51
+  ],
+  "p": []
+ },
+ "pk-replicate-and-build-scenes-and-constructions": {
+  "r": [
+   538
+  ],
+  "p": []
+ },
+ "pk-represent-maps-with-models": {
+  "r": [],
+  "p": [
+   168
+  ]
+ },
+ "pk-rotate-shapes": {
+  "r": [
+   323,
+   1146
+  ],
+  "p": []
+ },
+ "pk-select-shapes-for-a-purpose": {
+  "r": [
+   538
+  ],
+  "p": [
+   119
+  ]
+ },
+ "pk-shapes-in-the-environment": {
+  "r": [
+   118,
+   137
+  ],
+  "p": [
+   119
+  ]
+ },
+ "pk-sharing": {
+  "r": [
+   271,
+   556
+  ],
+  "p": [
+   49
+  ]
+ },
+ "pk-sort-objects-to-a-type": {
+  "r": [
+   7
+  ],
+  "p": []
+ },
+ "pk-subitise-1-2-and-3": {
+  "r": [
+   12,
+   26
+  ],
+  "p": []
+ },
+ "pk-talk-about-time": {
+  "r": [
+   301,
+   305
+  ],
+  "p": []
+ },
+ "pk-use-3-d-shapes-for-tasks": {
+  "r": [
+   538
+  ],
+  "p": [
+   145
+  ]
+ },
+ "pk-verbal-counting-beyond-20": {
+  "r": [
+   272,
+   273
+  ],
+  "p": []
+ },
+ "pk-verbal-counting-patterns": {
+  "r": [
+   74
+  ],
+  "p": []
+ },
+ "pk-visualise-from-different-positions": {
+  "r": [
+   1850
+  ],
+  "p": []
+ },
+ "k-1-more-and-1-less": {
+  "r": [
+   20,
+   286,
+   16,
+   19
+  ],
+  "p": []
+ },
+ "k-1-more-1-less": {
+  "r": [
+   286,
+   20,
+   19,
+   16
+  ],
+  "p": []
+ },
+ "k-add-by-counting-on-within-20": {
+  "r": [
+   230,
+   228,
+   229
+  ],
+  "p": []
+ },
+ "k-add-equal-groups": {
+  "r": [
+   384
+  ],
+  "p": []
+ },
+ "k-compare-volume": {
+  "r": [
+   91
+  ],
+  "p": []
+ },
+ "k-compose-shapes-from-smaller-shapes": {
+  "r": [
+   538
+  ],
+  "p": []
+ },
+ "k-count-backwards-within-10": {
+  "r": [
+   183
+  ],
+  "p": []
+ },
+ "k-count-in-coins": {
+  "r": [
+   434
+  ],
+  "p": [
+   298
+  ]
+ },
+ "k-equal-parts": {
+  "r": [
+   316,
+   728,
+   1107
+  ],
+  "p": []
+ },
+ "k-find-a-half-of-a-quantity": {
+  "r": [
+   271
+  ],
+  "p": [
+   51
+  ]
+ },
+ "k-find-a-half-of-an-object-or-a-shape": {
+  "r": [
+   316,
+   320
+  ],
+  "p": []
+ },
+ "k-find-a-quarter-of-an-object-or-a-shape": {
+  "r": [
+   317,
+   318
+  ],
+  "p": []
+ },
+ "k-full-and-empty": {
+  "r": [
+   296,
+   90
+  ],
+  "p": []
+ },
+ "k-hours-minutes-and-seconds": {
+  "r": [
+   798,
+   796
+  ],
+  "p": []
+ },
+ "k-make-equal-groups-sharing": {
+  "r": [
+   556
+  ],
+  "p": [
+   49
+  ]
+ },
+ "k-ordinal-numbers": {
+  "r": [],
+  "p": []
+ },
+ "k-partition-into-tens-and-ones": {
+  "r": [
+   69,
+   275,
+   278
+  ],
+  "p": []
+ },
+ "k-recognise-a-half-of-a-quantity": {
+  "r": [
+   271
+  ],
+  "p": [
+   51
+  ]
+ },
+ "k-recognise-a-quarter-of-a-quantity": {
+  "r": [
+   271
+  ],
+  "p": []
+ },
+ "k-recognise-and-name-3d-shapes": {
+  "r": [
+   538,
+   537
+  ],
+  "p": []
+ },
+ "k-recognise-notes-us-dollars-cents": {
+  "r": [
+   436
+  ],
+  "p": []
+ },
+ "k-tens-to-100": {
+  "r": [
+   553
+  ],
+  "p": []
+ },
+ "k-the-number-line": {
+  "r": [
+   191
+  ],
+  "p": []
+ },
+ "k-the-number-line-to-100": {
+  "r": [
+   264
+  ],
+  "p": []
+ },
+ "k-unitising": {
+  "r": [
+   400,
+   430
+  ],
+  "p": []
+ },
+ "g1-count-in-fractions-up-to-a-whole": {
+  "r": [
+   735
+  ],
+  "p": []
+ },
+ "g1-count-vertices-on-3d-shapes": {
+  "r": [],
+  "p": []
+ },
+ "g1-divide-by-2": {
+  "r": [
+   576
+  ],
+  "p": []
+ },
+ "g1-estimate-numbers-on-a-number-line": {
+  "r": [
+   622
+  ],
+  "p": []
+ },
+ "g1-find-a-half": {
+  "r": [
+   316
+  ],
+  "p": []
+ },
+ "g1-find-a-quarter": {
+  "r": [
+   316
+  ],
+  "p": []
+ },
+ "g1-find-a-third": {
+  "r": [
+   317
+  ],
+  "p": []
+ },
+ "g1-lines-of-symmetry-on-shapes": {
+  "r": [
+   1137
+  ],
+  "p": []
+ },
+ "g1-make-equal-groups-sharing": {
+  "r": [
+   556
+  ],
+  "p": []
+ },
+ "g1-measure-in-litres": {
+  "r": [
+   473,
+   467
+  ],
+  "p": []
+ },
+ "g1-measure-in-metres": {
+  "r": [
+   820
+  ],
+  "p": []
+ },
+ "g1-measure-in-centimetres": {
+  "r": [
+   293,
+   292
+  ],
+  "p": [
+   1775
+  ]
+ },
+ "g1-recognise-a-half": {
+  "r": [
+   319
+  ],
+  "p": []
+ },
+ "g1-recognise-a-quarter": {
+  "r": [
+   319
+  ],
+  "p": []
+ },
+ "g1-recognise-a-third": {
+  "r": [
+   319
+  ],
+  "p": []
+ },
+ "g1-sort-3d-shapes": {
+  "r": [],
+  "p": [
+   7,
+   503
+  ]
+ },
+ "g1-tables": {
+  "r": [
+   504
+  ],
+  "p": []
+ },
+ "g2-add-lengths": {
+  "r": [
+   749
+  ],
+  "p": []
+ },
+ "g2-add-up-to-four-two-digit-numbers": {
+  "r": [
+   1214
+  ],
+  "p": []
+ },
+ "g2-compare-lengths": {
+  "r": [
+   1775
+  ],
+  "p": []
+ },
+ "g2-equivalent-lengths-centimetres-and-millimetres": {
+  "r": [
+   743
+  ],
+  "p": []
+ },
+ "g2-horizontal-and-vertical": {
+  "r": [
+   837
+  ],
+  "p": []
+ },
+ "g2-how-many-ways": {
+  "r": [
+   602
+  ],
+  "p": []
+ },
+ "g2-subtract-lengths": {
+  "r": [],
+  "p": [
+   336
+  ]
+ },
+ "g3-add-two-4-digit-numbers-more-than-one-exchange": {
+  "r": [
+   949,
+   696,
+   1230
+  ],
+  "p": []
+ },
+ "g3-add-two-4-digit-numbers-one-exchange": {
+  "r": [
+   694,
+   696,
+   950
+  ],
+  "p": []
+ },
+ "g3-divide-a-2-digit-number-by-10": {
+  "r": [],
+  "p": [
+   1016
+  ]
+ },
+ "g3-divide-by-100": {
+  "r": [],
+  "p": [
+   1024
+  ]
+ },
+ "g3-draw-scaled-picture-and-bar-graphs": {
+  "r": [
+   1095,
+   814,
+   1398
+  ],
+  "p": []
+ },
+ "g3-halves-and-quarters-as-decimals": {
+  "r": [
+   1017
+  ],
+  "p": []
+ },
+ "g3-multiply-by-10": {
+  "r": [],
+  "p": [
+   553
+  ]
+ },
+ "g3-multiply-by-100": {
+  "r": [],
+  "p": [
+   1868
+  ]
+ },
+ "g3-one-step-multiplication-and-division-word-problems": {
+  "r": [
+   602,
+   558,
+   1870
+  ],
+  "p": []
+ },
+ "g3-order-decimals": {
+  "r": [
+   1376
+  ],
+  "p": []
+ },
+ "g3-subtract-two-4-digit-numbers-more-than-one-exchange": {
+  "r": [
+   697,
+   698,
+   1229
+  ],
+  "p": []
+ },
+ "g3-subtract-two-4-digit-numbers-one-exchange": {
+  "r": [
+   700,
+   704
+  ],
+  "p": [
+   370
+  ]
+ },
+ "g3-use-factor-pairs": {
+  "r": [
+   883
+  ],
+  "p": []
+ },
+ "g4-calculate-angles-around-a-point": {
+  "r": [
+   1803
+  ],
+  "p": []
+ },
+ "g4-calculate-angles-on-a-straight-line": {
+  "r": [
+   1803
+  ],
+  "p": []
+ },
+ "g4-convert-between-metric-and-imperial-units": {
+  "r": [],
+  "p": [
+   1108
+  ]
+ },
+ "g4-divide-by-10-100-and-1000": {
+  "r": [
+   1184,
+   1784
+  ],
+  "p": [
+   397
+  ]
+ },
+ "g4-divide-with-an-area-model": {
+  "r": [
+   1266,
+   1541
+  ],
+  "p": [
+   893
+  ]
+ },
+ "g4-estimate-area": {
+  "r": [
+   1040
+  ],
+  "p": []
+ },
+ "g4-find-the-whole": {
+  "r": [],
+  "p": []
+ },
+ "g4-multiply-and-divide-decimals-missing-values": {
+  "r": [
+   1537
+  ],
+  "p": []
+ },
+ "g4-multiply-by-10-100-and-1000": {
+  "r": [
+   577,
+   1268,
+   1184
+  ],
+  "p": []
+ },
+ "g5-add-or-multiply": {
+  "r": [
+   1501
+  ],
+  "p": []
+ },
+ "g5-angles-in-a-triangle-missing-angles": {
+  "r": [],
+  "p": [
+   1803
+  ]
+ },
+ "g5-area-of-a-triangle-counting-squares": {
+  "r": [
+   1693
+  ],
+  "p": []
+ },
+ "g5-convert-customary-units-of-weight-and-capacity": {
+  "r": [
+   1432,
+   1424,
+   1423,
+   1433
+  ],
+  "p": []
+ },
+ "g5-divide-by-10-100-and-1000": {
+  "r": [
+   1784
+  ],
+  "p": [
+   1018,
+   1184
+  ]
+ },
+ "g5-divide-by-a-2-digit-number-with-an-area-model": {
+  "r": [
+   1541,
+   1547
+  ],
+  "p": [
+   1266
+  ]
+ },
+ "g5-find-a-percent-of-a-number-with-a-percent-bar": {
+  "r": [
+   1725,
+   1711
+  ],
+  "p": [
+   1387
+  ]
+ },
+ "g5-formulae": {
+  "r": [
+   1881
+  ],
+  "p": []
+ },
+ "g5-fractions-to-percentages": {
+  "r": [
+   1385
+  ],
+  "p": []
+ },
+ "g5-multiply-by-10-100-and-1000": {
+  "r": [
+   1537,
+   1268
+  ],
+  "p": [
+   577
+  ]
+ },
+ "g5-similar-shapes": {
+  "r": [],
+  "p": []
+ },
+ "g5-solve-one-step-equations-with-a-bar-model": {
+  "r": [
+   1496,
+   881
+  ],
+  "p": [
+   253
+  ]
+ },
+ "g5-solve-ratio-problems-with-a-ratio-table": {
+  "r": [
+   1471,
+   1478
+  ],
+  "p": [
+   1501
+  ]
+ },
+ "g5-substitution": {
+  "r": [
+   1882
+  ],
+  "p": []
+ }
+}
