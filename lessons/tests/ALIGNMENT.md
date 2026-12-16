@@ -11,7 +11,7 @@ Built by `lessons/_kit/render_unit_test.py` (Tim, 28 Nov: one lesson-focused tes
 | G1 | 7 | 42 | 278 | 108 (38%) | 0 |
 | G2 | 10 | 60 | 330 | 150 (45%) | 0 |
 | G3 | 11 | 64 | 406 | 94 (23%) | 0 |
-| G4 | 13 | 70 | 437 | 136 (31%) | 0 |
+| G4 | 13 | 74 | 469 | 152 (32%) | 0 |
 | G5 | 13 | 70 | 394 | 86 (21%) | 0 |
 
 No test (no lessons of their own on the calendar): PK.G.7 Consolidation: Patterns & Relationships, K.MD.4 Time, G1.G.3 Position and Direction, G1.MD.3 Mass, Capacity and Temperature, G1.OA.2 Multiplication and Division, G2.OA.2 Multiplication and Division B, G3.MD.3 Money, G4.MD.4 Volume, G5.MD.3 Statistics.
@@ -3068,7 +3068,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 9 questions; thin; gate 0 FAIL, 10 
 |---|---|---|---|---|---|---|
 | Standard pacing | 19 | 8 | 8 / 8 | 4 of 16 | W17 | 0 FAIL, 23 WARN |
 | Priority pacing | 19 | 8 | 8 / 8 | 4 of 16 | W17 | 0 FAIL, 23 WARN |
-| Essential pacing | 14 | 8 | 8 / 8 | 4 of 16 | W17 | 0 FAIL, 18 WARN |
+| Essential pacing | 11 | 8 | 8 / 8 | 4 of 16 | W17 | 0 FAIL, 15 WARN |
 
 ### Standard pacing
 
@@ -3126,15 +3126,12 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 9 questions; thin; gate 0 FAIL, 10 
 | Find fractions equivalent to a non-unit fraction | `G4_Equivalent_to_a_non_unit_fraction` | W09 | 4.NF.A.1 | sampled | sampled |
 | Recognize equivalent fractions | `G4_Recognise_equivalent_fractions` | W10 | 4.NF.A.1 | 2 (4.NF.A.1; You Do 5; numbers changed) | 2 (You Do 5) |
 | Convert improper fractions to mixed numbers | `G4_Convert_improper_fractions_to_mixed_numbers` | W10 | 4.NF.B.3 | 3 (4.NF.B.3; Exit ticket 2; as in the lesson, no number to change) | 3 (You Do 1) |
-| Convert mixed numbers to improper fractions | `G4_Convert_mixed_numbers_to_improper_fractions` | W11 | 4.NF.B.3 | sampled | sampled |
-| Compare fractions less than 1 | `G4_Compare_fractions_less_than_1` | W11 | 4.NF.A.2 | 4 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
-| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W11 | 4.NF.B.3.b, 4.NF.B.3 | 5 (4.NF.B.3.b, 4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 5 (Exit ticket 2) |
-| Order fractions less than 1 | `G4_Order_fractions_less_than_1` | W12 | 4.NF.A.2 | 6 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 6 (You Do 1) |
-| Add and subtract fractions with the same denominator | `G4_Add_subtract_fractions_same_denominator` | W12 | 4.NF.B.3 | sampled | sampled |
+| Convert mixed numbers to improper fractions | `G4_Convert_mixed_numbers_to_improper_fractions` | W11 | 4.NF.B.3 | 4 (4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 4 (You Do 1) |
+| Compare fractions less than 1 | `G4_Compare_fractions_less_than_1` | W11 | 4.NF.A.2 | 5 (4.NF.A.2; Exit ticket 1; as in the lesson, no number to change) | 5 (You Do 1) |
+| Decompose a fraction into a sum of fractions (equations and drawings) | `G4_Decompose_a_fraction` | W11 | 4.NF.B.3.b, 4.NF.B.3 | 6 (4.NF.B.3.b, 4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 6 (Exit ticket 2) |
+| Order fractions less than 1 | `G4_Order_fractions_less_than_1` | W12 | 4.NF.A.2 | sampled | sampled |
+| Add and subtract fractions with the same denominator | `G4_Add_subtract_fractions_same_denominator` | W12 | 4.NF.B.3 | 7 (4.NF.B.3; Exit ticket 1; as in the lesson, no number to change) | 7 (Exit ticket 2) |
 | Add fractions within 1 | `G4_Add_fractions_within_1` | W13 | 4.NF.B.3 | sampled | sampled |
-| Add fractions with total greater than 1 | `G4_Add_fractions_with_total_greater_than_1` | W13 | 4.NF.B.3 | sampled | sampled |
-| Add two mixed numbers | `G4_Add_two_mixed_numbers` | W15 | 4.NF.B.3 | 7 (4.NF.B.3; You Do 8; as in the lesson, no number to change) | 7 (You Do 8) |
-| Subtract fractions | `G4_Subtract_fractions` | W15 | 4.NF.B.3 | sampled | sampled |
 | Add tenths and hundredths (rename tenths as hundredths) | `G4_Add_tenths_and_hundredths` | W16 | 4.NF.C.5 | 8 (4.NF.C.5; You Do 1; numbers changed) | 8 (You Do 1) |
 
 ## G4.NF.2 Fractions B
@@ -3150,7 +3147,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 5 questions; thin; gate 0 FAIL, 4 W
 |---|---|---|---|---|---|---|
 | Standard pacing | 7 | 7 | 7 / 7 | 4 of 14 | W14 | 0 FAIL, 10 WARN |
 | Priority pacing | 1 | 1 | 3 / 3 | 0 of 6 | W15 | 0 FAIL, 6 WARN |
-| Essential pacing | 1 | 1 | 3 / 3 | 0 of 6 | W16 | 0 FAIL, 6 WARN |
+| Essential pacing | 1 | 1 | 3 / 3 | 0 of 6 | W14 | 0 FAIL, 6 WARN |
 
 ### Standard pacing
 
@@ -3174,7 +3171,7 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 5 questions; thin; gate 0 FAIL, 4 W
 
 | Lesson | Id | Week | Lesson codes | Pre | Post |
 |---|---|---|---|---|---|
-| Multiply a unit fraction by an integer | `G4_Multiply_a_unit_fraction_by_an_integer` | W16 | 4.NF.B.4 | 1 (4.NF.B.4; You Do 2; as in the lesson, no number to change); 2 (4.NF.B.4; Exit ticket 1; as in the lesson, no number to change); 3 (4.NF.B.4; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 4); 2 (You Do 5); 3 (You Do 1) |
+| Multiply a unit fraction by an integer | `G4_Multiply_a_unit_fraction_by_an_integer` | W14 | 4.NF.B.4 | 1 (4.NF.B.4; You Do 2; as in the lesson, no number to change); 2 (4.NF.B.4; Exit ticket 1; as in the lesson, no number to change); 3 (4.NF.B.4; Exit ticket 2; as in the lesson, no number to change) | 1 (You Do 4); 2 (You Do 5); 3 (You Do 1) |
 
 ## G4.NF.3 Decimals (tenths and hundredths)
 
@@ -3188,6 +3185,8 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 5 questions; thin; gate 0 FAIL, 6 W
 | Version | Lessons | With a question | Questions (pre / post) | New numbers | Test week | Gate |
 |---|---|---|---|---|---|---|
 | Standard pacing | 4 | 4 | 8 / 8 | 8 of 16 | W18 | 0 FAIL, 8 WARN |
+| Priority pacing | 4 | 4 | 8 / 8 | 8 of 16 | W18 | 0 FAIL, 8 WARN |
+| Essential pacing | 4 | 4 | 8 / 8 | 8 of 16 | W18 | 0 FAIL, 8 WARN |
 
 ### Standard pacing
 
@@ -3196,6 +3195,24 @@ Pre Part 1 (all pacings): grades G1, G2, G3; 5 questions; thin; gate 0 FAIL, 6 W
 | Decimals up to 2 decimal places | `G4_Decimals_up_to_2_decimal_places` | W16 | 4.NF.C.6 | 1 (4.NF.C.6; You Do 1; as in the lesson, no number to change); 2 (4.NF.C.6; You Do 2; as in the lesson, no number to change) | 1 (Exit ticket 1); 2 (Exit ticket 2) |
 | Equivalent fractions and decimals (tenths) | `G4_Equivalent_fractions_and_decimals_tenths` | W16 | 4.NF.C.6 | 3 (4.NF.C.6; Exit ticket 1; numbers changed); 4 (4.NF.C.6; You Do 4; numbers changed) | 3 (Exit ticket 1); 4 (You Do 4) |
 | Equivalent fractions and decimals (hundredths) | `G4_Equivalent_fractions_and_decimals_hundredths` | W17 | 4.NF.C.6 | 5 (4.NF.C.6; Exit ticket 1; numbers changed); 6 (4.NF.C.6; You Do 6; numbers changed) | 5 (Exit ticket 1); 6 (You Do 6) |
+| Equivalent fractions and decimals | `G4_Equivalent_fractions_and_decimals` | W17 | 4.NF.C.6 | 7 (4.NF.C.6; You Do 2; as in the lesson, no number to change); 8 (4.NF.C.6; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 3) |
+
+### Priority pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Decimals up to 2 decimal places | `G4_Decimals_up_to_2_decimal_places` | W16 | 4.NF.C.6 | 1 (4.NF.C.6; You Do 1; as in the lesson, no number to change); 2 (4.NF.C.6; You Do 2; as in the lesson, no number to change) | 1 (Exit ticket 1); 2 (Exit ticket 2) |
+| Equivalent fractions and decimals (tenths) | `G4_Equivalent_fractions_and_decimals_tenths` | W16 | 4.NF.C.6 | 3 (4.NF.C.6; Exit ticket 1; numbers changed); 4 (4.NF.C.6; You Do 4; numbers changed) | 3 (Exit ticket 1); 4 (You Do 4) |
+| Equivalent fractions and decimals (hundredths) | `G4_Equivalent_fractions_and_decimals_hundredths` | W17 | 4.NF.C.6 | 5 (4.NF.C.6; Exit ticket 1; numbers changed); 6 (4.NF.C.6; You Do 6; numbers changed) | 5 (Exit ticket 1); 6 (You Do 6) |
+| Equivalent fractions and decimals | `G4_Equivalent_fractions_and_decimals` | W17 | 4.NF.C.6 | 7 (4.NF.C.6; You Do 2; as in the lesson, no number to change); 8 (4.NF.C.6; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 3) |
+
+### Essential pacing
+
+| Lesson | Id | Week | Lesson codes | Pre | Post |
+|---|---|---|---|---|---|
+| Decimals up to 2 decimal places | `G4_Decimals_up_to_2_decimal_places` | W15 | 4.NF.C.6 | 1 (4.NF.C.6; You Do 1; as in the lesson, no number to change); 2 (4.NF.C.6; You Do 2; as in the lesson, no number to change) | 1 (Exit ticket 1); 2 (Exit ticket 2) |
+| Equivalent fractions and decimals (tenths) | `G4_Equivalent_fractions_and_decimals_tenths` | W16 | 4.NF.C.6 | 3 (4.NF.C.6; Exit ticket 1; numbers changed); 4 (4.NF.C.6; You Do 4; numbers changed) | 3 (Exit ticket 1); 4 (You Do 4) |
+| Equivalent fractions and decimals (hundredths) | `G4_Equivalent_fractions_and_decimals_hundredths` | W16 | 4.NF.C.6 | 5 (4.NF.C.6; Exit ticket 1; numbers changed); 6 (4.NF.C.6; You Do 6; numbers changed) | 5 (Exit ticket 1); 6 (You Do 6) |
 | Equivalent fractions and decimals | `G4_Equivalent_fractions_and_decimals` | W17 | 4.NF.C.6 | 7 (4.NF.C.6; You Do 2; as in the lesson, no number to change); 8 (4.NF.C.6; Exit ticket 1; as in the lesson, no number to change) | 7 (You Do 1); 8 (You Do 3) |
 
 ## G4.G.1 Shape

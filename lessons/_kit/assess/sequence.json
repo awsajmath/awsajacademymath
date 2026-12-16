@@ -15843,10 +15843,10 @@
 "review": false
 },
 {
-"slug": "g4-add-fractions-with-total-greater-than-1",
-"name": "Add fractions with total greater than 1",
+"slug": "g3-subtract-two-fractions",
+"name": "Subtract two fractions",
 "ccss": [
-"4.NF.B.3"
+"4.NF.B.3.A"
 ],
 "review": false
 }
@@ -15925,18 +15925,19 @@
 ],
 "essential": [
 {
-"slug": "g3-add-two-or-more-fractions",
-"name": "Add two or more fractions",
+"slug": "g4-multiply-a-unit-fraction-by-an-integer",
+"name": "Multiply a unit fraction by an integer",
 "ccss": [
-"4.NF.B.3"
+"4.NF.B.4"
 ],
 "review": false
 },
 {
-"slug": "g3-subtract-two-fractions",
-"name": "Subtract two fractions",
+"slug": "g3-tenths-on-a-number-line",
+"name": "Tenths on a number line",
 "ccss": [
-"4.NF.B.3.A"
+"3.NF.A.2",
+"4.NF.C.6"
 ],
 "review": false
 }
@@ -15997,9 +15998,10 @@
 "review": false
 },
 {
-"slug": "g3-tenths-as-fractions",
-"name": "Tenths as fractions",
+"slug": "g3-tenths-on-a-number-line",
+"name": "Tenths on a number line",
 "ccss": [
+"3.NF.A.2",
 "4.NF.C.6"
 ],
 "review": false
@@ -16007,18 +16009,19 @@
 ],
 "essential": [
 {
-"slug": "g4-add-two-mixed-numbers",
-"name": "Add two mixed numbers",
+"slug": "g3-hundredths-as-fractions",
+"name": "Hundredths as fractions",
 "ccss": [
-"4.NF.B.3"
+"4.NF.C.5",
+"4.NF.C.6"
 ],
 "review": false
 },
 {
-"slug": "g4-subtract-fractions",
-"name": "Subtract fractions",
+"slug": "g4-decimals-up-to-2-decimal-places",
+"name": "Decimals up to 2 decimal places",
 "ccss": [
-"4.NF.B.3"
+"4.NF.C.6"
 ],
 "review": false
 }
@@ -16072,26 +16075,26 @@
 ],
 "priority": [
 {
-"slug": "g3-tenths-as-decimals",
-"name": "Tenths as decimals",
+"slug": "g3-hundredths-as-fractions",
+"name": "Hundredths as fractions",
+"ccss": [
+"4.NF.C.5",
+"4.NF.C.6"
+],
+"review": false
+},
+{
+"slug": "g4-decimals-up-to-2-decimal-places",
+"name": "Decimals up to 2 decimal places",
 "ccss": [
 "4.NF.C.6"
 ],
 "review": false
 },
 {
-"slug": "g3-tenths-on-a-place-value-chart",
-"name": "Tenths on a place value chart",
+"slug": "g4-equivalent-fractions-and-decimals-tenths",
+"name": "Equivalent fractions and decimals (tenths)",
 "ccss": [
-"4.NF.C.6"
-],
-"review": false
-},
-{
-"slug": "g3-tenths-on-a-number-line",
-"name": "Tenths on a number line",
-"ccss": [
-"3.NF.A.2",
 "4.NF.C.6"
 ],
 "review": false
@@ -16107,18 +16110,17 @@
 ],
 "essential": [
 {
-"slug": "g4-multiply-a-unit-fraction-by-an-integer",
-"name": "Multiply a unit fraction by an integer",
+"slug": "g4-equivalent-fractions-and-decimals-tenths",
+"name": "Equivalent fractions and decimals (tenths)",
 "ccss": [
-"4.NF.B.4"
+"4.NF.C.6"
 ],
 "review": false
 },
 {
-"slug": "g3-tenths-on-a-number-line",
-"name": "Tenths on a number line",
+"slug": "g4-equivalent-fractions-and-decimals-hundredths",
+"name": "Equivalent fractions and decimals (hundredths)",
 "ccss": [
-"3.NF.A.2",
 "4.NF.C.6"
 ],
 "review": false
@@ -16180,17 +16182,16 @@
 ],
 "priority": [
 {
-"slug": "g3-hundredths-as-fractions",
-"name": "Hundredths as fractions",
+"slug": "g4-equivalent-fractions-and-decimals-hundredths",
+"name": "Equivalent fractions and decimals (hundredths)",
 "ccss": [
-"4.NF.C.5",
 "4.NF.C.6"
 ],
 "review": false
 },
 {
-"slug": "g3-hundredths-as-decimals",
-"name": "Hundredths as decimals",
+"slug": "g4-equivalent-fractions-and-decimals",
+"name": "Equivalent fractions and decimals",
 "ccss": [
 "4.NF.C.6"
 ],
@@ -16207,10 +16208,9 @@
 ],
 "essential": [
 {
-"slug": "g3-hundredths-as-fractions",
-"name": "Hundredths as fractions",
+"slug": "g4-equivalent-fractions-and-decimals",
+"name": "Equivalent fractions and decimals",
 "ccss": [
-"4.NF.C.5",
 "4.NF.C.6"
 ],
 "review": false

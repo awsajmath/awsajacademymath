@@ -4,10 +4,10 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 
 ## Totals
 
-- **746 quizzes, 3570 questions** (2416 on the week's lessons, 1154 review).
-- Numbers changed: 743; the lesson problem as printed (no number to change): 2827.
-- Problem source: 2949 use a lesson problem no other assessment uses; 58 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 563 the same question as another assessment (the lesson had nothing else).
-- Gate: 0 FAIL, 4313 WARN. Layout (check_test_layout.py): 0 FAIL, 1296 WARN.
+- **747 quizzes, 3574 questions** (2418 on the week's lessons, 1156 review).
+- Numbers changed: 732; the lesson problem as printed (no number to change): 2842.
+- Problem source: 2958 use a lesson problem no other assessment uses; 58 the same lesson problem as a unit/domain/rung item (mostly with new numbers); 558 the same question as another assessment (the lesson had nothing else).
+- Gate: 0 FAIL, 4325 WARN. Layout (check_test_layout.py): 0 FAIL, 1295 WARN.
 
 ## Grade level (one folder per grade and pacing)
 
@@ -18,7 +18,7 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 | G1 | 23 quizzes, 109 q | 23 quizzes, 103 q | 24 quizzes, 90 q |
 | G2 | 28 quizzes, 141 q | 26 quizzes, 120 q | 28 quizzes, 113 q |
 | G3 | 28 quizzes, 153 q | 28 quizzes, 125 q | 28 quizzes, 113 q |
-| G4 | 32 quizzes, 183 q | 31 quizzes, 150 q | 31 quizzes, 130 q |
+| G4 | 32 quizzes, 183 q | 31 quizzes, 150 q | 32 quizzes, 134 q |
 | G5 | 31 quizzes, 149 q | 30 quizzes, 131 q | 27 quizzes, 110 q |
 
 ## Pathway review-day quizzes (one folder per strand and grade step)
@@ -56,7 +56,6 @@ Built by `lessons/_kit/render_weekly_quiz.py` from `lessons/_kit/assess/sequence
 - `quiz-g2-essential` w24: took in week(s) 25
 - `quiz-g3-essential` w10: took in week(s) 11
 - `quiz-g4-priority` w11: took in week(s) 12
-- `quiz-g4-essential` w12: took in week(s) 13
 - `quiz-g5-standard` w29: took in week(s) 30
 - `quiz-g5-priority` w29: took in week(s) 30
 - `quiz-g5-essential` w29: took in week(s) 30

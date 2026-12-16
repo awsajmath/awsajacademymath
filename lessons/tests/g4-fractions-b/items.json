@@ -1050,12 +1050,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W16",
+   "test_week": "W14",
    "lessons": [
     {
      "id": "G4_Multiply_a_unit_fraction_by_an_integer",
      "title": "Multiply a unit fraction by an integer",
-     "week": "W16",
+     "week": "W14",
      "codes": [
       "4.NF.B.4"
      ],
@@ -1143,7 +1143,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W16",
+        "week": "W14",
         "problem": "You Do 2",
         "helper": "BAR"
        },
@@ -1181,7 +1181,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W16",
+        "week": "W14",
         "problem": "Exit ticket 1",
         "helper": "Constant"
        },
@@ -1219,7 +1219,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W16",
+        "week": "W14",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -1268,7 +1268,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W16",
+        "week": "W14",
         "problem": "You Do 4",
         "helper": "HOPS"
        },
@@ -1313,7 +1313,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W16",
+        "week": "W14",
         "problem": "You Do 5",
         "helper": "E"
        },
@@ -1351,7 +1351,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W16",
+        "week": "W14",
         "problem": "You Do 1",
         "helper": "Constant"
        },

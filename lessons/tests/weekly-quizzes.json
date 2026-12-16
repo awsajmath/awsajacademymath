@@ -2,18 +2,18 @@
  "about": "Weekly quizzes: grade level (per grade, pacing and week) and pathway review-day quizzes (per strand, grade step and week). Built by lessons/_kit/render_weekly_quiz.py. Not read by assess.js yet. The site serves one student PDF and one key PDF per week (files); the HTML sources and items.json stay on GitHub (git_only).",
  "generated": "2026-12-16",
  "counts": {
-  "quizzes": 746,
-  "questions": 3570,
-  "week": 2416,
-  "as_is": 2827,
-  "same_question": 563,
-  "new_problem": 2949,
+  "quizzes": 747,
+  "questions": 3574,
+  "week": 2418,
+  "as_is": 2842,
+  "same_question": 558,
+  "new_problem": 2958,
   "gate_fail": 0,
-  "gate_warn": 4313,
+  "gate_warn": 4325,
   "layout_fail": 0,
-  "layout_warn": 1296,
-  "review": 1154,
-  "numbers": 743,
+  "layout_warn": 1295,
+  "review": 1156,
+  "numbers": 732,
   "same_problem": 58
  },
  "quizzes": [
@@ -17480,7 +17480,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -17507,7 +17507,7 @@
    "lessons": [
     "g4-subtract-from-a-mixed-number",
     "g4-multiply-a-unit-fraction-by-an-integer",
-    "g3-tenths-as-fractions"
+    "g3-tenths-on-a-number-line"
    ],
    "ccss": [
     "4.NF.B.3",
@@ -17543,13 +17543,12 @@
    "questions": 6,
    "review": 2,
    "lessons": [
-    "g3-tenths-as-decimals",
-    "g3-tenths-on-a-place-value-chart",
-    "g3-tenths-on-a-number-line",
+    "g3-hundredths-as-fractions",
+    "g4-decimals-up-to-2-decimal-places",
+    "g4-equivalent-fractions-and-decimals-tenths",
     "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
    ],
    "ccss": [
-    "4.NBT.A.1",
     "4.NF.A.2",
     "4.NF.B.3",
     "4.NF.C.5",
@@ -17558,7 +17557,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -17583,20 +17582,19 @@
    "questions": 5,
    "review": 2,
    "lessons": [
-    "g3-hundredths-as-fractions",
-    "g3-hundredths-as-decimals",
+    "g4-equivalent-fractions-and-decimals-hundredths",
+    "g4-equivalent-fractions-and-decimals",
     "g3-compare-decimals"
    ],
    "ccss": [
     "4.NF.B.3",
-    "4.NF.C.5",
     "4.NF.C.6",
     "4.NF.C.7"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -17629,12 +17627,13 @@
     "4.G.A.1",
     "4.MD.C.6",
     "4.NF.B.3",
+    "4.NF.C.5",
     "4.NF.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -17664,10 +17663,10 @@
     "g4-lines-of-symmetry"
    ],
    "ccss": [
-    "3.NF.A.1",
     "4.G.A.1",
     "4.G.A.2",
-    "4.G.A.3"
+    "4.G.A.3",
+    "4.NF.C.6"
    ],
    "merged_weeks": [],
    "gate": {
@@ -17704,12 +17703,13 @@
     "4.G.A.2",
     "4.MD.C.6",
     "4.MD.C.7",
+    "4.NF.C.5",
     "4.NF.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -17863,7 +17863,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -17900,7 +17900,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 4,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -18009,7 +18009,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -18077,14 +18077,13 @@
    "ccss": [
     "4.MD.A.1",
     "4.MD.A.2",
-    "4.NBT.B.5",
     "4.OA.A.1",
     "4.OA.B.4"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -18158,14 +18157,14 @@
    ],
    "ccss": [
     "4.MD.A.2",
-    "4.NBT.B.5",
     "4.OA.A.3",
+    "4.OA.B.4",
     "4.OA.C.5"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 7,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -18595,9 +18594,7 @@
    "review": 2,
    "lessons": [
     "g4-order-fractions-less-than-1",
-    "g4-add-and-subtract-fractions-with-the-same-denominator",
-    "g4-add-fractions-within-1",
-    "g4-add-fractions-with-total-greater-than-1"
+    "g4-add-and-subtract-fractions-with-the-same-denominator"
    ],
    "ccss": [
     "4.NBT.B.5",
@@ -18605,9 +18602,7 @@
     "4.NF.A.2",
     "4.NF.B.3"
    ],
-   "merged_weeks": [
-    13
-   ],
+   "merged_weeks": [],
    "gate": {
     "fail": 0,
     "warn": 6,
@@ -18619,23 +18614,23 @@
    "grade": "G4",
    "pacing": "essential",
    "strand": null,
-   "week": 14,
+   "week": 13,
    "title": "Week 4 quiz",
-   "subtitle": "Fractions",
+   "subtitle": "Fractions and decimals",
    "files": {
-    "paper": "lessons/tests/quiz-g4-essential/w14.pdf",
-    "key": "lessons/tests/quiz-g4-essential/w14-key.pdf"
+    "paper": "lessons/tests/quiz-g4-essential/w13.pdf",
+    "key": "lessons/tests/quiz-g4-essential/w13-key.pdf"
    },
    "git_only": {
-    "html": "lessons/tests/quiz-g4-essential/w14.html",
-    "key_html": "lessons/tests/quiz-g4-essential/w14-key.html",
+    "html": "lessons/tests/quiz-g4-essential/w13.html",
+    "key_html": "lessons/tests/quiz-g4-essential/w13-key.html",
     "items": "lessons/tests/quiz-g4-essential/items.json"
    },
-   "path": "versions.essential.forms.w14.items",
-   "questions": 4,
+   "path": "versions.essential.forms.w13.items",
+   "questions": 3,
    "review": 2,
    "lessons": [
-    "g3-add-two-or-more-fractions",
+    "g4-add-fractions-within-1",
     "g3-subtract-two-fractions"
    ],
    "ccss": [
@@ -18656,66 +18651,29 @@
    "grade": "G4",
    "pacing": "essential",
    "strand": null,
-   "week": 15,
+   "week": 14,
    "title": "Week 5 quiz",
    "subtitle": "Fractions and decimals",
    "files": {
-    "paper": "lessons/tests/quiz-g4-essential/w15.pdf",
-    "key": "lessons/tests/quiz-g4-essential/w15-key.pdf"
+    "paper": "lessons/tests/quiz-g4-essential/w14.pdf",
+    "key": "lessons/tests/quiz-g4-essential/w14-key.pdf"
    },
    "git_only": {
-    "html": "lessons/tests/quiz-g4-essential/w15.html",
-    "key_html": "lessons/tests/quiz-g4-essential/w15-key.html",
+    "html": "lessons/tests/quiz-g4-essential/w14.html",
+    "key_html": "lessons/tests/quiz-g4-essential/w14-key.html",
     "items": "lessons/tests/quiz-g4-essential/items.json"
    },
-   "path": "versions.essential.forms.w15.items",
-   "questions": 3,
-   "review": 2,
-   "lessons": [
-    "g4-add-two-mixed-numbers",
-    "g4-subtract-fractions"
-   ],
-   "ccss": [
-    "4.NF.A.2",
-    "4.NF.B.3"
-   ],
-   "merged_weeks": [],
-   "gate": {
-    "fail": 0,
-    "warn": 7,
-    "layout_fail": 0
-   }
-  },
-  {
-   "kind": "grade",
-   "grade": "G4",
-   "pacing": "essential",
-   "strand": null,
-   "week": 16,
-   "title": "Week 6 quiz",
-   "subtitle": "Fractions and decimals",
-   "files": {
-    "paper": "lessons/tests/quiz-g4-essential/w16.pdf",
-    "key": "lessons/tests/quiz-g4-essential/w16-key.pdf"
-   },
-   "git_only": {
-    "html": "lessons/tests/quiz-g4-essential/w16.html",
-    "key_html": "lessons/tests/quiz-g4-essential/w16-key.html",
-    "items": "lessons/tests/quiz-g4-essential/items.json"
-   },
-   "path": "versions.essential.forms.w16.items",
-   "questions": 5,
+   "path": "versions.essential.forms.w14.items",
+   "questions": 4,
    "review": 2,
    "lessons": [
     "g4-multiply-a-unit-fraction-by-an-integer",
-    "g3-tenths-on-a-number-line",
-    "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
+    "g3-tenths-on-a-number-line"
    ],
    "ccss": [
+    "4.NF.A.1",
     "4.NF.A.2",
-    "4.NF.B.3",
     "4.NF.B.4",
-    "4.NF.C.5",
     "4.NF.C.6"
    ],
    "merged_weeks": [],
@@ -18730,8 +18688,83 @@
    "grade": "G4",
    "pacing": "essential",
    "strand": null,
-   "week": 17,
+   "week": 15,
+   "title": "Week 6 quiz",
+   "subtitle": "Fractions and decimals",
+   "files": {
+    "paper": "lessons/tests/quiz-g4-essential/w15.pdf",
+    "key": "lessons/tests/quiz-g4-essential/w15-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g4-essential/w15.html",
+    "key_html": "lessons/tests/quiz-g4-essential/w15-key.html",
+    "items": "lessons/tests/quiz-g4-essential/items.json"
+   },
+   "path": "versions.essential.forms.w15.items",
+   "questions": 4,
+   "review": 2,
+   "lessons": [
+    "g3-hundredths-as-fractions",
+    "g4-decimals-up-to-2-decimal-places"
+   ],
+   "ccss": [
+    "4.NF.A.2",
+    "4.NF.B.4",
+    "4.NF.C.5",
+    "4.NF.C.6"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G4",
+   "pacing": "essential",
+   "strand": null,
+   "week": 16,
    "title": "Week 7 quiz",
+   "subtitle": "Fractions and decimals",
+   "files": {
+    "paper": "lessons/tests/quiz-g4-essential/w16.pdf",
+    "key": "lessons/tests/quiz-g4-essential/w16-key.pdf"
+   },
+   "git_only": {
+    "html": "lessons/tests/quiz-g4-essential/w16.html",
+    "key_html": "lessons/tests/quiz-g4-essential/w16-key.html",
+    "items": "lessons/tests/quiz-g4-essential/items.json"
+   },
+   "path": "versions.essential.forms.w16.items",
+   "questions": 5,
+   "review": 2,
+   "lessons": [
+    "g4-equivalent-fractions-and-decimals-tenths",
+    "g4-equivalent-fractions-and-decimals-hundredths",
+    "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
+   ],
+   "ccss": [
+    "4.NF.A.2",
+    "4.NF.B.4",
+    "4.NF.C.5",
+    "4.NF.C.6"
+   ],
+   "merged_weeks": [],
+   "gate": {
+    "fail": 0,
+    "warn": 6,
+    "layout_fail": 0
+   }
+  },
+  {
+   "kind": "grade",
+   "grade": "G4",
+   "pacing": "essential",
+   "strand": null,
+   "week": 17,
+   "title": "Week 8 quiz",
    "subtitle": "Fractions and decimals",
    "files": {
     "paper": "lessons/tests/quiz-g4-essential/w17.pdf",
@@ -18746,13 +18779,12 @@
    "questions": 4,
    "review": 2,
    "lessons": [
-    "g3-hundredths-as-fractions",
+    "g4-equivalent-fractions-and-decimals",
     "g3-compare-decimals"
    ],
    "ccss": [
     "4.NF.B.3",
-    "4.NF.B.4",
-    "4.NF.C.5",
+    "4.NF.B.3.A",
     "4.NF.C.6",
     "4.NF.C.7"
    ],
@@ -18769,7 +18801,7 @@
    "pacing": "essential",
    "strand": null,
    "week": 18,
-   "title": "Week 8 quiz",
+   "title": "Week 9 quiz",
    "subtitle": "Geometry",
    "files": {
     "paper": "lessons/tests/quiz-g4-essential/w18.pdf",
@@ -18789,7 +18821,7 @@
    ],
    "ccss": [
     "4.G.A.1",
-    "4.NF.B.3",
+    "4.NF.B.4",
     "4.NF.C.5"
    ],
    "merged_weeks": [],
@@ -18826,12 +18858,12 @@
    "ccss": [
     "4.G.A.1",
     "4.MD.C.6",
-    "4.NF.B.3"
+    "4.NF.C.6"
    ],
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 5,
     "layout_fail": 0
    }
   },
@@ -18863,7 +18895,7 @@
     "4.G.A.1",
     "4.G.A.2",
     "4.G.A.3",
-    "4.NF.B.4"
+    "4.NF.C.6"
    ],
    "merged_weeks": [],
    "gate": {
@@ -19016,7 +19048,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -19053,7 +19085,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 6,
     "layout_fail": 0
    }
   },
@@ -19162,7 +19194,7 @@
    "merged_weeks": [],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 7,
     "layout_fail": 0
    }
   },

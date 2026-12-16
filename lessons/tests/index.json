@@ -5996,9 +5996,6 @@
        "G4_Order_fractions_less_than_1",
        "G4_Add_subtract_fractions_same_denominator",
        "G4_Add_fractions_within_1",
-       "G4_Add_fractions_with_total_greater_than_1",
-       "G4_Add_two_mixed_numbers",
-       "G4_Subtract_fractions",
        "G4_Add_tenths_and_hundredths"
       ],
       "files": {
@@ -6085,7 +6082,7 @@
       }
      },
      "essential": {
-      "test_week": "W16",
+      "test_week": "W14",
       "lessons": [
        "G4_Multiply_a_unit_fraction_by_an_integer"
       ],
@@ -6144,6 +6141,52 @@
        "post": {
         "paper": "g4-decimals-tenths-and-hundredths/standard-post.pdf",
         "key": "g4-decimals-tenths-and-hundredths/standard-post-key.pdf",
+        "items": 8,
+        "pages": 2
+       }
+      }
+     },
+     "priority": {
+      "test_week": "W18",
+      "lessons": [
+       "G4_Decimals_up_to_2_decimal_places",
+       "G4_Equivalent_fractions_and_decimals_tenths",
+       "G4_Equivalent_fractions_and_decimals_hundredths",
+       "G4_Equivalent_fractions_and_decimals"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-decimals-tenths-and-hundredths/priority-pre.pdf",
+        "key": "g4-decimals-tenths-and-hundredths/priority-pre-key.pdf",
+        "items": 8,
+        "pages": 5
+       },
+       "post": {
+        "paper": "g4-decimals-tenths-and-hundredths/priority-post.pdf",
+        "key": "g4-decimals-tenths-and-hundredths/priority-post-key.pdf",
+        "items": 8,
+        "pages": 2
+       }
+      }
+     },
+     "essential": {
+      "test_week": "W18",
+      "lessons": [
+       "G4_Decimals_up_to_2_decimal_places",
+       "G4_Equivalent_fractions_and_decimals_tenths",
+       "G4_Equivalent_fractions_and_decimals_hundredths",
+       "G4_Equivalent_fractions_and_decimals"
+      ],
+      "files": {
+       "pre": {
+        "paper": "g4-decimals-tenths-and-hundredths/essential-pre.pdf",
+        "key": "g4-decimals-tenths-and-hundredths/essential-pre-key.pdf",
+        "items": 8,
+        "pages": 5
+       },
+       "post": {
+        "paper": "g4-decimals-tenths-and-hundredths/essential-post.pdf",
+        "key": "g4-decimals-tenths-and-hundredths/essential-post-key.pdf",
         "items": 8,
         "pages": 2
        }

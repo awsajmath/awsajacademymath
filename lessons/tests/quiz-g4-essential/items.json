@@ -1727,45 +1727,43 @@
        "ccss": [
         "4.NBT.B.4"
        ],
-       "prompt": "Find 6,264 − 1,138. Use the column method.",
-       "form_prompt": "Find 6,264 − 1,138. Use the column method.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Find the answers. Jump 100.",
+       "form_prompt": "Find the answers. Jump 100. 2,150 + 100 = (a) ___ 2,150 − 100 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "5,126",
+       "answer": "2,250; 2,050",
        "accept": [
-        "5,126",
-        "5126"
+        "2,250; 2,050",
+        "2250; 2050",
+        "2,250, 2,050"
        ],
-       "paper_answer": "5,126",
-       "answer_full": "5,126",
+       "paper_answer": "2,050",
+       "answer_full": "2,250. 2,050.",
        "points": 1,
-       "help": "Find 6,264 − 1,138. Use the column method.",
-       "read_aloud": "Find 6,264 − 1,138. Use the column method.",
+       "help": "Find the answers. Jump 100. What is 2,150 plus 100? What is 2,150 minus 100?",
+       "read_aloud": "Find the answers. Jump 100. What is 2,150 plus 100? What is 2,150 minus 100?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "2,150 + 100 = ___ 2,150 − 100 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-essential/w07.html",
-        "cell": "youdo-0"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G4_Mental_strategies",
         "title": "Mental strategies",
         "url": "/lessons/g4-mental-strategies/",
         "slug": "g4-mental-strategies",
         "week": "W07",
-        "problem": "You Do 6",
-        "helper": "vcol"
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "2138": "1138",
-        "6254": "6264",
-        "4116": "5126"
+        "4150": "2150",
+        "4050": "2050",
+        "4250": "2250"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2049,7 +2047,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -2060,20 +2058,20 @@
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Find 71 × 3 in columns.",
-       "form_prompt": "Find 71 × 3 in columns.",
+       "prompt": "Find 3 × 27. Complete the column method.",
+       "form_prompt": "Find 3 × 27. Complete the column method.",
        "form": "as on paper",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "213",
+       "answer": "21, 60, 81",
        "accept": [
-        "213"
+        "21, 60, 81"
        ],
-       "paper_answer": "213",
-       "answer_full": "213",
+       "paper_answer": "21, 60, 81",
+       "answer_full": "21, 60, 81",
        "points": 1,
-       "help": "Find 71 × 3 in columns.",
-       "read_aloud": "Find 71 × 3 in columns.",
+       "help": "Find 3 × 27. Complete the column method.",
+       "read_aloud": "Find 3 × 27. Complete the column method.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2089,8 +2087,8 @@
         "url": "/lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
         "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
         "week": "W08",
-        "problem": "Exit ticket 2",
-        "helper": "SHORT"
+        "problem": "You Do 2",
+        "helper": "EXP"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2322,7 +2320,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -2434,22 +2432,22 @@
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Find 4 × 23. Use the chart.",
-       "form_prompt": "Find 4 × 23. Use the chart. 4 × 23 = ___",
+       "prompt": "Find 45 × 9 in columns.",
+       "form_prompt": "Find 45 × 9 in columns.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "92",
+       "answer": "405",
        "accept": [
-        "92"
+        "405"
        ],
-       "paper_answer": "92",
-       "answer_full": "92 (12 + 80)",
+       "paper_answer": "405",
+       "answer_full": "405 (45 ones = 4 tens 5 ones; 36 + 4 = 40 tens)",
        "points": 1,
-       "help": "Find 4 × 23. Use the chart. What is 4 times 23?",
-       "read_aloud": "Find 4 × 23. Use the chart. What is 4 times 23?",
+       "help": "Find 45 × 9 in columns.",
+       "read_aloud": "Find 45 × 9 in columns.",
        "model_boxes": false,
-       "answer_line": "4 × 23 = ___",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -2463,8 +2461,8 @@
         "url": "/lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
         "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
         "week": "W08",
-        "problem": "You Do 1",
-        "helper": "CH"
+        "problem": "You Do 5",
+        "helper": "SHORT"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2595,7 +2593,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -2707,37 +2705,34 @@
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Find 3 × 27. Complete the column method.",
-       "form_prompt": "Find 3 × 27. Complete the column method.",
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "21, 60, 81",
+       "answer": "204",
        "accept": [
-        "21, 60, 81"
+        "204"
        ],
-       "paper_answer": "21, 60, 81",
-       "answer_full": "21, 60, 81",
+       "paper_answer": "204",
+       "answer_full": "204 (24 + 180)",
        "points": 1,
-       "help": "Find 3 × 27. Complete the column method.",
-       "read_aloud": "Find 3 × 27. Complete the column method.",
+       "help": "Find the answer.",
+       "read_aloud": "Find the answer.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "34 × 6 =",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-essential/w10.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G3_Multiply_2digit_by_1digit",
         "title": "Multiply a 2-digit number by a 1-digit number",
         "url": "/lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
         "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
         "week": "W08",
-        "problem": "You Do 2",
-        "helper": "EXP"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3081,23 +3076,23 @@
         "4.NBT.B.4"
        ],
        "prompt": "Find the answers. Jump 100.",
-       "form_prompt": "Find the answers. Jump 100. 2,150 + 100 = (a) ___ 2,150 − 100 = (b) ___ Type the answers in order, with a ; between them.",
+       "form_prompt": "Find the answers. Jump 100. 4,170 + 100 = (a) ___ 4,170 − 100 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2,250; 2,050",
+       "answer": "4,270; 4,070",
        "accept": [
-        "2,250; 2,050",
-        "2250; 2050",
-        "2,250, 2,050"
+        "4,270; 4,070",
+        "4270; 4070",
+        "4,270, 4,070"
        ],
-       "paper_answer": "2,050",
-       "answer_full": "2,250. 2,050.",
+       "paper_answer": "4,070",
+       "answer_full": "4,270. 4,070.",
        "points": 1,
-       "help": "Find the answers. Jump 100. What is 2,150 plus 100? What is 2,150 minus 100?",
-       "read_aloud": "Find the answers. Jump 100. What is 2,150 plus 100? What is 2,150 minus 100?",
+       "help": "Find the answers. Jump 100. What is 4,170 plus 100? What is 4,170 minus 100?",
+       "read_aloud": "Find the answers. Jump 100. What is 4,170 plus 100? What is 4,170 minus 100?",
        "model_boxes": false,
-       "answer_line": "2,150 + 100 = ___ 2,150 − 100 = ___",
+       "answer_line": "4,170 + 100 = ___ 4,170 − 100 = ___",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -3114,9 +3109,9 @@
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "4150": "2150",
-        "4050": "2050",
-        "4250": "2250"
+        "4150": "4170",
+        "4050": "4070",
+        "4250": "4270"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3137,22 +3132,9 @@
      "key_html": "quiz-g4-essential/w12-key.html",
      "pages": 1,
      "minutes": 6,
-     "merged_weeks": [
-      13
-     ],
+     "merged_weeks": [],
      "sampled_out": [],
-     "left_out": [
-      {
-       "slug": "g4-add-fractions-within-1",
-       "title": "Add fractions within 1",
-       "why": "None of its lesson problems works as a written quiz question."
-      },
-      {
-       "slug": "g4-add-fractions-with-total-greater-than-1",
-       "title": "Add fractions with total greater than 1",
-       "why": "None of its lesson problems works as a written quiz question."
-      }
-     ],
+     "left_out": [],
      "lessons": [
       {
        "slug": "g4-order-fractions-less-than-1",
@@ -3163,16 +3145,6 @@
        "slug": "g4-add-and-subtract-fractions-with-the-same-denominator",
        "id": "G4_Add_subtract_fractions_same_denominator",
        "title": "Add and subtract fractions with the same denominator"
-      },
-      {
-       "slug": "g4-add-fractions-within-1",
-       "id": "G4_Add_fractions_within_1",
-       "title": "Add fractions within 1"
-      },
-      {
-       "slug": "g4-add-fractions-with-total-greater-than-1",
-       "id": "G4_Add_fractions_with_total_greater_than_1",
-       "title": "Add fractions with total greater than 1"
       }
      ],
      "gate": {
@@ -3380,37 +3352,268 @@
        "ccss": [
         "4.NBT.B.5"
        ],
-       "prompt": "Find 45 × 9 in columns.",
-       "form_prompt": "Find 45 × 9 in columns.",
+       "prompt": "Find the answer.",
+       "form_prompt": "Find the answer.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "405",
+       "answer": "260",
        "accept": [
-        "405"
+        "260"
        ],
-       "paper_answer": "405",
-       "answer_full": "405 (45 ones = 4 tens 5 ones; 36 + 4 = 40 tens)",
+       "paper_answer": "260",
+       "answer_full": "260",
        "points": 1,
-       "help": "Find 45 × 9 in columns.",
-       "read_aloud": "Find 45 × 9 in columns.",
+       "help": "Find the answer.",
+       "read_aloud": "Find the answer.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "52 × 5 =",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-essential/w12.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G3_Multiply_2digit_by_1digit",
         "title": "Multiply a 2-digit number by a 1-digit number",
         "url": "/lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
         "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number",
         "week": "W08",
-        "problem": "You Do 5",
-        "helper": "SHORT"
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w13": {
+     "name": "Week 4 quiz",
+     "week": 13,
+     "unit_week": 4,
+     "block": "Number & Operations: Fractions",
+     "subtitle": "Fractions and decimals",
+     "paper": "quiz-g4-essential/w13.pdf",
+     "key": "quiz-g4-essential/w13-key.pdf",
+     "html": "quiz-g4-essential/w13.html",
+     "key_html": "quiz-g4-essential/w13-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [
+      {
+       "slug": "g4-add-fractions-within-1",
+       "title": "Add fractions within 1",
+       "why": "None of its lesson problems works as a written quiz question."
+      }
+     ],
+     "lessons": [
+      {
+       "slug": "g4-add-fractions-within-1",
+       "id": "G4_Add_fractions_within_1",
+       "title": "Add fractions within 1"
+      },
+      {
+       "slug": "g3-subtract-two-fractions",
+       "id": "G3_Subtract_two_fractions",
+       "title": "Subtract two fractions"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W13",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W13",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W13",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W13 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W13 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W13 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-g4-essential-w13-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NF.B.3",
+        "4.NF.B.3.A"
+       ],
+       "prompt": "Take away. Cross out 1 fifth.",
+       "form_prompt": "Take away. Cross out 1 fifth.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 fifths",
+       "accept": [
+        "3 fifths"
+       ],
+       "paper_answer": "3 fifths",
+       "answer_full": "3 fifths",
+       "points": 1,
+       "help": "Take away. Cross out 1 fifth.",
+       "read_aloud": "Take away. Cross out 1 fifth.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-essential/w13.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G3_Subtract_two_fractions",
+        "title": "Subtract two fractions",
+        "url": "/lessons/g3-subtract-two-fractions/",
+        "slug": "g3-subtract-two-fractions",
+        "week": "W13",
+        "problem": "You Do 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-essential-w13-2",
+       "n": 2,
+       "section": "review",
+       "review_of": {
+        "week": 12,
+        "gap": 1,
+        "lesson": "G4_Order_fractions_less_than_1"
+       },
+       "ccss": [
+        "4.NF.A.2"
+       ],
+       "prompt": "Write the fractions in ascending order.",
+       "form_prompt": "Write the fractions in ascending order.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "1/9, 2/9, 4/9, 7/9",
+       "accept": [
+        "1/9, 2/9, 4/9, 7/9"
+       ],
+       "paper_answer": "1/9, 2/9, 4/9, 7/9",
+       "answer_full": "1/9, 2/9, 4/9, 7/9",
+       "points": 1,
+       "help": "Write the fractions in ascending order.",
+       "read_aloud": "Write the fractions in ascending order.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-essential/w13.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G4_Order_fractions_less_than_1",
+        "title": "Order fractions less than 1",
+        "url": "/lessons/g4-order-fractions-less-than-1/",
+        "slug": "g4-order-fractions-less-than-1",
+        "week": "W12",
+        "problem": "You Do 3",
+        "helper": "order"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-essential-w13-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 9,
+        "gap": 4,
+        "lesson": "G4_Equivalent_to_a_non_unit_fraction"
+       },
+       "ccss": [
+        "4.NF.A.1"
+       ],
+       "prompt": "Tiny says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tiny right? Explain.",
+       "form_prompt": "Tiny says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tiny right? Explain.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. You must multiply or divide, not add. 8/12 = 2/3 but 10/14 = 5/7.",
+       "points": 1,
+       "help": "Tiny says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tiny right? Explain.",
+       "read_aloud": "Tiny says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tiny right? Explain.",
+       "model_boxes": false,
+       "answer_line": "Yes No",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-essential/w13.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G4_Equivalent_to_a_non_unit_fraction",
+        "title": "Find fractions equivalent to a non-unit fraction",
+        "url": "/lessons/g4-find-fractions-equivalent-to-a-non-unit-fraction/",
+        "slug": "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+        "week": "W09",
+        "problem": "Exit ticket 2",
+        "helper": "says"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3423,11 +3626,11 @@
      ]
     },
     "w14": {
-     "name": "Week 4 quiz",
+     "name": "Week 5 quiz",
      "week": 14,
-     "unit_week": 4,
+     "unit_week": 5,
      "block": "Number & Operations: Fractions",
-     "subtitle": "Fractions",
+     "subtitle": "Fractions and decimals",
      "paper": "quiz-g4-essential/w14.pdf",
      "key": "quiz-g4-essential/w14-key.pdf",
      "html": "quiz-g4-essential/w14.html",
@@ -3439,19 +3642,19 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g3-add-two-or-more-fractions",
-       "id": "G3_Add_two_or_more_fractions",
-       "title": "Add two or more fractions"
+       "slug": "g4-multiply-a-unit-fraction-by-an-integer",
+       "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+       "title": "Multiply a unit fraction by an integer"
       },
       {
-       "slug": "g3-subtract-two-fractions",
-       "id": "G3_Subtract_two_fractions",
-       "title": "Subtract two fractions"
+       "slug": "g3-tenths-on-a-number-line",
+       "id": "G3_Tenths_on_a_number_line",
+       "title": "Tenths on a number line"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -3468,12 +3671,6 @@
        {
         "level": "WARN",
         "where": "quiz-g4-essential W14 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-essential W14 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -3500,22 +3697,22 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.NF.B.3"
+        "4.NF.B.4"
        ],
-       "prompt": "Add 1/5 + 2/5.",
-       "form_prompt": "Add 1/5 + 2/5.",
-       "form": "as on paper",
-       "kind": "fraction",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
        "choices": [],
-       "answer": "3/5",
+       "answer": "4",
        "accept": [
-        "3/5"
+        "4"
        ],
-       "paper_answer": "3/5",
-       "answer_full": "3/5",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Add 1/5 + 2/5.",
-       "read_aloud": "Add 1/5 + 2/5.",
+       "help": "Complete.",
+       "read_aloud": "Complete.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3526,13 +3723,13 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G3_Add_two_or_more_fractions",
-        "title": "Add two or more fractions",
-        "url": "/lessons/g3-add-two-or-more-fractions/",
-        "slug": "g3-add-two-or-more-fractions",
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "slug": "g4-multiply-a-unit-fraction-by-an-integer",
         "week": "W14",
-        "problem": "You Do 1",
-        "helper": "pic"
+        "problem": "You Do 3",
+        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3548,23 +3745,22 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.NF.B.3",
-        "4.NF.B.3.A"
+        "4.NF.C.6"
        ],
-       "prompt": "Subtract. Then write it as a whole number.",
-       "form_prompt": "Subtract. Then write it as a whole number.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "6 sixths = 1",
+       "answer": "1",
        "accept": [
-        "6 sixths = 1"
+        "1"
        ],
-       "paper_answer": "6 sixths = 1",
-       "answer_full": "6 sixths = 1",
+       "paper_answer": "5.4; 5.8",
+       "answer_full": "5.4; 5.8",
        "points": 1,
-       "help": "Subtract. Then write it as a whole number.",
-       "read_aloud": "Subtract. Then write it as a whole number.",
+       "help": "Complete the number line.",
+       "read_aloud": "Complete the number line.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3575,17 +3771,22 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G3_Subtract_two_fractions",
-        "title": "Subtract two fractions",
-        "url": "/lessons/g3-subtract-two-fractions/",
-        "slug": "g3-subtract-two-fractions",
+        "id": "G3_Tenths_on_a_number_line",
+        "title": "Tenths on a number line",
+        "url": "/lessons/g3-tenths-on-a-number-line/",
+        "slug": "g3-tenths-on-a-number-line",
         "week": "W14",
-        "problem": "Exit ticket 1",
-        "helper": "EQ"
+        "problem": "You Do 3",
+        "helper": "hops"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "6": "5",
+        "6.4": "5.4",
+        "6.8": "5.8",
+        "7": "6"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -3603,20 +3804,20 @@
        "ccss": [
         "4.NF.A.2"
        ],
-       "prompt": "Write the fractions in ascending order.",
-       "form_prompt": "Write the fractions in ascending order.",
+       "prompt": "Write the fractions in descending order.",
+       "form_prompt": "Write the fractions in descending order.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/9, 2/9, 4/9, 7/9",
+       "answer": "4/5, 4/7, 4/9, 4/11",
        "accept": [
-        "1/9, 2/9, 4/9, 7/9"
+        "4/5, 4/7, 4/9, 4/11"
        ],
-       "paper_answer": "1/9, 2/9, 4/9, 7/9",
-       "answer_full": "1/9, 2/9, 4/9, 7/9",
+       "paper_answer": "4/5, 4/7, 4/9, 4/11",
+       "answer_full": "4/5, 4/7, 4/9, 4/11",
        "points": 1,
-       "help": "Write the fractions in ascending order.",
-       "read_aloud": "Write the fractions in ascending order.",
+       "help": "Write the fractions in descending order.",
+       "read_aloud": "Write the fractions in descending order.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3632,7 +3833,7 @@
         "url": "/lessons/g4-order-fractions-less-than-1/",
         "slug": "g4-order-fractions-less-than-1",
         "week": "W12",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": "order"
        },
        "how": "as in the lesson, no number to change",
@@ -3699,9 +3900,9 @@
      ]
     },
     "w15": {
-     "name": "Week 5 quiz",
+     "name": "Week 6 quiz",
      "week": 15,
-     "unit_week": 5,
+     "unit_week": 6,
      "block": "Number & Operations: Fractions",
      "subtitle": "Fractions and decimals",
      "paper": "quiz-g4-essential/w15.pdf",
@@ -3709,61 +3910,43 @@
      "html": "quiz-g4-essential/w15.html",
      "key_html": "quiz-g4-essential/w15-key.html",
      "pages": 1,
-     "minutes": 4,
+     "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
-     "left_out": [
-      {
-       "slug": "g4-subtract-fractions",
-       "title": "Subtract fractions",
-       "why": "None of its lesson problems works as a written quiz question."
-      }
-     ],
+     "left_out": [],
      "lessons": [
       {
-       "slug": "g4-add-two-mixed-numbers",
-       "id": "G4_Add_two_mixed_numbers",
-       "title": "Add two mixed numbers"
+       "slug": "g3-hundredths-as-fractions",
+       "id": "G3_Hundredths_as_fractions",
+       "title": "Hundredths as fractions"
       },
       {
-       "slug": "g4-subtract-fractions",
-       "id": "G4_Subtract_fractions",
-       "title": "Subtract fractions"
+       "slug": "g4-decimals-up-to-2-decimal-places",
+       "id": "G4_Decimals_up_to_2_decimal_places",
+       "title": "Decimals up to 2 decimal places"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 7,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-g4-essential W15",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-essential W15",
         "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
        },
        {
         "level": "WARN",
         "where": "quiz-g4-essential W15",
         "rule": "count",
-        "msg": "3 questions (aim 7)"
+        "msg": "4 questions (aim 7)"
        },
        {
         "level": "WARN",
         "where": "quiz-g4-essential W15 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-essential W15 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -3774,6 +3957,12 @@
        {
         "level": "WARN",
         "where": "quiz-g4-essential W15 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W15 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -3788,23 +3977,23 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.NF.B.3"
+        "4.NF.C.5",
+        "4.NF.C.6"
        ],
-       "prompt": "Find the missing mixed number.",
-       "form_prompt": "Find the missing mixed number. Type the 2 answers in order, with a ; between them.",
+       "prompt": "What fraction is shaded?",
+       "form_prompt": "What fraction is shaded? (a) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 4/5",
+       "answer": "23/100",
        "accept": [
-        "4; 4/5",
-        "4, 4/5"
+        "23/100"
        ],
-       "paper_answer": "3 2/5",
-       "answer_full": "3 2/5 (1 + 3 = 4; 2/5 + 2/5 = 4/5)",
+       "paper_answer": "23/100",
+       "answer_full": "23/100",
        "points": 1,
-       "help": "Find the missing mixed number.",
-       "read_aloud": "Find the missing mixed number.",
+       "help": "What fraction is shaded? What number is missing in box /?",
+       "read_aloud": "What fraction is shaded? What number is missing in box /?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -3815,16 +4004,16 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G4_Add_two_mixed_numbers",
-        "title": "Add two mixed numbers",
-        "url": "/lessons/g4-add-two-mixed-numbers/",
-        "slug": "g4-add-two-mixed-numbers",
+        "id": "G3_Hundredths_as_fractions",
+        "title": "Hundredths as fractions",
+        "url": "/lessons/g3-hundredths-as-fractions/",
+        "slug": "g3-hundredths-as-fractions",
         "week": "W15",
-        "problem": "You Do 8",
-        "helper": "E"
+        "problem": "You Do 1",
+        "helper": "hsq"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -3834,17 +4023,13 @@
       {
        "id": "quiz-g4-essential-w15-2",
        "n": 2,
-       "section": "review",
-       "review_of": {
-        "week": 14,
-        "gap": 1,
-        "lesson": "G3_Add_two_or_more_fractions"
-       },
+       "section": "week",
+       "review_of": null,
        "ccss": [
-        "4.NF.B.3"
+        "4.NF.C.6"
        ],
-       "prompt": "Complete the part-whole model.",
-       "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Write the value of the 4 in each number.",
+       "form_prompt": "Write the value of the 4 in each number. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -3852,28 +4037,25 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "4/7",
-       "answer_full": "4/7",
+       "paper_answer": "4 ones",
+       "answer_full": "4 ones (4). 4 hundredths (0.04). 4 tens (40).",
        "points": 1,
-       "help": "Complete the part-whole model.",
-       "read_aloud": "Complete the part-whole model.",
+       "help": "Write the value of the 4 in each number.",
+       "read_aloud": "Write the value of the 4 in each number.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
+       "answer_line": "14.8: ___ 8.04: ___ 42.03: ___",
+       "scoring": "teacher",
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-essential/w15.html",
-        "cell": "youdo-1"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G3_Add_two_or_more_fractions",
-        "title": "Add two or more fractions",
-        "url": "/lessons/g3-add-two-or-more-fractions/",
-        "slug": "g3-add-two-or-more-fractions",
-        "week": "W14",
-        "problem": "You Do 3",
-        "helper": "pwf"
+        "id": "G4_Decimals_up_to_2_decimal_places",
+        "title": "Decimals up to 2 decimal places",
+        "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
+        "slug": "g4-decimals-up-to-2-decimal-places",
+        "week": "W15",
+        "problem": "You Do 5",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3886,6 +4068,58 @@
       {
        "id": "quiz-g4-essential-w15-3",
        "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 14,
+        "gap": 1,
+        "lesson": "G4_Multiply_a_unit_fraction_by_an_integer"
+       },
+       "ccss": [
+        "4.NF.B.4"
+       ],
+       "prompt": "Write the answer 2 ways.",
+       "form_prompt": "Write the answer 2 ways.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "9/2 = 4 1/2",
+       "accept": [
+        "9/2 = 4 1/2"
+       ],
+       "paper_answer": "9/2 = 4 1/2",
+       "answer_full": "9/2 = 4 1/2",
+       "points": 1,
+       "help": "Write the answer 2 ways.",
+       "read_aloud": "Write the answer 2 ways.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-g4-essential/w15.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "slug": "g4-multiply-a-unit-fraction-by-an-integer",
+        "week": "W14",
+        "problem": "You Do 6",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-g4-essential-w15-4",
+       "n": 4,
        "section": "review",
        "review_of": {
         "week": 11,
@@ -3916,7 +4150,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-g4-essential/w15.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G4_Compare_fractions_less_than_1",
@@ -3938,9 +4172,9 @@
      ]
     },
     "w16": {
-     "name": "Week 6 quiz",
+     "name": "Week 7 quiz",
      "week": 16,
-     "unit_week": 6,
+     "unit_week": 7,
      "block": "Number & Operations: Fractions",
      "subtitle": "Fractions and decimals",
      "paper": "quiz-g4-essential/w16.pdf",
@@ -3954,14 +4188,14 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "g4-multiply-a-unit-fraction-by-an-integer",
-       "id": "G4_Multiply_a_unit_fraction_by_an_integer",
-       "title": "Multiply a unit fraction by an integer"
+       "slug": "g4-equivalent-fractions-and-decimals-tenths",
+       "id": "G4_Equivalent_fractions_and_decimals_tenths",
+       "title": "Equivalent fractions and decimals (tenths)"
       },
       {
-       "slug": "g3-tenths-on-a-number-line",
-       "id": "G3_Tenths_on_a_number_line",
-       "title": "Tenths on a number line"
+       "slug": "g4-equivalent-fractions-and-decimals-hundredths",
+       "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+       "title": "Equivalent fractions and decimals (hundredths)"
       },
       {
        "slug": "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths",
@@ -3971,7 +4205,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -3982,6 +4216,12 @@
        {
         "level": "WARN",
         "where": "quiz-g4-essential W16 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W16 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -4005,7 +4245,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 2
      },
      "items": [
       {
@@ -4014,24 +4254,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.NF.B.4"
+        "4.NF.C.6"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. How many do you complete? Type the number.",
+       "prompt": "Write the shaded part as a fraction and as a decimal.",
+       "form_prompt": "Write the shaded part as a fraction and as a decimal. fraction = (a) ___ / decimal = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "0.5",
        "accept": [
-        "4"
+        "0.5"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "0.5",
+       "answer_full": "5/10. 0.5.",
        "points": 1,
-       "help": "Complete.",
-       "read_aloud": "Complete.",
+       "help": "Write the shaded part as a fraction and as a decimal.",
+       "read_aloud": "Write the shaded part as a fraction and as a decimal.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "fraction = ___ / decimal = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4040,13 +4280,13 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
-        "title": "Multiply a unit fraction by an integer",
-        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "slug": "g4-multiply-a-unit-fraction-by-an-integer",
+        "id": "G4_Equivalent_fractions_and_decimals_tenths",
+        "title": "Equivalent fractions and decimals (tenths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
+        "slug": "g4-equivalent-fractions-and-decimals-tenths",
         "week": "W16",
-        "problem": "You Do 3",
-        "helper": "Constant"
+        "problem": "You Do 1",
+        "helper": "tbar"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4064,20 +4304,20 @@
        "ccss": [
         "4.NF.C.6"
        ],
-       "prompt": "Write the number at the arrow.",
-       "form_prompt": "Write the number at the arrow.",
+       "prompt": "Each hundred square is 1 whole. Write the decimal.",
+       "form_prompt": "Each hundred square is 1 whole. Write the decimal.",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "0.9",
+       "answer": "2.23",
        "accept": [
-        "0.9"
+        "2.23"
        ],
-       "paper_answer": "0.9",
-       "answer_full": "0.9",
+       "paper_answer": "2.23",
+       "answer_full": "2.23",
        "points": 1,
-       "help": "Write the number at the arrow. What number is missing in box?",
-       "read_aloud": "Write the number at the arrow. What number is missing in box?",
+       "help": "Each hundred square is 1 whole. Write the decimal. What number is missing in box?",
+       "read_aloud": "Each hundred square is 1 whole. Write the decimal. What number is missing in box?",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4088,19 +4328,17 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "G3_Tenths_on_a_number_line",
-        "title": "Tenths on a number line",
-        "url": "/lessons/g3-tenths-on-a-number-line/",
-        "slug": "g3-tenths-on-a-number-line",
+        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
+        "title": "Equivalent fractions and decimals (hundredths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
+        "slug": "g4-equivalent-fractions-and-decimals-hundredths",
         "week": "W16",
-        "problem": "You Do 2",
-        "helper": "hops"
+        "problem": "You Do 5",
+        "helper": "grids"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "0.7": "0.9"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -4161,25 +4399,25 @@
        "review_of": {
         "week": 14,
         "gap": 2,
-        "lesson": "G3_Add_two_or_more_fractions"
+        "lesson": "G4_Multiply_a_unit_fraction_by_an_integer"
        },
        "ccss": [
-        "4.NF.B.3"
+        "4.NF.B.4"
        ],
-       "prompt": "Add 4/11 + 4/11 + 6/11.",
-       "form_prompt": "Add 4/11 + 4/11 + 6/11.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
        "choices": [],
-       "answer": "14/11 = 1 3/11",
+       "answer": "4",
        "accept": [
-        "14/11 = 1 3/11"
+        "4"
        ],
-       "paper_answer": "14/11 = 1 3/11",
-       "answer_full": "14/11 = 1 3/11",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Add 4/11 + 4/11 + 6/11.",
-       "read_aloud": "Add 4/11 + 4/11 + 6/11.",
+       "help": "Complete.",
+       "read_aloud": "Complete.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4190,13 +4428,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G3_Add_two_or_more_fractions",
-        "title": "Add two or more fractions",
-        "url": "/lessons/g3-add-two-or-more-fractions/",
-        "slug": "g3-add-two-or-more-fractions",
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "slug": "g4-multiply-a-unit-fraction-by-an-integer",
         "week": "W14",
-        "problem": "You Do 4",
-        "helper": "pic"
+        "problem": "You Do 3",
+        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4218,20 +4456,20 @@
        "ccss": [
         "4.NF.A.2"
        ],
-       "prompt": "Write the fractions in descending order.",
-       "form_prompt": "Write the fractions in descending order.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Make the denominators 12. Then write the fractions in ascending order.",
+       "form_prompt": "Make the denominators 12. Then write the fractions in ascending order. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4/5, 4/7, 4/9, 4/11",
+       "answer": "1",
        "accept": [
-        "4/5, 4/7, 4/9, 4/11"
+        "1"
        ],
-       "paper_answer": "4/5, 4/7, 4/9, 4/11",
-       "answer_full": "4/5, 4/7, 4/9, 4/11",
+       "paper_answer": "2/3 = 8/12, 5/6 = 10/12, 1/4 = 3/12, so 1/4, 7/12, 2/3, 5/6",
+       "answer_full": "2/3 = 8/12, 5/6 = 10/12, 1/4 = 3/12, so 1/4, 7/12, 2/3, 5/6",
        "points": 1,
-       "help": "Write the fractions in descending order.",
-       "read_aloud": "Write the fractions in descending order.",
+       "help": "Make the denominators 12. Then write the fractions in ascending order.",
+       "read_aloud": "Make the denominators 12. Then write the fractions in ascending order.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4247,8 +4485,8 @@
         "url": "/lessons/g4-order-fractions-less-than-1/",
         "slug": "g4-order-fractions-less-than-1",
         "week": "W12",
-        "problem": "You Do 4",
-        "helper": "order"
+        "problem": "You Do 5",
+        "helper": "col"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4261,25 +4499,25 @@
      ]
     },
     "w17": {
-     "name": "Week 7 quiz",
+     "name": "Week 8 quiz",
      "week": 17,
-     "unit_week": 7,
+     "unit_week": 8,
      "block": "Number & Operations: Fractions",
      "subtitle": "Fractions and decimals",
      "paper": "quiz-g4-essential/w17.pdf",
      "key": "quiz-g4-essential/w17-key.pdf",
      "html": "quiz-g4-essential/w17.html",
      "key_html": "quiz-g4-essential/w17-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
-       "slug": "g3-hundredths-as-fractions",
-       "id": "G3_Hundredths_as_fractions",
-       "title": "Hundredths as fractions"
+       "slug": "g4-equivalent-fractions-and-decimals",
+       "id": "G4_Equivalent_fractions_and_decimals",
+       "title": "Equivalent fractions and decimals"
       },
       {
        "slug": "g3-compare-decimals",
@@ -4329,7 +4567,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 0
      },
      "items": [
       {
@@ -4338,23 +4576,22 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "4.NF.C.5",
         "4.NF.C.6"
        ],
-       "prompt": "What fraction is shaded?",
-       "form_prompt": "What fraction is shaded? (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "The line has 5 equal intervals. Write the fraction and the decimal for the first mark.",
+       "form_prompt": "The line has 5 equal intervals. Write the fraction and the decimal for the first mark.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "23/100",
+       "answer": "1/5 = 0.2",
        "accept": [
-        "23/100"
+        "1/5 = 0.2"
        ],
-       "paper_answer": "23/100",
-       "answer_full": "23/100",
+       "paper_answer": "1/5 = 0.2",
+       "answer_full": "1/5 = 0.2",
        "points": 1,
-       "help": "What fraction is shaded? What number is missing in box /?",
-       "read_aloud": "What fraction is shaded? What number is missing in box /?",
+       "help": "The line has 5 equal intervals. Write the fraction and the decimal for the first mark.",
+       "read_aloud": "The line has 5 equal intervals. Write the fraction and the decimal for the first mark.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4365,13 +4602,13 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "G3_Hundredths_as_fractions",
-        "title": "Hundredths as fractions",
-        "url": "/lessons/g3-hundredths-as-fractions/",
-        "slug": "g3-hundredths-as-fractions",
+        "id": "G4_Equivalent_fractions_and_decimals",
+        "title": "Equivalent fractions and decimals",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals/",
+        "slug": "g4-equivalent-fractions-and-decimals",
         "week": "W17",
-        "problem": "You Do 1",
-        "helper": "hsq"
+        "problem": "Exit ticket 2",
+        "helper": "L5"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4389,22 +4626,22 @@
        "ccss": [
         "4.NF.C.7"
        ],
-       "prompt": "Compare. Write < or >.",
-       "form_prompt": "Compare. Write < or >. 6.73 (a) ___ 2.98 4.5 (b) ___ 4.8 Type the answers in order, with a ; between them.",
+       "prompt": "Write >, < or =.",
+       "form_prompt": "Write >, < or =. 0.63 (a) ___ 0.7 0.4 (b) ___ 0.40 0.5 (c) ___ 0.29 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": ">. <",
+       "answer": "<. =. >",
        "accept": [
-        ">. <"
+        "<. =. >"
        ],
-       "paper_answer": ">. <",
-       "answer_full": ">. <.",
+       "paper_answer": "<. =. >",
+       "answer_full": "<. =. >.",
        "points": 1,
-       "help": "Compare. Write < or >. Which sign goes between 6.73 and 2.98: greater than, less than or equal to? Which sign goes between 4.5 and 4.8: greater than, less than or equal to?",
-       "read_aloud": "Compare. Write < or >. Which sign goes between 6.73 and 2.98: greater than, less than or equal to? Which sign goes between 4.5 and 4.8: greater than, less than or equal to?",
+       "help": "Write >, < or =. Which sign goes between 0.63 and 0.7: greater than, less than or equal to? Which sign goes between 0.4 and 0.40: greater than, less than or equal to?",
+       "read_aloud": "Write >, < or =. Which sign goes between 0.63 and 0.7: greater than, less than or equal to? Which sign goes between 0.4 and 0.40: greater than, less than or equal to?",
        "model_boxes": false,
-       "answer_line": "6.73 ___ 2.98 4.5 ___ 4.8",
+       "answer_line": "0.63 ___ 0.7 0.4 ___ 0.40 0.5 ___ 0.29",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -4415,7 +4652,7 @@
         "url": "/lessons/g3-compare-decimals/",
         "slug": "g3-compare-decimals",
         "week": "W17",
-        "problem": "You Do 2",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -4433,42 +4670,39 @@
        "review_of": {
         "week": 16,
         "gap": 1,
-        "lesson": "G4_Multiply_a_unit_fraction_by_an_integer"
+        "lesson": "G4_Equivalent_fractions_and_decimals_tenths"
        },
        "ccss": [
-        "4.NF.B.4"
+        "4.NF.C.6"
        ],
-       "prompt": "Write the answer 2 ways.",
-       "form_prompt": "Write the answer 2 ways.",
+       "prompt": "Write the mixed number as a decimal.",
+       "form_prompt": "Write the mixed number as a decimal. 2 7/10 = ___",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "9/2 = 4 1/2",
+       "answer": "2.7",
        "accept": [
-        "9/2 = 4 1/2"
+        "2.7"
        ],
-       "paper_answer": "9/2 = 4 1/2",
-       "answer_full": "9/2 = 4 1/2",
+       "paper_answer": "2.7",
+       "answer_full": "2.7",
        "points": 1,
-       "help": "Write the answer 2 ways.",
-       "read_aloud": "Write the answer 2 ways.",
+       "help": "Write the mixed number as a decimal. What is 2 7/10?",
+       "read_aloud": "Write the mixed number as a decimal. What is 2 7/10?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "2 7/10 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-essential/w17.html",
-        "cell": "youdo-2"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
-        "title": "Multiply a unit fraction by an integer",
-        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "slug": "g4-multiply-a-unit-fraction-by-an-integer",
+        "id": "G4_Equivalent_fractions_and_decimals_tenths",
+        "title": "Equivalent fractions and decimals (tenths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
+        "slug": "g4-equivalent-fractions-and-decimals-tenths",
         "week": "W16",
-        "problem": "You Do 6",
-        "helper": "Constant"
+        "problem": "Exit ticket 2",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4483,27 +4717,28 @@
        "n": 4,
        "section": "review",
        "review_of": {
-        "week": 12,
-        "gap": 5,
-        "lesson": "G4_Add_subtract_fractions_same_denominator"
+        "week": 13,
+        "gap": 4,
+        "lesson": "G3_Subtract_two_fractions"
        },
        "ccss": [
-        "4.NF.B.3"
+        "4.NF.B.3",
+        "4.NF.B.3.A"
        ],
-       "prompt": "Find the answers. Write them as mixed numbers.",
-       "form_prompt": "Find the answers. Write them as mixed numbers.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Circle True or False for each one.",
+       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "17/9 = 1 8/9 and 16/5 = 3 1/5",
+       "answer": "1",
        "accept": [
-        "17/9 = 1 8/9 and 16/5 = 3 1/5"
+        "1"
        ],
-       "paper_answer": "17/9 = 1 8/9 and 16/5 = 3 1/5",
-       "answer_full": "17/9 = 1 8/9 and 16/5 = 3 1/5",
+       "paper_answer": "True",
+       "answer_full": "True. False (9 tenths − 4 tenths = 5 tenths). True.",
        "points": 1,
-       "help": "Find the answers. Write them as mixed numbers.",
-       "read_aloud": "Find the answers. Write them as mixed numbers.",
+       "help": "Circle True or False for each one.",
+       "read_aloud": "Circle True or False for each one.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4514,13 +4749,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G4_Add_subtract_fractions_same_denominator",
-        "title": "Add and subtract fractions with the same denominator",
-        "url": "/lessons/g4-add-and-subtract-fractions-with-the-same-denominator/",
-        "slug": "g4-add-and-subtract-fractions-with-the-same-denominator",
-        "week": "W12",
-        "problem": "You Do 6",
-        "helper": "col"
+        "id": "G3_Subtract_two_fractions",
+        "title": "Subtract two fractions",
+        "url": "/lessons/g3-subtract-two-fractions/",
+        "slug": "g3-subtract-two-fractions",
+        "week": "W13",
+        "problem": "You Do 2",
+        "helper": "TF"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4533,9 +4768,9 @@
      ]
     },
     "w18": {
-     "name": "Week 8 quiz",
+     "name": "Week 9 quiz",
      "week": 18,
-     "unit_week": 8,
+     "unit_week": 9,
      "block": "Number & Operations: Fractions",
      "subtitle": "Geometry",
      "paper": "quiz-g4-essential/w18.pdf",
@@ -4761,26 +4996,25 @@
        "review_of": {
         "week": 14,
         "gap": 4,
-        "lesson": "G3_Add_two_or_more_fractions"
+        "lesson": "G4_Multiply_a_unit_fraction_by_an_integer"
        },
        "ccss": [
-        "4.NF.B.3"
+        "4.NF.B.4"
        ],
-       "prompt": "What could the missing numerators be? Find two ways.",
-       "form_prompt": "What could the missing numerators be? Find two ways.",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
        "choices": [],
-       "answer": "Any two numbers that add to 9: e.g",
+       "answer": "4",
        "accept": [
-        "Any two numbers that add to 9: e.g",
-        "any two numbers that add to 9: e.g"
+        "4"
        ],
-       "paper_answer": "Any two numbers that add to 9: e.g",
-       "answer_full": "Any two numbers that add to 9: e.g. 4/4 + 5/4, 2/4 + 7/4, 1/4 + 8/4",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "What could the missing numerators be? Find two ways.",
-       "read_aloud": "What could the missing numerators be? Find two ways.",
+       "help": "Complete.",
+       "read_aloud": "Complete.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4791,13 +5025,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G3_Add_two_or_more_fractions",
-        "title": "Add two or more fractions",
-        "url": "/lessons/g3-add-two-or-more-fractions/",
-        "slug": "g3-add-two-or-more-fractions",
+        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
+        "title": "Multiply a unit fraction by an integer",
+        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
+        "slug": "g4-multiply-a-unit-fraction-by-an-integer",
         "week": "W14",
-        "problem": "You Do 5",
-        "helper": "pic"
+        "problem": "You Do 3",
+        "helper": "Constant"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4838,7 +5072,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -4869,16 +5103,10 @@
         "where": "quiz-g4-essential W19 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-g4-essential W19 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
@@ -5041,46 +5269,42 @@
        "review_of": {
         "week": 15,
         "gap": 4,
-        "lesson": "G4_Add_two_mixed_numbers"
+        "lesson": "G4_Decimals_up_to_2_decimal_places"
        },
        "ccss": [
-        "4.NF.B.3"
+        "4.NF.C.6"
        ],
-       "prompt": "Find the missing mixed number.",
-       "form_prompt": "Find the missing mixed number. Type the 2 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Circle True or False for each one.",
+       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "4; 4/5",
+       "answer": "1",
        "accept": [
-        "4; 4/5",
-        "4, 4/5"
+        "1"
        ],
-       "paper_answer": "3 2/5",
-       "answer_full": "3 2/5 (1 + 3 = 4; 2/5 + 2/5 = 4/5)",
+       "paper_answer": "True",
+       "answer_full": "True. False (3 tenths = 0.3). True.",
        "points": 1,
-       "help": "Find the missing mixed number.",
-       "read_aloud": "Find the missing mixed number.",
+       "help": "Circle True or False for each one.",
+       "read_aloud": "Circle True or False for each one.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "0.5 = 0.50 True False 3 tenths = 0.03 True False 1.07 = 1 one and 7 hundredths True False",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-g4-essential/w19.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
-        "id": "G4_Add_two_mixed_numbers",
-        "title": "Add two mixed numbers",
-        "url": "/lessons/g4-add-two-mixed-numbers/",
-        "slug": "g4-add-two-mixed-numbers",
+        "id": "G4_Decimals_up_to_2_decimal_places",
+        "title": "Decimals up to 2 decimal places",
+        "url": "/lessons/g4-decimals-up-to-2-decimal-places/",
+        "slug": "g4-decimals-up-to-2-decimal-places",
         "week": "W15",
-        "problem": "You Do 8",
-        "helper": "E"
+        "problem": "You Do 6",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -5099,7 +5323,7 @@
      "key": "quiz-g4-essential/w20-key.pdf",
      "html": "quiz-g4-essential/w20.html",
      "key_html": "quiz-g4-essential/w20-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -5158,7 +5382,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -5326,28 +5550,29 @@
        "review_of": {
         "week": 16,
         "gap": 4,
-        "lesson": "G4_Multiply_a_unit_fraction_by_an_integer"
+        "lesson": "G4_Equivalent_fractions_and_decimals_tenths"
        },
        "ccss": [
-        "4.NF.B.4"
+        "4.NF.C.6"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. How many do you complete? Type the number.",
+       "prompt": "Write each arrow as a decimal and as a mixed number.",
+       "form_prompt": "Write each arrow as a decimal and as a mixed number. A = (a) ___ = (b) ___ (c) ___ / B = (d) ___ = (e) ___ (f) ___ / Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "A = 2.3 = 2 3/10",
        "accept": [
-        "4"
+        "A = 2.3 = 2 3/10",
+        "a = 2.3 = 2 3/10"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "A = 2.3 = 2 3/10",
+       "answer_full": "A = 2.3 = 2 3/10. B = 2.8 = 2 8/10.",
        "points": 1,
-       "help": "Complete.",
-       "read_aloud": "Complete.",
+       "help": "Write each arrow as a decimal and as a mixed number.",
+       "read_aloud": "Write each arrow as a decimal and as a mixed number.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
+       "answer_line": "A = ___ = ___ ___ / B = ___ = ___ ___ /",
+       "scoring": "teacher",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -5355,13 +5580,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G4_Multiply_a_unit_fraction_by_an_integer",
-        "title": "Multiply a unit fraction by an integer",
-        "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "slug": "g4-multiply-a-unit-fraction-by-an-integer",
+        "id": "G4_Equivalent_fractions_and_decimals_tenths",
+        "title": "Equivalent fractions and decimals (tenths)",
+        "url": "/lessons/g4-equivalent-fractions-and-decimals-tenths/",
+        "slug": "g4-equivalent-fractions-and-decimals-tenths",
         "week": "W16",
         "problem": "You Do 3",
-        "helper": "Constant"
+        "helper": "dline"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5616,22 +5841,29 @@
        "ccss": [
         "4.NF.C.7"
        ],
-       "prompt": "Write >, < or =.",
-       "form_prompt": "Write >, < or =. 0.63 (a) ___ 0.7 0.4 (b) ___ 0.40 0.5 (c) ___ 0.29 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "<. =. >",
-       "accept": [
-        "<. =. >"
+       "prompt": "Which number is the greatest? Circle it.",
+       "form_prompt": "Which number is the greatest? Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 0.75",
+        "b) 0.8",
+        "c) 0.09",
+        "d) 0.5"
        ],
-       "paper_answer": "<. =. >",
-       "answer_full": "<. =. >.",
+       "answer": "b) 0.8",
+       "accept": [
+        "b) 0.8",
+        "b",
+        "0.8"
+       ],
+       "paper_answer": "b) 0.8",
+       "answer_full": "b) 0.8",
        "points": 1,
-       "help": "Write >, < or =. Which sign goes between 0.63 and 0.7: greater than, less than or equal to? Which sign goes between 0.4 and 0.40: greater than, less than or equal to?",
-       "read_aloud": "Write >, < or =. Which sign goes between 0.63 and 0.7: greater than, less than or equal to? Which sign goes between 0.4 and 0.40: greater than, less than or equal to?",
+       "help": "Which number is the greatest? Circle it. Is it a) 0.75, b) 0.8, c) 0.09 or d) 0.5?",
+       "read_aloud": "Which number is the greatest? Circle it. Is it a) 0.75, b) 0.8, c) 0.09 or d) 0.5?",
        "model_boxes": false,
-       "answer_line": "0.63 ___ 0.7 0.4 ___ 0.40 0.5 ___ 0.29",
+       "answer_line": "a) 0.75 b) 0.8 c) 0.09 d) 0.5",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -5642,7 +5874,7 @@
         "url": "/lessons/g3-compare-decimals/",
         "slug": "g3-compare-decimals",
         "week": "W17",
-        "problem": "You Do 3",
+        "problem": "You Do 4",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -6281,7 +6513,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -6300,6 +6532,12 @@
         "where": "quiz-g4-essential W24",
         "rule": "count",
         "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W24 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
@@ -6326,22 +6564,22 @@
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the missing angle.",
-       "form_prompt": "Find the missing angle. 170 − 90 = ___",
+       "prompt": "Find the whole angle.",
+       "form_prompt": "Find the whole angle. 30 + 30 + 30 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "80",
+       "answer": "90",
        "accept": [
-        "80"
+        "90"
        ],
-       "paper_answer": "80°",
-       "answer_full": "80°",
+       "paper_answer": "30° + 30° + 30° = 90°",
+       "answer_full": "30° + 30° + 30° = 90°",
        "points": 1,
-       "help": "Find the missing angle. What is 170 minus 90?",
-       "read_aloud": "Find the missing angle. What is 170 minus 90?",
+       "help": "Find the whole angle. What is 30 plus 30 plus 30?",
+       "read_aloud": "Find the whole angle. What is 30 plus 30 plus 30?",
        "model_boxes": false,
-       "answer_line": "170 − 90 = ___",
+       "answer_line": "30 + 30 + 30 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6355,15 +6593,12 @@
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
         "week": "W24",
-        "problem": "You Do 4",
+        "problem": "You Do 6",
         "helper": "A"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "60": "80",
-        "150": "170"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -6505,7 +6740,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 6,
       "findings": [
        {
         "level": "WARN",
@@ -6528,6 +6763,12 @@
        {
         "level": "WARN",
         "where": "quiz-g4-essential W25 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W25 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -6651,22 +6892,22 @@
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the missing angle.",
-       "form_prompt": "Find the missing angle. 160 − 90 = ___",
+       "prompt": "Find the whole angle.",
+       "form_prompt": "Find the whole angle. 30 + 30 + 30 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "70",
+       "answer": "90",
        "accept": [
-        "70"
+        "90"
        ],
-       "paper_answer": "70°",
-       "answer_full": "70°",
+       "paper_answer": "30° + 30° + 30° = 90°",
+       "answer_full": "30° + 30° + 30° = 90°",
        "points": 1,
-       "help": "Find the missing angle. What is 160 minus 90?",
-       "read_aloud": "Find the missing angle. What is 160 minus 90?",
+       "help": "Find the whole angle. What is 30 plus 30 plus 30?",
+       "read_aloud": "Find the whole angle. What is 30 plus 30 plus 30?",
        "model_boxes": false,
-       "answer_line": "160 − 90 = ___",
+       "answer_line": "30 + 30 + 30 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6680,15 +6921,12 @@
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
         "week": "W24",
-        "problem": "You Do 4",
+        "problem": "You Do 6",
         "helper": "A"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "60": "70",
-        "150": "160"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -6882,22 +7120,22 @@
         "4.MD.A.1"
        ],
        "prompt": "Convert.",
-       "form_prompt": "Convert. 8 L = ___ mL",
+       "form_prompt": "Convert. 12 m = ___ mm",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8,000",
+       "answer": "12,000",
        "accept": [
-        "8,000",
-        "8000"
+        "12,000",
+        "12000"
        ],
-       "paper_answer": "8,000 mL",
-       "answer_full": "8,000 mL",
+       "paper_answer": "12,000 mm",
+       "answer_full": "12,000 mm",
        "points": 1,
        "help": "Convert.",
        "read_aloud": "Convert.",
        "model_boxes": false,
-       "answer_line": "8 L = ___ mL",
+       "answer_line": "12 m = ___ mm",
        "scoring": "auto",
        "picture": false,
        "image": null,
@@ -6908,7 +7146,7 @@
         "url": "/lessons/g4-millimetres-and-millilitres/",
         "slug": "g4-millimetres-and-millilitres",
         "week": "W26",
-        "problem": "You Do 1",
+        "problem": "You Do 3",
         "helper": ""
        },
        "how": "as in the lesson, no number to change",
@@ -7391,7 +7629,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -7426,6 +7664,12 @@
        {
         "level": "WARN",
         "where": "quiz-g4-essential W28 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-g4-essential W28 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -7602,22 +7846,22 @@
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the missing angle.",
-       "form_prompt": "Find the missing angle. 170 − 90 = ___",
+       "prompt": "Find the whole angle.",
+       "form_prompt": "Find the whole angle. 30 + 30 + 30 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "80",
+       "answer": "90",
        "accept": [
-        "80"
+        "90"
        ],
-       "paper_answer": "80°",
-       "answer_full": "80°",
+       "paper_answer": "30° + 30° + 30° = 90°",
+       "answer_full": "30° + 30° + 30° = 90°",
        "points": 1,
-       "help": "Find the missing angle. What is 170 minus 90?",
-       "read_aloud": "Find the missing angle. What is 170 minus 90?",
+       "help": "Find the whole angle. What is 30 plus 30 plus 30?",
+       "read_aloud": "Find the whole angle. What is 30 plus 30 plus 30?",
        "model_boxes": false,
-       "answer_line": "170 − 90 = ___",
+       "answer_line": "30 + 30 + 30 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7631,15 +7875,12 @@
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
         "week": "W24",
-        "problem": "You Do 4",
+        "problem": "You Do 6",
         "helper": "A"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "60": "80",
-        "150": "170"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
