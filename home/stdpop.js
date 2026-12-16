@@ -27,10 +27,34 @@
   function chips(slug, grade) {
     const t = D && D.t[slug]; if (!t) return '';
     const b = (c, cls, extra) => `<button type="button" class="mr-c std${cls}" data-std="${esc(c)}" data-std-grade="${esc(grade || '')}" data-std-lesson="${esc(slug)}" aria-haspopup="dialog" aria-expanded="false" title="${esc((isEE(c) ? D.ee[c] : D.cc[c]) || '')}">${esc(show(c))}${extra || ''}</button>`;
-    return t[0].map(c => b(c, '')).join('') + t[1].map(c => b(c, ' ee')).join('') + t[2].map(c => b(c, ' ee near', ' <i>Nearest</i>')).join('');
+    return t[0].map(c => b(c, '')).join('') + t[1].map(c => b(c, ' ee')).join('') + t[2].map(c => b(c, ' ee near', ' <i>Nearest</i>')).join('') +
+      (t[3] ? '<span class="mr-c std-none" title="The Essential Elements list has no close alternate for this lesson\'s math">No close EE</span>' : '');
   }
-  function fill(root) { load().then(() => (root || document).querySelectorAll('[data-std-chips]').forEach(el => {
-    const h = chips(el.dataset.stdChips, el.dataset.stdGrade); el.innerHTML = h; const g = el.closest('[data-std-group]'); if (g) g.hidden = !h; })); }
+  // IXL (Q5): this skill (the best first), related skills (same standard, nearby grades) and prerequisite skills (lower grades, from the support lessons), small pills with
+  // the whole skill name; home/ixl_links.json (lessons/_kit/build_ixl_links.py)
+  let X = null, XP = null;
+  const loadX = () => XP || (XP = fetch(ROOT + 'home/ixl_links.json').then(r => (r.ok ? r.json() : null)).catch(() => null).then(d => (X = d)));
+  const GT = { PK: 'PK', K: 'K', G1: 'G1', G2: 'G2', G3: 'G3', G4: 'G4', G5: 'G5' };
+  function ixl(slug, grade) {
+    const e = X && X.l[slug]; if (!e || !(e.c || e.r || e.p)) return '';
+    const pill = ([g, i], tag) => { const k = (X.s[g] || [])[i]; if (!k) return '';
+      return `<a class="mr-c ixl" href="https://www.ixl.com/math/${X.g[g]}/${esc(k[1])}" target="_blank" rel="noopener noreferrer" title="IXL practice (${esc(GN[g] || g)}): ${esc(k[0])} - school subscription, students sign in as usual">◆ ${tag || g !== grade ? `<small>${GT[g]}</small>` : ''}${esc(k[0])}</a>`; };
+    const list = (xs, tag) => xs.map((x, n) => n < 6 ? pill(x, tag) : pill(x, tag).replace('class="mr-c ixl"', 'class="mr-c ixl ixl-more" hidden')).join('') +
+      (xs.length > 6 ? `<button type="button" class="ws-all" data-ixl-all="${xs.length}">show all ${xs.length}</button>` : '');
+    return (e.c ? `<div class="mr-l" style="color:#1B7A3D">IXL · THIS SKILL (${e.c.length})</div><div class="mr-cs">${list(e.c)}</div>` : '') +
+      (e.r ? `<div class="mr-l" style="color:#B26A00;margin-top:8px">IXL · RELATED (${e.r.length})</div><div class="mr-cs">${list(e.r, 1)}</div>` : '') +
+      (e.p ? `<div class="mr-l" style="color:#6A1B9A;margin-top:8px">IXL · PREREQUISITE (${e.p.length})</div><div class="mr-cs">${list(e.p, 1)}</div>` : '');
+  }
+  function fill(root) {
+    load().then(() => (root || document).querySelectorAll('[data-std-chips]').forEach(el => {
+      const h = chips(el.dataset.stdChips, el.dataset.stdGrade); el.innerHTML = h; const g = el.closest('[data-std-group]'); if (g) g.hidden = !h; }));
+    loadX().then(() => (root || document).querySelectorAll('[data-ixl-for]').forEach(el => {
+      if (el.dataset.ixlDone === el.dataset.ixlFor) return; const h = ixl(el.dataset.ixlFor, el.dataset.ixlGrade);
+      if (h) { el.innerHTML = h; el.dataset.ixlDone = el.dataset.ixlFor; el.hidden = false; } else el.hidden = !el.dataset.ixlKeep; }));
+  }
+  document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-ixl-all]'); if (!b) return; e.preventDefault();
+    const box = b.parentNode, all = !box.classList.contains('ixl-all'); box.classList.toggle('ixl-all', all);
+    box.querySelectorAll('.ixl-more').forEach(a => { a.hidden = !all; }); b.textContent = all ? 'show fewer' : 'show all ' + b.dataset.ixlAll; });
 
   // ---- the pop-up
   let pop = null, at = null;
@@ -101,6 +125,6 @@
     window.__awsajStdGo = code; history.replaceState(null, '', location.pathname + location.search);
     window.addEventListener('load', seek);
   }
-  window.AwsajStd = { load, chips, fill, gradeOf, close };
+  window.AwsajStd = { load, chips, fill, ixl, loadX, gradeOf, close };
   load();
 })();

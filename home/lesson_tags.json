@@ -1,0 +1,1607 @@
+{
+"about": "Hand tags added to lessons (Tim 16 Dec): cc = CCSS codes for lessons that had none; ee = the nearest Essential Element where the school EE map has none for the lesson's CCSS (shown marked Nearest); noee = no EE is close (shown as 'No close EE'). Read by lessons/_kit/build_std_index.js.",
+"t": {
+"g1-10-more-10-less": {
+"ee": [
+"M.EE.1.OA.5.a",
+"M.EE.1.OA.5.b"
+],
+"why": "Map see-also: one more/one less, reduced"
+},
+"g1-add-by-making-10": {
+"ee": [
+"M.EE.3.OA.6"
+],
+"why": "Addition within 20; map see-also"
+},
+"g1-bonds-to-10": {
+"ee": [
+"M.EE.1.NBT.2.a"
+],
+"why": "Making 10; map see-also"
+},
+"g1-compare-amounts-of-money": {
+"cc": [
+"2.MD.C.8"
+],
+"ee": [
+"M.EE.2.MD.8"
+],
+"why": "Money value; only money EE"
+},
+"g1-describe-movement": {
+"ee": [
+"M.EE.1.G.1"
+],
+"why": "Movement described with position words"
+},
+"g1-describe-movement-and-turns": {
+"noee": 1,
+"why": "Turns only loosely tied to position words"
+},
+"g1-describe-turns": {
+"noee": 1,
+"why": "Turns only loosely tied to position words"
+},
+"g1-fact-families-addition-and-subtraction-bonds-within-20": {
+"ee": [
+"M.EE.1.OA.1"
+],
+"why": "Linked addition and subtraction; own-grade EE"
+},
+"g1-find-a-third": {
+"ee": [
+"M.EE.3.G.2"
+],
+"why": "Equal parts; no EE names thirds below G5"
+},
+"g1-language-of-position": {
+"ee": [
+"M.EE.1.G.1"
+],
+"why": "Position words; own-grade EE"
+},
+"g1-missing-number-problems": {
+"noee": 1,
+"why": "Missing addend as finding a part"
+},
+"g1-recognise-a-third": {
+"cc": [
+"2.G.A.3"
+],
+"ee": [
+"M.EE.3.G.2"
+],
+"why": "Equal parts; no EE names thirds below G5"
+},
+"g1-subtract-across-10": {
+"ee": [
+"M.EE.3.OA.6"
+],
+"why": "Subtraction within 20; map see-also"
+},
+"g1-temperature": {
+"cc": [
+"K.MD.A.1"
+],
+"noee": 1,
+"why": "Not in CCSS; hot/cold as an attribute"
+},
+"g2-apply-number-bonds-within-10": {
+"ee": [
+"M.EE.2.NBT.7"
+],
+"why": "Add/subtract within 20; own-grade see-also"
+},
+"g2-equivalent-fractions-as-bar-models": {
+"ee": [
+"M.EE.5.NF.1"
+],
+"why": "Only EE with equivalent forms (1/2, 2/4)"
+},
+"g2-find-1-10-or-100-more-or-less": {
+"ee": [
+"M.EE.1.OA.5.a",
+"M.EE.1.OA.5.b"
+],
+"why": "One more/one less, reduced form"
+},
+"g2-fractions-and-scales": {
+"cc": [
+"3.NF.A.2"
+],
+"noee": 1,
+"why": "Unclear: halves/quarters on scales"
+},
+"g2-horizontal-and-vertical": {
+"cc": [
+"4.G.A.1"
+],
+"ee": [
+"M.EE.4.G.1"
+],
+"why": "Recognising line orientation; parallel/intersecting lines"
+},
+"g2-how-many-ways": {
+"noee": 1,
+"why": "Combinations as repeated addition; map see-also"
+},
+"g2-multiply-a-2-digit-number-by-a-1-digit-number-no-exchange": {
+"ee": [
+"M.EE.4.OA.4"
+],
+"why": "Finding a product; map see-also"
+},
+"g2-multiply-a-2-digit-number-by-a-1-digit-number-with-exchange": {
+"ee": [
+"M.EE.4.OA.4"
+],
+"why": "Finding a product; map see-also"
+},
+"g2-order-numbers-to-1000": {
+"cc": [
+"2.NBT.A.4"
+],
+"ee": [
+"M.EE.2.NBT.4"
+],
+"why": "Compare numbers with greater/less; own grade"
+},
+"g2-partition-a-rectangle-into-rows-and-columns-of-squares": {
+"ee": [
+"M.EE.4.MD.3"
+],
+"why": "Counting unit squares in a rectangle"
+},
+"g2-partition-the-whole": {
+"ee": [
+"M.EE.3.NF.1"
+],
+"why": "Fractional parts versus the whole"
+},
+"g2-recognise-and-describe-2d-shapes": {
+"cc": [
+"2.G.A.1"
+],
+"ee": [
+"M.EE.2.G.1"
+],
+"why": "Identify 2-D shapes; own-grade EE"
+},
+"g2-recognise-and-describe-3d-shapes": {
+"cc": [
+"2.G.A.1"
+],
+"ee": [
+"M.EE.K.G.3"
+],
+"why": "No G2 3-D EE; nearest lower 2-D vs 3-D"
+},
+"g2-roman-numerals-to-12": {
+"cc": [
+"2.NBT.A.3"
+],
+"noee": 1,
+"why": "Not in CCSS; reading numerals is nearest"
+},
+"g2-solve-one-step-word-problems-using-bar-models": {
+"ee": [
+"M.EE.3.OA.7"
+],
+"why": "One-step add/subtract word problems"
+},
+"g2-solve-two-step-word-problems-identifying-both-operations": {
+"ee": [
+"M.EE.3.OA.7"
+],
+"why": "Word problems; EE is one-step only"
+},
+"g2-subtract-fractions": {
+"ee": [
+"M.EE.5.NF.1"
+],
+"why": "Only EE with non-unit fraction models"
+},
+"g2-understand-the-whole": {
+"ee": [
+"M.EE.3.NF.1"
+],
+"why": "EE exact: fractional part versus whole"
+},
+"g3-area-as-multiplication": {
+"ee": [
+"M.EE.4.MD.3"
+],
+"why": "Area by counting unit squares; map see-also"
+},
+"g3-calculate-the-perimeter-of-rectilinear-shapes": {
+"ee": [
+"M.EE.3.MD.4"
+],
+"why": "Perimeter reduced to measuring lengths; map see-also"
+},
+"g3-compare-areas": {
+"ee": [
+"M.EE.4.MD.3"
+],
+"why": "Area by counting unit squares; map see-also"
+},
+"g3-compare-decimals": {
+"noee": 1,
+"why": "Only decimal EE: tenths models; no comparing"
+},
+"g3-count-squares": {
+"ee": [
+"M.EE.4.MD.3"
+],
+"why": "Area by counting unit squares; map see-also"
+},
+"g3-describe-translation-on-a-grid": {
+"cc": [
+"5.G.A.1"
+],
+"noee": 1,
+"why": "Translation only loosely linked to position words"
+},
+"g3-distributive-and-additive-area": {
+"ee": [
+"M.EE.4.MD.3"
+],
+"why": "Area by counting unit squares; map see-also"
+},
+"g3-divide-a-2-digit-number-by-a-1-digit-number-1": {
+"ee": [
+"M.EE.5.NBT.6"
+],
+"why": "Division as fair shares; map see-also"
+},
+"g3-divide-a-2-digit-number-by-a-1-digit-number-2": {
+"ee": [
+"M.EE.5.NBT.6"
+],
+"why": "Division as fair shares; map see-also"
+},
+"g3-divide-a-3-digit-number-by-a-1-digit-number": {
+"ee": [
+"M.EE.5.NBT.6"
+],
+"why": "Division as fair shares; map see-also"
+},
+"g3-divide-a-number-by-1-and-itself": {
+"ee": [
+"M.EE.5.NBT.6"
+],
+"why": "Division as fair shares"
+},
+"g3-draw-2-d-shapes-on-a-grid": {
+"cc": [
+"2.G.A.1"
+],
+"ee": [
+"M.EE.3.G.1"
+],
+"why": "Drawing shapes by attributes; own-grade EE"
+},
+"g3-draw-line-graphs": {
+"cc": [
+"3.MD.B.3"
+],
+"noee": 1,
+"why": "Line graphs not in EEs; bar/picture graphs nearest"
+},
+"g3-efficient-multiplication": {
+"ee": [
+"M.EE.4.OA.4"
+],
+"why": "Strategies to find a product"
+},
+"g3-find-1-10-100-1000-more-or-less": {
+"ee": [
+"M.EE.1.OA.5.a",
+"M.EE.1.OA.5.b"
+],
+"why": "One more/one less, reduced; see-also weaker"
+},
+"g3-find-missing-lengths-in-rectilinear-shapes": {
+"ee": [
+"M.EE.3.MD.4"
+],
+"why": "Perimeter reduced to measuring lengths; map see-also"
+},
+"g3-flexibly-partition-decimals": {
+"ee": [
+"M.EE.5.NBT.7"
+],
+"why": "Decimal parts; EE models of tenths"
+},
+"g3-informal-written-methods-for-multiplication": {
+"ee": [
+"M.EE.4.OA.4"
+],
+"why": "Finding a product; map see-also"
+},
+"g3-interpret-line-graphs": {
+"cc": [
+"3.MD.B.3"
+],
+"ee": [
+"M.EE.3.MD.3"
+],
+"why": "Answering questions from graphs; own-grade EE"
+},
+"g3-make-shapes": {
+"ee": [
+"M.EE.4.MD.3"
+],
+"why": "Area by counting unit squares; map see-also"
+},
+"g3-multiply-a-3-digit-number-by-a-1-digit-number": {
+"ee": [
+"M.EE.4.OA.4"
+],
+"why": "Finding a product; map see-also"
+},
+"g3-multiply-by-1-and-0": {
+"ee": [
+"M.EE.5.NBT.5"
+],
+"why": "EE exact: products with 0 and 1"
+},
+"g3-multiply-three-numbers": {
+"ee": [
+"M.EE.4.OA.4"
+],
+"why": "Ways to determine a product"
+},
+"g3-one-step-multiplication-and-division-word-problems": {
+"ee": [
+"M.EE.3.OA.1",
+"M.EE.5.NBT.6"
+],
+"why": "Spans multiplication (repeated addition) and division (sharing)"
+},
+"g3-order-decimals": {
+"noee": 1,
+"why": "Only decimal EE: tenths models; no ordering"
+},
+"g3-partition-decimals": {
+"ee": [
+"M.EE.5.NBT.7"
+],
+"why": "Decimal parts; EE models of tenths"
+},
+"g3-perimeter-of-a-rectangle": {
+"ee": [
+"M.EE.3.MD.4"
+],
+"why": "Perimeter reduced to measuring lengths; map see-also"
+},
+"g3-perimeter-of-polygons": {
+"ee": [
+"M.EE.3.MD.4"
+],
+"why": "Perimeter reduced to measuring lengths; map see-also"
+},
+"g3-perimeter-of-rectilinear-shapes": {
+"ee": [
+"M.EE.3.MD.4"
+],
+"why": "Perimeter reduced to measuring lengths; map see-also"
+},
+"g3-perimeter-of-regular-polygons": {
+"ee": [
+"M.EE.3.MD.4"
+],
+"why": "Perimeter reduced to measuring lengths; map see-also"
+},
+"g3-perimeter-on-a-grid": {
+"ee": [
+"M.EE.3.MD.4"
+],
+"why": "Perimeter reduced to measuring lengths; map see-also"
+},
+"g3-properties-of-multiplication-commutative-identity-and-distributive": {
+"ee": [
+"M.EE.4.OA.4"
+],
+"why": "Properties as ways to determine a product"
+},
+"g3-roman-numerals": {
+"cc": [
+"2.NBT.A.3"
+],
+"noee": 1,
+"why": "Not in CCSS; reading numerals is nearest"
+},
+"g3-round-to-the-nearest-whole-number": {
+"cc": [
+"5.NBT.A.4"
+],
+"noee": 1,
+"why": "Benchmark numbers; decimal rounding has no EE"
+},
+"g3-tenths-on-a-place-value-chart": {
+"ee": [
+"M.EE.5.NBT.7"
+],
+"why": "Tenths; EE models of tenths"
+},
+"g3-what-is-area": {
+"ee": [
+"M.EE.4.MD.3"
+],
+"why": "Area by counting unit squares; map see-also"
+},
+"g4-10-100-1000-10000-100000-more-or-less": {
+"ee": [
+"M.EE.1.OA.5.a",
+"M.EE.1.OA.5.b"
+],
+"why": "One more/one less, reduced; see-also weaker"
+},
+"g4-add-and-subtract-fractions-with-the-same-denominator": {
+"ee": [
+"M.EE.5.NF.1"
+],
+"why": "Only EE with non-unit fraction models"
+},
+"g4-add-fractions-with-total-greater-than-1": {
+"noee": 1,
+"why": "No EE beyond one whole; nearest fraction models"
+},
+"g4-add-fractions-within-1": {
+"ee": [
+"M.EE.5.NF.1"
+],
+"why": "Only EE with non-unit fraction models"
+},
+"g4-add-tenths-and-hundredths-rename-tenths-as-hundredths": {
+"noee": 1,
+"why": "Only decimal EE: tenths models"
+},
+"g4-add-to-a-mixed-number": {
+"noee": 1,
+"why": "No EE beyond one whole; nearest fraction models"
+},
+"g4-add-two-mixed-numbers": {
+"noee": 1,
+"why": "No EE beyond one whole; nearest fraction models"
+},
+"g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle": {
+"ee": [
+"M.EE.4.MD.6"
+],
+"why": "Comparing angle sizes; see-also EE is shapes"
+},
+"g4-calculate-a-fraction-of-a-quantity": {
+"ee": [
+"M.EE.5.NBT.6"
+],
+"why": "Fraction of amount = equal sharing"
+},
+"g4-calculate-angles-around-a-point": {
+"noee": 1,
+"why": "Angle calculation reduced to comparing angles"
+},
+"g4-calculate-angles-on-a-straight-line": {
+"noee": 1,
+"why": "Angle calculation reduced to comparing angles"
+},
+"g4-compare-and-order-negative-numbers": {
+"cc": [
+"6.NS.C.7"
+],
+"noee": 1,
+"why": "No negative-number EE; comparing numbers nearest"
+},
+"g4-compare-calculations": {
+"cc": [
+"4.NBT.B.4"
+],
+"noee": 1,
+"why": "Comparing results with <, >, ="
+},
+"g4-convert-improper-fractions-to-mixed-numbers": {
+"noee": 1,
+"why": "No EE beyond one whole; nearest fraction models"
+},
+"g4-convert-mixed-numbers-to-improper-fractions": {
+"noee": 1,
+"why": "No EE beyond one whole; nearest fraction models"
+},
+"g4-count-through-zero-in-1s": {
+"cc": [
+"6.NS.C.6"
+],
+"noee": 1,
+"why": "Counting sequence by ones; negatives not in EEs"
+},
+"g4-count-through-zero-in-multiples": {
+"noee": 1,
+"why": "Skip counting; negatives not in EEs"
+},
+"g4-cube-numbers": {
+"noee": 1,
+"why": "Repeated multiplication reduced to finding a product"
+},
+"g4-decimal-sequences": {
+"cc": [
+"4.OA.C.5"
+],
+"ee": [
+"M.EE.3.OA.8"
+],
+"why": "Number sequences as arithmetic patterns"
+},
+"g4-decimals-up-to-2-decimal-places": {
+"ee": [
+"M.EE.5.NBT.7"
+],
+"why": "Decimal fractions; EE models of tenths"
+},
+"g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings": {
+"ee": [
+"M.EE.5.NF.1"
+],
+"why": "Fraction models like 3/4 = parts of fourths"
+},
+"g4-divide-a-4-digit-number-by-a-1-digit-number": {
+"ee": [
+"M.EE.5.NBT.6"
+],
+"why": "Division as fair shares; map see-also"
+},
+"g4-divide-by-10-100-and-1000": {
+"noee": 1,
+"why": "Zeros in powers of ten; nearest place-value EE"
+},
+"g4-divide-with-an-area-model": {
+"ee": [
+"M.EE.5.NBT.6"
+],
+"why": "Division as fair shares; map see-also"
+},
+"g4-divide-with-remainders": {
+"ee": [
+"M.EE.5.NBT.6"
+],
+"why": "Fair shares; remainders not in EE"
+},
+"g4-efficient-division": {
+"ee": [
+"M.EE.5.NBT.6"
+],
+"why": "Division as fair shares; map see-also"
+},
+"g4-equivalent-fractions-and-decimals": {
+"ee": [
+"M.EE.5.NBT.7"
+],
+"why": "Decimal fractions; EE models of tenths"
+},
+"g4-equivalent-fractions-and-decimals-hundredths": {
+"ee": [
+"M.EE.5.NBT.7"
+],
+"why": "Decimal fractions; EE models of tenths"
+},
+"g4-equivalent-fractions-and-decimals-tenths": {
+"ee": [
+"M.EE.5.NBT.7"
+],
+"why": "EE exact: models of tenths"
+},
+"g4-equivalent-fractions-decimals-and-percentages": {
+"noee": 1,
+"why": "No percent EE; tenths models nearest"
+},
+"g4-find-the-difference": {
+"noee": 1,
+"why": "Difference via subtraction; no negative-number EE"
+},
+"g4-find-the-whole": {
+"noee": 1,
+"why": "Whole from part needs multiplying; map see-also"
+},
+"g4-fraction-of-an-amount": {
+"ee": [
+"M.EE.5.NBT.6"
+],
+"why": "Fraction of amount = equal sharing"
+},
+"g4-multiply-a-2-digit-number-by-a-2-digit-number": {
+"ee": [
+"M.EE.4.OA.4"
+],
+"why": "Finding a product; map see-also"
+},
+"g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model": {
+"ee": [
+"M.EE.4.OA.4"
+],
+"why": "Finding a product; map see-also"
+},
+"g4-multiply-a-mixed-number-by-an-integer": {
+"noee": 1,
+"why": "No EE beyond one whole; nearest fraction models"
+},
+"g4-multiply-a-non-unit-fraction-by-an-integer": {
+"ee": [
+"M.EE.5.NF.1"
+],
+"why": "Result is a fraction model like 3/4"
+},
+"g4-multiply-a-unit-fraction-by-an-integer": {
+"ee": [
+"M.EE.5.NF.1"
+],
+"why": "Result is a fraction model like 3/4"
+},
+"g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30": {
+"ee": [
+"M.EE.5.NBT.5",
+"M.EE.5.NBT.6"
+],
+"why": "Spans multiplying and dividing with multiples of 10"
+},
+"g4-multiply-by-10-100-and-1000": {
+"ee": [
+"M.EE.5.NBT.5"
+],
+"why": "Products with multiples of 10"
+},
+"g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number": {
+"ee": [
+"M.EE.4.OA.4"
+],
+"why": "Finding a product; map see-also"
+},
+"g4-percentages-as-decimals": {
+"noee": 1,
+"why": "No percent EE; tenths models nearest"
+},
+"g4-percentages-as-fractions": {
+"noee": 1,
+"why": "No percent EE; tenths models nearest"
+},
+"g4-perimeter-of-polygons": {
+"ee": [
+"M.EE.3.MD.4"
+],
+"why": "Perimeter reduced to measuring lengths; map see-also"
+},
+"g4-perimeter-of-rectilinear-shapes": {
+"ee": [
+"M.EE.3.MD.4"
+],
+"why": "Perimeter reduced to measuring lengths; map see-also"
+},
+"g4-roman-numerals-to-1000": {
+"cc": [
+"4.NBT.A.2"
+],
+"noee": 1,
+"why": "Not in CCSS; reading numerals is nearest"
+},
+"g4-short-division": {
+"ee": [
+"M.EE.5.NBT.6"
+],
+"why": "Division as fair shares; map see-also"
+},
+"g4-square-numbers": {
+"ee": [
+"M.EE.4.OA.4"
+],
+"why": "Square numbers as products/arrays"
+},
+"g4-subtract-fractions": {
+"ee": [
+"M.EE.5.NF.1"
+],
+"why": "Only EE with non-unit fraction models"
+},
+"g4-subtract-from-a-mixed-number": {
+"noee": 1,
+"why": "No EE beyond one whole; nearest fraction models"
+},
+"g4-subtract-from-a-mixed-number-breaking-the-whole": {
+"noee": 1,
+"why": "No EE beyond one whole; nearest fraction models"
+},
+"g4-subtract-two-mixed-numbers": {
+"noee": 1,
+"why": "No EE beyond one whole; nearest fraction models"
+},
+"g4-understand-negative-numbers": {
+"noee": 1,
+"why": "No negative-number EE; comparing numbers nearest"
+},
+"g4-understand-percentages": {
+"noee": 1,
+"why": "No percent EE; tenths models nearest"
+},
+"g4-use-fractions-as-operators": {
+"ee": [
+"M.EE.5.NBT.6"
+],
+"why": "Fraction of amount = equal sharing"
+},
+"g5-1-step-function-machines": {
+"noee": 1,
+"why": "Input-output rules akin to numerical patterns"
+},
+"g5-2-step-function-machines": {
+"noee": 1,
+"why": "Input-output rules akin to numerical patterns"
+},
+"g5-angles-in-a-triangle": {
+"ee": [
+"M.EE.4.MD.5"
+],
+"why": "Recognising angles in shapes"
+},
+"g5-angles-in-a-triangle-missing-angles": {
+"noee": 1,
+"why": "Angle calculation reduced to recognising angles"
+},
+"g5-area-of-a-parallelogram": {
+"ee": [
+"M.EE.4.MD.3"
+],
+"why": "Area reduced to counting unit squares; see-also"
+},
+"g5-area-of-a-right-angled-triangle": {
+"ee": [
+"M.EE.4.MD.3"
+],
+"why": "Area reduced to counting unit squares; see-also"
+},
+"g5-area-of-a-triangle-counting-squares": {
+"ee": [
+"M.EE.4.MD.3"
+],
+"why": "Area by counting unit squares"
+},
+"g5-area-of-any-triangle": {
+"ee": [
+"M.EE.4.MD.3"
+],
+"why": "Area reduced to counting unit squares; see-also"
+},
+"g5-calculate-angles": {
+"noee": 1,
+"why": "Angle calculation reduced to comparing angles"
+},
+"g5-circles": {
+"noee": 1,
+"why": "Circle parts; nearest is 2-D attribute EE"
+},
+"g5-consolidation-of-arithmetic": {
+"noee": 1,
+"why": "Mixed operations reduced to two-digit add/subtract"
+},
+"g5-decimal-and-fraction-equivalents": {
+"ee": [
+"M.EE.5.NBT.7"
+],
+"why": "EE: tenths as fractions and decimals"
+},
+"g5-divide-a-fraction-by-an-integer": {
+"noee": 1,
+"why": "No fraction-division EE; division as fair shares"
+},
+"g5-divide-a-whole-number-by-a-unit-fraction": {
+"noee": 1,
+"why": "No fraction-division EE; division as fair shares"
+},
+"g5-divide-any-fraction-by-an-integer": {
+"noee": 1,
+"why": "No fraction-division EE; division as fair shares"
+},
+"g5-equivalent-fractions-decimals-and-percentages": {
+"noee": 1,
+"why": "No percent EE; tenths models nearest"
+},
+"g5-evaluate-expressions-with-parentheses-brackets-and-braces": {
+"noee": 1,
+"why": "Operation symbol meaning; no expressions EE"
+},
+"g5-find-a-percent-of-a-number-with-a-percent-bar": {
+"noee": 1,
+"why": "No percent EE; part of amount via equal shares"
+},
+"g5-find-the-area-of-a-rectangle-with-fractional-side-lengths": {
+"noee": 1,
+"why": "Area by counting squares; fractions dropped"
+},
+"g5-form-equations": {
+"noee": 1,
+"why": "Writing equations: meaning of operation symbols, ="
+},
+"g5-form-expressions": {
+"noee": 1,
+"why": "Writing expressions: meaning of operation symbols"
+},
+"g5-formulae": {
+"noee": 1,
+"why": "No algebra EE; symbol meaning nearest"
+},
+"g5-fraction-of-an-amount": {
+"ee": [
+"M.EE.5.NBT.6"
+],
+"why": "Fraction of amount = equal sharing"
+},
+"g5-fraction-of-an-amount-find-the-whole": {
+"noee": 1,
+"why": "Whole from part needs multiplying"
+},
+"g5-fractions-as-division": {
+"ee": [
+"M.EE.5.NBT.6"
+],
+"why": "Sharing wholes equally, e.g. 3 pizzas among 4"
+},
+"g5-fractions-to-percentages": {
+"noee": 1,
+"why": "No percent EE; tenths models nearest"
+},
+"g5-introduction-to-the-ratio-symbol": {
+"noee": 1,
+"why": "No ratio EE; multiplicative relationships nearest"
+},
+"g5-mixed-questions-with-fractions": {
+"noee": 1,
+"why": "Fraction operations reduced to fraction models"
+},
+"g5-multi-step-problems": {
+"noee": 1,
+"why": "Fraction word problems reduced to fraction models"
+},
+"g5-multiplication-as-scaling": {
+"noee": 1,
+"why": "Meaning of multiplication; scaling by fractions dropped"
+},
+"g5-multiply-fractions-by-fractions": {
+"noee": 1,
+"why": "No fraction-product EE; fraction models nearest"
+},
+"g5-multiply-fractions-by-integers": {
+"ee": [
+"M.EE.5.NF.1"
+],
+"why": "Result is a fraction model like 3/4"
+},
+"g5-negative-numbers": {
+"noee": 1,
+"why": "No negative-number EE; comparing numbers nearest"
+},
+"g5-nets-of-3d-shapes": {
+"ee": [
+"M.EE.5.MD.3.a"
+],
+"why": "Identifying 3-D shapes from nets"
+},
+"g5-order-of-operations": {
+"noee": 1,
+"why": "Operation symbol meaning; no order-of-operations EE"
+},
+"g5-percentage-of-an-amount-multi-step": {
+"noee": 1,
+"why": "No percent EE; part of amount via equal shares"
+},
+"g5-percentage-of-an-amount-one-step": {
+"noee": 1,
+"why": "No percent EE; part of amount via equal shares"
+},
+"g5-percentages-missing-values": {
+"noee": 1,
+"why": "No percent EE; part of amount via equal shares"
+},
+"g5-pie-charts-with-percentages": {
+"noee": 1,
+"why": "Graph reading; pie charts and percents not in EE"
+},
+"g5-proportion-problems": {
+"noee": 1,
+"why": "No ratio EE; multiplication meaning nearest"
+},
+"g5-ratio-and-fractions": {
+"noee": 1,
+"why": "No ratio EE; part-of-whole fraction models nearest"
+},
+"g5-ratio-problems": {
+"noee": 1,
+"why": "No ratio EE; multiplication meaning nearest"
+},
+"g5-read-and-interpret-pie-charts": {
+"ee": [
+"M.EE.5.MD.2"
+],
+"why": "Interpreting data graphs; pie chart not listed"
+},
+"g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form": {
+"noee": 1,
+"why": "EE stops at tenths models"
+},
+"g5-recipes": {
+"noee": 1,
+"why": "Scaling recipes reduced to multiplying quantities"
+},
+"g5-scale-drawing": {
+"noee": 1,
+"why": "Scale as multiplication; no ratio EE"
+},
+"g5-shapes-same-area": {
+"ee": [
+"M.EE.4.MD.3",
+"M.EE.3.MD.4"
+],
+"why": "Compares area and perimeter of shapes"
+},
+"g5-similar-shapes": {
+"noee": 1,
+"why": "Same shape at different sizes; no similarity EE"
+},
+"g5-solve-1-step-equations": {
+"noee": 1,
+"why": "One-step add/subtract within 20; no algebra EE"
+},
+"g5-solve-one-step-equations-with-a-bar-model": {
+"noee": 1,
+"why": "One-step problem solving; no algebra EE"
+},
+"g5-solve-ratio-problems-with-a-ratio-table": {
+"noee": 1,
+"why": "Ratio tables reduced to multiplying by 2, 5, 10"
+},
+"g5-square-and-cube-numbers": {
+"noee": 1,
+"why": "Repeated multiplication reduced to finding products"
+},
+"g5-substitution": {
+"noee": 1,
+"why": "No algebra EE; symbol meaning nearest"
+},
+"g5-understand-percentages": {
+"noee": 1,
+"why": "No percent EE; tenths models nearest"
+},
+"g5-use-ratio-language": {
+"noee": 1,
+"why": "No ratio EE; multiplicative relationships nearest"
+},
+"g5-use-scale-factors": {
+"noee": 1,
+"why": "Scale factor as multiplication; no ratio EE"
+},
+"g5-vertically-opposite-angles": {
+"ee": [
+"M.EE.4.MD.6"
+],
+"why": "Opposite angles are the same size"
+},
+"g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words": {
+"noee": 1,
+"why": "Words to symbols: meaning of +, -, ="
+},
+"k-add-and-subtract-within-5-written-vertically-column-form": {
+"ee": [
+"M.EE.K.OA.1"
+],
+"why": "Adding/subtracting within 5; own-grade EE"
+},
+"k-add-or-subtract-1-or-2": {
+"ee": [
+"M.EE.1.OA.5.a",
+"M.EE.1.OA.5.b"
+],
+"why": "One more and one less, both directions"
+},
+"k-addition-add-more": {
+"ee": [
+"M.EE.K.OA.1"
+],
+"why": "Addition as putting together; own-grade EE"
+},
+"k-addition-problems": {
+"ee": [
+"M.EE.K.OA.1"
+],
+"why": "Addition situations as putting together"
+},
+"k-before-and-after": {
+"cc": [
+"1.MD.B.3"
+],
+"ee": [
+"M.EE.1.MD.3.c"
+],
+"why": "Likely time-unit sequencing events; could be numbers"
+},
+"k-build-and-draw-shapes": {
+"ee": [
+"M.EE.K.G.2"
+],
+"why": "Building shapes reduced to matching shapes"
+},
+"k-compare-numbers": {
+"ee": [
+"M.EE.K.CC.7"
+],
+"why": "Greater, less, equal; own-grade EE"
+},
+"k-compose-shapes-from-smaller-shapes": {
+"ee": [
+"M.EE.1.G.3"
+],
+"why": "Composing a shape from smaller shapes"
+},
+"k-count-backwards-within-10": {
+"cc": [
+"K.CC.A.2"
+],
+"ee": [
+"M.EE.K.CC.1"
+],
+"why": "Count sequence to 10; reversed order"
+},
+"k-count-in-2s": {
+"cc": [
+"K.CC.A.1"
+],
+"ee": [
+"M.EE.2.OA.4"
+],
+"why": "Counting pairs: total of equal groups to 10"
+},
+"k-count-in-coins": {
+"cc": [
+"2.MD.C.8"
+],
+"ee": [
+"M.EE.2.MD.8"
+],
+"why": "Coin values; only money EE"
+},
+"k-count-on-from-any-number": {
+"ee": [
+"M.EE.K.CC.1"
+],
+"why": "Count sequence; see-also EE not in list"
+},
+"k-days-of-the-week": {
+"cc": [
+"1.MD.B.3"
+],
+"ee": [
+"M.EE.1.MD.3.a"
+],
+"why": "Today, yesterday, tomorrow; no K calendar CCSS"
+},
+"k-describe-position-above-and-below": {
+"ee": [
+"M.EE.1.G.1"
+],
+"why": "Position words; map see-also"
+},
+"k-describe-position-forwards-and-backwards": {
+"ee": [
+"M.EE.1.G.1"
+],
+"why": "Position words; map see-also"
+},
+"k-describe-position-left-and-right": {
+"ee": [
+"M.EE.1.G.1"
+],
+"why": "Position words; map see-also"
+},
+"k-describe-turns": {
+"noee": 1,
+"why": "Turns only loosely tied to position words"
+},
+"k-equal-parts": {
+"ee": [
+"M.EE.3.G.2"
+],
+"why": "Recognising shapes split into equal parts"
+},
+"k-estimate-on-a-number-line-to-20": {
+"ee": [
+"M.EE.2.NBT.3"
+],
+"why": "Map see-also: identify numerals 1-30"
+},
+"k-find-a-half-of-a-quantity": {
+"cc": [
+"1.G.A.3"
+],
+"ee": [
+"M.EE.2.OA.3"
+],
+"why": "Halving = sharing equally between two groups"
+},
+"k-find-a-part": {
+"ee": [
+"M.EE.1.NBT.6"
+],
+"why": "Part-whole decomposition; map see-also"
+},
+"k-less-than-greater-than-equal-to": {
+"cc": [
+"K.CC.C.6"
+],
+"ee": [
+"M.EE.K.CC.7"
+],
+"why": "Greater, less, equal groups; own-grade EE"
+},
+"k-make-equal-groups-grouping": {
+"cc": [
+"2.OA.C.4"
+],
+"ee": [
+"M.EE.2.OA.4"
+],
+"why": "Total of objects in equal groups"
+},
+"k-make-equal-groups-sharing": {
+"cc": [
+"3.OA.A.2"
+],
+"ee": [
+"M.EE.2.OA.3"
+],
+"why": "Sharing equally; EE uses two groups"
+},
+"k-number-bonds-to-10": {
+"ee": [
+"M.EE.1.NBT.2.a"
+],
+"why": "Making 10; map see-also"
+},
+"k-number-bonds-within-10": {
+"ee": [
+"M.EE.1.NBT.6"
+],
+"why": "Decomposing numbers; map see-also"
+},
+"k-order-objects-and-numbers": {
+"cc": [
+"K.CC.C.7"
+],
+"ee": [
+"M.EE.K.CC.7"
+],
+"why": "Ordering groups rests on more/less comparison"
+},
+"k-part-whole-model": {
+"ee": [
+"M.EE.1.NBT.6"
+],
+"why": "Decomposing numbers; map see-also"
+},
+"k-recognise-a-half-of-a-quantity": {
+"cc": [
+"1.G.A.3"
+],
+"ee": [
+"M.EE.2.OA.3"
+],
+"why": "Halving = sharing equally between two groups"
+},
+"k-recognise-a-quarter-of-a-quantity": {
+"cc": [
+"1.G.A.3"
+],
+"ee": [
+"M.EE.4.NF.1.a"
+],
+"why": "EE: identify models of one fourth"
+},
+"k-recognise-coins": {
+"cc": [
+"2.MD.C.8"
+],
+"ee": [
+"M.EE.2.MD.8"
+],
+"why": "Recognising coins; only money EE"
+},
+"k-related-facts": {
+"ee": [
+"M.EE.K.OA.1"
+],
+"why": "Linked addition and subtraction; own-grade EE"
+},
+"k-sort-3d-shapes": {
+"cc": [
+"K.G.B.4"
+],
+"ee": [
+"M.EE.K.G.3"
+],
+"why": "Sorting 3-D shapes; own-grade EE 2-D vs 3-D"
+},
+"k-subtraction-take-away-how-many-left": {
+"ee": [
+"M.EE.K.OA.1"
+],
+"why": "Subtraction as taking from; own-grade EE"
+},
+"k-systematic-number-bonds-within-10": {
+"ee": [
+"M.EE.1.NBT.6"
+],
+"why": "Decomposing numbers; map see-also"
+},
+"k-the-number-line": {
+"cc": [
+"K.CC.A.3"
+],
+"ee": [
+"M.EE.2.NBT.3"
+],
+"why": "Numerals on a number line; matches siblings"
+},
+"k-the-number-line-to-20": {
+"ee": [
+"M.EE.2.NBT.3"
+],
+"why": "Map see-also: identify numerals 1-30"
+},
+"k-understand-10": {
+"ee": [
+"M.EE.1.NBT.2.a"
+],
+"why": "Understanding 10 as a set of ten"
+},
+"k-understand-11-12-and-13": {
+"ee": [
+"M.EE.2.NBT.1"
+],
+"why": "Teens as ten and ones; see-also EEs weaker"
+},
+"k-understand-14-15-and-16": {
+"ee": [
+"M.EE.2.NBT.1"
+],
+"why": "Teens as ten and ones; see-also EEs weaker"
+},
+"k-understand-17-18-and-19": {
+"ee": [
+"M.EE.2.NBT.1"
+],
+"why": "Teens as ten and ones; see-also EEs weaker"
+},
+"k-understand-20": {
+"ee": [
+"M.EE.2.NBT.1"
+],
+"why": "Teens as ten and ones; see-also EEs weaker"
+},
+"k-use-a-number-line-to-20": {
+"ee": [
+"M.EE.2.NBT.3"
+],
+"why": "Map see-also: identify numerals 1-30"
+},
+"pk-3-d-shapes-in-the-environment": {
+"ee": [
+"M.EE.K.G.3"
+],
+"why": "Naming 3-D shapes; K EE identifies 2-D vs 3-D"
+},
+"pk-bonds-to-10-2-parts": {
+"ee": [
+"M.EE.1.NBT.2.a"
+],
+"why": "Pairs making 10; map see-also: create sets of 10"
+},
+"pk-combine-shapes-with-4-sides": {
+"ee": [
+"M.EE.1.G.3"
+],
+"why": "Joining shapes to make a new shape"
+},
+"pk-compare-circles-and-triangles": {
+"ee": [
+"M.EE.K.G.2"
+],
+"why": "Comparing circles/triangles; EE matches these shapes"
+},
+"pk-compose-shapes": {
+"ee": [
+"M.EE.1.G.3"
+],
+"why": "Composing shapes from two shapes"
+},
+"pk-composition": {
+"ee": [
+"M.EE.1.NBT.6"
+],
+"why": "Number composition; map see-also decompose quantities to 5"
+},
+"pk-composition-of-1-2-and-3": {
+"ee": [
+"M.EE.1.NBT.6"
+],
+"why": "Number composition; map see-also decompose quantities to 5"
+},
+"pk-composition-of-1-5": {
+"ee": [
+"M.EE.1.NBT.6"
+],
+"why": "Number composition; map see-also decompose quantities to 5"
+},
+"pk-composition-of-4-and-5": {
+"ee": [
+"M.EE.1.NBT.6"
+],
+"why": "Number composition; map see-also decompose quantities to 5"
+},
+"pk-composition-of-6-7-and-8": {
+"ee": [
+"M.EE.1.NBT.6"
+],
+"why": "Number composition; map see-also decompose quantities to 5"
+},
+"pk-composition-to-10": {
+"ee": [
+"M.EE.1.NBT.6"
+],
+"why": "Number composition; map see-also decompose quantities to 5"
+},
+"pk-copy-2-d-shape-pictures": {
+"ee": [
+"M.EE.K.G.2"
+],
+"why": "Copying pictures means matching shapes and orientation"
+},
+"pk-copy-and-continue-patterns": {
+"cc": [
+"4.OA.C.5"
+],
+"ee": [
+"M.EE.4.OA.5"
+],
+"why": "Repeating patterns; no K pattern standard exists"
+},
+"pk-copy-and-continue-simple-patterns": {
+"cc": [
+"4.OA.C.5"
+],
+"ee": [
+"M.EE.4.OA.5"
+],
+"why": "Repeating patterns; no K pattern standard exists"
+},
+"pk-create-own-maps-and-plans-from-story-situations": {
+"cc": [
+"K.G.A.1"
+],
+"ee": [
+"M.EE.1.G.1"
+],
+"why": "Maps use position language; EE relative position"
+},
+"pk-create-own-maps-from-familiar-places": {
+"cc": [
+"K.G.A.1"
+],
+"ee": [
+"M.EE.1.G.1"
+],
+"why": "Maps use position language; EE relative position"
+},
+"pk-create-own-pattern-rules": {
+"cc": [
+"4.OA.C.5"
+],
+"ee": [
+"M.EE.4.OA.5"
+],
+"why": "Repeating patterns; no K pattern standard exists"
+},
+"pk-create-simple-patterns": {
+"cc": [
+"4.OA.C.5"
+],
+"ee": [
+"M.EE.4.OA.5"
+],
+"why": "Repeating patterns; no K pattern standard exists"
+},
+"pk-decompose-shapes": {
+"ee": [
+"M.EE.1.G.3"
+],
+"why": "Reverse of joining two shapes into a whole"
+},
+"pk-deepen-understanding": {
+"cc": [
+"4.OA.C.5"
+],
+"noee": 1,
+"why": "Title unclear; sits in pattern unit, guessed patterns"
+},
+"pk-describe-position": {
+"ee": [
+"M.EE.1.G.1"
+],
+"why": "Position words; map see-also"
+},
+"pk-describe-positions": {
+"ee": [
+"M.EE.1.G.1"
+],
+"why": "Position words; map see-also"
+},
+"pk-even-and-odd-sharing": {
+"ee": [
+"M.EE.2.OA.3"
+],
+"why": "Sharing objects equally between two groups"
+},
+"pk-explain-shape-arrangements": {
+"ee": [
+"M.EE.1.G.3"
+],
+"why": "Arranging shapes to make larger shapes"
+},
+"pk-explore-even-and-odd": {
+"cc": [
+"K.OA.A.3"
+],
+"ee": [
+"M.EE.2.OA.3"
+],
+"why": "Even/odd via sharing into two equal groups"
+},
+"pk-explore-mapping": {
+"ee": [
+"M.EE.1.G.1"
+],
+"why": "Maps use position language; EE relative position"
+},
+"pk-explore-own-pattern-rules": {
+"cc": [
+"4.OA.C.5"
+],
+"ee": [
+"M.EE.4.OA.5"
+],
+"why": "Repeating patterns; no K pattern standard exists"
+},
+"pk-explore-simple-patterns": {
+"cc": [
+"4.OA.C.5"
+],
+"ee": [
+"M.EE.4.OA.5"
+],
+"why": "Repeating patterns; no K pattern standard exists"
+},
+"pk-give-instructions-to-build": {
+"ee": [
+"M.EE.1.G.1"
+],
+"why": "Instructions use position words; map see-also"
+},
+"pk-identify-more-complex-patterns": {
+"cc": [
+"4.OA.C.5"
+],
+"ee": [
+"M.EE.4.OA.5"
+],
+"why": "Repeating patterns; no K pattern standard exists"
+},
+"pk-identify-units-of-repeating-patterns": {
+"cc": [
+"4.OA.C.5"
+],
+"ee": [
+"M.EE.4.OA.5"
+],
+"why": "Repeating patterns; no K pattern standard exists"
+},
+"pk-make-pairs-odd-and-even": {
+"cc": [
+"K.OA.A.3"
+],
+"ee": [
+"M.EE.2.OA.3"
+],
+"why": "Pairing objects into two equal groups"
+},
+"pk-manipulate-shapes": {
+"ee": [
+"M.EE.1.G.3"
+],
+"why": "Turning shapes to fit and make new shapes"
+},
+"pk-my-day-and-night": {
+"cc": [
+"1.MD.B.3"
+],
+"ee": [
+"M.EE.1.MD.3.b"
+],
+"why": "EE exact: day and night; CCSS only clock time"
+},
+"pk-order-and-sequence-time": {
+"cc": [
+"1.MD.B.3"
+],
+"ee": [
+"M.EE.1.MD.3.c"
+],
+"why": "EE exact: before, next, after; CCSS only clock time"
+},
+"pk-patterns-and-relationships": {
+"cc": [
+"4.OA.C.5"
+],
+"ee": [
+"M.EE.4.OA.5"
+],
+"why": "Repeating patterns; no K pattern standard exists"
+},
+"pk-patterns-in-the-environment": {
+"cc": [
+"4.OA.C.5"
+],
+"ee": [
+"M.EE.4.OA.5"
+],
+"why": "Repeating patterns; no K pattern standard exists"
+},
+"pk-replicate-and-build-scenes-and-constructions": {
+"ee": [
+"M.EE.1.G.3"
+],
+"why": "Building constructions from component shapes"
+},
+"pk-represent-maps-with-models": {
+"cc": [
+"K.G.A.1"
+],
+"ee": [
+"M.EE.1.G.1"
+],
+"why": "Maps use position language; EE relative position"
+},
+"pk-select-shapes-for-a-purpose": {
+"ee": [
+"M.EE.K.G.3"
+],
+"why": "Choosing 2-D/3-D shapes by their properties"
+},
+"pk-shapes-in-the-environment": {
+"ee": [
+"M.EE.K.G.2"
+],
+"why": "Recognising 2-D shapes; reduced to matching shapes"
+},
+"pk-talk-about-time": {
+"cc": [
+"1.MD.B.3"
+],
+"noee": 1,
+"why": "Time vocabulary; exact focus unclear, no K time CCSS"
+},
+"pk-use-3-d-shapes-for-tasks": {
+"ee": [
+"M.EE.K.G.3"
+],
+"why": "Using 3-D shapes; EE identifies 2-D vs 3-D"
+},
+"pk-visualise-from-different-positions": {
+"noee": 1,
+"why": "Viewpoints relate loosely to relative position words"
+}
+}
+}

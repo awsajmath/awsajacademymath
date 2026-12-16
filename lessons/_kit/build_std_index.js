@@ -2,7 +2,7 @@
    Builds home/std_index.json: every lesson's CCSS codes (its LESSON.ccss, plus home/lesson_tags.json additions) and its EE
    codes (the school EE map, window.EEMAP in index.html, through the lesson's CCSS codes; plus the hand-picked "nearest" EE
    in home/lesson_tags.json for lessons the map has no EE for), and for each code the lessons tagged with it.
-     {cc: {code: text}, ee: {code: text}, l: [[slug, grade, title]], t: {slug: [cc codes, ee codes, nearest ee codes]},
+     {cc: {code: text}, ee: {code: text}, l: [[slug, grade, title]], t: {slug: [cc codes, ee codes, nearest ee codes, 1 when no EE is close]},
       by: {code: [lesson index]}}
    home/stdpop.js reads it (the pop-up list under a code). The Standards page counts come from it too.
    usage: (python3 -m http.server 8811 from the repo root) node lessons/_kit/build_std_index.js [port]
@@ -44,7 +44,7 @@ function lessons() {
     const ee = [...new Set([].concat(...cc.map(c => (byCC[c] || {}).ee || [])))];
     const near = (x.ee || []).filter(e => !ee.includes(e));
     out.l.push([l.slug, l.grade, l.title]);
-    out.t[l.slug] = [cc, ee, near];
+    out.t[l.slug] = [cc, ee, near].concat(!ee.length && !near.length && x.noee ? [1] : []);
     cc.forEach(c => { add(c, i); out.cc[c] = M.STD[c] || M.CS[c] || ''; });
     ee.concat(near).forEach(e => { add(e, i); out.ee[e] = (EE[e] || {}).txt || ''; });
   });

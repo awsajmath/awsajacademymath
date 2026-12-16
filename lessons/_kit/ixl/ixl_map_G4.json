@@ -1,0 +1,3010 @@
+{
+ "grade": "G4",
+ "skills": {
+  "0": {
+   "l": [
+    "g4-numbers-to-10000",
+    "g4-numbers-to-100000"
+   ],
+   "fit": "close"
+  },
+  "1": {
+   "l": [
+    "g4-numbers-to-100000",
+    "g4-numbers-to-1000000"
+   ],
+   "fit": "close"
+  },
+  "2": {
+   "l": [
+    "g4-numbers-to-100000",
+    "g4-numbers-to-1000000"
+   ],
+   "fit": "close"
+  },
+  "3": {
+   "l": [
+    "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
+   ],
+   "fit": "close"
+  },
+  "4": {
+   "l": [
+    "g4-multiply-by-10-100-and-1000",
+    "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value"
+   ],
+   "fit": "close"
+  },
+  "5": {
+   "l": [
+    "g4-partition-numbers-to-1000000"
+   ],
+   "fit": "close"
+  },
+  "6": {
+   "l": [
+    "g4-read-and-write-numbers-to-1000000"
+   ],
+   "fit": "close"
+  },
+  "7": {
+   "l": [
+    "g4-read-and-write-numbers-to-1000000"
+   ],
+   "fit": "close"
+  },
+  "8": {
+   "l": [
+    "g4-read-and-write-numbers-to-1000000"
+   ],
+   "fit": "loose"
+  },
+  "9": {
+   "l": [
+    "g4-numbers-to-1000000"
+   ],
+   "fit": "close"
+  },
+  "10": {
+   "l": [
+    "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+    "g4-partition-numbers-to-1000000"
+   ],
+   "fit": "close"
+  },
+  "11": {
+   "l": [
+    "g4-numbers-to-1000000"
+   ],
+   "fit": "close"
+  },
+  "12": {
+   "l": [
+    "g4-compare-and-order-numbers-to-100000",
+    "g4-compare-and-order-numbers-to-1000000"
+   ],
+   "fit": "close"
+  },
+  "13": {
+   "l": [
+    "g4-compare-and-order-numbers-to-1000000"
+   ],
+   "fit": "loose"
+  },
+  "14": {
+   "l": [
+    "g4-compare-and-order-numbers-to-1000000"
+   ],
+   "fit": "close"
+  },
+  "15": {
+   "l": [
+    "g4-compare-and-order-numbers-to-100000",
+    "g4-compare-and-order-numbers-to-1000000"
+   ],
+   "fit": "close"
+  },
+  "16": {
+   "l": [
+    "g4-compare-and-order-numbers-to-1000000"
+   ],
+   "fit": "close"
+  },
+  "17": {
+   "l": [
+    "g4-round-within-100000",
+    "g4-round-within-1000000"
+   ],
+   "fit": "close"
+  },
+  "18": {
+   "l": [
+    "g4-round-within-1000000"
+   ],
+   "fit": "loose"
+  },
+  "19": {
+   "l": [
+    "g4-round-within-100000",
+    "g4-round-within-1000000"
+   ],
+   "fit": "close"
+  },
+  "20": {
+   "l": [
+    "g4-round-to-the-nearest-10-100-or-1000"
+   ],
+   "fit": "close"
+  },
+  "21": {
+   "l": [
+    "g4-round-within-100000"
+   ],
+   "fit": "close"
+  },
+  "22": {
+   "l": [
+    "g4-round-to-check-answers"
+   ],
+   "fit": "close"
+  },
+  "23": {
+   "l": [
+    "g4-round-to-check-answers"
+   ],
+   "fit": "close"
+  },
+  "24": {
+   "l": [
+    "g4-add-whole-numbers-with-more-than-four-digits"
+   ],
+   "fit": "close"
+  },
+  "25": {
+   "l": [
+    "g4-add-whole-numbers-with-more-than-four-digits"
+   ],
+   "fit": "close"
+  },
+  "26": {
+   "l": [
+    "g4-mental-strategies"
+   ],
+   "fit": "close"
+  },
+  "27": {
+   "l": [
+    "g4-add-whole-numbers-with-more-than-four-digits"
+   ],
+   "fit": "close"
+  },
+  "28": {
+   "l": [
+    "g4-add-whole-numbers-with-more-than-four-digits"
+   ],
+   "fit": "close"
+  },
+  "29": {
+   "l": [
+    "g4-add-whole-numbers-with-more-than-four-digits"
+   ],
+   "fit": "close"
+  },
+  "30": {
+   "l": [
+    "g4-round-to-check-answers"
+   ],
+   "fit": "close"
+  },
+  "31": {
+   "l": [
+    "g4-round-to-check-answers"
+   ],
+   "fit": "close"
+  },
+  "32": {
+   "l": [
+    "g4-subtract-whole-numbers-with-more-than-four-digits"
+   ],
+   "fit": "close"
+  },
+  "33": {
+   "l": [
+    "g4-subtract-whole-numbers-with-more-than-four-digits"
+   ],
+   "fit": "close"
+  },
+  "34": {
+   "l": [
+    "g4-subtract-whole-numbers-with-more-than-four-digits"
+   ],
+   "fit": "close"
+  },
+  "35": {
+   "l": [
+    "g4-subtract-whole-numbers-with-more-than-four-digits"
+   ],
+   "fit": "close"
+  },
+  "36": {
+   "l": [
+    "g4-factors",
+    "g4-multiples"
+   ],
+   "fit": "close"
+  },
+  "37": {
+   "l": [
+    "g4-factors"
+   ],
+   "fit": "close"
+  },
+  "38": {
+   "l": [
+    "g4-factors"
+   ],
+   "fit": "close"
+  },
+  "39": {
+   "l": [
+    "g4-factors"
+   ],
+   "fit": "close"
+  },
+  "40": {
+   "l": [
+    "g4-factors"
+   ],
+   "fit": "close"
+  },
+  "41": {
+   "l": [
+    "g4-multiples"
+   ],
+   "fit": "close"
+  },
+  "42": {
+   "l": [
+    "g4-multiples"
+   ],
+   "fit": "close"
+  },
+  "43": {
+   "l": [
+    "g4-common-multiples"
+   ],
+   "fit": "close"
+  },
+  "44": {
+   "l": [
+    "g4-prime-numbers"
+   ],
+   "fit": "close"
+  },
+  "45": {
+   "l": [
+    "g4-prime-numbers"
+   ],
+   "fit": "close"
+  },
+  "46": {
+   "l": [
+    "g4-multiples"
+   ],
+   "fit": "loose"
+  },
+  "47": {
+   "l": [
+    "g4-find-missing-numbers"
+   ],
+   "fit": "loose"
+  },
+  "48": {
+   "l": [
+    "g4-multiples"
+   ],
+   "fit": "loose"
+  },
+  "49": {
+   "l": [
+    "g4-find-missing-numbers"
+   ],
+   "fit": "loose"
+  },
+  "50": {
+   "l": [
+    "g4-compare-calculations"
+   ],
+   "fit": "loose"
+  },
+  "51": {
+   "l": [
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+   ],
+   "fit": "loose"
+  },
+  "52": {
+   "l": [
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "fit": "close"
+  },
+  "53": {
+   "l": [
+    "g4-multiplicative-comparison-times-as-many",
+    "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier"
+   ],
+   "fit": "close"
+  },
+  "54": {
+   "l": [
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "fit": "close"
+  },
+  "55": {
+   "l": [
+    "g4-factors"
+   ],
+   "fit": "close"
+  },
+  "56": {
+   "l": [
+    "g4-follow-a-given-rule-to-extend-a-number-pattern"
+   ],
+   "fit": "close"
+  },
+  "57": {
+   "l": [
+    "g4-follow-a-given-rule-to-extend-a-number-pattern"
+   ],
+   "fit": "close"
+  },
+  "58": {
+   "l": [
+    "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
+   ],
+   "fit": "loose"
+  },
+  "59": {
+   "l": [
+    "g4-find-missing-numbers"
+   ],
+   "fit": "loose"
+  },
+  "60": {
+   "l": [
+    "g4-solve-problems-with-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "61": {
+   "l": [
+    "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
+   ],
+   "fit": "loose"
+  },
+  "62": {
+   "l": [
+    "g4-find-missing-numbers"
+   ],
+   "fit": "loose"
+  },
+  "63": {
+   "l": [
+    "g4-solve-problems-with-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "64": {
+   "l": [
+    "g4-efficient-division"
+   ],
+   "fit": "loose"
+  },
+  "65": {
+   "l": [
+    "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
+   ],
+   "fit": "loose"
+  },
+  "66": {
+   "l": [
+    "g4-mental-strategies"
+   ],
+   "fit": "close"
+  },
+  "67": {
+   "l": [
+    "g4-round-to-check-answers"
+   ],
+   "fit": "close"
+  },
+  "68": {
+   "l": [
+    "g4-compare-calculations"
+   ],
+   "fit": "loose"
+  },
+  "69": {
+   "l": [
+    "g4-compare-calculations"
+   ],
+   "fit": "close"
+  },
+  "70": {
+   "l": [
+    "g4-subtract-whole-numbers-with-more-than-four-digits",
+    "g4-multi-step-addition-and-subtraction-problems"
+   ],
+   "fit": "close"
+  },
+  "71": {
+   "l": [
+    "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier",
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "fit": "close"
+  },
+  "72": {
+   "l": [
+    "g4-solve-problems-with-multiplication-and-division",
+    "g4-multi-step-addition-and-subtraction-problems"
+   ],
+   "fit": "close"
+  },
+  "73": {
+   "l": [
+    "g4-find-missing-numbers"
+   ],
+   "fit": "loose"
+  },
+  "74": {
+   "l": [
+    "g4-find-missing-numbers"
+   ],
+   "fit": "loose"
+  },
+  "75": {
+   "l": [
+    "g4-find-missing-numbers"
+   ],
+   "fit": "loose"
+  },
+  "76": {
+   "l": [
+    "g4-find-missing-numbers"
+   ],
+   "fit": "loose"
+  },
+  "77": {
+   "l": [
+    "g4-compare-calculations"
+   ],
+   "fit": "close"
+  },
+  "78": {
+   "l": [
+    "g4-find-missing-numbers"
+   ],
+   "fit": "close"
+  },
+  "79": {
+   "l": [
+    "g4-find-missing-numbers"
+   ],
+   "fit": "close"
+  },
+  "80": {
+   "l": [
+    "g4-inverse-operations-addition-and-subtraction",
+    "g4-find-missing-numbers"
+   ],
+   "fit": "close"
+  },
+  "81": {
+   "l": [
+    "g4-compare-calculations"
+   ],
+   "fit": "loose"
+  },
+  "82": {
+   "l": [
+    "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
+   ],
+   "fit": "close"
+  },
+  "83": {
+   "l": [
+    "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
+   ],
+   "fit": "close"
+  },
+  "84": {
+   "l": [
+    "g4-round-to-check-answers"
+   ],
+   "fit": "close"
+  },
+  "85": {
+   "l": [
+    "g4-round-to-check-answers"
+   ],
+   "fit": "close"
+  },
+  "86": {
+   "l": [
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+   ],
+   "fit": "close"
+  },
+  "87": {
+   "l": [
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+   ],
+   "fit": "close"
+  },
+  "88": {
+   "l": [
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+   ],
+   "fit": "close"
+  },
+  "89": {
+   "l": [
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+   ],
+   "fit": "close"
+  },
+  "90": {
+   "l": [
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+   ],
+   "fit": "close"
+  },
+  "91": {
+   "l": [
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+    "g4-solve-problems-with-multiplication"
+   ],
+   "fit": "close"
+  },
+  "92": {
+   "l": [
+    "g4-solve-problems-with-multiplication"
+   ],
+   "fit": "close"
+  },
+  "93": {
+   "l": [
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+   ],
+   "fit": "close"
+  },
+  "94": {
+   "l": [
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+   ],
+   "fit": "close"
+  },
+  "95": {
+   "l": [
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+   ],
+   "fit": "close"
+  },
+  "96": {
+   "l": [
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+   ],
+   "fit": "close"
+  },
+  "97": {
+   "l": [
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+   ],
+   "fit": "close"
+  },
+  "98": {
+   "l": [
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number",
+    "g4-solve-problems-with-multiplication"
+   ],
+   "fit": "close"
+  },
+  "99": {
+   "l": [
+    "g4-solve-problems-with-multiplication"
+   ],
+   "fit": "close"
+  },
+  "100": {
+   "l": [
+    "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number"
+   ],
+   "fit": "loose"
+  },
+  "101": {
+   "l": [
+    "g4-multiply-by-10-100-and-1000"
+   ],
+   "fit": "close"
+  },
+  "102": {
+   "l": [
+    "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
+   ],
+   "fit": "close"
+  },
+  "103": {
+   "l": [
+    "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
+   ],
+   "fit": "close"
+  },
+  "104": {
+   "l": [
+    "g4-round-to-check-answers"
+   ],
+   "fit": "close"
+  },
+  "105": {
+   "l": [
+    "g4-round-to-check-answers"
+   ],
+   "fit": "close"
+  },
+  "106": {
+   "l": [
+    "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model"
+   ],
+   "fit": "close"
+  },
+  "107": {
+   "l": [
+    "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model"
+   ],
+   "fit": "close"
+  },
+  "108": {
+   "l": [
+    "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model",
+    "g4-multiply-a-2-digit-number-by-a-2-digit-number"
+   ],
+   "fit": "close"
+  },
+  "109": {
+   "l": [
+    "g4-multiply-a-2-digit-number-by-a-2-digit-number"
+   ],
+   "fit": "close"
+  },
+  "110": {
+   "l": [
+    "g4-multiply-a-2-digit-number-by-a-2-digit-number"
+   ],
+   "fit": "close"
+  },
+  "111": {
+   "l": [
+    "g4-multiply-a-2-digit-number-by-a-2-digit-number",
+    "g4-solve-problems-with-multiplication"
+   ],
+   "fit": "close"
+  },
+  "112": {
+   "l": [
+    "g4-solve-problems-with-multiplication"
+   ],
+   "fit": "close"
+  },
+  "113": {
+   "l": [
+    "g4-compare-calculations"
+   ],
+   "fit": "close"
+  },
+  "114": {
+   "l": [
+    "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
+   ],
+   "fit": "close"
+  },
+  "115": {
+   "l": [
+    "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
+   ],
+   "fit": "close"
+  },
+  "116": {
+   "l": [
+    "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
+   ],
+   "fit": "close"
+  },
+  "117": {
+   "l": [
+    "g4-round-to-check-answers"
+   ],
+   "fit": "close"
+  },
+  "118": {
+   "l": [
+    "g4-round-to-check-answers"
+   ],
+   "fit": "close"
+  },
+  "119": {
+   "l": [
+    "g4-divide-with-an-area-model"
+   ],
+   "fit": "close"
+  },
+  "120": {
+   "l": [
+    "g4-divide-with-an-area-model"
+   ],
+   "fit": "close"
+  },
+  "121": {
+   "l": [
+    "g4-divide-with-an-area-model"
+   ],
+   "fit": "close"
+  },
+  "122": {
+   "l": [
+    "g4-short-division"
+   ],
+   "fit": "close"
+  },
+  "123": {
+   "l": [
+    "g4-short-division"
+   ],
+   "fit": "close"
+  },
+  "124": {
+   "l": [
+    "g4-short-division"
+   ],
+   "fit": "close"
+  },
+  "125": {
+   "l": [
+    "g4-divide-with-an-area-model"
+   ],
+   "fit": "close"
+  },
+  "126": {
+   "l": [
+    "g4-divide-with-an-area-model"
+   ],
+   "fit": "close"
+  },
+  "127": {
+   "l": [
+    "g4-divide-with-remainders",
+    "g4-divide-with-an-area-model"
+   ],
+   "fit": "close"
+  },
+  "128": {
+   "l": [
+    "g4-divide-a-4-digit-number-by-a-1-digit-number",
+    "g4-short-division"
+   ],
+   "fit": "close"
+  },
+  "129": {
+   "l": [
+    "g4-compare-calculations"
+   ],
+   "fit": "close"
+  },
+  "130": {
+   "l": [
+    "g4-compare-calculations"
+   ],
+   "fit": "close"
+  },
+  "131": {
+   "l": [
+    "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30",
+    "g4-solve-problems-with-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "132": {
+   "l": [
+    "g4-divide-with-remainders",
+    "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+   ],
+   "fit": "close"
+  },
+  "133": {
+   "l": [
+    "g4-solve-problems-with-multiplication-and-division",
+    "g4-short-division"
+   ],
+   "fit": "close"
+  },
+  "134": {
+   "l": [
+    "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+   ],
+   "fit": "close"
+  },
+  "135": {
+   "l": [
+    "g4-divide-a-4-digit-number-by-a-1-digit-number",
+    "g4-solve-problems-with-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "136": {
+   "l": [
+    "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier"
+   ],
+   "fit": "close"
+  },
+  "137": {
+   "l": [
+    "g4-read-and-interpret-tables"
+   ],
+   "fit": "close"
+  },
+  "138": {
+   "l": [
+    "g4-line-plots-with-fractions"
+   ],
+   "fit": "close"
+  },
+  "139": {
+   "l": [
+    "g4-line-plots-with-fractions"
+   ],
+   "fit": "close"
+  },
+  "140": {
+   "l": [
+    "g4-line-plots-with-fractions"
+   ],
+   "fit": "close"
+  },
+  "141": {
+   "l": [
+    "g4-line-plots-with-fractions"
+   ],
+   "fit": "close"
+  },
+  "142": {
+   "l": [
+    "g4-draw-line-graphs"
+   ],
+   "fit": "close"
+  },
+  "143": {
+   "l": [
+    "g4-read-and-interpret-line-graphs"
+   ],
+   "fit": "close"
+  },
+  "144": {
+   "l": [
+    "g4-draw-line-graphs"
+   ],
+   "fit": "loose"
+  },
+  "145": {
+   "l": [
+    "g4-read-and-interpret-line-graphs"
+   ],
+   "fit": "loose"
+  },
+  "146": {
+   "l": [
+    "g4-read-and-interpret-line-graphs"
+   ],
+   "fit": "loose"
+  },
+  "147": {
+   "l": [
+    "g4-read-and-interpret-tables"
+   ],
+   "fit": "loose"
+  },
+  "148": {
+   "l": [
+    "g4-read-and-interpret-tables"
+   ],
+   "fit": "close"
+  },
+  "149": {
+   "l": [
+    "g4-read-and-interpret-tables"
+   ],
+   "fit": "loose"
+  },
+  "150": {
+   "l": [
+    "g4-read-and-interpret-tables"
+   ],
+   "fit": "close"
+  },
+  "151": {
+   "l": [
+    "g4-read-and-interpret-tables"
+   ],
+   "fit": "loose"
+  },
+  "152": {
+   "l": [
+    "g4-read-and-interpret-tables"
+   ],
+   "fit": "loose"
+  },
+  "153": {
+   "l": [
+    "g4-multi-step-addition-and-subtraction-problems"
+   ],
+   "fit": "close"
+  },
+  "154": {
+   "l": [
+    "g4-multi-step-addition-and-subtraction-problems"
+   ],
+   "fit": "close"
+  },
+  "155": {
+   "l": [
+    "g4-multi-step-addition-and-subtraction-problems"
+   ],
+   "fit": "close"
+  },
+  "156": {
+   "l": [
+    "g4-solve-problems-with-multiplication-and-division",
+    "g4-multi-step-addition-and-subtraction-problems"
+   ],
+   "fit": "close"
+  },
+  "157": {
+   "l": [
+    "g4-solve-problems-with-multiplication-and-division",
+    "g4-multi-step-addition-and-subtraction-problems"
+   ],
+   "fit": "close"
+  },
+  "158": {
+   "l": [
+    "g4-solve-problems-with-multiplication"
+   ],
+   "fit": "close"
+  },
+  "159": {
+   "l": [
+    "g4-solve-problems-with-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "160": {
+   "l": [
+    "g4-solve-problems-with-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "161": {
+   "l": [
+    "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
+   ],
+   "fit": "close"
+  },
+  "162": {
+   "l": [
+    "g4-round-to-check-answers"
+   ],
+   "fit": "close"
+  },
+  "163": {
+   "l": [
+    "g4-solve-problems-with-multiplication-and-division"
+   ],
+   "fit": "loose"
+  },
+  "164": {
+   "l": [
+    "g4-find-missing-numbers"
+   ],
+   "fit": "loose"
+  },
+  "165": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "loose"
+  },
+  "166": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "loose"
+  },
+  "167": {
+   "l": [
+    "g4-order-and-compare-decimals-same-number-of-decimal-places"
+   ],
+   "fit": "loose"
+  },
+  "168": {
+   "l": [
+    "g4-add-decimals-with-the-same-number-of-decimal-places",
+    "g4-subtract-decimals-with-the-same-number-of-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "169": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "170": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "171": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "172": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "173": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "174": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "175": {
+   "l": [
+    "g4-follow-a-given-rule-to-extend-a-number-pattern"
+   ],
+   "fit": "close"
+  },
+  "176": {
+   "l": [
+    "g4-find-emergent-features-e-g-units-digit-cycle"
+   ],
+   "fit": "close"
+  },
+  "177": {
+   "l": [
+    "g4-find-emergent-features-e-g-units-digit-cycle"
+   ],
+   "fit": "close"
+  },
+  "178": {
+   "l": [
+    "g4-follow-a-given-rule-to-extend-a-number-pattern"
+   ],
+   "fit": "close"
+  },
+  "179": {
+   "l": [
+    "g4-follow-a-given-rule-to-extend-a-number-pattern"
+   ],
+   "fit": "close"
+  },
+  "180": {
+   "l": [
+    "g4-follow-a-given-rule-to-extend-a-number-pattern"
+   ],
+   "fit": "close"
+  },
+  "181": {
+   "l": [
+    "g4-follow-a-given-rule-to-extend-a-number-pattern"
+   ],
+   "fit": "close"
+  },
+  "182": {
+   "l": [
+    "g4-follow-a-given-rule-to-extend-a-number-pattern"
+   ],
+   "fit": "close"
+  },
+  "183": {
+   "l": [
+    "g4-follow-a-given-rule-to-extend-a-number-pattern"
+   ],
+   "fit": "close"
+  },
+  "184": {
+   "l": [
+    "g4-follow-a-given-rule-to-extend-a-number-pattern"
+   ],
+   "fit": "close"
+  },
+  "185": {
+   "l": [
+    "g4-follow-a-given-rule-to-extend-a-number-pattern"
+   ],
+   "fit": "close"
+  },
+  "186": {
+   "l": [
+    "g4-follow-a-given-rule-to-extend-a-number-pattern"
+   ],
+   "fit": "close"
+  },
+  "187": {
+   "l": [
+    "g4-extend-growing-shape-patterns"
+   ],
+   "fit": "close"
+  },
+  "188": {
+   "l": [
+    "g4-extend-growing-shape-patterns"
+   ],
+   "fit": "loose"
+  },
+  "189": {
+   "l": [
+    "g4-fraction-of-an-amount"
+   ],
+   "fit": "loose"
+  },
+  "190": {
+   "l": [
+    "g4-fraction-of-an-amount"
+   ],
+   "fit": "loose"
+  },
+  "191": {
+   "l": [
+    "g4-recognise-equivalent-fractions"
+   ],
+   "fit": "close"
+  },
+  "192": {
+   "l": [
+    "g4-recognise-equivalent-fractions"
+   ],
+   "fit": "close"
+  },
+  "193": {
+   "l": [
+    "g4-recognise-equivalent-fractions"
+   ],
+   "fit": "close"
+  },
+  "194": {
+   "l": [
+    "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+    "g4-find-fractions-equivalent-to-a-unit-fraction"
+   ],
+   "fit": "close"
+  },
+  "195": {
+   "l": [
+    "g4-recognise-equivalent-fractions"
+   ],
+   "fit": "close"
+  },
+  "196": {
+   "l": [
+    "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+    "g4-find-fractions-equivalent-to-a-unit-fraction"
+   ],
+   "fit": "close"
+  },
+  "197": {
+   "l": [
+    "g4-find-fractions-equivalent-to-a-unit-fraction",
+    "g4-find-fractions-equivalent-to-a-non-unit-fraction"
+   ],
+   "fit": "close"
+  },
+  "198": {
+   "l": [
+    "g4-find-fractions-equivalent-to-a-non-unit-fraction",
+    "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
+   ],
+   "fit": "close"
+  },
+  "199": {
+   "l": [
+    "g4-find-fractions-equivalent-to-a-non-unit-fraction"
+   ],
+   "fit": "close"
+  },
+  "200": {
+   "l": [
+    "g4-convert-mixed-numbers-to-improper-fractions"
+   ],
+   "fit": "close"
+  },
+  "201": {
+   "l": [
+    "g4-convert-mixed-numbers-to-improper-fractions"
+   ],
+   "fit": "close"
+  },
+  "202": {
+   "l": [
+    "g4-convert-mixed-numbers-to-improper-fractions"
+   ],
+   "fit": "close"
+  },
+  "203": {
+   "l": [
+    "g4-convert-improper-fractions-to-mixed-numbers"
+   ],
+   "fit": "close"
+  },
+  "204": {
+   "l": [
+    "g4-convert-improper-fractions-to-mixed-numbers",
+    "g4-convert-mixed-numbers-to-improper-fractions"
+   ],
+   "fit": "close"
+  },
+  "205": {
+   "l": [
+    "g4-compare-fractions-less-than-1"
+   ],
+   "fit": "close"
+  },
+  "206": {
+   "l": [
+    "g4-compare-fractions-less-than-1"
+   ],
+   "fit": "close"
+  },
+  "207": {
+   "l": [
+    "g4-compare-fractions-less-than-1"
+   ],
+   "fit": "close"
+  },
+  "208": {
+   "l": [
+    "g4-compare-fractions-less-than-1"
+   ],
+   "fit": "close"
+  },
+  "209": {
+   "l": [
+    "g4-compare-fractions-less-than-1"
+   ],
+   "fit": "close"
+  },
+  "210": {
+   "l": [
+    "g4-compare-fractions-less-than-1"
+   ],
+   "fit": "close"
+  },
+  "211": {
+   "l": [
+    "g4-compare-fractions-less-than-1"
+   ],
+   "fit": "close"
+  },
+  "212": {
+   "l": [
+    "g4-compare-fractions-less-than-1"
+   ],
+   "fit": "close"
+  },
+  "213": {
+   "l": [
+    "g4-compare-fractions-less-than-1"
+   ],
+   "fit": "close"
+  },
+  "214": {
+   "l": [
+    "g4-compare-fractions-less-than-1"
+   ],
+   "fit": "close"
+  },
+  "215": {
+   "l": [
+    "g4-compare-fractions-less-than-1"
+   ],
+   "fit": "close"
+  },
+  "216": {
+   "l": [
+    "g4-order-fractions-less-than-1"
+   ],
+   "fit": "close"
+  },
+  "217": {
+   "l": [
+    "g4-order-fractions-less-than-1"
+   ],
+   "fit": "close"
+  },
+  "218": {
+   "l": [
+    "g4-order-fractions-less-than-1"
+   ],
+   "fit": "close"
+  },
+  "219": {
+   "l": [
+    "g4-compare-and-order-fractions-greater-than-1"
+   ],
+   "fit": "close"
+  },
+  "220": {
+   "l": [
+    "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings"
+   ],
+   "fit": "close"
+  },
+  "221": {
+   "l": [
+    "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings"
+   ],
+   "fit": "close"
+  },
+  "222": {
+   "l": [
+    "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings"
+   ],
+   "fit": "close"
+  },
+  "223": {
+   "l": [
+    "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings"
+   ],
+   "fit": "close"
+  },
+  "224": {
+   "l": [
+    "g4-add-fractions-within-1"
+   ],
+   "fit": "close"
+  },
+  "225": {
+   "l": [
+    "g4-add-fractions-within-1"
+   ],
+   "fit": "close"
+  },
+  "226": {
+   "l": [
+    "g4-add-fractions-within-1"
+   ],
+   "fit": "close"
+  },
+  "227": {
+   "l": [
+    "g4-subtract-fractions"
+   ],
+   "fit": "close"
+  },
+  "228": {
+   "l": [
+    "g4-subtract-fractions"
+   ],
+   "fit": "close"
+  },
+  "229": {
+   "l": [
+    "g4-subtract-fractions"
+   ],
+   "fit": "close"
+  },
+  "230": {
+   "l": [
+    "g4-add-and-subtract-fractions-with-the-same-denominator"
+   ],
+   "fit": "close"
+  },
+  "231": {
+   "l": [
+    "g4-add-fractions-within-1",
+    "g4-add-fractions-with-total-greater-than-1"
+   ],
+   "fit": "close"
+  },
+  "232": {
+   "l": [
+    "g4-subtract-fractions"
+   ],
+   "fit": "close"
+  },
+  "233": {
+   "l": [
+    "g4-add-and-subtract-fractions-with-the-same-denominator"
+   ],
+   "fit": "close"
+  },
+  "234": {
+   "l": [
+    "g4-add-and-subtract-fractions-with-the-same-denominator"
+   ],
+   "fit": "close"
+  },
+  "235": {
+   "l": [
+    "g4-add-and-subtract-fractions-with-the-same-denominator"
+   ],
+   "fit": "close"
+  },
+  "236": {
+   "l": [
+    "g4-add-fractions-within-1",
+    "g4-add-fractions-with-total-greater-than-1"
+   ],
+   "fit": "close"
+  },
+  "237": {
+   "l": [
+    "g4-add-and-subtract-fractions-with-the-same-denominator"
+   ],
+   "fit": "close"
+  },
+  "238": {
+   "l": [
+    "g4-add-and-subtract-fractions-with-the-same-denominator"
+   ],
+   "fit": "close"
+  },
+  "239": {
+   "l": [
+    "g4-add-two-mixed-numbers",
+    "g4-subtract-from-a-mixed-number"
+   ],
+   "fit": "close"
+  },
+  "240": {
+   "l": [
+    "g4-add-two-mixed-numbers",
+    "g4-add-to-a-mixed-number"
+   ],
+   "fit": "close"
+  },
+  "241": {
+   "l": [
+    "g4-subtract-two-mixed-numbers",
+    "g4-subtract-from-a-mixed-number-breaking-the-whole"
+   ],
+   "fit": "close"
+  },
+  "242": {
+   "l": [
+    "g4-add-two-mixed-numbers",
+    "g4-subtract-two-mixed-numbers"
+   ],
+   "fit": "close"
+  },
+  "243": {
+   "l": [
+    "g4-add-two-mixed-numbers",
+    "g4-subtract-two-mixed-numbers"
+   ],
+   "fit": "close"
+  },
+  "244": {
+   "l": [
+    "g4-add-two-mixed-numbers",
+    "g4-subtract-two-mixed-numbers"
+   ],
+   "fit": "close"
+  },
+  "245": {
+   "l": [
+    "g4-add-two-mixed-numbers",
+    "g4-subtract-two-mixed-numbers"
+   ],
+   "fit": "close"
+  },
+  "246": {
+   "l": [
+    "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
+   ],
+   "fit": "close"
+  },
+  "247": {
+   "l": [
+    "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
+   ],
+   "fit": "close"
+  },
+  "248": {
+   "l": [
+    "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
+   ],
+   "fit": "loose"
+  },
+  "249": {
+   "l": [
+    "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths"
+   ],
+   "fit": "loose"
+  },
+  "250": {
+   "l": [
+    "g4-subtract-fractions"
+   ],
+   "fit": "loose"
+  },
+  "251": {
+   "l": [
+    "g4-subtract-fractions"
+   ],
+   "fit": "loose"
+  },
+  "252": {
+   "l": [
+    "g4-add-and-subtract-fractions-with-the-same-denominator"
+   ],
+   "fit": "loose"
+  },
+  "253": {
+   "l": [
+    "g4-multiply-a-unit-fraction-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "254": {
+   "l": [
+    "g4-multiply-a-unit-fraction-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "255": {
+   "l": [
+    "g4-multiply-a-unit-fraction-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "256": {
+   "l": [
+    "g4-multiply-a-unit-fraction-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "257": {
+   "l": [
+    "g4-multiply-a-unit-fraction-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "258": {
+   "l": [
+    "g4-multiply-a-unit-fraction-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "259": {
+   "l": [
+    "g4-multiply-a-non-unit-fraction-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "260": {
+   "l": [
+    "g4-multiply-a-non-unit-fraction-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "261": {
+   "l": [
+    "g4-multiply-a-non-unit-fraction-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "262": {
+   "l": [
+    "g4-multiply-a-non-unit-fraction-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "263": {
+   "l": [
+    "g4-multiply-a-non-unit-fraction-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "264": {
+   "l": [
+    "g4-multiply-a-non-unit-fraction-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "265": {
+   "l": [
+    "g4-multiply-a-non-unit-fraction-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "266": {
+   "l": [
+    "g4-multiply-a-mixed-number-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "267": {
+   "l": [
+    "g4-multiply-a-mixed-number-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "268": {
+   "l": [
+    "g4-multiply-a-non-unit-fraction-by-an-integer",
+    "g4-multiply-a-mixed-number-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "269": {
+   "l": [
+    "g4-multiply-a-non-unit-fraction-by-an-integer",
+    "g4-multiply-a-mixed-number-by-an-integer"
+   ],
+   "fit": "close"
+  },
+  "270": {
+   "l": [
+    "g4-fraction-of-an-amount"
+   ],
+   "fit": "close"
+  },
+  "271": {
+   "l": [
+    "g4-calculate-a-fraction-of-a-quantity",
+    "g4-use-fractions-as-operators"
+   ],
+   "fit": "close"
+  },
+  "272": {
+   "l": [
+    "g4-calculate-a-fraction-of-a-quantity"
+   ],
+   "fit": "close"
+  },
+  "273": {
+   "l": [
+    "g4-equivalent-fractions-and-decimals-tenths",
+    "g4-equivalent-fractions-and-decimals-hundredths"
+   ],
+   "fit": "close"
+  },
+  "274": {
+   "l": [
+    "g4-decimals-up-to-2-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "275": {
+   "l": [
+    "g4-equivalent-fractions-and-decimals"
+   ],
+   "fit": "close"
+  },
+  "276": {
+   "l": [
+    "g4-decimals-up-to-2-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "277": {
+   "l": [
+    "g4-decimals-up-to-2-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "278": {
+   "l": [
+    "g4-equivalent-fractions-and-decimals-tenths",
+    "g4-equivalent-fractions-and-decimals-hundredths"
+   ],
+   "fit": "close"
+  },
+  "279": {
+   "l": [
+    "g4-equivalent-fractions-and-decimals"
+   ],
+   "fit": "close"
+  },
+  "280": {
+   "l": [
+    "g4-equivalent-fractions-and-decimals"
+   ],
+   "fit": "close"
+  },
+  "281": {
+   "l": [
+    "g4-decimals-up-to-2-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "282": {
+   "l": [
+    "g4-decimals-up-to-2-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "283": {
+   "l": [
+    "g4-decimals-up-to-2-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "284": {
+   "l": [
+    "g4-decimals-up-to-2-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "285": {
+   "l": [
+    "g4-decimals-up-to-2-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "286": {
+   "l": [
+    "g4-order-and-compare-decimals-same-number-of-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "287": {
+   "l": [
+    "g4-order-and-compare-decimals-same-number-of-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "288": {
+   "l": [
+    "g4-order-and-compare-decimals-same-number-of-decimal-places",
+    "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "289": {
+   "l": [
+    "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places",
+    "g4-equivalent-fractions-and-decimals"
+   ],
+   "fit": "close"
+  },
+  "290": {
+   "l": [
+    "g4-order-and-compare-decimals-same-number-of-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "291": {
+   "l": [
+    "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "292": {
+   "l": [
+    "g4-use-known-facts-to-add-and-subtract-decimals-within-1"
+   ],
+   "fit": "close"
+  },
+  "293": {
+   "l": [
+    "g4-add-decimals-with-the-same-number-of-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "294": {
+   "l": [
+    "g4-add-decimals-with-the-same-number-of-decimal-places",
+    "g4-add-decimals-with-different-numbers-of-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "295": {
+   "l": [
+    "g4-subtract-decimals-with-the-same-number-of-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "296": {
+   "l": [
+    "g4-subtract-decimals-with-the-same-number-of-decimal-places",
+    "g4-subtract-decimals-with-different-numbers-of-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "297": {
+   "l": [
+    "g4-add-and-subtract-decimals-across-1",
+    "g4-efficient-strategies-for-adding-and-subtracting-decimals"
+   ],
+   "fit": "close"
+  },
+  "298": {
+   "l": [
+    "g4-efficient-strategies-for-adding-and-subtracting-decimals"
+   ],
+   "fit": "close"
+  },
+  "299": {
+   "l": [
+    "g4-complements-to-1"
+   ],
+   "fit": "close"
+  },
+  "300": {
+   "l": [
+    "g4-add-decimals-with-different-numbers-of-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "301": {
+   "l": [
+    "g4-add-decimals-with-different-numbers-of-decimal-places"
+   ],
+   "fit": "close"
+  },
+  "302": {
+   "l": [
+    "g4-use-known-facts-to-add-and-subtract-decimals-within-1",
+    "g4-complements-to-1"
+   ],
+   "fit": "close"
+  },
+  "303": {
+   "l": [
+    "g4-efficient-strategies-for-adding-and-subtracting-decimals"
+   ],
+   "fit": "close"
+  },
+  "304": {
+   "l": [
+    "g4-add-and-subtract-decimals-across-1"
+   ],
+   "fit": "close"
+  },
+  "305": {
+   "l": [
+    "g4-decimal-sequences"
+   ],
+   "fit": "close"
+  },
+  "306": {
+   "l": [
+    "g4-read-and-interpret-tables"
+   ],
+   "fit": "loose"
+  },
+  "307": {
+   "l": [
+    "g4-read-and-interpret-tables"
+   ],
+   "fit": "loose"
+  },
+  "308": {
+   "l": [
+    "g4-read-and-interpret-tables"
+   ],
+   "fit": "loose"
+  },
+  "309": {
+   "l": [
+    "g4-read-and-interpret-tables"
+   ],
+   "fit": "loose"
+  },
+  "310": {
+   "l": [
+    "g4-read-and-interpret-tables"
+   ],
+   "fit": "loose"
+  },
+  "311": {
+   "l": [
+    "g4-read-and-interpret-tables"
+   ],
+   "fit": "loose"
+  },
+  "312": {
+   "l": [
+    "g4-line-plots-with-fractions"
+   ],
+   "fit": "loose"
+  },
+  "313": {
+   "l": [
+    "g4-read-and-interpret-tables"
+   ],
+   "fit": "loose"
+  },
+  "314": {
+   "l": [
+    "g4-convert-units-of-time"
+   ],
+   "fit": "close"
+  },
+  "315": {
+   "l": [
+    "g4-convert-units-of-time"
+   ],
+   "fit": "close"
+  },
+  "316": {
+   "l": [
+    "g4-convert-units-of-time"
+   ],
+   "fit": "close"
+  },
+  "317": {
+   "l": [
+    "g4-calculate-with-timetables",
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "318": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "319": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "320": {
+   "l": [
+    "g4-read-and-interpret-timetables"
+   ],
+   "fit": "close"
+  },
+  "321": {
+   "l": [
+    "g4-read-and-interpret-timetables",
+    "g4-calculate-with-timetables"
+   ],
+   "fit": "close"
+  },
+  "322": {
+   "l": [
+    "g4-calculate-with-timetables"
+   ],
+   "fit": "loose"
+  },
+  "323": {
+   "l": [
+    "g4-convert-units-of-time"
+   ],
+   "fit": "close"
+  },
+  "324": {
+   "l": [
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds"
+   ],
+   "fit": "close"
+  },
+  "325": {
+   "l": [
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+    "g4-customary-capacity-cups-pints-quarts-and-gallons"
+   ],
+   "fit": "close"
+  },
+  "326": {
+   "l": [
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds"
+   ],
+   "fit": "loose"
+  },
+  "327": {
+   "l": [
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds"
+   ],
+   "fit": "close"
+  },
+  "328": {
+   "l": [
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds"
+   ],
+   "fit": "close"
+  },
+  "329": {
+   "l": [
+    "g4-customary-capacity-cups-pints-quarts-and-gallons"
+   ],
+   "fit": "close"
+  },
+  "330": {
+   "l": [
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+    "g4-customary-capacity-cups-pints-quarts-and-gallons"
+   ],
+   "fit": "close"
+  },
+  "331": {
+   "l": [
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+    "g4-customary-capacity-cups-pints-quarts-and-gallons"
+   ],
+   "fit": "close"
+  },
+  "332": {
+   "l": [
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds"
+   ],
+   "fit": "close"
+  },
+  "333": {
+   "l": [
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+    "g4-customary-capacity-cups-pints-quarts-and-gallons"
+   ],
+   "fit": "close"
+  },
+  "334": {
+   "l": [
+    "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds",
+    "g4-customary-capacity-cups-pints-quarts-and-gallons"
+   ],
+   "fit": "close"
+  },
+  "335": {
+   "l": [
+    "g4-kilograms-and-kilometres",
+    "g4-millimetres-and-millilitres"
+   ],
+   "fit": "close"
+  },
+  "336": {
+   "l": [
+    "g4-convert-units-of-length"
+   ],
+   "fit": "close"
+  },
+  "337": {
+   "l": [
+    "g4-kilograms-and-kilometres"
+   ],
+   "fit": "close"
+  },
+  "338": {
+   "l": [
+    "g4-millimetres-and-millilitres"
+   ],
+   "fit": "close"
+  },
+  "339": {
+   "l": [
+    "g4-convert-units-of-length",
+    "g4-kilograms-and-kilometres"
+   ],
+   "fit": "close"
+  },
+  "340": {
+   "l": [
+    "g4-convert-units-of-length",
+    "g4-kilograms-and-kilometres"
+   ],
+   "fit": "close"
+  },
+  "341": {
+   "l": [
+    "g4-convert-units-of-length"
+   ],
+   "fit": "close"
+  },
+  "342": {
+   "l": [
+    "g4-convert-units-of-length",
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "343": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "344": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "345": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "346": {
+   "l": [
+    "g4-perimeter-of-polygons"
+   ],
+   "fit": "close"
+  },
+  "347": {
+   "l": [
+    "g4-perimeter-of-polygons",
+    "g4-perimeter-of-rectangles"
+   ],
+   "fit": "close"
+  },
+  "348": {
+   "l": [
+    "g4-perimeter-of-rectangles"
+   ],
+   "fit": "close"
+  },
+  "349": {
+   "l": [
+    "g4-perimeter-of-rectangles"
+   ],
+   "fit": "close"
+  },
+  "350": {
+   "l": [
+    "g4-area-of-rectangles"
+   ],
+   "fit": "close"
+  },
+  "351": {
+   "l": [
+    "g4-area-of-rectangles"
+   ],
+   "fit": "close"
+  },
+  "352": {
+   "l": [
+    "g4-area-of-rectangles"
+   ],
+   "fit": "close"
+  },
+  "353": {
+   "l": [
+    "g4-area-of-rectangles"
+   ],
+   "fit": "close"
+  },
+  "354": {
+   "l": [
+    "g4-area-of-compound-shapes"
+   ],
+   "fit": "close"
+  },
+  "355": {
+   "l": [
+    "g4-area-of-compound-shapes"
+   ],
+   "fit": "close"
+  },
+  "356": {
+   "l": [
+    "g4-area-of-rectangles",
+    "g4-perimeter-of-rectangles"
+   ],
+   "fit": "close"
+  },
+  "357": {
+   "l": [
+    "g4-area-of-rectangles",
+    "g4-perimeter-of-rectangles"
+   ],
+   "fit": "close"
+  },
+  "358": {
+   "l": [
+    "g4-area-of-rectangles",
+    "g4-perimeter-of-rectangles"
+   ],
+   "fit": "close"
+  },
+  "359": {
+   "l": [
+    "g4-area-of-rectangles",
+    "g4-perimeter-of-rectangles"
+   ],
+   "fit": "close"
+  },
+  "360": {
+   "l": [
+    "g4-area-of-compound-shapes",
+    "g4-perimeter-of-rectilinear-shapes"
+   ],
+   "fit": "close"
+  },
+  "361": {
+   "l": [
+    "g4-area-of-rectangles",
+    "g4-perimeter-of-rectangles"
+   ],
+   "fit": "close"
+  },
+  "362": {
+   "l": [
+    "g4-area-of-rectangles",
+    "g4-perimeter-of-rectangles"
+   ],
+   "fit": "close"
+  },
+  "363": {
+   "l": [
+    "g4-area-of-rectangles",
+    "g4-perimeter-of-rectangles"
+   ],
+   "fit": "close"
+  },
+  "364": {
+   "l": [
+    "g4-points-lines-line-segments-and-rays"
+   ],
+   "fit": "close"
+  },
+  "365": {
+   "l": [
+    "g4-points-lines-line-segments-and-rays"
+   ],
+   "fit": "loose"
+  },
+  "366": {
+   "l": [
+    "g4-points-lines-line-segments-and-rays"
+   ],
+   "fit": "loose"
+  },
+  "367": {
+   "l": [
+    "g4-lengths-and-angles-in-shapes"
+   ],
+   "fit": "close"
+  },
+  "368": {
+   "l": [
+    "g4-classify-angles"
+   ],
+   "fit": "close"
+  },
+  "369": {
+   "l": [
+    "g4-classify-angles"
+   ],
+   "fit": "close"
+  },
+  "370": {
+   "l": [
+    "g4-understand-and-use-degrees"
+   ],
+   "fit": "close"
+  },
+  "371": {
+   "l": [
+    "g4-understand-and-use-degrees"
+   ],
+   "fit": "close"
+  },
+  "372": {
+   "l": [
+    "g4-understand-and-use-degrees"
+   ],
+   "fit": "close"
+  },
+  "373": {
+   "l": [
+    "g4-understand-and-use-degrees",
+    "g4-measure-angles-up-to-180"
+   ],
+   "fit": "close"
+  },
+  "374": {
+   "l": [
+    "g4-measure-angles-up-to-180"
+   ],
+   "fit": "close"
+  },
+  "375": {
+   "l": [
+    "g4-draw-lines-and-angles-accurately"
+   ],
+   "fit": "close"
+  },
+  "376": {
+   "l": [
+    "g4-estimate-angles"
+   ],
+   "fit": "close"
+  },
+  "377": {
+   "l": [
+    "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle"
+   ],
+   "fit": "close"
+  },
+  "378": {
+   "l": [
+    "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+    "g4-calculate-angles-on-a-straight-line"
+   ],
+   "fit": "close"
+  },
+  "379": {
+   "l": [
+    "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+    "g4-calculate-angles-on-a-straight-line"
+   ],
+   "fit": "close"
+  },
+  "380": {
+   "l": [
+    "g4-lengths-and-angles-in-shapes",
+    "g4-classify-angles"
+   ],
+   "fit": "close"
+  },
+  "381": {
+   "l": [
+    "g4-lengths-and-angles-in-shapes"
+   ],
+   "fit": "close"
+  },
+  "382": {
+   "l": [
+    "g4-lengths-and-angles-in-shapes"
+   ],
+   "fit": "close"
+  },
+  "383": {
+   "l": [
+    "g4-lengths-and-angles-in-shapes"
+   ],
+   "fit": "close"
+  },
+  "384": {
+   "l": [
+    "g4-lengths-and-angles-in-shapes"
+   ],
+   "fit": "close"
+  },
+  "385": {
+   "l": [
+    "g4-lengths-and-angles-in-shapes"
+   ],
+   "fit": "close"
+  },
+  "386": {
+   "l": [
+    "g4-lengths-and-angles-in-shapes"
+   ],
+   "fit": "close"
+  },
+  "387": {
+   "l": [
+    "g4-lengths-and-angles-in-shapes"
+   ],
+   "fit": "close"
+  },
+  "388": {
+   "l": [
+    "g4-lengths-and-angles-in-shapes"
+   ],
+   "fit": "close"
+  },
+  "389": {
+   "l": [
+    "g4-lengths-and-angles-in-shapes"
+   ],
+   "fit": "close"
+  },
+  "390": {
+   "l": [
+    "g4-lengths-and-angles-in-shapes"
+   ],
+   "fit": "close"
+  },
+  "391": {
+   "l": [
+    "g4-lengths-and-angles-in-shapes"
+   ],
+   "fit": "close"
+  },
+  "392": {
+   "l": [
+    "g4-draw-lines-and-angles-accurately",
+    "g4-lengths-and-angles-in-shapes"
+   ],
+   "fit": "close"
+  },
+  "393": {
+   "l": [
+    "g4-lines-of-symmetry"
+   ],
+   "fit": "close"
+  },
+  "394": {
+   "l": [
+    "g4-lines-of-symmetry"
+   ],
+   "fit": "close"
+  },
+  "395": {
+   "l": [
+    "g4-lines-of-symmetry"
+   ],
+   "fit": "close"
+  },
+  "396": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "loose"
+  },
+  "397": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "loose"
+  },
+  "398": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "loose"
+  },
+  "399": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "loose"
+  },
+  "400": {
+   "l": [
+    "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
+   ],
+   "fit": "loose"
+  }
+ },
+ "top": {
+  "g4-add-and-subtract-decimals-across-1": [
+   304,
+   297
+  ],
+  "g4-add-and-subtract-fractions-with-the-same-denominator": [
+   233,
+   234,
+   230,
+   237
+  ],
+  "g4-add-decimals-with-different-numbers-of-decimal-places": [
+   300,
+   301,
+   294
+  ],
+  "g4-add-decimals-with-the-same-number-of-decimal-places": [
+   293,
+   168,
+   294
+  ],
+  "g4-add-fractions-with-total-greater-than-1": [
+   231,
+   236
+  ],
+  "g4-add-fractions-within-1": [
+   231,
+   225,
+   226,
+   224
+  ],
+  "g4-add-tenths-and-hundredths-rename-tenths-as-hundredths": [
+   246,
+   247,
+   198
+  ],
+  "g4-add-to-a-mixed-number": [
+   240
+  ],
+  "g4-add-two-mixed-numbers": [
+   239,
+   240,
+   242,
+   243
+  ],
+  "g4-add-whole-numbers-with-more-than-four-digits": [
+   24,
+   25,
+   27,
+   28
+  ],
+  "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle": [
+   377,
+   378,
+   379
+  ],
+  "g4-area-of-compound-shapes": [
+   354,
+   355,
+   360
+  ],
+  "g4-area-of-rectangles": [
+   351,
+   352,
+   353,
+   350
+  ],
+  "g4-calculate-a-fraction-of-a-quantity": [
+   272,
+   271
+  ],
+  "g4-calculate-angles-on-a-straight-line": [
+   378,
+   379
+  ],
+  "g4-calculate-with-timetables": [
+   317,
+   321
+  ],
+  "g4-classify-angles": [
+   368,
+   369,
+   380
+  ],
+  "g4-common-multiples": [
+   43
+  ],
+  "g4-compare-and-order-fractions-greater-than-1": [
+   219
+  ],
+  "g4-compare-and-order-numbers-to-1000000": [
+   14,
+   16,
+   12,
+   15
+  ],
+  "g4-compare-and-order-numbers-to-100000": [
+   12,
+   15
+  ],
+  "g4-compare-calculations": [
+   69,
+   77,
+   113,
+   129
+  ],
+  "g4-compare-fractions-less-than-1": [
+   212,
+   207,
+   210,
+   205
+  ],
+  "g4-complements-to-1": [
+   299,
+   302
+  ],
+  "g4-convert-improper-fractions-to-mixed-numbers": [
+   203,
+   204
+  ],
+  "g4-convert-mixed-numbers-to-improper-fractions": [
+   200,
+   201,
+   202,
+   204
+  ],
+  "g4-convert-units-of-length": [
+   336,
+   341,
+   339
+  ],
+  "g4-convert-units-of-time": [
+   314,
+   315,
+   316,
+   323
+  ],
+  "g4-customary-capacity-cups-pints-quarts-and-gallons": [
+   329,
+   325,
+   330,
+   331
+  ],
+  "g4-customary-length-and-weight-inches-feet-yards-ounces-and-pounds": [
+   327,
+   328,
+   330,
+   333
+  ],
+  "g4-decimal-sequences": [
+   305
+  ],
+  "g4-decimals-up-to-2-decimal-places": [
+   282,
+   274,
+   281,
+   285
+  ],
+  "g4-decompose-a-fraction-into-a-sum-of-fractions-equations-and-drawings": [
+   220,
+   221,
+   222,
+   223
+  ],
+  "g4-divide-a-4-digit-number-by-a-1-digit-number": [
+   128,
+   135
+  ],
+  "g4-divide-with-an-area-model": [
+   120,
+   125,
+   126,
+   119
+  ],
+  "g4-divide-with-remainders": [
+   127,
+   132
+  ],
+  "g4-draw-line-graphs": [
+   142
+  ],
+  "g4-draw-lines-and-angles-accurately": [
+   375,
+   392
+  ],
+  "g4-efficient-division": [
+   64
+  ],
+  "g4-efficient-strategies-for-adding-and-subtracting-decimals": [
+   298,
+   303,
+   297
+  ],
+  "g4-equivalent-fractions-and-decimals": [
+   275,
+   279,
+   280,
+   289
+  ],
+  "g4-equivalent-fractions-and-decimals-hundredths": [
+   273,
+   278
+  ],
+  "g4-equivalent-fractions-and-decimals-tenths": [
+   273,
+   278
+  ],
+  "g4-estimate-angles": [
+   376
+  ],
+  "g4-extend-growing-shape-patterns": [
+   187
+  ],
+  "g4-factors": [
+   38,
+   39,
+   40,
+   37
+  ],
+  "g4-find-emergent-features-e-g-units-digit-cycle": [
+   176,
+   177
+  ],
+  "g4-find-fractions-equivalent-to-a-non-unit-fraction": [
+   199,
+   194,
+   196,
+   198
+  ],
+  "g4-find-fractions-equivalent-to-a-unit-fraction": [
+   197,
+   194,
+   196
+  ],
+  "g4-find-missing-numbers": [
+   79,
+   78
+  ],
+  "g4-follow-a-given-rule-to-extend-a-number-pattern": [
+   175,
+   179,
+   184,
+   180
+  ],
+  "g4-fraction-of-an-amount": [
+   270
+  ],
+  "g4-inverse-operations-addition-and-subtraction": [
+   80
+  ],
+  "g4-kilograms-and-kilometres": [
+   337,
+   335,
+   339,
+   340
+  ],
+  "g4-lengths-and-angles-in-shapes": [
+   389,
+   382,
+   367,
+   384
+  ],
+  "g4-line-plots-with-fractions": [
+   138,
+   139,
+   140,
+   141
+  ],
+  "g4-lines-of-symmetry": [
+   393,
+   394,
+   395
+  ],
+  "g4-measure-angles-up-to-180": [
+   374,
+   373
+  ],
+  "g4-measurement-word-problems-distance-time-mass-money-and-capacity": [
+   343,
+   345,
+   171,
+   318
+  ],
+  "g4-mental-strategies": [
+   26,
+   66
+  ],
+  "g4-millimetres-and-millilitres": [
+   338,
+   335
+  ],
+  "g4-multi-step-addition-and-subtraction-problems": [
+   154,
+   153,
+   155
+  ],
+  "g4-multi-step-word-problems-divide-and-interpret-the-remainder": [
+   134,
+   161,
+   132
+  ],
+  "g4-multiples": [
+   41,
+   42
+  ],
+  "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier": [
+   136,
+   71,
+   53
+  ],
+  "g4-multiplicative-comparison-times-as-many": [
+   52,
+   54,
+   53,
+   71
+  ],
+  "g4-multiply-a-2-digit-number-by-a-2-digit-number": [
+   110,
+   109,
+   111
+  ],
+  "g4-multiply-a-2-digit-number-by-a-2-digit-number-area-model": [
+   106,
+   107,
+   108
+  ],
+  "g4-multiply-a-mixed-number-by-an-integer": [
+   266,
+   267,
+   268,
+   269
+  ],
+  "g4-multiply-a-non-unit-fraction-by-an-integer": [
+   264,
+   259,
+   265,
+   261
+  ],
+  "g4-multiply-a-unit-fraction-by-an-integer": [
+   257,
+   253,
+   258,
+   254
+  ],
+  "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30": [
+   83,
+   102,
+   116,
+   82
+  ],
+  "g4-multiply-by-10-100-and-1000": [
+   101,
+   4
+  ],
+  "g4-multiply-up-to-a-4-digit-number-by-a-1-digit-number": [
+   90,
+   97,
+   88,
+   96
+  ],
+  "g4-numbers-to-1000000": [
+   1,
+   2,
+   9,
+   11
+  ],
+  "g4-numbers-to-10000": [
+   0
+  ],
+  "g4-numbers-to-100000": [
+   1,
+   2,
+   0
+  ],
+  "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places": [
+   291,
+   289,
+   288
+  ],
+  "g4-order-and-compare-decimals-same-number-of-decimal-places": [
+   286,
+   287,
+   290,
+   288
+  ],
+  "g4-order-fractions-less-than-1": [
+   216,
+   217,
+   218
+  ],
+  "g4-partition-numbers-to-1000000": [
+   5,
+   10
+  ],
+  "g4-perimeter-of-polygons": [
+   346,
+   347
+  ],
+  "g4-perimeter-of-rectangles": [
+   348,
+   349,
+   356
+  ],
+  "g4-perimeter-of-rectilinear-shapes": [
+   360
+  ],
+  "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value": [
+   3,
+   10
+  ],
+  "g4-points-lines-line-segments-and-rays": [
+   364
+  ],
+  "g4-prime-numbers": [
+   44,
+   45
+  ],
+  "g4-read-and-interpret-line-graphs": [
+   143
+  ],
+  "g4-read-and-interpret-tables": [
+   137,
+   148,
+   150
+  ],
+  "g4-read-and-interpret-timetables": [
+   320,
+   321
+  ],
+  "g4-read-and-write-numbers-to-1000000": [
+   6,
+   7
+  ],
+  "g4-recognise-equivalent-fractions": [
+   195,
+   191,
+   192,
+   193
+  ],
+  "g4-round-to-check-answers": [
+   22,
+   30,
+   84,
+   117
+  ],
+  "g4-round-to-the-nearest-10-100-or-1000": [
+   20
+  ],
+  "g4-round-within-1000000": [
+   17,
+   19
+  ],
+  "g4-round-within-100000": [
+   19,
+   17,
+   21
+  ],
+  "g4-short-division": [
+   122,
+   123,
+   124,
+   128
+  ],
+  "g4-solve-problems-with-multiplication": [
+   91,
+   98,
+   111,
+   158
+  ],
+  "g4-solve-problems-with-multiplication-and-division": [
+   160,
+   72,
+   135,
+   159
+  ],
+  "g4-subtract-decimals-with-different-numbers-of-decimal-places": [
+   296
+  ],
+  "g4-subtract-decimals-with-the-same-number-of-decimal-places": [
+   295,
+   296,
+   168
+  ],
+  "g4-subtract-fractions": [
+   232,
+   228,
+   229,
+   227
+  ],
+  "g4-subtract-from-a-mixed-number": [
+   239
+  ],
+  "g4-subtract-from-a-mixed-number-breaking-the-whole": [
+   241
+  ],
+  "g4-subtract-two-mixed-numbers": [
+   241,
+   242,
+   243,
+   244
+  ],
+  "g4-subtract-whole-numbers-with-more-than-four-digits": [
+   32,
+   33,
+   34,
+   35
+  ],
+  "g4-understand-and-use-degrees": [
+   370,
+   371,
+   372,
+   373
+  ],
+  "g4-use-fractions-as-operators": [
+   271
+  ],
+  "g4-use-known-facts-to-add-and-subtract-decimals-within-1": [
+   292,
+   302
+  ]
+ }
+}

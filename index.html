@@ -1033,7 +1033,8 @@ function MaMoreRes({ gid, st, chain, sl, onClose }) {
   // even columns (Tim 16 Dec): MW4K sits in the right column under the support lessons; while the right column is the
   // taller one, its last sheet list moves to the bottom of the left column (as long as that makes the two more even)
   const tail = [grp("MORE PRACTICE", "#2E7D32", [h(TwinklChip, { key: "tw", title: st.n })], "tw", 1),
-    ixl.length ? grp("IXL", "#1B7A3D", [h(IxlPills, { key: "ixl", gid, title: st.n, max: 6, small: 1 })], "ixl", 1) : null,
+    sl ? h("div", { key: "ixl", className: "mr-g", "data-mr-tail": 1, "data-ixl-for": sl, "data-ixl-grade": gid, hidden: true, ref: el => el && window.AwsajStd && window.AwsajStd.fill(el.parentNode) })
+      : ixl.length ? grp("IXL", "#1B7A3D", [h(IxlPills, { key: "ixl", gid, title: st.n, max: 6, small: 1 })], "ixl", 1) : null,
     // the standards (Tim 16 Dec, Q1 and Q2): CCSS and EE chips from home/std_index.json; each opens the list of its lessons (home/stdpop.js)
     sl ? h("div", { key: "std", className: "mr-g", "data-mr-tail": 1, "data-std-group": 1 }, h("div", { className: "mr-l", style: { color: "#4F473F" } }, "STANDARDS"),
       h("div", { className: "mr-cs", "data-std-chips": sl, "data-std-grade": gid, ref: el => el && window.AwsajStd && window.AwsajStd.fill(el.parentNode) })) : null,

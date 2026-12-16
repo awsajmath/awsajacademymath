@@ -233,8 +233,10 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   // IXL (Tim 16 Dec, Q5): small pills with the whole skill name (from the link's tip), never cut off
   const ixlName = l => { const m = /^IXL practice: (.*?) - school subscription/.exec(l.tip || ''); return m ? m[1] : String(l.t).replace(/^◆\s*/, ''); };
   function mrHtml(c, slug, grade) {
-    const secs0 = (c && c.secs) || [], secs = secs0.some(s => s.chips) || !window.AwsajStd ? secs0 : secs0.concat([{ h: 'STANDARDS · CC + EE', chips: [] }]), grp = (s, tail) => { const tone = TONE[s.h] || '#4F473F', ixl = /IXL/.test(s.h);
+    const secs0 = (c && c.secs) || [], secs1 = secs0.some(s => /IXL/.test(s.h)) || !window.AwsajStd ? secs0 : secs0.concat([{ h: 'PRACTICE · IXL', links: [] }]), secs = secs1.some(s => s.chips) || !window.AwsajStd ? secs1 : secs1.concat([{ h: 'STANDARDS · CC + EE', chips: [] }]), grp = (s, tail) => { const tone = TONE[s.h] || '#4F473F', ixl = /IXL/.test(s.h);
       // the standards: CCSS and EE chips from home/std_index.json, each opens the list of its lessons (home/stdpop.js, Q1, Q2)
+      // IXL (Q5): this skill and prerequisite skills from home/ixl_links.json (home/stdpop.js)
+      if (ixl && window.AwsajStd) return `<div class="mr-g" style="--tone:${tone}"${tail ? ' data-mr-tail' : ''} data-clip-sec="${esc(s.h)}" data-ixl-for="${esc(slug)}" data-ixl-grade="${esc(grade || '')}" hidden></div>`;
       if (s.chips && window.AwsajStd) return `<div class="mr-g" style="--tone:${tone}"${tail ? ' data-mr-tail' : ''} data-clip-sec="${esc(s.h)}" data-std-group><div class="mr-l" style="color:${tone}">STANDARDS</div><div class="mr-cs" data-std-chips="${esc(slug)}" data-std-grade="${esc(grade || '')}">${window.AwsajStd.chips(slug, grade)}</div></div>`;
       const body = s.links ? s.links.map(l => ixl && !/ixl\.com\/search/.test(l.u) ? `<a class="mr-c ixl" href="${esc(l.u)}" target="_blank" rel="noopener noreferrer" title="${esc(iaTip(l.tip || ''))}">◆ ${esc(ixlName(l))}</a>`
         : `<a class="mr-c${/^★/.test(l.t) || /TWINKL/.test(l.t) ? ' star' : ''}" href="${esc(l.u)}" target="_blank" rel="noopener noreferrer" title="${esc(iaTip(l.tip || ''))}">${esc(ia(l.t))}</a>`).join('')
