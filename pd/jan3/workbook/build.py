@@ -98,14 +98,14 @@ page(head('Today', 'Two sessions, nine parts', 'Session 1 is the big picture, wi
 <li><span class="m" style="background:var(--ink);border-radius:5px">G</span><span><b>Guess first or True or false</b> opens each part. Vote, then we check on the site.</span></li>
 <li>{m(1)}<span><b>Find it race</b> tasks have a blue number and lines to write on. Do them with your partner. They match the races on the screen.</span></li>
 </ul>
-{tip('The answers are on page 20. Try first, then check.')}
+{tip('The answers are on page 22. Try first, then check.')}
 </div>
 <div><div class="lab">Work with your partner</div>
 <p>Sit with your own instructional assistant (IA) at your grade table. One laptop for the two of you is fine.</p>
-<p>The guide sheets (pages 14 to 19) are for later. Keep them by your desk.</p>
+<p>The guide sheets (pages 14 to 21) are for later. Keep them by your desk.</p>
 <p>The last page is your exit ticket. Tear it off and hand it in at the door.</p>
 <div class="lab">In your pack</div>
-<p>This workbook · your grade's first lesson for this week (student sheet and teacher wording) · the Measurement strand assessment, Form A.</p>
+<p>This workbook · one shared lesson, Grade 3 Week 15: Understand the denominators of unit fractions (student sheet and teacher wording; the header says Grade 2 because Grades 2 and 3 share it) · the Measurement strand assessment, Form A.</p>
 </div></div>''', 'agenda')
 
 # ------------------------------------------------------------------------------------------------ part 1
@@ -223,11 +223,11 @@ page(head('Part 4 · Lesson structure', 'Five parts, <i>every lesson</i>',
 
 # ------------------------------------------------------------------------------------------------ part 5
 page(head('Part 5 · How to teach a lesson', 'Watch, <i>spot it</i>, try it',
-          'Tim teaches one I Do and one We Do (Grade 2). You are the students. Then one pair at each table teaches the next We Do.') +
+          'Tim teaches one I Do and one We Do from the lesson you hold (Grade 3, unit fractions). You are the students. Then one pair at each table teaches the next We Do.') +
      guess('In the Guide, who says the SAY line?', [('A', 'the teacher'), ('B', 'the students'), ('C', 'the instructional assistant')]) +
      '<div style="display:grid;grid-template-columns:86mm 1fr;gap:14px">' +
-     '<div>' + shot('wb-tw.png', (1, 9, 51, 66), [(1, 4.4, 21.0), (2, 4.4, 39.0), (3, 4.4, 46.5), (4, 4.4, 53.5), (5, 4.4, 59.5)]) +
-     '<p class="cap">Your teacher wording (Print, For the teacher). Grade 2, I Do 1.</p></div><div><div class="lab" style="margin-top:0">On the page</div>' +
+     '<div>' + shot('wb-tw.png', (1, 9, 51, 72), [(1, 4.4, 22.0), (2, 4.4, 41.8), (3, 4.4, 55.0), (4, 4.4, 61.0), (5, 4.4, 68.8)]) +
+     '<p class="cap">Your teacher wording (Print, For the teacher). I Do 1 of the lesson you hold.</p></div><div><div class="lab" style="margin-top:0">On the page</div>' +
      onscreen([(1, 'Point', 'The one idea of this problem.'),
                (2, 'Say', 'Your words. Then what students say back.'),
                (3, 'Watch for', 'The common mistake, and what to say.'),
@@ -241,7 +241,7 @@ page(head('Part 5 · How to teach a lesson', 'Watch, <i>spot it</i>, try it',
      '<span>' + m('L') + '</span><span><b>Look for</b> the answer and the mistake</span><i></i><i></i></div>' +
      tip('On the screen the Guide shows the same words: Say, Ask, Look for. You do not need the paper while you teach.') +
      why('Short, same-every-time teacher talk keeps the math clear for English learners.') + TRIED + '</div></div>' +
-     find(5, 'Find it race. On your printed teacher wording: find the first ASK line in the We Do. Read it to your partner. Write it here.', 'RACE · 2 MIN', nl=2) +
+     find(5, 'Find it race. On your printed teacher wording: find the first SAY line in the We Do. Read it to your partner. Write it here.', 'RACE · 2 MIN', nl=2) +
      '<div class="find" style="border-style:dashed"><div class="fh"><span class="m" style="background:var(--ink)">T</span><div class="ft"><b>Try it.</b> One pair at each table teaches the next We Do. One partner says, one partner asks. The table is the class.</div><div class="tag">PAIRS · 4 MIN</div></div></div>' +
      notes(3), 'p5')
 
@@ -266,7 +266,7 @@ def tool(n, name, what, tryit, img):
     return (f'<div class="tool"><div>{img}</div><div><h3>{m(n)}{name}</h3><p>{what}</p>'
             f'<p class="try">Try it: {tryit}</p><div class="wl"></div><div class="tried" style="margin-top:5px"><i></i>Done</div></div></div>')
 page(head('Part 7 · Tools', 'Six tools, <i>one try each</i>',
-          'Tim shows a tool on the board. You try it in your own lesson. About 2 minutes each.') +
+          'Tim shows a tool on the board. You try it in your own lesson. About 2 minutes each. There are many more features than we can show today: as you teach, experiment and try a new one each week.') +
      guess('With 3 groups, how long is each Stations timer round?', [('A', '10 minutes'), ('B', '15 minutes'), ('C', '20 minutes')]) +
      tool(1, 'Best tools', 'The 3 tools picked for this problem, at the top of the Guide. One tap opens the tool, already set up.',
           'open Best tool 1 on a We Do problem. What opened?',
@@ -394,7 +394,7 @@ gpage('guide-player', 'The player', 'The screen you teach from. Every button, by
       '<div class="gsec"><h3>' + m(4) + 'Guide and Support</h3><p><b>Guide:</b> Best tools, Materials, Teach it (This problem, Point, Say, Ask, Steps, Look for, Watch for, Class echo). <b>Support:</b> Concrete/visual, ELL access, Tier 2-3 access, No writing access. <b>Aa</b> text size. Fold the panel with the arrow.</p></div>'
       '<div class="gsec"><h3>' + m(5) + 'Bottom bar</h3><p>Back (←) · Next (→) · Clear · Show answer (A) · <b>More</b>: highlighter, colors, Magic answer, Extra Practice, No writing access, Tools, Stations timer, Class echo always on, Print, Settings, Feedback. Pin any button to the toolbar.</p></div>'
       '<div class="gsec"><h3>' + m(6) + 'Lesson map</h3><p>Every lesson in the unit, and the units around it. The big ring is this lesson. Diamonds are assessments.</p></div></div></div>' +
-      tip('Feedback: key K, or the speech bubble at the corner of any problem.'))
+      tip('There is more than this sheet shows. Experiment as you teach. Feedback: key K, or the speech bubble at the corner of any problem.'))
 
 gpage('guide-tools', 'Tools', 'The six tools from today, and the rest. All tools are set up for the problem on screen.',
       '<table><tr><th></th><th>Tool</th><th>Where</th><th>What it does</th></tr>' +
@@ -440,6 +440,40 @@ gpage('guide-groups', 'Groups + Progress', 'Set up your class once. Groups follo
       '<li>This week: <b>Teach</b> and <b>Mark taught</b> for each lesson.</li><li>Lessons to the end of the domain, and the calendar.</li>'
       '<li>Assessment days that do not move. A strand ends when that topic ends in the calendar.</li></ul></div></div>')
 
+gpage('guide-teach', 'How to teach', 'Each part of the lesson: what the teacher does, what the IA does, and what to use in the Guide.',
+      '<table><tr><th>Part</th><th>Teacher</th><th>Instructional assistant</th><th>In the Guide</th></tr>'
+      '<tr><td><b style="color:#D9731A">Warm-up</b></td><td>Students start at once. Then the Check: what do I already know?</td><td>Sits with students who need a start. Notes who gets the Check wrong.</td><td>Show answer (A) after they try.</td></tr>'
+      '<tr><td><b style="color:#1F5FA8">I Do</b></td><td>You show and think aloud. Use the SAY words. Students watch.</td><td>Sits by students who need it. Builds the same model with Concrete tools.</td><td>Point · Say · Teacher words · Best tools</td></tr>'
+      '<tr><td><b style="color:#2E7D32">We Do</b></td><td>Together. Ask the ASK line. Partners help each other.</td><td>Checks partners. Listens for the Watch for mistake.</td><td>Ask · Look for · Watch for · Class echo</td></tr>'
+      '<tr><td><b style="color:#C0392B">You Do</b></td><td>Students work alone: ★ start, ★★ next, ★★★ challenge. Walk around.</td><td>Walks the other side, or runs a group with the Stations timer.</td><td>Support tab: ELL, Tier 2-3, Concrete/visual, No writing access</td></tr>'
+      '<tr><td><b style="color:#4A4F5A">Exit</b></td><td>Every student, every day. Never cut it.</td><td>Collects the exit tickets. Sorts: got it, nearly, not yet.</td><td>Use the sort to plan tomorrow.</td></tr></table>'
+      '<div class="cols"><div class="gsec"><h3>' + m(1) + 'Teacher talk</h3><ul>'
+      '<li><b>Say:</b> your words. Short and the same every time.</li><li><b>Ask:</b> one question. Wait. Then a partner answers.</li>'
+      '<li><b>Class echo:</b> you say a short line, the class says it back.</li><li><b>Look for / Watch for:</b> the right answer, and the common mistake with what to say.</li></ul></div>'
+      '<div class="gsec"><h3>' + m(2) + 'Watch, spot it, try it</h3><ul>'
+      '<li>Before a new lesson, read the teacher wording once (Print, For the teacher).</li>'
+      '<li>Teach from the screen: the Guide shows the same words.</li>'
+      '<li>Plan with your IA: who sits where, who runs which group.</li>'
+      '<li>Short on time? Cut You Do problems, never the Exit.</li></ul></div></div>' +
+      tip('ELL and SPED: fewer words, the same words, and a picture or a tool for every idea.'))
+
+gpage('guide-start', 'Getting started + feedback', 'Get to the site, set up once, teach today. Tell us what to fix.',
+      '<div class="cols" style="margin-top:0"><div class="gsec"><h3>' + m(1) + 'Get to the site</h3><ol>'
+      '<li>Sign in to your school Google account.</li><li>Open Ma3loomat: <b>sites.google.com/edi.qfschools.qa/ma3loomat/elementary</b></li>'
+      '<li>Top menu: <b>Elementary</b>, then <b>Elementary Math</b>.</li></ol></div>'
+      '<div class="gsec"><h3>' + m(2) + 'Set up once</h3><ol>'
+      '<li>Type your name. Tap the grades you teach. No password.</li><li>Your set-up stays on this computer. No student data on the site.</li>'
+      '<li>Use the same computer each day.</li></ol></div></div>'
+      '<div class="cols"><div class="gsec"><h3>' + m(3) + 'Teach today</h3><ol>'
+      '<li><b>Today</b> shows this week\'s lessons.</li><li>Tap <b>Teach</b> to open the lesson in the player.</li>'
+      '<li><b>Print today\'s pack</b>: warm-up, sheet, exit ticket and homework in one PDF.</li><li><b>F</b> or the full screen button for the board.</li></ol></div>'
+      '<div class="gsec"><h3>' + m(4) + 'Feedback</h3><ul>'
+      '<li><b>On a problem:</b> the speech bubble at its corner.</li><li><b>In a lesson:</b> More, then Feedback (key K).</li>'
+      '<li><b>On any other page:</b> Feedback, bottom right.</li><li>Your name is optional. Be specific: what should change?</li></ul></div></div>'
+      '<div class="gsec"><h3>' + m(5) + 'This is a pilot</h3><p>Expect errors and problems. Every note helps: the curriculum grows with your feedback. '
+      'The player has many more features than we showed today, so experiment as you teach: try one new button each week.</p></div>' +
+      tip('Keep this sheet by your computer for the first weeks.'))
+
 # ------------------------------------------------------------------------------------------------ answers
 FA = [('PK4', 'No PK4 lesson on the Week 15 calendar. Use the K lesson today: Sort objects.'),
       ('K', 'Place Value within 10: Sort objects (a review lesson)'), ('Grade 1', 'Length and Height: Measure length using objects'),
@@ -470,7 +504,7 @@ page(head('Answers', 'Answers', 'Try first, then check. Ask Tim about anything t
      '<tr><td><b>2</b></td><td>61 critical lessons (128 in the full chain). The critical lessons are the shortest way up the strand.</td></tr>'
      '<tr><td><b>3</b></td><td>Question 10. PK4 1-3, K 4-6, Grade 1 7-9, Grade 2 10-12, Grade 3 13-15, Grade 4 16-18, Grade 5 19-21.</td></tr>'
      '<tr><td><b>4</b></td><td>The first problem after the green We Do bar ("Work with your partner"). The Check is on page 1 after the Warm-up. The Exit ticket is on the last page (page 5).</td></tr>'
-     '<tr><td><b>5</b></td><td>Grade 2, We Do 1: "How long is the crayon?" Every lesson has its ASK lines in the same place.</td></tr>'
+     '<tr><td><b>5</b></td><td>We Do 2: "2 parts: halves. 3 parts: thirds. 4 parts: fourths." Every lesson puts SAY in the same place.</td></tr>'
      '<tr><td><b>6</b></td><td>PK4 25 minutes, K 30, Grades 1-2 40, Grades 3-5 45. The timer also shows the part you are on.</td></tr>'
      '<tr><td><b>+</b></td><td>More: highlighter, Magic answer, Extra Practice, No writing access, Tools, Stations timer, Class echo always on, "I can" line, Print, Feedback.</td></tr>'
      '<tr><td><b>7</b></td><td>Under Today\'s lessons: the black Teach button.</td></tr>'
