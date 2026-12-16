@@ -386,3 +386,9 @@
 .ll-suppop .ll-sprow{display:block;padding:0;border:0;background:none;margin:2px 0 6px}
 .ll-suppop .ll-sprow .ll-lb{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-start}
 .ll-suppop .ll-mrp{margin:8px 0 0}
+/* the Intervention pathway's More resources panel (Tim 16 Dec: pathway rows = grade level rows): the grade level chips */
+.ll-mrp .mr-cs .mr-c{display:inline-flex;align-items:center;gap:4px;font:600 11px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.06em;padding:6px 9px;border-radius:5px;border:1px solid var(--line);background:var(--paper);color:var(--ink-2);text-decoration:none;white-space:nowrap}
+.ll-mrp .mr-cs a.mr-c:hover{border-color:var(--tone);color:var(--tone)}
+.ll-mrp .mr-cs .mr-c.star{background:var(--tone);border-color:var(--tone);color:#fff}
+.ll-mrp .mr-cs .mr-c.std{cursor:default}
+.pwl .ll-mrp{margin:-14px 0 0 18px}
