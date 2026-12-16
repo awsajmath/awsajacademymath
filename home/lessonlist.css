@@ -377,3 +377,11 @@
 .ll-mrp .mr-lad i{font-style:normal;flex:none;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font-weight:800;border:1px solid rgba(26,22,20,.18)}
 .ll-mrp .mr-lad u{text-decoration:none;margin-left:auto;background:#1A1614;color:#fff;border-radius:7px;padding:3px 9px;font-size:13px;font-weight:700;white-space:nowrap}
 .ll-lb .ll-b.ll-pdf{background:#2E7D32;border-color:#1B5E20;color:#fff}.ll-lb .ll-b.ll-pdf:hover{background:#1B5E20}
+/* a support lesson's row in a pop-up (Tim 16 Dec): the support chip opens the lesson's own row, not its slides */
+.ll-sup .ll-sc{cursor:pointer;font-family:inherit;padding:0}
+.ll-sup .ll-sc.on{outline:3px solid #1A1614;outline-offset:1px}
+.pwl-pop.ll-suppop{width:min(640px,calc(100vw - 16px));border-top-color:#6A4C93}
+.pwl-pop.ll-suppop.wide{width:min(1100px,calc(100vw - 16px));max-height:min(86vh,900px)}
+.ll-suppop .ll-sprow{display:block;padding:0;border:0;background:none;margin:2px 0 6px}
+.ll-suppop .ll-sprow .ll-lb{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-start}
+.ll-suppop .ll-mrp{margin:8px 0 0}
