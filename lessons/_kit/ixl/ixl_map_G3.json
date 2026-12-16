@@ -1,0 +1,2992 @@
+{
+ "grade": "G3",
+ "skills": {
+  "0": {
+   "l": [
+    "g3-thousands",
+    "g3-represent-numbers-to-10000"
+   ],
+   "fit": "close"
+  },
+  "1": {
+   "l": [
+    "g3-represent-numbers-to-10000",
+    "g3-represent-numbers-to-1000"
+   ],
+   "fit": "close"
+  },
+  "2": {
+   "l": [
+    "g3-represent-numbers-to-10000",
+    "g3-partition-numbers-to-10000"
+   ],
+   "fit": "close"
+  },
+  "3": {
+   "l": [
+    "g3-flexible-partitioning-of-numbers-to-10000",
+    "g3-thousands"
+   ],
+   "fit": "close"
+  },
+  "4": {
+   "l": [
+    "g3-partition-numbers-to-10000",
+    "g3-partition-numbers-to-1000"
+   ],
+   "fit": "close"
+  },
+  "5": {
+   "l": [
+    "g3-flexible-partitioning-of-numbers-to-10000"
+   ],
+   "fit": "close"
+  },
+  "6": {
+   "l": [
+    "g3-partition-numbers-to-10000"
+   ],
+   "fit": "close"
+  },
+  "7": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "loose"
+  },
+  "8": {
+   "l": [
+    "g3-represent-numbers-to-10000"
+   ],
+   "fit": "loose"
+  },
+  "9": {
+   "l": [
+    "g3-number-line-to-10000",
+    "g3-compare-numbers-to-10000"
+   ],
+   "fit": "close"
+  },
+  "10": {
+   "l": [
+    "g3-compare-numbers-to-10000"
+   ],
+   "fit": "close"
+  },
+  "11": {
+   "l": [
+    "g3-compare-numbers-to-10000",
+    "g3-order-numbers-to-10000"
+   ],
+   "fit": "close"
+  },
+  "12": {
+   "l": [
+    "g3-order-numbers-to-10000"
+   ],
+   "fit": "close"
+  },
+  "13": {
+   "l": [
+    "g3-order-numbers-to-10000"
+   ],
+   "fit": "close"
+  },
+  "14": {
+   "l": [
+    "g3-order-numbers-to-10000"
+   ],
+   "fit": "close"
+  },
+  "15": {
+   "l": [
+    "g3-round-to-the-nearest-10",
+    "g3-round-to-the-nearest-100"
+   ],
+   "fit": "close"
+  },
+  "16": {
+   "l": [
+    "g3-round-to-the-nearest-10",
+    "g3-round-to-the-nearest-100"
+   ],
+   "fit": "close"
+  },
+  "17": {
+   "l": [
+    "g3-round-to-the-nearest-10-100-or-1000"
+   ],
+   "fit": "close"
+  },
+  "18": {
+   "l": [
+    "g3-round-to-the-nearest-10-100-or-1000"
+   ],
+   "fit": "close"
+  },
+  "19": {
+   "l": [
+    "g3-estimate-answers"
+   ],
+   "fit": "close"
+  },
+  "20": {
+   "l": [
+    "g3-estimate-answers"
+   ],
+   "fit": "close"
+  },
+  "21": {
+   "l": [
+    "g3-estimate-answers"
+   ],
+   "fit": "close"
+  },
+  "22": {
+   "l": [
+    "g3-estimate-answers"
+   ],
+   "fit": "close"
+  },
+  "23": {
+   "l": [
+    "g3-estimate-answers"
+   ],
+   "fit": "close"
+  },
+  "24": {
+   "l": [
+    "g3-estimate-answers"
+   ],
+   "fit": "close"
+  },
+  "25": {
+   "l": [
+    "g3-estimate-answers"
+   ],
+   "fit": "close"
+  },
+  "26": {
+   "l": [
+    "g3-estimate-answers"
+   ],
+   "fit": "close"
+  },
+  "27": {
+   "l": [
+    "g3-estimate-answers"
+   ],
+   "fit": "close"
+  },
+  "28": {
+   "l": [
+    "g3-estimate-answers"
+   ],
+   "fit": "close"
+  },
+  "29": {
+   "l": [
+    "g3-add-and-subtract-1s-10s-100s-and-1000s"
+   ],
+   "fit": "close"
+  },
+  "30": {
+   "l": [
+    "g3-add-and-subtract-1s-10s-100s-and-1000s"
+   ],
+   "fit": "loose"
+  },
+  "31": {
+   "l": [
+    "g3-add-up-to-two-4-digit-numbers-no-exchange",
+    "g3-add-two-4-digit-numbers-one-exchange"
+   ],
+   "fit": "close"
+  },
+  "32": {
+   "l": [
+    "g3-add-up-to-two-4-digit-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "33": {
+   "l": [
+    "g3-add-two-4-digit-numbers-one-exchange",
+    "g3-add-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "fit": "close"
+  },
+  "34": {
+   "l": [
+    "g3-add-two-4-digit-numbers-one-exchange",
+    "g3-add-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "fit": "close"
+  },
+  "35": {
+   "l": [
+    "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "36": {
+   "l": [
+    "g3-checking-strategies"
+   ],
+   "fit": "close"
+  },
+  "37": {
+   "l": [
+    "g3-checking-strategies"
+   ],
+   "fit": "loose"
+  },
+  "38": {
+   "l": [
+    "g3-add-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "fit": "close"
+  },
+  "39": {
+   "l": [
+    "g3-add-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "fit": "loose"
+  },
+  "40": {
+   "l": [
+    "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+   ],
+   "fit": "loose"
+  },
+  "41": {
+   "l": [
+    "g3-add-and-subtract-1s-10s-100s-and-1000s",
+    "g3-efficient-subtraction"
+   ],
+   "fit": "close"
+  },
+  "42": {
+   "l": [
+    "g3-efficient-subtraction"
+   ],
+   "fit": "close"
+  },
+  "43": {
+   "l": [
+    "g3-subtract-two-4-digit-numbers-no-exchange",
+    "g3-subtract-two-4-digit-numbers-one-exchange"
+   ],
+   "fit": "close"
+  },
+  "44": {
+   "l": [
+    "g3-subtract-two-4-digit-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "45": {
+   "l": [
+    "g3-subtract-two-4-digit-numbers-one-exchange",
+    "g3-subtract-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "fit": "close"
+  },
+  "46": {
+   "l": [
+    "g3-subtract-two-4-digit-numbers-one-exchange",
+    "g3-subtract-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "fit": "close"
+  },
+  "47": {
+   "l": [
+    "g3-subtract-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "fit": "close"
+  },
+  "48": {
+   "l": [
+    "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "49": {
+   "l": [
+    "g3-checking-strategies"
+   ],
+   "fit": "close"
+  },
+  "50": {
+   "l": [
+    "g3-checking-strategies"
+   ],
+   "fit": "loose"
+  },
+  "51": {
+   "l": [
+    "g3-subtract-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "fit": "close"
+  },
+  "52": {
+   "l": [
+    "g3-add-and-subtract-1s-10s-100s-and-1000s"
+   ],
+   "fit": "close"
+  },
+  "53": {
+   "l": [
+    "g3-add-up-to-two-4-digit-numbers-no-exchange",
+    "g3-add-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "fit": "close"
+  },
+  "54": {
+   "l": [
+    "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+    "g3-add-up-to-two-4-digit-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "55": {
+   "l": [
+    "g3-checking-strategies"
+   ],
+   "fit": "close"
+  },
+  "56": {
+   "l": [
+    "g3-add-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "fit": "close"
+  },
+  "57": {
+   "l": [
+    "g3-add-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "fit": "loose"
+  },
+  "58": {
+   "l": [
+    "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+   ],
+   "fit": "loose"
+  },
+  "59": {
+   "l": [
+    "g3-add-up-to-two-4-digit-numbers-no-exchange"
+   ],
+   "fit": "loose"
+  },
+  "60": {
+   "l": [
+    "g3-add-and-subtract-1s-10s-100s-and-1000s"
+   ],
+   "fit": "close"
+  },
+  "61": {
+   "l": [
+    "g3-subtract-two-4-digit-numbers-no-exchange",
+    "g3-subtract-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "fit": "close"
+  },
+  "62": {
+   "l": [
+    "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+    "g3-subtract-two-4-digit-numbers-no-exchange"
+   ],
+   "fit": "close"
+  },
+  "63": {
+   "l": [
+    "g3-subtract-two-4-digit-numbers-no-exchange"
+   ],
+   "fit": "loose"
+  },
+  "64": {
+   "l": [
+    "g3-checking-strategies"
+   ],
+   "fit": "close"
+  },
+  "65": {
+   "l": [
+    "g3-add-and-subtract-1s-10s-100s-and-1000s"
+   ],
+   "fit": "close"
+  },
+  "66": {
+   "l": [
+    "g3-efficient-subtraction"
+   ],
+   "fit": "close"
+  },
+  "67": {
+   "l": [
+    "g3-add-two-4-digit-numbers-more-than-one-exchange",
+    "g3-subtract-two-4-digit-numbers-more-than-one-exchange"
+   ],
+   "fit": "close"
+  },
+  "68": {
+   "l": [
+    "g3-checking-strategies"
+   ],
+   "fit": "close"
+  },
+  "69": {
+   "l": [
+    "g3-interpret-charts"
+   ],
+   "fit": "close"
+  },
+  "70": {
+   "l": [
+    "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "71": {
+   "l": [
+    "g3-two-step-word-problems-with-the-four-operations"
+   ],
+   "fit": "loose"
+  },
+  "72": {
+   "l": [
+    "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+   ],
+   "fit": "loose"
+  },
+  "73": {
+   "l": [
+    "g3-checking-strategies"
+   ],
+   "fit": "loose"
+  },
+  "74": {
+   "l": [
+    "g3-checking-strategies"
+   ],
+   "fit": "loose"
+  },
+  "75": {
+   "l": [
+    "g3-checking-strategies"
+   ],
+   "fit": "loose"
+  },
+  "76": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "loose"
+  },
+  "77": {
+   "l": [
+    "g3-multiples-of-3"
+   ],
+   "fit": "close"
+  },
+  "78": {
+   "l": [
+    "g3-multiples-of-3",
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "close"
+  },
+  "79": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "loose"
+  },
+  "80": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "loose"
+  },
+  "81": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "loose"
+  },
+  "82": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "loose"
+  },
+  "83": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "loose"
+  },
+  "84": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "loose"
+  },
+  "85": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "loose"
+  },
+  "86": {
+   "l": [
+    "g3-multiply-by-1-and-0"
+   ],
+   "fit": "close"
+  },
+  "87": {
+   "l": [
+    "g3-properties-of-multiplication-commutative-identity-and-distributive"
+   ],
+   "fit": "loose"
+  },
+  "88": {
+   "l": [
+    "g3-properties-of-multiplication-commutative-identity-and-distributive"
+   ],
+   "fit": "loose"
+  },
+  "89": {
+   "l": [
+    "g3-properties-of-multiplication-commutative-identity-and-distributive"
+   ],
+   "fit": "loose"
+  },
+  "90": {
+   "l": [
+    "g3-multiples-of-3"
+   ],
+   "fit": "loose"
+  },
+  "91": {
+   "l": [
+    "g3-multiples-of-3"
+   ],
+   "fit": "loose"
+  },
+  "92": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "loose"
+  },
+  "93": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "loose"
+  },
+  "94": {
+   "l": [
+    "g3-multiply-by-1-and-0"
+   ],
+   "fit": "close"
+  },
+  "95": {
+   "l": [
+    "g3-multiply-by-1-and-0"
+   ],
+   "fit": "close"
+  },
+  "96": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "loose"
+  },
+  "97": {
+   "l": [
+    "g3-multiples-of-3"
+   ],
+   "fit": "close"
+  },
+  "98": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "loose"
+  },
+  "99": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "loose"
+  },
+  "100": {
+   "l": [
+    "g3-multiply-and-divide-by-6"
+   ],
+   "fit": "close"
+  },
+  "101": {
+   "l": [
+    "g3-multiply-and-divide-by-7"
+   ],
+   "fit": "close"
+  },
+  "102": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "loose"
+  },
+  "103": {
+   "l": [
+    "g3-multiply-and-divide-by-9"
+   ],
+   "fit": "close"
+  },
+  "104": {
+   "l": [
+    "g3-multiply-by-10"
+   ],
+   "fit": "close"
+  },
+  "105": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "close"
+  },
+  "106": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "close"
+  },
+  "107": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "close"
+  },
+  "108": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "close"
+  },
+  "109": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table",
+    "g3-the-3-6-and-9-times-tables"
+   ],
+   "fit": "close"
+  },
+  "110": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table",
+    "g3-the-3-6-and-9-times-tables"
+   ],
+   "fit": "close"
+  },
+  "111": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table",
+    "g3-the-3-6-and-9-times-tables"
+   ],
+   "fit": "close"
+  },
+  "112": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table",
+    "g3-the-3-6-and-9-times-tables"
+   ],
+   "fit": "close"
+  },
+  "113": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "close"
+  },
+  "114": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "close"
+  },
+  "115": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "close"
+  },
+  "116": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "close"
+  },
+  "117": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table",
+    "g3-factor-pairs"
+   ],
+   "fit": "close"
+  },
+  "118": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "close"
+  },
+  "119": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "close"
+  },
+  "120": {
+   "l": [
+    "g3-multiply-by-1-and-0"
+   ],
+   "fit": "close"
+  },
+  "121": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "loose"
+  },
+  "122": {
+   "l": [
+    "g3-the-3-6-and-9-times-tables"
+   ],
+   "fit": "close"
+  },
+  "123": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "loose"
+  },
+  "124": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "loose"
+  },
+  "125": {
+   "l": [
+    "g3-6-times-table-and-division-facts"
+   ],
+   "fit": "close"
+  },
+  "126": {
+   "l": [
+    "g3-7-times-table-and-division-facts"
+   ],
+   "fit": "close"
+  },
+  "127": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "loose"
+  },
+  "128": {
+   "l": [
+    "g3-9-times-table-and-division-facts"
+   ],
+   "fit": "close"
+  },
+  "129": {
+   "l": [
+    "g3-multiply-by-10"
+   ],
+   "fit": "close"
+  },
+  "130": {
+   "l": [
+    "g3-11-times-table-and-division-facts"
+   ],
+   "fit": "close"
+  },
+  "131": {
+   "l": [
+    "g3-12-times-table-and-division-facts"
+   ],
+   "fit": "close"
+  },
+  "132": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table",
+    "g3-12-times-table-and-division-facts"
+   ],
+   "fit": "close"
+  },
+  "133": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table",
+    "g3-12-times-table-and-division-facts"
+   ],
+   "fit": "close"
+  },
+  "134": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table",
+    "g3-12-times-table-and-division-facts"
+   ],
+   "fit": "close"
+  },
+  "135": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table",
+    "g3-factor-pairs"
+   ],
+   "fit": "close"
+  },
+  "136": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table",
+    "g3-12-times-table-and-division-facts"
+   ],
+   "fit": "close"
+  },
+  "137": {
+   "l": [
+    "g3-properties-of-multiplication-commutative-identity-and-distributive"
+   ],
+   "fit": "close"
+  },
+  "138": {
+   "l": [
+    "g3-properties-of-multiplication-commutative-identity-and-distributive"
+   ],
+   "fit": "close"
+  },
+  "139": {
+   "l": [
+    "g3-multiply-three-numbers",
+    "g3-properties-of-multiplication-commutative-identity-and-distributive"
+   ],
+   "fit": "close"
+  },
+  "140": {
+   "l": [
+    "g3-multiply-by-1-and-0"
+   ],
+   "fit": "close"
+  },
+  "141": {
+   "l": [
+    "g3-properties-of-multiplication-commutative-identity-and-distributive"
+   ],
+   "fit": "close"
+  },
+  "142": {
+   "l": [
+    "g3-properties-of-multiplication-commutative-identity-and-distributive",
+    "g3-distributive-and-additive-area"
+   ],
+   "fit": "close"
+  },
+  "143": {
+   "l": [
+    "g3-distributive-and-additive-area",
+    "g3-properties-of-multiplication-commutative-identity-and-distributive"
+   ],
+   "fit": "close"
+  },
+  "144": {
+   "l": [
+    "g3-properties-of-multiplication-commutative-identity-and-distributive"
+   ],
+   "fit": "close"
+  },
+  "145": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "close"
+  },
+  "146": {
+   "l": [
+    "g3-patterns-on-the-multiplication-table"
+   ],
+   "fit": "close"
+  },
+  "147": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "close"
+  },
+  "148": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "close"
+  },
+  "149": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "close"
+  },
+  "150": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "close"
+  },
+  "151": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "close"
+  },
+  "152": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "close"
+  },
+  "153": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "loose"
+  },
+  "154": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "155": {
+   "l": [
+    "g3-related-facts-multiplication-and-division",
+    "g3-multiply-by-10"
+   ],
+   "fit": "close"
+  },
+  "156": {
+   "l": [
+    "g3-informal-written-methods-for-multiplication",
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number"
+   ],
+   "fit": "close"
+  },
+  "157": {
+   "l": [
+    "g3-informal-written-methods-for-multiplication",
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number"
+   ],
+   "fit": "close"
+  },
+  "158": {
+   "l": [
+    "g3-informal-written-methods-for-multiplication",
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number"
+   ],
+   "fit": "close"
+  },
+  "159": {
+   "l": [
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number"
+   ],
+   "fit": "close"
+  },
+  "160": {
+   "l": [
+    "g3-multiply-a-2-digit-number-by-a-1-digit-number",
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "close"
+  },
+  "161": {
+   "l": [
+    "g3-multiply-three-numbers"
+   ],
+   "fit": "close"
+  },
+  "162": {
+   "l": [
+    "g3-multiply-three-numbers"
+   ],
+   "fit": "close"
+  },
+  "163": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "loose"
+  },
+  "164": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "loose"
+  },
+  "165": {
+   "l": [
+    "g3-divide-a-number-by-1-and-itself"
+   ],
+   "fit": "close"
+  },
+  "166": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "167": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "loose"
+  },
+  "168": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "loose"
+  },
+  "169": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "170": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "171": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "loose"
+  },
+  "172": {
+   "l": [
+    "g3-divide-a-number-by-1-and-itself"
+   ],
+   "fit": "close"
+  },
+  "173": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "loose"
+  },
+  "174": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "loose"
+  },
+  "175": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "loose"
+  },
+  "176": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "loose"
+  },
+  "177": {
+   "l": [
+    "g3-multiply-and-divide-by-6"
+   ],
+   "fit": "close"
+  },
+  "178": {
+   "l": [
+    "g3-multiply-and-divide-by-7"
+   ],
+   "fit": "close"
+  },
+  "179": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "loose"
+  },
+  "180": {
+   "l": [
+    "g3-multiply-and-divide-by-9"
+   ],
+   "fit": "close"
+  },
+  "181": {
+   "l": [
+    "g3-divide-by-10"
+   ],
+   "fit": "close"
+  },
+  "182": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "183": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "184": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "185": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "186": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "187": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "188": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "189": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "190": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "191": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "192": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "193": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "194": {
+   "l": [
+    "g3-divide-a-number-by-1-and-itself"
+   ],
+   "fit": "close"
+  },
+  "195": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "loose"
+  },
+  "196": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "loose"
+  },
+  "197": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "loose"
+  },
+  "198": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "loose"
+  },
+  "199": {
+   "l": [
+    "g3-6-times-table-and-division-facts"
+   ],
+   "fit": "close"
+  },
+  "200": {
+   "l": [
+    "g3-7-times-table-and-division-facts"
+   ],
+   "fit": "close"
+  },
+  "201": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "loose"
+  },
+  "202": {
+   "l": [
+    "g3-9-times-table-and-division-facts"
+   ],
+   "fit": "close"
+  },
+  "203": {
+   "l": [
+    "g3-divide-by-10"
+   ],
+   "fit": "close"
+  },
+  "204": {
+   "l": [
+    "g3-11-times-table-and-division-facts"
+   ],
+   "fit": "close"
+  },
+  "205": {
+   "l": [
+    "g3-12-times-table-and-division-facts"
+   ],
+   "fit": "close"
+  },
+  "206": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "207": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "208": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "209": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "210": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "211": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "close"
+  },
+  "212": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "close"
+  },
+  "213": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "close"
+  },
+  "214": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "close"
+  },
+  "215": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "close"
+  },
+  "216": {
+   "l": [
+    "g3-multiply-by-1-and-0",
+    "g3-divide-a-number-by-1-and-itself"
+   ],
+   "fit": "close"
+  },
+  "217": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "218": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "219": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "220": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "221": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "222": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "223": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "224": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "225": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "close"
+  },
+  "226": {
+   "l": [
+    "g3-find-the-rule-in-an-input-output-table"
+   ],
+   "fit": "close"
+  },
+  "227": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "loose"
+  },
+  "228": {
+   "l": [
+    "g3-checking-strategies",
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "loose"
+  },
+  "229": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "loose"
+  },
+  "230": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems",
+    "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "231": {
+   "l": [
+    "g3-two-step-word-problems-with-the-four-operations"
+   ],
+   "fit": "loose"
+  },
+  "232": {
+   "l": [
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "233": {
+   "l": [
+    "g3-two-step-word-problems-with-the-four-operations"
+   ],
+   "fit": "close"
+  },
+  "234": {
+   "l": [
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "235": {
+   "l": [
+    "g3-two-step-word-problems-with-the-four-operations"
+   ],
+   "fit": "close"
+  },
+  "236": {
+   "l": [
+    "g3-two-step-word-problems-with-the-four-operations",
+    "g3-estimate-answers"
+   ],
+   "fit": "close"
+  },
+  "237": {
+   "l": [
+    "g3-checking-strategies"
+   ],
+   "fit": "loose"
+  },
+  "238": {
+   "l": [
+    "g3-checking-strategies"
+   ],
+   "fit": "close"
+  },
+  "239": {
+   "l": [
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "240": {
+   "l": [
+    "g3-checking-strategies",
+    "g3-related-facts-multiplication-and-division"
+   ],
+   "fit": "close"
+  },
+  "241": {
+   "l": [
+    "g3-one-step-multiplication-and-division-word-problems"
+   ],
+   "fit": "close"
+  },
+  "242": {
+   "l": [
+    "g3-two-step-word-problems-with-the-four-operations"
+   ],
+   "fit": "close"
+  },
+  "243": {
+   "l": [
+    "g3-partition-shapes-into-equal-areas"
+   ],
+   "fit": "close"
+  },
+  "244": {
+   "l": [
+    "g3-partition-shapes-into-equal-areas"
+   ],
+   "fit": "close"
+  },
+  "245": {
+   "l": [
+    "g3-partition-shapes-into-equal-areas"
+   ],
+   "fit": "close"
+  },
+  "246": {
+   "l": [
+    "g3-partition-shapes-into-equal-areas"
+   ],
+   "fit": "close"
+  },
+  "247": {
+   "l": [
+    "g3-partition-shapes-into-equal-areas"
+   ],
+   "fit": "close"
+  },
+  "248": {
+   "l": [
+    "g3-understand-the-whole",
+    "g3-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "249": {
+   "l": [
+    "g3-understand-the-whole",
+    "g3-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "250": {
+   "l": [
+    "g3-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "251": {
+   "l": [
+    "g3-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "252": {
+   "l": [
+    "g3-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "253": {
+   "l": [
+    "g3-understand-the-whole"
+   ],
+   "fit": "close"
+  },
+  "254": {
+   "l": [
+    "g3-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "255": {
+   "l": [
+    "g3-count-beyond-1"
+   ],
+   "fit": "close"
+  },
+  "256": {
+   "l": [
+    "g3-understand-the-whole"
+   ],
+   "fit": "loose"
+  },
+  "257": {
+   "l": [
+    "g3-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "fit": "loose"
+  },
+  "258": {
+   "l": [
+    "g3-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "259": {
+   "l": [
+    "g3-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "260": {
+   "l": [
+    "g3-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "261": {
+   "l": [
+    "g3-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "262": {
+   "l": [
+    "g3-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "263": {
+   "l": [
+    "g3-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "264": {
+   "l": [
+    "g3-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "265": {
+   "l": [
+    "g3-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "266": {
+   "l": [
+    "g3-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "267": {
+   "l": [
+    "g3-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "268": {
+   "l": [
+    "g3-fractions-on-a-number-line",
+    "g3-compare-and-order-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "269": {
+   "l": [
+    "g3-understand-the-whole"
+   ],
+   "fit": "close"
+  },
+  "270": {
+   "l": [
+    "g3-understand-the-whole"
+   ],
+   "fit": "close"
+  },
+  "271": {
+   "l": [
+    "g3-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "272": {
+   "l": [
+    "g3-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "273": {
+   "l": [
+    "g3-understand-the-numerators-of-non-unit-fractions"
+   ],
+   "fit": "loose"
+  },
+  "274": {
+   "l": [
+    "g3-equivalent-fraction-families"
+   ],
+   "fit": "close"
+  },
+  "275": {
+   "l": [
+    "g3-equivalent-fraction-families"
+   ],
+   "fit": "close"
+  },
+  "276": {
+   "l": [
+    "g3-equivalent-fraction-families"
+   ],
+   "fit": "close"
+  },
+  "277": {
+   "l": [
+    "g3-equivalent-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "278": {
+   "l": [
+    "g3-equivalent-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "279": {
+   "l": [
+    "g3-equivalent-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "280": {
+   "l": [
+    "g3-equivalent-fraction-families"
+   ],
+   "fit": "close"
+  },
+  "281": {
+   "l": [
+    "g3-equivalent-fraction-families"
+   ],
+   "fit": "close"
+  },
+  "282": {
+   "l": [
+    "g3-equivalent-fraction-families"
+   ],
+   "fit": "loose"
+  },
+  "283": {
+   "l": [
+    "g3-equivalent-fractions-on-a-number-line",
+    "g3-understand-improper-fractions"
+   ],
+   "fit": "close"
+  },
+  "284": {
+   "l": [
+    "g3-understand-improper-fractions"
+   ],
+   "fit": "close"
+  },
+  "285": {
+   "l": [
+    "g3-understand-improper-fractions"
+   ],
+   "fit": "close"
+  },
+  "286": {
+   "l": [
+    "g3-understand-improper-fractions"
+   ],
+   "fit": "close"
+  },
+  "287": {
+   "l": [
+    "g3-compare-and-order-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "288": {
+   "l": [
+    "g3-compare-and-order-non-unit-fractions",
+    "g3-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "289": {
+   "l": [
+    "g3-compare-and-order-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "290": {
+   "l": [
+    "g3-compare-and-order-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "291": {
+   "l": [
+    "g3-compare-and-order-non-unit-fractions",
+    "g3-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "292": {
+   "l": [
+    "g3-compare-and-order-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "293": {
+   "l": [
+    "g3-compare-and-order-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "294": {
+   "l": [
+    "g3-compare-and-order-non-unit-fractions",
+    "g3-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "295": {
+   "l": [
+    "g3-compare-and-order-non-unit-fractions",
+    "g3-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "296": {
+   "l": [
+    "g3-compare-and-order-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "297": {
+   "l": [
+    "g3-compare-and-order-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "298": {
+   "l": [
+    "g3-compare-and-order-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "299": {
+   "l": [
+    "g3-compare-and-order-non-unit-fractions",
+    "g3-fractions-on-a-number-line"
+   ],
+   "fit": "close"
+  },
+  "300": {
+   "l": [
+    "g3-compare-and-order-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "301": {
+   "l": [
+    "g3-compare-and-order-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "302": {
+   "l": [
+    "g3-compare-and-order-non-unit-fractions"
+   ],
+   "fit": "close"
+  },
+  "303": {
+   "l": [
+    "g3-count-squares"
+   ],
+   "fit": "close"
+  },
+  "304": {
+   "l": [
+    "g3-count-squares"
+   ],
+   "fit": "close"
+  },
+  "305": {
+   "l": [
+    "g3-make-shapes",
+    "g3-count-squares"
+   ],
+   "fit": "close"
+  },
+  "306": {
+   "l": [
+    "g3-compare-areas"
+   ],
+   "fit": "close"
+  },
+  "307": {
+   "l": [
+    "g3-what-is-area"
+   ],
+   "fit": "close"
+  },
+  "308": {
+   "l": [
+    "g3-area-as-multiplication"
+   ],
+   "fit": "close"
+  },
+  "309": {
+   "l": [
+    "g3-make-shapes"
+   ],
+   "fit": "close"
+  },
+  "310": {
+   "l": [
+    "g3-make-shapes",
+    "g3-area-as-multiplication"
+   ],
+   "fit": "close"
+  },
+  "311": {
+   "l": [
+    "g3-distributive-and-additive-area"
+   ],
+   "fit": "close"
+  },
+  "312": {
+   "l": [
+    "g3-area-as-multiplication"
+   ],
+   "fit": "close"
+  },
+  "313": {
+   "l": [
+    "g3-area-as-multiplication"
+   ],
+   "fit": "close"
+  },
+  "314": {
+   "l": [
+    "g3-area-as-multiplication"
+   ],
+   "fit": "close"
+  },
+  "315": {
+   "l": [
+    "g3-area-as-multiplication"
+   ],
+   "fit": "close"
+  },
+  "316": {
+   "l": [
+    "g3-area-as-multiplication"
+   ],
+   "fit": "close"
+  },
+  "317": {
+   "l": [
+    "g3-distributive-and-additive-area"
+   ],
+   "fit": "close"
+  },
+  "318": {
+   "l": [
+    "g3-distributive-and-additive-area"
+   ],
+   "fit": "close"
+  },
+  "319": {
+   "l": [
+    "g3-distributive-and-additive-area"
+   ],
+   "fit": "close"
+  },
+  "320": {
+   "l": [
+    "g3-distributive-and-additive-area"
+   ],
+   "fit": "close"
+  },
+  "321": {
+   "l": [
+    "g3-perimeter-on-a-grid"
+   ],
+   "fit": "close"
+  },
+  "322": {
+   "l": [
+    "g3-perimeter-of-a-rectangle"
+   ],
+   "fit": "close"
+  },
+  "323": {
+   "l": [
+    "g3-perimeter-of-polygons",
+    "g3-perimeter-of-a-rectangle"
+   ],
+   "fit": "close"
+  },
+  "324": {
+   "l": [
+    "g3-perimeter-of-rectilinear-shapes",
+    "g3-calculate-the-perimeter-of-rectilinear-shapes"
+   ],
+   "fit": "close"
+  },
+  "325": {
+   "l": [
+    "g3-perimeter-of-polygons",
+    "g3-perimeter-of-regular-polygons"
+   ],
+   "fit": "close"
+  },
+  "326": {
+   "l": [
+    "g3-perimeter-of-polygons",
+    "g3-perimeter-of-a-rectangle"
+   ],
+   "fit": "close"
+  },
+  "327": {
+   "l": [
+    "g3-perimeter-of-polygons",
+    "g3-perimeter-of-a-rectangle"
+   ],
+   "fit": "close"
+  },
+  "328": {
+   "l": [
+    "g3-area-as-multiplication",
+    "g3-perimeter-of-a-rectangle"
+   ],
+   "fit": "close"
+  },
+  "329": {
+   "l": [
+    "g3-area-as-multiplication",
+    "g3-perimeter-of-a-rectangle"
+   ],
+   "fit": "close"
+  },
+  "330": {
+   "l": [
+    "g3-area-as-multiplication",
+    "g3-perimeter-of-a-rectangle"
+   ],
+   "fit": "close"
+  },
+  "331": {
+   "l": [
+    "g3-perimeter-of-a-rectangle",
+    "g3-area-as-multiplication"
+   ],
+   "fit": "close"
+  },
+  "332": {
+   "l": [
+    "g3-area-as-multiplication",
+    "g3-perimeter-of-a-rectangle"
+   ],
+   "fit": "close"
+  },
+  "333": {
+   "l": [
+    "g3-identify-angles"
+   ],
+   "fit": "loose"
+  },
+  "334": {
+   "l": [
+    "g3-identify-angles",
+    "g3-compare-and-order-angles"
+   ],
+   "fit": "close"
+  },
+  "335": {
+   "l": [
+    "g3-quadrilaterals"
+   ],
+   "fit": "loose"
+  },
+  "336": {
+   "l": [
+    "g3-polygons"
+   ],
+   "fit": "close"
+  },
+  "337": {
+   "l": [
+    "g3-polygons"
+   ],
+   "fit": "close"
+  },
+  "338": {
+   "l": [
+    "g3-polygons"
+   ],
+   "fit": "close"
+  },
+  "339": {
+   "l": [
+    "g3-polygons"
+   ],
+   "fit": "close"
+  },
+  "340": {
+   "l": [
+    "g3-polygons"
+   ],
+   "fit": "close"
+  },
+  "341": {
+   "l": [
+    "g3-quadrilaterals"
+   ],
+   "fit": "close"
+  },
+  "342": {
+   "l": [
+    "g3-quadrilaterals"
+   ],
+   "fit": "close"
+  },
+  "343": {
+   "l": [
+    "g3-quadrilaterals"
+   ],
+   "fit": "close"
+  },
+  "344": {
+   "l": [
+    "g3-quadrilaterals"
+   ],
+   "fit": "close"
+  },
+  "345": {
+   "l": [
+    "g3-quadrilaterals"
+   ],
+   "fit": "close"
+  },
+  "346": {
+   "l": [
+    "g3-quadrilaterals"
+   ],
+   "fit": "close"
+  },
+  "347": {
+   "l": [
+    "g3-quadrilaterals"
+   ],
+   "fit": "close"
+  },
+  "348": {
+   "l": [
+    "g3-quadrilaterals"
+   ],
+   "fit": "close"
+  },
+  "349": {
+   "l": [
+    "g3-quadrilaterals"
+   ],
+   "fit": "close"
+  },
+  "350": {
+   "l": [
+    "g3-quadrilaterals",
+    "g3-draw-2-d-shapes-on-a-grid"
+   ],
+   "fit": "close"
+  },
+  "351": {
+   "l": [
+    "g3-quadrilaterals",
+    "g3-draw-2-d-shapes-on-a-grid"
+   ],
+   "fit": "close"
+  },
+  "352": {
+   "l": [
+    "g3-convert-between-analogue-and-digital-times"
+   ],
+   "fit": "close"
+  },
+  "353": {
+   "l": [
+    "g3-convert-between-analogue-and-digital-times"
+   ],
+   "fit": "close"
+  },
+  "354": {
+   "l": [
+    "g3-convert-between-analogue-and-digital-times"
+   ],
+   "fit": "close"
+  },
+  "355": {
+   "l": [
+    "g3-convert-to-the-24-hour-clock"
+   ],
+   "fit": "close"
+  },
+  "356": {
+   "l": [
+    "g3-convert-between-analogue-and-digital-times"
+   ],
+   "fit": "close"
+  },
+  "357": {
+   "l": [
+    "g3-hours-minutes-and-seconds"
+   ],
+   "fit": "loose"
+  },
+  "358": {
+   "l": [
+    "g3-hours-minutes-and-seconds"
+   ],
+   "fit": "loose"
+  },
+  "359": {
+   "l": [
+    "g3-hours-minutes-and-seconds"
+   ],
+   "fit": "loose"
+  },
+  "360": {
+   "l": [
+    "g3-hours-minutes-and-seconds"
+   ],
+   "fit": "loose"
+  },
+  "361": {
+   "l": [
+    "g3-hours-minutes-and-seconds"
+   ],
+   "fit": "loose"
+  },
+  "362": {
+   "l": [
+    "g3-hours-minutes-and-seconds"
+   ],
+   "fit": "loose"
+  },
+  "363": {
+   "l": [
+    "g3-hours-minutes-and-seconds"
+   ],
+   "fit": "loose"
+  },
+  "364": {
+   "l": [
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "fit": "loose"
+  },
+  "365": {
+   "l": [
+    "g3-measure-to-the-half-and-quarter-inch"
+   ],
+   "fit": "close"
+  },
+  "366": {
+   "l": [
+    "g3-measure-to-the-half-and-quarter-inch"
+   ],
+   "fit": "loose"
+  },
+  "367": {
+   "l": [
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "fit": "close"
+  },
+  "368": {
+   "l": [
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "fit": "loose"
+  },
+  "369": {
+   "l": [
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "fit": "loose"
+  },
+  "370": {
+   "l": [
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "fit": "loose"
+  },
+  "371": {
+   "l": [
+    "g3-measure-to-the-half-and-quarter-inch"
+   ],
+   "fit": "loose"
+  },
+  "372": {
+   "l": [
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "fit": "loose"
+  },
+  "373": {
+   "l": [
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "fit": "loose"
+  },
+  "374": {
+   "l": [
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "fit": "loose"
+  },
+  "375": {
+   "l": [
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "fit": "loose"
+  },
+  "376": {
+   "l": [
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "fit": "loose"
+  },
+  "377": {
+   "l": [
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "fit": "close"
+  },
+  "378": {
+   "l": [
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "fit": "close"
+  },
+  "379": {
+   "l": [
+    "g3-measure-in-kilometres-and-metres"
+   ],
+   "fit": "loose"
+  },
+  "380": {
+   "l": [
+    "g3-measure-in-kilometres-and-metres"
+   ],
+   "fit": "close"
+  },
+  "381": {
+   "l": [
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "fit": "close"
+  },
+  "382": {
+   "l": [
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "fit": "close"
+  },
+  "383": {
+   "l": [
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+    "g3-measure-in-kilometres-and-metres"
+   ],
+   "fit": "close"
+  },
+  "384": {
+   "l": [
+    "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l"
+   ],
+   "fit": "close"
+  },
+  "385": {
+   "l": [
+    "g3-interpret-charts"
+   ],
+   "fit": "close"
+  },
+  "386": {
+   "l": [
+    "g3-draw-scaled-picture-and-bar-graphs"
+   ],
+   "fit": "close"
+  },
+  "387": {
+   "l": [
+    "g3-interpret-charts"
+   ],
+   "fit": "close"
+  },
+  "388": {
+   "l": [
+    "g3-comparison-sum-and-difference"
+   ],
+   "fit": "close"
+  },
+  "389": {
+   "l": [
+    "g3-interpret-charts"
+   ],
+   "fit": "close"
+  },
+  "390": {
+   "l": [
+    "g3-draw-scaled-picture-and-bar-graphs"
+   ],
+   "fit": "close"
+  },
+  "391": {
+   "l": [
+    "g3-interpret-charts",
+    "g3-comparison-sum-and-difference"
+   ],
+   "fit": "close"
+  },
+  "392": {
+   "l": [
+    "g3-build-a-line-plot-from-inch-measurements"
+   ],
+   "fit": "close"
+  },
+  "393": {
+   "l": [
+    "g3-build-a-line-plot-from-inch-measurements"
+   ],
+   "fit": "close"
+  },
+  "394": {
+   "l": [
+    "g3-build-a-line-plot-from-inch-measurements"
+   ],
+   "fit": "close"
+  },
+  "395": {
+   "l": [
+    "g3-build-a-line-plot-from-inch-measurements"
+   ],
+   "fit": "close"
+  },
+  "396": {
+   "l": [
+    "g3-interpret-charts"
+   ],
+   "fit": "loose"
+  },
+  "397": {
+   "l": [
+    "g3-pounds-tens-ones-and-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "398": {
+   "l": [
+    "g3-pounds-tens-ones-and-pence-us-dollars-cents",
+    "g3-solve-problems-with-money-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "399": {
+   "l": [
+    "g3-compare-amounts-of-money",
+    "g3-estimate-with-money-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "400": {
+   "l": [
+    "g3-compare-amounts-of-money"
+   ],
+   "fit": "close"
+  },
+  "401": {
+   "l": [
+    "g3-solve-problems-with-money-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "402": {
+   "l": [
+    "g3-solve-problems-with-money-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "403": {
+   "l": [
+    "g3-compare-amounts-of-money"
+   ],
+   "fit": "close"
+  },
+  "404": {
+   "l": [
+    "g3-compare-amounts-of-money"
+   ],
+   "fit": "close"
+  },
+  "405": {
+   "l": [
+    "g3-calculate-with-money-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "406": {
+   "l": [
+    "g3-calculate-with-money-us-dollars-cents",
+    "g3-solve-problems-with-money-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "407": {
+   "l": [
+    "g3-solve-problems-with-money-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "408": {
+   "l": [
+    "g3-solve-problems-with-money-us-dollars-cents"
+   ],
+   "fit": "loose"
+  },
+  "409": {
+   "l": [
+    "g3-solve-problems-with-money-us-dollars-cents"
+   ],
+   "fit": "loose"
+  },
+  "410": {
+   "l": [
+    "g3-solve-problems-with-money-us-dollars-cents"
+   ],
+   "fit": "loose"
+  },
+  "411": {
+   "l": [
+    "g3-solve-problems-with-money-us-dollars-cents"
+   ],
+   "fit": "loose"
+  },
+  "412": {
+   "l": [
+    "g3-solve-problems-with-money-us-dollars-cents"
+   ],
+   "fit": "loose"
+  },
+  "413": {
+   "l": [
+    "g3-solve-problems-with-money-us-dollars-cents"
+   ],
+   "fit": "loose"
+  }
+ },
+ "top": {
+  "g3-11-times-table-and-division-facts": [
+   130,
+   204
+  ],
+  "g3-12-times-table-and-division-facts": [
+   131,
+   205,
+   132
+  ],
+  "g3-6-times-table-and-division-facts": [
+   125,
+   199
+  ],
+  "g3-7-times-table-and-division-facts": [
+   126,
+   200
+  ],
+  "g3-9-times-table-and-division-facts": [
+   128,
+   202
+  ],
+  "g3-add-and-subtract-1s-10s-100s-and-1000s": [
+   29,
+   52,
+   60,
+   65
+  ],
+  "g3-add-two-4-digit-numbers-more-than-one-exchange": [
+   33,
+   53,
+   67,
+   38
+  ],
+  "g3-add-two-4-digit-numbers-one-exchange": [
+   33,
+   34,
+   31
+  ],
+  "g3-add-up-to-two-4-digit-numbers-no-exchange": [
+   32,
+   31,
+   53,
+   54
+  ],
+  "g3-area-as-multiplication": [
+   312,
+   308,
+   313,
+   315
+  ],
+  "g3-build-a-line-plot-from-inch-measurements": [
+   392,
+   393,
+   394,
+   395
+  ],
+  "g3-calculate-the-perimeter-of-rectilinear-shapes": [
+   324
+  ],
+  "g3-calculate-with-money-us-dollars-cents": [
+   405,
+   406
+  ],
+  "g3-checking-strategies": [
+   64,
+   68,
+   36,
+   238
+  ],
+  "g3-compare-amounts-of-money": [
+   400,
+   403,
+   404,
+   399
+  ],
+  "g3-compare-and-order-angles": [
+   334
+  ],
+  "g3-compare-and-order-non-unit-fractions": [
+   296,
+   289,
+   292,
+   302
+  ],
+  "g3-compare-areas": [
+   306
+  ],
+  "g3-compare-numbers-to-10000": [
+   10,
+   11,
+   9
+  ],
+  "g3-comparison-sum-and-difference": [
+   388,
+   391
+  ],
+  "g3-convert-between-analogue-and-digital-times": [
+   352,
+   353,
+   354,
+   356
+  ],
+  "g3-convert-to-the-24-hour-clock": [
+   355
+  ],
+  "g3-count-beyond-1": [
+   255
+  ],
+  "g3-count-squares": [
+   303,
+   304,
+   305
+  ],
+  "g3-distributive-and-additive-area": [
+   311,
+   317,
+   318,
+   320
+  ],
+  "g3-divide-a-number-by-1-and-itself": [
+   165,
+   172,
+   194,
+   216
+  ],
+  "g3-divide-by-10": [
+   181,
+   203
+  ],
+  "g3-draw-2-d-shapes-on-a-grid": [
+   350,
+   351
+  ],
+  "g3-draw-scaled-picture-and-bar-graphs": [
+   386,
+   390
+  ],
+  "g3-efficient-subtraction": [
+   42,
+   66,
+   41
+  ],
+  "g3-equivalent-fraction-families": [
+   281,
+   274,
+   280,
+   275
+  ],
+  "g3-equivalent-fractions-on-a-number-line": [
+   277,
+   278,
+   279,
+   283
+  ],
+  "g3-estimate-answers": [
+   25,
+   19,
+   22,
+   27
+  ],
+  "g3-estimate-with-money-us-dollars-cents": [
+   399
+  ],
+  "g3-factor-pairs": [
+   117,
+   135
+  ],
+  "g3-find-the-rule-in-an-input-output-table": [
+   226
+  ],
+  "g3-flexible-partitioning-of-numbers-to-10000": [
+   5,
+   3
+  ],
+  "g3-fractions-on-a-number-line": [
+   264,
+   267,
+   262,
+   266
+  ],
+  "g3-hours-minutes-and-seconds": [
+   357,
+   358,
+   359,
+   360
+  ],
+  "g3-identify-angles": [
+   334
+  ],
+  "g3-informal-written-methods-for-multiplication": [
+   156,
+   157,
+   158
+  ],
+  "g3-interpret-charts": [
+   69,
+   385,
+   387,
+   389
+  ],
+  "g3-make-shapes": [
+   309,
+   305,
+   310
+  ],
+  "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l": [
+   367,
+   377,
+   378,
+   384
+  ],
+  "g3-measure-in-kilometres-and-metres": [
+   380,
+   383
+  ],
+  "g3-measure-to-the-half-and-quarter-inch": [
+   365
+  ],
+  "g3-multiples-of-3": [
+   97,
+   77,
+   78
+  ],
+  "g3-multiply-a-2-digit-number-by-a-1-digit-number": [
+   159,
+   160,
+   156,
+   157
+  ],
+  "g3-multiply-and-divide-by-6": [
+   100,
+   177
+  ],
+  "g3-multiply-and-divide-by-7": [
+   101,
+   178
+  ],
+  "g3-multiply-and-divide-by-9": [
+   103,
+   180
+  ],
+  "g3-multiply-by-1-and-0": [
+   86,
+   94,
+   95,
+   120
+  ],
+  "g3-multiply-by-10": [
+   104,
+   129,
+   155
+  ],
+  "g3-multiply-three-numbers": [
+   161,
+   162,
+   139
+  ],
+  "g3-number-line-to-10000": [
+   9
+  ],
+  "g3-one-step-multiplication-and-division-word-problems": [
+   150,
+   215,
+   147,
+   225
+  ],
+  "g3-order-numbers-to-10000": [
+   12,
+   13,
+   14,
+   11
+  ],
+  "g3-partition-numbers-to-1000": [
+   4
+  ],
+  "g3-partition-numbers-to-10000": [
+   6,
+   4,
+   2
+  ],
+  "g3-partition-shapes-into-equal-areas": [
+   243,
+   244,
+   245,
+   246
+  ],
+  "g3-patterns-on-the-multiplication-table": [
+   113,
+   116,
+   132,
+   146
+  ],
+  "g3-perimeter-of-a-rectangle": [
+   322,
+   327,
+   331
+  ],
+  "g3-perimeter-of-polygons": [
+   323,
+   325,
+   326,
+   327
+  ],
+  "g3-perimeter-of-rectilinear-shapes": [
+   324
+  ],
+  "g3-perimeter-of-regular-polygons": [
+   325
+  ],
+  "g3-perimeter-on-a-grid": [
+   321
+  ],
+  "g3-polygons": [
+   336,
+   337,
+   338,
+   339
+  ],
+  "g3-pounds-tens-ones-and-pence-us-dollars-cents": [
+   397,
+   398
+  ],
+  "g3-properties-of-multiplication-commutative-identity-and-distributive": [
+   137,
+   141,
+   144,
+   138
+  ],
+  "g3-quadrilaterals": [
+   342,
+   348,
+   349,
+   341
+  ],
+  "g3-related-facts-multiplication-and-division": [
+   170,
+   188,
+   206,
+   218
+  ],
+  "g3-represent-numbers-to-1000": [
+   1
+  ],
+  "g3-represent-numbers-to-10000": [
+   1,
+   2,
+   0
+  ],
+  "g3-round-to-the-nearest-10": [
+   15,
+   16
+  ],
+  "g3-round-to-the-nearest-10-100-or-1000": [
+   17,
+   18
+  ],
+  "g3-round-to-the-nearest-100": [
+   15,
+   16
+  ],
+  "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models": [
+   70,
+   35,
+   48,
+   54
+  ],
+  "g3-solve-problems-with-money-us-dollars-cents": [
+   402,
+   407,
+   401
+  ],
+  "g3-subtract-two-4-digit-numbers-more-than-one-exchange": [
+   45,
+   61,
+   47,
+   67
+  ],
+  "g3-subtract-two-4-digit-numbers-one-exchange": [
+   45,
+   46,
+   43
+  ],
+  "g3-subtract-two-4-digit-numbers-no-exchange": [
+   44,
+   43,
+   61,
+   62
+  ],
+  "g3-the-3-6-and-9-times-tables": [
+   122,
+   109,
+   110,
+   111
+  ],
+  "g3-thousands": [
+   0,
+   3
+  ],
+  "g3-two-step-word-problems-with-the-four-operations": [
+   235,
+   232,
+   233,
+   234
+  ],
+  "g3-understand-improper-fractions": [
+   284,
+   285,
+   286,
+   283
+  ],
+  "g3-understand-the-numerators-of-non-unit-fractions": [
+   254,
+   250,
+   259,
+   272
+  ],
+  "g3-understand-the-whole": [
+   253,
+   269,
+   270,
+   248
+  ],
+  "g3-what-is-area": [
+   307
+  ]
+ }
+}
