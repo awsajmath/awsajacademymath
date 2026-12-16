@@ -127,7 +127,7 @@ page(head('Part 1 · The curriculum', 'The Awsaj site and <i>Today</i>',
      tip('Your set-up stays on this device. There is no student data on the site.') +
      why('One site, one calendar: every class in a grade teaches the same week.') + TRIED + '</div>'
      '<div class="ph"><div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:5px"><b style="font-size:13.5px">Log in from Ma3loomat</b></div>'
-     '<ol style="margin-top:5px;font-size:12px"><li>Sign in to your school Google account.</li><li>Open Ma3loomat, Elementary:<br><b style="font-size:11px">sites.google.com/edi.qfschools.qa/<br>ma3loomat/elementary</b></li><li>Tap the <b>Awsaj Math</b> link. The site opens on <b>Today</b>.</li><li>Bookmark it.</li></ol></div></div>' +
+     '<ol style="margin-top:5px;font-size:12px"><li>Sign in to your school Google account.</li><li>Open Ma3loomat, Elementary:<br><b style="font-size:11px">sites.google.com/edi.qfschools.qa/<br>ma3loomat/elementary</b></li><li>Top menu: <b>Elementary</b>, then <b>Elementary Math</b>. Our site opens inside Ma3loomat.</li></ol><img src="../img/ma3loomat.png" style="width:100%;border:1px solid var(--line2);border-radius:5px;display:block;margin-top:6px" alt=""></div></div>' +
      find(1, 'Find it race. Open your grade. Find the unit you teach this week. Write its name. Then find your first lesson.', 'RACE · 2 MIN') + notes(3), 'p1')
 
 # ------------------------------------------------------------------------------------------------ part 2 (a)
