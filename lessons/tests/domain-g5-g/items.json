@@ -80,8 +80,7 @@
      "tested": true,
      "pacings": [
       "S",
-      "P",
-      "E"
+      "P"
      ]
     },
     {
@@ -111,6 +110,19 @@
       "P",
       "E"
      ]
+    },
+    {
+     "id": "G5_Order_of_operations",
+     "title": "Order of operations",
+     "week": "W26",
+     "codes": [
+      "5.OA.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "P",
+      "E"
+     ]
     }
    ],
    "gate": {
@@ -125,15 +137,9 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.G Domain pre 2",
-      "rule": "alignment",
-      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.G Domain pre 2",
+      "where": "DOMAIN.G5.G Domain pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Read_and_plot_coordinates as the lesson has it"
+      "msg": "no number to change: You Do 1 of G5_The_first_quadrant as the lesson has it"
      },
      {
       "level": "WARN",
@@ -179,21 +185,21 @@
      },
      {
       "level": "WARN",
+      "where": "DOMAIN.G5.G Domain",
+      "rule": "coverage",
+      "msg": "5.OA.A.1: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
       "where": "DOMAIN.G5.G Domain post 1",
       "rule": "alignment",
       "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G5.G Domain post 2",
-      "rule": "alignment",
-      "msg": "G4_Read_and_plot_coordinates is a G4 lesson, not G5 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G5.G Domain post 2",
+      "where": "DOMAIN.G5.G Domain post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Read_and_plot_coordinates as the lesson has it"
+      "msg": "no number to change: You Do 2 of G5_The_first_quadrant as the lesson has it"
      },
      {
       "level": "WARN",
@@ -236,6 +242,12 @@
       "where": "DOMAIN.G5.G Domain post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 5 of G5_Classify_two_dimensional_figures_in_a_hierarchy as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G5.G Domain",
+      "rule": "sampled",
+      "msg": "\"Order of operations\" (G5_Order_of_operations, W26) has no problem that makes an assessment item"
      }
     ]
    },
@@ -303,57 +315,6 @@
        "id": "DOMAIN_G5_G-domain-pre-2",
        "n": 2,
        "ccss": [
-        "5.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.1",
-       "prompt": "Write the coordinates of A, B and C.",
-       "form_prompt": "Write the coordinates of A, B and C.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(1, 7); (6, 9); (8, 2)",
-       "accept": [
-        "(1, 7); (6, 9); (8, 2)",
-        "(1, 7), (6, 9), (8, 2)"
-       ],
-       "paper_answer": "(1, 7); (6, 9); (8, 2)",
-       "answer_full": "A (1, 7), B (6, 9), C (8, 2)",
-       "points": 1,
-       "help": "Say: \"Write the coordinates of A, B and C.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the coordinates of A, B and C.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-2.png",
-       "source_lesson": {
-        "id": "G4_Read_and_plot_coordinates",
-        "title": "Read and plot coordinates",
-        "url": "/lessons/g4-read-and-plot-coordinates/",
-        "week": "W23",
-        "problem": "You Do 1",
-        "helper": "hstack",
-        "slug": "g4-read-and-plot-coordinates"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W23-W26"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_G-domain-pre-3",
-       "n": 3,
-       "ccss": [
         "5.G.A.1",
         "5.G.A.2"
        ],
@@ -381,7 +342,7 @@
        "answer_line": "Yes No T ( ___ , ___ )",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-3.png",
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-2.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -396,6 +357,58 @@
         "2": "3",
         "5": "7"
        },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W23-W26"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.1 · 5.G.A.2",
+       "prompt": "Write the coordinates of A and B.",
+       "form_prompt": "Write the coordinates of A and B. A ( (a) ___ , (b) ___ ) B ( (c) ___ , (d) ___ ) Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "(4, 7); (8, 2)",
+       "accept": [
+        "(4, 7); (8, 2)",
+        "(4, 7), (8, 2)"
+       ],
+       "paper_answer": "(4, 7); (8, 2)",
+       "answer_full": "A (4, 7); B (8, 2)",
+       "points": 1,
+       "help": "Say: \"Write the coordinates of A and B.\" Point to the picture. Read the answer line: \"A ( blank , blank ) B ( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the coordinates of A and B.\" Point to the picture. Read the answer line: \"A ( blank , blank ) B ( blank , blank )\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "A ( ___ , ___ ) B ( ___ , ___ )",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "RG",
+        "slug": "g5-the-first-quadrant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -497,8 +510,7 @@
        "numbers_changed": {},
        "pacings": [
         "S",
-        "P",
-        "E"
+        "P"
        ],
        "blocks": [
         {
@@ -737,57 +749,6 @@
        "id": "DOMAIN_G5_G-domain-post-2",
        "n": 2,
        "ccss": [
-        "5.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "5.G.A.1",
-       "prompt": "Plot the 3 points. Label them.",
-       "form_prompt": "Plot the 3 points. Label them. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "(3, 8); (6, 2); (0, 4)",
-       "accept": [
-        "(3, 8); (6, 2); (0, 4)",
-        "(3, 8), (6, 2), (0, 4)"
-       ],
-       "paper_answer": "(3, 8); (6, 2); (0, 4)",
-       "answer_full": "D (3, 8), E (6, 2), F (0, 4) on the y-axis.",
-       "points": 1,
-       "help": "Say: \"Plot the 3 points. Label them.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Plot the 3 points. Label them.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-2.png",
-       "source_lesson": {
-        "id": "G4_Read_and_plot_coordinates",
-        "title": "Read and plot coordinates",
-        "url": "/lessons/g4-read-and-plot-coordinates/",
-        "week": "W23",
-        "problem": "You Do 2",
-        "helper": "hstack",
-        "slug": "g4-read-and-plot-coordinates"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W23-W26"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G5_G-domain-post-3",
-       "n": 3,
-       "ccss": [
         "5.G.A.1",
         "5.G.A.2"
        ],
@@ -815,7 +776,7 @@
        "answer_line": "Yes No T ( ___ , ___ )",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-3.png",
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-2.png",
        "source_lesson": {
         "id": "G5_The_first_quadrant",
         "title": "The first quadrant",
@@ -830,6 +791,57 @@
         "2": "3",
         "5": "6"
        },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W23-W26"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G5_G-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "5.G.A.1",
+        "5.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "5.G.A.1 · 5.G.A.2",
+       "prompt": "Plot and label P (3, 8), Q (6, 2) and R (5, 5).",
+       "form_prompt": "Plot and label P (3, 8), Q (6, 2) and R (5, 5). (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "P: across 3, up 8",
+       "answer_full": "P: across 3, up 8. Q: across 6, up 2. R: across 5, up 5.",
+       "points": 1,
+       "help": "Say: \"Plot and label P (3, 8), Q (6, 2) and R (5, 5).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Plot and label P (3, 8), Q (6, 2) and R (5, 5).\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g5-g/img/DOMAIN_G5_G-domain-post-3.png",
+       "source_lesson": {
+        "id": "G5_The_first_quadrant",
+        "title": "The first quadrant",
+        "url": "/lessons/g5-the-first-quadrant/",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": "RG",
+        "slug": "g5-the-first-quadrant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -932,8 +944,7 @@
        "numbers_changed": {},
        "pacings": [
         "S",
-        "P",
-        "E"
+        "P"
        ],
        "blocks": [
         {

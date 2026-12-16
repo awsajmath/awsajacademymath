@@ -97,11 +97,10 @@
       "1.OA.B.3",
       "1.OA.B.4"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
-      "P",
-      "E"
+      "P"
      ]
     },
     {
@@ -142,11 +141,10 @@
       "K.OA.A.1",
       "1.OA.C.5"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
-      "P",
-      "E"
+      "P"
      ]
     },
     {
@@ -236,31 +234,19 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 21,
+    "warn": 19,
     "findings": [
      {
       "level": "WARN",
-      "where": "DOMAIN.G1.OA Domain pre 2",
+      "where": "DOMAIN.G1.OA Domain pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Related_facts as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Add_and_subtract_1s as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G1.OA Domain pre 4",
+      "where": "DOMAIN.G1.OA Domain pre 5",
       "rule": "alignment",
       "msg": "K_Add_by_counting_on_within_20 is a K lesson, not G1 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.OA Domain pre 5",
-      "rule": "alignment",
-      "msg": "K_Subtraction_counting_back is a K lesson, not G1 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.OA Domain pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Subtraction_counting_back as the lesson has it"
      },
      {
       "level": "WARN",
@@ -294,27 +280,15 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G1.OA Domain post 2",
+      "where": "DOMAIN.G1.OA Domain post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G1_Related_facts as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Add_and_subtract_1s as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G1.OA Domain post 4",
+      "where": "DOMAIN.G1.OA Domain post 5",
       "rule": "alignment",
       "msg": "K_Add_by_counting_on_within_20 is a K lesson, not G1 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.OA Domain post 5",
-      "rule": "alignment",
-      "msg": "K_Subtraction_counting_back is a K lesson, not G1 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.OA Domain post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Subtraction_counting_back as the lesson has it"
      },
      {
       "level": "WARN",
@@ -357,6 +331,18 @@
       "where": "DOMAIN.G1.OA Domain",
       "rule": "sampled",
       "msg": "\"Interpret pictograms (1-1)\" (G1_Interpret_pictograms_1_1, W19) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.OA Domain",
+      "rule": "sampled",
+      "msg": "\"Related facts\" (G1_Related_facts, W20) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.OA Domain",
+      "rule": "sampled",
+      "msg": "\"Subtraction - counting back\" (K_Subtraction_counting_back, W21) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -437,37 +423,40 @@
        ],
        "review": false,
        "ccss_label": "1.OA.B.3 · 1.OA.B.4",
-       "prompt": "Find 4 + 2. Then find 40 + 20.",
-       "form_prompt": "Find 4 + 2. Then find 40 + 20. 4 + 2 = (a) ___ 40 + 20 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "Write the fact family for 8, 7 and 15.",
+       "form_prompt": "Write the fact family for 8, 7 and 15. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "6; 60",
+       "answer": "1",
        "accept": [
-        "6; 60",
-        "6, 60"
+        "1"
        ],
-       "paper_answer": "60",
-       "answer_full": "6 · 60",
+       "paper_answer": "8 + 7 = 15",
+       "answer_full": "8 + 7 = 15 · 7 + 8 = 15 · 15 − 8 = 7 · 15 − 7 = 8",
        "points": 1,
-       "help": "Say: \"Find 4 + 2. Then find 40 + 20.\" Point to the picture. Read the answer line: \"4 + 2 = blank 40 + 20 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 4 + 2. Then find 40 + 20.\" Point to the picture. Read the answer line: \"4 + 2 = blank 40 + 20 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the fact family for 8, 7 and 15.\" Read the answer line: \"8 + blank = 15 7 + blank = 15 15 − 8 = blank 15 − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fact family for 8, 7 and 15.\" Read the answer line: \"8 + blank = 15 7 + blank = 15 15 − 8 = blank 15 − 7 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "4 + 2 = ___ 40 + 20 = ___",
-       "scoring": "auto",
-       "picture": true,
+       "answer_line": "8 + ___ = 15 7 + ___ = 15 15 − 8 = ___ 15 − 7 = ___",
+       "scoring": "teacher",
+       "picture": false,
        "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-2.png",
        "source_lesson": {
-        "id": "G1_Related_facts",
-        "title": "Related facts",
-        "url": "/lessons/g1-related-facts/",
+        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+        "title": "Fact families - addition and subtraction bonds within 20",
+        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
         "week": "W20",
-        "problem": "You Do 1",
-        "helper": "pair",
-        "slug": "g1-related-facts"
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "7",
+        "9": "8",
+        "17": "15"
+       },
        "pacings": [
         "S",
         "P",
@@ -541,6 +530,57 @@
        "id": "DOMAIN_G1_OA-domain-pre-4",
        "n": 4,
        "ccss": [
+        "1.OA.C.5",
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.5 · 1.OA.C.6",
+       "prompt": "Add 3 ones.",
+       "form_prompt": "Add 3 ones. 42 + 3 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45",
+       "accept": [
+        "45"
+       ],
+       "paper_answer": "45",
+       "answer_full": "45",
+       "points": 1,
+       "help": "Say: \"Add 3 ones.\" Point to the picture. Read the answer line: \"42 + 3 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add 3 ones.\" Point to the picture. Read the answer line: \"42 + 3 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "42 + 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Add_and_subtract_1s",
+        "title": "Add and subtract 1s",
+        "url": "/lessons/g1-add-and-subtract-1s/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "b10t",
+        "slug": "g1-add-and-subtract-1s"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-pre-5",
+       "n": 5,
+       "ccss": [
         "1.OA.C.6"
        ],
        "review": false,
@@ -563,7 +603,7 @@
        "answer_line": "3 4 3 + 4 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-4.png",
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-5.png",
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
@@ -578,56 +618,6 @@
         "2": "3",
         "5": "4"
        },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "1",
-         "weeks": "W19-W25"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_OA-domain-pre-5",
-       "n": 5,
-       "ccss": [
-        "1.OA.C.5"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.C.5",
-       "prompt": "Draw the jumps from 8 back to 4. Count them. Complete.",
-       "form_prompt": "Draw the jumps from 8 back to 4. Count them. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "4",
-       "answer_full": "4",
-       "points": 1,
-       "help": "Say: \"Draw the jumps from 8 back to 4. Count them. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw the jumps from 8 back to 4. Count them. Complete.\" Point to the picture. Read the answer line: \"8 − blank = 4\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "8 − ___ = 4",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-pre-5.png",
-       "source_lesson": {
-        "id": "K_Subtraction_counting_back",
-        "title": "Subtraction - counting back",
-        "url": "/lessons/k-subtraction-counting-back/",
-        "week": "W21",
-        "problem": "Exit ticket 2",
-        "helper": "nl10",
-        "slug": "k-subtraction-counting-back"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -1076,36 +1066,40 @@
        ],
        "review": false,
        "ccss_label": "1.OA.B.3 · 1.OA.B.4",
-       "prompt": "Find the wholes.",
-       "form_prompt": "Find the wholes.",
-       "form": "as on paper",
+       "prompt": "Write the fact family for 8, 6 and 14.",
+       "form_prompt": "Write the fact family for 8, 6 and 14. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "1",
        "accept": [
-        "8"
+        "1"
        ],
-       "paper_answer": "8",
-       "answer_full": "8 · 80",
+       "paper_answer": "8 + 6 = 14",
+       "answer_full": "8 + 6 = 14 · 6 + 8 = 14 · 14 − 8 = 6 · 14 − 6 = 8",
        "points": 1,
-       "help": "Say: \"Find the wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the fact family for 8, 6 and 14.\" Read the answer line: \"8 + blank = 14 6 + blank = 14 14 − 8 = blank 14 − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fact family for 8, 6 and 14.\" Read the answer line: \"8 + blank = 14 6 + blank = 14 14 − 8 = blank 14 − 6 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
+       "answer_line": "8 + ___ = 14 6 + ___ = 14 14 − 8 = ___ 14 − 6 = ___",
+       "scoring": "teacher",
+       "picture": false,
        "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-2.png",
        "source_lesson": {
-        "id": "G1_Related_facts",
-        "title": "Related facts",
-        "url": "/lessons/g1-related-facts/",
+        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+        "title": "Fact families - addition and subtraction bonds within 20",
+        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
         "week": "W20",
-        "problem": "You Do 3",
-        "helper": "side_by_side",
-        "slug": "g1-related-facts"
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g1-fact-families-addition-and-subtraction-bonds-within-20"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "6",
+        "9": "8",
+        "17": "14"
+       },
        "pacings": [
         "S",
         "P",
@@ -1179,6 +1173,57 @@
        "id": "DOMAIN_G1_OA-domain-post-4",
        "n": 4,
        "ccss": [
+        "1.OA.C.5",
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.5 · 1.OA.C.6",
+       "prompt": "Take away 2 ones.",
+       "form_prompt": "Take away 2 ones. 57 − 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "55",
+       "accept": [
+        "55"
+       ],
+       "paper_answer": "55",
+       "answer_full": "55",
+       "points": 1,
+       "help": "Say: \"Take away 2 ones.\" Point to the picture. Read the answer line: \"57 − 2 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Take away 2 ones.\" Point to the picture. Read the answer line: \"57 − 2 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "57 − 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-4.png",
+       "source_lesson": {
+        "id": "G1_Add_and_subtract_1s",
+        "title": "Add and subtract 1s",
+        "url": "/lessons/g1-add-and-subtract-1s/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "b10t",
+        "slug": "g1-add-and-subtract-1s"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W19-W25"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_OA-domain-post-5",
+       "n": 5,
+       "ccss": [
         "1.OA.C.6"
        ],
        "review": false,
@@ -1201,7 +1246,7 @@
        "answer_line": "3 6 3 + 6 = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-4.png",
+       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-5.png",
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
         "title": "Add by counting on within 10",
@@ -1217,56 +1262,6 @@
         "5": "6",
         "7": "9"
        },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "1",
-         "weeks": "W19-W25"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_OA-domain-post-5",
-       "n": 5,
-       "ccss": [
-        "1.OA.C.5"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.C.5",
-       "prompt": "Start at 8. Count back 5. Where do you end?",
-       "form_prompt": "Start at 8. Count back 5. Where do you end? I end on ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3",
-       "answer_full": "3 (8 − 5 = 3)",
-       "points": 1,
-       "help": "Say: \"Start at 8. Count back 5. Where do you end?\" Point to the picture. Read the answer line: \"I end on blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Start at 8. Count back 5. Where do you end?\" Point to the picture. Read the answer line: \"I end on blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "I end on ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-oa/img/DOMAIN_G1_OA-domain-post-5.png",
-       "source_lesson": {
-        "id": "K_Subtraction_counting_back",
-        "title": "Subtraction - counting back",
-        "url": "/lessons/k-subtraction-counting-back/",
-        "week": "W21",
-        "problem": "You Do 5",
-        "helper": "line",
-        "slug": "k-subtraction-counting-back"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
        "pacings": [
         "S",
         "P",

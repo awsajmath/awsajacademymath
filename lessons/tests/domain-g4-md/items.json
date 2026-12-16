@@ -111,8 +111,7 @@
      "tested": true,
      "pacings": [
       "S",
-      "P",
-      "E"
+      "P"
      ]
     },
     {
@@ -155,9 +154,7 @@
      ],
      "tested": false,
      "pacings": [
-      "S",
-      "P",
-      "E"
+      "S"
      ]
     },
     {
@@ -167,7 +164,7 @@
      "codes": [
       "4.MD.A.2"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -195,7 +192,7 @@
      "codes": [
       "4.MD.C.6"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S"
      ]
@@ -224,8 +221,7 @@
      "tested": false,
      "pacings": [
       "S",
-      "P",
-      "E"
+      "P"
      ]
     },
     {
@@ -235,11 +231,9 @@
      "codes": [
       "4.MD.C.7"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
-      "S",
-      "P",
-      "E"
+      "S"
      ]
     },
     {
@@ -361,11 +355,10 @@
      "codes": [
       "4.MD.A.2"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
-      "P",
-      "E"
+      "P"
      ]
     },
     {
@@ -379,11 +372,24 @@
      "pacings": [
       "S"
      ]
+    },
+    {
+     "id": "G4_Multiples",
+     "title": "Multiples",
+     "week": "W28",
+     "codes": [
+      "4.OA.B.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "E"
+     ]
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 32,
+    "warn": 36,
     "findings": [
      {
       "level": "WARN",
@@ -399,6 +405,12 @@
      },
      {
       "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Read_and_interpret_timetables as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "DOMAIN.G4.MD Domain pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G4_Line_plots_with_fractions as the lesson has it"
@@ -411,33 +423,39 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain pre 11",
+      "where": "DOMAIN.G4.MD Domain pre 9",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Customary_capacity as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Estimate_angles as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G4.MD Domain pre 12",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Customary_length_and_weight as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G4_Customary_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G4.MD Domain pre 13",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G4_Measurement_word_problems as the lesson has it"
+      "msg": "no number to change: You Do 1 of G4_Customary_length_and_weight as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G4.MD Domain pre 14",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G4_Calculate_with_timetables as the lesson has it"
+      "msg": "no number to change: You Do 2 of G4_Measurement_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G4.MD Domain",
       "rule": "coverage",
       "msg": "4.G.A.2: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain",
+      "rule": "coverage",
+      "msg": "4.OA.B.4: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
@@ -459,6 +477,12 @@
      },
      {
       "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Read_and_interpret_timetables as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "DOMAIN.G4.MD Domain post 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Line_plots_with_fractions as the lesson has it"
@@ -471,27 +495,27 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain post 11",
+      "where": "DOMAIN.G4.MD Domain post 9",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Customary_capacity as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Estimate_angles as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G4.MD Domain post 12",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G4_Customary_length_and_weight as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Customary_capacity as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G4.MD Domain post 13",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G4_Measurement_word_problems as the lesson has it"
+      "msg": "no number to change: You Do 3 of G4_Customary_length_and_weight as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G4.MD Domain post 14",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G4_Calculate_with_timetables as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G4_Measurement_word_problems as the lesson has it"
      },
      {
       "level": "WARN",
@@ -527,19 +551,13 @@
       "level": "WARN",
       "where": "DOMAIN.G4.MD Domain",
       "rule": "sampled",
-      "msg": "\"Read and interpret timetables\" (G4_Read_and_interpret_timetables, W23) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain",
-      "rule": "sampled",
-      "msg": "\"Estimate angles\" (G4_Estimate_angles, W23) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G4.MD Domain",
-      "rule": "sampled",
       "msg": "\"Calculate angles around a point\" (G4_Calculate_angles_around_a_point, W25) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Calculate angles on a straight line\" (G4_Calculate_angles_on_a_straight_line, W25) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -575,7 +593,19 @@
       "level": "WARN",
       "where": "DOMAIN.G4.MD Domain",
       "rule": "sampled",
+      "msg": "\"Calculate with timetables\" (G4_Calculate_with_timetables, W28) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain",
+      "rule": "sampled",
       "msg": "\"Metric measures\" (G5_Metric_measures, W28) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Multiples\" (G4_Multiples, W28) has no problem that makes an assessment item"
      }
     ]
    },
@@ -785,8 +815,7 @@
        },
        "pacings": [
         "S",
-        "P",
-        "E"
+        "P"
        ],
        "blocks": [
         {
@@ -798,58 +827,6 @@
       {
        "id": "DOMAIN_G4_MD-domain-pre-5",
        "n": 5,
-       "ccss": [
-        "4.MD.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.C.6",
-       "prompt": "Use a protractor. Measure the angle.",
-       "form_prompt": "Use a protractor. Measure the angle. The angle is ___ °.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "140",
-       "accept": [
-        "140"
-       ],
-       "paper_answer": "140°",
-       "answer_full": "140°",
-       "points": 1,
-       "help": "Say: \"Use a protractor. Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use a protractor. Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The angle is ___ °.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-5.png",
-       "source_lesson": {
-        "id": "G4_Measure_angles_up_to_180",
-        "title": "Measure angles up to 180°",
-        "url": "/lessons/g4-measure-angles-up-to-180/",
-        "week": "W21",
-        "problem": "Exit ticket 2",
-        "helper": "angle",
-        "slug": "g4-measure-angles-up-to-180"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "120": "140"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W21-W28"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G4_MD-domain-pre-6",
-       "n": 6,
        "ccss": [
         "4.MD.A.3"
        ],
@@ -874,7 +851,7 @@
        "answer_line": "___ × ___ = ___ Area = ___ square cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-6.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-5.png",
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -890,6 +867,57 @@
         "7": "5",
         "42": "20"
        },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W21-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
+       "prompt": "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.",
+       "form_prompt": "A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes. (a) ___ hours (b) ___ minutes Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 16",
+       "accept": [
+        "2; 16",
+        "2, 16"
+       ],
+       "paper_answer": "2 hours 16 minutes",
+       "answer_full": "2 hours 16 minutes",
+       "points": 1,
+       "help": "Say: \"A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.\" Point to the picture. Read the answer line: \"blank hours blank minutes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A train leaves at 12:15. It arrives at 14:31. Find how long the trip takes.\" Point to the picture. Read the answer line: \"blank hours blank minutes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ hours ___ minutes",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_timetables",
+        "title": "Read and interpret timetables",
+        "url": "/lessons/g4-read-and-interpret-timetables/",
+        "week": "W23",
+        "problem": "Exit ticket 2",
+        "helper": "tline",
+        "slug": "g4-read-and-interpret-timetables"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -1006,6 +1034,60 @@
        "id": "DOMAIN_G4_MD-domain-pre-9",
        "n": 9,
        "ccss": [
+        "4.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.6",
+       "prompt": "Circle the best estimate.",
+       "form_prompt": "Circle the best estimate.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 40°",
+        "b) 90°",
+        "c) 140°"
+       ],
+       "answer": "c) 140°",
+       "accept": [
+        "c) 140°",
+        "c",
+        "140°"
+       ],
+       "paper_answer": "c) 140°",
+       "answer_full": "c) 140°",
+       "points": 1,
+       "help": "Say: \"Circle the best estimate.\" Point to the picture. Read the choices: \"a) 40°\", \"b) 90°\", \"c) 140°\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the best estimate.\" Point to the picture. Read the choices: \"a) 40°\", \"b) 90°\", \"c) 140°\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "a) 40° b) 90° c) 140°",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-9.png",
+       "source_lesson": {
+        "id": "G4_Estimate_angles",
+        "title": "Estimate angles",
+        "url": "/lessons/g4-estimate-angles/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "angle",
+        "slug": "g4-estimate-angles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W21-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-pre-10",
+       "n": 10,
+       "ccss": [
         "4.MD.C.7"
        ],
        "review": false,
@@ -1028,7 +1110,7 @@
        "answer_line": "90 − 30 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-9.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-10.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -1056,45 +1138,45 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-pre-10",
-       "n": 10,
+       "id": "DOMAIN_G4_MD-domain-pre-11",
+       "n": 11,
        "ccss": [
         "4.MD.C.7"
        ],
        "review": false,
        "ccss_label": "4.MD.C.7",
-       "prompt": "Find angle a.",
-       "form_prompt": "Find angle a. a = ___ °",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 170 − 90 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "75",
+       "answer": "80",
        "accept": [
-        "75"
+        "80"
        ],
-       "paper_answer": "75",
-       "answer_full": "75",
+       "paper_answer": "80°",
+       "answer_full": "80°",
        "points": 1,
-       "help": "Say: \"Find angle a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find angle a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"170 − 90 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"170 − 90 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a = ___ °",
+       "answer_line": "170 − 90 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-10.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-11.png",
        "source_lesson": {
-        "id": "G4_Calculate_angles_on_a_straight_line",
-        "title": "Calculate angles on a straight line",
-        "url": "/lessons/g4-calculate-angles-on-a-straight-line/",
-        "week": "W25",
+        "id": "G4_Angles_are_additive",
+        "title": "Angles are additive: find an unknown angle in a decomposed angle",
+        "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
+        "week": "W24",
         "problem": "You Do 4",
-        "helper": "sline",
-        "slug": "g4-calculate-angles-on-a-straight-line"
+        "helper": "A",
+        "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "25": "15",
-        "65": "75"
+        "60": "80",
+        "150": "170"
        },
        "pacings": [
         "S",
@@ -1109,8 +1191,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-pre-11",
-       "n": 11,
+       "id": "DOMAIN_G4_MD-domain-pre-12",
+       "n": 12,
        "ccss": [
         "4.MD.A.1"
        ],
@@ -1134,7 +1216,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-11.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-12.png",
        "source_lesson": {
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
@@ -1159,8 +1241,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-pre-12",
-       "n": 12,
+       "id": "DOMAIN_G4_MD-domain-pre-13",
+       "n": 13,
        "ccss": [
         "4.MD.A.1"
        ],
@@ -1184,7 +1266,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-12.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-13.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -1209,8 +1291,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-pre-13",
-       "n": 13,
+       "id": "DOMAIN_G4_MD-domain-pre-14",
+       "n": 14,
        "ccss": [
         "4.MD.A.2"
        ],
@@ -1234,7 +1316,7 @@
        "answer_line": "___ g",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-13.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-14.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
@@ -1243,57 +1325,6 @@
         "problem": "You Do 2",
         "helper": "bm",
         "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W21-W28"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G4_MD-domain-pre-14",
-       "n": 14,
-       "ccss": [
-        "4.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.A.2",
-       "prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.",
-       "form_prompt": "A train leaves at 10:48. It arrives at 12:05. Find how long the journey is. The journey is (a) ___ h (b) ___ min. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "1; 17",
-       "accept": [
-        "1; 17",
-        "1, 17"
-       ],
-       "paper_answer": "1 h 17 min",
-       "answer_full": "1 h 17 min",
-       "points": 1,
-       "help": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"A train leaves at 10:48. It arrives at 12:05. Find how long the journey is.\" Point to the picture. Read the answer line: \"The journey is blank h blank min.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The journey is ___ h ___ min.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-pre-14.png",
-       "source_lesson": {
-        "id": "G4_Calculate_with_timetables",
-        "title": "Calculate with timetables",
-        "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "tline",
-        "slug": "g4-calculate-with-timetables"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1517,8 +1548,7 @@
        },
        "pacings": [
         "S",
-        "P",
-        "E"
+        "P"
        ],
        "blocks": [
         {
@@ -1530,58 +1560,6 @@
       {
        "id": "DOMAIN_G4_MD-domain-post-5",
        "n": 5,
-       "ccss": [
-        "4.MD.C.6"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.C.6",
-       "prompt": "Use a protractor. Measure the angle.",
-       "form_prompt": "Use a protractor. Measure the angle. The angle is ___ °.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "110",
-       "accept": [
-        "110"
-       ],
-       "paper_answer": "110°",
-       "answer_full": "110°",
-       "points": 1,
-       "help": "Say: \"Use a protractor. Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use a protractor. Measure the angle.\" Point to the picture. Read the answer line: \"The angle is blank °.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The angle is ___ °.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-5.png",
-       "source_lesson": {
-        "id": "G4_Measure_angles_up_to_180",
-        "title": "Measure angles up to 180°",
-        "url": "/lessons/g4-measure-angles-up-to-180/",
-        "week": "W21",
-        "problem": "Exit ticket 2",
-        "helper": "angle",
-        "slug": "g4-measure-angles-up-to-180"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "120": "110"
-       },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W21-W28"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G4_MD-domain-post-6",
-       "n": 6,
        "ccss": [
         "4.MD.A.3"
        ],
@@ -1606,7 +1584,7 @@
        "answer_line": "___ × ___ = ___ Area = ___ square cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-6.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-5.png",
        "source_lesson": {
         "id": "G4_Area_of_rectangles",
         "title": "Area of rectangles",
@@ -1622,6 +1600,56 @@
         "7": "8",
         "42": "40"
        },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W21-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.A.2",
+       "prompt": "The 07:00 bus leaves Palm Street. Write the time it arrives at School.",
+       "form_prompt": "The 07:00 bus leaves Palm Street. Write the time it arrives at School.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "07:35",
+       "accept": [
+        "07:35"
+       ],
+       "paper_answer": "07:35",
+       "answer_full": "07:35",
+       "points": 1,
+       "help": "Say: \"The 07:00 bus leaves Palm Street. Write the time it arrives at School.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The 07:00 bus leaves Palm Street. Write the time it arrives at School.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-6.png",
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_timetables",
+        "title": "Read and interpret timetables",
+        "url": "/lessons/g4-read-and-interpret-timetables/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "sbus",
+        "slug": "g4-read-and-interpret-timetables"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -1738,6 +1766,54 @@
        "id": "DOMAIN_G4_MD-domain-post-9",
        "n": 9,
        "ccss": [
+        "4.MD.C.6"
+       ],
+       "review": false,
+       "ccss_label": "4.MD.C.6",
+       "prompt": "Estimate the angle.",
+       "form_prompt": "Estimate the angle. about ___ °",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30 (accept 20 to 40)",
+       "points": 1,
+       "help": "Say: \"Estimate the angle.\" Point to the picture. Read the answer line: \"about blank °\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Estimate the angle.\" Point to the picture. Read the answer line: \"about blank °\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "about ___ °",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-9.png",
+       "source_lesson": {
+        "id": "G4_Estimate_angles",
+        "title": "Estimate angles",
+        "url": "/lessons/g4-estimate-angles/",
+        "week": "W23",
+        "problem": "Exit ticket 2",
+        "helper": "angle",
+        "slug": "g4-estimate-angles"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "5",
+         "weeks": "W21-W28"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_MD-domain-post-10",
+       "n": 10,
+       "ccss": [
         "4.MD.C.7"
        ],
        "review": false,
@@ -1760,7 +1836,7 @@
        "answer_line": "90 − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-9.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-10.png",
        "source_lesson": {
         "id": "G4_Angles_are_additive",
         "title": "Angles are additive: find an unknown angle in a decomposed angle",
@@ -1788,45 +1864,45 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-post-10",
-       "n": 10,
+       "id": "DOMAIN_G4_MD-domain-post-11",
+       "n": 11,
        "ccss": [
         "4.MD.C.7"
        ],
        "review": false,
        "ccss_label": "4.MD.C.7",
-       "prompt": "Find angle a.",
-       "form_prompt": "Find angle a. a = ___ °",
+       "prompt": "Find the missing angle.",
+       "form_prompt": "Find the missing angle. 160 − 90 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "55",
+       "answer": "70",
        "accept": [
-        "55"
+        "70"
        ],
-       "paper_answer": "55",
-       "answer_full": "55",
+       "paper_answer": "70°",
+       "answer_full": "70°",
        "points": 1,
-       "help": "Say: \"Find angle a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find angle a.\" Point to the picture. Read the answer line: \"a = blank °\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"160 − 90 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing angle.\" Point to the picture. Read the answer line: \"160 − 90 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a = ___ °",
+       "answer_line": "160 − 90 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-10.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-11.png",
        "source_lesson": {
-        "id": "G4_Calculate_angles_on_a_straight_line",
-        "title": "Calculate angles on a straight line",
-        "url": "/lessons/g4-calculate-angles-on-a-straight-line/",
-        "week": "W25",
+        "id": "G4_Angles_are_additive",
+        "title": "Angles are additive: find an unknown angle in a decomposed angle",
+        "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
+        "week": "W24",
         "problem": "You Do 4",
-        "helper": "sline",
-        "slug": "g4-calculate-angles-on-a-straight-line"
+        "helper": "A",
+        "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "25": "35",
-        "65": "55"
+        "60": "70",
+        "150": "160"
        },
        "pacings": [
         "S",
@@ -1841,8 +1917,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-post-11",
-       "n": 11,
+       "id": "DOMAIN_G4_MD-domain-post-12",
+       "n": 12,
        "ccss": [
         "4.MD.A.1"
        ],
@@ -1866,7 +1942,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-11.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-12.png",
        "source_lesson": {
         "id": "G4_Customary_capacity",
         "title": "Customary capacity: cups, pints, quarts and gallons",
@@ -1891,8 +1967,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-post-12",
-       "n": 12,
+       "id": "DOMAIN_G4_MD-domain-post-13",
+       "n": 13,
        "ccss": [
         "4.MD.A.1"
        ],
@@ -1916,7 +1992,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-12.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-13.png",
        "source_lesson": {
         "id": "G4_Customary_length_and_weight",
         "title": "Customary length and weight - inches, feet, yards, ounces and pounds",
@@ -1941,8 +2017,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G4_MD-domain-post-13",
-       "n": 13,
+       "id": "DOMAIN_G4_MD-domain-post-14",
+       "n": 14,
        "ccss": [
         "4.MD.A.2"
        ],
@@ -1966,7 +2042,7 @@
        "answer_line": "___ a.m.",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-13.png",
+       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-14.png",
        "source_lesson": {
         "id": "G4_Measurement_word_problems",
         "title": "Measurement word problems: distance, time, mass, money and capacity",
@@ -1975,56 +2051,6 @@
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g4-measurement-word-problems-distance-time-mass-money-and-capacity"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "5",
-         "weeks": "W21-W28"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G4_MD-domain-post-14",
-       "n": 14,
-       "ccss": [
-        "4.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "4.MD.A.2",
-       "prompt": "Find the duration from 10:45 to 11:10.",
-       "form_prompt": "Find the duration from 10:45 to 11:10. The duration is ___ minutes.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "25",
-       "accept": [
-        "25"
-       ],
-       "paper_answer": "15 + 10 = 25 minutes",
-       "answer_full": "15 + 10 = 25 minutes",
-       "points": 1,
-       "help": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the duration from 10:45 to 11:10.\" Point to the picture. Read the answer line: \"The duration is blank minutes.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The duration is ___ minutes.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g4-md/img/DOMAIN_G4_MD-domain-post-14.png",
-       "source_lesson": {
-        "id": "G4_Calculate_with_timetables",
-        "title": "Calculate with timetables",
-        "url": "/lessons/g4-calculate-with-timetables/",
-        "week": "W28",
-        "problem": "You Do 1",
-        "helper": "tline",
-        "slug": "g4-calculate-with-timetables"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},

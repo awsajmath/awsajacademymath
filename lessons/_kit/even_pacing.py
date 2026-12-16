@@ -30,6 +30,10 @@ import lock_pacing as L                                   # noqa: E402
 import base_ten_first as B                                # noqa: E402
 
 AIM = {'standard': 4, 'priority': 3, 'essential': 2}
+# Lessons that must stay on Priority and Essential (put back from Standard if missing, never trimmed).
+# Tim 16 Dec 11:20 ("Put decimals back"): the 4.NF.C.6 decimals lessons the G4 Fractions domain exam tests.
+PIN = {'G4': ['Decimals up to 2 decimal places', 'Equivalent fractions and decimals (tenths)',
+              'Equivalent fractions and decimals (hundredths)', 'Equivalent fractions and decimals']}
 
 
 def is_lesson(s):
@@ -80,15 +84,31 @@ def trim(items, n, keep_keys):
     return keep
 
 
+def put_back(G, g, tr, W, items):
+    """Pinned Standard lessons of this block missing from the pacing, inserted in Standard order."""
+    std = [s for w in G['weeks'] for s in lessons(w, 'standard')]
+    order = {L.key(s): i for i, s in reversed(list(enumerate(std)))}
+    have = {L.key(s) for w in G['weeks'] for s in lessons(w, tr)}
+    block = {L.key(s) for wi in W for s in lessons(G['weeks'][wi], 'standard')}
+    for name in PIN.get(g, []):
+        src = next((s for s in std if s.get('n') == name and not s.get('rv')), None)
+        if not src or L.key(src) in have or L.key(src) not in block: continue
+        i = order[L.key(src)]
+        at = sum(1 for x in items if order.get(L.key(x), -1) <= i)
+        items.insert(at, json.loads(json.dumps(src)))
+    return items
+
+
 def even(P, g, log):
     G = P['grades'][g]; G['_g'] = g
     ess_keys = set()
+    pins = {L.key(s) for w in G['weeks'] for s in lessons(w, 'standard') if s.get('n') in PIN.get(g, [])}
     for tr in ('essential', 'priority'):
         for d, W in blocks(G):
             if not W: continue
-            items = [s for wi in W for s in lessons(G['weeks'][wi], tr)]
+            items = put_back(G, g, tr, W, [s for wi in W for s in lessons(G['weeks'][wi], tr)])
             caps = [cap(P, G['weeks'][wi], tr) for wi in W]
-            keep = trim(items, sum(caps), ess_keys if tr == 'priority' else set())
+            keep = trim(items, sum(caps), (ess_keys if tr == 'priority' else set()) | pins)
             gone = [s for s in items if not any(s is k for k in keep)]
             if len(keep) > sum(caps):
                 log.append(f'{g} {tr} {d}: {len(keep)} lessons for {sum(caps)} places (each is the only one for a code)')
@@ -138,7 +158,9 @@ def main():
     print(sum('off:' in l for l in log), 'lessons taken off Priority/Essential')
     Pj = json.load(open(L.PJ, encoding='utf-8')); log2 = []; patch(Pj, log2)
     if dry: print('dry run: nothing written'); return
-    open(os.path.join(HERE, 'even_pacing_log.txt'), 'w', encoding='utf-8').write('\n'.join(log) + '\n')
+    if log:   # each run that changes something adds its list (the first run, 16 Dec: 202 lessons)
+        open(os.path.join(HERE, 'even_pacing_log.txt'), 'a', encoding='utf-8').write(
+            '# run ' + ', '.join(f'{g}: {", ".join(n)}' for g, n in PIN.items()) + ' pinned\n' + '\n'.join(log) + '\n')
     blob = base64.b64encode(gzip.compress(json.dumps(D, ensure_ascii=False, separators=(',', ':')).encode('utf-8'), 9, mtime=0)).decode()
     open(L.SITE, 'w', encoding='utf-8').write(text[:m.start(2)] + blob + text[m.end(2):])
     json.dump(Pj, open(L.PJ, 'w', encoding='utf-8'), ensure_ascii=False)

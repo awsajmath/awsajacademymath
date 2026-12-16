@@ -904,7 +904,7 @@
     {
      "id": "G1_Recognise_a_half",
      "title": "Recognize a half",
-     "week": "W11",
+     "week": "W12",
      "codes": [
       "1.G.A.3"
      ],
@@ -913,7 +913,7 @@
     {
      "id": "G1_Find_a_half",
      "title": "Find a half",
-     "week": "W11",
+     "week": "W12",
      "codes": [
       "1.G.A.3"
      ],
@@ -931,44 +931,26 @@
     {
      "id": "G1_Find_a_quarter",
      "title": "Find a quarter",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.3"
      ],
      "tested": true
-    },
-    {
-     "id": "G1_Find_the_whole",
-     "title": "Find the whole",
-     "week": "W12",
-     "codes": [
-      "1.G.A.3"
-     ],
-     "tested": false
     },
     {
      "id": "G1_Unit_fractions",
      "title": "Unit fractions",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.3",
       "3.NF.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G1_Recognise_three_quarters",
-     "title": "Recognize three quarters",
-     "week": "W13",
-     "codes": [
-      "1.G.A.3"
      ],
      "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 17,
+    "warn": 14,
     "findings": [
      {
       "level": "WARN",
@@ -1014,12 +996,6 @@
      },
      {
       "level": "WARN",
-      "where": "G1.G.2 Priority pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Recognise_three_quarters as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G1.G.2 Priority post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G1_Introduction_to_parts_and_whole as the lesson has it"
@@ -1059,18 +1035,6 @@
       "where": "G1.G.2 Priority post 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G1_Unit_fractions as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.G.2 Priority post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Recognise_three_quarters as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.G.2 Priority",
-      "rule": "sampled",
-      "msg": "\"Find the whole\" (G1_Find_the_whole, W12) has no problem that makes an assessment item"
      }
     ]
    },
@@ -1080,7 +1044,7 @@
      "paper": "g1-fractions/priority-pre.pdf",
      "key": "g1-fractions/priority-pre-key.pdf",
      "pages": 5,
-     "minutes": 8,
+     "minutes": 7,
      "items": [
       {
        "id": "G1_G_2-priority-pre-1",
@@ -1194,7 +1158,7 @@
         "id": "G1_Recognise_a_half",
         "title": "Recognize a half",
         "url": "/lessons/g1-recognise-a-half/",
-        "week": "W11",
+        "week": "W12",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -1232,7 +1196,7 @@
         "id": "G1_Find_a_half",
         "title": "Find a half",
         "url": "/lessons/g1-find-a-half/",
-        "week": "W11",
+        "week": "W12",
         "problem": "Exit ticket 1",
         "helper": "plates"
        },
@@ -1314,7 +1278,7 @@
         "id": "G1_Find_a_quarter",
         "title": "Find a quarter",
         "url": "/lessons/g1-find-a-quarter/",
-        "week": "W12",
+        "week": "W13",
         "problem": "You Do 6",
         "helper": "bar_parts"
        },
@@ -1352,52 +1316,8 @@
         "id": "G1_Unit_fractions",
         "title": "Unit fractions",
         "url": "/lessons/g1-unit-fractions/",
-        "week": "W12",
-        "problem": "Exit ticket 1",
-        "helper": "circle_parts"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_G_2-priority-pre-8",
-       "n": 8,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.3",
-       "prompt": "3 parts are shaded. How much is not shaded? Circle it.",
-       "form_prompt": "3 parts are shaded. How much is not shaded? Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) one quarter",
-        "b) three quarters",
-        "c) one whole"
-       ],
-       "answer": "a) one quarter",
-       "accept": [
-        "a) one quarter",
-        "a",
-        "one quarter"
-       ],
-       "paper_answer": "a) one quarter",
-       "answer_full": "a) one quarter",
-       "points": 1,
-       "help": "Say: \"3 parts are shaded. How much is not shaded? Circle it.\" Point to the picture. Read the choices: \"a) one quarter\", \"b) three quarters\", \"c) one whole\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"3 parts are shaded. How much is not shaded? Circle it.\" Point to the picture. Read the choices: \"a) one quarter\", \"b) three quarters\", \"c) one whole\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) one quarter b) three quarters c) one whole",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-pre-8.png",
-       "source_lesson": {
-        "id": "G1_Recognise_three_quarters",
-        "title": "Recognize three quarters",
-        "url": "/lessons/g1-recognise-three-quarters/",
         "week": "W13",
-        "problem": "Exit ticket 2",
+        "problem": "Exit ticket 1",
         "helper": "circle_parts"
        },
        "how": "as in the lesson, no number to change",
@@ -1405,14 +1325,14 @@
       }
      ],
      "part1_items": 2,
-     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 10"
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 9"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g1-fractions/priority-post.pdf",
      "key": "g1-fractions/priority-post-key.pdf",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 7,
      "items": [
       {
        "id": "G1_G_2-priority-post-1",
@@ -1529,7 +1449,7 @@
         "id": "G1_Recognise_a_half",
         "title": "Recognize a half",
         "url": "/lessons/g1-recognise-a-half/",
-        "week": "W11",
+        "week": "W12",
         "problem": "You Do 1",
         "helper": "kite2"
        },
@@ -1567,7 +1487,7 @@
         "id": "G1_Find_a_half",
         "title": "Find a half",
         "url": "/lessons/g1-find-a-half/",
-        "week": "W11",
+        "week": "W12",
         "problem": "Exit ticket 2",
         "helper": "numbar"
        },
@@ -1644,7 +1564,7 @@
         "id": "G1_Find_a_quarter",
         "title": "Find a quarter",
         "url": "/lessons/g1-find-a-quarter/",
-        "week": "W12",
+        "week": "W13",
         "problem": "You Do 7",
         "helper": "numbar"
        },
@@ -1683,47 +1603,9 @@
         "id": "G1_Unit_fractions",
         "title": "Unit fractions",
         "url": "/lessons/g1-unit-fractions/",
-        "week": "W12",
-        "problem": "You Do 1",
-        "helper": "kite2"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_G_2-priority-post-8",
-       "n": 8,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.3",
-       "prompt": "Count the shaded quarters.",
-       "form_prompt": "Count the shaded quarters. ___ quarters",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3 quarters",
-       "answer_full": "3 quarters",
-       "points": 1,
-       "help": "Say: \"Count the shaded quarters.\" Point to the picture. Read the answer line: \"blank quarters\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the shaded quarters.\" Point to the picture. Read the answer line: \"blank quarters\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ quarters",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-fractions/img/G1_G_2-priority-post-8.png",
-       "source_lesson": {
-        "id": "G1_Recognise_three_quarters",
-        "title": "Recognize three quarters",
-        "url": "/lessons/g1-recognise-three-quarters/",
         "week": "W13",
         "problem": "You Do 1",
-        "helper": "bar4"
+        "helper": "kite2"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1785,20 +1667,11 @@
     {
      "id": "G1_Find_a_quarter",
      "title": "Find a quarter",
-     "week": "W12",
+     "week": "W13",
      "codes": [
       "1.G.A.3"
      ],
      "tested": true
-    },
-    {
-     "id": "G1_Find_the_whole",
-     "title": "Find the whole",
-     "week": "W12",
-     "codes": [
-      "1.G.A.3"
-     ],
-     "tested": false
     },
     {
      "id": "G1_Unit_fractions",
@@ -1809,20 +1682,11 @@
       "3.NF.A.1"
      ],
      "tested": true
-    },
-    {
-     "id": "G1_Recognise_three_quarters",
-     "title": "Recognize three quarters",
-     "week": "W13",
-     "codes": [
-      "1.G.A.3"
-     ],
-     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 17,
+    "warn": 14,
     "findings": [
      {
       "level": "WARN",
@@ -1868,12 +1732,6 @@
      },
      {
       "level": "WARN",
-      "where": "G1.G.2 Essential pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Recognise_three_quarters as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G1.G.2 Essential post 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G1_Introduction_to_parts_and_whole as the lesson has it"
@@ -1913,18 +1771,6 @@
       "where": "G1.G.2 Essential post 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G1_Unit_fractions as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.G.2 Essential post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Recognise_three_quarters as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.G.2 Essential",
-      "rule": "sampled",
-      "msg": "\"Find the whole\" (G1_Find_the_whole, W12) has no problem that makes an assessment item"
      }
     ]
    },
@@ -1934,7 +1780,7 @@
      "paper": "g1-fractions/essential-pre.pdf",
      "key": "g1-fractions/essential-pre-key.pdf",
      "pages": 5,
-     "minutes": 8,
+     "minutes": 7,
      "items": [
       {
        "id": "G1_G_2-essential-pre-1",
@@ -2168,7 +2014,7 @@
         "id": "G1_Find_a_quarter",
         "title": "Find a quarter",
         "url": "/lessons/g1-find-a-quarter/",
-        "week": "W12",
+        "week": "W13",
         "problem": "You Do 6",
         "helper": "bar_parts"
        },
@@ -2212,61 +2058,17 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "G1_G_2-essential-pre-8",
-       "n": 8,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.3",
-       "prompt": "3 parts are shaded. How much is not shaded? Circle it.",
-       "form_prompt": "3 parts are shaded. How much is not shaded? Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) one quarter",
-        "b) three quarters",
-        "c) one whole"
-       ],
-       "answer": "a) one quarter",
-       "accept": [
-        "a) one quarter",
-        "a",
-        "one quarter"
-       ],
-       "paper_answer": "a) one quarter",
-       "answer_full": "a) one quarter",
-       "points": 1,
-       "help": "Say: \"3 parts are shaded. How much is not shaded? Circle it.\" Point to the picture. Read the choices: \"a) one quarter\", \"b) three quarters\", \"c) one whole\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"3 parts are shaded. How much is not shaded? Circle it.\" Point to the picture. Read the choices: \"a) one quarter\", \"b) three quarters\", \"c) one whole\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) one quarter b) three quarters c) one whole",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-pre-8.png",
-       "source_lesson": {
-        "id": "G1_Recognise_three_quarters",
-        "title": "Recognize three quarters",
-        "url": "/lessons/g1-recognise-three-quarters/",
-        "week": "W13",
-        "problem": "Exit ticket 2",
-        "helper": "circle_parts"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
       }
      ],
      "part1_items": 2,
-     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 10"
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 9"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g1-fractions/essential-post.pdf",
      "key": "g1-fractions/essential-post-key.pdf",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 7,
      "items": [
       {
        "id": "G1_G_2-essential-post-1",
@@ -2498,7 +2300,7 @@
         "id": "G1_Find_a_quarter",
         "title": "Find a quarter",
         "url": "/lessons/g1-find-a-quarter/",
-        "week": "W12",
+        "week": "W13",
         "problem": "You Do 7",
         "helper": "numbar"
        },
@@ -2540,44 +2342,6 @@
         "week": "W13",
         "problem": "You Do 1",
         "helper": "kite2"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_G_2-essential-post-8",
-       "n": 8,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.3",
-       "prompt": "Count the shaded quarters.",
-       "form_prompt": "Count the shaded quarters. ___ quarters",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
-       ],
-       "paper_answer": "3 quarters",
-       "answer_full": "3 quarters",
-       "points": 1,
-       "help": "Say: \"Count the shaded quarters.\" Point to the picture. Read the answer line: \"blank quarters\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the shaded quarters.\" Point to the picture. Read the answer line: \"blank quarters\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ quarters",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-fractions/img/G1_G_2-essential-post-8.png",
-       "source_lesson": {
-        "id": "G1_Recognise_three_quarters",
-        "title": "Recognize three quarters",
-        "url": "/lessons/g1-recognise-three-quarters/",
-        "week": "W13",
-        "problem": "You Do 1",
-        "helper": "bar4"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}

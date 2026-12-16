@@ -45,7 +45,7 @@
     {
      "id": "G2_Apply_number_bonds_within_10",
      "title": "Apply number bonds within 10",
-     "week": "W26",
+     "week": "W27",
      "codes": [
       "2.OA.B.2"
      ],
@@ -248,7 +248,7 @@
       "level": "WARN",
       "where": "DOMAIN.G2.OA Domain",
       "rule": "sampled",
-      "msg": "\"Apply number bonds within 10\" (G2_Apply_number_bonds_within_10, W26) has no problem that makes an assessment item"
+      "msg": "\"Apply number bonds within 10\" (G2_Apply_number_bonds_within_10, W27) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",

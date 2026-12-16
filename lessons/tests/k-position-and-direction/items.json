@@ -809,7 +809,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W18",
+   "test_week": "W19",
    "lessons": [
     {
      "id": "K_Describe_turns",
@@ -841,7 +841,7 @@
     {
      "id": "K_Describe_position_above_and_below",
      "title": "Describe position - above and below",
-     "week": "W18",
+     "week": "W19",
      "codes": [
       "K.G.A.1"
      ],
@@ -1217,7 +1217,7 @@
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W18",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "stack_v"
        },
@@ -1255,7 +1255,7 @@
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W18",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "draw_space"
        },
@@ -1539,7 +1539,7 @@
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "stack_v"
        },
@@ -1577,7 +1577,7 @@
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 2",
         "helper": "shelf"
        },
@@ -1591,7 +1591,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W18",
+   "test_week": "W19",
    "lessons": [
     {
      "id": "K_Describe_turns",
@@ -1614,7 +1614,7 @@
     {
      "id": "K_Describe_position_forwards_and_backwards",
      "title": "Describe position - forwards and backwards",
-     "week": "W18",
+     "week": "W19",
      "codes": [
       "K.G.A.1"
      ],
@@ -1623,7 +1623,7 @@
     {
      "id": "K_Describe_position_above_and_below",
      "title": "Describe position - above and below",
-     "week": "W18",
+     "week": "W19",
      "codes": [
       "K.G.A.1"
      ],
@@ -1923,7 +1923,7 @@
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W18",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "track"
        },
@@ -1961,7 +1961,7 @@
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W18",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "track"
        },
@@ -1999,7 +1999,7 @@
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W18",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "stack_v"
        },
@@ -2037,7 +2037,7 @@
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W18",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "draw_space"
        },
@@ -2245,7 +2245,7 @@
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "track"
        },
@@ -2283,7 +2283,7 @@
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 2",
         "helper": "track"
        },
@@ -2321,7 +2321,7 @@
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "stack_v"
        },
@@ -2359,7 +2359,7 @@
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W18",
+        "week": "W19",
         "problem": "You Do 2",
         "helper": "shelf"
        },

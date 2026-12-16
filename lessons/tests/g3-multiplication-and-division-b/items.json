@@ -873,7 +873,7 @@
     {
      "id": "G3_Multiply_by_10",
      "title": "Multiply by 10",
-     "week": "W03",
+     "week": "W02",
      "codes": [
       "3.NBT.A.3",
       "4.NBT.A.1"
@@ -883,28 +883,10 @@
     {
      "id": "G3_Related_facts_multiplication_and_division",
      "title": "Related facts - multiplication and division",
-     "week": "W03",
+     "week": "W02",
      "codes": [
       "3.NBT.A.3",
       "3.OA.B.6"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G3_Multiply_by_1_and_0",
-     "title": "Multiply by 1 and 0",
-     "week": "W09",
-     "codes": [
-      "3.OA.B.5"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G3_One_step_multiplication_and_division_word_problems",
-     "title": "One-step multiplication and division word problems",
-     "week": "W09",
-     "codes": [
-      "3.OA.A.3"
      ],
      "tested": true
     },
@@ -919,12 +901,11 @@
      "tested": true
     },
     {
-     "id": "G3_Use_factor_pairs",
-     "title": "Use factor pairs",
-     "week": "W10",
+     "id": "G3_One_step_multiplication_and_division_word_problems",
+     "title": "One-step multiplication and division word problems",
+     "week": "W09",
      "codes": [
-      "3.OA.B.5",
-      "4.OA.B.4"
+      "3.OA.A.3"
      ],
      "tested": true
     },
@@ -951,7 +932,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 6,
     "findings": [
      {
       "level": "WARN",
@@ -961,19 +942,13 @@
      },
      {
       "level": "WARN",
-      "where": "G3.OA.2 Priority pre 5",
+      "where": "G3.OA.2 Priority pre 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.2 Priority pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Use_factor_pairs as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.OA.2 Priority pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
      },
@@ -985,19 +960,13 @@
      },
      {
       "level": "WARN",
-      "where": "G3.OA.2 Priority post 5",
+      "where": "G3.OA.2 Priority post 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G3.OA.2 Priority post 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Use_factor_pairs as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G3.OA.2 Priority post 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
      }
@@ -1009,7 +978,7 @@
      "paper": "g3-multiplication-and-division-b/priority-pre.pdf",
      "key": "g3-multiplication-and-division-b/priority-pre-key.pdf",
      "pages": 6,
-     "minutes": 8,
+     "minutes": 6,
      "items": [
       {
        "id": "G3_OA_2-priority-pre-1",
@@ -1042,7 +1011,7 @@
         "id": "G3_Multiply_by_10",
         "title": "Multiply by 10",
         "url": "/lessons/g3-multiply-by-10/",
-        "week": "W03",
+        "week": "W02",
         "problem": "You Do 5",
         "helper": "pvx"
        },
@@ -1086,7 +1055,7 @@
         "id": "G3_Related_facts_multiplication_and_division",
         "title": "Related facts - multiplication and division",
         "url": "/lessons/g3-related-facts-multiplication-and-division/",
-        "week": "W03",
+        "week": "W02",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1097,42 +1066,40 @@
        "id": "G3_OA_2-priority-pre-3",
        "n": 3,
        "ccss": [
-        "3.OA.B.5"
+        "3.OA.A.4"
        ],
        "review": false,
-       "ccss_label": "3.OA.B.5",
-       "prompt": "Write a multiplication for the strawberries.",
-       "form_prompt": "Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "ccss_label": "3.OA.A.4",
+       "prompt": "Write the factor pair.",
+       "form_prompt": "Write the factor pair. (a) ___ × (b) ___ = 12 Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; 1; 6",
+       "answer": "3; 4",
        "accept": [
-        "6; 1; 6",
-        "6, 1, 6"
+        "3; 4",
+        "3, 4"
        ],
-       "paper_answer": "6 × 1 = 6",
-       "answer_full": "6 × 1 = 6",
+       "paper_answer": "3 × 4 = 12",
+       "answer_full": "3 × 4 = 12 (or 4 × 3)",
        "points": 1,
-       "help": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the factor pair.\" Point to the picture. Read the answer line: \"blank × blank = 12\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the factor pair.\" Point to the picture. Read the answer line: \"blank × blank = 12\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ × ___ = 12",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-3.png",
        "source_lesson": {
-        "id": "G3_Multiply_by_1_and_0",
-        "title": "Multiply by 1 and 0",
-        "url": "/lessons/g3-multiply-by-1-and-0/",
+        "id": "G3_Factor_pairs",
+        "title": "Factor pairs",
+        "url": "/lessons/g3-factor-pairs/",
         "week": "W09",
         "problem": "You Do 1",
-        "helper": "plates"
+        "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "6"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_2-priority-pre-4",
@@ -1180,84 +1147,6 @@
        "id": "G3_OA_2-priority-pre-5",
        "n": 5,
        "ccss": [
-        "3.OA.A.4"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.A.4",
-       "prompt": "Write the factor pair.",
-       "form_prompt": "Write the factor pair. (a) ___ × (b) ___ = 12 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3; 4",
-       "accept": [
-        "3; 4",
-        "3, 4"
-       ],
-       "paper_answer": "3 × 4 = 12",
-       "answer_full": "3 × 4 = 12 (or 4 × 3)",
-       "points": 1,
-       "help": "Say: \"Write the factor pair.\" Point to the picture. Read the answer line: \"blank × blank = 12\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the factor pair.\" Point to the picture. Read the answer line: \"blank × blank = 12\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ × ___ = 12",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-5.png",
-       "source_lesson": {
-        "id": "G3_Factor_pairs",
-        "title": "Factor pairs",
-        "url": "/lessons/g3-factor-pairs/",
-        "week": "W09",
-        "problem": "You Do 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_OA_2-priority-pre-6",
-       "n": 6,
-       "ccss": [
-        "3.OA.B.5"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.5",
-       "prompt": "Use the array. Complete.",
-       "form_prompt": "Use the array. Complete. 7 × 9 = 7 × 3 × (a) ___ = 21 × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3; 3; 63",
-       "accept": [
-        "3; 3; 63",
-        "3, 3, 63"
-       ],
-       "paper_answer": "7 × 9 = 7 × 3 × 3 = 21 × 3 = 63",
-       "answer_full": "7 × 9 = 7 × 3 × 3 = 21 × 3 = 63",
-       "points": 1,
-       "help": "Say: \"Use the array. Complete.\" Point to the picture. Read the answer line: \"7 × 9 = 7 × 3 × blank = 21 × blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the array. Complete.\" Point to the picture. Read the answer line: \"7 × 9 = 7 × 3 × blank = 21 × blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "7 × 9 = 7 × 3 × ___ = 21 × ___ = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-6.png",
-       "source_lesson": {
-        "id": "G3_Use_factor_pairs",
-        "title": "Use factor pairs",
-        "url": "/lessons/g3-use-factor-pairs/",
-        "week": "W10",
-        "problem": "You Do 1",
-        "helper": "array"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_OA_2-priority-pre-7",
-       "n": 7,
-       "ccss": [
         "3.OA.A.3",
         "3.OA.D.8"
        ],
@@ -1299,8 +1188,8 @@
        }
       },
       {
-       "id": "G3_OA_2-priority-pre-8",
-       "n": 8,
+       "id": "G3_OA_2-priority-pre-6",
+       "n": 6,
        "ccss": [
         "3.OA.B.5"
        ],
@@ -1324,7 +1213,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-8.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-pre-6.png",
        "source_lesson": {
         "id": "G3_Divide_2digit_by_1digit_1",
         "title": "Divide a 2-digit number by a 1-digit number (1)",
@@ -1338,14 +1227,14 @@
       }
      ],
      "part1_items": 10,
-     "paper_numbers": "Part 1: 1 to 10; Part 2 (these items): 11 to 18"
+     "paper_numbers": "Part 1: 1 to 10; Part 2 (these items): 11 to 16"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g3-multiplication-and-division-b/priority-post.pdf",
      "key": "g3-multiplication-and-division-b/priority-post-key.pdf",
-     "pages": 3,
-     "minutes": 8,
+     "pages": 2,
+     "minutes": 6,
      "items": [
       {
        "id": "G3_OA_2-priority-post-1",
@@ -1378,7 +1267,7 @@
         "id": "G3_Multiply_by_10",
         "title": "Multiply by 10",
         "url": "/lessons/g3-multiply-by-10/",
-        "week": "W03",
+        "week": "W02",
         "problem": "You Do 5",
         "helper": "pvx"
        },
@@ -1420,7 +1309,7 @@
         "id": "G3_Related_facts_multiplication_and_division",
         "title": "Related facts - multiplication and division",
         "url": "/lessons/g3-related-facts-multiplication-and-division/",
-        "week": "W03",
+        "week": "W02",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1431,42 +1320,39 @@
        "id": "G3_OA_2-priority-post-3",
        "n": 3,
        "ccss": [
-        "3.OA.B.5"
+        "3.OA.A.4"
        ],
        "review": false,
-       "ccss_label": "3.OA.B.5",
-       "prompt": "Write a multiplication for the strawberries.",
-       "form_prompt": "Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "3.OA.A.4",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 3 × ___ = 18",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "7; 1; 7",
+       "answer": "6",
        "accept": [
-        "7; 1; 7",
-        "7, 1, 7"
+        "6"
        ],
-       "paper_answer": "7 × 1 = 7",
-       "answer_full": "7 × 1 = 7",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "3 × ___ = 18",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-3.png",
        "source_lesson": {
-        "id": "G3_Multiply_by_1_and_0",
-        "title": "Multiply by 1 and 0",
-        "url": "/lessons/g3-multiply-by-1-and-0/",
+        "id": "G3_Factor_pairs",
+        "title": "Factor pairs",
+        "url": "/lessons/g3-factor-pairs/",
         "week": "W09",
-        "problem": "You Do 1",
-        "helper": "plates"
+        "problem": "You Do 3",
+        "helper": ""
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "7"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G3_OA_2-priority-post-4",
@@ -1514,83 +1400,6 @@
        "id": "G3_OA_2-priority-post-5",
        "n": 5,
        "ccss": [
-        "3.OA.A.4"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.A.4",
-       "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 3 × ___ = 18",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6",
-       "answer_full": "6",
-       "points": 1,
-       "help": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"3 × blank = 18\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3 × ___ = 18",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-5.png",
-       "source_lesson": {
-        "id": "G3_Factor_pairs",
-        "title": "Factor pairs",
-        "url": "/lessons/g3-factor-pairs/",
-        "week": "W09",
-        "problem": "You Do 3",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_OA_2-priority-post-6",
-       "n": 6,
-       "ccss": [
-        "3.OA.B.5"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.5",
-       "prompt": "Split 12 into 2 × 6. Complete.",
-       "form_prompt": "Split 12 into 2 × 6. Complete. 12 × 7 = 2 × 6 × 7 = 2 × (a) ___ = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "42; 84",
-       "accept": [
-        "42; 84",
-        "42, 84"
-       ],
-       "paper_answer": "12 × 7 = 2 × 6 × 7 = 2 × 42 = 84",
-       "answer_full": "12 × 7 = 2 × 6 × 7 = 2 × 42 = 84",
-       "points": 1,
-       "help": "Say: \"Split 12 into 2 × 6. Complete.\" Point to the picture. Read the answer line: \"12 × 7 = 2 × 6 × 7 = 2 × blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Split 12 into 2 × 6. Complete.\" Point to the picture. Read the answer line: \"12 × 7 = 2 × 6 × 7 = 2 × blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "12 × 7 = 2 × 6 × 7 = 2 × ___ = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-6.png",
-       "source_lesson": {
-        "id": "G3_Use_factor_pairs",
-        "title": "Use factor pairs",
-        "url": "/lessons/g3-use-factor-pairs/",
-        "week": "W10",
-        "problem": "You Do 2",
-        "helper": "rainbow"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G3_OA_2-priority-post-7",
-       "n": 7,
-       "ccss": [
         "3.OA.A.3",
         "3.OA.D.8"
        ],
@@ -1632,8 +1441,8 @@
        }
       },
       {
-       "id": "G3_OA_2-priority-post-8",
-       "n": 8,
+       "id": "G3_OA_2-priority-post-6",
+       "n": 6,
        "ccss": [
         "3.OA.B.5"
        ],
@@ -1657,7 +1466,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-8.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-priority-post-6.png",
        "source_lesson": {
         "id": "G3_Divide_2digit_by_1digit_1",
         "title": "Divide a 2-digit number by a 1-digit number (1)",
@@ -1681,7 +1490,7 @@
     {
      "id": "G3_Multiply_by_10",
      "title": "Multiply by 10",
-     "week": "W03",
+     "week": "W02",
      "codes": [
       "3.NBT.A.3",
       "4.NBT.A.1"
@@ -1691,19 +1500,10 @@
     {
      "id": "G3_Related_facts_multiplication_and_division",
      "title": "Related facts - multiplication and division",
-     "week": "W03",
+     "week": "W02",
      "codes": [
       "3.NBT.A.3",
       "3.OA.B.6"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G3_Multiply_by_1_and_0",
-     "title": "Multiply by 1 and 0",
-     "week": "W09",
-     "codes": [
-      "3.OA.B.5"
      ],
      "tested": true
     },
@@ -1719,7 +1519,7 @@
     {
      "id": "G3_Factor_pairs",
      "title": "Factor pairs",
-     "week": "W09",
+     "week": "W12",
      "codes": [
       "3.OA.A.4",
       "4.OA.B.4"
@@ -1749,13 +1549,13 @@
      },
      {
       "level": "WARN",
-      "where": "G3.OA.2 Essential pre 5",
+      "where": "G3.OA.2 Essential pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G3.OA.2 Essential pre 6",
+      "where": "G3.OA.2 Essential pre 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
      },
@@ -1767,13 +1567,13 @@
      },
      {
       "level": "WARN",
-      "where": "G3.OA.2 Essential post 5",
+      "where": "G3.OA.2 Essential post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G3_Factor_pairs as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G3.OA.2 Essential post 6",
+      "where": "G3.OA.2 Essential post 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Divide_2digit_by_1digit_1 as the lesson has it"
      }
@@ -1784,8 +1584,8 @@
      "name": "Pre-assessment",
      "paper": "g3-multiplication-and-division-b/essential-pre.pdf",
      "key": "g3-multiplication-and-division-b/essential-pre-key.pdf",
-     "pages": 6,
-     "minutes": 6,
+     "pages": 5,
+     "minutes": 5,
      "items": [
       {
        "id": "G3_OA_2-essential-pre-1",
@@ -1818,7 +1618,7 @@
         "id": "G3_Multiply_by_10",
         "title": "Multiply by 10",
         "url": "/lessons/g3-multiply-by-10/",
-        "week": "W03",
+        "week": "W02",
         "problem": "You Do 5",
         "helper": "pvx"
        },
@@ -1862,7 +1662,7 @@
         "id": "G3_Related_facts_multiplication_and_division",
         "title": "Related facts - multiplication and division",
         "url": "/lessons/g3-related-facts-multiplication-and-division/",
-        "week": "W03",
+        "week": "W02",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1872,47 +1672,6 @@
       {
        "id": "G3_OA_2-essential-pre-3",
        "n": 3,
-       "ccss": [
-        "3.OA.B.5"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.5",
-       "prompt": "Write a multiplication for the strawberries.",
-       "form_prompt": "Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "6; 1; 6",
-       "accept": [
-        "6; 1; 6",
-        "6, 1, 6"
-       ],
-       "paper_answer": "6 × 1 = 6",
-       "answer_full": "6 × 1 = 6",
-       "points": 1,
-       "help": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-3.png",
-       "source_lesson": {
-        "id": "G3_Multiply_by_1_and_0",
-        "title": "Multiply by 1 and 0",
-        "url": "/lessons/g3-multiply-by-1-and-0/",
-        "week": "W09",
-        "problem": "You Do 1",
-        "helper": "plates"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "6"
-       }
-      },
-      {
-       "id": "G3_OA_2-essential-pre-4",
-       "n": 4,
        "ccss": [
         "3.OA.A.3"
        ],
@@ -1936,7 +1695,7 @@
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-4.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_One_step_multiplication_and_division_word_problems",
         "title": "One-step multiplication and division word problems",
@@ -1953,8 +1712,8 @@
        }
       },
       {
-       "id": "G3_OA_2-essential-pre-5",
-       "n": 5,
+       "id": "G3_OA_2-essential-pre-4",
+       "n": 4,
        "ccss": [
         "3.OA.A.4"
        ],
@@ -1979,12 +1738,12 @@
        "answer_line": "___ × ___ = 12",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-5.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-4.png",
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",
         "url": "/lessons/g3-factor-pairs/",
-        "week": "W09",
+        "week": "W12",
         "problem": "You Do 1",
         "helper": ""
        },
@@ -1992,8 +1751,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_OA_2-essential-pre-6",
-       "n": 6,
+       "id": "G3_OA_2-essential-pre-5",
+       "n": 5,
        "ccss": [
         "3.OA.B.5"
        ],
@@ -2017,7 +1776,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-6.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-pre-5.png",
        "source_lesson": {
         "id": "G3_Divide_2digit_by_1digit_1",
         "title": "Divide a 2-digit number by a 1-digit number (1)",
@@ -2031,14 +1790,14 @@
       }
      ],
      "part1_items": 10,
-     "paper_numbers": "Part 1: 1 to 10; Part 2 (these items): 11 to 16"
+     "paper_numbers": "Part 1: 1 to 10; Part 2 (these items): 11 to 15"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g3-multiplication-and-division-b/essential-post.pdf",
      "key": "g3-multiplication-and-division-b/essential-post-key.pdf",
      "pages": 2,
-     "minutes": 6,
+     "minutes": 5,
      "items": [
       {
        "id": "G3_OA_2-essential-post-1",
@@ -2071,7 +1830,7 @@
         "id": "G3_Multiply_by_10",
         "title": "Multiply by 10",
         "url": "/lessons/g3-multiply-by-10/",
-        "week": "W03",
+        "week": "W02",
         "problem": "You Do 5",
         "helper": "pvx"
        },
@@ -2113,7 +1872,7 @@
         "id": "G3_Related_facts_multiplication_and_division",
         "title": "Related facts - multiplication and division",
         "url": "/lessons/g3-related-facts-multiplication-and-division/",
-        "week": "W03",
+        "week": "W02",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -2123,47 +1882,6 @@
       {
        "id": "G3_OA_2-essential-post-3",
        "n": 3,
-       "ccss": [
-        "3.OA.B.5"
-       ],
-       "review": false,
-       "ccss_label": "3.OA.B.5",
-       "prompt": "Write a multiplication for the strawberries.",
-       "form_prompt": "Write a multiplication for the strawberries. (a) ___ × (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "7; 1; 7",
-       "accept": [
-        "7; 1; 7",
-        "7, 1, 7"
-       ],
-       "paper_answer": "7 × 1 = 7",
-       "answer_full": "7 × 1 = 7",
-       "points": 1,
-       "help": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write a multiplication for the strawberries.\" Point to the picture. Read the answer line: \"blank × blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-3.png",
-       "source_lesson": {
-        "id": "G3_Multiply_by_1_and_0",
-        "title": "Multiply by 1 and 0",
-        "url": "/lessons/g3-multiply-by-1-and-0/",
-        "week": "W09",
-        "problem": "You Do 1",
-        "helper": "plates"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "7"
-       }
-      },
-      {
-       "id": "G3_OA_2-essential-post-4",
-       "n": 4,
        "ccss": [
         "3.OA.A.3"
        ],
@@ -2187,7 +1905,7 @@
        "answer_line": "Write: ___ × ___ = ___ Solve: There are ___ chairs.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-4.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-3.png",
        "source_lesson": {
         "id": "G3_One_step_multiplication_and_division_word_problems",
         "title": "One-step multiplication and division word problems",
@@ -2204,8 +1922,8 @@
        }
       },
       {
-       "id": "G3_OA_2-essential-post-5",
-       "n": 5,
+       "id": "G3_OA_2-essential-post-4",
+       "n": 4,
        "ccss": [
         "3.OA.A.4"
        ],
@@ -2229,12 +1947,12 @@
        "answer_line": "3 × ___ = 18",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-5.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-4.png",
        "source_lesson": {
         "id": "G3_Factor_pairs",
         "title": "Factor pairs",
         "url": "/lessons/g3-factor-pairs/",
-        "week": "W09",
+        "week": "W12",
         "problem": "You Do 3",
         "helper": ""
        },
@@ -2242,8 +1960,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G3_OA_2-essential-post-6",
-       "n": 6,
+       "id": "G3_OA_2-essential-post-5",
+       "n": 5,
        "ccss": [
         "3.OA.B.5"
        ],
@@ -2267,7 +1985,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-6.png",
+       "image": "/lessons/tests/g3-multiplication-and-division-b/img/G3_OA_2-essential-post-5.png",
        "source_lesson": {
         "id": "G3_Divide_2digit_by_1digit_1",
         "title": "Divide a 2-digit number by a 1-digit number (1)",

@@ -562,8 +562,8 @@
      "key": "quiz-k-priority/w03-key.pdf",
      "html": "quiz-k-priority/w03.html",
      "key_html": "quiz-k-priority/w03-key.html",
-     "pages": 3,
-     "minutes": 9,
+     "pages": 2,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -582,17 +582,18 @@
        "slug": "k-compare-groups-by-matching",
        "id": "K_Compare_groups_by_matching",
        "title": "Compare groups by matching"
-      },
-      {
-       "slug": "k-fewer-more-same",
-       "id": "K_Fewer_more_same",
-       "title": "Fewer, more, same"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 3,
+      "warn": 4,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W03",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
+       },
        {
         "level": "WARN",
         "where": "quiz-k-priority W03 1",
@@ -607,13 +608,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W03 5",
+        "where": "quiz-k-priority W03 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 0
      },
      "items": [
       {
@@ -766,56 +767,6 @@
       {
        "id": "quiz-k-priority-w03-4",
        "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.C.6"
-       ],
-       "prompt": "Circle the box with more stars.",
-       "form_prompt": "Circle the box with more stars. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "B",
-       "answer_full": "B (6)",
-       "points": 1,
-       "help": "Circle the box with more stars.",
-       "read_aloud": "Circle the box with more stars.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w03.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "K_Fewer_more_same",
-        "title": "Fewer, more, same",
-        "url": "/lessons/k-fewer-more-same/",
-        "slug": "k-fewer-more-same",
-        "week": "W03",
-        "problem": "You Do 4",
-        "helper": "kboxes"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "7": "6"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-k-priority-w03-5",
-       "n": 5,
        "section": "review",
        "review_of": {
         "week": 2,
@@ -846,7 +797,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w03.html",
-        "cell": "youdo-4"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "K_Count_on_from_any_number",
@@ -866,8 +817,8 @@
        }
       },
       {
-       "id": "quiz-k-priority-w03-6",
-       "n": 6,
+       "id": "quiz-k-priority-w03-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 1,
@@ -898,7 +849,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w03.html",
-        "cell": "youdo-5"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
@@ -938,19 +889,19 @@
      "left_out": [],
      "lessons": [
       {
+       "slug": "k-fewer-more-same",
+       "id": "K_Fewer_more_same",
+       "title": "Fewer, more, same"
+      },
+      {
        "slug": "k-less-than-greater-than-equal-to",
        "id": "K_Less_than_greater_than_equal_to",
        "title": "Less than, greater than, equal to"
-      },
-      {
-       "slug": "k-compare-numbers",
-       "id": "K_Compare_numbers",
-       "title": "Compare numbers"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -966,12 +917,6 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W04 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-k-priority W04 2",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
@@ -984,12 +929,62 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
        "id": "quiz-k-priority-w04-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.6"
+       ],
+       "prompt": "Circle the box with more stars.",
+       "form_prompt": "Circle the box with more stars. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B (6)",
+       "points": 1,
+       "help": "Circle the box with more stars.",
+       "read_aloud": "Circle the box with more stars.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w04.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Fewer_more_same",
+        "title": "Fewer, more, same",
+        "url": "/lessons/k-fewer-more-same/",
+        "slug": "k-fewer-more-same",
+        "week": "W04",
+        "problem": "You Do 4",
+        "helper": "kboxes"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "7": "6"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-k-priority-w04-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1017,7 +1012,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w04.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "K_Less_than_greater_than_equal_to",
@@ -1032,57 +1027,6 @@
        "reuse": "same question as another assessment",
        "numbers_changed": {
         "4": "3"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-k-priority-w04-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.C.7"
-       ],
-       "prompt": "Circle the words that fit.",
-       "form_prompt": "Circle the words that fit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "2 is less than 4",
-       "answer_full": "2 is less than 4.",
-       "points": 1,
-       "help": "Circle the words that fit.",
-       "read_aloud": "Circle the words that fit.",
-       "model_boxes": false,
-       "answer_line": "2 is greater than less than 4.",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w04.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "K_Compare_numbers",
-        "title": "Compare numbers",
-        "url": "/lessons/k-compare-numbers/",
-        "slug": "k-compare-numbers",
-        "week": "W04",
-        "problem": "You Do 4",
-        "helper": "towers"
-       },
-       "how": "numbers changed",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {
-        "4": "2",
-        "5": "4"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1213,6 +1157,11 @@
      "left_out": [],
      "lessons": [
       {
+       "slug": "k-compare-numbers",
+       "id": "K_Compare_numbers",
+       "title": "Compare numbers"
+      },
+      {
        "slug": "k-order-objects-and-numbers",
        "id": "K_Order_objects_and_numbers",
        "title": "Order objects and numbers"
@@ -1221,16 +1170,11 @@
        "slug": "k-the-number-line",
        "id": "K_The_number_line",
        "title": "The number line"
-      },
-      {
-       "slug": "k-count-within-20",
-       "id": "K_Count_within_20",
-       "title": "Count within 20"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 3,
       "findings": [
        {
         "level": "WARN",
@@ -1240,21 +1184,15 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W05 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-k-priority W05 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
         "where": "quiz-k-priority W05 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W05 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
@@ -1264,6 +1202,57 @@
       {
        "id": "quiz-k-priority-w05-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.C.7"
+       ],
+       "prompt": "Circle the words that fit.",
+       "form_prompt": "Circle the words that fit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 is less than 4",
+       "answer_full": "2 is less than 4.",
+       "points": 1,
+       "help": "Circle the words that fit.",
+       "read_aloud": "Circle the words that fit.",
+       "model_boxes": false,
+       "answer_line": "2 is greater than less than 4.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w05.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
+        "slug": "k-compare-numbers",
+        "week": "W05",
+        "problem": "You Do 4",
+        "helper": "towers"
+       },
+       "how": "numbers changed",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {
+        "4": "2",
+        "5": "4"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-k-priority-w05-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1292,7 +1281,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w05.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "K_Order_objects_and_numbers",
@@ -1315,8 +1304,8 @@
        }
       },
       {
-       "id": "quiz-k-priority-w05-2",
-       "n": 2,
+       "id": "quiz-k-priority-w05-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1343,7 +1332,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w05.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "K_The_number_line",
@@ -1363,69 +1352,19 @@
        }
       },
       {
-       "id": "quiz-k-priority-w05-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.1",
-        "K.CC.A.2"
-       ],
-       "prompt": "Count on. Then count back. Fill in the tracks.",
-       "form_prompt": "Count on. Then count back. Fill in the tracks.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "13, 14",
-       "accept": [
-        "13, 14"
-       ],
-       "paper_answer": "13, 14",
-       "answer_full": "13, 14. 18, 17, 16.",
-       "points": 1,
-       "help": "Count on. Then count back. Fill in the tracks.",
-       "read_aloud": "Count on. Then count back. Fill in the tracks.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w05.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "K_Count_within_20",
-        "title": "Count within 20",
-        "url": "/lessons/k-count-within-20/",
-        "slug": "k-count-within-20",
-        "week": "W05",
-        "problem": "You Do 4",
-        "helper": "stack_svgs"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-k-priority-w05-4",
        "n": 4,
        "section": "review",
        "review_of": {
         "week": 4,
         "gap": 1,
-        "lesson": "K_Less_than_greater_than_equal_to"
+        "lesson": "K_Fewer_more_same"
        },
        "ccss": [
-        "K.CC.C.6",
-        "K.CC.C.7"
+        "K.CC.C.6"
        ],
-       "prompt": "Circle the words.",
-       "form_prompt": "Circle the words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the box with fewer apples.",
+       "form_prompt": "Circle the box with fewer apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1433,13 +1372,13 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "1 is less than 2",
-       "answer_full": "1 is less than 2.",
+       "paper_answer": "B",
+       "answer_full": "B (7)",
        "points": 1,
-       "help": "Circle the words.",
-       "read_aloud": "Circle the words.",
+       "help": "Circle the box with fewer apples.",
+       "read_aloud": "Circle the box with fewer apples.",
        "model_boxes": false,
-       "answer_line": "1 is less than greater than equal to 2.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1448,18 +1387,18 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_Less_than_greater_than_equal_to",
-        "title": "Less than, greater than, equal to",
-        "url": "/lessons/k-less-than-greater-than-equal-to/",
-        "slug": "k-less-than-greater-than-equal-to",
+        "id": "K_Fewer_more_same",
+        "title": "Fewer, more, same",
+        "url": "/lessons/k-fewer-more-same/",
+        "slug": "k-fewer-more-same",
         "week": "W04",
-        "problem": "You Do 4",
-        "helper": "towers_sym"
+        "problem": "You Do 5",
+        "helper": "kboxes"
        },
        "how": "numbers changed",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "4": "2"
+        "6": "7"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1540,6 +1479,11 @@
      "left_out": [],
      "lessons": [
       {
+       "slug": "k-count-within-20",
+       "id": "K_Count_within_20",
+       "title": "Count within 20"
+      },
+      {
        "slug": "k-1-more-and-1-less",
        "id": "K_1_more_and_1_less",
        "title": "1 more and 1 less"
@@ -1548,11 +1492,6 @@
        "slug": "k-the-number-line-to-20",
        "id": "K_The_number_line_to_20",
        "title": "The number line to 20"
-      },
-      {
-       "slug": "k-use-a-number-line-to-20",
-       "id": "K_Use_a_number_line_to_20",
-       "title": "Use a number line to 20"
       }
      ],
      "gate": {
@@ -1579,9 +1518,9 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W06 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
+        "where": "quiz-k-priority W06 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
@@ -1597,6 +1536,55 @@
       {
        "id": "quiz-k-priority-w06-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.A.1",
+        "K.CC.A.2"
+       ],
+       "prompt": "Count on. Then count back. Fill in the tracks.",
+       "form_prompt": "Count on. Then count back. Fill in the tracks.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "13, 14",
+       "accept": [
+        "13, 14"
+       ],
+       "paper_answer": "13, 14",
+       "answer_full": "13, 14. 18, 17, 16.",
+       "points": 1,
+       "help": "Count on. Then count back. Fill in the tracks.",
+       "read_aloud": "Count on. Then count back. Fill in the tracks.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w06.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Count_within_20",
+        "title": "Count within 20",
+        "url": "/lessons/k-count-within-20/",
+        "slug": "k-count-within-20",
+        "week": "W06",
+        "problem": "You Do 4",
+        "helper": "stack_svgs"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-k-priority-w06-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1623,7 +1611,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w06.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "K_1_more_and_1_less",
@@ -1643,8 +1631,8 @@
        }
       },
       {
-       "id": "quiz-k-priority-w06-2",
-       "n": 2,
+       "id": "quiz-k-priority-w06-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -1671,7 +1659,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w06.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "K_The_number_line_to_20",
@@ -1691,70 +1679,19 @@
        }
       },
       {
-       "id": "quiz-k-priority-w06-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.A.3"
-       ],
-       "prompt": "Count the crayons. Write the number.",
-       "form_prompt": "Count the crayons. Write the number. ___ crayons",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6",
-       "answer_full": "6",
-       "points": 1,
-       "help": "Count the crayons. Write the number. How many crayons?",
-       "read_aloud": "Count the crayons. Write the number. How many crayons?",
-       "model_boxes": false,
-       "answer_line": "___ crayons",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w06.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "K_Use_a_number_line_to_20",
-        "title": "Use a number line to 20",
-        "url": "/lessons/k-use-a-number-line-to-20/",
-        "slug": "k-use-a-number-line-to-20",
-        "week": "W06",
-        "problem": "You Do 6",
-        "helper": "crayons"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "8": "6"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-k-priority-w06-4",
        "n": 4,
        "section": "review",
        "review_of": {
         "week": 4,
         "gap": 2,
-        "lesson": "K_Less_than_greater_than_equal_to"
+        "lesson": "K_Fewer_more_same"
        },
        "ccss": [
-        "K.CC.C.6",
-        "K.CC.C.7"
+        "K.CC.C.6"
        ],
-       "prompt": "Circle the words.",
-       "form_prompt": "Circle the words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the box with more stars.",
+       "form_prompt": "Circle the box with more stars. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1762,13 +1699,13 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "1 is less than 3",
-       "answer_full": "1 is less than 3.",
+       "paper_answer": "B",
+       "answer_full": "B (5)",
        "points": 1,
-       "help": "Circle the words.",
-       "read_aloud": "Circle the words.",
+       "help": "Circle the box with more stars.",
+       "read_aloud": "Circle the box with more stars.",
        "model_boxes": false,
-       "answer_line": "1 is less than greater than equal to 3.",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1777,18 +1714,18 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_Less_than_greater_than_equal_to",
-        "title": "Less than, greater than, equal to",
-        "url": "/lessons/k-less-than-greater-than-equal-to/",
-        "slug": "k-less-than-greater-than-equal-to",
+        "id": "K_Fewer_more_same",
+        "title": "Fewer, more, same",
+        "url": "/lessons/k-fewer-more-same/",
+        "slug": "k-fewer-more-same",
         "week": "W04",
         "problem": "You Do 4",
-        "helper": "towers_sym"
+        "helper": "kboxes"
        },
        "how": "numbers changed",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "4": "3"
+        "7": "5"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1866,9 +1803,9 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "k-estimate-on-a-number-line-to-20",
-       "id": "K_Estimate_on_a_number_line_to_20",
-       "title": "Estimate on a number line to 20"
+       "slug": "k-use-a-number-line-to-20",
+       "id": "K_Use_a_number_line_to_20",
+       "title": "Use a number line to 20"
       },
       {
        "slug": "k-compare-numbers-to-20",
@@ -1893,12 +1830,6 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W07 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-k-priority W07 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
@@ -1914,10 +1845,16 @@
         "where": "quiz-k-priority W07 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W07 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 2
      },
      "items": [
       {
@@ -1928,22 +1865,22 @@
        "ccss": [
         "K.CC.A.3"
        ],
-       "prompt": "Draw an arrow to estimate 18.",
-       "form_prompt": "Draw an arrow to estimate 18. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "prompt": "Count the crayons. Write the number.",
+       "form_prompt": "Count the crayons. Write the number. ___ crayons",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "6",
        "accept": [
-        "1"
+        "6"
        ],
-       "paper_answer": "after 15, close to 20",
-       "answer_full": "after 15, close to 20",
+       "paper_answer": "6",
+       "answer_full": "6",
        "points": 1,
-       "help": "Draw an arrow to estimate 18.",
-       "read_aloud": "Draw an arrow to estimate 18.",
+       "help": "Count the crayons. Write the number. How many crayons?",
+       "read_aloud": "Count the crayons. Write the number. How many crayons?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ crayons",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1952,17 +1889,19 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "K_Estimate_on_a_number_line_to_20",
-        "title": "Estimate on a number line to 20",
-        "url": "/lessons/k-estimate-on-a-number-line-to-20/",
-        "slug": "k-estimate-on-a-number-line-to-20",
+        "id": "K_Use_a_number_line_to_20",
+        "title": "Use a number line to 20",
+        "url": "/lessons/k-use-a-number-line-to-20/",
+        "slug": "k-use-a-number-line-to-20",
         "week": "W07",
-        "problem": "Exit ticket 2",
-        "helper": "kdraw"
+        "problem": "You Do 6",
+        "helper": "crayons"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "8": "6"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -2075,27 +2014,27 @@
        "review_of": {
         "week": 6,
         "gap": 1,
-        "lesson": "K_Use_a_number_line_to_20"
+        "lesson": "K_The_number_line_to_20"
        },
        "ccss": [
         "K.CC.A.3"
        ],
-       "prompt": "Count the crayons. Write the number.",
-       "form_prompt": "Count the crayons. Write the number. ___ crayons",
-       "form": "as on paper",
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "1",
        "accept": [
-        "14"
+        "1"
        ],
-       "paper_answer": "14",
-       "answer_full": "14",
+       "paper_answer": "12, 15, 18",
+       "answer_full": "12, 15, 18",
        "points": 1,
-       "help": "Count the crayons. Write the number. How many crayons?",
-       "read_aloud": "Count the crayons. Write the number. How many crayons?",
+       "help": "Complete the number line.",
+       "read_aloud": "Complete the number line.",
        "model_boxes": false,
-       "answer_line": "___ crayons",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -2104,13 +2043,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_Use_a_number_line_to_20",
-        "title": "Use a number line to 20",
-        "url": "/lessons/k-use-a-number-line-to-20/",
-        "slug": "k-use-a-number-line-to-20",
+        "id": "K_The_number_line_to_20",
+        "title": "The number line to 20",
+        "url": "/lessons/k-the-number-line-to-20/",
+        "slug": "k-the-number-line-to-20",
         "week": "W06",
-        "problem": "You Do 7",
-        "helper": "crayons"
+        "problem": "You Do 2",
+        "helper": "ones"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2127,13 +2066,13 @@
        "review_of": {
         "week": 3,
         "gap": 4,
-        "lesson": "K_Fewer_more_same"
+        "lesson": "K_Compare_groups_by_matching"
        },
        "ccss": [
         "K.CC.C.6"
        ],
-       "prompt": "Circle the box with fewer apples.",
-       "form_prompt": "Circle the box with fewer apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw lines. Can each frog have a cookie?",
+       "form_prompt": "Draw lines. Can each frog have a cookie? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -2141,13 +2080,13 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "B",
-       "answer_full": "B (7)",
+       "paper_answer": "Yes",
+       "answer_full": "Yes",
        "points": 1,
-       "help": "Circle the box with fewer apples.",
-       "read_aloud": "Circle the box with fewer apples.",
+       "help": "Draw lines. Can each frog have a cookie?",
+       "read_aloud": "Draw lines. Can each frog have a cookie?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Yes No",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -2156,19 +2095,17 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "K_Fewer_more_same",
-        "title": "Fewer, more, same",
-        "url": "/lessons/k-fewer-more-same/",
-        "slug": "k-fewer-more-same",
+        "id": "K_Compare_groups_by_matching",
+        "title": "Compare groups by matching",
+        "url": "/lessons/k-compare-groups-by-matching/",
+        "slug": "k-compare-groups-by-matching",
         "week": "W03",
-        "problem": "You Do 5",
-        "helper": "kboxes"
+        "problem": "Exit ticket 2",
+        "helper": "match"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "6": "7"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -2187,7 +2124,7 @@
      "html": "quiz-k-priority/w08.html",
      "key_html": "quiz-k-priority/w08-key.html",
      "pages": 2,
-     "minutes": 9,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -2203,20 +2140,21 @@
        "title": "20, 30, 40 and 50"
       },
       {
-       "slug": "k-the-number-line-to-50",
-       "id": "K_The_number_line_to_50",
-       "title": "The number line to 50"
-      },
-      {
-       "slug": "k-estimate-on-a-number-line-to-50",
-       "id": "K_Estimate_on_a_number_line_to_50",
-       "title": "Estimate on a number line to 50"
+       "slug": "k-1-more-1-less",
+       "id": "K_1_more_1_less",
+       "title": "1 more, 1 less"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 4,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W08",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
+       },
        {
         "level": "WARN",
         "where": "quiz-k-priority W08 1",
@@ -2231,31 +2169,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W08 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-k-priority W08 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W08 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W08 6",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -2362,22 +2282,22 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.CC.A.2"
+        "K.CC.B.4"
        ],
-       "prompt": "Complete the number line from 30 to 35. Write the missing numbers.",
-       "form_prompt": "Complete the number line from 30 to 35. Write the missing numbers. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Write 1 less and 1 more.",
+       "form_prompt": "Write 1 less and 1 more.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "17 and 19",
        "accept": [
-        "1"
+        "17 and 19"
        ],
-       "paper_answer": "32, 33, 34",
-       "answer_full": "32, 33, 34",
+       "paper_answer": "17 and 19",
+       "answer_full": "17 and 19",
        "points": 1,
-       "help": "Complete the number line from 30 to 35. Write the missing numbers.",
-       "read_aloud": "Complete the number line from 30 to 35. Write the missing numbers.",
+       "help": "Write 1 less and 1 more.",
+       "read_aloud": "Write 1 less and 1 more.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2388,17 +2308,21 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "K_The_number_line_to_50",
-        "title": "The number line to 50",
-        "url": "/lessons/k-the-number-line-to-50/",
-        "slug": "k-the-number-line-to-50",
+        "id": "K_1_more_1_less",
+        "title": "1 more, 1 less",
+        "url": "/lessons/k-1-more-1-less/",
+        "slug": "k-1-more-1-less",
         "week": "W08",
-        "problem": "Exit ticket 1",
-        "helper": "nl"
+        "problem": "You Do 7",
+        "helper": "ml3"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "38": "18",
+        "37": "17",
+        "39": "19"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -2407,25 +2331,30 @@
       {
        "id": "quiz-k-priority-w08-4",
        "n": 4,
-       "section": "week",
-       "review_of": null,
+       "section": "review",
+       "review_of": {
+        "week": 6,
+        "gap": 2,
+        "lesson": "K_1_more_and_1_less"
+       },
        "ccss": [
-        "K.CC.A.2"
+        "K.CC.B.4"
        ],
-       "prompt": "Draw arrows to show where 22 and 27 go.",
-       "form_prompt": "Draw arrows to show where 22 and 27 go. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Write 1 less and 1 more than 15.",
+       "form_prompt": "Write 1 less and 1 more than 15. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "14; 16",
        "accept": [
-        "1"
+        "14; 16",
+        "14, 16"
        ],
-       "paper_answer": "22 a little left of halfway",
-       "answer_full": "22 a little left of halfway (between 20 and 25) · 27 a little right of halfway (between 25 and 30)",
+       "paper_answer": "14 and 16",
+       "answer_full": "14 and 16",
        "points": 1,
-       "help": "Draw arrows to show where 22 and 27 go.",
-       "read_aloud": "Draw arrows to show where 22 and 27 go.",
+       "help": "Write 1 less and 1 more than 15.",
+       "read_aloud": "Write 1 less and 1 more than 15.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2436,13 +2365,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_Estimate_on_a_number_line_to_50",
-        "title": "Estimate on a number line to 50",
-        "url": "/lessons/k-estimate-on-a-number-line-to-50/",
-        "slug": "k-estimate-on-a-number-line-to-50",
-        "week": "W08",
-        "problem": "You Do 6",
-        "helper": "nl"
+        "id": "K_1_more_and_1_less",
+        "title": "1 more and 1 less",
+        "url": "/lessons/k-1-more-and-1-less/",
+        "slug": "k-1-more-and-1-less",
+        "week": "W06",
+        "problem": "You Do 8",
+        "helper": "ml3"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -2457,15 +2386,15 @@
        "n": 5,
        "section": "review",
        "review_of": {
-        "week": 6,
-        "gap": 2,
-        "lesson": "K_The_number_line_to_20"
+        "week": 4,
+        "gap": 4,
+        "lesson": "K_Fewer_more_same"
        },
        "ccss": [
-        "K.CC.A.3"
+        "K.CC.C.6"
        ],
-       "prompt": "Complete the number line.",
-       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the box with fewer apples.",
+       "form_prompt": "Circle the box with fewer apples. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -2473,11 +2402,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "12, 15, 18",
-       "answer_full": "12, 15, 18",
+       "paper_answer": "B",
+       "answer_full": "B (5)",
        "points": 1,
-       "help": "Complete the number line.",
-       "read_aloud": "Complete the number line.",
+       "help": "Circle the box with fewer apples.",
+       "read_aloud": "Circle the box with fewer apples.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -2488,71 +2417,18 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "K_The_number_line_to_20",
-        "title": "The number line to 20",
-        "url": "/lessons/k-the-number-line-to-20/",
-        "slug": "k-the-number-line-to-20",
-        "week": "W06",
-        "problem": "You Do 2",
-        "helper": "ones"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-k-priority-w08-6",
-       "n": 6,
-       "section": "review",
-       "review_of": {
-        "week": 4,
-        "gap": 4,
-        "lesson": "K_Less_than_greater_than_equal_to"
-       },
-       "ccss": [
-        "K.CC.C.6",
-        "K.CC.C.7"
-       ],
-       "prompt": "Circle the words.",
-       "form_prompt": "Circle the words. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "1 is less than 2",
-       "answer_full": "1 is less than 2.",
-       "points": 1,
-       "help": "Circle the words.",
-       "read_aloud": "Circle the words.",
-       "model_boxes": false,
-       "answer_line": "1 is less than greater than equal to 2.",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w08.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "K_Less_than_greater_than_equal_to",
-        "title": "Less than, greater than, equal to",
-        "url": "/lessons/k-less-than-greater-than-equal-to/",
-        "slug": "k-less-than-greater-than-equal-to",
+        "id": "K_Fewer_more_same",
+        "title": "Fewer, more, same",
+        "url": "/lessons/k-fewer-more-same/",
+        "slug": "k-fewer-more-same",
         "week": "W04",
-        "problem": "You Do 4",
-        "helper": "towers_sym"
+        "problem": "You Do 5",
+        "helper": "kboxes"
        },
        "how": "numbers changed",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "4": "2"
+        "6": "5"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -2578,11 +2454,6 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "k-1-more-1-less",
-       "id": "K_1_more_1_less",
-       "title": "1 more, 1 less"
-      },
-      {
        "slug": "k-count-in-10s",
        "id": "K_Count_in_10s",
        "title": "Count in 10s"
@@ -2591,11 +2462,16 @@
        "slug": "k-count-from-50-to-100",
        "id": "K_Count_from_50_to_100",
        "title": "Count from 50 to 100"
+      },
+      {
+       "slug": "k-tens-to-100",
+       "id": "K_Tens_to_100",
+       "title": "Tens to 100"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -2605,19 +2481,19 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W09 2",
+        "where": "quiz-k-priority W09 1",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W09 2",
+        "where": "quiz-k-priority W09 1",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W09 3",
+        "where": "quiz-k-priority W09 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -2626,73 +2502,15 @@
         "where": "quiz-k-priority W09 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W09 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 0
      },
      "items": [
       {
        "id": "quiz-k-priority-w09-1",
        "n": 1,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.CC.B.4"
-       ],
-       "prompt": "Write 1 less and 1 more.",
-       "form_prompt": "Write 1 less and 1 more.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "17 and 19",
-       "accept": [
-        "17 and 19"
-       ],
-       "paper_answer": "17 and 19",
-       "answer_full": "17 and 19",
-       "points": 1,
-       "help": "Write 1 less and 1 more.",
-       "read_aloud": "Write 1 less and 1 more.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w09.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "K_1_more_1_less",
-        "title": "1 more, 1 less",
-        "url": "/lessons/k-1-more-1-less/",
-        "slug": "k-1-more-1-less",
-        "week": "W09",
-        "problem": "You Do 7",
-        "helper": "ml3"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "38": "18",
-        "37": "17",
-        "39": "19"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-k-priority-w09-2",
-       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2719,7 +2537,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w09.html",
-        "cell": "youdo-1"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "K_Count_in_10s",
@@ -2739,8 +2557,8 @@
        }
       },
       {
-       "id": "quiz-k-priority-w09-3",
-       "n": 3,
+       "id": "quiz-k-priority-w09-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2768,7 +2586,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w09.html",
-        "cell": "youdo-2"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "K_Count_from_50_to_100",
@@ -2788,179 +2606,8 @@
        }
       },
       {
-       "id": "quiz-k-priority-w09-4",
-       "n": 4,
-       "section": "review",
-       "review_of": {
-        "week": 8,
-        "gap": 1,
-        "lesson": "K_The_number_line_to_50"
-       },
-       "ccss": [
-        "K.CC.A.2"
-       ],
-       "prompt": "Fill the gaps on the number line. What does it go up in?",
-       "form_prompt": "Fill the gaps on the number line. What does it go up in? It goes up in ___ .",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "10s",
-       "accept": [
-        "10s"
-       ],
-       "paper_answer": "20, 30",
-       "answer_full": "20, 30. It goes up in 10s.",
-       "points": 1,
-       "help": "Fill the gaps on the number line. What does it go up in?",
-       "read_aloud": "Fill the gaps on the number line. What does it go up in?",
-       "model_boxes": true,
-       "answer_line": "It goes up in ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w09.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "K_The_number_line_to_50",
-        "title": "The number line to 50",
-        "url": "/lessons/k-the-number-line-to-50/",
-        "slug": "k-the-number-line-to-50",
-        "week": "W08",
-        "problem": "Exit ticket 2",
-        "helper": "nl"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-k-priority-w09-5",
-       "n": 5,
-       "section": "review",
-       "review_of": {
-        "week": 5,
-        "gap": 4,
-        "lesson": "K_The_number_line"
-       },
-       "ccss": [
-        "K.CC.A.2"
-       ],
-       "prompt": "Write the missing numbers.",
-       "form_prompt": "Write the missing numbers.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "3, 4, 5",
-       "accept": [
-        "3, 4, 5"
-       ],
-       "paper_answer": "3, 4, 5",
-       "answer_full": "3, 4, 5",
-       "points": 1,
-       "help": "Write the missing numbers.",
-       "read_aloud": "Write the missing numbers.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w09.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "K_The_number_line",
-        "title": "The number line",
-        "url": "/lessons/k-the-number-line/",
-        "slug": "k-the-number-line",
-        "week": "W05",
-        "problem": "You Do 5",
-        "helper": "KL"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ]
-    },
-    "w10": {
-     "name": "Week 10 quiz",
-     "week": 10,
-     "unit_week": 10,
-     "block": "Counting & Cardinality",
-     "subtitle": "Counting and place value",
-     "paper": "quiz-k-priority/w10.pdf",
-     "key": "quiz-k-priority/w10-key.pdf",
-     "html": "quiz-k-priority/w10.html",
-     "key_html": "quiz-k-priority/w10-key.html",
-     "pages": 2,
-     "minutes": 8,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "k-tens-to-100",
-       "id": "K_Tens_to_100",
-       "title": "Tens to 100"
-      },
-      {
-       "slug": "k-the-number-line-to-100",
-       "id": "K_The_number_line_to_100",
-       "title": "The number line to 100"
-      },
-      {
-       "slug": "k-understand-20",
-       "id": "K_Understand_20",
-       "title": "Understand 20"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 4,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W10",
-        "rule": "count",
-        "msg": "5 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W10 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W10 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W10 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 1
-     },
-     "items": [
-      {
-       "id": "quiz-k-priority-w10-1",
-       "n": 1,
+       "id": "quiz-k-priority-w09-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -2986,15 +2633,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-k-priority/w10.html",
-        "cell": "youdo-0"
+        "html": "quiz-k-priority/w09.html",
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "K_Tens_to_100",
         "title": "Tens to 100",
         "url": "/lessons/k-tens-to-100/",
         "slug": "k-tens-to-100",
-        "week": "W10",
+        "week": "W09",
         "problem": "You Do 7",
         "helper": "packs10"
        },
@@ -3010,59 +2657,187 @@
        }
       },
       {
-       "id": "quiz-k-priority-w10-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
+       "id": "quiz-k-priority-w09-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 8,
+        "gap": 1,
+        "lesson": "K_20_30_40_and_50"
+       },
        "ccss": [
-        "K.CC.A.2"
+        "K.CC.A.1"
        ],
-       "prompt": "On a 0 to 100 line, is 49 before or after the middle?",
-       "form_prompt": "On a 0 to 100 line, is 49 before or after the middle?",
-       "form": "as on paper",
+       "prompt": "How many tens? What number?",
+       "form_prompt": "How many tens? What number? (a) ___ tens = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Before",
+       "answer": "5; 50",
        "accept": [
-        "Before",
-        "before"
+        "5; 50",
+        "5, 50"
        ],
-       "paper_answer": "Before",
-       "answer_full": "Before. 49 is less than 50 (left of the midpoint).",
+       "paper_answer": "There are 5 tens in 50",
+       "answer_full": "There are 5 tens in 50.",
        "points": 1,
-       "help": "On a 0 to 100 line, is 49 before or after the middle?",
-       "read_aloud": "On a 0 to 100 line, is 49 before or after the middle?",
+       "help": "How many tens? What number?",
+       "read_aloud": "How many tens? What number?",
        "model_boxes": false,
-       "answer_line": "before after",
+       "answer_line": "___ tens = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-k-priority/w10.html",
-        "cell": "youdo-1"
+        "html": "quiz-k-priority/w09.html",
+        "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_The_number_line_to_100",
-        "title": "The number line to 100",
-        "url": "/lessons/k-the-number-line-to-100/",
-        "slug": "k-the-number-line-to-100",
-        "week": "W10",
-        "problem": "Exit ticket 2",
-        "helper": "nl"
+        "id": "K_20_30_40_and_50",
+        "title": "20, 30, 40 and 50",
+        "url": "/lessons/k-20-30-40-and-50/",
+        "slug": "k-20-30-40-and-50",
+        "week": "W08",
+        "problem": "You Do 3",
+        "helper": "rods"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "39": "49"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
        }
       },
       {
-       "id": "quiz-k-priority-w10-3",
-       "n": 3,
+       "id": "quiz-k-priority-w09-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 5,
+        "gap": 4,
+        "lesson": "K_Order_objects_and_numbers"
+       },
+       "ccss": [
+        "K.CC.C.6",
+        "K.CC.C.7"
+       ],
+       "prompt": "Order from greatest to smallest.",
+       "form_prompt": "Order from greatest to smallest. (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 3; 0",
+       "accept": [
+        "4; 3; 0",
+        "4, 3, 0"
+       ],
+       "paper_answer": "4, 3, 0",
+       "answer_full": "4, 3, 0",
+       "points": 1,
+       "help": "Order from greatest to smallest. What numbers are missing in the number sentence?",
+       "read_aloud": "Order from greatest to smallest. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w09.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "K_Order_objects_and_numbers",
+        "title": "Order objects and numbers",
+        "url": "/lessons/k-order-objects-and-numbers/",
+        "slug": "k-order-objects-and-numbers",
+        "week": "W05",
+        "problem": "You Do 7",
+        "helper": "sized"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "3",
+        "6": "4"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w10": {
+     "name": "Week 10 quiz",
+     "week": 10,
+     "unit_week": 10,
+     "block": "Counting & Cardinality",
+     "subtitle": "Counting and place value",
+     "paper": "quiz-k-priority/w10.pdf",
+     "key": "quiz-k-priority/w10-key.pdf",
+     "html": "quiz-k-priority/w10.html",
+     "key_html": "quiz-k-priority/w10-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "k-understand-20",
+       "id": "K_Understand_20",
+       "title": "Understand 20"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W10",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W10",
+        "rule": "balance",
+        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W10",
+        "rule": "count",
+        "msg": "3 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W10 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W10 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W10 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-k-priority-w10-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -3090,7 +2865,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w10.html",
-        "cell": "youdo-2"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "K_Understand_20",
@@ -3110,8 +2885,8 @@
        }
       },
       {
-       "id": "quiz-k-priority-w10-4",
-       "n": 4,
+       "id": "quiz-k-priority-w10-2",
+       "n": 2,
        "section": "review",
        "review_of": {
         "week": 8,
@@ -3143,7 +2918,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w10.html",
-        "cell": "youdo-3"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "K_Count_from_20_to_50",
@@ -3163,48 +2938,48 @@
        }
       },
       {
-       "id": "quiz-k-priority-w10-5",
-       "n": 5,
+       "id": "quiz-k-priority-w10-3",
+       "n": 3,
        "section": "review",
        "review_of": {
         "week": 6,
         "gap": 4,
-        "lesson": "K_Use_a_number_line_to_20"
+        "lesson": "K_The_number_line_to_20"
        },
        "ccss": [
         "K.CC.A.3"
        ],
-       "prompt": "Count the crayons. Write the number.",
-       "form_prompt": "Count the crayons. Write the number. ___ crayons",
-       "form": "as on paper",
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "14",
+       "answer": "1",
        "accept": [
-        "14"
+        "1"
        ],
-       "paper_answer": "14",
-       "answer_full": "14",
+       "paper_answer": "17, 18, 19, 20",
+       "answer_full": "17, 18, 19, 20",
        "points": 1,
-       "help": "Count the crayons. Write the number. How many crayons?",
-       "read_aloud": "Count the crayons. Write the number. How many crayons?",
+       "help": "Complete the number line.",
+       "read_aloud": "Complete the number line.",
        "model_boxes": false,
-       "answer_line": "___ crayons",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w10.html",
-        "cell": "youdo-4"
+        "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "K_Use_a_number_line_to_20",
-        "title": "Use a number line to 20",
-        "url": "/lessons/k-use-a-number-line-to-20/",
-        "slug": "k-use-a-number-line-to-20",
+        "id": "K_The_number_line_to_20",
+        "title": "The number line to 20",
+        "url": "/lessons/k-the-number-line-to-20/",
+        "slug": "k-the-number-line-to-20",
         "week": "W06",
-        "problem": "You Do 7",
-        "helper": "crayons"
+        "problem": "You Do 3",
+        "helper": "ones"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -3227,7 +3002,7 @@
      "html": "quiz-k-priority/w11.html",
      "key_html": "quiz-k-priority/w11-key.html",
      "pages": 2,
-     "minutes": 9,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -3246,17 +3021,18 @@
        "slug": "k-understand-14-15-and-16",
        "id": "K_Understand_14_15_and_16",
        "title": "Understand 14, 15 and 16"
-      },
-      {
-       "slug": "k-understand-17-18-and-19",
-       "id": "K_Understand_17_18_and_19",
-       "title": "Understand 17, 18 and 19"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 5,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W11",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
+       },
        {
         "level": "WARN",
         "where": "quiz-k-priority W11 2",
@@ -3277,7 +3053,7 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W11 6",
+        "where": "quiz-k-priority W11 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
@@ -3438,6 +3214,185 @@
       {
        "id": "quiz-k-priority-w11-4",
        "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 10,
+        "gap": 1,
+        "lesson": "K_Understand_20"
+       },
+       "ccss": [
+        "K.CC.A.3",
+        "K.NBT.A.1"
+       ],
+       "prompt": "Count the beads. Write the number.",
+       "form_prompt": "Count the beads. Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "20",
+       "answer_full": "20",
+       "points": 1,
+       "help": "Count the beads. Write the number. What number is missing in box?",
+       "read_aloud": "Count the beads. Write the number. What number is missing in box?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w11.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "slug": "k-understand-20",
+        "week": "W10",
+        "problem": "You Do 5",
+        "helper": "beadstring"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-k-priority-w11-5",
+       "n": 5,
+       "section": "review",
+       "review_of": {
+        "week": 7,
+        "gap": 4,
+        "lesson": "K_Use_a_number_line_to_20"
+       },
+       "ccss": [
+        "K.CC.A.3"
+       ],
+       "prompt": "Count the crayons. Write the number.",
+       "form_prompt": "Count the crayons. Write the number. ___ crayons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14",
+       "points": 1,
+       "help": "Count the crayons. Write the number. How many crayons?",
+       "read_aloud": "Count the crayons. Write the number. How many crayons?",
+       "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w11.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "K_Use_a_number_line_to_20",
+        "title": "Use a number line to 20",
+        "url": "/lessons/k-use-a-number-line-to-20/",
+        "slug": "k-use-a-number-line-to-20",
+        "week": "W07",
+        "problem": "You Do 7",
+        "helper": "crayons"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w12": {
+     "name": "Week 2 quiz",
+     "week": 12,
+     "unit_week": 2,
+     "block": "Number & Operations in Base Ten",
+     "subtitle": "Counting and place value",
+     "paper": "quiz-k-priority/w12.pdf",
+     "key": "quiz-k-priority/w12-key.pdf",
+     "html": "quiz-k-priority/w12.html",
+     "key_html": "quiz-k-priority/w12-key.html",
+     "pages": 2,
+     "minutes": 6,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "k-understand-17-18-and-19",
+       "id": "K_Understand_17_18_and_19",
+       "title": "Understand 17, 18 and 19"
+      },
+      {
+       "slug": "k-count-by-making-groups-of-tens",
+       "id": "K_Count_by_making_groups_of_tens",
+       "title": "Count by making groups of tens"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W12",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W12",
+        "rule": "count",
+        "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W12 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W12 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W12 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W12 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-k-priority-w12-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -3469,15 +3424,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-k-priority/w11.html",
-        "cell": "youdo-3"
+        "html": "quiz-k-priority/w12.html",
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "K_Understand_17_18_and_19",
         "title": "Understand 17, 18 and 19",
         "url": "/lessons/k-understand-17-18-and-19/",
         "slug": "k-understand-17-18-and-19",
-        "week": "W11",
+        "week": "W12",
         "problem": "You Do 7",
         "helper": "rod_cubes"
        },
@@ -3490,195 +3445,8 @@
        }
       },
       {
-       "id": "quiz-k-priority-w11-5",
-       "n": 5,
-       "section": "review",
-       "review_of": {
-        "week": 10,
-        "gap": 1,
-        "lesson": "K_Tens_to_100"
-       },
-       "ccss": [
-        "K.CC.A.1"
-       ],
-       "prompt": "Each bag has 10 candies. How many candies?",
-       "form_prompt": "Each bag has 10 candies. How many candies? There are ___ candies.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "70",
-       "accept": [
-        "70"
-       ],
-       "paper_answer": "70 candies",
-       "answer_full": "70 candies",
-       "points": 1,
-       "help": "Each bag has 10 candies. How many candies?",
-       "read_aloud": "Each bag has 10 candies. How many candies?",
-       "model_boxes": false,
-       "answer_line": "There are ___ candies.",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w11.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "K_Tens_to_100",
-        "title": "Tens to 100",
-        "url": "/lessons/k-tens-to-100/",
-        "slug": "k-tens-to-100",
-        "week": "W10",
-        "problem": "You Do 7",
-        "helper": "packs10"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "8": "7",
-        "80": "70"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-k-priority-w11-6",
-       "n": 6,
-       "section": "review",
-       "review_of": {
-        "week": 7,
-        "gap": 4,
-        "lesson": "K_Estimate_on_a_number_line_to_20"
-       },
-       "ccss": [
-        "K.CC.A.3"
-       ],
-       "prompt": "Write 2 numbers between 15 and 20.",
-       "form_prompt": "Write 2 numbers between 15 and 20. (a) ___ and (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "any 2 of 16, 17, 18, 19",
-       "accept": [
-        "any 2 of 16, 17, 18, 19"
-       ],
-       "paper_answer": "any 2 of 16, 17, 18, 19",
-       "answer_full": "any 2 of 16, 17, 18, 19",
-       "points": 1,
-       "help": "Write 2 numbers between 15 and 20.",
-       "read_aloud": "Write 2 numbers between 15 and 20.",
-       "model_boxes": false,
-       "answer_line": "___ and ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w11.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "K_Estimate_on_a_number_line_to_20",
-        "title": "Estimate on a number line to 20",
-        "url": "/lessons/k-estimate-on-a-number-line-to-20/",
-        "slug": "k-estimate-on-a-number-line-to-20",
-        "week": "W07",
-        "problem": "You Do 4",
-        "helper": "kline"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ]
-    },
-    "w12": {
-     "name": "Week 2 quiz",
-     "week": 12,
-     "unit_week": 2,
-     "block": "Number & Operations in Base Ten",
-     "subtitle": "Counting and place value",
-     "paper": "quiz-k-priority/w12.pdf",
-     "key": "quiz-k-priority/w12-key.pdf",
-     "html": "quiz-k-priority/w12.html",
-     "key_html": "quiz-k-priority/w12-key.html",
-     "pages": 2,
-     "minutes": 6,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "k-count-by-making-groups-of-tens",
-       "id": "K_Count_by_making_groups_of_tens",
-       "title": "Count by making groups of tens"
-      },
-      {
-       "slug": "k-groups-of-tens-and-ones",
-       "id": "K_Groups_of_tens_and_ones",
-       "title": "Groups of tens and ones"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 7,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W12",
-        "rule": "balance",
-        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W12",
-        "rule": "count",
-        "msg": "4 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W12 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W12 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W12 2",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W12 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W12 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 3
-     },
-     "items": [
-      {
-       "id": "quiz-k-priority-w12-1",
-       "n": 1,
+       "id": "quiz-k-priority-w12-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -3711,7 +3479,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w12.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "K_Count_by_making_groups_of_tens",
@@ -3731,8 +3499,190 @@
        }
       },
       {
-       "id": "quiz-k-priority-w12-2",
-       "n": 2,
+       "id": "quiz-k-priority-w12-3",
+       "n": 3,
+       "section": "review",
+       "review_of": {
+        "week": 10,
+        "gap": 2,
+        "lesson": "K_Understand_20"
+       },
+       "ccss": [
+        "K.CC.A.3",
+        "K.NBT.A.1"
+       ],
+       "prompt": "How many tens?",
+       "form_prompt": "How many tens? ___ tens",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "How many tens?",
+       "read_aloud": "How many tens?",
+       "model_boxes": false,
+       "answer_line": "___ tens",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w12.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "slug": "k-understand-20",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "pencil_packs"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-k-priority-w12-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 8,
+        "gap": 4,
+        "lesson": "K_20_30_40_and_50"
+       },
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Omar has 4 tens. Khalid has 1 more ten than Omar. What is Khalid's number?",
+       "form_prompt": "Omar has 4 tens. Khalid has 1 more ten than Omar. What is Khalid's number? Khalid: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "50",
+       "accept": [
+        "50"
+       ],
+       "paper_answer": "50",
+       "answer_full": "50",
+       "points": 1,
+       "help": "Omar has 4 tens. Khalid has 1 more ten than Omar. What is Khalid's number?",
+       "read_aloud": "Omar has 4 tens. Khalid has 1 more ten than Omar. What is Khalid's number?",
+       "model_boxes": false,
+       "answer_line": "Khalid: ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "K_20_30_40_and_50",
+        "title": "20, 30, 40 and 50",
+        "url": "/lessons/k-20-30-40-and-50/",
+        "slug": "k-20-30-40-and-50",
+        "week": "W08",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w13": {
+     "name": "Week 3 quiz",
+     "week": 13,
+     "unit_week": 3,
+     "block": "Number & Operations in Base Ten",
+     "subtitle": "Counting and place value",
+     "paper": "quiz-k-priority/w13.pdf",
+     "key": "quiz-k-priority/w13-key.pdf",
+     "html": "quiz-k-priority/w13.html",
+     "key_html": "quiz-k-priority/w13-key.html",
+     "pages": 2,
+     "minutes": 6,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "k-groups-of-tens-and-ones",
+       "id": "K_Groups_of_tens_and_ones",
+       "title": "Groups of tens and ones"
+      },
+      {
+       "slug": "k-partition-into-tens-and-ones",
+       "id": "K_Partition_into_tens_and_ones",
+       "title": "Partition into tens and ones"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W13",
+        "rule": "balance",
+        "msg": "2 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W13",
+        "rule": "count",
+        "msg": "4 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W13 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W13 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W13 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W13 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W13 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-k-priority-w13-1",
+       "n": 1,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -3759,15 +3709,15 @@
        "picture": true,
        "image": null,
        "picture_ref": {
-        "html": "quiz-k-priority/w12.html",
-        "cell": "youdo-1"
+        "html": "quiz-k-priority/w13.html",
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "K_Groups_of_tens_and_ones",
         "title": "Groups of tens and ones",
         "url": "/lessons/k-groups-of-tens-and-ones/",
         "slug": "k-groups-of-tens-and-ones",
-        "week": "W12",
+        "week": "W13",
         "problem": "You Do 3",
         "helper": "tens_ones"
        },
@@ -3780,189 +3730,8 @@
        }
       },
       {
-       "id": "quiz-k-priority-w12-3",
-       "n": 3,
-       "section": "review",
-       "review_of": {
-        "week": 10,
-        "gap": 2,
-        "lesson": "K_Understand_20"
-       },
-       "ccss": [
-        "K.CC.A.3",
-        "K.NBT.A.1"
-       ],
-       "prompt": "Count the beads. Write the number.",
-       "form_prompt": "Count the beads. Write the number.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "20",
-       "accept": [
-        "20"
-       ],
-       "paper_answer": "20",
-       "answer_full": "20",
-       "points": 1,
-       "help": "Count the beads. Write the number. What number is missing in box?",
-       "read_aloud": "Count the beads. Write the number. What number is missing in box?",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w12.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "K_Understand_20",
-        "title": "Understand 20",
-        "url": "/lessons/k-understand-20/",
-        "slug": "k-understand-20",
-        "week": "W10",
-        "problem": "You Do 5",
-        "helper": "beadstring"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-k-priority-w12-4",
-       "n": 4,
-       "section": "review",
-       "review_of": {
-        "week": 8,
-        "gap": 4,
-        "lesson": "K_Count_from_20_to_50"
-       },
-       "ccss": [
-        "K.CC.A.1"
-       ],
-       "prompt": "Count backwards. Complete the number track.",
-       "form_prompt": "Count backwards. Complete the number track. Type the 4 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "26; 25; 24; 23",
-       "accept": [
-        "26; 25; 24; 23",
-        "26, 25, 24, 23"
-       ],
-       "paper_answer": "26, 25, 24, 23",
-       "answer_full": "26, 25, 24, 23",
-       "points": 1,
-       "help": "Count backwards. Complete the number track.",
-       "read_aloud": "Count backwards. Complete the number track.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w12.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "K_Count_from_20_to_50",
-        "title": "Count from 20 to 50",
-        "url": "/lessons/k-count-from-20-to-50/",
-        "slug": "k-count-from-20-to-50",
-        "week": "W08",
-        "problem": "You Do 4",
-        "helper": "trk"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      }
-     ]
-    },
-    "w13": {
-     "name": "Week 3 quiz",
-     "week": 13,
-     "unit_week": 3,
-     "block": "Number & Operations in Base Ten",
-     "subtitle": "Counting and place value",
-     "paper": "quiz-k-priority/w13.pdf",
-     "key": "quiz-k-priority/w13-key.pdf",
-     "html": "quiz-k-priority/w13.html",
-     "key_html": "quiz-k-priority/w13-key.html",
-     "pages": 1,
-     "minutes": 4,
-     "merged_weeks": [],
-     "sampled_out": [],
-     "left_out": [],
-     "lessons": [
-      {
-       "slug": "k-partition-into-tens-and-ones",
-       "id": "K_Partition_into_tens_and_ones",
-       "title": "Partition into tens and ones"
-      }
-     ],
-     "gate": {
-      "fail": 0,
-      "warn": 7,
-      "findings": [
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W13",
-        "rule": "count",
-        "msg": "only 3 questions"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W13",
-        "rule": "balance",
-        "msg": "1 on this week, 2 review (decision 3: 1 per new lesson + 2 review)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W13",
-        "rule": "count",
-        "msg": "3 questions (aim 7)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W13 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W13 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W13 2",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W13 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       }
-      ],
-      "layout_fail": 0,
-      "layout_warn": 0
-     },
-     "items": [
-      {
-       "id": "quiz-k-priority-w13-1",
-       "n": 1,
+       "id": "quiz-k-priority-w13-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -3990,7 +3759,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w13.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "K_Partition_into_tens_and_ones",
@@ -4010,84 +3779,31 @@
        }
       },
       {
-       "id": "quiz-k-priority-w13-2",
-       "n": 2,
-       "section": "review",
-       "review_of": {
-        "week": 12,
-        "gap": 1,
-        "lesson": "K_Count_by_making_groups_of_tens"
-       },
-       "ccss": [
-        "K.NBT.A.1"
-       ],
-       "prompt": "Each rod is 10 cubes. Count the cubes.",
-       "form_prompt": "Each rod is 10 cubes. Count the cubes. ___ in all",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "35",
-       "accept": [
-        "35"
-       ],
-       "paper_answer": "35",
-       "answer_full": "35",
-       "points": 1,
-       "help": "Each rod is 10 cubes. Count the cubes. How many in all?",
-       "read_aloud": "Each rod is 10 cubes. Count the cubes. How many in all?",
-       "model_boxes": false,
-       "answer_line": "___ in all",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w13.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "K_Count_by_making_groups_of_tens",
-        "title": "Count by making groups of tens",
-        "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "slug": "k-count-by-making-groups-of-tens",
-        "week": "W12",
-        "problem": "You Do 7",
-        "helper": "rods"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-k-priority-w13-3",
        "n": 3,
        "section": "review",
        "review_of": {
-        "week": 9,
-        "gap": 4,
-        "lesson": "K_Count_from_50_to_100"
+        "week": 12,
+        "gap": 1,
+        "lesson": "K_Understand_17_18_and_19"
        },
        "ccss": [
-        "K.CC.A.1"
+        "K.NBT.A.1"
        ],
-       "prompt": "Count backwards. Complete the track.",
-       "form_prompt": "Count backwards. Complete the track. Type the 3 answers in order, with a ; between them.",
+       "prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
+       "form_prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame. Which one? Type first, second or third.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "92; 91; 90",
+       "answer": "first",
        "accept": [
-        "92; 91; 90",
-        "92, 91, 90"
+        "first"
        ],
-       "paper_answer": "92, 91, 90",
-       "answer_full": "92, 91, 90",
+       "paper_answer": "10 counters in the first frame and 8 in the second frame",
+       "answer_full": "10 counters in the first frame and 8 in the second frame",
        "points": 1,
-       "help": "Count backwards. Complete the track.",
-       "read_aloud": "Count backwards. Complete the track.",
+       "help": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
+       "read_aloud": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -4098,17 +3814,72 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "K_Count_from_50_to_100",
-        "title": "Count from 50 to 100",
-        "url": "/lessons/k-count-from-50-to-100/",
-        "slug": "k-count-from-50-to-100",
-        "week": "W09",
-        "problem": "You Do 5",
-        "helper": "trk"
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
+        "slug": "k-understand-17-18-and-19",
+        "week": "W12",
+        "problem": "You Do 8",
+        "helper": "teen_v"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-k-priority-w13-4",
+       "n": 4,
+       "section": "review",
+       "review_of": {
+        "week": 9,
+        "gap": 4,
+        "lesson": "K_Tens_to_100"
+       },
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "prompt": "Each bag has 10 candies. How many candies?",
+       "form_prompt": "Each bag has 10 candies. How many candies? There are ___ candies.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "70",
+       "accept": [
+        "70"
+       ],
+       "paper_answer": "70 candies",
+       "answer_full": "70 candies",
+       "points": 1,
+       "help": "Each bag has 10 candies. How many candies?",
+       "read_aloud": "Each bag has 10 candies. How many candies?",
+       "model_boxes": false,
+       "answer_line": "There are ___ candies.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w13.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "K_Tens_to_100",
+        "title": "Tens to 100",
+        "url": "/lessons/k-tens-to-100/",
+        "slug": "k-tens-to-100",
+        "week": "W09",
+        "problem": "You Do 7",
+        "helper": "packs10"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "8": "7",
+        "80": "70"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -4126,7 +3897,7 @@
      "key": "quiz-k-priority/w14-key.pdf",
      "html": "quiz-k-priority/w14.html",
      "key_html": "quiz-k-priority/w14-key.html",
-     "pages": 2,
+     "pages": 1,
      "minutes": 6,
      "merged_weeks": [],
      "sampled_out": [],
@@ -4179,7 +3950,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
@@ -4290,33 +4061,33 @@
        "review_of": {
         "week": 12,
         "gap": 2,
-        "lesson": "K_Count_by_making_groups_of_tens"
+        "lesson": "K_Understand_17_18_and_19"
        },
        "ccss": [
         "K.NBT.A.1"
        ],
-       "prompt": "Circle groups of ten. Circle the number.",
-       "form_prompt": "Circle groups of ten. Circle the number.",
+       "prompt": "Circle the number.",
+       "form_prompt": "Circle the number.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) 207",
-        "b) 27",
-        "c) 72"
+        "a) 71",
+        "b) 17",
+        "c) 107"
        ],
-       "answer": "b) 27",
+       "answer": "b) 17",
        "accept": [
-        "b) 27",
+        "b) 17",
         "b",
-        "27"
+        "17"
        ],
-       "paper_answer": "b) 27",
-       "answer_full": "b) 27",
+       "paper_answer": "b) 17",
+       "answer_full": "b) 17",
        "points": 1,
-       "help": "Circle groups of ten. Circle the number. Is it a) 207, b) 27 or c) 72?",
-       "read_aloud": "Circle groups of ten. Circle the number. Is it a) 207, b) 27 or c) 72?",
+       "help": "Circle the number. Is it a) 71, b) 17 or c) 107?",
+       "read_aloud": "Circle the number. Is it a) 71, b) 17 or c) 107?",
        "model_boxes": false,
-       "answer_line": "a) 207 b) 27 c) 72",
+       "answer_line": "a) 71 b) 17 c) 107",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4325,13 +4096,13 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "K_Count_by_making_groups_of_tens",
-        "title": "Count by making groups of tens",
-        "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "slug": "k-count-by-making-groups-of-tens",
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
+        "slug": "k-understand-17-18-and-19",
         "week": "W12",
-        "problem": "You Do 6",
-        "helper": "rows10"
+        "problem": "You Do 7",
+        "helper": "rod_cubes"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4348,28 +4119,28 @@
        "review_of": {
         "week": 10,
         "gap": 4,
-        "lesson": "K_Tens_to_100"
+        "lesson": "K_Understand_20"
        },
        "ccss": [
-        "K.CC.A.1"
+        "K.CC.A.3",
+        "K.NBT.A.1"
        ],
-       "prompt": "1 ten is equal to 10 ones. True or false?",
-       "form_prompt": "1 ten is equal to 10 ones. True or false?",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Draw 10 more counters. Make 20.",
+       "form_prompt": "Draw 10 more counters. Make 20. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "True",
+       "answer": "1",
        "accept": [
-        "True",
-        "true"
+        "1"
        ],
-       "paper_answer": "True",
-       "answer_full": "True",
+       "paper_answer": "10 counters in the second frame",
+       "answer_full": "10 counters in the second frame",
        "points": 1,
-       "help": "1 ten is equal to 10 ones. True or false?",
-       "read_aloud": "1 ten is equal to 10 ones. True or false?",
+       "help": "Draw 10 more counters. Make 20.",
+       "read_aloud": "Draw 10 more counters. Make 20.",
        "model_boxes": false,
-       "answer_line": "True False",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4378,13 +4149,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_Tens_to_100",
-        "title": "Tens to 100",
-        "url": "/lessons/k-tens-to-100/",
-        "slug": "k-tens-to-100",
+        "id": "K_Understand_20",
+        "title": "Understand 20",
+        "url": "/lessons/k-understand-20/",
+        "slug": "k-understand-20",
         "week": "W10",
-        "problem": "Exit ticket 2",
-        "helper": "rod_over_ones"
+        "problem": "You Do 6",
+        "helper": "teen_v"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4632,27 +4403,28 @@
        "review_of": {
         "week": 11,
         "gap": 4,
-        "lesson": "K_Understand_17_18_and_19"
+        "lesson": "K_Understand_11_12_and_13"
        },
        "ccss": [
         "K.NBT.A.1"
        ],
-       "prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
-       "form_prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame. Which one? Type first, second or third.",
+       "prompt": "How many tens? How many ones?",
+       "form_prompt": "How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "first",
+       "answer": "1; 3",
        "accept": [
-        "first"
+        "1; 3",
+        "1, 3"
        ],
-       "paper_answer": "10 counters in the first frame and 8 in the second frame",
-       "answer_full": "10 counters in the first frame and 8 in the second frame",
+       "paper_answer": "1 ten 3 ones",
+       "answer_full": "1 ten 3 ones",
        "points": 1,
-       "help": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
-       "read_aloud": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
+       "help": "How many tens? How many ones?",
+       "read_aloud": "How many tens? How many ones?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ ten ___ ones",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4661,13 +4433,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_Understand_17_18_and_19",
-        "title": "Understand 17, 18 and 19",
-        "url": "/lessons/k-understand-17-18-and-19/",
-        "slug": "k-understand-17-18-and-19",
+        "id": "K_Understand_11_12_and_13",
+        "title": "Understand 11, 12 and 13",
+        "url": "/lessons/k-understand-11-12-and-13/",
+        "slug": "k-understand-11-12-and-13",
         "week": "W11",
-        "problem": "You Do 8",
-        "helper": "teen_v"
+        "problem": "You Do 5",
+        "helper": "rod_cubes"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -4736,7 +4508,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 4
      },
      "items": [
       {
@@ -4900,27 +4672,27 @@
        "review_of": {
         "week": 12,
         "gap": 4,
-        "lesson": "K_Count_by_making_groups_of_tens"
+        "lesson": "K_Understand_17_18_and_19"
        },
        "ccss": [
         "K.NBT.A.1"
        ],
-       "prompt": "Each rod is 10 cubes. Count the cubes.",
-       "form_prompt": "Each rod is 10 cubes. Count the cubes. ___ in all",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
+       "form_prompt": "Draw 18. Fill the first ten frame. Draw the ones in the next frame. Which one? Type first, second or third.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "35",
+       "answer": "first",
        "accept": [
-        "35"
+        "first"
        ],
-       "paper_answer": "35",
-       "answer_full": "35",
+       "paper_answer": "10 counters in the first frame and 8 in the second frame",
+       "answer_full": "10 counters in the first frame and 8 in the second frame",
        "points": 1,
-       "help": "Each rod is 10 cubes. Count the cubes. How many in all?",
-       "read_aloud": "Each rod is 10 cubes. Count the cubes. How many in all?",
+       "help": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
+       "read_aloud": "Draw 18. Fill the first ten frame. Draw the ones in the next frame.",
        "model_boxes": false,
-       "answer_line": "___ in all",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -4929,13 +4701,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_Count_by_making_groups_of_tens",
-        "title": "Count by making groups of tens",
-        "url": "/lessons/k-count-by-making-groups-of-tens/",
-        "slug": "k-count-by-making-groups-of-tens",
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
+        "slug": "k-understand-17-18-and-19",
         "week": "W12",
-        "problem": "You Do 7",
-        "helper": "rods"
+        "problem": "You Do 8",
+        "helper": "teen_v"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5238,7 +5010,7 @@
      "html": "quiz-k-priority/w18.html",
      "key_html": "quiz-k-priority/w18-key.html",
      "pages": 2,
-     "minutes": 10,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -5257,22 +5029,18 @@
        "slug": "k-describe-position-forwards-and-backwards",
        "id": "K_Describe_position_forwards_and_backwards",
        "title": "Describe position - forwards and backwards"
-      },
-      {
-       "slug": "k-describe-position-above-and-below",
-       "id": "K_Describe_position_above_and_below",
-       "title": "Describe position - above and below"
-      },
-      {
-       "slug": "k-recognise-and-name-3d-shapes",
-       "id": "K_Recognise_and_name_3D_shapes",
-       "title": "Recognize and name 3D shapes"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 9,
+      "warn": 7,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W18",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
+       },
        {
         "level": "WARN",
         "where": "quiz-k-priority W18 1",
@@ -5305,31 +5073,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W18 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-k-priority W18 5",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W18 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W18 7",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -5479,103 +5229,6 @@
       {
        "id": "quiz-k-priority-w18-4",
        "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.A.1"
-       ],
-       "prompt": "The yellow cube is ___ the green cube. Circle the word.",
-       "form_prompt": "The yellow cube is ___ the green cube. Circle the word.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "above",
-       "accept": [
-        "above"
-       ],
-       "paper_answer": "above",
-       "answer_full": "above",
-       "points": 1,
-       "help": "The yellow cube is the green cube. Circle the word.",
-       "read_aloud": "The yellow cube is the green cube. Circle the word.",
-       "model_boxes": false,
-       "answer_line": "above below",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w18.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "K_Describe_position_above_and_below",
-        "title": "Describe position - above and below",
-        "url": "/lessons/k-describe-position-above-and-below/",
-        "slug": "k-describe-position-above-and-below",
-        "week": "W18",
-        "problem": "You Do 3",
-        "helper": "tower"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-k-priority-w18-5",
-       "n": 5,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.A.2",
-        "K.G.A.3"
-       ],
-       "prompt": "Circle the cylinder.",
-       "form_prompt": "Circle the cylinder. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "B",
-       "answer_full": "B",
-       "points": 1,
-       "help": "Circle the cylinder.",
-       "read_aloud": "Circle the cylinder.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w18.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "K_Recognise_and_name_3D_shapes",
-        "title": "Recognize and name 3D shapes",
-        "url": "/lessons/k-recognise-and-name-3d-shapes/",
-        "slug": "k-recognise-and-name-3d-shapes",
-        "week": "W18",
-        "problem": "Exit ticket 1",
-        "helper": "row3"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-k-priority-w18-6",
-       "n": 6,
        "section": "review",
        "review_of": {
         "week": 16,
@@ -5607,7 +5260,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w18.html",
-        "cell": "youdo-5"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "K_Measure_mass",
@@ -5629,8 +5282,8 @@
        }
       },
       {
-       "id": "quiz-k-priority-w18-7",
-       "n": 7,
+       "id": "quiz-k-priority-w18-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 14,
@@ -5661,7 +5314,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w18.html",
-        "cell": "youdo-6"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "K_Sort_objects",
@@ -5693,36 +5346,37 @@
      "html": "quiz-k-priority/w19.html",
      "key_html": "quiz-k-priority/w19-key.html",
      "pages": 2,
-     "minutes": 9,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
       {
+       "slug": "k-describe-position-above-and-below",
+       "id": "K_Describe_position_above_and_below",
+       "title": "Describe position - above and below"
+      },
+      {
+       "slug": "k-recognise-and-name-3d-shapes",
+       "id": "K_Recognise_and_name_3D_shapes",
+       "title": "Recognize and name 3D shapes"
+      },
+      {
        "slug": "k-sort-3d-shapes",
        "id": "K_Sort_3D_shapes",
        "title": "Sort 3D shapes"
-      },
-      {
-       "slug": "k-recognise-and-name-2d-shapes",
-       "id": "K_Recognise_and_name_2D_shapes",
-       "title": "Recognize and name 2D shapes"
-      },
-      {
-       "slug": "g1-count-sides-on-2d-shapes",
-       "id": "G1_Count_sides_on_2D_shapes",
-       "title": "Count sides on 2D shapes"
-      },
-      {
-       "slug": "g1-count-vertices-on-2d-shapes",
-       "id": "G1_Count_vertices_on_2D_shapes",
-       "title": "Count vertices on 2D shapes"
       }
      ],
      "gate": {
       "fail": 0,
       "warn": 7,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W19",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
+       },
        {
         "level": "WARN",
         "where": "quiz-k-priority W19 1",
@@ -5734,6 +5388,12 @@
         "where": "quiz-k-priority W19 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W19 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -5752,27 +5412,112 @@
         "where": "quiz-k-priority W19 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W19 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W19 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 0
      },
      "items": [
       {
        "id": "quiz-k-priority-w19-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "prompt": "The yellow cube is ___ the green cube. Circle the word.",
+       "form_prompt": "The yellow cube is ___ the green cube. Circle the word.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "above",
+       "accept": [
+        "above"
+       ],
+       "paper_answer": "above",
+       "answer_full": "above",
+       "points": 1,
+       "help": "The yellow cube is the green cube. Circle the word.",
+       "read_aloud": "The yellow cube is the green cube. Circle the word.",
+       "model_boxes": false,
+       "answer_line": "above below",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w19.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Describe_position_above_and_below",
+        "title": "Describe position - above and below",
+        "url": "/lessons/k-describe-position-above-and-below/",
+        "slug": "k-describe-position-above-and-below",
+        "week": "W19",
+        "problem": "You Do 3",
+        "helper": "tower"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-k-priority-w19-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "prompt": "Circle the cylinder.",
+       "form_prompt": "Circle the cylinder. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Circle the cylinder.",
+       "read_aloud": "Circle the cylinder.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w19.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "K_Recognise_and_name_3D_shapes",
+        "title": "Recognize and name 3D shapes",
+        "url": "/lessons/k-recognise-and-name-3d-shapes/",
+        "slug": "k-recognise-and-name-3d-shapes",
+        "week": "W19",
+        "problem": "Exit ticket 1",
+        "helper": "row3"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-k-priority-w19-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -5800,7 +5545,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w19.html",
-        "cell": "youdo-0"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "K_Sort_3D_shapes",
@@ -5820,127 +5565,31 @@
        }
       },
       {
-       "id": "quiz-k-priority-w19-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.A.2",
-        "K.G.A.3"
-       ],
-       "prompt": "1. Count the sides. 2. Circle the name.",
-       "form_prompt": "1. Count the sides. 2. Circle the name.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "rectangle",
-        "triangle"
-       ],
-       "answer": "3 sides",
-       "accept": [
-        "3 sides"
-       ],
-       "paper_answer": "3 sides",
-       "answer_full": "3 sides · triangle",
-       "points": 1,
-       "help": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
-       "read_aloud": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
-       "model_boxes": false,
-       "answer_line": "___ sides rectangle triangle",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w19.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "K_Recognise_and_name_2D_shapes",
-        "title": "Recognize and name 2D shapes",
-        "url": "/lessons/k-recognise-and-name-2d-shapes/",
-        "slug": "k-recognise-and-name-2d-shapes",
-        "week": "W19",
-        "problem": "You Do 7",
-        "helper": "one"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-k-priority-w19-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.G.B.4"
-       ],
-       "prompt": "Circle the shapes with 4 sides.",
-       "form_prompt": "Circle the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "B, C and F",
-       "answer_full": "B, C and F",
-       "points": 1,
-       "help": "Circle the shapes with 4 sides.",
-       "read_aloud": "Circle the shapes with 4 sides.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w19.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "G1_Count_sides_on_2D_shapes",
-        "title": "Count sides on 2D shapes",
-        "url": "/lessons/g1-count-sides-on-2d-shapes/",
-        "slug": "g1-count-sides-on-2d-shapes",
-        "week": "W19",
-        "problem": "You Do 5",
-        "helper": "tick_grid"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-k-priority-w19-4",
        "n": 4,
-       "section": "week",
-       "review_of": null,
+       "section": "review",
+       "review_of": {
+        "week": 18,
+        "gap": 1,
+        "lesson": "K_Describe_position_forwards_and_backwards"
+       },
        "ccss": [
-        "K.G.B.4"
+        "K.G.A.1"
        ],
-       "prompt": "Circle the shapes with 4 vertices.",
-       "form_prompt": "Circle the shapes with 4 vertices. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "a dot in the 4th square",
        "accept": [
-        "1"
+        "a dot in the 4th square"
        ],
-       "paper_answer": "B, C and E",
-       "answer_full": "B, C and E",
+       "paper_answer": "a dot in the 4th square",
+       "answer_full": "a dot in the 4th square",
        "points": 1,
-       "help": "Circle the shapes with 4 vertices.",
-       "read_aloud": "Circle the shapes with 4 vertices.",
+       "help": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "read_aloud": "The bus moves 2 squares forwards. Draw a dot where it stops.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -5951,13 +5600,13 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "G1_Count_vertices_on_2D_shapes",
-        "title": "Count vertices on 2D shapes",
-        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
-        "slug": "g1-count-vertices-on-2d-shapes",
-        "week": "W19",
-        "problem": "You Do 5",
-        "helper": "pics"
+        "id": "K_Describe_position_forwards_and_backwards",
+        "title": "Describe position - forwards and backwards",
+        "url": "/lessons/k-describe-position-forwards-and-backwards/",
+        "slug": "k-describe-position-forwards-and-backwards",
+        "week": "W18",
+        "problem": "You Do 4",
+        "helper": "track"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -5970,58 +5619,6 @@
       {
        "id": "quiz-k-priority-w19-5",
        "n": 5,
-       "section": "review",
-       "review_of": {
-        "week": 18,
-        "gap": 1,
-        "lesson": "K_Describe_turns"
-       },
-       "ccss": [
-        "K.G.A.1"
-       ],
-       "prompt": "Circle the turn.",
-       "form_prompt": "Circle the turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "half turn",
-       "answer_full": "half turn",
-       "points": 1,
-       "help": "Circle the turn.",
-       "read_aloud": "Circle the turn.",
-       "model_boxes": false,
-       "answer_line": "quarter turn half turn",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w19.html",
-        "cell": "youdo-4"
-       },
-       "source_lesson": {
-        "id": "K_Describe_turns",
-        "title": "Describe turns",
-        "url": "/lessons/k-describe-turns/",
-        "slug": "k-describe-turns",
-        "week": "W18",
-        "problem": "You Do 1",
-        "helper": "T_"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-k-priority-w19-6",
-       "n": 6,
        "section": "review",
        "review_of": {
         "week": 15,
@@ -6056,7 +5653,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w19.html",
-        "cell": "youdo-5"
+        "cell": "youdo-4"
        },
        "source_lesson": {
         "id": "K_Heavier_and_lighter",
@@ -6094,19 +5691,19 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "k-sort-2d-shapes",
-       "id": "K_Sort_2D_shapes",
-       "title": "Sort 2D shapes"
+       "slug": "k-recognise-and-name-2d-shapes",
+       "id": "K_Recognise_and_name_2D_shapes",
+       "title": "Recognize and name 2D shapes"
       },
       {
-       "slug": "k-patterns-with-2d-and-3d-shapes",
-       "id": "K_Patterns_with_2D_and_3D_shapes",
-       "title": "Patterns with 2D and 3D shapes"
+       "slug": "g1-count-sides-on-2d-shapes",
+       "id": "G1_Count_sides_on_2D_shapes",
+       "title": "Count sides on 2D shapes"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 6,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -6140,13 +5737,19 @@
        },
        {
         "level": "WARN",
+        "where": "quiz-k-priority W20 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
         "where": "quiz-k-priority W20 4",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 4
+      "layout_warn": 2
      },
      "items": [
       {
@@ -6156,24 +5759,27 @@
        "review_of": null,
        "ccss": [
         "K.G.A.2",
-        "K.G.B.4"
+        "K.G.A.3"
        ],
-       "prompt": "Sort by sides. Write the letters.",
-       "form_prompt": "Sort by sides. Write the letters. How many do you sort? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
+       "prompt": "1. Count the sides. 2. Circle the name.",
+       "form_prompt": "1. Count the sides. 2. Circle the name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "rectangle",
+        "triangle"
+       ],
+       "answer": "3 sides",
        "accept": [
-        "3"
+        "3 sides"
        ],
-       "paper_answer": "3 sides: B, D",
-       "answer_full": "3 sides: B, D · 4 sides: A, C, E",
+       "paper_answer": "3 sides",
+       "answer_full": "3 sides · triangle",
        "points": 1,
-       "help": "Sort by sides. Write the letters.",
-       "read_aloud": "Sort by sides. Write the letters.",
+       "help": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
+       "read_aloud": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ sides rectangle triangle",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6182,15 +5788,15 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "K_Sort_2D_shapes",
-        "title": "Sort 2D shapes",
-        "url": "/lessons/k-sort-2d-shapes/",
-        "slug": "k-sort-2d-shapes",
+        "id": "K_Recognise_and_name_2D_shapes",
+        "title": "Recognize and name 2D shapes",
+        "url": "/lessons/k-recognise-and-name-2d-shapes/",
+        "slug": "k-recognise-and-name-2d-shapes",
         "week": "W20",
-        "problem": "You Do 5",
-        "helper": "sortpic"
+        "problem": "You Do 7",
+        "helper": "one"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -6204,10 +5810,10 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.G.A.2"
+        "K.G.B.4"
        ],
-       "prompt": "Draw the next 2 shapes.",
-       "form_prompt": "Draw the next 2 shapes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the shapes with 4 sides.",
+       "form_prompt": "Circle the shapes with 4 sides. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -6215,11 +5821,11 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "blue circle, yellow circle",
-       "answer_full": "blue circle, yellow circle",
+       "paper_answer": "B, C and F",
+       "answer_full": "B, C and F",
        "points": 1,
-       "help": "Draw the next 2 shapes.",
-       "read_aloud": "Draw the next 2 shapes.",
+       "help": "Circle the shapes with 4 sides.",
+       "read_aloud": "Circle the shapes with 4 sides.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -6230,13 +5836,13 @@
         "cell": "youdo-1"
        },
        "source_lesson": {
-        "id": "K_Patterns_with_2D_and_3D_shapes",
-        "title": "Patterns with 2D and 3D shapes",
-        "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
-        "slug": "k-patterns-with-2d-and-3d-shapes",
+        "id": "G1_Count_sides_on_2D_shapes",
+        "title": "Count sides on 2D shapes",
+        "url": "/lessons/g1-count-sides-on-2d-shapes/",
+        "slug": "g1-count-sides-on-2d-shapes",
         "week": "W20",
-        "problem": "You Do 1",
-        "helper": "prow"
+        "problem": "You Do 5",
+        "helper": "tick_grid"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -6253,25 +5859,25 @@
        "review_of": {
         "week": 18,
         "gap": 2,
-        "lesson": "K_Describe_position_forwards_and_backwards"
+        "lesson": "K_Describe_position_left_and_right"
        },
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form": "as on paper",
+       "prompt": "Draw a square to the right of the star.",
+       "form_prompt": "Draw a square to the right of the star. Which one? Type left, middle or right.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "a dot in the 4th square",
+       "answer": "right",
        "accept": [
-        "a dot in the 4th square"
+        "right"
        ],
-       "paper_answer": "a dot in the 4th square",
-       "answer_full": "a dot in the 4th square",
+       "paper_answer": "a square in a square to the right of the star",
+       "answer_full": "a square in a square to the right of the star",
        "points": 1,
-       "help": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "read_aloud": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "help": "Draw a square to the right of the star.",
+       "read_aloud": "Draw a square to the right of the star.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -6282,16 +5888,16 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "K_Describe_position_forwards_and_backwards",
-        "title": "Describe position - forwards and backwards",
-        "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "slug": "k-describe-position-forwards-and-backwards",
+        "id": "K_Describe_position_left_and_right",
+        "title": "Describe position - left and right",
+        "url": "/lessons/k-describe-position-left-and-right/",
+        "slug": "k-describe-position-left-and-right",
         "week": "W18",
-        "problem": "You Do 4",
+        "problem": "You Do 3",
         "helper": "track"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -6362,27 +5968,17 @@
      "week": 21,
      "unit_week": 4,
      "block": "Geometry",
-     "subtitle": "Geometry · Addition and subtraction",
+     "subtitle": "Addition and subtraction · Geometry",
      "paper": "quiz-k-priority/w21.pdf",
      "key": "quiz-k-priority/w21-key.pdf",
      "html": "quiz-k-priority/w21.html",
      "key_html": "quiz-k-priority/w21-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 9,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
      "lessons": [
-      {
-       "slug": "k-build-and-draw-shapes",
-       "id": "K_Build_and_draw_shapes",
-       "title": "Build and draw shapes"
-      },
-      {
-       "slug": "k-compose-shapes-from-smaller-shapes",
-       "id": "K_Compose_shapes",
-       "title": "Compose shapes from smaller shapes"
-      },
       {
        "slug": "k-introduce-parts-and-wholes",
        "id": "K_Introduce_parts_and_wholes",
@@ -6392,6 +5988,16 @@
        "slug": "k-part-whole-model",
        "id": "K_Part_whole_model",
        "title": "Part-whole model"
+      },
+      {
+       "slug": "k-build-and-draw-shapes",
+       "id": "K_Build_and_draw_shapes",
+       "title": "Build and draw shapes"
+      },
+      {
+       "slug": "k-compose-shapes-from-smaller-shapes",
+       "id": "K_Compose_shapes",
+       "title": "Compose shapes from smaller shapes"
       }
      ],
      "gate": {
@@ -6400,27 +6006,27 @@
       "findings": [
        {
         "level": "WARN",
-        "where": "quiz-k-priority W21 1",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-k-priority W21 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W21 4",
+        "where": "quiz-k-priority W21 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W21 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
         "where": "quiz-k-priority W21 4",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
@@ -6436,12 +6042,112 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
        "id": "quiz-k-priority-w21-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "5 apples. 0 pears. Can 0 be a part?",
+       "form_prompt": "5 apples. 0 pears. Can 0 be a part?",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes"
+       ],
+       "paper_answer": "Yes",
+       "answer_full": "Yes. 5 is a part. 0 is a part. The whole is 5.",
+       "points": 1,
+       "help": "5 apples. 0 pears. Can 0 be a part?",
+       "read_aloud": "5 apples. 0 pears. Can 0 be a part?",
+       "model_boxes": false,
+       "answer_line": "Yes No <!--PF-->",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w21.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Introduce_parts_and_wholes",
+        "title": "Introduce parts and wholes",
+        "url": "/lessons/k-introduce-parts-and-wholes/",
+        "slug": "k-introduce-parts-and-wholes",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": "hoops"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "7": "5"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-k-priority-w21-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Draw counters in the whole.",
+       "form_prompt": "Draw counters in the whole. (a) ___ is a part. (b) ___ is a part. The whole is (c) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 2; 3",
+       "accept": [
+        "1; 2; 3",
+        "1, 2, 3"
+       ],
+       "paper_answer": "1 is a part",
+       "answer_full": "1 is a part. 2 is a part. The whole is 3.",
+       "points": 1,
+       "help": "Draw counters in the whole. What is the whole?",
+       "read_aloud": "Draw counters in the whole. What is the whole?",
+       "model_boxes": false,
+       "answer_line": "___ is a part. ___ is a part. The whole is ___ .",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w21.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "K_Part_whole_model",
+        "title": "Part-whole model",
+        "url": "/lessons/k-part-whole-model/",
+        "slug": "k-part-whole-model",
+        "week": "W21",
+        "problem": "You Do 2",
+        "helper": "pwm"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-k-priority-w21-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -6471,7 +6177,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w21.html",
-        "cell": "youdo-0"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "K_Build_and_draw_shapes",
@@ -6491,8 +6197,8 @@
        }
       },
       {
-       "id": "quiz-k-priority-w21-2",
-       "n": 2,
+       "id": "quiz-k-priority-w21-4",
+       "n": 4,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -6519,7 +6225,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w21.html",
-        "cell": "youdo-1"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "K_Compose_shapes",
@@ -6539,134 +6245,37 @@
        }
       },
       {
-       "id": "quiz-k-priority-w21-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "prompt": "5 apples. 0 pears. Can 0 be a part?",
-       "form_prompt": "5 apples. 0 pears. Can 0 be a part?",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Yes",
-       "accept": [
-        "Yes",
-        "yes"
-       ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. 5 is a part. 0 is a part. The whole is 5.",
-       "points": 1,
-       "help": "5 apples. 0 pears. Can 0 be a part?",
-       "read_aloud": "5 apples. 0 pears. Can 0 be a part?",
-       "model_boxes": false,
-       "answer_line": "Yes No <!--PF-->",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w21.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "K_Introduce_parts_and_wholes",
-        "title": "Introduce parts and wholes",
-        "url": "/lessons/k-introduce-parts-and-wholes/",
-        "slug": "k-introduce-parts-and-wholes",
-        "week": "W21",
-        "problem": "Exit ticket 2",
-        "helper": "hoops"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "7": "5"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-k-priority-w21-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.3"
-       ],
-       "prompt": "Draw counters in the whole.",
-       "form_prompt": "Draw counters in the whole. (a) ___ is a part. (b) ___ is a part. The whole is (c) ___ . Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "1; 2; 3",
-       "accept": [
-        "1; 2; 3",
-        "1, 2, 3"
-       ],
-       "paper_answer": "1 is a part",
-       "answer_full": "1 is a part. 2 is a part. The whole is 3.",
-       "points": 1,
-       "help": "Draw counters in the whole. What is the whole?",
-       "read_aloud": "Draw counters in the whole. What is the whole?",
-       "model_boxes": false,
-       "answer_line": "___ is a part. ___ is a part. The whole is ___ .",
-       "scoring": "teacher",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w21.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "K_Part_whole_model",
-        "title": "Part-whole model",
-        "url": "/lessons/k-part-whole-model/",
-        "slug": "k-part-whole-model",
-        "week": "W21",
-        "problem": "You Do 2",
-        "helper": "pwm"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-k-priority-w21-5",
        "n": 5,
        "section": "review",
        "review_of": {
         "week": 20,
         "gap": 1,
-        "lesson": "K_Sort_2D_shapes"
+        "lesson": "K_Recognise_and_name_2D_shapes"
        },
        "ccss": [
         "K.G.A.2",
-        "K.G.B.4"
+        "K.G.A.3"
        ],
-       "prompt": "Sort the shapes. Write the letters.",
-       "form_prompt": "Sort the shapes. Write the letters. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
+       "prompt": "1. Count the sides. 2. Circle the name.",
+       "form_prompt": "1. Count the sides. 2. Circle the name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "rectangle",
+        "triangle"
+       ],
+       "answer": "3 sides",
        "accept": [
-        "1"
+        "3 sides"
        ],
-       "paper_answer": "triangles: A, D",
-       "answer_full": "triangles: A, D · not triangles: B, C",
+       "paper_answer": "3 sides",
+       "answer_full": "3 sides · triangle",
        "points": 1,
-       "help": "Sort the shapes. Write the letters.",
-       "read_aloud": "Sort the shapes. Write the letters.",
+       "help": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
+       "read_aloud": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ sides rectangle triangle",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -6675,15 +6284,15 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "K_Sort_2D_shapes",
-        "title": "Sort 2D shapes",
-        "url": "/lessons/k-sort-2d-shapes/",
-        "slug": "k-sort-2d-shapes",
+        "id": "K_Recognise_and_name_2D_shapes",
+        "title": "Recognize and name 2D shapes",
+        "url": "/lessons/k-recognise-and-name-2d-shapes/",
+        "slug": "k-recognise-and-name-2d-shapes",
         "week": "W20",
-        "problem": "You Do 6",
-        "helper": "sortpic"
+        "problem": "You Do 7",
+        "helper": "one"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -6760,7 +6369,7 @@
      "key": "quiz-k-priority/w22-key.pdf",
      "html": "quiz-k-priority/w22.html",
      "key_html": "quiz-k-priority/w22-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
@@ -6784,7 +6393,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 5,
+      "warn": 4,
       "findings": [
        {
         "level": "WARN",
@@ -6809,16 +6418,10 @@
         "where": "quiz-k-priority W22 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W22 5",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 3
      },
      "items": [
       {
@@ -6979,28 +6582,31 @@
        "review_of": {
         "week": 20,
         "gap": 2,
-        "lesson": "K_Sort_2D_shapes"
+        "lesson": "K_Recognise_and_name_2D_shapes"
        },
        "ccss": [
         "K.G.A.2",
-        "K.G.B.4"
+        "K.G.A.3"
        ],
-       "prompt": "Sort by sides. Write the letters.",
-       "form_prompt": "Sort by sides. Write the letters. How many do you sort? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
+       "prompt": "1. Count the sides. 2. Circle the name.",
+       "form_prompt": "1. Count the sides. 2. Circle the name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "rectangle",
+        "triangle"
+       ],
+       "answer": "3 sides",
        "accept": [
-        "3"
+        "3 sides"
        ],
-       "paper_answer": "3 sides: B, D",
-       "answer_full": "3 sides: B, D · 4 sides: A, C, E",
+       "paper_answer": "3 sides",
+       "answer_full": "3 sides · triangle",
        "points": 1,
-       "help": "Sort by sides. Write the letters.",
-       "read_aloud": "Sort by sides. Write the letters.",
+       "help": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
+       "read_aloud": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ sides rectangle triangle",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7009,15 +6615,15 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_Sort_2D_shapes",
-        "title": "Sort 2D shapes",
-        "url": "/lessons/k-sort-2d-shapes/",
-        "slug": "k-sort-2d-shapes",
+        "id": "K_Recognise_and_name_2D_shapes",
+        "title": "Recognize and name 2D shapes",
+        "url": "/lessons/k-recognise-and-name-2d-shapes/",
+        "slug": "k-recognise-and-name-2d-shapes",
         "week": "W20",
-        "problem": "You Do 5",
-        "helper": "sortpic"
+        "problem": "You Do 7",
+        "helper": "one"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -7032,25 +6638,25 @@
        "review_of": {
         "week": 18,
         "gap": 4,
-        "lesson": "K_Describe_position_left_and_right"
+        "lesson": "K_Describe_position_forwards_and_backwards"
        },
        "ccss": [
         "K.G.A.1"
        ],
-       "prompt": "Draw a square to the right of the star.",
-       "form_prompt": "Draw a square to the right of the star. Which one? Type left, middle or right.",
-       "form": "rephrased",
+       "prompt": "The bus moves 3 squares backwards. Draw a dot where it stops.",
+       "form_prompt": "The bus moves 3 squares backwards. Draw a dot where it stops.",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "right",
+       "answer": "a dot in the 6th square",
        "accept": [
-        "right"
+        "a dot in the 6th square"
        ],
-       "paper_answer": "a square in a square to the right of the star",
-       "answer_full": "a square in a square to the right of the star",
+       "paper_answer": "a dot in the 6th square",
+       "answer_full": "a dot in the 6th square",
        "points": 1,
-       "help": "Draw a square to the right of the star.",
-       "read_aloud": "Draw a square to the right of the star.",
+       "help": "The bus moves 3 squares backwards. Draw a dot where it stops.",
+       "read_aloud": "The bus moves 3 squares backwards. Draw a dot where it stops.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -7061,16 +6667,16 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "K_Describe_position_left_and_right",
-        "title": "Describe position - left and right",
-        "url": "/lessons/k-describe-position-left-and-right/",
-        "slug": "k-describe-position-left-and-right",
+        "id": "K_Describe_position_forwards_and_backwards",
+        "title": "Describe position - forwards and backwards",
+        "url": "/lessons/k-describe-position-forwards-and-backwards/",
+        "slug": "k-describe-position-forwards-and-backwards",
         "week": "W18",
-        "problem": "You Do 3",
+        "problem": "You Do 5",
         "helper": "track"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
+       "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -7350,25 +6956,25 @@
        "review_of": {
         "week": 19,
         "gap": 4,
-        "lesson": "G1_Count_vertices_on_2D_shapes"
+        "lesson": "K_Describe_position_above_and_below"
        },
        "ccss": [
-        "K.G.B.4"
+        "K.G.A.1"
        ],
-       "prompt": "Circle the shapes with 6 vertices.",
-       "form_prompt": "Circle the shapes with 6 vertices. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "prompt": "Color the top cube red. Color the bottom cube blue.",
+       "form_prompt": "Color the top cube red. Color the bottom cube blue. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "top",
        "accept": [
-        "1"
+        "top"
        ],
-       "paper_answer": "A, C and D",
-       "answer_full": "A, C and D",
+       "paper_answer": "top cube red, bottom cube blue",
+       "answer_full": "top cube red, bottom cube blue",
        "points": 1,
-       "help": "Circle the shapes with 6 vertices.",
-       "read_aloud": "Circle the shapes with 6 vertices.",
+       "help": "Color the top cube red. Color the bottom cube blue.",
+       "read_aloud": "Color the top cube red. Color the bottom cube blue.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -7379,13 +6985,13 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "G1_Count_vertices_on_2D_shapes",
-        "title": "Count vertices on 2D shapes",
-        "url": "/lessons/g1-count-vertices-on-2d-shapes/",
-        "slug": "g1-count-vertices-on-2d-shapes",
+        "id": "K_Describe_position_above_and_below",
+        "title": "Describe position - above and below",
+        "url": "/lessons/k-describe-position-above-and-below/",
+        "slug": "k-describe-position-above-and-below",
         "week": "W19",
-        "problem": "You Do 6",
-        "helper": "pics"
+        "problem": "You Do 4",
+        "helper": "tower"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -7407,7 +7013,7 @@
      "key": "quiz-k-priority/w24-key.pdf",
      "html": "quiz-k-priority/w24.html",
      "key_html": "quiz-k-priority/w24-key.html",
-     "pages": 1,
+     "pages": 2,
      "minutes": 4,
      "merged_weeks": [],
      "sampled_out": [],
@@ -7449,7 +7055,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 2
      },
      "items": [
       {
@@ -7568,28 +7174,31 @@
        "review_of": {
         "week": 20,
         "gap": 4,
-        "lesson": "K_Sort_2D_shapes"
+        "lesson": "K_Recognise_and_name_2D_shapes"
        },
        "ccss": [
         "K.G.A.2",
-        "K.G.B.4"
+        "K.G.A.3"
        ],
-       "prompt": "Sort by sides. Write the letters.",
-       "form_prompt": "Sort by sides. Write the letters. How many do you sort? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
+       "prompt": "1. Count the sides. 2. Circle the name.",
+       "form_prompt": "1. Count the sides. 2. Circle the name.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "rectangle",
+        "triangle"
+       ],
+       "answer": "3 sides",
        "accept": [
-        "3"
+        "3 sides"
        ],
-       "paper_answer": "3 sides: B, D",
-       "answer_full": "3 sides: B, D · 4 sides: A, C, E",
+       "paper_answer": "3 sides",
+       "answer_full": "3 sides · triangle",
        "points": 1,
-       "help": "Sort by sides. Write the letters.",
-       "read_aloud": "Sort by sides. Write the letters.",
+       "help": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
+       "read_aloud": "1. Count the sides. 2. Circle the name. Is it rectangle or triangle?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ sides rectangle triangle",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -7598,15 +7207,15 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "K_Sort_2D_shapes",
-        "title": "Sort 2D shapes",
-        "url": "/lessons/k-sort-2d-shapes/",
-        "slug": "k-sort-2d-shapes",
+        "id": "K_Recognise_and_name_2D_shapes",
+        "title": "Recognize and name 2D shapes",
+        "url": "/lessons/k-recognise-and-name-2d-shapes/",
+        "slug": "k-recognise-and-name-2d-shapes",
         "week": "W20",
-        "problem": "You Do 5",
-        "helper": "sortpic"
+        "problem": "You Do 7",
+        "helper": "one"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -7627,7 +7236,7 @@
      "html": "quiz-k-priority/w25.html",
      "key_html": "quiz-k-priority/w25-key.html",
      "pages": 3,
-     "minutes": 9,
+     "minutes": 8,
      "merged_weeks": [],
      "sampled_out": [],
      "left_out": [],
@@ -7646,17 +7255,18 @@
        "slug": "k-fact-families-the-eight-facts",
        "id": "K_Fact_families_the_eight_facts",
        "title": "Fact families - the eight facts"
-      },
-      {
-       "slug": "k-subtraction-find-a-part",
-       "id": "K_Subtraction_find_a_part",
-       "title": "Subtraction - find a part"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 3,
+      "warn": 4,
       "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W25",
+        "rule": "count",
+        "msg": "5 questions (aim 7)"
+       },
        {
         "level": "WARN",
         "where": "quiz-k-priority W25 2",
@@ -7665,19 +7275,19 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W25 4",
+        "where": "quiz-k-priority W25 5",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W25 6",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
+        "where": "quiz-k-priority W25 5",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 3
      },
      "items": [
       {
@@ -7835,55 +7445,6 @@
       {
        "id": "quiz-k-priority-w25-4",
        "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "prompt": "Find the other part.",
-       "form_prompt": "Find the other part. 6 − 2 = ___ Type the 2 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4; 4",
-       "accept": [
-        "4; 4",
-        "4, 4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "4. 6 − 2 = 4",
-       "points": 1,
-       "help": "Find the other part. What is 6 minus 2?",
-       "read_aloud": "Find the other part. What is 6 minus 2?",
-       "model_boxes": false,
-       "answer_line": "6 − 2 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w25.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "K_Subtraction_find_a_part",
-        "title": "Subtraction - find a part",
-        "url": "/lessons/k-subtraction-find-a-part/",
-        "slug": "k-subtraction-find-a-part",
-        "week": "W25",
-        "problem": "Exit ticket 1",
-        "helper": "pw_small"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-k-priority-w25-5",
-       "n": 5,
        "section": "review",
        "review_of": {
         "week": 24,
@@ -7915,7 +7476,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w25.html",
-        "cell": "youdo-4"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "K_Addition_add_more",
@@ -7938,51 +7499,52 @@
        }
       },
       {
-       "id": "quiz-k-priority-w25-6",
-       "n": 6,
+       "id": "quiz-k-priority-w25-5",
+       "n": 5,
        "section": "review",
        "review_of": {
         "week": 21,
         "gap": 4,
-        "lesson": "K_Compose_shapes"
+        "lesson": "K_Part_whole_model"
        },
        "ccss": [
-        "K.G.B.6"
+        "K.OA.A.3"
        ],
-       "prompt": "Count the squares.",
-       "form_prompt": "Count the squares.",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "The whole is on the side. Complete it.",
+       "form_prompt": "The whole is on the side. Complete it. (a) ___ is the whole. (b) ___ is a part. (c) ___ is a part. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "4",
+       "answer": "8; 2; 6",
        "accept": [
-        "4"
+        "8; 2; 6",
+        "8, 2, 6"
        ],
-       "paper_answer": "4",
-       "answer_full": "4",
+       "paper_answer": "8 is the whole",
+       "answer_full": "8 is the whole. 2 is a part. 6 is a part.",
        "points": 1,
-       "help": "Count the squares. What number is missing in box?",
-       "read_aloud": "Count the squares. What number is missing in box?",
+       "help": "The whole is on the side. Complete it. How many is the whole?",
+       "read_aloud": "The whole is on the side. Complete it. How many is the whole?",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
+       "answer_line": "___ is the whole. ___ is a part. ___ is a part.",
+       "scoring": "teacher",
        "picture": true,
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w25.html",
-        "cell": "youdo-5"
+        "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "K_Compose_shapes",
-        "title": "Compose shapes from smaller shapes",
-        "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
-        "slug": "k-compose-shapes-from-smaller-shapes",
+        "id": "K_Part_whole_model",
+        "title": "Part-whole model",
+        "url": "/lessons/k-part-whole-model/",
+        "slug": "k-part-whole-model",
         "week": "W21",
-        "problem": "You Do 6",
-        "helper": "tiles"
+        "problem": "You Do 3",
+        "helper": "pwm"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8008,6 +7570,11 @@
      "left_out": [],
      "lessons": [
       {
+       "slug": "k-subtraction-find-a-part",
+       "id": "K_Subtraction_find_a_part",
+       "title": "Subtraction - find a part"
+      },
+      {
        "slug": "k-subtraction-take-away-cross-out-how-many-left",
        "id": "K_Subtraction_take_away_cross_out",
        "title": "Subtraction - take away cross out (How many left )"
@@ -8016,22 +7583,23 @@
        "slug": "k-subtraction-take-away-how-many-left",
        "id": "K_Subtraction_take_away_How_many_left",
        "title": "Subtraction - take away (How many left )"
-      },
-      {
-       "slug": "k-subtraction-on-a-number-line",
-       "id": "K_Subtraction_on_a_number_line",
-       "title": "Subtraction on a number line"
       }
      ],
      "gate": {
       "fail": 0,
-      "warn": 2,
+      "warn": 3,
       "findings": [
        {
         "level": "WARN",
         "where": "quiz-k-priority W26",
         "rule": "count",
         "msg": "5 questions (aim 7)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-k-priority W26 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
@@ -8047,6 +7615,55 @@
       {
        "id": "quiz-k-priority-w26-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Find the other part.",
+       "form_prompt": "Find the other part. 6 − 2 = ___ Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 4",
+       "accept": [
+        "4; 4",
+        "4, 4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4. 6 − 2 = 4",
+       "points": 1,
+       "help": "Find the other part. What is 6 minus 2?",
+       "read_aloud": "Find the other part. What is 6 minus 2?",
+       "model_boxes": false,
+       "answer_line": "6 − 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w26.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Subtraction_find_a_part",
+        "title": "Subtraction - find a part",
+        "url": "/lessons/k-subtraction-find-a-part/",
+        "slug": "k-subtraction-find-a-part",
+        "week": "W26",
+        "problem": "Exit ticket 1",
+        "helper": "pw_small"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-k-priority-w26-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -8073,7 +7690,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w26.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "K_Subtraction_take_away_cross_out",
@@ -8097,8 +7714,8 @@
        }
       },
       {
-       "id": "quiz-k-priority-w26-2",
-       "n": 2,
+       "id": "quiz-k-priority-w26-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -8125,7 +7742,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w26.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "K_Subtraction_take_away_How_many_left",
@@ -8140,58 +7757,6 @@
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
         "4": "2"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-k-priority-w26-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "prompt": "Use the number line. Complete the subtraction.",
-       "form_prompt": "Use the number line. Complete the subtraction. 8 − 3 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
-       ],
-       "paper_answer": "8 − 3 = 5",
-       "answer_full": "8 − 3 = 5",
-       "points": 1,
-       "help": "Use the number line. Complete the subtraction. What is 8 minus 3?",
-       "read_aloud": "Use the number line. Complete the subtraction. What is 8 minus 3?",
-       "model_boxes": false,
-       "answer_line": "8 − 3 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w26.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "K_Subtraction_on_a_number_line",
-        "title": "Subtraction on a number line",
-        "url": "/lessons/k-subtraction-on-a-number-line/",
-        "slug": "k-subtraction-on-a-number-line",
-        "week": "W26",
-        "problem": "You Do 2",
-        "helper": "nl10"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "2": "3",
-        "9": "8",
-        "7": "5"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8324,9 +7889,9 @@
      "left_out": [],
      "lessons": [
       {
-       "slug": "k-add-or-subtract-1-or-2",
-       "id": "K_Add_or_subtract_1_or_2",
-       "title": "Add or subtract 1 or 2"
+       "slug": "k-subtraction-on-a-number-line",
+       "id": "K_Subtraction_on_a_number_line",
+       "title": "Subtraction on a number line"
       },
       {
        "slug": "k-add-and-subtract-within-5-written-vertically-column-form",
@@ -8358,7 +7923,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 1
+      "layout_warn": 2
      },
      "items": [
       {
@@ -8367,24 +7932,24 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "K.OA.A.5"
+        "K.OA.A.1"
        ],
-       "prompt": "Circle 6. Draw 2 jumps back.",
-       "form_prompt": "Circle 6. Draw 2 jumps back. 6 − 2 = ___",
+       "prompt": "Use the number line. Complete the subtraction.",
+       "form_prompt": "Use the number line. Complete the subtraction. 8 − 3 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "4",
+       "answer": "5",
        "accept": [
-        "4"
+        "5"
        ],
-       "paper_answer": "6 − 2 = 4",
-       "answer_full": "6 − 2 = 4",
+       "paper_answer": "8 − 3 = 5",
+       "answer_full": "8 − 3 = 5",
        "points": 1,
-       "help": "Circle 6. Draw 2 jumps back. What is 6 minus 2?",
-       "read_aloud": "Circle 6. Draw 2 jumps back. What is 6 minus 2?",
+       "help": "Use the number line. Complete the subtraction. What is 8 minus 3?",
+       "read_aloud": "Use the number line. Complete the subtraction. What is 8 minus 3?",
        "model_boxes": false,
-       "answer_line": "6 − 2 = ___",
+       "answer_line": "8 − 3 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8393,19 +7958,20 @@
         "cell": "youdo-0"
        },
        "source_lesson": {
-        "id": "K_Add_or_subtract_1_or_2",
-        "title": "Add or subtract 1 or 2",
-        "url": "/lessons/k-add-or-subtract-1-or-2/",
-        "slug": "k-add-or-subtract-1-or-2",
+        "id": "K_Subtraction_on_a_number_line",
+        "title": "Subtraction on a number line",
+        "url": "/lessons/k-subtraction-on-a-number-line/",
+        "slug": "k-subtraction-on-a-number-line",
         "week": "W27",
-        "problem": "You Do 4",
-        "helper": "nlj"
+        "problem": "You Do 2",
+        "helper": "nl10"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
-        "8": "6",
-        "6": "4"
+        "2": "3",
+        "9": "8",
+        "7": "5"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8467,29 +8033,28 @@
        "review_of": {
         "week": 26,
         "gap": 1,
-        "lesson": "K_Subtraction_take_away_How_many_left"
+        "lesson": "K_Subtraction_take_away_cross_out"
        },
        "ccss": [
-        "K.OA.A.2"
+        "K.OA.A.1"
        ],
-       "prompt": "10 cars in the parking lot. 2 cars leave. Write how many are left.",
-       "form_prompt": "10 cars in the parking lot. 2 cars leave. Write how many are left. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "prompt": "8 apples. 2 are eaten. Cross out 2 apples. Count how many are left.",
+       "form_prompt": "8 apples. 2 are eaten. Cross out 2 apples. Count how many are left. Now there are ___ .",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "10; 2; 8",
+       "answer": "6",
        "accept": [
-        "10; 2; 8",
-        "10, 2, 8"
+        "6"
        ],
-       "paper_answer": "10 − 2 = 8",
-       "answer_full": "10 − 2 = 8. 8 cars are left.",
+       "paper_answer": "Cross out 2",
+       "answer_full": "Cross out 2. First 8, then 2 taken away, now 6.",
        "points": 1,
-       "help": "10 cars in the parking lot. 2 cars leave. Write how many are left. What numbers are missing in the number sentence?",
-       "read_aloud": "10 cars in the parking lot. 2 cars leave. Write how many are left. What numbers are missing in the number sentence?",
+       "help": "8 apples. 2 are eaten. Cross out 2 apples. Count how many are left. What are now there?",
+       "read_aloud": "8 apples. 2 are eaten. Cross out 2 apples. Count how many are left. What are now there?",
        "model_boxes": false,
-       "answer_line": null,
-       "scoring": "teacher",
+       "answer_line": "Now there are ___ .",
+       "scoring": "auto",
        "picture": true,
        "image": null,
        "picture_ref": {
@@ -8497,19 +8062,20 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "K_Subtraction_take_away_How_many_left",
-        "title": "Subtraction - take away (How many left )",
-        "url": "/lessons/k-subtraction-take-away-how-many-left/",
-        "slug": "k-subtraction-take-away-how-many-left",
+        "id": "K_Subtraction_take_away_cross_out",
+        "title": "Subtraction - take away cross out (How many left )",
+        "url": "/lessons/k-subtraction-take-away-cross-out-how-many-left/",
+        "slug": "k-subtraction-take-away-cross-out-how-many-left",
         "week": "W26",
         "problem": "You Do 4",
-        "helper": "rowx"
+        "helper": "plain_row"
        },
        "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
         "4": "2",
-        "6": "8"
+        "9": "8",
+        "5": "6"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -8590,14 +8156,14 @@
      "left_out": [],
      "lessons": [
       {
+       "slug": "k-add-or-subtract-1-or-2",
+       "id": "K_Add_or_subtract_1_or_2",
+       "title": "Add or subtract 1 or 2"
+      },
+      {
        "slug": "k-add-by-counting-on-within-20",
        "id": "K_Add_by_counting_on_within_20",
        "title": "Add by counting on within 10"
-      },
-      {
-       "slug": "k-doubles",
-       "id": "K_Doubles",
-       "title": "Doubles"
       }
      ],
      "gate": {
@@ -8618,13 +8184,13 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W28 1",
+        "where": "quiz-k-priority W28 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W28 2",
+        "where": "quiz-k-priority W28 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
@@ -8636,12 +8202,63 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 3
+      "layout_warn": 1
      },
      "items": [
       {
        "id": "quiz-k-priority-w28-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.5"
+       ],
+       "prompt": "Circle 6. Draw 2 jumps back.",
+       "form_prompt": "Circle 6. Draw 2 jumps back. 6 − 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "6 − 2 = 4",
+       "answer_full": "6 − 2 = 4",
+       "points": 1,
+       "help": "Circle 6. Draw 2 jumps back. What is 6 minus 2?",
+       "read_aloud": "Circle 6. Draw 2 jumps back. What is 6 minus 2?",
+       "model_boxes": false,
+       "answer_line": "6 − 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w28.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Add_or_subtract_1_or_2",
+        "title": "Add or subtract 1 or 2",
+        "url": "/lessons/k-add-or-subtract-1-or-2/",
+        "slug": "k-add-or-subtract-1-or-2",
+        "week": "W28",
+        "problem": "You Do 4",
+        "helper": "nlj"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "8": "6",
+        "6": "4"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-k-priority-w28-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -8669,7 +8286,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w28.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "K_Add_by_counting_on_within_20",
@@ -8689,81 +8306,34 @@
        }
       },
       {
-       "id": "quiz-k-priority-w28-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "prompt": "Circle the double.",
-       "form_prompt": "Circle the double. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "middle",
-       "accept": [
-        "middle"
-       ],
-       "paper_answer": "the middle domino",
-       "answer_full": "the middle domino (4 and 4)",
-       "points": 1,
-       "help": "Circle the double.",
-       "read_aloud": "Circle the double.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w28.html",
-        "cell": "youdo-1"
-       },
-       "source_lesson": {
-        "id": "K_Doubles",
-        "title": "Doubles",
-        "url": "/lessons/k-doubles/",
-        "slug": "k-doubles",
-        "week": "W28",
-        "problem": "You Do 2",
-        "helper": "side_by_side"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-k-priority-w28-3",
        "n": 3,
        "section": "review",
        "review_of": {
         "week": 26,
         "gap": 2,
-        "lesson": "K_Subtraction_take_away_cross_out"
+        "lesson": "K_Subtraction_find_a_part"
        },
        "ccss": [
         "K.OA.A.1"
        ],
-       "prompt": "8 apples. 2 are eaten. Cross out 2 apples. Count how many are left.",
-       "form_prompt": "8 apples. 2 are eaten. Cross out 2 apples. Count how many are left. Now there are ___ .",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "The whole is 5. One part is 3. Write the subtraction.",
+       "form_prompt": "The whole is 5. One part is 3. Write the subtraction. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "5; 3; 2",
        "accept": [
-        "6"
+        "5; 3; 2",
+        "5, 3, 2"
        ],
-       "paper_answer": "Cross out 2",
-       "answer_full": "Cross out 2. First 8, then 2 taken away, now 6.",
+       "paper_answer": "5 − 3 = 2",
+       "answer_full": "5 − 3 = 2",
        "points": 1,
-       "help": "8 apples. 2 are eaten. Cross out 2 apples. Count how many are left. What are now there?",
-       "read_aloud": "8 apples. 2 are eaten. Cross out 2 apples. Count how many are left. What are now there?",
+       "help": "The whole is 5. One part is 3. Write the subtraction. What numbers are missing in the number sentence?",
+       "read_aloud": "The whole is 5. One part is 3. Write the subtraction. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "Now there are ___ .",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -8772,21 +8342,17 @@
         "cell": "youdo-2"
        },
        "source_lesson": {
-        "id": "K_Subtraction_take_away_cross_out",
-        "title": "Subtraction - take away cross out (How many left )",
-        "url": "/lessons/k-subtraction-take-away-cross-out-how-many-left/",
-        "slug": "k-subtraction-take-away-cross-out-how-many-left",
+        "id": "K_Subtraction_find_a_part",
+        "title": "Subtraction - find a part",
+        "url": "/lessons/k-subtraction-find-a-part/",
+        "slug": "k-subtraction-find-a-part",
         "week": "W26",
-        "problem": "You Do 4",
-        "helper": "plain_row"
+        "problem": "Exit ticket 2",
+        "helper": "pw_small"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "4": "2",
-        "9": "8",
-        "5": "6"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -8852,25 +8418,19 @@
      "week": 29,
      "unit_week": 8,
      "block": "Operations & Algebraic Thinking",
-     "subtitle": "Measurement",
+     "subtitle": "Addition and subtraction · Measurement",
      "paper": "quiz-k-priority/w29.pdf",
      "key": "quiz-k-priority/w29-key.pdf",
      "html": "quiz-k-priority/w29.html",
      "key_html": "quiz-k-priority/w29-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 8,
      "merged_weeks": [
-      30,
       37,
       38
      ],
      "sampled_out": [],
      "left_out": [
-      {
-       "slug": "k-ordinal-numbers",
-       "title": "Ordinal numbers",
-       "why": "It has no CCSS code (CCSS has no standard for it at this grade), so it has no quiz question."
-      },
       {
        "slug": "k-days-of-the-week",
        "title": "Days of the week",
@@ -8889,6 +8449,11 @@
      ],
      "lessons": [
       {
+       "slug": "k-doubles",
+       "id": "K_Doubles",
+       "title": "Doubles"
+      },
+      {
        "slug": "k-subtraction-counting-back",
        "id": "K_Subtraction_counting_back",
        "title": "Subtraction - counting back"
@@ -8897,16 +8462,6 @@
        "slug": "k-subtraction-finding-the-difference",
        "id": "K_Subtraction_finding_the_difference",
        "title": "Subtraction - finding the difference"
-      },
-      {
-       "slug": "k-make-doubles",
-       "id": "K_Make_doubles",
-       "title": "Make doubles"
-      },
-      {
-       "slug": "k-ordinal-numbers",
-       "id": "K_Ordinal_numbers",
-       "title": "Ordinal numbers"
       },
       {
        "slug": "k-days-of-the-week",
@@ -8926,7 +8481,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 8,
+      "warn": 5,
       "findings": [
        {
         "level": "WARN",
@@ -8942,48 +8497,78 @@
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W29 1",
-        "rule": "repeat",
-        "msg": "the same as another assessment question (the lesson has no other)"
-       },
-       {
-        "level": "WARN",
         "where": "quiz-k-priority W29 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W29 3",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W29 3",
+        "where": "quiz-k-priority W29 2",
         "rule": "repeat",
         "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
-        "where": "quiz-k-priority W29 4",
-        "rule": "numbers",
-        "msg": "no number to change: as the lesson has it"
-       },
-       {
-        "level": "WARN",
-        "where": "quiz-k-priority W29 5",
+        "where": "quiz-k-priority W29 3",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 3
      },
      "items": [
       {
        "id": "quiz-k-priority-w29-1",
        "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Circle the double.",
+       "form_prompt": "Circle the double. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "middle",
+       "accept": [
+        "middle"
+       ],
+       "paper_answer": "the middle domino",
+       "answer_full": "the middle domino (4 and 4)",
+       "points": 1,
+       "help": "Circle the double.",
+       "read_aloud": "Circle the double.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-k-priority/w29.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "K_Doubles",
+        "title": "Doubles",
+        "url": "/lessons/k-doubles/",
+        "slug": "k-doubles",
+        "week": "W29",
+        "problem": "You Do 2",
+        "helper": "side_by_side"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-k-priority-w29-2",
+       "n": 2,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -9011,7 +8596,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w29.html",
-        "cell": "youdo-0"
+        "cell": "youdo-1"
        },
        "source_lesson": {
         "id": "K_Subtraction_counting_back",
@@ -9031,8 +8616,8 @@
        }
       },
       {
-       "id": "quiz-k-priority-w29-2",
-       "n": 2,
+       "id": "quiz-k-priority-w29-3",
+       "n": 3,
        "section": "week",
        "review_of": null,
        "ccss": [
@@ -9060,7 +8645,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-k-priority/w29.html",
-        "cell": "youdo-1"
+        "cell": "youdo-2"
        },
        "source_lesson": {
         "id": "K_Subtraction_finding_the_difference",
@@ -9080,82 +8665,33 @@
        }
       },
       {
-       "id": "quiz-k-priority-w29-3",
-       "n": 3,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "K.OA.A.1"
-       ],
-       "prompt": "Draw the same again in the box. Complete.",
-       "form_prompt": "Draw the same again in the box. Complete. Double 2 is ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "Double 2 is 4",
-       "answer_full": "Double 2 is 4.",
-       "points": 1,
-       "help": "Draw the same again in the box. Complete. What is double 2?",
-       "read_aloud": "Draw the same again in the box. Complete. What is double 2?",
-       "model_boxes": false,
-       "answer_line": "Double 2 is ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-k-priority/w29.html",
-        "cell": "youdo-2"
-       },
-       "source_lesson": {
-        "id": "K_Make_doubles",
-        "title": "Make doubles",
-        "url": "/lessons/k-make-doubles/",
-        "slug": "k-make-doubles",
-        "week": "W29",
-        "problem": "Exit ticket 1",
-        "helper": "arrow_pair"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "same question as another assessment",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
        "id": "quiz-k-priority-w29-4",
        "n": 4,
        "section": "review",
        "review_of": {
         "week": 28,
         "gap": 1,
-        "lesson": "K_Add_by_counting_on_within_20"
+        "lesson": "K_Add_or_subtract_1_or_2"
        },
        "ccss": [
-        "K.OA.A.2",
-        "K.OA.A.1"
+        "K.OA.A.5"
        ],
-       "prompt": "Sam has 5 shells. Then Sam gets 2 more. How many now?",
-       "form_prompt": "Sam has 5 shells. Then Sam gets 2 more. How many now? 5 + 2 = ___",
+       "prompt": "Circle 7. Draw 2 jumps back.",
+       "form_prompt": "Circle 7. Draw 2 jumps back. 7 − 2 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "7",
+       "answer": "5",
        "accept": [
-        "7"
+        "5"
        ],
-       "paper_answer": "7",
-       "answer_full": "7",
+       "paper_answer": "7 − 2 = 5",
+       "answer_full": "7 − 2 = 5",
        "points": 1,
-       "help": "Sam has 5 shells. Then Sam gets 2 more. How many now? What is 5 plus 2?",
-       "read_aloud": "Sam has 5 shells. Then Sam gets 2 more. How many now? What is 5 plus 2?",
+       "help": "Circle 7. Draw 2 jumps back. What is 7 minus 2?",
+       "read_aloud": "Circle 7. Draw 2 jumps back. What is 7 minus 2?",
        "model_boxes": false,
-       "answer_line": "5 + 2 = ___",
+       "answer_line": "7 − 2 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -9164,17 +8700,20 @@
         "cell": "youdo-3"
        },
        "source_lesson": {
-        "id": "K_Add_by_counting_on_within_20",
-        "title": "Add by counting on within 10",
-        "url": "/lessons/k-add-by-counting-on-within-20/",
-        "slug": "k-add-by-counting-on-within-20",
+        "id": "K_Add_or_subtract_1_or_2",
+        "title": "Add or subtract 1 or 2",
+        "url": "/lessons/k-add-or-subtract-1-or-2/",
+        "slug": "k-add-or-subtract-1-or-2",
         "week": "W28",
-        "problem": "You Do 3",
-        "helper": "kbar"
+        "problem": "You Do 4",
+        "helper": "nlj"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "8": "7",
+        "6": "5"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -9187,27 +8726,27 @@
        "review_of": {
         "week": 25,
         "gap": 4,
-        "lesson": "K_Find_a_part"
+        "lesson": "K_Addition_problems"
        },
        "ccss": [
-        "K.OA.A.3"
+        "K.OA.A.2"
        ],
-       "prompt": "Complete the number sentence.",
-       "form_prompt": "Complete the number sentence. 3 + ___ = 7 Type the 2 answers in order, with a ; between them.",
+       "prompt": "How many candies in total?",
+       "form_prompt": "How many candies in total? (a) ___ + (b) ___ = (c) ___ sweets Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4. 3 + 4 = 7, the bond to 7 for 3 is 4",
+       "answer": "10 candies",
        "accept": [
-        "4. 3 + 4 = 7, the bond to 7 for 3 is 4"
+        "10 candies"
        ],
-       "paper_answer": "4",
-       "answer_full": "4. 3 + 4 = 7, the bond to 7 for 3 is 4",
+       "paper_answer": "10 candies",
+       "answer_full": "8 + 2 = 10. 10 candies",
        "points": 1,
-       "help": "Complete the number sentence. What number is missing in 3 plus box equals 7?",
-       "read_aloud": "Complete the number sentence. What number is missing in 3 plus box equals 7?",
+       "help": "How many candies in total?",
+       "read_aloud": "How many candies in total?",
        "model_boxes": false,
-       "answer_line": "3 + ___ = 7",
+       "answer_line": "___ + ___ = ___ sweets",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -9216,17 +8755,20 @@
         "cell": "youdo-4"
        },
        "source_lesson": {
-        "id": "K_Find_a_part",
-        "title": "Find a part",
-        "url": "/lessons/k-find-a-part/",
-        "slug": "k-find-a-part",
+        "id": "K_Addition_problems",
+        "title": "Addition problems",
+        "url": "/lessons/k-addition-problems/",
+        "slug": "k-addition-problems",
         "week": "W25",
-        "problem": "Exit ticket 2",
-        "helper": "pw"
+        "problem": "You Do 1",
+        "helper": "story"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "numbers changed",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
+       "numbers_changed": {
+        "4": "2",
+        "6": "8"
+       },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
