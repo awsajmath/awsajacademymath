@@ -177,7 +177,7 @@
      "codes": [
       "1.G.A.3"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -191,7 +191,7 @@
      "codes": [
       "1.G.A.3"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P",
@@ -219,7 +219,7 @@
      "codes": [
       "1.G.A.3"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -305,7 +305,7 @@
       "K.MD.A.1",
       "1.MD.A.2"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "P"
      ]
@@ -325,7 +325,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 38,
+    "warn": 31,
     "findings": [
      {
       "level": "WARN",
@@ -355,13 +355,13 @@
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Find_a_half as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Introduction_to_parts_and_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Find_a_half as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Equal_and_unequal_parts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -377,27 +377,9 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G1.G Domain pre 9",
-      "rule": "alignment",
-      "msg": "K_Measure_length_using_objects is a K lesson, not G1 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.G Domain pre 9",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Measure_length_using_objects as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.G Domain pre 10",
-      "rule": "alignment",
-      "msg": "K_Measure_length_using_objects is a K lesson, not G1 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.G Domain pre 10",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Measure_length_using_objects as the lesson has it"
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "coverage",
+      "msg": "1.MD.A.2: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
@@ -427,13 +409,13 @@
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Find_a_half as the lesson has it"
+      "msg": "no number to change: You Do 4 of G1_Introduction_to_parts_and_whole as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G1_Find_a_half as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Equal_and_unequal_parts as the lesson has it"
      },
      {
       "level": "WARN",
@@ -446,30 +428,6 @@
       "where": "DOMAIN.G1.G Domain post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G1_Recognise_three_quarters as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.G Domain post 9",
-      "rule": "alignment",
-      "msg": "K_Measure_length_using_objects is a K lesson, not G1 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.G Domain post 9",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Measure_length_using_objects as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.G Domain post 10",
-      "rule": "alignment",
-      "msg": "K_Measure_length_using_objects is a K lesson, not G1 (placed in this grade by the locked pacing, with an on-grade code)"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.G Domain post 10",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Measure_length_using_objects as the lesson has it"
      },
      {
       "level": "WARN",
@@ -517,19 +475,13 @@
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain",
       "rule": "sampled",
-      "msg": "\"Introduction to parts and whole\" (G1_Introduction_to_parts_and_whole, W10) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.G Domain",
-      "rule": "sampled",
-      "msg": "\"Equal and unequal parts\" (G1_Equal_and_unequal_parts, W11) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.G Domain",
-      "rule": "sampled",
       "msg": "\"Recognize a half\" (G1_Recognise_a_half, W11) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "sampled",
+      "msg": "\"Find a half\" (G1_Find_a_half, W11) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -553,6 +505,12 @@
       "level": "WARN",
       "where": "DOMAIN.G1.G Domain",
       "rule": "sampled",
+      "msg": "\"Measure length using objects\" (K_Measure_length_using_objects, W14) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.G Domain",
+      "rule": "sampled",
       "msg": "\"Shape patterns with turns\" (G1_Shape_patterns_with_turns, W14) has no item: the exam samples the lessons"
      }
     ]
@@ -562,8 +520,8 @@
      "name": "Pre-assessment",
      "paper": "domain-g1-g/domain-pre.pdf",
      "key": "domain-g1-g/domain-pre-key.pdf",
-     "pages": 4,
-     "minutes": 17,
+     "pages": 3,
+     "minutes": 14,
      "items": [
       {
        "id": "DOMAIN_G1_G-domain-pre-1",
@@ -775,39 +733,44 @@
        "id": "DOMAIN_G1_G-domain-pre-5",
        "n": 5,
        "ccss": [
-        "1.OA.C.6"
+        "1.G.A.3"
        ],
        "review": false,
-       "ccss_label": "1.OA.C.6",
-       "prompt": "Find half of 16. Draw or share if it helps.",
-       "form_prompt": "Find half of 16. Draw or share if it helps. 1/2 of 16 = ___",
+       "ccss_label": "1.G.A.3",
+       "prompt": "The car is the whole. Circle the parts of the car.",
+       "form_prompt": "The car is the whole. Circle the parts of the car.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
+       "kind": "choice",
+       "choices": [
+        "house",
+        "door",
+        "wheel",
+        "window"
        ],
-       "paper_answer": "8",
-       "answer_full": "8",
+       "answer": "wheel, door, window",
+       "accept": [
+        "wheel, door, window"
+       ],
+       "paper_answer": "wheel, door, window",
+       "answer_full": "wheel, door, window",
        "points": 1,
-       "help": "Say: \"Find half of 16. Draw or share if it helps.\" Point to the picture. Read the answer line: \"1/2 of 16 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find half of 16. Draw or share if it helps.\" Point to the picture. Read the answer line: \"1/2 of 16 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"The car is the whole. Circle the parts of the car.\" Point to the picture. Read the choices: \"house\", \"door\", \"wheel\", \"window\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The car is the whole. Circle the parts of the car.\" Point to the picture. Read the choices: \"house\", \"door\", \"wheel\", \"window\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1/2 of 16 = ___",
+       "answer_line": "house door wheel window",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-5.png",
        "source_lesson": {
-        "id": "G1_Find_a_half",
-        "title": "Find a half",
-        "url": "/lessons/g1-find-a-half/",
-        "week": "W11",
-        "problem": "Exit ticket 1",
-        "helper": "plates",
-        "slug": "g1-find-a-half"
+        "id": "G1_Introduction_to_parts_and_whole",
+        "title": "Introduction to parts and whole",
+        "url": "/lessons/g1-introduction-to-parts-and-whole/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "car_pic",
+        "slug": "g1-introduction-to-parts-and-whole"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -825,37 +788,37 @@
        "id": "DOMAIN_G1_G-domain-pre-6",
        "n": 6,
        "ccss": [
-        "1.OA.C.6"
+        "1.G.A.3"
        ],
        "review": false,
-       "ccss_label": "1.OA.C.6",
-       "prompt": "Half of a number is 6. Find the number.",
-       "form_prompt": "Half of a number is 6. Find the number.",
-       "form": "as on paper",
-       "kind": "number",
+       "ccss_label": "1.G.A.3",
+       "prompt": "Draw 1 line. Split the square into 2 equal parts.",
+       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "12",
+       "answer": "middle",
        "accept": [
-        "12"
+        "middle"
        ],
-       "paper_answer": "12",
-       "answer_full": "12",
+       "paper_answer": "A line down the middle, across the middle or corner to corner",
+       "answer_full": "A line down the middle, across the middle or corner to corner.",
        "points": 1,
-       "help": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Half of a number is 6. Find the number.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Draw 1 line. Split the square into 2 equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw 1 line. Split the square into 2 equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-6.png",
        "source_lesson": {
-        "id": "G1_Find_a_half",
-        "title": "Find a half",
-        "url": "/lessons/g1-find-a-half/",
+        "id": "G1_Equal_and_unequal_parts",
+        "title": "Equal and unequal parts",
+        "url": "/lessons/g1-equal-and-unequal-parts/",
         "week": "W11",
-        "problem": "Exit ticket 2",
-        "helper": "numbar",
-        "slug": "g1-find-a-half"
+        "problem": "Exit ticket 1",
+        "helper": "blank",
+        "slug": "g1-equal-and-unequal-parts"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -976,103 +939,6 @@
          "weeks": "W09-W14"
         }
        ]
-      },
-      {
-       "id": "DOMAIN_G1_G-domain-pre-9",
-       "n": 9,
-       "ccss": [
-        "1.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.A.2",
-       "prompt": "Count the cubes. How long is the pencil?",
-       "form_prompt": "Count the cubes. How long is the pencil? It is ___ cubes long.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
-       ],
-       "paper_answer": "5",
-       "answer_full": "5",
-       "points": 1,
-       "help": "Say: \"Count the cubes. How long is the pencil?\" Point to the picture. Read the answer line: \"It is blank cubes long.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the cubes. How long is the pencil?\" Point to the picture. Read the answer line: \"It is blank cubes long.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It is ___ cubes long.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-9.png",
-       "source_lesson": {
-        "id": "K_Measure_length_using_objects",
-        "title": "Measure length using objects",
-        "url": "/lessons/k-measure-length-using-objects/",
-        "week": "W14",
-        "problem": "Exit ticket 1",
-        "helper": "meas",
-        "slug": "k-measure-length-using-objects"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "P"
-       ],
-       "blocks": [
-        {
-         "id": "3",
-         "weeks": "W09-W14"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_G-domain-pre-10",
-       "n": 10,
-       "ccss": [
-        "1.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.A.2",
-       "prompt": "Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.",
-       "form_prompt": "Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "No",
-       "accept": [
-        "No",
-        "no"
-       ],
-       "paper_answer": "No",
-       "answer_full": "No. The pen does not start level. It is 4 cubes long.",
-       "points": 1,
-       "help": "Say: \"Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Jo says: “The pen is 6 cubes long.” Is Jo right? Circle Yes or No.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Yes No",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-pre-10.png",
-       "source_lesson": {
-        "id": "K_Measure_length_using_objects",
-        "title": "Measure length using objects",
-        "url": "/lessons/k-measure-length-using-objects/",
-        "week": "W14",
-        "problem": "Exit ticket 2",
-        "helper": "meas",
-        "slug": "k-measure-length-using-objects"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "P"
-       ],
-       "blocks": [
-        {
-         "id": "3",
-         "weeks": "W09-W14"
-        }
-       ]
       }
      ],
      "week": "W09"
@@ -1081,8 +947,8 @@
      "name": "Post-assessment",
      "paper": "domain-g1-g/domain-post.pdf",
      "key": "domain-g1-g/domain-post-key.pdf",
-     "pages": 4,
-     "minutes": 17,
+     "pages": 3,
+     "minutes": 14,
      "items": [
       {
        "id": "DOMAIN_G1_G-domain-post-1",
@@ -1296,37 +1162,41 @@
        "id": "DOMAIN_G1_G-domain-post-5",
        "n": 5,
        "ccss": [
-        "1.OA.C.6"
+        "1.G.A.3"
        ],
        "review": false,
-       "ccss_label": "1.OA.C.6",
-       "prompt": "Find half of 6.",
-       "form_prompt": "Find half of 6. 1/2 of 6 = ___",
+       "ccss_label": "1.G.A.3",
+       "prompt": "Circle True or False.",
+       "form_prompt": "Circle True or False.",
        "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "3",
-       "accept": [
-        "3"
+       "kind": "choice",
+       "choices": [
+        "True",
+        "False"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True",
        "points": 1,
-       "help": "Say: \"Find half of 6.\" Point to the picture. Read the answer line: \"1/2 of 6 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find half of 6.\" Point to the picture. Read the answer line: \"1/2 of 6 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False.\" Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False.\" Read the choices: \"True\", \"False\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "1/2 of 6 = ___",
+       "answer_line": "The whole is all of it. True False",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-5.png",
        "source_lesson": {
-        "id": "G1_Find_a_half",
-        "title": "Find a half",
-        "url": "/lessons/g1-find-a-half/",
-        "week": "W11",
-        "problem": "You Do 1",
-        "helper": "stack",
-        "slug": "g1-find-a-half"
+        "id": "G1_Introduction_to_parts_and_whole",
+        "title": "Introduction to parts and whole",
+        "url": "/lessons/g1-introduction-to-parts-and-whole/",
+        "week": "W10",
+        "problem": "You Do 4",
+        "helper": "",
+        "slug": "g1-introduction-to-parts-and-whole"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1350,38 +1220,33 @@
        ],
        "review": false,
        "ccss_label": "1.G.A.3",
-       "prompt": "How much is shaded? Circle.",
-       "form_prompt": "How much is shaded? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "A. one whole",
-        "B. one half",
-        "C. one quarter"
-       ],
-       "answer": "B. one half",
+       "prompt": "Circle equal or unequal.",
+       "form_prompt": "Circle equal or unequal. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "B. one half",
-        "b. one half"
+        "1"
        ],
-       "paper_answer": "B. one half",
-       "answer_full": "B. one half",
+       "paper_answer": "Unequal",
+       "answer_full": "Unequal. The parts are different sizes.",
        "points": 1,
-       "help": "Say: \"How much is shaded? Circle.\" Point to the picture. Read the choices: \"A. one whole\", \"B. one half\", \"C. one quarter\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How much is shaded? Circle.\" Point to the picture. Read the choices: \"A. one whole\", \"B. one half\", \"C. one quarter\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle equal or unequal.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle equal or unequal.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "A. one whole B. one half C. one quarter",
+       "answer_line": "equal unequal",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-6.png",
        "source_lesson": {
-        "id": "G1_Find_a_half",
-        "title": "Find a half",
-        "url": "/lessons/g1-find-a-half/",
+        "id": "G1_Equal_and_unequal_parts",
+        "title": "Equal and unequal parts",
+        "url": "/lessons/g1-equal-and-unequal-parts/",
         "week": "W11",
-        "problem": "You Do 3",
-        "helper": "bar_parts",
-        "slug": "g1-find-a-half"
+        "problem": "Exit ticket 2",
+        "helper": "rect_parts",
+        "slug": "g1-equal-and-unequal-parts"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1497,102 +1362,6 @@
          "weeks": "W09-W14"
         }
        ]
-      },
-      {
-       "id": "DOMAIN_G1_G-domain-post-9",
-       "n": 9,
-       "ccss": [
-        "1.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.A.2",
-       "prompt": "Count the cubes. How long is the crayon?",
-       "form_prompt": "Count the cubes. How long is the crayon? It is ___ cubes long.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "4",
-       "points": 1,
-       "help": "Say: \"Count the cubes. How long is the crayon?\" Point to the picture. Read the answer line: \"It is blank cubes long.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the cubes. How long is the crayon?\" Point to the picture. Read the answer line: \"It is blank cubes long.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It is ___ cubes long.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-9.png",
-       "source_lesson": {
-        "id": "K_Measure_length_using_objects",
-        "title": "Measure length using objects",
-        "url": "/lessons/k-measure-length-using-objects/",
-        "week": "W14",
-        "problem": "You Do 1",
-        "helper": "meas",
-        "slug": "k-measure-length-using-objects"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "P"
-       ],
-       "blocks": [
-        {
-         "id": "3",
-         "weeks": "W09-W14"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_G-domain-post-10",
-       "n": 10,
-       "ccss": [
-        "1.MD.A.2"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.A.2",
-       "prompt": "Count the cubes. How long is the straw?",
-       "form_prompt": "Count the cubes. How long is the straw? It is ___ cubes long.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7"
-       ],
-       "paper_answer": "7",
-       "answer_full": "7",
-       "points": 1,
-       "help": "Say: \"Count the cubes. How long is the straw?\" Point to the picture. Read the answer line: \"It is blank cubes long.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the cubes. How long is the straw?\" Point to the picture. Read the answer line: \"It is blank cubes long.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It is ___ cubes long.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-g/img/DOMAIN_G1_G-domain-post-10.png",
-       "source_lesson": {
-        "id": "K_Measure_length_using_objects",
-        "title": "Measure length using objects",
-        "url": "/lessons/k-measure-length-using-objects/",
-        "week": "W14",
-        "problem": "You Do 2",
-        "helper": "meas",
-        "slug": "k-measure-length-using-objects"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "P"
-       ],
-       "blocks": [
-        {
-         "id": "3",
-         "weeks": "W09-W14"
-        }
-       ]
       }
      ],
      "week": "W14"
@@ -1614,15 +1383,12 @@
  "standards_taught": [
   "1.G.A.1",
   "1.G.A.2",
-  "1.G.A.3",
-  "1.MD.A.2"
+  "1.G.A.3"
  ],
  "standards_covered": [
   "1.G.A.1",
   "1.G.A.2",
-  "1.G.A.3",
-  "1.MD.A.2",
-  "1.OA.C.6"
+  "1.G.A.3"
  ],
  "standards_uncovered": {},
  "left_out": {},

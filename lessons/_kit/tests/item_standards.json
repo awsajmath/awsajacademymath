@@ -2664,6 +2664,15 @@
 "note": "Equivalent mixed numbers; mixed-number notation is G4",
 "verdict": "off_grade"
 },
+"g3equivalentfractionsonanumberline|You Do 7": {
+"ccss": [
+"4.NF.A.1"
+],
+"grade": "G4",
+"key": "G3_Equivalent_fractions_on_a_number_line|You Do 7",
+"note": "Improper thirds = ninths (12/9): ninths are outside G3 denominators, and the item's picture shows no boxes to write in (domain exam QC 16 Dec)",
+"verdict": "exclude"
+},
 "g3factorpairs|Exit ticket 1": {
 "ccss": [
 "4.OA.B.4"

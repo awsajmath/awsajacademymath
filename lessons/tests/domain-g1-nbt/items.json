@@ -180,7 +180,7 @@
       "1.NBT.A.1",
       "2.MD.B.6"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S",
       "P"
@@ -193,7 +193,7 @@
      "codes": [
       "1.NBT.B.3"
      ],
-     "tested": false,
+     "tested": true,
      "pacings": [
       "S"
      ]
@@ -292,7 +292,7 @@
       "1.NBT.C.4",
       "1.OA.C.6"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -378,7 +378,7 @@
       "1.NBT.C.4",
       "1.OA.A.1"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "S",
       "P",
@@ -419,7 +419,7 @@
       "2.G.A.1",
       "K.G.B.5"
      ],
-     "tested": true,
+     "tested": false,
      "pacings": [
       "E"
      ]
@@ -431,18 +431,6 @@
     "findings": [
      {
       "level": "WARN",
-      "where": "DOMAIN.G1.NBT Domain pre 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Add_across_a_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.NBT Domain pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G1_Add_across_a_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain pre 9",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G1_10_more_10_less as the lesson has it"
@@ -451,31 +439,31 @@
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain pre 10",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Add_and_subtract_10s as the lesson has it"
+      "msg": "no number to change: You Do 3 of G1_10_more_10_less as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain pre 11",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Mixed_addition_and_subtraction as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Add_and_subtract_10s as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain pre 12",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Draw_2D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Add_and_subtract_10s as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G1.NBT Domain post 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Add_across_a_10 as the lesson has it"
+      "where": "DOMAIN.G1.NBT Domain",
+      "rule": "coverage",
+      "msg": "1.G.A.1: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G1.NBT Domain post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 6 of G1_Add_across_a_10 as the lesson has it"
+      "where": "DOMAIN.G1.NBT Domain pre",
+      "rule": "coverage",
+      "msg": "1.OA.A.1, 1.OA.C.6 (another domain, taught by these lessons) has no item"
      },
      {
       "level": "WARN",
@@ -487,19 +475,25 @@
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain post 10",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Add_and_subtract_10s as the lesson has it"
+      "msg": "no number to change: You Do 5 of G1_10_more_10_less as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain post 11",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Mixed_addition_and_subtraction as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Add_and_subtract_10s as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain post 12",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Draw_2D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 3 of G1_Add_and_subtract_10s as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.NBT Domain post",
+      "rule": "coverage",
+      "msg": "1.OA.A.1, 1.OA.C.6 (another domain, taught by these lessons) has no item"
      },
      {
       "level": "WARN",
@@ -553,18 +547,6 @@
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Estimate numbers on a number line\" (G1_Estimate_numbers_on_a_number_line, W03) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.NBT Domain",
-      "rule": "sampled",
-      "msg": "\"Compare objects\" (G1_Compare_objects, W03) has no item: the exam samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "DOMAIN.G1.NBT Domain",
-      "rule": "sampled",
       "msg": "\"Count on to 120\" (G1_Count_on_to_120, W04) has no item: the exam samples the lessons"
      },
      {
@@ -572,6 +554,12 @@
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
       "msg": "\"Count in 3s\" (G1_Count_in_3s, W05) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Add across a 10\" (G1_Add_across_a_10, W05) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -595,13 +583,25 @@
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Count sides on 2D shapes\" (G1_Count_sides_on_2D_shapes, W08) has no item: the exam samples the lessons"
+      "msg": "\"Mixed addition and subtraction\" (G1_Mixed_addition_and_subtraction, W07) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G1.NBT Domain",
       "rule": "sampled",
-      "msg": "\"Count vertices on 2D shapes\" (G1_Count_vertices_on_2D_shapes, W08) has no item: the exam samples the lessons"
+      "msg": "\"Count sides on 2D shapes\" (G1_Count_sides_on_2D_shapes, W08) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Count vertices on 2D shapes\" (G1_Count_vertices_on_2D_shapes, W08) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G1.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Draw 2D shapes\" (G1_Draw_2D_shapes, W08) has no problem that makes an assessment item"
      }
     ]
    },
@@ -610,7 +610,7 @@
      "name": "Pre-assessment",
      "paper": "domain-g1-nbt/domain-pre.pdf",
      "key": "domain-g1-nbt/domain-pre-key.pdf",
-     "pages": 5,
+     "pages": 4,
      "minutes": 20,
      "items": [
       {
@@ -727,6 +727,111 @@
        "id": "DOMAIN_G1_NBT-domain-pre-3",
        "n": 3,
        "ccss": [
+        "1.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
+       "prompt": "Draw an arrow to estimate 55.",
+       "form_prompt": "Draw an arrow to estimate 55. 55 is between (a) ___ and (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "50; 60",
+       "accept": [
+        "50; 60",
+        "50, 60"
+       ],
+       "paper_answer": "Halfway between 50 and 60",
+       "answer_full": "Halfway between 50 and 60.",
+       "points": 1,
+       "help": "Say: \"Draw an arrow to estimate 55.\" Point to the picture. Read the answer line: \"55 is between blank and blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an arrow to estimate 55.\" Point to the picture. Read the answer line: \"55 is between blank and blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "55 is between ___ and ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Estimate_numbers_on_a_number_line",
+        "title": "Estimate numbers on a number line",
+        "url": "/lessons/g1-estimate-numbers-on-a-number-line/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "nl",
+        "slug": "g1-estimate-numbers-on-a-number-line"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "65": "55",
+        "60": "50",
+        "70": "60"
+       },
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W01-W08"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_NBT-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 6 tens 3 ones ___ 2 tens 7 ones",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": "63 > 27",
+       "answer_full": "63 > 27",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"6 tens 3 ones blank 2 tens 7 ones\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"6 tens 3 ones blank 2 tens 7 ones\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 tens 3 ones ___ 2 tens 7 ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_objects",
+        "title": "Compare objects",
+        "url": "/lessons/g1-compare-objects/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "row_lab",
+        "slug": "g1-compare-objects"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "47": "27",
+        "53": "63"
+       },
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W01-W08"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_NBT-domain-pre-5",
+       "n": 5,
+       "ccss": [
         "1.NBT.B.3"
        ],
        "review": false,
@@ -749,7 +854,7 @@
        "answer_line": "63 ___ 49 52 ___ 59",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-3.png",
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-5.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
@@ -779,8 +884,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_NBT-domain-pre-4",
-       "n": 4,
+       "id": "DOMAIN_G1_NBT-domain-pre-6",
+       "n": 6,
        "ccss": [
         "1.NBT.B.3"
        ],
@@ -834,8 +939,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_NBT-domain-pre-5",
-       "n": 5,
+       "id": "DOMAIN_G1_NBT-domain-pre-7",
+       "n": 7,
        "ccss": [
         "1.NBT.A.1"
        ],
@@ -860,7 +965,7 @@
        "answer_line": "70, 75, 80, ___ , ___ , 95",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-5.png",
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-7.png",
        "source_lesson": {
         "id": "G1_Count_in_2s_5s_and_10s",
         "title": "Count in 2s, 5s and 10s",
@@ -892,8 +997,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_NBT-domain-pre-6",
-       "n": 6,
+       "id": "DOMAIN_G1_NBT-domain-pre-8",
+       "n": 8,
        "ccss": [
         "1.NBT.B.2",
         "1.NBT.C.4"
@@ -918,7 +1023,7 @@
        "answer_line": "20 + ___ = 100",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-6.png",
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-8.png",
        "source_lesson": {
         "id": "G1_Bonds_to_100_tens",
         "title": "Bonds to 100 (tens)",
@@ -935,110 +1040,6 @@
         "60": "80",
         "6": "8"
        },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W01-W08"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_NBT-domain-pre-7",
-       "n": 7,
-       "ccss": [
-        "1.NBT.C.4",
-        "1.OA.C.6"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.C.4 · 1.OA.C.6",
-       "prompt": "Use the number line.",
-       "form_prompt": "Use the number line. 16 + 4 = (a) ___ 16 + 5 = (b) ___ 16 + 6 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "20; 21; 22",
-       "accept": [
-        "20; 21; 22",
-        "20, 21, 22"
-       ],
-       "paper_answer": "22",
-       "answer_full": "20 · 21 · 22",
-       "points": 1,
-       "help": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"16 + 4 = blank 16 + 5 = blank 16 + 6 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"16 + 4 = blank 16 + 5 = blank 16 + 6 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "16 + 4 = ___ 16 + 5 = ___ 16 + 6 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-7.png",
-       "source_lesson": {
-        "id": "G1_Add_across_a_10",
-        "title": "Add across a 10",
-        "url": "/lessons/g1-add-across-a-10/",
-        "week": "W05",
-        "problem": "You Do 1",
-        "helper": "bridge_line",
-        "slug": "g1-add-across-a-10"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W01-W08"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_NBT-domain-pre-8",
-       "n": 8,
-       "ccss": [
-        "1.NBT.C.4",
-        "1.OA.C.6"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.C.4 · 1.OA.C.6",
-       "prompt": "Complete the additions.",
-       "form_prompt": "Complete the additions. 14 + 7 = (a) ___ 13 + 9 = (b) ___ 19 + 6 = (c) ___ 4 + 19 = (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "21; 22; 25; 23",
-       "accept": [
-        "21; 22; 25; 23",
-        "21, 22, 25, 23"
-       ],
-       "paper_answer": "23",
-       "answer_full": "21 · 22 · 25 · 23",
-       "points": 1,
-       "help": "Say: \"Complete the additions.\" Read the answer line: \"14 + 7 = blank 13 + 9 = blank 19 + 6 = blank 4 + 19 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the additions.\" Read the answer line: \"14 + 7 = blank 13 + 9 = blank 19 + 6 = blank 4 + 19 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "14 + 7 = ___ 13 + 9 = ___ 19 + 6 = ___ 4 + 19 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-8.png",
-       "source_lesson": {
-        "id": "G1_Add_across_a_10",
-        "title": "Add across a 10",
-        "url": "/lessons/g1-add-across-a-10/",
-        "week": "W05",
-        "problem": "You Do 6",
-        "helper": "",
-        "slug": "g1-add-across-a-10"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -1105,6 +1106,57 @@
        "id": "DOMAIN_G1_NBT-domain-pre-10",
        "n": 10,
        "ccss": [
+        "1.NBT.C.5"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.5",
+       "prompt": "Write 10 less and 10 more than 47.",
+       "form_prompt": "Write 10 less and 10 more than 47. 10 less: (a) ___ 10 more: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "37; 57",
+       "accept": [
+        "37; 57",
+        "37, 57"
+       ],
+       "paper_answer": "57",
+       "answer_full": "37 · 57",
+       "points": 1,
+       "help": "Say: \"Write 10 less and 10 more than 47.\" Point to the picture. Read the answer line: \"10 less: blank 10 more: blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write 10 less and 10 more than 47.\" Point to the picture. Read the answer line: \"10 less: blank 10 more: blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "10 less: ___ 10 more: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-10.png",
+       "source_lesson": {
+        "id": "G1_10_more_10_less",
+        "title": "10 more, 10 less",
+        "url": "/lessons/g1-10-more-10-less/",
+        "week": "W05",
+        "problem": "You Do 3",
+        "helper": "hwin",
+        "slug": "g1-10-more-10-less"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W01-W08"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_NBT-domain-pre-11",
+       "n": 11,
+       "ccss": [
         "1.NBT.C.4",
         "1.NBT.C.6"
        ],
@@ -1129,7 +1181,7 @@
        "answer_line": "24 + 20 = ___ 57 − 20 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-10.png",
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-11.png",
        "source_lesson": {
         "id": "G1_Add_and_subtract_10s",
         "title": "Add and subtract 10s",
@@ -1154,96 +1206,48 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_NBT-domain-pre-11",
-       "n": 11,
+       "id": "DOMAIN_G1_NBT-domain-pre-12",
+       "n": 12,
        "ccss": [
         "1.NBT.C.4",
-        "1.OA.A.1"
+        "1.NBT.C.6"
        ],
        "review": false,
-       "ccss_label": "1.NBT.C.4 · 1.OA.A.1",
-       "prompt": "Use the number line.",
-       "form_prompt": "Use the number line. 37 + 2 = (a) ___ 44 − 3 = (b) ___ Type the answers in order, with a ; between them.",
+       "ccss_label": "1.NBT.C.4 · 1.NBT.C.6",
+       "prompt": "Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.",
+       "form_prompt": "Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now. 40 + 30 = (a) ___ Kim has (b) ___ marbles. Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "39; 41",
+       "answer": "70; 70",
        "accept": [
-        "39; 41",
-        "39, 41"
+        "70; 70",
+        "70, 70"
        ],
-       "paper_answer": "41",
-       "answer_full": "39 · 41",
+       "paper_answer": "70",
+       "answer_full": "70 · 70",
        "points": 1,
-       "help": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"37 + 2 = blank 44 − 3 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"37 + 2 = blank 44 − 3 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.\" Point to the picture. Read the answer line: \"40 + 30 = blank Kim has blank marbles.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.\" Point to the picture. Read the answer line: \"40 + 30 = blank Kim has blank marbles.\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "37 + 2 = ___ 44 − 3 = ___",
+       "answer_line": "40 + 30 = ___ Kim has ___ marbles.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-11.png",
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-12.png",
        "source_lesson": {
-        "id": "G1_Mixed_addition_and_subtraction",
-        "title": "Mixed addition and subtraction",
-        "url": "/lessons/g1-mixed-addition-and-subtraction/",
-        "week": "W07",
-        "problem": "You Do 1",
-        "helper": "Name",
-        "slug": "g1-mixed-addition-and-subtraction"
+        "id": "G1_Add_and_subtract_10s",
+        "title": "Add and subtract 10s",
+        "url": "/lessons/g1-add-and-subtract-10s/",
+        "week": "W06",
+        "problem": "You Do 2",
+        "helper": "packs",
+        "slug": "g1-add-and-subtract-10s"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "pacings": [
         "S",
         "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W01-W08"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_NBT-domain-pre-12",
-       "n": 12,
-       "ccss": [
-        "1.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.G.A.1",
-       "prompt": "Draw a shape with 5 straight sides. Name it.",
-       "form_prompt": "Draw a shape with 5 straight sides. Name it. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "pentagon",
-       "answer_full": "pentagon (5 sides and 5 vertices)",
-       "points": 1,
-       "help": "Say: \"Draw a shape with 5 straight sides. Name it.\" Point to the picture. Read the answer line: \"It is a blankblank__\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a shape with 5 straight sides. Name it.\" Point to the picture. Read the answer line: \"It is a blankblank__\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It is a ________",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-pre-12.png",
-       "source_lesson": {
-        "id": "G1_Draw_2D_shapes",
-        "title": "Draw 2D shapes",
-        "url": "/lessons/g1-draw-2d-shapes/",
-        "week": "W08",
-        "problem": "Exit ticket 1",
-        "helper": "paper",
-        "slug": "g1-draw-2d-shapes"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
         "E"
        ],
        "blocks": [
@@ -1260,7 +1264,7 @@
      "name": "Post-assessment",
      "paper": "domain-g1-nbt/domain-post.pdf",
      "key": "domain-g1-nbt/domain-post-key.pdf",
-     "pages": 5,
+     "pages": 4,
      "minutes": 20,
      "items": [
       {
@@ -1377,6 +1381,111 @@
        "id": "DOMAIN_G1_NBT-domain-post-3",
        "n": 3,
        "ccss": [
+        "1.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.A.1",
+       "prompt": "Draw an arrow to estimate 75.",
+       "form_prompt": "Draw an arrow to estimate 75. 75 is between (a) ___ and (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 80",
+       "accept": [
+        "70; 80",
+        "70, 80"
+       ],
+       "paper_answer": "Halfway between 70 and 80",
+       "answer_full": "Halfway between 70 and 80.",
+       "points": 1,
+       "help": "Say: \"Draw an arrow to estimate 75.\" Point to the picture. Read the answer line: \"75 is between blank and blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw an arrow to estimate 75.\" Point to the picture. Read the answer line: \"75 is between blank and blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "75 is between ___ and ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-3.png",
+       "source_lesson": {
+        "id": "G1_Estimate_numbers_on_a_number_line",
+        "title": "Estimate numbers on a number line",
+        "url": "/lessons/g1-estimate-numbers-on-a-number-line/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "nl",
+        "slug": "g1-estimate-numbers-on-a-number-line"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "65": "75",
+        "60": "70",
+        "70": "80"
+       },
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W01-W08"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_NBT-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "1.NBT.B.3"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.3",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 6 tens 3 ones ___ 3 tens 7 ones",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": "63 > 37",
+       "answer_full": "63 > 37",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"6 tens 3 ones blank 3 tens 7 ones\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Read the answer line: \"6 tens 3 ones blank 3 tens 7 ones\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 tens 3 ones ___ 3 tens 7 ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-4.png",
+       "source_lesson": {
+        "id": "G1_Compare_objects",
+        "title": "Compare objects",
+        "url": "/lessons/g1-compare-objects/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "row_lab",
+        "slug": "g1-compare-objects"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "47": "37",
+        "53": "63"
+       },
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W01-W08"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G1_NBT-domain-post-5",
+       "n": 5,
+       "ccss": [
         "1.NBT.B.3"
        ],
        "review": false,
@@ -1399,7 +1508,7 @@
        "answer_line": "83 ___ 49 52 ___ 59",
        "scoring": "teacher",
        "picture": false,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-3.png",
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-5.png",
        "source_lesson": {
         "id": "G1_Compare_numbers",
         "title": "Compare numbers",
@@ -1429,8 +1538,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_NBT-domain-post-4",
-       "n": 4,
+       "id": "DOMAIN_G1_NBT-domain-post-6",
+       "n": 6,
        "ccss": [
         "1.NBT.B.3"
        ],
@@ -1484,8 +1593,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_NBT-domain-post-5",
-       "n": 5,
+       "id": "DOMAIN_G1_NBT-domain-post-7",
+       "n": 7,
        "ccss": [
         "1.NBT.A.1"
        ],
@@ -1510,7 +1619,7 @@
        "answer_line": "50, 55, 60, ___ , ___ , 75",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-5.png",
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-7.png",
        "source_lesson": {
         "id": "G1_Count_in_2s_5s_and_10s",
         "title": "Count in 2s, 5s and 10s",
@@ -1542,8 +1651,8 @@
        ]
       },
       {
-       "id": "DOMAIN_G1_NBT-domain-post-6",
-       "n": 6,
+       "id": "DOMAIN_G1_NBT-domain-post-8",
+       "n": 8,
        "ccss": [
         "1.NBT.B.2",
         "1.NBT.C.4"
@@ -1568,7 +1677,7 @@
        "answer_line": "30 + ___ = 100",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-6.png",
+       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-8.png",
        "source_lesson": {
         "id": "G1_Bonds_to_100_tens",
         "title": "Bonds to 100 (tens)",
@@ -1585,110 +1694,6 @@
         "60": "70",
         "6": "7"
        },
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W01-W08"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_NBT-domain-post-7",
-       "n": 7,
-       "ccss": [
-        "1.NBT.C.4",
-        "1.OA.C.6"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.C.4 · 1.OA.C.6",
-       "prompt": "Use the number line.",
-       "form_prompt": "Use the number line. 16 + 4 = (a) ___ 16 + 5 = (b) ___ 16 + 6 = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "20; 21; 22",
-       "accept": [
-        "20; 21; 22",
-        "20, 21, 22"
-       ],
-       "paper_answer": "22",
-       "answer_full": "20 · 21 · 22",
-       "points": 1,
-       "help": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"16 + 4 = blank 16 + 5 = blank 16 + 6 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"16 + 4 = blank 16 + 5 = blank 16 + 6 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "16 + 4 = ___ 16 + 5 = ___ 16 + 6 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-7.png",
-       "source_lesson": {
-        "id": "G1_Add_across_a_10",
-        "title": "Add across a 10",
-        "url": "/lessons/g1-add-across-a-10/",
-        "week": "W05",
-        "problem": "You Do 1",
-        "helper": "bridge_line",
-        "slug": "g1-add-across-a-10"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
-       "pacings": [
-        "S",
-        "P",
-        "E"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W01-W08"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G1_NBT-domain-post-8",
-       "n": 8,
-       "ccss": [
-        "1.NBT.C.4",
-        "1.OA.C.6"
-       ],
-       "review": false,
-       "ccss_label": "1.NBT.C.4 · 1.OA.C.6",
-       "prompt": "Complete the additions.",
-       "form_prompt": "Complete the additions. 14 + 7 = (a) ___ 13 + 9 = (b) ___ 19 + 6 = (c) ___ 4 + 19 = (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "21; 22; 25; 23",
-       "accept": [
-        "21; 22; 25; 23",
-        "21, 22, 25, 23"
-       ],
-       "paper_answer": "23",
-       "answer_full": "21 · 22 · 25 · 23",
-       "points": 1,
-       "help": "Say: \"Complete the additions.\" Read the answer line: \"14 + 7 = blank 13 + 9 = blank 19 + 6 = blank 4 + 19 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the additions.\" Read the answer line: \"14 + 7 = blank 13 + 9 = blank 19 + 6 = blank 4 + 19 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "14 + 7 = ___ 13 + 9 = ___ 19 + 6 = ___ 4 + 19 = ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-8.png",
-       "source_lesson": {
-        "id": "G1_Add_across_a_10",
-        "title": "Add across a 10",
-        "url": "/lessons/g1-add-across-a-10/",
-        "week": "W05",
-        "problem": "You Do 6",
-        "helper": "",
-        "slug": "g1-add-across-a-10"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {},
        "pacings": [
         "S",
         "P",
@@ -1755,39 +1760,37 @@
        "id": "DOMAIN_G1_NBT-domain-post-10",
        "n": 10,
        "ccss": [
-        "1.NBT.C.4",
-        "1.NBT.C.6"
+        "1.NBT.C.5"
        ],
        "review": false,
-       "ccss_label": "1.NBT.C.4 · 1.NBT.C.6",
-       "prompt": "Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.",
-       "form_prompt": "Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now. 40 + 30 = (a) ___ Kim has (b) ___ marbles. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
+       "ccss_label": "1.NBT.C.5",
+       "prompt": "Complete the column. Look at the ones digit.",
+       "form_prompt": "Complete the column. Look at the ones digit. The ones digit is always ___ .",
+       "form": "as on paper",
+       "kind": "number",
        "choices": [],
-       "answer": "70; 70",
+       "answer": "26",
        "accept": [
-        "70; 70",
-        "70, 70"
+        "26"
        ],
-       "paper_answer": "70",
-       "answer_full": "70 · 70",
+       "paper_answer": "26",
+       "answer_full": "26 · 46 · the ones digit is always 6",
        "points": 1,
-       "help": "Say: \"Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.\" Point to the picture. Read the answer line: \"40 + 30 = blank Kim has blank marbles.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.\" Point to the picture. Read the answer line: \"40 + 30 = blank Kim has blank marbles.\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the column. Look at the ones digit.\" Point to the picture. Read the answer line: \"The ones digit is always blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the column. Look at the ones digit.\" Point to the picture. Read the answer line: \"The ones digit is always blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "40 + 30 = ___ Kim has ___ marbles.",
+       "answer_line": "The ones digit is always ___ .",
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-10.png",
        "source_lesson": {
-        "id": "G1_Add_and_subtract_10s",
-        "title": "Add and subtract 10s",
-        "url": "/lessons/g1-add-and-subtract-10s/",
-        "week": "W06",
-        "problem": "You Do 2",
-        "helper": "packs",
-        "slug": "g1-add-and-subtract-10s"
+        "id": "G1_10_more_10_less",
+        "title": "10 more, 10 less",
+        "url": "/lessons/g1-10-more-10-less/",
+        "week": "W05",
+        "problem": "You Do 5",
+        "helper": "hwin",
+        "slug": "g1-10-more-10-less"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
@@ -1808,40 +1811,43 @@
        "n": 11,
        "ccss": [
         "1.NBT.C.4",
-        "1.OA.A.1"
+        "1.NBT.C.6"
        ],
        "review": false,
-       "ccss_label": "1.NBT.C.4 · 1.OA.A.1",
-       "prompt": "Use base 10.",
-       "form_prompt": "Use base 10. 36 + 21 = (a) ___ 36 − 21 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "57; 15",
-       "accept": [
-        "57; 15",
-        "57, 15"
+       "ccss_label": "1.NBT.C.4 · 1.NBT.C.6",
+       "prompt": "Circle True or False. 77 − 20 = 37 + 20",
+       "form_prompt": "Circle True or False. 77 − 20 = 37 + 20",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "False",
+        "True"
        ],
-       "paper_answer": "15",
-       "answer_full": "57 · 15",
+       "answer": "True: both are 57",
+       "accept": [
+        "True: both are 57",
+        "true: both are 57"
+       ],
+       "paper_answer": "True: both are 57",
+       "answer_full": "True: both are 57",
        "points": 1,
-       "help": "Say: \"Use base 10.\" Point to the picture. Read the answer line: \"36 + 21 = blank 36 − 21 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Use base 10.\" Point to the picture. Read the answer line: \"36 + 21 = blank 36 − 21 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle True or False. 77 − 20 = 37 + 20\" Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False. 77 − 20 = 37 + 20\" Read the choices: \"False\", \"True\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "36 + 21 = ___ 36 − 21 = ___",
+       "answer_line": "False True 77 − 20 = ___ 37 + 20 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-11.png",
        "source_lesson": {
-        "id": "G1_Mixed_addition_and_subtraction",
-        "title": "Mixed addition and subtraction",
-        "url": "/lessons/g1-mixed-addition-and-subtraction/",
-        "week": "W07",
-        "problem": "You Do 2",
-        "helper": "base10",
-        "slug": "g1-mixed-addition-and-subtraction"
+        "id": "G1_Add_and_subtract_10s",
+        "title": "Add and subtract 10s",
+        "url": "/lessons/g1-add-and-subtract-10s/",
+        "week": "W06",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g1-add-and-subtract-10s"
        },
-       "how": "as in the lesson, no number to change",
+       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {},
        "pacings": [
         "S",
@@ -1859,42 +1865,44 @@
        "id": "DOMAIN_G1_NBT-domain-post-12",
        "n": 12,
        "ccss": [
-        "1.G.A.1"
+        "1.NBT.C.4",
+        "1.NBT.C.6"
        ],
        "review": false,
-       "ccss_label": "1.G.A.1",
-       "prompt": "Can you draw 2 rectangles that are the same?",
-       "form_prompt": "Can you draw 2 rectangles that are the same?",
+       "ccss_label": "1.NBT.C.4 · 1.NBT.C.6",
+       "prompt": "Add. Write the answer under the line.",
+       "form_prompt": "Add. Write the answer under the line.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "Yes",
+       "answer": "31 + 20 = 51",
        "accept": [
-        "Yes",
-        "yes"
+        "31 + 20 = 51"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes (true): draw the same rectangle twice.",
+       "paper_answer": "31 + 20 = 51",
+       "answer_full": "31 + 20 = 51 · 17 + 50 = 67",
        "points": 1,
-       "help": "Say: \"Can you draw 2 rectangles that are the same?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Can you draw 2 rectangles that are the same?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Add. Write the answer under the line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add. Write the answer under the line.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": "/lessons/tests/domain-g1-nbt/img/DOMAIN_G1_NBT-domain-post-12.png",
        "source_lesson": {
-        "id": "G1_Draw_2D_shapes",
-        "title": "Draw 2D shapes",
-        "url": "/lessons/g1-draw-2d-shapes/",
-        "week": "W08",
-        "problem": "Exit ticket 2",
-        "helper": "paper",
-        "slug": "g1-draw-2d-shapes"
+        "id": "G1_Add_and_subtract_10s",
+        "title": "Add and subtract 10s",
+        "url": "/lessons/g1-add-and-subtract-10s/",
+        "week": "W06",
+        "problem": "You Do 3",
+        "helper": "cols",
+        "slug": "g1-add-and-subtract-10s"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {},
        "pacings": [
+        "S",
+        "P",
         "E"
        ],
        "blocks": [
@@ -1922,26 +1930,20 @@
  "pre_week": "W01",
  "post_week": "W08",
  "standards_taught": [
-  "1.G.A.1",
   "1.NBT.A.1",
   "1.NBT.B.2",
   "1.NBT.B.3",
   "1.NBT.C.4",
   "1.NBT.C.5",
-  "1.NBT.C.6",
-  "1.OA.A.1",
-  "1.OA.C.6"
+  "1.NBT.C.6"
  ],
  "standards_covered": [
-  "1.G.A.1",
   "1.NBT.A.1",
   "1.NBT.B.2",
   "1.NBT.B.3",
   "1.NBT.C.4",
   "1.NBT.C.5",
-  "1.NBT.C.6",
-  "1.OA.A.1",
-  "1.OA.C.6"
+  "1.NBT.C.6"
  ],
  "standards_uncovered": {},
  "left_out": {},

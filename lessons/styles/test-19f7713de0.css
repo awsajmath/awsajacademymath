@@ -1,4 +1,4 @@
-/*bodyclass:fillg gk*/.bar.sec-warmup { background:#D9731A; color:#fff; border:2px solid #D9731A; }
+/*bodyclass:fillg g4*/.bar.sec-warmup { background:#D9731A; color:#fff; border:2px solid #D9731A; }
 .bar.sec-check { background:#6A4C93; color:#fff; border:2px solid #6A4C93; }
 .bar.sec-learn { background:#1E8C80; color:#fff; border:2px solid #1E8C80; }
 .bar.sec-ido { background:#1F5FA8; color:#fff; border:2px solid #1F5FA8; }
@@ -411,6 +411,10 @@ body { --ah: 15mm; } body.g3 { --ah: 16mm; } body.g2 { --ah: 17mm; } body.g1 { -
 
 /* QC 15 Dec: a working grid never runs past its card (wide calc grids in half-width cells) */
 .row > .cell.hasgrid { overflow: hidden; }
+/* a calc question in a half-width card: the big sum line fits the card (126 × 5 = [ ] pushed G5.NBT post past the page) */
+.row > .cell.calcA:not(:only-child) { min-width: 0; }
+.row > .cell.calcA:not(:only-child) .cq { font-size: 6.8mm !important; }
+.row > .cell.calcA:not(:only-child) .cband { min-width: 0; }
 /* audit 05 fixed choice items: option 5 (DESIGN_RULES 2): a blue letter circle, then the bare choice, one per line at the
    bottom of the card; picture letters print as the circles alone, in one row */
 p.chl5 { display: flex; flex-direction: column; align-items: flex-start; gap: 1.6mm; margin: 2.5mm 0 1mm 3mm; flex: none; }
