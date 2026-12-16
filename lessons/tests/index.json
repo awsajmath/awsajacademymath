@@ -9965,13 +9965,13 @@
     "warn": 1
    },
    "operations-algebra": {
-    "pages": 6,
+    "pages": 8,
     "fail": [],
     "warn": 5
    }
   },
-  "about": "Placement checks (strand assessments), one per strand of the pathway, Forms A and B, one section per grade rung, 3 items per grade from its critical steps; start 3 grades below, stop after 2 grades missed in a row. Built by lessons/_kit/render_strand_test.py from lessons/intervention/pathways.json. units: the Strand Map units of each strand by grade (units.json), for the unit assessment links on the pathway pages.",
-  "generated": "2026-12-15",
+  "about": "Strand placement tests (strand assessments), one per strand of the pathway, Forms A and B, one section per grade rung, 3 items per grade from its critical steps; start 3 grades below, stop after 2 grades missed in a row. Built by lessons/_kit/render_strand_test.py from lessons/intervention/pathways.json. units: the Strand Map units of each strand by grade (units.json), for the unit assessment links on the pathway pages.",
+  "generated": "2026-12-16",
   "units": {
    "counting-place-value": {
     "PK": [
@@ -10203,7 +10203,7 @@
      "B_key": "strand-counting-place-value/B-key.pdf",
      "B_html": "strand-counting-place-value/B.html",
      "B_key_html": "strand-counting-place-value/B-key.html",
-     "images": "strand-counting-place-value/img/",
+     "images": "strand-counting-place-value/paper/",
      "image_count": 42,
      "items": "strand-counting-place-value/items.json"
     },
@@ -10215,7 +10215,8 @@
      "G3",
      "G4",
      "G5"
-    ]
+    ],
+    "restored": true
    },
    {
     "slug": "addition-subtraction",
@@ -10231,8 +10232,8 @@
      "B_key": "strand-addition-subtraction/B-key.pdf",
      "B_html": "strand-addition-subtraction/B.html",
      "B_key_html": "strand-addition-subtraction/B-key.html",
-     "images": "strand-addition-subtraction/img/",
-     "image_count": 36,
+     "images": "strand-addition-subtraction/paper/",
+     "image_count": 42,
      "items": "strand-addition-subtraction/items.json"
     },
     "grades": [
@@ -10242,23 +10243,24 @@
      "G2",
      "G3",
      "G4"
-    ]
+    ],
+    "restored": true
    },
    {
     "slug": "multiplication-division-operations",
     "strand": "Multiplication and Division",
     "files": {
-     "A_pages": 8,
+     "A_pages": 7,
      "A": "strand-multiplication-division-operations/A.pdf",
      "A_key": "strand-multiplication-division-operations/A-key.pdf",
      "A_html": "strand-multiplication-division-operations/A.html",
      "A_key_html": "strand-multiplication-division-operations/A-key.html",
-     "B_pages": 8,
+     "B_pages": 7,
      "B": "strand-multiplication-division-operations/B.pdf",
      "B_key": "strand-multiplication-division-operations/B-key.pdf",
      "B_html": "strand-multiplication-division-operations/B.html",
      "B_key_html": "strand-multiplication-division-operations/B-key.html",
-     "images": "strand-multiplication-division-operations/img/",
+     "images": "strand-multiplication-division-operations/paper/",
      "image_count": 42,
      "items": "strand-multiplication-division-operations/items.json"
     },
@@ -10270,24 +10272,25 @@
      "G3",
      "G4",
      "G5"
-    ]
+    ],
+    "restored": true
    },
    {
     "slug": "fractions-decimals-percentages",
     "strand": "Fractions, Decimals and Percentages",
     "files": {
-     "A_pages": 7,
+     "A_pages": 8,
      "A": "strand-fractions-decimals-percentages/A.pdf",
      "A_key": "strand-fractions-decimals-percentages/A-key.pdf",
      "A_html": "strand-fractions-decimals-percentages/A.html",
      "A_key_html": "strand-fractions-decimals-percentages/A-key.html",
-     "B_pages": 7,
+     "B_pages": 8,
      "B": "strand-fractions-decimals-percentages/B.pdf",
      "B_key": "strand-fractions-decimals-percentages/B-key.pdf",
      "B_html": "strand-fractions-decimals-percentages/B.html",
      "B_key_html": "strand-fractions-decimals-percentages/B-key.html",
-     "images": "strand-fractions-decimals-percentages/img/",
-     "image_count": 32,
+     "images": "strand-fractions-decimals-percentages/paper/",
+     "image_count": 42,
      "items": "strand-fractions-decimals-percentages/items.json"
     },
     "grades": [
@@ -10297,7 +10300,8 @@
      "G3",
      "G4",
      "G5"
-    ]
+    ],
+    "restored": true
    },
    {
     "slug": "measurement",
@@ -10313,7 +10317,7 @@
      "B_key": "strand-measurement/B-key.pdf",
      "B_html": "strand-measurement/B.html",
      "B_key_html": "strand-measurement/B-key.html",
-     "images": "strand-measurement/img/",
+     "images": "strand-measurement/paper/",
      "image_count": 42,
      "items": "strand-measurement/items.json"
     },
@@ -10325,7 +10329,8 @@
      "G3",
      "G4",
      "G5"
-    ]
+    ],
+    "restored": true
    },
    {
     "slug": "geometry",
@@ -10341,7 +10346,7 @@
      "B_key": "strand-geometry/B-key.pdf",
      "B_html": "strand-geometry/B.html",
      "B_key_html": "strand-geometry/B-key.html",
-     "images": "strand-geometry/img/",
+     "images": "strand-geometry/paper/",
      "image_count": 42,
      "items": "strand-geometry/items.json"
     },
@@ -10353,24 +10358,25 @@
      "G3",
      "G4",
      "G5"
-    ]
+    ],
+    "restored": true
    },
    {
     "slug": "statistics-data",
     "strand": "Statistics and Data",
     "files": {
-     "A_pages": 6,
+     "A_pages": 8,
      "A": "strand-statistics-data/A.pdf",
      "A_key": "strand-statistics-data/A-key.pdf",
      "A_html": "strand-statistics-data/A.html",
      "A_key_html": "strand-statistics-data/A-key.html",
-     "B_pages": 5,
+     "B_pages": 8,
      "B": "strand-statistics-data/B.pdf",
      "B_key": "strand-statistics-data/B-key.pdf",
      "B_html": "strand-statistics-data/B.html",
      "B_key_html": "strand-statistics-data/B-key.html",
-     "images": "strand-statistics-data/img/",
-     "image_count": 30,
+     "images": "strand-statistics-data/paper/",
+     "image_count": 42,
      "items": "strand-statistics-data/items.json"
     },
     "grades": [
@@ -10379,28 +10385,31 @@
      "G3",
      "G4",
      "G5"
-    ]
+    ],
+    "restored": true
    },
    {
     "slug": "operations-algebra",
     "strand": "Operations and Algebra",
     "files": {
-     "A_pages": 5,
+     "A_pages": 8,
      "A": "strand-operations-algebra/A.pdf",
      "A_key": "strand-operations-algebra/A-key.pdf",
      "A_html": "strand-operations-algebra/A.html",
      "A_key_html": "strand-operations-algebra/A-key.html",
-     "B_pages": 6,
+     "B_pages": 8,
      "B": "strand-operations-algebra/B.pdf",
      "B_key": "strand-operations-algebra/B-key.pdf",
      "B_html": "strand-operations-algebra/B.html",
      "B_key_html": "strand-operations-algebra/B-key.html",
      "images": "strand-operations-algebra/img/",
-     "image_count": 30,
+     "image_count": 42,
      "items": "strand-operations-algebra/items.json"
     },
     "grades": [
      "PK",
+     "K",
+     "G1",
      "G2",
      "G3",
      "G4",

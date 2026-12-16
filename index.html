@@ -552,12 +552,14 @@ function MaTopBar({ route, onGo }) {
       React.createElement(MaIc, { n: "user" }), "My Teaching"),
     window.AwsajProgressPage ? React.createElement(AwsajProgressPage.TopBtn, { on: curP === "progress", onClick: () => onGo({ p: "progress" }) }) : null,
     sep,
-    React.createElement("span", { style: { fontSize: 15, fontWeight: 600, color: "var(--ink-2)", marginRight: 2 } }, topPw.pw === "intervention" ? "Strands" : "Grades"),
-    topPw.pw === "intervention" ? MA_TOP_STRANDS.map(([id, icon, word]) => { const on = !curG && !curP && topPw.s === id, c = maSC(id);
+    // on the Intervention pathway the "Strands" word steps aside while the small pathway switch shows, so the bar stays one row (Tim, 16 Dec)
+    topPw.pw === "intervention" ? React.createElement("style", null, "#maTop:has(.ma-toppw:not([hidden])) .ma-strands-lab{display:none}") : null,
+    React.createElement("span", { className: topPw.pw === "intervention" ? "ma-strands-lab" : undefined, style: { fontSize: 15, fontWeight: 600, color: "var(--ink-2)", marginRight: 2 } }, topPw.pw === "intervention" ? "Strands" : "Grades"),
+    topPw.pw === "intervention" ? React.createElement("span", { style: { display: "inline-flex", gap: 5 } }, MA_TOP_STRANDS.map(([id, icon, word]) => { const on = !curG && !curP && topPw.s === id, c = maSC(id);
       return React.createElement("button", { key: id, onClick: () => maOpenStrand(onGo, id), "data-top-strand": id, "aria-current": on ? "page" : undefined, "aria-label": MA_STRAND_NAME[id], title: MA_STRAND_NAME[id],
-        style: { minWidth: 62, height: 50, padding: "0 5px", borderRadius: 10, border: on ? "3px solid var(--ink)" : "1px solid rgba(26,22,20,0.3)", background: c[0], color: c[1], fontFamily: "inherit", cursor: "pointer",
+        style: { minWidth: 54, height: 50, padding: "0 3px", borderRadius: 10, border: on ? "3px solid var(--ink)" : "1px solid rgba(26,22,20,0.3)", background: c[0], color: c[1], fontFamily: "inherit", cursor: "pointer",
           display: "inline-flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 1 } },
-        React.createElement(MaIc, { n: icon, s: 22 }), React.createElement("span", { style: { fontSize: 12, fontWeight: 800, lineHeight: 1.05, whiteSpace: "nowrap" } }, word)); }) :
+        React.createElement(MaIc, { n: icon, s: 22 }), React.createElement("span", { style: { fontSize: 11.5, fontWeight: 800, lineHeight: 1.05, whiteSpace: "nowrap" } }, word)); })) :
     GRADES.map(g => React.createElement("button", { key: g.id, onClick: () => maOpenGrade(onGo, g.id), "data-grade": g.id, "aria-current": curG === g.id ? "page" : undefined, "aria-label": g.name, title: `${g.name} · ${g.wr} · ages ${g.ages}`,
       style: { minWidth: 50, height: 50, padding: "0 8px", borderRadius: 10, border: curG === g.id ? "3px solid var(--ink)" : "1px solid rgba(26,22,20,0.3)", background: g.color, color: g.tone, fontFamily: "inherit", fontSize: 18, fontWeight: 800, cursor: "pointer" } }, maShort(g))),
     sep,
@@ -574,7 +576,7 @@ function MaTopBar({ route, onGo }) {
     React.createElement(TextSize, null));
 }
 // the two pathways, always at the top of every page (Tim, 30 Nov)
-function MaTopPathway({ onGo }) {
+function MaTopPathway({ onGo, route }) {
   const rd = () => (maGet("awsaj_pathway", "grade") === "intervention" ? "intervention" : "grade");
   const [pw, setPw] = React.useState(rd);
   // shown only when the big switch is not in view (Tim, 30 Nov: "once they are not visible")
@@ -585,10 +587,13 @@ function MaTopPathway({ onGo }) {
     chk(); addEventListener("scroll", chk, { passive: true }); addEventListener("resize", chk); const iv = setInterval(chk, 600);
     return () => { removeEventListener("scroll", chk); removeEventListener("resize", chk); clearInterval(iv); }; }, []);
   React.useEffect(() => { const f = () => setPw(rd()); window.addEventListener("awsaj-pathway", f); return () => window.removeEventListener("awsaj-pathway", f); }, []);
-  const go = v => { maSet("awsaj_pathway", v); setPw(v); window.dispatchEvent(new Event("awsaj-pathway")); onGo(null);
-    setTimeout(() => { const e = document.getElementById("maLessons"); if (e) e.scrollIntoView({ block: "start" }); }, 80); };
+  // on the home page the switch only swaps the pathway: the page does not move and this switch stays (Tim, 16 Dec);
+  // from another page it opens the home page at the lessons
+  const go = v => { maSet("awsaj_pathway", v); setPw(v); window.dispatchEvent(new Event("awsaj-pathway"));
+    if (!route) return;
+    onGo(null); setTimeout(() => { const e = document.getElementById("maLessons"); if (e) e.scrollIntoView({ block: "start" }); }, 80); };
   const B = (v, label, col) => React.createElement("button", { type: "button", "data-top-pathway": v, "aria-pressed": pw === v, onClick: () => go(v), title: "Show the " + label,
-    style: { flex: "1 1 0", fontFamily: "inherit", fontSize: 15, fontWeight: 700, minHeight: 44, padding: "0 14px", border: 0, borderRadius: 10, cursor: "pointer", whiteSpace: "nowrap",
+    style: { flex: "1 1 0", fontFamily: "inherit", fontSize: 15, fontWeight: 700, minHeight: 44, padding: "0 10px", border: 0, borderRadius: 10, cursor: "pointer", whiteSpace: "nowrap",
       background: pw === v ? col : "transparent", color: pw === v ? "#fff" : "var(--ink)" } }, label);
   return React.createElement("div", { role: "group", "aria-label": "Pathway", className: "ma-toppw", hidden: !show, style: { display: show ? "inline-flex" : "none", gap: 4, padding: 3, border: "3px solid " + (pw === "intervention" ? "#6B4FBB" : "#1A1614"), borderRadius: 14, background: "var(--paper)" } },
     B("grade", "Grade level pathway", "#1A1614"), B("intervention", "Intervention pathway", "#6B4FBB"));
@@ -1187,7 +1192,7 @@ function MaGradeLessons({ grade }) {
   // ---- a unit's start (or "continues") card, its STOP card, and the note when it goes on in a later domain
   const unitRows = id => rows.filter(r => !r.other && r.id === id);
   const ckOf = id => { const sl = (UN[id] || {}).strand_slug, ut = A ? A.unitTests(T, id, pace)[0] : null, L = ut ? ut.links : [], f = A ? A.pick(L) : {}, sfm = A && sl ? A.pick(A.strandTest(T, sl)) : {};
-    return { f, sl, L, html: maCkBtn("unit:" + grade.id + ":" + id + ":" + pace, [sl && firstOfStrand[sl] === id ? { label: "Placement check", when: "Once per strand (Form A or Form B)", href: sfm.A || sfm.B, kind: "strand" } : null,
+    return { f, sl, L, html: maCkBtn("unit:" + grade.id + ":" + id + ":" + pace, [sl && firstOfStrand[sl] === id ? { label: "Strand placement test", when: "Once per strand (Form A or Form B)", href: sfm.A || sfm.B, kind: "strand" } : null,
       { label: "Unit pre-assessment (" + pace + ")", when: "First day", href: f.pre, kind: "unit" }, { label: "Unit post-assessment (" + pace + ")", when: "Last day", href: f.post, kind: "stop" },
       { label: "CCSS assessment (domain exam)", when: "End of the domain", href: exHref, kind: "ccss" }]) }; };
   const unitCard = id => { const I = plan.unitInfo[id], here = unitRows(id), k = B.main.indexOf(id) + 1, starts = I.first.b === b, c = ckOf(id);
@@ -1200,7 +1205,7 @@ function MaGradeLessons({ grade }) {
       const strandHtml = A && c.sl ? A.strandStep(T, c.sl).html : "";
       body = [h("div", { key: "s", className: "s" }, h("b", null, plural(here.length, "lesson") + (endsHere ? "" : " here")), " · ", wkRange(here)),
         endNote ? h("p", { key: "n", className: "n" }, endNote.trim()) : null,
-        A ? h("div", { key: "a", dangerouslySetInnerHTML: { __html: '<div class="as-strip" data-unit-assess="' + maEsc(id) + '">' + (c.sl && firstOfStrand[c.sl] === id ? maStep(1, "strand", "Once per strand", "Placement check" + (c.sl ? ": " + strandName(c.sl) : ""), strandHtml) : "") +
+        A ? h("div", { key: "a", dangerouslySetInnerHTML: { __html: '<div class="as-strip" data-unit-assess="' + maEsc(id) + '">' + (c.sl && firstOfStrand[c.sl] === id ? maStep(1, "strand", "Once per strand", "Strand placement test" + (c.sl ? ": " + strandName(c.sl) : ""), strandHtml) : "") +
           maStep(c.sl && firstOfStrand[c.sl] === id ? 2 : 1, "unit", (exFirst && DX && rows[0] && rows[0].id === id && !rows[0].other ? "Day 2 · " : "First day · ") + here[0].wk, "Unit pre-assessment", pre) + "</div>" } }) : null];
     } else {
       const fromB = plan.blocks[I.first.b];
@@ -1383,8 +1388,8 @@ function MaGradeLessons({ grade }) {
       // the placement check again after the domain exam (Tim, 16 Dec, Progress page Question 7 option C): OPTIONAL, because every
       // group must take the domain exam; the day after it, the same day for every group; it shows growth since day 1
       !shut && !enrich && asA && !(!ex && (u.part === 2 || exIn)) && A && strands.length ? h("div", { className: "as-optline", "data-strand-again": b, dangerouslySetInnerHTML: { __html:
-        '<span class="as-opt">Optional</span><span class="as-optt">The day after the CCSS assessment: the placement check again, to show growth since day 1. Same day for every group.</span><span class="as-btns">' +
-        strands.map(sl => { const f = A.pick(A.strandTest(T, sl)); return (f.B || f.A) ? A.btn("Placement check: " + strandName(sl) + " (Form " + (f.B ? "B" : "A") + ")", f.B || f.A, "as-v") + A.keys([["Key", f.B ? f.BKey : f.AKey]]) : ""; }).join("") + "</span>" } }) : null),
+        '<span class="as-opt">Optional</span><span class="as-optt">The day after the CCSS assessment: the strand placement test again, to show growth since day 1. Same day for every group.</span><span class="as-btns">' +
+        strands.map(sl => { const f = A.pick(A.strandTest(T, sl)); return (f.B || f.A) ? A.btn("Strand placement test: " + strandName(sl) + " (Form " + (f.B ? "B" : "A") + ")", f.B || f.A, "as-v") + A.keys([["Key", f.B ? f.BKey : f.AKey]]) : ""; }).join("") + "</span>" } }) : null),
     units.filter(([c]) => plan.blocks[c].bi > B.bi).map(([c, x]) => domBar(c, x)),
     // the Intervention stream lives only on the Intervention pathway (Tim, 30 Nov)
     h(MaGroupPlanner, { key: "gp" + grade.id, grade: grade.id }));

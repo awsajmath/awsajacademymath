@@ -15,7 +15,7 @@ picture helper and new numbers; too few critical steps: the rung's prerequisites
 spread over the rung, one standard each first. Forms A and B are parallel (same problems, new numbers; a problem with
 no number to change: a sibling problem of the lesson on Form B). The old tests/strand_items.json (from the Nov Sheet)
 is no longer read.
-Student page: "Placement check" (never "test", "intervention" or "reteach"), big blue circled numbers, CCSS on every problem (Tim 13 Dec: codes on every assessment page; was no CCSS as
+Student page: "Strand placement test" (never "test", "intervention" or "reteach"), big blue circled numbers, CCSS on every problem (Tim 13 Dec: codes on every assessment page; was no CCSS as
 before); key: answers in red, then CCSS, source lesson, read-aloud line per item, the start and stop rules, when to
 give it, and a class record. Gate: render_unit_test.gate per grade (answers recomputed, Form A and B differ,
 language), 3 items per grade, the student page words, check_test_layout.py.
@@ -45,7 +45,7 @@ YOUNG = {'PK', 'K', 'G1', 'G2'}     # bare sums keep the lesson's answer boxes: 
 def plan_grade(s, r, drop=()):
     g = r['grade']
     R = dict(sid=s['id'], strand=s['name'], name=s['name'], grade=g, steps=r['steps'], slug=f'strand-{s["id"]}', uid=f'STRAND.{s["id"]}.{g}')
-    RR.register(R['uid'], R, 'strand', 'Placement check', R['slug'])
+    RR.register(R['uid'], R, 'strand', 'Strand placement test', R['slug'])
     RU.SALT = f'strand|{R["uid"]}|'
     steps = r['steps']
     crit = [st for st in steps if st.get('critical')]
@@ -144,9 +144,29 @@ def choose(ok, n, g):
     return pick
 
 
+# Tim 16 Dec: every strand placement test has 3 problems from every grade, PK to G5, down the prerequisite chain.
+# Operations and Algebra has no K or G1 rung on the pathway: these steps (the K and G1 lessons its G2 word problems,
+# properties and patterns build on) fill them.
+EXTRA_RUNGS = {'operations-algebra': {
+    'K': [('k-addition-problems', 'Addition problems', 'K.OA.A.2', 'K_Addition_problems'),
+          ('k-missing-number-problems', 'Missing number problems', 'K.OA.A.1', 'K_Missing_number_problems'),
+          ('k-patterns-with-2d-and-3d-shapes', 'Patterns with 2D and 3D shapes', 'K.G.A.2', 'K_Patterns_with_2D_and_3D_shapes')],
+    'G1': [('g1-solve-one-step-word-problems-within-20-using-bar-models', 'One-step word problems within 20 (bar models)', '1.OA.A.1', 'G1_Word_problems_within_20_bar_models'),
+           ('g1-fact-families-addition-and-subtraction-bonds-within-20', 'Fact families within 20', '1.OA.B.3, 1.OA.B.4', 'G1_Fact_families_addition_and_subtraction_bonds_within_20'),
+           ('g1-make-patterns-with-2d-and-3d-shapes', 'Make patterns with 2D and 3D shapes', 'K.G.A.2', 'G1_Make_patterns_with_2D_and_3D_shapes')]}}
+
+
+def rungs_of(s):
+    rs = list(s['rungs']); have = {r['grade'] for r in rs}
+    for g, steps in (EXTRA_RUNGS.get(s['id']) or {}).items():
+        if g in have: continue
+        rs.append(dict(grade=g, name=g, steps=[dict(step=a, title=t, kind='core', critical=True, ccss=c, lessons=[l], requires=[]) for a, t, c, l in steps]))
+    return sorted(rs, key=lambda r: RR.GR.index(r['grade']))
+
+
 def plan_strand(s):
     out, F = [], []
-    for r in s['rungs']:
+    for r in rungs_of(s):
         drop = _Drop()
         for _try in range(4):
             G = plan_grade(s, r, drop)
@@ -194,9 +214,9 @@ def booklet(s, grades, form, key):
         g = G['grade']
         hint = 'Stop after 2 grades missed in a row.' if key else '3 questions.'
         secs.append(('sec-grade', RU.GNAME[g], hint, RT.GRADE_COLOR[g], G['forms'][form]))
-    title = f'Placement check: {H.escape(s["name"])}'
+    title = f'Strand placement test: {H.escape(s["name"])}'
     sub = f'<span class="frm">{FORM_NAME[form]}</span>{RU.GNAME[grades[0]["grade"]]} to {RU.GNAME[grades[-1]["grade"]]} · Awsaj Academy'
-    foot = f'Placement check · {H.escape(s["name"])} · {FORM_NAME[form]} · Awsaj Academy'
+    foot = f'Strand placement test · {H.escape(s["name"])} · {FORM_NAME[form]} · Awsaj Academy'
     score = ''.join(f'<span class="sc"><b>{G["grade"]}</b> <span class="sbox"></span>/ {len(G["forms"][form])}</span>' for G in grades)
     return RR.page_html(grades[0]['R']['uid'], SCALE, title, sub, foot, secs, key, True, score + '<span class="ra">Read any question aloud.</span>')
 
@@ -229,10 +249,10 @@ def notes(s, grades, form):
             f'<li>Every question is a problem from a key (critical) step of that grade on the strand pathway, drawn the same way, with new numbers.</li></ul>')
     cols = ''.join(f'<th>{g}<br>/ 3</th>' for g in have)
     body = ''.join(f'<tr><td class="nm"></td><td></td>{"<td></td>" * (len(have) + 2)}</tr>' for _ in range(18))
-    rec = (f'<div class="pg"><h1>Placement check: {H.escape(s["name"])} · {FORM_NAME[form]}: class record<small>Right out of 3 per grade given; '
+    rec = (f'<div class="pg"><h1>Strand placement test: {H.escape(s["name"])} · {FORM_NAME[form]}: class record<small>Right out of 3 per grade given; '
            f'stop after 2 grades missed in a row. First names or class numbers only.</small></h1><table class="rec"><tr><th class="nm">Student '
            f'(first name or number)</th><th>Grade</th>{cols}<th>Working level</th><th>Grades below</th></tr>{body}</table></div>')
-    return (f'<h1>Placement check: {H.escape(s["name"])} · {FORM_NAME[form]} · Key<small>strand assessment · start and stop rules, answers, '
+    return (f'<h1>Strand placement test: {H.escape(s["name"])} · {FORM_NAME[form]} · Key<small>strand assessment · start and stop rules, answers, '
             f'CCSS, source lessons, read-aloud</small></h1>{lead}<table class="kt">{head}{"".join(rows)}</table>{rec}')
 
 
@@ -244,7 +264,7 @@ def items_json(s, grades, images, F):
                     scoring=it.get('scoring', 'auto'), picture=bool(RU.picture_svg(it)), image=images.get(it['id']),
                     step=it['step'], step_title=it['step_title'], role=it['role'], how=it['how'],
                     source_lesson=dict(id=it['lesson'], title=it['lesson_title'], url=f'/lessons/{it["lesson_slug"]}/', problem=it['source']))
-    return dict(about='Placement check (strand assessment) items for the Forms generator: blank items and keys only. One section per grade '
+    return dict(about='Strand placement test (strand assessment) items for the Forms generator: blank items and keys only. One section per grade '
                       'rung; 3 items each; pass 2 of 3; start 3 grades below the student\'s grade, stop after 2 grades missed in a row '
                       '(applied by the scorer). Items from the critical steps of each rung of lessons/intervention/pathways.json. '
                       'Built by lessons/_kit/render_strand_test.py.',
@@ -288,13 +308,19 @@ def write_index(done, layout):
     units = {}                                     # strand -> grade -> unit ids (the site links each rung's unit tests)
     for u in U['units']: units.setdefault(u['strand_slug'], {}).setdefault(u['grade'], []).append(u['unit'])
     data['strand_tests'] = dict(layout_by_strand={k: v for k, v in lay.items() if k in order},
-                                about='Placement checks (strand assessments), one per strand of the pathway, Forms A and B, one section per grade rung, '
+                                about='Strand placement tests (strand assessments), one per strand of the pathway, Forms A and B, one section per grade rung, '
                                       '3 items per grade from its critical steps; start 3 grades below, stop after 2 grades missed in a row. Built by '
                                       'lessons/_kit/render_strand_test.py from lessons/intervention/pathways.json. units: the Strand Map units of each '
                                       'strand by grade (units.json), for the unit assessment links on the pathway pages.',
                                 generated=time.strftime('%Y-%m-%d'), units=units,
                                 strands=[old[sl] for sl in order if sl in old])
     json.dump(data, open(p, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+
+
+# Tim 16 Dec: the 7 hand-made strand tests of 28 Nov are restored word for word (only the name and CCSS codes changed);
+# this builder must never overwrite them. Only operations-algebra (no hand-made test) is built here.
+RESTORED = {'counting-place-value', 'addition-subtraction', 'multiplication-division-operations', 'fractions-decimals-percentages',
+            'measurement', 'geometry', 'statistics-data'}
 
 
 def main(argv):
@@ -309,6 +335,8 @@ def main(argv):
     t0 = time.time()
     for s in RR.pathways()['strands']:
         if want and s['id'] not in want: continue
+        if s['id'] in RESTORED and '--force' not in argv:
+            print(f'SKIP  strand-{s["id"]}: the hand-made strand placement test (Tim 16 Dec: restored, never rebuilt; --force overrides)'); continue
         grades, F = plan_strand(s)
         f = sum(x['level'] == 'FAIL' for x in F)
         nn = sum(it['how'] == 'numbers changed' for G in grades for it in G['forms']['A'])

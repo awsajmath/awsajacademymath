@@ -1,11 +1,10 @@
 {
- "about": "Placement check (strand assessment) items for the Forms generator: blank items and keys only. One section per grade rung; 3 items each; pass 2 of 3; start 3 grades below the student's grade, stop after 2 grades missed in a row (applied by the scorer). Items from the critical steps of each rung of lessons/intervention/pathways.json. Built by lessons/_kit/render_strand_test.py.",
+ "about": "Strand placement test items for the Forms generator (apps-script/Forms.gs): blank items and keys only. One section per grade, PK4 up; 3 items each; pass 2 of 3; the stop rule is applied by the scorer. Students alternate Form A and Form B from unit to unit. Per item: form_prompt = the Form question title (a Draw / Shade item or a paper sentence frame is a real question with one typed answer); help = the read-aloud line (the Form help text); image = the item picture as a PNG (path from the repository root; null when the item has no picture); answer / accept = the key for the Form question. paper = paths relative to lessons/tests.",
  "strand": "Fractions, Decimals and Percentages",
  "slug": "fractions-decimals-percentages",
  "pass_mark": 2,
- "start_below": 3,
- "stop_missed": 2,
  "grades": [
+  "PK",
   "K",
   "G1",
   "G2",
@@ -13,13 +12,6 @@
   "G4",
   "G5"
  ],
- "first_blocks": {
-  "G1": "Geometry (W09)",
-  "G2": "Measurement & Data (W10)",
-  "G3": "Number & Operations: Fractions (W15)",
-  "G4": "Number & Operations in Base Ten (W01)",
-  "G5": "Number & Operations in Base Ten (W01)"
- },
  "normalize": [
   "strip",
   "lowercase",
@@ -33,174 +25,146 @@
   "A": "strand-fractions-decimals-percentages/A.pdf",
   "B": "strand-fractions-decimals-percentages/B.pdf"
  },
- "gate": {
-  "fail": 0,
-  "warn": 24,
-  "findings": [
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.K Step A 1",
-    "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of K_Equal_parts as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.K Step",
-    "rule": "coverage",
-    "msg": "K.G.B.6: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.K Step B 1",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 2 of K_Equal_parts as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.K",
-    "rule": "shape",
-    "msg": "1 questions, not 3"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G1 Step A 1",
-    "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of G1_Equal_and_unequal_parts as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G1 Step A 2",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 1 of G1_Recognise_a_half as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G1 Step A 3",
-    "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of G1_Recognise_a_quarter as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G1 Step B 1",
-    "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of G1_Equal_and_unequal_parts as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G1 Step B 2",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 4 of G1_Recognise_a_half as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G1 Step B 3",
-    "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of G1_Recognise_a_quarter as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G2 Step A 1",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G2 Step A 2",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 2 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G2 Step A 3",
-    "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of G2_Understand_the_whole as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G2 Step B 1",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 2 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G2 Step B 2",
-    "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G2 Step B 3",
-    "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of G2_Understand_the_whole as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G3 Step A 1",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 1 of G3_Understand_the_whole as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G3 Step A 2",
-    "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of G3_Equivalent_fraction_families as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G3 Step B 1",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 4 of G3_Understand_the_whole as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G3 Step B 2",
-    "rule": "numbers",
-    "msg": "no number to change: Exit ticket 2 of G3_Equivalent_fraction_families as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G4 Step A 1",
-    "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of G4_Convert_mixed_numbers_to_improper_fractions as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G4 Step A 2",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 1 of G4_Multiply_a_non_unit_fraction_by_an_integer as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G4 Step B 1",
-    "rule": "numbers",
-    "msg": "no number to change: You Do 1 of G4_Convert_mixed_numbers_to_improper_fractions as the lesson has it"
-   },
-   {
-    "level": "WARN",
-    "where": "STRAND.fractions-decimals-percentages.G4 Step B 2",
-    "rule": "numbers",
-    "msg": "no number to change: Exit ticket 1 of G4_Multiply_a_non_unit_fraction_by_an_integer as the lesson has it"
-   }
-  ]
- },
  "forms": {
   "A": {
    "name": "Form A",
    "sections": [
     {
+     "grade": "PK",
+     "title": "PK4",
+     "items": [
+      {
+       "id": "FDP-PK-A1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the strawberries.",
+       "form_prompt": "Count the strawberries.",
+       "help": "Count the strawberries. How many strawberries are there?",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6",
+        "six"
+       ],
+       "read_aloud": "Count the strawberries. How many strawberries are there?",
+       "picture": "6 strawberries in one row, well spaced, same size; an answer box below",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-PK-A1.png",
+       "source_lesson": "pk-explore-sharing"
+      },
+      {
+       "id": "FDP-PK-A2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "How many buttons does each teddy get?",
+       "form_prompt": "Share 12 buttons equally between 2 teddies. How many buttons does each teddy get?",
+       "help": "Share 12 buttons between 2 teddies. How many buttons does each teddy get?",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6",
+        "six",
+        "6 buttons",
+        "6buttons"
+       ],
+       "read_aloud": "Share 12 buttons between 2 teddies. How many buttons does each teddy get?",
+       "picture": "A pile of 12 buttons (rows of 5) above 2 teddies, each teddy with an empty plate; answer box: each teddy gets",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-PK-A2.png",
+       "source_lesson": "pk-sharing"
+      },
+      {
+       "id": "FDP-PK-A3",
+       "n": 3,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle yes if the plates are fair.",
+       "form_prompt": "Look at the 2 plates. Are they fair (the same on each plate)?",
+       "help": "Look at the 2 plates. Is it fair? Circle yes or no.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no",
+        "n",
+        "not fair"
+       ],
+       "read_aloud": "Look at the 2 plates. Is it fair? Circle yes or no.",
+       "picture": "2 plates side by side in one frame: 4 apples on one plate, 1 apple on the other; a thumbs up (yes) and a thumbs down (no) to circle",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-PK-A3.png",
+       "source_lesson": "pk-explore-sharing"
+      }
+     ]
+    },
+    {
      "grade": "K",
      "title": "Kindergarten",
      "items": [
       {
-       "id": "STRAND_fractions-decimals-percentages_K-rung-A-1",
+       "id": "FDP-K-A1",
        "n": 1,
        "ccss": [
-        "K.CC.C.6"
+        "K.G.B.6"
        ],
-       "prompt": "Are the groups equal? Circle.",
-       "form_prompt": "Are the groups equal? Circle.",
-       "form": "as on paper",
-       "help": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
+       "prompt": "Circle the circle that shows a half.",
+       "form_prompt": "Choose the circle that shows a half.",
+       "help": "Look at the 2 circles. Which circle shows a half? Circle A or B.",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "A",
+       "accept": [
+        "A",
+        "a"
+       ],
+       "read_aloud": "Look at the 2 circles. Which circle shows a half? Circle A or B.",
+       "picture": "2 circles labeled A and B, each cut by an up-and-down line with one part shaded: A is cut through the middle, B is cut off the middle",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-K-A1.png",
+       "source_lesson": "k-recognise-a-half-of-an-object-or-a-shape"
+      },
+      {
+       "id": "FDP-K-A2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Share 10 cookies into 2 groups.",
+       "form_prompt": "Share 10 cookies into 2 equal groups. How many cookies are in each group?",
+       "help": "Here are 10 cookies. Share them into 2 equal groups. Half of 10 is how many?",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5",
+        "five",
+        "5 cookies",
+        "5cookies"
+       ],
+       "read_aloud": "Here are 10 cookies. Share them into 2 equal groups. Half of 10 is how many?",
+       "picture": "10 cookies in 2 rows on the left, an arrow, 2 empty plates on the right; frame: Half of 10 is ___.",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-K-A2.png",
+       "source_lesson": "k-find-a-half-of-a-quantity"
+      },
+      {
+       "id": "FDP-K-A3",
+       "n": 3,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "prompt": "Circle yes or no: is the square split in half?",
+       "form_prompt": "Choose yes or no: is the square split in half?",
+       "help": "Look at the square. Is it split in half? Circle yes or no. Then circle equal or not equal.",
        "kind": "choice",
        "choices": [
         "Yes",
@@ -209,23 +173,14 @@
        "answer": "Yes",
        "accept": [
         "Yes",
-        "yes"
+        "yes",
+        "y",
+        "yes, equal"
        ],
-       "paper_answer": "Yes",
-       "read_aloud": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"Yes\", \"No\". The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_K-rung-A-1.png",
-       "step": "k-equal-parts",
-       "step_title": "Equal parts",
-       "role": "prerequisite",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "K_Equal_parts",
-        "title": "Equal parts",
-        "url": "/lessons/k-equal-parts/",
-        "problem": "Exit ticket 2"
-       }
+       "read_aloud": "Look at the square. Is it split in half? Circle yes or no. Then circle equal or not equal.",
+       "picture": "One green square cut by a line straight across the middle (2 equal parts); Yes and No to circle, then equal and not equal to circle",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-K-A3.png",
+       "source_lesson": "k-find-a-half-of-an-object-or-a-shape"
       }
      ]
     },
@@ -234,104 +189,77 @@
      "title": "Grade 1",
      "items": [
       {
-       "id": "STRAND_fractions-decimals-percentages_G1-rung-A-1",
-       "n": 2,
+       "id": "FDP-G1-A1",
+       "n": 1,
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Draw 1 line. Split the square into 2 equal parts.",
-       "form_prompt": "Draw 1 line. Split the square into 2 equal parts. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "help": "Say: \"Draw 1 line. Split the square into 2 equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "kind": "text",
-       "choices": [],
-       "answer": "middle",
-       "accept": [
-        "middle"
-       ],
-       "paper_answer": "A line down the middle, across the middle or corner to corner",
-       "read_aloud": "Say: \"Draw 1 line. Split the square into 2 equal parts.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G1-rung-A-1.png",
-       "step": "g1-equal-and-unequal-parts",
-       "step_title": "Equal and unequal parts",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G1_Equal_and_unequal_parts",
-        "title": "Equal and unequal parts",
-        "url": "/lessons/g1-equal-and-unequal-parts/",
-        "problem": "Exit ticket 1"
-       }
-      },
-      {
-       "id": "STRAND_fractions-decimals-percentages_G1-rung-A-2",
-       "n": 3,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "prompt": "Is one half shaded? Circle yes or no.",
-       "form_prompt": "Is one half shaded? Circle yes or no.",
-       "form": "as on paper",
-       "help": "Say: \"Is one half shaded? Circle yes or no.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
+       "prompt": "Circle yes or no: are the 4 parts equal?",
+       "form_prompt": "Choose yes or no: are the 4 parts equal?",
+       "help": "Look at the rectangle. It has 4 parts. Are the parts equal? Circle yes or no.",
        "kind": "choice",
        "choices": [
         "Yes",
         "No"
        ],
-       "answer": "Yes",
+       "answer": "No",
        "accept": [
-        "Yes",
-        "yes"
+        "No",
+        "no",
+        "n"
        ],
-       "paper_answer": "Yes",
-       "read_aloud": "Say: \"Is one half shaded? Circle yes or no.\" Point to the picture. Read the choices: \"Yes\", \"No\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G1-rung-A-2.png",
-       "step": "g1-recognise-a-half",
-       "step_title": "Recognize a half",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G1_Recognise_a_half",
-        "title": "Recognize a half",
-        "url": "/lessons/g1-recognise-a-half/",
-        "problem": "You Do 1"
-       }
+       "read_aloud": "Look at the rectangle. It has 4 parts. Are the parts equal? Circle yes or no.",
+       "picture": "A rectangle split into 4 strips of different widths (sizes 3, 1, 2, 1), no parts shaded; Yes and No to circle below",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G1-A1.png",
+       "source_lesson": "g1-recognise-a-quarter"
       },
       {
-       "id": "STRAND_fractions-decimals-percentages_G1-rung-A-3",
-       "n": 4,
+       "id": "FDP-G1-A2",
+       "n": 2,
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Color 1 quarter. Write the fraction.",
-       "form_prompt": "Color 1 quarter. Write the fraction. 1/",
-       "form": "as on paper",
-       "help": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Write the fraction that is shaded.",
+       "form_prompt": "Write the fraction that is shaded.",
+       "help": "Look at the rectangle. It has 4 equal parts. 1 part is shaded. Write the fraction that is shaded.",
+       "kind": "fraction",
        "choices": [],
-       "answer": "1 part colored",
+       "answer": "1/4",
        "accept": [
-        "1 part colored"
+        "1/4",
+        "1 / 4",
+        "one quarter",
+        "a quarter",
+        "one fourth",
+        "a fourth",
+        "2/8",
+        "2 / 8"
        ],
-       "paper_answer": "1 part colored",
-       "read_aloud": "Say: \"Color 1 quarter. Write the fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G1-rung-A-3.png",
-       "step": "g1-recognise-a-quarter",
-       "step_title": "Recognize a quarter",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G1_Recognise_a_quarter",
-        "title": "Recognize a quarter",
-        "url": "/lessons/g1-recognise-a-quarter/",
-        "problem": "Exit ticket 1"
-       }
+       "read_aloud": "Look at the rectangle. It has 4 equal parts. 1 part is shaded. Write the fraction that is shaded.",
+       "picture": "A long rectangle split into 4 equal strips, the first strip shaded; a fraction box below",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G1-A2.png",
+       "source_lesson": "g1-unit-fractions"
+      },
+      {
+       "id": "FDP-G1-A3",
+       "n": 3,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "prompt": "Find the whole when 1/4 is 4.",
+       "form_prompt": "Find the whole when 1/4 is 4.",
+       "help": "Look at the bar. It has 4 equal parts. One quarter is 4. Find the whole.",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16",
+        "sixteen"
+       ],
+       "read_aloud": "Look at the bar. It has 4 equal parts. One quarter is 4. Find the whole.",
+       "picture": "A bar model of 4 equal boxes: the first box shows the number 4, the other 3 boxes are empty, a brace above with a ? box for the whole; frame 1/4 of ___ = 4",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G1-A3.png",
+       "source_lesson": "g1-find-the-whole"
       }
      ]
     },
@@ -340,101 +268,77 @@
      "title": "Grade 2",
      "items": [
       {
-       "id": "STRAND_fractions-decimals-percentages_G2-rung-A-1",
-       "n": 5,
-       "ccss": [
-        "2.G.A.2"
-       ],
-       "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
-       "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
-       "choices": [],
-       "answer": "2; 5; 10",
-       "accept": [
-        "2; 5; 10",
-        "2, 5, 10"
-       ],
-       "paper_answer": "2 rows of 5",
-       "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G2-rung-A-1.png",
-       "step": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
-       "step_title": "Partition a rectangle into rows and columns of squares",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G2_Partition_rectangle_rows_columns_squares",
-        "title": "Partition a rectangle into rows and columns of squares",
-        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "problem": "You Do 1"
-       }
-      },
-      {
-       "id": "STRAND_fractions-decimals-percentages_G2-rung-A-2",
-       "n": 6,
-       "ccss": [
-        "2.G.A.2"
-       ],
-       "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
-       "form_prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares. ___ squares",
-       "form": "as on paper",
-       "help": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4 squares",
-       "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G2-rung-A-2.png",
-       "step": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
-       "step_title": "Partition a rectangle into rows and columns of squares",
-       "role": "another problem",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G2_Partition_rectangle_rows_columns_squares",
-        "title": "Partition a rectangle into rows and columns of squares",
-        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "problem": "You Do 2"
-       }
-      },
-      {
-       "id": "STRAND_fractions-decimals-percentages_G2-rung-A-3",
-       "n": 7,
+       "id": "FDP-G2-A1",
+       "n": 1,
        "ccss": [
         "2.G.A.3"
        ],
-       "prompt": "All 3 parts are shaded. Complete.",
-       "form_prompt": "All 3 parts are shaded. Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
+       "prompt": "Circle the word for the shaded part.",
+       "form_prompt": "Choose the word for the shaded part.",
+       "help": "Look at the bar. 1 of 3 equal parts is shaded. Circle the word: a half or a third?",
+       "kind": "choice",
+       "choices": [
+        "a half",
+        "a third"
+       ],
+       "answer": "a third",
+       "accept": [
+        "a third",
+        "third",
+        "one third",
+        "1/3"
+       ],
+       "read_aloud": "Look at the bar. 1 of 3 equal parts is shaded. Circle the word: a half or a third?",
+       "picture": "One bar split into 3 equal parts with 1 part shaded; the words a half and a third to circle",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G2-A1.png",
+       "source_lesson": "g2-understand-the-whole"
+      },
+      {
+       "id": "FDP-G2-A2",
+       "n": 2,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "Shade more parts to make 1 whole.",
+       "form_prompt": "The bar has 3 equal parts and 2 are shaded. How many more thirds do you shade to make 1 whole?",
+       "help": "Look at the bar. 2 thirds are shaded. Shade more parts to make 1 whole. How many more thirds do you shade?",
        "kind": "number",
        "choices": [],
        "answer": "1",
        "accept": [
-        "1"
+        "1",
+        "one",
+        "1 third",
+        "1 more third",
+        "one third"
        ],
-       "paper_answer": "3 thirds = 1 whole",
-       "read_aloud": "Say: \"All 3 parts are shaded. Complete.\" Point to the picture. Read the answer line: \"blank thirds = 1 whole\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G2-rung-A-3.png",
-       "step": "g2-understand-the-whole",
-       "step_title": "Understand the whole",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G2_Understand_the_whole",
-        "title": "Understand the whole",
-        "url": "/lessons/g2-understand-the-whole/",
-        "problem": "Exit ticket 1"
-       }
+       "read_aloud": "Look at the bar. 2 thirds are shaded. Shade more parts to make 1 whole. How many more thirds do you shade?",
+       "picture": "One bar split into 3 equal parts with 2 parts shaded, the last part blank to shade; frame: I shade ___ more thirds.",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G2-A2.png",
+       "source_lesson": "g2-understand-the-whole"
+      },
+      {
+       "id": "FDP-G2-A3",
+       "n": 3,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "Count all the squares in the rectangle.",
+       "form_prompt": "Count all the squares in the rectangle.",
+       "help": "Look at the rectangle. Count the rows. Count the squares in one row. How many squares are there in all?",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20",
+        "twenty",
+        "20 squares",
+        "4 rows of 5"
+       ],
+       "read_aloud": "Look at the rectangle. Count the rows. Count the squares in one row. How many squares are there in all?",
+       "picture": "A rectangle of same-size squares: 4 rows of 5, all lines drawn; frames: ___ rows, ___ in each row, ___ squares",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G2-A3.png",
+       "source_lesson": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
       }
      ]
     },
@@ -443,100 +347,79 @@
      "title": "Grade 3",
      "items": [
       {
-       "id": "STRAND_fractions-decimals-percentages_G3-rung-A-1",
-       "n": 8,
+       "id": "FDP-G3-A1",
+       "n": 1,
        "ccss": [
         "3.NF.A.1"
        ],
-       "prompt": "How many equal parts make 1 whole? Write each part.",
-       "form_prompt": "How many equal parts make 1 whole? Write each part. ___ parts",
-       "form": "as on paper",
-       "help": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "How many fifths make 1 whole?",
+       "form_prompt": "How many fifths make 1 whole?",
+       "help": "Look at the bar. It is 1 whole. How many fifths make 1 whole?",
+       "kind": "number",
        "choices": [],
-       "answer": "6 equal",
+       "answer": "5",
        "accept": [
-        "6 equal"
+        "5",
+        "five",
+        "5 fifths",
+        "5fifths"
        ],
-       "paper_answer": "6 equal parts",
-       "read_aloud": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G3-rung-A-1.png",
-       "step": "g3-understand-the-whole",
-       "step_title": "Understand the whole",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G3_Understand_the_whole",
-        "title": "Understand the whole",
-        "url": "/lessons/g3-understand-the-whole/",
-        "problem": "You Do 1"
-       }
+       "read_aloud": "Look at the bar. It is 1 whole. How many fifths make 1 whole?",
+       "picture": "One plain bar (1 whole) split into 5 equal parts, none shaded; frames: ___ parts, each part is ___",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G3-A1.png",
+       "source_lesson": "g3-understand-the-whole"
       },
       {
-       "id": "STRAND_fractions-decimals-percentages_G3-rung-A-2",
-       "n": 9,
+       "id": "FDP-G3-A2",
+       "n": 2,
        "ccss": [
         "3.NF.A.3.B"
        ],
-       "prompt": "Split each third into 3 equal parts. Complete.",
-       "form_prompt": "Split each third into 3 equal parts. Complete.",
-       "form": "as on paper",
-       "help": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Find the missing number in 1/2 = ___/10.",
+       "form_prompt": "Find the missing number in 1/2 = ___/10.",
+       "help": "One half equals how many tenths? Find the missing number.",
+       "kind": "number",
        "choices": [],
-       "answer": "2/3 = 6/9",
+       "answer": "5",
        "accept": [
-        "2/3 = 6/9"
+        "5",
+        "five",
+        "5/10"
        ],
-       "paper_answer": "2/3 = 6/9",
-       "read_aloud": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G3-rung-A-2.png",
-       "step": "g3-equivalent-fraction-families",
-       "step_title": "Equivalent fraction families",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G3_Equivalent_fraction_families",
-        "title": "Equivalent fraction families",
-        "url": "/lessons/g3-equivalent-fraction-families/",
-        "problem": "Exit ticket 1"
-       }
+       "read_aloud": "One half equals how many tenths? Find the missing number.",
+       "picture": "Two bars the same length: the top bar in halves with 1 half shaded; the bottom bar the same with each half split by dashed lines into 5 small parts, left blank to shade",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G3-A2.png",
+       "source_lesson": "g3-equivalent-fraction-families"
       },
       {
-       "id": "STRAND_fractions-decimals-percentages_G3-rung-A-3",
-       "n": 10,
+       "id": "FDP-G3-A3",
+       "n": 3,
        "ccss": [
-        "3.NF.A.2"
+        "3.NF.A.1",
+        "3.NF.A.3.C"
        ],
-       "prompt": "How many equal intervals from 0 to 1? What is each interval?",
-       "form_prompt": "How many equal intervals from 0 to 1? What is each interval? There are ___ equal intervals.",
-       "form": "as on paper",
-       "help": "Say: \"How many equal intervals from 0 to 1? What is each interval?\" Point to the picture. Read the answer line: \"There are blank equal intervals.\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Write the missing fraction at the question mark.",
+       "form_prompt": "Write the missing fraction at the question mark.",
+       "help": "The number line goes from 0 to 2. Each whole is split into thirds. Write the missing fraction at the question mark.",
+       "kind": "fraction",
        "choices": [],
-       "answer": "4 equal intervals",
+       "answer": "5/3",
        "accept": [
-        "4 equal intervals"
+        "5/3",
+        "5 / 3",
+        "10/6",
+        "10 / 6",
+        "1 2/3",
+        "1 and 2/3",
+        "1 4/6",
+        "1 and 4/6",
+        "one and two thirds",
+        "five thirds"
        ],
-       "paper_answer": "4 equal intervals",
-       "read_aloud": "Say: \"How many equal intervals from 0 to 1? What is each interval?\" Point to the picture. Read the answer line: \"There are blank equal intervals.\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G3-rung-A-3.png",
-       "step": "g3-fractions-on-a-number-line",
-       "step_title": "Fractions on a number line",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G3_Fractions_on_a_number_line",
-        "title": "Fractions on a number line",
-        "url": "/lessons/g3-fractions-on-a-number-line/",
-        "problem": "You Do 1"
-       }
+       "read_aloud": "The number line goes from 0 to 2. Each whole is split into thirds. Write the missing fraction at the question mark.",
+       "picture": "A number line from 0 to 2 with each whole split into thirds; 1 and 2 written above the line; 1/3, 2/3 and 4/3 written under their marks; an empty box under the mark for 5/3",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G3-A3.png",
+       "source_lesson": "g3-understand-improper-fractions"
       }
      ]
     },
@@ -545,100 +428,78 @@
      "title": "Grade 4",
      "items": [
       {
-       "id": "STRAND_fractions-decimals-percentages_G4-rung-A-1",
-       "n": 11,
+       "id": "FDP-G4-A1",
+       "n": 1,
+       "ccss": [
+        "4.NF.A.1"
+       ],
+       "prompt": "Find the missing number in 4/5 = ___/15.",
+       "form_prompt": "Find the missing number in 4/5 = ___/15.",
+       "help": "Four fifths equals how many fifteenths? Find the missing number.",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12",
+        "twelve",
+        "12/15"
+       ],
+       "read_aloud": "Four fifths equals how many fifteenths? Find the missing number.",
+       "picture": "Two bars the same length: the top bar in fifths with 4 fifths shaded; the bottom bar the same with each fifth split by dashed lines into 3 small parts, shaded the same",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G4-A1.png",
+       "source_lesson": "g4-find-fractions-equivalent-to-a-non-unit-fraction"
+      },
+      {
+       "id": "FDP-G4-A2",
+       "n": 2,
        "ccss": [
         "4.NF.B.3"
        ],
-       "prompt": "Convert 2 1/4 to an improper fraction.",
-       "form_prompt": "Convert 2 1/4 to an improper fraction.",
-       "form": "as on paper",
-       "help": "Say: \"Convert 2 1/4 to an improper fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "prompt": "Add 5/8 and 6/8.",
+       "form_prompt": "Add 5/8 and 6/8.",
+       "help": "Add five eighths and six eighths. What is the total?",
        "kind": "fraction",
        "choices": [],
-       "answer": "9/4",
+       "answer": "11/8",
        "accept": [
-        "9/4"
+        "11/8",
+        "11 / 8",
+        "1 3/8",
+        "1 and 3/8",
+        "22/16",
+        "1 6/16",
+        "eleven eighths",
+        "one and three eighths"
        ],
-       "paper_answer": "9/4",
-       "read_aloud": "Say: \"Convert 2 1/4 to an improper fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G4-rung-A-1.png",
-       "step": "g4-convert-mixed-numbers-to-improper-fractions",
-       "step_title": "Convert mixed numbers to improper fractions",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G4_Convert_mixed_numbers_to_improper_fractions",
-        "title": "Convert mixed numbers to improper fractions",
-        "url": "/lessons/g4-convert-mixed-numbers-to-improper-fractions/",
-        "problem": "Exit ticket 1"
-       }
+       "read_aloud": "Add five eighths and six eighths. What is the total?",
+       "picture": "Two bars in eighths: 5 eighths shaded in one color then 6 more eighths in a second color, running on into the second bar; below: 5/8 + 6/8 = ___/8 = ___",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G4-A2.png",
+       "source_lesson": "g4-add-and-subtract-fractions-with-the-same-denominator"
       },
       {
-       "id": "STRAND_fractions-decimals-percentages_G4-rung-A-2",
-       "n": 12,
+       "id": "FDP-G4-A3",
+       "n": 3,
        "ccss": [
-        "4.NF.B.4"
+        "4.NF.C.7"
        ],
-       "prompt": "Use the bar. Complete.",
-       "form_prompt": "Use the bar. Complete. 2/7 × 3 = (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Use the bar. Complete.\" Point to the picture. Read the answer line: \"2/7 × 3 = blank /\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
-       "choices": [],
-       "answer": "6/7",
+       "prompt": "Circle the greater number.",
+       "form_prompt": "Choose the greater number.",
+       "help": "Look at the place value chart. Which number is greater, 0.6 or 0.58? Circle it.",
+       "kind": "choice",
+       "choices": [
+        "0.6",
+        "0.58"
+       ],
+       "answer": "0.6",
        "accept": [
-        "6/7"
+        "0.6",
+        ".6",
+        "0.60"
        ],
-       "paper_answer": "6/7",
-       "read_aloud": "Say: \"Use the bar. Complete.\" Point to the picture. Read the answer line: \"2/7 × 3 = blank /\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G4-rung-A-2.png",
-       "step": "g4-multiply-a-non-unit-fraction-by-an-integer",
-       "step_title": "Multiply a non-unit fraction by an integer",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
-        "title": "Multiply a non-unit fraction by an integer",
-        "url": "/lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
-        "problem": "You Do 1"
-       }
-      },
-      {
-       "id": "STRAND_fractions-decimals-percentages_G4-rung-A-3",
-       "n": 13,
-       "ccss": [
-        "4.NF.C.6"
-       ],
-       "prompt": "Write 4/100 as a decimal. Write 0.08 as a fraction.",
-       "form_prompt": "Write 4/100 as a decimal. Write 0.08 as a fraction. 4/100 = (a) ___ 0.08 = (b) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Write 4/100 as a decimal. Write 0.08 as a fraction.\" Read the answer line: \"4/100 = blank 0.08 = blank /\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
-       "choices": [],
-       "answer": "0.04 and 8/100",
-       "accept": [
-        "0.04 and 8/100"
-       ],
-       "paper_answer": "0.04 and 8/100",
-       "read_aloud": "Say: \"Write 4/100 as a decimal. Write 0.08 as a fraction.\" Read the answer line: \"4/100 = blank 0.08 = blank /\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G4-rung-A-3.png",
-       "step": "g4-equivalent-fractions-and-decimals-hundredths",
-       "step_title": "Equivalent fractions and decimals (hundredths)",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
-        "title": "Equivalent fractions and decimals (hundredths)",
-        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "problem": "Exit ticket 1"
-       }
+       "read_aloud": "Look at the place value chart. Which number is greater, 0.6 or 0.58? Circle it.",
+       "picture": "A place value chart with columns Ones, tenths, hundredths: 0.6 in the top row with a red placeholder 0 in the hundredths, 0.58 in the row below, decimal points lined up",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G4-A3.png",
+       "source_lesson": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places"
       }
      ]
     },
@@ -647,101 +508,72 @@
      "title": "Grade 5",
      "items": [
       {
-       "id": "STRAND_fractions-decimals-percentages_G5-rung-A-1",
-       "n": 14,
+       "id": "FDP-G5-A1",
+       "n": 1,
        "ccss": [
-        "5.NBT.A.3.A"
+        "4.NF.A.1"
        ],
-       "prompt": "Write the number.",
-       "form_prompt": "Write the number. 4 + 0.3 + 0.04 = ___",
-       "form": "as on paper",
-       "help": "Say: \"Write the number.\" Read the answer line: \"4 + 0.3 + 0.04 = blank\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
+       "prompt": "Simplify 6/8.",
+       "form_prompt": "Simplify 6/8.",
+       "help": "Simplify six eighths. Write it in its simplest form.",
+       "kind": "fraction",
        "choices": [],
-       "answer": "4.34",
+       "answer": "3/4",
        "accept": [
-        "4.34"
+        "3/4",
+        "3 / 4",
+        "three quarters",
+        "three fourths"
        ],
-       "paper_answer": "4.34",
-       "read_aloud": "Say: \"Write the number.\" Read the answer line: \"4 + 0.3 + 0.04 = blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G5-rung-A-1.png",
-       "step": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
-       "step_title": "Read and write decimals to thousandths in word form and expanded form",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G5_Read_write_decimals_thousandths",
-        "title": "Read and write decimals to thousandths in word form and expanded form",
-        "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
-        "problem": "You Do 3"
-       }
+       "read_aloud": "Simplify six eighths. Write it in its simplest form.",
+       "picture": "Two fraction bars the same length: a bar of eighths with 6 shaded, labeled 6/8, above a bar of quarters with 3 shaded, labeled ?; below: 6/8 = ___/___",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G5-A1.png",
+       "source_lesson": "g5-equivalent-fractions-and-simplifying"
       },
       {
-       "id": "STRAND_fractions-decimals-percentages_G5-rung-A-2",
-       "n": 15,
+       "id": "FDP-G5-A2",
+       "n": 2,
        "ccss": [
-        "5.NBT.B.7"
+        "5.NF.A.1"
        ],
-       "prompt": "Use short division: 11.2 ÷ 8",
-       "form_prompt": "Use short division: 11.2 ÷ 8 11.2 ÷ 8 = ___",
-       "form": "as on paper",
-       "help": "Say: \"Use short division: 11.2 ÷ 8\" Point to the picture. Read the answer line: \"11.2 ÷ 8 = blank\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
+       "prompt": "Add 1/3 and 1/5.",
+       "form_prompt": "Add 1/3 and 1/5.",
+       "help": "Add one third and one fifth. What is the total?",
+       "kind": "fraction",
        "choices": [],
-       "answer": "1.4",
+       "answer": "8/15",
        "accept": [
-        "1.4"
+        "8/15",
+        "8 / 15",
+        "16/30",
+        "16 / 30",
+        "eight fifteenths"
        ],
-       "paper_answer": "1.4",
-       "read_aloud": "Say: \"Use short division: 11.2 ÷ 8\" Point to the picture. Read the answer line: \"11.2 ÷ 8 = blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G5-rung-A-2.png",
-       "step": "g5-divide-decimals-by-integers",
-       "step_title": "Divide decimals by integers",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G5_Divide_decimals_by_integers",
-        "title": "Divide decimals by integers",
-        "url": "/lessons/g5-divide-decimals-by-integers/",
-        "problem": "You Do 4"
-       }
+       "read_aloud": "Add one third and one fifth. What is the total?",
+       "picture": "The multiples of 3 and of 5 in 2 rows with 15 ringed; then a working grid: 1/3 = ___/15, 1/5 = ___/15, ___/15 + ___/15 = ___/15",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G5-A2.png",
+       "source_lesson": "g5-add-and-subtract-any-two-fractions"
       },
       {
-       "id": "STRAND_fractions-decimals-percentages_G5-rung-A-3",
-       "n": 16,
+       "id": "FDP-G5-A3",
+       "n": 3,
        "ccss": [
-        "5.NF.B.7",
-        "5.NF.B.7.B"
+        "5.NBT.A.2"
        ],
-       "prompt": "Count the jumps of 1/5 from 0 to 6.",
-       "form_prompt": "Count the jumps of 1/5 from 0 to 6. 6 ÷ 1/5 = ___",
-       "form": "as on paper",
-       "help": "Say: \"Count the jumps of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
+       "prompt": "Work out 36.5 ÷ 10².",
+       "form_prompt": "Work out 36.5 ÷ 10².",
+       "help": "Work out 36.5 divided by 10 squared. 10 squared is 100.",
        "kind": "number",
        "choices": [],
-       "answer": "30",
+       "answer": "0.365",
        "accept": [
-        "30"
+        "0.365",
+        ".365"
        ],
-       "paper_answer": "30",
-       "read_aloud": "Say: \"Count the jumps of 1/5 from 0 to 6.\" Point to the picture. Read the answer line: \"6 ÷ 1/5 = blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G5-rung-A-3.png",
-       "step": "g5-divide-a-whole-number-by-a-unit-fraction",
-       "step_title": "Divide a whole number by a unit fraction",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G5_Divide_whole_by_unit_fraction",
-        "title": "Divide a whole number by a unit fraction",
-        "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
-        "problem": "You Do 4"
-       }
+       "read_aloud": "Work out 36.5 divided by 10 squared. 10 squared is 100.",
+       "picture": "A place value chart (Tens, Ones, tenths, hundredths, thousandths) with 36.5 in the top row, an arrow from each digit 2 places to the right, the bottom row empty to write in; the label ÷ 10²",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G5-A3.png",
+       "source_lesson": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
       }
      ]
     }
@@ -751,43 +583,157 @@
    "name": "Form B",
    "sections": [
     {
+     "grade": "PK",
+     "title": "PK4",
+     "items": [
+      {
+       "id": "FDP-PK-B1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the strawberries.",
+       "form_prompt": "Count the strawberries.",
+       "help": "Count the strawberries. How many strawberries are there?",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7",
+        "seven"
+       ],
+       "read_aloud": "Count the strawberries. How many strawberries are there?",
+       "picture": "7 strawberries in one row, well spaced, same size; an answer box below",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-PK-B1.png",
+       "source_lesson": "pk-explore-sharing"
+      },
+      {
+       "id": "FDP-PK-B2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "How many cookies does each teddy get?",
+       "form_prompt": "Share 12 cookies equally between 3 teddies. How many cookies does each teddy get?",
+       "help": "Share 12 cookies between 3 teddies. How many cookies does each teddy get?",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4",
+        "four",
+        "4 cookies",
+        "4cookies"
+       ],
+       "read_aloud": "Share 12 cookies between 3 teddies. How many cookies does each teddy get?",
+       "picture": "A pile of 12 cookies (rows of 5) above 3 teddies, each teddy with an empty plate; answer box: each teddy gets",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-PK-B2.png",
+       "source_lesson": "pk-sharing"
+      },
+      {
+       "id": "FDP-PK-B3",
+       "n": 3,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Circle yes if the plates are fair.",
+       "form_prompt": "Look at the 2 plates. Are they fair (the same on each plate)?",
+       "help": "Look at the 2 plates. Is it fair? Circle yes or no.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes",
+        "y",
+        "fair"
+       ],
+       "read_aloud": "Look at the 2 plates. Is it fair? Circle yes or no.",
+       "picture": "2 plates side by side in one frame: 4 apples on each plate; a thumbs up (yes) and a thumbs down (no) to circle",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-PK-B3.png",
+       "source_lesson": "pk-explore-sharing"
+      }
+     ]
+    },
+    {
      "grade": "K",
      "title": "Kindergarten",
      "items": [
       {
-       "id": "STRAND_fractions-decimals-percentages_K-rung-B-1",
+       "id": "FDP-K-B1",
        "n": 1,
        "ccss": [
-        "K.CC.C.6"
+        "K.G.B.6"
        ],
-       "prompt": "Are the groups equal? Circle.",
-       "form_prompt": "Are the groups equal? Circle.",
-       "form": "as on paper",
-       "help": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"equal\", \"not equal\". The child may point, say or write the answer. Record what they show.",
+       "prompt": "Circle the circle that shows a half.",
+       "form_prompt": "Choose the circle that shows a half.",
+       "help": "Look at the 2 circles. Which circle shows a half? Circle A or B.",
        "kind": "choice",
        "choices": [
-        "equal",
-        "not equal"
+        "A",
+        "B"
        ],
-       "answer": "equal",
+       "answer": "B",
        "accept": [
-        "equal"
+        "B",
+        "b"
        ],
-       "paper_answer": "equal",
-       "read_aloud": "Say: \"Are the groups equal? Circle.\" Point to the picture. Read the choices: \"equal\", \"not equal\". The child may point, say or write the answer. Record what they show.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_K-rung-B-1.png",
-       "step": "k-equal-parts",
-       "step_title": "Equal parts",
-       "role": "prerequisite",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "K_Equal_parts",
-        "title": "Equal parts",
-        "url": "/lessons/k-equal-parts/",
-        "problem": "You Do 2"
-       }
+       "read_aloud": "Look at the 2 circles. Which circle shows a half? Circle A or B.",
+       "picture": "2 circles labeled A and B, each cut by an up-and-down line with one part shaded: A is cut off the middle (to the right), B is cut through the middle",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-K-B1.png",
+       "source_lesson": "k-recognise-a-half-of-an-object-or-a-shape"
+      },
+      {
+       "id": "FDP-K-B2",
+       "n": 2,
+       "ccss": [
+        "K.OA.A.3"
+       ],
+       "prompt": "Share 8 cookies into 2 groups.",
+       "form_prompt": "Share 8 cookies into 2 equal groups. How many cookies are in each group?",
+       "help": "Here are 8 cookies. Share them into 2 equal groups. Half of 8 is how many?",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4",
+        "four",
+        "4 cookies",
+        "4cookies"
+       ],
+       "read_aloud": "Here are 8 cookies. Share them into 2 equal groups. Half of 8 is how many?",
+       "picture": "8 cookies in 2 rows on the left, an arrow, 2 empty plates on the right; frame: Half of 8 is ___.",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-K-B2.png",
+       "source_lesson": "k-find-a-half-of-a-quantity"
+      },
+      {
+       "id": "FDP-K-B3",
+       "n": 3,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "prompt": "Circle yes or no: is the square split in half?",
+       "form_prompt": "Choose yes or no: is the square split in half?",
+       "help": "Look at the square. Is it split in half? Circle yes or no. Then circle equal or not equal.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no",
+        "n",
+        "no, not equal"
+       ],
+       "read_aloud": "Look at the square. Is it split in half? Circle yes or no. Then circle equal or not equal.",
+       "picture": "One green square cut by a line straight across, well below the middle (2 unequal parts); Yes and No to circle, then equal and not equal to circle",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-K-B3.png",
+       "source_lesson": "k-find-a-half-of-an-object-or-a-shape"
       }
      ]
     },
@@ -796,106 +742,76 @@
      "title": "Grade 1",
      "items": [
       {
-       "id": "STRAND_fractions-decimals-percentages_G1-rung-B-1",
+       "id": "FDP-G1-B1",
+       "n": 1,
+       "ccss": [
+        "1.G.A.3"
+       ],
+       "prompt": "Circle yes or no: are the 4 parts equal?",
+       "form_prompt": "Choose yes or no: are the 4 parts equal?",
+       "help": "Look at the rectangle. It has 4 parts. Are the parts equal? Circle yes or no.",
+       "kind": "choice",
+       "choices": [
+        "Yes",
+        "No"
+       ],
+       "answer": "Yes",
+       "accept": [
+        "Yes",
+        "yes",
+        "y"
+       ],
+       "read_aloud": "Look at the rectangle. It has 4 parts. Are the parts equal? Circle yes or no.",
+       "picture": "A rectangle split into 4 strips of the same width, no parts shaded; Yes and No to circle below",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G1-B1.png",
+       "source_lesson": "g1-recognise-a-quarter"
+      },
+      {
+       "id": "FDP-G1-B2",
        "n": 2,
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "Circle equal or unequal.",
-       "form_prompt": "Circle equal or unequal. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Circle equal or unequal.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "kind": "number",
+       "prompt": "Write the fraction that is shaded.",
+       "form_prompt": "Write the fraction that is shaded.",
+       "help": "Look at the rectangle. It has 3 equal parts. 1 part is shaded. Write the fraction that is shaded.",
+       "kind": "fraction",
        "choices": [],
-       "answer": "1",
+       "answer": "1/3",
        "accept": [
-        "1"
+        "1/3",
+        "1 / 3",
+        "one third",
+        "a third",
+        "2/6",
+        "2 / 6"
        ],
-       "paper_answer": "Unequal",
-       "read_aloud": "Say: \"Circle equal or unequal.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G1-rung-B-1.png",
-       "step": "g1-equal-and-unequal-parts",
-       "step_title": "Equal and unequal parts",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G1_Equal_and_unequal_parts",
-        "title": "Equal and unequal parts",
-        "url": "/lessons/g1-equal-and-unequal-parts/",
-        "problem": "Exit ticket 2"
-       }
+       "read_aloud": "Look at the rectangle. It has 3 equal parts. 1 part is shaded. Write the fraction that is shaded.",
+       "picture": "A long rectangle split into 3 equal strips, the first strip shaded; a fraction box below",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G1-B2.png",
+       "source_lesson": "g1-unit-fractions"
       },
       {
-       "id": "STRAND_fractions-decimals-percentages_G1-rung-B-2",
+       "id": "FDP-G1-B3",
        "n": 3,
        "ccss": [
         "1.G.A.3"
        ],
-       "prompt": "How much is shaded? Circle it.",
-       "form_prompt": "How much is shaded? Circle it.",
-       "form": "as on paper",
-       "help": "Say: \"How much is shaded? Circle it.\" Point to the picture. Read the choices: \"one quarter\", \"one whole\", \"two quarters\", \"one half\". Do not read out numbers that are only in the picture.",
-       "kind": "choice",
-       "choices": [
-        "one quarter",
-        "one whole",
-        "two quarters",
-        "one half"
-       ],
-       "answer": "one half",
-       "accept": [
-        "one half"
-       ],
-       "paper_answer": "one half",
-       "read_aloud": "Say: \"How much is shaded? Circle it.\" Point to the picture. Read the choices: \"one quarter\", \"one whole\", \"two quarters\", \"one half\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G1-rung-B-2.png",
-       "step": "g1-recognise-a-half",
-       "step_title": "Recognize a half",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "source_lesson": {
-        "id": "G1_Recognise_a_half",
-        "title": "Recognize a half",
-        "url": "/lessons/g1-recognise-a-half/",
-        "problem": "You Do 4"
-       }
-      },
-      {
-       "id": "STRAND_fractions-decimals-percentages_G1-rung-B-3",
-       "n": 4,
-       "ccss": [
-        "1.G.A.3"
-       ],
-       "prompt": "Does this show a quarter? Circle.",
-       "form_prompt": "Does this show a quarter? Circle.",
-       "form": "as on paper",
-       "help": "Say: \"Does this show a quarter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Find the whole when 1/4 is 6.",
+       "form_prompt": "Find the whole when 1/4 is 6.",
+       "help": "Look at the bar. It has 4 equal parts. One quarter is 6. Find the whole.",
+       "kind": "number",
        "choices": [],
-       "answer": "No",
+       "answer": "24",
        "accept": [
-        "No",
-        "no"
+        "24",
+        "twenty-four",
+        "twenty four"
        ],
-       "paper_answer": "No",
-       "read_aloud": "Say: \"Does this show a quarter? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G1-rung-B-3.png",
-       "step": "g1-recognise-a-quarter",
-       "step_title": "Recognize a quarter",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G1_Recognise_a_quarter",
-        "title": "Recognize a quarter",
-        "url": "/lessons/g1-recognise-a-quarter/",
-        "problem": "Exit ticket 2"
-       }
+       "read_aloud": "Look at the bar. It has 4 equal parts. One quarter is 6. Find the whole.",
+       "picture": "A bar model of 4 equal boxes: the first box shows the number 6, the other 3 boxes are empty, a brace above with a ? box for the whole; frame 1/4 of ___ = 6",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G1-B3.png",
+       "source_lesson": "g1-find-the-whole"
       }
      ]
     },
@@ -904,104 +820,80 @@
      "title": "Grade 2",
      "items": [
       {
-       "id": "STRAND_fractions-decimals-percentages_G2-rung-B-1",
-       "n": 5,
-       "ccss": [
-        "2.G.A.2"
-       ],
-       "prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.",
-       "form_prompt": "1. Draw lines to make 2 rows and 2 columns. 2. Count the squares. ___ squares",
-       "form": "as on paper",
-       "help": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4 squares",
-       "read_aloud": "Say: \"1. Draw lines to make 2 rows and 2 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G2-rung-B-1.png",
-       "step": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
-       "step_title": "Partition a rectangle into rows and columns of squares",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G2_Partition_rectangle_rows_columns_squares",
-        "title": "Partition a rectangle into rows and columns of squares",
-        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "problem": "You Do 2"
-       }
-      },
-      {
-       "id": "STRAND_fractions-decimals-percentages_G2-rung-B-2",
-       "n": 6,
-       "ccss": [
-        "2.G.A.2"
-       ],
-       "prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.",
-       "form_prompt": "1. Draw lines to make 2 rows and 4 columns. 2. Count the squares. ___ squares",
-       "form": "as on paper",
-       "help": "Say: \"1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
-       "choices": [],
-       "answer": "8",
-       "accept": [
-        "8"
-       ],
-       "paper_answer": "8 squares",
-       "read_aloud": "Say: \"1. Draw lines to make 2 rows and 4 columns. 2. Count the squares.\" Point to the picture. Read the answer line: \"blank squares\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G2-rung-B-2.png",
-       "step": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
-       "step_title": "Partition a rectangle into rows and columns of squares",
-       "role": "another problem",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G2_Partition_rectangle_rows_columns_squares",
-        "title": "Partition a rectangle into rows and columns of squares",
-        "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
-        "problem": "Exit ticket 1"
-       }
-      },
-      {
-       "id": "STRAND_fractions-decimals-percentages_G2-rung-B-3",
-       "n": 7,
+       "id": "FDP-G2-B1",
+       "n": 1,
        "ccss": [
         "2.G.A.3"
        ],
-       "prompt": "1 half is shaded. How much more makes 1 whole?",
-       "form_prompt": "1 half is shaded. How much more makes 1 whole?",
-       "form": "as on paper",
-       "help": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
+       "prompt": "Circle the word for the shaded part.",
+       "form_prompt": "Choose the word for the shaded part.",
+       "help": "Look at the bar. 1 of 4 equal parts is shaded. Circle the word: a third or a quarter?",
        "kind": "choice",
        "choices": [
-        "1 third",
-        "1 half",
-        "2 halves"
+        "a third",
+        "a quarter"
        ],
-       "answer": "1 half",
+       "answer": "a quarter",
        "accept": [
-        "1 half"
+        "a quarter",
+        "quarter",
+        "one quarter",
+        "a fourth",
+        "one fourth",
+        "1/4"
        ],
-       "paper_answer": "1 half",
-       "read_aloud": "Say: \"1 half is shaded. How much more makes 1 whole?\" Point to the picture. Read the choices: \"1 third\", \"1 half\", \"2 halves\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G2-rung-B-3.png",
-       "step": "g2-understand-the-whole",
-       "step_title": "Understand the whole",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change, choices in a new order",
-       "source_lesson": {
-        "id": "G2_Understand_the_whole",
-        "title": "Understand the whole",
-        "url": "/lessons/g2-understand-the-whole/",
-        "problem": "Exit ticket 2"
-       }
+       "read_aloud": "Look at the bar. 1 of 4 equal parts is shaded. Circle the word: a third or a quarter?",
+       "picture": "One bar split into 4 equal parts with 1 part shaded; the words a third and a quarter to circle",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G2-B1.png",
+       "source_lesson": "g2-understand-the-whole"
+      },
+      {
+       "id": "FDP-G2-B2",
+       "n": 2,
+       "ccss": [
+        "2.G.A.3"
+       ],
+       "prompt": "Shade more parts to make 1 whole.",
+       "form_prompt": "The bar has 4 equal parts and 3 are shaded. How many more quarters do you shade to make 1 whole?",
+       "help": "Look at the bar. 3 quarters are shaded. Shade more parts to make 1 whole. How many more quarters do you shade?",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1",
+        "one",
+        "1 quarter",
+        "1 more quarter",
+        "one quarter",
+        "one fourth"
+       ],
+       "read_aloud": "Look at the bar. 3 quarters are shaded. Shade more parts to make 1 whole. How many more quarters do you shade?",
+       "picture": "One bar split into 4 equal parts with 3 parts shaded, the last part blank to shade; frame: I shade ___ more quarters.",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G2-B2.png",
+       "source_lesson": "g2-understand-the-whole"
+      },
+      {
+       "id": "FDP-G2-B3",
+       "n": 3,
+       "ccss": [
+        "2.G.A.2"
+       ],
+       "prompt": "Count all the squares in the rectangle.",
+       "form_prompt": "Count all the squares in the rectangle.",
+       "help": "Look at the rectangle. Count the rows. Count the squares in one row. How many squares are there in all?",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
+       "accept": [
+        "18",
+        "eighteen",
+        "18 squares",
+        "3 rows of 6"
+       ],
+       "read_aloud": "Look at the rectangle. Count the rows. Count the squares in one row. How many squares are there in all?",
+       "picture": "A rectangle of same-size squares: 3 rows of 6, all lines drawn; frames: ___ rows, ___ in each row, ___ squares",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G2-B3.png",
+       "source_lesson": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
       }
      ]
     },
@@ -1010,101 +902,81 @@
      "title": "Grade 3",
      "items": [
       {
-       "id": "STRAND_fractions-decimals-percentages_G3-rung-B-1",
-       "n": 8,
+       "id": "FDP-G3-B1",
+       "n": 1,
        "ccss": [
         "3.NF.A.1"
        ],
-       "prompt": "Shade more parts to make 1 whole.",
-       "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "help": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
+       "prompt": "How many eighths make 1 whole?",
+       "form_prompt": "How many eighths make 1 whole?",
+       "help": "Look at the bar. It is 1 whole. How many eighths make 1 whole?",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "8",
        "accept": [
-        "1"
+        "8",
+        "eight",
+        "8 eighths",
+        "8eighths"
        ],
-       "paper_answer": "1",
-       "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G3-rung-B-1.png",
-       "step": "g3-understand-the-whole",
-       "step_title": "Understand the whole",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G3_Understand_the_whole",
-        "title": "Understand the whole",
-        "url": "/lessons/g3-understand-the-whole/",
-        "problem": "You Do 4"
-       }
+       "read_aloud": "Look at the bar. It is 1 whole. How many eighths make 1 whole?",
+       "picture": "One plain bar (1 whole) split into 8 equal parts, none shaded; frames: ___ parts, each part is ___",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G3-B1.png",
+       "source_lesson": "g3-understand-the-whole"
       },
       {
-       "id": "STRAND_fractions-decimals-percentages_G3-rung-B-2",
-       "n": 9,
+       "id": "FDP-G3-B2",
+       "n": 2,
        "ccss": [
         "3.NF.A.3.B"
        ],
-       "prompt": "Write one fraction equal to 4/6.",
-       "form_prompt": "Write one fraction equal to 4/6. Type the 2 answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Find the missing number in 2/3 = ___/15.",
+       "form_prompt": "Find the missing number in 2/3 = ___/15.",
+       "help": "Two thirds equals how many fifteenths? Find the missing number.",
+       "kind": "number",
        "choices": [],
-       "answer": "2/3; 6/9",
+       "answer": "10",
        "accept": [
-        "2/3; 6/9",
-        "2/3, 6/9"
+        "10",
+        "ten",
+        "10/15"
        ],
-       "paper_answer": "2/3 or 8/12",
-       "read_aloud": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G3-rung-B-2.png",
-       "step": "g3-equivalent-fraction-families",
-       "step_title": "Equivalent fraction families",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G3_Equivalent_fraction_families",
-        "title": "Equivalent fraction families",
-        "url": "/lessons/g3-equivalent-fraction-families/",
-        "problem": "Exit ticket 2"
-       }
+       "read_aloud": "Two thirds equals how many fifteenths? Find the missing number.",
+       "picture": "Two bars the same length: the top bar in thirds with 2 thirds shaded; the bottom bar the same with each third split by dashed lines into 5 small parts, shaded the same",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G3-B2.png",
+       "source_lesson": "g3-equivalent-fraction-families"
       },
       {
-       "id": "STRAND_fractions-decimals-percentages_G3-rung-B-3",
-       "n": 10,
+       "id": "FDP-G3-B3",
+       "n": 3,
        "ccss": [
-        "3.NF.A.2"
+        "3.NF.A.1",
+        "3.NF.A.3.C"
        ],
-       "prompt": "How many equal intervals from 0 to 1? What is each interval?",
-       "form_prompt": "How many equal intervals from 0 to 1? What is each interval? There are ___ equal intervals.",
-       "form": "as on paper",
-       "help": "Say: \"How many equal intervals from 0 to 1? What is each interval?\" Point to the picture. Read the answer line: \"There are blank equal intervals.\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
+       "prompt": "Write the missing fraction at the question mark.",
+       "form_prompt": "Write the missing fraction at the question mark.",
+       "help": "The number line goes from 0 to 2. Each whole is split into quarters. Write the missing fraction at the question mark.",
+       "kind": "fraction",
        "choices": [],
-       "answer": "8 equal intervals",
+       "answer": "7/4",
        "accept": [
-        "8 equal intervals"
+        "7/4",
+        "7 / 4",
+        "14/8",
+        "14 / 8",
+        "1 3/4",
+        "1 and 3/4",
+        "1 6/8",
+        "1 and 6/8",
+        "one and three quarters",
+        "one and three fourths",
+        "seven quarters",
+        "seven fourths"
        ],
-       "paper_answer": "8 equal intervals",
-       "read_aloud": "Say: \"How many equal intervals from 0 to 1? What is each interval?\" Point to the picture. Read the answer line: \"There are blank equal intervals.\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G3-rung-B-3.png",
-       "step": "g3-fractions-on-a-number-line",
-       "step_title": "Fractions on a number line",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G3_Fractions_on_a_number_line",
-        "title": "Fractions on a number line",
-        "url": "/lessons/g3-fractions-on-a-number-line/",
-        "problem": "You Do 1"
-       }
+       "read_aloud": "The number line goes from 0 to 2. Each whole is split into quarters. Write the missing fraction at the question mark.",
+       "picture": "A number line from 0 to 2 with each whole split into quarters; 1 and 2 written above the line; 1/4, 2/4, 3/4 and 5/4 written under their marks; an empty box under the mark for 7/4",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G3-B3.png",
+       "source_lesson": "g3-understand-improper-fractions"
       }
      ]
     },
@@ -1113,100 +985,77 @@
      "title": "Grade 4",
      "items": [
       {
-       "id": "STRAND_fractions-decimals-percentages_G4-rung-B-1",
-       "n": 11,
+       "id": "FDP-G4-B1",
+       "n": 1,
+       "ccss": [
+        "4.NF.A.1"
+       ],
+       "prompt": "Find the missing number in 3/7 = ___/21.",
+       "form_prompt": "Find the missing number in 3/7 = ___/21.",
+       "help": "Three sevenths equals how many twenty-firsts? Find the missing number.",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9",
+        "nine",
+        "9/21"
+       ],
+       "read_aloud": "Three sevenths equals how many twenty-firsts? Find the missing number.",
+       "picture": "Two bars the same length: the top bar in sevenths with 3 sevenths shaded; the bottom bar the same with each seventh split by dashed lines into 3 small parts, shaded the same",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G4-B1.png",
+       "source_lesson": "g4-find-fractions-equivalent-to-a-non-unit-fraction"
+      },
+      {
+       "id": "FDP-G4-B2",
+       "n": 2,
        "ccss": [
         "4.NF.B.3"
        ],
-       "prompt": "Convert 2 3/4 to an improper fraction.",
-       "form_prompt": "Convert 2 3/4 to an improper fraction.",
-       "form": "as on paper",
-       "help": "Say: \"Convert 2 3/4 to an improper fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "prompt": "Add 5/7 and 6/7.",
+       "form_prompt": "Add 5/7 and 6/7.",
+       "help": "Add five sevenths and six sevenths. What is the total?",
        "kind": "fraction",
        "choices": [],
-       "answer": "11/4",
+       "answer": "11/7",
        "accept": [
-        "11/4"
+        "11/7",
+        "11 / 7",
+        "1 4/7",
+        "1 and 4/7",
+        "22/14",
+        "1 8/14",
+        "eleven sevenths",
+        "one and four sevenths"
        ],
-       "paper_answer": "11/4",
-       "read_aloud": "Say: \"Convert 2 3/4 to an improper fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G4-rung-B-1.png",
-       "step": "g4-convert-mixed-numbers-to-improper-fractions",
-       "step_title": "Convert mixed numbers to improper fractions",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G4_Convert_mixed_numbers_to_improper_fractions",
-        "title": "Convert mixed numbers to improper fractions",
-        "url": "/lessons/g4-convert-mixed-numbers-to-improper-fractions/",
-        "problem": "You Do 1"
-       }
+       "read_aloud": "Add five sevenths and six sevenths. What is the total?",
+       "picture": "Two bars in sevenths: 5 sevenths shaded in one color then 6 more sevenths in a second color, running on into the second bar; below: 5/7 + 6/7 = ___/7 = ___",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G4-B2.png",
+       "source_lesson": "g4-add-and-subtract-fractions-with-the-same-denominator"
       },
       {
-       "id": "STRAND_fractions-decimals-percentages_G4-rung-B-2",
-       "n": 12,
+       "id": "FDP-G4-B3",
+       "n": 3,
        "ccss": [
-        "4.NF.B.4"
+        "4.NF.C.7"
        ],
-       "prompt": "Multiply.",
-       "form_prompt": "Multiply. 2/9 × 4 = (a) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Multiply.\" Read the answer line: \"2/9 × 4 = blank /\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
-       "choices": [],
-       "answer": "8/9",
+       "prompt": "Circle the greater number.",
+       "form_prompt": "Choose the greater number.",
+       "help": "Look at the place value chart. Which number is greater, 0.73 or 0.7? Circle it.",
+       "kind": "choice",
+       "choices": [
+        "0.73",
+        "0.7"
+       ],
+       "answer": "0.73",
        "accept": [
-        "8/9"
+        "0.73",
+        ".73"
        ],
-       "paper_answer": "8/9",
-       "read_aloud": "Say: \"Multiply.\" Read the answer line: \"2/9 × 4 = blank /\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G4-rung-B-2.png",
-       "step": "g4-multiply-a-non-unit-fraction-by-an-integer",
-       "step_title": "Multiply a non-unit fraction by an integer",
-       "role": "critical step",
-       "how": "as in the lesson, no number to change",
-       "source_lesson": {
-        "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
-        "title": "Multiply a non-unit fraction by an integer",
-        "url": "/lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
-        "problem": "Exit ticket 1"
-       }
-      },
-      {
-       "id": "STRAND_fractions-decimals-percentages_G4-rung-B-3",
-       "n": 13,
-       "ccss": [
-        "4.NF.C.6"
-       ],
-       "prompt": "Write 2/100 as a decimal. Write 0.04 as a fraction.",
-       "form_prompt": "Write 2/100 as a decimal. Write 0.04 as a fraction. 2/100 = (a) ___ 0.04 = (b) ___ / Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "help": "Say: \"Write 2/100 as a decimal. Write 0.04 as a fraction.\" Read the answer line: \"2/100 = blank 0.04 = blank /\". Do not read out numbers that are only in the picture.",
-       "kind": "text",
-       "choices": [],
-       "answer": "0.02 and 4/100",
-       "accept": [
-        "0.02 and 4/100"
-       ],
-       "paper_answer": "0.02 and 4/100",
-       "read_aloud": "Say: \"Write 2/100 as a decimal. Write 0.04 as a fraction.\" Read the answer line: \"2/100 = blank 0.04 = blank /\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G4-rung-B-3.png",
-       "step": "g4-equivalent-fractions-and-decimals-hundredths",
-       "step_title": "Equivalent fractions and decimals (hundredths)",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G4_Equivalent_fractions_and_decimals_hundredths",
-        "title": "Equivalent fractions and decimals (hundredths)",
-        "url": "/lessons/g4-equivalent-fractions-and-decimals-hundredths/",
-        "problem": "Exit ticket 1"
-       }
+       "read_aloud": "Look at the place value chart. Which number is greater, 0.73 or 0.7? Circle it.",
+       "picture": "A place value chart with columns Ones, tenths, hundredths: 0.73 in the top row, 0.7 in the row below with a red placeholder 0 in the hundredths, decimal points lined up",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G4-B3.png",
+       "source_lesson": "g4-order-and-compare-any-decimals-with-up-to-3-decimal-places"
       }
      ]
     },
@@ -1215,105 +1064,77 @@
      "title": "Grade 5",
      "items": [
       {
-       "id": "STRAND_fractions-decimals-percentages_G5-rung-B-1",
-       "n": 14,
+       "id": "FDP-G5-B1",
+       "n": 1,
        "ccss": [
-        "5.NBT.A.3.A"
+        "4.NF.A.1"
        ],
-       "prompt": "Write the number.",
-       "form_prompt": "Write the number. 4 + 0.2 + 0.04 = ___",
-       "form": "as on paper",
-       "help": "Say: \"Write the number.\" Read the answer line: \"4 + 0.2 + 0.04 = blank\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
+       "prompt": "Simplify 4/6.",
+       "form_prompt": "Simplify 4/6.",
+       "help": "Simplify four sixths. Write it in its simplest form.",
+       "kind": "fraction",
        "choices": [],
-       "answer": "4.24",
+       "answer": "2/3",
        "accept": [
-        "4.24"
+        "2/3",
+        "2 / 3",
+        "two thirds"
        ],
-       "paper_answer": "4.24",
-       "read_aloud": "Say: \"Write the number.\" Read the answer line: \"4 + 0.2 + 0.04 = blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G5-rung-B-1.png",
-       "step": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
-       "step_title": "Read and write decimals to thousandths in word form and expanded form",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G5_Read_write_decimals_thousandths",
-        "title": "Read and write decimals to thousandths in word form and expanded form",
-        "url": "/lessons/g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form/",
-        "problem": "You Do 3"
-       }
+       "read_aloud": "Simplify four sixths. Write it in its simplest form.",
+       "picture": "Two fraction bars the same length: a bar of sixths with 4 shaded, labeled 4/6, above a bar of thirds with 2 shaded, labeled ?; below: 4/6 = ___/___",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G5-B1.png",
+       "source_lesson": "g5-equivalent-fractions-and-simplifying"
       },
       {
-       "id": "STRAND_fractions-decimals-percentages_G5-rung-B-2",
-       "n": 15,
+       "id": "FDP-G5-B2",
+       "n": 2,
        "ccss": [
-        "5.NBT.B.7"
+        "5.NF.A.1"
        ],
-       "prompt": "Use short division: 23.2 ÷ 8",
-       "form_prompt": "Use short division: 23.2 ÷ 8 23.2 ÷ 8 = ___",
-       "form": "as on paper",
-       "help": "Say: \"Use short division: 23.2 ÷ 8\" Point to the picture. Read the answer line: \"23.2 ÷ 8 = blank\". Do not read out numbers that are only in the picture.",
-       "kind": "number",
+       "prompt": "Add 2/3 and 1/4.",
+       "form_prompt": "Add 2/3 and 1/4.",
+       "help": "Add two thirds and one quarter. What is the total?",
+       "kind": "fraction",
        "choices": [],
-       "answer": "2.9",
+       "answer": "11/12",
        "accept": [
-        "2.9"
+        "11/12",
+        "11 / 12",
+        "22/24",
+        "22 / 24",
+        "eleven twelfths"
        ],
-       "paper_answer": "2.9",
-       "read_aloud": "Say: \"Use short division: 23.2 ÷ 8\" Point to the picture. Read the answer line: \"23.2 ÷ 8 = blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G5-rung-B-2.png",
-       "step": "g5-divide-decimals-by-integers",
-       "step_title": "Divide decimals by integers",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G5_Divide_decimals_by_integers",
-        "title": "Divide decimals by integers",
-        "url": "/lessons/g5-divide-decimals-by-integers/",
-        "problem": "You Do 4"
-       }
+       "read_aloud": "Add two thirds and one quarter. What is the total?",
+       "picture": "The multiples of 3 and of 4 in 2 rows with 12 ringed; then a working grid: 2/3 = ___/12, 1/4 = ___/12, ___/12 + ___/12 = ___/12",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G5-B2.png",
+       "source_lesson": "g5-add-and-subtract-any-two-fractions"
       },
       {
-       "id": "STRAND_fractions-decimals-percentages_G5-rung-B-3",
-       "n": 16,
+       "id": "FDP-G5-B3",
+       "n": 3,
        "ccss": [
-        "5.NF.B.7",
-        "5.NF.B.7.B"
+        "5.NBT.A.2"
        ],
-       "prompt": "Count the jumps of 1/4 from 0 to 5.",
-       "form_prompt": "Count the jumps of 1/4 from 0 to 5. 5 ÷ 1/4 = ___",
-       "form": "as on paper",
-       "help": "Say: \"Count the jumps of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
+       "prompt": "Work out 82.4 ÷ 10².",
+       "form_prompt": "Work out 82.4 ÷ 10².",
+       "help": "Work out 82.4 divided by 10 squared. 10 squared is 100.",
        "kind": "number",
        "choices": [],
-       "answer": "20",
+       "answer": "0.824",
        "accept": [
-        "20"
+        "0.824",
+        ".824"
        ],
-       "paper_answer": "20",
-       "read_aloud": "Say: \"Count the jumps of 1/4 from 0 to 5.\" Point to the picture. Read the answer line: \"5 ÷ 1/4 = blank\". Do not read out numbers that are only in the picture.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/strand-fractions-decimals-percentages/img/STRAND_fractions-decimals-percentages_G5-rung-B-3.png",
-       "step": "g5-divide-a-whole-number-by-a-unit-fraction",
-       "step_title": "Divide a whole number by a unit fraction",
-       "role": "critical step",
-       "how": "numbers changed",
-       "source_lesson": {
-        "id": "G5_Divide_whole_by_unit_fraction",
-        "title": "Divide a whole number by a unit fraction",
-        "url": "/lessons/g5-divide-a-whole-number-by-a-unit-fraction/",
-        "problem": "You Do 4"
-       }
+       "read_aloud": "Work out 82.4 divided by 10 squared. 10 squared is 100.",
+       "picture": "A place value chart (Tens, Ones, tenths, hundredths, thousandths) with 82.4 in the top row, an arrow from each digit 2 places to the right, the bottom row empty to write in; the label ÷ 10²",
+       "image": "/lessons/tests/strand-fractions-decimals-percentages/paper/FDP-G5-B3.png",
+       "source_lesson": "g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents-10-1-10-2-10-3-and-explain-the-pattern"
       }
      ]
     }
    ]
   }
- }
+ },
+ "title": "Strand placement test: Fractions, Decimals and Percentages",
+ "restored": "Tim 16 Dec: the hand-made strand tests of 28 Nov, word for word; only the name (Strand placement test) and CCSS codes on each problem changed. render_strand_test.py skips this strand."
 }
