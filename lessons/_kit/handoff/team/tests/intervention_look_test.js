@@ -65,11 +65,11 @@ async function linkOk(href) {
         return { g: sec.dataset.grade, kids: kids.join(','), mk: (sec.querySelector('.rail .pwl-mk') || {}).textContent, pre: /First day/i.test(sec.querySelector('.pwl-card .as-unit .as-when').textContent),
           stop: /Last day · STOP/i.test(sec.querySelector('.ll-ue .as-stop .as-when').textContent), n: rows.length, bars: new Set(bar).size, tint, u, steps };
       });
-      // 13 Dec (v4): the start is the Placement check, once per strand, Form A or Form B
-      pw.strand = /Once per strand/i.test(secs[0].querySelector('.as-strand .as-when').textContent) && /Placement check/.test(secs[0].textContent) && /Form A/.test(secs[0].textContent) && /Form B/.test(secs[0].textContent);
+      // 13 Dec (v4): the start is the Strand placement test, once per strand, Form A or Form B
+      pw.strand = /Once per strand/i.test(secs[0].querySelector('.as-strand .as-when').textContent) && /Strand placement test/.test(secs[0].textContent) && /Form A/.test(secs[0].textContent) && /Form B/.test(secs[0].textContent);
       return pw;
     });
-    ok(st.first && st.strand, `${L}: the Placement check (once per strand, Form A and Form B) comes first`);
+    ok(st.first && st.strand, `${L}: the Strand placement test (once per strand, Form A and Form B) comes first`);
     ok(st.grades.length >= 4 && st.grades.every((g, i) => !i || GO.indexOf(g) > GO.indexOf(st.grades[i - 1])), `${L}: one card per grade, low to high (${st.grades.join(' ')})`);
     ok(st.cards.every(c => /^card,fold,body,(review,)?stop$/.test(c.kids) && c.pre && c.stop), `${L}: each grade: First day card, its lessons, then (13 Dec, v4: the review day card) Last day · STOP ${JSON.stringify(st.cards.map(c => c.kids))}`);
     ok(st.cards.every(c => c.mk && c.mk.trim() === (c.g === 'PK' ? 'PK4' : c.g)), `${L}: a grade marker on the left of each grade`);

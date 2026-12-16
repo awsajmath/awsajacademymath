@@ -1192,7 +1192,7 @@ function MaGradeLessons({ grade }) {
   // ---- a unit's start (or "continues") card, its STOP card, and the note when it goes on in a later domain
   const unitRows = id => rows.filter(r => !r.other && r.id === id);
   const ckOf = id => { const sl = (UN[id] || {}).strand_slug, ut = A ? A.unitTests(T, id, pace)[0] : null, L = ut ? ut.links : [], f = A ? A.pick(L) : {}, sfm = A && sl ? A.pick(A.strandTest(T, sl)) : {};
-    return { f, sl, L, html: maCkBtn("unit:" + grade.id + ":" + id + ":" + pace, [sl && firstOfStrand[sl] === id ? { label: "Placement check", when: "Once per strand (Form A or Form B)", href: sfm.A || sfm.B, kind: "strand" } : null,
+    return { f, sl, L, html: maCkBtn("unit:" + grade.id + ":" + id + ":" + pace, [sl && firstOfStrand[sl] === id ? { label: "Strand placement test", when: "Once per strand (Form A or Form B)", href: sfm.A || sfm.B, kind: "strand" } : null,
       { label: "Unit pre-assessment (" + pace + ")", when: "First day", href: f.pre, kind: "unit" }, { label: "Unit post-assessment (" + pace + ")", when: "Last day", href: f.post, kind: "stop" },
       { label: "CCSS assessment (domain exam)", when: "End of the domain", href: exHref, kind: "ccss" }]) }; };
   const unitCard = id => { const I = plan.unitInfo[id], here = unitRows(id), k = B.main.indexOf(id) + 1, starts = I.first.b === b, c = ckOf(id);
@@ -1205,7 +1205,7 @@ function MaGradeLessons({ grade }) {
       const strandHtml = A && c.sl ? A.strandStep(T, c.sl).html : "";
       body = [h("div", { key: "s", className: "s" }, h("b", null, plural(here.length, "lesson") + (endsHere ? "" : " here")), " · ", wkRange(here)),
         endNote ? h("p", { key: "n", className: "n" }, endNote.trim()) : null,
-        A ? h("div", { key: "a", dangerouslySetInnerHTML: { __html: '<div class="as-strip" data-unit-assess="' + maEsc(id) + '">' + (c.sl && firstOfStrand[c.sl] === id ? maStep(1, "strand", "Once per strand", "Placement check" + (c.sl ? ": " + strandName(c.sl) : ""), strandHtml) : "") +
+        A ? h("div", { key: "a", dangerouslySetInnerHTML: { __html: '<div class="as-strip" data-unit-assess="' + maEsc(id) + '">' + (c.sl && firstOfStrand[c.sl] === id ? maStep(1, "strand", "Once per strand", "Strand placement test" + (c.sl ? ": " + strandName(c.sl) : ""), strandHtml) : "") +
           maStep(c.sl && firstOfStrand[c.sl] === id ? 2 : 1, "unit", (exFirst && DX && rows[0] && rows[0].id === id && !rows[0].other ? "Day 2 · " : "First day · ") + here[0].wk, "Unit pre-assessment", pre) + "</div>" } }) : null];
     } else {
       const fromB = plan.blocks[I.first.b];
@@ -1388,8 +1388,8 @@ function MaGradeLessons({ grade }) {
       // the placement check again after the domain exam (Tim, 16 Dec, Progress page Question 7 option C): OPTIONAL, because every
       // group must take the domain exam; the day after it, the same day for every group; it shows growth since day 1
       !shut && !enrich && asA && !(!ex && (u.part === 2 || exIn)) && A && strands.length ? h("div", { className: "as-optline", "data-strand-again": b, dangerouslySetInnerHTML: { __html:
-        '<span class="as-opt">Optional</span><span class="as-optt">The day after the CCSS assessment: the placement check again, to show growth since day 1. Same day for every group.</span><span class="as-btns">' +
-        strands.map(sl => { const f = A.pick(A.strandTest(T, sl)); return (f.B || f.A) ? A.btn("Placement check: " + strandName(sl) + " (Form " + (f.B ? "B" : "A") + ")", f.B || f.A, "as-v") + A.keys([["Key", f.B ? f.BKey : f.AKey]]) : ""; }).join("") + "</span>" } }) : null),
+        '<span class="as-opt">Optional</span><span class="as-optt">The day after the CCSS assessment: the strand placement test again, to show growth since day 1. Same day for every group.</span><span class="as-btns">' +
+        strands.map(sl => { const f = A.pick(A.strandTest(T, sl)); return (f.B || f.A) ? A.btn("Strand placement test: " + strandName(sl) + " (Form " + (f.B ? "B" : "A") + ")", f.B || f.A, "as-v") + A.keys([["Key", f.B ? f.BKey : f.AKey]]) : ""; }).join("") + "</span>" } }) : null),
     units.filter(([c]) => plan.blocks[c].bi > B.bi).map(([c, x]) => domBar(c, x)),
     // the Intervention stream lives only on the Intervention pathway (Tim, 30 Nov)
     h(MaGroupPlanner, { key: "gp" + grade.id, grade: grade.id }));

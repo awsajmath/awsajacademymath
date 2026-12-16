@@ -1,0 +1,148 @@
+{
+ "operations-algebra": {
+  "grades": {
+   "PK": [
+    {
+     "step": "pk-deepen-understanding",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "pk-deepen-understanding",
+     "role": "another problem",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "pk-patterns-and-relationships",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "K": [
+    {
+     "step": "k-addition-problems",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "k-missing-number-problems",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "k-patterns-with-2d-and-3d-shapes",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G1": [
+    {
+     "step": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g1-make-patterns-with-2d-and-3d-shapes",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change, choices in a new order"
+    }
+   ],
+   "G2": [
+    {
+     "step": "g2-solve-one-step-word-problems-using-bar-models",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g2-solve-one-step-word-problems-using-bar-models",
+     "role": "another problem",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g2-solve-two-step-word-problems-identifying-both-operations",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G3": [
+    {
+     "step": "g3-patterns-on-the-multiplication-table",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g3-two-step-word-problems-with-the-four-operations",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G4": [
+    {
+     "step": "g4-extend-growing-shape-patterns",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G5": [
+    {
+     "step": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g5-form-ordered-pairs-from-corresponding-terms",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ]
+  },
+  "missing": [],
+  "fail": 0,
+  "warn": 24,
+  "dropped": {
+   "PK": [
+    "PK_Patterns_and_relationships You Do 1"
+   ],
+   "G5": [
+    "G5_Write_and_interpret_numerical_expressions Exit ticket 1",
+    "G5_Write_and_interpret_numerical_expressions You Do 1",
+    "G5_Write_and_interpret_numerical_expressions You Do 2"
+   ]
+  }
+ },
+ "layout": {
+  "strand-operations-algebra A": {
+   "pages": 8,
+   "fail": []
+  },
+  "strand-operations-algebra B": {
+   "pages": 8,
+   "fail": []
+  }
+ }
+}

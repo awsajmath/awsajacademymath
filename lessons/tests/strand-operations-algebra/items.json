@@ -1,5 +1,5 @@
 {
- "about": "Placement check (strand assessment) items for the Forms generator: blank items and keys only. One section per grade rung; 3 items each; pass 2 of 3; start 3 grades below the student's grade, stop after 2 grades missed in a row (applied by the scorer). Items from the critical steps of each rung of lessons/intervention/pathways.json. Built by lessons/_kit/render_strand_test.py.",
+ "about": "Strand placement test (strand assessment) items for the Forms generator: blank items and keys only. One section per grade rung; 3 items each; pass 2 of 3; start 3 grades below the student's grade, stop after 2 grades missed in a row (applied by the scorer). Items from the critical steps of each rung of lessons/intervention/pathways.json. Built by lessons/_kit/render_strand_test.py.",
  "strand": "Operations and Algebra",
  "slug": "operations-algebra",
  "pass_mark": 2,
@@ -7,6 +7,8 @@
  "stop_missed": 2,
  "grades": [
   "PK",
+  "K",
+  "G1",
   "G2",
   "G3",
   "G4",
@@ -34,7 +36,7 @@
  },
  "gate": {
   "fail": 0,
-  "warn": 18,
+  "warn": 24,
   "findings": [
    {
     "level": "WARN",
@@ -59,6 +61,42 @@
     "where": "STRAND.operations-algebra.PK Step B 3",
     "rule": "numbers",
     "msg": "no number to change: You Do 2 of PK_Patterns_and_relationships as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.K Step A 3",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of K_Patterns_with_2D_and_3D_shapes as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.K Step B 3",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 2 of K_Patterns_with_2D_and_3D_shapes as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G1 Step A 3",
+    "rule": "ccss",
+    "msg": "K.G.A.2 is below G1 (the lesson has no G1 code)"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G1 Step A 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 2 of G1_Make_patterns_with_2D_and_3D_shapes as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G1 Step B 3",
+    "rule": "ccss",
+    "msg": "K.G.A.2 is below G1 (the lesson has no G1 code)"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G1 Step B 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 4 of G1_Make_patterns_with_2D_and_3D_shapes as the lesson has it"
    },
    {
     "level": "WARN",
@@ -255,12 +293,221 @@
      ]
     },
     {
+     "grade": "K",
+     "title": "Kindergarten",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_K-rung-A-1",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.2"
+       ],
+       "prompt": "Dan has 4 stickers. Fay has 2 stickers. How many in total?",
+       "form_prompt": "Dan has 4 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Dan has 4 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 2; 6. 6",
+       "accept": [
+        "4; 2; 6. 6",
+        "4, 2, 6. 6"
+       ],
+       "paper_answer": "6 stickers",
+       "read_aloud": "Say: \"Dan has 4 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_K-rung-A-1.png",
+       "step": "k-addition-problems",
+       "step_title": "Addition problems",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "K_Addition_problems",
+        "title": "Addition problems",
+        "url": "/lessons/k-addition-problems/",
+        "problem": "Exit ticket 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_K-rung-A-2",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Use the number line. Find the missing number.",
+       "form_prompt": "Use the number line. Find the missing number. 2 + ___ = 10",
+       "form": "as on paper",
+       "help": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "read_aloud": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_K-rung-A-2.png",
+       "step": "k-missing-number-problems",
+       "step_title": "Missing number problems",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "K_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/k-missing-number-problems/",
+        "problem": "You Do 3"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_K-rung-A-3",
+       "n": 6,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Draw the next 2 shapes.",
+       "form_prompt": "Draw the next 2 shapes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Draw the next 2 shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "circle, circle",
+       "read_aloud": "Say: \"Draw the next 2 shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_K-rung-A-3.png",
+       "step": "k-patterns-with-2d-and-3d-shapes",
+       "step_title": "Patterns with 2D and 3D shapes",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "K_Patterns_with_2D_and_3D_shapes",
+        "title": "Patterns with 2D and 3D shapes",
+        "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
+        "problem": "Exit ticket 1"
+       }
+      }
+     ]
+    },
+    {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_G1-rung-A-1",
+       "n": 7,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "prompt": "There are 9 green apples and 5 red apples. Find how many apples in all.",
+       "form_prompt": "There are 9 green apples and 5 red apples. Find how many apples in all. ? = ___",
+       "form": "as on paper",
+       "help": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "9 + 5 = 14 apples",
+       "read_aloud": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G1-rung-A-1.png",
+       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+       "step_title": "One-step word problems within 20 (bar models)",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G1-rung-A-2",
+       "n": 8,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.B.4"
+       ],
+       "prompt": "Complete the facts.",
+       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"4 + 7 = blank 11 − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "11",
+       "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"4 + 7 = blank 11 − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G1-rung-A-2.png",
+       "step": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+       "step_title": "Fact families within 20",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+        "title": "Fact families - addition and subtraction bonds within 20",
+        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
+        "problem": "You Do 2"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G1-rung-A-3",
+       "n": 9,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "What is the next shape? Circle its name.",
+       "form_prompt": "What is the next shape? Circle its name.",
+       "form": "as on paper",
+       "help": "Say: \"What is the next shape? Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cube\". Do not read out numbers that are only in the picture.",
+       "kind": "choice",
+       "choices": [
+        "sphere",
+        "cube"
+       ],
+       "answer": "cube",
+       "accept": [
+        "cube"
+       ],
+       "paper_answer": "cube",
+       "read_aloud": "Say: \"What is the next shape? Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cube\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G1-rung-A-3.png",
+       "step": "g1-make-patterns-with-2d-and-3d-shapes",
+       "step_title": "Make patterns with 2D and 3D shapes",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "source_lesson": {
+        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+        "title": "Make patterns with 2D and 3D shapes",
+        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
+        "problem": "You Do 2"
+       }
+      }
+     ]
+    },
+    {
      "grade": "G2",
      "title": "Grade 2",
      "items": [
       {
        "id": "STRAND_operations-algebra_G2-rung-A-1",
-       "n": 4,
+       "n": 10,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -292,7 +539,7 @@
       },
       {
        "id": "STRAND_operations-algebra_G2-rung-A-2",
-       "n": 5,
+       "n": 11,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -325,7 +572,7 @@
       },
       {
        "id": "STRAND_operations-algebra_G2-rung-A-3",
-       "n": 6,
+       "n": 12,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -363,7 +610,7 @@
      "items": [
       {
        "id": "STRAND_operations-algebra_G3-rung-A-1",
-       "n": 7,
+       "n": 13,
        "ccss": [
         "3.OA.D.9",
         "3.OA.C.7"
@@ -396,7 +643,7 @@
       },
       {
        "id": "STRAND_operations-algebra_G3-rung-A-2",
-       "n": 8,
+       "n": 14,
        "ccss": [
         "3.OA.B.5"
        ],
@@ -428,7 +675,7 @@
       },
       {
        "id": "STRAND_operations-algebra_G3-rung-A-3",
-       "n": 9,
+       "n": 15,
        "ccss": [
         "3.OA.D.8"
        ],
@@ -467,7 +714,7 @@
      "items": [
       {
        "id": "STRAND_operations-algebra_G4-rung-A-1",
-       "n": 10,
+       "n": 16,
        "ccss": [
         "4.OA.C.5"
        ],
@@ -499,7 +746,7 @@
       },
       {
        "id": "STRAND_operations-algebra_G4-rung-A-2",
-       "n": 11,
+       "n": 17,
        "ccss": [
         "4.OA.C.5"
        ],
@@ -531,7 +778,7 @@
       },
       {
        "id": "STRAND_operations-algebra_G4-rung-A-3",
-       "n": 12,
+       "n": 18,
        "ccss": [
         "4.OA.A.3"
        ],
@@ -569,7 +816,7 @@
      "items": [
       {
        "id": "STRAND_operations-algebra_G5-rung-A-1",
-       "n": 13,
+       "n": 19,
        "ccss": [
         "5.OA.A.1"
        ],
@@ -603,7 +850,7 @@
       },
       {
        "id": "STRAND_operations-algebra_G5-rung-A-2",
-       "n": 14,
+       "n": 20,
        "ccss": [
         "5.OA.A.2"
        ],
@@ -636,7 +883,7 @@
       },
       {
        "id": "STRAND_operations-algebra_G5-rung-A-3",
-       "n": 15,
+       "n": 21,
        "ccss": [
         "5.OA.B.3"
        ],
@@ -778,12 +1025,225 @@
      ]
     },
     {
+     "grade": "K",
+     "title": "Kindergarten",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_K-rung-B-1",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.2"
+       ],
+       "prompt": "Dan has 6 stickers. Fay has 2 stickers. How many in total?",
+       "form_prompt": "Dan has 6 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Dan has 6 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 2; 8. 8",
+       "accept": [
+        "6; 2; 8. 8",
+        "6, 2, 8. 8"
+       ],
+       "paper_answer": "8 stickers",
+       "read_aloud": "Say: \"Dan has 6 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_K-rung-B-1.png",
+       "step": "k-addition-problems",
+       "step_title": "Addition problems",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "K_Addition_problems",
+        "title": "Addition problems",
+        "url": "/lessons/k-addition-problems/",
+        "problem": "Exit ticket 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_K-rung-B-2",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Use the number line. Find the missing number.",
+       "form_prompt": "Use the number line. Find the missing number. 3 + ___ = 10",
+       "form": "as on paper",
+       "help": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"3 + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "read_aloud": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"3 + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_K-rung-B-2.png",
+       "step": "k-missing-number-problems",
+       "step_title": "Missing number problems",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "K_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/k-missing-number-problems/",
+        "problem": "You Do 3"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_K-rung-B-3",
+       "n": 6,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "The repeating pattern is ___, ___. Circle.",
+       "form_prompt": "The repeating pattern is ___, ___. Circle.",
+       "form": "as on paper",
+       "help": "Say: \"The repeating pattern is ___, ___. Circle.\" Point to the picture. Read the choices: \"square, square\", \"square, triangle\". The child may point, say or write the answer. Record what they show.",
+       "kind": "choice",
+       "choices": [
+        "square, square",
+        "square, triangle"
+       ],
+       "answer": "square, triangle",
+       "accept": [
+        "square, triangle"
+       ],
+       "paper_answer": "square, triangle",
+       "read_aloud": "Say: \"The repeating pattern is ___, ___. Circle.\" Point to the picture. Read the choices: \"square, square\", \"square, triangle\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_K-rung-B-3.png",
+       "step": "k-patterns-with-2d-and-3d-shapes",
+       "step_title": "Patterns with 2D and 3D shapes",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "source_lesson": {
+        "id": "K_Patterns_with_2D_and_3D_shapes",
+        "title": "Patterns with 2D and 3D shapes",
+        "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
+        "problem": "Exit ticket 2"
+       }
+      }
+     ]
+    },
+    {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_G1-rung-B-1",
+       "n": 7,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "prompt": "There are 8 green apples and 4 red apples. Find how many apples in all.",
+       "form_prompt": "There are 8 green apples and 4 red apples. Find how many apples in all. ? = ___",
+       "form": "as on paper",
+       "help": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "8 + 4 = 12 apples",
+       "read_aloud": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G1-rung-B-1.png",
+       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+       "step_title": "One-step word problems within 20 (bar models)",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G1-rung-B-2",
+       "n": 8,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.B.4"
+       ],
+       "prompt": "Complete the facts.",
+       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "11",
+       "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G1-rung-B-2.png",
+       "step": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+       "step_title": "Fact families within 20",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+        "title": "Fact families - addition and subtraction bonds within 20",
+        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
+        "problem": "You Do 2"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G1-rung-B-3",
+       "n": 9,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Find the missing shape. Circle its name.",
+       "form_prompt": "Find the missing shape. Circle its name.",
+       "form": "as on paper",
+       "help": "Say: \"Find the missing shape. Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cylinder\", \"cone\". Do not read out numbers that are only in the picture.",
+       "kind": "choice",
+       "choices": [
+        "sphere",
+        "cylinder",
+        "cone"
+       ],
+       "answer": "sphere",
+       "accept": [
+        "sphere"
+       ],
+       "paper_answer": "sphere",
+       "read_aloud": "Say: \"Find the missing shape. Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cylinder\", \"cone\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G1-rung-B-3.png",
+       "step": "g1-make-patterns-with-2d-and-3d-shapes",
+       "step_title": "Make patterns with 2D and 3D shapes",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "source_lesson": {
+        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+        "title": "Make patterns with 2D and 3D shapes",
+        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
+        "problem": "You Do 4"
+       }
+      }
+     ]
+    },
+    {
      "grade": "G2",
      "title": "Grade 2",
      "items": [
       {
        "id": "STRAND_operations-algebra_G2-rung-B-1",
-       "n": 4,
+       "n": 10,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -815,7 +1275,7 @@
       },
       {
        "id": "STRAND_operations-algebra_G2-rung-B-2",
-       "n": 5,
+       "n": 11,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -848,7 +1308,7 @@
       },
       {
        "id": "STRAND_operations-algebra_G2-rung-B-3",
-       "n": 6,
+       "n": 12,
        "ccss": [
         "2.OA.A.1"
        ],
@@ -886,7 +1346,7 @@
      "items": [
       {
        "id": "STRAND_operations-algebra_G3-rung-B-1",
-       "n": 7,
+       "n": 13,
        "ccss": [
         "3.OA.D.9",
         "3.OA.C.7"
@@ -919,7 +1379,7 @@
       },
       {
        "id": "STRAND_operations-algebra_G3-rung-B-2",
-       "n": 8,
+       "n": 14,
        "ccss": [
         "3.OA.B.5"
        ],
@@ -951,7 +1411,7 @@
       },
       {
        "id": "STRAND_operations-algebra_G3-rung-B-3",
-       "n": 9,
+       "n": 15,
        "ccss": [
         "3.OA.D.8"
        ],
@@ -990,7 +1450,7 @@
      "items": [
       {
        "id": "STRAND_operations-algebra_G4-rung-B-1",
-       "n": 10,
+       "n": 16,
        "ccss": [
         "4.OA.C.5"
        ],
@@ -1022,7 +1482,7 @@
       },
       {
        "id": "STRAND_operations-algebra_G4-rung-B-2",
-       "n": 11,
+       "n": 17,
        "ccss": [
         "4.OA.C.5"
        ],
@@ -1054,7 +1514,7 @@
       },
       {
        "id": "STRAND_operations-algebra_G4-rung-B-3",
-       "n": 12,
+       "n": 18,
        "ccss": [
         "4.OA.A.3"
        ],
@@ -1092,7 +1552,7 @@
      "items": [
       {
        "id": "STRAND_operations-algebra_G5-rung-B-1",
-       "n": 13,
+       "n": 19,
        "ccss": [
         "5.OA.A.1"
        ],
@@ -1126,7 +1586,7 @@
       },
       {
        "id": "STRAND_operations-algebra_G5-rung-B-2",
-       "n": 14,
+       "n": 20,
        "ccss": [
         "5.OA.A.2"
        ],
@@ -1159,7 +1619,7 @@
       },
       {
        "id": "STRAND_operations-algebra_G5-rung-B-3",
-       "n": 15,
+       "n": 21,
        "ccss": [
         "5.OA.B.3"
        ],
