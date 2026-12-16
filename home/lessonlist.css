@@ -257,7 +257,7 @@
 .ll-ls .t small{font-size:13.5px;color:var(--ink-2)}
 .ll-ls .t small i{font-style:normal;font-weight:700;color:var(--u,#0F7C7A)}
 .ll-why{display:inline-block;font-size:12.5px;font-weight:700;border:1px dashed var(--ink-3);border-radius:999px;padding:0 9px;color:var(--ink-2);margin-right:6px}
-.ll-lb{display:flex;gap:8px;flex-wrap:nowrap}
+.ll-lb{display:flex;gap:8px;flex-wrap:wrap;row-gap:8px}
 .ll-b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 16px;border-radius:12px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);font-size:17px;font-weight:600;text-decoration:none;white-space:nowrap;line-height:1.15}
 .ll-b.pri{background:var(--ink);color:#FBF7EF;border-color:var(--ink)}
 .ll-b.ll-off{color:var(--ink-2);border-style:dashed;cursor:default}
@@ -392,3 +392,5 @@
 .ll-mrp .mr-cs .mr-c.star{background:var(--tone);border-color:var(--tone);color:#fff}
 .ll-mrp .mr-cs .mr-c.std{cursor:default}
 .pwl .ll-mrp{margin:-14px 0 0 18px}
+/* the standard lesson row in other lists (Units tab, Enrichment, Standards, Today) */
+.ll-rows{display:grid;gap:8px;margin:6px 0}
