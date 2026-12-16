@@ -73,7 +73,7 @@ page('''<div class="kick">Awsaj Academy · Professional learning · 2026-27</div
 <p class="lede">Participant workbook for teachers and instructional assistants. Keep it beside you today and in your first weeks.</p>
 <p class="date">SUNDAY · JANUARY 3, 2027 · TWO SESSIONS</p>
 <div class="sw"><span style="background:#F2C8A0"></span><span style="background:#F6C96A"></span><span style="background:#E86A5C"></span><span style="background:#9AB88B"></span><span style="background:#7A9AC2"></span><span style="background:#C291B8"></span><span style="background:#8B7FC0"></span></div>
-<div class="fields"><div>NAME</div><div>GRADE</div><div>ROLE</div></div>''', 'cover', 'cover', foot=False)
+<div class="fields"><div>NAME</div><div>GRADES I TEACH</div><div>ROLE</div></div>''', 'cover', 'cover', foot=False)
 
 # ------------------------------------------------------------------------------------------------ today
 AG = [('1', 'The curriculum', 'The site, Today, log in from Ma3loomat', '5', 3),
@@ -123,7 +123,7 @@ page(head('Part 1 · The curriculum', 'The Awsaj site and <i>Today</i>',
                (6, 'This week', 'Every lesson this week, in order.'),
                (7, 'Week chip', 'Week 15, lesson 1 of 4.')]) + '</div></div>' +
      '<div class="cols"><div><div class="lab" style="margin-top:0">What it is</div><p>The site has every lesson, sheet and assessment. It follows the school calendar: this is Week 15.</p>'
-     '<div class="lab">How to use it</div><ol><li>Open the site from Ma3loomat (box on the right).</li><li>Type your name. Tap your grade.</li><li>Today shows this week\'s lessons. Tap <b>Teach</b>.</li></ol>' +
+     '<div class="lab">How to use it</div><ol><li>Open the site from Ma3loomat (box on the right).</li><li>Type your name. Tap the grades you teach.</li><li>Today shows this week\'s lessons. Tap <b>Teach</b>.</li></ol>' +
      tip('Your set-up stays on this device. There is no student data on the site.') +
      why('One site, one calendar: every class in a grade teaches the same week.') + TRIED + '</div>'
      '<div class="ph"><div style="display:flex;justify-content:space-between;align-items:center;gap:6px;margin-bottom:5px"><b style="font-size:13.5px">Log in from Ma3loomat</b></div>'
@@ -514,7 +514,7 @@ page(head('Answers', 'Answers', 'Try first, then check. Ask Tim about anything t
 # ------------------------------------------------------------------------------------------------ exit ticket
 page('<div class="kick">Last page · tear off · hand in at the door</div><h1>Exit ticket</h1>'
      '<div class="cols" style="grid-template-columns:2fr 1fr;margin:0 0 6px"><div style="display:flex;gap:10px"><div class="wl" style="flex:2;margin:0"></div></div><div></div></div>'
-     '<p class="cap" style="margin:-2px 0 10px">Name · grade · teacher or IA (optional)</p>'
+     '<p class="cap" style="margin:-2px 0 10px">Name · grades you teach · teacher or IA (optional)</p>'
      '<div style="display:flex;gap:10px;align-items:flex-start;margin:6px 0">' + m(1).replace('class="m"', 'class="m" style="width:32px;height:32px;font-size:16px"') + '<div style="flex:1"><b style="font-size:16px">One thing I will do this week:</b>' + lines(3).replace('margin-left:35px', '') .replace('class="wl"', 'class="wl" style="margin-left:0;height:28px"') + '</div></div>'
      '<div style="display:flex;gap:10px;align-items:flex-start;margin:14px 0 6px">' + m(2).replace('class="m"', 'class="m" style="width:32px;height:32px;font-size:16px"') + '<div style="flex:1"><b style="font-size:16px">One question I still have:</b>' + lines(3).replace('class="wl"', 'class="wl" style="margin-left:0;height:28px"') + '</div></div>'
      '<div style="display:flex;gap:10px;align-items:flex-start;margin:14px 0 6px">' + m(3).replace('class="m"', 'class="m" style="width:32px;height:32px;font-size:16px"') + '<div style="flex:1"><b style="font-size:16px">How ready do I feel to teach my first lesson?</b>'
