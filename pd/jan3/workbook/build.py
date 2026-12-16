@@ -50,6 +50,11 @@ def truefalse(items):
                    for i, t in enumerate(items))
     return (f'<div class="open" style="align-items:flex-start"><span class="ot">{OPEN[0]} · TRUE OR FALSE</span><div class="oq" style="flex:1">'
             f'<div class="tf">{rows}</div></div></div>').replace('<span class="m">', '<span class="m" style="width:18px;height:18px;font-size:10px">')
+def talk(items):
+    OPEN[0] += 1
+    rows = ''.join(f'<div style="display:flex;gap:8px;align-items:flex-end;margin:3px 0"><span style="flex:0 0 auto">{m(i + 1)} {t}</span><div class="wl" style="flex:1;margin:0"></div></div>' for i, t in enumerate(items))
+    return (f'<div class="open" style="align-items:flex-start"><span class="ot">{OPEN[0]} · TALK AT YOUR TABLE</span><div class="oq" style="flex:1">'
+            f'{rows}</div></div>').replace('<span class="m">', '<span class="m" style="width:18px;height:18px;font-size:10px">')
 def notes(n, label='My notes and questions'):
     return f'<div class="notes"><div class="lab">{label}</div>' + ''.join('<div class="nl"></div>' for _ in range(n)) + '</div>'
 
@@ -106,8 +111,7 @@ page(head('Today', 'Two sessions, nine parts', 'Session 1 is the big picture, wi
 # ------------------------------------------------------------------------------------------------ part 1
 page(head('Part 1 · The curriculum', 'The Awsaj site and <i>Today</i>',
           'Every lesson for PK4 to Grade 5 is on one site. Today opens on your lesson for this week.') +
-     truefalse(['Every lesson has the same five parts.',
-                'The site has two pathways.']) +
+     talk(['What do <b>you</b> want from a math curriculum?', 'What gets in the way of teaching math well here at Awsaj?', 'What do your students need most in math?']) +
      '<div style="display:grid;grid-template-columns:58% 1fr;gap:13px;align-items:start">' +
      shot('wb-today.png', (0, 0, 82, 88), [(1, 26.4, 10.4), (2, 61.0, 10.4), (3, 11.8, 31.6), (4, 40.6, 31.6), (5, 68.6, 32.0), (6, 11.0, 74.6), (7, 35.6, 23.4)]) +
      '<div><div class="lab" style="margin-top:0">On the screen</div>' +
@@ -446,7 +450,7 @@ FA = [('PK4', 'No PK4 lesson on the Week 15 calendar. Use the K lesson today: So
 page(head('Answers', 'Answers', 'Try first, then check. Ask Tim about anything that does not match your screen.') +
      '<div class="ans"><div class="cols" style="margin-top:0"><div>'
      '<h3>' + m('?') + 'Guess first and True or false</h3><table>'
-     '<tr><td><b>1</b></td><td>A True: Warm-up, I Do, We Do, You Do, Exit · B True: Grade level and Intervention</td></tr>'
+     '<tr><td><b>1</b></td><td>Open questions: no right answers.</td></tr>'
      '<tr><td><b>2</b></td><td>B: 8 strands</td></tr>'
      '<tr><td><b>3</b></td><td>B: about 5 questions, about 8 minutes. Questions 1 to 3: this week. 4 and 5: review.</td></tr>'
      '<tr><td><b>4</b></td><td>A True · B False: an extra, after the Exit · C False: the Warm-up reviews; the I Do teaches the new idea</td></tr>'
