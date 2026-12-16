@@ -243,3 +243,12 @@ b { font-weight: 700; }
 .pcards.four .pcard b { font-size: 27px; }
 .pcards.four .pcard p { font-size: 22px; }
 .pcard.why .circ { background: #C25A3C; width: 44px; height: 44px; font-size: 22px; }
+.choice { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-top: 14px; }
+.choice .ch { border-radius: 18px; padding: 28px 30px; border: 3px solid var(--line2); background: #fff; }
+.choice .ch .lab { font: 600 19px/1 "JetBrains Mono", monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--ink3); }
+.choice .ch b { display: block; font: 400 42px/1.15 Fraunces, serif; margin: 14px 0 12px; }
+.choice .ch p { margin: 0; font-size: 27px; line-height: 1.4; color: var(--ink2); }
+.choice .ch.off { opacity: .6; }
+.choice .ch.on { border-color: var(--blue); background: var(--tint); }
+.choice .ch.on .lab { color: var(--blue); }
+.choice .ch.on b { font-style: italic; color: var(--blue); }
