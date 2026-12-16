@@ -54,17 +54,20 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   const card = `[data-mt-group="${A}"]`;
   ok(/days? behind the calendar/.test(await p.locator(card + ' [data-mt-status]').innerText()), 'a group with unmarked past lessons is "N days behind the calendar"');
   const todayB = card + ' .mt-day.today';
-  ok(await p.locator(todayB + ' .ll-pdf').count() === 1 && await p.locator(todayB + ' .ll-b.pri').count() === 1 && await p.locator(todayB + ' .mt-ts.two').count() === 1, "today's block: green PDF, black Slides, Taught | Skip");
-  ok((await p.locator(todayB + ' .mt-ts.two').innerText()).replace(/\s+/g, ' ').trim() === '✓ Taught Skip', 'the button shows both words: Taught | Skip');
-  await p.click(todayB + ' [data-mt-do="t"]'); await p.waitForSelector(todayB + ' .mt-ts.taught');
-  const bg = await p.locator(todayB + ' .mt-ts.taught').evaluate(e => getComputedStyle(e).backgroundColor + '|' + getComputedStyle(e).boxShadow);
+  ok(await p.locator(todayB + ' .ll-pdf').count() >= 1 && await p.locator(todayB + ' .ll-b.pri').count() >= 1 && await p.locator(card + ' .mt-day .mt-ts').count() === 0, "day blocks: only the green PDF and black Slides buttons");
+  const rows = card + ' [data-mt-week-rows] .ll-ls';
+  ok(await p.locator(rows).count() >= 2, "this week's lesson rows are open right below the day blocks");
+  ok((await p.locator(rows + ' .mt-ts.two').first().innerText()).replace(/\s+/g, ' ').trim() === '✓ Taught Skip', 'the button shows both words: Taught | Skip');
+  const k0 = await p.locator(todayB + ' .mt-dl').first().evaluate(e => e.closest('[data-mt-day]') && e.querySelector('b').textContent);
+  const r0 = p.locator(rows).filter({ hasText: k0 }).first();
+  await r0.locator('[data-mt-do="t"]').click(); await p.waitForSelector(rows + ' .mt-ts.taught');
+  ok(await p.locator(todayB + ' .mt-tag.taught').count() === 1, "the day block shows the lesson as taught");
+  const bg = await p.locator(rows + ' .mt-ts.taught').first().evaluate(e => getComputedStyle(e).backgroundColor + '|' + getComputedStyle(e).boxShadow);
   ok(/255, 210, 63/.test(bg) && bg.split('|')[1] !== 'none', 'Taught is sunny yellow with a glow');
   ok(await p.locator(card + ' .mt-strip i.taught').count() === 1, 'the strip shows one taught block');
-  await p.click(card + ' .mt-fold >> nth=0'); await p.waitForSelector(card + ' [data-mt-week-rows] .ll-ls');
-  const rows = card + ' [data-mt-week-rows] .ll-ls';
-  ok(await p.locator(rows).count() >= 2 && await p.locator(rows + ' .mt-ts').count() === await p.locator(rows).count(), "this week's rows: each has Taught | Skip in front");
+    ok(await p.locator(rows).count() >= 2 && await p.locator(rows + ' .mt-ts').count() === await p.locator(rows).count(), "this week's rows: each has Taught | Skip in front");
   ok(await p.locator(rows + ' .ll-pdf').count() >= 1 && /More resources/.test(await p.locator(rows).first().innerText()), 'the rows are the site\'s shared lesson rows (PDF, Slides, More resources)');
-  await p.click(rows + ' >> nth=1 >> [data-mt-do="s"]'); await p.waitForSelector(rows + ' .mt-ts.skipped');
+  await p.locator(rows).filter({ has: p.locator('.mt-ts.two') }).first().locator('[data-mt-do="s"]').click(); await p.waitForSelector(rows + ' .mt-ts.skipped');
   const red = await p.locator(rows + ' .mt-ts.skipped').first().evaluate(e => getComputedStyle(e).backgroundColor + '|' + getComputedStyle(e).boxShadow);
   ok(/229, 72, 58/.test(red) && red.split('|')[1] !== 'none', 'Skipped is red with a glow');
   ok(await p.locator(card + ' .mt-strip i.skipped').count() === 1 && /come back to \(1\)/.test(await p.locator(card).innerText()), 'a skipped lesson is on the strip and on the list to come back to');
@@ -80,7 +83,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   ok(await p.locator(dom + ' .mt-moved').count() === 0, 'Put it back');
   ok(/Optional/i.test(await p.locator(card + ' [data-mt-test^="strand2:"]').first().innerText()), 'the strand test at the end is optional');
   // the intervention group follows the Grade 3 calendar
-  ok(/follows the Grade 3 calendar/.test(await p.locator(`[data-mt-group="${F}"]`).innerText()) && await p.locator(`[data-mt-group="${F}"] .mt-day.today .mt-ts`).count() === 1, 'the intervention group follows its calendar grade and has a lesson today');
+  ok(/follows the Grade 3 calendar/.test(await p.locator(`[data-mt-group="${F}"]`).innerText()) && await p.locator(`[data-mt-group="${F}"] .mt-day.today .ll-pdf`).count() === 1, 'the intervention group follows its calendar grade and has a lesson today');
   // ----- the lessons ended (Sun 13 Dec) and the group has lessons left: the stop pop-up
   await day('2026-12-13'); await p.waitForSelector('[data-mt-dialog="stop"]');
   const stopT = await p.locator('[data-mt-dialog="stop"]').innerText();
