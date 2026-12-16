@@ -82,3 +82,9 @@
 button.as-b { font: inherit; font-weight: 700; font-size: 15px; cursor: pointer; }
 .as-b.as-off { background: var(--as-card); color: var(--as-ink2) !important; border: 2px dashed currentColor; padding: 0 12px; cursor: default; }
 .as-b.as-off:hover { filter: none; }
+/* the optional placement check after the domain exam (Tim, 16 Dec): violet, dashed, says "Optional" in words */
+.as-optline { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; border: 2px dashed var(--as-v, #7b3fa0); border-left-width: 8px;
+  border-radius: 12px; padding: 8px 12px; margin: 8px 0; color: var(--as-ink, #1A1614); font-weight: 600; }
+.as-optline .as-opt { background: var(--as-v, #7b3fa0); color: #fff; border-radius: 999px; padding: 2px 10px; font-size: 13px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+.as-optline .as-optt { flex: 1 1 280px; }
+.as-optline .as-btns { margin-left: auto; }
