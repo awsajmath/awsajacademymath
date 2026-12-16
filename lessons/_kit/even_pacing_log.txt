@@ -200,3 +200,12 @@ G5 priority off: Divide any fraction by an integer
 G5 priority off: Fraction of an amount - find the whole
 G5 priority off: Metric measures (review copy)
 G5 priority off: Mental calculations and estimation
+# run G4: Decimals up to 2 decimal places, Equivalent fractions and decimals (tenths), Equivalent fractions and decimals (hundredths), Equivalent fractions and decimals pinned
+G4 essential off: Add fractions with total greater than 1
+G4 essential off: Add two or more fractions
+G4 essential off: Add two mixed numbers
+G4 essential off: Subtract fractions
+G4 priority off: Tenths as fractions
+G4 priority off: Tenths as decimals
+G4 priority off: Tenths on a place value chart
+G4 priority off: Hundredths as decimals
