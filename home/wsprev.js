@@ -30,18 +30,26 @@
     return out;
   }
 
-  function card(x) {
+  // grid: the big picture tile of the More resources panel (Tim 16 Dec: 3 across, the name only in the pop-up)
+  function card(x, grid) {
     const tag = (t, bg) => `<span class="ws-tag" style="background:${bg}">${t}</span>`;
+    const tags = `${String(x.c).includes('a') ? tag('ACTIVITY', '#8A7F6D') : ''}${String(x.c).includes('w') ? tag('LOOSE FIT', '#B07A1A') : ''}`;
+    const key = x.k ? `<a class="ws-key" href="${esc(fileUrl(x.k))}" target="_blank" rel="noopener noreferrer" title="Answer key" aria-label="Answer key: ${esc(x.t)}">KEY</a>` : '';
+    if (grid) return `<div class="ws-card ws-tile" data-ws-sheet="${esc(x.i)}" data-ws-name="${esc(x.t)}"${x.n ? ` data-ws-note="${esc(x.n)}"` : ''}>` +
+      `<a class="ws-a" href="${esc(fileUrl(x.i))}" target="_blank" rel="noopener noreferrer" aria-label="${esc(x.t)}">` +
+      `<span class="ws-th"><img src="${esc(thumbUrl(x.i, 400))}" alt="" loading="lazy" referrerpolicy="no-referrer" data-ws-thumb></span>` +
+      `<span class="ws-tb">${x.g ? `<span class="ws-g" data-ws-g="${esc(x.g)}">${esc(x.g)}</span>` : ''}${tags}</span></a>${key}</div>`;
     return `<div class="ws-card" data-ws-sheet="${esc(x.i)}">` +
       `<a class="ws-a" href="${esc(fileUrl(x.i))}" target="_blank" rel="noopener noreferrer" title="${esc(x.t)}">` +
       `<span class="ws-th"><img src="${esc(thumbUrl(x.i, 120))}" alt="" loading="lazy" referrerpolicy="no-referrer" data-ws-thumb></span>` +
       `<span class="ws-tx">${esc(x.t)}${x.n ? `<span class="ws-nt">${esc(x.n)}</span>` : ''}${x.g ? `<span class="ws-g">${esc(x.g)}</span>` : ''}` +
-      `${String(x.c).includes('a') ? tag('ACTIVITY', '#8A7F6D') : ''}${String(x.c).includes('w') ? tag('LOOSE FIT', '#B07A1A') : ''}</span></a>` +
-      (x.k ? `<a class="ws-key" href="${esc(fileUrl(x.k))}" target="_blank" rel="noopener noreferrer" title="Answer key">KEY</a>` : '') + `</div>`;
+      `${tags}</span></a>` + key + `</div>`;
   }
 
-  // the three lists of one lesson; e: {c, p, r}, each a list of sheets (any form sheet() reads)
-  function lists(e, S) {
+  // the three lists of one lesson; e: {c, p, r}, each a list of sheets (any form sheet() reads); o.grid: big picture tiles,
+  // 3 across, the first 3 of each list shown (the More resources panel)
+  function lists(e, S, o) {
+    const grid = !!(o && o.grid);
     if (!e) return '';
     const L = k => (e[k] || []).map(x => sheet(x, S)).filter(Boolean);
     const c = L('c'), p = L('p'), r = L('r');
@@ -49,9 +57,10 @@
     LISTS.forEach(([k, label, tone, start]) => {
       const xs = k === 'c' ? c : k === 'p' ? p : r;
       if (!xs.length) return;
-      h += `<div class="ws-list" data-ws-list="${k}" data-ws-all="0"><div class="ws-lh" style="color:${tone}">${label} (${xs.length})</div>` +
-        xs.map((x, i) => (i < start ? card(x) : card(x).replace('class="ws-card"', 'class="ws-card ws-more"'))).join('') +
-        (xs.length > start ? `<button type="button" class="ws-all" data-ws-more="${xs.length}">show all ${xs.length}</button>` : '') + `</div>`;
+      const n0 = grid ? 3 : start;
+      h += `<div class="ws-list${grid ? ' ws-grid' : ''}" data-ws-list="${k}" data-ws-all="0"><div class="ws-lh" style="color:${tone}">${label} (${xs.length})</div>` +
+        (grid ? '<div class="ws-gr">' : '') + xs.map((x, i) => (i < n0 ? card(x, grid) : card(x, grid).replace(/class="ws-card( ws-tile)?"/, 'class="ws-card$1 ws-more"'))).join('') + (grid ? '</div>' : '') +
+        (xs.length > n0 ? `<button type="button" class="ws-all" data-ws-more="${xs.length}">show all ${xs.length}</button>` : '') + `</div>`;
     });
     return h;
   }
@@ -83,11 +92,13 @@
     if (bigRow === row) return; hide();
     const id = row.dataset.wsSheet; bigRow = row;
     big = document.createElement('div'); big.className = 'ws-big'; big.setAttribute('data-ws-preview', id);
-    big.innerHTML = `<img src="${esc(thumbUrl(id, 700))}" alt="" referrerpolicy="no-referrer">`;
+    const nm = row.dataset.wsName ? `<div class="ws-bn"><b>${esc(row.dataset.wsName)}</b>${row.dataset.wsNote ? `<small>${esc(row.dataset.wsNote)}</small>` : ''}</div>` : '';
+    big.innerHTML = nm + `<img src="${esc(thumbUrl(id, 700))}" alt="" referrerpolicy="no-referrer">`;
+    if (nm) big.classList.add('named');
     document.body.appendChild(big); place(big, row); fit(big);
-    const img = big.firstChild, me = big;
+    const img = big.querySelector('img'), me = big;
     img.addEventListener('load', () => fit(me));
-    img.addEventListener('error', () => { if (me.isConnected) { me.innerHTML = `<div class="ws-bad">${NOTE}</div>`; fit(me); } });
+    img.addEventListener('error', () => { if (me.isConnected) { img.outerHTML = `<div class="ws-bad">${NOTE}</div>`; fit(me); } });
   }
   let globalOn = false;
   function globalWire() {

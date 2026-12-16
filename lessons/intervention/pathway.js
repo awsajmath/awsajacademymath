@@ -196,6 +196,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const getJson = u => (cache[u] = cache[u] || fetch(u).then(r => (r.ok ? r.json() : null)).catch(() => null));
   const clipsOf = root => getJson(root + 'lessons/intervention/clips.json').then(d => (d && d.clips) || {});
   const hwOf = root => getJson(root + 'home/hw_index.json').then(d => (d && d.hw) || {});
+  const supOf = root => getJson(root + 'home/support_chains.json').then(d => d || {});
   const xpOf = root => getJson(root + 'home/xp_index.json').then(d => { const o = {}; ((d && d.xp) || []).forEach(k => { o[k] = 1; }); return o; });
 
   // ---- the paperclip: the lesson's outside resources from the grade level Weekly Pacing (Tim, 5 Dec). Not here: the
@@ -226,17 +227,24 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const MR_LAB = { 'TEACH THE LESSON': 'TEACH THE LESSON', 'PUPIL PRACTICE': 'PUPIL PRACTICE', 'INSTRUCTIONAL ASSISTANT / PRE-TEACH': 'ASSISTANT PRE-TEACH', EXTRA: 'EXTRA',
     'WHITE ROSE MATHS': 'WHITE ROSE SIGN IN', TWINKL: 'MORE PRACTICE', 'PRACTICE · IXL': 'IXL', 'TEACHER PD · SHORT WHITE ROSE VIDEOS': 'FOR ME · SHORT WHITE ROSE PD VIDEOS',
     'WORKSHEETS · MATHWORKSHEETS4KIDS': 'MATHWORKSHEETS4KIDS', 'STANDARDS · CC + EE': 'STANDARDS' };
+  const SUP_COL = { PK: ['#F2C8A0', '#1A1614'], K: ['#F6C96A', '#1A1614'], G1: ['#E86A5C', '#FFF7F3'], G2: ['#9AB88B', '#0F1C10'], G3: ['#7A9AC2', '#F3F7FB'], G4: ['#C291B8', '#FBF5FA'] };
+  const SUP_NM = { PK: 'PK4', K: 'Kindergarten', G1: 'Grade 1', G2: 'Grade 2', G3: 'Grade 3', G4: 'Grade 4' };
   const CLIP_SVG = '<svg width="16" height="16" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M8.4 3.2 4.3 7.3a1.3 1.3 0 0 0 1.8 1.8l4.2-4.2a2.5 2.5 0 0 0-3.5-3.5L2.5 5.7a3.7 3.7 0 0 0 5.2 5.2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-  function mrHtml(c) {
-    const secs = (c && c.secs) || [], grp = (s, tail) => { const tone = TONE[s.h] || '#4F473F';
-      const body = s.links ? s.links.map(l => `<a class="mr-c${/^★/.test(l.t) || /TWINKL/.test(l.t) ? ' star' : ''}" href="${esc(l.u)}" target="_blank" rel="noopener noreferrer" title="${esc(iaTip(l.tip || ''))}">${esc(ia(l.t))}</a>`).join('')
+  // IXL (Tim 16 Dec, Q5): small pills with the whole skill name (from the link's tip), never cut off
+  const ixlName = l => { const m = /^IXL practice: (.*?) - school subscription/.exec(l.tip || ''); return m ? m[1] : String(l.t).replace(/^◆\s*/, ''); };
+  function mrHtml(c, slug, grade) {
+    const secs0 = (c && c.secs) || [], secs = secs0.some(s => s.chips) || !window.AwsajStd ? secs0 : secs0.concat([{ h: 'STANDARDS · CC + EE', chips: [] }]), grp = (s, tail) => { const tone = TONE[s.h] || '#4F473F', ixl = /IXL/.test(s.h);
+      // the standards: CCSS and EE chips from home/std_index.json, each opens the list of its lessons (home/stdpop.js, Q1, Q2)
+      if (s.chips && window.AwsajStd) return `<div class="mr-g" style="--tone:${tone}"${tail ? ' data-mr-tail' : ''} data-clip-sec="${esc(s.h)}" data-std-group><div class="mr-l" style="color:${tone}">STANDARDS</div><div class="mr-cs" data-std-chips="${esc(slug)}" data-std-grade="${esc(grade || '')}">${window.AwsajStd.chips(slug, grade)}</div></div>`;
+      const body = s.links ? s.links.map(l => ixl && !/ixl\.com\/search/.test(l.u) ? `<a class="mr-c ixl" href="${esc(l.u)}" target="_blank" rel="noopener noreferrer" title="${esc(iaTip(l.tip || ''))}">◆ ${esc(ixlName(l))}</a>`
+        : `<a class="mr-c${/^★/.test(l.t) || /TWINKL/.test(l.t) ? ' star' : ''}" href="${esc(l.u)}" target="_blank" rel="noopener noreferrer" title="${esc(iaTip(l.tip || ''))}">${esc(ia(l.t))}</a>`).join('')
         : (s.chips || []).map(t => `<span class="mr-c std">${esc(t)}</span>`).join('');
       return `<div class="mr-g" style="--tone:${tone}"${tail ? ' data-mr-tail' : ''} data-clip-sec="${esc(s.h)}"><div class="mr-l" style="color:${tone}">${esc(MR_LAB[s.h] || s.h)}</div><div class="mr-cs">${body}</div></div>`; };
     const wr = secs.filter(s => !s.ws && /^(TEACH THE LESSON|PUPIL PRACTICE|INSTRUCTIONAL|EXTRA|WHITE ROSE MATHS)/.test(s.h)), rest = secs.filter(s => !s.ws && wr.indexOf(s) < 0), ws = secs.find(s => s.ws);
     const wsBox = (lists, left) => `<div class="mr-g mr-ws"${left ? ' hidden' : ''}><div class="mr-l" style="color:#2E7D32">MATHWORKSHEETS4KIDS${left ? ' · MORE' : ''}</div><div ${left ? 'data-ws-left ' : ''}data-ws-lists>${lists}</div></div>`;
     return `<div class="mr-c1"><div class="mr-h">${CLIP_SVG}MORE RESOURCES<button type="button" class="mr-x" data-mr-close aria-label="Close More resources">×</button></div>` +
       (secs.length ? wr.map(s => grp(s)).join('') + rest.map(s => grp(s, 1)).join('') : '<p class="mr-none">No outside resources for this lesson yet.</p>') + (ws ? wsBox('', 1) : '') + `</div>` +
-      `<div class="mr-c2">${ws ? wsBox(window.AwsajWs ? window.AwsajWs.lists(ws.ws) : '') : ''}</div>`;
+      `<div class="mr-c2">${ws ? wsBox(window.AwsajWs ? window.AwsajWs.lists(ws.ws, null, { grid: 1 }) : '') : ''}</div>`;
   }
   // even columns: a sheet list moves left while the right is taller, a small group moves right while the left is taller
   function mrEven(P) {
@@ -254,7 +262,8 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     document.querySelectorAll('.pwl [data-mr-btn].on').forEach(x => { if (x !== b) { x.classList.remove('on'); x.setAttribute('aria-expanded', 'false'); } });
     if (window.AwsajWs) window.AwsajWs.hide();
     if (open) { open.remove(); b.classList.remove('on'); b.setAttribute('aria-expanded', 'false'); return; }
-    const P = document.createElement('div'); P.className = 'll-mrp'; P.dataset.moreResPanel = b.dataset.mrBtn; P.innerHTML = mrHtml(c);
+    const P = document.createElement('div'); P.className = 'll-mrp'; P.dataset.moreResPanel = b.dataset.mrBtn; P.innerHTML = mrHtml(c, b.dataset.mrBtn, b.dataset.mrGrade);
+    if (window.AwsajStd) window.AwsajStd.fill(P);
     row.after(P); b.classList.add('on'); b.setAttribute('aria-expanded', 'true');
     if (window.AwsajWs) P.querySelectorAll('[data-ws-lists]').forEach(window.AwsajWs.wire);
     mrEven(P); setTimeout(() => P.isConnected && mrEven(P), 400);
@@ -324,8 +333,17 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
         (st.connection ? ` <span class="pwl-tag x" title="Not a power standard, but a critical step needs it first">Connection</span>` : '');
       const t = `<div class="t"><b>${esc(many && l ? US(l.title) : st.title)}</b><small>${meta}</small>${links('Builds on:', st.builds_on)}${links('Needed for:', st.needed_for)}</div>`;
       if (!l) return `<div class="ll-ls" data-lesson-row="${esc(id)}">${t}<span class="ll-none">${esc(US(id.replace(/_/g, ' ')))}: not built yet</span></div>`;
-      const p = root + l.path, k = slugOf(l.path), hw = ctx.hw[k], xp = (ctx.xp || {})[k];
-      const pw = '&pw=' + encodeURIComponent(s.id);     // the lesson's sequence timeline follows this strand (lessons/player/seqbar.js)
+      const k = slugOf(l.path);
+      return `<div class="ll-ls" data-lesson-row="${esc(id)}">${t}<div class="ll-lb">${btns(l, r.grade, '&pw=' + encodeURIComponent(s.id), id)}${supChips(k)}</div></div>`;
+    };
+    // the support chips (Tim 16 Dec, Q3: the same SUPPORT chips as the grade level row, index.html MaLessonRow): the same skill
+    // in the lower grades (home/support_chains.json); a chip opens that lesson's own row in a pop-up
+    const supChips = k => { const ch = (ctx.sup || {})[k] || []; if (!ch.length) return '';
+      return `<span class="ll-sup" data-support-chain="${esc(k)}"><small>Support</small>${ch.map(([g, s2, t]) => { const c = SUP_COL[g] || ['#EDE8DE', '#1A1614'];
+        return `<button type="button" class="ll-sc" data-sup-grade="${g}" data-sup-lesson="${esc(s2)}" data-sup-title="${esc(t || s2)}" aria-haspopup="dialog" aria-expanded="false" style="background:${c[0]};color:${c[1]}" title="${esc('Support lesson, ' + (SUP_NM[g] || g) + ': ' + (t || s2) + ' (opens its lesson row)')}">${g === 'PK' ? 'P' : g.replace('G', '')}</button>`; }).join('')}</span>`; };
+    // a lesson's buttons: PDF, Slides, Print, Group, HW, Extra Practice, More resources
+    const btns = (l, grade, pw, id) => {
+      const p = root + l.path, k = slugOf(l.path), hw = ctx.hw[k], xp = (ctx.xp || {})[k];     // the lesson's sequence timeline follows this strand (lessons/player/seqbar.js)
       // the grade level row (Tim 16 Dec): green PDF, Slides, Print, Group, HW (print view), Extra Practice (PDF), More resources
       const b = (l.sheet ? lb(p + '#sheet' + pw, 'play', 'PDF', 'The student sheet PDF, in the lesson', 'll-pdf', ` data-sheet-lesson="${esc(l.path)}"`) : '') +
         lb(p + '#slides' + pw, 'play', 'Slides', 'The lesson slides, with pens, tools and teacher notes', 'pri', ` data-lesson="${esc(id)}" data-open-lesson="${esc(l.path)}"`) +
@@ -335,9 +353,12 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
           : `<span class="ll-b ll-off" data-hw-lesson="${esc(l.path)}" aria-disabled="true" title="Homework: coming">${ic('sheet', 18)}HW · coming</span>`) +
         (xp ? lb(p + 'extra.pdf', 'sheet', 'Extra Practice', 'Extra Practice: more problems for this lesson (PDF)', '', ` data-xp-lesson="${esc(l.path)}"`)
           : `<span class="ll-b ll-off" data-xp-lesson="${esc(l.path)}" aria-disabled="true" title="Extra Practice: coming">${ic('sheet', 18)}Extra Practice · coming</span>`) +
-        `<button type="button" class="ll-mr" data-mr-btn="${esc(k)}" aria-expanded="false" title="More resources: White Rose files, Twinkl, IXL and MW4K sheets">${CLIP_SVG}More resources</button>`;
-      return `<div class="ll-ls" data-lesson-row="${esc(id)}">${t}<div class="ll-lb">${b}</div></div>`;
+        `<button type="button" class="ll-mr" data-mr-btn="${esc(k)}" data-mr-grade="${esc(grade)}" aria-expanded="false" title="More resources: White Rose files, Twinkl, IXL and MW4K sheets">${CLIP_SVG}More resources</button>`;
+      return b;
     };
+    ctx.supRow = (s2, g, t) => { const l = Object.values(by).find(x => slugOf(x.path) === s2);
+      return `<div class="pwl-ph"><div><small>Support lesson · ${esc(SUP_NM[g] || g)}</small><b>${esc(t)}</b></div><button type="button" class="pwl-x" data-pop-close aria-label="Close">×</button></div>` +
+        `<div class="ll-ls ll-sprow" data-support-row="${esc(s2)}">${l ? `<div class="ll-lb">${btns(l, g, '', l.id)}</div>` : '<span class="ll-none">Not built yet</span>'}</div>`; };
     const step = (st, r) => `<div id="step-${esc(st.step)}" class="pw-step ${esc(st.kind)}${isC(st) ? ' crit' : ''}" data-step="${st.level}" data-kind="${esc(st.kind)}" data-critical="${st.critical ? 1 : st.connection ? 2 : 0}">${st.lessons.length ? st.lessons.map(id => row(st, id, r)).join('') : row(st, st.step, r)}</div>`;
     const stepBox = (num, kind, when, what, html) => `<div class="as-step as-${kind}"><div class="as-when"><span class="as-num">${num}</span>${esc(when)}</div>${what ? `<div class="as-what">${esc(what)}</div>` : ''}<div class="as-btns">${html || '<span class="as-none">coming</span>'}</div></div>`;
     // the rebuilt assessments (Tim, 13 Dec; mockups handoff/mockups/assess-wiring 5-7, decisions 5a/5b v4): the placement check once
@@ -519,7 +540,13 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
     // the paperclip and Parts, on a lesson row of the ladder or of an at-a-glance pop-up (anchor: the strip button for a pop-up)
     const act = (e, at) => {
       const mb = e.target.closest('[data-mr-btn]');
-      if (mb) { e.preventDefault(); mrToggle(mb, ctx.clips[mb.dataset.mrBtn]); return true; }
+      if (mb) { e.preventDefault(); mrToggle(mb, ctx.clips[mb.dataset.mrBtn]); if (pop && pop.contains(mb)) pop.classList.toggle('wide', mb.classList.contains('on')); return true; }
+      const sc = e.target.closest('[data-sup-lesson]');
+      if (sc && ctx.supRow && !(pop && pop.contains(sc))) { e.preventDefault(); if (popBtn === sc) { closePop(); return true; } const d = sc.dataset;
+        openPop(sc, ctx.supRow(d.supLesson, d.supGrade, d.supTitle), 'll-suppop', 'Support lesson: ' + d.supTitle); sc.classList.add('on');
+        const me = pop; pop.addEventListener('click', ev => { if (act(ev, sc)) ev.stopPropagation(); });
+        const off = () => { if (pop !== me) { sc.classList.remove('on'); document.removeEventListener('click', off, true); } }; document.addEventListener('click', () => setTimeout(off), true);
+        return true; }
       const c = e.target.closest('[data-clip]');
       if (c) { e.preventDefault(); if (popBtn === c) { closePop(); return true; } const k = c.dataset.clip, cl = ctx.clips[k];
         const t = (c.closest('.ll-ls').querySelector('.t b') || {}).textContent || k; openPop(at || c, clipHtml(cl, t), '', 'Paperclip: ' + t);
@@ -568,12 +595,12 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const got = {};
   function mount(el, ctx) {
     const root = ctx.root || '', key = el.__pwlKey = {};
-    const draw = () => { const c = Object.assign({ root, clips: got['c' + root] || {}, hw: got['h' + root] || {}, xp: got['x' + root] || {}, strandHref: id => root + 'lessons/intervention/' + id + '/' }, ctx);
+    const draw = () => { const c = Object.assign({ root, clips: got['c' + root] || {}, hw: got['h' + root] || {}, xp: got['x' + root] || {}, sup: got['s' + root] || {}, strandHref: id => root + 'lessons/intervention/' + id + '/' }, ctx);
       el.__pwlCtx = c; el.innerHTML = ladder(c); wire(el, c); paint(el); };
-    const had = !!(got['c' + root] && got['h' + root] && got['x' + root]);
+    const had = !!(got['c' + root] && got['h' + root] && got['x' + root] && got['s' + root]);
     draw();
-    return Promise.all([clipsOf(root), hwOf(root), xpOf(root)]).then(([clips, hw, xp]) => {
-      got['c' + root] = clips; got['h' + root] = hw; got['x' + root] = xp;
+    return Promise.all([clipsOf(root), hwOf(root), xpOf(root), supOf(root)]).then(([clips, hw, xp, sup]) => {
+      got['c' + root] = clips; got['h' + root] = hw; got['x' + root] = xp; got['s' + root] = sup;
       if (!had && el.__pwlKey === key) draw();
       goStep(el);
       return el;
