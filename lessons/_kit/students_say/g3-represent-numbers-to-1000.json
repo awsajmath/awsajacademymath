@@ -1,7 +1,6 @@
 {
  "slug": "g3-represent-numbers-to-1000",
  "scripts": {
-  "b86129fb51": "Ones under ones. / 8 + 5 = 13. / I *exchange* 10 ones for 1 ten. | That makes 8 tens. / 48 + 35 = [83].",
   "4a47072d04": "Counting in 5s / *adds 5* each time. | 35, 40, 45, [50].",
   "5e9757d37c": "The long hand on 6 / is *half past*: 30 minutes. | The time is [6:30].",
   "52244fc3e8": "1 kg is *1,000 g*. | 1,000 g is more than 800 g. / [1 kg] is heavier.",
@@ -28,6 +27,7 @@
   "0b6e3edd4f": "I *sort* first. / No tens: *0 is a place holder*. | 5 hundreds, 0 tens, 8 ones. / The number is [508].",
   "42b3bb764e": "The tens column / stays *empty*. | I draw [6] hundreds, / [0] tens / and [6] ones.",
   "38c11a90e2": "The *value* of the counters / is what counts. | 4 hundreds, 0 tens, 6 ones / is [406]. / [Amir] is right.",
-  "c7624a1796": "452 is 4 hundreds, / 5 tens, 2 ones. / I *compare* each column. | [2] hundreds, [0] tens / and [1] one are missing."
+  "c7624a1796": "452 is 4 hundreds, / 5 tens, 2 ones. / I *compare* each column. | [2] hundreds, [0] tens / and [1] one are missing.",
+  "b3f109f38d": "Ones under ones. / 8 + 5 = 13. / I *exchange* 10 ones for 1 ten. | That makes 8 tens. / 48 + 35 = [83]."
  }
 }
