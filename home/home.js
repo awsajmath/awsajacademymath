@@ -321,7 +321,7 @@
   var KEY = "awsaj_class", PACE_KEY = "awsajAssess:pace";
   var PACES = ["Standard", "Priority", "Essential"];
   var PACE_HELP = { Standard: "every lesson", Priority: "a shorter path", Essential: "the shortest path" };
-  var ASSESS = [["strand", "Strand placement tests", "Day 1 of each domain, Form A or Form B"], ["unit", "Unit assessments", "Pre-assessment on the first day, post-assessment on the last day"],
+  var ASSESS = [["strand", "Strand placement tests", "At the start of each strand's first unit in a domain, Form A or Form B"], ["unit", "Unit assessments", "Pre-assessment on the first day, post-assessment on the last day"],
     ["intervention", "Step checks", "On the pathway: Before, After A and After B (only for students who missed After A)"], ["quiz", "Weekly quizzes", "One a week, for the pacing you teach (on the pathway: each review day)"],
     ["ccss", "Domain tests", "At the end of each domain: Version A for everyone, Version B to retake"]];
   var GRADE_IDS = ["PK", "K", "G1", "G2", "G3", "G4", "G5"];
@@ -985,7 +985,7 @@
       plan.order.forEach(function (b) { plan.blocks[b].rows.forEach(function (r) { (byWk[r.wk] = byWk[r.wk] || []).push(r); }); });
       var at = function (b, j) { var r = plan.blocks[b].rows[j], L = byWk[r.wk] || [], W0 = weekInfo(r.wk); return { wk: r.wk, day: posDay(L.indexOf(r), L.length, W0.days) }; };
       // the CCSS domain assessments: pre on the first day of the domain's first block, post on the last day of the block with its exam
-      var preAt = {}, doms = {};
+      var preAt = {}, doms = {}, sDay = {};
       plan.order.forEach(function (b) { var u = plan.blocks[b].u; if (u.kind === "domain" && u.dom) (doms[u.dom] = doms[u.dom] || []).push(b); });
       Object.keys(doms).forEach(function (dom) {
         var bs = doms[dom].filter(function (b) { return plan.blocks[b].rows.length; }); if (!bs.length) return;
@@ -993,10 +993,11 @@
         var nm = (ex && ex.name) || (typeof DOMAINS !== "undefined" && (DOMAINS[dom] || {}).name) || dom, p0 = at(b0, 0), rE = plan.blocks[bE].rows, p1 = at(bE, rE.length - 1);
         preAt[b0] = 1;
         // Tim, 17 Dec: day 1 of the domain = the strand placement test of each strand the domain teaches; the domain test at the end
+        // Tim, 17 Dec (card): each strand's placement test at the start of its first unit in the domain; the domain test at the end
         if (inc.strand) { var seen = {};
-          bs.forEach(function (b) { plan.blocks[b].main.forEach(function (id) { var u = UN[id] || {}, sl = u.strand_slug; if (!sl || seen[sl]) return; seen[sl] = 1;
-            var sf = A.pick(A.strandTest(T, sl));
-            add({ wk: p0.wk, day: p0.day, path: "grade", kind: "placement", type: "Strand placement test · day 1 of the domain · Form A or Form B", name: u.strand || sl, order: 0, key: "strand:" + sl,
+          bs.forEach(function (b) { plan.blocks[b].rows.forEach(function (r, j) { var u = r.other || !r.id ? {} : UN[r.id] || {}, sl = u.strand_slug; if (!sl || seen[sl]) return; seen[sl] = 1;
+            var sf = A.pick(A.strandTest(T, sl)), p = at(b, j); if (plan.unitInfo[r.id] && plan.unitInfo[r.id].first.b === b && plan.unitInfo[r.id].first.j === j) sDay[r.id] = 1;
+            add({ wk: p.wk, day: p.day, path: "grade", kind: "placement", type: "Strand placement test · start of the unit · Form A or Form B", name: u.strand || sl, order: 0, key: "strand:" + sl,
               links: [{ label: "Form A", href: sf.A }, { label: "Form B", href: sf.B }, { label: "Key A", href: sf.AKey }, { label: "Key B", href: sf.BKey }] }); }); }); }
         if (!inc.ccss) return;
         add({ wk: p1.wk, day: p1.day, path: "grade", kind: "exam", type: "Domain test · end of the domain · Version A for everyone, Version B to retake", name: nm, order: 5, key: "exam:" + c.grade + ":" + bE, ccss: ex ? ex.ccss : [],
@@ -1004,8 +1005,8 @@
       });
       Object.keys(plan.unitInfo).sort(function (x, y) { var X = plan.unitInfo[x].first, Y = plan.unitInfo[y].first; return X.wk < Y.wk ? -1 : X.wk > Y.wk ? 1 : plan.order.indexOf(X.b) - plan.order.indexOf(Y.b) || X.j - Y.j; }).forEach(function (id) {
         var I = plan.unitInfo[id], u = UN[id] || {}, nm = u.name || id, f = A.pick(((A.unitTests(T, id, pace)[0]) || {}).links || []);
-        var day2 = preAt[I.first.b] && I.first.j === 0 && plan.blocks[I.first.b].rows.length > 1 && inc.strand;    // the strand placement tests are on day 1
-        var s0 = at(I.first.b, I.first.j), s0b = day2 ? at(I.first.b, 1) : s0, s1 = at(I.end.b, I.end.j);
+        var day2 = sDay[id] && plan.blocks[I.first.b].rows.length > I.first.j + 1;    // the strand placement test is on the unit's first day
+        var s0 = at(I.first.b, I.first.j), s0b = day2 ? at(I.first.b, I.first.j + 1) : s0, s1 = at(I.end.b, I.end.j);
         if (s0b.wk === s0.wk && s0b.day === s0.day && day2) s0b = { wk: s0.wk, day: Math.min(weekInfo(s0.wk).days - 1, s0.day + 1) };
         if (inc.unit) {
           add({ wk: s0b.wk, day: s0b.day, path: "grade", kind: "unit", type: "Unit pre-assessment · " + pace + " · first day of the unit", name: "Unit: " + nm, order: 2, key: "upre:" + id, src: f.pre, links: lk("Print", f.pre, "Key", f.preKey) });

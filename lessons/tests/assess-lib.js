@@ -1,6 +1,6 @@
 /* The Assessments page, sorted by pathway (Tim, 16 Dec 2026; mockups handoff/assess-page/).
-   One page per grade (Standard, Priority, Essential tabs; each domain in teaching order: strand placement test(s) on day 1
-   (Tim, 17 Dec), unit assessments, weekly quizzes, the domain test Versions A and B at the end) and one page per Intervention strand (placement test, then each
+   One page per grade (Standard, Priority, Essential tabs; each domain in teaching order: strand placement test before each strand's first
+   unit (Tim, 17 Dec), unit assessments, weekly quizzes, the domain test Versions A and B at the end) and one page per Intervention strand (placement test, then each
    grade step: step check Before, pathway quizzes, After A, After B). Reads the same files as assess.js (AwsajAssess.load):
    only assessments listed there are shown, so rebuilt files appear by themselves.
    Use: AwsajAssessLib.home(el, {onGrade, onStrand}), .grade(el, gradeId), .strand(el, slug). */
@@ -66,14 +66,15 @@
     const counts = PACE.map(([p, lab]) => { const B = gradeData(d, g, p), ex = B.filter(b => b.exam).length, u = B.reduce((n, b) => n + b.units.length, 0), q = B.reduce((n, b) => n + b.quizzes.length, 0);
       return `<button type="button" class="al-pace${p === pace ? ' al-on' : ''}" data-al-pace="${p}"><b>${lab}</b><span>${ex ? plural(ex, 'domain test') + ' · ' : ''}${plural(u, 'unit')} · ${plural(q, 'weekly quiz').replace('quizs', 'quizzes')}</span></button>`; }).join('');
     let h = `<div class="al-lbl">${esc(gname(g).toUpperCase())} · PICK THE PATHWAY</div><div class="al-seg">${counts}</div>` +
-      `<div class="al-leg">${tag('al-violet', 'PLACEMENT')} strand placement test, day 1 of the domain ${tag('al-red', 'DOMAIN')} domain test at the end, Version A and Version B ${tag('al-blue', 'UNIT')} unit pre and post ${tag('al-teal', 'WEEKLY')} one quiz each week: tap a week</div>`;
+      `<div class="al-leg">${tag('al-violet', 'PLACEMENT')} strand placement test, at the start of each strand's first unit ${tag('al-red', 'DOMAIN')} domain test at the end, Version A and Version B ${tag('al-blue', 'UNIT')} unit pre and post ${tag('al-teal', 'WEEKLY')} one quiz each week: tap a week</div>`;
     blocks.forEach(b => {
       const col = (DOM[b.dom] || [0, '#E5DED1'])[1], e = b.exam;
       h += `<section class="al-blk"><div class="al-bh" style="background:${col}"><span class="al-bt">${esc(b.name)}</span><span class="al-bw">${esc(String(b.weeks).replace('-', ' to '))}</span></div>`;
-      b.strands.forEach(sl => { const f = AA.placement(d.T || {}, sl), nm = (ST.find(x => x[0] === sl) || [sl, sl])[1];
-        h += `<div class="al-row al-c-violet"><span class="al-wk">${esc(e && e.preWeek || '')}</span>${tag('al-violet', 'PLACEMENT')}<span class="al-rt">Strand placement test: ${esc(nm)}</span><span class="al-rs">Day 1 of the domain · Form A or Form B</span>` +
-          `<span class="al-bs">${AA.btn('Form A', f.A)}${AA.keys([['Key A', f.AKey]])}${AA.btn('Form B', f.B)}${AA.keys([['Key B', f.BKey]])}</span></div>`; });
+      const shown = {};
       b.units.forEach(u => {
+        if (b.exam && u.strand && !shown[u.strand]) { shown[u.strand] = 1; const f = AA.placement(d.T || {}, u.strand), nm = (ST.find(x => x[0] === u.strand) || [u.strand, u.strand])[1];
+          h += `<div class="al-row al-c-violet"><span class="al-wk"></span>${tag('al-violet', 'PLACEMENT')}<span class="al-rt">Strand placement test: ${esc(nm)}</span><span class="al-rs">Start of the unit below · Form A or Form B</span>` +
+            `<span class="al-bs">${AA.btn('Form A', f.A)}${AA.keys([['Key A', f.AKey]])}${AA.btn('Form B', f.B)}${AA.keys([['Key B', f.BKey]])}</span></div>`; }
         h += `<div class="al-row al-c-blue"><span class="al-wk">${u.week ? W2(u.week) : ''}</span>${tag('al-blue', 'UNIT')}<span class="al-rt">Unit: ${esc(u.name)}</span><span class="al-rs">Pre on the unit's first day · post on its last day${u.items ? ' · ' + plural(u.items, 'question') : ''}</span>` +
           `<span class="al-bs">${AA.btn('Pre', rel(u.pre))}${AA.keys([['Pre key', rel(u.preKey)]])}${AA.btn('Post', rel(u.post))}${AA.keys([['Post key', rel(u.postKey)]])}</span></div>`;
       });
