@@ -3,7 +3,7 @@
  "scripts": {
   "3b819333f4": "*Multiply* is equal groups. / 3 groups of 5. | 5, 10, [15]. / 5 × 3 = [15].",
   "f2faadb51c": "A foot ruler / has *12 inches*. | 1 foot = [12] inches.",
-  "84e781a85a": "*Tens* with tens, / ones with ones. | 40 + 30 = [70]. / 6 + 7 = [13]. / 70 + 13 = [83].",
+  "84e781a85a": "*Ones* with ones, / tens with tens. | 6 + 7 = [13]. / 40 + 30 = [70]. / 70 + 13 = [83].",
   "3dc999d068": "The long hand / counts *minutes* in 5s. | The short hand is past [4]. / The long hand is on 7: [35]. / It is [4:35].",
   "7ad812c889": "The long hand / counts *minutes* in 5s. | The short hand is past [3]. / The long hand is on 2: [10]. / It is [3:10].",
   "2a593139b7": "The hour hand / goes round *2 times* / in 1 day. | 12 + 12 = [24]. / 1 day is [24] hours.",
@@ -14,7 +14,7 @@
   "50ebc059bd": "*a.m.* comes first / in the day, / then p.m. | [10:00 a.m.], / [2:00 p.m.], / [8:00 p.m.]",
   "781c19d027": "Before noon is *a.m.* / Night after midnight / is a.m. | It is 1:45 [a.m.]",
   "5cdc57feaf": "All are a.m. / I compare the *hours*. | 6 is the earliest. / I circle [b], [6:18 a.m.]",
-  "44587a247d": "12:15 p.m. is / *just after noon*. | 12:15 p.m. is [earlier] / than 4:00 p.m. / Tiny is [false].",
+  "44587a247d": "12:15 p.m. is / *just after noon*. | 12:15 p.m. is [earlier] / than 4:00 p.m. / Tiny is [not right].",
   "6918b56bfa": "The long hand / counts *minutes* in 5s. | The long hand is on [8]. / The short hand is / between [7] and [8].",
   "0028a075ab": "After noon is *p.m.* / 12:30 is just after noon. | Lunch is 12:30 [p.m.]",
   "a0546af680": "After noon is *p.m.* / Bed time is evening. | Noor goes to bed / at 8:15 [p.m.]",

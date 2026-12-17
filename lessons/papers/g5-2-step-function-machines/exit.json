@@ -22,7 +22,7 @@
    "id": "G5_2_step_function_machines-exit-1",
    "n": 1,
    "prompt": "Find the output. Input 3, then × 5, then + 4.",
-   "kind": "number",
+   "kind": "text",
    "answer_line": "The output is ___",
    "read_aloud": "Say: \"Find the output. Input 3, then × 5, then + 4.\" Point to the picture.",
    "ccss": "5.OA.A.2",
@@ -31,11 +31,10 @@
     "url": "lessons/g5-2-step-function-machines/",
     "problem": "Exit 1"
    },
-   "answer": "15, then 19",
-   "answer_full": "15, then 19",
+   "answer": "3 × 5 = 15, 15 + 4 = 19. The output is 19.",
+   "answer_full": "3 × 5 = 15, 15 + 4 = 19. The output is 19.",
    "svg": "<svg data-write=\"1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 464 128\" width=\"464\" height=\"128\"><rect x=\"4\" y=\"50\" width=\"84\" height=\"72\" rx=\"5\" fill=\"#fff\" stroke=\"#2f6fd0\" stroke-width=\"2.6\"/><text x=\"46.0\" y=\"43\" font-family=\"Andika, sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#2f6fd0\" text-anchor=\"middle\">Input</text><text x=\"46.0\" y=\"96.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">3</text><line x1=\"92\" y1=\"86.0\" x2=\"114\" y2=\"86.0\" stroke=\"#2f6fd0\" stroke-width=\"4\"/><polygon points=\"112,78.0 124,86.0 112,94.0\" fill=\"#2f6fd0\"/><rect x=\"128\" y=\"50\" width=\"84\" height=\"72\" rx=\"5\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"170.0\" y=\"96.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">× 5</text><line x1=\"216\" y1=\"86.0\" x2=\"238\" y2=\"86.0\" stroke=\"#2f6fd0\" stroke-width=\"4\"/><polygon points=\"236,78.0 248,86.0 236,94.0\" fill=\"#2f6fd0\"/><line x1=\"232.0\" y1=\"42\" x2=\"232.0\" y2=\"80.0\" stroke=\"#888\" stroke-width=\"1.6\" stroke-dasharray=\"4 3\"/><rect x=\"201.0\" y=\"6\" width=\"62\" height=\"36\" rx=\"4\" fill=\"#fff\" stroke=\"#666\" stroke-width=\"1.8\"/><rect x=\"252\" y=\"50\" width=\"84\" height=\"72\" rx=\"5\" fill=\"#fdeebd\" stroke=\"#222\" stroke-width=\"2.6\"/><text x=\"294.0\" y=\"96.8\" font-family=\"Andika, sans-serif\" font-size=\"30\" font-weight=\"400\" fill=\"#222\" text-anchor=\"middle\">+ 4</text><line x1=\"340\" y1=\"86.0\" x2=\"362\" y2=\"86.0\" stroke=\"#2f6fd0\" stroke-width=\"4\"/><polygon points=\"360,78.0 372,86.0 360,94.0\" fill=\"#2f6fd0\"/><rect x=\"376\" y=\"50\" width=\"84\" height=\"72\" rx=\"5\" fill=\"#fff\" stroke=\"#d62828\" stroke-width=\"2.6\"/><text x=\"418.0\" y=\"43\" font-family=\"Andika, sans-serif\" font-size=\"16\" font-weight=\"400\" fill=\"#d62828\" text-anchor=\"middle\">Output</text></svg>",
    "work": "<p class=\"frame\">The output is <span class=\"box\"></span></p>",
-   "boxes": 2,
    "teacher": {
     "introduce": "In this problem we find the output.",
     "ell": "Read the stem aloud once: “The output is ___.”",

@@ -13,7 +13,7 @@
   "eeac01998e": "6 is *double* 3. / I double the 3s fact. | 4 × 3 = 12. / So 4 × 6 = [24].",
   "fef9290b24": "I count *back* in 6s. / Each jump takes away 6. | 60, 54, [48], / [42], 36, [30].",
   "ed7c7e57f9": "*Divide undoes multiply*. / 6 rows of 7 is 42. | 42 ÷ 6 = [7]. / 42 ÷ 7 = [6].",
-  "99e76a7933": "I check *each fact* / with the 6s count. | 6 × 6 = 36, not 32. / That is [false]. / 60 ÷ 6 = 10: [true].",
+  "99e76a7933": "I check *each fact* / with the 6s count. | 6 × 6 = 36, not 32. / That is [not right]. / 60 ÷ 6 = 10: [true].",
   "abb70b1647": "A *multiple* of 6 / is in the 6s count. / It is always even. | [18], [36] and [6] are. / [15], [20] and [63] are not.",
   "9188b60c5d": "I count in 6s. / I *add 6* each time. | 6, 12, [18], / [24], 30, [36].",
   "f7b55f7bbf": "*Divide undoes multiply*. / I use the inverse. | 3 × [6] = 18. / [30] ÷ 6 = 5. / 6 × [8] = 48.",

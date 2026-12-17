@@ -23,7 +23,7 @@
   "9fa976ad55": "Adding 5: / the units digits go / *3, 8, 3, 8*. | 3, 8, [13], [18], [23]. / I circle [13], [18] and [23].",
   "bc3e2a491b": "Adding 10 / changes the tens, / *not the ones*. | The units digit / is always [4]. / I circle [b].",
   "dc05641557": "Adding 3 / changes odd to even / each time. | 3, 6, 9, [12], [15], [18]. / Odd and even [alternate].",
-  "ddfc787044": "The *units digits* / repeat in a cycle. | 6, 10, 14, [18], [22], [26]. / Next is 30. / The next units digit is [0].",
+  "ddfc787044": "The *units digits* repeat. | 6, 10, 14, [18], [22], [26]. / Next is [30], / so the units digit is [0].",
   "af23599394": "Adding 10 / does not change / the *units digit*. | It always ends in 5, / so it is always [odd]. / [No] even numbers.",
   "a608bd8de8": "The *units digits* / repeat in a cycle. | 4, 8, [12], [16], [20]. / Units: [4], [8], [2], [6], [0]."
  }

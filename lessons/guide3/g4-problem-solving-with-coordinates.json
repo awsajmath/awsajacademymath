@@ -33,7 +33,7 @@
    "say": "Look at our path: today we use coordinates we know to find missing coordinates.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to read and plot coordinates on a grid.",
+    "right": "We learned to read and plot points (x, y) on a coordinate grid.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },

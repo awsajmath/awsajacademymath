@@ -15,7 +15,7 @@
   "f2188d1ae4": "Same denominator: / I compare the *numerators*. | 3 is less than 7. / 3 eighths is [less] / than 7 eighths.",
   "0ab8b3e43d": "Same numerator. / More equal parts means / *smaller parts*. | Fourths are bigger than tenths. / 3 tenths is [less] / than 3 fourths.",
   "9af7293b8b": "I make the *denominators the same*. / 5 × 3 = 15. | 2 fifths = [6] fifteenths. / 6 is less than 7. / 2 fifths is [less] than 7 fifteenths.",
-  "dc391ab81e": "Same numerator. / *Fifths* are bigger parts / than ninths. | 4 fifths is [greater] / than 4 ninths. / Tiny is [wrong].",
+  "dc391ab81e": "Same numerator. / *Fifths* are bigger parts / than ninths. | 4 fifths is [greater] / than 4 ninths. / Tiny is [not right].",
   "9d89123896": "I shade, then compare. / Same denominator: / compare the *numerators*. | 1 fourth is [less] / than 3 fourths.",
   "4ce13169fe": "Same numerator. / Thirds are *bigger parts* / than fourths. | 1 fourth is [less] / than 1 third.",
   "98847717bb": "Same numerator. / More equal parts means / *smaller parts*. | 4 tenths is [less] than 4 sevenths. / 5 ninths is [less] than 5 sixths.",
@@ -24,7 +24,7 @@
   "4e980db906": "Same numerator. / More equal parts means / *smaller parts*. | 3 tenths is [greater] / than 3 twenty-thirds.",
   "cc270c3114": "Same denominator: / I compare the *numerators*. | 7 ninths is [greater] than 4 ninths. / 5 twelfths is [less] than 7 twelfths.",
   "f5c49721fc": "Bars the same length / are the *same amount*. | 2 thirds = [4] sixths. / 4 is less than 5. / 2 thirds is [less] than 5 sixths.",
-  "8439a2d2fb": "I make the *denominators the same*. / 2 thirds = [8] twelfths. | 2 thirds is [greater] than 7 twelfths. / 4 fifths = [8] tenths. / So 7 tenths is [less].",
+  "8439a2d2fb": "2 thirds = [8] *twelfths*. / 4 fifths = [8] tenths. | 2 thirds [>] 7 twelfths. / 7 tenths [<] 4 fifths.",
   "084c7ef912": "I compare with *1 half*. / Half of 18 is 9. / Half of 10 is 5. | 3 eighteenths is [less] than 1 half. / 7 tenths is [more]. / 3 eighteenths [<] 7 tenths."
  }
 }

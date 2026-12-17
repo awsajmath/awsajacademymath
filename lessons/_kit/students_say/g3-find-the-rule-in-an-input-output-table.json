@@ -1,14 +1,14 @@
 {
  "slug": "g3-find-the-rule-in-an-input-output-table",
  "scripts": {
-  "e93e422b0d": "× 2 is *double*. / Double the tens, / then the ones. | 20 + 4 = 24. / So 12 × 2 = [24].",
+  "e93e422b0d": "× 2 is *double*. | Double 2 is [4]. / Double 10 is [20]. / So 12 × 2 = [24].",
   "dcb1c84791": "*10 more* changes / the tens digit only. | 8 tens become [9] tens. / 10 more than 386 / is [396].",
   "92931de7c9": "The minute hand on 6 / is *half past*. / 30 minutes. | It is [3:30], / half past [3].",
   "274ed72e1e": "I *count up* / from 28 to 73. / The jumps are the difference. | 2 + 43 = [45]. / So 73 − 28 = [45].",
   "0c078d5618": "I *count on* from 8 / to 12. | 8 and [4] more / is 12.",
   "f57fd6f2fc": "7 needs 3 / to *make 10*. / 5 is 3 and 2. | 7 + 3 = 10. / 10 + 2 = [12].",
   "58a10d36b7": "4 × 3 is / 4 *groups of* 3. | 3, 6, 9, [12]. / 4 × 3 = [12].",
-  "595bed6e3b": "A *rule* is one change / that works for every input. / I check every pair. | One pair can [fool us]. / The rule must work / for [every pair].",
+  "595bed6e3b": "A *rule* works / for every pair. | One pair can [fool us]. / I check [every pair].",
   "1c032849c8": "Each input / grows by the same amount. / That is the *rule*. | 2 + 4 = 6. / 3 + 4 = 7. / The rule is [add 4].",
   "a9b54571e5": "A *rule* must work / for every pair. / 2 + 4 is 6, not 10. | 2 × 5 = 10. / The rule is [multiply by 5].",
   "c49c088089": "The *rule* tells me / what to do / to each input. | 15 − 3 = [12]. / 20 − 3 = [17].",

@@ -1,0 +1,2552 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "G2",
+ "slug": "quiz-path-measurement-g2",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Measurement pathway · review day",
+     "paper": "quiz-path-measurement-g2/w01.pdf",
+     "key": "quiz-path-measurement-g2/w01-key.pdf",
+     "html": "quiz-path-measurement-g2/w01.html",
+     "key_html": "quiz-path-measurement-g2/w01-key.html",
+     "pages": 2,
+     "minutes": 8,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+       "id": "G2_Add_and_subtract_on_a_number_line",
+       "title": "Add and subtract within 100 on a number line (jumps of tens and ones)"
+      },
+      {
+       "slug": "g2-measure-in-metres-and-centimetres",
+       "id": "G2_Measure_in_metres_and_centimetres",
+       "title": "Measure in meters and centimeters"
+      },
+      {
+       "slug": "g2-measure-in-millimetres",
+       "id": "G2_Measure_in_millimetres",
+       "title": "Measure in millimeters"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W01",
+        "rule": "count",
+        "msg": "5 questions (pathway: 6)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-path-measurement-g2-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.B.5"
+       ],
+       "prompt": "Find 37 + 22. Draw the jumps.",
+       "form_prompt": "Find 37 + 22. Draw the jumps. Jump (a) ___ tens and (b) ___ ones. 37 + 22 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 47,; 59",
+       "accept": [
+        "2; 47,; 59",
+        "2, 47,, 59"
+       ],
+       "paper_answer": "59",
+       "answer_full": "2 tens and 2 ones · 47, 57, 58, 59 · 37 + 22 = 59",
+       "points": 1,
+       "help": "Find 37 + 22. Draw the jumps. What is 37 plus 22?",
+       "read_aloud": "Find 37 + 22. Draw the jumps. What is 37 plus 22?",
+       "model_boxes": false,
+       "answer_line": "Jump ___ tens and ___ ones. 37 + 22 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_on_a_number_line",
+        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
+        "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "draw_line"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.B.5"
+       ],
+       "prompt": "Find 49 − 21. Draw the jumps back.",
+       "form_prompt": "Find 49 − 21. Draw the jumps back. Jump (a) ___ tens and (b) ___ ones. 49 − 21 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 39,; 28",
+       "accept": [
+        "2; 39,; 28",
+        "2, 39,, 28"
+       ],
+       "paper_answer": "28",
+       "answer_full": "2 tens and 1 one · 39, 29, 28 · 49 − 21 = 28",
+       "points": 1,
+       "help": "Find 49 − 21. Draw the jumps back. What is 49 minus 21?",
+       "read_aloud": "Find 49 − 21. Draw the jumps back. What is 49 minus 21?",
+       "model_boxes": false,
+       "answer_line": "Jump ___ tens and ___ ones. 49 − 21 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_on_a_number_line",
+        "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+        "url": "/lessons/g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones/",
+        "slug": "g2-add-and-subtract-within-100-on-a-number-line-jumps-of-tens-and-ones",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": "draw_line"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.A.1",
+        "2.MD.A.2"
+       ],
+       "prompt": "Circle the tool to measure the bookcase.",
+       "form_prompt": "Circle the tool to measure the bookcase.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "meter stick",
+        "ruler"
+       ],
+       "answer": "meter stick",
+       "accept": [
+        "meter stick"
+       ],
+       "paper_answer": "meter stick",
+       "answer_full": "meter stick (the ruler is too short)",
+       "points": 1,
+       "help": "Circle the tool to measure the bookcase. Is it meter stick or ruler?",
+       "read_aloud": "Circle the tool to measure the bookcase. Is it meter stick or ruler?",
+       "model_boxes": false,
+       "answer_line": "meter stick ruler",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Measure_in_metres_and_centimetres",
+        "title": "Measure in meters and centimeters",
+        "url": "/lessons/g2-measure-in-metres-and-centimetres/",
+        "slug": "g2-measure-in-metres-and-centimetres",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "beside_ruler"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.A.1",
+        "2.MD.A.2"
+       ],
+       "prompt": "Circle the tool to measure the door.",
+       "form_prompt": "Circle the tool to measure the door.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "meter stick",
+        "ruler"
+       ],
+       "answer": "meter stick",
+       "accept": [
+        "meter stick"
+       ],
+       "paper_answer": "meter stick",
+       "answer_full": "meter stick",
+       "points": 1,
+       "help": "Circle the tool to measure the door. Is it meter stick or ruler?",
+       "read_aloud": "Circle the tool to measure the door. Is it meter stick or ruler?",
+       "model_boxes": false,
+       "answer_line": "meter stick ruler",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Measure_in_metres_and_centimetres",
+        "title": "Measure in meters and centimeters",
+        "url": "/lessons/g2-measure-in-metres-and-centimetres/",
+        "slug": "g2-measure-in-metres-and-centimetres",
+        "week": "Week 1",
+        "problem": "You Do 3",
+        "helper": "icon"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.A.1"
+       ],
+       "prompt": "Circle the longer length.",
+       "form_prompt": "Circle the longer length.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "1 cm",
+        "1 mm"
+       ],
+       "answer": "1 cm",
+       "accept": [
+        "1 cm"
+       ],
+       "paper_answer": "1 cm",
+       "answer_full": "1 cm",
+       "points": 1,
+       "help": "Circle the longer length. Is it 1 cm or 1 mm?",
+       "read_aloud": "Circle the longer length. Is it 1 cm or 1 mm?",
+       "model_boxes": false,
+       "answer_line": "1 cm 1 mm",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Measure_in_millimetres",
+        "title": "Measure in millimeters",
+        "url": "/lessons/g2-measure-in-millimetres/",
+        "slug": "g2-measure-in-millimetres",
+        "week": "Week 1",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "unit_week": 2,
+     "block": null,
+     "subtitle": "Measurement pathway · review day",
+     "paper": "quiz-path-measurement-g2/w02.pdf",
+     "key": "quiz-path-measurement-g2/w02-key.pdf",
+     "html": "quiz-path-measurement-g2/w02.html",
+     "key_html": "quiz-path-measurement-g2/w02-key.html",
+     "pages": 2,
+     "minutes": 6,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-compare-lengths",
+       "id": "G2_Compare_lengths",
+       "title": "Compare lengths"
+      },
+      {
+       "slug": "g2-add-lengths",
+       "id": "G2_Add_lengths",
+       "title": "Add lengths"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W02",
+        "rule": "count",
+        "msg": "4 questions (pathway: 6)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W02 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 4
+     },
+     "items": [
+      {
+       "id": "quiz-path-measurement-g2-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.A.4"
+       ],
+       "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
+       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "Answers vary: length − width",
+       "accept": [
+        "Answers vary: length − width",
+        "answers vary: length − width"
+       ],
+       "paper_answer": "Answers vary: length − width",
+       "answer_full": "Answers vary: length − width",
+       "points": 1,
+       "help": "Measure the length and the width of your desk in cm. Find the difference.",
+       "read_aloud": "Measure the length and the width of your desk in cm. Find the difference.",
+       "model_boxes": false,
+       "answer_line": "Length ___ cm Width ___ cm Difference ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Compare_lengths",
+        "title": "Compare lengths",
+        "url": "/lessons/g2-compare-lengths/",
+        "slug": "g2-compare-lengths",
+        "week": "Week 2",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "prompt": "Find the total. Convert first.",
+       "form_prompt": "Find the total. Convert first. 40 mm = (a) ___ cm 40 mm + 5 cm = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 9",
+       "accept": [
+        "4; 9",
+        "4, 9"
+       ],
+       "paper_answer": "9 cm",
+       "answer_full": "4 cm. 9 cm.",
+       "points": 1,
+       "help": "Find the total. Convert first.",
+       "read_aloud": "Find the total. Convert first.",
+       "model_boxes": false,
+       "answer_line": "40 mm = ___ cm 40 mm + 5 cm = ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Add_lengths",
+        "title": "Add lengths",
+        "url": "/lessons/g2-add-lengths/",
+        "slug": "g2-add-lengths",
+        "week": "Week 2",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "prompt": "Find the total of 60 cm and 50 cm. Circle it.",
+       "form_prompt": "Find the total of 60 cm and 50 cm. Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 1 m 10 cm",
+        "b) 110 m",
+        "c) 1 m 1 cm",
+        "d) 11 cm"
+       ],
+       "answer": "a) 1 m 10 cm",
+       "accept": [
+        "a) 1 m 10 cm",
+        "a",
+        "1 m 10 cm"
+       ],
+       "paper_answer": "a) 1 m 10 cm",
+       "answer_full": "a) 1 m 10 cm (60 + 50 = 110 cm)",
+       "points": 1,
+       "help": "Find the total of 60 cm and 50 cm. Circle it. Is it a) 1 m 10 cm, b) 110 m, c) 1 m 1 cm or d) 11 cm?",
+       "read_aloud": "Find the total of 60 cm and 50 cm. Circle it. Is it a) 1 m 10 cm, b) 110 m, c) 1 m 1 cm or d) 11 cm?",
+       "model_boxes": false,
+       "answer_line": "a) 1 m 10 cm b) 110 m c) 1 m 1 cm d) 11 cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Add_lengths",
+        "title": "Add lengths",
+        "url": "/lessons/g2-add-lengths/",
+        "slug": "g2-add-lengths",
+        "week": "Week 2",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "prompt": "A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm.",
+       "form_prompt": "A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm. 54 cm + 72 cm = (a) ___ cm (b) ___ cm = (c) ___ m and (d) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "126 cm = 1 m and 26 cm",
+       "accept": [
+        "126 cm = 1 m and 26 cm"
+       ],
+       "paper_answer": "126 cm = 1 m and 26 cm",
+       "answer_full": "126 cm = 1 m and 26 cm",
+       "points": 1,
+       "help": "A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm.",
+       "read_aloud": "A shelf is 54 cm long. A box is 72 cm long. Find the total length. Write it in m and cm.",
+       "model_boxes": false,
+       "answer_line": "54 cm + 72 cm = ___ cm ___ cm = ___ m and ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Add_lengths",
+        "title": "Add lengths",
+        "url": "/lessons/g2-add-lengths/",
+        "slug": "g2-add-lengths",
+        "week": "Week 2",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "unit_week": 3,
+     "block": null,
+     "subtitle": "Measurement pathway · review day",
+     "paper": "quiz-path-measurement-g2/w03.pdf",
+     "key": "quiz-path-measurement-g2/w03-key.pdf",
+     "html": "quiz-path-measurement-g2/w03.html",
+     "key_html": "quiz-path-measurement-g2/w03-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-subtract-lengths",
+       "id": "G2_Subtract_lengths",
+       "title": "Subtract lengths"
+      },
+      {
+       "slug": "g2-compare-units-inches-feet-yards-and-centimetres",
+       "id": "G2_Compare_units_inches_feet_yards_cm",
+       "title": "Compare units: inches, feet, yards and centimeters"
+      },
+      {
+       "slug": "g2-measure-and-estimate-in-inches-and-feet",
+       "id": "G2_Measure_estimate_inches_feet",
+       "title": "Measure and estimate in inches and feet"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W03 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W03 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-path-measurement-g2-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "prompt": "Complete the column subtraction. The lengths are in cm.",
+       "form_prompt": "Complete the column subtraction. The lengths are in cm. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "37",
+       "accept": [
+        "37"
+       ],
+       "paper_answer": "37 cm",
+       "answer_full": "37 cm",
+       "points": 1,
+       "help": "Complete the column subtraction. The lengths are in cm.",
+       "read_aloud": "Complete the column subtraction. The lengths are in cm.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w03.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Subtract_lengths",
+        "title": "Subtract lengths",
+        "url": "/lessons/g2-subtract-lengths/",
+        "slug": "g2-subtract-lengths",
+        "week": "Week 3",
+        "problem": "You Do 3",
+        "helper": "colc"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "prompt": "Subtract. Convert first.",
+       "form_prompt": "Subtract. Convert first. 30 mm = (a) ___ cm 8 cm − 30 mm = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 5",
+       "accept": [
+        "3; 5",
+        "3, 5"
+       ],
+       "paper_answer": "5 cm",
+       "answer_full": "3 cm. 5 cm.",
+       "points": 1,
+       "help": "Subtract. Convert first.",
+       "read_aloud": "Subtract. Convert first.",
+       "model_boxes": false,
+       "answer_line": "30 mm = ___ cm 8 cm − 30 mm = ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Subtract_lengths",
+        "title": "Subtract lengths",
+        "url": "/lessons/g2-subtract-lengths/",
+        "slug": "g2-subtract-lengths",
+        "week": "Week 3",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.A.2",
+        "2.MD.A.3"
+       ],
+       "prompt": "Find the length of the brush in inches and in centimeters.",
+       "form_prompt": "Find the length of the brush in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 13",
+       "accept": [
+        "5; 13",
+        "5, 13"
+       ],
+       "paper_answer": "5 inches",
+       "answer_full": "5 inches · about 13 cm",
+       "points": 1,
+       "help": "Find the length of the brush in inches and in centimeters.",
+       "read_aloud": "Find the length of the brush in inches and in centimeters.",
+       "model_boxes": false,
+       "answer_line": "___ inches ___ cm",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w03.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Compare_units_inches_feet_yards_cm",
+        "title": "Compare units: inches, feet, yards and centimeters",
+        "url": "/lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
+        "slug": "g2-compare-units-inches-feet-yards-and-centimetres",
+        "week": "Week 3",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.A.2",
+        "2.MD.A.3"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 1 foot = ___ inches",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "12",
+       "answer_full": "12",
+       "points": 1,
+       "help": "Complete.",
+       "read_aloud": "Complete.",
+       "model_boxes": false,
+       "answer_line": "1 foot = ___ inches",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Compare_units_inches_feet_yards_cm",
+        "title": "Compare units: inches, feet, yards and centimeters",
+        "url": "/lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
+        "slug": "g2-compare-units-inches-feet-yards-and-centimetres",
+        "week": "Week 3",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w03-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.A.3"
+       ],
+       "prompt": "Find the length of the eraser.",
+       "form_prompt": "Find the length of the eraser. ___ inches",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 inches",
+       "answer_full": "3 inches",
+       "points": 1,
+       "help": "Find the length of the eraser. How many inches?",
+       "read_aloud": "Find the length of the eraser. How many inches?",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w03.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Measure_estimate_inches_feet",
+        "title": "Measure and estimate in inches and feet",
+        "url": "/lessons/g2-measure-and-estimate-in-inches-and-feet/",
+        "slug": "g2-measure-and-estimate-in-inches-and-feet",
+        "week": "Week 3",
+        "problem": "You Do 1",
+        "helper": "ruler"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "2": "3"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w03-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.A.3"
+       ],
+       "prompt": "Find the length of the eraser.",
+       "form_prompt": "Find the length of the eraser. ___ inches",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 inches",
+       "answer_full": "4 inches",
+       "points": 1,
+       "help": "Find the length of the eraser. How many inches?",
+       "read_aloud": "Find the length of the eraser. How many inches?",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w03.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_Measure_estimate_inches_feet",
+        "title": "Measure and estimate in inches and feet",
+        "url": "/lessons/g2-measure-and-estimate-in-inches-and-feet/",
+        "slug": "g2-measure-and-estimate-in-inches-and-feet",
+        "week": "Week 3",
+        "problem": "You Do 1",
+        "helper": "ruler"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "2": "4"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w04": {
+     "name": "Week 4 quiz",
+     "week": 4,
+     "unit_week": 4,
+     "block": null,
+     "subtitle": "Measurement pathway · review day",
+     "paper": "quiz-path-measurement-g2/w04.pdf",
+     "key": "quiz-path-measurement-g2/w04-key.pdf",
+     "html": "quiz-path-measurement-g2/w04.html",
+     "key_html": "quiz-path-measurement-g2/w04-key.html",
+     "pages": 3,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
+       "id": "G2_Measure_set_of_objects_nearest_unit",
+       "title": "Measure lengths of a set of objects to the nearest whole unit"
+      },
+      {
+       "slug": "g2-record-the-measurement-data-in-a-table",
+       "id": "G2_Record_measurement_data_in_a_table",
+       "title": "Record the measurement data in a table"
+      },
+      {
+       "slug": "g2-show-measurement-data-on-a-line-plot",
+       "id": "G2_Show_measurement_data_on_a_line_plot",
+       "title": "Show measurement data on a line plot"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W04 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W04 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W04 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W04 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-measurement-g2-w04-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.A.1"
+       ],
+       "prompt": "Find the length of the crayon to the nearest inch.",
+       "form_prompt": "Find the length of the crayon to the nearest inch. ___ inches",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "about 3",
+       "accept": [
+        "about 3"
+       ],
+       "paper_answer": "about 3 inches",
+       "answer_full": "about 3 inches",
+       "points": 1,
+       "help": "Find the length of the crayon to the nearest inch. How many inches?",
+       "read_aloud": "Find the length of the crayon to the nearest inch. How many inches?",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w04.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Measure_set_of_objects_nearest_unit",
+        "title": "Measure lengths of a set of objects to the nearest whole unit",
+        "url": "/lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
+        "slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
+        "week": "Week 4",
+        "problem": "You Do 1",
+        "helper": "measure"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w04-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.A.1"
+       ],
+       "prompt": "Find the length of the stick to the nearest centimeter.",
+       "form_prompt": "Find the length of the stick to the nearest centimeter. ___ cm",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "about 6",
+       "accept": [
+        "about 6"
+       ],
+       "paper_answer": "about 6 cm",
+       "answer_full": "about 6 cm",
+       "points": 1,
+       "help": "Find the length of the stick to the nearest centimeter. How many cm?",
+       "read_aloud": "Find the length of the stick to the nearest centimeter. How many cm?",
+       "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w04.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Measure_set_of_objects_nearest_unit",
+        "title": "Measure lengths of a set of objects to the nearest whole unit",
+        "url": "/lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
+        "slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
+        "week": "Week 4",
+        "problem": "You Do 2",
+        "helper": "measure"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w04-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "prompt": "Find how much longer Mariam's ribbon is than Hamad's ribbon.",
+       "form_prompt": "Find how much longer Mariam's ribbon is than Hamad's ribbon. ___ inches",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2 inches",
+       "answer_full": "2 inches (9 − 7)",
+       "points": 1,
+       "help": "Find how much longer Mariam's ribbon is than Hamad's ribbon. How many inches?",
+       "read_aloud": "Find how much longer Mariam's ribbon is than Hamad's ribbon. How many inches?",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w04.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Record_measurement_data_in_a_table",
+        "title": "Record the measurement data in a table",
+        "url": "/lessons/g2-record-the-measurement-data-in-a-table/",
+        "slug": "g2-record-the-measurement-data-in-a-table",
+        "week": "Week 4",
+        "problem": "You Do 6",
+        "helper": "table"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "6": "7",
+        "8": "9"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w04-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "prompt": "Find the length of the marker.",
+       "form_prompt": "Find the length of the marker. ___ inches",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 inches",
+       "answer_full": "3 inches",
+       "points": 1,
+       "help": "Find the length of the marker. How many inches?",
+       "read_aloud": "Find the length of the marker. How many inches?",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w04.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Record_measurement_data_in_a_table",
+        "title": "Record the measurement data in a table",
+        "url": "/lessons/g2-record-the-measurement-data-in-a-table/",
+        "slug": "g2-record-the-measurement-data-in-a-table",
+        "week": "Week 4",
+        "problem": "You Do 3",
+        "helper": "table"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "5": "3",
+        "6": "4",
+        "7": "5"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w04-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "prompt": "Find the length with the most Xs.",
+       "form_prompt": "Find the length with the most Xs. ___ inches",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 inches",
+       "answer_full": "4 inches",
+       "points": 1,
+       "help": "Find the length with the most Xs. How many inches?",
+       "read_aloud": "Find the length with the most Xs. How many inches?",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w04.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "slug": "g2-show-measurement-data-on-a-line-plot",
+        "week": "Week 4",
+        "problem": "You Do 5",
+        "helper": "line_plot"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w04-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "prompt": "Draw an X for each pencil in the table.",
+       "form_prompt": "Draw an X for each pencil in the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "5: 2 Xs",
+       "answer_full": "5: 2 Xs · 6: 1 X · 7: 1 X",
+       "points": 1,
+       "help": "Draw an X for each pencil in the table.",
+       "read_aloud": "Draw an X for each pencil in the table.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w04.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "slug": "g2-show-measurement-data-on-a-line-plot",
+        "week": "Week 4",
+        "problem": "You Do 6",
+        "helper": "table"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w05": {
+     "name": "Week 5 quiz",
+     "week": 5,
+     "unit_week": 5,
+     "block": null,
+     "subtitle": "Measurement pathway · review day",
+     "paper": "quiz-path-measurement-g2/w05.pdf",
+     "key": "quiz-path-measurement-g2/w05-key.pdf",
+     "html": "quiz-path-measurement-g2/w05.html",
+     "key_html": "quiz-path-measurement-g2/w05-key.html",
+     "pages": 3,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-solve-longer-by-problems-using-bar-models",
+       "id": "G2_Solve_longer_by_problems_bar_models",
+       "title": "Solve 'longer by' problems using bar models"
+      },
+      {
+       "slug": "g2-solve-shorter-by-problems-using-bar-models",
+       "id": "G2_Solve_shorter_by_problems_bar_models",
+       "title": "Solve 'shorter by' problems using bar models"
+      },
+      {
+       "slug": "g2-pounds-and-pence-us-dollars-cents",
+       "id": "G2_Pounds_and_pence",
+       "title": "Riyals and dirhams"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 2,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W05 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W05 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-measurement-g2-w05-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "prompt": "The blue ribbon is 10 cm. The red ribbon is 30 cm. Find how much longer the red ribbon is.",
+       "form_prompt": "The blue ribbon is 10 cm. The red ribbon is 30 cm. Find how much longer the red ribbon is. 30 + / − 10 = ? ? = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "20",
+       "accept": [
+        "20"
+       ],
+       "paper_answer": "30 − 10 = ?",
+       "answer_full": "30 − 10 = ? · ? = 20 cm",
+       "points": 1,
+       "help": "The blue ribbon is 10 cm. The red ribbon is 30 cm. Find how much longer the red ribbon is.",
+       "read_aloud": "The blue ribbon is 10 cm. The red ribbon is 30 cm. Find how much longer the red ribbon is.",
+       "model_boxes": false,
+       "answer_line": "30 + / − 10 = ? ? = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w05.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Solve_longer_by_problems_bar_models",
+        "title": "Solve 'longer by' problems using bar models",
+        "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
+        "slug": "g2-solve-longer-by-problems-using-bar-models",
+        "week": "Week 5",
+        "problem": "You Do 3",
+        "helper": "cmp"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "20": "10",
+        "50": "30",
+        "30": "20"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w05-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "prompt": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is.",
+       "form_prompt": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is. 44 + / − 19 = ? ? = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "44 − 19 = ?",
+       "answer_full": "44 − 19 = ? · ? = 25 cm",
+       "points": 1,
+       "help": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is.",
+       "read_aloud": "The green ribbon is 19 cm. The black ribbon is 44 cm. Find how much longer the black ribbon is.",
+       "model_boxes": false,
+       "answer_line": "44 + / − 19 = ? ? = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w05.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Solve_longer_by_problems_bar_models",
+        "title": "Solve 'longer by' problems using bar models",
+        "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
+        "slug": "g2-solve-longer-by-problems-using-bar-models",
+        "week": "Week 5",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "29": "19",
+        "64": "44",
+        "35": "25"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w05-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "prompt": "The blue ribbon is 60 cm. The green ribbon is 90 cm. Find how much shorter the blue ribbon is.",
+       "form_prompt": "The blue ribbon is 60 cm. The green ribbon is 90 cm. Find how much shorter the blue ribbon is. 90 + / − 60 = ? ? = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "90 − 60 = ?",
+       "answer_full": "90 − 60 = ? · ? = 30 cm",
+       "points": 1,
+       "help": "The blue ribbon is 60 cm. The green ribbon is 90 cm. Find how much shorter the blue ribbon is.",
+       "read_aloud": "The blue ribbon is 60 cm. The green ribbon is 90 cm. Find how much shorter the blue ribbon is.",
+       "model_boxes": false,
+       "answer_line": "90 + / − 60 = ? ? = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w05.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Solve_shorter_by_problems_bar_models",
+        "title": "Solve 'shorter by' problems using bar models",
+        "url": "/lessons/g2-solve-shorter-by-problems-using-bar-models/",
+        "slug": "g2-solve-shorter-by-problems-using-bar-models",
+        "week": "Week 5",
+        "problem": "You Do 3",
+        "helper": "cmp"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "40": "60",
+        "70": "90"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w05-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "prompt": "Sara's rope is 56 inches. Ali's rope is 93 inches. Find how much shorter Sara's rope is.",
+       "form_prompt": "Sara's rope is 56 inches. Ali's rope is 93 inches. Find how much shorter Sara's rope is. 93 + / − 56 = ? ? = ___ in",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "37",
+       "accept": [
+        "37"
+       ],
+       "paper_answer": "93 − 56 = ?",
+       "answer_full": "93 − 56 = ? · ? = 37 inches",
+       "points": 1,
+       "help": "Sara's rope is 56 inches. Ali's rope is 93 inches. Find how much shorter Sara's rope is.",
+       "read_aloud": "Sara's rope is 56 inches. Ali's rope is 93 inches. Find how much shorter Sara's rope is.",
+       "model_boxes": false,
+       "answer_line": "93 + / − 56 = ? ? = ___ in",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w05.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Solve_shorter_by_problems_bar_models",
+        "title": "Solve 'shorter by' problems using bar models",
+        "url": "/lessons/g2-solve-shorter-by-problems-using-bar-models/",
+        "slug": "g2-solve-shorter-by-problems-using-bar-models",
+        "week": "Week 5",
+        "problem": "You Do 4",
+        "helper": "cmp"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "46": "56",
+        "83": "93"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w05-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "Count the money.",
+       "form_prompt": "Count the money. ___ dirhams",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "27",
+       "accept": [
+        "27"
+       ],
+       "paper_answer": "27 dirhams",
+       "answer_full": "27 dirhams",
+       "points": 1,
+       "help": "Count the money. How many dirhams?",
+       "read_aloud": "Count the money. How many dirhams?",
+       "model_boxes": false,
+       "answer_line": "___ dirhams",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w05.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Pounds_and_pence",
+        "title": "Riyals and dirhams",
+        "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
+        "slug": "g2-pounds-and-pence-us-dollars-cents",
+        "week": "Week 5",
+        "problem": "You Do 1",
+        "helper": "C"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w05-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "Circle the money with the greater value.",
+       "form_prompt": "Circle the money with the greater value.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "50 dh",
+        "QR 1"
+       ],
+       "answer": "QR 1",
+       "accept": [
+        "QR 1",
+        "qr 1"
+       ],
+       "paper_answer": "QR 1",
+       "answer_full": "QR 1 (100 dirhams)",
+       "points": 1,
+       "help": "Circle the money with the greater value. Is it 50 dh or QR 1?",
+       "read_aloud": "Circle the money with the greater value. Is it 50 dh or QR 1?",
+       "model_boxes": false,
+       "answer_line": "50 dh QR 1",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w05.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_Pounds_and_pence",
+        "title": "Riyals and dirhams",
+        "url": "/lessons/g2-pounds-and-pence-us-dollars-cents/",
+        "slug": "g2-pounds-and-pence-us-dollars-cents",
+        "week": "Week 5",
+        "problem": "You Do 2",
+        "helper": "M"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w06": {
+     "name": "Week 6 quiz",
+     "week": 6,
+     "unit_week": 6,
+     "block": null,
+     "subtitle": "Measurement pathway · review day",
+     "paper": "quiz-path-measurement-g2/w06.pdf",
+     "key": "quiz-path-measurement-g2/w06-key.pdf",
+     "html": "quiz-path-measurement-g2/w06.html",
+     "key_html": "quiz-path-measurement-g2/w06-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
+       "id": "G2_Convert_pounds_and_pence",
+       "title": "Convert riyals and dirhams"
+      },
+      {
+       "slug": "g2-add-money-us-dollars-cents",
+       "id": "G2_Add_money",
+       "title": "Add money (riyals and dirhams)"
+      },
+      {
+       "slug": "g2-subtract-money-us-dollars-cents",
+       "id": "G2_Subtract_money",
+       "title": "Subtract money (riyals and dirhams)"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W06 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W06 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W06 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W06 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 5
+     },
+     "items": [
+      {
+       "id": "quiz-path-measurement-g2-w06-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "Convert 645 dh to riyals and dirhams.",
+       "form_prompt": "Convert 645 dh to riyals and dirhams. 645 dh = QR (a) ___ and (b) ___ dh Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 45",
+       "accept": [
+        "6; 45",
+        "6, 45"
+       ],
+       "paper_answer": "QR 6 and 45 dh",
+       "answer_full": "QR 6 and 45 dh",
+       "points": 1,
+       "help": "Convert 645 dh to riyals and dirhams.",
+       "read_aloud": "Convert 645 dh to riyals and dirhams.",
+       "model_boxes": false,
+       "answer_line": "645 dh = QR ___ and ___ dh",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Convert_pounds_and_pence",
+        "title": "Convert riyals and dirhams",
+        "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
+        "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
+        "week": "Week 6",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w06-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "Convert to dirhams.",
+       "form_prompt": "Convert to dirhams. QR 3 and 52 dh = ___ dh",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "352",
+       "accept": [
+        "352"
+       ],
+       "paper_answer": "352 dh",
+       "answer_full": "352 dh",
+       "points": 1,
+       "help": "Convert to dirhams.",
+       "read_aloud": "Convert to dirhams.",
+       "model_boxes": false,
+       "answer_line": "QR 3 and 52 dh = ___ dh",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Convert_pounds_and_pence",
+        "title": "Convert riyals and dirhams",
+        "url": "/lessons/g2-convert-pounds-and-pence-us-dollars-cents/",
+        "slug": "g2-convert-pounds-and-pence-us-dollars-cents",
+        "week": "Week 6",
+        "problem": "You Do 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w06-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "True or false? QR 2 and 60 dh + QR 1 and 30 dh = QR 3 and 90 dh",
+       "form_prompt": "True or false? QR 2 and 60 dh + QR 1 and 30 dh = QR 3 and 90 dh",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True. QR 3 and 90 dh.",
+       "points": 1,
+       "help": "True or false? QR 2 and 60 dh + QR 1 and 30 dh = QR 3 and 90 dh.",
+       "read_aloud": "True or false? QR 2 and 60 dh + QR 1 and 30 dh = QR 3 and 90 dh.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Add_money",
+        "title": "Add money (riyals and dirhams)",
+        "url": "/lessons/g2-add-money-us-dollars-cents/",
+        "slug": "g2-add-money-us-dollars-cents",
+        "week": "Week 6",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w06-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "QR 1 and 50 dh + QR 1 and 50 dh. Circle the total.",
+       "form_prompt": "QR 1 and 50 dh + QR 1 and 50 dh. Circle the total.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "QR 2 and 50 dh",
+        "QR 3",
+        "QR 2"
+       ],
+       "answer": "QR 3",
+       "accept": [
+        "QR 3",
+        "qr 3"
+       ],
+       "paper_answer": "QR 3",
+       "answer_full": "QR 3",
+       "points": 1,
+       "help": "QR 1 and 50 dh + QR 1 and 50 dh. Circle the total. Is it QR 2 and 50 dh, QR 3 or QR 2?",
+       "read_aloud": "QR 1 and 50 dh + QR 1 and 50 dh. Circle the total. Is it QR 2 and 50 dh, QR 3 or QR 2?",
+       "model_boxes": false,
+       "answer_line": "QR 2 and 50 dh QR 3 QR 2",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Add_money",
+        "title": "Add money (riyals and dirhams)",
+        "url": "/lessons/g2-add-money-us-dollars-cents/",
+        "slug": "g2-add-money-us-dollars-cents",
+        "week": "Week 6",
+        "problem": "You Do 5",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "same lesson problem as another assessment, as the lesson has it",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w06-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "Subtract in columns. 95 dh − 27 dh",
+       "form_prompt": "Subtract in columns. 95 dh − 27 dh",
+       "form": "as on paper",
+       "kind": "money",
+       "choices": [],
+       "answer": "68 dh",
+       "accept": [
+        "68 dh",
+        "68",
+        "68 dirhams"
+       ],
+       "paper_answer": "68 dh",
+       "answer_full": "68 dh",
+       "points": 1,
+       "help": "Subtract in columns. 95 dh − 27 dh.",
+       "read_aloud": "Subtract in columns. 95 dh − 27 dh.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w06.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Subtract_money",
+        "title": "Subtract money (riyals and dirhams)",
+        "url": "/lessons/g2-subtract-money-us-dollars-cents/",
+        "slug": "g2-subtract-money-us-dollars-cents",
+        "week": "Week 6",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "37": "27",
+        "85": "95",
+        "48": "68"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w06-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "Subtract in columns. 95 dh − 17 dh",
+       "form_prompt": "Subtract in columns. 95 dh − 17 dh",
+       "form": "as on paper",
+       "kind": "money",
+       "choices": [],
+       "answer": "78 dh",
+       "accept": [
+        "78 dh",
+        "78",
+        "78 dirhams"
+       ],
+       "paper_answer": "78 dh",
+       "answer_full": "78 dh",
+       "points": 1,
+       "help": "Subtract in columns. 95 dh − 17 dh.",
+       "read_aloud": "Subtract in columns. 95 dh − 17 dh.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w06.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_Subtract_money",
+        "title": "Subtract money (riyals and dirhams)",
+        "url": "/lessons/g2-subtract-money-us-dollars-cents/",
+        "slug": "g2-subtract-money-us-dollars-cents",
+        "week": "Week 6",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "37": "17",
+        "85": "95",
+        "48": "78"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w07": {
+     "name": "Week 7 quiz",
+     "week": 7,
+     "unit_week": 7,
+     "block": null,
+     "subtitle": "Measurement pathway · review day",
+     "paper": "quiz-path-measurement-g2/w07.pdf",
+     "key": "quiz-path-measurement-g2/w07-key.pdf",
+     "html": "quiz-path-measurement-g2/w07.html",
+     "key_html": "quiz-path-measurement-g2/w07-key.html",
+     "pages": 2,
+     "minutes": 12,
+     "merged_weeks": [
+      8
+     ],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-find-change-us-dollars-cents",
+       "id": "G2_Find_change",
+       "title": "Find change (riyals and dirhams)"
+      },
+      {
+       "slug": "g2-tell-the-time-to-5-minutes",
+       "id": "G2_Tell_the_time_to_5_minutes",
+       "title": "Tell the time to 5 minutes"
+      },
+      {
+       "slug": "g2-read-time-on-a-digital-clock",
+       "id": "G2_Read_time_on_a_digital_clock",
+       "title": "Read time on a digital clock"
+      },
+      {
+       "slug": "g2-use-am-and-pm",
+       "id": "G2_Use_am_and_pm",
+       "title": "Use am and pm"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 3,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W07",
+        "rule": "count",
+        "msg": "8 questions (pathway: 6)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W07 7",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g2 W07 8",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-measurement-g2-w07-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "A drink costs 15 dh. You pay 100 dh. Subtract in columns to find the change.",
+       "form_prompt": "A drink costs 15 dh. You pay 100 dh. Subtract in columns to find the change.",
+       "form": "as on paper",
+       "kind": "money",
+       "choices": [],
+       "answer": "85 dh",
+       "accept": [
+        "85 dh",
+        "85",
+        "85 dirhams"
+       ],
+       "paper_answer": "85 dh",
+       "answer_full": "85 dh",
+       "points": 1,
+       "help": "A drink costs 15 dh. You pay 100 dh. Subtract in columns to find the change.",
+       "read_aloud": "A drink costs 15 dh. You pay 100 dh. Subtract in columns to find the change.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w07.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Find_change",
+        "title": "Find change (riyals and dirhams)",
+        "url": "/lessons/g2-find-change-us-dollars-cents/",
+        "slug": "g2-find-change-us-dollars-cents",
+        "week": "Week 7",
+        "problem": "You Do 3",
+        "helper": "col_sum"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "35": "15",
+        "65": "85"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w07-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "prompt": "A cap costs QR 8. You pay QR 10. How much change?",
+       "form_prompt": "A cap costs QR 8. You pay QR 10. How much change? QR 10 − QR 8 = QR ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "QR 2",
+       "answer_full": "QR 2",
+       "points": 1,
+       "help": "A cap costs QR 8. You pay QR 10. How much change?",
+       "read_aloud": "A cap costs QR 8. You pay QR 10. How much change?",
+       "model_boxes": false,
+       "answer_line": "QR 10 − QR 8 = QR ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Find_change",
+        "title": "Find change (riyals and dirhams)",
+        "url": "/lessons/g2-find-change-us-dollars-cents/",
+        "slug": "g2-find-change-us-dollars-cents",
+        "week": "Week 7",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "6": "8",
+        "4": "2"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w07-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Draw the hands. Show 20 minutes to 2.",
+       "form_prompt": "Draw the hands. Show 20 minutes to 2. How many do you draw? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "Long hand on 4",
+       "answer_full": "Long hand on 4. Short hand nearly at 2.",
+       "points": 1,
+       "help": "Draw the hands. Show 20 minutes to 2.",
+       "read_aloud": "Draw the hands. Show 20 minutes to 2.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w07.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "slug": "g2-tell-the-time-to-5-minutes",
+        "week": "Week 7",
+        "problem": "You Do 6",
+        "helper": "blank"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "2",
+        "8": "4"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w07-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Draw the hands. Show 20 minutes to 3.",
+       "form_prompt": "Draw the hands. Show 20 minutes to 3. How many do you draw? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "Long hand on 6",
+       "answer_full": "Long hand on 6. Short hand nearly at 3.",
+       "points": 1,
+       "help": "Draw the hands. Show 20 minutes to 3.",
+       "read_aloud": "Draw the hands. Show 20 minutes to 3.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w07.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Tell_the_time_to_5_minutes",
+        "title": "Tell the time to 5 minutes",
+        "url": "/lessons/g2-tell-the-time-to-5-minutes/",
+        "slug": "g2-tell-the-time-to-5-minutes",
+        "week": "Week 7",
+        "problem": "You Do 6",
+        "helper": "blank"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4": "3",
+        "8": "6"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w07-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 30",
+       "accept": [
+        "4; 30",
+        "4, 30"
+       ],
+       "paper_answer": "4:30",
+       "answer_full": "4:30",
+       "points": 1,
+       "help": "Write the time on the digital clock.",
+       "read_aloud": "Write the time on the digital clock.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w07.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "slug": "g2-read-time-on-a-digital-clock",
+        "week": "Week 7",
+        "problem": "You Do 2",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "2": "4"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w07-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Write the time on the digital clock.",
+       "form_prompt": "Write the time on the digital clock. (a) ___ : (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "10; 40",
+       "accept": [
+        "10; 40",
+        "10, 40"
+       ],
+       "paper_answer": "10:40",
+       "answer_full": "10:40",
+       "points": 1,
+       "help": "Write the time on the digital clock.",
+       "read_aloud": "Write the time on the digital clock.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w07.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_Read_time_on_a_digital_clock",
+        "title": "Read time on a digital clock",
+        "url": "/lessons/g2-read-time-on-a-digital-clock/",
+        "slug": "g2-read-time-on-a-digital-clock",
+        "week": "Week 7",
+        "problem": "You Do 5",
+        "helper": "clock"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "50": "40"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w07-7",
+       "n": 7,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "Noor goes to bed. Circle the time.",
+       "form_prompt": "Noor goes to bed. Circle the time.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "8:15 p.m.",
+        "8:15 a.m."
+       ],
+       "answer": "8:15 p.m",
+       "accept": [
+        "8:15 p.m"
+       ],
+       "paper_answer": "8:15 p.m",
+       "answer_full": "8:15 p.m.",
+       "points": 1,
+       "help": "Noor goes to bed. Circle the time. Is it 8:15 p.m. or 8:15 a.m.?",
+       "read_aloud": "Noor goes to bed. Circle the time. Is it 8:15 p.m. or 8:15 a.m.?",
+       "model_boxes": false,
+       "answer_line": "8:15 p.m. 8:15 a.m.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w07.html",
+        "cell": "youdo-6"
+       },
+       "source_lesson": {
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "slug": "g2-use-am-and-pm",
+        "week": "Week 7",
+        "problem": "You Do 2",
+        "helper": "sky"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g2-w07-8",
+       "n": 8,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "prompt": "School starts in the morning. Write a.m. or p.m.",
+       "form_prompt": "School starts in the morning. Write a.m. or p.m. 7:30 ___",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "a.m",
+       "accept": [
+        "a.m"
+       ],
+       "paper_answer": "a.m",
+       "answer_full": "a.m.",
+       "points": 1,
+       "help": "School starts in the morning. Write a.m. or p.m.",
+       "read_aloud": "School starts in the morning. Write a.m. or p.m.",
+       "model_boxes": false,
+       "answer_line": "7:30 ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g2/w07.html",
+        "cell": "youdo-7"
+       },
+       "source_lesson": {
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "slug": "g2-use-am-and-pm",
+        "week": "Week 7",
+        "problem": "You Do 3",
+        "helper": "dclock"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "measurement",
+ "strand_name": "Measurement",
+ "lessons_per_week": 3,
+ "skipped_optional": [
+  "g2-metres-centimetres-and-millimetres",
+  "g2-years-months-and-days",
+  "g2-days-and-hours",
+  "g2-minutes-and-seconds",
+  "g2-units-of-time"
+ ],
+ "left_out": [
+  {
+   "lesson": "g2-measure-in-centimetres-and-millimetres",
+   "why": "no problem that makes a quiz item"
+  }
+ ]
+}

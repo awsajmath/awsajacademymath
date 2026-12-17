@@ -1,0 +1,1105 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.K.NBT",
+ "name": "Number and Operations in Base Ten",
+ "grade": "K",
+ "strand": "Number and Operations in Base Ten",
+ "slug": "domain-k-nbt",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "K_Understand_10",
+     "title": "Understand 10",
+     "week": "W11",
+     "codes": [
+      "K.NBT.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "K_Understand_11_12_and_13",
+     "title": "Understand 11, 12 and 13",
+     "week": "W11",
+     "codes": [
+      "K.NBT.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Understand_14_15_and_16",
+     "title": "Understand 14, 15 and 16",
+     "week": "W11",
+     "codes": [
+      "K.NBT.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Understand_17_18_and_19",
+     "title": "Understand 17, 18 and 19",
+     "week": "W11",
+     "codes": [
+      "K.NBT.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Count_by_making_groups_of_tens",
+     "title": "Count by making groups of tens",
+     "week": "W12",
+     "codes": [
+      "K.NBT.A.1",
+      "1.NBT.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Groups_of_tens_and_ones",
+     "title": "Groups of tens and ones",
+     "week": "W12",
+     "codes": [
+      "K.NBT.A.1",
+      "1.NBT.B.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Partition_into_tens_and_ones",
+     "title": "Partition into tens and ones",
+     "week": "W12",
+     "codes": [
+      "K.NBT.A.1",
+      "1.NBT.B.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "K_Sort_objects",
+     "title": "Sort objects",
+     "week": "W13",
+     "codes": [
+      "K.MD.B.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "E"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 14,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.NBT Domain pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Understand_11_12_and_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.NBT Domain pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Understand_14_15_and_16 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.NBT Domain pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Understand_17_18_and_19 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.NBT Domain pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of K_Count_by_making_groups_of_tens as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.NBT Domain pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of K_Groups_of_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.NBT Domain pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of K_Partition_into_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.NBT Domain",
+      "rule": "coverage",
+      "msg": "K.MD.B.3: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.NBT Domain post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of K_Understand_11_12_and_13 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.NBT Domain post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Understand_14_15_and_16 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.NBT Domain post 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Understand_17_18_and_19 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.NBT Domain post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of K_Count_by_making_groups_of_tens as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.NBT Domain post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of K_Groups_of_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.NBT Domain post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 7 of K_Partition_into_tens_and_ones as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Sort objects\" (K_Sort_objects, W13) has no problem that makes an assessment item"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-k-nbt/domain-pre.pdf",
+     "key": "domain-k-nbt/domain-pre-key.pdf",
+     "pages": 3,
+     "minutes": 12,
+     "items": [
+      {
+       "id": "DOMAIN_K_NBT-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Does the ten frame show 10? Circle yes or no.",
+       "form_prompt": "Does the ten frame show 10? Circle yes or no.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "yes",
+        "no"
+       ],
+       "answer": "yes",
+       "accept": [
+        "yes"
+       ],
+       "paper_answer": "yes",
+       "answer_full": "yes. 4 and 6 fill it.",
+       "points": 1,
+       "help": "Say: \"Does the ten frame show 10? Circle yes or no.\" Point to the picture. Read the choices: \"yes\", \"no\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Does the ten frame show 10? Circle yes or no.\" Point to the picture. Read the choices: \"yes\", \"no\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "yes no",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-pre-1.png",
+       "source_lesson": {
+        "id": "K_Understand_10",
+        "title": "Understand 10",
+        "url": "/lessons/k-understand-10/",
+        "week": "W11",
+        "problem": "Exit ticket 1",
+        "helper": "tf1",
+        "slug": "k-understand-10"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "4",
+        "8": "6"
+       },
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W13"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_NBT-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Is the ten frame full? Circle yes or no.",
+       "form_prompt": "Is the ten frame full? Circle yes or no.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "yes",
+        "no"
+       ],
+       "answer": "no",
+       "accept": [
+        "no"
+       ],
+       "paper_answer": "no",
+       "answer_full": "no (6)",
+       "points": 1,
+       "help": "Say: \"Is the ten frame full? Circle yes or no.\" Point to the picture. Read the choices: \"yes\", \"no\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Is the ten frame full? Circle yes or no.\" Point to the picture. Read the choices: \"yes\", \"no\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "yes no",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-pre-2.png",
+       "source_lesson": {
+        "id": "K_Understand_10",
+        "title": "Understand 10",
+        "url": "/lessons/k-understand-10/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "tf1",
+        "slug": "k-understand-10"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "6"
+       },
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W13"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_NBT-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "How many beads?",
+       "form_prompt": "How many beads? 1 ten and (a) ___ ones. There are (b) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 13",
+       "accept": [
+        "3; 13",
+        "3, 13"
+       ],
+       "paper_answer": "3 ones",
+       "answer_full": "3 ones. There are 13.",
+       "points": 1,
+       "help": "Say: \"How many beads?\" Point to the picture. Read the answer line: \"1 ten and blank ones. There are blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many beads?\" Point to the picture. Read the answer line: \"1 ten and blank ones. There are blank .\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "1 ten and ___ ones. There are ___ .",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-pre-3.png",
+       "source_lesson": {
+        "id": "K_Understand_11_12_and_13",
+        "title": "Understand 11, 12 and 13",
+        "url": "/lessons/k-understand-11-12-and-13/",
+        "week": "W11",
+        "problem": "Exit ticket 1",
+        "helper": "beadstring",
+        "slug": "k-understand-11-12-and-13"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W13"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_NBT-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-pre-4.png",
+       "source_lesson": {
+        "id": "K_Understand_14_15_and_16",
+        "title": "Understand 14, 15 and 16",
+        "url": "/lessons/k-understand-14-15-and-16/",
+        "week": "W11",
+        "problem": "Exit ticket 1",
+        "helper": "teen",
+        "slug": "k-understand-14-15-and-16"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W13"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_NBT-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Complete the sentence.",
+       "form_prompt": "Complete the sentence. 19 is (a) ___ ten and (b) ___ ones. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 9",
+       "accept": [
+        "1; 9",
+        "1, 9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "1; 9",
+       "points": 1,
+       "help": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"19 is blank ten and blank ones.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentence.\" Point to the picture. Read the answer line: \"19 is blank ten and blank ones.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "19 is ___ ten and ___ ones.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-pre-5.png",
+       "source_lesson": {
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
+        "week": "W11",
+        "problem": "Exit ticket 1",
+        "helper": "teen_v",
+        "slug": "k-understand-17-18-and-19"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W13"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_NBT-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Count the groups of ten. Write the total.",
+       "form_prompt": "Count the groups of ten. Write the total. ___ in all",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30",
+       "points": 1,
+       "help": "Say: \"Count the groups of ten. Write the total.\" Point to the picture. Read the answer line: \"blank in all\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the groups of ten. Write the total.\" Point to the picture. Read the answer line: \"blank in all\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ in all",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-pre-6.png",
+       "source_lesson": {
+        "id": "K_Count_by_making_groups_of_tens",
+        "title": "Count by making groups of tens",
+        "url": "/lessons/k-count-by-making-groups-of-tens/",
+        "week": "W12",
+        "problem": "You Do 3",
+        "helper": "loops",
+        "slug": "k-count-by-making-groups-of-tens"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W13"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_NBT-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Count the tens. Count the ones. Complete.",
+       "form_prompt": "Count the tens. Count the ones. Complete. (a) ___ ten and (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 6",
+       "accept": [
+        "1; 6",
+        "1, 6"
+       ],
+       "paper_answer": "1 ten and 6 ones",
+       "answer_full": "1 ten and 6 ones (16)",
+       "points": 1,
+       "help": "Say: \"Count the tens. Count the ones. Complete.\" Point to the picture. Read the answer line: \"blank ten and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the tens. Count the ones. Complete.\" Point to the picture. Read the answer line: \"blank ten and blank ones\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ ten and ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-pre-7.png",
+       "source_lesson": {
+        "id": "K_Groups_of_tens_and_ones",
+        "title": "Groups of tens and ones",
+        "url": "/lessons/k-groups-of-tens-and-ones/",
+        "week": "W12",
+        "problem": "You Do 3",
+        "helper": "tens_ones",
+        "slug": "k-groups-of-tens-and-ones"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W13"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_NBT-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "How many tens? How many ones?",
+       "form_prompt": "How many tens? How many ones? (a) ___ ten (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "1; 4",
+       "accept": [
+        "1; 4",
+        "1, 4"
+       ],
+       "paper_answer": "1 ten 4 ones",
+       "answer_full": "1 ten 4 ones (14)",
+       "points": 1,
+       "help": "Say: \"How many tens? How many ones?\" Point to the picture. Read the answer line: \"blank ten blank ones\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many tens? How many ones?\" Point to the picture. Read the answer line: \"blank ten blank ones\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ ten ___ ones",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-pre-8.png",
+       "source_lesson": {
+        "id": "K_Partition_into_tens_and_ones",
+        "title": "Partition into tens and ones",
+        "url": "/lessons/k-partition-into-tens-and-ones/",
+        "week": "W12",
+        "problem": "You Do 4",
+        "helper": "TO",
+        "slug": "k-partition-into-tens-and-ones"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W13"
+        }
+       ]
+      }
+     ],
+     "week": "W11"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-k-nbt/domain-post.pdf",
+     "key": "domain-k-nbt/domain-post-key.pdf",
+     "pages": 3,
+     "minutes": 12,
+     "items": [
+      {
+       "id": "DOMAIN_K_NBT-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Does the ten frame show 10? Circle yes or no.",
+       "form_prompt": "Does the ten frame show 10? Circle yes or no.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "yes",
+        "no"
+       ],
+       "answer": "yes",
+       "accept": [
+        "yes"
+       ],
+       "paper_answer": "yes",
+       "answer_full": "yes. 3 and 7 fill it.",
+       "points": 1,
+       "help": "Say: \"Does the ten frame show 10? Circle yes or no.\" Point to the picture. Read the choices: \"yes\", \"no\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Does the ten frame show 10? Circle yes or no.\" Point to the picture. Read the choices: \"yes\", \"no\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "yes no",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-post-1.png",
+       "source_lesson": {
+        "id": "K_Understand_10",
+        "title": "Understand 10",
+        "url": "/lessons/k-understand-10/",
+        "week": "W11",
+        "problem": "Exit ticket 1",
+        "helper": "tf1",
+        "slug": "k-understand-10"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "8": "7"
+       },
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W13"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_NBT-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Is the ten frame full? Circle yes or no.",
+       "form_prompt": "Is the ten frame full? Circle yes or no.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "yes",
+        "no"
+       ],
+       "answer": "no",
+       "accept": [
+        "no"
+       ],
+       "paper_answer": "no",
+       "answer_full": "no (7)",
+       "points": 1,
+       "help": "Say: \"Is the ten frame full? Circle yes or no.\" Point to the picture. Read the choices: \"yes\", \"no\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Is the ten frame full? Circle yes or no.\" Point to the picture. Read the choices: \"yes\", \"no\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "yes no",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-post-2.png",
+       "source_lesson": {
+        "id": "K_Understand_10",
+        "title": "Understand 10",
+        "url": "/lessons/k-understand-10/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "tf1",
+        "slug": "k-understand-10"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "8": "7"
+       },
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W13"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_NBT-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-post-3.png",
+       "source_lesson": {
+        "id": "K_Understand_11_12_and_13",
+        "title": "Understand 11, 12 and 13",
+        "url": "/lessons/k-understand-11-12-and-13/",
+        "week": "W11",
+        "problem": "You Do 4",
+        "helper": "teen",
+        "slug": "k-understand-11-12-and-13"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W13"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_NBT-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16"
+       ],
+       "paper_answer": "16",
+       "answer_full": "16",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-post-4.png",
+       "source_lesson": {
+        "id": "K_Understand_14_15_and_16",
+        "title": "Understand 14, 15 and 16",
+        "url": "/lessons/k-understand-14-15-and-16/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "teen",
+        "slug": "k-understand-14-15-and-16"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W13"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_NBT-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "18",
+       "accept": [
+        "18"
+       ],
+       "paper_answer": "18",
+       "answer_full": "18",
+       "points": 1,
+       "help": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Write the number.\" Point to the picture. Read the answer line: \"blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-post-5.png",
+       "source_lesson": {
+        "id": "K_Understand_17_18_and_19",
+        "title": "Understand 17, 18 and 19",
+        "url": "/lessons/k-understand-17-18-and-19/",
+        "week": "W11",
+        "problem": "Exit ticket 2",
+        "helper": "frames",
+        "slug": "k-understand-17-18-and-19"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W13"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_NBT-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Each pack has 10 pencils. Count the pencils.",
+       "form_prompt": "Each pack has 10 pencils. Count the pencils. ___ in all",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "43",
+       "accept": [
+        "43"
+       ],
+       "paper_answer": "43",
+       "answer_full": "43",
+       "points": 1,
+       "help": "Say: \"Each pack has 10 pencils. Count the pencils.\" Point to the picture. Read the answer line: \"blank in all\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Each pack has 10 pencils. Count the pencils.\" Point to the picture. Read the answer line: \"blank in all\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ in all",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-post-6.png",
+       "source_lesson": {
+        "id": "K_Count_by_making_groups_of_tens",
+        "title": "Count by making groups of tens",
+        "url": "/lessons/k-count-by-making-groups-of-tens/",
+        "week": "W12",
+        "problem": "You Do 4",
+        "helper": "pencil_packs",
+        "slug": "k-count-by-making-groups-of-tens"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W13"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_NBT-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Complete. Use the picture to help.",
+       "form_prompt": "Complete. Use the picture to help. 2 tens and 10 ones = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "30",
+       "accept": [
+        "30"
+       ],
+       "paper_answer": "30",
+       "answer_full": "30. 10 ones make 1 more ten: 3 tens.",
+       "points": 1,
+       "help": "Say: \"Complete. Use the picture to help.\" Point to the picture. Read the answer line: \"2 tens and 10 ones = blank\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete. Use the picture to help.\" Point to the picture. Read the answer line: \"2 tens and 10 ones = blank\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "2 tens and 10 ones = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-post-7.png",
+       "source_lesson": {
+        "id": "K_Groups_of_tens_and_ones",
+        "title": "Groups of tens and ones",
+        "url": "/lessons/k-groups-of-tens-and-ones/",
+        "week": "W12",
+        "problem": "You Do 6",
+        "helper": "tens_ones",
+        "slug": "k-groups-of-tens-and-ones"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W13"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_NBT-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "K.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.NBT.A.1",
+       "prompt": "Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?",
+       "form_prompt": "Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) Noor",
+        "b) Rami",
+        "c) both"
+       ],
+       "answer": "b) Rami",
+       "accept": [
+        "b) Rami",
+        "b",
+        "Rami",
+        "b) rami"
+       ],
+       "paper_answer": "b) Rami",
+       "answer_full": "b) Rami",
+       "points": 1,
+       "help": "Say: \"Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?\" Read the choices: \"a) Noor\", \"b) Rami\", \"c) both\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Noor says: “28 is 2 and 8.” Rami says: “28 is 20 and 8.” Who is right?\" Read the choices: \"a) Noor\", \"b) Rami\", \"c) both\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "a) Noor b) Rami c) both",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-k-nbt/img/DOMAIN_K_NBT-domain-post-8.png",
+       "source_lesson": {
+        "id": "K_Partition_into_tens_and_ones",
+        "title": "Partition into tens and ones",
+        "url": "/lessons/k-partition-into-tens-and-ones/",
+        "week": "W12",
+        "problem": "You Do 7",
+        "helper": "",
+        "slug": "k-partition-into-tens-and-ones"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W11-W13"
+        }
+       ]
+      }
+     ],
+     "week": "W13"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "NBT",
+ "domain_name": "Number and Operations in Base Ten",
+ "blocks": [
+  {
+   "id": "3",
+   "weeks": "W11-W13"
+  }
+ ],
+ "pre_week": "W11",
+ "post_week": "W13",
+ "standards_taught": [
+  "K.NBT.A.1"
+ ],
+ "standards_covered": [
+  "K.NBT.A.1"
+ ],
+ "standards_uncovered": {},
+ "left_out": {},
+ "dropped": {}
+}

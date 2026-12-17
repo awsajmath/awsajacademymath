@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we divide by 4: share into 4 groups or make groups of 4.", "ask": "What is 12 ÷ 4?", "look_for": {"right": "3", "mistake": "Writing 4: the number of groups."}},
   {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is half of 16?", "look_for": {"right": "1: 30 · 2: 5 · 3: 8 · 4: 44", "mistake": "Writing 32: doubling."}},
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 72 − 28?", "look_for": {"right": "1: 30 · 2: 5 · 3: 8 · 4: 44", "mistake": "Writing 56: working out 8 − 2."}},
-  {"n": 4, "say": "Last lesson we learned to multiply by 4, and today we divide by 4.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to multiply by 4.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 4, "say": "Look at our path: today we divide by 4.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count in 4s and use the 4 times-table.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What comes after 12 when we count in 4s?", "look_for": {"right": "5: 20 · 6: 16 · 7: 6", "mistake": "Writing 13: counting in 1s."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is 5 × 4?", "look_for": {"right": "5: 20 · 6: 16 · 7: 6", "mistake": "Writing 9 for 5 × 4: adding."}},
   {"n": 7, "say": "Share into 4 groups, or make groups of 4.", "ask": "What multiplication fact helps with 12 ÷ 4?", "look_for": {"right": "3 × 4 = 12", "mistake": "Says 12 × 4 = 48: multiplies the two numbers in the problem."}},

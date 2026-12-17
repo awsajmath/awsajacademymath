@@ -24,7 +24,7 @@
   "343541fea4": "*Zero* hundreds: / no hundreds part. | 7,039 = [7,000] + [30] + [9].",
   "b6d223bc3b": "The *column* gives the value, / not the color. | The number is [5,308]. / 5,308 = [5,000] + [300] + [8].",
   "f767ce44f8": "The parts must be / the *column values*, / in any order. | [4,000 + 200 + 80 + 5] / [5 + 80 + 200 + 4,000] / make 4,285.",
-  "6b0b5e990b": "I put each part / in its *column*. / 700 is 7 hundreds. | Tiny is [wrong]. / The number is [7,723].",
+  "6b0b5e990b": "I put each part / in its *column*. / 700 is 7 hundreds. | Tiny is [not right]. / The number is [7,723].",
   "de509d0e52": "*Zero* tens: / no tens part. | 9,108 = 9,000 + 100 + 8. / I circle [b]."
  }
 }

@@ -45,21 +45,24 @@ const manifest = (slug, today) => ({ format: 'awsaj-parts/1', lesson: slug, part
         pills: [...document.querySelectorAll('#partbar .pb-pill')].map(x => ({ t: x.textContent.replace(/\s+/g, ' ').trim(), a: x.tagName === 'A', href: x.href || '' })),
         stageH: document.querySelector('#stage').getBoundingClientRect().height };
     });
-    // the track: the 5 parts in order with one dot per slide (Check -> Warm-up, Learn -> I Do; no title, no Extra Practice)
+    // the track: the 5 parts in order with one dot per slide (Check -> Warm-up, Learn -> I Do; no title), then Extra
+    // Practice with a dot per Extra Practice slide when the lesson has them (Tim, 15 Dec)
     const want = {}; st.secs.forEach(s => { if (s.xp) return; const k = FOLD[s.sec] || s.sec; if (['Warm-up', 'I Do', 'We Do', 'You Do', 'Exit'].includes(k)) want[k] = (want[k] || 0) + 1; });
-    ok(st.parts.map(x => x.n).join() === Object.keys(want).join() && Object.keys(want).join() === 'Warm-up,I Do,We Do,You Do,Exit', `${tag}: parts ${st.parts.map(x => x.n)}`);
+    const nxp = st.secs.filter(s => s.xp).length; if (nxp) want['Extra Practice'] = nxp;
+    ok(st.parts.map(x => x.n).join() === Object.keys(want).join() && Object.keys(want).join() === 'Warm-up,I Do,We Do,You Do,Exit' + (nxp ? ',Extra Practice' : ''), `${tag}: parts ${st.parts.map(x => x.n)}`);
     ok(st.parts.every(x => x.dots === want[x.n]), `${tag}: one dot per slide ${JSON.stringify(st.parts)} vs ${JSON.stringify(want)}`);
     ok(st.r[0] >= 0 && st.r[1] <= st.printR + 1 && st.r[2] >= st.hdr[0] - 1 && st.r[3] <= st.hdr[1] + 1, `${tag}: inside the top bar (A+: the Coach row under it), before Print ${st.r}`);
     ok(!st.over, `${tag}: no part or pill overlaps another`);
     ok(!st.tocShown && st.ctab === 0, `${tag}: Contents is replaced (button ${st.tocShown}, tab ${st.ctab})`);
     // pills
     const names = st.pills.map(x => (x.t.match(/^(Homework|Practice|Assessment)/) || [])[1]);
-    ok(names.join() === (mf === 'today' ? 'Homework,Practice,Assessment' : 'Homework,Practice'), `${tag}: pills ${names}`);
+    // no Practice deck: no grey "Practice coming" pill (Tim, 15 Dec: Extra Practice is a lesson part)
+    ok(names.join() === (mf === 'today' ? 'Homework,Assessment' : 'Homework'), `${tag}: pills ${names}`);
     const hw = st.pills.find(x => /^Homework/.test(x.t)), pr = st.pills.find(x => /^Practice/.test(x.t));
     if (mf === 'none') ok(!hw.a && /coming/.test(hw.t), `${tag}: Homework coming (${hw.t})`);
     else ok(hw.a && /9 slides/.test(hw.t) && hw.href.includes('lessons/paper/?src=') && hw.href.includes(encodeURIComponent(`lessons/papers/${slug}/homework-core.json`)) && hw.href.includes('back=' + encodeURIComponent(`lessons/${slug}/`)), `${tag}: Homework opens its deck (${hw.t} ${hw.href})`);
-    ok(!pr.a && /coming/.test(pr.t), `${tag}: Practice coming`);
-    if (mf === 'today') ok(/Today/.test(st.pills[2].t) && /5 slides/.test(st.pills[2].t), `${tag}: Assessment Today (${st.pills[2].t})`);
+    ok(!pr, `${tag}: no Practice coming pill`);
+    if (mf === 'today') { const as = st.pills.find(x => /^Assessment/.test(x.t)) || { t: '' }; ok(/Today/.test(as.t) && /5 slides/.test(as.t), `${tag}: Assessment Today (${as.t})`); };
     if (mf !== 'none') ok(await p.$('#partbar .pb-paper') !== null, `${tag}: Paper warm-up link`);
     // dots follow the slide; a part name and a dot go there
     await p.click('#partbar .pb-part:nth-child(4) .pb-name'); await p.waitForTimeout(400);       // We Do (child 1 is the label)

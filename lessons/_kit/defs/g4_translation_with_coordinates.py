@@ -80,6 +80,17 @@ L = dict(
         dict(wide=True, prompt="Translate (8, 6) 3 left and 5 down. Write the new coordinates.", svg=None, work=f'<div class="vis">{pbox("", bh=60, fs=32)}</div>', a="(5, 1)"),
     ],
 )
+# Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
+TRI2 = [(2, 1), (5, 1), (2, 4)]
+L["youdo"] += [
+    dict(stars=1, extra=True, prompt="Translate (3, 4) 5 squares right. Write the new coordinates.", svg=None, work=f'<div class="vis">{pbox("", bh=64, fs=34)}</div>', a="(8, 4)"),
+    dict(stars=1, extra=True, prompt="Translate (7, 9) 3 squares down. Write the new coordinates.", svg=None, work=f'<div class="vis">{pbox("", bh=64, fs=34)}</div>', a="(7, 6)"),
+    dict(stars=2, extra=True, prompt="Translate the triangle 2 squares right and 3 squares up.", svg=mgrid(10, 8, cell=30, shape=TRI2, write=True), work="",
+         a="Image vertices (4, 4), (7, 4), (4, 7)."),
+    dict(stars=2, extra=True, prompt="(8, 6) is translated 3 left and 4 down. Circle the new point.", svg=None, work=mc(["(11, 2)", "(5, 2)", "(5, 10)", "(2, 5)"]), a="b) (5, 2)"),
+    dict(stars=3, extra=True, prompt="Mona says: “(6, 2) translated 4 up is (10, 2).” Explain why Mona is wrong.", svg=None,
+         work=fr("Up changes the {B}-coordinate.") + fr("The new point is ({B}, {B})."), a="y; (6, 6)"),
+]
 L["student_intro"] = "In this lesson we will slide points and shapes on a grid. We will write the new coordinates."
 finish_warm(L, WARM4, "Give a meter stick for box 2, an angle card for box 3 and grid paper for box 4.")
 
@@ -169,6 +180,19 @@ attach(L, {
         N("In this problem Alex is wrong.", "Right changes x, so (3, 8) becomes (8, 8), not (3, 13).", ["Right: x changes.", "3 + 5 = 8.", "Write (8, 8)."], "Frame: “Right changes the x-coordinate.”",
           "Hop it on a grid.", "Writing y. Response: “Is right across or up?”", tell="“Check which number changes.”", reveals="Explains the x and y rule. Skip if overloaded.",
           tools=[GM((3, 8), "5 right")]),
+        N("In this problem we slide right.", "Right 5: 3 + 5 = 8; y stays 4.", ["x: 3 + 5 = 8.", "Write (8, 4)."], "Frame: “It moved right, so x changed.”", "Hop on a grid.",
+          "Writing (3, 9). Response: “Right is across.”", tell="“Right changes the first number.”", tools=[GM((3, 4), "5 right")]),
+        N("In this problem we slide down.", "Down 3: 9 − 3 = 6; x stays 7.", ["y: 9 − 3 = 6.", "Write (7, 6)."], "Frame: “It moved down, so y changed.”", "Hop on a grid.",
+          "Writing (4, 9). Response: “Down is the second number.”", tell="“Down: subtract from y.”", tools=[GM((7, 9), "3 down")]),
+        N("In this problem we slide a triangle right and up.", "★★ Each vertex moves 2 right and 3 up: (2, 1) → (4, 4), (5, 1) → (7, 4), (2, 4) → (4, 7).",
+          ["Move 1 vertex: (2, 1) → (4, 4).", "Move the other 2 the same way.", "Join."], "Frame: “Every vertex moves 2 right and 3 up.”",
+          "Slide a tracing of the triangle.", "Moving only right. Response: “Did you move it up too?”", tell="“Same move for every vertex.”",
+          tools=[CG(TRI2, 10, 8)]),
+        N("In this problem we choose the new point.", "★★ Left 3: 8 − 3 = 5. Down 4: 6 − 4 = 2. (5, 2).", ["x: 8 − 3 = 5.", "y: 6 − 4 = 2.", "Circle b."], "Frame: “The new point is (5, 2).”",
+          "Check on a grid.", "Circling (11, 2). Response: “Left subtracts.”", tell="“Read all 4 answers.”", tools=[GM((8, 6), "3 left, 4 down")]),
+        N("In this problem Mona is wrong.", "★★★ Up changes y, so (6, 2) becomes (6, 6), not (10, 2).", ["Up: y changes.", "2 + 4 = 6.", "Write (6, 6)."], "Frame: “Up changes the y-coordinate.”",
+          "Hop it on a grid.", "Writing x. Response: “Is up across or up?”", tell="“Check which number changes.”", reveals="Explains the x and y rule. Skip if overloaded.",
+          tools=[GM((6, 2), "4 up")]),
     ],
     "exit": [
         N("In this problem we slide right and up.", "5 + 2 = 7, 3 + 4 = 7: (7, 7).", ["Add to x and y."], "Read the question aloud.", "Read aloud; no prompting.", "Swapping the numbers. Note it.",
@@ -253,7 +277,13 @@ _SUP = {
                ["Make the rectangle with a paper cutout on a grid.", "Slide it 3 right and 4 up.", "Read the 4 corners."],
                ["Make a table: old x, new x, old y, new y.", "Add 3 to each x. Add 4 to each y.", "(5, 5), (9, 5), (9, 8), (5, 8)."],
                "“Same move for every vertex.”"),
-              _pt(3, 8, 5, 0, 10, 10)],
+              _pt(3, 8, 5, 0, 10, 10),
+              _pt(3, 4, 5, 0), _pt(7, 9, 0, -3),
+              ([CG(TRI2, 10, 8), GM((2, 1), "2 right, 3 up")],
+               ["Cut out a paper triangle the same size.", "Slide it 2 right, then 3 up on the grid.", "Read each corner: (4, 4), (7, 4), (4, 7)."],
+               ["Move 1 vertex: (2, 1) to (4, 4).", "Move the other 2 the same way.", "Join the 3 new points with a ruler."],
+               "“Every vertex moves 2 right and 3 up. The shape stays the same.”"),
+              _pt(8, 6, -3, -4), _pt(6, 2, 0, 4)],
     "exit": [_pt(5, 3, 2, 4), _pt(8, 6, -3, -5)],
 }
 for _k, _rows in _SUP.items():

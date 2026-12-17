@@ -1,0 +1,965 @@
+{
+ "counting-place-value": {
+  "grades": {
+   "PK": [
+    {
+     "step": "pk-find-4-and-5",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "pk-compare-numbers-to-10",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "pk-build-numbers-beyond-10-14-20",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "K": [
+    {
+     "step": "k-count-objects-from-a-larger-group",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "k-1-more-and-1-less",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "k-count-from-50-to-100",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ],
+   "G1": [
+    {
+     "step": "g1-count-objects-to-100-by-making-10s",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g1-partition-numbers-to-100",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g1-compare-numbers",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ],
+   "G2": [
+    {
+     "step": "g2-represent-numbers-to-1000",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g2-find-1-10-or-100-more-or-less",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g2-compare-numbers-to-1000",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ],
+   "G3": [
+    {
+     "step": "g3-partition-numbers-to-1000",
+     "role": "prerequisite",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g3-round-to-the-nearest-10",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g3-round-to-the-nearest-100",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ],
+   "G4": [
+    {
+     "step": "g4-numbers-to-100000",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g4-partition-numbers-to-1000000",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g4-round-within-1000000",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ],
+   "G5": [
+    {
+     "step": "g5-numbers-to-10000000",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g5-read-and-write-numbers-to-10000000",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g5-powers-of-10",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ]
+  },
+  "missing": [],
+  "fail": 0,
+  "warn": 19,
+  "dropped": {}
+ },
+ "addition-subtraction": {
+  "grades": {
+   "PK": [
+    {
+     "step": "pk-add-more",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "pk-how-many-did-i-add",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "pk-how-many-did-i-take-away",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "K": [
+    {
+     "step": "k-number-bonds-to-10",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "k-addition-add-more",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "k-add-or-subtract-1-or-2",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ],
+   "G1": [
+    {
+     "step": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g1-add-across-a-10",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G2": [
+    {
+     "step": "g2-subtract-1s-across-a-10",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g2-subtract-two-numbers-across-a-10",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g2-add-up-to-four-two-digit-numbers",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G3": [
+    {
+     "step": "g3-add-two-4-digit-numbers-one-exchange",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g3-subtract-two-4-digit-numbers-one-exchange",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g3-solve-addition-and-subtraction-word-problems-within-1000-using-bar-models",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ],
+   "G4": [
+    {
+     "step": "g4-add-whole-numbers-with-more-than-four-digits",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g4-round-to-check-answers",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g4-find-missing-numbers",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ]
+  },
+  "missing": [],
+  "fail": 0,
+  "warn": 17,
+  "dropped": {}
+ },
+ "multiplication-division-operations": {
+  "grades": {
+   "PK": [
+    {
+     "step": "pk-sharing",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "pk-grouping",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "pk-play-with-and-build-doubles",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "K": [
+    {
+     "step": "k-count-in-10s",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "k-count-in-10s",
+     "role": "another problem",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "k-make-doubles",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G1": [
+    {
+     "step": "g1-doubling-and-halving",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g1-doubling-and-halving",
+     "role": "another problem",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g1-doubling-and-halving",
+     "role": "another problem",
+     "how": "numbers changed"
+    }
+   ],
+   "G2": [
+    {
+     "step": "g2-multiplication-equal-groups",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g2-multiples-of-5-and-10",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g2-odd-and-even-numbers",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G3": [
+    {
+     "step": "g3-multiply-and-divide-by-6",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g3-one-step-multiplication-and-division-word-problems",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g3-multiply-by-10",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ],
+   "G4": [
+    {
+     "step": "g4-multiply-by-10-100-and-1000",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g4-divide-a-4-digit-number-by-a-1-digit-number",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g4-multiplicative-comparison-times-as-many",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ],
+   "G5": [
+    {
+     "step": "g5-solve-problems-with-multiplication",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g5-divide-by-a-2-digit-number-with-an-area-model",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g5-multiply-by-10-100-and-1000",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ]
+  },
+  "missing": [],
+  "fail": 2,
+  "warn": 24,
+  "dropped": {}
+ },
+ "fractions-decimals-percentages": {
+  "grades": {
+   "K": [
+    {
+     "step": "k-equal-parts",
+     "role": "prerequisite",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G1": [
+    {
+     "step": "g1-equal-and-unequal-parts",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g1-recognise-a-half",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g1-recognise-a-quarter",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G2": [
+    {
+     "step": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+     "role": "another problem",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g2-understand-the-whole",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G3": [
+    {
+     "step": "g3-understand-the-whole",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g3-equivalent-fraction-families",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g3-fractions-on-a-number-line",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ],
+   "G4": [
+    {
+     "step": "g4-convert-mixed-numbers-to-improper-fractions",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g4-multiply-a-non-unit-fraction-by-an-integer",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g4-equivalent-fractions-and-decimals-hundredths",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ],
+   "G5": [
+    {
+     "step": "g5-read-and-write-decimals-to-thousandths-in-word-form-and-expanded-form",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g5-divide-decimals-by-integers",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g5-divide-a-whole-number-by-a-unit-fraction",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ]
+  },
+  "missing": [],
+  "fail": 0,
+  "warn": 24,
+  "dropped": {}
+ },
+ "measurement": {
+  "grades": {
+   "PK": [
+    {
+     "step": "pk-compare-size",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "pk-explore-capacity",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "pk-compare-height",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "K": [
+    {
+     "step": "k-sort-into-categories-count-each-group-and-find-the-total",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "k-compare-mass",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "k-compare-capacity",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ],
+   "G1": [
+    {
+     "step": "g1-measure-in-centimetres",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g1-order-lengths-and-heights",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g1-o-clock-and-half-past",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ],
+   "G2": [
+    {
+     "step": "g2-measure-in-metres-and-centimetres",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g2-solve-longer-by-problems-using-bar-models",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g2-add-money-us-dollars-cents",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ],
+   "G3": [
+    {
+     "step": "g3-area-as-multiplication",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g3-measure-and-estimate-mass-and-liquid-volume-g-kg-ml-l",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g3-measure-to-the-half-and-quarter-inch",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ],
+   "G4": [
+    {
+     "step": "g4-area-of-rectangles",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g4-kilograms-and-kilometres",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G5": [
+    {
+     "step": "g5-convert-metric-measures",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g5-volume-counting-cubes",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g5-volume-of-composite-solids",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ]
+  },
+  "missing": [],
+  "fail": 0,
+  "warn": 18,
+  "dropped": {}
+ },
+ "geometry": {
+  "grades": {
+   "PK": [
+    {
+     "step": "pk-identify-and-name-circles-and-triangles",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "pk-compose-shapes",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "pk-describe-positions",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "K": [
+    {
+     "step": "k-describe-position-left-and-right",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "k-recognise-and-name-2d-shapes",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "k-compose-shapes-from-smaller-shapes",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change, choices in a new order"
+    }
+   ],
+   "G1": [
+    {
+     "step": "g1-count-sides-on-2d-shapes",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g1-sort-2d-shapes",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g1-compose-and-recompose-shapes",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ],
+   "G2": [
+    {
+     "step": "g2-recognise-and-describe-2d-shapes",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g2-recognise-and-describe-3d-shapes",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g2-draw-polygons",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G3": [
+    {
+     "step": "g3-polygons",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g3-triangles",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g3-quadrilaterals",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G4": [
+    {
+     "step": "g4-points-lines-line-segments-and-rays",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g4-measure-angles-up-to-180",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+     "role": "critical step",
+     "how": "numbers changed"
+    }
+   ],
+   "G5": [
+    {
+     "step": "g5-the-first-quadrant",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g5-the-first-quadrant",
+     "role": "another problem",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ]
+  },
+  "missing": [],
+  "fail": 2,
+  "warn": 34,
+  "dropped": {}
+ },
+ "statistics-data": {
+  "grades": {
+   "G1": [
+    {
+     "step": "g1-make-tally-charts",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g1-draw-pictograms-1-1",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g1-interpret-pictograms-1-1",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change, choices in a new order"
+    }
+   ],
+   "G2": [
+    {
+     "step": "g2-interpret-bar-charts",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g2-draw-bar-charts",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g2-collect-and-represent-data",
+     "role": "core step",
+     "how": "numbers changed"
+    }
+   ],
+   "G3": [
+    {
+     "step": "g3-interpret-charts",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g3-draw-scaled-picture-and-bar-graphs",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g3-comparison-sum-and-difference",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G4": [
+    {
+     "step": "g4-read-and-interpret-tables",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g4-read-and-interpret-timetables",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g4-two-way-tables",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G5": [
+    {
+     "step": "g5-dual-bar-charts",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g5-dual-bar-charts",
+     "role": "another problem",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g5-line-graphs",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ]
+  },
+  "missing": [],
+  "fail": 0,
+  "warn": 28,
+  "dropped": {}
+ },
+ "operations-algebra": {
+  "grades": {
+   "PK": [
+    {
+     "step": "pk-deepen-understanding",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "pk-deepen-understanding",
+     "role": "another problem",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "pk-patterns-and-relationships",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G2": [
+    {
+     "step": "g2-solve-one-step-word-problems-using-bar-models",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g2-solve-one-step-word-problems-using-bar-models",
+     "role": "another problem",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g2-solve-two-step-word-problems-identifying-both-operations",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G3": [
+    {
+     "step": "g3-patterns-on-the-multiplication-table",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g3-two-step-word-problems-with-the-four-operations",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G4": [
+    {
+     "step": "g4-extend-growing-shape-patterns",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    },
+    {
+     "step": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ],
+   "G5": [
+    {
+     "step": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+     "role": "critical step",
+     "how": "numbers changed"
+    },
+    {
+     "step": "g5-form-ordered-pairs-from-corresponding-terms",
+     "role": "critical step",
+     "how": "as in the lesson, no number to change"
+    }
+   ]
+  },
+  "missing": [],
+  "fail": 0,
+  "warn": 18,
+  "dropped": {
+   "PK": [
+    "PK_Patterns_and_relationships You Do 1"
+   ],
+   "G5": [
+    "G5_Write_and_interpret_numerical_expressions Exit ticket 1",
+    "G5_Write_and_interpret_numerical_expressions You Do 1",
+    "G5_Write_and_interpret_numerical_expressions You Do 2"
+   ]
+  }
+ },
+ "layout": {
+  "strand-counting-place-value A": {
+   "pages": 7,
+   "fail": []
+  },
+  "strand-counting-place-value B": {
+   "pages": 7,
+   "fail": []
+  },
+  "strand-addition-subtraction A": {
+   "pages": 6,
+   "fail": []
+  },
+  "strand-addition-subtraction B": {
+   "pages": 6,
+   "fail": []
+  },
+  "strand-fractions-decimals-percentages A": {
+   "pages": 7,
+   "fail": []
+  },
+  "strand-fractions-decimals-percentages B": {
+   "pages": 7,
+   "fail": []
+  },
+  "strand-measurement A": {
+   "pages": 7,
+   "fail": []
+  },
+  "strand-measurement B": {
+   "pages": 7,
+   "fail": []
+  },
+  "strand-statistics-data A": {
+   "pages": 6,
+   "fail": []
+  },
+  "strand-statistics-data B": {
+   "pages": 5,
+   "fail": []
+  },
+  "strand-operations-algebra A": {
+   "pages": 5,
+   "fail": []
+  },
+  "strand-operations-algebra B": {
+   "pages": 6,
+   "fail": []
+  }
+ }
+}

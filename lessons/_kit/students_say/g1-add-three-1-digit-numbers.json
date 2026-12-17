@@ -1,12 +1,12 @@
 {
  "slug": "g1-add-three-1-digit-numbers",
  "scripts": {
-  "12a165a7b8": "8 and 2 *make 10*. | 8 + 2 = [10].",
+  "12a165a7b8": "8 and 2 *fill the frame*. | 8 + 2 = [10].",
   "2492615232": "4 *equal parts*. / 1 part is shaded. | It is [1 fourth].",
   "a5c93294c5": "Compare the *tens* first. / 6 tens is more / than 5 tens. | [65] is greater / than 56.",
   "e2109c6b9b": "A rod is *1 ten*. / Count tens, then ones. | 3 tens and 4 ones / is [34].",
   "a1d232dc37": "4 *equal parts*. / 1 part is shaded. | It is [1 fourth].",
-  "d9b72b26c4": "7 and 3 *make 10*. | 7 + 3 = [10].",
+  "d9b72b26c4": "7 and 3 *fill the frame*. | 7 + 3 = [10].",
   "72129ce994": "*10 and* some ones / is a teen number. | 10 + 6 = [16].",
   "3547afdddd": "I look for / a *bond to 10*. | [4] and [6] / make 10.",
   "7e8e8394bc": "Find 2 numbers / that *make 10*. / Add them first. | 7 and 3 make 10. / 10 + 6 = [16].",
@@ -19,7 +19,7 @@
   "4e44fd3457": "The parts change places. / The *whole stays* the same. | Both sides are [13]. / It is [true].",
   "930bdad6d8": "2 and 8 *make 10*. / Add them first. | 2 + 8 = 10. / 10 + 5 = [15].",
   "fa4b11da93": "No pair *makes 10*. / Add 2 + 3 first. | 2 + 3 = [5]. / 9 + 5 = [14].",
-  "cd3e99dfa0": "5 and 5 *make 10*. / 3 and 7 make 10. | [18] = 18: [true]. / 3 + 7 + 4 = [14]. / 14 is not 15: [false].",
+  "cd3e99dfa0": "*Make 10* first. | It is [true]: / both are [18]. / [14] is not 15: [false].",
   "99ef3e3dfe": "8 and 2 *make 10*. / Add them first. | 8 + 2 = 10. / 10 + 5 = [15].",
   "b519ff137d": "15 is the *whole*. / Find the missing part. | 8 + [7] = 15.",
   "92b7ccf7b1": "9 and 1 *make 10*. / Add them first. | 9 + 1 = 10. / 10 + 2 = [12].",

@@ -1238,5 +1238,7 @@
     }
    ]
   }
- }
+ },
+ "title": "Strand placement test: Measurement",
+ "restored": "Tim 16 Dec: the hand-made strand tests of 28 Nov, word for word; only the name (Strand placement test) and CCSS codes on each problem changed. render_strand_test.py skips this strand."
 }

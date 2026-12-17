@@ -1,0 +1,424 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "PK",
+ "slug": "quiz-path-multiplication-division-operations-pk",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-pk/w01.pdf",
+     "key": "quiz-path-multiplication-division-operations-pk/w01-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-pk/w01.html",
+     "key_html": "quiz-path-multiplication-division-operations-pk/w01-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "pk-sharing",
+       "id": "PK_Sharing",
+       "title": "Sharing"
+      },
+      {
+       "slug": "pk-grouping",
+       "id": "PK_Grouping",
+       "title": "Grouping"
+      },
+      {
+       "slug": "pk-explore-sharing",
+       "id": "PK_Explore_sharing",
+       "title": "Explore sharing"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 9,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W01 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W01 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W01 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W01 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-pk W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-pk-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Share 8 cookies between 2 teddies. Draw them.",
+       "form_prompt": "Share 8 cookies between 2 teddies. Draw them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 on each plate",
+       "accept": [
+        "4 on each plate"
+       ],
+       "paper_answer": "4 on each plate",
+       "answer_full": "4 on each plate (8 in all)",
+       "points": 1,
+       "help": "Share 8 cookies between 2 teddies. Draw them.",
+       "read_aloud": "Share 8 cookies between 2 teddies. Draw them.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-pk/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "PK_Sharing",
+        "title": "Sharing",
+        "url": "/lessons/pk-sharing/",
+        "slug": "pk-sharing",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "to_share"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-pk-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Share 4 cookies between 2 plates. Draw them.",
+       "form_prompt": "Share 4 cookies between 2 plates. Draw them.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 cookies on each plate",
+       "accept": [
+        "2 cookies on each plate"
+       ],
+       "paper_answer": "2 cookies on each plate",
+       "answer_full": "2 cookies on each plate",
+       "points": 1,
+       "help": "Share 4 cookies between 2 plates. Draw them.",
+       "read_aloud": "Share 4 cookies between 2 plates. Draw them.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-pk/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "PK_Sharing",
+        "title": "Sharing",
+        "url": "/lessons/pk-sharing/",
+        "slug": "pk-sharing",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "to_share"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-pk-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Draw 2 raisins on each cookie.",
+       "form_prompt": "Draw 2 raisins on each cookie. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2 raisins on each of the 3 cookies",
+       "answer_full": "2 raisins on each of the 3 cookies (6 raisins)",
+       "points": 1,
+       "help": "Draw 2 raisins on each cookie.",
+       "read_aloud": "Draw 2 raisins on each cookie.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-pk/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "PK_Grouping",
+        "title": "Grouping",
+        "url": "/lessons/pk-grouping/",
+        "slug": "pk-grouping",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-pk-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "1. Circle groups of 2. 2. Circle the number of groups.",
+       "form_prompt": "1. Circle groups of 2. 2. Circle the number of groups. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 loops of 2; circle 3",
+       "answer_full": "3 loops of 2; circle 3",
+       "points": 1,
+       "help": "1. Circle groups of 2. 2. Circle the number of groups.",
+       "read_aloud": "1. Circle groups of 2. 2. Circle the number of groups.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-pk/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "PK_Grouping",
+        "title": "Grouping",
+        "url": "/lessons/pk-grouping/",
+        "slug": "pk-grouping",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-pk-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Share the 4 cookies. Draw them on the plates.",
+       "form_prompt": "Share the 4 cookies. Draw them on the plates.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 cookies on each plate",
+       "accept": [
+        "2 cookies on each plate"
+       ],
+       "paper_answer": "2 cookies on each plate",
+       "answer_full": "2 cookies on each plate",
+       "points": 1,
+       "help": "Share the 4 cookies. Draw them on the plates.",
+       "read_aloud": "Share the 4 cookies. Draw them on the plates.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-pk/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "PK_Explore_sharing",
+        "title": "Explore sharing",
+        "url": "/lessons/pk-explore-sharing/",
+        "slug": "pk-explore-sharing",
+        "week": "Week 1",
+        "problem": "You Do 3",
+        "helper": "to_share"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-pk-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Compare the plates. Circle yes if it is fair.",
+       "form_prompt": "Compare the plates. Circle yes if it is fair.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "no",
+       "accept": [
+        "no"
+       ],
+       "paper_answer": "no",
+       "answer_full": "no (5 and 1: one plate has more)",
+       "points": 1,
+       "help": "Compare the plates. Circle yes if it is fair.",
+       "read_aloud": "Compare the plates. Circle yes if it is fair.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-pk/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "PK_Explore_sharing",
+        "title": "Explore sharing",
+        "url": "/lessons/pk-explore-sharing/",
+        "slug": "pk-explore-sharing",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "numbers changed",
+       "reuse": "same lesson problem as another assessment, new numbers",
+       "numbers_changed": {
+        "3": "5"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "multiplication-division-operations",
+ "strand_name": "Multiplication and Division",
+ "lessons_per_week": 3,
+ "skipped_optional": [
+  "pk-explore-grouping",
+  "pk-even-and-odd-sharing",
+  "pk-play-with-and-build-doubles"
+ ],
+ "left_out": []
+}

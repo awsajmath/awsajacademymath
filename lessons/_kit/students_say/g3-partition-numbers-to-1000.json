@@ -26,7 +26,7 @@
   "cd5b43a40f": "I count the *100s*, / then 10s, then 1s. | The number is [216]. / 216 = [200] + [10] + [6].",
   "206411b329": "I find the *missing place*. | 328 = [300] + 20 + 8. / 249 = 200 + [40] + 9. / 804 = [800] + 4.",
   "a23586f55d": "No tens: the *zero* / is a place holder. | 507 = [500] + [7].",
-  "7e280870fd": "Tiny wrote *digits*, / not values. | 4 + 3 + 5 = [12], / so Tiny is [wrong]. / 435 = [400] + [30] + [5].",
+  "7e280870fd": "Tiny wrote *digits*, / not values. | Tiny is [not right]. / 435 = [400] + [30] + [5].",
   "82299b894f": "The *hundreds* digit / must be greater than 5. | One answer is [638]. / 638 = [600] + [30] + [8].",
   "04466e01eb": "I put the *parts* together / in order: hundreds, tens, ones. | 900 + 40 = [940]. / 700 + 5 = [705]. / 200 + 60 + 3 = [263]."
  }

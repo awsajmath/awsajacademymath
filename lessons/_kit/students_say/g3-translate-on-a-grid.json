@@ -8,7 +8,7 @@
   "21b2cbcfc5": "*Across* first, / then *up*. | Across 4, up 3. / A is at [(4, 3)].",
   "b3acfa175f": "I count each *jump* / from A to B. | B is [5] squares / from A.",
   "15589e37f9": "*Translate* means slide. / No turn, no flip. | The word is [translate].",
-  "d2fe3573fd": "*Translate* means slide. / Every vertex moves / the same way. | Same shape, same size. / I move [across] first, / then up or down.",
+  "d2fe3573fd": "*Translate* means slide. / Every vertex moves the same way. | Same shape, same size. / I move [across] first.",
   "8284b4dc26": "I move *right*, / so the *first* number changes. | 2 + 4 = [6]. / The new point is [(6, 4)].",
   "b3521c96d0": "I move *down*, / so the *second* number changes. | 4 − 3 = [1]. / The new point is [(2, 1)].",
   "bbde62f677": "*Every vertex* moves / 2 right and 3 up. / Same shape, same size. | The new vertices are / [(3, 4)], [(6, 4)], / [(6, 6)], [(3, 6)].",
@@ -22,7 +22,7 @@
   "8a6468ac19": "Right changes the *first* number. / Down changes the *second*. | 2 + 4 = [6]. / 5 − 2 = [3]. / The new point is [(6, 3)].",
   "7e2f8118ec": "I *compare* the numbers. / 1 to 4, then 1 to 3. | [3] squares right / and [2] squares up.",
   "f267992007": "I move *up*, / so the *second* number changes. | 1 + 2 = [3]. / The new point is [(3, 3)].",
-  "65a1c61409": "I move *left*, / so the *first* number / gets less. | 5 − 2 = 3. / The new point is [(3, 1)]. / I circle [b].",
+  "65a1c61409": "Left: the *first* number / gets less. | 5 − 2 = [3]. / It is [(3, 1)]. / I circle [b].",
   "5f15a30030": "*Every vertex* moves / 3 right and 1 down. / Same shape, same size. | The new vertices are / [(4, 2)], [(6, 2)], / [(6, 4)], [(4, 4)].",
   "41b162763c": "I count *across* first, / then *down*. | A moved [4] squares left / and [4] squares down.",
   "f1b502b1a1": "*Add 3* to each first number. / *Add 2* to each second number. | The new vertices are / [(4, 4)], [(6, 4)], / [(6, 6)], [(4, 6)]."

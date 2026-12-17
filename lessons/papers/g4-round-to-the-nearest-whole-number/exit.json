@@ -45,7 +45,7 @@
    "n": 2,
    "prompt": "Round 5.38 to the nearest whole number. Complete the sentence.",
    "kind": "text",
-   "answer_line": "5.38: ___\nIt is less than ___ .",
+   "answer_line": "5.38: ___\nIt is less than ___.",
    "read_aloud": "Say: \"Round 5.38 to the nearest whole number. Complete the sentence.\"",
    "ccss": "5.NBT.A.4",
    "source_lesson": {

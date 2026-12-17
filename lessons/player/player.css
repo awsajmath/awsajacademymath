@@ -536,3 +536,8 @@ body.fill .fillin .chip .arw{font-size:36px}body.fill .fillin .chip .arw span{fo
 body.fill .fillcell .aval{font-size:60px}
 /* You Do rows with a drawing: the words before the drawing stay one line box (player.js yqWrap) */
 .ylist li.ypic > .q > .yq{display:block;text-align:center;max-width:100%}.ylist li.ypicw > .q > .yq{flex:0 1 auto;min-width:0}
+/* the Class echo button: tool 4 in the Best tools row (stems.js, Tim 14 Dec); lit (filled blue) while the strip shows */
+.gbest .gbb.gbecho .gbe-i{flex:none;color:#1F5FA8}
+.gbest .gbb.gbecho.on{background:#1F5FA8;color:#fff}
+.gbest .gbb.gbecho.on .gbe-i{color:#fff}
+html.aplus[data-theme=dark] .gbest .gbb.gbecho.on{background:#9CC3F5;color:#0f1a2a;border-color:#9CC3F5}

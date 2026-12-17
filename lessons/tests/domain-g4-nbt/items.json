@@ -1,0 +1,2168 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.G4.NBT",
+ "name": "Number and Operations in Base Ten",
+ "grade": "G4",
+ "strand": "Number and Operations in Base Ten",
+ "slug": "domain-g4-nbt",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "G3_Thousands",
+     "title": "Thousands",
+     "week": "W01",
+     "codes": [
+      "4.NBT.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Numbers_to_10000",
+     "title": "Numbers to 10,000",
+     "week": "W01",
+     "codes": [
+      "4.NBT.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Numbers_to_100000",
+     "title": "Numbers to 100,000",
+     "week": "W01",
+     "codes": [
+      "4.NBT.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Numbers_to_1000000",
+     "title": "Numbers to 1,000,000",
+     "week": "W01",
+     "codes": [
+      "4.NBT.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Read_and_write_numbers_to_1000000",
+     "title": "Read and write numbers to 1,000,000",
+     "week": "W01",
+     "codes": [
+      "4.NBT.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G4_Powers_of_10",
+     "title": "Powers of 10",
+     "week": "W02",
+     "codes": [
+      "4.NBT.A.1",
+      "5.NBT.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_10_100_1000_10000_100000_more_or_less",
+     "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
+     "week": "W02",
+     "codes": [
+      "4.NBT.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Partition_numbers_to_1000000",
+     "title": "Partition numbers to 1,000,000",
+     "week": "W02",
+     "codes": [
+      "4.NBT.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Number_line_to_1000000",
+     "title": "Number line to 1,000,000",
+     "week": "W02",
+     "codes": [
+      "4.NBT.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Compare_and_order_numbers_to_100000",
+     "title": "Compare and order numbers to 100,000",
+     "week": "W02",
+     "codes": [
+      "4.NBT.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Compare_and_order_numbers_to_1000000",
+     "title": "Compare and order numbers to 1,000,000",
+     "week": "W03",
+     "codes": [
+      "4.NBT.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Round_to_nearest_10_100_or_1000",
+     "title": "Round to the nearest 10, 100 or 1,000",
+     "week": "W03",
+     "codes": [
+      "4.NBT.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Round_within_100000",
+     "title": "Round within 100,000",
+     "week": "W03",
+     "codes": [
+      "4.NBT.A.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G4_Round_within_1000000",
+     "title": "Round within 1,000,000",
+     "week": "W03",
+     "codes": [
+      "4.NBT.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Mental_strategies",
+     "title": "Mental strategies",
+     "week": "W03",
+     "codes": [
+      "4.NBT.B.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Add_whole_numbers_more_than_four_digits",
+     "title": "Add whole numbers with more than four digits",
+     "week": "W04",
+     "codes": [
+      "4.NBT.B.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Subtract_whole_numbers_more_than_four_digits",
+     "title": "Subtract whole numbers with more than four digits",
+     "week": "W04",
+     "codes": [
+      "4.NBT.B.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G4_Round_to_check_answers",
+     "title": "Round to check answers",
+     "week": "W04",
+     "codes": [
+      "4.NBT.A.3",
+      "4.NBT.B.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G4_Inverse_operations_add_sub",
+     "title": "Inverse operations (addition and subtraction)",
+     "week": "W04",
+     "codes": [
+      "4.NBT.B.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G4_Multi_step_addition_and_subtraction_problems",
+     "title": "Multi-step addition and subtraction problems",
+     "week": "W05",
+     "codes": [
+      "4.NBT.B.4",
+      "4.OA.A.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G4_Compare_calculations",
+     "title": "Compare calculations",
+     "week": "W05",
+     "codes": [
+      "4.NBT.B.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G4_Place_value_10_times_and_one_tenth",
+     "title": "Place value: 10 times and one tenth of a digit's value",
+     "week": "W05",
+     "codes": [
+      "4.NBT.A.1",
+      "5.NBT.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Multiply_by_10_100_and_1000",
+     "title": "Multiply by 10, 100 and 1,000",
+     "week": "W05",
+     "codes": [
+      "4.NBT.A.1",
+      "5.NBT.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Divide_by_10_100_and_1000",
+     "title": "Divide by 10, 100 and 1,000",
+     "week": "W06",
+     "codes": [
+      "4.NBT.A.1",
+      "5.NBT.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
+     "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+     "week": "W06",
+     "codes": [
+      "4.NBT.A.1",
+      "4.NBT.B.5",
+      "4.NBT.B.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Multiply_2digit_by_1digit",
+     "title": "Multiply a 2-digit number by a 1-digit number",
+     "week": "W06",
+     "codes": [
+      "4.NBT.B.5"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G3_Multiply_a_3_digit_number_by_a_1_digit_number",
+     "title": "Multiply a 3-digit number by a 1-digit number",
+     "week": "W06",
+     "codes": [
+      "4.NBT.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Multiply_up_to_4digit_by_1digit",
+     "title": "Multiply up to a 4-digit number by a 1-digit number",
+     "week": "W06",
+     "codes": [
+      "4.NBT.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Multiply_2digit_by_2digit_area_model",
+     "title": "Multiply a 2-digit number by a 2-digit number (area model)",
+     "week": "W07",
+     "codes": [
+      "4.NBT.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Multiply_2digit_by_2digit",
+     "title": "Multiply a 2-digit number by a 2-digit number",
+     "week": "W07",
+     "codes": [
+      "4.NBT.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G3_Divide_a_3_digit_number_by_a_1_digit_number",
+     "title": "Divide a 3-digit number by a 1-digit number",
+     "week": "W07",
+     "codes": [
+      "4.NBT.B.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Divide_with_an_area_model",
+     "title": "Divide with an area model",
+     "week": "W07",
+     "codes": [
+      "4.NBT.B.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Short_division",
+     "title": "Short division",
+     "week": "W07",
+     "codes": [
+      "4.NBT.B.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Divide_4digit_by_1digit",
+     "title": "Divide a 4-digit number by a 1-digit number",
+     "week": "W08",
+     "codes": [
+      "4.NBT.B.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G2_Divide_2digit_by_1digit_with_remainders",
+     "title": "Divide a 2-digit number by a 1-digit number - with remainders",
+     "week": "W08",
+     "codes": [
+      "4.NBT.B.6",
+      "4.OA.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Divide_with_remainders",
+     "title": "Divide with remainders",
+     "week": "W08",
+     "codes": [
+      "4.NBT.B.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Efficient_division",
+     "title": "Efficient division",
+     "week": "W08",
+     "codes": [
+      "4.NBT.B.6"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G4_Equivalent_to_a_unit_fraction",
+     "title": "Find fractions equivalent to a unit fraction",
+     "week": "W09",
+     "codes": [
+      "4.NF.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Equivalent_to_a_non_unit_fraction",
+     "title": "Find fractions equivalent to a non-unit fraction",
+     "week": "W09",
+     "codes": [
+      "4.NF.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G4_Recognise_equivalent_fractions",
+     "title": "Recognize equivalent fractions",
+     "week": "W09",
+     "codes": [
+      "4.NF.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 43,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Add_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain pre 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Multiply_divide_multiples_of_10_basic_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain pre 10",
+      "rule": "alignment",
+      "msg": "G3_Multiply_2digit_by_1digit is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain pre 10",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G3_Multiply_2digit_by_1digit as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain pre 11",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Divide_with_an_area_model as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain pre 12",
+      "rule": "alignment",
+      "msg": "G2_Divide_2digit_by_1digit_with_remainders is a G2 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain pre 12",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Divide_2digit_by_1digit_with_remainders as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "coverage",
+      "msg": "4.NF.A.1: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G4_Add_whole_numbers_more_than_four_digits as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain post 9",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G4_Multiply_divide_multiples_of_10_basic_facts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain post 10",
+      "rule": "alignment",
+      "msg": "G3_Multiply_2digit_by_1digit is a G3 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain post 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Multiply_2digit_by_1digit as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain post 11",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G4_Divide_with_an_area_model as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain post 12",
+      "rule": "alignment",
+      "msg": "G2_Divide_2digit_by_1digit_with_remainders is a G2 lesson, not G4 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain post 12",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Divide_2digit_by_1digit_with_remainders as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Thousands\" (G3_Thousands, W01) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Numbers to 10,000\" (G4_Numbers_to_10000, W01) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Numbers to 100,000\" (G4_Numbers_to_100000, W01) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Numbers to 1,000,000\" (G4_Numbers_to_1000000, W01) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Read and write numbers to 1,000,000\" (G4_Read_and_write_numbers_to_1000000, W01) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Partition numbers to 1,000,000\" (G4_Partition_numbers_to_1000000, W02) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Number line to 1,000,000\" (G4_Number_line_to_1000000, W02) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Round within 100,000\" (G4_Round_within_100000, W03) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Subtract whole numbers with more than four digits\" (G4_Subtract_whole_numbers_more_than_four_digits, W04) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Round to check answers\" (G4_Round_to_check_answers, W04) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Inverse operations (addition and subtraction)\" (G4_Inverse_operations_add_sub, W04) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Multi-step addition and subtraction problems\" (G4_Multi_step_addition_and_subtraction_problems, W05) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Compare calculations\" (G4_Compare_calculations, W05) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Place value: 10 times and one tenth of a digit's value\" (G4_Place_value_10_times_and_one_tenth, W05) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Multiply by 10, 100 and 1,000\" (G4_Multiply_by_10_100_and_1000, W05) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Divide by 10, 100 and 1,000\" (G4_Divide_by_10_100_and_1000, W06) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Multiply a 3-digit number by a 1-digit number\" (G3_Multiply_a_3_digit_number_by_a_1_digit_number, W06) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Multiply up to a 4-digit number by a 1-digit number\" (G4_Multiply_up_to_4digit_by_1digit, W06) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Multiply a 2-digit number by a 2-digit number (area model)\" (G4_Multiply_2digit_by_2digit_area_model, W07) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Multiply a 2-digit number by a 2-digit number\" (G4_Multiply_2digit_by_2digit, W07) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Divide a 3-digit number by a 1-digit number\" (G3_Divide_a_3_digit_number_by_a_1_digit_number, W07) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Short division\" (G4_Short_division, W07) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Divide a 4-digit number by a 1-digit number\" (G4_Divide_4digit_by_1digit, W08) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Divide with remainders\" (G4_Divide_with_remainders, W08) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Efficient division\" (G4_Efficient_division, W08) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Find fractions equivalent to a unit fraction\" (G4_Equivalent_to_a_unit_fraction, W09) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Find fractions equivalent to a non-unit fraction\" (G4_Equivalent_to_a_non_unit_fraction, W09) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G4.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Recognize equivalent fractions\" (G4_Recognise_equivalent_fractions, W09) has no problem that makes an assessment item"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-g4-nbt/domain-pre.pdf",
+     "key": "domain-g4-nbt/domain-pre-key.pdf",
+     "pages": 3,
+     "minutes": 24,
+     "items": [
+      {
+       "id": "DOMAIN_G4_NBT-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "What is 10 times the size of 174?",
+       "form_prompt": "What is 10 times the size of 174?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1,740",
+       "accept": [
+        "1,740",
+        "1740"
+       ],
+       "paper_answer": "1,740",
+       "answer_full": "1,740",
+       "points": 1,
+       "help": "Say: \"What is 10 times the size of 174?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is 10 times the size of 174?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-pre-1.png",
+       "source_lesson": {
+        "id": "G4_Powers_of_10",
+        "title": "Powers of 10",
+        "url": "/lessons/g4-powers-of-10/",
+        "week": "W02",
+        "problem": "You Do 1",
+        "helper": "shift",
+        "slug": "g4-powers-of-10"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "274": "174",
+        "2740": "1740"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 1,000 less than 40,417 is (a) ___ . (b) ___ is 10 less than 40,417. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "39,417; 40,407",
+       "accept": [
+        "39,417; 40,407",
+        "39417; 40407",
+        "39,417, 40,407"
+       ],
+       "paper_answer": "40,407",
+       "answer_full": "39,417; 40,407",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"1,000 less than 40,417 is blank . blank is 10 less than 40,417.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1,000 less than 40,417 is blank . blank is 10 less than 40,417.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1,000 less than 40,417 is ___ . ___ is 10 less than 40,417.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-pre-2.png",
+       "source_lesson": {
+        "id": "G4_10_100_1000_10000_100000_more_or_less",
+        "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
+        "url": "/lessons/g4-10-100-1000-10000-100000-more-or-less/",
+        "week": "W02",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g4-10-100-1000-10000-100000-more-or-less"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "20417": "40417",
+        "19417": "39417",
+        "20407": "40407"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 3,000 + 10,000 ___ 12,000",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": ">",
+       "answer_full": "> (13,000 > 12,000)",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"3,000 + 10,000 blank 12,000\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"3,000 + 10,000 blank 12,000\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3,000 + 10,000 ___ 12,000",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G4_Compare_and_order_numbers_to_100000",
+        "title": "Compare and order numbers to 100,000",
+        "url": "/lessons/g4-compare-and-order-numbers-to-100000/",
+        "week": "W02",
+        "problem": "You Do 5",
+        "helper": "",
+        "slug": "g4-compare-and-order-numbers-to-100000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4000": "3000",
+        "13000": "12000",
+        "14000": "13000"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Order from smallest to greatest: 51,500 · 8,550 · 58,000",
+       "form_prompt": "Order from smallest to greatest: 51,500 · 8,550 · 58,000 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "8,550; 51,500; 58,000",
+       "accept": [
+        "8,550; 51,500; 58,000",
+        "8550; 51500; 58000",
+        "8,550, 51,500, 58,000"
+       ],
+       "paper_answer": "8,550, 51,500, 58,000",
+       "answer_full": "8,550, 51,500, 58,000",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest: 51,500 · 8,550 · 58,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest: 51,500 · 8,550 · 58,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Compare_and_order_numbers_to_1000000",
+        "title": "Compare and order numbers to 1,000,000",
+        "url": "/lessons/g4-compare-and-order-numbers-to-1000000/",
+        "week": "W03",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g4-compare-and-order-numbers-to-1000000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5550": "8550",
+        "50500": "51500",
+        "55000": "58000"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "4.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.3",
+       "prompt": "Round 4,552 to the nearest 100.",
+       "form_prompt": "Round 4,552 to the nearest 100.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4,600",
+       "accept": [
+        "4,600",
+        "4600"
+       ],
+       "paper_answer": "4,600",
+       "answer_full": "4,600",
+       "points": 1,
+       "help": "Say: \"Round 4,552 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 4,552 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G4_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
+        "week": "W03",
+        "problem": "You Do 2",
+        "helper": "rline",
+        "slug": "g4-round-to-the-nearest-10-100-or-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "1552": "4552",
+        "1500": "4500",
+        "1600": "4600"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "4.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.3",
+       "prompt": "Round 795,210 to the nearest 1,000.",
+       "form_prompt": "Round 795,210 to the nearest 1,000. 795,210 rounds to ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "795,000",
+       "accept": [
+        "795,000",
+        "795000"
+       ],
+       "paper_answer": "795,000",
+       "answer_full": "795,000",
+       "points": 1,
+       "help": "Say: \"Round 795,210 to the nearest 1,000.\" Read the answer line: \"795,210 rounds to blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 795,210 to the nearest 1,000.\" Read the answer line: \"795,210 rounds to blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "795,210 rounds to ___ .",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G4_Round_within_1000000",
+        "title": "Round within 1,000,000",
+        "url": "/lessons/g4-round-within-1000000/",
+        "week": "W03",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g4-round-within-1000000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "765210": "795210",
+        "765000": "795000"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.4",
+       "prompt": "Find 3,725 + 2,216. Use the column method.",
+       "form_prompt": "Find 3,725 + 2,216. Use the column method.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5,941",
+       "accept": [
+        "5,941",
+        "5941"
+       ],
+       "paper_answer": "5,941",
+       "answer_full": "5,941",
+       "points": 1,
+       "help": "Say: \"Find 3,725 + 2,216. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 3,725 + 2,216. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Mental_strategies",
+        "title": "Mental strategies",
+        "url": "/lessons/g4-mental-strategies/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "vcol",
+        "slug": "g4-mental-strategies"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2316": "2216",
+        "3425": "3725",
+        "5741": "5941"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.4",
+       "prompt": "Add. Use the columns.",
+       "form_prompt": "Add. Use the columns.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "36,813",
+       "accept": [
+        "36,813",
+        "36813"
+       ],
+       "paper_answer": "36,813",
+       "answer_full": "36,813",
+       "points": 1,
+       "help": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G4_Add_whole_numbers_more_than_four_digits",
+        "title": "Add whole numbers with more than four digits",
+        "url": "/lessons/g4-add-whole-numbers-with-more-than-four-digits/",
+        "week": "W04",
+        "problem": "Exit ticket 1",
+        "helper": "colpic",
+        "slug": "g4-add-whole-numbers-with-more-than-four-digits"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-pre-9",
+       "n": 9,
+       "ccss": [
+        "4.NBT.A.1",
+        "4.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1 · 4.NBT.B.5",
+       "prompt": "Find 3 × 20.",
+       "form_prompt": "Find 3 × 20. 3 × 2 tens = (a) ___ tens 3 × 20 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 60",
+       "accept": [
+        "6; 60",
+        "6, 60"
+       ],
+       "paper_answer": "60",
+       "answer_full": "6 tens; 60",
+       "points": 1,
+       "help": "Say: \"Find 3 × 20.\" Point to the picture. Read the answer line: \"3 × 2 tens = blank tens 3 × 20 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 3 × 20.\" Point to the picture. Read the answer line: \"3 × 2 tens = blank tens 3 × 20 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 × 2 tens = ___ tens 3 × 20 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-pre-9.png",
+       "source_lesson": {
+        "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
+        "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+        "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
+        "week": "W06",
+        "problem": "You Do 1",
+        "helper": "counters",
+        "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-pre-10",
+       "n": 10,
+       "ccss": [
+        "4.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
+       "prompt": "Find 71 × 3 in columns.",
+       "form_prompt": "Find 71 × 3 in columns.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "213",
+       "accept": [
+        "213"
+       ],
+       "paper_answer": "213",
+       "answer_full": "213",
+       "points": 1,
+       "help": "Say: \"Find 71 × 3 in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 71 × 3 in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-pre-10.png",
+       "source_lesson": {
+        "id": "G3_Multiply_2digit_by_1digit",
+        "title": "Multiply a 2-digit number by a 1-digit number",
+        "url": "/lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
+        "week": "W06",
+        "problem": "Exit ticket 2",
+        "helper": "SHORT",
+        "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-pre-11",
+       "n": 11,
+       "ccss": [
+        "4.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
+       "prompt": "Find 72 ÷ 3. Use the area model.",
+       "form_prompt": "Find 72 ÷ 3. Use the area model. 72 ÷ 3 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "24",
+       "answer_full": "24 (20 + 4)",
+       "points": 1,
+       "help": "Say: \"Find 72 ÷ 3. Use the area model.\" Point to the picture. Read the answer line: \"72 ÷ 3 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 72 ÷ 3. Use the area model.\" Point to the picture. Read the answer line: \"72 ÷ 3 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "72 ÷ 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-pre-11.png",
+       "source_lesson": {
+        "id": "G4_Divide_with_an_area_model",
+        "title": "Divide with an area model",
+        "url": "/lessons/g4-divide-with-an-area-model/",
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g4-divide-with-an-area-model"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-pre-12",
+       "n": 12,
+       "ccss": [
+        "4.NBT.B.6",
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6 · 4.OA.A.3",
+       "prompt": "Count the groups of 3. Complete.",
+       "form_prompt": "Count the groups of 3. Complete. 14 ÷ 3 = (a) ___ r (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 2",
+       "accept": [
+        "4; 2",
+        "4, 2"
+       ],
+       "paper_answer": "4 r 2",
+       "answer_full": "4 r 2",
+       "points": 1,
+       "help": "Say: \"Count the groups of 3. Complete.\" Point to the picture. Read the answer line: \"14 ÷ 3 = blank r blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the groups of 3. Complete.\" Point to the picture. Read the answer line: \"14 ÷ 3 = blank r blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "14 ÷ 3 = ___ r ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-pre-12.png",
+       "source_lesson": {
+        "id": "G2_Divide_2digit_by_1digit_with_remainders",
+        "title": "Divide a 2-digit number by a 1-digit number - with remainders",
+        "url": "/lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "groups",
+        "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      }
+     ],
+     "week": "W01"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-g4-nbt/domain-post.pdf",
+     "key": "domain-g4-nbt/domain-post-key.pdf",
+     "pages": 3,
+     "minutes": 24,
+     "items": [
+      {
+       "id": "DOMAIN_G4_NBT-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "What is 10 times the size of 264?",
+       "form_prompt": "What is 10 times the size of 264?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2,640",
+       "accept": [
+        "2,640",
+        "2640"
+       ],
+       "paper_answer": "2,640",
+       "answer_full": "2,640",
+       "points": 1,
+       "help": "Say: \"What is 10 times the size of 264?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"What is 10 times the size of 264?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-post-1.png",
+       "source_lesson": {
+        "id": "G4_Powers_of_10",
+        "title": "Powers of 10",
+        "url": "/lessons/g4-powers-of-10/",
+        "week": "W02",
+        "problem": "You Do 1",
+        "helper": "shift",
+        "slug": "g4-powers-of-10"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "274": "264",
+        "2740": "2640"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "4.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 1,000 less than 30,417 is (a) ___ . (b) ___ is 10 less than 30,417. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "29,417; 30,407",
+       "accept": [
+        "29,417; 30,407",
+        "29417; 30407",
+        "29,417, 30,407"
+       ],
+       "paper_answer": "30,407",
+       "answer_full": "29,417; 30,407",
+       "points": 1,
+       "help": "Say: \"Complete.\" Read the answer line: \"1,000 less than 30,417 is blank . blank is 10 less than 30,417.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"1,000 less than 30,417 is blank . blank is 10 less than 30,417.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "1,000 less than 30,417 is ___ . ___ is 10 less than 30,417.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-post-2.png",
+       "source_lesson": {
+        "id": "G4_10_100_1000_10000_100000_more_or_less",
+        "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
+        "url": "/lessons/g4-10-100-1000-10000-100000-more-or-less/",
+        "week": "W02",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g4-10-100-1000-10000-100000-more-or-less"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "20417": "30417",
+        "19417": "29417",
+        "20407": "30407"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 2,000 + 10,000 ___ 11,000",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": ">",
+       "answer_full": "> (12,000 > 11,000)",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"2,000 + 10,000 blank 11,000\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"2,000 + 10,000 blank 11,000\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2,000 + 10,000 ___ 11,000",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-post-3.png",
+       "source_lesson": {
+        "id": "G4_Compare_and_order_numbers_to_100000",
+        "title": "Compare and order numbers to 100,000",
+        "url": "/lessons/g4-compare-and-order-numbers-to-100000/",
+        "week": "W02",
+        "problem": "You Do 5",
+        "helper": "",
+        "slug": "g4-compare-and-order-numbers-to-100000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4000": "2000",
+        "13000": "11000",
+        "14000": "12000"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "4.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.2",
+       "prompt": "Order from smallest to greatest: 80,500 · 5,520 · 85,000",
+       "form_prompt": "Order from smallest to greatest: 80,500 · 5,520 · 85,000 (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5,520; 80,500; 85,000",
+       "accept": [
+        "5,520; 80,500; 85,000",
+        "5520; 80500; 85000",
+        "5,520, 80,500, 85,000"
+       ],
+       "paper_answer": "5,520, 80,500, 85,000",
+       "answer_full": "5,520, 80,500, 85,000",
+       "points": 1,
+       "help": "Say: \"Order from smallest to greatest: 80,500 · 5,520 · 85,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Order from smallest to greatest: 80,500 · 5,520 · 85,000\" Read the answer line: \"blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G4_Compare_and_order_numbers_to_1000000",
+        "title": "Compare and order numbers to 1,000,000",
+        "url": "/lessons/g4-compare-and-order-numbers-to-1000000/",
+        "week": "W03",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g4-compare-and-order-numbers-to-1000000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5550": "5520",
+        "50500": "80500",
+        "55000": "85000"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "4.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.3",
+       "prompt": "Round 1,752 to the nearest 100.",
+       "form_prompt": "Round 1,752 to the nearest 100.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1,800",
+       "accept": [
+        "1,800",
+        "1800"
+       ],
+       "paper_answer": "1,800",
+       "answer_full": "1,800",
+       "points": 1,
+       "help": "Say: \"Round 1,752 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 1,752 to the nearest 100.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-post-5.png",
+       "source_lesson": {
+        "id": "G4_Round_to_nearest_10_100_or_1000",
+        "title": "Round to the nearest 10, 100 or 1,000",
+        "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
+        "week": "W03",
+        "problem": "You Do 2",
+        "helper": "rline",
+        "slug": "g4-round-to-the-nearest-10-100-or-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "1552": "1752",
+        "1500": "1700",
+        "1600": "1800"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "4.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.3",
+       "prompt": "Round 865,210 to the nearest 1,000.",
+       "form_prompt": "Round 865,210 to the nearest 1,000. 865,210 rounds to ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "865,000",
+       "accept": [
+        "865,000",
+        "865000"
+       ],
+       "paper_answer": "865,000",
+       "answer_full": "865,000",
+       "points": 1,
+       "help": "Say: \"Round 865,210 to the nearest 1,000.\" Read the answer line: \"865,210 rounds to blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Round 865,210 to the nearest 1,000.\" Read the answer line: \"865,210 rounds to blank .\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "865,210 rounds to ___ .",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-post-6.png",
+       "source_lesson": {
+        "id": "G4_Round_within_1000000",
+        "title": "Round within 1,000,000",
+        "url": "/lessons/g4-round-within-1000000/",
+        "week": "W03",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g4-round-within-1000000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "765210": "865210",
+        "765000": "865000"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.4",
+       "prompt": "Find 3,625 + 2,216. Use the column method.",
+       "form_prompt": "Find 3,625 + 2,216. Use the column method.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5,841",
+       "accept": [
+        "5,841",
+        "5841"
+       ],
+       "paper_answer": "5,841",
+       "answer_full": "5,841",
+       "points": 1,
+       "help": "Say: \"Find 3,625 + 2,216. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 3,625 + 2,216. Use the column method.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-post-7.png",
+       "source_lesson": {
+        "id": "G4_Mental_strategies",
+        "title": "Mental strategies",
+        "url": "/lessons/g4-mental-strategies/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "vcol",
+        "slug": "g4-mental-strategies"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2316": "2216",
+        "3425": "3625",
+        "5741": "5841"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.4",
+       "prompt": "Add. Use the columns.",
+       "form_prompt": "Add. Use the columns.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "68,647",
+       "accept": [
+        "68,647",
+        "68647"
+       ],
+       "paper_answer": "68,647",
+       "answer_full": "68,647",
+       "points": 1,
+       "help": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Add. Use the columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-post-8.png",
+       "source_lesson": {
+        "id": "G4_Add_whole_numbers_more_than_four_digits",
+        "title": "Add whole numbers with more than four digits",
+        "url": "/lessons/g4-add-whole-numbers-with-more-than-four-digits/",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "colpic",
+        "slug": "g4-add-whole-numbers-with-more-than-four-digits"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-post-9",
+       "n": 9,
+       "ccss": [
+        "4.NBT.A.1",
+        "4.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.A.1 · 4.NBT.B.5",
+       "prompt": "Find 70 × 60.",
+       "form_prompt": "Find 70 × 60. 7 × 6 = (a) ___ 7 tens × 6 tens = (b) ___ hundreds 70 × 60 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "42; 42; 4,200",
+       "accept": [
+        "42; 42; 4,200",
+        "42; 42; 4200",
+        "42, 42, 4,200"
+       ],
+       "paper_answer": "4,200",
+       "answer_full": "42; 42 hundreds; 4,200",
+       "points": 1,
+       "help": "Say: \"Find 70 × 60.\" Read the answer line: \"7 × 6 = blank 7 tens × 6 tens = blank hundreds 70 × 60 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 70 × 60.\" Read the answer line: \"7 × 6 = blank 7 tens × 6 tens = blank hundreds 70 × 60 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "7 × 6 = ___ 7 tens × 6 tens = ___ hundreds 70 × 60 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-post-9.png",
+       "source_lesson": {
+        "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
+        "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
+        "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-post-10",
+       "n": 10,
+       "ccss": [
+        "4.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.5",
+       "prompt": "Find 4 × 23. Use the chart.",
+       "form_prompt": "Find 4 × 23. Use the chart. 4 × 23 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "92",
+       "accept": [
+        "92"
+       ],
+       "paper_answer": "92",
+       "answer_full": "92 (12 + 80)",
+       "points": 1,
+       "help": "Say: \"Find 4 × 23. Use the chart.\" Point to the picture. Read the answer line: \"4 × 23 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 4 × 23. Use the chart.\" Point to the picture. Read the answer line: \"4 × 23 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "4 × 23 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-post-10.png",
+       "source_lesson": {
+        "id": "G3_Multiply_2digit_by_1digit",
+        "title": "Multiply a 2-digit number by a 1-digit number",
+        "url": "/lessons/g3-multiply-a-2-digit-number-by-a-1-digit-number/",
+        "week": "W06",
+        "problem": "You Do 1",
+        "helper": "CH",
+        "slug": "g3-multiply-a-2-digit-number-by-a-1-digit-number"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-post-11",
+       "n": 11,
+       "ccss": [
+        "4.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6",
+       "prompt": "Find 345 ÷ 5. Use the area model.",
+       "form_prompt": "Find 345 ÷ 5. Use the area model. 345 ÷ 5 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "69",
+       "accept": [
+        "69"
+       ],
+       "paper_answer": "69",
+       "answer_full": "69 (60 + 9)",
+       "points": 1,
+       "help": "Say: \"Find 345 ÷ 5. Use the area model.\" Point to the picture. Read the answer line: \"345 ÷ 5 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 345 ÷ 5. Use the area model.\" Point to the picture. Read the answer line: \"345 ÷ 5 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "345 ÷ 5 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-post-11.png",
+       "source_lesson": {
+        "id": "G4_Divide_with_an_area_model",
+        "title": "Divide with an area model",
+        "url": "/lessons/g4-divide-with-an-area-model/",
+        "week": "W07",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g4-divide-with-an-area-model"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_NBT-domain-post-12",
+       "n": 12,
+       "ccss": [
+        "4.NBT.B.6",
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.NBT.B.6 · 4.OA.A.3",
+       "prompt": "Count the groups of 4. Complete.",
+       "form_prompt": "Count the groups of 4. Complete. 19 ÷ 4 = (a) ___ r (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 3",
+       "accept": [
+        "4; 3",
+        "4, 3"
+       ],
+       "paper_answer": "4 r 3",
+       "answer_full": "4 r 3",
+       "points": 1,
+       "help": "Say: \"Count the groups of 4. Complete.\" Point to the picture. Read the answer line: \"19 ÷ 4 = blank r blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the groups of 4. Complete.\" Point to the picture. Read the answer line: \"19 ÷ 4 = blank r blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "19 ÷ 4 = ___ r ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-nbt/img/DOMAIN_G4_NBT-domain-post-12.png",
+       "source_lesson": {
+        "id": "G2_Divide_2digit_by_1digit_with_remainders",
+        "title": "Divide a 2-digit number by a 1-digit number - with remainders",
+        "url": "/lessons/g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders/",
+        "week": "W08",
+        "problem": "You Do 2",
+        "helper": "groups",
+        "slug": "g2-divide-a-2-digit-number-by-a-1-digit-number-with-remainders"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W09"
+        }
+       ]
+      }
+     ],
+     "week": "W09"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "NBT",
+ "domain_name": "Number and Operations in Base Ten",
+ "blocks": [
+  {
+   "id": "1",
+   "weeks": "W01-W09"
+  }
+ ],
+ "pre_week": "W01",
+ "post_week": "W09",
+ "standards_taught": [
+  "4.NBT.A.1",
+  "4.NBT.A.2",
+  "4.NBT.A.3",
+  "4.NBT.B.4",
+  "4.NBT.B.5",
+  "4.NBT.B.6"
+ ],
+ "standards_covered": [
+  "4.NBT.A.1",
+  "4.NBT.A.2",
+  "4.NBT.A.3",
+  "4.NBT.B.4",
+  "4.NBT.B.5",
+  "4.NBT.B.6"
+ ],
+ "standards_uncovered": {},
+ "left_out": {},
+ "dropped": {}
+}

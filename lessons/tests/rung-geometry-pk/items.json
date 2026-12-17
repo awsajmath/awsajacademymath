@@ -1,7 +1,7 @@
 {
- "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Pathway step check (rung) items for the Forms generator: blank items and keys only, no student data. Three parallel forms (pre optional, post Form A, post Form B); 2 items per key skill. Built by lessons/_kit/render_rung_test.py.",
  "unit": "RUNG.geometry.PK",
- "name": "Geometry, PK4",
+ "name": "Geometry",
  "grade": "PK",
  "strand": "Geometry",
  "slug": "rung-geometry-pk",
@@ -25,65 +25,22 @@
  ],
  "versions": {
   "rung": {
-   "name": "Intervention pathway rung",
+   "name": "Pathway step check",
    "lessons_per_week": 2,
    "lessons": [
     {
      "id": "PK_Identify_and_name_circles_and_triangles",
      "title": "Identify and name circles and triangles",
-     "week": "W06",
+     "week": "W00",
      "codes": [
       "K.G.A.2"
      ],
-     "tested": false
-    },
-    {
-     "id": "PK_Shapes_in_the_environment",
-     "title": "Shapes in the environment",
-     "week": "W07",
-     "codes": [
-      "K.G.A.1"
-     ],
-     "tested": false
-    },
-    {
-     "id": "PK_Describe_position",
-     "title": "Describe position",
-     "week": "W07",
-     "codes": [
-      "K.G.A.1"
-     ],
-     "tested": false
-    },
-    {
-     "id": "PK_Identify_and_name_shapes_with_4_sides",
-     "title": "Identify and name shapes with 4 sides",
-     "week": "W09",
-     "codes": [
-      "K.G.A.2"
-     ],
-     "tested": false
-    },
-    {
-     "id": "PK_Combine_shapes_with_4_sides",
-     "title": "Combine shapes with 4 sides",
-     "week": "W09",
-     "codes": [
-      "K.G.B.6"
-     ],
-     "tested": false
-    },
-    {
-     "id": "PK_My_day_and_night",
-     "title": "My day and night",
-     "week": "W10",
-     "codes": [],
      "tested": true
     },
     {
      "id": "PK_Recognise_and_name_3_D_shapes",
      "title": "Recognize and name 3-D shapes",
-     "week": "W24",
+     "week": "W00",
      "codes": [
       "K.G.A.2",
       "K.G.A.3"
@@ -91,286 +48,233 @@
      "tested": true
     },
     {
-     "id": "PK_Use_3_D_shapes_for_tasks",
-     "title": "Use 3-D shapes for tasks",
-     "week": "W25",
-     "codes": [
-      "K.G.B.4"
-     ],
-     "tested": true
-    },
-    {
-     "id": "PK_Copy_and_continue_patterns",
-     "title": "Copy and continue patterns",
-     "week": "W26",
-     "codes": [],
-     "tested": true
-    },
-    {
-     "id": "PK_Manipulate_shapes",
-     "title": "Manipulate shapes",
-     "week": "W30",
-     "codes": [
-      "K.G.B.6"
-     ],
-     "tested": true
-    },
-    {
      "id": "PK_Compose_shapes",
      "title": "Compose shapes",
-     "week": "W31",
+     "week": "W00",
      "codes": [
       "K.G.B.6"
-     ],
-     "tested": false
-    },
-    {
-     "id": "PK_Explain_shape_arrangements",
-     "title": "Explain shape arrangements",
-     "week": "W31",
-     "codes": [
-      "K.G.B.6"
-     ],
-     "tested": false
-    },
-    {
-     "id": "PK_Decompose_shapes",
-     "title": "Decompose shapes",
-     "week": "W31",
-     "codes": [
-      "K.G.B.6"
-     ],
-     "tested": false
-    },
-    {
-     "id": "PK_Identify_units_of_repeating_patterns",
-     "title": "Identify units of repeating patterns",
-     "week": "W34",
-     "codes": [],
-     "tested": false
-    },
-    {
-     "id": "PK_Replicate_and_build_scenes_and_constructions",
-     "title": "Replicate and build scenes and constructions",
-     "week": "W35",
-     "codes": [
-      "K.G.B.5"
      ],
      "tested": true
     },
     {
      "id": "PK_Describe_positions",
      "title": "Describe positions",
-     "week": "W36",
+     "week": "W00",
      "codes": [
       "K.G.A.1"
      ],
-     "tested": false
+     "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 30,
+    "warn": 24,
     "findings": [
      {
       "level": "WARN",
-      "where": "RUNG.geometry.PK Rung pre 1",
-      "rule": "ccss",
-      "msg": "K.G.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.PK Rung pre 1",
-      "rule": "ccss",
-      "msg": "K.G.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.PK Rung pre 1",
+      "where": "RUNG.geometry.PK Step pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_My_day_and_night as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of PK_Identify_and_name_circles_and_triangles as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.PK Rung pre 2",
+      "where": "RUNG.geometry.PK Step pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Identify_and_name_circles_and_triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.PK Step pre 3",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of PK_Recognise_and_name_3_D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.PK Rung pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Use_3_D_shapes_for_tasks as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.PK Rung pre 4",
-      "rule": "ccss",
-      "msg": "K.G.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.PK Rung pre 4",
-      "rule": "ccss",
-      "msg": "K.G.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.PK Rung pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Copy_and_continue_patterns as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.PK Rung pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Manipulate_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.PK Rung pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Replicate_and_build_scenes_and_constructions as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.PK Rung post 1",
-      "rule": "ccss",
-      "msg": "K.G.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.PK Rung post 1",
-      "rule": "ccss",
-      "msg": "K.G.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.PK Rung post 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_My_day_and_night as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.PK Rung post 2",
+      "where": "RUNG.geometry.PK Step pre 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of PK_Recognise_and_name_3_D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.PK Rung post 3",
+      "where": "RUNG.geometry.PK Step pre 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Use_3_D_shapes_for_tasks as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Compose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.PK Rung post 4",
-      "rule": "ccss",
-      "msg": "K.G.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.PK Rung post 4",
-      "rule": "ccss",
-      "msg": "K.G.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.geometry.PK Rung post 4",
+      "where": "RUNG.geometry.PK Step pre 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Copy_and_continue_patterns as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Compose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.PK Rung post 5",
+      "where": "RUNG.geometry.PK Step pre 7",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Manipulate_shapes as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Describe_positions as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.PK Rung post 6",
+      "where": "RUNG.geometry.PK Step pre 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Replicate_and_build_scenes_and_constructions as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Describe_positions as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.PK Rung",
-      "rule": "sampled",
-      "msg": "\"Identify and name circles and triangles\" (PK_Identify_and_name_circles_and_triangles, W06) has no item: the 8-minute assessment samples the lessons"
+      "where": "RUNG.geometry.PK Step post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Identify_and_name_circles_and_triangles as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.PK Rung",
-      "rule": "sampled",
-      "msg": "\"Shapes in the environment\" (PK_Shapes_in_the_environment, W07) has no item: the 8-minute assessment samples the lessons"
+      "where": "RUNG.geometry.PK Step post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Identify_and_name_circles_and_triangles as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.PK Rung",
-      "rule": "sampled",
-      "msg": "\"Describe position\" (PK_Describe_position, W07) has no item: the 8-minute assessment samples the lessons"
+      "where": "RUNG.geometry.PK Step post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Recognise_and_name_3_D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.PK Rung",
-      "rule": "sampled",
-      "msg": "\"Identify and name shapes with 4 sides\" (PK_Identify_and_name_shapes_with_4_sides, W09) has no item: the 8-minute assessment samples the lessons"
+      "where": "RUNG.geometry.PK Step post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Recognise_and_name_3_D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.PK Rung",
-      "rule": "sampled",
-      "msg": "\"Combine shapes with 4 sides\" (PK_Combine_shapes_with_4_sides, W09) has no item: the 8-minute assessment samples the lessons"
+      "where": "RUNG.geometry.PK Step post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Compose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.PK Rung",
-      "rule": "sampled",
-      "msg": "\"Compose shapes\" (PK_Compose_shapes, W31) has no item: the 8-minute assessment samples the lessons"
+      "where": "RUNG.geometry.PK Step post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Compose_shapes as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.PK Rung",
-      "rule": "sampled",
-      "msg": "\"Explain shape arrangements\" (PK_Explain_shape_arrangements, W31) has no item: the 8-minute assessment samples the lessons"
+      "where": "RUNG.geometry.PK Step post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Describe_positions as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.PK Rung",
-      "rule": "sampled",
-      "msg": "\"Decompose shapes\" (PK_Decompose_shapes, W31) has no item: the 8-minute assessment samples the lessons"
+      "where": "RUNG.geometry.PK Step post 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Describe_positions as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.PK Rung",
-      "rule": "sampled",
-      "msg": "\"Identify units of repeating patterns\" (PK_Identify_units_of_repeating_patterns, W34) has no item: the 8-minute assessment samples the lessons"
+      "where": "RUNG.geometry.PK Step postb 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of PK_Identify_and_name_circles_and_triangles as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.geometry.PK Rung",
-      "rule": "sampled",
-      "msg": "\"Describe positions\" (PK_Describe_positions, W36) has no item: the 8-minute assessment samples the lessons"
+      "where": "RUNG.geometry.PK Step postb 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Identify_and_name_circles_and_triangles as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.PK Step postb 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Recognise_and_name_3_D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.PK Step postb 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Recognise_and_name_3_D_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.PK Step postb 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Compose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.PK Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of PK_Compose_shapes as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.PK Step postb 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of PK_Describe_positions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.geometry.PK Step postb 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of PK_Describe_positions as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Before",
      "paper": "rung-geometry-pk/rung-pre.pdf",
      "key": "rung-geometry-pk/rung-pre-key.pdf",
-     "pages": 3,
-     "minutes": 7,
+     "pages": 2,
+     "minutes": 10,
      "items": [
       {
        "id": "RUNG_geometry_PK-rung-pre-1",
        "n": 1,
        "ccss": [
-        "K.G.A.2",
-        "K.G.A.1"
+        "K.G.A.2"
        ],
-       "prompt": "Circle what we do at night.",
-       "form_prompt": "Circle what we do at night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "K.G.A.2",
+       "prompt": "Find the triangle. Say how you know.",
+       "form_prompt": "Find the triangle. Say how you know.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
+       "accept": [
+        "the middle shape: “It has 3 straight sides and 3 corners.”",
+        "the middle shape: “it has 3 straight sides and 3 corners.”"
+       ],
+       "paper_answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
+       "answer_full": "the middle shape: “It has 3 straight sides and 3 corners.”",
+       "points": 1,
+       "help": "Say: \"Find the triangle. Say how you know.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the triangle. Say how you know.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-pre-1.png",
+       "source_lesson": {
+        "id": "PK_Identify_and_name_circles_and_triangles",
+        "title": "Identify and name circles and triangles",
+        "url": "/lessons/pk-identify-and-name-circles-and-triangles/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-identify-and-name-circles-and-triangles"
+      },
+      {
+       "id": "RUNG_geometry_PK-rung-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2",
+       "prompt": "Circle the triangles.",
+       "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -378,32 +282,38 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
-       "answer_full": "the pajamas and the bed; then: “First I wake up, then I go to school.”",
+       "paper_answer": "the 1st and 3rd shapes",
+       "answer_full": "the 1st and 3rd shapes (the triangles)",
        "points": 1,
-       "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-pre-1.png",
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-pre-2.png",
        "source_lesson": {
-        "id": "PK_My_day_and_night",
-        "title": "My day and night",
-        "url": "/lessons/pk-my-day-and-night/",
-        "week": "W10",
-        "problem": "Exit ticket 1",
-        "helper": "opts"
+        "id": "PK_Identify_and_name_circles_and_triangles",
+        "title": "Identify and name circles and triangles",
+        "url": "/lessons/pk-identify-and-name-circles-and-triangles/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "boxshapes"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-identify-and-name-circles-and-triangles"
       },
       {
-       "id": "RUNG_geometry_PK-rung-pre-2",
-       "n": 2,
+       "id": "RUNG_geometry_PK-rung-pre-3",
+       "n": 3,
        "ccss": [
         "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the cylinder.",
        "form_prompt": "Circle the cylinder. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -419,207 +329,32 @@
        "help": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-pre-2.png",
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-pre-3.png",
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
         "title": "Recognize and name 3-D shapes",
         "url": "/lessons/pk-recognise-and-name-3-d-shapes/",
-        "week": "W24",
+        "week": "W00",
         "problem": "You Do 1",
         "helper": "row_fit"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_geometry_PK-rung-pre-3",
-       "n": 3,
-       "ccss": [
-        "K.G.B.4"
-       ],
-       "prompt": "Circle the shape that will roll down the ramp.",
-       "form_prompt": "Circle the shape that will roll down the ramp. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the cylinder",
-       "answer_full": "the cylinder (it rolls)",
-       "points": 1,
-       "help": "Say: \"Circle the shape that will roll down the ramp.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the shape that will roll down the ramp.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-pre-3.png",
-       "source_lesson": {
-        "id": "PK_Use_3_D_shapes_for_tasks",
-        "title": "Use 3-D shapes for tasks",
-        "url": "/lessons/pk-use-3-d-shapes-for-tasks/",
-        "week": "W25",
-        "problem": "You Do 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-recognise-and-name-3-d-shapes"
       },
       {
        "id": "RUNG_geometry_PK-rung-pre-4",
        "n": 4,
        "ccss": [
         "K.G.A.2",
-        "K.G.A.1"
-       ],
-       "prompt": "1. Show the same pattern. 2. Show the next 2.",
-       "form_prompt": "1. Show the same pattern. 2. Show the next 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
-       "answer_full": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
-       "points": 1,
-       "help": "Say: \"1. Show the same pattern. 2. Show the next 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"1. Show the same pattern. 2. Show the next 2.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-pre-4.png",
-       "source_lesson": {
-        "id": "PK_Copy_and_continue_patterns",
-        "title": "Copy and continue patterns",
-        "url": "/lessons/pk-copy-and-continue-patterns/",
-        "week": "W26",
-        "problem": "Exit ticket 1",
-        "helper": "stack"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_geometry_PK-rung-pre-5",
-       "n": 5,
-       "ccss": [
-        "K.G.B.6"
-       ],
-       "prompt": "Circle the shape that fits the space.",
-       "form_prompt": "Circle the shape that fits the space. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the triangle; the child turns it to fit and says “I turned it.”",
-       "answer_full": "the triangle; the child turns it to fit and says “I turned it.”",
-       "points": 1,
-       "help": "Say: \"Circle the shape that fits the space.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the shape that fits the space.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-pre-5.png",
-       "source_lesson": {
-        "id": "PK_Manipulate_shapes",
-        "title": "Manipulate shapes",
-        "url": "/lessons/pk-manipulate-shapes/",
-        "week": "W30",
-        "problem": "Exit ticket 1",
-        "helper": "side"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_geometry_PK-rung-pre-6",
-       "n": 6,
-       "ccss": [
-        "K.G.B.5"
-       ],
-       "prompt": "Circle the copy that is the same.",
-       "form_prompt": "Circle the copy that is the same. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "right",
-       "accept": [
-        "right"
-       ],
-       "paper_answer": "the picture on the right",
-       "answer_full": "the picture on the right (the ball is in front of the house)",
-       "points": 1,
-       "help": "Say: \"Circle the copy that is the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the copy that is the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-pre-6.png",
-       "source_lesson": {
-        "id": "PK_Replicate_and_build_scenes_and_constructions",
-        "title": "Replicate and build scenes and constructions",
-        "url": "/lessons/pk-replicate-and-build-scenes-and-constructions/",
-        "week": "W35",
-        "problem": "You Do 1",
-        "helper": "_w"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      }
-     ]
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "rung-geometry-pk/rung-post.pdf",
-     "key": "rung-geometry-pk/rung-post-key.pdf",
-     "pages": 2,
-     "minutes": 7,
-     "items": [
-      {
-       "id": "RUNG_geometry_PK-rung-post-1",
-       "n": 1,
-       "ccss": [
-        "K.G.A.2",
-        "K.G.A.1"
-       ],
-       "prompt": "Circle what we do at night.",
-       "form_prompt": "Circle what we do at night. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the pajamas",
-       "answer_full": "the pajamas (on the right)",
-       "points": 1,
-       "help": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle what we do at night.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-post-1.png",
-       "source_lesson": {
-        "id": "PK_My_day_and_night",
-        "title": "My day and night",
-        "url": "/lessons/pk-my-day-and-night/",
-        "week": "W10",
-        "problem": "You Do 1",
-        "helper": "opts"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_geometry_PK-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "K.G.A.2",
         "K.G.A.3"
        ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "Circle the cube.",
        "form_prompt": "Circle the cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -635,27 +370,153 @@
        "help": "Say: \"Circle the cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-post-2.png",
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-pre-4.png",
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
         "title": "Recognize and name 3-D shapes",
         "url": "/lessons/pk-recognise-and-name-3-d-shapes/",
-        "week": "W24",
+        "week": "W00",
         "problem": "You Do 2",
         "helper": "row_fit"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-recognise-and-name-3-d-shapes"
       },
       {
-       "id": "RUNG_geometry_PK-rung-post-3",
-       "n": 3,
+       "id": "RUNG_geometry_PK-rung-pre-5",
+       "n": 5,
        "ccss": [
-        "K.G.B.4"
+        "K.G.B.6"
        ],
-       "prompt": "Circle the best shape for a ball game.",
-       "form_prompt": "Circle the best shape for a ball game. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Count the pieces. Circle the number.",
+       "form_prompt": "Count the pieces. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-pre-5.png",
+       "source_lesson": {
+        "id": "PK_Compose_shapes",
+        "title": "Compose shapes",
+        "url": "/lessons/pk-compose-shapes/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-compose-shapes"
+      },
+      {
+       "id": "RUNG_geometry_PK-rung-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Count the pieces. Circle the number.",
+       "form_prompt": "Count the pieces. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-pre-6.png",
+       "source_lesson": {
+        "id": "PK_Compose_shapes",
+        "title": "Compose shapes",
+        "url": "/lessons/pk-compose-shapes/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-compose-shapes"
+      },
+      {
+       "id": "RUNG_geometry_PK-rung-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "Circle the dog under the bench.",
+       "form_prompt": "Circle the dog under the bench. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "right",
+       "accept": [
+        "right"
+       ],
+       "paper_answer": "the picture on the right",
+       "answer_full": "the picture on the right",
+       "points": 1,
+       "help": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-pre-7.png",
+       "source_lesson": {
+        "id": "PK_Describe_positions",
+        "title": "Describe positions",
+        "url": "/lessons/pk-describe-positions/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "pk-describe-positions"
+      },
+      {
+       "id": "RUNG_geometry_PK-rung-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "Circle the fruit under the bananas.",
+       "form_prompt": "Circle the fruit under the bananas. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -663,59 +524,199 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the sphere",
-       "answer_full": "the sphere (it rolls every way)",
+       "paper_answer": "the strawberries",
+       "answer_full": "the strawberries (the middle shelf)",
        "points": 1,
-       "help": "Say: \"Circle the best shape for a ball game.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the best shape for a ball game.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-post-3.png",
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-pre-8.png",
        "source_lesson": {
-        "id": "PK_Use_3_D_shapes_for_tasks",
-        "title": "Use 3-D shapes for tasks",
-        "url": "/lessons/pk-use-3-d-shapes-for-tasks/",
-        "week": "W25",
+        "id": "PK_Describe_positions",
+        "title": "Describe positions",
+        "url": "/lessons/pk-describe-positions/",
+        "week": "W00",
         "problem": "You Do 2",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "pk-describe-positions"
+      }
+     ]
+    },
+    "post": {
+     "name": "After · Form A",
+     "paper": "rung-geometry-pk/rung-post.pdf",
+     "key": "rung-geometry-pk/rung-post-key.pdf",
+     "pages": 3,
+     "minutes": 10,
+     "items": [
+      {
+       "id": "RUNG_geometry_PK-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2",
+       "prompt": "Trace the circle.",
+       "form_prompt": "Trace the circle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the circle traced",
+       "accept": [
+        "the circle traced"
+       ],
+       "paper_answer": "the circle traced",
+       "answer_full": "the circle traced",
+       "points": 1,
+       "help": "Say: \"Trace the circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Trace the circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-post-1.png",
+       "source_lesson": {
+        "id": "PK_Identify_and_name_circles_and_triangles",
+        "title": "Identify and name circles and triangles",
+        "url": "/lessons/pk-identify-and-name-circles-and-triangles/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "trace"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-identify-and-name-circles-and-triangles"
+      },
+      {
+       "id": "RUNG_geometry_PK-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2",
+       "prompt": "Color the circles.",
+       "form_prompt": "Color the circles. How many do you color? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "the 3 circles colored",
+       "answer_full": "the 3 circles colored (1st, 3rd, 5th)",
+       "points": 1,
+       "help": "Say: \"Color the circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color the circles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-post-2.png",
+       "source_lesson": {
+        "id": "PK_Identify_and_name_circles_and_triangles",
+        "title": "Identify and name circles and triangles",
+        "url": "/lessons/pk-identify-and-name-circles-and-triangles/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-identify-and-name-circles-and-triangles"
+      },
+      {
+       "id": "RUNG_geometry_PK-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
+       "prompt": "Circle the shapes that roll.",
+       "form_prompt": "Circle the shapes that roll. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the sphere and the cylinder",
+       "answer_full": "the sphere and the cylinder",
+       "points": 1,
+       "help": "Say: \"Circle the shapes that roll.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the shapes that roll.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-post-3.png",
+       "source_lesson": {
+        "id": "PK_Recognise_and_name_3_D_shapes",
+        "title": "Recognize and name 3-D shapes",
+        "url": "/lessons/pk-recognise-and-name-3-d-shapes/",
+        "week": "W00",
+        "problem": "You Do 3",
         "helper": "row_fit"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-recognise-and-name-3-d-shapes"
       },
       {
        "id": "RUNG_geometry_PK-rung-post-4",
        "n": 4,
        "ccss": [
         "K.G.A.2",
-        "K.G.A.1"
+        "K.G.A.3"
        ],
-       "prompt": "Color the next bead.",
-       "form_prompt": "Color the next bead. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
+       "prompt": "1. Find the sphere. 2. Explain: roll or stack?",
+       "form_prompt": "1. Find the sphere. 2. Explain: roll or stack?",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "the sphere: it rolls",
        "accept": [
-        "1"
+        "the sphere: it rolls"
        ],
-       "paper_answer": "blue",
-       "answer_full": "blue",
+       "paper_answer": "the sphere: it rolls",
+       "answer_full": "the sphere: it rolls (a curved surface)",
        "points": 1,
-       "help": "Say: \"Color the next bead.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color the next bead.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"1. Find the sphere. 2. Explain: roll or stack?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"1. Find the sphere. 2. Explain: roll or stack?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-post-4.png",
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-post-4.png",
        "source_lesson": {
-        "id": "PK_Copy_and_continue_patterns",
-        "title": "Copy and continue patterns",
-        "url": "/lessons/pk-copy-and-continue-patterns/",
-        "week": "W26",
-        "problem": "You Do 1",
-        "helper": "replace"
+        "id": "PK_Recognise_and_name_3_D_shapes",
+        "title": "Recognize and name 3-D shapes",
+        "url": "/lessons/pk-recognise-and-name-3-d-shapes/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "row_fit"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-recognise-and-name-3-d-shapes"
       },
       {
        "id": "RUNG_geometry_PK-rung-post-5",
@@ -723,8 +724,10 @@
        "ccss": [
         "K.G.B.6"
        ],
-       "prompt": "Circle the shape that fits the space.",
-       "form_prompt": "Circle the shape that fits the space. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Circle the 2 shapes that make the triangle.",
+       "form_prompt": "Circle the 2 shapes that make the triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -732,33 +735,79 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the triangle",
-       "answer_full": "the triangle (turn it to fit)",
+       "paper_answer": "the red shape and the green triangle",
+       "answer_full": "the red shape and the green triangle",
        "points": 1,
-       "help": "Say: \"Circle the shape that fits the space.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the shape that fits the space.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the 2 shapes that make the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the 2 shapes that make the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-post-5.png",
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-post-5.png",
        "source_lesson": {
-        "id": "PK_Manipulate_shapes",
-        "title": "Manipulate shapes",
-        "url": "/lessons/pk-manipulate-shapes/",
-        "week": "W30",
-        "problem": "You Do 1",
+        "id": "PK_Compose_shapes",
+        "title": "Compose shapes",
+        "url": "/lessons/pk-compose-shapes/",
+        "week": "W00",
+        "problem": "You Do 3",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-compose-shapes"
       },
       {
        "id": "RUNG_geometry_PK-rung-post-6",
        "n": 6,
        "ccss": [
-        "K.G.B.5"
+        "K.G.B.6"
        ],
-       "prompt": "Color the tower the same.",
-       "form_prompt": "Color the tower the same. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Count the pieces. Circle the number.",
+       "form_prompt": "Count the pieces. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-post-6.png",
+       "source_lesson": {
+        "id": "PK_Compose_shapes",
+        "title": "Compose shapes",
+        "url": "/lessons/pk-compose-shapes/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-compose-shapes"
+      },
+      {
+       "id": "RUNG_geometry_PK-rung-post-7",
+       "n": 7,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "Draw a ball in front of the school.",
+       "form_prompt": "Draw a ball in front of the school. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -766,24 +815,401 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "green at the bottom, red in the middle, blue at the top",
-       "answer_full": "green at the bottom, red in the middle, blue at the top",
+       "paper_answer": "a ball drawn at the front of the school",
+       "answer_full": "a ball drawn at the front of the school (on the grass)",
        "points": 1,
-       "help": "Say: \"Color the tower the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color the tower the same.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw a ball in front of the school.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw a ball in front of the school.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-geometry-pk/paper/RUNG_geometry_PK-rung-post-6.png",
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-post-7.png",
        "source_lesson": {
-        "id": "PK_Replicate_and_build_scenes_and_constructions",
-        "title": "Replicate and build scenes and constructions",
-        "url": "/lessons/pk-replicate-and-build-scenes-and-constructions/",
-        "week": "W35",
+        "id": "PK_Describe_positions",
+        "title": "Describe positions",
+        "url": "/lessons/pk-describe-positions/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "pk-describe-positions"
+      },
+      {
+       "id": "RUNG_geometry_PK-rung-post-8",
+       "n": 8,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "Find the ball. Explain: “It is in between the ___ and the ___.”",
+       "form_prompt": "Find the ball. Explain: “It is in between the ___ and the ___.”",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "“The ball is in between the slide and the swing.”",
+       "accept": [
+        "“The ball is in between the slide and the swing.”",
+        "“the ball is in between the slide and the swing.”"
+       ],
+       "paper_answer": "“The ball is in between the slide and the swing.”",
+       "answer_full": "“The ball is in between the slide and the swing.”",
+       "points": 1,
+       "help": "Say: \"Find the ball. Explain: “It is in between the ___ and the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the ball. Explain: “It is in between the ___ and the ___.”\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-post-8.png",
+       "source_lesson": {
+        "id": "PK_Describe_positions",
+        "title": "Describe positions",
+        "url": "/lessons/pk-describe-positions/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "playground"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "pk-describe-positions"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-geometry-pk/rung-postb.pdf",
+     "key": "rung-geometry-pk/rung-postb-key.pdf",
+     "pages": 2,
+     "minutes": 10,
+     "items": [
+      {
+       "id": "RUNG_geometry_PK-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2",
+       "prompt": "Find the triangle. Say how you know.",
+       "form_prompt": "Find the triangle. Say how you know.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
+       "accept": [
+        "the middle shape: “It has 3 straight sides and 3 corners.”",
+        "the middle shape: “it has 3 straight sides and 3 corners.”"
+       ],
+       "paper_answer": "the middle shape: “It has 3 straight sides and 3 corners.”",
+       "answer_full": "the middle shape: “It has 3 straight sides and 3 corners.”",
+       "points": 1,
+       "help": "Say: \"Find the triangle. Say how you know.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Find the triangle. Say how you know.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-postb-1.png",
+       "source_lesson": {
+        "id": "PK_Identify_and_name_circles_and_triangles",
+        "title": "Identify and name circles and triangles",
+        "url": "/lessons/pk-identify-and-name-circles-and-triangles/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "side"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-identify-and-name-circles-and-triangles"
+      },
+      {
+       "id": "RUNG_geometry_PK-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2",
+       "prompt": "Circle the triangles.",
+       "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the 1st and 3rd shapes",
+       "answer_full": "the 1st and 3rd shapes (the triangles)",
+       "points": 1,
+       "help": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the triangles.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-postb-2.png",
+       "source_lesson": {
+        "id": "PK_Identify_and_name_circles_and_triangles",
+        "title": "Identify and name circles and triangles",
+        "url": "/lessons/pk-identify-and-name-circles-and-triangles/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "boxshapes"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "pk-identify-and-name-circles-and-triangles"
+      },
+      {
+       "id": "RUNG_geometry_PK-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
+       "prompt": "Circle the cylinder.",
+       "form_prompt": "Circle the cylinder. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the cylinder",
+       "answer_full": "the cylinder (in the middle)",
+       "points": 1,
+       "help": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-postb-3.png",
+       "source_lesson": {
+        "id": "PK_Recognise_and_name_3_D_shapes",
+        "title": "Recognize and name 3-D shapes",
+        "url": "/lessons/pk-recognise-and-name-3-d-shapes/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "row_fit"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-recognise-and-name-3-d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_PK-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.2",
+        "K.G.A.3"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.2 · K.G.A.3",
+       "prompt": "Circle the cube.",
+       "form_prompt": "Circle the cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the cube",
+       "answer_full": "the cube (on the right)",
+       "points": 1,
+       "help": "Say: \"Circle the cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-postb-4.png",
+       "source_lesson": {
+        "id": "PK_Recognise_and_name_3_D_shapes",
+        "title": "Recognize and name 3-D shapes",
+        "url": "/lessons/pk-recognise-and-name-3-d-shapes/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "row_fit"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "pk-recognise-and-name-3-d-shapes"
+      },
+      {
+       "id": "RUNG_geometry_PK-rung-postb-5",
+       "n": 5,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Count the pieces. Circle the number.",
+       "form_prompt": "Count the pieces. Circle the number.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the pieces. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-postb-5.png",
+       "source_lesson": {
+        "id": "PK_Compose_shapes",
+        "title": "Compose shapes",
+        "url": "/lessons/pk-compose-shapes/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-compose-shapes"
+      },
+      {
+       "id": "RUNG_geometry_PK-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "K.G.B.6"
+       ],
+       "review": false,
+       "ccss_label": "K.G.B.6",
+       "prompt": "Circle the 2 shapes that make the triangle.",
+       "form_prompt": "Circle the 2 shapes that make the triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the red shape and the green triangle",
+       "answer_full": "the red shape and the green triangle",
+       "points": 1,
+       "help": "Say: \"Circle the 2 shapes that make the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the 2 shapes that make the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-postb-6.png",
+       "source_lesson": {
+        "id": "PK_Compose_shapes",
+        "title": "Compose shapes",
+        "url": "/lessons/pk-compose-shapes/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "pk-compose-shapes"
+      },
+      {
+       "id": "RUNG_geometry_PK-rung-postb-7",
+       "n": 7,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "Circle the dog under the bench.",
+       "form_prompt": "Circle the dog under the bench. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "right",
+       "accept": [
+        "right"
+       ],
+       "paper_answer": "the picture on the right",
+       "answer_full": "the picture on the right",
+       "points": 1,
+       "help": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the dog under the bench.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-postb-7.png",
+       "source_lesson": {
+        "id": "PK_Describe_positions",
+        "title": "Describe positions",
+        "url": "/lessons/pk-describe-positions/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "_w"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "pk-describe-positions"
+      },
+      {
+       "id": "RUNG_geometry_PK-rung-postb-8",
+       "n": 8,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "Circle the fruit under the bananas.",
+       "form_prompt": "Circle the fruit under the bananas. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "the strawberries",
+       "answer_full": "the strawberries (the middle shelf)",
+       "points": 1,
+       "help": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the fruit under the bananas.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-geometry-pk/img/RUNG_geometry_PK-rung-postb-8.png",
+       "source_lesson": {
+        "id": "PK_Describe_positions",
+        "title": "Describe positions",
+        "url": "/lessons/pk-describe-positions/",
+        "week": "W00",
         "problem": "You Do 2",
         "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "pk-describe-positions"
       }
      ]
     }
@@ -793,167 +1219,53 @@
  "kind": "rung",
  "strand_slug": "geometry",
  "rung": "PK",
- "critical_steps": [
+ "part": "Geometry",
+ "exit_bar": {
+  "overall": 0.8,
+  "per_skill": "at least 1 of 2 right"
+ },
+ "key_skills": [
   {
+   "skill": 1,
    "step": "pk-identify-and-name-circles-and-triangles",
    "title": "Identify and name circles and triangles",
    "ccss": "K.G.A.2",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "PK_Identify_and_name_circles_and_triangles"
    ]
   },
   {
-   "step": "pk-shapes-in-the-environment",
-   "title": "Shapes in the environment",
-   "ccss": "K.G.A.1",
-   "critical": false,
-   "connection": true,
-   "lessons": [
-    "PK_Shapes_in_the_environment"
-   ]
-  },
-  {
-   "step": "pk-describe-position",
-   "title": "Describe position",
-   "ccss": "K.G.A.1",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "PK_Describe_position"
-   ]
-  },
-  {
-   "step": "pk-identify-and-name-shapes-with-4-sides",
-   "title": "Identify and name shapes with 4 sides",
-   "ccss": "K.G.A.2",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "PK_Identify_and_name_shapes_with_4_sides"
-   ]
-  },
-  {
-   "step": "pk-combine-shapes-with-4-sides",
-   "title": "Combine shapes with 4 sides",
-   "ccss": "K.G.B.6",
-   "critical": false,
-   "connection": true,
-   "lessons": [
-    "PK_Combine_shapes_with_4_sides"
-   ]
-  },
-  {
-   "step": "pk-my-day-and-night",
-   "title": "My day and night",
-   "ccss": "",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "PK_My_day_and_night"
-   ]
-  },
-  {
+   "skill": 2,
    "step": "pk-recognise-and-name-3-d-shapes",
    "title": "Recognize and name 3-D shapes",
    "ccss": "K.G.A.2, K.G.A.3",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "PK_Recognise_and_name_3_D_shapes"
    ]
   },
   {
-   "step": "pk-use-3-d-shapes-for-tasks",
-   "title": "Use 3-D shapes for tasks",
-   "ccss": "K.G.B.4",
-   "critical": false,
-   "connection": true,
-   "lessons": [
-    "PK_Use_3_D_shapes_for_tasks"
-   ]
-  },
-  {
-   "step": "pk-copy-and-continue-patterns",
-   "title": "Copy and continue patterns",
-   "ccss": "",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "PK_Copy_and_continue_patterns"
-   ]
-  },
-  {
-   "step": "pk-manipulate-shapes",
-   "title": "Manipulate shapes",
-   "ccss": "K.G.B.6",
-   "critical": false,
-   "connection": true,
-   "lessons": [
-    "PK_Manipulate_shapes"
-   ]
-  },
-  {
+   "skill": 3,
    "step": "pk-compose-shapes",
    "title": "Compose shapes",
    "ccss": "K.G.B.6",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "PK_Compose_shapes"
    ]
   },
   {
-   "step": "pk-explain-shape-arrangements",
-   "title": "Explain shape arrangements",
-   "ccss": "K.G.B.6",
-   "critical": false,
-   "connection": true,
-   "lessons": [
-    "PK_Explain_shape_arrangements"
-   ]
-  },
-  {
-   "step": "pk-decompose-shapes",
-   "title": "Decompose shapes",
-   "ccss": "K.G.B.6",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "PK_Decompose_shapes"
-   ]
-  },
-  {
-   "step": "pk-identify-units-of-repeating-patterns",
-   "title": "Identify units of repeating patterns",
-   "ccss": "",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "PK_Identify_units_of_repeating_patterns"
-   ]
-  },
-  {
-   "step": "pk-replicate-and-build-scenes-and-constructions",
-   "title": "Replicate and build scenes and constructions",
-   "ccss": "K.G.B.5",
-   "critical": false,
-   "connection": true,
-   "lessons": [
-    "PK_Replicate_and_build_scenes_and_constructions"
-   ]
-  },
-  {
+   "skill": 4,
    "step": "pk-describe-positions",
    "title": "Describe positions",
    "ccss": "K.G.A.1",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "PK_Describe_positions"
    ]
   }
  ],
- "left_out": []
+ "not_used": [],
+ "dropped": {}
 }

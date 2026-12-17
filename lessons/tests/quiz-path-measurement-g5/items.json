@@ -1,0 +1,1122 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "G5",
+ "slug": "quiz-path-measurement-g5",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Measurement pathway · review day",
+     "paper": "quiz-path-measurement-g5/w01.pdf",
+     "key": "quiz-path-measurement-g5/w01-key.pdf",
+     "html": "quiz-path-measurement-g5/w01.html",
+     "key_html": "quiz-path-measurement-g5/w01-key.html",
+     "pages": 2,
+     "minutes": 8,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g5-convert-metric-measures",
+       "id": "G5_Convert_metric_measures",
+       "title": "Convert metric measures"
+      },
+      {
+       "slug": "g5-calculate-with-metric-measures",
+       "id": "G5_Calculate_with_metric_measures",
+       "title": "Calculate with metric measures"
+      },
+      {
+       "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+       "id": "G5_Convert_customary_units_of_length",
+       "title": "Convert customary units of length (inches, feet, yards, miles)"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W01",
+        "rule": "count",
+        "msg": "5 questions (pathway: 6)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W01 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 3
+     },
+     "items": [
+      {
+       "id": "quiz-path-measurement-g5-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 4 km = (a) ___ m 9 m = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4,000; 900",
+       "accept": [
+        "4,000; 900",
+        "4000; 900",
+        "4,000, 900"
+       ],
+       "paper_answer": "900 cm",
+       "answer_full": "4,000 m. 900 cm.",
+       "points": 1,
+       "help": "Convert.",
+       "read_aloud": "Convert.",
+       "model_boxes": false,
+       "answer_line": "4 km = ___ m 9 m = ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Convert_metric_measures",
+        "title": "Convert metric measures",
+        "url": "/lessons/g5-convert-metric-measures/",
+        "slug": "g5-convert-metric-measures",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g5-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert.",
+       "form_prompt": "Convert. 5 kg = (a) ___ g 3 L = (b) ___ mL Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5,000; 3,000",
+       "accept": [
+        "5,000; 3,000",
+        "5000; 3000",
+        "5,000, 3,000"
+       ],
+       "paper_answer": "3,000 mL",
+       "answer_full": "5,000 g. 3,000 mL.",
+       "points": 1,
+       "help": "Convert.",
+       "read_aloud": "Convert.",
+       "model_boxes": false,
+       "answer_line": "5 kg = ___ g 3 L = ___ mL",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Convert_metric_measures",
+        "title": "Convert metric measures",
+        "url": "/lessons/g5-convert-metric-measures/",
+        "slug": "g5-convert-metric-measures",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g5-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
+       "form_prompt": "Find the total of 1.2 kg and 800 g. Circle it.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 2 kg",
+        "b) 1,208 g",
+        "c) 9.2 kg",
+        "d) 2,000 kg"
+       ],
+       "answer": "a) 2 kg",
+       "accept": [
+        "a) 2 kg",
+        "a",
+        "2 kg"
+       ],
+       "paper_answer": "a) 2 kg",
+       "answer_full": "a) 2 kg (1,200 g + 800 g = 2,000 g)",
+       "points": 1,
+       "help": "Find the total of 1.2 kg and 800 g. Circle it. Is it a) 2 kg, b) 1,208 g, c) 9.2 kg or d) 2,000 kg?",
+       "read_aloud": "Find the total of 1.2 kg and 800 g. Circle it. Is it a) 2 kg, b) 1,208 g, c) 9.2 kg or d) 2,000 kg?",
+       "model_boxes": false,
+       "answer_line": "a) 2 kg b) 1,208 g c) 9.2 kg d) 2,000 kg",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Calculate_with_metric_measures",
+        "title": "Calculate with metric measures",
+        "url": "/lessons/g5-calculate-with-metric-measures/",
+        "slug": "g5-calculate-with-metric-measures",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g5-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert yards to feet.",
+       "form_prompt": "Convert yards to feet. 3 yards = ___ feet",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "9",
+       "accept": [
+        "9"
+       ],
+       "paper_answer": "9",
+       "answer_full": "9",
+       "points": 1,
+       "help": "Convert yards to feet.",
+       "read_aloud": "Convert yards to feet.",
+       "model_boxes": false,
+       "answer_line": "3 yards = ___ feet",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g5/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_length",
+        "title": "Convert customary units of length (inches, feet, yards, miles)",
+        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
+        "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "conv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g5-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.1"
+       ],
+       "prompt": "Convert yards to inches.",
+       "form_prompt": "Convert yards to inches. 1 yard = ___ inches",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "36",
+       "accept": [
+        "36"
+       ],
+       "paper_answer": "36",
+       "answer_full": "36",
+       "points": 1,
+       "help": "Convert yards to inches.",
+       "read_aloud": "Convert yards to inches.",
+       "model_boxes": false,
+       "answer_line": "1 yard = ___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g5/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_length",
+        "title": "Convert customary units of length (inches, feet, yards, miles)",
+        "url": "/lessons/g5-convert-customary-units-of-length-inches-feet-yards-miles/",
+        "slug": "g5-convert-customary-units-of-length-inches-feet-yards-miles",
+        "week": "Week 1",
+        "problem": "You Do 3",
+        "helper": "yard_bar"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "unit_week": 2,
+     "block": null,
+     "subtitle": "Measurement pathway · review day",
+     "paper": "quiz-path-measurement-g5/w02.pdf",
+     "key": "quiz-path-measurement-g5/w02-key.pdf",
+     "html": "quiz-path-measurement-g5/w02.html",
+     "key_html": "quiz-path-measurement-g5/w02-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g5-convert-customary-units-of-weight-and-capacity",
+       "id": "G5_Convert_customary_units_of_weight_and_capacity",
+       "title": "Convert customary units of weight and capacity"
+      },
+      {
+       "slug": "g5-area-and-perimeter",
+       "id": "G5_Area_and_perimeter",
+       "title": "Area and perimeter"
+      },
+      {
+       "slug": "g5-volume-counting-cubes",
+       "id": "G5_Volume_counting_cubes",
+       "title": "Volume - counting cubes"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W02 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W02 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-measurement-g5-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "prompt": "Convert 4 pounds to ounces.",
+       "form_prompt": "Convert 4 pounds to ounces. 4 pounds = ___ ounces",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "64",
+       "accept": [
+        "64"
+       ],
+       "paper_answer": "64",
+       "answer_full": "64",
+       "points": 1,
+       "help": "Convert 4 pounds to ounces.",
+       "read_aloud": "Convert 4 pounds to ounces.",
+       "model_boxes": false,
+       "answer_line": "4 pounds = ___ ounces",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g5/w02.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_weight_and_capacity",
+        "title": "Convert customary units of weight and capacity",
+        "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
+        "slug": "g5-convert-customary-units-of-weight-and-capacity",
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": "conv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g5-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.MD.A.1"
+       ],
+       "prompt": "Convert 2 gallons to quarts.",
+       "form_prompt": "Convert 2 gallons to quarts. 2 gallons = ___ quarts",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "answer_full": "8",
+       "points": 1,
+       "help": "Convert 2 gallons to quarts.",
+       "read_aloud": "Convert 2 gallons to quarts.",
+       "model_boxes": false,
+       "answer_line": "2 gallons = ___ quarts",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g5/w02.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G5_Convert_customary_units_of_weight_and_capacity",
+        "title": "Convert customary units of weight and capacity",
+        "url": "/lessons/g5-convert-customary-units-of-weight-and-capacity/",
+        "slug": "g5-convert-customary-units-of-weight-and-capacity",
+        "week": "Week 2",
+        "problem": "You Do 3",
+        "helper": "conv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g5-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.D.8",
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area and the perimeter.",
+       "form_prompt": "Find the area and the perimeter. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "28; 22",
+       "accept": [
+        "28; 22",
+        "28, 22"
+       ],
+       "paper_answer": "Area: 28 square cm",
+       "answer_full": "Area: 28 square cm. Perimeter: 22 cm.",
+       "points": 1,
+       "help": "Find the area and the perimeter.",
+       "read_aloud": "Find the area and the perimeter.",
+       "model_boxes": false,
+       "answer_line": "Area = ___ square cm Perimeter = ___ cm",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g5/w02.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G5_Area_and_perimeter",
+        "title": "Area and perimeter",
+        "url": "/lessons/g5-area-and-perimeter/",
+        "slug": "g5-area-and-perimeter",
+        "week": "Week 2",
+        "problem": "Exit ticket 1",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g5-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.D.8",
+        "4.MD.A.3"
+       ],
+       "prompt": "Find the area and the perimeter.",
+       "form_prompt": "Find the area and the perimeter. Area = (a) ___ square cm Perimeter = (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "24; 22",
+       "accept": [
+        "24; 22",
+        "24, 22"
+       ],
+       "paper_answer": "Area: 24 square cm",
+       "answer_full": "Area: 24 square cm. Perimeter: 22 cm.",
+       "points": 1,
+       "help": "Find the area and the perimeter.",
+       "read_aloud": "Find the area and the perimeter.",
+       "model_boxes": false,
+       "answer_line": "Area = ___ square cm Perimeter = ___ cm",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g5/w02.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G5_Area_and_perimeter",
+        "title": "Area and perimeter",
+        "url": "/lessons/g5-area-and-perimeter/",
+        "slug": "g5-area-and-perimeter",
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": "rect"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g5-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.MD.C.3",
+        "5.MD.C.4"
+       ],
+       "prompt": "Find the volume. Some cubes are hidden.",
+       "form_prompt": "Find the volume. Some cubes are hidden. ___ cubic units",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "8 + 4 + 1 = 13",
+       "accept": [
+        "8 + 4 + 1 = 13"
+       ],
+       "paper_answer": "8 + 4 + 1 = 13 cubic units",
+       "answer_full": "8 + 4 + 1 = 13 cubic units",
+       "points": 1,
+       "help": "Find the volume. Some cubes are hidden. How many cubic units?",
+       "read_aloud": "Find the volume. Some cubes are hidden. How many cubic units?",
+       "model_boxes": false,
+       "answer_line": "___ cubic units",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g5/w02.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G5_Volume_counting_cubes",
+        "title": "Volume - counting cubes",
+        "url": "/lessons/g5-volume-counting-cubes/",
+        "slug": "g5-volume-counting-cubes",
+        "week": "Week 2",
+        "problem": "You Do 5",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g5-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.MD.C.3",
+        "5.MD.C.4"
+       ],
+       "prompt": "Circle True or False for each one.",
+       "form_prompt": "Circle True or False for each one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True. False (hidden cubes fill space too). True.",
+       "points": 1,
+       "help": "Circle True or False for each one.",
+       "read_aloud": "Circle True or False for each one.",
+       "model_boxes": false,
+       "answer_line": "3 long, 2 wide, 2 tall is 12 cubes. True False Hidden cubes do not count. True False 4 layers of 5 cubes is 20 cm³. True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Volume_counting_cubes",
+        "title": "Volume - counting cubes",
+        "url": "/lessons/g5-volume-counting-cubes/",
+        "slug": "g5-volume-counting-cubes",
+        "week": "Week 2",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "unit_week": 3,
+     "block": null,
+     "subtitle": "Measurement pathway · review day",
+     "paper": "quiz-path-measurement-g5/w03.pdf",
+     "key": "quiz-path-measurement-g5/w03-key.pdf",
+     "html": "quiz-path-measurement-g5/w03.html",
+     "key_html": "quiz-path-measurement-g5/w03-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g5-volume-of-a-cuboid",
+       "id": "G5_Volume_of_a_cuboid",
+       "title": "Volume of a cuboid"
+      },
+      {
+       "slug": "g5-volume-of-composite-solids",
+       "id": "G5_Volume_of_composite_solids",
+       "title": "Volume of composite solids"
+      },
+      {
+       "slug": "g5-fraction-line-plots",
+       "id": "G5_Fraction_line_plots",
+       "title": "Fraction line plots"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 7,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W03 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W03 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W03 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W03 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-measurement-g5 W03 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-path-measurement-g5-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.MD.C.5",
+        "5.MD.C.5.A"
+       ],
+       "prompt": "The volume is 72 cm³. The length is 6 cm. The width is 3 cm. Find the height.",
+       "form_prompt": "The volume is 72 cm³. The length is 6 cm. The width is 3 cm. Find the height. 6 × 3 × ___ = 72",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "6 × 3 = 18",
+       "answer_full": "6 × 3 = 18. 18 × 4 = 72, so the height is 4 cm.",
+       "points": 1,
+       "help": "The volume is 72 cm³. The length is 6 cm. The width is 3 cm. Find the height. What number is missing in 6 times 3 times box equals 72?",
+       "read_aloud": "The volume is 72 cm³. The length is 6 cm. The width is 3 cm. Find the height. What number is missing in 6 times 3 times box equals 72?",
+       "model_boxes": false,
+       "answer_line": "6 × 3 × ___ = 72",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Volume_of_a_cuboid",
+        "title": "Volume of a cuboid",
+        "url": "/lessons/g5-volume-of-a-cuboid/",
+        "slug": "g5-volume-of-a-cuboid",
+        "week": "Week 3",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g5-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.MD.C.5",
+        "5.MD.C.5.A"
+       ],
+       "prompt": "Find the volume.",
+       "form_prompt": "Find the volume. (a) ___ × (b) ___ × (c) ___ = (d) ___ cm³ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 2; 5; 30",
+       "accept": [
+        "3; 2; 5; 30",
+        "3, 2, 5, 30"
+       ],
+       "paper_answer": "3 × 2 × 5 = 30 cm³",
+       "answer_full": "3 × 2 × 5 = 30 cm³",
+       "points": 1,
+       "help": "Find the volume.",
+       "read_aloud": "Find the volume.",
+       "model_boxes": false,
+       "answer_line": "___ × ___ × ___ = ___ cm³",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g5/w03.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G5_Volume_of_a_cuboid",
+        "title": "Volume of a cuboid",
+        "url": "/lessons/g5-volume-of-a-cuboid/",
+        "slug": "g5-volume-of-a-cuboid",
+        "week": "Week 3",
+        "problem": "You Do 1",
+        "helper": "box"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g5-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.MD.C.5",
+        "5.MD.C.5.C"
+       ],
+       "prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form_prompt": "Split the solid into 2 prisms. Find the volume.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³",
+       "accept": [
+        "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³",
+        "A: 5 × 4 × 2 = 40 m³, B: 5 × 2 × 3 = 30 m³, Total: 70 m³",
+        "a: 5 × 4 × 2 = 40 m³; b: 5 × 2 × 3 = 30 m³; total: 70 m³"
+       ],
+       "paper_answer": "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³",
+       "answer_full": "A: 5 × 4 × 2 = 40 m³; B: 5 × 2 × 3 = 30 m³; Total: 70 m³",
+       "points": 1,
+       "help": "Split the solid into 2 prisms. Find the volume.",
+       "read_aloud": "Split the solid into 2 prisms. Find the volume.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g5/w03.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G5_Volume_of_composite_solids",
+        "title": "Volume of composite solids",
+        "url": "/lessons/g5-volume-of-composite-solids/",
+        "slug": "g5-volume-of-composite-solids",
+        "week": "Week 3",
+        "problem": "You Do 5",
+        "helper": "with_sum"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g5-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.MD.C.5",
+        "5.MD.C.5.C"
+       ],
+       "prompt": "Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume.",
+       "form_prompt": "Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume. A = (a) ___ cm³ B = (b) ___ cm³ Total = (c) ___ cm³ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "24; 20; 44",
+       "accept": [
+        "24; 20; 44",
+        "24, 20, 44"
+       ],
+       "paper_answer": "A: 4 × 3 × 2 = 24 cm³; B: 5 × 2 × 2 = 20 cm³; Total: 44 cm³",
+       "answer_full": "A: 4 × 3 × 2 = 24 cm³; B: 5 × 2 × 2 = 20 cm³; Total: 44 cm³",
+       "points": 1,
+       "help": "Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume.",
+       "read_aloud": "Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume.",
+       "model_boxes": false,
+       "answer_line": "A = ___ cm³ B = ___ cm³ Total = ___ cm³",
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G5_Volume_of_composite_solids",
+        "title": "Volume of composite solids",
+        "url": "/lessons/g5-volume-of-composite-solids/",
+        "slug": "g5-volume-of-composite-solids",
+        "week": "Week 3",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g5-w03-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "prompt": "Count all the X's. Write the number of days.",
+       "form_prompt": "Count all the X's. Write the number of days. ___ days",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7 days",
+       "answer_full": "7 days",
+       "points": 1,
+       "help": "Count all the X's. Write the number of days. How many days?",
+       "read_aloud": "Count all the X's. Write the number of days. How many days?",
+       "model_boxes": false,
+       "answer_line": "___ days",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g5/w03.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G5_Fraction_line_plots",
+        "title": "Fraction line plots",
+        "url": "/lessons/g5-fraction-line-plots/",
+        "slug": "g5-fraction-line-plots",
+        "week": "Week 3",
+        "problem": "You Do 2",
+        "helper": "fplot"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-measurement-g5-w03-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.B.4"
+       ],
+       "prompt": "Find the difference between the longest shell and the shortest shell.",
+       "form_prompt": "Find the difference between the longest shell and the shortest shell. ___ inch",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "1¾ − ¾ = 1",
+       "accept": [
+        "1¾ − ¾ = 1"
+       ],
+       "paper_answer": "1¾ − ¾ = 1 inch",
+       "answer_full": "1¾ − ¾ = 1 inch",
+       "points": 1,
+       "help": "Find the difference between the longest shell and the shortest shell. How many inch?",
+       "read_aloud": "Find the difference between the longest shell and the shortest shell. How many inch?",
+       "model_boxes": false,
+       "answer_line": "___ inch",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-measurement-g5/w03.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G5_Fraction_line_plots",
+        "title": "Fraction line plots",
+        "url": "/lessons/g5-fraction-line-plots/",
+        "slug": "g5-fraction-line-plots",
+        "week": "Week 3",
+        "problem": "You Do 4",
+        "helper": "fplot"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "measurement",
+ "strand_name": "Measurement",
+ "lessons_per_week": 3,
+ "skipped_optional": [
+  "g5-metric-measures",
+  "g5-miles-and-kilometres",
+  "g5-shapes-same-area",
+  "g5-area-of-a-triangle-counting-squares"
+ ],
+ "left_out": []
+}

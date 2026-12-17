@@ -1,14 +1,14 @@
 {
  "slug": "g3-represent-numbers-to-10000",
  "scripts": {
-  "ce6e302b04": "I add *tens*, then ones. / 50 + 30 = 80. / 8 + 7 = 15. | 80 + 15 = 95. / 58 + 37 = [95].",
-  "4aec0a90b5": "*Half* means 2 equal parts. | 8 + 8 = 16. / Half of 16 is [8].",
+  "90a5e18d96": "Ones first: 8 + 7 = [15]. / 50 + 30 = [80]. | 58 + 37 = [95].",
+  "4aec0a90b5": "*Half* means 2 equal parts. | [8] + [8] = 16. / Half of 16 is [8].",
   "40380211d4": "*Multiply* is equal groups. / 6 groups of 3. | 6 × 3 = [18].",
   "7f0466f9bb": "*Count on* from 75 dh. / 75 to 100 is 25 dh. / 100 to 200 is QR 1. | The change is QR [1] / and [25] dh.",
   "a89accdc37": "*10 hundreds* make 1,000. | [10] hundreds make 1,000.",
   "7b865ce86b": "The *place* gives the value. / Hundreds, tens, ones. | 4 hundreds, 1 ten, 3 ones. / The number is [413].",
   "59be78b16a": "The tens place is empty. / *0 is a place holder*. | The tens digit / of 807 is [0].",
-  "19d4970490": "A digit's *place* / gives its value. / An empty place gets a 0. | 3 thousands, 2 hundreds, / 3 tens, 5 ones. / The number is [3,235].",
+  "19d4970490": "A digit's *place* / gives its value. | 3 thousands, 2 hundreds, / 3 tens, 5 ones / is [3,235].",
   "a1b49325bb": "*One digit* in each place. / Left to right. | 3 thousands, 2 hundreds, / 3 tens, 5 ones. / The number is [3,235].",
   "061212fd43": "The hundreds place is empty. / *0 is a place holder*. | 2 thousands, 0 hundreds, / 6 tens, 4 ones. / The number is [2,064].",
   "a8ce727a6c": "The ones place is empty. / *0 is a place holder*. | 1 thousand, 3 hundreds, / 4 tens, 0 ones. / The number is [1,340].",
@@ -26,6 +26,6 @@
   "d1cb12a1ee": "The *place* gives the value. / 3,250 has 5 tens. | Mo made [3,205]. / Mo is [not correct]. / The 5 goes in the [tens].",
   "ac6d4efb33": "An empty place / gets a *0*. | The numbers are / [6,037] and [9,050].",
   "12919eec9e": "*0 cannot go first* / in a 4-digit number. | For example, / [2,053] and [5,320].",
-  "c41d04b136": "*Count on* from 75 dh. / 75 to 100 is 25 dh. / 100 to 200 is QR 1. | The change is QR [1] / and [25] dh."
+  "c41d04b136": "I *count on*: / [25] dh to 100, / then QR [1] to 200. | The change is QR [1] / and [25] dh."
  }
 }

@@ -8,10 +8,10 @@
   "fbcab88d4b": "A *half* is 1 of / 2 equal parts. | The parts are the same size. / Is it a half? [Yes].",
   "94c88ac3fd": "*Equal* means the same size. / 1 part is big, 1 is small. | Are they equal? [No].",
   "ffd24eb6e5": "A *half* is 1 of / 2 equal parts. | B has equal parts. / I circle [B].",
-  "862a9b362a": "A *half* is 1 of / 2 equal parts. / I *fold* to check. | The parts sit / on top of each other. / They are [equal].",
-  "fb7cf08e64": "I *fold* it. / The parts match. / 2 *equal parts*. | Each part / is [a half].",
+  "862a9b362a": "I *fold* to check: / the parts match. | *Half* means / [1 of 2 equal parts].",
+  "fb7cf08e64": "I *fold* it. / The parts match. | The line goes / [straight down the middle].",
   "36707d2312": "Every line / through the *middle* / makes 2 equal parts. | Up, [across] / or on a [slant].",
-  "888a97c5bd": "A line through / the *middle* / makes 2 equal parts. | Each part / is [a half].",
+  "888a97c5bd": "A *middle* line / makes 2 equal parts. | I draw a line / [across the middle].",
   "ac2300a9d3": "The line makes / 2 *equal parts*. / A half is 1 part. | I color [1 part].",
   "ca4ca69626": "I *fold* it. / The parts match. / 2 equal parts. | The line goes / [through the middle].",
   "d5c7b0aa9f": "2 halves make / the *whole*. / The other half matches. | I draw [the same half] / on the other side.",
@@ -23,7 +23,7 @@
   "b7123c4531": "2 halves make / the *whole*. / The other half matches. | I draw [the same half] / on the other side.",
   "70519e4849": "A line through / the *middle* / makes 2 equal parts. | I draw a line / [through the middle].",
   "020d90609a": "Every line / through the *middle* / makes 2 equal parts. | Up and down, [across], / [corner to corner].",
-  "a650913b24": "Halves must be *equal*. / Max's parts are not / the same size. | Max is [false]. / The parts are [not equal].",
+  "a650913b24": "Halves must be *equal*. | Max is [not right]. / The parts are [not equal].",
   "3f949a39b0": "Halves must be *equal*. | Is it a half? [No]. / The parts are [not equal]."
  }
 }

@@ -182,37 +182,37 @@
       "level": "WARN",
       "where": "K.CC.1 Standard",
       "rule": "sampled",
-      "msg": "\"Count objects\" (K_Count_objects, W01) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Count objects\" (K_Count_objects, W01) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Standard",
       "rule": "sampled",
-      "msg": "\"Recognize numbers as words\" (K_Recognise_numbers_as_words, W02) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Recognize numbers as words\" (K_Recognise_numbers_as_words, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Standard",
       "rule": "sampled",
-      "msg": "\"1 less\" (K_1_less, W03) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"1 less\" (K_1_less, W03) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Standard",
       "rule": "sampled",
-      "msg": "\"Compare groups by matching\" (K_Compare_groups_by_matching, W03) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Compare groups by matching\" (K_Compare_groups_by_matching, W03) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Standard",
       "rule": "sampled",
-      "msg": "\"Compare numbers\" (K_Compare_numbers, W04) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Compare numbers\" (K_Compare_numbers, W04) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Standard",
       "rule": "sampled",
-      "msg": "\"The number line\" (K_The_number_line, W05) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"The number line\" (K_The_number_line, W05) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -221,7 +221,7 @@
      "name": "Pre-assessment",
      "paper": "k-place-value-within-10/standard-pre.pdf",
      "key": "k-place-value-within-10/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 5,
      "minutes": 8,
      "items": [
       {
@@ -250,7 +250,7 @@
        "answer_line": "The last number I said was ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-pre-1.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-pre-1.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -291,7 +291,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-pre-2.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-pre-2.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -331,7 +331,7 @@
        "answer_line": "The number after 2 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-pre-3.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-pre-3.png",
        "source_lesson": {
         "id": "K_Count_on_from_any_number",
         "title": "Count on from any number",
@@ -372,7 +372,7 @@
        "answer_line": "1 more than 5 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-pre-4.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-pre-4.png",
        "source_lesson": {
         "id": "K_1_more",
         "title": "1 more",
@@ -396,12 +396,13 @@
        "review": false,
        "ccss_label": "K.CC.A.1",
        "prompt": "Count back from 5. Write the numbers.",
-       "form_prompt": "Count back from 5. Write the numbers.",
-       "form": "as on paper",
+       "form_prompt": "Count back from 5. Write the numbers. Type the 5 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4, 3, 2, 1, 0",
+       "answer": "4; 3; 2; 1; 0",
        "accept": [
+        "4; 3; 2; 1; 0",
         "4, 3, 2, 1, 0"
        ],
        "paper_answer": "4, 3, 2, 1, 0",
@@ -413,7 +414,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-pre-5.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-pre-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
         "title": "Count backwards within 10",
@@ -451,7 +452,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-pre-6.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-pre-6.png",
        "source_lesson": {
         "id": "K_Fewer_more_same",
         "title": "Fewer, more, same",
@@ -492,7 +493,7 @@
        "answer_line": "1 is less than greater than equal to 3.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-pre-7.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-pre-7.png",
        "source_lesson": {
         "id": "K_Less_than_greater_than_equal_to",
         "title": "Less than, greater than, equal to",
@@ -534,7 +535,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-pre-8.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-pre-8.png",
        "source_lesson": {
         "id": "K_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -549,7 +550,9 @@
         "9": "8"
        }
       }
-     ]
+     ],
+     "part1_items": 4,
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 12"
     },
     "post": {
      "name": "Post-assessment",
@@ -584,7 +587,7 @@
        "answer_line": "The last number I said was ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-post-1.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-post-1.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -625,7 +628,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-post-2.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-post-2.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -665,7 +668,7 @@
        "answer_line": "The number after 3 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-post-3.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-post-3.png",
        "source_lesson": {
         "id": "K_Count_on_from_any_number",
         "title": "Count on from any number",
@@ -706,7 +709,7 @@
        "answer_line": "1 more than 4 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-post-4.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-post-4.png",
        "source_lesson": {
         "id": "K_1_more",
         "title": "1 more",
@@ -730,12 +733,13 @@
        "review": false,
        "ccss_label": "K.CC.A.1",
        "prompt": "Write the missing numbers.",
-       "form_prompt": "Write the missing numbers.",
-       "form": "as on paper",
+       "form_prompt": "Write the missing numbers. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3, 1",
+       "answer": "3; 1",
        "accept": [
+        "3; 1",
         "3, 1"
        ],
        "paper_answer": "3, 1",
@@ -747,7 +751,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-post-5.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-post-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
         "title": "Count backwards within 10",
@@ -785,7 +789,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-post-6.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-post-6.png",
        "source_lesson": {
         "id": "K_Fewer_more_same",
         "title": "Fewer, more, same",
@@ -826,7 +830,7 @@
        "answer_line": "1 is less than greater than equal to 2.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-post-7.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-post-7.png",
        "source_lesson": {
         "id": "K_Less_than_greater_than_equal_to",
         "title": "Less than, greater than, equal to",
@@ -868,7 +872,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-standard-post-8.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-standard-post-8.png",
        "source_lesson": {
         "id": "K_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -980,7 +984,7 @@
     {
      "id": "K_Fewer_more_same",
      "title": "Fewer, more, same",
-     "week": "W03",
+     "week": "W04",
      "codes": [
       "K.CC.C.6"
      ],
@@ -999,7 +1003,7 @@
     {
      "id": "K_Compare_numbers",
      "title": "Compare numbers",
-     "week": "W04",
+     "week": "W05",
      "codes": [
       "K.CC.C.7"
      ],
@@ -1045,37 +1049,37 @@
       "level": "WARN",
       "where": "K.CC.1 Priority",
       "rule": "sampled",
-      "msg": "\"Count objects\" (K_Count_objects, W01) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Count objects\" (K_Count_objects, W01) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Priority",
       "rule": "sampled",
-      "msg": "\"Recognize numbers as words\" (K_Recognise_numbers_as_words, W02) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Recognize numbers as words\" (K_Recognise_numbers_as_words, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Priority",
       "rule": "sampled",
-      "msg": "\"1 less\" (K_1_less, W03) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"1 less\" (K_1_less, W03) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Priority",
       "rule": "sampled",
-      "msg": "\"Compare groups by matching\" (K_Compare_groups_by_matching, W03) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Compare groups by matching\" (K_Compare_groups_by_matching, W03) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Priority",
       "rule": "sampled",
-      "msg": "\"Compare numbers\" (K_Compare_numbers, W04) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Compare numbers\" (K_Compare_numbers, W05) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Priority",
       "rule": "sampled",
-      "msg": "\"The number line\" (K_The_number_line, W05) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"The number line\" (K_The_number_line, W05) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1084,7 +1088,7 @@
      "name": "Pre-assessment",
      "paper": "k-place-value-within-10/priority-pre.pdf",
      "key": "k-place-value-within-10/priority-pre-key.pdf",
-     "pages": 3,
+     "pages": 5,
      "minutes": 8,
      "items": [
       {
@@ -1113,7 +1117,7 @@
        "answer_line": "The last number I said was ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-pre-1.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-pre-1.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -1154,7 +1158,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-pre-2.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-pre-2.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -1194,7 +1198,7 @@
        "answer_line": "The number after 2 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-pre-3.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-pre-3.png",
        "source_lesson": {
         "id": "K_Count_on_from_any_number",
         "title": "Count on from any number",
@@ -1235,7 +1239,7 @@
        "answer_line": "1 more than 5 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-pre-4.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-pre-4.png",
        "source_lesson": {
         "id": "K_1_more",
         "title": "1 more",
@@ -1259,12 +1263,13 @@
        "review": false,
        "ccss_label": "K.CC.A.1",
        "prompt": "Count back from 5. Write the numbers.",
-       "form_prompt": "Count back from 5. Write the numbers.",
-       "form": "as on paper",
+       "form_prompt": "Count back from 5. Write the numbers. Type the 5 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4, 3, 2, 1, 0",
+       "answer": "4; 3; 2; 1; 0",
        "accept": [
+        "4; 3; 2; 1; 0",
         "4, 3, 2, 1, 0"
        ],
        "paper_answer": "4, 3, 2, 1, 0",
@@ -1276,7 +1281,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-pre-5.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-pre-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
         "title": "Count backwards within 10",
@@ -1314,12 +1319,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-pre-6.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-pre-6.png",
        "source_lesson": {
         "id": "K_Fewer_more_same",
         "title": "Fewer, more, same",
         "url": "/lessons/k-fewer-more-same/",
-        "week": "W03",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": "kboxes"
        },
@@ -1355,7 +1360,7 @@
        "answer_line": "1 is less than greater than equal to 3.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-pre-7.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-pre-7.png",
        "source_lesson": {
         "id": "K_Less_than_greater_than_equal_to",
         "title": "Less than, greater than, equal to",
@@ -1397,7 +1402,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-pre-8.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-pre-8.png",
        "source_lesson": {
         "id": "K_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -1412,7 +1417,9 @@
         "9": "8"
        }
       }
-     ]
+     ],
+     "part1_items": 4,
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 12"
     },
     "post": {
      "name": "Post-assessment",
@@ -1447,7 +1454,7 @@
        "answer_line": "The last number I said was ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-post-1.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-post-1.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -1488,7 +1495,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-post-2.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-post-2.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -1528,7 +1535,7 @@
        "answer_line": "The number after 3 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-post-3.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-post-3.png",
        "source_lesson": {
         "id": "K_Count_on_from_any_number",
         "title": "Count on from any number",
@@ -1569,7 +1576,7 @@
        "answer_line": "1 more than 4 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-post-4.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-post-4.png",
        "source_lesson": {
         "id": "K_1_more",
         "title": "1 more",
@@ -1593,12 +1600,13 @@
        "review": false,
        "ccss_label": "K.CC.A.1",
        "prompt": "Write the missing numbers.",
-       "form_prompt": "Write the missing numbers.",
-       "form": "as on paper",
+       "form_prompt": "Write the missing numbers. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3, 1",
+       "answer": "3; 1",
        "accept": [
+        "3; 1",
         "3, 1"
        ],
        "paper_answer": "3, 1",
@@ -1610,7 +1618,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-post-5.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-post-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
         "title": "Count backwards within 10",
@@ -1648,12 +1656,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-post-6.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-post-6.png",
        "source_lesson": {
         "id": "K_Fewer_more_same",
         "title": "Fewer, more, same",
         "url": "/lessons/k-fewer-more-same/",
-        "week": "W03",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": "kboxes"
        },
@@ -1689,7 +1697,7 @@
        "answer_line": "1 is less than greater than equal to 2.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-post-7.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-post-7.png",
        "source_lesson": {
         "id": "K_Less_than_greater_than_equal_to",
         "title": "Less than, greater than, equal to",
@@ -1731,7 +1739,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-priority-post-8.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-priority-post-8.png",
        "source_lesson": {
         "id": "K_Order_objects_and_numbers",
         "title": "Order objects and numbers",
@@ -1763,7 +1771,7 @@
       "K.CC.B.4",
       "K.CC.B.5"
      ],
-     "tested": false
+     "tested": true
     },
     {
      "id": "K_Count_objects_from_a_larger_group",
@@ -1785,9 +1793,19 @@
      "tested": true
     },
     {
+     "id": "K_Recognise_numbers_as_words",
+     "title": "Recognize numbers as words",
+     "week": "W02",
+     "codes": [
+      "K.CC.A.3",
+      "2.NBT.A.3"
+     ],
+     "tested": false
+    },
+    {
      "id": "K_Count_on_from_any_number",
      "title": "Count on from any number",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "K.CC.A.2"
      ],
@@ -1796,16 +1814,16 @@
     {
      "id": "K_1_more",
      "title": "1 more",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "K.CC.B.4"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "K_Count_backwards_within_10",
      "title": "Count backwards within 10",
-     "week": "W03",
+     "week": "W04",
      "codes": [
       "K.CC.A.1"
      ],
@@ -1814,26 +1832,16 @@
     {
      "id": "K_1_less",
      "title": "1 less",
-     "week": "W03",
-     "codes": [
-      "K.CC.B.4"
-     ],
-     "tested": false
-    },
-    {
-     "id": "K_Compare_groups_by_matching",
-     "title": "Compare groups by matching",
      "week": "W04",
      "codes": [
-      "K.CC.C.6 (readiness)",
-      "K.CC.C.6"
+      "K.CC.B.4"
      ],
      "tested": true
     },
     {
      "id": "K_Less_than_greater_than_equal_to",
      "title": "Less than, greater than, equal to",
-     "week": "W04",
+     "week": "W05",
      "codes": [
       "K.CC.C.6",
       "K.CC.C.7"
@@ -1847,21 +1855,12 @@
      "codes": [
       "K.CC.C.7"
      ],
-     "tested": false
-    },
-    {
-     "id": "K_The_number_line",
-     "title": "The number line",
-     "week": "W05",
-     "codes": [
-      "K.CC.A.2"
-     ],
      "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 5,
+    "warn": 4,
     "findings": [
      {
       "level": "WARN",
@@ -1879,19 +1878,13 @@
       "level": "WARN",
       "where": "K.CC.1 Essential",
       "rule": "sampled",
-      "msg": "\"Count objects\" (K_Count_objects, W01) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Recognize numbers as words\" (K_Recognise_numbers_as_words, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "K.CC.1 Essential",
       "rule": "sampled",
-      "msg": "\"1 less\" (K_1_less, W03) has no item: the 8-minute assessment samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "K.CC.1 Essential",
-      "rule": "sampled",
-      "msg": "\"Compare numbers\" (K_Compare_numbers, W05) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"1 more\" (K_1_more, W03) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -1900,12 +1893,54 @@
      "name": "Pre-assessment",
      "paper": "k-place-value-within-10/essential-pre.pdf",
      "key": "k-place-value-within-10/essential-pre-key.pdf",
-     "pages": 3,
+     "pages": 5,
      "minutes": 8,
      "items": [
       {
        "id": "K_CC_1-essential-pre-1",
        "n": 1,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
+       "prompt": "Count the crayons.",
+       "form_prompt": "Count the crayons. The last number I said was (a) ___ . There are (b) ___ in total. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 6",
+       "accept": [
+        "6; 6",
+        "6, 6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6; 6",
+       "points": 1,
+       "help": "Say: \"Count the crayons.\" Point to the picture. Read the answer line: \"The last number I said was blank . There are blank in total.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the crayons.\" Point to the picture. Read the answer line: \"The last number I said was blank . There are blank in total.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "The last number I said was ___ . There are ___ in total.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-pre-1.png",
+       "source_lesson": {
+        "id": "K_Count_objects",
+        "title": "Count objects",
+        "url": "/lessons/k-count-objects/",
+        "week": "W01",
+        "problem": "Exit ticket 1",
+        "helper": "crayons"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "6"
+       }
+      },
+      {
+       "id": "K_CC_1-essential-pre-2",
+       "n": 2,
        "ccss": [
         "K.CC.B.5"
        ],
@@ -1929,7 +1964,7 @@
        "answer_line": "The last number I said was ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-pre-1.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-pre-2.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -1944,8 +1979,8 @@
        }
       },
       {
-       "id": "K_CC_1-essential-pre-2",
-       "n": 2,
+       "id": "K_CC_1-essential-pre-3",
+       "n": 3,
        "ccss": [
         "K.CC.A.3",
         "K.CC.B.4"
@@ -1970,7 +2005,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-pre-2.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-pre-3.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -1985,8 +2020,8 @@
        }
       },
       {
-       "id": "K_CC_1-essential-pre-3",
-       "n": 3,
+       "id": "K_CC_1-essential-pre-4",
+       "n": 4,
        "ccss": [
         "K.CC.A.2"
        ],
@@ -2010,12 +2045,12 @@
        "answer_line": "The number after 2 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-pre-3.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-pre-4.png",
        "source_lesson": {
         "id": "K_Count_on_from_any_number",
         "title": "Count on from any number",
         "url": "/lessons/k-count-on-from-any-number/",
-        "week": "W02",
+        "week": "W03",
         "problem": "You Do 4",
         "helper": "TEN"
        },
@@ -2023,47 +2058,6 @@
        "numbers_changed": {
         "4": "2",
         "5": "3"
-       }
-      },
-      {
-       "id": "K_CC_1-essential-pre-4",
-       "n": 4,
-       "ccss": [
-        "K.CC.B.4"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.B.4",
-       "prompt": "Draw 1 more counter. Write the number.",
-       "form_prompt": "Draw 1 more counter. Write the number. 1 more than 5 is ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6",
-       "answer_full": "6",
-       "points": 1,
-       "help": "Say: \"Draw 1 more counter. Write the number.\" Point to the picture. Read the answer line: \"1 more than 5 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw 1 more counter. Write the number.\" Point to the picture. Read the answer line: \"1 more than 5 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "1 more than 5 is ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-pre-4.png",
-       "source_lesson": {
-        "id": "K_1_more",
-        "title": "1 more",
-        "url": "/lessons/k-1-more/",
-        "week": "W02",
-        "problem": "Exit ticket 1",
-        "helper": "TEN"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "5",
-        "7": "6"
        }
       },
       {
@@ -2075,12 +2069,13 @@
        "review": false,
        "ccss_label": "K.CC.A.1",
        "prompt": "Count back from 5. Write the numbers.",
-       "form_prompt": "Count back from 5. Write the numbers.",
-       "form": "as on paper",
+       "form_prompt": "Count back from 5. Write the numbers. Type the 5 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4, 3, 2, 1, 0",
+       "answer": "4; 3; 2; 1; 0",
        "accept": [
+        "4; 3; 2; 1; 0",
         "4, 3, 2, 1, 0"
        ],
        "paper_answer": "4, 3, 2, 1, 0",
@@ -2092,12 +2087,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-pre-5.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-pre-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
         "title": "Count backwards within 10",
         "url": "/lessons/k-count-backwards-within-10/",
-        "week": "W03",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": "TRK"
        },
@@ -2108,40 +2103,41 @@
        "id": "K_CC_1-essential-pre-6",
        "n": 6,
        "ccss": [
-        "K.CC.C.6"
+        "K.CC.B.4"
        ],
        "review": false,
-       "ccss_label": "K.CC.C.6",
-       "prompt": "Draw 1 worm for each bird.",
-       "form_prompt": "Draw 1 worm for each bird. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Take 1 cube away.",
+       "form_prompt": "Take 1 cube away. 1 less than 3 is ___ .",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2"
        ],
-       "paper_answer": "3 worms, 1 under each bird",
-       "answer_full": "3 worms, 1 under each bird",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Say: \"Draw 1 worm for each bird.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw 1 worm for each bird.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Take 1 cube away.\" Point to the picture. Read the answer line: \"1 less than 3 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Take 1 cube away.\" Point to the picture. Read the answer line: \"1 less than 3 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "1 less than 3 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-pre-6.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-pre-6.png",
        "source_lesson": {
-        "id": "K_Compare_groups_by_matching",
-        "title": "Compare groups by matching",
-        "url": "/lessons/k-compare-groups-by-matching/",
+        "id": "K_1_less",
+        "title": "1 less",
+        "url": "/lessons/k-1-less/",
         "week": "W04",
-        "problem": "You Do 4",
-        "helper": "match"
+        "problem": "You Do 1",
+        "helper": "tower_off"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "3"
+        "5": "3",
+        "4": "2"
        }
       },
       {
@@ -2171,12 +2167,12 @@
        "answer_line": "1 is less than greater than equal to 3.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-pre-7.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-pre-7.png",
        "source_lesson": {
         "id": "K_Less_than_greater_than_equal_to",
         "title": "Less than, greater than, equal to",
         "url": "/lessons/k-less-than-greater-than-equal-to/",
-        "week": "W04",
+        "week": "W05",
         "problem": "You Do 4",
         "helper": "towers_sym"
        },
@@ -2189,44 +2185,46 @@
        "id": "K_CC_1-essential-pre-8",
        "n": 8,
        "ccss": [
-        "K.CC.A.2"
+        "K.CC.C.7"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.2",
-       "prompt": "How many jumps from 1 to 3?",
-       "form_prompt": "How many jumps from 1 to 3? ___ jumps",
-       "form": "as on paper",
+       "ccss_label": "K.CC.C.7",
+       "prompt": "Circle the words that fit.",
+       "form_prompt": "Circle the words that fit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "2",
+       "answer": "1",
        "accept": [
-        "2"
+        "1"
        ],
-       "paper_answer": "2",
-       "answer_full": "2",
+       "paper_answer": "3 is less than 4",
+       "answer_full": "3 is less than 4.",
        "points": 1,
-       "help": "Say: \"How many jumps from 1 to 3?\" Point to the picture. Read the answer line: \"blank jumps\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many jumps from 1 to 3?\" Point to the picture. Read the answer line: \"blank jumps\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the words that fit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the words that fit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ jumps",
+       "answer_line": "3 is greater than less than 4.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-pre-8.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-pre-8.png",
        "source_lesson": {
-        "id": "K_The_number_line",
-        "title": "The number line",
-        "url": "/lessons/k-the-number-line/",
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
         "week": "W05",
-        "problem": "You Do 7",
-        "helper": "KL"
+        "problem": "You Do 4",
+        "helper": "towers"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5": "3",
-        "4": "2"
+        "4": "3",
+        "5": "4"
        }
       }
-     ]
+     ],
+     "part1_items": 4,
+     "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 12"
     },
     "post": {
      "name": "Post-assessment",
@@ -2238,6 +2236,48 @@
       {
        "id": "K_CC_1-essential-post-1",
        "n": 1,
+       "ccss": [
+        "K.CC.B.4",
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.B.4 · K.CC.B.5",
+       "prompt": "Count the crayons.",
+       "form_prompt": "Count the crayons. The last number I said was (a) ___ . There are (b) ___ in total. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 5",
+       "accept": [
+        "5; 5",
+        "5, 5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5; 5",
+       "points": 1,
+       "help": "Say: \"Count the crayons.\" Point to the picture. Read the answer line: \"The last number I said was blank . There are blank in total.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the crayons.\" Point to the picture. Read the answer line: \"The last number I said was blank . There are blank in total.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "The last number I said was ___ . There are ___ in total.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-post-1.png",
+       "source_lesson": {
+        "id": "K_Count_objects",
+        "title": "Count objects",
+        "url": "/lessons/k-count-objects/",
+        "week": "W01",
+        "problem": "Exit ticket 1",
+        "helper": "crayons"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "5"
+       }
+      },
+      {
+       "id": "K_CC_1-essential-post-2",
+       "n": 2,
        "ccss": [
         "K.CC.B.5"
        ],
@@ -2261,7 +2301,7 @@
        "answer_line": "The last number I said was ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-post-1.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-post-2.png",
        "source_lesson": {
         "id": "K_Count_objects_from_a_larger_group",
         "title": "Count objects from a larger group",
@@ -2276,8 +2316,8 @@
        }
       },
       {
-       "id": "K_CC_1-essential-post-2",
-       "n": 2,
+       "id": "K_CC_1-essential-post-3",
+       "n": 3,
        "ccss": [
         "K.CC.A.3",
         "K.CC.B.4"
@@ -2302,7 +2342,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-post-2.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-post-3.png",
        "source_lesson": {
         "id": "K_Represent_objects",
         "title": "Represent objects",
@@ -2317,8 +2357,8 @@
        }
       },
       {
-       "id": "K_CC_1-essential-post-3",
-       "n": 3,
+       "id": "K_CC_1-essential-post-4",
+       "n": 4,
        "ccss": [
         "K.CC.A.2"
        ],
@@ -2342,12 +2382,12 @@
        "answer_line": "The number after 3 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-post-3.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-post-4.png",
        "source_lesson": {
         "id": "K_Count_on_from_any_number",
         "title": "Count on from any number",
         "url": "/lessons/k-count-on-from-any-number/",
-        "week": "W02",
+        "week": "W03",
         "problem": "You Do 4",
         "helper": "TEN"
        },
@@ -2355,47 +2395,6 @@
        "numbers_changed": {
         "4": "3",
         "5": "4"
-       }
-      },
-      {
-       "id": "K_CC_1-essential-post-4",
-       "n": 4,
-       "ccss": [
-        "K.CC.B.4"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.B.4",
-       "prompt": "Draw 1 more counter. Write the number.",
-       "form_prompt": "Draw 1 more counter. Write the number. 1 more than 4 is ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5",
-       "accept": [
-        "5"
-       ],
-       "paper_answer": "5",
-       "answer_full": "5",
-       "points": 1,
-       "help": "Say: \"Draw 1 more counter. Write the number.\" Point to the picture. Read the answer line: \"1 more than 4 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw 1 more counter. Write the number.\" Point to the picture. Read the answer line: \"1 more than 4 is blank .\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "1 more than 4 is ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-post-4.png",
-       "source_lesson": {
-        "id": "K_1_more",
-        "title": "1 more",
-        "url": "/lessons/k-1-more/",
-        "week": "W02",
-        "problem": "Exit ticket 1",
-        "helper": "TEN"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "4",
-        "7": "5"
        }
       },
       {
@@ -2407,12 +2406,13 @@
        "review": false,
        "ccss_label": "K.CC.A.1",
        "prompt": "Write the missing numbers.",
-       "form_prompt": "Write the missing numbers.",
-       "form": "as on paper",
+       "form_prompt": "Write the missing numbers. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "3, 1",
+       "answer": "3; 1",
        "accept": [
+        "3; 1",
         "3, 1"
        ],
        "paper_answer": "3, 1",
@@ -2424,12 +2424,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-post-5.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-post-5.png",
        "source_lesson": {
         "id": "K_Count_backwards_within_10",
         "title": "Count backwards within 10",
         "url": "/lessons/k-count-backwards-within-10/",
-        "week": "W03",
+        "week": "W04",
         "problem": "You Do 4",
         "helper": "TRK"
        },
@@ -2440,40 +2440,41 @@
        "id": "K_CC_1-essential-post-6",
        "n": 6,
        "ccss": [
-        "K.CC.C.6"
+        "K.CC.B.4"
        ],
        "review": false,
-       "ccss_label": "K.CC.C.6",
-       "prompt": "Draw 1 worm for each bird.",
-       "form_prompt": "Draw 1 worm for each bird. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "ccss_label": "K.CC.B.4",
+       "prompt": "Take 1 cube away.",
+       "form_prompt": "Take 1 cube away. 1 less than 4 is ___ .",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "3",
        "accept": [
-        "1"
+        "3"
        ],
-       "paper_answer": "2 worms, 1 under each bird",
-       "answer_full": "2 worms, 1 under each bird",
+       "paper_answer": "3",
+       "answer_full": "3",
        "points": 1,
-       "help": "Say: \"Draw 1 worm for each bird.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw 1 worm for each bird.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Take 1 cube away.\" Point to the picture. Read the answer line: \"1 less than 4 is blank .\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Take 1 cube away.\" Point to the picture. Read the answer line: \"1 less than 4 is blank .\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "1 less than 4 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-post-6.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-post-6.png",
        "source_lesson": {
-        "id": "K_Compare_groups_by_matching",
-        "title": "Compare groups by matching",
-        "url": "/lessons/k-compare-groups-by-matching/",
+        "id": "K_1_less",
+        "title": "1 less",
+        "url": "/lessons/k-1-less/",
         "week": "W04",
-        "problem": "You Do 4",
-        "helper": "match"
+        "problem": "You Do 1",
+        "helper": "tower_off"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "4": "2"
+        "5": "4",
+        "4": "3"
        }
       },
       {
@@ -2503,12 +2504,12 @@
        "answer_line": "1 is less than greater than equal to 2.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-post-7.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-post-7.png",
        "source_lesson": {
         "id": "K_Less_than_greater_than_equal_to",
         "title": "Less than, greater than, equal to",
         "url": "/lessons/k-less-than-greater-than-equal-to/",
-        "week": "W04",
+        "week": "W05",
         "problem": "You Do 4",
         "helper": "towers_sym"
        },
@@ -2521,46 +2522,321 @@
        "id": "K_CC_1-essential-post-8",
        "n": 8,
        "ccss": [
-        "K.CC.A.2"
+        "K.CC.C.7"
        ],
        "review": false,
-       "ccss_label": "K.CC.A.2",
-       "prompt": "How many jumps from 1 to 4?",
-       "form_prompt": "How many jumps from 1 to 4? ___ jumps",
-       "form": "as on paper",
+       "ccss_label": "K.CC.C.7",
+       "prompt": "Circle the words that fit.",
+       "form_prompt": "Circle the words that fit. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "3",
+       "answer": "1",
        "accept": [
-        "3"
+        "1"
        ],
-       "paper_answer": "3",
-       "answer_full": "3",
+       "paper_answer": "2 is less than 3",
+       "answer_full": "2 is less than 3.",
        "points": 1,
-       "help": "Say: \"How many jumps from 1 to 4?\" Point to the picture. Read the answer line: \"blank jumps\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many jumps from 1 to 4?\" Point to the picture. Read the answer line: \"blank jumps\". The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the words that fit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the words that fit.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "___ jumps",
+       "answer_line": "2 is greater than less than 3.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-place-value-within-10/paper/K_CC_1-essential-post-8.png",
+       "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-essential-post-8.png",
        "source_lesson": {
-        "id": "K_The_number_line",
-        "title": "The number line",
-        "url": "/lessons/k-the-number-line/",
+        "id": "K_Compare_numbers",
+        "title": "Compare numbers",
+        "url": "/lessons/k-compare-numbers/",
         "week": "W05",
-        "problem": "You Do 7",
-        "helper": "KL"
+        "problem": "You Do 4",
+        "helper": "towers"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5": "4",
-        "4": "3"
+        "4": "2",
+        "5": "3"
        }
       }
      ]
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "PK"
+  ],
+  "mode": "Small group read-aloud (PK4 to Grade 1): read each Part 1 question aloud to a small group, point to the picture, and record what each child says, points to or writes. Stop a child by the stop rule.",
+  "stop_rule": "Stop rule: start at Section A (PK4) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below PK4; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "K_Count_objects",
+    "key_title": "Count objects",
+    "key_slug": "k-count-objects",
+    "ccss": [
+     "K.CC.B.4",
+     "K.CC.B.5"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-find-9-and-10",
+      "lesson": "PK_Find_9_and_10",
+      "title": "Find 9 and 10"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "K_Represent_objects",
+    "key_title": "Represent objects",
+    "key_slug": "k-represent-objects",
+    "ccss": [
+     "K.CC.A.3",
+     "K.CC.B.4"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-represent-9-and-10",
+      "lesson": "PK_Represent_9_and_10",
+      "title": "Represent 9 and 10"
+     }
+    }
+   },
+   {
+    "n": 3,
+    "key_lesson": "K_Count_on_from_any_number",
+    "key_title": "Count on from any number",
+    "key_slug": "k-count-on-from-any-number",
+    "ccss": [
+     "K.CC.A.2"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-1-more",
+      "lesson": "PK_1_more",
+      "title": "1 more"
+     }
+    }
+   },
+   {
+    "n": 4,
+    "key_lesson": "K_Compare_numbers",
+    "key_title": "Compare numbers",
+    "key_slug": "k-compare-numbers",
+    "ccss": [
+     "K.CC.C.7"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-compare-numbers-to-10",
+      "lesson": "PK_Compare_numbers_to_10",
+      "title": "Compare numbers to 10"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 3,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "K.CC.1 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Find_9_and_10 as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "K.CC.1 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Represent_9_and_10 as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "K.CC.1 Part 1 3",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_1_more as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "K_CC_1-part1-PK-1",
+    "n": 1,
+    "ccss": [
+     "K.CC.B.4",
+     "K.CC.B.5"
+    ],
+    "review": false,
+    "ccss_label": "K.CC.B.4 · K.CC.B.5",
+    "prompt": "1. Count the strawberries. 2. Find the picture with 10.",
+    "form_prompt": "1. Count the strawberries. 2. Find the picture with 10.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "9 strawberries",
+    "accept": [
+     "9 strawberries"
+    ],
+    "paper_answer": "9 strawberries",
+    "answer_full": "9 strawberries (“nine”); the full ten frame shows 10",
+    "points": 1,
+    "help": "Say: \"1. Count the strawberries. 2. Find the picture with 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "read_aloud": "Say: \"1. Count the strawberries. 2. Find the picture with 10.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-part1-PK-1.png",
+    "source_lesson": {
+     "id": "PK_Find_9_and_10",
+     "title": "Find 9 and 10",
+     "url": "/lessons/pk-find-9-and-10/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "side"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 1,
+    "rung": "pk-find-9-and-10"
+   },
+   {
+    "id": "K_CC_1-part1-PK-2",
+    "n": 2,
+    "ccss": [
+     "K.CC.A.3",
+     "K.CC.B.5"
+    ],
+    "review": false,
+    "ccss_label": "K.CC.A.3 · K.CC.B.5",
+    "prompt": "Draw 9 counters on the ten frame.",
+    "form_prompt": "Draw 9 counters on the ten frame. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "9 counters: the top row full",
+    "answer_full": "9 counters: the top row full (5) and 4 below; 1 box is empty. Then with real counters: fill it (10), take 1 off (9)",
+    "points": 1,
+    "help": "Say: \"Draw 9 counters on the ten frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "read_aloud": "Say: \"Draw 9 counters on the ten frame.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-part1-PK-2.png",
+    "source_lesson": {
+     "id": "PK_Represent_9_and_10",
+     "title": "Represent 9 and 10",
+     "url": "/lessons/pk-represent-9-and-10/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "tenframe"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 2,
+    "rung": "pk-represent-9-and-10"
+   },
+   {
+    "id": "K_CC_1-part1-PK-3",
+    "n": 3,
+    "ccss": [
+     "K.CC.B.4"
+    ],
+    "review": false,
+    "ccss_label": "K.CC.B.4",
+    "prompt": "Put 1 more counter. Point to how many now on the track.",
+    "form_prompt": "Put 1 more counter. Point to how many now on the track. How many do you put? Type the number.",
+    "form": "rephrased",
+    "kind": "number",
+    "choices": [],
+    "answer": "4",
+    "accept": [
+     "4"
+    ],
+    "paper_answer": "4",
+    "answer_full": "4 (“1 more than 3 is 4”), points to 4; then 1 more than 4 is 5",
+    "points": 1,
+    "help": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "read_aloud": "Say: \"Put 1 more counter. Point to how many now on the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-part1-PK-3.png",
+    "source_lesson": {
+     "id": "PK_1_more",
+     "title": "1 more",
+     "url": "/lessons/pk-1-more/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "side"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 3,
+    "rung": "pk-1-more"
+   },
+   {
+    "id": "K_CC_1-part1-PK-4",
+    "n": 4,
+    "ccss": [
+     "K.CC.C.6",
+     "K.CC.C.7"
+    ],
+    "review": false,
+    "ccss_label": "K.CC.C.6 · K.CC.C.7",
+    "prompt": "Circle the group with more.",
+    "form_prompt": "Circle the group with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "the balls",
+    "answer_full": "the balls (top row): 8 is more than 5",
+    "points": 1,
+    "help": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/k-place-value-within-10/img/K_CC_1-part1-PK-4.png",
+    "source_lesson": {
+     "id": "PK_Compare_numbers_to_10",
+     "title": "Compare numbers to 10",
+     "url": "/lessons/pk-compare-numbers-to-10/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "_w"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "6": "5",
+     "9": "8"
+    },
+    "grade": "PK",
+    "skill": 4,
+    "rung": "pk-compare-numbers-to-10"
+   }
+  ]
  }
 }

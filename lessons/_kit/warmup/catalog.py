@@ -36,13 +36,13 @@ ALGEBRA = re.compile(r'\bratio|express|equation|formula|order of operations|brac
 # Custom lessons that are not prereq.json steps (so no calendar match by slug): their week on the pacing page (handoff/scripts/
 # pacing.json, by title), so a warm-up reviews only what was taught before. K Equal parts (enrichment, not on a pacing):
 # with the K shape lessons, just before the K half lessons.
-WEEK_EXTRA = {'k-equal-parts': 29, 'g3-one-step-multiplication-and-division-word-problems': 6,
-              'g3-draw-scaled-picture-and-bar-graphs': 26, 'g5-convert-customary-units-of-weight-and-capacity': 19,
-              # G5 key lessons (Grade 6 content), option A slots 14 Dec: right after the lesson each builds on
-              'g5-solve-ratio-problems-with-a-ratio-table': 14, 'g5-find-a-percent-of-a-number-with-a-percent-bar': 17,
-              'g5-solve-one-step-equations-with-a-bar-model': 29,
-              # area model division lessons (PR 73): G4 W7, G5 W4
-              'g4-divide-with-an-area-model': 7, 'g5-divide-by-a-2-digit-number-with-an-area-model': 4}
+WEEK_EXTRA = {'k-equal-parts': 21, 'g3-one-step-multiplication-and-division-word-problems': 9,
+              'g3-draw-scaled-picture-and-bar-graphs': 27, 'g5-convert-customary-units-of-weight-and-capacity': 17,
+              # G5 key lessons (Grade 6 content): Enrichment after the last G5 domain since one block per domain (Tim 15 Dec)
+              'g5-solve-ratio-problems-with-a-ratio-table': 30, 'g5-find-a-percent-of-a-number-with-a-percent-bar': 30,
+              'g5-solve-one-step-equations-with-a-bar-model': 30,
+              # area model division lessons (PR 73)
+              'g4-divide-with-an-area-model': 7, 'g5-divide-by-a-2-digit-number-with-an-area-model': 3}
 GMAP = {'Grade 1': 'G1', 'Grade 2': 'G2', 'Grade 3': 'G3', 'Grade 4': 'G4', 'Grade 5': 'G5', 'Kindergarten': 'K', 'PK4': 'PK'}
 
 

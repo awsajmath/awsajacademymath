@@ -1,0 +1,1657 @@
+{
+ "about": "Strand placement test (strand assessment) items for the Forms generator: blank items and keys only. One section per grade rung; 3 items each; pass 2 of 3; start 3 grades below the student's grade, stop after 2 grades missed in a row (applied by the scorer). Items from the critical steps of each rung of lessons/intervention/pathways.json. Built by lessons/_kit/render_strand_test.py.",
+ "strand": "Operations and Algebra",
+ "slug": "operations-algebra",
+ "pass_mark": 2,
+ "start_below": 3,
+ "stop_missed": 2,
+ "grades": [
+  "PK",
+  "K",
+  "G1",
+  "G2",
+  "G3",
+  "G4",
+  "G5"
+ ],
+ "first_blocks": {
+  "PK": "Visualize, build and map (W34)",
+  "G2": "Operations & Algebraic Thinking (W27)",
+  "G3": "Operations & Algebraic Thinking (W03)",
+  "G4": "Operations & Algebraic Thinking (W28)",
+  "G5": "Number & Operations: Fractions (W09)"
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "paper": {
+  "A": "strand-operations-algebra/A.pdf",
+  "B": "strand-operations-algebra/B.pdf"
+ },
+ "gate": {
+  "fail": 0,
+  "warn": 24,
+  "findings": [
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.PK Step A 2",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of PK_Deepen_understanding as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.PK Step A 3",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of PK_Patterns_and_relationships as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.PK Step B 2",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 3 of PK_Deepen_understanding as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.PK Step B 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 2 of PK_Patterns_and_relationships as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.K Step A 3",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of K_Patterns_with_2D_and_3D_shapes as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.K Step B 3",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 2 of K_Patterns_with_2D_and_3D_shapes as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G1 Step A 3",
+    "rule": "ccss",
+    "msg": "K.G.A.2 is below G1 (the lesson has no G1 code)"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G1 Step A 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 2 of G1_Make_patterns_with_2D_and_3D_shapes as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G1 Step B 3",
+    "rule": "ccss",
+    "msg": "K.G.A.2 is below G1 (the lesson has no G1 code)"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G1 Step B 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 4 of G1_Make_patterns_with_2D_and_3D_shapes as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G2 Step A 2",
+    "rule": "language",
+    "msg": "prompt has 21 words (the lesson's own wording)"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G2 Step A 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of G2_Two_step_word_problems as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G2 Step B 2",
+    "rule": "language",
+    "msg": "prompt has 21 words (the lesson's own wording)"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G2 Step B 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 3 of G2_Two_step_word_problems as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G3 Step A 1",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of G3_Patterns_on_the_multiplication_table as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G3 Step A 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G3 Step B 1",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of G3_Patterns_on_the_multiplication_table as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G3 Step B 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 2 of G3_Two_step_word_problems_with_the_four_operations as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G4 Step A 1",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of G4_Extend_growing_shape_patterns as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G4 Step A 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 1 of G4_Divide_and_interpret_the_remainder as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G4 Step B 1",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 2 of G4_Extend_growing_shape_patterns as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G4 Step B 3",
+    "rule": "numbers",
+    "msg": "no number to change: You Do 2 of G4_Divide_and_interpret_the_remainder as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G5 Step A 3",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 1 of G5_Form_ordered_pairs as the lesson has it"
+   },
+   {
+    "level": "WARN",
+    "where": "STRAND.operations-algebra.G5 Step B 3",
+    "rule": "numbers",
+    "msg": "no number to change: Exit ticket 2 of G5_Form_ordered_pairs as the lesson has it"
+   }
+  ]
+ },
+ "forms": {
+  "A": {
+   "name": "Form A",
+   "sections": [
+    {
+     "grade": "PK",
+     "title": "PK4",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_PK-rung-A-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the marbles. Color 1 box for each marble.",
+       "form_prompt": "Count the marbles. Color 1 box for each marble.",
+       "form": "as on paper",
+       "help": "Say: \"Count the marbles. Color 1 box for each marble.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
+       "choices": [],
+       "answer": "5. “There are 5 in all.” Then: “I would make the boat bigger because ...”",
+       "accept": [
+        "5. “There are 5 in all.” Then: “I would make the boat bigger because ...”",
+        "5. “there are 5 in all.” then: “i would make the boat bigger because ...”"
+       ],
+       "paper_answer": "5. “There are 5 in all.” Then: “I would make the boat bigger because ...”",
+       "read_aloud": "Say: \"Count the marbles. Color 1 box for each marble.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_PK-rung-A-1.png",
+       "step": "pk-deepen-understanding",
+       "step_title": "Deepen understanding",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "PK_Deepen_understanding",
+        "title": "Deepen understanding",
+        "url": "/lessons/pk-deepen-understanding/",
+        "problem": "Exit ticket 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_PK-rung-A-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the marbles. Circle the number.",
+       "form_prompt": "Count the marbles. Circle the number.",
+       "form": "as on paper",
+       "help": "Say: \"Count the marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "read_aloud": "Say: \"Count the marbles. Circle the number.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_PK-rung-A-2.png",
+       "step": "pk-deepen-understanding",
+       "step_title": "Deepen understanding",
+       "role": "another problem",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "PK_Deepen_understanding",
+        "title": "Deepen understanding",
+        "url": "/lessons/pk-deepen-understanding/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_PK-rung-A-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Count the red rods. Match the brown rod.",
+       "form_prompt": "Count the red rods. Match the brown rod.",
+       "form": "as on paper",
+       "help": "Say: \"Count the red rods. Match the brown rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
+       "choices": [],
+       "answer": "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again",
+       "accept": [
+        "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again",
+        "4. “4 red rods measure the same as 1 brown rod.” check: line up and count again"
+       ],
+       "paper_answer": "4. “4 red rods measure the same as 1 brown rod.” Check: line up and count again",
+       "read_aloud": "Say: \"Count the red rods. Match the brown rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_PK-rung-A-3.png",
+       "step": "pk-patterns-and-relationships",
+       "step_title": "Patterns and relationships",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "PK_Patterns_and_relationships",
+        "title": "Patterns and relationships",
+        "url": "/lessons/pk-patterns-and-relationships/",
+        "problem": "Exit ticket 1"
+       }
+      }
+     ]
+    },
+    {
+     "grade": "K",
+     "title": "Kindergarten",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_K-rung-A-1",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.2"
+       ],
+       "prompt": "Dan has 4 stickers. Fay has 2 stickers. How many in total?",
+       "form_prompt": "Dan has 4 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Dan has 4 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 2; 6. 6",
+       "accept": [
+        "4; 2; 6. 6",
+        "4, 2, 6. 6"
+       ],
+       "paper_answer": "6 stickers",
+       "read_aloud": "Say: \"Dan has 4 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_K-rung-A-1.png",
+       "step": "k-addition-problems",
+       "step_title": "Addition problems",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "K_Addition_problems",
+        "title": "Addition problems",
+        "url": "/lessons/k-addition-problems/",
+        "problem": "Exit ticket 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_K-rung-A-2",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Use the number line. Find the missing number.",
+       "form_prompt": "Use the number line. Find the missing number. 2 + ___ = 10",
+       "form": "as on paper",
+       "help": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "8",
+       "read_aloud": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"2 + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_K-rung-A-2.png",
+       "step": "k-missing-number-problems",
+       "step_title": "Missing number problems",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "K_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/k-missing-number-problems/",
+        "problem": "You Do 3"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_K-rung-A-3",
+       "n": 6,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Draw the next 2 shapes.",
+       "form_prompt": "Draw the next 2 shapes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Draw the next 2 shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "circle, circle",
+       "read_aloud": "Say: \"Draw the next 2 shapes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_K-rung-A-3.png",
+       "step": "k-patterns-with-2d-and-3d-shapes",
+       "step_title": "Patterns with 2D and 3D shapes",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "K_Patterns_with_2D_and_3D_shapes",
+        "title": "Patterns with 2D and 3D shapes",
+        "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
+        "problem": "Exit ticket 1"
+       }
+      }
+     ]
+    },
+    {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_G1-rung-A-1",
+       "n": 7,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "prompt": "There are 9 green apples and 5 red apples. Find how many apples in all.",
+       "form_prompt": "There are 9 green apples and 5 red apples. Find how many apples in all. ? = ___",
+       "form": "as on paper",
+       "help": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "9 + 5 = 14 apples",
+       "read_aloud": "Say: \"There are 9 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G1-rung-A-1.png",
+       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+       "step_title": "One-step word problems within 20 (bar models)",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G1-rung-A-2",
+       "n": 8,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.B.4"
+       ],
+       "prompt": "Complete the facts.",
+       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"4 + 7 = blank 11 − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "11",
+       "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"4 + 7 = blank 11 − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G1-rung-A-2.png",
+       "step": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+       "step_title": "Fact families within 20",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+        "title": "Fact families - addition and subtraction bonds within 20",
+        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
+        "problem": "You Do 2"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G1-rung-A-3",
+       "n": 9,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "What is the next shape? Circle its name.",
+       "form_prompt": "What is the next shape? Circle its name.",
+       "form": "as on paper",
+       "help": "Say: \"What is the next shape? Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cube\". Do not read out numbers that are only in the picture.",
+       "kind": "choice",
+       "choices": [
+        "sphere",
+        "cube"
+       ],
+       "answer": "cube",
+       "accept": [
+        "cube"
+       ],
+       "paper_answer": "cube",
+       "read_aloud": "Say: \"What is the next shape? Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cube\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G1-rung-A-3.png",
+       "step": "g1-make-patterns-with-2d-and-3d-shapes",
+       "step_title": "Make patterns with 2D and 3D shapes",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "source_lesson": {
+        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+        "title": "Make patterns with 2D and 3D shapes",
+        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
+        "problem": "You Do 2"
+       }
+      }
+     ]
+    },
+    {
+     "grade": "G2",
+     "title": "Grade 2",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_G2-rung-A-1",
+       "n": 10,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "prompt": "There are 24 cats and 15 dogs. How many animals altogether?",
+       "form_prompt": "There are 24 cats and 15 dogs. How many animals altogether? 24 + 15 = ? ? = ___",
+       "form": "as on paper",
+       "help": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "39",
+       "accept": [
+        "39"
+       ],
+       "paper_answer": "24 + 15 = ?",
+       "read_aloud": "Say: \"There are 24 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"24 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G2-rung-A-1.png",
+       "step": "g2-solve-one-step-word-problems-using-bar-models",
+       "step_title": "Solve one-step word problems using bar models",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G2_One_step_word_problems_bar_models",
+        "title": "Solve one-step word problems using bar models",
+        "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G2-rung-A-2",
+       "n": 11,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "prompt": "There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.",
+       "form_prompt": "There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? ? = (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.\" Point to the picture. Read the answer line: \"blank blank blank = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "18; 53; 18; 35",
+       "accept": [
+        "18; 53; 18; 35",
+        "18, 53, 18, 35"
+       ],
+       "paper_answer": "35",
+       "read_aloud": "Say: \"There are 53 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.\" Point to the picture. Read the answer line: \"blank blank blank = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G2-rung-A-2.png",
+       "step": "g2-solve-one-step-word-problems-using-bar-models",
+       "step_title": "Solve one-step word problems using bar models",
+       "role": "another problem",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G2_One_step_word_problems_bar_models",
+        "title": "Solve one-step word problems using bar models",
+        "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
+        "problem": "Exit ticket 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G2-rung-A-3",
+       "n": 12,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?",
+       "form_prompt": "21 boys and 14 girls are in the gym. Then 10 children leave. How many are left? Step 1: 21 + 14 = (a) ___ Step 2: (b) ___ − 10 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "25",
+       "read_aloud": "Say: \"21 boys and 14 girls are in the gym. Then 10 children leave. How many are left?\" Point to the picture. Read the answer line: \"Step 1: 21 + 14 = blank Step 2: blank − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G2-rung-A-3.png",
+       "step": "g2-solve-two-step-word-problems-identifying-both-operations",
+       "step_title": "Solve two-step word problems identifying both operations",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G2_Two_step_word_problems",
+        "title": "Solve two-step word problems identifying both operations",
+        "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
+        "problem": "You Do 1"
+       }
+      }
+     ]
+    },
+    {
+     "grade": "G3",
+     "title": "Grade 3",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_G3-rung-A-1",
+       "n": 13,
+       "ccss": [
+        "3.OA.D.9",
+        "3.OA.C.7"
+       ],
+       "prompt": "Write the missing numbers in the 4 column.",
+       "form_prompt": "Write the missing numbers in the 4 column.",
+       "form": "as on paper",
+       "help": "Say: \"Write the missing numbers in the 4 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "16, 20",
+       "accept": [
+        "16, 20"
+       ],
+       "paper_answer": "16, 20",
+       "read_aloud": "Say: \"Write the missing numbers in the 4 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G3-rung-A-1.png",
+       "step": "g3-patterns-on-the-multiplication-table",
+       "step_title": "Patterns on the multiplication table",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G3_Patterns_on_the_multiplication_table",
+        "title": "Patterns on the multiplication table",
+        "url": "/lessons/g3-patterns-on-the-multiplication-table/",
+        "problem": "Exit ticket 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G3-rung-A-2",
+       "n": 14,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Complete.\" Read the answer line: \"85 × 1 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "85",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"85 × 1 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G3-rung-A-2.png",
+       "step": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+       "step_title": "Properties of multiplication: commutative, identity and distributive",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G3_Properties_of_multiplication",
+        "title": "Properties of multiplication: commutative, identity and distributive",
+        "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
+        "problem": "You Do 2"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G3-rung-A-3",
+       "n": 15,
+       "ccss": [
+        "3.OA.D.8"
+       ],
+       "prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left.",
+       "form_prompt": "5 bags of 4 oranges. 6 are eaten. Find how many are left. 5 × 4 = (a) ___ (b) ___ − 6 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 0. 20; 14",
+       "accept": [
+        "2; 0. 20; 14",
+        "2, 0. 20, 14"
+       ],
+       "paper_answer": "14 oranges",
+       "read_aloud": "Say: \"5 bags of 4 oranges. 6 are eaten. Find how many are left.\" Point to the picture. Read the answer line: \"5 × 4 = blank blank − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G3-rung-A-3.png",
+       "step": "g3-two-step-word-problems-with-the-four-operations",
+       "step_title": "Two-step word problems with the four operations",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G3_Two_step_word_problems_with_the_four_operations",
+        "title": "Two-step word problems with the four operations",
+        "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
+        "problem": "You Do 1"
+       }
+      }
+     ]
+    },
+    {
+     "grade": "G4",
+     "title": "Grade 4",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_G4-rung-A-1",
+       "n": 16,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "prompt": "Draw step 4. How many squares?",
+       "form_prompt": "Draw step 4. How many squares? Step 4 has ___ squares.",
+       "form": "as on paper",
+       "help": "Say: \"Draw step 4. How many squares?\" Point to the picture. Read the answer line: \"Step 4 has blank squares.\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "read_aloud": "Say: \"Draw step 4. How many squares?\" Point to the picture. Read the answer line: \"Step 4 has blank squares.\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G4-rung-A-1.png",
+       "step": "g4-extend-growing-shape-patterns",
+       "step_title": "Extend growing shape patterns",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G4_Extend_growing_shape_patterns",
+        "title": "Extend growing shape patterns",
+        "url": "/lessons/g4-extend-growing-shape-patterns/",
+        "problem": "Exit ticket 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G4-rung-A-2",
+       "n": 17,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "prompt": "Find the rule. Write the next number.",
+       "form_prompt": "Find the rule. Write the next number. The rule is ___",
+       "form": "as on paper",
+       "help": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "Subtract 4",
+       "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G4-rung-A-2.png",
+       "step": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+       "step_title": "Follow a given rule to extend a number pattern",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+        "title": "Follow a given rule to extend a number pattern",
+        "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
+        "problem": "Exit ticket 2"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G4-rung-A-3",
+       "n": 18,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "prompt": "22 eggs. A box holds 6. How many full boxes?",
+       "form_prompt": "22 eggs. A box holds 6. How many full boxes? 22 ÷ 6 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ full boxes Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "22 ÷ 6 = 3 r 4",
+       "accept": [
+        "22 ÷ 6 = 3 r 4"
+       ],
+       "paper_answer": "22 ÷ 6 = 3 r 4",
+       "read_aloud": "Say: \"22 eggs. A box holds 6. How many full boxes?\" Point to the picture. Read the answer line: \"22 ÷ 6 = blank Round up Drop it The answer Share it Answer: blank full boxes\". Do not read out numbers that are only in the picture.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G4-rung-A-3.png",
+       "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+       "step_title": "Multi-step word problems: divide and interpret the remainder",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G4_Divide_and_interpret_the_remainder",
+        "title": "Multi-step word problems: divide and interpret the remainder",
+        "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
+        "problem": "You Do 1"
+       }
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "title": "Grade 5",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_G5-rung-A-1",
+       "n": 19,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "prompt": "Work it out. Write the value of each layer.",
+       "form_prompt": "Work it out. Write the value of each layer.",
+       "form": "as on paper",
+       "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "( ) = 13; Answer 39",
+       "accept": [
+        "( ) = 13; Answer 39",
+        "( ) = 13, Answer 39",
+        "( ) = 13; answer 39"
+       ],
+       "paper_answer": "( ) = 13; Answer 39",
+       "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G5-rung-A-1.png",
+       "step": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+       "step_title": "Evaluate expressions with parentheses, brackets and braces",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G5_Evaluate_expressions_with_brackets",
+        "title": "Evaluate expressions with parentheses, brackets and braces",
+        "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G5-rung-A-2",
+       "n": 20,
+       "ccss": [
+        "5.OA.A.2"
+       ],
+       "prompt": "Write it in words.",
+       "form_prompt": "Write it in words. Subtract (a) ___ from (b) ___ , then multiply by (c) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Write it in words.\" Point to the picture. Read the answer line: \"Subtract blank from blank , then multiply by blank .\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "8; 35; 4",
+       "accept": [
+        "8; 35; 4",
+        "8, 35, 4"
+       ],
+       "paper_answer": "Subtract 8 from 35, then multiply by 4",
+       "read_aloud": "Say: \"Write it in words.\" Point to the picture. Read the answer line: \"Subtract blank from blank , then multiply by blank .\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G5-rung-A-2.png",
+       "step": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+       "step_title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G5_Write_and_interpret_numerical_expressions",
+        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
+        "problem": "You Do 4"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G5-rung-A-3",
+       "n": 21,
+       "ccss": [
+        "5.OA.B.3"
+       ],
+       "prompt": "x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
+       "form_prompt": "x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.",
+       "form": "as on paper",
+       "help": "Say: \"x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "(0, 0); (2, 6); (4, 12); (6, 18)",
+       "accept": [
+        "(0, 0); (2, 6); (4, 12); (6, 18)",
+        "(0, 0), (2, 6), (4, 12), (6, 18)"
+       ],
+       "paper_answer": "(0, 0); (2, 6); (4, 12); (6, 18)",
+       "read_aloud": "Say: \"x: Add 2 from 0 gives 0, 2, 4, 6. y: Add 6 from 0 gives 0, 6, 12, 18. Write the ordered pairs.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G5-rung-A-3.png",
+       "step": "g5-form-ordered-pairs-from-corresponding-terms",
+       "step_title": "Form ordered pairs from corresponding terms",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G5_Form_ordered_pairs",
+        "title": "Form ordered pairs from corresponding terms",
+        "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
+        "problem": "Exit ticket 1"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "B": {
+   "name": "Form B",
+   "sections": [
+    {
+     "grade": "PK",
+     "title": "PK4",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_PK-rung-B-1",
+       "n": 1,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the marbles. Color 1 box for each marble.",
+       "form_prompt": "Count the marbles. Color 1 box for each marble.",
+       "form": "as on paper",
+       "help": "Say: \"Count the marbles. Color 1 box for each marble.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
+       "choices": [],
+       "answer": "4. “There are 4 in all.” Then: “I would make the boat bigger because ...”",
+       "accept": [
+        "4. “There are 4 in all.” Then: “I would make the boat bigger because ...”",
+        "4. “there are 4 in all.” then: “i would make the boat bigger because ...”"
+       ],
+       "paper_answer": "4. “There are 4 in all.” Then: “I would make the boat bigger because ...”",
+       "read_aloud": "Say: \"Count the marbles. Color 1 box for each marble.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_PK-rung-B-1.png",
+       "step": "pk-deepen-understanding",
+       "step_title": "Deepen understanding",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "PK_Deepen_understanding",
+        "title": "Deepen understanding",
+        "url": "/lessons/pk-deepen-understanding/",
+        "problem": "Exit ticket 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_PK-rung-B-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.B.5"
+       ],
+       "prompt": "Count the legs. Color a box for each leg.",
+       "form_prompt": "Count the legs. Color a box for each leg.",
+       "form": "as on paper",
+       "help": "Say: \"Count the legs. Color a box for each leg.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
+       "choices": [],
+       "answer": "4 boxes colored",
+       "accept": [
+        "4 boxes colored"
+       ],
+       "paper_answer": "4 boxes colored",
+       "read_aloud": "Say: \"Count the legs. Color a box for each leg.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_PK-rung-B-2.png",
+       "step": "pk-deepen-understanding",
+       "step_title": "Deepen understanding",
+       "role": "another problem",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "PK_Deepen_understanding",
+        "title": "Deepen understanding",
+        "url": "/lessons/pk-deepen-understanding/",
+        "problem": "You Do 3"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_PK-rung-B-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "prompt": "Circle the small rods that match the long rod.",
+       "form_prompt": "Circle the small rods that match the long rod. Which one? Type top or bottom.",
+       "form": "rephrased",
+       "help": "Say: \"Circle the small rods that match the long rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
+       "choices": [],
+       "answer": "bottom",
+       "accept": [
+        "bottom"
+       ],
+       "paper_answer": "the bottom row",
+       "read_aloud": "Say: \"Circle the small rods that match the long rod.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_PK-rung-B-3.png",
+       "step": "pk-patterns-and-relationships",
+       "step_title": "Patterns and relationships",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "PK_Patterns_and_relationships",
+        "title": "Patterns and relationships",
+        "url": "/lessons/pk-patterns-and-relationships/",
+        "problem": "You Do 2"
+       }
+      }
+     ]
+    },
+    {
+     "grade": "K",
+     "title": "Kindergarten",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_K-rung-B-1",
+       "n": 4,
+       "ccss": [
+        "K.OA.A.2"
+       ],
+       "prompt": "Dan has 6 stickers. Fay has 2 stickers. How many in total?",
+       "form_prompt": "Dan has 6 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Dan has 6 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". The child may point, say or write the answer. Record what they show.",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 2; 8. 8",
+       "accept": [
+        "6; 2; 8. 8",
+        "6, 2, 8. 8"
+       ],
+       "paper_answer": "8 stickers",
+       "read_aloud": "Say: \"Dan has 6 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_K-rung-B-1.png",
+       "step": "k-addition-problems",
+       "step_title": "Addition problems",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "K_Addition_problems",
+        "title": "Addition problems",
+        "url": "/lessons/k-addition-problems/",
+        "problem": "Exit ticket 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_K-rung-B-2",
+       "n": 5,
+       "ccss": [
+        "K.OA.A.1"
+       ],
+       "prompt": "Use the number line. Find the missing number.",
+       "form_prompt": "Use the number line. Find the missing number. 3 + ___ = 10",
+       "form": "as on paper",
+       "help": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"3 + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7",
+       "read_aloud": "Say: \"Use the number line. Find the missing number.\" Point to the picture. Read the answer line: \"3 + blank = 10\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_K-rung-B-2.png",
+       "step": "k-missing-number-problems",
+       "step_title": "Missing number problems",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "K_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/k-missing-number-problems/",
+        "problem": "You Do 3"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_K-rung-B-3",
+       "n": 6,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "The repeating pattern is ___, ___. Circle.",
+       "form_prompt": "The repeating pattern is ___, ___. Circle.",
+       "form": "as on paper",
+       "help": "Say: \"The repeating pattern is ___, ___. Circle.\" Point to the picture. Read the choices: \"square, square\", \"square, triangle\". The child may point, say or write the answer. Record what they show.",
+       "kind": "choice",
+       "choices": [
+        "square, square",
+        "square, triangle"
+       ],
+       "answer": "square, triangle",
+       "accept": [
+        "square, triangle"
+       ],
+       "paper_answer": "square, triangle",
+       "read_aloud": "Say: \"The repeating pattern is ___, ___. Circle.\" Point to the picture. Read the choices: \"square, square\", \"square, triangle\". The child may point, say or write the answer. Record what they show.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_K-rung-B-3.png",
+       "step": "k-patterns-with-2d-and-3d-shapes",
+       "step_title": "Patterns with 2D and 3D shapes",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "source_lesson": {
+        "id": "K_Patterns_with_2D_and_3D_shapes",
+        "title": "Patterns with 2D and 3D shapes",
+        "url": "/lessons/k-patterns-with-2d-and-3d-shapes/",
+        "problem": "Exit ticket 2"
+       }
+      }
+     ]
+    },
+    {
+     "grade": "G1",
+     "title": "Grade 1",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_G1-rung-B-1",
+       "n": 7,
+       "ccss": [
+        "1.OA.A.1"
+       ],
+       "prompt": "There are 8 green apples and 4 red apples. Find how many apples in all.",
+       "form_prompt": "There are 8 green apples and 4 red apples. Find how many apples in all. ? = ___",
+       "form": "as on paper",
+       "help": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "12",
+       "accept": [
+        "12"
+       ],
+       "paper_answer": "8 + 4 = 12 apples",
+       "read_aloud": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G1-rung-B-1.png",
+       "step": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+       "step_title": "One-step word problems within 20 (bar models)",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Word_problems_within_20_bar_models",
+        "title": "Solve one-step word problems within 20 using bar models",
+        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G1-rung-B-2",
+       "n": 8,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.B.4"
+       ],
+       "prompt": "Complete the facts.",
+       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "11",
+       "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G1-rung-B-2.png",
+       "step": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+       "step_title": "Fact families within 20",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+        "title": "Fact families - addition and subtraction bonds within 20",
+        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
+        "problem": "You Do 2"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G1-rung-B-3",
+       "n": 9,
+       "ccss": [
+        "K.G.A.2"
+       ],
+       "prompt": "Find the missing shape. Circle its name.",
+       "form_prompt": "Find the missing shape. Circle its name.",
+       "form": "as on paper",
+       "help": "Say: \"Find the missing shape. Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cylinder\", \"cone\". Do not read out numbers that are only in the picture.",
+       "kind": "choice",
+       "choices": [
+        "sphere",
+        "cylinder",
+        "cone"
+       ],
+       "answer": "sphere",
+       "accept": [
+        "sphere"
+       ],
+       "paper_answer": "sphere",
+       "read_aloud": "Say: \"Find the missing shape. Circle its name.\" Point to the picture. Read the choices: \"sphere\", \"cylinder\", \"cone\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G1-rung-B-3.png",
+       "step": "g1-make-patterns-with-2d-and-3d-shapes",
+       "step_title": "Make patterns with 2D and 3D shapes",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "source_lesson": {
+        "id": "G1_Make_patterns_with_2D_and_3D_shapes",
+        "title": "Make patterns with 2D and 3D shapes",
+        "url": "/lessons/g1-make-patterns-with-2d-and-3d-shapes/",
+        "problem": "You Do 4"
+       }
+      }
+     ]
+    },
+    {
+     "grade": "G2",
+     "title": "Grade 2",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_G2-rung-B-1",
+       "n": 10,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "prompt": "There are 44 cats and 15 dogs. How many animals altogether?",
+       "form_prompt": "There are 44 cats and 15 dogs. How many animals altogether? 44 + 15 = ? ? = ___",
+       "form": "as on paper",
+       "help": "Say: \"There are 44 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"44 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "59",
+       "accept": [
+        "59"
+       ],
+       "paper_answer": "44 + 15 = ?",
+       "read_aloud": "Say: \"There are 44 cats and 15 dogs. How many animals altogether?\" Point to the picture. Read the answer line: \"44 + 15 = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G2-rung-B-1.png",
+       "step": "g2-solve-one-step-word-problems-using-bar-models",
+       "step_title": "Solve one-step word problems using bar models",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G2_One_step_word_problems_bar_models",
+        "title": "Solve one-step word problems using bar models",
+        "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G2-rung-B-2",
+       "n": 11,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "prompt": "There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.",
+       "form_prompt": "There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown. (a) ___ (b) ___ (c) ___ = ? ? = (d) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.\" Point to the picture. Read the answer line: \"blank blank blank = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "18; 43; 18; 25",
+       "accept": [
+        "18; 43; 18; 25",
+        "18, 43, 18, 25"
+       ],
+       "paper_answer": "25",
+       "read_aloud": "Say: \"There are 43 fish in a tank. 18 are sold. How many fish are left? Fill in the bar. Use ? for the unknown.\" Point to the picture. Read the answer line: \"blank blank blank = ? ? = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G2-rung-B-2.png",
+       "step": "g2-solve-one-step-word-problems-using-bar-models",
+       "step_title": "Solve one-step word problems using bar models",
+       "role": "another problem",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G2_One_step_word_problems_bar_models",
+        "title": "Solve one-step word problems using bar models",
+        "url": "/lessons/g2-solve-one-step-word-problems-using-bar-models/",
+        "problem": "Exit ticket 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G2-rung-B-3",
+       "n": 12,
+       "ccss": [
+        "2.OA.A.1"
+       ],
+       "prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?",
+       "form_prompt": "Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether? Step 1 + / − Step 2 + / − Step 1: (a) ___ (b) ___ (c) ___ = (d) ___ Step 2: (e) ___ (f) ___ (g) ___ = (h) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?\" Point to the picture. Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "45",
+       "accept": [
+        "45"
+       ],
+       "paper_answer": "45",
+       "read_aloud": "Say: \"Tom has 18 marbles. Kim has 9 more than Tom. How many do they have altogether?\" Point to the picture. Read the answer line: \"Step 1 + / − Step 2 + / − Step 1: blank blank blank = blank Step 2: blank blank blank = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G2-rung-B-3.png",
+       "step": "g2-solve-two-step-word-problems-identifying-both-operations",
+       "step_title": "Solve two-step word problems identifying both operations",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G2_Two_step_word_problems",
+        "title": "Solve two-step word problems identifying both operations",
+        "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
+        "problem": "You Do 3"
+       }
+      }
+     ]
+    },
+    {
+     "grade": "G3",
+     "title": "Grade 3",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_G3-rung-B-1",
+       "n": 13,
+       "ccss": [
+        "3.OA.D.9",
+        "3.OA.C.7"
+       ],
+       "prompt": "Write the missing numbers in the 2 column.",
+       "form_prompt": "Write the missing numbers in the 2 column.",
+       "form": "as on paper",
+       "help": "Say: \"Write the missing numbers in the 2 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "6, 8",
+       "accept": [
+        "6, 8"
+       ],
+       "paper_answer": "6, 8",
+       "read_aloud": "Say: \"Write the missing numbers in the 2 column.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G3-rung-B-1.png",
+       "step": "g3-patterns-on-the-multiplication-table",
+       "step_title": "Patterns on the multiplication table",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G3_Patterns_on_the_multiplication_table",
+        "title": "Patterns on the multiplication table",
+        "url": "/lessons/g3-patterns-on-the-multiplication-table/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G3-rung-B-2",
+       "n": 14,
+       "ccss": [
+        "3.OA.B.5"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "help": "Say: \"Complete.\" Read the answer line: \"75 × 1 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "75",
+       "read_aloud": "Say: \"Complete.\" Read the answer line: \"75 × 1 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G3-rung-B-2.png",
+       "step": "g3-properties-of-multiplication-commutative-identity-and-distributive",
+       "step_title": "Properties of multiplication: commutative, identity and distributive",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G3_Properties_of_multiplication",
+        "title": "Properties of multiplication: commutative, identity and distributive",
+        "url": "/lessons/g3-properties-of-multiplication-commutative-identity-and-distributive/",
+        "problem": "You Do 2"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G3-rung-B-3",
+       "n": 15,
+       "ccss": [
+        "3.OA.D.8"
+       ],
+       "prompt": "16 boys and 12 girls make teams of 4. Find how many teams there are.",
+       "form_prompt": "16 boys and 12 girls make teams of 4. Find how many teams there are. 16 + 12 = (a) ___ (b) ___ ÷ 4 = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"16 boys and 12 girls make teams of 4. Find how many teams there are.\" Point to the picture. Read the answer line: \"16 + 12 = blank blank ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 8. 28; 7",
+       "accept": [
+        "2; 8. 28; 7",
+        "2, 8. 28, 7"
+       ],
+       "paper_answer": "7 teams",
+       "read_aloud": "Say: \"16 boys and 12 girls make teams of 4. Find how many teams there are.\" Point to the picture. Read the answer line: \"16 + 12 = blank blank ÷ 4 = blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G3-rung-B-3.png",
+       "step": "g3-two-step-word-problems-with-the-four-operations",
+       "step_title": "Two-step word problems with the four operations",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G3_Two_step_word_problems_with_the_four_operations",
+        "title": "Two-step word problems with the four operations",
+        "url": "/lessons/g3-two-step-word-problems-with-the-four-operations/",
+        "problem": "You Do 2"
+       }
+      }
+     ]
+    },
+    {
+     "grade": "G4",
+     "title": "Grade 4",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_G4-rung-B-1",
+       "n": 16,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "prompt": "Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?",
+       "form_prompt": "Step 1 has 3 squares. Each step adds 2 squares. How many in step 5? Step 5 has ___ squares.",
+       "form": "as on paper",
+       "help": "Say: \"Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?\" Point to the picture. Read the answer line: \"Step 5 has blank squares.\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "11",
+       "accept": [
+        "11"
+       ],
+       "paper_answer": "11",
+       "read_aloud": "Say: \"Step 1 has 3 squares. Each step adds 2 squares. How many in step 5?\" Point to the picture. Read the answer line: \"Step 5 has blank squares.\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G4-rung-B-1.png",
+       "step": "g4-extend-growing-shape-patterns",
+       "step_title": "Extend growing shape patterns",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G4_Extend_growing_shape_patterns",
+        "title": "Extend growing shape patterns",
+        "url": "/lessons/g4-extend-growing-shape-patterns/",
+        "problem": "Exit ticket 2"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G4-rung-B-2",
+       "n": 17,
+       "ccss": [
+        "4.OA.C.5"
+       ],
+       "prompt": "Find the rule. Write the next number.",
+       "form_prompt": "Find the rule. Write the next number. The rule is ___",
+       "form": "as on paper",
+       "help": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "Subtract 4",
+       "read_aloud": "Say: \"Find the rule. Write the next number.\" Point to the picture. Read the answer line: \"The rule is blank\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G4-rung-B-2.png",
+       "step": "g4-follow-a-given-rule-to-extend-a-number-pattern",
+       "step_title": "Follow a given rule to extend a number pattern",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
+        "title": "Follow a given rule to extend a number pattern",
+        "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
+        "problem": "Exit ticket 2"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G4-rung-B-3",
+       "n": 18,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "prompt": "17 children. A tent sleeps 3. How many tents are needed?",
+       "form_prompt": "17 children. A tent sleeps 3. How many tents are needed? 17 ÷ 3 = (a) ___ Round up Drop it The answer Share it Answer: (b) ___ tents Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"17 children. A tent sleeps 3. How many tents are needed?\" Point to the picture. Read the answer line: \"17 ÷ 3 = blank Round up Drop it The answer Share it Answer: blank tents\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "17 ÷ 3 = 5 r 2",
+       "accept": [
+        "17 ÷ 3 = 5 r 2"
+       ],
+       "paper_answer": "17 ÷ 3 = 5 r 2",
+       "read_aloud": "Say: \"17 children. A tent sleeps 3. How many tents are needed?\" Point to the picture. Read the answer line: \"17 ÷ 3 = blank Round up Drop it The answer Share it Answer: blank tents\". Do not read out numbers that are only in the picture.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G4-rung-B-3.png",
+       "step": "g4-multi-step-word-problems-divide-and-interpret-the-remainder",
+       "step_title": "Multi-step word problems: divide and interpret the remainder",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G4_Divide_and_interpret_the_remainder",
+        "title": "Multi-step word problems: divide and interpret the remainder",
+        "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
+        "problem": "You Do 2"
+       }
+      }
+     ]
+    },
+    {
+     "grade": "G5",
+     "title": "Grade 5",
+     "items": [
+      {
+       "id": "STRAND_operations-algebra_G5-rung-B-1",
+       "n": 19,
+       "ccss": [
+        "5.OA.A.1"
+       ],
+       "prompt": "Work it out. Write the value of each layer.",
+       "form_prompt": "Work it out. Write the value of each layer.",
+       "form": "as on paper",
+       "help": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "( ) = 14; Answer 56",
+       "accept": [
+        "( ) = 14; Answer 56",
+        "( ) = 14, Answer 56",
+        "( ) = 14; answer 56"
+       ],
+       "paper_answer": "( ) = 14; Answer 56",
+       "read_aloud": "Say: \"Work it out. Write the value of each layer.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G5-rung-B-1.png",
+       "step": "g5-evaluate-expressions-with-parentheses-brackets-and-braces",
+       "step_title": "Evaluate expressions with parentheses, brackets and braces",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G5_Evaluate_expressions_with_brackets",
+        "title": "Evaluate expressions with parentheses, brackets and braces",
+        "url": "/lessons/g5-evaluate-expressions-with-parentheses-brackets-and-braces/",
+        "problem": "You Do 1"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G5-rung-B-2",
+       "n": 20,
+       "ccss": [
+        "5.OA.A.2"
+       ],
+       "prompt": "Write it in words.",
+       "form_prompt": "Write it in words. Subtract (a) ___ from (b) ___ , then multiply by (c) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "help": "Say: \"Write it in words.\" Point to the picture. Read the answer line: \"Subtract blank from blank , then multiply by blank .\". Do not read out numbers that are only in the picture.",
+       "kind": "text",
+       "choices": [],
+       "answer": "7; 45; 3",
+       "accept": [
+        "7; 45; 3",
+        "7, 45, 3"
+       ],
+       "paper_answer": "Subtract 7 from 45, then multiply by 3",
+       "read_aloud": "Say: \"Write it in words.\" Point to the picture. Read the answer line: \"Subtract blank from blank , then multiply by blank .\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G5-rung-B-2.png",
+       "step": "g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words",
+       "step_title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+       "role": "critical step",
+       "how": "numbers changed",
+       "source_lesson": {
+        "id": "G5_Write_and_interpret_numerical_expressions",
+        "title": "Write and interpret numerical expressions (words to expressions, expressions to words)",
+        "url": "/lessons/g5-write-and-interpret-numerical-expressions-words-to-expressions-expressions-to-words/",
+        "problem": "You Do 4"
+       }
+      },
+      {
+       "id": "STRAND_operations-algebra_G5-rung-B-3",
+       "n": 21,
+       "ccss": [
+        "5.OA.B.3"
+       ],
+       "prompt": "Look at the pairs. Complete the sentence.",
+       "form_prompt": "Look at the pairs. Complete the sentence. Each y is ___ times x.",
+       "form": "as on paper",
+       "help": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 times",
+       "read_aloud": "Say: \"Look at the pairs. Complete the sentence.\" Point to the picture. Read the answer line: \"Each y is blank times x.\". Do not read out numbers that are only in the picture.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/strand-operations-algebra/img/STRAND_operations-algebra_G5-rung-B-3.png",
+       "step": "g5-form-ordered-pairs-from-corresponding-terms",
+       "step_title": "Form ordered pairs from corresponding terms",
+       "role": "critical step",
+       "how": "as in the lesson, no number to change",
+       "source_lesson": {
+        "id": "G5_Form_ordered_pairs",
+        "title": "Form ordered pairs from corresponding terms",
+        "url": "/lessons/g5-form-ordered-pairs-from-corresponding-terms/",
+        "problem": "Exit ticket 2"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

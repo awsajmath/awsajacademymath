@@ -15,7 +15,7 @@
   "874ee0da1b": "Each vertex *shares* / 1 coordinate / with each known vertex. | A is [(12, 10)]. / B is [(4, 2)].",
   "43ee799b4a": "B is *below* (2, 8), / so x = 2. | Only one card has x = 2. / B is [(2, 1)].",
   "fdcadcb728": "*Below* (2, 4): x = 2. / Level with (6, 1): y = 1. | M is [(2, 1)].",
-  "c3b59c7833": "x + y = 6: / across 1, *down 1*. | (0, 6), (1, 5), (2, 4). / It is a [diagonal] line. / [Omar] is right.",
+  "c3b59c7833": "x + y = 6: / across 1, *down 1*. | It makes a [diagonal] line. / Omar is [right].",
   "cc7e47911e": "Vertical side: *same x*. / Horizontal side: *same y*. | The other vertices / are [(2, 4)], [(2, 2)] / and [(9, 2)].",
   "032e1019db": "Each vertex *shares* / 1 coordinate / with each known vertex. | The other vertices / are [(6, 7)] and [(2, 3)].",
   "d9e193f88f": "Each vertex *shares* / 1 coordinate / with each known vertex. | P is [(12, 3)]. / Q is [(5, 5)].",

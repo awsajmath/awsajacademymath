@@ -79,6 +79,15 @@ L = dict(
         dict(wide=True, prompt="c = 9h + 3. Find c when h = 5.", work=frs("9 × 5 = {B}", "c = {B}"), a="45; 48", multistep=True),
     ],
 )
+# Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
+L["youdo"] += [
+    dict(stars=1, extra=True, prompt="w = 4c. w represents wheels. c represents cars. Find w when c = 6.", work=fr("w = {B}"), a="24"),
+    dict(stars=1, extra=True, prompt="The perimeter of a square is P = 4t. t represents the side length. Find P when t = 9 cm.", work=fr("P = {B} cm"), a="36 cm"),
+    dict(stars=2, extra=True, prompt="A bicycle has 2 wheels. b represents bicycles. Write a formula for the wheels (w).", work=fr("w = {B}"), a="2b"),
+    dict(stars=2, extra=True, prompt="c = 4d + 6. Find c when d = 5.", work=frs("4 × 5 = {B}", "c = {B}"), a="20; 26", multistep=True),
+    dict(stars=3, extra=True, prompt="A gym costs QR 10 to join. Then it costs QR 3 for each visit (v). Write a formula for the cost (c). Then find c when v = 8.",
+         work=frs("c = {B}", "c = QR {B}"), a="3v + 10; QR 34", multistep=True),
+]
 L["student_intro"] = "In this lesson we will use formulae. We say what each letter represents. Then we substitute to find the answer."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, a number line from 6,400 to 6,500 for box 2, a 180° bar for box 3 and a 4-part bar for box 4.")
 
@@ -179,6 +188,22 @@ attach(L, {
           ["1. Draw a square, label each side t.", "2. Add the sides: 4t.", "3. Area: t × t."], "Frame: “Perimeter is ___. Area is ___.”",
           "Test with t = 3: P = 12, A = 9.", "Circling A = 4t. Response: “Test it: t = 3. Is the area 12?”",
           tell="“Test each one with t = 3.”", reveals="Knows perimeter and area formulae."),
+        N("In this problem we substitute into w = 4c.", "c = 6 cars: 4 × 6 = 24 wheels.", ["1. Say what c represents.", "2. Write 4 × 6.", "3. 24."],
+          "Frame: “w = 4 × 6.”", "Multiplication chart: the 4 column.", "Writing 10 (4 + 6). Response: “4c means 4 × c.”",
+          tell="“A number next to a letter means multiply.”", tools=[MC(4)]),
+        N("In this problem we use P = 4t.", "A square has 4 equal sides: P = 4 × 9 = 36 cm.", ["1. t = 9.", "2. 4 × 9 = 36.", "3. Write cm."],
+          "Frame: “t represents the side. P = 4 × 9.”", "Draw a square and label each side 9.", "Writing 13 (4 + 9). Response: “4t means 4 × t.”",
+          tell="“Say what each letter represents first.”", tools=[MC(4)]),
+        N("In this problem we write a formula.", "2 wheels for each bicycle: wheels = 2 × bicycles, w = 2b. Test: 1 bicycle, 2 wheels.",
+          ["1. Say it in words.", "2. Swap words for letters.", "3. Test with 1 bicycle."], "Frame: “wheels = 2 × bicycles.”",
+          "Draw 3 bicycles: 6 wheels.", "Writing b = 2w. Response: “Test it with 1 bicycle.”", tell="“Test your formula with 1.”"),
+        N("In this problem we use a 2-step formula.", "d = 5: 4 × 5 = 20, then + 6 = 26.", ["1. 4 × 5 = 20.", "2. 20 + 6 = 26."],
+          "Frame: “4d is ___. c is ___.”", "Cover the + 6 first.", "Writing 15 (4 + 5 + 6). Response: “4d means 4 × d.”",
+          tell="“Multiply first, then add.”", tools=[RT("× 4 + 6", [5])]),
+        N("In this problem we write a formula, then substitute.", "QR 3 each visit is 3v. QR 10 once: c = 3v + 10. v = 8: 3 × 8 = 24, 24 + 10 = QR 34.",
+          ["1. Each visit: 3v.", "2. Add 10 once: c = 3v + 10.", "3. 3 × 8 = 24.", "4. 24 + 10 = 34."], "Frame: “cost = 3 × visits + 10.”",
+          "Write the rule in words first. Use the grid for each step.", "Writing c = 10v + 3. Response: “Which price is for each visit?”",
+          tell="“Write the formula first. Then substitute.”", reveals="Builds a formula from words and substitutes into it.", tools=[RT("× 3 + 10", [1, 2, 8])]),
     ],
     "exit": [
         N("In this problem we write a formula.", "QR 2 for each km: 2k. QR 3 once: c = 2k + 3.", ["2 × k.", "+ 3."], "Read the question aloud.",
@@ -251,7 +276,12 @@ _support(L, {
               _sub("c = 9h + 3", "h", 4, 9, 3, 39, "riyals"),
               SC(["Make a square with 4 sticks of 3 cm (t = 3).", "Count around: 12. Fill it with squares: 9.", "Test each card with t = 3."],
                  ["Draw the 3 by 3 square.", "P = 4 × 3 = 12; A = 3 × 3 = 9. P = t + 4 gives 7 and A = 4t gives 12: wrong."], "“Test every formula with a number.”",
-                 [{"k": "array", "rows": 3, "cols": 3, "showTotal": True}])],
+                 [{"k": "array", "rows": 3, "cols": 3, "showTotal": True}]),
+              _sub("w = 4c", "c", 6, 4, 0, 24, "wheels"),
+              SC(["Make a square with 4 sticks, each 9 cm.", "Add the 4 sides: 9 + 9 + 9 + 9 = 36."], ["Draw the square; label each side 9.", "P = 4 × 9 = 36 cm."], "“4t means 4 sides of t.”",
+                 [{"k": "equalgroups", "groups": 4, "each": 9}, {"k": "grid", "cols": 9, "rows": 9}]),
+              _write("wheels = 2 × bicycles", "w = 2b", 2, 0, "b"), _sub("c = 4d + 6", "d", 5, 4, 6, 26, "counters"),
+              _write("cost = 3 × visits + 10", "c = 3v + 10", 3, 10, "v")],
     "exit": [_write("cost = 2 × km + 3", "c = 2k + 3", 2, 3, "k"), _sub("c = 9h + 3", "h", 5, 9, 3, 48, "riyals")],
 }, [
     dict(intro="In this box we multiply 7 by 9.", point="7 × 9 is 7 × 10 take away 7: 70 − 7 = 63.", steps=["7 × 10 = 70.", "70 − 7 = 63."],

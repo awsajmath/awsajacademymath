@@ -136,7 +136,7 @@
       "level": "WARN",
       "where": "PK.G.1 Standard pre 6",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of PK_Create_simple_patterns as the lesson has it"
+      "msg": "no number to change: You Do 1 of PK_Create_simple_patterns as the lesson has it"
      },
      {
       "level": "WARN",
@@ -166,7 +166,7 @@
       "level": "WARN",
       "where": "PK.G.1 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Explore_simple_patterns as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Explore_simple_patterns as the lesson has it"
      },
      {
       "level": "WARN",
@@ -190,7 +190,7 @@
       "level": "WARN",
       "where": "PK.G.1 Standard post 6",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Create_simple_patterns as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Create_simple_patterns as the lesson has it"
      }
     ]
    },
@@ -208,6 +208,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
        "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right.",
        "form": "rephrased",
@@ -226,7 +228,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-standard-pre-1.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-pre-1.png",
        "source_lesson": {
         "id": "PK_Compare_size",
         "title": "Compare size",
@@ -244,8 +246,10 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
-       "form_prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -254,22 +258,22 @@
         "1"
        ],
        "paper_answer": "the book",
-       "answer_full": "the book (its side is down)",
+       "answer_full": "the book (its side is down). “The book is heavier than the pencil.”",
        "points": 1,
-       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
-       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-standard-pre-2.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-pre-2.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
         "url": "/lessons/pk-compare-mass/",
         "week": "W03",
         "problem": "Exit ticket 1",
-        "helper": "hands"
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -280,6 +284,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Show the cup that holds more. Say: “The ___ holds more.”",
        "form_prompt": "Show the cup that holds more. Say: “The ___ holds more.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -298,7 +304,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-standard-pre-3.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-pre-3.png",
        "source_lesson": {
         "id": "PK_Compare_capacity",
         "title": "Compare capacity",
@@ -316,6 +322,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Show a pattern. Say: “This is a ___ pattern.”",
        "form_prompt": "Show a pattern. Say: “This is a ___ pattern.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -334,7 +342,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-standard-pre-4.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-pre-4.png",
        "source_lesson": {
         "id": "PK_Explore_simple_patterns",
         "title": "Explore simple patterns",
@@ -352,14 +360,17 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Copy the train. Add the next cube.",
-       "form_prompt": "Copy the train. Add the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Copy the train. Add the next cube.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "accept": [
-        "1"
+        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
        ],
        "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
@@ -370,7 +381,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-standard-pre-5.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-pre-5.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_simple_patterns",
         "title": "Copy and continue simple patterns",
@@ -388,8 +399,10 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Color a pattern. Use these 2 colors.",
-       "form_prompt": "Color a pattern. Use these 2 colors. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Color a pattern. Use 2 colors.",
+       "form_prompt": "Color a pattern. Use 2 colors. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -397,23 +410,23 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "any AB pattern: red, yellow, red, yellow ... “I have used red and yellow to make my pattern.”",
-       "answer_full": "any AB pattern: red, yellow, red, yellow ... “I have used red and yellow to make my pattern.”",
+       "paper_answer": "any AB pattern in 2 colors, e.g. red, blue, red, blue, red, blue",
+       "answer_full": "any AB pattern in 2 colors, e.g. red, blue, red, blue, red, blue",
        "points": 1,
-       "help": "Say: \"Color a pattern. Use these 2 colors.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color a pattern. Use these 2 colors.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Color a pattern. Use 2 colors.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Color a pattern. Use 2 colors.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-standard-pre-6.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-pre-6.png",
        "source_lesson": {
         "id": "PK_Create_simple_patterns",
         "title": "Create simple patterns",
         "url": "/lessons/pk-create-simple-patterns/",
         "week": "W04",
-        "problem": "Exit ticket 1",
-        "helper": "stack"
+        "problem": "You Do 1",
+        "helper": "train"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -433,6 +446,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the big ball.",
        "form_prompt": "Circle the big ball. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -451,7 +466,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-standard-post-1.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-post-1.png",
        "source_lesson": {
         "id": "PK_Compare_size",
         "title": "Compare size",
@@ -469,6 +484,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
        "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -487,7 +504,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-standard-post-2.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-post-2.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -505,6 +522,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the one that holds more.",
        "form_prompt": "Circle the one that holds more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -523,7 +542,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-standard-post-3.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-post-3.png",
        "source_lesson": {
         "id": "PK_Compare_capacity",
         "title": "Compare capacity",
@@ -541,8 +560,10 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Circle the spotted T-shirt.",
-       "form_prompt": "Circle the spotted T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Match the same patterns. Draw a line.",
+       "form_prompt": "Match the same patterns. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -550,23 +571,23 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the spotted T-shirt",
-       "answer_full": "the spotted T-shirt (middle)",
+       "paper_answer": "striped to striped, spotted to spotted, star to star",
+       "answer_full": "striped to striped, spotted to spotted, star to star",
        "points": 1,
-       "help": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Match the same patterns. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match the same patterns. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-standard-post-4.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-post-4.png",
        "source_lesson": {
         "id": "PK_Explore_simple_patterns",
         "title": "Explore simple patterns",
         "url": "/lessons/pk-explore-simple-patterns/",
         "week": "W03",
-        "problem": "You Do 1",
-        "helper": "_w"
+        "problem": "You Do 2",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -577,6 +598,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Color the next cube.",
        "form_prompt": "Color the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -595,7 +618,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-standard-post-5.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-post-5.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_simple_patterns",
         "title": "Copy and continue simple patterns",
@@ -613,32 +636,34 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Color a pattern. Use 2 colors.",
-       "form_prompt": "Color a pattern. Use 2 colors. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle the mistake.",
+       "form_prompt": "Circle the mistake. Which one? Type first, second or third.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "second",
        "accept": [
-        "1"
+        "second"
        ],
-       "paper_answer": "any AB pattern in 2 colors, e.g. red, blue, red, blue, red, blue",
-       "answer_full": "any AB pattern in 2 colors, e.g. red, blue, red, blue, red, blue",
+       "paper_answer": "the second banana in a row",
+       "answer_full": "the second banana in a row (the 5th picture)",
        "points": 1,
-       "help": "Say: \"Color a pattern. Use 2 colors.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color a pattern. Use 2 colors.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the mistake.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the mistake.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-standard-post-6.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-standard-post-6.png",
        "source_lesson": {
         "id": "PK_Create_simple_patterns",
         "title": "Create simple patterns",
         "url": "/lessons/pk-create-simple-patterns/",
         "week": "W04",
-        "problem": "You Do 1",
-        "helper": "train"
+        "problem": "You Do 2",
+        "helper": "row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -773,7 +798,7 @@
       "level": "WARN",
       "where": "PK.G.1 Priority post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of PK_Explore_simple_patterns as the lesson has it"
+      "msg": "no number to change: You Do 2 of PK_Explore_simple_patterns as the lesson has it"
      },
      {
       "level": "WARN",
@@ -803,6 +828,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
        "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right.",
        "form": "rephrased",
@@ -821,7 +848,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-priority-pre-1.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-pre-1.png",
        "source_lesson": {
         "id": "PK_Compare_size",
         "title": "Compare size",
@@ -839,6 +866,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the big ball.",
        "form_prompt": "Circle the big ball. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -857,7 +886,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-priority-pre-2.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-pre-2.png",
        "source_lesson": {
         "id": "PK_Compare_size",
         "title": "Compare size",
@@ -875,8 +904,10 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
-       "form_prompt": "Circle the heavier one.",
+       "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -885,22 +916,22 @@
         "1"
        ],
        "paper_answer": "the book",
-       "answer_full": "the book (its side is down)",
+       "answer_full": "the book (its side is down). “The book is heavier than the pencil.”",
        "points": 1,
-       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
-       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: the child holds a real book and pencil and says: \"The book is heavier than the pencil.\"",
+       "help": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the heavier one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-priority-pre-3.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-pre-3.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
         "url": "/lessons/pk-compare-mass/",
         "week": "W03",
         "problem": "Exit ticket 1",
-        "helper": "hands"
+        "helper": "_w"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -911,6 +942,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
        "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -929,7 +962,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-priority-pre-4.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-pre-4.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -947,6 +980,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Show a pattern. Say: “This is a ___ pattern.”",
        "form_prompt": "Show a pattern. Say: “This is a ___ pattern.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -965,7 +1000,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-priority-pre-5.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-pre-5.png",
        "source_lesson": {
         "id": "PK_Explore_simple_patterns",
         "title": "Explore simple patterns",
@@ -983,14 +1018,17 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Copy the train. Add the next cube.",
-       "form_prompt": "Copy the train. Add the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Copy the train. Add the next cube.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "accept": [
-        "1"
+        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
        ],
        "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
@@ -1001,7 +1039,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-priority-pre-6.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-pre-6.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_simple_patterns",
         "title": "Copy and continue simple patterns",
@@ -1019,7 +1057,7 @@
      "name": "Post-assessment",
      "paper": "pk-compare-size-mass-capacity-patterns/priority-post.pdf",
      "key": "pk-compare-size-mass-capacity-patterns/priority-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 7,
      "items": [
       {
@@ -1028,6 +1066,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the small camel.",
        "form_prompt": "Circle the small camel. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1046,7 +1086,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-priority-post-1.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-post-1.png",
        "source_lesson": {
         "id": "PK_Compare_size",
         "title": "Compare size",
@@ -1064,6 +1104,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Match each bear to its cup. Draw a line.",
        "form_prompt": "Match each bear to its cup. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1082,7 +1124,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-priority-post-2.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-post-2.png",
        "source_lesson": {
         "id": "PK_Compare_size",
         "title": "Compare size",
@@ -1100,6 +1142,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the lighter one.",
        "form_prompt": "Circle the lighter one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1118,7 +1162,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-priority-post-3.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-post-3.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -1136,6 +1180,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the heavier one.",
        "form_prompt": "Circle the heavier one. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1154,7 +1200,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-priority-post-4.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-post-4.png",
        "source_lesson": {
         "id": "PK_Compare_mass",
         "title": "Compare mass",
@@ -1172,8 +1218,10 @@
        "ccss": [
         "K.MD.A.2"
        ],
-       "prompt": "Circle the spotted T-shirt.",
-       "form_prompt": "Circle the spotted T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Match the same patterns. Draw a line.",
+       "form_prompt": "Match the same patterns. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1181,23 +1229,23 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the spotted T-shirt",
-       "answer_full": "the spotted T-shirt (middle)",
+       "paper_answer": "striped to striped, spotted to spotted, star to star",
+       "answer_full": "striped to striped, spotted to spotted, star to star",
        "points": 1,
-       "help": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the spotted T-shirt.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Match the same patterns. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Match the same patterns. Draw a line.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-priority-post-5.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-post-5.png",
        "source_lesson": {
         "id": "PK_Explore_simple_patterns",
         "title": "Explore simple patterns",
         "url": "/lessons/pk-explore-simple-patterns/",
         "week": "W04",
-        "problem": "You Do 1",
-        "helper": "_w"
+        "problem": "You Do 2",
+        "helper": "match"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1208,6 +1256,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Color the next cube.",
        "form_prompt": "Color the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1226,7 +1276,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-priority-post-6.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-priority-post-6.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_simple_patterns",
         "title": "Copy and continue simple patterns",
@@ -1275,7 +1325,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 20,
+    "warn": 18,
     "findings": [
      {
       "level": "WARN",
@@ -1300,12 +1350,6 @@
       "where": "PK.G.1 Essential pre 3",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of PK_Explore_simple_patterns as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "PK.G.1 Essential pre 4",
-      "rule": "ccss",
-      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
      },
      {
       "level": "WARN",
@@ -1364,12 +1408,6 @@
      {
       "level": "WARN",
       "where": "PK.G.1 Essential post 4",
-      "rule": "ccss",
-      "msg": "K.MD.A.2: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "PK.G.1 Essential post 4",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of PK_Explore_simple_patterns as the lesson has it"
      },
@@ -1413,6 +1451,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.”",
        "form_prompt": "Show the bigger one. Show the smaller one. Say: “The ___ is bigger than the ___.” Which one? Type left, middle or right.",
        "form": "rephrased",
@@ -1431,7 +1471,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-essential-pre-1.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-pre-1.png",
        "source_lesson": {
         "id": "PK_Compare_size",
         "title": "Compare size",
@@ -1449,6 +1489,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the big ball.",
        "form_prompt": "Circle the big ball. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1467,7 +1509,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-essential-pre-2.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-pre-2.png",
        "source_lesson": {
         "id": "PK_Compare_size",
         "title": "Compare size",
@@ -1485,6 +1527,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Show a pattern. Say: “This is a ___ pattern.”",
        "form_prompt": "Show a pattern. Say: “This is a ___ pattern.” (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1503,7 +1547,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-essential-pre-3.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-pre-3.png",
        "source_lesson": {
         "id": "PK_Explore_simple_patterns",
         "title": "Explore simple patterns",
@@ -1519,8 +1563,10 @@
        "id": "PK_G_1-essential-pre-4",
        "n": 4,
        "ccss": [
-        "K.MD.A.2"
+        "K.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "K.MD.B.3",
        "prompt": "Circle the spotted T-shirt.",
        "form_prompt": "Circle the spotted T-shirt. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1539,7 +1585,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-essential-pre-4.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-pre-4.png",
        "source_lesson": {
         "id": "PK_Explore_simple_patterns",
         "title": "Explore simple patterns",
@@ -1557,14 +1603,17 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Copy the train. Add the next cube.",
-       "form_prompt": "Copy the train. Add the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "Copy the train. Add the next cube.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "accept": [
-        "1"
+        "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
+        "blue, yellow, blue, yellow, then blue. “the blue comes next.”"
        ],
        "paper_answer": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
        "answer_full": "blue, yellow, blue, yellow, then blue. “The blue comes next.”",
@@ -1575,7 +1624,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-essential-pre-5.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-pre-5.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_simple_patterns",
         "title": "Copy and continue simple patterns",
@@ -1593,6 +1642,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Color the next cube.",
        "form_prompt": "Color the next cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1611,7 +1662,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-essential-pre-6.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-pre-6.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_simple_patterns",
         "title": "Copy and continue simple patterns",
@@ -1629,7 +1680,7 @@
      "name": "Post-assessment",
      "paper": "pk-compare-size-mass-capacity-patterns/essential-post.pdf",
      "key": "pk-compare-size-mass-capacity-patterns/essential-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 7,
      "items": [
       {
@@ -1638,6 +1689,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle the small camel.",
        "form_prompt": "Circle the small camel. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1656,7 +1709,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-essential-post-1.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-post-1.png",
        "source_lesson": {
         "id": "PK_Compare_size",
         "title": "Compare size",
@@ -1674,6 +1727,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Match each bear to its cup. Draw a line.",
        "form_prompt": "Match each bear to its cup. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1692,7 +1747,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-essential-post-2.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-post-2.png",
        "source_lesson": {
         "id": "PK_Compare_size",
         "title": "Compare size",
@@ -1710,6 +1765,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Match the same patterns. Draw a line.",
        "form_prompt": "Match the same patterns. Draw a line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1728,7 +1785,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-essential-post-3.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-post-3.png",
        "source_lesson": {
         "id": "PK_Explore_simple_patterns",
         "title": "Explore simple patterns",
@@ -1744,8 +1801,10 @@
        "id": "PK_G_1-essential-post-4",
        "n": 4,
        "ccss": [
-        "K.MD.A.2"
+        "K.MD.B.3"
        ],
+       "review": false,
+       "ccss_label": "K.MD.B.3",
        "prompt": "Circle the check pattern.",
        "form_prompt": "Circle the check pattern. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1764,7 +1823,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-essential-post-4.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-post-4.png",
        "source_lesson": {
         "id": "PK_Explore_simple_patterns",
         "title": "Explore simple patterns",
@@ -1782,6 +1841,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Circle what comes next.",
        "form_prompt": "Circle what comes next. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1800,7 +1861,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-essential-post-5.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-post-5.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_simple_patterns",
         "title": "Copy and continue simple patterns",
@@ -1818,6 +1879,8 @@
        "ccss": [
         "K.MD.A.2"
        ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
        "prompt": "Color to copy the pattern.",
        "form_prompt": "Color to copy the pattern. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -1836,7 +1899,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/paper/PK_G_1-essential-post-6.png",
+       "image": "/lessons/tests/pk-compare-size-mass-capacity-patterns/img/PK_G_1-essential-post-6.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_simple_patterns",
         "title": "Copy and continue simple patterns",
@@ -1852,5 +1915,30 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [],
+  "mode": null,
+  "stop_rule": null,
+  "thin": true,
+  "notes": [
+   "PK4: no grade below, so no Part 1."
+  ],
+  "none_why": null,
+  "skills": [],
+  "gate": {
+   "fail": 0,
+   "warn": 1,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "PK.G.1 Part 1",
+     "rule": "thin",
+     "msg": "PK4: no grade below, so no Part 1."
+    }
+   ]
+  },
+  "items": []
  }
 }

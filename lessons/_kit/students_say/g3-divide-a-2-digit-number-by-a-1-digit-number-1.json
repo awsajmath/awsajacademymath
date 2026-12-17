@@ -1,14 +1,14 @@
 {
  "slug": "g3-divide-a-2-digit-number-by-a-1-digit-number-1",
  "scripts": {
-  "42e6c89360": "I add the *tens*, / then the ones. | 40 + 30 = 70. / 6 + 8 = 14. / 70 + 14 = [84].",
+  "a25db8178a": "I add the *ones*, / then the tens. | 6 + 8 = 14. / 40 + 30 = 70. / 70 + 14 = [84].",
   "652afba96e": "The digit's *place* / gives its value. | 3 hundreds, 4 tens, 2 ones / is [342].",
   "517e5f59d5": "The parts are / the *same size*. / The denominator stays. | 1 fifth + 2 fifths / = [3 fifths].",
   "f840e74d59": "I count the *greatest* coin first, / then count on. | 50, 75, 85, 95. / The total is [95] dh.",
   "dddd647c57": "84 is *8 tens* / and 4 ones. | 84 = 80 + [4].",
   "55ecfe7a4c": "80 is *8 tens*. / I know 8 ÷ 4 = 2. | 8 tens ÷ 4 / = [2] tens. / 80 ÷ 4 = [20].",
   "3cf391a2c0": "10 ones make / *1 ten*. | 1 ten = [10] ones.",
-  "5caba39e6a": "*Divide* is sharing equally. / Share the tens first, / then the ones. | A ten is left? / I [exchange] it / for [10 ones] and share.",
+  "5caba39e6a": "*Divide* is sharing equally. / Tens first, then ones. | A ten is left? / I [exchange] it / for [10 ones] and share.",
   "8bc43c275a": "I share the *tens* first, / then the ones. / One row is the answer. | 8 tens ÷ 4 = [2] tens. / 4 ones ÷ 4 = [1] one. / 84 ÷ 4 = [21].",
   "5ed99820b1": "1 ten is left. / I *exchange* it / for 10 ones. | 9 tens: [2] tens each. / 16 ones: [4] each. / 96 ÷ 4 = [24].",
   "12e212c183": "2 tens are left. / I *exchange* them / for 20 ones. | 5 tens: [1] ten each. / 21 ones: [7] each. / 51 ÷ 3 = [17].",

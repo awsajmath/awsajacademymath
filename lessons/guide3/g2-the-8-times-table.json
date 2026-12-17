@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we count in 8s and use the 8 times-table.", "ask": "What comes after 8, 16, 24?", "look_for": {"right": "32", "mistake": "Writes 31: loses count when adding 8."}},
   {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 7 × 2?", "look_for": {"right": "1: 14 · 2: 4 · 3: 15 · 4: 37", "mistake": "Writes 9 for 7 × 2: adds."}},
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What is 83 − 46?", "look_for": {"right": "1: 14 · 2: 4 · 3: 15 · 4: 37", "mistake": "Writes 43 for 83 − 46: does 6 − 3."}},
-  {"n": 4, "say": "Look at our path: today we count in 8s.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to use the 5 and 10 times-tables and see how they are linked.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 4, "say": "Look at our path: today we count in 8s.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to divide by 10 to find how many groups of 10.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 2 × 8?", "look_for": {"right": "5: 16 · 6: 2 · 7: 16", "mistake": "Writes 10 for 2 × 8: adds."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is 16 ÷ 8?", "look_for": {"right": "5: 16 · 6: 2 · 7: 16", "mistake": "Writes 8 for 16 ÷ 8: the size of each group."}},
   {"n": 7, "say": "Each 8s number is double the 4s number.", "ask": "If 3 × 4 = 12, what is 3 × 8?", "look_for": {"right": "24, because double 12 is 24.", "mistake": "Adds 4 instead of doubling: says 16."}},

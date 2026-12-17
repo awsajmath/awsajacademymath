@@ -15,7 +15,7 @@
   "c85f15206c": "I look in *1 ring*. | For every [2] red, / there are [3] blue.",
   "e7449a570e": "For every 1 horse, / there are 4 birds. / I *multiply* by 4. | 2 × 4 = [8]. / 3 × 4 = [12].",
   "d3c7d86968": "A ratio is *multiplying*, / not 1 more. | 3 red, 6 blue. / For every [1] red, / there are [2] blue.",
-  "eb47ad8d7c": "I divide *both* by the same number. / The ratio stays the same. | For every 1 triangle, / there are [4] circles. / I circle [a].",
+  "eb47ad8d7c": "2 triangles, 8 circles. / I divide *both* by 2. | For every [1] triangle, / there are [4] circles. / I circle [a].",
   "2fa5bcaf71": "I look in *1 ring*. | For every [1] red, / there are [3] yellow.",
   "22b9f8a3a4": "A *ratio* can be said 2 ways. / For every 5 blue, / there are 2 green. | For every [2] green, / there are [5] blue.",
   "2bc5045378": "5 is a *common factor*. / 10 ÷ 5 = 2. / 5 ÷ 5 = 1. | For every [2] purple, / there is [1] green.",
@@ -24,7 +24,7 @@
   "6c016b75f8": "Each group is 1 red / and *3 green*. | 12 ÷ 3 = [4] groups. / There are [4] red cubes.",
   "2b73d934bd": "I ring *equal groups*: / 1 star and 2 circles. | For every [1] star, / there are [2] circles.",
   "95f97e5589": "For every 1 red, / there are 3 green. / I *multiply* by 3. | 2 × 3 = [6]. / 3 × 3 = [9]. / 4 × 3 = [12].",
-  "b453b28aed": "6 is a *common factor*. / I divide both by 6. | 12 ÷ 6 = [2] purple. / 6 ÷ 6 = [1] green. / Tiny is [True].",
+  "b453b28aed": "I divide both by *6*. | 12 ÷ 6 = [2] purple. / 6 ÷ 6 = [1] green. / Tiny is [right].",
   "62c8535bd0": "6 is the greatest *common factor*. / 18 ÷ 6 = 3. / 12 ÷ 6 = 2. | For every [3] boys, / there are [2] girls."
  }
 }

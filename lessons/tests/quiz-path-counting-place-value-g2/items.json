@@ -1,0 +1,1484 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "G2",
+ "slug": "quiz-path-counting-place-value-g2",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Counting and place value pathway · review day",
+     "paper": "quiz-path-counting-place-value-g2/w01.pdf",
+     "key": "quiz-path-counting-place-value-g2/w01-key.pdf",
+     "html": "quiz-path-counting-place-value-g2/w01.html",
+     "key_html": "quiz-path-counting-place-value-g2/w01-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-represent-numbers-to-100",
+       "id": "G2_Represent_numbers_to_100",
+       "title": "Represent numbers to 100"
+      },
+      {
+       "slug": "g2-partition-numbers-to-100",
+       "id": "G2_Partition_numbers_to_100",
+       "title": "Partition numbers to 100"
+      },
+      {
+       "slug": "g2-hundreds",
+       "id": "G2_Hundreds",
+       "title": "Hundreds"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g2 W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g2 W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g2 W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g2 W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 1
+     },
+     "items": [
+      {
+       "id": "quiz-path-counting-place-value-g2-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "Count the tens and ones.",
+       "form_prompt": "Count the tens and ones. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "56",
+       "accept": [
+        "56"
+       ],
+       "paper_answer": "56",
+       "answer_full": "56",
+       "points": 1,
+       "help": "Count the tens and ones. What is the number?",
+       "read_aloud": "Count the tens and ones. What is the number?",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_100",
+        "title": "Represent numbers to 100",
+        "url": "/lessons/g2-represent-numbers-to-100/",
+        "slug": "g2-represent-numbers-to-100",
+        "week": "Week 1",
+        "problem": "You Do 1",
+        "helper": "tens_rods"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "Write the number.",
+       "form_prompt": "Write the number. The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "64",
+       "accept": [
+        "64"
+       ],
+       "paper_answer": "64",
+       "answer_full": "64",
+       "points": 1,
+       "help": "Write the number. What is the number?",
+       "read_aloud": "Write the number. What is the number?",
+       "model_boxes": false,
+       "answer_line": "The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_100",
+        "title": "Represent numbers to 100",
+        "url": "/lessons/g2-represent-numbers-to-100/",
+        "slug": "g2-represent-numbers-to-100",
+        "week": "Week 1",
+        "problem": "You Do 3",
+        "helper": "ld"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Find the whole.",
+       "form_prompt": "Find the whole. 50 + 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "54",
+       "accept": [
+        "54"
+       ],
+       "paper_answer": "54",
+       "answer_full": "54",
+       "points": 1,
+       "help": "Find the whole. What is 50 plus 4?",
+       "read_aloud": "Find the whole. What is 50 plus 4?",
+       "model_boxes": false,
+       "answer_line": "50 + 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g2-partition-numbers-to-100/",
+        "slug": "g2-partition-numbers-to-100",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "pwb"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "70": "50",
+        "74": "54"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.NBT.B.2"
+       ],
+       "prompt": "Find the whole.",
+       "form_prompt": "Find the whole. 90 + 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "94",
+       "accept": [
+        "94"
+       ],
+       "paper_answer": "94",
+       "answer_full": "94",
+       "points": 1,
+       "help": "Find the whole. What is 90 plus 4?",
+       "read_aloud": "Find the whole. What is 90 plus 4?",
+       "model_boxes": false,
+       "answer_line": "90 + 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_100",
+        "title": "Partition numbers to 100",
+        "url": "/lessons/g2-partition-numbers-to-100/",
+        "slug": "g2-partition-numbers-to-100",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "pwb"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "70": "90",
+        "74": "94"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "Mo counts: 8 hundred, 9 hundred, 10 hundred. What is 10 hundred?",
+       "form_prompt": "Mo counts: 8 hundred, 9 hundred, 10 hundred. What is 10 hundred? 10 hundred is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1,000",
+       "accept": [
+        "1,000",
+        "1000"
+       ],
+       "paper_answer": "1,000",
+       "answer_full": "1,000",
+       "points": 1,
+       "help": "Mo counts: 8 hundred, 9 hundred, 10 hundred. What is 10 hundred?",
+       "read_aloud": "Mo counts: 8 hundred, 9 hundred, 10 hundred. What is 10 hundred?",
+       "model_boxes": false,
+       "answer_line": "10 hundred is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Hundreds",
+        "title": "Hundreds",
+        "url": "/lessons/g2-hundreds/",
+        "slug": "g2-hundreds",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "speech"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "What number is shown?",
+       "form_prompt": "What number is shown?",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "300",
+       "accept": [
+        "300"
+       ],
+       "paper_answer": "300",
+       "answer_full": "300",
+       "points": 1,
+       "help": "What number is shown? What number is missing in box?",
+       "read_aloud": "What number is shown? What number is missing in box?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_Hundreds",
+        "title": "Hundreds",
+        "url": "/lessons/g2-hundreds/",
+        "slug": "g2-hundreds",
+        "week": "Week 1",
+        "problem": "You Do 2",
+        "helper": "flats"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w02": {
+     "name": "Week 2 quiz",
+     "week": 2,
+     "unit_week": 2,
+     "block": null,
+     "subtitle": "Counting and place value pathway · review day",
+     "paper": "quiz-path-counting-place-value-g2/w02.pdf",
+     "key": "quiz-path-counting-place-value-g2/w02-key.pdf",
+     "html": "quiz-path-counting-place-value-g2/w02.html",
+     "key_html": "quiz-path-counting-place-value-g2/w02-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-represent-numbers-to-1000",
+       "id": "G2_Represent_numbers_to_1000",
+       "title": "Represent numbers to 1,000"
+      },
+      {
+       "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+       "id": "G2_Read_write_numbers_to_1000",
+       "title": "Read and write numbers to 1,000 in words, numerals and expanded form"
+      },
+      {
+       "slug": "g2-partition-numbers-to-1000",
+       "id": "G2_Partition_numbers_to_1000",
+       "title": "Partition numbers to 1,000"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g2 W02 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g2 W02 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g2 W02 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g2 W02 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g2 W02 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g2 W02 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-counting-place-value-g2-w02-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "What number is shown?",
+       "form_prompt": "What number is shown? (a) ___ hundreds (b) ___ tens (c) ___ ones The number is (d) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 5; 8; 258",
+       "accept": [
+        "2; 5; 8; 258",
+        "2, 5, 8, 258"
+       ],
+       "paper_answer": "2 hundreds 5 tens 8 ones",
+       "answer_full": "2 hundreds 5 tens 8 ones. The number is 258",
+       "points": 1,
+       "help": "What number is shown? What is the number?",
+       "read_aloud": "What number is shown? What is the number?",
+       "model_boxes": false,
+       "answer_line": "___ hundreds ___ tens ___ ones The number is ___ .",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w02.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g2-represent-numbers-to-1000/",
+        "slug": "g2-represent-numbers-to-1000",
+        "week": "Week 2",
+        "problem": "Exit ticket 1",
+        "helper": "B10"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w02-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Draw base 10 to show 307.",
+       "form_prompt": "Draw base 10 to show 307. ___ tens",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3 hundreds, 0",
+       "accept": [
+        "3 hundreds, 0"
+       ],
+       "paper_answer": "3 hundreds, 0 tens, 7 ones",
+       "answer_full": "3 hundreds, 0 tens, 7 ones (0 tens)",
+       "points": 1,
+       "help": "Draw base 10 to show 307. How many tens?",
+       "read_aloud": "Draw base 10 to show 307. How many tens?",
+       "model_boxes": true,
+       "answer_line": "___ tens",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w02.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g2-represent-numbers-to-1000/",
+        "slug": "g2-represent-numbers-to-1000",
+        "week": "Week 2",
+        "problem": "Exit ticket 2",
+        "helper": "pv3"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w02-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.3"
+       ],
+       "prompt": "Write the numeral.",
+       "form_prompt": "Write the numeral.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "153",
+       "accept": [
+        "153"
+       ],
+       "paper_answer": "153",
+       "answer_full": "153",
+       "points": 1,
+       "help": "Write the numeral. What number is missing in box?",
+       "read_aloud": "Write the numeral. What number is missing in box?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w02.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Read_write_numbers_to_1000",
+        "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+        "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
+        "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+        "week": "Week 2",
+        "problem": "You Do 1",
+        "helper": "pv_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.3"
+       ],
+       "prompt": "1. Write 359 in expanded form. 2. Write it in words.",
+       "form_prompt": "1. Write 359 in expanded form. 2. Write it in words. (a) ___ + (b) ___ + (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "300; 50; 9",
+       "accept": [
+        "300; 50; 9",
+        "300, 50, 9"
+       ],
+       "paper_answer": "300 + 50 + 9",
+       "answer_full": "300 + 50 + 9 · three hundred fifty-nine",
+       "points": 1,
+       "help": "1. Write 359 in expanded form. 2. Write it in words. What numbers are missing in the number sentence?",
+       "read_aloud": "1. Write 359 in expanded form. 2. Write it in words. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "teacher",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Read_write_numbers_to_1000",
+        "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+        "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
+        "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form",
+        "week": "Week 2",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w02-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 673 = 600 + ___ + 3",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "70",
+       "accept": [
+        "70"
+       ],
+       "paper_answer": "70",
+       "answer_full": "70",
+       "points": 1,
+       "help": "Complete. What number is missing in 673 equals 600 plus box plus 3?",
+       "read_aloud": "Complete. What number is missing in 673 equals 600 plus box plus 3?",
+       "model_boxes": false,
+       "answer_line": "673 = 600 + ___ + 3",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g2-partition-numbers-to-1000/",
+        "slug": "g2-partition-numbers-to-1000",
+        "week": "Week 2",
+        "problem": "You Do 4",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w02-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "prompt": "Write the value of the 3.",
+       "form_prompt": "Write the value of the 3. 137: (a) ___ 390: (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "30; 300",
+       "accept": [
+        "30; 300",
+        "30, 300"
+       ],
+       "paper_answer": "300",
+       "answer_full": "30 · 300",
+       "points": 1,
+       "help": "Write the value of the 3.",
+       "read_aloud": "Write the value of the 3.",
+       "model_boxes": false,
+       "answer_line": "137: ___ 390: ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Partition_numbers_to_1000",
+        "title": "Partition numbers to 1,000",
+        "url": "/lessons/g2-partition-numbers-to-1000/",
+        "slug": "g2-partition-numbers-to-1000",
+        "week": "Week 2",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w03": {
+     "name": "Week 3 quiz",
+     "week": 3,
+     "unit_week": 3,
+     "block": null,
+     "subtitle": "Counting and place value pathway · review day",
+     "paper": "quiz-path-counting-place-value-g2/w03.pdf",
+     "key": "quiz-path-counting-place-value-g2/w03-key.pdf",
+     "html": "quiz-path-counting-place-value-g2/w03.html",
+     "key_html": "quiz-path-counting-place-value-g2/w03-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-hundreds-tens-and-ones",
+       "id": "G2_Hundreds_tens_and_ones",
+       "title": "Hundreds, tens and ones"
+      },
+      {
+       "slug": "g2-find-1-10-or-100-more-or-less",
+       "id": "G2_Find_1_10_or_100_more_or_less",
+       "title": "Find 1, 10 or 100 more or less"
+      },
+      {
+       "slug": "g2-compare-numbers-to-1000",
+       "id": "G2_Compare_numbers_to_1000",
+       "title": "Compare numbers to 1,000"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 4,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g2 W03 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g2 W03 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g2 W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g2 W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-counting-place-value-g2-w03-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. (a) ___ hundreds (b) ___ tens (c) ___ ones The number is (d) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5; 2; 8; 528",
+       "accept": [
+        "5; 2; 8; 528",
+        "5, 2, 8, 528"
+       ],
+       "paper_answer": "5 hundreds 2 tens 8 ones",
+       "answer_full": "5 hundreds 2 tens 8 ones. The number is 528",
+       "points": 1,
+       "help": "Complete. What is the number?",
+       "read_aloud": "Complete. What is the number?",
+       "model_boxes": false,
+       "answer_line": "___ hundreds ___ tens ___ ones The number is ___ .",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w03.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Hundreds_tens_and_ones",
+        "title": "Hundreds, tens and ones",
+        "url": "/lessons/g2-hundreds-tens-and-ones/",
+        "slug": "g2-hundreds-tens-and-ones",
+        "week": "Week 3",
+        "problem": "Exit ticket 1",
+        "helper": "pv3"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w03-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.",
+       "form_prompt": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No. Yes No The number is ___ .",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "326",
+       "accept": [
+        "326"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. The number is 326",
+       "points": 1,
+       "help": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No. What is the number?",
+       "read_aloud": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No. What is the number?",
+       "model_boxes": false,
+       "answer_line": "Yes No The number is ___ .",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w03.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Hundreds_tens_and_ones",
+        "title": "Hundreds, tens and ones",
+        "url": "/lessons/g2-hundreds-tens-and-ones/",
+        "slug": "g2-hundreds-tens-and-ones",
+        "week": "Week 3",
+        "problem": "Exit ticket 2",
+        "helper": "speech"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w03-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.B.8"
+       ],
+       "prompt": "What is 1 more than 325?",
+       "form_prompt": "What is 1 more than 325? 1 more: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "326",
+       "accept": [
+        "326"
+       ],
+       "paper_answer": "326",
+       "answer_full": "326",
+       "points": 1,
+       "help": "What is 1 more than 325?",
+       "read_aloud": "What is 1 more than 325?",
+       "model_boxes": false,
+       "answer_line": "1 more: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w03.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Find_1_10_or_100_more_or_less",
+        "title": "Find 1, 10 or 100 more or less",
+        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
+        "slug": "g2-find-1-10-or-100-more-or-less",
+        "week": "Week 3",
+        "problem": "You Do 1",
+        "helper": "hto_chart"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w03-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.B.8"
+       ],
+       "prompt": "What is 10 less than 547?",
+       "form_prompt": "What is 10 less than 547? 10 less: ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "537",
+       "accept": [
+        "537"
+       ],
+       "paper_answer": "537",
+       "answer_full": "537",
+       "points": 1,
+       "help": "What is 10 less than 547?",
+       "read_aloud": "What is 10 less than 547?",
+       "model_boxes": false,
+       "answer_line": "10 less: ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w03.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Find_1_10_or_100_more_or_less",
+        "title": "Find 1, 10 or 100 more or less",
+        "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
+        "slug": "g2-find-1-10-or-100-more-or-less",
+        "week": "Week 3",
+        "problem": "You Do 2",
+        "helper": "base10_hto"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w03-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 957 ___ 947",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": ">",
+       "accept": [
+        ">"
+       ],
+       "paper_answer": "957 > 947",
+       "answer_full": "957 > 947",
+       "points": 1,
+       "help": "Write <, > or =. Which sign goes between 957 and 947: greater than, less than or equal to?",
+       "read_aloud": "Write <, > or =. Which sign goes between 957 and 947: greater than, less than or equal to?",
+       "model_boxes": false,
+       "answer_line": "957 ___ 947",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "slug": "g2-compare-numbers-to-1000",
+        "week": "Week 3",
+        "problem": "You Do 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "747": "947",
+        "757": "957"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w03-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "=",
+       "answer_full": "= (400 + 60 + 3 = 463)",
+       "points": 1,
+       "help": "Write <, > or =. What number is missing in 463 box?",
+       "read_aloud": "Write <, > or =. What number is missing in 463 box?",
+       "model_boxes": false,
+       "answer_line": "463 ___ 400 + 60 + 3",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "slug": "g2-compare-numbers-to-1000",
+        "week": "Week 3",
+        "problem": "You Do 6",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "2": "3",
+        "90": "60",
+        "300": "400",
+        "392": "463"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    },
+    "w04": {
+     "name": "Week 4 quiz",
+     "week": 4,
+     "unit_week": 4,
+     "block": null,
+     "subtitle": "Counting and place value pathway · review day",
+     "paper": "quiz-path-counting-place-value-g2/w04.pdf",
+     "key": "quiz-path-counting-place-value-g2/w04-key.pdf",
+     "html": "quiz-path-counting-place-value-g2/w04.html",
+     "key_html": "quiz-path-counting-place-value-g2/w04-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g2-number-line-to-1000",
+       "id": "G2_Number_line_to_1000",
+       "title": "Number line to 1,000"
+      },
+      {
+       "slug": "g2-estimate-on-a-number-line-to-1000",
+       "id": "G2_Estimate_on_a_number_line_to_1000",
+       "title": "Estimate on a number line to 1,000"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 2,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g2 W04 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-counting-place-value-g2 W04 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 2
+     },
+     "items": [
+      {
+       "id": "quiz-path-counting-place-value-g2-w04-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Write the missing numbers.",
+       "form_prompt": "Write the missing numbers. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "140; 170",
+       "accept": [
+        "140; 170",
+        "140, 170"
+       ],
+       "paper_answer": "140 and 170",
+       "answer_full": "140 and 170",
+       "points": 1,
+       "help": "Write the missing numbers.",
+       "read_aloud": "Write the missing numbers.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w04.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "slug": "g2-number-line-to-1000",
+        "week": "Week 4",
+        "problem": "You Do 2",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "130": "140",
+        "180": "170"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w04-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Write the missing numbers.",
+       "form_prompt": "Write the missing numbers. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "140; 160",
+       "accept": [
+        "140; 160",
+        "140, 160"
+       ],
+       "paper_answer": "140 and 160",
+       "answer_full": "140 and 160",
+       "points": 1,
+       "help": "Write the missing numbers.",
+       "read_aloud": "Write the missing numbers.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w04.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "slug": "g2-number-line-to-1000",
+        "week": "Week 4",
+        "problem": "You Do 2",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "130": "140",
+        "180": "160"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w04-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Complete.",
+       "form_prompt": "Complete. Each interval is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "10",
+       "accept": [
+        "10"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10",
+       "points": 1,
+       "help": "Complete. What is each interval?",
+       "read_aloud": "Complete. What is each interval?",
+       "model_boxes": false,
+       "answer_line": "Each interval is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w04.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "slug": "g2-number-line-to-1000",
+        "week": "Week 4",
+        "problem": "You Do 5",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w04-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Circle the closer number.",
+       "form_prompt": "Circle the closer number. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "400",
+       "accept": [
+        "400"
+       ],
+       "paper_answer": "400",
+       "answer_full": "400 (the arrow is at 420)",
+       "points": 1,
+       "help": "Circle the closer number.",
+       "read_aloud": "Circle the closer number.",
+       "model_boxes": false,
+       "answer_line": "The arrow is closer to 400 / 500",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w04.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "slug": "g2-estimate-on-a-number-line-to-1000",
+        "week": "Week 4",
+        "problem": "You Do 4",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "300": "400",
+        "320": "420",
+        "400": "500"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w04-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Circle the closer number.",
+       "form_prompt": "Circle the closer number. How many do you circle? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "200",
+       "accept": [
+        "200"
+       ],
+       "paper_answer": "200",
+       "answer_full": "200 (the arrow is at 220)",
+       "points": 1,
+       "help": "Circle the closer number.",
+       "read_aloud": "Circle the closer number.",
+       "model_boxes": false,
+       "answer_line": "The arrow is closer to 200 / 300",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w04.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "slug": "g2-estimate-on-a-number-line-to-1000",
+        "week": "Week 4",
+        "problem": "You Do 4",
+        "helper": "nl"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "300": "200",
+        "320": "220",
+        "400": "300"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w04-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "prompt": "Estimate where 250 belongs. Draw an arrow.",
+       "form_prompt": "Estimate where 250 belongs. Draw an arrow.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "Less than halfway: halfway between 0 and 500",
+       "accept": [
+        "Less than halfway: halfway between 0 and 500",
+        "less than halfway: halfway between 0 and 500"
+       ],
+       "paper_answer": "Less than halfway: halfway between 0 and 500",
+       "answer_full": "Less than halfway: halfway between 0 and 500 (a quarter of the way). It is an estimate because 250 is between the marks.",
+       "points": 1,
+       "help": "Estimate where 250 belongs. Draw an arrow.",
+       "read_aloud": "Estimate where 250 belongs. Draw an arrow.",
+       "model_boxes": false,
+       "answer_line": "250 is more / less than halfway.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w04.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "slug": "g2-estimate-on-a-number-line-to-1000",
+        "week": "Week 4",
+        "problem": "Exit ticket 2",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "counting-place-value",
+ "strand_name": "Counting and Place Value",
+ "lessons_per_week": 3,
+ "skipped_optional": [
+  "g2-flexible-partitioning-of-numbers-to-1000",
+  "g2-order-numbers-to-1000",
+  "g2-count-in-50s",
+  "g2-number-line-to-100"
+ ],
+ "left_out": []
+}

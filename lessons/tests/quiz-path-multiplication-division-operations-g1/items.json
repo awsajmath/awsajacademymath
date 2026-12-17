@@ -1,0 +1,240 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "G1",
+ "slug": "quiz-path-multiplication-division-operations-g1",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Multiplication and division pathway · review day",
+     "paper": "quiz-path-multiplication-division-operations-g1/w01.pdf",
+     "key": "quiz-path-multiplication-division-operations-g1/w01-key.pdf",
+     "html": "quiz-path-multiplication-division-operations-g1/w01.html",
+     "key_html": "quiz-path-multiplication-division-operations-g1/w01-key.html",
+     "pages": 1,
+     "minutes": 4,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g1-doubling-and-halving",
+       "id": "G1_Doubling_and_halving",
+       "title": "Doubling and halving"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 5,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g1 W01",
+        "rule": "count",
+        "msg": "only 3 questions"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g1 W01",
+        "rule": "count",
+        "msg": "3 questions (pathway: 6)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g1 W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g1 W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-multiplication-division-operations-g1 W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-multiplication-division-operations-g1-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Draw counters to show half of 14.",
+       "form_prompt": "Draw counters to show half of 14. Half of 14 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "7 in each box",
+       "answer_full": "7 in each box. Half of 14 = 7",
+       "points": 1,
+       "help": "Draw counters to show half of 14.",
+       "read_aloud": "Draw counters to show half of 14.",
+       "model_boxes": false,
+       "answer_line": "Half of 14 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g1/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G1_Doubling_and_halving",
+        "title": "Doubling and halving",
+        "url": "/lessons/g1-doubling-and-halving/",
+        "slug": "g1-doubling-and-halving",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "pair"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g1-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Draw counters to show half of 8.",
+       "form_prompt": "Draw counters to show half of 8. 8 ÷ 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 in each box",
+       "answer_full": "4 in each box. 8 ÷ 2 = 4",
+       "points": 1,
+       "help": "Draw counters to show half of 8. What is 8 divided by 2?",
+       "read_aloud": "Draw counters to show half of 8. What is 8 divided by 2?",
+       "model_boxes": false,
+       "answer_line": "8 ÷ 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g1/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G1_Doubling_and_halving",
+        "title": "Doubling and halving",
+        "url": "/lessons/g1-doubling-and-halving/",
+        "slug": "g1-doubling-and-halving",
+        "week": "Week 1",
+        "problem": "You Do 3",
+        "helper": "pair"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-multiplication-division-operations-g1-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "prompt": "Max says half of 12 is 10. Is Max correct? Circle Yes or No.",
+       "form_prompt": "Max says half of 12 is 10. Is Max correct? Circle Yes or No. Yes No 12 ÷ 2 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. Max took away 2. Half of 12 = 6",
+       "points": 1,
+       "help": "Max says half of 12 is 10. Is Max correct? Circle Yes or No. What is 12 divided by 2?",
+       "read_aloud": "Max says half of 12 is 10. Is Max correct? Circle Yes or No. What is 12 divided by 2?",
+       "model_boxes": false,
+       "answer_line": "Yes No 12 ÷ 2 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-multiplication-division-operations-g1/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G1_Doubling_and_halving",
+        "title": "Doubling and halving",
+        "url": "/lessons/g1-doubling-and-halving/",
+        "slug": "g1-doubling-and-halving",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "stack"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "multiplication-division-operations",
+ "strand_name": "Multiplication and Division",
+ "lessons_per_week": 3,
+ "skipped_optional": [],
+ "left_out": []
+}

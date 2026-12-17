@@ -8,7 +8,7 @@
   "bdcd50e595": "I multiply each column. / 12 tens: I *exchange* / 10 tens for 1 hundred. | 243 × 3 = [729].",
   "23146ff144": "I *exchange* when / a column has 10 or more. | 10 tens = [1] hundred.",
   "10a0571fe2": "I use the fact *4 × 2*. | 4 × 2 hundreds = [8] hundreds. / 4 × 200 = [800].",
-  "f30b3fa889": "I multiply the *ones* first, / then each *column*. / 10 or more: I *exchange*. | 4 ones × 5 = [20] ones. / I exchange [2] tens. / 3,504 × 5 = [17,520].",
+  "f30b3fa889": "I *exchange* when / a column has 10 or more. | I start with the [ones], / then [tens], [hundreds], [thousands].",
   "f8d4948f7b": "2 rows of 4,232. / Each column *doubles*. | [8] thousands, [4] hundreds, / [6] tens, [4] ones. / 4,232 × 2 = [8,464].",
   "885af95123": "4 × 3 = 12 ones. / I *exchange* 10 ones / for 1 ten. | Tens: 3 + 1 = [4]. / 2,114 × 3 = [6,342].",
   "6ddb24e1ea": "I *estimate* 17,500. / 20 ones: I *exchange* 2 tens. / 25 hundreds: I exchange 2 thousands. | 3,504 × 5 = [17,520]. / It is close to 17,500.",

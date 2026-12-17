@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W27",
+   "test_week": "W18",
    "lessons": [
     {
      "id": "K_Describe_turns",
      "title": "Describe turns",
-     "week": "W25",
+     "week": "W17",
      "codes": [
       "K.G.A.1"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "K_Describe_position_left_and_right",
      "title": "Describe position - left and right",
-     "week": "W26",
+     "week": "W17",
      "codes": [
       "K.G.A.1"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "K_Describe_position_forwards_and_backwards",
      "title": "Describe position - forwards and backwards",
-     "week": "W26",
+     "week": "W17",
      "codes": [
       "K.G.A.1"
      ],
@@ -59,97 +59,112 @@
     {
      "id": "K_Describe_position_above_and_below",
      "title": "Describe position - above and below",
-     "week": "W26",
+     "week": "W18",
      "codes": [
       "K.G.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "K_Ordinal_numbers",
-     "title": "Ordinal numbers",
-     "week": "W27",
-     "codes": [
-      "K.CC.B.4 (readiness)"
      ],
      "tested": true
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 16,
     "findings": [
      {
       "level": "WARN",
       "where": "K.G.3 Standard pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Describe_turns as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Describe_turns as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.3 Standard pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Describe_position_left_and_right as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Describe_turns as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.3 Standard pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Describe_position_forwards_and_backwards as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Describe_position_left_and_right as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.3 Standard pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Describe_position_above_and_below as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Standard pre 5",
-      "rule": "ccss",
-      "msg": "K.G.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Standard pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Ordinal_numbers as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Standard post 1",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Describe_turns as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Standard post 2",
-      "rule": "numbers",
       "msg": "no number to change: You Do 3 of K_Describe_position_left_and_right as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "K.G.3 Standard post 3",
+      "where": "K.G.3 Standard pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Describe_position_forwards_and_backwards as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Standard pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of K_Describe_position_forwards_and_backwards as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "K.G.3 Standard post 4",
+      "where": "K.G.3 Standard pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Describe_position_above_and_below as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Standard pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of K_Describe_position_above_and_below as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "K.G.3 Standard post 5",
-      "rule": "ccss",
-      "msg": "K.G.A.1: the lesson has no code; the unit's code"
+      "where": "K.G.3 Standard post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of K_Describe_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 7 of K_Describe_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of K_Describe_position_left_and_right as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Standard post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of K_Describe_position_left_and_right as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.3 Standard post 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Ordinal_numbers as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Describe_position_forwards_and_backwards as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Standard post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of K_Describe_position_forwards_and_backwards as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Standard post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Describe_position_above_and_below as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Standard post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of K_Describe_position_above_and_below as the lesson has it"
      }
     ]
    },
@@ -158,11 +173,326 @@
      "name": "Pre-assessment",
      "paper": "k-position-and-direction/standard-pre.pdf",
      "key": "k-position-and-direction/standard-pre-key.pdf",
-     "pages": 3,
-     "minutes": 5,
+     "pages": 5,
+     "minutes": 8,
      "items": [
       {
        "id": "K_G_3-standard-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "Complete the sentence. Circle the turn.",
+       "form_prompt": "Complete the sentence. Circle the turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "quarter turn",
+       "answer_full": "quarter turn",
+       "points": 1,
+       "help": "Say: \"Complete the sentence. Circle the turn.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentence. Circle the turn.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "This is a quarter turn half turn .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-1.png",
+       "source_lesson": {
+        "id": "K_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/k-describe-turns/",
+        "week": "W17",
+        "problem": "Exit ticket 2",
+        "helper": "T_"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_3-standard-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "Circle the turn.",
+       "form_prompt": "Circle the turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "half turn",
+       "answer_full": "half turn",
+       "points": 1,
+       "help": "Say: \"Circle the turn.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the turn.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "quarter turn half turn",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-2.png",
+       "source_lesson": {
+        "id": "K_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/k-describe-turns/",
+        "week": "W17",
+        "problem": "You Do 1",
+        "helper": "T_"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_3-standard-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "Move the triangle 2 squares to the right. Draw it.",
+       "form_prompt": "Move the triangle 2 squares to the right. Draw it.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "a triangle in the 4th square",
+       "accept": [
+        "a triangle in the 4th square"
+       ],
+       "paper_answer": "a triangle in the 4th square",
+       "answer_full": "a triangle in the 4th square",
+       "points": 1,
+       "help": "Say: \"Move the triangle 2 squares to the right. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Move the triangle 2 squares to the right. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-3.png",
+       "source_lesson": {
+        "id": "K_Describe_position_left_and_right",
+        "title": "Describe position - left and right",
+        "url": "/lessons/k-describe-position-left-and-right/",
+        "week": "W17",
+        "problem": "Exit ticket 2",
+        "helper": "track"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_3-standard-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "Draw a square to the right of the star.",
+       "form_prompt": "Draw a square to the right of the star. Which one? Type left, middle or right.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "right",
+       "accept": [
+        "right"
+       ],
+       "paper_answer": "a square in a square to the right of the star",
+       "answer_full": "a square in a square to the right of the star",
+       "points": 1,
+       "help": "Say: \"Draw a square to the right of the star.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw a square to the right of the star.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-4.png",
+       "source_lesson": {
+        "id": "K_Describe_position_left_and_right",
+        "title": "Describe position - left and right",
+        "url": "/lessons/k-describe-position-left-and-right/",
+        "week": "W17",
+        "problem": "You Do 3",
+        "helper": "track"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_3-standard-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "The car moves 3 squares. Circle the word.",
+       "form_prompt": "The car moves 3 squares. Circle the word.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "forwards",
+       "accept": [
+        "forwards"
+       ],
+       "paper_answer": "forwards",
+       "answer_full": "forwards",
+       "points": 1,
+       "help": "Say: \"The car moves 3 squares. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The car moves 3 squares. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "forwards backwards",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-5.png",
+       "source_lesson": {
+        "id": "K_Describe_position_forwards_and_backwards",
+        "title": "Describe position - forwards and backwards",
+        "url": "/lessons/k-describe-position-forwards-and-backwards/",
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "track"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_3-standard-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "a dot in the 3rd square",
+       "accept": [
+        "a dot in the 3rd square"
+       ],
+       "paper_answer": "a dot in the 3rd square",
+       "answer_full": "a dot in the 3rd square",
+       "points": 1,
+       "help": "Say: \"The bus moves 2 squares forwards. Draw a dot where it stops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The bus moves 2 squares forwards. Draw a dot where it stops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-6.png",
+       "source_lesson": {
+        "id": "K_Describe_position_forwards_and_backwards",
+        "title": "Describe position - forwards and backwards",
+        "url": "/lessons/k-describe-position-forwards-and-backwards/",
+        "week": "W17",
+        "problem": "Exit ticket 2",
+        "helper": "track"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_3-standard-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "The heart is ___ the star. Circle the word.",
+       "form_prompt": "The heart is ___ the star. Circle the word.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "above",
+       "accept": [
+        "above"
+       ],
+       "paper_answer": "above",
+       "answer_full": "above",
+       "points": 1,
+       "help": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "above below",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-7.png",
+       "source_lesson": {
+        "id": "K_Describe_position_above_and_below",
+        "title": "Describe position - above and below",
+        "url": "/lessons/k-describe-position-above-and-below/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "stack_v"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_3-standard-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "Draw a square below the triangle.",
+       "form_prompt": "Draw a square below the triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "a square under the triangle",
+       "answer_full": "a square under the triangle",
+       "points": 1,
+       "help": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-pre-8.png",
+       "source_lesson": {
+        "id": "K_Describe_position_above_and_below",
+        "title": "Describe position - above and below",
+        "url": "/lessons/k-describe-position-above-and-below/",
+        "week": "W18",
+        "problem": "Exit ticket 2",
+        "helper": "draw_space"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ],
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 10"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "k-position-and-direction/standard-post.pdf",
+     "key": "k-position-and-direction/standard-post-key.pdf",
+     "pages": 3,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "K_G_3-standard-post-1",
        "n": 1,
        "ccss": [
         "K.G.A.1"
@@ -193,66 +523,143 @@
        "answer_line": "a) quarter turn b) half turn c) full turn",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-pre-1.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-1.png",
        "source_lesson": {
         "id": "K_Describe_turns",
         "title": "Describe turns",
         "url": "/lessons/k-describe-turns/",
-        "week": "W25",
-        "problem": "Exit ticket 1",
+        "week": "W17",
+        "problem": "You Do 5",
         "helper": "before_after"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-standard-pre-2",
+       "id": "K_G_3-standard-post-2",
        "n": 2,
        "ccss": [
         "K.G.A.1"
        ],
        "review": false,
        "ccss_label": "K.G.A.1",
-       "prompt": "Move the triangle 2 squares to the right. Draw it.",
-       "form_prompt": "Move the triangle 2 squares to the right. Draw it.",
+       "prompt": "Mo says: “2 quarter turns make a half turn.” Circle True or False.",
+       "form_prompt": "Mo says: “2 quarter turns make a half turn.” Circle True or False.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "a triangle in the 4th square",
+       "answer": "True",
        "accept": [
-        "a triangle in the 4th square"
+        "True",
+        "true"
        ],
-       "paper_answer": "a triangle in the 4th square",
-       "answer_full": "a triangle in the 4th square",
+       "paper_answer": "True",
+       "answer_full": "True",
        "points": 1,
-       "help": "Say: \"Move the triangle 2 squares to the right. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Move the triangle 2 squares to the right. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Mo says: “2 quarter turns make a half turn.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Mo says: “2 quarter turns make a half turn.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "True False",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-pre-2.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-2.png",
        "source_lesson": {
-        "id": "K_Describe_position_left_and_right",
-        "title": "Describe position - left and right",
-        "url": "/lessons/k-describe-position-left-and-right/",
-        "week": "W26",
-        "problem": "Exit ticket 2",
-        "helper": "track"
+        "id": "K_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/k-describe-turns/",
+        "week": "W17",
+        "problem": "You Do 7",
+        "helper": "T_"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-standard-pre-3",
+       "id": "K_G_3-standard-post-3",
        "n": 3,
        "ccss": [
         "K.G.A.1"
        ],
        "review": false,
        "ccss_label": "K.G.A.1",
-       "prompt": "The car moves 3 squares. Circle the word.",
-       "form_prompt": "The car moves 3 squares. Circle the word.",
+       "prompt": "Move the circle 4 squares to the right. Draw it.",
+       "form_prompt": "Move the circle 4 squares to the right. Draw it.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "a circle in the 5th square",
+       "accept": [
+        "a circle in the 5th square"
+       ],
+       "paper_answer": "a circle in the 5th square",
+       "answer_full": "a circle in the 5th square",
+       "points": 1,
+       "help": "Say: \"Move the circle 4 squares to the right. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Move the circle 4 squares to the right. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-3.png",
+       "source_lesson": {
+        "id": "K_Describe_position_left_and_right",
+        "title": "Describe position - left and right",
+        "url": "/lessons/k-describe-position-left-and-right/",
+        "week": "W17",
+        "problem": "You Do 4",
+        "helper": "track"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_3-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "Move the triangle 3 squares to the left. Draw it.",
+       "form_prompt": "Move the triangle 3 squares to the left. Draw it.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "a triangle in the 3rd square",
+       "accept": [
+        "a triangle in the 3rd square"
+       ],
+       "paper_answer": "a triangle in the 3rd square",
+       "answer_full": "a triangle in the 3rd square",
+       "points": 1,
+       "help": "Say: \"Move the triangle 3 squares to the left. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Move the triangle 3 squares to the left. Draw it.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-4.png",
+       "source_lesson": {
+        "id": "K_Describe_position_left_and_right",
+        "title": "Describe position - left and right",
+        "url": "/lessons/k-describe-position-left-and-right/",
+        "week": "W17",
+        "problem": "You Do 5",
+        "helper": "track"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_3-standard-post-5",
+       "n": 5,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "The car moves to the dot. Circle the word.",
+       "form_prompt": "The car moves to the dot. Circle the word.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -263,34 +670,72 @@
        "paper_answer": "forwards",
        "answer_full": "forwards",
        "points": 1,
-       "help": "Say: \"The car moves 3 squares. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The car moves 3 squares. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The car moves to the dot. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The car moves to the dot. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "forwards backwards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-pre-3.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-5.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W26",
-        "problem": "Exit ticket 1",
+        "week": "W17",
+        "problem": "You Do 1",
         "helper": "track"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-standard-pre-4",
-       "n": 4,
+       "id": "K_G_3-standard-post-6",
+       "n": 6,
        "ccss": [
         "K.G.A.1"
        ],
        "review": false,
        "ccss_label": "K.G.A.1",
-       "prompt": "The heart is ___ the star. Circle the word.",
-       "form_prompt": "The heart is ___ the star. Circle the word.",
+       "prompt": "The car moves to the dot. Circle the word.",
+       "form_prompt": "The car moves to the dot. Circle the word.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "backwards",
+       "accept": [
+        "backwards"
+       ],
+       "paper_answer": "backwards",
+       "answer_full": "backwards",
+       "points": 1,
+       "help": "Say: \"The car moves to the dot. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The car moves to the dot. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "forwards backwards",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-6.png",
+       "source_lesson": {
+        "id": "K_Describe_position_forwards_and_backwards",
+        "title": "Describe position - forwards and backwards",
+        "url": "/lessons/k-describe-position-forwards-and-backwards/",
+        "week": "W17",
+        "problem": "You Do 2",
+        "helper": "track"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_3-standard-post-7",
+       "n": 7,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "The triangle is ___ the star. Circle the word.",
+       "form_prompt": "The triangle is ___ the star. Circle the word.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -301,73 +746,220 @@
        "paper_answer": "above",
        "answer_full": "above",
        "points": 1,
-       "help": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The heart is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The triangle is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The triangle is ___ the star. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-pre-4.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-7.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W26",
-        "problem": "Exit ticket 1",
+        "week": "W18",
+        "problem": "You Do 1",
         "helper": "stack_v"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-standard-pre-5",
-       "n": 5,
+       "id": "K_G_3-standard-post-8",
+       "n": 8,
        "ccss": [
         "K.G.A.1"
        ],
        "review": false,
        "ccss_label": "K.G.A.1",
-       "prompt": "Start at the front. Circle the 3rd one.",
-       "form_prompt": "Start at the front. Circle the 3rd one.",
+       "prompt": "The apple is ___ the cup. Circle the word.",
+       "form_prompt": "The apple is ___ the cup. Circle the word.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "the apple",
+       "answer": "below",
        "accept": [
-        "the apple"
+        "below"
        ],
-       "paper_answer": "the apple",
-       "answer_full": "the apple",
+       "paper_answer": "below",
+       "answer_full": "below",
        "points": 1,
-       "help": "Say: \"Start at the front. Circle the 3rd one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Start at the front. Circle the 3rd one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"The apple is ___ the cup. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The apple is ___ the cup. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-pre-5.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-standard-post-8.png",
        "source_lesson": {
-        "id": "K_Ordinal_numbers",
-        "title": "Ordinal numbers",
-        "url": "/lessons/k-ordinal-numbers/",
-        "week": "W27",
-        "problem": "Exit ticket 1",
-        "helper": "line_up"
+        "id": "K_Describe_position_above_and_below",
+        "title": "Describe position - above and below",
+        "url": "/lessons/k-describe-position-above-and-below/",
+        "week": "W18",
+        "problem": "You Do 2",
+        "helper": "shelf"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
      ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W19",
+   "lessons": [
+    {
+     "id": "K_Describe_turns",
+     "title": "Describe turns",
+     "week": "W18",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
     },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "k-position-and-direction/standard-post.pdf",
-     "key": "k-position-and-direction/standard-post-key.pdf",
-     "pages": 3,
-     "minutes": 5,
+    {
+     "id": "K_Describe_position_left_and_right",
+     "title": "Describe position - left and right",
+     "week": "W18",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Describe_position_forwards_and_backwards",
+     "title": "Describe position - forwards and backwards",
+     "week": "W18",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "K_Describe_position_above_and_below",
+     "title": "Describe position - above and below",
+     "week": "W19",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 16,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "K.G.3 Priority pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Describe_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Describe_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Describe_position_left_and_right as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of K_Describe_position_left_and_right as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Priority pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Describe_position_forwards_and_backwards as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Priority pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Describe_position_forwards_and_backwards as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Priority pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Describe_position_above_and_below as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Priority pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Describe_position_above_and_below as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Priority post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of K_Describe_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 7 of K_Describe_turns as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of K_Describe_position_left_and_right as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of K_Describe_position_left_and_right as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Priority post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Describe_position_forwards_and_backwards as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Priority post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of K_Describe_position_forwards_and_backwards as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Priority post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Describe_position_above_and_below as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Priority post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of K_Describe_position_above_and_below as the lesson has it"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "k-position-and-direction/priority-pre.pdf",
+     "key": "k-position-and-direction/priority-pre-key.pdf",
+     "pages": 5,
+     "minutes": 8,
      "items": [
       {
-       "id": "K_G_3-standard-post-1",
+       "id": "K_G_3-priority-pre-1",
        "n": 1,
        "ccss": [
         "K.G.A.1"
@@ -392,12 +984,12 @@
        "answer_line": "This is a quarter turn half turn .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-post-1.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-1.png",
        "source_lesson": {
         "id": "K_Describe_turns",
         "title": "Describe turns",
         "url": "/lessons/k-describe-turns/",
-        "week": "W25",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "T_"
        },
@@ -405,91 +997,15 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-standard-post-2",
+       "id": "K_G_3-priority-pre-2",
        "n": 2,
        "ccss": [
         "K.G.A.1"
        ],
        "review": false,
        "ccss_label": "K.G.A.1",
-       "prompt": "Draw a square to the right of the star.",
-       "form_prompt": "Draw a square to the right of the star. Which one? Type left, middle or right.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "right",
-       "accept": [
-        "right"
-       ],
-       "paper_answer": "a square in a square to the right of the star",
-       "answer_full": "a square in a square to the right of the star",
-       "points": 1,
-       "help": "Say: \"Draw a square to the right of the star.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw a square to the right of the star.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-post-2.png",
-       "source_lesson": {
-        "id": "K_Describe_position_left_and_right",
-        "title": "Describe position - left and right",
-        "url": "/lessons/k-describe-position-left-and-right/",
-        "week": "W26",
-        "problem": "You Do 3",
-        "helper": "track"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_G_3-standard-post-3",
-       "n": 3,
-       "ccss": [
-        "K.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
-       "prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form_prompt": "The bus moves 2 squares forwards. Draw a dot where it stops.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "a dot in the 3rd square",
-       "accept": [
-        "a dot in the 3rd square"
-       ],
-       "paper_answer": "a dot in the 3rd square",
-       "answer_full": "a dot in the 3rd square",
-       "points": 1,
-       "help": "Say: \"The bus moves 2 squares forwards. Draw a dot where it stops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"The bus moves 2 squares forwards. Draw a dot where it stops.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-post-3.png",
-       "source_lesson": {
-        "id": "K_Describe_position_forwards_and_backwards",
-        "title": "Describe position - forwards and backwards",
-        "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W26",
-        "problem": "Exit ticket 2",
-        "helper": "track"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_G_3-standard-post-4",
-       "n": 4,
-       "ccss": [
-        "K.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
-       "prompt": "Draw a square below the triangle.",
-       "form_prompt": "Draw a square below the triangle. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Circle the turn.",
+       "form_prompt": "Circle the turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -497,248 +1013,30 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "a square under the triangle",
-       "answer_full": "a square under the triangle",
+       "paper_answer": "half turn",
+       "answer_full": "half turn",
        "points": 1,
-       "help": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Draw a square below the triangle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Circle the turn.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the turn.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "quarter turn half turn",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-post-4.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-2.png",
        "source_lesson": {
-        "id": "K_Describe_position_above_and_below",
-        "title": "Describe position - above and below",
-        "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W26",
-        "problem": "Exit ticket 2",
-        "helper": "draw_space"
+        "id": "K_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/k-describe-turns/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "T_"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-standard-post-5",
-       "n": 5,
-       "ccss": [
-        "K.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
-       "prompt": "Color the 5th star. Is it the last one? Circle.",
-       "form_prompt": "Color the 5th star. Is it the last one? Circle. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "last",
-       "accept": [
-        "last"
-       ],
-       "paper_answer": "the 5th star; Yes, it is last",
-       "answer_full": "the 5th star; Yes, it is last",
-       "points": 1,
-       "help": "Say: \"Color the 5th star. Is it the last one? Circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color the 5th star. Is it the last one? Circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "Yes No",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-standard-post-5.png",
-       "source_lesson": {
-        "id": "K_Ordinal_numbers",
-        "title": "Ordinal numbers",
-        "url": "/lessons/k-ordinal-numbers/",
-        "week": "W27",
-        "problem": "Exit ticket 2",
-        "helper": "blank_line"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      }
-     ]
-    }
-   }
-  },
-  "priority": {
-   "name": "Priority pacing",
-   "lessons_per_week": 3,
-   "test_week": "W27",
-   "lessons": [
-    {
-     "id": "K_Describe_position_left_and_right",
-     "title": "Describe position - left and right",
-     "week": "W25",
-     "codes": [
-      "K.G.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "K_Describe_position_forwards_and_backwards",
-     "title": "Describe position - forwards and backwards",
-     "week": "W25",
-     "codes": [
-      "K.G.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "K_Describe_position_above_and_below",
-     "title": "Describe position - above and below",
-     "week": "W26",
-     "codes": [
-      "K.G.A.1"
-     ],
-     "tested": true
-    },
-    {
-     "id": "K_Ordinal_numbers",
-     "title": "Ordinal numbers",
-     "week": "W26",
-     "codes": [
-      "K.CC.B.4 (readiness)"
-     ],
-     "tested": true
-    }
-   ],
-   "gate": {
-    "fail": 0,
-    "warn": 20,
-    "findings": [
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority pre 1",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Describe_position_left_and_right as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Describe_position_left_and_right as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Describe_position_forwards_and_backwards as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Describe_position_forwards_and_backwards as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Describe_position_above_and_below as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Describe_position_above_and_below as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority pre 7",
-      "rule": "ccss",
-      "msg": "K.G.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority pre 7",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Ordinal_numbers as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority pre 8",
-      "rule": "ccss",
-      "msg": "K.G.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Ordinal_numbers as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority post 1",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 4 of K_Describe_position_left_and_right as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority post 2",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Describe_position_left_and_right as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority post 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Describe_position_forwards_and_backwards as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Describe_position_forwards_and_backwards as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority post 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Describe_position_above_and_below as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority post 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Describe_position_above_and_below as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority post 7",
-      "rule": "ccss",
-      "msg": "K.G.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority post 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Ordinal_numbers as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority post 8",
-      "rule": "ccss",
-      "msg": "K.G.A.1: the lesson has no code; the unit's code"
-     },
-     {
-      "level": "WARN",
-      "where": "K.G.3 Priority post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Ordinal_numbers as the lesson has it"
-     }
-    ]
-   },
-   "forms": {
-    "pre": {
-     "name": "Pre-assessment",
-     "paper": "k-position-and-direction/priority-pre.pdf",
-     "key": "k-position-and-direction/priority-pre-key.pdf",
-     "pages": 3,
-     "minutes": 8,
-     "items": [
-      {
-       "id": "K_G_3-priority-pre-1",
-       "n": 1,
+       "id": "K_G_3-priority-pre-3",
+       "n": 3,
        "ccss": [
         "K.G.A.1"
        ],
@@ -762,12 +1060,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-pre-1.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-3.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
         "url": "/lessons/k-describe-position-left-and-right/",
-        "week": "W25",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "track"
        },
@@ -775,8 +1073,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-priority-pre-2",
-       "n": 2,
+       "id": "K_G_3-priority-pre-4",
+       "n": 4,
        "ccss": [
         "K.G.A.1"
        ],
@@ -800,12 +1098,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-pre-2.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-4.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
         "url": "/lessons/k-describe-position-left-and-right/",
-        "week": "W25",
+        "week": "W18",
         "problem": "You Do 3",
         "helper": "track"
        },
@@ -813,8 +1111,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-priority-pre-3",
-       "n": 3,
+       "id": "K_G_3-priority-pre-5",
+       "n": 5,
        "ccss": [
         "K.G.A.1"
        ],
@@ -838,12 +1136,12 @@
        "answer_line": "forwards backwards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-pre-3.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-5.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W25",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "track"
        },
@@ -851,8 +1149,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-priority-pre-4",
-       "n": 4,
+       "id": "K_G_3-priority-pre-6",
+       "n": 6,
        "ccss": [
         "K.G.A.1"
        ],
@@ -876,12 +1174,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-pre-4.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-6.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W25",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "track"
        },
@@ -889,8 +1187,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-priority-pre-5",
-       "n": 5,
+       "id": "K_G_3-priority-pre-7",
+       "n": 7,
        "ccss": [
         "K.G.A.1"
        ],
@@ -914,12 +1212,12 @@
        "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-pre-5.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-7.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W26",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "stack_v"
        },
@@ -927,8 +1225,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-priority-pre-6",
-       "n": 6,
+       "id": "K_G_3-priority-pre-8",
+       "n": 8,
        "ccss": [
         "K.G.A.1"
        ],
@@ -952,95 +1250,21 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-pre-6.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-pre-8.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W26",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "draw_space"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
-      {
-       "id": "K_G_3-priority-pre-7",
-       "n": 7,
-       "ccss": [
-        "K.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
-       "prompt": "Start at the front. Circle the 3rd one.",
-       "form_prompt": "Start at the front. Circle the 3rd one.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "the apple",
-       "accept": [
-        "the apple"
-       ],
-       "paper_answer": "the apple",
-       "answer_full": "the apple",
-       "points": 1,
-       "help": "Say: \"Start at the front. Circle the 3rd one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Start at the front. Circle the 3rd one.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-pre-7.png",
-       "source_lesson": {
-        "id": "K_Ordinal_numbers",
-        "title": "Ordinal numbers",
-        "url": "/lessons/k-ordinal-numbers/",
-        "week": "W26",
-        "problem": "Exit ticket 1",
-        "helper": "line_up"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_G_3-priority-pre-8",
-       "n": 8,
-       "ccss": [
-        "K.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
-       "prompt": "Color the 5th star. Is it the last one? Circle.",
-       "form_prompt": "Color the 5th star. Is it the last one? Circle. Which one? Type first, second or third.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "last",
-       "accept": [
-        "last"
-       ],
-       "paper_answer": "the 5th star; Yes, it is last",
-       "answer_full": "the 5th star; Yes, it is last",
-       "points": 1,
-       "help": "Say: \"Color the 5th star. Is it the last one? Circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Color the 5th star. Is it the last one? Circle.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "Yes No",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-pre-8.png",
-       "source_lesson": {
-        "id": "K_Ordinal_numbers",
-        "title": "Ordinal numbers",
-        "url": "/lessons/k-ordinal-numbers/",
-        "week": "W26",
-        "problem": "Exit ticket 2",
-        "helper": "blank_line"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 10"
     },
     "post": {
      "name": "Post-assessment",
@@ -1057,6 +1281,89 @@
        ],
        "review": false,
        "ccss_label": "K.G.A.1",
+       "prompt": "The arrow turns. What turn is it?",
+       "form_prompt": "The arrow turns. What turn is it?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) quarter turn",
+        "b) half turn",
+        "c) full turn"
+       ],
+       "answer": "b) half turn",
+       "accept": [
+        "b) half turn",
+        "b",
+        "half turn"
+       ],
+       "paper_answer": "b) half turn",
+       "answer_full": "b) half turn",
+       "points": 1,
+       "help": "Say: \"The arrow turns. What turn is it?\" Point to the picture. Read the choices: \"a) quarter turn\", \"b) half turn\", \"c) full turn\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The arrow turns. What turn is it?\" Point to the picture. Read the choices: \"a) quarter turn\", \"b) half turn\", \"c) full turn\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "a) quarter turn b) half turn c) full turn",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-1.png",
+       "source_lesson": {
+        "id": "K_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/k-describe-turns/",
+        "week": "W18",
+        "problem": "You Do 5",
+        "helper": "before_after"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_3-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "Mo says: “2 quarter turns make a half turn.” Circle True or False.",
+       "form_prompt": "Mo says: “2 quarter turns make a half turn.” Circle True or False.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True",
+       "points": 1,
+       "help": "Say: \"Mo says: “2 quarter turns make a half turn.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Mo says: “2 quarter turns make a half turn.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-2.png",
+       "source_lesson": {
+        "id": "K_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/k-describe-turns/",
+        "week": "W18",
+        "problem": "You Do 7",
+        "helper": "T_"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_3-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
        "prompt": "Move the circle 4 squares to the right. Draw it.",
        "form_prompt": "Move the circle 4 squares to the right. Draw it.",
        "form": "as on paper",
@@ -1075,12 +1382,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-post-1.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-3.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
         "url": "/lessons/k-describe-position-left-and-right/",
-        "week": "W25",
+        "week": "W18",
         "problem": "You Do 4",
         "helper": "track"
        },
@@ -1088,8 +1395,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-priority-post-2",
-       "n": 2,
+       "id": "K_G_3-priority-post-4",
+       "n": 4,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1113,12 +1420,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-post-2.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-4.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
         "url": "/lessons/k-describe-position-left-and-right/",
-        "week": "W25",
+        "week": "W18",
         "problem": "You Do 5",
         "helper": "track"
        },
@@ -1126,8 +1433,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-priority-post-3",
-       "n": 3,
+       "id": "K_G_3-priority-post-5",
+       "n": 5,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1151,12 +1458,12 @@
        "answer_line": "forwards backwards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-post-3.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-5.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W25",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "track"
        },
@@ -1164,8 +1471,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-priority-post-4",
-       "n": 4,
+       "id": "K_G_3-priority-post-6",
+       "n": 6,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1189,12 +1496,12 @@
        "answer_line": "forwards backwards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-post-4.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-6.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W25",
+        "week": "W18",
         "problem": "You Do 2",
         "helper": "track"
        },
@@ -1202,8 +1509,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-priority-post-5",
-       "n": 5,
+       "id": "K_G_3-priority-post-7",
+       "n": 7,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1227,12 +1534,12 @@
        "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-post-5.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-7.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W26",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "stack_v"
        },
@@ -1240,8 +1547,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-priority-post-6",
-       "n": 6,
+       "id": "K_G_3-priority-post-8",
+       "n": 8,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1265,90 +1572,14 @@
        "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-post-6.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-priority-post-8.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W26",
+        "week": "W19",
         "problem": "You Do 2",
         "helper": "shelf"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_G_3-priority-post-7",
-       "n": 7,
-       "ccss": [
-        "K.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
-       "prompt": "Start at the front. Circle the 2nd apple.",
-       "form_prompt": "Start at the front. Circle the 2nd apple.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "the 2nd apple from the front",
-       "accept": [
-        "the 2nd apple from the front"
-       ],
-       "paper_answer": "the 2nd apple from the front",
-       "answer_full": "the 2nd apple from the front",
-       "points": 1,
-       "help": "Say: \"Start at the front. Circle the 2nd apple.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Start at the front. Circle the 2nd apple.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-post-7.png",
-       "source_lesson": {
-        "id": "K_Ordinal_numbers",
-        "title": "Ordinal numbers",
-        "url": "/lessons/k-ordinal-numbers/",
-        "week": "W26",
-        "problem": "You Do 1",
-        "helper": "line_up"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_G_3-priority-post-8",
-       "n": 8,
-       "ccss": [
-        "K.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.G.A.1",
-       "prompt": "Circle the last cube.",
-       "form_prompt": "Circle the last cube. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "the blue cube",
-       "answer_full": "the blue cube",
-       "points": 1,
-       "help": "Say: \"Circle the last cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the last cube.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-priority-post-8.png",
-       "source_lesson": {
-        "id": "K_Ordinal_numbers",
-        "title": "Ordinal numbers",
-        "url": "/lessons/k-ordinal-numbers/",
-        "week": "W26",
-        "problem": "You Do 2",
-        "helper": "line_up"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1360,12 +1591,21 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W27",
+   "test_week": "W19",
    "lessons": [
+    {
+     "id": "K_Describe_turns",
+     "title": "Describe turns",
+     "week": "W18",
+     "codes": [
+      "K.G.A.1"
+     ],
+     "tested": true
+    },
     {
      "id": "K_Describe_position_left_and_right",
      "title": "Describe position - left and right",
-     "week": "W25",
+     "week": "W18",
      "codes": [
       "K.G.A.1"
      ],
@@ -1374,7 +1614,7 @@
     {
      "id": "K_Describe_position_forwards_and_backwards",
      "title": "Describe position - forwards and backwards",
-     "week": "W26",
+     "week": "W19",
      "codes": [
       "K.G.A.1"
      ],
@@ -1383,7 +1623,7 @@
     {
      "id": "K_Describe_position_above_and_below",
      "title": "Describe position - above and below",
-     "week": "W26",
+     "week": "W19",
      "codes": [
       "K.G.A.1"
      ],
@@ -1392,41 +1632,53 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 16,
     "findings": [
      {
       "level": "WARN",
       "where": "K.G.3 Essential pre 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Describe_position_left_and_right as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Describe_turns as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.3 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Describe_position_left_and_right as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Describe_turns as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.3 Essential pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Describe_position_forwards_and_backwards as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of K_Describe_position_left_and_right as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.3 Essential pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Describe_position_forwards_and_backwards as the lesson has it"
+      "msg": "no number to change: You Do 3 of K_Describe_position_left_and_right as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.3 Essential pre 5",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of K_Describe_position_above_and_below as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of K_Describe_position_forwards_and_backwards as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.3 Essential pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Describe_position_forwards_and_backwards as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Essential pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Describe_position_above_and_below as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Essential pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of K_Describe_position_above_and_below as the lesson has it"
      },
@@ -1434,35 +1686,47 @@
       "level": "WARN",
       "where": "K.G.3 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of K_Describe_position_left_and_right as the lesson has it"
+      "msg": "no number to change: You Do 5 of K_Describe_turns as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.3 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Describe_position_left_and_right as the lesson has it"
+      "msg": "no number to change: You Do 7 of K_Describe_turns as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.3 Essential post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Describe_position_forwards_and_backwards as the lesson has it"
+      "msg": "no number to change: You Do 4 of K_Describe_position_left_and_right as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.3 Essential post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Describe_position_forwards_and_backwards as the lesson has it"
+      "msg": "no number to change: You Do 5 of K_Describe_position_left_and_right as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.3 Essential post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of K_Describe_position_above_and_below as the lesson has it"
+      "msg": "no number to change: You Do 1 of K_Describe_position_forwards_and_backwards as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.G.3 Essential post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of K_Describe_position_forwards_and_backwards as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Essential post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Describe_position_above_and_below as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "K.G.3 Essential post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of K_Describe_position_above_and_below as the lesson has it"
      }
@@ -1473,12 +1737,88 @@
      "name": "Pre-assessment",
      "paper": "k-position-and-direction/essential-pre.pdf",
      "key": "k-position-and-direction/essential-pre-key.pdf",
-     "pages": 3,
-     "minutes": 6,
+     "pages": 5,
+     "minutes": 8,
      "items": [
       {
        "id": "K_G_3-essential-pre-1",
        "n": 1,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "Complete the sentence. Circle the turn.",
+       "form_prompt": "Complete the sentence. Circle the turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "quarter turn",
+       "answer_full": "quarter turn",
+       "points": 1,
+       "help": "Say: \"Complete the sentence. Circle the turn.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the sentence. Circle the turn.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "This is a quarter turn half turn .",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-1.png",
+       "source_lesson": {
+        "id": "K_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/k-describe-turns/",
+        "week": "W18",
+        "problem": "Exit ticket 2",
+        "helper": "T_"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_3-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "Circle the turn.",
+       "form_prompt": "Circle the turn. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "half turn",
+       "answer_full": "half turn",
+       "points": 1,
+       "help": "Say: \"Circle the turn.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the turn.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "quarter turn half turn",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-2.png",
+       "source_lesson": {
+        "id": "K_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/k-describe-turns/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "T_"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_3-essential-pre-3",
+       "n": 3,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1502,12 +1842,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-pre-1.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-3.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
         "url": "/lessons/k-describe-position-left-and-right/",
-        "week": "W25",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "track"
        },
@@ -1515,8 +1855,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-essential-pre-2",
-       "n": 2,
+       "id": "K_G_3-essential-pre-4",
+       "n": 4,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1540,12 +1880,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-pre-2.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-4.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
         "url": "/lessons/k-describe-position-left-and-right/",
-        "week": "W25",
+        "week": "W18",
         "problem": "You Do 3",
         "helper": "track"
        },
@@ -1553,8 +1893,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-essential-pre-3",
-       "n": 3,
+       "id": "K_G_3-essential-pre-5",
+       "n": 5,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1578,12 +1918,12 @@
        "answer_line": "forwards backwards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-pre-3.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-5.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W26",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "track"
        },
@@ -1591,8 +1931,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-essential-pre-4",
-       "n": 4,
+       "id": "K_G_3-essential-pre-6",
+       "n": 6,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1616,12 +1956,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-pre-4.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-6.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W26",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "track"
        },
@@ -1629,8 +1969,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-essential-pre-5",
-       "n": 5,
+       "id": "K_G_3-essential-pre-7",
+       "n": 7,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1654,12 +1994,12 @@
        "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-pre-5.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-7.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W26",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "stack_v"
        },
@@ -1667,8 +2007,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-essential-pre-6",
-       "n": 6,
+       "id": "K_G_3-essential-pre-8",
+       "n": 8,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1692,30 +2032,115 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-pre-6.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-pre-8.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W26",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "draw_space"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 10"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "k-position-and-direction/essential-post.pdf",
      "key": "k-position-and-direction/essential-post-key.pdf",
      "pages": 3,
-     "minutes": 6,
+     "minutes": 8,
      "items": [
       {
        "id": "K_G_3-essential-post-1",
        "n": 1,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "The arrow turns. What turn is it?",
+       "form_prompt": "The arrow turns. What turn is it?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) quarter turn",
+        "b) half turn",
+        "c) full turn"
+       ],
+       "answer": "b) half turn",
+       "accept": [
+        "b) half turn",
+        "b",
+        "half turn"
+       ],
+       "paper_answer": "b) half turn",
+       "answer_full": "b) half turn",
+       "points": 1,
+       "help": "Say: \"The arrow turns. What turn is it?\" Point to the picture. Read the choices: \"a) quarter turn\", \"b) half turn\", \"c) full turn\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The arrow turns. What turn is it?\" Point to the picture. Read the choices: \"a) quarter turn\", \"b) half turn\", \"c) full turn\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "a) quarter turn b) half turn c) full turn",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-1.png",
+       "source_lesson": {
+        "id": "K_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/k-describe-turns/",
+        "week": "W18",
+        "problem": "You Do 5",
+        "helper": "before_after"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_3-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "K.G.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.G.A.1",
+       "prompt": "Mo says: “2 quarter turns make a half turn.” Circle True or False.",
+       "form_prompt": "Mo says: “2 quarter turns make a half turn.” Circle True or False.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "True",
+       "accept": [
+        "True",
+        "true"
+       ],
+       "paper_answer": "True",
+       "answer_full": "True",
+       "points": 1,
+       "help": "Say: \"Mo says: “2 quarter turns make a half turn.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Mo says: “2 quarter turns make a half turn.” Circle True or False.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-2.png",
+       "source_lesson": {
+        "id": "K_Describe_turns",
+        "title": "Describe turns",
+        "url": "/lessons/k-describe-turns/",
+        "week": "W18",
+        "problem": "You Do 7",
+        "helper": "T_"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_G_3-essential-post-3",
+       "n": 3,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1739,12 +2164,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-post-1.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-3.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
         "url": "/lessons/k-describe-position-left-and-right/",
-        "week": "W25",
+        "week": "W18",
         "problem": "You Do 4",
         "helper": "track"
        },
@@ -1752,8 +2177,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-essential-post-2",
-       "n": 2,
+       "id": "K_G_3-essential-post-4",
+       "n": 4,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1777,12 +2202,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-post-2.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-4.png",
        "source_lesson": {
         "id": "K_Describe_position_left_and_right",
         "title": "Describe position - left and right",
         "url": "/lessons/k-describe-position-left-and-right/",
-        "week": "W25",
+        "week": "W18",
         "problem": "You Do 5",
         "helper": "track"
        },
@@ -1790,8 +2215,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-essential-post-3",
-       "n": 3,
+       "id": "K_G_3-essential-post-5",
+       "n": 5,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1815,12 +2240,12 @@
        "answer_line": "forwards backwards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-post-3.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-5.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W26",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "track"
        },
@@ -1828,8 +2253,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-essential-post-4",
-       "n": 4,
+       "id": "K_G_3-essential-post-6",
+       "n": 6,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1853,12 +2278,12 @@
        "answer_line": "forwards backwards",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-post-4.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-6.png",
        "source_lesson": {
         "id": "K_Describe_position_forwards_and_backwards",
         "title": "Describe position - forwards and backwards",
         "url": "/lessons/k-describe-position-forwards-and-backwards/",
-        "week": "W26",
+        "week": "W19",
         "problem": "You Do 2",
         "helper": "track"
        },
@@ -1866,8 +2291,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-essential-post-5",
-       "n": 5,
+       "id": "K_G_3-essential-post-7",
+       "n": 7,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1891,12 +2316,12 @@
        "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-post-5.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-7.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W26",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "stack_v"
        },
@@ -1904,8 +2329,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "K_G_3-essential-post-6",
-       "n": 6,
+       "id": "K_G_3-essential-post-8",
+       "n": 8,
        "ccss": [
         "K.G.A.1"
        ],
@@ -1929,12 +2354,12 @@
        "answer_line": "above below",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-position-and-direction/paper/K_G_3-essential-post-6.png",
+       "image": "/lessons/tests/k-position-and-direction/img/K_G_3-essential-post-8.png",
        "source_lesson": {
         "id": "K_Describe_position_above_and_below",
         "title": "Describe position - above and below",
         "url": "/lessons/k-describe-position-above-and-below/",
-        "week": "W26",
+        "week": "W19",
         "problem": "You Do 2",
         "helper": "shelf"
        },
@@ -1945,5 +2370,153 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "PK"
+  ],
+  "mode": "Small group read-aloud (PK4 to Grade 1): read each Part 1 question aloud to a small group, point to the picture, and record what each child says, points to or writes. Stop a child by the stop rule.",
+  "stop_rule": "Stop rule: start at Section A (PK4) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below PK4; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "K_Describe_turns",
+    "key_title": "Describe turns",
+    "key_slug": "k-describe-turns",
+    "ccss": [
+     "K.G.A.1"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-rotate-shapes",
+      "lesson": "PK_Rotate_shapes",
+      "title": "Rotate shapes"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "K_Describe_position_left_and_right",
+    "key_title": "Describe position - left and right",
+    "key_slug": "k-describe-position-left-and-right",
+    "ccss": [
+     "K.G.A.1"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-describe-position",
+      "lesson": "PK_Describe_position",
+      "title": "Describe position"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 2,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "K.G.3 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Rotate_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "K.G.3 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Describe_position as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "K_G_3-part1-PK-1",
+    "n": 1,
+    "ccss": [
+     "K.G.A.2"
+    ],
+    "review": false,
+    "ccss_label": "K.G.A.2",
+    "prompt": "Circle the shape that fits the door.",
+    "form_prompt": "Circle the shape that fits the door. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "the rectangle",
+    "answer_full": "the rectangle (turn it so it stands up)",
+    "points": 1,
+    "help": "Say: \"Circle the shape that fits the door.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "read_aloud": "Say: \"Circle the shape that fits the door.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/k-position-and-direction/img/K_G_3-part1-PK-1.png",
+    "source_lesson": {
+     "id": "PK_Rotate_shapes",
+     "title": "Rotate shapes",
+     "url": "/lessons/pk-rotate-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "side"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 1,
+    "rung": "pk-rotate-shapes"
+   },
+   {
+    "id": "K_G_3-part1-PK-2",
+    "n": 2,
+    "ccss": [
+     "K.G.A.1"
+    ],
+    "review": false,
+    "ccss_label": "K.G.A.1",
+    "prompt": "Where is teddy? Say: Teddy is ___ the ___.",
+    "form_prompt": "Where is teddy? Say: Teddy is ___ the ___.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
+    "accept": [
+     "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
+     "“teddy is under the chair.” then puts a real teddy behind a box when asked"
+    ],
+    "paper_answer": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked",
+    "answer_full": "“Teddy is under the chair.” Then puts a real teddy behind a box when asked.",
+    "points": 1,
+    "help": "Say: \"Where is teddy? Say: Teddy is ___ the ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "read_aloud": "Say: \"Where is teddy? Say: Teddy is ___ the ___.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/k-position-and-direction/img/K_G_3-part1-PK-2.png",
+    "source_lesson": {
+     "id": "PK_Describe_position",
+     "title": "Describe position",
+     "url": "/lessons/pk-describe-position/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "pos"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 2,
+    "rung": "pk-describe-position"
+   }
+  ]
  }
 }

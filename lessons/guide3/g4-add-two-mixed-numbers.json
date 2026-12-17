@@ -30,10 +30,10 @@
   },
   {
    "n": 4,
-   "say": "Last lesson we learned to add fractions with the same denominator, and today we add two mixed numbers.",
+   "say": "Last lesson we learned to subtract fractions with the same denominator, and today we add two mixed numbers.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to add fractions with the same denominator.",
+    "right": "We learned to subtract fractions with the same denominator.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },

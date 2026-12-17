@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W25",
+   "test_week": "W18",
    "lessons": [
     {
      "id": "G1_Make_tally_charts",
      "title": "Make tally charts",
-     "week": "W23",
+     "week": "W17",
      "codes": [
       "1.MD.C.4"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G1_Tables",
      "title": "Tables",
-     "week": "W23",
+     "week": "W17",
      "codes": [
       "1.MD.C.4"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G1_Block_diagrams",
      "title": "Block diagrams",
-     "week": "W23",
+     "week": "W17",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -60,7 +60,7 @@
     {
      "id": "G1_Draw_pictograms_1_1",
      "title": "Draw pictograms (1-1)",
-     "week": "W24",
+     "week": "W18",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -70,7 +70,7 @@
     {
      "id": "G1_Interpret_pictograms_1_1",
      "title": "Interpret pictograms (1-1)",
-     "week": "W25",
+     "week": "W18",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -80,13 +80,25 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 2,
+    "warn": 4,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Tables as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "G1.MD.5 Standard pre 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Interpret_pictograms_1_1 as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Tables as the lesson has it"
      },
      {
       "level": "WARN",
@@ -130,12 +142,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-pre-1.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-pre-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
         "url": "/lessons/g1-make-tally-charts/",
-        "week": "W23",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "tally"
        },
@@ -153,38 +165,35 @@
        ],
        "review": false,
        "ccss_label": "1.MD.C.4",
-       "prompt": "Count the pictures. Complete the table.",
-       "form_prompt": "Count the pictures. Complete the table.",
+       "prompt": "Find how many more chose chocolate than vanilla.",
+       "form_prompt": "Find how many more chose chocolate than vanilla. ___ more",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "star 2, circle 5",
+       "answer": "13 − 7 = 6",
        "accept": [
-        "star 2, circle 5"
+        "13 − 7 = 6"
        ],
-       "paper_answer": "star 2, circle 5",
-       "answer_full": "star 2, circle 5",
+       "paper_answer": "13 − 7 = 6 more",
+       "answer_full": "13 − 7 = 6 more",
        "points": 1,
-       "help": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how many more chose chocolate than vanilla.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more chose chocolate than vanilla.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-pre-2.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-pre-2.png",
        "source_lesson": {
         "id": "G1_Tables",
         "title": "Tables",
         "url": "/lessons/g1-tables/",
-        "week": "W23",
-        "problem": "You Do 3",
-        "helper": "mixed"
+        "week": "W17",
+        "problem": "Exit ticket 1",
+        "helper": "dtable"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "6": "5"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G1_MD_5-standard-pre-3",
@@ -212,12 +221,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-pre-3.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-pre-3.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W23",
+        "week": "W17",
         "problem": "You Do 3",
         "helper": "blocks"
        },
@@ -252,12 +261,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-pre-4.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-pre-4.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W24",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -297,19 +306,21 @@
        "answer_line": "rice fish salad",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-pre-5.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-pre-5.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 7"
     },
     "post": {
      "name": "Post-assessment",
@@ -344,12 +355,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-post-1.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-post-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
         "url": "/lessons/g1-make-tally-charts/",
-        "week": "W23",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "tally"
        },
@@ -367,38 +378,39 @@
        ],
        "review": false,
        "ccss_label": "1.MD.C.4",
-       "prompt": "Count the pictures. Complete the table.",
-       "form_prompt": "Count the pictures. Complete the table.",
+       "prompt": "Which pet is the most popular? Circle.",
+       "form_prompt": "Which pet is the most popular? Circle.",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "star 2, circle 8",
-       "accept": [
-        "star 2, circle 8"
+       "kind": "choice",
+       "choices": [
+        "fish",
+        "dog",
+        "cat"
        ],
-       "paper_answer": "star 2, circle 8",
-       "answer_full": "star 2, circle 8",
+       "answer": "dog",
+       "accept": [
+        "dog"
+       ],
+       "paper_answer": "dog",
+       "answer_full": "dog (12 is the biggest)",
        "points": 1,
-       "help": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Which pet is the most popular? Circle.\" Point to the picture. Read the choices: \"fish\", \"dog\", \"cat\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Which pet is the most popular? Circle.\" Point to the picture. Read the choices: \"fish\", \"dog\", \"cat\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "fish dog cat",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-post-2.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-post-2.png",
        "source_lesson": {
         "id": "G1_Tables",
         "title": "Tables",
         "url": "/lessons/g1-tables/",
-        "week": "W23",
-        "problem": "You Do 3",
-        "helper": "mixed"
+        "week": "W17",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "6": "8"
-       }
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {}
       },
       {
        "id": "G1_MD_5-standard-post-3",
@@ -426,12 +438,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-post-3.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-post-3.png",
        "source_lesson": {
         "id": "G1_Block_diagrams",
         "title": "Block diagrams",
         "url": "/lessons/g1-block-diagrams/",
-        "week": "W23",
+        "week": "W17",
         "problem": "You Do 3",
         "helper": "blocks"
        },
@@ -466,12 +478,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-post-4.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-post-4.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W24",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -507,12 +519,12 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-standard-post-5.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-standard-post-5.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -526,12 +538,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W25",
+   "test_week": "W18",
    "lessons": [
     {
      "id": "G1_Make_tally_charts",
      "title": "Make tally charts",
-     "week": "W23",
+     "week": "W17",
      "codes": [
       "1.MD.C.4"
      ],
@@ -540,16 +552,26 @@
     {
      "id": "G1_Tables",
      "title": "Tables",
-     "week": "W23",
+     "week": "W17",
      "codes": [
       "1.MD.C.4"
      ],
      "tested": true
     },
     {
+     "id": "G1_Block_diagrams",
+     "title": "Block diagrams",
+     "week": "W17",
+     "codes": [
+      "1.MD.C.4",
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
      "id": "G1_Draw_pictograms_1_1",
      "title": "Draw pictograms (1-1)",
-     "week": "W25",
+     "week": "W18",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -559,7 +581,7 @@
     {
      "id": "G1_Interpret_pictograms_1_1",
      "title": "Interpret pictograms (1-1)",
-     "week": "W25",
+     "week": "W18",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -569,55 +591,31 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 4,
     "findings": [
      {
       "level": "WARN",
       "where": "G1.MD.5 Priority pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Make_tally_charts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.MD.5 Priority pre 4",
-      "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Tables as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G1.MD.5 Priority pre 7",
+      "where": "G1.MD.5 Priority pre 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Interpret_pictograms_1_1 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G1.MD.5 Priority pre 8",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
-     },
-     {
-      "level": "WARN",
       "where": "G1.MD.5 Priority post 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Make_tally_charts as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.MD.5 Priority post 4",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G1_Tables as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G1.MD.5 Priority post 7",
+      "where": "G1.MD.5 Priority post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Interpret_pictograms_1_1 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.MD.5 Priority post 8",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
+      "msg": "no number to change: Exit ticket 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
      }
     ]
    },
@@ -627,7 +625,7 @@
      "paper": "g1-statistics/priority-pre.pdf",
      "key": "g1-statistics/priority-pre-key.pdf",
      "pages": 3,
-     "minutes": 8,
+     "minutes": 5,
      "items": [
       {
        "id": "G1_MD_5-priority-pre-1",
@@ -655,12 +653,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-1.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
         "url": "/lessons/g1-make-tally-charts/",
-        "week": "W23",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "tally"
        },
@@ -673,85 +671,6 @@
       {
        "id": "G1_MD_5-priority-pre-2",
        "n": 2,
-       "ccss": [
-        "1.MD.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.C.4",
-       "prompt": "Draw tally marks for 14.",
-       "form_prompt": "Draw tally marks for 14. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "2 gates and 4 marks",
-       "answer_full": "2 gates and 4 marks",
-       "points": 1,
-       "help": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw tally marks for 14.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-2.png",
-       "source_lesson": {
-        "id": "G1_Make_tally_charts",
-        "title": "Make tally charts",
-        "url": "/lessons/g1-make-tally-charts/",
-        "week": "W23",
-        "problem": "Exit ticket 1",
-        "helper": "pad"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_MD_5-priority-pre-3",
-       "n": 3,
-       "ccss": [
-        "1.MD.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.C.4",
-       "prompt": "Count the pictures. Complete the table.",
-       "form_prompt": "Count the pictures. Complete the table.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "star 2, circle 5",
-       "accept": [
-        "star 2, circle 5"
-       ],
-       "paper_answer": "star 2, circle 5",
-       "answer_full": "star 2, circle 5",
-       "points": 1,
-       "help": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-3.png",
-       "source_lesson": {
-        "id": "G1_Tables",
-        "title": "Tables",
-        "url": "/lessons/g1-tables/",
-        "week": "W23",
-        "problem": "You Do 3",
-        "helper": "mixed"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "6": "5"
-       }
-      },
-      {
-       "id": "G1_MD_5-priority-pre-4",
-       "n": 4,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -775,12 +694,12 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-4.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-2.png",
        "source_lesson": {
         "id": "G1_Tables",
         "title": "Tables",
         "url": "/lessons/g1-tables/",
-        "week": "W23",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": "dtable"
        },
@@ -788,8 +707,48 @@
        "numbers_changed": {}
       },
       {
-       "id": "G1_MD_5-priority-pre-5",
-       "n": 5,
+       "id": "G1_MD_5-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Shade 3 blocks for red.",
+       "form_prompt": "Shade 3 blocks for red. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 blocks shaded",
+       "answer_full": "3 blocks shaded",
+       "points": 1,
+       "help": "Say: \"Shade 3 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade 3 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Block_diagrams",
+        "title": "Block diagrams",
+        "url": "/lessons/g1-block-diagrams/",
+        "week": "W17",
+        "problem": "You Do 3",
+        "helper": "blocks"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3"
+       }
+      },
+      {
+       "id": "G1_MD_5-priority-pre-4",
+       "n": 4,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -813,12 +772,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-5.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-4.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W25",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -829,48 +788,8 @@
        }
       },
       {
-       "id": "G1_MD_5-priority-pre-6",
-       "n": 6,
-       "ccss": [
-        "1.MD.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.C.4",
-       "prompt": "2 children chose red. Draw the circles.",
-       "form_prompt": "2 children chose red. Draw the circles.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "2 circles",
-       "accept": [
-        "2 circles"
-       ],
-       "paper_answer": "2 circles",
-       "answer_full": "2 circles",
-       "points": 1,
-       "help": "Say: \"2 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"2 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-6.png",
-       "source_lesson": {
-        "id": "G1_Draw_pictograms_1_1",
-        "title": "Draw pictograms (1-1)",
-        "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W25",
-        "problem": "You Do 1",
-        "helper": "pictogram"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2"
-       }
-      },
-      {
-       "id": "G1_MD_5-priority-pre-7",
-       "n": 7,
+       "id": "G1_MD_5-priority-pre-5",
+       "n": 5,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -898,64 +817,28 @@
        "answer_line": "rice fish salad",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-7.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-pre-5.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
-      },
-      {
-       "id": "G1_MD_5-priority-pre-8",
-       "n": 8,
-       "ccss": [
-        "1.MD.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.C.4",
-       "prompt": "Find how many more teachers had rice than fish.",
-       "form_prompt": "Find how many more teachers had rice than fish. ___ more",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "6 − 3 = 3",
-       "accept": [
-        "6 − 3 = 3"
-       ],
-       "paper_answer": "6 − 3 = 3 more",
-       "answer_full": "6 − 3 = 3 more",
-       "points": 1,
-       "help": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "___ more",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-pre-8.png",
-       "source_lesson": {
-        "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
-        "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
-        "problem": "Exit ticket 2",
-        "helper": "Name"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 7"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g1-statistics/priority-post.pdf",
      "key": "g1-statistics/priority-post-key.pdf",
-     "pages": 3,
-     "minutes": 8,
+     "pages": 2,
+     "minutes": 5,
      "items": [
       {
        "id": "G1_MD_5-priority-post-1",
@@ -983,12 +866,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-1.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
         "url": "/lessons/g1-make-tally-charts/",
-        "week": "W23",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "tally"
        },
@@ -1001,85 +884,6 @@
       {
        "id": "G1_MD_5-priority-post-2",
        "n": 2,
-       "ccss": [
-        "1.MD.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.C.4",
-       "prompt": "Count the tally marks.",
-       "form_prompt": "Count the tally marks.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "11",
-       "accept": [
-        "11"
-       ],
-       "paper_answer": "11",
-       "answer_full": "11",
-       "points": 1,
-       "help": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the tally marks.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-2.png",
-       "source_lesson": {
-        "id": "G1_Make_tally_charts",
-        "title": "Make tally charts",
-        "url": "/lessons/g1-make-tally-charts/",
-        "week": "W23",
-        "problem": "Exit ticket 2",
-        "helper": "tally"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_MD_5-priority-post-3",
-       "n": 3,
-       "ccss": [
-        "1.MD.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.C.4",
-       "prompt": "Count the pictures. Complete the table.",
-       "form_prompt": "Count the pictures. Complete the table.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "star 2, circle 8",
-       "accept": [
-        "star 2, circle 8"
-       ],
-       "paper_answer": "star 2, circle 8",
-       "answer_full": "star 2, circle 8",
-       "points": 1,
-       "help": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the pictures. Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-3.png",
-       "source_lesson": {
-        "id": "G1_Tables",
-        "title": "Tables",
-        "url": "/lessons/g1-tables/",
-        "week": "W23",
-        "problem": "You Do 3",
-        "helper": "mixed"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "6": "8"
-       }
-      },
-      {
-       "id": "G1_MD_5-priority-post-4",
-       "n": 4,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -1107,12 +911,12 @@
        "answer_line": "fish dog cat",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-4.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-2.png",
        "source_lesson": {
         "id": "G1_Tables",
         "title": "Tables",
         "url": "/lessons/g1-tables/",
-        "week": "W23",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
@@ -1120,8 +924,48 @@
        "numbers_changed": {}
       },
       {
-       "id": "G1_MD_5-priority-post-5",
-       "n": 5,
+       "id": "G1_MD_5-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Shade 5 blocks for red.",
+       "form_prompt": "Shade 5 blocks for red. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "5 blocks shaded",
+       "answer_full": "5 blocks shaded",
+       "points": 1,
+       "help": "Say: \"Shade 5 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade 5 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-3.png",
+       "source_lesson": {
+        "id": "G1_Block_diagrams",
+        "title": "Block diagrams",
+        "url": "/lessons/g1-block-diagrams/",
+        "week": "W17",
+        "problem": "You Do 3",
+        "helper": "blocks"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "5"
+       }
+      },
+      {
+       "id": "G1_MD_5-priority-post-4",
+       "n": 4,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -1145,12 +989,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-5.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-4.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W25",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -1161,124 +1005,41 @@
        }
       },
       {
-       "id": "G1_MD_5-priority-post-6",
-       "n": 6,
+       "id": "G1_MD_5-priority-post-5",
+       "n": 5,
        "ccss": [
         "1.MD.C.4"
        ],
        "review": false,
        "ccss_label": "1.MD.C.4",
-       "prompt": "3 children chose red. Draw the circles.",
-       "form_prompt": "3 children chose red. Draw the circles.",
+       "prompt": "Find how many more teachers had rice than fish.",
+       "form_prompt": "Find how many more teachers had rice than fish. ___ more",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "3 circles",
+       "answer": "6 − 3 = 3",
        "accept": [
-        "3 circles"
+        "6 − 3 = 3"
        ],
-       "paper_answer": "3 circles",
-       "answer_full": "3 circles",
+       "paper_answer": "6 − 3 = 3 more",
+       "answer_full": "6 − 3 = 3 more",
        "points": 1,
-       "help": "Say: \"3 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"3 children chose red. Draw the circles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more teachers had rice than fish.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-6.png",
-       "source_lesson": {
-        "id": "G1_Draw_pictograms_1_1",
-        "title": "Draw pictograms (1-1)",
-        "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W25",
-        "problem": "You Do 1",
-        "helper": "pictogram"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "3"
-       }
-      },
-      {
-       "id": "G1_MD_5-priority-post-7",
-       "n": 7,
-       "ccss": [
-        "1.MD.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.C.4",
-       "prompt": "Find how many children chose yellow.",
-       "form_prompt": "Find how many children chose yellow.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6",
-       "answer_full": "6",
-       "points": 1,
-       "help": "Say: \"Find how many children chose yellow.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find how many children chose yellow.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-7.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-priority-post-5.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
-        "problem": "You Do 1",
+        "week": "W18",
+        "problem": "Exit ticket 2",
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_MD_5-priority-post-8",
-       "n": 8,
-       "ccss": [
-        "1.MD.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.MD.C.4",
-       "prompt": "Which color is the least popular? Circle.",
-       "form_prompt": "Which color is the least popular? Circle.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "green",
-        "purple",
-        "blue",
-        "yellow"
-       ],
-       "answer": "green",
-       "accept": [
-        "green"
-       ],
-       "paper_answer": "green",
-       "answer_full": "green",
-       "points": 1,
-       "help": "Say: \"Which color is the least popular? Circle.\" Point to the picture. Read the choices: \"green\", \"purple\", \"blue\", \"yellow\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which color is the least popular? Circle.\" Point to the picture. Read the choices: \"green\", \"purple\", \"blue\", \"yellow\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "green purple blue yellow",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-priority-post-8.png",
-       "source_lesson": {
-        "id": "G1_Interpret_pictograms_1_1",
-        "title": "Interpret pictograms (1-1)",
-        "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
-        "problem": "You Do 2",
-        "helper": "Name"
-       },
-       "how": "as in the lesson, no number to change, choices in a new order",
        "numbers_changed": {}
       }
      ]
@@ -1288,21 +1049,31 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W25",
+   "test_week": "W19",
    "lessons": [
     {
      "id": "G1_Make_tally_charts",
      "title": "Make tally charts",
-     "week": "W23",
+     "week": "W18",
      "codes": [
       "1.MD.C.4"
      ],
      "tested": true
     },
     {
+     "id": "G1_Block_diagrams",
+     "title": "Block diagrams",
+     "week": "W18",
+     "codes": [
+      "1.MD.C.4",
+      "2.MD.D.10"
+     ],
+     "tested": true
+    },
+    {
      "id": "G1_Draw_pictograms_1_1",
      "title": "Draw pictograms (1-1)",
-     "week": "W25",
+     "week": "W19",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -1312,7 +1083,7 @@
     {
      "id": "G1_Interpret_pictograms_1_1",
      "title": "Interpret pictograms (1-1)",
-     "week": "W25",
+     "week": "W19",
      "codes": [
       "1.MD.C.4",
       "2.MD.D.10"
@@ -1322,7 +1093,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 6,
+    "warn": 8,
     "findings": [
      {
       "level": "WARN",
@@ -1332,13 +1103,19 @@
      },
      {
       "level": "WARN",
-      "where": "G1.MD.5 Essential pre 5",
+      "where": "G1.MD.5 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Block_diagrams as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Essential pre 7",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Interpret_pictograms_1_1 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G1.MD.5 Essential pre 6",
+      "where": "G1.MD.5 Essential pre 8",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
      },
@@ -1350,13 +1127,19 @@
      },
      {
       "level": "WARN",
-      "where": "G1.MD.5 Essential post 5",
+      "where": "G1.MD.5 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Block_diagrams as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.MD.5 Essential post 7",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G1_Interpret_pictograms_1_1 as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G1.MD.5 Essential post 6",
+      "where": "G1.MD.5 Essential post 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G1_Interpret_pictograms_1_1 as the lesson has it"
      }
@@ -1368,7 +1151,7 @@
      "paper": "g1-statistics/essential-pre.pdf",
      "key": "g1-statistics/essential-pre-key.pdf",
      "pages": 3,
-     "minutes": 6,
+     "minutes": 8,
      "items": [
       {
        "id": "G1_MD_5-essential-pre-1",
@@ -1396,12 +1179,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-1.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
         "url": "/lessons/g1-make-tally-charts/",
-        "week": "W23",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "tally"
        },
@@ -1437,12 +1220,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-2.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-2.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
         "url": "/lessons/g1-make-tally-charts/",
-        "week": "W23",
+        "week": "W18",
         "problem": "Exit ticket 1",
         "helper": "pad"
        },
@@ -1452,6 +1235,84 @@
       {
        "id": "G1_MD_5-essential-pre-3",
        "n": 3,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Shade 3 blocks for red.",
+       "form_prompt": "Shade 3 blocks for red. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3 blocks shaded",
+       "answer_full": "3 blocks shaded",
+       "points": 1,
+       "help": "Say: \"Shade 3 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade 3 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Block_diagrams",
+        "title": "Block diagrams",
+        "url": "/lessons/g1-block-diagrams/",
+        "week": "W18",
+        "problem": "You Do 3",
+        "helper": "blocks"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3"
+       }
+      },
+      {
+       "id": "G1_MD_5-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Find how many more like yellow than red.",
+       "form_prompt": "Find how many more like yellow than red. ___ more",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "11 − 5 = 6",
+       "accept": [
+        "11 − 5 = 6"
+       ],
+       "paper_answer": "11 − 5 = 6 more",
+       "answer_full": "11 − 5 = 6 more",
+       "points": 1,
+       "help": "Say: \"Find how many more like yellow than red.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more like yellow than red.\" Point to the picture. Read the answer line: \"blank more\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ more",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Block_diagrams",
+        "title": "Block diagrams",
+        "url": "/lessons/g1-block-diagrams/",
+        "week": "W18",
+        "problem": "Exit ticket 1",
+        "helper": "blocks"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_5-essential-pre-5",
+       "n": 5,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -1475,12 +1336,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-3.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-5.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W25",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -1491,8 +1352,8 @@
        }
       },
       {
-       "id": "G1_MD_5-essential-pre-4",
-       "n": 4,
+       "id": "G1_MD_5-essential-pre-6",
+       "n": 6,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -1516,12 +1377,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-4.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-6.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W25",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "pictogram"
        },
@@ -1531,8 +1392,8 @@
        }
       },
       {
-       "id": "G1_MD_5-essential-pre-5",
-       "n": 5,
+       "id": "G1_MD_5-essential-pre-7",
+       "n": 7,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -1560,12 +1421,12 @@
        "answer_line": "rice fish salad",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-5.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-7.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "Name"
        },
@@ -1573,8 +1434,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G1_MD_5-essential-pre-6",
-       "n": 6,
+       "id": "G1_MD_5-essential-pre-8",
+       "n": 8,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -1598,26 +1459,28 @@
        "answer_line": "___ more",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-pre-6.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-pre-8.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
+        "week": "W19",
         "problem": "Exit ticket 2",
         "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 10"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g1-statistics/essential-post.pdf",
      "key": "g1-statistics/essential-post-key.pdf",
-     "pages": 2,
-     "minutes": 6,
+     "pages": 3,
+     "minutes": 8,
      "items": [
       {
        "id": "G1_MD_5-essential-post-1",
@@ -1645,12 +1508,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-1.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-1.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
         "url": "/lessons/g1-make-tally-charts/",
-        "week": "W23",
+        "week": "W18",
         "problem": "You Do 1",
         "helper": "tally"
        },
@@ -1686,12 +1549,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-2.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-2.png",
        "source_lesson": {
         "id": "G1_Make_tally_charts",
         "title": "Make tally charts",
         "url": "/lessons/g1-make-tally-charts/",
-        "week": "W23",
+        "week": "W18",
         "problem": "Exit ticket 2",
         "helper": "tally"
        },
@@ -1701,6 +1564,84 @@
       {
        "id": "G1_MD_5-essential-post-3",
        "n": 3,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Shade 5 blocks for red.",
+       "form_prompt": "Shade 5 blocks for red. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "5 blocks shaded",
+       "answer_full": "5 blocks shaded",
+       "points": 1,
+       "help": "Say: \"Shade 5 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade 5 blocks for red.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-3.png",
+       "source_lesson": {
+        "id": "G1_Block_diagrams",
+        "title": "Block diagrams",
+        "url": "/lessons/g1-block-diagrams/",
+        "week": "W18",
+        "problem": "You Do 3",
+        "helper": "blocks"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "5"
+       }
+      },
+      {
+       "id": "G1_MD_5-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "1.MD.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.MD.C.4",
+       "prompt": "Find how many children chose mint.",
+       "form_prompt": "Find how many children chose mint.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Find how many children chose mint.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many children chose mint.\" Point to the picture. Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-4.png",
+       "source_lesson": {
+        "id": "G1_Block_diagrams",
+        "title": "Block diagrams",
+        "url": "/lessons/g1-block-diagrams/",
+        "week": "W18",
+        "problem": "Exit ticket 2",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_MD_5-essential-post-5",
+       "n": 5,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -1724,12 +1665,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-3.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-5.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W25",
+        "week": "W19",
         "problem": "Exit ticket 1",
         "helper": "blank"
        },
@@ -1740,8 +1681,8 @@
        }
       },
       {
-       "id": "G1_MD_5-essential-post-4",
-       "n": 4,
+       "id": "G1_MD_5-essential-post-6",
+       "n": 6,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -1765,12 +1706,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-4.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-6.png",
        "source_lesson": {
         "id": "G1_Draw_pictograms_1_1",
         "title": "Draw pictograms (1-1)",
         "url": "/lessons/g1-draw-pictograms-1-1/",
-        "week": "W25",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "pictogram"
        },
@@ -1780,8 +1721,8 @@
        }
       },
       {
-       "id": "G1_MD_5-essential-post-5",
-       "n": 5,
+       "id": "G1_MD_5-essential-post-7",
+       "n": 7,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -1805,12 +1746,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-5.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-7.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "Name"
        },
@@ -1818,8 +1759,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G1_MD_5-essential-post-6",
-       "n": 6,
+       "id": "G1_MD_5-essential-post-8",
+       "n": 8,
        "ccss": [
         "1.MD.C.4"
        ],
@@ -1848,12 +1789,12 @@
        "answer_line": "green purple blue yellow",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-statistics/paper/G1_MD_5-essential-post-6.png",
+       "image": "/lessons/tests/g1-statistics/img/G1_MD_5-essential-post-8.png",
        "source_lesson": {
         "id": "G1_Interpret_pictograms_1_1",
         "title": "Interpret pictograms (1-1)",
         "url": "/lessons/g1-interpret-pictograms-1-1/",
-        "week": "W25",
+        "week": "W19",
         "problem": "You Do 2",
         "helper": "Name"
        },
@@ -1864,5 +1805,147 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "PK",
+   "K"
+  ],
+  "mode": "Small group read-aloud (PK4 to Grade 1): read each Part 1 question aloud to a small group, point to the picture, and record what each child says, points to or writes. Stop a child by the stop rule.",
+  "stop_rule": "Stop rule: start at Section A (PK4) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below PK4; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G1_Make_tally_charts",
+    "key_title": "Make tally charts",
+    "key_slug": "g1-make-tally-charts",
+    "ccss": [
+     "1.MD.C.4"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-sort-objects-to-a-type",
+      "lesson": "PK_Sort_objects_to_a_type",
+      "title": "Sort objects to a type"
+     },
+     "K": {
+      "slug": "k-sort-into-categories-count-each-group-and-find-the-total",
+      "lesson": "K_Sort_count_find_total",
+      "title": "Sort into categories, count each group and find the total"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 2,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G1.MD.5 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Sort_objects_to_a_type as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G1.MD.5 Part 1",
+     "rule": "thin",
+     "msg": "1 key skill(s) with a rung below the unit's grade"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G1_MD_5-part1-PK-1",
+    "n": 1,
+    "ccss": [
+     "K.MD.B.3"
+    ],
+    "review": false,
+    "ccss_label": "K.MD.B.3",
+    "prompt": "Circle the cars.",
+    "form_prompt": "Circle the cars. How many do you circle? Type the number.",
+    "form": "rephrased",
+    "kind": "number",
+    "choices": [],
+    "answer": "3",
+    "accept": [
+     "3"
+    ],
+    "paper_answer": "the 3 cars",
+    "answer_full": "the 3 cars. Then: “These are cars. These are not cars.”",
+    "points": 1,
+    "help": "Say: \"Circle the cars.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the cars.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g1-statistics/img/G1_MD_5-part1-PK-1.png",
+    "source_lesson": {
+     "id": "PK_Sort_objects_to_a_type",
+     "title": "Sort objects to a type",
+     "url": "/lessons/pk-sort-objects-to-a-type/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "mixed"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 1,
+    "rung": "pk-sort-objects-to-a-type"
+   },
+   {
+    "id": "G1_MD_5-part1-K-1",
+    "n": 2,
+    "ccss": [
+     "K.MD.B.3",
+     "K.CC.B.5"
+    ],
+    "review": false,
+    "ccss_label": "K.MD.B.3 · K.CC.B.5",
+    "prompt": "Count each group. Find the total.",
+    "form_prompt": "Count each group. Find the total.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "balls 3, bears 2, total 5",
+    "accept": [
+     "balls 3, bears 2, total 5"
+    ],
+    "paper_answer": "balls 3, bears 2, total 5",
+    "answer_full": "balls 3, bears 2, total 5",
+    "points": 1,
+    "help": "Say: \"Count each group. Find the total.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g1-statistics/img/G1_MD_5-part1-K-1.png",
+    "source_lesson": {
+     "id": "K_Sort_count_find_total",
+     "title": "Sort into categories, count each group and find the total",
+     "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "MT"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "3": "2",
+     "4": "3",
+     "7": "5"
+    },
+    "grade": "K",
+    "skill": 1,
+    "rung": "k-sort-into-categories-count-each-group-and-find-the-total"
+   }
+  ]
  }
 }

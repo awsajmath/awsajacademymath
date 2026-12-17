@@ -14,7 +14,7 @@
   "6329586e09": "1 week is 7 days. / 3 *groups* of 7. | 3 × 7 = [21]. / 3 weeks is [21] days.",
   "13cc299529": "I *split* 7 / into 5 and 2. / Then I add. | 5 × 3 = [15]. / 2 × 3 = [6]. / 7 × 3 = [21].",
   "cbc0f8fbcc": "35 ÷ 7 = 5. / *1 more row* of 7 / makes 42. | 6 × 7 = 42, / so 42 ÷ 7 = [6].",
-  "f1d1562495": "I multiply *both* parts. / 5 × 4 = 20. / 2 × 4 = 8, not 2. | 7 × 4 = [28]. / Tiny is [false].",
+  "f1d1562495": "I multiply *both* parts. / 2 × 4 is 8, not 2. | 20 + 8 = [28]. / It is [false].",
   "f85b509101": "5 *groups* of 7. / Multiply turns around. | 5 × 7 = [35]. / 7 × 5 = [35].",
   "79f87d7c05": "I *split* 7 / into 5 and 2. / Then I add. | 5 × 8 = [40]. / 2 × 8 = [16]. / 7 × 8 = [56].",
   "79568057ca": "6 teams of 7. / *Multiply*, then *take away*. | 6 × 7 = [42]. / 42 − 10 = [32]. / [32] players are left.",

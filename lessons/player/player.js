@@ -290,6 +290,21 @@
   };
 })();
 /* databundles:end */
+/* offline:start: keep pages working when the school network drops the connection; see sw.js at the site root */
+(function () {
+  'use strict';
+  try {
+    if (typeof navigator === 'undefined' || !('serviceWorker' in navigator) || !window.isSecureContext) return;
+    if (window.__awsajSW || /[?&]nosw\b/.test(location.search)) return;
+    window.__awsajSW = true;
+    var s = document.currentScript && document.currentScript.src;
+    var m = s && s.match(/^(.*\/)(?:lessons\/player\/player|home\/home|lessons\/paper\/paper)\.js(?:[?#].*)?$/);
+    if (!m) return;
+    var go = function () { navigator.serviceWorker.register(m[1] + 'sw.js', { scope: m[1] }).catch(function () {}); };
+    if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+  } catch (e) {}
+})();
+/* offline:end */
 /* Awsaj lesson player: one shared script for every customized lesson.
    A lesson page holds its slides (<section data-sec="...">) and sets window.LESSON:
      { id, grade, gradeName, title, wrm, ccss, tools: [...], notes: [...per slide],
@@ -1035,8 +1050,14 @@
   // what the big view shows: the You Do templates, or (Tim, 5 Dec) the problem boxes of any slide with several problems
   // (warm-up, check, exit, answers): a tap on a box shows it big
   const popList = () => { const ts = popTpl(); return ts.length ? ts : probs(); };
+  // the big view on an answer slide (Tim 16 Dec): the tap that opens it also shows that problem's answer on the slide (an
+  // answer slide's tap-to-show), and Next in the big view walked on. After Close the slide's answers are as they were
+  // before the tap, so no answer stays on show that the class has not reached yet
+  let popRev = null, downRev = null;
+  const revNow = () => ({ cur, at: performance.now(), l: steps().map(x => !x.classList.contains('stephide')) });
   function openPop(n) {
     const ts = popList(); if (!ts.length || mode !== 'slides') return false;
+    if (pop < 0) popRev = downRev && downRev.cur === cur && performance.now() - downRev.at < 2000 ? downRev : revNow();
     pop = Math.max(0, Math.min(ts.length - 1, n));
     const body = popEl.querySelector('.ypi');
     const it = ts[pop];
@@ -1143,6 +1164,8 @@
   function closePop(quiet) {
     if (popM) { popM.remove(); popM = null; popSrc = null; }
     if (pop < 0) return false;
+    if (popRev && popRev.cur === cur) { const st = steps(); if (st.length === popRev.l.length) st.forEach((x, i) => x.classList.toggle('stephide', !popRev.l[i])); }
+    popRev = null;
     pop = -1; popEl.hidden = true; popHead.hidden = true; document.body.classList.remove('popopen'); popEl.classList.remove('yppic', 'ypgen'); popHead.classList.remove('yppic', 'ypgen');
     popHead.querySelectorAll('.ypgtools').forEach(x => x.remove());
     if (!quiet) redraw();
@@ -1198,7 +1221,7 @@
   function paint(cv, list) {
     const c = cv.getContext('2d'); c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, cv.width, cv.height);
     c.setTransform(cv.width / cv._lw, 0, 0, cv.height / cv._lh, 0, 0);
-    (list || []).forEach(s => { if (s.f) drawInkFill(c, s, list, cv._lw, cv._lh); });     // S13: Magic color fills, under the ink
+    (list || []).forEach(s => { if (s.f) drawInkFill(c, s, list, cv._lw, cv._lh, cv._wall); });     // S13: Magic color fills, under the ink
     (list || []).forEach(s => { if (!s.f) drawStroke(c, s); });
   }
   /* ---------- S13: Magic color inside a closed shape the teacher drew with the pen ----------
@@ -1211,23 +1234,36 @@
   const INK_GAP = 12, INK_Q = 0.5, INK_A = 0.5;    // logical px (a slide is 1600 wide); the area is worked out at half size
   // a sheet page is 1240 wide and its pen is 1240 / 1600 × 1.1 of the slide's: its gap is the same share
   const inkGap = lw => lw === 1600 ? INK_GAP : INK_GAP * 1240 / 1600 * 1.1;
-  function inkFillMask(list, x, y, lw, lh) {
+  // a PDF-only sheet page (wall: its picture canvas): the page's own dark lines are walls too, so a tap inside a shape
+  // printed on the page fills it (Tim 14 Dec item 7). Worked out once per page at the fill's half size
+  function wallOf(base, W, H) {
+    if (base._wd && base._wd.W === W) return base._wd.m;
+    const c = document.createElement('canvas'); c.width = W; c.height = H; const g = c.getContext('2d');
+    g.fillStyle = '#fff'; g.fillRect(0, 0, W, H); g.drawImage(base, 0, 0, W, H);
+    const d = g.getImageData(0, 0, W, H).data, m = new Uint8Array(W * H);
+    for (let i = 0; i < m.length; i++) if (d[i * 4] * 0.3 + d[i * 4 + 1] * 0.59 + d[i * 4 + 2] * 0.11 < 200) m[i] = 1;
+    Object.defineProperty(base, '_wd', { value: { W, m }, writable: true, configurable: true, enumerable: false });
+    return m;
+  }
+  function inkFillMask(list, x, y, lw, lh, wall) {
     const GAP = inkGap(lw);
     const W = Math.round(lw * INK_Q), H = Math.round(lh * INK_Q), lines = list.filter(s => !s.f && !s.hl && s.p.length > 1);
-    if (!lines.length) return null;
+    if (!lines.length && !wall) return null;
     const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
     const g = cv.getContext('2d'); g.setTransform(INK_Q, 0, 0, INK_Q, 0, 0);
     lines.forEach(s => drawStroke(g, { c: '#000', w: s.w + 2 * GAP, p: s.p }));
-    const d = g.getImageData(0, 0, W, H).data;
+    const d = g.getImageData(0, 0, W, H).data, wm = wall ? wallOf(wall, W, H) : null;
+    const isWall = j => d[j * 4 + 3] > 100 || (wm && wm[j]);
     const sx = Math.round(x * INK_Q), sy = Math.round(y * INK_Q); if (sx < 0 || sy < 0 || sx >= W || sy >= H) return null;
-    if (d[(sy * W + sx) * 4 + 3] > 100) return null;                     // on the line
+    if (isWall(sy * W + sx)) return null;                                // on the line
     const reg = new Uint8Array(W * H), st = [sy * W + sx]; reg[st[0]] = 1;
-    let x0 = W, y0 = H, x1 = 0, y1 = 0;
+    let x0 = W, y0 = H, x1 = 0, y1 = 0, n = 0;
     while (st.length) {
       const i = st.pop(), px = i % W, py = (i - px) / W;
       if (px === 0 || py === 0 || px === W - 1 || py === H - 1) return null;   // reaches the edge: not a closed shape
+      if (wm && ++n > W * H * 0.3) return null;                          // a page's open white space (a frame round the page) is not a shape
       if (px < x0) x0 = px; if (px > x1) x1 = px; if (py < y0) y0 = py; if (py > y1) y1 = py;
-      for (const j of [i - 1, i + 1, i - W, i + W]) if (!reg[j] && d[j * 4 + 3] <= 100) { reg[j] = 1; st.push(j); }
+      for (const j of [i - 1, i + 1, i - W, i + W]) if (!reg[j] && !isWall(j)) { reg[j] = 1; st.push(j); }
     }
     // grow back under the line (a square of the gap: rows, then columns)
     const r = Math.round(GAP * INK_Q), a = new Uint8Array(W * H), b = new Uint8Array(W * H);
@@ -1235,12 +1271,14 @@
       if (reg[py * W + px]) for (let k = Math.max(0, px - r); k <= Math.min(W - 1, px + r); k++) a[py * W + k] = 1;
     for (let px = Math.max(0, x0 - r); px <= Math.min(W - 1, x1 + r); px++) for (let py = Math.max(0, y0 - 1); py <= Math.min(H - 1, y1 + 1); py++)
       if (a[py * W + px]) for (let k = Math.max(0, py - r); k <= Math.min(H - 1, py + r); k++) b[k * W + px] = 1;
+    // a page's own line is not crossed: the grown edge stops on the far side of a printed line (only pen lines are grown under)
+    if (wm) for (let j = 0; j < b.length; j++) if (b[j] && !reg[j] && !(d[j * 4 + 3] > 100) && !wm[j]) b[j] = 0;
     // bb: the area's box in the page's own units (a new pen line far from it cannot change it)
     return { m: b, W, H, bb: [(x0 - r - 1) / INK_Q, (y0 - r - 1) / INK_Q, (x1 + r + 1) / INK_Q, (y1 + r + 1) / INK_Q] };
   }
   const inkSig = list => list.filter(s => !s.f && !s.hl).map(s => s.p.length).join(',');
   // a pen line's box (kept with it while its points stay the same; not saved)
-  function inkBox(s) {
+  function penBox(s) {
     if (s._bb && s._bb.n === s.p.length) return s._bb;
     let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
     s.p.forEach(q => { if (q[0] < x0) x0 = q[0]; if (q[0] > x1) x1 = q[0]; if (q[1] < y0) y0 = q[1]; if (q[1] > y1) y1 = q[1]; });
@@ -1251,21 +1289,21 @@
   // the page made every fill work its area out again, on every frame of the stroke.
   function inkSigNear(list, bb, lw) {
     const m = 2 * inkGap(lw) + 2;
-    return list.filter(s => !s.f && !s.hl && s.p.length > 1).filter(s => { const b = inkBox(s), e = s.w / 2 + m;
+    return list.filter(s => !s.f && !s.hl && s.p.length > 1).filter(s => { const b = penBox(s), e = s.w / 2 + m;
       return b.x1 + e >= bb[0] && b.x0 - e <= bb[2] && b.y1 + e >= bb[1] && b.y0 - e <= bb[3]; }).map(s => s.p.length + '@' + s.p[0]).join(',');
   }
   const fillSig = (list, v, lw) => (v ? inkSigNear(list, v.bb, lw) : 'all:' + inkSig(list)) + '|' + lw;
-  function inkMaskOf(s, list, lw, lh) {
+  function inkMaskOf(s, list, lw, lh, wall) {
     if (!s._m || s._m.lw !== lw || s._m.sig !== fillSig(list, s._m.v, lw)) {
-      const v = inkFillMask(list, s.p[0][0], s.p[0][1], lw, lh);
+      const v = inkFillMask(list, s.p[0][0], s.p[0][1], lw, lh, wall);
       Object.defineProperty(s, '_m', { value: { sig: fillSig(list, v, lw), v, lw }, writable: true, configurable: true, enumerable: false });   // not saved
     }
     return s._m.v;
   }
   // the fill's coloured picture is kept with it (not saved) until its area or colour changes: building it walks every
   // pixel, and the page is redrawn on every frame of a highlighter stroke (Tim, 14 Dec: pen lag with fills on the slide)
-  function drawInkFill(c, s, list, lw, lh) {
-    const v = inkMaskOf(s, list, lw, lh); if (!v) return;              // its line was rubbed out: the fill waits, unseen
+  function drawInkFill(c, s, list, lw, lh, wall) {
+    const v = inkMaskOf(s, list, lw, lh, wall); if (!v) return;              // its line was rubbed out: the fill waits, unseen
     let cv = s._fc && s._fc.v === v && s._fc.c === s.c ? s._fc.cv : null;
     if (!cv) {
       cv = document.createElement('canvas'); cv.width = v.W; cv.height = v.H;
@@ -1294,9 +1332,9 @@
     const x = (clientX - r.left) * cv._lw / r.width, y = (clientY - r.top) * cv._lh / r.height;
     const list = get().slice();
     const put = l => { set(l); draw(); save(); };
-    const at = list.filter(s => s.f).reverse().find(s => { const v = inkMaskOf(s, list, cv._lw, cv._lh); if (!v) return false;
+    const at = list.filter(s => s.f).reverse().find(s => { const v = inkMaskOf(s, list, cv._lw, cv._lh, cv._wall); if (!v) return false;
       const px = Math.round(x * INK_Q), py = Math.round(y * INK_Q); return !!v.m[py * v.W + px]; });
-    if (!at && !inkFillMask(list, x, y, cv._lw, cv._lh)) return false;
+    if (!at && !inkFillMask(list, x, y, cv._lw, cv._lh, cv._wall)) return false;
     const before = list.slice();
     let after;
     if (at && at.c === col) after = list.filter(s => s !== at);                                   // same colour: clear it
@@ -1576,6 +1614,7 @@
     const cell = pic.closest(PROB_SEL); if (cell) { const k = probs().indexOf(cell); if (k >= 0) setPick(k); }
     if (openPicture(pic)) e.stopPropagation();
   }, true);
+  stage.addEventListener('pointerdown', () => { if (pop < 0) downRev = revNow(); }, true);   // the answers before a tap (popRev)
   slides.forEach((sl, si) => sl.querySelectorAll(PROB_SEL).forEach((el, k) => el.addEventListener('click', e => {
     if (tool !== 'point' || si !== cur || /\bmg-(color|answer)\b/.test(document.body.className)) return;   // the magic pens use the tap
     if (dragged(e)) return;
@@ -2340,7 +2379,7 @@
     try {
       pdfjsLib.GlobalWorkerOptions.workerSrc = PLAYER_DIR + 'vendor/pdf.worker.min.js';
       const pdf = await pdfjsLib.getDocument(L.sheet).promise;
-      box.innerHTML = '<div class="sheetnote">This lesson\'s sheet is a PDF only: you can write on it, and Magic color fills shapes you draw. Magic answer is off.</div>';
+      box.innerHTML = '<div class="sheetnote">This lesson\'s sheet is a PDF only: you can write on it, and Magic color fills shapes on the page and shapes you draw. Magic answer is off.</div>';
       for (let n = 1; n <= pdf.numPages; n++) {
         const page = await pdf.getPage(n);
         const vp = page.getViewport({ scale: 1240 / page.getViewport({ scale: 1 }).width });
@@ -2350,7 +2389,7 @@
         el.innerHTML = `<span class="plabel">Page ${n} of ${pdf.numPages}</span>`;
         el.appendChild(base); el.appendChild(cv); box.appendChild(el);
         await page.render({ canvasContext: base.getContext('2d'), viewport: vp }).promise;
-        const i = n - 1; sheetPages[i] = { el, cv, ctx: cv.getContext('2d') }; cv._lw = vp.width; cv._lh = vp.height; watchPage(i);
+        const i = n - 1; sheetPages[i] = { el, cv, ctx: cv.getContext('2d') }; cv._lw = vp.width; cv._lh = vp.height; cv._wall = base; watchPage(i);
         bindInk(cv, () => sheetInk[i] || [], l => sheetInk[i] = l, () => redrawSheetPage(i), 1240 / 1600 * 1.1, () => store('sheet', sheetInk));
         redrawSheetPage(i);
       }
@@ -2365,6 +2404,45 @@
   async function loadHtmlSheet(box, src) {
     src = src || L.sheet;
     box.innerHTML = '<div class="sheetmsg">Loading the student sheet…</div>';
+    const S = await readHtmlPages(src);
+    if (!S.pages.length) throw new Error('no pages');
+    // Extra Practice (Tim, 15 Dec): its pages (extra.html) follow the sheet's pages in this view, so the teacher keeps
+    // teaching the same lesson; their problems have their own data-q keys (the Extra Practice guide problems)
+    let X = null;
+    if (L.extraHtml) { try { X = await readHtmlPages(new URL(L.extraHtml, location.href).href); } catch (e) { X = null; } }
+    const all = S.pages.map(pg => ({ pg, R: S })).concat(X ? X.pages.map(pg => ({ pg, R: X, xp: true })) : []);
+    const yd = S.pages.findIndex(pg => pg.querySelector('.sec-youdo'));
+    // where each problem sits (as the PDF's map gives it): the arrow keys and the guide follow the sheet's problems
+    if (!SMAP.length) S.pages.forEach((pg, pi) => { const pr = pg.getBoundingClientRect();
+      pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
+        SMAP.push({ q: el.dataset.q, p: pi, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
+    // the Extra Practice problems: on the pages after the sheet's (measured again once each page is shown)
+    if (X) X.pages.forEach((pg, xi) => { const pr = pg.getBoundingClientRect(), pi = S.pages.length + xi;
+      pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
+        SMAP.push({ q: el.dataset.q, p: pi, xp: true, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
+    if (yd >= 0) document.querySelectorAll('.slide .lead').forEach(x => { x.innerHTML = x.innerHTML.replace(/Turn to page \d+\./, `Turn to page ${yd + 1}.`); });
+    box.innerHTML = '';
+    xpPage0 = X ? S.pages.length : -1;
+    all.forEach(({ pg, R, xp }, i) => {
+      const el = document.createElement('div'); el.className = 'spage hpage' + (xp ? ' xppage' : '');
+      el.innerHTML = xp ? `<span class="plabel">Extra Practice · page ${i - S.pages.length + 1} of ${X.pages.length}</span>` : `<span class="plabel">Page ${i + 1} of ${S.pages.length}</span>`;
+      const f = document.createElement('iframe'); f.className = 'hframe'; f.tabIndex = -1; f.setAttribute('scrolling', 'no');
+      f.srcdoc = `<!doctype html><html${R.hAttr}><head><meta charset="utf-8"><base href="${R.base}">${R.css}<style>html,body{margin:0;padding:0;overflow:hidden;background:#fff}.page{margin:0!important;box-shadow:none!important}</style></head><body${R.lvlAttr}${R.bAttr}>${R.wrapped(pg)}</body></html>`;
+      const cv = document.createElement('canvas'); cv.className = 'sink' + (tool !== 'point' ? ' active' : '');
+      cv.width = 1240; cv.height = Math.round(1240 * 296.5 / 210); cv.dataset.page = i;
+      el.appendChild(f); el.appendChild(cv); box.appendChild(el);
+      sheetPages[i] = { el, cv, ctx: cv.getContext('2d') }; cv._lw = 1240; cv._lh = Math.round(1240 * 296.5 / 210); watchPage(i); watchHtmlPage(i, f);
+      bindInk(cv, () => sheetInk[i] || [], l => sheetInk[i] = l, () => redrawSheetPage(i), 1240 / 1600 * 1.1, () => store('sheet', sheetInk));
+      redrawSheetPage(i);
+    });
+    S.fr.remove(); if (X) X.fr.remove(); fitHtmlPages(); updateSheetCount();
+    // the sheet view may be hidden while it loads, and the guide panel changes its width: fit the pages whenever the box resizes
+    if (window.ResizeObserver) new ResizeObserver(() => fitHtmlPages()).observe(box);
+  }
+  // the first Extra Practice page in the sheet view (-1: none)
+  let xpPage0 = -1;
+  // an HTML paper's A4 pages, laid out in a hidden frame: its pages, its style and the attributes they need
+  async function readHtmlPages(src) {
     const fr = document.createElement('iframe');
     fr.style.cssText = 'position:absolute;left:-10000px;top:0;width:210mm;height:297mm;border:0;visibility:hidden';
     fr.src = src; document.body.appendChild(fr);
@@ -2381,32 +2459,12 @@
     const esc = v => String(v).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
     const bAttr = (d.body.className ? ` class="${esc(d.body.className)}"` : '') + (d.body.getAttribute('style') ? ` style="${esc(d.body.getAttribute('style'))}"` : '');
     const hAttr = (d.documentElement.className ? ` class="${esc(d.documentElement.className)}"` : '') + (d.documentElement.getAttribute('style') ? ` style="${esc(d.documentElement.getAttribute('style'))}"` : '');
+    const lvlAttr = d.body.hasAttribute('data-level') ? ` data-level="${esc(lvl)}"` : '';
     // and the page's own wrappers (e.g. <div id="pages" data-level="2">): rules such as div[data-level="2"] .cell .vis size
     // the pictures, so the page goes back inside a copy of each wrapper it sat in
     const wrapped = pg => { let h = pg.outerHTML; for (let a = pg.parentElement; a && a !== d.body && a !== d.documentElement; a = a.parentElement) {
       const c = a.cloneNode(false); ['margin', 'padding', 'border'].forEach(k => c.style.setProperty(k, '0', 'important')); c.innerHTML = '\u0001'; h = c.outerHTML.replace('\u0001', () => h); } return h; };
-    const yd = pages.findIndex(pg => pg.querySelector('.sec-youdo'));
-    // where each problem sits (as the PDF's map gives it): the arrow keys and the guide follow the sheet's problems
-    if (!SMAP.length) pages.forEach((pg, pi) => { const pr = pg.getBoundingClientRect();
-      pg.querySelectorAll('[data-q]').forEach(el => { const r = el.getBoundingClientRect();
-        SMAP.push({ q: el.dataset.q, p: pi, t: (r.top - pr.top) / pr.height, b: (r.bottom - pr.top) / pr.height, l: (r.left - pr.left) / pr.width, r: (r.right - pr.left) / pr.width }); }); });
-    if (yd >= 0) document.querySelectorAll('.slide .lead').forEach(x => { x.innerHTML = x.innerHTML.replace(/Turn to page \d+\./, `Turn to page ${yd + 1}.`); });
-    box.innerHTML = '';
-    pages.forEach((pg, i) => {
-      const el = document.createElement('div'); el.className = 'spage hpage';
-      el.innerHTML = `<span class="plabel">Page ${i + 1} of ${pages.length}</span>`;
-      const f = document.createElement('iframe'); f.className = 'hframe'; f.tabIndex = -1; f.setAttribute('scrolling', 'no');
-      f.srcdoc = `<!doctype html><html${hAttr}><head><meta charset="utf-8"><base href="${base}">${css}<style>html,body{margin:0;padding:0;overflow:hidden;background:#fff}.page{margin:0!important;box-shadow:none!important}</style></head><body${d.body.hasAttribute('data-level') ? ` data-level="${esc(lvl)}"` : ''}${bAttr}>${wrapped(pg)}</body></html>`;
-      const cv = document.createElement('canvas'); cv.className = 'sink' + (tool !== 'point' ? ' active' : '');
-      cv.width = 1240; cv.height = Math.round(1240 * 296.5 / 210); cv.dataset.page = i;
-      el.appendChild(f); el.appendChild(cv); box.appendChild(el);
-      sheetPages[i] = { el, cv, ctx: cv.getContext('2d') }; cv._lw = 1240; cv._lh = Math.round(1240 * 296.5 / 210); watchPage(i); watchHtmlPage(i, f);
-      bindInk(cv, () => sheetInk[i] || [], l => sheetInk[i] = l, () => redrawSheetPage(i), 1240 / 1600 * 1.1, () => store('sheet', sheetInk));
-      redrawSheetPage(i);
-    });
-    fr.remove(); fitHtmlPages(); updateSheetCount();
-    // the sheet view may be hidden while it loads, and the guide panel changes its width: fit the pages whenever the box resizes
-    if (window.ResizeObserver) new ResizeObserver(() => fitHtmlPages()).observe(box);
+    return { fr, pages, css, base, bAttr, hAttr, lvlAttr, wrapped };
   }
   let sheetW = 0;
   function fitHtmlPages() {
@@ -2706,7 +2764,7 @@
     const put = el => box.insertBefore(el, band ? gb : gb.firstChild);
     document.querySelectorAll('#guide > .gbest-top[data-copy], #guideBody > .gbest-top[data-copy]').forEach(x => x.remove());
     const mine = document.querySelector('#guide > .gbest-top, #guideBody > .gbest-top');
-    if (mine) { if (mine.parentElement !== box) put(mine); return; }      // a one-problem note: its own row is already on top
+    if (mine) { if (mine.parentElement !== box) put(mine); try { window.AwsajStems && window.AwsajStems.chip && window.AwsajStems.chip(); } catch (e) { } return; }      // a one-problem note: its own row is already on top
     if (guideWhole) return;
     const th = gb.querySelector('.gthis'); if (!th) return;
     const qs = [...th.querySelectorAll('.gq')];
@@ -2722,13 +2780,16 @@
     else if (own) { el = document.createElement('div'); el.className = 'gbest'; el.dataset.best = own.dataset.best; el.dataset.src = own.dataset.src || 'best';
       if (own.dataset.meta) el.dataset.meta = own.dataset.meta; el.dataset.copy = '1'; }
     else {
-      const g = [...host.querySelectorAll('.gtools')].find(out); if (!g) return;
-      let l = []; try { l = JSON.parse(g.dataset.tools || '[]'); } catch (e) { }
-      l = (Array.isArray(l) ? l : []).filter(c => c && TOOLS[c.k]).slice(0, 3); if (!l.length) return;
+      // no tools: the row still comes when the problem has a Class echo script (its button is the row's chip, Tim 14 Dec)
+      const S = window.AwsajStems, echo = !!(S && S.hasScript && S.hasScript());
+      const g = [...host.querySelectorAll('.gtools')].find(out); if (!g && !echo) return;
+      let l = []; try { l = JSON.parse((g && g.dataset.tools) || '[]'); } catch (e) { }
+      l = (Array.isArray(l) ? l : []).filter(c => c && TOOLS[c.k]).slice(0, 3); if (!l.length && !echo) return;
       el = document.createElement('div'); el.className = 'gbest'; el.dataset.src = 'tools'; el.dataset.best = JSON.stringify(l); el.dataset.copy = '1';
     }
     el.classList.add('gbest-top'); bestFill(el, label); put(el);
     npChip(el, host);
+    try { window.AwsajStems && window.AwsajStems.chip && window.AwsajStems.chip(); } catch (e) { }     // Class echo: tool 4
   }
   // the problem has a ✋ No-pencil way: a small chip on its best-tools top row opens it in Additional supports (Tim, 28 Nov)
   function npChip(el, host) {
@@ -2807,6 +2868,8 @@
   if (L.extra || XP0 >= 0) $('xpBtn').hidden = false;
   function extraPractice() {
     if ($('xpBtn').hidden) return;
+    // the sheet view: its Extra Practice pages follow the sheet's (Tim, 15 Dec), so it scrolls to them
+    if (mode === 'sheet' && xpPage0 >= 0 && sheetPages[xpPage0]) { const m = SMAP.find(x => x.p === xpPage0); if (m) focusSheet(m); scrollToPage(xpPage0); return; }
     if (mode === 'sheet' || XP0 < 0) {
       if (L.extra) window.open(L.extra, '_blank', 'noopener'); else { setMode('slides'); show(XP0); }
       return;

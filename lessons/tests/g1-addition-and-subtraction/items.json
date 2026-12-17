@@ -27,22 +27,100 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W03",
+   "test_week": "W23",
    "lessons": [
     {
-     "id": "G1_Bonds_to_10",
-     "title": "Bonds to 10",
-     "week": "W01",
+     "id": "G1_Bonds_to_100_tens",
+     "title": "Bonds to 100 (tens)",
+     "week": "W05",
      "codes": [
-      "1.OA.C.6",
+      "1.NBT.B.2",
+      "1.NBT.C.4",
       "K.OA.A.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Add_to_the_next_10",
+     "title": "Add to the next 10",
+     "week": "W06",
+     "codes": [
+      "1.NBT.C.4",
+      "1.OA.C.6"
      ],
      "tested": false
     },
     {
+     "id": "G1_Add_across_a_10",
+     "title": "Add across a 10",
+     "week": "W06",
+     "codes": [
+      "1.NBT.C.4",
+      "1.OA.C.6"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G1_10_more_10_less",
+     "title": "10 more, 10 less",
+     "week": "W06",
+     "codes": [
+      "1.NBT.C.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Add_and_subtract_10s",
+     "title": "Add and subtract 10s",
+     "week": "W06",
+     "codes": [
+      "1.NBT.C.4",
+      "1.NBT.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Add_two_2digit_not_across_10",
+     "title": "Add two 2-digit numbers (not across a 10)",
+     "week": "W07",
+     "codes": [
+      "1.NBT.C.4"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G1_Add_two_2digit_across_10",
+     "title": "Add two 2-digit numbers (across a 10)",
+     "week": "W07",
+     "codes": [
+      "1.NBT.C.4"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G1_Mixed_addition_and_subtraction",
+     "title": "Mixed addition and subtraction",
+     "week": "W08",
+     "codes": [
+      "1.NBT.C.4",
+      "1.OA.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Bonds_to_10",
+     "title": "Bonds to 10",
+     "week": "W19",
+     "codes": [
+      "1.OA.C.6",
+      "K.OA.A.4"
+     ],
+     "tested": true
+    },
+    {
      "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
      "title": "Fact families - addition and subtraction bonds within 20",
-     "week": "W01",
+     "week": "W20",
      "codes": [
       "1.OA.B.3",
       "1.OA.B.4",
@@ -53,19 +131,19 @@
     {
      "id": "G1_Related_facts",
      "title": "Related facts",
-     "week": "W01",
+     "week": "W20",
      "codes": [
       "1.OA.B.4",
       "1.NBT.C.4",
       "1.NBT.C.6",
       "1.OA.B.3"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G1_Add_and_subtract_1s",
      "title": "Add and subtract 1s",
-     "week": "W01",
+     "week": "W20",
      "codes": [
       "1.OA.C.5",
       "1.NBT.C.4",
@@ -76,17 +154,17 @@
     {
      "id": "G1_Add_by_making_10",
      "title": "Add by making 10",
-     "week": "W02",
+     "week": "W21",
      "codes": [
       "1.OA.B.3",
       "1.OA.C.6"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G1_Add_three_1digit_numbers",
      "title": "Add three 1-digit numbers",
-     "week": "W02",
+     "week": "W22",
      "codes": [
       "1.OA.A.2",
       "1.OA.B.3"
@@ -96,7 +174,7 @@
     {
      "id": "G1_Subtract_across_10",
      "title": "Subtract across 10",
-     "week": "W03",
+     "week": "W22",
      "codes": [
       "1.OA.C.6"
      ],
@@ -105,7 +183,7 @@
     {
      "id": "G1_Compare_number_sentences",
      "title": "Compare number sentences",
-     "week": "W03",
+     "week": "W23",
      "codes": [
       "1.OA.D.7"
      ],
@@ -114,7 +192,7 @@
     {
      "id": "G1_Missing_number_problems",
      "title": "Missing number problems",
-     "week": "W03",
+     "week": "W23",
      "codes": [
       "1.OA.D.8"
      ],
@@ -123,50 +201,74 @@
     {
      "id": "G1_Word_problems_within_20_bar_models",
      "title": "Solve one-step word problems within 20 using bar models",
-     "week": "W03",
+     "week": "W23",
      "codes": [
       "1.OA.A.1"
      ],
-     "tested": true
+     "tested": false
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 8,
+    "warn": 18,
     "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Standard pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_10_more_10_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Standard pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Add_and_subtract_10s as the lesson has it"
+     },
      {
       "level": "WARN",
       "where": "G1.OA.1 Standard pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Add_by_making_10 as the lesson has it"
+      "msg": "no number to change: You Do 1 of G1_Mixed_addition_and_subtraction as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G1.OA.1 Standard pre 5",
+      "where": "G1.OA.1 Standard pre 8",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G1_Add_three_1digit_numbers as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G1.OA.1 Standard pre 7",
+      "where": "G1.OA.1 Standard pre 10",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G1_Missing_number_problems as the lesson has it"
      },
      {
       "level": "WARN",
+      "where": "G1.OA.1 Standard post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G1_10_more_10_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Standard post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Add_and_subtract_10s as the lesson has it"
+     },
+     {
+      "level": "WARN",
       "where": "G1.OA.1 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Add_by_making_10 as the lesson has it"
+      "msg": "no number to change: You Do 2 of G1_Mixed_addition_and_subtraction as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G1.OA.1 Standard post 5",
+      "where": "G1.OA.1 Standard post 8",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Add_three_1digit_numbers as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G1_Add_three_1digit_numbers as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G1.OA.1 Standard post 7",
+      "where": "G1.OA.1 Standard post 10",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G1_Missing_number_problems as the lesson has it"
      },
@@ -174,13 +276,49 @@
       "level": "WARN",
       "where": "G1.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Bonds to 10\" (G1_Bonds_to_10, W01) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Add to the next 10\" (G1_Add_to_the_next_10, W06) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G1.OA.1 Standard",
       "rule": "sampled",
-      "msg": "\"Subtract across 10\" (G1_Subtract_across_10, W03) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"Add across a 10\" (G1_Add_across_a_10, W06) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Standard",
+      "rule": "sampled",
+      "msg": "\"Add two 2-digit numbers (not across a 10)\" (G1_Add_two_2digit_not_across_10, W07) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Standard",
+      "rule": "sampled",
+      "msg": "\"Add two 2-digit numbers (across a 10)\" (G1_Add_two_2digit_across_10, W07) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Standard",
+      "rule": "sampled",
+      "msg": "\"Related facts\" (G1_Related_facts, W20) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Standard",
+      "rule": "sampled",
+      "msg": "\"Add by making 10\" (G1_Add_by_making_10, W21) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Standard",
+      "rule": "sampled",
+      "msg": "\"Subtract across 10\" (G1_Subtract_across_10, W22) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Standard",
+      "rule": "sampled",
+      "msg": "\"Solve one-step word problems within 20 using bar models\" (G1_Word_problems_within_20_bar_models, W23) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -189,48 +327,50 @@
      "name": "Pre-assessment",
      "paper": "g1-addition-and-subtraction/standard-pre.pdf",
      "key": "g1-addition-and-subtraction/standard-pre-key.pdf",
-     "pages": 3,
-     "minutes": 8,
+     "pages": 7,
+     "minutes": 10,
      "items": [
       {
        "id": "G1_OA_1-standard-pre-1",
        "n": 1,
        "ccss": [
-        "1.OA.B.3",
-        "1.OA.B.4"
+        "1.NBT.B.2",
+        "1.NBT.C.4"
        ],
        "review": false,
-       "ccss_label": "1.OA.B.3 · 1.OA.B.4",
-       "prompt": "Complete the facts.",
-       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "ccss_label": "1.NBT.B.2 · 1.NBT.C.4",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 20 + ___ = 100",
+       "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "80",
        "accept": [
-        "1"
+        "80"
        ],
-       "paper_answer": "11",
-       "answer_full": "11 · 3",
+       "paper_answer": "80",
+       "answer_full": "80 (2 tens + 8 tens = 10 tens)",
        "points": 1,
-       "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"20 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"20 + blank = 100\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "3 + 8 = ___ 11 − 8 = ___",
-       "scoring": "teacher",
+       "answer_line": "20 + ___ = 100",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-pre-1.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-1.png",
        "source_lesson": {
-        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
-        "title": "Fact families - addition and subtraction bonds within 20",
-        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "week": "W01",
-        "problem": "You Do 2",
-        "helper": "PW"
+        "id": "G1_Bonds_to_100_tens",
+        "title": "Bonds to 100 (tens)",
+        "url": "/lessons/g1-bonds-to-100-tens/",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "rek"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "5": "3",
+        "40": "20",
+        "4": "2",
+        "60": "80",
         "6": "8"
        }
       },
@@ -238,131 +378,116 @@
        "id": "G1_OA_1-standard-pre-2",
        "n": 2,
        "ccss": [
-        "1.OA.B.4",
-        "1.NBT.C.4"
+        "1.NBT.C.5"
        ],
        "review": false,
-       "ccss_label": "1.OA.B.4 · 1.NBT.C.4",
-       "prompt": "Which fact is related to 2 + 7 = 9? Circle it.",
-       "form_prompt": "Which fact is related to 2 + 7 = 9? Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 20 + 70 = 90",
-        "b) 20 + 7 = 90",
-        "c) 2 + 70 = 90"
-       ],
-       "answer": "a) 20 + 70 = 90",
+       "ccss_label": "1.NBT.C.5",
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
        "accept": [
-        "a) 20 + 70 = 90",
-        "a",
-        "20 + 70 = 90"
+        "1"
        ],
-       "paper_answer": "a) 20 + 70 = 90",
-       "answer_full": "a) 20 + 70 = 90",
+       "paper_answer": "14, 34",
+       "answer_full": "14, 34 · 51, 71",
        "points": 1,
-       "help": "Say: \"Which fact is related to 2 + 7 = 9? Circle it.\" Read the choices: \"a) 20 + 70 = 90\", \"b) 20 + 7 = 90\", \"c) 2 + 70 = 90\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which fact is related to 2 + 7 = 9? Circle it.\" Read the choices: \"a) 20 + 70 = 90\", \"b) 20 + 7 = 90\", \"c) 2 + 70 = 90\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) 20 + 70 = 90 b) 20 + 7 = 90 c) 2 + 70 = 90",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-pre-2.png",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-2.png",
        "source_lesson": {
-        "id": "G1_Related_facts",
-        "title": "Related facts",
-        "url": "/lessons/g1-related-facts/",
-        "week": "W01",
-        "problem": "You Do 5",
-        "helper": ""
+        "id": "G1_10_more_10_less",
+        "title": "10 more, 10 less",
+        "url": "/lessons/g1-10-more-10-less/",
+        "week": "W06",
+        "problem": "You Do 1",
+        "helper": "ml_table"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "5": "7",
-        "40": "20",
-        "50": "70"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G1_OA_1-standard-pre-3",
        "n": 3,
        "ccss": [
-        "1.OA.C.5",
-        "1.NBT.C.4"
+        "1.NBT.C.4",
+        "1.NBT.C.6"
        ],
        "review": false,
-       "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
-       "prompt": "Subtract in columns.",
-       "form_prompt": "Subtract in columns.",
-       "form": "as on paper",
-       "kind": "number",
+       "ccss_label": "1.NBT.C.4 · 1.NBT.C.6",
+       "prompt": "Use base 10. Add and subtract the tens.",
+       "form_prompt": "Use base 10. Add and subtract the tens. 24 + 20 = (a) ___ 57 − 20 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "57",
+       "answer": "44; 37",
        "accept": [
-        "57"
+        "44; 37",
+        "44, 37"
        ],
-       "paper_answer": "57",
-       "answer_full": "57",
+       "paper_answer": "37",
+       "answer_full": "44 · 37",
        "points": 1,
-       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use base 10. Add and subtract the tens.\" Point to the picture. Read the answer line: \"24 + 20 = blank 57 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use base 10. Add and subtract the tens.\" Point to the picture. Read the answer line: \"24 + 20 = blank 57 − 20 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "24 + 20 = ___ 57 − 20 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-pre-3.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-3.png",
        "source_lesson": {
-        "id": "G1_Add_and_subtract_1s",
-        "title": "Add and subtract 1s",
-        "url": "/lessons/g1-add-and-subtract-1s/",
-        "week": "W01",
-        "problem": "You Do 4",
-        "helper": "COL"
+        "id": "G1_Add_and_subtract_10s",
+        "title": "Add and subtract 10s",
+        "url": "/lessons/g1-add-and-subtract-10s/",
+        "week": "W06",
+        "problem": "Exit ticket 1",
+        "helper": "to_chart"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "69": "59",
-        "65": "57"
-       }
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
       },
       {
        "id": "G1_OA_1-standard-pre-4",
        "n": 4,
        "ccss": [
-        "1.OA.B.3",
-        "1.OA.C.6"
+        "1.NBT.C.4",
+        "1.OA.A.1"
        ],
        "review": false,
-       "ccss_label": "1.OA.B.3 · 1.OA.C.6",
-       "prompt": "Find 9 + 3. Fill the ten frame first.",
-       "form_prompt": "Find 9 + 3. Fill the ten frame first. 9 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "ccss_label": "1.NBT.C.4 · 1.OA.A.1",
+       "prompt": "Use the number line.",
+       "form_prompt": "Use the number line. 37 + 2 = (a) ___ 44 − 3 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 2; 12",
+       "answer": "39; 41",
        "accept": [
-        "1; 2; 12",
-        "1, 2, 12"
+        "39; 41",
+        "39, 41"
        ],
-       "paper_answer": "12",
-       "answer_full": "1; 2; 12",
+       "paper_answer": "41",
+       "answer_full": "39 · 41",
        "points": 1,
-       "help": "Say: \"Find 9 + 3. Fill the ten frame first.\" Point to the picture. Read the answer line: \"9 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 9 + 3. Fill the ten frame first.\" Point to the picture. Read the answer line: \"9 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"37 + 2 = blank 44 − 3 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"37 + 2 = blank 44 − 3 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "9 + ___ = 10 10 + ___ = ___",
+       "answer_line": "37 + 2 = ___ 44 − 3 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-pre-4.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-4.png",
        "source_lesson": {
-        "id": "G1_Add_by_making_10",
-        "title": "Add by making 10",
-        "url": "/lessons/g1-add-by-making-10/",
-        "week": "W02",
+        "id": "G1_Mixed_addition_and_subtraction",
+        "title": "Mixed addition and subtraction",
+        "url": "/lessons/g1-mixed-addition-and-subtraction/",
+        "week": "W08",
         "problem": "You Do 1",
-        "helper": "frames_start"
+        "helper": "Name"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -370,1485 +495,6 @@
       {
        "id": "G1_OA_1-standard-pre-5",
        "n": 5,
-       "ccss": [
-        "1.OA.A.2",
-        "1.OA.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.A.2 · 1.OA.B.3",
-       "prompt": "Find the total.",
-       "form_prompt": "Find the total. 2 + 5 + 8 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "15",
-       "accept": [
-        "15"
-       ],
-       "paper_answer": "15",
-       "answer_full": "15",
-       "points": 1,
-       "help": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2 + 5 + 8 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-pre-5.png",
-       "source_lesson": {
-        "id": "G1_Add_three_1digit_numbers",
-        "title": "Add three 1-digit numbers",
-        "url": "/lessons/g1-add-three-1-digit-numbers/",
-        "week": "W02",
-        "problem": "You Do 1",
-        "helper": "dots3"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_OA_1-standard-pre-6",
-       "n": 6,
-       "ccss": [
-        "1.OA.D.7"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.D.7",
-       "prompt": "Compare. Use the bar models.",
-       "form_prompt": "Compare. Use the bar models. 6 + 5 ___ 6 + 7",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "<",
-       "accept": [
-        "<"
-       ],
-       "paper_answer": "6 + 5 < 6 + 7",
-       "answer_full": "6 + 5 < 6 + 7",
-       "points": 1,
-       "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"6 + 5 blank 6 + 7\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"6 + 5 blank 6 + 7\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "6 + 5 ___ 6 + 7",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-pre-6.png",
-       "source_lesson": {
-        "id": "G1_Compare_number_sentences",
-        "title": "Compare number sentences",
-        "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W03",
-        "problem": "You Do 1",
-        "helper": "two_bars"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "5",
-        "4": "6",
-        "5": "7"
-       }
-      },
-      {
-       "id": "G1_OA_1-standard-pre-7",
-       "n": 7,
-       "ccss": [
-        "1.OA.D.8"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.D.8",
-       "prompt": "Find the missing number. Make both sides the same.",
-       "form_prompt": "Find the missing number. Make both sides the same. 10 + 4 = 12 + ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2",
-       "points": 1,
-       "help": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "10 + 4 = 12 + ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-pre-7.png",
-       "source_lesson": {
-        "id": "G1_Missing_number_problems",
-        "title": "Missing number problems",
-        "url": "/lessons/g1-missing-number-problems/",
-        "week": "W03",
-        "problem": "You Do 1",
-        "helper": "frames"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_OA_1-standard-pre-8",
-       "n": 8,
-       "ccss": [
-        "1.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.A.1",
-       "prompt": "There are 8 green apples and 5 red apples. Find how many apples in all.",
-       "form_prompt": "There are 8 green apples and 5 red apples. Find how many apples in all. ? = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "13",
-       "accept": [
-        "13"
-       ],
-       "paper_answer": "8 + 5 = 13 apples",
-       "answer_full": "8 + 5 = 13 apples",
-       "points": 1,
-       "help": "Say: \"There are 8 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"There are 8 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-pre-8.png",
-       "source_lesson": {
-        "id": "G1_Word_problems_within_20_bar_models",
-        "title": "Solve one-step word problems within 20 using bar models",
-        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
-        "week": "W03",
-        "problem": "You Do 1",
-        "helper": "bm"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "5",
-        "7": "8"
-       }
-      }
-     ]
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "g1-addition-and-subtraction/standard-post.pdf",
-     "key": "g1-addition-and-subtraction/standard-post-key.pdf",
-     "pages": 3,
-     "minutes": 8,
-     "items": [
-      {
-       "id": "G1_OA_1-standard-post-1",
-       "n": 1,
-       "ccss": [
-        "1.OA.B.3",
-        "1.OA.B.4"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.B.3 · 1.OA.B.4",
-       "prompt": "Complete the facts.",
-       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "10",
-       "answer_full": "10 · 3",
-       "points": 1,
-       "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 7 = blank 10 − 7 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 7 = blank 10 − 7 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3 + 7 = ___ 10 − 7 = ___",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-post-1.png",
-       "source_lesson": {
-        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
-        "title": "Fact families - addition and subtraction bonds within 20",
-        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "week": "W01",
-        "problem": "You Do 2",
-        "helper": "PW"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3",
-        "6": "7",
-        "11": "10"
-       }
-      },
-      {
-       "id": "G1_OA_1-standard-post-2",
-       "n": 2,
-       "ccss": [
-        "1.OA.B.4",
-        "1.NBT.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.B.4 · 1.NBT.C.4",
-       "prompt": "Which fact is related to 2 + 6 = 8? Circle it.",
-       "form_prompt": "Which fact is related to 2 + 6 = 8? Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 20 + 60 = 80",
-        "b) 20 + 6 = 80",
-        "c) 2 + 60 = 80"
-       ],
-       "answer": "a) 20 + 60 = 80",
-       "accept": [
-        "a) 20 + 60 = 80",
-        "a",
-        "20 + 60 = 80"
-       ],
-       "paper_answer": "a) 20 + 60 = 80",
-       "answer_full": "a) 20 + 60 = 80",
-       "points": 1,
-       "help": "Say: \"Which fact is related to 2 + 6 = 8? Circle it.\" Read the choices: \"a) 20 + 60 = 80\", \"b) 20 + 6 = 80\", \"c) 2 + 60 = 80\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which fact is related to 2 + 6 = 8? Circle it.\" Read the choices: \"a) 20 + 60 = 80\", \"b) 20 + 6 = 80\", \"c) 2 + 60 = 80\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) 20 + 60 = 80 b) 20 + 6 = 80 c) 2 + 60 = 80",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-post-2.png",
-       "source_lesson": {
-        "id": "G1_Related_facts",
-        "title": "Related facts",
-        "url": "/lessons/g1-related-facts/",
-        "week": "W01",
-        "problem": "You Do 5",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "5": "6",
-        "40": "20",
-        "50": "60",
-        "9": "8",
-        "90": "80"
-       }
-      },
-      {
-       "id": "G1_OA_1-standard-post-3",
-       "n": 3,
-       "ccss": [
-        "1.OA.C.5",
-        "1.NBT.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
-       "prompt": "Subtract in columns.",
-       "form_prompt": "Subtract in columns.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "96",
-       "accept": [
-        "96"
-       ],
-       "paper_answer": "96",
-       "answer_full": "96",
-       "points": 1,
-       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-post-3.png",
-       "source_lesson": {
-        "id": "G1_Add_and_subtract_1s",
-        "title": "Add and subtract 1s",
-        "url": "/lessons/g1-add-and-subtract-1s/",
-        "week": "W01",
-        "problem": "You Do 4",
-        "helper": "COL"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "3",
-        "69": "99",
-        "65": "96"
-       }
-      },
-      {
-       "id": "G1_OA_1-standard-post-4",
-       "n": 4,
-       "ccss": [
-        "1.OA.B.3",
-        "1.OA.C.6"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.B.3 · 1.OA.C.6",
-       "prompt": "Find 6 + 5. Fill the ten frame first.",
-       "form_prompt": "Find 6 + 5. Fill the ten frame first. 6 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4; 1; 11",
-       "accept": [
-        "4; 1; 11",
-        "4, 1, 11"
-       ],
-       "paper_answer": "11",
-       "answer_full": "4; 1; 11",
-       "points": 1,
-       "help": "Say: \"Find 6 + 5. Fill the ten frame first.\" Point to the picture. Read the answer line: \"6 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 6 + 5. Fill the ten frame first.\" Point to the picture. Read the answer line: \"6 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "6 + ___ = 10 10 + ___ = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-post-4.png",
-       "source_lesson": {
-        "id": "G1_Add_by_making_10",
-        "title": "Add by making 10",
-        "url": "/lessons/g1-add-by-making-10/",
-        "week": "W02",
-        "problem": "You Do 2",
-        "helper": "frames_start"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_OA_1-standard-post-5",
-       "n": 5,
-       "ccss": [
-        "1.OA.A.2",
-        "1.OA.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.A.2 · 1.OA.B.3",
-       "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 8 + ___ = 15",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7"
-       ],
-       "paper_answer": "7",
-       "answer_full": "7",
-       "points": 1,
-       "help": "Say: \"Find the missing number.\" Read the answer line: \"8 + blank = 15\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"8 + blank = 15\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "8 + ___ = 15",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-post-5.png",
-       "source_lesson": {
-        "id": "G1_Add_three_1digit_numbers",
-        "title": "Add three 1-digit numbers",
-        "url": "/lessons/g1-add-three-1-digit-numbers/",
-        "week": "W02",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_OA_1-standard-post-6",
-       "n": 6,
-       "ccss": [
-        "1.OA.D.7"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.D.7",
-       "prompt": "Compare. Use the bar models.",
-       "form_prompt": "Compare. Use the bar models. 3 + 2 ___ 3 + 4",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "<",
-       "accept": [
-        "<"
-       ],
-       "paper_answer": "3 + 2 < 3 + 4",
-       "answer_full": "3 + 2 < 3 + 4",
-       "points": 1,
-       "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3 + 2 ___ 3 + 4",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-post-6.png",
-       "source_lesson": {
-        "id": "G1_Compare_number_sentences",
-        "title": "Compare number sentences",
-        "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W03",
-        "problem": "You Do 1",
-        "helper": "two_bars"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "4": "3",
-        "5": "4"
-       }
-      },
-      {
-       "id": "G1_OA_1-standard-post-7",
-       "n": 7,
-       "ccss": [
-        "1.OA.D.8"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.D.8",
-       "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 20 + 9 = 25 + ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "4",
-       "points": 1,
-       "help": "Say: \"Find the missing number.\" Read the answer line: \"20 + 9 = 25 + blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"20 + 9 = 25 + blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "20 + 9 = 25 + ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-post-7.png",
-       "source_lesson": {
-        "id": "G1_Missing_number_problems",
-        "title": "Missing number problems",
-        "url": "/lessons/g1-missing-number-problems/",
-        "week": "W03",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_OA_1-standard-post-8",
-       "n": 8,
-       "ccss": [
-        "1.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.A.1",
-       "prompt": "There are 9 green apples and 4 red apples. Find how many apples in all.",
-       "form_prompt": "There are 9 green apples and 4 red apples. Find how many apples in all. ? = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "13",
-       "accept": [
-        "13"
-       ],
-       "paper_answer": "9 + 4 = 13 apples",
-       "answer_full": "9 + 4 = 13 apples",
-       "points": 1,
-       "help": "Say: \"There are 9 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"There are 9 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-standard-post-8.png",
-       "source_lesson": {
-        "id": "G1_Word_problems_within_20_bar_models",
-        "title": "Solve one-step word problems within 20 using bar models",
-        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
-        "week": "W03",
-        "problem": "You Do 1",
-        "helper": "bm"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "4",
-        "7": "9"
-       }
-      }
-     ]
-    }
-   }
-  },
-  "priority": {
-   "name": "Priority pacing",
-   "lessons_per_week": 3,
-   "test_week": "W04",
-   "lessons": [
-    {
-     "id": "G1_Bonds_to_10",
-     "title": "Bonds to 10",
-     "week": "W01",
-     "codes": [
-      "1.OA.C.6",
-      "K.OA.A.4"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
-     "title": "Fact families - addition and subtraction bonds within 20",
-     "week": "W01",
-     "codes": [
-      "1.OA.B.3",
-      "1.OA.B.4",
-      "1.OA.C.6"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G1_Related_facts",
-     "title": "Related facts",
-     "week": "W01",
-     "codes": [
-      "1.OA.B.4",
-      "1.NBT.C.4",
-      "1.NBT.C.6",
-      "1.OA.B.3"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G1_Add_and_subtract_1s",
-     "title": "Add and subtract 1s",
-     "week": "W02",
-     "codes": [
-      "1.OA.C.5",
-      "1.NBT.C.4",
-      "1.OA.C.6"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G1_Add_by_making_10",
-     "title": "Add by making 10",
-     "week": "W03",
-     "codes": [
-      "1.OA.B.3",
-      "1.OA.C.6"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G1_Add_three_1digit_numbers",
-     "title": "Add three 1-digit numbers",
-     "week": "W03",
-     "codes": [
-      "1.OA.A.2",
-      "1.OA.B.3"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G1_Subtract_across_10",
-     "title": "Subtract across 10",
-     "week": "W03",
-     "codes": [
-      "1.OA.C.6"
-     ],
-     "tested": false
-    },
-    {
-     "id": "G1_Compare_number_sentences",
-     "title": "Compare number sentences",
-     "week": "W04",
-     "codes": [
-      "1.OA.D.7"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G1_Missing_number_problems",
-     "title": "Missing number problems",
-     "week": "W04",
-     "codes": [
-      "1.OA.D.8"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G1_Word_problems_within_20_bar_models",
-     "title": "Solve one-step word problems within 20 using bar models",
-     "week": "W04",
-     "codes": [
-      "1.OA.A.1"
-     ],
-     "tested": true
-    }
-   ],
-   "gate": {
-    "fail": 0,
-    "warn": 8,
-    "findings": [
-     {
-      "level": "WARN",
-      "where": "G1.OA.1 Priority pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Add_by_making_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.OA.1 Priority pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Add_three_1digit_numbers as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.OA.1 Priority pre 7",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Missing_number_problems as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.OA.1 Priority post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Add_by_making_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.OA.1 Priority post 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Add_three_1digit_numbers as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.OA.1 Priority post 7",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Missing_number_problems as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.OA.1 Priority",
-      "rule": "sampled",
-      "msg": "\"Bonds to 10\" (G1_Bonds_to_10, W01) has no item: the 8-minute assessment samples the lessons"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.OA.1 Priority",
-      "rule": "sampled",
-      "msg": "\"Subtract across 10\" (G1_Subtract_across_10, W03) has no item: the 8-minute assessment samples the lessons"
-     }
-    ]
-   },
-   "forms": {
-    "pre": {
-     "name": "Pre-assessment",
-     "paper": "g1-addition-and-subtraction/priority-pre.pdf",
-     "key": "g1-addition-and-subtraction/priority-pre-key.pdf",
-     "pages": 3,
-     "minutes": 8,
-     "items": [
-      {
-       "id": "G1_OA_1-priority-pre-1",
-       "n": 1,
-       "ccss": [
-        "1.OA.B.3",
-        "1.OA.B.4"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.B.3 · 1.OA.B.4",
-       "prompt": "Complete the facts.",
-       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "11",
-       "answer_full": "11 · 3",
-       "points": 1,
-       "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3 + 8 = ___ 11 − 8 = ___",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-pre-1.png",
-       "source_lesson": {
-        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
-        "title": "Fact families - addition and subtraction bonds within 20",
-        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "week": "W01",
-        "problem": "You Do 2",
-        "helper": "PW"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3",
-        "6": "8"
-       }
-      },
-      {
-       "id": "G1_OA_1-priority-pre-2",
-       "n": 2,
-       "ccss": [
-        "1.OA.B.4",
-        "1.NBT.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.B.4 · 1.NBT.C.4",
-       "prompt": "Which fact is related to 2 + 7 = 9? Circle it.",
-       "form_prompt": "Which fact is related to 2 + 7 = 9? Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 20 + 70 = 90",
-        "b) 20 + 7 = 90",
-        "c) 2 + 70 = 90"
-       ],
-       "answer": "a) 20 + 70 = 90",
-       "accept": [
-        "a) 20 + 70 = 90",
-        "a",
-        "20 + 70 = 90"
-       ],
-       "paper_answer": "a) 20 + 70 = 90",
-       "answer_full": "a) 20 + 70 = 90",
-       "points": 1,
-       "help": "Say: \"Which fact is related to 2 + 7 = 9? Circle it.\" Read the choices: \"a) 20 + 70 = 90\", \"b) 20 + 7 = 90\", \"c) 2 + 70 = 90\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which fact is related to 2 + 7 = 9? Circle it.\" Read the choices: \"a) 20 + 70 = 90\", \"b) 20 + 7 = 90\", \"c) 2 + 70 = 90\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) 20 + 70 = 90 b) 20 + 7 = 90 c) 2 + 70 = 90",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-pre-2.png",
-       "source_lesson": {
-        "id": "G1_Related_facts",
-        "title": "Related facts",
-        "url": "/lessons/g1-related-facts/",
-        "week": "W01",
-        "problem": "You Do 5",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "5": "7",
-        "40": "20",
-        "50": "70"
-       }
-      },
-      {
-       "id": "G1_OA_1-priority-pre-3",
-       "n": 3,
-       "ccss": [
-        "1.OA.C.5",
-        "1.NBT.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
-       "prompt": "Subtract in columns.",
-       "form_prompt": "Subtract in columns.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "57",
-       "accept": [
-        "57"
-       ],
-       "paper_answer": "57",
-       "answer_full": "57",
-       "points": 1,
-       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-pre-3.png",
-       "source_lesson": {
-        "id": "G1_Add_and_subtract_1s",
-        "title": "Add and subtract 1s",
-        "url": "/lessons/g1-add-and-subtract-1s/",
-        "week": "W02",
-        "problem": "You Do 4",
-        "helper": "COL"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "69": "59",
-        "65": "57"
-       }
-      },
-      {
-       "id": "G1_OA_1-priority-pre-4",
-       "n": 4,
-       "ccss": [
-        "1.OA.B.3",
-        "1.OA.C.6"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.B.3 · 1.OA.C.6",
-       "prompt": "Find 9 + 3. Fill the ten frame first.",
-       "form_prompt": "Find 9 + 3. Fill the ten frame first. 9 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "1; 2; 12",
-       "accept": [
-        "1; 2; 12",
-        "1, 2, 12"
-       ],
-       "paper_answer": "12",
-       "answer_full": "1; 2; 12",
-       "points": 1,
-       "help": "Say: \"Find 9 + 3. Fill the ten frame first.\" Point to the picture. Read the answer line: \"9 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 9 + 3. Fill the ten frame first.\" Point to the picture. Read the answer line: \"9 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "9 + ___ = 10 10 + ___ = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-pre-4.png",
-       "source_lesson": {
-        "id": "G1_Add_by_making_10",
-        "title": "Add by making 10",
-        "url": "/lessons/g1-add-by-making-10/",
-        "week": "W03",
-        "problem": "You Do 1",
-        "helper": "frames_start"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_OA_1-priority-pre-5",
-       "n": 5,
-       "ccss": [
-        "1.OA.A.2",
-        "1.OA.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.A.2 · 1.OA.B.3",
-       "prompt": "Find the total.",
-       "form_prompt": "Find the total. 2 + 5 + 8 = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "15",
-       "accept": [
-        "15"
-       ],
-       "paper_answer": "15",
-       "answer_full": "15",
-       "points": 1,
-       "help": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "2 + 5 + 8 = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-pre-5.png",
-       "source_lesson": {
-        "id": "G1_Add_three_1digit_numbers",
-        "title": "Add three 1-digit numbers",
-        "url": "/lessons/g1-add-three-1-digit-numbers/",
-        "week": "W03",
-        "problem": "You Do 1",
-        "helper": "dots3"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_OA_1-priority-pre-6",
-       "n": 6,
-       "ccss": [
-        "1.OA.D.7"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.D.7",
-       "prompt": "Compare. Use the bar models.",
-       "form_prompt": "Compare. Use the bar models. 6 + 5 ___ 6 + 7",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "<",
-       "accept": [
-        "<"
-       ],
-       "paper_answer": "6 + 5 < 6 + 7",
-       "answer_full": "6 + 5 < 6 + 7",
-       "points": 1,
-       "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"6 + 5 blank 6 + 7\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"6 + 5 blank 6 + 7\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "6 + 5 ___ 6 + 7",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-pre-6.png",
-       "source_lesson": {
-        "id": "G1_Compare_number_sentences",
-        "title": "Compare number sentences",
-        "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W04",
-        "problem": "You Do 1",
-        "helper": "two_bars"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "5",
-        "4": "6",
-        "5": "7"
-       }
-      },
-      {
-       "id": "G1_OA_1-priority-pre-7",
-       "n": 7,
-       "ccss": [
-        "1.OA.D.8"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.D.8",
-       "prompt": "Find the missing number. Make both sides the same.",
-       "form_prompt": "Find the missing number. Make both sides the same. 10 + 4 = 12 + ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "2",
-       "accept": [
-        "2"
-       ],
-       "paper_answer": "2",
-       "answer_full": "2",
-       "points": 1,
-       "help": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "10 + 4 = 12 + ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-pre-7.png",
-       "source_lesson": {
-        "id": "G1_Missing_number_problems",
-        "title": "Missing number problems",
-        "url": "/lessons/g1-missing-number-problems/",
-        "week": "W04",
-        "problem": "You Do 1",
-        "helper": "frames"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_OA_1-priority-pre-8",
-       "n": 8,
-       "ccss": [
-        "1.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.A.1",
-       "prompt": "There are 8 green apples and 5 red apples. Find how many apples in all.",
-       "form_prompt": "There are 8 green apples and 5 red apples. Find how many apples in all. ? = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "13",
-       "accept": [
-        "13"
-       ],
-       "paper_answer": "8 + 5 = 13 apples",
-       "answer_full": "8 + 5 = 13 apples",
-       "points": 1,
-       "help": "Say: \"There are 8 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"There are 8 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-pre-8.png",
-       "source_lesson": {
-        "id": "G1_Word_problems_within_20_bar_models",
-        "title": "Solve one-step word problems within 20 using bar models",
-        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
-        "week": "W04",
-        "problem": "You Do 1",
-        "helper": "bm"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "5",
-        "7": "8"
-       }
-      }
-     ]
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "g1-addition-and-subtraction/priority-post.pdf",
-     "key": "g1-addition-and-subtraction/priority-post-key.pdf",
-     "pages": 3,
-     "minutes": 8,
-     "items": [
-      {
-       "id": "G1_OA_1-priority-post-1",
-       "n": 1,
-       "ccss": [
-        "1.OA.B.3",
-        "1.OA.B.4"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.B.3 · 1.OA.B.4",
-       "prompt": "Complete the facts.",
-       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "10",
-       "answer_full": "10 · 3",
-       "points": 1,
-       "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 7 = blank 10 − 7 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 7 = blank 10 − 7 = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3 + 7 = ___ 10 − 7 = ___",
-       "scoring": "teacher",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-post-1.png",
-       "source_lesson": {
-        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
-        "title": "Fact families - addition and subtraction bonds within 20",
-        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "week": "W01",
-        "problem": "You Do 2",
-        "helper": "PW"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "5": "3",
-        "6": "7",
-        "11": "10"
-       }
-      },
-      {
-       "id": "G1_OA_1-priority-post-2",
-       "n": 2,
-       "ccss": [
-        "1.OA.B.4",
-        "1.NBT.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.B.4 · 1.NBT.C.4",
-       "prompt": "Which fact is related to 2 + 6 = 8? Circle it.",
-       "form_prompt": "Which fact is related to 2 + 6 = 8? Circle it.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) 20 + 60 = 80",
-        "b) 20 + 6 = 80",
-        "c) 2 + 60 = 80"
-       ],
-       "answer": "a) 20 + 60 = 80",
-       "accept": [
-        "a) 20 + 60 = 80",
-        "a",
-        "20 + 60 = 80"
-       ],
-       "paper_answer": "a) 20 + 60 = 80",
-       "answer_full": "a) 20 + 60 = 80",
-       "points": 1,
-       "help": "Say: \"Which fact is related to 2 + 6 = 8? Circle it.\" Read the choices: \"a) 20 + 60 = 80\", \"b) 20 + 6 = 80\", \"c) 2 + 60 = 80\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Which fact is related to 2 + 6 = 8? Circle it.\" Read the choices: \"a) 20 + 60 = 80\", \"b) 20 + 6 = 80\", \"c) 2 + 60 = 80\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) 20 + 60 = 80 b) 20 + 6 = 80 c) 2 + 60 = 80",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-post-2.png",
-       "source_lesson": {
-        "id": "G1_Related_facts",
-        "title": "Related facts",
-        "url": "/lessons/g1-related-facts/",
-        "week": "W01",
-        "problem": "You Do 5",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "2",
-        "5": "6",
-        "40": "20",
-        "50": "60",
-        "9": "8",
-        "90": "80"
-       }
-      },
-      {
-       "id": "G1_OA_1-priority-post-3",
-       "n": 3,
-       "ccss": [
-        "1.OA.C.5",
-        "1.NBT.C.4"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
-       "prompt": "Subtract in columns.",
-       "form_prompt": "Subtract in columns.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "96",
-       "accept": [
-        "96"
-       ],
-       "paper_answer": "96",
-       "answer_full": "96",
-       "points": 1,
-       "help": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Subtract in columns.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-post-3.png",
-       "source_lesson": {
-        "id": "G1_Add_and_subtract_1s",
-        "title": "Add and subtract 1s",
-        "url": "/lessons/g1-add-and-subtract-1s/",
-        "week": "W02",
-        "problem": "You Do 4",
-        "helper": "COL"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "4": "3",
-        "69": "99",
-        "65": "96"
-       }
-      },
-      {
-       "id": "G1_OA_1-priority-post-4",
-       "n": 4,
-       "ccss": [
-        "1.OA.B.3",
-        "1.OA.C.6"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.B.3 · 1.OA.C.6",
-       "prompt": "Find 6 + 5. Fill the ten frame first.",
-       "form_prompt": "Find 6 + 5. Fill the ten frame first. 6 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "4; 1; 11",
-       "accept": [
-        "4; 1; 11",
-        "4, 1, 11"
-       ],
-       "paper_answer": "11",
-       "answer_full": "4; 1; 11",
-       "points": 1,
-       "help": "Say: \"Find 6 + 5. Fill the ten frame first.\" Point to the picture. Read the answer line: \"6 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 6 + 5. Fill the ten frame first.\" Point to the picture. Read the answer line: \"6 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "6 + ___ = 10 10 + ___ = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-post-4.png",
-       "source_lesson": {
-        "id": "G1_Add_by_making_10",
-        "title": "Add by making 10",
-        "url": "/lessons/g1-add-by-making-10/",
-        "week": "W03",
-        "problem": "You Do 2",
-        "helper": "frames_start"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_OA_1-priority-post-5",
-       "n": 5,
-       "ccss": [
-        "1.OA.A.2",
-        "1.OA.B.3"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.A.2 · 1.OA.B.3",
-       "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 8 + ___ = 15",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "7",
-       "accept": [
-        "7"
-       ],
-       "paper_answer": "7",
-       "answer_full": "7",
-       "points": 1,
-       "help": "Say: \"Find the missing number.\" Read the answer line: \"8 + blank = 15\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"8 + blank = 15\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "8 + ___ = 15",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-post-5.png",
-       "source_lesson": {
-        "id": "G1_Add_three_1digit_numbers",
-        "title": "Add three 1-digit numbers",
-        "url": "/lessons/g1-add-three-1-digit-numbers/",
-        "week": "W03",
-        "problem": "Exit ticket 2",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_OA_1-priority-post-6",
-       "n": 6,
-       "ccss": [
-        "1.OA.D.7"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.D.7",
-       "prompt": "Compare. Use the bar models.",
-       "form_prompt": "Compare. Use the bar models. 3 + 2 ___ 3 + 4",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "<",
-       "accept": [
-        "<"
-       ],
-       "paper_answer": "3 + 2 < 3 + 4",
-       "answer_full": "3 + 2 < 3 + 4",
-       "points": 1,
-       "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "3 + 2 ___ 3 + 4",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-post-6.png",
-       "source_lesson": {
-        "id": "G1_Compare_number_sentences",
-        "title": "Compare number sentences",
-        "url": "/lessons/g1-compare-number-sentences/",
-        "week": "W04",
-        "problem": "You Do 1",
-        "helper": "two_bars"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "3": "2",
-        "4": "3",
-        "5": "4"
-       }
-      },
-      {
-       "id": "G1_OA_1-priority-post-7",
-       "n": 7,
-       "ccss": [
-        "1.OA.D.8"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.D.8",
-       "prompt": "Find the missing number.",
-       "form_prompt": "Find the missing number. 20 + 9 = 25 + ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "4",
-       "accept": [
-        "4"
-       ],
-       "paper_answer": "4",
-       "answer_full": "4",
-       "points": 1,
-       "help": "Say: \"Find the missing number.\" Read the answer line: \"20 + 9 = 25 + blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"20 + 9 = 25 + blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "20 + 9 = 25 + ___",
-       "scoring": "auto",
-       "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-post-7.png",
-       "source_lesson": {
-        "id": "G1_Missing_number_problems",
-        "title": "Missing number problems",
-        "url": "/lessons/g1-missing-number-problems/",
-        "week": "W04",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G1_OA_1-priority-post-8",
-       "n": 8,
-       "ccss": [
-        "1.OA.A.1"
-       ],
-       "review": false,
-       "ccss_label": "1.OA.A.1",
-       "prompt": "There are 9 green apples and 4 red apples. Find how many apples in all.",
-       "form_prompt": "There are 9 green apples and 4 red apples. Find how many apples in all. ? = ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "13",
-       "accept": [
-        "13"
-       ],
-       "paper_answer": "9 + 4 = 13 apples",
-       "answer_full": "9 + 4 = 13 apples",
-       "points": 1,
-       "help": "Say: \"There are 9 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"There are 9 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-priority-post-8.png",
-       "source_lesson": {
-        "id": "G1_Word_problems_within_20_bar_models",
-        "title": "Solve one-step word problems within 20 using bar models",
-        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
-        "week": "W04",
-        "problem": "You Do 1",
-        "helper": "bm"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "4",
-        "7": "9"
-       }
-      }
-     ]
-    }
-   }
-  },
-  "essential": {
-   "name": "Essential pacing",
-   "lessons_per_week": 2,
-   "test_week": "W04",
-   "lessons": [
-    {
-     "id": "G1_Bonds_to_10",
-     "title": "Bonds to 10",
-     "week": "W01",
-     "codes": [
-      "1.OA.C.6",
-      "K.OA.A.4"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
-     "title": "Fact families - addition and subtraction bonds within 20",
-     "week": "W01",
-     "codes": [
-      "1.OA.B.3",
-      "1.OA.B.4",
-      "1.OA.C.6"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G1_Add_by_making_10",
-     "title": "Add by making 10",
-     "week": "W03",
-     "codes": [
-      "1.OA.B.3",
-      "1.OA.C.6"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G1_Subtract_across_10",
-     "title": "Subtract across 10",
-     "week": "W03",
-     "codes": [
-      "1.OA.C.6"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G1_Missing_number_problems",
-     "title": "Missing number problems",
-     "week": "W04",
-     "codes": [
-      "1.OA.D.8"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G1_Word_problems_within_20_bar_models",
-     "title": "Solve one-step word problems within 20 using bar models",
-     "week": "W04",
-     "codes": [
-      "1.OA.A.1"
-     ],
-     "tested": true
-    }
-   ],
-   "gate": {
-    "fail": 0,
-    "warn": 6,
-    "findings": [
-     {
-      "level": "WARN",
-      "where": "G1.OA.1 Essential pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Add_by_making_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.OA.1 Essential pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G1_Subtract_across_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.OA.1 Essential pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Missing_number_problems as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.OA.1 Essential post 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G1_Add_by_making_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.OA.1 Essential post 4",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G1_Subtract_across_10 as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G1.OA.1 Essential post 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G1_Missing_number_problems as the lesson has it"
-     }
-    ]
-   },
-   "forms": {
-    "pre": {
-     "name": "Pre-assessment",
-     "paper": "g1-addition-and-subtraction/essential-pre.pdf",
-     "key": "g1-addition-and-subtraction/essential-pre-key.pdf",
-     "pages": 3,
-     "minutes": 6,
-     "items": [
-      {
-       "id": "G1_OA_1-essential-pre-1",
-       "n": 1,
        "ccss": [
         "1.OA.C.6"
        ],
@@ -1872,12 +518,12 @@
        "answer_line": "7 + ___ = 10",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-pre-1.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G1_Bonds_to_10",
         "title": "Bonds to 10",
         "url": "/lessons/g1-bonds-to-10/",
-        "week": "W01",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "tf2"
        },
@@ -1888,8 +534,8 @@
        }
       },
       {
-       "id": "G1_OA_1-essential-pre-2",
-       "n": 2,
+       "id": "G1_OA_1-standard-pre-6",
+       "n": 6,
        "ccss": [
         "1.OA.B.3",
         "1.OA.B.4"
@@ -1914,12 +560,12 @@
        "answer_line": "3 + 8 = ___ 11 − 8 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-pre-2.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
         "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "week": "W01",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "PW"
        },
@@ -1930,86 +576,134 @@
        }
       },
       {
-       "id": "G1_OA_1-essential-pre-3",
-       "n": 3,
+       "id": "G1_OA_1-standard-pre-7",
+       "n": 7,
        "ccss": [
-        "1.OA.B.3",
-        "1.OA.C.6"
+        "1.OA.C.5",
+        "1.NBT.C.4"
        ],
        "review": false,
-       "ccss_label": "1.OA.B.3 · 1.OA.C.6",
-       "prompt": "Find 9 + 3. Fill the ten frame first.",
-       "form_prompt": "Find 9 + 3. Fill the ten frame first. 9 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 51 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "1; 2; 12",
+       "answer": "52; 95",
        "accept": [
-        "1; 2; 12",
-        "1, 2, 12"
+        "52; 95",
+        "52, 95"
        ],
-       "paper_answer": "12",
-       "answer_full": "1; 2; 12",
+       "paper_answer": "95",
+       "answer_full": "52; 95",
        "points": 1,
-       "help": "Say: \"Find 9 + 3. Fill the ten frame first.\" Point to the picture. Read the answer line: \"9 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 9 + 3. Fill the ten frame first.\" Point to the picture. Read the answer line: \"9 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "9 + ___ = 10 10 + ___ = ___",
+       "answer_line": "51 + 1 = ___ 96 − 1 = ___",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-pre-3.png",
+       "picture": false,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-7.png",
        "source_lesson": {
-        "id": "G1_Add_by_making_10",
-        "title": "Add by making 10",
-        "url": "/lessons/g1-add-by-making-10/",
-        "week": "W03",
-        "problem": "You Do 1",
-        "helper": "frames_start"
+        "id": "G1_Add_and_subtract_1s",
+        "title": "Add and subtract 1s",
+        "url": "/lessons/g1-add-and-subtract-1s/",
+        "week": "W20",
+        "problem": "You Do 3",
+        "helper": ""
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "71": "51",
+        "86": "96",
+        "72": "52",
+        "85": "95"
+       }
       },
       {
-       "id": "G1_OA_1-essential-pre-4",
-       "n": 4,
+       "id": "G1_OA_1-standard-pre-8",
+       "n": 8,
        "ccss": [
-        "1.OA.C.6"
+        "1.OA.A.2",
+        "1.OA.B.3"
        ],
        "review": false,
-       "ccss_label": "1.OA.C.6",
-       "prompt": "Add or subtract.",
-       "form_prompt": "Add or subtract.",
+       "ccss_label": "1.OA.A.2 · 1.OA.B.3",
+       "prompt": "Find the total.",
+       "form_prompt": "Find the total. 2 + 5 + 8 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "8",
+       "answer": "15",
        "accept": [
-        "8"
+        "15"
        ],
-       "paper_answer": "8",
-       "answer_full": "8 · 3 · 8",
+       "paper_answer": "15",
+       "answer_full": "15",
        "points": 1,
-       "help": "Say: \"Add or subtract.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Add or subtract.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "2 + 5 + 8 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-pre-4.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-8.png",
        "source_lesson": {
-        "id": "G1_Subtract_across_10",
-        "title": "Subtract across 10",
-        "url": "/lessons/g1-subtract-across-10/",
-        "week": "W03",
-        "problem": "Exit ticket 2",
-        "helper": "vfacts"
+        "id": "G1_Add_three_1digit_numbers",
+        "title": "Add three 1-digit numbers",
+        "url": "/lessons/g1-add-three-1-digit-numbers/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "dots3"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G1_OA_1-essential-pre-5",
-       "n": 5,
+       "id": "G1_OA_1-standard-pre-9",
+       "n": 9,
+       "ccss": [
+        "1.OA.D.7"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.7",
+       "prompt": "Compare. Use the bar models.",
+       "form_prompt": "Compare. Use the bar models. 6 + 5 ___ 6 + 7",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "6 + 5 < 6 + 7",
+       "answer_full": "6 + 5 < 6 + 7",
+       "points": 1,
+       "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"6 + 5 blank 6 + 7\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"6 + 5 blank 6 + 7\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 + 5 ___ 6 + 7",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-9.png",
+       "source_lesson": {
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "two_bars"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "4": "6",
+        "5": "7"
+       }
+      },
+      {
+       "id": "G1_OA_1-standard-pre-10",
+       "n": 10,
        "ccss": [
         "1.OA.D.8"
        ],
@@ -2033,71 +727,194 @@
        "answer_line": "10 + 4 = 12 + ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-pre-5.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-pre-10.png",
        "source_lesson": {
         "id": "G1_Missing_number_problems",
         "title": "Missing number problems",
         "url": "/lessons/g1-missing-number-problems/",
-        "week": "W04",
+        "week": "W23",
         "problem": "You Do 1",
         "helper": "frames"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
+      }
+     ],
+     "part1_items": 8,
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 18"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "g1-addition-and-subtraction/standard-post.pdf",
+     "key": "g1-addition-and-subtraction/standard-post-key.pdf",
+     "pages": 4,
+     "minutes": 10,
+     "items": [
       {
-       "id": "G1_OA_1-essential-pre-6",
-       "n": 6,
+       "id": "G1_OA_1-standard-post-1",
+       "n": 1,
        "ccss": [
-        "1.OA.A.1"
+        "1.NBT.B.2",
+        "1.NBT.C.4"
        ],
        "review": false,
-       "ccss_label": "1.OA.A.1",
-       "prompt": "There are 8 green apples and 5 red apples. Find how many apples in all.",
-       "form_prompt": "There are 8 green apples and 5 red apples. Find how many apples in all. ? = ___",
+       "ccss_label": "1.NBT.B.2 · 1.NBT.C.4",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 30 + ___ = 100",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "13",
+       "answer": "70",
        "accept": [
-        "13"
+        "70"
        ],
-       "paper_answer": "8 + 5 = 13 apples",
-       "answer_full": "8 + 5 = 13 apples",
+       "paper_answer": "70",
+       "answer_full": "70 (3 tens + 7 tens = 10 tens)",
        "points": 1,
-       "help": "Say: \"There are 8 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"There are 8 green apples and 5 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"30 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"30 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "30 + ___ = 100",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-1.png",
+       "source_lesson": {
+        "id": "G1_Bonds_to_100_tens",
+        "title": "Bonds to 100 (tens)",
+        "url": "/lessons/g1-bonds-to-100-tens/",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "rek"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "40": "30",
+        "4": "3",
+        "60": "70",
+        "6": "7"
+       }
+      },
+      {
+       "id": "G1_OA_1-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "1.NBT.C.5"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.5",
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "38, 48, 58",
+       "answer_full": "38, 48, 58 · 70, 80, 90",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-pre-6.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-2.png",
        "source_lesson": {
-        "id": "G1_Word_problems_within_20_bar_models",
-        "title": "Solve one-step word problems within 20 using bar models",
-        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
-        "week": "W04",
-        "problem": "You Do 1",
-        "helper": "bm"
+        "id": "G1_10_more_10_less",
+        "title": "10 more, 10 less",
+        "url": "/lessons/g1-10-more-10-less/",
+        "week": "W06",
+        "problem": "You Do 6",
+        "helper": "ml_table"
        },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "6": "5",
-        "7": "8"
-       }
-      }
-     ]
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "g1-addition-and-subtraction/essential-post.pdf",
-     "key": "g1-addition-and-subtraction/essential-post-key.pdf",
-     "pages": 3,
-     "minutes": 6,
-     "items": [
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
       {
-       "id": "G1_OA_1-essential-post-1",
-       "n": 1,
+       "id": "G1_OA_1-standard-post-3",
+       "n": 3,
+       "ccss": [
+        "1.NBT.C.4",
+        "1.NBT.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.4 · 1.NBT.C.6",
+       "prompt": "Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.",
+       "form_prompt": "Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now. 40 + 30 = (a) ___ Kim has (b) ___ marbles. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 70",
+       "accept": [
+        "70; 70",
+        "70, 70"
+       ],
+       "paper_answer": "70",
+       "answer_full": "70 · 70",
+       "points": 1,
+       "help": "Say: \"Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.\" Point to the picture. Read the answer line: \"40 + 30 = blank Kim has blank marbles.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.\" Point to the picture. Read the answer line: \"40 + 30 = blank Kim has blank marbles.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "40 + 30 = ___ Kim has ___ marbles.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-3.png",
+       "source_lesson": {
+        "id": "G1_Add_and_subtract_10s",
+        "title": "Add and subtract 10s",
+        "url": "/lessons/g1-add-and-subtract-10s/",
+        "week": "W06",
+        "problem": "You Do 2",
+        "helper": "packs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_OA_1-standard-post-4",
+       "n": 4,
+       "ccss": [
+        "1.NBT.C.4",
+        "1.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.4 · 1.OA.A.1",
+       "prompt": "Use base 10.",
+       "form_prompt": "Use base 10. 36 + 21 = (a) ___ 36 − 21 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "57; 15",
+       "accept": [
+        "57; 15",
+        "57, 15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "57 · 15",
+       "points": 1,
+       "help": "Say: \"Use base 10.\" Point to the picture. Read the answer line: \"36 + 21 = blank 36 − 21 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use base 10.\" Point to the picture. Read the answer line: \"36 + 21 = blank 36 − 21 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "36 + 21 = ___ 36 − 21 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-4.png",
+       "source_lesson": {
+        "id": "G1_Mixed_addition_and_subtraction",
+        "title": "Mixed addition and subtraction",
+        "url": "/lessons/g1-mixed-addition-and-subtraction/",
+        "week": "W08",
+        "problem": "You Do 2",
+        "helper": "base10"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_OA_1-standard-post-5",
+       "n": 5,
        "ccss": [
         "1.OA.C.6"
        ],
@@ -2121,12 +938,12 @@
        "answer_line": "8 + ___ = 10",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-post-1.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-5.png",
        "source_lesson": {
         "id": "G1_Bonds_to_10",
         "title": "Bonds to 10",
         "url": "/lessons/g1-bonds-to-10/",
-        "week": "W01",
+        "week": "W19",
         "problem": "You Do 1",
         "helper": "tf2"
        },
@@ -2137,8 +954,8 @@
        }
       },
       {
-       "id": "G1_OA_1-essential-post-2",
-       "n": 2,
+       "id": "G1_OA_1-standard-post-6",
+       "n": 6,
        "ccss": [
         "1.OA.B.3",
         "1.OA.B.4"
@@ -2163,12 +980,12 @@
        "answer_line": "3 + 7 = ___ 10 − 7 = ___",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-post-2.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-6.png",
        "source_lesson": {
         "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
         "title": "Fact families - addition and subtraction bonds within 20",
         "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
-        "week": "W01",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "PW"
        },
@@ -2180,87 +997,134 @@
        }
       },
       {
-       "id": "G1_OA_1-essential-post-3",
-       "n": 3,
+       "id": "G1_OA_1-standard-post-7",
+       "n": 7,
        "ccss": [
-        "1.OA.B.3",
-        "1.OA.C.6"
+        "1.OA.C.5",
+        "1.NBT.C.4"
        ],
        "review": false,
-       "ccss_label": "1.OA.B.3 · 1.OA.C.6",
-       "prompt": "Find 6 + 5. Fill the ten frame first.",
-       "form_prompt": "Find 6 + 5. Fill the ten frame first. 6 + (a) ___ = 10 10 + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 51 + 1 = (a) ___ 66 − 1 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "4; 1; 11",
+       "answer": "52; 65",
        "accept": [
-        "4; 1; 11",
-        "4, 1, 11"
+        "52; 65",
+        "52, 65"
        ],
-       "paper_answer": "11",
-       "answer_full": "4; 1; 11",
+       "paper_answer": "65",
+       "answer_full": "52; 65",
        "points": 1,
-       "help": "Say: \"Find 6 + 5. Fill the ten frame first.\" Point to the picture. Read the answer line: \"6 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 6 + 5. Fill the ten frame first.\" Point to the picture. Read the answer line: \"6 + blank = 10 10 + blank = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 66 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 66 − 1 = blank\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "6 + ___ = 10 10 + ___ = ___",
+       "answer_line": "51 + 1 = ___ 66 − 1 = ___",
        "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-post-3.png",
+       "picture": false,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-7.png",
        "source_lesson": {
-        "id": "G1_Add_by_making_10",
-        "title": "Add by making 10",
-        "url": "/lessons/g1-add-by-making-10/",
-        "week": "W03",
-        "problem": "You Do 2",
-        "helper": "frames_start"
+        "id": "G1_Add_and_subtract_1s",
+        "title": "Add and subtract 1s",
+        "url": "/lessons/g1-add-and-subtract-1s/",
+        "week": "W20",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "71": "51",
+        "86": "66",
+        "72": "52",
+        "85": "65"
+       }
+      },
+      {
+       "id": "G1_OA_1-standard-post-8",
+       "n": 8,
+       "ccss": [
+        "1.OA.A.2",
+        "1.OA.B.3"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.A.2 · 1.OA.B.3",
+       "prompt": "Work it out.",
+       "form_prompt": "Work it out.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15 (8 + 2 = 10, 10 + 5 = 15)",
+       "points": 1,
+       "help": "Say: \"Work it out.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work it out.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8 + 5 + 2 =",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-8.png",
+       "source_lesson": {
+        "id": "G1_Add_three_1digit_numbers",
+        "title": "Add three 1-digit numbers",
+        "url": "/lessons/g1-add-three-1-digit-numbers/",
+        "week": "W22",
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       },
       {
-       "id": "G1_OA_1-essential-post-4",
-       "n": 4,
+       "id": "G1_OA_1-standard-post-9",
+       "n": 9,
        "ccss": [
-        "1.OA.C.6"
+        "1.OA.D.7"
        ],
        "review": false,
-       "ccss_label": "1.OA.C.6",
-       "prompt": "Find 15 − 7. Get to 10 first.",
-       "form_prompt": "Find 15 − 7. Get to 10 first. 15 − 5 = (a) ___ 10 − 2 = (b) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "ccss_label": "1.OA.D.7",
+       "prompt": "Compare. Use the bar models.",
+       "form_prompt": "Compare. Use the bar models. 3 + 2 ___ 3 + 4",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "10; 8",
+       "answer": "<",
        "accept": [
-        "10; 8",
-        "10, 8"
+        "<"
        ],
-       "paper_answer": "8",
-       "answer_full": "10; 8",
+       "paper_answer": "3 + 2 < 3 + 4",
+       "answer_full": "3 + 2 < 3 + 4",
        "points": 1,
-       "help": "Say: \"Find 15 − 7. Get to 10 first.\" Point to the picture. Read the answer line: \"15 − 5 = blank 10 − 2 = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Find 15 − 7. Get to 10 first.\" Point to the picture. Read the answer line: \"15 − 5 = blank 10 − 2 = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "15 − 5 = ___ 10 − 2 = ___",
+       "answer_line": "3 + 2 ___ 3 + 4",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-post-4.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-9.png",
        "source_lesson": {
-        "id": "G1_Subtract_across_10",
-        "title": "Subtract across 10",
-        "url": "/lessons/g1-subtract-across-10/",
-        "week": "W03",
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "week": "W23",
         "problem": "You Do 1",
-        "helper": "TF_"
+        "helper": "two_bars"
        },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "4": "3",
+        "5": "4"
+       }
       },
       {
-       "id": "G1_OA_1-essential-post-5",
-       "n": 5,
+       "id": "G1_OA_1-standard-post-10",
+       "n": 10,
        "ccss": [
         "1.OA.D.8"
        ],
@@ -2284,12 +1148,1072 @@
        "answer_line": "20 + 9 = 25 + ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-post-5.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-standard-post-10.png",
        "source_lesson": {
         "id": "G1_Missing_number_problems",
         "title": "Missing number problems",
         "url": "/lessons/g1-missing-number-problems/",
-        "week": "W04",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "priority": {
+   "name": "Priority pacing",
+   "lessons_per_week": 3,
+   "test_week": "W23",
+   "lessons": [
+    {
+     "id": "G1_Bonds_to_100_tens",
+     "title": "Bonds to 100 (tens)",
+     "week": "W05",
+     "codes": [
+      "1.NBT.B.2",
+      "1.NBT.C.4",
+      "K.OA.A.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Add_to_the_next_10",
+     "title": "Add to the next 10",
+     "week": "W06",
+     "codes": [
+      "1.NBT.C.4",
+      "1.OA.C.6"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G1_Add_across_a_10",
+     "title": "Add across a 10",
+     "week": "W06",
+     "codes": [
+      "1.NBT.C.4",
+      "1.OA.C.6"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G1_10_more_10_less",
+     "title": "10 more, 10 less",
+     "week": "W06",
+     "codes": [
+      "1.NBT.C.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Add_and_subtract_10s",
+     "title": "Add and subtract 10s",
+     "week": "W07",
+     "codes": [
+      "1.NBT.C.4",
+      "1.NBT.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Add_two_2digit_not_across_10",
+     "title": "Add two 2-digit numbers (not across a 10)",
+     "week": "W07",
+     "codes": [
+      "1.NBT.C.4"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G1_Add_two_2digit_across_10",
+     "title": "Add two 2-digit numbers (across a 10)",
+     "week": "W07",
+     "codes": [
+      "1.NBT.C.4"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G1_Mixed_addition_and_subtraction",
+     "title": "Mixed addition and subtraction",
+     "week": "W08",
+     "codes": [
+      "1.NBT.C.4",
+      "1.OA.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Bonds_to_10",
+     "title": "Bonds to 10",
+     "week": "W19",
+     "codes": [
+      "1.OA.C.6",
+      "K.OA.A.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+     "title": "Fact families - addition and subtraction bonds within 20",
+     "week": "W20",
+     "codes": [
+      "1.OA.B.3",
+      "1.OA.B.4",
+      "1.OA.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Related_facts",
+     "title": "Related facts",
+     "week": "W20",
+     "codes": [
+      "1.OA.B.4",
+      "1.NBT.C.4",
+      "1.NBT.C.6",
+      "1.OA.B.3"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G1_Add_and_subtract_1s",
+     "title": "Add and subtract 1s",
+     "week": "W20",
+     "codes": [
+      "1.OA.C.5",
+      "1.NBT.C.4",
+      "1.OA.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Add_by_making_10",
+     "title": "Add by making 10",
+     "week": "W21",
+     "codes": [
+      "1.OA.B.3",
+      "1.OA.C.6"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G1_Add_three_1digit_numbers",
+     "title": "Add three 1-digit numbers",
+     "week": "W22",
+     "codes": [
+      "1.OA.A.2",
+      "1.OA.B.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Subtract_across_10",
+     "title": "Subtract across 10",
+     "week": "W23",
+     "codes": [
+      "1.OA.C.6"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G1_Compare_number_sentences",
+     "title": "Compare number sentences",
+     "week": "W23",
+     "codes": [
+      "1.OA.D.7"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Missing_number_problems",
+     "title": "Missing number problems",
+     "week": "W23",
+     "codes": [
+      "1.OA.D.8"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Word_problems_within_20_bar_models",
+     "title": "Solve one-step word problems within 20 using bar models",
+     "week": "W23",
+     "codes": [
+      "1.OA.A.1"
+     ],
+     "tested": false
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 18,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_10_more_10_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Add_and_subtract_10s as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Mixed_addition_and_subtraction as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Add_three_1digit_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority pre 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Missing_number_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G1_10_more_10_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Add_and_subtract_10s as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Mixed_addition_and_subtraction as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority post 8",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Add_three_1digit_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority post 10",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Missing_number_problems as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority",
+      "rule": "sampled",
+      "msg": "\"Add to the next 10\" (G1_Add_to_the_next_10, W06) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority",
+      "rule": "sampled",
+      "msg": "\"Add across a 10\" (G1_Add_across_a_10, W06) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority",
+      "rule": "sampled",
+      "msg": "\"Add two 2-digit numbers (not across a 10)\" (G1_Add_two_2digit_not_across_10, W07) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority",
+      "rule": "sampled",
+      "msg": "\"Add two 2-digit numbers (across a 10)\" (G1_Add_two_2digit_across_10, W07) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority",
+      "rule": "sampled",
+      "msg": "\"Related facts\" (G1_Related_facts, W20) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority",
+      "rule": "sampled",
+      "msg": "\"Add by making 10\" (G1_Add_by_making_10, W21) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority",
+      "rule": "sampled",
+      "msg": "\"Subtract across 10\" (G1_Subtract_across_10, W23) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Priority",
+      "rule": "sampled",
+      "msg": "\"Solve one-step word problems within 20 using bar models\" (G1_Word_problems_within_20_bar_models, W23) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "g1-addition-and-subtraction/priority-pre.pdf",
+     "key": "g1-addition-and-subtraction/priority-pre-key.pdf",
+     "pages": 7,
+     "minutes": 10,
+     "items": [
+      {
+       "id": "G1_OA_1-priority-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.NBT.B.2",
+        "1.NBT.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2 · 1.NBT.C.4",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 20 + ___ = 100",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "80",
+       "accept": [
+        "80"
+       ],
+       "paper_answer": "80",
+       "answer_full": "80 (2 tens + 8 tens = 10 tens)",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"20 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"20 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "20 + ___ = 100",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Bonds_to_100_tens",
+        "title": "Bonds to 100 (tens)",
+        "url": "/lessons/g1-bonds-to-100-tens/",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "rek"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "40": "20",
+        "4": "2",
+        "60": "80",
+        "6": "8"
+       }
+      },
+      {
+       "id": "G1_OA_1-priority-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.NBT.C.5"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.5",
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "14, 34",
+       "answer_full": "14, 34 · 51, 71",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-2.png",
+       "source_lesson": {
+        "id": "G1_10_more_10_less",
+        "title": "10 more, 10 less",
+        "url": "/lessons/g1-10-more-10-less/",
+        "week": "W06",
+        "problem": "You Do 1",
+        "helper": "ml_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_OA_1-priority-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.NBT.C.4",
+        "1.NBT.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.4 · 1.NBT.C.6",
+       "prompt": "Use base 10. Add and subtract the tens.",
+       "form_prompt": "Use base 10. Add and subtract the tens. 24 + 20 = (a) ___ 57 − 20 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "44; 37",
+       "accept": [
+        "44; 37",
+        "44, 37"
+       ],
+       "paper_answer": "37",
+       "answer_full": "44 · 37",
+       "points": 1,
+       "help": "Say: \"Use base 10. Add and subtract the tens.\" Point to the picture. Read the answer line: \"24 + 20 = blank 57 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use base 10. Add and subtract the tens.\" Point to the picture. Read the answer line: \"24 + 20 = blank 57 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "24 + 20 = ___ 57 − 20 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Add_and_subtract_10s",
+        "title": "Add and subtract 10s",
+        "url": "/lessons/g1-add-and-subtract-10s/",
+        "week": "W07",
+        "problem": "Exit ticket 1",
+        "helper": "to_chart"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_OA_1-priority-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.NBT.C.4",
+        "1.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.4 · 1.OA.A.1",
+       "prompt": "Use the number line.",
+       "form_prompt": "Use the number line. 37 + 2 = (a) ___ 44 − 3 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "39; 41",
+       "accept": [
+        "39; 41",
+        "39, 41"
+       ],
+       "paper_answer": "41",
+       "answer_full": "39 · 41",
+       "points": 1,
+       "help": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"37 + 2 = blank 44 − 3 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"37 + 2 = blank 44 − 3 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "37 + 2 = ___ 44 − 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Mixed_addition_and_subtraction",
+        "title": "Mixed addition and subtraction",
+        "url": "/lessons/g1-mixed-addition-and-subtraction/",
+        "week": "W08",
+        "problem": "You Do 1",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_OA_1-priority-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.6",
+       "prompt": "Complete the number bond.",
+       "form_prompt": "Complete the number bond. 7 + ___ = 10",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Complete the number bond.\" Point to the picture. Read the answer line: \"7 + blank = 10\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the number bond.\" Point to the picture. Read the answer line: \"7 + blank = 10\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "7 + ___ = 10",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Bonds_to_10",
+        "title": "Bonds to 10",
+        "url": "/lessons/g1-bonds-to-10/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "tf2"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "7",
+        "4": "3"
+       }
+      },
+      {
+       "id": "G1_OA_1-priority-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.B.4"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.B.3 · 1.OA.B.4",
+       "prompt": "Complete the facts.",
+       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11 · 3",
+       "points": 1,
+       "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 + 8 = ___ 11 − 8 = ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+        "title": "Fact families - addition and subtraction bonds within 20",
+        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "6": "8"
+       }
+      },
+      {
+       "id": "G1_OA_1-priority-pre-7",
+       "n": 7,
+       "ccss": [
+        "1.OA.C.5",
+        "1.NBT.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 51 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "52; 95",
+       "accept": [
+        "52; 95",
+        "52, 95"
+       ],
+       "paper_answer": "95",
+       "answer_full": "52; 95",
+       "points": 1,
+       "help": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "51 + 1 = ___ 96 − 1 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-7.png",
+       "source_lesson": {
+        "id": "G1_Add_and_subtract_1s",
+        "title": "Add and subtract 1s",
+        "url": "/lessons/g1-add-and-subtract-1s/",
+        "week": "W20",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "71": "51",
+        "86": "96",
+        "72": "52",
+        "85": "95"
+       }
+      },
+      {
+       "id": "G1_OA_1-priority-pre-8",
+       "n": 8,
+       "ccss": [
+        "1.OA.A.2",
+        "1.OA.B.3"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.A.2 · 1.OA.B.3",
+       "prompt": "Find the total.",
+       "form_prompt": "Find the total. 2 + 5 + 8 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the total.\" Point to the picture. Read the answer line: \"2 + 5 + 8 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2 + 5 + 8 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Add_three_1digit_numbers",
+        "title": "Add three 1-digit numbers",
+        "url": "/lessons/g1-add-three-1-digit-numbers/",
+        "week": "W22",
+        "problem": "You Do 1",
+        "helper": "dots3"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_OA_1-priority-pre-9",
+       "n": 9,
+       "ccss": [
+        "1.OA.D.7"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.7",
+       "prompt": "Compare. Use the bar models.",
+       "form_prompt": "Compare. Use the bar models. 6 + 5 ___ 6 + 7",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "6 + 5 < 6 + 7",
+       "answer_full": "6 + 5 < 6 + 7",
+       "points": 1,
+       "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"6 + 5 blank 6 + 7\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"6 + 5 blank 6 + 7\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 + 5 ___ 6 + 7",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-9.png",
+       "source_lesson": {
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "two_bars"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "4": "6",
+        "5": "7"
+       }
+      },
+      {
+       "id": "G1_OA_1-priority-pre-10",
+       "n": 10,
+       "ccss": [
+        "1.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.8",
+       "prompt": "Find the missing number. Make both sides the same.",
+       "form_prompt": "Find the missing number. Make both sides the same. 10 + 4 = 12 + ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing number. Make both sides the same.\" Point to the picture. Read the answer line: \"10 + 4 = 12 + blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "10 + 4 = 12 + ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-pre-10.png",
+       "source_lesson": {
+        "id": "G1_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/g1-missing-number-problems/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "frames"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ],
+     "part1_items": 8,
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 18"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "g1-addition-and-subtraction/priority-post.pdf",
+     "key": "g1-addition-and-subtraction/priority-post-key.pdf",
+     "pages": 4,
+     "minutes": 10,
+     "items": [
+      {
+       "id": "G1_OA_1-priority-post-1",
+       "n": 1,
+       "ccss": [
+        "1.NBT.B.2",
+        "1.NBT.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2 · 1.NBT.C.4",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 30 + ___ = 100",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "70",
+       "accept": [
+        "70"
+       ],
+       "paper_answer": "70",
+       "answer_full": "70 (3 tens + 7 tens = 10 tens)",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"30 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"30 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "30 + ___ = 100",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-1.png",
+       "source_lesson": {
+        "id": "G1_Bonds_to_100_tens",
+        "title": "Bonds to 100 (tens)",
+        "url": "/lessons/g1-bonds-to-100-tens/",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "rek"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "40": "30",
+        "4": "3",
+        "60": "70",
+        "6": "7"
+       }
+      },
+      {
+       "id": "G1_OA_1-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "1.NBT.C.5"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.5",
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "38, 48, 58",
+       "answer_full": "38, 48, 58 · 70, 80, 90",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-2.png",
+       "source_lesson": {
+        "id": "G1_10_more_10_less",
+        "title": "10 more, 10 less",
+        "url": "/lessons/g1-10-more-10-less/",
+        "week": "W06",
+        "problem": "You Do 6",
+        "helper": "ml_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_OA_1-priority-post-3",
+       "n": 3,
+       "ccss": [
+        "1.NBT.C.4",
+        "1.NBT.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.4 · 1.NBT.C.6",
+       "prompt": "Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.",
+       "form_prompt": "Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now. 40 + 30 = (a) ___ Kim has (b) ___ marbles. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 70",
+       "accept": [
+        "70; 70",
+        "70, 70"
+       ],
+       "paper_answer": "70",
+       "answer_full": "70 · 70",
+       "points": 1,
+       "help": "Say: \"Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.\" Point to the picture. Read the answer line: \"40 + 30 = blank Kim has blank marbles.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.\" Point to the picture. Read the answer line: \"40 + 30 = blank Kim has blank marbles.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "40 + 30 = ___ Kim has ___ marbles.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-3.png",
+       "source_lesson": {
+        "id": "G1_Add_and_subtract_10s",
+        "title": "Add and subtract 10s",
+        "url": "/lessons/g1-add-and-subtract-10s/",
+        "week": "W07",
+        "problem": "You Do 2",
+        "helper": "packs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_OA_1-priority-post-4",
+       "n": 4,
+       "ccss": [
+        "1.NBT.C.4",
+        "1.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.4 · 1.OA.A.1",
+       "prompt": "Use base 10.",
+       "form_prompt": "Use base 10. 36 + 21 = (a) ___ 36 − 21 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "57; 15",
+       "accept": [
+        "57; 15",
+        "57, 15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "57 · 15",
+       "points": 1,
+       "help": "Say: \"Use base 10.\" Point to the picture. Read the answer line: \"36 + 21 = blank 36 − 21 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use base 10.\" Point to the picture. Read the answer line: \"36 + 21 = blank 36 − 21 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "36 + 21 = ___ 36 − 21 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-4.png",
+       "source_lesson": {
+        "id": "G1_Mixed_addition_and_subtraction",
+        "title": "Mixed addition and subtraction",
+        "url": "/lessons/g1-mixed-addition-and-subtraction/",
+        "week": "W08",
+        "problem": "You Do 2",
+        "helper": "base10"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_OA_1-priority-post-5",
+       "n": 5,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.6",
+       "prompt": "Complete the number bond.",
+       "form_prompt": "Complete the number bond. 8 + ___ = 10",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Complete the number bond.\" Point to the picture. Read the answer line: \"8 + blank = 10\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the number bond.\" Point to the picture. Read the answer line: \"8 + blank = 10\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8 + ___ = 10",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-5.png",
+       "source_lesson": {
+        "id": "G1_Bonds_to_10",
+        "title": "Bonds to 10",
+        "url": "/lessons/g1-bonds-to-10/",
+        "week": "W19",
+        "problem": "You Do 1",
+        "helper": "tf2"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "8",
+        "4": "2"
+       }
+      },
+      {
+       "id": "G1_OA_1-priority-post-6",
+       "n": 6,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.B.4"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.B.3 · 1.OA.B.4",
+       "prompt": "Complete the facts.",
+       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10 · 3",
+       "points": 1,
+       "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 7 = blank 10 − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 7 = blank 10 − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 + 7 = ___ 10 − 7 = ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-6.png",
+       "source_lesson": {
+        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+        "title": "Fact families - addition and subtraction bonds within 20",
+        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "6": "7",
+        "11": "10"
+       }
+      },
+      {
+       "id": "G1_OA_1-priority-post-7",
+       "n": 7,
+       "ccss": [
+        "1.OA.C.5",
+        "1.NBT.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 51 + 1 = (a) ___ 66 − 1 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "52; 65",
+       "accept": [
+        "52; 65",
+        "52, 65"
+       ],
+       "paper_answer": "65",
+       "answer_full": "52; 65",
+       "points": 1,
+       "help": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 66 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 66 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "51 + 1 = ___ 66 − 1 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-7.png",
+       "source_lesson": {
+        "id": "G1_Add_and_subtract_1s",
+        "title": "Add and subtract 1s",
+        "url": "/lessons/g1-add-and-subtract-1s/",
+        "week": "W20",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "71": "51",
+        "86": "66",
+        "72": "52",
+        "85": "65"
+       }
+      },
+      {
+       "id": "G1_OA_1-priority-post-8",
+       "n": 8,
+       "ccss": [
+        "1.OA.A.2",
+        "1.OA.B.3"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.A.2 · 1.OA.B.3",
+       "prompt": "Work it out.",
+       "form_prompt": "Work it out.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15 (8 + 2 = 10, 10 + 5 = 15)",
+       "points": 1,
+       "help": "Say: \"Work it out.\" Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Work it out.\" Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8 + 5 + 2 =",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-8.png",
+       "source_lesson": {
+        "id": "G1_Add_three_1digit_numbers",
+        "title": "Add three 1-digit numbers",
+        "url": "/lessons/g1-add-three-1-digit-numbers/",
+        "week": "W22",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2297,49 +2221,1465 @@
        "numbers_changed": {}
       },
       {
-       "id": "G1_OA_1-essential-post-6",
-       "n": 6,
+       "id": "G1_OA_1-priority-post-9",
+       "n": 9,
        "ccss": [
-        "1.OA.A.1"
+        "1.OA.D.7"
        ],
        "review": false,
-       "ccss_label": "1.OA.A.1",
-       "prompt": "There are 9 green apples and 4 red apples. Find how many apples in all.",
-       "form_prompt": "There are 9 green apples and 4 red apples. Find how many apples in all. ? = ___",
+       "ccss_label": "1.OA.D.7",
+       "prompt": "Compare. Use the bar models.",
+       "form_prompt": "Compare. Use the bar models. 3 + 2 ___ 3 + 4",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "3 + 2 < 3 + 4",
+       "answer_full": "3 + 2 < 3 + 4",
+       "points": 1,
+       "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 + 2 ___ 3 + 4",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-9.png",
+       "source_lesson": {
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "two_bars"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "4": "3",
+        "5": "4"
+       }
+      },
+      {
+       "id": "G1_OA_1-priority-post-10",
+       "n": 10,
+       "ccss": [
+        "1.OA.D.8"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.8",
+       "prompt": "Find the missing number.",
+       "form_prompt": "Find the missing number. 20 + 9 = 25 + ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "13",
+       "answer": "4",
        "accept": [
-        "13"
+        "4"
        ],
-       "paper_answer": "9 + 4 = 13 apples",
-       "answer_full": "9 + 4 = 13 apples",
+       "paper_answer": "4",
+       "answer_full": "4",
        "points": 1,
-       "help": "Say: \"There are 9 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"There are 9 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Find the missing number.\" Read the answer line: \"20 + 9 = 25 + blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the missing number.\" Read the answer line: \"20 + 9 = 25 + blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "20 + 9 = 25 + ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-priority-post-10.png",
+       "source_lesson": {
+        "id": "G1_Missing_number_problems",
+        "title": "Missing number problems",
+        "url": "/lessons/g1-missing-number-problems/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      }
+     ]
+    }
+   }
+  },
+  "essential": {
+   "name": "Essential pacing",
+   "lessons_per_week": 2,
+   "test_week": "W23",
+   "lessons": [
+    {
+     "id": "G1_Bonds_to_100_tens",
+     "title": "Bonds to 100 (tens)",
+     "week": "W03",
+     "codes": [
+      "1.NBT.B.2",
+      "1.NBT.C.4",
+      "K.OA.A.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Add_across_a_10",
+     "title": "Add across a 10",
+     "week": "W04",
+     "codes": [
+      "1.NBT.C.4",
+      "1.OA.C.6"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G1_10_more_10_less",
+     "title": "10 more, 10 less",
+     "week": "W04",
+     "codes": [
+      "1.NBT.C.5"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Add_and_subtract_10s",
+     "title": "Add and subtract 10s",
+     "week": "W05",
+     "codes": [
+      "1.NBT.C.4",
+      "1.NBT.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Add_two_2digit_not_across_10",
+     "title": "Add two 2-digit numbers (not across a 10)",
+     "week": "W05",
+     "codes": [
+      "1.NBT.C.4"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G1_Add_two_2digit_across_10",
+     "title": "Add two 2-digit numbers (across a 10)",
+     "week": "W06",
+     "codes": [
+      "1.NBT.C.4"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G1_Mixed_addition_and_subtraction",
+     "title": "Mixed addition and subtraction",
+     "week": "W06",
+     "codes": [
+      "1.NBT.C.4",
+      "1.OA.A.1"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Bonds_to_10",
+     "title": "Bonds to 10",
+     "week": "W20",
+     "codes": [
+      "1.OA.C.6",
+      "K.OA.A.4"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+     "title": "Fact families - addition and subtraction bonds within 20",
+     "week": "W20",
+     "codes": [
+      "1.OA.B.3",
+      "1.OA.B.4",
+      "1.OA.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Add_and_subtract_1s",
+     "title": "Add and subtract 1s",
+     "week": "W21",
+     "codes": [
+      "1.OA.C.5",
+      "1.NBT.C.4",
+      "1.OA.C.6"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G1_Add_by_making_10",
+     "title": "Add by making 10",
+     "week": "W22",
+     "codes": [
+      "1.OA.B.3",
+      "1.OA.C.6"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G1_Subtract_across_10",
+     "title": "Subtract across 10",
+     "week": "W23",
+     "codes": [
+      "1.OA.C.6"
+     ],
+     "tested": false
+    },
+    {
+     "id": "G1_Compare_number_sentences",
+     "title": "Compare number sentences",
+     "week": "W23",
+     "codes": [
+      "1.OA.D.7"
+     ],
+     "tested": true
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 11,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Essential pre 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_10_more_10_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Essential pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G1_Add_and_subtract_10s as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Essential pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G1_Mixed_addition_and_subtraction as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Essential post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G1_10_more_10_less as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Essential post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Add_and_subtract_10s as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Essential post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G1_Mixed_addition_and_subtraction as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Essential",
+      "rule": "sampled",
+      "msg": "\"Add across a 10\" (G1_Add_across_a_10, W04) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Essential",
+      "rule": "sampled",
+      "msg": "\"Add two 2-digit numbers (not across a 10)\" (G1_Add_two_2digit_not_across_10, W05) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Essential",
+      "rule": "sampled",
+      "msg": "\"Add two 2-digit numbers (across a 10)\" (G1_Add_two_2digit_across_10, W06) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Essential",
+      "rule": "sampled",
+      "msg": "\"Add by making 10\" (G1_Add_by_making_10, W22) has no item: the 8-minute test samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "G1.OA.1 Essential",
+      "rule": "sampled",
+      "msg": "\"Subtract across 10\" (G1_Subtract_across_10, W23) has no item: the 8-minute test samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "g1-addition-and-subtraction/essential-pre.pdf",
+     "key": "g1-addition-and-subtraction/essential-pre-key.pdf",
+     "pages": 7,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G1_OA_1-essential-pre-1",
+       "n": 1,
+       "ccss": [
+        "1.NBT.B.2",
+        "1.NBT.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2 · 1.NBT.C.4",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 20 + ___ = 100",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "80",
+       "accept": [
+        "80"
+       ],
+       "paper_answer": "80",
+       "answer_full": "80 (2 tens + 8 tens = 10 tens)",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"20 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"20 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "20 + ___ = 100",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-1.png",
+       "source_lesson": {
+        "id": "G1_Bonds_to_100_tens",
+        "title": "Bonds to 100 (tens)",
+        "url": "/lessons/g1-bonds-to-100-tens/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "rek"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "40": "20",
+        "4": "2",
+        "60": "80",
+        "6": "8"
+       }
+      },
+      {
+       "id": "G1_OA_1-essential-pre-2",
+       "n": 2,
+       "ccss": [
+        "1.NBT.C.5"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.5",
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "14, 34",
+       "answer_full": "14, 34 · 51, 71",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g1-addition-and-subtraction/paper/G1_OA_1-essential-post-6.png",
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-2.png",
        "source_lesson": {
-        "id": "G1_Word_problems_within_20_bar_models",
-        "title": "Solve one-step word problems within 20 using bar models",
-        "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+        "id": "G1_10_more_10_less",
+        "title": "10 more, 10 less",
+        "url": "/lessons/g1-10-more-10-less/",
         "week": "W04",
         "problem": "You Do 1",
-        "helper": "bm"
+        "helper": "ml_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_OA_1-essential-pre-3",
+       "n": 3,
+       "ccss": [
+        "1.NBT.C.4",
+        "1.NBT.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.4 · 1.NBT.C.6",
+       "prompt": "Use base 10. Add and subtract the tens.",
+       "form_prompt": "Use base 10. Add and subtract the tens. 24 + 20 = (a) ___ 57 − 20 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "44; 37",
+       "accept": [
+        "44; 37",
+        "44, 37"
+       ],
+       "paper_answer": "37",
+       "answer_full": "44 · 37",
+       "points": 1,
+       "help": "Say: \"Use base 10. Add and subtract the tens.\" Point to the picture. Read the answer line: \"24 + 20 = blank 57 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use base 10. Add and subtract the tens.\" Point to the picture. Read the answer line: \"24 + 20 = blank 57 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "24 + 20 = ___ 57 − 20 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-3.png",
+       "source_lesson": {
+        "id": "G1_Add_and_subtract_10s",
+        "title": "Add and subtract 10s",
+        "url": "/lessons/g1-add-and-subtract-10s/",
+        "week": "W05",
+        "problem": "Exit ticket 1",
+        "helper": "to_chart"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_OA_1-essential-pre-4",
+       "n": 4,
+       "ccss": [
+        "1.NBT.C.4",
+        "1.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.4 · 1.OA.A.1",
+       "prompt": "Use the number line.",
+       "form_prompt": "Use the number line. 37 + 2 = (a) ___ 44 − 3 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "39; 41",
+       "accept": [
+        "39; 41",
+        "39, 41"
+       ],
+       "paper_answer": "41",
+       "answer_full": "39 · 41",
+       "points": 1,
+       "help": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"37 + 2 = blank 44 − 3 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the number line.\" Point to the picture. Read the answer line: \"37 + 2 = blank 44 − 3 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "37 + 2 = ___ 44 − 3 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-4.png",
+       "source_lesson": {
+        "id": "G1_Mixed_addition_and_subtraction",
+        "title": "Mixed addition and subtraction",
+        "url": "/lessons/g1-mixed-addition-and-subtraction/",
+        "week": "W06",
+        "problem": "You Do 1",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_OA_1-essential-pre-5",
+       "n": 5,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.6",
+       "prompt": "Complete the number bond.",
+       "form_prompt": "Complete the number bond. 7 + ___ = 10",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Complete the number bond.\" Point to the picture. Read the answer line: \"7 + blank = 10\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the number bond.\" Point to the picture. Read the answer line: \"7 + blank = 10\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "7 + ___ = 10",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Bonds_to_10",
+        "title": "Bonds to 10",
+        "url": "/lessons/g1-bonds-to-10/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "tf2"
        },
        "how": "numbers changed",
        "numbers_changed": {
-        "6": "4",
-        "7": "9"
+        "6": "7",
+        "4": "3"
+       }
+      },
+      {
+       "id": "G1_OA_1-essential-pre-6",
+       "n": 6,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.B.4"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.B.3 · 1.OA.B.4",
+       "prompt": "Complete the facts.",
+       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "11",
+       "answer_full": "11 · 3",
+       "points": 1,
+       "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 8 = blank 11 − 8 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 + 8 = ___ 11 − 8 = ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+        "title": "Fact families - addition and subtraction bonds within 20",
+        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "6": "8"
+       }
+      },
+      {
+       "id": "G1_OA_1-essential-pre-7",
+       "n": 7,
+       "ccss": [
+        "1.OA.C.5",
+        "1.NBT.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 51 + 1 = (a) ___ 96 − 1 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "52; 95",
+       "accept": [
+        "52; 95",
+        "52, 95"
+       ],
+       "paper_answer": "95",
+       "answer_full": "52; 95",
+       "points": 1,
+       "help": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 96 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "51 + 1 = ___ 96 − 1 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-7.png",
+       "source_lesson": {
+        "id": "G1_Add_and_subtract_1s",
+        "title": "Add and subtract 1s",
+        "url": "/lessons/g1-add-and-subtract-1s/",
+        "week": "W21",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "71": "51",
+        "86": "96",
+        "72": "52",
+        "85": "95"
+       }
+      },
+      {
+       "id": "G1_OA_1-essential-pre-8",
+       "n": 8,
+       "ccss": [
+        "1.OA.D.7"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.7",
+       "prompt": "Compare. Use the bar models.",
+       "form_prompt": "Compare. Use the bar models. 6 + 5 ___ 6 + 7",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "6 + 5 < 6 + 7",
+       "answer_full": "6 + 5 < 6 + 7",
+       "points": 1,
+       "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"6 + 5 blank 6 + 7\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"6 + 5 blank 6 + 7\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "6 + 5 ___ 6 + 7",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-pre-8.png",
+       "source_lesson": {
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "two_bars"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "5",
+        "4": "6",
+        "5": "7"
+       }
+      }
+     ],
+     "part1_items": 8,
+     "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 16"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "g1-addition-and-subtraction/essential-post.pdf",
+     "key": "g1-addition-and-subtraction/essential-post-key.pdf",
+     "pages": 4,
+     "minutes": 8,
+     "items": [
+      {
+       "id": "G1_OA_1-essential-post-1",
+       "n": 1,
+       "ccss": [
+        "1.NBT.B.2",
+        "1.NBT.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.B.2 · 1.NBT.C.4",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 30 + ___ = 100",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "70",
+       "accept": [
+        "70"
+       ],
+       "paper_answer": "70",
+       "answer_full": "70 (3 tens + 7 tens = 10 tens)",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"30 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"30 + blank = 100\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "30 + ___ = 100",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-1.png",
+       "source_lesson": {
+        "id": "G1_Bonds_to_100_tens",
+        "title": "Bonds to 100 (tens)",
+        "url": "/lessons/g1-bonds-to-100-tens/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "rek"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "40": "30",
+        "4": "3",
+        "60": "70",
+        "6": "7"
+       }
+      },
+      {
+       "id": "G1_OA_1-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "1.NBT.C.5"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.5",
+       "prompt": "Complete the table.",
+       "form_prompt": "Complete the table. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "38, 48, 58",
+       "answer_full": "38, 48, 58 · 70, 80, 90",
+       "points": 1,
+       "help": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the table.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-2.png",
+       "source_lesson": {
+        "id": "G1_10_more_10_less",
+        "title": "10 more, 10 less",
+        "url": "/lessons/g1-10-more-10-less/",
+        "week": "W04",
+        "problem": "You Do 6",
+        "helper": "ml_table"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_OA_1-essential-post-3",
+       "n": 3,
+       "ccss": [
+        "1.NBT.C.4",
+        "1.NBT.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.4 · 1.NBT.C.6",
+       "prompt": "Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.",
+       "form_prompt": "Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now. 40 + 30 = (a) ___ Kim has (b) ___ marbles. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 70",
+       "accept": [
+        "70; 70",
+        "70, 70"
+       ],
+       "paper_answer": "70",
+       "answer_full": "70 · 70",
+       "points": 1,
+       "help": "Say: \"Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.\" Point to the picture. Read the answer line: \"40 + 30 = blank Kim has blank marbles.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Kim has 4 boxes of 10 marbles. Kim buys 3 more boxes. Write how many now.\" Point to the picture. Read the answer line: \"40 + 30 = blank Kim has blank marbles.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "40 + 30 = ___ Kim has ___ marbles.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-3.png",
+       "source_lesson": {
+        "id": "G1_Add_and_subtract_10s",
+        "title": "Add and subtract 10s",
+        "url": "/lessons/g1-add-and-subtract-10s/",
+        "week": "W05",
+        "problem": "You Do 2",
+        "helper": "packs"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_OA_1-essential-post-4",
+       "n": 4,
+       "ccss": [
+        "1.NBT.C.4",
+        "1.OA.A.1"
+       ],
+       "review": false,
+       "ccss_label": "1.NBT.C.4 · 1.OA.A.1",
+       "prompt": "Use base 10.",
+       "form_prompt": "Use base 10. 36 + 21 = (a) ___ 36 − 21 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "57; 15",
+       "accept": [
+        "57; 15",
+        "57, 15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "57 · 15",
+       "points": 1,
+       "help": "Say: \"Use base 10.\" Point to the picture. Read the answer line: \"36 + 21 = blank 36 − 21 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use base 10.\" Point to the picture. Read the answer line: \"36 + 21 = blank 36 − 21 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "36 + 21 = ___ 36 − 21 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-4.png",
+       "source_lesson": {
+        "id": "G1_Mixed_addition_and_subtraction",
+        "title": "Mixed addition and subtraction",
+        "url": "/lessons/g1-mixed-addition-and-subtraction/",
+        "week": "W06",
+        "problem": "You Do 2",
+        "helper": "base10"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "G1_OA_1-essential-post-5",
+       "n": 5,
+       "ccss": [
+        "1.OA.C.6"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.6",
+       "prompt": "Complete the number bond.",
+       "form_prompt": "Complete the number bond. 8 + ___ = 10",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2",
+       "answer_full": "2",
+       "points": 1,
+       "help": "Say: \"Complete the number bond.\" Point to the picture. Read the answer line: \"8 + blank = 10\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the number bond.\" Point to the picture. Read the answer line: \"8 + blank = 10\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "8 + ___ = 10",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-5.png",
+       "source_lesson": {
+        "id": "G1_Bonds_to_10",
+        "title": "Bonds to 10",
+        "url": "/lessons/g1-bonds-to-10/",
+        "week": "W20",
+        "problem": "You Do 1",
+        "helper": "tf2"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "6": "8",
+        "4": "2"
+       }
+      },
+      {
+       "id": "G1_OA_1-essential-post-6",
+       "n": 6,
+       "ccss": [
+        "1.OA.B.3",
+        "1.OA.B.4"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.B.3 · 1.OA.B.4",
+       "prompt": "Complete the facts.",
+       "form_prompt": "Complete the facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "10",
+       "answer_full": "10 · 3",
+       "points": 1,
+       "help": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 7 = blank 10 − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the facts.\" Point to the picture. Read the answer line: \"3 + 7 = blank 10 − 7 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 + 7 = ___ 10 − 7 = ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-6.png",
+       "source_lesson": {
+        "id": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+        "title": "Fact families - addition and subtraction bonds within 20",
+        "url": "/lessons/g1-fact-families-addition-and-subtraction-bonds-within-20/",
+        "week": "W20",
+        "problem": "You Do 2",
+        "helper": "PW"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "6": "7",
+        "11": "10"
+       }
+      },
+      {
+       "id": "G1_OA_1-essential-post-7",
+       "n": 7,
+       "ccss": [
+        "1.OA.C.5",
+        "1.NBT.C.4"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.C.5 · 1.NBT.C.4",
+       "prompt": "Find the answers.",
+       "form_prompt": "Find the answers. 51 + 1 = (a) ___ 66 − 1 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "52; 65",
+       "accept": [
+        "52; 65",
+        "52, 65"
+       ],
+       "paper_answer": "65",
+       "answer_full": "52; 65",
+       "points": 1,
+       "help": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 66 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the answers.\" Read the answer line: \"51 + 1 = blank 66 − 1 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "51 + 1 = ___ 66 − 1 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-7.png",
+       "source_lesson": {
+        "id": "G1_Add_and_subtract_1s",
+        "title": "Add and subtract 1s",
+        "url": "/lessons/g1-add-and-subtract-1s/",
+        "week": "W21",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "71": "51",
+        "86": "66",
+        "72": "52",
+        "85": "65"
+       }
+      },
+      {
+       "id": "G1_OA_1-essential-post-8",
+       "n": 8,
+       "ccss": [
+        "1.OA.D.7"
+       ],
+       "review": false,
+       "ccss_label": "1.OA.D.7",
+       "prompt": "Compare. Use the bar models.",
+       "form_prompt": "Compare. Use the bar models. 3 + 2 ___ 3 + 4",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "3 + 2 < 3 + 4",
+       "answer_full": "3 + 2 < 3 + 4",
+       "points": 1,
+       "help": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Compare. Use the bar models.\" Point to the picture. Read the answer line: \"3 + 2 blank 3 + 4\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "3 + 2 ___ 3 + 4",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-essential-post-8.png",
+       "source_lesson": {
+        "id": "G1_Compare_number_sentences",
+        "title": "Compare number sentences",
+        "url": "/lessons/g1-compare-number-sentences/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "two_bars"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "4": "3",
+        "5": "4"
        }
       }
      ]
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "PK",
+   "K"
+  ],
+  "mode": "Small group read-aloud (PK4 to Grade 1): read each Part 1 question aloud to a small group, point to the picture, and record what each child says, points to or writes. Stop a child by the stop rule.",
+  "stop_rule": "Stop rule: start at Section A (PK4) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below PK4; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G1_Add_across_a_10",
+    "key_title": "Add across a 10",
+    "key_slug": "g1-add-across-a-10",
+    "ccss": [
+     "1.NBT.C.4",
+     "1.OA.C.6"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-bonds-to-10-2-parts",
+      "lesson": "PK_Bonds_to_10_2_parts",
+      "title": "Bonds to 10 (2 parts)"
+     },
+     "K": {
+      "slug": "k-number-bonds-to-10",
+      "lesson": "K_Number_bonds_to_10",
+      "title": "Number bonds to 10"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G1_Fact_families_addition_and_subtraction_bonds_within_20",
+    "key_title": "Fact families - addition and subtraction bonds within 20",
+    "key_slug": "g1-fact-families-addition-and-subtraction-bonds-within-20",
+    "ccss": [
+     "1.OA.B.3",
+     "1.OA.B.4",
+     "1.OA.C.6"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-composition-to-10",
+      "lesson": "PK_Composition_to_10",
+      "title": "Composition to 10"
+     },
+     "K": {
+      "slug": "k-fact-families-the-eight-facts",
+      "lesson": "K_Fact_families_the_eight_facts",
+      "title": "Fact families - the eight facts"
+     }
+    }
+   },
+   {
+    "n": 3,
+    "key_lesson": "G1_Add_and_subtract_1s",
+    "key_title": "Add and subtract 1s",
+    "key_slug": "g1-add-and-subtract-1s",
+    "ccss": [
+     "1.OA.C.5",
+     "1.NBT.C.4",
+     "1.OA.C.6"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-add-more",
+      "lesson": "PK_Add_more",
+      "title": "Add more"
+     },
+     "K": {
+      "slug": "k-add-by-counting-on-within-20",
+      "lesson": "K_Add_by_counting_on_within_20",
+      "title": "Add by counting on within 10"
+     }
+    }
+   },
+   {
+    "n": 4,
+    "key_lesson": "G1_Compare_number_sentences",
+    "key_title": "Compare number sentences",
+    "key_slug": "g1-compare-number-sentences",
+    "ccss": [
+     "1.OA.D.7"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-compare-numbers-to-10",
+      "lesson": "PK_Compare_numbers_to_10",
+      "title": "Compare numbers to 10"
+     },
+     "K": {
+      "slug": "k-write-number-sentences",
+      "lesson": "K_Write_number_sentences",
+      "title": "Write number sentences"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 4,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G1.OA.1 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of PK_Bonds_to_10_2_parts as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G1.OA.1 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Composition_to_10 as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G1.OA.1 Part 1 3",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Add_more as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G1.OA.1 Part 1 7",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of K_Add_by_counting_on_within_20 as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G1_OA_1-part1-PK-1",
+    "n": 1,
+    "ccss": [
+     "K.OA.A.3",
+     "K.OA.A.4"
+    ],
+    "review": false,
+    "ccss_label": "K.OA.A.3 · K.OA.A.4",
+    "prompt": "8 and ___ make 10. Write the part.",
+    "form_prompt": "8 and ___ make 10. Write the part.",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "2",
+    "accept": [
+     "2"
+    ],
+    "paper_answer": "2",
+    "answer_full": "2. 8 and 2 make 10.",
+    "points": 1,
+    "help": "Say: \"8 and ___ make 10. Write the part.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"8 and ___ make 10. Write the part.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-part1-PK-1.png",
+    "source_lesson": {
+     "id": "PK_Bonds_to_10_2_parts",
+     "title": "Bonds to 10 (2 parts)",
+     "url": "/lessons/pk-bonds-to-10-2-parts/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "side"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 1,
+    "rung": "pk-bonds-to-10-2-parts"
+   },
+   {
+    "id": "G1_OA_1-part1-PK-2",
+    "n": 2,
+    "ccss": [
+     "K.OA.A.3"
+    ],
+    "review": false,
+    "ccss_label": "K.OA.A.3",
+    "prompt": "Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”",
+    "form_prompt": "Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "3 and 5",
+    "accept": [
+     "3 and 5"
+    ],
+    "paper_answer": "3 and 5",
+    "answer_full": "3 and 5. Then: “The whole is 6 and one part is 4. What is the other part?” (2)",
+    "points": 1,
+    "help": "Say: \"Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Find 2 plates that make 8. Say: “The whole is 8. I see ___ and ___.”\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-part1-PK-2.png",
+    "source_lesson": {
+     "id": "PK_Composition_to_10",
+     "title": "Composition to 10",
+     "url": "/lessons/pk-composition-to-10/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "side"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 2,
+    "rung": "pk-composition-to-10"
+   },
+   {
+    "id": "G1_OA_1-part1-PK-3",
+    "n": 3,
+    "ccss": [
+     "K.OA.A.1",
+     "K.OA.A.2"
+    ],
+    "review": false,
+    "ccss_label": "K.OA.A.1 · K.OA.A.2",
+    "prompt": "Start with 4. Add 3 more. Circle how many now.",
+    "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "7: “First there were 4",
+    "accept": [
+     "7: “First there were 4",
+     "7: “first there were 4"
+    ],
+    "paper_answer": "7: “First there were 4",
+    "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
+    "points": 1,
+    "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-part1-PK-3.png",
+    "source_lesson": {
+     "id": "PK_Add_more",
+     "title": "Add more",
+     "url": "/lessons/pk-add-more/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "stack"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 3,
+    "rung": "pk-add-more"
+   },
+   {
+    "id": "G1_OA_1-part1-PK-4",
+    "n": 4,
+    "ccss": [
+     "K.CC.C.6",
+     "K.CC.C.7"
+    ],
+    "review": false,
+    "ccss_label": "K.CC.C.6 · K.CC.C.7",
+    "prompt": "Circle the group with more.",
+    "form_prompt": "Circle the group with more. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "the balls",
+    "answer_full": "the balls (top row): 8 is more than 7",
+    "points": 1,
+    "help": "Say: \"Circle the group with more.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the group with more.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-part1-PK-4.png",
+    "source_lesson": {
+     "id": "PK_Compare_numbers_to_10",
+     "title": "Compare numbers to 10",
+     "url": "/lessons/pk-compare-numbers-to-10/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "_w"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "6": "7",
+     "9": "8"
+    },
+    "grade": "PK",
+    "skill": 4,
+    "rung": "pk-compare-numbers-to-10"
+   },
+   {
+    "id": "G1_OA_1-part1-K-1",
+    "n": 5,
+    "ccss": [
+     "K.OA.A.4"
+    ],
+    "review": false,
+    "ccss_label": "K.OA.A.4",
+    "prompt": "The whole is 10. One part is 2. Find the other part.",
+    "form_prompt": "The whole is 10. One part is 2. Find the other part. 2 + ___ = 10 Type the 2 answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "8; 10",
+    "accept": [
+     "8; 10",
+     "8, 10"
+    ],
+    "paper_answer": "8",
+    "answer_full": "8. 2 + 8 = 10",
+    "points": 1,
+    "help": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"The whole is 10. One part is 2. Find the other part.\" Point to the picture. Read the answer line: \"2 + blank = 10\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "2 + ___ = 10",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-part1-K-1.png",
+    "source_lesson": {
+     "id": "K_Number_bonds_to_10",
+     "title": "Number bonds to 10",
+     "url": "/lessons/k-number-bonds-to-10/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "pw"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "3": "2",
+     "7": "8"
+    },
+    "grade": "K",
+    "skill": 1,
+    "rung": "k-number-bonds-to-10"
+   },
+   {
+    "id": "G1_OA_1-part1-K-2",
+    "n": 6,
+    "ccss": [
+     "K.OA.A.1"
+    ],
+    "review": false,
+    "ccss_label": "K.OA.A.1",
+    "prompt": "Finish the subtract facts.",
+    "form_prompt": "Finish the subtract facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "7 − 4 = 3, 7 − 3 = 4",
+    "answer_full": "7 − 4 = 3, 7 − 3 = 4",
+    "points": 1,
+    "help": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"7 − 4 = blank 7 − 3 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Finish the subtract facts.\" Point to the picture. Read the answer line: \"7 − 4 = blank 7 − 3 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "7 − 4 = ___ 7 − 3 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-part1-K-2.png",
+    "source_lesson": {
+     "id": "K_Fact_families_the_eight_facts",
+     "title": "Fact families - the eight facts",
+     "url": "/lessons/k-fact-families-the-eight-facts/",
+     "week": "W00",
+     "problem": "You Do 2",
+     "helper": "labels_only"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "2": "3",
+     "6": "4",
+     "8": "7"
+    },
+    "grade": "K",
+    "skill": 2,
+    "rung": "k-fact-families-the-eight-facts"
+   },
+   {
+    "id": "G1_OA_1-part1-K-3",
+    "n": 7,
+    "ccss": [
+     "K.OA.A.2",
+     "K.OA.A.1"
+    ],
+    "review": false,
+    "ccss_label": "K.OA.A.2 · K.OA.A.1",
+    "prompt": "Count on from 7. Find 7 + 3.",
+    "form_prompt": "Count on from 7. Find 7 + 3. 7 + 3 = ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "10",
+    "accept": [
+     "10"
+    ],
+    "paper_answer": "10",
+    "answer_full": "10",
+    "points": 1,
+    "help": "Say: \"Count on from 7. Find 7 + 3.\" Point to the picture. Read the answer line: \"7 + 3 = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count on from 7. Find 7 + 3.\" Point to the picture. Read the answer line: \"7 + 3 = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "7 + 3 = ___",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-part1-K-3.png",
+    "source_lesson": {
+     "id": "K_Add_by_counting_on_within_20",
+     "title": "Add by counting on within 10",
+     "url": "/lessons/k-add-by-counting-on-within-20/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "line"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 3,
+    "rung": "k-add-by-counting-on-within-20"
+   },
+   {
+    "id": "G1_OA_1-part1-K-4",
+    "n": 8,
+    "ccss": [
+     "K.OA.A.1"
+    ],
+    "review": false,
+    "ccss_label": "K.OA.A.1",
+    "prompt": "The parts are 2 and 5. Write the number sentence.",
+    "form_prompt": "The parts are 2 and 5. Write the number sentence. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "2; 5; 7",
+    "accept": [
+     "2; 5; 7",
+     "2, 5, 7"
+    ],
+    "paper_answer": "2 + 5 = 7",
+    "answer_full": "2 + 5 = 7 (or 5 + 2 = 7)",
+    "points": 1,
+    "help": "Say: \"The parts are 2 and 5. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"The parts are 2 and 5. Write the number sentence.\" Point to the picture. Read the answer line: \"blank + blank = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g1-addition-and-subtraction/img/G1_OA_1-part1-K-4.png",
+    "source_lesson": {
+     "id": "K_Write_number_sentences",
+     "title": "Write number sentences",
+     "url": "/lessons/k-write-number-sentences/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "pw"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "3": "2",
+     "4": "5"
+    },
+    "grade": "K",
+    "skill": 4,
+    "rung": "k-write-number-sentences"
+   }
+  ]
  }
 }

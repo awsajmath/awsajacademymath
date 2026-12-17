@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W30",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G2_One_step_word_problems_bar_models",
@@ -41,7 +41,7 @@
     {
      "id": "G2_Two_step_word_problems",
      "title": "Solve two-step word problems identifying both operations",
-     "week": "W30",
+     "week": "W29",
      "codes": [
       "2.OA.A.1"
      ],
@@ -101,7 +101,7 @@
      "name": "Pre-assessment",
      "paper": "g2-operations-and-algebra/standard-pre.pdf",
      "key": "g2-operations-and-algebra/standard-pre-key.pdf",
-     "pages": 2,
+     "pages": 4,
      "minutes": 4,
      "items": [
       {
@@ -130,7 +130,7 @@
        "answer_line": "24 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-standard-pre-1.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -173,7 +173,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-standard-pre-2.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -214,12 +214,12 @@
        "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-standard-pre-3.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W30",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "steps2"
        },
@@ -252,25 +252,27 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-standard-pre-4.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W30",
+        "week": "W29",
         "problem": "You Do 3",
         "helper": "cmp"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 3,
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 7"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g2-operations-and-algebra/standard-post.pdf",
      "key": "g2-operations-and-algebra/standard-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 4,
      "items": [
       {
@@ -299,7 +301,7 @@
        "answer_line": "44 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-standard-post-1.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-standard-post-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -341,7 +343,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-standard-post-2.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-standard-post-2.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -383,12 +385,12 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-standard-post-3.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W30",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -421,12 +423,12 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-standard-post-4.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W30",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -440,7 +442,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W30",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G2_One_step_word_problems_bar_models",
@@ -454,7 +456,7 @@
     {
      "id": "G2_Two_step_word_problems",
      "title": "Solve two-step word problems identifying both operations",
-     "week": "W30",
+     "week": "W29",
      "codes": [
       "2.OA.A.1"
      ],
@@ -514,7 +516,7 @@
      "name": "Pre-assessment",
      "paper": "g2-operations-and-algebra/priority-pre.pdf",
      "key": "g2-operations-and-algebra/priority-pre-key.pdf",
-     "pages": 2,
+     "pages": 4,
      "minutes": 4,
      "items": [
       {
@@ -543,7 +545,7 @@
        "answer_line": "24 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-priority-pre-1.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -586,7 +588,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-priority-pre-2.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-priority-pre-2.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -627,12 +629,12 @@
        "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-priority-pre-3.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-priority-pre-3.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W30",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "steps2"
        },
@@ -665,25 +667,27 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-priority-pre-4.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-priority-pre-4.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W30",
+        "week": "W29",
         "problem": "You Do 3",
         "helper": "cmp"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 3,
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 7"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g2-operations-and-algebra/priority-post.pdf",
      "key": "g2-operations-and-algebra/priority-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 4,
      "items": [
       {
@@ -712,7 +716,7 @@
        "answer_line": "44 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-priority-post-1.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-priority-post-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -754,7 +758,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-priority-post-2.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-priority-post-2.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -796,12 +800,12 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-priority-post-3.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-priority-post-3.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W30",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -834,12 +838,12 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-priority-post-4.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-priority-post-4.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W30",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -853,7 +857,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W30",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "G2_One_step_word_problems_bar_models",
@@ -867,7 +871,7 @@
     {
      "id": "G2_Two_step_word_problems",
      "title": "Solve two-step word problems identifying both operations",
-     "week": "W30",
+     "week": "W29",
      "codes": [
       "2.OA.A.1"
      ],
@@ -927,7 +931,7 @@
      "name": "Pre-assessment",
      "paper": "g2-operations-and-algebra/essential-pre.pdf",
      "key": "g2-operations-and-algebra/essential-pre-key.pdf",
-     "pages": 2,
+     "pages": 4,
      "minutes": 4,
      "items": [
       {
@@ -956,7 +960,7 @@
        "answer_line": "24 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-essential-pre-1.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -999,7 +1003,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-essential-pre-2.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-essential-pre-2.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -1040,12 +1044,12 @@
        "answer_line": "Step 1: 21 + 14 = ___ Step 2: ___ − 10 = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-essential-pre-3.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-essential-pre-3.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W30",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "steps2"
        },
@@ -1078,25 +1082,27 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-essential-pre-4.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-essential-pre-4.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W30",
+        "week": "W29",
         "problem": "You Do 3",
         "helper": "cmp"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 3,
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 7"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g2-operations-and-algebra/essential-post.pdf",
      "key": "g2-operations-and-algebra/essential-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 4,
      "items": [
       {
@@ -1125,7 +1131,7 @@
        "answer_line": "44 + 15 = ? ? = ___",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-essential-post-1.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-essential-post-1.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -1167,7 +1173,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-essential-post-2.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-essential-post-2.png",
        "source_lesson": {
         "id": "G2_One_step_word_problems_bar_models",
         "title": "Solve one-step word problems using bar models",
@@ -1209,12 +1215,12 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-essential-post-3.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-essential-post-3.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W30",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1247,12 +1253,12 @@
        "answer_line": "Step 1 + / − Step 2 + / − Step 1: ___ ___ ___ = ___ Step 2: ___ ___ ___ = ___",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/g2-operations-and-algebra/paper/G2_OA_4-essential-post-4.png",
+       "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-essential-post-4.png",
        "source_lesson": {
         "id": "G2_Two_step_word_problems",
         "title": "Solve two-step word problems identifying both operations",
         "url": "/lessons/g2-solve-two-step-word-problems-identifying-both-operations/",
-        "week": "W30",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1263,5 +1269,200 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "PK",
+   "K",
+   "G1"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (PK4) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below PK4; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G2_One_step_word_problems_bar_models",
+    "key_title": "Solve one-step word problems using bar models",
+    "key_slug": "g2-solve-one-step-word-problems-using-bar-models",
+    "ccss": [
+     "2.OA.A.1"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-add-more",
+      "lesson": "PK_Add_more",
+      "title": "Add more"
+     },
+     "K": {
+      "slug": "k-addition-problems",
+      "lesson": "K_Addition_problems",
+      "title": "Addition problems"
+     },
+     "G1": {
+      "slug": "g1-solve-one-step-word-problems-within-20-using-bar-models",
+      "lesson": "G1_Word_problems_within_20_bar_models",
+      "title": "Solve one-step word problems within 20 using bar models"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 2,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G2.OA.4 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Add_more as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.OA.4 Part 1",
+     "rule": "thin",
+     "msg": "1 key skill(s) with a rung below the unit's grade"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G2_OA_4-part1-PK-1",
+    "n": 1,
+    "ccss": [
+     "K.OA.A.1",
+     "K.OA.A.2"
+    ],
+    "review": false,
+    "ccss_label": "K.OA.A.1 · K.OA.A.2",
+    "prompt": "Start with 4. Add 3 more. Circle how many now.",
+    "form_prompt": "Start with 4. Add 3 more. Circle how many now.",
+    "form": "as on paper",
+    "kind": "text",
+    "choices": [],
+    "answer": "7: “First there were 4",
+    "accept": [
+     "7: “First there were 4",
+     "7: “first there were 4"
+    ],
+    "paper_answer": "7: “First there were 4",
+    "answer_full": "7: “First there were 4. Then 3 more. Now there are 7 in all.”",
+    "points": 1,
+    "help": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Start with 4. Add 3 more. Circle how many now.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-part1-PK-1.png",
+    "source_lesson": {
+     "id": "PK_Add_more",
+     "title": "Add more",
+     "url": "/lessons/pk-add-more/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "stack"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 1,
+    "rung": "pk-add-more"
+   },
+   {
+    "id": "G2_OA_4-part1-K-1",
+    "n": 2,
+    "ccss": [
+     "K.OA.A.2"
+    ],
+    "review": false,
+    "ccss_label": "K.OA.A.2",
+    "prompt": "Dan has 4 stickers. Fay has 2 stickers. How many in total?",
+    "form_prompt": "Dan has 4 stickers. Fay has 2 stickers. How many in total? (a) ___ + (b) ___ = (c) ___ stickers Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "4; 2; 6. 6",
+    "accept": [
+     "4; 2; 6. 6",
+     "4, 2, 6. 6"
+    ],
+    "paper_answer": "6 stickers",
+    "answer_full": "4 + 2 = 6. 6 stickers",
+    "points": 1,
+    "help": "Say: \"Dan has 4 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Dan has 4 stickers. Fay has 2 stickers. How many in total?\" Point to the picture. Read the answer line: \"blank + blank = blank stickers\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ + ___ = ___ stickers",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-part1-K-1.png",
+    "source_lesson": {
+     "id": "K_Addition_problems",
+     "title": "Addition problems",
+     "url": "/lessons/k-addition-problems/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "story"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "3": "2",
+     "5": "4",
+     "8": "6"
+    },
+    "grade": "K",
+    "skill": 1,
+    "rung": "k-addition-problems"
+   },
+   {
+    "id": "G2_OA_4-part1-G1-1",
+    "n": 3,
+    "ccss": [
+     "1.OA.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.OA.A.1",
+    "prompt": "There are 8 green apples and 4 red apples. Find how many apples in all.",
+    "form_prompt": "There are 8 green apples and 4 red apples. Find how many apples in all. ? = ___",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "12",
+    "accept": [
+     "12"
+    ],
+    "paper_answer": "8 + 4 = 12 apples",
+    "answer_full": "8 + 4 = 12 apples",
+    "points": 1,
+    "help": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"There are 8 green apples and 4 red apples. Find how many apples in all.\" Point to the picture. Read the answer line: \"? = blank\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-operations-and-algebra/img/G2_OA_4-part1-G1-1.png",
+    "source_lesson": {
+     "id": "G1_Word_problems_within_20_bar_models",
+     "title": "Solve one-step word problems within 20 using bar models",
+     "url": "/lessons/g1-solve-one-step-word-problems-within-20-using-bar-models/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "bm"
+    },
+    "how": "numbers changed",
+    "numbers_changed": {
+     "6": "4",
+     "7": "8",
+     "13": "12"
+    },
+    "grade": "G1",
+    "skill": 1,
+    "rung": "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   }
+  ]
  }
 }

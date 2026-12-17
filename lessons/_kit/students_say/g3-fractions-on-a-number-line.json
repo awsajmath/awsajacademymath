@@ -2,7 +2,7 @@
  "slug": "g3-fractions-on-a-number-line",
  "scripts": {
   "fe412fc559": "10 × 6 is / 6 *tens*. | 10, 20, 30, 40, 50, [60]. / 10 × 6 = [60].",
-  "07f52a5b2b": "14 ones is / *1 ten* and 4 ones. | 40 + 40 = 80. / 80 + 14 = [94]. / 47 + 47 = [94].",
+  "547d4fff31": "I add the *ones* first. | 7 + 7 = [14]. / 40 + 40 = [80]. / 47 + 47 = [94].",
   "bc85ad86b1": "The long hand on 4 / is 4 jumps / of *5 minutes*. | 5, 10, 15, [20]. / It is [9:20].",
   "683492a796": "I compare / from the *greatest place*. / The hundreds are the same. | 9 tens is more / than 8 tens. / [398] is greater.",
   "ef8ad231c7": "I count the *parts*, / not the lines. | There are [5] equal parts.",
@@ -23,7 +23,7 @@
   "e96c082d1b": "8 equal intervals. / The fraction goes / *over the space*. | Each interval is [1 eighth].",
   "1e26fdf97a": "Each interval / is *1 fifth*. / I hop from 0. | The arrow is [3] hops from 0. / It is at [3 fifths].",
   "881d54b7cb": "Marks in between / = intervals *take away 1*. | 8 − 1 = [7] marks. / 10 − 1 = [9] marks.",
-  "3f91c2346c": "I count / the *intervals*, / not the length. | A and B show [fourths]. / C shows [fifths]. / [C] is the odd one out.",
+  "3f91c2346c": "I count the *intervals*, / not the length. | A and B show [fourths]. / C shows [fifths]. / [C] is the odd one.",
   "563134a487": "Marks in between / = intervals *take away 1*. | 5 − 1 = [4]. / I draw [4] marks.",
   "40390bdfd1": "I count the *intervals*, / not the marks. / 6 marks, 5 intervals. | The dot is at [1 fifth]. / Eva is [not right].",
   "7719a47707": "0 to 1 is / the *whole*. / 4 equal intervals make fourths. | Each interval is [1 fourth]. / 3 hops from 0 / is [3 fourths].",

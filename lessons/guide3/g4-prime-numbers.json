@@ -33,7 +33,7 @@
    "say": "Look at our path: today we tell if a number is prime.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to compare and order numbers to 100,000.",
+    "right": "We learned to find all the factors of a number.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },

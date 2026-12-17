@@ -1,0 +1,15 @@
+<!DOCTYPE html><html><head><meta charset=utf-8><link rel=stylesheet href="../../mockup-kit/site.css"><script src="common.js"></script></head><body class=aw><div id=r></div><script>
+document.head.insertAdjacentHTML('beforeend',CSS+`<style>.cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}.col{border-radius:10px;padding:8px}.cS{background:#E6EEF8}.cP{background:#E3F1EF}.cE{background:#EEE8F6}
+.card{background:#fff;border:1px solid var(--line);border-left:4px solid #2E7D32;border-radius:9px;padding:8px 10px;margin:6px 0}.card.rev{border-left:4px dashed #6B6158}.card b{display:block;font-size:15px;margin-bottom:6px}
+.ch2{display:flex;gap:6px}.ch2 span{border:1px solid var(--line-2);border-radius:8px;padding:4px 8px;font-size:13px;font-weight:600}.ch2 .dk{background:var(--ink);color:#fff}
+.hd3{display:grid;grid-template-columns:120px 1fr 1fr 1fr;gap:10px;margin-top:14px}.hd3 .hc{color:#fff;border-radius:8px;padding:8px 12px;font:700 13px var(--f-mono);letter-spacing:.08em}
+.sw{display:inline-flex;border:2px solid var(--ink);border-radius:10px;overflow:hidden;margin-top:6px}.sw span{padding:10px 16px;font-weight:700}.sw .on{background:var(--ink);color:#fff}
+.more{font:700 12px var(--f-mono);color:#C2185B;margin-top:6px;letter-spacing:.06em}</style>`);
+let h=head()+`<div><span class=sw><span>One path</span><span class=on>All three paths side by side</span></span> <span style="margin-left:10px;color:var(--ink-2)">Pick a path to see one list with full buttons. Side by side shows how the paths differ each week.</span></div>
+<div class=hd3><span></span><div class=hc style="background:#1565C0">STANDARD · 17 LESSONS</div><div class=hc style="background:#0F7B74">PRIORITY · 14 LESSONS</div><div class=hc style="background:#6A1B9A">ESSENTIAL · 16 LESSONS</div></div>`;
+const card=l=>`<div class="card${l[3]?' rev':''}"><b>${l[0]}</b><div class=ch2><span class=dk>▷ Slides</span><span>Sheet</span><span>⋯</span></div><div style="margin-top:6px">${chain(l[4],1)}</div></div>`;
+for(const w of W){h+=`<div class=hd3 style="margin-top:12px"><div class=wl style="padding:0"><div class=w>${w.w}</div><div class=d><b>${w.date}</b><br>${w.wk}</div></div>`;
+ for(const k of ['S','P','E'])h+=`<div class="col c${k}">${w.unit?`<div class=mono style="color:#2E7D32">UNIT 1 STARTS · PLACE VALUE</div>`:''}${w[k].map(card).join('')}</div>`;
+ h+=`</div>`;}
+r.innerHTML=h+'</div>';
+</script></body></html>

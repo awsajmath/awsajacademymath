@@ -12,7 +12,7 @@
   "abf8b3d10d": "*Percent* means out of 100. / Half the square / is shaded. | 50 hundredths = [50%]. / 50 hundredths = [1 half].",
   "65bebc78dd": "1 tenth is / *10 hundredths*. | 3 tenths = [30 hundredths] / = [30%].",
   "f6f64232bd": "*Percent* means / out of 100. | 41% = [41 hundredths]. / 41% [=] 41 hundredths.",
-  "0094b72a52": "1 tenth is / *10 hundredths*. | 3 tenths = [30 hundredths] / = [30%], not 3%. / Tiny is [wrong].",
+  "0094b72a52": "1 tenth is / *10 hundredths*. | 3 tenths = [30 hundredths] / = [30%], not 3%. / Tiny is [not right].",
   "6f66d348fd": "5 equal parts / make *100%*. / 100 ÷ 5 = 20. | 1 fifth = [20 hundredths] / = [20%].",
   "622ed4af6c": "I change each / to a *percent* first. / 4 tenths is 40%. | [35%], [4 tenths], / [42 hundredths], [43%].",
   "70b6848a1a": "*Percent* means / out of 100. | 24% = [24 hundredths].",
@@ -24,6 +24,6 @@
   "1e3a7bb299": "1 tenth is / *10 hundredths*. | 9 tenths = [90 hundredths] / = [90%].",
   "da5fa799cc": "4 equal parts / make *100%*. / 100 ÷ 4 = 25. | 1 fourth = [25%]. / I circle [c].",
   "8d6b055757": "*50%* is half. / 5 hundredths is only 5%. | [50 hundredths], [1 half] / and [5 tenths]. / I circle [A], [C] and [D].",
-  "40cd433db5": "It works only / when the *denominator* / is 100. | 37 hundredths is 37%. / 3 tenths is [30%], not 3%. / Huan is [wrong]."
+  "40cd433db5": "Only when the / *denominator* is 100. | 37 hundredths is 37%. / 3 tenths is [30%], not 3%. / Huan is [not right]."
  }
 }

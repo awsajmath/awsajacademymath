@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W19",
+   "test_week": "W20",
    "lessons": [
     {
      "id": "G3_What_is_area",
@@ -61,7 +61,7 @@
     {
      "id": "G3_Compare_areas",
      "title": "Compare areas",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "3.MD.C.6"
      ],
@@ -175,7 +175,7 @@
      "name": "Pre-assessment",
      "paper": "g3-area/standard-pre.pdf",
      "key": "g3-area/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 5,
      "minutes": 8,
      "items": [
       {
@@ -204,7 +204,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-pre-1.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-pre-1.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -242,7 +242,7 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-pre-2.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-pre-2.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -280,7 +280,7 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-pre-3.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-pre-3.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -318,7 +318,7 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-pre-4.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-pre-4.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -357,7 +357,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-pre-5.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-pre-5.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
@@ -396,7 +396,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-pre-6.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-pre-6.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
@@ -421,10 +421,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9; 7; >",
+       "answer": "9 and 7",
        "accept": [
-        "9; 7; >",
-        "9, 7, >"
+        "9 and 7"
        ],
        "paper_answer": "9 and 7",
        "answer_full": "9 and 7. A > B.",
@@ -435,12 +434,12 @@
        "answer_line": "A = ___ B = ___ A ___ B",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-pre-7.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-pre-7.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "shapes"
        },
@@ -473,19 +472,21 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-pre-8.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-pre-8.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "shapes"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 3,
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 11"
     },
     "post": {
      "name": "Post-assessment",
@@ -520,7 +521,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-post-1.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-post-1.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -558,7 +559,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-post-2.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-post-2.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
@@ -596,7 +597,7 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-post-3.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-post-3.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -635,7 +636,7 @@
        "answer_line": "___ rows of ___ squares. The area is ___ squares.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-post-4.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-post-4.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
@@ -674,7 +675,7 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-post-5.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-post-5.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
@@ -713,7 +714,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-post-6.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-post-6.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
@@ -751,12 +752,12 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-post-7.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-post-7.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "shapes"
        },
@@ -789,12 +790,12 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-standard-post-8.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-standard-post-8.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "shapes"
        },
@@ -808,12 +809,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W20",
+   "test_week": "W21",
    "lessons": [
     {
      "id": "G3_What_is_area",
      "title": "What is area?",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "3.MD.C.5"
      ],
@@ -822,7 +823,7 @@
     {
      "id": "G3_Count_squares",
      "title": "Count squares",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "3.MD.C.6",
       "2.G.A.2"
@@ -832,7 +833,7 @@
     {
      "id": "G3_Make_shapes",
      "title": "Make shapes",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "3.MD.C.5",
       "3.MD.C.6"
@@ -842,7 +843,7 @@
     {
      "id": "G3_Compare_areas",
      "title": "Compare areas",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "3.MD.C.6"
      ],
@@ -956,7 +957,7 @@
      "name": "Pre-assessment",
      "paper": "g3-area/priority-pre.pdf",
      "key": "g3-area/priority-pre-key.pdf",
-     "pages": 3,
+     "pages": 5,
      "minutes": 8,
      "items": [
       {
@@ -985,12 +986,12 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-pre-1.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-pre-1.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "gmap"
        },
@@ -1023,12 +1024,12 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-pre-2.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-pre-2.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "shapes"
        },
@@ -1061,12 +1062,12 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-pre-3.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-pre-3.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
         "url": "/lessons/g3-count-squares/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "area"
        },
@@ -1099,12 +1100,12 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-pre-4.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-pre-4.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
         "url": "/lessons/g3-count-squares/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "area"
        },
@@ -1138,12 +1139,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-pre-5.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-pre-5.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
         "url": "/lessons/g3-make-shapes/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "blank"
        },
@@ -1177,12 +1178,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-pre-6.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-pre-6.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
         "url": "/lessons/g3-make-shapes/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "blank"
        },
@@ -1202,10 +1203,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9; 7; >",
+       "answer": "9 and 7",
        "accept": [
-        "9; 7; >",
-        "9, 7, >"
+        "9 and 7"
        ],
        "paper_answer": "9 and 7",
        "answer_full": "9 and 7. A > B.",
@@ -1216,12 +1216,12 @@
        "answer_line": "A = ___ B = ___ A ___ B",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-pre-7.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-pre-7.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W20",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "shapes"
        },
@@ -1254,19 +1254,21 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-pre-8.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-pre-8.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W20",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "shapes"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 3,
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 11"
     },
     "post": {
      "name": "Post-assessment",
@@ -1301,12 +1303,12 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-post-1.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-post-1.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "gmap"
        },
@@ -1339,12 +1341,12 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-post-2.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-post-2.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "gmap"
        },
@@ -1377,12 +1379,12 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-post-3.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-post-3.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
         "url": "/lessons/g3-count-squares/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "area"
        },
@@ -1416,12 +1418,12 @@
        "answer_line": "___ rows of ___ squares. The area is ___ squares.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-post-4.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-post-4.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
         "url": "/lessons/g3-count-squares/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 3",
         "helper": "area"
        },
@@ -1455,12 +1457,12 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-post-5.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-post-5.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
         "url": "/lessons/g3-make-shapes/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 3",
         "helper": "gmap"
        },
@@ -1494,12 +1496,12 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-post-6.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-post-6.png",
        "source_lesson": {
         "id": "G3_Make_shapes",
         "title": "Make shapes",
         "url": "/lessons/g3-make-shapes/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 5",
         "helper": "blank"
        },
@@ -1532,12 +1534,12 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-post-7.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-post-7.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": "shapes"
        },
@@ -1570,12 +1572,12 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-priority-post-8.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-priority-post-8.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": "shapes"
        },
@@ -1589,12 +1591,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W20",
+   "test_week": "W21",
    "lessons": [
     {
      "id": "G3_What_is_area",
      "title": "What is area?",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "3.MD.C.5"
      ],
@@ -1603,7 +1605,7 @@
     {
      "id": "G3_Count_squares",
      "title": "Count squares",
-     "week": "W19",
+     "week": "W20",
      "codes": [
       "3.MD.C.6",
       "2.G.A.2"
@@ -1613,7 +1615,7 @@
     {
      "id": "G3_Compare_areas",
      "title": "Compare areas",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "3.MD.C.6"
      ],
@@ -1703,7 +1705,7 @@
      "name": "Pre-assessment",
      "paper": "g3-area/essential-pre.pdf",
      "key": "g3-area/essential-pre-key.pdf",
-     "pages": 3,
+     "pages": 4,
      "minutes": 6,
      "items": [
       {
@@ -1732,12 +1734,12 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-pre-1.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-pre-1.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "gmap"
        },
@@ -1770,12 +1772,12 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-pre-2.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-pre-2.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 2",
         "helper": "shapes"
        },
@@ -1808,12 +1810,12 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-pre-3.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-pre-3.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
         "url": "/lessons/g3-count-squares/",
-        "week": "W19",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "area"
        },
@@ -1846,12 +1848,12 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-pre-4.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-pre-4.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
         "url": "/lessons/g3-count-squares/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "area"
        },
@@ -1871,10 +1873,9 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "9; 7; >",
+       "answer": "9 and 7",
        "accept": [
-        "9; 7; >",
-        "9, 7, >"
+        "9 and 7"
        ],
        "paper_answer": "9 and 7",
        "answer_full": "9 and 7. A > B.",
@@ -1885,12 +1886,12 @@
        "answer_line": "A = ___ B = ___ A ___ B",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-pre-5.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-pre-5.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W20",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "shapes"
        },
@@ -1923,19 +1924,21 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-pre-6.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-pre-6.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W20",
+        "week": "W21",
         "problem": "Exit ticket 2",
         "helper": "shapes"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 3,
+     "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 9"
     },
     "post": {
      "name": "Post-assessment",
@@ -1970,12 +1973,12 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-post-1.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-post-1.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 1",
         "helper": "gmap"
        },
@@ -2008,12 +2011,12 @@
        "answer_line": "The area is ___ square units.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-post-2.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-post-2.png",
        "source_lesson": {
         "id": "G3_What_is_area",
         "title": "What is area?",
         "url": "/lessons/g3-what-is-area/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "gmap"
        },
@@ -2046,12 +2049,12 @@
        "answer_line": "The area is ___ squares.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-post-3.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-post-3.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
         "url": "/lessons/g3-count-squares/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 2",
         "helper": "area"
        },
@@ -2085,12 +2088,12 @@
        "answer_line": "___ rows of ___ squares. The area is ___ squares.",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-post-4.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-post-4.png",
        "source_lesson": {
         "id": "G3_Count_squares",
         "title": "Count squares",
         "url": "/lessons/g3-count-squares/",
-        "week": "W19",
+        "week": "W20",
         "problem": "You Do 3",
         "helper": "area"
        },
@@ -2123,12 +2126,12 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-post-5.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-post-5.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 1",
         "helper": "shapes"
        },
@@ -2161,12 +2164,12 @@
        "answer_line": "A B",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g3-area/paper/G3_MD_1-essential-post-6.png",
+       "image": "/lessons/tests/g3-area/img/G3_MD_1-essential-post-6.png",
        "source_lesson": {
         "id": "G3_Compare_areas",
         "title": "Compare areas",
         "url": "/lessons/g3-compare-areas/",
-        "week": "W20",
+        "week": "W21",
         "problem": "You Do 2",
         "helper": "shapes"
        },
@@ -2177,5 +2180,208 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "K",
+   "G1",
+   "G2"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (Kindergarten) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below Kindergarten; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G3_What_is_area",
+    "key_title": "What is area?",
+    "key_slug": "g3-what-is-area",
+    "ccss": [
+     "3.MD.C.5"
+    ],
+    "rungs": {
+     "K": {
+      "slug": "k-compose-shapes-from-smaller-shapes",
+      "lesson": "K_Compose_shapes",
+      "title": "Compose shapes from smaller shapes"
+     },
+     "G1": {
+      "slug": "g1-compose-and-recompose-shapes",
+      "lesson": "G1_Compose_and_recompose_shapes",
+      "title": "Compose and recompose shapes"
+     },
+     "G2": {
+      "slug": "g2-partition-a-rectangle-into-rows-and-columns-of-squares",
+      "lesson": "G2_Partition_rectangle_rows_columns_squares",
+      "title": "Partition a rectangle into rows and columns of squares"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 4,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G3.MD.1 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of K_Compose_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.MD.1 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G1_Compose_and_recompose_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.MD.1 Part 1 3",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of G2_Partition_rectangle_rows_columns_squares as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G3.MD.1 Part 1",
+     "rule": "thin",
+     "msg": "1 key skill(s) with a rung below the unit's grade"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G3_MD_1-part1-K-1",
+    "n": 1,
+    "ccss": [
+     "K.G.B.6"
+    ],
+    "review": false,
+    "ccss_label": "K.G.B.6",
+    "prompt": "Circle the shape the 2 triangles make.",
+    "form_prompt": "Circle the shape the 2 triangles make.",
+    "form": "as on paper",
+    "kind": "choice",
+    "choices": [
+     "circle",
+     "rectangle"
+    ],
+    "answer": "rectangle",
+    "accept": [
+     "rectangle"
+    ],
+    "paper_answer": "rectangle",
+    "answer_full": "rectangle",
+    "points": 1,
+    "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"rectangle\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "circle rectangle",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-area/img/G3_MD_1-part1-K-1.png",
+    "source_lesson": {
+     "id": "K_Compose_shapes",
+     "title": "Compose shapes from smaller shapes",
+     "url": "/lessons/k-compose-shapes-from-smaller-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "join"
+    },
+    "how": "as in the lesson, no number to change, choices in a new order",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 1,
+    "rung": "k-compose-shapes-from-smaller-shapes"
+   },
+   {
+    "id": "G3_MD_1-part1-G1-1",
+    "n": 2,
+    "ccss": [
+     "1.G.A.2"
+    ],
+    "review": false,
+    "ccss_label": "1.G.A.2",
+    "prompt": "Circle the shape the 2 triangles make.",
+    "form_prompt": "Circle the shape the 2 triangles make.",
+    "form": "as on paper",
+    "kind": "choice",
+    "choices": [
+     "circle",
+     "square"
+    ],
+    "answer": "square",
+    "accept": [
+     "square"
+    ],
+    "paper_answer": "square",
+    "answer_full": "square",
+    "points": 1,
+    "help": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"square\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the shape the 2 triangles make.\" Point to the picture. Read the choices: \"circle\", \"square\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "circle square",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g3-area/img/G3_MD_1-part1-G1-1.png",
+    "source_lesson": {
+     "id": "G1_Compose_and_recompose_shapes",
+     "title": "Compose and recompose shapes",
+     "url": "/lessons/g1-compose-and-recompose-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "join"
+    },
+    "how": "as in the lesson, no number to change, choices in a new order",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 1,
+    "rung": "g1-compose-and-recompose-shapes"
+   },
+   {
+    "id": "G3_MD_1-part1-G2-1",
+    "n": 3,
+    "ccss": [
+     "2.G.A.2"
+    ],
+    "review": false,
+    "ccss_label": "2.G.A.2",
+    "prompt": "Count the rows. Count the squares in one row. Count all the squares.",
+    "form_prompt": "Count the rows. Count the squares in one row. Count all the squares. (a) ___ rows (b) ___ in each row (c) ___ squares Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "2; 5; 10",
+    "accept": [
+     "2; 5; 10",
+     "2, 5, 10"
+    ],
+    "paper_answer": "2 rows of 5",
+    "answer_full": "2 rows of 5 · 10 squares",
+    "points": 1,
+    "help": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Count the rows. Count the squares in one row. Count all the squares.\" Point to the picture. Read the answer line: \"blank rows blank in each row blank squares\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "___ rows ___ in each row ___ squares",
+    "scoring": "teacher",
+    "picture": true,
+    "image": "/lessons/tests/g3-area/img/G3_MD_1-part1-G2-1.png",
+    "source_lesson": {
+     "id": "G2_Partition_rectangle_rows_columns_squares",
+     "title": "Partition a rectangle into rows and columns of squares",
+     "url": "/lessons/g2-partition-a-rectangle-into-rows-and-columns-of-squares/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "rect_grid"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G2",
+    "skill": 1,
+    "rung": "g2-partition-a-rectangle-into-rows-and-columns-of-squares"
+   }
+  ]
  }
 }
