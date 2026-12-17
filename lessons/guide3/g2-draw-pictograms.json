@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we draw a pictogram with a key.", "ask": "What does the key tell us?", "look_for": {"right": "What 1 symbol is worth.", "mistake": "Drawing 1 circle for each one when the key is 2."}},
   {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is 2 × 7?", "look_for": {"right": "1: 14 · 2: 4:30 · 3: 43 · 4: 75", "mistake": "Writing 9 for 2 × 7: adding."}},
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "What time is 30 minutes after 4:00?", "look_for": {"right": "1: 14 · 2: 4:30 · 3: 43 · 4: 75", "mistake": "Box 2: writes 7:00: adds 3 hours, not 30 minutes."}},
-  {"n": 4, "say": "Look at our path: today we draw a pictogram with a key.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to read a pictogram with a key.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 4, "say": "Look at our path: today we draw a pictogram with a key.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to draw a bar graph from a table.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "What is 5 × 4?", "look_for": {"right": "5: 20 · 6: 1 · 7: 70", "mistake": "Writing 9 for 5 × 4: adding."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What comes after 60 when we count in 10s?", "look_for": {"right": "5: 20 · 6: 1 · 7: 70", "mistake": "Writing 61: counting in 1s."}},
   {"n": 7, "say": "Skip count by the key to find how many symbols to draw.", "ask": "If 1 circle = 2, how many circles show 6?", "look_for": {"right": "3 circles", "mistake": "Draws 6 circles: forgets that each circle is 2."}},

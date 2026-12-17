@@ -8,7 +8,7 @@
   "9e07054a5f": "I *count on* / in 1s. | 36, 37, 38, [39]. / Not 40.",
   "4268af011b": "In *10s*, / each number is 10 more. | 0, 10, 20, [30]. / Not 21.",
   "2185ba5ccc": "*1 more* / is the next number. | 1 more than 27 / is [28].",
-  "39a07e06f8": "Numbers go / on the *marks*. / I read the first and last. | The first number is [0]. / The last number is [50]. / It goes up in [10s].",
+  "39a07e06f8": "Numbers go / on the *marks*. | Number line means / [numbers in order on a line].",
   "00cf2eefda": "A track has boxes. / A *number line* has marks. | On a number line, / numbers go [on the marks].",
   "3d40255120": "Each mark / is *1 more*. | [33], [36], [38]. / First [30], last [40]. / It goes up in [1s].",
   "1a6a91f80f": "Each mark / is *1 more*. | 37, 40. / After 42 / comes [43].",
@@ -23,7 +23,7 @@
   "a44d139434": "I *count on* / from 20. | The arrow / is at [26].",
   "e6881183a1": "Each jump / is *10*. | The arrows are at / [10] and [40].",
   "f769b79c67": "*Between* means / after 43, before 46. | Salma's number / can be [44] or [45].",
-  "ed90f795cc": "10 is on / the next mark. / It goes up in *10s*. | Tiny is [wrong]. / It goes up in [10s].",
-  "27cc8ca642": "0, then 10. / It goes up in *10s*. | 0, 10, [20], [30], / 40, 50. / It goes up in [10s]."
+  "ed90f795cc": "10 is on / the next mark. / It goes up in *10s*. | Tiny is [not right]. / It goes up in [10s].",
+  "27cc8ca642": "I read / the *first two* marks. | 0, 10, [20], [30], / 40, 50. / It goes up in [10s]."
  }
 }

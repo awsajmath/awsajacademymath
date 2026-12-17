@@ -33,7 +33,7 @@
    "say": "Look at our path: today we find the area of a rectangle: length × width.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to find the perimeter of any polygon.",
+    "right": "We learned to find the perimeter of a rectangle.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },

@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we divide and find the remainder.", "ask": "What is a remainder?", "look_for": {"right": "What is left over that cannot make another group.", "mistake": "Calling the remainder the answer."}},
   {"n": 2, "say": "Do the 4 warm-up boxes: 1 and 2 first, then 3 and 4.", "ask": "What is half of 16?", "look_for": {"right": "1: 20 · 2: 8 · 3: 59 · 4: <", "mistake": "Writing 32: doubling."}},
   {"n": 3, "say": "Let's check each warm-up box together.", "ask": "Which sign goes between 345 and 354?", "look_for": {"right": "1: 20 · 2: 8 · 3: 59 · 4: <", "mistake": "Writing > because 5 ones is more than 4 ones."}},
-  {"n": 4, "say": "Look at our path: today we divide and find the remainder.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to multiply a 3-digit number by a 2-digit number.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 4, "say": "Look at our path: today we divide and find the remainder.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to divide a 4-digit number by a 1-digit number.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Show me what you already know.", "ask": "How many groups of 4 are there?", "look_for": {"right": "5: 5 · 6: 6 · 7: 24", "mistake": "Writing 20: counting all the counters."}},
   {"n": 6, "say": "Let's check 5, 6 and 7.", "ask": "What is the multiple of 3 just below 25?", "look_for": {"right": "5: 5 · 6: 6 · 7: 24", "mistake": "Writes 27 for 7: finds the multiple of 3 just above 25, not below."}},
   {"n": 7, "say": "The remainder is always less than the number we divide by.", "ask": "What is 9 ÷ 4?", "look_for": {"right": "2 r 1", "mistake": "Writing 2 and forgetting the 1 left over."}},

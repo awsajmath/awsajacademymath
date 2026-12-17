@@ -1,0 +1,115 @@
+/* v2 of decisions 4, 5 and 6: the same content, redrawn with the site's own classes (style guide pass). Not loaded by the site.
+   Loaded after 4-mock.css (frame, WeasyPrint fixes, My Teaching). Real classes used: home/lessonlist.css (ll-dh, ll-strandchip,
+   ll-map, wh, ll-bar, ll-am k-pre / k-post / k-ccss, ll-key, ll-sw, ll-c0..7, pwg-rung), lessons/tests/assess.css (as-strip, as-step,
+   as-when, as-num, as-what, as-b, as-stopline), home/home.css (hm-today, hm-pill, hm-btn hm-taught, hm-due, hm-arow),
+   lessons/intervention/pathway.css (pw-switch, pw-btn, pw-sh, pw-banner) and ladder.css (pwl-gK..pwl-gG5 grade colors).
+   Only the mk- rules below are new. */
+:root{--ok-ink:#1F5E3C}
+/* the unit "Fractions and Decimals" has 2 lessons, so the site gives it no unit color (under 3 lessons): neutral slate, ll-c7 */
+
+/* ---- WeasyPrint: the site's grids as flex ---- */
+.as-strip{display:flex !important}
+.as-strip>.as-step{flex:1 1 0}
+.as-step+.as-step{border-top:0}
+.ll-am{cursor:default}
+.ll-dh h1{font-size:23px}
+.hm-pill{display:inline-block;white-space:nowrap}
+
+/* ---- status words (never color alone): a check and a word, the calendar's own red "due" pill, yellow for this week ---- */
+.hm-pill.mk-ok{background:var(--ok-bg);border-color:var(--ok-line);color:var(--ok-ink)}
+.hm-pill.mk-due{background:#B3261E;border-color:#B3261E;color:#fff}
+.mk-st{display:block;font-size:13.5px;font-weight:700;line-height:1.2;margin-top:3px;color:var(--ink-2);white-space:nowrap}
+.mk-st.ok{color:var(--ok-ink)}
+.mk-st.now{color:#1A1614}
+.mk-st.now i{font-style:normal;background:var(--yellow);border-radius:6px;padding:0 6px}
+.mk-st .hm-due{margin:0}
+
+/* ---- 4a: the domain summary card on the calendar = the domain page header card + an at-a-glance strip ---- */
+.mk-dom{margin:0 0 12px}
+.mk-dom .ll-dh{border-radius:14px 14px 0 0}
+.mk-dom .ll-map{border-radius:0 0 14px 14px;border-top:0}
+.mk-dom .ll-map h2{display:flex;align-items:center;gap:10px}
+.mk-count{margin-left:auto;display:flex;align-items:center;gap:10px;text-transform:none;letter-spacing:0;color:var(--ink);font-size:20px;font-weight:800;white-space:nowrap}
+.mk-count i{font-style:normal;font-weight:500;font-size:15px;color:var(--ink-2)}
+.mk-count .bar{display:block;width:220px;height:12px;border-radius:6px;background:var(--line);overflow:hidden}
+.mk-count .bar u{display:block;height:12px;background:var(--ok)}
+.mk-g{display:flex;align-items:stretch;gap:4px;margin-top:6px}
+.mk-g .lab{flex:none;width:118px;font-size:13px;font-weight:700;color:var(--ink-3);line-height:1.2;padding-top:6px}
+.mk-g .lab small{display:block;font-weight:500;font-size:12px}
+.mk-g .c{flex:1 1 0;min-width:0;text-align:center}
+.mk-g .wh{flex:1 1 0;font-weight:700;text-align:center;font-size:14px;color:var(--ink-2);border-radius:8px;padding:3px 0}
+.mk-g .wh.now{background:var(--yellow);color:#1A1614}
+.mk-g .ll-bar{min-height:44px}
+.mk-g.as{padding-top:6px;border-top:1px solid var(--line)}
+.mk-m{display:inline-block;vertical-align:top;margin:0 2px;text-align:center}
+.mk-m .ll-am{min-height:44px}
+.mk-dom .ll-key{align-items:center;flex-wrap:nowrap;gap:6px 16px}
+.mk-dom .ll-key span{white-space:nowrap}
+.mk-dev{font-size:14px;color:var(--ink-2);margin:6px 0 0}
+
+/* ---- 4a: the calendar rows ---- */
+.hm-aname small .ll-sw{vertical-align:-2px;margin-right:6px}
+.hm-aname span i{font-style:normal;font-weight:700}
+.hm-btn.hm-taught.mk-g2{flex:none;width:170px;margin:0 0 0 8px;border:2px solid var(--ok-line);background:var(--ok-bg);color:var(--ok-ink);font-weight:700}
+.hm-btn.hm-taught.mk-g2.on{background:var(--ok);border-color:var(--ok);color:#fff}
+.mk-cnt{display:block;margin-top:6px;font-weight:700;font-size:14px}
+
+/* ---- 4b: the week's assessments on My Teaching, as the site's assessment steps ---- */
+.tk-row.mk-ar{padding:0;overflow:hidden}
+.tk-row.mk-ar .as-step{padding:10px 12px}
+.mk-ar .mk-l{display:flex;align-items:center;gap:8px}
+.mk-ar .as-what{flex:1;margin:0}
+.mk-ar .as-what small{display:block;font-size:13.5px;font-weight:500;color:var(--as-ink2)}
+.mk-ar .as-when{margin-bottom:6px}
+.mk-ar .tk-q{display:flex;align-items:center;gap:8px}
+.mk-ar .tk-bt span{font-family:"Archivo",sans-serif;font-size:17px}
+.mk-ar.ll-c4,.mk-ar.ll-c5,.mk-ar.ll-c7{--as-t:var(--u);--as-t-bg:var(--u-bg)}
+.mk-ar[class*="ll-c"] .as-step{background:var(--u-bg)}
+.mk-ar[class*="ll-c"] .as-when,.mk-ar[class*="ll-c"] .as-b.as-key,.mk-ar[class*="ll-c"] .as-b.as-sl{color:var(--u-ink) !important}
+
+/* ---- 5: the strand page uses its own body font (pathway.css: "Segoe UI", system-ui). Inter stands in for Segoe UI here. ---- */
+.pw{font-family:"Segoe UI","Inter",system-ui,sans-serif}
+.mk-mc2{margin:12px 0}
+.mk-mc2 .hm-today{border-radius:18px 18px 0 0}
+.mk-mc2 .hm-big{background:#6B4FBB;color:#fff}
+.mk-mc2 h3{font-size:30px;line-height:1.1;margin:0 0 6px}
+.mk-mc2 .hm-pills{margin-bottom:10px}
+.mk-lad2{display:flex;gap:6px}
+.mk-lad2 .pwg-rung{flex:1 1 0;width:auto;min-height:56px;cursor:default}
+.mk-lad2 .pwg-rung b{font-size:17px}.mk-lad2 .pwg-rung small{font-size:13px;white-space:nowrap}
+.mk-lad2 .pwg-rung.here{box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--ink)}
+.mk-mcb2{border:1px solid var(--line-2);border-top:0;border-radius:0 0 18px 18px;background:var(--paper);padding:12px 16px 12px}
+.mk-mcb2 .as-strip{margin:0 0 8px}
+.mk-mcb2 .as-step .hm-pills{margin:0 0 6px}
+.mk-mcb2 .as-step p{font-size:15px;color:var(--as-ink2)}
+.mk-mcb2 .pwl-gG2{--as-t:#2E7D32;--as-t-bg:#EAF2EA}
+.mk-mcb2 .as-stopline span{font-weight:400;color:var(--as-ink)}
+.mk-mcb2 .as-stopline>div{flex:1;min-width:0}
+.mk-mcb2 .as-stopline .as-btns{flex:none}
+.mk-mcb2 .pw-banner{margin:8px 0}
+.mk-mcb2 .ll-help{margin:0}
+.mk-stat2{display:flex;align-items:center;gap:6px;margin:0 0 10px;padding:6px 10px;border-left:6px solid var(--as-v);border-radius:12px;background:var(--as-v-bg)}
+.mk-stat2>b{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--as-v);margin-right:4px;white-space:nowrap}
+
+/* ---- 6 ---- */
+.mk-oc .mk-oh{background:#B3261E}.mk-oc .mk-ob2{border-color:#B3261E}
+.mk-oh{min-height:88px}
+.mk-ob2{min-height:560px}
+.mk-card2{background:#fff;border:1px solid var(--as-line);border-radius:14px;overflow:hidden;margin-bottom:10px}
+.mk-card2 .as-step{padding:10px 12px 12px}
+.mk-card2 .as-btns{margin-top:8px}
+.mk-card2 .hm-btn.hm-taught.mk-g2{display:flex;width:auto;margin:0;min-height:60px;font-size:18px}
+.mk-card2 .mk-line{font-size:15px}
+.mk-tal2{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:17px;font-weight:700}
+.mk-tal2 .hm-btn{flex:none;width:60px;min-height:60px;padding:0;font-size:28px;font-weight:800}
+.mk-tal2 .v{display:inline-block;min-width:64px;height:60px;line-height:56px;text-align:center;border:2px solid var(--ink);border-radius:12px;font-size:24px;font-weight:800;background:var(--bg)}
+.mk-ask .hm-pill{font-size:16px;vertical-align:2px;margin-right:6px}
+.mk-g2.on svg{stroke:#fff}
+.mk-ar .as-btns{flex:none;flex-wrap:nowrap}
+.mk-m .ll-am{display:flex}
+.mk-count,.mk-count i{font-size:17px !important;font-weight:700 !important;color:var(--ink) !important}
+.mk-ar .as-b{display:inline-block;line-height:44px;white-space:nowrap}
+.mk-ar .as-b.as-key,.mk-ar .as-b.as-sl{line-height:40px}
+.mk-ar .as-b.as-sl::before{display:inline-block;vertical-align:-1px;margin-right:6px}
+.mk-ar .as-btns{display:block;white-space:nowrap}
+.mk-ar .as-btns .as-b{margin-left:8px}

@@ -99,7 +99,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Find the output. Input 3, then × 5, then + 4.", svg=machine(3, ["× 5", "+ 4"], None, mids=[None]),
-             work=f'<p class="frame">The output is {BOX}</p>', a="15, then 19"),
+             work=f'<p class="frame">The output is {BOX}</p>', a="3 × 5 = 15, 15 + 4 = 19. The output is 19."),
         dict(wide=True, prompt="Find the input. × 5, then − 4, output 51.", svg=machine(None, ["× 5", "− 4"], 51, mids=[None], back=[None, None]),
              work=f'<p class="frame">The input is {BOX}</p>', a="51 + 4 = 55, 55 ÷ 5 = 11. The input is 11."),
     ],

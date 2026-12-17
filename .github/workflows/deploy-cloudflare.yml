@@ -1,0 +1,52 @@
+# Keep the Cloudflare copy of the site (Worker "awsaj-math": https://awsajmath.cultivatingthedigital.org and
+# https://awsaj-math.tjm-my-worker.workers.dev) the same as main. GitHub Pages publishes main by itself
+# (Tim, 15 Dec 2026). Runs on every push to main, and by hand from the Actions tab ("Run workflow").
+# Needs one repository secret (Settings > Secrets and variables > Actions):
+#   CLOUDFLARE_API_TOKEN   a Cloudflare API token made from the "Edit Cloudflare Workers" template
+# The account id is not a secret, so it is written below.
+# The routes line makes awsajmath.cultivatingthedigital.org a custom domain of the Worker (Cloudflare adds the DNS record).
+# Only the "awsaj-math" Worker is deployed. Never the tracker Worker "awsaj-math-tracker-api".
+# What is uploaded: the repo minus .assetsignore (made by lessons/_kit/publish.py --write).
+name: Deploy Cloudflare site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-cloudflare
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check file count, file sizes and lesson bundles
+        run: python3 lessons/_kit/publish.py --check
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Deploy to Cloudflare (Worker awsaj-math)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 009d3815b362e176031f124202abbcf9
+        # The settings are written outside the site folder, so they are not uploaded as a page. workers_dev keeps the
+        # old address (awsaj-math.tjm-my-worker.workers.dev) working: without it Wrangler turns that address off.
+        run: |
+          cat > "$RUNNER_TEMP/wrangler.json" <<JSON
+          {
+            "name": "awsaj-math",
+            "compatibility_date": "2026-11-01",
+            "workers_dev": true,
+            "preview_urls": false,
+            "assets": { "directory": "$GITHUB_WORKSPACE" },
+            "routes": [ { "pattern": "awsajmath.cultivatingthedigital.org", "custom_domain": true } ]
+          }
+          JSON
+          npx -y wrangler@4 deploy --config "$RUNNER_TEMP/wrangler.json"

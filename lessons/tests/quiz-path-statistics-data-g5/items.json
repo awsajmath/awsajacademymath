@@ -1,0 +1,425 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "G5",
+ "slug": "quiz-path-statistics-data-g5",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Statistics and data pathway · review day",
+     "paper": "quiz-path-statistics-data-g5/w01.pdf",
+     "key": "quiz-path-statistics-data-g5/w01-key.pdf",
+     "html": "quiz-path-statistics-data-g5/w01.html",
+     "key_html": "quiz-path-statistics-data-g5/w01-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g5-line-graphs",
+       "id": "G5_Line_graphs",
+       "title": "Line graphs"
+      },
+      {
+       "slug": "g5-dual-bar-charts",
+       "id": "G5_Dual_bar_charts",
+       "title": "Dual bar charts"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g5 W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g5 W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g5 W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g5 W01 3",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g5 W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g5 W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g5 W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g5 W01 6",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-statistics-data-g5-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Circle when the tank stops losing water.",
+       "form_prompt": "Circle when the tank stops losing water.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) from 0 to 1 minute",
+        "b) from 2 to 3 minutes",
+        "c) from 4 to 5 minutes"
+       ],
+       "answer": "b) from 2 to 3 minutes",
+       "accept": [
+        "b) from 2 to 3 minutes",
+        "b",
+        "from 2 to 3 minutes"
+       ],
+       "paper_answer": "b) from 2 to 3 minutes",
+       "answer_full": "b) from 2 to 3 minutes",
+       "points": 1,
+       "help": "Circle when the tank stops losing water.",
+       "read_aloud": "Circle when the tank stops losing water.",
+       "model_boxes": false,
+       "answer_line": "a) from 0 to 1 minute b) from 2 to 3 minutes c) from 4 to 5 minutes",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g5/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "slug": "g5-line-graphs",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g5-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Circle the month when London is 15°C.",
+       "form_prompt": "Circle the month when London is 15°C.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) February",
+        "b) April",
+        "c) June"
+       ],
+       "answer": "b) April",
+       "accept": [
+        "b) April",
+        "b",
+        "April",
+        "b) april"
+       ],
+       "paper_answer": "b) April",
+       "answer_full": "b) April",
+       "points": 1,
+       "help": "Circle the month when London is 15°C. Is it a) February, b) April or c) June?",
+       "read_aloud": "Circle the month when London is 15°C. Is it a) February, b) April or c) June?",
+       "model_boxes": false,
+       "answer_line": "a) February b) April c) June",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g5/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "slug": "g5-line-graphs",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g5-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "5.G.A.2"
+       ],
+       "prompt": "Find how far the bike has gone after 5 hours.",
+       "form_prompt": "Find how far the bike has gone after 5 hours. ___ km",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "16",
+       "accept": [
+        "16"
+       ],
+       "paper_answer": "16",
+       "answer_full": "16",
+       "points": 1,
+       "help": "Find how far the bike has gone after 5 hours. How many km?",
+       "read_aloud": "Find how far the bike has gone after 5 hours. How many km?",
+       "model_boxes": false,
+       "answer_line": "___ km",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g5/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G5_Line_graphs",
+        "title": "Line graphs",
+        "url": "/lessons/g5-line-graphs/",
+        "slug": "g5-line-graphs",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "BIKE"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g5-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many students chose running in all?",
+       "form_prompt": "How many students chose running in all? ___ students",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15 (6 + 9)",
+       "points": 1,
+       "help": "How many students chose running in all?",
+       "read_aloud": "How many students chose running in all?",
+       "model_boxes": false,
+       "answer_line": "___ students",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g5/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G5_Dual_bar_charts",
+        "title": "Dual bar charts",
+        "url": "/lessons/g5-dual-bar-charts/",
+        "slug": "g5-dual-bar-charts",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": "SPORT"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g5-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Find the difference between adults and children in April.",
+       "form_prompt": "Find the difference between adults and children in April. ___ visitors",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "300",
+       "accept": [
+        "300"
+       ],
+       "paper_answer": "300",
+       "answer_full": "300 (900 − 600)",
+       "points": 1,
+       "help": "Find the difference between adults and children in April. How many visitors?",
+       "read_aloud": "Find the difference between adults and children in April. How many visitors?",
+       "model_boxes": false,
+       "answer_line": "___ visitors",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g5/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G5_Dual_bar_charts",
+        "title": "Dual bar charts",
+        "url": "/lessons/g5-dual-bar-charts/",
+        "slug": "g5-dual-bar-charts",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "MUSEUM"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g5-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many children had school lunch on Thursday?",
+       "form_prompt": "How many children had school lunch on Thursday? ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "15",
+       "accept": [
+        "15"
+       ],
+       "paper_answer": "15",
+       "answer_full": "15",
+       "points": 1,
+       "help": "How many children had school lunch on Thursday?",
+       "read_aloud": "How many children had school lunch on Thursday?",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g5/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G5_Dual_bar_charts",
+        "title": "Dual bar charts",
+        "url": "/lessons/g5-dual-bar-charts/",
+        "slug": "g5-dual-bar-charts",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "LUNCH"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "statistics-data",
+ "strand_name": "Statistics and Data",
+ "lessons_per_week": 3,
+ "skipped_optional": [],
+ "left_out": [
+  {
+   "lesson": "g5-the-mean",
+   "why": "no problem that makes a quiz item"
+  }
+ ]
+}

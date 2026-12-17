@@ -95,18 +95,40 @@ async function lesson(b, base, slug, ap, vp, shot) {
     // top to bottom: best tools, SAY / ASK / LOOK FOR, Supports, More help (folded)
     ok(A.card && A.say && A.ask && A.look, `${tag}: SAY, ASK and LOOK FOR are on view (${A.say}/${A.ask}/${A.look})`);
     ok(A.topFirst, `${tag}: the best tool buttons are above the three lines`);
+    const pick = await pg.evaluate(() => { const th = document.querySelector('#guideBody .gthis'), q = th && [...th.querySelectorAll('.gq')]; const p = q && q.findIndex(x => x.classList.contains('gpick')); return p >= 0 ? p : null; });
+    const secs = await pg.evaluate(`(${SECTIONS})(${one[0]}, ${pick})`);
+    if (ap) {
+      // A+ (Tim, 15 Dec): one Teach it box, always open, no switches but Best tools; Class and tools split up; Support
+      // in shaded groups (Concrete/visual first), no Your groups line; all of the note's wording in Guide + Support
+      const T = await pg.evaluate(() => { const gb = document.getElementById('guideBody'), c = gb.querySelector(':scope > .g3');
+        const sw = [...document.querySelectorAll('#guide .g3as')].map(b => b.dataset.sec).filter(k => k !== 'best');
+        return { teach: !!c && c.classList.contains('g3teach') && /Teach it/.test((c.querySelector('.g3th') || {}).textContent || ''),
+          old: !!gb.querySelector('.g3up, .g3mh'), sw: sw.length }; });
+      ok(T.teach && !T.old, `${tag}: one Teach it box, no Guide part or More help`);
+      ok(T.sw === 0, `${tag}: no Always show switches in Teach it (${T.sw})`);
+      await pg.evaluate(() => window.AwsajAplus.activate('support')); await pg.waitForTimeout(300);
+      const S = await pg.evaluate(() => { const d = document.querySelector('#apSupport .doc'); const g = d ? [...d.querySelectorAll('.g3supgrp')] : [];
+        const first = g[0] && g[0].querySelector('.g3supsec');
+        return { grp: g.length, cvFirst: !d || !d.querySelector('.g3sec-cv') || (first && first.dataset.sec === 'cv'), yg: !!(d && d.querySelector('.g3grp')), text: d ? d.innerText : '' }; });
+      ok(S.grp > 0 && !S.yg, `${tag}: Support in shaded groups, no Your groups line (${S.grp})`);
+      ok(S.cvFirst, `${tag}: Concrete/visual first in Support`);
+      const al = t => (t || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+      const both = A.vis + al(S.text), lost0 = secs.filter(x => !both.includes(x.snip));
+      ok(!lost0.length, `${tag}: Guide and Support show every part of the note (missing: ${lost0.map(x => x.h).join(', ')})`);
+      await pg.evaluate(() => window.AwsajAplus.activate('guide')); await pg.waitForTimeout(300);
+    } else {
     ok(A.sup && A.cardBeforeSup, `${tag}: the Guide part under the three lines`);
     ok(/Your groups/.test(A.grp) && A.ell && A.tier, `${tag}: "Your groups" with ELL access and Tier 2-3 access (${A.grp.trim()})`);
     ok(!A.np, `${tag}: No writing access is in More help by default (Tim, 5 Dec)`);
     if (A.hasNp) ok(A.npMore, `${tag}: More help holds No writing access (the problem has one)`);
     ok(A.moreShown && /More help/.test(A.moreText) && /Always open/.test(A.moreText) && !A.btn, `${tag}: "More help", always open (no button) (${A.moreText.trim().slice(0, 40)})`);
+    }
     ok(!A.hostShown, `${tag}: the note's old box is hidden (its parts are in the sections)`);
     ok(A.pills === 0, `${tag}: no support pills (${A.pills})`);
     if (ap) ok(!A.supTab, `${tag}: no "Additional supports" tab`);
     if (shot) await pg.screenshot({ path: path.join(SHOTS, `${ap ? 'aplus_' + shot.theme : 'classic_light'}_${vp.width}_guide.png`) });
+    if (!ap) {
     // the two parts hold ALL the original wording of the slide, unchanged
-    const pick = await pg.evaluate(() => { const th = document.querySelector('#guideBody .gthis'), q = th && [...th.querySelectorAll('.gq')]; const p = q && q.findIndex(x => x.classList.contains('gpick')); return p >= 0 ? p : null; });
-    const secs = await pg.evaluate(`(${SECTIONS})(${one[0]}, ${pick})`);
     ok(secs.length >= 4, `${tag}: the note has sections (${secs.length})`);
     const lost = secs.filter(s => !A.vis.includes(s.snip));
     ok(!lost.length, `${tag}: the two parts show every part of the note (missing: ${lost.map(s => s.h).join(', ')})`);
@@ -129,8 +151,9 @@ async function lesson(b, base, slug, ap, vp, shot) {
     A = await pg.evaluate(`(${G3})()`);
     ok(A.ell && !A.tier && /ELL/.test(A.grp), `${tag}: groups ELL only -> only ELL access in the Guide part`);
     await pg.evaluate(() => window.AwsajGuide3.setGroups([]));
+    }
     // a best tool opens from the top row
-    const bsel = '.gbest-top .gbb:not(.planned)';
+    const bsel = '.gbest-top .gbb:not(.planned):not(.gbecho)';
     if (await pg.locator(bsel).count()) { const b0 = await opened(pg); await pg.locator(bsel).first().click(); await pg.waitForTimeout(500);
       ok(await opened(pg) > b0, `${tag}: a best tool opens from the top row`);
       await pg.evaluate(() => document.querySelectorAll('.panel').forEach(p => p.remove())); }

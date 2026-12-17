@@ -1,0 +1,495 @@
+{
+ "grade": "G5",
+ "block": "3",
+ "domain": "NF",
+ "name": "Number & Operations: Fractions",
+ "weeks": [
+  {
+   "wk": "W12",
+   "standard": [
+    {
+     "name": "Add and subtract simple fractions",
+     "ccss": [
+      "5.NF.A.1"
+     ],
+     "review": false,
+     "unit": "Fractions A"
+    }
+   ],
+   "priority": [
+    {
+     "name": "Add and subtract simple fractions",
+     "ccss": [
+      "5.NF.A.1"
+     ],
+     "review": false,
+     "unit": "Fractions A"
+    }
+   ],
+   "essential": [
+    {
+     "name": "Add and subtract simple fractions",
+     "ccss": [
+      "5.NF.A.1"
+     ],
+     "review": false,
+     "unit": "Fractions A"
+    }
+   ]
+  },
+  {
+   "wk": "W13",
+   "standard": [
+    {
+     "name": "Add and subtract any two fractions",
+     "ccss": [
+      "5.NF.A.1"
+     ],
+     "review": false,
+     "unit": "Fractions A"
+    },
+    {
+     "name": "Add mixed numbers",
+     "ccss": [
+      "5.NF.A.1"
+     ],
+     "review": false,
+     "unit": "Fractions A"
+    },
+    {
+     "name": "Subtract mixed numbers",
+     "ccss": [
+      "5.NF.A.1"
+     ],
+     "review": false,
+     "unit": "Fractions A"
+    }
+   ],
+   "priority": [
+    {
+     "name": "Add and subtract any two fractions",
+     "ccss": [
+      "5.NF.A.1"
+     ],
+     "review": false,
+     "unit": "Fractions A"
+    },
+    {
+     "name": "Add mixed numbers",
+     "ccss": [
+      "5.NF.A.1"
+     ],
+     "review": false,
+     "unit": "Fractions A"
+    }
+   ],
+   "essential": [
+    {
+     "name": "Add and subtract any two fractions",
+     "ccss": [
+      "5.NF.A.1"
+     ],
+     "review": false,
+     "unit": "Fractions A"
+    },
+    {
+     "name": "Add mixed numbers",
+     "ccss": [
+      "5.NF.A.1"
+     ],
+     "review": false,
+     "unit": "Fractions A"
+    }
+   ]
+  },
+  {
+   "wk": "W14",
+   "standard": [
+    {
+     "name": "Multi-step problems",
+     "ccss": [
+      "5.NF.A.2"
+     ],
+     "review": false,
+     "unit": ""
+    },
+    {
+     "name": "Multiply fractions by integers",
+     "ccss": [
+      "5.NF.B.4"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    },
+    {
+     "name": "Multiply fractions by fractions",
+     "ccss": [
+      "5.NF.B.4"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    },
+    {
+     "name": "Multiplication as scaling",
+     "ccss": [
+      "5.NF.B.5",
+      "5.NF.B.5.A",
+      "5.NF.B.5.B"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    }
+   ],
+   "priority": [
+    {
+     "name": "Subtract mixed numbers",
+     "ccss": [
+      "5.NF.A.1"
+     ],
+     "review": false,
+     "unit": "Fractions A"
+    },
+    {
+     "name": "Multiply fractions by integers",
+     "ccss": [
+      "5.NF.B.4"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    },
+    {
+     "name": "Multiply fractions by fractions",
+     "ccss": [
+      "5.NF.B.4"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    }
+   ],
+   "essential": [
+    {
+     "name": "Subtract mixed numbers",
+     "ccss": [
+      "5.NF.A.1"
+     ],
+     "review": false,
+     "unit": "Fractions A"
+    },
+    {
+     "name": "Multiply fractions by integers",
+     "ccss": [
+      "5.NF.B.4"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    },
+    {
+     "name": "Multiply fractions by fractions",
+     "ccss": [
+      "5.NF.B.4"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    }
+   ]
+  },
+  {
+   "wk": "W15",
+   "standard": [
+    {
+     "name": "Find the area of a rectangle with fractional side lengths",
+     "ccss": [
+      "5.NF.B.4.B"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    },
+    {
+     "name": "Divide a fraction by an integer",
+     "ccss": [
+      "5.NF.B.7"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    },
+    {
+     "name": "Divide any fraction by an integer",
+     "ccss": [
+      "5.NF.B.7"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    },
+    {
+     "name": "Mixed questions with fractions",
+     "ccss": [
+      "5.NF.B.6"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    }
+   ],
+   "priority": [
+    {
+     "name": "Multiplication as scaling",
+     "ccss": [
+      "5.NF.B.5",
+      "5.NF.B.5.A",
+      "5.NF.B.5.B"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    },
+    {
+     "name": "Find the area of a rectangle with fractional side lengths",
+     "ccss": [
+      "5.NF.B.4.B"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    },
+    {
+     "name": "Divide a fraction by an integer",
+     "ccss": [
+      "5.NF.B.7"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    },
+    {
+     "name": "Divide any fraction by an integer",
+     "ccss": [
+      "5.NF.B.7"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    }
+   ],
+   "essential": [
+    {
+     "name": "Multiplication as scaling",
+     "ccss": [
+      "5.NF.B.5",
+      "5.NF.B.5.A",
+      "5.NF.B.5.B"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    },
+    {
+     "name": "Find the area of a rectangle with fractional side lengths",
+     "ccss": [
+      "5.NF.B.4.B"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    },
+    {
+     "name": "Divide a fraction by an integer",
+     "ccss": [
+      "5.NF.B.7"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    }
+   ]
+  },
+  {
+   "wk": "W16",
+   "standard": [
+    {
+     "name": "Fraction of an amount",
+     "ccss": [
+      "5.NF.B.4"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    },
+    {
+     "name": "Fraction of an amount - find the whole",
+     "ccss": [
+      "5.NF.B.4"
+     ],
+     "review": false,
+     "unit": ""
+    },
+    {
+     "name": "Divide a whole number by a unit fraction",
+     "ccss": [
+      "5.NF.B.7",
+      "5.NF.B.7.B",
+      "5.NF.B.7.C"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    }
+   ],
+   "priority": [
+    {
+     "name": "Mixed questions with fractions",
+     "ccss": [
+      "5.NF.B.6"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    },
+    {
+     "name": "Fraction of an amount",
+     "ccss": [
+      "5.NF.B.4"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    },
+    {
+     "name": "Fraction of an amount - find the whole",
+     "ccss": [
+      "5.NF.B.4"
+     ],
+     "review": false,
+     "unit": ""
+    }
+   ],
+   "essential": [
+    {
+     "name": "Fraction of an amount",
+     "ccss": [
+      "5.NF.B.4"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    },
+    {
+     "name": "Fraction of an amount - find the whole",
+     "ccss": [
+      "5.NF.B.4"
+     ],
+     "review": false,
+     "unit": ""
+    },
+    {
+     "name": "Divide a whole number by a unit fraction",
+     "ccss": [
+      "5.NF.B.7",
+      "5.NF.B.7.B",
+      "5.NF.B.7.C"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    }
+   ]
+  },
+  {
+   "wk": "W17",
+   "standard": [
+    {
+     "name": "Decimal and fraction equivalents",
+     "ccss": [
+      "5.NF.B.3",
+      "4.NF.C.6"
+     ],
+     "review": false,
+     "unit": "Fractions and Decimals"
+    },
+    {
+     "name": "Fractions as division",
+     "ccss": [
+      "5.NF.B.3"
+     ],
+     "review": false,
+     "unit": "Fractions and Decimals"
+    },
+    {
+     "name": "Add and subtract simple fractions",
+     "ccss": [
+      "5.NF.A.1"
+     ],
+     "review": true,
+     "unit": "Fractions A"
+    },
+    {
+     "name": "{\"event\": \"Domain exam \\u00b7 Number & Operations: Fractions\"}",
+     "ccss": null,
+     "review": null,
+     "unit": ""
+    }
+   ],
+   "priority": [
+    {
+     "name": "Divide a whole number by a unit fraction",
+     "ccss": [
+      "5.NF.B.7",
+      "5.NF.B.7.B",
+      "5.NF.B.7.C"
+     ],
+     "review": false,
+     "unit": "Fractions B"
+    },
+    {
+     "name": "Decimal and fraction equivalents",
+     "ccss": [
+      "5.NF.B.3",
+      "4.NF.C.6"
+     ],
+     "review": false,
+     "unit": "Fractions and Decimals"
+    },
+    {
+     "name": "Fractions as division",
+     "ccss": [
+      "5.NF.B.3"
+     ],
+     "review": false,
+     "unit": "Fractions and Decimals"
+    },
+    {
+     "name": "Add and subtract simple fractions",
+     "ccss": [
+      "5.NF.A.1"
+     ],
+     "review": true,
+     "unit": "Fractions A"
+    },
+    {
+     "name": "{\"event\": \"Domain exam \\u00b7 Number & Operations: Fractions\"}",
+     "ccss": null,
+     "review": null,
+     "unit": ""
+    }
+   ],
+   "essential": [
+    {
+     "name": "Decimal and fraction equivalents",
+     "ccss": [
+      "5.NF.B.3",
+      "4.NF.C.6"
+     ],
+     "review": false,
+     "unit": "Fractions and Decimals"
+    },
+    {
+     "name": "Fractions as division",
+     "ccss": [
+      "5.NF.B.3"
+     ],
+     "review": false,
+     "unit": "Fractions and Decimals"
+    },
+    {
+     "name": "Add and subtract simple fractions",
+     "ccss": [
+      "5.NF.A.1"
+     ],
+     "review": true,
+     "unit": "Fractions A"
+    },
+    {
+     "name": "{\"event\": \"Domain exam \\u00b7 Number & Operations: Fractions\"}",
+     "ccss": null,
+     "review": null,
+     "unit": ""
+    }
+   ]
+  }
+ ]
+}

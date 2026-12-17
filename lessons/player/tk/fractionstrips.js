@@ -120,7 +120,7 @@
       let t = ''; try { t = TK.textOf(TK.probEl()) || ''; } catch (e) { return null; }
       const seen = [], fr = [];
       String(t).replace(/(?:^|[^\d\/])(\d{1,3})\s*\/\s*(\d{1,3})(?![\d\/])/g, (m, n, d) => { const k = n + '/' + d; if (+d >= 1 && +d <= 100 && !seen.includes(k)) { seen.push(k); fr.push({ n: +n, d: +d }); } return m; });
-      if (fr.length < 2) return null;
+      if (fr.length < 2) { const J = TK.FJ && TK.FJ.parse(); return J ? { fr: J.n.map(n => ({ n, d: J.d })), cmp: false, add: J.op === '+' } : null; }
       const cmp = /\b(greater|greatest|less|least|smaller|smallest|larger|largest|bigger|biggest|compare|order|more|fewer|same|equal)\b|[<>]/i.test(t);
       const op = /[+−–]|\badd\b|\bsubtract\b|\bsum\b|\bdifference\b|\btake away\b/i.test(t);
       if (!cmp && !op) return null;
@@ -171,12 +171,38 @@
       if (sm) { s.tray.forEach(p => out.push(`1/${p.d}`)); if (ctx.shown('sum')) out.push(sm.d === 1 ? String(sm.n) : `${sm.n}/${sm.d}`); }
       return [...new Set(out)];
     },
+    // Tim 14 Dec (3/8 + 4/8): each part in its own color, then they join (the tray: the parts end to end, the sum's box);
+    // take away: the first strip, the part to take away in orange, then what is left
+    joinSteps(ctx, J) {
+      const s = ctx.s, FJ = TK.FJ, out = [], rows = [], used = new Set();
+      J.n.forEach(n => { const r = s.rows.find(x => x.d === J.d && !used.has(x.id) && shN(x) === n); if (r) used.add(r.id); rows.push(r || null); });
+      const rid = rows.map(r => r && r.id), cs = (S, id, a, z, c) => { for (let j = a; j < z; j++) S.col['p' + id + '_' + j] = c; };
+      if (J.op === '+') {
+        if (!s.add || s.tray.length !== J.total || s.tray.some(p => p.d !== J.d)) return null;
+        const tray0 = s.tray.slice(); let at = 0; const cut = J.n.map(n => (at += n));
+        const show = (S, k) => { S.col = {}; S.tray = tray0.slice(0, cut[k]);
+          J.n.forEach((n, i) => { const r = S.rows.find(x => x.id === rid[i]); if (!r) return; r.sh = i <= k ? Array.from({ length: n }, (_, j) => j) : []; if (i <= k) { cs(S, r.id, 0, n, FJ.fill[i]); S.rev['r' + r.id] = true; } });
+          let a = 0; J.n.forEach((n, i) => { if (i <= k) tray0.slice(a, a + n).forEach(p => { S.col['t' + p.id] = FJ.fill[i]; }); a += n; }); };
+        J.n.forEach((n, i) => { const a = i ? cut[i - 1] : 0; out.push({ html: true, say: FJ.say(J, i), run: S => show(S, i), hi: tray0.slice(a, cut[i]).map(p => `[data-tp="${p.id}"] rect`) }); });
+        out.push({ html: true, say: FJ.say(J, J.n.length), run: S => { show(S, J.n.length - 1); S.rev.sum = true; }, hi: tray0.map(p => `[data-tp="${p.id}"] rect`) });
+        return out;
+      }
+      const r0 = rows[0]; if (!r0) return null; const [a0, a1] = J.n, id = r0.id, ids = (a, z) => Array.from({ length: z - a }, (_, j) => `[data-part="${id}:${a + j}"]`);
+      const base = S => { S.col = {}; rows.slice(1).forEach((x, i) => { if (x) cs(S, x.id, 0, J.n[i + 1], FJ.fill[i + 1]); }); return S.rows.find(x => x.id === id); };
+      out.push({ html: true, say: FJ.say(J, 0), run: S => { const r = base(S); r.sh = Array.from({ length: a0 }, (_, j) => j); cs(S, id, 0, a0, FJ.fill[0]); }, hi: ids(0, a0) });
+      out.push({ html: true, say: FJ.say(J, 1), run: S => { const r = base(S); r.sh = Array.from({ length: a0 }, (_, j) => j); cs(S, id, 0, a0 - a1, FJ.fill[0]); cs(S, id, a0 - a1, a0, FJ.fill[1]); }, hi: ids(a0 - a1, a0) });
+      out.push({ html: true, say: FJ.say(J, 2), run: S => { const r = base(S); r.sh = Array.from({ length: J.total }, (_, j) => j); cs(S, id, 0, J.total, FJ.fill[0]); S.rev['r' + id] = true; }, hi: ids(0, J.total) });
+      return out;
+    },
+    joinFirst: true,
+    fromFJ: J => ({ den: J.d }),
     // Show steps (Tim, 4 Dec): one strip a step, its parts lit (the shaded parts, or the parts up to the line), its fraction
     // and what we know so far (the equal fractions, the comparison); the tray one piece (or run) a step with the running sum
     steps(ctx) {
       const s = ctx.s, out = [], al = this.eqRows(s), shd = s.rows.filter(r => r.d > 1 && shN(r) && !al.includes(r)), sm = sumOf(s);
       const on = r => `.fs-p.on[data-part^="${r.id}:"]`, upTo = (r, n) => Array.from({ length: n }, (_, i) => `[data-part="${r.id}:${i}"]`);
       // compare (M18): shade each fraction on its own strip, one strip a step, then point to the longer shaded part (green)
+      const J = TK.FJ && !s.cmp ? TK.FJ.parse() : null, js = J && this.joinSteps(ctx, J); if (js) return js;
       const cm = (s.cmp || []).map(c => Object.assign({ r: s.rows.find(x => x.id === c.id) }, c)).filter(c => c.r);
       if (cm.length >= 2 && s.line == null) {
         const nm = c => `${c.n}/${c.d}`, val = cm.map(c => c.n / c.d), mx = Math.max(...val), mn = Math.min(...val);

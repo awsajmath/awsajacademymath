@@ -2,7 +2,7 @@
  "slug": "g2-estimate-answers",
  "scripts": {
   "652c8cf6c9": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15].",
-  "f524de3ebf": "I *count on* / from 64 to 100. | 64 to 70 is 6. / 70 to 100 is 30. / 6 + 30 = [36].",
+  "f524de3ebf": "I *count on* from 64. | 64 to 70 is [6]. / 70 to 100 is [30]. / 6 + 30 = [36].",
   "6e0d80ea3f": "I compare the *hundreds* / first, then the tens. | [235], [325], [352].",
   "733fa26ce2": "I *count in 5s*. / Each step is 5 more. | 35, 40, 45, [50].",
   "14d49cbc2d": "Add *hundreds* like ones. / 3 + 5 = 8. | 300 + 500 = [800].",

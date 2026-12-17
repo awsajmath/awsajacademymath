@@ -18,9 +18,14 @@ lessons/HANDOFF.md
 lessons/player/PROBSTEPS.md
 lessons/tests/FORM_REPHRASED.md
 tracker/DEPLOY.md
+tracker/test/
 lessons/draft-check.html
 lessons/player/xpsheet_preview.html
 lessons/tests/pilot.html
+lessons/tests/quiz-*/*.html
+lessons/tests/quiz-*/items.json
+lessons/tests/*/*-key.html
+lessons/*/cards.html
 *.bundle
 *.lock
 README.md

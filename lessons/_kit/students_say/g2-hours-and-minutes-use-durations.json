@@ -15,7 +15,7 @@
   "0263c993d1": "I *count on* / from the start time. | 4:10 + 45 minutes / = [4:55].",
   "ec7d6ad338": "I stop at / the *o'clock*. | 11 minutes to 12:00. / 41 more is [12:41].",
   "bbb4a13992": "60 minutes / make *1 hour*. | 75 = 60 + 15. / 75 minutes is [1] hour / and [15] minutes.",
-  "0777fcc6f8": "60 minutes / make *1 hour*. | 75 minutes is / 1 hour and 15 minutes. / It ends at [6:15]: [false].",
+  "0777fcc6f8": "60 minutes / make *1 hour*. | 75 minutes is 1 hour 15. / It ends at [6:15]. / It is [false].",
   "c9d98816be": "I *count on* / from the start time. | 9:15 + 30 minutes / = [9:45].",
   "80645b37d9": "I stop at / the *o'clock*. | 1:30 to 2:00 is 30. / 15 more is [2:15].",
   "c8b03bb031": "I *count back* / for the start time. | Back 1 hour: 6:10. / Back 10 minutes: / [6:00].",

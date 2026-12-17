@@ -15,7 +15,7 @@
   "868e3e041f": "A *square* has / 4 equal sides. | Each side is / [2] squares. / It is a [square].",
   "9da6729b64": "I count the *vertices* / to name the shape. | It has [4] vertices. / It is a [quadrilateral].",
   "4451c98826": "A *square* has / 4 equal sides. / Each side is 3 squares. | D is above A, / level with C. / D is at [(2, 4)].",
-  "0ea3a6c573": "I join in order / *around* the shape. / Lines must not cross. | Tiny's lines cross. / It is [false]. / In order, it is a [square].",
+  "0ea3a6c573": "I join in order / *around* the shape. | Tiny's lines cross. / It is [false]. / In order, it is a [square].",
   "e15a2ec7f8": "Opposite sides / are *equal*. | It has [4] vertices. / It is a [rectangle].",
   "6fbf569ab6": "A rectangle has / *square corners*. | D is under C, / level with A. / D is at [(6, 2)].",
   "9d5fef0863": "A *square* has / 4 equal sides. / Each side is 2 squares. | Left: [(1, 1)] and [(1, 3)]. / Right: [(5, 1)] and [(5, 3)].",
@@ -24,7 +24,7 @@
   "1506aa0c47": "I count the *vertices* / to name the shape. | It has [5] vertices. / It is a [pentagon].",
   "39da44851c": "I go *across* first, / then up. | A is at [(1, 1)]. / B is at [(4, 1)]. / C is at [(1, 4)].",
   "6f921a9497": "A *square* has / 4 equal sides. / Each side is 2 squares. | Up 2 from (1, 1). / The 4th vertex / is [a) (1, 3)].",
-  "ae7569c0d3": "A turned square / is still a *square*. | It has 4 equal sides / and 4 right angles. / Tiny is [false].",
+  "ae7569c0d3": "A turned square / is still a *square*. | It has 4 equal sides / and 4 right angles. / Tiny is [not right].",
   "30166425cf": "A *square* has / 4 equal sides. / Each side is 2 squares. | Up: [(2, 5)] and [(4, 5)]. / Down: [(2, 1)] and [(4, 1)].",
   "d7270a9c93": "I jump to / the *next o'clock* first. | 11:40 + 20 minutes / = 12:00. / Lunch ends at [12:10]."
  }

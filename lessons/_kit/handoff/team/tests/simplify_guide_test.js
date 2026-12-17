@@ -65,7 +65,8 @@ const STATE = `(() => {
     supTab: vis(document.querySelector('.ap-tab[data-id="support"]')),
     np: vis(document.querySelector('#guide .g3up .g3sec-np')), npMore: vis(document.querySelector('#guide .g3mh .g3sec-np')),
     groups: t('#guide .g3grp'), ell: vis(document.querySelector('#guide .g3up .g3sec-ell')) || vis(document.querySelector('#guide .g3-ss')),  /* D0-2: the ELL line is the Class echo card when the strip is off */ tier: vis(document.querySelector('#guide .g3up .g3sec-tier2')),
-    supAfterCard: !!card && !!card.nextElementSibling && card.nextElementSibling.matches('.g3up') };
+    supAfterCard: !!card && !!card.nextElementSibling && card.nextElementSibling.matches('.g3up'),
+    teach: !!card && card.classList.contains('g3teach'), oldParts: !!gb.querySelector('.g3up, .g3mh'), sw: [...document.querySelectorAll('#guide .g3as')].filter(b => b.dataset.sec !== 'best').length };
 })()`;
 
 async function run(b, base, ap) {
@@ -91,6 +92,16 @@ async function run(b, base, ap) {
       ok(s.ok && s.no && s.lookVis, `${tag}: LOOK FOR shows the right answer and the mistake (${s.ok} | ${s.no})`);
       ok(!WORDS.test(s.say + s.ask + s.ok + s.no), `${tag}: wording (no em dash, "test", "TA")`);
       if (/^g3-/.test(slug)) ok(/add tens to 6,058/.test(s.say) && /5 tens \+ 5 tens/.test(s.ask), `${tag}: the lines come from lessons/guide3/${slug}.json (${s.say} | ${s.ask})`);
+      if (ap) {                                     // A+ (Tim, 15 Dec): Best tools, (More tools), Materials, one Teach it box
+        const A = await pg.evaluate(() => { const gb = document.getElementById('guideBody'), top = gb.querySelector(':scope > .gbest-top'), c = gb.querySelector(':scope > .g3');
+          return { best: !!top && !!top.querySelector('.gbb') && !!c && !!(top.compareDocumentPosition(c) & 4), pt: [...c.querySelectorAll('.tws-pt, .g3t-point')].some(e => e.getBoundingClientRect().height > 0),
+            st: [...c.querySelectorAll('.tws-step, .g3stepsec')].some(e => e.getBoundingClientRect().height > 0), w: [...c.querySelectorAll('.tws-wl, .g3t-watch, .g3fix')].length > 0 || !!c.querySelector('.g3no') }; });
+        ok(A.best, `${tag}: Best tools at the very top, then Teach it`);
+        ok(s.teach && !s.oldParts && !s.sw && !s.moreBtn, `${tag}: one Teach it box, always open, no switches (${s.sw})`);
+        ok(A.pt && A.st && A.w, `${tag}: Teach it holds Point, Steps and Look for / Watch for`);
+        ok(!s.pills, `${tag}: no support pills`);
+        continue;
+      }
       ok(s.bestVis && s.order, `${tag}: Best tools (its heading and switch) at the very top, then the three lines`);
       ok(s.supAfterCard && /ELL/.test(s.groups) && /Tier 2-3/.test(s.groups) && s.ell && s.tier, `${tag}: the Guide part under LOOK FOR: Your groups ELL and Tier 2-3, ELL access and Tier 2-3 access (${s.groups})`);
       ok(!s.pills && !s.supTab, `${tag}: no support pills and no Additional supports tab`);
@@ -112,6 +123,7 @@ async function run(b, base, ap) {
       ok(!dup.length, `${tag}: Tools lists no tool that is in Best tools (${dup})`);
     }
     const [slug, slide] = CASES[0];
+    if (!ap) {                                     // the switches, groups and More help are the classic player's only (A+: Teach it)
     // Always show: Point and Watch for move up with their switches; still up after a reload; back down from the Guide part
     await load(pg, base, slug, slide, ap);
     await pg.click('#guide .g3mh .g3sec-point .g3as'); await pg.waitForTimeout(200);
@@ -174,6 +186,7 @@ async function run(b, base, ap) {
     if (ap) { await pg.click('#apSetB'); await pg.waitForTimeout(300); }
     ok(await pg.evaluate(ap => { const b = document.querySelector(ap ? '#apSet [data-g3np]' : '#dockMenu [data-g3np]'); return b && (b.type === 'checkbox' ? !b.checked : b.getAttribute('aria-checked') === 'false'); }, ap), `${L}: Settings follows the switch`);
     if (ap) { await pg.click('#apSet [data-x]').catch(() => { }); await pg.waitForTimeout(200); }
+    } else await load(pg, base, slug, slide, ap);
     // hand-made lines (lessons/guide3/pk-compare-mass.json, slide 5) win over the made ones
     await pg.evaluate(() => window.AwsajPlayer.nav.go(4)); await pg.waitForTimeout(400);
     g = await pg.evaluate(STATE);
@@ -186,7 +199,7 @@ async function run(b, base, ap) {
     const c = await pg.evaluate(STATE), lc = await pg.evaluate(() => (document.querySelector('#guide .g3lab') || {}).textContent);
     ok(a.say && c.say && (a.say !== c.say || a.ask !== c.ask) && la !== lc, `${L}: picking problem 3 changes the lines (${la}: ${a.ask} -> ${lc}: ${c.ask})`);
     ok(/3/.test(lc || ''), `${L}: the card names the picked problem (${lc})`);
-    ok(!c.upKeys.includes('steps') && c.parts, `${L}: the parts stay as set after the pick (${c.upKeys})`);
+    ok(ap ? c.teach : !c.upKeys.includes('steps') && c.parts, `${L}: the parts stay as set after the pick (${c.upKeys})`);
     ok(!pg.errs.length, `${L}: no console errors ${pg.errs.slice(0, 2)}`);
   } catch (e) { ok(false, `${L}: crashed ${String(e.message).split('\n')[0]}`); }
   finally { await ctx.close(); }

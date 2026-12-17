@@ -71,6 +71,15 @@ L = dict(
         dict(wide=True, prompt="Solve 3x = 21.", work=fr("x = {B}"), a="7"),
     ],
 )
+# Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
+L["youdo"] += [
+    dict(stars=1, extra=True, prompt="Solve x + 4 = 13.", svg=abal(["x", 4], [13], caps=("x + 4", "13")), work=fr("x = {B}"), a="9"),
+    dict(stars=1, extra=True, prompt="Solve 4d = 24.", work=fr("d = {B}"), a="6"),
+    dict(stars=2, extra=True, prompt="Solve 30 = 5r.", work=fr("r = {B}"), a="6"),
+    dict(stars=2, extra=True, prompt="Solve h ÷ 6 = 4.", svg=ebar([("4", 1)] * 6, "h"), work=fr("h = {B}"), a="24"),
+    dict(stars=3, extra=True, prompt="Noor has some dates. She eats 9 dates. She has 23 dates left. d is the number of dates at the start. Write the equation. Then solve it.",
+         work=frs("d − 9 = {B}", "d = {B}"), a="d − 9 = 23; d = 32", multistep=True),
+]
 L["student_intro"] = "In this lesson we will solve equations. We keep both sides balanced and use the inverse."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, squared paper for box 2, a ratio table for box 3 and place value counters for box 4.")
 
@@ -172,6 +181,22 @@ attach(L, {
           ["1. Write 3b = 12.", "2. Inverse of × 3: ÷ 3.", "3. b = 4 kg."], "Frame: “3 bags of b make 12, so 3b = 12.”",
           "Draw a bar with 3 equal parts and 12 on top.", "Writing b = 9 (12 − 3). Response: “3b means 3 × b.”",
           tell="“Write the equation first. Then solve it.”", tools=[EQ(3, "?", 12)], reveals="Forms and solves an equation."),
+        N("In this problem we solve an add equation.", "Take 4 counters off both pans. Inverse of + 4 is − 4: 13 − 4 = 9.", ["1. Say the inverse: − 4.", "2. 13 − 4 = 9.", "3. Check: 9 + 4 = 13."],
+          "Frame: “I take 4 from both sides.”", "Take 4 off each pan of the balance.", "Writing 17. Response: “Check by substituting.”",
+          tell="“Use the inverse. Then check.”", tools=[BM(13, ["x", 4])]),
+        N("In this problem we solve a multiply equation.", "4d is 4 × d. Divide both sides by 4: 24 ÷ 4 = 6.", ["1. Inverse of × 4: ÷ 4.", "2. 24 ÷ 4 = 6.", "3. Check: 4 × 6 = 24."],
+          "Frame: “I divide both sides by 4.”", "Multiplication chart: the 4 column.", "Writing 20 (24 − 4). Response: “4d means 4 × d.”",
+          tell="“4d means 4 × d.”", tools=[EQ(4, "?", 24)]),
+        N("In this problem the letter is on the right.", "30 = 5r is the same as 5r = 30. Divide both sides by 5: r = 6.",
+          ["1. Read it as 5r = 30.", "2. Inverse of × 5: ÷ 5.", "3. 30 ÷ 5 = 6. Check: 5 × 6 = 30."], "Frame: “I divide both sides by 5.”",
+          "Multiplication chart: the 5 column.", "Writing 25 (30 − 5). Response: “5r means 5 × r.”", tell="“= works both ways.”", tools=[EQ(5, "?", 30)]),
+        N("In this problem we solve a divide equation.", "h shared into 6 gives 4. The inverse of ÷ 6 is × 6: h = 24.", ["1. Inverse of ÷ 6: × 6.", "2. 4 × 6 = 24.", "3. Check: 24 ÷ 6 = 4."],
+          "Frame: “I multiply both sides by 6.”", "Bar: 6 parts of 4.", "Writing 2 (6 − 4) or 10 (6 + 4). Response: “h is the whole. 6 parts of 4.”",
+          tell="“Undo ÷ with ×.”", tools=[EQ(6, 4, "?")]),
+        N("In this problem we write and solve an equation.", "d dates, take away 9, leaves 23: d − 9 = 23. Add 9 to both sides: d = 32.",
+          ["1. Write d − 9 = 23.", "2. Inverse of − 9: + 9.", "3. 23 + 9 = 32. Check: 32 − 9 = 23."], "Frame: “She ate 9, so d − 9 = 23.”",
+          "Draw a bar: whole d, parts 23 and 9.", "Writing d = 14 (23 − 9). Response: “d is the whole: the dates at the start.”",
+          tell="“Write the equation first. Then solve it.”", tools=[BM("d", [23, 9])], reveals="Forms and solves a subtract equation."),
     ],
     "exit": [
         N("In this problem we solve an add equation.", "Inverse of + 5: 11 − 5 = 6.", ["11 − 5 = 6."], "Read the question aloud.",
@@ -241,7 +266,8 @@ _add_support(L, {
               _S(["Put out 20 counters. Nijah's x had 8 taken away to leave 20.", "Put the 8 back: 28.", "Try Nijah's 12: 12 − 8 is 4, not 20."], ["Bar: whole x, parts 20 and 8."],
                  "“The inverse of − 8 is + 8.”", [BM("?", [20, 8]), {"k": "numberline", "from": 0, "to": 30, "step": 2, "jumps": [[20, 28, "+ 8"]]}]),
               _S(["Put 12 counters (kg) into 3 bags equally.", "Each bag: 4."], ["Bar: 12 kg on top, 3 equal parts b."], "“3 bags of b make 12: 3b = 12, so b = 12 ÷ 3.”",
-                 [EQ(3, "?", 12), {"k": "scale", "mode": "dial", "value": 12, "max": 20, "unit": "kg"}])],
+                 [EQ(3, "?", 12), {"k": "scale", "mode": "dial", "value": 12, "max": 20, "unit": "kg"}]),
+              AS("x", 4, 13, 9), MS("d", 4, 24, 6), MS("r", 5, 30, 6), WS("h", 6, 4, "÷", 24), WS("d", 9, 23, "−", 32)],
     "exit": [AS("y", 5, 11, 6), MS("x", 3, 21, 7)],
 })
 

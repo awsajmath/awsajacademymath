@@ -15,7 +15,7 @@
   "7f0ebc26e4": "× 100: digits move / 2 places *left*. / A 0 holds the ones. | 2.3 × 100 = [230].",
   "76e0919a56": "The digits *stay the same*. / Each time they move / 1 more place left. | [4.4], [44], / [440], [4,400].",
   "a7656a2275": "× 200 is × 2, / then *× 100*. | 4.2 × 2 = [8.4]. / 8.4 × 100 = [840].",
-  "d96516ca58": "I find *both sides* first. | 7.2 × 10 × 10 = [720]. / 7.2 × 1,000 = [7,200]. / 720 is [less than] 7,200.",
+  "d96516ca58": "× 10 × 10 is *× 100*. / 100 is less than 1,000. | [720] is [less than] [7,200].",
   "6af653f3e6": "× 10: every digit moves / 1 place *left*. | 5.7 × 10 = [57].",
   "45a070f653": "× 100: digits move / 2 places *left*. | 3.6 × 100 = [360]. / I circle [b].",
   "94415ebf7f": "× 100: digits move / 2 places *left*. | 0.86 × 100 = [86].",

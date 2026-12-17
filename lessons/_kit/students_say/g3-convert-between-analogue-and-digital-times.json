@@ -13,7 +13,7 @@
   "ee3c51eda3": "The hour hand / is *before 8*, / so the hour is 7. | 5 to 8 is / [55] minutes past 7. / It is [7:55 p.m.]",
   "4b46c9a667": "*Jump to* 2:00 first, / then the rest. | 1:40 to 2:00 is [20]. / 35 − 20 = [15]. / It ends at [2:15 p.m.]",
   "508c733b23": "Night before *midnight* / is p.m. | 40 minutes past 11 / is [11:40 p.m.]",
-  "577edc260f": "The 3 on the clock / means *15 minutes*. | The time is [5:15], / not 5:03. / Tiny is [false].",
+  "577edc260f": "The 3 on the clock / means *15 minutes*. | The time is [5:15], / not 5:03. / It is [false].",
   "b411edc4ef": "40 minutes: / the long hand is *on 8*. | Long hand on [8]. / Short hand between [10] and [11].",
   "9498760cb0": "*Jump to* 10:00 first, / then the rest. | 9:40 to 10:00 is [20]. / 70 − 20 = [50]. / It ends at [10:50 a.m.]",
   "0793620f01": "I read the *hour hand*, / then count minutes in 5s. | 20 minutes past 3 / is [3:20].",

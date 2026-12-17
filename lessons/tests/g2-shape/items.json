@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W28",
+   "test_week": "W25",
    "lessons": [
     {
      "id": "G2_Measure_and_draw_accurately",
      "title": "Measure and draw accurately",
-     "week": "W22",
+     "week": "W20",
      "codes": [
       "2.MD.A.1",
       "3.MD.B.4"
@@ -42,7 +42,7 @@
     {
      "id": "G2_Recognise_and_describe_2D_shapes",
      "title": "Recognize and describe 2D shapes",
-     "week": "W27",
+     "week": "W23",
      "codes": [
       "2.G.A.1",
       "K.G.A.2"
@@ -52,7 +52,7 @@
     {
      "id": "G2_Recognise_and_describe_3D_shapes",
      "title": "Recognize and describe 3D shapes",
-     "week": "W27",
+     "week": "W23",
      "codes": [
       "2.G.A.1",
       "1.G.A.1"
@@ -62,16 +62,16 @@
     {
      "id": "G2_Turns_and_angles",
      "title": "Turns and angles",
-     "week": "W27",
+     "week": "W23",
      "codes": [
       "2.G.A.1"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Make_3D_shapes",
      "title": "Make 3D shapes",
-     "week": "W27",
+     "week": "W24",
      "codes": [
       "2.G.A.1",
       "1.G.A.1",
@@ -83,17 +83,17 @@
     {
      "id": "G2_Right_angles",
      "title": "Right angles",
-     "week": "W28",
+     "week": "W25",
      "codes": [
       "2.G.A.1",
       "4.G.A.2"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Draw_polygons",
      "title": "Draw polygons",
-     "week": "W28",
+     "week": "W25",
      "codes": [
       "2.G.A.1"
      ],
@@ -102,7 +102,7 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 12,
+    "warn": 10,
     "findings": [
      {
       "level": "WARN",
@@ -120,23 +120,11 @@
       "level": "WARN",
       "where": "G2.G.2 Standard pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Turns_and_angles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.G.2 Standard pre 5",
-      "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G2_Make_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.G.2 Standard pre 6",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Right_angles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.G.2 Standard pre 7",
+      "where": "G2.G.2 Standard pre 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 1 of G2_Draw_polygons as the lesson has it"
      },
@@ -144,37 +132,37 @@
       "level": "WARN",
       "where": "G2.G.2 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Standard post 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Standard post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Turns_and_angles as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Make_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Standard post 5",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Make_3D_shapes as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.G.2 Standard post 6",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Right_angles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.G.2 Standard post 7",
-      "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G2_Draw_polygons as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.2 Standard",
+      "rule": "sampled",
+      "msg": "\"Turns and angles\" (G2_Turns_and_angles, W23) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.2 Standard",
+      "rule": "sampled",
+      "msg": "\"Right angles\" (G2_Right_angles, W25) has no problem that makes an assessment item"
      }
     ]
    },
@@ -183,8 +171,8 @@
      "name": "Pre-assessment",
      "paper": "g2-shape/standard-pre.pdf",
      "key": "g2-shape/standard-pre-key.pdf",
-     "pages": 3,
-     "minutes": 7,
+     "pages": 4,
+     "minutes": 5,
      "items": [
       {
        "id": "G2_G_2-standard-pre-1",
@@ -212,12 +200,12 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-1.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-1.png",
        "source_lesson": {
         "id": "G2_Measure_and_draw_accurately",
         "title": "Measure and draw accurately",
         "url": "/lessons/g2-measure-and-draw-accurately/",
-        "week": "W22",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "on_ruler"
        },
@@ -252,12 +240,12 @@
        "answer_line": "It is a ___ . It has ___ straight sides.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-2.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-2.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W27",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "pshape"
        },
@@ -277,10 +265,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; , 12; , 8",
+       "answer": "6; 12; 8",
        "accept": [
-        "6; , 12; , 8",
-        "6, , 12, , 8"
+        "6; 12; 8",
+        "6, 12, 8"
        ],
        "paper_answer": "6 faces, 12 edges, 8 vertices",
        "answer_full": "6 faces, 12 edges, 8 vertices",
@@ -291,12 +279,12 @@
        "answer_line": "___ faces ___ edges ___ vertices",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-3.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-3.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W27",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "solid"
        },
@@ -311,59 +299,15 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "The minute hand turns from 12 to 9. Circle the turn.",
-       "form_prompt": "The minute hand turns from 12 to 9. Circle the turn.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) quarter turn clockwise",
-        "b) half turn clockwise",
-        "c) three-quarter turn clockwise"
-       ],
-       "answer": "c) three-quarter turn clockwise",
-       "accept": [
-        "c) three-quarter turn clockwise",
-        "c",
-        "three-quarter turn clockwise"
-       ],
-       "paper_answer": "c) three-quarter turn clockwise",
-       "answer_full": "c) three-quarter turn clockwise",
-       "points": 1,
-       "help": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) quarter turn clockwise b) half turn clockwise c) three-quarter turn clockwise",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-4.png",
-       "source_lesson": {
-        "id": "G2_Turns_and_angles",
-        "title": "Turns and angles",
-        "url": "/lessons/g2-turns-and-angles/",
-        "week": "W27",
-        "problem": "Exit ticket 2",
-        "helper": "BIG"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_G_2-standard-pre-5",
-       "n": 5,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
        "prompt": "How many straws and clay balls make a square-based pyramid?",
        "form_prompt": "How many straws and clay balls make a square-based pyramid? (a) ___ straws (b) ___ clay balls Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "8; ; 5",
+       "answer": "8; 5",
        "accept": [
-        "8; ; 5",
-        "8, , 5"
+        "8; 5",
+        "8, 5"
        ],
        "paper_answer": "5 clay balls",
        "answer_full": "8 straws; 5 clay balls",
@@ -374,12 +318,12 @@
        "answer_line": "___ straws ___ clay balls",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-5.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-4.png",
        "source_lesson": {
         "id": "G2_Make_3D_shapes",
         "title": "Make 3D shapes",
         "url": "/lessons/g2-make-3d-shapes/",
-        "week": "W27",
+        "week": "W24",
         "problem": "Exit ticket 1",
         "helper": "solid"
        },
@@ -387,47 +331,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_G_2-standard-pre-6",
-       "n": 6,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Is this a right angle? How do you know?",
-       "form_prompt": "Is this a right angle? How do you know?",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Yes",
-       "accept": [
-        "Yes",
-        "yes"
-       ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. The checker fits. It is a quarter turn.",
-       "points": 1,
-       "help": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Yes No",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-6.png",
-       "source_lesson": {
-        "id": "G2_Right_angles",
-        "title": "Right angles",
-        "url": "/lessons/g2-right-angles/",
-        "week": "W28",
-        "problem": "Exit ticket 2",
-        "helper": "BIG"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_G_2-standard-pre-7",
-       "n": 7,
+       "id": "G2_G_2-standard-pre-5",
+       "n": 5,
        "ccss": [
         "2.G.A.1"
        ],
@@ -451,26 +356,28 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-pre-7.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-pre-5.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W28",
+        "week": "W25",
         "problem": "Exit ticket 1",
         "helper": "dotpaper"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g2-shape/standard-post.pdf",
      "key": "g2-shape/standard-post-key.pdf",
-     "pages": 3,
-     "minutes": 7,
+     "pages": 2,
+     "minutes": 5,
      "items": [
       {
        "id": "G2_G_2-standard-post-1",
@@ -498,12 +405,12 @@
        "answer_line": "___ cm",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-1.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-1.png",
        "source_lesson": {
         "id": "G2_Measure_and_draw_accurately",
         "title": "Measure and draw accurately",
         "url": "/lessons/g2-measure-and-draw-accurately/",
-        "week": "W22",
+        "week": "W20",
         "problem": "Exit ticket 1",
         "helper": "on_ruler"
        },
@@ -520,32 +427,31 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "Is this shape a triangle? Circle.",
-       "form_prompt": "Is this shape a triangle? Circle.",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "Yes",
+       "answer": "triangle",
        "accept": [
-        "Yes",
-        "yes"
+        "triangle"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. Straight.",
+       "paper_answer": "triangle",
+       "answer_full": "triangle",
        "points": 1,
-       "help": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No A triangle has 3 straight curved sides.",
+       "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-2.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-2.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W27",
-        "problem": "Exit ticket 2",
+        "week": "W23",
+        "problem": "You Do 1",
         "helper": "pshape"
        },
        "how": "as in the lesson, no number to change",
@@ -559,31 +465,31 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "Write the name of the shape.",
-       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "prompt": "Count the flat faces of the cylinder.",
+       "form_prompt": "Count the flat faces of the cylinder. ___ flat faces",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "cone",
+       "answer": "2",
        "accept": [
-        "cone"
+        "2"
        ],
-       "paper_answer": "cone",
-       "answer_full": "cone",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the flat faces of the cylinder.\" Point to the picture. Read the answer line: \"blank flat faces\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the flat faces of the cylinder.\" Point to the picture. Read the answer line: \"blank flat faces\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "It is a ___ .",
+       "answer_line": "___ flat faces",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-3.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-3.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W27",
-        "problem": "Exit ticket 2",
+        "week": "W23",
+        "problem": "You Do 2",
         "helper": "solid"
        },
        "how": "as in the lesson, no number to change",
@@ -597,59 +503,15 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "Circle the turn.",
-       "form_prompt": "Circle the turn.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) quarter turn clockwise",
-        "b) quarter turn counterclockwise",
-        "c) half turn clockwise"
-       ],
-       "answer": "a) quarter turn clockwise",
-       "accept": [
-        "a) quarter turn clockwise",
-        "a",
-        "quarter turn clockwise"
-       ],
-       "paper_answer": "a) quarter turn clockwise",
-       "answer_full": "a) quarter turn clockwise",
-       "points": 1,
-       "help": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "a) quarter turn clockwise b) quarter turn counterclockwise c) half turn clockwise",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-4.png",
-       "source_lesson": {
-        "id": "G2_Turns_and_angles",
-        "title": "Turns and angles",
-        "url": "/lessons/g2-turns-and-angles/",
-        "week": "W27",
-        "problem": "You Do 1",
-        "helper": "BIG"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_G_2-standard-post-5",
-       "n": 5,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
        "prompt": "Count the straws and the clay balls.",
        "form_prompt": "Count the straws and the clay balls. (a) ___ straws (b) ___ clay balls Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "6; ; 4",
+       "answer": "6; 4",
        "accept": [
-        "6; ; 4",
-        "6, , 4"
+        "6; 4",
+        "6, 4"
        ],
        "paper_answer": "4 clay balls",
        "answer_full": "6 straws; 4 clay balls",
@@ -660,12 +522,12 @@
        "answer_line": "___ straws ___ clay balls",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-5.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-4.png",
        "source_lesson": {
         "id": "G2_Make_3D_shapes",
         "title": "Make 3D shapes",
         "url": "/lessons/g2-make-3d-shapes/",
-        "week": "W27",
+        "week": "W24",
         "problem": "You Do 1",
         "helper": "skeleton"
        },
@@ -673,47 +535,8 @@
        "numbers_changed": {}
       },
       {
-       "id": "G2_G_2-standard-post-6",
-       "n": 6,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Is this a right angle?",
-       "form_prompt": "Is this a right angle?",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Yes",
-       "accept": [
-        "Yes",
-        "yes"
-       ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes",
-       "points": 1,
-       "help": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Yes No",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-6.png",
-       "source_lesson": {
-        "id": "G2_Right_angles",
-        "title": "Right angles",
-        "url": "/lessons/g2-right-angles/",
-        "week": "W28",
-        "problem": "You Do 1",
-        "helper": "BIG"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_G_2-standard-post-7",
-       "n": 7,
+       "id": "G2_G_2-standard-post-5",
+       "n": 5,
        "ccss": [
         "2.G.A.1"
        ],
@@ -737,12 +560,12 @@
        "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-standard-post-7.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-standard-post-5.png",
        "source_lesson": {
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W28",
+        "week": "W25",
         "problem": "Exit ticket 2",
         "helper": "shape"
        },
@@ -756,12 +579,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W29",
+   "test_week": "W25",
    "lessons": [
     {
      "id": "G2_Recognise_and_describe_2D_shapes",
      "title": "Recognize and describe 2D shapes",
-     "week": "W27",
+     "week": "W23",
      "codes": [
       "2.G.A.1",
       "K.G.A.2"
@@ -771,7 +594,7 @@
     {
      "id": "G2_Recognise_and_describe_3D_shapes",
      "title": "Recognize and describe 3D shapes",
-     "week": "W28",
+     "week": "W23",
      "codes": [
       "2.G.A.1",
       "1.G.A.1"
@@ -781,30 +604,21 @@
     {
      "id": "G2_Turns_and_angles",
      "title": "Turns and angles",
-     "week": "W28",
+     "week": "W24",
      "codes": [
       "2.G.A.1"
      ],
-     "tested": true
+     "tested": false
     },
     {
      "id": "G2_Right_angles",
      "title": "Right angles",
-     "week": "W28",
+     "week": "W25",
      "codes": [
       "2.G.A.1",
       "4.G.A.2"
      ],
-     "tested": true
-    },
-    {
-     "id": "G2_Draw_polygons",
-     "title": "Draw polygons",
-     "week": "W29",
-     "codes": [
-      "2.G.A.1"
-     ],
-     "tested": true
+     "tested": false
     }
    ],
    "gate": {
@@ -821,55 +635,55 @@
       "level": "WARN",
       "where": "G2.G.2 Priority pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Priority pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Turns_and_angles as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Priority pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Right_angles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.G.2 Priority pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Draw_polygons as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 4 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Turns_and_angles as the lesson has it"
+      "msg": "no number to change: You Do 3 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Priority post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Right_angles as the lesson has it"
+      "msg": "no number to change: You Do 4 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.G.2 Priority post 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Draw_polygons as the lesson has it"
+      "where": "G2.G.2 Priority",
+      "rule": "sampled",
+      "msg": "\"Turns and angles\" (G2_Turns_and_angles, W24) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "G2.G.2 Priority",
+      "rule": "sampled",
+      "msg": "\"Right angles\" (G2_Right_angles, W25) has no problem that makes an assessment item"
      }
     ]
    },
@@ -878,8 +692,8 @@
      "name": "Pre-assessment",
      "paper": "g2-shape/priority-pre.pdf",
      "key": "g2-shape/priority-pre-key.pdf",
-     "pages": 3,
-     "minutes": 5,
+     "pages": 4,
+     "minutes": 4,
      "items": [
       {
        "id": "G2_G_2-priority-pre-1",
@@ -907,12 +721,12 @@
        "answer_line": "It is a ___ . It has ___ straight sides.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-pre-1.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-1.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W27",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "pshape"
        },
@@ -927,33 +741,32 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "Count the faces, edges and vertices.",
-       "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6; , 12; , 8",
+       "answer": "triangle",
        "accept": [
-        "6; , 12; , 8",
-        "6, , 12, , 8"
+        "triangle"
        ],
-       "paper_answer": "6 faces, 12 edges, 8 vertices",
-       "answer_full": "6 faces, 12 edges, 8 vertices",
+       "paper_answer": "triangle",
+       "answer_full": "triangle",
        "points": 1,
-       "help": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ faces ___ edges ___ vertices",
+       "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-pre-2.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-2.png",
        "source_lesson": {
-        "id": "G2_Recognise_and_describe_3D_shapes",
-        "title": "Recognize and describe 3D shapes",
-        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "solid"
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "pshape"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -966,38 +779,33 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "The minute hand turns from 12 to 9. Circle the turn.",
-       "form_prompt": "The minute hand turns from 12 to 9. Circle the turn.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) quarter turn clockwise",
-        "b) half turn clockwise",
-        "c) three-quarter turn clockwise"
-       ],
-       "answer": "c) three-quarter turn clockwise",
+       "prompt": "Count the faces, edges and vertices.",
+       "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 12; 8",
        "accept": [
-        "c) three-quarter turn clockwise",
-        "c",
-        "three-quarter turn clockwise"
+        "6; 12; 8",
+        "6, 12, 8"
        ],
-       "paper_answer": "c) three-quarter turn clockwise",
-       "answer_full": "c) three-quarter turn clockwise",
+       "paper_answer": "6 faces, 12 edges, 8 vertices",
+       "answer_full": "6 faces, 12 edges, 8 vertices",
        "points": 1,
-       "help": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) quarter turn clockwise b) half turn clockwise c) three-quarter turn clockwise",
+       "answer_line": "___ faces ___ edges ___ vertices",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-pre-3.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-3.png",
        "source_lesson": {
-        "id": "G2_Turns_and_angles",
-        "title": "Turns and angles",
-        "url": "/lessons/g2-turns-and-angles/",
-        "week": "W28",
-        "problem": "Exit ticket 2",
-        "helper": "BIG"
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W23",
+        "problem": "Exit ticket 1",
+        "helper": "solid"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1010,83 +818,46 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "Is this a right angle? How do you know?",
-       "form_prompt": "Is this a right angle? How do you know?",
+       "prompt": "Count the flat faces of the cylinder.",
+       "form_prompt": "Count the flat faces of the cylinder. ___ flat faces",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Yes",
-       "accept": [
-        "Yes",
-        "yes"
-       ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. The checker fits. It is a quarter turn.",
-       "points": 1,
-       "help": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Yes No",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-pre-4.png",
-       "source_lesson": {
-        "id": "G2_Right_angles",
-        "title": "Right angles",
-        "url": "/lessons/g2-right-angles/",
-        "week": "W28",
-        "problem": "Exit ticket 2",
-        "helper": "BIG"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_G_2-priority-pre-5",
-       "n": 5,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Draw a rectangle that is not a square.",
-       "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2"
        ],
-       "paper_answer": "Any rectangle with 2 long and 2 short sides",
-       "answer_full": "Any rectangle with 2 long and 2 short sides.",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the flat faces of the cylinder.\" Point to the picture. Read the answer line: \"blank flat faces\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the flat faces of the cylinder.\" Point to the picture. Read the answer line: \"blank flat faces\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ flat faces",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-pre-5.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-pre-4.png",
        "source_lesson": {
-        "id": "G2_Draw_polygons",
-        "title": "Draw polygons",
-        "url": "/lessons/g2-draw-polygons/",
-        "week": "W29",
-        "problem": "Exit ticket 1",
-        "helper": "dotpaper"
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W23",
+        "problem": "You Do 2",
+        "helper": "solid"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g2-shape/priority-post.pdf",
      "key": "g2-shape/priority-post-key.pdf",
-     "pages": 3,
-     "minutes": 5,
+     "pages": 2,
+     "minutes": 4,
      "items": [
       {
        "id": "G2_G_2-priority-post-1",
@@ -1096,32 +867,32 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "Is this shape a triangle? Circle.",
-       "form_prompt": "Is this shape a triangle? Circle.",
-       "form": "as on paper",
+       "prompt": "Count the sides and vertices.",
+       "form_prompt": "Count the sides and vertices. (a) ___ sides (b) ___ vertices Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Yes",
+       "answer": "5; 5",
        "accept": [
-        "Yes",
-        "yes"
+        "5; 5",
+        "5, 5"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. Straight.",
+       "paper_answer": "5 sides, 5 vertices",
+       "answer_full": "5 sides, 5 vertices",
        "points": 1,
-       "help": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the sides and vertices.\" Point to the picture. Read the answer line: \"blank sides blank vertices\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the sides and vertices.\" Point to the picture. Read the answer line: \"blank sides blank vertices\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No A triangle has 3 straight curved sides.",
+       "answer_line": "___ sides ___ vertices",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-post-1.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-1.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W27",
-        "problem": "Exit ticket 2",
+        "week": "W23",
+        "problem": "You Do 2",
         "helper": "pshape"
        },
        "how": "as in the lesson, no number to change",
@@ -1135,32 +906,33 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "Write the name of the shape.",
-       "form_prompt": "Write the name of the shape. It is a ___ .",
-       "form": "as on paper",
+       "prompt": "Write the name of each shape.",
+       "form_prompt": "Write the name of each shape. A is a (a) ___ . B is a (b) ___ . C is a (c) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "cone",
+       "answer": "A square, B pentagon, C hexagon",
        "accept": [
-        "cone"
+        "A square, B pentagon, C hexagon",
+        "a square, b pentagon, c hexagon"
        ],
-       "paper_answer": "cone",
-       "answer_full": "cone",
+       "paper_answer": "A square, B pentagon, C hexagon",
+       "answer_full": "A square, B pentagon, C hexagon",
        "points": 1,
-       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the name of each shape.\" Point to the picture. Read the answer line: \"A is a blank . B is a blank . C is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the name of each shape.\" Point to the picture. Read the answer line: \"A is a blank . B is a blank . C is a blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "It is a ___ .",
+       "answer_line": "A is a ___ . B is a ___ . C is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-post-2.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-2.png",
        "source_lesson": {
-        "id": "G2_Recognise_and_describe_3D_shapes",
-        "title": "Recognize and describe 3D shapes",
-        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W28",
-        "problem": "Exit ticket 2",
-        "helper": "solid"
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "week": "W23",
+        "problem": "You Do 4",
+        "helper": "shape_row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1173,38 +945,39 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "Circle the turn.",
-       "form_prompt": "Circle the turn.",
+       "prompt": "Circle the cylinder.",
+       "form_prompt": "Circle the cylinder.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) quarter turn clockwise",
-        "b) quarter turn counterclockwise",
-        "c) half turn clockwise"
+        "a) A",
+        "b) B",
+        "c) C"
        ],
-       "answer": "a) quarter turn clockwise",
+       "answer": "b) B",
        "accept": [
-        "a) quarter turn clockwise",
-        "a",
-        "quarter turn clockwise"
+        "b) B",
+        "b",
+        "B",
+        "b) b"
        ],
-       "paper_answer": "a) quarter turn clockwise",
-       "answer_full": "a) quarter turn clockwise",
+       "paper_answer": "b) B",
+       "answer_full": "b) B",
        "points": 1,
-       "help": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the cylinder.\" Point to the picture. Read the choices: \"a) A\", \"b) B\", \"c) C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. Read the choices: \"a) A\", \"b) B\", \"c) C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) quarter turn clockwise b) quarter turn counterclockwise c) half turn clockwise",
+       "answer_line": "a) A b) B c) C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-post-3.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-3.png",
        "source_lesson": {
-        "id": "G2_Turns_and_angles",
-        "title": "Turns and angles",
-        "url": "/lessons/g2-turns-and-angles/",
-        "week": "W28",
-        "problem": "You Do 1",
-        "helper": "BIG"
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W23",
+        "problem": "You Do 3",
+        "helper": "solids"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1217,71 +990,33 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "Is this a right angle?",
-       "form_prompt": "Is this a right angle?",
-       "form": "as on paper",
+       "prompt": "Count the faces, edges and vertices.",
+       "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Yes",
+       "answer": "5; 9; 6",
        "accept": [
-        "Yes",
-        "yes"
+        "5; 9; 6",
+        "5, 9, 6"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes",
+       "paper_answer": "5 faces, 9 edges, 6 vertices",
+       "answer_full": "5 faces, 9 edges, 6 vertices",
        "points": 1,
-       "help": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": "___ faces ___ edges ___ vertices",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-post-4.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-priority-post-4.png",
        "source_lesson": {
-        "id": "G2_Right_angles",
-        "title": "Right angles",
-        "url": "/lessons/g2-right-angles/",
-        "week": "W28",
-        "problem": "You Do 1",
-        "helper": "BIG"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_G_2-priority-post-5",
-       "n": 5,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Write the name of the shape.",
-       "form_prompt": "Write the name of the shape. It is a ___ .",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "hexagon",
-       "accept": [
-        "hexagon"
-       ],
-       "paper_answer": "hexagon",
-       "answer_full": "hexagon",
-       "points": 1,
-       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It is a ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-priority-post-5.png",
-       "source_lesson": {
-        "id": "G2_Draw_polygons",
-        "title": "Draw polygons",
-        "url": "/lessons/g2-draw-polygons/",
-        "week": "W29",
-        "problem": "Exit ticket 2",
-        "helper": "shape"
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W23",
+        "problem": "You Do 4",
+        "helper": "solid"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1293,12 +1028,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W29",
+   "test_week": "W25",
    "lessons": [
     {
      "id": "G2_Recognise_and_describe_2D_shapes",
      "title": "Recognize and describe 2D shapes",
-     "week": "W27",
+     "week": "W23",
      "codes": [
       "2.G.A.1",
       "K.G.A.2"
@@ -1308,7 +1043,7 @@
     {
      "id": "G2_Recognise_and_describe_3D_shapes",
      "title": "Recognize and describe 3D shapes",
-     "week": "W28",
+     "week": "W24",
      "codes": [
       "2.G.A.1",
       "1.G.A.1"
@@ -1316,37 +1051,19 @@
      "tested": true
     },
     {
-     "id": "G2_Turns_and_angles",
-     "title": "Turns and angles",
-     "week": "W28",
-     "codes": [
-      "2.G.A.1"
-     ],
-     "tested": true
-    },
-    {
      "id": "G2_Right_angles",
      "title": "Right angles",
-     "week": "W29",
+     "week": "W25",
      "codes": [
       "2.G.A.1",
       "4.G.A.2"
      ],
-     "tested": true
-    },
-    {
-     "id": "G2_Draw_polygons",
-     "title": "Draw polygons",
-     "week": "W29",
-     "codes": [
-      "2.G.A.1"
-     ],
-     "tested": true
+     "tested": false
     }
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 9,
     "findings": [
      {
       "level": "WARN",
@@ -1358,55 +1075,49 @@
       "level": "WARN",
       "where": "G2.G.2 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 1 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Essential pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Turns_and_angles as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Essential pre 4",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Right_angles as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "G2.G.2 Essential pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G2_Draw_polygons as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 2 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 4 of G2_Recognise_and_describe_2D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Essential post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Turns_and_angles as the lesson has it"
+      "msg": "no number to change: You Do 3 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Essential post 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G2_Right_angles as the lesson has it"
+      "msg": "no number to change: You Do 4 of G2_Recognise_and_describe_3D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "G2.G.2 Essential post 5",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G2_Draw_polygons as the lesson has it"
+      "where": "G2.G.2 Essential",
+      "rule": "sampled",
+      "msg": "\"Right angles\" (G2_Right_angles, W25) has no problem that makes an assessment item"
      }
     ]
    },
@@ -1415,8 +1126,8 @@
      "name": "Pre-assessment",
      "paper": "g2-shape/essential-pre.pdf",
      "key": "g2-shape/essential-pre-key.pdf",
-     "pages": 3,
-     "minutes": 5,
+     "pages": 4,
+     "minutes": 4,
      "items": [
       {
        "id": "G2_G_2-essential-pre-1",
@@ -1444,12 +1155,12 @@
        "answer_line": "It is a ___ . It has ___ straight sides.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-pre-1.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-1.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W27",
+        "week": "W23",
         "problem": "Exit ticket 1",
         "helper": "pshape"
        },
@@ -1464,33 +1175,32 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "Count the faces, edges and vertices.",
-       "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
-       "form": "rephrased",
+       "prompt": "Write the name of the shape.",
+       "form_prompt": "Write the name of the shape. It is a ___ .",
+       "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6; , 12; , 8",
+       "answer": "triangle",
        "accept": [
-        "6; , 12; , 8",
-        "6, , 12, , 8"
+        "triangle"
        ],
-       "paper_answer": "6 faces, 12 edges, 8 vertices",
-       "answer_full": "6 faces, 12 edges, 8 vertices",
+       "paper_answer": "triangle",
+       "answer_full": "triangle",
        "points": 1,
-       "help": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "___ faces ___ edges ___ vertices",
+       "answer_line": "It is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-pre-2.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-2.png",
        "source_lesson": {
-        "id": "G2_Recognise_and_describe_3D_shapes",
-        "title": "Recognize and describe 3D shapes",
-        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W28",
-        "problem": "Exit ticket 1",
-        "helper": "solid"
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "week": "W23",
+        "problem": "You Do 1",
+        "helper": "pshape"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1503,38 +1213,33 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "The minute hand turns from 12 to 9. Circle the turn.",
-       "form_prompt": "The minute hand turns from 12 to 9. Circle the turn.",
-       "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "a) quarter turn clockwise",
-        "b) half turn clockwise",
-        "c) three-quarter turn clockwise"
-       ],
-       "answer": "c) three-quarter turn clockwise",
+       "prompt": "Count the faces, edges and vertices.",
+       "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "6; 12; 8",
        "accept": [
-        "c) three-quarter turn clockwise",
-        "c",
-        "three-quarter turn clockwise"
+        "6; 12; 8",
+        "6, 12, 8"
        ],
-       "paper_answer": "c) three-quarter turn clockwise",
-       "answer_full": "c) three-quarter turn clockwise",
+       "paper_answer": "6 faces, 12 edges, 8 vertices",
+       "answer_full": "6 faces, 12 edges, 8 vertices",
        "points": 1,
-       "help": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"The minute hand turns from 12 to 9. Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) half turn clockwise\", \"c) three-quarter turn clockwise\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) quarter turn clockwise b) half turn clockwise c) three-quarter turn clockwise",
+       "answer_line": "___ faces ___ edges ___ vertices",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-pre-3.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-3.png",
        "source_lesson": {
-        "id": "G2_Turns_and_angles",
-        "title": "Turns and angles",
-        "url": "/lessons/g2-turns-and-angles/",
-        "week": "W28",
-        "problem": "Exit ticket 2",
-        "helper": "BIG"
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W24",
+        "problem": "Exit ticket 1",
+        "helper": "solid"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1547,83 +1252,46 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "Is this a right angle? How do you know?",
-       "form_prompt": "Is this a right angle? How do you know?",
+       "prompt": "Count the flat faces of the cylinder.",
+       "form_prompt": "Count the flat faces of the cylinder. ___ flat faces",
        "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Yes",
-       "accept": [
-        "Yes",
-        "yes"
-       ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. The checker fits. It is a quarter turn.",
-       "points": 1,
-       "help": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is this a right angle? How do you know?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "Yes No",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-pre-4.png",
-       "source_lesson": {
-        "id": "G2_Right_angles",
-        "title": "Right angles",
-        "url": "/lessons/g2-right-angles/",
-        "week": "W29",
-        "problem": "Exit ticket 2",
-        "helper": "BIG"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_G_2-essential-pre-5",
-       "n": 5,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Draw a rectangle that is not a square.",
-       "form_prompt": "Draw a rectangle that is not a square. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2"
        ],
-       "paper_answer": "Any rectangle with 2 long and 2 short sides",
-       "answer_full": "Any rectangle with 2 long and 2 short sides.",
+       "paper_answer": "2",
+       "answer_full": "2",
        "points": 1,
-       "help": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Draw a rectangle that is not a square.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the flat faces of the cylinder.\" Point to the picture. Read the answer line: \"blank flat faces\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the flat faces of the cylinder.\" Point to the picture. Read the answer line: \"blank flat faces\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "___ flat faces",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-pre-5.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-pre-4.png",
        "source_lesson": {
-        "id": "G2_Draw_polygons",
-        "title": "Draw polygons",
-        "url": "/lessons/g2-draw-polygons/",
-        "week": "W29",
-        "problem": "Exit ticket 1",
-        "helper": "dotpaper"
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W24",
+        "problem": "You Do 2",
+        "helper": "solid"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 6,
+     "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "g2-shape/essential-post.pdf",
      "key": "g2-shape/essential-post-key.pdf",
-     "pages": 3,
-     "minutes": 5,
+     "pages": 2,
+     "minutes": 4,
      "items": [
       {
        "id": "G2_G_2-essential-post-1",
@@ -1633,32 +1301,32 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "Is this shape a triangle? Circle.",
-       "form_prompt": "Is this shape a triangle? Circle.",
-       "form": "as on paper",
+       "prompt": "Count the sides and vertices.",
+       "form_prompt": "Count the sides and vertices. (a) ___ sides (b) ___ vertices Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Yes",
+       "answer": "5; 5",
        "accept": [
-        "Yes",
-        "yes"
+        "5; 5",
+        "5, 5"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. Straight.",
+       "paper_answer": "5 sides, 5 vertices",
+       "answer_full": "5 sides, 5 vertices",
        "points": 1,
-       "help": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is this shape a triangle? Circle.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the sides and vertices.\" Point to the picture. Read the answer line: \"blank sides blank vertices\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the sides and vertices.\" Point to the picture. Read the answer line: \"blank sides blank vertices\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No A triangle has 3 straight curved sides.",
+       "answer_line": "___ sides ___ vertices",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-post-1.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-1.png",
        "source_lesson": {
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W27",
-        "problem": "Exit ticket 2",
+        "week": "W23",
+        "problem": "You Do 2",
         "helper": "pshape"
        },
        "how": "as in the lesson, no number to change",
@@ -1672,32 +1340,33 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "Write the name of the shape.",
-       "form_prompt": "Write the name of the shape. It is a ___ .",
-       "form": "as on paper",
+       "prompt": "Write the name of each shape.",
+       "form_prompt": "Write the name of each shape. A is a (a) ___ . B is a (b) ___ . C is a (c) ___ . Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "cone",
+       "answer": "A square, B pentagon, C hexagon",
        "accept": [
-        "cone"
+        "A square, B pentagon, C hexagon",
+        "a square, b pentagon, c hexagon"
        ],
-       "paper_answer": "cone",
-       "answer_full": "cone",
+       "paper_answer": "A square, B pentagon, C hexagon",
+       "answer_full": "A square, B pentagon, C hexagon",
        "points": 1,
-       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Write the name of each shape.\" Point to the picture. Read the answer line: \"A is a blank . B is a blank . C is a blank .\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the name of each shape.\" Point to the picture. Read the answer line: \"A is a blank . B is a blank . C is a blank .\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "It is a ___ .",
+       "answer_line": "A is a ___ . B is a ___ . C is a ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-post-2.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-2.png",
        "source_lesson": {
-        "id": "G2_Recognise_and_describe_3D_shapes",
-        "title": "Recognize and describe 3D shapes",
-        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W28",
-        "problem": "Exit ticket 2",
-        "helper": "solid"
+        "id": "G2_Recognise_and_describe_2D_shapes",
+        "title": "Recognize and describe 2D shapes",
+        "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
+        "week": "W23",
+        "problem": "You Do 4",
+        "helper": "shape_row"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1710,38 +1379,39 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "Circle the turn.",
-       "form_prompt": "Circle the turn.",
+       "prompt": "Circle the cylinder.",
+       "form_prompt": "Circle the cylinder.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
-        "a) quarter turn clockwise",
-        "b) quarter turn counterclockwise",
-        "c) half turn clockwise"
+        "a) A",
+        "b) B",
+        "c) C"
        ],
-       "answer": "a) quarter turn clockwise",
+       "answer": "b) B",
        "accept": [
-        "a) quarter turn clockwise",
-        "a",
-        "quarter turn clockwise"
+        "b) B",
+        "b",
+        "B",
+        "b) b"
        ],
-       "paper_answer": "a) quarter turn clockwise",
-       "answer_full": "a) quarter turn clockwise",
+       "paper_answer": "b) B",
+       "answer_full": "b) B",
        "points": 1,
-       "help": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the turn.\" Point to the picture. Read the choices: \"a) quarter turn clockwise\", \"b) quarter turn counterclockwise\", \"c) half turn clockwise\". Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Circle the cylinder.\" Point to the picture. Read the choices: \"a) A\", \"b) B\", \"c) C\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. Read the choices: \"a) A\", \"b) B\", \"c) C\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "a) quarter turn clockwise b) quarter turn counterclockwise c) half turn clockwise",
+       "answer_line": "a) A b) B c) C",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-post-3.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-3.png",
        "source_lesson": {
-        "id": "G2_Turns_and_angles",
-        "title": "Turns and angles",
-        "url": "/lessons/g2-turns-and-angles/",
-        "week": "W28",
-        "problem": "You Do 1",
-        "helper": "BIG"
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W24",
+        "problem": "You Do 3",
+        "helper": "solids"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1754,71 +1424,33 @@
        ],
        "review": false,
        "ccss_label": "2.G.A.1",
-       "prompt": "Is this a right angle?",
-       "form_prompt": "Is this a right angle?",
-       "form": "as on paper",
+       "prompt": "Count the faces, edges and vertices.",
+       "form_prompt": "Count the faces, edges and vertices. (a) ___ faces (b) ___ edges (c) ___ vertices Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Yes",
+       "answer": "5; 9; 6",
        "accept": [
-        "Yes",
-        "yes"
+        "5; 9; 6",
+        "5, 9, 6"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes",
+       "paper_answer": "5 faces, 9 edges, 6 vertices",
+       "answer_full": "5 faces, 9 edges, 6 vertices",
        "points": 1,
-       "help": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Is this a right angle?\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the faces, edges and vertices.\" Point to the picture. Read the answer line: \"blank faces blank edges blank vertices\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": "___ faces ___ edges ___ vertices",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-post-4.png",
+       "image": "/lessons/tests/g2-shape/img/G2_G_2-essential-post-4.png",
        "source_lesson": {
-        "id": "G2_Right_angles",
-        "title": "Right angles",
-        "url": "/lessons/g2-right-angles/",
-        "week": "W29",
-        "problem": "You Do 1",
-        "helper": "BIG"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "G2_G_2-essential-post-5",
-       "n": 5,
-       "ccss": [
-        "2.G.A.1"
-       ],
-       "review": false,
-       "ccss_label": "2.G.A.1",
-       "prompt": "Write the name of the shape.",
-       "form_prompt": "Write the name of the shape. It is a ___ .",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "hexagon",
-       "accept": [
-        "hexagon"
-       ],
-       "paper_answer": "hexagon",
-       "answer_full": "hexagon",
-       "points": 1,
-       "help": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the name of the shape.\" Point to the picture. Read the answer line: \"It is a blank .\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "It is a ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/g2-shape/paper/G2_G_2-essential-post-5.png",
-       "source_lesson": {
-        "id": "G2_Draw_polygons",
-        "title": "Draw polygons",
-        "url": "/lessons/g2-draw-polygons/",
-        "week": "W29",
-        "problem": "Exit ticket 2",
-        "helper": "shape"
+        "id": "G2_Recognise_and_describe_3D_shapes",
+        "title": "Recognize and describe 3D shapes",
+        "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
+        "week": "W24",
+        "problem": "You Do 4",
+        "helper": "solid"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1827,5 +1459,365 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "PK",
+   "K",
+   "G1"
+  ],
+  "mode": "Whole class on paper (Grade 2 and up): each student works Part 1, then Part 2. Read any question aloud on request.",
+  "stop_rule": "Stop rule: start at Section A (PK4) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below PK4; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": false,
+  "notes": [],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "G2_Recognise_and_describe_2D_shapes",
+    "key_title": "Recognize and describe 2D shapes",
+    "key_slug": "g2-recognise-and-describe-2d-shapes",
+    "ccss": [
+     "2.G.A.1"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-identify-and-name-circles-and-triangles",
+      "lesson": "PK_Identify_and_name_circles_and_triangles",
+      "title": "Identify and name circles and triangles"
+     },
+     "K": {
+      "slug": "k-recognise-and-name-2d-shapes",
+      "lesson": "K_Recognise_and_name_2D_shapes",
+      "title": "Recognize and name 2D shapes"
+     },
+     "G1": {
+      "slug": "g1-count-sides-on-2d-shapes",
+      "lesson": "G1_Count_sides_on_2D_shapes",
+      "title": "Count sides on 2D shapes"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "G2_Recognise_and_describe_3D_shapes",
+    "key_title": "Recognize and describe 3D shapes",
+    "key_slug": "g2-recognise-and-describe-3d-shapes",
+    "ccss": [
+     "2.G.A.1"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-recognise-and-name-3-d-shapes",
+      "lesson": "PK_Recognise_and_name_3_D_shapes",
+      "title": "Recognize and name 3-D shapes"
+     },
+     "K": {
+      "slug": "k-recognise-and-name-3d-shapes",
+      "lesson": "K_Recognise_and_name_3D_shapes",
+      "title": "Recognize and name 3D shapes"
+     },
+     "G1": {
+      "slug": "g1-count-faces-on-3d-shapes",
+      "lesson": "G1_Count_faces_on_3D_shapes",
+      "title": "Count faces on 3D shapes"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 6,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "G2.G.2 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of PK_Identify_and_name_circles_and_triangles as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.G.2 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of PK_Recognise_and_name_3_D_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.G.2 Part 1 3",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of K_Recognise_and_name_2D_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.G.2 Part 1 4",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of K_Recognise_and_name_3D_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.G.2 Part 1 5",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 2 of G1_Count_sides_on_2D_shapes as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "G2.G.2 Part 1 6",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of G1_Count_faces_on_3D_shapes as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "G2_G_2-part1-PK-1",
+    "n": 1,
+    "ccss": [
+     "K.G.A.2"
+    ],
+    "review": false,
+    "ccss_label": "K.G.A.2",
+    "prompt": "Circle the triangles.",
+    "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "the 1st and 3rd shapes",
+    "answer_full": "the 1st and 3rd shapes (the triangles)",
+    "points": 1,
+    "help": "Say: \"Circle the triangles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the triangles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-shape/img/G2_G_2-part1-PK-1.png",
+    "source_lesson": {
+     "id": "PK_Identify_and_name_circles_and_triangles",
+     "title": "Identify and name circles and triangles",
+     "url": "/lessons/pk-identify-and-name-circles-and-triangles/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "boxshapes"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 1,
+    "rung": "pk-identify-and-name-circles-and-triangles"
+   },
+   {
+    "id": "G2_G_2-part1-PK-2",
+    "n": 2,
+    "ccss": [
+     "K.G.A.2",
+     "K.G.A.3"
+    ],
+    "review": false,
+    "ccss_label": "K.G.A.2 · K.G.A.3",
+    "prompt": "Circle the cylinder.",
+    "form_prompt": "Circle the cylinder. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "the cylinder",
+    "answer_full": "the cylinder (in the middle)",
+    "points": 1,
+    "help": "Say: \"Circle the cylinder.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-shape/img/G2_G_2-part1-PK-2.png",
+    "source_lesson": {
+     "id": "PK_Recognise_and_name_3_D_shapes",
+     "title": "Recognize and name 3-D shapes",
+     "url": "/lessons/pk-recognise-and-name-3-d-shapes/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "row_fit"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 2,
+    "rung": "pk-recognise-and-name-3-d-shapes"
+   },
+   {
+    "id": "G2_G_2-part1-K-1",
+    "n": 3,
+    "ccss": [
+     "K.G.A.2",
+     "K.G.A.3"
+    ],
+    "review": false,
+    "ccss_label": "K.G.A.2 · K.G.A.3",
+    "prompt": "Circle the triangles.",
+    "form_prompt": "Circle the triangles. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "B and C",
+    "answer_full": "B and C",
+    "points": 1,
+    "help": "Say: \"Circle the triangles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the triangles.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-shape/img/G2_G_2-part1-K-1.png",
+    "source_lesson": {
+     "id": "K_Recognise_and_name_2D_shapes",
+     "title": "Recognize and name 2D shapes",
+     "url": "/lessons/k-recognise-and-name-2d-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "row"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 1,
+    "rung": "k-recognise-and-name-2d-shapes"
+   },
+   {
+    "id": "G2_G_2-part1-K-2",
+    "n": 4,
+    "ccss": [
+     "K.G.A.2",
+     "K.G.A.3"
+    ],
+    "review": false,
+    "ccss_label": "K.G.A.2 · K.G.A.3",
+    "prompt": "Circle the cylinder.",
+    "form_prompt": "Circle the cylinder. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "B",
+    "answer_full": "B",
+    "points": 1,
+    "help": "Say: \"Circle the cylinder.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-shape/img/G2_G_2-part1-K-2.png",
+    "source_lesson": {
+     "id": "K_Recognise_and_name_3D_shapes",
+     "title": "Recognize and name 3D shapes",
+     "url": "/lessons/k-recognise-and-name-3d-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "row3"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "K",
+    "skill": 2,
+    "rung": "k-recognise-and-name-3d-shapes"
+   },
+   {
+    "id": "G2_G_2-part1-G1-1",
+    "n": 5,
+    "ccss": [
+     "1.G.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.G.A.1",
+    "prompt": "Kim says it is a square. Circle Yes or No.",
+    "form_prompt": "Kim says it is a square. Circle Yes or No. Yes No It has ___ sides. It is a ________.",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "6",
+    "accept": [
+     "6"
+    ],
+    "paper_answer": "No",
+    "answer_full": "No. It has 6 sides. It is a hexagon.",
+    "points": 1,
+    "help": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"Kim says it is a square. Circle Yes or No.\" Point to the picture. Read the answer line: \"Yes No It has blank sides. It is a blankblank__.\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "Yes No It has ___ sides. It is a ________.",
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/g2-shape/img/G2_G_2-part1-G1-1.png",
+    "source_lesson": {
+     "id": "G1_Count_sides_on_2D_shapes",
+     "title": "Count sides on 2D shapes",
+     "url": "/lessons/g1-count-sides-on-2d-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 2",
+     "helper": "shape"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 1,
+    "rung": "g1-count-sides-on-2d-shapes"
+   },
+   {
+    "id": "G2_G_2-part1-G1-2",
+    "n": 6,
+    "ccss": [
+     "1.G.A.1"
+    ],
+    "review": false,
+    "ccss_label": "1.G.A.1",
+    "prompt": "How many faces on each?",
+    "form_prompt": "How many faces on each? A (a) ___ faces B (b) ___ faces Type the answers in order, with a ; between them.",
+    "form": "rephrased",
+    "kind": "text",
+    "choices": [],
+    "answer": "rectangular prism 6 faces",
+    "accept": [
+     "rectangular prism 6 faces"
+    ],
+    "paper_answer": "rectangular prism 6 faces",
+    "answer_full": "rectangular prism 6 faces · cylinder 2 faces (and 1 curved surface)",
+    "points": 1,
+    "help": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
+    "read_aloud": "Say: \"How many faces on each?\" Point to the picture. Read the answer line: \"A blank faces B blank faces\". Do not read out numbers that are only in the picture.",
+    "model_boxes": false,
+    "answer_line": "A ___ faces B ___ faces",
+    "scoring": "teacher",
+    "picture": true,
+    "image": "/lessons/tests/g2-shape/img/G2_G_2-part1-G1-2.png",
+    "source_lesson": {
+     "id": "G1_Count_faces_on_3D_shapes",
+     "title": "Count faces on 3D shapes",
+     "url": "/lessons/g1-count-faces-on-3d-shapes/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "solids"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "G1",
+    "skill": 2,
+    "rung": "g1-count-faces-on-3d-shapes"
+   }
+  ]
  }
 }

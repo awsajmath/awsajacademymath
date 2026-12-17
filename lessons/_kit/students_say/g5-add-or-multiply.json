@@ -18,7 +18,7 @@
   "b318f35c8c": "Each bottom number / is *3 times* the top number. | 4 × 3 = [12]. / 6 × 3 = [18]. / 8 × 3 = [24].",
   "3a21ffc961": "10 + 90 = 100. / 10 × 10 = 100. / 10 + 10 is not 100. | The [first 3] are true. / 100 is [not] 10 more than 10.",
   "b0fc76fe9e": "Add finds / how much *more*. / 15 − 5 = 10. | 5 [+ 10] = 15. / 15 [− 10] = 5.",
-  "1004f510b7": "Multiply finds / how many *times the size*. / 3 fives make 15. | 5 [× 3] = 15. / 15 [÷ 3] = 5.",
+  "1004f510b7": "Multiply finds / *times the size*. / Divide undoes multiply. | 5 [× 3] = 15. / 15 [÷ 3] = 5.",
   "09a7a75284": "5 to 10 is / *+ 5* or *× 2*. | + 5: [15], [20]. / × 2: [20], [40].",
   "09771f97b4": "*More than* means add. / *Times the size* means multiply. | 3 × 3 = 9: [true]. / 4 + 5 = 9, not 20. / It is [false].",
   "0342bbcf8e": "One pair, *two links*. / 3 + 6 = 9. / 3 × 3 = 9. | 9 is [6] more than 3. / 9 is [3] times / the size of 3.",

@@ -1,0 +1,416 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "G3",
+ "slug": "quiz-path-geometry-g3",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Geometry pathway · review day",
+     "paper": "quiz-path-geometry-g3/w01.pdf",
+     "key": "quiz-path-geometry-g3/w01-key.pdf",
+     "html": "quiz-path-geometry-g3/w01.html",
+     "key_html": "quiz-path-geometry-g3/w01-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g3-triangles",
+       "id": "G3_Triangles",
+       "title": "Triangles"
+      },
+      {
+       "slug": "g3-polygons",
+       "id": "G3_Polygons",
+       "title": "Polygons"
+      },
+      {
+       "slug": "g3-quadrilaterals",
+       "id": "G3_Quadrilaterals",
+       "title": "Quadrilaterals"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 8,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g3 W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g3 W01 1",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g3 W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g3 W01 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g3 W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g3 W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g3 W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g3 W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 3
+     },
+     "items": [
+      {
+       "id": "quiz-path-geometry-g3-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+       "form_prompt": "True or false? A shape with 3 sides and one curved side is a triangle.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. Sides must be straight.",
+       "points": 1,
+       "help": "True or false? A shape with 3 sides and one curved side is a triangle.",
+       "read_aloud": "True or false? A shape with 3 sides and one curved side is a triangle.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "slug": "g3-triangles",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g3-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "True or false? This shape has 3 sides, so it is a triangle. Explain why.",
+       "form_prompt": "True or false? This shape has 3 sides, so it is a triangle. Explain why.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. One side is curved. Triangle sides are straight.",
+       "points": 1,
+       "help": "True or false? This shape has 3 sides, so it is a triangle. Explain why.",
+       "read_aloud": "True or false? This shape has 3 sides, so it is a triangle. Explain why.",
+       "model_boxes": false,
+       "answer_line": "True False because",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g3/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G3_Triangles",
+        "title": "Triangles",
+        "url": "/lessons/g3-triangles/",
+        "slug": "g3-triangles",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "curvy"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g3-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "A polygon has 8 sides. What is it? Circle.",
+       "form_prompt": "A polygon has 8 sides. What is it? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) hexagon",
+        "b) octagon",
+        "c) pentagon"
+       ],
+       "answer": "b) octagon",
+       "accept": [
+        "b) octagon",
+        "b",
+        "octagon"
+       ],
+       "paper_answer": "b) octagon",
+       "answer_full": "b) octagon",
+       "points": 1,
+       "help": "A polygon has 8 sides. What is it? Circle. Is it a) hexagon, b) octagon or c) pentagon?",
+       "read_aloud": "A polygon has 8 sides. What is it? Circle. Is it a) hexagon, b) octagon or c) pentagon?",
+       "model_boxes": false,
+       "answer_line": "a) hexagon b) octagon c) pentagon",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "slug": "g3-polygons",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g3-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.D.8"
+       ],
+       "prompt": "A regular pentagon has sides of 5 cm. Find the perimeter.",
+       "form_prompt": "A regular pentagon has sides of 5 cm. Find the perimeter. ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "25",
+       "accept": [
+        "25"
+       ],
+       "paper_answer": "25",
+       "answer_full": "25",
+       "points": 1,
+       "help": "A regular pentagon has sides of 5 cm. Find the perimeter. How many cm?",
+       "read_aloud": "A regular pentagon has sides of 5 cm. Find the perimeter. How many cm?",
+       "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g3/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G3_Polygons",
+        "title": "Polygons",
+        "url": "/lessons/g3-polygons/",
+        "slug": "g3-polygons",
+        "week": "Week 1",
+        "problem": "Exit ticket 2",
+        "helper": "pshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g3-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Write 2 attributes of this shape.",
+       "form_prompt": "Write 2 attributes of this shape. It has (a) ___ sides. It has (b) ___ pair of parallel sides. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 1",
+       "accept": [
+        "4; 1",
+        "4, 1"
+       ],
+       "paper_answer": "4 sides; 1 pair of parallel sides",
+       "answer_full": "4 sides; 1 pair of parallel sides",
+       "points": 1,
+       "help": "Write 2 attributes of this shape.",
+       "read_aloud": "Write 2 attributes of this shape.",
+       "model_boxes": false,
+       "answer_line": "It has ___ sides. It has ___ pair of parallel sides.",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g3/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G3_Quadrilaterals",
+        "title": "Quadrilaterals",
+        "url": "/lessons/g3-quadrilaterals/",
+        "slug": "g3-quadrilaterals",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "qshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g3-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.G.A.1"
+       ],
+       "prompt": "Tiny says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "form_prompt": "Tiny says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain. True False It is a ___ . It has no right angles.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "False",
+       "accept": [
+        "False",
+        "false"
+       ],
+       "paper_answer": "False",
+       "answer_full": "False. It is a rhombus.",
+       "points": 1,
+       "help": "Tiny says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "read_aloud": "Tiny says: “It has 4 equal sides, so it is a square.” Circle True or False. Explain.",
+       "model_boxes": false,
+       "answer_line": "True False It is a ___ . It has no right angles.",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-geometry-g3/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G3_Quadrilaterals",
+        "title": "Quadrilaterals",
+        "url": "/lessons/g3-quadrilaterals/",
+        "slug": "g3-quadrilaterals",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": "qshape"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "geometry",
+ "strand_name": "Geometry",
+ "lessons_per_week": 3,
+ "skipped_optional": [],
+ "left_out": []
+}

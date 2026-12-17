@@ -15,7 +15,7 @@
   "b5a788a12e": "I split at the *commas*. | The part is [326,000]. / [four million, three hundred twenty-six thousand], / [five hundred nine].",
   "099b75c8a0": "I write *3 digits* / for each part. | Millions [5]. / Thousands [317]. Ones [418]. / The number is [5,317,418].",
   "8e9fad577b": "*Half* of 1,000,000 / is 500,000. | Half a million is [500,000]. / 3 and a half million / is [3,500,000].",
-  "2b165990a5": "I read each part, / then its *label*. / 010 is ten. 005 is five. | Seven million, / ten thousand, five. / Tiny is [true].",
+  "2b165990a5": "I read *each part*. / 010 is ten. 005 is five. | Seven million, / ten thousand, five. / Tiny is [right].",
   "d573470467": "I read each part, / then its *label*. | [two million], / [six hundred fifteen thousand], / [three hundred seven].",
   "302f061bfd": "I read each part, / then its *label*. | [five million], / [four hundred eight thousand], / [one hundred ninety].",
   "c2ee433c73": "I read each part, / then its *label*. | [seven million], / [three hundred sixty-two thousand], / [forty-five].",
@@ -26,7 +26,7 @@
   "5a1d4ca147": "Each part has / *3 digits*. / 0 holds the place. | Thirteen thousand is 013. / Thirty is 030. / I circle [b) 6,013,030].",
   "3377f3b13a": "*Half a million* / is 500,000. | [550,000] and [1,500,000] / are greater than 500,000.",
   "d6ed8e33ad": "I read each part, / then its *label*. / I do not say the 0s. | [nine million], / [eighty thousand], / [eight hundred].",
-  "4663edea04": "Each part has / *3 digits*. / 0 holds the place. | Seventy thousand is 070. / Ali is [false]. / It is [1,070,012].",
+  "4663edea04": "Each part has / *3 digits*. / 0 holds the place. | Seventy thousand is 070. / Ali is [not right]. / It is [1,070,012].",
   "c3d9d4a319": "The 3 digits / between the commas / make *one number*. | 505 is one [thousands] part. / It is five hundred / five thousand.",
   "68425df181": "I write *3 digits* / for each part. | Millions [5]. / Thousands [317]. Ones [418]. / The number is [5,317,418]."
  }

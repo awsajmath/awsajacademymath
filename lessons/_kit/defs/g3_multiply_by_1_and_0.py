@@ -119,6 +119,18 @@ L = dict(
              a="False. 15 lots of 0 = 0."),
     ],
 )
+# Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
+L["youdo"] += [
+    dict(stars=1, extra=True, prompt="There are 6 vases. There are 0 flowers in each vase. Write a multiplication.", svg=vases(6, w=34, h=46, gap=10),
+         work=fr("{B} × {B} = {B}"), a="6 × 0 = 0"),
+    dict(stars=1, extra=True, prompt="Complete.", work=frs("6 × 1 = {B}", "1 × 4 = {B}", "0 × 8 = {B}"), a="6, 4, 0"),
+    dict(stars=2, extra=True, prompt="Circle all the calculations with a product of 7.", work=mc(["7 × 1", "7 × 0", "1 × 7", "7 + 1"]),
+         a="a) 7 × 1 and c) 1 × 7"),
+    dict(stars=2, extra=True, prompt="Which is greater? Circle it.", work=mc(["250 × 1", "250 × 0", "They are equal."]),
+         a="a) 250 × 1 = 250. 250 × 0 = 0."),
+    dict(stars=3, extra=True, prompt="Multiply all the cards. What is the product? Explain how you know.", svg=cards([5, 1, 1, 6], w=56, h=70, fs=40, gap=12, per=4),
+         work=fr("product = {B}"), a="30. The 1s do not change the number, so 5 × 6 = 30."),
+]
 L["student_intro"] = "In this lesson we will multiply by 1 and by 0. We use plates to see groups of 1 and groups of 0."
 finish_warm(L, WARM4, "Give a multiplication chart for box 1, base 10 blocks for box 2, the column method for box 3 and a number line in 100s for box 4.")
 
@@ -214,6 +226,21 @@ _NOTES = {
         N("In this problem we multiply 6 cards.", "One card is 0, so the product is 0. No need to multiply.", ["Find the 0.", "Product = 0.", "Explain: a factor is 0."],
           "Frame: “The product is 0 because ___.”", "Cover all cards but the 0.", "Multiplying 3 × 4 × 9 ... Response: “Is there a 0?”",
           tell="“Look for a 0 first.”", reveals="Applies a × 0 = 0 to a long chain."),
+        N("In this problem we write a multiplication for empty vases.", "6 vases, 0 in each: 6 × 0 = 0.", ["Count the vases: 6.", "0 in each.", "6 × 0 = 0."],
+          "Frame: “6 lots of 0 = 0.”", "Draw 6 empty circles.", "Writing 6 × 0 = 6. Response: “How many flowers in all?”",
+          tell="“Vases first, then how many in each.”"),
+        N("In this problem we complete × 1 and × 0 facts.", "× 1 keeps the number: 6, 4. × 0 makes 0, even when the 0 is first.", ["Look for the 1 or the 0.", "× 1: write the other factor.", "× 0: write 0."],
+          "Frame: “A factor is ___, so the product is ___.”", "Forced choice: “The number, or 0?”", "0 × 8 = 8. Response: “0 lots of 8?”",
+          tell="“Look for the 1 or the 0 first.”"),
+        N("In this problem we circle all products of 7.", "★★ × 1 keeps the number: 7 × 1 = 7 and 1 × 7 = 7. 7 × 0 = 0 and 7 + 1 = 8.",
+          ["Work out each one.", "Circle every 7."], "Frame: “It has a factor of 1, so the product is 7.”", "Highlight each 1.",
+          "Circling 7 + 1. Response: “Is that × or +?”", tell="“Check every calculation.”"),
+        N("In this problem we compare 250 × 1 and 250 × 0.", "★★ 250 × 1 = 250 and 250 × 0 = 0. 250 is greater.", ["250 × 1 = 250.", "250 × 0 = 0.", "Circle a)."],
+          "Frame: “___ is greater because ___.”", "Forced choice: “Is it 250 or 0?”", "Circling c). Response: “250 groups of nothing. How many?”",
+          tell="“Find each product first.”"),
+        N("In this problem we multiply 4 cards.", "★★★ The 1s do not change the number, so 5 × 1 × 1 × 6 = 5 × 6 = 30.", ["Is there a 0? No.", "Cover the 1s.", "5 × 6 = 30."],
+          "Frame: “The 1s do not change the number, so ___.”", "Cover the 1 cards with a finger.", "Writing 0 or 13 (adds). Response: “Is there a 0? What does × 1 do?”",
+          tell="“Look for a 0 or a 1 first.”", reveals="Uses a × 1 = a in a chain."),
     ],
     "exit": [
         N("In this problem we multiply by 1 and 0.", "11 lots of 1 = 11. 11 lots of 0 = 0.", ["× 1: 11.", "× 0: 0."], "Read the question aloud.",
@@ -231,7 +258,8 @@ _TOOLS = {
     "wedo": [[EQG(6, 1)], [EQG(8, 0)], [EQG(9, 0)], [EQG(379, 0), EQG(1, 7)]],
     "youdo": [[EQG(5, 1)], [EQG(3, 1), EQG(1, 9), EQG(7, 0)], [{"k": "equalgroups", "groups": 1, "each": "?", "total": 14, "answer": 14}, {"k": "equalgroups", "groups": 12, "each": "?", "total": 0, "answer": 0}],
               [EQG(95, 0), EQG(0, 16)], [{"k": "equalgroups", "groups": 37, "each": "?", "total": 0, "answer": 0}, {"k": "equalgroups", "groups": 25, "each": "?", "total": 25, "answer": 1}],
-              [EQG(1, 8), NL(0, 10, [[8, 9, "+1"]])], [ARR(3, 6), ARR(6, 8)], [EQG(3, 0)]],
+              [EQG(1, 8), NL(0, 10, [[8, 9, "+1"]])], [ARR(3, 6), ARR(6, 8)], [EQG(3, 0)],
+              [EQG(6, 0)], [EQG(6, 1), EQG(1, 4), EQG(0, 8)], [EQG(7, 1), EQG(1, 7), EQG(7, 0)], [EQG(250, 0), EQG(1, 250)], [ARR(5, 1), ARR(5, 6)]],
     "exit": [[EQG(11, 1), EQG(11, 0)], [EQG(15, 0)]],
 }
 S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
@@ -259,7 +287,12 @@ _SUP = {
               S(["37 plates: what goes on each to make 0? Nothing: 0.", "25 plates: what goes on each to make 25? 1."], ["Write 37 × 0 = 0 and 25 × 1 = 25."], "“Product 0: b is 0. Same number: b is 1.”", "Forced choice: 0 or 1.", _TOOLS["youdo"][4]),
               S(["Put 1 plate with 8 cubes.", "Count: 8, not 9."], ["Draw 1 circle with 8 dots.", "Draw 8 + 1 on a number line: that is 9."], "“1 × 8 is 1 group of 8. Eva added.”", "Compare + 1 and × 1 side by side.", _TOOLS["youdo"][5]),
               S(["Write 3, 6, 8 on cards for each side.", "Match the cards with string."], ["Draw lines from each factor on the left to the same factor on the right."], "“Same factors, grouped in a different way: same product.”", "Do not work it out: match.", _TOOLS["youdo"][6]),
-              S(["Put the 6 cards in a row.", "Cover all but the 0.", "Any number × 0 = 0."], ["Circle the 0 card.", "Write: a factor is 0, so the product is 0."], "“If one factor is 0, the product is 0.”", "Start with 3 × 0, then add more cards.", _TOOLS["youdo"][7])],
+              S(["Put the 6 cards in a row.", "Cover all but the 0.", "Any number × 0 = 0."], ["Circle the 0 card.", "Write: a factor is 0, so the product is 0."], "“If one factor is 0, the product is 0.”", "Start with 3 × 0, then add more cards.", _TOOLS["youdo"][7]),
+              G0(6),
+              S(["6 plates of 1 cube, 1 plate of 4 cubes, 0 plates of 8.", "Count each."], ["Draw each one with circles and dots."], "“× 1: the other factor. × 0: 0.”", "Look for the 1 or the 0 first.", _TOOLS["youdo"][9]),
+              S(["Model each one with plates and cubes.", "Which ones have 7 cubes in all?"], ["Write the product next to each.", "Circle each 7."], "“A factor of 1 keeps the other number.”", "The 1 can be first or second.", _TOOLS["youdo"][10]),
+              S(["Show 1 big pile for 250 × 1.", "Show nothing for 250 × 0.", "Which has more?"], ["Write 250 × 1 = 250 and 250 × 0 = 0.", "Compare 250 and 0."], "“250 groups of nothing is still nothing.”", "Forced choice: “Is it 250 or 0?”", _TOOLS["youdo"][11]),
+              S(["Put the 4 cards in a row.", "Take away the 1 cards.", "5 × 6 = 30."], ["Cross out each 1 card.", "Draw 5 rows of 6 dots: 30."], "“× 1 does not change the number.”", "Do 5 × 1 = 5 first, then 5 × 1 = 5, then 5 × 6.", _TOOLS["youdo"][12])],
     "exit": [S(["Use plates and cubes."], ["Draw circles and dots."], "“× 1: the same number. × 0: 0.”", "Exit ticket: support only after the student tries alone.", _TOOLS["exit"][0]),
              S(["Use empty plates."], ["Draw 15 empty circles."], "“15 lots of 0 = 0.”", "Exit ticket: support only after the student tries alone.", _TOOLS["exit"][1])],
 }
@@ -331,6 +364,11 @@ set_best(L, {
         [{"k": "equalgroups", "groups": 1, "each": 8, "total": 8}, {"k": "array", "rows": 1, "cols": 8, "showTotal": True}, {"k": "countingstick", "step": 8}],
         [{"k": "array", "rows": 3, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [3]}, {"k": "multchart", "col": 6, "hit": [3, 6]}],
         [{"k": "equalgroups", "groups": 3, "each": 0, "total": 0}, {"k": "array", "rows": 3, "cols": 0, "showTotal": True}, {"k": "countingstick", "step": 0}],
+        [{"k": "equalgroups", "groups": 6, "each": 0, "total": 0}, {"k": "array", "rows": 6, "cols": 0, "showTotal": True}, {"k": "countingstick", "step": 0}],
+        [{"k": "equalgroups", "groups": 6, "each": 1, "total": 6}, {"k": "array", "rows": 6, "cols": 1, "showTotal": True}, {"k": "countingstick", "step": 1}],
+        [{"k": "equalgroups", "groups": 7, "each": 1, "total": 7}, {"k": "array", "rows": 1, "cols": 7, "showTotal": True}, {"k": "multchart", "col": 1, "hit": [7, 1]}],
+        [{"k": "equalgroups", "groups": 250, "each": 0, "total": 0}, {"k": "countingstick", "step": 0}, {"k": "barmodel", "mode": "group", "total": 0, "groups": 250, "each": 0}],
+        [{"k": "array", "rows": 5, "cols": 6, "showTotal": True}, {"k": "countingstick", "step": 6, "ask": [5]}, {"k": "multchart", "col": 6, "hit": [5, 6]}],
     ],
     "exit": [
         [{"k": "equalgroups", "groups": 11, "each": 1, "total": 11}, {"k": "array", "rows": 11, "cols": 1, "showTotal": True}, {"k": "countingstick", "step": 1}],
@@ -369,6 +407,11 @@ set_support_tools(L, {
         ({"k": "equalgroups", "groups": 1, "each": 8, "total": 8}, {"k": "numberline", "from": 0, "to": 10, "step": 1, "jumps": [[8, 9, "+1"]]}),
         ({"k": "perimeter", "sides": [6, 3, 6, 3], "show": "perimeter", "units": "cm"}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}),
         ({"k": "equalgroups", "groups": 3, "each": 0, "total": 0}, {"k": "array", "rows": 3, "cols": 0, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 6, "each": 0, "total": 0}, {"k": "equalgroups", "groups": 6, "each": 0, "total": 0}),
+        ({"k": "equalgroups", "groups": 6, "each": 1, "total": 6}, {"k": "equalgroups", "groups": 6, "each": 1, "total": 6}),
+        ({"k": "equalgroups", "groups": 7, "each": 1, "total": 7}, {"k": "array", "rows": 1, "cols": 7, "showTotal": True}),
+        ({"k": "equalgroups", "groups": 250, "each": 0, "total": 0}, {"k": "countingstick", "step": 0}),
+        ({"k": "array", "rows": 5, "cols": 6, "showTotal": True}, {"k": "array", "rows": 5, "cols": 6, "showTotal": True}),
     ],
     "exit": [
         ({"k": "equalgroups", "groups": 11, "each": 1, "total": 11}, {"k": "equalgroups", "groups": 11, "each": 1, "total": 11}),

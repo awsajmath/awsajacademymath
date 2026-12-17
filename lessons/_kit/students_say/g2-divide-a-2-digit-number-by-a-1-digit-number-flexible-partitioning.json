@@ -3,7 +3,7 @@
  "scripts": {
   "09955e5dc2": "*Multiply* is equal groups. / 4 groups of 5. | 5, 10, 15, [20]. / 5 × 4 = [20].",
   "aafd95954d": "*Half* means / 2 equal parts. | 18 is 9 and 9. / Half of 18 is [9].",
-  "218a372a66": "Tens with tens, / *ones with ones*. | 30 + 20 = [50]. / 4 + 5 = [9]. / 34 + 25 = [59].",
+  "6cf933233b": "*Ones with ones*, / tens with tens. | 4 + 5 = [9]. / 30 + 20 = [50]. / 34 + 25 = [59].",
   "28a61fd659": "*Subtract undoes add*. / 60 + 26 = 86. | 86 − [26] = 60.",
   "4ef781d928": "*Multiples* of 3 / are in the 3 times table. | [12], [18] and [30] / are multiples of 3. / 20 is [not].",
   "84b187f011": "*Divide* is sharing equally. / 12 into 3 groups. | 12 ÷ 3 = [4].",
@@ -15,7 +15,7 @@
   "4b922cf131": "30 and 18 / are *multiples* of 3. | 30 ÷ 3 = [10]. / 18 ÷ 3 = [6]. / 48 ÷ 3 = [16].",
   "b893d356ac": "72 is 40 / and *another multiple* of 4. | 72 − 40 = [32]. / 10 + 8 = [18]. / 72 ÷ 4 = [18].",
   "5faadc2536": "*Both parts* must be / multiples of 3. | 30 and 24. / I circle [b]. / 10 + 8 = [18].",
-  "48859c63ed": "70 and 8 are *not* / multiples of 3. | Tiny is [false]. / 60 and 18. / 20 + 6 = [26].",
+  "48859c63ed": "70 and 8 are *not* / multiples of 3. | Tiny is [not right]. / 60 and 18. / 20 + 6 = [26].",
   "05da38c670": "30 and 15 / are *multiples* of 3. | 30 ÷ 3 = [10]. / 15 ÷ 3 = [5]. / 45 ÷ 3 = [15].",
   "b15ca0c0f5": "40 and 16 / are *multiples* of 4. | 40 ÷ 4 = [10]. / 16 ÷ 4 = [4]. / 56 ÷ 4 = [14].",
   "716a6ed961": "*Both parts* must be / multiples of 4. | 40 and 24, [b]. / 32 and 32, [c]. / 64 ÷ 4 = [16].",

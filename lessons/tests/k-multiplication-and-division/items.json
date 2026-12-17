@@ -3,7 +3,7 @@
  "unit": "K.OA.3",
  "name": "Multiplication and Division",
  "grade": "K",
- "strand": "Multiplication, Division, Operations",
+ "strand": "Multiplication and Division",
  "slug": "k-multiplication-and-division",
  "ways": [
   "Student online",
@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W17",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "K_Count_in_10s",
@@ -42,7 +42,7 @@
     {
      "id": "K_Make_doubles",
      "title": "Make doubles",
-     "week": "W17",
+     "week": "W29",
      "codes": [
       "K.OA.A.1",
       "1.OA.C.6"
@@ -64,7 +64,7 @@
       "level": "WARN",
       "where": "K.OA.3 Standard pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Count_in_10s as the lesson has it"
+      "msg": "no number to change: You Do 2 of K_Count_in_10s as the lesson has it"
      },
      {
       "level": "WARN",
@@ -82,13 +82,13 @@
       "level": "WARN",
       "where": "K.OA.3 Standard post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Count_in_10s as the lesson has it"
+      "msg": "no number to change: You Do 3 of K_Count_in_10s as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.OA.3 Standard post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Count_in_10s as the lesson has it"
+      "msg": "no number to change: You Do 4 of K_Count_in_10s as the lesson has it"
      },
      {
       "level": "WARN",
@@ -109,7 +109,7 @@
      "name": "Pre-assessment",
      "paper": "k-multiplication-and-division/standard-pre.pdf",
      "key": "k-multiplication-and-division/standard-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 4,
      "items": [
       {
@@ -138,7 +138,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-pre-1.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-pre-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -158,33 +158,33 @@
        ],
        "review": false,
        "ccss_label": "K.CC.A.1",
-       "prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
-       "form_prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
-       "form": "as on paper",
+       "prompt": "How many apples?",
+       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ in all. Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "Yes",
+       "answer": "2; 20",
        "accept": [
-        "Yes",
-        "yes"
+        "2; 20",
+        "2, 20"
        ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. 6, 16, 26, 36, 46: the ones digit stays 6.",
+       "paper_answer": "20 in all",
+       "answer_full": "2 groups of 10. 20 in all.",
        "points": 1,
-       "help": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": "Yes No",
+       "answer_line": "There are ___ groups of 10. There are ___ in all.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-pre-2.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-pre-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
         "url": "/lessons/k-count-in-10s/",
         "week": "W08",
-        "problem": "Exit ticket 2",
-        "helper": "trk"
+        "problem": "You Do 2",
+        "helper": "trays"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -215,12 +215,12 @@
        "answer_line": "Double 2 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-pre-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-pre-3.png",
        "source_lesson": {
         "id": "K_Make_doubles",
         "title": "Make doubles",
         "url": "/lessons/k-make-doubles/",
-        "week": "W17",
+        "week": "W29",
         "problem": "Exit ticket 1",
         "helper": "arrow_pair"
        },
@@ -240,10 +240,10 @@
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "10.; 10",
+       "answer": "10; 10",
        "accept": [
-        "10.; 10",
-        "10., 10"
+        "10; 10",
+        "10, 10"
        ],
        "paper_answer": "5 + 5 = 10",
        "answer_full": "5 + 5 = 10. Double 5 is 10.",
@@ -254,69 +254,32 @@
        "answer_line": "5 + 5 = ___ Double 5 is ___ .",
        "scoring": "teacher",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-pre-4.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-pre-4.png",
        "source_lesson": {
         "id": "K_Make_doubles",
         "title": "Make doubles",
         "url": "/lessons/k-make-doubles/",
-        "week": "W17",
+        "week": "W29",
         "problem": "Exit ticket 2",
         "helper": "TF2"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
       }
-     ]
+     ],
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 6"
     },
     "post": {
      "name": "Post-assessment",
      "paper": "k-multiplication-and-division/standard-post.pdf",
      "key": "k-multiplication-and-division/standard-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 4,
      "items": [
       {
        "id": "K_OA_3-standard-post-1",
        "n": 1,
-       "ccss": [
-        "K.CC.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.1",
-       "prompt": "How many apples?",
-       "form_prompt": "How many apples? There are (a) ___ groups of 10. There are (b) ___ in all. Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2; 20",
-       "accept": [
-        "2; 20",
-        "2, 20"
-       ],
-       "paper_answer": "20 in all",
-       "answer_full": "2 groups of 10. 20 in all.",
-       "points": 1,
-       "help": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"How many apples?\" Point to the picture. Read the answer line: \"There are blank groups of 10. There are blank in all.\". The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "There are ___ groups of 10. There are ___ in all.",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-post-1.png",
-       "source_lesson": {
-        "id": "K_Count_in_10s",
-        "title": "Count in 10s",
-        "url": "/lessons/k-count-in-10s/",
-        "week": "W08",
-        "problem": "You Do 2",
-        "helper": "trays"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_OA_3-standard-post-2",
-       "n": 2,
        "ccss": [
         "K.CC.A.1"
        ],
@@ -341,7 +304,7 @@
        "answer_line": "I have ___ full ten frames. I have ___ in total.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-post-2.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-post-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -349,6 +312,44 @@
         "week": "W08",
         "problem": "You Do 3",
         "helper": "tfn"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_OA_3-standard-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
+       "prompt": "Complete the number track.",
+       "form_prompt": "Complete the number track. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "30, 40, 50",
+       "answer_full": "30, 40, 50",
+       "points": 1,
+       "help": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Complete the number track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-post-2.png",
+       "source_lesson": {
+        "id": "K_Count_in_10s",
+        "title": "Count in 10s",
+        "url": "/lessons/k-count-in-10s/",
+        "week": "W08",
+        "problem": "You Do 4",
+        "helper": "trk"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -379,12 +380,12 @@
        "answer_line": "Double 2 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-post-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-post-3.png",
        "source_lesson": {
         "id": "K_Make_doubles",
         "title": "Make doubles",
         "url": "/lessons/k-make-doubles/",
-        "week": "W17",
+        "week": "W29",
         "problem": "You Do 1",
         "helper": "arrow_pair"
        },
@@ -417,12 +418,12 @@
        "answer_line": "Double 4 is ___ .",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-standard-post-4.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-standard-post-4.png",
        "source_lesson": {
         "id": "K_Make_doubles",
         "title": "Make doubles",
         "url": "/lessons/k-make-doubles/",
-        "week": "W17",
+        "week": "W29",
         "problem": "You Do 2",
         "helper": "arrow_pair"
        },
@@ -436,7 +437,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W17",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "K_Count_in_10s",
@@ -463,31 +464,31 @@
       "level": "WARN",
       "where": "K.OA.3 Priority pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Count_in_10s as the lesson has it"
+      "msg": "no number to change: You Do 2 of K_Count_in_10s as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.OA.3 Priority pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Count_in_10s as the lesson has it"
+      "msg": "no number to change: You Do 3 of K_Count_in_10s as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.OA.3 Priority post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Count_in_10s as the lesson has it"
+      "msg": "no number to change: You Do 4 of K_Count_in_10s as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.OA.3 Priority post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of K_Count_in_10s as the lesson has it"
+      "msg": "no number to change: You Do 5 of K_Count_in_10s as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.OA.3 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Count_in_10s as the lesson has it"
+      "msg": "no number to change: You Do 7 of K_Count_in_10s as the lesson has it"
      }
     ]
    },
@@ -496,7 +497,7 @@
      "name": "Pre-assessment",
      "paper": "k-multiplication-and-division/priority-pre.pdf",
      "key": "k-multiplication-and-division/priority-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 3,
      "items": [
       {
@@ -525,7 +526,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-pre-1.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-pre-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -540,45 +541,6 @@
       {
        "id": "K_OA_3-priority-pre-2",
        "n": 2,
-       "ccss": [
-        "K.CC.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.1",
-       "prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
-       "form_prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Yes",
-       "accept": [
-        "Yes",
-        "yes"
-       ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. 6, 16, 26, 36, 46: the ones digit stays 6.",
-       "points": 1,
-       "help": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "Yes No",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-pre-2.png",
-       "source_lesson": {
-        "id": "K_Count_in_10s",
-        "title": "Count in 10s",
-        "url": "/lessons/k-count-in-10s/",
-        "week": "W09",
-        "problem": "Exit ticket 2",
-        "helper": "trk"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_OA_3-priority-pre-3",
-       "n": 3,
        "ccss": [
         "K.CC.A.1"
        ],
@@ -603,7 +565,7 @@
        "answer_line": "There are ___ groups of 10. There are ___ in all.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-pre-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-pre-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -614,19 +576,10 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      }
-     ]
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "k-multiplication-and-division/priority-post.pdf",
-     "key": "k-multiplication-and-division/priority-post-key.pdf",
-     "pages": 2,
-     "minutes": 3,
-     "items": [
+      },
       {
-       "id": "K_OA_3-priority-post-1",
-       "n": 1,
+       "id": "K_OA_3-priority-pre-3",
+       "n": 3,
        "ccss": [
         "K.CC.A.1"
        ],
@@ -651,7 +604,7 @@
        "answer_line": "I have ___ full ten frames. I have ___ in total.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-post-1.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-pre-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -662,10 +615,21 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
+      }
+     ],
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 5"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "k-multiplication-and-division/priority-post.pdf",
+     "key": "k-multiplication-and-division/priority-post-key.pdf",
+     "pages": 2,
+     "minutes": 3,
+     "items": [
       {
-       "id": "K_OA_3-priority-post-2",
-       "n": 2,
+       "id": "K_OA_3-priority-post-1",
+       "n": 1,
        "ccss": [
         "K.CC.A.1"
        ],
@@ -689,13 +653,52 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-post-2.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-post-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
         "url": "/lessons/k-count-in-10s/",
         "week": "W09",
         "problem": "You Do 4",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_OA_3-priority-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
+       "prompt": "Count back in 10s. Complete the track.",
+       "form_prompt": "Count back in 10s. Complete the track. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "50; 30; 10",
+       "accept": [
+        "50; 30; 10",
+        "50, 30, 10"
+       ],
+       "paper_answer": "50, 30, 10",
+       "answer_full": "50, 30, 10",
+       "points": 1,
+       "help": "Say: \"Count back in 10s. Complete the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count back in 10s. Complete the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-post-2.png",
+       "source_lesson": {
+        "id": "K_Count_in_10s",
+        "title": "Count in 10s",
+        "url": "/lessons/k-count-in-10s/",
+        "week": "W09",
+        "problem": "You Do 5",
         "helper": "trk"
        },
        "how": "as in the lesson, no number to change",
@@ -709,32 +712,32 @@
        ],
        "review": false,
        "ccss_label": "K.CC.A.1",
-       "prompt": "Count back in 10s. Complete the track.",
-       "form_prompt": "Count back in 10s. Complete the track.",
+       "prompt": "Tom has these bags of balloons. Tom needs 40 balloons. Does Tom have enough?",
+       "form_prompt": "Tom has these bags of balloons. Tom needs 40 balloons. Does Tom have enough? Yes No Tom has ___ balloons.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "50, 30, 10",
+       "answer": "50",
        "accept": [
-        "50, 30, 10"
+        "50"
        ],
-       "paper_answer": "50, 30, 10",
-       "answer_full": "50, 30, 10",
+       "paper_answer": "Yes",
+       "answer_full": "Yes. 10, 20, 30, 40, 50. Tom has 50.",
        "points": 1,
-       "help": "Say: \"Count back in 10s. Complete the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count back in 10s. Complete the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Tom has these bags of balloons. Tom needs 40 balloons. Does Tom have enough?\" Point to the picture. Read the answer line: \"Yes No Tom has blank balloons.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Tom has these bags of balloons. Tom needs 40 balloons. Does Tom have enough?\" Point to the picture. Read the answer line: \"Yes No Tom has blank balloons.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Yes No Tom has ___ balloons.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-priority-post-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-priority-post-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
         "url": "/lessons/k-count-in-10s/",
         "week": "W09",
-        "problem": "You Do 5",
-        "helper": "trk"
+        "problem": "You Do 7",
+        "helper": "packs10"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -746,7 +749,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W17",
+   "test_week": "W29",
    "lessons": [
     {
      "id": "K_Count_in_10s",
@@ -773,31 +776,31 @@
       "level": "WARN",
       "where": "K.OA.3 Essential pre 2",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of K_Count_in_10s as the lesson has it"
+      "msg": "no number to change: You Do 2 of K_Count_in_10s as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.OA.3 Essential pre 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of K_Count_in_10s as the lesson has it"
+      "msg": "no number to change: You Do 3 of K_Count_in_10s as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.OA.3 Essential post 1",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of K_Count_in_10s as the lesson has it"
+      "msg": "no number to change: You Do 4 of K_Count_in_10s as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.OA.3 Essential post 2",
       "rule": "numbers",
-      "msg": "no number to change: You Do 4 of K_Count_in_10s as the lesson has it"
+      "msg": "no number to change: You Do 5 of K_Count_in_10s as the lesson has it"
      },
      {
       "level": "WARN",
       "where": "K.OA.3 Essential post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 5 of K_Count_in_10s as the lesson has it"
+      "msg": "no number to change: You Do 7 of K_Count_in_10s as the lesson has it"
      }
     ]
    },
@@ -806,7 +809,7 @@
      "name": "Pre-assessment",
      "paper": "k-multiplication-and-division/essential-pre.pdf",
      "key": "k-multiplication-and-division/essential-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 3,
      "items": [
       {
@@ -835,7 +838,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-pre-1.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-pre-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -850,45 +853,6 @@
       {
        "id": "K_OA_3-essential-pre-2",
        "n": 2,
-       "ccss": [
-        "K.CC.A.1"
-       ],
-       "review": false,
-       "ccss_label": "K.CC.A.1",
-       "prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
-       "form_prompt": "Sam starts at 6 and counts in 10s. Will Sam say 26?",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "Yes",
-       "accept": [
-        "Yes",
-        "yes"
-       ],
-       "paper_answer": "Yes",
-       "answer_full": "Yes. 6, 16, 26, 36, 46: the ones digit stays 6.",
-       "points": 1,
-       "help": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Sam starts at 6 and counts in 10s. Will Sam say 26?\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "model_boxes": false,
-       "answer_line": "Yes No",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-pre-2.png",
-       "source_lesson": {
-        "id": "K_Count_in_10s",
-        "title": "Count in 10s",
-        "url": "/lessons/k-count-in-10s/",
-        "week": "W09",
-        "problem": "Exit ticket 2",
-        "helper": "trk"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "K_OA_3-essential-pre-3",
-       "n": 3,
        "ccss": [
         "K.CC.A.1"
        ],
@@ -913,7 +877,7 @@
        "answer_line": "There are ___ groups of 10. There are ___ in all.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-pre-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-pre-2.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -924,19 +888,10 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      }
-     ]
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "k-multiplication-and-division/essential-post.pdf",
-     "key": "k-multiplication-and-division/essential-post-key.pdf",
-     "pages": 2,
-     "minutes": 3,
-     "items": [
+      },
       {
-       "id": "K_OA_3-essential-post-1",
-       "n": 1,
+       "id": "K_OA_3-essential-pre-3",
+       "n": 3,
        "ccss": [
         "K.CC.A.1"
        ],
@@ -961,7 +916,7 @@
        "answer_line": "I have ___ full ten frames. I have ___ in total.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-post-1.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-pre-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
@@ -972,10 +927,21 @@
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
-      },
+      }
+     ],
+     "part1_items": 2,
+     "paper_numbers": "Part 1: 1 to 2; Part 2 (these items): 3 to 5"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "k-multiplication-and-division/essential-post.pdf",
+     "key": "k-multiplication-and-division/essential-post-key.pdf",
+     "pages": 2,
+     "minutes": 3,
+     "items": [
       {
-       "id": "K_OA_3-essential-post-2",
-       "n": 2,
+       "id": "K_OA_3-essential-post-1",
+       "n": 1,
        "ccss": [
         "K.CC.A.1"
        ],
@@ -999,13 +965,52 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-post-2.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-post-1.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
         "url": "/lessons/k-count-in-10s/",
         "week": "W09",
         "problem": "You Do 4",
+        "helper": "trk"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {}
+      },
+      {
+       "id": "K_OA_3-essential-post-2",
+       "n": 2,
+       "ccss": [
+        "K.CC.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.CC.A.1",
+       "prompt": "Count back in 10s. Complete the track.",
+       "form_prompt": "Count back in 10s. Complete the track. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "50; 30; 10",
+       "accept": [
+        "50; 30; 10",
+        "50, 30, 10"
+       ],
+       "paper_answer": "50, 30, 10",
+       "answer_full": "50, 30, 10",
+       "points": 1,
+       "help": "Say: \"Count back in 10s. Complete the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count back in 10s. Complete the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-post-2.png",
+       "source_lesson": {
+        "id": "K_Count_in_10s",
+        "title": "Count in 10s",
+        "url": "/lessons/k-count-in-10s/",
+        "week": "W09",
+        "problem": "You Do 5",
         "helper": "trk"
        },
        "how": "as in the lesson, no number to change",
@@ -1019,32 +1024,32 @@
        ],
        "review": false,
        "ccss_label": "K.CC.A.1",
-       "prompt": "Count back in 10s. Complete the track.",
-       "form_prompt": "Count back in 10s. Complete the track.",
+       "prompt": "Tom has these bags of balloons. Tom needs 40 balloons. Does Tom have enough?",
+       "form_prompt": "Tom has these bags of balloons. Tom needs 40 balloons. Does Tom have enough? Yes No Tom has ___ balloons.",
        "form": "as on paper",
-       "kind": "text",
+       "kind": "number",
        "choices": [],
-       "answer": "50, 30, 10",
+       "answer": "50",
        "accept": [
-        "50, 30, 10"
+        "50"
        ],
-       "paper_answer": "50, 30, 10",
-       "answer_full": "50, 30, 10",
+       "paper_answer": "Yes",
+       "answer_full": "Yes. 10, 20, 30, 40, 50. Tom has 50.",
        "points": 1,
-       "help": "Say: \"Count back in 10s. Complete the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Count back in 10s. Complete the track.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Tom has these bags of balloons. Tom needs 40 balloons. Does Tom have enough?\" Point to the picture. Read the answer line: \"Yes No Tom has blank balloons.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Tom has these bags of balloons. Tom needs 40 balloons. Does Tom have enough?\" Point to the picture. Read the answer line: \"Yes No Tom has blank balloons.\". The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "Yes No Tom has ___ balloons.",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/k-multiplication-and-division/paper/K_OA_3-essential-post-3.png",
+       "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-essential-post-3.png",
        "source_lesson": {
         "id": "K_Count_in_10s",
         "title": "Count in 10s",
         "url": "/lessons/k-count-in-10s/",
         "week": "W09",
-        "problem": "You Do 5",
-        "helper": "trk"
+        "problem": "You Do 7",
+        "helper": "packs10"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1053,5 +1058,152 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [
+   "PK"
+  ],
+  "mode": "Small group read-aloud (PK4 to Grade 1): read each Part 1 question aloud to a small group, point to the picture, and record what each child says, points to or writes. Stop a child by the stop rule.",
+  "stop_rule": "Stop rule: start at Section A (PK4) and climb one section (one grade) at a time. For each key skill, stop after 2 grades missed in a row. The student's level on that skill is the last grade answered right before the stop (both of the 2 lowest wrong: below PK4; teach the skill's first rung). All right: ready for the unit's grade on that skill. A skill with no question at a grade (the grid says skipped) skips that grade: it does not count as missed. Each question sits in the section of its own CCSS grade.",
+  "thin": true,
+  "notes": [],
+  "none_why": null,
+  "skills": [
+   {
+    "n": 1,
+    "key_lesson": "K_Count_in_10s",
+    "key_title": "Count in 10s",
+    "key_slug": "k-count-in-10s",
+    "ccss": [
+     "K.CC.A.1"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-grouping",
+      "lesson": "PK_Grouping",
+      "title": "Grouping"
+     }
+    }
+   },
+   {
+    "n": 2,
+    "key_lesson": "K_Make_doubles",
+    "key_title": "Make doubles",
+    "key_slug": "k-make-doubles",
+    "ccss": [
+     "K.OA.A.1"
+    ],
+    "rungs": {
+     "PK": {
+      "slug": "pk-play-with-and-build-doubles",
+      "lesson": "PK_Play_with_and_build_doubles",
+      "title": "Play with and build doubles"
+     }
+    }
+   }
+  ],
+  "gate": {
+   "fail": 0,
+   "warn": 2,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "K.OA.3 Part 1 1",
+     "rule": "numbers",
+     "msg": "no number to change: You Do 1 of PK_Grouping as the lesson has it"
+    },
+    {
+     "level": "WARN",
+     "where": "K.OA.3 Part 1 2",
+     "rule": "numbers",
+     "msg": "no number to change: Exit ticket 1 of PK_Play_with_and_build_doubles as the lesson has it"
+    }
+   ]
+  },
+  "items": [
+   {
+    "id": "K_OA_3-part1-PK-1",
+    "n": 1,
+    "ccss": [
+     "K.OA.A.1"
+    ],
+    "review": false,
+    "ccss_label": "K.OA.A.1",
+    "prompt": "Draw 2 raisins on each cookie.",
+    "form_prompt": "Draw 2 raisins on each cookie. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+    "form": "paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "1",
+    "accept": [
+     "1"
+    ],
+    "paper_answer": "2 raisins on each of the 3 cookies",
+    "answer_full": "2 raisins on each of the 3 cookies (6 raisins)",
+    "points": 1,
+    "help": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "read_aloud": "Say: \"Draw 2 raisins on each cookie.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-part1-PK-1.png",
+    "source_lesson": {
+     "id": "PK_Grouping",
+     "title": "Grouping",
+     "url": "/lessons/pk-grouping/",
+     "week": "W00",
+     "problem": "You Do 1",
+     "helper": "_w"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 1,
+    "rung": "pk-grouping"
+   },
+   {
+    "id": "K_OA_3-part1-PK-2",
+    "n": 2,
+    "ccss": [
+     "K.OA.A.1"
+    ],
+    "review": false,
+    "ccss_label": "K.OA.A.1",
+    "prompt": "Double 4. Draw 4 more counters. Circle how many.",
+    "form_prompt": "Double 4. Draw 4 more counters. Circle how many.",
+    "form": "as on paper",
+    "kind": "number",
+    "choices": [],
+    "answer": "8",
+    "accept": [
+     "8"
+    ],
+    "paper_answer": "8",
+    "answer_full": "8 (in the middle): 4 and 4 make 8. “Double 4 is 8.”",
+    "points": 1,
+    "help": "Say: \"Double 4. Draw 4 more counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "read_aloud": "Say: \"Double 4. Draw 4 more counters. Circle how many.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+    "model_boxes": false,
+    "answer_line": null,
+    "scoring": "auto",
+    "picture": true,
+    "image": "/lessons/tests/k-multiplication-and-division/img/K_OA_3-part1-PK-2.png",
+    "source_lesson": {
+     "id": "PK_Play_with_and_build_doubles",
+     "title": "Play with and build doubles",
+     "url": "/lessons/pk-play-with-and-build-doubles/",
+     "week": "W00",
+     "problem": "Exit ticket 1",
+     "helper": "stack"
+    },
+    "how": "as in the lesson, no number to change",
+    "numbers_changed": {},
+    "grade": "PK",
+    "skill": 2,
+    "rung": "pk-play-with-and-build-doubles"
+   }
+  ]
  }
 }

@@ -13,7 +13,7 @@
   "87695e429c": "A scale drawing / changes *both sides* / the same way. | A is 3 by 2. / B is 6 by 4. / [B] is the scale drawing.",
   "ca8f709cd7": "Each square / *represents* 5 m. | 4 × 5 = [20] m. / 3 × 5 = [15] m.",
   "ef833038b1": "Each square / *represents* 3 cm. | 30 ÷ 3 = [10]. / 6 ÷ 3 = [2]. / [10] squares by [2] squares.",
-  "81bb6bc80d": "*Turning* keeps the shape. / Both sides are × 2. | A is 3 by 1. / B is 6 by 2. / Tiny is [false].",
+  "81bb6bc80d": "*Turning* keeps the shape. / Both sides are × 2. | 3 by 1 / is now 6 by 2. / It is [false].",
   "0491c18024": "I divide 12 / by *each scale*. | 12 ÷ 3 = [4]. / 12 ÷ 4 = [3]. / 12 ÷ 12 = [1].",
   "4e69a5cc79": "Each square / *represents* 4 m. | 5 × 4 = [20]. / I circle [b) 20 m].",
   "4fc8199be4": "Each square / *represents* 2 cm. | 10 ÷ 2 = [5] squares.",
@@ -24,7 +24,7 @@
   "1d77645388": "Each square / *represents* 5 cm. | 15 ÷ 5 = [3]. / [3] squares on each side.",
   "02365da51d": "Each square / *represents* 10 m. | 6 × 10 = [60] m.",
   "85f159deeb": "A scale drawing / changes *both sides* / the same way. | [B], [C] and [E] / are scale drawings. / [D] is stretched.",
-  "0d2152a328": "Each square / *represents* 2 m. / Half squares are fine. | 3 ÷ 2 is / [1 and 1 half] squares. / Tiny is [false].",
+  "0d2152a328": "*Half squares* are fine. | 3 ÷ 2 is / [1 and 1 half] squares. / It is [false].",
   "567303ce40": "Each square / *represents* 2 m. | 6 × 2 = [12] m. / 4 × 2 = [8] m."
  }
 }

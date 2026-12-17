@@ -27,12 +27,13 @@
   const siteRoot = new URL('../../', location.href);
 
   let P, el, decks = null, warmPaper = null, exitPaper = null;
-  // the lesson's slides, part by part (the title and Extra Practice have no dot)
+  // the lesson's slides, part by part (the title has no dot). Extra Practice is the last part, with a dot per slide
+  // (Tim, 15 Dec: its slides were hidden after the exit ticket, and the "Practice: coming" pill did not open them)
   function plan() {
-    const out = PARTS.map(n => ({ name: n, idx: [], col: COL[n] }));
+    const out = PARTS.concat(['Extra Practice']).map(n => ({ name: n, idx: [], col: COL[n] || '#C0392B', xp: n === 'Extra Practice' }));
     (P.slides || []).forEach((s, i) => {
-      const sec = FOLD[s.dataset.sec] || s.dataset.sec;
-      if (/Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '')) return;
+      let sec = FOLD[s.dataset.sec] || s.dataset.sec;
+      if (/Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '')) sec = 'Extra Practice';
       const part = out.find(p => p.name === sec); if (!part) return;
       part.idx.push(i);
       const bar = s.querySelector('.bar'); if (bar && part.idx.length === 1) { const c = getComputedStyle(bar).backgroundColor; if (c && !/rgba\(0, 0, 0, 0\)|transparent/.test(c)) part.col = c; }
@@ -56,6 +57,9 @@
   function sheetOfSlide(i) {
     const toc = (window.AwsajNav && window.AwsajNav.toc) || [], items = [].concat(...toc.map(pt => pt.items || []));
     const it = items.find(x => x.slide === i && x.sheet); if (it) return it.sheet;
+    // an Extra Practice slide: its problem on the Extra Practice pages that follow the sheet (player.js loadHtmlSheet)
+    const xi = items.find(x => x.xp && x.slide === i && x.key);
+    if (xi) return (P.sheetMap || []).find(m => m.xp && m.q === xi.key) || null;
     const s = (P.slides || [])[i], pt = toc.find(p => !p.xp && (p.slides || []).includes(i));
     const b = s && pt && s.querySelector('.badge'), n = b && (b.textContent || '').trim();
     if (!n || !/^\d+$/.test(n)) return null;
@@ -120,6 +124,7 @@
     PILLS.forEach(([k, name, ic]) => {
       const d = (decks || []).find(x => x.key === k);
       if (k === 'assessment' && !(d && d.today)) return;     // only when one is due today
+      if (k === 'practice' && !(d && d.url)) return;         // no Practice deck yet: no grey "coming" pill (Extra Practice is a lesson part)
       const sub = d && d.url ? (k === 'assessment' ? '<b class="pb-today">Today</b> · ' : '') + (d.slides ? d.slides + ' slides' : 'open') : (decks === null ? '...' : 'coming');
       h += d && d.url
         ? `<a class="pb-pill pk-${k}" href="${esc(d.url)}" title="Open the ${esc(name)} deck">${icon(ic)}<span class="pb-pt"><b>${esc(name)}</b><small>${sub}</small></span>${icon('chevron-right')}</a>`

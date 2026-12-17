@@ -33,7 +33,7 @@
    "say": "Look at our path: today we count the faces, edges and vertices of 3D shapes.",
    "ask": "What did we learn last lesson?",
    "look_for": {
-    "right": "We learned to name triangles by their sides and angles.",
+    "right": "We learned to tell if a polygon is regular or irregular.",
     "mistake": "Names today’s lesson, not last lesson."
    }
   },

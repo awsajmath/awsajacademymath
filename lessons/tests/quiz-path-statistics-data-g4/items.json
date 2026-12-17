@@ -1,0 +1,406 @@
+{
+ "about": "Weekly quiz items for the Forms generator: blank items and keys only, no student data. One quiz per week; every item has section (\"week\" or \"review\"), review_of and the source lesson. Built by lessons/_kit/render_weekly_quiz.py from lessons/_kit/assess/sequence.json. Pictures: the drawn SVG in the quiz HTML (picture_ref), no PNG cut-outs.",
+ "kind": "quiz",
+ "quiz_of": "pathway",
+ "grade": "G4",
+ "slug": "quiz-path-statistics-data-g4",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "pathway": {
+   "name": "Pathway",
+   "forms": {
+    "w01": {
+     "name": "Week 1 quiz",
+     "week": 1,
+     "unit_week": 1,
+     "block": null,
+     "subtitle": "Statistics and data pathway · review day",
+     "paper": "quiz-path-statistics-data-g4/w01.pdf",
+     "key": "quiz-path-statistics-data-g4/w01-key.pdf",
+     "html": "quiz-path-statistics-data-g4/w01.html",
+     "key_html": "quiz-path-statistics-data-g4/w01-key.html",
+     "pages": 2,
+     "minutes": 9,
+     "merged_weeks": [],
+     "sampled_out": [],
+     "left_out": [],
+     "lessons": [
+      {
+       "slug": "g4-read-and-interpret-timetables",
+       "id": "G4_Read_and_interpret_timetables",
+       "title": "Read and interpret timetables"
+      },
+      {
+       "slug": "g4-read-and-interpret-tables",
+       "id": "G4_Read_and_interpret_tables",
+       "title": "Read and interpret tables"
+      },
+      {
+       "slug": "g4-two-way-tables",
+       "id": "G4_Two_way_tables",
+       "title": "Two-way tables"
+      }
+     ],
+     "gate": {
+      "fail": 0,
+      "warn": 6,
+      "findings": [
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g4 W01 1",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g4 W01 2",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g4 W01 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g4 W01 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g4 W01 5",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-statistics-data-g4 W01 6",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       }
+      ],
+      "layout_fail": 0,
+      "layout_warn": 0
+     },
+     "items": [
+      {
+       "id": "quiz-path-statistics-data-g4-w01-1",
+       "n": 1,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take.",
+       "form_prompt": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take. The bus at ___",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "07:12",
+       "accept": [
+        "07:12"
+       ],
+       "paper_answer": "07:12",
+       "answer_full": "07:12 (it arrives at 07:35)",
+       "points": 1,
+       "help": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take.",
+       "read_aloud": "Sara must be at School by 07:40. She waits at the Sports Club. Find the latest bus she can take.",
+       "model_boxes": false,
+       "answer_line": "The bus at ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g4/w01.html",
+        "cell": "youdo-0"
+       },
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_timetables",
+        "title": "Read and interpret timetables",
+        "url": "/lessons/g4-read-and-interpret-timetables/",
+        "slug": "g4-read-and-interpret-timetables",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "sbus"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g4-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.MD.A.2"
+       ],
+       "prompt": "The 09:30 train is at the Park at 10:22. Find how long the trip from the Park to City Center takes.",
+       "form_prompt": "The 09:30 train is at the Park at 10:22. Find how long the trip from the Park to City Center takes. ___ minutes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "31",
+       "accept": [
+        "31"
+       ],
+       "paper_answer": "31",
+       "answer_full": "31 (10:22 to 10:53)",
+       "points": 1,
+       "help": "The 09:30 train is at the Park at 10:22. Find how long the trip from the Park to City Center takes. How many minutes?",
+       "read_aloud": "The 09:30 train is at the Park at 10:22. Find how long the trip from the Park to City Center takes. How many minutes?",
+       "model_boxes": false,
+       "answer_line": "___ minutes",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g4/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_timetables",
+        "title": "Read and interpret timetables",
+        "url": "/lessons/g4-read-and-interpret-timetables/",
+        "slug": "g4-read-and-interpret-timetables",
+        "week": "Week 1",
+        "problem": "You Do 5",
+        "helper": "train"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g4-w01-3",
+       "n": 3,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Find how many children saw more than 3 birds.",
+       "form_prompt": "Find how many children saw more than 3 birds. ___ children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5 (2 + 3)",
+       "points": 1,
+       "help": "Find how many children saw more than 3 birds.",
+       "read_aloud": "Find how many children saw more than 3 birds.",
+       "model_boxes": false,
+       "answer_line": "___ children",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g4/w01.html",
+        "cell": "youdo-2"
+       },
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_tables",
+        "title": "Read and interpret tables",
+        "url": "/lessons/g4-read-and-interpret-tables/",
+        "slug": "g4-read-and-interpret-tables",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": "birds"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g4-w01-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "prompt": "Find how many more children chose blue than red.",
+       "form_prompt": "Find how many more children chose blue than red. ___ more children",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "14",
+       "accept": [
+        "14"
+       ],
+       "paper_answer": "14",
+       "answer_full": "14 (17 − 3)",
+       "points": 1,
+       "help": "Find how many more children chose blue than red.",
+       "read_aloud": "Find how many more children chose blue than red.",
+       "model_boxes": false,
+       "answer_line": "___ more children",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g4/w01.html",
+        "cell": "youdo-3"
+       },
+       "source_lesson": {
+        "id": "G4_Read_and_interpret_tables",
+        "title": "Read and interpret tables",
+        "url": "/lessons/g4-read-and-interpret-tables/",
+        "slug": "g4-read-and-interpret-tables",
+        "week": "Week 1",
+        "problem": "Exit ticket 1",
+        "helper": "colors"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g4-w01-5",
+       "n": 5,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "Find the missing number b.",
+       "form_prompt": "Find the missing number b. b = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "24",
+       "answer_full": "24",
+       "points": 1,
+       "help": "Find the missing number b.",
+       "read_aloud": "Find the missing number b.",
+       "model_boxes": false,
+       "answer_line": "b = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g4/w01.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G4_Two_way_tables",
+        "title": "Two-way tables",
+        "url": "/lessons/g4-two-way-tables/",
+        "slug": "g4-two-way-tables",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-statistics-data-g4-w01-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "3.MD.B.3"
+       ],
+       "prompt": "How many more Grade 4 children like bananas than apples? Circle.",
+       "form_prompt": "How many more Grade 4 children like bananas than apples? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "a) 7",
+        "b) 13",
+        "c) 29"
+       ],
+       "answer": "b) 13",
+       "accept": [
+        "b) 13",
+        "b",
+        "13"
+       ],
+       "paper_answer": "b) 13",
+       "answer_full": "b) 13",
+       "points": 1,
+       "help": "How many more Grade 4 children like bananas than apples? Circle. Is it a) 7, b) 13 or c) 29?",
+       "read_aloud": "How many more Grade 4 children like bananas than apples? Circle. Is it a) 7, b) 13 or c) 29?",
+       "model_boxes": false,
+       "answer_line": "a) 7 b) 13 c) 29",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-statistics-data-g4/w01.html",
+        "cell": "youdo-5"
+       },
+       "source_lesson": {
+        "id": "G4_Two_way_tables",
+        "title": "Two-way tables",
+        "url": "/lessons/g4-two-way-tables/",
+        "slug": "g4-two-way-tables",
+        "week": "Week 1",
+        "problem": "You Do 6",
+        "helper": "Name"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      }
+     ]
+    }
+   }
+  }
+ },
+ "strand": "statistics-data",
+ "strand_name": "Statistics and Data",
+ "lessons_per_week": 3,
+ "skipped_optional": [],
+ "left_out": []
+}

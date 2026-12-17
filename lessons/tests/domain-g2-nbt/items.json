@@ -1,0 +1,2415 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.G2.NBT",
+ "name": "Number and Operations in Base Ten",
+ "grade": "G2",
+ "strand": "Number and Operations in Base Ten",
+ "slug": "domain-g2-nbt",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "G2_Represent_numbers_to_100",
+     "title": "Represent numbers to 100",
+     "week": "W01",
+     "codes": [
+      "2.NBT.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Partition_numbers_to_100",
+     "title": "Partition numbers to 100",
+     "week": "W01",
+     "codes": [
+      "2.NBT.A.1",
+      "1.NBT.B.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Hundreds",
+     "title": "Hundreds",
+     "week": "W01",
+     "codes": [
+      "2.NBT.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Represent_numbers_to_1000",
+     "title": "Represent numbers to 1,000",
+     "week": "W01",
+     "codes": [
+      "2.NBT.A.1",
+      "2.NBT.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Partition_numbers_to_1000",
+     "title": "Partition numbers to 1,000",
+     "week": "W02",
+     "codes": [
+      "2.NBT.A.1",
+      "2.NBT.A.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Flexible_partitioning_of_numbers_to_1000",
+     "title": "Flexible partitioning of numbers to 1,000",
+     "week": "W02",
+     "codes": [
+      "2.NBT.A.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G2_Read_write_numbers_to_1000",
+     "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+     "week": "W02",
+     "codes": [
+      "2.NBT.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Hundreds_tens_and_ones",
+     "title": "Hundreds, tens and ones",
+     "week": "W02",
+     "codes": [
+      "2.NBT.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Find_1_10_or_100_more_or_less",
+     "title": "Find 1, 10 or 100 more or less",
+     "week": "W02",
+     "codes": [
+      "2.NBT.B.8"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G2_Compare_numbers_to_1000",
+     "title": "Compare numbers to 1,000",
+     "week": "W03",
+     "codes": [
+      "2.NBT.A.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Order_numbers_to_1000",
+     "title": "Order numbers to 1,000",
+     "week": "W03",
+     "codes": [
+      "2.NBT.A.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G1_Count_in_2s_5s_and_10s",
+     "title": "Count in 2s, 5s and 10s",
+     "week": "W03",
+     "codes": [
+      "1.NBT.A.1",
+      "2.NBT.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Count_in_50s",
+     "title": "Count in 50s",
+     "week": "W03",
+     "codes": [
+      "2.NBT.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G2_Add_and_subtract_1s",
+     "title": "Add and subtract 1s",
+     "week": "W04",
+     "codes": [
+      "2.NBT.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Add_and_subtract_10s",
+     "title": "Add and subtract 10s",
+     "week": "W04",
+     "codes": [
+      "2.NBT.B.5",
+      "2.NBT.B.8"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Add_and_subtract_100s",
+     "title": "Add and subtract 100s",
+     "week": "W04",
+     "codes": [
+      "2.NBT.B.7",
+      "2.NBT.B.8"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Spot_the_pattern",
+     "title": "Spot the pattern",
+     "week": "W04",
+     "codes": [
+      "2.NBT.B.5",
+      "2.NBT.B.8"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G2_Add_1s_across_a_10",
+     "title": "Add 1s across a 10",
+     "week": "W05",
+     "codes": [
+      "2.NBT.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Add_10s_across_a_100",
+     "title": "Add 10s across a 100",
+     "week": "W05",
+     "codes": [
+      "2.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G2_Subtract_1s_across_a_10",
+     "title": "Subtract 1s across a 10",
+     "week": "W05",
+     "codes": [
+      "2.NBT.B.5"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Subtract_10s_across_a_100",
+     "title": "Subtract 10s across a 100",
+     "week": "W05",
+     "codes": [
+      "2.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G2_Make_connections",
+     "title": "Make connections",
+     "week": "W06",
+     "codes": [
+      "2.NBT.B.5",
+      "2.NBT.B.9"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G2_Add_two_numbers_no_exchange",
+     "title": "Add two numbers (no exchange)",
+     "week": "W06",
+     "codes": [
+      "2.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Subtract_two_numbers_no_exchange",
+     "title": "Subtract two numbers (no exchange)",
+     "week": "W06",
+     "codes": [
+      "2.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Add_two_numbers_across_a_10",
+     "title": "Add two numbers (across a 10)",
+     "week": "W06",
+     "codes": [
+      "2.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Add_two_numbers_across_a_100",
+     "title": "Add two numbers (across a 100)",
+     "week": "W07",
+     "codes": [
+      "2.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G1_Subtract_two_2digit_across_10",
+     "title": "Subtract two 2-digit numbers (across a 10)",
+     "week": "W07",
+     "codes": [
+      "2.NBT.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G2_Subtract_two_numbers_across_a_10",
+     "title": "Subtract two numbers (across a 10)",
+     "week": "W07",
+     "codes": [
+      "2.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G2_Subtract_two_numbers_across_a_100",
+     "title": "Subtract two numbers (across a 100)",
+     "week": "W07",
+     "codes": [
+      "2.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G2_Add_2digit_and_3digit_numbers",
+     "title": "Add 2-digit and 3-digit numbers",
+     "week": "W07",
+     "codes": [
+      "2.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G2_Subtract_2digit_from_3digit",
+     "title": "Subtract a 2-digit number from a 3-digit number",
+     "week": "W08",
+     "codes": [
+      "2.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G2_Complements_to_100",
+     "title": "Complements to 100",
+     "week": "W08",
+     "codes": [
+      "2.NBT.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G2_Estimate_answers",
+     "title": "Estimate answers",
+     "week": "W08",
+     "codes": [
+      "2.NBT.B.7",
+      "3.NBT.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G2_Inverse_operations",
+     "title": "Inverse operations",
+     "week": "W08",
+     "codes": [
+      "2.NBT.B.7",
+      "3.NBT.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Make_decisions",
+     "title": "Make decisions",
+     "week": "W08",
+     "codes": [
+      "2.NBT.B.5",
+      "2.NBT.B.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G2_Add_up_to_four_two_digit_numbers",
+     "title": "Add up to four two-digit numbers",
+     "week": "W09",
+     "codes": [
+      "2.NBT.B.6"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Number_line_to_1000",
+     "title": "Number line to 1,000",
+     "week": "W09",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Number_line_to_100",
+     "title": "Number line to 100",
+     "week": "W10",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G2_Estimate_on_a_number_line_to_1000",
+     "title": "Estimate on a number line to 1,000",
+     "week": "W10",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Measure_in_metres_and_centimetres",
+     "title": "Measure in meters and centimeters",
+     "week": "W10",
+     "codes": [
+      "2.MD.A.1",
+      "2.MD.A.2",
+      "4.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Add_and_subtract_on_a_number_line",
+     "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+     "week": "W10",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "P",
+      "E"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 43,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain pre 5",
+      "rule": "alignment",
+      "msg": "G1_Count_in_2s_5s_and_10s is a G1 lesson, not G2 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain pre 6",
+      "rule": "alignment",
+      "msg": "G1_Count_in_2s_5s_and_10s is a G1 lesson, not G2 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G1_Count_in_2s_5s_and_10s as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Add_and_subtract_10s as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Add_and_subtract_100s as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain pre 12",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Add_up_to_four_two_digit_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "coverage",
+      "msg": "2.MD.A.1: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "coverage",
+      "msg": "2.MD.A.2: no problem of its lessons truly tests it (item check 15 Dec) or makes an assessment item (not tested)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain post 5",
+      "rule": "alignment",
+      "msg": "G1_Count_in_2s_5s_and_10s is a G1 lesson, not G2 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain post 6",
+      "rule": "alignment",
+      "msg": "G1_Count_in_2s_5s_and_10s is a G1 lesson, not G2 (placed in this grade by the locked pacing, with an on-grade code)"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G1_Count_in_2s_5s_and_10s as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Add_and_subtract_10s as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Add_and_subtract_100s as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain post 12",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Add_up_to_four_two_digit_numbers as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Represent numbers to 100\" (G2_Represent_numbers_to_100, W01) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Partition numbers to 100\" (G2_Partition_numbers_to_100, W01) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Hundreds\" (G2_Hundreds, W01) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Partition numbers to 1,000\" (G2_Partition_numbers_to_1000, W02) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Flexible partitioning of numbers to 1,000\" (G2_Flexible_partitioning_of_numbers_to_1000, W02) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Hundreds, tens and ones\" (G2_Hundreds_tens_and_ones, W02) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Find 1, 10 or 100 more or less\" (G2_Find_1_10_or_100_more_or_less, W02) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Order numbers to 1,000\" (G2_Order_numbers_to_1000, W03) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Count in 50s\" (G2_Count_in_50s, W03) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Add and subtract 1s\" (G2_Add_and_subtract_1s, W04) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Spot the pattern\" (G2_Spot_the_pattern, W04) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Add 1s across a 10\" (G2_Add_1s_across_a_10, W05) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Add 10s across a 100\" (G2_Add_10s_across_a_100, W05) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Subtract 10s across a 100\" (G2_Subtract_10s_across_a_100, W05) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Add two numbers (no exchange)\" (G2_Add_two_numbers_no_exchange, W06) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Subtract two numbers (no exchange)\" (G2_Subtract_two_numbers_no_exchange, W06) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Add two numbers (across a 10)\" (G2_Add_two_numbers_across_a_10, W06) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Add two numbers (across a 100)\" (G2_Add_two_numbers_across_a_100, W07) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Subtract two 2-digit numbers (across a 10)\" (G1_Subtract_two_2digit_across_10, W07) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Subtract two numbers (across a 10)\" (G2_Subtract_two_numbers_across_a_10, W07) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Subtract two numbers (across a 100)\" (G2_Subtract_two_numbers_across_a_100, W07) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Add 2-digit and 3-digit numbers\" (G2_Add_2digit_and_3digit_numbers, W07) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Subtract a 2-digit number from a 3-digit number\" (G2_Subtract_2digit_from_3digit, W08) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Complements to 100\" (G2_Complements_to_100, W08) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Estimate answers\" (G2_Estimate_answers, W08) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Make decisions\" (G2_Make_decisions, W08) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Number line to 100\" (G2_Number_line_to_100, W10) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Measure in meters and centimeters\" (G2_Measure_in_metres_and_centimetres, W10) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.NBT Domain",
+      "rule": "sampled",
+      "msg": "\"Add and subtract within 100 on a number line (jumps of tens and ones)\" (G2_Add_and_subtract_on_a_number_line, W10) has no item: the exam samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-g2-nbt/domain-pre.pdf",
+     "key": "domain-g2-nbt/domain-pre-key.pdf",
+     "pages": 4,
+     "minutes": 25,
+     "items": [
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "648",
+       "accept": [
+        "648"
+       ],
+       "paper_answer": "648",
+       "answer_full": "648",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-1.png",
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g2-represent-numbers-to-1000/",
+        "week": "W01",
+        "problem": "You Do 4",
+        "helper": "part_whole",
+        "slug": "g2-represent-numbers-to-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "8",
+        "20": "40",
+        "500": "600",
+        "527": "648"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.3",
+       "prompt": "Write the numeral for 20 + 6 + 700.",
+       "form_prompt": "Write the numeral for 20 + 6 + 700.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "726",
+       "accept": [
+        "726"
+       ],
+       "paper_answer": "726",
+       "answer_full": "726",
+       "points": 1,
+       "help": "Say: \"Write the numeral for 20 + 6 + 700.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the numeral for 20 + 6 + 700.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Read_write_numbers_to_1000",
+        "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+        "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
+        "week": "W02",
+        "problem": "You Do 7",
+        "helper": "",
+        "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "6",
+        "40": "20",
+        "900": "700",
+        "947": "726"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "285 < 472",
+       "answer_full": "285 < 472",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "pvt2",
+        "slug": "g2-compare-numbers-to-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "295": "285",
+        "372": "472"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 548 ___ 563",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "548 < 563",
+       "answer_full": "548 < 563",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"548 blank 563\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"548 blank 563\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "548 ___ 563",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-4.png",
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g2-compare-numbers-to-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "538": "548",
+        "583": "563"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
+       "prompt": "Count in 5s. Fill in the missing numbers.",
+       "form_prompt": "Count in 5s. Fill in the missing numbers. 70, 75, 80, (a) ___ , (b) ___ , 95 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "85; 90",
+       "accept": [
+        "85; 90",
+        "85, 90"
+       ],
+       "paper_answer": "85, 90",
+       "answer_full": "85, 90",
+       "points": 1,
+       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"70, 75, 80, blank , blank , 95\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "70, 75, 80, ___ , ___ , 95",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G1_Count_in_2s_5s_and_10s",
+        "title": "Count in 2s, 5s and 10s",
+        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g1-count-in-2s-5s-and-10s"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "70",
+        "85": "95",
+        "65": "75",
+        "70": "80",
+        "75": "85",
+        "80": "90"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
+       "prompt": "Count back in 10s from 82.",
+       "form_prompt": "Count back in 10s from 82. 82, (a) ___ , (b) ___ , (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "72; 62; 52",
+       "accept": [
+        "72; 62; 52",
+        "72, 62, 52"
+       ],
+       "paper_answer": "72, 62, 52",
+       "answer_full": "72, 62, 52",
+       "points": 1,
+       "help": "Say: \"Count back in 10s from 82.\" Read the answer line: \"82, blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count back in 10s from 82.\" Read the answer line: \"82, blank , blank , blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "82, ___ , ___ , ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G1_Count_in_2s_5s_and_10s",
+        "title": "Count in 2s, 5s and 10s",
+        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
+        "week": "W03",
+        "problem": "Exit ticket 2",
+        "helper": "",
+        "slug": "g1-count-in-2s-5s-and-10s"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "2.NBT.B.5",
+        "2.NBT.B.8"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.8",
+       "prompt": "Use base 10. Complete.",
+       "form_prompt": "Use base 10. Complete. 146 + 30 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "176",
+       "accept": [
+        "176"
+       ],
+       "paper_answer": "176",
+       "answer_full": "176",
+       "points": 1,
+       "help": "Say: \"Use base 10. Complete.\" Point to the picture. Read the answer line: \"146 + 30 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use base 10. Complete.\" Point to the picture. Read the answer line: \"146 + 30 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "146 + 30 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-7.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_10s",
+        "title": "Add and subtract 10s",
+        "url": "/lessons/g2-add-and-subtract-10s/",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "plus_rods",
+        "slug": "g2-add-and-subtract-10s"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "2.NBT.B.7",
+        "2.NBT.B.8"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7 · 2.NBT.B.8",
+       "prompt": "Omar has 351 stickers. Omar gets 300 more. Work out 351 + 300.",
+       "form_prompt": "Omar has 351 stickers. Omar gets 300 more. Work out 351 + 300. = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "651",
+       "accept": [
+        "651"
+       ],
+       "paper_answer": "651 stickers",
+       "answer_full": "651 stickers",
+       "points": 1,
+       "help": "Say: \"Omar has 351 stickers. Omar gets 300 more. Work out 351 + 300.\" Point to the picture. Read the answer line: \"= blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Omar has 351 stickers. Omar gets 300 more. Work out 351 + 300.\" Point to the picture. Read the answer line: \"= blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_100s",
+        "title": "Add and subtract 100s",
+        "url": "/lessons/g2-add-and-subtract-100s/",
+        "week": "W04",
+        "problem": "You Do 1",
+        "helper": "roomy",
+        "slug": "g2-add-and-subtract-100s"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-9",
+       "n": 9,
+       "ccss": [
+        "2.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 93 − 6 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "87",
+       "accept": [
+        "87"
+       ],
+       "paper_answer": "87",
+       "answer_full": "87",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"93 − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"93 − 6 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "93 − 6 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-9.png",
+       "source_lesson": {
+        "id": "G2_Subtract_1s_across_a_10",
+        "title": "Subtract 1s across a 10",
+        "url": "/lessons/g2-subtract-1s-across-a-10/",
+        "week": "W05",
+        "problem": "You Do 1",
+        "helper": "J",
+        "slug": "g2-subtract-1s-across-a-10"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6",
+        "63": "93",
+        "58": "87"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-10",
+       "n": 10,
+       "ccss": [
+        "2.NBT.B.5",
+        "2.NBT.B.9"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.9",
+       "prompt": "Use the bar model. Write 2 subtraction facts.",
+       "form_prompt": "Use the bar model. Write 2 subtraction facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "40",
+       "answer_full": "40. 50.",
+       "points": 1,
+       "help": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"90 − 50 = blank 90 − 40 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"90 − 50 = blank 90 − 40 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "90 − 50 = ___ 90 − 40 = ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-10.png",
+       "source_lesson": {
+        "id": "G2_Make_connections",
+        "title": "Make connections",
+        "url": "/lessons/g2-make-connections/",
+        "week": "W06",
+        "problem": "You Do 2",
+        "helper": "len_bars",
+        "slug": "g2-make-connections"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "30": "40",
+        "40": "50",
+        "70": "90"
+       },
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-11",
+       "n": 11,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
+       "prompt": "Use the 3 numbers. Write the fact family.",
+       "form_prompt": "Use the 3 numbers. Write the fact family.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "14 + 61 = 75",
+       "accept": [
+        "14 + 61 = 75"
+       ],
+       "paper_answer": "14 + 61 = 75",
+       "answer_full": "14 + 61 = 75 · 61 + 14 = 75 · 75 − 14 = 61 · 75 − 61 = 14",
+       "points": 1,
+       "help": "Say: \"Use the 3 numbers. Write the fact family.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the 3 numbers. Write the fact family.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-11.png",
+       "source_lesson": {
+        "id": "G2_Inverse_operations",
+        "title": "Inverse operations",
+        "url": "/lessons/g2-inverse-operations/",
+        "week": "W08",
+        "problem": "You Do 4",
+        "helper": "WR",
+        "slug": "g2-inverse-operations"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "24": "14",
+        "51": "61"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-12",
+       "n": 12,
+       "ccss": [
+        "2.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.6",
+       "prompt": "Find 12 + 23 + 31.",
+       "form_prompt": "Find 12 + 23 + 31. (a) ___ + (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "60; 6; 66",
+       "accept": [
+        "60; 6; 66",
+        "60, 6, 66"
+       ],
+       "paper_answer": "66",
+       "answer_full": "Tens 60, ones 6. 66",
+       "points": 1,
+       "help": "Say: \"Find 12 + 23 + 31.\" Point to the picture. Read the answer line: \"blank + blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find 12 + 23 + 31.\" Point to the picture. Read the answer line: \"blank + blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-12.png",
+       "source_lesson": {
+        "id": "G2_Add_up_to_four_two_digit_numbers",
+        "title": "Add up to four two-digit numbers",
+        "url": "/lessons/g2-add-up-to-four-two-digit-numbers/",
+        "week": "W09",
+        "problem": "You Do 1",
+        "helper": "plus",
+        "slug": "g2-add-up-to-four-two-digit-numbers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-13",
+       "n": 13,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Write the number halfway.",
+       "form_prompt": "Write the number halfway.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "150",
+       "accept": [
+        "150"
+       ],
+       "paper_answer": "150",
+       "answer_full": "150",
+       "points": 1,
+       "help": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-13.png",
+       "source_lesson": {
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "week": "W09",
+        "problem": "You Do 4",
+        "helper": "nl",
+        "slug": "g2-number-line-to-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "300": "100",
+        "350": "150",
+        "400": "200"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-pre-14",
+       "n": 14,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Find halfway between 700 and 900.",
+       "form_prompt": "Find halfway between 700 and 900. Halfway is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "800",
+       "accept": [
+        "800"
+       ],
+       "paper_answer": "800",
+       "answer_full": "800",
+       "points": 1,
+       "help": "Say: \"Find halfway between 700 and 900.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find halfway between 700 and 900.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Halfway is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-pre-14.png",
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "nl",
+        "slug": "g2-estimate-on-a-number-line-to-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "600": "700",
+        "800": "900",
+        "700": "800"
+       },
+       "pacings": [
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      }
+     ],
+     "week": "W01"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-g2-nbt/domain-post.pdf",
+     "key": "domain-g2-nbt/domain-post-key.pdf",
+     "pages": 4,
+     "minutes": 25,
+     "items": [
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "2.NBT.A.1",
+        "2.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.1 · 2.NBT.A.3",
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. How many do you complete? Type the number.",
+       "form": "rephrased",
+       "kind": "number",
+       "choices": [],
+       "answer": "746",
+       "accept": [
+        "746"
+       ],
+       "paper_answer": "746",
+       "answer_full": "746",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-1.png",
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_1000",
+        "title": "Represent numbers to 1,000",
+        "url": "/lessons/g2-represent-numbers-to-1000/",
+        "week": "W01",
+        "problem": "You Do 4",
+        "helper": "part_whole",
+        "slug": "g2-represent-numbers-to-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "6",
+        "20": "40",
+        "500": "700",
+        "527": "746"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "2.NBT.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.3",
+       "prompt": "Write the numeral for 20 + 8 + 800.",
+       "form_prompt": "Write the numeral for 20 + 8 + 800.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "828",
+       "accept": [
+        "828"
+       ],
+       "paper_answer": "828",
+       "answer_full": "828",
+       "points": 1,
+       "help": "Say: \"Write the numeral for 20 + 8 + 800.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the numeral for 20 + 8 + 800.\" Read the answer line: \"blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "source_lesson": {
+        "id": "G2_Read_write_numbers_to_1000",
+        "title": "Read and write numbers to 1,000 in words, numerals and expanded form",
+        "url": "/lessons/g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form/",
+        "week": "W02",
+        "problem": "You Do 7",
+        "helper": "",
+        "slug": "g2-read-and-write-numbers-to-1000-in-words-numerals-and-expanded-form"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "8",
+        "40": "20",
+        "900": "800",
+        "947": "828"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "285 < 362",
+       "answer_full": "285 < 362",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-3.png",
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "week": "W03",
+        "problem": "You Do 1",
+        "helper": "pvt2",
+        "slug": "g2-compare-numbers-to-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "295": "285",
+        "372": "362"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "2.NBT.A.4"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.4",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =. 738 ___ 783",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "738 < 783",
+       "answer_full": "738 < 783",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Read the answer line: \"738 blank 783\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Read the answer line: \"738 blank 783\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "738 ___ 783",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-4.png",
+       "source_lesson": {
+        "id": "G2_Compare_numbers_to_1000",
+        "title": "Compare numbers to 1,000",
+        "url": "/lessons/g2-compare-numbers-to-1000/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g2-compare-numbers-to-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "538": "738",
+        "583": "783"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
+       "prompt": "Count in 5s. Fill in the missing numbers.",
+       "form_prompt": "Count in 5s. Fill in the missing numbers. 50, 55, 60, (a) ___ , (b) ___ , 75 Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "65; 70",
+       "accept": [
+        "65; 70",
+        "65, 70"
+       ],
+       "paper_answer": "65, 70",
+       "answer_full": "65, 70",
+       "points": 1,
+       "help": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"50, 55, 60, blank , blank , 75\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 5s. Fill in the missing numbers.\" Read the answer line: \"50, 55, 60, blank , blank , 75\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "50, 55, 60, ___ , ___ , 75",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-5.png",
+       "source_lesson": {
+        "id": "G1_Count_in_2s_5s_and_10s",
+        "title": "Count in 2s, 5s and 10s",
+        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
+        "week": "W03",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g1-count-in-2s-5s-and-10s"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "60": "50",
+        "85": "75",
+        "65": "55",
+        "70": "60",
+        "75": "65",
+        "80": "70"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "2.NBT.A.2"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.A.2",
+       "prompt": "Count in 2s. Fill in the missing numbers.",
+       "form_prompt": "Count in 2s. Fill in the missing numbers. Type the 3 answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4; 6; 10",
+       "accept": [
+        "4; 6; 10",
+        "4, 6, 10"
+       ],
+       "paper_answer": "4, 6, 10",
+       "answer_full": "4, 6, 10",
+       "points": 1,
+       "help": "Say: \"Count in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count in 2s. Fill in the missing numbers.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-6.png",
+       "source_lesson": {
+        "id": "G1_Count_in_2s_5s_and_10s",
+        "title": "Count in 2s, 5s and 10s",
+        "url": "/lessons/g1-count-in-2s-5s-and-10s/",
+        "week": "W03",
+        "problem": "You Do 4",
+        "helper": "",
+        "slug": "g1-count-in-2s-5s-and-10s"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "2.NBT.B.5",
+        "2.NBT.B.8"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.8",
+       "prompt": "Use the place value chart. Complete.",
+       "form_prompt": "Use the place value chart. Complete. 412 + 40 = (a) ___ 412 − 10 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "452; 402",
+       "accept": [
+        "452; 402",
+        "452, 402"
+       ],
+       "paper_answer": "402",
+       "answer_full": "452 · 402",
+       "points": 1,
+       "help": "Say: \"Use the place value chart. Complete.\" Point to the picture. Read the answer line: \"412 + 40 = blank 412 − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the place value chart. Complete.\" Point to the picture. Read the answer line: \"412 + 40 = blank 412 − 10 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "412 + 40 = ___ 412 − 10 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-7.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_10s",
+        "title": "Add and subtract 10s",
+        "url": "/lessons/g2-add-and-subtract-10s/",
+        "week": "W04",
+        "problem": "You Do 2",
+        "helper": "roomy",
+        "slug": "g2-add-and-subtract-10s"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "2.NBT.B.7",
+        "2.NBT.B.8"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7 · 2.NBT.B.8",
+       "prompt": "Use the counters. Work out 400 + 300.",
+       "form_prompt": "Use the counters. Work out 400 + 300. = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "700",
+       "accept": [
+        "700"
+       ],
+       "paper_answer": "700",
+       "answer_full": "700",
+       "points": 1,
+       "help": "Say: \"Use the counters. Work out 400 + 300.\" Point to the picture. Read the answer line: \"= blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the counters. Work out 400 + 300.\" Point to the picture. Read the answer line: \"= blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-8.png",
+       "source_lesson": {
+        "id": "G2_Add_and_subtract_100s",
+        "title": "Add and subtract 100s",
+        "url": "/lessons/g2-add-and-subtract-100s/",
+        "week": "W04",
+        "problem": "You Do 3",
+        "helper": "roomy",
+        "slug": "g2-add-and-subtract-100s"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-9",
+       "n": 9,
+       "ccss": [
+        "2.NBT.B.5"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 93 − 4 = ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "89",
+       "accept": [
+        "89"
+       ],
+       "paper_answer": "89",
+       "answer_full": "89",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to the picture. Read the answer line: \"93 − 4 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Read the answer line: \"93 − 4 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "93 − 4 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-9.png",
+       "source_lesson": {
+        "id": "G2_Subtract_1s_across_a_10",
+        "title": "Subtract 1s across a 10",
+        "url": "/lessons/g2-subtract-1s-across-a-10/",
+        "week": "W05",
+        "problem": "You Do 1",
+        "helper": "J",
+        "slug": "g2-subtract-1s-across-a-10"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "63": "93",
+        "58": "89"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-10",
+       "n": 10,
+       "ccss": [
+        "2.NBT.B.5",
+        "2.NBT.B.9"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.5 · 2.NBT.B.9",
+       "prompt": "Use the bar model. Write 2 subtraction facts.",
+       "form_prompt": "Use the bar model. Write 2 subtraction facts. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "20",
+       "answer_full": "20. 60.",
+       "points": 1,
+       "help": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"80 − 60 = blank 80 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the bar model. Write 2 subtraction facts.\" Point to the picture. Read the answer line: \"80 − 60 = blank 80 − 20 = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "80 − 60 = ___ 80 − 20 = ___",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-10.png",
+       "source_lesson": {
+        "id": "G2_Make_connections",
+        "title": "Make connections",
+        "url": "/lessons/g2-make-connections/",
+        "week": "W06",
+        "problem": "You Do 2",
+        "helper": "len_bars",
+        "slug": "g2-make-connections"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "30": "20",
+        "40": "60",
+        "70": "80"
+       },
+       "pacings": [
+        "S",
+        "P"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-11",
+       "n": 11,
+       "ccss": [
+        "2.NBT.B.7"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.7",
+       "prompt": "Use the 3 numbers. Write the fact family.",
+       "form_prompt": "Use the 3 numbers. Write the fact family.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "14 + 71 = 85",
+       "accept": [
+        "14 + 71 = 85"
+       ],
+       "paper_answer": "14 + 71 = 85",
+       "answer_full": "14 + 71 = 85 · 71 + 14 = 85 · 85 − 14 = 71 · 85 − 71 = 14",
+       "points": 1,
+       "help": "Say: \"Use the 3 numbers. Write the fact family.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the 3 numbers. Write the fact family.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-11.png",
+       "source_lesson": {
+        "id": "G2_Inverse_operations",
+        "title": "Inverse operations",
+        "url": "/lessons/g2-inverse-operations/",
+        "week": "W08",
+        "problem": "You Do 4",
+        "helper": "WR",
+        "slug": "g2-inverse-operations"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "24": "14",
+        "51": "71",
+        "75": "85"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-12",
+       "n": 12,
+       "ccss": [
+        "2.NBT.B.6"
+       ],
+       "review": false,
+       "ccss_label": "2.NBT.B.6",
+       "prompt": "Circle True or False. 20 + 30 + 10 + 20 = 80",
+       "form_prompt": "Circle True or False. 20 + 30 + 10 + 20 = 80 (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "True: 8 tens = 80",
+       "answer_full": "True: 8 tens = 80",
+       "points": 1,
+       "help": "Say: \"Circle True or False. 20 + 30 + 10 + 20 = 80\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Circle True or False. 20 + 30 + 10 + 20 = 80\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "True False",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-12.png",
+       "source_lesson": {
+        "id": "G2_Add_up_to_four_two_digit_numbers",
+        "title": "Add up to four two-digit numbers",
+        "url": "/lessons/g2-add-up-to-four-two-digit-numbers/",
+        "week": "W09",
+        "problem": "You Do 2",
+        "helper": "plus",
+        "slug": "g2-add-up-to-four-two-digit-numbers"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-13",
+       "n": 13,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Write the number halfway.",
+       "form_prompt": "Write the number halfway.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "450",
+       "accept": [
+        "450"
+       ],
+       "paper_answer": "450",
+       "answer_full": "450",
+       "points": 1,
+       "help": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-13.png",
+       "source_lesson": {
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "week": "W09",
+        "problem": "You Do 4",
+        "helper": "nl",
+        "slug": "g2-number-line-to-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "300": "400",
+        "350": "450",
+        "400": "500"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_NBT-domain-post-14",
+       "n": 14,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Find halfway between 500 and 700.",
+       "form_prompt": "Find halfway between 500 and 700. Halfway is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "600",
+       "accept": [
+        "600"
+       ],
+       "paper_answer": "600",
+       "answer_full": "600",
+       "points": 1,
+       "help": "Say: \"Find halfway between 500 and 700.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find halfway between 500 and 700.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Halfway is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-nbt/img/DOMAIN_G2_NBT-domain-post-14.png",
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "week": "W10",
+        "problem": "You Do 1",
+        "helper": "nl",
+        "slug": "g2-estimate-on-a-number-line-to-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "600": "500",
+        "800": "700",
+        "700": "600"
+       },
+       "pacings": [
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "1",
+         "weeks": "W01-W10"
+        }
+       ]
+      }
+     ],
+     "week": "W10"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "NBT",
+ "domain_name": "Number and Operations in Base Ten",
+ "blocks": [
+  {
+   "id": "1",
+   "weeks": "W01-W10"
+  }
+ ],
+ "pre_week": "W01",
+ "post_week": "W10",
+ "standards_taught": [
+  "2.NBT.A.1",
+  "2.NBT.A.2",
+  "2.NBT.A.3",
+  "2.NBT.A.4",
+  "2.NBT.B.5",
+  "2.NBT.B.6",
+  "2.NBT.B.7",
+  "2.NBT.B.8",
+  "2.NBT.B.9"
+ ],
+ "standards_covered": [
+  "2.NBT.A.1",
+  "2.NBT.A.2",
+  "2.NBT.A.3",
+  "2.NBT.A.4",
+  "2.NBT.B.5",
+  "2.NBT.B.6",
+  "2.NBT.B.7",
+  "2.NBT.B.8",
+  "2.NBT.B.9"
+ ],
+ "standards_uncovered": {},
+ "left_out": {},
+ "dropped": {}
+}

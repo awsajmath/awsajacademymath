@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset=utf-8><link rel=stylesheet href="../../mockup-kit/site.css"><script src="common.js"></script></head><body class=aw><div id=r></div><script>
+document.head.insertAdjacentHTML('beforeend',CSS+`<style>.strip{margin:16px 0 6px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.us{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-bottom:6px}.us div{border-radius:6px;padding:4px 8px;font:700 12px var(--f-mono);letter-spacing:.06em}
+.ws{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}.ws div{border:2px solid var(--line-2);border-radius:10px;padding:8px 6px;text-align:center;background:#FBF7EF}
+.ws b{font:800 19px var(--f-mono);display:block}.ws small{font-size:12.5px;color:var(--ink-2)}.ws i{display:block;font-style:normal;font-size:12px;color:var(--ink-3)}
+.ws .sel{border:3px solid var(--ink);background:#fff}.ws .now{background:var(--gold)}
+.wp{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-top:12px}.wph{display:flex;align-items:center;gap:14px}.wph .w{border:2px solid var(--ink);border-radius:10px;font:800 26px var(--f-mono);padding:6px 14px}
+.nav{margin-left:auto;display:flex;gap:8px}.nav span{border:1.5px solid var(--line-2);border-radius:10px;padding:8px 14px;font-weight:700}</style>`);
+const wks=[['W10','Nov 15',1],['W11','Nov 22',2],['W12','Nov 29',3],['W13','Dec 6',0],['W14','Dec 13',0],['W15','Dec 20',0],['W16','Jan 3',0],['W17','Jan 10',0]];
+let h=head()+`<div class=ptabs><span class=on>Standard pacing · 17 lessons</span><span>Priority pacing · 14</span><span>Essential pacing · 16</span></div>
+<div class=strip><div class=mono style="color:var(--ink-3);margin-bottom:8px">THIS DOMAIN, WEEK BY WEEK · TAP A WEEK</div>
+<div class=us><div style="grid-column:1/4;background:#E8F2EB;color:#2E7D32">UNIT 1 · PLACE VALUE</div><div style="grid-column:4/7;background:#FBE9D6;color:#8A5A1E">UNIT 2 · ADDITION AND SUBTRACTION</div><div style="grid-column:7/9;background:#ECE6F6;color:#5B2A86">UNIT 3 · MULT. AND DIV. B</div></div>
+<div class=ws>${wks.map(([w,d,n])=>`<div class="${w==='W12'?'sel':''} ${w==='W14'?'now':''}"><b>${w}</b><small>${d}</small><i>${n?n+' lesson'+(n>1?'s':''):'&nbsp;'}${w==='W14'?'this week':''}</i></div>`).join('')}</div></div>`;
+const w=W[2];
+h+=`<div class=wp><div class=wph><span class=w>${w.w}</span><div><b style="font-size:20px">Week of ${w.date}</b><div style="color:var(--ink-2)">${w.wk} · Unit 1: Place Value · 3 lessons</div></div><div class=nav><span>◀ W11</span><span>W13 ▶</span></div></div>
+${w.S.map(l=>row(l)).join('')}
+<div class=prints style="margin-bottom:0"><span class=mono style="align-self:center;color:var(--ink-3)">PRINT</span><span class=pr>↓ THIS WEEK'S PLAN</span><span class=pr>↓ YEAR AT A GLANCE</span><span class=pr>↓ WEEKLY PACING GUIDE</span></div></div>`;
+r.innerHTML=h+'</div>';
+</script></body></html>

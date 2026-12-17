@@ -8,7 +8,7 @@
   "90a2f681f7": "Not enough hundreds, / so I *exchange* / 1 thousand for 10 hundreds. | 18 − 9 = [9] hundreds. / 5,841 − 1,920 = [3,921].",
   "1ebf785976": "I *exchange* 1 thousand / for 10 hundreds. / The value is the same. | 1 thousand / = [10] hundreds.",
   "42d139dc82": "The digit's *place* / gives its value. | In 47,382, / the ten thousands digit / is [4].",
-  "45278ca224": "Not enough tens, / so I *exchange* / 1 hundred for 10 tens. | 1 hundred = [10] tens. / The answer is / the [difference].",
+  "45278ca224": "Not enough tens, / so I *exchange* / 1 hundred for 10 tens. | I exchange [1] from the next column / for [10].",
   "83e2efd65e": "Every top digit is enough. / *No exchange*. / Ones first. | 36,582 − 13,201 / = [23,381].",
   "f2bde253a1": "*Ones under ones*. / Not enough tens: *exchange*. | 13 − 7 = [6] tens. / 11 − 3 = [8] thousands. / 31,534 − 3,274 = [28,260].",
   "79becbcb9c": "No thousands, so I *exchange* / 1 ten thousand / for 10 thousands. | 10 − 4 = [6] thousands. / 30,723 − 4,516 = [26,207].",

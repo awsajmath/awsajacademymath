@@ -651,20 +651,144 @@ def fill_block(html, its):
     return ''.join(out)
 
 
+WIDE_AR = 2.0          # QC 15 Dec: a picture at least twice as wide as tall (number line, ruler, track, bar model)
+DETAIL_MIN = 48        # mm: the least height of a picture with fine detail to count or read (clock, grid, counters)
+
+
+def _svg_heads(c):
+    """(head tag, whole svg) of each outer picture of a cell, choices left out (a picture choice is small on purpose)."""
+    out, i = [], 0
+    while True:
+        j = c.find('<svg', i)
+        if j < 0: return out
+        depth, k = 0, None
+        for t in re.finditer(r'<svg\b|</svg>', c[j:]):
+            depth += 1 if t.group() == '<svg' else -1
+            if depth == 0: k = j + t.end(); break
+        if k is None: return out
+        before = c[:j]
+        in_choice = before.rfind('<span class="ch') > max(before.rfind('</span>'), before.rfind('<div'))
+        if not in_choice: out.append((c[j:c.index('>', j) + 1], c[j:k], j))
+        i = k
+
+
+def _ar(head):
+    vb = re.search(r'viewBox="\s*[-0-9.]+[ ,]+[-0-9.]+[ ,]+([0-9.]+)[ ,]+([0-9.]+)"', head)
+    return float(vb.group(1)) / float(vb.group(2)) if vb and float(vb.group(2)) else None
+
+
+def _detail(svg):
+    """a picture students must count or read closely: many marks (a hundredths grid, counters, a ruler, base-ten
+    blocks) or a clock face (a circle and 12 numbers)."""
+    n = len(re.findall(r'<(?:rect|circle|line|text|path|polygon|ellipse|polyline)\b', svg))
+    nt = len(re.findall(r'<text\b', svg))
+    clock = '<circle' in svg and nt >= 12 and abs((_ar(svg[:svg.index('>') + 1]) or 0) - 1) < .25
+    return n >= 60 or clock
+
+
+def wide_pic(c):
+    """QC 15 Dec: a cell whose picture is wide (a number line, ruler, track or bar model) prints full width, so the
+    picture is not shrunk to half the page to be read."""
+    if 'calcA' in c[:300]: return False
+    for head, svg, _ in _svg_heads(c):
+        ar = _ar(head)
+        if ar and ar >= WIDE_AR and len(re.findall(r'<(?:rect|circle|line|text|path|polygon|ellipse|polyline)\b', svg)) >= 4: return True
+    for m in re.finditer(r'<img\b[^>]*src="([^"]+)"', c):
+        ar = RW._img_ar(m.group(1))
+        if ar and ar >= WIDE_AR + .2: return True
+    return False
+
+
+PIC_MIN = 30           # mm: the least height of any problem picture (a packed page shrank them to 1.5 cm)
+
+
+PIC_MIN_YOUNG = 38     # mm: PK4 to Grade 2 (big type, pictures to count)
+
+
+def detail_min(c, mm=DETAIL_MIN, least=PIC_MIN):
+    """a picture gets a least height (PIC_MIN; DETAIL_MIN with fine detail), so a full page never shrinks it until
+    it cannot be read: the problem moves to the next page instead."""
+    out, last = [], 0
+    for head, svg, j in _svg_heads(c):
+        if 'min-height' in head: continue
+        if c.rfind('<div class="vis', 0, j) <= c.rfind('</div>', 0, j): continue      # a picture in a problem's picture box only
+        ar = _ar(head) or 1
+        h = min(mm if _detail(svg) else least, 170 / ar)
+        out.append(c[last:j]); out.append(head[:-1] + f' style="min-height:{h:.1f}mm">' if ' style="' not in head else
+                                          head.replace(' style="', f' style="min-height:{h:.1f}mm;', 1))
+        last = j + len(head)
+    out.append(c[last:])
+    return ''.join(out)
+
+
+def one_line_compare(c, avail):
+    """a comparison ("4,530 − 717 [ ] 4,530 − 2,380") stays on one line: the type shrinks (to 60% at most) so both
+    sides fit beside the box, and the line never wraps under it (QC 15 Dec, AS placement Q18)."""
+    def fix(m):
+        inner = m.group(4)
+        if inner.count('<span class="box') != 1: return m.group(0)
+        i = inner.index('<span class="box')
+        left, right = R2._text(inner[:i]).strip(), R2._text(inner[i:]).strip()
+        if '=' in left + right or not re.search(r'\d', left) or not re.search(r'\d', right): return m.group(0)
+        if not re.search(r'[+\u2212×÷-]', left + right): return m.group(0)         # two expressions, not "6 [ ] 7"
+        f = float(m.group(2))
+        bw = re.search(r'width:max\(([0-9.]+)em', inner)
+        em = R2._em(left) + R2._em(right) + (float(bw.group(1)) if bw else 3.3) + 1.2
+        f2 = max(f * .6, min(f, (avail - 4) / em))
+        return f'{m.group(1)}font-size:{f2:.2f}mm;white-space:nowrap{m.group(3)}{inner}</p>'
+    return re.sub(r'(<p class="ans frame" style=")font-size:([0-9.]+)mm(">)((?:(?!</p>).)*)</p>', fix, c, flags=re.S)
+
+
+ORDER_Q = re.compile(r'\b(?:order|ordered)\b|\b(?:from|start with) the (?:shortest|longest|smallest|greatest|least|most|tallest|lightest|heaviest)\b', re.I)
+
+
+def equal_boxes(c):
+    """an ordering question: its answer boxes are all one width, plain boxes, not one square per digit (the number of
+    squares showed the order: QC 15 Dec, g2-length-and-perimeter post 4)."""
+    pr = re.search(r'<span class="prompt">(.*?)</span></div>', c, re.S)
+    if not pr or not ORDER_Q.search(R2._text(pr.group(1))): return c
+    def frame(m):
+        p = m.group(0)
+        strips = [(x.start(), _span_close(p, x.start()), x) for x in re.finditer(r'<span class="box dstrip"([^>]*)>', p)]
+        if len(strips) < 2: return p
+        ws = [float(re.search(r'width:([0-9.]+)mm', x.group(1)).group(1)) for _, _, x in strips if re.search(r'width:([0-9.]+)mm', x.group(1))]
+        hs = [float(re.search(r'height:([0-9.]+)mm', x.group(1)).group(1)) for _, _, x in strips if re.search(r'height:([0-9.]+)mm', x.group(1))]
+        if not ws or not hs: return p
+        Hh = max(max(hs), R2.ANS_H.get(R2.GRADE, 15))          # a plain box: the grade's answer box height
+        W = max(max(ws), 1.6 * Hh)
+        out, last = [], 0
+        for a, b, x in strips:
+            an = re.search(r'data-an="([^"]*)"', x.group(1))
+            out.append(p[last:a]); last = b
+            out.append(f'<span class="box obox"{f" data-an={chr(34)}{an.group(1)}{chr(34)}" if an else ""} '
+                       f'style="display:inline-block;vertical-align:middle;box-sizing:border-box;width:{W:.2f}mm;height:{Hh:.2f}mm"></span>')
+        out.append(p[last:])
+        return ''.join(out)
+    return re.sub(r'<p class="ans frame"[^>]*>(?:(?!</p>).)*</p>', frame, c, flags=re.S)
+
+
+def _span_close(h, start):
+    depth = 0
+    for t in re.finditer(r'<span\b[^>]*>|</span>', h[start:]):
+        depth += 1 if t.group().startswith('<span') else -1
+        if depth == 0: return start + t.end()
+    return len(h)
+
+
 def rows_of(cells, G_, per=2):
     """render_sheet2.build_html's rows(): pairs of half cells; a cell that needs the width gets a row of its own."""
     out, pend = [], []
     for c in cells:
-        c = R2.flatten_svgs(c)
+        c = detail_min(R2.flatten_svgs(c), least=PIC_MIN_YOUNG if G_ in ('PK4', 'Kindergarten', 'Grade 1', 'Grade 2') else PIC_MIN)
         half, fits = R2._answers(c, G_, 84)
-        if not R2.FULL.match(c) and (not fits or R2._needs_full(R2._num_space(c, G_), G_)):
+        if not R2.FULL.match(c) and (not fits or wide_pic(c) or R2._needs_full(R2._num_space(c, G_), G_)):
             c = re.sub(r'class="((?:hasgrid )?)cell\b', r'class="\1cell full', c, count=1)
         if R2.FULL.match(c):
             if pend: out.append(pend); pend = []
             sl = R2.side_lines(c)
-            out.append([R2._num_space(sl if sl else R2._answers(c, G_, 164)[0], G_, avail=100 if sl else 172, hmax=64)])
+            out.append([equal_boxes(one_line_compare(R2._num_space(sl if sl else R2._answers(c, G_, 164)[0], G_, avail=100 if sl else 172, hmax=64), 100 if sl else 168))])
         else:
-            pend.append(R2._num_space(half, G_, avail=84, hmax=60))
+            pend.append(equal_boxes(one_line_compare(R2._num_space(half, G_, avail=84, hmax=60), 80)))
             if len(pend) == per: out.append(pend); pend = []
     if pend: out.append(pend)
     return [f'<div class="row">{"".join(r)}</div>' for r in out]
@@ -741,6 +865,24 @@ def _parts_from_html(h):
     return css, head, foot, blocks
 
 
+def balance(M, pages, h):
+    """QC 15 Dec: no lone question on a mostly empty last page. A last page with one question that fits on the page
+    before goes back onto it; else blocks move from the page before onto the last page while that evens the two."""
+    if len(pages) < 2: return pages
+    newp = lambda j: bool(re.match(r'<div[^>]*data-newpage="1"', M.blocks[j]))
+    load = lambda p: sum(h(j) for j in p)
+    prev, last = pages[-2], pages[-1]
+    if sum(M.nprob[j] for j in last) <= 1 and not newp(last[0]) and load(prev) + load(last) <= M.cap + 1 and \
+            sum(M.nprob[j] for j in prev + last) <= 6:
+        prev.extend(last); pages.pop(); return pages
+    while len(prev) > 1 and not newp(last[0]):
+        j = prev[-1]
+        if j == M.p1 or not 0 < h(j) < load(prev) - load(last) or load(last) + h(j) > M.cap + 1: break
+        if sum(M.nprob[x] for x in last) + M.nprob[j] > 6: break
+        prev.pop(); last.insert(0, j)
+    return pages
+
+
 def print_pair(student_html, key_html, cap, pdf, key_pdf, fc, design=None):
     """plan the student pages once, then print the student test and its key on the same page plan."""
     from weasyprint.document import Document
@@ -754,6 +896,7 @@ def print_pair(student_html, key_html, cap, pdf, key_pdf, fc, design=None):
         M = RW.Measure(*_parts_from_html(student_html), fc, {})
         M.half_exit = False
         level, t, pages, over = RW._plan(M, design or cap)
+        pages = balance(M, pages, M.height(level, t))
         rep = RW._print(M, level, t, pages, fc, pdf)
         rep.update(cap=cap, planned=len(pages), over=over)
         krep = None

@@ -3,7 +3,7 @@
   {"n": 1, "say": "Today we will find 1 more and 1 less.", "ask": "What will we learn today?", "look_for": {"right": "Find 1 more and 1 less than a number to 50.", "mistake": "Adds a ten (1 more than 43 is 53)."}},
   {"n": 2, "say": "Do the 4 warm-up boxes on page 1.", "ask": "How many cars are there?", "look_for": {"right": "1: 6 · 2: a triangle · 3: 9 · 4: 14", "mistake": "Touches a car twice or skips one."}},
   {"n": 3, "say": "Let's check the warm-up boxes.", "ask": "Which is the greater number: 6 or 9?", "look_for": {"right": "1: 6 · 2: a triangle · 3: 9 · 4: 14", "mistake": "Circles 6: thinks the first number is greater."}},
-  {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What did we learn last lesson?", "look_for": {"right": "Estimate where a number goes on a number line to 50.", "mistake": "Names today’s lesson, not last lesson."}},
+  {"n": 4, "say": "Look at our path: the star shows today’s lesson.", "ask": "What did we learn last lesson?", "look_for": {"right": "We learned to count in 10s to 50 and back.", "mistake": "Names today’s lesson, not last lesson."}},
   {"n": 5, "say": "Let's see what we already know.", "ask": "What is 1 more than 12?", "look_for": {"right": "5: 13 · 6: 3 · 7: 30", "mistake": "Says 11: counts back 1, not on 1."}},
   {"n": 6, "say": "Let's check our answers.", "ask": "What comes after 29?", "look_for": {"right": "5: 13 · 6: 3 · 7: 30", "mistake": "Says 210: thinks 2 tens and 10, not 30."}},
   {"n": 7, "say": "Let's learn 1 more, 1 less, before and after.", "ask": "What does “1 more” mean?", "look_for": {"right": "1 more means count on 1.", "mistake": "Adds a ten (1 more than 43 is 53)."}},

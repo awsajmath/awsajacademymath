@@ -2,7 +2,7 @@
  "slug": "k-add-and-subtract-within-5-written-vertically-column-form",
  "scripts": {
   "1834c745cd": "A *triangle* has / 3 sides and 3 corners. | The triangle is / [the 3rd shape].",
-  "ae20192d8a": "7 comes after 4, / so 7 is *bigger*. | [7] is bigger / than 4.",
+  "ae20192d8a": "The number further on / is *bigger*. | [7] is bigger / than 4.",
   "209a99a8ff": "The last number / tells *how many*. | There are [8] dots.",
   "c0948ff02c": "After 49 / we start *a new ten*. | 47, 48, 49, [50].",
   "56d7de87ca": "*Add* makes it more. | 2 add 1 / is [3].",
@@ -24,7 +24,7 @@
   "3cdeab5e70": "0 means *none*. | 0 add 4 / is [4].",
   "e6e477c679": "*Add* makes it more. | 3 add 1 / is [4].",
   "e3c30cecf5": "I *count on* / from 2 to 5. | 2 add [3] / is 5.",
-  "6fa1e51184": "*Take away* makes it less, / so it cannot be 5. | 4 take away 1 / is [3], not 5. / Tiny is [false].",
+  "6fa1e51184": "*Take away* makes it less. | 4 take away 1 / is [3], not 5. / Tiny is [not right].",
   "e7dbb0999a": "*Take away* makes it less. | 5 take away 3 / is [2]."
  }
 }

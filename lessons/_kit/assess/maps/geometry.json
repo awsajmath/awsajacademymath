@@ -1,0 +1,3047 @@
+{
+ "strand": "Geometry",
+ "skills": [
+  {
+   "id": "name2d",
+   "name": "Name 2D shapes",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-identify-and-name-circles-and-triangles",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-identify-and-name-shapes-with-4-sides",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-and-name-2d-shapes",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-recognise-2d-and-3d-shapes",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-count-sides-on-2d-shapes",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-count-vertices-on-2d-shapes",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-recognise-and-describe-2d-shapes",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-polygons",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-regular-and-irregular-polygons",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "classify",
+   "name": "Sort and classify shapes",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-compare-circles-and-triangles",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-sort-2d-shapes",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-sort-2d-shapes",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-recognise-and-describe-2d-shapes",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-triangles",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-quadrilaterals",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-regular-and-irregular-polygons",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-lengths-and-angles-in-shapes",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "shapes3d",
+   "name": "Name and describe 3D shapes",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-recognise-and-name-3-d-shapes",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-find-2-d-shapes-within-3-d-shapes",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-and-name-3d-shapes",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-sort-3-d-shapes",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-count-faces-on-3d-shapes",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-recognise-and-describe-3d-shapes",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-3d-shapes",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-nets-of-3d-shapes",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "compose",
+   "name": "Join and split shapes",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-manipulate-shapes",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-compose-shapes",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-compose-shapes-from-smaller-shapes",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-compose-and-recompose-shapes",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "draw",
+   "name": "Build and draw shapes",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-copy-2-d-shape-pictures",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-build-and-draw-shapes",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-draw-2d-shapes",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-draw-polygons",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-draw-lines-and-angles-accurately",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-draw-shapes-accurately",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "pattern",
+   "name": "Repeating patterns",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-copy-and-continue-simple-patterns",
+     "key": true
+    },
+    {
+     "grade": "PK",
+     "slug": "pk-identify-units-of-repeating-patterns",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-patterns-with-2d-and-3d-shapes",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-make-patterns-with-2d-and-3d-shapes",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "position",
+   "name": "Position and coordinates",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-describe-position",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-describe-position-left-and-right",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-describe-position-forwards-and-backwards",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-describe-movement",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-number-line-to-100",
+     "key": false
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-describe-position-using-coordinates",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-read-and-plot-coordinates",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-the-first-quadrant",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "translate",
+   "name": "Slide shapes (translation)",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-manipulate-shapes",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-describe-position-forwards-and-backwards",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-describe-movement",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-translate-on-a-grid",
+     "key": false
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-translation",
+     "key": false
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-translations",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "symmetry",
+   "name": "Symmetry and reflection",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-combine-shapes-with-4-sides",
+     "key": false
+    },
+    {
+     "grade": "K",
+     "slug": "k-recognise-a-half-of-an-object-or-a-shape",
+     "key": false
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-lines-of-symmetry-on-shapes",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-lines-of-symmetry",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-lines-of-symmetry",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-reflections",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "turns",
+   "name": "Turns and angle types",
+   "ladder": [
+    {
+     "grade": "PK",
+     "slug": "pk-rotate-shapes",
+     "key": true
+    },
+    {
+     "grade": "K",
+     "slug": "k-describe-turns",
+     "key": true
+    },
+    {
+     "grade": "G1",
+     "slug": "g1-describe-turns",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-turns-and-angles",
+     "key": true
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-right-angles",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-identify-angles",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-classify-angles",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-measure-and-classify-angles",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "angle-measure",
+   "name": "Measure and draw angles",
+   "ladder": [
+    {
+     "grade": "G2",
+     "slug": "g2-right-angles",
+     "key": true
+    },
+    {
+     "grade": "G3",
+     "slug": "g3-identify-angles",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-understand-and-use-degrees",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-measure-angles-up-to-180",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-draw-lines-and-angles-accurately",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-measure-and-classify-angles",
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "angle-calc",
+   "name": "Find missing angles",
+   "ladder": [
+    {
+     "grade": "G4",
+     "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-calculate-angles-on-a-straight-line",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-calculate-angles-around-a-point",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-calculate-angles",
+     "key": true
+    },
+    {
+     "grade": "G5",
+     "slug": "g5-angles-in-a-triangle",
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "lines",
+   "name": "Lines: parallel and perpendicular",
+   "ladder": [
+    {
+     "grade": "G2",
+     "slug": "g2-horizontal-and-vertical",
+     "key": false
+    },
+    {
+     "grade": "G2",
+     "slug": "g2-parallel-and-perpendicular",
+     "key": true
+    },
+    {
+     "grade": "G4",
+     "slug": "g4-points-lines-line-segments-and-rays",
+     "key": true
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "slug": "pk-copy-and-continue-simple-patterns",
+   "grade": "PK",
+   "skills": [
+    "pattern"
+   ],
+   "requires": [
+    "pk-explore-simple-patterns"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-create-simple-patterns",
+   "grade": "PK",
+   "skills": [
+    "pattern"
+   ],
+   "requires": [
+    "pk-copy-and-continue-simple-patterns"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-explore-simple-patterns",
+   "grade": "PK",
+   "skills": [
+    "pattern"
+   ],
+   "requires": [],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-compare-circles-and-triangles",
+   "grade": "PK",
+   "skills": [
+    "classify"
+   ],
+   "requires": [
+    "pk-identify-and-name-circles-and-triangles"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-describe-position",
+   "grade": "PK",
+   "skills": [
+    "position"
+   ],
+   "requires": [],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-identify-and-name-circles-and-triangles",
+   "grade": "PK",
+   "skills": [
+    "name2d"
+   ],
+   "requires": [],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-shapes-in-the-environment",
+   "grade": "PK",
+   "skills": [
+    "name2d"
+   ],
+   "requires": [
+    "pk-identify-and-name-circles-and-triangles"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-combine-shapes-with-4-sides",
+   "grade": "PK",
+   "skills": [
+    "compose",
+    "symmetry"
+   ],
+   "requires": [
+    "pk-identify-and-name-shapes-with-4-sides"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Join and fold: the fold is the first idea of two matching halves (PK rung of the symmetry ladder)."
+  },
+  {
+   "slug": "pk-identify-and-name-shapes-with-4-sides",
+   "grade": "PK",
+   "skills": [
+    "name2d"
+   ],
+   "requires": [
+    "pk-identify-and-name-circles-and-triangles"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-3-d-shapes-in-the-environment",
+   "grade": "PK",
+   "skills": [
+    "shapes3d"
+   ],
+   "requires": [
+    "pk-recognise-and-name-3-d-shapes"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-copy-and-continue-patterns",
+   "grade": "PK",
+   "skills": [
+    "pattern"
+   ],
+   "requires": [
+    "pk-copy-and-continue-simple-patterns"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Harder patterns (ABB, AAB) later in the year; the best PK rung for K and G1 pattern lessons."
+  },
+  {
+   "slug": "pk-find-2-d-shapes-within-3-d-shapes",
+   "grade": "PK",
+   "skills": [
+    "shapes3d"
+   ],
+   "requires": [
+    "pk-recognise-and-name-3-d-shapes",
+    "pk-identify-and-name-shapes-with-4-sides"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Flat faces are 2D shapes: the base for sorting 3D shapes and counting faces."
+  },
+  {
+   "slug": "pk-find-2-d-shapes-within-3-d-shapes-summer",
+   "grade": "PK",
+   "skills": [
+    "shapes3d"
+   ],
+   "requires": [
+    "pk-find-2-d-shapes-within-3-d-shapes"
+   ],
+   "ladder": [],
+   "tag": "variant",
+   "confidence": "high",
+   "note": "Duplicates pk-find-2-d-shapes-within-3-d-shapes (summer revisit, same title)."
+  },
+  {
+   "slug": "pk-identify-more-complex-patterns",
+   "grade": "PK",
+   "skills": [
+    "pattern"
+   ],
+   "requires": [
+    "pk-copy-and-continue-patterns"
+   ],
+   "ladder": [],
+   "tag": "variant",
+   "confidence": "medium",
+   "note": "Near duplicate of pk-identify-units-of-repeating-patterns (both: find the part that repeats)."
+  },
+  {
+   "slug": "pk-patterns-in-the-environment",
+   "grade": "PK",
+   "skills": [
+    "pattern"
+   ],
+   "requires": [
+    "pk-identify-more-complex-patterns",
+    "pk-copy-and-continue-patterns"
+   ],
+   "ladder": [],
+   "tag": "enrichment",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-recognise-and-name-3-d-shapes",
+   "grade": "PK",
+   "skills": [
+    "shapes3d"
+   ],
+   "requires": [],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-use-3-d-shapes-for-tasks",
+   "grade": "PK",
+   "skills": [
+    "shapes3d"
+   ],
+   "requires": [
+    "pk-recognise-and-name-3-d-shapes"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-compose-shapes",
+   "grade": "PK",
+   "skills": [
+    "compose"
+   ],
+   "requires": [
+    "pk-manipulate-shapes"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-copy-2-d-shape-pictures",
+   "grade": "PK",
+   "skills": [
+    "draw",
+    "compose"
+   ],
+   "requires": [
+    "pk-compose-shapes"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-decompose-shapes",
+   "grade": "PK",
+   "skills": [
+    "compose"
+   ],
+   "requires": [
+    "pk-compose-shapes"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Also the base for halving a shape in the Fractions strand."
+  },
+  {
+   "slug": "pk-explain-shape-arrangements",
+   "grade": "PK",
+   "skills": [
+    "position",
+    "compose"
+   ],
+   "requires": [
+    "pk-describe-position",
+    "pk-compose-shapes"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-manipulate-shapes",
+   "grade": "PK",
+   "skills": [
+    "compose",
+    "translate",
+    "symmetry"
+   ],
+   "requires": [
+    "pk-rotate-shapes"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Slide, turn and flip: PK rung for translation (slide) and reflection (flip)."
+  },
+  {
+   "slug": "pk-rotate-shapes",
+   "grade": "PK",
+   "skills": [
+    "turns",
+    "compose"
+   ],
+   "requires": [
+    "pk-select-shapes-for-a-purpose"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Turning a shape is the PK rung of the turns and angles ladder."
+  },
+  {
+   "slug": "pk-select-shapes-for-a-purpose",
+   "grade": "PK",
+   "skills": [
+    "compose"
+   ],
+   "requires": [
+    "pk-identify-and-name-shapes-with-4-sides",
+    "pk-identify-and-name-circles-and-triangles"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-create-own-maps-and-plans-from-story-situations",
+   "grade": "PK",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "pk-create-own-maps-from-familiar-places"
+   ],
+   "ladder": [],
+   "tag": "enrichment",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-create-own-maps-from-familiar-places",
+   "grade": "PK",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "pk-represent-maps-with-models"
+   ],
+   "ladder": [],
+   "tag": "enrichment",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-create-own-pattern-rules",
+   "grade": "PK",
+   "skills": [
+    "pattern"
+   ],
+   "requires": [
+    "pk-explore-own-pattern-rules",
+    "pk-create-simple-patterns"
+   ],
+   "ladder": [],
+   "tag": "enrichment",
+   "confidence": "medium"
+  },
+  {
+   "slug": "pk-describe-positions",
+   "grade": "PK",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "pk-describe-position"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Revisits pk-describe-position later in the year with more words (above, under, in between)."
+  },
+  {
+   "slug": "pk-explore-mapping",
+   "grade": "PK",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "pk-describe-positions",
+    "pk-give-instructions-to-build"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-explore-own-pattern-rules",
+   "grade": "PK",
+   "skills": [
+    "pattern"
+   ],
+   "requires": [
+    "pk-identify-units-of-repeating-patterns"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Copy a pattern and say its rule: simpler than creating a rule, so placed before pk-create-own-pattern-rules."
+  },
+  {
+   "slug": "pk-give-instructions-to-build",
+   "grade": "PK",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "pk-describe-positions"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-identify-units-of-repeating-patterns",
+   "grade": "PK",
+   "skills": [
+    "pattern"
+   ],
+   "requires": [
+    "pk-copy-and-continue-patterns"
+   ],
+   "ladder": [],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-replicate-and-build-scenes-and-constructions",
+   "grade": "PK",
+   "skills": [
+    "draw",
+    "position"
+   ],
+   "requires": [
+    "pk-describe-positions",
+    "pk-copy-2-d-shape-pictures"
+   ],
+   "ladder": [],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-represent-maps-with-models",
+   "grade": "PK",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "pk-explore-mapping"
+   ],
+   "ladder": [],
+   "tag": "enrichment",
+   "confidence": "high"
+  },
+  {
+   "slug": "pk-visualise-from-different-positions",
+   "grade": "PK",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "pk-describe-positions"
+   ],
+   "ladder": [],
+   "tag": "enrichment",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-build-and-draw-shapes",
+   "grade": "K",
+   "skills": [
+    "draw"
+   ],
+   "requires": [
+    "k-recognise-and-name-2d-shapes",
+    "pk-copy-2-d-shape-pictures"
+   ],
+   "ladder": [
+    "pk-copy-2-d-shape-pictures"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-compose-shapes-from-smaller-shapes",
+   "grade": "K",
+   "skills": [
+    "compose"
+   ],
+   "requires": [
+    "k-recognise-and-name-2d-shapes",
+    "pk-compose-shapes"
+   ],
+   "ladder": [
+    "pk-compose-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-patterns-with-2d-and-3d-shapes",
+   "grade": "K",
+   "skills": [
+    "pattern"
+   ],
+   "requires": [
+    "k-recognise-and-name-2d-shapes",
+    "k-recognise-and-name-3d-shapes",
+    "pk-copy-and-continue-patterns"
+   ],
+   "ladder": [
+    "pk-copy-and-continue-patterns"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "The only K pattern lesson. Patterns are not a K CCSS standard; key as the K rung only."
+  },
+  {
+   "slug": "k-recognise-and-name-2d-shapes",
+   "grade": "K",
+   "skills": [
+    "name2d"
+   ],
+   "requires": [
+    "pk-identify-and-name-circles-and-triangles",
+    "pk-identify-and-name-shapes-with-4-sides"
+   ],
+   "ladder": [
+    "pk-identify-and-name-circles-and-triangles",
+    "pk-identify-and-name-shapes-with-4-sides"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-recognise-and-name-3d-shapes",
+   "grade": "K",
+   "skills": [
+    "shapes3d"
+   ],
+   "requires": [
+    "pk-recognise-and-name-3-d-shapes"
+   ],
+   "ladder": [
+    "pk-recognise-and-name-3-d-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-sort-2d-shapes",
+   "grade": "K",
+   "skills": [
+    "classify"
+   ],
+   "requires": [
+    "k-recognise-and-name-2d-shapes",
+    "pk-compare-circles-and-triangles"
+   ],
+   "ladder": [
+    "pk-compare-circles-and-triangles"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-sort-3-d-shapes",
+   "grade": "K",
+   "skills": [
+    "shapes3d",
+    "classify"
+   ],
+   "requires": [
+    "k-recognise-and-name-3d-shapes",
+    "pk-find-2-d-shapes-within-3-d-shapes"
+   ],
+   "ladder": [
+    "pk-find-2-d-shapes-within-3-d-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Flat faces and curved surfaces: needed for counting faces in G1."
+  },
+  {
+   "slug": "k-sort-3d-shapes",
+   "grade": "K",
+   "skills": [
+    "shapes3d",
+    "classify"
+   ],
+   "requires": [
+    "k-recognise-and-name-3d-shapes",
+    "pk-find-2-d-shapes-within-3-d-shapes"
+   ],
+   "ladder": [
+    "pk-find-2-d-shapes-within-3-d-shapes"
+   ],
+   "tag": "variant",
+   "confidence": "high",
+   "note": "Duplicates k-sort-3-d-shapes (same WRM step, same I can)."
+  },
+  {
+   "slug": "k-describe-position-above-and-below",
+   "grade": "K",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "pk-describe-positions",
+    "pk-describe-position"
+   ],
+   "ladder": [
+    "pk-describe-position"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-describe-position-forwards-and-backwards",
+   "grade": "K",
+   "skills": [
+    "position",
+    "translate"
+   ],
+   "requires": [
+    "k-describe-position-left-and-right",
+    "pk-describe-position"
+   ],
+   "ladder": [
+    "pk-describe-position"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Move and count squares: the K rung for movement, coordinates and translation."
+  },
+  {
+   "slug": "k-describe-position-left-and-right",
+   "grade": "K",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "pk-describe-position"
+   ],
+   "ladder": [
+    "pk-describe-position"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-describe-turns",
+   "grade": "K",
+   "skills": [
+    "turns"
+   ],
+   "requires": [
+    "pk-rotate-shapes"
+   ],
+   "ladder": [
+    "pk-rotate-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "k-ordinal-numbers",
+   "grade": "K",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "k-count-objects",
+    "pk-order-and-sequence-time"
+   ],
+   "ladder": [
+    "pk-order-and-sequence-time"
+   ],
+   "tag": "support",
+   "confidence": "low",
+   "note": "Ordinal counting (K.CC.B.4), not geometry: see strand_moves. Ladder uses first/then/finally from PK."
+  },
+  {
+   "slug": "g1-count-edges-on-3d-shapes",
+   "grade": "G1",
+   "skills": [
+    "shapes3d"
+   ],
+   "requires": [
+    "g1-count-faces-on-3d-shapes"
+   ],
+   "ladder": [
+    "pk-recognise-and-name-3-d-shapes",
+    "k-recognise-and-name-3d-shapes"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-count-faces-on-3d-shapes",
+   "grade": "G1",
+   "skills": [
+    "shapes3d"
+   ],
+   "requires": [
+    "g1-recognise-2d-and-3d-shapes",
+    "k-sort-3-d-shapes"
+   ],
+   "ladder": [
+    "pk-recognise-and-name-3-d-shapes",
+    "k-recognise-and-name-3d-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-count-sides-on-2d-shapes",
+   "grade": "G1",
+   "skills": [
+    "name2d"
+   ],
+   "requires": [
+    "g1-recognise-2d-and-3d-shapes",
+    "k-recognise-and-name-2d-shapes"
+   ],
+   "ladder": [
+    "pk-identify-and-name-circles-and-triangles",
+    "k-recognise-and-name-2d-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-count-vertices-on-2d-shapes",
+   "grade": "G1",
+   "skills": [
+    "name2d"
+   ],
+   "requires": [
+    "g1-count-sides-on-2d-shapes"
+   ],
+   "ladder": [
+    "pk-identify-and-name-circles-and-triangles",
+    "k-recognise-and-name-2d-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-count-vertices-on-3d-shapes",
+   "grade": "G1",
+   "skills": [
+    "shapes3d"
+   ],
+   "requires": [
+    "g1-count-edges-on-3d-shapes",
+    "g1-count-vertices-on-2d-shapes"
+   ],
+   "ladder": [
+    "pk-recognise-and-name-3-d-shapes",
+    "k-recognise-and-name-3d-shapes"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-draw-2d-shapes",
+   "grade": "G1",
+   "skills": [
+    "draw"
+   ],
+   "requires": [
+    "g1-count-vertices-on-2d-shapes",
+    "k-build-and-draw-shapes"
+   ],
+   "ladder": [
+    "pk-copy-2-d-shape-pictures",
+    "k-build-and-draw-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-make-patterns-with-2d-and-3d-shapes",
+   "grade": "G1",
+   "skills": [
+    "pattern"
+   ],
+   "requires": [
+    "k-patterns-with-2d-and-3d-shapes",
+    "g1-recognise-2d-and-3d-shapes"
+   ],
+   "ladder": [
+    "pk-copy-and-continue-patterns",
+    "k-patterns-with-2d-and-3d-shapes"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-recognise-2d-and-3d-shapes",
+   "grade": "G1",
+   "skills": [
+    "name2d",
+    "shapes3d"
+   ],
+   "requires": [
+    "k-recognise-and-name-2d-shapes",
+    "k-recognise-and-name-3d-shapes"
+   ],
+   "ladder": [
+    "pk-identify-and-name-circles-and-triangles",
+    "pk-recognise-and-name-3-d-shapes",
+    "k-recognise-and-name-2d-shapes",
+    "k-recognise-and-name-3d-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Two rungs per grade: the lesson covers both 2D and 3D names."
+  },
+  {
+   "slug": "g1-sort-2d-shapes",
+   "grade": "G1",
+   "skills": [
+    "classify"
+   ],
+   "requires": [
+    "g1-count-vertices-on-2d-shapes",
+    "k-sort-2d-shapes"
+   ],
+   "ladder": [
+    "pk-compare-circles-and-triangles",
+    "k-sort-2d-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-sort-3d-shapes",
+   "grade": "G1",
+   "skills": [
+    "shapes3d",
+    "classify"
+   ],
+   "requires": [
+    "g1-count-faces-on-3d-shapes",
+    "k-sort-3-d-shapes"
+   ],
+   "ladder": [
+    "pk-find-2-d-shapes-within-3-d-shapes",
+    "k-sort-3-d-shapes"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-compose-and-recompose-shapes",
+   "grade": "G1",
+   "skills": [
+    "compose"
+   ],
+   "requires": [
+    "k-compose-shapes-from-smaller-shapes",
+    "g1-recognise-2d-and-3d-shapes"
+   ],
+   "ladder": [
+    "pk-compose-shapes",
+    "k-compose-shapes-from-smaller-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-describe-movement",
+   "grade": "G1",
+   "skills": [
+    "position",
+    "translate"
+   ],
+   "requires": [
+    "g1-language-of-position",
+    "k-describe-position-forwards-and-backwards"
+   ],
+   "ladder": [
+    "pk-describe-position",
+    "k-describe-position-forwards-and-backwards"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-describe-movement-and-turns",
+   "grade": "G1",
+   "skills": [
+    "position",
+    "turns"
+   ],
+   "requires": [
+    "g1-describe-movement",
+    "g1-describe-turns"
+   ],
+   "ladder": [
+    "pk-describe-position",
+    "k-describe-position-forwards-and-backwards",
+    "k-describe-turns"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-describe-turns",
+   "grade": "G1",
+   "skills": [
+    "turns"
+   ],
+   "requires": [
+    "k-describe-turns"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-language-of-position",
+   "grade": "G1",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "k-describe-position-left-and-right",
+    "k-describe-position-above-and-below"
+   ],
+   "ladder": [
+    "pk-describe-position",
+    "k-describe-position-left-and-right",
+    "k-describe-position-above-and-below"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-shape-patterns-with-turns",
+   "grade": "G1",
+   "skills": [
+    "pattern",
+    "turns"
+   ],
+   "requires": [
+    "g1-describe-turns",
+    "g1-make-patterns-with-2d-and-3d-shapes"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns"
+   ],
+   "tag": "enrichment",
+   "confidence": "high"
+  },
+  {
+   "slug": "g1-lines-of-symmetry-on-shapes",
+   "grade": "G1",
+   "skills": [
+    "symmetry"
+   ],
+   "requires": [
+    "g1-recognise-2d-and-3d-shapes",
+    "k-recognise-a-half-of-an-object-or-a-shape"
+   ],
+   "ladder": [
+    "pk-combine-shapes-with-4-sides",
+    "k-recognise-a-half-of-an-object-or-a-shape"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Beyond G1 CCSS, but the lowest real symmetry lesson (leads to 4.G.A.3). K and PK rungs are halves and folding, from other units."
+  },
+  {
+   "slug": "g1-use-lines-of-symmetry-to-complete-shapes",
+   "grade": "G1",
+   "skills": [
+    "symmetry"
+   ],
+   "requires": [
+    "g1-lines-of-symmetry-on-shapes"
+   ],
+   "ladder": [
+    "pk-combine-shapes-with-4-sides",
+    "k-recognise-a-half-of-an-object-or-a-shape"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g2-draw-polygons",
+   "grade": "G2",
+   "skills": [
+    "draw"
+   ],
+   "requires": [
+    "g2-recognise-and-describe-2d-shapes",
+    "g1-draw-2d-shapes"
+   ],
+   "ladder": [
+    "pk-copy-2-d-shape-pictures",
+    "k-build-and-draw-shapes",
+    "g1-draw-2d-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-make-3d-shapes",
+   "grade": "G2",
+   "skills": [
+    "shapes3d"
+   ],
+   "requires": [
+    "g2-recognise-and-describe-3d-shapes"
+   ],
+   "ladder": [
+    "pk-recognise-and-name-3-d-shapes",
+    "k-recognise-and-name-3d-shapes",
+    "g1-count-faces-on-3d-shapes"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-measure-and-draw-accurately",
+   "grade": "G2",
+   "skills": [
+    "draw"
+   ],
+   "requires": [
+    "g1-measure-in-centimetres",
+    "g1-draw-2d-shapes"
+   ],
+   "ladder": [
+    "pk-compare-length",
+    "k-measure-length-in-centimetres",
+    "g1-measure-in-centimetres"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "A Measurement lesson (2.MD.A.1): see strand_moves. Still needed before g4-draw-lines-and-angles-accurately."
+  },
+  {
+   "slug": "g2-recognise-and-describe-2d-shapes",
+   "grade": "G2",
+   "skills": [
+    "name2d",
+    "classify"
+   ],
+   "requires": [
+    "g1-count-sides-on-2d-shapes",
+    "g1-count-vertices-on-2d-shapes"
+   ],
+   "ladder": [
+    "pk-identify-and-name-circles-and-triangles",
+    "k-recognise-and-name-2d-shapes",
+    "g1-count-sides-on-2d-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-recognise-and-describe-3d-shapes",
+   "grade": "G2",
+   "skills": [
+    "shapes3d"
+   ],
+   "requires": [
+    "g1-count-faces-on-3d-shapes",
+    "g1-count-edges-on-3d-shapes",
+    "g1-count-vertices-on-3d-shapes"
+   ],
+   "ladder": [
+    "pk-recognise-and-name-3-d-shapes",
+    "k-recognise-and-name-3d-shapes",
+    "g1-count-faces-on-3d-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-right-angles",
+   "grade": "G2",
+   "skills": [
+    "turns"
+   ],
+   "requires": [
+    "g2-turns-and-angles",
+    "g1-describe-turns"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-turns-and-angles",
+   "grade": "G2",
+   "skills": [
+    "turns"
+   ],
+   "requires": [
+    "g1-describe-turns"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g2-compare-angles",
+   "grade": "G2",
+   "skills": [
+    "turns"
+   ],
+   "requires": [
+    "g2-right-angles"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Acute and obtuse are taught again in g3-identify-angles."
+  },
+  {
+   "slug": "g2-horizontal-and-vertical",
+   "grade": "G2",
+   "skills": [
+    "lines"
+   ],
+   "requires": [
+    "g1-language-of-position"
+   ],
+   "ladder": [
+    "pk-describe-position",
+    "k-describe-position-above-and-below",
+    "g1-language-of-position"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Ladder uses the direction words (up/down, left/right), the nearest simpler idea."
+  },
+  {
+   "slug": "g2-parallel-and-perpendicular",
+   "grade": "G2",
+   "skills": [
+    "lines"
+   ],
+   "requires": [
+    "g2-horizontal-and-vertical",
+    "g2-right-angles"
+   ],
+   "ladder": [
+    "pk-copy-2-d-shape-pictures",
+    "k-build-and-draw-shapes",
+    "g1-draw-2d-shapes"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Beyond G2 CCSS, but needed by g3-quadrilaterals and 4.G.A.1. Lower rungs are drawing straight sides: no earlier lesson on lines."
+  },
+  {
+   "slug": "g3-polygons",
+   "grade": "G3",
+   "skills": [
+    "name2d"
+   ],
+   "requires": [
+    "g2-recognise-and-describe-2d-shapes",
+    "g2-draw-polygons"
+   ],
+   "ladder": [
+    "pk-identify-and-name-circles-and-triangles",
+    "k-recognise-and-name-2d-shapes",
+    "g1-count-sides-on-2d-shapes",
+    "g2-recognise-and-describe-2d-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-quadrilaterals",
+   "grade": "G3",
+   "skills": [
+    "classify"
+   ],
+   "requires": [
+    "g3-identify-angles",
+    "g2-parallel-and-perpendicular",
+    "g2-recognise-and-describe-2d-shapes"
+   ],
+   "ladder": [
+    "pk-identify-and-name-shapes-with-4-sides",
+    "k-sort-2d-shapes",
+    "g1-sort-2d-shapes",
+    "g2-recognise-and-describe-2d-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-triangles",
+   "grade": "G3",
+   "skills": [
+    "classify"
+   ],
+   "requires": [
+    "g3-identify-angles",
+    "g2-recognise-and-describe-2d-shapes"
+   ],
+   "ladder": [
+    "pk-identify-and-name-circles-and-triangles",
+    "k-sort-2d-shapes",
+    "g1-sort-2d-shapes",
+    "g2-recognise-and-describe-2d-shapes"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-compare-and-order-angles",
+   "grade": "G3",
+   "skills": [
+    "turns"
+   ],
+   "requires": [
+    "g3-identify-angles"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g3-complete-a-symmetric-figure",
+   "grade": "G3",
+   "skills": [
+    "symmetry"
+   ],
+   "requires": [
+    "g3-lines-of-symmetry",
+    "g1-use-lines-of-symmetry-to-complete-shapes"
+   ],
+   "ladder": [
+    "pk-manipulate-shapes",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "g1-use-lines-of-symmetry-to-complete-shapes"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "No G2 rung: this skill is not taught in G2 (not a key gap)."
+  },
+  {
+   "slug": "g3-describe-position-using-coordinates",
+   "grade": "G3",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "g1-describe-movement",
+    "g2-number-line-to-100"
+   ],
+   "ladder": [
+    "pk-describe-position",
+    "k-describe-position-forwards-and-backwards",
+    "g1-describe-movement",
+    "g2-number-line-to-100"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "Beyond G3 CCSS, but the first coordinates lesson (rung to 5.G.A.1). G2 rung is the number line (an axis is a number line): no G2 position lesson exists."
+  },
+  {
+   "slug": "g3-describe-translation-on-a-grid",
+   "grade": "G3",
+   "skills": [
+    "translate"
+   ],
+   "requires": [
+    "g3-translate-on-a-grid"
+   ],
+   "ladder": [
+    "pk-manipulate-shapes",
+    "k-describe-position-forwards-and-backwards",
+    "g1-describe-movement"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "Translation is beyond K-5 CCSS. No G2 rung: this skill is not taught in G2 (not a key gap)."
+  },
+  {
+   "slug": "g3-draw-2-d-shapes-on-a-grid",
+   "grade": "G3",
+   "skills": [
+    "position",
+    "draw"
+   ],
+   "requires": [
+    "g3-plot-coordinates",
+    "g3-polygons"
+   ],
+   "ladder": [
+    "pk-describe-position",
+    "k-describe-position-forwards-and-backwards",
+    "g1-describe-movement",
+    "g2-number-line-to-100"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g3-identify-angles",
+   "grade": "G3",
+   "skills": [
+    "turns"
+   ],
+   "requires": [
+    "g2-right-angles",
+    "g2-compare-angles"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Listed as beyond G3 CCSS, but every G4 angle lesson stands on it."
+  },
+  {
+   "slug": "g3-lines-of-symmetry",
+   "grade": "G3",
+   "skills": [
+    "symmetry"
+   ],
+   "requires": [
+    "g1-lines-of-symmetry-on-shapes",
+    "g3-polygons"
+   ],
+   "ladder": [
+    "pk-combine-shapes-with-4-sides",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "g1-lines-of-symmetry-on-shapes"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "No G2 rung: this skill is not taught in G2 (not a key gap)."
+  },
+  {
+   "slug": "g3-plot-coordinates",
+   "grade": "G3",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "g3-describe-position-using-coordinates"
+   ],
+   "ladder": [
+    "pk-describe-position",
+    "k-describe-position-forwards-and-backwards",
+    "g1-describe-movement",
+    "g2-number-line-to-100"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g3-translate-on-a-grid",
+   "grade": "G3",
+   "skills": [
+    "translate"
+   ],
+   "requires": [
+    "g3-plot-coordinates",
+    "g1-describe-movement"
+   ],
+   "ladder": [
+    "pk-manipulate-shapes",
+    "k-describe-position-forwards-and-backwards",
+    "g1-describe-movement"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "Translation is beyond K-5 CCSS. No G2 rung: this skill is not taught in G2 (not a key gap)."
+  },
+  {
+   "slug": "g3-understand-angles-as-turns",
+   "grade": "G3",
+   "skills": [
+    "turns"
+   ],
+   "requires": [
+    "g2-turns-and-angles"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-turns-and-angles"
+   ],
+   "tag": "variant",
+   "confidence": "high",
+   "note": "Same I can as g2-turns-and-angles (describe a turn by size and direction)."
+  },
+  {
+   "slug": "g4-3d-shapes",
+   "grade": "G4",
+   "skills": [
+    "shapes3d"
+   ],
+   "requires": [
+    "g2-recognise-and-describe-3d-shapes"
+   ],
+   "ladder": [
+    "pk-recognise-and-name-3-d-shapes",
+    "k-recognise-and-name-3d-shapes",
+    "g1-count-faces-on-3d-shapes",
+    "g2-recognise-and-describe-3d-shapes"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Review of faces, edges and vertices. No G3 rung: this skill is not taught in G3 (not a key gap)."
+  },
+  {
+   "slug": "g4-calculate-angles-around-a-point",
+   "grade": "G4",
+   "skills": [
+    "angle-calc"
+   ],
+   "requires": [
+    "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+    "g4-understand-and-use-degrees",
+    "g3-subtract-two-4-digit-numbers-one-exchange"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g3-identify-angles"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Needs subtraction from 360 (other strand)."
+  },
+  {
+   "slug": "g4-calculate-angles-on-a-straight-line",
+   "grade": "G4",
+   "skills": [
+    "angle-calc"
+   ],
+   "requires": [
+    "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+    "g4-understand-and-use-degrees",
+    "g3-subtract-two-4-digit-numbers-one-exchange"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g3-identify-angles"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Needs subtraction from 180 (other strand)."
+  },
+  {
+   "slug": "g4-classify-angles",
+   "grade": "G4",
+   "skills": [
+    "turns"
+   ],
+   "requires": [
+    "g4-understand-and-use-degrees",
+    "g3-identify-angles"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g3-identify-angles"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-draw-lines-and-angles-accurately",
+   "grade": "G4",
+   "skills": [
+    "angle-measure",
+    "draw"
+   ],
+   "requires": [
+    "g4-measure-angles-up-to-180",
+    "g2-measure-and-draw-accurately"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g2-measure-and-draw-accurately",
+    "g3-identify-angles"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Two G2 rungs: right angles and using a ruler."
+  },
+  {
+   "slug": "g4-estimate-angles",
+   "grade": "G4",
+   "skills": [
+    "angle-measure"
+   ],
+   "requires": [
+    "g4-classify-angles",
+    "g4-understand-and-use-degrees"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g3-identify-angles"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-lengths-and-angles-in-shapes",
+   "grade": "G4",
+   "skills": [
+    "angle-calc",
+    "classify"
+   ],
+   "requires": [
+    "g4-calculate-angles-on-a-straight-line",
+    "g3-quadrilaterals"
+   ],
+   "ladder": [
+    "pk-identify-and-name-shapes-with-4-sides",
+    "k-sort-2d-shapes",
+    "g1-sort-2d-shapes",
+    "g2-recognise-and-describe-2d-shapes",
+    "g3-quadrilaterals"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g4-measure-angles-up-to-180",
+   "grade": "G4",
+   "skills": [
+    "angle-measure"
+   ],
+   "requires": [
+    "g4-classify-angles",
+    "g4-understand-and-use-degrees"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g3-identify-angles"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-points-lines-line-segments-and-rays",
+   "grade": "G4",
+   "skills": [
+    "lines"
+   ],
+   "requires": [
+    "g2-parallel-and-perpendicular",
+    "g2-horizontal-and-vertical"
+   ],
+   "ladder": [
+    "pk-copy-2-d-shape-pictures",
+    "k-build-and-draw-shapes",
+    "g1-draw-2d-shapes",
+    "g2-parallel-and-perpendicular"
+   ],
+   "tag": "key",
+   "confidence": "medium",
+   "note": "No G3 rung: this skill is not taught in G3 (not a key gap)."
+  },
+  {
+   "slug": "g4-regular-and-irregular-polygons",
+   "grade": "G4",
+   "skills": [
+    "name2d",
+    "classify"
+   ],
+   "requires": [
+    "g3-polygons",
+    "g4-measure-angles-up-to-180"
+   ],
+   "ladder": [
+    "pk-identify-and-name-circles-and-triangles",
+    "k-recognise-and-name-2d-shapes",
+    "g1-count-sides-on-2d-shapes",
+    "g2-recognise-and-describe-2d-shapes",
+    "g3-polygons"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-understand-and-use-degrees",
+   "grade": "G4",
+   "skills": [
+    "angle-measure",
+    "turns"
+   ],
+   "requires": [
+    "g3-identify-angles",
+    "g2-turns-and-angles"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g3-identify-angles"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-lines-of-symmetry",
+   "grade": "G4",
+   "skills": [
+    "symmetry"
+   ],
+   "requires": [
+    "g3-lines-of-symmetry",
+    "g4-regular-and-irregular-polygons"
+   ],
+   "ladder": [
+    "pk-combine-shapes-with-4-sides",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "g1-lines-of-symmetry-on-shapes",
+    "g3-lines-of-symmetry"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "No G2 rung: this skill is not taught in G2 (not a key gap)."
+  },
+  {
+   "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+   "grade": "G4",
+   "skills": [
+    "angle-calc"
+   ],
+   "requires": [
+    "g4-measure-angles-up-to-180",
+    "g4-understand-and-use-degrees"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g3-identify-angles"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Sits in unit G4.MD.2 (Statistics) but belongs with G4.G.1 Shape. Teach before the straight-line and around-a-point lessons."
+  },
+  {
+   "slug": "g4-draw-line-graphs",
+   "grade": "G4",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "g3-draw-line-graphs",
+    "g4-read-and-plot-coordinates"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-block-diagrams",
+    "g2-draw-bar-charts",
+    "g3-draw-line-graphs"
+   ],
+   "tag": "support",
+   "confidence": "low",
+   "note": "A Statistics lesson: see strand_moves. Ladder borrowed from Statistics; the Statistics map should own it."
+  },
+  {
+   "slug": "g4-problem-solving-with-coordinates",
+   "grade": "G4",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "g4-read-and-plot-coordinates",
+    "g3-draw-2-d-shapes-on-a-grid"
+   ],
+   "ladder": [
+    "pk-describe-position",
+    "k-describe-position-forwards-and-backwards",
+    "g1-describe-movement",
+    "g2-number-line-to-100",
+    "g3-draw-2-d-shapes-on-a-grid"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g4-read-and-interpret-line-graphs",
+   "grade": "G4",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "g3-interpret-line-graphs",
+    "g4-draw-line-graphs"
+   ],
+   "ladder": [
+    "pk-sort-objects-to-a-type",
+    "k-sort-into-categories-count-each-group-and-find-the-total",
+    "g1-interpret-pictograms-1-1",
+    "g2-interpret-bar-charts",
+    "g3-interpret-line-graphs"
+   ],
+   "tag": "support",
+   "confidence": "low",
+   "note": "A Statistics lesson: see strand_moves. Ladder borrowed from Statistics; the Statistics map should own it."
+  },
+  {
+   "slug": "g4-read-and-plot-coordinates",
+   "grade": "G4",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "g3-describe-position-using-coordinates",
+    "g3-plot-coordinates"
+   ],
+   "ladder": [
+    "pk-describe-position",
+    "k-describe-position-forwards-and-backwards",
+    "g1-describe-movement",
+    "g2-number-line-to-100",
+    "g3-describe-position-using-coordinates"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Fills the old to-build cell \"G4 describe position with coordinates\"."
+  },
+  {
+   "slug": "g4-reflection-in-horizontal-and-vertical-lines",
+   "grade": "G4",
+   "skills": [
+    "symmetry"
+   ],
+   "requires": [
+    "g4-lines-of-symmetry",
+    "g3-complete-a-symmetric-figure"
+   ],
+   "ladder": [
+    "pk-manipulate-shapes",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "g1-use-lines-of-symmetry-to-complete-shapes",
+    "g3-complete-a-symmetric-figure"
+   ],
+   "tag": "support",
+   "confidence": "medium",
+   "note": "Beyond CCSS. No G2 rung: this skill is not taught in G2 (not a key gap)."
+  },
+  {
+   "slug": "g4-translation",
+   "grade": "G4",
+   "skills": [
+    "translate"
+   ],
+   "requires": [
+    "g4-read-and-plot-coordinates",
+    "g3-describe-translation-on-a-grid"
+   ],
+   "ladder": [
+    "pk-manipulate-shapes",
+    "k-describe-position-forwards-and-backwards",
+    "g1-describe-movement",
+    "g3-describe-translation-on-a-grid"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "Beyond K-5 CCSS. No G2 rung: this skill is not taught in G2 (not a key gap)."
+  },
+  {
+   "slug": "g4-translation-with-coordinates",
+   "grade": "G4",
+   "skills": [
+    "translate"
+   ],
+   "requires": [
+    "g4-translation",
+    "g3-translate-on-a-grid"
+   ],
+   "ladder": [
+    "pk-manipulate-shapes",
+    "k-describe-position-forwards-and-backwards",
+    "g1-describe-movement",
+    "g3-translate-on-a-grid"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "Beyond K-5 CCSS. No G2 rung: this skill is not taught in G2 (not a key gap)."
+  },
+  {
+   "slug": "g5-calculate-angles",
+   "grade": "G5",
+   "skills": [
+    "angle-calc"
+   ],
+   "requires": [
+    "g4-calculate-angles-on-a-straight-line",
+    "g4-calculate-angles-around-a-point",
+    "g5-measure-and-classify-angles"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g3-identify-angles",
+    "g4-calculate-angles-on-a-straight-line"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+   "grade": "G5",
+   "skills": [
+    "classify"
+   ],
+   "requires": [
+    "g3-quadrilaterals",
+    "g4-regular-and-irregular-polygons",
+    "g4-lengths-and-angles-in-shapes"
+   ],
+   "ladder": [
+    "pk-identify-and-name-shapes-with-4-sides",
+    "k-sort-2d-shapes",
+    "g1-sort-2d-shapes",
+    "g2-recognise-and-describe-2d-shapes",
+    "g3-quadrilaterals",
+    "g3-triangles",
+    "g4-regular-and-irregular-polygons"
+   ],
+   "tag": "key",
+   "confidence": "high",
+   "note": "Two G3 rungs: quadrilaterals and triangles."
+  },
+  {
+   "slug": "g5-draw-shapes-accurately",
+   "grade": "G5",
+   "skills": [
+    "draw",
+    "angle-measure"
+   ],
+   "requires": [
+    "g4-draw-lines-and-angles-accurately",
+    "g5-measure-and-classify-angles"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g3-identify-angles",
+    "g4-draw-lines-and-angles-accurately"
+   ],
+   "tag": "support",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-measure-and-classify-angles",
+   "grade": "G5",
+   "skills": [
+    "angle-measure",
+    "turns"
+   ],
+   "requires": [
+    "g4-measure-angles-up-to-180",
+    "g4-classify-angles"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g3-identify-angles",
+    "g4-classify-angles",
+    "g4-measure-angles-up-to-180"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-the-first-quadrant",
+   "grade": "G5",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "g4-read-and-plot-coordinates",
+    "g4-problem-solving-with-coordinates"
+   ],
+   "ladder": [
+    "pk-describe-position",
+    "k-describe-position-forwards-and-backwards",
+    "g1-describe-movement",
+    "g2-number-line-to-100",
+    "g3-describe-position-using-coordinates",
+    "g4-read-and-plot-coordinates"
+   ],
+   "tag": "key",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-angles-in-a-triangle",
+   "grade": "G5",
+   "skills": [
+    "angle-calc"
+   ],
+   "requires": [
+    "g5-calculate-angles",
+    "g3-triangles"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g3-identify-angles",
+    "g4-calculate-angles-on-a-straight-line"
+   ],
+   "tag": "support",
+   "confidence": "high",
+   "note": "Beyond K-5 CCSS, but the head of the G5 angle-sum lessons."
+  },
+  {
+   "slug": "g5-angles-in-a-triangle-missing-angles",
+   "grade": "G5",
+   "skills": [
+    "angle-calc"
+   ],
+   "requires": [
+    "g5-angles-in-a-triangle-special-cases",
+    "g5-vertically-opposite-angles"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g3-identify-angles",
+    "g4-calculate-angles-on-a-straight-line"
+   ],
+   "tag": "enrichment",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-angles-in-a-triangle-special-cases",
+   "grade": "G5",
+   "skills": [
+    "angle-calc"
+   ],
+   "requires": [
+    "g5-angles-in-a-triangle",
+    "g3-triangles"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g3-triangles",
+    "g4-calculate-angles-on-a-straight-line"
+   ],
+   "tag": "enrichment",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-angles-in-polygons",
+   "grade": "G5",
+   "skills": [
+    "angle-calc"
+   ],
+   "requires": [
+    "g5-angles-in-quadrilaterals",
+    "g4-regular-and-irregular-polygons"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g3-identify-angles",
+    "g4-calculate-angles-on-a-straight-line"
+   ],
+   "tag": "enrichment",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-angles-in-quadrilaterals",
+   "grade": "G5",
+   "skills": [
+    "angle-calc"
+   ],
+   "requires": [
+    "g5-angles-in-a-triangle",
+    "g3-quadrilaterals"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g3-identify-angles",
+    "g4-calculate-angles-on-a-straight-line"
+   ],
+   "tag": "enrichment",
+   "confidence": "high"
+  },
+  {
+   "slug": "g5-circles",
+   "grade": "G5",
+   "skills": [
+    "name2d"
+   ],
+   "requires": [
+    "g4-points-lines-line-segments-and-rays",
+    "g2-doubling-and-halving"
+   ],
+   "ladder": [
+    "pk-identify-and-name-circles-and-triangles",
+    "k-recognise-and-name-2d-shapes",
+    "g1-count-sides-on-2d-shapes",
+    "g2-recognise-and-describe-2d-shapes",
+    "g3-polygons",
+    "g4-regular-and-irregular-polygons"
+   ],
+   "tag": "enrichment",
+   "confidence": "low",
+   "note": "Beyond CCSS. No earlier circle-parts lesson: ladder is the shape-naming ladder."
+  },
+  {
+   "slug": "g5-draw-pie-charts",
+   "grade": "G5",
+   "skills": [
+    "angle-measure"
+   ],
+   "requires": [
+    "g5-draw-shapes-accurately",
+    "g5-read-and-interpret-pie-charts",
+    "g5-fraction-of-an-amount"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g3-identify-angles",
+    "g4-draw-lines-and-angles-accurately"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "A Statistics lesson: see strand_moves. Ladder follows the hard part: drawing angles with a protractor."
+  },
+  {
+   "slug": "g5-nets-of-3d-shapes",
+   "grade": "G5",
+   "skills": [
+    "shapes3d"
+   ],
+   "requires": [
+    "g4-3d-shapes"
+   ],
+   "ladder": [
+    "pk-recognise-and-name-3-d-shapes",
+    "k-recognise-and-name-3d-shapes",
+    "g1-count-faces-on-3d-shapes",
+    "g2-recognise-and-describe-3d-shapes",
+    "g4-3d-shapes"
+   ],
+   "tag": "enrichment",
+   "confidence": "high",
+   "note": "Beyond CCSS. No G3 rung: this skill is not taught in G3 (not a key gap)."
+  },
+  {
+   "slug": "g5-read-and-plot-points-in-four-quadrants",
+   "grade": "G5",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "g5-the-first-quadrant",
+    "g5-negative-numbers"
+   ],
+   "ladder": [
+    "pk-describe-position",
+    "k-describe-position-forwards-and-backwards",
+    "g1-describe-movement",
+    "g2-number-line-to-100",
+    "g3-describe-position-using-coordinates",
+    "g4-read-and-plot-coordinates"
+   ],
+   "tag": "enrichment",
+   "confidence": "high",
+   "note": "Beyond CCSS (grade 6)."
+  },
+  {
+   "slug": "g5-reflections",
+   "grade": "G5",
+   "skills": [
+    "symmetry"
+   ],
+   "requires": [
+    "g5-read-and-plot-points-in-four-quadrants",
+    "g4-reflection-in-horizontal-and-vertical-lines"
+   ],
+   "ladder": [
+    "pk-manipulate-shapes",
+    "k-recognise-a-half-of-an-object-or-a-shape",
+    "g1-use-lines-of-symmetry-to-complete-shapes",
+    "g3-complete-a-symmetric-figure",
+    "g4-reflection-in-horizontal-and-vertical-lines"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "Beyond K-5 CCSS. No G2 rung: this skill is not taught in G2 (not a key gap)."
+  },
+  {
+   "slug": "g5-similar-shapes",
+   "grade": "G5",
+   "skills": [
+    "classify"
+   ],
+   "requires": [
+    "g5-use-scale-factors"
+   ],
+   "ladder": [
+    "pk-double-to-8-make-a-double",
+    "k-make-doubles",
+    "g1-doubling-and-halving",
+    "g2-doubling-and-halving",
+    "g3-related-facts-multiplication-and-division",
+    "g4-multiplicative-comparison-times-as-many"
+   ],
+   "tag": "enrichment",
+   "confidence": "low",
+   "note": "A ratio lesson (6.RP.A.3): see strand_moves. Ladder is the doubling / times-as-many ladder from Multiplication."
+  },
+  {
+   "slug": "g5-solve-problems-with-coordinates",
+   "grade": "G5",
+   "skills": [
+    "position"
+   ],
+   "requires": [
+    "g5-the-first-quadrant",
+    "g5-read-and-plot-points-in-four-quadrants",
+    "g4-problem-solving-with-coordinates"
+   ],
+   "ladder": [
+    "pk-describe-position",
+    "k-describe-position-forwards-and-backwards",
+    "g1-describe-movement",
+    "g2-number-line-to-100",
+    "g3-describe-position-using-coordinates",
+    "g4-problem-solving-with-coordinates"
+   ],
+   "tag": "support",
+   "confidence": "medium"
+  },
+  {
+   "slug": "g5-translations",
+   "grade": "G5",
+   "skills": [
+    "translate"
+   ],
+   "requires": [
+    "g5-read-and-plot-points-in-four-quadrants",
+    "g4-translation-with-coordinates"
+   ],
+   "ladder": [
+    "pk-manipulate-shapes",
+    "k-describe-position-forwards-and-backwards",
+    "g1-describe-movement",
+    "g3-translate-on-a-grid",
+    "g4-translation-with-coordinates"
+   ],
+   "tag": "enrichment",
+   "confidence": "medium",
+   "note": "Beyond K-5 CCSS. No G2 rung: this skill is not taught in G2 (not a key gap)."
+  },
+  {
+   "slug": "g5-vertically-opposite-angles",
+   "grade": "G5",
+   "skills": [
+    "angle-calc"
+   ],
+   "requires": [
+    "g5-calculate-angles"
+   ],
+   "ladder": [
+    "pk-rotate-shapes",
+    "k-describe-turns",
+    "g1-describe-turns",
+    "g2-right-angles",
+    "g3-identify-angles",
+    "g4-calculate-angles-on-a-straight-line"
+   ],
+   "tag": "enrichment",
+   "confidence": "high",
+   "note": "Beyond K-5 CCSS."
+  }
+ ],
+ "gaps": [],
+ "old_map_fixes": [
+  {
+   "slug": "pk-3-d-shapes-in-the-environment",
+   "old": "requires: pk-copy-and-continue-patterns; chain: none",
+   "new": "requires: pk-recognise-and-name-3-d-shapes; ladder: none",
+   "why": "A 3D shapes lesson was chained to a pattern lesson."
+  },
+  {
+   "slug": "pk-identify-more-complex-patterns",
+   "old": "requires: pk-3-d-shapes-in-the-environment; chain: none",
+   "new": "requires: pk-copy-and-continue-patterns; ladder: none",
+   "why": "A pattern lesson was chained to a 3D shapes lesson."
+  },
+  {
+   "slug": "pk-use-3-d-shapes-for-tasks",
+   "old": "requires: pk-find-2-d-shapes-within-3-d-shapes-summer; chain: none",
+   "new": "requires: pk-recognise-and-name-3-d-shapes; ladder: none",
+   "why": "It required the summer revisit lesson, which comes later in the year."
+  },
+  {
+   "slug": "pk-explain-shape-arrangements",
+   "old": "requires: pk-compose-shapes; chain: none",
+   "new": "requires: pk-describe-position, pk-compose-shapes; ladder: none",
+   "why": "Saying where a shape is needs position words."
+  },
+  {
+   "slug": "pk-replicate-and-build-scenes-and-constructions",
+   "old": "requires: pk-explore-own-pattern-rules; chain: none",
+   "new": "requires: pk-describe-positions, pk-copy-2-d-shape-pictures; ladder: none",
+   "why": "Copying a scene needs position words, not pattern rules."
+  },
+  {
+   "slug": "k-patterns-with-2d-and-3d-shapes",
+   "old": "requires: k-sort-2d-shapes, pk-rotate-shapes; chain: pk-rotate-shapes",
+   "new": "requires: k-recognise-and-name-2d-shapes, k-recognise-and-name-3d-shapes, pk-copy-and-continue-patterns; ladder: pk-copy-and-continue-patterns",
+   "why": "Pattern lesson was chained to rotating shapes; PK pattern lessons exist."
+  },
+  {
+   "slug": "k-recognise-and-name-2d-shapes",
+   "old": "requires: k-sort-3d-shapes, pk-recognise-and-name-3-d-shapes; chain: pk-recognise-and-name-3-d-shapes",
+   "new": "requires: pk-identify-and-name-circles-and-triangles, pk-identify-and-name-shapes-with-4-sides; ladder: pk-identify-and-name-shapes-with-4-sides > pk-identify-and-name-circles-and-triangles",
+   "why": "Naming 2D shapes was chained to 3D lessons; PK 2D naming lessons exist."
+  },
+  {
+   "slug": "k-sort-2d-shapes",
+   "old": "requires: k-compose-shapes-from-smaller-shapes, pk-rotate-shapes; chain: pk-rotate-shapes",
+   "new": "requires: k-recognise-and-name-2d-shapes, pk-compare-circles-and-triangles; ladder: pk-compare-circles-and-triangles",
+   "why": "Sorting needs naming and comparing, not composing or rotating."
+  },
+  {
+   "slug": "k-sort-3d-shapes",
+   "old": "requires: k-recognise-and-name-3d-shapes, pk-decompose-shapes; chain: pk-decompose-shapes",
+   "new": "requires: k-recognise-and-name-3d-shapes, pk-find-2-d-shapes-within-3-d-shapes; ladder: pk-find-2-d-shapes-within-3-d-shapes",
+   "why": "Sorting 3D shapes was chained to decomposing 2D shapes."
+  },
+  {
+   "slug": "k-describe-position-left-and-right",
+   "old": "requires: k-describe-turns, pk-describe-position; chain: pk-describe-position",
+   "new": "requires: pk-describe-position; ladder: pk-describe-position",
+   "why": "Left and right does not need turns first."
+  },
+  {
+   "slug": "k-describe-turns",
+   "old": "requires: pk-describe-positions; chain: pk-describe-positions",
+   "new": "requires: pk-rotate-shapes; ladder: pk-rotate-shapes",
+   "why": "Turns come from turning shapes, not position words."
+  },
+  {
+   "slug": "k-ordinal-numbers",
+   "old": "requires: k-describe-position-above-and-below, pk-continue-patterns-beyond-10-14-20; chain: pk-describe-position",
+   "new": "requires: k-count-objects, pk-order-and-sequence-time; ladder: pk-order-and-sequence-time",
+   "why": "Ordinal numbers need counting, not above and below."
+  },
+  {
+   "slug": "g1-count-edges-on-3d-shapes",
+   "old": "requires: g1-recognise-2d-and-3d-shapes, k-recognise-and-name-3d-shapes; chain: k-recognise-and-name-3d-shapes > pk-recognise-and-name-3-d-shapes",
+   "new": "requires: g1-count-faces-on-3d-shapes; ladder: k-recognise-and-name-3d-shapes > pk-recognise-and-name-3-d-shapes",
+   "why": "Edges come after faces."
+  },
+  {
+   "slug": "g1-count-faces-on-3d-shapes",
+   "old": "requires: g1-sort-2d-shapes, k-recognise-and-name-3d-shapes; chain: k-recognise-and-name-3d-shapes > pk-recognise-and-name-3-d-shapes",
+   "new": "requires: g1-recognise-2d-and-3d-shapes, k-sort-3-d-shapes; ladder: k-recognise-and-name-3d-shapes > pk-recognise-and-name-3-d-shapes",
+   "why": "Counting faces was chained to sorting 2D shapes."
+  },
+  {
+   "slug": "g1-make-patterns-with-2d-and-3d-shapes",
+   "old": "requires: g1-sort-3d-shapes, k-patterns-with-2d-and-3d-shapes; chain: k-patterns-with-2d-and-3d-shapes > pk-rotate-shapes",
+   "new": "requires: k-patterns-with-2d-and-3d-shapes, g1-recognise-2d-and-3d-shapes; ladder: k-patterns-with-2d-and-3d-shapes > pk-copy-and-continue-patterns",
+   "why": "The PK rung was rotating shapes, not a pattern lesson."
+  },
+  {
+   "slug": "g1-recognise-2d-and-3d-shapes",
+   "old": "requires: g1-count-faces-on-3d-shapes, k-recognise-and-name-2d-shapes; chain: k-recognise-and-name-2d-shapes > pk-recognise-and-name-3-d-shapes",
+   "new": "requires: k-recognise-and-name-2d-shapes, k-recognise-and-name-3d-shapes; ladder: k-recognise-and-name-3d-shapes > k-recognise-and-name-2d-shapes > pk-recognise-and-name-3-d-shapes > pk-identify-and-name-circles-and-triangles",
+   "why": "It required counting faces, which comes after it."
+  },
+  {
+   "slug": "g1-sort-3d-shapes",
+   "old": "requires: g1-count-vertices-on-3d-shapes, k-sort-3-d-shapes; chain: k-sort-3-d-shapes > pk-find-2-d-shapes-within-3-d-shapes-summer",
+   "new": "requires: g1-count-faces-on-3d-shapes, k-sort-3-d-shapes; ladder: k-sort-3-d-shapes > pk-find-2-d-shapes-within-3-d-shapes",
+   "why": "The old PK rung was the duplicate summer lesson."
+  },
+  {
+   "slug": "g1-language-of-position",
+   "old": "requires: g1-compose-and-recompose-shapes, k-describe-position-above-and-below; chain: k-describe-position-above-and-below > pk-describe-position",
+   "new": "requires: k-describe-position-left-and-right, k-describe-position-above-and-below; ladder: k-describe-position-above-and-below > k-describe-position-left-and-right > pk-describe-position",
+   "why": "Position words were chained to composing shapes."
+  },
+  {
+   "slug": "g2-draw-polygons",
+   "old": "requires: g2-right-angles, g1-draw-2d-shapes; chain: g1-draw-2d-shapes > k-build-and-draw-shapes > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g2-recognise-and-describe-2d-shapes, g1-draw-2d-shapes; ladder: g1-draw-2d-shapes > k-build-and-draw-shapes > pk-copy-2-d-shape-pictures",
+   "why": "Drawing polygons does not need right angles first."
+  },
+  {
+   "slug": "g2-measure-and-draw-accurately",
+   "old": "requires: g1-draw-2d-shapes; chain: g1-draw-2d-shapes > k-build-and-draw-shapes > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g1-measure-in-centimetres, g1-draw-2d-shapes; ladder: g1-measure-in-centimetres > k-measure-length-in-centimetres > pk-compare-length",
+   "why": "Ruler work needs measuring in centimetres first."
+  },
+  {
+   "slug": "g2-recognise-and-describe-2d-shapes",
+   "old": "requires: g2-turns-and-angles, g1-recognise-2d-and-3d-shapes; chain: g1-recognise-2d-and-3d-shapes > k-recognise-and-name-2d-shapes > pk-recognise-and-name-3-d-shapes",
+   "new": "requires: g1-count-sides-on-2d-shapes, g1-count-vertices-on-2d-shapes; ladder: g1-count-sides-on-2d-shapes > k-recognise-and-name-2d-shapes > pk-identify-and-name-circles-and-triangles",
+   "why": "Describing 2D shapes was chained to turns and angles."
+  },
+  {
+   "slug": "g2-right-angles",
+   "old": "requires: g2-make-3d-shapes, g1-describe-turns; chain: g1-describe-turns > k-describe-turns > pk-describe-positions",
+   "new": "requires: g2-turns-and-angles, g1-describe-turns; ladder: g1-describe-turns > k-describe-turns > pk-rotate-shapes",
+   "why": "Right angles were chained to making 3D shapes and counting 3D vertices."
+  },
+  {
+   "slug": "g2-turns-and-angles",
+   "old": "requires: g2-measure-and-draw-accurately, g1-describe-turns; chain: g1-describe-turns > k-describe-turns > pk-describe-positions",
+   "new": "requires: g1-describe-turns; ladder: g1-describe-turns > k-describe-turns > pk-rotate-shapes",
+   "why": "Turns were chained to measuring with a ruler."
+  },
+  {
+   "slug": "g3-quadrilaterals",
+   "old": "requires: g3-triangles, g2-draw-polygons; chain: g2-draw-polygons > g1-draw-2d-shapes > k-build-and-draw-shapes > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g3-identify-angles, g2-parallel-and-perpendicular, g2-recognise-and-describe-2d-shapes; ladder: g2-recognise-and-describe-2d-shapes > g1-sort-2d-shapes > k-sort-2d-shapes > pk-identify-and-name-shapes-with-4-sides",
+   "why": "Needs angles and parallel lines; the old chain went through drawing only."
+  },
+  {
+   "slug": "g3-triangles",
+   "old": "requires: g3-polygons, g2-draw-polygons; chain: g2-draw-polygons > g1-draw-2d-shapes > k-build-and-draw-shapes > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g3-identify-angles, g2-recognise-and-describe-2d-shapes; ladder: g2-recognise-and-describe-2d-shapes > g1-sort-2d-shapes > k-sort-2d-shapes > pk-identify-and-name-circles-and-triangles",
+   "why": "Naming triangles by angles needs the angle lesson; the old chain had no angle rung."
+  },
+  {
+   "slug": "g4-3d-shapes",
+   "old": "requires: g4-regular-and-irregular-polygons, g3-quadrilaterals; chain: g3-quadrilaterals > g2-draw-polygons > g1-draw-2d-shapes > k-build-and-draw-shapes > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g2-recognise-and-describe-3d-shapes; ladder: g2-recognise-and-describe-3d-shapes > g1-count-faces-on-3d-shapes > k-recognise-and-name-3d-shapes > pk-recognise-and-name-3-d-shapes",
+   "why": "3D shapes were chained to quadrilaterals and 2D drawing."
+  },
+  {
+   "slug": "g4-calculate-angles-around-a-point",
+   "old": "requires: g4-lengths-and-angles-in-shapes, g3-quadrilaterals; chain: g3-quadrilaterals > g2-draw-polygons > g1-draw-2d-shapes > k-build-and-draw-shapes > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle, g4-understand-and-use-degrees, g3-subtract-two-4-digit-numbers-one-exchange; ladder: g3-identify-angles > g2-right-angles > g1-describe-turns > k-describe-turns > pk-rotate-shapes",
+   "why": "Missing angles were chained to quadrilaterals and drawing."
+  },
+  {
+   "slug": "g4-calculate-angles-on-a-straight-line",
+   "old": "requires: g4-calculate-angles-around-a-point, g3-quadrilaterals; chain: g3-quadrilaterals > g2-draw-polygons > g1-draw-2d-shapes > k-build-and-draw-shapes > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle, g4-understand-and-use-degrees, g3-subtract-two-4-digit-numbers-one-exchange; ladder: g3-identify-angles > g2-right-angles > g1-describe-turns > k-describe-turns > pk-rotate-shapes",
+   "why": "Missing angles were chained to quadrilaterals and drawing."
+  },
+  {
+   "slug": "g4-classify-angles",
+   "old": "requires: g4-understand-and-use-degrees, g2-right-angles; chain: g3-quadrilaterals > g2-right-angles > g1-describe-turns > k-describe-turns > pk-describe-positions",
+   "new": "requires: g4-understand-and-use-degrees, g3-identify-angles; ladder: g3-identify-angles > g2-right-angles > g1-describe-turns > k-describe-turns > pk-rotate-shapes",
+   "why": "The chain skipped the G3 angle lesson and used quadrilaterals."
+  },
+  {
+   "slug": "g4-draw-lines-and-angles-accurately",
+   "old": "requires: g4-measure-angles-up-to-180, g3-measure-to-the-half-and-quarter-inch; chain: g3-quadrilaterals > g2-right-angles > g1-draw-2d-shapes > k-describe-turns > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g4-measure-angles-up-to-180, g2-measure-and-draw-accurately; ladder: g3-identify-angles > g2-measure-and-draw-accurately > g2-right-angles > g1-describe-turns > k-describe-turns > pk-rotate-shapes",
+   "why": "Inch measuring replaced by ruler drawing in cm; angle ladder below."
+  },
+  {
+   "slug": "g4-estimate-angles",
+   "old": "requires: g4-3d-shapes, g3-quadrilaterals; chain: g3-quadrilaterals > g2-draw-polygons > g1-draw-2d-shapes > k-build-and-draw-shapes > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g4-classify-angles, g4-understand-and-use-degrees; ladder: g3-identify-angles > g2-right-angles > g1-describe-turns > k-describe-turns > pk-rotate-shapes",
+   "why": "Estimating angles was chained to 3D shapes."
+  },
+  {
+   "slug": "g4-lengths-and-angles-in-shapes",
+   "old": "requires: g4-estimate-angles, g3-quadrilaterals, g4-measure-angles-up-to-180, g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle; chain: g3-quadrilaterals > g2-draw-polygons > g1-draw-2d-shapes > k-build-and-draw-shapes > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g4-calculate-angles-on-a-straight-line, g3-quadrilaterals; ladder: g3-quadrilaterals > g2-recognise-and-describe-2d-shapes > g1-sort-2d-shapes > k-sort-2d-shapes > pk-identify-and-name-shapes-with-4-sides",
+   "why": "It needs missing-angle skills first, not estimating."
+  },
+  {
+   "slug": "g4-measure-angles-up-to-180",
+   "old": "requires: g4-classify-angles, g3-quadrilaterals; chain: g3-quadrilaterals > g2-right-angles > g1-draw-2d-shapes > k-describe-turns > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g4-classify-angles, g4-understand-and-use-degrees; ladder: g3-identify-angles > g2-right-angles > g1-describe-turns > k-describe-turns > pk-rotate-shapes",
+   "why": "The chain went quadrilaterals, drawing, replicate scenes; now the angle ladder."
+  },
+  {
+   "slug": "g4-points-lines-line-segments-and-rays",
+   "old": "requires: g3-quadrilaterals; chain: g3-quadrilaterals > g2-draw-polygons > g1-draw-2d-shapes > k-build-and-draw-shapes > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g2-parallel-and-perpendicular, g2-horizontal-and-vertical; ladder: g2-parallel-and-perpendicular > g1-draw-2d-shapes > k-build-and-draw-shapes > pk-copy-2-d-shape-pictures",
+   "why": "Lines were chained to quadrilaterals; the G2 lines lessons were not in the old map."
+  },
+  {
+   "slug": "g4-regular-and-irregular-polygons",
+   "old": "requires: g4-draw-lines-and-angles-accurately, g3-polygons; chain: g3-polygons > g2-draw-polygons > g1-draw-2d-shapes > k-build-and-draw-shapes > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g3-polygons, g4-measure-angles-up-to-180; ladder: g3-polygons > g2-recognise-and-describe-2d-shapes > g1-count-sides-on-2d-shapes > k-recognise-and-name-2d-shapes > pk-identify-and-name-circles-and-triangles",
+   "why": "It required the drawing lesson first."
+  },
+  {
+   "slug": "g4-understand-and-use-degrees",
+   "old": "requires: g4-points-lines-line-segments-and-rays, g3-quadrilaterals; chain: g3-quadrilaterals > g2-draw-polygons > g1-draw-2d-shapes > k-build-and-draw-shapes > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g3-identify-angles, g2-turns-and-angles; ladder: g3-identify-angles > g2-right-angles > g1-describe-turns > k-describe-turns > pk-rotate-shapes",
+   "why": "Degrees were chained to quadrilaterals and to drawing shapes."
+  },
+  {
+   "slug": "g4-lines-of-symmetry",
+   "old": "requires: g3-quadrilaterals; chain: g3-quadrilaterals > g2-draw-polygons > g1-draw-2d-shapes > k-build-and-draw-shapes > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g3-lines-of-symmetry, g4-regular-and-irregular-polygons; ladder: g3-lines-of-symmetry > g1-lines-of-symmetry-on-shapes > k-recognise-a-half-of-an-object-or-a-shape > pk-combine-shapes-with-4-sides",
+   "why": "Symmetry was chained to quadrilaterals; the G1 and G3 symmetry lessons were not in the old map."
+  },
+  {
+   "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
+   "old": "requires: g4-measure-angles-up-to-180; chain: g3-quadrilaterals > g2-right-angles > g1-draw-2d-shapes > k-describe-turns > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g4-measure-angles-up-to-180, g4-understand-and-use-degrees; ladder: g3-identify-angles > g2-right-angles > g1-describe-turns > k-describe-turns > pk-rotate-shapes",
+   "why": "The chain mixed quadrilaterals, drawing and replicate scenes."
+  },
+  {
+   "slug": "g5-calculate-angles",
+   "old": "requires: g5-measure-and-classify-angles, g4-calculate-angles-on-a-straight-line; chain: g4-calculate-angles-on-a-straight-line > g3-quadrilaterals > g2-draw-polygons > g1-draw-2d-shapes > k-build-and-draw-shapes > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g4-calculate-angles-on-a-straight-line, g4-calculate-angles-around-a-point, g5-measure-and-classify-angles; ladder: g4-calculate-angles-on-a-straight-line > g3-identify-angles > g2-right-angles > g1-describe-turns > k-describe-turns > pk-rotate-shapes",
+   "why": "The chain dropped from angles to drawing polygons."
+  },
+  {
+   "slug": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+   "old": "requires: g4-regular-and-irregular-polygons; chain: g4-regular-and-irregular-polygons > g3-polygons > g2-draw-polygons > g1-draw-2d-shapes > k-build-and-draw-shapes > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g3-quadrilaterals, g4-regular-and-irregular-polygons, g4-lengths-and-angles-in-shapes; ladder: g4-regular-and-irregular-polygons > g3-triangles > g3-quadrilaterals > g2-recognise-and-describe-2d-shapes > g1-sort-2d-shapes > k-sort-2d-shapes > pk-identify-and-name-shapes-with-4-sides",
+   "why": "The hierarchy needs quadrilateral properties, not only regular polygons."
+  },
+  {
+   "slug": "g5-draw-shapes-accurately",
+   "old": "requires: g5-calculate-angles, g4-draw-lines-and-angles-accurately; chain: g4-draw-lines-and-angles-accurately > g3-quadrilaterals > g2-right-angles > g1-draw-2d-shapes > k-describe-turns > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g4-draw-lines-and-angles-accurately, g5-measure-and-classify-angles; ladder: g4-draw-lines-and-angles-accurately > g3-identify-angles > g2-right-angles > g1-describe-turns > k-describe-turns > pk-rotate-shapes",
+   "why": "It required calculating angles; it needs measuring and drawing angles."
+  },
+  {
+   "slug": "g5-measure-and-classify-angles",
+   "old": "requires: g4-measure-angles-up-to-180; chain: g4-measure-angles-up-to-180 > g3-quadrilaterals > g2-right-angles > g1-draw-2d-shapes > k-describe-turns > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g4-measure-angles-up-to-180, g4-classify-angles; ladder: g4-measure-angles-up-to-180 > g4-classify-angles > g3-identify-angles > g2-right-angles > g1-describe-turns > k-describe-turns > pk-rotate-shapes",
+   "why": "Chain went through quadrilaterals and drawing; now the angle ladder."
+  },
+  {
+   "slug": "g5-the-first-quadrant",
+   "old": "requires: g4-lengths-and-angles-in-shapes; chain: g4-lengths-and-angles-in-shapes > g3-quadrilaterals > g2-draw-polygons > g1-draw-2d-shapes > k-build-and-draw-shapes > pk-replicate-and-build-scenes-and-constructions",
+   "new": "requires: g4-read-and-plot-coordinates, g4-problem-solving-with-coordinates; ladder: g4-read-and-plot-coordinates > g3-describe-position-using-coordinates > g2-number-line-to-100 > g1-describe-movement > k-describe-position-forwards-and-backwards > pk-describe-position",
+   "why": "Coordinates were chained to lengths and angles in shapes; the G3 and G4 coordinate lessons were not in the old map."
+  }
+ ],
+ "strand_moves": [
+  {
+   "slug": "k-ordinal-numbers",
+   "from": "Geometry",
+   "to": "Counting and Place Value",
+   "why": "Ordinal counting (1st, 2nd, last), coded K.CC.B.4. It sits in the K Position unit only because White Rose puts it there. Low priority: fine to leave if units must not change."
+  },
+  {
+   "slug": "g2-measure-and-draw-accurately",
+   "from": "Geometry",
+   "to": "Measurement",
+   "why": "Measuring and drawing lines with a ruler (2.MD.A.1). The G2 length lessons are in Measurement."
+  },
+  {
+   "slug": "g4-draw-line-graphs",
+   "from": "Geometry",
+   "to": "Statistics and Data",
+   "why": "Strand was guessed from the code 5.G.A.2. It is a data lesson: g3-draw-line-graphs and g5-line-graphs are in Statistics and Data."
+  },
+  {
+   "slug": "g4-read-and-interpret-line-graphs",
+   "from": "Geometry",
+   "to": "Statistics and Data",
+   "why": "Strand was guessed from the code 5.G.A.2. It is a data lesson: g3-interpret-line-graphs and g5-line-graphs are in Statistics and Data."
+  },
+  {
+   "slug": "g5-draw-pie-charts",
+   "from": "Geometry",
+   "to": "Statistics and Data",
+   "why": "Strand was guessed from the code 4.MD.C.6. It is a data lesson; g5-pie-charts-with-percentages is in Statistics and Data."
+  },
+  {
+   "slug": "g5-similar-shapes",
+   "from": "Geometry",
+   "to": "Multiplication and Division",
+   "why": "Strand was guessed. It is a ratio / scale factor lesson (6.RP.A.3); the G5 ratio lessons are in Multiplication and Division."
+  }
+ ]
+}

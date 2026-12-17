@@ -15,7 +15,7 @@
   "62913b7065": "704,872 is between / 700,000 and 800,000. / *Halfway* is 750,000. | 704,872 is before halfway. / It rounds to [700,000].",
   "a239716bcc": "I check the digit / *to the right* / of the rounding place. | [547,600], [548,000], / [550,000], [500,000].",
   "2fbc01ed72": "Nearest 1,000: / I check the *hundreds*. / 5 is 5 or more. | 82,519 rounds to [83,000]. / I circle [b].",
-  "aaf1c8b78d": "8 boxes is only 80 tiles. / 80 is *not enough*. / I round up. | Amir needs [9] boxes. / Tiny is [false].",
+  "aaf1c8b78d": "8 boxes is only 80 tiles. / 80 is *not enough*. | Amir needs [9] boxes. / Tiny is [not right].",
   "202c9f63f3": "230,000 is between / 200,000 and 300,000. / *Halfway* is 250,000. | 230,000 is before halfway. / It rounds to [200,000].",
   "7f9dfd0e2e": "480,000 is between / 400,000 and 500,000. / *Halfway* is 450,000. | 480,000 is past halfway. / It rounds to [500,000].",
   "38eea2ac5c": "815,000 is between / 800,000 and 900,000. / *Halfway* is 850,000. | 815,000 is before halfway. / It rounds to [800,000].",

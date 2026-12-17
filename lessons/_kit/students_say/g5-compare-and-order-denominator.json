@@ -15,7 +15,7 @@
   "76db646ef5": "10 is a *multiple* of 5. / I change 3 fifths. | 3 fifths = [6] tenths. / 6 is less than 7. / 3 fifths is [less] than 7 tenths.",
   "231ad47ce7": "12 is a *multiple* of 6. / I change 5 sixths. | 5 sixths = [10] twelfths. / 10 is greater than 7. / 5 sixths is [greater] than 7 twelfths.",
   "abd71c1284": "15 is a *common multiple* / of 3 and 5. / I change both. | 2 thirds = [10] fifteenths. / 4 fifths = [12] fifteenths. / 2 thirds is [less] than 4 fifths.",
-  "03ea02da12": "I make the *denominators the same* / before I compare. | 2 thirds = [8] twelfths. / 7 twelfths is [less] than 2 thirds. / Tiny is [not right]: [No].",
+  "03ea02da12": "Both in *twelfths*. | 2 thirds = [8] twelfths. / 7 twelfths is [less] than 2 thirds. / Tiny is [not right].",
   "f75970fc35": "8 is a *multiple* of 2. / I change 1 half. | 1 half = [4] eighths. / 4 is greater than 3. / 1 half is [greater] than 3 eighths.",
   "176045bb66": "10 is a *multiple* of 5. / I change 2 fifths. | 2 fifths = [4] tenths. / 4 is greater than 3. / 2 fifths is [greater] than 3 tenths.",
   "2ea77b4fbc": "8 is a *multiple* of 4. / I change 3 fourths. | 3 fourths = [6] eighths. / 6 is less than 7. / 3 fourths is [less] than 7 eighths.",

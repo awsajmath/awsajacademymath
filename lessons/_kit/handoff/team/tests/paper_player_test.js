@@ -131,55 +131,20 @@ const shown = p => p.evaluate(() => document.body.innerText);
     ok(!p.errs.length, `${L}: no console errors ${JSON.stringify(p.errs.slice(0, 5))}`);
     await p.context().close();
   }
-  // weekly quizzes (Tim, 4 Dec, "File limit"): one awsaj-paper/1 JSON each, no HTML/PDF/PNG; slides, key and print from it
+  // weekly quizzes: the 15 Dec rebuild (PR 119) replaced the old Counting and Place Value paper-player quizzes (quiz-cpv-*)
+  // with one student PDF + one key PDF per week (lessons/tests/quiz-<grade>-<pacing>/ and quiz-path-<strand>-<grade>/),
+  // listed in weekly-quizzes.json. Quiz Slides in the paper player are an open item (not built for the new quizzes).
   { const dir = path.join(ROOT, 'lessons/tests');
-    const qd = fs.readdirSync(dir).filter(x => /^quiz-cpv-/.test(x) && x !== 'quiz-cpv-list');
-    const left = qd.flatMap(x => { const f = []; const walk = d => fs.readdirSync(d).forEach(n => { const q = path.join(d, n);
-      if (fs.statSync(q).isDirectory()) walk(q); else if (/\.(html|pdf|png)$/i.test(n)) f.push(q); }); walk(path.join(dir, x)); return f; });
-    ok(qd.length > 10 && !left.length, `weekly quizzes: no HTML, PDF or PNG in ${qd.length} quiz folders ${JSON.stringify(left.slice(0, 3))}`);
-    const js = qd.flatMap(x => fs.readdirSync(path.join(dir, x)).filter(n => /-w\d+\.json$/.test(n)).map(n => `lessons/tests/${x}/${n}`));
-    ok(js.length >= 200 && js.every(f => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf8')).format === 'awsaj-paper/1'), `weekly quizzes: ${js.length} awsaj-paper/1 files`);
-    const list = fs.readFileSync(path.join(dir, 'quiz-cpv-list/index.html'), 'utf8');
-    ok(/href="\.\.\/\.\.\/paper\/\?src=lessons\/tests\/quiz-cpv-[^"]+\.json"/.test(list) && !/\.pdf"/.test(list), 'weekly quiz list: opens the paper player, no PDF links');
-    const Q = 'lessons/paper/?src=lessons/tests/quiz-cpv-g2-place-value/standard-w01.json';
-    const Nq = JSON.parse(fs.readFileSync(path.join(ROOT, 'lessons/tests/quiz-cpv-g2-place-value/standard-w01.json'), 'utf8')).sections.reduce((a, s) => a + s.items.length, 0);
-    for (const key of [false, true]) {
-      const L = `weekly quiz ${key ? 'key' : 'student'} slides`;
-      const p = await open(b, Q + (key ? '&view=key' : '') + '&layout=aplus');
-      const r = await p.evaluate(() => ({ q: document.querySelectorAll('#stage section[data-sec="Question"]').length, boxes: document.querySelectorAll('#stage .pp-box i').length,
-        kd: [...document.querySelectorAll('#stage .pp-kd')].map(x => x.textContent).join(''), figs: document.querySelectorAll('#stage .pp-fig svg').length,
-        sheet: LESSON.sheetHtml || '', lesson: JSON.stringify(LESSON) }));
-      ok(r.q === Nq && r.boxes > 5 && r.figs >= Nq - 1, `${L}: ${Nq} questions with their drawings and joined boxes ${JSON.stringify({ q: r.q, b: r.boxes, f: r.figs })}`);
-      ok(key ? /^3+7+/.test(r.kd.replace(/[^\d]/g, '')) || r.kd.length > 5 : r.kd === '' && !/box_answers|"answer"/.test(r.lesson), `${L}: answers only in the key view`);
-      ok(/print=sheet\.html$/.test(r.sheet) && (/view=key/.test(r.sheet) === key), `${L}: the Sheet view is the printable ${key ? 'key' : 'paper'} built here`);
-      if (key) { await p.keyboard.press('ArrowRight'); await p.waitForTimeout(300);
-        for (let i = 0; i < 6; i++) await p.click('#stage section.on [data-step="next"]', { timeout: 800 }).catch(() => { });
-        ok(await p.evaluate(() => { const S = document.querySelector('#stage section.on'); return S.classList.contains('pp-done') && getComputedStyle(S.querySelector('.pp-kd')).visibility === 'visible'; }), `${L}: the last step fills the boxes`); }
-      ok(!p.errs.length, `${L}: no console errors ${JSON.stringify(p.errs.slice(0, 5))}`);
-      await p.context().close();
-    }
-    for (const key of [false, true]) {
-      const L = `weekly quiz print ${key ? 'key' : 'paper'}`;
-      const ctx = await b.newContext({ viewport: { width: 1000, height: 1200 } }); const p = await ctx.newPage(); const errs = [];
-      p.on('pageerror', e => errs.push(String(e))); p.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });
-      await p.goto(BASE + Q + (key ? '&view=key' : '') + '&print=sheet.html'); await p.waitForFunction(() => window.__report, null, { timeout: 10000 }).catch(() => { });
-      const r = await p.evaluate(() => { const pg = [...document.querySelectorAll('.page')];
-        return { pages: pg.length, cards: document.querySelectorAll('.page .pp-card').length, red: [...document.querySelectorAll('.pp-kd')].filter(x => getComputedStyle(x).visibility === 'visible' && x.textContent).length,
-          notes: document.querySelectorAll('.knote').length, over: pg.some(x => { const b = x.querySelector('.pbody'); return b.scrollHeight > b.clientHeight + 2; }),
-          size: pg.every(x => Math.abs(x.getBoundingClientRect().width - 210 * 96 / 25.4) < 2 && Math.abs(x.getBoundingClientRect().height - 279 * 96 / 25.4) < 2),
-          joined: [...document.querySelectorAll('.pp-box')].every(bx => /flex/.test(getComputedStyle(bx).display) && bx.querySelectorAll('i').length >= 1), css: /@page/.test([...document.querySelectorAll('style')].map(s => s.textContent).join('')) }; });
-      ok(r.pages >= 1 && r.pages <= 2 && r.cards === Nq && !r.over && r.size, `${L}: ${Nq} questions on ${r.pages} page(s) of 210 x 279 mm (A4 and Letter), nothing cut off ${JSON.stringify(r)}`);
-      ok(r.joined && r.css, `${L}: joined digit boxes and print CSS`);
-      ok(key ? r.red > 5 && r.notes === Nq : r.red === 0 && r.notes === 0, `${L}: ${key ? 'red answers on the key' : 'no answers on the paper'} ${JSON.stringify(r)}`);
-      ok(!/\btests?\b/i.test(await p.evaluate(() => document.body.innerText)), `${L}: no "test" in the shown text`);
-      ok(!errs.length, `${L}: no console errors ${JSON.stringify(errs.slice(0, 5))}`);
-      await ctx.close();
-    }
+    ok(!fs.readdirSync(dir).some(x => /^quiz-cpv-/.test(x)), 'weekly quizzes: the old quiz-cpv folders are gone');
+    const W = JSON.parse(fs.readFileSync(path.join(dir, 'weekly-quizzes.json'), 'utf8'));
+    const files = JSON.stringify(W).match(/quiz-[a-z0-9-]+\/w\d+(?:-key)?\.pdf/g) || [];
+    const miss = files.filter(f => !fs.existsSync(path.join(dir, f)));
+    ok(files.length >= 1000 && !miss.length, `weekly quizzes: ${files.length} PDFs listed in weekly-quizzes.json, all on disk ${JSON.stringify(miss.slice(0, 3))}`);
   }
   { // the one shared clock (Tim, 4 Dec): lessons/paper/clock.js is the same file as lessons/_kit/clock.js (not on the live site),
     // and every clock in a paper is drawn with it (hour hand blue, minute hand red), on slides and in print, at 4.5 cm or more
     ok(fs.readFileSync(path.join(ROOT, 'lessons/paper/clock.js'), 'utf8') === fs.readFileSync(path.join(ROOT, 'lessons/_kit/clock.js'), 'utf8'), 'clock.js: the paper player copy is the same as lessons/_kit/clock.js');
-    const C = 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/homework-core.json';  // warmups-all G2 paper: two "What time is it?" clocks
+    const C = 'lessons/paper/?src=lessons/papers/g2-tell-the-time-to-the-minute/homework-core.json';  // warmups-all G2 paper: a "What time is it?" clock (one since the Base Ten first re-render, 15 Dec)
     const p = await open(b, C + '&layout=aplus');
     const r = await p.evaluate(() => { const s = [...document.querySelectorAll('#stage section')].find(x => /What time is it\?/.test(x.textContent));
       return s ? { n: s.querySelectorAll('svg.aclock').length, old: s.querySelectorAll('svg:not(.aclock) circle[r="62"]').length, blue: !!s.querySelector('svg.aclock line[stroke="#1565C0"]'), red: !!s.querySelector('svg.aclock line[stroke="#D32F2F"]') } : null; });
@@ -188,7 +153,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
     const ctx = await b.newContext({ viewport: { width: 1000, height: 1200 } }), q = await ctx.newPage();
     await q.goto(BASE + C + '&print=sheet.html'); await q.waitForFunction(() => window.__report, null, { timeout: 10000 }).catch(() => { });
     const w = await q.evaluate(() => [...document.querySelectorAll('.page svg.aclock')].map(x => Math.round(x.getBoundingClientRect().width * 25.4 / 96)));
-    ok(w.length === 2 && w.every(x => x >= 45), `print: clocks at 4.5 cm or more ${JSON.stringify(w)} mm`);
+    ok(w.length >= 1 && w.every(x => x >= 45), `print: clocks at 4.5 cm or more ${JSON.stringify(w)} mm`);
     await ctx.close();
   }
   { // small grids, graphs and charts (Tim, 4 Dec, mockup C, question left): question and boxes left, drawing right at
@@ -236,7 +201,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
   }
   { // the text step (Tim, 4 Dec): a paper that needs 2 pages at full text size fits one with its text a little smaller
     const ctx = await b.newContext({ viewport: { width: 1000, height: 1300 } }), p = await ctx.newPage();
-    await p.goto(BASE + 'lessons/paper/?src=lessons/papers/g1-describe-movement/homework-core.json&print=sheet.html');
+    await p.goto(BASE + 'lessons/paper/?src=lessons/papers/g1-block-diagrams/homework-core.json&print=sheet.html');
     await p.waitForFunction(() => window.__done, null, { timeout: 15000 }).catch(() => { });
     const r = await p.evaluate(() => ({ pages: document.querySelectorAll('.page').length, text: (window.__fit || [{}])[0].text, pt: parseFloat(getComputedStyle(document.querySelector('.pp-pr')).fontSize) * 72 / 96 }));
     ok(r.pages === 1 && r.text < 1 && r.text >= 0.85 && r.pt >= 11, `text step: one page with the text at ${r.text} (${r.pt.toFixed(1)} pt) ${JSON.stringify(r)}`);
@@ -287,7 +252,7 @@ const shown = p => p.evaluate(() => document.body.innerText);
         return { n: s.querySelectorAll('span').length, text: s.textContent, rot: getComputedStyle(s.firstElementChild).transform, last: pg === all[all.length - 1],
           inside: s.getBoundingClientRect().bottom <= pg.querySelector('.pbody').getBoundingClientRect().bottom + 1 }; });
       if (key) ok(r === null, 'homework key: no upside-down strip (the key has the answers in red)');
-      else ok(r && r.n === N && /^matrix\(-1/.test(r.rot) && r.last && r.inside && /9: 9:36/.test(r.text) && /1: 36/.test(r.text),
+      else ok(r && r.n === N && /^matrix\(-1/.test(r.rot) && r.last && r.inside && /11: 9:36/.test(r.text) && /9: 2nd/.test(r.text),
         `homework paper: an upside-down answer strip with all ${N} answers (circle answers as the number to circle), inside the last page ${JSON.stringify(r)}`);
       await ctx.close();
     }

@@ -75,6 +75,15 @@ L = dict(
         dict(prompt="Find the rule. Write the missing output.", svg=IO([1, 2, 3, 4], [10, 20, 30, None]), work="", a="multiply by 10. 40"),
     ],
 )
+# Extra Practice (Tim, 16 Dec): new problems that always go on the Extra Practice sheet
+L["youdo"] += [
+    dict(stars=1, extra=True, prompt="Find the rule. Write the missing output.", svg=IO([2, 3, 4, 5], [5, 6, 7, None]), a="add 3. 8"),
+    dict(stars=1, extra=True, prompt="The rule is subtract 4. Write the missing outputs.", svg=IO([9, 7, 12, 15], [5, 3, None, None], rule="subtract 4"), a="8, 11"),
+    dict(stars=2, extra=True, prompt="Find the rule. Write the missing output.", svg=IO([3, 4, 5, 7], [6, 8, 10, None]), a="multiply by 2. 14"),
+    dict(stars=2, extra=True, prompt="The rule is add 8. Write the missing inputs.", svg=IO([2, None, 6, None], [10, 12, 14, 19], rule="add 8"), a="4, 11"),
+    dict(stars=3, extra=True, prompt="1 box has 6 eggs. Write the missing numbers.", svg=IO([1, 2, 4, 5], [6, 12, None, None], heads=("Boxes", "Eggs"), hw=118, rule=""),
+         a="24, 30. The rule is multiply by 6."),
+]
 L["warm"] = [dict(low=L["warm4"][0], high=L["warm4"][2]), dict(low=L["warm4"][1], high=L["warm4"][3])]
 
 # ---------- custom guide (Guide D format), 3.OA.D.9 / EE.3.OA.8, keyed to problem types ----------
@@ -173,6 +182,19 @@ for p, g in zip(L["youdo"], [
         point="★★★ Each book adds QR 3 more, so cost = books × 3.", student="“5 books cost QR 15.”",
         tell="“Write QR in front of the number.”", ell="Frame: “___ books cost QR ___.”", tier2="Use QR 1 notes: 3 for each book.",
         watch="Writing QR 9, QR 12 (counts on QR 3 from QR 6 and misses that 3 is skipped). Response: “Look at the input: 4 books, 4 × 3.”", reveals="Uses a rule in a real context."),
+    _gd(intro="We find an add rule.", steps=["2 → 5: add 3.", "Check 3 + 3 = 6, 4 + 3 = 7.", "5 + 3 = 8."], tools=[NL(2, 8, 3, "+3")],
+        point="Each output is 3 more than its input.", tell="“Go from In to Out.”", ell="Frame: “The rule is add ___.”", tier2="Counters on each input.", watch="Writing add 1 (reads the Out row). Response: “2 to 5?”"),
+    _gd(intro="We use the rule subtract 4.", steps=["Read the rule: subtract 4.", "12 − 4 = 8.", "15 − 4 = 11."], tools=[{"k": "numberline", "from": 0, "to": 15, "jumps": [[12, 8, "−4"], [15, 11, "−4"]]}],
+        point="The rule is given: take 4 away from each input.", tell="“Do the rule to the input on top.”", ell="Frame: “12 take away 4 is ___.”", tier2="Count back 4 with fingers.", watch="Writing 16, 19 (adds 4). Response: “Subtract means take away.”"),
+    _gd(intro="We find a multiply rule.", steps=["3 → 6: add 3? Check 4 + 3 = 7, not 8. No.", "Try × 2: 3 × 2 = 6, 4 × 2 = 8, 5 × 2 = 10.", "7 × 2 = 14."], tools=[{"k": "multchart", "col": 2}],
+        point="★★ Add 3 fails after the first pair; each output is double its input.", tell="“Check your rule on 2 pairs.”", ell="Forced choice: “add or multiply?”", tier2="Look down the 2 column.", watch="Writing 12 (adds 2 along the Out row). Response: “Say the rule from In to Out: 7 × 2.”"),
+    _gd(intro="We use the rule backward to find inputs.", steps=["The rule is add 8.", "What add 8 makes 12? 4.", "What add 8 makes 19? 11.", "Check: 4 + 8 = 12."], tools=[{"k": "numberline", "from": 0, "to": 20, "jumps": [[4, 12, "+8"], [11, 19, "+8"]]}],
+        point="★★ The output is 8 more than the input, so go back: take 8 away.", tell="“What number + 8 makes 12?”", ell="Frame: “___ + 8 = 12.”", tier2="Count back 8 from 12.", watch="Writing 20 (adds 8 to 12). Response: “The input is BEFORE the rule.”"),
+    _gd(intro="1 box has 6 eggs. How many eggs in 4 and 5 boxes?", steps=["1 → 6, 2 → 12.", "The rule is multiply by 6.", "4 × 6 = 24.", "5 × 6 = 30."],
+        tools=[{"k": "ruletable", "rule": "× 6", "inputs": [1, 2, 4, 5], "outputs": [6, 12, "?", "?"], "hideRule": True}, {"k": "multchart", "col": 6}],
+        point="★★★ Each box adds 6 more eggs, so eggs = boxes × 6.", student="“5 boxes have 30 eggs.”",
+        tell="“Look at the input: how many boxes?”", ell="Frame: “___ boxes have ___ eggs.”", tier2="Use an egg box or 6 counters for each box.",
+        watch="Writing 18, 24 (counts on 6 from 12 and misses that 3 is skipped). Response: “Look at the input: 4 boxes, 4 × 6.”", reveals="Uses a rule in a real context."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="We find the rule and the missing output.", steps=["1 → 8: add 7.", "Check 3 + 7 = 10, 5 + 7 = 12.", "7 + 7 = 14."], tools=[{"k": "ruletable", "rule": "+ 7", "inputs": [1, 3, 5, 7], "outputs": [8, 10, 12, "?"], "hideRule": True}, NL(1, 14, 7, "+7")],
@@ -233,6 +255,16 @@ SUP = {
           "“Amal's rule fails at 4. Times 4 works for every pair.”", "A partner plays Amal; the other checks.", RT("× 4", [2, 4, 5], [8, 16, 20])),
         S(["Use QR 1 notes: 3 notes for each book.", "Count the notes for 4 books: 12.", "Then for 5 books: 15."], ["Draw 4 books with QR 3 under each.", "Count in 3s: QR 12."],
           "“Each book costs QR 3, so the cost is books × 3.”", "Act it out as a book shop.", RT("× 3", [1, 2, 4, 5], [3, 6, "?", "?"]), {"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], "grade": 3}),
+        S(["Put 2 counters in. Add 3: 5 counters.", "Do it for 3, 4 and 5."], ["Draw an arrow from 2 to 5: + 3.", "Do it for each pair."],
+          "“Same change each time: add 3.”", ACT, RT("+ 3", [2, 3, 4, 5], [5, 6, 7, "?"])),
+        S(["Make 12 with cubes. Take away 4: 8.", "Make 15. Take away 4: 11."], ["Draw a number line.", "Jump back 4 from 12 and from 15."],
+          "“Do the rule to the input on top. The answer goes below it.”", ACT, RT("− 4", [9, 7, 12, 15], [5, 3, "?", "?"], False)),
+        S(["Make 2 groups of 3 counters: 6.", "Make 2 groups of 4: 8. 2 groups of 7: 14."], ["Write 4 + 3 = 7 ✗.", "Write × 2 on each arrow ✓."],
+          "“Add 3 fails at 4. Times 2 works for every pair.”", "Count in 2s on a number line.", RT("× 2", [3, 4, 5, 7], [6, 8, 10, "?"])),
+        S(["Make 12 cubes. Take away 8: 4.", "Make 19 cubes. Take away 8: 11.", "Check: 4 + 8 = 12."], ["Draw a number line.", "Jump back 8 from 12 and from 19."],
+          "“The output is 8 more than the input. To go back, take 8 away.”", "Try 2 + 8 = 10 first: back from 10 is 2.", RT("+ 8", [2, "?", 6, "?"], [10, 12, 14, 19], False)),
+        S(["Use 6 counters for each box.", "Count the counters for 4 boxes: 24.", "Then for 5 boxes: 30."], ["Draw 4 boxes with 6 eggs in each.", "Count in 6s: 6, 12, 18, 24."],
+          "“Each box has 6 eggs, so eggs = boxes × 6.”", "Use a real egg box.", RT("× 6", [1, 2, 4, 5], [6, 12, "?", "?"]), {"k": "equalgroups", "groups": 4, "each": 6, "total": 24}),
     ],
     "exit": [
         S(["Make 1 cube. Add 7: 8.", "Do it for 3, 5 and 7."], ["Draw arrows In to Out: + 7."], "“Same change for every pair: add 7.”",
@@ -311,6 +343,11 @@ set_best(L, {
         [{"k": "ruletable", "rule": "+ 6", "inputs": [7, 14], "hideRule": True}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 13, "+6"], [14, 20, "+6"]]}, {"k": "functionmachine", "input": 14, "rules": ["+ 6"], "output": "?"}],
         [{"k": "ruletable", "rule": "× 4", "inputs": [2, 4, 5], "outputs": [8, 16, 20], "hideRule": True}, {"k": "multchart", "col": 4}, {"k": "countingstick", "step": 4}],
         [{"k": "ruletable", "rule": "× 3", "inputs": [1, 2, 4, 5], "outputs": [3, 6, "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 4, "rules": ["× 3"], "output": "?"}, {"k": "multchart", "col": 3}],
+        [{"k": "ruletable", "rule": "+ 3", "inputs": [2, 5], "hideRule": True}, {"k": "numberline", "from": 2, "to": 8, "jumps": [[2, 5, "+3"], [5, 8, "+3"]]}, {"k": "functionmachine", "input": 5, "rules": ["+ 3"], "output": "?"}],
+        [{"k": "ruletable", "rule": "− 4", "inputs": [12, 15], "hideRule": True}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[12, 8, "−4"], [15, 11, "−4"]]}, {"k": "functionmachine", "input": 15, "rules": ["− 4"], "output": "?"}],
+        [{"k": "ruletable", "rule": "× 2", "inputs": [3, 4, 5, 7], "outputs": [6, 8, 10, "?"], "hideRule": True}, {"k": "multchart", "col": 2}, {"k": "countingstick", "step": 2}],
+        [{"k": "ruletable", "rule": "+ 8", "inputs": [4, 11], "hideRule": True}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[4, 12, "+8"], [11, 19, "+8"]]}, {"k": "functionmachine", "input": 11, "rules": ["+ 8"], "output": "?"}],
+        [{"k": "ruletable", "rule": "× 6", "inputs": [1, 2, 4, 5], "outputs": [6, 12, "?", "?"], "hideRule": True}, {"k": "functionmachine", "input": 4, "rules": ["× 6"], "output": "?"}, {"k": "multchart", "col": 6}],
     ],
     "exit": [
         [{"k": "ruletable", "rule": "+ 7", "inputs": [1, 3, 5, 7], "outputs": [8, 10, 12, "?"], "hideRule": True}, {"k": "functionmachine", "input": 7, "rules": ["+ 7"], "output": "?"}, {"k": "numberline", "from": 1, "to": 14, "jumps": [[1, 8, "+7"]]}],
@@ -349,6 +386,11 @@ set_support_tools(L, {
         ({"k": "ruletable", "rule": "+ 6", "inputs": [4, "?", 9, "?"], "outputs": [10, 13, 15, 20], "hideRule": False}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[7, 13, "+6"], [14, 20, "+6"]]}),
         ({"k": "ruletable", "rule": "× 4", "inputs": [2, 4, 5], "outputs": [8, 16, 20], "hideRule": True}, {"k": "multchart", "col": 4}),
         ({"k": "coins", "bills": [1, 1, 1], "grade": 3}, {"k": "ruletable", "rule": "× 3", "inputs": [1, 2, 4, 5], "outputs": [3, 6, "?", "?"], "hideRule": True}),
+        ({"k": "ruletable", "rule": "+ 3", "inputs": [2, 3, 4, 5], "outputs": [5, 6, 7, "?"], "hideRule": True}, {"k": "numberline", "from": 2, "to": 8, "jumps": [[2, 5, "+3"], [5, 8, "+3"]]}),
+        ({"k": "ruletable", "rule": "− 4", "inputs": [9, 7, 12, 15], "outputs": [5, 3, "?", "?"], "hideRule": False}, {"k": "numberline", "from": 0, "to": 15, "jumps": [[12, 8, "−4"], [15, 11, "−4"]]}),
+        ({"k": "ruletable", "rule": "× 2", "inputs": [3, 4, 5, 7], "outputs": [6, 8, 10, "?"], "hideRule": True}, {"k": "multchart", "col": 2}),
+        ({"k": "ruletable", "rule": "+ 8", "inputs": [2, "?", 6, "?"], "outputs": [10, 12, 14, 19], "hideRule": False}, {"k": "numberline", "from": 0, "to": 20, "jumps": [[4, 12, "+8"], [11, 19, "+8"]]}),
+        ({"k": "equalgroups", "groups": 4, "each": 6, "total": 24}, {"k": "ruletable", "rule": "× 6", "inputs": [1, 2, 4, 5], "outputs": [6, 12, "?", "?"], "hideRule": True}),
     ],
     "exit": [
         ({"k": "ruletable", "rule": "+ 7", "inputs": [1, 3, 5, 7], "outputs": [8, 10, 12, "?"], "hideRule": True}, {"k": "functionmachine", "input": 7, "rules": ["+ 7"], "output": "?"}),

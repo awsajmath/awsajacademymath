@@ -82,3 +82,53 @@
 button.as-b { font: inherit; font-weight: 700; font-size: 15px; cursor: pointer; }
 .as-b.as-off { background: var(--as-card); color: var(--as-ink2) !important; border: 2px dashed currentColor; padding: 0 12px; cursor: default; }
 .as-b.as-off:hover { filter: none; }
+/* the optional placement check after the domain exam (Tim, 16 Dec): violet, dashed, says "Optional" in words */
+.as-optline { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; border: 2px dashed var(--as-v, #7b3fa0); border-left-width: 8px;
+  border-radius: 12px; padding: 8px 12px; margin: 8px 0; color: var(--as-ink, #1A1614); font-weight: 600; }
+.as-optline .as-opt { background: var(--as-v, #7b3fa0); color: #fff; border-radius: 999px; padding: 2px 10px; font-size: 13px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
+.as-optline .as-optt { flex: 1 1 280px; }
+.as-optline .as-btns { margin-left: auto; }
+
+/* The Assessments page by pathway (assess-lib.js, Tim 16 Dec): grade pages (Standard / Priority / Essential) and strand pages */
+.al-lbl { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12px; letter-spacing: .14em; color: var(--ink-3, #6B6158); font-weight: 700; margin: 4px 0 8px; }
+.al-sec { margin: 26px 0 10px; color: var(--ink, #1A1614); }
+.al-load { color: var(--ink-3, #6B6158); }
+.al-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.al-gc, .al-sc { all: unset; box-sizing: border-box; cursor: pointer; display: flex; flex-direction: column; border-radius: 14px; padding: 14px 16px; min-height: 124px; border: 1px solid rgba(0,0,0,.08); }
+.al-gc:hover, .al-sc:hover { box-shadow: 0 0 0 3px #1A1614; }
+.al-gc:focus-visible, .al-sc:focus-visible { box-shadow: 0 0 0 3px #F6C96A; }
+.al-gn { font-size: 42px; font-weight: 900; line-height: 1; }
+.al-gnm { font-weight: 800; font-size: 19px; margin-top: auto; }
+.al-gsm { font-size: 13.5px; margin-top: 4px; line-height: 1.35; }
+.al-gnote { cursor: default; background: var(--paper, #fff); border: 2px dashed var(--line-2, #D6CDBD); color: var(--ink-2, #3B322A); }
+.al-gnote:hover { box-shadow: none; } .al-gnote .al-gnm { margin-top: 0; }
+.al-sc { background: var(--paper, #fff); border: 1px solid var(--line-2, #D6CDBD); border-left: 10px solid; min-height: 108px; color: var(--ink, #1A1614); }
+.al-sc .al-gnm { margin-top: 0; } .al-sc .al-gsm { margin-top: auto; color: var(--ink-2, #3B322A); }
+.al-seg { display: flex; gap: 8px; margin: 0 0 6px; flex-wrap: wrap; }
+.al-pace { all: unset; box-sizing: border-box; cursor: pointer; flex: 1; min-width: 200px; border: 2px solid var(--ink, #1A1614); border-radius: 12px; padding: 10px 14px; background: var(--paper, #fff); color: var(--ink, #1A1614); }
+.al-pace b { display: block; font-size: 17px; } .al-pace span { font-size: 13px; color: var(--ink-2, #3B322A); }
+.al-pace.al-on { background: var(--ink, #1A1614); color: #FBF7EF; } .al-pace.al-on span { color: #E5DED1; }
+.al-leg { display: flex; gap: 8px 12px; align-items: center; flex-wrap: wrap; font-size: 13.5px; color: var(--ink-2, #3B322A); margin: 10px 0 4px; }
+.al-tag { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 11px; font-weight: 700; letter-spacing: .1em; border-radius: 6px; padding: 4px 8px; min-width: 76px; text-align: center; color: #fff; white-space: nowrap; }
+.al-red { background: #B3261E; } .al-blue { background: #1565C0; } .al-teal { background: #00695C; } .al-green { background: #2E7D32; } .al-violet { background: #6B4FBB; }
+.al-blk { background: var(--paper, #fff); border: 1px solid var(--line-2, #D6CDBD); border-radius: 18px; margin: 16px 0; overflow: hidden; }
+.al-bh { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; padding: 12px 18px; color: #1A1614; }
+.al-bt { font-weight: 800; font-size: 20px; } .al-bw { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12.5px; color: #3B322A; }
+.al-place { border: 2px solid #6B4FBB; } .al-place .al-bh { background: #EDE4FA; }
+.al-row { display: flex; align-items: center; gap: 10px; padding: 9px 18px; border-top: 1px solid var(--line, #E5DED1); flex-wrap: wrap; }
+.al-wk { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12px; font-weight: 700; color: var(--ink-2, #3B322A); width: 40px; }
+.al-rt { font-weight: 700; font-size: 16px; min-width: 240px; } .al-rq { min-width: 130px; }
+.al-rs { font-size: 13px; color: var(--ink-3, #6B6158); flex: 1; min-width: 180px; }
+.al-bs { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-left: auto; }
+.al-row .as-b { min-height: 40px; font-size: 15px; }
+.al-c-red { --al-c: #B3261E; } .al-c-blue { --al-c: #1565C0; } .al-c-teal { --al-c: #00695C; } .al-c-green { --al-c: #2E7D32; } .al-c-violet { --al-c: #6B4FBB; }
+.al-row .as-b { background: var(--al-c); } .al-row .as-b.as-key, .al-row .as-b.as-sl { background: var(--as-card, #fff); color: var(--al-c) !important; }
+.al-gap { width: 14px; } .al-bnote { font-size: 13px; color: var(--ink-3, #6B6158); }
+.al-qw { display: flex; flex-wrap: wrap; gap: 6px; flex: 1; align-items: flex-start; }
+.al-q > summary { list-style: none; cursor: pointer; border: 2px solid #00695C; color: #00695C; border-radius: 999px; padding: 5px 12px; font-weight: 700; font-size: 14px; background: var(--paper, #fff); }
+.al-q > summary::-webkit-details-marker { display: none; }
+.al-q > summary small { font-family: "JetBrains Mono", ui-monospace, monospace; font-weight: 500; color: var(--ink-3, #6B6158); margin-left: 5px; }
+.al-q[open] > summary { background: #00695C; color: #fff; } .al-q[open] > summary small { color: #DDEFEC; }
+.al-q[open] { flex-basis: 100%; }
+.al-qb { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; padding: 8px 0 4px; }
+.al-qs { font-size: 13px; color: var(--ink-3, #6B6158); }

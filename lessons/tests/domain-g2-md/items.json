@@ -1,0 +1,2327 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.G2.MD",
+ "name": "Measurement and Data",
+ "grade": "G2",
+ "strand": "Measurement and Data",
+ "slug": "domain-g2-md",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "G2_Number_line_to_100",
+     "title": "Number line to 100",
+     "week": "W10",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G2_Number_line_to_1000",
+     "title": "Number line to 1,000",
+     "week": "W10",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Estimate_on_a_number_line_to_1000",
+     "title": "Estimate on a number line to 1,000",
+     "week": "W11",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Measure_in_metres_and_centimetres",
+     "title": "Measure in meters and centimeters",
+     "week": "W11",
+     "codes": [
+      "2.MD.A.1",
+      "2.MD.A.2",
+      "4.MD.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Measure_in_millimetres",
+     "title": "Measure in millimeters",
+     "week": "W11",
+     "codes": [
+      "2.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Add_and_subtract_on_a_number_line",
+     "title": "Add and subtract within 100 on a number line (jumps of tens and ones)",
+     "week": "W12",
+     "codes": [
+      "2.MD.B.6",
+      "2.NBT.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Measure_in_centimetres_and_millimetres",
+     "title": "Measure in centimeters and millimeters",
+     "week": "W12",
+     "codes": [
+      "2.MD.A.1",
+      "2.MD.A.2",
+      "4.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Compare_lengths",
+     "title": "Compare lengths",
+     "week": "W12",
+     "codes": [
+      "2.MD.A.4"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Metres_centimetres_and_millimetres",
+     "title": "Meters, centimeters and millimeters",
+     "week": "W13",
+     "codes": [
+      "2.MD.A.1",
+      "4.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G2_Add_lengths",
+     "title": "Add lengths",
+     "week": "W13",
+     "codes": [
+      "2.MD.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Measure_estimate_inches_feet",
+     "title": "Measure and estimate in inches and feet",
+     "week": "W13",
+     "codes": [
+      "2.MD.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Subtract_lengths",
+     "title": "Subtract lengths",
+     "week": "W13",
+     "codes": [
+      "2.MD.B.5"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Compare_units_inches_feet_yards_cm",
+     "title": "Compare units: inches, feet, yards and centimeters",
+     "week": "W14",
+     "codes": [
+      "2.MD.A.2",
+      "2.MD.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Measure_set_of_objects_nearest_unit",
+     "title": "Measure lengths of a set of objects to the nearest whole unit",
+     "week": "W15",
+     "codes": [
+      "2.MD.D.9"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Record_measurement_data_in_a_table",
+     "title": "Record the measurement data in a table",
+     "week": "W15",
+     "codes": [
+      "2.MD.D.9"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Show_measurement_data_on_a_line_plot",
+     "title": "Show measurement data on a line plot",
+     "week": "W15",
+     "codes": [
+      "2.MD.D.9"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G1_Count_money_pence",
+     "title": "Count money - dirhams",
+     "week": "W16",
+     "codes": [
+      "2.MD.C.8"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Solve_longer_by_problems_bar_models",
+     "title": "Solve 'longer by' problems using bar models",
+     "week": "W16",
+     "codes": [
+      "2.MD.B.5"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Solve_shorter_by_problems_bar_models",
+     "title": "Solve 'shorter by' problems using bar models",
+     "week": "W16",
+     "codes": [
+      "2.MD.B.5"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Pounds_and_pence",
+     "title": "Riyals and dirhams",
+     "week": "W17",
+     "codes": [
+      "2.MD.C.8"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Convert_pounds_and_pence",
+     "title": "Convert riyals and dirhams",
+     "week": "W17",
+     "codes": [
+      "2.MD.C.8"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Add_money",
+     "title": "Add money (riyals and dirhams)",
+     "week": "W17",
+     "codes": [
+      "2.MD.C.8"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Subtract_money",
+     "title": "Subtract money (riyals and dirhams)",
+     "week": "W17",
+     "codes": [
+      "2.MD.C.8"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Find_change",
+     "title": "Find change (riyals and dirhams)",
+     "week": "W18",
+     "codes": [
+      "2.MD.C.8"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Tell_the_time_to_5_minutes",
+     "title": "Tell the time to 5 minutes",
+     "week": "W18",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Read_time_on_a_digital_clock",
+     "title": "Read time on a digital clock",
+     "week": "W18",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Use_am_and_pm",
+     "title": "Use am and pm",
+     "week": "W18",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Years_months_and_days",
+     "title": "Years, months and days",
+     "week": "W19",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Days_and_hours",
+     "title": "Days and hours",
+     "week": "W19",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G2_Minutes_and_seconds",
+     "title": "Minutes and seconds",
+     "week": "W19",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Units_of_time",
+     "title": "Units of time",
+     "week": "W20",
+     "codes": [
+      "2.MD.C.7"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G1_Interpret_pictograms_1_1",
+     "title": "Interpret pictograms (1-1)",
+     "week": "W20",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Measure_and_draw_accurately",
+     "title": "Measure and draw accurately",
+     "week": "W20",
+     "codes": [
+      "2.MD.A.1",
+      "3.MD.B.4"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G1_Draw_pictograms_1_1",
+     "title": "Draw pictograms (1-1)",
+     "week": "W21",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G2_Interpret_bar_charts",
+     "title": "Interpret bar charts",
+     "week": "W21",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "G2_Draw_bar_charts",
+     "title": "Draw bar charts",
+     "week": "W21",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P"
+     ]
+    },
+    {
+     "id": "G2_Collect_and_represent_data",
+     "title": "Collect and represent data",
+     "week": "W22",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "G2_Two_way_tables",
+     "title": "Two-way tables",
+     "week": "W22",
+     "codes": [
+      "2.MD.D.10"
+     ],
+     "tested": false,
+     "pacings": [
+      "S"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 39,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain pre 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G2_Compare_lengths as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Compare_units_inches_feet_yards_cm as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Measure_set_of_objects_nearest_unit as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain pre 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain pre 9",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain pre 14",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain pre",
+      "rule": "coverage",
+      "msg": "2.NBT.B.5 (another domain, taught by these lessons) has no item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G2_Compare_lengths as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G2_Compare_units_inches_feet_yards_cm as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain post 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Measure_set_of_objects_nearest_unit as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain post 9",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G2_Show_measurement_data_on_a_line_plot as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain post 14",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of G2_Interpret_bar_charts as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain post",
+      "rule": "coverage",
+      "msg": "2.NBT.B.5 (another domain, taught by these lessons) has no item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Number line to 100\" (G2_Number_line_to_100, W10) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Measure in millimeters\" (G2_Measure_in_millimetres, W11) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Add and subtract within 100 on a number line (jumps of tens and ones)\" (G2_Add_and_subtract_on_a_number_line, W12) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Measure in centimeters and millimeters\" (G2_Measure_in_centimetres_and_millimetres, W12) has no problem that makes an assessment item"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Meters, centimeters and millimeters\" (G2_Metres_centimetres_and_millimetres, W13) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Add lengths\" (G2_Add_lengths, W13) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Subtract lengths\" (G2_Subtract_lengths, W13) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Record the measurement data in a table\" (G2_Record_measurement_data_in_a_table, W15) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Count money - dirhams\" (G1_Count_money_pence, W16) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Riyals and dirhams\" (G2_Pounds_and_pence, W17) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Convert riyals and dirhams\" (G2_Convert_pounds_and_pence, W17) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Add money (riyals and dirhams)\" (G2_Add_money, W17) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Subtract money (riyals and dirhams)\" (G2_Subtract_money, W17) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Tell the time to 5 minutes\" (G2_Tell_the_time_to_5_minutes, W18) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Read time on a digital clock\" (G2_Read_time_on_a_digital_clock, W18) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Years, months and days\" (G2_Years_months_and_days, W19) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Days and hours\" (G2_Days_and_hours, W19) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Minutes and seconds\" (G2_Minutes_and_seconds, W19) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Units of time\" (G2_Units_of_time, W20) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Interpret pictograms (1-1)\" (G1_Interpret_pictograms_1_1, W20) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Measure and draw accurately\" (G2_Measure_and_draw_accurately, W20) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Draw pictograms (1-1)\" (G1_Draw_pictograms_1_1, W21) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Draw bar charts\" (G2_Draw_bar_charts, W21) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Collect and represent data\" (G2_Collect_and_represent_data, W22) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.G2.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Two-way tables\" (G2_Two_way_tables, W22) has no problem that makes an assessment item"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-g2-md/domain-pre.pdf",
+     "key": "domain-g2-md/domain-pre-key.pdf",
+     "pages": 5,
+     "minutes": 25,
+     "items": [
+      {
+       "id": "DOMAIN_G2_MD-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Write the number halfway.",
+       "form_prompt": "Write the number halfway.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "150",
+       "accept": [
+        "150"
+       ],
+       "paper_answer": "150",
+       "answer_full": "150",
+       "points": 1,
+       "help": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-1.png",
+       "source_lesson": {
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "week": "W10",
+        "problem": "You Do 4",
+        "helper": "nl",
+        "slug": "g2-number-line-to-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "300": "100",
+        "350": "150",
+        "400": "200"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Find halfway between 700 and 900.",
+       "form_prompt": "Find halfway between 700 and 900. Halfway is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "800",
+       "accept": [
+        "800"
+       ],
+       "paper_answer": "800",
+       "answer_full": "800",
+       "points": 1,
+       "help": "Say: \"Find halfway between 700 and 900.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find halfway between 700 and 900.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Halfway is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-2.png",
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "nl",
+        "slug": "g2-estimate-on-a-number-line-to-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "600": "700",
+        "800": "900",
+        "700": "800"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.A.1",
+        "2.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.A.1 · 2.MD.A.2",
+       "prompt": "Find the length of the red line.",
+       "form_prompt": "Find the length of the red line. ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4 cm",
+       "answer_full": "4 cm",
+       "points": 1,
+       "help": "Say: \"Find the length of the red line.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the length of the red line.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-3.png",
+       "source_lesson": {
+        "id": "G2_Measure_in_metres_and_centimetres",
+        "title": "Measure in meters and centimeters",
+        "url": "/lessons/g2-measure-in-metres-and-centimetres/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "on_ruler",
+        "slug": "g2-measure-in-metres-and-centimetres"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.A.4"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.A.4",
+       "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
+       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "Answers vary: length − width",
+       "accept": [
+        "Answers vary: length − width",
+        "answers vary: length − width"
+       ],
+       "paper_answer": "Answers vary: length − width",
+       "answer_full": "Answers vary: length − width",
+       "points": 1,
+       "help": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Length ___ cm Width ___ cm Difference ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-4.png",
+       "source_lesson": {
+        "id": "G2_Compare_lengths",
+        "title": "Compare lengths",
+        "url": "/lessons/g2-compare-lengths/",
+        "week": "W12",
+        "problem": "You Do 6",
+        "helper": "",
+        "slug": "g2-compare-lengths"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "2.MD.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.A.3",
+       "prompt": "Find the length of the crayon.",
+       "form_prompt": "Find the length of the crayon. ___ inches",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5 inches",
+       "answer_full": "5 inches",
+       "points": 1,
+       "help": "Say: \"Find the length of the crayon.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the length of the crayon.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-5.png",
+       "source_lesson": {
+        "id": "G2_Measure_estimate_inches_feet",
+        "title": "Measure and estimate in inches and feet",
+        "url": "/lessons/g2-measure-and-estimate-in-inches-and-feet/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "ruler",
+        "slug": "g2-measure-and-estimate-in-inches-and-feet"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "5"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.A.2",
+        "2.MD.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.A.2 · 2.MD.A.3",
+       "prompt": "Find the length of the eraser in inches and in centimeters.",
+       "form_prompt": "Find the length of the eraser in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "2; 5",
+       "accept": [
+        "2; 5",
+        "2, 5"
+       ],
+       "paper_answer": "2 inches",
+       "answer_full": "2 inches · about 5 cm",
+       "points": 1,
+       "help": "Say: \"Find the length of the eraser in inches and in centimeters.\" Point to the picture. Read the answer line: \"blank inches blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the length of the eraser in inches and in centimeters.\" Point to the picture. Read the answer line: \"blank inches blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ inches ___ cm",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-6.png",
+       "source_lesson": {
+        "id": "G2_Compare_units_inches_feet_yards_cm",
+        "title": "Compare units: inches, feet, yards and centimeters",
+        "url": "/lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
+        "week": "W14",
+        "problem": "You Do 1",
+        "helper": "measure_two",
+        "slug": "g2-compare-units-inches-feet-yards-and-centimetres"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
+       "prompt": "Find the length of the ribbon to the nearest inch.",
+       "form_prompt": "Find the length of the ribbon to the nearest inch. ___ inches",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "about 6",
+       "accept": [
+        "about 6"
+       ],
+       "paper_answer": "about 6 inches",
+       "answer_full": "about 6 inches",
+       "points": 1,
+       "help": "Say: \"Find the length of the ribbon to the nearest inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the length of the ribbon to the nearest inch.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-7.png",
+       "source_lesson": {
+        "id": "G2_Measure_set_of_objects_nearest_unit",
+        "title": "Measure lengths of a set of objects to the nearest whole unit",
+        "url": "/lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
+        "week": "W15",
+        "problem": "Exit ticket 1",
+        "helper": "measure",
+        "slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
+       "prompt": "Count the crayons that are 5 inches long.",
+       "form_prompt": "Count the crayons that are 5 inches long. ___ crayons",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 crayons",
+       "answer_full": "3 crayons",
+       "points": 1,
+       "help": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the crayons that are 5 inches long.\" Point to the picture. Read the answer line: \"blank crayons\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ crayons",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-8.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W15",
+        "problem": "You Do 1",
+        "helper": "line_plot",
+        "slug": "g2-show-measurement-data-on-a-line-plot"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-pre-9",
+       "n": 9,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
+       "prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
+       "form_prompt": "The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2: 1 X",
+       "accept": [
+        "2: 1 X",
+        "2: 1 x"
+       ],
+       "paper_answer": "2: 1 X",
+       "answer_full": "2: 1 X · 3: 2 Xs · 4: 1 X",
+       "points": 1,
+       "help": "Say: \"The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The erasers are 2, 3, 3, 4 inches long. Draw an X for each eraser.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-9.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W15",
+        "problem": "You Do 2",
+        "helper": "line_plot",
+        "slug": "g2-show-measurement-data-on-a-line-plot"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-pre-10",
+       "n": 10,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
+       "prompt": "The mat is 70 inches. The rug is 16 inches longer. Find the length of the rug.",
+       "form_prompt": "The mat is 70 inches. The rug is 16 inches longer. Find the length of the rug. 70 + / − 16 = ? ? = ___ in",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "86",
+       "accept": [
+        "86"
+       ],
+       "paper_answer": "70 + 16 = ?",
+       "answer_full": "70 + 16 = ? · ? = 86 inches",
+       "points": 1,
+       "help": "Say: \"The mat is 70 inches. The rug is 16 inches longer. Find the length of the rug.\" Point to the picture. Read the answer line: \"70 + / − 16 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The mat is 70 inches. The rug is 16 inches longer. Find the length of the rug.\" Point to the picture. Read the answer line: \"70 + / − 16 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "70 + / − 16 = ? ? = ___ in",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-10.png",
+       "source_lesson": {
+        "id": "G2_Solve_longer_by_problems_bar_models",
+        "title": "Solve 'longer by' problems using bar models",
+        "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "cmp",
+        "slug": "g2-solve-longer-by-problems-using-bar-models"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "26": "16",
+        "40": "70",
+        "66": "86"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-pre-11",
+       "n": 11,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
+       "prompt": "The stick is 48 cm. The straw is 14 cm shorter. Find the length of the straw.",
+       "form_prompt": "The stick is 48 cm. The straw is 14 cm shorter. Find the length of the straw. 48 + / − 14 = ? ? = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "34",
+       "accept": [
+        "34"
+       ],
+       "paper_answer": "48 − 14 = ?",
+       "answer_full": "48 − 14 = ? · ? = 34 cm",
+       "points": 1,
+       "help": "Say: \"The stick is 48 cm. The straw is 14 cm shorter. Find the length of the straw.\" Point to the picture. Read the answer line: \"48 + / − 14 = ? ? = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The stick is 48 cm. The straw is 14 cm shorter. Find the length of the straw.\" Point to the picture. Read the answer line: \"48 + / − 14 = ? ? = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "48 + / − 14 = ? ? = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-11.png",
+       "source_lesson": {
+        "id": "G2_Solve_shorter_by_problems_bar_models",
+        "title": "Solve 'shorter by' problems using bar models",
+        "url": "/lessons/g2-solve-shorter-by-problems-using-bar-models/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "cmp",
+        "slug": "g2-solve-shorter-by-problems-using-bar-models"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "24": "14",
+        "58": "48"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-pre-12",
+       "n": 12,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.C.8",
+       "prompt": "A ball costs QR 2. You pay with a QR 10 note. How much change?",
+       "form_prompt": "A ball costs QR 2. You pay with a QR 10 note. How much change? QR 10 − QR 2 = QR ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "8",
+       "accept": [
+        "8"
+       ],
+       "paper_answer": "QR 8",
+       "answer_full": "QR 8",
+       "points": 1,
+       "help": "Say: \"A ball costs QR 2. You pay with a QR 10 note. How much change?\" Point to the picture. Read the answer line: \"QR 10 − QR 2 = QR blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A ball costs QR 2. You pay with a QR 10 note. How much change?\" Point to the picture. Read the answer line: \"QR 10 − QR 2 = QR blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "QR 10 − QR 2 = QR ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-12.png",
+       "source_lesson": {
+        "id": "G2_Find_change",
+        "title": "Find change (riyals and dirhams)",
+        "url": "/lessons/g2-find-change-us-dollars-cents/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "shop",
+        "slug": "g2-find-change-us-dollars-cents"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2",
+        "6": "8"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-pre-13",
+       "n": 13,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
+       "prompt": "It is morning. Write the time.",
+       "form_prompt": "It is morning. Write the time. ___ a.m.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "8:55",
+       "accept": [
+        "8:55"
+       ],
+       "paper_answer": "8:55 a.m",
+       "answer_full": "8:55 a.m.",
+       "points": 1,
+       "help": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-13.png",
+       "source_lesson": {
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "week": "W18",
+        "problem": "You Do 6",
+        "helper": "clock",
+        "slug": "g2-use-am-and-pm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "8",
+        "25": "55"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-pre-14",
+       "n": 14,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
+       "prompt": "Find how many points Ali got.",
+       "form_prompt": "Find how many points Ali got. ___ points",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "45",
+       "accept": [
+        "45"
+       ],
+       "paper_answer": "45",
+       "answer_full": "45 (halfway between 40 and 50)",
+       "points": 1,
+       "help": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many points Ali got.\" Point to the picture. Read the answer line: \"blank points\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ points",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-pre-14.png",
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "week": "W21",
+        "problem": "Exit ticket 1",
+        "helper": "C6",
+        "slug": "g2-interpret-bar-charts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      }
+     ],
+     "week": "W10"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-g2-md/domain-post.pdf",
+     "key": "domain-g2-md/domain-post-key.pdf",
+     "pages": 5,
+     "minutes": 25,
+     "items": [
+      {
+       "id": "DOMAIN_G2_MD-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Write the number halfway.",
+       "form_prompt": "Write the number halfway.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "450",
+       "accept": [
+        "450"
+       ],
+       "paper_answer": "450",
+       "answer_full": "450",
+       "points": 1,
+       "help": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the number halfway.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-1.png",
+       "source_lesson": {
+        "id": "G2_Number_line_to_1000",
+        "title": "Number line to 1,000",
+        "url": "/lessons/g2-number-line-to-1000/",
+        "week": "W10",
+        "problem": "You Do 4",
+        "helper": "nl",
+        "slug": "g2-number-line-to-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "300": "400",
+        "350": "450",
+        "400": "500"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "2.MD.B.6",
+        "2.NBT.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.6 · 2.NBT.A.1",
+       "prompt": "Find halfway between 500 and 700.",
+       "form_prompt": "Find halfway between 500 and 700. Halfway is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "600",
+       "accept": [
+        "600"
+       ],
+       "paper_answer": "600",
+       "answer_full": "600",
+       "points": 1,
+       "help": "Say: \"Find halfway between 500 and 700.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find halfway between 500 and 700.\" Point to the picture. Read the answer line: \"Halfway is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Halfway is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-2.png",
+       "source_lesson": {
+        "id": "G2_Estimate_on_a_number_line_to_1000",
+        "title": "Estimate on a number line to 1,000",
+        "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "nl",
+        "slug": "g2-estimate-on-a-number-line-to-1000"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "600": "500",
+        "800": "700",
+        "700": "600"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "2.MD.A.1",
+        "2.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.A.1 · 2.MD.A.2",
+       "prompt": "Find the length of the red line.",
+       "form_prompt": "Find the length of the red line. ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6 cm",
+       "answer_full": "6 cm",
+       "points": 1,
+       "help": "Say: \"Find the length of the red line.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the length of the red line.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-3.png",
+       "source_lesson": {
+        "id": "G2_Measure_in_metres_and_centimetres",
+        "title": "Measure in meters and centimeters",
+        "url": "/lessons/g2-measure-in-metres-and-centimetres/",
+        "week": "W11",
+        "problem": "You Do 1",
+        "helper": "on_ruler",
+        "slug": "g2-measure-in-metres-and-centimetres"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "6"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "2.MD.A.4"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.A.4",
+       "prompt": "Measure the length and the width of your desk in cm. Find the difference.",
+       "form_prompt": "Measure the length and the width of your desk in cm. Find the difference. Length (a) ___ cm Width (b) ___ cm Difference (c) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "Answers vary: length − width",
+       "accept": [
+        "Answers vary: length − width",
+        "answers vary: length − width"
+       ],
+       "paper_answer": "Answers vary: length − width",
+       "answer_full": "Answers vary: length − width",
+       "points": 1,
+       "help": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Measure the length and the width of your desk in cm. Find the difference.\" Read the answer line: \"Length blank cm Width blank cm Difference blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "Length ___ cm Width ___ cm Difference ___ cm",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-4.png",
+       "source_lesson": {
+        "id": "G2_Compare_lengths",
+        "title": "Compare lengths",
+        "url": "/lessons/g2-compare-lengths/",
+        "week": "W12",
+        "problem": "You Do 6",
+        "helper": "",
+        "slug": "g2-compare-lengths"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "2.MD.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.A.3",
+       "prompt": "Find the length of the crayon.",
+       "form_prompt": "Find the length of the crayon. ___ inches",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2 inches",
+       "answer_full": "2 inches",
+       "points": 1,
+       "help": "Say: \"Find the length of the crayon.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the length of the crayon.\" Point to the picture. Read the answer line: \"blank inches\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ inches",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-5.png",
+       "source_lesson": {
+        "id": "G2_Measure_estimate_inches_feet",
+        "title": "Measure and estimate in inches and feet",
+        "url": "/lessons/g2-measure-and-estimate-in-inches-and-feet/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "ruler",
+        "slug": "g2-measure-and-estimate-in-inches-and-feet"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "2"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "2.MD.A.2",
+        "2.MD.A.3"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.A.2 · 2.MD.A.3",
+       "prompt": "Find the length of the glue stick in inches and in centimeters.",
+       "form_prompt": "Find the length of the glue stick in inches and in centimeters. (a) ___ inches (b) ___ cm Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "3; 8",
+       "accept": [
+        "3; 8",
+        "3, 8"
+       ],
+       "paper_answer": "3 inches",
+       "answer_full": "3 inches · about 8 cm",
+       "points": 1,
+       "help": "Say: \"Find the length of the glue stick in inches and in centimeters.\" Point to the picture. Read the answer line: \"blank inches blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the length of the glue stick in inches and in centimeters.\" Point to the picture. Read the answer line: \"blank inches blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ inches ___ cm",
+       "scoring": "teacher",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-6.png",
+       "source_lesson": {
+        "id": "G2_Compare_units_inches_feet_yards_cm",
+        "title": "Compare units: inches, feet, yards and centimeters",
+        "url": "/lessons/g2-compare-units-inches-feet-yards-and-centimetres/",
+        "week": "W14",
+        "problem": "You Do 4",
+        "helper": "measure_two",
+        "slug": "g2-compare-units-inches-feet-yards-and-centimetres"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "2.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.A.1",
+       "prompt": "Find the length of the crayon to the nearest centimeter.",
+       "form_prompt": "Find the length of the crayon to the nearest centimeter. ___ cm",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "about 9",
+       "accept": [
+        "about 9"
+       ],
+       "paper_answer": "about 9 cm",
+       "answer_full": "about 9 cm",
+       "points": 1,
+       "help": "Say: \"Find the length of the crayon to the nearest centimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find the length of the crayon to the nearest centimeter.\" Point to the picture. Read the answer line: \"blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-7.png",
+       "source_lesson": {
+        "id": "G2_Measure_set_of_objects_nearest_unit",
+        "title": "Measure lengths of a set of objects to the nearest whole unit",
+        "url": "/lessons/g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit/",
+        "week": "W15",
+        "problem": "Exit ticket 2",
+        "helper": "measure",
+        "slug": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
+       "prompt": "Count the sticks that are 6 inches long.",
+       "form_prompt": "Count the sticks that are 6 inches long. ___ sticks",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2 sticks",
+       "answer_full": "2 sticks",
+       "points": 1,
+       "help": "Say: \"Count the sticks that are 6 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Count the sticks that are 6 inches long.\" Point to the picture. Read the answer line: \"blank sticks\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ sticks",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-8.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W15",
+        "problem": "You Do 3",
+        "helper": "line_plot",
+        "slug": "g2-show-measurement-data-on-a-line-plot"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-post-9",
+       "n": 9,
+       "ccss": [
+        "2.MD.D.9"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.9",
+       "prompt": "The brushes are 3, 5, 4, 5, 5 inches long. Draw an X for each brush.",
+       "form_prompt": "The brushes are 3, 5, 4, 5, 5 inches long. Draw an X for each brush.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3: 1 X",
+       "accept": [
+        "3: 1 X",
+        "3: 1 x"
+       ],
+       "paper_answer": "3: 1 X",
+       "answer_full": "3: 1 X · 4: 1 X · 5: 3 Xs",
+       "points": 1,
+       "help": "Say: \"The brushes are 3, 5, 4, 5, 5 inches long. Draw an X for each brush.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The brushes are 3, 5, 4, 5, 5 inches long. Draw an X for each brush.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-9.png",
+       "source_lesson": {
+        "id": "G2_Show_measurement_data_on_a_line_plot",
+        "title": "Show measurement data on a line plot",
+        "url": "/lessons/g2-show-measurement-data-on-a-line-plot/",
+        "week": "W15",
+        "problem": "Exit ticket 1",
+        "helper": "",
+        "slug": "g2-show-measurement-data-on-a-line-plot"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-post-10",
+       "n": 10,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
+       "prompt": "The mat is 50 inches. The rug is 16 inches longer. Find the length of the rug.",
+       "form_prompt": "The mat is 50 inches. The rug is 16 inches longer. Find the length of the rug. 50 + / − 16 = ? ? = ___ in",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "66",
+       "accept": [
+        "66"
+       ],
+       "paper_answer": "50 + 16 = ?",
+       "answer_full": "50 + 16 = ? · ? = 66 inches",
+       "points": 1,
+       "help": "Say: \"The mat is 50 inches. The rug is 16 inches longer. Find the length of the rug.\" Point to the picture. Read the answer line: \"50 + / − 16 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The mat is 50 inches. The rug is 16 inches longer. Find the length of the rug.\" Point to the picture. Read the answer line: \"50 + / − 16 = ? ? = blank in\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "50 + / − 16 = ? ? = ___ in",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-10.png",
+       "source_lesson": {
+        "id": "G2_Solve_longer_by_problems_bar_models",
+        "title": "Solve 'longer by' problems using bar models",
+        "url": "/lessons/g2-solve-longer-by-problems-using-bar-models/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "cmp",
+        "slug": "g2-solve-longer-by-problems-using-bar-models"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "26": "16",
+        "40": "50"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-post-11",
+       "n": 11,
+       "ccss": [
+        "2.MD.B.5"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.B.5",
+       "prompt": "The stick is 38 cm. The straw is 14 cm shorter. Find the length of the straw.",
+       "form_prompt": "The stick is 38 cm. The straw is 14 cm shorter. Find the length of the straw. 38 + / − 14 = ? ? = ___ cm",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "24",
+       "accept": [
+        "24"
+       ],
+       "paper_answer": "38 − 14 = ?",
+       "answer_full": "38 − 14 = ? · ? = 24 cm",
+       "points": 1,
+       "help": "Say: \"The stick is 38 cm. The straw is 14 cm shorter. Find the length of the straw.\" Point to the picture. Read the answer line: \"38 + / − 14 = ? ? = blank cm\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"The stick is 38 cm. The straw is 14 cm shorter. Find the length of the straw.\" Point to the picture. Read the answer line: \"38 + / − 14 = ? ? = blank cm\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "38 + / − 14 = ? ? = ___ cm",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-11.png",
+       "source_lesson": {
+        "id": "G2_Solve_shorter_by_problems_bar_models",
+        "title": "Solve 'shorter by' problems using bar models",
+        "url": "/lessons/g2-solve-shorter-by-problems-using-bar-models/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "cmp",
+        "slug": "g2-solve-shorter-by-problems-using-bar-models"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "24": "14",
+        "58": "38",
+        "34": "24"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-post-12",
+       "n": 12,
+       "ccss": [
+        "2.MD.C.8"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.C.8",
+       "prompt": "A ball costs QR 3. You pay with a QR 10 note. How much change?",
+       "form_prompt": "A ball costs QR 3. You pay with a QR 10 note. How much change? QR 10 − QR 3 = QR ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "7",
+       "accept": [
+        "7"
+       ],
+       "paper_answer": "QR 7",
+       "answer_full": "QR 7",
+       "points": 1,
+       "help": "Say: \"A ball costs QR 3. You pay with a QR 10 note. How much change?\" Point to the picture. Read the answer line: \"QR 10 − QR 3 = QR blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"A ball costs QR 3. You pay with a QR 10 note. How much change?\" Point to the picture. Read the answer line: \"QR 10 − QR 3 = QR blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "QR 10 − QR 3 = QR ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-12.png",
+       "source_lesson": {
+        "id": "G2_Find_change",
+        "title": "Find change (riyals and dirhams)",
+        "url": "/lessons/g2-find-change-us-dollars-cents/",
+        "week": "W18",
+        "problem": "You Do 1",
+        "helper": "shop",
+        "slug": "g2-find-change-us-dollars-cents"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "4": "3",
+        "6": "7"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-post-13",
+       "n": 13,
+       "ccss": [
+        "2.MD.C.7"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.C.7",
+       "prompt": "It is morning. Write the time.",
+       "form_prompt": "It is morning. Write the time. ___ a.m.",
+       "form": "as on paper",
+       "kind": "time",
+       "choices": [],
+       "answer": "7:35",
+       "accept": [
+        "7:35"
+       ],
+       "paper_answer": "7:35 a.m",
+       "answer_full": "7:35 a.m.",
+       "points": 1,
+       "help": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"It is morning. Write the time.\" Point to the picture. Read the answer line: \"blank a.m.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ a.m.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-13.png",
+       "source_lesson": {
+        "id": "G2_Use_am_and_pm",
+        "title": "Use am and pm",
+        "url": "/lessons/g2-use-am-and-pm/",
+        "week": "W18",
+        "problem": "You Do 6",
+        "helper": "clock",
+        "slug": "g2-use-am-and-pm"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "9": "7",
+        "25": "35"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G2_MD-domain-post-14",
+       "n": 14,
+       "ccss": [
+        "2.MD.D.10"
+       ],
+       "review": false,
+       "ccss_label": "2.MD.D.10",
+       "prompt": "Find how many more points Sam got than Teddy.",
+       "form_prompt": "Find how many more points Sam got than Teddy. (a) ___ − (b) ___ = (c) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "70; 40; 30",
+       "accept": [
+        "70; 40; 30",
+        "70, 40, 30"
+       ],
+       "paper_answer": "70 − 40 = 30 more",
+       "answer_full": "70 − 40 = 30 more",
+       "points": 1,
+       "help": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many more points Sam got than Teddy.\" Point to the picture. Read the answer line: \"blank − blank = blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g2-md/img/DOMAIN_G2_MD-domain-post-14.png",
+       "source_lesson": {
+        "id": "G2_Interpret_bar_charts",
+        "title": "Interpret bar charts",
+        "url": "/lessons/g2-interpret-bar-charts/",
+        "week": "W21",
+        "problem": "Exit ticket 2",
+        "helper": "C6",
+        "slug": "g2-interpret-bar-charts"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "3",
+         "weeks": "W10-W22"
+        }
+       ]
+      }
+     ],
+     "week": "W22"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "MD",
+ "domain_name": "Measurement and Data",
+ "blocks": [
+  {
+   "id": "3",
+   "weeks": "W10-W22"
+  }
+ ],
+ "pre_week": "W10",
+ "post_week": "W22",
+ "standards_taught": [
+  "2.MD.A.1",
+  "2.MD.A.2",
+  "2.MD.A.3",
+  "2.MD.A.4",
+  "2.MD.B.5",
+  "2.MD.B.6",
+  "2.MD.C.7",
+  "2.MD.C.8",
+  "2.MD.D.9",
+  "2.MD.D.10"
+ ],
+ "standards_covered": [
+  "2.MD.A.1",
+  "2.MD.A.2",
+  "2.MD.A.3",
+  "2.MD.A.4",
+  "2.MD.B.5",
+  "2.MD.B.6",
+  "2.MD.C.7",
+  "2.MD.C.8",
+  "2.MD.D.9",
+  "2.MD.D.10"
+ ],
+ "standards_uncovered": {},
+ "left_out": {},
+ "dropped": {}
+}

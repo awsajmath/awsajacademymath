@@ -290,6 +290,21 @@
   };
 })();
 /* databundles:end */
+/* offline:start: keep pages working when the school network drops the connection; see sw.js at the site root */
+(function () {
+  'use strict';
+  try {
+    if (typeof navigator === 'undefined' || !('serviceWorker' in navigator) || !window.isSecureContext) return;
+    if (window.__awsajSW || /[?&]nosw\b/.test(location.search)) return;
+    window.__awsajSW = true;
+    var s = document.currentScript && document.currentScript.src;
+    var m = s && s.match(/^(.*\/)(?:lessons\/player\/player|home\/home|lessons\/paper\/paper)\.js(?:[?#].*)?$/);
+    if (!m) return;
+    var go = function () { navigator.serviceWorker.register(m[1] + 'sw.js', { scope: m[1] }).catch(function () {}); };
+    if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+  } catch (e) {}
+})();
+/* offline:end */
 /* Paper player (Tim, 4 Dec): any paper a teacher goes over on the board (unit, rung and strand assessments, short
    pre-assessments, weekly quizzes, warm-ups, homework, review lesson sheets) opens in the lesson player, one question
    per slide, with the same options as lesson problems. This file is only an adapter: it reads the paper's items

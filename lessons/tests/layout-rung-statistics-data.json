@@ -1,52 +1,158 @@
 {
- "RUNG.statistics-data.G1 rung-pre": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 3
- },
- "RUNG.statistics-data.G1 rung-post": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 1
- },
- "RUNG.statistics-data.G2 rung-pre": {
-  "pages": 2,
-  "fail": 0,
-  "warn": 1
- },
- "RUNG.statistics-data.G2 rung-post": {
-  "pages": 2,
-  "fail": 0,
-  "warn": 1
- },
- "RUNG.statistics-data.G3 rung-pre": {
-  "pages": 1,
-  "fail": 0,
-  "warn": 0
- },
- "RUNG.statistics-data.G3 rung-post": {
-  "pages": 1,
-  "fail": 0,
-  "warn": 0
- },
- "RUNG.statistics-data.G4 rung-pre": {
-  "pages": 3,
-  "fail": 0,
-  "warn": 0
- },
- "RUNG.statistics-data.G4 rung-post": {
-  "pages": 2,
-  "fail": 0,
-  "warn": 0
- },
- "RUNG.statistics-data.G5 rung-pre": {
-  "pages": 2,
-  "fail": 0,
-  "warn": 1
- },
- "RUNG.statistics-data.G5 rung-post": {
-  "pages": 1,
-  "fail": 0,
-  "warn": 1
+ "gate": [
+  {
+   "rung": "RUNG.statistics-data.G1",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 12,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.statistics-data.G2",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.statistics-data.G3",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 15,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.statistics-data.G4",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 3,
+   "n_crit_all": 3,
+   "roles": [
+    "key skill"
+   ],
+   "items": 6,
+   "warn": 18,
+   "dropped": {},
+   "not_used": []
+  },
+  {
+   "rung": "RUNG.statistics-data.G5",
+   "test": true,
+   "fail": 0,
+   "skills": 3,
+   "n_crit": 1,
+   "n_crit_all": 1,
+   "roles": [
+    "core step",
+    "key skill",
+    "step on this rung"
+   ],
+   "items": 6,
+   "warn": 21,
+   "dropped": {},
+   "not_used": []
+  }
+ ],
+ "layout": {
+  "RUNG.statistics-data.G1 rung-pre": {
+   "pages": 2,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.statistics-data.G1 rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.statistics-data.G1 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.statistics-data.G2 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 3
+  },
+  "RUNG.statistics-data.G2 rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.statistics-data.G2 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.statistics-data.G3 rung-pre": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.statistics-data.G3 rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.statistics-data.G3 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.statistics-data.G4 rung-pre": {
+   "pages": 3,
+   "fail": [],
+   "warn": 1
+  },
+  "RUNG.statistics-data.G4 rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.statistics-data.G4 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  },
+  "RUNG.statistics-data.G5 rung-pre": {
+   "pages": 2,
+   "fail": [],
+   "warn": 0
+  },
+  "RUNG.statistics-data.G5 rung-post": {
+   "pages": 2,
+   "fail": [],
+   "warn": 4
+  },
+  "RUNG.statistics-data.G5 rung-postb": {
+   "pages": 2,
+   "fail": [],
+   "warn": 2
+  }
  }
 }

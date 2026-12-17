@@ -15,7 +15,7 @@
   "a22fb43fcf": "I multiply by the *ones*, / then by the *tens*. | 56 × 4 = [224]. / 56 × 20 = [1,120]. / 56 × 24 = [1,344].",
   "7734d74ab3": "*Parentheses* first, / then ×, then −. | 3 + 5 = [8]. / 8 × 2 = [16]. / 20 − 16 = [4].",
   "c1ebb2485f": "I *line up* / the decimal points. / 7.5 is 7.50. | 7.50 − 2.38 = [5.12].",
-  "38593909c4": "I *multiply* before I add. | 4 × 5 = [20]. / 6 + 20 = [26]. / Tiny is [false].",
+  "38593909c4": "I *multiply* before I add. | 4 × 5 = [20]. / 6 + 20 = [26]. / Tiny is [not right].",
   "32b5a7015a": "I *round* each number. / 49 is about 50. / 31 is about 30. | 50 × 30 = [1,500]. / I circle [b)].",
   "5922a8b6c5": "I do the *parentheses* first. | 5 + 2 = [7]. / 3 × 7 = [21].",
   "06cddf75c4": "I *exchange* 1 ten / for 10 ones. | 4,503 − 2,178 = [2,325]. / My estimate is 2,300.",

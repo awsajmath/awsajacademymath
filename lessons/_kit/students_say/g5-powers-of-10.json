@@ -15,7 +15,7 @@
   "62f7726e7f": "Down 2 rows / is *one-hundredth*. | 70,000 to 700. / 8,000 to 80. 500 to 5. / 78,500 ÷ 100 = [785].",
   "2204cfca7d": "I count the places / the digits *moved*. | 63 × [100] = 6,300. / 9,000 ÷ [1,000] = 9.",
   "8e59ca059c": "3 places left, / then 2 places right, / is *1 place left*. | 24 × 1,000 = [24,000]. / 24,000 ÷ 100 = [240]. / Overall it is × [10].",
-  "8ff0c03857": "× 10, then × 10 / is *× 100*. | 35 × 10 × 10 = [3,500]. / Rami is [false].",
+  "8ff0c03857": "× 10, then × 10 / is *× 100*. | 35 × 10 × 10 = [3,500]. / It is [false].",
   "bf57429ffa": "× 1,000: every digit / moves *3 places left*. | 47 × 1,000 = [47,000].",
   "e4577976f6": "× 10: *1 place left*. / × 100: 2 places left. | 612 × 10 = [6,120]. / 612 × 100 = [61,200].",
   "4052fa4983": "× 100: every digit / moves *2 places left*. | 58 × 100 = [5,800].",
@@ -26,6 +26,6 @@
   "a28e6f75ef": "47 to 4,700 / is *2 places left*. | [× 100], [× 10 × 10] / and [× 1,000 ÷ 10]. / × 20 is not.",
   "bbb6ddf7a3": "I use / the *inverse*. | [520] × 100 = 52,000. / [3,060] ÷ 10 = 306.",
   "d37c2b9b5a": "Each step is / *× 10 more*. / 0s hold the empty places. | 6, 60, 600, 6,000. / The 6 moves [1] more place / each time.",
-  "fc1dd84775": "10 weeks is 1,200 km. / I *divide by 10*, / then × 100. | 1,200 ÷ 10 = [120] km. / 120 × 100 = [12,000] km."
+  "fc1dd84775": "I find *1 week* first. | 1,200 ÷ 10 = [120] km. / 120 × 100 = [12,000] km."
  }
 }

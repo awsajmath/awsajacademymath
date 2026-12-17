@@ -31,10 +31,10 @@
   {
    "n": 4,
    "say": "Look at our path: today we convert feet, inches, pounds, ounces, gallons and pints.",
-   "ask": "What did we learn last lesson?",
+   "ask": "What will we learn today?",
    "look_for": {
-    "right": "We learned to use 5 miles ≈ 8 km to convert between miles and kilometers.",
-    "mistake": "Names today’s lesson, not last lesson."
+    "right": "We will learn to convert feet, inches, pounds, ounces, gallons and pints.",
+    "mistake": "Talks about the warm-up, not today’s lesson."
    }
   },
   {

@@ -14,7 +14,7 @@
   "10654728a8": "*Isosceles*: / the 2 base angles / are equal. | 65 + 65 = [130]. / 180 − 130 = [50]. / a = [50°].",
   "88e0b027cc": "*Isosceles*: / the 2 base angles / are equal. | 180 − 100 = [80]. / 80 ÷ 2 = [40]. / a = [40°].",
   "d43d507386": "*Isosceles*: / the 2 base angles / are equal. | 75 + 75 = [150]. / 180 − 150 = [30]. / a = [30°].",
-  "8bee590150": "Tiny used only / *1 base angle*. / Both base angles are 50°. | 50 + 50 = 100. / a = 180 − 100 = [80°]. / Tiny is [false].",
+  "8bee590150": "*Both* base angles / are 50°. | 50 + 50 = [100]. / a = 180 − 100 = [80°]. / It is [false].",
   "50e0d61e73": "The right angle is 90°. / The other 2 angles / are *equal*. | 180 − 90 = [90]. / 90 ÷ 2 = [45]. / a = [45°].",
   "357d0de3ab": "*Equilateral*: / 3 equal angles / share 180°. | 180 ÷ 3 = [60]. / I circle [b], 60°.",
   "985dbd0d17": "*Isosceles*: / the 2 base angles / are equal. | 180 − 20 = [160]. / 160 ÷ 2 = [80]. / a = [80°].",

@@ -1,0 +1,1116 @@
+{
+ "about": "CCSS domain exam items for the Forms generator: blank items and keys only, no student data. One exam for all pacings; every item is a lesson problem of the block, flagged with the pacings (S/P/E) that taught its lesson. Built by lessons/_kit/render_domain_exam.py from lessons/_kit/assess/sequence.json.",
+ "unit": "DOMAIN.K.MD",
+ "name": "Measurement and Data",
+ "grade": "K",
+ "strand": "Measurement and Data",
+ "slug": "domain-k-md",
+ "ways": [
+  "Student online",
+  "Teacher entered paper copy",
+  "Teacher read aloud"
+ ],
+ "bands": {
+  "secure": 0.8,
+  "developing": 0.5
+ },
+ "normalize": [
+  "strip",
+  "lowercase",
+  "collapse_spaces",
+  "remove_commas_in_numbers",
+  "unicode_fractions",
+  "units_long_or_short",
+  "money_QR_either_side"
+ ],
+ "versions": {
+  "domain": {
+   "name": "Domain exam (all pacings)",
+   "lessons_per_week": null,
+   "lessons": [
+    {
+     "id": "K_Sort_objects",
+     "title": "Sort objects",
+     "week": "W13",
+     "codes": [
+      "K.MD.B.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Sort_count_find_total",
+     "title": "Sort into categories, count each group and find the total",
+     "week": "W14",
+     "codes": [
+      "K.MD.B.3",
+      "K.CC.B.5"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Compare_lengths_and_heights",
+     "title": "Compare lengths and heights",
+     "week": "W14",
+     "codes": [
+      "K.MD.A.1",
+      "K.MD.A.2",
+      "1.MD.A.1"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Heavier_and_lighter",
+     "title": "Heavier and lighter",
+     "week": "W14",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Measure_mass",
+     "title": "Measure mass",
+     "week": "W14",
+     "codes": [
+      "K.MD.A.1",
+      "K.MD.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Compare_mass",
+     "title": "Compare mass",
+     "week": "W15",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Full_and_empty",
+     "title": "Full and empty",
+     "week": "W15",
+     "codes": [
+      "K.MD.A.1"
+     ],
+     "tested": true,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "K_Compare_volume",
+     "title": "Compare volume",
+     "week": "W16",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
+     "id": "K_Measure_capacity",
+     "title": "Measure capacity",
+     "week": "W16",
+     "codes": [
+      "K.MD.A.1",
+      "K.MD.A.2"
+     ],
+     "tested": true,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
+     "id": "K_Compare_capacity",
+     "title": "Compare capacity",
+     "week": "W16",
+     "codes": [
+      "K.MD.A.2"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    }
+   ],
+   "gate": {
+    "fail": 0,
+    "warn": 10,
+    "findings": [
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.MD Domain pre 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Sort_objects as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.MD Domain pre 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Heavier_and_lighter as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.MD Domain pre 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of K_Full_and_empty as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.MD Domain pre 7",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Compare_volume as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.MD Domain post 1",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Sort_objects as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.MD Domain post 3",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Heavier_and_lighter as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.MD Domain post 6",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 2 of K_Full_and_empty as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.MD Domain post 7",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of K_Compare_volume as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Compare lengths and heights\" (K_Compare_lengths_and_heights, W14) has no item: the exam samples the lessons"
+     },
+     {
+      "level": "WARN",
+      "where": "DOMAIN.K.MD Domain",
+      "rule": "sampled",
+      "msg": "\"Compare capacity\" (K_Compare_capacity, W16) has no item: the exam samples the lessons"
+     }
+    ]
+   },
+   "forms": {
+    "pre": {
+     "name": "Pre-assessment",
+     "paper": "domain-k-md/domain-pre.pdf",
+     "key": "domain-k-md/domain-pre-key.pdf",
+     "pages": 3,
+     "minutes": 12,
+     "items": [
+      {
+       "id": "DOMAIN_K_MD-domain-pre-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.B.3",
+       "prompt": "Circle the rule.",
+       "form_prompt": "Circle the rule. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "shape",
+       "answer_full": "shape (stars and circles)",
+       "points": 1,
+       "help": "Say: \"Circle the rule.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the rule.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-pre-1.png",
+       "source_lesson": {
+        "id": "K_Sort_objects",
+        "title": "Sort objects",
+        "url": "/lessons/k-sort-objects/",
+        "week": "W13",
+        "problem": "Exit ticket 1",
+        "helper": "stack",
+        "slug": "k-sort-objects"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W13-W17"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_MD-domain-pre-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.B.3",
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
+       "prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "balls 3, bears 2, total 5",
+       "accept": [
+        "balls 3, bears 2, total 5"
+       ],
+       "paper_answer": "balls 3, bears 2, total 5",
+       "answer_full": "balls 3, bears 2, total 5",
+       "points": 1,
+       "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-pre-2.png",
+       "source_lesson": {
+        "id": "K_Sort_count_find_total",
+        "title": "Sort into categories, count each group and find the total",
+        "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "MT",
+        "slug": "k-sort-into-categories-count-each-group-and-find-the-total"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "4": "3",
+        "7": "5"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W13-W17"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_MD-domain-pre-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "The bucket side went down. Circle the word.",
+       "form_prompt": "The bucket side went down. Circle the word.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "heavier",
+       "accept": [
+        "heavier"
+       ],
+       "paper_answer": "heavier",
+       "answer_full": "heavier",
+       "points": 1,
+       "help": "Say: \"The bucket side went down. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The bucket side went down. Circle the word.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "The bucket is heavier lighter than the ball.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-pre-3.png",
+       "source_lesson": {
+        "id": "K_Heavier_and_lighter",
+        "title": "Heavier and lighter",
+        "url": "/lessons/k-heavier-and-lighter/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "balance",
+        "slug": "k-heavier-and-lighter"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W13-W17"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_MD-domain-pre-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
+       "prompt": "The scale is level. Count the cubes.",
+       "form_prompt": "The scale is level. Count the cubes. ___ cubes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ cubes",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-pre-4.png",
+       "source_lesson": {
+        "id": "K_Measure_mass",
+        "title": "Measure mass",
+        "url": "/lessons/k-measure-mass/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "lv",
+        "slug": "k-measure-mass"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "6"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W13-W17"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_MD-domain-pre-5",
+       "n": 5,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes. ___ cubes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ cubes",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-pre-5.png",
+       "source_lesson": {
+        "id": "K_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/k-compare-mass/",
+        "week": "W15",
+        "problem": "You Do 3",
+        "helper": "cube_scale",
+        "slug": "k-compare-mass"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "5"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W13-W17"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_MD-domain-pre-6",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.1",
+       "prompt": "Which can hold the most water? Circle.",
+       "form_prompt": "Which can hold the most water? Circle.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B (the bucket)",
+       "points": 1,
+       "help": "Say: \"Which can hold the most water? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Which can hold the most water? Circle.\" Point to the picture. Read the choices: \"A\", \"B\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A B",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-pre-6.png",
+       "source_lesson": {
+        "id": "K_Full_and_empty",
+        "title": "Full and empty",
+        "url": "/lessons/k-full-and-empty/",
+        "week": "W15",
+        "problem": "Exit ticket 1",
+        "helper": "glasses_ab",
+        "slug": "k-full-and-empty"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W13-W17"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_MD-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Draw the water. Make the glass half full.",
+       "form_prompt": "Draw the water. Make the glass half full. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "water halfway up",
+       "answer_full": "water halfway up",
+       "points": 1,
+       "help": "Say: \"Draw the water. Make the glass half full.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the water. Make the glass half full.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-pre-7.png",
+       "source_lesson": {
+        "id": "K_Compare_volume",
+        "title": "Compare volume",
+        "url": "/lessons/k-compare-volume/",
+        "week": "W16",
+        "problem": "Exit ticket 2",
+        "helper": "eglass",
+        "slug": "k-compare-volume"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W13-W17"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_MD-domain-pre-8",
+       "n": 8,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
+       "prompt": "Count the full cups.",
+       "form_prompt": "Count the full cups. The capacity is ___ cups.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "4",
+       "accept": [
+        "4"
+       ],
+       "paper_answer": "4",
+       "answer_full": "4",
+       "points": 1,
+       "help": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "The capacity is ___ cups.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-pre-8.png",
+       "source_lesson": {
+        "id": "K_Measure_capacity",
+        "title": "Measure capacity",
+        "url": "/lessons/k-measure-capacity/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "cups_fill",
+        "slug": "k-measure-capacity"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W13-W17"
+        }
+       ]
+      }
+     ],
+     "week": "W13"
+    },
+    "post": {
+     "name": "Post-assessment",
+     "paper": "domain-k-md/domain-post.pdf",
+     "key": "domain-k-md/domain-post-key.pdf",
+     "pages": 3,
+     "minutes": 12,
+     "items": [
+      {
+       "id": "DOMAIN_K_MD-domain-post-1",
+       "n": 1,
+       "ccss": [
+        "K.MD.B.3"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.B.3",
+       "prompt": "Circle another way to sort.",
+       "form_prompt": "Circle another way to sort. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "size",
+       "answer_full": "size (big apples and small apples)",
+       "points": 1,
+       "help": "Say: \"Circle another way to sort.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle another way to sort.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-post-1.png",
+       "source_lesson": {
+        "id": "K_Sort_objects",
+        "title": "Sort objects",
+        "url": "/lessons/k-sort-objects/",
+        "week": "W13",
+        "problem": "Exit ticket 2",
+        "helper": "stack",
+        "slug": "k-sort-objects"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W13-W17"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_MD-domain-post-2",
+       "n": 2,
+       "ccss": [
+        "K.MD.B.3",
+        "K.CC.B.5"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.B.3 · K.CC.B.5",
+       "prompt": "Count each group. Find the total.",
+       "form_prompt": "Count each group. Find the total.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "balls 5, bears 2, total 7",
+       "accept": [
+        "balls 5, bears 2, total 7"
+       ],
+       "paper_answer": "balls 5, bears 2, total 7",
+       "answer_full": "balls 5, bears 2, total 7",
+       "points": 1,
+       "help": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count each group. Find the total.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-post-2.png",
+       "source_lesson": {
+        "id": "K_Sort_count_find_total",
+        "title": "Sort into categories, count each group and find the total",
+        "url": "/lessons/k-sort-into-categories-count-each-group-and-find-the-total/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "MT",
+        "slug": "k-sort-into-categories-count-each-group-and-find-the-total"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "3": "2",
+        "4": "5"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W13-W17"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_MD-domain-post-3",
+       "n": 3,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Circle all the words for the melon.",
+       "form_prompt": "Circle all the words for the melon. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "heavy, large",
+       "answer_full": "heavy, large",
+       "points": 1,
+       "help": "Say: \"Circle all the words for the melon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle all the words for the melon.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "heavy light large small",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-post-3.png",
+       "source_lesson": {
+        "id": "K_Heavier_and_lighter",
+        "title": "Heavier and lighter",
+        "url": "/lessons/k-heavier-and-lighter/",
+        "week": "W14",
+        "problem": "Exit ticket 2",
+        "helper": "one",
+        "slug": "k-heavier-and-lighter"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W13-W17"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_MD-domain-post-4",
+       "n": 4,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
+       "prompt": "The scale is level. Count the cubes.",
+       "form_prompt": "The scale is level. Count the cubes. ___ cubes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "5",
+       "accept": [
+        "5"
+       ],
+       "paper_answer": "5",
+       "answer_full": "5",
+       "points": 1,
+       "help": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"The scale is level. Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ cubes",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-post-4.png",
+       "source_lesson": {
+        "id": "K_Measure_mass",
+        "title": "Measure mass",
+        "url": "/lessons/k-measure-mass/",
+        "week": "W14",
+        "problem": "Exit ticket 1",
+        "helper": "lv",
+        "slug": "k-measure-mass"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "5"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W13-W17"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_MD-domain-post-5",
+       "n": 5,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Count the cubes.",
+       "form_prompt": "Count the cubes. ___ cubes",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6",
+       "answer_full": "6",
+       "points": 1,
+       "help": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the cubes.\" Point to the picture. Read the answer line: \"blank cubes\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "___ cubes",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-post-5.png",
+       "source_lesson": {
+        "id": "K_Compare_mass",
+        "title": "Compare mass",
+        "url": "/lessons/k-compare-mass/",
+        "week": "W15",
+        "problem": "You Do 3",
+        "helper": "cube_scale",
+        "slug": "k-compare-mass"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "7": "6"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W13-W17"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_MD-domain-post-6",
+       "n": 6,
+       "ccss": [
+        "K.MD.A.1"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.1",
+       "prompt": "Circle the glass that is nearly full.",
+       "form_prompt": "Circle the glass that is nearly full.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "A",
+        "B",
+        "C"
+       ],
+       "answer": "B",
+       "accept": [
+        "B",
+        "b"
+       ],
+       "paper_answer": "B",
+       "answer_full": "B",
+       "points": 1,
+       "help": "Say: \"Circle the glass that is nearly full.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the glass that is nearly full.\" Point to the picture. Read the choices: \"A\", \"B\", \"C\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "A B C",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-post-6.png",
+       "source_lesson": {
+        "id": "K_Full_and_empty",
+        "title": "Full and empty",
+        "url": "/lessons/k-full-and-empty/",
+        "week": "W15",
+        "problem": "Exit ticket 2",
+        "helper": "glasses_ab",
+        "slug": "k-full-and-empty"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W13-W17"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_MD-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.2",
+       "prompt": "Glass A has ___ water than glass B. Circle the word.",
+       "form_prompt": "Glass A has ___ water than glass B. Circle the word.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "more",
+        "less"
+       ],
+       "answer": "more",
+       "accept": [
+        "more"
+       ],
+       "paper_answer": "more",
+       "answer_full": "more",
+       "points": 1,
+       "help": "Say: \"Glass A has ___ water than glass B. Circle the word.\" Point to the picture. Read the choices: \"more\", \"less\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Glass A has ___ water than glass B. Circle the word.\" Point to the picture. Read the choices: \"more\", \"less\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "more less",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-post-7.png",
+       "source_lesson": {
+        "id": "K_Compare_volume",
+        "title": "Compare volume",
+        "url": "/lessons/k-compare-volume/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "glasses_ab",
+        "slug": "k-compare-volume"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W13-W17"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_K_MD-domain-post-8",
+       "n": 8,
+       "ccss": [
+        "K.MD.A.1",
+        "K.MD.A.2"
+       ],
+       "review": false,
+       "ccss_label": "K.MD.A.1 · K.MD.A.2",
+       "prompt": "Count the full cups.",
+       "form_prompt": "Count the full cups. The capacity is ___ cups.",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3",
+       "answer_full": "3",
+       "points": 1,
+       "help": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Count the full cups.\" Point to the picture. Read the answer line: \"The capacity is blank cups.\". The child may point, say or write the answer. Record what they show.",
+       "model_boxes": false,
+       "answer_line": "The capacity is ___ cups.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-k-md/img/DOMAIN_K_MD-domain-post-8.png",
+       "source_lesson": {
+        "id": "K_Measure_capacity",
+        "title": "Measure capacity",
+        "url": "/lessons/k-measure-capacity/",
+        "week": "W16",
+        "problem": "You Do 1",
+        "helper": "cups_fill",
+        "slug": "k-measure-capacity"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3"
+       },
+       "pacings": [
+        "S",
+        "P",
+        "E"
+       ],
+       "blocks": [
+        {
+         "id": "4",
+         "weeks": "W13-W17"
+        }
+       ]
+      }
+     ],
+     "week": "W17"
+    }
+   }
+  }
+ },
+ "kind": "domain",
+ "domain": "MD",
+ "domain_name": "Measurement and Data",
+ "blocks": [
+  {
+   "id": "4",
+   "weeks": "W13-W17"
+  }
+ ],
+ "pre_week": "W13",
+ "post_week": "W17",
+ "standards_taught": [
+  "K.MD.A.1",
+  "K.MD.A.2",
+  "K.MD.B.3"
+ ],
+ "standards_covered": [
+  "K.MD.A.1",
+  "K.MD.A.2",
+  "K.MD.B.3"
+ ],
+ "standards_uncovered": {},
+ "left_out": {},
+ "dropped": {}
+}

@@ -241,7 +241,7 @@
       "level": "WARN",
       "where": "PK.G.4 Standard",
       "rule": "sampled",
-      "msg": "\"3-D shapes in the environment\" (PK_3_D_shapes_in_the_environment, W26) has no item: the 8-minute assessment samples the lessons"
+      "msg": "\"3-D shapes in the environment\" (PK_3_D_shapes_in_the_environment, W26) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
@@ -250,7 +250,7 @@
      "name": "Pre-assessment",
      "paper": "pk-3-d-shapes-patterns/standard-pre.pdf",
      "key": "pk-3-d-shapes-patterns/standard-pre-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 7,
      "items": [
       {
@@ -280,7 +280,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-standard-pre-1.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-pre-1.png",
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
         "title": "Recognize and name 3-D shapes",
@@ -319,7 +319,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-standard-pre-2.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-pre-2.png",
        "source_lesson": {
         "id": "PK_Find_2_D_shapes_within_3_D_shapes",
         "title": "Find 2-D shapes within 3-D shapes",
@@ -349,7 +349,7 @@
         "1"
        ],
        "paper_answer": "the cylinder",
-       "answer_full": "the cylinder (it rolls)",
+       "answer_full": "the cylinder (in the middle: lying down, it rolls on its curved surface)",
        "points": 1,
        "help": "Say: \"Circle the shape that will roll down the ramp.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "read_aloud": "Say: \"Circle the shape that will roll down the ramp.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
@@ -357,7 +357,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-standard-pre-3.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-pre-3.png",
        "source_lesson": {
         "id": "PK_Use_3_D_shapes_for_tasks",
         "title": "Use 3-D shapes for tasks",
@@ -379,7 +379,7 @@
        "review": false,
        "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "Circle the part that repeats.",
-       "form_prompt": "Circle the part that repeats.",
+       "form_prompt": "Circle the part that repeats. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -390,13 +390,13 @@
        "paper_answer": "clap, clap, stamp",
        "answer_full": "clap, clap, stamp (the first 3 cards)",
        "points": 1,
-       "help": "Say: \"Circle the part that repeats.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: \"Clap and stamp the same pattern.\"",
-       "read_aloud": "Say: \"Circle the part that repeats.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: \"Clap and stamp the same pattern.\"",
+       "help": "Say: \"Circle the part that repeats.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the part that repeats.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-standard-pre-4.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-pre-4.png",
        "source_lesson": {
         "id": "PK_Identify_more_complex_patterns",
         "title": "Identify more complex patterns",
@@ -418,13 +418,13 @@
        "review": false,
        "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "1. Show the same pattern. 2. Show the next 2.",
-       "form_prompt": "1. Show the same pattern. 2. Show the next 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "form_prompt": "1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2"
        ],
        "paper_answer": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
        "answer_full": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
@@ -435,7 +435,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-standard-pre-5.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-pre-5.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_patterns",
         "title": "Copy and continue patterns",
@@ -474,7 +474,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-standard-pre-6.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-pre-6.png",
        "source_lesson": {
         "id": "PK_Patterns_in_the_environment",
         "title": "Patterns in the environment",
@@ -492,7 +492,7 @@
      "name": "Post-assessment",
      "paper": "pk-3-d-shapes-patterns/standard-post.pdf",
      "key": "pk-3-d-shapes-patterns/standard-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 7,
      "items": [
       {
@@ -522,7 +522,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-standard-post-1.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-post-1.png",
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
         "title": "Recognize and name 3-D shapes",
@@ -561,7 +561,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-standard-post-2.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-post-2.png",
        "source_lesson": {
         "id": "PK_Find_2_D_shapes_within_3_D_shapes",
         "title": "Find 2-D shapes within 3-D shapes",
@@ -599,7 +599,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-standard-post-3.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-post-3.png",
        "source_lesson": {
         "id": "PK_Use_3_D_shapes_for_tasks",
         "title": "Use 3-D shapes for tasks",
@@ -638,7 +638,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-standard-post-4.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-post-4.png",
        "source_lesson": {
         "id": "PK_Identify_more_complex_patterns",
         "title": "Identify more complex patterns",
@@ -677,7 +677,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-standard-post-5.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-post-5.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_patterns",
         "title": "Copy and continue patterns",
@@ -716,7 +716,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-standard-post-6.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-standard-post-6.png",
        "source_lesson": {
         "id": "PK_Patterns_in_the_environment",
         "title": "Patterns in the environment",
@@ -842,7 +842,7 @@
       "level": "WARN",
       "where": "PK.G.4 Priority post 3",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of PK_Find_2_D_shapes_within_3_D_shapes as the lesson has it"
+      "msg": "no number to change: You Do 4 of PK_Find_2_D_shapes_within_3_D_shapes as the lesson has it"
      },
      {
       "level": "WARN",
@@ -881,7 +881,7 @@
      "name": "Pre-assessment",
      "paper": "pk-3-d-shapes-patterns/priority-pre.pdf",
      "key": "pk-3-d-shapes-patterns/priority-pre-key.pdf",
-     "pages": 2,
+     "pages": 3,
      "minutes": 7,
      "items": [
       {
@@ -911,7 +911,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-priority-pre-1.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-pre-1.png",
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
         "title": "Recognize and name 3-D shapes",
@@ -950,7 +950,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-priority-pre-2.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-pre-2.png",
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
         "title": "Recognize and name 3-D shapes",
@@ -989,7 +989,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-priority-pre-3.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-pre-3.png",
        "source_lesson": {
         "id": "PK_Find_2_D_shapes_within_3_D_shapes",
         "title": "Find 2-D shapes within 3-D shapes",
@@ -1028,7 +1028,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-priority-pre-4.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-pre-4.png",
        "source_lesson": {
         "id": "PK_Find_2_D_shapes_within_3_D_shapes",
         "title": "Find 2-D shapes within 3-D shapes",
@@ -1048,32 +1048,32 @@
        ],
        "review": false,
        "ccss_label": "K.G.A.1",
-       "prompt": "Circle the cylinders.",
-       "form_prompt": "Circle the cylinders.",
-       "form": "as on paper",
+       "prompt": "Circle the cylinder.",
+       "form_prompt": "Circle the cylinder. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
        "kind": "number",
        "choices": [],
        "answer": "1",
        "accept": [
         "1"
        ],
-       "paper_answer": "the can and the purple cylinder",
-       "answer_full": "the can and the purple cylinder",
+       "paper_answer": "The tin: a curved surface and circle faces",
+       "answer_full": "The tin: a curved surface and circle faces. (Then, said: a cube in the room, such as a dice or a cube-shaped box.)",
        "points": 1,
-       "help": "Say: \"Circle the cylinders.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: \"Find a cube in our room.\" (a dice or a box with all square faces)",
-       "read_aloud": "Say: \"Circle the cylinders.\" Point to the picture. The child circles or points. Record what they show. Then, not scored: \"Find a cube in our room.\" (a dice or a box with all square faces)",
+       "help": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Circle the cylinder.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-priority-pre-5.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-pre-5.png",
        "source_lesson": {
         "id": "PK_3_D_shapes_in_the_environment",
         "title": "3-D shapes in the environment",
         "url": "/lessons/pk-3-d-shapes-in-the-environment/",
         "week": "W26",
         "problem": "Exit ticket 1",
-        "helper": "side"
+        "helper": "row_fit"
        },
        "how": "as in the lesson, no number to change",
        "numbers_changed": {}
@@ -1088,13 +1088,13 @@
        "review": false,
        "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "1. Show the same pattern. 2. Show the next 2.",
-       "form_prompt": "1. Show the same pattern. 2. Show the next 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "form_prompt": "1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2"
        ],
        "paper_answer": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
        "answer_full": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
@@ -1105,7 +1105,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-priority-pre-6.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-pre-6.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_patterns",
         "title": "Copy and continue patterns",
@@ -1123,7 +1123,7 @@
      "name": "Post-assessment",
      "paper": "pk-3-d-shapes-patterns/priority-post.pdf",
      "key": "pk-3-d-shapes-patterns/priority-post-key.pdf",
-     "pages": 3,
+     "pages": 2,
      "minutes": 7,
      "items": [
       {
@@ -1153,7 +1153,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-priority-post-1.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-post-1.png",
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
         "title": "Recognize and name 3-D shapes",
@@ -1175,13 +1175,13 @@
        "review": false,
        "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "1. Find the sphere. 2. Explain: roll or stack?",
-       "form_prompt": "1. Find the sphere. 2. Explain: roll or stack? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "1. Find the sphere. 2. Explain: roll or stack?",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "the sphere: it rolls",
        "accept": [
-        "1"
+        "the sphere: it rolls"
        ],
        "paper_answer": "the sphere: it rolls",
        "answer_full": "the sphere: it rolls (a curved surface)",
@@ -1192,7 +1192,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-priority-post-2.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-post-2.png",
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
         "title": "Recognize and name 3-D shapes",
@@ -1213,8 +1213,8 @@
        ],
        "review": false,
        "ccss_label": "K.G.A.3 · K.G.B.4",
-       "prompt": "Circle the shape of a cube face.",
-       "form_prompt": "Circle the shape of a cube face. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Draw the print the cone makes.",
+       "form_prompt": "Draw the print the cone makes. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1222,22 +1222,22 @@
        "accept": [
         "1"
        ],
-       "paper_answer": "the square",
-       "answer_full": "the square",
+       "paper_answer": "a circle",
+       "answer_full": "a circle",
        "points": 1,
-       "help": "Say: \"Circle the shape of a cube face.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
-       "read_aloud": "Say: \"Circle the shape of a cube face.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "help": "Say: \"Draw the print the cone makes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
+       "read_aloud": "Say: \"Draw the print the cone makes.\" Point to the picture. The child may point, say or write the answer. Record what they show.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-priority-post-3.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-post-3.png",
        "source_lesson": {
         "id": "PK_Find_2_D_shapes_within_3_D_shapes",
         "title": "Find 2-D shapes within 3-D shapes",
         "url": "/lessons/pk-find-2-d-shapes-within-3-d-shapes/",
         "week": "W25",
-        "problem": "You Do 2",
+        "problem": "You Do 4",
         "helper": "stack"
        },
        "how": "as in the lesson, no number to change",
@@ -1270,7 +1270,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-priority-post-4.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-post-4.png",
        "source_lesson": {
         "id": "PK_Find_2_D_shapes_within_3_D_shapes",
         "title": "Find 2-D shapes within 3-D shapes",
@@ -1308,7 +1308,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-priority-post-5.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-post-5.png",
        "source_lesson": {
         "id": "PK_3_D_shapes_in_the_environment",
         "title": "3-D shapes in the environment",
@@ -1347,7 +1347,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-priority-post-6.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-priority-post-6.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_patterns",
         "title": "Copy and continue patterns",
@@ -1523,7 +1523,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-essential-pre-1.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-essential-pre-1.png",
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
         "title": "Recognize and name 3-D shapes",
@@ -1562,7 +1562,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-essential-pre-2.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-essential-pre-2.png",
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
         "title": "Recognize and name 3-D shapes",
@@ -1584,13 +1584,13 @@
        "review": false,
        "ccss_label": "K.G.A.1 · K.G.A.2",
        "prompt": "1. Show the same pattern. 2. Show the next 2.",
-       "form_prompt": "1. Show the same pattern. 2. Show the next 2. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
+       "form_prompt": "1. Show the same pattern. 2. Show the next 2. How many do you show? Type the number.",
+       "form": "rephrased",
        "kind": "number",
        "choices": [],
-       "answer": "1",
+       "answer": "2",
        "accept": [
-        "1"
+        "2"
        ],
        "paper_answer": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
        "answer_full": "copy row: red, blue, blue, red, blue, blue, red, blue, blue; next 2: red, blue. “The pattern is red, blue, blue.”",
@@ -1601,7 +1601,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-essential-pre-3.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-essential-pre-3.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_patterns",
         "title": "Copy and continue patterns",
@@ -1640,7 +1640,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-essential-pre-4.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-essential-pre-4.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_patterns",
         "title": "Copy and continue patterns",
@@ -1688,7 +1688,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-essential-post-1.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-essential-post-1.png",
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
         "title": "Recognize and name 3-D shapes",
@@ -1710,13 +1710,13 @@
        "review": false,
        "ccss_label": "K.G.A.2 · K.G.A.3",
        "prompt": "1. Find the sphere. 2. Explain: roll or stack?",
-       "form_prompt": "1. Find the sphere. 2. Explain: roll or stack? (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
+       "form_prompt": "1. Find the sphere. 2. Explain: roll or stack?",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "1",
+       "answer": "the sphere: it rolls",
        "accept": [
-        "1"
+        "the sphere: it rolls"
        ],
        "paper_answer": "the sphere: it rolls",
        "answer_full": "the sphere: it rolls (a curved surface)",
@@ -1727,7 +1727,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-essential-post-2.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-essential-post-2.png",
        "source_lesson": {
         "id": "PK_Recognise_and_name_3_D_shapes",
         "title": "Recognize and name 3-D shapes",
@@ -1766,7 +1766,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-essential-post-3.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-essential-post-3.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_patterns",
         "title": "Copy and continue patterns",
@@ -1805,7 +1805,7 @@
        "answer_line": null,
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/pk-3-d-shapes-patterns/paper/PK_G_4-essential-post-4.png",
+       "image": "/lessons/tests/pk-3-d-shapes-patterns/img/PK_G_4-essential-post-4.png",
        "source_lesson": {
         "id": "PK_Copy_and_continue_patterns",
         "title": "Copy and continue patterns",
@@ -1821,5 +1821,30 @@
     }
    }
   }
+ },
+ "part1": {
+  "about": "Part 1 of every PRE form of this unit (the same on the 3 pacings; not on the post forms): the unit's key skills at earlier grades, one question per skill per grade, one section per grade, lowest first. Scored as a level per key skill (stop rule), not in the Part 2 score.",
+  "grades": [],
+  "mode": null,
+  "stop_rule": null,
+  "thin": true,
+  "notes": [
+   "PK4: no grade below, so no Part 1."
+  ],
+  "none_why": null,
+  "skills": [],
+  "gate": {
+   "fail": 0,
+   "warn": 1,
+   "findings": [
+    {
+     "level": "WARN",
+     "where": "PK.G.4 Part 1",
+     "rule": "thin",
+     "msg": "PK4: no grade below, so no Part 1."
+    }
+   ]
+  },
+  "items": []
  }
 }

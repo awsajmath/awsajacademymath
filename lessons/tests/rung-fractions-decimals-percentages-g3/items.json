@@ -1,7 +1,7 @@
 {
- "about": "Intervention pathway rung assessment items for the Forms generator: blank items and keys only, no student data. Built only from the rung's critical path (critical and connection steps of lessons/intervention/pathways.json).",
+ "about": "Pathway step check (rung) items for the Forms generator: blank items and keys only, no student data. Three parallel forms (pre optional, post Form A, post Form B); 2 items per key skill. Built by lessons/_kit/render_rung_test.py.",
  "unit": "RUNG.fractions-decimals-percentages.G3",
- "name": "Fractions, Decimals and Percentages, Grade 3",
+ "name": "Fractions, Decimals and Percentages",
  "grade": "G3",
  "strand": "Fractions, Decimals and Percentages",
  "slug": "rung-fractions-decimals-percentages-g3",
@@ -25,13 +25,13 @@
  ],
  "versions": {
   "rung": {
-   "name": "Intervention pathway rung",
+   "name": "Pathway step check",
    "lessons_per_week": 2,
    "lessons": [
     {
      "id": "G3_Understand_the_whole",
      "title": "Understand the whole",
-     "week": "W07",
+     "week": "W00",
      "codes": [
       "3.NF.A.1"
      ],
@@ -40,7 +40,7 @@
     {
      "id": "G3_Understand_improper_fractions",
      "title": "Understand improper fractions",
-     "week": "W09",
+     "week": "W00",
      "codes": [
       "3.NF.A.1",
       "3.NF.A.3.C"
@@ -48,19 +48,9 @@
      "tested": true
     },
     {
-     "id": "G3_Equivalent_fractions_on_a_number_line",
-     "title": "Equivalent fractions on a number line",
-     "week": "W09",
-     "codes": [
-      "3.NF.A.2",
-      "3.NF.A.3.A"
-     ],
-     "tested": true
-    },
-    {
      "id": "G3_Equivalent_fraction_families",
      "title": "Equivalent fraction families",
-     "week": "W10",
+     "week": "W00",
      "codes": [
       "3.NF.A.3.B",
       "4.NF.A.1"
@@ -68,9 +58,19 @@
      "tested": true
     },
     {
+     "id": "G3_Compare_and_order_non_unit_fractions",
+     "title": "Compare and order non-unit fractions",
+     "week": "W00",
+     "codes": [
+      "3.NF.A.1",
+      "3.NF.A.3.D"
+     ],
+     "tested": true
+    },
+    {
      "id": "G3_Fractions_on_a_number_line",
      "title": "Fractions on a number line",
-     "week": "W08",
+     "week": "W00",
      "codes": [
       "3.NF.A.2"
      ],
@@ -79,77 +79,161 @@
    ],
    "gate": {
     "fail": 0,
-    "warn": 10,
+    "warn": 24,
     "findings": [
      {
       "level": "WARN",
-      "where": "RUNG.fractions-decimals-percentages.G3 Rung pre 1",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step pre 1",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G3_Understand_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.fractions-decimals-percentages.G3 Rung pre 2",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Understand_improper_fractions as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.fractions-decimals-percentages.G3 Rung pre 3",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Equivalent_fractions_on_a_number_line as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.fractions-decimals-percentages.G3 Rung pre 4",
-      "rule": "numbers",
-      "msg": "no number to change: Exit ticket 1 of G3_Equivalent_fraction_families as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.fractions-decimals-percentages.G3 Rung pre 5",
-      "rule": "numbers",
-      "msg": "no number to change: You Do 1 of G3_Fractions_on_a_number_line as the lesson has it"
-     },
-     {
-      "level": "WARN",
-      "where": "RUNG.fractions-decimals-percentages.G3 Rung post 1",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step pre 2",
       "rule": "numbers",
       "msg": "no number to change: You Do 4 of G3_Understand_the_whole as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.fractions-decimals-percentages.G3 Rung post 2",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step pre 3",
       "rule": "numbers",
-      "msg": "no number to change: Exit ticket 2 of G3_Understand_improper_fractions as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_Understand_improper_fractions as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.fractions-decimals-percentages.G3 Rung post 3",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step pre 4",
       "rule": "numbers",
-      "msg": "no number to change: You Do 3 of G3_Equivalent_fractions_on_a_number_line as the lesson has it"
+      "msg": "no number to change: You Do 1 of G3_Understand_improper_fractions as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.fractions-decimals-percentages.G3 Rung post 4",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step pre 5",
+      "rule": "numbers",
+      "msg": "no number to change: Exit ticket 1 of G3_Equivalent_fraction_families as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step pre 6",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G3_Equivalent_fraction_families as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "RUNG.fractions-decimals-percentages.G3 Rung post 5",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step pre 8",
       "rule": "numbers",
-      "msg": "no number to change: You Do 2 of G3_Fractions_on_a_number_line as the lesson has it"
+      "msg": "no number to change: Exit ticket 1 of G3_Compare_and_order_non_unit_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step pre 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_Fractions_on_a_number_line as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step post 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G3_Understand_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step post 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G3_Understand_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step post 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Understand_improper_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step post 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G3_Understand_improper_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step post 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Equivalent_fraction_families as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step post 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 2 of G3_Equivalent_fraction_families as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step post 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_Compare_and_order_non_unit_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step post 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G3_Fractions_on_a_number_line as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step postb 1",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 1 of G3_Understand_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step postb 2",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G3_Understand_the_whole as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step postb 3",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G3_Understand_improper_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step postb 4",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G3_Understand_improper_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step postb 5",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 3 of G3_Equivalent_fraction_families as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step postb 6",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 4 of G3_Equivalent_fraction_families as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step postb 8",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 5 of G3_Compare_and_order_non_unit_fractions as the lesson has it"
+     },
+     {
+      "level": "WARN",
+      "where": "RUNG.fractions-decimals-percentages.G3 Step postb 10",
+      "rule": "numbers",
+      "msg": "no number to change: You Do 6 of G3_Fractions_on_a_number_line as the lesson has it"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Before",
      "paper": "rung-fractions-decimals-percentages-g3/rung-pre.pdf",
      "key": "rung-fractions-decimals-percentages-g3/rung-pre-key.pdf",
-     "pages": 2,
-     "minutes": 5,
+     "pages": 4,
+     "minutes": 10,
      "items": [
       {
        "id": "RUNG_fractions-decimals-percentages_G3-rung-pre-1",
@@ -157,14 +241,16 @@
        "ccss": [
         "3.NF.A.1"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
        "prompt": "How many equal parts make 1 whole? Write each part.",
        "form_prompt": "How many equal parts make 1 whole? Write each part. ___ parts",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6",
+       "answer": "6 equal",
        "accept": [
-        "6"
+        "6 equal"
        ],
        "paper_answer": "6 equal parts",
        "answer_full": "6 equal parts. Each part is 1/6.",
@@ -172,34 +258,80 @@
        "help": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ parts",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-pre-1.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-pre-1.png",
        "source_lesson": {
         "id": "G3_Understand_the_whole",
         "title": "Understand the whole",
         "url": "/lessons/g3-understand-the-whole/",
-        "week": "W07",
+        "week": "W00",
         "problem": "You Do 1",
         "helper": "BAR"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-understand-the-whole"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_G3-rung-pre-2",
        "n": 2,
        "ccss": [
+        "3.NF.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
+       "prompt": "Shade more parts to make 1 whole.",
+       "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1",
+       "answer_full": "Shade 3 more. 5/8 + 3/8 = 1",
+       "points": 1,
+       "help": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5/8 + ___ / = 1",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-pre-2.png",
+       "source_lesson": {
+        "id": "G3_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g3-understand-the-whole/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-understand-the-whole"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-pre-3",
+       "n": 3,
+       "ccss": [
         "3.NF.A.1",
         "3.NF.A.3.C"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
        "prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes.",
        "form_prompt": "There are 4 quarters in 1 whole. Find the quarters in 3 wholes. ___ quarters",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "12",
+       "answer": "12 quarters: 12/4",
        "accept": [
-        "12"
+        "12 quarters: 12/4"
        ],
        "paper_answer": "12 quarters: 12/4",
        "answer_full": "12 quarters: 12/4",
@@ -207,70 +339,79 @@
        "help": "Say: \"There are 4 quarters in 1 whole. Find the quarters in 3 wholes.\" Point to the picture. Read the answer line: \"blank quarters\". Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"There are 4 quarters in 1 whole. Find the quarters in 3 wholes.\" Point to the picture. Read the answer line: \"blank quarters\". Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": "___ quarters",
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-pre-2.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-pre-3.png",
        "source_lesson": {
         "id": "G3_Understand_improper_fractions",
         "title": "Understand improper fractions",
         "url": "/lessons/g3-understand-improper-fractions/",
-        "week": "W09",
+        "week": "W00",
         "problem": "Exit ticket 1",
         "helper": "B"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_fractions-decimals-percentages_G3-rung-pre-3",
-       "n": 3,
-       "ccss": [
-        "3.NF.A.2",
-        "3.NF.A.3.A"
-       ],
-       "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. 1/3 = (a) ___/6 and 2/3 = (b) ___/6 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "2; 4",
-       "accept": [
-        "2; 4",
-        "2, 4"
-       ],
-       "paper_answer": "1/3 = 2/6 and 2/3 = 4/6",
-       "answer_full": "1/3 = 2/6 and 2/3 = 4/6",
-       "points": 1,
-       "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-pre-3.png",
-       "source_lesson": {
-        "id": "G3_Equivalent_fractions_on_a_number_line",
-        "title": "Equivalent fractions on a number line",
-        "url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
-        "week": "W09",
-        "problem": "You Do 1",
-        "helper": "nc"
-       },
-       "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "answer_line": "1/3 = ___/6 and 2/3 = ___/6"
+       "skill": 2,
+       "step": "g3-understand-improper-fractions"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_G3-rung-pre-4",
        "n": 4,
        "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.C"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "4/4 = 1 whole, 8/4 = 2 wholes",
+       "answer_full": "4/4 = 1 whole, 8/4 = 2 wholes",
+       "points": 1,
+       "help": "Say: \"Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-pre-4.png",
+       "source_lesson": {
+        "id": "G3_Understand_improper_fractions",
+        "title": "Understand improper fractions",
+        "url": "/lessons/g3-understand-improper-fractions/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "col"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g3-understand-improper-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-pre-5",
+       "n": 5,
+       "ccss": [
         "3.NF.A.3.B"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
        "prompt": "Split each third into 3 equal parts. Complete.",
        "form_prompt": "Split each third into 3 equal parts. Complete.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "6/9",
+       "answer": "2/3 = 6/9",
        "accept": [
-        "6/9",
         "2/3 = 6/9"
        ],
        "paper_answer": "2/3 = 6/9",
@@ -279,183 +420,40 @@
        "help": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Split each third into 3 equal parts. Complete.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-pre-4.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-pre-5.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
         "url": "/lessons/g3-equivalent-fraction-families/",
-        "week": "W10",
+        "week": "W00",
         "problem": "Exit ticket 1",
         "helper": "row"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_fractions-decimals-percentages_G3-rung-pre-5",
-       "n": 5,
-       "ccss": [
-        "3.NF.A.2"
-       ],
-       "prompt": "How many equal intervals from 0 to 1? What is each interval?",
-       "form_prompt": "How many equal intervals from 0 to 1? What is each interval? There are ___ equal intervals.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "6",
-       "accept": [
-        "6"
-       ],
-       "paper_answer": "6 equal intervals",
-       "answer_full": "6 equal intervals. Each interval is 1/6.",
-       "points": 1,
-       "help": "Say: \"How many equal intervals from 0 to 1? What is each interval?\" Point to the picture. Read the answer line: \"There are blank equal intervals.\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"How many equal intervals from 0 to 1? What is each interval?\" Point to the picture. Read the answer line: \"There are blank equal intervals.\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-pre-5.png",
-       "source_lesson": {
-        "id": "G3_Fractions_on_a_number_line",
-        "title": "Fractions on a number line",
-        "url": "/lessons/g3-fractions-on-a-number-line/",
-        "week": "W08",
-        "problem": "You Do 1",
-        "helper": "NL"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      }
-     ]
-    },
-    "post": {
-     "name": "Post-assessment",
-     "paper": "rung-fractions-decimals-percentages-g3/rung-post.pdf",
-     "key": "rung-fractions-decimals-percentages-g3/rung-post-key.pdf",
-     "pages": 2,
-     "minutes": 5,
-     "items": [
-      {
-       "id": "RUNG_fractions-decimals-percentages_G3-rung-post-1",
-       "n": 1,
-       "ccss": [
-        "3.NF.A.1"
-       ],
-       "prompt": "Shade more parts to make 1 whole.",
-       "form_prompt": "Shade more parts to make 1 whole. 5/8 + (a) ___ / = 1 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "3/8",
-       "accept": [
-        "3/8",
-        "3"
-       ],
-       "paper_answer": "Shade 3 more",
-       "answer_full": "Shade 3 more. 5/8 + 3/8 = 1",
-       "points": 1,
-       "help": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-post-1.png",
-       "source_lesson": {
-        "id": "G3_Understand_the_whole",
-        "title": "Understand the whole",
-        "url": "/lessons/g3-understand-the-whole/",
-        "week": "W07",
-        "problem": "You Do 4",
-        "helper": "BAR"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_fractions-decimals-percentages_G3-rung-post-2",
-       "n": 2,
-       "ccss": [
-        "3.NF.A.1",
-        "3.NF.A.3.C"
-       ],
-       "prompt": "Circle the improper fractions.",
-       "form_prompt": "Circle the improper fractions. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
-       "form": "paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "1",
-       "accept": [
-        "1"
-       ],
-       "paper_answer": "5/5 and 7/4",
-       "answer_full": "5/5 and 7/4",
-       "points": 1,
-       "help": "Say: \"Circle the improper fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Circle the improper fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-post-2.png",
-       "source_lesson": {
-        "id": "G3_Understand_improper_fractions",
-        "title": "Understand improper fractions",
-        "url": "/lessons/g3-understand-improper-fractions/",
-        "week": "W09",
-        "problem": "Exit ticket 2",
-        "helper": "cards2"
-       },
-       "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
-      },
-      {
-       "id": "RUNG_fractions-decimals-percentages_G3-rung-post-3",
-       "n": 3,
-       "ccss": [
-        "3.NF.A.2",
-        "3.NF.A.3.A"
-       ],
-       "prompt": "Complete the equivalent fractions.",
-       "form_prompt": "Complete the equivalent fractions. 4/5 = (a) ___/10 and 2/5 = (b) ___/10 Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "8; 4",
-       "accept": [
-        "8; 4",
-        "8, 4"
-       ],
-       "paper_answer": "4/5 = 8/10 and 2/5 = 4/10",
-       "answer_full": "4/5 = 8/10 and 2/5 = 4/10",
-       "points": 1,
-       "help": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Complete the equivalent fractions.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-post-3.png",
-       "source_lesson": {
-        "id": "G3_Equivalent_fractions_on_a_number_line",
-        "title": "Equivalent fractions on a number line",
-        "url": "/lessons/g3-equivalent-fractions-on-a-number-line/",
-        "week": "W09",
-        "problem": "You Do 3",
-        "helper": "nc"
-       },
-       "how": "as in the lesson, no number to change",
        "numbers_changed": {},
-       "answer_line": "4/5 = ___/10 and 2/5 = ___/10"
+       "skill": 3,
+       "step": "g3-equivalent-fraction-families"
       },
       {
-       "id": "RUNG_fractions-decimals-percentages_G3-rung-post-4",
-       "n": 4,
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-pre-6",
+       "n": 6,
        "ccss": [
         "3.NF.A.3.B"
        ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
        "prompt": "Write one fraction equal to 4/6.",
-       "form_prompt": "Write one fraction equal to 4/6.",
-       "form": "as on paper",
+       "form_prompt": "Write one fraction equal to 4/6. Type the 2 answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "2/3 or 8/12",
+       "answer": "2/3; 6/9",
        "accept": [
-        "2/3 or 8/12"
+        "2/3; 6/9",
+        "2/3, 6/9"
        ],
        "paper_answer": "2/3 or 8/12",
        "answer_full": "2/3 or 8/12 (any equal fraction, e.g. 6/9, 12/18)",
@@ -463,52 +461,1035 @@
        "help": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "read_aloud": "Say: \"Write one fraction equal to 4/6.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-post-4.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-pre-6.png",
        "source_lesson": {
         "id": "G3_Equivalent_fraction_families",
         "title": "Equivalent fraction families",
         "url": "/lessons/g3-equivalent-fraction-families/",
-        "week": "W10",
+        "week": "W00",
         "problem": "Exit ticket 2",
         "helper": "E"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-equivalent-fraction-families"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-pre-7",
+       "n": 7,
+       "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.D"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.D",
+       "prompt": "Use the bars. Write < or >.",
+       "form_prompt": "Use the bars. Write < or >.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "3/8 < 7/8",
+       "answer_full": "3/8 < 7/8",
+       "points": 1,
+       "help": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-pre-7.png",
+       "source_lesson": {
+        "id": "G3_Compare_and_order_non_unit_fractions",
+        "title": "Compare and order non-unit fractions",
+        "url": "/lessons/g3-compare-and-order-non-unit-fractions/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "pair"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "5": "7",
+        "6": "8"
+       },
+       "skill": 4,
+       "step": "g3-compare-and-order-non-unit-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-pre-8",
+       "n": 8,
+       "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.D"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.D",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "5/6 > 2/6 and 3/7 = 3/7",
+       "accept": [
+        "5/6 > 2/6 and 3/7 = 3/7"
+       ],
+       "paper_answer": "5/6 > 2/6 and 3/7 = 3/7",
+       "answer_full": "5/6 > 2/6 and 3/7 = 3/7",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-pre-8.png",
+       "source_lesson": {
+        "id": "G3_Compare_and_order_non_unit_fractions",
+        "title": "Compare and order non-unit fractions",
+        "url": "/lessons/g3-compare-and-order-non-unit-fractions/",
+        "week": "W00",
+        "problem": "Exit ticket 1",
+        "helper": "vstack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g3-compare-and-order-non-unit-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-pre-9",
+       "n": 9,
+       "ccss": [
+        "3.NF.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.2",
+       "prompt": "You want 3 equal intervals from 0 to 1. How many marks do you draw between 0 and 1?",
+       "form_prompt": "You want 3 equal intervals from 0 to 1. How many marks do you draw between 0 and 1? ___ marks",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "2",
+       "accept": [
+        "2"
+       ],
+       "paper_answer": "2 marks",
+       "answer_full": "2 marks",
+       "points": 1,
+       "help": "Say: \"You want 3 equal intervals from 0 to 1. How many marks do you draw between 0 and 1?\" Read the answer line: \"blank marks\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"You want 3 equal intervals from 0 to 1. How many marks do you draw between 0 and 1?\" Read the answer line: \"blank marks\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ marks",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-pre-9.png",
+       "source_lesson": {
+        "id": "G3_Fractions_on_a_number_line",
+        "title": "Fractions on a number line",
+        "url": "/lessons/g3-fractions-on-a-number-line/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "3",
+        "4": "2"
+       },
+       "skill": 5,
+       "step": "g3-fractions-on-a-number-line"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-pre-10",
+       "n": 10,
+       "ccss": [
+        "3.NF.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.2",
+       "prompt": "Write the fraction at the arrow.",
+       "form_prompt": "Write the fraction at the arrow.",
+       "form": "as on paper",
+       "kind": "fraction",
+       "choices": [],
+       "answer": "3/5",
+       "accept": [
+        "3/5"
+       ],
+       "paper_answer": "3/5",
+       "answer_full": "3/5",
+       "points": 1,
+       "help": "Say: \"Write the fraction at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write the fraction at the arrow.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-pre-10.png",
+       "source_lesson": {
+        "id": "G3_Fractions_on_a_number_line",
+        "title": "Fractions on a number line",
+        "url": "/lessons/g3-fractions-on-a-number-line/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "NL"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g3-fractions-on-a-number-line"
+      }
+     ]
+    },
+    "post": {
+     "name": "After · Form A",
+     "paper": "rung-fractions-decimals-percentages-g3/rung-post.pdf",
+     "key": "rung-fractions-decimals-percentages-g3/rung-post-key.pdf",
+     "pages": 3,
+     "minutes": 10,
+     "items": [
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-post-1",
+       "n": 1,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
+       "prompt": "Complete the part-whole model.",
+       "form_prompt": "Complete the part-whole model. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "5/10",
+       "answer_full": "5/10",
+       "points": 1,
+       "help": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the part-whole model.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-post-1.png",
+       "source_lesson": {
+        "id": "G3_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g3-understand-the-whole/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": "pw"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-understand-the-whole"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-post-2",
+       "n": 2,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
+       "prompt": "Complete to make 1 whole.",
+       "form_prompt": "Complete to make 1 whole. 2/7 + (a) ___ / = 1 1 = 7/12 + (b) ___ / Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5/7 and 5/12",
+       "accept": [
+        "5/7 and 5/12"
+       ],
+       "paper_answer": "5/7 and 5/12",
+       "answer_full": "5/7 and 5/12",
+       "points": 1,
+       "help": "Say: \"Complete to make 1 whole.\" Read the answer line: \"2/7 + blank / = 1 1 = 7/12 + blank /\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete to make 1 whole.\" Read the answer line: \"2/7 + blank / = 1 1 = 7/12 + blank /\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "2/7 + ___ / = 1 1 = 7/12 + ___ /",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-post-2.png",
+       "source_lesson": {
+        "id": "G3_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g3-understand-the-whole/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "Constant"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-understand-the-whole"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-post-3",
+       "n": 3,
+       "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.C"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
+       "prompt": "Find how many wholes.",
+       "form_prompt": "Find how many wholes.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6, 3, 2",
+       "accept": [
+        "6, 3, 2"
+       ],
+       "paper_answer": "6, 3, 2",
+       "answer_full": "6, 3, 2",
+       "points": 1,
+       "help": "Say: \"Find how many wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-post-3.png",
+       "source_lesson": {
+        "id": "G3_Understand_improper_fractions",
+        "title": "Understand improper fractions",
+        "url": "/lessons/g3-understand-improper-fractions/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "col"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g3-understand-improper-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-post-4",
+       "n": 4,
+       "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.C"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
+       "prompt": "Shade the bars to show each fraction.",
+       "form_prompt": "Shade the bars to show each fraction. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "5/3: 1 whole and 2 thirds",
+       "answer_full": "5/3: 1 whole and 2 thirds. 8/5: 1 whole and 3 fifths.",
+       "points": 1,
+       "help": "Say: \"Shade the bars to show each fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade the bars to show each fraction.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-post-4.png",
+       "source_lesson": {
+        "id": "G3_Understand_improper_fractions",
+        "title": "Understand improper fractions",
+        "url": "/lessons/g3-understand-improper-fractions/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "B"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g3-understand-improper-fractions"
       },
       {
        "id": "RUNG_fractions-decimals-percentages_G3-rung-post-5",
        "n": 5,
        "ccss": [
-        "3.NF.A.2"
+        "3.NF.A.3.B"
        ],
-       "prompt": "Write the fraction over each interval.",
-       "form_prompt": "Write the fraction over each interval.",
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
+       "prompt": "Shade the bottom bar to show the same amount.",
+       "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3/6",
+       "answer_full": "3/6",
+       "points": 1,
+       "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-post-5.png",
+       "source_lesson": {
+        "id": "G3_Equivalent_fraction_families",
+        "title": "Equivalent fraction families",
+        "url": "/lessons/g3-equivalent-fraction-families/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "pic"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-equivalent-fraction-families"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-post-6",
+       "n": 6,
+       "ccss": [
+        "3.NF.A.3.B"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
+       "prompt": "Shade the bottom bar to show the same amount.",
+       "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "4/8",
+       "answer_full": "4/8",
+       "points": 1,
+       "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-post-6.png",
+       "source_lesson": {
+        "id": "G3_Equivalent_fraction_families",
+        "title": "Equivalent fraction families",
+        "url": "/lessons/g3-equivalent-fraction-families/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "pic"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-equivalent-fraction-families"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-post-7",
+       "n": 7,
+       "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.D"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.D",
+       "prompt": "Use the bars. Write < or >.",
+       "form_prompt": "Use the bars. Write < or >.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "1/8 over each interval",
+       "answer": "<",
        "accept": [
-        "1/8 over each interval"
+        "<"
        ],
-       "paper_answer": "1/8 over each interval",
-       "answer_full": "1/8 over each interval",
+       "paper_answer": "3/8 < 4/8",
+       "answer_full": "3/8 < 4/8",
        "points": 1,
-       "help": "Say: \"Write the fraction over each interval.\" Point to the picture. Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"Write the fraction over each interval.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "help": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
        "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/paper/RUNG_fractions-decimals-percentages_G3-rung-post-5.png",
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-post-7.png",
+       "source_lesson": {
+        "id": "G3_Compare_and_order_non_unit_fractions",
+        "title": "Compare and order non-unit fractions",
+        "url": "/lessons/g3-compare-and-order-non-unit-fractions/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "pair"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "3",
+        "5": "4",
+        "6": "8"
+       },
+       "skill": 4,
+       "step": "g3-compare-and-order-non-unit-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-post-8",
+       "n": 8,
+       "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.D"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.D",
+       "prompt": "Write <, > or =.",
+       "form_prompt": "Write <, > or =.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "3/6 < 4/6 and 5/8 = 5/8",
+       "accept": [
+        "3/6 < 4/6 and 5/8 = 5/8"
+       ],
+       "paper_answer": "3/6 < 4/6 and 5/8 = 5/8",
+       "answer_full": "3/6 < 4/6 and 5/8 = 5/8",
+       "points": 1,
+       "help": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Write <, > or =.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-post-8.png",
+       "source_lesson": {
+        "id": "G3_Compare_and_order_non_unit_fractions",
+        "title": "Compare and order non-unit fractions",
+        "url": "/lessons/g3-compare-and-order-non-unit-fractions/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "vstack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g3-compare-and-order-non-unit-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-post-9",
+       "n": 9,
+       "ccss": [
+        "3.NF.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.2",
+       "prompt": "You want 7 equal intervals from 0 to 1. How many marks do you draw between 0 and 1?",
+       "form_prompt": "You want 7 equal intervals from 0 to 1. How many marks do you draw between 0 and 1? ___ marks",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "6",
+       "accept": [
+        "6"
+       ],
+       "paper_answer": "6 marks",
+       "answer_full": "6 marks",
+       "points": 1,
+       "help": "Say: \"You want 7 equal intervals from 0 to 1. How many marks do you draw between 0 and 1?\" Read the answer line: \"blank marks\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"You want 7 equal intervals from 0 to 1. How many marks do you draw between 0 and 1?\" Read the answer line: \"blank marks\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ marks",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-post-9.png",
        "source_lesson": {
         "id": "G3_Fractions_on_a_number_line",
         "title": "Fractions on a number line",
         "url": "/lessons/g3-fractions-on-a-number-line/",
-        "week": "W08",
-        "problem": "You Do 2",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "7",
+        "4": "6"
+       },
+       "skill": 5,
+       "step": "g3-fractions-on-a-number-line"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-post-10",
+       "n": 10,
+       "ccss": [
+        "3.NF.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.2",
+       "prompt": "Draw marks to split the line into 3 equal intervals.",
+       "form_prompt": "Draw marks to split the line into 3 equal intervals. I drew ___ marks.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "2 marks, one at each dot",
+       "accept": [
+        "2 marks, one at each dot"
+       ],
+       "paper_answer": "2 marks, one at each dot",
+       "answer_full": "2 marks, one at each dot. Each interval is 1/3.",
+       "points": 1,
+       "help": "Say: \"Draw marks to split the line into 3 equal intervals.\" Point to the picture. Read the answer line: \"I drew blank marks.\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Draw marks to split the line into 3 equal intervals.\" Point to the picture. Read the answer line: \"I drew blank marks.\". Do not read out numbers that are only in the picture.",
+       "model_boxes": true,
+       "answer_line": "I drew ___ marks.",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-post-10.png",
+       "source_lesson": {
+        "id": "G3_Fractions_on_a_number_line",
+        "title": "Fractions on a number line",
+        "url": "/lessons/g3-fractions-on-a-number-line/",
+        "week": "W00",
+        "problem": "You Do 4",
         "helper": "NL"
        },
        "how": "as in the lesson, no number to change",
-       "numbers_changed": {}
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g3-fractions-on-a-number-line"
+      }
+     ]
+    },
+    "postb": {
+     "name": "After · Form B",
+     "paper": "rung-fractions-decimals-percentages-g3/rung-postb.pdf",
+     "key": "rung-fractions-decimals-percentages-g3/rung-postb-key.pdf",
+     "pages": 3,
+     "minutes": 10,
+     "items": [
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-postb-1",
+       "n": 1,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
+       "prompt": "How many equal parts make 1 whole? Write each part.",
+       "form_prompt": "How many equal parts make 1 whole? Write each part. ___ parts",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "6 equal",
+       "accept": [
+        "6 equal"
+       ],
+       "paper_answer": "6 equal parts",
+       "answer_full": "6 equal parts. Each part is 1/6.",
+       "points": 1,
+       "help": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"How many equal parts make 1 whole? Write each part.\" Point to the picture. Read the answer line: \"blank parts\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ parts",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-postb-1.png",
+       "source_lesson": {
+        "id": "G3_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g3-understand-the-whole/",
+        "week": "W00",
+        "problem": "You Do 1",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-understand-the-whole"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-postb-2",
+       "n": 2,
+       "ccss": [
+        "3.NF.A.1"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1",
+       "prompt": "Shade more parts to make 1 whole.",
+       "form_prompt": "Shade more parts to make 1 whole. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "1",
+       "answer_full": "Shade 3 more. 5/8 + 3/8 = 1",
+       "points": 1,
+       "help": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade more parts to make 1 whole.\" Point to the picture. Read the answer line: \"5/8 + blank / = 1\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "5/8 + ___ / = 1",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-postb-2.png",
+       "source_lesson": {
+        "id": "G3_Understand_the_whole",
+        "title": "Understand the whole",
+        "url": "/lessons/g3-understand-the-whole/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "BAR"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 1,
+       "step": "g3-understand-the-whole"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-postb-3",
+       "n": 3,
+       "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.C"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
+       "prompt": "Complete the number line.",
+       "form_prompt": "Complete the number line. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "3/3, 4/3, 6/3, 9/3",
+       "answer_full": "3/3, 4/3, 6/3, 9/3",
+       "points": 1,
+       "help": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Complete the number line.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-postb-3.png",
+       "source_lesson": {
+        "id": "G3_Understand_improper_fractions",
+        "title": "Understand improper fractions",
+        "url": "/lessons/g3-understand-improper-fractions/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "nl"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g3-understand-improper-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-postb-4",
+       "n": 4,
+       "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.C"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.C",
+       "prompt": "Find how many wholes.",
+       "form_prompt": "Find how many wholes.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "5, 3, 2",
+       "accept": [
+        "5, 3, 2"
+       ],
+       "paper_answer": "5, 3, 2",
+       "answer_full": "5, 3, 2",
+       "points": 1,
+       "help": "Say: \"Find how many wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Find how many wholes.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-postb-4.png",
+       "source_lesson": {
+        "id": "G3_Understand_improper_fractions",
+        "title": "Understand improper fractions",
+        "url": "/lessons/g3-understand-improper-fractions/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": "col"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 2,
+       "step": "g3-understand-improper-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-postb-5",
+       "n": 5,
+       "ccss": [
+        "3.NF.A.3.B"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
+       "prompt": "Shade the bottom bar to show the same amount.",
+       "form_prompt": "Shade the bottom bar to show the same amount. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "1",
+       "accept": [
+        "1"
+       ],
+       "paper_answer": "2/8",
+       "answer_full": "2/8",
+       "points": 1,
+       "help": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Shade the bottom bar to show the same amount.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-postb-5.png",
+       "source_lesson": {
+        "id": "G3_Equivalent_fraction_families",
+        "title": "Equivalent fraction families",
+        "url": "/lessons/g3-equivalent-fraction-families/",
+        "week": "W00",
+        "problem": "You Do 3",
+        "helper": "pic"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-equivalent-fraction-families"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-postb-6",
+       "n": 6,
+       "ccss": [
+        "3.NF.A.3.B"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.3.B",
+       "prompt": "Use the fraction wall to complete the family.",
+       "form_prompt": "Use the fraction wall to complete the family.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "1/2 = 2/4 = 4/8",
+       "accept": [
+        "1/2 = 2/4 = 4/8"
+       ],
+       "paper_answer": "1/2 = 2/4 = 4/8",
+       "answer_full": "1/2 = 2/4 = 4/8",
+       "points": 1,
+       "help": "Say: \"Use the fraction wall to complete the family.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the fraction wall to complete the family.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-postb-6.png",
+       "source_lesson": {
+        "id": "G3_Equivalent_fraction_families",
+        "title": "Equivalent fraction families",
+        "url": "/lessons/g3-equivalent-fraction-families/",
+        "week": "W00",
+        "problem": "You Do 4",
+        "helper": "pic"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 3,
+       "step": "g3-equivalent-fraction-families"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-postb-7",
+       "n": 7,
+       "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.D"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.D",
+       "prompt": "Use the bars. Write < or >.",
+       "form_prompt": "Use the bars. Write < or >.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "<",
+       "accept": [
+        "<"
+       ],
+       "paper_answer": "4/8 < 7/8",
+       "answer_full": "4/8 < 7/8",
+       "points": 1,
+       "help": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Use the bars. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-postb-7.png",
+       "source_lesson": {
+        "id": "G3_Compare_and_order_non_unit_fractions",
+        "title": "Compare and order non-unit fractions",
+        "url": "/lessons/g3-compare-and-order-non-unit-fractions/",
+        "week": "W00",
+        "problem": "You Do 2",
+        "helper": "pair"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "2": "4",
+        "5": "7",
+        "6": "8"
+       },
+       "skill": 4,
+       "step": "g3-compare-and-order-non-unit-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-postb-8",
+       "n": 8,
+       "ccss": [
+        "3.NF.A.1",
+        "3.NF.A.3.D"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.1 · 3.NF.A.3.D",
+       "prompt": "Same numerator. Write < or >.",
+       "form_prompt": "Same numerator. Write < or >.",
+       "form": "as on paper",
+       "kind": "text",
+       "choices": [],
+       "answer": "4/6 > 4/10 and 4/12 < 4/9",
+       "accept": [
+        "4/6 > 4/10 and 4/12 < 4/9"
+       ],
+       "paper_answer": "4/6 > 4/10 and 4/12 < 4/9",
+       "answer_full": "4/6 > 4/10 and 4/12 < 4/9",
+       "points": 1,
+       "help": "Say: \"Same numerator. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Same numerator. Write < or >.\" Point to the picture. Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": null,
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-postb-8.png",
+       "source_lesson": {
+        "id": "G3_Compare_and_order_non_unit_fractions",
+        "title": "Compare and order non-unit fractions",
+        "url": "/lessons/g3-compare-and-order-non-unit-fractions/",
+        "week": "W00",
+        "problem": "You Do 5",
+        "helper": "vstack"
+       },
+       "how": "as in the lesson, no number to change",
+       "numbers_changed": {},
+       "skill": 4,
+       "step": "g3-compare-and-order-non-unit-fractions"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-postb-9",
+       "n": 9,
+       "ccss": [
+        "3.NF.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.2",
+       "prompt": "You want 4 equal intervals from 0 to 1. How many marks do you draw between 0 and 1?",
+       "form_prompt": "You want 4 equal intervals from 0 to 1. How many marks do you draw between 0 and 1? ___ marks",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "3",
+       "accept": [
+        "3"
+       ],
+       "paper_answer": "3 marks",
+       "answer_full": "3 marks",
+       "points": 1,
+       "help": "Say: \"You want 4 equal intervals from 0 to 1. How many marks do you draw between 0 and 1?\" Read the answer line: \"blank marks\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"You want 4 equal intervals from 0 to 1. How many marks do you draw between 0 and 1?\" Read the answer line: \"blank marks\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "___ marks",
+       "scoring": "auto",
+       "picture": false,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-postb-9.png",
+       "source_lesson": {
+        "id": "G3_Fractions_on_a_number_line",
+        "title": "Fractions on a number line",
+        "url": "/lessons/g3-fractions-on-a-number-line/",
+        "week": "W00",
+        "problem": "Exit ticket 2",
+        "helper": "Constant"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "5": "4",
+        "4": "3"
+       },
+       "skill": 5,
+       "step": "g3-fractions-on-a-number-line"
+      },
+      {
+       "id": "RUNG_fractions-decimals-percentages_G3-rung-postb-10",
+       "n": 10,
+       "ccss": [
+        "3.NF.A.2"
+       ],
+       "review": false,
+       "ccss_label": "3.NF.A.2",
+       "prompt": "Eva says the dot is at 1/6 because there are 6 marks. Is Eva right?",
+       "form_prompt": "Eva says the dot is at 1/6 because there are 6 marks. Is Eva right?",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "No",
+        "Yes"
+       ],
+       "answer": "No",
+       "accept": [
+        "No",
+        "no"
+       ],
+       "paper_answer": "No",
+       "answer_full": "No. There are 5 intervals, so the dot is at 1/5.",
+       "points": 1,
+       "help": "Say: \"Eva says the dot is at 1/6 because there are 6 marks. Is Eva right?\" Point to the picture. Read the choices: \"No\", \"Yes\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"Eva says the dot is at 1/6 because there are 6 marks. Is Eva right?\" Point to the picture. Read the choices: \"No\", \"Yes\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "No Yes",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/rung-fractions-decimals-percentages-g3/img/RUNG_fractions-decimals-percentages_G3-rung-postb-10.png",
+       "source_lesson": {
+        "id": "G3_Fractions_on_a_number_line",
+        "title": "Fractions on a number line",
+        "url": "/lessons/g3-fractions-on-a-number-line/",
+        "week": "W00",
+        "problem": "You Do 6",
+        "helper": "NL"
+       },
+       "how": "as in the lesson, no number to change, choices in a new order",
+       "numbers_changed": {},
+       "skill": 5,
+       "step": "g3-fractions-on-a-number-line"
       }
      ]
     }
@@ -518,57 +1499,63 @@
  "kind": "rung",
  "strand_slug": "fractions-decimals-percentages",
  "rung": "G3",
- "critical_steps": [
+ "part": "Fractions, Decimals and Percentages",
+ "exit_bar": {
+  "overall": 0.8,
+  "per_skill": "at least 1 of 2 right"
+ },
+ "key_skills": [
   {
+   "skill": 1,
    "step": "g3-understand-the-whole",
    "title": "Understand the whole",
    "ccss": "3.NF.A.1",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G3_Understand_the_whole"
    ]
   },
   {
+   "skill": 2,
    "step": "g3-understand-improper-fractions",
    "title": "Understand improper fractions",
    "ccss": "3.NF.A.1, 3.NF.A.3.C",
-   "critical": true,
-   "connection": false,
+   "role": "key skill",
    "lessons": [
     "G3_Understand_improper_fractions"
    ]
   },
   {
-   "step": "g3-equivalent-fractions-on-a-number-line",
-   "title": "Equivalent fractions on a number line",
-   "ccss": "3.NF.A.2, 3.NF.A.3.A",
-   "critical": true,
-   "connection": false,
-   "lessons": [
-    "G3_Equivalent_fractions_on_a_number_line"
-   ]
-  },
-  {
+   "skill": 3,
    "step": "g3-equivalent-fraction-families",
    "title": "Equivalent fraction families",
    "ccss": "3.NF.A.3.B, 4.NF.A.1",
-   "critical": false,
-   "connection": true,
+   "role": "key skill",
    "lessons": [
     "G3_Equivalent_fraction_families"
    ]
   },
   {
+   "skill": 4,
+   "step": "g3-compare-and-order-non-unit-fractions",
+   "title": "Compare and order non-unit fractions",
+   "ccss": "3.NF.A.1, 3.NF.A.3.D",
+   "role": "key skill",
+   "lessons": [
+    "G3_Compare_and_order_non_unit_fractions"
+   ]
+  },
+  {
+   "skill": 5,
    "step": "g3-fractions-on-a-number-line",
    "title": "Fractions on a number line",
    "ccss": "3.NF.A.2",
-   "critical": false,
-   "connection": true,
+   "role": "key skill",
    "lessons": [
     "G3_Fractions_on_a_number_line"
    ]
   }
  ],
- "left_out": []
+ "not_used": [],
+ "dropped": {}
 }

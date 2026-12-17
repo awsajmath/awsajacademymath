@@ -14,7 +14,7 @@
   "5f22732a24": "I jump the *hour* first. | 1 hour to 2:20. / 25 more to 2:45. / [1] hour and [25] minutes.",
   "e820e4e8cf": "I *count on* / from the start time. | 5:25 to 5:50 / is [25] minutes.",
   "07c7a02421": "I stop at / the *o'clock*. | 3:50 to 4:00 is 10. / 4:00 to 4:20 is 20. / 10 + 20 = [30] minutes.",
-  "dfde4ed36f": "An hour has / *60 minutes*, not 100. | 9:45 to 10:00 is 15. / 15 more to 10:15. / [30] minutes: [false].",
+  "dfde4ed36f": "An hour has / *60 minutes*, not 100. | 9:45 to 10:00 is 15. / 15 more: [30] minutes. / It is [false].",
   "10bc94534a": "I find / each *duration* first. | 40 minutes and 35 minutes. / 40 [>] 35.",
   "2a00908406": "*Half* an hour / is half way around. | 6:00 to 6:30 / is [30] minutes.",
   "837cee323e": "I *count on* in 5s / from the start time. | 1:05 to 1:50 / is [45] minutes.",
@@ -25,7 +25,7 @@
   "af3b7f809f": "One o'clock to the next / is *1 hour*. | 7:00 to 8:00 / is [1 hour]. / I circle [c].",
   "1a527df656": "I stop at / the *o'clock*. | 11:45 to 12:00 is 15. / 12:00 to 12:30 is 30. / 15 + 30 = [45] minutes.",
   "06eaae5733": "I jump the *hour* first. | 1 hour to 3:50. / 45 more to 4:35. / [1] hour and [45] minutes.",
-  "5bf31a14ce": "I stop at / the *o'clock*. | 4:50 to 5:00 is 10. / 10 more to 5:10. / [20] minutes, not 60: [No].",
+  "5bf31a14ce": "I stop at / the *o'clock*. | 10 + 10 = [20] minutes, / not 60. / I circle [No].",
   "3370cb695a": "I find / each *duration* first. | A is [1] hour [35] minutes. / B is [1] hour [45] minutes. / Film [B] is longer.",
   "ffe27c6c0e": "I stop at / the *o'clock*. | 7:35 to 8:00 is 25. / 8:00 to 8:21 is 21. / 25 + 21 = [46] minutes."
  }
