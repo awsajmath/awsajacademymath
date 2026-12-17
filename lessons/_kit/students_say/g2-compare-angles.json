@@ -3,7 +3,6 @@
  "scripts": {
   "01bbe17266": "7 × 2 is *double* 7. | 7 + 7 = 14. / 7 × 2 = [14].",
   "7130f34ed3": "A *right angle* / is a square corner. | Is it a right angle? / [Yes].",
-  "d6023aa024": "*Double* 45. / 5 and 5 make a new ten. | 80 + 10 = [90]. / 45 + 45 = [90].",
   "aaa30d5996": "*Half* means / 2 equal parts. | 6 + 6 = 12. / Half of 12 is [6].",
   "c679273d90": "A square corner / is a *right angle*. | Is it a right angle? / [Yes].",
   "823356abb5": "The open side / faces the *greater* number. | 8 is greater than 5. / 8 [>] 5.",
@@ -24,6 +23,7 @@
   "8efc351dce": "*Obtuse* is greater / than a right angle. | The hands are wider / than a right angle. / It is [obtuse].",
   "d92e651d5f": "The *turn* makes the angle, / not the long lines. | Acute is smaller: [true]. / Longer lines: [false]. / Obtuse is greater: [true].",
   "a526a15d7a": "Acute, then right, / then *obtuse*. | B and D are acute. / B is smaller. / [B], [D], [A], [C].",
-  "1d5226997b": "*Acute* is less / than obtuse. | A is acute. B is obtuse. / A [<] B."
+  "1d5226997b": "*Acute* is less / than obtuse. | A is acute. B is obtuse. / A [<] B.",
+  "7a5b40a898": "*Double* 45. / 5 and 5 make a new ten. | 80 + 10 = [90]. / 45 + 45 = [90]."
  }
 }

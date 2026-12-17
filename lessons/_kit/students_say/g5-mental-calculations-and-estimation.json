@@ -16,7 +16,6 @@
   "08af7b16c6": "The numbers are close. / I *count on*. | 2,999 to 3,000 is 1. / 3,000 to 3,001 is 1. / 3,001 − 2,999 = [2].",
   "20c55a9cbb": "I round to / the nearest *100*. | 680 is about [700]. / 410 is about [400]. / 700 − 400 = [300].",
   "42c0da08ab": "I *double* 15 / and *halve* 14. / The product stays the same. | 30 × 7 = [210]. / 15 × 14 = [210].",
-  "e46dc07e0d": "I *partition*: / ones, then tens. | 5 + 8 = [13]. / 20 + 40 = [60]. / 25 + 48 = [73].",
   "4a808a8d68": "I *round up*, / then take the extra off. / I added QR 2 too many. | QR 50 + QR 80 / = QR [130]. / Take off QR 2: QR [128].",
   "fbc8f0b8b9": "I round up, / so I *take the extra off*. | Lines 1 and 3 are [True]. / Line 2 is [False].",
   "7135c55054": "I *count on* / from QR 5.99 to QR 10. | 5.99 to 6 is [0.01]. / 6 to 10 is [4]. / The answer is QR [4.01].",
@@ -25,6 +24,7 @@
   "254d64d891": "I round to / the nearest *100*. | 720 is about [700]. / 290 is about [300]. / 700 − 300 = [400]: [b].",
   "9356d5267d": "I round to the nearest *1,000*. / A 5 rounds up / to the next thousand. | [3,000] + [20,000] / + [25,000] + [45,000] / = QR [93,000].",
   "79e6da16c2": "I round *both up*: / 30 × 60 = 1,800. | 29 and 59 are less, / so 29 × 59 is [less] / than 1,800.",
-  "42c6085fd9": "I round to / the nearest *100*. | 790 is about [800]. / 210 is about [200]. / 800 − 200 = [600]."
+  "42c6085fd9": "I round to / the nearest *100*. | 790 is about [800]. / 210 is about [200]. / 800 − 200 = [600].",
+  "a56b6add80": "I *partition*: / ones, then tens. | 5 + 8 = [13]. / 20 + 40 = [60]. / 25 + 48 = [73]."
  }
 }

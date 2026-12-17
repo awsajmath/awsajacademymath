@@ -285,12 +285,12 @@ L["warm4_guides"] = [
        support=_sup(["Lay out 4 coins of 25 dh.", "Count 25, 50, 75, 100.", "Put a QR 1 note beside them: the same."], ["Draw a bar of QR 1 split into 4 parts of 25 dh."],
                     "“100 dirhams make 1 riyal.”", [{"k": "coins", "coins": [25, 25, 25, 25], "bills": [1], "total": True}])),
     gd(intro="In this box we add 456 + 378.", steps=["Ones: 6 + 8 = 14. Write 4, regroup 1 ten.", "Tens: 5 + 7 + 1 = 13. Write 3, regroup 1 hundred.", "Hundreds: 4 + 3 + 1 = 8. Write 834."],
-       point="10 ones make 1 ten and 10 tens make 1 hundred, so we regroup twice.", ell="Frame: “10 ones make 1 ten.”",
+       point="10 ones make 1 ten and 10 tens make 1 hundred, so we exchange twice.", ell="Frame: “10 ones make 1 ten.”",
        tier2="Base 10 on a place value chart; exchange 10 ones for a ten.", watch="Writing 7,214 (no regrouping). Response: “Can a column hold 14?”",
        tools=[{"k": "column", "op": "+", "a": 456, "b": 378}],
        support=_sup(["Build 456 and 378 with base 10.", "Push the ones together: 14. Swap 10 ones for 1 ten.", "Push the tens: 13. Swap 10 tens for 1 hundred.", "Count: 834."],
                     ["Draw the column method on grid paper.", "Write the regrouped 1s small under the line."],
-                    "“When a column gets 10 or more, we regroup.”", [{"k": "column", "op": "+", "a": 456, "b": 378}, PV_T(456, ("H", "T", "O"))])),
+                    "“When a column gets 10 or more, we exchange.”", [{"k": "column", "op": "+", "a": 456, "b": 378}, PV_T(456, ("H", "T", "O"))])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g
 

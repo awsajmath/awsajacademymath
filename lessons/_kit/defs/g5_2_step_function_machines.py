@@ -372,7 +372,7 @@ L["warm4_guides"] = [
         support=dict(concrete=["Make 3 groups of 5 cubes (15).", "Put 4 more cubes next to them.", "Count: 19."],
                      visual=["Bar model: 4, then 3 bars of 5.", "4 + 15 = 19."], say="“3 × 5 is the groups. Then we add the 4 extra.”",
                      tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [4, 15], "answer": 19}])),
-    _gd(intro="In this box we multiply a 4-digit number by 4.", steps=["Write it in columns.", "4 ones × 4 = 24: write 4, carry 2 tens.", "Go on: tens, hundreds, thousands.", "Answer 4,944."],
+    _gd(intro="In this box we multiply a 4-digit number by 4.", steps=["Write it in columns.", "4 ones × 4 = 24: write 4, exchange 20 ones for 2 tens.", "Go on: tens, hundreds, thousands.", "Answer 4,944."],
         point="We multiply each place value: 1,000 × 4, 200 × 4, 30 × 4 and 6 × 4, then add them.", ell="Frame: “___ times 4 is ___.”",
         tier2="Partition first: 4,000 + 800 + 120 + 24.", watch="Forgetting the carried 2 tens (4,924).",
         tools=[{"k": "column", "op": "×", "a": "1,236", "b": 4}],

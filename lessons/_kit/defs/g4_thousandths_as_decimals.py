@@ -286,11 +286,11 @@ L["warm4_guides"] = [
          support=_sup(["Share 20 counters onto 4 plates, 1 at a time.", "Count one plate: 5."], ["Draw a bar of 20 cut into 4 equal parts. Write 5 in each."],
                       "“A quarter is 1 of 4 equal parts.”", [{"k": "equalgroups", "groups": 4, "each": 5, "total": 20}])),
     _gd0(intro="In this box we add 624 + 758.", steps=["Ones: 4 + 8 = 12. Write 2, regroup 1 ten.", "Tens: 2 + 5 + 1 = 8.", "Hundreds: 6 + 7 = 13. Write 1,382."],
-         point="10 ones make 1 ten and 10 hundreds make 1 thousand, so we regroup.", ell="Frame: “10 ones make 1 ten.”",
+         point="10 ones make 1 ten and 10 hundreds make 1 thousand, so we exchange.", ell="Frame: “10 ones make 1 ten.”",
          tier2="Base 10 on a place value chart.", watch="Writing 1,372 (forgot the regrouped ten). Response: “Where did the extra ten go?”",
          tools=[{"k": "column", "op": "+", "a": 624, "b": 758}],
          support=_sup(["Build 624 and 758 with base 10.", "Join the ones: 12. Swap 10 ones for 1 ten.", "Join the tens: 8. Join the hundreds: 13: swap 10 for 1 thousand."],
-                      ["Column method on grid paper with the regrouped digits written small."], "“When a column makes 10 or more, we regroup.”",
+                      ["Column method on grid paper with the regrouped digits written small."], "“When a column makes 10 or more, we exchange.”",
                       [{"k": "pvchart", "cols": ["Th", "H", "T", "O"], "digits": 624}, {"k": "column", "op": "+", "a": 624, "b": 758}])),
 ]
 
