@@ -25,6 +25,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
   const scStyle = id => { const c = SC(id); return c ? ` style="--sc:${c[0]};--sc-ink:${c[1]}"` : ''; };
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const P = {
+    key: "M21 2l-9.6 9.6M15.5 7.5l3 3L22 7l-3-3M12.5 15.5a5 5 0 1 1-10 0a5 5 0 0 1 10 0",
     dots: 'M6 6h.01M12 6h.01M18 6h.01M6 12h.01M12 12h.01M18 12h.01M6 18h.01M12 18h.01M18 18h.01', plusminus: 'M7 4v8M3 8h8M14 17h7',
     times: 'M5 5l6 6M11 5l-6 6M14 15h7M17.5 12v.01M17.5 18v.01', algebra: 'M8 21s-4-3-4-9 4-9 4-9M16 3s4 3 4 9-4 9-4 9M15 9l-6 6M9 9l6 6', bars: 'M4 6h16v4H4zM4 14h7v4H4zM13 14h7v4h-7z', ruler: 'M3 17L17 3l4 4L7 21zM7 13l2 2M10 10l2 2M13 7l2 2',
     shape: 'M12 3l9 16H3z', sheet: 'M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7zM14 2v4a2 2 0 0 0 2 2h4M10 9H8M16 13H8M16 17H8',
@@ -356,6 +357,7 @@ window.AwsajStrandCol = window.AwsajStrandCol || {
           : `<span class="ll-b ll-off" data-hw-lesson="${esc(l.path)}" aria-disabled="true" title="Homework: coming">${ic('sheet', 18)}HW · coming</span>`) +
         (xp ? lb(p + 'extra.pdf', 'sheet', 'Extra Practice', 'Extra Practice: more problems for this lesson (PDF)', '', ` data-xp-lesson="${esc(l.path)}"`)
           : `<span class="ll-b ll-off" data-xp-lesson="${esc(l.path)}" aria-disabled="true" title="Extra Practice: coming">${ic('sheet', 18)}Extra Practice · coming</span>`) +
+        (l.sheet ? lb(p + 'sheet.html?key', 'key', 'Answer key', 'Answer key: the student sheet, Extra Practice and homework with the answers in red, ready to print or save as PDF', 'll-akey', ` data-key-lesson="${esc(l.path)}"`) : '') +
         `<button type="button" class="ll-mr" data-mr-btn="${esc(k)}" data-mr-grade="${esc(grade)}" aria-expanded="false" title="More resources: White Rose files, Twinkl, IXL and MW4K sheets">${CLIP_SVG}More resources</button>`;
       return b;
     };
