@@ -161,7 +161,7 @@ page(head('Part 2 · Pathways', 'Which pathway? <i>Sort the students</i>',
           'Four made-up students. Circle your choice for each. Then compare with your table.') +
      f'<div style="display:grid;grid-template-columns:1fr 1fr;gap:9px">{cards}</div>' +
      '<div class="msg" style="margin-top:10px"><div class="lab" style="color:#F4C76A;margin-top:0">How we decide</div>'
-     '<ul style="margin:0"><li><b>Whole group first.</b> Whole-group teaching is preferred where possible. Each student gets more teaching time.</li>'
+     '<ul style="margin:0">'
      '<li>We weigh <b>strand assessment results</b> together with your <b>class dynamics</b>.</li>'
      '<li>The site gives <b>recommendations</b>. You make the call: <b>teacher judgement</b>.</li>'
      '<li>Start a new group <b>only if</b> students are low <b>and</b> cannot access the curriculum at that pathway level.</li></ul></div>' +
@@ -348,7 +348,7 @@ gpage('guide-pathways', 'Pathways', 'Two pathways. Every student is on one of th
       '<li><b>End:</b> the group ends when that topic ends in the grade calendar.</li></ul>'
       '<p><b>Where:</b> Intervention pathway at the top of any page. Pick a strand to see its ladder.</p></div>'
       '<div class="gsec" style="background:#F6F8FC;border-color:var(--blue)"><h3>' + m('!') + 'How to decide</h3><ol>'
-      '<li><b>Whole group first.</b> It is preferred where possible: more teaching time for each student.</li>'
+      ''
       '<li>Look at the strand assessment results <b>and</b> your class dynamics together.</li>'
       '<li>The site makes recommendations. <b>You decide</b> (teacher judgement).</li>'
       '<li>Start a new group <b>only if</b> students are low <b>and</b> cannot access the curriculum at that pathway level.</li>'
@@ -421,7 +421,7 @@ gpage('guide-tools', 'Tools', 'The six tools from today, and the rest. All tools
           ('Resources', 'Top bar: White Rose files, Twinkl, MW4K, IXL, PD videos, standards.')]) + '</table>' +
       tip('Rest the pointer on any button for a short explanation. Pin the tools you use most from More.'))
 
-gpage('guide-groups', 'Groups + Progress', 'Set up your class once. Groups follow Tim\'s rule: whole group first.',
+gpage('guide-groups', 'Groups + Progress', 'Set up your class once. Then decide on groups.',
       '<div class="gsec"><h3>' + m(1) + 'My class, step by step</h3><ol>'
       '<li>On Today, tap <b>change</b> (top right). My class opens.</li><li><b>Your name</b> and <b>Grades I teach</b>.</li>'
       '<li><b>Grade level pathway: pacing</b>: Standard, Priority or Essential.</li>'
@@ -431,7 +431,7 @@ gpage('guide-groups', 'Groups + Progress', 'Set up your class once. Groups follo
       '<li><b>Assessments included</b>: what Today and This week list.</li><li><b>Another device</b>: copy the link to use the same set-up on another computer.</li></ol>'
       '<p>Everything is saved on this device as you go. No student data.</p></div>'
       '<div class="gsec" style="background:#F6F8FC;border-color:var(--blue)"><h3>' + m('!') + 'Before you make a group</h3><ul>'
-      '<li>Whole-group learning is preferred where possible.</li><li>Weigh strand assessment results with your class dynamics.</li>'
+      '<li>Weigh strand assessment results with your class dynamics.</li>'
       '<li>The site recommends. You decide.</li><li>A new group only if students are low <b>and</b> cannot access the curriculum at that pathway level.</li></ul></div>'
       '<div class="gsec"><h3>' + m(2) + 'Stations with your IA</h3><p>Stations timer (top bar, or Stations on Today): with 3 groups, each round is 15 minutes. Lesson with the teacher, independent practice, small group with the instructional assistant.</p></div>'
       '<div class="gsec"><h3>' + m(3) + 'The Progress page <span style="font:600 9.5px JetBrains Mono;letter-spacing:.12em;color:var(--blue);background:var(--blue-t);border-radius:5px;padding:2px 6px">COMING SOON</span></h3>'
@@ -440,8 +440,8 @@ gpage('guide-groups', 'Groups + Progress', 'Set up your class once. Groups follo
       '<li>This week: <b>Teach</b> and <b>Mark taught</b> for each lesson.</li><li>Lessons to the end of the domain, and the calendar.</li>'
       '<li>Assessment days that do not move. A strand ends when that topic ends in the calendar.</li></ul></div></div>')
 
-gpage('guide-run', 'Running groups', 'Whole class first. When you do need groups, the Short lesson sets them up for you.',
-      '<div class="gsec" style="border-color:#2E7D32;background:#F3F8F1"><h3>' + m(1) + 'Whole class (preferred)</h3><p>The full lesson, everyone together. More teaching time for every student. '
+gpage('guide-run', 'Running groups', 'Three ways to run a lesson. When you use groups, the Short lesson sets them up for you.',
+      '<div class="gsec"><h3>' + m(1) + 'Whole class</h3><p>The full lesson, everyone together. '
       'The IA sits with students who need it and uses Concrete tools and the Support tab. Start a group only when students are low <b>and</b> cannot access the curriculum at that pathway level.</p></div>'
       '<div class="cols" style="margin-top:0"><div class="gsec"><h3>' + m(2) + 'Two groups, about 20 minutes each</h3><ul>'
       '<li>One after the other (one adult), or side by side and swap.</li><li><b>Teacher:</b> Teach at the board (Learn, I Do, We Do, You Do 1, Exit).</li>'
