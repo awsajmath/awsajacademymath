@@ -480,6 +480,7 @@ const[,cntTick]=React.useReducer(x=>x+1,0);React.useEffect(()=>{if(window.AwsajS
 // the site's one icon set: Lucide (lucide-static 1.83.0, ISC: lessons/player/vendor/LUCIDE_LICENSE.txt), inner markup per key
 // (the same set as the lesson player, lessons/player/vendor/lucide.js; table: lessons/_kit/handoff/ICONS.md)
 const MA_P = {
+  key: "<path d=\"M21 2l-9.6 9.6M15.5 7.5l3 3L22 7l-3-3M12.5 15.5a5 5 0 1 1-10 0a5 5 0 0 1 10 0\"/>",
   user: "<circle cx=\"12\" cy=\"8\" r=\"5\"/><path d=\"M20 21a8 8 0 0 0-16 0\"/>",
   school: "<path d=\"M14 21v-3a2 2 0 0 0-4 0v3\"/><path d=\"M18 4.933V21\"/><path d=\"m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6\"/><path d=\"m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11\"/><path d=\"M6 4.933V21\"/><circle cx=\"12\" cy=\"9\" r=\"2\"/>",
   down: "<path d=\"m6 9 6 6 6-6\"/>",
@@ -947,7 +948,9 @@ const MA_ROW_BTNS = [
   ["open", "Slides", "play", cl => cl.path + "#slides", "The lesson slides, with pens, tools and teacher notes", true],
   ["print", "Print", "print", cl => cl.path + "#print", "Print: tick the parts you want, then print or save as PDF"],
   ["group", "Group", "group", cl => cl.path + "group.html", "Group view: one page for the adult leading one group"],
-  ["hw", "HW", "sheet", null, "Homework: this lesson's homework paper, in the player"]];
+  ["hw", "HW", "sheet", null, "Homework: this lesson's homework paper, in the player"],
+  // Tim 17 Dec: the answer key (lessons/player/sheetkey.js): the sheet with answers in red, then Extra Practice and HW keys
+  ["key", "Answer key", "key", cl => cl.path + "sheet.html?key", "Answer key: the student sheet, Extra Practice and homework with the answers in red, ready to print or save as PDF"]];
 // HW: the lesson's homework paper (home/hw_index.json, built from lessons/papers/*/parts.json), in the paper player;
 // "coming" for a lesson without one
 // support lessons (Tim 15 Dec): one lesson per lower grade, down to PK, for each lesson (the L8 curriculum map ladders,
@@ -1100,9 +1103,9 @@ function useMaSup() {
 // a lesson's buttons, in order (only: the keys to keep)
 function maRowBtns(cl, only) {
   const h = React.createElement;
-  return MA_ROW_BTNS.filter(x => !only || only.includes(x[0])).map(([k, label, icon, href, title, pri]) => (k === "sheet" && !cl.sheet) ? null : k === "hw"
+  return MA_ROW_BTNS.filter(x => !only || only.includes(x[0])).map(([k, label, icon, href, title, pri]) => ((k === "sheet" || k === "key") && !cl.sheet) ? null : k === "hw"
     ? h(React.Fragment, { key: k }, h(MaHwBtn, { path: cl.path }), h(MaXpBtn, { path: cl.path }))
-    : h("a", { key: k, className: "ll-b" + (pri ? " pri" : "") + (k === "sheet" ? " ll-pdf" : ""), href: href(cl), target: "_blank", rel: "noreferrer", ["data-" + (k === "group" ? "group-view" : k + "-lesson")]: cl.path, title }, h(MaIc, { n: icon, s: 18 }), label));
+    : h("a", { key: k, className: "ll-b" + (pri ? " pri" : "") + (k === "sheet" ? " ll-pdf" : k === "key" ? " ll-akey" : ""), href: href(cl), target: "_blank", rel: "noreferrer", ["data-" + (k === "group" ? "group-view" : k + "-lesson")]: cl.path, title }, h(MaIc, { n: icon, s: 18 }), label));
 }
 // one More resources panel open at a time, site wide
 let MA_MR_N = 0;
