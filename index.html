@@ -1230,34 +1230,48 @@ function MaGradeLessons({ grade }) {
       const strandHtml = A && c.sl ? A.strandStep(T, c.sl).html : "";
       body = [h("div", { key: "s", className: "s" }, h("b", null, plural(here.length, "lesson") + (endsHere ? "" : " here")), " · ", wkRange(here)),
         endNote ? h("p", { key: "n", className: "n" }, endNote.trim()) : null,
-        A ? h("div", { key: "a", dangerouslySetInnerHTML: { __html: '<div class="as-strip" data-unit-assess="' + maEsc(id) + '">' + (sHere(id) ? maStep(1, "strand", "Start of the unit", "Strand placement test" + (c.sl ? ": " + strandName(c.sl) : ""), strandHtml) : "") +
-          maStep(sHere(id) ? 2 : 1, "unit", (sHere(id) ? "Day 2 · " : "First day · ") + here[0].wk, "Unit pre-assessment", pre) + "</div>" } }) : null];
+        null];
     } else {
       const fromB = plan.blocks[I.first.b];
       body = [h("div", { key: "s", className: "s" }, h("b", null, "Continues"), " from " + maBlockName(fromB) + " (began in " + I.first.wk + ") · ", h("b", null, plural(here.length, "lesson") + " here"), ", " + wkRange(here)),
         h("p", { key: "n", className: "n" }, "The unit pre-assessment was given in " + I.first.wk + ", when this unit began." + (endsHere ? " Its post-assessment is on its last day, " + I.end.wk + "." : endNote)),
-        A && sHere(id) ? h("div", { key: "a", dangerouslySetInnerHTML: { __html: '<div class="as-strip" data-unit-assess="' + maEsc(id) + '">' + maStep(1, "strand", "First day here · " + here[0].wk, "Strand placement test: " + strandName(sHere(id)), A.strandStep(T, sHere(id)).html) + "</div>" } }) : null];
+        null];
     }
     return h("div", { key: "ub" + id, className: "ll-ub" + uc(id), "data-ucolor": UCOL[id], "data-unit-card": id, "data-unit-start": starts ? "1" : "0" },
       h("div", { className: "k" }, k2, h("span", { style: { marginLeft: "auto" }, dangerouslySetInnerHTML: { __html: c.html } })),
       h("h2", null, h("span", null, "Unit: "), UNm(id),
         h("button", { type: "button", className: "ll-fold", "data-unit-fold": id, "aria-expanded": !fold[id], onClick: () => setFold(f => Object.assign({}, f, { [id]: !f[id] })) }, fold[id] ? "\u25B8 Open the lessons" : "\u25BE Close the lessons")), ...body); };
+  // ---- a test row (Tim, 17 Dec: every test, weekly quizzes too, has its own row in the pacing, in the lesson-row look):
+  // a colour tag, the title, when; green PDF (play), black Slides (play), Key, Print. P: [[label, paper, key]] (one per form)
+  const TPLAY = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 auto"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg>';
+  const tLinks = P => { let sl = ""; const o = P.filter(p => p[1]).map(([lab, pap, key]) => { const s2 = A.slidesHref ? A.slidesHref(pap) : ""; if (s2 && !sl) sl = s2;
+      return '<a class="ll-b ll-pdf" href="' + maEsc(pap) + '" target="_blank" rel="noreferrer">' + TPLAY + maEsc(lab) + '</a>' + (key ? '<a class="ll-b" href="' + maEsc(key) + '" target="_blank" rel="noreferrer">' + maEsc(P.length > 1 ? "Key " + lab.slice(-1) : "Key") + '</a>' : ""); });
+    if (!o.length) return '<span class="as-none">not built yet</span>';
+    return o[0].replace(/(<\/a>)(<a class="ll-b" href)/, (m, a2, b2) => a2 + (sl ? '<a class="ll-b pri" href="' + maEsc(sl) + '" target="_blank" rel="noreferrer">' + TPLAY + 'Slides</a>' : "") + b2) + o.slice(1).join("") +
+      '<button type="button" class="ll-b" data-print-pdf="' + maEsc(P.filter(p => p[1])[0][1]) + '">Print</button>'; };
+  const tRow = (key, kind, tag, title, sub, P, attrs) => h("div", Object.assign({ key, className: "ll-ls ll-tr ll-tr-" + kind, dangerouslySetInnerHTML: { __html:
+    '<div class="t"><b><span class="ll-trt">' + maEsc(tag) + '</span>' + maEsc(title) + '</b><small>' + maEsc(sub) + '</small></div><div class="ll-lb">' + (A ? tLinks(P) : "") + '</div>' } }, attrs || {}));
+  const strandRow = (id, wk) => { const sl = sHere(id), sf = A ? A.pick(A.strandTest(T, sl)) : {};
+    return tRow("ts" + id, "strand", "Strand test", "Strand placement test: " + strandName(sl), "Start of the unit · " + wk + " · Form A or Form B", [["Form A", sf.A, sf.AKey], ["Form B", sf.B, sf.BKey]], { "data-unit-assess": id, "data-strand-row": sl }); };
+  const preRow = (id, wk, day2) => { const f = ckOf(id).f;
+    return tRow("tp" + id, "unit", "Unit test", "Unit pre-assessment: " + UNm(id), (day2 ? "Day 2" : "First day") + " of the unit · " + wk + " · " + pace, [["PDF", f.pre, f.preKey]], { "data-unit-pre": id }); };
   const stopCard = id => { const c = ckOf(id), post = A ? A.prePostSteps(c.L, "Unit")[1].html : "";
-    return h("div", { key: "ue" + id, className: "ll-ue" + uc(id), "data-ucolor": UCOL[id], "data-unit-stop": id, dangerouslySetInnerHTML: { __html: '<div class="as-strip">' + maStep(3, "stop", "Last day · STOP", "End of Unit: " + UNm(id) + ". Unit post-assessment", post) + "</div>" } }); };
+    return tRow("ue" + id, "stop", "Unit test", "Unit post-assessment: " + UNm(id), "Last day of the unit · STOP · " + plan.unitInfo[id].end.wk + " · " + pace, [["PDF", c.f.post, c.f.postKey]], { "data-unit-stop": id }); };
   const goesOn = id => { const I = plan.unitInfo[id]; return h("div", { key: "go" + id, className: "ll-note" + uc(id), "data-unit-goes-on": id }, "Unit: " + UNm(id) + " goes on in " + maBlockName(plan.blocks[I.end.b]) + ". Its post-assessment is on its last day there, " + I.end.wk + "."); };
   // ---- the timeline: weeks, each with its lessons and the unit cards in place
   const weeks = [];
   // the weekly quiz card (Tim, 13 Dec, Option A: handoff/mockups/decisions/1a-weekly-quiz-card.png): the last item of each week,
   // light yellow, told apart by the words "Weekly quiz" and the Q badge; one PDF per week (lessons/tests/quiz-<grade>-<pacing>/wNN.pdf)
   const quizCard = wk => { const q = A && A.weeklyQuiz && asA ? A.weeklyQuiz(asA.W || {}, grade.id, pace, parseInt(wk.slice(1), 10)) : null;
-    const btns = q ? A.btn("Week " + parseInt(wk.slice(1), 10) + " quiz", q.paper, "as-q") + A.keys([["Key", q.key]]) + A.printBtn("Print", q.paper) : '<span class="as-none">not built yet</span>';
-    return h("div", { key: "wq" + wk, className: "ll-wq", "data-week-quiz": wk, dangerouslySetInnerHTML: { __html: '<span class="ll-qb" aria-hidden="true">Q</span><div class="ll-wqt"><b class="ll-wqk">End of the week · ' + wk + '</b><b>Weekly quiz (' + maEsc(pace) + ')</b>' +
-      (q ? '<small>' + maEsc((q.questions ? plural(q.questions, "question") + " · " : "") + (q.ccss || []).join(" · ")) + '</small>' : '') + '</div><div class="as-btns">' + btns + '</div>' } }); };
+    return tRow("wq" + wk, "quiz", "Weekly quiz", "Weekly quiz (" + pace + ") · Week " + parseInt(wk.slice(1), 10), "End of the week · " + wk + (q ? " · " + (q.questions ? plural(q.questions, "question") + " · " : "") + (q.ccss || []).join(" · ") : ""),
+      [["PDF", q && q.paper, q && q.key]], { "data-week-quiz": wk }); };
   
   rows.forEach((r, j) => {
     let W = weeks[weeks.length - 1]; if (!W || W.wk !== r.wk) { if (W && u.kind !== "enrich") W.items.push(quizCard(W.wk)); W = { wk: r.wk, items: [], n: 0, notes: [] }; weeks.push(W); }
     const unitHere = !r.other && r.id && u.kind !== "enrich";
-    if (unitHere && unitRows(r.id)[0] === r) { W.items.push(unitCard(r.id)); W.notes.push("Unit " + (B.main.indexOf(r.id) + 1) + (plan.unitInfo[r.id].first.b === b ? " begins" : " continues")); }
+    if (unitHere && unitRows(r.id)[0] === r) { W.items.push(unitCard(r.id));
+      if (A && asA && sHere(r.id)) W.items.push(strandRow(r.id, r.wk));
+      if (A && asA && plan.unitInfo[r.id].first.b === b) W.items.push(preRow(r.id, r.wk, !!sHere(r.id))); W.notes.push("Unit " + (B.main.indexOf(r.id) + 1) + (plan.unitInfo[r.id].first.b === b ? " begins" : " continues")); }
     const folded = !r.other && r.id && fold[r.id];
     if (!folded) W.items.push(row(r, j)); W.n++;
     const I = r.id && u.kind !== "enrich" ? plan.unitInfo[r.id] : null;
@@ -1407,6 +1421,8 @@ function MaGradeLessons({ grade }) {
       shut ? null : !asA ? h("p", { className: "ll-help" }, "Loading the lessons…") : N ? h(React.Fragment, null, timeline, glancePop()) : h("p", { className: "ll-help" }, "No lessons in this domain on this pacing."),
       !shut && !enrich && asA && !ex && (u.part === 2 || exIn) ? h("p", { className: "ll-help", "data-block-note": b }, u.part === 2 ? "This block finishes " + ((DOMAINS[u.dom] || {}).name || "the domain") + ". Its CCSS assessment comes at the end of " + (exIn ? maBlockName(exIn) : "the domain") + "; the unit post-assessment checks these lessons." :
         "No CCSS assessment at the end of this block. " + ((DOMAINS[u.dom] || {}).name || "The domain") + " finishes in " + maBlockName(exIn) + " (" + exIn.u.a + " to " + exIn.u.z + "); its CCSS assessment comes at the end of that block. The unit post-assessments check these lessons.") :
+      !shut && !enrich && asA && DX && DX.pre ? h("div", { className: "ll-trwrap", "data-block-stop": b }, tRow("dt", "dom", "Domain test", "Domain test: " + (DX.name || u.n), "End of the domain · STOP" + (nextB ? ", before " + maBlockName(nextB) : "") + " · Version A for everyone, Version B to retake (only students who missed Version A)" + (DX.items ? "" : ""),
+        [["Version A", DX.pre, DX.preKey], ["Version B", DX.post, DX.postKey]])) :
       !shut && !enrich && asA ? h("div", { className: "as-stopline", "data-block-stop": b, dangerouslySetInnerHTML: { __html: "■ STOP: " + (nextB ? "before " + maBlockName(nextB) + ", give" : "at the end of this domain, give") + " the domain test: Version A for everyone, Version B only for students who missed Version A." +
         (exHref && A ? '<span class="as-btns">' + (DX && DX.pre ? A.btn("Domain test · Version A", DX.pre, "as-r") + A.keys([["Key A", DX.preKey]]) + (DX.post ? A.btn("Version B", DX.post, "as-r") + A.keys([["Key B", DX.postKey]]) : "") : A.ccssBtn(exHref, "Domain test: " + (ex.exam.n || ""))) + "</span>" : "") } }) : null,
       // the placement check again after the domain exam (Tim, 16 Dec, Progress page Question 7 option C): OPTIONAL, because every
