@@ -321,9 +321,9 @@
   var KEY = "awsaj_class", PACE_KEY = "awsajAssess:pace";
   var PACES = ["Standard", "Priority", "Essential"];
   var PACE_HELP = { Standard: "every lesson", Priority: "a shorter path", Essential: "the shortest path" };
-  var ASSESS = [["strand", "Strand placement tests", "Once per strand, Form A or Form B"], ["unit", "Unit assessments", "Pre-assessment on the first day, post-assessment on the last day"],
+  var ASSESS = [["strand", "Strand placement tests", "Day 1 of each domain, Form A or Form B"], ["unit", "Unit assessments", "Pre-assessment on the first day, post-assessment on the last day"],
     ["intervention", "Step checks", "On the pathway: Before, After A and After B (only for students who missed After A)"], ["quiz", "Weekly quizzes", "One a week, for the pacing you teach (on the pathway: each review day)"],
-    ["ccss", "CCSS domain assessments", "Pre on the first day of a domain, post at its end"]];
+    ["ccss", "Domain tests", "At the end of each domain: Version A for everyone, Version B to retake"]];
   var GRADE_IDS = ["PK", "K", "G1", "G2", "G3", "G4", "G5"];
   // groups in the class: the lesson Guide shows the support lines for these (simplify-player reads awsaj_class.groups)
   var GROUPS = [["ell", "ELL", "English language learners"], ["tier23", "Tier 2-3", "Students who need more support (Tier 2 and Tier 3)"]];
@@ -992,21 +992,21 @@
         var ex = A.domainExam ? A.domainExam(D, c.grade, dom) : null, b0 = bs[0], bE = bs.filter(function (b) { return typeof maBlockExam === "function" && maBlockExam(pg, plan.blocks[b].u); })[0] || bs[bs.length - 1];
         var nm = (ex && ex.name) || (typeof DOMAINS !== "undefined" && (DOMAINS[dom] || {}).name) || dom, p0 = at(b0, 0), rE = plan.blocks[bE].rows, p1 = at(bE, rE.length - 1);
         preAt[b0] = 1;
+        // Tim, 17 Dec: day 1 of the domain = the strand placement test of each strand the domain teaches; the domain test at the end
+        if (inc.strand) { var seen = {};
+          bs.forEach(function (b) { plan.blocks[b].main.forEach(function (id) { var u = UN[id] || {}, sl = u.strand_slug; if (!sl || seen[sl]) return; seen[sl] = 1;
+            var sf = A.pick(A.strandTest(T, sl));
+            add({ wk: p0.wk, day: p0.day, path: "grade", kind: "placement", type: "Strand placement test · day 1 of the domain · Form A or Form B", name: u.strand || sl, order: 0, key: "strand:" + sl,
+              links: [{ label: "Form A", href: sf.A }, { label: "Form B", href: sf.B }, { label: "Key A", href: sf.AKey }, { label: "Key B", href: sf.BKey }] }); }); }); }
         if (!inc.ccss) return;
-        add({ wk: p0.wk, day: p0.day, path: "grade", kind: "exam", type: "CCSS domain assessment · pre · first day of the domain", name: nm, order: 0, key: "exam:" + c.grade + ":" + bE + ":pre", ccss: ex ? ex.ccss : [], links: ex ? lk("Print", ex.pre, "Key", ex.preKey) : [] });
-        add({ wk: p1.wk, day: p1.day, path: "grade", kind: "exam", type: "CCSS domain assessment · post · end of the domain", name: nm, order: 5, key: "exam:" + c.grade + ":" + bE, ccss: ex ? ex.ccss : [], links: ex ? lk("Print", ex.post, "Key", ex.postKey) : [] });
+        add({ wk: p1.wk, day: p1.day, path: "grade", kind: "exam", type: "Domain test · end of the domain · Version A for everyone, Version B to retake", name: nm, order: 5, key: "exam:" + c.grade + ":" + bE, ccss: ex ? ex.ccss : [],
+          links: ex ? [{ label: "Version A", href: ex.pre }, { label: "Key A", href: ex.preKey }, { label: "Version B", href: ex.post }, { label: "Key B", href: ex.postKey }] : [] });
       });
-      var seenS = {};
       Object.keys(plan.unitInfo).sort(function (x, y) { var X = plan.unitInfo[x].first, Y = plan.unitInfo[y].first; return X.wk < Y.wk ? -1 : X.wk > Y.wk ? 1 : plan.order.indexOf(X.b) - plan.order.indexOf(Y.b) || X.j - Y.j; }).forEach(function (id) {
         var I = plan.unitInfo[id], u = UN[id] || {}, nm = u.name || id, f = A.pick(((A.unitTests(T, id, pace)[0]) || {}).links || []);
-        var day2 = preAt[I.first.b] && I.first.j === 0 && plan.blocks[I.first.b].rows.length > 1 && inc.ccss;      // the domain pre is on day 1
+        var day2 = preAt[I.first.b] && I.first.j === 0 && plan.blocks[I.first.b].rows.length > 1 && inc.strand;    // the strand placement tests are on day 1
         var s0 = at(I.first.b, I.first.j), s0b = day2 ? at(I.first.b, 1) : s0, s1 = at(I.end.b, I.end.j);
         if (s0b.wk === s0.wk && s0b.day === s0.day && day2) s0b = { wk: s0.wk, day: Math.min(weekInfo(s0.wk).days - 1, s0.day + 1) };
-        if (inc.strand && u.strand_slug && !seenS[u.strand_slug]) {
-          seenS[u.strand_slug] = 1; var sf = A.pick(A.strandTest(T, u.strand_slug));
-          add({ wk: s0.wk, day: s0.day, path: "grade", kind: "placement", type: "Strand placement test · once per strand · Form A or Form B", name: u.strand || u.strand_slug, order: 1, key: "strand:" + u.strand_slug,
-            links: [{ label: "Form A", href: sf.A }, { label: "Form B", href: sf.B }, { label: "Key A", href: sf.AKey }, { label: "Key B", href: sf.BKey }] });
-        }
         if (inc.unit) {
           add({ wk: s0b.wk, day: s0b.day, path: "grade", kind: "unit", type: "Unit pre-assessment · " + pace + " · first day of the unit", name: "Unit: " + nm, order: 2, key: "upre:" + id, src: f.pre, links: lk("Print", f.pre, "Key", f.preKey) });
           add({ wk: s1.wk, day: s1.day, path: "grade", kind: "unit", type: "Unit post-assessment · " + pace + " · last day of the unit", name: "Unit: " + nm, order: 4, key: "upost:" + id, src: f.post, links: lk("Print", f.post, "Key", f.postKey) });

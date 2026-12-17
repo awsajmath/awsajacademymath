@@ -1179,14 +1179,17 @@ function MaGradeLessons({ grade }) {
   // the rebuilt CCSS domain assessment (Tim, 13 Dec): pre on day 1 of the domain, post at its end (lessons/tests/domain-exams.json);
   // the old Google Drive paper only while the domain's own file is not built
   const DX = A && A.domainExam && asA ? A.domainExam(asA.D || {}, grade.id, u.dom) : null;
-  const exHref = ex ? (DX && DX.post) || "https://drive.google.com/file/d/" + ex.exam.t[1] + "/view" : "";
+  const exHref = ex ? (DX && DX.pre) || "https://drive.google.com/file/d/" + ex.exam.t[1] + "/view" : "";
   const exFirst = u.kind === "domain" && !part1 && !(u.part === 2);       // the domain's first block: the pre goes on its day 1
-  // the placement check (Tim, 13 Dec): once per strand, at the first unit of the year that uses it (no strand assessment before every unit)
-  const firstOfStrand = (() => { const o = {}; Object.keys(plan.unitInfo).map(id => [id, plan.unitInfo[id].first]).sort((x, y) => (x[1].wk < y[1].wk ? -1 : x[1].wk > y[1].wk ? 1 : plan.order.indexOf(x[1].b) - plan.order.indexOf(y[1].b) || x[1].j - y[1].j))
-    .forEach(([id]) => { const sl = (UN[id] || {}).strand_slug; if (sl && !(sl in o)) o[sl] = id; }); return o; })();
+  // the strand placement test (Tim, 17 Dec): on DAY 1 OF THE DOMAIN, one per strand taught in the domain (in the domain's first
+  // block); the domain test (Versions A and B) at the END of the domain. domStrands: [[strand slug, first unit id of it in the domain]]
+  const domStrands = (() => { const o = {}; Object.keys(plan.unitInfo).filter(id => plan.order.some(c => plan.blocks[c].u.kind === "domain" && plan.blocks[c].u.dom === u.dom && plan.blocks[c].main.includes(id)))
+    .map(id => [id, plan.unitInfo[id].first]).sort((x, y) => (x[1].wk < y[1].wk ? -1 : x[1].wk > y[1].wk ? 1 : plan.order.indexOf(x[1].b) - plan.order.indexOf(y[1].b) || x[1].j - y[1].j))
+    .forEach(([id]) => { const sl = (UN[id] || {}).strand_slug; if (sl && !(sl in o)) o[sl] = id; }); return Object.keys(o).map(sl => [sl, o[sl]]); })();
+  const firstOfStrand = {};
   const nextB = plan.order.map(c => plan.blocks[c]).find(x => x.bi === B.bi + 1 && x.u.kind === "domain");
   const strands = [...new Set(B.main.map(id => (UN[id] || {}).strand_slug).filter(Boolean))];
-  const strandName = sl => { const id = B.main.find(x => (UN[x] || {}).strand_slug === sl); return (UN[id] || {}).strand || sl; };
+  const strandName = sl => { const id = B.main.find(x => (UN[x] || {}).strand_slug === sl) || (domStrands.find(x => x[0] === sl) || [])[1]; return (UN[id] || {}).strand || sl; };
   const strandLabel = sl => (MA_STR[sl] ? "Strand " + MA_STR[sl][2] + "/" + Object.keys(MA_STR).length + " · " : "") + strandName(sl);
   const wkRange = list => (list.length ? (list[0].wk === list[list.length - 1].wk ? list[0].wk : list[0].wk + " to " + list[list.length - 1].wk) : u.a + " to " + u.z);
   const plural = (n, w) => n + " " + w + (n === 1 ? "" : "s");
@@ -1212,9 +1215,9 @@ function MaGradeLessons({ grade }) {
   // ---- a unit's start (or "continues") card, its STOP card, and the note when it goes on in a later domain
   const unitRows = id => rows.filter(r => !r.other && r.id === id);
   const ckOf = id => { const sl = (UN[id] || {}).strand_slug, ut = A ? A.unitTests(T, id, pace)[0] : null, L = ut ? ut.links : [], f = A ? A.pick(L) : {}, sfm = A && sl ? A.pick(A.strandTest(T, sl)) : {};
-    return { f, sl, L, html: maCkBtn("unit:" + grade.id + ":" + id + ":" + pace, [sl && firstOfStrand[sl] === id ? { label: "Strand placement test", when: "Once per strand (Form A or Form B)", href: sfm.A || sfm.B, kind: "strand" } : null,
+    return { f, sl, L, html: maCkBtn("unit:" + grade.id + ":" + id + ":" + pace, [sl && domStrands.some(x => x[1] === id) && exFirst ? { label: "Strand placement test", when: "Day 1 of the domain (Form A or Form B)", href: sfm.A || sfm.B, kind: "strand" } : null,
       { label: "Unit pre-assessment (" + pace + ")", when: "First day", href: f.pre, kind: "unit" }, { label: "Unit post-assessment (" + pace + ")", when: "Last day", href: f.post, kind: "stop" },
-      { label: "CCSS assessment (domain exam)", when: "End of the domain", href: exHref, kind: "ccss" }]) }; };
+      { label: "Domain test (Version A)", when: "End of the domain", href: exHref, kind: "ccss" }]) }; };
   const unitCard = id => { const I = plan.unitInfo[id], here = unitRows(id), k = B.main.indexOf(id) + 1, starts = I.first.b === b, c = ckOf(id);
     const endB = plan.blocks[I.end.b], endsHere = I.end.b === b;
     const endNote = endsHere ? "" : " This unit goes on in " + maBlockName(endB) + "; its post-assessment is on its last day there, " + I.end.wk + ".";
@@ -1225,8 +1228,8 @@ function MaGradeLessons({ grade }) {
       const strandHtml = A && c.sl ? A.strandStep(T, c.sl).html : "";
       body = [h("div", { key: "s", className: "s" }, h("b", null, plural(here.length, "lesson") + (endsHere ? "" : " here")), " · ", wkRange(here)),
         endNote ? h("p", { key: "n", className: "n" }, endNote.trim()) : null,
-        A ? h("div", { key: "a", dangerouslySetInnerHTML: { __html: '<div class="as-strip" data-unit-assess="' + maEsc(id) + '">' + (c.sl && firstOfStrand[c.sl] === id ? maStep(1, "strand", "Once per strand", "Strand placement test" + (c.sl ? ": " + strandName(c.sl) : ""), strandHtml) : "") +
-          maStep(c.sl && firstOfStrand[c.sl] === id ? 2 : 1, "unit", (exFirst && DX && rows[0] && rows[0].id === id && !rows[0].other ? "Day 2 · " : "First day · ") + here[0].wk, "Unit pre-assessment", pre) + "</div>" } }) : null];
+        A ? h("div", { key: "a", dangerouslySetInnerHTML: { __html: '<div class="as-strip" data-unit-assess="' + maEsc(id) + '">' + (c.sl && firstOfStrand[c.sl] === id ? maStep(1, "strand", "Start of the strand", "Strand placement test" + (c.sl ? ": " + strandName(c.sl) : ""), strandHtml) : "") +
+          maStep(c.sl && firstOfStrand[c.sl] === id ? 2 : 1, "unit", (exFirst && domStrands.length && rows[0] && rows[0].id === id && !rows[0].other ? "Day 2 · " : "First day · ") + here[0].wk, "Unit pre-assessment", pre) + "</div>" } }) : null];
     } else {
       const fromB = plan.blocks[I.first.b];
       body = [h("div", { key: "s", className: "s" }, h("b", null, "Continues"), " from " + maBlockName(fromB) + " (began in " + I.first.wk + ") · ", h("b", null, plural(here.length, "lesson") + " here"), ", " + wkRange(here)),
@@ -1247,11 +1250,14 @@ function MaGradeLessons({ grade }) {
     const btns = q ? A.btn("Week " + parseInt(wk.slice(1), 10) + " quiz", q.paper, "as-q") + A.keys([["Key", q.key]]) + A.printBtn("Print", q.paper) : '<span class="as-none">not built yet</span>';
     return h("div", { key: "wq" + wk, className: "ll-wq", "data-week-quiz": wk, dangerouslySetInnerHTML: { __html: '<span class="ll-qb" aria-hidden="true">Q</span><div class="ll-wqt"><b class="ll-wqk">End of the week · ' + wk + '</b><b>Weekly quiz (' + maEsc(pace) + ')</b>' +
       (q ? '<small>' + maEsc((q.questions ? plural(q.questions, "question") + " · " : "") + (q.ccss || []).join(" · ")) + '</small>' : '') + '</div><div class="as-btns">' + btns + '</div>' } }); };
-  const examPre = () => h("div", { key: "dxpre", className: "ll-ub ll-dx", "data-domain-exam": "pre", dangerouslySetInnerHTML: { __html: '<div class="as-strip">' + maStep("D", "stop", "Day 1 of the domain", "CCSS domain assessment (pre): " + ((DX && DX.name) || u.n),
-    DX && DX.pre ? A.btn("Domain pre-assessment", DX.pre, "as-r") + A.keys([["Key", DX.preKey]]) + A.printBtn("Print", DX.pre) : "") + "</div>" } });
+  const examPre = () => h("div", { key: "dspre", className: "ll-ub ll-dx ll-dstart", "data-domain-start": b, dangerouslySetInnerHTML: { __html: '<div class="as-strip">' +
+    domStrands.map(([sl], k) => { const sf = A.pick(A.strandTest(T, sl));
+      return maStep(domStrands.length > 1 ? k + 1 : "S", "strand", "Day 1 of the domain", "Strand placement test: " + strandName(sl),
+        (sf.A || sf.B ? A.btn("Form A", sf.A, "as-v") + A.btn("Form B", sf.B, "as-v") + A.keys([["Form A key", sf.AKey], ["Form B key", sf.BKey]]) : "")); }).join("") + "</div>" +
+    '<p class="n">Start of the domain: the strand placement test' + (domStrands.length > 1 ? "s" : "") + ' (Form A or Form B). ' + (domStrands.length > 1 ? "They show" : "It shows") + ' where each student starts. The domain test (Versions A and B) comes at the end of the domain.</p>' } });
   rows.forEach((r, j) => {
     let W = weeks[weeks.length - 1]; if (!W || W.wk !== r.wk) { if (W && u.kind !== "enrich") W.items.push(quizCard(W.wk)); W = { wk: r.wk, items: [], n: 0, notes: [] }; weeks.push(W); }
-    if (j === 0 && exFirst && A && asA) W.items.push(examPre());
+    if (j === 0 && exFirst && domStrands.length && A && asA) W.items.push(examPre());
     const unitHere = !r.other && r.id && u.kind !== "enrich";
     if (unitHere && unitRows(r.id)[0] === r) { W.items.push(unitCard(r.id)); W.notes.push("Unit " + (B.main.indexOf(r.id) + 1) + (plan.unitInfo[r.id].first.b === b ? " begins" : " continues")); }
     const folded = !r.other && r.id && fold[r.id];
@@ -1290,14 +1296,14 @@ function MaGradeLessons({ grade }) {
         "aria-haspopup": "dialog", "aria-expanded": isOpen("a" + kind + id), "aria-label": full + (on ? ", given" : ""), onClick: tap({ k: "a", kind, id, src: "a" + kind + id }) }, (on ? "\u2713 " : "") + label); };
     const count = (js, id) => h("em", { "data-gb-count": id }, js.filter(j => isT(rows[j].st)).length + " of " + js.length + " taught");
     // Start: one strand assessment button per strand of the units that begin here
-    const sU = bars.filter(x => plan.unitInfo[x.id].first.b === b && (UN[x.id] || {}).strand_slug).filter((x, i, a) => a.findIndex(y => UN[y.id].strand_slug === UN[x.id].strand_slug) === i);
+    const sU = exFirst ? domStrands.map(([sl, id]) => ({ id })) : [].filter((x, i, a) => a.findIndex(y => UN[y.id].strand_slug === UN[x.id].strand_slug) === i);
     const exL = !exOn && exIn ? maBlockExam(pg, exIn.u) : null, lastU = B.main[B.main.length - 1];
     return h("section", { className: "ll-map gb", "data-glance": b, style: Object.assign({ "--gb-n": Math.max(1, rest.length, ...bars.map(x => x.js.length)) }, gVars) },
       h("h2", null, h("div", null, "This domain at a glance ", h("span", null, "· one bar per unit, one block per lesson in order. Tap a block to see the lesson and mark it as taught.")),
         gcls ? h("span", { className: "gb-cc", "data-gb-class": gcls.id, title: "The class whose taught lessons are shown" }, h("i"), gcls.name) : null),
       sU.length ? h("div", { className: "gb-srow", "data-glance-start": 1 }, h("span", { className: "pwg-lab" }, "Start"),
-        sU.map(x => mk("strand", "Strand assessment" + (sU.length > 1 ? ": " + strandName(UN[x.id].strand_slug) : ""), "Strand assessment" + (UN[x.id].strand ? ": " + UN[x.id].strand : "") + ", before each unit", x.id)),
-        h("small", null, "before each unit: it shows where each student starts")) : null,
+        sU.map(x => mk("strand", "Strand placement test" + (sU.length > 1 ? ": " + strandName(UN[x.id].strand_slug) : ""), "Strand placement test" + (UN[x.id].strand ? ": " + UN[x.id].strand : "") + ", day 1 of the domain", x.id)),
+        h("small", null, "day 1 of the domain: it shows where each student starts")) : null,
       bars.map(({ id, js }) => { const I = plan.unitInfo[id], starts = I.first.b === b, ends = I.end.b === b, k = B.main.indexOf(id) + 1;
         return h("div", { key: id, className: "gb-unit", "data-glance-row": id },
           h("div", { className: "gb-uh" },
@@ -1314,30 +1320,30 @@ function MaGradeLessons({ grade }) {
         h("div", { className: "gb-line wk" }, h("div", { className: "gb-ls" }, wkGroups(rest)))) : null,
       exOn && lastU ? h("div", { className: "gb-srow end", "data-glance-end": "here" }, h("span", { className: "pwg-lab" }, "End"),
         h("button", { type: "button", className: "gb-as k-ccss" + (isG(gKey("ccss")) ? " given" : ""), "data-glance-pop": "a", "data-glance-assess": "ccss:" + lastU, "data-give-key": gKey("ccss"), "aria-haspopup": "dialog", "aria-expanded": isOpen("accss" + lastU),
-          "aria-label": "Domain exam, CCSS assessment, " + ex.wk + ", at the end of the domain" + (isG(gKey("ccss")) ? ", given" : ""), onClick: tap({ k: "a", kind: "ccss", id: lastU, src: "accss" + lastU }) }, (isG(gKey("ccss")) ? "\u2713 " : "") + "Domain exam · CCSS", h("small", { className: "mono" }, ex.wk)),
+          "aria-label": "Domain test, Versions A and B, " + ex.wk + ", at the end of the domain" + (isG(gKey("ccss")) ? ", given" : ""), onClick: tap({ k: "a", kind: "ccss", id: lastU, src: "accss" + lastU }) }, (isG(gKey("ccss")) ? "\u2713 " : "") + "Domain test · A and B", h("small", { className: "mono" }, ex.wk)),
         h("small", null, "at the end of the domain")) : null,
       exL ? h("div", { className: "gb-srow end", "data-glance-end": "later" }, h("span", { className: "pwg-lab" }, "End"),
-        h("span", { className: "gb-as k-ccss later" }, "Domain exam · CCSS", h("small", { className: "mono" }, exL.wk)),
+        h("span", { className: "gb-as k-ccss later" }, "Domain test · A and B", h("small", { className: "mono" }, exL.wk)),
         h("small", null, "Not in this block. It comes in " + exL.wk + ", at the end of " + maBlockName(exIn) + ".")) : null,
       h("div", { className: "ll-key gb-key" },
         h("span", null, h("i", { className: "gb-sw t" }), h("b", null, "Taught")), h("span", null, h("i", { className: "gb-sw n" }), h("b", null, "Not taught yet")),
         rows.some(r => r.st.p) ? h("span", null, h("i", { className: "gb-dot" }), h("b", null, "Critical"), " (power standard)") : null,
         rows.some(r => !clOf(r.st)) ? h("span", null, h("i", { className: "gb-sw nb" }), h("b", null, "Not built yet")) : null,
-        sU.length ? h("span", null, h("i", { className: "gb-sw sa" }), h("b", null, "Strand assessment")) : null,
+        sU.length ? h("span", null, h("i", { className: "gb-sw sa" }), h("b", null, "Strand placement test")) : null,
         bars.length ? h("span", null, h("i", { className: "gb-sw pr" }), h("b", null, "Pre"), " first day") : null,
         bars.length ? h("span", null, h("i", { className: "gb-sw po" }), h("b", null, "Post"), " last day") : null,
-        exOn || exL ? h("span", null, h("i", { className: "gb-sw xe" }), h("b", null, "Domain exam")) : null)); };
+        exOn || exL ? h("span", null, h("i", { className: "gb-sw xe" }), h("b", null, "Domain test")) : null)); };
   // ---- the pop-up for what was tapped (the same buttons and assessment links as the rows and unit cards)
   const go = (o, sel2) => { const at = sel2 && document.querySelector('#maLessonList [data-glance="' + b + '"] ' + sel2); setGp(g => Object.assign({}, g, o, at ? { at } : null)); };
   const asStep = (id, kind) => { if (!A || !asA) return ""; const c = ckOf(id), I = plan.unitInfo[id], here = unitRows(id), F = asA.F, sn = (UN[id] || {}).strand || "";
     if (kind === "strand") { const sf = c.sl ? A.pick(A.strandTest(T, c.sl)) : {};
-      return maStep(1, "strand", "Before the unit", "Strand assessment" + (c.sl ? ": " + strandName(c.sl) : ""), (c.sl ? A.strandStep(T, c.sl).html : "") + A.printBtn("Print Form A", sf.A) + A.printBtn("Print Form B", sf.B) +
+      return maStep(1, "strand", "Day 1 of the domain", "Strand placement test" + (c.sl ? ": " + strandName(c.sl) : ""), (c.sl ? A.strandStep(T, c.sl).html : "") + A.printBtn("Print Form A", sf.A) + A.printBtn("Print Form B", sf.B) +
         (sf.A || sf.B ? A.formBtn(A.formOf(F, { type: "strand", strand: sn, which: "A" }), "Google Form A") + A.formBtn(A.formOf(F, { type: "strand", strand: sn, which: "B" }), "Google Form B") : "")); }
     if (kind === "pre") return maStep(2, "unit", "First day · " + (here[0] ? here[0].wk : I.first.wk), "Unit pre-assessment (" + pace + ")", A.prePostSteps(c.L, "Unit")[0].html + A.printBtn("Print", c.f.pre) + (c.f.pre ? A.formBtn(A.formOf(F, { type: "unit", unit: id })) : ""));
     if (kind === "post") return maStep(3, "stop", "Last day · STOP · " + I.end.wk, "Unit post-assessment (" + pace + ")", A.prePostSteps(c.L, "Unit")[1].html + A.printBtn("Print", c.f.post) + (c.f.post ? A.formBtn(A.formOf(F, { type: "unit", unit: id })) : ""));
-    if (kind === "ccss") return maStep(4, "stop", "End of the domain", "CCSS assessment" + (ex && ex.exam.n ? ": " + ex.exam.n : ""), exHref ? (DX && DX.post ? A.btn("Domain post-assessment", DX.post, "as-r") + A.keys([["Key", DX.postKey]]) + A.printBtn("Print", DX.post) : A.ccssBtn(exHref, "Open (Google Drive, print from there)")) : "");
+    if (kind === "ccss") return maStep(4, "stop", "End of the domain", "Domain test" + (ex && ex.exam.n ? ": " + ex.exam.n : ""), exHref ? (DX && DX.pre ? A.btn("Version A", DX.pre, "as-r") + A.keys([["Key A", DX.preKey]]) + A.printBtn("Print A", DX.pre) + (DX.post ? A.btn("Version B", DX.post, "as-r") + A.keys([["Key B", DX.postKey]]) + A.printBtn("Print B", DX.post) : "") : A.ccssBtn(exHref, "Open (Google Drive, print from there)")) : "");
     return ""; };
-  const ASK = { strand: "Strand assessment", pre: "Unit pre-assessment", post: "Unit post-assessment", ccss: "CCSS assessment" };
+  const ASK = { strand: "Strand placement test", pre: "Unit pre-assessment", post: "Unit post-assessment", ccss: "Domain test" };
   const glancePop = () => {
     if (!gp) return null;
     const close = back => { const at = gp.at; setGp(null); if (back && at && at.isConnected) at.focus(); };
@@ -1403,12 +1409,12 @@ function MaGradeLessons({ grade }) {
       shut ? null : !asA ? h("p", { className: "ll-help" }, "Loading the lessons…") : N ? h(React.Fragment, null, timeline, glancePop()) : h("p", { className: "ll-help" }, "No lessons in this domain on this pacing."),
       !shut && !enrich && asA && !ex && (u.part === 2 || exIn) ? h("p", { className: "ll-help", "data-block-note": b }, u.part === 2 ? "This block finishes " + ((DOMAINS[u.dom] || {}).name || "the domain") + ". Its CCSS assessment comes at the end of " + (exIn ? maBlockName(exIn) : "the domain") + "; the unit post-assessment checks these lessons." :
         "No CCSS assessment at the end of this block. " + ((DOMAINS[u.dom] || {}).name || "The domain") + " finishes in " + maBlockName(exIn) + " (" + exIn.u.a + " to " + exIn.u.z + "); its CCSS assessment comes at the end of that block. The unit post-assessments check these lessons.") :
-      !shut && !enrich && asA ? h("div", { className: "as-stopline", "data-block-stop": b, dangerouslySetInnerHTML: { __html: "■ STOP: " + (nextB ? "before " + maBlockName(nextB) + ", give" : "at the end of this domain, give") + " the CCSS assessment for this domain." +
-        (exHref && A ? '<span class="as-btns">' + A.ccssBtn(exHref, "CCSS assessment (post): " + ((DX && DX.name) || ex.exam.n || "")) + (DX && DX.postKey ? A.keys([["Key", DX.postKey]]) : "") + "</span>" : "") } }) : null,
+      !shut && !enrich && asA ? h("div", { className: "as-stopline", "data-block-stop": b, dangerouslySetInnerHTML: { __html: "■ STOP: " + (nextB ? "before " + maBlockName(nextB) + ", give" : "at the end of this domain, give") + " the domain test: Version A for everyone, Version B only for students who missed Version A." +
+        (exHref && A ? '<span class="as-btns">' + (DX && DX.pre ? A.btn("Domain test · Version A", DX.pre, "as-r") + A.keys([["Key A", DX.preKey]]) + (DX.post ? A.btn("Version B", DX.post, "as-r") + A.keys([["Key B", DX.postKey]]) : "") : A.ccssBtn(exHref, "Domain test: " + (ex.exam.n || ""))) + "</span>" : "") } }) : null,
       // the placement check again after the domain exam (Tim, 16 Dec, Progress page Question 7 option C): OPTIONAL, because every
       // group must take the domain exam; the day after it, the same day for every group; it shows growth since day 1
       !shut && !enrich && asA && !(!ex && (u.part === 2 || exIn)) && A && strands.length ? h("div", { className: "as-optline", "data-strand-again": b, dangerouslySetInnerHTML: { __html:
-        '<span class="as-opt">Optional</span><span class="as-optt">The day after the CCSS assessment: the strand placement test again, to show growth since day 1. Same day for every group.</span><span class="as-btns">' +
+        '<span class="as-opt">Optional</span><span class="as-optt">The day after the domain test: the strand placement test again, to show growth since day 1. Same day for every group.</span><span class="as-btns">' +
         strands.map(sl => { const f = A.pick(A.strandTest(T, sl)); return (f.B || f.A) ? A.btn("Strand placement test: " + strandName(sl) + " (Form " + (f.B ? "B" : "A") + ")", f.B || f.A, "as-v") + A.keys([["Key", f.B ? f.BKey : f.AKey]]) : ""; }).join("") + "</span>" } }) : null),
     units.filter(([c]) => plan.blocks[c].bi > B.bi).map(([c, x]) => domBar(c, x)),
     // the Intervention stream lives only on the Intervention pathway (Tim, 30 Nov)
