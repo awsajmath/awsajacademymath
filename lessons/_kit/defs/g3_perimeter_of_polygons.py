@@ -269,7 +269,7 @@ _NOTES = {
           "Frame: “This side is ___ because it matches ___.”", "Color equal sides the same color.", "Adding only 12 + 4 + 7 = 23. Response: “Count the sides: 5.”",
           tell="“Same mark, same length. Add all 5 sides.”", tools=[RU]),
         N("In this problem we add in columns.", "A rectangle has 2 lengths and 2 widths: length + width is half the perimeter, so double it.",
-          ["Ones: 7 + 8 = 15. Write 5, carry 1.", "Tens: 4 + 2 + 1 = 7. 75.", "75 + 75 = 150 cm."],
+          ["Ones: 7 + 8 = 15. Write 5, exchange 10 ones for 1 ten.", "Tens: 4 + 2 + 1 = 7. 75.", "75 + 75 = 150 cm."],
           "Frame: “Half way around is ___. All the way is ___.”", "Use base 10 blocks for 47 + 28.", "Writing 615 (no carry). Response: “15 ones: 1 ten and 5 ones.”",
           tell="“Line up tens and ones. Then double.”", tools=[COL(47, 28), COL(75, 75)]),
         N("In this problem we check what Tiny says.", "Regular needs equal sides AND equal angles. The rhombus angles are not equal.",
