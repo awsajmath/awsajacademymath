@@ -97,7 +97,7 @@ def calendar():
         for w in G['weeks']:
             for tr in TRACKS:
                 for st in track(w, tr).get('st', []):
-                    if st.get('f') in ('exam', 'map') or (st.get('g') and st.get('g') != gg): continue
+                    if st.get('f') in ('exam', 'map', 'test') or (st.get('g') and st.get('g') != gg): continue
                     cal.setdefault(gg, {}).setdefault(norm(st.get('n')), set()).add(wk(w['wk']))
     return cal
 
@@ -111,7 +111,7 @@ def calendar_tracks():
         for w in G['weeks']:
             for tr in TRACKS:
                 for st in track(w, tr).get('st', []):
-                    if st.get('f') in ('exam', 'map') or (st.get('g') and st.get('g') != gg): continue
+                    if st.get('f') in ('exam', 'map', 'test') or (st.get('g') and st.get('g') != gg): continue
                     out.setdefault(gg, {}).setdefault(norm(st.get('n')), set()).add(tr)
     return out
 
@@ -125,7 +125,7 @@ def power_steps():
         for w in G['weeks']:
             for tr in TRACKS:
                 for st in track(w, tr).get('st', []):
-                    if st.get('f') in ('exam', 'map') or (st.get('g') and st.get('g') != gg) or not st.get('p'): continue
+                    if st.get('f') in ('exam', 'map', 'test') or (st.get('g') and st.get('g') != gg) or not st.get('p'): continue
                     out.setdefault(gg, set()).add(norm(st.get('n')))
     return out
 
