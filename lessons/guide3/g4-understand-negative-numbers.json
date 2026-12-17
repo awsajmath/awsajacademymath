@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "Find −10 and −1 on the number line.",
-   "ask": "Is Sam right?",
+   "say": "Find −5, −1 and 3 on the number line.",
+   "ask": "Which is the coldest?",
    "look_for": {
     "right": "−5 °C, −1 °C, 3 °C",
-    "mistake": "Circles True: compares 10 and 1."
+    "mistake": "Puts −1 first: thinks −1 is colder than −5."
    }
   },
   {

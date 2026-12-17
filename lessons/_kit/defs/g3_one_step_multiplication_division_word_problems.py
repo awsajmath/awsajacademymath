@@ -289,7 +289,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we divide 35 by 5.", steps=["How many 5s make 35?", "5, 10, 15, 20, 25, 30, 35: 7."], point="35 ÷ 5: count in 5s to 35.", ell="Frame: “35 divided by 5 is 7.”",
         tier2="Count in 5s on fingers.", watch="Writing 30 (35 − 5). Response: “How many 5s?”", tools=[{"k": "numberline", "from": 0, "to": 35, "step": 5, "labels": "all"}],
         support=group(35, 5, "groups", [EQ("?", 5, 35)])),
-    _gd(intro="In this box we add 48 + 27.", steps=["Tens: 40 + 20 = 60.", "Ones: 8 + 7 = 15.", "60 + 15 = 75."], point="15 ones is 1 ten and 5 ones.", ell="Frame: “48 plus 27 is 75.”",
+    _gd(intro="In this box we add 48 + 27.", steps=["Ones: 8 + 7 = 15.", "Tens: 40 + 20 = 60.", "60 + 15 = 75."], point="15 ones is 1 ten and 5 ones.", ell="Frame: “48 plus 27 is 75.”",
         tier2="Base 10 blocks.", watch="Writing 65 (forgets the ten). Response: “15 ones: 1 ten and 5 ones.”", tools=[{"k": "column", "op": "+", "a": 48, "b": 27}],
         support=S(["Build 48 and 27 with base 10.", "Exchange 10 ones for 1 ten: 75."], ["Number line: 48, +20 to 68, +7 to 75."], "“10 ones make 1 ten.”", [{"k": "base10", "a": 48, "b": 27, "op": "+"}])),
     _gd(intro="In this box we count an array.", steps=["3 rows.", "5 in each row.", "5, 10, 15."], point="An array is equal groups: 3 rows of 5 is 15.", ell="Frame: “3 rows of 5 is 15.”",

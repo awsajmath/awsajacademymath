@@ -321,6 +321,8 @@
   const TRACKER = 'https://awsaj-math-tracker-api.tjm-my-worker.workers.dev';
   const HERE = (document.currentScript && document.currentScript.src) || '';
   const PLAYER_DIR = HERE.slice(0, HERE.lastIndexOf('/') + 1);
+  // the Google Site frame fix (framefix.js, Tim 17 Dec): loaded first thing, so no scroll in the lesson moves the Google Site page
+  if (PLAYER_DIR && !window.AwsajFrameFix) { const ff = document.createElement('script'); ff.src = PLAYER_DIR + 'framefix.js'; (document.head || document.documentElement).appendChild(ff); }
   const NOTES = L.notes || [];
   const LESSON_TOOLS = L.tools || ['hundred'];
   const $ = id => document.getElementById(id);
