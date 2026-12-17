@@ -455,3 +455,6 @@
 .ll-trt{font:700 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--tc);border-radius:6px;padding:5px 8px}
 .ll-trwrap{margin:14px 0 0}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ll-tr{--tb:var(--paper)}}
+
+/* Answer key button (Tim 17 Dec): red outline, after Extra Practice */
+.ll-b.ll-akey{color:#B3261E;border:2px solid #B3261E;font-weight:800}

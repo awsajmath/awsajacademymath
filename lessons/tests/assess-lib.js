@@ -102,7 +102,7 @@
           (p.afterB ? `<span class="al-gap"></span><span class="al-bnote">Missed skills only:</span>${AA.btn('After B', p.afterB)}${AA.keys([['Key', p.afterBKey]])}` : '') + '</span></div>'; });
       h += '</section>';
     });
-    return h;
+    return h + trackerStrand(slug);
   }
 
   function homeHtml(d) {
@@ -115,7 +115,27 @@
     ST.forEach(([s, n, c]) => { const R = (((T.rung_tests || {}).rungs) || []).filter(r => r.strand === s), gs = GR.map(x => x[0]).filter(g => R.some(r => r.grade === g));
       const q = ((W.quizzes) || []).filter(x => x.kind === 'pathway' && x.strand === s).length;
       h += `<button type="button" class="al-sc" data-al-strand="${s}" style="border-left-color:${c}"><span class="al-gnm">${esc(n)}</span><span class="al-gsm">Placement test · ${plural(gs.length, 'step')}${gs.length ? ' (' + gname(gs[0]) + ' to ' + gname(gs[gs.length - 1]) + ')' : ''} · ${q} pathway quizzes</span></button>`; });
-    return h + '</div>';
+    return h + '</div>' + trackerHtml();
+  }
+
+  // Skills tracker (Tim 17 Dec): per-student record of skills done on my own, from the assessments. Paper books (CCSS, EE) and
+  // blank Excel workbooks the teacher keeps; nothing is saved on the site. Files: lessons/tests/skills-tracker/ (lessons/_kit/tracker/).
+  const TK = 'lessons/tests/skills-tracker/';
+  const xl = (label, f) => `<a class="as-b" href="${esc(A().url ? A().url(TK + f) : TK + f)}" download>${esc(label)}</a>`;
+  function trackerHtml() {
+    const AA = A();
+    return `<div class="al-lbl al-sec">SKILLS TRACKER · ONE PER STUDENT · WHICH SKILLS THEY DO ON THEIR OWN</div>` +
+      `<section class="al-blk"><div class="al-bh" style="background:#FFF4DC"><span class="al-bt">Skills I can do on my own</span><span class="al-bw">One page per strand, PK4 to Grade 5 · mark it from the codes on every assessment</span></div>` +
+      `<div class="al-row al-c-violet">${tag('al-violet', 'PAPER')}<span class="al-rt">CCSS book (PK4 to Grade 5)</span><span class="al-rs">3 dated checks + On my own date</span><span class="al-bs">${AA.btn('Open', TK + 'ccss-tracker.pdf')}${AA.printBtn('Print', TK + 'ccss-tracker.pdf')}</span></div>` +
+      `<div class="al-row al-c-violet">${tag('al-violet', 'PAPER')}<span class="al-rt">EE book (Essential Elements, K to Grade 5)</span><span class="al-rs">Same layout with EE codes</span><span class="al-bs">${AA.btn('Open', TK + 'ee-tracker.pdf')}${AA.printBtn('Print', TK + 'ee-tracker.pdf')}</span></div>` +
+      `<div class="al-row al-c-green">${tag('al-green', 'EXCEL')}<span class="al-rt">Class sheet</span><span class="al-rs">Standards down, students across · CCSS and EE tabs + Summary</span><span class="al-bs">${xl('Download', 'skills-tracker-class.xlsx')}</span></div>` +
+      `<div class="al-row al-c-green">${tag('al-green', 'EXCEL')}<span class="al-rt">One tab per student</span><span class="al-rs">Like the paper sheet, with dates + Summary</span><span class="al-bs">${xl('CCSS', 'skills-tracker-students-ccss.xlsx')}${xl('EE', 'skills-tracker-students-ee.xlsx')}</span></div></section>`;
+  }
+  function trackerStrand(slug) {
+    const AA = A();
+    return `<section class="al-blk"><div class="al-bh" style="background:#FFF4DC"><span class="al-bt">Skills tracker for this strand</span><span class="al-bw">One per student · which skills they do on their own</span></div>` +
+      `<div class="al-row al-c-violet">${tag('al-violet', 'PAPER')}<span class="al-rt">CCSS sheet</span><span class="al-rs">PK4 to Grade 5</span><span class="al-bs">${AA.btn('Open', TK + 'ccss-' + slug + '.pdf')}${AA.printBtn('Print', TK + 'ccss-' + slug + '.pdf')}</span></div>` +
+      `<div class="al-row al-c-violet">${tag('al-violet', 'PAPER')}<span class="al-rt">EE sheet</span><span class="al-rs">Essential Elements, K to Grade 5</span><span class="al-bs">${AA.btn('Open', TK + 'ee-' + slug + '.pdf')}${AA.printBtn('Print', TK + 'ee-' + slug + '.pdf')}</span></div></section>`;
   }
 
   const PK = 'awsaj_assess_pace';

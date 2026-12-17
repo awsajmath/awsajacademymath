@@ -293,5 +293,5 @@
   })();
 
   window.AwsajAssess = { load, weeklyQuiz, pathQuizzes, domainExam, placement, stepChecks, ccssOf, strandTest, unitIds, unitTests, rungTests, siteUnits, links, gname, WHEN,
-    pick, strip, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
+    pick, url, strip, strandPanel, strandStep, prePostSteps, ccssBtn, keys, btn, ckBtn, slidesHref, printBtn, printPdf, formOf, formBtn, setPrefix: p => { PREFIX = p || ''; } };
 })();

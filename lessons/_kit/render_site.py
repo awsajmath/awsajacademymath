@@ -202,6 +202,7 @@ if __name__ == '__main__':
     for L in LESSONS:
         if want and L['id'] not in want: continue
         e = render(L); mine[e['id']] = e
+        import add_keys; add_keys.main([slug(L)])          # answer key block in sheet.html / extra.html (Tim 17 Dec)
         print(e['path'], e['slides'], 'slides')
     n = update_index(mine)
     print('index.json:', n, 'lessons')
