@@ -1,0 +1,2519 @@
+{
+ "grade": "G1",
+ "skills": {
+  "0": {
+   "l": [
+    "g1-numbers-to-20"
+   ],
+   "fit": "close"
+  },
+  "1": {
+   "l": [
+    "g1-numbers-to-20"
+   ],
+   "fit": "close"
+  },
+  "2": {
+   "l": [
+    "g1-numbers-to-20"
+   ],
+   "fit": "close"
+  },
+  "3": {
+   "l": [
+    "g1-count-objects-to-100-by-making-10s"
+   ],
+   "fit": "close"
+  },
+  "4": {
+   "l": [
+    "g1-count-objects-to-100-by-making-10s"
+   ],
+   "fit": "close"
+  },
+  "5": {
+   "l": [
+    "g1-count-on-to-120"
+   ],
+   "fit": "close"
+  },
+  "6": {
+   "l": [
+    "g1-count-on-to-120"
+   ],
+   "fit": "close"
+  },
+  "7": {
+   "l": [
+    "g1-10s-and-1s-on-the-number-line-to-100"
+   ],
+   "fit": "close"
+  },
+  "8": {
+   "l": [
+    "g1-count-on-to-120"
+   ],
+   "fit": "close"
+  },
+  "9": {
+   "l": [
+    "g1-count-on-to-120"
+   ],
+   "fit": "close"
+  },
+  "10": {
+   "l": [
+    "g1-order-objects-and-numbers"
+   ],
+   "fit": "loose"
+  },
+  "11": {
+   "l": [
+    "g1-count-on-to-120"
+   ],
+   "fit": "close"
+  },
+  "12": {
+   "l": [
+    "g1-count-on-to-120"
+   ],
+   "fit": "close"
+  },
+  "13": {
+   "l": [
+    "g1-count-on-to-120"
+   ],
+   "fit": "close"
+  },
+  "14": {
+   "l": [
+    "g1-count-on-to-120"
+   ],
+   "fit": "close"
+  },
+  "15": {
+   "l": [
+    "g1-count-on-to-120"
+   ],
+   "fit": "close"
+  },
+  "16": {
+   "l": [
+    "g1-10s-and-1s-on-the-number-line-to-100",
+    "g1-count-on-to-120"
+   ],
+   "fit": "close"
+  },
+  "17": {
+   "l": [
+    "g1-count-on-to-120"
+   ],
+   "fit": "close"
+  },
+  "18": {
+   "l": [
+    "g1-count-on-to-120"
+   ],
+   "fit": "close"
+  },
+  "19": {
+   "l": [
+    "g1-write-numbers-to-100-in-words"
+   ],
+   "fit": "close"
+  },
+  "20": {
+   "l": [
+    "g1-write-numbers-to-100-in-words"
+   ],
+   "fit": "close"
+  },
+  "21": {
+   "l": [
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "fit": "close"
+  },
+  "22": {
+   "l": [
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "fit": "close"
+  },
+  "23": {
+   "l": [
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "fit": "close"
+  },
+  "24": {
+   "l": [
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "fit": "close"
+  },
+  "25": {
+   "l": [
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "fit": "close"
+  },
+  "26": {
+   "l": [
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "fit": "close"
+  },
+  "27": {
+   "l": [
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "fit": "close"
+  },
+  "28": {
+   "l": [
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "fit": "close"
+  },
+  "29": {
+   "l": [
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "fit": "close"
+  },
+  "30": {
+   "l": [
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "fit": "close"
+  },
+  "31": {
+   "l": [
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "fit": "close"
+  },
+  "32": {
+   "l": [
+    "g1-count-in-2s-5s-and-10s"
+   ],
+   "fit": "close"
+  },
+  "33": {
+   "l": [
+    "g1-10s-and-1s-on-the-number-line-to-100"
+   ],
+   "fit": "close"
+  },
+  "34": {
+   "l": [
+    "g1-count-objects-to-100-by-making-10s"
+   ],
+   "fit": "close"
+  },
+  "35": {
+   "l": [
+    "g1-compare-objects"
+   ],
+   "fit": "close"
+  },
+  "36": {
+   "l": [
+    "g1-compare-objects",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "37": {
+   "l": [
+    "g1-compare-objects",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "38": {
+   "l": [
+    "g1-compare-objects",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "39": {
+   "l": [
+    "g1-compare-numbers"
+   ],
+   "fit": "close"
+  },
+  "40": {
+   "l": [
+    "g1-compare-numbers"
+   ],
+   "fit": "close"
+  },
+  "41": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "42": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "43": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "44": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "45": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "46": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "47": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "48": {
+   "l": [
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "fit": "close"
+  },
+  "49": {
+   "l": [
+    "g1-add-and-subtract-1s"
+   ],
+   "fit": "close"
+  },
+  "50": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "51": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "52": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "53": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "54": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "55": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "56": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "57": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "58": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "59": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "60": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "61": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "62": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "63": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "64": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "65": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "66": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "67": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "68": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "69": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "70": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "71": {
+   "l": [
+    "g1-add-and-subtract-1s"
+   ],
+   "fit": "close"
+  },
+  "72": {
+   "l": [
+    "g1-add-and-subtract-1s"
+   ],
+   "fit": "close"
+  },
+  "73": {
+   "l": [
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "fit": "close"
+  },
+  "74": {
+   "l": [
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "fit": "close"
+  },
+  "75": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "76": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "77": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "78": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "79": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "80": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "81": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "82": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "83": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "84": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "85": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "86": {
+   "l": [
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "fit": "close"
+  },
+  "87": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "88": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "89": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "90": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "91": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "92": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "93": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "94": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "95": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "96": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "97": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "98": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "99": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "100": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "101": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "102": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "103": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g1-missing-number-problems"
+   ],
+   "fit": "close"
+  },
+  "104": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g1-missing-number-problems"
+   ],
+   "fit": "close"
+  },
+  "105": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "106": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "107": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "108": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "109": {
+   "l": [
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "fit": "close"
+  },
+  "110": {
+   "l": [
+    "g1-add-by-making-10"
+   ],
+   "fit": "close"
+  },
+  "111": {
+   "l": [
+    "g1-add-and-subtract-1s"
+   ],
+   "fit": "close"
+  },
+  "112": {
+   "l": [
+    "g1-doubling-and-halving"
+   ],
+   "fit": "close"
+  },
+  "113": {
+   "l": [
+    "g1-doubling-and-halving"
+   ],
+   "fit": "close"
+  },
+  "114": {
+   "l": [
+    "g1-doubling-and-halving"
+   ],
+   "fit": "close"
+  },
+  "115": {
+   "l": [
+    "g1-doubling-and-halving"
+   ],
+   "fit": "loose"
+  },
+  "116": {
+   "l": [
+    "g1-doubling-and-halving"
+   ],
+   "fit": "loose"
+  },
+  "117": {
+   "l": [
+    "g1-doubling-and-halving"
+   ],
+   "fit": "loose"
+  },
+  "118": {
+   "l": [
+    "g1-add-three-1-digit-numbers"
+   ],
+   "fit": "close"
+  },
+  "119": {
+   "l": [
+    "g1-add-by-making-10"
+   ],
+   "fit": "close"
+  },
+  "120": {
+   "l": [
+    "g1-add-by-making-10"
+   ],
+   "fit": "close"
+  },
+  "121": {
+   "l": [
+    "g1-add-three-1-digit-numbers"
+   ],
+   "fit": "close"
+  },
+  "122": {
+   "l": [
+    "g1-add-and-subtract-1s"
+   ],
+   "fit": "close"
+  },
+  "123": {
+   "l": [
+    "g1-add-by-making-10"
+   ],
+   "fit": "close"
+  },
+  "124": {
+   "l": [
+    "g1-add-by-making-10"
+   ],
+   "fit": "close"
+  },
+  "125": {
+   "l": [
+    "g1-add-by-making-10"
+   ],
+   "fit": "close"
+  },
+  "126": {
+   "l": [
+    "g1-add-by-making-10"
+   ],
+   "fit": "close"
+  },
+  "127": {
+   "l": [
+    "g1-add-by-making-10"
+   ],
+   "fit": "close"
+  },
+  "128": {
+   "l": [
+    "g1-add-by-making-10"
+   ],
+   "fit": "close"
+  },
+  "129": {
+   "l": [
+    "g1-add-by-making-10"
+   ],
+   "fit": "close"
+  },
+  "130": {
+   "l": [
+    "g1-add-by-making-10"
+   ],
+   "fit": "close"
+  },
+  "131": {
+   "l": [
+    "g1-10-more-10-less"
+   ],
+   "fit": "close"
+  },
+  "132": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "133": {
+   "l": [
+    "g1-add-by-making-10",
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "fit": "close"
+  },
+  "134": {
+   "l": [
+    "g1-add-by-making-10"
+   ],
+   "fit": "close"
+  },
+  "135": {
+   "l": [
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "fit": "close"
+  },
+  "136": {
+   "l": [
+    "g1-add-three-1-digit-numbers"
+   ],
+   "fit": "close"
+  },
+  "137": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "138": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "139": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "140": {
+   "l": [
+    "g1-add-three-1-digit-numbers",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "141": {
+   "l": [
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "fit": "close"
+  },
+  "142": {
+   "l": [
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "fit": "close"
+  },
+  "143": {
+   "l": [
+    "g1-subtract-across-10"
+   ],
+   "fit": "close"
+  },
+  "144": {
+   "l": [
+    "g1-subtract-across-10"
+   ],
+   "fit": "close"
+  },
+  "145": {
+   "l": [
+    "g1-subtract-from-a-10",
+    "g1-subtract-across-10"
+   ],
+   "fit": "close"
+  },
+  "146": {
+   "l": [
+    "g1-subtract-across-10"
+   ],
+   "fit": "close"
+  },
+  "147": {
+   "l": [
+    "g1-subtract-across-10"
+   ],
+   "fit": "close"
+  },
+  "148": {
+   "l": [
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "fit": "close"
+  },
+  "149": {
+   "l": [
+    "g1-subtract-across-10"
+   ],
+   "fit": "close"
+  },
+  "150": {
+   "l": [
+    "g1-subtract-across-10"
+   ],
+   "fit": "close"
+  },
+  "151": {
+   "l": [
+    "g1-doubling-and-halving"
+   ],
+   "fit": "close"
+  },
+  "152": {
+   "l": [
+    "g1-add-and-subtract-1s"
+   ],
+   "fit": "close"
+  },
+  "153": {
+   "l": [
+    "g1-subtract-across-10"
+   ],
+   "fit": "close"
+  },
+  "154": {
+   "l": [
+    "g1-subtract-across-10"
+   ],
+   "fit": "close"
+  },
+  "155": {
+   "l": [
+    "g1-subtract-across-10"
+   ],
+   "fit": "close"
+  },
+  "156": {
+   "l": [
+    "g1-subtract-across-10"
+   ],
+   "fit": "close"
+  },
+  "157": {
+   "l": [
+    "g1-subtract-across-10"
+   ],
+   "fit": "close"
+  },
+  "158": {
+   "l": [
+    "g1-subtract-across-10"
+   ],
+   "fit": "close"
+  },
+  "159": {
+   "l": [
+    "g1-subtract-across-10"
+   ],
+   "fit": "close"
+  },
+  "160": {
+   "l": [
+    "g1-subtract-across-10"
+   ],
+   "fit": "close"
+  },
+  "161": {
+   "l": [
+    "g1-10-more-10-less"
+   ],
+   "fit": "close"
+  },
+  "162": {
+   "l": [
+    "g1-bonds-to-10"
+   ],
+   "fit": "close"
+  },
+  "163": {
+   "l": [
+    "g1-subtract-across-10",
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "fit": "close"
+  },
+  "164": {
+   "l": [
+    "g1-subtract-across-10"
+   ],
+   "fit": "close"
+  },
+  "165": {
+   "l": [
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "fit": "close"
+  },
+  "166": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "167": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "168": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "169": {
+   "l": [
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "fit": "close"
+  },
+  "170": {
+   "l": [
+    "g1-fact-families-addition-and-subtraction-bonds-within-20"
+   ],
+   "fit": "close"
+  },
+  "171": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "172": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "173": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "174": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "175": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "176": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "177": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "178": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "179": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g1-missing-number-problems"
+   ],
+   "fit": "close"
+  },
+  "180": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g1-missing-number-problems"
+   ],
+   "fit": "close"
+  },
+  "181": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g1-missing-number-problems"
+   ],
+   "fit": "close"
+  },
+  "182": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g1-missing-number-problems"
+   ],
+   "fit": "close"
+  },
+  "183": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g1-missing-number-problems"
+   ],
+   "fit": "close"
+  },
+  "184": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models",
+    "g1-missing-number-problems"
+   ],
+   "fit": "close"
+  },
+  "185": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "186": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "187": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "188": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "189": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "190": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "191": {
+   "l": [
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "192": {
+   "l": [
+    "g1-compare-number-sentences"
+   ],
+   "fit": "close"
+  },
+  "193": {
+   "l": [
+    "g1-compare-number-sentences"
+   ],
+   "fit": "close"
+  },
+  "194": {
+   "l": [
+    "g1-compare-number-sentences"
+   ],
+   "fit": "close"
+  },
+  "195": {
+   "l": [
+    "g1-compare-number-sentences"
+   ],
+   "fit": "close"
+  },
+  "196": {
+   "l": [
+    "g1-compare-number-sentences"
+   ],
+   "fit": "close"
+  },
+  "197": {
+   "l": [
+    "g1-compare-number-sentences"
+   ],
+   "fit": "close"
+  },
+  "198": {
+   "l": [
+    "g1-compare-number-sentences"
+   ],
+   "fit": "close"
+  },
+  "199": {
+   "l": [
+    "g1-compare-number-sentences"
+   ],
+   "fit": "close"
+  },
+  "200": {
+   "l": [
+    "g1-missing-number-problems"
+   ],
+   "fit": "close"
+  },
+  "201": {
+   "l": [
+    "g1-missing-number-problems"
+   ],
+   "fit": "close"
+  },
+  "202": {
+   "l": [
+    "g1-missing-number-problems"
+   ],
+   "fit": "close"
+  },
+  "203": {
+   "l": [
+    "g1-missing-number-problems"
+   ],
+   "fit": "close"
+  },
+  "204": {
+   "l": [
+    "g1-missing-number-problems"
+   ],
+   "fit": "close"
+  },
+  "205": {
+   "l": [
+    "g1-missing-number-problems"
+   ],
+   "fit": "close"
+  },
+  "206": {
+   "l": [
+    "g1-numbers-to-20",
+    "g1-recognise-tens-and-ones"
+   ],
+   "fit": "close"
+  },
+  "207": {
+   "l": [
+    "g1-numbers-to-20",
+    "g1-recognise-tens-and-ones"
+   ],
+   "fit": "close"
+  },
+  "208": {
+   "l": [
+    "g1-recognise-tens-and-ones"
+   ],
+   "fit": "close"
+  },
+  "209": {
+   "l": [
+    "g1-recognise-tens-and-ones"
+   ],
+   "fit": "close"
+  },
+  "210": {
+   "l": [
+    "g1-recognise-tens-and-ones",
+    "g1-partition-numbers-to-100"
+   ],
+   "fit": "close"
+  },
+  "211": {
+   "l": [
+    "g1-recognise-tens-and-ones",
+    "g1-use-a-place-value-chart"
+   ],
+   "fit": "close"
+  },
+  "212": {
+   "l": [
+    "g1-partition-numbers-to-100"
+   ],
+   "fit": "close"
+  },
+  "213": {
+   "l": [
+    "g1-flexibly-partition-numbers-to-100"
+   ],
+   "fit": "close"
+  },
+  "214": {
+   "l": [
+    "g1-flexibly-partition-numbers-to-100"
+   ],
+   "fit": "close"
+  },
+  "215": {
+   "l": [
+    "g1-flexibly-partition-numbers-to-100"
+   ],
+   "fit": "close"
+  },
+  "216": {
+   "l": [
+    "g1-compare-numbers"
+   ],
+   "fit": "close"
+  },
+  "217": {
+   "l": [
+    "g1-compare-numbers"
+   ],
+   "fit": "close"
+  },
+  "218": {
+   "l": [
+    "g1-compare-objects",
+    "g1-compare-numbers"
+   ],
+   "fit": "close"
+  },
+  "219": {
+   "l": [
+    "g1-compare-numbers",
+    "g1-10s-and-1s-on-the-number-line-to-100"
+   ],
+   "fit": "close"
+  },
+  "220": {
+   "l": [
+    "g1-compare-numbers"
+   ],
+   "fit": "close"
+  },
+  "221": {
+   "l": [
+    "g1-compare-numbers"
+   ],
+   "fit": "close"
+  },
+  "222": {
+   "l": [
+    "g1-compare-numbers"
+   ],
+   "fit": "close"
+  },
+  "223": {
+   "l": [
+    "g1-order-objects-and-numbers"
+   ],
+   "fit": "close"
+  },
+  "224": {
+   "l": [
+    "g1-order-objects-and-numbers"
+   ],
+   "fit": "close"
+  },
+  "225": {
+   "l": [
+    "g1-10-more-10-less"
+   ],
+   "fit": "close"
+  },
+  "226": {
+   "l": [
+    "g1-10-more-10-less"
+   ],
+   "fit": "close"
+  },
+  "227": {
+   "l": [
+    "g1-related-facts",
+    "g1-bonds-to-100-tens"
+   ],
+   "fit": "close"
+  },
+  "228": {
+   "l": [
+    "g1-related-facts"
+   ],
+   "fit": "close"
+  },
+  "229": {
+   "l": [
+    "g1-related-facts"
+   ],
+   "fit": "close"
+  },
+  "230": {
+   "l": [
+    "g1-partition-numbers-to-100",
+    "g1-write-numbers-to-100-in-expanded-form"
+   ],
+   "fit": "close"
+  },
+  "231": {
+   "l": [
+    "g1-partition-numbers-to-100",
+    "g1-write-numbers-to-100-in-expanded-form"
+   ],
+   "fit": "close"
+  },
+  "232": {
+   "l": [
+    "g1-add-and-subtract-10s"
+   ],
+   "fit": "close"
+  },
+  "233": {
+   "l": [
+    "g1-add-and-subtract-10s"
+   ],
+   "fit": "close"
+  },
+  "234": {
+   "l": [
+    "g1-add-and-subtract-1s"
+   ],
+   "fit": "close"
+  },
+  "235": {
+   "l": [
+    "g1-add-and-subtract-1s"
+   ],
+   "fit": "close"
+  },
+  "236": {
+   "l": [
+    "g1-add-and-subtract-1s"
+   ],
+   "fit": "close"
+  },
+  "237": {
+   "l": [
+    "g1-add-and-subtract-1s",
+    "g1-add-and-subtract-10s"
+   ],
+   "fit": "close"
+  },
+  "238": {
+   "l": [
+    "g1-add-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "239": {
+   "l": [
+    "g1-add-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "240": {
+   "l": [
+    "g1-add-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "241": {
+   "l": [
+    "g1-add-two-2-digit-numbers-not-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "242": {
+   "l": [
+    "g1-add-two-2-digit-numbers-not-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "243": {
+   "l": [
+    "g1-add-two-2-digit-numbers-not-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "244": {
+   "l": [
+    "g1-add-two-2-digit-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "245": {
+   "l": [
+    "g1-add-two-2-digit-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "246": {
+   "l": [
+    "g1-add-two-2-digit-numbers-not-across-a-10",
+    "g1-add-two-2-digit-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "247": {
+   "l": [
+    "g1-add-two-2-digit-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "248": {
+   "l": [
+    "g1-add-two-2-digit-numbers-not-across-a-10",
+    "g1-add-two-2-digit-numbers-across-a-10"
+   ],
+   "fit": "close"
+  },
+  "249": {
+   "l": [
+    "g1-add-across-a-10",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "250": {
+   "l": [
+    "g1-add-across-a-10",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "251": {
+   "l": [
+    "g1-add-two-2-digit-numbers-across-a-10",
+    "g1-solve-one-step-word-problems-within-20-using-bar-models"
+   ],
+   "fit": "close"
+  },
+  "252": {
+   "l": [
+    "g1-compare-lengths-and-heights"
+   ],
+   "fit": "close"
+  },
+  "253": {
+   "l": [
+    "g1-order-lengths-and-heights"
+   ],
+   "fit": "close"
+  },
+  "254": {
+   "l": [
+    "g1-compare-lengths-and-heights"
+   ],
+   "fit": "close"
+  },
+  "255": {
+   "l": [
+    "g1-compare-lengths-and-heights"
+   ],
+   "fit": "close"
+  },
+  "256": {
+   "l": [
+    "g1-compare-mass"
+   ],
+   "fit": "close"
+  },
+  "257": {
+   "l": [
+    "g1-compare-volume-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "258": {
+   "l": [
+    "g1-compare-mass",
+    "g1-compare-volume-and-capacity"
+   ],
+   "fit": "close"
+  },
+  "259": {
+   "l": [
+    "g1-measure-in-centimetres"
+   ],
+   "fit": "close"
+  },
+  "260": {
+   "l": [
+    "g1-measure-in-centimetres"
+   ],
+   "fit": "close"
+  },
+  "261": {
+   "l": [
+    "g1-measure-in-centimetres"
+   ],
+   "fit": "close"
+  },
+  "262": {
+   "l": [
+    "g1-measure-in-centimetres"
+   ],
+   "fit": "loose"
+  },
+  "263": {
+   "l": [
+    "g1-four-operations-with-lengths-and-heights"
+   ],
+   "fit": "loose"
+  },
+  "264": {
+   "l": [
+    "g1-measure-in-centimetres"
+   ],
+   "fit": "loose"
+  },
+  "265": {
+   "l": [
+    "g1-four-operations-with-lengths-and-heights"
+   ],
+   "fit": "close"
+  },
+  "266": {
+   "l": [
+    "g1-tell-time-to-the-hour",
+    "g1-o-clock-and-half-past"
+   ],
+   "fit": "close"
+  },
+  "267": {
+   "l": [
+    "g1-tell-time-to-the-hour"
+   ],
+   "fit": "close"
+  },
+  "268": {
+   "l": [
+    "g1-tell-time-to-the-hour"
+   ],
+   "fit": "close"
+  },
+  "269": {
+   "l": [
+    "g1-o-clock-and-half-past"
+   ],
+   "fit": "close"
+  },
+  "270": {
+   "l": [
+    "g1-o-clock-and-half-past"
+   ],
+   "fit": "close"
+  },
+  "271": {
+   "l": [
+    "g1-o-clock-and-half-past"
+   ],
+   "fit": "close"
+  },
+  "272": {
+   "l": [
+    "g1-tell-time-to-the-hour",
+    "g1-o-clock-and-half-past"
+   ],
+   "fit": "close"
+  },
+  "273": {
+   "l": [
+    "g1-tell-time-to-the-hour"
+   ],
+   "fit": "close"
+  },
+  "274": {
+   "l": [
+    "g1-o-clock-and-half-past"
+   ],
+   "fit": "loose"
+  },
+  "275": {
+   "l": [
+    "g1-tell-time-to-the-hour"
+   ],
+   "fit": "loose"
+  },
+  "276": {
+   "l": [
+    "g1-hours-in-a-day"
+   ],
+   "fit": "loose"
+  },
+  "277": {
+   "l": [
+    "g1-hours-in-a-day"
+   ],
+   "fit": "loose"
+  },
+  "278": {
+   "l": [
+    "g1-hours-in-a-day"
+   ],
+   "fit": "loose"
+  },
+  "279": {
+   "l": [
+    "g1-hours-in-a-day"
+   ],
+   "fit": "loose"
+  },
+  "280": {
+   "l": [
+    "g1-count-money-pence-us-dollars-cents"
+   ],
+   "fit": "loose"
+  },
+  "281": {
+   "l": [
+    "g1-count-money-pence-us-dollars-cents"
+   ],
+   "fit": "loose"
+  },
+  "282": {
+   "l": [
+    "g1-count-money-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "283": {
+   "l": [
+    "g1-count-money-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "284": {
+   "l": [
+    "g1-count-money-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "285": {
+   "l": [
+    "g1-count-money-pence-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "286": {
+   "l": [
+    "g1-make-the-same-amount-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "287": {
+   "l": [
+    "g1-make-the-same-amount-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "288": {
+   "l": [
+    "g1-make-the-same-amount-us-dollars-cents"
+   ],
+   "fit": "close"
+  },
+  "289": {
+   "l": [
+    "g1-calculate-with-money"
+   ],
+   "fit": "close"
+  },
+  "290": {
+   "l": [
+    "g1-compare-amounts-of-money"
+   ],
+   "fit": "close"
+  },
+  "291": {
+   "l": [
+    "g1-compare-amounts-of-money"
+   ],
+   "fit": "close"
+  },
+  "292": {
+   "l": [
+    "g1-draw-pictograms-1-1"
+   ],
+   "fit": "close"
+  },
+  "293": {
+   "l": [
+    "g1-draw-pictograms-1-1"
+   ],
+   "fit": "close"
+  },
+  "294": {
+   "l": [
+    "g1-interpret-pictograms-1-1"
+   ],
+   "fit": "close"
+  },
+  "295": {
+   "l": [
+    "g1-draw-pictograms-1-1"
+   ],
+   "fit": "close"
+  },
+  "296": {
+   "l": [
+    "g1-make-tally-charts"
+   ],
+   "fit": "close"
+  },
+  "297": {
+   "l": [
+    "g1-make-tally-charts"
+   ],
+   "fit": "close"
+  },
+  "298": {
+   "l": [
+    "g1-make-tally-charts"
+   ],
+   "fit": "close"
+  },
+  "299": {
+   "l": [
+    "g1-tables"
+   ],
+   "fit": "close"
+  },
+  "300": {
+   "l": [
+    "g1-tables"
+   ],
+   "fit": "close"
+  },
+  "301": {
+   "l": [
+    "g1-tables",
+    "g1-draw-pictograms-1-1"
+   ],
+   "fit": "close"
+  },
+  "302": {
+   "l": [
+    "g1-interpret-pictograms-1-1",
+    "g1-tables"
+   ],
+   "fit": "close"
+  },
+  "303": {
+   "l": [
+    "g1-block-diagrams"
+   ],
+   "fit": "close"
+  },
+  "304": {
+   "l": [
+    "g1-block-diagrams"
+   ],
+   "fit": "close"
+  },
+  "305": {
+   "l": [
+    "g1-block-diagrams"
+   ],
+   "fit": "close"
+  },
+  "306": {
+   "l": [
+    "g1-make-patterns-with-2d-and-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "307": {
+   "l": [
+    "g1-make-patterns-with-2d-and-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "308": {
+   "l": [
+    "g1-make-patterns-with-2d-and-3d-shapes"
+   ],
+   "fit": "loose"
+  },
+  "309": {
+   "l": [
+    "g1-make-patterns-with-2d-and-3d-shapes"
+   ],
+   "fit": "loose"
+  },
+  "310": {
+   "l": [
+    "g1-make-patterns-with-2d-and-3d-shapes"
+   ],
+   "fit": "loose"
+  },
+  "311": {
+   "l": [
+    "g1-recognise-2d-and-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "312": {
+   "l": [
+    "g1-recognise-2d-and-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "313": {
+   "l": [
+    "g1-recognise-2d-and-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "314": {
+   "l": [
+    "g1-count-sides-on-2d-shapes",
+    "g1-count-vertices-on-2d-shapes"
+   ],
+   "fit": "close"
+  },
+  "315": {
+   "l": [
+    "g1-count-sides-on-2d-shapes",
+    "g1-count-vertices-on-2d-shapes"
+   ],
+   "fit": "close"
+  },
+  "316": {
+   "l": [
+    "g1-sort-2d-shapes"
+   ],
+   "fit": "close"
+  },
+  "317": {
+   "l": [
+    "g1-count-vertices-on-2d-shapes"
+   ],
+   "fit": "loose"
+  },
+  "318": {
+   "l": [
+    "g1-count-sides-on-2d-shapes"
+   ],
+   "fit": "loose"
+  },
+  "319": {
+   "l": [
+    "g1-sort-2d-shapes"
+   ],
+   "fit": "loose"
+  },
+  "320": {
+   "l": [
+    "g1-sort-2d-shapes"
+   ],
+   "fit": "close"
+  },
+  "321": {
+   "l": [
+    "g1-sort-2d-shapes"
+   ],
+   "fit": "close"
+  },
+  "322": {
+   "l": [
+    "g1-recognise-2d-and-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "323": {
+   "l": [
+    "g1-compose-and-recompose-shapes"
+   ],
+   "fit": "close"
+  },
+  "324": {
+   "l": [
+    "g1-compose-and-recompose-shapes"
+   ],
+   "fit": "close"
+  },
+  "325": {
+   "l": [
+    "g1-recognise-2d-and-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "326": {
+   "l": [
+    "g1-recognise-2d-and-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "327": {
+   "l": [
+    "g1-recognise-2d-and-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "328": {
+   "l": [
+    "g1-recognise-2d-and-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "329": {
+   "l": [
+    "g1-recognise-2d-and-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "330": {
+   "l": [
+    "g1-count-faces-on-3d-shapes",
+    "g1-count-vertices-on-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "331": {
+   "l": [
+    "g1-count-edges-on-3d-shapes",
+    "g1-count-vertices-on-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "332": {
+   "l": [
+    "g1-count-faces-on-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "333": {
+   "l": [
+    "g1-count-faces-on-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "334": {
+   "l": [
+    "g1-sort-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "335": {
+   "l": [
+    "g1-recognise-2d-and-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "336": {
+   "l": [
+    "g1-sort-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "337": {
+   "l": [
+    "g1-compose-and-recompose-shapes"
+   ],
+   "fit": "close"
+  },
+  "338": {
+   "l": [
+    "g1-compose-and-recompose-shapes"
+   ],
+   "fit": "close"
+  },
+  "339": {
+   "l": [
+    "g1-recognise-2d-and-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "340": {
+   "l": [
+    "g1-recognise-2d-and-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "341": {
+   "l": [
+    "g1-recognise-2d-and-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "342": {
+   "l": [
+    "g1-sort-2d-shapes"
+   ],
+   "fit": "close"
+  },
+  "343": {
+   "l": [
+    "g1-sort-2d-shapes",
+    "g1-sort-3d-shapes"
+   ],
+   "fit": "close"
+  },
+  "344": {
+   "l": [
+    "g1-equal-and-unequal-parts"
+   ],
+   "fit": "close"
+  },
+  "345": {
+   "l": [
+    "g1-equal-and-unequal-parts",
+    "g1-recognise-a-third"
+   ],
+   "fit": "close"
+  },
+  "346": {
+   "l": [
+    "g1-recognise-a-half"
+   ],
+   "fit": "close"
+  },
+  "347": {
+   "l": [
+    "g1-recognise-a-quarter"
+   ],
+   "fit": "close"
+  },
+  "348": {
+   "l": [
+    "g1-recognise-a-half",
+    "g1-recognise-a-quarter"
+   ],
+   "fit": "close"
+  },
+  "349": {
+   "l": [
+    "g1-recognise-a-half"
+   ],
+   "fit": "close"
+  },
+  "350": {
+   "l": [
+    "g1-recognise-a-quarter"
+   ],
+   "fit": "close"
+  },
+  "351": {
+   "l": [
+    "g1-recognise-a-half",
+    "g1-recognise-a-quarter"
+   ],
+   "fit": "close"
+  },
+  "352": {
+   "l": [
+    "g1-recognise-a-half",
+    "g1-recognise-a-quarter"
+   ],
+   "fit": "close"
+  },
+  "353": {
+   "l": [
+    "g1-recognise-a-quarter"
+   ],
+   "fit": "loose"
+  },
+  "354": {
+   "l": [
+    "g1-calculate-with-money"
+   ],
+   "fit": "loose"
+  },
+  "355": {
+   "l": [
+    "g1-calculate-with-money"
+   ],
+   "fit": "loose"
+  },
+  "356": {
+   "l": [
+    "g1-calculate-with-money"
+   ],
+   "fit": "loose"
+  }
+ },
+ "top": {
+  "g1-10-more-10-less": [
+   131,
+   161,
+   225,
+   226
+  ],
+  "g1-10s-and-1s-on-the-number-line-to-100": [
+   7,
+   33,
+   16,
+   219
+  ],
+  "g1-add-across-a-10": [
+   238,
+   239,
+   240,
+   249
+  ],
+  "g1-add-and-subtract-10s": [
+   232,
+   233,
+   237
+  ],
+  "g1-add-and-subtract-1s": [
+   235,
+   122,
+   152,
+   234
+  ],
+  "g1-add-by-making-10": [
+   120,
+   119,
+   133,
+   110
+  ],
+  "g1-add-three-1-digit-numbers": [
+   118,
+   121,
+   136,
+   140
+  ],
+  "g1-add-two-2-digit-numbers-across-a-10": [
+   244,
+   245,
+   247,
+   251
+  ],
+  "g1-add-two-2-digit-numbers-not-across-a-10": [
+   241,
+   242,
+   243,
+   246
+  ],
+  "g1-block-diagrams": [
+   303,
+   304,
+   305
+  ],
+  "g1-bonds-to-10": [
+   52,
+   55,
+   44,
+   75
+  ],
+  "g1-bonds-to-100-tens": [
+   227
+  ],
+  "g1-calculate-with-money": [
+   289
+  ],
+  "g1-compare-amounts-of-money": [
+   290,
+   291
+  ],
+  "g1-compare-lengths-and-heights": [
+   252,
+   254,
+   255
+  ],
+  "g1-compare-mass": [
+   256,
+   258
+  ],
+  "g1-compare-number-sentences": [
+   198,
+   194,
+   196,
+   199
+  ],
+  "g1-compare-numbers": [
+   220,
+   216,
+   217,
+   221
+  ],
+  "g1-compare-objects": [
+   35,
+   36,
+   37,
+   38
+  ],
+  "g1-compare-volume-and-capacity": [
+   257,
+   258
+  ],
+  "g1-compose-and-recompose-shapes": [
+   323,
+   324,
+   337,
+   338
+  ],
+  "g1-count-edges-on-3d-shapes": [
+   331
+  ],
+  "g1-count-faces-on-3d-shapes": [
+   332,
+   333,
+   330
+  ],
+  "g1-count-in-2s-5s-and-10s": [
+   25,
+   32,
+   26,
+   28
+  ],
+  "g1-count-money-pence-us-dollars-cents": [
+   285,
+   284,
+   283,
+   282
+  ],
+  "g1-count-objects-to-100-by-making-10s": [
+   3,
+   4,
+   34
+  ],
+  "g1-count-on-to-120": [
+   15,
+   13,
+   17,
+   11
+  ],
+  "g1-count-sides-on-2d-shapes": [
+   314,
+   315
+  ],
+  "g1-count-vertices-on-2d-shapes": [
+   314,
+   315
+  ],
+  "g1-count-vertices-on-3d-shapes": [
+   330,
+   331
+  ],
+  "g1-doubling-and-halving": [
+   112,
+   113,
+   114,
+   151
+  ],
+  "g1-draw-pictograms-1-1": [
+   292,
+   293,
+   295,
+   301
+  ],
+  "g1-equal-and-unequal-parts": [
+   344,
+   345
+  ],
+  "g1-fact-families-addition-and-subtraction-bonds-within-20": [
+   86,
+   142,
+   169,
+   135
+  ],
+  "g1-flexibly-partition-numbers-to-100": [
+   213,
+   214,
+   215
+  ],
+  "g1-four-operations-with-lengths-and-heights": [
+   265
+  ],
+  "g1-hours-in-a-day": [
+   276,
+   277,
+   278,
+   279
+  ],
+  "g1-interpret-pictograms-1-1": [
+   294,
+   302
+  ],
+  "g1-make-patterns-with-2d-and-3d-shapes": [
+   306,
+   307
+  ],
+  "g1-make-tally-charts": [
+   296,
+   297,
+   298
+  ],
+  "g1-make-the-same-amount-us-dollars-cents": [
+   286,
+   287,
+   288
+  ],
+  "g1-measure-in-centimetres": [
+   259,
+   260,
+   261
+  ],
+  "g1-missing-number-problems": [
+   204,
+   205,
+   202,
+   203
+  ],
+  "g1-numbers-to-20": [
+   0,
+   1,
+   2,
+   206
+  ],
+  "g1-o-clock-and-half-past": [
+   269,
+   270,
+   271,
+   266
+  ],
+  "g1-order-lengths-and-heights": [
+   253
+  ],
+  "g1-order-objects-and-numbers": [
+   223,
+   224
+  ],
+  "g1-partition-numbers-to-100": [
+   212,
+   230,
+   231,
+   210
+  ],
+  "g1-recognise-2d-and-3d-shapes": [
+   312,
+   329,
+   311,
+   326
+  ],
+  "g1-recognise-a-half": [
+   346,
+   349,
+   348,
+   351
+  ],
+  "g1-recognise-a-quarter": [
+   347,
+   350,
+   348,
+   351
+  ],
+  "g1-recognise-a-third": [
+   345
+  ],
+  "g1-recognise-tens-and-ones": [
+   208,
+   209,
+   210,
+   211
+  ],
+  "g1-related-facts": [
+   228,
+   229,
+   227
+  ],
+  "g1-solve-one-step-word-problems-within-20-using-bar-models": [
+   186,
+   137,
+   166,
+   171
+  ],
+  "g1-sort-2d-shapes": [
+   316,
+   320,
+   321,
+   342
+  ],
+  "g1-sort-3d-shapes": [
+   334,
+   336,
+   343
+  ],
+  "g1-subtract-across-10": [
+   147,
+   150,
+   146,
+   164
+  ],
+  "g1-subtract-from-a-10": [
+   145
+  ],
+  "g1-tables": [
+   299,
+   300,
+   301,
+   302
+  ],
+  "g1-tell-time-to-the-hour": [
+   267,
+   268,
+   273,
+   266
+  ],
+  "g1-use-a-place-value-chart": [
+   211
+  ],
+  "g1-write-numbers-to-100-in-expanded-form": [
+   230,
+   231
+  ],
+  "g1-write-numbers-to-100-in-words": [
+   19,
+   20
+  ]
+ }
+}

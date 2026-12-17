@@ -1,0 +1,719 @@
+{
+ "code": {
+  "K.MD.B.3": "counting-place-value",
+  "M.EE.K.MD.3": "counting-place-value",
+  "K.CC.C.6": "counting-place-value",
+  "M.EE.K.CC.7": "counting-place-value",
+  "K.CC.B.4": "counting-place-value",
+  "K.CC.B.5": "counting-place-value",
+  "M.EE.K.CC.4": "counting-place-value",
+  "M.EE.K.CC.6": "counting-place-value",
+  "K.CC.A.3": "counting-place-value",
+  "K.OA.A.3": "counting-place-value",
+  "M.EE.1.NBT.6": "counting-place-value",
+  "M.EE.2.OA.3": "multiplication-division-operations",
+  "K.OA.A.1": "addition-subtraction",
+  "M.EE.K.OA.1": "addition-subtraction",
+  "K.OA.A.2": "addition-subtraction",
+  "K.CC.C.7": "counting-place-value",
+  "K.OA.A.4": "addition-subtraction",
+  "M.EE.1.NBT.2.a": "counting-place-value",
+  "K.NBT.A.1": "counting-place-value",
+  "K.CC.A.2": "counting-place-value",
+  "K.CC.A.1": "counting-place-value",
+  "M.EE.K.CC.1": "counting-place-value",
+  "2.NBT.A.3": "counting-place-value",
+  "M.EE.2.NBT.3": "counting-place-value",
+  "1.NBT.B.3": "counting-place-value",
+  "M.EE.1.NBT.3": "counting-place-value",
+  "1.NBT.A.1": "counting-place-value",
+  "M.EE.1.NBT.1.a": "counting-place-value",
+  "M.EE.1.NBT.1.b": "counting-place-value",
+  "1.NBT.B.2": "counting-place-value",
+  "M.EE.2.NBT.1": "counting-place-value",
+  "2.NBT.A.1": "counting-place-value",
+  "2.MD.B.6": "counting-place-value",
+  "M.EE.2.MD.6": "counting-place-value",
+  "2.NBT.A.2": "multiplication-division-operations",
+  "M.EE.2.NBT.2": "multiplication-division-operations",
+  "2.NBT.B.8": "addition-subtraction",
+  "M.EE.1.OA.5.a": "addition-subtraction",
+  "M.EE.1.OA.5.b": "addition-subtraction",
+  "2.NBT.A.4": "counting-place-value",
+  "M.EE.2.NBT.4": "counting-place-value",
+  "3.NBT.A.1": "counting-place-value",
+  "M.EE.3.NBT.1": "counting-place-value",
+  "4.NBT.A.3": "counting-place-value",
+  "M.EE.4.NBT.3": "counting-place-value",
+  "4.NBT.A.2": "counting-place-value",
+  "M.EE.4.NBT.2": "counting-place-value",
+  "4.NBT.A.1": "counting-place-value",
+  "5.NBT.A.2": "fractions-decimals-percentages",
+  "M.EE.5.NBT.2": "fractions-decimals-percentages",
+  "5.NBT.A.1": "counting-place-value",
+  "M.EE.5.NBT.1": "counting-place-value",
+  "4.NBT.B.5": "multiplication-division-operations",
+  "4.NBT.B.6": "multiplication-division-operations",
+  "M.EE.5.NBT.5": "multiplication-division-operations",
+  "M.EE.5.NBT.6": "multiplication-division-operations",
+  "1.OA.B.3": "addition-subtraction",
+  "1.OA.B.4": "addition-subtraction",
+  "K.OA.A.5": "addition-subtraction",
+  "1.OA.C.6": "addition-subtraction",
+  "1.OA.C.5": "addition-subtraction",
+  "1.OA.D.8": "addition-subtraction",
+  "M.EE.1.OA.1": "addition-subtraction",
+  "1.NBT.C.4": "addition-subtraction",
+  "1.NBT.C.6": "addition-subtraction",
+  "M.EE.1.NBT.4": "addition-subtraction",
+  "M.EE.3.OA.6": "multiplication-division-operations",
+  "1.OA.A.2": "addition-subtraction",
+  "M.EE.1.OA.2": "addition-subtraction",
+  "1.OA.A.1": "addition-subtraction",
+  "1.OA.D.7": "addition-subtraction",
+  "M.EE.1.OA.7": "addition-subtraction",
+  "1.NBT.C.5": "addition-subtraction",
+  "2.NBT.B.5": "addition-subtraction",
+  "M.EE.2.NBT.5": "addition-subtraction",
+  "2.NBT.B.7": "addition-subtraction",
+  "M.EE.2.NBT.7": "addition-subtraction",
+  "2.NBT.B.9": "addition-subtraction",
+  "3.NBT.A.2": "addition-subtraction",
+  "M.EE.3.NBT.2": "addition-subtraction",
+  "2.NBT.B.6": "addition-subtraction",
+  "M.EE.2.NBT.6": "addition-subtraction",
+  "2.OA.B.2": "addition-subtraction",
+  "3.OA.D.8": "addition-subtraction",
+  "M.EE.3.OA.7": "operations-algebra",
+  "4.NBT.B.4": "addition-subtraction",
+  "M.EE.4.NBT.4": "addition-subtraction",
+  "4.OA.A.3": "multiplication-division-operations",
+  "M.EE.4.OA.3": "multiplication-division-operations",
+  "2.OA.C.3": "multiplication-division-operations",
+  "3.OA.A.1": "multiplication-division-operations",
+  "3.OA.A.2": "multiplication-division-operations",
+  "M.EE.3.OA.1": "multiplication-division-operations",
+  "M.EE.3.OA.2": "multiplication-division-operations",
+  "2.OA.C.4": "multiplication-division-operations",
+  "M.EE.2.OA.4": "multiplication-division-operations",
+  "3.NBT.A.3": "multiplication-division-operations",
+  "M.EE.3.NBT.3": "multiplication-division-operations",
+  "3.OA.C.7": "multiplication-division-operations",
+  "3.OA.B.5": "multiplication-division-operations",
+  "4.OA.B.4": "multiplication-division-operations",
+  "M.EE.4.OA.4": "multiplication-division-operations",
+  "3.OA.B.6": "multiplication-division-operations",
+  "3.OA.D.9": "operations-algebra",
+  "M.EE.3.OA.8": "operations-algebra",
+  "3.OA.A.3": "multiplication-division-operations",
+  "3.OA.A.4": "multiplication-division-operations",
+  "4.OA.A.1": "multiplication-division-operations",
+  "M.EE.4.OA.1": "multiplication-division-operations",
+  "4.OA.A.2": "multiplication-division-operations",
+  "M.EE.4.OA.2": "multiplication-division-operations",
+  "5.NBT.B.5": "multiplication-division-operations",
+  "5.NBT.B.6": "multiplication-division-operations",
+  "5.NBT.B.7": "fractions-decimals-percentages",
+  "M.EE.5.NBT.7": "fractions-decimals-percentages",
+  "5.OA.A.2": "operations-algebra",
+  "K.G.B.6": "geometry",
+  "M.EE.3.G.2": "fractions-decimals-percentages",
+  "1.G.A.3": "fractions-decimals-percentages",
+  "M.EE.1.G.3": "fractions-decimals-percentages",
+  "2.G.A.2": "fractions-decimals-percentages",
+  "M.EE.4.MD.3": "measurement",
+  "2.G.A.3": "fractions-decimals-percentages",
+  "M.EE.3.NF.1": "fractions-decimals-percentages",
+  "3.NF.A.1": "fractions-decimals-percentages",
+  "3.NF.A.3.C": "fractions-decimals-percentages",
+  "3.NF.A.2": "fractions-decimals-percentages",
+  "3.NF.A.3.A": "fractions-decimals-percentages",
+  "M.EE.3.NF.2.a": "fractions-decimals-percentages",
+  "3.NF.A.3.B": "fractions-decimals-percentages",
+  "4.NF.A.1": "fractions-decimals-percentages",
+  "M.EE.4.NF.1.a": "fractions-decimals-percentages",
+  "3.NF.A.3.D": "fractions-decimals-percentages",
+  "4.NF.C.6": "fractions-decimals-percentages",
+  "4.NF.C.5": "fractions-decimals-percentages",
+  "5.NBT.A.3.A": "fractions-decimals-percentages",
+  "4.NF.C.7": "fractions-decimals-percentages",
+  "5.NBT.A.4": "fractions-decimals-percentages",
+  "M.EE.5.NBT.4": "fractions-decimals-percentages",
+  "4.NF.B.3": "fractions-decimals-percentages",
+  "4.NF.A.2": "fractions-decimals-percentages",
+  "M.EE.4.NF.2": "fractions-decimals-percentages",
+  "4.NF.B.3.b": "fractions-decimals-percentages",
+  "M.EE.5.NF.1": "fractions-decimals-percentages",
+  "4.NF.B.4": "fractions-decimals-percentages",
+  "5.NBT.A.3": "fractions-decimals-percentages",
+  "M.EE.5.NBT.3.a": "fractions-decimals-percentages",
+  "4.OA.C.5": "geometry",
+  "M.EE.4.OA.5": "geometry",
+  "5.NF.A.1": "fractions-decimals-percentages",
+  "5.NF.B.5": "operations-algebra",
+  "5.NF.B.5.A": "fractions-decimals-percentages",
+  "5.NF.B.5.B": "fractions-decimals-percentages",
+  "5.NF.A.2": "fractions-decimals-percentages",
+  "5.NF.B.4": "fractions-decimals-percentages",
+  "5.NF.B.4.B": "fractions-decimals-percentages",
+  "5.NF.B.7": "fractions-decimals-percentages",
+  "5.NF.B.6": "fractions-decimals-percentages",
+  "5.NF.B.7.B": "fractions-decimals-percentages",
+  "5.NF.B.7.C": "fractions-decimals-percentages",
+  "5.NF.B.3": "fractions-decimals-percentages",
+  "K.MD.A.2": "measurement",
+  "M.EE.K.MD.2": "measurement",
+  "1.MD.B.3": "measurement",
+  "M.EE.1.MD.3.a": "measurement",
+  "M.EE.1.MD.3.b": "measurement",
+  "M.EE.1.MD.3.c": "measurement",
+  "M.EE.1.MD.3.d": "measurement",
+  "K.MD.A.1": "measurement",
+  "M.EE.K.MD.1": "measurement",
+  "1.MD.A.2": "measurement",
+  "1.MD.A.1": "measurement",
+  "M.EE.1.MD.2": "measurement",
+  "M.EE.1.MD.1": "measurement",
+  "2.MD.A.4": "measurement",
+  "M.EE.2.MD.4": "measurement",
+  "2.MD.C.7": "measurement",
+  "M.EE.2.MD.7": "measurement",
+  "2.MD.A.1": "measurement",
+  "2.MD.A.2": "measurement",
+  "4.MD.A.1": "measurement",
+  "M.EE.2.MD.1": "measurement",
+  "M.EE.4.MD.1": "measurement",
+  "2.MD.B.5": "measurement",
+  "M.EE.2.MD.5": "measurement",
+  "2.MD.A.3": "measurement",
+  "M.EE.2.MD.3": "measurement",
+  "2.MD.D.9": "measurement",
+  "M.EE.2.MD.9": "measurement",
+  "2.MD.C.8": "measurement",
+  "M.EE.2.MD.8": "measurement",
+  "3.G.A.2": "measurement",
+  "3.MD.C.5": "measurement",
+  "3.MD.C.6": "measurement",
+  "3.MD.C.7": "measurement",
+  "3.MD.C.7.A": "measurement",
+  "3.MD.C.7.B": "measurement",
+  "3.MD.C.7.C": "measurement",
+  "3.MD.C.7.D": "measurement",
+  "3.MD.D.8": "measurement",
+  "M.EE.3.MD.4": "measurement",
+  "3.MD.A.2": "measurement",
+  "M.EE.3.MD.2": "measurement",
+  "3.MD.A.1": "measurement",
+  "M.EE.3.MD.1": "measurement",
+  "3.MD.B.4": "measurement",
+  "4.MD.A.2": "measurement",
+  "M.EE.4.MD.2": "measurement",
+  "4.MD.A.3": "measurement",
+  "4.MD.B.4": "measurement",
+  "M.EE.4.MD.4": "measurement",
+  "5.MD.A.1": "measurement",
+  "M.EE.5.MD.1.a": "measurement",
+  "5.MD.C.3": "measurement",
+  "5.MD.C.4": "measurement",
+  "M.EE.5.MD.3.a": "measurement",
+  "M.EE.5.MD.4": "measurement",
+  "5.MD.C.5": "measurement",
+  "5.MD.C.5.A": "measurement",
+  "5.MD.C.5.B": "measurement",
+  "M.EE.5.MD.5.a": "measurement",
+  "5.MD.C.5.C": "measurement",
+  "5.MD.B.2": "measurement",
+  "M.EE.5.MD.2": "measurement",
+  "K.G.A.2": "geometry",
+  "M.EE.K.G.2": "geometry",
+  "K.G.B.4": "geometry",
+  "K.G.A.1": "geometry",
+  "M.EE.1.G.1": "geometry",
+  "K.G.A.3": "geometry",
+  "M.EE.K.G.3": "geometry",
+  "K.G.B.5": "geometry",
+  "1.G.A.1": "geometry",
+  "2.G.A.1": "geometry",
+  "M.EE.2.G.1": "geometry",
+  "1.G.A.2": "geometry",
+  "M.EE.1.G.2": "geometry",
+  "3.G.A.1": "geometry",
+  "M.EE.3.G.1": "geometry",
+  "4.G.A.1": "geometry",
+  "M.EE.4.G.1": "geometry",
+  "4.MD.C.5": "geometry",
+  "M.EE.4.MD.5": "geometry",
+  "4.MD.C.6": "geometry",
+  "M.EE.4.MD.6": "geometry",
+  "4.G.A.2": "geometry",
+  "5.G.B.3": "geometry",
+  "M.EE.4.G.2": "geometry",
+  "M.EE.5.G.3": "geometry",
+  "4.G.A.3": "geometry",
+  "M.EE.4.G.3": "geometry",
+  "4.MD.C.7": "geometry",
+  "5.G.A.1": "geometry",
+  "5.G.A.2": "geometry",
+  "M.EE.5.G.1": "geometry",
+  "M.EE.5.G.2": "geometry",
+  "5.G.B.4": "geometry",
+  "M.EE.5.G.4": "geometry",
+  "1.MD.C.4": "statistics-data",
+  "M.EE.1.MD.4": "statistics-data",
+  "2.MD.D.10": "statistics-data",
+  "M.EE.2.MD.10": "statistics-data",
+  "3.MD.B.3": "statistics-data",
+  "M.EE.3.MD.3": "statistics-data",
+  "2.OA.A.1": "operations-algebra",
+  "5.OA.A.1": "operations-algebra",
+  "5.OA.B.3": "operations-algebra",
+  "M.EE.5.OA.3": "operations-algebra",
+  "5.NBT.A.3.B": "operations-algebra"
+ },
+ "split": {
+  "K.MD.B.3": {
+   "counting-place-value": 7,
+   "measurement": 1
+  },
+  "M.EE.K.MD.3": {
+   "counting-place-value": 7,
+   "measurement": 1
+  },
+  "K.CC.B.4": {
+   "counting-place-value": 16,
+   "geometry": 1
+  },
+  "K.CC.B.5": {
+   "counting-place-value": 22,
+   "multiplication-division-operations": 3,
+   "measurement": 1
+  },
+  "M.EE.K.CC.4": {
+   "counting-place-value": 16,
+   "geometry": 1
+  },
+  "M.EE.K.CC.6": {
+   "counting-place-value": 22,
+   "multiplication-division-operations": 3,
+   "measurement": 1
+  },
+  "K.OA.A.3": {
+   "counting-place-value": 13,
+   "addition-subtraction": 5,
+   "multiplication-division-operations": 1
+  },
+  "M.EE.1.NBT.6": {
+   "counting-place-value": 6,
+   "addition-subtraction": 6
+  },
+  "M.EE.2.OA.3": {
+   "counting-place-value": 2,
+   "multiplication-division-operations": 5
+  },
+  "K.OA.A.1": {
+   "counting-place-value": 6,
+   "addition-subtraction": 17,
+   "multiplication-division-operations": 3
+  },
+  "M.EE.K.OA.1": {
+   "counting-place-value": 6,
+   "addition-subtraction": 21,
+   "multiplication-division-operations": 3
+  },
+  "K.OA.A.2": {
+   "counting-place-value": 1,
+   "addition-subtraction": 9
+  },
+  "K.OA.A.4": {
+   "counting-place-value": 2,
+   "addition-subtraction": 3
+  },
+  "M.EE.1.NBT.2.a": {
+   "counting-place-value": 13,
+   "addition-subtraction": 3
+  },
+  "K.CC.A.2": {
+   "counting-place-value": 9,
+   "addition-subtraction": 1
+  },
+  "K.CC.A.1": {
+   "counting-place-value": 7,
+   "multiplication-division-operations": 1,
+   "measurement": 1
+  },
+  "M.EE.K.CC.1": {
+   "counting-place-value": 9,
+   "multiplication-division-operations": 1,
+   "measurement": 1
+  },
+  "1.NBT.B.2": {
+   "counting-place-value": 11,
+   "addition-subtraction": 1
+  },
+  "2.MD.B.6": {
+   "counting-place-value": 7,
+   "measurement": 1
+  },
+  "M.EE.2.MD.6": {
+   "counting-place-value": 7,
+   "measurement": 1
+  },
+  "2.NBT.A.2": {
+   "counting-place-value": 2,
+   "multiplication-division-operations": 3
+  },
+  "M.EE.2.NBT.2": {
+   "counting-place-value": 2,
+   "multiplication-division-operations": 3
+  },
+  "2.NBT.B.8": {
+   "counting-place-value": 1,
+   "addition-subtraction": 3
+  },
+  "M.EE.1.OA.5.a": {
+   "counting-place-value": 2,
+   "addition-subtraction": 4
+  },
+  "M.EE.1.OA.5.b": {
+   "counting-place-value": 2,
+   "addition-subtraction": 4
+  },
+  "3.NBT.A.1": {
+   "counting-place-value": 3,
+   "addition-subtraction": 1,
+   "measurement": 1
+  },
+  "M.EE.3.NBT.1": {
+   "counting-place-value": 3,
+   "addition-subtraction": 1,
+   "measurement": 1
+  },
+  "4.NBT.A.3": {
+   "counting-place-value": 5,
+   "addition-subtraction": 1,
+   "multiplication-division-operations": 1
+  },
+  "M.EE.4.NBT.3": {
+   "counting-place-value": 5,
+   "addition-subtraction": 1,
+   "multiplication-division-operations": 1
+  },
+  "4.NBT.A.1": {
+   "counting-place-value": 4,
+   "multiplication-division-operations": 2,
+   "fractions-decimals-percentages": 3
+  },
+  "5.NBT.A.2": {
+   "counting-place-value": 2,
+   "multiplication-division-operations": 2,
+   "fractions-decimals-percentages": 5
+  },
+  "M.EE.5.NBT.2": {
+   "counting-place-value": 2,
+   "multiplication-division-operations": 2,
+   "fractions-decimals-percentages": 5
+  },
+  "5.NBT.A.1": {
+   "counting-place-value": 7,
+   "fractions-decimals-percentages": 3
+  },
+  "M.EE.5.NBT.1": {
+   "counting-place-value": 7,
+   "fractions-decimals-percentages": 3
+  },
+  "4.NBT.B.5": {
+   "counting-place-value": 1,
+   "multiplication-division-operations": 3
+  },
+  "4.NBT.B.6": {
+   "counting-place-value": 1,
+   "multiplication-division-operations": 6
+  },
+  "M.EE.5.NBT.5": {
+   "counting-place-value": 1,
+   "multiplication-division-operations": 5
+  },
+  "M.EE.5.NBT.6": {
+   "counting-place-value": 1,
+   "multiplication-division-operations": 14,
+   "fractions-decimals-percentages": 5
+  },
+  "1.OA.C.6": {
+   "addition-subtraction": 7,
+   "multiplication-division-operations": 1
+  },
+  "M.EE.1.OA.1": {
+   "addition-subtraction": 3,
+   "measurement": 1
+  },
+  "M.EE.3.OA.6": {
+   "addition-subtraction": 2,
+   "multiplication-division-operations": 14,
+   "operations-algebra": 1
+  },
+  "1.OA.A.1": {
+   "addition-subtraction": 2,
+   "measurement": 1
+  },
+  "2.NBT.B.5": {
+   "addition-subtraction": 8,
+   "measurement": 1
+  },
+  "M.EE.2.NBT.5": {
+   "addition-subtraction": 8,
+   "measurement": 1
+  },
+  "3.OA.D.8": {
+   "addition-subtraction": 1,
+   "multiplication-division-operations": 1,
+   "measurement": 1,
+   "operations-algebra": 1
+  },
+  "M.EE.3.OA.7": {
+   "addition-subtraction": 1,
+   "multiplication-division-operations": 1,
+   "measurement": 1,
+   "operations-algebra": 3
+  },
+  "4.NBT.B.4": {
+   "addition-subtraction": 7,
+   "multiplication-division-operations": 1,
+   "fractions-decimals-percentages": 7
+  },
+  "M.EE.4.NBT.4": {
+   "addition-subtraction": 7,
+   "multiplication-division-operations": 1,
+   "fractions-decimals-percentages": 7
+  },
+  "4.OA.A.3": {
+   "addition-subtraction": 2,
+   "multiplication-division-operations": 4,
+   "statistics-data": 2,
+   "operations-algebra": 2
+  },
+  "M.EE.4.OA.3": {
+   "addition-subtraction": 2,
+   "multiplication-division-operations": 4,
+   "statistics-data": 2,
+   "operations-algebra": 2
+  },
+  "3.OA.C.7": {
+   "multiplication-division-operations": 14,
+   "operations-algebra": 1
+  },
+  "3.OA.B.5": {
+   "multiplication-division-operations": 12,
+   "operations-algebra": 1
+  },
+  "4.OA.B.4": {
+   "multiplication-division-operations": 10,
+   "operations-algebra": 1
+  },
+  "M.EE.4.OA.4": {
+   "multiplication-division-operations": 15,
+   "operations-algebra": 2
+  },
+  "3.OA.D.9": {
+   "multiplication-division-operations": 1,
+   "operations-algebra": 2
+  },
+  "M.EE.3.OA.8": {
+   "multiplication-division-operations": 1,
+   "fractions-decimals-percentages": 1,
+   "operations-algebra": 2
+  },
+  "4.OA.A.2": {
+   "multiplication-division-operations": 2,
+   "operations-algebra": 1
+  },
+  "M.EE.4.OA.2": {
+   "multiplication-division-operations": 2,
+   "operations-algebra": 1
+  },
+  "5.NBT.B.7": {
+   "multiplication-division-operations": 1,
+   "fractions-decimals-percentages": 14,
+   "operations-algebra": 2
+  },
+  "M.EE.5.NBT.7": {
+   "multiplication-division-operations": 1,
+   "fractions-decimals-percentages": 22,
+   "operations-algebra": 2
+  },
+  "5.OA.A.2": {
+   "multiplication-division-operations": 1,
+   "operations-algebra": 3
+  },
+  "K.G.B.6": {
+   "fractions-decimals-percentages": 1,
+   "geometry": 7
+  },
+  "M.EE.3.G.2": {
+   "fractions-decimals-percentages": 1,
+   "measurement": 1
+  },
+  "M.EE.1.G.3": {
+   "fractions-decimals-percentages": 9,
+   "geometry": 7
+  },
+  "2.G.A.2": {
+   "fractions-decimals-percentages": 1,
+   "measurement": 1
+  },
+  "M.EE.4.MD.3": {
+   "fractions-decimals-percentages": 1,
+   "measurement": 13
+  },
+  "4.NF.C.6": {
+   "fractions-decimals-percentages": 19,
+   "measurement": 1
+  },
+  "4.OA.C.5": {
+   "fractions-decimals-percentages": 1,
+   "geometry": 9,
+   "operations-algebra": 5
+  },
+  "M.EE.4.OA.5": {
+   "fractions-decimals-percentages": 1,
+   "geometry": 9,
+   "operations-algebra": 5
+  },
+  "5.NF.B.5": {
+   "fractions-decimals-percentages": 1,
+   "operations-algebra": 2
+  },
+  "5.NF.B.6": {
+   "fractions-decimals-percentages": 1,
+   "operations-algebra": 1
+  },
+  "2.MD.A.1": {
+   "measurement": 4,
+   "geometry": 1
+  },
+  "M.EE.2.MD.1": {
+   "measurement": 4,
+   "geometry": 1
+  },
+  "M.EE.3.MD.4": {
+   "measurement": 12,
+   "geometry": 1
+  },
+  "3.MD.B.4": {
+   "measurement": 2,
+   "geometry": 1
+  },
+  "4.MD.A.2": {
+   "measurement": 7,
+   "statistics-data": 1
+  },
+  "M.EE.4.MD.2": {
+   "measurement": 7,
+   "statistics-data": 1
+  },
+  "5.MD.A.1": {
+   "measurement": 7,
+   "operations-algebra": 1
+  },
+  "M.EE.5.MD.1.a": {
+   "measurement": 7,
+   "operations-algebra": 1
+  },
+  "5.MD.C.5": {
+   "measurement": 2,
+   "operations-algebra": 1
+  },
+  "M.EE.5.MD.5.a": {
+   "measurement": 2,
+   "operations-algebra": 1
+  },
+  "5.MD.B.2": {
+   "measurement": 1,
+   "statistics-data": 1,
+   "operations-algebra": 1
+  },
+  "M.EE.5.MD.2": {
+   "measurement": 1,
+   "statistics-data": 1,
+   "operations-algebra": 1
+  },
+  "5.G.B.3": {
+   "geometry": 2,
+   "operations-algebra": 1
+  },
+  "M.EE.5.G.3": {
+   "geometry": 2,
+   "operations-algebra": 1
+  },
+  "5.G.A.2": {
+   "geometry": 1,
+   "statistics-data": 1
+  },
+  "M.EE.5.G.2": {
+   "geometry": 1,
+   "statistics-data": 1
+  }
+ },
+ "pk": {
+  "counting-place-value": {
+   "K.MD.B.3": 6,
+   "K.CC.C.6": 2,
+   "K.CC.B.4": 10,
+   "K.CC.B.5": 19,
+   "K.CC.A.3": 6,
+   "K.OA.A.3": 13,
+   "K.OA.A.1": 6,
+   "K.OA.A.2": 1,
+   "K.CC.C.7": 1,
+   "K.OA.A.4": 2,
+   "K.NBT.A.1": 2,
+   "K.CC.A.2": 3,
+   "K.CC.A.1": 2
+  },
+  "addition-subtraction": {
+   "K.OA.A.1": 4,
+   "K.OA.A.2": 4
+  },
+  "multiplication-division-operations": {
+   "K.CC.B.5": 3,
+   "K.OA.A.1": 2,
+   "K.OA.A.3": 1
+  },
+  "measurement": {
+   "K.MD.A.2": 8,
+   "1.MD.B.3": 3,
+   "K.MD.A.1": 3
+  },
+  "geometry": {
+   "4.OA.C.5": 9,
+   "K.G.A.2": 4,
+   "K.G.B.4": 5,
+   "K.G.A.1": 10,
+   "K.G.B.6": 6,
+   "K.G.A.3": 3,
+   "K.G.B.5": 1
+  },
+  "operations-algebra": {
+   "4.OA.C.5": 2
+  }
+ },
+ "names": {
+  "counting-place-value": "Counting and Place Value",
+  "addition-subtraction": "Addition and Subtraction",
+  "multiplication-division-operations": "Multiplication and Division",
+  "fractions-decimals-percentages": "Fractions, Decimals and Percentages",
+  "measurement": "Measurement",
+  "geometry": "Geometry",
+  "statistics-data": "Statistics and Data",
+  "operations-algebra": "Operations and Algebra"
+ },
+ "order": [
+  "counting-place-value",
+  "addition-subtraction",
+  "multiplication-division-operations",
+  "fractions-decimals-percentages",
+  "measurement",
+  "geometry",
+  "statistics-data",
+  "operations-algebra"
+ ]
+}
