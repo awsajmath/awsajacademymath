@@ -35,7 +35,8 @@ const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', '
   'doublenumberline', 'objects', 'mixedfrac', 'compare', 'fractionlines', 'gridmap',
   'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'storymat', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
   'jug', 'barchart', 'scale', 'sorter', 'ruletable', 'turns', 'tally', 'patternmaker', 'factorpairs', 'position', 'volume', 'dice',
-  'functionmachine', 'calendar', 'lineplot', 'timer', 'sortcircles', 'walkedge', 'fracamount', 'rodtrain'];
+  'functionmachine', 'calendar', 'lineplot', 'timer', 'sortcircles', 'walkedge', 'fracamount', 'rodtrain',
+  'ordercards', 'placescene', 'numeralwrite', 'expression', 'roman', 'pour', 'pourfill', 'shapehunt', 'topview', 'actionpattern', 'shapepicture', 'equationbalance', 'linegraph', 'pvslide'];
 // a problem for each tool (Show steps, screenshots)
 const PROB = {
   fractionbar: { k: 'fractionbar', den: 4, shaded: '?', answer: 3 }, numberline: { k: 'numberline', from: 0, to: 10, jumps: [[2, 5, '?'], [5, 9, '?']], answer: 9 },
@@ -66,6 +67,20 @@ const PROB = {
   walkedge: { k: 'walkedge', sides: [7, 5, 5, 3, 12, 8], units: 'cm', show: 'perimeter' },
   fracamount: { k: 'fracamount', total: 200, num: 3, den: 5, answer: 120 },
   rodtrain: { k: 'rodtrain', rods: [2, 4], trains: [[2, 2]] },
+  ordercards: { k: 'ordercards', cards: ['wake up', 'school', 'lunch', 'bed'], slots: ['First', 'Then', 'Next', 'Last'] },
+  placescene: { k: 'placescene', scene: 'classroom', ask: 'Is the star left of or right of the tree?', hide: true },
+  numeralwrite: { k: 'numeralwrite', n: 6, show_amount: true },
+  expression: { k: 'expression', expr: '4 + 3 × 5' },
+  roman: { k: 'roman', n: 14 },
+  pour: { k: 'pour', containers: ['glass', 'glass'], levels: [1, 0], mode: 'pour' },
+  pourfill: { k: 'pourfill', container: 'glass', cups: 1, unit: 'cup', answer: 1 },
+  shapehunt: { k: 'shapehunt', mode: '3d', shapes: ['sphere', 'cube', 'cone'], objects: ['ball', 'dice', 'party hat'] },
+  topview: { k: 'topview', items: [[1, 1, 'table'], [1, 1, 'plate'], [2, 1, 'plate']], cols: 3, rows: 3, view: 'both' },
+  actionpattern: { k: 'actionpattern', pattern: 'AB', actions: ['clap', 'stamp'], repeats: 2 },
+  shapepicture: { k: 'shapepicture', picture: 'house', mode: 'describe' },
+  equationbalance: { k: 'equationbalance', left: '14 − 5', right: '14 + 5', show: 'cubes' },
+  linegraph: { k: 'linegraph', xs: [0, 1, 2, 3, 4], ys: [0, 2, 4, 6, 8] },
+  pvslide: { k: 'pvslide', n: 28, op: '×', by: 10 },
   sortcircles: { k: 'sortcircles', rules: ['multiple of 2', 'multiple of 3'], items: [2, 3, 4, 6, 8, 9, 10, 12], type: 'venn' },
   patternblocks: {"k": "patternblocks", "outline": "hexagon", "pieces": ["rhombus", "rhombus", "rhombus"], "hideCount": true, "answer": 3},
   shapes3d: {"k": "shapes3d", "shape": "cube", "ask": "faces", "answer": 6},
