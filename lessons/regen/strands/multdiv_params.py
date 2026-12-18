@@ -973,3 +973,57 @@ def _units(text):
 
 
 ROUND3["multdiv_units"] = _units
+
+
+def _circlex(text):
+    """Circle all that match: the options (lettered or not), the target in the words, or the options' own sentences."""
+    head, frame = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    ex = _EXPR5
+    tgt = None
+    m = re.search(r"(?:product of|an answer of|that equal|that are equal to|divisions that equal|facts that equal) (" + _NUM5 + r")\.", head)
+    if m:
+        tgt = [_F(m.group(1).replace(",", ""))]
+    m2 = re.search(r"ways that find (" + ex + r")\.", head)
+    if m2:
+        tgt = _side5(m2.group(1))
+    eq = 1 if re.search(r"Circle all that are true\.|Which facts are true\?", head) else 0
+    body = re.sub(r"(?:^| )[a-d]\) ", " ", " " + frame).strip()
+    if eq:
+        sents = re.findall("(" + ex + r") = (" + _NUM5 + ")", body)
+        rows = [[_side5(a), _side5(b)] for a, b in sents]
+        if re.sub("(" + ex + r") = (" + _NUM5 + ")", "", body).strip():
+            return {}
+    else:
+        if tgt is None:
+            return {}
+        opts = re.findall(ex, body)
+        if re.sub(ex, "", body).strip():
+            return {}
+        rows = [[_side5(o), list(tgt)] for o in opts]
+    if not 3 <= len(rows) <= 4 or any(not a or not b for a, b in rows):
+        return {}
+    lead = re.sub(r" Circle all that apply\.", "", head)
+    extra = None
+    if m2 and len(tgt) == 3 and tgt[1] == "÷" and tgt[2] and (tgt[0] / tgt[2]).denominator == 1:
+        extra = [[tgt[2], "×", tgt[0] / tgt[2]], [tgt[0]]]  # the dividend stays a multiple of the divisor
+    M = _model5(rows + ([extra] if extra else []), lead)
+    if not M:
+        return {}
+    if extra:
+        M["tpl"] = " / ".join(M["tpl"].split(" / ")[:-1])
+    tf = "".join("T" if _ev5(a) == _ev5(b) else "F" for a, b in rows)
+    if "T" not in tf or "F" not in tf:
+        return {}
+    off = []
+    if eq:
+        allnums = [t for row in rows for side in row for t in side if not isinstance(t, str)]
+        for i, (a, b) in enumerate(rows):
+            if len(b) == 1 and b[0] in M["name"] and allnums.count(b[0]) == 1:
+                k = b[0] - _ev5(a)
+                off.append("%d:%s" % (i, ("-" if k < 0 else "") + _dstr5(abs(k))))
+        gone = {M["name"][rows[int(o.split(":")[0])][1][0]] for o in off}
+        M["cons"] = ";".join(c for c in M["cons"].split(";") if c and not (set(re.findall(r"[a-j]", c)) & gone))
+    return {"tpl": M["tpl"], "cls": M["cls"], "cons": M["cons"], "cxl": M["lead"], "tf": tf, "off": ",".join(off), "eq": eq, "c": 0}
+
+
+ROUND3["multdiv_circlex"] = _circlex

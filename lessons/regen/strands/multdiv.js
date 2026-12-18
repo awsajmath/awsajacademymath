@@ -2725,6 +2725,54 @@
       };
     }
   };
+  // ------------------------------------------------------------------------ multdiv_circlex (round 4b)
+  // Circle all the calculations that equal a number (or that find a division, or that are true). The lines template:
+  // each option is a row "option = target" (params.eq 1: the rows are the lesson's own number sentences, shown whole);
+  // params.tf says which rows are right in the lesson; the answer is the letters of the right options. params.cxl is the
+  // lesson's instruction (not params.lead: the engine would put it in place of the prompt and drop 'Write the letters.').
+  var CX_DEF = {
+    G2: { tpl: 'a × 2 = c / 2 × a = c / d × 2 = c', cls: 'a:1:0,c:3:0,d:1:0', cons: 'a*2=c', tf: 'TTF', off: '', lead: 'Circle all that equal {c}.' },
+    G3: { tpl: 'a × b = c / b × a = c / d × b = c', cls: 'a:1:0,b:2:0,c:3:0,d:1:0', cons: 'a*b=c', tf: 'TTF', off: '', lead: 'Circle all the facts that equal {c}.' },
+    G4: { tpl: 'b ÷ 10 = a / c ÷ 100 = a / c ÷ 10 = a', cls: 'a:3:1,b:3:2,c:3:3', cons: 'a*10=b;a*100=c;b*10=c', tf: 'TTF', off: '', lead: 'Circle all that equal {a}.' },
+    G5: { tpl: 'h ÷ b ÷ b = h ÷ f / h ÷ d ÷ d = h ÷ f / h ÷ c ÷ a = h ÷ f / h ÷ e ÷ b = h ÷ f', cls: 'a:0:0,b:1:0,c:1:0,d:3:0,e:0:1,f:3:0,g:3:0,h:5:0', cons: '3*b=d;2*c=d;2*d=f;a*c=f;b*b=f;f*g=h', tf: 'TFTF', off: '', lead: 'Circle all the ways that find {h} ÷ {f}.' }
+  };
+  // the letters on a writing line: 'a, c' (the usual way) or 'a and c' / 'a, b and d'
+  function andList5(L) { var w = [L.join(', ')]; if (L.length > 1) w.push(L.slice(0, -1).join(', ') + ' and ' + L[L.length - 1]); return w; }
+  function cxSpec5(P) { var S = P.tpl ? Object.assign({}, P, { lead: P.cxl || '' }) : (CX_DEF[P.grade] || CX_DEF.G3); var spec = lnSpec5(S); spec.tf = String(S.tf || ''); return spec; }
+  D.multdiv_circlex = {
+    label: 'Circle all the calculations that match', grades: ['G2', 'G3', 'G4', 'G5'],
+    tiers: function (P) {
+      var spec = cxSpec5(P), out = [];
+      if (spec.top > 0 && tfOk5(spec, -1) >= 2) out.push({ c: -1, simple: 1 });
+      out.push({ c: 0 });
+      if (spec.top < 6 && tfOk5(spec, 1) >= 2) out.push({ c: 1 });
+      return out;
+    },
+    defaultTier: function (P) { return this.tiers(P).findIndex(function (t) { return t.c === 0; }); },
+    pick: function (r, t, P) {
+      var spec = cxSpec5(P);
+      for (var i = 0; i < 4; i++) {
+        var g = tfTry5(r, spec, i < 3 ? (t.c || 0) : 0);
+        if (g && g.rows.some(function (x) { return x.truth; }) && g.rows.some(function (x) { return !x.truth; })) return { val: g.val };
+      }
+      throw new Error('multdiv_circlex: no numbers for ' + spec.S.tpl);
+    },
+    build: function (v, P) {
+      var spec = cxSpec5(P), val = v.val, rows = tfRows5(spec, val), L = 'abcd';
+      var opts = spec.lines.map(function (row) { var sd = P.eq ? row : [row[0]]; return sd.map(function (x) { return x.map(function (t) { return lnShow5(t, val); }).join(' '); }).join(' = '); });
+      var right = []; rows.forEach(function (x, i) { if (x.truth) right.push(L[i]); });
+      var lead = String(spec.lead).replace(/\{([a-j])\}/g, function (m0, k) { return val[k] ? qstr5(val[k]) : m0; }).trim();
+      var work = rows.map(function (x, i) { return L[i] + ': ' + qstr5(x.l) + (P.eq ? (x.truth ? ' (true)' : ' (not ' + qstr5(x.r) + ')') : ''); });
+      return {
+        prompt: (lead || 'Circle all that match.') + ' Write the letters.', frame: opts.map(function (o, i) { return L[i] + ') ' + o; }).join('\n'), picture: '',
+        ans: right, join: ', ', leak: 'joined', line: andList5(right),
+        steps: [{ text: 'Work out each one.', change: work.join('; '), say: 'Work out each card first.' },
+          { text: 'Circle the ones that match.', change: right.join(', '), say: 'Write the letters: ' + right.join(', ') + '.' }],
+        mistake: 'Circling a card that looks close but does not match (' + opts[rows.findIndex(function (x) { return !x.truth; })] + ').',
+        meta: { max: Math.max.apply(null, Object.keys(val).map(function (k) { return val[k].n / val[k].d; })) }
+      };
+    }
+  };
   // ======================================================================== ROUND 4 END
 
   Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });

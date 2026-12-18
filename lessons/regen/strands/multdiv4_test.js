@@ -239,6 +239,44 @@ module.exports = { strand: 'multdiv4', solve, params, pages, names: ['Tiny'] };
     { tpl: 'a × 100 = B', cls: 'a:3:-1', cons: '', lead: '', blk: 'i3', dis: 'p:-1,p:1', at: 1, let: 0, c: 0, grades: ['G5'] }];
 }
 
+// ---- round 4b: multdiv_circlex (circle all the cards that match)
+{
+  const ev = (s) => {
+    const t = s.trim().split(' ').map((x) => (/^[×÷+−]$/.test(x) ? x : N(x)));
+    const terms = []; const ops = []; let cur = t[0];
+    for (let j = 1; j < t.length; j += 2) { const o = t[j], x = t[j + 1]; if (o === '×') cur *= x; else if (o === '÷') cur /= x; else { terms.push(cur); ops.push(o); cur = x; } }
+    terms.push(cur); let v = terms[0]; ops.forEach((o, k) => { v = o === '+' ? v + terms[k + 1] : v - terms[k + 1]; }); return v;
+  };
+  const near = (a, b) => Math.abs(a - b) < 1e-7 * Math.max(1, Math.abs(b));
+  const lv = (x) => { let s = String(+(+x).toFixed(6)).replace('.', '').replace(/^0+/, '').replace(/0+$/, ''); const m = +s; return m <= 1 ? -1 : m <= 5 ? 0 : m <= 9 ? 1 : m <= 12 ? 2 : m <= 99 ? 3 : m <= 999 ? 4 : m <= 9999 ? 5 : 6; };
+  const EX = '[\\d,.]*\\d(?: [×÷+−] [\\d,.]*\\d)*';
+  module.exports.solve.multdiv_circlex = function (p, H) {
+    const pr = String(p.prompt), lines = String(p.frame).split('\n');
+    H.ok(/ Write the letters\.$/.test(pr), 'multdiv_circlex: asks for letters');
+    let tgt = null, m;
+    if ((m = new RegExp('(?:product of|an answer of|equal|equal to) (' + EX + ')\\.').exec(pr))) tgt = ev(m[1]);
+    if ((m = new RegExp('ways that find (' + EX + ')\\.').exec(pr))) tgt = ev(m[1]);
+    const right = [];
+    lines.forEach((ln, i) => {
+      m = /^([a-d])\) (.*)$/.exec(ln); H.ok(m && m[1] === 'abcd'[i], 'multdiv_circlex: lettered cards');
+      const parts = m[2].split(' = ');
+      let ok;
+      if (parts.length === 2) ok = near(ev(parts[0]), ev(parts[1]));
+      else { H.ok(tgt != null, 'multdiv_circlex: a target in the question'); ok = near(ev(parts[0]), tgt); }
+      if (ok) right.push(m[1]);
+    });
+    H.ok(right.length >= 1 && right.length < lines.length, 'multdiv_circlex: some right, some wrong');
+    const nums = (pr + ' ' + lines.map((l) => l.slice(3)).join(' ')).match(/\d[\d,]*(?:\.\d+)?/g) || [];
+    const want = right.join(',');
+    const value = (a) => String(a).replace(/ and /g, ', ').split(', ').map((x) => x.trim()).sort().join(',') === want;
+    return { answer: [right.join(', ')], value, score: [Math.max(-1, ...nums.map((x) => lv(N(x))))] };
+  };
+  module.exports.params.multdiv_circlex = [{},
+    { tpl: 'a × b = c / b × a = c / a × d = c / e × b = c', cls: 'a:1:0,b:2:0,c:3:0,d:1:0,e:0:0', cons: 'a*b=c', cxl: 'Circle all the facts with a product of {c}.', tf: 'TTFF', off: '', eq: 0, c: 0, grades: ['G3'] },
+    { tpl: 'e × a = f / f ÷ b = d / b × g = f / i ÷ a = h', cls: 'a:0:0,b:1:0,c:3:0,d:0:1,e:1:1,f:3:1,g:0:2,h:1:2,i:3:2', cons: 'a*b=c;a*e=f;a*100=g;b*g=i;b*10=e;c*10=f;c*100=i;f*10=i', cxl: 'I know {b} × {a} = {c}. Which facts are true?', tf: 'TTFT', off: '1:0,3:0', eq: 1, c: 0, grades: ['G3'] },
+    { tpl: 'h ÷ b ÷ b = h ÷ f / h ÷ d ÷ d = h ÷ f / h ÷ c ÷ a = h ÷ f / h ÷ e ÷ b = h ÷ f', cls: 'a:0:0,b:1:0,c:1:0,d:3:0,e:0:1,f:3:0,g:3:0,h:5:0', cons: '3*b=d;2*c=d;2*d=f;a*c=f;b*b=f;f*g=h', cxl: 'Circle all the ways that find {h} ÷ {f}.', tf: 'TFTF', off: '', eq: 0, c: 0, grades: ['G5'] }];
+}
+
 // ---- round 4b: multdiv_dbl (doubles in words and boxes)
 module.exports.solve.multdiv_dbl = function (p, H) {
   const f = String(p.frame), pr = String(p.prompt), ans = [], ns = [];

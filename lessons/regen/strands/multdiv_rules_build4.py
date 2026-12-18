@@ -77,6 +77,9 @@ LINES_RULES = [
   "pattern": r"^(?=.*[×÷])(?:" + TF_LEADS + r" \| (?:" + LN_SENT + r" True False ?){1,4}|Is " + LN_SENT + r"\? Circle True or False\. \| True False|True or false\? " + LN_SENT + r" \| True False)$"},
  {"type": "multdiv_pick", "grades": "G2 G3 G4 G5", "note": "round 4b: circle the answer (lettered or in place)",
   "pattern": r"^(?=.*[×÷])(?:\| " + LN_EX + r" = \? Circle\.(?: [\d,.]+){3,4}|" + PK_LEADS + r" \| (?:(?:[a-d]\) [\d,.]+ ?){3,4}|[\d,.]+(?: [\d,.]+){2,3}))$"},
+ {"type": "multdiv_circlex", "grades": "G2 G3 G4 G5", "note": "round 4b: circle all the calculations that equal a number, that find a division, or that are true (letters)",
+  "pattern": r"^(?=.*[×÷])(?:Circle all (?:the (?:facts|divisions|calculations) )?(?:that equal [\d,.]+|that are equal to [\d,.]+|with an answer of [\d,.]+|with a product of [\d,.]+)\.|Circle all the ways that find " + LN_EX + r"\.) \| (?:(?:[a-d]\) )?" + LN_EX + r" ?){3,4}$"
+             r"|^(?:I know " + LN_SENT + r"\. Which facts are true\? Circle all that apply\.) \| (?:(?:[a-d]\) )?" + LN_SENT + r" ?){3,4}$"},
  {"type": "multdiv_lines", "grades": "G1 G2 G3 G4 G5", "note": "round 4b: number lines with boxes (chains, fact families, known facts, × and ÷ by 10, 100, 1,000); last, after every other rule",
   "pattern": r"^(?:" + LN_LEADS + r" )?\| (?!(?:[\d,]+ [×÷] 1|1 × [\d,]+) =$)(?=[^|]*[×÷])(?=[^|]*(?:[×÷+−=] [×÷+−=]|=$)|[×÷=])(?:" + LN_NUM + r"|[×÷+−=])(?: (?:" + LN_NUM + r"|[×÷+−=]))*$"},
 ]
