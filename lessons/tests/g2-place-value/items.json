@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W12",
+   "test_week": "W11",
    "lessons": [
     {
      "id": "G2_Represent_numbers_to_100",
@@ -61,7 +61,7 @@
     {
      "id": "G2_Represent_numbers_to_1000",
      "title": "Represent numbers to 1,000",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "2.NBT.A.1",
       "2.NBT.A.3"
@@ -108,7 +108,7 @@
     {
      "id": "G2_Find_1_10_or_100_more_or_less",
      "title": "Find 1, 10 or 100 more or less",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "2.NBT.B.8"
      ],
@@ -222,7 +222,7 @@
       "level": "WARN",
       "where": "G2.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Represent numbers to 1,000\" (G2_Represent_numbers_to_1000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Represent numbers to 1,000\" (G2_Represent_numbers_to_1000, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -252,7 +252,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-place-value/standard-pre.pdf",
      "key": "g2-place-value/standard-pre-key.pdf",
      "pages": 7,
@@ -413,7 +413,7 @@
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
         "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
-        "week": "W02",
+        "week": "W03",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -592,7 +592,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-place-value/standard-post.pdf",
      "key": "g2-place-value/standard-post-key.pdf",
      "pages": 3,
@@ -752,7 +752,7 @@
         "id": "G2_Find_1_10_or_100_more_or_less",
         "title": "Find 1, 10 or 100 more or less",
         "url": "/lessons/g2-find-1-10-or-100-more-or-less/",
-        "week": "W02",
+        "week": "W03",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -934,7 +934,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W12",
+   "test_week": "W11",
    "lessons": [
     {
      "id": "G2_Represent_numbers_to_100",
@@ -959,7 +959,7 @@
     {
      "id": "G2_Hundreds",
      "title": "Hundreds",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "2.NBT.A.1"
      ],
@@ -997,7 +997,7 @@
     {
      "id": "G2_Flexible_partitioning_of_numbers_to_1000",
      "title": "Flexible partitioning of numbers to 1,000",
-     "week": "W03",
+     "week": "W02",
      "codes": [
       "2.NBT.A.3"
      ],
@@ -1024,7 +1024,7 @@
     {
      "id": "G2_Number_line_to_100",
      "title": "Number line to 100",
-     "week": "W10",
+     "week": "W03",
      "codes": [
       "2.MD.B.6",
       "2.NBT.A.1"
@@ -1034,7 +1034,7 @@
     {
      "id": "G2_Number_line_to_1000",
      "title": "Number line to 1,000",
-     "week": "W10",
+     "week": "W04",
      "codes": [
       "2.MD.B.6",
       "2.NBT.A.1"
@@ -1044,7 +1044,7 @@
     {
      "id": "G2_Estimate_on_a_number_line_to_1000",
      "title": "Estimate on a number line to 1,000",
-     "week": "W10",
+     "week": "W04",
      "codes": [
       "2.MD.B.6",
       "2.NBT.A.1"
@@ -1096,7 +1096,7 @@
       "level": "WARN",
       "where": "G2.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Flexible partitioning of numbers to 1,000\" (G2_Flexible_partitioning_of_numbers_to_1000, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Flexible partitioning of numbers to 1,000\" (G2_Flexible_partitioning_of_numbers_to_1000, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1108,7 +1108,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-place-value/priority-pre.pdf",
      "key": "g2-place-value/priority-pre-key.pdf",
      "pages": 7,
@@ -1145,7 +1145,7 @@
         "id": "G2_Hundreds",
         "title": "Hundreds",
         "url": "/lessons/g2-hundreds/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 1",
         "helper": "bags"
        },
@@ -1355,7 +1355,7 @@
         "id": "G2_Number_line_to_100",
         "title": "Number line to 100",
         "url": "/lessons/g2-number-line-to-100/",
-        "week": "W10",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": "nl"
        },
@@ -1394,7 +1394,7 @@
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
         "url": "/lessons/g2-number-line-to-1000/",
-        "week": "W10",
+        "week": "W04",
         "problem": "You Do 4",
         "helper": "nl"
        },
@@ -1437,7 +1437,7 @@
         "id": "G2_Estimate_on_a_number_line_to_1000",
         "title": "Estimate on a number line to 1,000",
         "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
-        "week": "W10",
+        "week": "W04",
         "problem": "You Do 1",
         "helper": "nl"
        },
@@ -1453,7 +1453,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-place-value/priority-post.pdf",
      "key": "g2-place-value/priority-post-key.pdf",
      "pages": 3,
@@ -1490,7 +1490,7 @@
         "id": "G2_Hundreds",
         "title": "Hundreds",
         "url": "/lessons/g2-hundreds/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 1",
         "helper": "bags"
        },
@@ -1700,7 +1700,7 @@
         "id": "G2_Number_line_to_100",
         "title": "Number line to 100",
         "url": "/lessons/g2-number-line-to-100/",
-        "week": "W10",
+        "week": "W03",
         "problem": "Exit ticket 2",
         "helper": "nl"
        },
@@ -1739,7 +1739,7 @@
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
         "url": "/lessons/g2-number-line-to-1000/",
-        "week": "W10",
+        "week": "W04",
         "problem": "You Do 4",
         "helper": "nl"
        },
@@ -1782,7 +1782,7 @@
         "id": "G2_Estimate_on_a_number_line_to_1000",
         "title": "Estimate on a number line to 1,000",
         "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
-        "week": "W10",
+        "week": "W04",
         "problem": "You Do 1",
         "helper": "nl"
        },
@@ -1800,7 +1800,7 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W12",
+   "test_week": "W11",
    "lessons": [
     {
      "id": "G2_Represent_numbers_to_100",
@@ -1814,7 +1814,7 @@
     {
      "id": "G2_Partition_numbers_to_100",
      "title": "Partition numbers to 100",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "2.NBT.A.1",
       "2.NBT.A.3",
@@ -1872,7 +1872,7 @@
     {
      "id": "G2_Compare_numbers_to_1000",
      "title": "Compare numbers to 1,000",
-     "week": "W04",
+     "week": "W03",
      "codes": [
       "2.NBT.A.4"
      ],
@@ -1881,7 +1881,7 @@
     {
      "id": "G2_Number_line_to_1000",
      "title": "Number line to 1,000",
-     "week": "W09",
+     "week": "W04",
      "codes": [
       "2.MD.B.6",
       "2.NBT.A.1"
@@ -1891,7 +1891,7 @@
     {
      "id": "G2_Estimate_on_a_number_line_to_1000",
      "title": "Estimate on a number line to 1,000",
-     "week": "W10",
+     "week": "W04",
      "codes": [
       "2.MD.B.6",
       "2.NBT.A.1"
@@ -1931,7 +1931,7 @@
       "level": "WARN",
       "where": "G2.NBT.1 Essential",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 100\" (G2_Partition_numbers_to_100, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Partition numbers to 100\" (G2_Partition_numbers_to_100, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1943,7 +1943,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-place-value/essential-pre.pdf",
      "key": "g2-place-value/essential-pre-key.pdf",
      "pages": 7,
@@ -2186,7 +2186,7 @@
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",
         "url": "/lessons/g2-compare-numbers-to-1000/",
-        "week": "W04",
+        "week": "W03",
         "problem": "You Do 1",
         "helper": "pvt2"
        },
@@ -2228,7 +2228,7 @@
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
         "url": "/lessons/g2-number-line-to-1000/",
-        "week": "W09",
+        "week": "W04",
         "problem": "You Do 4",
         "helper": "nl"
        },
@@ -2271,7 +2271,7 @@
         "id": "G2_Estimate_on_a_number_line_to_1000",
         "title": "Estimate on a number line to 1,000",
         "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
-        "week": "W10",
+        "week": "W04",
         "problem": "You Do 1",
         "helper": "nl"
        },
@@ -2287,7 +2287,7 @@
      "paper_numbers": "Part 1: 1 to 12; Part 2 (these items): 13 to 20"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-place-value/essential-post.pdf",
      "key": "g2-place-value/essential-post-key.pdf",
      "pages": 3,
@@ -2530,7 +2530,7 @@
         "id": "G2_Compare_numbers_to_1000",
         "title": "Compare numbers to 1,000",
         "url": "/lessons/g2-compare-numbers-to-1000/",
-        "week": "W04",
+        "week": "W03",
         "problem": "You Do 1",
         "helper": "pvt2"
        },
@@ -2572,7 +2572,7 @@
         "id": "G2_Number_line_to_1000",
         "title": "Number line to 1,000",
         "url": "/lessons/g2-number-line-to-1000/",
-        "week": "W09",
+        "week": "W04",
         "problem": "You Do 4",
         "helper": "nl"
        },
@@ -2615,7 +2615,7 @@
         "id": "G2_Estimate_on_a_number_line_to_1000",
         "title": "Estimate on a number line to 1,000",
         "url": "/lessons/g2-estimate-on-a-number-line-to-1000/",
-        "week": "W10",
+        "week": "W04",
         "problem": "You Do 1",
         "helper": "nl"
        },

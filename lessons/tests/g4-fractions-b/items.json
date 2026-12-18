@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W14",
+   "test_week": "W17",
    "lessons": [
     {
      "id": "G4_Multiply_a_unit_fraction_by_an_integer",
      "title": "Multiply a unit fraction by an integer",
-     "week": "W13",
+     "week": "W16",
      "codes": [
       "4.NF.B.4"
      ],
@@ -41,7 +41,7 @@
     {
      "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
      "title": "Multiply a non-unit fraction by an integer",
-     "week": "W13",
+     "week": "W16",
      "codes": [
       "4.NF.B.4"
      ],
@@ -50,7 +50,7 @@
     {
      "id": "G4_Multiply_a_mixed_number_by_an_integer",
      "title": "Multiply a mixed number by an integer",
-     "week": "W14",
+     "week": "W16",
      "codes": [
       "4.NF.B.4"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G4_Calculate_a_fraction_of_a_quantity",
      "title": "Calculate a fraction of a quantity",
-     "week": "W14",
+     "week": "W17",
      "codes": [
       "4.NF.B.4"
      ],
@@ -68,7 +68,7 @@
     {
      "id": "G4_Fraction_of_an_amount",
      "title": "Fraction of an amount",
-     "week": "W14",
+     "week": "W17",
      "codes": [
       "4.NF.B.4"
      ],
@@ -77,7 +77,7 @@
     {
      "id": "G4_Find_the_whole",
      "title": "Find the whole",
-     "week": "W14",
+     "week": "W17",
      "codes": [
       "4.NF.B.4"
      ],
@@ -86,7 +86,7 @@
     {
      "id": "G4_Use_fractions_as_operators",
      "title": "Use fractions as operators",
-     "week": "W14",
+     "week": "W17",
      "codes": [
       "4.NF.B.4"
      ],
@@ -161,7 +161,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-fractions-b/standard-pre.pdf",
      "key": "g4-fractions-b/standard-pre-key.pdf",
      "pages": 5,
@@ -198,7 +198,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W13",
+        "week": "W16",
         "problem": "You Do 2",
         "helper": "BAR"
        },
@@ -236,7 +236,7 @@
         "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
         "title": "Multiply a non-unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
-        "week": "W13",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "frac_lots"
        },
@@ -274,7 +274,7 @@
         "id": "G4_Multiply_a_mixed_number_by_an_integer",
         "title": "Multiply a mixed number by an integer",
         "url": "/lessons/g4-multiply-a-mixed-number-by-an-integer/",
-        "week": "W14",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -315,7 +315,7 @@
         "id": "G4_Calculate_a_fraction_of_a_quantity",
         "title": "Calculate a fraction of a quantity",
         "url": "/lessons/g4-calculate-a-fraction-of-a-quantity/",
-        "week": "W14",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "share_bar"
        },
@@ -353,7 +353,7 @@
         "id": "G4_Fraction_of_an_amount",
         "title": "Fraction of an amount",
         "url": "/lessons/g4-fraction-of-an-amount/",
-        "week": "W14",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "BM"
        },
@@ -391,7 +391,7 @@
         "id": "G4_Find_the_whole",
         "title": "Find the whole",
         "url": "/lessons/g4-find-the-whole/",
-        "week": "W14",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "bar2"
        },
@@ -430,7 +430,7 @@
         "id": "G4_Use_fractions_as_operators",
         "title": "Use fractions as operators",
         "url": "/lessons/g4-use-fractions-as-operators/",
-        "week": "W14",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "bar2"
        },
@@ -446,7 +446,7 @@
      "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 12"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-fractions-b/standard-post.pdf",
      "key": "g4-fractions-b/standard-post-key.pdf",
      "pages": 3,
@@ -483,7 +483,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W13",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "Constant"
        },
@@ -521,7 +521,7 @@
         "id": "G4_Multiply_a_non_unit_fraction_by_an_integer",
         "title": "Multiply a non-unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-non-unit-fraction-by-an-integer/",
-        "week": "W13",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -559,7 +559,7 @@
         "id": "G4_Multiply_a_mixed_number_by_an_integer",
         "title": "Multiply a mixed number by an integer",
         "url": "/lessons/g4-multiply-a-mixed-number-by-an-integer/",
-        "week": "W14",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -601,7 +601,7 @@
         "id": "G4_Calculate_a_fraction_of_a_quantity",
         "title": "Calculate a fraction of a quantity",
         "url": "/lessons/g4-calculate-a-fraction-of-a-quantity/",
-        "week": "W14",
+        "week": "W17",
         "problem": "You Do 2",
         "helper": "share_bar"
        },
@@ -639,7 +639,7 @@
         "id": "G4_Fraction_of_an_amount",
         "title": "Fraction of an amount",
         "url": "/lessons/g4-fraction-of-an-amount/",
-        "week": "W14",
+        "week": "W17",
         "problem": "You Do 2",
         "helper": "BM"
        },
@@ -678,7 +678,7 @@
         "id": "G4_Find_the_whole",
         "title": "Find the whole",
         "url": "/lessons/g4-find-the-whole/",
-        "week": "W14",
+        "week": "W17",
         "problem": "You Do 2",
         "helper": "bar2"
        },
@@ -717,7 +717,7 @@
         "id": "G4_Use_fractions_as_operators",
         "title": "Use fractions as operators",
         "url": "/lessons/g4-use-fractions-as-operators/",
-        "week": "W14",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "bar2"
        },
@@ -735,12 +735,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W15",
+   "test_week": "W17",
    "lessons": [
     {
      "id": "G4_Multiply_a_unit_fraction_by_an_integer",
      "title": "Multiply a unit fraction by an integer",
-     "week": "W15",
+     "week": "W17",
      "codes": [
       "4.NF.B.4"
      ],
@@ -791,7 +791,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-fractions-b/priority-pre.pdf",
      "key": "g4-fractions-b/priority-pre-key.pdf",
      "pages": 3,
@@ -828,7 +828,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W15",
+        "week": "W17",
         "problem": "You Do 2",
         "helper": "BAR"
        },
@@ -866,7 +866,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W15",
+        "week": "W17",
         "problem": "Exit ticket 1",
         "helper": "Constant"
        },
@@ -904,7 +904,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W15",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -916,7 +916,7 @@
      "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 8"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-fractions-b/priority-post.pdf",
      "key": "g4-fractions-b/priority-post-key.pdf",
      "pages": 2,
@@ -953,7 +953,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W15",
+        "week": "W17",
         "problem": "You Do 4",
         "helper": "HOPS"
        },
@@ -998,7 +998,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W15",
+        "week": "W17",
         "problem": "You Do 5",
         "helper": "E"
        },
@@ -1036,7 +1036,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W15",
+        "week": "W17",
         "problem": "You Do 1",
         "helper": "Constant"
        },
@@ -1050,12 +1050,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W14",
+   "test_week": "W17",
    "lessons": [
     {
      "id": "G4_Multiply_a_unit_fraction_by_an_integer",
      "title": "Multiply a unit fraction by an integer",
-     "week": "W14",
+     "week": "W16",
      "codes": [
       "4.NF.B.4"
      ],
@@ -1106,7 +1106,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-fractions-b/essential-pre.pdf",
      "key": "g4-fractions-b/essential-pre-key.pdf",
      "pages": 3,
@@ -1143,7 +1143,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W14",
+        "week": "W16",
         "problem": "You Do 2",
         "helper": "BAR"
        },
@@ -1181,7 +1181,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W14",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "Constant"
        },
@@ -1219,7 +1219,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W14",
+        "week": "W16",
         "problem": "Exit ticket 2",
         "helper": "Constant"
        },
@@ -1231,7 +1231,7 @@
      "paper_numbers": "Part 1: 1 to 5; Part 2 (these items): 6 to 8"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-fractions-b/essential-post.pdf",
      "key": "g4-fractions-b/essential-post-key.pdf",
      "pages": 2,
@@ -1268,7 +1268,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W14",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": "HOPS"
        },
@@ -1313,7 +1313,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W14",
+        "week": "W16",
         "problem": "You Do 5",
         "helper": "E"
        },
@@ -1351,7 +1351,7 @@
         "id": "G4_Multiply_a_unit_fraction_by_an_integer",
         "title": "Multiply a unit fraction by an integer",
         "url": "/lessons/g4-multiply-a-unit-fraction-by-an-integer/",
-        "week": "W14",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "Constant"
        },

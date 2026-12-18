@@ -26,13 +26,13 @@
  "K.CC.1 essential-pre": {
   "pages": 5,
   "fail": 0,
-  "warn": 8,
+  "warn": 7,
   "findings": []
  },
  "K.CC.1 essential-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 0,
   "findings": []
  },
  "K.CC.2 standard-pre": {
@@ -50,25 +50,25 @@
  "K.CC.2 priority-pre": {
   "pages": 6,
   "fail": 0,
-  "warn": 9,
+  "warn": 10,
   "findings": []
  },
  "K.CC.2 priority-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 1,
+  "warn": 2,
   "findings": []
  },
  "K.CC.2 essential-pre": {
   "pages": 6,
   "fail": 0,
-  "warn": 11,
+  "warn": 9,
   "findings": []
  },
  "K.CC.2 essential-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 1,
   "findings": []
  },
  "K.OA.3 standard-pre": {
@@ -86,13 +86,13 @@
  "K.OA.3 priority-pre": {
   "pages": 3,
   "fail": 0,
-  "warn": 4,
+  "warn": 5,
   "findings": []
  },
  "K.OA.3 priority-post": {
   "pages": 2,
   "fail": 0,
-  "warn": 2,
+  "warn": 3,
   "findings": []
  },
  "K.OA.3 essential-pre": {
@@ -122,25 +122,25 @@
  "K.OA.1 priority-pre": {
   "pages": 6,
   "fail": 0,
-  "warn": 5,
+  "warn": 4,
   "findings": []
  },
  "K.OA.1 priority-post": {
-  "pages": 3,
+  "pages": 4,
   "fail": 0,
-  "warn": 0,
+  "warn": 1,
   "findings": []
  },
  "K.OA.1 essential-pre": {
   "pages": 6,
   "fail": 0,
-  "warn": 4,
+  "warn": 5,
   "findings": []
  },
  "K.OA.1 essential-post": {
-  "pages": 4,
+  "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 1,
   "findings": []
  },
  "K.OA.2 standard-pre": {
@@ -170,7 +170,7 @@
  "K.OA.2 essential-pre": {
   "pages": 4,
   "fail": 0,
-  "warn": 4,
+  "warn": 3,
   "findings": []
  },
  "K.OA.2 essential-post": {
@@ -200,19 +200,19 @@
  "K.NBT.1 priority-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 3,
+  "warn": 4,
   "findings": []
  },
  "K.NBT.1 essential-pre": {
-  "pages": 5,
+  "pages": 4,
   "fail": 0,
-  "warn": 7,
+  "warn": 6,
   "findings": []
  },
  "K.NBT.1 essential-post": {
   "pages": 3,
   "fail": 0,
-  "warn": 4,
+  "warn": 3,
   "findings": []
  },
  "K.NBT.2 standard-pre": {
@@ -242,13 +242,13 @@
  "K.NBT.2 essential-pre": {
   "pages": 4,
   "fail": 0,
-  "warn": 6,
+  "warn": 5,
   "findings": []
  },
  "K.NBT.2 essential-post": {
-  "pages": 2,
+  "pages": 3,
   "fail": 0,
-  "warn": 2,
+  "warn": 3,
   "findings": []
  },
  "K.MD.1 standard-pre": {
@@ -372,27 +372,27 @@
   "findings": []
  },
  "K.G.1 priority-pre": {
-  "pages": 5,
+  "pages": 4,
   "fail": 0,
-  "warn": 6,
+  "warn": 3,
   "findings": []
  },
  "K.G.1 priority-post": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
-  "warn": 2,
+  "warn": 1,
   "findings": []
  },
  "K.G.1 essential-pre": {
   "pages": 4,
   "fail": 0,
-  "warn": 5,
+  "warn": 3,
   "findings": []
  },
  "K.G.1 essential-post": {
-  "pages": 3,
+  "pages": 2,
   "fail": 0,
-  "warn": 2,
+  "warn": 0,
   "findings": []
  }
 }
