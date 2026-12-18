@@ -334,6 +334,23 @@ const raw = {
     return { answer: ans.map(fmt), score: [big <= 5 ? 0 : big <= 9 ? 1 : big <= 12 ? 2 : 3] };
   },
   multdiv_timesas(p) {
+    // round 5 forms (params.form): the sentence lines, a division line, an equation line; the numbers from the frame and the words
+    if (!/Write two sentences\.$/.test(p.prompt)) {
+      const ans = [], wh = String(p.story || '') + ' ' + p.prompt;
+      let w = 0, k = 0, m;
+      const s1 = /(\d+) is (\d+) times as many as (\d+)\./.exec(p.prompt), st = /has (\d+) [a-z]+\. \w+ has (\d+) times as many/.exec(wh);
+      for (const line of p.frame.split('\n')) {
+        if ((m = /^(\d+) is \[\] times as many as (\d+)\.$/.exec(line))) { check(+m[1] % +m[2] === 0, 'multdiv_timesas: a whole number of times'); w = +m[1]; ans.push(String(+m[1] / +m[2])); k = +m[2]; }
+        else if ((m = /^(\d+) ÷ (\d+) = \[\]$/.exec(line))) { w = +m[1]; ans.push(String(+m[1] / +m[2])); }
+        else if (line === '[] = [] × []') { check(!!s1, 'multdiv_timesas: the sentence is in the words'); w = +s1[1]; check(+s1[2] * +s1[3] === w, 'multdiv_timesas: the sentence is right'); ans.push(s1[1], s1[2], s1[3]); }
+        else if ((m = /^(\d+) = \[\] × \[\]$/.exec(line))) {
+          w = +m[1]; const b = st ? +st[1] : k || +(/times as many as (\d+)/.exec(p.frame) || [])[1];
+          check(b > 0 && w % b === 0 && (!st || +st[2] * +st[1] === w), 'multdiv_timesas: the equation can be filled');
+          ans.push(String(w / b), String(b));
+        } else check(false, 'multdiv_timesas: a line the solver knows: ' + line);
+      }
+      return { answer: ans, score: [w <= 25 ? 0 : w <= 60 ? 1 : 2] };
+    }
     const q = /^(\d+) = (\d+) × (\d+)\. Write two sentences\.$/.exec(p.prompt), L = p.frame.split('\n').map((x) => /^(\d+) is \[\] times as many as (\d+)\.$/.exec(x));
     check(q && +q[2] * +q[3] === +q[1], 'multdiv_timesas: the equation is right');
     check(L.length === 2 && L.every((x) => x && +x[1] === +q[1]) && +L[0][2] === +q[3] && +L[1][2] === +q[2], 'multdiv_timesas: one sentence for each factor');
@@ -490,7 +507,7 @@ const PARAMS = {
   multdiv_story: [{ kind: 'mul' }, { kind: 'share' }, { kind: 'group' }, { kind: 'needed' }, { kind: 'full' }],
   multdiv_family: [{}], multdiv_divfacts: [{}], multdiv_twofacts: [{}, { mix: 1 }, { mix: 2 }], multdiv_fourfacts: [{}],
   multdiv_doublefact: [{}, { h: 2 }, { h: 3 }, { h: 4 }, { h: 2, lead: 'Double, then double again: {a} × 4.' }, { h: 3, lead: 'Find {a} × {h}. Double it to find {a} × {h2}.' }, { h: 3, lead: 'Find {a} × {h2}. Use a {h}s fact.' }], multdiv_split: [{}, { factor: 7, parts: [5, 2] }, { factor: 11, parts: [10, 1] }, { factor: 12, parts: [10, 2] }, { factor: 9, parts: [6, 3] }, { factor: 6, parts: [5, 1] }],
-  multdiv_adjust: [{}, { m: 9 }, { m: 11 }, { m: 99 }, { m: 101 }, { m: 999 }], multdiv_related: [{ op: '×' }, { op: '÷' }, { op: '×', tens: 1, side: 'b' }, { op: '×', side: 'b' }, { op: '×', tens: 1 }, { op: '÷', tens: 1 }], multdiv_timesas: [{}],
+  multdiv_adjust: [{}, { m: 9 }, { m: 11 }, { m: 99 }, { m: 101 }, { m: 999 }], multdiv_related: [{ op: '×' }, { op: '÷' }, { op: '×', tens: 1, side: 'b' }, { op: '×', side: 'b' }, { op: '×', tens: 1 }, { op: '÷', tens: 1 }], multdiv_timesas: [{}, { form: 'fill' }, { form: 'one' }, { form: 'div' }, { form: 'eq' }, { form: 'sent' }, { form: 'story' }],
   multdiv_nextfact: [{ dir: '+' }, { dir: '−' }], multdiv_divfactors: [{}],
   multdiv_combos: [{}, { unit: 1 }, { blank: 1 }, { blank: 1, style: 'menu' }, { kind: 'three' }, { kind: 'three', style: 'cafe' }, { kind: 'back' }],
   multdiv_timesword: ['bigger', 'times', 'smaller', 'moretimes'].flatMap((kind) => ['count', 'money', 'length', 'height', 'weight'].map((ctx) => ({ kind, ctx }))),

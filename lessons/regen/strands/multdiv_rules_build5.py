@@ -8,6 +8,7 @@ To rerun build4, run this with --strip first, then build4, then this again.
     python3 lessons/regen/strands/multdiv_rules_build5.py [--strip]
 """
 import json, re, sys
+sys.dont_write_bytecode = True
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -40,6 +41,11 @@ RULES = [
  # ---- one × fact and one ÷ fact for an array (multdiv_twofacts, params.mix)
  {"type": "multdiv_twofacts", "grades": "G2", "note": "round 5: one × fact and one ÷ fact for an array",
   "pattern": r"^(?:An array has \d+ groups of \d+\. |Here is an array: \d+ rows of \d+\. )?Write (?:one|a) × fact and (?:one|a) ÷ fact\. \| (?:\[PIC\] )?× = ÷ =$"},
+ # ---- times as many: the lesson's own ask (multdiv_timesas, params.form)
+ {"type": "multdiv_timesas", "grades": "G4", "note": "round 5: times as many sentences and equations (fill in, one sentence, a division, the equation, a story)",
+  "pattern": r"^(?:Fill in both numbers\. \| (\d+) is times as many as \d+\. \1 is times as many as \d+\.|\| (?:\[PIC\] )?\d+ is times as many as \d+\."
+             r"|How many times as many\? \| (\d+) ÷ (\d+) = \2 is times as many as \3\.|\d+ is \d+ times as many as \d+\. Write the equation\. \| = ×"
+             r"|Write a sentence and an equation\. \| (\d+) is times as many as \d+\. \4 = ×|[A-Z][a-z]+ has \d+ [a-z]+\. [A-Z][a-z]+ has \d+ times as many [a-z]+ as [A-Z][a-z]+\. \| (\d+) = × \5 is times as many as \d+\.)$"},
  # ---- counting place value types the M/D lessons use as prerequisites
  {"type": "pv_units", "grades": "G2", "note": "round 5: tens in a picture (| [PIC] 7 tens =)", "pattern": r"^\| \[PIC\] \d+ tens =$"},
 ]

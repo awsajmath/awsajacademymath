@@ -1138,3 +1138,28 @@ def _tenframes(text):
 ROUND3["multdiv_whichop"] = _whichop
 ROUND3["multdiv_remstory"] = _remstory
 ROUND3["multdiv_tenframes"] = _tenframes
+
+
+def _timesas(text):
+    head, work = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    ns = [int(x) for x in re.findall(r"\d+", text)]
+    P = {}
+    if head.startswith("Fill in both numbers"):
+        P["form"] = "fill"
+    elif head.startswith("How many times as many"):
+        P["form"] = "div"
+    elif head.endswith("Write the equation."):
+        P["form"] = "eq"
+    elif head.startswith("Write a sentence and an equation"):
+        P["form"] = "sent"
+    elif re.search(r"times as many [a-z]+ as", head):
+        P["form"] = "story"
+    elif not head and re.match(r"(?:\[PIC\] )?\d+ is times as many as \d+\.$", work):
+        P["form"] = "one"
+    if ns:
+        w = max(ns)
+        P["c"] = 0 if w <= 25 else 1 if w <= 60 else 2
+    return P
+
+
+ROUND3["multdiv_timesas"] = _timesas

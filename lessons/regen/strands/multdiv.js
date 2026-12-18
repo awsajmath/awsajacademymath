@@ -3076,6 +3076,38 @@
       return o;
     };
   })();
+  // ---- multdiv_timesas with params.form (round 5): the lesson's own ask. fill ("Fill in both numbers.", no equation
+  // given), one (one sentence), div ("How many times as many? | 20 ÷ 4 = [] 20 is [] times as many as 4."), eq ("24 is 6
+  // times as many as 4. Write the equation. | [] = [] × []"), sent ("Write a sentence and an equation. | 10 is [] times as
+  // many as 2. 10 = [] × []"), story ("Ali has 3 cards. Bilal has 4 times as many cards as Ali. | 12 = [] × [] ...").
+  (function () {
+    var base = D.multdiv_timesas.build, basePick = D.multdiv_timesas.pick;
+    var TA_SET = [['cards', 'card'], ['stickers', 'sticker'], ['marbles', 'marble'], ['books', 'book'], ['shells', 'shell']];
+    D.multdiv_timesas.pick = function (r, t, P) {
+      var v = basePick.call(this, r, t, P);
+      if (P.form === 'story') { v.n1 = storyName(r); do { v.n2 = storyName(r); } while (v.n2 === v.n1); v.set = ri(r, 0, TA_SET.length - 1); }
+      return v;
+    };
+    D.multdiv_timesas.build = function (v, P) {
+      var o = base(v, P), a = v.a, b = v.b, p = a * b, f = P.form;
+      if (!f) return o;
+      var sen = p + ' is [] times as many as ' + b + '.';
+      if (f === 'fill') { o.prompt = 'Fill in both numbers.'; return o; }
+      o.steps = [o.steps[0], { text: p + ' is ' + a + ' groups of ' + b + '.', change: p + ' = ' + a + ' × ' + b, say: 'How many ' + b + 's make ' + p + '? ' + a + '.' }];
+      if (f === 'one') { o.prompt = 'Fill in the number.'; o.frame = sen; o.ans = [String(a)]; o.leak = ''; }
+      else if (f === 'div') { o.prompt = 'How many times as many?'; o.frame = p + ' ÷ ' + b + ' = []\n' + sen; o.ans = [String(a), String(a)]; }
+      else if (f === 'eq') { o.prompt = p + ' is ' + a + ' times as many as ' + b + '. Write the equation.'; o.frame = '[] = [] × []'; o.ans = [String(p), String(a), String(b)]; }
+      else if (f === 'sent') { o.prompt = 'Write a sentence and an equation.'; o.frame = sen + '\n' + p + ' = [] × []'; o.ans = [String(a), String(a), String(b)]; }
+      else if (f === 'story') {
+        var s = TA_SET[v.set || 0];
+        o.story = v.n1 + ' has ' + b + ' ' + s[0] + '. ' + v.n2 + ' has ' + a + ' times as many ' + s[0] + ' as ' + v.n1 + '.';
+        o.prompt = 'Complete.'; o.frame = p + ' = [] × []\n' + sen; o.ans = [String(a), String(b), String(a)];
+      }
+      o.steps[1].change += '; ' + o.ans.join(', ');
+      o.mistake = (p - b) + ' = found how many more, not how many times.';
+      return o;
+    };
+  })();
   D.multdiv_whichop.demo = [{ label: 'G3 One-step problems: circle the number sentence for 4 groups of 3', params: { grade: 'G3', kind: 'groups', ops: '+×−', tier: 0 }, values: { kind: 'groups', a: 4, b: 3, ops: '+×−', set: 0, ord: [0, 1, 2] },
     src: 'G3 One_step_multiplication_and_division_word_problems prereq 1: "Circle the number sentence for 4 groups of 3. 4 + 3  4 × 3  4 − 3"' },
     { label: 'G4 Times as many: circle the equation', params: { grade: 'G4', kind: 'times', tier: 0 }, values: { kind: 'times', a: 3, b: 5, ops: '+×−', set: 0, ord: [0, 1, 2, 3] },
