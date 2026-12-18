@@ -95,54 +95,6 @@
        "ccss": [
         "2.NBT.A.1"
        ],
-       "prompt": "Count the tens and ones.",
-       "form_prompt": "Count the tens and ones. The number is ___ .",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "56",
-       "accept": [
-        "56"
-       ],
-       "paper_answer": "56",
-       "answer_full": "56",
-       "points": 1,
-       "help": "Count the tens and ones. What is the number?",
-       "read_aloud": "Count the tens and ones. What is the number?",
-       "model_boxes": false,
-       "answer_line": "The number is ___ .",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-counting-place-value-g2/w01.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G2_Represent_numbers_to_100",
-        "title": "Represent numbers to 100",
-        "url": "/lessons/g2-represent-numbers-to-100/",
-        "slug": "g2-represent-numbers-to-100",
-        "week": "Week 1",
-        "problem": "You Do 1",
-        "helper": "tens_rods"
-       },
-       "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {},
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-counting-place-value-g2-w01-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.NBT.A.1"
-       ],
        "prompt": "Write the number.",
        "form_prompt": "Write the number. The number is ___ .",
        "form": "as on paper",
@@ -164,7 +116,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-counting-place-value-g2/w01.html",
-        "cell": "youdo-1"
+        "cell": "youdo-0"
        },
        "source_lesson": {
         "id": "G2_Represent_numbers_to_100",
@@ -174,6 +126,55 @@
         "week": "Week 1",
         "problem": "You Do 3",
         "helper": "ld"
+       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {},
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-counting-place-value-g2-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.A.1"
+       ],
+       "prompt": "Draw 50 with lines and dots.",
+       "form_prompt": "Draw 50 with lines and dots. (a) ___ tens and (b) ___ ones Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "5 lines, 0 dots. 5; 0",
+       "accept": [
+        "5 lines, 0 dots. 5; 0",
+        "5 lines, 0 dots. 5, 0"
+       ],
+       "paper_answer": "5 lines, 0 dots",
+       "answer_full": "5 lines, 0 dots. 5 tens and 0 ones.",
+       "points": 1,
+       "help": "Draw 50 with lines and dots. How many tens and how many ones?",
+       "read_aloud": "Draw 50 with lines and dots. How many tens and how many ones?",
+       "model_boxes": false,
+       "answer_line": "___ tens and ___ ones",
+       "scoring": "teacher",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-counting-place-value-g2/w01.html",
+        "cell": "youdo-1"
+       },
+       "source_lesson": {
+        "id": "G2_Represent_numbers_to_100",
+        "title": "Represent numbers to 100",
+        "url": "/lessons/g2-represent-numbers-to-100/",
+        "slug": "g2-represent-numbers-to-100",
+        "week": "Week 1",
+        "problem": "You Do 4",
+        "helper": "drawbox"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",

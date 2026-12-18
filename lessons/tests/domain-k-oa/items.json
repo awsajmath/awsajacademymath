@@ -42,11 +42,11 @@
      ]
     },
     {
-     "id": "K_Part_whole_model",
-     "title": "Part-whole model",
+     "id": "K_Write_number_sentences",
+     "title": "Write number sentences",
      "week": "W21",
      "codes": [
-      "K.OA.A.3"
+      "K.OA.A.1"
      ],
      "tested": false,
      "pacings": [
@@ -56,11 +56,11 @@
      ]
     },
     {
-     "id": "K_Write_number_sentences",
-     "title": "Write number sentences",
+     "id": "K_Part_whole_model",
+     "title": "Part-whole model",
      "week": "W21",
      "codes": [
-      "K.OA.A.1"
+      "K.OA.A.3"
      ],
      "tested": false,
      "pacings": [
@@ -380,13 +380,13 @@
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Part-whole model\" (K_Part_whole_model, W21) has no item: the exam samples the lessons"
+      "msg": "\"Write number sentences\" (K_Write_number_sentences, W21) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Write number sentences\" (K_Write_number_sentences, W21) has no item: the exam samples the lessons"
+      "msg": "\"Part-whole model\" (K_Part_whole_model, W21) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -464,7 +464,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-k-oa/domain-pre.pdf",
      "key": "domain-k-oa/domain-pre-key.pdf",
      "pages": 4,
@@ -1004,10 +1004,10 @@
        ]
       }
      ],
-     "week": "W21"
+     "week": "W30"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-k-oa/domain-post.pdf",
      "key": "domain-k-oa/domain-post-key.pdf",
      "pages": 4,

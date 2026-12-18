@@ -17,6 +17,10 @@
 (function () {
   'use strict';
   if (window.AwsajFullLink) return;
+  // the Google Site frame fix (framefix.js, Tim 17 Dec): every page that has this link gets it too (index.html loads it itself)
+  if (!window.AwsajFrameFix && document.currentScript && document.currentScript.src) {
+    const ff = document.createElement('script'); ff.src = document.currentScript.src.replace(/fullscreen-link\.js(\?.*)?$/, 'framefix.js'); (document.head || document.documentElement).appendChild(ff);
+  }
   const extra = [], keep = [];
   const P = () => window.AwsajPlayer;
   // ---- localStorage view keys: which may be written back from a link (never sign-ins, tokens, progress or notes)

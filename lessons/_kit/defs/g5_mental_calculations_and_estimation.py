@@ -173,7 +173,7 @@ for p, g in zip(L["wedo"], [
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Partition: tens, then ones, then add.",
-        steps="1. Tens: 20 + 40. 2. Ones: 5 + 8. 3. Add both parts.",
+        steps=["Ones: 5 + 8 = 13.", "Tens: 20 + 40 = 60.", "60 + 13 = 73."],
         tell="“Tens with tens, ones with ones.”",
         ell="Frame: “20 plus 40 is 60.”", tier2="Base 10 blocks for 25 and 48.",
         watch="Writing 613. “Add 60 and 13: 73.”"),

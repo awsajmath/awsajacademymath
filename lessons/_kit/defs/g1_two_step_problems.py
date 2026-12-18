@@ -172,7 +172,7 @@ attach(L, {
           tell="“Step 1: add. Step 2: take away.”", tools=[BM(25, [20, 5]), BM(25, [10, None])]),
         N("In this problem Omar gets change.", "Step 1: 6 + 3 = 9. Step 2: 10 − 9 = 1.", ["1. 6 + 3 = 9.", "2. 10 − 9 = 1.", "3. QR 1."], "Frame: “The change is QR 1.”",
           "Count on from 9 to 10.", "Writing QR 9. Response: “QR 9 is the cost. What is the change?”", tell="“Total first. Then change.”", tools=[CO((10,)), BM(10, [9, None])]),
-        N("In this problem we add in columns.", "Ones: 7 + 6 = 13, write 3, carry 1. Tens: 4 + 2 + 1 = 7. QR 73.", ["1. Ones: 7 + 6 = 13.", "2. Write 3, carry 1.", "3. Tens: 4 + 2 + 1 = 7."],
+        N("In this problem we add in columns.", "Ones: 7 + 6 = 13, write 3, carry 1. Tens: 4 + 2 + 1 = 7. QR 73.", ["1. Ones: 7 + 6 = 13.", "2. Write 3, exchange 10 ones for 1 ten.", "3. Tens: 4 + 2 + 1 = 7."],
           "Say “ones, tens”.", "Build with base 10.", "Writing 613. Response: “13 ones is 1 ten and 3 ones.”", tell="“Start with the ones.”",
           tools=[{"k": "column", "op": "+", "a": 47, "b": 26}]),
         N("In this problem we choose the answer.", "25 + 30 = 55; 80 − 55 = 25 dh.", ["1. 25 + 30 = 55.", "2. 80 − 55 = 25.", "3. Circle b."],

@@ -926,9 +926,11 @@
     v.dm.innerHTML = `<div class="dm-card${last ? ' ans' : ''}" aria-live="polite"><span class="dm-n">${i}</span><span class="dm-t">${step.say}</span></div>` +
       (p.opt ? `<button type="button" class="dm-opt" data-dm="opt" aria-pressed="${!!p.opt.on}">${esc(p.opt.label)}</button>` : '') +
       `<div class="dm-nav"><button type="button" class="dm-back" data-dm="back" aria-label="Back a step"${i <= 1 ? ' disabled' : ''}>${icon('back')}</button>` +
-      (last ? `<button type="button" class="dm-allb" data-dm="all">${icon('list-ordered')}<span>All steps</span></button>` : `<span class="dm-dots" aria-label="Step ${i} of ${n}">${st.list.map((_, k) => `<i class="${k < i ? 'on' : ''}"></i>`).join('')}</span>`) +
+      // the last step: All steps sits where Play steps was (17 Dec: three buttons in one row squeezed the card and the
+      // picture to a sliver in the side panel)
+      (last ? '' : `<span class="dm-dots" aria-label="Step ${i} of ${n}">${st.list.map((_, k) => `<i class="${k < i ? 'on' : ''}"></i>`).join('')}</span>`) +
       `<button type="button" class="dm-next" data-dm="${last ? 'replay' : 'next'}" aria-label="${last ? 'Show me again' : 'Next step'}">${icon(last ? 'reset' : 'fwd')}<span>${last ? 'Again' : 'Next step'}</span></button></div>` +
-      (last ? '' : `<button type="button" class="dm-play" data-dm="dplay" aria-pressed="${!!st.play}">${icon(st.play ? 'pause' : 'play')}<span>${st.play ? 'Pause' : 'Play steps'}</span></button>`);
+      (last ? `<button type="button" class="dm-play dm-allb" data-dm="all">${icon('list-ordered')}<span>All steps</span></button>` : `<button type="button" class="dm-play" data-dm="dplay" aria-pressed="${!!st.play}">${icon(st.play ? 'pause' : 'play')}<span>${st.play ? 'Pause' : 'Play steps'}</span></button>`);
   }
   function demoClick(ctx, e) {
     const b = e.target.closest && e.target.closest('button'); if (!b) return;

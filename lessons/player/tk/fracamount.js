@@ -1,0 +1,126 @@
+/* Kit tool: fracamount (Fraction of an amount; Tim 18 Dec picked the mockup /mnt/project-files/tools-missing/3-fraction-of-amount-before-after.png).
+   Why it was made: 72 lesson set-ups named "fractionofset" stayed a grey coming-soon chip: totals over 100 (3/5 of 200) and
+   every "find the whole" problem (5/8 of a number is 75). (A total up to 100 still opens the counters share mat: player.js SWAP.)
+   Set-up as the lessons write it: { k: 'fractionofset', total: 200, num: 3, den: 5, answer: 120 } (find the part) or
+   { total: '?', num: 5, den: 8, answer: 120, unknown: 'whole' } (find the whole; the answer is the whole).
+   One bar = the whole, cut into den equal parts; num parts are shaded orange with the part under them; the whole is on top.
+   Show me (3 steps): find the part = cut the whole, one part = whole ÷ den, num parts = num × one part (blue);
+   find the whole = the part is num parts, one part = part ÷ num, den parts = den × one part (blue). Then Why + Class echo.
+   Touch (Try it): tap a part to shade up to it (tap a shaded part to shade fewer); "One part" writes one part's value in
+   every part. With the right number shaded and the parts filled, the answer shows in blue. */
+(function () {
+  'use strict';
+  const TK = window.AwsajTK; if (!TK) return;
+  const { esc, NS, HELPBTN, size } = TK.util;
+  const BLUE = '#1857b8', INK = '#1d2733', GREY = '#8a93a0', OR = '#e07a1f', ORF = '#ffd8b5', ORT = '#b85a14';
+  const W = 720, H = 300, X0 = 24, BW = 672, BY = 96, BH = 108;
+  const B = x => `<b>${esc(x)}</b>`;
+  const A = x => `<span class="dm-a">${esc(x)}</span>`;
+  const fmt = n => String(Math.round(n * 1000) / 1000);
+  const NAMES = { 2: ['half', 'halves'], 3: ['third', 'thirds'], 4: ['fourth', 'fourths'], 5: ['fifth', 'fifths'], 6: ['sixth', 'sixths'], 7: ['seventh', 'sevenths'], 8: ['eighth', 'eighths'], 9: ['ninth', 'ninths'], 10: ['tenth', 'tenths'], 12: ['twelfth', 'twelfths'], 100: ['hundredth', 'hundredths'] };
+  const nm = (n, d) => { const w = NAMES[d] || [d + 'th', d + 'ths']; return (n === 1 ? 'One' : String(n)) + ' ' + (n === 1 ? w[0] : w[1]); };
+  const FR = (n, d) => `<span class="fa-fr" style="display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;font-size:.8em;margin:0 .15em"><span>${n}</span><span style="border-top:.12em solid currentColor;padding:0 .2em">${d}</span></span>`;
+
+  function parse(cfg, text) {
+    let den = Math.round(+cfg.den) || 4, num = Math.round(+cfg.num) || 1;
+    den = Math.max(2, Math.min(12, den)); num = Math.max(1, Math.min(den, num));
+    const unk = cfg.unknown === 'whole' || (cfg.total === '?' || cfg.total == null) ? 'whole' : 'part';
+    let whole, part;
+    if (unk === 'whole') {
+      whole = +cfg.answer;
+      if (!(whole > 0)) { const m = String(text || '').match(/\bis\s+(?:QR\s*)?(\d+(?:\.\d+)?)/i); part = m ? +m[1] : 12; whole = part * den / num; }
+      else part = whole * num / den;
+    } else { whole = +cfg.total > 0 ? +cfg.total : 12; part = whole * num / den; }
+    const pre = /\bQR\b/.test(String(text || '')) ? 'QR ' : '';
+    return { pre, den, num, whole, part, unk, shaded: 0, vals: false, fin: false, all: false, cut: true };
+  }
+  const one = s => s.whole / s.den;
+  const M = (s, n) => (s.pre || '') + fmt(n);
+
+  /* ---------------- Show me */
+  function plan(s) {
+    const { den, num, whole, part } = s, o = one(s);
+    if (s.unk === 'whole') {
+      const steps = [
+        { say: `${B(fmt(part))} is ${B(num)} of the ${den} equal parts.`, run: X => { X.shaded = num; X.vals = false; X.fin = false; } },
+        { say: num === 1 ? `One part is ${B(fmt(o))}, so every part is ${fmt(o)}.` : `One part: ${fmt(part)} ÷ ${num} = ${B(fmt(o))}. Every part is ${fmt(o)}.`, run: X => { X.shaded = num; X.vals = true; X.fin = false; } },
+        { say: `${den} parts: ${den} × ${fmt(o)} = ${A(fmt(whole))}. The whole is ${A(M(s, whole))}.` + TK.EQ.end(
+            `${fmt(part)} is ${num} of the ${den} equal parts, so one part is ${fmt(o)} and the whole is ${den} parts.`,
+            `${fmt(part)} is ${num} part${num > 1 ? 's' : ''}. / One part is ${fmt(o)}. / The whole is ${fmt(whole)}.`),
+          run: X => { X.shaded = num; X.vals = true; X.fin = true; } }];
+      return { eq: d => `<span class="eq-op">${FR(num, den)} of</span>${TK.EQ.a(fmt(whole), d)}<span class="eq-op">= ${fmt(part)}</span>`, steps, hint: `Shade ${num} parts. What is one part?`, hidden: true };
+    }
+    const steps = [
+      { say: `The whole is ${B(fmt(whole))}. Cut it into ${B(den)} equal parts.`, run: X => { X.shaded = 0; X.vals = false; X.fin = false; } },
+      { say: `One part: ${fmt(whole)} ÷ ${den} = ${B(fmt(o))}. Every part is ${fmt(o)}.`, run: X => { X.shaded = 0; X.vals = true; X.fin = false; } },
+      { say: `${num} part${num > 1 ? 's' : ''}: ${num} × ${fmt(o)} = ${A(M(s, part))}.` + TK.EQ.end(
+          `Cut ${fmt(whole)} into ${den} equal parts: each is ${fmt(o)}. Take ${num} of them.`,
+          num === 1 ? `${nm(1, den)} of ${fmt(whole)} is ${fmt(o)}.` : `${nm(1, den)} of ${fmt(whole)} is ${fmt(o)}. / ${nm(num, den)} is ${fmt(part)}.`),
+        run: X => { X.shaded = num; X.vals = true; X.fin = true; } }];
+    return { eq: d => `<span class="eq-op">${FR(num, den)} of ${fmt(whole)} =</span>${TK.EQ.a(fmt(part), d)}`, steps, hint: `Cut ${fmt(whole)} into ${den} equal parts.`, hidden: true };
+  }
+
+  /* ---------------- drawing helpers */
+  const braceUp = (x1, x2, y, c) => { const m = (x1 + x2) / 2; return `<path d="M${x1} ${y} q0 -16 16 -16 H${m - 14} q14 0 14 -16 q0 16 14 16 H${x2 - 16} q16 0 16 16" fill="none" stroke="${c}" stroke-width="3.5" pointer-events="none"/>`; };
+  const braceDn = (x1, x2, y, c) => { const m = (x1 + x2) / 2; return `<path d="M${x1} ${y} q0 16 16 16 H${m - 14} q14 0 14 16 q0 -16 14 -16 H${x2 - 16} q16 0 16 -16" fill="none" stroke="${c}" stroke-width="3.5" pointer-events="none"/>`; };
+
+  /* ---------------- the tool */
+  const def = {
+    key: 'fracamount', title: 'Fraction of an amount', icon: '▭', place: 'tab', kit: 'Cells', headH: 0, winId: 'p-fracamount', ctrlAt: 'under',
+    winW: (ctx, AW) => Math.min(AW * 0.6, 820),
+    init(cfg) { let t = ''; try { t = TK.textOf(TK.probEl()) || ''; } catch (e) { t = ''; } return parse(cfg || {}, t); },
+    fix(ctx) { const s = ctx.s; s.shaded = s.shaded || 0; },
+    hideAnswer(cfg) { return Object.assign({}, cfg); },
+    controls(ctx) {
+      const s = ctx.s;
+      return [
+        { t: 'btn', k: 'one', label: 'Write one part in every part', html: 'One part', ic: 'pencil', on: !!s.vals, run: () => { s.vals = !s.vals; def.check(s); } },
+        { t: 'btn', k: 'clear', label: 'Start again', ic: 'rotate-ccw', clear: true, run: () => { const z = JSON.parse(ctx.start || 'null') || def.init(ctx.cfg || {}); Object.keys(z).forEach(k => { if (k !== 'ink') s[k] = z[k]; }); s.all = false; } },
+      ];
+    },
+    check(s) { s.fin = s.shaded === s.num && s.vals; },
+    shows(ctx) { const s = ctx.s, done = s.fin || s.all; return [s.unk === 'whole' && !done ? '?' : fmt(s.whole), s.unk === 'part' && !done ? '?' : fmt(s.part)]; },
+    steps(ctx) { const p = def.demo(ctx); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
+    demo(ctx) { const s0 = JSON.parse(ctx.start || 'null'); return s0 ? plan(s0) : null; },
+    answer(ctx, on) { const s = ctx.s; s.all = !!on; if (on) { s.shaded = s.num; s.vals = true; } },
+    draw(ctx) {
+      const s = ctx.s, done = s.fin || s.all, pw = BW / s.den, o = one(s), fs = s.den <= 6 ? 30 : s.den <= 8 ? 26 : 22;
+      let g = '';
+      for (let i = 0; i < s.den; i++) {
+        const x = X0 + i * pw, on = i < s.shaded;
+        g += `<rect data-pt="${i}" x="${x.toFixed(1)}" y="${BY}" width="${pw.toFixed(1)}" height="${BH}" fill="${on ? ORF : '#fff'}" stroke="${on ? OR : '#9aa3ad'}" stroke-width="3"/>`;
+        if (s.vals) g += `<text x="${(x + pw / 2).toFixed(1)}" y="${BY + BH / 2 + fs * 0.36}" text-anchor="middle" font-size="${fs}" font-weight="800" fill="${on ? ORT : INK}" pointer-events="none">${fmt(o)}</text>`;
+      }
+      g += `<rect x="${X0}" y="${BY}" width="${BW}" height="${BH}" fill="none" stroke="${INK}" stroke-width="4" rx="3" pointer-events="none"/>`;
+      // the whole on top: given (ink), or "?" until found (then blue)
+      const wq = s.unk === 'whole' && !done, wc = s.unk === 'whole' && done ? BLUE : wq ? GREY : INK;
+      g += braceUp(X0, X0 + BW, BY - 12, wc) + `<text x="${X0 + BW / 2}" y="${BY - 56}" text-anchor="middle" font-size="34" font-weight="800" fill="${wq ? '#d33' : wc}" pointer-events="none">${wq ? '?' : esc(M(s, s.whole))}</text>`;
+      // the part under the shaded parts: shown once the right number is shaded ("?" until found when it is the answer)
+      if (s.shaded === s.num) {
+        const pq = s.unk === 'part' && !done, pc = s.unk === 'part' ? (done ? BLUE : GREY) : ORT, x2 = X0 + s.num * pw;
+        g += braceDn(X0, x2, BY + BH + 12, pc) + `<text x="${(X0 + x2) / 2}" y="${BY + BH + 76}" text-anchor="middle" font-size="34" font-weight="800" fill="${pq ? '#d33' : pc}" pointer-events="none">${pq ? '?' : esc(M(s, s.part))}</text>`;
+      } else if (ctx.mode === 'try') g += `<text x="${W / 2}" y="${BY + BH + 60}" text-anchor="middle" font-size="22" font-weight="700" fill="${GREY}" pointer-events="none">${s.shaded ? s.shaded + ' of ' + s.den + ' parts shaded' : 'Tap the parts to shade ' + FRt(s)}</text>`;
+      ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Fraction of an amount">${g}</svg>`;
+      size(ctx, W, H);
+    },
+    // taps on the picture reach def.tap through the shared touch frame
+    mount(ctx) { if (window.AwsajW1 && window.AwsajW1.gestures) window.AwsajW1.gestures(ctx, { noRing: () => true }); },
+    parts: '[data-pt]',
+    partLabel: (ctx, el) => 'Part ' + (+el.dataset.pt + 1),
+    tap(ctx, el) {
+      TK.closePops(); const s = ctx.s, e = el.closest && el.closest('[data-pt]'); if (!e || s.all) return;
+      const i = +e.dataset.pt;
+      return ctx.act(() => { s.shaded = i < s.shaded && i + 1 === s.shaded ? i : i + 1; def.check(s);
+        if (s.shaded > s.num) ctx.toast(`How many parts is ${s.num}/${s.den}?`); });
+    },
+    summary: ctx => { const s = ctx.s; return { den: s.den, num: s.num, whole: s.whole, part: s.part, unk: s.unk, shaded: s.shaded }; },
+    help: [{ demo: 'tap', say: 'Tap the parts to shade them. Tap One part to write each part.', show: () => ({ tap: true, pts: [] }) }],
+    tips: ['Ask "How many equal parts is the whole cut into?"', 'Ask "What is one part?" before "What are the shaded parts?"', 'For find the whole: "Is the number we know the whole, or only some parts?"'],
+    coach: [HELPBTN],
+    parse, plan,
+  };
+  function FRt(s) { return s.num + ' of ' + s.den + ' parts'; }
+  TK.define(def);
+  const open = c => TK.open('fracamount', c);
+  window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { fracamount: ['▭ Fraction of an amount', open] });
+})();

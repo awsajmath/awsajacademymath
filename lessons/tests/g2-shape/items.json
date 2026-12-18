@@ -27,12 +27,12 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W25",
+   "test_week": "W26",
    "lessons": [
     {
      "id": "G2_Measure_and_draw_accurately",
      "title": "Measure and draw accurately",
-     "week": "W20",
+     "week": "W21",
      "codes": [
       "2.MD.A.1",
       "3.MD.B.4"
@@ -42,7 +42,7 @@
     {
      "id": "G2_Recognise_and_describe_2D_shapes",
      "title": "Recognize and describe 2D shapes",
-     "week": "W23",
+     "week": "W25",
      "codes": [
       "2.G.A.1",
       "K.G.A.2"
@@ -52,7 +52,7 @@
     {
      "id": "G2_Recognise_and_describe_3D_shapes",
      "title": "Recognize and describe 3D shapes",
-     "week": "W23",
+     "week": "W25",
      "codes": [
       "2.G.A.1",
       "1.G.A.1"
@@ -62,7 +62,7 @@
     {
      "id": "G2_Turns_and_angles",
      "title": "Turns and angles",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "2.G.A.1"
      ],
@@ -71,7 +71,7 @@
     {
      "id": "G2_Make_3D_shapes",
      "title": "Make 3D shapes",
-     "week": "W24",
+     "week": "W26",
      "codes": [
       "2.G.A.1",
       "1.G.A.1",
@@ -83,7 +83,7 @@
     {
      "id": "G2_Right_angles",
      "title": "Right angles",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "2.G.A.1",
       "4.G.A.2"
@@ -93,7 +93,7 @@
     {
      "id": "G2_Draw_polygons",
      "title": "Draw polygons",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "2.G.A.1"
      ],
@@ -156,19 +156,19 @@
       "level": "WARN",
       "where": "G2.G.2 Standard",
       "rule": "sampled",
-      "msg": "\"Turns and angles\" (G2_Turns_and_angles, W23) has no problem that makes an assessment item"
+      "msg": "\"Turns and angles\" (G2_Turns_and_angles, W26) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Standard",
       "rule": "sampled",
-      "msg": "\"Right angles\" (G2_Right_angles, W25) has no problem that makes an assessment item"
+      "msg": "\"Right angles\" (G2_Right_angles, W26) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-shape/standard-pre.pdf",
      "key": "g2-shape/standard-pre-key.pdf",
      "pages": 4,
@@ -205,7 +205,7 @@
         "id": "G2_Measure_and_draw_accurately",
         "title": "Measure and draw accurately",
         "url": "/lessons/g2-measure-and-draw-accurately/",
-        "week": "W20",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "on_ruler"
        },
@@ -245,7 +245,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W23",
+        "week": "W25",
         "problem": "Exit ticket 1",
         "helper": "pshape"
        },
@@ -284,7 +284,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W23",
+        "week": "W25",
         "problem": "Exit ticket 1",
         "helper": "solid"
        },
@@ -323,7 +323,7 @@
         "id": "G2_Make_3D_shapes",
         "title": "Make 3D shapes",
         "url": "/lessons/g2-make-3d-shapes/",
-        "week": "W24",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "solid"
        },
@@ -361,7 +361,7 @@
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W25",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "dotpaper"
        },
@@ -373,7 +373,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-shape/standard-post.pdf",
      "key": "g2-shape/standard-post-key.pdf",
      "pages": 2,
@@ -410,7 +410,7 @@
         "id": "G2_Measure_and_draw_accurately",
         "title": "Measure and draw accurately",
         "url": "/lessons/g2-measure-and-draw-accurately/",
-        "week": "W20",
+        "week": "W21",
         "problem": "Exit ticket 1",
         "helper": "on_ruler"
        },
@@ -450,7 +450,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W23",
+        "week": "W25",
         "problem": "You Do 1",
         "helper": "pshape"
        },
@@ -488,7 +488,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W23",
+        "week": "W25",
         "problem": "You Do 2",
         "helper": "solid"
        },
@@ -527,7 +527,7 @@
         "id": "G2_Make_3D_shapes",
         "title": "Make 3D shapes",
         "url": "/lessons/g2-make-3d-shapes/",
-        "week": "W24",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "skeleton"
        },
@@ -565,7 +565,7 @@
         "id": "G2_Draw_polygons",
         "title": "Draw polygons",
         "url": "/lessons/g2-draw-polygons/",
-        "week": "W25",
+        "week": "W26",
         "problem": "Exit ticket 2",
         "helper": "shape"
        },
@@ -579,12 +579,12 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W25",
+   "test_week": "W26",
    "lessons": [
     {
      "id": "G2_Recognise_and_describe_2D_shapes",
      "title": "Recognize and describe 2D shapes",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "2.G.A.1",
       "K.G.A.2"
@@ -594,7 +594,7 @@
     {
      "id": "G2_Recognise_and_describe_3D_shapes",
      "title": "Recognize and describe 3D shapes",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "2.G.A.1",
       "1.G.A.1"
@@ -604,7 +604,7 @@
     {
      "id": "G2_Turns_and_angles",
      "title": "Turns and angles",
-     "week": "W24",
+     "week": "W26",
      "codes": [
       "2.G.A.1"
      ],
@@ -613,7 +613,7 @@
     {
      "id": "G2_Right_angles",
      "title": "Right angles",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "2.G.A.1",
       "4.G.A.2"
@@ -677,19 +677,19 @@
       "level": "WARN",
       "where": "G2.G.2 Priority",
       "rule": "sampled",
-      "msg": "\"Turns and angles\" (G2_Turns_and_angles, W24) has no problem that makes an assessment item"
+      "msg": "\"Turns and angles\" (G2_Turns_and_angles, W26) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "G2.G.2 Priority",
       "rule": "sampled",
-      "msg": "\"Right angles\" (G2_Right_angles, W25) has no problem that makes an assessment item"
+      "msg": "\"Right angles\" (G2_Right_angles, W26) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-shape/priority-pre.pdf",
      "key": "g2-shape/priority-pre-key.pdf",
      "pages": 4,
@@ -726,7 +726,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W23",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "pshape"
        },
@@ -764,7 +764,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "pshape"
        },
@@ -803,7 +803,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W23",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "solid"
        },
@@ -841,7 +841,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "solid"
        },
@@ -853,7 +853,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-shape/priority-post.pdf",
      "key": "g2-shape/priority-post-key.pdf",
      "pages": 2,
@@ -891,7 +891,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "pshape"
        },
@@ -930,7 +930,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 4",
         "helper": "shape_row"
        },
@@ -975,7 +975,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 3",
         "helper": "solids"
        },
@@ -1014,7 +1014,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 4",
         "helper": "solid"
        },
@@ -1028,12 +1028,12 @@
   "essential": {
    "name": "Essential pacing",
    "lessons_per_week": 2,
-   "test_week": "W25",
+   "test_week": "W26",
    "lessons": [
     {
      "id": "G2_Recognise_and_describe_2D_shapes",
      "title": "Recognize and describe 2D shapes",
-     "week": "W23",
+     "week": "W26",
      "codes": [
       "2.G.A.1",
       "K.G.A.2"
@@ -1043,7 +1043,7 @@
     {
      "id": "G2_Recognise_and_describe_3D_shapes",
      "title": "Recognize and describe 3D shapes",
-     "week": "W24",
+     "week": "W26",
      "codes": [
       "2.G.A.1",
       "1.G.A.1"
@@ -1053,7 +1053,7 @@
     {
      "id": "G2_Right_angles",
      "title": "Right angles",
-     "week": "W25",
+     "week": "W26",
      "codes": [
       "2.G.A.1",
       "4.G.A.2"
@@ -1117,13 +1117,13 @@
       "level": "WARN",
       "where": "G2.G.2 Essential",
       "rule": "sampled",
-      "msg": "\"Right angles\" (G2_Right_angles, W25) has no problem that makes an assessment item"
+      "msg": "\"Right angles\" (G2_Right_angles, W26) has no problem that makes an assessment item"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g2-shape/essential-pre.pdf",
      "key": "g2-shape/essential-pre-key.pdf",
      "pages": 4,
@@ -1160,7 +1160,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W23",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "pshape"
        },
@@ -1198,7 +1198,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 1",
         "helper": "pshape"
        },
@@ -1237,7 +1237,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W24",
+        "week": "W26",
         "problem": "Exit ticket 1",
         "helper": "solid"
        },
@@ -1275,7 +1275,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W24",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "solid"
        },
@@ -1287,7 +1287,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g2-shape/essential-post.pdf",
      "key": "g2-shape/essential-post-key.pdf",
      "pages": 2,
@@ -1325,7 +1325,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 2",
         "helper": "pshape"
        },
@@ -1364,7 +1364,7 @@
         "id": "G2_Recognise_and_describe_2D_shapes",
         "title": "Recognize and describe 2D shapes",
         "url": "/lessons/g2-recognise-and-describe-2d-shapes/",
-        "week": "W23",
+        "week": "W26",
         "problem": "You Do 4",
         "helper": "shape_row"
        },
@@ -1409,7 +1409,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W24",
+        "week": "W26",
         "problem": "You Do 3",
         "helper": "solids"
        },
@@ -1448,7 +1448,7 @@
         "id": "G2_Recognise_and_describe_3D_shapes",
         "title": "Recognize and describe 3D shapes",
         "url": "/lessons/g2-recognise-and-describe-3d-shapes/",
-        "week": "W24",
+        "week": "W26",
         "problem": "You Do 4",
         "helper": "solid"
        },

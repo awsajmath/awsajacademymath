@@ -691,3 +691,8 @@ html.dark .dm-card.ans, .wyt.dark .dm-card.ans { background: #17301f; }
 .wy-dm .dm-next, .wy-dm .dm-next span { color: #fff; }
 /* a narrow panel: the equation has its own row, the switch and its buttons the row under it */
 .wyt.narrow .wy-eqn { flex-basis: 100%; min-width: 100%; }
+/* side panel, last Show me step (18 Dec): the answer card takes the full width (its Why line and Class echo wrap less,
+   so the picture keeps its height); Back + Again and All steps sit in one row under it */
+.wyt.dmstack .wy-dm:has(.dm-card.ans) .dm-card { grid-column: 1 / -1; grid-row: 1; }
+.wyt.dmstack .wy-dm:has(.dm-card.ans) .dm-nav { grid-column: 1; grid-row: 2; justify-self: start; }
+.wyt.dmstack .wy-dm:has(.dm-card.ans) .dm-play { grid-column: 2; grid-row: 2; }

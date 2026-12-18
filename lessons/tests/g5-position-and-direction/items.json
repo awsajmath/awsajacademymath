@@ -72,7 +72,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-position-and-direction/standard-pre.pdf",
      "key": "g5-position-and-direction/standard-pre-key.pdf",
      "pages": 2,
@@ -208,7 +208,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 6"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-position-and-direction/standard-post.pdf",
      "key": "g5-position-and-direction/standard-post-key.pdf",
      "pages": 2,
@@ -391,7 +391,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-position-and-direction/priority-pre.pdf",
      "key": "g5-position-and-direction/priority-pre-key.pdf",
      "pages": 2,
@@ -527,7 +527,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 6"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-position-and-direction/priority-post.pdf",
      "key": "g5-position-and-direction/priority-post-key.pdf",
      "pages": 2,
@@ -710,7 +710,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-position-and-direction/essential-pre.pdf",
      "key": "g5-position-and-direction/essential-pre-key.pdf",
      "pages": 2,
@@ -846,7 +846,7 @@
      "paper_numbers": "Part 1: 1 to 3; Part 2 (these items): 4 to 6"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-position-and-direction/essential-post.pdf",
      "key": "g5-position-and-direction/essential-post-key.pdf",
      "pages": 2,

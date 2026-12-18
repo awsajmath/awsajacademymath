@@ -117,7 +117,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-length-and-height/standard-pre.pdf",
      "key": "g1-length-and-height/standard-pre-key.pdf",
      "pages": 4,
@@ -368,7 +368,7 @@
      "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-length-and-height/standard-post.pdf",
      "key": "g1-length-and-height/standard-post-key.pdf",
      "pages": 2,
@@ -640,7 +640,7 @@
     {
      "id": "G1_Compare_lengths_and_heights",
      "title": "Compare lengths and heights",
-     "week": "W15",
+     "week": "W16",
      "codes": [
       "1.MD.A.1",
       "2.MD.A.4"
@@ -714,7 +714,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-length-and-height/priority-pre.pdf",
      "key": "g1-length-and-height/priority-pre-key.pdf",
      "pages": 4,
@@ -835,7 +835,7 @@
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/g1-compare-lengths-and-heights/",
-        "week": "W15",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "strips"
        },
@@ -873,7 +873,7 @@
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/g1-compare-lengths-and-heights/",
-        "week": "W15",
+        "week": "W16",
         "problem": "You Do 4",
         "helper": "heights"
        },
@@ -965,7 +965,7 @@
      "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-length-and-height/priority-post.pdf",
      "key": "g1-length-and-height/priority-post-key.pdf",
      "pages": 2,
@@ -1086,7 +1086,7 @@
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/g1-compare-lengths-and-heights/",
-        "week": "W15",
+        "week": "W16",
         "problem": "You Do 2",
         "helper": "Constant"
        },
@@ -1124,7 +1124,7 @@
         "id": "G1_Compare_lengths_and_heights",
         "title": "Compare lengths and heights",
         "url": "/lessons/g1-compare-lengths-and-heights/",
-        "week": "W15",
+        "week": "W16",
         "problem": "You Do 5",
         "helper": "Constant"
        },
@@ -1226,7 +1226,7 @@
     {
      "id": "G1_Measure_in_centimetres",
      "title": "Measure length with cubes",
-     "week": "W15",
+     "week": "W16",
      "codes": [
       "1.MD.A.2",
       "1.MD.A.1",
@@ -1311,7 +1311,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g1-length-and-height/essential-pre.pdf",
      "key": "g1-length-and-height/essential-pre-key.pdf",
      "pages": 4,
@@ -1350,7 +1350,7 @@
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
         "url": "/lessons/g1-measure-in-centimetres/",
-        "week": "W15",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "hm"
        },
@@ -1392,7 +1392,7 @@
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
         "url": "/lessons/g1-measure-in-centimetres/",
-        "week": "W15",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "hm"
        },
@@ -1562,7 +1562,7 @@
      "paper_numbers": "Part 1: 1 to 4; Part 2 (these items): 5 to 10"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g1-length-and-height/essential-post.pdf",
      "key": "g1-length-and-height/essential-post-key.pdf",
      "pages": 2,
@@ -1601,7 +1601,7 @@
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
         "url": "/lessons/g1-measure-in-centimetres/",
-        "week": "W15",
+        "week": "W16",
         "problem": "Exit ticket 1",
         "helper": "hm"
        },
@@ -1643,7 +1643,7 @@
         "id": "G1_Measure_in_centimetres",
         "title": "Measure length with cubes",
         "url": "/lessons/g1-measure-in-centimetres/",
-        "week": "W15",
+        "week": "W16",
         "problem": "You Do 1",
         "helper": "hm"
        },

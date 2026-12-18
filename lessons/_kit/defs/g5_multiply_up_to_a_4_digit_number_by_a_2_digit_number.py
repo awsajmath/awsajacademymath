@@ -119,7 +119,7 @@ L["learn_guide"] = gd(intro="In this part we learn 3 words: partial product, pla
 
 attach(L, {
     "prereq": [
-        N("In this problem we multiply by 1 digit.", "7 × 6 = 42, 40 × 6 = 240, 100 × 6 = 600: 882.", ["Ones: 42, write 2, carry 4.", "Tens: 24 + 4 = 28.", "Hundreds: 6 + 2 = 8."],
+        N("In this problem we multiply by 1 digit.", "7 × 6 = 42, 40 × 6 = 240, 100 × 6 = 600: 882.", ["Ones: 42, write 2, exchange 40 ones for 4 tens.", "Tens: 24 + 4 = 28.", "Hundreds: 6 + 2 = 8."],
           "Frame: “147 × 6 = ___.”", "Place value counters.", "Forgetting the carried 4. Response: “Add the small digit.”",
           stuck="Gate: if this is not secure, practice the short method first.", tools=[COL_T("×", "147", "6")]),
         N("In this problem we multiply by tens.", "12 × 6 = 72, so 12 × 6 tens = 72 tens = 720.", ["12 × 6 = 72.", "72 tens = 720."],

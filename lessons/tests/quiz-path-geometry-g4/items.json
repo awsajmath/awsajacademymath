@@ -445,7 +445,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -557,6 +557,57 @@
         "4.G.A.1",
         "4.MD.C.6"
        ],
+       "prompt": "You draw a 120° angle. Is it acute or obtuse? Circle one.",
+       "form_prompt": "You draw a 120° angle. Is it acute or obtuse? Circle one.",
+       "form": "as on paper",
+       "kind": "choice",
+       "choices": [
+        "acute",
+        "obtuse"
+       ],
+       "answer": "obtuse",
+       "accept": [
+        "obtuse"
+       ],
+       "paper_answer": "obtuse",
+       "answer_full": "obtuse (120° is bigger than 90°)",
+       "points": 1,
+       "help": "You draw a 120° angle. Is it acute or obtuse? Circle one. Is it acute or obtuse?",
+       "read_aloud": "You draw a 120° angle. Is it acute or obtuse? Circle one. Is it acute or obtuse?",
+       "model_boxes": false,
+       "answer_line": "acute obtuse",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Draw_lines_and_angles_accurately",
+        "title": "Draw lines and angles accurately",
+        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
+        "slug": "g4-draw-lines-and-angles-accurately",
+        "week": "Week 2",
+        "problem": "Exit ticket 2",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "110": "120"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-geometry-g4-w02-4",
+       "n": 4,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.G.A.1",
+        "4.MD.C.6"
+       ],
        "prompt": "Draw a 175° angle. The vertex is the red dot.",
        "form_prompt": "Draw a 175° angle. The vertex is the red dot. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
@@ -578,7 +629,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-geometry-g4/w02.html",
-        "cell": "youdo-2"
+        "cell": "youdo-3"
        },
        "source_lesson": {
         "id": "G4_Draw_lines_and_angles_accurately",
@@ -593,59 +644,6 @@
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {
         "145": "175"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-geometry-g4-w02-4",
-       "n": 4,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.G.A.1",
-        "4.MD.C.6"
-       ],
-       "prompt": "Omar wants a 10° angle. Omar marks the red dot. Is Omar right? Explain.",
-       "form_prompt": "Omar wants a 10° angle. Omar marks the red dot. Is Omar right? Explain.",
-       "form": "as on paper",
-       "kind": "text",
-       "choices": [],
-       "answer": "No",
-       "accept": [
-        "No",
-        "no"
-       ],
-       "paper_answer": "No",
-       "answer_full": "No. The dot is at 170° on the scale from his line. 10° is smaller than 90°: the dot must be low, near 10.",
-       "points": 1,
-       "help": "Omar wants a 10° angle. Omar marks the red dot. Is Omar right? Explain.",
-       "read_aloud": "Omar wants a 10° angle. Omar marks the red dot. Is Omar right? Explain.",
-       "model_boxes": false,
-       "answer_line": "Yes No I know because ___.",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-geometry-g4/w02.html",
-        "cell": "youdo-3"
-       },
-       "source_lesson": {
-        "id": "G4_Draw_lines_and_angles_accurately",
-        "title": "Draw lines and angles accurately",
-        "url": "/lessons/g4-draw-lines-and-angles-accurately/",
-        "slug": "g4-draw-lines-and-angles-accurately",
-        "week": "Week 2",
-        "problem": "You Do 6",
-        "helper": "protractor"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "20": "10",
-        "160": "170"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -788,7 +786,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 4,
+      "warn": 7,
       "findings": [
        {
         "level": "WARN",
@@ -801,6 +799,24 @@
         "where": "quiz-path-geometry-g4 W03 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g4 W03 3",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g4 W03 4",
+        "rule": "numbers",
+        "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-geometry-g4 W03 4",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -936,22 +952,22 @@
        "ccss": [
         "4.MD.C.7"
        ],
-       "prompt": "Find the missing angle.",
-       "form_prompt": "Find the missing angle. 170 − 90 = ___",
+       "prompt": "Find the whole angle.",
+       "form_prompt": "Find the whole angle. 30 + 30 + 30 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "80",
+       "answer": "90",
        "accept": [
-        "80"
+        "90"
        ],
-       "paper_answer": "80°",
-       "answer_full": "80°",
+       "paper_answer": "30° + 30° + 30° = 90°",
+       "answer_full": "30° + 30° + 30° = 90°",
        "points": 1,
-       "help": "Find the missing angle. What is 170 minus 90?",
-       "read_aloud": "Find the missing angle. What is 170 minus 90?",
+       "help": "Find the whole angle. What is 30 plus 30 plus 30?",
+       "read_aloud": "Find the whole angle. What is 30 plus 30 plus 30?",
        "model_boxes": false,
-       "answer_line": "170 − 90 = ___",
+       "answer_line": "30 + 30 + 30 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -965,15 +981,12 @@
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
         "week": "Week 3",
-        "problem": "You Do 4",
+        "problem": "You Do 6",
         "helper": "A"
        },
-       "how": "numbers changed",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "60": "80",
-        "150": "170"
-       },
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
@@ -988,21 +1001,21 @@
         "4.MD.C.7"
        ],
        "prompt": "Find the missing angle.",
-       "form_prompt": "Find the missing angle. 160 − 90 = ___",
+       "form_prompt": "Find the missing angle. 90 − 30 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
-       "answer": "70",
+       "answer": "60",
        "accept": [
-        "70"
+        "60"
        ],
-       "paper_answer": "70°",
-       "answer_full": "70°",
+       "paper_answer": "60°",
+       "answer_full": "60°",
        "points": 1,
-       "help": "Find the missing angle. What is 160 minus 90?",
-       "read_aloud": "Find the missing angle. What is 160 minus 90?",
+       "help": "Find the missing angle. What is 90 minus 30?",
+       "read_aloud": "Find the missing angle. What is 90 minus 30?",
        "model_boxes": false,
-       "answer_line": "160 − 90 = ___",
+       "answer_line": "90 − 30 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1016,15 +1029,12 @@
         "url": "/lessons/g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle/",
         "slug": "g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle",
         "week": "Week 3",
-        "problem": "You Do 4",
+        "problem": "Exit ticket 2",
         "helper": "A"
        },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "60": "70",
-        "150": "160"
-       },
+       "how": "as in the lesson, no number to change",
+       "reuse": "same question as another assessment",
+       "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
         "most_miss": "Teach the lesson again to the whole class."
