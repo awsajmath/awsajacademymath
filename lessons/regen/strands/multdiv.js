@@ -1336,7 +1336,7 @@
         { text: 'Work it out.', change: expr + ' = ' + p, say: 'There are ' + p + ' ' + things + '.' }];
       return {
         prompt: lead + ' How many ' + things + '?', frame: frame, picture: '', ans: ans, join: v.blank ? ', ' : undefined, leak: v.blank ? 'joined' : '',
-        steps: steps, mistake: f.reduce(function (a, b) { return a + b; }, 0) + ' = added the choices, not multiplied.',
+        steps: steps, mistake: (function (sm) { return sm === p ? '' : sm + ' = added the choices, not multiplied.'; })(f.reduce(function (a, b) { return a + b; }, 0)),
         meta: { f: f, kind: v.kind, max: Math.max.apply(null, f), answerText: v.blank ? expr + ' = ' + p : undefined }
       };
     }
@@ -2157,7 +2157,7 @@
       } else {
         core.frame = P.unit ? '[] groups' : left ? '[] left over' : '[]'; core.ans = [String(ans)];
         core.steps.push({ text: left ? 'Count the ones left over.' : 'Count the groups.', change: left ? rem + ' left over' : q + ' groups', say: left ? rem + ' left over.' : 'There are ' + q + ' groups.' });
-        core.mistake = left ? q + ' = counted the groups, not the left over.' : n + ' = counted all the things, not the groups.';
+        core.mistake = left ? (q === rem ? '' : q + ' = counted the groups, not the left over.') : n + ' = counted all the things, not the groups.';
       }
       return core;
     }
@@ -3292,7 +3292,7 @@
         var pr = c === 0 ? R(2, 5) : c === 1 ? R(6, 12) : c === 2 ? R(13, 99) : c === 3 ? R(101, 999) : R(1001, 2499);
         var Ys = c === 0 ? [20, 50] : c === 1 ? [20, 50, 100] : c === 2 ? [100, 200, 500, 1000] : c === 3 ? [1000, 2000, 5000, 10000] : [5000, 10000, 20000, 50000];
         var Y = Ys.filter(function (y) { return y > a * pr; })[0];
-        if (!Y || pr % 10 === 0 || a === pr) continue;
+        if (!Y || pr % 10 === 0 || a === pr || Y === 2 * a * pr) continue;  // change must not equal the cost (the common mistake)
         v = { a: a, p: pr, Y: Y };
       } else if (form === 'sum') {
         a = c <= 2 ? R(2, 9) : c === 3 ? R(11, 20) : R(21, 60); b = c <= 2 ? R(2, 9) : c === 3 ? R(2, 20) : R(21, 60);
