@@ -2884,6 +2884,14 @@
     tiers: function () { return WO_TIERS; },
     pick: function (r, t, P) {
       var kind = P.kind || 'groups', ops = String(P.ops || (kind === 'share' ? '÷−×' : '+×−'));
+      if (kind === 'greater') {
+        // two calculations with × 0 or × 1 (the number first or second); "They are equal." is the third choice
+        var hi = [20, 99, 999][Math.min(2, t.c)], lo = [2, 21, 100][Math.min(2, t.c)], fs = ['a×0', '0×a', 'a×1', '1×a'], e = [];
+        for (var j = 0; j < 2; j++) e.push([pick(r, fs), ri(r, lo, hi)]);
+        if (r() < 0.4) e[1][1] = e[0][1];
+        if (e[0][0] === e[1][0] && e[0][1] === e[1][1]) e[1][0] = e[0][0] === 'a×0' ? 'a×1' : 'a×0';
+        return { kind: kind, e: e, a: e[0][1], b: e[1][1], ord: [0, 1, 2] };
+      }
       var ab = woPair(r, t, function (a, b) { return a !== b && (ops.indexOf('−') < 0 || kind === 'share' || a > b) && (kind !== 'times' || a * b !== a + b); });
       var v = { kind: kind, a: ab[0], b: ab[1], ops: ops, set: ri(r, 0, WO_SET.length - 1), div: kind === 'op' ? r() < 0.5 : false, name: storyName(r) };
       var n = kind === 'times' ? 4 : kind === 'means' || kind === 'op' ? 2 : ops.length;
@@ -2904,6 +2912,16 @@
             { text: 'Find the × sentence.', change: a + ' × ' + b, say: 'Circle ' + a + ' × ' + b + '.' }];
         why = items.map(function (s, i) { return i === right ? '' : (s.indexOf('+') >= 0 ? 'adds the numbers' : s.indexOf('−') >= 0 ? 'takes away' : s.indexOf('×') >= 0 ? 'multiplies, but sharing divides' : 'divides, but equal groups multiply'); });
         mistake = 'Circling ' + items[right === 0 ? 1 : 0] + ': it does not show ' + (sh ? 'sharing' : 'equal groups') + '.';
+      } else if (v.kind === 'greater') {
+        var ex = v.e.map(function (x) { return x[0].replace('a', fmt(x[1])).replace('×', ' × '); });
+        var ev = v.e.map(function (x) { return x[0].indexOf('0') >= 0 ? 0 : x[1]; });
+        items = [ex[0], ex[1], 'They are equal.']; right = ev[0] === ev[1] ? 2 : ev[0] > ev[1] ? 0 : 1; lett = true;
+        prompt = 'Which is greater? Circle it.';
+        steps = [{ text: 'Times 0 makes 0. Times 1 keeps the number.', change: ex[0] + ' = ' + fmt(ev[0]) + ', ' + ex[1] + ' = ' + fmt(ev[1]), say: 'Do not work it out the long way.' },
+          { text: 'Compare the two answers.', change: items[right], say: right === 2 ? 'They are the same.' : items[right] + ' is greater.' }];
+        why = [right === 0 ? '' : ex[0] + ' = ' + fmt(ev[0]), right === 1 ? '' : ex[1] + ' = ' + fmt(ev[1]), right === 2 ? '' : 'they are not the same'];
+        mistake = 'Thinking times 0 keeps the number.';
+        p = Math.max(v.a, v.b);
       } else if (v.kind === 'means') {
         items = [a + ' groups of ' + b, a + ' + ' + b]; right = 0;
         prompt = fill4(P.lead || 'Circle what {a} × {b} means.', { a: a, b: b });
@@ -3108,6 +3126,94 @@
       return o;
     };
   })();
+  // ---- multdiv_estimate (round 5): estimates. params.kind: mul ("Estimate 4,812 × 2. Circle the closest." the choices 10
+  // times apart; params.lead the lesson's words, params.n 3 or 4 choices), sub ("Which is the best estimate of 720 − 290?"
+  // round to the nearest 100; choices 100 apart and the sum), notmore ("Circle the one that is not more than 96. 4 × 20 = 80
+  // 4 × 30 = 120"), div ("Estimate 834 ÷ 18. | 800 ÷ 20 = []"). Numbers are never near a rounding edge.
+  // Tiers (c): mul 3 digits × 1 digit, 4 digits × 1 digit, 4 digits × 2 digits; sub 3 digits, 4 digits; notmore ÷ 2 to 5,
+  // 6 to 9, 11 to 25; div 3 digits ÷ 2 digits (to 20 to 50), 4 digits ÷ 2 digits.
+  var ES_TIERS = { mul: [{ c: 0, simple: 1 }, { c: 1, simple: 1 }, { c: 2, simple: 1 }], sub: [{ c: 0, simple: 1 }, { c: 1, simple: 1 }],
+    notmore: [{ c: 0, simple: 1 }, { c: 1, simple: 1 }, { c: 2, simple: 1 }], div: [{ c: 0, simple: 1 }, { c: 1, simple: 1 }] };
+  function esNear(r, lead, p) { var u = Math.pow(10, p), off = ri(r, -Math.floor(u * 0.28), Math.floor(u * 0.28)); return lead * u + off; }
+  D.multdiv_estimate = {
+    label: 'Estimate: circle the closest, round and work it out', grades: ['G4', 'G5'],
+    defaults: { G4: 1, G5: 1 },
+    tiers: function (P) { return ES_TIERS[P.kind] || ES_TIERS.mul; },
+    defaultTier: function (P) { return P.kind === 'sub' || P.kind === 'div' ? 0 : 1; },
+    pick: function (r, t, P) {
+      var kind = ES_TIERS[P.kind] ? P.kind : 'mul', c = t.c;
+      for (var i = 0; i < 400; i++) {
+        if (kind === 'mul') {
+          var la = ri(r, 1, 9), a = esNear(r, la, c === 0 ? 2 : 3), b, rb;
+          if (c < 2) { b = ri(r, 2, 9); rb = b; } else { rb = 10 * ri(r, 2, 9); b = rb + ri(r, -3, 3); if (b === rb) continue; }
+          if (a === la * Math.pow(10, c === 0 ? 2 : 3) || la * rb < 2 || String(a).length !== (c === 0 ? 3 : 4)) continue;
+          var n = P.n === 4 ? 4 : 3, ra0 = la * Math.pow(10, c === 0 ? 2 : 3), e0 = ra0 * rb, oks = [];
+          // the smallest choice stays a whole number of 10 or more
+          for (var at0 = 1; at0 < n; at0++) if (e0 % Math.pow(10, at0) === 0 && e0 / Math.pow(10, at0) >= 10) oks.push(at0);
+          if (!oks.length) continue;
+          return { kind: kind, a: a, b: b, ra: ra0, rb: rb, at: oks[ri(r, 0, oks.length - 1)], n: n };
+        }
+        if (kind === 'sub') {
+          var p = c === 0 ? 2 : 3, ra2 = ri(r, 4, 9), rs = ri(r, 1, ra2 - 2), x = esNear(r, ra2, p), y = esNear(r, rs, p);
+          if (x % Math.pow(10, p) === 0 || y % Math.pow(10, p) === 0 || String(x).length !== p + 1 || String(y).length !== p + 1) continue;
+          // where the best estimate sits among the 3 choices in a row (the sum is the 4th); with rs 1 the sum would be a 4th step up
+          var at2 = ri(r, 0, ra2 - rs >= 3 ? 2 : 1);
+          if (at2 === 0 && rs === 1) at2 = 1;
+          return { kind: kind, a: x, b: y, ra: ra2 * Math.pow(10, p), rb: rs * Math.pow(10, p), at: at2 };
+        }
+        if (kind === 'notmore') {
+          var k = c === 0 ? ri(r, 2, 5) : c === 1 ? ri(r, 6, 9) : ri(r, 11, 25), m = ri(r, 1, 9) * 10, lo2 = k * m, n2 = ri(r, lo2 + 1, lo2 + k * 10 - 1);
+          return { kind: kind, k: k, m: m, n: n2, sw: r() < 0.5 };
+        }
+        var d0 = 10 * ri(r, 2, 5), q = c === 0 ? ri(r, 11, 49) : ri(r, 110, 490), n0 = d0 * q, dd = d0 + ri(r, -3, 3), nn = n0 + ri(r, -Math.floor(n0 * 0.02), Math.floor(n0 * 0.02));
+        if (q % 10 === 0 || dd === d0 || nn === n0 || (c === 0) !== (n0 < 1000) || n0 >= 10000) continue;
+        // the lesson rounds the number to the nearest 100 (834 to 800): keep n0 a multiple of 100 and nn rounding to it
+        if (n0 % 100 || Math.round(nn / 100) * 100 !== n0) continue;
+        return { kind: 'div', a: nn, b: dd, ra: n0, rb: d0 };
+      }
+      throw new Error('multdiv_estimate: no numbers');
+    },
+    build: function (v, P) {
+      var A = fmt(v.a), B = fmt(v.b);
+      if (v.kind === 'notmore') {
+        var f1 = v.k + ' × ' + v.m + ' = ' + fmt(v.k * v.m), f2 = v.k + ' × ' + (v.m + 10) + ' = ' + fmt(v.k * (v.m + 10)), its = v.sw ? [f2, f1] : [f1, f2], rt = v.sw ? 1 : 0;
+        var wy = ['', '']; wy[1 - rt] = fmt(v.k * (v.m + 10)) + ' is more than ' + fmt(v.n);
+        return { prompt: 'Circle the one that is not more than ' + fmt(v.n) + '.', frame: '', picture: '', ans: [f1], choices: { style: 'circle', items: its, right: rt, why: wy },
+          steps: [{ text: 'Look at each answer.', change: fmt(v.k * v.m) + ' and ' + fmt(v.k * (v.m + 10)), say: 'Which is not more than ' + fmt(v.n) + '?' },
+            { text: 'Circle the one that is not more.', change: f1, say: fmt(v.k * v.m) + ' is less than ' + fmt(v.n) + '.' }],
+          mistake: 'Circling the one that is more than ' + fmt(v.n) + '.', meta: { max: v.n } };
+      }
+      if (v.kind === 'div') {
+        var e = v.ra / v.rb;
+        return { prompt: 'Estimate ' + A + ' ÷ ' + B + '.', frame: fmt(v.ra) + ' ÷ ' + v.rb + ' = []', picture: '', ans: [fmt(e)],
+          steps: [{ text: 'Round the numbers.', change: A + ' is about ' + fmt(v.ra) + ', ' + B + ' is about ' + v.rb, say: 'Round to numbers that divide easily.' },
+            { text: 'Divide the rounded numbers.', change: fmt(v.ra) + ' ÷ ' + v.rb + ' = ' + fmt(e), say: 'The answer is about ' + fmt(e) + '.' }],
+          mistake: fmt(e * 10) + ' = put one 0 too many.', meta: { max: v.a } };
+      }
+      var est = v.kind === 'mul' ? v.ra * v.rb : v.ra - v.rb, opts, at = v.at, q = A + (v.kind === 'mul' ? ' × ' : ' − ') + B;
+      if (v.kind === 'sub' && P.form === 'work') {
+        // "Estimate 680 − 410. Round to the nearest 100. | 680 − 410 ≈ [] − [] = []" (params.near: the rounding said and the numbers in the frame)
+        var u = v.ra >= 1000 ? '1,000' : '100';
+        return { prompt: 'Estimate ' + q + '.' + (P.near ? ' Round to the nearest ' + u + '.' : ''), frame: (P.near ? q + ' ' : '') + '≈ [] − [] = []', picture: '',
+          ans: [fmt(v.ra), fmt(v.rb), fmt(est)],
+          steps: [{ text: 'Round each number to the nearest ' + u + '.', change: fmt(v.ra) + ' and ' + fmt(v.rb), say: A + ' is about ' + fmt(v.ra) + '. ' + B + ' is about ' + fmt(v.rb) + '.' },
+            { text: 'Subtract the rounded numbers.', change: fmt(v.ra) + ' − ' + fmt(v.rb) + ' = ' + fmt(est), say: 'The estimate is ' + fmt(est) + '.' }],
+          mistake: fmt(v.ra + v.rb) + ' = added, not subtracted.', meta: { max: v.a } };
+      }
+      if (v.kind === 'mul') { opts = []; for (var i = 0; i < v.n; i++) opts.push(est * Math.pow(10, i - at)); }
+      else { var st = 100 * Math.pow(10, String(v.ra).length - 3); at = v.at == null ? 1 : v.at; opts = [est - at * st, est + (1 - at) * st, est + (2 - at) * st, v.ra + v.rb]; }
+      var items = opts.map(fmt), lead = v.kind === 'mul' ? fill4(P.lead || 'Estimate {a} × {b}. Circle the closest.', { a: A, b: B }) : fill4(P.lead || 'Which is the best estimate of {a} − {b}? Circle it.', { a: A, b: B });
+      var why = items.map(function (x, i) { return i === at ? '' : x + ' is far from ' + q; });
+      return { prompt: lead, frame: '', picture: '', ans: [fmt(est)], choices: { items: items, right: at, why: why },
+        steps: [{ text: 'Round each number.', change: fmt(v.ra) + (v.kind === 'mul' ? ' × ' : ' − ') + fmt(v.rb), say: A + ' is about ' + fmt(v.ra) + '. ' + B + ' is about ' + fmt(v.rb) + '.' },
+          { text: 'Work out the rounded numbers.', change: fmt(est), say: 'The best estimate is ' + fmt(est) + '.' }],
+        mistake: v.kind === 'mul' ? 'Picking a choice with one 0 too many or too few.' : fmt(v.ra + v.rb) + ' = added, not subtracted.', meta: { max: Math.max(v.a, v.b) } };
+    }
+  };
+  D.multdiv_estimate.demo = [{ label: 'G5 Multiply 4-digit by 2-digit: the best estimate', params: { grade: 'G5', kind: 'mul', n: 4, lead: 'Which is the best estimate for {a} × {b}? Circle.', tier: 2 },
+    values: { kind: 'mul', a: 2031, b: 29, ra: 2000, rb: 30, at: 2, n: 4 }, src: 'G5 Multiply_up_to_a_4_digit_number_by_a_2_digit_number youdo 4: "Which is the best estimate for 2,031 × 29? Circle."' },
+    { label: 'G5 Mental calculations: estimate a difference', params: { grade: 'G5', kind: 'sub', form: 'work', near: 1, tier: 0 }, values: { kind: 'sub', a: 680, b: 410, ra: 700, rb: 400 },
+      src: 'G5 Mental_calculations_and_estimation wedo 2: "Estimate 680 − 410. Round to the nearest 100."' }];
   D.multdiv_whichop.demo = [{ label: 'G3 One-step problems: circle the number sentence for 4 groups of 3', params: { grade: 'G3', kind: 'groups', ops: '+×−', tier: 0 }, values: { kind: 'groups', a: 4, b: 3, ops: '+×−', set: 0, ord: [0, 1, 2] },
     src: 'G3 One_step_multiplication_and_division_word_problems prereq 1: "Circle the number sentence for 4 groups of 3. 4 + 3  4 × 3  4 − 3"' },
     { label: 'G4 Times as many: circle the equation', params: { grade: 'G4', kind: 'times', tier: 0 }, values: { kind: 'times', a: 3, b: 5, ops: '+×−', set: 0, ord: [0, 1, 2, 3] },

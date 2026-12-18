@@ -1093,6 +1093,10 @@ def _whichop(text):
     m = re.match(r"(\d+) [a-z]+\. (\d+) [a-z]+ in each [a-z]+\. How many [a-z]+\? Circle × or ÷\.", t)
     if m:
         return {"kind": "op", "c": _wocls(int(m.group(1)), int(m.group(2)))}
+    m = re.match(r"Which is greater\? Circle it\. \| a\) ([\d,]+) × ([\d,]+) b\) ([\d,]+) × ([\d,]+) c\) They are equal\.$", t)
+    if m:
+        big = max(int(x.replace(",", "")) for x in m.groups())
+        return {"kind": "greater", "c": 0 if big <= 20 else 1 if big <= 99 else 2}
     m = re.match(r"(\d+) is (\d+) times as many as (\d+)\. Circle the equation\.", t)
     if m:
         return {"kind": "times", "c": _wocls(int(m.group(2)), int(m.group(3)))}
@@ -1163,3 +1167,37 @@ def _timesas(text):
 
 
 ROUND3["multdiv_timesas"] = _timesas
+
+
+def _estimate(text):
+    head, work = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    ns = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", text)]
+    P = {}
+    if "not more than" in text:
+        P["kind"] = "notmore"
+        k = ns[1] if len(ns) > 1 else 2
+        P["c"] = 0 if k <= 5 else 1 if k <= 9 else 2
+    elif "÷" in text:
+        P["kind"] = "div"
+        P["c"] = 0 if ns[0] < 1000 else 1
+    elif "−" in text:
+        P["kind"] = "sub"
+        if "Circle" not in head:
+            P["form"] = "work"
+            if "Round to the nearest" in head:
+                P["near"] = 1
+        P["c"] = 0 if ns[0] < 1000 else 1
+    else:
+        P["kind"] = "mul"
+        a, b = ns[0], ns[1]
+        n = len(re.findall(r"\b[a-d]\)", work))
+        if n == 4:
+            P["n"] = 4
+        m = re.match(r"(.*?)[\d,]+ × \d+(.*)$", head)
+        if m:
+            P["lead"] = m.group(1) + "{a} × {b}" + m.group(2)
+        P["c"] = 0 if a < 1000 else 1 if b < 10 else 2
+    return P
+
+
+ROUND3["multdiv_estimate"] = _estimate

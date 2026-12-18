@@ -25,6 +25,13 @@ const solve = {
       a = +m[2]; b = +m[3]; H.ok(N(m[1]) === a * b, 'multdiv_whichop: times as many is a product');
       // the right equation: the total alone on one side, a × b on the other
       right = items.findIndex((it) => { const q = /^([\d,]+) = (\d+) × (\d+)$/.exec(it); return q && N(q[1]) === +q[2] * +q[3]; });
+    } else if (/^Which is greater\? Circle it\.$/.test(pr)) {
+      const val = (e) => { const q = /^([\d,]+) × ([\d,]+)$/.exec(e); return q ? N(q[1]) * N(q[2]) : null; };
+      const v0 = val(items[0]), v1 = val(items[1]);
+      H.ok(v0 != null && v1 != null && items[2] === 'They are equal.' && /× [01]$|^[01] ×/.test(items[0]) && /× [01]$|^[01] ×/.test(items[1]), 'multdiv_whichop: two × 0 or × 1 cards and equal');
+      right = v0 === v1 ? 2 : v0 > v1 ? 0 : 1;
+      a = Math.max(...items.slice(0, 2).map((e) => Math.max(...e.split(' × ').map(N)))); b = a;
+      return { answer: [LET[right]], right, score: [a <= 20 ? 0 : a <= 99 ? 1 : 2] };
     } else if (/^Circle × or ÷\.$/.test(pr)) {
       if ((m = /^([\d,]+) [a-z]+ go into (\d+) [a-z]+\. Each [a-z]+ gets the same\./.exec(st))) { a = +m[2]; b = N(m[1]) / a; right = items.indexOf('÷'); }
       else if ((m = /^(\d+) [a-z]+\. (\d+) [a-z]+ in each [a-z]+\./.exec(st))) { a = +m[1]; b = +m[2]; right = items.indexOf('×'); }
@@ -58,15 +65,53 @@ const solve = {
     H.ok((H.part(pic, 'ten').match(/data-obj="/g) || []).length === 10, 'multdiv_tenframes: the first group has 10');
     H.ok(k >= 1 && objs === 10 * k, 'multdiv_tenframes: each group in the picture has 10');
     return { answer: [String(k), String(10 * k)], score: [band(k, [1, 4, 7])] };
+  },
+  multdiv_estimate(p, H) {
+    const pr = String(p.prompt), f = String(p.frame || '');
+    const lead = (x) => { const u = Math.pow(10, String(x).length - 1); return Math.round(x / u) * u; };
+    const near = (x, u) => Math.round(x / u) * u;
+    let m;
+    if ((m = /^Circle the one that is not more than ([\d,]+)\.$/.exec(pr))) {
+      const n = N(m[1]), items = p.choices.items, ok = [];
+      let k = 0;
+      items.forEach((it, i) => { const q = /^(\d+) × (\d+) = ([\d,]+)$/.exec(it); H.ok(q && +q[1] * +q[2] === N(q[3]), 'multdiv_estimate: each fact is true'); k = +q[1]; if (N(q[3]) <= n) ok.push(i); });
+      H.ok(ok.length === 1, 'multdiv_estimate: exactly one is not more');
+      return { answer: [items[ok[0]]], right: ok[0], score: [band(k, [5, 9])] };
+    }
+    if ((m = /^Estimate ([\d,]+) ÷ (\d+)\.$/.exec(pr))) {
+      const a = N(m[1]), b = +m[2], ra = near(a, 100), rb = near(b, 10), q = /^([\d,]+) ÷ (\d+) = \[\]$/.exec(f);
+      H.ok(q && N(q[1]) === ra && +q[2] === rb && ra % rb === 0, 'multdiv_estimate: the frame shows the rounded numbers');
+      return { answer: [H.fmt(ra / rb)], score: [a >= 1000 ? 1 : 0] };
+    }
+    if ((m = /^Estimate ([\d,]+) − ([\d,]+)\.(?: Round to the nearest ([\d,]+)\.)?$/.exec(pr))) {
+      const a = N(m[1]), b = N(m[2]), u = m[3] ? N(m[3]) : a >= 1000 ? 1000 : 100;
+      H.ok(/≈ \[\] − \[\] = \[\]$/.test(f), 'multdiv_estimate: the frame asks for the rounded numbers');
+      return { answer: [near(a, u), near(b, u), near(a, u) - near(b, u)].map(H.fmt), score: [a >= 1000 ? 1 : 0] };
+    }
+    const items = p.choices.items.map(N);
+    let est, sc;
+    if ((m = /([\d,]+) × (\d+)/.exec(pr))) {
+      const a = N(m[1]), b = +m[2];
+      est = lead(a) * (b < 10 ? b : near(b, 10)); sc = a < 1000 ? 0 : b < 10 ? 1 : 2;
+      for (let i = 1; i < items.length; i++) H.ok(items[i] === items[i - 1] * 10, 'multdiv_estimate: the choices are 10 times apart');
+      H.ok(Number.isInteger(items[0]) && items[0] >= 10, 'multdiv_estimate: whole-number choices');
+    } else if ((m = /([\d,]+) − ([\d,]+)/.exec(pr))) {
+      const a = N(m[1]), b = N(m[2]), u = a >= 1000 ? 1000 : 100;
+      est = near(a, u) - near(b, u); sc = a >= 1000 ? 1 : 0;
+    }
+    const right = items.indexOf(est);
+    H.ok(right >= 0 && items.filter((x) => x === est).length === 1, 'multdiv_estimate: exactly one best estimate');
+    return { answer: [LET[right]], right, score: [sc] };
   }
 };
 function score(n, k) { return [k >= 12 ? (n >= 1000 ? 5 : 4) : n >= 1000 ? 3 : n >= 100 ? 2 : n >= 51 ? 1 : 0]; }
 
 const params = {
-  multdiv_whichop: [{}, { kind: 'groups', ops: '+×' , lead: 'Circle {a} groups of {b}.' }, { kind: 'share' }, { kind: 'means' }, { kind: 'op' }, { kind: 'times' }],
+  multdiv_whichop: [{}, { kind: 'groups', ops: '+×' , lead: 'Circle {a} groups of {b}.' }, { kind: 'share' }, { kind: 'means' }, { kind: 'op' }, { kind: 'times' }, { kind: 'greater', grades: ['G3'] }],
   multdiv_remstory: [{}, { kind: 'left', form: 'lab', ctx: 'pencils' }, { kind: 'left', form: 'words', ctx: 'bottles' }, { kind: 'left', form: 'fill', ctx: 'eggs' }, { kind: 'left', ctx: 'sticks' },
     { kind: 'up', ctx: 'cookies' }, { kind: 'up', ctx: 'visitors' }, { kind: 'up', form: 'eq', ctx: 'cookies' }, { kind: 'upc', ctx: 'cupcakes' }, { kind: 'seats', ctx: 'people' }],
-  multdiv_tenframes: [{}, { form: 'trays' }, { form: 'groups' }]
+  multdiv_tenframes: [{}, { form: 'trays' }, { form: 'groups' }],
+  multdiv_estimate: [{}, { kind: 'mul', n: 4, lead: 'Which is the best estimate for {a} × {b}? Circle.' }, { kind: 'sub' }, { kind: 'sub', form: 'work' }, { kind: 'sub', form: 'work', near: 1 }, { kind: 'notmore' }, { kind: 'div' }]
 };
 
 const pages = [
