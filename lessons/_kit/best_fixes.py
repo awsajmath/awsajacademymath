@@ -49,13 +49,33 @@ def _sub(text, slug, pat, dec, enc):
     return pat.sub(rep, text), n[0]
 
 
+# the Support tab's concrete / visual tool rows (<div class="gstool" data-role=... data-best=...>): only the list changes
+GST_ESC = re.compile(r'(<div class=\\"gstool\\" data-role=\\"\w+\\" data-best=\\")((?:[^"\\]|\\[^"])*)(\\")')
+GST_RAW = re.compile(r'(<div class="gstool" data-role="\w+" data-best=")([^"]*)(")')
+
+
+def _sub_gst(text, slug, pat, dec, enc):
+    F = fixes().get(slug) or []
+    n = [0]
+    def rep(m):
+        try: cur = json.loads(H.unescape(dec(m.group(2))))
+        except ValueError: return m.group(0)
+        for f in F:
+            if f.get('support') and cur == f['old']:
+                n[0] += 1; return m.group(1) + enc(H.escape(json.dumps(f['new'], ensure_ascii=False))) + m.group(3)
+        return m.group(0)
+    return pat.sub(rep, text), n[0]
+
+
 def apply_text(text, slug):
     """Built index.html: guides sit in JSON strings (escaped quotes, ASCII only)."""
     dec = lambda s: json.loads('"' + s + '"')
     enc = lambda d: json.dumps(d, ensure_ascii=False)[1:-1]
     text, a = _sub(text, slug, ESC, dec, enc)
     text, b = _sub(text, slug, RAW, lambda s: s, _same)
-    return text, a + b
+    text, c = _sub_gst(text, slug, GST_ESC, dec, lambda t: json.dumps(t, ensure_ascii=False)[1:-1])
+    text, d = _sub_gst(text, slug, GST_RAW, lambda s: s, _same)
+    return text, a + b + c + d
 
 
 def apply_lesson(L, slug):
@@ -64,8 +84,9 @@ def apply_lesson(L, slug):
     n = [0]
     def walk(o):
         if isinstance(o, str):
-            if 'gbest' not in o: return o
+            if 'gbest' not in o and 'gstool' not in o: return o
             t, k = _sub(o, slug, RAW, lambda s: s, _same); n[0] += k
+            t, k = _sub_gst(t, slug, GST_RAW, lambda s: s, _same); n[0] += k
             return type(o)(t) if type(o) is not str else t
         if isinstance(o, list):
             for i, v in enumerate(o): o[i] = walk(v)

@@ -2715,7 +2715,8 @@
     // a total up to 100: the counters share mat; bigger totals and "find the whole": Fraction of an amount (tk/fracamount.js, Tim 18 Dec)
     fractionofset: c => !(+c.den >= 2) ? null : +c.total > 0 && +c.total <= 100 && c.unknown !== 'whole' ? { k: 'sharemat', total: +c.total, groups: +c.den, mode: 'share' } : Object.assign({}, c, { k: 'fracamount' }),
     nets: c => c.shape ? { k: 'shapes3d', shape: c.shape, show: ['net'] } : null,
-    numrods: c => Array.isArray(c.rods) && !c.trains ? { k: 'cube', towers: c.rods } : null,
+    // rods alone: cube towers; rods with a train to match: Number rods (tk/rodtrain.js, Tim 18 Dec)
+    numrods: c => !Array.isArray(c.rods) ? null : Array.isArray(c.trains) && c.trains.length ? Object.assign({}, c, { k: 'rodtrain' }) : { k: 'cube', towers: c.rods },
     symmetry: c => c.shape && !c.complete && !c.cells ? { k: 'shapes2d', shape: c.shape, show: ['symmetry'] } : null,
   };
   const toolSwap = c => { if (!c || TOOLS[c.k] || !SWAP[c.k]) return c; let o = null; try { o = SWAP[c.k](c); } catch (e) { o = null; }
