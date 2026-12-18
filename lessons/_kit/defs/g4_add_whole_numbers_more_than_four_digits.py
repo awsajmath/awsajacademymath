@@ -166,8 +166,8 @@ L = dict(
              work=fr("QR {B}"), a="QR 32,125", multistep=True),
         dict(stars=3, prompt="A stadium has 3 matches. 35,480 fans come to match 1. 32,490 fans come to match 2. 42,630 fans come to match 3. Find how many fans come in total.",
              work=fr("{B} fans"), a="110,600", multistep=True),
-        dict(stars=3, prompt="Kim says 46,375 + 28,519 = 74,884. Circle True or False. Explain.", svg=colpic(46375, 28519),
-             work=TF + fr("The sum is {B}"), a="False. Kim did not add the exchanged 1 ten. 46,375 + 28,519 = 74,894."),
+        dict(stars=3, prompt="Khadija says 46,375 + 28,519 = 74,884. Circle True or False. Explain.", svg=colpic(46375, 28519),
+             work=TF + fr("The sum is {B}"), a="False. Khadija did not add the exchanged 1 ten. 46,375 + 28,519 = 74,894."),
     ],
     exit=[
         dict(wide=True, prompt="Add. Use the columns.", svg=colpic(32461, 4352), a="36,813"),
@@ -275,8 +275,8 @@ attach(L, {
         N("In this problem we add 3 numbers.", "Step 1: 35,480 + 32,490 = 67,970. Step 2: 67,970 + 42,630 = 110,600.", ["Add matches 1 and 2.", "Add match 3.", "110,600 fans."],
           "Frame: “First I add ___. Then I add ___.”", "Grid: 1 addition on each side.", "Stopping after 1 step. Response: “Did you add all 3 matches?”",
           tell="“2 steps: add, then add again.”", tools=[COL(35480, 32490)], reveals="Plans a multi-step problem."),
-        N("In this problem we check Kim's answer.", "5 + 9 = 14 ones: exchange 1 ten. Tens 7 + 1 + 1 = 9, but Kim wrote 8. 74,894.",
-          ["Add the ones: exchange.", "Tens: add the 1.", "Circle False."], "Frame: “Kim forgot ___.”", "Counters for ones and tens.",
+        N("In this problem we check Khadija's answer.", "5 + 9 = 14 ones: exchange 1 ten. Tens 7 + 1 + 1 = 9, but Khadija wrote 8. 74,894.",
+          ["Add the ones: exchange.", "Tens: add the 1.", "Circle False."], "Frame: “Khadija forgot ___.”", "Counters for ones and tens.",
           "Circling True. Response: “Add the tens column again.”", tell="“Check every exchange.”", reveals="Spots a missing exchange."),
     ],
     "exit": [
@@ -363,7 +363,7 @@ _add_support(L, {
         _sup(["Build 35,480 + 32,490 with counters: 67,970.", "Add 42,630 with counters: 110,600."],
              ["Bar model with 3 parts: 35,480, 32,490, 42,630.", "2 column additions, one after the other."], "“Add 2 matches, then add the third.”",
              [COL(35480, 32490), COL(67970, 42630), {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [35480, 32490, 42630], "unit": "fans", "answer": 110600}]),
-        _ca(46375, 28519, "Find Kim's tens: the exchanged 1 ten is missing."),
+        _ca(46375, 28519, "Find Khadija's tens: the exchanged 1 ten is missing."),
     ],
     "exit": [_ca(32461, 4352), _ca(54937, 23592)],
 })

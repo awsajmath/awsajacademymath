@@ -25,7 +25,7 @@
   "bf8fceb00d": "*Perimeter* is 2 lengths / and 2 widths. | 2 lengths are [30]. / 1 length is [15]. / x = [7].",
   "00e434dea2": "I *undo* the + 4 first, / then the × 3. | 19 − 4 = 15. / 3b = [15]. / b = [5].",
   "1e4a180878": "Doubles it is 2n. / Adds 3 is + 3. / I *undo* the + 3 first. | [2n + 3] = 15. / 2n = [12]. / n = [6].",
-  "fe919096ee": "Alex is y. / Brett is y + 3. / I *undo* the + 3 first. | 2y + 3 = 25. / 2y = [22]. y = [11]. / Brett is [14].",
+  "be4dee3b85": "Ahmed is y. / Badr is y + 3. / I *undo* the + 3 first. | 2y + 3 = 25. / 2y = [22]. y = [11]. / Badr is [14].",
   "279af9fd1e": "The *equal sign* works / both ways. / I undo the + 2 first. | 26 − 2 = 24. / 4b = [24]. b = [6]. / 4 × 6 + 2 = 26."
  }
 }

@@ -67,10 +67,10 @@ L = dict(
         dict(stars=1, prompt="Which color has the fewest cars? Circle.", svg=CARS, work=choices(["red", "blue", "white", "yellow"]), a="yellow"),
         dict(stars=2, prompt="Find how many more white cars than red cars.", svg=CARS, work=big("{B} more"), a="12 − 10 = 2 more"),
         dict(stars=2, prompt="Circle all the colors with more than 8 cars.", svg=CARS, work=choices(["red", "blue", "white", "yellow"]), a="red and white"),
-        dict(stars=2, prompt="Max says: “Blue and yellow together are the same as white.” Is Max right? Explain why.", svg=CARS,
+        dict(stars=2, prompt="Majid says: “Blue and yellow together are the same as white.” Is Majid right? Explain why.", svg=CARS,
              work=yes_no() + fr("7 + 3 = {S}"), a="No. 7 + 3 = 10, but white is 12."),
         dict(stars=3, prompt="Find how many cars there are in total.", svg=CARS_S, work=True, a="10 + 7 + 12 + 3 = 32 cars"),
-        dict(stars=3, wide=True, prompt="Jo says: “Both classes got the same number of stickers on Wednesday.” Is Jo right? Explain why.",
+        dict(stars=3, wide=True, prompt="Joud says: “Both classes got the same number of stickers on Wednesday.” Is Joud right? Explain why.",
              svg=labeled([CL3, CL4], gap=40), work=yes_no() + fr("Class 3: {S}") + fr("Class 4: {S}"), a="No. Class 3: 20. Class 4: 40."),
     ],
     exit=[
@@ -159,14 +159,14 @@ attach(L, {
         N("In this problem we circle all colors more than 8.", "★★ We must change squares into cars with the key first: red 10 and white 12 are more than 8; blue 7 and yellow 3 are not.", ["Write each value.", "Check: more than 8?", "Circle red and white."],
           "Frame: “Red and white have more than 8.”", "Write values at the row ends.", "Circling blue (7). Response: “Is 7 more than 8?”",
           tell="“Circle ALL the colors.”", tools=[SC(2, 12)]),
-        N("In this problem we check Max's idea.", "★★ Blue 7 + yellow 3 = 10, but white is 12: Max is wrong.", ["Blue 7.", "Yellow 3.", "7 + 3 = 10.", "White 12: No."],
+        N("In this problem we check Majid's idea.", "★★ Blue 7 + yellow 3 = 10, but white is 12: Majid is wrong.", ["Blue 7.", "Yellow 3.", "7 + 3 = 10.", "White 12: No."],
           "Frame: “No. 7 + 3 = 10, not 12.”", "Write each value first.", "Agreeing because the rows look close. Response: “Find the values.”",
           tell="“Check with numbers.”", tools=[CMP(12, 10, "white", "blue + yellow")]),
         N("In this problem we find the total.", "★★★ Put together all the colors: add every value: 10 + 7 + 12 + 3 = 32.", ["Write 10, 7, 12, 3.", "7 + 3 = 10.", "10 + 10 + 12 = 32."],
           "Frame: “There are 32 cars in total.”", "Make 10 first (7 + 3).", "Adding squares (16). Response: “Add cars, not squares.”",
           tell="“Find each value. Then add.”", reveals="Totals with a key of 2. Skip if overloaded.", tools=[PT([10, 7, 12, 3])]),
         N("In this problem we compare 2 pictograms.", "★★★ Same 4 circles, different keys: 4 × 5 = 20, 4 × 10 = 40.", ["Class 3 key 5: 20.", "Class 4 key 10: 40.", "Circle No."],
-          "Frame: “No. Class 3 got 20. Class 4 got 40.”", "Skip count each row with its own key.", "Agreeing with Jo. Response: “Read both keys.”",
+          "Frame: “No. Class 3 got 20. Class 4 got 40.”", "Skip count each row with its own key.", "Agreeing with Joud. Response: “Read both keys.”",
           tell="“Check each key.”", reveals="Reads 2 different keys. Skip if overloaded.", tools=[CMP(40, 20, "Class 4", "Class 3")]),
     ],
     "exit": [
@@ -184,7 +184,7 @@ L["youdo"][0]["guide"] = gd(**{**L["youdo"][0]["guide"].kw,
     "intro": "In this problem we read red and blue.",
     "point": "1 square = 2 cars, so we count in 2s: red 5 squares is 10; blue 3 squares is 6 and half a square is half of 2, 1: 7.",
     "steps": ["Read the key: 2.", "Red: count in 2s, 10.", "Blue: 6, and half a square is 1: 7."]})
-L["youdo"].pop(5)   # Max: blue + yellow = white? (the same check-a-claim type as We Do 3 and Jo)
+L["youdo"].pop(5)   # Majid: blue + yellow = white? (the same check-a-claim type as We Do 3 and Joud)
 L["youdo"].pop(2)
 L["youdo"].pop(1)
 L["exit"].pop(1)    # the exit ticket fits only 1 problem on the sheet; the difference is in We Do 2 and You Do 2
@@ -371,7 +371,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 more (fingers or the 2 card): 12 − 10 = 2 more', tool={'k': 'pictogram', 'mode': 'picture', 'cats': ['red', 'blue', 'white', 'yellow'], 'vals': [10, 7, 12, 3], 'key': 2, 'unit': 'cars', 'icon': 'square'}),
         dict(mode='tap', card='word', prompt='Point to all the colors with more than 8 cars.', choices=['red', 'blue', 'white', 'yellow'], answers=['red', 'white'], correct_when='Points to red and white', tool={'k': 'pictogram', 'mode': 'picture', 'cats': ['red', 'blue', 'white', 'yellow'], 'vals': [10, 7, 12, 3], 'key': 2, 'unit': 'cars', 'icon': 'square'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[31, 32, 33], answer=32, correct_when='Shows 32 cars (the number cards): 10 + 7 + 12 + 3 = 32 cars', tool={'k': 'pictogram', 'mode': 'picture', 'cats': ['red', 'blue', 'white', 'yellow'], 'vals': [10, 7, 12, 3], 'key': 2, 'unit': 'cars', 'icon': 'square'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Jo right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Class 3: 20. Class 4: 40.', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Class 4', 'value': 40}, {'label': 'Class 3', 'value': 20}], 'diff': '?', 'answer': 20}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Joud right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Class 3: 20. Class 4: 40.', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Class 4', 'value': 40}, {'label': 'Class 3', 'value': 20}], 'diff': '?', 'answer': 20}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[24, 25, 26], answer=25, correct_when='Shows 25 ice creams (the number cards): 25 ice creams', tool={'k': 'pictogram', 'mode': 'picture', 'cats': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], 'vals': [30, 20, 40, 15, 25], 'key': 10, 'unit': 'ice creams', 'icon': 'star'}),

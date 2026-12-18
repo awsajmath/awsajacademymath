@@ -1,8 +1,185 @@
 {
  "strand": "fractions-decimals-percentages",
- "not_yet": "^(?!(?:(?:^(?=.*(?:True or False|Is \\w+ (?:right|correct)\\?))(?!.*(?:for each|Estimate|\\bso\\b|fact family|Find|mistake|\\bthen\\b|because|Fix|Try|Color|Has \\w+|think|Look at|always|bond|whole|part|difference|double|counters|left|more than|less than|Now|Ron has|eats|eaten|drive|check|\\d [+−×÷] [\\d,]+ = [\\d,]+ [+−×÷]|(?!x)x))(?=(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d+/\\d+) [+−×] (?:\\d+/\\d+) = (?:\\d+/\\d+)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d+/\\d+) [+−×] (?:\\d+/\\d+) = (?:\\d+/\\d+)(?![\\d/]|[.,]\\d| [+−×÷=r] )(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d+/\\d+) [+−×] (?:\\d+/\\d+) = (?:\\d+/\\d+)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*$))|(?:^(?=.*(?:True or False|Is \\w+ (?:right|correct)\\?))(?!.*(?:for each|Estimate|\\bso\\b|fact family|Find|mistake|\\bthen\\b|because|Fix|Try|Color|Has \\w+|think|Look at|always|bond|whole|part|difference|double|counters|left|more than|less than|Now|Ron has|eats|eaten|drive|check|\\d [+−×÷] [\\d,]+ = [\\d,]+ [+−×÷]|÷ (?!10\\b|100\\b|1,000\\b)\\d))(?=(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) [+−×÷] (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) = (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) [+−×÷] (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) = (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*)(?![\\d/]|[.,]\\d| [+−×÷=r] )(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) [+−×÷] (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) = (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*$))))[\\s\\S]*?(?:True or False|True False|Tiny|says|Explain|why\\b|Draw|Match|Sort|Colou?r|agree|correct\\?|Is .* right|Circle|Shade\\b|Mark |Yes No|yes no|Which|word form|How much|How far|How long|How tall|How many more|left\\?|QR|\\bkg\\b|\\bkm\\b|\\bcm\\b|\\bml\\b|liters?|feet|in tall|seconds|perimeter|(?<!shaded )area|What is the same|different|Split each|(?<!the point )two ways|(?<!\\d in )2 ways|in two|Decompose(?! \\d+ \\d+/\\d+ into)|Find 2 ways|Use each card|Complete the table|family|wall|Estimate|pattern|another way|(?<!\\d )in \\d+ ways|Then check)",
- "not_yet_note": "Starts with an exception for the check_* rules (True or False for one number sentence, lessons/regen/types/check.js): those problems are matched, the rest of not_yet is unchanged.",
+ "not_yet": "^(?!(?:(?:^Shade more parts to make 1 whole\\. \\| \\d+/\\d+ \\+ = 1$)|(?:(?=.*\\ba\\) .* b\\) )(?:What is \\d+/\\d+ of \\d+\\?(?!.*both)|^\\d+/\\d+ of \\d+ = \\?))|(?:(?=.*\\ba\\) .* b\\) )^\\d+/\\d+ of a number is \\d+\\. (?:What is the whole|Circle the number))|(?:(?=.*\\ba\\) .* b\\) )^What is \\d+ × \\d+ \\d+/\\d+\\?)|(?:(?=.*\\ba\\) .* b\\) )^Which is \\d+/\\d+ ÷ \\d+\\?)|(?:(?=.*\\ba\\) .* b\\) )^Round [\\d.]+ to (?:the nearest whole number|1 decimal place)\\. Circle it\\.)|(?:(?=.*\\ba\\) .* b\\) )^(?:Find )?\\d*\\.?\\d+ [+−] \\d*\\.?\\d+(?: = \\?)?[.] ?Circle (?:it|the answer)\\.|^\\d*\\.?\\d+ [+−] \\d*\\.?\\d+ = \\? Circle it\\.)|(?:(?=.*\\ba\\) .* b\\) )^Find [\\d.,]+ [×÷] (?:10|100|1,000)\\. Circle the answer\\.)|(?:(?=.*\\ba\\) .* b\\) )^Find \\d+\\.\\d+ [×÷] \\d\\. Circle the answer\\.)|(?:(?=.*\\ba\\) .* b\\) )^Find \\d+ ÷ 0\\.\\d\\. Circle the answer\\.)|(?:(?=.*\\ba\\) .* b\\) )^What is the complement of 0\\.\\d+ to 1\\?)|(?:(?=.*\\ba\\) .* b\\) )^Which decimal is (?:equal to )?\\d+/\\d+\\?)|(?:(?=.*\\ba\\) .* b\\) )^Circle the missing number\\. \\| × (?:10|100|1,000) = )|(?:^Convert \\d+/\\d+ to a mixed number\\. Circle each whole\\.)|(?:^(?:\\| )?(?:Are the (?:2 )?parts (?:equal|the same size)\\?(?: Circle(?: equal or (?:unequal|not equal)| Yes or No)?\\.)?|Circle (?:Yes or No\\. Are the parts equal\\?|equal or (?:unequal|not equal)\\.)|The bread is cut into \\d parts\\. Circle equal or unequal\\.)(?: \\[PIC\\])? ?\\|? ?(?:\\[PIC\\] )?(?:equal (?:not equal|unequal)|Yes No)\\s*$)|(?:^(?:\\| )?(?:Is (?:one half|1 2|1 quarter|1 4) shaded\\? Circle(?: yes or no)?\\.|Does this show (?:a quarter|three quarters)\\? Circle(?: yes or no)?\\.)(?: \\[PIC\\])? ?\\|? ?(?:Yes No|yes no)\\s*$)|(?:^How much is shaded\\? Circle(?: it)?\\. \\| (?:A\\.|a\\)) one (?:quarter|half|whole))|(?:^(?:\\| )?(?:\\w+ and \\w+ share \\d+ (?:dates|grapes)\\. )?Are the groups equal\\?(?: Circle(?: yes or no)?\\.)?(?: \\[PIC\\])? ?\\|? ?(?:equal not equal|Yes No)\\s*$))|(?:(?:^(?=.*(?:True or False|Is \\w+ (?:right|correct)\\?))(?!.*(?:for each|Estimate|\\bso\\b|fact family|Find|mistake|\\bthen\\b|because|Fix|Try|Color|Has \\w+|think|Look at|always|bond|whole|part|difference|double|counters|left|more than|less than|Now|Ron has|eats|eaten|drive|check|\\d [+−×÷] [\\d,]+ = [\\d,]+ [+−×÷]|(?!x)x))(?=(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d+/\\d+) [+−×] (?:\\d+/\\d+) = (?:\\d+/\\d+)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d+/\\d+) [+−×] (?:\\d+/\\d+) = (?:\\d+/\\d+)(?![\\d/]|[.,]\\d| [+−×÷=r] )(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d+/\\d+) [+−×] (?:\\d+/\\d+) = (?:\\d+/\\d+)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*$))|(?:^(?=.*(?:True or False|Is \\w+ (?:right|correct)\\?))(?!.*(?:for each|Estimate|\\bso\\b|fact family|Find|mistake|\\bthen\\b|because|Fix|Try|Color|Has \\w+|think|Look at|always|bond|whole|part|difference|double|counters|left|more than|less than|Now|Ron has|eats|eaten|drive|check|\\d [+−×÷] [\\d,]+ = [\\d,]+ [+−×÷]|÷ (?!10\\b|100\\b|1,000\\b)\\d))(?=(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) [+−×÷] (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) = (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) [+−×÷] (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) = (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*)(?![\\d/]|[.,]\\d| [+−×÷=r] )(?:(?!(?<![\\d,./])(?<!\\d )(?<![+−×÷=] )(?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) [+−×÷] (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*) = (?:\\d[\\d,]*\\.\\d+|\\d[\\d,]*)(?![\\d/]|[.,]\\d| [+−×÷=r] )).)*$))))[\\s\\S]*?(?:True or False|True False|Tiny|says|Explain|why\\b|Draw|Match|Sort|Colou?r|agree|correct\\?|Is .* right|Circle|Shade\\b|Mark |Yes No|yes no|Which|word form|How much|How far|How long|How tall|How many more|left\\?|QR|\\bkg\\b|\\bkm\\b|\\bcm\\b|\\bml\\b|liters?|feet|in tall|seconds|perimeter|(?<!shaded )area|What is the same|different|Split each|(?<!the point )two ways|(?<!\\d in )2 ways|in two|Decompose(?! \\d+ \\d+/\\d+ into)|Find 2 ways|Use each card|Complete the table|family|wall|Estimate|pattern|another way|(?<!\\d )in \\d+ ways|Then check)",
+ "not_yet_note": "Starts with an exception for the check_* rules (True or False for one number sentence, lessons/regen/types/check.js): those problems are matched, the rest of not_yet is unchanged. Then (18 Dec) an exception for one-answer lettered choices (\"Find 6.3 − 2.5. Circle the answer. | a) 3.8 b) 4.2 ...\"): the rules below send them to their type with params.form 'choices'.",
  "rules": [
+  {
+   "type": "fractions_make_whole",
+   "grades": "G3",
+   "pattern": "^Shade more parts to make 1 whole\\. \\| \\d+/\\d+ \\+ = 1$",
+   "unblock": true,
+   "note": "shade the rest: the same sum"
+  },
+  {
+   "type": "addsub_sub",
+   "grades": "G3 G4",
+   "pattern": "^(?:\\| |Find \\d{1,2} − \\d{1,2}\\. \\| )\\d{1,2} − \\d(?: =)?$",
+   "note": "prereq, borrowed from addsub_rules.json"
+  },
+  {
+   "type": "addsub_add2",
+   "grades": "G3 G4",
+   "pattern": "^(?:\\| |(?:Use base 10\\. )?(?:Work out|Find) \\d\\d [+−] \\d\\d\\.(?: Add the ones, then the tens\\.| Show the exchange\\.)? \\| |Find the difference between \\d\\d and \\d\\d\\. \\| )(?:[1-9]1 \\+ [1-9][12345678]|[1-9]2 \\+ [1-9][1234567]|[1-9]3 \\+ [1-9][123456]|[1-9]4 \\+ [1-9][12345]|[1-9]5 \\+ [1-9][1234]|[1-9]6 \\+ [1-9][123]|[1-9]7 \\+ [1-9][12]|[1-9]8 \\+ [1-9][1])(?: =)?$",
+   "note": "prereq, borrowed from addsub_rules.json"
+  },
+  {
+   "type": "addsub_column",
+   "grades": "G3 G4",
+   "pattern": "^\\| [\\d,]{3,} (\\+|−) [\\d,]{2,} =$",
+   "note": "prereq: a bare column sum"
+  },
+  {
+   "type": "addsub_three",
+   "grades": "G2",
+   "pattern": "^\\| \\d+ \\+ \\d+ \\+ \\d+ =$",
+   "note": "prereq: a bare sum of three"
+  },
+  {
+   "type": "fractions_of_amount",
+   "grades": "G4 G5",
+   "pattern": "(?=.*\\ba\\) .* b\\) )(?:What is \\d+/\\d+ of \\d+\\?(?!.*both)|^\\d+/\\d+ of \\d+ = \\?)",
+   "note": "lettered choices: params.form 'choices' (fractions_params.py)",
+   "unblock": true
+  },
+  {
+   "type": "fractions_whole",
+   "grades": "G4 G5",
+   "pattern": "(?=.*\\ba\\) .* b\\) )^\\d+/\\d+ of a number is \\d+\\. (?:What is the whole|Circle the number)",
+   "unblock": true
+  },
+  {
+   "type": "fractions_times_whole",
+   "grades": "G4 G5",
+   "pattern": "(?=.*\\ba\\) .* b\\) )^What is \\d+ × \\d+ \\d+/\\d+\\?",
+   "unblock": true
+  },
+  {
+   "type": "fractions_div_whole",
+   "grades": "G5",
+   "pattern": "(?=.*\\ba\\) .* b\\) )^Which is \\d+/\\d+ ÷ \\d+\\?",
+   "unblock": true
+  },
+  {
+   "type": "fractions_dec_round",
+   "grades": "G3 G4 G5",
+   "pattern": "(?=.*\\ba\\) .* b\\) )^Round [\\d.]+ to (?:the nearest whole number|1 decimal place)\\. Circle it\\.",
+   "unblock": true
+  },
+  {
+   "type": "fractions_dec_addsub",
+   "grades": "G3 G4 G5",
+   "pattern": "(?=.*\\ba\\) .* b\\) )^(?:Find )?\\d*\\.?\\d+ [+−] \\d*\\.?\\d+(?: = \\?)?[.] ?Circle (?:it|the answer)\\.|^\\d*\\.?\\d+ [+−] \\d*\\.?\\d+ = \\? Circle it\\.",
+   "unblock": true
+  },
+  {
+   "type": "fractions_dec_shift",
+   "grades": "G3 G4 G5",
+   "pattern": "(?=.*\\ba\\) .* b\\) )^Find [\\d.,]+ [×÷] (?:10|100|1,000)\\. Circle the answer\\.",
+   "unblock": true
+  },
+  {
+   "type": "fractions_dec_muldiv",
+   "grades": "G4 G5",
+   "pattern": "(?=.*\\ba\\) .* b\\) )^Find \\d+\\.\\d+ [×÷] \\d\\. Circle the answer\\.",
+   "unblock": true
+  },
+  {
+   "type": "fractions_dec_div_dec",
+   "grades": "G5",
+   "pattern": "(?=.*\\ba\\) .* b\\) )^Find \\d+ ÷ 0\\.\\d\\. Circle the answer\\.",
+   "unblock": true
+  },
+  {
+   "type": "fractions_dec_complement",
+   "grades": "G3 G4 G5",
+   "pattern": "(?=.*\\ba\\) .* b\\) )^What is the complement of 0\\.\\d+ to 1\\?",
+   "unblock": true
+  },
+  {
+   "type": "fractions_dec_convert",
+   "grades": "G3 G4 G5",
+   "pattern": "(?=.*\\ba\\) .* b\\) )^Which decimal is (?:equal to )?\\d+/\\d+\\?",
+   "unblock": true
+  },
+  {
+   "type": "fractions_dec_missing",
+   "grades": "G4 G5",
+   "pattern": "(?=.*\\ba\\) .* b\\) )^Circle the missing number\\. \\| × (?:10|100|1,000) = ",
+   "unblock": true
+  },
+  {
+   "type": "fractions_improper_to_mixed",
+   "grades": "G4 G5",
+   "unblock": true,
+   "pattern": "^Convert \\d+/\\d+ to a mixed number\\. Circle each whole\\.",
+   "note": "unblock: passes the not_yet words (Circle) by the exception built from these rules"
+  },
+  {
+   "type": "fractions_times_whole",
+   "grades": "G4 G5",
+   "pattern": "^(?:Find the product\\.|Write the multiplication\\.) \\|(?: \\[PIC\\])?\\s*$|^\\| Complete\\. \\[PIC\\]$",
+   "pic": "^(?:\\d+ × \\d+ \\d+|\\d+ \\d+ × \\d+|\\d+ \\d+ \\d+ × \\d+) =$",
+   "note": "the problem is in the picture: '6 × 1 7 =' (6 × 1/7), '2 7 × 3 =', '1 3 4 × 3 ='; fractions_params.py reads its order and kind"
+  },
+  {
+   "type": "fractions_times_fraction",
+   "grades": "G5",
+   "pattern": "^Find the product\\. \\|\\s*$",
+   "pic": "^\\d+ \\d+ × \\d+ \\d+ =$"
+  },
+  {
+   "type": "fractions_addsub",
+   "grades": "G4 G5",
+   "pattern": "^\\| (?:Complete\\.|Find the sum\\.) \\[PIC\\]$|^Find the answer\\. \\|\\s*$",
+   "pic": "^(?:\\d+ )?\\d+ \\d+ [+−] (?:\\d+ )?\\d+ \\d+ =(?: \\d+)?$",
+   "note": "'7 10 − 3 10 = 10', '3 1 2 − 1 1 4 ='; fractions_params.py reads op, mix and rel from the picture"
+  },
+  {
+   "type": "fractions_equiv",
+   "grades": "G3 G4 G5",
+   "pattern": "^(?:Use the bars\\. Complete\\.|Write the missing numbers\\.|Complete\\. Show the × arrows\\.|Complete\\.) \\|\\s*$",
+   "pic": "^(?:× × )?[1-9]\\d* \\d+ (?:= \\d+|\\d+ =)$",
+   "note": "'1 4 = 16' (1/4 = ?/16), '× × 1 7 28 =' (1/7 = ?/28)"
+  },
+  {
+   "type": "fractions_line_fill",
+   "grades": "G3",
+   "pattern": "^Complete the number line\\. \\|\\s*$",
+   "pic": "^(?=.*\\.)\\d+(?:\\.\\d+)?(?: \\d+(?:\\.\\d+)?){5,}$",
+   "note": "a tenths number line with missing labels ('0 0.1 0.2 0.4 ... 1'); fractions_params.py: tier from its labels"
+  },
+  {
+   "type": "fractions_line_fill",
+   "grades": "G3 G4",
+   "pattern": "^Count in (?:tenths|fifths|quarters|thirds|eighths|sixths)\\. Complete the number line\\. \\|\\s*$|^\\| Count in (?:tenths|fifths|quarters|thirds|eighths|sixths)\\. \\[PIC\\]$",
+   "pic": "^0 1 (\\d+)(?: \\d+ \\1)* 1$",
+   "note": "a fractions number line from 0 to 1 with missing labels ('0 1 5 3 5 1': 0, 1/5, ?, 3/5, ?, 1)"
+  },
+  {
+   "type": "fractions_equal_shape",
+   "grades": "K G1 G2 G3",
+   "unblock": true,
+   "pattern": "^(?:\\| )?(?:Are the (?:2 )?parts (?:equal|the same size)\\?(?: Circle(?: equal or (?:unequal|not equal)| Yes or No)?\\.)?|Circle (?:Yes or No\\. Are the parts equal\\?|equal or (?:unequal|not equal)\\.)|The bread is cut into \\d parts\\. Circle equal or unequal\\.)(?: \\[PIC\\])? ?\\|? ?(?:\\[PIC\\] )?(?:equal (?:not equal|unequal)|Yes No)\\s*$",
+   "note": "fractions_equal_shape ask 'equal': one shape, equal or not equal parts (fractions_params.py: ask, yn, tier)"
+  },
+  {
+   "type": "fractions_equal_shape",
+   "grades": "G1 G2",
+   "unblock": true,
+   "pattern": "^(?:\\| )?(?:Is (?:one half|1 2|1 quarter|1 4) shaded\\? Circle(?: yes or no)?\\.|Does this show (?:a quarter|three quarters)\\? Circle(?: yes or no)?\\.)(?: \\[PIC\\])? ?\\|? ?(?:Yes No|yes no)\\s*$"
+  },
+  {
+   "type": "fractions_equal_shape",
+   "grades": "G1 G2",
+   "unblock": true,
+   "pattern": "^How much is shaded\\? Circle(?: it)?\\. \\| (?:A\\.|a\\)) one (?:quarter|half|whole)"
+  },
+  {
+   "type": "fractions_equal_shape",
+   "grades": "K G1",
+   "unblock": true,
+   "pattern": "^(?:\\| )?(?:\\w+ and \\w+ share \\d+ (?:dates|grapes)\\. )?Are the groups equal\\?(?: Circle(?: yes or no)?\\.)?(?: \\[PIC\\])? ?\\|? ?(?:equal not equal|Yes No)\\s*$"
+  },
   {
    "type": "fractions_equiv",
    "grades": "G3 G4 G5",

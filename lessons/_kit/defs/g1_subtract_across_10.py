@@ -71,8 +71,8 @@ L = dict(
              work=eqs("12 − 2 = 10", "10 − {S} = {S}"), a="6; 10 − 6 = 4. 12 − 8 = 4"),
         dict(wide=True, prompt="Find 16 − 7. Draw the jumps.", svg=jl(8, 16),
              work=eqs("16 − 6 = {S}", "10 − 1 = {S}"), a="16 − 6 = 10, 10 − 1 = 9"),
-        dict(prompt="Jo works out 13 − 9: 13 − 3 = 10, 10 + 6 = 16. Circle True or False. Explain.", work=TF + eq("13 − 9 = {B}"),
-             a="False. Jo added. 13 − 3 = 10, 10 − 6 = 4."),
+        dict(prompt="Joud works out 13 − 9: 13 − 3 = 10, 10 + 6 = 16. Circle True or False. Explain.", work=TF + eq("13 − 9 = {B}"),
+             a="False. Joud added. 13 − 3 = 10, 10 − 6 = 4."),
     ],
     youdo=[
         dict(stars=1, prompt="Find 15 − 7. Get to 10 first.", svg=TF_(15, 0), work=eqs("15 − 5 = {S}", "10 − 2 = {S}"), a="10; 8"),
@@ -81,7 +81,7 @@ L = dict(
         dict(stars=1, wide=True, prompt="Find 14 − 5. Draw the jumps.", svg=jl(8, 14), work=eq("14 − 5 = {B}"), a="9"),
         dict(stars=2, prompt="Complete. What do you notice?", work=eqs("11 − 4 = {B}", "13 − 6 = {B}", "15 − 8 = {B}"), calc=False, a="7 · 7 · 7. The answers are all 7."),
         dict(stars=2, prompt="Subtract.", svg=vfacts([(14, 8, "−"), (12, 5, "−"), (16, 9, "−")], gap=40), a="6 · 7 · 7"),
-        dict(stars=2, prompt="Eva sees 15 birds. Some fly away. Now there are 7. How many fly away?", work=eq("15 − {B} = 7"), a="8"),
+        dict(stars=2, prompt="Eman sees 15 birds. Some fly away. Now there are 7. How many fly away?", work=eq("15 − {B} = 7"), a="8"),
         dict(stars=3, prompt="Amir finds 17 − 8. Amir partitions 8 into 7 and 1. Is Amir right? Circle True or False.",
              work=TF + eq("17 − 8 = {B}"), a="True. 17 − 7 = 10, 10 − 1 = 9."),
         dict(stars=3, prompt="Sara has 12 stickers. Sara gives 3 to Ali. Then Sara gives 5 to Mona. How many stickers are left?",
@@ -111,16 +111,16 @@ L["guide"] = guide(
            "“How many more do we still need to subtract?”", "“Is the answer less than the start?”"],
     routine="Partition the number we subtract, take away to 10, take away the rest, check the answer is smaller.",
     route=["18 − 8 = 10: taking away the ones lands on 10.", "14 − 6: partition 6 into 4 and 2.", "14 − 4 = 10, then 10 − 2 = 8.",
-           "The same on a number line: 13 − 7 as −3, then −4.", "Spot Jo's mistake: both steps go down."],
+           "The same on a number line: 13 − 7 as −3, then −4.", "Spot Joud's mistake: both steps go down."],
     ido_watch=["<b>Wrong split (13 − 9 as 7 and 2):</b> “How many gets you to 10 exactly? 3. Then 6.”",
                "<b>Counts back in ones and loses count:</b> “Jump to 10 first.”"],
     talk="Partner A says “I need to subtract ___ to get to 10.” Partner B says “Then I subtract ___ more.”",
-    wedo_watch=["<b>Agrees with Jo:</b> “Can 13 − 9 be more than 13?”", "<b>Writes 10 − 4 = 14:</b> “We take away. Go down.”"],
+    wedo_watch=["<b>Agrees with Joud:</b> “Can 13 − 9 be more than 13?”", "<b>Writes 10 − 4 = 14:</b> “We take away. Go down.”"],
     stuck="Use 2 ten frames and real counters. Take the ones away first, then take from the full ten.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. The stickers problem has a grid to work on.",
     skip="Protect: partition, get to 10, take the rest. Leave the ★★★ problems until the 2 steps are secure.",
     exits=["13 − 3 = 10, 10 − 2 = 8.", "6 + 2 = 8, 7 − 4 = 3, 17 − 9 = 8 in columns."],
-    show="Show Jo's working: 13 − 3 = 10, 10 + 6 = 16. “How do you know Jo is wrong? Fix it.”",
+    show="Show Joud's working: 13 − 3 = 10, 10 + 6 = 16. “How do you know Joud is wrong? Fix it.”",
     stems="“I need to subtract ___ to get to 10.” “I partition ___ into ___ and ___.” “I subtract ___ more.”",
     support="2 ten frames and counters, a part-whole model, a number line 0 to 20, a rekenrek.",
 )
@@ -161,8 +161,8 @@ attach(L, {
         N("In this problem we draw the jumps.", "16 − 6 = 10, then 10 − 1 = 9. Jump back 6, then 1.", ["Draw −6 to 10.", "Draw −1.", "Land on 9."],
           "Frame: “16 − 7 = ___.”", "Number line tool with jumps.", "Jumps drawn forward. Response: “Subtract goes back.”",
           tools=[NLT(0, 20, jumps=[[16, 10], [10, 9]])]),
-        N("In this problem we test Jo.", "13 − 9 must be less than 13. Jo added 6. 13 − 3 = 10, 10 − 6 = 4.", ["Is 16 more than 13?", "Fix: 10 − 6 = 4.", "Circle False."],
-          "Frame: “Jo is wrong because ___.”", "Counters: 13, take 9.", "Circling True. Response: “Can taking away make it bigger?”"),
+        N("In this problem we test Joud.", "13 − 9 must be less than 13. Joud added 6. 13 − 3 = 10, 10 − 6 = 4.", ["Is 16 more than 13?", "Fix: 10 − 6 = 4.", "Circle False."],
+          "Frame: “Joud is wrong because ___.”", "Counters: 13, take 9.", "Circling True. Response: “Can taking away make it bigger?”"),
     ],
     "youdo": [
         N("In this problem we get to 10 first.", "15 − 5 = 10, then 10 − 2 = 8, because 7 is 5 and 2.", ["15 − 5 = 10.", "10 − 2 = 8."],
@@ -238,7 +238,7 @@ _add("ido", [
     _take(14, 6, 6), _take(13, 7, 5),
 ])
 _add("wedo", [_take(12, 4, 6), _take(12, 8, 2), _take(16, 7, 8),
-               _s(["Show 13 counters.", "Take 9 away.", "Count what is left: 4. It is less than 13."], ["Draw 13 on a number line.", "Jump back 3 to 10, then back 6 to 4.", "Jo jumped forward: that is adding."],
+               _s(["Show 13 counters.", "Take 9 away.", "Count what is left: 4. It is less than 13."], ["Draw 13 on a number line.", "Jump back 3 to 10, then back 6 to 4.", "Joud jumped forward: that is adding."],
                   "“Subtract makes it smaller. 13 − 9 cannot be 16.”", [TEN(13), NLT(2, 16, jumps=[[13, 10, "−3"], [10, 4, "−6"]])])])
 _add("youdo", [
     _take(15, 7, 6), _take(11, 4, 5), _take(14, 5, 7),
@@ -380,7 +380,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '12 − 2 = ___.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': '10 − ___ = ...', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '10 − 2 = ___.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}], correct_when='Says 12 − 2 = 10, 10 − 2 = 8 (or holds up the cards): 12 − 2 = 10, 10 − 2 = 8', tool={'k': 'tenframe', 'count': 10, 'frames': 2, 'count2': 2}),
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='12 − 2 = 10, 10 − ___ = ___', correct_when='Says 6; 10 − 6 = 4. 12 − 8 = 4 (or holds up the cards): 6; 10 − 6 = 4. 12 − 8 = 4', tool={'k': 'tenframe', 'count': 10, 'frames': 2, 'count2': 2}),
         dict(mode='build', prompt='Jump a counter along the number line to find 16 − 7.', correct_when='Builds it: 16 − 6 = 10, 10 − 1 = 9', tool={'k': 'numberline', 'from': 0, 'to': 20, 'step': 1, 'jumps': [[16, 10], [10, 9]]}),
-        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. Jo added. 13 − 3 = 10, 10 − 6 = 4.', tool={'k': 'tenframe', 'count': 10, 'frames': 2, 'count2': 3}),
+        dict(mode='hold_up', card='word', prompt='Show true or false.', choices=['true', 'false'], answer='false', correct_when='Shows false: False. Joud added. 13 − 3 = 10, 10 − 6 = 4.', tool={'k': 'tenframe', 'count': 10, 'frames': 2, 'count2': 3}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '15 − 5 = ___.', 'choices': [9, 10, 11], 'answer': 10, 'card': 'fingers'}, {'prompt': '10 − 2 = ___.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}], correct_when='Says 10 and 8 (or holds up the cards): 10; 8', tool={'k': 'tenframe', 'count': 10, 'frames': 2, 'count2': 5}),

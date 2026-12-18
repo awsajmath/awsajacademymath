@@ -223,7 +223,7 @@
    "ask": "How many triangles does a decagon make?",
    "look_for": {
     "right": "8; 8, 1,440",
-    "mistake": "Agrees with Dani: uses 10 triangles, one per side."
+    "mistake": "Agrees with Dalal: uses 10 triangles, one per side."
    }
   }
  ]

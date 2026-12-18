@@ -19,11 +19,11 @@
   "3dafa3e0b7": "Choice of 2: cm or km only. Ask, is a pencil short or a long walk?",
   "a0c5b7b2aa": "Pair it: a spoon (mL), then a bucket. Choice of 2: mL or L.",
   "478cb93a58": "Choice of 2: 150 g or 150 kg only. Ask, can you lift 150 kg?",
-  "846909303a": "Prerequisite first: 1 km is 1,000 m, a long walk. Then ask, is a field that long?",
+  "1d9a542919": "Prerequisite first: 1 km is 1,000 m, a long walk. Then ask, is a field that long?",
   "fe8b67b35a": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "e9f9d2834b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "3dd0338494": "Fewer: do the door only. Choice of 2: about 2 m or 2 km?",
   "f93d73a017": "Fewer: do the road and the bath only. Ask first, length or capacity?",
-  "a42b358010": "Prerequisite first: 1 g is a paper clip, 1 t is a car. Then ask, which unit fits a car?"
+  "9c2d01321d": "Prerequisite first: 1 g is a paper clip, 1 t is a car. Then ask, which unit fits a car?"
  }
 }

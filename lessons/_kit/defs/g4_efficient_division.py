@@ -57,9 +57,9 @@ L = dict(
     wedo=[
         dict(prompt="36 ÷ 9", svg=C(["36", None, None], ["÷ 3", "÷ 3"]), a="36 ÷ 3 = 12, 12 ÷ 3 = 4. So 36 ÷ 9 = 4",
              notes="ASK: 'What times what makes 9?' (3 × 3.) Partner A does step 1, partner B step 2. CHECK: 4 × 9 = 36."),
-        dict(prompt="Mo and Rosie work out 168 ÷ 8. Who is right?", svg=col(row(T("Mo", "÷ 2, then ÷ 4", 240), C(["168", None, None], ["÷ 2", "÷ 4"], minw=80, gap=80), gap=10),
-                                                                            row(T("Rosie", "÷ 2 three times", 240), C(["168", None, None, None], ["÷ 2", "÷ 2", "÷ 2"], minw=80, gap=80), gap=10), gap=12),
-             work=choices(["Mo", "Rosie", "Both"]), a="Both: Mo gets 84, then 21. Rosie gets 84, 42, then 21. 8 = 2 × 4 = 2 × 2 × 2",
+        dict(prompt="Mo and Reem work out 168 ÷ 8. Who is right?", svg=col(row(T("Mo", "÷ 2, then ÷ 4", 240), C(["168", None, None], ["÷ 2", "÷ 4"], minw=80, gap=80), gap=10),
+                                                                            row(T("Reem", "÷ 2 three times", 240), C(["168", None, None, None], ["÷ 2", "÷ 2", "÷ 2"], minw=80, gap=80), gap=10), gap=12),
+             work=choices(["Mo", "Reem", "Both"]), a="Both: Mo gets 84, then 21. Reem gets 84, 42, then 21. 8 = 2 × 4 = 2 × 2 × 2",
              notes="Partners each do one way. ASK: 'Why do both work?' (2 × 4 = 8 and 2 × 2 × 2 = 8.) SAY: 'Halving three times is dividing by 8.'"),
         dict(prompt="15 ÷ 5 = 3. Use it.", work=S("150 ÷ 5 = □", "1,500 ÷ 5 = □", "1,515 ÷ 5 = □"), a="30 · 300 · 303",
              notes="ASK: '150 is 15 tens. 15 tens ÷ 5?' (3 tens = 30.) Then 300. For 1,515: 1,500 ÷ 5 = 300 and 15 ÷ 5 = 3, so 303."),
@@ -104,7 +104,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>40 ÷ 8: cut an array in half, then into 4 rows.</li><li>138 ÷ 6: ÷ 2, then ÷ 3.</li><li>Tiny's 252 ÷ 6: the split must use ×.</li></ol>
 <h4>Watch for</h4><ul><li><b>Splits with +:</b> “3 + 3 = 6, but ÷ 3 ÷ 3 is ÷ 9.”</li><li><b>Multiplies in step 2:</b> “Both steps divide.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A does step 1, partner B step 2. Then compare ways: “Which was quicker?”</p>
-<h4>Watch for</h4><ul><li><b>Thinks only one way is right:</b> “Mo and Rosie both split 8 with ×.”</li><li><b>1,515 ÷ 5 = 33:</b> “1,500 ÷ 5 is 300.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Thinks only one way is right:</b> “Mo and Reem both split 8 with ×.”</li><li><b>1,515 ÷ 5 = 33:</b> “1,500 ÷ 5 is 300.”</li></ul>
 <h4>If stuck</h4><p>Counters or a dot array: halve, then share.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters, multiplication charts (read down the column) and squared paper on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: dividing in two steps with a split divisor. Leave the ★★★ problems until two ★★ problems are correct.</p>""",
@@ -238,7 +238,7 @@ intros(L,
             "In this problem we use a fact we know."],
     ido=["In this problem we split 8 into 2 × 4 with an array.", "In this problem we divide by 2, then by 3.",
          "In this problem we check how Tiny splits 6."],
-    wedo=["In this problem we divide by 3, then by 3.", "In this problem we check Mo and Rosie.",
+    wedo=["In this problem we divide by 3, then by 3.", "In this problem we check Mo and Reem.",
           "In this problem we use a fact we know.", "In this problem we halve, then halve again."],
     youdo=["In this problem we split the array.", "In this problem we circle the way that is the same as ÷ 8.",
            "In this problem we divide 96 by 6.", "In this problem we choose how to split 8.",

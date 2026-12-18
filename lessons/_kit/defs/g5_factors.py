@@ -88,8 +88,8 @@ L = dict(
              a="64: 1, 2, 4, 8, 16, 32, 64 (7). 48: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48 (10). 48 has more."),
         dict(stars=3, prompt="Tiny says: “20, 30 and 40 are all factors of 10.” Explain the mistake.",
              work=lines(2), a="They are multiples of 10, not factors. The factors of 10 are 1, 2, 5 and 10."),
-        dict(stars=3, prompt="Eva says: “My number is between 20 and 25. It has only two factors.” Find Eva's number.",
-             work=S("Eva's number is □.") + lines(1), a="23 (factors 1 and 23)."),
+        dict(stars=3, prompt="Eman says: “My number is between 20 and 25. It has only two factors.” Find Eman's number.",
+             work=S("Eman's number is □.") + lines(1), a="23 (factors 1 and 23)."),
     ],
     exit=[
         dict(wide=True, prompt="List all the factors of 32.",
@@ -118,7 +118,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>5 written twice for 25:</b> “Write each factor once.”</li><li><b>2.5 is a factor of 15:</b> “Factors are whole numbers.”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is 4 a factor of 20: yes or no?” then “How do you know?”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and a multiplication chart on every desk.</p>
-<h4>Skip if overloaded</h4><p>Protect: build the array, list factors in order, say the stem. Leave ★★★ (Tiny, Eva) until listing is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: build the array, list factors in order, say the stem. Leave ★★★ (Tiny, Eman) until listing is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Factors of 32: 1, 2, 4, 8, 16, 32. Shows: a systematic list with 1 and 32.</li><li>0.5 is not a factor of 11. Shows: factors are whole numbers.</li></ul>
 <h4>Show call</h4><p>Tiny's list for 36 with 5 crossed out: “Why the cross on 5? Why stop after 6?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -214,7 +214,7 @@ for p, g in zip(L["youdo"], [
         watch="Thinking factor and multiple mean the same. “5 is a factor of 20; 20 is a multiple of 5.”",
         reveals="Separates factor and multiple. Skip if overloaded."),
     _gd(point="★★★ Only two factors: test 21, 22, 23, 24.",
-        steps="1. List 21 to 24. 2. Find a factor pair other than 1 × n. 3. The one left is Eva's number.",
+        steps="1. List 21 to 24. 2. Find a factor pair other than 1 × n. 3. The one left is Eman's number.",
         tell="“Cross out a number if it has a pair other than 1 × itself.”",
         ell="Teach “between”: 21, 22, 23, 24.", tier2="Give choices: 21, 22, 23, 24.",
         watch="Choosing 21 (odd). “21 = 3 × 7.”", reveals="Finds a number with exactly 2 factors. Skip if overloaded."),
@@ -252,7 +252,7 @@ up(L,
    youdo=["In this problem we read a factor pair from an array.", "In this problem we complete the factor pairs of 12.",
           "In this problem we circle the factors of 30.", "In this problem we find all the factors of 40.",
           "In this problem we check what Amir says about 11.", "In this problem we compare the factors of 64 and 48.",
-          "In this problem we find Tiny's mistake.", "In this problem we find Eva's number."],
+          "In this problem we find Tiny's mistake.", "In this problem we find Eman's number."],
    exit=["In this problem we list the factors of 32.", "In this problem we decide if 0.5 is a factor of 11."])
 
 

@@ -50,7 +50,7 @@ L = dict(
              notes="Partner A counts the 0.1 counters: 0.1, 0.2, 0.3, 0.4. Partner B writes 0.4. Both say: 'Zero point four is equal to 4 tenths.' Point to the decimal point on the chart."),
         dict(prompt="Shade 6 tenths. Write the decimal.", svg=bars([(0, 10)], unit=360, h=56, label=False, write=True), work=fr("{B}"), a="0.6",
              notes="Partners shade 6 parts, then write 0.6. ASK: 'How many parts are not shaded?' (4 tenths: 0.4.)"),
-        dict(prompt="Ron says 10 tenths = 0.10. True or false?", svg=CH(10), work=TF, a="False. 10 tenths = 1 whole = 1",
+        dict(prompt="Rashid says 10 tenths = 0.10. True or false?", svg=CH(10), work=TF, a="False. 10 tenths = 1 whole = 1",
              notes="ASK: 'Count the counters: 0.1 ... 1.0. 10 tenths fill the whole.' SAY: 'Exchange 10 tenths for 1 one. 10 tenths is 1, not 0.10.'"),
         dict(wide=True, prompt="Draw arrows to 0.7 and 0.2.", svg=W(NLT(labels={0: "0", 5: "0.5", 10: "1"})), work="", a="Arrows at the 7th mark and the 2nd mark after 0.",
              notes="ASK: 'Where is 0.5?' (Halfway.) 'Is 0.7 before or after 0.5?' (After: 2 more.) 'And 0.2?' (2 marks after 0.) Partners check each other's arrows."),
@@ -96,7 +96,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>1/10 = 0.1 on a bar of 10.</li><li>8 tenths three ways: 8 tenths, 8/10, 0.8.</li><li>Read an arrow on a 0 to 1 line: 0.3.</li></ol>
 <h4>Watch for</h4><ul><li><b>Reading 0.3 as “three”:</b> “Zero point three: 3 tenths, less than 1.”</li><li><b>“Arrow at 3 is 3”:</b> “The line goes 0 to 1, so it is 0.3.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A counts in tenths (0.1, 0.2 ...), partner B writes; both say the number 3 ways.</p>
-<h4>Watch for</h4><ul><li><b>Ron's 0.10:</b> “Exchange ten 0.1s for 1 one. It is 1.”</li><li><b>“7 tenths = 7 tens”:</b> stress the -ths: “Tens are big. Tenths are parts of 1.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Rashid's 0.10:</b> “Exchange ten 0.1s for 1 one. It is 1.”</li><li><b>“7 tenths = 7 tens”:</b> stress the -ths: “Tens are big. Tenths are parts of 1.”</li></ul>
 <h4>If stuck</h4><p>Count aloud along the number line 0.1, 0.2, 0.3, pointing, then return.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. 0.1 counters and a 0 to 1 line on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: 1/10 = 0.1, shade and write both. Leave the number line and ordering (★★★) until fraction to decimal is automatic.</p>""",
@@ -150,10 +150,10 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we shade 6 tenths.", steps=["Shade 6 of the 10 parts.", "6 tenths.", "Write 0.6."], tools=[DG(6)],
         point="Shading shows the amount; the decimal names it.", student="“6 tenths is 0.6.”",
         ell="Frame: “I shaded ___ tenths. That is 0.___.”", tier2="Fold a strip into 10.", watch="Shading 6 then writing 6. Response: “Is 6 parts of 1 bar more than 1?”"),
-    _gd(intro="In this problem we check Ron's idea.", steps=["Count 10 tenths.", "They fill 1 whole.", "10 tenths = 1: circle False."], tools=[PV(1.0), DG(10)],
+    _gd(intro="In this problem we check Rashid's idea.", steps=["Count 10 tenths.", "They fill 1 whole.", "10 tenths = 1: circle False."], tools=[PV(1.0), DG(10)],
         point="10 tenths are exchanged for 1 one, so 10 tenths is 1, not 0.10.", student="“False. 10 tenths is 1 whole.”",
         ell="Pre-teach “true” and “false” with a thumbs up and down.", tier2="10 counters: swap them for a 1 counter.",
-        watch="Agreeing with Ron. Response: “Is 10 tenths the whole bar?”"),
+        watch="Agreeing with Rashid. Response: “Is 10 tenths the whole bar?”"),
     _gd(intro="In this problem we place 2 decimals.", steps=["0.5 is halfway.", "0.7: 2 marks after 0.5.", "0.2: 2 marks after 0.", "Draw the arrows."], tools=[NL("0.7", "0.2")],
         point="Use 0.5 as a landmark: count on or back from halfway.", student="“0.7 is 2 tenths after 0.5.”",
         ell="Frame: “0.7 is after 0.5.”", tier2="Count from 0 with a finger.", watch="Arrow at 7 marks from 1. Response: “Start at 0.”"),

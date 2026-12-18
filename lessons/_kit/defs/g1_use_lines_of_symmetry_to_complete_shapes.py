@@ -1,7 +1,7 @@
 """G1 · Use lines of symmetry to complete shapes. WRM Y2 Autumn Block 3 (Shape) Step 6.
-Sources: the step's teaching slides (complete rectangles by counting squares, Eva plots the vertices then joins a
-diagonal edge, Tiny's lines do not meet the mirror line, Teddy's side is 4 squares not 3) and worksheet (complete
-shapes on grids, Kim's mistake, half a star, complete a picture), plus its Guide D teaching guide.
+Sources: the step's teaching slides (complete rectangles by counting squares, Eman plots the vertices then joins a
+diagonal edge, Tiny's lines do not meet the mirror line, Talal's side is 4 squares not 3) and worksheet (complete
+shapes on grids, Khadija's mistake, half a star, complete a picture), plus its Guide D teaching guide.
 Only the vertical line of symmetry, on squared grids (defs/_g1_shapes.py paper()).
 CCSS tests (G Q9, Q10, 4.G.A.3): circle the shapes that have a line of symmetry; draw a line of symmetry on each figure.
 Other test formats: true or false, explain."""
@@ -69,7 +69,7 @@ L = dict(
              notes="Point to a vertex: “2 squares from the line.” Count 2 squares on the other side. Mark it. Do the same for the bottom vertex. Join with a ruler. Check with a mirror."),
         dict(prompt="Complete the triangle. Mark the vertex. Then join.", wide=True, svg=half([(3, 1), (1, 5), (3, 5)]), work="",
              a="a triangle: the new vertex is 2 squares right of the line, on the bottom row; join it to the top vertex",
-             notes="Eva's way: plot the vertex first: 2 squares from the line on the bottom row. Then join it to the top. SAY: “The slanted side appears when we join.”"),
+             notes="Eman's way: plot the vertex first: 2 squares from the line on the bottom row. Then join it to the top. SAY: “The slanted side appears when we join.”"),
     ],
     wedo=[
         dict(prompt="Complete the shape. Count the squares.", wide=True, svg=half([(1, 1), (3, 1), (3, 5), (2, 5), (2, 3), (1, 3)], fill="green"), work="",
@@ -120,7 +120,7 @@ L["guide"] = guide(
     words=["“How many squares is this vertex from the line?”", "“Count the same number on the other side.”",
            "“Plot the vertices first. Then join them.”", "“Check with the mirror: do both halves match?”"],
     routine="Point to a vertex, count squares to the line, count the same on the other side, mark it, join, check with a mirror.",
-    route=["Complete a rectangle: count squares each side.", "Eva: plot the vertex, then join: a slanted side.", "Check with a mirror."],
+    route=["Complete a rectangle: count squares each side.", "Eman: plot the vertex, then join: a slanted side.", "Check with a mirror."],
     ido_watch=["<b>Miscounts</b>: “Touch each square. Start at the line.”", "<b>Copies the half</b> (Tiny): “Fold it. Does it match?”"],
     talk="Partner A counts squares to a vertex, partner B marks the vertex on the other side. Swap for the next vertex.",
     wedo_watch=["<b>Lines that do not meet the mirror line</b>: “The shape must touch the line.”", "<b>Circles the parallelogram</b>: “Fold it in your mind. Do the slants match?”"],

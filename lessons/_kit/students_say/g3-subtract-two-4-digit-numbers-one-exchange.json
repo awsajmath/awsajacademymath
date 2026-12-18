@@ -14,7 +14,7 @@
   "fe7a5699cd": "2 − 8? Not enough ones. / I *exchange* 1 ten / for 10 ones. | 12 − 8 = [4]. / 6 − 3 = [3]. / 472 − 238 = [234].",
   "6d35277fd4": "Can I subtract? / I *ask* in every column. | Yes, yes, yes: / [no] exchange. / 346 − 125 = [221].",
   "4b9348deab": "3 − 4? I *exchange* 1 ten. / 8 tens become 7. | 13 − 4 = [9]. / 7 − 6 = [1]. / 583 − 264 = [319].",
-  "020b88ceda": "6 − 8? I *exchange* 1 hundred. / 3 hundreds become 2. | 16 − 8 = [8]. / 364 − 82 = [282]. / It is [false].",
+  "6360add8db": "6 − 8? I *exchange* 1 hundred. / 3 hundreds become 2. | 16 − 8 = [8]. / 364 − 82 = [282]. / It is [false].",
   "404f6403fe": "*Left* means subtract. / 5 − 8? I exchange 1 hundred. | 15 − 8 = [7]. / 450 − 280 = [170]. / QR [170] is left.",
   "256b5e1cb6": "6 − 8? / I *exchange* 1 ten / for 10 ones. | 16 − 8 = [8]. / 6 − 5 = [1]. / 476 − 158 = [318].",
   "800d892c20": "2 − 7? / I *exchange* 1 hundred / for 10 tens. | 12 − 7 = [5]. / 5 − 4 = [1]. / 629 − 472 = [157].",
@@ -23,7 +23,7 @@
   "f9ff884107": "*Two steps*: / take away Monday, / then take away Tuesday. | 852 − 226 = [626]. / 626 − 315 = [311]. / [311] eggs are left.",
   "cf1fb2f96c": "1 − 5? / I *exchange* 1 ten / for 10 ones. | 11 − 5 = [6]. / 5 − 5 = [0]. / 361 − 255 = [106].",
   "5c27d0fd3e": "An *exchange* / keeps the value. | 1 hundred = [10] tens.",
-  "0be4994835": "7 − 8? Not 8 − 7. / I *exchange* 1 ten. | 17 − 8 = [9]. / 467 − 148 = [319]. / I circle [319].",
+  "2cbcdddf5a": "7 − 8? Not 8 − 7. / I *exchange* 1 ten. | 17 − 8 = [9]. / 467 − 148 = [319]. / I circle [319].",
   "29d0790431": "I work it out, / then *compare*. / 6 − 8? I exchange 1 ten. | 16 − 8 = [8]. / 436 − 218 = [218]. / It is [true].",
   "9b8f19e05c": "I work from the *ones*. / 2 − 8? I exchange 1 ten. | [8] − 3 = 5. / 862 − 318 = 544. / The missing digit is [8].",
   "bc9f22f09e": "*Left* means subtract. / 5 − 8? I exchange 1 hundred. | 15 − 8 = [7]. / 450 − 280 = [170]. / QR [170] is left."

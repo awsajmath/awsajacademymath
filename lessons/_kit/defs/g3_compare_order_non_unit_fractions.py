@@ -60,7 +60,7 @@ L = dict(
     wedo=[
         dict(prompt="Use the bars. Write &lt; or &gt;.", svg=pair((3, 10), (7, 10)), work="", a="3/10 < 7/10"),
         dict(prompt="Shade the bars. Write &lt; or &gt;.", svg=pair((4, 5), (4, 6), write=True), work="", a="4/5 > 4/6"),
-        dict(prompt="Dexter says 5/8 is greater than 5/6 because 8 is greater than 6. Circle True or False.", svg=bars([(5, 8), (5, 6)], unit=280, h=40), work=TF,
+        dict(prompt="Dhiyab says 5/8 is greater than 5/6 because 8 is greater than 6. Circle True or False.", svg=bars([(5, 8), (5, 6)], unit=280, h=40), work=TF,
              a="False. Eighths are smaller parts, so 5/8 < 5/6."),
         dict(prompt="Order from smallest to greatest.", svg=ordr([(2, 9), (2, 3), (2, 7), (2, 5)]), work="", a="2/9, 2/7, 2/5, 2/3"),
     ],
@@ -106,7 +106,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Same denominator: 5/7 &gt; 2/7.</li><li>Same numerator: 5/8 &lt; 5/7.</li><li>Order a set with the same denominator.</li></ol>
 <h4>Watch for</h4><ul><li><b>Bigger denominator = bigger fraction:</b> fold two equal strips: “More parts, each part smaller.”</li><li><b>&lt; and &gt; mixed up:</b> “The open side faces the greater fraction.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A shades or counts; partner B writes the sign; both say the rule.</p>
-<h4>Watch for</h4><ul><li><b>Agreeing with Dexter:</b> “Which parts are bigger?”</li><li><b>Shading parts of different sizes:</b> “Use the lines on the bar.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Agreeing with Dhiyab:</b> “Which parts are bigger?”</li><li><b>Shading parts of different sizes:</b> “Use the lines on the bar.”</li></ul>
 <h4>If stuck</h4><p>Fold paper strips of the same length.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: same denominator, compare and order. Leave the ★★★ same-numerator order and the digit cards until same denominator is secure.</p>""",
@@ -175,11 +175,11 @@ notes = {
              point="Same numerator: bigger parts make the greater fraction.", student="“4/5 is greater than 4/6.”",
              ell="Frame: “Fifths are bigger than sixths.”", tier2="Fold strips into 5 and 6.",
              watch="Shading 5 and 6 parts. Response: “The numerator says how many to shade.”", support=SAME_N(4, 5, 6)),
-        dict(intro="In this problem we check Dexter's idea.", steps=["Look at the two bars.", "5/6 is longer.", "Dexter is wrong: circle False."], tools=[FLT(6, 8), CMPT("5/8", "5/6")],
-             point="Dexter compared 8 and 6 like whole numbers; the denominator names the size of the parts.",
+        dict(intro="In this problem we check Dhiyab's idea.", steps=["Look at the two bars.", "5/6 is longer.", "Dhiyab is wrong: circle False."], tools=[FLT(6, 8), CMPT("5/8", "5/6")],
+             point="Dhiyab compared 8 and 6 like whole numbers; the denominator names the size of the parts.",
              student="“False. 5/8 is smaller because eighths are smaller parts.”",
-             ell="Pre-teach “true” and “false” with a thumbs up and down. Frame: “Dexter is wrong because ___.”", tier2="Fold two strips: 8 and 6.",
-             watch="Agreeing with Dexter. Response: “Which parts are bigger?”", support=SAME_N(5, 8, 6, "Share a cake in 8 or in 6: which piece is bigger?")),
+             ell="Pre-teach “true” and “false” with a thumbs up and down. Frame: “Dhiyab is wrong because ___.”", tier2="Fold two strips: 8 and 6.",
+             watch="Agreeing with Dhiyab. Response: “Which parts are bigger?”", support=SAME_N(5, 8, 6, "Share a cake in 8 or in 6: which piece is bigger?")),
         dict(intro="In this problem we order fractions with the same numerator.", steps=["All have 2 parts.", "Smallest parts: ninths.", "Then sevenths, fifths, thirds.", "Write them with &lt;."],
              tools=[FLT(3, 5, 7, 9)], point="Same numerator: the greatest denominator is the smallest fraction.", student="“2/9 is the smallest.”",
              ell="Frame: “Ninths are the smallest parts.”", tier2="Draw 4 quick bars of the same length.",

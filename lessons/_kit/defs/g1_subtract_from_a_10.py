@@ -65,16 +65,16 @@ L = dict(
              notes="SAY: '10 − 4 = 6.' Add a full ten frame each time. ASK: 'What stays the same? The ones: 6. What changes? The tens go up by 1.' Next: 40 − 4 = 36."),
     ],
     wedo=[
-        dict(prompt="Rosie works out 80 − 4. Use 10 − 4 to help.", svg=bridge_line(70, 80, hops=[(80, 76)], unit=40),
+        dict(prompt="Reem works out 80 − 4. Use 10 − 4 to help.", svg=bridge_line(70, 80, hops=[(80, 76)], unit=40),
              work=if_then(4, None, 80, 4, None), a="If 10 − 4 = 6, then 80 − 4 = 76.",
-             notes="ASK: 'Could Rosie use ten frames? Rosie would need 8 frames. Too many!' Jump back 4 from 80. 'The bond 6 gives the ones. One ten fewer: 70s.' 76."),
+             notes="ASK: 'Could Reem use ten frames? Reem would need 8 frames. Too many!' Jump back 4 from 80. 'The bond 6 gives the ones. One ten fewer: 70s.' 76."),
         dict(prompt="Use the number line. Work out 80 − 6.", svg=bridge_line(70, 80, unit=40, write=True),
              work=eq("80 − 6 = {B}"), a="80 − 6 = 74",
              notes="Partners: A draws the jump back 6, B says 'If 10 − 6 = 4, then 80 − 6 = 74.' Swap roles for 80 − 3 = 77."),
         dict(prompt="Tiny says: “20 − 7 = 23 and 30 − 7 = 33.” What mistake has Tiny made? Write the answers.",
              work=eqs("20 − 7 = {B}", "30 − 7 = {B}"), a="Tiny forgot the tens. Take away makes it smaller: 13 and 23.",
              notes="ASK: '20 take away 7. Can the answer be more than 20?' (no). 'Tiny has not thought about the tens.' 10 − 7 = 3, so 20 − 7 = 13 and 30 − 7 = 23."),
-        dict(prompt="Dora has 6 packs of 10 candies. Dora gives 3 to Jack and 4 to Kim. 1. Find how many Dora gives. 2. Find how many are left.", svg=packs10(6),
+        dict(prompt="Dana has 6 packs of 10 candies. Dana gives 3 to Jassim and 4 to Khadija. 1. Find how many Dana gives. 2. Find how many are left.", svg=packs10(6),
              work=True, a="3 + 4 = 7 given away. 60 − 7 = 53.",
              notes="ASK: 'How many candies? 60. How many given away? 3 and 4 is 7.' 'If 10 − 7 = 3, then 60 − 7 = 53.' ASK: 'Did everyone use the same method?'"),
     ],
@@ -90,7 +90,7 @@ L = dict(
         dict(stars=2, prompt="Complete. What do you notice?", work=eqs("60 − 9 = {B}", "60 − 8 = {B}", "60 − 7 = {B}", "60 − 6 = {B}"), a="51 · 52 · 53 · 54: take 1 less, the answer is 1 more."),
         dict(stars=3, prompt="Tiny says: “4 and 6 are a bond to 10, so 50 − 4 = 56.” What mistake has Tiny made?",
              work=lines(1) + eq("50 − 4 = {B}"), a="Tiny did not take away a ten. The answer must be smaller than 50. 50 − 4 = 46."),
-        dict(stars=3, prompt="Pens come in boxes of 10. Ron buys 5 boxes. Ron gives 6 pens to Jo. 1. Find how many pens Ron buys. 2. Find how many are left.", svg=packs10(5),
+        dict(stars=3, prompt="Pens come in boxes of 10. Rashid buys 5 boxes. Rashid gives 6 pens to Joud. 1. Find how many pens Rashid buys. 2. Find how many are left.", svg=packs10(5),
              work=True, a="5 boxes = 50 pens · 50 − 6 = 44 pens left"),
     ],
     exit=[
@@ -164,7 +164,7 @@ for p, g in zip(L["wedo"], [
         ell="Pre-teach “mistake”. Frame: “Tiny is wrong because ___.”", tier2="Show 20 on 2 ten frames and take away 7.",
         watch="Agreeing with Tiny (23). Response: “Point to the minus sign. Bigger or smaller?”"),
     _gd(point="Solve a story: add what is given away, then subtract.", say="“How many altogether? How many given away?”", ell="Read the story twice. Teach “gives” and “left”.",
-        tier2="Chunk it: first 3 + 4 = 7, then 60 − 7.", watch="Doing 60 − 3 only. Response: “Kim got candies too. How many in all were given?”",
+        tier2="Chunk it: first 3 + 4 = 7, then 60 − 7.", watch="Doing 60 − 3 only. Response: “Khadija got candies too. How many in all were given?”",
         stuck="Jump back 3, then 4, on the number line."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -236,9 +236,9 @@ upall(L, {
              say="“Only one frame changes. The other ten is still full, so 1 ten and 6 ones: 16.”"),
     ],
     "wedo": [
-        dict(intro="In this problem Rosie works out 80 − 4.", tools=[NL(70, 80, [(80, 76)])], steps=["10 − 4 = 6.", "One ten fewer: the 70s.", "76."]),
+        dict(intro="In this problem Reem works out 80 − 4.", tools=[NL(70, 80, [(80, 76)])], steps=["10 − 4 = 6.", "One ten fewer: the 70s.", "76."]),
         dict(intro="In this problem we find Tiny's mistake.", tools=[TF(10, 10)], steps=["20 − 7: smaller than 20.", "10 − 7 = 3.", "One ten stays: 13."]),
-        dict(intro="In this problem Dora gives candies away.", tools=[{"k": "bundles", "tens": 6, "ones": 0}, NL(50, 60, [(60, 57), (57, 53)])],
+        dict(intro="In this problem Dana gives candies away.", tools=[{"k": "bundles", "tens": 6, "ones": 0}, NL(50, 60, [(60, 57), (57, 53)])],
              steps=["Gives 3 + 4 = 7.", "60 − 7.", "10 − 7 = 3, so 53.", "Write both steps on the grid."]),
     ],
     "youdo": [
@@ -246,7 +246,7 @@ upall(L, {
         dict(intro="In this problem we count back from 40.", tools=[NL(30, 40)]),
         dict(intro="In this problem we use a bond to 10.", tools=[NL(40, 70)]),
         dict(intro="In this problem we find Tiny's mistake.", tools=[NL(40, 50, [(50, 46)])]),
-        dict(intro="In this problem Ron buys pens, then gives some away.", tools=[{"k": "bundles", "tens": 5, "ones": 0}, NL(40, 50, [(50, 44)])]),
+        dict(intro="In this problem Rashid buys pens, then gives some away.", tools=[{"k": "bundles", "tens": 5, "ones": 0}, NL(40, 50, [(50, 44)])]),
     ],
     "exit": [
         dict(intro="In this problem we work out 50 − 6.", steps=["10 − 6 = 4.", "One ten fewer: the 40s.", "44."]),
@@ -281,7 +281,7 @@ add_support(L, {
         _from10(8, 4),
         S(["Build 20 with 2 rods.", "Swap 1 rod for 10 cubes. Take 7: 3 left. 13.", "Do the same for 30: 23."], ["Draw a number line.", "Jump back 7 from 20 and from 30."],
           "“Take away makes it smaller. 13 and 23.”", [TF(10, 10), NL(10, 30, [20, 13, "−7"], [30, 23, "−7"], labels="all")]),
-        S(["Build 6 rods: 60 candies.", "Dora gives 3 and 4: 7 cubes.", "Swap 1 rod for 10 cubes. Take 7: 53."], ["Draw a bar of 60.", "Mark 3 and 4. The rest is 53."],
+        S(["Build 6 rods: 60 candies.", "Dana gives 3 and 4: 7 cubes.", "Swap 1 rod for 10 cubes. Take 7: 53."], ["Draw a bar of 60.", "Mark 3 and 4. The rest is 53."],
           "“Add what she gives: 7. Then 60 − 7.”", [BUN(60), {"k": "barmodel", "mode": "partwhole", "whole": 60, "parts": [3, 4, "?"]}, NL(50, 60, [60, 53, "−7"], labels="all")]),
     ],
     "youdo": [

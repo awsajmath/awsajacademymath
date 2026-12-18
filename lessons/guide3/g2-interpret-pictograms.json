@@ -19,5 +19,5 @@
   {"n": 17, "say": "Let's check your You Do answers.", "ask": "How many cars are there in total?", "look_for": {"right": "1: red 10 cars; blue 7 cars (6 and 1) · 2: 12 − 10 = 2 more · 3: 10 + 7 + 12 + 3 = 32 cars", "mistake": "Adding the squares: 16."}},
   {"n": 18, "say": "Work alone, then tick how you feel.", "ask": "How many were sold on Friday?", "look_for": {"right": "25 ice creams", "mistake": "Writes 21: counts half a star as 1, not 5."}},
   {"n": 19, "say": "Read each row with the key, then compare with 8.", "ask": "Which colors have more than 8 cars?", "look_for": {"right": "red and white", "mistake": "Circles only white: reads red as 5 cars, not 10."}},
-  {"n": 20, "say": "Read each class row with its key.", "ask": "Is Jo right?", "look_for": {"right": "No. Class 3: 20. Class 4: 40.", "mistake": "Says Yes: both rows have 4 circles, but the keys are different."}}
+  {"n": 20, "say": "Read each class row with its key.", "ask": "Is Joud right?", "look_for": {"right": "No. Class 3: 20. Class 4: 40.", "mistake": "Says Yes: both rows have 4 circles, but the keys are different."}}
  ]}

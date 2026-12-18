@@ -114,7 +114,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value charts, counters and grid paper on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: line up the points, column method, one exchange. Leave ★★★ (Tiny, planks) until the method is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>12.25 + 3.09 = 15.34. Shows: points lined up, exchange in addition.</li><li>12.25 − 3.09 = 9.16. Shows: exchange in subtraction, and can say where.</li></ul>
-<h4>Show call</h4><p>Max lined up the last digits: 6.2 + 1.35 = 1.97. “Where should 6.2 go?” (6.20 + 1.35 = 7.55)</p>""",
+<h4>Show call</h4><p>Majid lined up the last digits: 6.2 + 1.35 = 1.97. “Where should 6.2 go?” (6.20 + 1.35 = 7.55)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The decimal points are lined up.” “I exchange 10 ___ for 1 ___.”</p><h4>Support</h4><p>Place value chart, place value counters, grid paper.</p>""",
 }

@@ -23,7 +23,7 @@
   "9c7d4b7dd5": "Fewer: change x only, 15 + 10 = 25. Then y, 20 − 5.",
   "54d14e8181": "Fewer: count across only from x = 2 to x = 6. Then count up.",
   "8a2db03c48": "Fewer: do 2 vertices only, (2, 1) and (6, 1). Add 3 to x, 4 to y.",
-  "e29116699c": "Prerequisite first: ask, right changes x or y? Then 3 + 5.",
+  "0748927c41": "Prerequisite first: ask, right changes x or y? Then 3 + 5.",
   "c7c1139784": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "f80876facc": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }

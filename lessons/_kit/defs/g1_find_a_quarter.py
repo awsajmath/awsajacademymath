@@ -50,7 +50,7 @@ L = dict(
              notes="Partners: A counts the plates (4), B counts 1 plate (2). “A quarter of 8 is 2.”"),
         dict(prompt="Find a quarter of 12. Halve 12. Then halve again.", svg=numbar(2, ["?", "?"], whole=12, w=300),
              work=big(f"{Q} of 12 = {{B}}"), a="6, then 3. A quarter of 12 is 3.",
-             notes="Kim's method: half of 12 is 6. Half of 6 is 3. “Halve, then halve again: a quarter.”"),
+             notes="Khadija's method: half of 12 is 6. Half of 6 is 3. “Halve, then halve again: a quarter.”"),
         dict(prompt="True or false?", svg=loose(8, per=8, r=15), work=big(f"{Q} of 8 = 4") + TF, a="False. A quarter of 8 is 2. Half of 8 is 4.",
              notes="Share 8 counters onto 4 plates: 2 each. ASK: “Is 4 a quarter or a half?” (Half.)"),
         dict(prompt="Find a quarter of 20. Write the number in each part.", svg=W(numbar(4, whole=20, w=360)), work=big(f"{Q} of 20 = {{B}}"),

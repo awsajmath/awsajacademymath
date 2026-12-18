@@ -14451,5 +14451,617 @@
     "fix numbers: 6 red counters; More to make 10 is the hidden 4 (was a full frame of 10)."
    ]
   }
+ ],
+ "g1-recognise-a-half": [
+  {
+   "q": "symmetry-18dec",
+   "old": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    },
+    {
+     "k": "grid"
+    },
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "shape": "house",
+     "complete": true
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "square"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    },
+    {
+     "k": "grid"
+    }
+   ],
+   "why": [
+    "drop symmetry (complete the half): not built and not what this problem asks; the other tools cover it."
+   ]
+  },
+  {
+   "q": "symmetry-18dec",
+   "old": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    },
+    {
+     "k": "grid"
+    },
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "shape": "triangle",
+     "complete": true
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "triangle"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    },
+    {
+     "k": "grid"
+    }
+   ],
+   "why": [
+    "drop symmetry (complete the half): not built and not what this problem asks; the other tools cover it."
+   ]
+  }
+ ],
+ "g4-lines-of-symmetry": [
+  {
+   "q": "symmetry-18dec",
+   "old": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 6
+    },
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "complete": true
+    }
+   ],
+   "new": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 6
+    }
+   ],
+   "why": [
+    "drop symmetry (complete the half): not built and not what this problem asks; the other tools cover it."
+   ]
+  },
+  {
+   "q": "symmetry-18dec",
+   "old": [
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "complete": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "kite"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "kite"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    }
+   ],
+   "why": [
+    "drop symmetry (complete the half): not built and not what this problem asks; the other tools cover it."
+   ]
+  },
+  {
+   "q": "symmetry-18dec",
+   "old": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 8
+    },
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "complete": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "kite"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 8
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "kite"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    }
+   ],
+   "why": [
+    "drop symmetry (complete the half): not built and not what this problem asks; the other tools cover it."
+   ]
+  },
+  {
+   "q": "symmetry-18dec",
+   "old": [
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "complete": true
+    },
+    {
+     "k": "grid",
+     "cols": 9,
+     "rows": 7
+    }
+   ],
+   "new": [
+    {
+     "k": "grid",
+     "cols": 9,
+     "rows": 7
+    }
+   ],
+   "why": [
+    "drop symmetry (complete the half): not built and not what this problem asks; the other tools cover it."
+   ]
+  },
+  {
+   "q": "symmetry-18dec",
+   "old": [
+    {
+     "k": "grid",
+     "cols": 9,
+     "rows": 7
+    },
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "complete": true
+    }
+   ],
+   "new": [
+    {
+     "k": "grid",
+     "cols": 9,
+     "rows": 7
+    }
+   ],
+   "why": [
+    "drop symmetry (complete the half): not built and not what this problem asks; the other tools cover it."
+   ]
+  },
+  {
+   "q": "symmetry-18dec",
+   "old": [
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "complete": true
+    },
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 8
+    }
+   ],
+   "new": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 8
+    }
+   ],
+   "why": [
+    "drop symmetry (complete the half): not built and not what this problem asks; the other tools cover it."
+   ]
+  },
+  {
+   "q": "symmetry-18dec",
+   "old": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 8
+    },
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "complete": true
+    }
+   ],
+   "new": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 8
+    }
+   ],
+   "why": [
+    "drop symmetry (complete the half): not built and not what this problem asks; the other tools cover it."
+   ]
+  },
+  {
+   "q": "symmetry-18dec-support",
+   "support": true,
+   "old": [
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "complete": true
+    },
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "kite"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "shapes2d",
+     "shapes": [
+      "kite"
+     ],
+     "show": [
+      "symmetry"
+     ]
+    }
+   ],
+   "why": [
+    "drop symmetry (not built) from the Support tool row."
+   ]
+  },
+  {
+   "q": "symmetry-18dec-support",
+   "support": true,
+   "old": [
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "complete": true
+    },
+    {
+     "k": "grid",
+     "cols": 9,
+     "rows": 7
+    }
+   ],
+   "new": [
+    {
+     "k": "grid",
+     "cols": 9,
+     "rows": 7
+    }
+   ],
+   "why": [
+    "drop symmetry (not built) from the Support tool row."
+   ]
+  },
+  {
+   "q": "symmetry-18dec-support",
+   "support": true,
+   "old": [
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "complete": true
+    },
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 8
+    }
+   ],
+   "new": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 8
+    }
+   ],
+   "why": [
+    "drop symmetry (not built) from the Support tool row."
+   ]
+  }
+ ],
+ "k-find-a-half-of-an-object-or-a-shape": [
+  {
+   "q": "symmetry-18dec",
+   "old": [
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "complete": true
+    }
+   ],
+   "new": [
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "parts": 2
+    }
+   ],
+   "why": [
+    "swap symmetry (not built) for paper folding: fold a shape into 2 equal parts."
+   ]
+  },
+  {
+   "q": "symmetry-18dec",
+   "old": [
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "complete": true
+    },
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 7
+    },
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "parts": 2
+    }
+   ],
+   "new": [
+    {
+     "k": "grid",
+     "cols": 8,
+     "rows": 7
+    },
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "parts": 2
+    }
+   ],
+   "why": [
+    "drop symmetry (complete the half): not built and not what this problem asks; the other tools cover it."
+   ]
+  },
+  {
+   "q": "symmetry-18dec-support",
+   "support": true,
+   "old": [
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "complete": true
+    }
+   ],
+   "new": [
+    {
+     "k": "paperfold",
+     "shape": "square",
+     "parts": 2
+    }
+   ],
+   "why": [
+    "swap symmetry (not built) for paper folding: 2 equal parts."
+   ]
+  }
+ ],
+ "pk-play-with-and-build-doubles": [
+  {
+   "q": "symmetry-18dec",
+   "old": [
+    {
+     "k": "counters",
+     "n": 6,
+     "color": "red",
+     "rows": 3
+    },
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "cells": [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ],
+     "complete": true
+    },
+    {
+     "k": "dotcards",
+     "n": 6,
+     "layout": "domino",
+     "parts": [
+      3,
+      3
+     ]
+    }
+   ],
+   "new": [
+    {
+     "k": "counters",
+     "n": 6,
+     "color": "red",
+     "rows": 3
+    },
+    {
+     "k": "dotcards",
+     "n": 6,
+     "layout": "domino",
+     "parts": [
+      3,
+      3
+     ]
+    }
+   ],
+   "why": [
+    "drop symmetry (complete the half): not built and not what this problem asks; the other tools cover it."
+   ]
+  },
+  {
+   "q": "symmetry-18dec",
+   "old": [
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "cells": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "complete": true
+    }
+   ],
+   "new": [
+    {
+     "k": "cube",
+     "towers": [
+      3,
+      3
+     ]
+    }
+   ],
+   "why": [
+    "swap symmetry (not built) for cube towers: 2 towers the same = a double."
+   ]
+  },
+  {
+   "q": "symmetry-18dec",
+   "old": [
+    {
+     "k": "counters",
+     "n": 4,
+     "color": "red",
+     "rows": 2
+    },
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "cells": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "complete": true
+    }
+   ],
+   "new": [
+    {
+     "k": "counters",
+     "n": 4,
+     "color": "red",
+     "rows": 2
+    }
+   ],
+   "why": [
+    "drop symmetry (complete the half): not built and not what this problem asks; the other tools cover it."
+   ]
+  },
+  {
+   "q": "symmetry-18dec-support",
+   "support": true,
+   "old": [
+    {
+     "k": "symmetry",
+     "line": "vertical",
+     "cells": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "complete": true
+    }
+   ],
+   "new": [
+    {
+     "k": "cube",
+     "towers": [
+      3,
+      3
+     ]
+    }
+   ],
+   "why": [
+    "swap symmetry (not built) for cube towers: 2 towers the same = a double."
+   ]
+  }
  ]
 }

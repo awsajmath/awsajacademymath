@@ -68,7 +68,7 @@ L = dict(
              work="", a="1 7/8, 1 6/8"),
         dict(stars=3, prompt="What is each jump? Write the next 2 numbers.", svg=track([M(1, 2, 8), M(1, 4, 8), M(1, 6, 8), None, None], fs=24, ch=84, minw=96),
              work=xeq(["Each jump is", (None, None)], fs=30, write=True), a="Each jump is 2/8. 2, 2 2/8"),
-        dict(stars=3, prompt="Sam counts back in 2/5 from 2. Write the missing numbers.", svg=track(["2", M(1, 3, 5), M(1, 1, 5), None, None, None], fs=22, ch=80, minw=84),
+        dict(stars=3, prompt="Saad counts back in 2/5 from 2. Write the missing numbers.", svg=track(["2", M(1, 3, 5), M(1, 1, 5), None, None, None], fs=22, ch=80, minw=84),
              work="", a="4/5, 2/5, 0"),
     ],
     exit=[
@@ -101,7 +101,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number lines from 0 to 2 on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count on past 1 in unit fractions. Leave counting in non-unit steps (★★★) until that is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6/8, 7/8, 1, 1 1/8, 1 2/8, 1 3/8. Shows: counts on past 1.</li><li>1 1/7, 1 4/7, 2, 2 3/7. Shows: counts in a non-unit step past a whole.</li></ul>
-<h4>Show call</h4><p>Ben counts in tenths: 1 8/10, 1 9/10, 1 1/10. “Is Ben right?” (No. After 1 9/10 comes 2.)</p>""",
+<h4>Show call</h4><p>Bilal counts in tenths: 1 8/10, 1 9/10, 1 1/10. “Is Bilal right?” (No. After 1 9/10 comes 2.)</p>""",
     "Sheet": sheet_guide("“After 1 comes 1 and ___.” “Each jump is ___.”", "Number lines from 0 to 2, fraction strips, a floor number line."),
 }
 L["warm_guide"] = warm_guide(["multiply facts", "subtract 3-digit numbers", "money in QR", "shapes"],

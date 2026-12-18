@@ -56,11 +56,11 @@ L = dict(
              notes="ASK: 'What is 600 split into?' (6 × 100.) × 100 first: 1,200. × 6: 7,200."),
         dict(prompt="6,400 ÷ 200", svg=C(["6,400", None, None], ["÷ 100", "÷ 2"]), a="64, then 32",
              notes="ASK: '200 = 2 × 100. Which step first?' ÷ 100 = 64. ÷ 2 = 32. CHECK: 32 × 200 = 6,400."),
-        dict(prompt="Jack and Brett work out 3,500 ÷ 70. Circle who is right.",
-             svg=col(row(T("Jack:"), C(["3,500", "350", "2,450"], ["÷ 10", "× 7"], minw=80, gap=80), gap=10),
-                     row(T("Brett:"), C(["3,500", "350", "50"], ["÷ 10", "÷ 7"], minw=80, gap=80), gap=10), gap=12),
-             work=choices(["Jack", "Brett"]) + f'<p class="frame">The mistake is {BOX}</p>', a="Brett: 50. Jack multiplied by 7 instead of dividing.",
-             notes="ASK: 'What did Jack do in step 2?' (× 7.) SAY: 'Dividing by 70 means ÷ 10 AND ÷ 7. Both steps divide.'"),
+        dict(prompt="Jassim and Badr work out 3,500 ÷ 70. Circle who is right.",
+             svg=col(row(T("Jassim:"), C(["3,500", "350", "2,450"], ["÷ 10", "× 7"], minw=80, gap=80), gap=10),
+                     row(T("Badr:"), C(["3,500", "350", "50"], ["÷ 10", "÷ 7"], minw=80, gap=80), gap=10), gap=12),
+             work=choices(["Jassim", "Badr"]) + f'<p class="frame">The mistake is {BOX}</p>', a="Badr: 50. Jassim multiplied by 7 instead of dividing.",
+             notes="ASK: 'What did Jassim do in step 2?' (× 7.) SAY: 'Dividing by 70 means ÷ 10 AND ÷ 7. Both steps divide.'"),
     ],
     youdo=[
         dict(stars=1, prompt="7 × 20", svg=C(["7", None, None], ["× 2", "× 10"]), a="14, then 140"),
@@ -97,12 +97,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>342 × 20: × 2 then × 10.</li><li>14 × 300: × 100 then × 3.</li><li>5,600 ÷ 80: ÷ 10 then ÷ 8.</li></ol>
 <h4>Watch for</h4><ul><li><b>“Add a zero”:</b> “The digits move one place left.”</li><li><b>Multiplies in a division:</b> “÷ 70 means ÷ 10 and ÷ 7.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A does step 1, partner B step 2; both say the stem.</p>
-<h4>Watch for</h4><ul><li><b>Jack (÷ 10 then × 7):</b> “Both steps divide.”</li><li><b>Wrong split (600 = 60 × 100):</b> “6 × 100 = 600.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Jassim (÷ 10 then × 7):</b> “Both steps divide.”</li><li><b>Wrong split (600 = 60 × 100):</b> “6 × 100 = 600.”</li></ul>
 <h4>If stuck</h4><p>A place value chart for the × 10 / × 100 step.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value charts and a multiplication chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: two-step × and ÷ with arrows. Leave the ★★★ missing numbers and matching until two steps are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>13 × 300 = 3,900. Shows: splits and multiplies in two steps.</li><li>4,200 ÷ 70 = 60. Shows: divides in two steps, not ×.</li></ul>
-<h4>Show call</h4><p>Jack and Brett: “Whose working is correct? What mistake was made?”</p>""",
+<h4>Show call</h4><p>Jassim and Badr: “Whose working is correct? What mistake was made?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“To multiply by ___, I multiply by ___ and then by ___.” “To divide by ___, I divide by ___ and then by ___.”</p><h4>Support</h4><p>Place value chart and multiplication chart.</p>""",
 }
@@ -151,9 +151,9 @@ for p, g in zip(L["wedo"], [
     _gd(point="Two steps for ÷ 200.", steps=["Split 200 = 2 × 100.", "6,400 ÷ 100 = 64.", "64 ÷ 2 = 32."], say="“200 is 2 × 100.”", student="“6,400 divided by 200 is 32.”",
         ell="Frame: “To divide by 200, I divide by ___ and then by ___.”", tier2="Halve 64 with counters.",
         watch="Writing 64 and stopping. Response: “Is there a second step?”"),
-    _gd(point="Both division steps divide (Jack).", say="“What did Jack do in step 2?”", student="“Brett is right. Jack multiplied instead of dividing.”",
+    _gd(point="Both division steps divide (Jassim).", say="“What did Jassim do in step 2?”", student="“Badr is right. Jassim multiplied instead of dividing.”",
         ell="Frame: “The mistake is ___.”", tier2="Check each: 2,450 × 70 is far too big.",
-        watch="Choosing Jack. Response: “Is 2,450 × 70 = 3,500?”"),
+        watch="Choosing Jassim. Response: “Is 2,450 × 70 = 3,500?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="× 20 in two steps.",
@@ -246,7 +246,7 @@ upgrade28(L,
         ido=["In this problem we find 342 × 20 in two steps.", "In this problem we find 14 × 300 in two steps.",
              "In this problem we find 5,600 ÷ 80 in two steps."],
         wedo=["In this problem we find 12 × 20.", "In this problem we find 12 × 600.", "In this problem we find 6,400 ÷ 200.",
-              "In this problem we check Jack's and Brett's working."],
+              "In this problem we check Jassim's and Badr's working."],
         youdo=["In this problem we find 7 × 20.", "In this problem we complete the split for each number.", "",
                "In this problem we show the steps for 2 calculations.", "In this problem we use 42 × 3 = 126.", "",
                "In this problem we find the missing numbers.", "In this problem we match each calculation to its answer."],
@@ -305,7 +305,7 @@ add_support(L, {
         SP(["Show 12 on a place value chart.", "Make it 100 times bigger: 1,200.", "Make 6 groups: 7,200."], ["Draw 6 bars of 1,200.", "Count in 1,200s: 7,200."], "“600 is 6 hundreds.”", [PV("1,200", _TTH), {"k": "barmodel", "mode": "equal", "groups": 6, "each": 1200, "total": "?"}]),
         SP(["Show 6,400 on a place value chart.", "Make each counter 100 times smaller: 64.", "Share 64 cubes into 2 groups: 32."], ["Draw 64 split in half.", "Each half is 32. Check: 32 × 200 = 6,400."],
            "“÷ 200 is ÷ 100, then halve.”", [PV("6,400", _TH), {"k": "barmodel", "mode": "share", "total": 64, "groups": 2, "each": "?"}]),
-        SP(["Do Brett's steps on a place value chart: 3,500 ÷ 10 = 350.", "Share 350 into 7 groups: 50.", "Check: 50 × 70 = 3,500."], ["Draw both chains.", "Circle Jack's × 7.", "Check Jack: 2,450 × 70 is far more than 3,500."],
+        SP(["Do Badr's steps on a place value chart: 3,500 ÷ 10 = 350.", "Share 350 into 7 groups: 50.", "Check: 50 × 70 = 3,500."], ["Draw both chains.", "Circle Jassim's × 7.", "Check Jassim: 2,450 × 70 is far more than 3,500."],
            "“Dividing by 70 makes the number smaller both times.”", [PV("350", _TH), {"k": "barmodel", "mode": "share", "total": 350, "groups": 7, "each": "?"}]),
     ],
     "youdo": [

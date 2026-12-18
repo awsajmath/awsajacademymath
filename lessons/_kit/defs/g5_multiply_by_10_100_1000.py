@@ -89,10 +89,10 @@ L = dict(
         dict(stars=2, prompt="Complete the chain. Then work out 6.058 × 1,000.",
              svg=chain(["6.058", None, None, None], ["× 10", "× 10", "× 10"], fs=34, bh=96, gap=80, minw=110), wide=True,
              work=S("6.058 × 1,000 = □"), a="60.58, 605.8, 6,058. 6.058 × 1,000 = 6,058 (× 10 × 10 × 10 = × 1,000)."),
-        dict(stars=3, prompt="Kim works out 14.3 × 200 and writes 28.600. Circle Yes or No. Explain.",
-             svg=svg.speech("Kim", "14.3 × 200 = 28.600", 230),
+        dict(stars=3, prompt="Khadija works out 14.3 × 200 and writes 28.600. Circle Yes or No. Explain.",
+             svg=svg.speech("Khadija", "14.3 × 200 = 28.600", 230),
              work=yes_no() + f'<p class="frame">14.3 × 200 = {SBOX}</p>' + lines(1),
-             a="Kim is not correct. 14.3 × 2 = 28.6. Zeros after the point do not change 28.6. Then × 100 moves the digits 2 places left: 14.3 × 200 = 2,860."),
+             a="Khadija is not correct. 14.3 × 2 = 28.6. Zeros after the point do not change 28.6. Then × 100 moves the digits 2 places left: 14.3 × 200 = 2,860."),
         dict(stars=3, prompt="Use 3 cards: × 1, × 10, × 100 or × 1,000. You can use a card more than once. Find 2 ways.",
              work=S("0.002 × □ × □ × □ = 2,000", "0.002 × □ × □ × □ = 2,000"),
              a="Any 2 of: × 10 × 100 × 1,000; × 100 × 100 × 100; × 1 × 1,000 × 1,000 (in any order)."),
@@ -124,7 +124,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>4.4 × 100 = 4.400:</b> “Did the digits move? Show it on the chart.”</li><li><b>× 200 done as × 100 × 100:</b> “200 is 2 × 100.”</li></ul>
 <h4>If stuck</h4><p>Back to a whole number: 32 × 10 on the chart, then 3.2 × 10.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value charts and counters on every desk.</p>
-<h4>Skip if overloaded</h4><p>Protect: × 10, × 100, × 1,000 on the chart and the placeholder 0. Leave the ★★★ (Kim, cards) until the shift is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: × 10, × 100, × 1,000 on the chart and the placeholder 0. Leave the ★★★ (Khadija, cards) until the shift is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4.7 × 100 = 470, 2 places. Shows: the shift and the stem.</li><li>0.629 × 1,000 = 629. Shows: same digits, 3 places left.</li></ul>
 <h4>Show call</h4><p>Ali writes 3.5 × 10 = 3.50. “Did the digits move? Prove it on the chart.” (35)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -210,11 +210,11 @@ for p, g in zip(L["youdo"], [
         tell="“Each arrow moves the digits 1 more place left.”",
         ell="Frame: “× 10 × 10 × 10 is the same as × ___.”", tier2="One chart; move the counters 3 times.",
         watch="Writing 6.0580. “Move the digits, not a 0 on the end.”"),
-    _gd(point="★★★ Kim wrote zeros after the point: 2,860.",
+    _gd(point="★★★ Khadija wrote zeros after the point: 2,860.",
         steps="1. 14.3 × 2 = 28.6. 2. × 100: 2 places left. 3. 2,860.",
         tell="“Does 28.600 have a different value from 28.6?”",
-        ell="Frame: “Kim is not correct because ___.”", tier2="Put 28.6 on a chart and move it 2 places.",
-        watch="Agreeing with Kim. “Estimate: 14 × 200 is about 2,800.”", reveals="Understands the digits move. Skip if overloaded."),
+        ell="Frame: “Khadija is not correct because ___.”", tier2="Put 28.6 on a chart and move it 2 places.",
+        watch="Agreeing with Khadija. “Estimate: 14 × 200 is about 2,800.”", reveals="Understands the digits move. Skip if overloaded."),
     _gd(point="★★★ 3 cards that make × 1,000,000.",
         steps="1. 0.002 to 2,000: the 2 moves 6 places left. 2. Choose 3 cards that make 6 places. 3. Check.",
         tell="“Count the places each card moves. They must add to 6.”",
@@ -281,7 +281,7 @@ add_intros(L,
     youdo=["In this problem we follow the arrows for 5.7 × 10.", "In this problem we choose the answer to 3.6 × 100.",
            "In this problem we draw the arrows for 0.86 × 100.", "In this problem we multiply 3 decimals.",
            "In this problem we find the missing numbers.", "In this problem we multiply by 10 three times.",
-           "In this problem we check Kim's answer and explain.", "In this problem we check if each equation is true."],
+           "In this problem we check Khadija's answer and explain.", "In this problem we check if each equation is true."],
     exit=["In this problem we multiply 4.7 by 100.", "In this problem we multiply 0.629 by 1,000."])
 C = ["Th", "H", "T", "O", "t", "h", "th"]
 add_tools(L, "prereq", [[PV("32", C[:4])], [PV("2.41", ["O", "t", "h"])], [PV("0.3", ["O", "t"])]])

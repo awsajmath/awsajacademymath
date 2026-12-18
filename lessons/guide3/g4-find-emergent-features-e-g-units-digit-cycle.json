@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Write O or E for each number up to the 8th.",
-   "ask": "Is Ann right?",
+   "ask": "Is Amal right?",
    "look_for": {
     "right": "Yes. 22 is even: the 2nd, 4th, 6th, 8th numbers are even.",
     "mistake": "Says no: does not count to the 8th number."

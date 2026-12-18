@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Draw a rectangle around the triangle to help you check.",
-   "ask": "Is Eva right?",
+   "ask": "Is Eman right?",
    "look_for": {
     "right": "Yes. The triangle is half of a 6 by 5 rectangle (30): about 15 square cm.",
     "mistake": "Saying no because she did not count exactly."
@@ -229,7 +229,7 @@
   {
    "n": 26,
    "say": "Draw a rectangle around the triangle to help you check.",
-   "ask": "Is Eva right?",
+   "ask": "Is Eman right?",
    "look_for": {
     "right": "Yes. The triangle is half of a 6 by 5 rectangle (30): about 15 square cm.",
     "mistake": "Saying no because she did not count exactly."

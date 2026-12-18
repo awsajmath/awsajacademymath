@@ -192,7 +192,7 @@
   },
   {
    "n": 22,
-   "say": "Teddy thinks the order does not matter.",
+   "say": "Talal thinks the order does not matter.",
    "ask": "What are the two outputs?",
    "look_for": {
     "right": "No. 7 and 15 are different.",

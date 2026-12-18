@@ -25,6 +25,6 @@
   "b9e60e3b7c": "The *tenths digit* tells me. / 5 or more rounds up. | 1.8 rounds to [2]. / 4.2 rounds to [4].",
   "db042de4fc": "0.9 is *closer* to 1. / 99.8 is closer to 100. | 0.9 rounds to [1]. / 99.8 rounds to [100].",
   "efdb74f68f": "QR 3.60 is between / QR 3 and QR 4. / 6 tenths *rounds up*. | QR 3.60 rounds to QR [4].",
-  "865d69ed0d": "3.5 is *halfway*. / Halfway rounds up. | 3.5 rounds to [4]. / It is [false]."
+  "4ef0884507": "3.5 is *halfway*. / Halfway rounds up. | 3.5 rounds to [4]. / It is [false]."
  }
 }
