@@ -13,5 +13,20 @@
    "6 straight sides."
   ],
   "answer": "A hexagon has 6 sides."
+ },
+ "warm-1": {
+  "goal": "We find: < or > for 435 and 453.",
+  "steps": [
+   "The hundreds are the same. Compare the tens: 3 and 5.",
+   "3 is less than 5.",
+   "So write <: 435 < 453."
+  ],
+  "why": "The first different column decides: 5 tens is more than 3 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "453 is greater than 435."
+  ],
+  "answer": "435 < 453."
  }
 }

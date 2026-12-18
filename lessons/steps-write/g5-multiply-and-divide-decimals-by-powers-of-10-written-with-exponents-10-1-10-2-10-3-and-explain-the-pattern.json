@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: < or > for 2.47 and 2.5.",
+  "steps": [
+   "Write 0 in the empty places: 2.50. Now both have 2 decimal places.",
+   "The ones are the same. Compare the tenths: 4 and 5.",
+   "4 is less than 5.",
+   "So write <: 2.47 < 2.5."
+  ],
+  "why": "A 0 at the end does not change a decimal. The first different column decides: 5 tenths is more than 4 tenths.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tenths.",
+   "2.5 is greater than 2.47."
+  ],
+  "answer": "2.47 < 2.5."
+ }
+}

@@ -13,5 +13,20 @@
    "Half of 16 is 8."
   ],
   "answer": "Half of 16 = 8."
+ },
+ "warm-3": {
+  "goal": "We find: <, > or = for 345 and 354.",
+  "steps": [
+   "The hundreds are the same. Compare the tens: 4 and 5.",
+   "4 is less than 5.",
+   "So write <: 345 < 354."
+  ],
+  "why": "The first different column decides: 5 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "354 is greater than 345."
+  ],
+  "answer": "345 < 354."
  }
 }

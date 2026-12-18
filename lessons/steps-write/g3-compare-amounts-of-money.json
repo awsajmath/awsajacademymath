@@ -29,5 +29,20 @@
    "It is 508 dh."
   ],
   "answer": "QR 5 and 8 dh = 508 dh."
+ },
+ "pre-0": {
+  "goal": "We find: <, > or = for 651 and 372.",
+  "steps": [
+   "Compare the hundreds: 6 and 3.",
+   "6 is greater than 3.",
+   "So write >: 651 > 372."
+  ],
+  "why": "The first different column decides: 6 hundreds is more than 3 hundreds.",
+  "say": [
+   "Start at the left.",
+   "First different column: the hundreds.",
+   "651 is greater than 372."
+  ],
+  "answer": "651 > 372."
  }
 }

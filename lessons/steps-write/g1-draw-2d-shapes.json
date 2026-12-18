@@ -338,5 +338,20 @@
    "10 − 3 = 7."
   ],
   "answer": "10 − 3 = 7."
+ },
+ "warm-3": {
+  "goal": "We find: 41, 14 and 40 in order, smallest first.",
+  "steps": [
+   "Compare the tens: 4, 1 and 4.",
+   "41 and 40 have the same tens. Compare the ones: 1 and 0.",
+   "So the order is 14, 40, 41."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 14, 40, 41."
  }
 }

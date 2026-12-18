@@ -33,5 +33,20 @@
   ],
   "answer": "Yes, 27 is a multiple of 3, because 27 = 9 × 3.",
   "note": "Empty Exit key; the answer (Yes, 9) is from the guide."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 468 or 486.",
+  "steps": [
+   "The hundreds are the same. Compare the tens: 6 and 8.",
+   "6 is less than 8.",
+   "So 486 is greater. Circle 486."
+  ],
+  "why": "The first different column decides: 8 tens is more than 6 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "486 is greater."
+  ],
+  "answer": "486 is the greater number."
  }
 }

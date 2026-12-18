@@ -304,5 +304,20 @@
    "There are 10 counters."
   ],
   "answer": "There are 10 counters. The frame is full."
+ },
+ "warm-2": {
+  "goal": "We find: the smaller number, 31 or 13.",
+  "steps": [
+   "Compare the tens: 3 and 1.",
+   "3 is greater than 1.",
+   "So 13 is smaller. Circle 13."
+  ],
+  "why": "The first different column decides: 3 tens is more than 1 ten.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "13 is smaller."
+  ],
+  "answer": "13 is the smaller number."
  }
 }

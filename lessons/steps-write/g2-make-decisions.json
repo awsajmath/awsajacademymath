@@ -29,5 +29,20 @@
    "Half of 18 is 9."
   ],
   "answer": "Half of 18 = 9."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 409 or 490.",
+  "steps": [
+   "The hundreds are the same. Compare the tens: 0 and 9.",
+   "0 is less than 9.",
+   "So 490 is greater. Circle 490."
+  ],
+  "why": "The first different column decides: 9 tens is more than 0 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "490 is greater."
+  ],
+  "answer": "490 is the greater number."
  }
 }

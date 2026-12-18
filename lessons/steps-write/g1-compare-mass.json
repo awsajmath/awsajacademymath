@@ -305,5 +305,20 @@
    "2 tens and 5 ones is 25."
   ],
   "answer": "2 tens and 5 ones is 25."
+ },
+ "warm-3": {
+  "goal": "We find: <, > or = for 45 and 54.",
+  "steps": [
+   "Compare the tens: 4 and 5.",
+   "4 is less than 5.",
+   "So write <: 45 < 54."
+  ],
+  "why": "The first different column decides: 5 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "54 is greater than 45."
+  ],
+  "answer": "45 < 54."
  }
 }

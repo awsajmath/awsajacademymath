@@ -332,5 +332,20 @@
    "30 = 2 × 3 × 5."
   ],
   "answer": "30 = 2 × 3 × 5."
+ },
+ "warm-2": {
+  "goal": "We find: the smallest number, 0.5, 0.45 and 0.54.",
+  "steps": [
+   "Write 0 in the empty places: 0.50. Now each has 2 decimal places.",
+   "The ones are the same. Compare the tenths: 5, 4 and 5.",
+   "So 0.45 is the smallest. Circle 0.45."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "0.45 is the smallest."
+  ],
+  "answer": "0.45 is the smallest number."
  }
 }

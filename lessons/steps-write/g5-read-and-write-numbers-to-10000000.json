@@ -31,5 +31,21 @@
    "Five hundred five thousand."
   ],
   "answer": "Thousands. The three digits between the commas make one number: five hundred five thousand."
+ },
+ "warm-3": {
+  "goal": "We find: the greater number, 0.45 or 0.5.",
+  "steps": [
+   "Write 0 in the empty places: 0.50. Now both have 2 decimal places.",
+   "Both have 0 ones. Compare the tenths: 4 and 5.",
+   "4 is less than 5.",
+   "So 0.5 is greater. Circle 0.5."
+  ],
+  "why": "A 0 at the end does not change a decimal. The first different column decides: 5 tenths is more than 4 tenths.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tenths.",
+   "0.5 is greater."
+  ],
+  "answer": "0.5 is the greater number."
  }
 }

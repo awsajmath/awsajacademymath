@@ -1,0 +1,17 @@
+{
+ "pre-0": {
+  "goal": "We find: <, > or = for 24 and 18.",
+  "steps": [
+   "Compare the tens: 2 and 1.",
+   "2 is greater than 1.",
+   "So write >: 24 > 18."
+  ],
+  "why": "The first different column decides: 2 tens is more than 1 ten.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "24 is greater than 18."
+  ],
+  "answer": "24 > 18."
+ }
+}

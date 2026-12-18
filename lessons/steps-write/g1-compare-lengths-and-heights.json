@@ -308,5 +308,20 @@
    "than a centimeter."
   ],
   "answer": "A meter is longer than a centimeter. So 8 m is longer than 10 cm."
+ },
+ "warm-2": {
+  "goal": "We find: <, > or = for 41 and 19.",
+  "steps": [
+   "Compare the tens: 4 and 1.",
+   "4 is greater than 1.",
+   "So write >: 41 > 19."
+  ],
+  "why": "The first different column decides: 4 tens is more than 1 ten.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "41 is greater than 19."
+  ],
+  "answer": "41 > 19."
  }
 }

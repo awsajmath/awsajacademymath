@@ -45,5 +45,166 @@
    "I compare the hundreds, then the tens."
   ],
   "answer": "The order is 540 g, 450 g, 405 g."
+ },
+ "pre-0": {
+  "goal": "We find: <, > or = for 476 and 467.",
+  "steps": [
+   "The hundreds are the same. Compare the tens: 7 and 6.",
+   "7 is greater than 6.",
+   "So write >: 476 > 467."
+  ],
+  "why": "The first different column decides: 7 tens is more than 6 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "476 is greater than 467."
+  ],
+  "answer": "476 > 467."
+ },
+ "pre-1": {
+  "goal": "We find: the greatest number, 234, 432 and 324.",
+  "steps": [
+   "Compare the hundreds: 2, 4 and 3.",
+   "So 432 is the greatest. Circle 432."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "432 is the greatest."
+  ],
+  "answer": "432 is the greatest number."
+ },
+ "ido-1": {
+  "goal": "We find: 435, 348, 438 and 84 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "84 has no hundreds. Compare the hundreds: 4, 3 and 4.",
+   "435 and 438 have the same hundreds and tens. Compare the ones: 5 and 8.",
+   "So the order is 84, 348, 435, 438."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 84, 348, 435, 438."
+ },
+ "wedo-1": {
+  "goal": "We find: 509, 590 and 95 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "95 has no hundreds.",
+   "509 and 590 have the same hundreds. Compare the tens: 0 and 9.",
+   "So the order is 95, 509, 590."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 95, 509, 590."
+ },
+ "exit-0": {
+  "goal": "We find: 412, 718, 429 and 405 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the hundreds: 4, 7, 4 and 4.",
+   "412, 429 and 405 have the same hundreds. Compare the tens: 1, 2 and 0.",
+   "So the order is 405, 412, 429, 718."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 405, 412, 429, 718.",
+  "note": "Answer key is empty; the answer is worked out from the card numbers."
+ },
+ "youdo-1": {
+  "goal": "We find: 670, 760 and 607 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the hundreds: 6, 7 and 6.",
+   "670 and 607 have the same hundreds. Compare the tens: 7 and 0.",
+   "So the order is 607, 670, 760."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 607, 670, 760."
+ },
+ "youdo-2": {
+  "goal": "We find: 516, 165, 561 and 156 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the hundreds: 5, 1, 5 and 1.",
+   "165 and 156 have the same hundreds. Compare the tens: 6 and 5.",
+   "516 and 561 have the same hundreds. Compare the tens: 1 and 6.",
+   "So the order is 156, 165, 516, 561."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 156, 165, 516, 561."
+ },
+ "youdo-3": {
+  "goal": "We find: 384, 438 and 348 in order, greatest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the hundreds: 3, 4 and 3.",
+   "384 and 348 have the same hundreds. Compare the tens: 8 and 4.",
+   "So the order is 438, 384, 348."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 438, 384, 348."
+ },
+ "youdo-5": {
+  "goal": "We find: all the numbers greater than 450.",
+  "steps": [
+   "Line up each number under 450. Start at the left.",
+   "405: tens 0 and 5. Less. 504: hundreds 5 and 4. Greater.",
+   "499: tens 9 and 5. Greater. 450: the same as 450. Equal.",
+   "540: hundreds 5 and 4. Greater.",
+   "So circle 504, 499 and 540."
+  ],
+  "why": "Compare each number with 450, from the left. The first different column decides.",
+  "say": [
+   "Line up under 450.",
+   "Start at the left.",
+   "Circle each one greater than 450."
+  ],
+  "answer": "504, 499 and 540."
+ },
+ "youdo-7": {
+  "goal": "We find: 909, 99, 990 and 900 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "99 has no hundreds.",
+   "The others have the same hundreds. Compare the tens: 0, 9 and 0.",
+   "909 and 900 have the same tens. Compare the ones: 9 and 0.",
+   "So the order is 99, 900, 909, 990."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 99, 900, 909, 990."
  }
 }

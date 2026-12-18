@@ -14,5 +14,34 @@
    "It is 120 minutes."
   ],
   "answer": "2 hours = 120 minutes."
+ },
+ "pre-0": {
+  "goal": "We find: <, > or = for 24 and 42.",
+  "steps": [
+   "Compare the tens: 2 and 4.",
+   "2 is less than 4.",
+   "So write <: 24 < 42."
+  ],
+  "why": "The first different column decides: 4 tens is more than 2 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "42 is greater than 24."
+  ],
+  "answer": "24 < 42."
+ },
+ "pre-2": {
+  "goal": "We find: the greatest number, 35, 53 and 5.",
+  "steps": [
+   "5 has no tens. Compare the tens: 3 and 5.",
+   "So 53 is the greatest. Circle 53."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "53 is the greatest."
+  ],
+  "answer": "53 is the greatest number."
  }
 }

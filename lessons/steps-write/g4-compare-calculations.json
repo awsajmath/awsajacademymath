@@ -1,0 +1,17 @@
+{
+ "pre-1": {
+  "goal": "We find: the greater number, 361 or 261.",
+  "steps": [
+   "Compare the hundreds: 3 and 2.",
+   "3 is greater than 2.",
+   "So 361 is greater. Circle 361."
+  ],
+  "why": "The first different column decides: 3 hundreds is more than 2 hundreds.",
+  "say": [
+   "Start at the left.",
+   "First different column: the hundreds.",
+   "361 is greater."
+  ],
+  "answer": "361 is the greater number."
+ }
+}

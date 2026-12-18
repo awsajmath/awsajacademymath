@@ -1,0 +1,18 @@
+{
+ "warm-2": {
+  "goal": "We find: the greater number, 0.45 or 0.405.",
+  "steps": [
+   "Write 0 in the empty places: 0.450. Now both have 3 decimal places.",
+   "The ones and tenths are the same. Compare the hundredths: 5 and 0.",
+   "5 is greater than 0.",
+   "So 0.45 is greater. Circle 0.45."
+  ],
+  "why": "A 0 at the end does not change a decimal. The first different column decides: 5 hundredths is more than 0 hundredths.",
+  "say": [
+   "Start at the left.",
+   "First different column: the hundredths.",
+   "0.45 is greater."
+  ],
+  "answer": "0.45 is the greater number."
+ }
+}

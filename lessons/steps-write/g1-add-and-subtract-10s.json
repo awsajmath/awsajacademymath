@@ -257,5 +257,20 @@
    "1 ten and 6 ones is 16."
   ],
   "answer": "1 ten and 6 ones is 16."
+ },
+ "warm-1": {
+  "goal": "We find: the greater number, 47 or 74.",
+  "steps": [
+   "Compare the tens: 4 and 7.",
+   "4 is less than 7.",
+   "So 74 is greater. Circle 74."
+  ],
+  "why": "The first different column decides: 7 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "74 is greater."
+  ],
+  "answer": "74 is the greater number."
  }
 }

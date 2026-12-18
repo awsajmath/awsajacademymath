@@ -27,5 +27,21 @@
    "1 hour is 60 minutes."
   ],
   "answer": "1 hour = 60 minutes."
+ },
+ "youdo-6": {
+  "goal": "We find: < or > for 99,999 and 100,000.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the hundred thousands: 99,999 has no hundred thousands.",
+   "None is less than 1 hundred thousand.",
+   "So write <: 99,999 < 100,000."
+  ],
+  "why": "100,000 has hundred thousands and 99,999 has none, so 100,000 is greater.",
+  "say": [
+   "Start at the left.",
+   "99,999 has no hundred thousands.",
+   "100,000 is greater than 99,999."
+  ],
+  "answer": "99,999 < 100,000."
  }
 }

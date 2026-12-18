@@ -45,5 +45,20 @@
    "60 is 6 tens."
   ],
   "answer": "60 = 6 tens."
+ },
+ "warm-2": {
+  "goal": "We find: the smaller number, 38 or 83.",
+  "steps": [
+   "Compare the tens: 3 and 8.",
+   "3 is less than 8.",
+   "So 38 is smaller. Circle 38."
+  ],
+  "why": "The first different column decides: 8 tens is more than 3 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "38 is smaller."
+  ],
+  "answer": "38 is the smaller number."
  }
 }
