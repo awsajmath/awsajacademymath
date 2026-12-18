@@ -563,7 +563,8 @@
    "grades": "PK",
    "number": "^(\\d+) ",
    "params": {
-    "q": "npairs"
+    "q": "npairs",
+    "obj": "counters"
    },
    "nparam": "d"
   },
@@ -573,7 +574,8 @@
    "grades": "PK",
    "number": "^(\\d+) ",
    "params": {
-    "q": "noe"
+    "q": "noe",
+    "obj": "counters"
    },
    "nparam": "d"
   },
@@ -583,7 +585,8 @@
    "grades": "PK",
    "number": "^(\\d+) ",
    "params": {
-    "q": "noe2"
+    "q": "noe2",
+    "obj": "counters"
    },
    "nparam": "d"
   },
@@ -745,7 +748,7 @@
    "match": "^\\| ([\\d,]+) is between ([\\d,]+) and\\s*$",
    "grades": "G3 G4 G5",
    "number": "([\\d,]+) is between",
-   "nparam": "n",
+   "nparam": "num",
    "params": {
     "a": [
      "between ([\\d,]+) and",

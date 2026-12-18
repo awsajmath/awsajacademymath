@@ -325,7 +325,7 @@
   });
 
   // ======================================================================== rd_between (73 is between 70 and [].)
-  // The rounding lessons' warm-up: the multiple of 10 (100, 1,000) just after the number. params.n the lesson's number,
+  // The rounding lessons' warm-up: the multiple of 10 (100, 1,000) just after the number. params.num the lesson's number,
   // params.a the multiple before it (the unit comes from it: 70 -> 10, 200 -> 100, 2,000 -> 1,000).
   var RB_TIERS = [{ u: 10, D: 2, small: 1 }, { u: 10, D: 2 }, { u: 10, D: 3 }, { u: 100, D: 3 }, { u: 100, D: 4 }, { u: 1000, D: 4 }, { u: 1000, D: 5 }, { u: 10000, D: 5 }, { u: 10000, D: 6 }];
   var RB_MAX = { G2: 1000, G3: 100000, G4: 1000000, G5: 10000000 };
@@ -334,8 +334,8 @@
     label: 'Between two multiples: 73 is between 70 and []', grades: ['G3', 'G4', 'G5'], defaults: {},
     tiers: function (P) { var mx = RB_MAX[P.grade] || 10000; return RB_TIERS.filter(function (t) { return Math.pow(10, t.D - 1) < mx; }); },
     defaultTier: function (P, list) {
-      if (P.n == null || P.a == null) return 1;
-      var u = rbUnit(P.n, P.a), D = String(P.n).length;
+      if (P.num == null || P.a == null) return 1;
+      var u = rbUnit(P.num, P.a), D = String(P.num).length;
       for (var i = 0; i < list.length; i++) if (list[i].u === u && list[i].D === D && !list[i].small) return i;
       return 1;
     },

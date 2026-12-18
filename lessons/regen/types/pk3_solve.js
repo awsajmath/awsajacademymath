@@ -151,7 +151,7 @@ module.exports = {
     pk_circlen: [{ q: 'last', obj: 'balls' }, { q: 'not', obj: 'apples' }, { q: 'last' }],
     pk_wordpair: [{}],
     ml_missing: [{ grades: 'K G1' }, { q: 'say', grades: 'K G1' }, { q: 'say', dir: 'less', grades: 'K G1' }, { dir: 'both', grades: 'K G1' }, { q: 'what', delta: 10, grades: 'G2' }],
-    rd_between: [{ grades: 'G3 G4 G5' }, { n: 2478, a: 2000, grades: 'G3 G4 G5' }, { n: 73, a: 70, grades: 'G3' }],
+    rd_between: [{ grades: 'G3 G4 G5' }, { num: 2478, a: 2000, grades: 'G3 G4 G5' }, { num: 270, a: 200, grades: 'G3 G4 G5' }, { num: 73, a: 70, grades: 'G3' }],
     ml_plus: [{ q: 'find' }, { q: 'find', m: 3, cross: 1 }, { q: 'two' }, { q: 'then', m: 3 }]
   }
 };
