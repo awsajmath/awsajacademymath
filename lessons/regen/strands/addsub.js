@@ -600,6 +600,13 @@
         { text: 'Add the two groups.', change: v.n + ' + ' + v.n + ' = ' + d, say: 'Double ' + v.n + ' is ' + d + '.' }];
       // the lesson's form (addsub_doubleis, addsub_doubleis2): "Double 4 is []." (and "4 + 4 = []" under it)
       var form = P.form === 'is' || P.form === 'is2';
+      if (P.form === 'inv') return {
+        // "Use counters to help. Complete. Double [] is 8." (addsub_doubleinv): find the number that was doubled
+        prompt: 'Use counters to help. Complete.', frame: 'Double [] is ' + d + '.', picture: pic, ans: [String(v.n)],
+        steps: [{ text: 'Share ' + d + ' into two equal groups.', change: v.n + ' and ' + v.n, say: 'A double has two equal groups.' },
+          { text: 'Check: add the two groups.', change: v.n + ' + ' + v.n + ' = ' + d, say: 'Double ' + v.n + ' is ' + d + '.' }],
+        mistake: d + ' = wrote the double, not the number.', meta: { n: v.n, d: d, max: d, pic: !!v.pic }
+      };
       return {
         prompt: P.form === 'is2' ? 'Complete the sentences.' : form ? 'Complete the sentence.' : 'Find the double.',
         frame: P.form === 'is2' ? 'Double ' + v.n + ' is [].\n' + v.n + ' + ' + v.n + ' = []' : form ? 'Double ' + v.n + ' is [].' : v.n + ' + ' + v.n + ' = []',
@@ -1007,6 +1014,7 @@
   variant('addsub_bondwf', 'addsub_bond', { form: 'wf' }, { label: 'Number bonds: the whole first (8 = 3 + [])' });
   variant('addsub_bondmake', 'addsub_bond', { form: 'make' }, { label: 'Number bonds: 3 and [] make 8' });
   variant('addsub_doubleis', 'addsub_double', { form: 'is' }, { label: 'Doubles: Double 4 is []' });
+  variant('addsub_doubleinv', 'addsub_double', { form: 'inv' }, { label: 'Doubles: Double [] is 8', grades: ['K', 'G1'] });
   variant('addsub_doubleis2', 'addsub_double', { form: 'is2' }, { label: 'Doubles: Double 4 is [], 4 + 4 = []', grades: ['K'] }); // K: the two lines fit the card with the ten frames
   variant('addsub_counton', 'addsub_numberline', { form: 'start', op: '+' }, { label: 'Start at a number. Count on.', grades: ['K', 'G1', 'G2'] });
   variant('addsub_countback', 'addsub_numberline', { form: 'start', op: MINUS }, { label: 'Start at a number. Count back.', grades: ['K', 'G1', 'G2'] });
@@ -1543,6 +1551,277 @@
     }
   });
   var LETTERS_ABC = ['A', 'B', 'C', 'D'];
+
+  // ------------------------------------------------------------ 23. make 10: "9 + 7 is the same as 10 + []." (G1)
+  // Tiers: 9 and a small number, 9 or 8 and more, 7 or 6 and more, a teen and ones (19 + 6 is the same as 20 + []).
+  // P.two: two sentences on the card, as the lesson has.
+  var SAME10_TIERS = [{ k: 'nine', simple: 1 }, { k: 'eight', simple: 1 }, { k: 'six', simple: 1 }, { k: 'teen', simple: 1 }];
+  function same10Pick(r, k) {
+    for (var tries = 0; tries < 300; tries++) {
+      var a = k === 'nine' ? 9 : k === 'eight' ? ri(r, 8, 9) : k === 'six' ? ri(r, 6, 7) : ri(r, 17, 19), up = k === 'teen' ? 20 : 10;
+      var b = k === 'nine' ? ri(r, 2, 4) : ri(r, up - a + 1, 9);
+      if (a + b <= up || (k === 'eight' && a === 9 && b < 5)) continue;
+      return [a, b];
+    }
+    throw new Error('addsub_same10');
+  }
+  Regen.register('addsub_same10', {
+    label: 'Make 10: 9 + 7 is the same as 10 + []', grades: ['G1'],
+    defaults: { G1: 1 },
+    tiers: function () { return SAME10_TIERS; },
+    pick: function (r, t, P) {
+      var x = same10Pick(r, t.k), y = P.two ? same10Pick(r, t.k) : null;
+      for (var i = 0; y && i < 20 && y[0] === x[0] && y[1] === x[1]; i++) y = same10Pick(r, t.k);
+      return { a: x[0], b: x[1], c: y ? y[0] : 0, d: y ? y[1] : 0 };
+    },
+    build: function (v, P) {
+      var up = v.a > 10 ? 20 : 10, line = function (a, b) { return a + ' + ' + b + ' is the same as ' + up + ' + []'; };
+      var two = !!v.c, r1 = v.a + v.b - up, r2 = v.c + v.d - up, give = up - v.a;
+      return {
+        prompt: two ? 'Complete the sentences.' : 'Complete the sentence.', frame: line(v.a, v.b) + (two ? '\n' + line(v.c, v.d) : ''), picture: '',
+        ans: two ? [String(r1), String(r2)] : [String(r1)],
+        steps: [{ text: 'Make ' + up + ': ' + v.a + ' needs ' + give + ' more.', change: v.a + ' + ' + give + ' = ' + up, say: 'Take ' + give + ' from ' + v.b + '.' },
+          { text: 'Find what is left of ' + v.b + '.', change: v.b + ' ' + MINUS + ' ' + give + ' = ' + r1, say: v.a + ' + ' + v.b + ' is the same as ' + up + ' + ' + r1 + '.' }]
+          .concat(two ? [{ text: 'Do the same for the next one.', change: v.c + ' + ' + v.d + ' = ' + up + ' + ' + r2, say: v.c + ' needs ' + (up - v.c) + ' to make ' + up + '.' }] : []),
+        mistake: (r1 + 1 === (two ? r2 : r1) ? r1 + 2 : r1 + 1) + ' = gave ' + v.a + ' one too few to make ' + up + '.', meta: { a: v.a, b: v.b, max: v.a + v.b }
+      };
+    }
+  });
+
+  // ------------------------------------------------------------ 24. add or subtract ones, tens or hundreds as units (G1, G2)
+  // "7 tens + 6 tens = [] tens", "11 ones − 5 ones = [] ones". P.u: ones | tens | hundreds; P.op. Tiers: within 10,
+  // across 10 (a teen), a teen and more (17 tens + 8 tens, 24 tens − 7 tens).
+  var UNITS_TIERS = [{ k: 'small', simple: 1 }, { k: 'cross', simple: 1 }, { k: 'big', simple: 1 }];
+  Regen.register('addsub_units', {
+    label: 'Add or subtract ones, tens or hundreds', grades: ['G1', 'G2'],
+    defaults: { G1: 0, G2: 1 },
+    tiers: function () { return UNITS_TIERS; },
+    pick: function (r, t, P) {
+      var add = (P.op || '+') === '+';
+      for (var tries = 0; tries < 300; tries++) {
+        var a, b;
+        if (t.k === 'small') { a = ri(r, 2, 7); b = ri(r, 2, 9 - a); if (!add) { a = ri(r, 4, 9); b = ri(r, 2, a - 1); } }
+        else if (t.k === 'cross') { if (add) { a = ri(r, 3, 9); b = ri(r, 11 - a, 9); } else { a = ri(r, 11, 18); b = ri(r, a - 9, 9); } }
+        else if (add) { a = ri(r, 12, 19); b = ri(r, 21 - a, 9); } else { a = ri(r, 21, 28); b = ri(r, a - 19, 9); }
+        if (b < 2 || a === b || (!add && (a - b === b || a - b < 2))) continue;
+        return { a: a, b: b, op: add ? '+' : MINUS };
+      }
+      throw new Error('addsub_units');
+    },
+    build: function (v, P) {
+      var u = P.u || 'tens', res = calc(v.a, v.op, v.b), S = sym(v.op), add = v.op === '+';
+      return {
+        prompt: 'Complete.', frame: v.a + ' ' + u + ' ' + S + ' ' + v.b + ' ' + u + ' = [] ' + u, picture: '', ans: [String(res)],
+        steps: [{ text: 'Count the ' + u + ' like ones.', change: v.a + ' ' + S + ' ' + v.b, say: v.a + ' ' + u + (add ? ' and ' : ' take away ') + v.b + ' ' + u + '.' },
+          { text: (add ? 'Add' : 'Subtract') + ' the numbers.', change: v.a + ' ' + S + ' ' + v.b + ' = ' + res, say: 'The unit stays ' + u + '.' },
+          { text: 'Write the ' + u + '.', change: res + ' ' + u, say: 'The answer is ' + res + ' ' + u + '.' }],
+        mistake: (add ? Math.abs(v.a - v.b) : v.a + v.b) + ' = ' + (add ? 'subtracted, not added.' : 'added, not subtracted.'), meta: { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, res) }
+      };
+    }
+  });
+
+  // ------------------------------------------------------------ 25. the next 10 (G1, G2)
+  // "Write the next 10 after 43." (form after), "Find the next 10. The next 10 after 37 is []. 37 + [] = []" (both),
+  // "Draw ones to make the next 10. 84 + [] = 90" (make), "Circle the number that makes the next 10." (pick: a, b, c).
+  // Tiers: a teen (to 20), a 2-digit number, a 3-digit number.
+  var NEXT_TIERS = [{ k: 'teen', simple: 1 }, { k: '2d', simple: 1 }, { k: '3d', simple: 1 }];
+  Regen.register('addsub_nextten', {
+    label: 'The next 10', grades: ['G1', 'G2'],
+    defaults: { G1: 1, G2: 2 },
+    tiers: function () { return NEXT_TIERS; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 300; tries++) {
+        var a = t.k === 'teen' ? ri(r, 11, 19) : t.k === '2d' ? ri(r, 21, 98) : ri(r, 101, 998);
+        if (a % 10 === 0 || a % 10 === 5) continue;
+        return { a: a, ord: Math.floor(r() * 1e9) };
+      }
+      throw new Error('addsub_nextten');
+    },
+    build: function (v, P) {
+      var T = v.a + 10 - v.a % 10, d = T - v.a, A = fmt(v.a), form = P.form || 'make', o = v.a % 10;
+      var steps = [{ text: 'Look at the ones digit.', change: A + ' has ' + o + ' ones', say: 'The ones digit is ' + o + '.' },
+        { text: 'Count on to the next 10.', change: A + ' + ' + d + ' = ' + fmt(T), say: o + ' and ' + d + ' make 10.' }];
+      var out = { prompt: 'Draw ones to make the next 10.', frame: A + ' + [] = ' + fmt(T), picture: '', ans: [String(d)], steps: steps,
+        mistake: o + ' = wrote the ones digit, not the ones to make 10.', meta: { a: v.a, t: T, max: T } };
+      if (form === 'after') { out.prompt = 'Write the next 10 after ' + A + '.'; out.frame = '[]'; out.ans = [fmt(T)]; out.mistake = fmt(T - 10) + ' = went back to the 10 before.'; steps[1].text = 'Go up to the next 10.'; }
+      else if (form === 'both') { out.prompt = 'Find the next 10.'; out.frame = 'The next 10 after ' + A + ' is [].\n' + A + ' + [] = []'; out.ans = [fmt(T), String(d), fmt(T)]; out.mistake = fmt(T - 10) + ' = went back to the 10 before.'; steps.push({ text: 'Write the next 10 and the jump.', change: fmt(T) + '; ' + A + ' + ' + d + ' = ' + fmt(T), say: 'The next 10 is ' + fmt(T) + '.' }); }
+      else if (form === 'pick') {
+        var items = [[d, ''], [o, 'the ones digit, not the ones to make 10'], [d + 10, 'one ten too many']], rr = mulberry(v.ord || 1), ord = K.shuffle(rr, [0, 1, 2]);
+        if (o === d) items[1] = [10 - d === d ? d + 20 : d + 20, 'two tens too many'];
+        out.prompt = 'Circle the number that makes the next 10.';
+        out.choices = { items: ord.map(function (i) { return String(items[i][0]); }), right: ord.indexOf(0), why: ord.map(function (i) { return items[i][1]; }) };
+        out.ans = [LETTERS_ABC[ord.indexOf(0)]];
+        out.steps = steps.concat([{ text: 'Circle it.', change: String(d), say: 'The answer is ' + d + '.' }]);
+        out.mistake = items[1][0] + ' = ' + items[1][1] + '.';
+      }
+      return out;
+    }
+  });
+
+  // ------------------------------------------------------------ 26. two calculations with the same numbers (G1, G2)
+  // "Use base 10. 45 + 23 = [] 45 − 23 = []" (form pm), "Does the order matter? 11 + 36 = [] 36 + 11 = []" (swap),
+  // "Add. 21 + 13 = [] 17 + 32 = []" (two). Tiers: tens, 2-digit no exchange, an exchange, 3-digit, 3-digit exchange.
+  var PAIR_TIERS = [{ k: '2d10', simple: 1 }, { k: '2d', simple: 1 }, { k: '2dx', simple: 1 }, { k: '3d', simple: 1 }, { k: '3dx', simple: 1 }];
+  function pairNums(r, k, sub) {
+    for (var tries = 0; tries < 2000; tries++) {
+      var D = k.charAt(0) === '3' ? 3 : 2, a = K.randD(r, D), b = k === '2d10' ? 10 * ri(r, 1, 8) : K.randD(r, D);
+      if (b >= a || a % 10 === 0 || (k !== '2d10' && b % 10 === 0)) continue;
+      if (calc(a, '+', b) > (D === 2 ? 99 : 999)) continue;
+      var ex = exchanges(a, b, '+') + (sub ? exchanges(a, b, MINUS) : 0), wantX = k === '2dx' || k === '3dx';
+      if (wantX ? !ex : ex) continue;
+      return [a, b];
+    }
+    throw new Error('addsub_pair ' + k);
+  }
+  Regen.register('addsub_pair', {
+    label: 'Two calculations with the same numbers', grades: ['G1', 'G2'],
+    defaults: { G1: 1, G2: 3 },
+    tiers: function () { return PAIR_TIERS; },
+    pick: function (r, t, P) {
+      var form = P.form || 'pm', x = pairNums(r, t.k, form === 'pm'), y = form === 'two' ? pairNums(r, t.k, false) : null;
+      return { a: x[1] > x[0] ? x[1] : x[0], b: Math.min(x[0], x[1]), c: y ? y[0] : 0, d: y ? y[1] : 0, flip: form === 'swap' && r() < 0.5 };
+    },
+    build: function (v, P) {
+      var form = P.form || 'pm', A = fmt(v.a), B = fmt(v.b), l1, l2, r1 = v.a + v.b, r2;
+      if (form === 'pm') { l1 = A + ' + ' + B; l2 = A + ' ' + MINUS + ' ' + B; r2 = v.a - v.b; }
+      else if (form === 'swap') { l1 = v.flip ? B + ' + ' + A : A + ' + ' + B; l2 = v.flip ? A + ' + ' + B : B + ' + ' + A; r2 = r1; }
+      else { l1 = A + ' + ' + B; l2 = fmt(v.c) + ' + ' + fmt(v.d); r2 = v.c + v.d; }
+      var steps = [{ text: 'Work out the first one. Ones first.', change: l1 + ' = ' + fmt(r1), say: 'Start with the ones, then the tens.' },
+        { text: form === 'pm' ? 'Read the sign. Now subtract.' : form === 'swap' ? 'Swap the numbers. The total stays the same.' : 'Work out the second one.', change: l2 + ' = ' + fmt(r2), say: form === 'pm' ? 'The same numbers, a new sign.' : form === 'swap' ? 'The order does not change the total.' : 'Ones first again.' }];
+      return {
+        prompt: (form === 'pm' ? 'Use base 10.' : form === 'swap' ? 'Work out both. Are the totals the same?' : 'Add.'), frame: l1 + ' = []\n' + l2 + ' = []', picture: '',
+        ans: [fmt(r1), fmt(r2)], steps: steps,
+        mistake: form === 'pm' ? fmt(noExchange(v.a, v.b, MINUS) === r2 ? r2 + 10 : noExchange(v.a, v.b, MINUS)) + ' = ' + (noExchange(v.a, v.b, MINUS) === r2 ? 'counted one ten too many.' : 'took the smaller digit from the greater.') : fmt(r2 + 10) + ' = counted one ten too many.',
+        meta: { a: v.a, b: v.b, max: Math.max(r1, r2) }
+      };
+    }
+  });
+
+  // ------------------------------------------------------------ 27. which answer is greater? (G3, G4)
+  // "Which answer is greater? Circle. 983 + 410 983 + 510" (form two, circle in place), "Circle the calculation with the
+  // greatest answer. a) b) c)" (form three, lettered): the same calculation with one place changed, so the student
+  // compares without working out. Tiers: 2-digit, 3-digit, 4-digit, 5-digit numbers.
+  var GRT_TIERS = [{ D: 2, simple: 1 }, { D: 3, simple: 1 }, { D: 4, simple: 1 }, { D: 5, simple: 1 }];
+  Regen.register('addsub_greater', {
+    label: 'Which answer is greater?', grades: ['G3', 'G4'],
+    defaults: { G3: 1, G4: 2 },
+    tiers: function () { return GRT_TIERS; },
+    pick: function (r, t, P) {
+      var op = P.op || '+', three = P.form === 'three';
+      for (var tries = 0; tries < 500; tries++) {
+        var a = K.randD(r, t.D), b = K.randD(r, t.D), p = Math.pow(10, ri(r, Math.max(1, t.D - 2), t.D - 1)), up = ri(r, 1, 2);
+        if (op === MINUS && a <= b + 2 * p) continue;
+        if (K.digitAt(b, Math.round(Math.log10(p))) + (three ? 2 : up) > 9 || K.digitAt(a, Math.round(Math.log10(p))) + 1 > 9) continue;
+        var calcs = three ? [[a, b], [a, b + p * 2], [a + p, b]] : [[a, b], [a, b + p * up]]; // (200 more beats 100 more: one greatest)
+        return { op: op, c: calcs, ord: Math.floor(r() * 1e9) };
+      }
+      throw new Error('addsub_greater');
+    },
+    build: function (v, P) {
+      var three = v.c.length === 3, S = sym(v.op), vals = v.c.map(function (x) { return calc(x[0], v.op, x[1]); });
+      var best = vals.indexOf(Math.max.apply(null, vals)), rr = mulberry(v.ord || 1), ord = K.shuffle(rr, v.c.map(function (x, i) { return i; }));
+      var items = ord.map(function (i) { return fmt(v.c[i][0]) + ' ' + S + ' ' + fmt(v.c[i][1]); }), right = ord.indexOf(best);
+      var why = ord.map(function (i) { return i === best ? '' : v.op === MINUS && v.c[i][1] > v.c[0][1] ? 'took away more, so less is left' : 'a smaller number was added'; });
+      return {
+        prompt: three ? 'Circle the calculation with the greatest answer.' : 'Which answer is greater? Circle.', frame: '', picture: '',
+        ans: [three ? LETTERS_ABC[right] : items[right]], choices: { style: three ? undefined : 'circle', items: items, right: right, why: why },
+        steps: [{ text: 'Find what is the same.', change: 'one number changes', say: 'Look at each place. Only one number is different.' },
+          { text: v.op === '+' ? 'Add more, get more.' : 'Take away less, more is left.', change: items[right], say: 'You do not need to work it out.' },
+          { text: 'Check by working it out.', change: items[right] + ' = ' + fmt(vals[best]), say: 'Circle ' + items[right] + '.' }],
+        mistake: fmt(Math.min.apply(null, vals)) + ' = chose the smaller answer.', meta: { op: v.op, max: Math.max.apply(null, vals) }
+      };
+    }
+  });
+
+  // ------------------------------------------------------------ 28. round and adjust: + 99, − 999 (G3, G4)
+  // "Find 3,241 − 999. Round and adjust. 3,241 − 1,000 = [] So 3,241 − 999 = []". Tiers: 9, 99, 999, 9,999.
+  var ADJ_TIERS = [{ k: 9, D: 3, simple: 1 }, { k: 99, D: 4, simple: 1 }, { k: 999, D: 4, simple: 1 }, { k: 9999, D: 5, simple: 1 }];
+  Regen.register('addsub_adjust', {
+    label: 'Round and adjust (+ 99, − 999)', grades: ['G3', 'G4'],
+    defaults: { G3: 1, G4: 2 },
+    tiers: function () { return ADJ_TIERS; },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 300; tries++) {
+        var a = K.randD(r, t.D);
+        if ((P.op || '+') === MINUS && a < 2 * (t.k + 1)) continue;
+        if (a % 10 === 0) continue;
+        return { a: a, b: t.k, op: P.op || '+' };
+      }
+      throw new Error('addsub_adjust');
+    },
+    build: function (v) {
+      var R10 = v.b + 1, add = v.op === '+', S = sym(v.op), first = calc(v.a, v.op, R10), res = calc(v.a, v.op, v.b), A = fmt(v.a);
+      return {
+        prompt: 'Find ' + A + ' ' + S + ' ' + fmt(v.b) + '. Round and adjust.', frame: A + ' ' + S + ' ' + fmt(R10) + ' = []\nSo ' + A + ' ' + S + ' ' + fmt(v.b) + ' = []', picture: '',
+        ans: [fmt(first), fmt(res)],
+        steps: [{ text: 'Round ' + fmt(v.b) + ' to ' + fmt(R10) + '.', change: fmt(v.b) + ' is 1 less than ' + fmt(R10), say: fmt(R10) + ' is easy to ' + (add ? 'add.' : 'take away.') },
+          { text: (add ? 'Add ' : 'Subtract ') + fmt(R10) + '.', change: A + ' ' + S + ' ' + fmt(R10) + ' = ' + fmt(first), say: 'Change one digit.' },
+          { text: add ? 'We added 1 too many. Take away 1.' : 'We took away 1 too many. Add 1.', change: fmt(first) + (add ? ' ' + MINUS + ' 1 = ' : ' + 1 = ') + fmt(res), say: 'Adjust by 1.' }],
+        mistake: fmt(add ? first + 1 : first - 1) + ' = adjusted the wrong way.', meta: { a: v.a, b: v.b, op: v.op, max: Math.max(v.a, res) }
+      };
+    }
+  });
+
+  // ------------------------------------------------------------ 29. circle the inverse (G3, G4)
+  // "7,125 − 1,641 = 5,484. Circle the addition that is the inverse." The three additions use the three numbers; only
+  // part + part makes the whole. Tiers: 3-digit, 4-digit, 5-digit numbers.
+  var INVP_TIERS = [{ D: 3, simple: 1 }, { D: 4, simple: 1 }, { D: 5, simple: 1 }];
+  Regen.register('addsub_invpick', {
+    label: 'Circle the addition that checks a subtraction', grades: ['G3', 'G4'],
+    defaults: { G3: 0, G4: 1 },
+    tiers: function () { return INVP_TIERS; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 300; tries++) {
+        var a = K.randD(r, t.D), b = K.randD(r, t.D - (r() < 0.3 ? 1 : 0));
+        if (a - b < Math.pow(10, t.D - 2) || a - b === b) continue;
+        return { a: a, b: b, ord: Math.floor(r() * 1e9) };
+      }
+      throw new Error('addsub_invpick');
+    },
+    build: function (v, P) {
+      var c = v.a - v.b, A = fmt(v.a), B = fmt(v.b), C = fmt(c), rr = mulberry(v.ord || 1);
+      var opts = [[C + ' + ' + B, ''], [A + ' + ' + B, 'adds the whole and a part'], [C + ' + ' + A, 'adds the whole and a part']], ord = K.shuffle(rr, [0, 1, 2]);
+      if (rr() < 0.5) opts[0][0] = B + ' + ' + C;
+      return {
+        prompt: A + ' ' + MINUS + ' ' + B + ' = ' + C + '. Circle the addition that ' + (P.ask === 'checks' ? 'checks it.' : 'is the inverse.'), frame: '', picture: '',
+        ans: [opts[0][0]], choices: { style: 'circle', items: ord.map(function (i) { return opts[i][0]; }), right: ord.indexOf(0), why: ord.map(function (i) { return opts[i][1]; }) },
+        steps: [{ text: 'Find the whole: the first number.', change: 'whole ' + A, say: A + ' is the whole. ' + B + ' and ' + C + ' are the parts.' },
+          { text: 'The inverse adds the two parts.', change: opts[0][0] + ' = ' + A, say: 'Part plus part makes the whole.' }],
+        mistake: fmt(v.a + v.b) + ' = added the whole and a part.', meta: { a: v.a, b: v.b, c: c, max: v.a }
+      };
+    }
+  });
+
+  // ------------------------------------------------------------ 30. the same pattern in 1s, 10s, 100s (G2)
+  // "Complete. What do you notice? 222 + 6 = [] 222 + 60 = [] 222 + 600 = []" (no exchange). Tiers: a 2-digit number
+  // (two lines), a 3-digit number, a 4-digit number (four lines).
+  var PAT_TIERS = [{ D: 2, simple: 1 }, { D: 3, simple: 1 }, { D: 4, simple: 1 }];
+  Regen.register('addsub_pattern3', {
+    label: 'The same pattern in 1s, 10s and 100s', grades: ['G2'],
+    defaults: { G2: 1 },
+    tiers: function () { return PAT_TIERS; },
+    pick: function (r, t, P) {
+      var add = (P.op || '+') === '+';
+      for (var tries = 0; tries < 500; tries++) {
+        var a = K.randD(r, t.D), d = ri(r, 2, 8), ok = true;
+        for (var k = 0; k < t.D; k++) { var x = K.digitAt(a, k); if (add ? x + d > 9 : x < d) ok = false; }
+        if (!ok || (!add && K.digitAt(a, t.D - 1) === d)) continue;
+        return { a: a, d: d, op: add ? '+' : MINUS };
+      }
+      throw new Error('addsub_pattern3');
+    },
+    build: function (v) {
+      var D = nd(v.a), S = sym(v.op), lines = [], ans = [], A = fmt(v.a);
+      for (var k = 0; k < D; k++) { var b = v.d * Math.pow(10, k); lines.push(A + ' ' + S + ' ' + fmt(b) + ' = []'); ans.push(fmt(calc(v.a, v.op, b))); }
+      return {
+        prompt: 'Complete. What do you notice?', frame: lines.join('\n'), picture: '', ans: ans,
+        steps: [{ text: (v.op === '+' ? 'Add ' : 'Take away ') + v.d + ' ones: the ones digit changes.', change: lines[0].replace('[]', ans[0]), say: 'Only the ones change.' },
+          { text: (v.op === '+' ? 'Add ' : 'Take away ') + v.d + ' tens: the tens digit changes.', change: lines[1].replace('[]', ans[1]), say: 'Only the tens change.' }]
+          .concat(D > 2 ? [{ text: 'The same digit changes in each next place.', change: lines.slice(2).map(function (l, i) { return l.replace('[]', ans[i + 2]); }).join('; '), say: 'One place changes each time.' }] : []),
+        mistake: fmt(calc(v.a, v.op, v.d)) + ' = changed the ones in the last line, not the ' + K.PLACE[D - 1] + '.', meta: { a: v.a, d: v.d, op: v.op, max: Math.max(v.a, calc(v.a, v.op, v.d * Math.pow(10, D - 1))) }
+      };
+    }
+  });
 
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'addsub' };
 })(typeof window !== 'undefined' ? window : this);

@@ -502,3 +502,88 @@ module.exports.pages.push(
   [[{ type: 'addsub_takenow', params: { grade: 'K', obj: 'frogs' } }], { count: 8, level: 'same' }],
   [[{ type: 'addsub_exch', params: { grade: 'G2', op: '+' } }], { count: 8, level: 'same' }],
   [[{ type: 'addsub_pick', params: { grade: 'G3', op: '−', nc: 4 } }], { count: 8, level: 'same' }]);
+
+// ------------------------------------------------------------ round 3, part 2
+Object.assign(S, {
+  addsub_same10(p, H) {
+    const ls = p.frame.split('\n').map((l) => /^(\d+) \+ (\d+) is the same as (10|20) \+ \[\]$/.exec(l));
+    H.ok(ls.every((m) => m && +m[1] < +m[3] && +m[1] + +m[2] > +m[3]), 'addsub_same10: a number that crosses the 10 (or 20)');
+    const a = +ls[0][1], k = a > 10 ? 3 : a === 9 && +ls[0][2] <= 4 ? 0 : a >= 8 ? 1 : 2;
+    return { answer: ls.map((m) => String(+m[1] + +m[2] - +m[3])), score: [k] };
+  },
+  addsub_units(p, H) {
+    const m = /^(\d+) (ones|tens|hundreds) (\+|−) (\d+) \2 = \[\] \2$/.exec(p.frame), a = +m[1], op = m[3], b = +m[4], res = calc(a, op, b);
+    H.ok(res > 0 && b >= 2, 'addsub_units: a positive answer, numbers of 2 or more (tens, not ten)');
+    const top = op === '+' ? res : a;
+    return { answer: [String(res)], score: [top <= 9 ? 0 : top <= 19 ? 1 : 2] };
+  },
+  addsub_nextten(p, H) {
+    let m = /([\d,]+)(?: \+ \[\] = ([\d,]+)| is \[\]\.|\.$)/.exec(p.frame + ' ' + p.prompt), a;
+    m = /(?:after|^) ?([\d,]+)/.exec(p.frame.indexOf('after') >= 0 ? p.frame : p.frame.indexOf('+') >= 0 ? p.frame : p.prompt.replace('Write the next 10 after ', ''));
+    a = n(m[1]);
+    const T = (Math.floor(a / 10) + 1) * 10, d = T - a, k = a < 20 ? 0 : a < 100 ? 1 : 2;
+    let ans;
+    if (p.choices) { const right = p.choices.items.indexOf(String(d)); H.ok(right >= 0 && p.choices.items.filter((x) => x === String(d)).length === 1, 'addsub_nextten: one right choice'); return { right, answer: ['ABC'[right]], score: [k] }; }
+    if (p.frame === '[]') ans = [H.fmt(T)];
+    else if (/^The next 10 after/.test(p.frame)) ans = [H.fmt(T), String(d), H.fmt(T)];
+    else { H.ok(n(/= ([\d,]+)$/.exec(p.frame)[1]) === T, 'addsub_nextten: the frame ends on the next 10'); ans = [String(d)]; }
+    return { answer: ans, score: [k] };
+  },
+  addsub_pair(p, H) {
+    const ls = p.frame.split('\n').map((l) => /^([\d,]+) (\+|−) ([\d,]+) = \[\]$/.exec(l)), v = ls.map((m) => [n(m[1]), m[2], n(m[3])]);
+    const pm = v[1][1] === '−', swap = !pm && v[0][0] === v[1][2] && v[0][2] === v[1][0];
+    if (pm) H.ok(v[0][0] === v[1][0] && v[0][2] === v[1][2], 'addsub_pair: the same numbers, add then subtract');
+    const big = Math.max(v[0][0], v[0][2]), small = Math.min(v[0][0], v[0][2]);
+    const ex = exchCount(big, small, '+') + (pm ? exchCount(big, small, '−') : 0) + (!pm && !swap ? exchCount(v[1][0], v[1][2], '+') : 0);
+    const k = big < 100 ? (small % 10 === 0 ? 0 : ex ? 2 : 1) : ex ? 4 : 3;
+    return { answer: v.map((x) => H.fmt(calc(x[0], x[1], x[2]))), score: [k] };
+  },
+  addsub_greater(p, H) {
+    const vals = p.choices.items.map((x) => { const m = /^([\d,]+) (\+|−) ([\d,]+)$/.exec(x); return calc(n(m[1]), m[2], n(m[3])); });
+    const mx = Math.max(...vals), right = vals.indexOf(mx);
+    H.ok(vals.filter((x) => x === mx).length === 1, 'addsub_greater: one greatest answer');
+    return { right, answer: [p.choices.style === 'circle' ? p.choices.items[right] : 'ABC'[right]], score: [nd(n(p.choices.items[0].split(' ')[0]))] };
+  },
+  addsub_adjust(p, H) {
+    const m = /^Find ([\d,]+) (\+|−) ([\d,]+)\. Round and adjust\.$/.exec(p.prompt), a = n(m[1]), op = m[2], b = n(m[3]);
+    const f = /^([\d,]+) (\+|−) ([\d,]+) = \[\]\nSo ([\d,]+) (\+|−) ([\d,]+) = \[\]$/.exec(p.frame);
+    H.ok(f && n(f[1]) === a && f[2] === op && n(f[3]) === b + 1 && /^9+$/.test(String(b)), 'addsub_adjust: round the 9s to the next power of 10');
+    return { answer: [H.fmt(calc(a, op, b + 1)), H.fmt(calc(a, op, b))], score: [String(b).length] };
+  },
+  addsub_invpick(p, H) {
+    const m = /^([\d,]+) − ([\d,]+) = ([\d,]+)\. Circle the addition/.exec(p.prompt), a = n(m[1]), b = n(m[2]), c = n(m[3]);
+    H.ok(a - b === c, 'addsub_invpick: the subtraction is true');
+    const sums = p.choices.items.map((x) => x.split(' + ').map(n)), right = sums.findIndex((s) => s[0] + s[1] === a && (s[0] === b || s[0] === c));
+    H.ok(sums.filter((s) => s[0] + s[1] === a).length === 1, 'addsub_invpick: one addition makes the whole');
+    return { right, answer: [p.choices.items[right]], score: [nd(a)] };
+  },
+  addsub_pattern3(p, H) {
+    const ls = p.frame.split('\n').map((l) => /^([\d,]+) (\+|−) ([\d,]+) = \[\]$/.exec(l));
+    H.ok(ls.every((m, i) => n(m[1]) === n(ls[0][1]) && n(m[3]) === n(ls[0][3]) * 10 ** i), 'addsub_pattern3: ones, tens, hundreds of the same digit');
+    return { answer: ls.map((m) => H.fmt(calc(n(m[1]), m[2], n(m[3])))), score: [ls.length] };
+  }
+});
+const dbl0 = S.addsub_double;
+S.addsub_doubleinv = function (p, H) {
+  const m = /^Double \[\] is (\d+)\.$/.exec(p.frame), d = +m[1];
+  H.ok(d % 2 === 0, 'addsub_doubleinv: an even double');
+  if (p.picture) H.ok(H.countFill(p.picture, RED) === d / 2 && H.countFill(p.picture, YEL) === d / 2, 'addsub_doubleinv: two equal groups in the picture');
+  const h = d / 2;
+  return { answer: [String(h)], score: [[3, 6, 10, 20, 99].findIndex((x) => h <= x)] };
+};
+void dbl0;
+Object.assign(module.exports.params, {
+  addsub_doubleinv: [{}, { lead: 'I double a number. I get {d}. Find the number.' }],
+  addsub_same10: [{}, { two: 1 }],
+  addsub_units: [{ u: 'tens', op: '+' }, { u: 'ones', op: '−' }, { u: 'hundreds', op: '−' }, { u: 'tens', op: '+', lead: 'Add the tens.' }],
+  addsub_nextten: [{ form: 'make' }, { form: 'after' }, { form: 'both' }, { form: 'pick' }],
+  addsub_pair: [{ form: 'pm' }, { form: 'swap' }, { form: 'two' }, { form: 'pm', lead: 'Use base 10. Read the symbol first.' }],
+  addsub_greater: [{ form: 'two', op: '+' }, { form: 'two', op: '−' }, { form: 'three', op: '+' }],
+  addsub_adjust: [{ op: '+' }, { op: '−' }],
+  addsub_invpick: [{}, { ask: 'checks' }],
+  addsub_pattern3: [{ op: '+' }, { op: '−' }]
+});
+module.exports.pages.push(
+  [[{ type: 'addsub_pair', params: { grade: 'G1', form: 'pm' } }, { type: 'addsub_nextten', params: { grade: 'G1', form: 'make' } }], { count: 8, level: 'mixed' }],
+  [[{ type: 'addsub_units', params: { grade: 'G2', u: 'tens', op: '−' } }], { count: 8, level: 'same' }],
+  [[{ type: 'addsub_greater', params: { grade: 'G4', form: 'two' } }, { type: 'addsub_adjust', params: { grade: 'G4', op: '−' } }], { count: 8, level: 'mixed' }]);

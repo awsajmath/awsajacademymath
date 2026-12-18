@@ -30,6 +30,15 @@ def _tmpl(s, names):
     return re.sub(NUM, lambda m: "{" + next(it) + "}", s)
 
 
+def _exch(a, b, op):
+    n = c = 0
+    for k in range(max(len(str(a)), len(str(b)))):
+        x, y = a // 10 ** k % 10, b // 10 ** k % 10
+        c = (1 if x + y + c >= 10 else 0) if op == "+" else (1 if x - c < y else 0)
+        n += c
+    return n
+
+
 def _n(x):
     return int(x.replace(",", ""))
 
@@ -134,6 +143,47 @@ def wording(t, text, answer=""):
             P["lead"] = _tmpl(first, ["a", "b"])
         if not P.get("lead"):
             P.pop("lead", None)
+    elif t == "addsub_doubleinv":
+        if re.fullmatch(r"I double a number\. I get \d+\. Find the number\.", first):
+            P["lead"] = "I double a number. I get {d}. Find the number."
+    elif t == "addsub_same10":
+        if text.count("is the same as") > 1:
+            P["two"] = 1
+    elif t == "addsub_units":
+        m = re.search(r"\d+ (ones|tens|hundreds) ([+−]) \d+ \1", text)
+        if m:
+            P.update(u=m.group(1), op=m.group(2))
+        if re.match(r"\| Add the tens\.", text):
+            P["lead"] = "Add the tens."
+    elif t == "addsub_nextten":
+        P["form"] = "after" if "after" in first and "Find" not in first else "both" if first.startswith("Find the next 10") else "pick" if first.startswith("Circle") else "make"
+    elif t == "addsub_pair":
+        body = text.split(" | ", 1)[1] if " | " in text else ""
+        m = re.match(r"(\d+) \+ (\d+) = (?:(\1 − \2)|(\2 \+ \1)|\d+ \+ \d+) =$", body)
+        if m:
+            a, b = int(m.group(1)), int(m.group(2))
+            P["form"] = "pm" if m.group(3) else "swap" if m.group(4) else "two"
+            a, b = max(a, b), min(a, b)
+            ex = _exch(a, b, "+") + (_exch(a, b, MINUS) if P["form"] == "pm" else 0)
+            P["k"] = ("2d10" if b % 10 == 0 else "2dx" if ex else "2d") if a < 100 else ("3dx" if ex else "3d")
+        if not re.search(r"\d", first.replace("base 10", "")):
+            P["lead"] = first
+    elif t == "addsub_greater":
+        P["form"] = "three" if "greatest" in first else "two"
+        op = _sign(text)
+        if op:
+            P["op"] = op
+    elif t == "addsub_adjust":
+        m = re.search(r"([+−]) (9|99|999|9,999)\. Round", first)
+        if m:
+            P.update(op=m.group(1), k=int(m.group(2).replace(",", "")))
+    elif t == "addsub_invpick":
+        if "checks it" in first:
+            P["ask"] = "checks"
+    elif t == "addsub_pattern3":
+        op = _sign(text)
+        if op:
+            P["op"] = op
     elif t == "addsub_tens":
         m = re.fullmatch(rf"Use base 10\. Work out {NUM} ([+−]) {NUM}\.", first)
         if m:
