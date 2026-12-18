@@ -15,6 +15,16 @@
   'use strict';
   const TK = window.AwsajTK; if (!TK) return;
   const { esc, clamp, int, num, NS, P2S, R2S, elC, HELPBTN, pt, size, grade, COLORS, LS, fracHTML } = TK.util;
+  // in the column beside the grid (wy-side, 260px): the count's label goes over its − / +, and Tenths | Hundredths |
+  // Thousandths wraps to two rows, so nothing is cut off (tool audit 18 Dec: '+' and 'Thousandths' clipped)
+  if (!document.getElementById('tk-css-decimalgrid')) {
+    const st = document.createElement('style'); st.id = 'tk-css-decimalgrid';
+    st.textContent = `.wyt[data-tool="decimalgrid"].wy-side .wy-c[data-ck="n"] { flex-direction: column; align-items: flex-start; gap: 2px; }
+.wyt[data-tool="decimalgrid"].wy-side .wy-c[data-ck="g"], .wyt[data-tool="decimalgrid"].wy-side .wy-c[data-ck="g"] .wy-seg { max-width: 100%; min-width: 0; }
+.wyt[data-tool="decimalgrid"].wy-side .wy-c[data-ck="g"] .wy-seg { flex-wrap: wrap; }
+.wyt[data-tool="decimalgrid"].wy-side .wy-c[data-ck="g"] .wy-seg button { flex: 1 1 auto; justify-content: center; }`;
+    document.head.appendChild(st);
+  }
   const DG_KEY = 'awsajDecGrid:', A = '#9ecbe8', B = '#f6c17a';
   const has = (o, k) => o && o[k] != null && o[k] !== '';
   const big = () => /^G[45]/.test(grade());
