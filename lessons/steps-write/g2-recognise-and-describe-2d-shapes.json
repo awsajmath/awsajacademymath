@@ -55,7 +55,7 @@
   "answer": "It has 5 straight sides, so it is a pentagon."
  },
  "ido-1": {
-  "goal": "We decide: if Dora is right that this shape is a triangle.",
+  "goal": "We decide: if Dana is right that this shape is a triangle.",
   "steps": [
    "Count the sides: 1, 2, 3.",
    "Check each side with a ruler.",
@@ -273,7 +273,7 @@
   "note": "Make it / See it steps (triangle, 3 straws, 3 sides) do not match this problem (6 sides, hexagon)."
  },
  "youdo-6": {
-  "goal": "We find: the math name of Ron's shape, and why.",
+  "goal": "We find: the math name of Rashid's shape, and why.",
   "steps": [
    "House is not a math name.",
    "Mark a start vertex with a dot.",

@@ -83,22 +83,22 @@
   "answer": "The common factors of 12 and 8 are 1, 2 and 4."
  },
  "ido-2": {
-  "goal": "We find: Tommy's number from the common factors 1, 3, 5 and 15.",
+  "goal": "We find: Tamim's number from the common factors 1, 3, 5 and 15.",
   "steps": [
-   "15 is a common factor, so Tommy's number is a multiple of 15.",
+   "15 is a common factor, so Tamim's number is a multiple of 15.",
    "Multiples of 15 between 20 and 50: 30 and 45.",
    "30 and 30 share 2, 6 and 10 as well. No.",
    "45: its factors are 1, 3, 5, 9, 15, 45.",
    "With 30, 45 shares only 1, 3, 5 and 15.",
-   "So Tommy's number is 45."
+   "So Tamim's number is 45."
   ],
   "why": "The common factors of 30 and 45 are exactly 1, 3, 5 and 15.",
   "say": [
    "15 is a common factor.",
    "I try multiples of 15.",
-   "Tommy's number is 45."
+   "Tamim's number is 45."
   ],
-  "answer": "Tommy's number is 45. It shares only 1, 3, 5 and 15 with 30."
+  "answer": "Tamim's number is 45. It shares only 1, 3, 5 and 15 with 30."
  },
  "wedo-0": {
   "goal": "We find: where the numbers go in the Venn diagram for factors of 15 and 24.",
@@ -136,14 +136,14 @@
   "answer": "The common factors of 12 and 20 are 1, 2 and 4."
  },
  "wedo-2": {
-  "goal": "We find: how many party bags Alex can make with 35 candies and 25 balloons.",
+  "goal": "We find: how many party bags Ahmed can make with 35 candies and 25 balloons.",
   "steps": [
    "Equal bags with none left use a common factor of 35 and 25.",
    "Factors of 35: 1, 5, 7, 35.",
    "Factors of 25: 1, 5, 25.",
    "Common: 1 and 5. More than 1 bag: 5 bags.",
    "Each bag: 35 ÷ 5 = 7 candies. 25 ÷ 5 = 5 balloons.",
-   "So Alex makes 5 bags, each with 7 candies and 5 balloons."
+   "So Ahmed makes 5 bags, each with 7 candies and 5 balloons."
   ],
   "why": "5 is the only common factor of 35 and 25 greater than 1.",
   "say": [
@@ -151,7 +151,7 @@
    "5 bags.",
    "7 candies and 5 balloons each."
   ],
-  "answer": "The common factors are 1 and 5, so Alex makes 5 bags of 7 candies and 5 balloons."
+  "answer": "The common factors are 1 and 5, so Ahmed makes 5 bags of 7 candies and 5 balloons."
  },
  "wedo-3": {
   "goal": "We decide: is 1 a common factor of every pair of numbers?",

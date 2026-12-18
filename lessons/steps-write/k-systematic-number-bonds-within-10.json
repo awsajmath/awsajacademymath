@@ -251,18 +251,18 @@
   "answer": "The last bonds are 1 + 5 = 6 and 0 + 6 = 6."
  },
  "youdo-4": {
-  "goal": "We find: the missing bond to 5 in Eva's list.",
+  "goal": "We find: the missing bond to 5 in Eman's list.",
   "steps": [
-   "Start at 5 + 0. Eva has it.",
-   "4 + 1, then 3 + 2. Eva has them.",
-   "Next is 2 + 3. Eva does not have it.",
-   "1 + 4, then 0 + 5. Eva has them.",
+   "Start at 5 + 0. Eman has it.",
+   "4 + 1, then 3 + 2. Eman has them.",
+   "Next is 2 + 3. Eman does not have it.",
+   "1 + 4, then 0 + 5. Eman has them.",
    "So the missing bond is 2 + 3 = 5."
   ],
-  "why": "In order there are 6 bonds to 5, and only 2 + 3 is not in Eva's list.",
+  "why": "In order there are 6 bonds to 5, and only 2 + 3 is not in Eman's list.",
   "say": [
    "I check in order.",
-   "Eva missed 2 + 3.",
+   "Eman missed 2 + 3.",
    "2 + 3 = 5."
   ],
   "answer": "The missing bond is 2 + 3 = 5."

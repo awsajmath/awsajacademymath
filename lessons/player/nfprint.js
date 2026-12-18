@@ -3,7 +3,7 @@
    (/mnt/project-files/m-jobs/fast-facts/print/: Name and Date, page circle, bolt mark, title, skill and level pills,
    time and score boxes, one bold line, a thin blue grid with big blue circled numbers, an answer key page).
    Page types: across (one skill, or mixed when several picks), stacked (vertical grid), runs (one sign per block of rows),
-   sections (one band per pick), division three ways, picture facts (Support).
+   sections (one band per pick; a pick with a hint is a strategy band), division three ways, picture facts (Support).
    Options: problems (20/30/40/fill the page), timer (sprint strip), answer key, twin sets, a set code that prints the
    same problems again. Paper shows levels, never grades. Nothing about students is kept.
    API: window.AwsajNFPrint = { TYPES, plan(type, picks, opt), doc(type, picks, opt), open(type, picks, opt) }
@@ -26,6 +26,12 @@
     { id: 'div3', name: 'Division three ways', what: 'The ÷ sign, the bracket and the fraction bar.' },
     { id: 'pics', name: 'Picture facts', what: 'Ten frames, dots and arrays. Support, 12 facts.' },
   ];
+  /* more page types live in their own files (nfpages-*.js) and join through add(def):
+     def = { id, name, what, css?, plan(picks, opt, K) -> {ok, n, why?, ...}, build(ctx, K) -> {o, mk, used, secs?, shape?, sprint?, raw?} }
+     ctx = { picks, opt, pl, setNo, avoid, r, code, tags, time, space, sprint, go, names, one }
+     raw: mk(key) returns whole <section class="sheet"> pages (half pages, cards); otherwise mk(key) is the body inside sheet(). */
+  const EXT = {}, XCSS = [];
+  function add(def) { if (EXT[def.id]) return; EXT[def.id] = def; TYPES.push({ id: def.id, name: def.name, what: def.what, sketch: def.sketch || '' }); if (def.css) XCSS.push(def.css); }
 
   /* ---------------------------------------------------------------- reading a fact */
   const VERT = /^(\d[\d,]*) ([+−×]) (\d[\d,]*)$/;
@@ -45,8 +51,11 @@
     return f.t + ' = □';
   }
   const isCmp = f => /^[<>=]$/.test(f.a);
+  const FRT = /(\d+|□)\/(\d+|□)/g;   // "3/4", "□/8", "2/□" in a prompt: drawn stacked
+  const isFrA = v => /^\d+\/\d+$/.test(v);
   function box(a, key) {
     const v = String(a), plain = v.replace(/,/g, '');
+    if (isFrA(v)) { const [n, d] = v.split('/'); return `<span class="fr fb"><b>${box(n, key)}</b><b>${box(d, key)}</b></span>`; }   // a fraction answer: top box over bottom box
     if (/^\d{1,2}:\d\d$/.test(v)) return `<span class="db">${v.split('').map(d => d === ':' ? '<b class="co">:</b>' : `<i>${key ? d : ''}</i>`).join('')}</span>`;
     if (/^\d+$/.test(plain)) return `<span class="db">${plain.split('').map(d => `<i>${key ? d : ''}</i>`).join('')}</span>`;
     return `<span class="db t" style="min-width:${Math.max(11, v.length * 3.4 + 4)}mm"><i>${key ? esc(v) : ''}</i></span>`;
@@ -70,8 +79,8 @@
   // the answer spaces drawn into the prompt; key = answers in red
   function across(f, key) {
     if (f.f === 'bar' && f.x) return `<span class="bigfr">${frac(f.x[0], f.x[1])}</span> = ${box(f.a, key)}`;
-    const p = promptOf(f), parts = p.split('□');
-    return parts.map(esc).join(isCmp(f) ? cmp(f.a, key) : box(f.a, key)).replace(/½/g, frac(1, 2));
+    const p = promptOf(f);
+    return esc(p).replace(FRT, (m, n, d) => frac(n, d).replace('"fr"', '"fr fx"')).split('□').join(isCmp(f) ? cmp(f.a, key) : box(f.a, key)).replace(/½/g, frac(1, 2));
   }
   function ldiv(dd, dv, a, key) { return `<div class="ld"><div class="q">${key ? esc(a) : ''}</div><div class="row"><span class="dv">${esc(dv)}</span><span class="dd">${esc(dd)}</span></div></div>`; }
   function vf(f, key) { const m = VERT.exec(f.t); return `<div class="vf"><div class="r1">${esc(m[1])}</div><div class="r2"><span class="op">${m[2]}</span>${esc(m[3])}</div><div class="ans">${key ? esc(f.a) : ''}</div></div>`; }
@@ -80,6 +89,7 @@
   function gPic(g) {
     if (g.k === 'clock' && window.AwsajClock) return window.AwsajClock.clockSVG(g.h, g.m, { size: '45mm' });
     if (g.k === 'money' && window.AwsajNF && window.AwsajNF.notesSVG) return window.AwsajNF.notesSVG(g.v);
+    if (g.k === 'frac' && window.AwsajNF && window.AwsajNF.fracSVG) return window.AwsajNF.fracSVG(g);
     return '';
   }
   const gq = f => f.t.replace(/^[^?]*\?\s*/, '');
@@ -90,16 +100,16 @@
     if (f.d) return `<div class="pic">${dotsHTML(f.d)}<div class="h">${box(f.a, key)}</div></div>`;
     return `<div class="h">${across(f, key)}</div>`;
   }
-  const rowMin = f => f.g ? (f.g.k === 'clock' ? 62 : 22 + 11 * Math.ceil(f.g.v.length / 4)) : f.f === 'bracket' ? 27 : (f.p || f.d) ? 36 : f.f === 'bar' ? 21 : 17;
+  const rowMin = f => f.g ? (f.g.k === 'clock' ? 62 : f.g.k === 'frac' ? 64 : 22 + 11 * Math.ceil(f.g.v.length / 4)) : f.f === 'bracket' ? 27 : (f.p || f.d) ? 36 : f.f === 'bar' ? 21 : isFrA(String(f.a)) ? 32 : /\d\/\d|□\/|\/□/.test(f.t) ? 24 : 17;
   // width (mm) of an across prompt at 13.5pt Andika (measured: digits and signs 2.79, space 1.28 + .3 word space)
   const CW = { ' ': 1.58, ',': 1.51, '.': 1.49, '½': 3.72 };
   function width(f) {
-    if (f.g) return f.g.k === 'clock' ? 52 : 20 + 19 * Math.min(4, f.g.v.length);
+    if (f.g) return f.g.k === 'clock' ? 52 : f.g.k === 'frac' ? 46 : 20 + 19 * Math.min(4, f.g.v.length);
     if (f.p || f.d || f.f === 'bracket') return 30;
     if (f.f === 'bar') return 28;
-    const t = promptOf(f).replace('□', ''), dig = isCmp(f) ? 0 : String(f.a).replace(/,/g, '').length;
+    const t = promptOf(f).replace(FRT, (m, n, d) => n === '□' || d === '□' ? '□' : n.length >= d.length ? n : d).replace('□', ''), fa = isFrA(String(f.a)) ? String(f.a).split('/').sort((x, y) => y.length - x.length)[0] : String(f.a), dig = isCmp(f) ? 0 : fa.replace(/,/g, '').length;
     let w = 0; for (const ch of t) w += CW[ch] || (/[A-Z]/.test(ch) ? 3.0 : 2.75);
-    const v = String(f.a);
+    const v = fa;
     return w + (isCmp(f) ? 11.6 : /^[\d,]+$/.test(v) ? dig * 6.3 + 3.5 : Math.max(11, v.length * 3.4 + 4) + 2);
   }
   // columns from the 60th-percentile width; a longer fact takes 2 (or more) columns
@@ -238,6 +248,7 @@
   function want(opt, cap) { return opt.count === 'fit' || !opt.count ? cap : Math.min(+opt.count, cap); }
   function plan(type, picks, opt) {
     opt = opt || {};
+    if (EXT[type]) { if (!picks.some(p => (p.facts || []).length)) return { ok: false, why: 'Pick a skill first.' }; return EXT[type].plan(picks, opt, K); }
     if (type === 'each') { const ps = picks.map(p => plan('across', [p], opt)); return ps.some(x => x.ok) ? { ok: true } : ps[0] || { ok: false, why: 'Pick a skill first.' }; }
     const all = picks.flatMap(p => p.facts || []);
     const space = BODY - (opt.timer ? 14 : 0);
@@ -308,6 +319,12 @@
     const sprint = opt.timer ? '<div class="sprintbar"><span>I got to number <i class="ln"></i></span><span>Right: <i class="ln"></i></span><span>My best so far: <i class="ln"></i></span></div>' : '';
     const go = opt.timer ? ' Start at 1. Go across each row.' : '';
     const used = [];
+    if (EXT[type]) {
+      const B = EXT[type].build({ picks, opt, pl, setNo, avoid, r, code, tags, time, space, sprint, go, names, one }, K);
+      if (!B) return null;
+      Object.assign(B.o, { total: B.o.total || B.used.length, tags: B.o.tags || tags, time: B.o.time != null ? B.o.time : time, code });
+      return { o: B.o, mk: B.mk, sprint: B.sprint != null ? B.sprint : sprint, used: B.used, n: B.used.length, shape: B.shape || null, secs: B.secs || null, raw: !!B.raw };
+    }
     let o, mk, shape = null, secs = null;   // secs: [{L, name, from, to}] for marking on the board
     if (type === 'across') {
       const pools = picks.map(p => p.facts || []);
@@ -349,9 +366,10 @@
         const cells = rw.flat(), list = cells.map(x => x.f); used.push(...list); const start = n0; n0 += list.length; return { s, rw, list, cells, start }; });
       const mins = parts.map(p => p.rw.map(rowH)), all_ = mins.flat().reduce((t, x) => t + x, 0), k = Math.min(1.9, (space - parts.length * 11.5) / all_);
       secs = parts.map((p, i) => ({ L: 'ABCDEF'[i], name: names[i], from: p.start, to: p.start + p.list.length }));
-      o = { title: 'Sections', instr: 'Do one section at a time. Read the line at the top of each section.' + go, foot: 'Sections · ' + names.join(', ') };
+      const byS = picks.every(p => p.hint);   // Sections by strategy (numfluency.js stratPicks): each band has its strategy's hint and example
+      o = byS ? { title: 'Strategy sections', instr: 'One strategy in each section. Read the example at the top, then use it.' + go, foot: 'Sections · ' + names.join(', ') } : { title: 'Sections', instr: 'Do one section at a time. Read the line at the top of each section.' + go, foot: 'Sections · ' + names.join(', ') };
       mk = key => parts.map((p, i) => { const h = k >= 1.9 ? mins[i].map(x => x * 1.9) : mins[i].map(x => x + 'fr');
-        return sec('ABCDEF'[i], names[i], 'Solve.', p.list.length, k >= 1.9 ? 0 : mins[i].reduce((a, b) => a + b, 0) + 9, grid(p.s.cols, p.cells.map((x, j) => cell(p.start + j + 1, inner(x.f, key), '', x.s)), h, 'insec' + (p.s.cols <= 2 ? ' wide' : ''), false)); }).join('');
+        return sec('ABCDEF'[i], names[i], picks[i].hint || 'Solve.', p.list.length, k >= 1.9 ? 0 : mins[i].reduce((a, b) => a + b, 0) + 9, grid(p.s.cols, p.cells.map((x, j) => cell(p.start + j + 1, inner(x.f, key), '', x.s)), h, 'insec' + (p.s.cols <= 2 ? ' wide' : ''), false)); }).join('');
     } else if (type === 'div3') {
       const pool = shuffle(pl.div, r), take = k => Array.from({ length: 10 }, (_, i) => pool[(k * 10 + i) % pool.length]);
       const A = take(0), B = take(pool.length >= 20 ? 1 : 0), C = take(pool.length >= 30 ? 2 : 0);
@@ -395,7 +413,8 @@
       if (!B) return null;
       // twin sets: set 2 takes the same skill at each place, new numbers
       order = B.used.map(f => f.k || 0); shape = B.shape; avoid = avoid.concat(B.used.map(keyOf)); if (s === 1) n = B.n;
-      B.o.pg = pg++; items.push({ code: B.o.code, title: B.o.title, list: B.used, secs: B.secs });
+      B.o.pg = pg; pg += B.o.npages || 1; items.push({ code: B.o.code, title: B.o.title, list: B.used, secs: B.secs });
+      if (B.raw) { out.push(B.mk(false)); if (opt.key) out.push(B.mk(true)); continue; }
       out.push(sheet(B.o, B.sprint + B.mk(false), false));
       if (opt.key) out.push(sheet(Object.assign({}, B.o, { pg: B.o.pg }), B.sprint.replace(/<i class="ln"><\/i>/g, '<i class="ln"></i>') + B.mk(true), true));
     }
@@ -490,7 +509,7 @@ h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;
 .pic{display:flex;flex-direction:column;align-items:center;gap:1.6mm;padding-top:5mm}
 .pic .h{padding:0}
 .pic .svg svg{width:auto;height:17mm;max-width:38mm;display:block}
-.pic.gp.clock .svg svg{width:45mm;height:45mm;max-width:none}.pic.gp.money .svg svg{height:auto;width:100%;max-width:80mm}.pic.gp{padding-top:4mm}.db b.co{font:700 15pt/9.4mm Andika;padding:0 .6mm;border-left:1.2px dashed #888}.db b.co+i{border-left:1.2px dashed #888}.pic.gp .h{padding:0}
+.pic.gp.clock .svg svg{width:45mm;height:45mm;max-width:none}.pic.gp.frac .svg svg{height:22mm;width:auto;max-width:40mm}.pic.gp.frac .svg svg.bar{height:auto;width:40mm}.fr.fx{font-size:1em}.fr.fb{font-size:1em;margin:0 1mm}.fr.fb b{padding:.6mm .8mm}.fr.fb .db{margin:0}.pic.gp.money .svg svg{height:auto;width:100%;max-width:80mm}.pic.gp{padding-top:4mm}.db b.co{font:700 15pt/9.4mm Andika;padding:0 .6mm;border-left:1.2px dashed #888}.db b.co+i{border-left:1.2px dashed #888}.pic.gp .h{padding:0}
 .tfs{display:flex;flex-direction:column;gap:1.2mm}
 .tf{display:grid;grid-template-columns:repeat(5,6.2mm);border:1.6px solid var(--ink);background:var(--ink);gap:1px}
 .tf i{width:6.2mm;height:6.2mm;background:#fff;position:relative}
@@ -502,8 +521,11 @@ h1{font:700 19pt/1.15 Lexend;margin:1mm 0 1.6mm;display:flex;align-items:center;
 .dd2{display:flex;gap:4mm}
 .dice{display:grid;grid-template-columns:repeat(3,4.2mm);gap:1mm;border:1.4px solid var(--line);border-radius:2mm;padding:1.6mm}
 .dice i{width:4.2mm;height:4.2mm;border-radius:50%;background:var(--blue)}.dice i.no{visibility:hidden}
-.arr2{display:flex;flex-direction:column;gap:1.2mm}.arr2 span{display:flex;gap:1.2mm}.arr2 i{width:5mm;height:5mm;border-radius:50%;background:#D62828;border:1.2px solid #7A1414}`;
+.arr2{display:flex;flex-direction:column;gap:1.2mm}.arr2 span{display:flex;gap:1.2mm}.arr2 i{width:5mm;height:5mm;border-radius:50%;background:#D62828;border:1.2px solid #7A1414}` + XCSS.join('\n');
   }
 
-  window.AwsajNFPrint = { TYPES, plan, doc, open, _internal: { promptOf, picKind, divOf, isVert, colsFor } };
+  // the kit the page files build with
+  const K = { esc, rng, shuffle, draw, keyOf, box, cmp, frac, across, inner, promptOf, isCmp, isVert, VERT, vf, divOf, ldiv, gPic, width, rowMin, colsFor, spanOf, pack, heights, rowH, units,
+    head, foot, sheet, cell, grid, sec, rowsH, levelTag, want, BODY, TIMES, BOLT, WATCH, tf, dotsHTML, picKind, picFact };
+  window.AwsajNFPrint = { TYPES, plan, doc, open, add, K, _internal: { promptOf, picKind, divOf, isVert, colsFor } };
 })();

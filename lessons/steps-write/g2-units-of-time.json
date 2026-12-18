@@ -197,19 +197,19 @@
  "youdo-6": {
   "goal": "We find: who wins, and how many seconds faster.",
   "steps": [
-   "Change Jo’s time to seconds: 60 + 10 = 70.",
-   "Omar takes 92 seconds. Jo takes 70 seconds.",
+   "Change Joud’s time to seconds: 60 + 10 = 70.",
+   "Omar takes 92 seconds. Joud takes 70 seconds.",
    "The shortest time wins.",
    "Find the difference: 92 − 70 = 22.",
-   "So Jo wins. Jo is 22 seconds faster."
+   "So Joud wins. Joud is 22 seconds faster."
   ],
-  "why": "Jo takes 70 seconds, less than 92, and 92 − 70 = 22.",
+  "why": "Joud takes 70 seconds, less than 92, and 92 − 70 = 22.",
   "say": [
    "Change to the same unit.",
-   "Jo is 70 seconds.",
-   "Jo wins by 22 seconds."
+   "Joud is 70 seconds.",
+   "Joud wins by 22 seconds."
   ],
-  "answer": "Jo wins. Jo is 22 seconds faster."
+  "answer": "Joud wins. Joud is 22 seconds faster."
  },
  "exit-0": {
   "goal": "We decide: the unit for 5 star jumps.",

@@ -191,14 +191,14 @@
   "goal": "We find: who has more money.",
   "steps": [
    "Count Mo: 50, 100, 150. Mo has 150 dirhams.",
-   "Count Jo: 10, 20, 30, 35, 40, 45. Jo has 45 dirhams.",
+   "Count Joud: 10, 20, 30, 35, 40, 45. Joud has 45 dirhams.",
    "150 is more than 45.",
    "So circle Mo. Mo has 150 dirhams."
   ],
   "why": "150 dirhams is more than 45 dirhams.",
   "say": [
    "Mo has 150.",
-   "Jo has 45.",
+   "Joud has 45.",
    "Circle Mo."
   ],
   "answer": "Circle Mo. Mo has 150 dirhams.",

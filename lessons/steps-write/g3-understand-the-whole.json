@@ -278,13 +278,13 @@
   "answer": "The shaded part could be 1/6, 2/6, 3/6 or 4/6."
  },
  "youdo-7": {
-  "goal": "We decide: why Eva is wrong about 4/4.",
+  "goal": "We decide: why Eman is wrong about 4/4.",
   "steps": [
    "The denominator 4 means 4 equal parts in the whole.",
    "The numerator 4 means we count 4 parts.",
    "4 of the 4 parts is all the parts: 1 whole.",
    "4/4 is equal to 1, not less than 1.",
-   "So Eva is not right. Circle the reason: 4/4 is all 4 parts."
+   "So Eman is not right. Circle the reason: 4/4 is all 4 parts."
   ],
   "why": "4/4 counts all 4 equal parts, so it is 1 whole, not less than 1.",
   "say": [
@@ -292,7 +292,7 @@
    "4/4 = 1 whole.",
    "It is not less than 1."
   ],
-  "answer": "Eva is wrong because 4/4 is all 4 parts, which is 1 whole."
+  "answer": "Eman is wrong because 4/4 is all 4 parts, which is 1 whole."
  },
  "warm-2": {
   "goal": "We find: the total of QR 1, 25 dh and 10 dh.",

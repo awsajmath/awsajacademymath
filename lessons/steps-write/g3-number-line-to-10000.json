@@ -190,7 +190,7 @@
   "say": [
    "Count intervals, not marks.",
    "10,000 ÷ 20 = 500.",
-   "Annie is not correct."
+   "Amna is not correct."
   ],
   "answer": "No. 10,000 ÷ 20 = 500. It goes up in 500s."
  },

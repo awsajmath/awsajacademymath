@@ -219,10 +219,10 @@
   "answer": "3 ones divided by 10 is equal to 3 tenths."
  },
  "wedo-2": {
-  "goal": "We decide: who is correct, Dora, Alex, both or neither.",
+  "goal": "We decide: who is correct, Dana, Ahmed, both or neither.",
   "steps": [
-   "Try 4 ÷ 10 Dora's way: 4 tenths.",
-   "Try it Alex's way: 0.4.",
+   "Try 4 ÷ 10 Dana's way: 4 tenths.",
+   "Try it Ahmed's way: 0.4.",
    "4 tenths and 0.4 are the same number.",
    "So circle c) both."
   ],
@@ -233,7 +233,7 @@
    "Both are correct."
   ],
   "answer": "Circle c) both.",
-  "note": "Dora's and Alex's words are only in the picture; the guide tries 4 ÷ 10 both ways."
+  "note": "Dana's and Ahmed's words are only in the picture; the guide tries 4 ÷ 10 both ways."
  },
  "wedo-3": {
   "goal": "We decide: <, > or = for 2 ÷ 10 and 10 ÷ 2.",

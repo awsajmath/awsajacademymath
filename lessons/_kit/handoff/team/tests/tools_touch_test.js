@@ -18,7 +18,7 @@
 //  7. The setting "Open tools with this problem's numbers" stays off: opening a tool never loads the problem.
 //  8. Clear (Tim, 4 Dec: every tool has one, on the bottom bar, never behind the gear): after moves and a pen line,
 //     Clear wipes the drawing and the class's marks (the tool's own clear, or back to the start when that is the same).
-//  9. Bundles Show me plans; 10. Cube towers Show me plans and Try it (tools audit 18 Dec).
+//  9. Bundles Show me plans; 10. Cube towers Show me plans and Try it; 11. Counting stick Show me plans and Try it (tools audit 18 Dec).
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -523,6 +523,93 @@ async function cubeDemo(b) {
   await ctx.close();
 }
 
+// ---------------------------------------------------------------- 11: Counting stick Show me plans and Try it (tools audit
+// 18 Dec, mockup 17-countingstick-rebuild): the set-up is only { step, from, ask }, so the plan reads the problem's words. A
+// times fact from a known fact (6 × 9: 10 jumps to 60, one 6 back in red), 4 hands of 5 (a stick of 4 sections), a count
+// back from 25 (from the high end, red jumps), a count in 10s (the sequence's numbers shown, the blank a "?"), a divide, and
+// no plan where the stick does not fit (a sum that is not the set-up's, an answer the plan does not land on, a box with 3
+// questions). The answer is a "?" (and the equation's box empty) until the last step. Try it: Jumps and Count in behind the
+// gear, a tap on the stick = one more jump, where it lands a "?" until tapped; with a plan, the plan's stick (a count back
+// jumps back from 25).
+async function stickDemo(b) {
+  if (!KEYS.includes('countingstick')) return;
+  console.log('11. Counting stick Show me plans (problem words) and Try it');
+  const { ctx, p } = await open(b); await tool(p, 'countingstick');
+  // [text, answers, set-up, want: { n steps, last words, eq answer, N sections, hops "a>b c" of the last picture, the
+  // answer's mark } or null]
+  const CASES = [
+    ['6 × 9 =', [54], { step: 6 }, { n: 3, last: '60 take away 6 is 54. So 6 × 9 = 54.', ans: '54', N: 10, hops: '10>9r', at: 9, b: 10 }],
+    ['7 × 9 =', [63], { step: 9, ask: [7] }, { n: 3, last: '70 take away 7 is 63.', ans: '63', N: 10, hops: '10>9r', at: 9, b: 10 }],
+    ['How many fingers on 4 hands?', [20], { step: 5, ask: [4] }, { n: 5, last: '5, 10, 15, 20. 4 hands is 20 fingers.', ans: '20', N: 4, hops: '0>1b 1>2b 2>3b 3>4b', at: 4 }],
+    ['Count back from 25. 202122232425', [25, 24, 23, 22, 21, 20], { step: 1, from: 20, ask: [1, 2, 3, 4] }, { n: 3, last: 'Before 21 comes 20.', ans: '20', N: 5, hops: '5>4r 4>3r 3>2r 2>1r 1>0r', at: 0, b: 5 }],
+    ['Count in 10s: 10, 20, 30,', [40], { step: 10, ask: [4], answer: 40 }, { n: 3, last: 'The missing number is 40.', ans: '40', N: 4, hops: '0>1b 1>2b 2>3b 3>4b', at: 4 }],
+    ['Count in 100s: 700, 800,', [900], { step: 100, ask: [9], answer: 900 }, { n: 3, last: 'The missing number is 900.', ans: '900', N: 2, at: 2 }],
+    ['72 ÷ 8 =', [9], { step: 8 }, { n: 6, last: '9 jumps of 8 make 72. So 72 ÷ 8 = 9.', ans: '9', N: 9 }],
+    ['8 × 2 =', [], { step: 11, ask: [2, 4], answer: 44 }, null],
+    ['6 × 9 =', [99], { step: 6 }, null],
+    ['Complete. × 3 = 27 18 ÷ 3 = 3 × = 30', [9, 6, 10], { step: 3, ask: [2, 3] }, null],
+    ['Circle the multiples of 5. 122540537085', [25, 40, 70, 85], { step: 5, ask: [5, 8] }, null],
+  ];
+  for (const [text, ans, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, ans, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.countingstick, P = { text, ex: TK.probExpr(text), ans, gives: [] };
+      const S0 = d.init(Object.assign({ k: 'countingstick' }, cfg), {}); S0.col = {}; S0.ink = [];
+      const plan = d.demo({ start: JSON.stringify(S0) }, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const says = plan.steps.map(st => st.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').replace(/ ([.,])/g, '$1').trim());
+      const F = pics[0], L = pics[pics.length - 1];
+      return { plan: true, n: says.length, says, last: says[says.length - 1], eq0: plan.eq(false), eq1: plan.eq(true), N: L.N, hops: L.H.map(h => `${h.a}>${h.b}${h.c}`).join(' '),
+        L: L.L, F: F.L, q0: F.L.filter(x => x === 'q').length, a0: F.L.filter(x => x === 'a').length, anim: plan.steps.slice(1).every(st => typeof st.anim === 'function'), stick: !!plan.stick };
+    }, [text, ans, cfg]);
+    const tag = `countingstick "${text.slice(0, 40)}"`;
+    if (!want) { ok(!r.plan, `${tag} (${ans}): no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 220)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(!/eq-a/.test(r.eq0) && r.eq1.includes(`<span class="eq-a">${want.ans}</span>`), `${tag}: the answer box is empty, then ${want.ans} in blue`);
+    ok(r.N === want.N, `${tag}: the stick is as long as the problem needs (${want.N} sections; ${r.N})`);
+    if (want.hops) ok(r.hops === want.hops, `${tag}: the jumps of the last picture are ${want.hops} (${r.hops})`);
+    if (want.at != null) ok(r.F[want.at] === 'q' && r.L[want.at] === 'a' && r.a0 === 0, `${tag}: the answer's mark is a "?" until the end, then blue (${r.F[want.at]} → ${r.L[want.at]})`);
+    if (want.b != null) ok(r.L[want.b] === 'b', `${tag}: the known number (the start of the count back, the known fact) is blue (${r.L[want.b]})`);
+    ok(r.anim && r.stick, `${tag}: each step after the first moves the picture from the step before; Try it gets the plan's stick`);
+  }
+  // Try it on the live tool: Jumps and Count in behind the gear, the stick fills the width, a tap on the stick jumps one more
+  // and where it lands is a "?" until tapped; with the count back plan, the plan's stick (20 to 25) and the jumps go back
+  const t = await p.evaluate(async ([C]) => {
+    const c = eval(C)('countingstick'), d = c.def, TK = window.AwsajTK, sleep = ms => new Promise(r => setTimeout(r, ms)), out = {};
+    if (c.mode === 'show') { const tb = c.v.mrow.querySelector('[data-mode="try"]'); if (tb) tb.click(); await sleep(60); }
+    const S = d.init({ k: 'countingstick', step: 7, hide: true }, {}); S.col = c.s.col || {}; S.ink = []; Object.keys(c.s).forEach(k => delete c.s[k]); Object.assign(c.s, S); c.s.rev = {}; c.draw(); await sleep(60);
+    out.gear = d.controls(c).filter(x => x.k === 'j' || x.k === 'st').map(x => !!x.opt).join(',');
+    const vb = c.svg().viewBox.baseVal, sec = [...c.v.box.querySelectorAll('.cs-sec')].map(r => r.getBBox()), x0 = Math.min(...sec.map(r => r.x)), x1 = Math.max(...sec.map(r => r.x + r.width));
+    out.fill = (x1 - x0) / vb.width;
+    const tapSec = async i => { const el = c.v.box.querySelector(`.cs-sec[data-sec="${i}"]`); d.tap(c, el, el.getBoundingClientRect()); await sleep(60); };
+    await tapSec(0); out.c1 = c.s.cnt; out.q1 = c.s.m[1] + ':' + (c.v.box.querySelector('[data-mk="1"] .w2-q') ? '?' : 'num');
+    await tapSec(5); out.c2 = c.s.cnt; out.m1 = c.s.m[1]; out.q2 = c.s.m[2];
+    const mk = c.v.box.querySelector('[data-mk="2"]'); d.tap(c, mk, mk.getBoundingClientRect()); await sleep(60);
+    out.shown2 = d.shows(c).includes('14');
+    out.cap = (c.v.box.querySelector('.cs-cap') || {}).textContent || '';
+    // the count back plan's stick in Try it
+    const P = { text: 'Count back from 25. 202122232425', ex: null, ans: [25, 24, 23, 22, 21, 20], gives: [] };
+    const S1 = d.init({ k: 'countingstick', step: 1, from: 20, ask: [1, 2, 3, 4] }, {}); S1.col = {}; S1.ink = [];
+    const plan = d.demo({ start: JSON.stringify(S1) }, P);
+    c.dplan = plan; c.stp = null; c.mode = 'try'; c.draw(); await sleep(60);
+    out.back = [c.s.N, c.s.k0, c.s.back, d.shows(c).includes('25'), c.s.m[0]].join(',');
+    await tapSec(4); out.bc = c.s.cnt + ':' + c.s.m[4] + ':' + (c.v.box.querySelector('.cs-hop path.cs-arc') || { getAttribute: () => '' }).getAttribute('stroke');
+    c.dplan = null; c.reset(); await sleep(60);
+    return out;
+  }, [C]);
+  ok(t.gear === 'true,true', `countingstick Try it: Jumps and Count in are behind the gear (${t.gear})`);
+  ok(t.fill > 0.8, `countingstick Try it: the stick fills the width (${t.fill.toFixed(2)})`);
+  ok(t.c1 === 1 && t.q1 === 'j:?', `countingstick Try it: a tap on the stick jumps once and where it lands is a "?" (${t.c1}, ${t.q1})`);
+  ok(t.c2 === 2 && t.m1 === 'on' && t.q2 === 'j', `countingstick Try it: a tap further on the stick jumps ONE more (${t.c2}); the mark before shows its number (${t.m1}), the new landing is the "?" (${t.q2})`);
+  ok(t.shown2 && /2 jumps of 7\. 14/.test(t.cap), `countingstick Try it: a tap on the "?" shows its number, the caption says "2 jumps of 7. 14" ("${t.cap}")`);
+  ok(t.back === '5,5,true,true,q', `countingstick Try it with a plan: the plan's stick (5 sections, the start at 25, backwards, 25 shown, 20 a "?") (${t.back})`);
+  ok(/^1:j:#c0392b$/.test(t.bc), `countingstick Try it with a count back plan: a tap jumps back from 25, red (${t.bc})`);
+  ok(!p.errs.length, `countingstick plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
 async function shots(b) {
   if (!SHOTS) return;
@@ -546,7 +633,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await stickDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();
