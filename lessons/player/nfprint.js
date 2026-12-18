@@ -3,7 +3,7 @@
    (/mnt/project-files/m-jobs/fast-facts/print/: Name and Date, page circle, bolt mark, title, skill and level pills,
    time and score boxes, one bold line, a thin blue grid with big blue circled numbers, an answer key page).
    Page types: across (one skill, or mixed when several picks), stacked (vertical grid), runs (one sign per block of rows),
-   sections (one band per pick), division three ways, picture facts (Support).
+   sections (one band per pick; a pick with a hint is a strategy band), division three ways, picture facts (Support).
    Options: problems (20/30/40/fill the page), timer (sprint strip), answer key, twin sets, a set code that prints the
    same problems again. Paper shows levels, never grades. Nothing about students is kept.
    API: window.AwsajNFPrint = { TYPES, plan(type, picks, opt), doc(type, picks, opt), open(type, picks, opt) }
@@ -366,9 +366,10 @@
         const cells = rw.flat(), list = cells.map(x => x.f); used.push(...list); const start = n0; n0 += list.length; return { s, rw, list, cells, start }; });
       const mins = parts.map(p => p.rw.map(rowH)), all_ = mins.flat().reduce((t, x) => t + x, 0), k = Math.min(1.9, (space - parts.length * 11.5) / all_);
       secs = parts.map((p, i) => ({ L: 'ABCDEF'[i], name: names[i], from: p.start, to: p.start + p.list.length }));
-      o = { title: 'Sections', instr: 'Do one section at a time. Read the line at the top of each section.' + go, foot: 'Sections · ' + names.join(', ') };
+      const byS = picks.every(p => p.hint);   // Sections by strategy (numfluency.js stratPicks): each band has its strategy's hint and example
+      o = byS ? { title: 'Strategy sections', instr: 'One strategy in each section. Read the example at the top, then use it.' + go, foot: 'Sections · ' + names.join(', ') } : { title: 'Sections', instr: 'Do one section at a time. Read the line at the top of each section.' + go, foot: 'Sections · ' + names.join(', ') };
       mk = key => parts.map((p, i) => { const h = k >= 1.9 ? mins[i].map(x => x * 1.9) : mins[i].map(x => x + 'fr');
-        return sec('ABCDEF'[i], names[i], 'Solve.', p.list.length, k >= 1.9 ? 0 : mins[i].reduce((a, b) => a + b, 0) + 9, grid(p.s.cols, p.cells.map((x, j) => cell(p.start + j + 1, inner(x.f, key), '', x.s)), h, 'insec' + (p.s.cols <= 2 ? ' wide' : ''), false)); }).join('');
+        return sec('ABCDEF'[i], names[i], picks[i].hint || 'Solve.', p.list.length, k >= 1.9 ? 0 : mins[i].reduce((a, b) => a + b, 0) + 9, grid(p.s.cols, p.cells.map((x, j) => cell(p.start + j + 1, inner(x.f, key), '', x.s)), h, 'insec' + (p.s.cols <= 2 ? ' wide' : ''), false)); }).join('');
     } else if (type === 'div3') {
       const pool = shuffle(pl.div, r), take = k => Array.from({ length: 10 }, (_, i) => pool[(k * 10 + i) % pool.length]);
       const A = take(0), B = take(pool.length >= 20 ? 1 : 0), C = take(pool.length >= 30 ? 2 : 0);
