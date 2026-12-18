@@ -141,7 +141,8 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .lad{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 4px}
 .nf .lad .n{width:50px;height:50px;font-size:21px;cursor:pointer}
 .nf .pick{display:flex;align-items:center;gap:10px;border:2px solid var(--line);border-radius:12px;padding:8px 10px;margin-bottom:8px}
-.nf .pick b{display:block;font:700 16.5px Lexend}.nf .pick small{display:block;font:400 13px Lexend;color:var(--mute)}
+.nf .pick b{display:block;font:700 16.5px Lexend}.nf .pick small{font:400 13px Lexend;color:var(--mute);display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.nf .pick{padding:6px 10px;margin-bottom:6px}.nf .pick .b{min-height:40px;min-width:40px}
 .nf .pick .b{margin-left:auto;min-height:48px;min-width:48px;padding:0}
 .nf .side{width:400px;flex:none;display:flex;flex-direction:column;gap:12px;overflow:auto}
 .nf .playbox{border-radius:14px;background:#E8F0FB;border-left:6px solid #1F5FA8;padding:12px}
@@ -192,6 +193,8 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .rec{border:2px solid #c9d6ea;border-radius:14px;background:#f3f6fb;padding:12px;text-align:left;display:flex;flex-direction:column;gap:4px;min-height:96px}
 .nf .rec b{font:700 20px Lexend}.nf .rec small{font:400 14px Lexend;color:var(--mute)}
 .nf .rec.on{border-color:var(--acc);background:var(--soft)}
+.nf .pq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.nf .pq .b{flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:54px;padding:4px;text-align:center}.nf .pq .b b{font:700 16px Lexend}.nf .pq .b small{font:400 12px Lexend;color:var(--mute)}.nf .pq.sm .b{min-height:44px}.nf .pq.sm .b b{font:700 15px Lexend}
+.nf .lnk{border:0;background:none;color:#1F4E8C;font:700 13px Lexend;text-decoration:underline;padding:0;cursor:pointer}
 .nf .ptiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .nf .ptile{border:2px solid #c9d6ea;border-radius:14px;background:#f3f6fb;padding:10px 12px;text-align:left;display:flex;gap:12px;align-items:center;min-height:80px;cursor:pointer}
 .nf .ptile b{font:700 18px Lexend;display:block}.nf .ptile small{font:400 14px/1.3 Lexend;color:var(--mute);display:block}
@@ -374,11 +377,14 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
       <button class="big w" data-tab="set">${I('timer')}<span><b>Settings</b><small>Time, problems, how students answer, sounds</small></span></button></div>
       <div class="printbox"><div class="gh">${I('printer')} Print</div>
       <button class="big w" style="margin-top:0" data-tab="print" data-psub="sheets">${I('file')}<span><b>Practice sheets</b><small>${esc(title())} · 6 kinds of page, with answer keys</small></span></button>
-      <button class="big w" data-tab="print" data-psub="rec">${I('file')}<span><b>Recording paper</b><small>Students write their answers, then tick or cross. Works with any skill.</small></span></button>
+      ${recQuick()}
       ${GID && cache[GID].v ? `<button class="big w" data-act="flupage">${I('file')}<span><b>Fluency page and answer card</b><small>${GNAME(GID)} · Level ${lessonLevel} · 40 facts on paper</small></span></button>` : ''}</div>
       <div class="card" style="display:flex;gap:12px;align-items:center">${TILE(44)}<div class="sub" style="color:#1C2733"><b>Nothing about students is saved.</b> Scores stay on the recording paper. Only your settings are kept on this device.</div></div></div>`;
   }
 
+  // recording paper for the whole class round, one tap (Tim 18 Dec: always there, 10 or 15 answers)
+  const recQuick = (sm) => `<div class="lab" style="margin:${sm ? '10px 0 4px' : '12px 0 6px'};display:flex;align-items:center;gap:8px">${I('file')} Recording paper${sm ? '' : ' for the class round'}</div>
+      <div class="pq${sm ? ' sm' : ''}">${[['10x4', 10, 4], ['15x3', 15, 3], ['20x2', 20, 2]].map(([v, a, r]) => `<button class="b" data-act="recq" data-v="${v}" title="${a} answers, ${r} rounds a sheet"><b>${a} answers</b>${sm ? '' : `<small>${r} rounds a sheet</small>`}</button>`).join('')}</div>`;
   /* --- Pick skills */
   function pickView() {
     const T = (k, b, s) => `<button class="tb${ptab === k ? ' on' : ''}" data-ptab="${k}">${b} <small>${s}</small></button>`;
@@ -386,10 +392,14 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     if (ptab === 'ladder') inner = ladderView(); else if (ptab === 'strand') inner = strandView(); else inner = gradeView();
     const yp = picks.map((p, i) => { const nm = pickName(p); return `<div class="pick"><span class="n">${LET[i]}</span><div style="min-width:0"><b>${esc(nm.t)}</b><small>${esc(nm.s)}</small></div><button class="b" data-act="unpick" data-i="${i}" aria-label="Take out">${I('x')}</button></div>`; }).join('');
     return `<div class="body"><div style="flex:1;display:flex;flex-direction:column;min-width:0"><div class="tabs">${T('ladder', 'Skill ladders', 'level by level')}${T('strand', 'By strand', '5 strands')}${T('grade', 'By grade', 'PK4 to Grade 5')}</div><div class="tabpanel">${inner}</div></div>
-      <div class="side"><div class="card" style="flex:1;display:flex;flex-direction:column"><div class="kick">Your pick</div><div class="h2" style="margin:4px 0 10px">${picks.length} ${picks.length === 1 ? 'choice' : 'choices'}${picks.length > 1 ? ', mixed' : ''}</div>${yp || '<div class="sub">Tick a level or a skill to add it.</div>'}
-      <div class="sub" style="margin-top:4px">Tick to add, tap ✕ to take one out. Up to 6. Problems take turns from each choice.</div><span class="sp"></span>
+      <div class="side"><div class="card" style="flex:1;display:flex;flex-direction:column;overflow:auto"><div class="kick">Your pick</div><div class="h2" style="margin:4px 0 10px">${picks.length} ${picks.length === 1 ? 'choice' : 'choices'}${picks.length > 1 ? ', mixed' : ''}</div>${yp || '<div class="sub">Tick a level or a skill to add it.</div>'}
+      ${picks.length ? '' : '<div class="sub" style="margin-top:4px">Tick to add, tap ✕ to take one out. Up to 6. Problems take turns from each choice.</div>'}<span class="sp"></span>
       <button class="go" data-act="play" data-who="class" ${picks.length ? '' : 'disabled'}><span>${I('monitor')} Whole class</span><small>${SET.count} problems · ${SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' s each'}</small></button>
-      <button class="b" style="margin-top:8px;width:100%" data-act="play" data-who="one" ${picks.length ? '' : 'disabled'}>${I('user')} One student</button></div></div></div>`;
+      <button class="b" style="margin-top:8px;width:100%" data-act="play" data-who="one" ${picks.length ? '' : 'disabled'}>${I('user')} One student</button>
+      <div class="lab" style="margin:14px 0 6px;display:flex;align-items:center;gap:8px">${I('printer')} Print these skills</div>
+      <div class="pq"><button class="b" data-act="pquick" data-t="across" ${picks.length ? '' : 'disabled'}><b>Mixed</b><small>one page, shuffled</small></button><button class="b" data-act="pquick" data-t="sections" ${picks.length > 1 ? '' : 'disabled'}><b>By section</b><small>A, B, C bands</small></button><button class="b" data-act="pquick" data-t="each" ${picks.length ? '' : 'disabled'}><b>Page each</b><small>one per skill</small></button></div>
+      <div class="sub" style="font-size:13px;margin-top:6px">Each with its answer key. <button class="lnk" data-tab="print" data-psub="sheets">More print choices</button></div>
+      ${recQuick(1)}</div></div></div>`;
   }
   const gradeSeg = (cur, act) => `<div class="seg" style="margin-bottom:12px">${GRADES.map(g => `<button class="${g === cur ? 'on' : ''}" data-act="${act}" data-g="${g}">${GNAME(g)}</button>`).join('')}</div>`;
   function ladderView() {
@@ -684,7 +694,15 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'unpick') { picks.splice(+d.i, 1); return render(); }
     if (a === 'play') { SET.who = d.who; save(); return startPlay(d.who); }
     if (a === 'printrec') return printRec();
+    if (a === 'recq') { SET.rec = d.v; save(); return printRec(); }
     if (a === 'printsheet') { const NP = window.AwsajNFPrint; if (NP) NP.open(SET.ptype, printPicks(), pOpt()); return; }
+    if (a === 'pquick') {   // Pick skills: print the selected skills (Tim 18 Dec)
+      const win = window.open('', '_blank');   // opened now, while it is still the click, so the browser lets it through
+      if (win) win.document.write('<p style="font:18px system-ui;padding:20px">Making the sheet…</p>');
+      const go = () => Promise.all(picks.map(p => loadV(p.g))).then(() => window.AwsajNFPrint.open(d.t, printPicks(), Object.assign(pOpt(), { key: true, win })));
+      if (window.AwsajNFPrint) go(); else { const sc = document.createElement('script'); sc.src = DIR + 'nfprint.js'; sc.onload = go; document.body.appendChild(sc); }
+      return;
+    }
     if (a === 'pnew') { pcode = 1000 + Math.floor(Math.random() * 9000); return render(); }
     if (a === 'flupage') { const go = () => window.AwsajFluencyPage.open(GID, slug, L.title || '', '../../'); if (window.AwsajFluencyPage) go(); else { const s = document.createElement('script'); s.src = DIR + 'fluencypage.js'; s.onload = go; document.body.appendChild(s); } return; }
     // in play
