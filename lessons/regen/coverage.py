@@ -308,7 +308,9 @@ def _wording_params(t, text, answer=None):
                 if not isinstance(how, list):
                     P[name] = how
                     continue
-                m = re.search(how[0], text, re.I)
+                # a 4th item "answer": read the lesson's answer too (the PK picture problems name their things there:
+                # "the set of 6 apples (bottom)")
+                m = re.search(how[0], text + (" | " + answer if len(how) > 3 and answer else ""), re.I)
                 if m:
                     v = m.group(how[1])
                     P[name] = int(v.replace(",", "")) if how[2] == "int" else v
@@ -467,6 +469,13 @@ def params_for(t, text, grade, answer):
     P = dict(grade=grade)
     P.update(wording_params(t, text, answer or ""))
     P["n"] = key_number(t, text, answer)
+    # a rule with "nparam" (types/pk_rules.json): the lesson's number goes into that param and the type's own defaultTier
+    # puts Same on the tier with that number (never the lowest or the highest), instead of Regen.tierFor's size bands
+    r = next((r for r in FAMILY_BY_TYPE.get(t, []) if r.get("nparam") and _rule_ok(r, text, answer or "")), None)
+    if r:
+        if P["n"] is not None and r.get("number"):
+            P[r["nparam"]] = P["n"]
+        P["n"] = None
     return P
 
 
