@@ -402,6 +402,8 @@ def cols_kind(a, op, b):
 
 def _svg_tokens(svg):
     out = [w for x in re.findall(r"<text[^>]*>([^<]*)</text>", svg or "") for w in x.split()]
+    if out[-1:] == ["="] and out.count("=") == 1:
+        out = out[:-1]  # the "=" drawn after the column (G5 Add and subtract integers): the column is before it
     return out[len(out) - out[::-1].index("="):] if "=" in out else out  # a sentence before the column: keep the column
 
 

@@ -1201,3 +1201,126 @@ def _estimate(text):
 
 
 ROUND3["multdiv_estimate"] = _estimate
+
+
+# ---- round 6 (Dec 18, night): two-step word problems (multdiv_multistep). The lesson's story sets form and ctx, its
+# frame sets fr, and its numbers the size class c (the same classes as the solver in multdiv6_test.js).
+MS_RX = [
+    ("mulmul", "packbox", r"^A pack has (\d+) [a-z ]+\. A box holds (\d+) packs\. A shop orders (\d+) boxes\."),
+    ("mulmul", "rows", r"^[A-Z][a-z]+ come in boxes of (\d+) rows of (\d+)\. Find the [a-z]+ in (\d+) boxes\."),
+    ("mulmul", "shelves", r"^The [a-z]+ has (\d+) [a-z]+\. Each [a-z]+ has (\d+) [a-z]+\. Each [a-z]+ has (\d+) [a-z]+\."),
+    ("mulmul", "tiles", r"^A [a-z]+ has (\d+) rows of (\d+) [a-z]+\. Each [a-z]+ costs QR (\d+)\."),
+    ("muldiv", "share", r"^(\d+) packs of (\d+) [a-z]+ are shared between (\d+) people\."),
+    ("muldiv", "machines", r"^(\d+) machines make [a-z]+\. Each machine makes ([\d,]+) [a-z]+\. The [a-z]+ are packed into (\d+) boxes equally\."),
+    ("change", "buy", r"^1 [a-z]+ costs QR ([\d,]+)\. [A-Z][a-z]+ buys (\d+) [a-z]+\. [A-Z][a-z]+ pays with QR ([\d,]+)\."),
+    ("change", "school", r"^A school buys (\d+) [a-z]+ at QR ([\d,]+) each\. It pays with QR ([\d,]+)\."),
+    ("sum", "raise", r"^(\d+) [a-z]+ (?:raise|collect) QR (\d+) each\. (\d+) [a-z]+ (?:raise|collect) QR (\d+) each\."),
+    ("sum", "buy2", r"^A class buys (\d+) [a-z]+ at QR (\d+) each\. Then it buys (\d+) [a-z]+ at QR (\d+) each\."),
+    ("divmul", "balls", r"^A school pays QR ([\d,]+) for (\d+) [a-z]+\. It buys (\d+) more [a-z]+ at the same price\."),
+    ("divmul", "laptops", r"^A school pays QR ([\d,]+) for (\d+) [a-z]+\. Each [a-z]+ costs the same\. Find the cost of 1 [a-z]+\. Then find the cost of (\d+) [a-z]+\."),
+    ("empty", "car", r"^A car park has (\d+) rows of (\d+) spaces\. ([\d,]+) cars are parked\."),
+    ("compare", "packets", r"^[A-Z][a-z]+ has (\d+) [a-z]+ of (\d+) [a-z]+\. [A-Z][a-z]+ has (\d+) [a-z]+ of (\d+) [a-z]+\. Who has more\?"),
+    ("compare", "combos", r"^[A-Z][a-z]+: (\d+) [a-z]+, (\d+) [a-z]+\. [A-Z][a-z]+: (\d+) [a-z]+, (\d+) [a-z]+\. Who has more combinations\?"),
+    ("enough", "pencils", r"^Pencils come in sets of (\d+)\. There are (\d+) children\. The teacher has (\d+) sets\."),
+    ("enough", "juice", r"^A bottle holds (\d+) liters of juice\. [A-Z][A-Za-z ]+ needs (\d+) liters\. [A-Z][A-Za-z ]+ has (\d+) bottles\."),
+    ("upcost", "cakes", r"^A box of (\d+) cakes costs QR (\d+)\. [A-Z][a-z]+ needs ([\d,]+) cakes\."),
+    ("upcost", "balloons", r"^Balloons come in packs of (\d+)\. 1 pack costs QR (\d+)\. [A-Z][a-z]+ needs ([\d,]+) balloons\."),
+]
+
+
+def _multistep(text):
+    head, work = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    for form, ctx, rx in MS_RX:
+        m = re.match(rx, head)
+        if not m:
+            continue
+        g = [int(x.replace(",", "")) for x in m.groups()]
+        P = {"form": form, "ctx": ctx}
+        if form == "mulmul":
+            a, b, c = g
+            P["fr"] = "n" if "= n, n =" in work else "three" if re.match(r"\d+ × \d+ × \d+ =", work) else "cost" if "QR" in work and re.match(r"\d+ × \d+ =", work) else "two" if re.match(r"\d+ × \d+ =", work) else ""
+            P["c"] = 0 if max(a, b, c) <= 5 else 1 if max(a, b, c) <= 9 else 2 if max(a, b) <= 9 else 3 if a <= 30 else 4
+        elif form == "muldiv":
+            a, b, d = g
+            P["fr"] = "n" if "= n, n =" in work else ""
+            P["c"] = 4 if a >= 10 else 3 if b >= 100 else 2 if b >= 10 else 0 if max(a, b, d) <= 5 else 1
+        elif form == "change":
+            p = g[0] if ctx == "buy" else g[1]
+            P["c"] = 0 if p <= 5 else 1 if p <= 12 else 2 if p <= 99 else 3 if p <= 999 else 4
+        elif form == "sum":
+            a, p, b, q = g
+            P["c"] = 1 if p <= 9 else 2 if max(a, b) <= 9 else 3 if max(a, b) <= 20 else 4
+        elif form == "divmul":
+            T, n, k = g
+            u = T // n
+            P["c"] = 4 if n >= 10 else 3 if u >= 100 else 2 if u >= 13 else 1
+        elif form == "empty":
+            a, b, _ = g
+            P["c"] = 4 if a >= 100 else 3 if b >= 10 else 2
+        elif form == "compare":
+            xs = g
+            P["c"] = 0 if max(xs) <= 5 or all(x in (2, 3, 4, 5, 10) for x in xs) else 1 if max(xs) <= 9 else 3 if min(xs[0], xs[2]) >= 10 else 2
+        elif form == "enough":
+            k, need, n = g
+            P["c"] = 2 if n >= 10 else 0 if k in (2, 5, 10) else 1
+        elif form == "upcost":
+            k, p, need = g
+            P["c"] = (4 if need >= 1000 else 3) if k >= 10 else 1 if need <= 60 else 2
+        return P
+    return {}
+
+
+ROUND3["multdiv_multistep"] = _multistep
+
+
+def _tens(text):
+    """round 6: "Multiply. Use 4 × 3 = 12. |" with the column 40 × 3 drawn: a 1-digit number of tens times a 1-digit number
+    (D 1, z 1). The words have no tens number and the answer (120, 300) is not the size: the tier fields say it."""
+    return {"D": 1, "z": 1} if re.match(r"^Multiply\.(?: Use \d × \d = \d+\.)? \|$", text) else {}
+
+
+ROUND3["multdiv_tens"] = _tens
+
+
+_EST_THEN = re.compile(r"^(?:Find ([\d,]+) × (\d+)\. Estimate first(?:: [\d,]+ × \d+ = [\d,]+)?\.|Estimate first: [\d,]+ × \d+\. Then work out ([\d,]+) × (\d+)\.) \|")
+
+
+def _estimate6(text):
+    """round 6: estimate first, then the exact product (kind then; form given, first or est), else the round 5 kinds"""
+    m = _EST_THEN.match(text)
+    if not m:
+        return _estimate(text)
+    a, b = [int(x.replace(",", "")) for x in (m.group(1, 2) if m.group(1) else m.group(3, 4))]
+    form = "first" if text.startswith("Estimate first") else "given" if re.match(r"Find [\d,]+ × \d+\. Estimate first: ", text) else "est"
+    return {"kind": "then", "form": form, "c": 0 if a < 100 else 1 if b < 10 else 2}
+
+
+ROUND3["multdiv_estimate"] = _estimate6
+
+
+def _repadd(text):
+    """round 6: equal groups as repeated addition (multdiv_repadd): the form from the lesson's words, c from the number added"""
+    m = re.search(r"((?:\d+ \+ )+\d+) =", text)
+    if not m:
+        return {}
+    k = int(m.group(1).split(" + ")[0])
+    form = ("asmul" if "Write as a multiplication" in text else "both" if "Write the addition and the multiplication" in text
+            else "read" if "Read the rows" in text else "groups" if "Look at the groups" in text else "add" if re.search(r"Add the \d+s\.", text) else "total")
+    return {"form": form, "c": 0 if k in (2, 5, 10) else 1 if k <= 4 else 2}
+
+
+def _placediv(text):
+    """round 6: divide one place at a time (multdiv_placediv): form place or digit (at hundreds or tens), c 3 or 4 digits"""
+    m = re.match(r"(?:Find|Work out) ([\d,]+) ÷ \d", text)
+    if not m:
+        return {}
+    P = {"c": 0 if len(m.group(1).replace(",", "")) == 3 else 1}
+    if "one place at a time" in text:
+        P["form"] = "place"
+    else:
+        P.update(form="digit", at="tens" if "tens place" in text else "hundreds")
+    return P
+
+
+ROUND3["multdiv_repadd"] = _repadd
+ROUND3["multdiv_placediv"] = _placediv
