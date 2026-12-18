@@ -292,6 +292,23 @@
   ],
   "answer": "1,000. 50.9. 0.207."
  },
+ "pre-1": {
+  "goal": "We decide: what is the 6 in 5.06 worth?",
+  "steps": [
+   "Find the 6 in 5.06. It is in the hundredths column.",
+   "6 is 6 ones. No.",
+   "0.6 is 6 tenths. No.",
+   "0.06 is 6 hundredths. Yes.",
+   "So the 6 is worth 0.06."
+  ],
+  "why": "The 6 is in the hundredths column, so it is worth 6 hundredths.",
+  "say": [
+   "Find the 6.",
+   "It is in the hundredths.",
+   "It is worth 0.06."
+  ],
+  "answer": "The 6 in 5.06 is worth 0.06 (6 hundredths)."
+ },
  "warm-0": {
   "goal": "We find: 56 ÷ 7 = ?",
   "steps": [

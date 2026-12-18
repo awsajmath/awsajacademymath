@@ -46,6 +46,21 @@
   ],
   "answer": "3/5 of 30 = 18. 18 children chose blue."
  },
+ "warm-3": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "Label every side: 6, 6, 6 and 6 cm.",
+   "Add: 6 + 6 = 12. 12 + 6 = 18.",
+   "So 18 + 6 = 24. The perimeter is 24 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm."
+ },
  "warm-0": {
   "goal": "We find: 72 ÷ 8 = ?",
   "steps": [

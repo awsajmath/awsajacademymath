@@ -15,6 +15,22 @@
   ],
   "answer": "3/4 of 28 = 21."
  },
+ "warm-2": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 8 cm and 5 cm. That makes 5 rows of 8 squares.",
+   "5 rows of 8: 8 × 5.",
+   "Count in 8s, 5 jumps: 8, 16, 24, 32.",
+   "So 8 × 5 = 40. The area is 40 square cm."
+  ],
+  "why": "5 rows of 8 squares is 8 × 5. Area counts every square inside.",
+  "say": [
+   "5 rows of 8.",
+   "Count in 8s, 5 jumps.",
+   "The area is 40 square cm."
+  ],
+  "answer": "The area is 40 square cm."
+ },
  "warm-0": {
   "goal": "We find: 9 × 8 = ?",
   "steps": [

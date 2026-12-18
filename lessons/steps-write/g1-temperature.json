@@ -59,5 +59,20 @@
    "2 tens is 20."
   ],
   "answer": "2 tens is 20."
+ },
+ "pre-2": {
+  "goal": "We find: the greater number, 25 or 18.",
+  "steps": [
+   "Compare the tens: 2 and 1.",
+   "2 is greater than 1.",
+   "So 25 is greater. The tens tell us."
+  ],
+  "why": "The first different column decides: 2 tens is more than 1 ten.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "25 is greater."
+  ],
+  "answer": "25 is the greater number."
  }
 }

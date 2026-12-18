@@ -1,4 +1,35 @@
 {
+ "pre-1": {
+  "goal": "We find: what 10 tenths make.",
+  "steps": [
+   "Take 10 tenth counters. Ring the 10.",
+   "Exchange the ring for a counter in the ones column.",
+   "Count the ones counters.",
+   "So 10 tenths = 1 one."
+  ],
+  "why": "10 counters in one column make 1 counter in the next column to the left.",
+  "say": [
+   "Ring 10 tenths.",
+   "The ring goes to the ones.",
+   "10 tenths is 1 one."
+  ],
+  "answer": "10 tenths = 1 one."
+ },
+ "pre-2": {
+  "goal": "We find: 0.4 as tenths.",
+  "steps": [
+   "Write 0.4 in a place value chart.",
+   "Read the digit in the tenths column.",
+   "So 0.4 = 4 tenths."
+  ],
+  "why": "The tenths digit tells how many tenths.",
+  "say": [
+   "Write it in the chart.",
+   "Read the tenths digit.",
+   "It is 4 tenths."
+  ],
+  "answer": "0.4 = 4 tenths."
+ },
  "warm-0": {
   "goal": "We find: 7 × 7 = ?",
   "steps": [

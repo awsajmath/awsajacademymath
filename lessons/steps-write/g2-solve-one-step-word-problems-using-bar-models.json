@@ -47,6 +47,20 @@
   ],
   "answer": "The other part is 4."
  },
+ "warm-1": {
+  "goal": "We find: the number for 3 hundreds, 6 tens, 9 ones.",
+  "steps": [
+   "Hundreds: 3. Tens: 6. Ones: 9.",
+   "Read the digits from the left.",
+   "So 3 hundreds, 6 tens, 9 ones = 369."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 6 tens and 9 ones is 369.",
+  "say": [
+   "Each count in its column.",
+   "The number is 369."
+  ],
+  "answer": "3 hundreds, 6 tens, 9 ones = 369."
+ },
  "warm-0": {
   "goal": "We find: 3 × 5 = ?",
   "steps": [

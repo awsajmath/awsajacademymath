@@ -17,6 +17,260 @@
   ],
   "answer": "8 + 5 + 8 + 5 = 26."
  },
+ "pre-2": {
+  "goal": "We find: the missing side.",
+  "steps": [
+   "The top sides make the bottom side: 7 + ? = 10.",
+   "Take away to find ?: 10 − 7.",
+   "So ? = 10 − 7 = 3 cm. The missing side is 3 cm."
+  ],
+  "why": "The sides on one side fill the same length as the side across. Take away the part we know.",
+  "say": [
+   "The top sides make the bottom.",
+   "Take away the part we know.",
+   "The missing side is 3 cm."
+  ],
+  "answer": "The missing side is 3 cm."
+ },
+ "ido-0": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Opposite sides of a rectangle are equal: 8, 5, 8 and 5 cm.",
+   "Start at the dot. Add each side once: 8 + 5 = 13. 13 + 8 = 21.",
+   "So 21 + 5 = 26. The perimeter is 26 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 26 cm."
+  ],
+  "answer": "The perimeter is 26 cm."
+ },
+ "ido-1": {
+  "goal": "We find: the missing side, then the perimeter.",
+  "steps": [
+   "The top sides make the bottom: 7 + ? = 10. ? = 10 − 7 = 3 cm.",
+   "Start at the dot. Add each side once: 7 + 3 = 10. 10 + 3 = 13.",
+   "Keep going: 13 + 6 = 19. 19 + 10 = 29.",
+   "So 29 + 9 = 38. The missing side is 3 cm. The perimeter is 38 cm."
+  ],
+  "why": "The sides across from each other fill the same length. That gives the missing side. Then we add every side once.",
+  "say": [
+   "Find the missing side first.",
+   "Add each side once.",
+   "The perimeter is 38 cm."
+  ],
+  "answer": "The missing side is 3 cm. The perimeter is 38 cm."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing sides, then the perimeter.",
+  "steps": [
+   "The top sides make the bottom: 6 + a = 10. a = 10 − 6 = 4 cm.",
+   "The right sides make the left: 3 + b = 8. b = 8 − 3 = 5 cm.",
+   "Start at the dot. Add each side once: 6 + 3 = 9. 9 + 4 = 13.",
+   "Keep going: 13 + 5 = 18. 18 + 10 = 28.",
+   "So 28 + 8 = 36. The perimeter is 36 cm."
+  ],
+  "why": "The sides across from each other fill the same length. That gives the missing side. Then we add every side once.",
+  "say": [
+   "Find the missing side first.",
+   "Add each side once.",
+   "The perimeter is 36 cm."
+  ],
+  "answer": "The perimeter is 36 cm."
+ },
+ "wedo-1": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Opposite sides of a rectangle are equal: 15, 12, 15 and 12 cm.",
+   "Add the length and the width: 15 + 12 = 27.",
+   "That is half the way around. Double it: 2 × 27.",
+   "So 2 × 27 = 54. The perimeter is 54 cm."
+  ],
+  "why": "A rectangle has 2 lengths and 2 widths. One length and one width go half the way around.",
+  "say": [
+   "Add the length and the width.",
+   "Double it.",
+   "The perimeter is 54 cm."
+  ],
+  "answer": "The perimeter is 54 cm."
+ },
+ "wedo-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "The 2 long sides are 9 m. The 2 short sides are 6 m.",
+   "Start at the dot. Add each side once: 9 + 6 = 15. 15 + 9 = 24.",
+   "So 24 + 6 = 30. The perimeter is 30 m."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 30 m."
+  ],
+  "answer": "The perimeter is 30 m."
+ },
+ "youdo-0": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "A rectangle has 2 long sides and 2 short sides: 6 cm and 4 cm.",
+   "Start at the dot. Add each side once: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "youdo-1": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "All 4 sides are equal. Each side is 5 cm.",
+   "Start at the dot. Add each side once: 5 + 5 = 10. 10 + 5 = 15.",
+   "So 15 + 5 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing side, then the perimeter.",
+  "steps": [
+   "The right sides make the left: 5 + ? = 8. ? = 8 − 5 = 3 cm.",
+   "Start at the dot. Add each side once: 7 + 5 = 12. 12 + 5 = 17.",
+   "Keep going: 17 + 3 = 20. 20 + 12 = 32.",
+   "So 32 + 8 = 40. The perimeter is 40 cm."
+  ],
+  "why": "The sides across from each other fill the same length. That gives the missing side. Then we add every side once.",
+  "say": [
+   "Find the missing side first.",
+   "Add each side once.",
+   "The perimeter is 40 cm."
+  ],
+  "answer": "The perimeter is 40 cm."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing side, then the perimeter.",
+  "steps": [
+   "Both sides of the U are equal: ? = 4 cm.",
+   "Start at the dot. Add each side once: 3 + 4 = 7. 7 + 3 = 10.",
+   "Keep going: 10 + 4 = 14. 14 + 3 = 17.",
+   "Keep going: 17 + 7 = 24. 24 + 9 = 33.",
+   "So 33 + 7 = 40. The perimeter is 40 cm."
+  ],
+  "why": "Both sides of the U are the same length. That gives the missing side. Then we add every side once.",
+  "say": [
+   "Find the missing side first.",
+   "Add each side once.",
+   "The perimeter is 40 cm."
+  ],
+  "answer": "The perimeter is 40 cm."
+ },
+ "exit-0": {
+  "goal": "We find: the missing side, then the perimeter.",
+  "steps": [
+   "The top sides make the bottom: 7 + ? = 11. ? = 11 − 7 = 4 cm.",
+   "Start at the dot. Add each side once: 7 + 2 = 9. 9 + 4 = 13.",
+   "Keep going: 13 + 6 = 19. 19 + 11 = 30.",
+   "So 30 + 8 = 38. The perimeter is 38 cm."
+  ],
+  "why": "The sides across from each other fill the same length. That gives the missing side. Then we add every side once.",
+  "say": [
+   "Find the missing side first.",
+   "Add each side once.",
+   "The perimeter is 38 cm."
+  ],
+  "answer": "The perimeter is 38 cm.",
+  "note": "The answer key is empty. The answer (38 cm) is worked out from the card's numbers."
+ },
+ "exit-1": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "The 2 long sides are 7 cm. The 2 short sides are 5 cm.",
+   "Start at the dot. Add each side once: 7 + 5 = 12. 12 + 7 = 19.",
+   "So 19 + 5 = 24. The perimeter is 24 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm.",
+  "note": "The answer key is empty. The answer (24 cm) is worked out from the card's numbers."
+ },
+ "youdo-2": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Label every side: 4, 3, 5, 4, 9 and 7 cm.",
+   "Start at the dot. Add each side once: 4 + 3 = 7. 7 + 5 = 12.",
+   "Keep going: 12 + 4 = 16. 16 + 9 = 25.",
+   "So 25 + 7 = 32. The perimeter is 32 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 32 cm."
+  ],
+  "answer": "The perimeter is 32 cm."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing sides, then the perimeter.",
+  "steps": [
+   "The top sides make the bottom: 5 + a = 11. a = 11 − 5 = 6 cm.",
+   "The right sides make the left: 4 + b = 10. b = 10 − 4 = 6 cm.",
+   "Start at the dot. Add each side once: 5 + 4 = 9. 9 + 6 = 15.",
+   "Keep going: 15 + 6 = 21. 21 + 11 = 32.",
+   "So 32 + 10 = 42. The perimeter is 42 cm."
+  ],
+  "why": "The sides across from each other fill the same length. That gives the missing side. Then we add every side once.",
+  "say": [
+   "Find the missing side first.",
+   "Add each side once.",
+   "The perimeter is 42 cm."
+  ],
+  "answer": "The perimeter is 42 cm."
+ },
+ "youdo-5": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "The 2 long sides are 10 feet. The 2 short sides are 4 feet.",
+   "Start at the dot. Add each side once: 10 + 4 = 14. 14 + 10 = 24.",
+   "So 24 + 4 = 28. The perimeter is 28 feet."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 28 feet."
+  ],
+  "answer": "The perimeter is 28 feet."
+ },
+ "youdo-7": {
+  "goal": "We find: the perimeter of the octagon.",
+  "steps": [
+   "All 8 sides are equal. Each side is 4 inches.",
+   "8 sides of 4 inches: 8 × 4.",
+   "Count in 4s, 8 jumps: 4, 8, 12, 16, 20, 24, 28.",
+   "So 8 × 4 = 32. The perimeter is 32 inches."
+  ],
+  "why": "All 8 sides are the same length. 8 sides of 4 is 8 × 4.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 4s, 8 jumps.",
+   "The perimeter is 32 inches."
+  ],
+  "answer": "The perimeter is 32 inches."
+ },
  "warm-0": {
   "goal": "We find: 7 × 3 = ?",
   "steps": [

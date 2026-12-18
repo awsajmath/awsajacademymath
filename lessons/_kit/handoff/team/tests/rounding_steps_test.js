@@ -33,7 +33,7 @@ const VIEW = () => { const b = document.querySelector('.ps-layer'); if (!b) retu
   return { side: b.classList.contains('ps-side'), popup: !!b.closest('#pspop'), goal: t(b.querySelector('.ps-goal')), now: t(b.querySelector('.ps-note.ps-now')), was: b.querySelectorAll('.ps-note.ps-was').length,
     boxes: [...b.querySelectorAll('.ps-q .ps-abox')].map(e => e.classList.contains('ps-filled') ? [...e.querySelectorAll('.kd, .ps-sep.on, .js:not(.ps-sep)')].map(x => x.classList.contains('kd') ? x.textContent.trim() : x.classList.contains('jp') ? '.' : x.dataset.c || ',').join('') : ''),
     circle: !!b.querySelector('.rd-circle'), under: !!b.querySelector('.rd-under'), ball: !!b.querySelector('.rd-ball'), zero: b.querySelectorAll('.rd-zero').length, ans: b.querySelectorAll('.rd-ans').length,
-    chart: !!b.querySelector('.rd-chart'), rhyme: /5 or more\? Raise the score!/.test(t(sv)) && /4 or less\? Let it rest\./.test(t(sv)), mountain: /Rounding mountain/.test(t(sv)),
+    chart: !!b.querySelector('.rd-chart'), rhyme: /5 or more: Up\./.test(t(sv)) && /4 or less: Rest\./.test(t(sv)) && !/Raise the score/.test(t(sv)), mountain: /Rounding mountain/.test(t(sv)),
     why: t(b.querySelector('.ps-why')), dec: [...b.querySelectorAll('.ps-decide button')].map(x => { const q = x.getBoundingClientRect(); return { v: x.dataset.v, w: q.width, h: q.height }; }),
     fb: t(b.querySelector('.ps-dfb')), over: out, inWin: r.left >= -1 && r.top >= -1 && r.right <= innerWidth + 1 && r.bottom <= innerHeight + 1, words: b.textContent }; };
 
@@ -59,7 +59,7 @@ const VIEW = () => { const b = document.querySelector('.ps-layer'); if (!b) retu
       ok(v.inWin && !v.over.length, `${c.tag} step ${k + 1}: nothing outside the Steps view (${v.over.join(', ')})`);
       if (!c.nobox) ok(v.boxes.filter(Boolean).length === done, `${c.tag} step ${k + 1}: ${done} answer boxes filled (${JSON.stringify(v.boxes)})`);
       ok(v.was === k, `${c.tag} step ${k + 1}: earlier steps grey (${v.was})`);
-      ok(v.circle && v.rhyme && v.mountain, `${c.tag} step ${k + 1}: the circled place, the rhyme, the Rounding mountain`);
+      ok(v.circle && v.rhyme && v.mountain, `${c.tag} step ${k + 1}: the circled place, the rule card (no rhyme), the Rounding mountain`);
       ok(!WORDS.test(v.words), `${c.tag} step ${k + 1}: house words`);
       if (!last && !finals.includes(k)) ok(!v.why && !v.ans && (finals.includes(k) || !v.zero), `${c.tag} step ${k + 1}: no answer yet (why ${!!v.why}, line ${v.ans}, zeros ${v.zero})`);
       if (k === 0) { ok(new RegExp('^We find: ' + c.n.replace(/[.,]/g, '\\$&') + ' to the nearest').test(v.goal), `${c.tag}: the goal line (${v.goal})`);

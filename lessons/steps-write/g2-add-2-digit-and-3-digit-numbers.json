@@ -31,6 +31,21 @@
   ],
   "answer": "Half of 18 = 9."
  },
+ "pre-0": {
+  "goal": "We find: the value of the 5 in 252.",
+  "steps": [
+   "Find the 5 in 252.",
+   "The 5 is in the tens column.",
+   "So the 5 is worth 50."
+  ],
+  "why": "The 5 is in the tens column: 5 tens is 50.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "5 tens is 50."
+  ],
+  "answer": "The 5 is worth 50."
+ },
  "warm-1": {
   "goal": "We find: 5 × 4 = ?",
   "steps": [

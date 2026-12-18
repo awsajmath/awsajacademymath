@@ -14,6 +14,237 @@
   ],
   "answer": "A hexagon has 6 sides."
  },
+ "warm-1": {
+  "goal": "We find: < or > for 435 and 453.",
+  "steps": [
+   "The hundreds are the same. Compare the tens: 3 and 5.",
+   "3 is less than 5.",
+   "So write <: 435 < 453."
+  ],
+  "why": "The first different column decides: 5 tens is more than 3 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "453 is greater than 435."
+  ],
+  "answer": "435 < 453."
+ },
+ "pre-2": {
+  "goal": "We find: the parts of 844.",
+  "steps": [
+   "Write 844 in a place value chart. Hundreds: 8. Tens: 4. Ones: 4.",
+   "Write the value of each digit.",
+   "So 844 = 800 + 40 + 4."
+  ],
+  "why": "Each part is a digit's value: 8 hundreds, 4 tens and 4 ones.",
+  "say": [
+   "Each digit has a column.",
+   "The column gives its value.",
+   "844 = 800 + 40 + 4."
+  ],
+  "answer": "844 = 800 + 40 + 4."
+ },
+ "pre-0": {
+  "goal": "We find: 80 ÷ 4 = ?",
+  "steps": [
+   "8 tens into 4 rows: 2 tens in each row.",
+   "So 80 ÷ 4 = 20."
+  ],
+  "why": "8 tens shared into 4 rows gives 2 tens in each row.",
+  "say": [
+   "Share the biggest place first.",
+   "Read one row.",
+   "80 ÷ 4 = 20."
+  ],
+  "answer": "80 ÷ 4 = 20."
+ },
+ "pre-1": {
+  "goal": "We find: 600 ÷ 3 = ?",
+  "steps": [
+   "6 hundreds into 3 rows: 2 hundreds in each row.",
+   "So 600 ÷ 3 = 200."
+  ],
+  "why": "6 hundreds shared into 3 rows gives 2 hundreds in each row.",
+  "say": [
+   "Share the biggest place first.",
+   "Read one row.",
+   "600 ÷ 3 = 200."
+  ],
+  "answer": "600 ÷ 3 = 200."
+ },
+ "ido-0": {
+  "goal": "We find: 844 ÷ 4 = ?",
+  "steps": [
+   "800 is 8 hundreds. Count in 4s to 8: 4, 8.",
+   "40 is 4 tens. Share them into 4 groups.",
+   "4 ones: share them into 4 groups.",
+   "So 800 ÷ 4 = 200, 40 ÷ 4 = 10, 4 ÷ 4 = 1. 844 ÷ 4 = 200 + 10 + 1 = 211."
+  ],
+  "why": "We split 844 into parts that 4 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 4.",
+   "Add the answers.",
+   "844 ÷ 4 = 211."
+  ],
+  "answer": "844 ÷ 4 = 211."
+ },
+ "ido-1": {
+  "goal": "We find: 576 ÷ 4 = ?",
+  "steps": [
+   "400 is 4 hundreds. Share them into 4 groups.",
+   "160 is 16 tens. Count in 4s to 16: 4, 8, 12, 16.",
+   "16 ÷ 4: count in 4s to 16: 4, 8, 12, 16.",
+   "So 400 ÷ 4 = 100, 160 ÷ 4 = 40, 16 ÷ 4 = 4. 576 ÷ 4 = 100 + 40 + 4 = 144."
+  ],
+  "why": "We split 576 into parts that 4 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 4.",
+   "Add the answers.",
+   "576 ÷ 4 = 144."
+  ],
+  "answer": "576 ÷ 4 = 144."
+ },
+ "wedo-0": {
+  "goal": "We find: 639 ÷ 3 = ?",
+  "steps": [
+   "639 is 600, 30 and 9.",
+   "600 is 6 hundreds. Count in 3s to 6: 3, 6.",
+   "30 is 3 tens. Share them into 3 groups.",
+   "9 ÷ 3: count in 3s to 9: 3, 6, 9.",
+   "So 600 ÷ 3 = 200, 30 ÷ 3 = 10, 9 ÷ 3 = 3. 639 ÷ 3 = 200 + 10 + 3 = 213."
+  ],
+  "why": "We split 639 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "639 ÷ 3 = 213."
+  ],
+  "answer": "639 ÷ 3 = 213."
+ },
+ "wedo-1": {
+  "goal": "We find: 456 ÷ 3 = ?",
+  "steps": [
+   "300 is 3 hundreds. Share them into 3 groups.",
+   "150 is 15 tens. Count in 3s to 15: 3, 6, 9, 12, 15.",
+   "6 ÷ 3: count in 3s to 6: 3, 6.",
+   "So 300 ÷ 3 = 100, 150 ÷ 3 = 50, 6 ÷ 3 = 2. 456 ÷ 3 = 100 + 50 + 2 = 152."
+  ],
+  "why": "We split 456 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "456 ÷ 3 = 152."
+  ],
+  "answer": "456 ÷ 3 = 152."
+ },
+ "wedo-2": {
+  "goal": "We find: 638 ÷ 3 = ? r ?",
+  "steps": [
+   "600 is 6 hundreds. Count in 3s to 6: 3, 6.",
+   "30 is 3 tens. Share them into 3 groups.",
+   "8 ÷ 3: count in 3s: 3, 6. The rest is left over.",
+   "So 600 ÷ 3 = 200, 30 ÷ 3 = 10, 8 ÷ 3 = 2 r 2. 638 ÷ 3 = 212 r 2."
+  ],
+  "why": "We split 638 into parts. We divide each part and add. The last part leaves the remainder.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "638 ÷ 3 = 212 r 2."
+  ],
+  "answer": "638 ÷ 3 = 212 r 2."
+ },
+ "youdo-0": {
+  "goal": "We find: 486 ÷ 2 = ?",
+  "steps": [
+   "486 is 400, 80 and 6.",
+   "400 is 4 hundreds. Count in 2s to 4: 2, 4.",
+   "80 is 8 tens. Count in 2s to 8: 2, 4, 6, 8.",
+   "6 ÷ 2: count in 2s to 6: 2, 4, 6.",
+   "So 400 ÷ 2 = 200, 80 ÷ 2 = 40, 6 ÷ 2 = 3. 486 ÷ 2 = 200 + 40 + 3 = 243."
+  ],
+  "why": "We split 486 into parts that 2 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 2.",
+   "Add the answers.",
+   "486 ÷ 2 = 243."
+  ],
+  "answer": "486 ÷ 2 = 243."
+ },
+ "youdo-2": {
+  "goal": "We find: 525 ÷ 5 = ?",
+  "steps": [
+   "500 is 5 hundreds. Share them into 5 groups.",
+   "25 ÷ 5: count in 5s to 25: 5, 10, 15, 20, 25.",
+   "So 500 ÷ 5 = 100 and 25 ÷ 5 = 5. 525 ÷ 5 = 100 + 5 = 105."
+  ],
+  "why": "We split 525 into parts that 5 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 5.",
+   "Add the answers.",
+   "525 ÷ 5 = 105."
+  ],
+  "answer": "525 ÷ 5 = 105."
+ },
+ "exit-0": {
+  "goal": "We find: 636 ÷ 6 = ?",
+  "steps": [
+   "600 is 6 hundreds. Share them into 6 groups.",
+   "36 ÷ 6: count in 6s to 36: 6, 12, 18, 24, 30, 36.",
+   "So 600 ÷ 6 = 100 and 36 ÷ 6 = 6. 636 ÷ 6 = 100 + 6 = 106."
+  ],
+  "why": "We split 636 into parts that 6 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 6.",
+   "Add the answers.",
+   "636 ÷ 6 = 106."
+  ],
+  "answer": "636 ÷ 6 = 106.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "exit-1": {
+  "goal": "We find: how long 1 piece of the string is.",
+  "steps": [
+   "848 is 800, 40 and 8.",
+   "800 is 8 hundreds. Count in 4s to 8: 4, 8.",
+   "40 is 4 tens. Share them into 4 groups.",
+   "8 ÷ 4: count in 4s to 8: 4, 8.",
+   "So 800 ÷ 4 = 200, 40 ÷ 4 = 10, 8 ÷ 4 = 2. 848 ÷ 4 = 200 + 10 + 2 = 212. 1 piece is 212 cm long."
+  ],
+  "why": "We split 848 into parts that 4 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 4.",
+   "Add the answers.",
+   "1 piece is 212 cm long."
+  ],
+  "answer": "848 ÷ 4 = 212. 1 piece is 212 cm long.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "youdo-5": {
+  "goal": "We find: 375 ÷ 3 = ?",
+  "steps": [
+   "300 is 3 hundreds. Share them into 3 groups.",
+   "60 is 6 tens. Count in 3s to 6: 3, 6.",
+   "15 ÷ 3: count in 3s to 15: 3, 6, 9, 12, 15.",
+   "So 300 ÷ 3 = 100, 60 ÷ 3 = 20, 15 ÷ 3 = 5. 375 ÷ 3 = 100 + 20 + 5 = 125."
+  ],
+  "why": "We split 375 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "375 ÷ 3 = 125."
+  ],
+  "answer": "375 ÷ 3 = 125."
+ },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",
   "steps": [

@@ -13,6 +13,185 @@
   ],
   "answer": "0.7 = 7 tenths."
  },
+ "pre-0": {
+  "goal": "We find: < or > for 6.19 and 4.76.",
+  "steps": [
+   "Compare the ones: 6 and 4.",
+   "6 is greater than 4.",
+   "So write >: 6.19 > 4.76."
+  ],
+  "why": "The first different column decides: 6 ones is more than 4 ones.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ones.",
+   "6.19 is greater than 4.76."
+  ],
+  "answer": "6.19 > 4.76."
+ },
+ "pre-1": {
+  "goal": "We find: the greater number, 2.31 or 2.38.",
+  "steps": [
+   "The ones and tenths are the same. Compare the hundredths: 1 and 8.",
+   "1 is less than 8.",
+   "So 2.38 is greater. Circle 2.38."
+  ],
+  "why": "The first different column decides: 8 hundredths is more than 1 hundredth.",
+  "say": [
+   "Start at the left.",
+   "First different column: the hundredths.",
+   "2.38 is greater."
+  ],
+  "answer": "2.38 is the greater number."
+ },
+ "pre-2": {
+  "goal": "We find: the smallest number, 257, 252, 207 or 527.",
+  "steps": [
+   "Compare the hundreds: 2, 2, 2 and 5.",
+   "257, 252 and 207 have the same hundreds. Compare the tens: 5, 5 and 0.",
+   "So 207 is the smallest. Circle 207."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "207 is the smallest."
+  ],
+  "answer": "207 is the smallest number."
+ },
+ "ido-0": {
+  "goal": "We find: 1.68, 1.35, 1.32 and 1.18 in order, greatest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The ones are the same. Compare the tenths: 6, 3, 3 and 1.",
+   "1.35 and 1.32 have the same tenths. Compare the hundredths: 5 and 2.",
+   "So the order is 1.68, 1.35, 1.32, 1.18."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 1.68, 1.35, 1.32, 1.18.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "ido-1": {
+  "goal": "We find: 5.21, 3.36, 4.23 and 3.53 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the ones: 5, 3, 4 and 3.",
+   "3.36 and 3.53 have the same ones. Compare the tenths: 3 and 5.",
+   "So the order is 3.36, 3.53, 4.23, 5.21."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 3.36, 3.53, 4.23, 5.21.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "wedo-2": {
+  "goal": "We find: 1.42, 4.12, 1.24 and 2.41 in order, greatest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the ones: 1, 4, 1 and 2.",
+   "1.42 and 1.24 have the same ones. Compare the tenths: 4 and 2.",
+   "So the order is 4.12, 2.41, 1.42, 1.24."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 4.12, 2.41, 1.42, 1.24.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "youdo-0": {
+  "goal": "We find: 2.38, 0.97, 1.45 and 1.81 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the ones: 2, 0, 1 and 1.",
+   "1.45 and 1.81 have the same ones. Compare the tenths: 4 and 8.",
+   "So the order is 0.97, 1.45, 1.81, 2.38."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 0.97, 1.45, 1.81, 2.38.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "youdo-2": {
+  "goal": "We find: 0.64, 0.71, 0.09 and 0.46 in order, greatest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The ones are the same. Compare the tenths: 6, 7, 0 and 4.",
+   "So the order is 0.71, 0.64, 0.46, 0.09."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 0.71, 0.64, 0.46, 0.09.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "exit-0": {
+  "goal": "We find: 3.65, 6.53, 3.56 and 5.63 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the ones: 3, 6, 3 and 5.",
+   "3.65 and 3.56 have the same ones. Compare the tenths: 6 and 5.",
+   "So the order is 3.56, 3.65, 5.63, 6.53."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 3.56, 3.65, 5.63, 6.53.",
+  "note": "Answer key is empty; the answer is worked out from the card numbers."
+ },
+ "exit-1": {
+  "goal": "We find: 0.82, 0.28 and 0.8 in order, greatest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Write 0 in the empty places: 0.80. Now each has 2 decimal places.",
+   "The ones are the same. Compare the tenths: 8, 2 and 8.",
+   "0.82 and 0.8 have the same tenths. Compare the hundredths: 2 and 0.",
+   "So the order is 0.82, 0.8, 0.28."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 0.82, 0.8, 0.28.",
+  "note": "Answer key is empty; the answer is worked out from the card numbers."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 6, 3, 6 and 3 cm.",
+   "Add: 6 + 3 = 9. 9 + 6 = 15.",
+   "So 15 + 3 = 18. The perimeter is 18 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 18 cm."
+  ],
+  "answer": "The perimeter is 18 cm."
+ },
  "warm-0": {
   "goal": "We find: 54 ÷ 6 = ?",
   "steps": [

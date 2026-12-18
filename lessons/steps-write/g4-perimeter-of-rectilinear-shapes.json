@@ -1,4 +1,250 @@
 {
+ "pre-0": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 6, 4, 6 and 4 cm.",
+   "Add: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
+ "ido-0": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 2, 4, 3, 2, 5, 6.",
+   "Count the sides as you go round. Write how many.",
+   "Tick each side as you add it: 2 + 4 = 6. 6 + 3 = 9.",
+   "Keep going: 9 + 2 = 11. 11 + 5 = 16.",
+   "So 16 + 6 = 22. The shape has 6 sides. The perimeter is 22 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 22 cm."
+  ],
+  "answer": "The shape has 6 sides. The perimeter is 22 cm."
+ },
+ "ido-1": {
+  "goal": "We find: the missing sides, then the perimeter.",
+  "steps": [
+   "The right sides make the left: 5 + a = 8. a = 8 − 5 = 3 cm.",
+   "The top sides make the bottom: 4 + b = 10. b = 10 − 4 = 6 cm.",
+   "Start at the dot. Add each side once: 4 + 3 = 7. 7 + 6 = 13.",
+   "Keep going: 13 + 5 = 18. 18 + 10 = 28.",
+   "So 28 + 8 = 36. a = 3 cm. b = 6 cm. The perimeter is 36 cm."
+  ],
+  "why": "The sides across from each other fill the same length. That gives the missing side. Then we add every side once.",
+  "say": [
+   "Find the missing side first.",
+   "Add each side once.",
+   "The perimeter is 36 cm."
+  ],
+  "answer": "a = 3 cm. b = 6 cm. The perimeter is 36 cm."
+ },
+ "ido-2": {
+  "goal": "We find: the missing sides, then the perimeter.",
+  "steps": [
+   "The bottom sides make the top: 5 + a = 9. a = 9 − 5 = 4 cm.",
+   "The left sides make the right: 3 + b = 6. b = 6 − 3 = 3 cm.",
+   "Start at the dot. Add each side once: 9 + 6 = 15. 15 + 4 = 19.",
+   "Keep going: 19 + 3 = 22. 22 + 5 = 27.",
+   "So 27 + 3 = 30. a = 4 cm. b = 3 cm. The perimeter is 30 cm."
+  ],
+  "why": "The sides across from each other fill the same length. That gives the missing side. Then we add every side once.",
+  "say": [
+   "Find the missing side first.",
+   "Add each side once.",
+   "The perimeter is 30 cm."
+  ],
+  "answer": "a = 4 cm. b = 3 cm. The perimeter is 30 cm."
+ },
+ "wedo-0": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 6, 2, 2, 3, 2, 3, 2, 2.",
+   "Tick each side as you add it: 6 + 2 = 8. 8 + 2 = 10.",
+   "Keep going: 10 + 3 = 13. 13 + 2 = 15.",
+   "Keep going: 15 + 3 = 18. 18 + 2 = 20.",
+   "So 20 + 2 = 22. The perimeter is 22 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 22 cm."
+  ],
+  "answer": "The perimeter is 22 cm."
+ },
+ "wedo-1": {
+  "goal": "We find: side a.",
+  "steps": [
+   "The bottom sides make the top side: 4 + a = 9.",
+   "Take away to find a: 9 − 4.",
+   "So a = 9 − 4 = 5 cm."
+  ],
+  "why": "The sides on one side fill the same length as the side across. Take away the part we know.",
+  "say": [
+   "The bottom sides make the top.",
+   "Take away the part we know.",
+   "a is 5 cm."
+  ],
+  "answer": "a = 5 cm."
+ },
+ "wedo-3": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Label every side: 5, 7, 3, 4, 2 and 3 cm.",
+   "Start at the dot. Add each side once: 5 + 7 = 12. 12 + 3 = 15.",
+   "Keep going: 15 + 4 = 19. 19 + 2 = 21.",
+   "So 21 + 3 = 24. The perimeter is 24 cm. Circle c) 24 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm. Circle c) 24 cm."
+ },
+ "youdo-0": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 4, 1, 1, 3, 5, 4.",
+   "Tick each side as you add it: 4 + 1 = 5. 5 + 1 = 6.",
+   "Keep going: 6 + 3 = 9. 9 + 5 = 14.",
+   "So 14 + 4 = 18. The perimeter is 18 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 18 cm."
+  ],
+  "answer": "The perimeter is 18 cm."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing sides, then the perimeter.",
+  "steps": [
+   "The right sides make the left: 5 + a = 8. a = 8 − 5 = 3 cm.",
+   "The top sides make the bottom: 5 + b = 9. b = 9 − 5 = 4 cm.",
+   "Start at the dot. Add each side once: 5 + 3 = 8. 8 + 4 = 12.",
+   "Keep going: 12 + 5 = 17. 17 + 9 = 26.",
+   "So 26 + 8 = 34. a = 3 cm. b = 4 cm. The perimeter is 34 cm."
+  ],
+  "why": "The sides across from each other fill the same length. That gives the missing side. Then we add every side once.",
+  "say": [
+   "Find the missing side first.",
+   "Add each side once.",
+   "The perimeter is 34 cm."
+  ],
+  "answer": "a = 3 cm. b = 4 cm. The perimeter is 34 cm."
+ },
+ "exit-0": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Label every side: 4, 5, 3, 3, 7 and 8 cm.",
+   "Start at the dot. Add each side once: 4 + 5 = 9. 9 + 3 = 12.",
+   "Keep going: 12 + 3 = 15. 15 + 7 = 22.",
+   "So 22 + 8 = 30. The perimeter is 30 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 30 cm."
+  ],
+  "answer": "The perimeter is 30 cm.",
+  "note": "The answer key is empty. The answer (30 cm) is worked out from the card's numbers."
+ },
+ "youdo-1": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Label every side: 6, 2, 3, 4, 3 and 6 m.",
+   "Start at the dot. Add each side once: 6 + 2 = 8. 8 + 3 = 11.",
+   "Keep going: 11 + 4 = 15. 15 + 3 = 18.",
+   "So 18 + 6 = 24. The perimeter is 24 m."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 24 m."
+  ],
+  "answer": "The perimeter is 24 m."
+ },
+ "youdo-2": {
+  "goal": "We find: side a.",
+  "steps": [
+   "The right sides make the left side: 3 + a = 7.",
+   "Take away to find a: 7 − 3.",
+   "So a = 7 − 3 = 4 cm."
+  ],
+  "why": "The sides on one side fill the same length as the side across. Take away the part we know.",
+  "say": [
+   "The right sides make the left.",
+   "Take away the part we know.",
+   "a is 4 cm."
+  ],
+  "answer": "a = 4 cm."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing side, then the perimeter.",
+  "steps": [
+   "The top sides make the bottom: 3 + 3 + a = 10. a = 10 − 3 − 3 = 4 m.",
+   "Start at the dot. Add each side once: 3 + 4 = 7. 7 + 4 = 11.",
+   "Keep going: 11 + 4 = 15. 15 + 3 = 18.",
+   "Keep going: 18 + 7 = 25. 25 + 10 = 35.",
+   "So 35 + 7 = 42. a = 4 m. The perimeter is 42 m."
+  ],
+  "why": "The sides across from each other fill the same length. That gives the missing side. Then we add every side once.",
+  "say": [
+   "Find the missing side first.",
+   "Add each side once.",
+   "The perimeter is 42 m."
+  ],
+  "answer": "a = 4 m. The perimeter is 42 m."
+ },
+ "exit-1": {
+  "goal": "We find: side a.",
+  "steps": [
+   "The bottom sides make the top side: 3 + a = 10.",
+   "Take away to find a: 10 − 3.",
+   "So a = 10 − 3 = 7 cm."
+  ],
+  "why": "The sides on one side fill the same length as the side across. Take away the part we know.",
+  "say": [
+   "The bottom sides make the top.",
+   "Take away the part we know.",
+   "a is 7 cm."
+  ],
+  "answer": "a = 7 cm."
+ },
+ "youdo-6": {
+  "goal": "We find: the area and the perimeter.",
+  "steps": [
+   "The sides are 9 cm and 3 cm. That makes 3 rows of 9 squares.",
+   "3 rows of 9: 9 × 3.",
+   "Count in 9s on the number line, 3 jumps: 9, 18.",
+   "9 × 3 = 27. The area is 27 square cm.",
+   "Now the perimeter. Start at the dot. Add each side once: 9 + 3 = 12. 12 + 9 = 21.",
+   "So 21 + 3 = 24. The perimeter is 24 cm. The area is 27 square cm."
+  ],
+  "why": "Area counts the squares inside: 9 × 3. Perimeter adds every side once.",
+  "say": [
+   "3 rows of 9.",
+   "Area is 27 square cm.",
+   "Add each side once.",
+   "Perimeter is 24 cm."
+  ],
+  "answer": "The area is 27 square cm. The perimeter is 24 cm."
+ },
  "warm-0": {
   "goal": "We find: 8 × 7 = ?",
   "steps": [

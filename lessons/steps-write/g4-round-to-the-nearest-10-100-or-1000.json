@@ -296,6 +296,21 @@
   ],
   "answer": "8,500 rounds to 9,000. Circle c) 9,000."
  },
+ "warm-2": {
+  "goal": "We find: < or > for 72,160 and 71,980.",
+  "steps": [
+   "The ten thousands are the same. Compare the thousands: 2 and 1.",
+   "2 is greater than 1.",
+   "So write >: 72,160 > 71,980."
+  ],
+  "why": "The first different column decides: 2 thousands is more than 1 thousand.",
+  "say": [
+   "Start at the left.",
+   "First different column: the thousands.",
+   "72,160 is greater than 71,980."
+  ],
+  "answer": "72,160 > 71,980."
+ },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",
   "steps": [

@@ -31,6 +31,21 @@
   ],
   "answer": "Yes, 96 is a multiple of 4. 4 × 24 = 96."
  },
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Add the length and the width: 8 + 3 = 11.",
+   "That is half the way around. Double it: 2 × 11.",
+   "So 2 × 11 = 22. The perimeter is 22 cm."
+  ],
+  "why": "A rectangle has 2 lengths and 2 widths. One length and one width go half the way around.",
+  "say": [
+   "Add the length and the width.",
+   "Double it.",
+   "The perimeter is 22 cm."
+  ],
+  "answer": "The perimeter is 22 cm."
+ },
  "warm-0": {
   "goal": "We find: 72 ÷ 8 = ?",
   "steps": [

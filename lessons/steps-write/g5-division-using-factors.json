@@ -32,6 +32,21 @@
   ],
   "answer": "The missing numbers are 15, 10 and 6."
  },
+ "warm-1": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Add the length and the width: 9 + 6 = 15.",
+   "That is half the way around. Double it: 2 × 15.",
+   "So 2 × 15 = 30. The perimeter is 30 cm."
+  ],
+  "why": "A rectangle has 2 lengths and 2 widths. One length and one width go half the way around.",
+  "say": [
+   "Add the length and the width.",
+   "Double it.",
+   "The perimeter is 30 cm."
+  ],
+  "answer": "The perimeter is 30 cm."
+ },
  "warm-0": {
   "goal": "We find: 8 × 7 = ?",
   "steps": [

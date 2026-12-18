@@ -33,6 +33,37 @@
   ],
   "answer": "The arrow points to 47,000."
  },
+ "pre-0": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Count the counters in each column. Thousands: 2. Hundreds: 5. Tens: 7. Ones: 1.",
+   "Read the digits from the left.",
+   "So the number is 2,571."
+  ],
+  "why": "Each count is the digit in its column: 2 thousands, 5 hundreds, 7 tens and 1 one is 2,571.",
+  "say": [
+   "Count each column.",
+   "Read the digits from the left.",
+   "The number is 2,571."
+  ],
+  "answer": "The number is 2,571.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "pre-1": {
+  "goal": "We find: the value of the 5 in 5,402.",
+  "steps": [
+   "Find the 5 in 5,402.",
+   "The 5 is in the thousands column.",
+   "So the 5 is worth 5,000."
+  ],
+  "why": "The 5 is in the thousands column: 5 thousands is 5,000.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "5 thousands is 5,000."
+  ],
+  "answer": "The 5 is worth 5,000."
+ },
  "warm-0": {
   "goal": "We find: 8 × 6 = ?",
   "steps": [

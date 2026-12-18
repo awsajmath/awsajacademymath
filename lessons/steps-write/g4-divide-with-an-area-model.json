@@ -1,4 +1,250 @@
 {
+ "ido-0": {
+  "goal": "We find: 96 ÷ 4 = ?",
+  "steps": [
+   "Write 4 on the side and 96 inside.",
+   "Tens of 4: count in 40s: 40, 80. Take 80 away. 16 is left.",
+   "Count in 4s to 16: 4, 8, 12, 16. Nothing is left.",
+   "So 20 + 4 = 24. 96 ÷ 4 = 24."
+  ],
+  "why": "We take away the biggest groups of 4 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 4.",
+   "Add the parts on top.",
+   "96 ÷ 4 = 24."
+  ],
+  "answer": "96 ÷ 4 = 24."
+ },
+ "ido-1": {
+  "goal": "We find: 75 ÷ 5 = ?",
+  "steps": [
+   "Write 5 on the side and 75 inside.",
+   "Tens of 5: count in 50s: 50. Take 50 away. 25 is left.",
+   "Count in 5s to 25: 5, 10, 15, 20, 25. Nothing is left.",
+   "So 10 + 5 = 15. 75 ÷ 5 = 15."
+  ],
+  "why": "We take away the biggest groups of 5 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 5.",
+   "Add the parts on top.",
+   "75 ÷ 5 = 15."
+  ],
+  "answer": "75 ÷ 5 = 15."
+ },
+ "ido-2": {
+  "goal": "We find: 248 ÷ 2 = ?",
+  "steps": [
+   "Write 2 on the side and 248 inside.",
+   "Hundreds of 2: count in 200s: 200. Take 200 away. 48 is left.",
+   "Tens of 2: count in 20s: 20, 40. Take 40 away. 8 is left.",
+   "Count in 2s to 8: 2, 4, 6, 8. Nothing is left.",
+   "So 100 + 20 + 4 = 124. 248 ÷ 2 = 124."
+  ],
+  "why": "We take away the biggest groups of 2 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 2.",
+   "Add the parts on top.",
+   "248 ÷ 2 = 124."
+  ],
+  "answer": "248 ÷ 2 = 124."
+ },
+ "wedo-0": {
+  "goal": "We find: 156 ÷ 6 = ?",
+  "steps": [
+   "Write 6 on the side and 156 inside.",
+   "Tens of 6: count in 60s: 60, 120. Take 120 away. 36 is left.",
+   "Count in 6s to 36: 6, 12, 18, 24, 30, 36. Nothing is left.",
+   "So 20 + 6 = 26. 156 ÷ 6 = 26."
+  ],
+  "why": "We take away the biggest groups of 6 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 6.",
+   "Add the parts on top.",
+   "156 ÷ 6 = 26."
+  ],
+  "answer": "156 ÷ 6 = 26."
+ },
+ "wedo-1": {
+  "goal": "We find: 91 ÷ 7 = ?",
+  "steps": [
+   "Write 7 on the side and 91 inside.",
+   "Tens of 7: count in 70s: 70. Take 70 away. 21 is left.",
+   "Count in 7s to 21: 7, 14, 21. Nothing is left.",
+   "So 10 + 3 = 13. 91 ÷ 7 = 13."
+  ],
+  "why": "We take away the biggest groups of 7 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 7.",
+   "Add the parts on top.",
+   "91 ÷ 7 = 13."
+  ],
+  "answer": "91 ÷ 7 = 13."
+ },
+ "wedo-2": {
+  "goal": "We find: 432 ÷ 3 = ?",
+  "steps": [
+   "Write 3 on the side and 432 inside.",
+   "Hundreds of 3: count in 300s: 300. Take 300 away. 132 is left.",
+   "Tens of 3: count in 30s: 30, 60, 90, 120. Take 120 away. 12 is left.",
+   "Count in 3s to 12: 3, 6, 9, 12. Nothing is left.",
+   "So 100 + 40 + 4 = 144. 432 ÷ 3 = 144."
+  ],
+  "why": "We take away the biggest groups of 3 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 3.",
+   "Add the parts on top.",
+   "432 ÷ 3 = 144."
+  ],
+  "answer": "432 ÷ 3 = 144."
+ },
+ "wedo-3": {
+  "goal": "We find: 85 ÷ 5 = ?",
+  "steps": [
+   "Write 5 on the side and 85 inside.",
+   "Tens of 5: count in 50s: 50. Take 50 away. 35 is left.",
+   "Count in 5s to 35: 5, 10, 15, 20, 25, 30, 35. Nothing is left.",
+   "So 10 + 7 = 17. 85 ÷ 5 = 17."
+  ],
+  "why": "We take away the biggest groups of 5 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 5.",
+   "Add the parts on top.",
+   "85 ÷ 5 = 17."
+  ],
+  "answer": "85 ÷ 5 = 17."
+ },
+ "youdo-3": {
+  "goal": "We find: 584 ÷ 4 = ?",
+  "steps": [
+   "Write 4 on the side and 584 inside.",
+   "Hundreds of 4: count in 400s: 400. Take 400 away. 184 is left.",
+   "Tens of 4: count in 40s: 40, 80, 120, 160. Take 160 away. 24 is left.",
+   "Count in 4s to 24: 4, 8, 12, 16, 20, 24. Nothing is left.",
+   "So 100 + 40 + 6 = 146. 584 ÷ 4 = 146."
+  ],
+  "why": "We take away the biggest groups of 4 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 4.",
+   "Add the parts on top.",
+   "584 ÷ 4 = 146."
+  ],
+  "answer": "584 ÷ 4 = 146."
+ },
+ "youdo-6": {
+  "goal": "We find: 158 ÷ 6 = ? r ?",
+  "steps": [
+   "Write 6 on the side and 158 inside.",
+   "Tens of 6: count in 60s: 60, 120. Take 120 away. 38 is left.",
+   "Count in 6s up to 38: 6, 12, 18, 24, 30, 36. 2 is left.",
+   "So 20 + 6 = 26. 158 ÷ 6 = 26 r 2."
+  ],
+  "why": "We take away the biggest groups of 6 first. The parts on top add to the answer. What is left at the end is the remainder.",
+  "say": [
+   "Take away big groups of 6.",
+   "Add the parts on top.",
+   "158 ÷ 6 = 26 r 2."
+  ],
+  "answer": "158 ÷ 6 = 26 r 2."
+ },
+ "exit-0": {
+  "goal": "We find: 72 ÷ 3 = ?",
+  "steps": [
+   "Write 3 on the side and 72 inside.",
+   "Tens of 3: count in 30s: 30, 60. Take 60 away. 12 is left.",
+   "Count in 3s to 12: 3, 6, 9, 12. Nothing is left.",
+   "So 20 + 4 = 24. 72 ÷ 3 = 24."
+  ],
+  "why": "We take away the biggest groups of 3 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 3.",
+   "Add the parts on top.",
+   "72 ÷ 3 = 24."
+  ],
+  "answer": "72 ÷ 3 = 24.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "exit-1": {
+  "goal": "We find: 345 ÷ 5 = ?",
+  "steps": [
+   "Write 5 on the side and 345 inside.",
+   "Tens of 5: count in 50s to 300. Take it away. 45 is left.",
+   "Count in 5s to 45: 5, 10, 15 ... 45. Nothing is left.",
+   "So 60 + 9 = 69. 345 ÷ 5 = 69."
+  ],
+  "why": "We take away the biggest groups of 5 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 5.",
+   "Add the parts on top.",
+   "345 ÷ 5 = 69."
+  ],
+  "answer": "345 ÷ 5 = 69.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "youdo-1": {
+  "goal": "We find: 65 ÷ 5 = ?",
+  "steps": [
+   "Write 5 on the side and 65 inside.",
+   "Tens of 5: count in 50s: 50. Take 50 away. 15 is left.",
+   "Count in 5s to 15: 5, 10, 15. Nothing is left.",
+   "So 10 + 3 = 13. 65 ÷ 5 = 13."
+  ],
+  "why": "We take away the biggest groups of 5 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 5.",
+   "Add the parts on top.",
+   "65 ÷ 5 = 13."
+  ],
+  "answer": "65 ÷ 5 = 13."
+ },
+ "youdo-4": {
+  "goal": "We find: 135 ÷ 3 = ?",
+  "steps": [
+   "Write 3 on the side and 135 inside.",
+   "Tens of 3: count in 30s: 30, 60, 90, 120. Take 120 away. 15 is left.",
+   "Count in 3s to 15: 3, 6, 9, 12, 15. Nothing is left.",
+   "So 40 + 5 = 45. 135 ÷ 3 = 45."
+  ],
+  "why": "We take away the biggest groups of 3 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 3.",
+   "Add the parts on top.",
+   "135 ÷ 3 = 45."
+  ],
+  "answer": "135 ÷ 3 = 45."
+ },
+ "youdo-5": {
+  "goal": "We find: 738 ÷ 6 = ?",
+  "steps": [
+   "Write 6 on the side and 738 inside.",
+   "Hundreds of 6: count in 600s: 600. Take 600 away. 138 is left.",
+   "Tens of 6: count in 60s: 60, 120. Take 120 away. 18 is left.",
+   "Count in 6s to 18: 6, 12, 18. Nothing is left.",
+   "So 100 + 20 + 3 = 123. 738 ÷ 6 = 123."
+  ],
+  "why": "We take away the biggest groups of 6 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 6.",
+   "Add the parts on top.",
+   "738 ÷ 6 = 123."
+  ],
+  "answer": "738 ÷ 6 = 123."
+ },
+ "youdo-8": {
+  "goal": "We find: 525 ÷ 5 = ?",
+  "steps": [
+   "Write 5 on the side and 525 inside.",
+   "Hundreds of 5: count in 500s: 500. Take 500 away. 25 is left.",
+   "Count in 5s to 25: 5, 10, 15, 20, 25. Nothing is left.",
+   "So 100 + 5 = 105. 525 ÷ 5 = 105. Check: 5 × 105 = 525."
+  ],
+  "why": "We take away the biggest groups of 5 first. The parts on top add to the answer.",
+  "say": [
+   "Take away big groups of 5.",
+   "Add the parts on top.",
+   "525 ÷ 5 = 105."
+  ],
+  "answer": "525 ÷ 5 = 105."
+ },
  "warm-0": {
   "goal": "We find: 6 × 7 = ?",
   "steps": [

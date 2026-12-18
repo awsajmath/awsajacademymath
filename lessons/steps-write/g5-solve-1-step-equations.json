@@ -1,4 +1,20 @@
 {
+ "warm-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 6 cm and 4 cm. That makes 4 rows of 6 squares.",
+   "4 rows of 6: 6 × 4.",
+   "Count in 6s, 4 jumps: 6, 12, 18.",
+   "So 6 × 4 = 24. The area is 24 square cm."
+  ],
+  "why": "4 rows of 6 squares is 6 × 4. Area counts every square inside.",
+  "say": [
+   "4 rows of 6.",
+   "Count in 6s, 4 jumps.",
+   "The area is 24 square cm."
+  ],
+  "answer": "The area is 24 square cm."
+ },
  "warm-0": {
   "goal": "We find: 56 ÷ 8 = ?",
   "steps": [

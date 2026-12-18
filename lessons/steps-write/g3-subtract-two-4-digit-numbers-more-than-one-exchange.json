@@ -1,4 +1,48 @@
 {
+ "warm-1": {
+  "goal": "We find: the value of the 4 in 347.",
+  "steps": [
+   "Find the 4 in 347.",
+   "The 4 is in the tens column.",
+   "So the 4 is worth 40."
+  ],
+  "why": "The 4 is in the tens column: 4 tens is 40.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "4 tens is 40."
+  ],
+  "answer": "The 4 is worth 40."
+ },
+ "pre-1": {
+  "goal": "We find: 1 hundred = ? tens.",
+  "steps": [
+   "Split 1 hundred into tens. Each strip is 1 ten.",
+   "Count the strips.",
+   "So 1 hundred = 10 tens."
+  ],
+  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "say": [
+   "Split 1 hundred into tens.",
+   "1 hundred = 10 tens."
+  ],
+  "answer": "1 hundred = 10 tens."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "Label every side: 5, 5, 5 and 5 cm.",
+   "Add: 5 + 5 = 10. 10 + 5 = 15.",
+   "So 15 + 5 = 20. The perimeter is 20 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ },
  "warm-0": {
   "goal": "We find: 8 × 4 = ?",
   "steps": [

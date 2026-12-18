@@ -1,4 +1,36 @@
 {
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 6 cm and 4 cm. That makes 4 rows of 6 squares.",
+   "4 rows of 6: 6 × 4.",
+   "Count in 6s, 4 jumps: 6, 12, 18.",
+   "So 6 × 4 = 24. The area is 24 square cm."
+  ],
+  "why": "4 rows of 6 squares is 6 × 4. Area counts every square inside.",
+  "say": [
+   "4 rows of 6.",
+   "Count in 6s, 4 jumps.",
+   "The area is 24 square cm."
+  ],
+  "answer": "The area is 24 square cm."
+ },
+ "pre-2": {
+  "goal": "We find: 0.1 as hundredths.",
+  "steps": [
+   "0.1 is 1 tenth. Think of a hundred square. 1 column is 1 tenth.",
+   "Each small square is 1 hundredth.",
+   "Count the small squares in 1 column.",
+   "So 0.1 = 10 hundredths."
+  ],
+  "why": "10 hundredths fill 1 column, and 1 column is 1 tenth.",
+  "say": [
+   "1 column is 1 tenth.",
+   "Count the small squares.",
+   "1 tenth is 10 hundredths."
+  ],
+  "answer": "1 tenth = 10 hundredths."
+ },
  "warm-0": {
   "goal": "We find: 63 ÷ 7 = ?",
   "steps": [

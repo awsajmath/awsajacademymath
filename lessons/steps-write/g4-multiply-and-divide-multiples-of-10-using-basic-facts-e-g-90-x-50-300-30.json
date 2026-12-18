@@ -17,6 +17,22 @@
   ],
   "answer": "10 × 45 = 450."
  },
+ "warm-1": {
+  "goal": "We find: <, > or = for 45,099 and 45,909.",
+  "steps": [
+   "The ten thousands and thousands are the same. Compare the hundreds: 0 and 9.",
+   "0 is less than 9.",
+   "So write <: 45,099 < 45,909."
+  ],
+  "why": "The first different column decides: 9 hundreds is more than 0 hundreds.",
+  "say": [
+   "Start at the left.",
+   "First different column: the hundreds.",
+   "45,909 is greater than 45,099."
+  ],
+  "answer": "45,099 < 45,909.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
  "warm-0": {
   "goal": "We find: 56 ÷ 8 = ?",
   "steps": [

@@ -13,6 +13,21 @@
   ],
   "answer": "1 liter = 1,000 milliliters."
  },
+ "warm-2": {
+  "goal": "We find: the greatest number, 615, 651 or 156.",
+  "steps": [
+   "Compare the hundreds: 6, 6 and 1.",
+   "615 and 651 have the same hundreds. Compare the tens: 1 and 5.",
+   "So 651 is the greatest. Circle 651."
+  ],
+  "why": "Start at the left. The first column that is different decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "651 is the greatest."
+  ],
+  "answer": "651 is the greatest number."
+ },
  "warm-0": {
   "goal": "We find: 4 × 10 = ?",
   "steps": [

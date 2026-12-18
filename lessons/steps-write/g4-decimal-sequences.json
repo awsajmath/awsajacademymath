@@ -17,6 +17,22 @@
   ],
   "answer": "42 is a multiple of 6."
  },
+ "pre-2": {
+  "goal": "We find: 0.7 as hundredths.",
+  "steps": [
+   "Shade 0.7 on a hundred square: 7 columns.",
+   "Each column is 10 hundredths. Count the small squares in 10s, one column at a time.",
+   "So 0.7 = 70 hundredths."
+  ],
+  "why": "Each tenth is 10 hundredths, so 0.7 is 70 hundredths.",
+  "say": [
+   "Each column is 10 hundredths.",
+   "Count in 10s.",
+   "It is 70 hundredths."
+  ],
+  "answer": "0.7 = 70 hundredths.",
+  "note": "The key reads \"70100\" (70/100 run together); the answer is 70 hundredths, as the card's teaching point says."
+ },
  "warm-0": {
   "goal": "We find: 9 × 7 = ?",
   "steps": [

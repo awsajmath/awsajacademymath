@@ -273,6 +273,22 @@
   ],
   "answer": "The box could be 4 cm, 3 cm and 2 cm: 4 × 3 × 2 = 24."
  },
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 6 cm and 4 cm. That makes 4 rows of 6 squares.",
+   "4 rows of 6: 6 × 4.",
+   "Count in 6s, 4 jumps: 6, 12, 18.",
+   "So 6 × 4 = 24. The area is 24 cm²."
+  ],
+  "why": "4 rows of 6 squares is 6 × 4. Area counts every square inside.",
+  "say": [
+   "4 rows of 6.",
+   "Count in 6s, 4 jumps.",
+   "The area is 24 cm²."
+  ],
+  "answer": "The area is 24 cm²."
+ },
  "warm-0": {
   "goal": "We find: 6 × 4 = ?",
   "steps": [

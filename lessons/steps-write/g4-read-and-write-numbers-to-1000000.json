@@ -13,6 +13,22 @@
   ],
   "answer": "1 meter = 100 centimeters."
  },
+ "pre-2": {
+  "goal": "We find: 4,000 + 10 = ?",
+  "steps": [
+   "4,000 is 4 thousands. 10 is 1 ten.",
+   "There are no hundreds and no ones. Write 0 in those columns.",
+   "Read the digits from the left.",
+   "So 4,000 + 10 = 4,010."
+  ],
+  "why": "Each part is one column's value. Together they make 4,010.",
+  "say": [
+   "Each part in its column.",
+   "The 0 holds the place.",
+   "4,000 + 10 = 4,010."
+  ],
+  "answer": "4,000 + 10 = 4,010."
+ },
  "warm-0": {
   "goal": "We find: 9 × 8 = ?",
   "steps": [

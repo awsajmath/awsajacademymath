@@ -14,6 +14,199 @@
   ],
   "answer": "Yes, 7 is a factor of 42. 7 × 6 = 42."
  },
+ "warm-2": {
+  "goal": "We find: the number for 3 thousands, 4 hundreds, 0 tens, 5 ones.",
+  "steps": [
+   "Thousands: 3. Hundreds: 4. Tens: 0. Ones: 5.",
+   "No tens: write 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 3,405."
+  ],
+  "why": "Each count is the digit in its column: 3 thousands, 4 hundreds, 0 tens and 5 ones is 3,405.",
+  "say": [
+   "Each count in its column.",
+   "The 0 holds the place.",
+   "The number is 3,405."
+  ],
+  "answer": "The number is 3,405."
+ },
+ "pre-0": {
+  "goal": "We find: 14 ÷ 4 = ? r ?",
+  "steps": [
+   "Ring groups of 4: 4, 8, 12.",
+   "The dots left cannot make a group of 4.",
+   "So 3 rings, 2 left over. 14 ÷ 4 = 3 r 2."
+  ],
+  "why": "Each ring is a group of 4. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 4.",
+   "Count the rings.",
+   "Count the dots left.",
+   "14 ÷ 4 = 3 r 2."
+  ],
+  "answer": "14 ÷ 4 = 3 r 2."
+ },
+ "pre-1": {
+  "goal": "We find: 29 ÷ 6 = ? r ?",
+  "steps": [
+   "Ring groups of 6: 6, 12, 18, 24.",
+   "The dots left cannot make a group of 6.",
+   "So 4 rings, 5 left over. 29 ÷ 6 = 4 r 5."
+  ],
+  "why": "Each ring is a group of 6. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 6.",
+   "Count the rings.",
+   "Count the dots left.",
+   "29 ÷ 6 = 4 r 5."
+  ],
+  "answer": "29 ÷ 6 = 4 r 5."
+ },
+ "ido-0": {
+  "goal": "We find: how many cars are needed for 26 children.",
+  "steps": [
+   "Draw 26 dots. Ring 4 at a time.",
+   "Count in 4s as you ring: 4, 8, 12, 16, 20, 24.",
+   "The dots left cannot make a group of 4.",
+   "Do the children left over need a car? Yes. Add 1 more car.",
+   "So 26 ÷ 4 = 6 r 2. Round up: 7 cars."
+  ],
+  "why": "Each ring is a group of 4. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 4.",
+   "Count the rings.",
+   "Count the dots left.",
+   "7 cars are needed."
+  ],
+  "answer": "26 ÷ 4 = 6 r 2. Round up: 7 cars."
+ },
+ "ido-1": {
+  "goal": "We find: how many full boxes 32 muffins make.",
+  "steps": [
+   "Draw 32 dots. Ring 6 at a time.",
+   "Count in 6s as you ring: 6, 12, 18, 24, 30.",
+   "The dots left cannot make a group of 6.",
+   "Do the muffins left over fill a box? No. Do not count them.",
+   "So 32 ÷ 6 = 5 r 2. Drop it: 5 full boxes."
+  ],
+  "why": "Each ring is a group of 6. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 6.",
+   "Count the rings.",
+   "Count the dots left.",
+   "5 full boxes."
+  ],
+  "answer": "32 ÷ 6 = 5 r 2. Drop it: 5 full boxes."
+ },
+ "ido-2": {
+  "goal": "We find: how many stickers are left over.",
+  "steps": [
+   "Draw 4 rows. Deal 30 dots, one to each row in turn.",
+   "Each round uses 4: 4, 8, 12, 16, 20, 24, 28.",
+   "The dots left cannot go round all 4 rows.",
+   "The question asks how many stickers are left over. Read the remainder.",
+   "So 30 ÷ 4 = 7 r 2. The remainder is the answer: 2 stickers."
+  ],
+  "why": "Each round gives every row 1 more. The dots that cannot go round are the remainder.",
+  "say": [
+   "Deal into 4 rows.",
+   "Stop when a round cannot finish.",
+   "Count the dots left.",
+   "2 stickers are left over."
+  ],
+  "answer": "30 ÷ 4 = 7 r 2. The remainder is the answer: 2 stickers."
+ },
+ "youdo-0": {
+  "goal": "We find: how many full boxes 22 eggs make.",
+  "steps": [
+   "Draw 22 dots. Ring 6 at a time.",
+   "Count in 6s as you ring: 6, 12, 18.",
+   "The dots left cannot make a group of 6.",
+   "Do the eggs left over fill a box? No. Do not count them.",
+   "So 22 ÷ 6 = 3 r 4. Drop it: 3 full boxes."
+  ],
+  "why": "Each ring is a group of 6. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 6.",
+   "Count the rings.",
+   "Count the dots left.",
+   "3 full boxes."
+  ],
+  "answer": "22 ÷ 6 = 3 r 4. Drop it: 3 full boxes."
+ },
+ "youdo-1": {
+  "goal": "We find: how many tents are needed for 17 children.",
+  "steps": [
+   "Draw 17 dots. Ring 3 at a time.",
+   "Count in 3s as you ring: 3, 6, 9, 12, 15.",
+   "The dots left cannot make a group of 3.",
+   "Do the children left over need a tent? Yes. Add 1 more tent.",
+   "So 17 ÷ 3 = 5 r 2. Round up: 6 tents."
+  ],
+  "why": "Each ring is a group of 3. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 3.",
+   "Count the rings.",
+   "Count the dots left.",
+   "6 tents are needed."
+  ],
+  "answer": "17 ÷ 3 = 5 r 2. Round up: 6 tents."
+ },
+ "exit-0": {
+  "goal": "We find: how many tables are needed for 51 people.",
+  "steps": [
+   "Draw 51 dots. Ring 6 at a time.",
+   "Count in 6s as you ring: 6, 12, 18 ... 48.",
+   "The dots left cannot make a group of 6.",
+   "Do the people left over need a table? Yes. Add 1 more table.",
+   "So 51 ÷ 6 = 8 r 3. Round up: 9 tables."
+  ],
+  "why": "Each ring is a group of 6. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 6.",
+   "Count the rings.",
+   "Count the dots left.",
+   "9 tables are needed."
+  ],
+  "answer": "51 ÷ 6 = 8 r 3. Round up: 9 tables.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "youdo-2": {
+  "goal": "We find: how many pencils are left over.",
+  "steps": [
+   "Draw 4 rows. Deal 25 dots, one to each row in turn.",
+   "Each round uses 4: 4, 8, 12, 16, 20, 24.",
+   "The dots left cannot go round all 4 rows.",
+   "The question asks how many pencils are left over. Read the remainder.",
+   "So 25 ÷ 4 = 6 r 1. The remainder is the answer: 1 pencil."
+  ],
+  "why": "Each round gives every row 1 more. The dots that cannot go round are the remainder.",
+  "say": [
+   "Deal into 4 rows.",
+   "Stop when a round cannot finish.",
+   "Count the dots left.",
+   "1 pencil is left over."
+  ],
+  "answer": "25 ÷ 4 = 6 r 1. The remainder is the answer: 1 pencil."
+ },
+ "youdo-4": {
+  "goal": "We find: how many boat trips are needed for 60 people.",
+  "steps": [
+   "Draw a number line from 0 to 60.",
+   "Jump 8 at a time: 8, 16, 24, 32, 40, 48, 56.",
+   "The next jump, 64, passes 60. The gap from 56 to 60 is left over.",
+   "Do the people left over need a trip? Yes. Add 1 more trip.",
+   "So 60 ÷ 8 = 7 r 4. Round up: 8 trips."
+  ],
+  "why": "Each jump is a group of 8. The gap at the end is the remainder.",
+  "say": [
+   "Jump 8 at a time.",
+   "Stop before you pass 60.",
+   "Count the jumps.",
+   "8 trips are needed."
+  ],
+  "answer": "60 ÷ 8 = 7 r 4. Round up: 8 trips."
+ },
  "warm-0": {
   "goal": "We find: 56 ÷ 7 = ?",
   "steps": [

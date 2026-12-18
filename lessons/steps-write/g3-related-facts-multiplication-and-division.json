@@ -32,17 +32,16 @@
   "answer": "49 + 32 is about 80."
  },
  "warm-2": {
-  "goal": "We find: the area of 4 rows of 6 squares.",
+  "goal": "We find: the area of the rectangle.",
   "steps": [
-   "Count the rows: 4.",
-   "Count the squares in a row: 6.",
-   "Count in 6s, 4 times: 6, 12, 18, 24.",
-   "So the area is 24 square units."
+   "4 rows of 6: 4 × 6.",
+   "Count in 6s, 4 jumps: 6, 12, 18.",
+   "So 4 × 6 = 24. The area is 24 square units."
   ],
-  "why": "4 rows of 6 squares cover 24 squares.",
+  "why": "4 rows of 6 squares is 4 × 6. Area counts every square inside.",
   "say": [
-   "4 rows of 6 squares.",
-   "6, 12, 18, 24.",
+   "4 rows of 6.",
+   "Count in 6s, 4 jumps.",
    "The area is 24 square units."
   ],
   "answer": "The area is 24 square units."
@@ -320,6 +319,19 @@
    "420 ÷ 6 = 70."
   ],
   "answer": "420 ÷ 6 = 70."
+ },
+ "pre-1": {
+  "goal": "We find: how many hundreds are in 300.",
+  "steps": [
+   "Say 300. Find the hundreds digit.",
+   "So there are 3 hundreds in 300."
+  ],
+  "why": "The hundreds digit tells how many hundreds.",
+  "say": [
+   "Find the hundreds digit.",
+   "There are 3 hundreds in 300."
+  ],
+  "answer": "There are 3 hundreds in 300."
  },
  "wedo-2": {
   "goal": "We decide: is Joud right that 12 ÷ 3 = 4, so 12 ÷ 30 = 40?",

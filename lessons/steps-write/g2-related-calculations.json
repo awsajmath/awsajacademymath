@@ -14,6 +14,20 @@
   ],
   "answer": "6 tens is 60."
  },
+ "warm-2": {
+  "goal": "We find: 10 tens = ?",
+  "steps": [
+   "Count in 10s, 1 ten at a time.",
+   "Stop at the 10th ten.",
+   "So 10 tens = 100."
+  ],
+  "why": "10 tens fill the next column: 10 tens is 1 hundred.",
+  "say": [
+   "Count in 10s.",
+   "10 tens = 100."
+  ],
+  "answer": "10 tens = 100."
+ },
  "warm-0": {
   "goal": "We find: 4 × 5 = ?",
   "steps": [

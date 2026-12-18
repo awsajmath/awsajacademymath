@@ -48,6 +48,20 @@
   ],
   "answer": "The total is 40 dh."
  },
+ "pre-1": {
+  "goal": "We find: 13 tens = ? hundred + ? tens.",
+  "steps": [
+   "Ring a group of 10 tens. The ring is a hundred.",
+   "Count the rings, then the tens left.",
+   "So 13 tens = 1 hundred + 3 tens."
+  ],
+  "why": "10 tens make 1 hundred. 13 tens is 10 tens and 3 more.",
+  "say": [
+   "10 tens make 1 hundred.",
+   "1 hundred and 3 tens."
+  ],
+  "answer": "13 tens = 1 hundred + 3 tens."
+ },
  "warm-1": {
   "goal": "We find: 5 × 6 = ?",
   "steps": [

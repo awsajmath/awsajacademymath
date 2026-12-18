@@ -16,17 +16,15 @@
   "answer": "50 − 20 = 30."
  },
  "warm-1": {
-  "goal": "We find: the number with 1 hundred, 4 tens, 9 ones.",
+  "goal": "We find: the number for 1 hundred, 4 tens, 9 ones.",
   "steps": [
-   "1 hundred is 100.",
-   "4 tens: count on 110, 120, 130, 140.",
-   "9 ones: count on 141, 142, 143, 144, 145, 146, 147, 148, 149.",
+   "Hundreds: 1. Tens: 4. Ones: 9.",
+   "Read the digits from the left.",
    "So the number is 149."
   ],
-  "why": "1 is in the hundreds, 4 in the tens, 9 in the ones.",
+  "why": "Each count is the digit in its column: 1 hundred, 4 tens and 9 ones is 149.",
   "say": [
-   "1 hundred is 100.",
-   "4 tens, 9 ones.",
+   "Each count in its column.",
    "The number is 149."
   ],
   "answer": "The number is 149."

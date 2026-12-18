@@ -14,6 +14,22 @@
   ],
   "answer": "Half of 42 = 21."
  },
+ "warm-1": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 7 cm and 4 cm. That makes 4 rows of 7 squares.",
+   "4 rows of 7: 7 × 4.",
+   "Count in 7s, 4 jumps: 7, 14, 21.",
+   "So 7 × 4 = 28. The area is 28 square cm."
+  ],
+  "why": "4 rows of 7 squares is 7 × 4. Area counts every square inside.",
+  "say": [
+   "4 rows of 7.",
+   "Count in 7s, 4 jumps.",
+   "The area is 28 square cm."
+  ],
+  "answer": "The area is 28 square cm."
+ },
  "warm-0": {
   "goal": "We find: 8 × 12 = ?",
   "steps": [

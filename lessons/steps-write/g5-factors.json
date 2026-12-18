@@ -303,6 +303,22 @@
   ],
   "answer": "Eman's number is 23."
  },
+ "warm-0": {
+  "goal": "We find: 4,000 + 300 + 6 = ?",
+  "steps": [
+   "4,000 is 4 thousands. 300 is 3 hundreds. 6 is 6 ones.",
+   "There are no tens. Write 0 in that column.",
+   "Read the digits from the left.",
+   "So 4,000 + 300 + 6 = 4,306."
+  ],
+  "why": "Each part is one column's value. Together they make 4,306.",
+  "say": [
+   "Each part in its column.",
+   "The 0 holds the place.",
+   "4,000 + 300 + 6 = 4,306."
+  ],
+  "answer": "4,000 + 300 + 6 = 4,306."
+ },
  "pre-0": {
   "goal": "We find: 3 × 8 = ?",
   "steps": [

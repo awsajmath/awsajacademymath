@@ -276,6 +276,36 @@
   ],
   "answer": "3 eighths (3/8) is shaded."
  },
+ "pre-2": {
+  "goal": "We find: the value of the 7 in 376.",
+  "steps": [
+   "Find the 7 in 376.",
+   "The 7 is in the tens column.",
+   "So the 7 is worth 70."
+  ],
+  "why": "The 7 is in the tens column: 7 tens is 70.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "7 tens is 70."
+  ],
+  "answer": "The 7 is worth 70."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "Label every side: 6, 6, 6 and 6 cm.",
+   "Add: 6 + 6 = 12. 12 + 6 = 18.",
+   "So 18 + 6 = 24. The perimeter is 24 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm."
+ },
  "warm-0": {
   "goal": "We find: 8 × 7 = ?",
   "steps": [

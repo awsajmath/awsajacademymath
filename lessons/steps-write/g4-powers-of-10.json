@@ -332,6 +332,22 @@
   ],
   "answer": "The school buys 3,000 pencils."
  },
+ "warm-2": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides. Each side is 6 cm.",
+   "4 sides of 6 cm: 4 × 6.",
+   "Count in 6s, 4 jumps: 6, 12, 18.",
+   "So 4 × 6 = 24. The perimeter is 24 cm."
+  ],
+  "why": "All 4 sides are the same length. 4 sides of 6 is 4 × 6.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 6s, 4 jumps.",
+   "The perimeter is 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm."
+ },
  "warm-0": {
   "goal": "We find: 48 ÷ 6 = ?",
   "steps": [

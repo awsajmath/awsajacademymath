@@ -236,18 +236,18 @@
  "youdo-3": {
   "goal": "We find: the number for each number name.",
   "steps": [
-   "One hundred twelve is 100 and 12: 112.",
-   "One hundred twenty is 100 and 20: 120.",
-   "One hundred five is 100 and 5. No tens: 105.",
+   "One hundred twelve: 1 hundred. \"Twelve\" goes over the tens and ones together.",
+   "One hundred twenty: 1 hundred. \"Twenty\" is 2 tens. No ones: write 0.",
+   "One hundred five: 1 hundred. No tens: write 0. \"Five\" is 5 ones.",
    "So one hundred twelve: 112. One hundred twenty: 120. One hundred five: 105."
   ],
-  "why": "Each number has 1 hundred, then its tens and ones.",
+  "why": "Each part of the name goes over its column. A column with no part gets a 0.",
   "say": [
-   "One hundred twelve is 112.",
-   "One hundred twenty is 120.",
-   "One hundred five is 105."
+   "Hundred goes in the hundreds.",
+   "Twelve fills the tens and ones.",
+   "No part? Write 0."
   ],
-  "answer": "The numbers are 112, 120 and 105."
+  "answer": "112, 120 and 105."
  },
  "youdo-4": {
   "goal": "We find: the missing numbers when we count back from 120.",

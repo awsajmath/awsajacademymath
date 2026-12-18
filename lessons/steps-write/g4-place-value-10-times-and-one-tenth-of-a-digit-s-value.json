@@ -52,6 +52,51 @@
   ],
   "answer": "900 ÷ 10 = 90."
  },
+ "pre-0": {
+  "goal": "We find: the value of the 4 in 3,482.",
+  "steps": [
+   "Find the 4 in 3,482.",
+   "The 4 is in the hundreds column.",
+   "So the 4 is worth 400."
+  ],
+  "why": "The 4 is in the hundreds column: 4 hundreds is 400.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "4 hundreds is 400."
+  ],
+  "answer": "The 4 is worth 400."
+ },
+ "pre-1": {
+  "goal": "We find: how many tens make 1 hundred.",
+  "steps": [
+   "Split 1 hundred into tens. Each strip is 1 ten.",
+   "Count the strips.",
+   "So 10 tens make 1 hundred."
+  ],
+  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "say": [
+   "Split 1 hundred into tens.",
+   "10 tens make 1 hundred."
+  ],
+  "answer": "10 tens make 1 hundred."
+ },
+ "warm-3": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 9, 4, 9 and 4 cm.",
+   "Add: 9 + 4 = 13. 13 + 9 = 22.",
+   "So 22 + 4 = 26. The perimeter is 26 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 26 cm."
+  ],
+  "answer": "The perimeter is 26 cm.",
+  "note": "The side lengths are only in the card's picture."
+ },
  "warm-0": {
   "goal": "We find: 7 × 9 = ?",
   "steps": [

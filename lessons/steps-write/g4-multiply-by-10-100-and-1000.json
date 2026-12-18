@@ -298,6 +298,21 @@
   ],
   "answer": "1 ten = 10 ones."
  },
+ "pre-2": {
+  "goal": "We find: the value of the 4 in 3,470.",
+  "steps": [
+   "Find the 4 in 3,470.",
+   "The 4 is in the hundreds column.",
+   "So the 4 is worth 400."
+  ],
+  "why": "The 4 is in the hundreds column: 4 hundreds is 400.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "4 hundreds is 400."
+  ],
+  "answer": "The 4 is worth 400."
+ },
  "warm-0": {
   "goal": "We find: 8 × 6 = ?",
   "steps": [

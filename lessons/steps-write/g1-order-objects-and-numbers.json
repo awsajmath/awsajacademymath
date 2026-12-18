@@ -29,5 +29,166 @@
    "1 fourth is shaded."
   ],
   "answer": "1 fourth (quarter) is shaded."
+ },
+ "pre-0": {
+  "goal": "We find: the smaller number, 45 or 54.",
+  "steps": [
+   "Compare the tens: 4 and 5.",
+   "4 is less than 5.",
+   "So 45 is smaller. Circle 45."
+  ],
+  "why": "The first different column decides: 5 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "45 is smaller."
+  ],
+  "answer": "45 is the smaller number."
+ },
+ "pre-1": {
+  "goal": "We find: the greater number, 38 or 83.",
+  "steps": [
+   "Compare the tens: 3 and 8.",
+   "3 is less than 8.",
+   "So 83 is greater. Circle 83."
+  ],
+  "why": "The first different column decides: 8 tens is more than 3 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "83 is greater."
+  ],
+  "answer": "83 is the greater number."
+ },
+ "ido-2": {
+  "goal": "We find: the numbers in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The tens are the same. Compare the ones: 9, 5 and 7.",
+   "So 45 < 47 < 49."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "45 < 47 < 49."
+ },
+ "wedo-2": {
+  "goal": "We find: 87, 78 and 83 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 8, 7 and 8.",
+   "87 and 83 have the same tens. Compare the ones: 7 and 3.",
+   "So the order is 78, 83, 87."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 78, 83, 87.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "wedo-4": {
+  "goal": "We find: 57, 12, 49, 75 and 59 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 5, 1, 4, 7 and 5.",
+   "57 and 59 have the same tens. Compare the ones: 7 and 9.",
+   "So the order is 12, 49, 57, 59, 75."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 12, 49, 57, 59, 75.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "exit-0": {
+  "goal": "We find: 73, 37 and 70 in order, greatest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 7, 3 and 7.",
+   "73 and 70 have the same tens. Compare the ones: 3 and 0.",
+   "So the order is 73, 70, 37."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 73, 70, 37.",
+  "note": "Answer key is empty; the answer is worked out from the card numbers."
+ },
+ "exit-1": {
+  "goal": "We find: 58, 85 and 8 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "8 has no tens. Compare the tens: 5 and 8.",
+   "So the order is 8, 58, 85."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 8, 58, 85.",
+  "note": "Answer key is empty; the answer is worked out from the card numbers."
+ },
+ "youdo-4": {
+  "goal": "We find: 50, 15 and 35 in order, greatest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "Compare the tens: 5, 1 and 3.",
+   "So the order is 50, 35, 15."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 50, 35, 15.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "youdo-5": {
+  "goal": "We find: 68, 61 and 64 in order, greatest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The tens are the same. Compare the ones: 8, 1 and 4.",
+   "So the order is 68, 64, 61."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 68, 64, 61.",
+  "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "youdo-7": {
+  "goal": "We find: 31, 42, 29, 36 and 9 in order, smallest first.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "9 has no tens. Compare the tens: 3, 4, 2 and 3.",
+   "31 and 36 have the same tens. Compare the ones: 1 and 6.",
+   "So the order is 9, 29, 31, 36, 42."
+  ],
+  "why": "Start at the left. When the digits are the same, go to the next column.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Same digits? Go to the next column."
+  ],
+  "answer": "The order is 9, 29, 31, 36, 42.",
+  "note": "Some numbers are only in the card picture or choice chips."
  }
 }

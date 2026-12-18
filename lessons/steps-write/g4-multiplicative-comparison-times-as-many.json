@@ -1,4 +1,19 @@
 {
+ "warm-3": {
+  "goal": "We find: the value of the 3 in 6,305.",
+  "steps": [
+   "Find the 3 in 6,305.",
+   "The 3 is in the hundreds column.",
+   "So the 3 is worth 300."
+  ],
+  "why": "The 3 is in the hundreds column: 3 hundreds is 300.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "3 hundreds is 300."
+  ],
+  "answer": "The 3 is worth 300."
+ },
  "warm-0": {
   "goal": "We find: 6 × 8 = ?",
   "steps": [

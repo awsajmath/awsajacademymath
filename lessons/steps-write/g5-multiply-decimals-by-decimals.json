@@ -1,4 +1,36 @@
 {
+ "warm-3": {
+  "goal": "We find: the area of the rectangle.",
+  "steps": [
+   "The sides are 8 m and 6 m. That makes 6 rows of 8 squares.",
+   "6 rows of 8: 8 × 6.",
+   "Count in 8s, 6 jumps: 8, 16, 24, 32, 40.",
+   "So 8 × 6 = 48. The area is 48 m²."
+  ],
+  "why": "6 rows of 8 squares is 8 × 6. Area counts every square inside.",
+  "say": [
+   "6 rows of 8.",
+   "Count in 8s, 6 jumps.",
+   "The area is 48 m²."
+  ],
+  "answer": "The area is 48 m²."
+ },
+ "pre-1": {
+  "goal": "We find: 12 hundredths as a decimal.",
+  "steps": [
+   "10 hundredths make 1 tenth. 12 hundredths is 1 tenth and 2 hundredths.",
+   "Write 1 in the tenths and 2 in the hundredths.",
+   "No ones: write 0 in the ones. Put the decimal point after the ones.",
+   "So 12 hundredths = 0.12."
+  ],
+  "why": "10 hundredths make 1 tenth, so 12 hundredths is 1 tenth and 2 hundredths.",
+  "say": [
+   "10 hundredths make 1 tenth.",
+   "1 tenth and 2 hundredths.",
+   "It is 0.12."
+  ],
+  "answer": "12 hundredths = 0.12."
+ },
  "warm-0": {
   "goal": "We find: 6 × 7 = ?",
   "steps": [

@@ -16,6 +16,20 @@
   ],
   "answer": "90 − 40 = 50."
  },
+ "pre-1": {
+  "goal": "We find: the missing part in 537 = 400 + ? + 7.",
+  "steps": [
+   "400 uses 4 of the 5 hundreds. Exchange the last one for 10 tens.",
+   "10 tens and 3 tens make 13 tens.",
+   "So 537 = 400 + 130 + 7."
+  ],
+  "why": "1 hundred is the same as 10 tens. The parts change, the whole stays the same.",
+  "say": [
+   "Exchange 1 hundred for 10 tens.",
+   "Now 13 tens."
+  ],
+  "answer": "The missing part is 130. 537 = 400 + 130 + 7."
+ },
  "warm-1": {
   "goal": "We find: 10 × 6 = ?",
   "steps": [

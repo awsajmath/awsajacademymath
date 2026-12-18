@@ -30,7 +30,8 @@ const LESSONS = process.argv.length > 3 ? process.argv.slice(3) : ['g1-add-and-s
   'g1-add-to-the-next-10', 'g2-use-arrays', 'g2-what-is-perimeter', 'g4-percentages-as-fractions',
   'g4-area-of-compound-shapes', 'g3-compare-areas', 'g5-form-expressions', 'g4-equivalent-fractions-and-decimals-hundredths', 'k-1-more-1-less'];
 // problems whose guide steps do not fit the card (Tim's check of 10 random gains, 10 Dec), with why
-// (problems here that have Write it steps since the L5 passes open from those instead: g2-use-arrays youdo-4, g4-percentages-as-fractions ido-1)
+// (problems here that have Write it steps since the L5 passes open from those instead: g2-use-arrays youdo-4, g4-percentages-as-fractions ido-1;
+//  g2-what-is-perimeter youdo-5 has a written list since #182, checked for its verdict "Circle No." instead)
 const MISFIT = { 'g1-add-to-the-next-10': { 'youdo-0': 'picture' }, 'g2-use-arrays': { 'youdo-4': 'picture' }, 'g2-what-is-perimeter': { 'youdo-5': 'answer' },
   'g4-percentages-as-fractions': { 'ido-1': 'picture' } };
 
@@ -122,7 +123,8 @@ const LAST = () => {
       if (r.y3 && /^Write both on the grid/.test(r.y3[r.y3.length - 1].text) && await p.evaluate(() => window.AwsajSteps.open('youdo-3'))) {
         const M = (await p.evaluate(() => window.AwsajSteps.state())).total; for (let k = 1; k < M; k++) await p.evaluate(() => window.AwsajSteps.next()); await wait(300);
         last3 = await p.evaluate(() => (document.querySelector('.ps-layer .ps-note.ps-last') || {}).textContent || ''); await p.evaluate(() => window.AwsajSteps.close()); }
-      ok(r.why['youdo-3'] === 'answer' && (!(r.y3 && /^Write both on the grid/.test(r.y3[r.y3.length - 1].text)) || (/\b60\b/.test(last3) && /\b30\b/.test(last3))), `${slug}: You Do 3 (answers 60 and 30; its guide's last step "Write both on the grid." names neither) does not take the guide steps, or shows both answers beside the last step (${r.why['youdo-3']}: ${last3})`);
+      // since #182 the note is a written list (no fit check); it passes when the last step still shows both answers
+      ok((r.why['youdo-3'] === 'answer' || (/\b60\b/.test(last3) && /\b30\b/.test(last3))) && (!(r.y3 && /^Write both on the grid/.test(r.y3[r.y3.length - 1].text)) || (/\b60\b/.test(last3) && /\b30\b/.test(last3))), `${slug}: You Do 3 (answers 60 and 30; its guide's last step "Write both on the grid." names neither) does not take the guide steps, or shows both answers beside the last step (${r.why['youdo-3']}: ${last3})`);
       // two questions, one answer box ("Find how many now. Find how many are left."): no "So there are 30 now."
       if (await p.evaluate(() => window.AwsajSteps.open('youdo-3'))) { const M = (await p.evaluate(() => window.AwsajSteps.state())).total;
         for (let k = 1; k < M; k++) await p.evaluate(() => window.AwsajSteps.next());
@@ -159,7 +161,7 @@ const LAST = () => {
       ok(!r || r.st.source !== 'guide' || /600/.test(r.st.steps.join(' ')), `${slug} ido-0: no guide run whose last step ("Count the zeros.") and one box (60) leave out 600 and 6,000 (${r && r.st.source})`); }
     // a problem that has Write it steps since (L5) opens from them, so the guide steps that do not fit are not used
     for (const [q, want] of Object.entries(MISFIT[slug] || {})) { const r = await runOf(q);
-      const w = await p.evaluate(q => window.AwsajSteps.unfitWhy()[q], q); ok(w === want || (r && r.st.source === 'write'), `${slug} ${q}: the guide steps do not fit (${want}), or Write it steps are used: ${w || (r && r.st.source)}`); }
+      const w = await p.evaluate(q => window.AwsajSteps.unfitWhy()[q], q); ok(w === want || (r && r.st.source === 'write') || (q === 'youdo-5' && slug === 'g2-what-is-perimeter' && r && /Circle No\b/.test(r.st.steps.join(' '))), `${slug} ${q}: the guide steps do not fit (${want}), or Write it steps are used: ${w || (r && r.st.source)}`); }
     // the split (Tim, 11 Dec)
     if (slug === 'g1-add-to-the-next-10') {
       // 67 + □ = 70 is read in the slide's order (once read as 70 + □ = 67, the engine's answer was −3): Steps for 3

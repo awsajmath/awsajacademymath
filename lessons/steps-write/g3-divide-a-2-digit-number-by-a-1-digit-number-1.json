@@ -45,6 +45,254 @@
   ],
   "answer": "1 ten = 10 ones."
  },
+ "warm-1": {
+  "goal": "We find: the number for 3 hundreds, 4 tens, 2 ones.",
+  "steps": [
+   "Hundreds: 3. Tens: 4. Ones: 2.",
+   "Read the digits from the left.",
+   "So the number is 342."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 4 tens and 2 ones is 342.",
+  "say": [
+   "Each count in its column.",
+   "The number is 342."
+  ],
+  "answer": "The number is 342."
+ },
+ "pre-1": {
+  "goal": "We find: 80 ÷ 4 = ?",
+  "steps": [
+   "8 tens into 4 rows: 2 tens in each row.",
+   "So 80 ÷ 4 = 20."
+  ],
+  "why": "8 tens shared into 4 rows gives 2 tens in each row.",
+  "say": [
+   "Share the biggest place first.",
+   "Read one row.",
+   "80 ÷ 4 = 20."
+  ],
+  "answer": "80 ÷ 4 = 20."
+ },
+ "ido-0": {
+  "goal": "We find: 84 ÷ 4 = ?",
+  "steps": [
+   "Share the 8 tens into 4 rows: 2 tens in each row.",
+   "Share the 4 ones into 4 rows: 1 one in each row.",
+   "So one row is 2 tens and 1 one. 84 ÷ 4 = 21."
+  ],
+  "why": "We share the tens first, then the ones. Every row gets the same.",
+  "say": [
+   "Share the tens first.",
+   "Read one row.",
+   "84 ÷ 4 = 21."
+  ],
+  "answer": "84 ÷ 4 = 21."
+ },
+ "ido-1": {
+  "goal": "We find: 96 ÷ 4 = ?",
+  "steps": [
+   "Share the 9 tens into 4 rows: 2 tens in each row. 1 ten is left.",
+   "Exchange the 1 ten for 10 ones. Now there are 16 ones.",
+   "Share the 16 ones into 4 rows: 4 ones in each row.",
+   "So one row is 2 tens and 4 ones. 96 ÷ 4 = 24."
+  ],
+  "why": "We share the tens first. The ten left is exchanged for 10 ones, then we share the ones.",
+  "say": [
+   "Share the tens first.",
+   "Exchange the tens left.",
+   "Read one row.",
+   "96 ÷ 4 = 24."
+  ],
+  "answer": "96 ÷ 4 = 24."
+ },
+ "ido-2": {
+  "goal": "We find: 51 ÷ 3 = ?",
+  "steps": [
+   "51 has 5 tens. Count in 3s up to 5: 3. One part is 30.",
+   "The last part is 51 − 30 = 21.",
+   "30 is 3 tens. Share them into 3 groups.",
+   "21 ÷ 3: count in 3s to 21: 3, 6, 9, 12, 15, 18, 21.",
+   "So 30 ÷ 3 = 10 and 21 ÷ 3 = 7. 51 ÷ 3 = 10 + 7 = 17."
+  ],
+  "why": "We split 51 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "51 ÷ 3 = 17."
+  ],
+  "answer": "51 ÷ 3 = 17."
+ },
+ "wedo-0": {
+  "goal": "We find: 66 ÷ 3 = ?",
+  "steps": [
+   "Share the 6 tens into 3 rows: 2 tens in each row.",
+   "Share the 6 ones into 3 rows: 2 ones in each row.",
+   "So one row is 2 tens and 2 ones. 66 ÷ 3 = 22."
+  ],
+  "why": "We share the tens first, then the ones. Every row gets the same.",
+  "say": [
+   "Share the tens first.",
+   "Read one row.",
+   "66 ÷ 3 = 22."
+  ],
+  "answer": "66 ÷ 3 = 22."
+ },
+ "wedo-2": {
+  "goal": "We find: 57 ÷ 3 = ?",
+  "steps": [
+   "30 is 3 tens. Share them into 3 groups.",
+   "27 ÷ 3: count in 3s to 27: 3, 6, 9 ... 27.",
+   "So 30 ÷ 3 = 10 and 27 ÷ 3 = 9. 57 ÷ 3 = 10 + 9 = 19."
+  ],
+  "why": "We split 57 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "57 ÷ 3 = 19."
+  ],
+  "answer": "57 ÷ 3 = 19."
+ },
+ "wedo-3": {
+  "goal": "We find: 68 ÷ 4 = ?",
+  "steps": [
+   "60 is 6 tens. Share 4 of the tens into 4 groups.",
+   "Exchange the 2 tens left: now 20 ones. Count in 4s to 20.",
+   "8 ÷ 4: count in 4s to 8: 4, 8.",
+   "So 60 ÷ 4 = 15 and 8 ÷ 4 = 2. 68 ÷ 4 = 15 + 2 = 17."
+  ],
+  "why": "We split 68 into parts that 4 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 4.",
+   "Add the answers.",
+   "68 ÷ 4 = 17."
+  ],
+  "answer": "68 ÷ 4 = 17."
+ },
+ "youdo-0": {
+  "goal": "We find: 86 ÷ 2 = ?",
+  "steps": [
+   "86 is 80 and 6.",
+   "80 is 8 tens. Count in 2s to 8: 2, 4, 6, 8.",
+   "6 ÷ 2: count in 2s to 6: 2, 4, 6.",
+   "So 80 ÷ 2 = 40 and 6 ÷ 2 = 3. 86 ÷ 2 = 40 + 3 = 43."
+  ],
+  "why": "We split 86 into parts that 2 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 2.",
+   "Add the answers.",
+   "86 ÷ 2 = 43."
+  ],
+  "answer": "86 ÷ 2 = 43."
+ },
+ "youdo-2": {
+  "goal": "We find: 69 ÷ 3 = ?",
+  "steps": [
+   "69 is 60 and 9.",
+   "60 is 6 tens. Count in 3s to 6: 3, 6.",
+   "9 ÷ 3: count in 3s to 9: 3, 6, 9.",
+   "So 60 ÷ 3 = 20 and 9 ÷ 3 = 3. 69 ÷ 3 = 20 + 3 = 23."
+  ],
+  "why": "We split 69 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "69 ÷ 3 = 23."
+  ],
+  "answer": "69 ÷ 3 = 23."
+ },
+ "youdo-3": {
+  "goal": "We find: 72 ÷ 3 = ?",
+  "steps": [
+   "72 has 7 tens. Count in 3s up to 7: 3, 6. One part is 60.",
+   "The last part is 72 − 60 = 12.",
+   "60 is 6 tens. Count in 3s to 6: 3, 6.",
+   "12 ÷ 3: count in 3s to 12: 3, 6, 9, 12.",
+   "So 60 ÷ 3 = 20 and 12 ÷ 3 = 4. 72 ÷ 3 = 20 + 4 = 24."
+  ],
+  "why": "We split 72 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "72 ÷ 3 = 24."
+  ],
+  "answer": "72 ÷ 3 = 24."
+ },
+ "youdo-4": {
+  "goal": "We find: 92 ÷ 4 = ?",
+  "steps": [
+   "Share the 9 tens into 4 rows: 2 tens in each row. 1 ten is left.",
+   "Exchange the 1 ten for 10 ones. Now there are 12 ones.",
+   "Share the 12 ones into 4 rows: 3 ones in each row.",
+   "So one row is 2 tens and 3 ones. 92 ÷ 4 = 23."
+  ],
+  "why": "We share the tens first. The ten left is exchanged for 10 ones, then we share the ones.",
+  "say": [
+   "Share the tens first.",
+   "Exchange the tens left.",
+   "Read one row.",
+   "92 ÷ 4 = 23."
+  ],
+  "answer": "92 ÷ 4 = 23."
+ },
+ "exit-0": {
+  "goal": "We find: 63 ÷ 3 = ?",
+  "steps": [
+   "63 is 60 and 3.",
+   "60 is 6 tens. Count in 3s to 6: 3, 6.",
+   "3 ones: share them into 3 groups.",
+   "So 60 ÷ 3 = 20 and 3 ÷ 3 = 1. 63 ÷ 3 = 20 + 1 = 21."
+  ],
+  "why": "We split 63 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "63 ÷ 3 = 21."
+  ],
+  "answer": "63 ÷ 3 = 21.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "youdo-5": {
+  "goal": "We find: how many beads each friend gets.",
+  "steps": [
+   "Share the 8 tens into 6 rows: 1 ten in each row. 2 tens are left.",
+   "Exchange the 2 tens for 20 ones. Now there are 24 ones.",
+   "Share the 24 ones into 6 rows: 4 ones in each row.",
+   "So 84 ÷ 6 = 14. Each friend gets 14 beads."
+  ],
+  "why": "We share the tens first. The tens left are exchanged for ones, then we share the ones.",
+  "say": [
+   "Share the tens first.",
+   "Exchange the tens left.",
+   "Read one row.",
+   "Each friend gets 14 beads."
+  ],
+  "answer": "84 ÷ 6 = 14. Each friend gets 14 beads."
+ },
+ "exit-1": {
+  "goal": "We find: 54 ÷ 3 = ?",
+  "steps": [
+   "54 has 5 tens. Count in 3s up to 5: 3. One part is 30.",
+   "The last part is 54 − 30 = 24.",
+   "30 is 3 tens. Share them into 3 groups.",
+   "24 ÷ 3: count in 3s to 24: 3, 6, 9 ... 24.",
+   "So 30 ÷ 3 = 10 and 24 ÷ 3 = 8. 54 ÷ 3 = 10 + 8 = 18."
+  ],
+  "why": "We split 54 into parts that 3 divides. We divide each part, then add the answers.",
+  "say": [
+   "Split into parts.",
+   "Divide each part by 3.",
+   "Add the answers.",
+   "54 ÷ 3 = 18."
+  ],
+  "answer": "54 ÷ 3 = 18."
+ },
  "youdo-1": {
   "goal": "We find: 48 ÷ 4 by reading one row.",
   "steps": [

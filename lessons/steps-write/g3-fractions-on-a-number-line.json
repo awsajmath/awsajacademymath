@@ -1,4 +1,19 @@
 {
+ "warm-3": {
+  "goal": "We find: the greater number, 389 or 398.",
+  "steps": [
+   "The hundreds are the same. Compare the tens: 8 and 9.",
+   "8 is less than 9.",
+   "So 398 is greater. Circle 398."
+  ],
+  "why": "The first different column decides: 9 tens is more than 8 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "398 is greater."
+  ],
+  "answer": "398 is the greater number."
+ },
  "warm-0": {
   "goal": "We find: 10 × 6 = ?",
   "steps": [

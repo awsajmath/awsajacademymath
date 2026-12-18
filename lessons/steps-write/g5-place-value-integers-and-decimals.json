@@ -14,6 +14,249 @@
   ],
   "answer": "4 tens is 40."
  },
+ "warm-1": {
+  "goal": "We find: 3,120 ÷ 4 = ?",
+  "steps": [
+   "3 is less than 4: start with 31.",
+   "31 ÷ 4 = 7 r 3. Exchange: 3 small before the next digit. 32 ÷ 4 = 8.",
+   "0 ÷ 4 = 0.",
+   "So 3,120 ÷ 4 = 780."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "3,120 ÷ 4 = 780."
+  ],
+  "answer": "3,120 ÷ 4 = 780."
+ },
+ "pre-0": {
+  "goal": "We find: 0.6 as hundredths.",
+  "steps": [
+   "Shade 0.6 on a hundred square: 6 columns.",
+   "Each column is 10 hundredths. Count the small squares in 10s, one column at a time.",
+   "So 0.6 = 60 hundredths."
+  ],
+  "why": "Each tenth is 10 hundredths, so 0.6 is 60 hundredths.",
+  "say": [
+   "Each column is 10 hundredths.",
+   "Count in 10s.",
+   "It is 60 hundredths."
+  ],
+  "answer": "0.6 = 60 hundredths."
+ },
+ "pre-1": {
+  "goal": "We find: the value of the 7 in 0.307.",
+  "steps": [
+   "Find the 7 in 0.307.",
+   "Its column is the thousandths.",
+   "Write its value: 0, the point, two 0s, then the digit.",
+   "So the 7 is worth 0.007."
+  ],
+  "why": "The 7 is in the thousandths column, so it is worth 7 thousandths.",
+  "say": [
+   "Find the 7.",
+   "It is in the thousandths.",
+   "It is worth 0.007."
+  ],
+  "answer": "The 7 in 0.307 is worth 0.007 (7 thousandths)."
+ },
+ "ido-0": {
+  "goal": "We find: the count in each column and the number.",
+  "steps": [
+   "Count the counters in each column. Write each count in its box.",
+   "Tens: 2. Ones: 3. Tenths: 5. Hundredths: 0. Thousandths: 7.",
+   "No hundredths: write 0. The 0 holds the place.",
+   "Write each count in the sentences.",
+   "Write the tens and ones, the decimal point, then the digits after it.",
+   "So the number is 23.507."
+  ],
+  "why": "Each count is the digit in its column: 2 tens, 3 ones, 5 tenths, 0 hundredths and 7 thousandths is 23.507.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "The number is 23.507."
+  ],
+  "answer": "Tens: 2. Ones: 3. Tenths: 5. Hundredths: 0. Thousandths: 7. The number is 23.507.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "ido-1": {
+  "goal": "We find: the value of each digit in 43.027.",
+  "steps": [
+   "Write 43.027 in a place value chart. Circle each digit and read its column.",
+   "The 4 is in the tens: write the digit, then a 0.",
+   "The 3 is in the ones: write just the digit.",
+   "The 2 is in the hundredths: write 0, the point, a 0 for the tenths, then the digit.",
+   "The 7 is in the thousandths: write 0, the point, two 0s, then the digit.",
+   "So the values are 40, 3, 0.02 and 0.007."
+  ],
+  "why": "Each digit is worth that many of its column. The 0 in the tenths holds the place.",
+  "say": [
+   "Circle each digit.",
+   "Read its column.",
+   "40, 3, 0.02, 0.007."
+  ],
+  "answer": "The 4 is worth 40. The 3 is worth 3. The 2 is worth 0.02. The 7 is worth 0.007."
+ },
+ "wedo-0": {
+  "goal": "We find: 7.08 in the place value chart.",
+  "steps": [
+   "Say each digit of 7.08 and its place.",
+   "Before the point: the ones. After the point: the tenths and the hundredths.",
+   "Write one digit in each column, in order.",
+   "A 0 digit goes in its column too. It holds the place.",
+   "Put the decimal point after the ones.",
+   "So the chart shows ones 7, tenths 0, hundredths 8."
+  ],
+  "why": "One digit goes in each column. The decimal point sits after the ones.",
+  "say": [
+   "One digit in each column.",
+   "The point after the ones.",
+   "7.08: 7, 0, 8."
+  ],
+  "answer": "Ones 7, tenths 0, hundredths 8."
+ },
+ "wedo-1": {
+  "goal": "We find: the value of the 5 in each number.",
+  "steps": [
+   "Write each number in a place value chart. Find the 5.",
+   "5.24: the 5 is in the ones. Write just the digit.",
+   "0.512: the 5 is in the tenths. Write 0, the point, then the digit.",
+   "50.6: the 5 is in the tens. Write the digit, then a 0.",
+   "So the 5 is worth 5 in 5.24, 0.5 in 0.512 and 50 in 50.6."
+  ],
+  "why": "The value of a digit depends on its column.",
+  "say": [
+   "Find the 5.",
+   "Read its column.",
+   "Write its value."
+  ],
+  "answer": "5.24: 5 (5 ones); 0.512: 0.5 (5 tenths); 50.6: 50 (5 tens)."
+ },
+ "youdo-0": {
+  "goal": "We find: the count in each column and the number.",
+  "steps": [
+   "Count the counters in each column. Write each count in its box.",
+   "Tens: 1. Ones: 4. Tenths: 0. Hundredths: 6. Thousandths: 2.",
+   "No tenths: write 0. The 0 holds the place.",
+   "Write each count in the sentences.",
+   "Write the tens and ones, the decimal point, then the digits after it.",
+   "So the number is 14.062."
+  ],
+  "why": "Each count is the digit in its column: 1 ten, 4 ones, 0 tenths, 6 hundredths and 2 thousandths is 14.062.",
+  "say": [
+   "Count each column.",
+   "The 0 holds the place.",
+   "The number is 14.062."
+  ],
+  "answer": "Tens: 1. Ones: 4. Tenths: 0. Hundredths: 6. Thousandths: 2. The number is 14.062.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing parts in 36.205 = 30 + 6 + ? + 0.005 and 8.47 = 8 + ? + ?.",
+  "steps": [
+   "Write 36.205 in a place value chart. 30, 6 and 0.005 are given.",
+   "The hundredths digit is 0. There is no hundredths part.",
+   "The 2 is in the tenths: write 0, the decimal point, then the digit.",
+   "Do the same for 8.47. The 8 is given.",
+   "The 4 is in the tenths, the 7 in the hundredths. Write each value.",
+   "So 36.205 = 30 + 6 + 0.2 + 0.005 and 8.47 = 8 + 0.4 + 0.07."
+  ],
+  "why": "Each digit is worth that many of its column. A 0 digit makes no part.",
+  "say": [
+   "Find each digit's column.",
+   "A 0 makes no part.",
+   "0.2, then 0.4 + 0.07."
+  ],
+  "answer": "0.2; 0.4 + 0.07."
+ },
+ "exit-0": {
+  "goal": "We find: the value of the 3 in each number.",
+  "steps": [
+   "Write each number in a place value chart. Find the 3.",
+   "3.041: the 3 is in the ones. Write just the digit.",
+   "70.36: the 3 is in the tenths. Write 0, the point, then the digit.",
+   "0.003: the 3 is in the thousandths. Write 0, the point, two 0s, then the digit.",
+   "So the 3 is worth 3 in 3.041, 0.3 in 70.36 and 0.003 in 0.003."
+  ],
+  "why": "The value of a digit depends on its column.",
+  "say": [
+   "Find the 3.",
+   "Read its column.",
+   "Write its value."
+  ],
+  "answer": "3.041: 3 (3 ones); 70.36: 0.3 (3 tenths); 0.003: 0.003 (3 thousandths).",
+  "note": "Empty Exit key; the answer is worked out from the card."
+ },
+ "exit-1": {
+  "goal": "We find: the number with 6 tens, 1 one, 0 tenths, 5 hundredths and 9 thousandths.",
+  "steps": [
+   "Write each count in its column.",
+   "Tens: 6. Ones: 1. Tenths: 0. Hundredths: 5. Thousandths: 9.",
+   "0 tenths: write 0. The 0 holds the place.",
+   "Put the decimal point after the ones.",
+   "So the number is 61.059."
+  ],
+  "why": "The 0 keeps the 5 and the 9 in the right places.",
+  "say": [
+   "Tens and ones before the point.",
+   "0 holds the tenths place.",
+   "The number is 61.059."
+  ],
+  "answer": "The number is 61.059.",
+  "note": "Empty Exit key; the answer is worked out from the card."
+ },
+ "youdo-1": {
+  "goal": "We find: the number with 5 tens, 0 ones, 3 tenths and 8 hundredths.",
+  "steps": [
+   "Write each count in its column.",
+   "Tens: 5. Ones: 0. Tenths: 3. Hundredths: 8.",
+   "0 ones: write 0. The 0 holds the place.",
+   "Put the decimal point after the ones.",
+   "So the number is 50.38."
+  ],
+  "why": "The 0 keeps the 5 in the tens place.",
+  "say": [
+   "Tens and ones before the point.",
+   "0 holds the ones place.",
+   "The number is 50.38."
+  ],
+  "answer": "The number is 50.38."
+ },
+ "youdo-2": {
+  "goal": "We find: the value of the 8 in 2.381.",
+  "steps": [
+   "Write 2.381 in a place value chart.",
+   "Find the 8. Circle its column: the hundredths.",
+   "Write its value: 0, the point, a 0 for the tenths, then the digit.",
+   "So the 8 is worth 0.08."
+  ],
+  "why": "The 8 is in the hundredths column, so it is worth 8 hundredths.",
+  "say": [
+   "Find the 8.",
+   "It is in the hundredths.",
+   "It is worth 0.08."
+  ],
+  "answer": "The 8 in 2.381 is worth 0.08 (8 hundredths)."
+ },
+ "youdo-4": {
+  "goal": "We decide: which number has 6 thousandths?",
+  "steps": [
+   "Look at the thousandths column in each number.",
+   "a) 6.215: 5 in the thousandths. No.",
+   "b) 2.165: 5 in the thousandths. No.",
+   "c) 1.256: 6 in the thousandths. Yes.",
+   "d) 5.162: 2 in the thousandths. No.",
+   "So circle c) 1.256."
+  ],
+  "why": "Only 1.256 has 6 in the thousandths column.",
+  "say": [
+   "Line up the decimal points.",
+   "Look at the thousandths.",
+   "It is c) 1.256."
+  ],
+  "answer": "c) 1.256"
+ },
  "warm-0": {
   "goal": "We find: 9 × 6 = ?",
   "steps": [

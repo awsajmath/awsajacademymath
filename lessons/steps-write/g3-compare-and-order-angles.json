@@ -1,4 +1,19 @@
 {
+ "warm-2": {
+  "goal": "We find: how many squares.",
+  "steps": [
+   "3 rows of 4 squares.",
+   "Count in 4s, one row at a time: 4, 8.",
+   "So the last row ends on 12. There are 12 squares."
+  ],
+  "why": "3 rows of 4 squares. Counting in 4s, one row at a time, counts every square.",
+  "say": [
+   "3 rows of 4.",
+   "Count in 4s.",
+   "There are 12 squares."
+  ],
+  "answer": "There are 12 squares."
+ },
  "warm-0": {
   "goal": "We find: 8 × 6 = ?",
   "steps": [

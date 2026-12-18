@@ -324,6 +324,21 @@
   ],
   "answer": "Eman is faster: 298 seconds is less than 306 seconds."
  },
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 7, 2, 7 and 2 cm.",
+   "Add: 7 + 2 = 9. 9 + 7 = 16.",
+   "So 16 + 2 = 18. The perimeter is 18 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 18 cm."
+  ],
+  "answer": "The perimeter is 18 cm."
+ },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",
   "steps": [

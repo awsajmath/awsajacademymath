@@ -30,6 +30,36 @@
   ],
   "answer": "QR 5 and 8 dh = 508 dh."
  },
+ "pre-0": {
+  "goal": "We find: <, > or = for 651 and 372.",
+  "steps": [
+   "Compare the hundreds: 6 and 3.",
+   "6 is greater than 3.",
+   "So write >: 651 > 372."
+  ],
+  "why": "The first different column decides: 6 hundreds is more than 3 hundreds.",
+  "say": [
+   "Start at the left.",
+   "First different column: the hundreds.",
+   "651 is greater than 372."
+  ],
+  "answer": "651 > 372."
+ },
+ "warm-2": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 5, 3, 5 and 3 cm.",
+   "Add: 5 + 3 = 8. 8 + 5 = 13.",
+   "So 13 + 3 = 16. The perimeter is 16 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Label every side.",
+   "Add each side once.",
+   "The perimeter is 16 cm."
+  ],
+  "answer": "The perimeter is 16 cm."
+ },
  "warm-0": {
   "goal": "We find: 9 × 6 = ?",
   "steps": [

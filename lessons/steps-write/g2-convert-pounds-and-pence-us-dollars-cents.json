@@ -301,6 +301,20 @@
   ],
   "answer": "6 coins of 50 dh make QR 3. 2 coins make QR 1, and 3 × 2 = 6."
  },
+ "warm-2": {
+  "goal": "We find: the number for 3 hundreds, 4 tens and 5 ones.",
+  "steps": [
+   "Hundreds: 3. Tens: 4. Ones: 5.",
+   "Read the digits from the left.",
+   "So 3 hundreds, 4 tens and 5 ones = 345."
+  ],
+  "why": "Each count is the digit in its column: 3 hundreds, 4 tens and 5 ones is 345.",
+  "say": [
+   "Each count in its column.",
+   "The number is 345."
+  ],
+  "answer": "3 hundreds, 4 tens and 5 ones = 345."
+ },
  "warm-3": {
   "goal": "We find: 4 × 5 = ?",
   "steps": [

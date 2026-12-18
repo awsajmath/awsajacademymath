@@ -16,6 +16,22 @@
   ],
   "answer": "12 − 3 = 9, then 9 − 0.6 = 8.4. 12 − 3.6 = 8.4."
  },
+ "pre-0": {
+  "goal": "We find: the missing part in 2.3 = 2 + ?.",
+  "steps": [
+   "Write 2.3 in a place value chart.",
+   "The 2 is the ones part.",
+   "The 3 is in the tenths: write 0, the decimal point, then the digit.",
+   "So 2.3 = 2 + 0.3."
+  ],
+  "why": "2.3 is 2 ones and 3 tenths.",
+  "say": [
+   "2 is the ones.",
+   "3 is in the tenths.",
+   "2.3 = 2 + 0.3."
+  ],
+  "answer": "2.3 = 2 + 0.3."
+ },
  "warm-0": {
   "goal": "We find: 6 × 8 = ?",
   "steps": [

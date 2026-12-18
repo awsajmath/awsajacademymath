@@ -322,5 +322,20 @@
    "14 − 6 = 8."
   ],
   "answer": "14 − 6 = 8."
+ },
+ "warm-2": {
+  "goal": "We find: the greater number, 43 or 34.",
+  "steps": [
+   "Compare the tens: 4 and 3.",
+   "4 is greater than 3.",
+   "So 43 is greater. Circle 43."
+  ],
+  "why": "The first different column decides: 4 tens is more than 3 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "43 is greater."
+  ],
+  "answer": "43 is the greater number."
  }
 }

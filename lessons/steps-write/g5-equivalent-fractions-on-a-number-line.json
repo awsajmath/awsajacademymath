@@ -14,6 +14,22 @@
   ],
   "answer": "2 kg = 2,000 g."
  },
+ "warm-3": {
+  "goal": "We find: < or > for 0.6 and 0.58.",
+  "steps": [
+   "Write 0 in the empty places: 0.60. Now both have 2 decimal places.",
+   "Both have 0 ones. Compare the tenths: 6 and 5.",
+   "6 is greater than 5.",
+   "So write >: 0.6 > 0.58."
+  ],
+  "why": "A 0 at the end does not change a decimal. The first different column decides: 6 tenths is more than 5 tenths.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tenths.",
+   "0.6 is greater than 0.58."
+  ],
+  "answer": "0.6 > 0.58."
+ },
  "warm-0": {
   "goal": "We find: 63 ÷ 9 = ?",
   "steps": [

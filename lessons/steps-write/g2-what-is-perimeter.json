@@ -14,5 +14,157 @@
    "10 and 2 is 12."
   ],
   "answer": "6 + 6 = 12."
+ },
+ "ido-1": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "Label every side: 2, 2, 2 and 2 cm.",
+   "Start at the dot. Add each side once: 2 + 2 = 4. 4 + 2 = 6.",
+   "So 6 + 2 = 8. The perimeter is 8 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 8 cm."
+  ],
+  "answer": "The perimeter is 8 cm."
+ },
+ "ido-2": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 3, 2, 3, 2.",
+   "Tick each side as you add it: 3 + 2 = 5. 5 + 3 = 8.",
+   "So 8 + 2 = 10. The perimeter is 10 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 10 cm."
+  ],
+  "answer": "The perimeter is 10 cm."
+ },
+ "wedo-0": {
+  "goal": "We find: the perimeter of the rectangle.",
+  "steps": [
+   "Label every side: 5, 3, 5 and 3 cm.",
+   "Start at the dot. Add each side once: 5 + 3 = 8. 8 + 5 = 13.",
+   "So 13 + 3 = 16. The perimeter is 16 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 16 cm."
+  ],
+  "answer": "The perimeter is 16 cm."
+ },
+ "wedo-1": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 1, 1, 2, 1, 3, 2.",
+   "Tick each side as you add it: 1 + 1 = 2. 2 + 2 = 4.",
+   "Keep going: 4 + 1 = 5. 5 + 3 = 8.",
+   "So 8 + 2 = 10. The perimeter is 10 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 10 cm."
+  ],
+  "answer": "The perimeter is 10 cm."
+ },
+ "youdo-0": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "Label every side: 3, 3, 3 and 3 cm.",
+   "Start at the dot. Add each side once: 3 + 3 = 6. 6 + 3 = 9.",
+   "So 9 + 3 = 12. The perimeter is 12 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 12 cm."
+  ],
+  "answer": "The perimeter is 12 cm."
+ },
+ "youdo-3": {
+  "goal": "We find: the perimeter of the triangle.",
+  "steps": [
+   "Label every side: 5, 3 and 4 cm.",
+   "Start at the dot. Add each side once: 5 + 3 = 8.",
+   "So 8 + 4 = 12. The perimeter is 12 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 12 cm."
+  ],
+  "answer": "The perimeter is 12 cm."
+ },
+ "youdo-6": {
+  "goal": "We find: how far Sara walks.",
+  "steps": [
+   "The 2 long sides are 6 m. The 2 short sides are 4 m.",
+   "All the way around is the perimeter. Add each side once: 6 + 4 = 10. 10 + 6 = 16.",
+   "So 16 + 4 = 20. Sara walks 20 m."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "All the way around is the perimeter.",
+   "Add each side once.",
+   "Sara walks 20 m."
+  ],
+  "answer": "Sara walks 20 m."
+ },
+ "exit-0": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "Label every side: 4, 4, 4 and 4 cm.",
+   "Start at the dot. Add each side once: 4 + 4 = 8. 8 + 4 = 12.",
+   "So 12 + 4 = 16. The perimeter is 16 cm."
+  ],
+  "why": "The perimeter is the distance all the way around. We add every side once.",
+  "say": [
+   "Start at the dot.",
+   "Add each side once.",
+   "The perimeter is 16 cm."
+  ],
+  "answer": "The perimeter is 16 cm.",
+  "note": "The answer key is empty. The answer (16 cm) is worked out from the card's numbers."
+ },
+ "youdo-1": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 2, 2, 2, 2.",
+   "Tick each side as you add it: 2 + 2 = 4. 4 + 2 = 6.",
+   "So 6 + 2 = 8. The perimeter is 8 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 8 cm."
+  ],
+  "answer": "The perimeter is 8 cm."
+ },
+ "youdo-4": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Count the square sides on each side: 4, 2, 4, 2.",
+   "Tick each side as you add it: 4 + 2 = 6. 6 + 4 = 10.",
+   "So 10 + 2 = 12. The perimeter is 12 cm."
+  ],
+  "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
+  "say": [
+   "Count the edge, not inside.",
+   "Add each side once.",
+   "The perimeter is 12 cm."
+  ],
+  "answer": "The perimeter is 12 cm."
  }
 }

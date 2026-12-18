@@ -1,4 +1,252 @@
 {
+ "warm-1": {
+  "goal": "We find: the value of the 6 in 4,682.",
+  "steps": [
+   "Find the 6 in 4,682.",
+   "The 6 is in the hundreds column.",
+   "So the 6 is worth 600."
+  ],
+  "why": "The 6 is in the hundreds column: 6 hundreds is 600.",
+  "say": [
+   "Find the digit.",
+   "Its column tells its value.",
+   "6 hundreds is 600."
+  ],
+  "answer": "The 6 is worth 600."
+ },
+ "pre-1": {
+  "goal": "We find: 1 hundred = ? tens.",
+  "steps": [
+   "Split 1 hundred into tens. Each strip is 1 ten.",
+   "Count the strips.",
+   "So 1 hundred = 10 tens."
+  ],
+  "why": "1 hundred is the same as 10 tens. We can exchange 1 hundred for 10 tens.",
+  "say": [
+   "Split 1 hundred into tens.",
+   "1 hundred = 10 tens."
+  ],
+  "answer": "1 hundred = 10 tens."
+ },
+ "pre-2": {
+  "goal": "We find: 93 ÷ 3 = ?",
+  "steps": [
+   "9 ÷ 3 = 3. 3 ÷ 3 = 1.",
+   "So 93 ÷ 3 = 31."
+  ],
+  "why": "We divide each place from the left. Every place shares with nothing left.",
+  "say": [
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "93 ÷ 3 = 31."
+  ],
+  "answer": "93 ÷ 3 = 31."
+ },
+ "ido-0": {
+  "goal": "We find: 69 ÷ 3 = ?",
+  "steps": [
+   "Write 69 under the bar and 3 in front.",
+   "Tens: 6 ÷ 3 = 2. Write 2 above.",
+   "Ones: 9 ÷ 3 = 3. Write 3 above.",
+   "So 69 ÷ 3 = 23."
+  ],
+  "why": "We divide each place from the left. Every place shares with nothing left.",
+  "say": [
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "69 ÷ 3 = 23."
+  ],
+  "answer": "69 ÷ 3 = 23."
+ },
+ "ido-1": {
+  "goal": "We find: 742 ÷ 2 = ?",
+  "steps": [
+   "Write 742 under the division bar and 2 in front.",
+   "Hundreds: 7 ÷ 2 = 3 r 1. Write 3 above. Exchange: 1 small before the next digit.",
+   "Tens: 14 ÷ 2 = 7. Write 7 above.",
+   "Ones: 2 ÷ 2 = 1. Write 1 above.",
+   "So 742 ÷ 2 = 371."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "742 ÷ 2 = 371."
+  ],
+  "answer": "742 ÷ 2 = 371."
+ },
+ "ido-2": {
+  "goal": "We find: 624 ÷ 6 = ?",
+  "steps": [
+   "Write 624 under the bar and 6 in front.",
+   "Hundreds: 6 ÷ 6 = 1. Write 1 above.",
+   "Tens: 2 ÷ 6 = 0 r 2. Write 0 above. Exchange: 2 small before the next digit.",
+   "Ones: 24 ÷ 6 = 4. Write 4 above.",
+   "So 624 ÷ 6 = 104."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "624 ÷ 6 = 104."
+  ],
+  "answer": "624 ÷ 6 = 104."
+ },
+ "wedo-0": {
+  "goal": "We find: 963 ÷ 3 = ?",
+  "steps": [
+   "Write 963 under the bar and 3 in front.",
+   "Hundreds: 9 ÷ 3 = 3. Write 3 above.",
+   "Tens: 6 ÷ 3 = 2. Write 2 above.",
+   "Ones: 3 ÷ 3 = 1. Write 1 above.",
+   "So 963 ÷ 3 = 321."
+  ],
+  "why": "We divide each place from the left. Every place shares with nothing left.",
+  "say": [
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "963 ÷ 3 = 321."
+  ],
+  "answer": "963 ÷ 3 = 321."
+ },
+ "wedo-1": {
+  "goal": "We find: 756 ÷ 6 = ?",
+  "steps": [
+   "Write 756 under the bar and 6 in front.",
+   "Hundreds: 7 ÷ 6 = 1 r 1. Write 1 above. Exchange: 1 small before the next digit.",
+   "Tens: 15 ÷ 6 = 2 r 3. Write 2 above. Exchange: 3 small before the next digit.",
+   "Ones: 36 ÷ 6 = 6. Write 6 above.",
+   "So 756 ÷ 6 = 126."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "756 ÷ 6 = 126."
+  ],
+  "answer": "756 ÷ 6 = 126."
+ },
+ "wedo-2": {
+  "goal": "We find: 296 ÷ 4 = ?",
+  "steps": [
+   "Write 296 under the bar and 4 in front.",
+   "Hundreds: 2 is less than 4. Leave its box empty. Start with 29.",
+   "Tens: 29 ÷ 4 = 7 r 1. Write 7 above. Exchange: 1 small before the next digit.",
+   "Ones: 16 ÷ 4 = 4. Write 4 above.",
+   "So 296 ÷ 4 = 74."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "296 ÷ 4 = 74."
+  ],
+  "answer": "296 ÷ 4 = 74."
+ },
+ "youdo-1": {
+  "goal": "We find: 78 ÷ 3 = ?",
+  "steps": [
+   "Write 78 under the bar and 3 in front.",
+   "Tens: 7 ÷ 3 = 2 r 1. Write 2 above. Exchange: 1 small before the next digit.",
+   "Ones: 18 ÷ 3 = 6. Write 6 above.",
+   "So 78 ÷ 3 = 26."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "78 ÷ 3 = 26."
+  ],
+  "answer": "78 ÷ 3 = 26."
+ },
+ "youdo-2": {
+  "goal": "We find: 484 ÷ 4 = ?",
+  "steps": [
+   "Write 484 under the division bar and 4 in front.",
+   "Hundreds: 4 ÷ 4 = 1. Write 1 above.",
+   "Tens: 8 ÷ 4 = 2. Write 2 above.",
+   "Ones: 4 ÷ 4 = 1. Write 1 above.",
+   "So 484 ÷ 4 = 121."
+  ],
+  "why": "We divide each place from the left. Every place shares with nothing left.",
+  "say": [
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "484 ÷ 4 = 121."
+  ],
+  "answer": "484 ÷ 4 = 121."
+ },
+ "youdo-3": {
+  "goal": "We find: 672 ÷ 4 = ?",
+  "steps": [
+   "Write 672 under the division bar and 4 in front.",
+   "Hundreds: 6 ÷ 4 = 1 r 2. Write 1 above. Exchange: 2 small before the next digit.",
+   "Tens: 27 ÷ 4 = 6 r 3. Write 6 above. Exchange: 3 small before the next digit.",
+   "Ones: 32 ÷ 4 = 8. Write 8 above.",
+   "So 672 ÷ 4 = 168."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "672 ÷ 4 = 168."
+  ],
+  "answer": "672 ÷ 4 = 168."
+ },
+ "exit-0": {
+  "goal": "We find: how many marbles each person gets.",
+  "steps": [
+   "Ali and 3 friends is 4 people.",
+   "Write 236 under the division bar and 4 in front.",
+   "Hundreds: 2 is less than 4. Leave its box empty. Start with 23.",
+   "Tens: 23 ÷ 4 = 5 r 3. Write 5 above. Exchange: 3 small before the next digit.",
+   "Ones: 36 ÷ 4 = 9. Write 9 above.",
+   "So 236 ÷ 4 = 59. Each person gets 59 marbles."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "Each person gets 59 marbles."
+  ],
+  "answer": "236 ÷ 4 = 59. Each person gets 59 marbles.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "youdo-4": {
+  "goal": "We find: 927 ÷ 9 = ?",
+  "steps": [
+   "Write 927 under the division bar and 9 in front.",
+   "Hundreds: 9 ÷ 9 = 1. Write 1 above.",
+   "Tens: 2 ÷ 9 = 0 r 2. Write 0 above. Exchange: 2 small before the next digit.",
+   "Ones: 27 ÷ 9 = 3. Write 3 above.",
+   "So 927 ÷ 9 = 103."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "927 ÷ 9 = 103."
+  ],
+  "answer": "927 ÷ 9 = 103."
+ },
+ "youdo-7": {
+  "goal": "We find: how many stickers each person gets.",
+  "steps": [
+   "Noor and 4 friends is 5 people.",
+   "Write 145 under the division bar and 5 in front.",
+   "Hundreds: 1 is less than 5. Leave its box empty. Start with 14.",
+   "Tens: 14 ÷ 5 = 2 r 4. Write 2 above. Exchange: 4 small before the next digit.",
+   "Ones: 45 ÷ 5 = 9. Write 9 above.",
+   "So 145 ÷ 5 = 29. Each person gets 29 stickers."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "Each person gets 29 stickers."
+  ],
+  "answer": "145 ÷ 5 = 29. Each person gets 29 stickers."
+ },
  "warm-0": {
   "goal": "We find: 7 × 8 = ?",
   "steps": [

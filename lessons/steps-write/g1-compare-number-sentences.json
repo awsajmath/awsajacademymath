@@ -46,5 +46,20 @@
   ],
   "answer": "There are 3 tens and 6 ones: 36.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: the greater number, 26 or 28.",
+  "steps": [
+   "The tens are the same. Compare the ones: 6 and 8.",
+   "6 is less than 8.",
+   "So 28 is greater. Circle 28."
+  ],
+  "why": "The first different column decides: 8 ones is more than 6 ones.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ones.",
+   "28 is greater."
+  ],
+  "answer": "28 is the greater number."
  }
 }

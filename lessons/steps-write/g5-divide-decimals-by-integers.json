@@ -15,6 +15,38 @@
   ],
   "answer": "From 3:45 to 4:20 is 35 minutes."
  },
+ "warm-3": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides. Each side is 7 cm.",
+   "4 sides of 7 cm: 4 × 7.",
+   "Count in 7s, 4 jumps: 7, 14, 21.",
+   "So 4 × 7 = 28. The perimeter is 28 cm."
+  ],
+  "why": "All 4 sides are the same length. 4 sides of 7 is 4 × 7.",
+  "say": [
+   "All the sides are equal.",
+   "Count in 7s, 4 jumps.",
+   "The perimeter is 28 cm."
+  ],
+  "answer": "The perimeter is 28 cm."
+ },
+ "pre-1": {
+  "goal": "We find: how many tenths make 1 one.",
+  "steps": [
+   "The strip is 1 whole.",
+   "It is cut into equal parts. Each part is 1 tenth.",
+   "Count the parts.",
+   "So 1 one = 10 tenths."
+  ],
+  "why": "10 equal parts make 1 whole, so 10 tenths make 1 one.",
+  "say": [
+   "The strip is 1 whole.",
+   "Count the tenths.",
+   "1 one is 10 tenths."
+  ],
+  "answer": "1 one = 10 tenths."
+ },
  "warm-0": {
   "goal": "We find: 8 × 6 = ?",
   "steps": [

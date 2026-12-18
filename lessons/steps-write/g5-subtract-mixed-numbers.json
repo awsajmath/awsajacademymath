@@ -1,4 +1,20 @@
 {
+ "warm-3": {
+  "goal": "We find: 2,016 ÷ 6 = ?",
+  "steps": [
+   "2 is less than 6: start with 20.",
+   "20 ÷ 6 = 3 r 2. Exchange: 2 small before the next digit.",
+   "21 ÷ 6 = 3 r 3. Exchange: 3 small before the next digit. 36 ÷ 6 = 6.",
+   "So 2,016 ÷ 6 = 336."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "2,016 ÷ 6 = 336."
+  ],
+  "answer": "2,016 ÷ 6 = 336."
+ },
  "warm-0": {
   "goal": "We find: 7 × 9 = ?",
   "steps": [
