@@ -4078,6 +4078,275 @@
     { label: 'G5, the perimeter of a triangle', params: { grade: 'G5', kind: 'perim', tier: 3 }, values: { key: 'perim', ctx: 395857559, c: 'p3', s: [{ w: 2, n: 1, d: 2 }, { w: 1, n: 2, d: 3 }, { w: 3, n: 1, d: 4 }], R: { n: 89, d: 12 } }, src: 'G5 Add mixed numbers · You Do 6 (exact numbers)' }]);
   // ======================================================================== END ROUND 8
 
+  // ======================================================================== ROUND 9 (r5, 18 Dec late): parts and whole (G1),
+  // how much more makes 1 whole (G2), rows of × and ÷ by powers of 10 (G5), rounding bounds (G4), measures in order (G4).
+  // Every tier is a step (simple), so Easier and Harder move one rung. Solvers: strands/fractions9_test.js.
+  //   fractions_partwhole  a part-whole model (circles, params.model 'pw') or a bar model ('bar') with the whole and 2 parts
+  //                        (its numbers are the tool the student reads: data-tool, so the leak check leaves them out).
+  //                        params.ask: which (Which number is the whole?), circle (Circle the whole.), both (Complete: the whole
+  //                        and the parts), greater (Circle the greater part.), claim (Tiny says 4 is the whole. Yes or No).
+  //   fractions_morewhole  a shape cut into halves, thirds, quarters ...; some parts shaded. params.ask: shade (Shade more
+  //                        parts to make 1 whole: I shade [] more quarters), not (How many thirds are not shaded?), olives (a
+  //                        pizza: How many thirds have no olives?), more (How much more makes 1 whole? Circle it.), eat (a
+  //                        sandwich: How much is left? Circle it.).
+  var T9PW = [{ lo: 3, hi: 5 }, { lo: 6, hi: 10 }, { lo: 11, hi: 20 }, { lo: 21, hi: 40 }].map(function (t) { t.simple = 1; return t; });
+  function pwCircles9(whole, parts) {
+    var r = 52, W = 380, top = 4 + r, by = 2 * r + 96, xs = [r + 10, W - r - 10], s = '';
+    xs.forEach(function (x) { s += '<line x1="' + W / 2 + '" y1="' + (top + r) + '" x2="' + x + '" y2="' + (by - r) + '" stroke="' + INK + '" stroke-width="3"/>'; });
+    function circ(name, cx, cy, val, fill) { return '<g data-part="' + name + '"><circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="' + fill + '" stroke="' + INK + '" stroke-width="3"/>' + txt(cx, cy + 14, val, 40, ' data-tool="1"') + '</g>'; }
+    s += circ('whole', W / 2, top, whole, '#fff8e1');
+    s += circ('part1', xs[0], by, parts[0], '#d6ecd0') + circ('part2', xs[1], by, parts[1], '#d6ecd0');
+    return svgWrap(W, by + r + 4, s, 'part-whole model');
+  }
+  function barModel9(whole, parts) {
+    var W = 440, h = 70, x0 = 4, y1 = 4, y2 = y1 + h + 12, u = W / whole, s = '', x = x0;
+    s += '<g data-part="whole"><rect x="' + x0 + '" y="' + y1 + '" width="' + W + '" height="' + h + '" fill="#fff8e1" stroke="' + INK + '" stroke-width="2"/>' + txt(x0 + W / 2, y1 + h / 2 + 12, whole, 34, ' data-tool="1"') + '</g>';
+    parts.forEach(function (v, i) {
+      var w = v * u;
+      s += '<g data-part="part' + (i + 1) + '"><rect x="' + f2(x) + '" y="' + y2 + '" width="' + f2(w) + '" height="' + h + '" fill="#d6ecd0" stroke="' + INK + '" stroke-width="2"/>' + txt(x + w / 2, y2 + h / 2 + 12, v, w < 50 ? 26 : 32, ' data-tool="1"') + '</g>';
+      x += w;
+    });
+    return svgWrap(W + 8, y2 + h + 4, s, 'bar model');
+  }
+  reg5('fractions_partwhole', {
+    label: 'Parts and whole: which number is the whole?', grades: ['K', 'G1'], defaults: { K: 0, G1: 1 },
+    tiers: function () { return T9PW; },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 500; tries++) {
+        var w = ri(r, t.lo, t.hi), a = ri(r, 1, w - 1), b = w - a;
+        if (a === b) continue;
+        if (P.model === 'bar' && Math.min(a, b) * 440 / w < 34) continue;   // each part wide enough for its number
+        return { w: w, a: a, b: b, truth: r() < 0.5, said: r() < 0.5 ? a : b, ctx: ri(r, 1, 1e9) };
+      }
+      throw new Error('fractions_partwhole');
+    },
+    build: function (v, P) {
+      var ask = P.ask || 'which', bar = P.model === 'bar', pic = bar ? barModel9(v.w, [v.a, v.b]) : pwCircles9(v.w, [v.a, v.b]);
+      var look = bar ? 'Look at the bar model. ' : '', W = String(v.w), A = String(v.a), B = String(v.b), big = Math.max(v.a, v.b), small = Math.min(v.a, v.b);
+      var s1 = { text: bar ? 'Find the long bar on top.' : 'Find the circle on top.', change: W, say: bar ? 'The long bar is the whole.' : 'The top circle is the whole.' };
+      var s2 = { text: 'The parts make the whole.', change: A + ' + ' + B + ' = ' + W, say: 'The parts together make the whole.' };
+      var r = mulberry(v.ctx || 1), items, right, why, c;
+      if (ask === 'which') {
+        return { prompt: look + 'Which number is the whole?', frame: 'The whole is [].', picture: pic, ans: [W], steps: [s1, s2, { text: 'Write the whole.', change: W, say: 'The whole is ' + W + '.' }],
+          mistake: big + ' = wrote a part, not the whole.', meta: { format: 'number', answerText: W } };
+      }
+      if (ask === 'both') {
+        return { prompt: look + 'Complete.', frame: 'The whole is []. The parts are [] and [].', picture: pic, ans: [W, A, B], join: ', ', leak: 'joined',
+          steps: [s1, { text: 'Find the parts under it.', change: A + ' and ' + B, say: 'The parts are ' + A + ' and ' + B + '.' }, { text: 'Write the whole and the parts.', change: W + ', ' + A + ', ' + B, say: A + ' and ' + B + ' make ' + W + '.' }],
+          mistake: 'Wrote a part as the whole.', meta: { format: 'number', answerText: 'The whole is ' + W + '. The parts are ' + A + ' and ' + B + '.' } };
+      }
+      if (ask === 'circle' || ask === 'greater') {
+        items = shuffle(r, [W, A, B]);
+        var R = ask === 'circle' ? W : String(big);
+        right = items.indexOf(R);
+        why = items.map(function (x) { return x === R ? '' : x === W ? W + ' is the whole, not a part' : ask === 'circle' ? x + ' is a part' : x + ' is the smaller part'; });
+        c = { text: ask === 'circle' ? 'Circle the whole.' : 'Circle the greater part.', change: R, say: ask === 'circle' ? 'The whole is ' + W + '.' : big + ' is greater than ' + small + '.' };
+        return { prompt: look + (ask === 'circle' ? 'Circle the whole.' : 'Circle the greater part.'), frame: '', picture: pic, ans: [R],
+          choices: { style: 'circle', items: items, right: right, why: why },
+          steps: ask === 'circle' ? [s1, s2, c] : [{ text: 'Find the 2 parts.', change: A + ' and ' + B, say: 'The parts are under the whole.' }, { text: 'Compare the parts.', change: big + ' > ' + small, say: big + ' is greater.' }, c],
+          mistake: ask === 'circle' ? big + ' = circled a part, not the whole.' : W + ' = circled the whole, not a part.', meta: { format: 'number' } };
+      }
+      // claim: Tiny says X is the whole
+      var said = v.truth ? v.w : v.said, it = v.truth ? 'Yes' : 'No', ys = ['', ''];
+      ys[v.truth ? 1 : 0] = v.truth ? W + ' is the whole' : said + ' is a part. ' + W + ' is the whole';
+      return { story: 'Tiny says ' + said + ' is the whole.', prompt: 'Is Tiny right? Circle Yes or No.', frame: '', picture: pic, ans: [it],
+        choices: { style: 'circle', items: YN5.slice(), right: v.truth ? 0 : 1, why: ys },
+        steps: [s1, { text: 'Compare with what Tiny says.', change: said + (v.truth ? ' is the whole' : ' is a part'), say: v.truth ? 'It matches.' : 'It does not match.' },
+          { text: v.truth ? 'So Tiny is right.' : 'Tiny is not right.', change: it, say: 'Circle ' + it + '.' }],
+        mistake: v.truth ? 'No = ' + W + ' is the whole.' : 'Yes = ' + said + ' is a part, not the whole.', meta: { format: 'number' } };
+    }
+  });
+
+  var PL9 = { 2: ['half', 'halves'], 3: ['third', 'thirds'], 4: ['quarter', 'quarters'], 5: ['fifth', 'fifths'], 6: ['sixth', 'sixths'], 8: ['eighth', 'eighths'] };
+  function pw9(k, d) { return k + ' ' + PL9[d][k === 1 ? 0 : 1]; }
+  var T9MW = [{ ds: [2, 3, 4], k1: 1 }, { ds: [3, 4, 6], k1: 0 }, { ds: [5, 8], k1: 0 }].map(function (t) { t.simple = 1; return t; });
+  reg5('fractions_morewhole', {
+    label: 'How much more makes 1 whole?', grades: ['G2'], defaults: { G2: 1 },
+    tiers: function (P) { return P.ask === 'more' || P.ask === 'eat' ? T9MW.slice(0, 2) : T9MW; },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 300; tries++) {
+        var d = pick(r, t.ds), k = t.k1 ? 1 : ri(r, d === 5 || d === 8 ? 1 : 2, d - 1);
+        if ((P.ask === 'more' || P.ask === 'eat') && d === 2 && !t.k1) continue;
+        return { d: d, k: k, shape: r() < 0.5 ? 'bar' : 'pie', ctx: ri(r, 1, 1e9) };
+      }
+      throw new Error('fractions_morewhole');
+    },
+    build: function (v, P) {
+      var ask = P.ask || 'shade', d = v.d, k = v.k, m = d - k, pl = PL9[d][1], r = mulberry(v.ctx || 1);
+      var cr = []; for (var i = 0; i < k; i++) cr.push(i);
+      var pic = ask === 'eat' ? svgWrap(448, 128, barG('bar0', 4, 4, 440, 120, d, fillsK(d, 0), cr), 'fraction bar') : v.shape === 'bar' ? bars(d, k, 1, 440, 120) : pies(d, k, 1, 96);
+      var s1 = { text: 'Count all the equal parts.', change: d + ' ' + pl, say: d + ' ' + pl + ' make 1 whole.' };
+      var s2 = { text: 'Count the shaded parts.', change: pw9(k, d), say: pw9(k, d) + (k === 1 ? ' is' : ' are') + ' shaded.' };
+      var s3 = { text: 'Find the rest.', change: d + ' − ' + k + ' = ' + m, say: m + ' more make 1 whole.' };
+      if (ask === 'and') {
+        return { prompt: 'Shade more parts to make one whole.', frame: '[] ' + pl + ' and [] ' + pl + ' make one whole.', picture: pic, ans: [String(k), String(m)], join: ' and ', leak: 'joined',
+          steps: [s1, s2, s3, { text: 'Write the 2 numbers.', change: k + ' and ' + m, say: pw9(k, d) + ' and ' + pw9(m, d) + ' make 1 whole.' }],
+          mistake: k + ' and ' + d + ' = wrote all the parts, not the rest.', meta: { format: 'number', answerText: k + ' ' + pl + ' and ' + m + ' ' + pl } };
+      }
+      if (ask === 'shade' || ask === 'not' || ask === 'olives') {
+        var prompt, frame = '[] ' + pl, story = '';
+        if (ask === 'shade') { prompt = pw9(k, d) + (k === 1 ? ' is' : ' are') + ' shaded. Shade more parts to make one whole.'; frame = 'I shade [] more ' + pl + '.'; }
+        else if (ask === 'not') { prompt = 'The ' + (v.shape === 'bar' ? 'bar' : 'circle') + ' is cut into ' + pl + '. ' + pw9(k, d) + (k === 1 ? ' is' : ' are') + ' shaded. How many ' + pl + ' are not shaded?'; }
+        else { var nm = K.storyName(r); story = nm + "'s pizza is cut into " + pl + '. ' + pw9(k, d) + (k === 1 ? ' has' : ' have') + ' olives.'; prompt = 'How many ' + pl + ' have no olives?'; }
+        return { story: story, prompt: prompt, frame: frame, picture: pic, ans: [String(m)], steps: [s1, s2, s3],
+          mistake: (m === d ? k + 1 : d) + ' = counted all the parts, not the rest.', meta: { format: 'number', answerText: m + ' ' + PL9[d][m === 1 ? 0 : 1] } };
+      }
+      // more / eat: circle how much is left, from 3 choices
+      var od = d === 3 ? 4 : 3, right = pw9(m, d), cand = [pw9(m, od), pw9(d, d), pw9(m + 1 < d ? m + 1 : m - 1, d)], items = [right];
+      cand.forEach(function (x) { if (items.length < 3 && items.indexOf(x) < 0 && !/^0 /.test(x)) items.push(x); });
+      items = shuffle(r, items);
+      var why = items.map(function (x) { return x === right ? '' : x === pw9(d, d) ? 'that is all of it' : x === pw9(m, od) ? 'the parts are ' + pl : 'count the parts again'; });
+      var story2 = '', prompt2;
+      if (ask === 'eat') { var nm2 = K.storyName(r); story2 = 'A sandwich is cut into ' + pl + '. ' + nm2 + ' eats ' + pw9(k, d) + '.'; prompt2 = 'How much is left? Circle it.'; }
+      else prompt2 = pw9(k, d) + (k === 1 ? ' is' : ' are') + ' shaded. How much more makes 1 whole? Circle it.';
+      return { story: story2, prompt: prompt2, frame: '', picture: pic, ans: [right], choices: { style: 'circle', items: items, right: items.indexOf(right), why: why },
+        steps: [s1, s2, { text: 'Find the rest. Circle it.', change: right, say: right + ' more make 1 whole.' }],
+        mistake: pw9(d, d) + ' = chose all the parts.', meta: { format: 'number' } };
+    }
+  });
+
+  //   fractions_exprows    three rows of × or ÷ by 10¹, 10², 10³. params.form 'pattern' (one number, the exponent goes up by
+  //                        1 each row; params.op; params.exp: the lesson also asks Explain the pattern) or 'mixed' (three
+  //                        different numbers and signs).
+  var SUP9 = ['⁰', '¹', '²', '³'];
+  var T9EX = {
+    '×': [{ k: 'd1' }, { k: 'd2' }, { k: 'p1' }, { k: 'p2' }],
+    '÷': [{ k: 'th' }, { k: 'h0' }, { k: 'd3' }, { k: 'd2' }],
+    mixed: [{ k: 'w' }, { k: 'p1' }, { k: 'p2' }]
+  };
+  Object.keys(T9EX).forEach(function (k) { T9EX[k].forEach(function (t) { t.simple = 1; }); });
+  function num9(r, k) {
+    // a number as units of 1/1000 (u) and its string
+    var u;
+    if (k === 'd1') u = ri(r, 2, 9) * 1000;
+    else if (k === 'd2') { u = ri(r, 11, 99) * 1000; if (u % 10000 === 0) return null; }
+    else if (k === 'th') u = ri(r, 2, 9) * 1000000;
+    else if (k === 'd3') { u = ri(r, 101, 999) * 1000; if (u % 10000 === 0) return null; }
+    else if (k === 'h0') { u = ri(r, 11, 99) * 10000; if (u % 100000 === 0) return null; }
+    else if (k === 'p1') { u = ri(r, 11, 99) * 100; if (u % 1000 === 0) return null; }
+    else if (k === 'p2') { u = ri(r, 101, 999) * 10; if (u % 100 === 0) return null; }
+    else u = ri(r, 2, 99) * 1000;
+    return u;
+  }
+  function ustr9(u) { var s = trim0(dstr(u, 3)), p = s.split('.'); p[0] = K.fmt(Number(p[0])); return p.join('.'); }
+  reg5('fractions_exprows', {
+    label: '× and ÷ by 10¹, 10², 10³: three rows', grades: ['G5'], defaults: { G5: 1 },
+    tiers: function (P) { return P.form === 'mixed' ? T9EX.mixed : T9EX[P.op === '÷' ? '÷' : '×']; },
+    pick: function (r, t, P) {
+      for (var tries = 0; tries < 2000; tries++) {
+        var rows = [];
+        if (P.form === 'mixed') {
+          var es = shuffle(r, [1, 2, 3]), ops = shuffle(r, ['×', '÷', r() < 0.5 ? '×' : '÷']);
+          for (var i = 0; i < 3; i++) {
+            var u = t.k === 'w' ? ri(r, 2, 99) * 1000 : t.k === 'p1' ? ri(r, 11, 99) * 100 : (r() < 0.5 ? ri(r, 1, 9) * 10 : ri(r, 101, 999) * 10);
+            if (t.k !== 'w' && u % 1000 === 0 || t.k === 'p2' && u % 100 === 0) { rows = null; break; }
+            rows.push({ u: u, op: ops[i], e: es[i] });
+          }
+        } else {
+          var u0 = num9(r, t.k), op = P.op === '÷' ? '÷' : '×';
+          if (u0 == null) continue;
+          rows = [1, 2, 3].map(function (e) { return { u: u0, op: op, e: e }; });
+        }
+        if (!rows) continue;
+        var ok = rows.every(function (w) { var res = w.op === '×' ? w.u * Math.pow(10, w.e) : w.u / Math.pow(10, w.e); return res === Math.round(res) && res >= 1 && res < 1e9; });
+        if (!ok) continue;
+        if (P.form === 'mixed' && new Set(rows.map(function (w) { return w.u; })).size < 3) continue;
+        return { rows: rows };
+      }
+      throw new Error('fractions_exprows');
+    },
+    build: function (v, P) {
+      var lines = [], ans = [], steps = [];
+      v.rows.forEach(function (w) {
+        var res = w.op === '×' ? w.u * Math.pow(10, w.e) : w.u / Math.pow(10, w.e), a = ustr9(res), x = ustr9(w.u);
+        lines.push(x + ' ' + w.op + ' 10' + SUP9[w.e] + ' = []'); ans.push(a);
+        steps.push({ text: w.op === '×' ? 'Move the digits ' + w.e + ' place' + (w.e > 1 ? 's' : '') + ' left.' : 'Move the digits ' + w.e + ' place' + (w.e > 1 ? 's' : '') + ' right.',
+          change: x + ' ' + w.op + ' 10' + SUP9[w.e] + ' = ' + a, say: '10' + SUP9[w.e] + ' is ' + K.fmt(Math.pow(10, w.e)) + '.' });
+      });
+      var w0 = v.rows[0], wrong = ustr9(w0.op === '×' ? w0.u * Math.pow(10, w0.e + 1) : w0.u / Math.pow(10, w0.e + 1));
+      return { prompt: 'Complete.' + (P.exp ? ' Explain the pattern.' : ''), frame: lines.join('\n'), picture: '', ans: ans, join: ', ', leak: 'joined',
+        steps: steps, mistake: wrong + ' = moved the digits one place too many (' + w0.op + ' 10' + SUP9[w0.e] + ').', meta: { format: 'number', answerText: ans.join(', ') } };
+    }
+  });
+
+  //   fractions_bounds     "A number has 1 decimal place. It rounds to 6. Find the smallest and the largest number it can be."
+  var T9BD = [{ dp: 1, w: 1 }, { dp: 1, w: 2 }, { dp: 2, z: 0 }, { dp: 2, z: 1 }].map(function (t) { t.simple = 1; return t; });
+  reg5('fractions_bounds', {
+    label: 'Rounding: the smallest and the largest number', grades: ['G4', 'G5'], defaults: { G4: 2, G5: 2 },
+    tiers: function () { return T9BD; },
+    pick: function (r, t) {
+      if (t.dp === 1) return { T: t.w === 1 ? ri(r, 2, 9) * 10 : ri(r, 11, 99) * 10, dp: 1 };   // T in tenths (a whole number)
+      for (var i = 0; i < 100; i++) { var T = ri(r, 11, 99); if ((T % 10 === 0) === !!t.z) return { T: T * 10, dp: 2 }; }   // T in hundredths (a tenth)
+      throw new Error('fractions_bounds');
+    },
+    build: function (v) {
+      var half = 5, lo = v.T - half, hi = v.T + half - 1, Ts = v.dp === 1 ? String(v.T / 10) : dstr(v.T / 10, 1);
+      var L = dstr(lo, v.dp), H = dstr(hi, v.dp), bad = dstr(v.T + half, v.dp), place = v.dp === 1 ? '1 decimal place' : '2 decimal places';
+      return { prompt: 'A number has ' + place + '. It rounds to ' + Ts + '. Find the smallest and the largest number it can be.', frame: 'smallest: []  largest: []', picture: '',
+        ans: [L, H], join: ' and ', leak: 'joined',
+        steps: [{ text: 'Find halfway below.', change: L, say: L + ' rounds up to ' + Ts + '.' },
+          { text: 'Find halfway above.', change: bad, say: bad + ' rounds up, so it is too big.' },
+          { text: 'Go back one ' + (v.dp === 1 ? 'tenth' : 'hundredth') + '.', change: L + ' and ' + H, say: 'The largest is ' + H + '.' }],
+        mistake: bad + ' = the largest, but ' + bad + ' rounds up.', meta: { format: 'number', answerText: L + ' and ' + H } };
+    }
+  });
+
+  //   fractions_measorder  "Order the masses. Start with the smallest." Four cards with a decimal and a unit (params.unit km, m,
+  //                        kg; params.word distances, heights, masses; params.start shortest or smallest).
+  var T9MO = [{ dp: 1, mixed: 0 }, { dp: 2, mixed: 0 }, { dp: 2, mixed: 1 }, { dp: 3, mixed: 0 }, { dp: 3, mixed: 1 }].map(function (t) { t.simple = 1; return t; });
+  reg5('fractions_measorder', {
+    label: 'Order measures (decimals with units)', grades: ['G4', 'G5'], defaults: { G4: 3, G5: 3 },
+    tiers: function () { return T9MO; },
+    pick: function (r, t) {
+      for (var tries = 0; tries < 3000; tries++) {
+        var w = ri(r, 1, 9), us = [], dps = [];
+        if (t.mixed) {
+          // like 1.5, 1.45, 1.405, 1.54: the same digits in different places
+          var a = ri(r, 1, 9), b = ri(r, 1, 9); if (a === b) continue;
+          var cand = t.dp === 3 ? [[a * 100, 1], [a * 100 + b * 10, 2], [a * 100 + b, 3], [b * 100 + a * 10, 2], [a * 100 + b * 10 + a, 3]] : [[a * 100, 1], [a * 100 + b * 10, 2], [b * 100 + a * 10, 2], [b * 100, 1], [a * 100 + 10 * ((b + 1) % 10 || 1), 2]];
+          cand = shuffle(r, cand).slice(0, 4);
+          us = cand.map(function (c) { return w * 1000 + c[0]; }); dps = cand.map(function (c) { return c[1]; });
+          if (new Set(dps).size < 2) continue;
+        } else {
+          for (var i = 0; i < 4; i++) { var f = ri(r, 1, Math.pow(10, t.dp) - 1); if (f % 10 === 0) f++; us.push(w * 1000 + f * Math.pow(10, 3 - t.dp)); dps.push(t.dp); }
+          if (t.dp === 3 && r() < 0.5) { us[0] = (w + 1) * 1000 + ri(r, 1, 9); us[1] = w * 1000 + 900 + ri(r, 51, 99); }   // across a whole: 1.985 and 2.002
+        }
+        if (new Set(us).size !== 4) continue;
+        var strs = us.map(function (u, i) { return dstr(u / Math.pow(10, 3 - dps[i]), dps[i]); });
+        if (strs.some(function (s, i) { return dstr(units(s, 3), 3) !== dstr(us[i], 3); })) continue;
+        var order = [0, 1, 2, 3].sort(function (x, y) { return us[x] - us[y]; });
+        if (order.join() === '0,1,2,3' || order.join() === '3,2,1,0') continue;
+        return { strs: strs, order: order };
+      }
+      throw new Error('fractions_measorder');
+    },
+    build: function (v, P) {
+      var unit = P.unit || 'kg', word = P.word || 'masses', start = P.start || 'smallest', sorted = v.order.map(function (i) { return v.strs[i]; });
+      var cw = 150, s = '';
+      v.strs.forEach(function (x, i) {
+        s += '<g data-part="card' + i + '"><rect x="' + (4 + i * (cw + 12)) + '" y="4" width="' + cw + '" height="80" rx="10" fill="#fff8e1" stroke="' + INK + '" stroke-width="2"/>' + decTxt(4 + i * (cw + 12) + cw / 2, 56, x + ' ' + unit, 30) + '</g>';
+      });
+      var pic = svgWrap(4 * cw + 3 * 12 + 8, 88, s, 'measure cards');
+      return { prompt: 'Order the ' + word + '. Start with the ' + start + '.', frame: sorted.map(function () { return '[] ' + unit; }).join(', '), picture: pic,
+        ans: sorted, join: ', ', leak: 'joined',
+        steps: [{ text: 'Line up the decimal points.', change: v.strs.join(', '), say: 'Compare the ones, then the tenths, then the hundredths.' },
+          { text: 'Find the ' + start + '.', change: sorted[0] + ' ' + unit, say: 'The ' + start + ' is ' + sorted[0] + ' ' + unit + '.' },
+          { text: 'Write them in order.', change: sorted.join(', '), say: 'In order: ' + sorted.join(', ') + '.' }],
+        mistake: 'Ordered by the number of digits, not by value.', meta: { format: 'number', join: ',', answerText: sorted.map(function (x) { return x + ' ' + unit; }).join(', ') } };
+    }
+  });
+  // ---- round 9 demos (the lesson's own problems)
+  demo('fractions_partwhole', [
+    { label: 'G1, which number is the whole?', params: { grade: 'G1', ask: 'which', tier: 2 }, values: { w: 15, a: 9, b: 6, truth: true, said: 9, ctx: 1 }, src: 'G1 Introduction to parts and whole · We Do 2 (exact)' },
+    { label: 'G1, Tiny says 4 is the whole', params: { grade: 'G1', ask: 'claim', model: 'bar', tier: 2 }, values: { w: 20, a: 16, b: 4, truth: false, said: 4, ctx: 1 }, src: 'G1 Introduction to parts and whole · We Do 3 (exact)' }]);
+  demo('fractions_morewhole', [
+    { label: 'G2, how many thirds are not shaded?', params: { grade: 'G2', ask: 'not', tier: 0 }, values: { d: 3, k: 1, shape: 'pie', ctx: 1 }, src: 'G2 Understand the whole · We Do 2 (exact)' },
+    { label: 'G2, how much more makes 1 whole? Circle it.', params: { grade: 'G2', ask: 'more', tier: 0 }, values: { d: 2, k: 1, shape: 'pie', ctx: 7 }, src: 'G2 Understand the whole · Exit 2 (exact)' }]);
+  demo('fractions_exprows', [{ label: 'G5, 7.25 × 10¹, 10², 10³', params: { grade: 'G5', form: 'pattern', op: '×', exp: 1, tier: 3 }, values: { rows: [{ u: 7250, op: '×', e: 1 }, { u: 7250, op: '×', e: 2 }, { u: 7250, op: '×', e: 3 }] }, src: 'G5 Powers of 10 with exponents · We Do 2 (exact)' }]);
+  demo('fractions_bounds', [{ label: 'G4, it rounds to 4.3', params: { grade: 'G4', tier: 2 }, values: { T: 430, dp: 2 }, src: 'G4 Round to 1 decimal place · You Do 7 (exact)' }]);
+  demo('fractions_measorder', [{ label: 'G4, order the heights', params: { grade: 'G4', unit: 'm', word: 'heights', tier: 4 }, values: { strs: ['1.5', '1.45', '1.405', '1.54'], order: [2, 1, 0, 3] }, src: 'G4 Order and compare any decimals · We Do 3 (exact)' }]);
+  // ======================================================================== END ROUND 9
+
   Regen.fractions = { gcd: gcd, lcm: lcm, low: low, toMixed: toMixed, dstr: dstr, types: Object.keys(DEFS) };
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'fractions' };
 })(typeof window !== 'undefined' ? window : this);

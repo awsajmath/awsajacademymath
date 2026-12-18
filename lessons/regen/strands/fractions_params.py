@@ -24,6 +24,7 @@ CHOICES = re.compile(r"\ba\) (.+?) b\) (.+?)(?: c\) (.+?))?(?: d\) (.+?))?\s*$")
 NO_CHOICES = {"fractions_equal_shape", "fractions_circleall", "fractions_shapepick", "fractions_shade", "fractions_claim"}
 
 
+ROUND9_PARAMS = {}  # round 9 (r5) params readers, read after ROUND5_PARAMS (filled at the end of this file)
 ROUND5_PARAMS = {}  # round 5 types' own params readers (filled at the end of this file)
 
 
@@ -93,6 +94,8 @@ def wording(t, text, answer="", pic=(), P=None):
         Q.update(claim_params(text))
     if t in ROUND5_PARAMS:
         Q.update(ROUND5_PARAMS[t](text, answer, pic, P or {}))
+    if t in ROUND9_PARAMS:
+        Q.update(ROUND9_PARAMS[t](text, answer, pic, P or {}))
     if t == "fractions_addsub" and "op" not in (P or {}):
         # the sum is in the picture ("3 1 4 − 1 1 2 =" is 3 1/4 − 1 1/2): its sign, mixed numbers and denominators
         f = re.match(r"^(?:(\d+) )?(\d+) (\d+) ([+−]) (?:(\d+) )?(\d+) (\d+) =", _pic_text(pic))
@@ -1202,3 +1205,188 @@ def addsub9_params(text, answer, pic, P):
 
 ROUND5_PARAMS["fractions_addsub"] = addsub9_params
 ROUND8_RULES.append({"type": "fractions_addsub", "grades": "G4", "note": "round 8: add fractions with the same denominator (in the picture)", "pattern": ADD9_WORDS, "pic": ADD9_PIC})
+
+
+# ======================================================================== ROUND 9 (r5, 18 Dec late)
+ROUND9_RULES = []
+
+# ---- bare choices: "Find 1/5 + 1/2. Circle the answer. | 2/7 7/10 2/10", "| 1/3 of 12 = ? Circle. 3 4 36" (no a) b) c) letters).
+# The same problem with 3 (or 4) lettered choices (fractions.js toChoices), at the lesson's own tier.
+_BV = r"(?:(?:\d+ )?\d+/\d+|\d{1,3}(?:,\d{3})*(?:\.\d+)?)"
+_BARE = r"(?P<bare>" + _BV + r"(?: " + _BV + r"){2,3})$"
+BARE9 = [
+    ("fractions_addsub", "G4 G5", r"^Find (?:\d+ )?\d+/\d+ [+−] (?:\d+ )?\d+/\d+\. Circle the answer\. \| " + _BARE),
+    ("fractions_of_amount", "G4 G5", r"^\| 1/\d+ of \d+ = \? Circle\. " + _BARE),
+    ("fractions_dec_shift", "G4 G5", r"^\| \d+\.\d [×÷] 10{1,2} = \? Circle\. " + _BARE),
+    ("fractions_dec_convert", "G4", r"^\| Write \d+/10{1,2} as a decimal\. Circle\. " + _BARE),
+]
+_DM9 = r"^Find (\d+)\.(\d) × 0\.\d\. Circle the answer\. \| a\) [\d.]+ b\) [\d.]+ c\) [\d.]+ d\) [\d.]+$"
+
+
+def _bare_split(s):
+    toks = re.findall(_BV, s)
+    return toks if " ".join(toks) == s else None
+
+
+def bare9_params(t, text):
+    for typ, g, pat in BARE9:
+        m = re.match(pat, text)
+        if typ != t or not m:
+            continue
+        toks = _bare_split(m.group("bare"))
+        if not toks or len(set(toks)) != len(toks):
+            return {}
+        Q = {"form": "choices", "key": None}
+        if len(toks) == 3:
+            Q["nch"] = 3
+        core = text[:m.start("bare")]
+        if t == "fractions_of_amount":
+            Q["tier"] = 2  # 1/3 of 12: a unit fraction of 12 to 20, no picture
+        elif t == "fractions_dec_shift":
+            f = re.search(r"\d+\.\d ([×÷]) (10{1,2})", core)
+            Q.update(op=f.group(1), power=len(f.group(2)) - 1, tier=0 if f.group(1) == "×" else 3)
+        elif t == "fractions_dec_convert":
+            Q["tier"] = 0 if re.search(r"/10 ", core) else 1
+        else:
+            import coverage_strands as cs  # noqa: E402
+            Q["key"] = cs.size_key(core)
+        return Q
+    if t == "fractions_dec_muldiv":
+        m = re.match(_DM9, text)
+        if m:
+            return {"op": "×", "tier": 5 if m.group(1) != "0" else 4, "key": None}
+    return {}
+
+
+for _t in ("fractions_addsub", "fractions_of_amount", "fractions_dec_shift", "fractions_dec_convert", "fractions_dec_muldiv"):
+    ROUND9_PARAMS[_t] = (lambda tt: (lambda text, answer, pic, P: bare9_params(tt, text)))(_t)
+for _typ, _g, _pat in BARE9:
+    ROUND9_RULES.append({"type": _typ, "grades": _g, "note": "round 9: the lesson's bare choices (Circle the answer)", "pattern": _pat.replace("(?P<bare>", "(")})
+ROUND9_RULES.append({"type": "fractions_dec_muldiv", "grades": "G5", "note": "round 9: a decimal × a decimal with lettered choices", "pattern": _DM9})
+
+
+# ---- round 9 types (fractions.js ROUND 9): parts and whole (G1), how much more makes 1 whole (G2), three rows of × and ÷ by a
+# power of 10 (G5), rounding bounds (G4), measures in order (G4). The tier is read from the lesson's own numbers (Same).
+def _pw_tier(w):
+    return 0 if w <= 5 else 1 if w <= 10 else 2 if w <= 20 else 3
+
+
+PW9 = [  # (words, ask)
+    (r"^\| Which number is the whole\? \[PIC\]$|^(?:Look at the bar model\. )?Which number is the whole\? \| The whole is \.$", "which"),
+    (r"^Look at the bar model\. Complete\. \| The whole is \. The parts are and \.$", "both"),
+    (r"^Tiny says \d+ is the whole\. Is Tiny right\? Circle Yes or No\. \| Yes No$", "claim"),
+    (r"^Circle the whole\. \| \d+ \d+ \d+$", "circle"),
+    (r"^Circle the greater part\. \| \d+ \d+ \d+$", "greater"),
+]
+PW9_PIC = r"^(\d+) (\d+) (\d+)$"
+
+
+def partwhole_params(text, answer, pic, P):
+    s = re.match(PW9_PIC, _pic_text(pic))
+    ask = next((a for rx, a in PW9 if re.match(rx, text)), None)
+    if not s or not ask:
+        return {}
+    w, a, b = (int(x) for x in s.groups())
+    if a + b != w or a == b:
+        return {}
+    Q = {"ask": ask, "tier": _pw_tier(w), "key": None}
+    if "<rect" in (getattr(pic, "svg", "") or "") and "<circle" not in (getattr(pic, "svg", "") or ""):
+        Q["model"] = "bar"
+    return Q
+
+
+MW9 = [  # (words, ask)
+    (r"^(?:1 (?:half|third|quarter) is shaded\. )?Shade more parts to make 1 whole\. \| I shade more (?:halves|thirds|quarters)\.$", "shade"),
+    (r"^Shade more parts to make 1 whole\. \| (?:halves|thirds|quarters) and (?:halves|thirds|quarters) make 1 whole\.$", "and"),
+    (r"^The (?:circle|square|bar) is cut into (?:halves|thirds|quarters)\. \d (?:half|halves|third|thirds|quarter|quarters) (?:is|are) shaded\. How many (?:halves|thirds|quarters) are not shaded\? \| (?:halves|thirds|quarters)$", "not"),
+    (r"^A pizza is cut into (?:halves|thirds|quarters)\. \d (?:half|halves|third|thirds|quarter|quarters) ha(?:s|ve) olives\. How many (?:halves|thirds|quarters) have no olives\? \| (?:halves|thirds|quarters)$", "olives"),
+    (r"^\d (?:half|halves|third|thirds|quarter|quarters) (?:is|are) shaded\. How much more makes 1 whole\? \| \d \w+ \d \w+ \d \w+$", "more"),
+    (r"^A sandwich is cut into (?:halves|thirds|quarters)\. [A-Z][a-z]+ eats \d (?:half|halves|third|thirds|quarter|quarters)\. How much is left\? \| \d \w+ \d \w+ \d \w+$", "eat"),
+]
+
+
+def morewhole_params(text, answer, pic, P):
+    ask = next((a for rx, a in MW9 if re.match(rx, text)), None)
+    if not ask:
+        return {}
+    m = re.search(r"(\d) (?:half|halves|third|thirds|quarter|quarters) (?:is|are) shaded|eats (\d) |(\d) \w+ ha(?:s|ve) olives", text)
+    if m:
+        k = int(m.group(1) or m.group(2) or m.group(3))
+    else:  # the shaded parts are only in the picture: the answer says ("Shade 2 more. 2 quarters and 2 quarters make 1 whole.")
+        f = re.search(r"(\d) (?:halves|thirds|quarters) and (\d) (?:halves|thirds|quarters)|(\d) (?:half|third|quarter) and (\d)", answer or "")
+        k = int(f.group(1) or f.group(3)) if f else 1
+    return {"ask": ask, "tier": 0 if k == 1 else 1, "key": None}
+
+
+EX9_WORDS = (r"^(?:Find \d+ × 10¹, \d+ × 10² and \d+ × 10³\. Count the zeros\. What is the pattern\? \| The exponent is the number of \.|"
+             r"Complete\. Explain the pattern\. \| The exponent goes up by one each time\. The digits move one more place to the: left right|Complete\. \|)$")
+EX9_PIC = r"^([\d,.]+) ([×÷]) 10 1 = \1 \2 10 2 = \1 \2 10 3 =$|^([\d,.]+) [×÷] 10 [123] = ([\d,.]+) [×÷] 10 [123] = ([\d,.]+) [×÷] 10 [123] =$"
+
+
+def _dpn(s):
+    return len(s.split(".")[1]) if "." in s else 0
+
+
+def exprows_params(text, answer, pic, P):
+    if not re.match(EX9_WORDS, text):
+        return {}
+    m = re.match(r"^Find (\d+) × 10¹, \1 × 10² and \1 × 10³\.", text)
+    if m:
+        return {"form": "pattern", "op": "×", "exp": 1, "tier": 0 if len(m.group(1)) == 1 else 1, "key": None}
+    s = re.match(EX9_PIC, _pic_text(pic))
+    if not s:
+        return {}
+    if s.group(1):
+        x, op = s.group(1), s.group(2)
+        u = float(x.replace(",", ""))
+        if op == "×":
+            tier = [0 if u < 10 else 1, 2, 3][_dpn(x)] if _dpn(x) <= 2 else None
+        else:
+            tier = 0 if u >= 1000 and u % 1000 == 0 else 1 if u >= 100 and u % 10 == 0 else 2 if u >= 100 and _dpn(x) == 0 else 3 if u >= 10 and _dpn(x) == 0 else None
+        if tier is None:
+            return {}
+        return {"form": "pattern", "op": op, "exp": 1 if "Explain" in text else 0, "tier": tier, "key": None}
+    xs = [s.group(3), s.group(4), s.group(5)]
+    return {"form": "mixed", "tier": min(2, max(_dpn(x) for x in xs)), "key": None}
+
+
+BD9 = r"^A number has (1|2) decimal places?\. It rounds to (\d+(?:\.\d)?)\. Find the smallest and the largest number it can be\. \| smallest: largest:$"
+
+
+def bounds_params(text, answer, pic, P):
+    m = re.match(BD9, text)
+    if not m:
+        return {}
+    if m.group(1) == "1":
+        return {"tier": 0 if len(m.group(2)) == 1 else 1, "key": None} if "." not in m.group(2) else {}
+    return {"tier": 3 if m.group(2).endswith(".0") else 2, "key": None} if "." in m.group(2) else {}
+
+
+MO9 = r"^Order the (masses|heights|distances)\. Start with the (smallest|shortest)\. \|\s*$"
+MO9_PIC = r"^(\d\.\d+) (kg|m|km) (\d\.\d+) \2 (\d\.\d+) \2 (\d\.\d+) \2$"
+
+
+def measorder_params(text, answer, pic, P):
+    m, s = re.match(MO9, text), re.match(MO9_PIC, _pic_text(pic))
+    if not m or not s:
+        return {}
+    vals = [s.group(i) for i in (1, 3, 4, 5)]
+    dps = [_dpn(x) for x in vals]
+    mx, mixed = max(dps), len(set(dps)) > 1
+    tier = {(1, False): 0, (2, False): 1, (2, True): 2, (3, False): 3, (3, True): 4}.get((mx, mixed))
+    if tier is None:
+        return {}
+    return {"word": m.group(1), "start": m.group(2), "unit": s.group(2), "tier": tier, "key": None}
+
+
+ROUND9_PARAMS.update(fractions_partwhole=partwhole_params, fractions_morewhole=morewhole_params, fractions_exprows=exprows_params,
+                     fractions_bounds=bounds_params, fractions_measorder=measorder_params)
+NO_CHOICES.update({"fractions_partwhole", "fractions_morewhole", "fractions_exprows", "fractions_bounds", "fractions_measorder"})
+ROUND9_RULES += [
+    {"type": "fractions_partwhole", "grades": "K G1", "note": "round 9: parts and whole (which number is the whole)", "pattern": "|".join("(?:" + rx + ")" for rx, a in PW9), "pic": PW9_PIC},
+    {"type": "fractions_morewhole", "grades": "G2", "note": "round 9: how much more makes 1 whole", "pattern": "|".join("(?:" + rx + ")" for rx, a in MW9)},
+    {"type": "fractions_exprows", "grades": "G5", "note": "round 9: three rows of × and ÷ by 10¹, 10², 10³ (in the picture)", "pattern": EX9_WORDS, "pic": EX9_PIC},
+    {"type": "fractions_exprows", "grades": "G5", "note": "round 9: 6 × 10¹, 6 × 10², 6 × 10³", "pattern": r"^Find (\d+) × 10¹, \1 × 10² and \1 × 10³\. Count the zeros\. What is the pattern\? \| The exponent is the number of \.$"},
+    {"type": "fractions_bounds", "grades": "G4 G5", "note": "round 9: rounding, the smallest and the largest number", "pattern": BD9},
+    {"type": "fractions_measorder", "grades": "G4 G5", "note": "round 9: order measures with units (in the picture)", "pattern": MO9, "pic": MO9_PIC},
+]
