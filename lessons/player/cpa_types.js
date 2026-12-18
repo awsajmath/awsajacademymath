@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -4798,6 +4798,543 @@
     see.push({ text: last });
     return { type: 'compare-multi-digit', kind, make, see };
   } });
+
+  /* ---------------------------------------------------------------- place-value-3-4-digit: 3- and 4-digit place value (G1-G5)
+     Make (write) a number from its parts ("3 hundreds, 4 tens and 2 ones =", "Write the numeral for 600 + 5", "8,000 + 200 + 60 + 3 ="),
+     read a number from the card's own place value counters, base ten blocks or digit chart ("What number is shown?"), partition it
+     ("Partition 343.", "Write 762 in expanded form.", "738 = 700 + + 8", the card's part-whole model), partition flexibly with an
+     exchange ("461 = 300 + + 1", "Exchange 1 hundred for 10 tens. 2,239 = 2,000 + 100 + + 9"), the value of a digit ("What is the 3
+     in 234 worth?"), the digit in a place, how many of the biggest place, unit facts ("1 hundred = tens", "800 = hundreds",
+     "30 hundreds = thousands", "13 tens = hundred + tens"), and number words ("Write 317 in words.", "four hundred twenty-three").
+     Make it (K-G3 always, full mode): base ten blocks (hundred flats, ten rods, cubes) for 3-digit numbers in K-G3 unless the card
+     uses counters; place value counters (1, 10, 100, 1,000) for 1,000s, in G4-G5 and where the card uses counters; on a Th H T O mat.
+     See it: a place value chart with the digits, then the expanded form or the part-whole model with empty boxes for what is asked.
+     No step or picture gives the answer: the number asked for, a missing part, a digit's value or the words are never printed. */
+  const PV3_FULL = { 3: 'Thousands', 2: 'Hundreds', 1: 'Tens', 0: 'Ones' };
+  const PV3_BLK = { 0: ['cube', 'cubes'], 1: ['ten rod', 'ten rods'], 2: ['hundred flat', 'hundred flats'] };
+  const pv3Nm = (k, n) => P10_W[k][n === 1 ? 0 : 1];
+  const pv3List = a => a.length > 1 ? `${a.slice(0, -1).join(', ')} and ${a[a.length - 1]}` : a[0] || '';
+  // a whole number 100 to 9,999 as written: {s, v, d, hi}
+  function pv3N(s, lo) {
+    s = String(s).trim(); if (!/^(?:\d{1,3}(?:,\d{3})+|\d+)$/.test(s) || /^0\d/.test(s)) return null;
+    const v = +s.replace(/,/g, ''); if (!(v >= (lo == null ? 100 : lo) && v <= 9999)) return null;
+    const d = p10Dig(String(v)); return { s: fmt(v), v, d, hi: String(v).length - 1 };
+  }
+  const pv3Cnt = v => { const d = p10Dig(String(v)), c = {}; Object.keys(d).forEach(k => { c[k] = d[k]; }); return c; };
+  // counts {k: n} in words: "3 hundreds, 4 tens and 2 ones" or, with blocks, "3 hundred flats, 4 ten rods and 2 cubes" (zeros left out)
+  const pv3Say = (c, blk) => pv3List(Object.keys(c).map(Number).filter(k => c[k]).sort((a, b) => b - a).map(k => `${c[k]} ${blk && PV3_BLK[k] ? PV3_BLK[k][c[k] === 1 ? 0 : 1] : pv3Nm(k, c[k])}`));
+  // number words to 9,999
+  const PV3_1 = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
+  const PV3_T = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
+  function pv3FromWords(w) {
+    w = w.toLowerCase().replace(/[,]/g, ' ').replace(/\band\b/g, ' ').replace(/\s+/g, ' ').trim(); if (!w) return null;
+    let v = 0, cur = 0, seen = 0; const toks = w.split(' ');
+    for (const tk of toks) { let m;
+      if (tk === 'thousand') { if (!cur || v) return null; v = cur * 1000; cur = 0; seen = 3; }
+      else if (tk === 'hundred') { if (!cur || cur > 9 || cur % 1) return null; cur *= 100; }
+      else if ((m = /^([a-z]+)-([a-z]+)$/.exec(tk))) { const a = PV3_T.indexOf(m[1]), b = PV3_1.indexOf(m[2]); if (a < 2 || b < 1 || b > 9 || cur % 100) return null; cur += a * 10 + b; }
+      else if (PV3_T.indexOf(tk) >= 2) { if (cur % 100) return null; cur += PV3_T.indexOf(tk) * 10; }
+      else if (PV3_1.indexOf(tk) >= 1) { const n = PV3_1.indexOf(tk); if (cur % 10 || (cur % 100 && n >= 10)) return null; cur += n; }
+      else return null; }
+    v += cur; return v >= 1 && v <= 9999 ? (seen || v >= 100 ? v : v) : null;
+  }
+  // the place value chart: cells {k: text | '' (empty box) | null (blank)}; o.ring k; o.gold {k: true} (a 0 written in gold); o.top: the
+  // number or words over it; o.heads {k: text}: what each column holds, over the headings (number words)
+  function pv3Chart(hi, cells, o) {
+    o = o || {}; const nc = hi + 1, CW = nc >= 4 ? 128 : 140, X0 = 20, hh = o.heads ? 40 : 0, ty = o.top ? 44 : 0, Y0 = 10 + ty + hh, W = X0 * 2 + nc * CW, xk = k => X0 + (hi - k) * CW;
+    let s = '';
+    if (o.top) s += txt(W / 2, 30, o.top, { size: 28, fill: INK });
+    for (let k = hi; k >= 0; k--) { const x = xk(k), v = cells[k];
+      if (o.heads && o.heads[k]) s += txt(x + CW / 2, Y0 - 20, o.heads[k], { size: 18, w: 600, fill: '#5F6B7A' });
+      s += `<rect x="${x}" y="${Y0}" width="${CW}" height="38" fill="${PBG[k]}" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, Y0 + 20, PV3_FULL[k], { size: 19, fill: PCOL[k] });
+      s += `<rect x="${x}" y="${Y0 + 38}" width="${CW}" height="82" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
+      if (v === '') s += `<rect x="${x + CW / 2 - 28}" y="${Y0 + 55}" width="56" height="48" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.2" stroke-dasharray="6 4"/>`;
+      else if (v != null) s += txt(x + CW / 2, Y0 + 80, v, { size: String(v).length > 2 ? 30 : 42, w: 800, fill: o.gold && o.gold[k] ? GOLD : INK }); }
+    if (o.ring != null) s += `<rect x="${xk(o.ring) + 3}" y="${Y0 + 2}" width="${CW - 6}" height="116" rx="14" fill="none" stroke="${GOLD}" stroke-width="5"/>`;
+    return svg(W, Y0 + 130, s);
+  }
+  // the expanded form: items are text, '' (an empty box) or an operator ('+', '=')
+  function pv3Sum(items) {
+    let x = 16, s = ''; const H = 80, y = 40;
+    items.forEach(it => {
+      if (it === '+' || it === '=') { s += txt(x + 16, y, it, { size: 30, w: 600 }); x += 32; return; }
+      if (it === '') { s += `<rect x="${x}" y="${y - 26}" width="78" height="52" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="6 4"/>`; x += 86; return; }
+      const w = String(it).length * 17 + 18; s += txt(x + w / 2, y + 1, it, { size: 30 }); x += w + 8; });
+    return svg(Math.max(x + 16, 200), H, s);
+  }
+  // a part-whole model: the whole on top ('' = empty box), 2 to 4 parts below
+  function pv3PW(whole, parts) {
+    const n = parts.length, W = Math.max(420, n * 130 + 40), sp = (W - 120) / Math.max(1, n - 1); let s = '';
+    const node = (x, y, v, top) => v === '' ? `<rect x="${x - 46}" y="${y - 28}" width="92" height="56" rx="8" fill="#fff" stroke="${INK}" stroke-width="2.6" stroke-dasharray="7 5"/>` : `<circle cx="${x}" cy="${y}" r="46" fill="${top ? '#FFF3D6' : '#fff'}" stroke="${INK}" stroke-width="2.6"/>` + txt(x, y + 1, v, { size: String(v).length > 4 ? 22 : 26 });
+    parts.forEach((p, i) => { const x = n === 1 ? W / 2 : 60 + i * sp; s += `<line x1="${W / 2}" y1="76" x2="${x}" y2="150" stroke="${INK}" stroke-width="2.4"/>`; });
+    s += node(W / 2, 52, whole, true); parts.forEach((p, i) => { s += node(n === 1 ? W / 2 : 60 + i * sp, 176, p); });
+    return svg(W, 232, s);
+  }
+  // unit facts: n big units (place a) each split into 10 strips of place a - 1; o.group: m small units in rows of 10, each row ringed
+  function pv3Units(n, a, o) {
+    o = o || {}; let s = '';
+    if (o.group) { const m = o.group, rows = Math.ceil(m / 10), r = 11, g = 26;
+      for (let i = 0; i < m; i++) { const cx = 34 + (i % 10) * g, cy = 30 + Math.floor(i / 10) * (g + 10); s += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${PCOL[a]}" stroke="${INK}" stroke-width="1.2"/>`; }
+      if (o.ring) for (let rr = 0; rr < Math.floor(m / 10); rr++) s += `<rect x="${16}" y="${14 + rr * (g + 10)}" width="${10 * g + 10}" height="32" rx="14" fill="none" stroke="${GOLD}" stroke-width="3.2"/>`;
+      return svg(10 * g + 50, 30 + rows * (g + 10), s); }
+    const per = Math.min(n, 5), bw = 100, bh = 100, gp = 16, rows = Math.ceil(n / per);
+    for (let i = 0; i < n; i++) { const x = 16 + (i % per) * (bw + gp), y = 16 + Math.floor(i / per) * (bh + gp);
+      s += `<rect x="${x}" y="${y}" width="${bw}" height="${bh}" fill="${PBG[a]}" stroke="${INK}" stroke-width="2.4"/>`;
+      for (let j = 1; j < 10; j++) s += `<line x1="${x + j * 10}" x2="${x + j * 10}" y1="${y}" y2="${y + bh}" stroke="${PCOL[a - 1]}" stroke-width="1.6"/>`;
+      if (o.gold != null && i === o.gold) s += `<rect x="${x}" y="${y}" width="10" height="${bh}" fill="none" stroke="${GOLD}" stroke-width="3"/>`; }
+    return svg(16 * 2 + per * (bw + gp) - gp, 16 * 2 + rows * (bh + gp) - gp, s);
+  }
+  // the card's own picture: place value counters (labeled 1,000 / 100 / 10 / 1, or plain ones under the chart's headings), base ten
+  // blocks (thousand cubes, hundred flats, ten rods, cubes; loose or in a chart), a digit chart, or a part-whole model
+  function pv3Read(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.closest && x.closest('.cpa-pill, .cpa-chips, .ps-layer, .answer, button, .pm')) && !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')));
+    if (svgs.length !== 1) return null;
+    const S = svgs[0], A = (e, k) => parseFloat(e.getAttribute(k)) || 0;
+    const texts = [...S.querySelectorAll('text')].map(e => ({ s: e.textContent.trim(), x: A(e, 'x'), y: A(e, 'y') }));
+    const HD = { Th: 3, H: 2, T: 1, O: 0, Thousands: 3, Hundreds: 2, Tens: 1, Ones: 0 };
+    const heads = texts.filter(t => HD[t.s] != null), circles = [...S.querySelectorAll('circle')].map(e => ({ x: A(e, 'cx'), y: A(e, 'cy'), r: A(e, 'r') }));
+    const rects = [...S.querySelectorAll('rect')].map(e => ({ x: A(e, 'x'), y: A(e, 'y'), w: A(e, 'width'), h: A(e, 'height') })), polys = S.querySelectorAll('polygon').length;
+    // part-whole model: circles r ≈ 34 joined by lines, numbers at their centres
+    if (!heads.length && circles.length >= 3 && circles.every(c => c.r >= 20 && c.r <= 70) && S.querySelectorAll('line').length === circles.length - 1 && !rects.length) {
+      const top = circles.reduce((a, b) => (b.y < a.y ? b : a)), low = circles.filter(c => c !== top).sort((a, b) => a.x - b.x);
+      if (low.some(c => Math.abs(c.y - low[0].y) > 2) || top.y >= low[0].y) return null;
+      const at = c => { const t = texts.find(q => Math.abs(q.x - c.x) < c.r && Math.abs(q.y - c.y) < c.r); return t ? t.s : ''; };
+      if (texts.length !== [top].concat(low).filter(c => at(c)).length) return null;
+      return { pw: true, whole: at(top), parts: low.map(at) };
+    }
+    if (heads.length >= 2) {   // a chart: columns from the headings
+      const hs = heads.slice().sort((a, b) => a.x - b.x), ks = hs.map(h => HD[h.s]);
+      if (ks.some((k, i) => i && k !== ks[i - 1] - 1) || ks[ks.length - 1] !== 0 || hs.some(h => Math.abs(h.y - hs[0].y) > 2)) return null;
+      const colW = hs.length > 1 ? hs[1].x - hs[0].x : 100, colOf = x => { const i = Math.round((x - hs[0].x) / colW); return i >= 0 && i < hs.length && Math.abs(x - hs[i].x) <= colW / 2 + 1 ? ks[i] : null; };
+      const rest = texts.filter(t => HD[t.s] == null);
+      // a digit chart: one digit (or one number word) under each heading
+      if (!circles.length && rest.length === hs.length && rest.every(t => /^\d$/.test(t.s))) {
+        const d = {}; rest.forEach(t => { d[colOf(t.x)] = +t.s; }); if (Object.keys(d).length !== hs.length) return null;
+        return { digits: d, hi: ks[0] };
+      }
+      if (!circles.length && rest.length === hs.length && rest.every(t => /^[a-z -]+$/.test(t.s))) return { words: rest.sort((a, b) => a.x - b.x).map(t => t.s), hi: ks[0] };
+      const cnt = {}; ks.forEach(k => { cnt[k] = 0; });
+      if (circles.length) {   // counters: by their label, else by their column
+        const labs = rest.filter(t => /^(?:1,000|1000|100|10|1)$/.test(t.s));
+        if (rest.length !== labs.length) return null;
+        if (labs.length && labs.length !== circles.length) return null;
+        for (const c of circles) { const k = colOf(c.x); if (k == null) return null;
+          if (labs.length) { const lb = labs.find(t => Math.abs(t.x - c.x) < c.r && Math.abs(t.y - c.y) < c.r + 2); if (!lb || String(10 ** k) !== lb.s.replace(/,/g, '')) return null; }
+          cnt[k]++; }
+        return { cnt, hi: ks[0], counters: true, gray: !labs.length };
+      }
+      // blocks in a chart: the items in each column (not its cells); a thousand cube is 2 polygons and a front square
+      if (rest.length) return null;
+      const cellW = colW - 4, items = rects.filter(r => !(r.w >= cellW - 2 && (r.h >= 30)));
+      for (const r of items) { const k = colOf(r.x + r.w / 2); if (k == null) return null; cnt[k]++; }
+      if (polys !== 2 * (cnt[3] || 0)) return null;
+      return { cnt, hi: ks[0], blocks: true };
+    }
+    if (heads.length) return null;
+    // loose counters, labeled
+    if (circles.length && !rects.length && !polys) {
+      if (texts.length !== circles.length) return null; const cnt = {};
+      for (const c of circles) { const lb = texts.find(t => Math.abs(t.x - c.x) < c.r && Math.abs(t.y - c.y) < c.r + 2); if (!lb) return null;
+        const k = { '1,000': 3, 1000: 3, 100: 2, 10: 1, 1: 0 }[lb.s]; if (k == null) return null; cnt[k] = (cnt[k] || 0) + 1; }
+      return { cnt, hi: Math.max(...Object.keys(cnt).map(Number)), counters: true, loose: true };
+    }
+    // loose base ten blocks: flats (big squares), rods (10 to 1), cubes (small squares); no text, no thousand cubes
+    if (!circles.length && !polys && !texts.length && rects.length) {
+      const sq = rects.filter(r => Math.abs(r.w - r.h) < 1), unit = Math.min(...rects.map(r => Math.min(r.w, r.h)));
+      const cnt = { 2: 0, 1: 0, 0: 0 };
+      for (const r of rects) { const a = Math.max(r.w, r.h) / Math.min(r.w, r.h), big = Math.max(r.w, r.h);
+        if (Math.abs(r.w - r.h) < 1 && big >= 40) cnt[2]++; else if (a > 8.5 && a < 11.5) cnt[1]++; else if (Math.abs(r.w - r.h) < 1 && big <= 25) cnt[0]++; else return null; }
+      if (!sq.length && !cnt[1]) return null;
+      return { cnt, hi: 2, blocks: true, loose: true };
+    }
+    return null;
+  }
+  const pv3Arr = (c, hi) => Array.from({ length: hi + 1 }, (_, k) => c[k] || 0);
+  // an expression "300 + + 1" or "+ +" into parts: numbers or null (a blank)
+  function pv3Expr(e) {
+    e = e.trim(); if (!/^[\d,+ ]*$/.test(e) || !/\+/.test(e)) return null;
+    const ps = e.split('+').map(x => x.trim());
+    if (ps.some(x => x && !/^(?:\d{1,3}(?:,\d{3})+|\d+)$/.test(x))) return null;
+    return ps.map(x => x ? +x.replace(/,/g, '') : null);
+  }
+  // the column of each part: one part per place from the biggest, or one per non-zero digit
+  function pv3Cols(N, parts) {
+    const places = []; for (let k = N.hi; k >= 0; k--) places.push(k);
+    const nz = places.filter(k => N.d[k]);
+    const cols = parts.length === places.length ? places : parts.length === nz.length ? nz : null; if (!cols) return null;
+    if (parts.some((p, i) => p != null && (p % 10 ** cols[i] || p === 0))) return null;
+    return cols;
+  }
+  T.push({ id: 'place-value-3-4-digit', match(t, ctx) {
+    ctx = ctx || {}; const card = ctx.card || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase().replace(/^G/, ''); if (!/^(K|[1-5])$/.test(G)) return null;
+    const gn = G === 'K' ? 0 : +G, el = ctx.el && ctx.el.querySelectorAll ? ctx.el : null;
+    const tagEl = el ? el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
+    t = t.replace(/^[★\s]+/, '').replace(/\s+/g, ' ').replace(/[“”]/g, '"').replace(/’/g, "'").trim();
+    if (/[<>×÷−]|\d\.\d|\b(?:true|false|tiny|says?|correct|right|wrong|explain|why|because|compare|greater|less|more|fewer|round|riyals?|dh|QR|cm|kg|ml|km|mm|missing digits?|cards?|odd|even|multiple)\b/i.test(t)) return null;
+    const quick = ctx.mode === 'quick', cardTx = [card.tp || ''].concat(card.make || [], card.see || []).join(' ');
+    const NUM = '((?:\\d{1,3}(?:,\\d{3})+|\\d+))';
+    const pic = () => pv3Read(el);
+    const usesCounters = /counters?/i.test(t) || /place value counters/i.test(cardTx) && !/base (?:10|ten)|flats?|rods?/i.test(t);
+    const tool = v => gn >= 4 || v >= 1000 || usesCounters || G === '' ? 'counters' : /base (?:10|ten)|flats?|rods?|pieces/i.test(t + ' ' + cardTx) || gn <= 3 ? 'blocks' : 'counters';
+    let K = null, m;
+    // ---- counts: "3 hundreds, 4 tens and 2 ones", "4 thousands, 0 hundreds, 6 tens, 2 ones", "3 tens, 8 ones and 4 hundreds", "3 hundred-counters"
+    const CNT = '(\\d{1,2}) (thousand|hundred|ten|one)s?(?:-counters?)?';
+    const counts = s => { const re = new RegExp(`^${CNT}((?:(?:,| and|, and)? ${CNT})*)$`); if (!re.test(s)) return null;
+      const c = {}, order = []; for (const q of s.matchAll(new RegExp(CNT, 'g'))) { const k = { thousand: 3, hundred: 2, ten: 1, one: 0 }[q[2]]; if (c[k] != null) return null; c[k] = +q[1]; order.push(k); }
+      const v = Object.keys(c).reduce((a, k) => a + c[k] * 10 ** k, 0); if (!(v >= 100 && v <= 9999)) return null;
+      return { c, v, mixed: order.some((k, i) => i && k > order[i - 1]), big: Object.values(c).some(n => n > 9) }; };
+    const CNTS = `(${CNT}(?:(?:,| and|, and)? ${CNT})*)`;
+    if ((m = new RegExp(`^(?:Write the number:? |Write the numeral:? |What number is shown\\? |Count the candies\\. |What is the number\\? )?${CNTS}(?:\\.|,)?(?: (?:=|is \\.|Write the number\\.|What is the number\\?|How many\\?|The number is \\.?|The number is))*$`).exec(t)) && counts(m[1]) && !pv3One10(counts(m[1]).c)) K = { k: 'compose', items: [counts(m[1])] };   // "10 tens =" is a unit fact
+    else if ((m = new RegExp(`^([A-Z][a-z]+) has ${CNTS}\\. What is \\1's number\\?$`).exec(t)) && counts(m[2])) K = { k: 'compose', items: [counts(m[2])], who: m[1] };
+    else if ((m = new RegExp(`^${CNTS}\\. Circle:? ${NUM}, ${NUM} or ${NUM}\\?$`).exec(t)) && counts(m[1])) { const ch = [m[m.length - 3], m[m.length - 2], m[m.length - 1]]; if (ch.every(x => pv3N(x, 10))) K = { k: 'compose', items: [counts(m[1])], circle: true }; }
+    else if ((m = new RegExp(`^What number is shown\\? ${CNTS} ${NUM} \\+ ${NUM}(?: \\+ ${NUM})?(?: \\+ ${NUM})? =$`).exec(t)) && counts(m[1])) {
+      const it = counts(m[1]), ps = [...t.slice(t.indexOf(m[1]) + m[1].length).matchAll(/(?:\d{1,3}(?:,\d{3})+|\d+)/g)].map(x => +x[0].replace(/,/g, ''));
+      if (!it.big && !it.mixed && ps.reduce((a, b) => a + b, 0) === it.v) K = { k: 'compose', items: [it], exp: true }; }
+    else if ((m = /^Write the numbers?\. (.+ =)$/.exec(t))) {
+      const segs = m[1].split(' =').map(x => x.trim()).filter(Boolean), its = segs.map(counts);
+      if (segs.length >= 2 && its.every(Boolean)) K = { k: 'compose', items: its }; }
+    // ---- from the parts: "Write the numeral for 600 + 5.", "8,000 + 200 + 60 + 3 =", "Find the whole. = 700 + 5 = 60 + 2 + 400"
+    const partsOf = e => { const ps = pv3Expr(e); if (!ps || ps.some(p => p == null) || ps.length < 2) return null;
+      const v = ps.reduce((a, b) => a + b, 0); if (!(v >= 100 && v <= 9999)) return null;
+      const ks = ps.map(p => { const k = String(p).length - 1; return p % 10 ** k === 0 && p / 10 ** k <= 9 ? k : null; });
+      if (ks.some(k => k == null) || new Set(ks).size !== ks.length) return null;
+      const c = {}; ps.forEach((p, i) => { c[ks[i]] = p / 10 ** ks[i]; });
+      return { c, v, ps, mixed: ks.some((k, i) => i && k > ks[i - 1]) }; };
+    if (!K) {
+      if ((m = /^Write the numeral for ([\d,+ ]+)\.$/.exec(t)) && partsOf(m[1])) K = { k: 'fromExp', items: [partsOf(m[1])] };
+      else if ((m = /^(?:Write the number in standard form\. |What number is shown\? )?([\d,+ ]+) =$/.exec(t)) && partsOf(m[1])) K = { k: 'fromExp', items: [partsOf(m[1])] };
+      else if ((m = /^What number is shown\? ([\d,+ ]+) =$/.exec(t))) {   // 1,000 + 1,300 + 40 + 2 = (one part is not a single digit)
+        const ps = pv3Expr(m[1]), v = ps && ps.every(p => p != null) ? ps.reduce((a, b) => a + b, 0) : 0, N = pv3N(String(v));
+        const cols = N && ps.length === N.hi + 1 ? pv3Cols(N, ps) : null;
+        if (cols) { const c = {}; ps.forEach((p, i) => { c[cols[i]] = p / 10 ** cols[i]; }); if (Object.values(c).some(n => n > 9) && Object.values(c).every(n => n <= 19)) K = { k: 'fromExp', items: [{ c, v, ps, big: true }] }; } }
+      else if ((m = /^Find the whole\. ((?:= [\d,+ ]+ ?)+)$/.exec(t))) { const its = m[1].split('=').map(x => x.trim()).filter(Boolean).map(partsOf); if (its.length && its.every(Boolean)) K = { k: 'fromExp', items: its }; }
+    }
+    // ---- number words
+    if (!K) {
+      if ((m = new RegExp(`^Write ${NUM} in words\\.?$`).exec(t)) && pv3N(m[1])) K = { k: 'n2w', N: pv3N(m[1]) };
+      else if ((m = /^Write the numeral for ([a-z ,-]+)\.$/.exec(t)) && pv3FromWords(m[1]) >= 100) K = { k: 'w2n', items: [{ w: m[1], N: pv3N(String(pv3FromWords(m[1]))) }] };
+      else if ((m = /^Write the number\. ((?:[a-z ,-]+: ?)+)$/.exec(t))) { const ws = m[1].split(':').map(x => x.trim()).filter(Boolean), vs = ws.map(pv3FromWords);
+        if (ws.length >= 2 && vs.every(v => v >= 100)) K = { k: 'w2n', items: ws.map((w, i) => ({ w, N: pv3N(String(vs[i])) })) }; }
+    }
+    // ---- the value of a digit, the digit in a place, how many
+    if (!K) {
+      let D = null, NS = null, opts = null;
+      if ((m = new RegExp(`^What is the (\\d) (?:worth )?in ${NUM}(?: worth)?\\?(?: (.+)\\?)?$`).exec(t))) { D = m[1]; NS = m[2]; opts = m[3]; }
+      else if ((m = new RegExp(`^(?:What is|Write) the value of the (\\d) in ${NUM}(?:\\?|\\.)(?: The \\1 is worth)?$`).exec(t))) { D = m[1]; NS = m[2]; }
+      else if ((m = new RegExp(`^The value of the (\\d) in ${NUM} is \\.$`).exec(t))) { D = m[1]; NS = m[2]; }
+      else if ((m = new RegExp(`^What is the value of the (\\d) in ${NUM}\\? (a\\) .+)$`).exec(t))) { D = m[1]; NS = m[2]; opts = m[3]; }
+      else if ((m = new RegExp(`^Circle the value of the (\\d) in ${NUM}\\. (?:\\2 )?(\\d+)$`).exec(t))) { D = m[1]; NS = m[2]; opts = m[3]; }
+      if (D != null) { const N = pv3N(NS); if (N) { const ks = Object.keys(N.d).filter(k => String(N.d[k]) === D).map(Number);
+        const okOpts = !opts || (() => { const want = [0, 1, 2, 3].filter(k => k <= N.hi).map(k => fmt(+D * 10 ** k)); const o = opts.replace(/[a-d]\)\s*/g, ' ').replace(/,? or /g, ' ').replace(/,\s/g, ' ').trim();
+          if (/^\d+$/.test(o)) return want.slice(0, 3).join('') === o || want.join('') === o; return o.split(/\s+/).every(x => want.includes(x)); })();
+        if (ks.length === 1 && D !== '0' && okOpts) K = { k: 'value', items: [{ N, D: +D, at: ks[0] }], opts: !!opts }; } }
+      if (!K && (m = /^(?:What is the value of the (\d) in each number\?|Write the value of the (\d)\.) ((?:(?:\d{1,3}(?:,\d{3})+|\d+): ?)+)$/.exec(t))) {
+        const D2 = +(m[1] || m[2]), ns = m[3].split(':').map(x => x.trim()).filter(Boolean).map(x => pv3N(x));
+        if (ns.length >= 2 && ns.every(N => N && Object.values(N.d).filter(d => d === D2).length === 1)) K = { k: 'value', items: ns.map(N => ({ N, D: D2, at: +Object.keys(N.d).find(k => N.d[k] === D2) })) }; }
+      if (!K && (m = new RegExp(`^What digit is in the (thousands|hundreds|tens|ones) place of ${NUM}\\?$`).exec(t))) { const N = pv3N(m[2]), k = { thousands: 3, hundreds: 2, tens: 1, ones: 0 }[m[1]]; if (N && k <= N.hi) K = { k: 'digit', N, at: k }; }
+      if (!K && ((m = new RegExp(`^How many (thousands|hundreds) (?:are )?in ${NUM}\\?$`).exec(t)) || (m = new RegExp(`^${NUM} has (thousands|hundreds)$`).exec(t)))) {
+        const N = pv3N(/\d/.test(m[1]) ? m[1] : m[2]), k = { thousands: 3, hundreds: 2 }[/\d/.test(m[1]) ? m[2] : m[1]];
+        if (N && k === N.hi) K = { k: 'digit', N, at: k, many: true }; }
+    }
+    // ---- unit facts: "1 hundred = tens", "100 = tens", "800 = hundreds", "10 hundreds =", "30 hundreds = thousands", "13 tens = hundred + tens"
+    if (!K) {
+      const KN = { thousand: 3, hundred: 2, ten: 1, one: 0 }, U = '(thousand|hundred|ten|one)s?';
+      const unit = (n, a, b, rev) => { const V = n * 10 ** a; if (!(V >= 100 && V <= 9999) || Math.abs(a - b) !== 1) return null; if (b < a) return { k: 'units', n, a, b, V }; return V % 10 ** b ? null : { k: 'units', n, a, b, V, up: true }; };
+      const one = s => { let q;
+        if ((q = new RegExp(`^(\\d{1,2}) ${U} (?:=|is equal to) ${U}$`).exec(s))) return unit(+q[1], KN[q[2]], KN[q[3]]);
+        if ((q = new RegExp(`^${NUM} = ${U}$`).exec(s))) { const N = pv3N(q[1]), b = KN[q[2]]; if (!N || N.v % 10 ** N.hi) return null; return N.hi - b === 1 ? unit(N.d[N.hi], N.hi, b) : null; }
+        if ((q = new RegExp(`^(\\d{1,2}) ${U} =$`).exec(s))) { const a = KN[q[2]], n = +q[1]; return n >= 10 ? unit(n, a, a + 1) && Object.assign(unit(n, a, a + 1), { num: true }) : null; }
+        return null; };
+      if ((m = /^(?:Complete\. )?((?:\d{1,2} [a-z]+s? (?:=|is equal to) [a-z]+s?|(?:\d{1,3}(?:,\d{3})+|\d+) = [a-z]+s?|\d{1,2} [a-z]+s? =)(?: (?:\d{1,2} [a-z]+s? (?:=|is equal to) [a-z]+s?|(?:\d{1,3}(?:,\d{3})+|\d+) = [a-z]+s?|\d{1,2} [a-z]+s? =))*)$/.exec(t))) {
+        const segs = m[1].match(/\d{1,2} [a-z]+s? (?:=|is equal to) [a-z]+s?|(?:\d{1,3}(?:,\d{3})+|\d+) = [a-z]+s?|\d{1,2} [a-z]+s? =/g), its = segs.map(one);
+        if (its.every(Boolean) && its.length <= 2) K = { k: 'units', items: its }; }
+      else if ((m = new RegExp(`^How many ${U} make (1 hundred|1 thousand|${NUM})\\?$`).exec(t))) { const b = KN[m[1]], N = /^1 /.test(m[2]) ? { v: m[2] === '1 hundred' ? 100 : 1000 } : pv3N(m[2]);
+        const a = N && Math.round(Math.log10(N.v)); if (N && 10 ** a === N.v && a - b === 1) K = { k: 'units', items: [unit(1, a, b)] }; }
+      else if ((m = new RegExp(`^How many tens are in ${NUM}\\? (?:${NUM} = tens ?)+$`).exec(t))) { const its = [...t.matchAll(/(\d{3}) = tens/g)].map(q => one(`${q[1]} = tens`)); if (its.length && its.every(Boolean)) K = { k: 'units', items: its }; }
+      else if ((m = new RegExp(`^(?:Complete\\. )?There are hundreds in ${NUM}\\.$`).exec(t))) { const N = pv3N(m[1]); if (N && N.hi === 3 && N.v % 1000 === 0) K = { k: 'units', items: [Object.assign(unit(N.d[3], 3, 2), {})] }; }
+      else if ((m = /^(\d{2}) tens (?:=|is) 1 hundred (?:\+|and) tens$/.exec(t)) && +m[1] > 10 && +m[1] < 20) K = { k: 'units13', n: +m[1] };
+      else if ((m = /^(\d{2}) tens = hundred \+ tens$/.exec(t)) && +m[1] > 10 && +m[1] < 20) K = { k: 'units13', n: +m[1] };
+      else if ((m = /^How many thousands\? (\d{2}) hundreds = thousands The number is$/.exec(t))) { const u = unit(+m[1], 2, 3); if (u) K = { k: 'units', items: [u], num: true }; }
+    }
+    // ---- partition and flexible partition: "Partition 343.", "Write 762 in expanded form. + +", "738 = 700 + + 8", "461 = 300 + + 1"
+    if (!K) K = (() => { let K = null;
+      let N = null, ex = null, words = false, told = null, pw = false, given = null;
+      const TOLD = /^(?:[A-Z][a-z]+ exchanges|Exchange) 1 (thousand|hundred|ten) for 10 (hundreds|tens|ones)\. /;
+      let s = t; const tm = TOLD.exec(s); if (tm) { told = { thousand: 3, hundred: 2, ten: 1 }[tm[1]]; if ({ hundreds: 2, tens: 1, ones: 0 }[tm[2]] !== told - 1) return null; s = s.slice(tm[0].length); }
+      s = s.replace(/^Complete\. /, '');
+      if ((m = new RegExp(`^(?:Put the counters in order\\. )?Partition ${NUM}\\.(?: Write the parts\\.)?(?: Complete the part-whole model\\.)?(?: ${CNTS})?(?: ${NUM} = ([+ ]+))?$`).exec(s))) {
+        N = pv3N(m[1]); if (!N) return null; const cs = m[2] ? counts(m[2]) : null; if (m[2] && (!cs || cs.v !== N.v || cs.mixed)) return null;
+        const tail = m[m.length - 1], tn = m[m.length - 2]; if (tail) { if (tn !== m[1]) return null; ex = pv3Expr(tail); }
+        pw = /part-whole/.test(s); if (pw) { const r = pic(); if (r && r.pw) { if (r.whole !== N.s || r.parts.some(Boolean)) return null; ex = r.parts.map(() => null); } }
+        if (!ex && !pw) { const r = pic(); if (r && r.pw) { if (r.whole !== N.s || r.parts.some(Boolean)) return null; ex = r.parts.map(() => null); pw = true; } }
+      } else if ((m = new RegExp(`^(?:1\\. )?Write ${NUM} in expanded form\\.(?: (?:2\\. Write it in words|Then write it in words)\\.)?(?: \\1 =)?( [\\d,+ ]+)?$`).exec(s))) {
+        N = pv3N(m[1]); words = /words/.test(s); ex = m[2] ? pv3Expr(m[2]) : null; if (m[2] && !ex) return null;
+      } else if ((m = new RegExp(`^(?:${NUM} = [\\d,+ ]+ )?${NUM} = ([\\d,+ ]+)$`).exec(s))) {
+        N = pv3N(m[2]); ex = pv3Expr(m[3]); if (!ex || !ex.some(p => p == null)) return null;
+        if (m[1] && m[1] !== m[2]) return null;
+      } else if ((m = /^(?:(?:\d{1,3}(?:,\d{3})+|\d+) has 0 (?:hundreds|tens|ones)\. |There are 0 (?:hundreds|tens|ones)(?: and 0 (?:hundreds|tens|ones))?\. |The parts can be in any order\. )?Complete the part-whole model\.$/.exec(s))) {
+        const r = pic(); if (!r || !r.pw) return null; pw = true;
+        if (!r.whole && r.parts.every(Boolean)) { const ps = r.parts.map(p => +p.replace(/,/g, '')), v = ps.reduce((a, b) => a + b, 0), it = partsOf(r.parts.join(' + ')); if (!it) return null; return { k: 'fromExp', items: [it], pw: true }; }
+        N = pv3N(r.whole); if (!N) return null;
+        given = r.parts.map(p => p ? +p.replace(/,/g, '') : null); if (given.some(p => p != null && !(p > 0))) return null; ex = given;
+      } else return null;
+      if (!N) return null;
+      if (!ex) ex = Object.keys(N.d).map(Number).filter(k => N.d[k]).sort((a, b) => b - a).map(() => null);
+      // the given parts: all digit values (a partition), or one or two not (a flexible partition)
+      const canon = k => N.d[k] * 10 ** k, nzK = Object.keys(N.d).map(Number).filter(k => N.d[k]).sort((a, b) => b - a);
+      const gv = ex.filter(p => p != null), blanks = ex.filter(p => p == null).length;
+      if (!blanks) return null;
+      if (pw && given && gv.every(p => nzK.some(k => canon(k) === p)) && new Set(gv).size === gv.length && ex.length === nzK.length) {   // parts in any order
+        K = { k: 'part', N, ex, pw: true };
+      } else {
+        const cols = pv3Cols(N, ex); if (!cols) return null;
+        const flex = ex.some((p, i) => p != null && p !== canon(cols[i])) || told != null;
+        if (!flex) K = { k: 'part', N, ex, cols, pw, words };
+        else {
+          // the count in each column after the exchanges: one blank takes the rest; two blanks only when the card says which exchange
+          const cnt = {}; cols.forEach((c, i) => { if (ex[i] != null) cnt[c] = ex[i] / 10 ** c; });
+          const bl = cols.filter((c, i) => ex[i] == null);
+          if (bl.length === 1) { const rest = N.v - gv.reduce((a, b) => a + b, 0); if (rest <= 0 || rest % 10 ** bl[0]) return null; cnt[bl[0]] = rest / 10 ** bl[0]; }
+          else if (told != null && bl.length === 2 && bl.includes(told) && bl.includes(told - 1)) { cnt[told] = N.d[told] - 1; cnt[told - 1] = (N.d[told - 1] || 0) + 10; if (cnt[told] < 0) return null; }
+          else return null;
+          if (cols.reduce((a, c) => a + cnt[c] * 10 ** c, 0) !== N.v) return null;
+          // the exchanges, from the biggest column: x of column c go down as 10x of c - 1
+          const steps = []; let carry = 0;
+          for (let c = N.hi; c >= 0; c--) { const avail = (N.d[c] || 0) + 10 * carry, p = cnt[c] || 0, x = avail - p; if (x < 0 || (c === 0 && x)) return null; if (x) steps.push({ c, x, avail }); carry = x; }
+          if (!steps.length || steps.length > 2) return null;
+          if (told != null && !steps.some(q => q.c === told)) return null;
+          K = { k: 'flex', N, ex, cols, cnt, steps, told, pw };
+        }
+      }
+      if (K && words) K.words = true;
+      return K;
+    })();
+    // ---- the card's own picture
+    if (!K) {
+      const PICQ = /^(?:(?:The pieces are mixed up|The counters are (?:mixed up|not in a chart|all gray|gray)|There are no (?:hundreds|tens|ones))\. )?(?:What number is shown(?: in the place value chart)?\?|Write the number shown\.|Count the hundreds\.|Write the numeral\.|What is the number\?|Complete\.)(?: (?:hundreds tens ones|thousands hundreds tens ones))?(?: (?:The number is ?\.?|\+ \+ =|\+ \+ \+ =|Partition it\.|Complete the part-whole model\.|It is \+ \+ \.|It is \+ \+ \+ \.))*$/;
+      const PIC2 = /^1\. Write the numeral\. 2\. Write it in expanded form\.(?: \+)+$/;
+      if (PICQ.test(t) || PIC2.test(t)) {
+        const r = pic(); if (!r || r.pw) return null;
+        let c = null, hi = 0;
+        if (r.digits) { if (!/^(?:1\. )?(?:What number is shown|Write the numeral)/.test(t)) return null; c = r.digits; hi = r.hi; }
+        else if (r.words) return null;
+        else { c = r.cnt; hi = Math.max(...Object.keys(c).map(Number).filter(k => c[k])); }
+        const v = Object.keys(c).reduce((a, k) => a + c[k] * 10 ** k, 0);
+        if (!(v >= 100 && v <= 9999) || Object.values(c).some(n => n > 9)) return null;
+        if (/^Count the hundreds/.test(t) && Object.keys(c).some(k => +k !== 2 && c[k])) return null;
+        if (/^Complete\.$/.test(t) || /^Complete\. (?!hundreds|thousands)/.test(t) && !/It is/.test(t)) return null;
+        if (/There are no (hundreds|tens|ones)/.test(t)) { const k = { hundreds: 2, tens: 1, ones: 0 }[/There are no (\w+)/.exec(t)[1]]; if (c[k]) return null; }
+        K = { k: 'pic', c, hi: Math.max(hi, r.hi || 0, String(v).length - 1), r, v,
+          exp: /\+ \+|expanded|It is/.test(t), part: /Partition it|part-whole/.test(t), sum: /\+ \+ =|\+ \+ \+ =/.test(t), counts: /hundreds tens ones/.test(t) };
+      }
+      else if ((m = /^Draw (counters|base 10) to show ((?:\d{1,3}(?:,\d{3})+|\d+))\.(?: tens| [a-z ,-]+)?$/.exec(t)) && pv3N(m[2])) {
+        const N = pv3N(m[2]), wt = t.slice(m[0].indexOf(m[2]) + m[2].length + 1).trim();
+        if (wt && wt !== 'tens' && pv3FromWords(wt) !== N.v) return null;
+        K = { k: 'draw', N, blk: m[1] !== 'counters' };
+      }
+    }
+    if (!K) return null;
+    return pv3Steps(K, { quick, G, gn, tool, t });
+  } });
+  // one place only, a whole number of the next place: "10 tens", "30 hundreds"
+  function pv3One10(c) { const ks = Object.keys(c).filter(k => c[k]); return ks.length === 1 && c[ks[0]] >= 10 && c[ks[0]] % 10 === 0; }
+  function pv3Steps(K, o) {
+    const { quick } = o, make = [], see = []; let qk = null;
+    const blkOK = v => o.tool(v) === 'blocks' && v < 1000;
+    const toolW = blk => blk ? 'base ten blocks' : 'place value counters';
+    const chartOf = (N, extra) => { const cells = {}; for (let k = N.hi; k >= 0; k--) cells[k] = String(N.d[k] || 0); return Object.assign(cells, extra || {}); };
+    const zeros = N => { const z = []; for (let k = N.hi - 1; k >= 0; k--) if (!N.d[k]) z.push(k); return z; };
+    const partsOf = N => Object.keys(N.d).map(Number).filter(k => N.d[k]).sort((a, b) => b - a).map(k => fmt(N.d[k] * 10 ** k));
+    const out = (extra) => Object.assign({ type: 'place-value-3-4-digit', kind: K.k, make: quick ? [] : make, see: quick ? [qk || see[0]] : see, full: o.gn <= 3 }, extra || {});
+    if (K.k === 'compose' || K.k === 'fromExp') {
+      const it = K.items[0], c = it.c, v = it.v, N = pv3N(String(v)), hiC = Math.max(...Object.keys(c).map(Number)), hi = Math.max(N.hi, hiC), blk = blkOK(v) && hi <= 2;
+      const z = []; for (let k = N.hi - 1; k >= 0; k--) if (!c[k] && !(it.big && N.d[k])) z.push(k);
+      const raw = pv3Arr(c, hi), big = Object.keys(c).map(Number).filter(k => c[k] > 9).sort((a, b) => a - b);
+      const from = K.k === 'fromExp' ? (it.ps.length > 1 ? `${it.ps.map(fmt).join(' + ')}` : '') : '';
+      make.push({ text: `${K.k === 'fromExp' ? `Make each part with ${toolW(blk)}: ` : 'Take '}${pv3Say(c, blk)}.${it.mixed ? ' Put each one in its own column, biggest on the left.' : ' Put them on a place value chart.'}`, pic: () => pvPic(raw, { blocks: blk }) });
+      // exchanges from the smallest column up, with the counts so far (14 ones make 1 more ten: then 22 tens)
+      const run = Object.assign({}, c), exs = [];
+      for (let k = 0; k <= hi; k++) { const n = run[k] || 0; if (n > 9) { const g = Math.floor(n / 10), arr = pv3Arr(run, Math.max(hi, k + 1)); exs.push({ k, n, g, arr }); run[k] = n - 10 * g; run[k + 1] = (run[k + 1] || 0) + g; } }
+      exs.forEach(q => { make.push({ text: `There are ${q.n} ${pv3Nm(q.k, q.n)}. Exchange ${q.g * 10} ${pv3Nm(q.k, 2)} for ${q.g} ${pv3Nm(q.k + 1, q.g)}.`, pic: q.g === 1 && q.arr.every(x => x <= 30) ? () => pvPic(q.arr, { blocks: blk, ring: q.k }) : undefined }); });
+      z.forEach(k => make.push({ text: `There are no ${pv3Nm(k, 2)}. The ${pv3Nm(k, 2)} column stays empty.` }));
+      make.push({ text: `Count each column, from the ${pv3Nm(hi, 2)}.` });
+      if (it.big) {
+        see.push({ text: `Write the parts: ${from || pv3List(Object.keys(c).map(Number).sort((a, b) => b - a).map(k => fmt(c[k] * 10 ** k)))}.`, pic: () => pv3Sum([].concat(...Object.keys(c).map(Number).sort((a, b) => b - a).map((k, i) => (i ? ['+'] : []).concat(fmt(c[k] * 10 ** k)))).concat(['=', ''])) });
+        exs.forEach(q => { see.push({ text: `${q.n} ${pv3Nm(q.k, 2)} is ${q.g} ${pv3Nm(q.k + 1, q.g)} and ${q.n % 10} ${pv3Nm(q.k, q.n % 10)}. Add ${q.g === 1 ? 'the' : 'those'} ${pv3Nm(q.k + 1, q.g)} to the ${pv3Nm(q.k + 1, 2)} column.` }); });
+        see.push({ text: 'Add the parts, from the biggest place.' });
+        qk = { text: `Exchange ${pv3List(big.map(k => `10 ${pv3Nm(k, 2)} for 1 ${pv3Nm(k + 1, 1)}`))}. Then add the parts.`, pic: see[0].pic };
+        return out();
+      }
+      const cells = {}; for (let k = hi; k >= 0; k--) cells[k] = c[k] ? String(c[k]) : '';
+      see.push({ text: K.k === 'fromExp' ? `Write each part's digit in its column.${it.mixed ? ' Start with the biggest place.' : ''}` : `Write each count in its column.${it.mixed ? ' Start with the biggest place.' : ''}`, pic: () => pv3Chart(hi, cells) });
+      if (z.length) { const gold = {}, c2 = Object.assign({}, cells); z.forEach(k => { c2[k] = '0'; gold[k] = true; });
+        see.push({ text: `There are no ${pv3List(z.map(k => pv3Nm(k, 2)))}. Write 0 in the ${pv3List(z.map(k => pv3Nm(k, 2)))} column${z.length > 1 ? 's' : ''}. The 0 holds the place.`, pic: () => pv3Chart(hi, c2, { gold }) }); }
+      const ex = Object.keys(c).map(Number).filter(k => c[k]).sort((a, b) => b - a).map(k => fmt(c[k] * 10 ** k));
+      if (K.k === 'compose' && ex.length > 1 && !K.circle) see.push({ text: `Read the digits from the left. Check with the parts: ${ex.join(' + ')}.`, pic: () => pv3Sum([].concat(...ex.map((p, i) => (i ? ['+'] : []).concat(p))).concat(['=', ''])) });
+      else see.push({ text: K.circle ? 'Read the digits from the left. Which number has them in this order?' : 'Read the digits from the left.' });
+      if (K.items.length > 1) { const rest = K.items.slice(1).map(x => x.ps ? x.ps.map(fmt).join(' + ') : pv3Say(x.c)); make.push({ text: `Do the same for ${pv3List(rest)}.` }); see.push({ text: `Do the same for ${pv3List(rest)}.` }); }
+      qk = { text: `Write each ${K.k === 'fromExp' ? 'part\'s digit' : 'count'} in its column.${z.length ? ` Write 0 for no ${pv3List(z.map(k => pv3Nm(k, 2)))}.` : ''} Read the digits from the left.`, pic: z.length ? see[1].pic : see[0].pic };
+      return out();
+    }
+    if (K.k === 'pic') {
+      const { c, hi, r } = K, blk = !!r.blocks, z = []; for (let k = hi - 1; k >= 0; k--) if (!c[k]) z.push(k);
+      const nm = blk ? pv3List([3, 2, 1, 0].filter(k => k <= hi).map(k => k === 3 ? 'thousand cubes' : PV3_BLK[k][1])) : 'place value counters';
+      const ord = [3, 2, 1, 0].filter(k => k <= hi).map(k => `the ${pv3Nm(k, 2)}`);
+      make.push({ text: r.digits ? 'Read the chart on the card. Each digit tells how many go in its column.' : `Take ${nm}. Make the same as the card.${r.loose ? (blk ? `${/mixed up/i.test(o.t) ? ' The pieces are mixed up.' : ''} Put each kind in its own column.` : ` Put each counter in its column: ${[3, 2, 1, 0].filter(k => k <= hi).map(k => fmt(10 ** k) + 's').join(', ')}.`) : ''}${r.gray ? ' The counters are all gray: the column tells what each one is worth.' : ''}` });
+      make.push({ text: `Count each column: ${pv3List(ord)}.` });
+      const cells = {}; for (let k = hi; k >= 0; k--) cells[k] = r.digits ? String(c[k] || 0) : '';
+      see.push({ text: r.digits ? 'Look at the chart. Each digit sits in its column.' : `Draw a place value chart. Count ${blk ? 'each kind of block' : 'the counters in each column'}. Write the count in its box.`, pic: () => pv3Chart(hi, cells) });
+      if (z.length && !r.digits) see.push({ text: 'A column with nothing in it gets a 0. The 0 holds the place.' });
+      see.push({ text: 'Read the digits from the left.' });
+      if (K.exp || K.part) see.push({ text: `Then write the value of each digit: the digit, then a 0 for each place after it.${K.sum ? ' Add the values.' : ''}`, pic: () => pv3Sum([].concat(...[3, 2, 1, 0].filter(k => k <= hi && c[k]).map((k, i) => (i ? ['+'] : []).concat(''))).concat(K.sum ? ['=', ''] : [])) });
+      qk = { text: `Count ${blk ? 'each kind of block' : 'the counters in each column'}. Write the counts in order, from ${ord[0]}.${z.length ? ' A column with nothing gets a 0.' : ''}`, pic: see[0].pic };
+      return out();
+    }
+    if (K.k === 'draw') {
+      const N = K.N, blk = (K.blk || blkOK(N.v)) && N.hi <= 2, z = zeros(N);
+      make.push({ text: `Make ${N.s} with ${toolW(blk)}. Each digit tells how many go in its column.`, pic: () => pvPic(pv3Arr(pv3Cnt(N.v), N.hi), { blocks: blk }) });
+      see.push({ text: `Write ${N.s} in a place value chart.`, pic: () => pv3Chart(N.hi, chartOf(N)) });
+      see.push({ text: blk ? `Draw a square for each hundred, a line for each ten and a dot for each one.` : `Draw ${N.d[N.hi] === 1 ? '1 counter' : 'counters'} in each column: the digit tells how many. Write the value on each counter.` });
+      if (z.length) see.push({ text: `The ${pv3List(z.map(k => pv3Nm(k, 2)))} digit is 0. Draw nothing in that column.` });
+      qk = see[0];
+      return out();
+    }
+    if (K.k === 'n2w' || K.k === 'w2n') {
+      const items = K.k === 'n2w' ? [{ N: K.N }] : K.items, N = items[0].N, blk = blkOK(N.v) && N.hi <= 2;
+      if (K.k === 'n2w') {
+        make.push({ text: `Make ${N.s} with ${toolW(blk)}.`, pic: () => pvPic(pv3Arr(pv3Cnt(N.v), N.hi), { blocks: blk }) });
+        make.push({ text: `Say the number. Point to each column as you say its part.` });
+        see.push({ text: `Write ${N.s} in a place value chart.`, pic: () => pv3Chart(N.hi, chartOf(N)) });
+        if (N.hi === 3) see.push({ text: 'Say the thousands digit, then the word thousand. Write a comma after it.' });
+        if (N.d[2]) see.push({ text: 'Say the hundreds digit, then the word hundred.' });
+        if (N.d[1] || N.d[0]) see.push({ text: 'Then say the last 2 digits as one number. Put a hyphen between a tens word and a ones word.' });
+        qk = { text: `${N.hi === 3 ? 'Say the thousands digit and thousand. ' : ''}${N.d[2] ? 'Say the hundreds digit and hundred. ' : ''}Then say the last 2 digits as one number.`, pic: see[0].pic };
+        return out();
+      }
+      const w = items[0].w.trim(), heads = {}, parts = [];
+      const th = /^(.*?) thousand,?\s*/.exec(w), rest0 = th ? w.slice(th[0].length) : w, hu = /^(.*?) hundred\s*/.exec(rest0), rest = hu ? rest0.slice(hu[0].length).trim() : rest0;
+      if (th) { heads[3] = `${th[1]} thousand`; parts.push(`${th[1]} thousand`); }
+      if (hu) { heads[2] = `${hu[1]} hundred`; parts.push(`${hu[1]} hundred`); }
+      const tw = /^([a-z]+ty)(?:-([a-z]+))?$/.exec(rest);
+      if (rest) { if (tw) { heads[1] = tw[1]; if (tw[2]) heads[0] = tw[2]; } else heads[0] = rest; parts.push(rest); }
+      const cells = {}; for (let k = N.hi; k >= 0; k--) cells[k] = '';
+      make.push({ text: `Say "${w}". Take ${toolW(blk)} for each part: ${pv3List(parts.map(p => `"${p}"`))}.` });
+      make.push({ text: 'Put each part in its column. Count each column.' });
+      see.push({ text: `Write each part of "${w}" over its column of a place value chart.`, pic: () => pv3Chart(N.hi, cells, { heads }) });
+      if (!rest || zeros(N).length) see.push({ text: 'A column with no word over it gets a 0.' });
+      see.push({ text: 'Write the digit for each part in its box. Read the digits from the left.' });
+      if (items.length > 1) { make.push({ text: `Do the same for ${pv3List(items.slice(1).map(x => `"${x.w.trim()}"`))}.` }); see.push({ text: `Do the same for ${pv3List(items.slice(1).map(x => `"${x.w.trim()}"`))}.` }); }
+      qk = see[0];
+      return out();
+    }
+    if (K.k === 'value' || K.k === 'digit') {
+      const it = K.k === 'value' ? K.items[0] : { N: K.N, at: K.at, D: K.N.d[K.at] }, N = it.N, k = it.at, blk = blkOK(N.v) && N.hi <= 2;
+      if (K.k === 'value') {
+        make.push({ text: `Make ${N.s} with ${toolW(blk)}.`, pic: () => pvPic(pv3Arr(pv3Cnt(N.v), N.hi), { blocks: blk, shade: k }) });
+        make.push({ text: `Find the column with ${it.D} ${blk && PV3_BLK[k] ? PV3_BLK[k][it.D === 1 ? 0 : 1] : 'counters'}. Count them in ${fmt(10 ** k)}s.` });
+        see.push({ text: `Write ${N.s} in a place value chart. Find the ${it.D}.`, pic: () => pv3Chart(N.hi, chartOf(N)) });
+        see.push({ text: `The ${it.D} is in the ${pv3Nm(k, 2)} column. Circle it. A digit there is worth that many ${pv3Nm(k, 2)}.`, pic: () => pv3Chart(N.hi, chartOf(N), { ring: k }) });
+        if (k) see.push({ text: `Write its value: the digit, then ${k === 1 ? 'a 0' : `${k} zeros`} for the ${k === 1 ? 'place' : 'places'} after it.` });
+        if (K.items.length > 1) { const rest = K.items.slice(1).map(x => x.N.s); make.push({ text: `Do the same for ${pv3List(rest)}.` });
+          K.items.slice(1).forEach(x => see.push({ text: `${x.N.s}: find the ${x.D}. Which column is it in?`, pic: () => pv3Chart(x.N.hi, chartOf(x.N), { ring: x.at }) })); }
+        qk = { text: `Find the ${it.D}. Its column tells what it is worth.`, pic: () => pv3Chart(N.hi, chartOf(N), { ring: k }) };
+        return out();
+      }
+      const cells = {}; for (let q = N.hi; q >= 0; q--) cells[q] = '';
+      make.push({ text: `Make ${N.s} with ${toolW(blk)}. Each digit tells how many go in its column.`, pic: () => pvPic(pv3Arr(pv3Cnt(N.v), N.hi), { blocks: blk, shade: k }) });
+      make.push({ text: `Look at the ${pv3Nm(k, 2)} column. How many ${blk && PV3_BLK[k] ? PV3_BLK[k][1] : 'counters'}?` });
+      see.push({ text: `Write ${N.s} in a place value chart, one digit in each column.`, pic: () => pv3Chart(N.hi, cells, { top: N.s }) });
+      see.push({ text: `Look at the ${pv3Nm(k, 2)} column. ${K.many ? `That digit tells how many ${pv3Nm(k, 2)}.` : 'Which digit is there?'}`, pic: () => pv3Chart(N.hi, cells, { top: N.s, ring: k }) });
+      qk = { text: `Say ${N.s}. Find the ${pv3Nm(k, 2)} digit.`, pic: see[1].pic };
+      return out();
+    }
+    if (K.k === 'units') {
+      const it = K.items[0], { n, a, b } = it, big = pv3Nm(a, 2), small = pv3Nm(b, 2), blk = o.gn <= 3 && a <= 2 && b <= 2;
+      const one1 = (x, cnt) => blk && PV3_BLK[x] ? PV3_BLK[x][cnt === 1 ? 0 : 1] : `${pv3Nm(x, cnt)} ${cnt === 1 ? 'counter' : 'counters'}`;
+      if (!it.up && n === 1) {   // "1 hundred = tens": the steps never say "10"
+        make.push({ text: `Take ${blk ? 'a' : '1'} ${one1(a, 1)}.`, pic: () => pvPic(pv3Arr({ [a]: 1 }, a), { blocks: blk }) });
+        make.push({ text: blk ? `Lay ${one1(b, 2)} on the ${one1(a, 1)} until it is covered.` : `Count up in ${fmt(10 ** b)}s to ${fmt(10 ** a)}. Put down a ${one1(b, 1)} for each count.` });
+        make.push({ text: `Count the ${one1(b, 2)}.` });
+        see.push({ text: `Draw 1 ${pv3Nm(a, 1)} split into ${small}.`, pic: () => pv3Units(1, a) });
+        see.push({ text: `Count the ${small} in 1 ${pv3Nm(a, 1)}.` });
+      } else if (!it.up) {
+        const show = n * 10 <= 30;
+        make.push({ text: `Take ${n} ${one1(a, n)}.`, pic: n <= 10 ? () => pvPic(pv3Arr({ [a]: n }, a), { blocks: blk }) : undefined });
+        make.push({ text: `Exchange each ${blk ? one1(a, 1) : pv3Nm(a, 1)} for 10 ${blk ? one1(b, 2) : small}.`, pic: show ? () => pvPic(pv3Arr({ [a]: n, [b]: n * 10 }, a), { blocks: blk, gone: { k: a, m: n }, add: { k: b, m: n * 10 } }) : undefined });
+        make.push({ text: `Count the ${blk ? one1(b, 2) : small} in 10s.` });
+        see.push({ text: `Each ${pv3Nm(a, 1)} is 10 ${small}. Draw ${n} ${big} split into ${small}.`, pic: n <= 10 ? () => pv3Units(n, a) : undefined });
+        see.push({ text: `Count in 10s, 1 ${pv3Nm(a, 1)} at a time.` });
+      } else if (n === 10 && (it.num || K.num)) {   // "10 hundreds =": the steps never say what they make
+        make.push({ text: `Take 10 ${one1(a, 10)}.`, pic: () => pv3Units(0, a, { group: 10 }) });
+        make.push({ text: `Count them in ${fmt(10 ** a)}s: ${[1, 2, 3].map(j => fmt(j * 10 ** a)).join(', ')} and on.` });
+        see.push({ text: `Draw 10 ${big}. Count them in ${fmt(10 ** a)}s.`, pic: () => pv3Units(0, a, { group: 10 }) });
+        see.push({ text: 'Write the number you reach.' });
+      } else {
+        const g = n / 10;
+        make.push({ text: `Take ${n} ${one1(a, n)}. Make groups of 10.`, pic: n <= 40 ? () => pv3Units(0, a, { group: n }) : undefined });
+        make.push({ text: `Exchange each group of 10 ${big} for a ${pv3Nm(b, 1)}.`, pic: n <= 40 ? () => pv3Units(0, a, { group: n, ring: true }) : undefined });
+        make.push({ text: `Count the ${pv3Nm(b, 2)}.` });
+        see.push({ text: `Ring each group of 10 ${big}.`, pic: n <= 40 ? () => pv3Units(0, a, { group: n, ring: true }) : undefined });
+        see.push({ text: `Count the rings. Each ring is a ${pv3Nm(b, 1)}.${it.num || K.num ? ` Then write it as a number.` : ''}` });
+        if (g > 9) return null;
+      }
+      if (K.items.length > 1) { const x = K.items[1]; const s2 = x.up ? `${x.n} ${pv3Nm(x.a, x.n)}` : x.V ? fmt(x.V) : `${x.n} ${pv3Nm(x.a, x.n)}`;
+        make.push({ text: `Do the same for ${s2}.` }); see.push({ text: `Do the same for ${s2}: ${x.up ? `ring each group of 10 ${pv3Nm(x.a, 2)}` : `${x.n} ${pv3Nm(x.a, x.n)}, each one 10 ${pv3Nm(x.b, 2)}`}.`, pic: !x.up && x.n <= 10 ? () => pv3Units(x.n, x.a) : undefined }); }
+      if (it.num && !it.up) see[see.length - 1] = { text: `Count in 10s, 1 ${pv3Nm(a, 1)} at a time. Then write the number.` };
+      qk = { text: it.up ? (n === 10 && (it.num || K.num) ? `Count 10 ${big} in ${fmt(10 ** a)}s. Write the number you reach.` : `Ring each group of 10 ${big}. Each ring is a ${pv3Nm(b, 1)}. Count the rings.`) : n === 1 ? `Split 1 ${pv3Nm(a, 1)} into ${small}. Count the ${small}.` : `1 ${pv3Nm(a, 1)} is 10 ${small}. Count in 10s for ${n} ${big}.`, pic: see[0].pic };
+      if (it.num && !it.up) qk = { text: `${n} ${big}: ring each group of 10 ${big}. Each ring is 1 ${pv3Nm(a + 1, 1)}.` };
+      return out();
+    }
+    if (K.k === 'units13') {   // "13 tens = hundred + tens": the steps never say how many hundreds
+      const n = K.n, blk = o.gn <= 3;
+      make.push({ text: `Take ${n} ${blk ? 'ten rods' : 'tens counters'}.`, pic: () => pvPic([0, n, 0], { blocks: blk }) });
+      make.push({ text: `Make a group of 10 ${blk ? 'ten rods. Exchange it for a hundred flat' : 'tens. Exchange it for a hundreds counter'}.`, pic: () => pvPic([0, n, 0], { blocks: blk, ring: 1 }) });
+      make.push({ text: `Count the ${blk ? 'hundred flats' : 'hundreds'}. Then count the ${blk ? 'ten rods' : 'tens'} that are left.` });
+      see.push({ text: `Draw ${n} tens. Ring a group of 10 tens. The ring is a hundred.`, pic: () => pv3Units(0, 1, { group: n, ring: true }) });
+      see.push({ text: 'Count the rings. Then count the tens that are not in a ring.' });
+      qk = { text: 'Ring a group of 10 tens. Count the rings, then the tens left.', pic: see[0].pic };
+      return out();
+    }
+    if (K.k === 'part') {
+      const N = K.N, blk = blkOK(N.v) && N.hi <= 2, z = zeros(N), ex = K.ex;
+      const boxes = ex.map(p => p == null ? '' : fmt(p));
+      make.push({ text: `Make ${N.s} with ${toolW(blk)}. Each digit tells how many go in its column.`, pic: () => pvPic(pv3Arr(pv3Cnt(N.v), N.hi), { blocks: blk }) });
+      make.push({ text: `Find the value of each column. Count the ${pv3List([3, 2, 1, 0].filter(k => k <= N.hi && N.d[k]).map(k => `${pv3Nm(k, 2)} in ${fmt(10 ** k)}s`))}.` });
+      see.push({ text: `Write ${N.s} in a place value chart.`, pic: () => pv3Chart(N.hi, chartOf(N)) });
+      if (z.length && ex.length < N.hi + 1) see.push({ text: `The ${pv3List(z.map(k => pv3Nm(k, 2)))} digit is 0. There is no ${pv3List(z.map(k => pv3Nm(k, 2)))} part.` });
+      see.push({ text: `Write the value of each digit: the digit, then a 0 for each place after it.${K.pw ? ' Write each value in a part.' : ''}`, pic: () => K.pw ? pv3PW(N.s, boxes) : pv3Sum([N.s, '='].concat(...boxes.map((b, i) => (i ? ['+'] : []).concat(b)))) });
+      if (K.words) see.push({ text: `Then write it in words: say ${N.hi === 3 ? 'the thousands, then ' : ''}the hundreds, then the last 2 digits as one number.` });
+      qk = { text: `Write ${N.s} in a place value chart. Write the value of each digit.`, pic: see[0].pic };
+      return out();
+    }
+    if (K.k === 'flex') {
+      const N = K.N, cols = K.cols, ex = K.ex, blk = blkOK(N.v) && N.hi <= 2, cnt = pv3Cnt(N.v);
+      const partAt = c => { const i = cols.indexOf(c); return i >= 0 && ex[i] != null ? ex[i] : null; };
+      const boxes = ex.map(p => p == null ? '' : fmt(p));
+      make.push({ text: `Make ${N.s} with ${toolW(blk)}: ${pv3Say(cnt, blk)}.`, pic: () => pvPic(pv3Arr(cnt, N.hi), { blocks: blk }) });
+      see.push({ text: `${N.s} = ${ex.map(p => p == null ? '?' : fmt(p)).join(' + ')}. ${ex.filter(p => p == null).length > 1 ? 'Find the missing parts.' : 'Find the missing part.'}`, pic: () => K.pw ? pv3PW(N.s, boxes) : pv3Sum([N.s, '='].concat(...boxes.map((b, i) => (i ? ['+'] : []).concat(b)))) });
+      const state = Object.assign({}, cnt);
+      K.steps.forEach(q => { const { c, x } = q, gp = partAt(c), rp = partAt(c - 1), g1 = pv3Nm(c, 1), w = x === 1 ? `the other ${g1}` : `the other ${x} ${pv3Nm(c, 2)}`;
+        const before = Object.assign({}, state); state[c] = (state[c] || 0) - x; state[c - 1] = (state[c - 1] || 0) + 10 * x;
+        const arr = pv3Arr(Object.assign({}, state, { [c]: before[c] }), N.hi);
+        let mt, st;
+        if (gp != null) { const pc = gp / 10 ** c; mt = `${fmt(gp)} is ${pc} ${pv3Nm(c, pc)}. Keep ${pc}. Exchange ${w} for ${10 * x} ${pv3Nm(c - 1, 2)}.`; st = `${fmt(gp)} uses ${pc} of the ${q.avail} ${pv3Nm(c, 2)}. ${x === 1 ? `1 ${g1} is left. It is 10 ${pv3Nm(c - 1, 2)}.` : `${x} ${pv3Nm(c, 2)} are left. They are ${10 * x} ${pv3Nm(c - 1, 2)}.`}`; }
+        else if (rp != null) { const pc = rp / 10 ** (c - 1), have = (before[c - 1] || 0); mt = `${fmt(rp)} is ${pc} ${pv3Nm(c - 1, pc)}. There ${have === 1 ? 'is' : 'are'} only ${have}. Exchange ${x === 1 ? `1 ${g1}` : `${x} ${pv3Nm(c, 2)}`} for ${10 * x} ${pv3Nm(c - 1, 2)}.`; st = `${fmt(rp)} needs ${pc} ${pv3Nm(c - 1, pc)}. ${N.s} has ${have}. Take ${x === 1 ? `1 ${g1}` : `${x} ${pv3Nm(c, 2)}`} and make it ${10 * x} ${pv3Nm(c - 1, 2)}.`; }
+        else { mt = `Exchange ${x === 1 ? `1 ${g1}` : `${x} ${pv3Nm(c, 2)}`} for ${10 * x} ${pv3Nm(c - 1, 2)}.`; st = `Exchange ${x === 1 ? `1 ${g1}` : `${x} ${pv3Nm(c, 2)}`} for ${10 * x} ${pv3Nm(c - 1, 2)}. Add them to the ${before[c - 1] || 0} ${pv3Nm(c - 1, 2)}.`; }
+        make.push({ text: mt, pic: arr.every(n => n <= 30) ? () => pvPic(arr, { blocks: blk, gone: { k: c, m: x }, add: { k: c - 1, m: 10 * x } }) : undefined });
+        see.push({ text: st }); });
+      const bl = cols.filter((c, i) => ex[i] == null);
+      make.push({ text: bl.length > 1 ? `Count the ${pv3List(bl.map(c => pv3Nm(c, 2)))} now. Write their values in the boxes.` : `Count the ${pv3Nm(bl[0], 2)} now. Write their value in the box.` });
+      see.push({ text: bl.length > 1 ? `How many ${pv3List(bl.map(c => pv3Nm(c, 2)))} now? Write the value of each.` : `How many ${pv3Nm(bl[0], 2)} now? Write their value in the box.` });
+      const q0 = K.steps[0];
+      qk = { text: `Exchange ${q0.x === 1 ? `1 ${pv3Nm(q0.c, 1)}` : `${q0.x} ${pv3Nm(q0.c, 2)}`} for ${10 * q0.x} ${pv3Nm(q0.c - 1, 2)}. Then count the ${pv3Nm(bl[0], 2)}.`, pic: see[0].pic };
+      return out();
+    }
+    return null;
+  }
 
   /* ---------------------------------------------------------------- API */
   // the problem's own words (no answers, no buttons), as text
