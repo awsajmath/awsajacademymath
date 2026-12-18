@@ -67,7 +67,7 @@ def calc_kind(a, op, b):
 TAKE_OBJ = r"counters|birds|frogs|children on the bus|balls|apples|cookies|cars"
 
 
-def wording(t, text, answer=""):
+def wording(t, text, answer="", svg=""):
     P, first = {}, _first(text)
     if t == "addsub_sentence":
         body = text.split(" | ", 1)[1] if " | " in text else ""
@@ -194,4 +194,108 @@ def wording(t, text, answer=""):
         m = re.fullmatch(rf"Use base 10\. Work out {NUM} ([+−]) {NUM}\.", first)
         if m:
             P["lead"] = "Use base 10. Work out {a} " + m.group(1) + " {b}."
+    elif t == "addsub_tiny":
+        P.update(tiny_params(text))
+    elif t == "addsub_digits":
+        P.update(digits_params(text, answer, svg))
+    elif t == "addsub_kparts":
+        P.update(kparts_params(text, svg))
+        m = re.search(r"whole is (\d+)|(\d+) is the whole", answer)
+        if m:
+            w = int(m.group(1) or m.group(2))
+            P["lo"] = 2 if w <= 3 else 4 if w <= 5 else 6 if w <= 8 else 9  # the lesson's own whole (a tier field)
+    return P
+
+
+def tiny_params(text):
+    """addsub_tiny (round 4): the statement's kind, the lesson's question (True / False or Yes / No), who speaks (Tiny
+    stays Tiny), how many lines (rows) and the one operation; k for the "both sides" kind (a tier field, so Same keeps it)"""
+    P, first = {}, _first(text)
+    body = text.split(" | ", 1)[1] if " | " in text else ""
+    nrows = max(len(re.findall(r"True False", body)), len(re.findall(r"Yes No", body)))
+    if re.search(r"exchange", text):
+        P["kind"] = "exch"
+    elif re.search(r"Do they make", text):
+        P["kind"] = "make"
+    elif re.search(r"is a part\.|One part is", text):
+        P["kind"] = "parts"
+        if "One part is" in text:
+            P["pform"] = "other"
+    elif re.search(r"^\d+ \w+\. \d+ (?!is a part)[\w ]+\. \w+ says", text):
+        P["kind"] = "story"
+    elif re.search(rf"(?:{NUM}) [+−] (?:{NUM}) = (?:{NUM}) [+−] (?:{NUM})", text):
+        P["kind"] = "two"
+        m = re.search(rf"({NUM}) [+−] ({NUM}) = ({NUM}) [+−] ({NUM})", text)
+        ns = [_n(x) for x in m.groups()]
+        D = len(str(max(ns)))
+        P["k"] = "c4" if D >= 4 else "c3" if D == 3 else "make10" if re.search(r"= 10 \+ \d\b", text) else "w20" if max(ns) <= 20 else "tens"
+    elif re.search(rf"(?<![\d,] [+−] )\b(?:{NUM}) = (?:{NUM}) \+ (?:{NUM})", text):
+        P["kind"] = "wf"
+    else:
+        P["kind"] = "eq"
+    if nrows > 1:
+        P["lines"] = nrows
+    if re.search(r"True or False", text, re.I):
+        P["ask"] = "tf"
+    elif re.search(r"Yes or No|yes or no|Is \w+ (?:right|correct)\?|Yes No", text):
+        P["ask"] = "yesno"
+    who = re.match(r"(?:\d+ \w+\. \d+ [\w ]+\. )?(\w+) (says|writes|wrote)\b", first)
+    P["who"] = "none" if not who else "tiny" if who.group(1) == "Tiny" else "name"
+    if who and who.group(2) in ("writes", "wrote"):
+        P["verb"] = "writes"
+    ops = set(re.findall(r"\d ([+−]) \d", text))
+    if P["kind"] == "story":
+        ops = {"+"} if re.search(r"\d+ more\.", text) else {MINUS}
+    if len(ops) == 1 and P["kind"] in ("eq", "exch", "story", "two"):
+        P["op"] = ops.pop()
+    if re.search(r"Are the two sides equal", text):
+        P["lead"] = "Circle Yes or No. Are the two sides equal?"
+    return P
+
+
+def digits_params(text, answer, svg):
+    """addsub_digits (round 4): the operation (the picture's sign), how many gaps (the picture's empty boxes) and, when the
+    lesson's answer writes the whole calculation ("2 (214 + 256 = 470)"), its digits and exchanges (tier fields D, ex)"""
+    P = {}
+    op = re.findall(r">\s*([+−])\s*<", svg)
+    if op:
+        P["op"] = op[0]
+    gaps = len(re.findall(r"<rect[^>]*\brx=", svg))
+    if 1 <= gaps <= 3:
+        P["miss"] = gaps
+    ms = [m for m in re.finditer(rf"({NUM}) ([+−]) ({NUM}) = ({NUM})", answer) if _n(m.group(1)) >= 10]
+    m = max(ms, key=lambda m: _n(m.group(1))) if ms else None  # the whole calculation, not "Ones: 2 + 3 = 5"
+    if m:
+        a, o, b = _n(m.group(1)), m.group(2), _n(m.group(3))
+        P["D"], P["ex"] = len(str(max(a, _n(m.group(4))))), min(2, _exch(a, b, o))
+    if re.match(r"What are the missing digits\?", text):
+        P["lead"] = "What are the missing digits?"
+    return P
+
+
+def kparts_params(text, svg):
+    """addsub_kparts (round 4): the lesson's picture (two hoops, two rows, a part-whole model), its kind of objects, a 0
+    part, where the whole sits, numbers or objects in the parts, and its own words"""
+    P, first = {}, _first(text)
+    if re.search(r"whole is (at the bottom|on the side)|whole in the circle|counters in the whole", first):
+        P["form"], P["ask"] = "model", "whole"
+        P["orient"] = "bottom" if "bottom" in first else "side" if "side" in first else "top"
+        if re.search(r"<text[^>]*>\s*\d+\s*</text>", svg):
+            P["show"] = "numbers"
+        elif re.search(r"bees|ant\b|dogs|cats", first):
+            P["set"] = "animals"
+        if "Draw counters" in first:
+            P["draw"] = 1
+        if "Write it." in first:
+            P["lead"] = "The whole is at the bottom. Write it."
+        return P
+    P["form"] = "rows" if re.search(r"log|sky|pond|tree", first) else "hoops"
+    P["set"] = ("log" if "log" in first else "sky" if "sky" in first else "fruit" if "fruit" in first else
+                "animals" if re.search(r"dogs?|cats?|pets?", first) else "hoop" if "hoop" in first else "counters")
+    if re.search(r"\b0 \w+ (are|is) out|not fruit|\b0\b", first):
+        P["zero"] = 1
+    if P["form"] == "rows":
+        P["lead"] = first if "Find the parts" in first else first + " Find the parts and the whole."
+    elif re.fullmatch(r"The children sort the fruit\.", first):
+        P["lead"] = "The children sort the fruit. Find the parts and the whole."
     return P
