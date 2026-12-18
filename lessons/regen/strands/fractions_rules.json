@@ -111,6 +111,20 @@
    "note": "'1 4 = 16' (1/4 = ?/16), '× × 1 7 28 =' (1/7 = ?/28)"
   },
   {
+   "type": "fractions_line_fill",
+   "grades": "G3",
+   "pattern": "^Complete the number line\\. \\|\\s*$",
+   "pic": "^(?=.*\\.)\\d+(?:\\.\\d+)?(?: \\d+(?:\\.\\d+)?){5,}$",
+   "note": "a tenths number line with missing labels ('0 0.1 0.2 0.4 ... 1'); fractions_params.py: tier from its labels"
+  },
+  {
+   "type": "fractions_line_fill",
+   "grades": "G3 G4",
+   "pattern": "^Count in (?:tenths|fifths|quarters|thirds|eighths|sixths)\\. Complete the number line\\. \\|\\s*$|^\\| Count in (?:tenths|fifths|quarters|thirds|eighths|sixths)\\. \\[PIC\\]$",
+   "pic": "^0 1 (\\d+)(?: \\d+ \\1)* 1$",
+   "note": "a fractions number line from 0 to 1 with missing labels ('0 1 5 3 5 1': 0, 1/5, ?, 3/5, ?, 1)"
+  },
+  {
    "type": "fractions_equal_shape",
    "grades": "K G1 G2 G3",
    "unblock": true,

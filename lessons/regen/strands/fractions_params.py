@@ -7,6 +7,8 @@ coverage_strands.params_for reads the shared wording (op, dir ...) and the size 
     ask, yn, verb, nch,   fractions_equal_shape: the lesson's question (equal parts, is one half shaded, how much is shaded,
     tier                  equal groups), its answer words (equal / unequal, equal / not equal, Yes / No) and its tier (the
                           fraction asked, the number of dates); no numbers to size it by (key None)
+    kind, tier            fractions_line_fill: decimals or fractions on the line, and its tier from the picture's labels (from
+                          0, from a whole number, across a whole number; the denominator; how many are missing)
     kind, order           fractions_times_whole: a unit, non-unit or mixed number fraction, the whole number first (kx)
                           or the fraction first (xk), as the lesson writes it (also from the picture: "6 × 1 7 =")
 
@@ -35,6 +37,24 @@ def wording(t, text, answer="", pic=(), P=None):
         if n == 3:
             Q["nch"] = 3
         Q["key"] = cs.size_key(text[:m.start()]) or (P or {}).get("key")
+    if t == "fractions_line_fill":
+        pt = _pic_text(pic)
+        nums = pt.split()
+        if "." in pt:
+            vals = [float(x) for x in nums if re.match(r"^\d+(?:\.\d+)?$", x)]
+            dp2 = any(len(x.split(".")[1]) == 2 for x in nums if "." in x)
+            miss = max(0, 11 - len(vals))
+            st = vals[0] if vals else 0
+            Q["tier"] = 4 if dp2 else (0 if miss <= 2 else 1) if st == 0 else 2 if st == int(st) else 3
+        else:
+            Q["kind"] = "frac"
+            m = re.search(r"\b(tenths|fifths|quarters|thirds|eighths|sixths)\b", text)
+            d = {"tenths": 10, "fifths": 5, "quarters": 4, "thirds": 3, "eighths": 8, "sixths": 6}.get(m.group(1) if m else "", 5)
+            shown = len(re.findall(r"(?<!\S)\d+ %d(?!\S)" % d, pt))
+            miss = max(1, d - 1 - shown)
+            Q["tier"] = 0 if d <= 5 else 1
+            Q["d"] = d
+        Q["key"] = None
     if t == "fractions_equal_shape":
         frame = text.split(" | ", 1)[1] if " | " in text else text
         Q["yn"] = "notequal" if re.search(r"\bnot equal\b", frame) else "unequal" if re.search(r"\bunequal\b", frame) else "yesno"

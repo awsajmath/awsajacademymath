@@ -94,6 +94,19 @@ function readShape(H, svg) {
 }
 const HOW_VAL = { 'one half': [1, 2], 'one fourth (quarter)': [1, 4], 'two fourths': [2, 4], 'three fourths (quarters)': [3, 4], 'one whole': [1, 1] };
 
+// a number line with missing labels (fractions_line_fill): every label by its tick, the letters A, B, C in the boxes
+function readFillLine(H, svg) {
+  const g = H.part(svg, 'line'), tx = ticks(g);
+  const at = (x) => tx.findIndex((t) => Math.abs(t - x) < 1);
+  const labels = {}, letters = [];
+  for (const m of g.matchAll(/<text x="([\d.]+)" y="([\d.]+)"[^>]*>(.*?)<\/text>/g)) {
+    const i = at(+m[1]), t = plain(m[3]), lt = /data-letter="1"/.test(m[0]);
+    H.ok(i >= 0, 'fractions_line_fill: every label sits on a tick');
+    if (lt) { letters.push([t, i]); continue; }
+    (labels[i] = labels[i] || []).push({ y: +m[2], t, whole: /data-whole="1"/.test(m[0]) });
+  }
+  return { n: tx.length - 1, labels, letters: letters.sort((a, b) => a[1] - b[1]) };
+}
 const solve = {
   fractions_equal_shape(p, H) {
     const items = p.choices.items, pick1 = (want) => { const i = items.indexOf(want); H.ok(i >= 0, 'fractions_equal_shape: the answer is a choice'); return i; };
@@ -121,6 +134,28 @@ const solve = {
     const i = s.eq ? 0 : 1;
     H.ok(yes === 'Yes' || yes === 'equal', 'fractions_equal_shape: the choices');
     return { answer: [items[i]], right: i, score: [s.n >= 5 ? 4 : s.grid ? 3 : s.pie ? 2 : s.n >= 3 ? 1 : 0] };
+  },
+  fractions_line_fill(p, H) {
+    const L = readFillLine(H, p.picture), miss = L.letters.map((x) => x[1]);
+    H.ok(L.letters.map((x) => x[0]).join(', ') + ' = []' === p.frame && p.prompt === 'Complete the number line. Write ' + (miss.length === 1 ? 'A.' : miss.length === 2 ? 'A and B.' : 'A, B and C.'), 'fractions_line_fill: the letters left to right');
+    const idx = Object.keys(L.labels).map(Number).sort((a, b) => a - b);
+    const frac = idx.some((i) => L.labels[i].length === 2);
+    if (frac) {
+      // each label: a whole number, or a stacked fraction (numerator above the denominator)
+      let d = null; const k = {};
+      idx.forEach((i) => { const ls = L.labels[i].sort((a, b) => a.y - b.y); if (ls.length === 2) { d = +ls[1].t; k[i] = +ls[0].t; } });
+      idx.forEach((i) => { const ls = L.labels[i]; if (ls.length === 1) { H.ok(ls[0].whole, 'fractions_line_fill: a whole number label'); k[i] = +ls[0].t * d; } });
+      const c = k[idx[1]] - k[idx[0]], per = c / (idx[1] - idx[0]);
+      H.ok(idx.every((i) => k[i] === k[idx[0]] + per * (i - idx[0])) && per === 1, 'fractions_line_fill: the labels count on in ones of 1/d');
+      const ans = []; miss.forEach((i) => ans.push(String(k[idx[0]] + per * (i - idx[0])), String(d)));
+      return { answer: ans, score: [L.n / d, d >= 6 ? 1 : 0, miss.length] };
+    }
+    const val = {}; let dp = 0;
+    idx.forEach((i) => { const x = dparse(L.labels[i][0].t); val[i] = x; dp = Math.max(dp, x[1]); });
+    const u = (i) => val[i][0] * 10 ** (dp - val[i][1]), step = (u(idx[1]) - u(idx[0])) / (idx[1] - idx[0]);
+    H.ok(idx.every((i) => u(i) === u(idx[0]) + step * (i - idx[0])), 'fractions_line_fill: the labels go up by one step');
+    const start = u(idx[0]) - step * idx[0], D = 10 ** dp;
+    return { answer: miss.map((i) => dtrim(dfmt(start + step * i, dp))), score: [dp, start === 0 ? 0 : start % D === 0 ? 1 : 2, miss.length] };
   },
   fractions_parts(p, H) {
     const b = readBar(H, p.picture, 'bar0'), c = readPie(H, p.picture, 'pie0'), g = readGrid(H, p.picture, 'grid0');
@@ -600,6 +635,7 @@ leak.fractions_order = (p, text) => { const a = solve.fractions_order(p).answer,
 
 const G = ['G3', 'G4', 'G5'];
 const params = {
+  fractions_line_fill: [{}, { kind: 'frac' }, { kind: 'frac', d: 10 }, { kind: 'frac', d: 5 }],
   fractions_equal_shape: [{}, { yn: 'notequal' }, { yn: 'yesno' }, { ask: 'is' }, { ask: 'is', verb: 'does' }, { ask: 'howmuch' }, { ask: 'howmuch', nch: 3 },
     { ask: 'groups' }, { ask: 'groups', yn: 'yesno' }],
   fractions_order: [{ dir: 'up' }, { dir: 'down' }, { dir: 'up', word: 'order' }, { dir: 'down', word: 'order' }],
@@ -623,7 +659,11 @@ const pages = [
   [[{ type: 'fractions_addsub', params: { grade: 'G4', op: '+' } }, { type: 'fractions_addsub', params: { grade: 'G4', op: '−' } }], { count: 8, layout: 'sections' }],
   [[{ type: 'fractions_of_amount', params: { grade: 'G5' } }, { type: 'fractions_whole', params: { grade: 'G5' } }], { count: 10, level: 'mixed' }],
   [[{ type: 'fractions_dec_compare', params: { grade: 'G4' } }, { type: 'fractions_dec_round', params: { grade: 'G4' } }, { type: 'fractions_dec_shift', params: { grade: 'G4', op: '÷', power: 2 } }], { count: 9, layout: 'mixed' }],
-  [[{ type: 'fractions_improper_to_mixed', params: { grade: 'G4' } }], { count: 12, level: 'harder' }]
+  [[{ type: 'fractions_improper_to_mixed', params: { grade: 'G4' } }], { count: 12, level: 'harder' }],
+  [[{ type: 'fractions_equal_shape', params: { grade: 'G1', ask: 'is' } }], { count: 8, level: 'mixed' }],
+  [[{ type: 'fractions_equal_shape', params: { grade: 'G1', ask: 'howmuch' } }], { count: 8, level: 'same' }],
+  [[{ type: 'fractions_line_fill', params: { grade: 'G3' } }], { count: 8, level: 'mixed' }],
+  [[{ type: 'fractions_of_amount', params: { grade: 'G4', form: 'choices' } }], { count: 8, level: 'mixed' }]
 ];
 
 function extra(H) {

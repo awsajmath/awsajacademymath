@@ -1922,6 +1922,69 @@
     });
     return svgWrap(W, y0 + gap + 62, s, 'two number lines');
   }
+  // ================================================================ complete the number line (missing labels)
+  // A number line counting in tenths (or hundredths), or in fractions (fifths, tenths ...): some labels are missing and
+  // carry a letter in a box (A, B, C, left to right). The student writes A, B, C. params.kind 'dec' or 'frac'.
+  function fillLine(n, labelOf, missing) {
+    var L = 44, W = n > 10 ? 680 : 600, u = (W - 2 * L) / n, y = 70, bw = Math.min(42, Math.floor(u - 6)), s = '<g data-part="line"><line x1="' + (L - 14) + '" y1="' + y + '" x2="' + f2(W - L + 14) + '" y2="' + y + '" stroke="' + INK + '" stroke-width="3"/>';
+    for (var i = 0; i <= n; i++) {
+      var x = L + i * u, mi = missing.indexOf(i);
+      s += '<line data-tick="1" x1="' + f2(x) + '" y1="' + (y - 13) + '" x2="' + f2(x) + '" y2="' + (y + 13) + '" stroke="' + INK + '" stroke-width="2.6"/>';
+      if (mi >= 0) s += '<g data-part="blank"><rect x="' + f2(x - bw / 2) + '" y="' + (y + 22) + '" width="' + bw + '" height="42" fill="#fff" stroke="#1F4E8C" stroke-width="2.5" stroke-dasharray="5 4"/>' + txt(x, y + 52, 'ABCD'.charAt(mi), 24, ' fill="#1F4E8C" data-letter="1"') + '</g>';
+      else s += labelOf(i, x, y);
+    }
+    return svgWrap(W, 150, s + '</g>', 'number line');
+  }
+  reg('fractions_line_fill', {
+    label: 'Complete the number line', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 2, G5: 2 },
+    tiers: function (P) {
+      if (P.kind === 'frac') return [{ ds: [4, 5], w: 1, m: 2, simple: 1 }, { ds: [6, 8, 10], w: 1, m: 3, simple: 1 }, { ds: [3, 4, 5], w: 2, m: 2 }, { ds: [6], w: 2, m: 3 }];
+      return [{ dp: 1, from: 'zero', m: 2, simple: 1 }, { dp: 1, from: 'zero', m: 3, simple: 1 }, { dp: 1, from: 'whole', m: 3 }, { dp: 1, from: 'half', m: 3 }, { dp: 2, from: 'tenth', m: 3 }];
+    },
+    pick: function (r, t, P) {
+      var n, miss = [], i, cand = [];
+      if (P.kind === 'frac') {
+        var d = pick(r, t.ds); if (P.d && t.ds.indexOf(P.d) >= 0) d = P.d;  // the lesson's own denominator when the tier has it
+        n = d * t.w;
+        for (i = 1; i < n; i++) if (i % d) cand.push(i);
+        miss = shuffle(r, cand).slice(0, Math.min(t.m, cand.length - 1)).sort(function (a, b) { return a - b; });
+        return { kind: 'frac', d: d, n: n, miss: miss };
+      }
+      var start = t.from === 'zero' ? 0 : t.from === 'whole' ? ri(r, 1, 9) * 10 : t.from === 'half' ? ri(r, 0, 8) * 10 + 5 : ri(r, 1, 89) * 10;
+      if (t.dp === 2 && start % 100 === 0) start += 10;
+      for (i = 1; i < 10; i++) cand.push(i);
+      miss = shuffle(r, cand).slice(0, t.m);
+      if (t.from === 'half' && miss.indexOf(5) < 0) miss[0] = 5;  // the whole number in the middle is one of them
+      miss.sort(function (a, b) { return a - b; });
+      return { kind: 'dec', a: start, dp: t.dp, n: 10, miss: miss };
+    },
+    build: function (v) {
+      var letters = v.miss.map(function (x, i) { return 'ABCD'.charAt(i); }), ans = [], groups = [], vals, pic, step, steps;
+      if (v.kind === 'frac') {
+        vals = v.miss.map(function (i) { return F(i, v.d); });
+        v.miss.forEach(function (i, j) { ans.push(String(i), String(v.d)); groups.push([2 * j, 2 * j + 1]); });
+        pic = fillLine(v.n, function (i, x, y) { return i % v.d === 0 ? txt(x, y + 50, String(i / v.d), 30, ' data-whole="1"') : sfrac(x, y + 40, i, v.d, 22); }, v.miss);
+        step = F(1, v.d);
+        var dw = v.d === 4 ? 'fourths (quarters)' : denWord(v.d), d1 = v.d === 4 ? 'fourth (quarter)' : denWord(v.d).replace(/s$/, '').replace(/ve$/, 'f');
+        steps = [{ text: 'Count the equal jumps from 0 to 1.', change: v.d + ' jumps', say: 'From 0 to 1 there are ' + v.d + ' equal jumps. Each jump is ' + step + '.' },
+          { text: 'Count on in ' + dw + '.', change: '+ ' + step + ' each jump', say: 'Count on one ' + d1 + ' at a time.' },
+          { text: 'Write the missing fractions.', change: letters.map(function (l, i) { return l + ' = ' + vals[i]; }).join(', '), say: letters.map(function (l, i) { return l + ' is ' + vals[i]; }).join('. ') + '.' }];
+        return { prompt: 'Complete the number line. Write ' + (letters.length === 1 ? 'A.' : letters.length === 2 ? 'A and B.' : 'A, B and C.'), frame: letters.join(', ') + ' = []', picture: pic,
+          ans: ans, join: ', ', leak: 'joined', steps: steps, mistake: F(v.miss[0], v.n + 1) + ' = counted the marks, not the jumps.',
+          meta: { format: 'fractions', groups: groups, answerText: vals.join(', '), n: vals.length, d: v.d } };
+      }
+      vals = v.miss.map(function (i) { return trim0(dstr(v.a + i, v.dp)); });
+      pic = fillLine(10, function (i, x, y) { return decTxt(x, y + 50, trim0(dstr(v.a + i, v.dp)), v.dp === 2 ? 22 : 26); }, v.miss);
+      step = trim0(dstr(1, v.dp));
+      steps = [{ text: 'Find what each jump is worth.', change: 'each jump is ' + step, say: 'The numbers go up by ' + step + ' each time.' },
+        { text: 'Count on from the number before.', change: '+ ' + step, say: 'Look at the number before each box. Add ' + step + '.' },
+        { text: 'Write the missing numbers.', change: letters.map(function (l, i) { return l + ' = ' + vals[i]; }).join(', '), say: letters.map(function (l, i) { return l + ' is ' + vals[i]; }).join('. ') + '.' }];
+      return { prompt: 'Complete the number line. Write ' + (letters.length === 1 ? 'A.' : letters.length === 2 ? 'A and B.' : 'A, B and C.'), frame: letters.join(', ') + ' = []', picture: pic,
+        ans: vals, join: ', ', leak: 'joined', steps: steps, mistake: trim0(dstr(v.a + v.miss[0] * 10, v.dp)) + ' = counted each jump as ' + trim0(dstr(10, v.dp)) + '.',
+        meta: { format: 'number', answerText: vals.join(', '), dp: v.dp } };
+    }
+  });
+
   reg('fractions_numline_two', {
     label: 'Write the point two ways', grades: ['G5'], defaults: { G5: 1 },
     // one step each: halves, thirds and twice as many parts; quarters and fifths, twice; three times as many parts
