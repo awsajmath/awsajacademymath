@@ -1,0 +1,80 @@
+"""Check a helper's out file for the Best tools top-up (BRIEF: /mnt/project-files/best-tools-3/helpers/BRIEF.md).
+
+    python3 best_topup_check.py OUT.json [...]        # flags problems; exit 1 if any hard error
+    python3 best_topup_check.py --merge OUT.json ...  # also write lessons/_kit/best_topup_helpers.json from all of them
+
+Hard errors: bad JSON, rows not matching the in file, a key not in tools_catalog, a key already in the row, a set-up the
+catalogue refuses. Warnings: a loaded number that is not in the problem's text (range keys like from/to/step are fine)."""
+import os, re, sys, json
+KIT = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, KIT)
+import tools_catalog as TC
+
+RANGE = {'from', 'to', 'step', 'minor', 'max', 'min', 'size', 'beads', 'frames', 'upTo', 'xmax', 'ymax', 'grid', 'ticks',
+         'wholes', 'scale', 'labels', 'rows', 'cols', 'end', 'start', 'window', 'half', 'dens', 'den', 'deg', 'w', 'h', 'l'}
+
+
+def nums(o, key=None, out=None):
+    out = [] if out is None else out
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k in ('k', 'why'): continue
+            nums(v, k, out)
+    elif isinstance(o, list):
+        for v in o: nums(v, key, out)
+    elif isinstance(o, bool): pass
+    elif isinstance(o, (int, float)):
+        if key not in RANGE and o not in (0, 1): out.append(o)
+    return out
+
+
+def in_text(v, text):
+    T = text.replace(',', '')
+    s = ('%g' % v)
+    return re.search(r'(?<![\d.])' + re.escape(s) + r'(?![\d])', T) is not None
+
+
+def check(path):
+    inp = path.replace('/out/', '/in/')
+    rows = json.load(open(inp, encoding='utf-8'))
+    try: out = json.load(open(path, encoding='utf-8'))
+    except ValueError as e: print(f'{path}: BAD JSON {e}'); return None, 1
+    err = 0; warn = 0; ent = []
+    if len(out) != len(rows): print(f'{path}: {len(out)} rows for {len(rows)} in'); err += 1
+    for i, (r, o) in enumerate(zip(rows, out)):
+        tag = f"{r['slug']} {r['q']}"
+        if o.get('slug') != r['slug'] or o.get('q') != r['q']: print(f'  row {i}: slug/q mismatch {o.get("slug")} {o.get("q")}'); err += 1; continue
+        have = {c['k'] for c in r['current']}; add = o.get('add') or []
+        good = []
+        for c in add:
+            k = c.get('k') if isinstance(c, dict) else None
+            if k not in TC.CATALOG: print(f'  {tag}: unknown key {k}'); err += 1; continue
+            if k in have: print(f'  {tag}: {k} already in the row'); err += 1; continue
+            try: TC.validate_best([c])
+            except Exception as e: print(f'  {tag}: {k} refused: {e}'); err += 1; continue
+            miss = [v for v in nums(c) if not in_text(v, r['text'])]
+            if miss: print(f'  {tag}: warn {k} numbers not in text: {miss[:5]}'); warn += 1
+            have.add(k); good.append(c)
+        if len(r['current']) + len(good) < 3 and not o.get('short_because'): print(f'  {tag}: under 3 and no short_because'); warn += 1
+        if good:
+            ent.append((r['slug'], {'q': r['q'], 'src': 'best' if r['src'] == 'best' else 'tools', 'old': r['old'],
+                                     'new': r['current'] + good, 'why': o.get('why') or [], 'by': 'helper'}))
+    print(f'{os.path.basename(path)}: {len(out)} rows, {sum(len(e[1]["new"]) - len(e[1]["old"]) for e in ent)} tools in {len(ent)} rows, {err} errors, {warn} warnings')
+    return ent, err
+
+
+if __name__ == '__main__':
+    merge = '--merge' in sys.argv
+    files = [a for a in sys.argv[1:] if not a.startswith('--')]
+    allent, bad = [], 0
+    for f in files:
+        e, n = check(f); bad += n
+        if e: allent += e
+    if merge:
+        d = {}
+        for slug, x in allent:
+            L = d.setdefault(slug, [])
+            if not any(y['src'] == x['src'] and y['old'] == x['old'] for y in L): L.append(x)
+        json.dump(dict(sorted(d.items())), open(os.path.join(KIT, 'best_topup_helpers.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        print('merged', sum(len(v) for v in d.values()), 'rows')
+    sys.exit(1 if bad else 0)
