@@ -3491,7 +3491,7 @@
       var add = sum.join(' + '), prompt, frame, ans, story = '', pic = '';
       if (f === 'asmul') { prompt = 'Write as a multiplication.'; frame = add + ' = [] × ' + k; ans = [n]; }
       else if (f === 'both') { prompt = 'Write the addition and the multiplication.'; frame = add + ' = []\n[] × ' + k + ' = []'; ans = [t, n, t]; }
-      else if (f === 'read') { story = v.name + ' makes an array with ' + t + ' counters.'; prompt = 'Read the rows.'; frame = add + ' = []\n' + n + ' × ' + k + ' = []'; ans = [t, t]; pic = raArray(n, k); }
+      else if (f === 'read') { story = v.name + ' makes an array of counters.'; prompt = 'Read the rows.'; frame = add + ' = []\n' + n + ' × ' + k + ' = []'; ans = [t, t]; pic = raArray(n, k); }
       else if (f === 'groups') { prompt = 'Look at the groups.'; frame = add + ' = []\n[] × ' + k + ' = []'; ans = [t, n, t]; pic = groupsPic(n, k); }
       else { prompt = f === 'add' ? 'Add the ' + k + 's.' : 'Find the total.'; frame = add + ' = []'; ans = [t]; }
       var steps = [{ text: 'Count the groups of ' + k + '.', change: n + ' groups of ' + k, say: 'There are ' + n + ' ' + k + 's.' },
