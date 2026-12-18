@@ -31,5 +31,224 @@
    "70 − 30 = 40."
   ],
   "answer": "70 − 30 = 40."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 5 and 6. It has just gone past 5.",
+   "So the time is half past 5."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 5.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 5."
+  ],
+  "answer": "The time is half past 5."
+ },
+ "pre-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 7 and 8. It has just gone past 7.",
+   "So the time is half past 7."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 7.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 7."
+  ],
+  "answer": "The time is half past 7."
+ },
+ "ido-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 3. It has gone a quarter of the way round: quarter past.",
+   "The short hand has just gone past 4.",
+   "So the time is quarter past 4."
+  ],
+  "why": "A quarter of the way round is 15 minutes, so it is 15 minutes past 4.",
+  "say": [
+   "The long hand is on 3.",
+   "That means quarter past.",
+   "It is quarter past 4."
+  ],
+  "answer": "The time is quarter past 4."
+ },
+ "ido-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 9. It has a quarter of the way to go to 12: quarter to.",
+   "The short hand is nearly at 5. That is the hour it is going to.",
+   "So the time is quarter to 5."
+  ],
+  "why": "A quarter of the way to go is 15 minutes, so it is 15 minutes to 5. Check: 45 + 15 = 60.",
+  "say": [
+   "The long hand is on 9.",
+   "That means quarter to.",
+   "It is quarter to 5."
+  ],
+  "answer": "The time is quarter to 5."
+ },
+ "wedo-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 3. It has gone a quarter of the way round: quarter past.",
+   "The short hand has just gone past 8.",
+   "So the time is quarter past 8."
+  ],
+  "why": "A quarter of the way round is 15 minutes, so it is 15 minutes past 8.",
+  "say": [
+   "The long hand is on 3.",
+   "That means quarter past.",
+   "It is quarter past 8."
+  ],
+  "answer": "The time is quarter past 8."
+ },
+ "wedo-2": {
+  "goal": "We find: where the hands go for quarter past 3.",
+  "steps": [
+   "Quarter past: the long hand goes a quarter of the way round from 12.",
+   "The short hand has just gone past the hour.",
+   "So draw both hands: the long hand points to 3, and the short hand is just past 3."
+  ],
+  "why": "Quarter past is 15 minutes past the hour.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw quarter past 3."
+  ],
+  "answer": "The long hand points to 3. The short hand is just past 3."
+ },
+ "wedo-3": {
+  "goal": "We find: where the hands are at quarter to 5.",
+  "steps": [
+   "Quarter to: the minute hand has a quarter of the way to go to 12.",
+   "Count back in 5s from 12: 5, 10, 15. Stop there.",
+   "Quarter to 5 is before 5 o’clock. The hour hand is nearly at 5, but it has not reached it.",
+   "So the minute hand points to 9. The hour hand is between 4 and 5."
+  ],
+  "why": "Quarter to 5 is 15 minutes before 5 o’clock, so the hour hand has not reached 5.",
+  "say": [
+   "Quarter to: a quarter to go.",
+   "The minute hand is on 9.",
+   "The hour hand is nearly at 5."
+  ],
+  "answer": "The minute hand points to 9. The hour hand is between 4 and 5."
+ },
+ "youdo-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 3. It has gone a quarter of the way round: quarter past.",
+   "The short hand has just gone past 2.",
+   "So the time is quarter past 2."
+  ],
+  "why": "A quarter of the way round is 15 minutes, so it is 15 minutes past 2.",
+  "say": [
+   "The long hand is on 3.",
+   "That means quarter past.",
+   "It is quarter past 2."
+  ],
+  "answer": "The time is quarter past 2."
+ },
+ "youdo-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "The long hand points to 9. It has a quarter of the way to go to 12: quarter to.",
+   "The short hand is nearly at 11. That is the hour it is going to.",
+   "So the time is quarter to 11."
+  ],
+  "why": "A quarter of the way to go is 15 minutes, so it is 15 minutes to 11. Check: 45 + 15 = 60.",
+  "say": [
+   "The long hand is on 9.",
+   "That means quarter to.",
+   "It is quarter to 11."
+  ],
+  "answer": "The time is quarter to 11."
+ },
+ "youdo-3": {
+  "goal": "We find: where the hands go for quarter to 9.",
+  "steps": [
+   "Quarter to: the long hand stops a quarter of the way before 12.",
+   "It is not 9 o’clock yet. The short hand is not there yet.",
+   "So draw both hands: the long hand points to 9, and the short hand is nearly at 9."
+  ],
+  "why": "Quarter to is 15 minutes before 9 o’clock.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw quarter to 9."
+  ],
+  "answer": "The long hand points to 9. The short hand is nearly at 9."
+ },
+ "exit-0": {
+  "goal": "We find: where the hands go for quarter past 12.",
+  "steps": [
+   "Quarter past: the long hand goes a quarter of the way round from 12.",
+   "The short hand has just gone past the hour.",
+   "So draw both hands: the long hand points to 3, and the short hand is just past 12."
+  ],
+  "why": "Quarter past is 15 minutes past the hour.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw quarter past 12."
+  ],
+  "answer": "The long hand points to 3. The short hand is just past 12.",
+  "note": "Exit key is empty on the card; the time 12:15 is read from the card’s clock."
+ },
+ "youdo-2": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 9. It has a quarter of the way to go to 12: quarter to.",
+   "The short hand is nearly at 7. That is the hour it is going to.",
+   "Quarter past 6: no. The long hand is not on 3.",
+   "Quarter to 7: yes.",
+   "So circle quarter to 7."
+  ],
+  "why": "A quarter of the way to go is 15 minutes, so it is 15 minutes to 7. Check: 45 + 15 = 60.",
+  "say": [
+   "The long hand is on 9.",
+   "That means quarter to.",
+   "It is quarter to 7."
+  ],
+  "answer": "The time is quarter to 7. Circle quarter to 7."
+ },
+ "youdo-4": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 3. It has gone a quarter of the way round: quarter past.",
+   "The short hand has just gone past 11.",
+   "a) quarter past 11: yes.",
+   "b) quarter to 11: no. The long hand is not on 9.",
+   "c) quarter past 12: no. The short hand has gone past 11, not 12.",
+   "So circle a) quarter past 11."
+  ],
+  "why": "A quarter of the way round is 15 minutes, so it is 15 minutes past 11.",
+  "say": [
+   "The long hand is on 3.",
+   "That means quarter past.",
+   "It is quarter past 11."
+  ],
+  "answer": "The time is quarter past 11. Circle a) quarter past 11."
+ },
+ "exit-1": {
+  "goal": "We decide: quarter past or quarter to, and the hour.",
+  "steps": [
+   "The long hand points to 9. It is on the left: the “to” side.",
+   "Quarter past: no. The long hand is not on the right.",
+   "Quarter to: yes.",
+   "The short hand is nearly at 2. That is the hour it is going to.",
+   "So circle quarter to and write 2: quarter to 2."
+  ],
+  "why": "The long hand on 9 has a quarter of the way to go to 12, and the short hand is going to 2.",
+  "say": [
+   "The long hand is on 9.",
+   "That is the “to” side.",
+   "It is quarter to 2."
+  ],
+  "answer": "Circle quarter to. Write 2: quarter to 2."
  }
 }

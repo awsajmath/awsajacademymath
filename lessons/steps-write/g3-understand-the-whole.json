@@ -309,5 +309,21 @@
    "It is QR 1 and 35 dh."
   ],
   "answer": "The total is QR 1 and 35 dh."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55.",
+   "The short hand is nearly at 9, but not there yet. It has gone past 8. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 8:55."
+  ],
+  "why": "The long hand shows 55 minutes, and the short hand has gone past 8.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 8.",
+   "It is 8:55."
+  ],
+  "answer": "The time is 8:55."
  }
 }

@@ -1,0 +1,19 @@
+{
+ "warm-0": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 12. That means o’clock.",
+   "The short hand points to 4. That is the hour.",
+   "4 o’clock: yes.",
+   "Half past 4: no. The long hand is not on 6.",
+   "So circle 4 o’clock."
+  ],
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
+  "say": [
+   "The long hand is on 12.",
+   "That means o’clock.",
+   "It is 4 o’clock."
+  ],
+  "answer": "The time is 4 o’clock. Circle 4 o’clock."
+ }
+}

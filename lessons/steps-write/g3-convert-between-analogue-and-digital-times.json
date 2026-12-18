@@ -47,5 +47,239 @@
    "It ends at 3:15 p.m."
   ],
   "answer": "The bus arrives at 3:15 p.m."
+ },
+ "pre-0": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
+   "The short hand has just gone past 2. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 2:25."
+  ],
+  "why": "The long hand shows 25 minutes, and the short hand has gone past 2.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 2.",
+   "It is 2:25."
+  ],
+  "answer": "The time is 2:25."
+ },
+ "pre-2": {
+  "goal": "We find: how many minutes past when the minute hand points to 3.",
+  "steps": [
+   "Each number on the clock is 5 more minutes.",
+   "Count in 5s from 12: 1 is 5, 2 is 10.",
+   "So 3 is 15 minutes past."
+  ],
+  "why": "The minute hand counts in 5s from 12: 3 jumps of 5 is 15.",
+  "say": [
+   "Each number is 5 minutes.",
+   "Count in 5s from 12.",
+   "3 is 15 minutes past."
+  ],
+  "answer": "The minute hand on 3 is 15 minutes past."
+ },
+ "ido-0": {
+  "goal": "We find: the digital time.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10.",
+   "The short hand has just gone past 6. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "It is in the morning, so write a.m.",
+   "So the time is 6:10 a.m."
+  ],
+  "why": "The long hand shows 10 minutes, and the short hand has gone past 6.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 6.",
+   "It is 6:10 a.m."
+  ],
+  "answer": "The time is 6:10 a.m."
+ },
+ "ido-1": {
+  "goal": "We find: the digital time.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55.",
+   "The short hand is nearly at 8, but not there yet. It has gone past 7. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "It is in the evening, so write p.m.",
+   "So the time is 7:55 p.m."
+  ],
+  "why": "The long hand shows 55 minutes, and the short hand has gone past 7.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 7.",
+   "It is 7:55 p.m."
+  ],
+  "answer": "The time is 7:55 p.m."
+ },
+ "wedo-0": {
+  "goal": "We find: the digital time.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "The short hand is between 11 and 12. It has gone past 11. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "It is at night, so write p.m.",
+   "So the time is 11:40 p.m."
+  ],
+  "why": "The long hand shows 40 minutes, and the short hand has gone past 11.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 11.",
+   "It is 11:40 p.m."
+  ],
+  "answer": "The time is 11:40 p.m."
+ },
+ "wedo-2": {
+  "goal": "We find: where the hands go for 10:40.",
+  "steps": [
+   "10:40 is 40 minutes past 10.",
+   "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40. Stop there.",
+   "The short hand has gone more than half way to the next number.",
+   "So draw both hands: the long hand points to 8, and the short hand is between 10 and 11."
+  ],
+  "why": "40 minutes past 10: the long hand counts the minutes, and the short hand has gone past 10.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 10:40."
+  ],
+  "answer": "The long hand points to 8. The short hand is between 10 and 11."
+ },
+ "youdo-0": {
+  "goal": "We find: the digital time.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
+   "The short hand has just gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:20."
+  ],
+  "why": "The long hand shows 20 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
+   "It is 3:20."
+  ],
+  "answer": "The time is 3:20."
+ },
+ "youdo-1": {
+  "goal": "We find: the digital time.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "The short hand is between 8 and 9. It has gone past 8. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "It is in the morning, so write a.m.",
+   "So the time is 8:45 a.m."
+  ],
+  "why": "The long hand shows 45 minutes, and the short hand has gone past 8.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 8.",
+   "It is 8:45 a.m."
+  ],
+  "answer": "The time is 8:45 a.m."
+ },
+ "youdo-2": {
+  "goal": "We find: where the hands go for 4:30.",
+  "steps": [
+   "4:30 is 30 minutes past 4.",
+   "Count in 5s from 12: 5, 10, 15, 20, 25, 30. Stop there.",
+   "The short hand moves half way to the next number.",
+   "So draw both hands: the long hand points to 6, and the short hand is halfway between 4 and 5."
+  ],
+  "why": "30 minutes past 4: the long hand counts the minutes, and the short hand has gone past 4.",
+  "say": [
+   "The long hand shows the minutes.",
+   "The short hand shows the hour.",
+   "Draw 4:30."
+  ],
+  "answer": "The long hand points to 6. The short hand is halfway between 4 and 5."
+ },
+ "youdo-3": {
+  "goal": "We decide: the digital time for 20 minutes to 3.",
+  "steps": [
+   "20 minutes to 3 is before 3 o’clock, so the hour is 2. The minutes past are 60 − 20 = 40.",
+   "a) 3:20: no. The hour is 2, not 3.",
+   "b) 2:40: yes.",
+   "c) 3:40: no. The hour is 2, not 3.",
+   "d) 2:20: no. The minutes past are 40, not 20.",
+   "So circle b) 2:40."
+  ],
+  "why": "20 minutes before 3 o’clock is 40 minutes past 2. Check: 40 + 20 = 60.",
+  "say": [
+   "It is before 3 o’clock.",
+   "The hour is 2.",
+   "It is 2:40."
+  ],
+  "answer": "20 minutes to 3 is 2:40. Circle b)."
+ },
+ "youdo-4": {
+  "goal": "We find: the digital time for quarter past 9 in the evening.",
+  "steps": [
+   "Quarter past 9: the hour is 9.",
+   "Quarter past is 15 minutes past.",
+   "Write the hour, then :, then the minutes.",
+   "It is in the evening, so write p.m.",
+   "So quarter past 9 in the evening is 9:15 p.m."
+  ],
+  "why": "Quarter past is 15 minutes past the hour, and evening times are p.m.",
+  "say": [
+   "The hour is 9.",
+   "Quarter past is 15 minutes.",
+   "It is 9:15 p.m."
+  ],
+  "answer": "9:15 p.m."
+ },
+ "exit-0": {
+  "goal": "We find: the digital time.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand has just gone past 5. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "It is in the evening, so write p.m.",
+   "So the time is 5:15 p.m."
+  ],
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 5.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 5.",
+   "It is 5:15 p.m."
+  ],
+  "answer": "The time is 5:15 p.m.",
+  "note": "Exit key is empty on the card; the time 5:15 is read from the card’s clock."
+ },
+ "youdo-5": {
+  "goal": "We find: the digital time.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5.",
+   "The short hand has just gone past 12. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "It is just after midnight, so write a.m.",
+   "So the time is 12:05 a.m."
+  ],
+  "why": "The long hand shows 5 minutes, and the short hand has gone past 12.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 12.",
+   "It is 12:05 a.m."
+  ],
+  "answer": "The time is 12:05 a.m."
+ },
+ "exit-1": {
+  "goal": "We decide: the digital time for 5 minutes to 8.",
+  "steps": [
+   "5 minutes to 8 is before 8 o’clock, so the hour is 7.",
+   "The minutes past are 60 − 5 = 55.",
+   "8:05: no. That is 5 minutes past 8.",
+   "7:55: yes.",
+   "So circle 7:55."
+  ],
+  "why": "5 minutes before 8 o’clock is 55 minutes past 7. Check: 55 + 5 = 60.",
+  "say": [
+   "It is before 8 o’clock.",
+   "The hour is 7.",
+   "It is 7:55."
+  ],
+  "answer": "5 minutes to 8 is 7:55."
  }
 }

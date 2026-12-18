@@ -270,5 +270,21 @@
    "The perimeter is 32 inches."
   ],
   "answer": "The perimeter is 32 inches."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12: 5, 10, 15, 20. Then count on the small marks in 1s: 21, 22.",
+   "The short hand has just gone past 10. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 10:22."
+  ],
+  "why": "The long hand shows 22 minutes, and the short hand has gone past 10.",
+  "say": [
+   "Count in 5s, then in 1s.",
+   "The short hand is past 10.",
+   "It is 10:22."
+  ],
+  "answer": "The time is 10:22."
  }
 }

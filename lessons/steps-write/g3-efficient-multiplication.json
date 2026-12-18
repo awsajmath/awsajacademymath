@@ -29,5 +29,21 @@
    "6 hundreds is 600."
   ],
   "answer": "The 6 is worth 600."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10.",
+   "The short hand has just gone past 3. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 3:10."
+  ],
+  "why": "The long hand shows 10 minutes, and the short hand has gone past 3.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 3.",
+   "It is 3:10."
+  ],
+  "answer": "The time is 3:10."
  }
 }

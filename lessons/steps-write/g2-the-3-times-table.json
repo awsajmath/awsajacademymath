@@ -1,19 +1,20 @@
 {
  "warm-0": {
-  "goal": "We decide: what time does the clock show? We circle it.",
+  "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 12. That means o’clock.",
-   "The short hand points to 2.",
-   "It is not half past 2. The long hand is not on 6.",
-   "So the time is 2 o’clock. Circle 2 o’clock."
+   "The short hand points to 2. That is the hour.",
+   "2 o’clock: yes.",
+   "Half past 2: no. The long hand is not on 6.",
+   "So circle 2 o’clock."
   ],
-  "why": "The long hand is on 12 and the short hand is on 2.",
+  "why": "The long hand on 12 means o’clock, and the short hand shows the hour.",
   "say": [
    "The long hand is on 12.",
-   "That means o'clock.",
-   "It is 2 o'clock."
+   "That means o’clock.",
+   "It is 2 o’clock."
   ],
-  "answer": "The time is 2 o'clock."
+  "answer": "The time is 2 o’clock. Circle 2 o’clock."
  },
  "warm-1": {
   "goal": "We find: the money in 25 dh, 10 dh, 10 dh, 1 dh, 1 dh.",

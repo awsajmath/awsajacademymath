@@ -374,5 +374,22 @@
    "3 hundreds, 2 tens, 5 ones."
   ],
   "answer": "325 has 3 hundreds, 2 tens and 5 ones. 300 + 20 + 5 shows the same number."
+ },
+ "warm-0": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 7 and 8. It has just gone past 7.",
+   "7 o’clock: no. The long hand is not on 12.",
+   "Half past 7: yes.",
+   "So circle half past 7."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 7.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 7."
+  ],
+  "answer": "The time is half past 7. Circle half past 7."
  }
 }

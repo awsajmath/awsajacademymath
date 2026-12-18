@@ -341,5 +341,20 @@
    "Half of 20 is 10."
   ],
   "answer": "Half of 20 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
+   "The short hand has just gone past 4. That is the hour.",
+   "So the time is 25 minutes past 4."
+  ],
+  "why": "The long hand shows 25 minutes, and the short hand has gone past 4.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 4.",
+   "It is 25 minutes past 4."
+  ],
+  "answer": "The time is 25 minutes past 4."
  }
 }

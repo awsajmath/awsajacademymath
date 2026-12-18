@@ -43,5 +43,21 @@
    "1 kg is heavier."
   ],
   "answer": "1 kg = 1,000 g, so 1 kg is heavier than 900 g."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15.",
+   "The short hand has just gone past 6. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 6:15."
+  ],
+  "why": "The long hand shows 15 minutes, and the short hand has gone past 6.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 6.",
+   "It is 6:15."
+  ],
+  "answer": "The time is 6:15."
  }
 }

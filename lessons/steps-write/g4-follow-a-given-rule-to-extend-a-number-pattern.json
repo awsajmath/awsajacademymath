@@ -82,5 +82,20 @@
    "4,682 rounds to 5,000."
   ],
   "answer": "4,682 rounds to 5,000."
+ },
+ "warm-3": {
+  "goal": "We find: quarter to 9 in digits.",
+  "steps": [
+   "Quarter to 9 is before 9 o’clock, so the hour is 8.",
+   "Quarter to is 15 minutes to. The minutes past are 60 − 15 = 45.",
+   "So quarter to 9 is 8:45."
+  ],
+  "why": "15 minutes before 9 o’clock is 45 minutes past 8. Check: 45 + 15 = 60.",
+  "say": [
+   "It is before 9 o’clock.",
+   "The hour is 8.",
+   "Quarter to 9 is 8:45."
+  ],
+  "answer": "Quarter to 9 is 8:45."
  }
 }

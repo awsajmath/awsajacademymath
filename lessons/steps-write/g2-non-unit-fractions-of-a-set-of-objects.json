@@ -289,5 +289,21 @@
    "It is 90 dirhams."
   ],
   "answer": "The total is 90 dirhams."
+ },
+ "warm-1": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
+   "The short hand is halfway between 7 and 8. It has just gone past 7.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 7:30."
+  ],
+  "why": "The long hand shows 30 minutes, and the short hand has gone past 7.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 7.",
+   "It is 7:30."
+  ],
+  "answer": "The time is 7:30."
  }
 }

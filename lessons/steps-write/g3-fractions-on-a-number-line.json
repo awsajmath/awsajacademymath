@@ -13,5 +13,21 @@
    "398 is greater."
   ],
   "answer": "398 is the greater number."
+ },
+ "warm-2": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
+   "The short hand has just gone past 9. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 9:20."
+  ],
+  "why": "The long hand shows 20 minutes, and the short hand has gone past 9.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 9.",
+   "It is 9:20."
+  ],
+  "answer": "The time is 9:20."
  }
 }

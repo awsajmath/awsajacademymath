@@ -162,5 +162,20 @@
    "10 ones make 1 ten."
   ],
   "answer": "1 ten = 10 ones."
+ },
+ "warm-3": {
+  "goal": "We find: half past 7 in digits.",
+  "steps": [
+   "Half past: the long hand has gone half way round from 12.",
+   "Count in 5s from 12 to 6: 5, 10, 15, 20, 25, 30.",
+   "So half past 7 is 7:30."
+  ],
+  "why": "Half way round is 30 minutes, so half past 7 is 30 minutes past 7.",
+  "say": [
+   "Half past is half way round.",
+   "That is 30 minutes.",
+   "Half past 7 is 7:30."
+  ],
+  "answer": "Half past 7 is 7:30."
  }
 }

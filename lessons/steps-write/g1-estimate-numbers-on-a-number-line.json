@@ -383,5 +383,22 @@
    "2 tens and 6 ones is 26."
   ],
   "answer": "2 tens and 6 ones is 26."
+ },
+ "warm-2": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 7 and 8. It has just gone past 7.",
+   "Half past 7: yes.",
+   "Half past 6: no. The short hand has gone past 7, not 6.",
+   "So circle half past 7."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 7.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 7."
+  ],
+  "answer": "The time is half past 7. Circle half past 7."
  }
 }

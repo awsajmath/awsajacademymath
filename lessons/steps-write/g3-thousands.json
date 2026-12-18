@@ -191,5 +191,21 @@
    "10 hundreds make 1 thousand."
   ],
   "answer": "60 hundreds in 6,000. 8,000 = 80 hundreds. 5,000 = 50 hundreds."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "The short hand is between 7 and 8. It has gone past 7. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 7:40."
+  ],
+  "why": "The long hand shows 40 minutes, and the short hand has gone past 7.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 7.",
+   "It is 7:40."
+  ],
+  "answer": "The time is 7:40."
  }
 }

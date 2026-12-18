@@ -338,5 +338,21 @@
    "3 hundreds is 300."
   ],
   "answer": "The 3 is worth 300."
+ },
+ "warm-3": {
+  "goal": "We find: what time the clock shows.",
+  "steps": [
+   "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50.",
+   "The short hand is nearly at 3, but not there yet. It has gone past 2. That is the hour.",
+   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
+   "So the time is 2:50."
+  ],
+  "why": "The long hand shows 50 minutes, and the short hand has gone past 2.",
+  "say": [
+   "Count in 5s to the long hand.",
+   "The short hand is past 2.",
+   "It is 2:50."
+  ],
+  "answer": "The time is 2:50."
  }
 }

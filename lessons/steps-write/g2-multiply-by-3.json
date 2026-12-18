@@ -45,20 +45,21 @@
   "answer": "The money is 55 dirhams."
  },
  "warm-3": {
-  "goal": "We decide: is it half past 5 or 5 o’clock?",
+  "goal": "We decide: which time the clock shows.",
   "steps": [
-   "Look at the long hand. It is on 6.",
-   "The long hand on 6 means half past.",
-   "The short hand is just past 5.",
-   "So the time is half past 5."
+   "The long hand points to 6. It has gone half way round: half past.",
+   "The short hand is halfway between 5 and 6. It has just gone past 5.",
+   "Half past 5: yes.",
+   "5 o’clock: no. The long hand is not on 12.",
+   "So circle half past 5."
   ],
-  "why": "The long hand on 6 is half way round, and the short hand is past 5.",
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 5.",
   "say": [
    "The long hand is on 6.",
-   "That is half past.",
+   "That means half past.",
    "It is half past 5."
   ],
-  "answer": "The time is half past 5."
+  "answer": "The time is half past 5. Circle half past 5."
  },
  "pre-0": {
   "goal": "We find: count in 3s: 6, 9, ?",
