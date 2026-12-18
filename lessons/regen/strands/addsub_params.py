@@ -215,6 +215,8 @@ def wording(t, text, answer="", svg=""):
         P.update(digits_params(text, answer, svg))
     elif t == "addsub_fill":
         P.update(fill_params(text))
+    elif t == "addsub_circleall":
+        P.update(circleall_params(text, answer))
     elif t == "addsub_kparts":
         P.update(kparts_params(text, svg))
         m = re.search(r"whole is (\d+)|(\d+) is the whole", answer)
@@ -523,4 +525,45 @@ def fill_params(text):
         if "Circle the next number" in text:
             P["circle"] = 1
         return P
+    return P
+
+
+def circleall_params(text, answer):
+    """addsub_circleall (round 3, regen-80): the kind (from the lesson's question), its one operation, how many cards are
+    right in the lesson (the lesson's answer) and the size (tier field D)"""
+    first = _first(text)
+    body = text.split(" | ", 1)[1] if " | " in text else ""
+    N1 = rf"(?:{NUM})"
+    cards = [m.group(0) for m in re.finditer(rf"{N1}(?: [+−] {N1})+(?: = {N1})?", body)]
+    kinds = [("cross a 10", "cross10"), ("cross a hundred", "cross100"), ("need no exchange", "noexch"), ("only the tens digit", "tensonly"),
+             ("that are true", "true"), ("make ", "make"), ("equal to", "eq"), ("that are (?:greater|less) than", "gt"), ("an answer greater than", "cmp")]
+    kind = next(k for w, k in kinds if re.search(w, first))
+    P = dict(kind=kind)
+    letters = re.findall(r"\b([a-d])\)", answer.split(".")[0])
+    right = len(letters) if letters else len(re.split(r", | and ", answer.split(". ")[0]))
+    if right == 3:
+        P["right"] = 3
+    ops = set(re.findall(r" ([+−]) ", " ".join(cards)))
+    if kind == "cmp":
+        ops = set(re.findall(r" ([+−]) ", first))
+    if len(ops) == 1:
+        P["op"] = ops.pop()
+    firsts = [len(str(_n(c.split(" ")[0]))) for c in cards] or [2]
+    if kind == "make":
+        N = _n(re.search(rf"make ((?:{NUM}))", first).group(1))
+        P["D"] = 1 if N <= 10 else 2 if N <= 20 else 3
+    elif kind == "eq":
+        N = _n(re.search(rf"equal to ((?:{NUM}))", first).group(1))
+        P["D"] = 4 if N >= 100 else 3 if cards and cards[0].count("+") == 2 else 2
+    elif kind == "gt":
+        m = re.search(rf"(greater|less) than ((?:{NUM}))", first)
+        P["D"] = len(str(_n(m.group(2))))
+        if m.group(1) == "less":
+            P["dir"] = "less"
+    elif kind == "cmp":
+        P["D"] = len(str(_n(re.search(rf"greater than ((?:{NUM}))", first).group(1))))
+        if first.startswith("Circle all with"):
+            P["short"] = 1
+    else:
+        P["D"] = max(firsts)
     return P

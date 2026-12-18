@@ -2817,5 +2817,138 @@
       { label: 'G3, tens in a hundred', params: { grade: 'G3', form: 'unit', ask: 'how', tier: 1 }, values: { n: 1, k: 1 }, src: 'Grade 3 · Add two 4-digit numbers · Check: "How many tens make 1 hundred? [] tens" (exact)' }]
   });
 
+  // ------------------------------------------------------------ 39. circle all (a fixed number right; regen-80 round 3)
+  // "Circle all that cross a 10. | a) 45 + 7 b) 62 + 3 c) 238 + 6 d) 514 + 9" and the like: 4 lettered cards, the lesson's
+  // own number of right ones (P.right, 2 or 3), the answer is the letters on a writing line (as multdiv_circlex).
+  // P.kind: cross10 | cross100 | noexch | tensonly | true | make | eq | gt | cmp; P.op; P.dir (gt: greater | less).
+  // Tiers are the size of the numbers (k); a wrong card is a real near miss (stays in its ten, one exchange, one off).
+  var CA_KIND = {
+    cross10: { tiers: [2, 3, 4], def: { G1: 2, G2: 3, G3: 3 }, lead: function () { return 'Circle all that cross a 10.'; } },
+    cross100: { tiers: [3, 4], def: { G2: 3, G3: 3 }, lead: function () { return 'Circle all that cross a hundred.'; } },
+    noexch: { tiers: [2, 3, 4], def: { G1: 2, G2: 3, G3: 3 }, lead: function () { return 'Circle all that need no exchange.'; } },
+    tensonly: { tiers: [2, 3, 4], def: { G2: 3, G3: 3 }, lead: function () { return 'Circle all the sums where only the tens digit changes.'; } },
+    'true': { tiers: [2, 3, 4], def: { G1: 2, G2: 3, G3: 3 }, lead: function () { return 'Circle all the number sentences that are true.'; } },
+    make: { tiers: [1, 2, 3], def: { K: 1, G1: 2, G2: 3 }, lead: function (v) { return 'Circle all that make ' + fmt(v.N) + '.'; } },
+    eq: { tiers: [2, 3, 4], def: { G1: 2, G2: 3, G3: 3 }, lead: function (v) { return 'Circle all the sums that are equal to ' + fmt(v.N) + '.'; } },
+    gt: { tiers: [3, 4, 5], def: { G2: 3, G3: 4, G4: 5 }, lead: function (v, P) { return 'Circle all the ' + ((P.op || '+') === '+' ? 'sums' : 'differences') + ' that are ' + (P.dir === 'less' ? 'less' : 'greater') + ' than ' + fmt(v.N) + '.'; } },
+    cmp: { tiers: [2, 3, 4, 5], def: { G3: 3, G4: 4 }, lead: function (v, P) { return 'Circle all ' + (P.short ? 'with' : 'the calculations with') + ' an answer greater than ' + fmt(v.a) + ' ' + sym(v.op) + ' ' + fmt(v.b) + '.'; } }
+  };
+  function caCard(r, kind, D, P, v) {
+    // one card: { text, truth, why }
+    var op = P.op === MINUS ? MINUS : P.op === '+' ? '+' : (r() < 0.5 ? '+' : MINUS), a, b, c;
+    var dD = function () { return D <= 2 ? 2 : ri(r, D - 1, D); };
+    if (kind === 'cross10') {
+      a = K.randD(r, dD()); b = ri(r, 2, 9);
+      if (op === MINUS && a - b < 10) return null;
+      var cr = op === '+' ? a % 10 + b >= 10 : a % 10 < b;
+      return { text: fmt(a) + ' ' + op + ' ' + b, truth: cr, why: cr ? '' : fmt(a) + ' ' + op + ' ' + b + ' = ' + fmt(calc(a, op, b)) + ' stays in the same ten.' };
+    }
+    if (kind === 'cross100') {
+      a = K.randD(r, D); b = 10 * ri(r, 1, 9);
+      if (op === MINUS && a - b < 100) return null;
+      var t = Math.floor(a / 10) % 10, cr2 = op === '+' ? t + b / 10 >= 10 : t < b / 10;
+      return { text: fmt(a) + ' ' + op + ' ' + b, truth: cr2, why: cr2 ? '' : fmt(a) + ' ' + op + ' ' + b + ' = ' + fmt(calc(a, op, b)) + ' stays in the same hundred.' };
+    }
+    if (kind === 'noexch') {
+      a = K.randD(r, D); b = K.randD(r, D);
+      if (op === MINUS && a <= b) { var x = a; a = b; b = x; }
+      if (op === MINUS && a - b < 10 || op === '+' && nd(a + b) > D) return null;
+      var ex = exchanges(a, b, op);
+      return { text: fmt(a) + ' ' + op + ' ' + fmt(b), truth: ex === 0, why: ex ? (ex === 1 ? '1 column needs an exchange.' : ex + ' columns need an exchange.') : '' };
+    }
+    if (kind === 'tensonly') {
+      a = K.randD(r, D); var pl = pick(r, D >= 3 ? [0, 1, 1, 2] : [0, 1, 1]); b = ri(r, 1, 8) * Math.pow(10, pl);
+      var s = a + b, ch = []; for (var i = 0; i <= D; i++) if (Math.floor(a / Math.pow(10, i)) % 10 !== Math.floor(s / Math.pow(10, i)) % 10) ch.push(i);
+      var only = ch.length === 1 && ch[0] === 1;
+      return { text: fmt(a) + ' + ' + fmt(b), truth: only, why: only ? '' : fmt(a) + ' + ' + fmt(b) + ' = ' + fmt(s) + ': ' + (ch.length > 1 ? 'more than one digit changes.' : ['the ones', 'the tens', 'the hundreds', 'the thousands'][ch[0]] + ' digit changes.') };
+    }
+    if (kind === 'true') {
+      a = K.randD(r, D); b = ri(r, 2, 9);
+      if (op === MINUS && (a % 10 < b)) return null;
+      if (op === '+' && a % 10 + b >= 10) return null;
+      c = calc(a, op, b); var tr = r() < 0.5, sh = c, why = '';
+      if (!tr) { if (r() < 0.6) { sh = calc(a, op, 10 * b); why = 'Used ' + b + ' tens, not ' + b + ' ones.'; } else { sh = Math.floor(c / 10); why = 'Left out a digit.'; } if (sh <= 0 || sh === c) return null; }
+      return { text: fmt(a) + ' ' + op + ' ' + b + ' = ' + fmt(sh), truth: sh === c, why: sh === c ? '' : why + ' ' + fmt(a) + ' ' + op + ' ' + b + ' = ' + fmt(c) + '.' };
+    }
+    if (kind === 'make') {
+      var N = v.N; a = D === 3 ? ri(r, 11, N - 2) : ri(r, Math.max(1, N - 9), Math.min(9, N - 1)); b = N - a + (r() < 0.5 ? 0 : (r() < 0.5 ? 1 : -1));
+      if (b < 1 || b > 9 || a === b && r() < 0.6) return null;
+      return { text: fmt(a) + ' + ' + b, truth: a + b === N, why: a + b === N ? '' : fmt(a) + ' + ' + b + ' = ' + fmt(a + b) + '.' };
+    }
+    if (kind === 'eq') {
+      var M = v.N, n3 = D >= 3, p1, p2, p3;
+      p1 = 10 * ri(r, 1, Math.floor(M / 30)) + (r() < 0.5 ? 0 : ri(r, 1, 9)); p2 = ri(r, 11, Math.max(12, M - p1 - (n3 ? 11 : 0)));
+      var want = r() < 0.5 ? M : M + pick(r, [-10, -5, 5, 10]);
+      p3 = want - p1 - p2;
+      if (n3 ? p3 < 5 : false) return null;
+      if (!n3) { p2 = want - p1; if (p2 < 5) return null; return { text: fmt(p1) + ' + ' + fmt(p2), truth: want === M, why: want === M ? '' : fmt(p1) + ' + ' + fmt(p2) + ' = ' + fmt(want) + '.' }; }
+      return { text: fmt(p1) + ' + ' + fmt(p2) + ' + ' + fmt(p3), truth: want === M, why: want === M ? '' : 'The total is ' + fmt(want) + '.' };
+    }
+    if (kind === 'gt') {
+      var T2 = v.N, opg = P.op === MINUS ? MINUS : '+', u = Math.pow(10, D - 2), target = T2 + pick(r, [-3, -2, -1, 1, 2, 3]) * u / 2;
+      if (opg === '+') { a = Math.round(ri(r, Math.floor(target * 0.3), Math.floor(target * 0.7)) / (u / 10)) * (u / 10); b = target - a; }
+      else { b = Math.round(ri(r, Math.floor(target * 0.3), Math.floor(target * 0.8)) / (u / 10)) * (u / 10); a = target + b; }
+      if (a <= 0 || b <= 0 || a === b) return null;
+      var val = calc(a, opg, b), ok = P.dir === 'less' ? val < T2 : val > T2;
+      return { text: fmt(a) + ' ' + opg + ' ' + fmt(b), truth: ok, why: ok ? '' : fmt(a) + ' ' + opg + ' ' + fmt(b) + ' = ' + fmt(val) + ', not ' + (P.dir === 'less' ? 'less' : 'greater') + ' than ' + fmt(T2) + '.' };
+    }
+    if (kind === 'cmp') {
+      var A0 = v.a, B0 = v.b, o = v.op, base = calc(A0, o, B0), which = r() < 0.5 ? 0 : 1, step = pick(r, [1, 1, 10, 100, Math.pow(10, D - 1)]) * (r() < 0.5 ? 1 : -1);
+      var A1 = which ? A0 : A0 + step, B1 = which ? B0 + step : B0;
+      if (A1 <= 0 || B1 <= 0 || o === MINUS && A1 <= B1) return null;
+      var v1 = calc(A1, o, B1);
+      if (v1 === base) return null;
+      return { text: fmt(A1) + ' ' + o + ' ' + fmt(B1), truth: v1 > base, why: v1 > base ? '' : (o === MINUS && which ? 'Takes away more, so the answer is less.' : 'The answer is less: ' + fmt(v1) + '.') };
+    }
+    return null;
+  }
+  Regen.register('addsub_circleall', {
+    label: 'Circle all (lettered cards, a fixed number right)', grades: ['K', 'G1', 'G2', 'G3', 'G4'],
+    defaults: {},
+    tiers: function (P) { return (CA_KIND[P.kind || 'cross10'] || CA_KIND.cross10).tiers.map(function (d) { return { D: d, simple: 1 }; }); },
+    defaultTier: function (P, list) {
+      var want = (CA_KIND[P.kind || 'cross10'].def || {})[P.grade];
+      for (var i = 0; i < list.length; i++) if (list[i].D === want) return i;
+      return Math.min(1, list.length - 1);
+    },
+    pick: function (r, t, P) {
+      var kind = P.kind || 'cross10', R = P.right === 3 ? 3 : 2, D = t.D;
+      for (var tries = 0; tries < 300; tries++) {
+        var v = { kind: kind };
+        if (kind === 'make') v.N = D === 1 ? ri(r, 6, 10) : D === 2 ? ri(r, 11, 17) : ri(r, 21, 40);
+        if (kind === 'eq') v.N = D === 2 ? 10 * ri(r, 4, 9) : D === 3 ? 10 * ri(r, 6, 9) : 10 * ri(r, 11, 19);
+        if (kind === 'gt') v.N = ri(r, 2, 8) * Math.pow(10, D - 1);
+        if (kind === 'cmp') { v.op = P.op === MINUS ? MINUS : '+'; v.a = K.randD(r, D); v.b = v.op === '+' ? K.randD(r, D) : ri(r, Math.pow(10, D - 1), v.a - Math.pow(10, D - 1)); if (v.b < Math.pow(10, D - 2) || v.b >= v.a && v.op === MINUS) continue; }
+        var good = [], bad = [], seen = {};
+        for (var k = 0; k < 80 && (good.length < R || bad.length < 4 - R); k++) {
+          var c = caCard(r, kind, D, P, v);
+          if (!c || seen[c.text]) continue;
+          seen[c.text] = 1;
+          if (c.truth && good.length < R) good.push(c); else if (!c.truth && bad.length < 4 - R) bad.push(c);
+        }
+        if (good.length !== R || bad.length !== 4 - R) continue;
+        if (kind !== 'make' && kind !== 'eq' && kind !== 'gt' && good.concat(bad).every(function (c) { return nd(+c.text.split(' ')[0].replace(/,/g, '')) < D; })) continue;
+        v.cards = K.shuffle(r, good.concat(bad));
+        return v;
+      }
+      throw new Error('addsub_circleall: ' + kind);
+    },
+    build: function (v, P) {
+      var L = 'abcd', right = [], lead = CA_KIND[v.kind].lead(v, P);
+      v.cards.forEach(function (c, i) { if (c.truth) right.push(L[i]); });
+      var lines = v.cards.map(function (c, i) { return L[i] + ') ' + c.text; }), wrong = v.cards.filter(function (c) { return !c.truth; });
+      var test = { cross10: 'Look at the ones. Does it go past a 10?', cross100: 'Look at the tens. Does it go past a hundred?', noexch: 'Check each column. Is there an exchange?',
+        tensonly: 'Work it out. Which digits change?', 'true': 'Work out each one. Is it right?', make: 'Add each one.', eq: 'Add each one. Make 10s first.', gt: 'Work out each one. Compare.', cmp: 'Compare each one with the first one.' }[v.kind];
+      return {
+        prompt: lead + ' Write the letters.', frame: lines.join('\n'), picture: '', ans: right, join: ', ', leak: 'joined', line: andList(right),
+        steps: [{ text: test, change: v.cards.map(function (c, i) { return L[i] + ': ' + (c.truth ? 'yes' : 'no'); }).join('; '), say: 'Check every card.' },
+          { text: 'Circle the ' + right.length + ' that work.', change: right.join(', '), say: 'Write the letters: ' + right.join(', ') + '.' }],
+        mistake: wrong[0].text + ' = ' + wrong[0].why,
+        meta: { kind: v.kind, right: right.length, max: Math.max.apply(null, v.cards.map(function (c) { return Math.max.apply(null, (c.text.match(/[\d,]+/g) || ['0']).map(function (x) { return +x.replace(/,/g, ''); })); })) }
+      };
+    }
+  });
+  function andList(Lr) { var w = [Lr.join(', ')]; if (Lr.length > 1) w.push(Lr.slice(0, -1).join(', ') + ' and ' + Lr[Lr.length - 1]); return w; }
+
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'addsub' };
 })(typeof window !== 'undefined' ? window : this);

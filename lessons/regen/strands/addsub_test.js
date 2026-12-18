@@ -903,3 +903,34 @@ Object.assign(module.exports.params, {
     { form: 'seq', grades: ['K', 'G2'] }, { form: 'seq', dir: 'on', grades: ['K'] }, { form: 'seq', dir: 'on', circle: 1, grades: ['G2'] }]
 });
 module.exports.pages.push([[{ type: 'addsub_fill', params: { grade: 'G1', form: 'bridge' } }, { type: 'addsub_fill', params: { grade: 'G1', form: 'more10' } }], { count: 6, level: 'mixed' }]);
+
+// circle all: 4 lettered cards, the letters of the right ones on a line (as multdiv_circlex)
+S.addsub_circleall = function (p, H) {
+  const pr = p.prompt, lines = p.frame.split('\n'), cards = lines.map((l, i) => { const m = /^([a-d])\) (.*)$/.exec(l); H.ok(m && m[1] === 'abcd'[i], 'addsub_circleall: lettered cards'); return m[2]; });
+  H.ok(/ Write the letters\.$/.test(pr) && cards.length === 4, 'addsub_circleall: 4 cards, asks for letters');
+  const ev = (s) => { const t = s.split(' '); let v = n(t[0]); for (let i = 1; i < t.length; i += 2) v = calc(v, t[i], n(t[i + 1])); return v; };
+  const ex = (a, b, op) => { let c = 0, k = 0; while (a > 0 || b > 0) { const x = a % 10, y = b % 10; if (op === '+' ? x + y + k >= 10 : x - k < y) { c++; k = 1; } else k = 0; a = Math.floor(a / 10); b = Math.floor(b / 10); } return c; };
+  let m, test, score;
+  const D = Math.max(...cards.map((c) => String(n(c.split(' ')[0])).length));
+  if (/cross a 10\./.test(pr)) test = (c) => { const [a, op, b] = c.split(' '); return op === '+' ? n(a) % 10 + n(b) >= 10 : n(a) % 10 < n(b); };
+  else if (/cross a hundred\./.test(pr)) test = (c) => { const [a, op, b] = c.split(' '); const t = Math.floor(n(a) / 10) % 10; return op === '+' ? t + n(b) / 10 >= 10 : t < n(b) / 10; };
+  else if (/need no exchange\./.test(pr)) test = (c) => { const [a, op, b] = c.split(' '); return ex(n(a), n(b), op) === 0; };
+  else if (/only the tens digit changes\./.test(pr)) test = (c) => { const [a, , b] = c.split(' '), x = n(a), s = x + n(b); const ch = []; for (let i = 0; i <= 6; i++) if (Math.floor(x / 10 ** i) % 10 !== Math.floor(s / 10 ** i) % 10) ch.push(i); return ch.length === 1 && ch[0] === 1; };
+  else if (/that are true\./.test(pr)) test = (c) => { const [l, r] = c.split(' = '); return ev(l) === n(r); };
+  else if ((m = /make ([\d,]+)\./.exec(pr))) { const N = n(m[1]); test = (c) => ev(c) === N; score = [N <= 10 ? 1 : N <= 20 ? 2 : 3]; }
+  else if ((m = /equal to ([\d,]+)\./.exec(pr))) { const N = n(m[1]); test = (c) => ev(c) === N; score = [N >= 100 ? 4 : cards[0].split(' + ').length === 3 ? 3 : 2]; }
+  else if ((m = /(sums|differences) that are (greater|less) than ([\d,]+)\./.exec(pr))) { const N = n(m[3]); H.ok(cards.every((c) => c.includes(m[1] === 'sums' ? ' + ' : ' − ')), 'addsub_circleall: sums or differences as asked'); test = (c) => (m[2] === 'less' ? ev(c) < N : ev(c) > N); score = [String(N).length]; }
+  else if ((m = /greater than ([\d,]+ [+−] [\d,]+)\./.exec(pr))) { const B = ev(m[1]); test = (c) => ev(c) > B; score = [String(n(m[1].split(' ')[0])).length]; }
+  else throw new Error('addsub_circleall: unknown ' + pr);
+  const right = []; cards.forEach((c, i) => { if (test(c)) right.push('abcd'[i]); });
+  H.ok(right.length >= 2 && right.length <= 3, 'addsub_circleall: 2 or 3 right, the rest wrong');
+  const want = right.join(',');
+  const value = (a) => String(a).replace(/ and /g, ', ').split(', ').map((x) => x.trim()).sort().join(',') === want;
+  return { answer: [right.join(', ')], value, score: score || [D] };
+};
+Object.assign(module.exports.params, {
+  addsub_circleall: [{ kind: 'cross10', op: '+', right: 3, grades: ['G2'] }, { kind: 'cross10', op: '−', right: 3, grades: ['G2'] }, { kind: 'cross100', op: '−', grades: ['G2'] },
+    { kind: 'noexch', op: '−', grades: ['G2'] }, { kind: 'tensonly', grades: ['G2'] }, { kind: 'true', grades: ['G2'] }, { kind: 'make', right: 3, grades: ['G1'] },
+    { kind: 'eq', right: 3, grades: ['G2'] }, { kind: 'gt', grades: ['G4'] }, { kind: 'gt', op: '−', dir: 'less', grades: ['G4'] }, { kind: 'cmp', grades: ['G4'] }, { kind: 'cmp', op: '−', right: 3, grades: ['G4'] }]
+});
+module.exports.pages.push([[{ type: 'addsub_circleall', params: { grade: 'G2', kind: 'cross10', op: '+', right: 3 } }], { count: 6, level: 'mixed' }]);
