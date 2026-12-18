@@ -32,3 +32,7 @@
 
 ## Checks
 dump.js per grade: /tmp/div/{k,g1,g2,g3,g4,g5}.json; diff script /tmp/div/diff.py (no em dashes, no swap/regroup/trade/borrow/carry, no he/she, no So, no undefined/NaN). Every claimed problem read. Mockups (before/after, 9): /mnt/project-files/wrm-l6-l5/mockups/divide-by-1-digit/. jsdom and resvg only; browser tests not run (no Chromium here).
+
+## Small fixes (18 Dec, L6 fixer)
+- Grouping stories: the part-whole See it step says "Find the most tens that make full groups of 6" (was "share equally into 6 groups"); only g3-divide-a-2-digit-number-by-a-1-digit-number-2 youdo-6 (75 eggs, boxes of 6) uses it.
+- Short division: "Write N under the division bar and d in front." only where the same problem draws a bar model ("Draw a bar for N", sharing words; 36 problems); elsewhere "under the bar".
