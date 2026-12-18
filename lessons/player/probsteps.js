@@ -601,7 +601,7 @@
       if (first) {
         step({ text: `Circle the ${pw} digit: ${R}.`, say: `We round to the nearest ${rpLabel(x)}, so we circle the ${pw} digit: ${R}.`, ask: `Which digit is in the ${pw} place?`, look: { right: `${R} circled`, mistake: 'Circling the first digit instead of the digit in the place we round to.' }, lit }, V(0));
         step({ text: `Underline the decider next to it: ${D}.`, say: `The digit next to it decides. We underline ${D}.`, ask: 'Which digit decides?', look: { right: `${D} underlined`, mistake: 'Looking at the wrong digit.' }, lit }, V(1));
-        step({ text: `You decide: is ${D} Rest or Up?`, say: `Is ${D} 5 or more? Then round up. 4 or less? It stays. Is ${D} Rest or Up?`, ask: `Is ${D} Rest or Up? Point to ${D} on the Rounding mountain.`, look: { right: up ? 'Up' : 'Rest', mistake: up ? 'Rest: the decider was not compared with 5.' : 'Up: the decider was not compared with 5.' }, decide: { d: D, up }, lit: [] }, V(2));
+        step({ text: `You decide: is ${D} Rest or Up?`, say: `The digit is ${D}. 5 or more rounds up. 4 or less stays. Is it Rest or Up?`, ask: `Is ${D} Rest or Up? Point to ${D} on the Rounding mountain.`, look: { right: up ? 'Up' : 'Rest', mistake: up ? 'Rest: the decider was not compared with 5.' : 'Up: the decider was not compared with 5.' }, decide: { d: D, up }, lit: [] }, V(2));
         step({ text: `${decided} ${rowTo}`, say: `${decided} ${rowTo}`, lit: [] }, V(3));
         step(Object.assign({ text: `${zeros} So ${x.shown} rounds to ${x.ansS}.`, say: `${zeros} ${x.shown} rounds to ${x.ansS}. Check on the number line: ${nearer}`, lit: [] }, fill), V(4, { final: true }));
       } else if (its[j - 1].raw === x.raw) {
