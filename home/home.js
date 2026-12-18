@@ -333,7 +333,7 @@
   // ---------- open on Today (Tim, 6 Dec): a new visit drops the page that was last open; runs before the app reads it
   (function () {
     var back = false, seen = false;
-    try { back = sessionStorage.getItem("awsajBack") === "1"; sessionStorage.removeItem("awsajBack"); seen = sessionStorage.getItem("awsajSeen") === "1"; sessionStorage.setItem("awsajSeen", "1"); } catch (e) { return; }
+    try { back = sessionStorage.getItem("awsajBack") === "1"; sessionStorage.removeItem("awsajBack"); window.AwsajBackNav = back; seen = sessionStorage.getItem("awsajSeen") === "1"; sessionStorage.setItem("awsajSeen", "1"); } catch (e) { return; }
     if (back || seen || window.AwsajStRestored || /[?&]st=/.test(location.search)) return;   // a full-screen link (fullscreen-link.js has already taken ?st= off the URL)
     put("awsaj_route", null);
     put("awsaj_landing", "0");           // the old sign-in page (My Teaching) is being retired: Today is the landing page
@@ -569,7 +569,7 @@
     if (!host) { host = document.createElement("div"); host.id = "maSetupHost"; document.body.appendChild(host); root = ReactDOM.createRoot(host); }
     var back = document.activeElement;
     root.render(h(React.Fragment, null, h("div", { className: "hm-scrim", onClick: function () { close(); } }), h(SetupPanel, { onClose: function () { close(); } })));
-    function close() { root.render(null); try { if (back && back.focus) back.focus(); } catch (e) { } }
+    function close() { root.render(null); try { if (back && back.focus) back.focus({ preventScroll: true }); } catch (e) { } }
   }
 
   // ---------- the pacing chip on a lesson list (the pacing tabs are gone: the class's pacing, one tap to change)
@@ -1169,7 +1169,7 @@
     if (!calHost) { calHost = document.createElement("div"); calHost.id = "maCalHost"; document.body.appendChild(calHost); calRoot = ReactDOM.createRoot(calHost); }
     var back = document.activeElement; document.documentElement.classList.add("hm-cal-open");
     calRoot.render(h(Calendar, { onClose: close }));
-    function close() { calRoot.render(null); document.documentElement.classList.remove("hm-cal-open"); try { if (back && back.focus) back.focus(); } catch (e) { } }
+    function close() { calRoot.render(null); document.documentElement.classList.remove("hm-cal-open"); try { if (back && back.focus) back.focus({ preventScroll: true }); } catch (e) { } }
   }
 
   // ---------- Teach and Parts (Tim, 4 Dec, SPED_ELL_DECISIONS "Teach and Parts buttons"): on every lesson, Teach opens the
@@ -1264,7 +1264,7 @@
   function openParts(L) {
     if (!partsHost) { partsHost = document.createElement("div"); partsHost.id = "maPartsHost"; document.body.appendChild(partsHost); partsRoot = ReactDOM.createRoot(partsHost); }
     var back = document.activeElement; partsL = L;
-    var close = function () { partsL = null; partsRoot.render(null); try { if (back && back.focus) back.focus(); } catch (e) { } };
+    var close = function () { partsL = null; partsRoot.render(null); try { if (back && back.focus) back.focus({ preventScroll: true }); } catch (e) { } };
     partsRoot.render(h(React.Fragment, null, h("div", { className: "hm-scrim", onClick: close }), h(PartsDialog, { key: L.path + "|" + Date.now(), L: L, onClose: close })));
     // a few lessons are listed with an extra practice PDF that is not built (lessons/index.json is older than the lesson,
     // whose problems all fit on the sheet): then Practice shows "coming" instead of a link that does not open
