@@ -318,22 +318,22 @@
   "answer": "The missing value is 18."
  },
  "youdo-6": {
-  "goal": "We decide: who has more, Mo or Eva? We circle it.",
+  "goal": "We decide: who has more, Mo or Eman? We circle it.",
   "steps": [
    "Mo has 7 packets of 3. Multiply: 7 × 3.",
    "Count in 3s, 7 times: 3, 6, 9, 12, 15, 18, 21.",
-   "Eva has 3 packets of 9: 9 + 9 + 9 = 27.",
+   "Eman has 3 packets of 9: 9 + 9 + 9 = 27.",
    "Compare: 27 is more than 21.",
-   "So Mo has 21 and Eva has 27. Eva has more. Circle Eva."
+   "So Mo has 21 and Eman has 27. Eman has more. Circle Eman."
   ],
   "why": "3 × 9 = 27 is more than 7 × 3 = 21.",
   "say": [
    "7 × 3 = 21.",
    "9 + 9 + 9 = 27.",
    "27 is more than 21.",
-   "Eva has more."
+   "Eman has more."
   ],
-  "answer": "Mo has 21 and Eva has 27, so Eva has more."
+  "answer": "Mo has 21 and Eman has 27, so Eman has more."
  },
  "youdo-7": {
   "goal": "We find: 13 × 3, 11 × 3 and 3 × 15, using 12 × 3 = 36.",

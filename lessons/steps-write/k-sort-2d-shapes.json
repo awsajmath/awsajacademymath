@@ -276,21 +276,21 @@
   "answer": "The triangles are A and D, and B and C are not triangles."
  },
  "youdo-6": {
-  "goal": "We decide: is Max correct?",
+  "goal": "We decide: is Majid correct?",
   "steps": [
    "Count the sides of each shape in both groups.",
    "Each shape has 3 sides.",
    "Every shape is a triangle, so none is a not triangle.",
-   "So circle No, and write 3. Max is not right."
+   "So circle No, and write 3. Majid is not right."
   ],
   "why": "All the shapes have 3 sides, so they are all triangles and the not triangles group is wrong.",
   "say": [
    "I count the sides",
    "of every shape.",
    "They are all triangles.",
-   "Max is not right: No."
+   "Majid is not right: No."
   ],
-  "answer": "No, Max is not right: all the shapes have 3 sides, so they are all triangles."
+  "answer": "No, Majid is not right: all the shapes have 3 sides, so they are all triangles."
  },
  "youdo-7": {
   "goal": "We find: a shape that is not a triangle, and draw it.",

@@ -111,13 +111,13 @@
   "answer": "7/10 of 490 g = 343 g."
  },
  "wedo-3": {
-  "goal": "We find: how much money Dora has now.",
+  "goal": "We find: how much money Dana has now.",
   "steps": [
    "1/2 of 120: 120 ÷ 2 = 60. 60 is left.",
    "Draw a new bar for 60 in 4 equal parts.",
    "1/4 of 60: 60 ÷ 4 = 15. She spends 15.",
    "60 − 15 = 45.",
-   "So Dora has QR 45 now."
+   "So Dana has QR 45 now."
   ],
   "why": "She spends 60, then 15 of the 60 left: 120 − 60 − 15 = 45.",
   "say": [
@@ -125,7 +125,7 @@
    "1/4 of 60 is 15.",
    "60 − 15 = 45."
   ],
-  "answer": "Dora has QR 45 now."
+  "answer": "Dana has QR 45 now."
  },
  "youdo-0": {
   "goal": "We find: 1/4 of 28.",

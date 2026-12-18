@@ -116,22 +116,22 @@
   "answer": "A square has 4 vertices."
  },
  "wedo-0": {
-  "goal": "We decide: is Ron right? We name the shape.",
+  "goal": "We decide: is Rashid right? We name the shape.",
   "steps": [
    "Count the sides: 3 straight sides, closed. A triangle.",
    "Look at the marks: 3 equal sides. Equilateral.",
    "Turning a shape does not change it.",
-   "Ron is not right.",
+   "Rashid is not right.",
    "So circle no. It is an equilateral triangle."
   ],
   "why": "Turning does not change the sides: it still has 3 equal straight sides.",
   "say": [
    "Turning does not",
    "change the shape.",
-   "Ron is not right.",
+   "Rashid is not right.",
    "It is an equilateral triangle."
   ],
-  "answer": "No, Ron is not right: it is an equilateral triangle."
+  "answer": "No, Rashid is not right: it is an equilateral triangle."
  },
  "wedo-1": {
   "goal": "We find: 2 names for this triangle.",

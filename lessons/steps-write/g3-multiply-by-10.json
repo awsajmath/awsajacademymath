@@ -282,20 +282,20 @@
   "answer": "14 and 67."
  },
  "youdo-7": {
-  "goal": "We find: how much farther Ben walks than Eva.",
+  "goal": "We find: how much farther Bilal walks than Eman.",
   "steps": [
-   "Ben walks 10 times as far: 60 × 10.",
+   "Bilal walks 10 times as far: 60 × 10.",
    "× 10: digits move 1 place left. 600 m.",
    "Compare: 600 − 60 = 540.",
-   "So Ben walks 540 m farther."
+   "So Bilal walks 540 m farther."
   ],
-  "why": "Ben walks 600 m and Eva 60 m: 600 − 60 = 540.",
+  "why": "Bilal walks 600 m and Eman 60 m: 600 − 60 = 540.",
   "say": [
    "60 × 10 = 600.",
    "600 − 60 = 540.",
    "540 m farther."
   ],
-  "answer": "Ben walks 540 m farther (600 − 60 = 540)."
+  "answer": "Bilal walks 540 m farther (600 − 60 = 540)."
  },
  "pre-0": {
   "goal": "We find: 5 tens = ?",

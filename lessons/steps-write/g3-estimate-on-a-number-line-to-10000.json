@@ -70,7 +70,7 @@
    "10,000 ÷ 5 = 2,000. Each interval is 2,000.",
    "The arrow is between 6,000 and 8,000.",
    "The arrow is halfway between them.",
-   "So Teddy is wrong. It is about 7,000."
+   "So Talal is wrong. It is about 7,000."
   ],
   "why": "Each interval is 2,000, not 1,000, so halfway between 6,000 and 8,000 is 7,000.",
   "say": [
@@ -78,7 +78,7 @@
    "Each is 2,000.",
    "It is about 7,000."
   ],
-  "answer": "Teddy is wrong. It is about 7,000."
+  "answer": "Talal is wrong. It is about 7,000."
  },
  "wedo-0": {
   "goal": "We decide: where 4,500 goes on the number line.",
@@ -177,21 +177,21 @@
   "answer": "The arrows show about 6,250 and 6,800."
  },
  "youdo-6": {
-  "goal": "We decide: who has the better estimate, Sam or Huan?",
+  "goal": "We decide: who has the better estimate, Saad or Hamad?",
   "steps": [
    "The midpoint is 5,000.",
    "The arrow is past 5,000, nearly at 10,000.",
    "900 would be near 0.",
    "9,000 would be near 10,000.",
-   "So Huan has the better estimate. It is about 9,000."
+   "So Hamad has the better estimate. It is about 9,000."
   ],
   "why": "900 is near the start, but the arrow is near the end.",
   "say": [
    "The midpoint is 5,000.",
    "The arrow is near 10,000.",
-   "Huan is right."
+   "Hamad is right."
   ],
-  "answer": "Huan has the better estimate. It is about 9,000."
+  "answer": "Hamad has the better estimate. It is about 9,000."
  },
  "exit-0": {
   "goal": "We find: the midpoint, then where 7,500 goes.",

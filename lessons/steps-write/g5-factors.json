@@ -286,22 +286,22 @@
   "note": "The card's choice list runs together in the lesson text (6448). The numbers 64 and 48 are read from the guide and key."
  },
  "youdo-7": {
-  "goal": "We find: Eva's number between 20 and 25 with only two factors.",
+  "goal": "We find: Eman's number between 20 and 25 with only two factors.",
   "steps": [
    "Only 2 factors means 1 and itself.",
    "21 = 3 × 7. More factors.",
    "22 = 2 × 11. More factors.",
    "24 = 2 × 12. More factors.",
    "23: only 1 × 23.",
-   "So Eva's number is 23."
+   "So Eman's number is 23."
   ],
   "why": "23 has only 2 factors: 1 and 23.",
   "say": [
    "Only 2 factors means prime.",
    "21, 22 and 24 have more.",
-   "Eva's number is 23."
+   "Eman's number is 23."
   ],
-  "answer": "Eva's number is 23."
+  "answer": "Eman's number is 23."
  },
  "warm-0": {
   "goal": "We find: 4,000 + 300 + 6 = ?",

@@ -327,21 +327,21 @@
   "answer": "47 + 5 = 52."
  },
  "youdo-7": {
-  "goal": "We decide: is Max right? 17 + 5 = 21?",
+  "goal": "We decide: is Majid right? 17 + 5 = 21?",
   "steps": [
    "17 needs 3 to make 20.",
    "5 is 3 and 2.",
    "20 + 2 = 22, not 21.",
-   "So Max is wrong. We circle No. 17 + 5 = 22."
+   "So Majid is wrong. We circle No. 17 + 5 = 22."
   ],
   "why": "17 + 3 = 20. 2 more is 22.",
   "say": [
    "17 needs 3 to make 20.",
    "5 is 3 and 2.",
    "20 + 2 = 22, not 21.",
-   "Max is wrong."
+   "Majid is wrong."
   ],
-  "answer": "No, Max is wrong. 17 + 5 = 22."
+  "answer": "No, Majid is wrong. 17 + 5 = 22."
  },
  "youdo-8": {
   "goal": "We find: 76 + 8 = ?",

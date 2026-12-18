@@ -122,11 +122,11 @@
   "note": "Card text shows only 'Complete the table'; the given values (radius 8 cm, diameter 8.4 m, radius 16 km, diameter 14 mm) are taken from the guide."
  },
  "wedo-2": {
-  "goal": "We decide: is Max right that the diameter is 6 cm? We find the diameter.",
+  "goal": "We decide: is Majid right that the diameter is 6 cm? We find the diameter.",
   "steps": [
    "Diameter = 2 × radius.",
    "2 × 12 = 24, so the diameter is 24 cm.",
-   "Max says 6 cm. Max halved the radius.",
+   "Majid says 6 cm. Majid halved the radius.",
    "So circle False. The diameter is 24 cm."
   ],
   "why": "The diameter is 2 radii, so it is 2 × 12 = 24 cm, not 6 cm.",

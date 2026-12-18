@@ -190,39 +190,39 @@
   "answer": "There are 48 counters."
  },
  "wedo-2": {
-  "goal": "We decide: Jack says to multiply by 8, multiply by 4, then double. Is Jack right? Try 6 × 8.",
+  "goal": "We decide: Jassim says to multiply by 8, multiply by 4, then double. Is Jassim right? Try 6 × 8.",
   "steps": [
    "Find 6 × 4: 4, 8, 12, 16, 20, 24.",
    "Double 24: 24 + 24 = 48.",
    "Check 6 × 8 in 8s: 8, 16, 24, 32, 40, 48.",
    "Both ways give 48.",
-   "So Yes, Jack is right. 6 × 8 = 48."
+   "So Yes, Jassim is right. 6 × 8 = 48."
   ],
   "why": "A group of 8 is 2 groups of 4, so × 8 is double × 4.",
   "say": [
    "6 × 4 = 24.",
    "Double 24 is 48.",
    "6 × 8 = 48.",
-   "Jack is right."
+   "Jassim is right."
   ],
-  "answer": "Yes, Jack is right, because 6 × 8 = 48."
+  "answer": "Yes, Jassim is right, because 6 × 8 = 48."
  },
  "wedo-3": {
-  "goal": "We find: how many seeds does Ron have?",
+  "goal": "We find: how many seeds does Rashid have?",
   "steps": [
    "Ali has 10 packets. Each packet has 8 seeds.",
-   "Ron has 4 fewer packets: 10 − 4 = 6 packets.",
+   "Rashid has 4 fewer packets: 10 − 4 = 6 packets.",
    "6 packets of 8 is 6 × 8.",
    "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
-   "So Ron has 48 seeds."
+   "So Rashid has 48 seeds."
   ],
-  "why": "Ron has 6 packets, and 6 × 8 = 48 seeds.",
+  "why": "Rashid has 6 packets, and 6 × 8 = 48 seeds.",
   "say": [
-   "First find Ron's packets.",
+   "First find Rashid's packets.",
    "10 − 4 = 6.",
    "6 × 8 = 48."
   ],
-  "answer": "Ron has 48 seeds."
+  "answer": "Rashid has 48 seeds."
  },
  "youdo-0": {
   "goal": "We find: how many counters?",

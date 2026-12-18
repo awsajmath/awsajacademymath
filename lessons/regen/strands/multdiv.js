@@ -2536,12 +2536,14 @@
     pick: function (r, t, P) {
       var spec = tfSpec5(P), g = tfTry5(r, spec, t.c || 0) || tfTry5(r, spec, 0);
       if (!g) throw new Error('multdiv_tfrows: no numbers for ' + spec.S.tpl);
-      return { val: g.val };
+      // the lines in a new order each time (as multdiv_circlex), so True and False are not always in the lesson's order
+      return { val: g.val, ord: K.shuffle(r, spec.lines.map(function (x, k) { return k; })) };
     },
     build: function (v, P) {
-      var spec = tfSpec5(P), val = v.val, rows = tfRows5(spec, val);
-      var texts = spec.lines.map(function (row) { return row.map(function (sd) { return sd.map(function (t) { return lnShow5(t, val); }).join(' '); }).join(' = '); });
-      var work = rows.map(function (x, i) { var sd = spec.lines[i][0].map(function (t) { return lnShow5(t, val); }).join(' '); return sd + ' = ' + qstr5(x.l); });
+      var spec = tfSpec5(P), val = v.val, ord = v.ord || spec.lines.map(function (x, k) { return k; });
+      var lines = ord.map(function (k) { return spec.lines[k]; }), rows0 = tfRows5(spec, val), rows = ord.map(function (k) { return rows0[k]; });
+      var texts = lines.map(function (row) { return row.map(function (sd) { return sd.map(function (t) { return lnShow5(t, val); }).join(' '); }).join(' = '); });
+      var work = rows.map(function (x, i) { var sd = lines[i][0].map(function (t) { return lnShow5(t, val); }).join(' '); return sd + ' = ' + qstr5(x.l); });
       var ans = rows.map(function (x) { return x.truth ? 'True' : 'False'; });
       var why = rows.map(function (x, i) { return x.truth ? '' : 'The two sides are not equal: ' + qstr5(x.l) + ' and ' + qstr5(x.r) + '.'; });
       var lead = String(spec.lead).replace(/\{([a-j])\}/g, function (m0, k) { return val[k] ? qstr5(val[k]) : m0; }).trim();
@@ -2854,6 +2856,376 @@
   D.multdiv_tfrows.demo = [{ label: 'G3 Related facts: True or False for each one', params: at0(D.multdiv_tfrows, DEMO_TF), values: { val: qv5({ a: 4, b: 6, c: 8, d: 9, e: 72, f: 400, g: 600, h: 720, i: 800, j: 900 }) },
     src: 'G3 Related_facts_multiplication_and_division youdo 5: "Circle True or False for each one. | 6 × 800 = 8 × 600  72 ÷ 8 = 720 ÷ 8  4 × 900 = 9 × 400"' }];
   // ======================================================================== ROUND 4 END
+
+  // ======================================================================== ROUND 5 (Dec 18, evening)
+  // multdiv_whichop (circle the number sentence, the operation or the equation), multdiv_remstory (remainder word
+  // problems: full groups and the left over, how many are needed, circle the number of boxes), multdiv_tenframes (K: groups
+  // of 10 in a picture, count the groups and count in 10s). The lesson's own words are params; the tier is the size (c).
+
+  // ---- multdiv_whichop. params.kind: groups ("Circle the number sentence for 4 groups of 3."; params.lead "Circle {a}
+  // groups of {b}." keeps the lesson's words), share ("Share 12 into 3 equal groups."), means ("Circle what 5 × 4 means."),
+  // op (a story: circle × or ÷), times ("15 is 3 times as many as 5. Circle the equation.", lettered). params.ops: the
+  // lesson's signs in its choices ('+×−'). The choices come in a new order each time; exactly one is right.
+  // Tiers (c): numbers 2 to 5; 2 to 9; 6 to 12.
+  var WO_TIERS = [{ c: 0, lo: 2, hi: 5, simple: 1 }, { c: 1, lo: 2, hi: 9, simple: 1 }, { c: 2, lo: 6, hi: 12, simple: 1 }];
+  var WO_SET = [['bags', 'bag', 'candies'], ['boxes', 'box', 'pens'], ['plates', 'plate', 'dates'], ['packs', 'pack', 'stickers'], ['trays', 'tray', 'cookies'], ['jars', 'jar', 'sweets']];
+  function woPair(r, t, need) {
+    for (var i = 0; i < 400; i++) {
+      var a = ri(r, t.lo, t.hi), b = ri(r, t.lo, t.hi);
+      if (t.c === 1 && (Math.max(a, b) < 6 || Math.min(a, b) > 5)) continue;
+      if (need && !need(a, b)) continue;
+      return [a, b];
+    }
+    throw new Error('multdiv_whichop: no numbers');
+  }
+  D.multdiv_whichop = {
+    label: 'Circle the number sentence or the operation', grades: ['G2', 'G3', 'G4'],
+    defaults: { G2: 0, G3: 0, G4: 1 },
+    tiers: function () { return WO_TIERS; },
+    pick: function (r, t, P) {
+      var kind = P.kind || 'groups', ops = String(P.ops || (kind === 'share' ? '÷−×' : '+×−'));
+      if (kind === 'greater') {
+        // two calculations with × 0 or × 1 (the number first or second); "They are equal." is the third choice
+        var hi = [20, 99, 999][Math.min(2, t.c)], lo = [2, 21, 100][Math.min(2, t.c)], fs = ['a×0', '0×a', 'a×1', '1×a'], e = [];
+        for (var j = 0; j < 2; j++) e.push([pick(r, fs), ri(r, lo, hi)]);
+        if (r() < 0.4) e[1][1] = e[0][1];
+        if (e[0][0] === e[1][0] && e[0][1] === e[1][1]) e[1][0] = e[0][0] === 'a×0' ? 'a×1' : 'a×0';
+        return { kind: kind, e: e, a: e[0][1], b: e[1][1], ord: [0, 1, 2] };
+      }
+      var ab = woPair(r, t, function (a, b) { return a !== b && (ops.indexOf('−') < 0 || kind === 'share' || a > b) && (kind !== 'times' || a * b !== a + b); });
+      var v = { kind: kind, a: ab[0], b: ab[1], ops: ops, set: ri(r, 0, WO_SET.length - 1), div: kind === 'op' ? r() < 0.5 : false, name: storyName(r) };
+      var n = kind === 'times' ? 4 : kind === 'means' || kind === 'op' ? 2 : ops.length;
+      v.ord = shuffle(r, Array.apply(null, { length: n }).map(function (x, i) { return i; }));
+      return v;
+    },
+    build: function (v, P) {
+      var a = v.a, b = v.b, p = a * b, items, right, prompt, story = '', steps, why, mistake, lett = false;
+      if (v.kind === 'groups' || v.kind === 'share') {
+        var sh = v.kind === 'share', x = sh ? p : a, y = sh ? b : b;
+        // share: p shared into b groups (p ÷ b); groups: a groups of b (a × b)
+        items = v.ops.split('').map(function (o) { return (sh ? fmt(p) : a) + ' ' + o + ' ' + (sh ? b : b); });
+        right = v.ops.indexOf(sh ? '÷' : '×');
+        prompt = sh ? fill4(P.lead || 'Share {n} into {b} equal groups. Circle the number sentence.', { n: fmt(p), b: b }) : fill4(P.lead || 'Circle the number sentence for {a} groups of {b}.', { a: a, b: b });
+        steps = sh ? [{ text: 'Share means divide.', change: fmt(p) + ' shared into ' + b + ' groups', say: 'Sharing into equal groups is division.' },
+          { text: 'The whole comes first.', change: fmt(p) + ' ÷ ' + b, say: 'Circle ' + fmt(p) + ' ÷ ' + b + '.' }]
+          : [{ text: 'Equal groups means multiply.', change: a + ' groups of ' + b, say: a + ' groups of ' + b + ' is ' + a + ' times ' + b + '.' },
+            { text: 'Find the × sentence.', change: a + ' × ' + b, say: 'Circle ' + a + ' × ' + b + '.' }];
+        why = items.map(function (s, i) { return i === right ? '' : (s.indexOf('+') >= 0 ? 'adds the numbers' : s.indexOf('−') >= 0 ? 'takes away' : s.indexOf('×') >= 0 ? 'multiplies, but sharing divides' : 'divides, but equal groups multiply'); });
+        mistake = 'Circling ' + items[right === 0 ? 1 : 0] + ': it does not show ' + (sh ? 'sharing' : 'equal groups') + '.';
+      } else if (v.kind === 'greater') {
+        var ex = v.e.map(function (x) { return x[0].replace('a', fmt(x[1])).replace('×', ' × '); });
+        var ev = v.e.map(function (x) { return x[0].indexOf('0') >= 0 ? 0 : x[1]; });
+        items = [ex[0], ex[1], 'They are equal.']; right = ev[0] === ev[1] ? 2 : ev[0] > ev[1] ? 0 : 1; lett = true;
+        prompt = 'Which is greater? Circle it.';
+        steps = [{ text: 'Times 0 makes 0. Times 1 keeps the number.', change: ex[0] + ' = ' + fmt(ev[0]) + ', ' + ex[1] + ' = ' + fmt(ev[1]), say: 'Do not work it out the long way.' },
+          { text: 'Compare the two answers.', change: items[right], say: right === 2 ? 'They are the same.' : items[right] + ' is greater.' }];
+        why = [right === 0 ? '' : ex[0] + ' = ' + fmt(ev[0]), right === 1 ? '' : ex[1] + ' = ' + fmt(ev[1]), right === 2 ? '' : 'they are not the same'];
+        mistake = 'Thinking times 0 keeps the number.';
+        p = Math.max(v.a, v.b);
+      } else if (v.kind === 'means') {
+        items = [a + ' groups of ' + b, a + ' + ' + b]; right = 0;
+        prompt = fill4(P.lead || 'Circle what {a} × {b} means.', { a: a, b: b });
+        steps = [{ text: 'The first number is the number of groups.', change: a + ' groups', say: a + ' × ' + b + ' means ' + a + ' groups of ' + b + '.' },
+          { text: 'Circle the groups.', change: items[0], say: 'It is not ' + a + ' + ' + b + '.' }];
+        why = ['', 'adds the numbers'];
+        mistake = 'Circling ' + a + ' + ' + b + ': × is not +.';
+      } else if (v.kind === 'op') {
+        var s = WO_SET[v.set];
+        story = v.div ? fmt(p) + ' ' + s[2] + ' go into ' + a + ' ' + s[0] + '. Each ' + s[1] + ' gets the same. ' + v.name + ' wants to find how many in each ' + s[1] + '.'
+          : a + ' ' + s[0] + '. ' + b + ' ' + s[2] + ' in each ' + s[1] + '. ' + v.name + ' wants to find how many ' + s[2] + ' in all.';
+        items = ['×', '÷']; right = v.div ? 1 : 0;
+        prompt = 'Circle × or ÷.';
+        steps = v.div ? [{ text: 'The total is shared equally.', change: fmt(p) + ' into ' + a + ' ' + s[0], say: 'Sharing equally is division.' }, { text: 'Circle ÷.', change: '÷', say: fmt(p) + ' ÷ ' + a + ' = ' + b + '.' }]
+          : [{ text: 'There are equal groups.', change: a + ' groups of ' + b, say: 'Equal groups, find the total: multiply.' }, { text: 'Circle ×.', change: '×', say: a + ' × ' + b + ' = ' + fmt(p) + '.' }];
+        why = v.div ? ['there are no equal groups to put together', ''] : ['', 'nothing is shared'];
+        mistake = v.div ? 'Circling ×: the total is already given.' : 'Circling ÷: the groups are put together.';
+      } else {
+        // times: p is a times as many as b
+        var big = Math.max(a, b), sm = Math.min(a, b);
+        items = [fmt(p) + ' = ' + a + ' + ' + b, fmt(p) + ' = ' + a + ' × ' + b, b + ' = ' + a + ' × ' + fmt(p), fmt(p) + ' = ' + big + ' − ' + sm]; right = 1; lett = true;
+        prompt = fill4(P.lead || '{p} is {a} times as many as {b}. Circle the equation.', { p: fmt(p), a: a, b: b });
+        steps = [{ text: 'Times as many means multiply.', change: a + ' times ' + b, say: fmt(p) + ' is ' + a + ' groups of ' + b + '.' },
+          { text: 'The total is on its own.', change: fmt(p) + ' = ' + a + ' × ' + b, say: 'Circle ' + fmt(p) + ' = ' + a + ' × ' + b + '.' }];
+        why = ['adds, not times', '', 'the numbers are in the wrong places', 'takes away, not times'];
+        mistake = 'Circling ' + fmt(p) + ' = ' + a + ' + ' + b + ': times as many is not more.';
+      }
+      var ord = v.ord && v.ord.length === items.length ? v.ord : items.map(function (x, i) { return i; });
+      var its = ord.map(function (i) { return items[i]; }), wy = ord.map(function (i) { return why[i]; }), rt = ord.indexOf(right);
+      return {
+        story: story, prompt: prompt, frame: '', picture: '', ans: [items[right]],
+        choices: lett ? { items: its, right: rt, why: wy } : { style: 'circle', items: its, right: rt, why: wy },
+        steps: steps, mistake: mistake, meta: { kind: v.kind, max: p }
+      };
+    }
+  };
+
+  // ---- multdiv_remstory: remainder word problems. params.kind: left (full groups and the left over), up (how many are
+  // needed for all: one more for the left over), upc (circle it: q, q r r, q + 1), seats (tables needed and the empty seats
+  // at the last table). params.form (left): eq ("n ÷ k = [] r []"), lab (eq, then "Full boxes: []" "Left over: []"),
+  // words ("[] full packs, [] bottles not packed"), fill (eq, then "[] boxes can be filled."); (up): unit ("[] boxes"), eq.
+  // params.ctx: the lesson's things (RS_CTX). The left over is never 0. Tiers (c): n up to 50 (÷ 2 to 5); 2 digits (÷ 3
+  // to 9); 3 digits (÷ 3 to 9); 4 digits (÷ 3 to 9); 3 digits ÷ 12 to 25; 4 digits ÷ 12 to 35.
+  var RS_TIERS = [{ c: 0, lo: 11, hi: 50, dlo: 2, dhi: 5, simple: 1 }, { c: 1, lo: 51, hi: 99, dlo: 3, dhi: 9, simple: 1 }, { c: 2, lo: 100, hi: 999, dlo: 3, dhi: 9, simple: 1 },
+    { c: 3, lo: 1000, hi: 9999, dlo: 3, dhi: 9, simple: 1 }, { c: 4, lo: 200, hi: 999, dlo: 12, dhi: 25, simple: 1 }, { c: 5, lo: 1000, hi: 9999, dlo: 12, dhi: 35, simple: 1 }];
+  // [things, one holder, holders, put sentence ({N} name, {n} things, {k} per holder)]
+  var RS_CTX = {
+    pencils: ['pencils', 'box', 'boxes', '{N} packs {n} pencils in boxes of {k}.'],
+    bottles: ['bottles', 'pack', 'packs', 'A shop has {n} water bottles. {N} packs them in packs of {k}.'],
+    eggs: ['eggs', 'box', 'boxes', '{N} has {n} eggs. The eggs go in boxes of {k}.'],
+    sticks: ['sticks', 'triangle', 'triangles', '{N} makes triangles with {n} sticks. Each triangle uses {k} sticks.'],
+    cookies: ['cookies', 'box', 'boxes', '{N} bakes {n} cookies. 1 box holds {k} cookies.'],
+    cupcakes: ['cupcakes', 'box', 'boxes', '{N} has {n} cupcakes. 1 box holds {k} cupcakes.'],
+    visitors: ['people', 'ride', 'rides', '{n} people go on a ride with {N}. {k} people fit on the ride at a time.'],
+    people: ['people', 'table', 'tables', '{n} people come to a party with {N}. Each table seats {k} people.']
+  };
+  D.multdiv_remstory = {
+    label: 'Remainder word problems', grades: ['G4', 'G5'],
+    defaults: { G4: 2, G5: 2 },
+    tiers: function () { return RS_TIERS; },
+    pick: function (r, t, P) {
+      for (var i = 0; i < 400; i++) {
+        var k = ri(r, t.dlo, t.dhi), n = ri(r, t.lo, t.hi), q = Math.floor(n / k), rem = n % k;
+        if (!rem || q < 2 || (P.kind === 'upc' && rem === q)) continue;
+        return { n: n, k: k, name: storyName(r) };
+      }
+      throw new Error('multdiv_remstory: no numbers');
+    },
+    build: function (v, P) {
+      var kind = P.kind || 'left', c = RS_CTX[P.ctx] || RS_CTX[kind === 'seats' ? 'people' : kind === 'left' ? 'pencils' : 'cookies'];
+      var n = v.n, k = v.k, q = Math.floor(n / k), rem = n % k, N = fmt(n), Q = fmt(q), story = fill4(c[3], { N: v.name, n: N, k: k });
+      var th = c[0], hs = c[2], div = N + ' ÷ ' + k + ' = ' + Q + ' r ' + rem;
+      var steps = [{ text: 'Divide the things by the size of one ' + c[1] + '.', change: div, say: N + ' ÷ ' + k + ' is ' + Q + ' with ' + rem + ' left over.' }];
+      var prompt, frame, ans, mistake, choices = null, ansText = null;
+      if (kind === 'left') {
+        prompt = P.ctx === 'sticks' ? 'How many triangles? How many sticks are left over?' : 'How many full ' + hs + '? How many ' + th + ' are left over?';
+        var f = P.form || 'eq';
+        if (f === 'words') { frame = '[] full ' + hs + ', [] ' + th + ' left over'; ans = [Q, String(rem)]; }
+        else if (f === 'lab') { frame = N + ' ÷ ' + k + ' = [] r []\nFull ' + hs + ': []\nLeft over: []'; ans = [Q, String(rem), Q, String(rem)]; }
+        else if (f === 'fill') { prompt = 'How many ' + hs + ' can be filled?'; frame = N + ' ÷ ' + k + ' = [] r []\n[] ' + hs + ' can be filled.'; ans = [Q, String(rem), Q]; }
+        else { frame = N + ' ÷ ' + k + ' = [] r []'; ans = [Q, String(rem)]; }
+        steps.push({ text: 'The quotient is the full ' + hs + '.', change: Q + ' full ' + hs, say: 'Each full ' + c[1] + ' has ' + k + '.' });
+        steps.push({ text: 'The remainder is left over.', change: ans.join(', '), say: rem + ' ' + th + ' are left over.' });
+        mistake = fmt(q + 1) + ' = counted the left over as a full ' + c[1] + '.';
+      } else if (kind === 'seats') {
+        prompt = 'How many ' + hs + ' are needed? How many empty seats are at the last ' + c[1] + '?';
+        frame = N + ' ÷ ' + k + ' = [] r []\n' + cap4(hs) + ': []\nEmpty seats: []'; ans = [Q, String(rem), fmt(q + 1), String(k - rem)];
+        steps.push({ text: 'The left over people need a ' + c[1] + ' too.', change: Q + ' + 1 = ' + fmt(q + 1), say: 'One more ' + c[1] + ' for the ' + rem + ' left over.' });
+        steps.push({ text: 'Find the empty seats at the last ' + c[1] + '.', change: k + ' − ' + rem + ' = ' + (k - rem) + '; ' + ans.join(', '), say: k + ' seats, ' + rem + ' people.' });
+        mistake = Q + ' ' + hs + ' = forgot the people left over.';
+      } else {
+        prompt = 'How many ' + hs + ' are needed for all the ' + th + '?';
+        steps.push({ text: 'The left over ' + th + ' need one more ' + c[1] + '.', change: Q + ' + 1 = ' + fmt(q + 1), say: rem + ' ' + th + ' still need a ' + c[1] + '.' });
+        if (kind === 'upc') {
+          prompt += ' Circle it.'; frame = ''; ans = [fmt(q + 1)];
+          var items = [Q, Q + ' r ' + rem, fmt(q + 1)];
+          choices = { items: items, right: 2, why: ['the ' + rem + ' left over ' + th + ' have no ' + c[1], 'there is no part of a ' + c[1], ''] };
+          steps.push({ text: 'Circle it.', change: fmt(q + 1), say: 'We need ' + fmt(q + 1) + ' ' + hs + '.' });
+        } else {
+          frame = (P.form === 'eq' ? N + ' ÷ ' + k + ' = [] r []\n' : '') + '[] ' + hs; ans = (P.form === 'eq' ? [Q, String(rem)] : []).concat([fmt(q + 1)]);
+          steps.push({ text: 'Write the ' + hs + ' needed.', change: fmt(q + 1) + ' ' + hs, say: 'We need ' + fmt(q + 1) + ' ' + hs + '.' });
+        }
+        mistake = Q + ' = forgot the ' + rem + ' ' + th + ' left over.';
+      }
+      var out = { story: story, prompt: prompt, frame: frame, picture: '', ans: ans, join: ', ', leak: ans.length > 1 ? 'joined' : '', steps: steps, mistake: mistake, meta: { n: n, k: k, max: n } };
+      if (choices) out.choices = choices;
+      return out;
+    }
+  };
+
+  // ---- multdiv_tenframes (K): k groups of 10 in a picture; count the groups, then count in 10s. params.form: frames
+  // ("I have [] full ten frames. I have [] in total."), trays ("[] trays of 10 muffins", "[] muffins"), groups
+  // ("[] groups of 10", "[] apples in all"). Picture: each group is a frame of 2 rows of 5 (data-part="ten").
+  // Tiers (c): 1 group; 2 to 4; 5 to 7; 8 to 10 groups.
+  var TFR_TIERS = [{ c: 0, lo: 1, hi: 1, simple: 1 }, { c: 1, lo: 2, hi: 4, simple: 1 }, { c: 2, lo: 5, hi: 7, simple: 1 }, { c: 3, lo: 8, hi: 10, simple: 1 }];
+  var TFR_FORM = {
+    frames: { obj: 'counter', noun: 'counters', ask: 'How many counters?', frame: 'I have [] full ten frames.\nI have [] in total.', box: '#ffffff', unit: 'full ten frames' },
+    trays: { obj: 'muffin', noun: 'muffins', ask: 'How many muffins?', frame: '[] trays of 10 muffins\n[] muffins', box: '#e9d3b0', unit: 'trays' },
+    groups: { obj: 'apple', noun: 'apples', ask: 'How many apples?', frame: '[] groups of 10\n[] apples in all', box: '#fff8e1', unit: 'groups' }
+  };
+  function muffin5(x, y, s) {
+    var w = s * 0.62, h = s * 0.34;
+    return '<g data-obj="muffin"><path d="M' + (x - w / 2) + ' ' + y + ' L' + (x + w / 2) + ' ' + y + ' L' + (x + w * 0.36) + ' ' + (y + h) + ' L' + (x - w * 0.36) + ' ' + (y + h) + ' Z" fill="#c98a4b" stroke="#222" stroke-width="1.3"/>' +
+      '<ellipse cx="' + x + '" cy="' + y + '" rx="' + w * 0.56 + '" ry="' + s * 0.24 + '" fill="#8b5a2b" stroke="#222" stroke-width="1.3"/></g>';
+  }
+  function tenFramesPic5(k, form) {
+    var F = TFR_FORM[form] || TFR_FORM.frames, s = 30, W = 5 * s + 12, H = 2 * s + 12, gap = 18, per = k <= 4 ? k : k <= 6 ? 3 : 5, body = '';
+    for (var g = 0; g < k; g++) {
+      var x0 = 6 + (g % per) * (W + gap), y0 = 6 + Math.floor(g / per) * (H + gap), cell = '';
+      cell += '<rect x="' + x0 + '" y="' + y0 + '" width="' + W + '" height="' + H + '" rx="8" fill="' + F.box + '" stroke="#222" stroke-width="2.5"/>';
+      for (var i = 0; i < 10; i++) {
+        var cx = x0 + 6 + (i % 5) * s + s / 2, cy = y0 + 6 + Math.floor(i / 5) * s + s / 2;
+        if (form === 'frames') cell += '<rect x="' + (cx - s / 2) + '" y="' + (cy - s / 2) + '" width="' + s + '" height="' + s + '" fill="none" stroke="#222" stroke-width="1.2"/>' + '<g data-obj="counter">' + ctr(cx, cy, s * 0.36, C.red) + '</g>';
+        else cell += form === 'trays' ? muffin5(cx, cy - 2, s) : thing4(F.obj, cx, cy, s * 0.95);
+      }
+      body += '<g data-part="ten">' + cell + '</g>';
+    }
+    var cols = Math.min(k, per), rows = Math.ceil(k / per);
+    return svgWrap(12 + cols * W + (cols - 1) * gap, 12 + rows * H + (rows - 1) * gap, body, 'groups of ten');
+  }
+  D.multdiv_tenframes = {
+    label: 'Groups of 10: count the groups, count in 10s', grades: ['K', 'G1'],
+    defaults: { K: 1, G1: 1 },
+    tiers: function () { return TFR_TIERS; },
+    pick: function (r, t) { return { k: ri(r, t.lo, t.hi) }; },
+    build: function (v, P) {
+      var F = TFR_FORM[P.form] || TFR_FORM.frames, k = v.k, tot = 10 * k;
+      return {
+        prompt: F.ask, frame: F.frame, picture: tenFramesPic5(k, P.form || 'frames'), ans: [String(k), String(tot)], join: ', ', leak: 'joined',
+        steps: [{ text: 'Count the ' + F.unit + '.', change: k + ' ' + F.unit, say: 'Touch each one. Each has 10.' },
+          { text: 'Count in 10s.', change: countList(10, k), say: 'Say a ten for each one.' },
+          { text: 'Write both numbers.', change: k + ', ' + tot, say: 'There are ' + tot + ' ' + F.noun + '.' }],
+        mistake: k + ' ' + (k === 1 ? F.noun.replace(/s$/, '') : F.noun) + ' = counted the ' + F.unit + ', not the ' + F.noun + '.', meta: { k: k, max: tot }
+      };
+    }
+  };
+  // ---- multdiv_twofacts with params.mix: one × fact and one ÷ fact for the array (G2 3 and 4 times tables)
+  (function () {
+    var base = D.multdiv_twofacts.build;
+    D.multdiv_twofacts.build = function (v, P) {
+      var o = base(v, P);
+      if (!P.mix) return o;
+      var a = v.a, b = v.b, p = a * b;
+      o.prompt = P.mix === 2 ? 'Here is an array: ' + a + ' rows of ' + b + '. Write a × fact and a ÷ fact.' : 'Write one × fact and one ÷ fact for the array.';
+      o.frame = '[] × [] = []\n[] ÷ [] = []';
+      o.ans = [a, b, p, p, a, b].map(String);
+      o.steps = [o.steps[0], o.steps[1], { text: 'Share the total into the rows.', change: p + ' ÷ ' + a + ' = ' + b, say: p + ' shared into ' + a + ' rows is ' + b + ' in each.' }];
+      o.mistake = (a + b) + ' = added the rows and the columns.';
+      o.meta.answerText = a + ' × ' + b + ' = ' + p + ', ' + p + ' ÷ ' + a + ' = ' + b + ' (or ' + b + ' × ' + a + ' = ' + p + ', ' + p + ' ÷ ' + b + ' = ' + a + ')';
+      return o;
+    };
+  })();
+  // ---- multdiv_timesas with params.form (round 5): the lesson's own ask. fill ("Fill in both numbers.", no equation
+  // given), one (one sentence), div ("How many times as many? | 20 ÷ 4 = [] 20 is [] times as many as 4."), eq ("24 is 6
+  // times as many as 4. Write the equation. | [] = [] × []"), sent ("Write a sentence and an equation. | 10 is [] times as
+  // many as 2. 10 = [] × []"), story ("Ali has 3 cards. Bilal has 4 times as many cards as Ali. | 12 = [] × [] ...").
+  (function () {
+    var base = D.multdiv_timesas.build, basePick = D.multdiv_timesas.pick;
+    var TA_SET = [['cards', 'card'], ['stickers', 'sticker'], ['marbles', 'marble'], ['books', 'book'], ['shells', 'shell']];
+    D.multdiv_timesas.pick = function (r, t, P) {
+      var v = basePick.call(this, r, t, P);
+      if (P.form === 'story') { v.n1 = storyName(r); do { v.n2 = storyName(r); } while (v.n2 === v.n1); v.set = ri(r, 0, TA_SET.length - 1); }
+      return v;
+    };
+    D.multdiv_timesas.build = function (v, P) {
+      var o = base(v, P), a = v.a, b = v.b, p = a * b, f = P.form;
+      if (!f) return o;
+      var sen = p + ' is [] times as many as ' + b + '.';
+      if (f === 'fill') { o.prompt = 'Fill in both numbers.'; return o; }
+      o.steps = [o.steps[0], { text: p + ' is ' + a + ' groups of ' + b + '.', change: p + ' = ' + a + ' × ' + b, say: 'How many ' + b + 's make ' + p + '? ' + a + '.' }];
+      if (f === 'one') { o.prompt = 'Fill in the number.'; o.frame = sen; o.ans = [String(a)]; o.leak = ''; }
+      else if (f === 'div') { o.prompt = 'How many times as many?'; o.frame = p + ' ÷ ' + b + ' = []\n' + sen; o.ans = [String(a), String(a)]; }
+      else if (f === 'eq') { o.prompt = p + ' is ' + a + ' times as many as ' + b + '. Write the equation.'; o.frame = '[] = [] × []'; o.ans = [String(p), String(a), String(b)]; }
+      else if (f === 'sent') { o.prompt = 'Write a sentence and an equation.'; o.frame = sen + '\n' + p + ' = [] × []'; o.ans = [String(a), String(a), String(b)]; }
+      else if (f === 'story') {
+        var s = TA_SET[v.set || 0];
+        o.story = v.n1 + ' has ' + b + ' ' + s[0] + '. ' + v.n2 + ' has ' + a + ' times as many ' + s[0] + ' as ' + v.n1 + '.';
+        o.prompt = 'Complete.'; o.frame = p + ' = [] × []\n' + sen; o.ans = [String(a), String(b), String(a)];
+      }
+      o.steps[1].change += '; ' + o.ans.join(', ');
+      o.mistake = (p - b) + ' = found how many more, not how many times.';
+      return o;
+    };
+  })();
+  // ---- multdiv_estimate (round 5): estimates. params.kind: mul ("Estimate 4,812 × 2. Circle the closest." the choices 10
+  // times apart; params.lead the lesson's words, params.n 3 or 4 choices), sub ("Which is the best estimate of 720 − 290?"
+  // round to the nearest 100; choices 100 apart and the sum), notmore ("Circle the one that is not more than 96. 4 × 20 = 80
+  // 4 × 30 = 120"), div ("Estimate 834 ÷ 18. | 800 ÷ 20 = []"). Numbers are never near a rounding edge.
+  // Tiers (c): mul 3 digits × 1 digit, 4 digits × 1 digit, 4 digits × 2 digits; sub 3 digits, 4 digits; notmore ÷ 2 to 5,
+  // 6 to 9, 11 to 25; div 3 digits ÷ 2 digits (to 20 to 50), 4 digits ÷ 2 digits.
+  var ES_TIERS = { mul: [{ c: 0, simple: 1 }, { c: 1, simple: 1 }, { c: 2, simple: 1 }], sub: [{ c: 0, simple: 1 }, { c: 1, simple: 1 }],
+    notmore: [{ c: 0, simple: 1 }, { c: 1, simple: 1 }, { c: 2, simple: 1 }], div: [{ c: 0, simple: 1 }, { c: 1, simple: 1 }] };
+  function esNear(r, lead, p) { var u = Math.pow(10, p), off = ri(r, -Math.floor(u * 0.28), Math.floor(u * 0.28)); return lead * u + off; }
+  D.multdiv_estimate = {
+    label: 'Estimate: circle the closest, round and work it out', grades: ['G4', 'G5'],
+    defaults: { G4: 1, G5: 1 },
+    tiers: function (P) { return ES_TIERS[P.kind] || ES_TIERS.mul; },
+    defaultTier: function (P) { return P.kind === 'sub' || P.kind === 'div' ? 0 : 1; },
+    pick: function (r, t, P) {
+      var kind = ES_TIERS[P.kind] ? P.kind : 'mul', c = t.c;
+      for (var i = 0; i < 400; i++) {
+        if (kind === 'mul') {
+          var la = ri(r, 1, 9), a = esNear(r, la, c === 0 ? 2 : 3), b, rb;
+          if (c < 2) { b = ri(r, 2, 9); rb = b; } else { rb = 10 * ri(r, 2, 9); b = rb + ri(r, -3, 3); if (b === rb) continue; }
+          if (a === la * Math.pow(10, c === 0 ? 2 : 3) || la * rb < 2 || String(a).length !== (c === 0 ? 3 : 4)) continue;
+          var n = P.n === 4 ? 4 : 3, ra0 = la * Math.pow(10, c === 0 ? 2 : 3), e0 = ra0 * rb, oks = [];
+          // the smallest choice stays a whole number of 10 or more
+          for (var at0 = 1; at0 < n; at0++) if (e0 % Math.pow(10, at0) === 0 && e0 / Math.pow(10, at0) >= 10) oks.push(at0);
+          if (!oks.length) continue;
+          return { kind: kind, a: a, b: b, ra: ra0, rb: rb, at: oks[ri(r, 0, oks.length - 1)], n: n };
+        }
+        if (kind === 'sub') {
+          var p = c === 0 ? 2 : 3, ra2 = ri(r, 4, 9), rs = ri(r, 1, ra2 - 2), x = esNear(r, ra2, p), y = esNear(r, rs, p);
+          if (x % Math.pow(10, p) === 0 || y % Math.pow(10, p) === 0 || String(x).length !== p + 1 || String(y).length !== p + 1) continue;
+          // where the best estimate sits among the 3 choices in a row (the sum is the 4th); with rs 1 the sum would be a 4th step up
+          var at2 = ri(r, 0, ra2 - rs >= 3 ? 2 : 1);
+          if (at2 === 0 && rs === 1) at2 = 1;
+          return { kind: kind, a: x, b: y, ra: ra2 * Math.pow(10, p), rb: rs * Math.pow(10, p), at: at2 };
+        }
+        if (kind === 'notmore') {
+          var k = c === 0 ? ri(r, 2, 5) : c === 1 ? ri(r, 6, 9) : ri(r, 11, 25), m = ri(r, 1, 9) * 10, lo2 = k * m, n2 = ri(r, lo2 + 1, lo2 + k * 10 - 1);
+          return { kind: kind, k: k, m: m, n: n2, sw: r() < 0.5 };
+        }
+        var d0 = 10 * ri(r, 2, 5), q = c === 0 ? ri(r, 11, 49) : ri(r, 110, 490), n0 = d0 * q, dd = d0 + ri(r, -3, 3), nn = n0 + ri(r, -Math.floor(n0 * 0.02), Math.floor(n0 * 0.02));
+        if (q % 10 === 0 || dd === d0 || nn === n0 || (c === 0) !== (n0 < 1000) || n0 >= 10000) continue;
+        // the lesson rounds the number to the nearest 100 (834 to 800): keep n0 a multiple of 100 and nn rounding to it
+        if (n0 % 100 || Math.round(nn / 100) * 100 !== n0) continue;
+        return { kind: 'div', a: nn, b: dd, ra: n0, rb: d0 };
+      }
+      throw new Error('multdiv_estimate: no numbers');
+    },
+    build: function (v, P) {
+      var A = fmt(v.a), B = fmt(v.b);
+      if (v.kind === 'notmore') {
+        var f1 = v.k + ' × ' + v.m + ' = ' + fmt(v.k * v.m), f2 = v.k + ' × ' + (v.m + 10) + ' = ' + fmt(v.k * (v.m + 10)), its = v.sw ? [f2, f1] : [f1, f2], rt = v.sw ? 1 : 0;
+        var wy = ['', '']; wy[1 - rt] = fmt(v.k * (v.m + 10)) + ' is more than ' + fmt(v.n);
+        return { prompt: 'Circle the one that is not more than ' + fmt(v.n) + '.', frame: '', picture: '', ans: [f1], choices: { style: 'circle', items: its, right: rt, why: wy },
+          steps: [{ text: 'Look at each answer.', change: fmt(v.k * v.m) + ' and ' + fmt(v.k * (v.m + 10)), say: 'Which is not more than ' + fmt(v.n) + '?' },
+            { text: 'Circle the one that is not more.', change: f1, say: fmt(v.k * v.m) + ' is less than ' + fmt(v.n) + '.' }],
+          mistake: 'Circling the one that is more than ' + fmt(v.n) + '.', meta: { max: v.n } };
+      }
+      if (v.kind === 'div') {
+        var e = v.ra / v.rb;
+        return { prompt: 'Estimate ' + A + ' ÷ ' + B + '.', frame: fmt(v.ra) + ' ÷ ' + v.rb + ' = []', picture: '', ans: [fmt(e)],
+          steps: [{ text: 'Round the numbers.', change: A + ' is about ' + fmt(v.ra) + ', ' + B + ' is about ' + v.rb, say: 'Round to numbers that divide easily.' },
+            { text: 'Divide the rounded numbers.', change: fmt(v.ra) + ' ÷ ' + v.rb + ' = ' + fmt(e), say: 'The answer is about ' + fmt(e) + '.' }],
+          mistake: fmt(e * 10) + ' = put one 0 too many.', meta: { max: v.a } };
+      }
+      var est = v.kind === 'mul' ? v.ra * v.rb : v.ra - v.rb, opts, at = v.at, q = A + (v.kind === 'mul' ? ' × ' : ' − ') + B;
+      if (v.kind === 'sub' && P.form === 'work') {
+        // "Estimate 680 − 410. Round to the nearest 100. | 680 − 410 ≈ [] − [] = []" (params.near: the rounding said and the numbers in the frame)
+        var u = v.ra >= 1000 ? '1,000' : '100';
+        return { prompt: 'Estimate ' + q + '.' + (P.near ? ' Round to the nearest ' + u + '.' : ''), frame: (P.near ? q + ' ' : '') + '≈ [] − [] = []', picture: '',
+          ans: [fmt(v.ra), fmt(v.rb), fmt(est)],
+          steps: [{ text: 'Round each number to the nearest ' + u + '.', change: fmt(v.ra) + ' and ' + fmt(v.rb), say: A + ' is about ' + fmt(v.ra) + '. ' + B + ' is about ' + fmt(v.rb) + '.' },
+            { text: 'Subtract the rounded numbers.', change: fmt(v.ra) + ' − ' + fmt(v.rb) + ' = ' + fmt(est), say: 'The estimate is ' + fmt(est) + '.' }],
+          mistake: fmt(v.ra + v.rb) + ' = added, not subtracted.', meta: { max: v.a } };
+      }
+      if (v.kind === 'mul') { opts = []; for (var i = 0; i < v.n; i++) opts.push(est * Math.pow(10, i - at)); }
+      else { var st = 100 * Math.pow(10, String(v.ra).length - 3); at = v.at == null ? 1 : v.at; opts = [est - at * st, est + (1 - at) * st, est + (2 - at) * st, v.ra + v.rb]; }
+      var items = opts.map(fmt), lead = v.kind === 'mul' ? fill4(P.lead || 'Estimate {a} × {b}. Circle the closest.', { a: A, b: B }) : fill4(P.lead || 'Which is the best estimate of {a} − {b}? Circle it.', { a: A, b: B });
+      var why = items.map(function (x, i) { return i === at ? '' : x + ' is far from ' + q; });
+      return { prompt: lead, frame: '', picture: '', ans: [fmt(est)], choices: { items: items, right: at, why: why },
+        steps: [{ text: 'Round each number.', change: fmt(v.ra) + (v.kind === 'mul' ? ' × ' : ' − ') + fmt(v.rb), say: A + ' is about ' + fmt(v.ra) + '. ' + B + ' is about ' + fmt(v.rb) + '.' },
+          { text: 'Work out the rounded numbers.', change: fmt(est), say: 'The best estimate is ' + fmt(est) + '.' }],
+        mistake: v.kind === 'mul' ? 'Picking a choice with one 0 too many or too few.' : fmt(v.ra + v.rb) + ' = added, not subtracted.', meta: { max: Math.max(v.a, v.b) } };
+    }
+  };
+  D.multdiv_estimate.demo = [{ label: 'G5 Multiply 4-digit by 2-digit: the best estimate', params: { grade: 'G5', kind: 'mul', n: 4, lead: 'Which is the best estimate for {a} × {b}? Circle.', tier: 2 },
+    values: { kind: 'mul', a: 2031, b: 29, ra: 2000, rb: 30, at: 2, n: 4 }, src: 'G5 Multiply_up_to_a_4_digit_number_by_a_2_digit_number youdo 3: "Which is the best estimate for 2,031 × 29? Circle."' },
+    { label: 'G5 Mental calculations: estimate a difference', params: { grade: 'G5', kind: 'sub', form: 'work', near: 1, tier: 0 }, values: { kind: 'sub', a: 680, b: 410, ra: 700, rb: 400 },
+      src: 'G5 Mental_calculations_and_estimation wedo 2: "Estimate 680 − 410. Round to the nearest 100."' }];
+  D.multdiv_whichop.demo = [{ label: 'G3 One-step problems: circle the number sentence for 4 groups of 3', params: { grade: 'G3', kind: 'groups', ops: '+×−', tier: 0 }, values: { kind: 'groups', a: 4, b: 3, ops: '+×−', set: 0, ord: [0, 1, 2] },
+    src: 'G3 One_step_multiplication_and_division_word_problems prereq 1: "Circle the number sentence for 4 groups of 3. 4 + 3  4 × 3  4 − 3"' },
+    { label: 'G4 Times as many: circle the equation', params: { grade: 'G4', kind: 'times', tier: 0 }, values: { kind: 'times', a: 3, b: 5, ops: '+×−', set: 0, ord: [0, 1, 2, 3] },
+      src: 'G4 Multiplicative_comparison_times_as_many youdo 3: "15 is 3 times as many as 5. Circle the equation."' }];
+  D.multdiv_remstory.demo = [{ label: 'G4 Solve problems: full boxes and the left over', params: { grade: 'G4', kind: 'left', form: 'lab', ctx: 'pencils', tier: 2 }, values: { n: 735, k: 6, name: 'Noor' },
+    src: 'G4 Solve_problems_mult_and_div wedo 1: "Pencils are packed in boxes of 6. There are 735 pencils. How many full boxes? How many pencils are left over?"' },
+    { label: 'G5 Long division with remainders: circle how many boxes', params: { grade: 'G5', kind: 'upc', ctx: 'cupcakes', tier: 4 }, values: { n: 380, k: 15, name: 'Noor' },
+      src: 'G5 Long_division_with_remainders wedo 3: "380 cupcakes go in boxes. 1 box holds 15. How many boxes are needed for all the cupcakes? Circle it."' }];
+  D.multdiv_tenframes.demo = [{ label: 'K Count in 10s: trays of 10 muffins', params: { grade: 'K', form: 'trays', tier: 1 }, values: { k: 3 },
+    src: 'K Count_in_10s youdo 1: "How many muffins? | [] trays of 10 muffins"' }];
+  // ======================================================================== ROUND 5 END
+
 
   Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });
   var api = { strand: 'multdiv', strandId: 'multiplication-division-operations', types: Object.keys(D), defs: D };
