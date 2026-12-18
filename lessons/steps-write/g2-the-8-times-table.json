@@ -212,22 +212,22 @@
   "answer": "There are 40 people."
  },
  "wedo-3": {
-  "goal": "We decide: is Kim right that 32 is in the 4 and 8 times-tables?",
+  "goal": "We decide: is Khadija right that 32 is in the 4 and 8 times-tables?",
   "steps": [
    "Count in 4s to 32: 4, 8, 12, 16, 20, 24, 28, 32.",
    "32 is in the 4s: 8 × 4 = 32.",
    "Count in 8s to 32: 8, 16, 24, 32.",
    "32 is in the 8s: 4 × 8 = 32.",
-   "So Yes, Kim is right. 32 is in both tables."
+   "So Yes, Khadija is right. 32 is in both tables."
   ],
   "why": "8 × 4 = 32 and 4 × 8 = 32.",
   "say": [
    "8 × 4 = 32.",
    "4 × 8 = 32.",
    "32 is in both tables.",
-   "Kim is right."
+   "Khadija is right."
   ],
-  "answer": "Yes, Kim is right, because 32 is in both tables."
+  "answer": "Yes, Khadija is right, because 32 is in both tables."
  },
  "youdo-0": {
   "goal": "We find: the missing numbers when we count back in 8s.",

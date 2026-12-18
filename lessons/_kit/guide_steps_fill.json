@@ -62,7 +62,7 @@
    "from": "Students say"
   },
   "wedo-3": {
-   "intro": "In this problem we help Jack finish 78 + 6.",
+   "intro": "In this problem we help Jassim finish 78 + 6.",
    "steps": [
     "78 needs 2 to make 80.",
     "6 is 2 and 4.",
@@ -82,7 +82,7 @@
    "list": true
   },
   "youdo-3": {
-   "intro": "In this problem Alex buys packs, then uses packs.",
+   "intro": "In this problem Ahmed buys packs, then uses packs.",
    "list": true
   }
  },
@@ -116,12 +116,12 @@
    "from": "Students say"
   },
   "wedo-2": {
-   "intro": "In this problem we check Rosie.",
+   "intro": "In this problem we check Reem.",
    "steps": [
     "72 has 2 ones.",
     "2 and 8 make 10.",
     "72 + 8 = 80.",
-    "Rosie is right.",
+    "Reem is right.",
     "I circle Yes."
    ],
    "from": "Students say"
@@ -135,7 +135,7 @@
    "list": true
   },
   "youdo-7": {
-   "intro": "In this problem we check Sam.",
+   "intro": "In this problem we check Saad.",
    "list": true
   }
  },
@@ -641,7 +641,7 @@
    "from": "Students say"
   },
   "wedo-2": {
-   "intro": "In this problem we draw Kim's shape with 4 vertices.",
+   "intro": "In this problem we draw Khadija's shape with 4 vertices.",
    "steps": [
     "4 vertices means 4 sides.",
     "It has 4 sides.",
@@ -780,7 +780,7 @@
    "from": "Students say"
   },
   "wedo-2": {
-   "intro": "In this problem we check the lines Dora and Mo drew.",
+   "intro": "In this problem we check the lines Dana and Mo drew.",
    "steps": [
     "I count the squares on each side.",
     "Yes.",
@@ -790,7 +790,7 @@
    "from": "Students say"
   },
   "wedo-3": {
-   "intro": "In this problem we check if Ron is right.",
+   "intro": "In this problem we check if Rashid is right.",
    "steps": [
     "The dots must match too.",
     "No.",
@@ -821,12 +821,12 @@
    "from": "written"
   },
   "exit-1": {
-   "intro": "In this problem we check if Kay is right.",
+   "intro": "In this problem we check if Khawla is right.",
    "steps": [
     "Count the sides of each shape in the triangles group: 3.",
     "Count the sides of each shape in the hexagons group: 6.",
     "Every shape is in the right group.",
-    "Yes, Kay is right."
+    "Yes, Khawla is right."
    ],
    "from": "written"
   },
@@ -940,7 +940,7 @@
    "list": true
   },
   "youdo-4": {
-   "intro": "In this problem Ron buys pens, then gives some away.",
+   "intro": "In this problem Rashid buys pens, then gives some away.",
    "list": true
   }
  },
@@ -1255,9 +1255,9 @@
    "intro": "In this problem we find who is right.",
    "steps": [
     "Label all 4 sides: 6, 4, 6, 4.",
-    "Rosie added 2 sides only: 6 + 4 = 10.",
+    "Reem added 2 sides only: 6 + 4 = 10.",
     "Add all 4 sides: 6 + 4 + 6 + 4 = 20.",
-    "Eva is right: 20 cm."
+    "Eman is right: 20 cm."
    ],
    "from": "written"
   },
@@ -1401,7 +1401,7 @@
    "list": true
   },
   "youdo-6": {
-   "intro": "In this problem we check Jo's answer.",
+   "intro": "In this problem we check Joud's answer.",
    "list": true
   },
   "youdo-7": {
@@ -1530,15 +1530,15 @@
    "list": true
   },
   "youdo-2": {
-   "intro": "In this problem we check and fix Sam's answer.",
+   "intro": "In this problem we check and fix Saad's answer.",
    "list": true
   },
   "youdo-5": {
-   "intro": "In this problem we check and fix Teddy's answer.",
+   "intro": "In this problem we check and fix Talal's answer.",
    "list": true
   },
   "youdo-6": {
-   "intro": "In this problem Kim reads a book.",
+   "intro": "In this problem Khadija reads a book.",
    "list": true
   }
  },
@@ -2018,7 +2018,7 @@
    "from": "Students say"
   },
   "youdo-6": {
-   "intro": "In this problem we check what Dora says.",
+   "intro": "In this problem we check what Dana says.",
    "list": true
   },
   "youdo-7": {
@@ -2091,7 +2091,7 @@
    "list": true
   },
   "youdo-4": {
-   "intro": "In this problem we check Ron's way to multiply by 4.",
+   "intro": "In this problem we check Rashid's way to multiply by 4.",
    "list": true
   },
   "youdo-5": {
@@ -2247,7 +2247,7 @@
    "from": "Students say"
   },
   "youdo-6": {
-   "intro": "In this problem we check if Sam is correct about 13.",
+   "intro": "In this problem we check if Saad is correct about 13.",
    "list": true
   },
   "youdo-7": {
@@ -2339,12 +2339,12 @@
    "from": "written"
   },
   "exit-1": {
-   "intro": "In this problem we find how much Sam had.",
+   "intro": "In this problem we find how much Saad had.",
    "steps": [
-    "Draw a bar in 3 equal parts. Sam spends 1 part.",
+    "Draw a bar in 3 equal parts. Saad spends 1 part.",
     "2 parts are left: 8 riyals.",
     "8 ÷ 2 = 4. Each part is 4.",
-    "3 parts: 3 × 4 = 12. So Sam had 12 riyals."
+    "3 parts: 3 × 4 = 12. So Saad had 12 riyals."
    ],
    "from": "written"
   },
@@ -2914,7 +2914,7 @@
    "from": "written"
   },
   "youdo-5": {
-   "intro": "In this problem we check Max's answer and explain.",
+   "intro": "In this problem we check Majid's answer and explain.",
    "list": true
   }
  },
@@ -3020,12 +3020,12 @@
    "list": true
   },
   "wedo-3": {
-   "intro": "In this problem we check Whitney's answer and explain why.",
+   "intro": "In this problem we check Wafa's answer and explain why.",
    "steps": [
     "The 1 is 1 whole, not 1 ninth.",
     "4 + 2 = 6.",
     "The total is 1 and 6 ninths.",
-    "Whitney is not right."
+    "Wafa is not right."
    ],
    "from": "Students say"
   },
@@ -4003,7 +4003,7 @@
    "list": true
   },
   "youdo-6": {
-   "intro": "In this problem we check Annie. Annie says 1,000s.",
+   "intro": "In this problem we check Amna. Amna says 1,000s.",
    "list": true
   }
  },
@@ -4358,7 +4358,7 @@
  },
  "g3-subtract-two-4-digit-numbers-one-exchange": {
   "youdo-4": {
-   "intro": "In this problem we find the right answer for Filip.",
+   "intro": "In this problem we find the right answer for Faisal.",
    "list": true
   },
   "youdo-7": {
@@ -4450,7 +4450,7 @@
  },
  "g3-tenths-on-a-place-value-chart": {
   "exit-1": {
-   "intro": "In this problem we check Whitney's idea.",
+   "intro": "In this problem we check Wafa's idea.",
    "steps": [
     "Count on in tenths: 0.7, 0.8, 0.9.",
     "1 more tenth makes 10 tenths.",
@@ -4746,12 +4746,12 @@
    "from": "written"
   },
   "wedo-2": {
-   "intro": "In this problem we check Ron's answer.",
+   "intro": "In this problem we check Rashid's answer.",
    "steps": [
     "Find 1 eighth of 20: 20 ÷ 8 = 2 and a half.",
     "4 eighths is the same as 1 half.",
     "Half of 20 is 10, not 5.",
-    "No. Ron is wrong. 4 eighths of 20 = 10."
+    "No. Rashid is wrong. 4 eighths of 20 = 10."
    ],
    "from": "written"
   },
@@ -5093,7 +5093,7 @@
  },
  "g4-convert-mixed-numbers-to-improper-fractions": {
   "youdo-6": {
-   "intro": "In this problem we check Whitney. Whitney says 5 3 8 = 40 8 .",
+   "intro": "In this problem we check Wafa. Wafa says 5 3 8 = 40 8 .",
    "list": true
   },
   "youdo-7": {
@@ -5281,12 +5281,12 @@
  },
  "g4-divide-with-remainders": {
   "exit-1": {
-   "intro": "In this problem we check the remainder Sam gets.",
+   "intro": "In this problem we check the remainder Saad gets.",
    "steps": [
     "The remainder is what is left after making groups of 8.",
     "If 9 are left, one more group of 8 fits.",
     "The remainder must be less than 8.",
-    "No. Sam cannot be right."
+    "No. Saad cannot be right."
    ],
    "from": "written"
   },
@@ -5361,12 +5361,12 @@
    "from": "written"
   },
   "wedo-1": {
-   "intro": "In this problem we check Mo and Rosie.",
+   "intro": "In this problem we check Mo and Reem.",
    "steps": [
     "8 = 2 × 4 = 2 × 2 × 2.",
     "Both ways work.",
     "Mo: 84, then 21.",
-    "Rosie: 84, 42, 21.",
+    "Reem: 84, 42, 21.",
     "So both are right."
    ],
    "from": "Students say"
@@ -5784,12 +5784,12 @@
    "from": "Students say"
   },
   "wedo-3": {
-   "intro": "In this problem we check Ann's idea about the 8th number.",
+   "intro": "In this problem we check Amal's idea about the 8th number.",
    "steps": [
     "Odd and even alternate.",
     "Every 2nd number is even.",
     "The 8th number is 22.",
-    "Ann is right."
+    "Amal is right."
    ],
    "from": "Students say"
   },
@@ -6389,7 +6389,7 @@
    "from": "written"
   },
   "wedo-2": {
-   "intro": "In this problem we find how many pages Sam can fill.",
+   "intro": "In this problem we find how many pages Saad can fill.",
    "steps": [
     "First I find c.",
     "Then I divide.",
@@ -6457,12 +6457,12 @@
    "from": "written"
   },
   "wedo-3": {
-   "intro": "In this problem we check Jack's and Brett's working.",
+   "intro": "In this problem we check Jassim's and Badr's working.",
    "steps": [
     "Both steps of a division must divide.",
     "350 ÷ 7 = 50.",
-    "Brett is right.",
-    "Jack multiplied by 7."
+    "Badr is right.",
+    "Jassim multiplied by 7."
    ],
    "from": "Students say"
   },
@@ -6521,11 +6521,11 @@
  },
  "g4-multiply-a-2-digit-number-by-a-2-digit-number": {
   "exit-1": {
-   "intro": "In this problem we explain why Kim is wrong.",
+   "intro": "In this problem we explain why Khadija is wrong.",
    "steps": [
     "Round: 47 is about 50. 63 is about 60.",
     "50 × 60 = 3,000.",
-    "423 is far too small. Kim multiplied by 6, not 6 tens.",
+    "423 is far too small. Khadija multiplied by 6, not 6 tens.",
     "47 × 63 = 2,961."
    ],
    "from": "written"
@@ -7667,7 +7667,7 @@
    "list": true
   },
   "youdo-5": {
-   "intro": "In this problem we check Teddy. Does the order matter?",
+   "intro": "In this problem we check Talal. Does the order matter?",
    "list": true
   },
   "youdo-6": {
@@ -7797,7 +7797,7 @@
    "so": "So the common factors are 1, 2, 5 and 10."
   },
   "ido-2": {
-   "intro": "In this problem we find Tommy's number.",
+   "intro": "In this problem we find Tamim's number.",
    "list": true
   },
   "pre-0": {
@@ -7839,7 +7839,7 @@
    "from": "written"
   },
   "wedo-2": {
-   "intro": "In this problem we find how many party bags Alex can make.",
+   "intro": "In this problem we find how many party bags Ahmed can make.",
    "steps": [
     "Equal bags use a common factor of 35 and 25.",
     "5 bags.",
@@ -7885,10 +7885,10 @@
    "from": "written"
   },
   "exit-1": {
-   "intro": "In this problem we find when Nia and Kim next play on the same day.",
+   "intro": "In this problem we find when Nia and Khadija next play on the same day.",
    "steps": [
     "Nia plays on days 4, 8, 12, 16.",
-    "Kim plays on days 6, 12, 18.",
+    "Khadija plays on days 6, 12, 18.",
     "12 is the first day in both lists.",
     "So they next play on the same day in 12 days."
    ],
@@ -7933,11 +7933,11 @@
    "from": "written"
   },
   "wedo-2": {
-   "intro": "In this problem we decide who is right: Jack or Rosie.",
+   "intro": "In this problem we decide who is right: Jassim or Reem.",
    "steps": [
     "Adding on the product can miss common multiples.",
     "12 and 36 are common multiples too.",
-    "Rosie is right."
+    "Reem is right."
    ],
    "from": "Students say"
   },
@@ -8094,18 +8094,18 @@
    "from": "written"
   },
   "youdo-7": {
-   "intro": "In this problem we check Eva's idea and explain.",
+   "intro": "In this problem we check Eman's idea and explain.",
    "list": true
   }
  },
  "g5-divide-by-10-100-and-1000": {
   "exit-1": {
-   "intro": "In this problem we check Jo's answer and explain.",
+   "intro": "In this problem we check Joud's answer and explain.",
    "steps": [
     "÷ 100 moves the digits 2 places right.",
     "63 → 6.3 → 0.63.",
     "63 ÷ 100 = 0.63, not 63.00.",
-    "No. Jo is not correct."
+    "No. Joud is not correct."
    ],
    "from": "written"
   },
@@ -8443,7 +8443,7 @@
    "list": true
   },
   "youdo-7": {
-   "intro": "In this problem we find Eva's number.",
+   "intro": "In this problem we find Eman's number.",
    "list": true
   }
  },
@@ -8468,7 +8468,7 @@
    "from": "written"
   },
   "ido-0": {
-   "intro": "In this problem we use a letter for Rosie's height.",
+   "intro": "In this problem we use a letter for Reem's height.",
    "steps": [
     "More than means add. h and 3 more is h + 3. So the expression is h + 3."
    ],
@@ -8511,7 +8511,7 @@
    "from": "written"
   },
   "wedo-0": {
-   "intro": "In this problem we use a letter for Max's frogs.",
+   "intro": "In this problem we use a letter for Majid's frogs.",
    "steps": [
     "Some frogs is a letter, f. f and 2 more is f + 2. So the expression is f + 2."
    ],
@@ -8805,12 +8805,12 @@
    "from": "Students say"
   },
   "wedo-3": {
-   "intro": "In this problem we compare how much Sam and Kim save.",
+   "intro": "In this problem we compare how much Saad and Khadija save.",
    "steps": [
     "1 jump of QR 6 is 3 jumps of QR 2.",
-    "Sam: 0, 2, 4, 6, 8.",
-    "Kim: 0, 6, 12, 18, 24.",
-    "Kim has 3 times as much."
+    "Saad: 0, 2, 4, 6, 8.",
+    "Khadija: 0, 6, 12, 18, 24.",
+    "Khadija has 3 times as much."
    ],
    "from": "Students say"
   },
@@ -9098,12 +9098,12 @@
    "from": "written"
   },
   "wedo-2": {
-   "intro": "In this problem we find Sam's change.",
+   "intro": "In this problem we find Saad's change.",
    "steps": [
     "Step 1: the cost of 5 comics: QR 3.29 × 5.",
     "329 × 5 = 1,645, so QR 3.29 × 5 = QR 16.45.",
     "Step 2: the change: QR 20 − QR 16.45 = QR 3.55.",
-    "Sam gets QR 3.55 change."
+    "Saad gets QR 3.55 change."
    ],
    "from": "written"
   }
@@ -9217,12 +9217,12 @@
    "from": "written"
   },
   "wedo-1": {
-   "intro": "In this problem we find how much Max pays for dates.",
+   "intro": "In this problem we find how much Majid pays for dates.",
    "steps": [
     "Estimate: about QR 1 × 2.5 = QR 2.50. A bit more.",
     "Fact: 12 × 25 = 300.",
     "1.2 × 2.5 has 2 decimal places: 3.00.",
-    "Max pays QR 3.00."
+    "Majid pays QR 3.00."
    ],
    "from": "written"
   }
@@ -9288,7 +9288,7 @@
    "list": true
   },
   "youdo-6": {
-   "intro": "In this problem we check Dora's idea.",
+   "intro": "In this problem we check Dana's idea.",
    "list": true
   }
  },
@@ -9660,7 +9660,7 @@
    "list": true
   },
   "wedo-3": {
-   "intro": "In this problem we find how many more Kim needs.",
+   "intro": "In this problem we find how many more Khadija needs.",
    "list": true
   },
   "youdo-3": {
@@ -9668,11 +9668,11 @@
    "list": true
   },
   "youdo-6": {
-   "intro": "In this problem we find how many more Kim needs.",
+   "intro": "In this problem we find how many more Khadija needs.",
    "list": true
   },
   "youdo-7": {
-   "intro": "In this problem we check if Alex and Mo have the same.",
+   "intro": "In this problem we check if Ahmed and Mo have the same.",
    "list": true
   }
  },
@@ -9700,7 +9700,7 @@
    "steps": [
     "Start at 6. Count in 10s: 6, 16, 26.",
     "The ones digit stays 6.",
-    "Sam says 26.",
+    "Saad says 26.",
     "Yes."
    ],
    "from": "written"
@@ -9911,10 +9911,10 @@
    "from": "Students say"
   },
   "wedo-3": {
-   "intro": "In this problem we check Jo. Are there 4 more facts?",
+   "intro": "In this problem we check Joud. Are there 4 more facts?",
    "steps": [
     "A fact family has 8 facts.",
-    "Jo has 4.",
+    "Joud has 4.",
     "There are 4 more.",
     "It is true."
    ],

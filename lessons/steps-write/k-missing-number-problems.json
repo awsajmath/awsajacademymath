@@ -168,7 +168,7 @@
   "answer": "The missing part is 4."
  },
  "wedo-2": {
-  "goal": "We decide: 5 + ? = 9. Max says the missing number is 14. True or false?",
+  "goal": "We decide: 5 + ? = 9. Majid says the missing number is 14. True or false?",
   "steps": [
    "The whole is 9.",
    "A part cannot be bigger than the whole.",
@@ -267,21 +267,21 @@
   "answer": "The missing number is 7."
  },
  "youdo-4": {
-  "goal": "We find: Kim's number. 8 more than it is 10.",
+  "goal": "We find: Khadija's number. 8 more than it is 10.",
   "steps": [
-   "Kim says: 8 more than my number is 10.",
+   "Khadija says: 8 more than my number is 10.",
    "The whole is 10. One part is 8.",
    "Count on from 8 to 10: 9, 10.",
    "That is 2.",
-   "So Kim's number is 2. 2 + 8 = 10."
+   "So Khadija's number is 2. 2 + 8 = 10."
   ],
   "why": "2 and 8 make 10, so 8 more than 2 is 10.",
   "say": [
    "10 is the whole.",
    "8 is a part.",
-   "Kim's number is 2."
+   "Khadija's number is 2."
   ],
-  "answer": "Kim's number is 2."
+  "answer": "Khadija's number is 2."
  },
  "exit-0": {
   "goal": "We find: 2 + ? = 9 on the number line",

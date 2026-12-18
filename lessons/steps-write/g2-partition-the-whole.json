@@ -138,21 +138,21 @@
   "answer": "The missing part is 2/3."
  },
  "ido-2": {
-  "goal": "We find: the fraction Dora eats.",
+  "goal": "We find: the fraction Dana eats.",
   "steps": [
    "The bag is 1 whole: 7 sevenths.",
    "Mo eats 3 sevenths.",
-   "Dora eats the rest: 7 − 3 = 4.",
-   "So Dora eats 4/7 of the dates."
+   "Dana eats the rest: 7 − 3 = 4.",
+   "So Dana eats 4/7 of the dates."
   ],
   "why": "3/7 + 4/7 = 1, because 3 + 4 = 7.",
   "say": [
    "The bag is 1 whole.",
    "1 whole is 7 sevenths.",
    "7 − 3 = 4.",
-   "Dora eats 4 sevenths."
+   "Dana eats 4 sevenths."
   ],
-  "answer": "Dora eats 4/7 of the dates."
+  "answer": "Dana eats 4/7 of the dates."
  },
  "wedo-0": {
   "goal": "We find: 1 = 2/5 + ?",

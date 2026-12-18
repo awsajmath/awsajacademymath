@@ -339,21 +339,21 @@
   "answer": "4 × 5 = 5 × 4, 15 × 4 < 17 × 4, and 3 × 4 > 10."
  },
  "youdo-7": {
-  "goal": "We decide: is Teddy correct that 3 × 4 = 6? We circle Yes or No.",
+  "goal": "We decide: is Talal correct that 3 × 4 = 6? We circle Yes or No.",
   "steps": [
-   "Teddy says 3 × 2 = 6. That part is right.",
+   "Talal says 3 × 2 = 6. That part is right.",
    "3 × 4 is double 3 × 2.",
-   "Double 6 is 12. Teddy did not double.",
-   "So No, Teddy is not correct. 3 × 4 = 12."
+   "Double 6 is 12. Talal did not double.",
+   "So No, Talal is not correct. 3 × 4 = 12."
   ],
   "why": "× 4 is double × 2, so 3 × 4 is double 6, which is 12.",
   "say": [
    "× 4 is double × 2.",
    "Double 6 is 12.",
    "3 × 4 = 12, not 6.",
-   "Teddy is not correct."
+   "Talal is not correct."
   ],
-  "answer": "No, Teddy is not correct, because 3 × 4 = 12."
+  "answer": "No, Talal is not correct, because 3 × 4 = 12."
  },
  "exit-1": {
   "goal": "We find: 8 × 4 by doubling 8 × 2.",

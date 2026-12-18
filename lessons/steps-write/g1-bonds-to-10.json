@@ -172,21 +172,21 @@
   "answer": "The missing number is 9."
  },
  "wedo-2": {
-  "goal": "We find: how many counters Kim has.",
+  "goal": "We find: how many counters Khadija has.",
   "steps": [
-   "The whole is 10. Kim needs 8 more.",
+   "The whole is 10. Khadija needs 8 more.",
    "8 is one part. We find the other part.",
    "Put 8 counters on the frame. Count the empty squares: 2.",
-   "So Kim has 2 counters."
+   "So Khadija has 2 counters."
   ],
   "why": "2 and 8 make 10.",
   "say": [
    "The whole is 10.",
    "One part is 8.",
    "2 and 8 make 10.",
-   "Kim has 2."
+   "Khadija has 2."
   ],
-  "answer": "Kim has 2 counters."
+  "answer": "Khadija has 2 counters."
  },
  "wedo-3": {
   "goal": "We find: 6 + 4 = ? and 10 − 3 = ?",

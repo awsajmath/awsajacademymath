@@ -320,10 +320,10 @@
  "youdo-6": {
   "goal": "We find: how many cakes are left?",
   "steps": [
-   "We know: 3 rows of 4 cakes. Sam eats 2.",
+   "We know: 3 rows of 4 cakes. Saad eats 2.",
    "First find all the cakes: 3 × 4.",
    "Count in 4s, 3 times: 4, 8, 12.",
-   "Sam eats 2. Take away: 12 − 2 = 10.",
+   "Saad eats 2. Take away: 12 − 2 = 10.",
    "So 10 cakes are left."
   ],
   "why": "3 rows of 4 is 12 cakes, and 12 − 2 = 10.",
