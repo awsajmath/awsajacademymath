@@ -91,10 +91,10 @@ L = dict(
              svg=shapes(["####", "####"], ["########"], ["###", "###", "#  "], ["##  ", "####", "##  "], labels=["a", "b", "c", "d"],
                         cell=30, gap=36),
              work=f'<p class="frame">{pick("a", "b", "c", "d")}</p>', a="c (it has 7 squares)"),
-        dict(stars=3, prompt="Tommy says: “My shape is different from Dora's. It has the same area.” Is Tommy right? Explain.",
-             svg=shapes(DORA, TOMMY, labels=["Dora", "Tommy"], cell=34, gap=50), work=yes_no() + lines(1),
-             a="No. Both have an area of 6 square units, but Tommy's shape is Dora's shape turned. It is the same shape."),
-        dict(stars=3, prompt="Whitney says: “I cannot make a square with an odd number of squares.” Is Whitney right? Explain.",
+        dict(stars=3, prompt="Tamim says: “My shape is different from Dana's. It has the same area.” Is Tamim right? Explain.",
+             svg=shapes(DORA, TOMMY, labels=["Dana", "Tamim"], cell=34, gap=50), work=yes_no() + lines(1),
+             a="No. Both have an area of 6 square units, but Tamim's shape is Dana's shape turned. It is the same shape."),
+        dict(stars=3, prompt="Wafa says: “I cannot make a square with an odd number of squares.” Is Wafa right? Explain.",
              svg=blank(8, 3, 34), work=yes_no() + lines(1),
              a="No. 9 squares make a 3 by 3 square (also 1 and 25)."),
     ],
@@ -126,7 +126,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Shading 11 more squares:</b> “Some squares are shaded already. Count them first.”</li></ul>
 <h4>If stuck</h4><p>Build it with real square tiles first, then copy it onto the grid.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Square tiles and squared paper on every desk.</p>
-<h4>Skip if overloaded</h4><p>Protect: draw and finish shapes with a given area. Leave Tommy and Whitney (★★★) until making shapes is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: draw and finish shapes with a given area. Leave Tamim and Wafa (★★★) until making shapes is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3 shaded, shade 5 more to make 8: counts on from what is there.</li><li>Draw an area of 5: makes a shape of whole squares.</li></ul>
 <h4>Show call</h4><p>Show Tiny's corner squares. “Is this 1 shape? How do you know?” (No: they must share a side.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -202,14 +202,14 @@ for p, g in zip(L["youdo"], [
         steps="1. Count each shape. 2. Write the number under it. 3. Circle the one that is not 8.", tell="“Read NOT: find the odd one.”",
         ell="Teach “NOT”: point to the word and shake your head.", tier2="Write counts first.",
         watch="Circling an 8. Response: “Read the question again: NOT 8.”", tools=[GR(8, 3)]),
-    _gd(intro="In this problem we check Tommy and explain.", point="★★★ Both shapes cover 6 squares. Tommy's shape is Dora's shape turned, so it is the same shape.",
-        steps="1. Count both shapes. 2. Turn Dora's shape. 3. Compare. 4. Write why.", tell="“Turn the paper. Do the shapes match?”",
-        ell="Frame: “Tommy is not right because ___.”", tier2="Cut out Dora's shape and turn it on Tommy's.",
+    _gd(intro="In this problem we check Tamim and explain.", point="★★★ Both shapes cover 6 squares. Tamim's shape is Dana's shape turned, so it is the same shape.",
+        steps="1. Count both shapes. 2. Turn Dana's shape. 3. Compare. 4. Write why.", tell="“Turn the paper. Do the shapes match?”",
+        ell="Frame: “Tamim is not right because ___.”", tier2="Cut out Dana's shape and turn it on Tamim's.",
         watch="Saying yes because it looks different. Response: “Turn it. Does it fit on top?”", reveals="Same area versus same shape."),
-    _gd(intro="In this problem we check Whitney and explain.", point="★★★ 9 squares make a 3 by 3 square. 9 is odd, so Whitney is not right.",
+    _gd(intro="In this problem we check Wafa and explain.", point="★★★ 9 squares make a 3 by 3 square. 9 is odd, so Wafa is not right.",
         steps="1. Try 9 squares. 2. Make 3 rows of 3. 3. Write why.", tell="“Try 9 squares. Try 1 square.”",
-        ell="Frame: “Whitney is not right because ___ squares make a square.”", tier2="9 tiles to build a square.",
-        watch="Agreeing with Whitney. Response: “Build 3 rows of 3. How many tiles?”", reveals="Square numbers as areas."),
+        ell="Frame: “Wafa is not right because ___ squares make a square.”", tier2="9 tiles to build a square.",
+        watch="Agreeing with Wafa. Response: “Build 3 rows of 3. How many tiles?”", reveals="Square numbers as areas."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we shade more squares to make 8.", point="3 are shaded. 3 + 5 = 8, so shade 5 more.", reveals="Counts on to a given area.",
@@ -267,7 +267,7 @@ done(L, warm=[
         S(["Build each shape with tiles. Count the tiles.", "a, b and d have 8. c has 7."], ["Number the squares in each shape.", "Circle the one that is not 8."], "“Count every square once.”", [GRID(8, 3)]),
         S(["Take 12 tiles. Make a rectangle: 3 rows of 4.", "Make another: 2 rows of 6, or 1 row of 12."], ["Draw 2 rectangles on grid paper.", "Count rows × squares in a row: 12."], "“Different rectangles, the same area.”", [ARR(3, 4, showTotal=True), ARR(2, 6, showTotal=True)]),
         S(["Put tiles on the shaded squares. Add tiles to make 3 rows of 3.", "You add 4 tiles. Count all: 9."], ["Draw a 3 by 3 square on the grid. Shade the missing squares.", "3 × 3 = 9."], "“A square has the same number of rows and columns.”", [GRID(5, 5), ARR(3, 3, showTotal=True)]),
-        S(["Build Dora's shape with 6 tiles. Pick it up and turn it.", "It now looks like Tommy's shape: the same shape."], ["Trace Dora's shape on paper. Turn the paper.", "It fits on Tommy's shape."], "“Turning a shape does not make a new shape.”", [GRID(6, 4)]),
+        S(["Build Dana's shape with 6 tiles. Pick it up and turn it.", "It now looks like Tamim's shape: the same shape."], ["Trace Dana's shape on paper. Turn the paper.", "It fits on Tamim's shape."], "“Turning a shape does not make a new shape.”", [GRID(6, 4)]),
         S(["Take 9 tiles. Make 3 rows of 3.", "9 is odd. It makes a square."], ["Draw a 3 by 3 square. Count: 9.", "Try 1 and 25 too."], "“An odd number of squares can make a square.”", [ARR(3, 3, showTotal=True), GRID(5, 5)]),
     ],
     "exit": [make(8, 8, 4, start=3), make(5, 10, 3)],

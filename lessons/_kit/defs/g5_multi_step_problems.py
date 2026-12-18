@@ -1,7 +1,7 @@
 """G5 · Multi-step problems. WRM Y6 Autumn Block 3 (Fractions A) Step 9.
 Sources: the step's teaching slides, worksheet (add and subtract mixed numbers, missing values on a bar and a number
 line, a part-whole model, 5/6 + 1 2/9 − 1/2, true or false without calculating, an addition grid, the painter's green
-and purple paint, Eva and Amir), TA pre-teach, true or false and its Guide D teaching guide (Curriculum Hub).
+and purple paint, Eman and Amir), TA pre-teach, true or false and its Guide D teaching guide (Curriculum Hub).
 Core idea (Guide D): no new fraction skill: read the whole problem, plan the steps, do one step at a time with a
 common denominator, then check the question is answered. CCSS domain test (NF Q3 and Q4, 5.NF.A.2): word problems
 adding fractions with unlike denominators (1/5 cup + 3/4 cup) and subtracting mixed numbers with unlike denominators
@@ -75,7 +75,7 @@ L = dict(
         dict(stars=3, prompt="How much water is in the jug now?", svg=story(["A jug has", M(2, 1, 4), "L of water."], ["Mo pours out", (3, 8), "L."], ["Then Mo adds", (1, 2), "L."], fs=32),
              work=True, a="18/8 − 3/8 + 4/8 = 19/8 = 2 3/8 L"),
         dict(stars=2, prompt="Find the answer.", svg="", work=V((1, 2), "+", (1, 3), "+", (1, 6), "=", FB_), a="3/6 + 2/6 + 1/6 = 6/6 = 1"),
-        dict(stars=2, prompt="How far does Sam walk in all?", svg=story(["Sam walks", M(1, 1, 2), "km."], ["Then Sam walks", (3, 4), "km."], fs=32),
+        dict(stars=2, prompt="How far does Saad walk in all?", svg=story(["Saad walks", M(1, 1, 2), "km."], ["Then Saad walks", (3, 4), "km."], fs=32),
              work=f'<p class="frame">{BOX} km</p>', a="1 2/4 + 3/4 = 1 5/4 = 2 1/4 km"),
         dict(stars=3, prompt="How much ribbon is left?", svg=story(["Lina has 5 m of ribbon."], ["Lina uses", M(1, 1, 2), "m and", M(2, 1, 4), "m."], fs=32),
              work=True, a="1 2/4 + 2 1/4 = 3 3/4; 5 − 3 3/4 = 1 1/4 m"),
@@ -109,7 +109,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Fraction strips, the Compare fraction lines tool and grid paper ready.",
     skip="Protect: one common denominator and two-step calculations. Leave the rope and jug problems until this is secure.",
     exits=["3/4 + 1 1/3 − 1/2 = 1 7/12. Shows: plans and sequences the steps.", "3/4 − 1/5 = 11/20 cup. Shows: the CCSS word problem with unlike denominators."],
-    show="Show Eva's long way and Amir's quick way for 3/4 − 25/100 − 2/9 + 5/36: “Which is quicker? Why?” (3/4 − 25/100 = 1/2 first.)",
+    show="Show Eman's long way and Amir's quick way for 3/4 − 25/100 − 2/9 + 5/36: “Which is quicker? Why?” (3/4 − 25/100 = 1/2 first.)",
     stems="“First I ___. Then I ___. The answer is ___.” · “I changed the denominators to ___.”",
     support="Fraction strips, the Compare fraction lines tool, grid paper, multiplication chart.",
 )
@@ -183,8 +183,8 @@ fin(L, {
         N("Add three fractions.", "★★ Sixths: 3/6 + 2/6 + 1/6 = 6/6 = 1 whole.", ["1. Common denominator: 6.", "2. 1/2 = 3/6, 1/3 = 2/6.", "3. Add: 6/6 = 1."],
           "Frame: “6 sixths make 1 whole.”", "Fraction strips: halves, thirds, sixths under 1 whole.", "Writing 3/11. Response: “Same size parts first.”",
           tell="“Find one denominator for all 3.”", tools=FL([2, 3, 6])),
-        N("Find how far Sam walks.", "★★ 1 1/2 + 3/4 = 1 2/4 + 3/4 = 1 5/4 = 2 1/4 km.", ["1. Quarters: 1 1/2 = 1 2/4.", "2. Add the parts: 5/4.", "3. 1 5/4 = 2 1/4 km."],
-          "Frame: “Sam walks ___ km in all.”", "Number line in quarters from 0 to 3.", "Writing 1 4/6. Response: “Same size parts first.”",
+        N("Find how far Saad walks.", "★★ 1 1/2 + 3/4 = 1 2/4 + 3/4 = 1 5/4 = 2 1/4 km.", ["1. Quarters: 1 1/2 = 1 2/4.", "2. Add the parts: 5/4.", "3. 1 5/4 = 2 1/4 km."],
+          "Frame: “Saad walks ___ km in all.”", "Number line in quarters from 0 to 3.", "Writing 1 4/6. Response: “Same size parts first.”",
           tell="“In all means add.”", tools=[MIXT(9, 4), FL([2, 4])[0]]),
         N("Find how much ribbon is left.", "★★★ 2 steps: used 1 1/2 + 2 1/4 = 3 3/4 m; left 5 − 3 3/4 = 1 1/4 m.", ["1. Quarters: 1 2/4 + 2 1/4 = 3 3/4.", "2. 5 − 3 3/4 = 1 1/4 m."],
           "Frame: “First I add the parts used. Then I subtract from 5.”", "Bar model: 5 m whole, 2 parts used, ? left.", "Subtracting only one piece. Response: “Lina uses 2 pieces.”",

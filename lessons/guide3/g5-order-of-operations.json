@@ -219,7 +219,7 @@
   },
   {
    "n": 25,
-   "say": "Find the money Dora has, then the cost of the books.",
+   "say": "Find the money Dana has, then the cost of the books.",
    "ask": "How much money is left?",
    "look_for": {
     "right": "100 + 25 − 7 × 5 = 125 − 35 = QR 90",

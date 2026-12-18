@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Let's put 3.4 in a place value chart.",
-   "ask": "Is Kim right?",
+   "ask": "Is Khadija right?",
    "look_for": {
     "right": "False. Each digit moves 1 place to the left: 3.4 × 10 = 34.",
     "mistake": "Circles True: adds a 0 at the end, as with whole numbers."

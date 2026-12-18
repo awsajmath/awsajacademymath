@@ -123,8 +123,8 @@
    "say": "Both steps of a division must divide.",
    "ask": "Who is right?",
    "look_for": {
-    "right": "Brett: 50. Jack multiplied by 7 instead of dividing.",
-    "mistake": "Picks Jack: does not see he multiplied by 7."
+    "right": "Badr: 50. Jassim multiplied by 7 instead of dividing.",
+    "mistake": "Picks Jassim: does not see he multiplied by 7."
    }
   },
   {

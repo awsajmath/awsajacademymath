@@ -14,7 +14,7 @@
   "78bd485062": "I *jump to 0*, / then from 0. | 7 + 8 = [15]. / London is [15] °C warmer.",
   "f4cb46c158": "I count the *jumps* / from −1 to 2. | 0, 1, 2. / The difference is [3].",
   "c7072cd9be": "I *jump to 0*, / then from 0. | 5 + 7 = [12]. / The difference is [12].",
-  "22a3292006": "I count *jumps*, / not numbers. | −3 to 1 is [4] jumps. / It is [false].",
+  "63c02e0c02": "I count *jumps*, / not numbers. | −3 to 1 is [4] jumps. / It is [false].",
   "13c07775ac": "Both are *below 0*. / A difference is never negative. | −11 to −7: / [4] jumps. / I circle [a) 4].",
   "3afb03311a": "I count the *jumps* / from −3 to 2. | 3 + 2 = [5]. / The difference is [5].",
   "10a1c7e40d": "I *jump to 0*, / then from 0. | 4 + 8 = [12]. / The difference is [12].",

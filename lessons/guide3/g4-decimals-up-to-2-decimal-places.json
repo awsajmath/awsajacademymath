@@ -205,7 +205,7 @@
    "ask": "Does 5.08 have 8 tenths?",
    "look_for": {
     "right": "No. The 8 is in the hundredths column: 8 hundredths. 5.08 has 0 tenths.",
-    "mistake": "Agrees with Huan: thinks the 8 is in the tenths."
+    "mistake": "Agrees with Hamad: thinks the 8 is in the tenths."
    }
   }
  ]

@@ -94,11 +94,11 @@ L = dict(
              a="10 ÷ 3 = 3 r 1, so 10/3 = 3 1/3"),
         dict(stars=2, prompt="Convert 27/4. Divide to help you.", svg=by_dividing(27, 4),
              a="27 ÷ 4 = 6 r 3, so 27/4 = 6 3/4"),
-        dict(stars=2, prompt="Eva has 7 bottles of juice. Each bottle has 1/2 liter. How many liters altogether? Write a mixed number.",
+        dict(stars=2, prompt="Eman has 7 bottles of juice. Each bottle has 1/2 liter. How many liters altogether? Write a mixed number.",
              svg=col(bottles(7), eqm([(7, 2), "=", M(None, None, None), "liters"], fs=48), gap=10),
              a="7/2 = 3 1/2 liters"),
-        dict(stars=3, prompt="Dexter is wrong. Explain why.", svg=says("Dexter", [(43, 4), "=", M(4, 3, 4)]),
-             work=lines(2), a="43 ÷ 4 = 10 r 3, so 43/4 = 10 3/4. Dexter moved the digits across. 4 3/4 is only 19/4."),
+        dict(stars=3, prompt="Dhiyab is wrong. Explain why.", svg=says("Dhiyab", [(43, 4), "=", M(4, 3, 4)]),
+             work=lines(2), a="43 ÷ 4 = 10 r 3, so 43/4 = 10 3/4. Dhiyab moved the digits across. 4 3/4 is only 19/4."),
         dict(stars=3, prompt="The same number goes in every box. What is it?",
              svg=eqm([(27, None), "=", M(None, 2, None)], fs=40),
              work=f'<p class="frame">The number is {SBOX}</p>', a="5. 27/5 = 5 2/5 (27 ÷ 5 = 5 r 2)"),
@@ -131,9 +131,9 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Changes the denominator:</b> “The parts are still thirds.” Point to the picture.</li><li><b>“A fraction is always less than 1”:</b> 3/3 is 1 whole, so 4/3 is more than 1.</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is 7/3 one whole or more than one whole?” Then explain.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep fraction strips and a times table square on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: group into wholes and remainder, write the mixed number, divide to check. Leave the ★★★ problems (Dexter, missing values) until the picture and ÷ link is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: group into wholes and remainder, write the mixed number, divide to check. Leave the ★★★ problems (Dhiyab, missing values) until the picture and ÷ link is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8/5 = 1 3/5. Shows: groups wholes and a remainder.</li><li>31/8: 31 ÷ 8 = 3 r 7, so 3 7/8, denominator unchanged. Shows: divides and keeps the denominator.</li></ul>
-<h4>Show call</h4><p>Show Dexter's 32/3 = 3 2/3: “Is this right? Prove it by dividing.” (32 ÷ 3 = 10 r 2, so 10 2/3.)</p>""",
+<h4>Show call</h4><p>Show Dhiyab's 32/3 = 3 2/3: “Is this right? Prove it by dividing.” (32 ÷ 3 = 10 r 2, so 10 2/3.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are ___ parts in one whole, so there are ___ groups of ___ and ___ remaining.”</p><h4>Support</h4><p>Fraction strips, a number line in the unit fraction and a times table square on the tables.</p>""",
 }
@@ -226,12 +226,12 @@ for p, g in zip(L["youdo"], [
         ell="Teach “altogether” = all together, add them all. Point to “liter” and “half”. Frame: “7 halves is 3 and a half liters.”",
         tier2="Give 7 half-circle cards and let students pair them into wholes.",
         watch="Answering 7 liters (counting bottles, not halves). “Is each bottle a whole liter?”"),
-    _gd(point="★★★ Dexter moved the first digit across instead of dividing.", student="“Dexter is wrong. 43 ÷ 4 = 10 r 3, so it is 10 3/4.”",
-        steps="1. Divide 43 by 4: 10 r 3. 2. Write 10 3/4. 3. Check Dexter: 4 3/4 is only 19 quarters. 4. Write “Dexter moved the digits. Dexter did not divide.”",
+    _gd(point="★★★ Dhiyab moved the first digit across instead of dividing.", student="“Dhiyab is wrong. 43 ÷ 4 = 10 r 3, so it is 10 3/4.”",
+        steps="1. Divide 43 by 4: 10 r 3. 2. Write 10 3/4. 3. Check Dhiyab: 4 3/4 is only 19 quarters. 4. Write “Dhiyab moved the digits. Dhiyab did not divide.”",
         tell="“Do not just copy the digits. Divide to check.”",
-        ell="Frame: “Dexter is wrong because ___. The answer is ___.” Partners say it before writing.",
+        ell="Frame: “Dhiyab is wrong because ___. The answer is ___.” Partners say it before writing.",
         tier2="Forced choice: “Is 43 quarters about 4 wholes or about 10 wholes?” Then divide with a times table square.",
-        watch="Agreeing with Dexter because the digits look right. “Divide 43 by 4. What do you get?”",
+        watch="Agreeing with Dhiyab because the digits look right. “Divide 43 by 4. What do you get?”",
         reveals="Whether students divide or read digits. Skip if overloaded."),
     _gd(point="★★★ Work backwards: 27 ÷ 5 = 5 r 2, so the number is 5.",
         steps="1. The box is the whole and the denominator. 2. Try a number: 27 ÷ it. 3. Check the answer is the same number and the remainder is 2. 4. 27 ÷ 5 = 5 r 2, so 5.",

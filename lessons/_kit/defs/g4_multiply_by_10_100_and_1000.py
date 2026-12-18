@@ -109,7 +109,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Place value charts (TTh to O) on the tables.",
     skip="Protect: × 10 and × 100 on the chart. Leave the ★★★ measure problems until 3 charts are correct.",
     exits=["45 × 100 = 4,500. Shows: 2 places left with placeholder 0s.", "8 × 1,000 = 8,000, explained. Shows: 3 places and placeholder 0s."],
-    show="“Sam says 25 × 100 = 2,050. Is Sam right?” (No: 2,500.)",
+    show="“Saad says 25 × 100 = 2,050. Is Saad right?” (No: 2,500.)",
     stems="“When I multiply by ___, the digits move ___ places to the left.” “___ × ___ = ___.”",
     support="Place value counters (1 to 10,000), a place value chart, a meter stick (1 m = 100 cm).")
 L["warm_guide"] = warm_guide(["multiply", "compare numbers", "rounding", "money"],

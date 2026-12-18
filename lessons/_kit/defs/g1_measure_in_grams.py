@@ -66,7 +66,7 @@ L = dict(
         dict(stars=2, prompt="Read the scale. Circle the mass.", svg=G(65), work=mc(["60 g", "65 g", "70 g", "56 g"]), a="b) 65 g"),
         dict(stars=3, wide=True, prompt="Circle the lightest fruit.", svg=labeled([G(58, r=100, item="apple"), G(85, r=100, item="pear"), G(38, r=100, item="orange")], gap=30), work=choices(["A", "B", "C"]),
              a="C (38 g)"),
-        dict(stars=3, wide=True, prompt="Max uses cubes. Sara uses grams. Explain why grams are better.", svg=None,
+        dict(stars=3, wide=True, prompt="Majid uses cubes. Sara uses grams. Explain why grams are better.", svg=None,
              work=frs("Cubes can be {B} sizes.", "A gram is always the {B}."), a="different; same"),
     ],
     exit=[

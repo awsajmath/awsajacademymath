@@ -22,6 +22,6 @@
   {"n": 20, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: any line through the middle · 2: a line through the middle: up and down, across or corner to · 3: color one of the 2 parts · 4: color one of the 2 triangles · 5: a line from the top dip straight down to the point · 6: a matching half on the right", "mistake": "Box 1: draws near the edge: the parts are not equal."}},
   {"n": 21, "say": "Show me what you learned today.", "ask": "Where does the line go?", "look_for": {"right": "a line through the middle", "mistake": "Draws near the edge: the 2 parts are not equal."}},
   {"n": 22, "say": "Let's show a half in 3 different ways.", "ask": "How else can you split it in half?", "look_for": {"right": "for example: up and down, across, corner to corner", "mistake": "Draws the same line 3 times: not 3 ways."}},
-  {"n": 23, "say": "Let's check Max.", "ask": "Is Max right?", "look_for": {"right": "False. The parts are not equal.", "mistake": "Circles true because there are 2 parts."}},
+  {"n": 23, "say": "Let's check Majid.", "ask": "Is Majid right?", "look_for": {"right": "False. The parts are not equal.", "mistake": "Circles true because there are 2 parts."}},
   {"n": 24, "say": "Let's check if the shape is split in half.", "ask": "Is the shape split in half?", "look_for": {"right": "No. The parts are not equal.", "mistake": "Circles yes because there are 2 parts."}}
  ]}

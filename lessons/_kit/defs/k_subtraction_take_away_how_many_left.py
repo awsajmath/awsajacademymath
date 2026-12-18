@@ -108,9 +108,9 @@ L = dict(
         dict(wide=True, prompt="8 children in the pool. 3 get out. Write how many are left.", svg=rowx("child", 8, 3, col=BLU, s=40),
              work=sub(), a="8 − 3 = 5",
              notes="Act it out: 8 students stand in a hoop (the pool), 3 step out. ASK: 'How many are left in the pool?' 8 − 3 = 5."),
-        dict(wide=True, prompt="7 cookies. Tiny eats 3. Ron eats 2. Write how many are left.", svg=rowx("cookie", 7, 5, s=40),
+        dict(wide=True, prompt="7 cookies. Tiny eats 3. Rashid eats 2. Write how many are left.", svg=rowx("cookie", 7, 5, s=40),
              work=sub(7), a="7 − 5 = 2. 2 cookies are left.",
-             notes="ASK: 'How many did Tiny eat? Ron? How many were eaten in all?' 3 and 2 make 5. 'Take away 5.' 7 − 5 = 2."),
+             notes="ASK: 'How many did Tiny eat? Rashid? How many were eaten in all?' 3 and 2 make 5. 'Take away 5.' 7 − 5 = 2."),
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="9 counters. 4 are taken away. Write the subtraction.", svg=tfx(9, 4), work=sub(), a="9 − 4 = 5"),
@@ -128,7 +128,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="8 counters. Cross out 2. Write the subtraction.", svg=tfx(8, 0, cell=34), work=sub(), a="8 − 2 = 6"),
-        dict(wide=True, prompt="Ron has 7 candies. Ron eats 3. Ron has 4 left. Ron writes 3 − 7 = 4. Circle True or False.", svg=rowx("sweet", 7, 3, s=36),
+        dict(wide=True, prompt="Rashid has 7 candies. Rashid eats 3. Rashid has 4 left. Rashid writes 3 − 7 = 4. Circle True or False.", svg=rowx("sweet", 7, 3, s=36),
              work=TF + sub(), a="False. 7 − 3 = 4"),
     ],
 )
@@ -154,7 +154,7 @@ L["guide"] = {
 <h4>If stuck</h4><p>Use smaller numbers (5 − 2) with cubes first, then come back.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames, counters and cubes on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: story, cross out, count left, write whole − taken away = left. Leave the two-step story and Tiny's mistake (★★★, Extra Practice) until one take away is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8 counters, cross out 2: 8 − 2 = 6. Shows: crosses out, counts what is left, writes the whole first.</li><li>Ron: 3 − 7 = 4 is false, 7 − 3 = 4. Shows: knows the whole goes first. (The WRM True or false answer slide prints 7 − 4 = 3; 7 − 3 = 4 matches “eats 3”.)</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>8 counters, cross out 2: 8 − 2 = 6. Shows: crosses out, counts what is left, writes the whole first.</li><li>Rashid: 3 − 7 = 4 is false, 7 − 3 = 4. Shows: knows the whole goes first. (The WRM True or false answer slide prints 7 − 4 = 3; 7 − 3 = 4 matches “eats 3”.)</li></ul>
 <h4>Show call</h4><p>Show 7 counters and cross out 5: “Tell me the First, Then, Now story. What is the subtraction?” (7 − 5 = 2)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (4 boxes) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone. More We Do and You Do are on the Extra Practice sheet.</p>
 <h4>Sentence stems</h4><p>“First there were ___. Then ___ were taken away. Now there are ___.” “___ − ___ = ___.”</p><h4>Support</h4><p>Ten frames, counters and cubes on the tables. Students cross out on the printed pictures.</p>""",
@@ -225,12 +225,12 @@ for p, g in zip(L["wedo"], [
         point="A take away story: some leave, so the number gets smaller.", say="“Did the number get bigger or smaller? They got out, so we take away.”",
         ell="Act “get out”: step out of a hoop. Frame: “Now there are ___ in the pool.”", tier2="Act it out with 8 students in a hoop.",
         watch="Adding: 8 + 3 = 11. Response: “Did they get in or get out? Out means take away.”"),
-    _gd(intro="In this problem Tiny and Ron eat some cookies.",
-        steps=["First there were 7 cookies.", "Tiny eats 3. Ron eats 2.", "3 and 2 make 5: 5 were taken away.", "Count the cookies left: 2. Write 7 − 5 = 2."],
+    _gd(intro="In this problem Tiny and Rashid eat some cookies.",
+        steps=["First there were 7 cookies.", "Tiny eats 3. Rashid eats 2.", "3 and 2 make 5: 5 were taken away.", "Count the cookies left: 2. Write 7 − 5 = 2."],
         tools=[CTR(7), PWT(7, 5, 2)],
         point="Two parts can be taken away in one story: put them together first.", say="“How many were eaten in all? 3 and 2 make 5.”",
-        ell="Point to Tiny's 3, then Ron's 2. Frame: “___ were eaten.”", tier2="Use 7 real cubes: Tiny takes 3, Ron takes 2. Count what is left.",
-        watch="Writing 7 − 3 = 4 and stopping. Response: “Ron ate some too. How many were eaten in all?”"),
+        ell="Point to Tiny's 3, then Rashid's 2. Frame: “___ were eaten.”", tier2="Use 7 real cubes: Tiny takes 3, Rashid takes 2. Count what is left.",
+        watch="Writing 7 − 3 = 4 and stopping. Response: “Rashid ate some too. How many were eaten in all?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem 4 of the 9 counters are taken away.", tools=[TFR(9), PWT(9, 4, 5)],
@@ -274,7 +274,7 @@ for p, g in zip(L["exit"], [
         point="Cross out, count what is left, write the whole first.", reveals="Crosses out, counts left, writes 8 − 2 = 6. Students who write 2 − 8 or 8 − 6 need tomorrow's pre-teach.",
         ell="Read the question aloud and point to the counters.", tier2="Read aloud; allow real counters.",
         watch="Writing 8 − 6 = 2 or 2 − 8 = 6. Note it; do not correct during the exit ticket."),
-    _gd(intro="In this problem we check Ron. Ron writes 3 − 7 = 4.", steps=["First Ron had 7 candies.", "Ron ate 3.", "The whole, 7, goes first.", "Circle false. Write 7 − 3 = 4."],
+    _gd(intro="In this problem we check Rashid. Rashid writes 3 − 7 = 4.", steps=["First Rashid had 7 candies.", "Rashid ate 3.", "The whole, 7, goes first.", "Circle false. Write 7 − 3 = 4."],
         tools=[CTR(7), PWT(7, 3, 4)],
         point="The whole goes first in a subtraction.", reveals="False: 7 − 3 = 4. Knows the order of a subtraction.",
         ell="Teach “true” (thumbs up) and “false” (thumbs down) before they start. Read the story aloud.", tier2="Read aloud; let them point to the 7 candies first.",
@@ -341,7 +341,7 @@ add_support(L, {
         T(6, 4, "“2 are left. 2 = 6 \u2212 4: the same, written the other way.”"),
         S(["Put a hoop on the floor: the pool. 8 children stand in it.", "3 step out.", "Count who is still in: 5."], ["Draw 8 stick people in a ring.", "Cross out 3. Count the rest: 5."],
           "“8 in the pool, 3 get out, 5 are left: 8 \u2212 3 = 5.”", [CTR(8), PWT(8, 3, 5)]),
-        S(["Put 7 cookies (counters).", "Tiny takes 3. Ron takes 2. That is 5 taken.", "Count what is left: 2."], ["Draw 7 circles.", "Cross out 3, then 2 more. Count the rest: 2."],
+        S(["Put 7 cookies (counters).", "Tiny takes 3. Rashid takes 2. That is 5 taken.", "Count what is left: 2."], ["Draw 7 circles.", "Cross out 3, then 2 more. Count the rest: 2."],
           "“3 and 2 is 5 eaten. 7 \u2212 5 = 2.”", [CTR(7), PWT(7, 5, 2), BAR(7, 5, 2)]),
     ],
     "youdo": [
@@ -360,7 +360,7 @@ add_support(L, {
     "exit": [
         T(8, 2, "“8 take away 2 leaves 6.”"),
         S(["Hold 7 candies (counters). Eat 3: move them away.", "4 are left. Which number did we start with? 7."], ["Draw 7 circles. Cross out 3.", "Write the whole first: 7 \u2212 3 = 4."],
-          "“Ron started with 3. The whole, 7, goes first. False.”", [CTR(7), PWT(7, 3, 4)]),
+          "“Rashid started with 3. The whole, 7, goes first. False.”", [CTR(7), PWT(7, 3, 4)]),
     ],
 })
 

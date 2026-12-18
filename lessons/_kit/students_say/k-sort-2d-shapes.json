@@ -22,7 +22,7 @@
   "aa0d7b55c7": "I *name* each shape. | Triangles: [A], [D]. / Circles: [B], [C].",
   "bd289a457c": "I count the *sides*. / Turned shapes too. | 3 sides: [B], [D]. / 4 sides: [A], [C], [E].",
   "aa94055ce2": "I *count*, / I do not guess. | Triangles: [A], [D]. / Not triangles: [B], [C].",
-  "af900ec72e": "I count the sides / of *every* shape. | All have [3] sides. / They are all triangles. / Max is wrong: [No].",
+  "fc7c00c5a5": "I count the sides / of *every* shape. | All have [3] sides. / They are all triangles. / Majid is wrong: [No].",
   "de46329145": "*Turning* does not / change a shape. | 4 sides, all the same. / They are [squares].",
   "37672769cb": "*Not 3 sides* / is not a triangle. | I draw [a square]. / It has [4] sides."
  }

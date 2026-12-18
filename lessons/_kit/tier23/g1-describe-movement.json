@@ -20,7 +20,7 @@
   "9b02479363": "Smaller: 1 square down first. Then count to 3.",
   "106a06d1ca": "Smaller: move 1 square left first. Then 2 squares left.",
   "1d0ed7385c": "Say it first: it faces right, so forwards is right. Then count 3.",
-  "916b851522": "Say it first: it faces up, so forwards is up. Then ask, are Sam and Ron the same?",
+  "916b851522": "Say it first: it faces up, so forwards is up. Then ask, are Saad and Rashid the same?",
   "39a0a93dcc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "170191caee": "Prerequisite first: backwards is the other way. Ask, it faces left, so backwards is? Then count 2.",
   "f0913c079c": "Fewer: do the up move only (3 squares). Then the right move.",

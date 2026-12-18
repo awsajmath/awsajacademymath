@@ -210,10 +210,10 @@
   },
   {
    "n": 24,
-   "say": "Read Kim's tens line and check it.",
-   "ask": "Is Kim's tens line right?",
+   "say": "Read Khadija's tens line and check it.",
+   "ask": "Is Khadija's tens line right?",
    "look_for": {
-    "right": "False. Kim forgot the 0 placeholder: 5,402 × 20 = 108,040.",
+    "right": "False. Khadija forgot the 0 placeholder: 5,402 × 20 = 108,040.",
     "mistake": "Circles True: forgets the 0 placeholder."
    }
   },

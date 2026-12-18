@@ -49,7 +49,7 @@ L = dict(
              work=big("7 × 8 = {B}"), a="56"),
         dict(prompt="Complete.", work=frs("6 × 8 = {B}", "{B} × 8 = 56", "72 ÷ 8 = {B}"), a="48. 7. 9."),
         dict(prompt="5 boats. 8 people in each boat. How many people?", work=fr("{B} people") + big("5 × 8 = {B}"), a="40 people"),
-        dict(prompt="Kim says: “32 is in the 4 times-table and the 8 times-table.” Is Kim right? Explain.", work=yes_no() + lines(1),
+        dict(prompt="Khadija says: “32 is in the 4 times-table and the 8 times-table.” Is Khadija right? Explain.", work=yes_no() + lines(1),
              a="Yes. 8 × 4 = 32 and 4 × 8 = 32."),
     ],
     youdo=[
@@ -92,7 +92,7 @@ L["guide"] = guide(
            "Derive: 7 × 8 = 40 + 16 = 56.", "Number line: 7 jumps of 8 from 0."],
     ido_watch=["<b>Adds 8 wrongly at the tens (24 → 31)</b>: “Make 10: 24 + 6 + 2.”", "<b>Starts the number line at 1</b>: “Jumps start at 0.”"],
     talk="Partner A says an 8s fact. Partner B says a division in the same family. Swap.",
-    wedo_watch=["<b>Says Kim is wrong</b>: “Find 32 in the 4s track and in the 8s track.”", "<b>Writes 9 for 64 ÷ 8</b>: “What is 8 × 8?”"],
+    wedo_watch=["<b>Says Khadija is wrong</b>: “Find 32 in the 4s track and in the 8s track.”", "<b>Writes 9 for 64 ÷ 8</b>: “What is 8 × 8?”"],
     stuck="Use the 4s track over the 8s track. Find the 4s fact, then double it.",
     indep="Check every student's first ★ problem within 2 minutes. A multiplication chart (read down the 8 column) on the tables. Read each question aloud. The ★★★ word problem has grid paper.",
     skip="Protect: count in 8s, the facts and their divisions. Leave the true or false and the 2-step problem until the facts are secure.",
@@ -136,8 +136,8 @@ attach(L, {
           "Multiplication chart down the 8 column.", "Writing 8 for 72 ÷ 8. Response: “What × 8 = 72?”", tools=[MC]),
         N("In this problem boats hold 8 people.", "5 groups of 8: 40.", ["5 boats.", "8 in each.", "5 × 8 = 40."], "Frame: “There are 40 people.”", "Count in 8s on fingers.",
           "Writing 13. Response: “5 groups of 8.”", tools=[AR(5)]),
-        N("In this problem we check what Kim says.", "32 is 8 × 4 and 4 × 8, so it is in both tables. Kim is right.", ["Count in 4s to 32.", "Count in 8s to 32.", "Explain."],
-          "Frame: “Kim is right because ___.”", "The 4s and 8s tracks.", "Saying no. Response: “Find 32 in both.”", tools=[MC]),
+        N("In this problem we check what Khadija says.", "32 is 8 × 4 and 4 × 8, so it is in both tables. Khadija is right.", ["Count in 4s to 32.", "Count in 8s to 32.", "Explain."],
+          "Frame: “Khadija is right because ___.”", "The 4s and 8s tracks.", "Saying no. Response: “Find 32 in both.”", tools=[MC]),
     ],
     "youdo": [
         N("In this problem we count back in 8s.", "★ 72, 64, 56, 48.", ["1. 8 less each time.", "2. Write each number."], "Chorus back.", "Multiplication chart.",
@@ -281,7 +281,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 7 × 8 with your number cards.', choices=[55, 56, 57], answer=56, correct_when='Shows 56 (the number cards): 56', tool={'k': 'numberline', 'from': 0, 'to': 56, 'step': 8, 'labels': 'all', 'jumps': [[0, 8, ''], [8, 16, ''], [16, 24, ''], [24, 32, ''], [32, 40, ''], [40, 48, ''], [48, 56, '']]}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 6 × 8 with your number cards.', choices=[47, 48, 49], answer=48, correct_when='Shows 48 (the number cards): 48. 7. 9.', tool={'k': 'multchart', 'col': 8}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 5 × 8 with your number cards.', choices=[30, 40, 50], answer=40, correct_when='Shows 40 (the number cards): 40 people', tool={'k': 'array', 'rows': 5, 'cols': 8, 'showTotal': True}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Kim right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. 8 × 4 = 32 and 4 × 8 = 32.', tool={'k': 'multchart', 'col': 8}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Khadija right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes. 8 × 4 = 32 and 4 × 8 = 32.', tool={'k': 'multchart', 'col': 8}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': 'The missing numbers are ___.', 'choices': [71, 72, 73], 'answer': 72, 'card': 'number'}, {'prompt': 'Show the 2nd missing number.', 'choices': [63, 64, 65], 'answer': 64, 'card': 'number'}, {'prompt': 'Show the 3rd missing number.', 'choices': [55, 56, 57], 'answer': 56, 'card': 'number'}, {'prompt': 'Show the 4th missing number.', 'choices': [47, 48, 49], 'answer': 48, 'card': 'number'}], correct_when='Says them (or points while the adult says them): 72, 64, 56, 48', tool={'k': 'numberline', 'from': 0, 'to': 96, 'step': 8, 'labels': 'all', 'jumps': [[0, 8, ''], [8, 16, ''], [16, 24, ''], [24, 32, ''], [32, 40, ''], [40, 48, ''], [48, 56, ''], [56, 64, ''], [64, 72, ''], [72, 80, ''], [80, 88, ''], [88, 96, '']]}),

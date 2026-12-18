@@ -202,7 +202,7 @@
   {
    "n": 23,
    "say": "Start at 90° and think about bigger or smaller.",
-   "ask": "Is Rosie's angle acute or obtuse?",
+   "ask": "Is Reem's angle acute or obtuse?",
    "look_for": {
     "right": "Obtuse. 90° + 3° = 93°, which is greater than 90°.",
     "mistake": "Says acute: takes 3 from 90."

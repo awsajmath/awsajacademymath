@@ -12,7 +12,7 @@
   {"n": 10, "say": "Count the riyals, then count the dirhams.", "ask": "How much money is there?", "look_for": {"right": "6 riyals and 66 dirhams", "mistake": "Adding all the numbers: 72."}},
   {"n": 11, "say": "Start with the greatest coin, then count on.", "ask": "How many dirhams are there?", "look_for": {"right": "75 dirhams", "mistake": "Counting 5 coins as 5."}},
   {"n": 12, "say": "Count the riyals, then count the dirhams.", "ask": "How much money is there?", "look_for": {"right": "2 riyals and 66 dirhams", "mistake": "Writes 68: adds the 2 riyals to the dirhams."}},
-  {"n": 13, "say": "Count the value, not the number of coins.", "ask": "Who has more money?", "look_for": {"right": "Mo (150 dirhams). Jo has 45 dirhams.", "mistake": "Circling Jo: more coins."}},
+  {"n": 13, "say": "Count the value, not the number of coins.", "ask": "Who has more money?", "look_for": {"right": "Mo (150 dirhams). Joud has 45 dirhams.", "mistake": "Circling Joud: more coins."}},
   {"n": 14, "say": "Find 2 coins that add to 75 dirhams.", "ask": "Which 2 coins make 75 dirhams?", "look_for": {"right": "50 dh and 25 dh", "mistake": "Circling 3 coins that make 65."}},
   {"n": 15, "say": "Start at the first star and go as far as you can.", "ask": "How much money is there?", "look_for": {"right": "27 dirhams", "mistake": "Writes 5: counts the coins, not their value."}},
   {"n": 16, "say": "1 riyal is worth 100 dirhams.", "ask": "Which is worth more, QR 1 or 50 dh?", "look_for": {"right": "QR 1 (100 dirhams)", "mistake": "Circles 50 dh: thinks the bigger number is more money."}},

@@ -66,8 +66,8 @@
   },
   {
    "n": 8,
-   "say": "Jack runs 3 laps of 400 m.",
-   "ask": "How far does Jack run in km?",
+   "say": "Jassim runs 3 laps of 400 m.",
+   "ask": "How far does Jassim run in km?",
    "look_for": {
     "right": "3 × 400 = 1,200 m = 1.2 km.",
     "mistake": "Writes 12 km: divides 1,200 by 100, not 1,000."

@@ -63,7 +63,7 @@ L = dict(
              notes="ASK: '5 × what = 20?' (4). 'So the top is × 4 too.' 1 × 4 = 4. Partner A finds the bottom arrow, partner B the top arrow."),
         dict(prompt="The denominator is 5 times the numerator. Complete.", svg=arrows((1, 5), (5, None), ("×", None), ("×", None), ask=False),
              a="× 5: 1/5 = 5/25",
-             notes="ASK: '1 × what = 5?' (× 5). 'So 5 × 5 = 25.' Eva's way: 'In 1/5 the bottom is 5 times the top. So in 5/25 the bottom is 5 times 5.'"),
+             notes="ASK: '1 × what = 5?' (× 5). 'So 5 × 5 = 25.' Eman's way: 'In 1/5 the bottom is 5 times the top. So in 5/25 the bottom is 5 times 5.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Use the bars. Complete.", svg=col(split_bars(4, 1, 4, w=360), eqm([(1, 4), "=", (None, 16)], fs=40), gap=8),

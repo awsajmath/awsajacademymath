@@ -168,7 +168,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What is 1/4 of 20?",
    "look_for": {
-    "right": "1: 5. 5. · 2: 10. 10. · 3: 18 (24 ÷ 4 = 6, 6 × 3 = 18) · 4: 2/3 of 9. 9 × 2/3 . 18/3 . (All are 6.) · 5: Both: 126 ÷ 7 = 18 and 6 × 3 = 18. Annie's way uses smaller numbers.",
+    "right": "1: 5. 5. · 2: 10. 10. · 3: 18 (24 ÷ 4 = 6, 6 × 3 = 18) · 4: 2/3 of 9. 9 × 2/3 . 18/3 . (All are 6.) · 5: Both: 126 ÷ 7 = 18 and 6 × 3 = 18. Amna's way uses smaller numbers.",
     "mistake": "Writes 80: multiplies 4 × 20."
    }
   },

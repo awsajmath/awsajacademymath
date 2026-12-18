@@ -1,7 +1,7 @@
 """G4 · Equivalent fractions and decimals (tenths).
 Sources: WRM Y5 Spring Block 3 (Decimals and percentages) Step 2 teaching slides, worksheet, TA pre-teach and its
 Guide D teaching guide (Curriculum Hub). Pictures are redrawn: bars of 10 tenths labeled with stacked fractions or 0.1,
-ten frames as wholes, a hundred square (Huan's mistake), decimal number lines in tenths.
+ten frames as wholes, a hundred square (Hamad's mistake), decimal number lines in tenths.
 Built by year batch yb37 in the new design (warm4, intros, tools, calc cells, test formats, work grids)."""
 from defs._yb37 import (W, _gd, fr, frs, big, calc, Wm, vis, lines, yes_no, tf_rows, choices, sf, warm_guide,
                         big_boxes, finish)
@@ -50,8 +50,8 @@ L = dict(
         dict(prompt="Each ten frame is 1 whole. Write the fraction and the decimal.", svg=tframes(3, cell=36),
              work=frs("fraction = {F}", "decimal = {B}"), a="3/10. 0.3."),
         dict(prompt="Shade 0.6 of the bar. Then write 0.6 as a fraction.", svg=W(tbar(0, w=300, h=50)), work=fr("0.6 = {F}"), a="Shade 6 parts. 6/10."),
-        dict(prompt="Huan says he shaded 0.6 of the square. Explain his mistake.", svg=hsq(6, cell=20), work=lines(2),
-             a="Huan shaded 6 hundredths: 0.06. 0.6 is 6 tenths: 6 full columns."),
+        dict(prompt="Hamad says he shaded 0.6 of the square. Explain his mistake.", svg=hsq(6, cell=20), work=lines(2),
+             a="Hamad shaded 6 hundredths: 0.06. 0.6 is 6 tenths: 6 full columns."),
         dict(prompt="Count in tenths. Complete.", work=fr("0.8, 0.9, {B}, 1.1, {B}"), a="1, 1.2"),
     ],
     youdo=[
@@ -100,7 +100,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction bars and a 0 to 1 number line on every desk. The ribbon problem has grid paper.</p>
 <h4>Skip if overloaded</h4><p>Protect: fraction to decimal and back within 1. Leave the ribbon and Tiny (★★★) until within 1 is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/10 = 0.3: fraction to decimal for tenths.</li><li>2 7/10 = 2.7: a mixed number beyond 1.</li></ul>
-<h4>Show call</h4><p>Show Huan's hundred square with 6 squares shaded. “He says this is 0.6. What mistake has he made?”</p>""",
+<h4>Show call</h4><p>Show Hamad's hundred square with 6 squares shaded. “He says this is 0.6. What mistake has he made?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The fraction ___ is equivalent to the decimal ___.” “There are 10 tenths in 1 whole.”</p><h4>Support</h4><p>Fraction bars in tenths, ten frames, a 0 to 1 number line, a place value chart.</p>""",
 }
@@ -145,9 +145,9 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we shade 0.6 of a bar.", point="0.6 is 6 tenths: shade 6 of the 10 parts. 0.6 = 6/10.", say="“How many tenths is 0.6?”",
         ell="Frame: “0.6 is 6 tenths.”", tier2="Count the parts aloud as you shade.", watch="Shading 6 small pieces of one part. Response: “Each part is 1 tenth. Shade 6 parts.”",
         tools=[dict(FB, shaded=6)]),
-    _gd(intro="In this problem we find Huan's mistake.", point="A hundred square has 100 parts: 6 squares are 6 hundredths, 0.06. 0.6 is 6 columns.",
-        say="“How many small squares in the whole? So what is 1 square worth?”", student="“Huan shaded 0.06. 0.6 is 6 full columns.”",
-        ell="Frame: “Huan's mistake is ___.”", tier2="Shade 1 column: “10 squares is 1 tenth.”", watch="Agreeing with Huan. Response: “0.6 is more than half. Is 6 squares more than half?”",
+    _gd(intro="In this problem we find Hamad's mistake.", point="A hundred square has 100 parts: 6 squares are 6 hundredths, 0.06. 0.6 is 6 columns.",
+        say="“How many small squares in the whole? So what is 1 square worth?”", student="“Hamad shaded 0.06. 0.6 is 6 full columns.”",
+        ell="Frame: “Hamad's mistake is ___.”", tier2="Shade 1 column: “10 squares is 1 tenth.”", watch="Agreeing with Hamad. Response: “0.6 is more than half. Is 6 squares more than half?”",
         tools=[DG(6)]),
     _gd(intro="In this problem we count in tenths across 1.", point="10 tenths make 1 whole: 0.8, 0.9, 1, 1.1, 1.2.", say="“What do 10 tenths make?”",
         ell="Choral count with a finger on the number line.", tier2="Number line 0 to 2 in tenths.", watch="Writing 0.10. Response: “0.10 is smaller than 0.9. After 0.9 comes 1.”",
@@ -198,7 +198,7 @@ for p, g in zip(L["exit"], [
 L["ido"].pop(1)  # the tenths number line is practised in You Do 4 (arrows) and You Do 8 (Tiny's count); keeps 5 pages
 L["youdo"].pop(2)  # decimal to fraction (0.4, 0.8) is We Do 2 (0.6 = 6 tenths) and You Do 5 (circle all equal to 0.7)
 L["wedo"].pop(3)  # counting in tenths across 1 is You Do 8 (Tiny: 0.8, 0.9, 0.10) and the Learn talk
-L["wedo"].pop(2)  # Huan's hundred square (0.06 is not 0.6) is the exit Show call; keeps the sheet at 5 pages
+L["wedo"].pop(2)  # Hamad's hundred square (0.06 is not 0.6) is the exit Show call; keeps the sheet at 5 pages
 big_boxes(L)
 finish(L)
 

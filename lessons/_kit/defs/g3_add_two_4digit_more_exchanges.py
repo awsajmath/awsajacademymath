@@ -48,7 +48,7 @@ L = dict(
              notes="Partner A says the stem for each column; partner B writes. Ones 5 + 7 = 12: exchange. Tens 4 + 5 + 1 = 10: exchange. Hundreds 3 + 1 = 4. 402."),
         dict(prompt="Work out 248 + 376.", svg=colm("248", "376", "+"), work="", a="624 (exchanges in the ones and tens)",
              notes="Ones 8 + 6 = 14: exchange. Tens 4 + 7 + 1 = 12: exchange. Hundreds 2 + 3 + 1 = 6. 624."),
-        dict(prompt="Alex says 567 + 345 has only one exchange. True or false?", svg=colm("567", "345", "+"), work=TF, a="False: 2 exchanges (ones 12, tens 11). 912",
+        dict(prompt="Ahmed says 567 + 345 has only one exchange. True or false?", svg=colm("567", "345", "+"), work=TF, a="False: 2 exchanges (ones 12, tens 11). 912",
              notes="ASK: 'Ones: 7 + 5 = 12: exchange. Tens: 6 + 4 = 10, plus the small 1 is 11: exchange again.' SAY: 'The small 1 made a new exchange.' 912."),
         dict(prompt="A farm has 368 chickens and 456 ducks. How many birds are there altogether?", svg="", work=fr("368 + 456 = {B} birds"), a="824 birds", calc=False,
              notes="ASK: 'Put together: add.' Ones 14, tens 6 + 5 + 1 = 12, hundreds 3 + 4 + 1 = 8. Two exchanges: 824."),
@@ -95,12 +95,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>348 + 275 with counters: exchanges in the ones and the tens.</li><li>735 + 86: a 2-digit number lined up, 2 exchanges.</li><li>357 + 465: say the stem for each column.</li></ol>
 <h4>Watch for</h4><ul><li><b>Missing a later exchange (4 + 5 + 1 = 10):</b> “Add the small 1 first. Is it 10?”</li><li><b>86 lined up from the left:</b> “Ones under ones.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the stem for each column, partner B writes; swap.</p>
-<h4>Watch for</h4><ul><li><b>Agreeing with Alex:</b> “Add the small 1. Is the tens column 10 or more now?”</li><li><b>Writing 12 in a column:</b> “A column holds one digit.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Agreeing with Ahmed:</b> “Add the small 1. Is the tens column 10 or more now?”</li><li><b>Writing 12 in a column:</b> “A column holds one digit.”</li></ul>
 <h4>If stuck</h4><p>Go back to the counters on the chart for one column at a time.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and a Th H T O chart on the tables. Plain calculations and the library problem have grid paper.</p>
 <h4>Skip if overloaded</h4><p>Protect: columns, an exchange in every column that needs one. Leave the library problem and the missing digit (★★★) until two exchanges are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>268 + 457 = 725. Shows: 2 exchanges in a row.</li><li>2 exchanges. Shows: asks in every column.</li></ul>
-<h4>Show call</h4><p>“Teddy says 5 + 4 never needs an exchange. Is Teddy right?” (No: 5 + 4 + 1 = 10.)</p>""",
+<h4>Show call</h4><p>“Talal says 5 + 4 never needs an exchange. Is Talal right?” (No: 5 + 4 + 1 = 10.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I have ___ tens, so I do / do not need to make an exchange.” “The small 1 made 10.”</p><h4>Support</h4><p>Place value counters and a Th H T O chart.</p>""",
 }
@@ -149,9 +149,9 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we add 248 and 376.", steps=["Ones 8 + 6 = 14: exchange.", "Tens 4 + 7 + 1 = 12: exchange.", "Hundreds 2 + 3 + 1 = 6.", "Write 624."], tools=[C(248, 376)],
         point="The small 1 from the ones is added in the tens, then the tens exchange too.", student="“I have 12 tens, so I exchange.”",
         ell="Frame: “I have ___, so I ___.”", tier2="Counters on the chart.", watch="Writing 12 in the tens. Response: “A column holds one digit.”"),
-    _gd(intro="In this problem we check Alex's idea.", steps=["Ones: 7 + 5 = 12: exchange.", "Tens: 6 + 4 + 1 = 11: exchange.", "2 exchanges: circle False.", "The answer is 912."], tools=[C(567, 345)],
-        point="Alex forgot the small 1: 6 + 4 is 10 on its own, and the small 1 makes 11.", student="“False. The tens make 11, so there is a second exchange.”",
-        ell="Pre-teach “true” and “false” with a thumbs up and down.", tier2="Counters for the ones and tens.", watch="Agreeing with Alex. Response: “Is the tens column 10 or more?”"),
+    _gd(intro="In this problem we check Ahmed's idea.", steps=["Ones: 7 + 5 = 12: exchange.", "Tens: 6 + 4 + 1 = 11: exchange.", "2 exchanges: circle False.", "The answer is 912."], tools=[C(567, 345)],
+        point="Ahmed forgot the small 1: 6 + 4 is 10 on its own, and the small 1 makes 11.", student="“False. The tens make 11, so there is a second exchange.”",
+        ell="Pre-teach “true” and “false” with a thumbs up and down.", tier2="Counters for the ones and tens.", watch="Agreeing with Ahmed. Response: “Is the tens column 10 or more?”"),
     _gd(intro="In this problem we add chickens and ducks.", steps=["Put together: add.", "Ones 14, tens 12.", "Hundreds 3 + 4 + 1 = 8.", "Write 824 birds."], tools=[C(368, 456)],
         point="Put together: add the parts.", student="“There are 824 birds.”",
         ell="Pre-teach chickens, ducks, birds with pictures.", tier2="Bar model: 368 and 456.", watch="714 (missed exchanges). Response: “Say the stem in every column.”"),

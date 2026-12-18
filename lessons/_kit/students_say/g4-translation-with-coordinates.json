@@ -23,7 +23,7 @@
   "9c7d4b7dd5": "*Right* adds to x. / *Down* takes away from y. | 15 + 10 = [25]. / 20 − 5 = [15]. / The new point is [(25, 15)].",
   "54d14e8181": "x goes 2 to 6. / y goes 3 to 5. / I count the *change*. | A moves [4] right / and [2] up.",
   "8a2db03c48": "*Add 3* to each x. / *Add 4* to each y. | [(5, 5)], [(9, 5)], / [(9, 8)] and [(5, 8)].",
-  "e29116699c": "*Right* changes x, / not y. | 3 + 5 = [8]. / The new point is [(8, 8)].",
+  "0748927c41": "*Right* changes x, / not y. | 3 + 5 = [8]. / The new point is [(8, 8)].",
   "c7c1139784": "*Right* adds to x. / *Up* adds to y. | 5 + 2 = [7]. / 3 + 4 = [7]. / The new point is [(7, 7)].",
   "f80876facc": "*Left* and *down* / make the numbers less. | 8 − 3 = [5]. / 6 − 5 = [1]. / The new point is [(5, 1)]."
  }

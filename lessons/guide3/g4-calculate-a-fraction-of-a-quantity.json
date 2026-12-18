@@ -115,7 +115,7 @@
    "ask": "What is 4/8 of 20?",
    "look_for": {
     "right": "No. 4/8 is the same as 1/2. Half of 20 is 10.",
-    "mistake": "Agrees with Ron: divides 20 by 4."
+    "mistake": "Agrees with Rashid: divides 20 by 4."
    }
   },
   {

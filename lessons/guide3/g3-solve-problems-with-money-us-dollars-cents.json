@@ -10,7 +10,7 @@
   {"n": 8, "say": "The book costs QR 3 more than the pen.", "ask": "What is QR 2 and 40 dh + QR 3?", "look_for": {"right": "QR 5 and 40 dh", "mistake": "Writes QR 2 and 43 dh: adds 3 to the dirhams."}},
   {"n": 9, "say": "I multiply the riyals and the dirhams.", "ask": "What is 3 × QR 3 and 60 dh?", "look_for": {"right": "QR 10 and 80 dh", "mistake": "Writes QR 9 and 180 dh: does not exchange."}},
   {"n": 10, "say": "I count on from QR 3 and 70 dh to QR 8 and 45 dh.", "ask": "What is 30 dh + QR 4 + 45 dh?", "look_for": {"right": "QR 4 and 75 dh", "mistake": "Writes QR 5 and 25 dh: takes 45 dh from 70 dh, the smaller from the bigger."}},
-  {"n": 11, "say": "Rosie buys 2 drinks and a sandwich.", "ask": "How much are the 2 drinks?", "look_for": {"right": "QR 7 and 25 dh", "mistake": "Writes QR 5 and 75 dh: counts only 1 drink."}},
+  {"n": 11, "say": "Reem buys 2 drinks and a sandwich.", "ask": "How much are the 2 drinks?", "look_for": {"right": "QR 7 and 25 dh", "mistake": "Writes QR 5 and 75 dh: counts only 1 drink."}},
   {"n": 12, "say": "5 friends share QR 15 and 50 dh equally.", "ask": "What is 50 dh ÷ 5?", "look_for": {"right": "QR 3 and 10 dh", "mistake": "Writes QR 3 and 50 dh: shares only the riyals."}},
   {"n": 13, "say": "Huda pays with QR 10, which is 1,000 dh.", "ask": "Which calculation finds the change?", "look_for": {"right": "b) 1,000 dh − 675 dh; QR 3 and 25 dh", "mistake": "Picks a): adds instead of subtracts."}},
   {"n": 14, "say": "Tiny says the book is QR 3 and 45 dh cheaper.", "ask": "Is Tiny right?", "look_for": {"right": "Yes: QR 7 and 95 dh − QR 4 and 50 dh = QR 3 and 45 dh.", "mistake": "Says no: adds the prices instead of subtracting."}},

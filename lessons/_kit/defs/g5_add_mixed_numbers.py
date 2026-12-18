@@ -1,6 +1,6 @@
 """G5 · Add mixed numbers. WRM Y6 Autumn Block 3 (Fractions A) Step 7.
 Sources: the step's Guide D teaching guide, teaching slides (add the wholes, then the parts in a common denominator;
-19/15 = 1 4/15 carried as a whole; Amir partitions and Whitney changes to improper fractions for 1 3/4 + 3 2/5) and
+19/15 = 1 4/15 carried as a whole; Amir partitions and Wafa changes to improper fractions for 1 3/4 + 3 2/5) and
 worksheet. Denominators can be unrelated now (lowest common multiple). Pictures are our own: both mixed numbers as
 bars cut into the common denominator; the working is wholes, parts, total. Year build yb33."""
 from defs._yb33 import (M, padd, n_add, n_gen, two_bars, work_add, xeq, col, tools_mx, tools_fb, tools_fl, gurl, WORK, mults)
@@ -48,7 +48,7 @@ L = dict(
     wedo=[
         padd(M(1, 1, 2), M(2, 1, 5), bars_=True),
         padd(M(2, 1, 4), M(1, 1, 3)),
-        dict(prompt="Max says 2 2/3 + 1 3/4 = 3 17/12. Is Max finished?", svg=E(M(3, 17, 12), "=", ("m", None, None, 12), fs=44),
+        dict(prompt="Majid says 2 2/3 + 1 3/4 = 3 17/12. Is Majid finished?", svg=E(M(3, 17, 12), "=", ("m", None, None, 12), fs=44),
              work=choices(["Yes", "No"]), a="No. 17/12 = 1 5/12, so 3 17/12 = 4 5/12."),
         padd(M(4, 3, 5), M(1, 1, 2)),
     ],
@@ -90,13 +90,13 @@ L["guide"] = guide(
            "3 5/6 + 2 1/4: 5 wholes; 10/12 + 3/12 = 13/12 = 1 1/12; 6 1/12."],
     ido_watch=["<b>Leaving 4 23/20</b>: “Is 23/20 more than 1? Carry it.”", "<b>Changing only one part</b>: “Both parts must be twentieths.”"],
     talk="Partner A adds the wholes, partner B the parts; then together check “more than 1?”. Stem: “I add the wholes: ___.”",
-    wedo_watch=["<b>Agreeing with Max</b>: “Is 17/12 less than 1?”", "<b>Adding the denominators</b>: “Are the parts the same size?”"],
+    wedo_watch=["<b>Agreeing with Majid</b>: “Is 17/12 less than 1?”", "<b>Adding the denominators</b>: “Are the parts the same size?”"],
     stuck="Forced choice: “Do the parts make more than 1 whole: yes or no?” Then ring a whole on the bar.",
     indep="Check every student's first ★ problem within 2 minutes. Multiplication charts, fraction strips and the Mixed numbers tool ready.",
     skip="Protect: add with no carry. Leave the perimeter and missing number (★★★) for later.",
     exits=["2 2/3 + 1 1/6 = 3 + 4/6 + 1/6 = 3 5/6. Shows: common denominator on the parts, then adds.",
            "7 5/8 + 1 2/3 = 8 + 15/24 + 16/24 = 8 31/24 = 9 7/24. Shows: carries a fraction over 1 whole."],
-    show="Show Amir (partition) and Whitney (improper: 7/4 + 17/5) for 1 3/4 + 3 2/5: “What is the same? Which do you prefer?” (Both 5 3/20.)",
+    show="Show Amir (partition) and Wafa (improper: 7/4 + 17/5) for 1 3/4 + 3 2/5: “What is the same? Which do you prefer?” (Both 5 3/20.)",
     stems="“I add the wholes: ___. I add the parts: ___.” · “The parts make more than 1, so I carry ___.”",
     support="Multiplication chart, fraction strips (several wholes), the Mixed numbers tool, mini whiteboards.",
 )
@@ -129,8 +129,8 @@ finish(L, {
     "wedo": [
         n_add(M(1, 1, 2), M(2, 1, 5), you=False),
         n_add(M(2, 1, 4), M(1, 1, 3), you=False),
-        n_gen("We check if Max is finished.", "17/12 is more than 1: 17/12 = 1 5/12. 3 + 1 5/12 = 4 5/12. Max is not finished.",
-              ["Is 17/12 more than 1? Yes.", "17/12 = 1 5/12.", "3 + 1 = 4: write 4 5/12.", "Circle No."], "Frame: “Max is not finished because ___.”",
+        n_gen("We check if Majid is finished.", "17/12 is more than 1: 17/12 = 1 5/12. 3 + 1 5/12 = 4 5/12. Majid is not finished.",
+              ["Is 17/12 more than 1? Yes.", "17/12 = 1 5/12.", "3 + 1 = 4: write 4 5/12.", "Circle No."], "Frame: “Majid is not finished because ___.”",
               "Mixed numbers tool: 17 twelfths, ring 12.", "Circling Yes. Response: “Is 17/12 less than 1 whole?”", [tools_mx(4, 5, 12)], you=False),
         n_add(M(4, 3, 5), M(1, 1, 2), you=False),
     ],

@@ -66,8 +66,8 @@
   },
   {
    "n": 8,
-   "say": "Rosie grows 3 cm.",
-   "ask": "What is Rosie's new height?",
+   "say": "Reem grows 3 cm.",
+   "ask": "What is Reem's new height?",
    "look_for": {
     "right": "h + 3",
     "mistake": "Writes 3h: multiplies by 3 instead of adding 3 cm."
@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Max catches 2 more frogs.",
+   "say": "Majid catches 2 more frogs.",
    "ask": "What is the expression?",
    "look_for": {
     "right": "f + 2",

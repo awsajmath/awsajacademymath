@@ -101,7 +101,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Blank number lines and place value charts on every desk.",
     skip="Protect: jump on a number line; round and adjust for 4.99 and 5.99. Leave Sara and Amir (★★★) until the methods are secure.",
     exits=["15 − 4.25 = 10.75 (15 − 4, then − 0.25).", "2.99 + 1.4 = 4.39 (3 + 1.4 − 0.01)."],
-    show="Show 3.1 + 8 two ways: Amir starts at 3.1, Rosie starts at 8. “Which is quicker? Why?”",
+    show="Show 3.1 + 8 two ways: Amir starts at 3.1, Reem starts at 8. “Which is quicker? Why?”",
     stems="“___ is close to ___, so I can change it to ___.” “I will use ___ because ___.” “I jump ___, then ___.”",
     support="Blank number lines, a place value chart, the column tool, generic QR notes and dirham coins.",
 )
