@@ -13,5 +13,23 @@
    "6 m = 600 cm."
   ],
   "answer": "6 m = 600 cm."
+ },
+ "warm-2": {
+  "goal": "We find: how many edges a cube has.",
+  "steps": [
+   "An edge is where 2 faces meet.",
+   "Count the edges around the top: 4.",
+   "Count the edges around the bottom: 4.",
+   "Count the edges that go up the sides: 4.",
+   "4 + 4 + 4 = 12.",
+   "So a cube has 12 edges."
+  ],
+  "why": "We count top, bottom, then sides, so no edge is missed or counted twice.",
+  "say": [
+   "Top, bottom, sides:",
+   "4 + 4 + 4 = 12.",
+   "A cube has 12 edges."
+  ],
+  "answer": "A cube has 12 edges."
  }
 }

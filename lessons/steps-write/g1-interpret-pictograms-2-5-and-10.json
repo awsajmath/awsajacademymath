@@ -104,5 +104,217 @@
    "5 tens and 7 ones is 57."
   ],
   "answer": "5 tens and 7 ones is 57."
+ },
+ "exit-0": {
+  "goal": "We find: how many children chose cheese.",
+  "steps": [
+   "Find the cheese row. The key: 1 triangle = 5.",
+   "The row has 4 whole triangles.",
+   "Count in 5s: 5, 10, 15, 20.",
+   "So 20 children chose cheese."
+  ],
+  "why": "Each triangle is 5, so we count in 5s, 1 count for each triangle.",
+  "say": [
+   "1 triangle is 5.",
+   "I count in 5s.",
+   "5, 10, 15, 20."
+  ],
+  "answer": "20 children chose cheese.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many goals Saad scored.",
+  "steps": [
+   "Find the Saad row. The key: 1 circle = 2.",
+   "The row has 4 whole circles.",
+   "Count in 2s: 2, 4, 6, 8.",
+   "So Saad scored 8 goals."
+  ],
+  "why": "Each circle is 2, so we count in 2s, 1 count for each circle.",
+  "say": [
+   "1 circle is 2.",
+   "I count in 2s.",
+   "2, 4, 6, 8."
+  ],
+  "answer": "Saad scored 8 goals (2, 4, 6, 8)."
+ },
+ "wedo-0": {
+  "goal": "We find: how many children chose tuna.",
+  "steps": [
+   "Find the tuna row. The key: 1 triangle = 5.",
+   "The row has 5 whole triangles.",
+   "Count in 5s: 5, 10, 15, 20, 25.",
+   "So 25 children chose tuna."
+  ],
+  "why": "Each triangle is 5, so we count in 5s, 1 count for each triangle.",
+  "say": [
+   "1 triangle is 5.",
+   "I count in 5s.",
+   "5, 10, 15, 20, 25."
+  ],
+  "answer": "25 children chose tuna."
+ },
+ "youdo-0": {
+  "goal": "We find: how many children chose football.",
+  "steps": [
+   "Find the football row. The key: 1 circle = 10.",
+   "The row has 3 whole circles.",
+   "Count in 10s: 10, 20, 30.",
+   "So 30 children chose football."
+  ],
+  "why": "Each circle is 10, so we count in 10s, 1 count for each circle.",
+  "say": [
+   "1 circle is 10.",
+   "I count in 10s.",
+   "10, 20, 30."
+  ],
+  "answer": "30 children chose football."
+ },
+ "youdo-1": {
+  "goal": "We find: how many children chose tennis.",
+  "steps": [
+   "Find the tennis row. The key: 1 circle = 10.",
+   "The row has 2 whole circles.",
+   "Count in 10s: 10, 20.",
+   "So 20 children chose tennis."
+  ],
+  "why": "Each circle is 10, so we count in 10s, 1 count for each circle.",
+  "say": [
+   "1 circle is 10.",
+   "I count in 10s.",
+   "10, 20."
+  ],
+  "answer": "20 children chose tennis."
+ },
+ "youdo-2": {
+  "goal": "We find: how many children chose golf.",
+  "steps": [
+   "Find the golf row. The key: 1 circle = 10.",
+   "Half a circle is 5.",
+   "The row has 1 whole circle and half a circle.",
+   "10 + 5 = 15.",
+   "So 15 children chose golf."
+  ],
+  "why": "Each circle is 10, and half a circle is half of 10.",
+  "say": [
+   "1 circle is 10.",
+   "Half a circle is 5.",
+   "10 + 5 = 15."
+  ],
+  "answer": "15 children chose golf (10 and half of 10)."
+ },
+ "exit-1": {
+  "goal": "We find: how many more chose tuna than cheese.",
+  "steps": [
+   "Find the tuna row and the cheese row. The key: 1 triangle = 5.",
+   "Tuna is 25 and cheese is 20.",
+   "25 − 20 = 5.",
+   "So 5 more chose tuna."
+  ],
+  "why": "How many more is the difference between the 2 numbers.",
+  "say": [
+   "More is the difference.",
+   "Tuna 25, cheese 20.",
+   "25 − 20 = 5."
+  ],
+  "answer": "25 − 20 = 5 more."
+ },
+ "ido-1": {
+  "goal": "We find: how many more goals Tariq scored than Bilal.",
+  "steps": [
+   "Find the Tariq row and the Bilal row. The key: 1 circle = 2.",
+   "Tariq is 10 and Bilal is 4.",
+   "10 − 4 = 6.",
+   "So Tariq scored 6 more goals."
+  ],
+  "why": "How many more is the difference between the 2 numbers.",
+  "say": [
+   "More is the difference.",
+   "Tariq 10, Bilal 4.",
+   "10 − 4 = 6."
+  ],
+  "answer": "10 − 4 = 6 more."
+ },
+ "wedo-2": {
+  "goal": "We find: how many more chose tuna than egg.",
+  "steps": [
+   "Find the tuna row and the egg row. The key: 1 triangle = 5.",
+   "Tuna is 25 and egg is 10.",
+   "25 − 10 = 15.",
+   "So 15 more chose tuna."
+  ],
+  "why": "How many more is the difference between the 2 numbers.",
+  "say": [
+   "More is the difference.",
+   "Tuna 25, egg 10.",
+   "25 − 10 = 15."
+  ],
+  "answer": "25 − 10 = 15 more."
+ },
+ "youdo-3": {
+  "goal": "We find: how many fewer chose tennis than football.",
+  "steps": [
+   "Find the tennis row and the football row. The key: 1 circle = 10.",
+   "Tennis is 20 and football is 30.",
+   "30 − 20 = 10.",
+   "So 10 fewer chose tennis."
+  ],
+  "why": "How many fewer is the difference between the 2 numbers.",
+  "say": [
+   "Fewer is the difference.",
+   "Tennis 20, football 30.",
+   "30 − 20 = 10."
+  ],
+  "answer": "30 − 20 = 10 fewer."
+ },
+ "youdo-4": {
+  "goal": "We find: how many more chose rugby than golf.",
+  "steps": [
+   "Find the rugby row and the golf row. The key: 1 circle = 10.",
+   "Rugby is 25 and golf is 15.",
+   "25 − 15 = 10.",
+   "So 10 more chose rugby."
+  ],
+  "why": "How many more is the difference between the 2 numbers.",
+  "say": [
+   "More is the difference.",
+   "Rugby 25, golf 15.",
+   "25 − 15 = 10."
+  ],
+  "answer": "25 − 15 = 10 more."
+ },
+ "wedo-3": {
+  "goal": "We find: how many goals they scored altogether.",
+  "steps": [
+   "Look at every row. The key: 1 circle = 2.",
+   "Bilal is 4, Saad is 8 and Tariq is 10.",
+   "4 + 8 = 12. 12 + 10 = 22.",
+   "So 4 + 8 + 10 = 22 goals."
+  ],
+  "why": "Altogether means all the rows added together.",
+  "say": [
+   "Read each row, then add.",
+   "4 + 8 = 12.",
+   "12 + 10 = 22 goals."
+  ],
+  "answer": "4 + 8 + 10 = 22 goals."
+ },
+ "youdo-6": {
+  "goal": "We find: how many children voted in total.",
+  "steps": [
+   "Look at every row. The key: 1 circle = 10.",
+   "Football 30, tennis 20, golf 15 and rugby 25.",
+   "30 + 20 = 50. 15 + 25 = 40.",
+   "50 + 40 = 90.",
+   "So 30 + 20 + 15 + 25 = 90 children."
+  ],
+  "why": "In total means all the rows added together.",
+  "say": [
+   "Add every row.",
+   "30 + 20 = 50.",
+   "15 + 25 = 40.",
+   "50 + 40 = 90 children."
+  ],
+  "answer": "30 + 20 + 15 + 25 = 90 children."
  }
 }

@@ -30,5 +30,69 @@
    "4 tens and 7 ones is 47."
   ],
   "answer": "4 tens and 7 ones is 47."
+ },
+ "exit-1": {
+  "goal": "We find: how many tally marks.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There are 2 gates and 1 single mark.",
+   "Count the gates in 5s, then the ones: 5, 10, 11.",
+   "So there are 11 tally marks."
+  ],
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
+  "say": [
+   "A gate is 5.",
+   "Count in 5s, then count on.",
+   "There are 11 tally marks."
+  ],
+  "answer": "There are 11 tally marks."
+ },
+ "ido-0": {
+  "goal": "We find: how many tally marks.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There is 1 gate and 3 single marks.",
+   "Count the gates in 5s, then the ones: 5, 6, 7, 8.",
+   "So there are 8 tally marks."
+  ],
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
+  "say": [
+   "A gate is 5.",
+   "Count in 5s, then count on.",
+   "There are 8 tally marks."
+  ],
+  "answer": "There are 8 tally marks."
+ },
+ "wedo-0": {
+  "goal": "We find: how many tally marks.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There are 3 gates and 2 single marks.",
+   "Count the gates in 5s, then the ones: 5, 10, 15, 16, 17.",
+   "So there are 17 tally marks."
+  ],
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
+  "say": [
+   "A gate is 5.",
+   "Count in 5s, then count on.",
+   "There are 17 tally marks."
+  ],
+  "answer": "There are 17 tally marks."
+ },
+ "youdo-0": {
+  "goal": "We find: how many tally marks.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There is 1 gate and 4 single marks.",
+   "Count the gates in 5s, then the ones: 5, 6, 7, 8, 9.",
+   "So there are 9 tally marks."
+  ],
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
+  "say": [
+   "A gate is 5.",
+   "Count in 5s, then count on.",
+   "There are 9 tally marks."
+  ],
+  "answer": "There are 9 tally marks."
  }
 }

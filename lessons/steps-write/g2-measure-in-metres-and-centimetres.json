@@ -26,5 +26,159 @@
    "1 m is longer than 1 cm."
   ],
   "answer": "1 m is longer than 1 cm."
+ },
+ "exit-0": {
+  "goal": "We find: how long the purple line is in cm.",
+  "steps": [
+   "One end of the purple line is lined up with 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "The other end is at 9. That is 9 jumps.",
+   "So the purple line is 9 cm long."
+  ],
+  "why": "Each jump is 1 cm, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "The purple line is 9 cm."
+  ],
+  "answer": "The purple line is 9 cm long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how long the green line is in cm.",
+  "steps": [
+   "One end of the green line is lined up with 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "The other end is at 7. That is 7 jumps.",
+   "So the green line is 7 cm long."
+  ],
+  "why": "Each jump is 1 cm, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "The green line is 7 cm."
+  ],
+  "answer": "The green line is 7 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: how long the blue line is in cm.",
+  "steps": [
+   "One end of the blue line is lined up with 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "The other end is at 13. That is 13 jumps.",
+   "So the blue line is 13 cm long."
+  ],
+  "why": "Each jump is 1 cm, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "The blue line is 13 cm."
+  ],
+  "answer": "The blue line is 13 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: how long the pencil is in cm.",
+  "steps": [
+   "One end of the pencil is lined up with 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "The other end is at 6. That is 6 jumps.",
+   "So the pencil is 6 cm long."
+  ],
+  "why": "Each jump is 1 cm, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "The pencil is 6 cm."
+  ],
+  "answer": "The pencil is 6 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how long the paintbrush is in cm.",
+  "steps": [
+   "One end of the paintbrush is lined up with 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "The other end is at 12. That is 12 jumps.",
+   "So the paintbrush is 12 cm long."
+  ],
+  "why": "Each jump is 1 cm, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "The paintbrush is 12 cm."
+  ],
+  "answer": "The paintbrush is 12 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how long the red line is in cm.",
+  "steps": [
+   "One end of the red line is lined up with 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "The other end is at 5. That is 5 jumps.",
+   "So the red line is 5 cm long."
+  ],
+  "why": "Each jump is 1 cm, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "The red line is 5 cm."
+  ],
+  "answer": "The red line is 5 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how long the crayon is in cm.",
+  "steps": [
+   "One end of the crayon is lined up with 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "The other end is at 8. That is 8 jumps.",
+   "So the crayon is 8 cm long."
+  ],
+  "why": "Each jump is 1 cm, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "The crayon is 8 cm."
+  ],
+  "answer": "The crayon is 8 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: how long the marker is in cm.",
+  "steps": [
+   "One end of the marker is lined up with 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "The other end is at 11. That is 11 jumps.",
+   "So the marker is 11 cm long."
+  ],
+  "why": "Each jump is 1 cm, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "The marker is 11 cm."
+  ],
+  "answer": "The marker is 11 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: how long the straw is in cm.",
+  "steps": [
+   "The straw does not start at 0. It starts at 4.",
+   "The other end is at 13.",
+   "Jump 1 cm at a time from 4 to 13: 9 jumps.",
+   "Check: 13 − 4 = 9.",
+   "So the straw is 9 cm long."
+  ],
+  "why": "The length is the jumps from start to end, so we take away the start.",
+  "say": [
+   "It starts at 4.",
+   "Count the jumps, not the marks.",
+   "13 − 4 = 9."
+  ],
+  "answer": "The straw is 9 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

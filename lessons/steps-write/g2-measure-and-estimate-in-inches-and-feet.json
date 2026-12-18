@@ -42,5 +42,143 @@
    "2 feet is 24 inches."
   ],
   "answer": "2 feet = 24 inches."
+ },
+ "exit-1": {
+  "goal": "We find: how long the crayon is in inches.",
+  "steps": [
+   "One end of the crayon is lined up with 0.",
+   "Jump 1 inch at a time to the other end. Count the jumps.",
+   "The other end is at 4. That is 4 jumps.",
+   "So the crayon is 4 inches long."
+  ],
+  "why": "Each jump is 1 inch, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 inch at a time.",
+   "The crayon is 4 inches."
+  ],
+  "answer": "The crayon is 4 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-0": {
+  "goal": "We find: how long the pencil is in inches.",
+  "steps": [
+   "One end of the pencil is lined up with 0.",
+   "Jump 1 inch at a time to the other end. Count the jumps.",
+   "The other end is at 5. That is 5 jumps.",
+   "So the pencil is 5 inches long."
+  ],
+  "why": "Each jump is 1 inch, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 inch at a time.",
+   "The pencil is 5 inches."
+  ],
+  "answer": "The pencil is 5 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how long the crayon is in inches.",
+  "steps": [
+   "One end of the crayon is lined up with 0.",
+   "Jump 1 inch at a time to the other end. Count the jumps.",
+   "The other end is at 3. That is 3 jumps.",
+   "So the crayon is 3 inches long."
+  ],
+  "why": "Each jump is 1 inch, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 inch at a time.",
+   "The crayon is 3 inches."
+  ],
+  "answer": "The crayon is 3 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: how long the key is in inches.",
+  "steps": [
+   "One end of the key is lined up with 0.",
+   "Jump 1 inch at a time to the other end. Count the jumps.",
+   "The other end is at 2. That is 2 jumps.",
+   "So the key is 2 inches long."
+  ],
+  "why": "Each jump is 1 inch, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 inch at a time.",
+   "The key is 2 inches."
+  ],
+  "answer": "The key is 2 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: how long the ribbon is in inches.",
+  "steps": [
+   "The ribbon does not start at 0. It starts at 1.",
+   "The other end is at 5.",
+   "Jump 1 inch at a time from 1 to 5: 4 jumps.",
+   "Check: 5 − 1 = 4.",
+   "So the ribbon is 4 inches long."
+  ],
+  "why": "The length is the jumps from start to end, so we take away the start.",
+  "say": [
+   "It starts at 1.",
+   "Count the jumps, not the marks.",
+   "5 − 1 = 4."
+  ],
+  "answer": "The ribbon is 4 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how long the eraser is in inches.",
+  "steps": [
+   "One end of the eraser is lined up with 0.",
+   "Jump 1 inch at a time to the other end. Count the jumps.",
+   "The other end is at 2. That is 2 jumps.",
+   "So the eraser is 2 inches long."
+  ],
+  "why": "Each jump is 1 inch, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 inch at a time.",
+   "The eraser is 2 inches."
+  ],
+  "answer": "The eraser is 2 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how long the ribbon is in inches.",
+  "steps": [
+   "One end of the ribbon is lined up with 0.",
+   "Jump 1 inch at a time to the other end. Count the jumps.",
+   "The other end is at 6. That is 6 jumps.",
+   "So the ribbon is 6 inches long."
+  ],
+  "why": "Each jump is 1 inch, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 inch at a time.",
+   "The ribbon is 6 inches."
+  ],
+  "answer": "The ribbon is 6 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: how long the spoon is in inches.",
+  "steps": [
+   "The spoon does not start at 0. It starts at 2.",
+   "The other end is at 5.",
+   "Jump 1 inch at a time from 2 to 5: 3 jumps.",
+   "Check: 5 − 2 = 3.",
+   "So the spoon is 3 inches long."
+  ],
+  "why": "The length is the jumps from start to end, so we take away the start.",
+  "say": [
+   "It starts at 2.",
+   "Count the jumps, not the marks.",
+   "5 − 2 = 3."
+  ],
+  "answer": "The spoon is 3 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

@@ -59,5 +59,22 @@
    "14 + 5 = 19."
   ],
   "answer": "14 + 5 = 19 stickers."
+ },
+ "ido-0": {
+  "goal": "We find: how many faces a rectangular prism has.",
+  "steps": [
+   "The faces are its flat sides. Dashed lines show the back.",
+   "Count the top and the bottom: 2.",
+   "Count the faces around the sides: 4.",
+   "2 + 4 = 6.",
+   "So a rectangular prism has 6 faces."
+  ],
+  "why": "We count each face once, hidden ones too, so none is missed.",
+  "say": [
+   "I touch each face once.",
+   "I turn the shape.",
+   "It has 6 faces."
+  ],
+  "answer": "A rectangular prism has 6 faces."
  }
 }

@@ -29,5 +29,40 @@
    "The total is 75 dh."
   ],
   "answer": "75 dh"
+ },
+ "wedo-0": {
+  "goal": "We find: the total for each row.",
+  "steps": [
+   "Each gate is 5 marks. Count in 5s, then the ones.",
+   "Cat: 1 gate and 2 marks. 5, 6, 7.",
+   "Dog: 1 gate. 5.",
+   "Fish: no marks. 0.",
+   "Bird: 3 single marks. 1, 2, 3.",
+   "So Cat 7, Dog 5, Fish 0 and Bird 3."
+  ],
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
+  "say": [
+   "Count in 5s, then ones.",
+   "No marks is 0.",
+   "Cat 7. Dog 5.",
+   "Fish 0. Bird 3."
+  ],
+  "answer": "Cat 7, Dog 5, Fish 0, Bird 3."
+ },
+ "youdo-1": {
+  "goal": "We find: the total for each row.",
+  "steps": [
+   "Each gate is 5 marks. Count in 5s, then the ones.",
+   "Apple: 1 gate and 1 mark. 5 + 1 = 6.",
+   "Pear: 1 gate and 4 marks. 5 + 4 = 9.",
+   "So Apple 6 and Pear 9."
+  ],
+  "why": "A gate is a group of 5, so we count in 5s, then count on the ones.",
+  "say": [
+   "Count in 5s, then ones.",
+   "Apple: 5 + 1 = 6.",
+   "Pear: 5 + 4 = 9."
+  ],
+  "answer": "Apple 6, Pear 9."
  }
 }

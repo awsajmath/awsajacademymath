@@ -362,5 +362,21 @@
    "Ali has 62 cards."
   ],
   "answer": "38 + 24 = 62. Ali has 62 cards."
+ },
+ "warm-0": {
+  "goal": "We find: how long the crayon is.",
+  "steps": [
+   "The crayon starts at 0.",
+   "Jump 1 cm at a time to the end: 6 jumps.",
+   "So the crayon is 6 cm long."
+  ],
+  "why": "Each jump is 1 cm, and we started at 0, so 6 jumps is 6 cm.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 6 cm long."
+  ],
+  "answer": "The crayon is 6 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

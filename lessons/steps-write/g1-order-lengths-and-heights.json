@@ -308,5 +308,21 @@
    "1 m is 100 cm."
   ],
   "answer": "1 m is 100 cm, and 9 cm is less than 100 cm, so 1 m is longer."
+ },
+ "pre-0": {
+  "goal": "We find: how long the line is.",
+  "steps": [
+   "The line starts at 0.",
+   "Jump 1 cm at a time to the end: 6 jumps.",
+   "So the line is 6 cm long."
+  ],
+  "why": "Each jump is 1 cm, and we started at 0, so 6 jumps is 6 cm.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 6 cm long."
+  ],
+  "answer": "The line is 6 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

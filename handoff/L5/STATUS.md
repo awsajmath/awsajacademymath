@@ -36,6 +36,9 @@ Started 14 Dec 2026 by the L6 + L5 thread. Branch claude/project-thread-ut1dxd (
 | read-scales | 117 | | the L6 template's list. 3 agents. Step size from two labeled marks (difference ÷ small steps), then count steps from the label. |
 | bar-model-word-problem | 98 | | the L6 template's list. 2 agents. Parts and whole, add or take away. k-subtraction-take-away-how-many-left youdo-6: the card's See it step 2 adds 1 where it should take 1 away; the entry follows the key (9 − 3 = 6). The See it line needs fixing. |
 | missing-angles | 101 | | the L6 template's list. 3 agents. Add the known angles, take the total from 180° or 360°. |
+| measure-length | 97 | | the L6 template's list (1 already had an entry). 2 agents. Line up at 0, count units or read the end; not from 0: count the jumps, check by subtracting; nearest unit by the halfway mark. The g3 half and quarter inch keys lost their fraction slashes ("312 inches" is 3 1/2); the entries write them correctly. |
+| shapes-3d | 36 | | the L6 template's list. 1 agent. Count faces, edges and vertices in parts as the See it does, then add. g5-ratio-and-fractions warm-2: the guide belongs to another problem (3,605 + 2,798); the entry follows the card and key (a cube has 12 edges). |
+| pictogram-tally | 79 | | the L6 template's list. 2 agents. Find the row or column and the key, count, then subtract or add. g2-collect-and-represent-data wedo-0: the See it leaves out the Fish row (0); the entry follows the key. |
 ## Review fixes (18 Dec, fraction-decimal-percent, Fable spot-check of all 372; /tmp/review-w8/REPORT-l5fdp.md)
 - Math was right everywhere (1,812 conversion pairs and 254 sums recomputed by the reviewer). 7 fault groups fixed in 33 entries, the replacement text as the report gives it:
 - Fault 1 (counters read as squares): g3-hundredths-as-decimals wedo-0 now "The picture shows 6 counters. Each counter says 0.01." / "0.01 is 1 hundredth, a tiny part of 1."; note now "The counters are only in the picture; ...".
@@ -124,7 +127,12 @@ Started 14 Dec 2026 by the L6 + L5 thread. Branch claude/project-thread-ut1dxd (
 
 - compare-multi-digit: 29 Exit tickets with an empty answer key (drafts use the guide, with a note). Many cards run their number lists together in the text ("2662", "54394740"); read with the key and guide. g3-order-numbers-to-10000 youdo-6: the guide says the last number's hundreds digit can be 7 or more, but 3,758 < 3,760, so it must be 8 or 9 (note). g5-consolidation-of-arithmetic warm-2: the teaching point talks about 0.45 and 45%, not the card's 0.45 and 0.405. g5-compare-and-order-any-integers exit-1: the guide gives the numbers but not their letters (letters only in the picture). g1-compare-numbers youdo-2 and similar multi-pair cards: the card text fills the sign boxes with the right-hand numbers ("56 [65] 65"), before and after this pass; worth a look in the card sweep.
 ## Next
-(rounding, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent and compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles and decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem and missing-angles done 18 Dec.) Next: measure-length, shapes-3d, pictogram-tally when their L6 templates land in PR 180. The rest of the L6 catalog. Then the Q4 D M S B strip for G4-G5.
+(rounding, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent and compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles and decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem, missing-angles, measure-length, shapes-3d and pictogram-tally done 18 Dec.) Next: the next L6 types as their templates land in PR 180. The rest of the L6 catalog. Then the Q4 D M S B strip for G4-G5.
+
+## Tests (18 Dec 2026, measure-length, shapes-3d, pictogram-tally passes)
+- 212 entries in 46 lessons. qc2 on every part: 0 flagged.
+- steps_write_test on the 46 lessons: 1752 + 1374 passed, 0 failed.
+- chain.py: 17, unchanged. publish.py --check: up to date.
 
 ## Tests (18 Dec 2026, read-scales, bar-model-word-problem, missing-angles passes)
 - 316 entries in 62 lessons (7 new files). qc2 on every part: 0 flagged (also with ° signs removed, so angle sums are checked).

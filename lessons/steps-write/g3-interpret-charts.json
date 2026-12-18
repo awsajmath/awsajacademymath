@@ -29,5 +29,21 @@
    "3 quarters of 4 is 3."
   ],
   "answer": "3 quarters of 4 = 3."
+ },
+ "pre-2": {
+  "goal": "We find: how many tally marks there are.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There are 2 gates and 3 single marks.",
+   "Count the gates in 5s, then the ones: 5, 10, 11, 12, 13.",
+   "So there are 13 tally marks."
+  ],
+  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "say": [
+   "A gate is 5 marks.",
+   "Count gates in 5s, then 1s.",
+   "5, 10, 11, 12, 13."
+  ],
+  "answer": "There are 13 tally marks."
  }
 }

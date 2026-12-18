@@ -13,5 +13,72 @@
    "1/4 of 80 is 20."
   ],
   "answer": "1/4 of 80 is 20."
+ },
+ "exit-0": {
+  "goal": "We find: how many squares are in the net of a cube.",
+  "steps": [
+   "Each shape in the net becomes one face of the cube.",
+   "Count the top and the bottom: 2.",
+   "Count the faces around the sides: 4.",
+   "2 + 4 = 6.",
+   "So the net of a cube has 6 squares."
+  ],
+  "why": "A cube has 6 square faces, and the net has one square for each face.",
+  "say": [
+   "A cube has",
+   "6 square faces.",
+   "The net has 6 squares."
+  ],
+  "answer": "The net of a cube has 6 squares.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-0": {
+  "goal": "We find: how many faces a cube has.",
+  "steps": [
+   "A face is a flat surface. Dashed lines show the back.",
+   "Count the top and the bottom: 2.",
+   "Count the faces around the sides: 4.",
+   "2 + 4 = 6.",
+   "So a cube has 6 faces."
+  ],
+  "why": "We count each part once, so every face is counted, hidden ones too.",
+  "say": [
+   "A face is flat.",
+   "Top and bottom: 2.",
+   "Around the sides: 4.",
+   "A cube has 6 faces."
+  ],
+  "answer": "A cube has 6 faces."
+ },
+ "pre-2": {
+  "goal": "We find: what shape the faces of a cube are.",
+  "steps": [
+   "Look at one face of the cube.",
+   "Count its sides: 4.",
+   "The 4 sides are the same length. The corners are right angles.",
+   "So the faces of a cube are squares."
+  ],
+  "why": "A shape with 4 equal sides and 4 right angles is a square.",
+  "say": [
+   "Every face of a cube",
+   "is a square."
+  ],
+  "answer": "The faces of a cube are squares."
+ },
+ "youdo-4": {
+  "goal": "We find: how many rectangles and triangles are in the net of a triangular prism.",
+  "steps": [
+   "Each shape in the net becomes one face of the prism.",
+   "Count the rectangle faces around the sides: 3.",
+   "Count the triangle faces at the ends: 2.",
+   "So the net has 3 rectangles and 2 triangles."
+  ],
+  "why": "A triangular prism has 3 rectangle faces and 2 triangle ends.",
+  "say": [
+   "3 rectangle faces",
+   "and 2 triangle ends.",
+   "3 rectangles, 2 triangles."
+  ],
+  "answer": "3 rectangles and 2 triangles."
  }
 }

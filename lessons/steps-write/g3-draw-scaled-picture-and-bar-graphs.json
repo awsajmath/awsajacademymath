@@ -1,0 +1,20 @@
+{
+ "youdo-4": {
+  "goal": "We find: how many circles Huda needs for 45 shells.",
+  "steps": [
+   "The key says 1 circle = 5 shells.",
+   "Count in 5s up to 45: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "Draw 1 circle for each 5 you say. That is 9 counts.",
+   "Check: 45 ÷ 5 = 9.",
+   "So Huda needs 9 circles."
+  ],
+  "why": "Each circle is 5 shells, so each count of 5 is 1 circle.",
+  "say": [
+   "1 circle is 5 shells.",
+   "I count in 5s to 45.",
+   "45 ÷ 5 = 9.",
+   "Huda needs 9 circles."
+  ],
+  "answer": "Huda needs 9 circles (45 ÷ 5 = 9)."
+ }
+}

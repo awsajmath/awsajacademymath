@@ -1,0 +1,56 @@
+{
+ "ido-0": {
+  "goal": "We find: how many faces, edges and vertices the cube has.",
+  "steps": [
+   "Dashed lines show the back. Count the hidden ones too.",
+   "Faces: top and bottom 2, around the sides 4. 2 + 4 = 6.",
+   "Edges: top 4, bottom 4, sides 4. 4 + 4 + 4 = 12.",
+   "Vertices: top 4, bottom 4. 4 + 4 = 8.",
+   "So the cube has 6 faces, 12 edges and 8 vertices."
+  ],
+  "why": "Counting in parts, hidden ones too, counts each face, edge and vertex once.",
+  "say": [
+   "I count the hidden ones too.",
+   "6 faces, 12 edges,",
+   "8 vertices."
+  ],
+  "answer": "6 faces, 12 edges, 8 vertices."
+ },
+ "ido-1": {
+  "goal": "We find: how many faces the rectangular prism has.",
+  "steps": [
+   "The faces are its flat sides. Dashed lines show the back.",
+   "Count the top and the bottom: 2.",
+   "Count the faces around the sides: 4.",
+   "2 + 4 = 6.",
+   "So the rectangular prism has 6 faces."
+  ],
+  "why": "We count the hidden faces too, so every face is counted once.",
+  "say": [
+   "I count the hidden faces too.",
+   "Top and bottom: 2.",
+   "Around the sides: 4.",
+   "It has 6 faces."
+  ],
+  "answer": "The rectangular prism has 6 faces."
+ },
+ "youdo-1": {
+  "goal": "We find: how many flat faces the cylinder has.",
+  "steps": [
+   "A cylinder has a curved surface and flat faces.",
+   "The curved surface is not a face. Count only flat faces.",
+   "Count the flat face on the top: 1.",
+   "Count the flat face on the bottom: 1.",
+   "1 + 1 = 2.",
+   "So the cylinder has 2 flat faces."
+  ],
+  "why": "Only the top and bottom circles are flat; the curved part is not a face.",
+  "say": [
+   "A curved surface",
+   "is not a face.",
+   "Top and bottom circles.",
+   "It has 2 flat faces."
+  ],
+  "answer": "The cylinder has 2 flat faces."
+ }
+}

@@ -92,5 +92,160 @@
   ],
   "answer": "B is longer: 8 cm.",
   "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "exit-0": {
+  "goal": "We find: how long the straw is in cm.",
+  "steps": [
+   "One end of the straw is lined up with 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "The other end is at 11. That is 11 jumps.",
+   "So the straw is 11 cm long."
+  ],
+  "why": "Each jump is 1 cm, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "The straw is 11 cm."
+  ],
+  "answer": "The straw is 11 cm long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how long the pencil is in cm.",
+  "steps": [
+   "One end of the pencil is lined up with 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "The other end is at 8. That is 8 jumps.",
+   "So the pencil is 8 cm long."
+  ],
+  "why": "Each jump is 1 cm, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "The pencil is 8 cm."
+  ],
+  "answer": "The pencil is 8 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: how many cubes long the cube train is.",
+  "steps": [
+   "The cubes start at one end of the cube train. There are no gaps.",
+   "Touch each cube once and count.",
+   "The last number we say is 6.",
+   "So the cube train is 6 cubes long."
+  ],
+  "why": "The cubes are the same size and touch, so each cube is 1 unit.",
+  "say": [
+   "No gaps between the cubes.",
+   "Touch each cube once.",
+   "It is 6 cubes long."
+  ],
+  "answer": "The cube train is 6 cubes long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how long the crayon is in cm.",
+  "steps": [
+   "One end of the crayon is lined up with 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "The other end is at 6. That is 6 jumps.",
+   "So the crayon is 6 cm long."
+  ],
+  "why": "Each jump is 1 cm, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "The crayon is 6 cm."
+  ],
+  "answer": "The crayon is 6 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: the length of the object to the nearest centimeter.",
+  "steps": [
+   "One end of the object is lined up with 0.",
+   "The other end is between 5 and 6.",
+   "The halfway mark is 5 and a half.",
+   "The end is before the halfway mark, so it is nearer to 5.",
+   "So the object is about 5 cm long."
+  ],
+  "why": "We pick the whole centimeter mark that the end is nearer to.",
+  "say": [
+   "The end is between 5 and 6.",
+   "Look at the halfway mark.",
+   "It is about 5 cm."
+  ],
+  "answer": "The object is about 5 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: how long the marker is in cm.",
+  "steps": [
+   "One end of the marker is lined up with 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "The other end is at 4. That is 4 jumps.",
+   "So the marker is 4 cm long."
+  ],
+  "why": "Each jump is 1 cm, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "The marker is 4 cm."
+  ],
+  "answer": "The marker is 4 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: how long the eraser is in cm.",
+  "steps": [
+   "One end of the eraser is lined up with 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "The other end is at 3. That is 3 jumps.",
+   "So the eraser is 3 cm long."
+  ],
+  "why": "Each jump is 1 cm, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "The eraser is 3 cm."
+  ],
+  "answer": "The eraser is 3 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how long the red ribbon is in cm.",
+  "steps": [
+   "One end of the red ribbon is lined up with 0.",
+   "Jump 1 cm at a time to the other end. Count the jumps.",
+   "The other end is at 9. That is 9 jumps.",
+   "So the red ribbon is 9 cm long."
+  ],
+  "why": "Each jump is 1 cm, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "The red ribbon is 9 cm."
+  ],
+  "answer": "The red ribbon is 9 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: the length of the glue stick to the nearest centimeter.",
+  "steps": [
+   "One end of the glue stick is lined up with 0.",
+   "The other end is between 7 and 8.",
+   "The halfway mark is 7 and a half.",
+   "The end is before the halfway mark, so it is nearer to 7.",
+   "So the glue stick is about 7 cm long."
+  ],
+  "why": "We pick the whole centimeter mark that the end is nearer to.",
+  "say": [
+   "The end is between 7 and 8.",
+   "Look at the halfway mark.",
+   "It is about 7 cm."
+  ],
+  "answer": "The glue stick is about 7 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

@@ -13,5 +13,169 @@
    "It is 40 dirhams."
   ],
   "answer": "The total is 40 dirhams."
+ },
+ "exit-1": {
+  "goal": "We find: how many spoons are 7 inches long.",
+  "steps": [
+   "Each X is 1 of the spoons.",
+   "Find 7 on the number line.",
+   "Touch each X above 7 and count: 1, 2.",
+   "So 2 spoons are 7 inches long."
+  ],
+  "why": "Each X is 1 of the spoons, so the Xs above 7 show how many are 7 inches.",
+  "say": [
+   "Each X is",
+   "one of the spoons.",
+   "2 spoons are 7 inches long."
+  ],
+  "answer": "2 spoons are 7 inches long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many pencils are 6 inches long.",
+  "steps": [
+   "Each X is 1 of the pencils.",
+   "Find 6 on the number line.",
+   "Touch each X above 6 and count: 1, 2, 3.",
+   "So 3 pencils are 6 inches long."
+  ],
+  "why": "Each X is 1 of the pencils, so the Xs above 6 show how many are 6 inches.",
+  "say": [
+   "Each X is",
+   "one of the pencils.",
+   "3 pencils are 6 inches long."
+  ],
+  "answer": "3 pencils are 6 inches long."
+ },
+ "wedo-1": {
+  "goal": "We find: how many ribbons are 5 inches long.",
+  "steps": [
+   "Each X is 1 of the ribbons.",
+   "Find 5 on the number line.",
+   "Touch each X above 5 and count: 1, 2.",
+   "So 2 ribbons are 5 inches long."
+  ],
+  "why": "Each X is 1 of the ribbons, so the Xs above 5 show how many are 5 inches.",
+  "say": [
+   "Each X is",
+   "one of the ribbons.",
+   "2 ribbons are 5 inches long."
+  ],
+  "answer": "2 ribbons are 5 inches long."
+ },
+ "youdo-0": {
+  "goal": "We find: how many crayons are 5 inches long.",
+  "steps": [
+   "Each X is 1 of the crayons.",
+   "Find 5 on the number line.",
+   "Touch each X above 5 and count: 1, 2, 3.",
+   "So 3 crayons are 5 inches long."
+  ],
+  "why": "Each X is 1 of the crayons, so the Xs above 5 show how many are 5 inches.",
+  "say": [
+   "Each X is",
+   "one of the crayons.",
+   "3 crayons are 5 inches long."
+  ],
+  "answer": "3 crayons are 5 inches long."
+ },
+ "youdo-2": {
+  "goal": "We find: how many sticks are 6 inches long.",
+  "steps": [
+   "Each X is 1 of the sticks.",
+   "Find 6 on the number line.",
+   "Touch each X above 6 and count: 1, 2.",
+   "So 2 sticks are 6 inches long."
+  ],
+  "why": "Each X is 1 of the sticks, so the Xs above 6 show how many are 6 inches.",
+  "say": [
+   "Each X is",
+   "one of the sticks.",
+   "2 sticks are 6 inches long."
+  ],
+  "answer": "2 sticks are 6 inches long."
+ },
+ "ido-2": {
+  "goal": "We find: which ribbon length has the most Xs.",
+  "steps": [
+   "Each X is 1 ribbon. Look at the stacks of Xs.",
+   "Find the tallest stack. It has 4 Xs.",
+   "Look at the number under it: 8.",
+   "So 8 inches has the most Xs."
+  ],
+  "why": "The tallest stack has the most Xs, so most ribbons have that length.",
+  "say": [
+   "The tallest stack",
+   "has the most Xs.",
+   "Most ribbons are 8 inches."
+  ],
+  "answer": "8 inches (4 ribbons)."
+ },
+ "youdo-4": {
+  "goal": "We find: which length has the most Xs.",
+  "steps": [
+   "Each X is 1 thing. Look at the stacks of Xs.",
+   "Find the tallest stack. It has 4 Xs.",
+   "Look at the number under it: 4.",
+   "So 4 inches has the most Xs."
+  ],
+  "why": "The tallest stack has the most Xs; we write the length under it, not the count.",
+  "say": [
+   "The tallest stack",
+   "has the most Xs.",
+   "4 inches has the most Xs."
+  ],
+  "answer": "4 inches."
+ },
+ "wedo-2": {
+  "goal": "We find: how many leaves in all.",
+  "steps": [
+   "Each X is 1 of the leaves.",
+   "Count the Xs above each number: 1, 2, 3 and 1.",
+   "1 + 2 = 3. 3 + 3 = 6. 6 + 1 = 7.",
+   "So 1 + 2 + 3 + 1 = 7 leaves."
+  ],
+  "why": "Every X is one leaf, so all the Xs together are all the leaves.",
+  "say": [
+   "All the Xs",
+   "are all the leaves.",
+   "Add the stacks: 7.",
+   "There are 7 leaves."
+  ],
+  "answer": "7 leaves."
+ },
+ "youdo-6": {
+  "goal": "We find: how many more pencils are 7 inches than 5 inches.",
+  "steps": [
+   "Find 7 and 5 on the number line.",
+   "Count the Xs: 7 has 3 and 5 has 1.",
+   "3 − 1 = 2.",
+   "So 2 more pencils are 7 inches than 5 inches."
+  ],
+  "why": "Each X is one pencil, so the difference between the stacks tells how many more.",
+  "say": [
+   "I count each stack.",
+   "7 has 3. 5 has 1.",
+   "3 − 1 = 2.",
+   "2 more pencils."
+  ],
+  "answer": "2 more (3 − 1 = 2)."
+ },
+ "youdo-7": {
+  "goal": "We find: how many objects are longer than 5 inches.",
+  "steps": [
+   "Longer than 5 means the numbers to the right of 5.",
+   "Those are 6, 7 and 8. Do not count 5.",
+   "Count the Xs: 6 has 1, 7 has 2 and 8 has 1.",
+   "So 1 + 2 + 1 = 4 objects are longer than 5 inches."
+  ],
+  "why": "Longer than 5 is to the right of 5 on the number line, so we count only those Xs.",
+  "say": [
+   "Longer than 5",
+   "is to the right of 5.",
+   "1 + 2 + 1 = 4.",
+   "4 objects are longer."
+  ],
+  "answer": "4 objects (6, 7, 7, 8)."
  }
 }

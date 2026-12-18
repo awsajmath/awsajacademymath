@@ -71,5 +71,37 @@
    "346."
   ],
   "answer": "300 + 40 + 6 = 346."
+ },
+ "pre-0": {
+  "goal": "We find: how long the crayon is.",
+  "steps": [
+   "The crayon starts at 0.",
+   "Jump 1 cm at a time to the end: 4 jumps.",
+   "So the crayon is 4 cm long."
+  ],
+  "why": "Each jump is 1 cm, and we started at 0, so 4 jumps is 4 cm.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 cm at a time.",
+   "It is 4 cm long."
+  ],
+  "answer": "The crayon is 4 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: how long the pencil is.",
+  "steps": [
+   "The pencil starts at 0.",
+   "Jump 1 inch at a time to the end: 5 jumps.",
+   "So the pencil is 5 inches long."
+  ],
+  "why": "Each jump is 1 inch, and we started at 0, so 5 jumps is 5 inches.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 inch at a time.",
+   "It is 5 inches long."
+  ],
+  "answer": "The pencil is 5 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

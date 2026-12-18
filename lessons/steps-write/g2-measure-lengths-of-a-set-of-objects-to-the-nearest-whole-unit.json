@@ -29,5 +29,221 @@
    "It is 30 dirhams."
   ],
   "answer": "The total is 30 dirhams."
+ },
+ "exit-0": {
+  "goal": "We find: the length of the ribbon to the nearest inch.",
+  "steps": [
+   "One end of the ribbon is lined up with 0.",
+   "The other end is between 6 and 7.",
+   "The halfway mark is 6 and a half.",
+   "The end is before the halfway mark, so it is nearer to 6.",
+   "So the ribbon is about 6 inches long."
+  ],
+  "why": "We pick the whole inch mark that the end is nearer to.",
+  "say": [
+   "The end is between 6 and 7.",
+   "Look at the halfway mark.",
+   "It is about 6 inches."
+  ],
+  "answer": "The ribbon is about 6 inches long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the length of the crayon to the nearest centimeter.",
+  "steps": [
+   "One end of the crayon is lined up with 0.",
+   "The other end is between 8 and 9.",
+   "The halfway mark is 8 and a half.",
+   "The end is past the halfway mark, so it is nearer to 9.",
+   "So the crayon is about 9 cm long."
+  ],
+  "why": "We pick the whole centimeter mark that the end is nearer to.",
+  "say": [
+   "The end is between 8 and 9.",
+   "Look at the halfway mark.",
+   "It is about 9 cm."
+  ],
+  "answer": "The crayon is about 9 cm long.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the length of the pencil to the nearest inch.",
+  "steps": [
+   "One end of the pencil is lined up with 0.",
+   "The other end is between 5 and 6.",
+   "The halfway mark is 5 and a half.",
+   "The end is before the halfway mark, so it is nearer to 5.",
+   "So the pencil is about 5 inches long."
+  ],
+  "why": "We pick the whole inch mark that the end is nearer to.",
+  "say": [
+   "The end is between 5 and 6.",
+   "Look at the halfway mark.",
+   "It is about 5 inches."
+  ],
+  "answer": "The pencil is about 5 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the length of the crayon to the nearest centimeter.",
+  "steps": [
+   "One end of the crayon is lined up with 0.",
+   "The other end is between 7 and 8.",
+   "The halfway mark is 7 and a half.",
+   "The end is past the halfway mark, so it is nearer to 8.",
+   "So the crayon is about 8 cm long."
+  ],
+  "why": "We pick the whole centimeter mark that the end is nearer to.",
+  "say": [
+   "The end is between 7 and 8.",
+   "Look at the halfway mark.",
+   "It is about 8 cm."
+  ],
+  "answer": "The crayon is about 8 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: how long the pencil is in inches.",
+  "steps": [
+   "One end of the pencil is lined up with 0.",
+   "Jump 1 inch at a time to the other end. Count the jumps.",
+   "The other end is at 4. That is 4 jumps.",
+   "So the pencil is 4 inches long."
+  ],
+  "why": "Each jump is 1 inch, so the number of jumps from 0 is the length.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 inch at a time.",
+   "The pencil is 4 inches."
+  ],
+  "answer": "The pencil is 4 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the length of the marker to the nearest inch.",
+  "steps": [
+   "One end of the marker is lined up with 0.",
+   "The other end is between 4 and 5.",
+   "The halfway mark is 4 and a half.",
+   "The end is past the halfway mark, so it is nearer to 5.",
+   "So the marker is about 5 inches long."
+  ],
+  "why": "We pick the whole inch mark that the end is nearer to.",
+  "say": [
+   "The end is between 4 and 5.",
+   "Look at the halfway mark.",
+   "It is about 5 inches."
+  ],
+  "answer": "The marker is about 5 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the length of the ribbon to the nearest centimeter.",
+  "steps": [
+   "One end of the ribbon is lined up with 0.",
+   "The other end is between 9 and 10.",
+   "The halfway mark is 9 and a half.",
+   "The end is before the halfway mark, so it is nearer to 9.",
+   "So the ribbon is about 9 cm long."
+  ],
+  "why": "We pick the whole centimeter mark that the end is nearer to.",
+  "say": [
+   "The end is between 9 and 10.",
+   "Look at the halfway mark.",
+   "It is about 9 cm."
+  ],
+  "answer": "The ribbon is about 9 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the length of the crayon to the nearest inch.",
+  "steps": [
+   "One end of the crayon is lined up with 0.",
+   "The other end is between 3 and 4.",
+   "The halfway mark is 3 and a half.",
+   "The end is before the halfway mark, so it is nearer to 3.",
+   "So the crayon is about 3 inches long."
+  ],
+  "why": "We pick the whole inch mark that the end is nearer to.",
+  "say": [
+   "The end is between 3 and 4.",
+   "Look at the halfway mark.",
+   "It is about 3 inches."
+  ],
+  "answer": "The crayon is about 3 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the length of the stick to the nearest centimeter.",
+  "steps": [
+   "One end of the stick is lined up with 0.",
+   "The other end is between 6 and 7.",
+   "The halfway mark is 6 and a half.",
+   "The end is before the halfway mark, so it is nearer to 6.",
+   "So the stick is about 6 cm long."
+  ],
+  "why": "We pick the whole centimeter mark that the end is nearer to.",
+  "say": [
+   "The end is between 6 and 7.",
+   "Look at the halfway mark.",
+   "It is about 6 cm."
+  ],
+  "answer": "The stick is about 6 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the length of the straw to the nearest inch.",
+  "steps": [
+   "One end of the straw is lined up with 0.",
+   "The other end is between 4 and 5.",
+   "The halfway mark is 4 and a half.",
+   "The end is past the halfway mark, so it is nearer to 5.",
+   "So the straw is about 5 inches long."
+  ],
+  "why": "We pick the whole inch mark that the end is nearer to.",
+  "say": [
+   "The end is between 4 and 5.",
+   "Look at the halfway mark.",
+   "It is about 5 inches."
+  ],
+  "answer": "The straw is about 5 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the length of the glue stick to the nearest centimeter.",
+  "steps": [
+   "One end of the glue stick is lined up with 0.",
+   "The other end is between 7 and 8.",
+   "The halfway mark is 7 and a half.",
+   "The end is before the halfway mark, so it is nearer to 7.",
+   "So the glue stick is about 7 cm long."
+  ],
+  "why": "We pick the whole centimeter mark that the end is nearer to.",
+  "say": [
+   "The end is between 7 and 8.",
+   "Look at the halfway mark.",
+   "It is about 7 cm."
+  ],
+  "answer": "The glue stick is about 7 cm long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We find: the length of the pencil to the nearest inch.",
+  "steps": [
+   "The pencil starts at 2, not 0.",
+   "The other end is between 6 and 7.",
+   "The halfway mark is 6 and a half.",
+   "The end is before the halfway mark, so it is nearer to 6.",
+   "Take away the start: 6 − 2 = 4.",
+   "So the pencil is about 4 inches long."
+  ],
+  "why": "We pick the whole inch mark that the end is nearer to.",
+  "say": [
+   "The end is between 6 and 7.",
+   "Look at the halfway mark.",
+   "It is about 4 inches."
+  ],
+  "answer": "The pencil is about 4 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

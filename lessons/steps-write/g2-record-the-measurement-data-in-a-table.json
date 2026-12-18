@@ -13,5 +13,21 @@
    "It is 31 dirhams."
   ],
   "answer": "The total is 31 dirhams."
+ },
+ "pre-1": {
+  "goal": "We find: how long the crayon is.",
+  "steps": [
+   "The crayon starts at 0.",
+   "Jump 1 inch at a time to the end: 3 jumps.",
+   "So the crayon is 3 inches long."
+  ],
+  "why": "Each jump is 1 inch, and we started at 0, so 3 jumps is 3 inches.",
+  "say": [
+   "Start at 0.",
+   "Jump 1 inch at a time.",
+   "It is 3 inches long."
+  ],
+  "answer": "The crayon is 3 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

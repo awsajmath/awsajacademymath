@@ -14,5 +14,58 @@
    "It is 35 minutes."
   ],
   "answer": "From 9:15 to 9:50 is 35 minutes."
+ },
+ "youdo-0": {
+  "goal": "We find: how many crayons are 3 inches long.",
+  "steps": [
+   "Each X is 1 of the crayons.",
+   "Find 3 on the number line.",
+   "Touch each X above 3 and count: 1, 2, 3, 4.",
+   "So 4 crayons are 3 inches long."
+  ],
+  "why": "Each X is 1 of the crayons, so the Xs above 3 show how many are 3 inches long.",
+  "say": [
+   "Each X is 1 thing.",
+   "Count the Xs above 3.",
+   "There are 4."
+  ],
+  "answer": "4 crayons are 3 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the length of the ribbon to the nearest half inch.",
+  "steps": [
+   "Each inch has 2 equal parts. Each small step is 1/2 inch.",
+   "The ribbon starts at 0.",
+   "The last whole inch before the end is 3.",
+   "Count the small steps after 3: 1 step is 1/2 inch.",
+   "So the ribbon is 3 1/2 inches long."
+  ],
+  "why": "We count the whole inches first, then the 1/2 inch steps after the last whole inch.",
+  "say": [
+   "Whole inches first,",
+   "then the 1/2 steps.",
+   "It is 3 1/2 inches."
+  ],
+  "answer": "The ribbon is 3 1/2 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the length of the pencil to the nearest quarter inch.",
+  "steps": [
+   "Each inch has 4 equal parts. Each small step is 1/4 inch.",
+   "The pencil starts at 0.",
+   "The last whole inch before the end is 2.",
+   "Count the small steps after 2: 1, 2, 3. That is 3/4 inch.",
+   "So the pencil is 2 3/4 inches long."
+  ],
+  "why": "We count the whole inches first, then the 1/4 inch steps after the last whole inch.",
+  "say": [
+   "Whole inches first,",
+   "then the 1/4 steps.",
+   "It is 2 3/4 inches."
+  ],
+  "answer": "The pencil is 2 3/4 inches long.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

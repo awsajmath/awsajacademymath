@@ -47,5 +47,73 @@
    "14 − 8 = 6."
   ],
   "answer": "14 − 8 = 6."
+ },
+ "pre-0": {
+  "goal": "We find: how many tally marks there are.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There are 2 gates and 2 single marks.",
+   "Count the gates in 5s, then the ones: 5, 10, 11, 12.",
+   "So there are 12 tally marks."
+  ],
+  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "say": [
+   "A gate is 5 marks.",
+   "Count gates in 5s, then 1s.",
+   "5, 10, 11, 12."
+  ],
+  "answer": "There are 12 tally marks."
+ },
+ "warm-1": {
+  "goal": "We find: how many tally marks there are.",
+  "steps": [
+   "Each gate is 5 marks: 4 marks and 1 across.",
+   "There is 1 gate and 2 single marks.",
+   "Count the gates in 5s, then the ones: 5, 6, 7.",
+   "So there are 7 tally marks."
+  ],
+  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "say": [
+   "A gate is 5 marks.",
+   "Count gates in 5s, then 1s.",
+   "5, 6, 7."
+  ],
+  "answer": "There are 7 tally marks."
+ },
+ "ido-1": {
+  "goal": "We find: the total for each row of tally marks.",
+  "steps": [
+   "Each gate is 5 marks. Count gates in 5s, then single marks.",
+   "Sun: 5, 6, 7, 8, 9. Sun is 9.",
+   "Rain: 5, 6, 7, 8. Rain is 8.",
+   "Cloud: 5, 10, 11, 12, 13, 14. Cloud is 14.",
+   "So sun is 9, rain is 8 and cloud is 14."
+  ],
+  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "say": [
+   "A gate is 5 marks.",
+   "Count gates, then the ones.",
+   "Sun 9, rain 8,",
+   "cloud 14."
+  ],
+  "answer": "Sun 9, rain 8, cloud 14."
+ },
+ "youdo-5": {
+  "goal": "We find: the total for each row of tally marks.",
+  "steps": [
+   "Each gate is 5 marks. Count gates in 5s, then single marks.",
+   "Red: 5, 6. Red is 6.",
+   "Blue: 5, 10, 11. Blue is 11.",
+   "Green: 1, 2, 3. Green is 3.",
+   "So red is 6, blue is 11 and green is 3."
+  ],
+  "why": "Each gate is 5, so we count the gates in 5s and then the single marks.",
+  "say": [
+   "A gate is 5 marks.",
+   "Count gates, then the ones.",
+   "Red 6, blue 11,",
+   "green 3."
+  ],
+  "answer": "Red 6, blue 11, green 3."
  }
 }
