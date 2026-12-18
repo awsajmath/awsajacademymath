@@ -59,7 +59,16 @@ LN_LEADS = (r"(?:Complete\.(?: What do you notice\?| Then explain (?:how|why) [a
             r"|Share \d+ into \d+ rows\. Draw the counters\.|Draw the counters after × 10\. Complete\.|Double it twice to find \d+ × \d+\.|Double, then double again\."
             r"|\d+ ÷ \d+\. Choose how to split \d+\.|Choose the best method: \d+ × \d+ × \d+|Explain how \d+ × \d+ helps you find \d+ × \d+\."
             r"|Tiny says: “\d+ × \d+ = \d+\.” Explain why Tiny is wrong\. Use \d+ × \d+\.)")
+LN_EX = r"[\d,.]+(?: [×÷+−] [\d,.]+)+"
+LN_SENT = LN_EX + r" = (?:" + LN_EX + r"|[\d,.]+)"
+TF_LEADS = r"(?:Circle True or False(?: for each one)?\.|True or [Ff]alse\? Circle(?: one)?\.|Is it true or false\? Circle\.)"
+PK_LEADS = (r"(?:(?:Do not work it out\. )?(?:" + LN_SENT + r"\. )?(?:Which is|What is) " + LN_EX + r"\? Circle(?: it| the answer)?\.|Find " + LN_EX + r"\. Circle the answer\."
+            r"|Circle the answer to " + LN_EX + r"\.|" + LN_EX + r" = \? Circle the answer\.|Which is equal to " + LN_EX + r"\? Circle it\.)")
 LINES_RULES = [
+ {"type": "multdiv_tfrows", "grades": "G2 G3 G4 G5", "note": "round 4b: True or False for each number sentence (rows), or one sentence",
+  "pattern": r"^(?=.*[×÷])(?:" + TF_LEADS + r" \| (?:" + LN_SENT + r" True False ?){1,4}|Is " + LN_SENT + r"\? Circle True or False\. \| True False|True or false\? " + LN_SENT + r" \| True False)$"},
+ {"type": "multdiv_pick", "grades": "G2 G3 G4 G5", "note": "round 4b: circle the answer (lettered or in place)",
+  "pattern": r"^(?=.*[×÷])(?:\| " + LN_EX + r" = \? Circle\.(?: [\d,.]+){3,4}|" + PK_LEADS + r" \| (?:(?:[a-d]\) [\d,.]+ ?){3,4}|[\d,.]+(?: [\d,.]+){2,3}))$"},
  {"type": "multdiv_lines", "grades": "G1 G2 G3 G4 G5", "note": "round 4b: number lines with boxes (chains, fact families, known facts, × and ÷ by 10, 100, 1,000); last, after every other rule",
   "pattern": r"^(?:" + LN_LEADS + r" )?\| (?!(?:[\d,]+ [×÷] 1|1 × [\d,]+) =$)(?=[^|]*[×÷])(?=[^|]*(?:[×÷+−=] [×÷+−=]|=$)|[×÷=])(?:" + LN_NUM + r"|[×÷+−=])(?: (?:" + LN_NUM + r"|[×÷+−=]))*$"},
 ]

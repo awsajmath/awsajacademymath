@@ -199,3 +199,42 @@ module.exports = { strand: 'multdiv4', solve, params, pages, names: ['Tiny'] };
     { tpl: 'd ÷ b = B / d ÷ a = B', cls: 'a:1:0,b:1:0,c:3:0,d:3:1', cons: 'a*b=c;c*10=d', lead: 'Use {a} × {b} = {c}.', blk: 'ii', c: 0, grades: ['G5'] }];
   module.exports.pages.push([[{ type: 'multdiv_lines', params: { grade: 'G4', tpl: 'a ÷ 10 = B / b ÷ 100 = B / c ÷ 1000 = B', cls: 'a:3:1,b:3:2,c:3:3', cons: 'a*10=b;a*100=c;b*10=c', lead: 'Complete.', blk: 'iii', c: 0 } }], { count: 6, level: 'mixed' }]);
 }
+
+// ---- round 4b: multdiv_tfrows and multdiv_pick (read the sentences or the question, work them out)
+{
+  const ev = (s) => { // "6 × 24" or "4,500 − 99": × ÷ first
+    const t = s.trim().split(' ').map((x) => (/^[×÷+−]$/.test(x) ? x : N(x)));
+    const terms = []; const ops = []; let cur = t[0];
+    for (let j = 1; j < t.length; j += 2) { const o = t[j], x = t[j + 1]; if (o === '×') cur *= x; else if (o === '÷') cur /= x; else { terms.push(cur); ops.push(o); cur = x; } }
+    terms.push(cur); let v = terms[0]; ops.forEach((o, k) => { v = o === '+' ? v + terms[k + 1] : v - terms[k + 1]; }); return v;
+  };
+  const near = (a, b) => Math.abs(a - b) < 1e-7 * Math.max(1, Math.abs(b));
+  const lv = (x) => { let s = String(+(+x).toFixed(6)).replace('.', '').replace(/^0+/, '').replace(/0+$/, ''); const m = +s; return m <= 1 ? -1 : m <= 5 ? 0 : m <= 9 ? 1 : m <= 12 ? 2 : m <= 99 ? 3 : m <= 999 ? 4 : m <= 9999 ? 5 : 6; };
+  const score = (txt) => [Math.max(-1, ...(String(txt).match(/\d[\d,]*(?:\.\d+)?/g) || []).map((x) => lv(N(x))))];
+  const truth = (sn) => { const [l, r] = sn.split(' = '); return near(ev(l), ev(r)); };
+  module.exports.solve.multdiv_tfrows = function (p, H) {
+    if (p.choices.style === 'rows') {
+      const ts = p.choices.rows.map((r) => truth(r.text));
+      ts.forEach((t, i) => H.ok(p.choices.rows[i].right === (t ? 0 : 1), 'multdiv_tfrows: each line right'));
+      return { answer: ts.map((t) => (t ? 'True' : 'False')), score: score(p.choices.rows.map((r) => r.text).join(' ')) };
+    }
+    const t = truth(p.frame);
+    return { answer: [t ? 'True' : 'False'], right: t ? 0 : 1, score: score(p.frame) };
+  };
+  const show = (x, H) => { const r = +x.toFixed(6); if (Number.isInteger(r)) return H.fmt(r); const [i, d] = String(r).split('.'); return H.fmt(+i) + '.' + d; };
+  module.exports.solve.multdiv_pick = function (p, H) {
+    const pr = String(p.prompt), ex = [...pr.matchAll(/[\d,.]*\d(?: [×÷+−] [\d,.]*\d)+/g)].filter((m) => !/^ = [\d,]/.test(pr.slice(m.index + m[0].length)));
+    H.ok(ex.length > 0, 'multdiv_pick: the question has a calculation');
+    const A = show(ev(ex[ex.length - 1][0]), H), it = p.choices.items;
+    H.ok(it.filter((x) => x === A).length === 1, 'multdiv_pick: exactly one choice is the answer');
+    const right = it.indexOf(A);
+    return { answer: [p.choices.style === 'circle' ? A : 'ABCD'[right]], right, score: score(pr) };
+  };
+  module.exports.params.multdiv_tfrows = [{},
+    { tpl: 'c × b = e / 10 × b + a × b = f / d × b = g', cls: 'a:0:0,b:0:0,c:1:0,d:3:0,e:3:0,f:3:0,g:1:1', cons: 'a+1=b;1+1=a;10-2=c', lead: 'Circle True or False for each one.', tf: 'TTF', off: '0:0,1:0,2:-3', c: 0, grades: ['G3'] },
+    { tpl: 'a × c × b = b × c × a', cls: 'a:0:0,b:0:0,c:1:0', cons: '2*a=b', lead: 'Circle True or False.', tf: 'T', off: '', c: 0, grades: ['G3'] }];
+  module.exports.params.multdiv_pick = [{},
+    { tpl: 'c × a = d / c × b = B', cls: 'a:0:0,b:1:0,c:1:0,d:3:0', cons: '2*a=b;a*c=d', lead: '{c} × {a} = {d}. Which is {c} × {b}? Circle.', blk: 'i3', dis: '-36,v:a:1,cat', at: 2, let: 1, c: 0, grades: ['G3'] },
+    { tpl: 'b ÷ a = B', cls: 'a:0:1,b:3:3', cons: '', lead: '{b} ÷ {a} = ? Circle the answer.', blk: 'i3', dis: 'p:-1,p:1,op', at: 1, let: 1, c: 0, grades: ['G5'] },
+    { tpl: 'a × 100 = B', cls: 'a:3:-1', cons: '', lead: '', blk: 'i3', dis: 'p:-1,p:1', at: 1, let: 0, c: 0, grades: ['G5'] }];
+}

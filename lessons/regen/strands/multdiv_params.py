@@ -683,13 +683,8 @@ LINES_LEADS = re.compile(r"^(?:Complete\.|Work out\.|Find the missing numbers?\.
                          r"Complete the multiplication\.|Use the array\. Complete\.|Use factors\. Complete\.|Write the multiplications for the arrays\.)?")
 
 
-def _lines(text):
-    head, frame = (text.split("|", 1) + [""])[:2]
-    head = head.strip()
-    got = _parse5(frame)
-    if not got:
-        return {}
-    lines, (boxes, kinds) = got
+def _model5(lines, head):
+    """The lesson's numbers as letters (a, b ... smallest first), their sizes, the links between them and the lead."""
     nums = [t for segs in lines for s in segs for t in s if not isinstance(t, str)]
     hn = [_F(x.replace(",", "")) for x in re.findall(_NUM5, head)]
     two = bool(re.search(r"\b(?:[Dd]ouble|[Hh]alve|[Hh]alf|twice)\b", head))
@@ -701,9 +696,9 @@ def _lines(text):
         lv, e = _lvl5(x)
         return lv is None
     vs = sorted({x for x in nums + hn if not const(x)})
-    if len(vs) > 7:
-        return {}
-    name = {x: "abcdefg"[i] for i, x in enumerate(vs)}
+    if len(vs) > 10:
+        return None
+    name = {x: "abcdefghij"[i] for i, x in enumerate(vs)}
 
     def nm(x):
         return name.get(x) or _dstr5(x)
@@ -736,13 +731,169 @@ def _lines(text):
             if x >= 10 and z - x in (1, 2, 3) and name[z] not in made:
                 cons.append("%s+%d=%s" % (name[x], z - x, name[z]))
                 made.add(name[z])
-    for x in vs:  # 9 × 5 next to 10 × 5: one less than 10
+    for x in vs:  # 9 × 5 next to 10 × 5: one less than 10; 99 and 999 are always one less than 100 and 1,000
         for p in (10, 100, 1000):
-            if 0 < p - x <= 2 and name[x] not in made and _F(p) in set(nums + hn):
+            if 0 < p - x <= 2 and name[x] not in made and (_F(p) in set(nums + hn) or p >= 100):
                 cons.append("%d-%d=%s" % (p, p - x, name[x]))
                 made.add(name[x])
+    return {"tpl": tpl, "cls": ",".join(cls), "cons": ";".join(cons), "lead": lead, "name": name, "nm": nm}
+
+
+def _lines(text):
+    head, frame = (text.split("|", 1) + [""])[:2]
+    head = head.strip()
+    got = _parse5(frame)
+    if not got:
+        return {}
+    lines, (boxes, kinds) = got
+    M = _model5(lines, head)
+    if not M:
+        return {}
     blk = ",".join(("i" if b.denominator == 1 else "d") + str(-1 if b == 0 or _lvl5(b)[0] is None else _lvl5(b)[0]) for b in boxes)
-    return {"tpl": tpl, "cls": ",".join(cls), "cons": ";".join(cons), "lead": lead, "blk": blk, "c": 0}
+    return {"tpl": M["tpl"], "cls": M["cls"], "cons": M["cons"], "lead": M["lead"], "blk": blk, "c": 0}
 
 
 ROUND3["multdiv_lines"] = _lines
+
+
+def _side5(s):
+    t = _tok5(s)
+    if not t or "=" in t or isinstance(t[0], str) or isinstance(t[-1], str):
+        return None
+    if any(isinstance(a, str) == isinstance(b, str) for a, b in zip(t, t[1:])):
+        return None
+    return t
+
+
+def _tfrows(text):
+    """True or False for each number sentence: rows "left = right True False", or one sentence in the words."""
+    head, frame = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    sents, lead = [], head
+    if "True False" in frame and frame.replace("True False", "").strip():
+        parts = [x.strip() for x in frame.split("True False")]
+        if parts[-1]:
+            return {}
+        sents = parts[:-1]
+    else:
+        m = re.match(r"^(?:Is (.+?)\? Circle True or False\.|True or false\? (.+?)|Is it true or false\? Circle\. \| (.+))$", head)
+        if not m or frame not in ("True False", ""):
+            return {}
+        sents = [next(g for g in m.groups() if g)]
+        lead = "Circle True or False."
+    rows = []
+    for sn in sents:
+        if sn.count(" = ") != 1:
+            return {}
+        l, r = [_side5(x) for x in sn.split(" = ")]
+        if not l or not r:
+            return {}
+        rows.append([l, r])
+    if not 1 <= len(rows) <= 4:
+        return {}
+    M = _model5(rows, lead if lead != head or len(rows) > 1 else head)
+    if not M:
+        return {}
+    tf, off, set_ = "", [], set()
+    allnums = [t for row in rows for side in row for t in side if not isinstance(t, str)] + [_F(x.replace(",", "")) for x in re.findall(_NUM5, M["lead"])]
+    once = {x for x in allnums if allnums.count(x) == 1}
+    for i, (l, r) in enumerate(rows):
+        a, b = _ev5(l), _ev5(r)
+        if a is None or b is None:
+            return {}
+        tf += "T" if a == b else "F"
+        # a side that is one number is set from the other side (the lesson's own gap: 0 when true, 32 is 36 − 4)
+        if len(r) == 1 and r[0] in M["name"] and r[0] in once and len(l) > 1:
+            k, x = r[0] - a, r[0]
+        elif len(l) == 1 and l[0] in M["name"] and l[0] in once and len(r) > 1:
+            k, x = l[0] - b, l[0]
+        else:
+            continue
+        set_.add(x)
+        off.append("%d:%s" % (i, ("-" if k < 0 else "") + _dstr5(abs(k))))
+    gone = {M["name"][x] for x in set_}
+    M["cons"] = ";".join(c for c in M["cons"].split(";") if c and not (set(re.findall(r"[a-j]", c)) & gone))
+    if "{" in M["lead"] and len(rows) == 1 and lead == "Circle True or False.":
+        M["lead"] = lead
+    return {"tpl": M["tpl"], "cls": M["cls"], "cons": M["cons"], "lead": M["lead"], "tf": tf, "off": ",".join(off), "c": 0}
+
+
+_EXPR5 = _NUM5.join(["(?:", r")(?: [×÷+−] (?:", "))+"])
+
+
+def _pick(text):
+    """Circle the answer: the question's expression, a known fact in the words, the choices (a) b) c) or bare numbers)."""
+    head, frame = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    m = re.match(r"^(" + _EXPR5 + r") = \? Circle\.((?: (?:" + _NUM5 + r")){3,4})$", frame)
+    if m and not head:
+        q, opts, let, lead = m.group(1), m.group(2).split(), 0, ""
+    else:
+        lt = re.findall(r"(?:^| )[a-d]\) (" + _NUM5 + r")(?= [a-d]\)|$)", frame)
+        bare = frame.split() if re.fullmatch(r"(?:" + _NUM5 + r")(?: (?:" + _NUM5 + r")){2,3}", frame) else []
+        opts, let = (lt, 1) if len(lt) >= 3 else (bare, 0)
+        if not opts:
+            return {}
+        exprs = [x for x in re.finditer(_EXPR5, head) if not re.match(r" = " + _NUM5, head[x.end():])]
+        if not exprs:
+            return {}
+        q, lead = exprs[-1].group(0), head
+    qt = _side5(q)
+    if not qt:
+        return {}
+    facts = []
+    for f in re.finditer("(" + _EXPR5 + r") = (" + _NUM5 + ")", head):
+        l, r = _side5(f.group(1)), _side5(f.group(2))
+        if l and r and _ev5(l) == _ev5(r):
+            facts.append([l, r])
+    lines = facts + [[qt, ["B"]]]
+    A = _ev5(qt)
+    vals = [_F(o.replace(",", "")) for o in opts]
+    if A is None or vals.count(A) != 1 or len(set(vals)) != len(vals):
+        return {}
+    M = _model5(lines, lead)
+    if not M:
+        return {}
+    name = M["name"]
+    dis = []
+    for v in vals:
+        if v == A:
+            continue
+        code = None
+        for k in (1, -1, 2, -2, 3, -3, 4, -4):
+            if v == A * _F(10) ** k:
+                code = "p:%d" % k
+                break
+        ops = [t for t in qt if not isinstance(t, str)]
+        for k in (2, 3, 4):
+            if code is None and v == A * k:
+                code = "x:%d" % k
+            if code is None and v * k == A:
+                code = "q:%d" % k
+        if code is None and v.denominator == 1 and A.denominator == 1 and A >= 10 and str(v.numerator) == str(A.numerator)[::-1]:
+            code = "rev"
+        if code is None and len(ops) == 2:
+            a, b = ops
+            for c, w in (("sum", a + b), ("dif", abs(a - b)), ("op", a * b if "÷" in qt else (a / b if b else None)),
+                         ("cat", _F(_dstr5(a) + _dstr5(b)) if a.denominator == b.denominator == 1 else None)):
+                if w is not None and v == w:
+                    code = c
+                    break
+        if code is None:
+            for x, n in sorted(name.items()):
+                for k in range(-3, 4):
+                    if v == x * _F(10) ** k:
+                        code = "v:%s:%d" % (n, k)
+                        break
+                if code:
+                    break
+        if code is None:
+            d = v - A
+            hit = [n for x, n in sorted(name.items()) if x == abs(d)]
+            code = ("+" if d > 0 else "-") + (hit[0] if hit else _dstr5(abs(d)))
+        dis.append(code)
+    lv = _lvl5(A)[0]
+    blk = ("i" if A.denominator == 1 else "d") + str(-1 if A == 0 or lv is None else lv)
+    return {"tpl": M["tpl"], "cls": M["cls"], "cons": M["cons"], "lead": M["lead"], "blk": blk, "dis": ",".join(dis), "at": vals.index(A), "let": let, "c": 0}
+
+
+ROUND3["multdiv_tfrows"] = _tfrows
+ROUND3["multdiv_pick"] = _pick

@@ -2350,10 +2350,10 @@
   };
   function lnSpec5(P) {
     var S = P.tpl ? P : (LN_DEF[P.grade] || LN_DEF.G3);
-    var key = S.tpl + '|' + S.cls + '|' + S.cons + '|' + S.blk;
+    var key = JSON.stringify([S.tpl, S.cls, S.cons, S.blk, S.lead, S.dis, S.at, S.let, S.tf, S.off]);
     if (lnSpec5.cache[key]) return lnSpec5.cache[key];
     var vars = String(S.cls).split(',').filter(Boolean).map(function (c) { var p = c.split(':'); return { name: p[0], lv: +p[1], e: +p[2] }; });
-    var cons = String(S.cons || '').split(';').filter(Boolean).map(function (c) { var m = /^([a-g]|[\d.]+)([*+-])([a-g]|[\d.]+)=([a-g])$/.exec(c); return m ? { x: m[1], op: m[2], y: m[3], z: m[4] } : null; }).filter(Boolean);
+    var cons = String(S.cons || '').split(';').filter(Boolean).map(function (c) { var m = /^([a-j]|[\d.]+)([*+-])([a-j]|[\d.]+)=([a-j])$/.exec(c); return m ? { x: m[1], op: m[2], y: m[3], z: m[4] } : null; }).filter(Boolean);
     var lines = String(S.tpl).split(' / ').map(function (l) { return l.split(' = ').map(function (s) { return s.split(' '); }); });
     // blk: one entry a box, "i" (whole) or "d" (decimal), then the box's size level in the lesson ("i3"); old "iid" has no level
     var blk = /,|\d/.test(String(S.blk || '')) ? String(S.blk).split(',') : String(S.blk || '').split('');
@@ -2364,10 +2364,10 @@
     return spec;
   }
   lnSpec5.cache = {};
-  function lnTry5(r, spec, shift, strict) {
+  function lnTry5(r, spec, shift, strict, noLines) {
     strict = strict || 0;
     var val = {};
-    function get(t) { return /^[a-g]$/.test(t) ? val[t] : qnum5(t); }
+    function get(t) { return /^[a-j]$/.test(t) ? val[t] : qnum5(t); }
     for (var i = 0; i < spec.vars.length; i++) {
       var v = spec.vars[i], got = null;
       for (var j = 0; j < spec.cons.length && !got; j++) {
@@ -2392,6 +2392,7 @@
     for (var k0 in val) mx = Math.max(mx, lvl5(val[k0]));
     if (spec.vars.length && (shift < 0 ? mx >= spec.max : shift > 0 ? mx <= spec.max : mx !== spec.max)) return null;
     for (var k in val) { var s = val[k].n + '/' + val[k].d; if (seen[s] || (val[k].d === 1 && /^10*$/.test(String(val[k].n)))) return null; seen[s] = 1; }
+    if (noLines) return { val: val };
     var lines = spec.lines.map(function (l) { return l.map(function (sg) { return sg.map(function (t) { return t === 'B' || /^[×÷+−]$/.test(t) ? t : get(t); }); }); });
     var res = qlines5(lines);
     if (!res || res.boxes.length !== spec.blk.length) return null;
@@ -2431,11 +2432,11 @@
     },
     build: function (v, P) {
       var spec = lnSpec5(P), val = v.val, res = v.res;
-      function show(t) { return t === 'B' ? '[]' : /^[×÷+−]$/.test(t) ? t : qstr5(/^[a-g]$/.test(t) ? val[t] : qnum5(t)); }
+      function show(t) { return t === 'B' ? '[]' : /^[×÷+−]$/.test(t) ? t : qstr5(/^[a-j]$/.test(t) ? val[t] : qnum5(t)); }
       var rows = spec.lines.map(function (l) { return l.map(function (sg) { return sg.map(show).join(' '); }).join(' = '); });
       var ans = res.boxes.map(qstr5), bi = 0;
       var filled = rows.map(function (row) { return row.replace(/\[\]/g, function () { return ans[bi++]; }); });
-      var lead = String(spec.lead).replace(/\{([a-g])\}/g, function (m0, k) { return val[k] ? qstr5(val[k]) : m0; }).trim();
+      var lead = String(spec.lead).replace(/\{([a-j])\}/g, function (m0, k) { return val[k] ? qstr5(val[k]) : m0; }).trim();
       var steps = [], per = Math.ceil(filled.length / 4);
       for (var i = 0; i < filled.length; i += per) {
         var kind = res.kinds[i], part = filled.slice(i, i + per).join('; ');
@@ -2450,6 +2451,188 @@
       return {
         prompt: lead || 'Complete.', frame: rows.join('\n'), picture: '', ans: ans, join: ', ', leak: 'joined',
         steps: steps.slice(0, 6), mistake: mistake, meta: { max: max, lines: rows.length }
+      };
+    }
+  };
+  // ------------------------------------------------------------------------ multdiv_tfrows, multdiv_pick (round 4b)
+  // Both reuse the lines template (lnSpec5 / lnTry5). multdiv_tfrows: each line is "left = right" (no box); P.tf says
+  // which lines are true in the lesson (T or F) and P.off moves a false line's single number by the lesson's own gap
+  // ("6 × 6 = 32" is 4 less than 36). multdiv_pick: the last line is "E = B"; the choices are the answer and the lesson's
+  // kinds of wrong answer (P.dis: p:k the answer x 10^k, +x / -x the answer plus or minus a letter's number, +5 / -5,
+  // rev the digits swapped), the answer at the lesson's place (P.at), lettered or circled in place (P.let).
+  function sideVal5(side, get) { return qev5(side.map(function (t) { return /^[×÷+−]$/.test(t) ? t : get(t); })); }
+  function tfApply5(spec, val, r) {
+    function get(t) { return /^[a-j]$/.test(t) ? val[t] : qnum5(t); }
+    var offs = String(spec.S.off || '').split(',').filter(Boolean);
+    for (var i = 0; i < offs.length; i++) {
+      var p = offs[i].split(':'), row = spec.lines[+p[0]], k = qnum5(p[1].replace(/^-/, '')), neg = p[1].charAt(0) === '-';
+      if (!row) return false;
+      var one = row[1].length === 1 && /^[a-j]$/.test(row[1][0]) ? 1 : row[0].length === 1 && /^[a-j]$/.test(row[0][0]) ? 0 : -1;
+      if (one < 0) return false;
+      var v = sideVal5(row[1 - one], get); if (!v) return false;
+      if (r && r() < 0.5) { // the other answer: a true line gets a small gap, a false line gets none
+        if (k.n === 0) { var big = qnum5(v.d === 1 && v.n >= 20 ? 10 : 1).n, g0 = Math.max(1, Math.floor(r() * 3) + 1) * big; k = Q5(g0); neg = r() < 0.5 && v.n / v.d > g0; } else k = Q5(0);
+      }
+      var w = neg ? qsub5(v, k) : qadd5(v, k);
+      if (w.n <= 0 || !qterm5(w)) return false;
+      val[row[one][0]] = w;
+    }
+    return true;
+  }
+  function tfRows5(spec, val) {
+    function get(t) { return /^[a-j]$/.test(t) ? val[t] : qnum5(t); }
+    return spec.lines.map(function (row) { var l = sideVal5(row[0], get), r = sideVal5(row[1], get); return { l: l, r: r, truth: !!l && !!r && qeq5(l, r) }; });
+  }
+  var TF_DEF = {
+    G2: { tpl: 'a × 2 = c / a × 5 = d / a × 10 = e', cls: 'a:1:0,c:3:0,d:3:0,e:1:1', cons: '', tf: 'TTT', off: '0:0,1:0,2:0', lead: 'Circle True or False.' },
+    G3: { tpl: 'a × b = c / d ÷ a = e', cls: 'a:1:0,b:1:0,c:3:0,d:3:0,e:1:0', cons: 'a*b=d', tf: 'FT', off: '0:-4,1:0', lead: 'Circle True or False.' },
+    G4: { tpl: 'a × 10 = b / c ÷ 10 = d', cls: 'a:3:0,b:3:1,c:3:2,d:3:1', cons: 'a*100=c', tf: 'TT', off: '0:0,1:0', lead: 'Circle True or False.' },
+    G5: { tpl: 'a × 5 = b / a × 50 = c', cls: 'a:3:0,b:3:0,c:3:1', cons: '', tf: 'TT', off: '0:0,1:0', lead: 'Circle True or False.' }
+  };
+
+  function tfSpec5(P) {
+    var S = P.tpl ? P : (TF_DEF[P.grade] || TF_DEF.G3);
+    var spec = lnSpec5(S);
+    spec.tf = String(S.tf || '');
+    return spec;
+  }
+  function tfTry5(r, spec, shift) {
+    for (var t = 0; t < 400; t++) {
+      var g = lnTry5(r, spec, shift, 2, true);
+      if (!g) continue;
+      if (!tfApply5(spec, g.val, r)) continue;
+      var mx = -1; for (var k0 in g.val) mx = Math.max(mx, lvl5(g.val[k0]));
+      if (shift < 0 ? mx >= spec.max : shift > 0 ? mx <= spec.max : mx !== spec.max) continue;
+      var seen = {}, dup = false, setv = {};
+      String(spec.S.off || '').split(',').filter(Boolean).forEach(function (o) { var row = spec.lines[+o.split(':')[0]]; if (row) row.forEach(function (sd) { if (sd.length === 1) setv[sd[0]] = 1; }); });
+      for (var k in g.val) { if (setv[k]) continue; var s = g.val[k].n + '/' + g.val[k].d; if (seen[s]) dup = true; seen[s] = 1; }
+      if (dup) continue;
+      var rows = tfRows5(spec, g.val);
+      var offRows = String(spec.S.off || '').split(',').filter(Boolean).map(function (o) { return +o.split(':')[0]; });
+      if (rows.some(function (x, i) { return offRows.indexOf(i) < 0 && (x.truth ? 'T' : 'F') !== spec.tf.charAt(i); })) continue;
+      return { val: g.val, rows: rows };
+    }
+    return null;
+  }
+  function tfOk5(spec, shift) {
+    var k = 'tf' + shift;
+    if (spec[k] == null) { var r = mulberry(4242 + shift), sig = {}; for (var i = 0; i < 12; i++) { var g = tfTry5(r, spec, shift); if (g) sig[JSON.stringify(g.val)] = 1; } spec[k] = Object.keys(sig).length; }
+    return spec[k];
+  }
+  function lnShow5(t, val) { return /^[×÷+−]$/.test(t) ? t : qstr5(/^[a-j]$/.test(t) ? val[t] : qnum5(t)); }
+  D.multdiv_tfrows = {
+    label: 'True or False for each number sentence', grades: ['G2', 'G3', 'G4', 'G5'],
+    tiers: function (P) {
+      var spec = tfSpec5(P), out = [];
+      if (spec.top > 0 && tfOk5(spec, -1) >= 2) out.push({ c: -1, simple: 1 });
+      out.push({ c: 0 });
+      if (spec.top < 6 && tfOk5(spec, 1) >= 2) out.push({ c: 1 });
+      return out;
+    },
+    defaultTier: function (P) { return this.tiers(P).findIndex(function (t) { return t.c === 0; }); },
+    pick: function (r, t, P) {
+      var spec = tfSpec5(P), g = tfTry5(r, spec, t.c || 0) || tfTry5(r, spec, 0);
+      if (!g) throw new Error('multdiv_tfrows: no numbers for ' + spec.S.tpl);
+      return { val: g.val };
+    },
+    build: function (v, P) {
+      var spec = tfSpec5(P), val = v.val, rows = tfRows5(spec, val);
+      var texts = spec.lines.map(function (row) { return row.map(function (sd) { return sd.map(function (t) { return lnShow5(t, val); }).join(' '); }).join(' = '); });
+      var work = rows.map(function (x, i) { var sd = spec.lines[i][0].map(function (t) { return lnShow5(t, val); }).join(' '); return sd + ' = ' + qstr5(x.l); });
+      var ans = rows.map(function (x) { return x.truth ? 'True' : 'False'; });
+      var why = rows.map(function (x, i) { return x.truth ? '' : 'The two sides are not equal: ' + qstr5(x.l) + ' and ' + qstr5(x.r) + '.'; });
+      var lead = String(spec.lead).replace(/\{([a-j])\}/g, function (m0, k) { return val[k] ? qstr5(val[k]) : m0; }).trim();
+      var steps = [{ text: 'Work out both sides of each one.', change: work.join('; '), say: 'Work out each side first.' },
+        { text: 'True if the two sides are equal.', change: ans.join(', '), say: 'Circle True or False each time.' }];
+      var mistake = rows.map(function (x, i) { return x.truth ? '' : texts[i] + ': ' + why[i]; }).filter(Boolean).join(' ') || 'Circling False when the two sides are the same numbers in a new order.';
+      var max = 0; Object.keys(val).forEach(function (k) { max = Math.max(max, val[k].n / val[k].d); });
+      if (texts.length === 1) {
+        var right = rows[0].truth ? 0 : 1, w2 = ['', '']; w2[1 - right] = rows[0].truth ? 'Both sides are ' + qstr5(rows[0].l) + '.' : why[0];
+        return { prompt: lead || 'Circle True or False.', frame: texts[0], picture: '', ans: [ans[0]], choices: { style: 'circle', items: TF4.slice(), right: right, why: w2 },
+          steps: steps, mistake: mistake, meta: { max: max } };
+      }
+      return {
+        prompt: lead || 'Circle True or False.', picture: '', ans: ans,
+        choices: { style: 'rows', items: TF4.slice(), rows: texts.map(function (tx, i) { return { text: tx, right: rows[i].truth ? 0 : 1, why: why[i] }; }) },
+        steps: steps, mistake: mistake, meta: { max: max }
+      };
+    }
+  };
+  var PK_DEF = {
+    G2: { tpl: 'a × b = B', cls: 'a:0:0,b:1:0', cons: '', blk: 'i3', lead: 'What is {a} × {b}? Circle it.', dis: '-a,+a', at: 1, let: 0 },
+    G3: { tpl: 'a × b = B', cls: 'a:1:0,b:1:0', cons: '', blk: 'i3', lead: 'What is {a} × {b}? Circle it.', dis: '-a,+a,rev', at: 1, let: 1 },
+    G4: { tpl: 'a × 100 = B', cls: 'a:3:0', cons: '', blk: 'i', lead: 'What is {a} × 100? Circle it.', dis: 'p:1,p:-1', at: 1, let: 0 },
+    G5: { tpl: 'a ÷ 100 = B', cls: 'a:3:0', cons: '', blk: 'd2', lead: 'Which is equal to {a} ÷ 100? Circle it.', dis: 'p:1,p:-1,p:4', at: 1, let: 1 }
+  };
+  function pkSpec5(P) { var S = P.tpl ? P : (PK_DEF[P.grade] || PK_DEF.G3); var spec = lnSpec5(S); spec.dis = String(S.dis || '').split(',').filter(Boolean); spec.at = +S.at || 0; spec.let = +S.let || 0; return spec; }
+  function pkOpts5(r, spec, val, A) {
+    function get(t) { return /^[a-j]$/.test(t) ? val[t] : qnum5(t); }
+    var out = [];
+    for (var i = 0; i < spec.dis.length; i++) {
+      var c = spec.dis[i], d = null, m;
+      if ((m = /^p:(-?\d)$/.exec(c))) d = +m[1] >= 0 ? qmul5(A, Q5(Math.pow(10, +m[1]))) : qdiv5(A, Q5(Math.pow(10, -m[1])));
+      else if ((m = /^([+-])([a-j]|[\d.]+)$/.exec(c))) d = m[1] === '+' ? qadd5(A, get(m[2])) : qsub5(A, get(m[2]));
+      else if ((m = /^([xq]):(\d)$/.exec(c))) d = m[1] === 'x' ? qmul5(A, Q5(+m[2])) : qdiv5(A, Q5(+m[2]));
+      else if (c === 'rev' && A.d === 1 && A.n >= 10) d = Q5(+String(A.n).split('').reverse().join(''));
+      else if ((m = /^v:([a-j]):(-?\d)$/.exec(c))) d = +m[2] >= 0 ? qmul5(val[m[1]], Q5(Math.pow(10, +m[2]))) : qdiv5(val[m[1]], Q5(Math.pow(10, -m[2])));
+      else if (/^(sum|dif|op|cat)$/.test(c)) {
+        var q = spec.lines[spec.lines.length - 1][0], x = get(q[0]), y = get(q[2]), o = q[1];
+        if (q.length !== 3 || !x || !y) d = null;
+        else if (c === 'sum') d = qadd5(x, y); else if (c === 'dif') d = Q5(Math.abs(qsub5(x, y).n), qsub5(x, y).d);
+        else if (c === 'op') d = o === '÷' ? qmul5(x, y) : qdiv5(x, y);
+        else d = x.d === 1 && y.d === 1 ? Q5(+(String(x.n) + String(y.n))) : null;
+      }
+      out.push(d);
+    }
+    return out;
+  }
+  function pkTry5(r, spec, shift) {
+    for (var t = 0; t < 300; t++) {
+      var g = lnTry5(r, spec, shift, t < 150 ? 0 : 1);
+      if (!g) continue;
+      var A = g.res.boxes[g.res.boxes.length - 1], ds = pkOpts5(r, spec, g.val, A), all = [A].concat(ds), seen = {}, bad = false;
+      all.forEach(function (x) { if (!x || x.n < 0 || !qterm5(x) || x.n > 1e9) bad = true; else { var s = x.n + '/' + x.d; if (seen[s]) bad = true; seen[s] = 1; } });
+      if (bad) continue;
+      return { val: g.val, A: A, ds: ds };
+    }
+    return null;
+  }
+  function pkOk5(spec, shift) {
+    var k = 'pk' + shift;
+    if (spec[k] == null) { var r = mulberry(777 + shift), sig = {}; for (var i = 0; i < 12; i++) { var g = pkTry5(r, spec, shift); if (g) sig[JSON.stringify(g.val)] = 1; } spec[k] = Object.keys(sig).length; }
+    return spec[k];
+  }
+  D.multdiv_pick = {
+    label: 'Circle the answer (×, ÷, known facts, × 10, 100, 1,000)', grades: ['G2', 'G3', 'G4', 'G5'],
+    tiers: function (P) {
+      var spec = pkSpec5(P), out = [];
+      if (spec.top > 0 && pkOk5(spec, -1) >= 2) out.push({ c: -1, simple: 1 });
+      out.push({ c: 0 });
+      if (spec.top < 6 && pkOk5(spec, 1) >= 2) out.push({ c: 1 });
+      return out;
+    },
+    defaultTier: function (P) { return this.tiers(P).findIndex(function (t) { return t.c === 0; }); },
+    pick: function (r, t, P) {
+      var spec = pkSpec5(P), g = pkTry5(r, spec, t.c || 0) || pkTry5(r, spec, 0);
+      if (!g) throw new Error('multdiv_pick: no numbers for ' + spec.S.tpl);
+      return g;
+    },
+    build: function (v, P) {
+      var spec = pkSpec5(P), val = v.val, A = v.A;
+      var items = v.ds.map(qstr5), at = Math.min(spec.at, items.length);
+      items.splice(at, 0, qstr5(A));
+      var lines = spec.lines.map(function (l) { return l.map(function (sg) { return sg.map(function (t) { return t === 'B' ? '?' : lnShow5(t, val); }).join(' '); }).join(' = '); });
+      var q = lines[lines.length - 1].replace(/ = \?$/, '');
+      var lead = String(spec.lead).replace(/\{([a-j])\}/g, function (m0, k) { return val[k] ? qstr5(val[k]) : m0; }).trim();
+      var why = items.map(function (x, i) { return i === at ? '' : x + ' is not ' + q + '.'; });
+      var given = lines.slice(0, -1).join(' ');
+      return {
+        prompt: lead || ('What is ' + q + '? Circle it.'), frame: '', picture: '', ans: [qstr5(A)],
+        choices: spec.let ? { items: items, right: at, why: why } : { style: 'circle', items: items, right: at, why: why },
+        steps: [{ text: given ? 'Start from ' + given + '.' : 'Work out ' + q + '.', change: q + ' = ' + qstr5(A), say: q + ' = ' + qstr5(A) + '.' },
+          { text: 'Find it in the choices.', change: qstr5(A), say: 'Circle ' + qstr5(A) + '.' }],
+        mistake: 'Picking a number that looks close: ' + why.filter(Boolean)[0],
+        meta: { max: Math.max.apply(null, Object.keys(val).map(function (k) { return val[k].n / val[k].d; })) }
       };
     }
   };
