@@ -13,5 +13,65 @@
    "Half of 42 is 21."
   ],
   "answer": "Half of 42 = 21."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 12 = ?",
+  "steps": [
+   "Count in 12s, 8 times: 12, 24, 36, 48, 60, 72, 84, 96.",
+   "That is 8 jumps.",
+   "So 8 × 12 = 96."
+  ],
+  "why": "8 jumps of 12 land on 96.",
+  "say": [
+   "Count in 12s, 8 times.",
+   "8 × 12 = 96."
+  ],
+  "answer": "8 × 12 = 96."
+ },
+ "ido-1": {
+  "goal": "We decide: is Khadija right that the area is 7 × 6 ÷ 2 = 21 square cm?",
+  "steps": [
+   "The height must meet the base at a right angle.",
+   "Find the right-angle mark: the height is 4 cm. 6 cm is slanted.",
+   "7 × 4 = 28. Half: 28 ÷ 2 = 14.",
+   "So circle No. The area is 14 square cm."
+  ],
+  "why": "Khadija used the slanted side, not the height.",
+  "say": [
+   "6 cm is slanted.",
+   "7 × 4 ÷ 2 = 14.",
+   "Khadija is not right."
+  ],
+  "answer": "No. The area is 14 square cm."
+ },
+ "pre-1": {
+  "goal": "We find: 9 × 4 ÷ 2 = ?",
+  "steps": [
+   "Multiply first: 9 × 4 = 36.",
+   "Then halve: 36 ÷ 2 = 18.",
+   "So 9 × 4 ÷ 2 = 18."
+  ],
+  "why": "36 shared into 2 equal parts is 18.",
+  "say": [
+   "9 × 4 = 36.",
+   "36 ÷ 2 = 18."
+  ],
+  "answer": "9 × 4 ÷ 2 = 18."
+ },
+ "wedo-2": {
+  "goal": "We decide: which calculation finds the area? We circle it.",
+  "steps": [
+   "Area of a triangle is base × height ÷ 2.",
+   "The base is 9 cm. The height is 4 cm. 5 cm is slanted.",
+   "9 × 4 = 36. 36 ÷ 2 = 18.",
+   "So circle a) 9 × 4 ÷ 2. The area is 18 square cm."
+  ],
+  "why": "The height meets the base at a right angle. c) forgets to halve.",
+  "say": [
+   "5 cm is slanted.",
+   "9 × 4 ÷ 2 = 18.",
+   "I circle a."
+  ],
+  "answer": "a) 9 × 4 ÷ 2 = 18 square cm."
  }
 }

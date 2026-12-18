@@ -15,5 +15,48 @@
    "4.7 × 100 = 470."
   ],
   "answer": "4.7 × 100 = 470."
+ },
+ "warm-0": {
+  "goal": "We find: 56 ÷ 7 = ?",
+  "steps": [
+   "Count up in 7s to 56: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "Count the jumps: 8.",
+   "So 56 ÷ 7 = 8."
+  ],
+  "why": "8 × 7 = 56.",
+  "say": [
+   "How many 7s in 56?",
+   "56 ÷ 7 = 8."
+  ],
+  "answer": "56 ÷ 7 = 8."
+ },
+ "pre-0": {
+  "goal": "We find: 6 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 6: 3, 6.",
+   "Count the jumps: 2.",
+   "So 6 ÷ 3 = 2."
+  ],
+  "why": "2 × 3 = 6.",
+  "say": [
+   "How many 3s in 6?",
+   "3, 6.",
+   "6 ÷ 3 = 2."
+  ],
+  "answer": "6 ÷ 3 = 2."
+ },
+ "warm-2": {
+  "goal": "We find: 3 × 4 + 2.",
+  "steps": [
+   "Multiply first: 3 × 4 = 12.",
+   "Then add: 12 + 2 = 14.",
+   "So 3 × 4 + 2 = 14."
+  ],
+  "why": "3 groups of 4 is 12, and 2 more is 14.",
+  "say": [
+   "3 × 4 = 12.",
+   "12 + 2 = 14."
+  ],
+  "answer": "3 × 4 + 2 = 14."
  }
 }

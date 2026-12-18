@@ -44,5 +44,20 @@
    "10 ones make 1 ten."
   ],
   "answer": "1 ten = 10 ones."
+ },
+ "youdo-1": {
+  "goal": "We find: 48 ÷ 4 by reading one row.",
+  "steps": [
+   "48 is shared into 4 equal rows. One row is one group.",
+   "Look at the ringed row. Count the tens: 1 ten.",
+   "Count the ones: 2 ones.",
+   "So 48 ÷ 4 = 12."
+  ],
+  "why": "4 rows of 12 make 48: 4 × 12 = 48.",
+  "say": [
+   "1 ten and 2 ones.",
+   "48 ÷ 4 = 12."
+  ],
+  "answer": "48 ÷ 4 = 12."
  }
 }

@@ -321,5 +321,34 @@
    "There are 5 intervals."
   ],
   "answer": "There are 5 intervals from 0 to 1,000."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 6 = ?",
+  "steps": [
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ },
+ "pre-1": {
+  "goal": "We find: 1,000 ÷ 5 = ?",
+  "steps": [
+   "1,000 is 10 hundreds.",
+   "10 ÷ 5 = 2.",
+   "10 hundreds ÷ 5 is 2 hundreds.",
+   "So 1,000 ÷ 5 = 200."
+  ],
+  "why": "5 × 200 = 1,000.",
+  "say": [
+   "10 ÷ 5 = 2.",
+   "1,000 ÷ 5 = 200."
+  ],
+  "answer": "1,000 ÷ 5 = 200."
  }
 }

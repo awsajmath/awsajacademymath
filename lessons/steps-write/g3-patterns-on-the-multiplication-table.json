@@ -29,5 +29,117 @@
    "It is 1 fourth."
   ],
   "answer": "1/4 is shaded."
+ },
+ "pre-2": {
+  "goal": "We find: 3 × 5 = ?",
+  "steps": [
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 3 × 5 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 × 5 = 15."
+ },
+ "exit-1": {
+  "goal": "We decide: is 5 × 8 even or odd?",
+  "steps": [
+   "Look at the factors: 5 and 8.",
+   "8 is even. 5 groups of 8 make equal pairs.",
+   "Check: 5 × 8 = 40. 40 ends in 0.",
+   "So 5 × 8 is even. Circle even."
+  ],
+  "why": "An even factor makes the product even: 40 is even.",
+  "say": [
+   "8 is even.",
+   "5 × 8 = 40.",
+   "It is even."
+  ],
+  "answer": "Even. 5 × 8 = 40.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: 4 × 3. We compare the 2 column and the 4 column.",
+  "steps": [
+   "Find 2 × 3 = 6.",
+   "Go across to the 4 column: 4 × 3. Count in 3s, 4 times: 3, 6, 9, 12.",
+   "4 × 3 = 12. 12 is double 6.",
+   "So 4 × 3 = 12. Each number in the 4 column is double the 2 column."
+  ],
+  "why": "4 is 2 twos, so 4 groups of 3 is double 2 groups of 3.",
+  "say": [
+   "2 × 3 = 6.",
+   "4 × 3 = 12.",
+   "12 is double 6."
+  ],
+  "answer": "4 × 3 = 12. The 4 column is double the 2 column."
+ },
+ "wedo-1": {
+  "goal": "We decide: is 6 × 7 even or odd?",
+  "steps": [
+   "Is 6 even or odd? 6 is even.",
+   "One even factor makes the product even.",
+   "Check: 6 × 7 = 42. 42 is even.",
+   "So 6 is even, so the product is even. Circle even."
+  ],
+  "why": "6 groups of 7 make equal pairs: 42 is even.",
+  "say": [
+   "6 is even.",
+   "6 × 7 = 42.",
+   "It is even."
+  ],
+  "answer": "Even. 6 is even, so 6 × 7 = 42 is even."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Khawla right that the 10 column is double the 5 column?",
+  "steps": [
+   "Find 5 × 4 = 20.",
+   "Find 10 × 4: count in 4s, 10 times to 40. 10 × 4 = 40.",
+   "40 is double 20.",
+   "So circle Yes. 10 × 4 = 40 is double 5 × 4 = 20."
+  ],
+  "why": "10 is 2 fives, so 10 groups is double 5 groups.",
+  "say": [
+   "5 × 4 = 20.",
+   "10 × 4 = 40, double.",
+   "I circle Yes."
+  ],
+  "answer": "Yes. 5 × 4 = 20 and 10 × 4 = 40: double."
+ },
+ "youdo-2": {
+  "goal": "We decide: even or odd for 3 facts.",
+  "steps": [
+   "3 × 7: both factors are odd. The product is odd.",
+   "4 × 7: 4 is even. The product is even.",
+   "2 × 9: 2 is even. The product is even.",
+   "So 3 × 7 is odd, 4 × 7 is even and 2 × 9 is even."
+  ],
+  "why": "3 × 7 = 21, 4 × 7 = 28 and 2 × 9 = 18.",
+  "say": [
+   "3 × 7 is odd.",
+   "4 × 7 is even.",
+   "2 × 9 is even."
+  ],
+  "answer": "Odd, even, even."
+ },
+ "youdo-5": {
+  "goal": "We decide: is 7 × 9 even or odd?",
+  "steps": [
+   "7 is odd.",
+   "9 is odd.",
+   "Odd × odd is odd. Check: 7 × 9 = 63.",
+   "So 7 is odd, 9 is odd, and the product is odd."
+  ],
+  "why": "7 groups of 9: each group leaves 1 over, and 7 leftovers do not pair up.",
+  "say": [
+   "7 is odd. 9 is odd.",
+   "7 × 9 = 63.",
+   "The product is odd."
+  ],
+  "answer": "Odd, odd, so the product is odd (63)."
  }
 }

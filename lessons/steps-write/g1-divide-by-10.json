@@ -45,5 +45,231 @@
    "60 is 6 tens."
   ],
   "answer": "60 = 6 tens."
+ },
+ "exit-0": {
+  "goal": "We find: 50 ÷ 10 = ? We use the tens.",
+  "steps": [
+   "Each rod is 1 ten.",
+   "Count up in 10s to 50: 10, 20, 30, 40, 50.",
+   "Count the rods: 5.",
+   "So 50 ÷ 10 = 5."
+  ],
+  "why": "5 tens make 50.",
+  "say": [
+   "A rod is 1 ten.",
+   "There are 5 tens.",
+   "50 ÷ 10 = 5."
+  ],
+  "answer": "50 ÷ 10 = 5.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: how many pages Joud fills with 100 stickers.",
+  "steps": [
+   "Joud has 100 stickers. 10 fit on a page.",
+   "10 on each page: make groups of 10.",
+   "Count up in 10s to 100: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+   "Count the groups: 10.",
+   "So 100 ÷ 10 = 10. Joud fills 10 pages."
+  ],
+  "why": "10 × 10 = 100.",
+  "say": [
+   "100 is 10 tens.",
+   "100 ÷ 10 = 10.",
+   "There are 10 pages."
+  ],
+  "answer": "100 ÷ 10 = 10 pages.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many jars for 40 candies, 10 in each jar.",
+  "steps": [
+   "There are 40 candies. 10 go in each jar.",
+   "Make groups of 10: 10, 20, 30, 40.",
+   "Count the groups: 4.",
+   "So 40 ÷ 10 = 4. There are 4 jars."
+  ],
+  "why": "4 × 10 = 40.",
+  "say": [
+   "10 in each jar.",
+   "4 groups of 10.",
+   "40 ÷ 10 = 4."
+  ],
+  "answer": "40 ÷ 10 = 4 jars."
+ },
+ "ido-1": {
+  "goal": "We find: how many cookies on each plate. 30 cookies, 10 plates.",
+  "steps": [
+   "There are 30 cookies and 10 plates.",
+   "Deal 1 to each plate: 10 cookies used.",
+   "Deal again: 20 used. Again: 30 used.",
+   "Count 1 plate: 3 cookies.",
+   "So 30 ÷ 10 = 3. There are 3 on each plate."
+  ],
+  "why": "3 × 10 = 30.",
+  "say": [
+   "30 shared by 10.",
+   "3 on each plate.",
+   "30 ÷ 10 = 3."
+  ],
+  "answer": "3 on each plate. 30 ÷ 10 = 3."
+ },
+ "pre-0": {
+  "goal": "We find: 4 × 10 = ? We circle it.",
+  "steps": [
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "That is 4 jumps.",
+   "So 4 × 10 = 40. Circle 40."
+  ],
+  "why": "4 jumps of 10 land on 40.",
+  "say": [
+   "Count in 10s, 4 times.",
+   "10, 20, 30, 40.",
+   "4 × 10 = 40."
+  ],
+  "answer": "4 × 10 = 40."
+ },
+ "wedo-0": {
+  "goal": "We find: how many tens in 80?",
+  "steps": [
+   "Each rod is 1 ten.",
+   "Count up in 10s to 80: 10, 20, 30, 40, 50, 60, 70, 80.",
+   "Count the rods: 8.",
+   "So there are 8 tens in 80. 80 ÷ 10 = 8."
+  ],
+  "why": "8 × 10 = 80.",
+  "say": [
+   "A rod is 1 ten.",
+   "There are 8 tens.",
+   "80 ÷ 10 = 8."
+  ],
+  "answer": "8 tens. 80 ÷ 10 = 8."
+ },
+ "wedo-1": {
+  "goal": "We find: how many jumps of 10 from 0 to 90?",
+  "steps": [
+   "Start at 0 on the number line.",
+   "Count up in 10s to 90: 10, 20, 30, 40, 50, 60, 70, 80, 90.",
+   "Count the jumps: 9.",
+   "So 90 ÷ 10 = 9."
+  ],
+  "why": "9 jumps of 10 make 90.",
+  "say": [
+   "Each jump is 10.",
+   "9 jumps of 10.",
+   "90 ÷ 10 = 9."
+  ],
+  "answer": "9 jumps. 90 ÷ 10 = 9."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 × 10 and 20 ÷ 10 from the array.",
+  "steps": [
+   "The array has 2 rows of 10.",
+   "Count in 10s, 2 times: 10, 20. 2 × 10 = 20.",
+   "20 in rows of 10 makes 2 rows.",
+   "So 2 × 10 = 20 and 20 ÷ 10 = 2."
+  ],
+  "why": "Divide undoes multiply: 2 rows of 10 is 20.",
+  "say": [
+   "2 × 10 = 20.",
+   "So 20 ÷ 10 = 2."
+  ],
+  "answer": "2 × 10 = 20 and 20 ÷ 10 = 2."
+ },
+ "wedo-3": {
+  "goal": "We find: how many bags for 70 balls, 10 in a bag.",
+  "steps": [
+   "Rashid has 70 balls. 10 fit in a bag.",
+   "10 in each bag: make groups of 10.",
+   "Count up in 10s to 70: 10, 20, 30, 40, 50, 60, 70.",
+   "Count the groups: 7.",
+   "So 70 ÷ 10 = 7. Rashid needs 7 bags."
+  ],
+  "why": "7 × 10 = 70.",
+  "say": [
+   "10 in each bag.",
+   "70 ÷ 10 = 7.",
+   "There are 7 bags."
+  ],
+  "answer": "70 ÷ 10 = 7 bags."
+ },
+ "youdo-0": {
+  "goal": "We find: how many packs for 60 crayons, 10 in a pack.",
+  "steps": [
+   "There are 60 crayons. 10 fit in a pack.",
+   "Make groups of 10: 10, 20, 30, 40, 50, 60.",
+   "Count the groups: 6.",
+   "So 60 ÷ 10 = 6. There are 6 packs."
+  ],
+  "why": "6 × 10 = 60.",
+  "say": [
+   "60 is 6 tens.",
+   "60 ÷ 10 = 6.",
+   "There are 6 packs."
+  ],
+  "answer": "60 ÷ 10 = 6 packs."
+ },
+ "youdo-1": {
+  "goal": "We find: how many counters in each box. 40 counters, 10 boxes.",
+  "steps": [
+   "There are 40 counters and 10 boxes.",
+   "Draw 1 in each box: 10 used.",
+   "Go around again: 20, 30, 40 used.",
+   "Count 1 box: 4 counters.",
+   "So 40 ÷ 10 = 4. There are 4 in each box."
+  ],
+  "why": "4 × 10 = 40.",
+  "say": [
+   "One in each box.",
+   "4 in each box.",
+   "40 ÷ 10 = 4."
+  ],
+  "answer": "4 in each box. 40 ÷ 10 = 4."
+ },
+ "youdo-2": {
+  "goal": "We find: 50 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 50: 10, 20, 30, 40, 50.",
+   "Count the jumps: 5.",
+   "So 50 ÷ 10 = 5."
+  ],
+  "why": "5 × 10 = 50.",
+  "say": [
+   "How many 10s in 50?",
+   "10, 20, 30, 40, 50.",
+   "50 ÷ 10 = 5."
+  ],
+  "answer": "50 ÷ 10 = 5."
+ },
+ "youdo-4": {
+  "goal": "We find: 100 ÷ 10 = ? We circle the answer.",
+  "steps": [
+   "Count up in 10s to 100: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+   "Count the jumps: 10.",
+   "100 is 10 tens. It is not 1, 90 or 100.",
+   "So 100 ÷ 10 = 10. Circle 10."
+  ],
+  "why": "10 × 10 = 100.",
+  "say": [
+   "100 is 10 tens.",
+   "100 ÷ 10 = 10."
+  ],
+  "answer": "100 ÷ 10 = 10."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 100 ÷ 10 = 20 ÷ 2 true or false?",
+  "steps": [
+   "Work out the left side: 100 ÷ 10 = 10.",
+   "Work out the right side: 20 ÷ 2 = 10.",
+   "Both sides are 10. They are the same.",
+   "So it is true. 100 ÷ 10 = 10 and 20 ÷ 2 = 10."
+  ],
+  "why": "= means the same value. Both sides make 10.",
+  "say": [
+   "100 ÷ 10 is 10.",
+   "20 ÷ 2 is 10.",
+   "It is true."
+  ],
+  "answer": "True. 100 ÷ 10 = 10 and 20 ÷ 2 = 10."
  }
 }

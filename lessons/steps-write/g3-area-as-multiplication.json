@@ -14,5 +14,49 @@
    "It is 3/4."
   ],
   "answer": "3/4 is shaded."
+ },
+ "warm-0": {
+  "goal": "We find: 48 ÷ 4 = ?",
+  "steps": [
+   "Count in 4s to 48: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48.",
+   "Count the jumps: 12.",
+   "So 48 ÷ 4 = 12."
+  ],
+  "why": "12 × 4 = 48.",
+  "say": [
+   "How many 4s in 48?",
+   "48 ÷ 4 = 12."
+  ],
+  "answer": "48 ÷ 4 = 12."
+ },
+ "pre-0": {
+  "goal": "We find: 4 × 6 = ?",
+  "steps": [
+   "Count in 6s, 4 times: 6, 12, 18, 24.",
+   "That is 4 jumps.",
+   "So 4 × 6 = 24."
+  ],
+  "why": "4 jumps of 6 land on 24.",
+  "say": [
+   "Count in 6s, 4 times.",
+   "6, 12, 18, 24.",
+   "4 × 6 = 24."
+  ],
+  "answer": "4 × 6 = 24."
+ },
+ "pre-2": {
+  "goal": "We find: 3 rows of 5. 3 × 5 = ?",
+  "steps": [
+   "Count the rows: 3. There are 5 in each row.",
+   "Count in 5s, row by row: 5, 10, 15.",
+   "So 3 × 5 = 15."
+  ],
+  "why": "3 rows of 5 make 15.",
+  "say": [
+   "3 rows of 5.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 × 5 = 15."
  }
 }

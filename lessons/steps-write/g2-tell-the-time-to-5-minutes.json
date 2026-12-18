@@ -28,5 +28,47 @@
    "It is 85 dh."
   ],
   "answer": "The total is 85 dh."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 5 = ?",
+  "steps": [
+   "Count in 5s, 8 times: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "That is 8 jumps.",
+   "So 8 × 5 = 40."
+  ],
+  "why": "8 jumps of 5 land on 40.",
+  "say": [
+   "Count in 5s, 8 times.",
+   "8 × 5 = 40."
+  ],
+  "answer": "8 × 5 = 40."
+ },
+ "warm-3": {
+  "goal": "We find: 18 ÷ 2 = ?",
+  "steps": [
+   "Count up in 2s to 18: 2, 4, 6, 8, 10, 12, 14, 16, 18.",
+   "Count the jumps: 9.",
+   "So 18 ÷ 2 = 9."
+  ],
+  "why": "9 × 2 = 18.",
+  "say": [
+   "How many 2s in 18?",
+   "18 ÷ 2 = 9."
+  ],
+  "answer": "18 ÷ 2 = 9."
+ },
+ "pre-1": {
+  "goal": "We find: 7 × 5 = ?",
+  "steps": [
+   "Count in 5s, 7 times: 5, 10, 15, 20, 25, 30, 35.",
+   "That is 7 jumps.",
+   "So 7 × 5 = 35."
+  ],
+  "why": "7 jumps of 5 land on 35.",
+  "say": [
+   "Count in 5s, 7 times.",
+   "7 × 5 = 35."
+  ],
+  "answer": "7 × 5 = 35."
  }
 }

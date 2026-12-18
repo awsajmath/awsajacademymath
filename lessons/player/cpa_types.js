@@ -10,8 +10,8 @@
   const RED = '#d62828', BLUE = '#1565C0', GOLD = '#C98A00', INK = '#222', MUTE = '#9AA4B2', SEE = '#6A1B9A';
   const T = [];   // the templates, tried in order: {id, match(text, ctx) -> {make:[{text,pic}], see:[...]} | null}
   // held back: a problem whose template is listed here gets no type at all (the card's own Make it / See it shows, as an untyped problem)
-  // and no later template may claim it. times-table-array comes off this list when its Write it (Tim's other session) lands.
-  const HOLD = new Set(['times-table-array']);
+  // and no later template may claim it. Empty now: times-table-array came off when its Write it landed (claude/l5-times-table-array).
+  const HOLD = new Set([]);
 
   /* ---------------------------------------------------------------- drawing helpers (SVG strings) */
   const svg = (w, h, body) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" class="cpa-svg" role="img">${body}</svg>`;

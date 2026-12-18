@@ -13,5 +13,21 @@
    "Half of 10 is 5."
   ],
   "answer": "Half of 10 = 5."
+ },
+ "pre-0": {
+  "goal": "We find: 10 × 4 = ?",
+  "steps": [
+   "Turn it: 10 × 4 = 4 × 10.",
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "That is 4 jumps.",
+   "So 10 × 4 = 40."
+  ],
+  "why": "4 jumps of 10 land on 40.",
+  "say": [
+   "Count in 10s, 4 times.",
+   "10, 20, 30, 40.",
+   "10 × 4 = 40."
+  ],
+  "answer": "10 × 4 = 40."
  }
 }

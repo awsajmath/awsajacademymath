@@ -79,5 +79,20 @@
    "7 + 3 = 10."
   ],
   "answer": "7 + 3 = 10."
+ },
+ "warm-0": {
+  "goal": "We find: 5 × 2 = ?",
+  "steps": [
+   "Count in 2s, 5 times: 2, 4, 6, 8, 10.",
+   "That is 5 jumps.",
+   "So 5 × 2 = 10."
+  ],
+  "why": "5 jumps of 2 land on 10.",
+  "say": [
+   "Count in 2s, 5 times.",
+   "2, 4, 6, 8, 10.",
+   "5 × 2 = 10."
+  ],
+  "answer": "5 × 2 = 10."
  }
 }

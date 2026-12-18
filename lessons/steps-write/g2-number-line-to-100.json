@@ -360,5 +360,19 @@
    "There are 4 intervals."
   ],
   "answer": "There are 4 intervals from 0 to 20."
+ },
+ "pre-1": {
+  "goal": "We find: 100 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 100: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100.",
+   "Count the jumps: 10.",
+   "So 100 ÷ 10 = 10."
+  ],
+  "why": "10 × 10 = 100.",
+  "say": [
+   "How many 10s in 100?",
+   "100 ÷ 10 = 10."
+  ],
+  "answer": "100 ÷ 10 = 10."
  }
 }

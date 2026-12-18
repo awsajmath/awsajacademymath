@@ -32,5 +32,33 @@
    "Common factors: 1, 2 and 4."
   ],
   "answer": "The common factors of 20 and 24 are 1, 2 and 4."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 7 = ?",
+  "steps": [
+   "Count in 7s, 9 times: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "That is 9 jumps.",
+   "So 9 × 7 = 63."
+  ],
+  "why": "9 jumps of 7 land on 63.",
+  "say": [
+   "Count in 7s, 9 times.",
+   "9 × 7 = 63."
+  ],
+  "answer": "9 × 7 = 63."
+ },
+ "warm-3": {
+  "goal": "We find: 56 ÷ 7 = ?",
+  "steps": [
+   "Count up in 7s to 56: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "Count the jumps: 8.",
+   "So 56 ÷ 7 = 8."
+  ],
+  "why": "8 × 7 = 56.",
+  "say": [
+   "How many 7s in 56?",
+   "56 ÷ 7 = 8."
+  ],
+  "answer": "56 ÷ 7 = 8."
  }
 }

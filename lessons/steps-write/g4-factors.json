@@ -305,5 +305,33 @@
    "The number is 42 or 84."
   ],
   "answer": "The number is 42 or 84."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-0": {
+  "goal": "We find: 9 × 3 = ?",
+  "steps": [
+   "Count in 3s, 9 times: 3, 6, 9, 12, 15, 18, 21, 24, 27.",
+   "That is 9 jumps.",
+   "So 9 × 3 = 27."
+  ],
+  "why": "9 jumps of 3 land on 27.",
+  "say": [
+   "Count in 3s, 9 times.",
+   "9 × 3 = 27."
+  ],
+  "answer": "9 × 3 = 27."
  }
 }

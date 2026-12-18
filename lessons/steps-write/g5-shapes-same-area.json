@@ -26,5 +26,81 @@
    "0.6 is 60 hundredths."
   ],
   "answer": "0.6 = 60 hundredths."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "pre-1": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Turn it: 6 × 4 = 4 × 6.",
+   "Count in 6s, 4 times: 6, 12, 18, 24.",
+   "That is 4 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "4 jumps of 6 land on 24.",
+  "say": [
+   "Count in 6s, 4 times.",
+   "6, 12, 18, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "ido-0": {
+  "goal": "We find: the area of the rectangle. Each square is 1 cm².",
+  "steps": [
+   "Count the squares in 1 row: 5.",
+   "Count the rows: 4.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "So 5 × 4 = 20. The area is 20 cm²."
+  ],
+  "why": "4 rows of 5 squares make 20 squares.",
+  "say": [
+   "5 × 4 = 20.",
+   "The area is 20 cm²."
+  ],
+  "answer": "The area is 20 cm²."
+ },
+ "wedo-0": {
+  "goal": "We decide: is Huda right that the area is 3 × 8 = 24 cm²?",
+  "steps": [
+   "3 × 8 works only for a full rectangle.",
+   "Look: the shape is not a full 3 by 8 rectangle.",
+   "Count each row: 2 + 2 + 8 = 12.",
+   "So circle False. The area is 12 cm²."
+  ],
+  "why": "Some of the 3 by 8 squares are not in the shape.",
+  "say": [
+   "It is not a rectangle.",
+   "2 + 2 + 8 = 12.",
+   "It is false."
+  ],
+  "answer": "False. The area is 12 cm²."
+ },
+ "youdo-2": {
+  "goal": "We find: the area of a rectangle 7 cm by 2 cm.",
+  "steps": [
+   "Area is length × width.",
+   "Length 7, width 2: 7 × 2.",
+   "Count in 7s, 2 times: 7, 14.",
+   "So 7 × 2 = 14. The area is 14 cm²."
+  ],
+  "why": "2 rows of 7 squares make 14 squares.",
+  "say": [
+   "Length × width.",
+   "7 × 2 = 14 cm²."
+  ],
+  "answer": "The area is 14 cm²."
  }
 }

@@ -320,5 +320,21 @@
    "420 ÷ 6 = 70."
   ],
   "answer": "420 ÷ 6 = 70."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Joud right that 12 ÷ 3 = 4, so 12 ÷ 30 = 40?",
+  "steps": [
+   "12 ÷ 3 = 4.",
+   "120 is 12 tens. 12 tens ÷ 3 = 4 tens: 120 ÷ 3 = 40.",
+   "12 ÷ 30 is not 40: 30 does not go into 12 even once.",
+   "So circle No. 120 ÷ 3 = 40, not 12 ÷ 30."
+  ],
+  "why": "In division the order of the numbers matters.",
+  "say": [
+   "120 ÷ 3 = 40.",
+   "12 ÷ 30 is not 40.",
+   "Joud is not right."
+  ],
+  "answer": "No. 120 ÷ 3 = 40. 12 ÷ 30 is not 40."
  }
 }

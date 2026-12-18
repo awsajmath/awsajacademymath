@@ -16,5 +16,19 @@
    "13 + 13 = 26."
   ],
   "answer": "8 + 5 + 8 + 5 = 26."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 3 = ?",
+  "steps": [
+   "Count in 3s, 7 times: 3, 6, 9, 12, 15, 18, 21.",
+   "That is 7 jumps.",
+   "So 7 × 3 = 21."
+  ],
+  "why": "7 jumps of 3 land on 21.",
+  "say": [
+   "Count in 3s, 7 times.",
+   "7 × 3 = 21."
+  ],
+  "answer": "7 × 3 = 21."
  }
 }

@@ -1,0 +1,30 @@
+{
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "pre-0": {
+  "goal": "We find: 24 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 24: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "Count the jumps: 8.",
+   "So 24 ÷ 3 = 8."
+  ],
+  "why": "8 × 3 = 24.",
+  "say": [
+   "How many 3s in 24?",
+   "24 ÷ 3 = 8."
+  ],
+  "answer": "24 ÷ 3 = 8."
+ }
+}

@@ -12,5 +12,19 @@
    "That is 0.36."
   ],
   "answer": "3 tenths and 6 hundredths = 0.36."
+ },
+ "warm-0": {
+  "goal": "We find: 96 ÷ 8 = ?",
+  "steps": [
+   "Count in 8s to 96: 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96.",
+   "Count the jumps: 12.",
+   "So 96 ÷ 8 = 12."
+  ],
+  "why": "12 × 8 = 96.",
+  "say": [
+   "How many 8s in 96?",
+   "96 ÷ 8 = 12."
+  ],
+  "answer": "96 ÷ 8 = 12."
  }
 }

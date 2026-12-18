@@ -315,5 +315,19 @@
    "1 kg is 1,000 g."
   ],
   "answer": "2 kg is heavier than 900 g."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 2 = ?",
+  "steps": [
+   "Count in 2s, 9 times: 2, 4, 6, 8, 10, 12, 14, 16, 18.",
+   "That is 9 jumps.",
+   "So 9 × 2 = 18."
+  ],
+  "why": "9 jumps of 2 land on 18.",
+  "say": [
+   "Count in 2s, 9 times.",
+   "9 × 2 = 18."
+  ],
+  "answer": "9 × 2 = 18."
  }
 }

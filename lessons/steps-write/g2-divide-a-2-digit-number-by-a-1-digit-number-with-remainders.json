@@ -13,5 +13,35 @@
    "Half of 16 is 8."
   ],
   "answer": "Half of 16 = 8."
+ },
+ "warm-0": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "Count in 4s, 5 times: 4, 8, 12, 16, 20.",
+   "That is 5 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "5 jumps of 4 land on 20.",
+  "say": [
+   "Count in 4s, 5 times.",
+   "4, 8, 12, 16, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "pre-1": {
+  "goal": "We find: 18 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 18: 3, 6, 9, 12, 15, 18.",
+   "Count the jumps: 6.",
+   "So 18 ÷ 3 = 6."
+  ],
+  "why": "6 × 3 = 18.",
+  "say": [
+   "How many 3s in 18?",
+   "3, 6, 9, 12, 15, 18.",
+   "18 ÷ 3 = 6."
+  ],
+  "answer": "18 ÷ 3 = 6."
  }
 }

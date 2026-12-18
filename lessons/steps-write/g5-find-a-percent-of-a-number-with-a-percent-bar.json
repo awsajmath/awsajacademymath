@@ -314,5 +314,64 @@
    "450 ÷ 10 = 45."
   ],
   "answer": "450 ÷ 10 = 45."
+ },
+ "warm-0": {
+  "goal": "We find: 60 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 60: 10, 20, 30, 40, 50, 60.",
+   "Count the jumps: 6.",
+   "So 60 ÷ 10 = 6."
+  ],
+  "why": "6 × 10 = 60.",
+  "say": [
+   "How many 10s in 60?",
+   "10, 20, 30, 40, 50, 60.",
+   "60 ÷ 10 = 6."
+  ],
+  "answer": "60 ÷ 10 = 6."
+ },
+ "warm-1": {
+  "goal": "We find: 3 × 8 = ?",
+  "steps": [
+   "Count in 8s, 3 times: 8, 16, 24.",
+   "That is 3 jumps.",
+   "So 3 × 8 = 24."
+  ],
+  "why": "3 jumps of 8 land on 24.",
+  "say": [
+   "Count in 8s, 3 times.",
+   "8, 16, 24.",
+   "3 × 8 = 24."
+  ],
+  "answer": "3 × 8 = 24."
+ },
+ "pre-0": {
+  "goal": "We find: 90 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 90: 10, 20, 30, 40, 50, 60, 70, 80, 90.",
+   "Count the jumps: 9.",
+   "So 90 ÷ 10 = 9."
+  ],
+  "why": "9 × 10 = 90.",
+  "say": [
+   "How many 10s in 90?",
+   "90 ÷ 10 = 9."
+  ],
+  "answer": "90 ÷ 10 = 9."
+ },
+ "pre-1": {
+  "goal": "We find: 4 × 7 = ?",
+  "steps": [
+   "Count in 7s, 4 times: 7, 14, 21, 28.",
+   "That is 4 jumps.",
+   "So 4 × 7 = 28."
+  ],
+  "why": "4 jumps of 7 land on 28.",
+  "say": [
+   "Count in 7s, 4 times.",
+   "7, 14, 21, 28.",
+   "4 × 7 = 28."
+  ],
+  "answer": "4 × 7 = 28."
  }
 }

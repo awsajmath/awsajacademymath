@@ -1,0 +1,46 @@
+{
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "pre-2": {
+  "goal": "We find: 20 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 20: 4, 8, 12, 16, 20.",
+   "Count the jumps: 5.",
+   "So 20 ÷ 4 = 5."
+  ],
+  "why": "5 × 4 = 20.",
+  "say": [
+   "How many 4s in 20?",
+   "4, 8, 12, 16, 20.",
+   "20 ÷ 4 = 5."
+  ],
+  "answer": "20 ÷ 4 = 5."
+ },
+ "ido-1": {
+  "goal": "We find: the step, then the missing numbers.",
+  "steps": [
+   "Count the gaps from 0 to 20: 4.",
+   "Find the step: 20 ÷ 4 = 5.",
+   "Count back from 0 in 5s: −5, −10.",
+   "So the step is 5. The missing numbers are −5 and −10."
+  ],
+  "why": "4 gaps of 5 make 20. Below 0, the numbers go −5, −10.",
+  "say": [
+   "20 ÷ 4 = 5.",
+   "0, −5, −10."
+  ],
+  "answer": "20 ÷ 4 = 5. The missing numbers are −5 and −10."
+ }
+}

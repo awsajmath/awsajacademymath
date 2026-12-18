@@ -13,5 +13,65 @@
    "3 feet = 36 inches."
   ],
   "answer": "3 feet = 36 inches."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "pre-1": {
+  "goal": "We find: 9 × 4 = ?",
+  "steps": [
+   "Count in 4s, 9 times: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "That is 9 jumps.",
+   "So 9 × 4 = 36."
+  ],
+  "why": "9 jumps of 4 land on 36.",
+  "say": [
+   "Count in 4s, 9 times.",
+   "9 × 4 = 36."
+  ],
+  "answer": "9 × 4 = 36."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Luay right that the area is 9 × 6 = 54 cm²?",
+  "steps": [
+   "The area of a parallelogram is base × perpendicular height.",
+   "Find the right-angle mark. The height is 5 cm.",
+   "6 cm is the slant side, not the height.",
+   "So circle No. The area is 9 × 5 = 45 cm²."
+  ],
+  "why": "The height must meet the base at a right angle.",
+  "say": [
+   "6 cm is the slant.",
+   "9 × 5 = 45 cm².",
+   "Luay is not right."
+  ],
+  "answer": "No. 6 cm is the slant side. 9 × 5 = 45 cm²."
+ },
+ "youdo-2": {
+  "goal": "We decide: which calculation finds the area? We circle it.",
+  "steps": [
+   "Area is base × perpendicular height.",
+   "The base is 10. The dashed height is 6.",
+   "8 is the slant side.",
+   "So circle b) 10 × 6. The area is 60 cm²."
+  ],
+  "why": "The height meets the base at a right angle: 10 × 6 = 60.",
+  "say": [
+   "Base 10, height 6.",
+   "10 × 6 = 60 cm².",
+   "I circle b."
+  ],
+  "answer": "b) 10 × 6 = 60 cm²."
  }
 }
