@@ -3056,6 +3056,7 @@
         x = qv6(w1, n1, d1); y = qv6(w2, n2, d2); L = lcm(d1, d2);
         R = kind === 'add' ? qa5(x, y) : qs5(x, y);
         if (R.n <= 0 || R.d !== L) continue;
+        if (kind === 'add' && P.w1 && t.mix === 0 && R.n >= R.d) continue;   // an "add within 1" lesson: the sum stays under 1
         return Object.assign(v, { x: x, y: y, R: R });
       }
       if (kind === 'of' || kind === 'ofleft') {
@@ -3515,6 +3516,12 @@
         steps: s, mistake: 'Looked at the digit, not its place.', meta: { form: f } };
     }
   });
+  demo('fractions_story', [
+    { label: 'G5, a whole divided by a unit fraction', params: { grade: 'G5', kind: 'divunit', tier: 1 }, values: { kind: 'divunit', ctx: 269748631, x: { n: 1, d: 4 }, n: 4, R: { n: 16, d: 1 } }, src: 'G5 Divide a whole number by a unit fraction · We Do 2 (close)' },
+    { label: 'G4, add two fractions, related denominators', params: { grade: 'G4', kind: 'add', tier: 3, w1: 1 }, values: { kind: 'add', ctx: 81554445, x: { n: 1, d: 4 }, y: { n: 9, d: 16 }, R: { n: 13, d: 16 } }, src: 'G4 Add fractions within 1 · You Do 5 (close)' }]);
+  demo('fractions_frames', [
+    { label: 'G4, partition thousandths', params: { grade: 'G4', form: 'part', tier: 1 }, values: { form: 'part', k: 3, a: [1, 4, 3], dec: false }, src: 'G4 Thousandths as fractions · I Do 2 (exact)' },
+    { label: 'G5, a digit worth 10 times', params: { grade: 'G5', form: 'digpick', tier: 1, nch: 4 }, values: { form: 'digpick', dg: 4, src: '86.43', opts: ['54.66', '77.48', '68.54', '43.89'], rel: 'ten', tgt: 0, base: -1 }, src: 'G5 Compare digit values · You Do 3 (close)' }]);
   // ======================================================================== END ROUND 7
 
   Regen.fractions = { gcd: gcd, lcm: lcm, low: low, toMixed: toMixed, dstr: dstr, types: Object.keys(DEFS) };

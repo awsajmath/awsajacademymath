@@ -145,7 +145,7 @@ const G = { add: ['G4', 'G5'], sub: ['G4', 'G5'], diff: ['G4', 'G5'], of: ['G4',
 const TN = { add: 8, of: 5, ofleft: 5, whole: 5, times: 4, divunit: 3, fdiv: 4, area: 5, recipe: 4, who: 5, dadd: 3, dsub: 4, dmul: 3, ddiv: 3, dround: 3 };
 const params = {
   fractions_story: Object.keys(G).map((k) => ({ kind: k, grades: G[k] }))
-    .concat([{ kind: 'area', form: 'pic', grades: ['G5'] }])
+    .concat([{ kind: 'area', form: 'pic', grades: ['G5'] }, { kind: 'add', w1: 1, grades: ['G4', 'G5'] }, { kind: 'add', w1: 1, tier: 3, grades: ['G4'] }])
     .concat([].concat(...Object.keys(G).map((k) => Array.from({ length: TN[k] || TN.add }, (x, i) => ({ kind: k, tier: i, grades: [G[k][G[k].length - 1]] })))))
 };
 const pages = [

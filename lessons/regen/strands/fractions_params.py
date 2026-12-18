@@ -675,7 +675,10 @@ def story_params(text, answer, pic, P):
     words = text.split(" | ")[0]
     for kind, grades, pat in STORY_PATTERNS:
         if re.match(pat, words):
-            return dict(_story_tier(kind, words), kind=kind, key=None)
+            Q = dict(_story_tier(kind, words), kind=kind, key=None)
+            if kind == "add" and _within1(words, answer):
+                Q["w1"] = 1
+            return Q
     pt = _pic_text(pic)
     for kind, wpat, ppat in STORY_PICS:
         if re.match(wpat, text) and re.match(ppat, pt):
@@ -684,6 +687,16 @@ def story_params(text, answer, pic, P):
                 Q["form"] = "pic"
             return Q
     return {}
+
+
+def _within1(words, answer):
+    # two proper fractions and a proper-fraction answer: the lesson adds within 1, so the sums stay under 1
+    fr = re.findall(r"\d+ \d+/\d+|\d+/\d+", words)
+    last = re.findall(r"\d+ \d+/\d+|\d+/\d+", str(answer or "").split("=")[-1])
+    if len(fr) < 2 or not last or any(" " in x for x in fr[:2] + last[-1:]):
+        return False
+    n, d = map(int, last[-1].split("/"))
+    return n < d
 
 
 def _story_tier(kind, s):
