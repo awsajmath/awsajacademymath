@@ -1,0 +1,36 @@
+{
+ "warm-0": {
+  "goal": "We find: 40 + 30 = ?",
+  "steps": [
+   "40 is 4 tens. 30 is 3 tens.",
+   "Think 4 + 3 = 7.",
+   "7 tens is 70.",
+   "So 40 + 30 = 70."
+  ],
+  "why": "4 + 3 = 7, so 4 tens + 3 tens = 7 tens.",
+  "say": [
+   "40 is 4 tens.",
+   "30 is 3 tens.",
+   "4 + 3 = 7.",
+   "40 + 30 = 70."
+  ],
+  "answer": "40 + 30 = 70."
+ },
+ "pre-0": {
+  "goal": "We find: 100 + 900 = ?",
+  "steps": [
+   "100 is 1 hundred. 900 is 9 hundreds.",
+   "Think 1 + 9 = 10.",
+   "10 hundreds is 1,000.",
+   "So 100 + 900 = 1,000."
+  ],
+  "why": "1 + 9 = 10, so 1 hundred + 9 hundreds = 10 hundreds.",
+  "say": [
+   "100 is 1 hundred.",
+   "900 is 9 hundreds.",
+   "1 + 9 = 10.",
+   "100 + 900 = 1,000."
+  ],
+  "answer": "100 + 900 = 1,000."
+ }
+}

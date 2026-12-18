@@ -1,0 +1,19 @@
+{
+ "warm-0": {
+  "goal": "We find: 60 + 30 = ?",
+  "steps": [
+   "60 is 6 tens. 30 is 3 tens.",
+   "Think 6 + 3 = 9.",
+   "9 tens is 90.",
+   "So 60 + 30 = 90."
+  ],
+  "why": "6 + 3 = 9, so 6 tens + 3 tens = 9 tens.",
+  "say": [
+   "60 is 6 tens.",
+   "30 is 3 tens.",
+   "6 + 3 = 9.",
+   "60 + 30 = 90."
+  ],
+  "answer": "60 + 30 = 90."
+ }
+}

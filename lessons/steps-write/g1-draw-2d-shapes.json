@@ -322,5 +322,21 @@
    "Triangle above. Square below."
   ],
   "answer": "A rectangle is in the middle, a triangle is above it and a square is below it."
+ },
+ "warm-0": {
+  "goal": "We find: 10 − 3 = ?",
+  "steps": [
+   "Show 10 on the ten frame.",
+   "Take away 3.",
+   "Count what is left: 1, 2, 3, 4, 5, 6, 7.",
+   "So 10 − 3 = 7."
+  ],
+  "why": "10 take away 3 leaves 7. Check: 7 + 3 = 10.",
+  "say": [
+   "10 take away 3.",
+   "Count what is left.",
+   "10 − 3 = 7."
+  ],
+  "answer": "10 − 3 = 7."
  }
 }

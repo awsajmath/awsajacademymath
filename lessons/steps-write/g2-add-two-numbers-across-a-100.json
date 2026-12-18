@@ -15,5 +15,22 @@
    "A triangle has 3 vertices."
   ],
   "answer": "A triangle has 3 vertices."
+ },
+ "warm-0": {
+  "goal": "We find: 90 + 40 = ?",
+  "steps": [
+   "90 is 9 tens. 40 is 4 tens.",
+   "Think 9 + 4 = 13.",
+   "13 tens is 130.",
+   "So 90 + 40 = 130."
+  ],
+  "why": "9 + 4 = 13, so 9 tens + 4 tens = 13 tens.",
+  "say": [
+   "90 is 9 tens.",
+   "40 is 4 tens.",
+   "9 + 4 = 13.",
+   "90 + 40 = 130."
+  ],
+  "answer": "90 + 40 = 130."
  }
 }

@@ -1,0 +1,51 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 + 6 = ?",
+  "steps": [
+   "Start at 6.",
+   "6 and 4 make 10. 6 is 4 and 2.",
+   "10 and 2 more is 12.",
+   "So 6 + 6 = 12."
+  ],
+  "why": "6 + 6 is a double. We made 10 first. 10 and 2 make 12.",
+  "say": [
+   "6 and 4 make 10.",
+   "6 is 4 and 2.",
+   "10 and 2 is 12."
+  ],
+  "answer": "6 + 6 = 12."
+ },
+ "warm-2": {
+  "goal": "We find: 70 − 20 = ?",
+  "steps": [
+   "70 is 7 tens. 20 is 2 tens.",
+   "Think 7 − 2 = 5.",
+   "5 tens is 50.",
+   "So 70 − 20 = 50."
+  ],
+  "why": "7 − 2 = 5, so 7 tens − 2 tens = 5 tens.",
+  "say": [
+   "70 is 7 tens.",
+   "20 is 2 tens.",
+   "7 − 2 = 5.",
+   "70 − 20 = 50."
+  ],
+  "answer": "70 − 20 = 50."
+ },
+ "pre-1": {
+  "goal": "We find: 14 − 7 = ?",
+  "steps": [
+   "Start at 14.",
+   "Jump back 4 to 10. 7 is 4 and 3.",
+   "10 − 3 = 7.",
+   "So 14 − 7 = 7."
+  ],
+  "why": "We jumped back to 10 first. Check: 7 + 7 = 14.",
+  "say": [
+   "Jump back 4 to 10.",
+   "3 more back is 7.",
+   "14 − 7 = 7."
+  ],
+  "answer": "14 − 7 = 7."
+ }
+}

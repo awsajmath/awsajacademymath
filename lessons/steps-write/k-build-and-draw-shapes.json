@@ -221,5 +221,20 @@
   ],
   "answer": "I drew a rectangle: 4 sides, 2 long and 2 short, so not a square.",
   "note": "make_it and see_it say to make and draw a square; this card asks for a 4-sided shape that is not a square."
+ },
+ "warm-0": {
+  "goal": "We find: 4 + 1 = ?",
+  "steps": [
+   "Count the red counters: 4.",
+   "Keep counting the blue: 5.",
+   "So 4 + 1 = 5."
+  ],
+  "why": "4 and 1 more make 5.",
+  "say": [
+   "4 and 1 more.",
+   "I count them all.",
+   "4 + 1 = 5."
+  ],
+  "answer": "4 + 1 = 5."
  }
 }

@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We find: 7 − 3 = ?",
+  "steps": [
+   "Count the counters: 7.",
+   "Take away 3.",
+   "Count the counters left: 1, 2, 3, 4.",
+   "So 7 − 3 = 4."
+  ],
+  "why": "7 take away 3 leaves 4.",
+  "say": [
+   "7 take away 3.",
+   "Count the counters left.",
+   "7 − 3 = 4."
+  ],
+  "answer": "7 − 3 = 4."
+ }
+}

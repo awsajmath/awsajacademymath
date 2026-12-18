@@ -295,5 +295,21 @@
    "Mo is not right."
   ],
   "answer": "1/10 is smaller than 1/6 because tenths are smaller parts than sixths."
+ },
+ "warm-0": {
+  "goal": "We find: 9 + 7 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 7 is 1 and 6.",
+   "10 and 6 more is 16.",
+   "So 9 + 7 = 16."
+  ],
+  "why": "We made 10 first. 10 and 6 make 16.",
+  "say": [
+   "9 and 1 make 10.",
+   "7 is 1 and 6.",
+   "10 and 6 is 16."
+  ],
+  "answer": "9 + 7 = 16."
  }
 }

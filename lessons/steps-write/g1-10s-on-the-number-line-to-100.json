@@ -42,5 +42,35 @@
    "10 more than 60 is 70."
   ],
   "answer": "10 more than 60 is 70."
+ },
+ "warm-0": {
+  "goal": "We find: 7 + 3 = ?",
+  "steps": [
+   "Start at 7.",
+   "Count on 3: 8, 9, 10.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "7 and 3 make 10. They fill the ten frame.",
+  "say": [
+   "7 and 3 make 10.",
+   "7 + 3 = 10."
+  ],
+  "answer": "7 + 3 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: 15 − 7 = ?",
+  "steps": [
+   "Start at 15.",
+   "Jump back 5 to 10. 7 is 5 and 2.",
+   "10 − 2 = 8.",
+   "So 15 − 7 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 7 = 15.",
+  "say": [
+   "Jump back 5 to 10.",
+   "2 more back is 8.",
+   "15 − 7 = 8."
+  ],
+  "answer": "15 − 7 = 8."
  }
 }

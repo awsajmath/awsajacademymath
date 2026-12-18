@@ -274,5 +274,20 @@
    "I circle 15."
   ],
   "answer": "Huda's mistake is 15. Huda should color 16."
+ },
+ "warm-0": {
+  "goal": "We find: 5 + 5 = ?",
+  "steps": [
+   "Count the red counters: 5.",
+   "Keep counting the blue: 6, 7, 8, 9, 10.",
+   "So 5 + 5 = 10."
+  ],
+  "why": "5 + 5 is a double. 5 and 5 more make 10.",
+  "say": [
+   "5 and 5 is a double.",
+   "I count them all.",
+   "5 + 5 = 10."
+  ],
+  "answer": "5 + 5 = 10."
  }
 }

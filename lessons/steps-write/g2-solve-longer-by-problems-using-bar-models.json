@@ -13,5 +13,21 @@
    "A triangle has 3 vertices."
   ],
   "answer": "A triangle has 3 vertices."
+ },
+ "warm-0": {
+  "goal": "We find: 7 + 6 = ?",
+  "steps": [
+   "Start at 7.",
+   "7 and 3 make 10. 6 is 3 and 3.",
+   "10 and 3 more is 13.",
+   "So 7 + 6 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "7 and 3 make 10.",
+   "6 is 3 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "7 + 6 = 13."
  }
 }

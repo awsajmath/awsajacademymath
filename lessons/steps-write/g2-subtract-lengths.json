@@ -1,0 +1,18 @@
+{
+ "warm-0": {
+  "goal": "We find: 16 − 8 = ?",
+  "steps": [
+   "Start at 16.",
+   "Jump back 6 to 10. 8 is 6 and 2.",
+   "10 − 2 = 8.",
+   "So 16 − 8 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 8 = 16.",
+  "say": [
+   "Jump back 6 to 10.",
+   "2 more back is 8.",
+   "16 − 8 = 8."
+  ],
+  "answer": "16 − 8 = 8."
+ }
+}

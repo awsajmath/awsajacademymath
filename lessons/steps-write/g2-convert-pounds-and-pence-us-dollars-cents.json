@@ -14,5 +14,22 @@
    "100, 200, 300, 400, 500."
   ],
   "answer": "The next numbers are 400 and 500."
+ },
+ "warm-0": {
+  "goal": "We find: 70 + 30 = ?",
+  "steps": [
+   "70 is 7 tens. 30 is 3 tens.",
+   "Think 7 + 3 = 10.",
+   "10 tens is 100.",
+   "So 70 + 30 = 100."
+  ],
+  "why": "7 + 3 = 10, so 7 tens + 3 tens = 10 tens.",
+  "say": [
+   "70 is 7 tens.",
+   "30 is 3 tens.",
+   "7 + 3 = 10.",
+   "70 + 30 = 100."
+  ],
+  "answer": "70 + 30 = 100."
  }
 }

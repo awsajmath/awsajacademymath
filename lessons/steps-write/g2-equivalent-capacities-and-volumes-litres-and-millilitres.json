@@ -1,0 +1,35 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 + 7 = ?",
+  "steps": [
+   "Start at 7, the bigger number.",
+   "7 and 3 make 10. 6 is 3 and 3.",
+   "10 and 3 more is 13.",
+   "So 6 + 7 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "7 and 3 make 10.",
+   "6 is 3 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "6 + 7 = 13."
+ },
+ "pre-0": {
+  "goal": "We find: 100 − 30 = ?",
+  "steps": [
+   "100 is 10 tens. 30 is 3 tens.",
+   "Think 10 − 3 = 7.",
+   "7 tens is 70.",
+   "So 100 − 30 = 70."
+  ],
+  "why": "10 − 3 = 7, so 10 tens − 3 tens = 7 tens.",
+  "say": [
+   "100 is 10 tens.",
+   "30 is 3 tens.",
+   "10 − 3 = 7.",
+   "100 − 30 = 70."
+  ],
+  "answer": "100 − 30 = 70."
+ }
+}

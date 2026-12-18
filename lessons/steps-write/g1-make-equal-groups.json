@@ -13,5 +13,37 @@
    "10, 15, 20."
   ],
   "answer": "The next number is 20."
+ },
+ "warm-0": {
+  "goal": "We find: 10 + 7 = ?",
+  "steps": [
+   "10 is one full ten.",
+   "Add 7 more ones.",
+   "1 ten and 7 ones is 17.",
+   "So 10 + 7 = 17."
+  ],
+  "why": "17 is 1 ten and 7 ones.",
+  "say": [
+   "10 is one full ten.",
+   "7 more is 17.",
+   "10 + 7 = 17."
+  ],
+  "answer": "10 + 7 = 17."
+ },
+ "warm-3": {
+  "goal": "We find: 18 − 6 = ?",
+  "steps": [
+   "18 is 10 and 8.",
+   "Think 8 − 6 = 2.",
+   "10 and 2 make 12.",
+   "So 18 − 6 = 12."
+  ],
+  "why": "The 10 stays. 8 − 6 = 2. Check: 12 + 6 = 18.",
+  "say": [
+   "18 is 10 and 8.",
+   "8 − 6 = 2.",
+   "18 − 6 = 12."
+  ],
+  "answer": "18 − 6 = 12."
  }
 }

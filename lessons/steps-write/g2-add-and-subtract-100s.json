@@ -283,5 +283,37 @@
    "The hundreds changed."
   ],
   "answer": "963 − 500 = 463. The hundreds changed."
+ },
+ "warm-0": {
+  "goal": "We find: 13 − 5 = ?",
+  "steps": [
+   "Start at 13.",
+   "Jump back 3 to 10. 5 is 3 and 2.",
+   "10 − 2 = 8.",
+   "So 13 − 5 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 5 = 13.",
+  "say": [
+   "Jump back 3 to 10.",
+   "2 more back is 8.",
+   "13 − 5 = 8."
+  ],
+  "answer": "13 − 5 = 8."
+ },
+ "pre-0": {
+  "goal": "We find: 8 − 5 = ?",
+  "steps": [
+   "Show 8 on the ten frame.",
+   "Take away 5.",
+   "Count what is left: 1, 2, 3.",
+   "So 8 − 5 = 3."
+  ],
+  "why": "8 take away 5 leaves 3. Check: 3 + 5 = 8.",
+  "say": [
+   "8 take away 5.",
+   "Count what is left.",
+   "8 − 5 = 3."
+  ],
+  "answer": "8 − 5 = 3."
  }
 }

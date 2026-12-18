@@ -29,5 +29,21 @@
    "Before 7 is 6."
   ],
   "answer": "The number before 7 is 6."
+ },
+ "warm-3": {
+  "goal": "We find: 8 − 3 = ?",
+  "steps": [
+   "Count the counters: 8.",
+   "Take away 3.",
+   "Count the counters left: 1, 2, 3, 4, 5.",
+   "So 8 − 3 = 5."
+  ],
+  "why": "8 take away 3 leaves 5.",
+  "say": [
+   "8 take away 3.",
+   "Count the counters left.",
+   "8 − 3 = 5."
+  ],
+  "answer": "8 − 3 = 5."
  }
 }

@@ -15,5 +15,38 @@
    "I circle yes."
   ],
   "answer": "Yes, one fourth (quarter) is shaded."
+ },
+ "warm-0": {
+  "goal": "We find: 8 + 5 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 5 is 2 and 3.",
+   "10 and 3 more is 13.",
+   "So 8 + 5 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "8 and 2 make 10.",
+   "5 is 2 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "8 + 5 = 13."
+ },
+ "warm-3": {
+  "goal": "We find: 50 + 30 = ?",
+  "steps": [
+   "50 is 5 tens. 30 is 3 tens.",
+   "Think 5 + 3 = 8.",
+   "8 tens is 80.",
+   "So 50 + 30 = 80."
+  ],
+  "why": "5 + 3 = 8, so 5 tens + 3 tens = 8 tens.",
+  "say": [
+   "50 is 5 tens.",
+   "30 is 3 tens.",
+   "5 + 3 = 8.",
+   "50 + 30 = 80."
+  ],
+  "answer": "50 + 30 = 80."
  }
 }

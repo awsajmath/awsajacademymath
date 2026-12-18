@@ -85,5 +85,21 @@
    "10, 8, 6, 4."
   ],
   "answer": "The missing numbers are 14, 10, 8 and 4."
+ },
+ "warm-0": {
+  "goal": "We find: 8 + 7 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "8 + 7 = 15."
  }
 }

@@ -1,0 +1,33 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "9 + 6 = 15."
+ },
+ "pre-1": {
+  "goal": "We find: 5 + 3 = ?",
+  "steps": [
+   "Start at 5.",
+   "Count on 3: 6, 7, 8.",
+   "So 5 + 3 = 8."
+  ],
+  "why": "5 and 3 more make 8.",
+  "say": [
+   "Start at 5.",
+   "Count on 3.",
+   "5 + 3 = 8."
+  ],
+  "answer": "5 + 3 = 8."
+ }
+}

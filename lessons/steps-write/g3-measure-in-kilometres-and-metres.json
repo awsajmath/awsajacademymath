@@ -14,5 +14,22 @@
    "I count 5 sides."
   ],
   "answer": "A pentagon has 5 sides."
+ },
+ "pre-1": {
+  "goal": "We find: 1,000 − 300 = ?",
+  "steps": [
+   "1,000 is 10 hundreds. 300 is 3 hundreds.",
+   "Think 10 − 3 = 7.",
+   "7 hundreds is 700.",
+   "So 1,000 − 300 = 700."
+  ],
+  "why": "10 − 3 = 7, so 10 hundreds − 3 hundreds = 7 hundreds.",
+  "say": [
+   "1,000 is 10 hundreds.",
+   "300 is 3 hundreds.",
+   "10 − 3 = 7.",
+   "1,000 − 300 = 700."
+  ],
+  "answer": "1,000 − 300 = 700."
  }
 }

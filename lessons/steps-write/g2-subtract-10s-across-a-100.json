@@ -296,5 +296,21 @@
    "Tens and hundreds changed."
   ],
   "answer": "260 − 90 = 170. The tens and the hundreds changed."
+ },
+ "warm-0": {
+  "goal": "We find: 15 − 8 = ?",
+  "steps": [
+   "Start at 15.",
+   "Jump back 5 to 10. 8 is 5 and 3.",
+   "10 − 3 = 7.",
+   "So 15 − 8 = 7."
+  ],
+  "why": "We jumped back to 10 first. Check: 7 + 8 = 15.",
+  "say": [
+   "Jump back 5 to 10.",
+   "3 more back is 7.",
+   "15 − 8 = 7."
+  ],
+  "answer": "15 − 8 = 7."
  }
 }

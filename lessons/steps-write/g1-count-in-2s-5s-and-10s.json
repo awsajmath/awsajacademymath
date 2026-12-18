@@ -351,5 +351,21 @@
    "The hexagon is in the middle."
   ],
   "answer": "The hexagon in the middle has 6 sides."
+ },
+ "warm-0": {
+  "goal": "We find: 10 − 7 = ?",
+  "steps": [
+   "Show 10 on the ten frame.",
+   "Take away 7.",
+   "Count what is left: 1, 2, 3.",
+   "So 10 − 7 = 3."
+  ],
+  "why": "10 take away 7 leaves 3. Check: 3 + 7 = 10.",
+  "say": [
+   "10 take away 7.",
+   "Count what is left.",
+   "10 − 7 = 3."
+  ],
+  "answer": "10 − 7 = 3."
  }
 }

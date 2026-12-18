@@ -30,5 +30,20 @@
    "13, 14, 15."
   ],
   "answer": "The missing numbers are 9, 12, 13 and 15."
+ },
+ "warm-0": {
+  "goal": "We find: 4 + 3 = ?",
+  "steps": [
+   "Start at 4.",
+   "Count on 3: 5, 6, 7.",
+   "So 4 + 3 = 7."
+  ],
+  "why": "4 and 3 more make 7.",
+  "say": [
+   "Start at 4.",
+   "Count on 3.",
+   "4 + 3 = 7."
+  ],
+  "answer": "4 + 3 = 7."
  }
 }

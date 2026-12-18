@@ -14,5 +14,36 @@
    "The triangle is the 3rd shape."
   ],
   "answer": "The triangle is the 3rd shape."
+ },
+ "pre-0": {
+  "goal": "We find: 2 + 1 = ?",
+  "steps": [
+   "Count the apples: 2.",
+   "Keep counting the 1 more apple: 3.",
+   "So 2 + 1 = 3."
+  ],
+  "why": "2 apples and 1 more make 3.",
+  "say": [
+   "2 and 1 more.",
+   "I count them all.",
+   "2 + 1 = 3."
+  ],
+  "answer": "2 + 1 = 3."
+ },
+ "pre-1": {
+  "goal": "We find: 4 − 1 = ?",
+  "steps": [
+   "Count the balls: 4.",
+   "Take away 1.",
+   "Count the balls left: 1, 2, 3.",
+   "So 4 − 1 = 3."
+  ],
+  "why": "4 take away 1 leaves 3.",
+  "say": [
+   "4 take away 1.",
+   "Count the balls left.",
+   "4 − 1 = 3."
+  ],
+  "answer": "4 − 1 = 3."
  }
 }

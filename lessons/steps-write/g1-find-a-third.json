@@ -276,5 +276,38 @@
    "12 balls are not red."
   ],
   "answer": "12 balls are not red."
+ },
+ "warm-0": {
+  "goal": "We find: 8 + 7 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "8 + 7 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: 70 − 40 = ?",
+  "steps": [
+   "70 is 7 tens. 40 is 4 tens.",
+   "Think 7 − 4 = 3.",
+   "3 tens is 30.",
+   "So 70 − 40 = 30."
+  ],
+  "why": "7 − 4 = 3, so 7 tens − 4 tens = 3 tens.",
+  "say": [
+   "70 is 7 tens.",
+   "40 is 4 tens.",
+   "7 − 4 = 3.",
+   "70 − 40 = 30."
+  ],
+  "answer": "70 − 40 = 30."
  }
 }

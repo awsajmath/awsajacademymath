@@ -15,5 +15,36 @@
    "in the middle."
   ],
   "answer": "The rectangle is in the middle."
+ },
+ "warm-0": {
+  "goal": "We find: 4 + 1 = ?",
+  "steps": [
+   "Count the red counters: 4.",
+   "Keep counting the blue: 5.",
+   "So 4 + 1 = 5."
+  ],
+  "why": "4 and 1 more make 5.",
+  "say": [
+   "4 and 1 more.",
+   "I count them all.",
+   "4 + 1 = 5."
+  ],
+  "answer": "4 + 1 = 5."
+ },
+ "warm-2": {
+  "goal": "We find: 6 − 2 = ?",
+  "steps": [
+   "Count the apples: 6.",
+   "Cross out 2.",
+   "Count the apples left: 1, 2, 3, 4.",
+   "So 6 − 2 = 4."
+  ],
+  "why": "6 take away 2 leaves 4.",
+  "say": [
+   "6 take away 2.",
+   "Count the apples left.",
+   "6 − 2 = 4."
+  ],
+  "answer": "6 − 2 = 4."
  }
 }

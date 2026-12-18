@@ -1,0 +1,33 @@
+{
+ "warm-0": {
+  "goal": "We find: 2 + 2 = ?",
+  "steps": [
+   "Count the red counters: 2.",
+   "Keep counting the blue: 3, 4.",
+   "So 2 + 2 = 4."
+  ],
+  "why": "2 + 2 is a double. 2 and 2 more make 4.",
+  "say": [
+   "2 and 2 is a double.",
+   "I count them all.",
+   "2 + 2 = 4."
+  ],
+  "answer": "2 + 2 = 4."
+ },
+ "warm-3": {
+  "goal": "We find: 8 − 2 = ?",
+  "steps": [
+   "Count the counters: 8.",
+   "Take away 2.",
+   "Count the counters left: 1, 2, 3, 4, 5, 6.",
+   "So 8 − 2 = 6."
+  ],
+  "why": "8 take away 2 leaves 6.",
+  "say": [
+   "8 take away 2.",
+   "Count the counters left.",
+   "8 − 2 = 6."
+  ],
+  "answer": "8 − 2 = 6."
+ }
+}

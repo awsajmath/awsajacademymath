@@ -33,5 +33,20 @@
    "I circle the circle."
   ],
   "answer": "The round shape with no corners is the circle."
+ },
+ "warm-0": {
+  "goal": "We find: 3 + 1 = ?",
+  "steps": [
+   "Count the red counters: 3.",
+   "Keep counting the blue: 4.",
+   "So 3 + 1 = 4."
+  ],
+  "why": "3 and 1 more make 4.",
+  "say": [
+   "3 and 1 more.",
+   "I count them all.",
+   "3 + 1 = 4."
+  ],
+  "answer": "3 + 1 = 4."
  }
 }

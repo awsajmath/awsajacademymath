@@ -284,5 +284,21 @@
    "The tens and hundreds change."
   ],
   "answer": "568 + 70 = 638. The tens and the hundreds changed."
+ },
+ "warm-0": {
+  "goal": "We find: 7 + 9 = ?",
+  "steps": [
+   "Start at 9, the bigger number.",
+   "9 and 1 make 10. 7 is 1 and 6.",
+   "10 and 6 more is 16.",
+   "So 7 + 9 = 16."
+  ],
+  "why": "We made 10 first. 10 and 6 make 16.",
+  "say": [
+   "9 and 1 make 10.",
+   "7 is 1 and 6.",
+   "10 and 6 is 16."
+  ],
+  "answer": "7 + 9 = 16."
  }
 }

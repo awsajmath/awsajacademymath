@@ -12,5 +12,20 @@
    "1 more than 46 is 47."
   ],
   "answer": "1 more than 46 is 47."
+ },
+ "warm-3": {
+  "goal": "We find: 5 + 4 = ?",
+  "steps": [
+   "Count the red counters: 5.",
+   "Keep counting the blue: 6, 7, 8, 9.",
+   "So 5 + 4 = 9."
+  ],
+  "why": "5 and 4 more make 9.",
+  "say": [
+   "5 and 4 more.",
+   "I count them all.",
+   "5 + 4 = 9."
+  ],
+  "answer": "5 + 4 = 9."
  }
 }

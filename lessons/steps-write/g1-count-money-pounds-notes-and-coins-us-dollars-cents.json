@@ -28,5 +28,38 @@
    "5, 10, 15, 20."
   ],
   "answer": "The next number is 20."
+ },
+ "warm-0": {
+  "goal": "We find: 13 − 5 = ?",
+  "steps": [
+   "Start at 13.",
+   "Jump back 3 to 10. 5 is 3 and 2.",
+   "10 − 2 = 8.",
+   "So 13 − 5 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 5 = 13.",
+  "say": [
+   "Jump back 3 to 10.",
+   "2 more back is 8.",
+   "13 − 5 = 8."
+  ],
+  "answer": "13 − 5 = 8."
+ },
+ "warm-3": {
+  "goal": "We find: 40 + 10 = ?",
+  "steps": [
+   "40 is 4 tens. 10 is 1 ten.",
+   "Think 4 + 1 = 5.",
+   "5 tens is 50.",
+   "So 40 + 10 = 50."
+  ],
+  "why": "4 + 1 = 5, so 4 tens + 1 ten = 5 tens.",
+  "say": [
+   "40 is 4 tens.",
+   "10 is 1 ten.",
+   "4 + 1 = 5.",
+   "40 + 10 = 50."
+  ],
+  "answer": "40 + 10 = 50."
  }
 }

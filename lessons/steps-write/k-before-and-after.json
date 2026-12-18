@@ -28,5 +28,20 @@
    "Before 9 comes 8."
   ],
   "answer": "8 comes before 9."
+ },
+ "warm-3": {
+  "goal": "We find: 6 + 3 = ?",
+  "steps": [
+   "Count the red counters: 6.",
+   "Keep counting the blue: 7, 8, 9.",
+   "So 6 + 3 = 9."
+  ],
+  "why": "6 and 3 more make 9.",
+  "say": [
+   "6 and 3 more.",
+   "I count them all.",
+   "6 + 3 = 9."
+  ],
+  "answer": "6 + 3 = 9."
  }
 }

@@ -319,5 +319,20 @@
    "Max is not right."
   ],
   "answer": "False: the parts are not equal, so the rectangle is not split in half."
+ },
+ "warm-0": {
+  "goal": "We find: 6 + 4 = ?",
+  "steps": [
+   "Count the red counters: 6.",
+   "Keep counting the blue: 7, 8, 9, 10.",
+   "So 6 + 4 = 10."
+  ],
+  "why": "6 and 4 more make 10.",
+  "say": [
+   "6 and 4 more.",
+   "I count them all.",
+   "6 + 4 = 10."
+  ],
+  "answer": "6 + 4 = 10."
  }
 }

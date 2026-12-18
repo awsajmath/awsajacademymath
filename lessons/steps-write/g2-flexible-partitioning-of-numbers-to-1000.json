@@ -1,0 +1,18 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 5 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 5 is 1 and 4.",
+   "10 and 4 more is 14.",
+   "So 9 + 5 = 14."
+  ],
+  "why": "We made 10 first. 10 and 4 make 14.",
+  "say": [
+   "9 and 1 make 10.",
+   "5 is 1 and 4.",
+   "10 and 4 is 14."
+  ],
+  "answer": "9 + 5 = 14."
+ }
+}

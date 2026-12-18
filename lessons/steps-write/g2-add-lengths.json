@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: 8 + 8 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 8 is 2 and 6.",
+   "10 and 6 more is 16.",
+   "So 8 + 8 = 16."
+  ],
+  "why": "8 + 8 is a double. We made 10 first. 10 and 6 make 16.",
+  "say": [
+   "8 and 2 make 10.",
+   "8 is 2 and 6.",
+   "10 and 6 is 16."
+  ],
+  "answer": "8 + 8 = 16."
+ }
+}

@@ -212,5 +212,35 @@
    "It is True."
   ],
   "answer": "True. Both are 57."
+ },
+ "warm-0": {
+  "goal": "We find: 7 + 3 = ?",
+  "steps": [
+   "Start at 7.",
+   "Count on 3: 8, 9, 10.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "7 and 3 make 10. They fill the ten frame.",
+  "say": [
+   "7 and 3 make 10.",
+   "7 + 3 = 10."
+  ],
+  "answer": "7 + 3 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: 15 − 6 = ?",
+  "steps": [
+   "Start at 15.",
+   "Jump back 5 to 10. 6 is 5 and 1.",
+   "10 − 1 = 9.",
+   "So 15 − 6 = 9."
+  ],
+  "why": "We jumped back to 10 first. Check: 9 + 6 = 15.",
+  "say": [
+   "Jump back 5 to 10.",
+   "1 more back is 9.",
+   "15 − 6 = 9."
+  ],
+  "answer": "15 − 6 = 9."
  }
 }

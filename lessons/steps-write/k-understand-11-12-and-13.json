@@ -12,5 +12,21 @@
    "1 more than 12 is 13."
   ],
   "answer": "1 more than 12 is 13."
+ },
+ "warm-0": {
+  "goal": "We find: 5 − 2 = ?",
+  "steps": [
+   "Count the cubes: 5.",
+   "Take away 2.",
+   "Count the cubes left: 1, 2, 3.",
+   "So 5 − 2 = 3."
+  ],
+  "why": "5 take away 2 leaves 3.",
+  "say": [
+   "5 take away 2.",
+   "Count the cubes left.",
+   "5 − 2 = 3."
+  ],
+  "answer": "5 − 2 = 3."
  }
 }

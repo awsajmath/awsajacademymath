@@ -14,5 +14,21 @@
    "40, 50, 60."
   ],
   "answer": "The next number is 60."
+ },
+ "warm-0": {
+  "goal": "We find: 10 − 4 = ?",
+  "steps": [
+   "Show 10 on the ten frame.",
+   "Take away 4.",
+   "Count what is left: 1, 2, 3, 4, 5, 6.",
+   "So 10 − 4 = 6."
+  ],
+  "why": "10 take away 4 leaves 6. Check: 6 + 4 = 10.",
+  "say": [
+   "10 take away 4.",
+   "Count what is left.",
+   "10 − 4 = 6."
+  ],
+  "answer": "10 − 4 = 6."
  }
 }

@@ -1,0 +1,18 @@
+{
+ "pre-1": {
+  "goal": "We find: 18 − 12 = ?",
+  "steps": [
+   "Start at 18.",
+   "12 is 10 and 2. Jump back 10 to 8.",
+   "Jump back 2 more to 6.",
+   "So 18 − 12 = 6."
+  ],
+  "why": "We took 10, then 2 more. Check: 6 + 12 = 18.",
+  "say": [
+   "18 − 10 = 8.",
+   "2 more back is 6.",
+   "18 − 12 = 6."
+  ],
+  "answer": "18 − 12 = 6."
+ }
+}

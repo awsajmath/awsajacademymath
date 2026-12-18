@@ -273,5 +273,36 @@
    "A fourth of 12 is 3."
   ],
   "answer": "Half of 12 is 6, and a fourth of 12 is 3."
+ },
+ "warm-0": {
+  "goal": "We find: 5 − 1 = ?",
+  "steps": [
+   "Count the cubes: 5.",
+   "Take away 1.",
+   "Count the cubes left: 1, 2, 3, 4.",
+   "So 5 − 1 = 4."
+  ],
+  "why": "5 take away 1 leaves 4.",
+  "say": [
+   "5 take away 1.",
+   "Count the cubes left.",
+   "5 − 1 = 4."
+  ],
+  "answer": "5 − 1 = 4."
+ },
+ "warm-2": {
+  "goal": "We find: 6 + 2 = ?",
+  "steps": [
+   "Count the stars: 6.",
+   "Keep counting the 2 more stars: 7, 8.",
+   "So 6 + 2 = 8."
+  ],
+  "why": "6 stars and 2 more make 8.",
+  "say": [
+   "6 and 2 more.",
+   "I count them all.",
+   "6 + 2 = 8."
+  ],
+  "answer": "6 + 2 = 8."
  }
 }

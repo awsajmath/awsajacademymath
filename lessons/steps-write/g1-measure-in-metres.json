@@ -14,5 +14,38 @@
    "A hexagon has 6 sides."
   ],
   "answer": "The shape has 6 sides."
+ },
+ "warm-1": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "9 + 6 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: 60 + 10 = ?",
+  "steps": [
+   "60 is 6 tens. 10 is 1 ten.",
+   "Think 6 + 1 = 7.",
+   "7 tens is 70.",
+   "So 60 + 10 = 70."
+  ],
+  "why": "6 + 1 = 7, so 6 tens + 1 ten = 7 tens.",
+  "say": [
+   "60 is 6 tens.",
+   "10 is 1 ten.",
+   "6 + 1 = 7.",
+   "60 + 10 = 70."
+  ],
+  "answer": "60 + 10 = 70."
  }
 }

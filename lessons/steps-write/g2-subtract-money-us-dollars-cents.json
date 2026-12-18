@@ -1,0 +1,36 @@
+{
+ "warm-0": {
+  "goal": "We find: 90 − 30 = ?",
+  "steps": [
+   "90 is 9 tens. 30 is 3 tens.",
+   "Think 9 − 3 = 6.",
+   "6 tens is 60.",
+   "So 90 − 30 = 60."
+  ],
+  "why": "9 − 3 = 6, so 9 tens − 3 tens = 6 tens.",
+  "say": [
+   "90 is 9 tens.",
+   "30 is 3 tens.",
+   "9 − 3 = 6.",
+   "90 − 30 = 60."
+  ],
+  "answer": "90 − 30 = 60."
+ },
+ "pre-0": {
+  "goal": "We find: 100 − 40 = ?",
+  "steps": [
+   "100 is 10 tens. 40 is 4 tens.",
+   "Think 10 − 4 = 6.",
+   "6 tens is 60.",
+   "So 100 − 40 = 60."
+  ],
+  "why": "10 − 4 = 6, so 10 tens − 4 tens = 6 tens.",
+  "say": [
+   "100 is 10 tens.",
+   "40 is 4 tens.",
+   "10 − 4 = 6.",
+   "100 − 40 = 60."
+  ],
+  "answer": "100 − 40 = 60."
+ }
+}

@@ -14,5 +14,20 @@
    "The triangle is in the middle."
   ],
   "answer": "The triangle is in the middle."
+ },
+ "pre-1": {
+  "goal": "We find: 2 + 2 = ?",
+  "steps": [
+   "Count the red counters: 2.",
+   "Keep counting the blue: 3, 4.",
+   "So 2 + 2 = 4."
+  ],
+  "why": "2 + 2 is a double. 2 and 2 more make 4.",
+  "say": [
+   "2 and 2 is a double.",
+   "I count them all.",
+   "2 + 2 = 4."
+  ],
+  "answer": "2 + 2 = 4."
  }
 }

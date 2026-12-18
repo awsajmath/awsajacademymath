@@ -1,0 +1,19 @@
+{
+ "warm-0": {
+  "goal": "We find: 40 + 50 = ?",
+  "steps": [
+   "40 is 4 tens. 50 is 5 tens.",
+   "Think 4 + 5 = 9.",
+   "9 tens is 90.",
+   "So 40 + 50 = 90."
+  ],
+  "why": "4 + 5 = 9, so 4 tens + 5 tens = 9 tens.",
+  "say": [
+   "40 is 4 tens.",
+   "50 is 5 tens.",
+   "4 + 5 = 9.",
+   "40 + 50 = 90."
+  ],
+  "answer": "40 + 50 = 90."
+ }
+}

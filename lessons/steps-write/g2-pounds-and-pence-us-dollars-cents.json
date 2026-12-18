@@ -1,0 +1,36 @@
+{
+ "warm-1": {
+  "goal": "We find: 50 + 10 = ?",
+  "steps": [
+   "50 is 5 tens. 10 is 1 ten.",
+   "Think 5 + 1 = 6.",
+   "6 tens is 60.",
+   "So 50 + 10 = 60."
+  ],
+  "why": "5 + 1 = 6, so 5 tens + 1 ten = 6 tens.",
+  "say": [
+   "50 is 5 tens.",
+   "10 is 1 ten.",
+   "5 + 1 = 6.",
+   "50 + 10 = 60."
+  ],
+  "answer": "50 + 10 = 60."
+ },
+ "warm-3": {
+  "goal": "We find: 100 − 30 = ?",
+  "steps": [
+   "100 is 10 tens. 30 is 3 tens.",
+   "Think 10 − 3 = 7.",
+   "7 tens is 70.",
+   "So 100 − 30 = 70."
+  ],
+  "why": "10 − 3 = 7, so 10 tens − 3 tens = 7 tens.",
+  "say": [
+   "100 is 10 tens.",
+   "30 is 3 tens.",
+   "10 − 3 = 7.",
+   "100 − 30 = 70."
+  ],
+  "answer": "100 − 30 = 70."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "pre-2": {
+  "goal": "We find: 8 − 3 = ?",
+  "steps": [
+   "Show 8 on the ten frame.",
+   "Take away 3.",
+   "Count what is left: 1, 2, 3, 4, 5.",
+   "So 8 − 3 = 5."
+  ],
+  "why": "8 take away 3 leaves 5. Check: 5 + 3 = 8.",
+  "say": [
+   "8 take away 3.",
+   "Count what is left.",
+   "8 − 3 = 5."
+  ],
+  "answer": "8 − 3 = 5."
+ }
+}

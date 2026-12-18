@@ -28,5 +28,37 @@
    "10, 15, 20."
   ],
   "answer": "The next number is 20."
+ },
+ "warm-0": {
+  "goal": "We find: 9 + 8 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 8 is 1 and 7.",
+   "10 and 7 more is 17.",
+   "So 9 + 8 = 17."
+  ],
+  "why": "We made 10 first. 10 and 7 make 17.",
+  "say": [
+   "9 and 1 make 10.",
+   "8 is 1 and 7.",
+   "10 and 7 is 17."
+  ],
+  "answer": "9 + 8 = 17."
+ },
+ "pre-2": {
+  "goal": "We find: 7 − 4 = ?",
+  "steps": [
+   "Show 7 on the ten frame.",
+   "Take away 4.",
+   "Count what is left: 1, 2, 3.",
+   "So 7 − 4 = 3."
+  ],
+  "why": "7 take away 4 leaves 3. Check: 3 + 4 = 7.",
+  "say": [
+   "7 take away 4.",
+   "Count what is left.",
+   "7 − 4 = 3."
+  ],
+  "answer": "7 − 4 = 3."
  }
 }

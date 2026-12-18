@@ -13,5 +13,22 @@
    "5, 10, 15, 20."
   ],
   "answer": "The next number is 20."
+ },
+ "pre-0": {
+  "goal": "We find: 50 + 30 = ?",
+  "steps": [
+   "50 is 5 tens. 30 is 3 tens.",
+   "Think 5 + 3 = 8.",
+   "8 tens is 80.",
+   "So 50 + 30 = 80."
+  ],
+  "why": "5 + 3 = 8, so 5 tens + 3 tens = 8 tens.",
+  "say": [
+   "50 is 5 tens.",
+   "30 is 3 tens.",
+   "5 + 3 = 8.",
+   "50 + 30 = 80."
+  ],
+  "answer": "50 + 30 = 80."
  }
 }

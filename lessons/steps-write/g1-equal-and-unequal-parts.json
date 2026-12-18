@@ -265,5 +265,21 @@
    "I circle No."
   ],
   "answer": "Tiny is not right: each group has 4, so the groups are equal."
+ },
+ "warm-0": {
+  "goal": "We find: 9 + 4 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 4 is 1 and 3.",
+   "10 and 3 more is 13.",
+   "So 9 + 4 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "9 and 1 make 10.",
+   "4 is 1 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "9 + 4 = 13."
  }
 }

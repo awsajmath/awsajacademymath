@@ -308,5 +308,37 @@
   ],
   "answer": "Row 1 is 38, 48, 58, and row 2 is 70, 80, 90.",
   "note": "Card text shows only 'Complete the table'; the given numbers 38 and 90 are read from the guide."
+ },
+ "warm-0": {
+  "goal": "We find: 12 − 5 = ?",
+  "steps": [
+   "Start at 12.",
+   "Jump back 2 to 10. 5 is 2 and 3.",
+   "10 − 3 = 7.",
+   "So 12 − 5 = 7."
+  ],
+  "why": "We jumped back to 10 first. Check: 7 + 5 = 12.",
+  "say": [
+   "Jump back 2 to 10.",
+   "3 more back is 7.",
+   "12 − 5 = 7."
+  ],
+  "answer": "12 − 5 = 7."
+ },
+ "warm-3": {
+  "goal": "We find: 8 + 7 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "8 + 7 = 15."
  }
 }

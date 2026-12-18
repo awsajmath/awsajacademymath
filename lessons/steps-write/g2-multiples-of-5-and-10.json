@@ -67,5 +67,21 @@
    "A hexagon has 6 vertices."
   ],
   "answer": "The shape has 6 vertices."
+ },
+ "warm-0": {
+  "goal": "We find: 17 − 8 = ?",
+  "steps": [
+   "Start at 17.",
+   "Jump back 7 to 10. 8 is 7 and 1.",
+   "10 − 1 = 9.",
+   "So 17 − 8 = 9."
+  ],
+  "why": "We jumped back to 10 first. Check: 9 + 8 = 17.",
+  "say": [
+   "Jump back 7 to 10.",
+   "1 more back is 9.",
+   "17 − 8 = 9."
+  ],
+  "answer": "17 − 8 = 9."
  }
 }

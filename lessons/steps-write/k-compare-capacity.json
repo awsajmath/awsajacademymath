@@ -1,0 +1,17 @@
+{
+ "warm-1": {
+  "goal": "We find: 5 + 2 = ?",
+  "steps": [
+   "Count the red counters: 5.",
+   "Keep counting the blue: 6, 7.",
+   "So 5 + 2 = 7."
+  ],
+  "why": "5 and 2 more make 7.",
+  "say": [
+   "5 and 2 more.",
+   "I count them all.",
+   "5 + 2 = 7."
+  ],
+  "answer": "5 + 2 = 7."
+ }
+}

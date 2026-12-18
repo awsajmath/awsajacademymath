@@ -1,0 +1,19 @@
+{
+ "pre-0": {
+  "goal": "We find: 3,000 + 1,000 = ?",
+  "steps": [
+   "3,000 is 3 thousands. 1,000 is 1 thousand.",
+   "Think 3 + 1 = 4.",
+   "4 thousands is 4,000.",
+   "So 3,000 + 1,000 = 4,000."
+  ],
+  "why": "3 + 1 = 4, so 3 thousands + 1 thousand = 4 thousands.",
+  "say": [
+   "3,000 is 3 thousands.",
+   "1,000 is 1 thousand.",
+   "3 + 1 = 4.",
+   "3,000 + 1,000 = 4,000."
+  ],
+  "answer": "3,000 + 1,000 = 4,000."
+ }
+}

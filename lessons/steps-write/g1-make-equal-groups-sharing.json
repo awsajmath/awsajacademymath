@@ -1,0 +1,34 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 9 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 9 is 1 and 8.",
+   "10 and 8 more is 18.",
+   "So 9 + 9 = 18."
+  ],
+  "why": "9 + 9 is a double. We made 10 first. 10 and 8 make 18.",
+  "say": [
+   "9 and 1 make 10.",
+   "9 is 1 and 8.",
+   "10 and 8 is 18."
+  ],
+  "answer": "9 + 9 = 18."
+ },
+ "warm-3": {
+  "goal": "We find: 17 − 5 = ?",
+  "steps": [
+   "17 is 10 and 7.",
+   "Think 7 − 5 = 2.",
+   "10 and 2 make 12.",
+   "So 17 − 5 = 12."
+  ],
+  "why": "The 10 stays. 7 − 5 = 2. Check: 12 + 5 = 17.",
+  "say": [
+   "17 is 10 and 7.",
+   "7 − 5 = 2.",
+   "17 − 5 = 12."
+  ],
+  "answer": "17 − 5 = 12."
+ }
+}

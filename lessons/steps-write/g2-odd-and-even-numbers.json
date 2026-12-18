@@ -30,5 +30,19 @@
    "A quadrilateral has 4 vertices."
   ],
   "answer": "A quadrilateral has 4 vertices."
+ },
+ "pre-1": {
+  "goal": "We find: 5 + 5 = ?",
+  "steps": [
+   "Start at 5.",
+   "Count on 5: 6, 7, 8, 9, 10.",
+   "So 5 + 5 = 10."
+  ],
+  "why": "5 and 5 make 10. They fill the ten frame.",
+  "say": [
+   "5 and 5 make 10.",
+   "5 + 5 = 10."
+  ],
+  "answer": "5 + 5 = 10."
  }
 }

@@ -1,0 +1,18 @@
+{
+ "warm-0": {
+  "goal": "We find: 5 − 1 = ?",
+  "steps": [
+   "Count the counters: 5.",
+   "Take away 1.",
+   "Count the counters left: 1, 2, 3, 4.",
+   "So 5 − 1 = 4."
+  ],
+  "why": "5 take away 1 leaves 4.",
+  "say": [
+   "5 take away 1.",
+   "Count the counters left.",
+   "5 − 1 = 4."
+  ],
+  "answer": "5 − 1 = 4."
+ }
+}

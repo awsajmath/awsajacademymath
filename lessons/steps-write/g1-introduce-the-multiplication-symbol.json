@@ -28,5 +28,38 @@
    "A triangle has 3 sides."
   ],
   "answer": "A triangle has 3 sides."
+ },
+ "warm-0": {
+  "goal": "We find: 10 − 3 = ?",
+  "steps": [
+   "Show 10 on the ten frame.",
+   "Take away 3.",
+   "Count what is left: 1, 2, 3, 4, 5, 6, 7.",
+   "So 10 − 3 = 7."
+  ],
+  "why": "10 take away 3 leaves 7. Check: 7 + 3 = 10.",
+  "say": [
+   "10 take away 3.",
+   "Count what is left.",
+   "10 − 3 = 7."
+  ],
+  "answer": "10 − 3 = 7."
+ },
+ "warm-3": {
+  "goal": "We find: 30 + 20 = ?",
+  "steps": [
+   "30 is 3 tens. 20 is 2 tens.",
+   "Think 3 + 2 = 5.",
+   "5 tens is 50.",
+   "So 30 + 20 = 50."
+  ],
+  "why": "3 + 2 = 5, so 3 tens + 2 tens = 5 tens.",
+  "say": [
+   "30 is 3 tens.",
+   "20 is 2 tens.",
+   "3 + 2 = 5.",
+   "30 + 20 = 50."
+  ],
+  "answer": "30 + 20 = 50."
  }
 }

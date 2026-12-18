@@ -1,0 +1,34 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 − 4 = ?",
+  "steps": [
+   "Show 9 on the ten frame.",
+   "Take away 4.",
+   "Count what is left: 1, 2, 3, 4, 5.",
+   "So 9 − 4 = 5."
+  ],
+  "why": "9 take away 4 leaves 5. Check: 5 + 4 = 9.",
+  "say": [
+   "9 take away 4.",
+   "Count what is left.",
+   "9 − 4 = 5."
+  ],
+  "answer": "9 − 4 = 5."
+ },
+ "pre-1": {
+  "goal": "We find: 8 − 4 = ?",
+  "steps": [
+   "Show 8 on the ten frame.",
+   "Take away 4.",
+   "Count what is left: 1, 2, 3, 4.",
+   "So 8 − 4 = 4."
+  ],
+  "why": "8 take away 4 leaves 4. Check: 4 + 4 = 8.",
+  "say": [
+   "8 take away 4.",
+   "Count what is left.",
+   "8 − 4 = 4."
+  ],
+  "answer": "8 − 4 = 4."
+ }
+}

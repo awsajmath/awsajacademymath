@@ -1,0 +1,35 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 5 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 5 is 2 and 3.",
+   "10 and 3 more is 13.",
+   "So 8 + 5 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "8 and 2 make 10.",
+   "5 is 2 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "8 + 5 = 13."
+ },
+ "pre-1": {
+  "goal": "We find: 50 + 20 = ?",
+  "steps": [
+   "50 is 5 tens. 20 is 2 tens.",
+   "Think 5 + 2 = 7.",
+   "7 tens is 70.",
+   "So 50 + 20 = 70."
+  ],
+  "why": "5 + 2 = 7, so 5 tens + 2 tens = 7 tens.",
+  "say": [
+   "50 is 5 tens.",
+   "20 is 2 tens.",
+   "5 + 2 = 7.",
+   "50 + 20 = 70."
+  ],
+  "answer": "50 + 20 = 70."
+ }
+}

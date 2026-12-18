@@ -1,0 +1,63 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 1 = ?",
+  "steps": [
+   "Start at 9.",
+   "Count on 1: 10.",
+   "So 9 + 1 = 10."
+  ],
+  "why": "9 and 1 make 10. They fill the ten frame.",
+  "say": [
+   "9 and 1 make 10.",
+   "9 + 1 = 10."
+  ],
+  "answer": "9 + 1 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: 16 + 4 = ?",
+  "steps": [
+   "16 is 10 and 6.",
+   "Think 6 + 4 = 10.",
+   "10 and 10 make 20.",
+   "So 16 + 4 = 20."
+  ],
+  "why": "6 and 4 make a new ten. 2 tens make 20.",
+  "say": [
+   "16 is 10 and 6.",
+   "6 + 4 = 10.",
+   "16 + 4 = 20."
+  ],
+  "answer": "16 + 4 = 20."
+ },
+ "pre-0": {
+  "goal": "We find: 3 + 5 = ?",
+  "steps": [
+   "Start at 5, the bigger number.",
+   "Count on 3: 6, 7, 8.",
+   "So 3 + 5 = 8."
+  ],
+  "why": "5 and 3 more make 8.",
+  "say": [
+   "Start at 5.",
+   "Count on 3.",
+   "3 + 5 = 8."
+  ],
+  "answer": "3 + 5 = 8."
+ },
+ "pre-2": {
+  "goal": "We find: 8 − 3 = ?",
+  "steps": [
+   "Show 8 on the ten frame.",
+   "Take away 3.",
+   "Count what is left: 1, 2, 3, 4, 5.",
+   "So 8 − 3 = 5."
+  ],
+  "why": "8 take away 3 leaves 5. Check: 5 + 3 = 8.",
+  "say": [
+   "8 take away 3.",
+   "Count what is left.",
+   "8 − 3 = 5."
+  ],
+  "answer": "8 − 3 = 5."
+ }
+}

@@ -330,5 +330,35 @@
    "4 sides: B, D, F."
   ],
   "answer": "For example, 3 sides: A, C and E, and 4 sides: B, D and F."
+ },
+ "warm-0": {
+  "goal": "We find: 4 + 6 = ?",
+  "steps": [
+   "Start at 6, the bigger number.",
+   "Count on 4: 7, 8, 9, 10.",
+   "So 4 + 6 = 10."
+  ],
+  "why": "4 and 6 make 10. They fill the ten frame.",
+  "say": [
+   "4 and 6 make 10.",
+   "4 + 6 = 10."
+  ],
+  "answer": "4 + 6 = 10."
+ },
+ "warm-2": {
+  "goal": "We find: 15 − 5 = ?",
+  "steps": [
+   "15 is 10 and 5.",
+   "Think 5 − 5 = 0.",
+   "Only the 10 is left.",
+   "So 15 − 5 = 10."
+  ],
+  "why": "The 10 stays. 5 − 5 = 0. Check: 10 + 5 = 15.",
+  "say": [
+   "15 is 10 and 5.",
+   "5 − 5 = 0.",
+   "15 − 5 = 10."
+  ],
+  "answer": "15 − 5 = 10."
  }
 }

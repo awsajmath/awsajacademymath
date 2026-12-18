@@ -349,5 +349,53 @@
    "I circle the triangle."
   ],
   "answer": "The triangle has 3 sides."
+ },
+ "warm-0": {
+  "goal": "We find: 9 − 4 = ?",
+  "steps": [
+   "Show 9 on the ten frame.",
+   "Take away 4.",
+   "Count what is left: 1, 2, 3, 4, 5.",
+   "So 9 − 4 = 5."
+  ],
+  "why": "9 take away 4 leaves 5. Check: 5 + 4 = 9.",
+  "say": [
+   "9 take away 4.",
+   "Count what is left.",
+   "9 − 4 = 5."
+  ],
+  "answer": "9 − 4 = 5."
+ },
+ "warm-3": {
+  "goal": "We find: 30 + 40 = ?",
+  "steps": [
+   "30 is 3 tens. 40 is 4 tens.",
+   "Think 3 + 4 = 7.",
+   "7 tens is 70.",
+   "So 30 + 40 = 70."
+  ],
+  "why": "3 + 4 = 7, so 3 tens + 4 tens = 7 tens.",
+  "say": [
+   "30 is 3 tens.",
+   "40 is 4 tens.",
+   "3 + 4 = 7.",
+   "30 + 40 = 70."
+  ],
+  "answer": "30 + 40 = 70."
+ },
+ "pre-1": {
+  "goal": "We find: 6 + 3 = ?",
+  "steps": [
+   "Start at 6.",
+   "Count on 3: 7, 8, 9.",
+   "So 6 + 3 = 9."
+  ],
+  "why": "6 and 3 more make 9.",
+  "say": [
+   "Start at 6.",
+   "Count on 3.",
+   "6 + 3 = 9."
+  ],
+  "answer": "6 + 3 = 9."
  }
 }

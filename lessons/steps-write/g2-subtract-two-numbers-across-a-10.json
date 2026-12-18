@@ -1,0 +1,18 @@
+{
+ "warm-0": {
+  "goal": "We find: 13 − 6 = ?",
+  "steps": [
+   "Start at 13.",
+   "Jump back 3 to 10. 6 is 3 and 3.",
+   "10 − 3 = 7.",
+   "So 13 − 6 = 7."
+  ],
+  "why": "We jumped back to 10 first. Check: 7 + 6 = 13.",
+  "say": [
+   "Jump back 3 to 10.",
+   "3 more back is 7.",
+   "13 − 6 = 7."
+  ],
+  "answer": "13 − 6 = 7."
+ }
+}
