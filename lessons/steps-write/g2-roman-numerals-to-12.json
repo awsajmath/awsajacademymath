@@ -49,7 +49,7 @@
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way round: half past.",
-   "The short hand is halfway between 2 and 3. It has just gone past 2.",
+   "The short hand is halfway between 2 and 3. It has gone past 2.",
    "2 o’clock: no. The long hand is not on 12.",
    "Half past 2: yes.",
    "So circle half past 2."
@@ -81,7 +81,7 @@
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to VI (6). It has gone half way round: half past.",
-   "The short hand is halfway between VII (7) and VIII (8). It has just gone past VII (7).",
+   "The short hand is halfway between VII (7) and VIII (8). It has gone past VII (7).",
    "7 o’clock: no. The long hand is not on 12.",
    "Half past 7: yes.",
    "So circle half past 7."
@@ -113,7 +113,7 @@
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to VI (6). It has gone half way round: half past.",
-   "The short hand is halfway between XI (11) and XII (12). It has just gone past XI (11).",
+   "The short hand is halfway between XI (11) and XII (12). It has gone past XI (11).",
    "Half past 11: yes.",
    "Half past 12: no. The short hand has gone past 11, not 12.",
    "So circle half past 11."

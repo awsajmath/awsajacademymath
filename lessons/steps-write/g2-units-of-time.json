@@ -346,7 +346,7 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
-   "The short hand has just gone past 4. That is the hour.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
    "So the time is 25 minutes past 4."
   ],
   "why": "The long hand shows 25 minutes, and the short hand has gone past 4.",

@@ -31,6 +31,11 @@ Started 14 Dec 2026 by the L6 + L5 thread. Branch claude/project-thread-ut1dxd (
 - Doubtful: free G2-G3 warm-ups use the digital last step unless the card key is in words (follows the card key, as L6 does); w2d items show "60 − 15 = 45" before the So line (the L6 steps do the same).
 - Browser tests not run (no Chromium here).
 
+### tell-time spot-check fixes (18 Dec, L6 29b0336f7b merged)
+- Faults 1-8 of the L5 spot check fixed with the report's fix text (g1 half past 4 draw in words; g1 pre-0 in words, "20 minutes past 2"; g2-multiples-of-10 count stops one short; 2 wrong-choice reasons; 2 "So circle" lines; g2-use-arrays o’clock form; 5 digital draw entries split step 1; 10 K why lines without minutes). Also g2-tell-the-time-to-the-minute warm-1 now "20 minutes past 8", and rounding g3-round-to-the-nearest-10 ido-0 shorter So line.
+- Hour hand now matches the new L6 steps: half past says "It has gone past N" (no "just"); "just past" only for 1-10 minutes past; 11-29 minutes past say "The short hand is between N and N+1. It has gone past N." and draws "the short hand is between 4 and 5". 3 card keys still say "just past" (g1 quarter past 3 and past 6 draws, g2 2:17 draw); entries follow the L6 rule.
+- 118 entries in 63 files (117 tell-time, 1 rounding). Answers and So lines match the keys (script); chain.py only the 4 known false positives; publish --check clean. Browser tests not run (no Chromium here).
+
 ## Review fixes (18 Dec, fraction-decimal-percent, Fable spot-check of all 372; /tmp/review-w8/REPORT-l5fdp.md)
 - Math was right everywhere (1,812 conversion pairs and 254 sums recomputed by the reviewer). 7 fault groups fixed in 33 entries, the replacement text as the report gives it:
 - Fault 1 (counters read as squares): g3-hundredths-as-decimals wedo-0 now "The picture shows 6 counters. Each counter says 0.01." / "0.01 is 1 hundredth, a tiny part of 1."; note now "The counters are only in the picture; ...".

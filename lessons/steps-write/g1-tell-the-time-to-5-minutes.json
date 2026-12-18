@@ -20,7 +20,7 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way round: half past.",
-   "The short hand is halfway between 3 and 4. It has just gone past 3.",
+   "The short hand is halfway between 3 and 4. It has gone past 3.",
    "So the time is half past 3."
   ],
   "why": "Half way round is 30 minutes, so it is 30 minutes past 3.",
@@ -35,7 +35,7 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 3. It has gone a quarter of the way round: quarter past.",
-   "The short hand has just gone past 4.",
+   "The short hand is between 4 and 5. It has gone past 4.",
    "So the time is quarter past 4."
   ],
   "why": "A quarter of the way round is 15 minutes, so it is 15 minutes past 4.",
@@ -81,7 +81,7 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
-   "The short hand has just gone past 9. That is the hour.",
+   "The short hand is between 9 and 10. It has gone past 9. That is the hour.",
    "So the time is 25 minutes past 9."
   ],
   "why": "The long hand shows 25 minutes, and the short hand has gone past 9.",
@@ -112,8 +112,8 @@
   "goal": "We find: where the hands go for 20 minutes past 3.",
   "steps": [
    "Count in 5s from 12: 5, 10, 15, 20. Stop there.",
-   "The short hand has just gone past the hour.",
-   "So draw both hands: the long hand points to 4, and the short hand is just past 3."
+   "The short hand has gone past the hour. It is between the hour and the next number.",
+   "So draw both hands: the long hand points to 4, and the short hand is between 3 and 4."
   ],
   "why": "20 minutes past 3: the long hand counts the minutes, and the short hand has gone past 3.",
   "say": [
@@ -121,7 +121,7 @@
    "The short hand shows the hour.",
    "Draw 20 minutes past 3."
   ],
-  "answer": "The long hand points to 4. The short hand is just past 3."
+  "answer": "The long hand points to 4. The short hand is between 3 and 4."
  },
  "youdo-0": {
   "goal": "We find: what time the clock shows.",
@@ -142,7 +142,7 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
-   "The short hand has just gone past 1. That is the hour.",
+   "The short hand is between 1 and 2. It has gone past 1. That is the hour.",
    "So the time is 25 minutes past 1."
   ],
   "why": "The long hand shows 25 minutes, and the short hand has gone past 1.",
@@ -188,7 +188,7 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
-   "The short hand has just gone past 3. That is the hour.",
+   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
    "So the time is 20 minutes past 3."
   ],
   "why": "The long hand shows 20 minutes, and the short hand has gone past 3.",
@@ -204,7 +204,7 @@
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
-   "The short hand has just gone past 7. That is the hour.",
+   "The short hand is between 7 and 8. It has gone past 7. That is the hour.",
    "20 minutes past 7: yes.",
    "4 minutes past 7: no. At 4 minutes past, the long hand is near 12.",
    "20 minutes to 7: no. The long hand is on the right, the “past” side.",

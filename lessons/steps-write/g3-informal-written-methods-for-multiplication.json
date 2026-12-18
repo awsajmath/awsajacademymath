@@ -3,7 +3,7 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
-   "The short hand has just gone past 9. That is the hour.",
+   "The short hand is between 9 and 10. It has gone past 9. That is the hour.",
    "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
    "So the time is 9:20."
   ],

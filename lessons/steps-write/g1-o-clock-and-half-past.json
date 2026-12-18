@@ -68,7 +68,7 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way round: half past.",
-   "The short hand is halfway between 2 and 3. It has just gone past 2.",
+   "The short hand is halfway between 2 and 3. It has gone past 2.",
    "So the time is half past 2."
   ],
   "why": "Half way round is 30 minutes, so it is 30 minutes past 2.",
@@ -99,7 +99,7 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way round: half past.",
-   "The short hand is halfway between 10 and 11. It has just gone past 10.",
+   "The short hand is halfway between 10 and 11. It has gone past 10.",
    "Half past is 30 minutes. Now write it: the hour, then :, then the minutes.",
    "So it is half past 10. Write 10:30."
   ],
@@ -130,7 +130,7 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way round: half past.",
-   "The short hand is halfway between 1 and 2. It has just gone past 1.",
+   "The short hand is halfway between 1 and 2. It has gone past 1.",
    "So the time is half past 1."
   ],
   "why": "Half way round is 30 minutes, so it is 30 minutes past 1.",
@@ -209,7 +209,7 @@
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way round: half past.",
-   "The short hand is halfway between 5 and 6. It has just gone past 5.",
+   "The short hand is halfway between 5 and 6. It has gone past 5.",
    "a) 5 o’clock: no. The long hand is not on 12.",
    "b) half past 5: yes.",
    "c) half past 6: no. The short hand has gone past 5, not 6.",
@@ -227,7 +227,7 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way round: half past.",
-   "The short hand is halfway between 8 and 9. It has just gone past 8.",
+   "The short hand is halfway between 8 and 9. It has gone past 8.",
    "Half past is 30 minutes. Now write it: the hour, then :, then the minutes.",
    "So it is half past 8. Write 8:30."
   ],

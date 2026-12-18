@@ -167,8 +167,8 @@
   "goal": "We find: half past 7 in digits.",
   "steps": [
    "Half past: the long hand has gone half way round from 12.",
-   "Count in 5s from 12 to 6: 5, 10, 15, 20, 25, 30.",
-   "So half past 7 is 7:30."
+   "Count in 5s from 12 to 6: 5, 10, 15, 20, 25. Then 1 more 5.",
+   "So half past is 30 minutes. Half past 7 is 7:30."
   ],
   "why": "Half way round is 30 minutes, so half past 7 is 30 minutes past 7.",
   "say": [

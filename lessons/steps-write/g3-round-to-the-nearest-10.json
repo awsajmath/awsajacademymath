@@ -310,7 +310,7 @@
    "Mark halfway: 75.",
    "73 is before halfway.",
    "73 is closer to 70 than 80.",
-   "So 73 is between 70 and 80. It is closer to 70. 73 rounds to 70."
+   "So 73 is closer to 70. 73 rounds to 70."
   ],
   "why": "73 is before halfway, 75, so it is closer to 70.",
   "say": [

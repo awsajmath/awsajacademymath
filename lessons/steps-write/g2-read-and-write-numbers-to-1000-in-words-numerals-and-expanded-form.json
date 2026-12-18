@@ -379,7 +379,7 @@
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way round: half past.",
-   "The short hand is halfway between 7 and 8. It has just gone past 7.",
+   "The short hand is halfway between 7 and 8. It has gone past 7.",
    "7 o’clock: no. The long hand is not on 12.",
    "Half past 7: yes.",
    "So circle half past 7."

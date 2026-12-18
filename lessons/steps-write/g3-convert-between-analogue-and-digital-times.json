@@ -52,7 +52,7 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25.",
-   "The short hand has just gone past 2. That is the hour.",
+   "The short hand is between 2 and 3. It has gone past 2. That is the hour.",
    "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
    "So the time is 2:25."
   ],
@@ -150,7 +150,7 @@
   "goal": "We find: the digital time.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
-   "The short hand has just gone past 3. That is the hour.",
+   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
    "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
    "So the time is 3:20."
   ],
@@ -234,7 +234,7 @@
   "goal": "We find: the digital time.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15.",
-   "The short hand has just gone past 5. That is the hour.",
+   "The short hand is between 5 and 6. It has gone past 5. That is the hour.",
    "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
    "It is in the evening, so write p.m.",
    "So the time is 5:15 p.m."

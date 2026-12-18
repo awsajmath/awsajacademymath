@@ -49,10 +49,10 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The minute hand points to 6. It has gone half way round: half past.",
-   "The hour hand is halfway between 1 and 2. It has just gone past 1.",
+   "The hour hand is halfway between 1 and 2. It has gone past 1.",
    "So the hour hand is between 1 and 2. It is half past 1."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 1.",
+  "why": "Half way round is half past, and the short hand has gone past 1.",
   "say": [
    "The minute hand is on 6.",
    "That means half past.",
@@ -64,10 +64,10 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way round: half past.",
-   "The short hand is halfway between 7 and 8. It has just gone past 7.",
+   "The short hand is halfway between 7 and 8. It has gone past 7.",
    "So the time is half past 7."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 7.",
+  "why": "Half way round is half past, and the short hand has gone past 7.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -79,10 +79,10 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way round: half past.",
-   "The short hand is halfway between 9 and 10. It has just gone past 9.",
+   "The short hand is halfway between 9 and 10. It has gone past 9.",
    "So the time is half past 9."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 9.",
+  "why": "Half way round is half past, and the short hand has gone past 9.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -97,7 +97,7 @@
    "The short hand moves half way to the next number.",
    "So draw both hands: the long hand points to 6, and the short hand is halfway between 2 and 3."
   ],
-  "why": "Half past is 30 minutes. The short hand is half way from 2 to 3.",
+  "why": "At half past the long hand is on 6. The short hand is half way from 2 to 3.",
   "say": [
    "The long hand shows the minutes.",
    "The short hand shows the hour.",
@@ -109,10 +109,10 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way round: half past.",
-   "The short hand is halfway between 4 and 5. It has just gone past 4.",
+   "The short hand is halfway between 4 and 5. It has gone past 4.",
    "So the time is half past 4."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 4.",
+  "why": "Half way round is half past, and the short hand has gone past 4.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -124,10 +124,10 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way round: half past.",
-   "The short hand is halfway between 10 and 11. It has just gone past 10.",
+   "The short hand is halfway between 10 and 11. It has gone past 10.",
    "So the time is half past 10."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 10.",
+  "why": "Half way round is half past, and the short hand has gone past 10.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -139,12 +139,12 @@
   "goal": "We decide: which time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way round: half past.",
-   "The short hand is halfway between 6 and 7. It has just gone past 6.",
+   "The short hand is halfway between 6 and 7. It has gone past 6.",
    "6 o’clock: no. The long hand is not on 12.",
    "Half past 6: yes.",
    "So circle half past 6."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 6.",
+  "why": "Half way round is half past, and the short hand has gone past 6.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -159,7 +159,7 @@
    "The short hand moves half way to the next number.",
    "So draw both hands: the long hand points to 6, and the short hand is halfway between 5 and 6."
   ],
-  "why": "Half past is 30 minutes. The short hand is half way from 5 to 6.",
+  "why": "At half past the long hand is on 6. The short hand is half way from 5 to 6.",
   "say": [
    "The long hand shows the minutes.",
    "The short hand shows the hour.",
@@ -171,10 +171,10 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way round: half past.",
-   "The short hand is halfway between 8 and 9. It has just gone past 8.",
+   "The short hand is halfway between 8 and 9. It has gone past 8.",
    "So the time is half past 8."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 8.",
+  "why": "Half way round is half past, and the short hand has gone past 8.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -207,7 +207,7 @@
    "The short hand moves half way to the next number.",
    "So draw both hands: the long hand points to 6, and the short hand is halfway between 11 and 12."
   ],
-  "why": "Half past is 30 minutes. The short hand is half way from 11 to 12.",
+  "why": "At half past the long hand is on 6. The short hand is half way from 11 to 12.",
   "say": [
    "The long hand shows the minutes.",
    "The short hand shows the hour.",

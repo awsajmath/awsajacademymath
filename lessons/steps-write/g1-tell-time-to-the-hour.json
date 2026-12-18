@@ -19,7 +19,7 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 6. It has gone half way round: half past.",
-   "The short hand is halfway between 7 and 8. It has just gone past 7.",
+   "The short hand is halfway between 7 and 8. It has gone past 7.",
    "So the time is half past 7."
   ],
   "why": "Half way round is 30 minutes, so it is 30 minutes past 7.",
@@ -31,18 +31,17 @@
   "answer": "The time is half past 7."
  },
  "warm-3": {
-  "goal": "We find: where the hands go for 4:30.",
+  "goal": "We find: where the hands go for half past 4.",
   "steps": [
-   "Read the digital clock: 4:30. The hour is before the :. The minutes are after it. 4:30 is 30 minutes past 4.",
-   "Count in 5s from 12: 5, 10, 15, 20, 25, 30. Stop there.",
+   "Half past: the long hand goes half way round from 12.",
    "The short hand moves half way to the next number.",
    "So draw both hands: the long hand points to 6, and the short hand is halfway between 4 and 5."
   ],
-  "why": "30 minutes past 4: the long hand counts the minutes, and the short hand has gone past 4.",
+  "why": "Half past is 30 minutes. The short hand is half way from 4 to 5.",
   "say": [
    "The long hand shows the minutes.",
    "The short hand shows the hour.",
-   "Draw 4:30."
+   "Draw half past 4."
   ],
   "answer": "The long hand points to 6. The short hand is halfway between 4 and 5."
  },
@@ -50,18 +49,16 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
-   "The short hand has just gone past 2. That is the hour.",
-   "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
-   "So the time is 2:20."
+   "The short hand is between 2 and 3. It has gone past 2. That is the hour.",
+   "So the time is 20 minutes past 2."
   ],
   "why": "The long hand shows 20 minutes, and the short hand has gone past 2.",
   "say": [
    "Count in 5s to the long hand.",
    "The short hand is past 2.",
-   "It is 2:20."
+   "It is 20 minutes past 2."
   ],
-  "answer": "The time is 2:20.",
-  "note": "Card key says only \"20\"; the clock shows 2:20."
+  "answer": "The time is 20 minutes past 2."
  },
  "pre-1": {
   "goal": "We find: where the minute hand is at quarter to.",

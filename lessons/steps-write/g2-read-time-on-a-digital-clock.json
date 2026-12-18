@@ -18,7 +18,7 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
-   "The short hand has just gone past 4. That is the hour.",
+   "The short hand is between 4 and 5. It has gone past 4. That is the hour.",
    "So the time is 20 minutes past 4."
   ],
   "why": "The long hand shows 20 minutes, and the short hand has gone past 4.",
@@ -33,7 +33,7 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "The long hand points to 3. It has gone a quarter of the way round: quarter past.",
-   "The short hand has just gone past 9.",
+   "The short hand is between 9 and 10. It has gone past 9.",
    "So the time is quarter past 9."
   ],
   "why": "A quarter of the way round is 15 minutes, so it is 15 minutes past 9.",
@@ -48,7 +48,7 @@
   "goal": "We find: the digital time.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20.",
-   "The short hand has just gone past 3. That is the hour.",
+   "The short hand is between 3 and 4. It has gone past 3. That is the hour.",
    "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
    "So the time is 3:20."
   ],
@@ -96,7 +96,7 @@
   "goal": "We find: the digital time.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
-   "The short hand is halfway between 11 and 12. It has just gone past 11.",
+   "The short hand is halfway between 11 and 12. It has gone past 11.",
    "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
    "So the time is 11:30."
   ],
@@ -127,7 +127,8 @@
  "wedo-2": {
   "goal": "We find: where the hands go for 10:40.",
   "steps": [
-   "Read the digital clock: 10:40. The hour is before the :. The minutes are after it. 10:40 is 40 minutes past 10.",
+   "Read the digital clock: 10:40. The hour is before the :. The minutes are after it.",
+   "10:40 is 40 minutes past 10.",
    "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40. Stop there.",
    "The short hand has gone more than half way to the next number.",
    "So draw both hands: the long hand points to 8, and the short hand is between 10 and 11."
@@ -193,7 +194,7 @@
   "goal": "We find: the digital time.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
-   "The short hand is halfway between 2 and 3. It has just gone past 2.",
+   "The short hand is halfway between 2 and 3. It has gone past 2.",
    "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
    "So the time is 2:30."
   ],
@@ -241,10 +242,11 @@
  "youdo-5": {
   "goal": "We find: where the hands go for 4:25.",
   "steps": [
-   "Read the digital clock: 4:25. The hour is before the :. The minutes are after it. 4:25 is 25 minutes past 4.",
+   "Read the digital clock: 4:25. The hour is before the :. The minutes are after it.",
+   "4:25 is 25 minutes past 4.",
    "Count in 5s from 12: 5, 10, 15, 20, 25. Stop there.",
-   "The short hand has just gone past the hour.",
-   "So draw both hands: the long hand points to 5, and the short hand is just past 4."
+   "The short hand has gone past the hour. It is between the hour and the next number.",
+   "So draw both hands: the long hand points to 5, and the short hand is between 4 and 5."
   ],
   "why": "25 minutes past 4: the long hand counts the minutes, and the short hand has gone past 4.",
   "say": [
@@ -252,12 +254,13 @@
    "The short hand shows the hour.",
    "Draw 4:25."
   ],
-  "answer": "The long hand points to 5. The short hand is just past 4."
+  "answer": "The long hand points to 5. The short hand is between 4 and 5."
  },
  "exit-1": {
   "goal": "We find: where the hands go for 10:40.",
   "steps": [
-   "Read the digital clock: 10:40. The hour is before the :. The minutes are after it. 10:40 is 40 minutes past 10.",
+   "Read the digital clock: 10:40. The hour is before the :. The minutes are after it.",
+   "10:40 is 40 minutes past 10.",
    "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40. Stop there.",
    "The short hand has gone more than half way to the next number.",
    "So draw both hands: the long hand points to 8, and the short hand is between 10 and 11."

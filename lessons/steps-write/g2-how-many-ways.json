@@ -34,7 +34,7 @@
   "goal": "We find: what time the clock shows.",
   "steps": [
    "Count in 5s from 12 to the long hand: 5, 10, 15, 20, 25, 30.",
-   "The short hand is halfway between 7 and 8. It has just gone past 7.",
+   "The short hand is halfway between 7 and 8. It has gone past 7.",
    "Write the hour, then :, then the minutes. The minutes always have 2 digits.",
    "So the time is 7:30."
   ],
