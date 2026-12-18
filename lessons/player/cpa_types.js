@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles, decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem, missing-angles, measure-length, shapes-3d, pictogram-tally. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles, decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem, missing-angles, measure-length, shapes-3d, pictogram-tally, identify-angles, compare-small, equal-groups. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -8024,6 +8024,615 @@
     const r = hits[0].r;
     return ret('read', mkOn([r]).concat([{ text: C.kind === 'block' ? 'Count the cubes.' : k === 1 ? 'Count the counters.' : `Count the cubes in ${k}s, 1 count for each ${k === 10 ? 'rod' : 'tower'}.` }]),
       [{ text: `Find the ${r.lab} ${thing}. ${keyTxt}`, pic: pic({ ring: [r.lab] }) }, { text: howRead(r) }, { text: `So write ${soQ}.` }]);
+  } });
+
+  /* ---------------------------------------------------------------- identify-angles: identify, compare and classify angles; turns (G2-G5)
+     What it reads: degree facts (a right angle, a straight line, a quarter, half, three-quarter or full turn), quarter turns
+     that make a turn, "faces N, makes a quarter turn clockwise: which way now?", the minute hand from 12 to 3, 6 or 9,
+     2 turns added, the size and the direction of a turn in the card's own dial (gray start arrow, red end arrow, blue path),
+     acute / right / obtuse / reflex for one angle in the card's own picture (Warm-up and Check, no word chips), estimate an
+     angle, a reflex angle from the small angle, sort angles by their degrees, right angles in a rectangle, compare an acute
+     and an obtuse angle. Left out: Circle / Which / choose, True or False, says, Explain, Draw, order, Measure, Yes or No.
+     Make it: a paper corner (a sheet folded twice), a paper circle folded into 4 quarters, N E S W cards on the floor.
+     See it: the angle with an arc and a gold paper corner, the dial with the 4 quarters, the clock face.
+     No step names the answer (the direction, the size of the turn, the name of the angle, the degrees) before the So line. */
+  const IA_DIRS = ['north', 'east', 'south', 'west'], IA_LET = ['N', 'E', 'S', 'W'];
+  const IA_Q = { quarter: 1, half: 2, 'three-quarter': 3, full: 4 };
+  const iaDir = s => { const k = IA_LET.indexOf(s); return k >= 0 ? k : IA_DIRS.indexOf(String(s).toLowerCase()); };
+  const iaS = n => n === 1 ? '' : 's';
+  // the card's one angle: 2 lines from one point and one arc between them -> {V, a, b, th (small angle), deg (the marked angle)}
+  function iaAngle(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')) && !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer, .cpa-chips')));
+    if (svgs.length !== 1) return null;
+    const S = svgs[0];
+    if (S.querySelector('svg, text, polygon, polyline, rect, ellipse, image, foreignObject, [transform]')) return null;
+    const A = (e, k) => parseFloat(e.getAttribute(k));
+    const ls = [...S.querySelectorAll('line')].map(e => ({ p: [A(e, 'x1'), A(e, 'y1')], q: [A(e, 'x2'), A(e, 'y2')], dash: e.hasAttribute('stroke-dasharray') }));
+    if (ls.length !== 2 || ls.some(l => l.dash || [...l.p, ...l.q].some(isNaN) || maD(l.p, l.q) < 34)) return null;
+    let V = null, a = null, b = null;
+    for (const x of [ls[0].p, ls[0].q]) for (const y of [ls[1].p, ls[1].q]) if (maD(x, y) < 2.5) { V = x; a = x === ls[0].p ? ls[0].q : ls[0].p; b = y === ls[1].p ? ls[1].q : ls[1].p; }
+    if (!V) return null;
+    for (const c of S.querySelectorAll('circle')) if (!(A(c, 'r') <= 10) || maD([A(c, 'cx'), A(c, 'cy')], V) > 3) return null;   // only the dot on the vertex
+    const ps = [...S.querySelectorAll('path')]; if (ps.length !== 1) return null;
+    const m = /^M\s*([-\d.]+)[\s,]+([-\d.]+)\s*A\s*([\d.]+)[\s,]+([\d.]+)[\s,]+([-\d.]+)[\s,]+([01])[\s,]+([01])[\s,]+([-\d.]+)[\s,]+([-\d.]+)\s*$/.exec(String(ps[0].getAttribute('d') || '').trim());
+    if (!m) return null;
+    const p0 = [+m[1], +m[2]], p1 = [+m[8], +m[9]], r = +m[3], large = +m[6];
+    if (Math.abs(maD(p0, V) - r) > 2.5 || Math.abs(maD(p1, V) - r) > 2.5) return null;
+    const aa = maA(a[0] - V[0], a[1] - V[1]), ab = maA(b[0] - V[0], b[1] - V[1]), e0 = maA(p0[0] - V[0], p0[1] - V[1]), e1 = maA(p1[0] - V[0], p1[1] - V[1]);
+    if (!((maNear(e0, aa, 3) && maNear(e1, ab, 3)) || (maNear(e0, ab, 3) && maNear(e1, aa, 3)))) return null;   // the arc runs from arm to arm
+    let th = maM(ab - aa); if (th > 180) th = 360 - th;
+    if (th < 5 || th > 175) return null;
+    return { V, a, b, aa, ab, th, deg: large ? 360 - th : th };
+  }
+  // the angle again, the marked angle with a purple arc; o.corner: a gold paper corner on the flatter arm; o.line: that arm
+  // made into a straight line; o.labels: 90° in the corner, 180° on the line; o.lab: a letter under the vertex
+  function iaAngleBody(R, o) {
+    o = o || {};
+    const dh = a => Math.min(maM(a), maM(180 - a), maM(a - 180), 360 - maM(a));   // how far from flat
+    const [base, other] = dh(R.aa) <= dh(R.ab) ? [R.aa, R.ab] : [R.ab, R.aa];
+    const dir = maNear(base + R.th, other, 3) ? 1 : -1, md = R.deg > 180 ? -dir : dir;
+    const L = Math.min(maD(R.V, R.a), maD(R.V, R.b)), u = (ang, r) => [R.V[0] + r * Math.cos(ang * Math.PI / 180), R.V[1] - r * Math.sin(ang * Math.PI / 180)];
+    const CL = L * .52, pts = [R.V, R.a, R.b], ins = [];
+    const c1 = u(base, CL), c3 = u(base + md * 90, CL), c2 = [c1[0] + c3[0] - R.V[0], c1[1] + c3[1] - R.V[1]];
+    if (o.corner) pts.push(c1, c2, c3);
+    const lineEnd = u(base + 180, maD(R.V, base === R.aa ? R.a : R.b));
+    if (o.line) pts.push(lineEnd);
+    const x0 = Math.min(...pts.map(p => p[0])) - 40, x1 = Math.max(...pts.map(p => p[0])) + 40, y0 = Math.min(...pts.map(p => p[1])) - 34, y1 = Math.max(...pts.map(p => p[1])) + 34;
+    const k = Math.min(440 / (x1 - x0), 280 / (y1 - y0), 1.8), X = p => [((p[0] - x0) * k).toFixed(1), ((p[1] - y0) * k).toFixed(1)];
+    const W = Math.round((x1 - x0) * k), H = Math.round((y1 - y0) * k);
+    let s = '';
+    if (o.corner) { const P = [R.V, c1, c2, c3].map(X); s += `<path d="M${P[0]}L${P[1]}L${P[2]}L${P[3]}Z" fill="#FFF6DA" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5"/>`; }
+    if (o.line) { const [p, q] = [X(R.V), X(lineEnd)]; s += `<line x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${GOLD}" stroke-width="4" stroke-dasharray="10 6"/>`; }
+    const r = Math.min(34, L * .3) , st = md > 0 ? base : base - R.deg, a0 = X(u(st, r)), a1 = X(u(st + R.deg, r));
+    s += `<path d="M${a0[0]} ${a0[1]}A${(r * k).toFixed(1)} ${(r * k).toFixed(1)} 0 ${R.deg > 180 ? 1 : 0} 0 ${a1[0]} ${a1[1]}" fill="none" stroke="${SEE}" stroke-width="4"/>`;
+    [R.a, R.b].forEach(p => { const [q, v] = [X(p), X(R.V)]; s += `<line x1="${v[0]}" y1="${v[1]}" x2="${q[0]}" y2="${q[1]}" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>`; });
+    const v = X(R.V); s += `<circle cx="${v[0]}" cy="${v[1]}" r="6" fill="${INK}"/>`;
+    if (o.labels) { const lc = X(u(base + md * 45, CL * 1.05)); s += txt(lc[0], lc[1], '90°', { size: 20, fill: '#6E4300' });
+      if (o.line) { const le = X(u(base + 180, maD(R.V, base === R.aa ? R.a : R.b) * .75)); s += txt(le[0], (+le[1] + 22).toFixed(1), '180°', { size: 20, fill: '#6E4300' }); } }
+    if (o.lab) s += txt(v[0], (+v[1] + 26).toFixed(1), o.lab, { size: 26, w: 800 });
+    return { s, W, H };
+  }
+  const iaAnglePic = (R, o) => { const b = iaAngleBody(R, o); return svg(b.W, b.H, b.s); };
+  const iaMk = deg => { const V = [0, 0], t = deg * Math.PI / 180; return { V, a: [150, 0], b: [150 * Math.cos(t), -150 * Math.sin(t)], aa: 0, ab: deg, th: deg, deg }; };
+  // a dial: the circle cut into 4 quarters. o.fill: quarters shaded from the top, clockwise; o.labs: a label in each shaded quarter;
+  // o.letters: N E S W; o.start / o.end: arrows (0 up, 1 right, 2 down, 3 left), o.startCol; o.hint: +1 clockwise / -1 counterclockwise
+  // (a short gold arrow from the start); o.path: the blue path (quarters, signed); o.ring: a letter ringed in gold
+  function iaDial(o) {
+    o = o || {};
+    const cx = 150, cy = 150, R = 100, P = (t, r) => [(cx + r * Math.sin(t * Math.PI / 180)).toFixed(1), (cy - r * Math.cos(t * Math.PI / 180)).toFixed(1)];
+    let s = defs + `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="#9aa3ad" stroke-width="3"/>`;
+    for (let i = 0; i < (o.fill || 0); i++) { const a = P(i * 90, R), b = P(i * 90 + 90, R);
+      s += `<path d="M${cx} ${cy}L${a[0]} ${a[1]}A${R} ${R} 0 0 1 ${b[0]} ${b[1]}Z" fill="${['#E8F0FB', '#FCE9D2', '#E6F4EA', '#F3E8FB'][i]}" stroke="${BLUE}" stroke-width="2"/>`;
+      const m = P(i * 90 + 45, R * .55); if (o.labs) s += txt(m[0], m[1], o.labs[i] || '', { size: 22, fill: BLUE });
+      const c1 = P(i * 90, 20), c3 = P(i * 90 + 90, 20), c2 = P(i * 90 + 45, 20 * Math.SQRT2); if (o.marks) s += `<path d="M${c1[0]} ${c1[1]}L${c2[0]} ${c2[1]}L${c3[0]} ${c3[1]}" fill="none" stroke="${INK}" stroke-width="2.4"/>`; }
+    s += `<path d="M${cx} ${cy - R}V${cy + R}M${cx - R} ${cy}H${cx + R}" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="7 5"/>`;
+    if (o.letters) IA_LET.forEach((L, i) => { const p = P(i * 90, R + 26);
+      if (o.ring === i) s += `<circle cx="${p[0]}" cy="${p[1]}" r="20" fill="#FFF6DA" stroke="${GOLD}" stroke-width="3"/>`;
+      s += txt(p[0], +p[1] + 1, L, { size: 26, w: 800 }); });
+    if (o.path) { const n = Math.abs(o.path) * 90 - 14, sg = Math.sign(o.path), a0 = o.start * 90, pts = [];
+      for (let k = 0; k <= 40; k++) pts.push(P(a0 + sg * n * k / 40, R - 12).join(','));
+      s += `<polyline points="${pts.join(' ')}" fill="none" stroke="#2f6fd1" stroke-width="5"/>`;
+      const e = a0 + sg * (n + 12), tip = P(e, R - 12), b1 = P(e - sg * 9, R - 22), b2 = P(e - sg * 9, R - 2);
+      s += `<path d="M${tip[0]} ${tip[1]}L${b1[0]} ${b1[1]}L${b2[0]} ${b2[1]}Z" fill="#2f6fd1"/>`; }
+    const arw = (i, fill, stroke) => { const t = i * 90, tip = P(t, R * .82), b = P(t, R * .56), sx = Math.sin((t + 90) * Math.PI / 180), sy = -Math.cos((t + 90) * Math.PI / 180);
+      const q = (p, w) => `${(+p[0] + sx * w).toFixed(1)},${(+p[1] + sy * w).toFixed(1)}`;
+      return `<polygon points="${q([cx, cy], -8)} ${q(b, -8)} ${q(b, -15)} ${tip.join(',')} ${q(b, 15)} ${q(b, 8)} ${q([cx, cy], 8)}" fill="${fill}" stroke="${stroke}" stroke-width="2.4"/>`; };
+    if (o.start != null) s += arw(o.start, o.startCol === 'red' ? RED : '#d9dde2', o.startCol === 'red' ? INK : '#8a929b');
+    if (o.end != null) s += arw(o.end, RED, INK);
+    if (o.hint) { const a0 = o.start * 90 + o.hint * 8, a1 = o.start * 90 + o.hint * 40, p = P(a0, R + 14), q = P(a1, R + 14);
+      s += `<path d="M${p[0]} ${p[1]}A${R + 14} ${R + 14} 0 0 ${o.hint > 0 ? 1 : 0} ${q[0]} ${q[1]}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>`; }
+    s += `<circle cx="${cx}" cy="${cy}" r="6" fill="${INK}"/>`;
+    return svg(300, 300, s);
+  }
+  // a clock face: the minute hand at 12 (gray) and at h (red), the part between shaded
+  function iaClock(h) {
+    const cx = 140, cy = 140, R = 110, P = (t, r) => [(cx + r * Math.sin(t * Math.PI / 180)).toFixed(1), (cy - r * Math.cos(t * Math.PI / 180)).toFixed(1)];
+    let s = `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="${INK}" stroke-width="4"/>`;
+    const e = P(h * 30, R - 4); s += `<path d="M${cx} ${cy}L${cx} ${cy - R + 4}A${R - 4} ${R - 4} 0 ${h > 6 ? 1 : 0} 1 ${e[0]} ${e[1]}Z" fill="#FFF6DA" stroke="${GOLD}" stroke-width="2.4"/>`;
+    for (let n = 1; n <= 12; n++) { const p = P(n * 30, R - 22); s += txt(p[0], p[1], n, { size: 22, w: n % 3 ? 500 : 800 }); }
+    const a = P(0, R - 40), b = P(h * 30, R - 40);
+    s += `<line x1="${cx}" y1="${cy}" x2="${a[0]}" y2="${a[1]}" stroke="#8a929b" stroke-width="7" stroke-linecap="round"/><line x1="${cx}" y1="${cy}" x2="${b[0]}" y2="${b[1]}" stroke="${RED}" stroke-width="7" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="7" fill="${INK}"/>`;
+    return svg(280, 280, s);
+  }
+  // turns one after the other from the top, clockwise: parts [{v, lab}]
+  function iaTurns(parts) {
+    const cx = 150, cy = 150, R = 100, P = (t, r) => [(cx + r * Math.sin(t * Math.PI / 180)).toFixed(1), (cy - r * Math.cos(t * Math.PI / 180)).toFixed(1)];
+    let s = `<circle cx="${cx}" cy="${cy}" r="${R}" fill="#fff" stroke="#9aa3ad" stroke-width="3" stroke-dasharray="7 5"/>`, a = 0;
+    parts.forEach((x, i) => { const p = P(a, R), q = P(a + x.v, R), col = [BLUE, RED][i % 2];
+      s += `<path d="M${cx} ${cy}L${p[0]} ${p[1]}A${R} ${R} 0 ${x.v > 180 ? 1 : 0} 1 ${q[0]} ${q[1]}Z" fill="${['#E8F0FB', '#FDECEC'][i % 2]}" stroke="${col}" stroke-width="3"/>`;
+      const m = P(a + x.v / 2, x.v < 50 ? R + 30 : R * .58); s += txt(m[0], m[1], x.lab, { size: 22, fill: col }); a += x.v; });
+    s += `<circle cx="${cx}" cy="${cy}" r="6" fill="${INK}"/>`;
+    return svg(300, 300, s);
+  }
+  // the small angle and the reflex angle around one point
+  function iaReflex(v) {
+    const cx = 150, cy = 150, R = 95, P = (t, r) => [(cx + r * Math.cos(t * Math.PI / 180)).toFixed(1), (cy - r * Math.sin(t * Math.PI / 180)).toFixed(1)];
+    const a = P(0, R + 20), b = P(v, R + 20), s1 = P(0, 66), s2 = P(v, 66), r1 = P(0, 84), r2 = P(v, 84), m = P(v / 2, v < 60 ? 100 : 42), n = P(v / 2 + 180, 106);
+    let s = `<path d="M${cx} ${cy}L${s1[0]} ${s1[1]}A66 66 0 0 0 ${s2[0]} ${s2[1]}Z" fill="#E8F0FB" stroke="${BLUE}" stroke-width="3"/>`;
+    s += `<path d="M${r1[0]} ${r1[1]}A84 84 0 1 1 ${r2[0]} ${r2[1]}" fill="none" stroke="${RED}" stroke-width="4" stroke-dasharray="9 6"/>`;
+    s += `<line x1="${cx}" y1="${cy}" x2="${a[0]}" y2="${a[1]}" stroke="${INK}" stroke-width="5" stroke-linecap="round"/><line x1="${cx}" y1="${cy}" x2="${b[0]}" y2="${b[1]}" stroke="${INK}" stroke-width="5" stroke-linecap="round"/><circle cx="${cx}" cy="${cy}" r="6" fill="${INK}"/>`;
+    s += txt(m[0], m[1], `${v}°`, { size: 24, fill: BLUE }) + txt(n[0], n[1], '?', { size: 32, w: 800, fill: RED });
+    return svg(300, 300, s);
+  }
+  // the names of angles on a line of degrees from 0° to 360°
+  function iaBands() {
+    const X = d => 20 + d * 1.5, Y = 70;
+    let s = '';
+    [[0, 90, '#E8F0FB', BLUE, 'acute'], [90, 180, '#FCE9D2', '#B35C00', 'obtuse'], [180, 360, '#E6F4EA', '#2E7D32', 'reflex']].forEach(([a, b, f, c, n]) => {
+      s += `<rect x="${X(a)}" y="${Y - 26}" width="${X(b) - X(a)}" height="52" fill="${f}" stroke="${c}" stroke-width="2.4"/>` + txt((X(a) + X(b)) / 2, Y, n, { size: 22, fill: c }); });
+    [0, 90, 180, 360].forEach(d => { s += `<line x1="${X(d)}" x2="${X(d)}" y1="${Y - 34}" y2="${Y + 34}" stroke="${INK}" stroke-width="3"/>` + txt(X(d), Y + 54, `${d}°`, { size: 20 }); });
+    s += txt(X(90), Y - 48, 'right', { size: 20, fill: INK }) + txt(X(180), Y - 48, 'straight', { size: 20, fill: INK });
+    return svg(X(360) + 30, 150, s);
+  }
+  // a rectangle with a gold paper corner in one corner
+  function iaRect(sq) {
+    const w = sq ? 170 : 260, h = 170, x = 40, y = 30;
+    return svg(w + 80, h + 60, `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#F7F9FC" stroke="${INK}" stroke-width="4"/><path d="M${x} ${y + h}V${y + h - 56}H${x + 56}V${y + h}Z" fill="#FFF6DA" stroke="${GOLD}" stroke-width="3.5" stroke-dasharray="8 5"/>`);
+  }
+  // the card's own dial: gray start arrow, red end arrow, blue path around the circle -> {start, end, q (quarters, signed)}
+  function iaTurnRead(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const svgs = [...el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')) && !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer, .cpa-chips')));
+    if (svgs.length !== 1) return null;
+    const S = svgs[0]; if (S.querySelector('svg, text, line, path, rect, [transform]')) return null;
+    const big = [...S.querySelectorAll('circle')].filter(c => +c.getAttribute('r') > 40); if (big.length !== 1) return null;
+    const cx = +big[0].getAttribute('cx'), cy = +big[0].getAttribute('cy'), R = +big[0].getAttribute('r');
+    const ang = p => maM(Math.atan2(p[0] - cx, -(p[1] - cy)) * 180 / Math.PI);   // clockwise from up
+    const pts = e => { const n = String(e.getAttribute('points') || '').trim().split(/[\s,]+/).map(Number); const v = []; for (let i = 0; i + 1 < n.length; i += 2) v.push([n[i], n[i + 1]]); return v; };
+    const polys = [...S.querySelectorAll('polygon')], col = e => String(e.getAttribute('fill') || '').toLowerCase();
+    const gray = polys.filter(e => col(e) === '#d9dde2'), red = polys.filter(e => col(e) === '#d62828'), head = polys.filter(e => col(e) === '#2f6fd1');
+    const lines = [...S.querySelectorAll('polyline')];
+    if (gray.length !== 1 || red.length !== 1 || head.length !== 1 || lines.length !== 1 || polys.length !== 3) return null;
+    const tip = e => { const v = pts(e); return v.reduce((m, p) => Math.hypot(p[0] - cx, p[1] - cy) > Math.hypot(m[0] - cx, m[1] - cy) ? p : m, v[0]); };
+    const q4 = a => { const k = Math.round(a / 90) % 4; return Math.abs(maM(a - k * 90 + 180) - 180) <= 6 ? k : -1; };
+    const st = q4(ang(tip(gray[0]))), en = q4(ang(tip(red[0]))); if (st < 0 || en < 0) return null;
+    const pl = pts(lines[0]).concat([tip(head[0])]); if (pl.length < 4) return null;
+    if (pl.some(p => Math.abs(Math.hypot(p[0] - cx, p[1] - cy) - R) > R * .25)) return null;
+    let cum = 0; for (let i = 1; i < pl.length; i++) cum += maM(ang(pl[i]) - ang(pl[i - 1]) + 180) - 180;
+    if (Math.abs(maM(ang(pl[0]) - st * 90 + 180) - 180) > 8) return null;   // the path starts at the start arrow
+    const sg = Math.sign(cum), q = sg > 0 ? (en - st + 4) % 4 || 4 : (st - en + 4) % 4 || 4;
+    if (!sg || Math.abs(Math.abs(cum) - q * 90) > 22) return null;
+    return { start: st, end: en, q: sg * q };
+  }
+  T.push({ id: 'identify-angles', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), quick = ctx.mode === 'quick';
+    if (!/^G[2-5]$/.test(G)) return null;
+    let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
+    w = w.replace(/^[^\w★]*/, '').replace(/^[★\s]+/, '').replace(/_+/g, ' ').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    if (/\b(True|False|Circle|circle|Explain|choose|Choose|Draw|draw|says?|wrong|Order|order|smallest|greatest|Label|Measure|protractor|checker|Yes|No|best|Shade|Tick)\b|\bWhich\b(?! way)/.test(w)) return null;
+    if (ctx.el && ctx.el.querySelector && ctx.el.querySelector('.spick, .sch')) return null;   // word chips: the child circles one
+    const ret = (kind, make, see) => {
+      if (see.some(x => !x || /undefined|NaN/.test(x.text)) || make.some(x => /undefined|NaN/.test(x.text))) return null;
+      return quick ? { type: 'identify-angles', kind, make: [], see: [see[0]] } : { type: 'identify-angles', kind, make, see }; };
+    const paper = { text: 'Fold a sheet of paper in half, then in half again. The folded corner is a square corner: a right angle.' };
+    const circle4 = { text: 'Fold a paper circle in half, then in half again. Open it: 4 equal parts. Each part is a quarter turn.' };
+    let m;
+    // ---- degree facts
+    const FACT = { 'right angle': 1, 'quarter turn': 1, 'straight line': 2, 'half turn': 2, 'three-quarter turn': 3, 'full turn': 4, 'Angles around a point': 4 };
+    const factSee = (nm, quickHow) => {
+      const q = FACT[nm], what = nm === 'Angles around a point' ? 'Angles around a point' : `A ${nm}`, labs = ['90°', '90°', '90°', '90°'];
+      if (q === 1) return [{ text: `A full turn is 360°. ${what} is 1 of 4 equal parts of a full turn.`, pic: () => iaDial({ fill: 1, marks: true }) }, { text: 'Share 360° into 4 equal parts: 360 ÷ 4.' }];
+      const desc = { 2: nm === 'straight line' ? 'A straight line is a half turn: 2 right angles.' : 'A half turn is 2 right angles.', 3: 'A three-quarter turn is 3 right angles.',
+        4: nm === 'full turn' ? 'A full turn goes all the way round: 4 right angles.' : 'Angles around a point go all the way round: a full turn, 4 right angles.' }[q];
+      return [{ text: `${desc} Each right angle is 90°.`, pic: () => iaDial({ fill: q, labs, marks: true }) }, { text: `Add: ${Array(q).fill('90°').join(' + ')}.` }];
+    };
+    const factMake = q => [circle4, { text: q === 1 ? 'One part has a square corner: a right angle.' : `Put your finger on one part. Count ${q} parts.` }];
+    const NM = String.raw`(right angle|straight line|full turn|half turn|quarter turn|three-quarter turn|Angles around a point)`;
+    if ((m = new RegExp(`^(?:Write how many degrees are in a (full|half|quarter) turn\\. |Find the degrees in an? (half|full|quarter|three-quarter) turn\\. )?(?:An? |1 )?${NM} (?:is|=)(?: °| degrees)?\\.?$`).exec(w))) {
+      const nm = m[3]; if ((m[1] || m[2]) && `${m[1] || m[2]} turn` !== nm) return null;
+      const see = factSee(nm); const noun = nm === 'Angles around a point' ? 'all the way around a point' : `in a ${nm}`;
+      if (quick) return ret('degrees', [], [{ text: `${see[0].text} ${see[1].text}`, pic: see[0].pic }]);
+      return ret('degrees', factMake(FACT[nm]), see.concat([{ text: `So write the degrees ${noun}.` }]));
+    }
+    if (/^A quarter turn is 1 of 4 equal parts of a full turn\. Find the degrees\. 360 ÷ 4 = °$/.test(w)) {
+      return ret('degrees', factMake(1), [{ text: 'A full turn is 360°. A quarter turn is 1 of 4 equal parts.', pic: () => iaDial({ fill: 1, marks: true }) }, { text: 'Share 360° into 4 equal parts: 360 ÷ 4.' }, { text: 'So write the degrees in a quarter turn.' }]);
+    }
+    if (/^Find the degrees in a three-quarter turn\. 90 \+ 90 \+ 90 = °$/.test(w)) {
+      return ret('degrees', factMake(3), [{ text: 'A three-quarter turn is 3 quarter turns. Each quarter turn is 90°.', pic: () => iaDial({ fill: 3, labs: ['90°', '90°', '90°'], marks: true }) }, { text: 'Add: 90° + 90° + 90°.' }, { text: 'So write the degrees in a three-quarter turn.' }]);
+    }
+    if ((m = /^Write the degrees\. A (quarter|half) turn = ° A (quarter|half|three-quarter|full) turn = °$/.exec(w)) && m[1] !== m[2]) {
+      if (m[1] !== 'quarter') return null;
+      const a = factSee('quarter turn'), q = IA_Q[m[2]];
+      return ret('degrees', factMake(q), [{ text: `${a[0].text} ${a[1].text}`, pic: a[0].pic }, { text: `A ${m[2]} turn is ${q} quarter turns. Add ${q} of your quarter turns.`, pic: () => iaDial({ fill: q, marks: true }) }, { text: 'So write the 2 numbers of degrees.' }]);
+    }
+    // ---- quarter turns that make a turn; right angles in a turn
+    if ((m = /^([234]) quarter turns make a turn\.$/.exec(w))) {
+      const n = +m[1];
+      return ret('quarters', [circle4, { text: `Stand up. Make ${n} quarter turns, one at a time. Count them.` }],
+        [{ text: `A quarter turn is 1 of 4 equal parts of a circle. Shade ${n} parts.`, pic: () => iaDial({ fill: n, marks: true }) }, { text: 'Look at the shaded part: is it half, three quarters or all of the circle?' }, { text: 'So write the turn.' }]);
+    }
+    if (/^Complete\. A quarter turn is right angle\. A full turn is right angles\.$/.test(w)) {
+      return ret('quarters', [paper, circle4], [{ text: 'A right angle is a square corner. Look at one quarter of the circle. Count its square corners.', pic: () => iaDial({ fill: 4, marks: true }) }, { text: 'A full turn goes all the way round the circle. Count the square corners in all 4 quarters.' }, { text: 'So write the 2 numbers.' }]);
+    }
+    // ---- faces north, turns: which way now?
+    const DIR = '(N|E|S|W|north|east|south|west)', TURN = String.raw`(?:a (quarter|half|three-quarter|full) turn|(90|180|270|360)°)`, WAY = '(?: (clockwise|counterclockwise|anticlockwise))?';
+    const WHO = String.raw`([A-Z][a-z]+|The arrow|I)`;
+    m = new RegExp(`^${WHO} faces? ${DIR}\\. (?:1\\. )?(?:[A-Z][a-z]+|It|I) (?:makes?|turns?) ${TURN}${WAY}\\. (?:(?:2\\. )?Then (?:[A-Z][a-z]+|it|she|he|I) (?:makes?|turns?) ${TURN}${WAY}\\. )?(Which way does (?:[A-Z][a-z]+|it|the arrow) face now\\?(?: [A-Z][a-z]+ faces\\.)?(?: After turn 1: After turn 2:)?|Which way do I face now\\?(?: I face\\.)?|Write where (?:[A-Z][a-z]+|she|he|it) faces now\\.)$`).exec(w);
+    if (m) {
+      const who = m[1] === 'I' ? 'you' : m[1] === 'The arrow' ? 'the arrow' : m[1], Who = who[0].toUpperCase() + who.slice(1);
+      const st = iaDir(m[2]); if (st < 0) return null;
+      const turns = [[m[3], m[4], m[5]], [m[6], m[7], m[8]]].filter(x => x[0] || x[1]).map(([nm, dg, way]) => {
+        const q = nm ? IA_Q[nm] : +dg / 90, cw = way ? (way === 'clockwise' ? 1 : -1) : 0;
+        if ((q === 1 || q === 3) && !cw) return null;
+        return { q, cw, said: nm ? `a ${nm} turn` : `${dg}°`, wayW: way === 'anticlockwise' ? 'counterclockwise' : way }; });
+      if (turns.some(x => !x)) return null;
+      if (/After turn 1/.test(m[9]) && turns.length !== 2) return null;
+      const L = m[2].length === 1, dn = L ? m[2] : IA_DIRS[st];
+      const stepOf = (x, first) => {
+        const how = x.q === 4 ? 'all the way round, 4 letters' : x.cw ? `${x.q} letter${iaS(x.q)} ${x.cw > 0 ? 'clockwise, the way clock hands go' : 'counterclockwise, the other way from clock hands'}` : `${x.q} letters, either way`;
+        const nm = ['', 'quarter', 'half', 'three-quarter', 'full'][x.q];
+        const isq = x.said.endsWith('°') ? `${x.said} is a ${nm} turn${x.q > 1 ? `: ${x.q} quarter turns` : ''}.` : x.q > 1 ? `A ${nm} turn is ${x.q} quarter turns.` : '';
+        return `${first ? '' : 'Then start again from there. '}${isq ? isq + ' ' : ''}Move ${how}.`; };
+      const see = [{ text: `${Who} start${who === 'you' ? '' : 's'} facing ${dn}. Each quarter turn moves 1 letter round the circle.`, pic: () => iaDial({ letters: true, start: st, startCol: 'red', ring: st, hint: turns[0].cw || 1 }) }]
+        .concat(turns.map((x, i) => ({ text: stepOf(x, !i) })));
+      const so = turns.length === 2 && /After turn 1/.test(m[9]) ? `So write where ${who} face${who === 'you' ? '' : 's'} after each turn.` : `So write where ${who} face${who === 'you' ? '' : 's'} now.`;
+      const make = [{ text: `Put N, E, S and W cards on the floor around you, like a compass. Stand up and face ${dn}.` }]
+        .concat(turns.map((x, i) => ({ text: `${i ? 'Then ' : ''}${x.said.endsWith('°') ? 'turn' : 'make'} ${x.said}${x.wayW ? ' ' + x.wayW : ''}${x.q > 1 ? ', one quarter turn at a time' : ''}.`.replace(/^./, c => c.toUpperCase()) })));
+      if (quick) return ret('compass', [], [{ text: `Start at ${dn}. ${stepOf(turns[0], true)}`, pic: see[0].pic }]);
+      return ret('compass', make, see.concat([{ text: so }]));
+    }
+    m = new RegExp(`^([A-Z][a-z]+) faces ${DIR}\\. \\1 turns (clockwise|counterclockwise) to face ${DIR}\\. How many degrees does \\1 turn\\? \\1 turns °\\.$`).exec(w);
+    if (m) {
+      const st = iaDir(m[2]), en = iaDir(m[4]), cw = m[3] === 'clockwise' ? 1 : -1; if (st < 0 || en < 0 || st === en) return null;
+      const dn = m[2], en2 = m[4];
+      return ret('compass-degrees', [{ text: `Put N, E, S and W cards on the floor. Face ${dn}.` }, { text: `Turn ${m[3]} to face ${en2}, one quarter turn at a time. Count the quarter turns.` }],
+        [{ text: `Start at ${dn}. Go ${m[3]} to ${en2}, one letter at a time. Count the quarter turns.`, pic: () => iaDial({ letters: true, start: st, startCol: 'red', ring: en, hint: cw }) }, { text: 'Each quarter turn is 90°. Add 90° for each one.' }, { text: `So write how many degrees ${m[1]} turns.` }]);
+    }
+    // ---- the minute hand from 12
+    if ((m = /^The minute hand turns from 12 to (3|6|9)\. How many degrees does it turn\? It turns °\.$/.exec(w))) {
+      const h = +m[1], q = h / 3, nm = ['', 'a quarter turn', 'a half turn', 'a three-quarter turn'][q];
+      return ret('clock', [{ text: 'Use a geared clock. Put the minute hand on 12.' }, { text: `Turn it to ${h}, a quarter of the clock at a time. Count the quarter turns.` }],
+        [{ text: `From 12 to ${h} is ${nm}: ${q} right angle${iaS(q)}.`, pic: () => iaClock(h) }, { text: q === 1 ? 'A right angle is 90°.' : `Each right angle is 90°. Add: ${Array(q).fill('90°').join(' + ')}.` }, { text: 'So write the degrees.' }]);
+    }
+    // ---- 2 turns added
+    m = /^([A-Z][a-z]+) turns (\d{1,3})° clockwise\. Then \1 turns (\d{1,3})° clockwise\. How many degrees does \1 turn in all\? What turn is that\? (\d{1,3})° \+ (\d{1,3})° = ° That is a turn\.$/.exec(w);
+    if (m && m[2] === m[4] && m[3] === m[5]) {
+      const a = +m[2], b = +m[3]; if (a % 90 || b % 90 || a + b > 360) return null;
+      return ret('turn-sum', [{ text: `Stand up. Turn ${a}° clockwise.` }, { text: `Then turn ${b}° more, the same way.` }],
+        [{ text: `${m[1]} turns ${a}°, then ${b}° more, the same way.`, pic: () => iaTurns([{ v: a, lab: `${a}°` }, { v: b, lab: `${b}°` }]) }, { text: `Add: ${a}° + ${b}°.` }, { text: 'A quarter turn is 90°. Count the 90s in the total.' }, { text: 'So write the degrees and the turn.' }]);
+    }
+    m = /^An? ([a-z]+) turns (\d{1,3})°\. Then it turns (\d{1,3})° more\. Find the total turn\.(?: \+ =)?$/.exec(w);
+    if (m) {
+      const a = +m[2], b = +m[3]; if (!(a > 0 && b > 0 && a + b < 360)) return null;
+      return ret('turn-sum', [{ text: `Cut out a paper angle of ${a}° and a paper angle of ${b}°.` }, { text: 'Put them side by side, corners together, with no gap.' }],
+        [{ text: `The ${m[1]} turns ${a}°, then ${b}° more.`, pic: () => iaTurns([{ v: a, lab: `${a}°` }, { v: b, lab: `${b}°` }]) }, { text: `Add: ${a}° + ${b}°.` }, { text: 'So write the total turn.' }]);
+    }
+    m = /^([A-Z][a-z]+) makes a (quarter|half|three-quarter) turn\. Then \1 makes a (quarter|half|three-quarter) turn\. How many right angles did \1 turn\?(?: right angles)?$/.exec(w);
+    if (m) {
+      const a = IA_Q[m[2]], b = IA_Q[m[3]]; if (a + b > 4) return null;
+      return ret('turn-sum', [paper, { text: `Stand up. Make a ${m[2]} turn, then a ${m[3]} turn. Count the square corners you turn.` }],
+        [{ text: `A ${m[2]} turn is ${a} right angle${iaS(a)}. A ${m[3]} turn is ${b} right angle${iaS(b)}.`, pic: () => iaTurns([{ v: a * 90, lab: `${m[2]}` }, { v: b * 90, lab: `${m[3]}` }]) }, { text: `Add: ${a} + ${b}.` }, { text: 'So write the right angles.' }]);
+    }
+    // ---- the size and the direction of the turn in the card's dial
+    m = /^(?:The arrow starts pointing (up|right|down|left)\. It ends pointing (up|right|down|left)\. )?(Write the size and the direction of the turn\.(?: a turn Direction:)?|Size and direction of the turn|The arrow makes a turn( clockwise| counterclockwise)?\.)$/.exec(w);
+    if (m) {
+      const D = iaTurnRead(ctx.el); if (!D) return null;
+      const UD = ['up', 'right', 'down', 'left'];
+      if (m[1] && (UD.indexOf(m[1]) !== D.start || UD.indexOf(m[2]) !== D.end)) return null;
+      if (m[4] && (m[4].trim() === 'clockwise') !== D.q > 0) return null;
+      const both = !/makes a turn/.test(m[3]);
+      const see = [{ text: 'The gray arrow is the start. The red arrow is the end. The dashed lines cut the circle into 4 quarters.', pic: () => iaDial({ start: D.start, end: D.end, path: D.q }) },
+        { text: 'Follow the blue arrow from the start to the end. Count the quarters it goes round.' }];
+      if (both) see.push({ text: 'Clockwise is the way clock hands go. Counterclockwise is the other way. Which way does the blue arrow go?' });
+      see.push({ text: both ? 'So write the size and the direction of the turn.' : 'So write the size of the turn.' });
+      if (quick) return ret('turn-size', [], [{ text: `Start at the gray arrow. Follow the blue arrow to the red arrow. Count the quarters.${both ? ' Check: the way clock hands go, or the other way?' : ''}`, pic: see[0].pic }]);
+      return ret('turn-size', [{ text: 'Hold a pencil like the gray arrow, on a paper circle folded into 4 quarters.' }, { text: 'Turn the pencil the way the blue arrow goes, to the red arrow. Count the quarter turns.' }], see);
+    }
+    // ---- right angles in a rectangle
+    if ((m = /^Count the right angles in (?:a|the) (rectangle|square)\.$/.exec(w))) {
+      const nm = m[1];
+      if (quick) return ret('count-right', [], [{ text: `Put a paper corner in each corner of the ${nm}. Count the corners where it fits.`, pic: () => iaRect(nm === 'square') }]);
+      return ret('count-right', [paper, { text: `Put the paper corner in each corner of a paper ${nm}.` }],
+        [{ text: `Put the paper corner in one corner of the ${nm}. It fits: a right angle.`, pic: () => iaRect(nm === 'square') }, { text: 'Check each corner, one at a time.' }, { text: 'So count the right angles.' }]);
+    }
+    // ---- name one angle in the card's picture (Warm-up and Check)
+    if ((m = /^(Is (?:this|the) angle acute, right or obtuse\?|Acute, obtuse or reflex\?|Is the angle less than or greater than a right angle\?)$/.exec(w))) {
+      const R = iaAngle(ctx.el); if (!R) return null;
+      const reflexQ = /reflex/.test(m[1]), lessQ = /less than/.test(m[1]);
+      if (Math.abs(R.deg - 90) < 8 || (reflexQ && Math.abs(R.deg - 180) < 8) || (!reflexQ && R.deg > 180)) return null;   // too near to tell by eye, or a reflex angle the words do not name
+      const text = reflexQ ? 'Put a paper corner on the angle, one side on a line. The gold line is a straight line: 2 right angles. Is the angle smaller than the corner, between the corner and the straight line, or bigger than the straight line?'
+        : lessQ ? 'Put a paper corner on the angle, one side on a line. Is the other line inside the paper corner or outside it?'
+          : 'Put a paper corner on the angle, one side on a line. Is the angle smaller than the corner, the same, or bigger?';
+      const pic = () => iaAnglePic(R, { corner: true, line: reflexQ, labels: reflexQ });
+      return ret('name-angle', [paper, { text: 'Put the paper corner on the angle. Line up one side with one line.' }], [{ text, pic }, { text: lessQ ? 'So write less than or greater than.' : 'So write the name of the angle.' }]);
+    }
+    // ---- estimate an angle in the card's picture
+    if (/^Estimate the angle\. about °$/.test(w)) {
+      const R = iaAngle(ctx.el); if (!R || R.deg > 172 || Math.abs(R.deg - 90) < 8) return null;
+      const big = R.deg > 90;
+      return ret('estimate', [paper, { text: 'Fold the corner in half again: half a right angle, 45°. Hold both corners next to the angle.' }],
+        [{ text: 'Put a paper corner (90°) on the angle, one side on a line. Is the angle smaller or bigger than 90°?', pic: () => iaAnglePic(R, { corner: true, line: true, labels: true }) },
+          { text: big ? 'A straight line is 180°. Halfway between 90° and 180° is 135°. Is the angle nearer 90°, 135° or 180°?' : 'Half a right angle is 45°. Is the angle nearer 0°, 45° or 90°?' },
+          { text: 'So write your estimate.' }]);
+    }
+    // ---- a reflex angle from the small angle
+    if ((m = /^The small angle is (\d{1,3})°\. Find the reflex angle\.(?: 360° − (\d{1,3})° = °)?$/.exec(w))) {
+      const v = +m[1]; if (!(v > 0 && v < 180) || (m[2] && m[2] !== m[1])) return null;
+      return ret('reflex', [{ text: `Cut out a paper circle. Draw 2 lines from the middle to make a ${v}° angle.` }, { text: 'The rest of the circle is the reflex angle.' }],
+        [{ text: `The small angle and the reflex angle go all the way round: a full turn, 360°.`, pic: () => iaReflex(v) }, { text: `Take ${v}° from 360°.` }, { text: 'So write the reflex angle.' }]);
+    }
+    // ---- sort angles by their degrees
+    if ((m = /^Sort the angles: ((?:\d{1,3}°, )+\d{1,3}°)\. ((?:acute|right|obtuse|reflex|and|:|\s)+)$/.exec(w))) {
+      const vals = m[1].split(', '), names = m[2].match(/acute|right|obtuse|reflex/g);
+      if (!names || vals.some(v => { const n = parseInt(v, 10); return !(n > 0 && n < 360) || n === 180 || (n === 90 && !names.includes('right')); }) || names.length < 2) return null;
+      return ret('sort', [paper, { text: 'Put 2 paper corners side by side: a straight line, 180°.' }],
+        [{ text: 'Acute is less than 90°. Obtuse is between 90° and 180°. Reflex is more than 180°.', pic: () => iaBands() }, { text: `Compare each angle with 90° and 180°: ${cmdList(vals)}.` }, { text: 'So write each angle next to its name.' }]);
+    }
+    if ((m = /^Is (\d{1,3})° bigger or smaller than a right angle \(90°\)\?$/.exec(w))) {
+      const v = +m[1]; if (v === 90) return null;
+      return ret('compare-90', [paper], [{ text: `A right angle is 90°. Compare ${v} with 90: which number is more?`, pic: () => iaBands() }, { text: 'So write bigger or smaller.' }]);
+    }
+    // ---- an acute and an obtuse angle
+    if ((m = /^Angle ([A-Z]) is (acute|obtuse)\. Angle ([A-Z]) is (acute|obtuse)\. Write <, > or =\.(?: ([A-Z]) ([A-Z]))?$/.exec(w))) {
+      if (m[2] === m[4] || m[1] === m[3] || (m[5] && (m[5] !== m[1] || m[6] !== m[3]))) return null;
+      const A1 = iaAngleBody(iaMk(m[2] === 'acute' ? 50 : 130), { corner: true, lab: m[1] }), B1 = iaAngleBody(iaMk(m[4] === 'acute' ? 50 : 130), { corner: true, lab: m[3] });
+      const pic = () => svg(A1.W + B1.W + 30, Math.max(A1.H, B1.H), A1.s + `<g transform="translate(${A1.W + 30},0)">${B1.s}</g>`);
+      return ret('compare', [paper, { text: 'Hold the paper corner next to each angle.' }],
+        [{ text: 'An acute angle is smaller than a right angle. An obtuse angle is bigger than a right angle.', pic }, { text: `Angle ${m[1]} is ${m[2]}. Angle ${m[3]} is ${m[4]}. Which turn is bigger?` }, { text: 'So write the sign.' }]);
+    }
+    return null;
+  } });
+
+  /* ---------------------------------------------------------------- compare-small: compare and order numbers to 20 (K-G5)
+     Kinds: sign ("Count. Write <, > or =. 4 7", "Write < or >: 7 ○ 4", "15 12. Write <, > or =.", "Compare apple and orange.
+     Circle. 12 ○ 8 > < =", "5 is greater than 2. Write the sign. 5 2"; more pairs in a row: the first is modeled), words
+     ("Circle the words that fit. 4 is greater than less than 5.", "13 6: greater than, less than or equal to?"), pick ("Which
+     is bigger? Circle. 6 9", "Circle the greater number: 14, 19.", "Circle the greatest number. 12 7 15"), story ("Ali has 5
+     cubes. Sara has 7 cubes. Circle the word. Ali has ... fewer more") and order ("Write in order, smallest first: 16, 18, 17.").
+     Whole numbers 0 to 20 only, given in the text; number words, tens and ones, sums, claims (says, True or False), drawing,
+     "make it true" blanks and numbers only in a picture are left out.
+     Make it: a cube tower for each number, stood side by side. See it: a row of dots for each number, lined up at the left;
+     for 2 numbers a line from each dot to its partner, the dots with no partner ringed. The last step asks; no step names
+     which number is greater. */
+  const CS_COL = [RED, BLUE, '#2E7D32', '#6A1B9A'];
+  const csX = (j, x0) => x0 + j * 26 + Math.floor(j / 5) * 10;   // dot j in a row, a gap after each 5
+  // rows of dots, one per number, lined up at the left; o.match: lines between the 2 rows' partners; o.ring: ring the dots with no partner
+  function csRows(ns, o) {
+    o = o || {}; const LW = 76, x0 = LW + 22, RH = o.match ? 92 : 64, mx = Math.max(...ns, 1);
+    const W = csX(mx - 1, x0) + 34, H = 20 + ns.length * RH - (o.match ? 28 : 0) + 10; let s = '';
+    const yOf = i => 40 + i * RH;
+    if (o.match && ns.length === 2) { const m = Math.min(ns[0], ns[1]);
+      for (let j = 0; j < m; j++) s += `<line x1="${csX(j, x0)}" x2="${csX(j, x0)}" y1="${yOf(0) + 12}" y2="${yOf(1) - 12}" stroke="${MUTE}" stroke-width="2.4"/>`; }
+    ns.forEach((n, i) => { const y = yOf(i), col = CS_COL[i % CS_COL.length];
+      s += box(LW / 2 + 4, y, n, col, 26);
+      for (let j = 0; j < n; j++) s += `<circle cx="${csX(j, x0)}" cy="${y}" r="10" fill="${col}" stroke="${INK}" stroke-width="1.4"/>`; });
+    if (o.ring && ns.length === 2 && ns[0] !== ns[1]) { const big = ns[0] > ns[1] ? 0 : 1, a = Math.min(...ns), b = Math.max(...ns), y = yOf(big);
+      s += `<rect x="${csX(a, x0) - 14}" y="${y - 17}" width="${csX(b - 1, x0) - csX(a, x0) + 28}" height="34" rx="17" fill="none" stroke="${GOLD}" stroke-width="4"/>`; }
+    return svg(W, H, s);
+  }
+  // cube towers side by side on one base, a number box under each (and a name under that)
+  function csTowers(ns, names) {
+    const mx = Math.max(...ns, 1), c = mx > 10 ? 15 : 24, gap = 4, TW = Math.max(70, names ? Math.max(...names.map(x => x.length * 13 + 16)) : 70);
+    const top = 14, hT = mx * c + Math.floor((mx - 1) / 5) * gap, base = top + hT, H = base + (names ? 104 : 70), W = 30 + ns.length * (TW + 20); let s = '';
+    s += `<line x1="16" x2="${W - 16}" y1="${base}" y2="${base}" stroke="${INK}" stroke-width="3"/>`;
+    ns.forEach((n, i) => { const cx = 30 + i * (TW + 20) + TW / 2, col = CS_COL[i % CS_COL.length];
+      for (let j = 0; j < n; j++) { const y = base - (j + 1) * c - Math.floor(j / 5) * gap; s += `<rect x="${cx - c / 2 - 6}" y="${y}" width="${c + 12}" height="${c}" fill="${col}" stroke="${INK}" stroke-width="1.6"/>`; }
+      s += box(cx, base + 34, n, col, 24);
+      if (names) s += txt(cx, base + 82, names[i], { size: 20 }); });
+    return svg(W, H, s);
+  }
+  // the numbers printed in the card's own pictures (number cards, labels under cube trains); null if any text there is not a number
+  function csCardNums(el) {
+    if (!el || !el.querySelectorAll) return null;
+    const out = [];
+    for (const S of [...el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest && x.parentElement.closest('svg')) && !(x.closest && x.closest('.answer, .cpa-pill, .ps-layer')))) {
+      for (const tx of S.querySelectorAll('text')) { const v = tx.textContent.trim(); if (!v) continue; if (!/^\d{1,2}$/.test(v)) return null; out.push(+v); } }
+    return out;
+  }
+  T.push({ id: 'compare-small', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
+    const quick = ctx.mode === 'quick';
+    if (!/^(K|G[1-5])$/.test(G)) return null;
+    if (!quick && /fraction|decimal|negative|integer|angle|area|money|notes|coins?\b|pounds?|dollars?|time|mass|length|capacit|volume|measure|calculation|number-sentence|scaling|percentage|ratio|chart|graph|table|pictogram/.test(L)) return null;
+    let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
+    w = w.replace(/^[^\w★]*/, '').replace(/^(Compare numbers|Compare groups|Comparing|Compare|Ordering|Order|Numbers?)(?=[A-Z\d★])/, '').replace(/^[^\w]*★*\s*/, '')
+      .replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    if (/[+−×÷=\/]|\btens?\b|\bones?\b|says|True|False|\bYes\b|\bNo\b|right\?|Draw|Explain|could|make (?:it|each one) true|between|\b(?:zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)\b/i.test(w.replace(/^Compare [a-z]+ and [a-z]+\. /, '').replace(/[<>], [<>] or =|[<>] [<>] =/g, ' '))) return null;
+    const N = String.raw`(\d{1,2})`, NN = s => (s.match(/\d+/g) || []).map(Number);
+    let kind = null, ns = [], pairs = [], so = '', names = null, ask = null, dir = null;
+    let m;
+    // sign: Write <, > or = (the card may say a hint first: "6 is less than 9.")
+    const SIGN = String.raw`(?:Write|Circle) (<, > or =|< or >|> or <|>, < or =|the sign)`;
+    const PRE = String.raw`(?:Count(?: the [a-z]+)?\. |Compare [a-z]+ and [a-z]+\. |Circle \d{1,2} and \d{1,2} on the line\. |Compare [A-Z][a-z]+(?: [A-Z])? and [A-Z]?[a-z]+(?: [A-Z])?\. |\d{1,2} is (?:less|greater) than \d{1,2}\. )*`;
+    const PAIRS = String.raw`((?:\d{1,2} (?:○ )?\d{1,2}(?: |$))+)`;
+    if ((m = new RegExp(`^${PRE}${SIGN}[.:]? (?:\\d{1,2} is (?:less|greater) than \\d{1,2}\\. )?${PAIRS}(?:> < =|< > =)?$`).exec(w))) {
+      kind = 'sign'; const v = NN(m[2]); if (v.length % 2) return null; for (let i = 0; i < v.length; i += 2) pairs.push([v[i], v[i + 1]]);
+      const sg = m[1] === 'the sign' ? 'the sign' : m[1];
+      so = /^Circle/.test(m[0].replace(new RegExp(`^${PRE}`), '')) ? `circle ${/> < =/.test(w) ? '>, < or =' : sg}` : `write ${sg}`;
+    } else if ((m = new RegExp(`^${N} ${N}\\. Write (<, > or =|< or >)\\.$`).exec(w))) { kind = 'sign'; pairs = [[+m[1], +m[2]]]; so = `write ${m[3]}`; }
+    else if ((m = new RegExp(`^Compare [A-Z]?[a-z]+(?: [A-Z])? and [A-Z]?[a-z]+(?: [A-Z])?\\. Circle\\. ${N} ○ ${N} > < =$`).exec(w))) { kind = 'sign'; pairs = [[+m[1], +m[2]]]; so = 'circle >, < or ='; }
+    else if ((m = new RegExp(`^${N} ${N}: (greater than, less than or equal to|greater than or less than)\\?$`).exec(w))) { kind = 'words'; pairs = [[+m[1], +m[2]]]; ask = m[3]; }
+    else if ((m = new RegExp(`^(?:Count\\. )?Circle the words(?: that fit| that make (?:each one|it) true)?\\. ((?:\\d{1,2} is (?:(?:less than|greater than|equal to) ?){2,3}\\d{1,2}\\. ?)+)$`).exec(w))) {
+      kind = 'words'; for (const x of m[1].matchAll(/(\d{1,2}) is (?:(?:less than|greater than|equal to) ?){2,3}(\d{1,2})\./g)) pairs.push([+x[1], +x[2]]);
+    } else if ((m = /^(?:Which is (bigger|greater|smaller)\? Circle\.|Circle the (greater|smaller|bigger|greatest|smallest|biggest) number[.:]?(?: Use the number line\.)?) ((?:\d{1,2},? (?:or )?)*\d{1,2})\.?$/.exec(w))
+      || (m = /^()()((?:\d{1,2},? (?:and|or) )\d{1,2})[.:] (?:Circle the (greater|smaller|bigger) number|[Ww]hich is (greater|smaller|bigger)\?)\.?$/.exec(w))) {
+      kind = 'pick'; ns = NN(m[3]); dir = m[1] || m[2] || m[4] || m[5];
+      if (ns.length > 2 && !/est$/.test(dir) || ns.length === 2 && /est$/.test(dir)) return null;
+    } else if ((m = new RegExp(`^([A-Z][a-z]+) has ${N} ([a-z]+)\\. ([A-Z][a-z]+) has ${N} \\3\\. Circle the word\\. (?:\\1 has (?:more|fewer)\\. )?(?:([A-Z][a-z]+) has ?\\.\\.\\. ?)?fewer more( same)?$`).exec(w))) {
+      kind = 'story'; pairs = [[+m[2], +m[5]]]; names = [m[1], m[4]]; ask = m[6] || null;
+      if (m[1] === m[4] || ask && ask !== m[1] && ask !== m[4]) return null;
+      if (!m[7] && pairs[0][0] === pairs[0][1]) return null;
+    } else if ((m = /^Write (?:the numbers )?in order, (smallest|greatest) first: ((?:\d{1,2}, )+\d{1,2})\.$/.exec(w))) { kind = 'order'; ns = NN(m[2]); dir = m[1]; }
+    else if ((m = /^(?:Write the numbers in order\. Start with the (smallest|greatest)|Write (?:them |the numbers )?in order, (smallest|greatest) first|Order (?:the cube trains )?from (smallest|greatest) to (?:greatest|smallest)|Write (?:the numbers )?from (smallest|greatest) to (?:greatest|smallest)|Write in order\. (Smallest|Greatest) first:?)[.,\s]*$/.exec(w))) {
+      const v = csCardNums(ctx.el); if (!v || v.length < 3) return null;
+      kind = 'order'; ns = v; dir = (m[1] || m[2] || m[3] || m[4] || m[5]).toLowerCase();
+    }
+    if (!kind) return null;
+    if (pairs.length) ns = pairs[0];
+    if (ns.length < 2 || ns.length > 4 || pairs.flat().concat(ns).some(n => n > 20)) return null;
+    if ((kind === 'order' || kind === 'pick') && new Set(ns).size !== ns.length) return null;
+    const two = ns.length === 2, list = cmdList(ns.map(String));
+    const rest = pairs.slice(1).map(p => `${p[0]} and ${p[1]}`), restTxt = rest.length ? ` Do ${rest.join(', then ')} the same way.` : '';
+    const dots = n => n === 0 ? 'no dots' : n === 1 ? '1 dot' : `${n} dots`;
+    const rows = o => () => csRows(ns, o);
+    // See it
+    let see;
+    if (two) {
+      const [a, b] = ns;
+      see = [{ text: a === 0 || b === 0 ? `Draw ${dots(Math.max(a, b))} in a row. The row for 0 has no dots.${Math.max(a, b) > 5 ? ' Leave a gap after each 5 dots.' : ''}`
+        : `Draw ${dots(a)} in a row${names ? ` for ${names[0]}` : ''}. Draw ${dots(b)} in a row under it${names ? ` for ${names[1]}` : ''}. Start both rows at the left.${Math.max(a, b) > 5 ? ' Leave a gap after each 5 dots.' : ''}`, pic: rows({}) },
+        { text: a === 0 || b === 0 ? 'Ring any dots with no partner.' : 'Draw a line from each top dot to the dot under it. Ring any dots with no partner.', pic: rows({ match: true, ring: true }) }];
+      const so1 = kind === 'sign' ? `So which row has more dots? ${so.charAt(0).toUpperCase() + so.slice(1)}. The open side faces the greater number.`
+        : kind === 'words' ? (ask ? `So is ${a} ${ask} ${b}? Say it.` : `So circle the words that make it true.`)
+        : kind === 'pick' ? `So circle the ${dir} number.`
+        : ask ? `So does ${ask} have fewer or more? Circle the word.` : `So circle the word: fewer, more or same.`;
+      see.push({ text: so1 + restTxt });
+    } else {
+      const small = /small|least/.test(dir);
+      see = [{ text: `Draw a row of dots for each number, one row under the other: ${list}. Start each row at the left.${Math.max(...ns) > 5 ? ' Leave a gap after each 5 dots.' : ''}`, pic: rows({}) },
+        { text: kind === 'order' ? 'Look at the right end of each row. Which row is the shortest? Which row is the longest?' : `Look at the right end of each row. Which row is the ${small ? 'shortest' : 'longest'}?`, pic: null },
+        { text: kind === 'order' ? `So write the numbers, ${dir} first.` : `So circle the ${dir} number.` }];
+    }
+    if (quick) {
+      if (ns.includes(0)) return null;
+      const q = two ? `Line up ${dots(ns[0])} and ${dots(ns[1])}, one under the other. Match each dot with a partner. Are any dots left with no partner?`
+        : `Make a row of dots for each number: ${list}. Line them up at the left. Which row is the ${kind === 'order' ? 'shortest? Which is the longest' : /small|least/.test(dir) ? 'shortest' : 'longest'}?`;
+      return { type: 'compare-small', kind, make: [], see: [{ text: q, pic: two ? rows({ match: true }) : rows({}) }] };
+    }
+    const tw = (n, i) => n === 0 ? `0 is no cubes: there is no tower for 0.` : `Build a tower of ${n} cube${n === 1 ? '' : 's'}${names ? ` for ${names[i]}` : ''}.`;
+    const make = two
+      ? [{ text: `${tw(ns[0], 0)} ${tw(ns[1], 1)}`, pic: () => csTowers(ns, names) },
+        { text: ns.includes(0) ? 'Look at the tower and the empty place for 0. Which has more cubes?' : 'Stand the towers side by side on the table. Is one tower taller? Or are they the same?' }]
+      : [{ text: `Build a cube tower for each number: ${list}.`, pic: () => csTowers(ns) },
+        { text: kind === 'order' ? `Stand the towers side by side. Put them in a row from the ${dir === 'smallest' ? 'shortest to the tallest' : 'tallest to the shortest'}.` : `Stand the towers side by side. Find the ${/small|least/.test(dir) ? 'shortest' : 'tallest'} tower.` }];
+    return { type: 'compare-small', kind, make, see };
+  } });
+
+  /* ---------------------------------------------------------------- equal-groups: equal groups, repeated addition, how many ways (K-G3)
+     Only in the equal groups, repeated addition, multiplication sentence and correspondence lessons (EG_L). Problems with a
+     whole fact (3 × 4) never reach this template: times-table-array holds them. Kinds:
+     repeated-addition (2 + 2 + 2 =) and groups-total (3 equal groups. 6 in each group.): Make it: plates with the same
+     number of counters on each (ten rods for 10s). See it: a number line with one jump for each group, the landing numbers
+     shown only in the last step. groups-picture (the card's own picture holds the numbers, the text has none): count the
+     groups, then 1 group, no numbers. ways (3 shirts. 2 shorts. How many outfits?): red and blue counters, every pair made,
+     then a table with a pair in each box. ways-missing and missing-factor (3 × _ = 12): jumps up to the total, or a bar split
+     into equal parts. Left out: True/False, says, Circle, Which, Draw, Ring, Match, Explain, Share, more than one answer. */
+  const EG_L = /^(k-recognise-equal-groups|k-add-equal-groups|g1-recognise-equal-groups|g1-add-equal-groups|g1-make-equal-groups|g1-introduce-the-multiplication-symbol|g1-multiplication-sentences|g2-multiplication-equal-groups|g2-how-many-ways|g3-correspondence-problems)$/;
+  // k plates with a counters on each (a = 10: a ten rod on each); o.sums: running totals under the plates, a ? for the last; o.noK: no box for k
+  function egPlates(k, a, o) {
+    o = o || {}; const rod = a === 10, per = Math.min(k, a > 3 && !rod ? 4 : 5), pw = rod ? 90 : Math.max(96, Math.min(a, 5) * 22 + 30), ph = rod ? 90 : Math.ceil(a / 5) * 22 + 46;
+    const W = Math.max(330, 30 + per * (pw + 18)), top = 74, H = top + Math.ceil(k / per) * (ph + (o.sums ? 50 : 18)) + 10; let s = '';
+    if (o.noK) s += box(56, 32, a, BLUE, 24) + txt(92, 33, rod ? 'cubes in each rod' : 'on each plate', { anchor: 'start', size: 20, w: 500 });
+    else s += box(46, 32, k, RED, 24) + txt(78, 33, rod ? (k === 1 ? 'rod' : 'rods') : k === 1 ? 'plate' : 'plates', { anchor: 'start', size: 20, w: 500 }) + box(200, 32, a, BLUE, 24) + txt(236, 33, 'on each', { anchor: 'start', size: 20, w: 500 });
+    for (let p = 0; p < k; p++) { const px = 24 + (p % per) * (pw + 18), py = top + Math.floor(p / per) * (ph + (o.sums ? 50 : 18));
+      if (!rod) s += `<ellipse cx="${px + pw / 2}" cy="${py + ph / 2}" rx="${pw / 2}" ry="${ph / 2}" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`;
+      if (rod) { for (let c = 0; c < 10; c++) s += `<rect x="${px + pw / 2 - 9}" y="${py + 8 + c * 7.4}" width="18" height="7.4" fill="${RED}" stroke="${INK}" stroke-width="1"/>`; }
+      else { const rows = Math.ceil(a / 5); for (let c = 0; c < a; c++) { const r = Math.floor(c / 5), inRow = r < rows - 1 ? 5 : a - 5 * (rows - 1), j = c % 5;
+        s += DOT(px + pw / 2 + (j - (inRow - 1) / 2) * 22, py + ph / 2 + (r - (rows - 1) / 2) * 22, 9, RED); } }
+      if (o.sums) s += txt(px + pw / 2, py + ph + 24, p === k - 1 ? '?' : (p + 1) * a, { size: 22, w: p === k - 1 ? 800 : 600, fill: p === k - 1 ? BLUE : '#5F6B7A' }); }
+    return svg(W, H, s);
+  }
+  // a number line from 0 with n jumps of b; o.vals: the landing numbers (a blue ? for the last); o.end: the end is a given total (red box)
+  function egLine(n, b, o) {
+    o = o || {}; const end = n * b, W = Math.max(420, Math.min(620, 120 + n * 90)), x0 = 34, X = v => x0 + v * (W - 70) / end, Y = 120;
+    let s = defs + `<line x1="${x0 - 12}" x2="${W - 20}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>`;
+    if (end <= 40) for (let v = 0; v <= end; v++) s += `<line x1="${X(v)}" x2="${X(v)}" y1="${Y - 5}" y2="${Y + 5}" stroke="${MUTE}" stroke-width="1.5"/>`;
+    for (let k = 0; k <= n; k++) { const v = k * b, x = X(v); s += `<line x1="${x}" x2="${x}" y1="${Y - 11}" y2="${Y + 11}" stroke="${INK}" stroke-width="2.4"/>`;
+      if (k === 0) s += txt(x, Y + 32, '0', { size: 21, w: 500, fill: '#444' });
+      else if (k === n && o.end) s += box(x, Y + 40, end, RED, 22);
+      else if (o.vals) s += txt(x, Y + 32, k === n ? '?' : v, { size: 21, w: k === n ? 800 : 600, fill: k === n ? BLUE : '#444' }); }
+    for (let k = 0; k < n; k++) { const a = X(k * b), c = X((k + 1) * b), mx = (a + c) / 2, h = Math.min(38, (c - a) * .5);
+      s += `<path d="M${a + 2} ${Y - 8}Q${mx} ${Y - 8 - h * 2} ${c - 3} ${Y - 9}" fill="none" stroke="${GOLD}" stroke-width="3" marker-end="url(#cpaAh)"/>` + txt(mx, Y - 22 - h, `+${b}`, { size: n > 8 ? 15 : 19, fill: '#6E4300' }); }
+    return svg(W, 190, s);
+  }
+  // red counters (the first things) down the side, blue counters (the second things) across the top; o.pairs: a pair in each box, o.sums: row totals (a ? for the last), o.bare: no table lines
+  function egTable(n, m, na, nb, o) {
+    o = o || {}; const cw = 62, ch = 52, x0 = 150, y0 = 96, bx = 104 + na.length * 11 + 30, W = Math.max(x0 + m * cw + (o.sums ? 90 : 30), bx + 54 + nb.length * 11 + 20), H = y0 + n * ch + 20; let s = '';
+    s += box(52, 26, n, RED, 22) + txt(80, 27, na, { anchor: 'start', size: 19, w: 500 }) + box(bx + 26, 26, m, BLUE, 22) + txt(bx + 54, 27, nb, { anchor: 'start', size: 19, w: 500 });
+    for (let j = 0; j < m; j++) s += DOT(x0 + j * cw + cw / 2, y0 - 22, 11, BLUE);
+    for (let i = 0; i < n; i++) { const y = y0 + i * ch; s += DOT(x0 - 26, y + ch / 2, 11, RED);
+      for (let j = 0; j < m; j++) { const x = x0 + j * cw; if (!o.bare) s += `<rect x="${x}" y="${y}" width="${cw}" height="${ch}" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
+        if (o.pairs) s += DOT(x + cw / 2 - 8, y + ch / 2, 8, RED) + DOT(x + cw / 2 + 8, y + ch / 2, 8, BLUE); }
+      if (o.sums) s += txt(x0 + m * cw + 40, y + ch / 2, i === n - 1 ? '?' : (i + 1) * m, { size: 22, w: i === n - 1 ? 800 : 600, fill: i === n - 1 ? BLUE : '#5F6B7A' }); }
+    return svg(W, H, s);
+  }
+  T.push({ id: 'equal-groups', match(t, ctx) {
+    ctx = ctx || {};
+    const L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
+    if (!EG_L.test(L)) return null;
+    let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
+    w = w.replace(/^[^\w★]*★*\s*/, '').replace(/\s+([.,?:])/g, '$1').replace(/\s+/g, ' ').trim();
+    if (/\b(True|False|Circle|Explain|Which|Draw|Ring|Match|Choose|Share|Move|Put the|missing group|correct|wrong|same|different|not equal|unequal|table)\b|\bsays?\b|Yes ?No|\b1\. .*\b2\. |[a-d]\)|___|\/|÷/i.test(w)) return null;
+    if (/^(Place value|Money|Counting|Add and subtract|Add|Subtract|Time|Times tables|Multiply)(?=[A-Z0-9])/.test(w)) return null;   // a Warm-up review item
+    const ret = (kind, make, see) => quick ? { type: 'equal-groups', kind, make: [], see: [see[0]] } : { type: 'equal-groups', kind, make, see };
+    const nums = (String(w).match(/\d+/g) || []).map(Number);
+    let m;
+    // how many ways: "3 shirts. 2 shorts. How many outfits? × =", "Rashid has 3 hats and 2 scarves. How many combinations? Write a multiplication. × ="
+    m = /^(?:[A-Z][a-z]+ has |A menu has |There are )?(\d+) ([a-z]+(?: [a-z]+)?)(?:\.| and) (\d+) ([a-z]+)\.(?: Pick 1 [a-z]+ and 1 [a-z]+\.| Pick 1 of each\.)? How many (ways|outfits|combinations|meals|sandwiches|choices|pizzas|drinks)\?(?: For every [a-z]+, there are [a-z]+\.)?(?: Write a multiplication\.)? × =(?: [a-z]+)?$/.exec(w);
+    if (m) {
+      const n = +m[1], na = m[2], k = +m[3], nb = m[4], wn = m[5]; if (n < 2 || k < 2 || n > 8 || k > 8 || nums.filter(x => x !== 1).length !== 2) return null;
+      return ret('ways', [{ text: `Take ${n} red counters for the ${na}. Take ${k} blue counters for the ${nb}.`, pic: () => egTable(n, k, na, nb, { bare: true }) },
+        { text: 'Put each red counter with every blue counter. Make a pair each time.', pic: () => egTable(n, k, na, nb, { bare: true, pairs: true }) }],
+        [{ text: `Draw a table. Put the ${n} ${na} down the side and the ${k} ${nb} across the top.`, pic: () => egTable(n, k, na, nb, {}) },
+          { text: `Each box is 1 way: 1 of the ${na} and 1 of the ${nb}. Each row has ${k} ways.`, pic: () => egTable(n, k, na, nb, { pairs: true }) },
+          { text: `So count in ${k}s, row by row. Write ${n} × ${k} and how many ${wn}.`, pic: () => egTable(n, k, na, nb, { pairs: true, sums: true }) }]);
+    }
+    // how many ways, one number missing: "There are 12 combinations. There are 4 shirts. How many caps? 4 × = 12"
+    m = /How many ([a-z]+)\? (\d+) × = (\d+)$/.exec(w);
+    if (m && /\b(ways|combinations)\b/.test(w)) {
+      const A = +m[2], T0 = +m[3], nb = m[1], an = new RegExp(`\\b${A} ([a-z]+(?: of [a-z ]+?)?)\\.`).exec(w);
+      if (!an || A < 2 || T0 % A || T0 / A < 2 || T0 / A > 10 || !new RegExp(`\\b${T0} (ways|combinations)\\b`).test(w) || nums.some(x => x !== A && x !== T0 && x !== 1)) return null;
+      const na = an[1], q = T0 / A;
+      return ret('ways-missing', [{ text: `Take ${A} red counters for the ${na}. Put them in a column.` },
+        { text: `Each one of the ${nb} makes ${A} ways. Put a column of ${A} blue counters next to them. Do it again until you have ${T0} blue counters.` }],
+        [{ text: `There are ${T0} ways in all. Each one of the ${nb} gives ${A} ways. Count up in ${A}s to ${T0}.`, pic: () => egLine(q, A, { end: true }) },
+          { text: `So count the jumps. Write how many ${nb}.` }]);
+    }
+    // a missing number: "Use counters. Find the missing number. 3 × = 12" (3 groups) or "× 4 = 8" (groups of 4)
+    m = /^Use counters\. Find the missing number\. (?:(\d+) × =|× (\d+) =) (\d+)$/.exec(w);
+    if (m) {
+      const c = +m[3], g = m[1] ? +m[1] : +m[2]; if (g < 2 || c % g || c / g < 2 || c / g > 10) return null;
+      if (m[1]) return ret('missing-factor', [{ text: `Count out ${c} counters.`, pic: () => loosePic(c) }, { text: `Put out ${g} plates. Put the counters on the plates, one at a time, until they are all used.`, pic: () => platesPic(c, g, g) }],
+        [{ text: `${g} equal groups make ${c}. Draw a bar for ${c}. Split it into ${g} equal parts.`, pic: () => barPic(c, g) }, { text: 'So write how many are in each part.' }]);
+      return ret('missing-factor', [{ text: `Count out ${c} counters.`, pic: () => loosePic(c) }, { text: `Make groups of ${g} until they are all used.` }],
+        [{ text: `Count up in ${g}s to ${c}. Make 1 jump for each group of ${g}.`, pic: () => egLine(c / g, g, { end: true }) }, { text: 'So count the jumps. Write the missing number.' }]);
+    }
+    // repeated addition in the text: "Add the groups. 2 + 2 + 2 + 2 =", "Write the addition as a multiplication. 5 + 5 + 5 = ×"
+    m = /(?<![\d+] ?)\b(\d{1,2})((?: \+ \1\b)+) =(?! ?\d)/.exec(w);
+    const m2 = !m && /(?<![\d+] ?)\b(\d{1,2})((?: \+ \1\b)+) = (\d+)\. Complete the sentence\. equal groups of$/.exec(w);
+    if (m || m2) {
+      const mm = m || m2, a = +mm[1], k = mm[2].split('+').length; if (a < 1 || k < 2 || k * a > 100) return null;
+      if (m2 && +m2[3] !== k * a) return null;
+      if (nums.some(x => x !== a && x !== k && !(m2 && x === k * a))) return null;
+      const R = m ? w.slice(m.index + m[0].length) : '';
+      if (/\+|\d+ ×|=.*=.*=/.test(R)) return null;   // a second addition, or more to fill than the total and 1 multiplication
+      const groups = /groups of/.test(w), mult = /×/.test(R), multOnly = /^\s*×\s*$/.test(R);
+      const plate = a === 10 ? 'Put out 1 ten rod for each 10 in the addition.' : `Put out 1 plate for each ${a} in the addition. Put ${a} counter${a === 1 ? '' : 's'} on each plate.`;
+      const make = [{ text: plate, pic: () => egPlates(k, a, { noK: true }) }, { text: a === 10 ? 'Count the cubes in 10s, rod by rod.' : `Count in ${a}s, plate by plate.` }];
+      if (m2) return ret('repeated-addition', make,
+        [{ text: `Each ${a} in the addition is 1 group of ${a}.`, pic: () => egPlates(k, a, { noK: true }) }, { text: `So count the ${a}s. Write how many equal groups of ${a}.` }]);
+      const so = multOnly ? `So write the multiplication: the number of jumps, then × ${a}.`
+        : `So count in ${a}s with the jumps. Write the total${mult ? ' and the multiplication' : ''}${groups ? `. Write how many groups of ${a}` : ''}.`;
+      return ret('repeated-addition', make,
+        [{ text: `Draw a number line from 0. Make 1 jump of ${a} for each ${a} in the addition.`, pic: () => egLine(k, a) },
+          { text: so, pic: multOnly ? null : () => egLine(k, a, { vals: true }) }]);
+    }
+    // the groups said in words: "3 equal groups. 6 in each group. Write the addition. + + =", "There are 7 equal groups of 5. How many in all? Count in 5s. in all"
+    m = /^(?:There are )?(\d+) equal groups(?: of (\d+))?\.(?: (\d+) in each group\.)? (Write the addition\. \+(?: \+)* =|How many in all\? Count in (\d+)s\. in all)$/.exec(w);
+    if (m) {
+      const k = +m[1], a = +(m[2] || m[3]); if (!a || !k || k < 2 || k * a > 100 || (m[2] && m[3]) || (m[5] && +m[5] !== a)) return null;
+      const plusN = m[4].startsWith('Write') ? m[4].split('+').length : 0; if (plusN && plusN !== k) return null;
+      return ret('groups-total', [{ text: a === 10 ? `Put out ${k} ten rods.` : `Put out ${k} plates. Put ${a} counters on each plate.`, pic: () => egPlates(k, a) }, { text: `Count in ${a}s, plate by plate.` }],
+        [{ text: `Draw a number line from 0. Make ${k} jumps of ${a}, 1 for each group.`, pic: () => egLine(k, a) },
+          { text: plusN ? 'So write the addition: 1 number for each group. Then write the total.' : `So count in ${a}s with the jumps. Write how many in all.`, pic: () => egLine(k, a, { vals: true }) }]);
+    }
+    // the numbers are in the card's own picture: "Complete the sentence. There are equal groups of .", "Count the groups. Count in each group."
+    if (!ctx.el || !ctx.el.querySelector || !ctx.el.querySelector('svg')) return null;
+    const each = /^Each ([a-z]+) has (\d+) ([a-z]+)\. /.exec(w), rest = each ? w.slice(each[0].length) : w;
+    if (/\d/.test(rest.replace(/= \d+\b/g, ''))) return null;
+    const SENT = String.raw`(?:Complete(?: the (?:sentences?|addition))?\.|Count the [a-z]+\.|Look at the dice\.|Describe the (?:groups|dice|bags)\.|Count in each group\.|Add the groups\.|Then write it as an addition\.|Write the (?:addition|multiplication|number sentence)\.)`;
+    const ok = new RegExp(`^${SENT}(?: ${SENT})*(?: There are)?(?: equal)?(?: groups of)?(?: ?(?:\\.|=|×|\\+|altogether|There are altogether\\.|= ?\\d+))*$`);
+    if (!ok.test(rest) || !/groups|\+|×/.test(rest)) return null;
+    const all = /altogether|=|\+/.test(rest), mul = /×/.test(rest), add = /\+/.test(rest);
+    const what = each ? `Each ${each[1]} has ${each[2]}. ` : '';
+    const make = [{ text: `Put out 1 plate for each group in the picture.` }, { text: each ? `Put ${each[2]} counters on each plate.` : 'Put counters on each plate to match the picture. Check that each plate has the same number.' }];
+    const see = [{ text: each ? `${what}Count the groups.` : 'Count the groups. Then count how many are in 1 group.' }];
+    if (all) see.push({ text: `Count in that number, group by group, to find how many in all.` });
+    see.push({ text: `So write ${mul && add ? (/groups of/.test(rest) ? 'the groups sentence, the multiplication and the addition' : 'the addition and the multiplication') : mul && /groups of/.test(rest) ? 'the sentences: groups of, then groups × in each = in all' : mul ? 'the multiplication: groups × in each = in all' : add ? 'the addition: the number in 1 group, once for each group. Then write the total' : 'the numbers in the sentence'}.` });
+    return ret('groups-picture', make, see);
   } });
 
   function words(el) {

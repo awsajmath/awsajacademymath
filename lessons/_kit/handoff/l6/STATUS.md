@@ -41,9 +41,12 @@ Started 14 Dec 2026 by the L6 + L5 thread. Branch claude/project-thread-5j7oc5 (
 | measure-length | 98 | 19 | Measure the length of one object on a ruler (cm, mm, inches, m, half and quarter inches) or with cubes or paper clips (K 17, G1 10, G2 57, G3 14; Opus self-check 18 Dec, no Fable pass yet). Make it: a real ruler along the object with 0 at one end (or at the start number on the card), or cubes or paper clips laid end to end with no gaps. See it: the card's ruler drawn again with the object and red guide lines, the start ringed, gold jumps from the start to the end (a zoomed ruler for mm and quarter inches, a gold halfway mark for nearest whole unit); cubes or clips with the first one ringed and a jump over each one under the object. List: types/measure-length.md |
 | shapes-3d | 36 | 12 | faces, edges and vertices of a solid named in the words: cube, cuboid / rectangular prism, triangular prism, square-based and triangle-based pyramid, the flat faces and edges of a cylinder, the edges and vertices of a sphere; also the straws and clay balls for a solid, the shape of a cube's face, and the faces in the net of a cube or a triangular prism (G1, G2, G4, G5; Opus self-check 18 Dec, no Fable pass yet). Make it: a real solid with a sticker on each face; the solid built from straws (edges) and clay balls (vertices); a net cut out and folded. See it: the solid drawn with hidden parts dashed, faces shaded, edges and vertices marked, then one picture for each group to count (top and bottom, then around the sides; the front triangle, the back triangle, then the edges that join them; the base, then up to the top), each group in its own color; "Add the numbers"; "So write the number of ...". No count and no shape name is given before the last step. List: types/shapes-3d.md |
 | pictogram-tally | 79 | 17 | Tally marks (alone or in a tally chart with row names), pictograms (whole and half symbols with a key of 1, 2, 5 or 10), block diagrams and line plots (whole-number labels), plus the keys with no chart ("1 circle = 5. How many circles show 15?", "5 squares show 50 children. Write the key.") (G1-G3, G5; Opus self-check 18 Dec, no Fable pass yet). Make it: craft sticks laid out like the tally (4 up and 1 across); a counter, or a cube tower or ten rod for the key, on each symbol of the rows asked about; cube towers for the block columns; a paper number line with a stack of cubes for each column of Xs; cubes made into towers of the key. See it: the card's own chart (read from its SVG) drawn again: the key and the rows, columns or numbers asked about ringed in gold, gates ringed with "5" under each and "1" under each single mark; in 2-step questions the value of each row in a box, then "So subtract / So add ..."; the value the child writes is never shown. List: types/pictogram-tally.md |
+| identify-angles | 61 | 20 | Degree facts (a right angle, a straight line, a quarter, half, three-quarter or full turn, angles around a point), quarter turns that make a turn, "faces N, makes a quarter turn clockwise: which way now?" (1 or 2 turns, in turns or 90°/180°), turning clockwise from one direction to another in degrees, the minute hand from 12 to 3, 6 or 9 in degrees, 2 turns added, the size and the direction of a turn read from the card's own dial, acute / right / obtuse / reflex or less / greater than a right angle for one angle read from the card's picture (Warm-up and Check, no word chips), estimate an angle read from the card's picture, a reflex angle from the small angle, sort angles by degrees, is N° bigger or smaller than 90°, right angles in a rectangle, compare an acute and an obtuse angle (G2-G5; Opus self-check 18 Dec, no Fable pass yet). Make it: a paper corner (a sheet folded twice), a paper circle folded into 4 quarters, N E S W cards on the floor, a geared clock, paper angles side by side. See it: the angle again with a purple arc and a gold paper corner (and a gold straight line), the dial with its 4 quarters shaded and labeled 90°, the compass with the start arrow and a short gold arrow for the way to turn, the clock face with the turn shaded, the 2 turns as sectors, the small and reflex angle, a 0° to 360° band of angle names. List: types/identify-angles.md |
+| compare-small | 126 | 69 | Compare and order whole numbers 0 to 20: more, fewer, same, <, >, = (K-G4; Opus self-check 18 Dec, no Fable pass yet). Make it: a cube tower for each number, stood side by side (for 3 numbers: put in a row by height). See it: a row of dots for each number, lined up at the left; for 2 numbers a line from each dot to its partner and the dots with no partner ringed; for 3 numbers, look at the row ends. List: types/compare-small.md |
+| equal-groups | 80 | 10 | Equal groups, repeated addition, how many ways (K 16, G1 41, G2 17, G3 6; Opus self-check 18 Dec, no Fable pass yet). Make it: plates with the same number of counters on each (ten rods for 10s); red and blue counters paired one with every other; for a missing number, counters dealt onto plates or put in groups. See it: a number line with 1 jump per group (landing numbers only in the last step); a table with a pair in each box and row totals last; jumps up to a given total, or a bar split into equal parts; picture problems: count the groups, then 1 group (no numbers). List: types/equal-groups.md |
 
 ## Next
-(time-durations and fraction-of-set done 18 Dec.) the rest of CATALOG.md (number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent compare-multi-digit, place-value-3-4-digit and divide-by-1-digit, perimeter, area-rectangles, decimal-place-value, tell-time, money-calculation, coordinates and add-sub-fractions done 18 Dec (the last 3 built by an agent team, merged and checked together); read-scales, bar-model-word-problem and missing-angles done 18 Dec (agent team round 2); measure-length, shapes-3d and pictogram-tally done 18 Dec (agent team round 3); next identify-angles, compare-small, equal-groups, by CATALOG.md order). Then the D M S B strip above G4-G5 written division.
+(time-durations and fraction-of-set done 18 Dec.) the rest of CATALOG.md (number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent compare-multi-digit, place-value-3-4-digit and divide-by-1-digit, perimeter, area-rectangles, decimal-place-value, tell-time, money-calculation, coordinates and add-sub-fractions done 18 Dec (the last 3 built by an agent team, merged and checked together); read-scales, bar-model-word-problem and missing-angles done 18 Dec (agent team round 2); measure-length, shapes-3d and pictogram-tally done 18 Dec (agent team round 3); identify-angles, compare-small and equal-groups done 18 Dec (round 4); next add-sub-2-digit-no-exchange, measure-calculation, equivalent-fractions, by CATALOG.md order). Then the D M S B strip above G4-G5 written division.
 
 ## Browser tests
 Chromium can't run in this session (18 Dec: the download is switched off here), so the browser tests (cpa_test, probsteps*, guidefit, fractions, rounding_steps, steps_write_test) were not run for the 18 Dec work after count-money; the jsdom tools (dump.js, render.js) were used instead. On 17 Dec, in a session with Chromium, they ran from lessons/_kit/handoff/team/tests/ (see the add-sub-one-place note below). Tim or a session with Chromium should run them.
@@ -578,3 +581,78 @@ Lessons: g1-interpret-pictograms-2-5-and-10 13, g1-interpret-pictograms-1-1 11, 
 Full dump (merge): 79 in 17 lessons (G1 50). The extra one is a Warm-up tally item in g1-choose-notes-and-coins, quick, 1 See step; checked.
 
 Merge check round 3 (18 Dec): the 3 blocks pasted together; full dump against the round 2 dump: 213 untyped problems typed (measure-length 98, shapes-3d 36, pictogram-tally 79), no problem changed type, no other type's steps changed, rule checks 0 faults.
+
+## identify-angles (Opus self-check, 18 Dec; no Fable pass yet)
+
+61 problems typed in 20 lessons. By grade: G2 8, G3 12, G4 34, G5 7. 27 are Warm-up/Check (quick, one See step).
+By kind: degrees 19, compass 8, turn-size 6, estimate 5, name-angle 4, quarters 4, turn-sum 3, clock 3, count-right 3, reflex 2, compass-degrees 1, sort 1, compare-90 1, compare 1.
+Lessons: g4-understand-and-use-degrees 13, g3-understand-angles-as-turns 7, g2-right-angles 6, g4-estimate-angles 6, g4-classify-angles 4, g5-measure-and-classify-angles 4, g3-identify-angles 3, g4-calculate-angles-on-a-straight-line 3, g3-compare-and-order-angles 2, g4-lengths-and-angles-in-shapes 2, g5-classify-two-dimensional-figures-in-a-hierarchy 2, and 1 each in g2-compare-angles, g2-turns-and-angles, g4-angles-are-additive-find-an-unknown-angle-in-a-decomposed-angle, g4-calculate-angles-around-a-point, g4-draw-lines-and-angles-accurately, g4-measure-angles-up-to-180, g4-perimeter-of-rectangles, g4-reflection-in-horizontal-and-vertical-lines, g5-numbers-to-1000000 (the last 3: "A right angle is °" Warm-ups).
+
+Checks: narrow dump of the 75 G2-G5 lessons whose text mentions turns, angles, degrees or directions (1,793 problems) against /tmp/cmd/base.json: 1,732 unchanged, 61 newly typed (all untyped before), 0 changed or taken from another type. Rule scan of all steps: no em dash, no swap/regroup/trade/borrow/carry, no he/she, no undefined/NaN; only the last See step starts with "So". publish.py --check: up to date. 6 mockups looked at and fixed (90° label moved inside the corner, bigger paper corner, longer arrows, reflex labels).
+
+Left out on purpose: every Circle / Which / choose item (most of these lessons: circle the turn, circle the acute angles, circle the best estimate, circle where it faces now), word chips the child circles (Name the angle, Is the angle acute or obtuse?, Circle its type), True or False, says, Explain, Draw, ordering angles, "Is this a right angle?" (Yes / No), Measure the angle (measure-angles), "Write <, > or =. A B" with pictures only, "Write the letters of the angles", "Count the angles in the shape" and "Count the right angles." for drawn shapes (not read), "The line cuts the right angle in half. Estimate angle a.", "How many quarters make 1 whole (circle)?", angles near 90° (within 8°) or near 180° in the name and estimate items, a reflex angle the words do not name, vertically opposite angles and missing-angle leftovers, K-G1 turns (position-direction).
+
+Doubtful:
+- name-angle and estimate: the See picture puts a gold paper corner (and a gold straight line) on the card's angle. It shows the method, not a word, but the child can see if the angle fits inside the corner.
+- The dial reader (turn-size) depends on the card's colors: gray start arrow #d9dde2, red end arrow #d62828, blue path #2f6fd1. A dial drawn another way is left out.
+- compass with a half turn and no direction: the step says "Move 2 letters, either way."
+- The 3 "A right angle is °" Warm-ups in non-angle lessons (perimeter, reflection, numbers to 1,000,000) could be quick-fact instead.
+- g2-right-angles ido-1 / exit-0 (Complete. A quarter turn is right angle. A full turn is right angles.): the dial shows a square corner mark in each quarter; the child counts them.
+- compare (g2-compare-angles exit-1): the 2 drawn angles are made up (50° and 130°) from the words "acute" and "obtuse".
+
+## compare-small (Opus self-check, 18 Dec; no Fable pass yet)
+
+Template: lessons/player/cpa_types.js, compare-small (last in T, just before `function words(el)`). Code block: /tmp/cmd/team/compare-small.js. Base: 5ac0b5c550.
+
+**Counts.** 126 problems in 69 lessons.
+- By grade: K 110, G1 9, G2 1, G3 5, G4 1 (G5 0).
+- By kind: pick 68 (Circle the greater/smaller/bigger number, Which is bigger?, 2 numbers; Circle the greatest/smallest number, 3 numbers), sign 32 (Write <, > or =; Write < or >; Write the sign; Circle >, < or =; more pairs: the first is modeled, "Do 9 and 4 the same way."), order 12 (Write in order, smallest first: 16, 18, 17; plus "Write the numbers in order. Start with the smallest." / "Order the cube trains from greatest to smallest." with the numbers read from the card's own number cards or cube train labels), words 7 (Circle the words that fit. 4 is greater than less than 5.; 13 6: greater than, less than or equal to?), story 7 (Ali has 5 cubes. Sara has 7 cubes. Circle the word. Ali has ... fewer more (same)).
+- By mode: quick 68 (most are "Compare" Warm-ups in other K lessons), line 41, full 11, pill 6.
+- Main lessons: k-compare-numbers 14, k-less-than-greater-than-equal-to 11, k-order-objects-and-numbers 10, k-compare-numbers-to-20 9, k-fewer-more-same 8, k-order-numbers-to-20 8, g3-comparison-sum-and-difference 3, g1-compare-objects 2; 61 lessons with 1 Warm-up or Check item.
+
+**Checks run.**
+- Narrow dumps (364 lessons where an untyped problem has compare words, in two runs: 5,765 + 2,872 problems) compared with /tmp/cmd/base.json by slug|q: 0 changed problems; every compare-small problem was untyped in base.
+- Rule scan of all 126: no em dashes, no swap/regroup/trade/borrow/carry, no he/she, no undefined/NaN. Only the last See step starts with "So". Quick items have one See step and no Make it.
+- No step or picture names the answer: the last step asks ("So which row has more dots? Write <, > or =.", "So does Ali have fewer or more? Circle the word.").
+- python3 lessons/_kit/publish.py --check: up to date.
+- 6 mockups looked at, in /mnt/project-files/large/L6/types/compare-small/ (ring spacing and the 0 case fixed after the first look).
+
+**Left out on purpose.**
+- Numbers only in a picture with no number labels (Circle the box with more balls, Who made the greater number? with ten frames, Count each group. Circle the greatest group).
+- Number words (Twenty, seven, fifteen), tens and ones ("1 ten and 3 ones"), sums and differences, any number over 20 (these go to compare-multi-digit or another type).
+- Claims, says, True/False, Yes/No, Explain, "Write a number that makes it true", "could be", "between", "Circle all the numbers that fit", drawing (Draw towers to show, Draw fewer counters).
+- "How many more / fewer" (a difference, not a compare), "Circle the sign for less than", "Circle the card that is true", 2 orders in one problem ("greatest first. Then smallest first").
+- Quick items with a 0 (none at the moment).
+- Non-quick problems in measure, money, fraction, angle, time, chart and similar lessons (their compare Warm-ups and Checks with plain numbers are kept).
+
+**Doubtful.**
+- The brief says to leave out choose/Circle/Which and ordering. This type is "compare and order", so I kept "Circle the greater number", "Circle the word fewer/more" and ordering with given numbers (like compare-multi-digit does). To drop them: pick 68 and story 7 are the "Circle" kinds, order 12 is ordering.
+- See it step 2 rings the dots with no partner (CATALOG's picture). It shows which row has extra dots but does not name the sign, word or number. If that counts as the answer, drop the ring.
+- k-compare-numbers-to-20|ido-1 ("Circle 13 and 19 on the line") and youdo-3 ("Use the number line") ask for a number line. The template uses towers and dot rows.
+- g3-comparison-sum-and-difference wedo-1 and youdo-4 (Compare Team A and Team C. Circle. 6 ○ 13 > < =): the numbers come from a bar chart but are printed in the problem. Kept as sign.
+- g4-count-through-zero-in-1s|pre-1 "Circle the smaller number. 6 2" (text shows no minus sign, answer 2). Kept.
+- Order items with cube trains: Make it says "cube tower" for the card's "cube trains".
+
+## equal-groups (Opus self-check, 18 Dec; no Fable pass yet)
+
+80 problems in 10 lessons (all untyped before). Only fires in these lessons (EG_L gate): k-recognise-equal-groups 4, k-add-equal-groups 12, g1-recognise-equal-groups 3, g1-add-equal-groups 10, g1-make-equal-groups 6, g1-introduce-the-multiplication-symbol 13, g1-multiplication-sentences 9, g2-multiplication-equal-groups 5, g2-how-many-ways 12, g3-correspondence-problems 6.
+By grade: K 16, G1 41, G2 17, G3 6. Quick (Warm-up/Check, one See step): 4.
+Kinds: groups-picture 39, repeated-addition 20, ways 12, ways-missing 5, groups-total 2, missing-factor 2.
+
+Narrow dump (the 10 lessons, 238 problems) against base.json: 158 unchanged, 80 untyped -> equal-groups, 0 changed. Neighbour dump (g1-make-equal-groups-sharing, -grouping, g2-multiply-by-3, g1-use-arrays, k-make-doubles, g2-sharing-and-grouping; 137 problems): 0 changed. publish.py --check: up to date.
+
+Left out on purpose:
+- Anything with a whole fact (3 × 2 =, 2 × 10 = + ): times-table-array matches it first and is on HOLD, so the problem stays untyped (about 29 problems in these lessons, most of g3-correspondence-problems).
+- True/False, says, Circle, Which, Match, Ring, Draw, Explain, Yes/No, "Complete the table", Share / Put the coins into groups (share-group-divide), Move counters, missing group.
+- More than one answer (The answer is 12. Write a multiplication), three choices (2 × 3 × 2), multi-part stories (Ali has 2 bags... Sara has 2 bags...).
+- Times table lessons (g1-the-2-times-table, g2-multiply-by-3 ...) and array lessons: left for times-table-array.
+
+Doubtful:
+- groups-picture (39): the numbers are only in the card's own picture, so the steps say what to count and give no numbers and no pictures (fires only when the card has an SVG). Check one or two cards with odd pictures (dice, shoes, eggs, fingers) read well with "Put out 1 plate for each group in the picture".
+- repeated-addition with a groups blank (g2-multiplication ido-1, wedo-3; g1-introduce ido-0; k-add ido-0): the plates picture shows one plate per addend, which is the "equal groups" count; it is read from the given addition, not from the answer.
+- ways-missing and missing-factor: the jumps on the number line can be counted before the last step (the count is the answer); this is the method, nothing is labelled.
+- g1-add wedo-2 (5 coins of 10 dh) is modelled with ten rods.
+
+Lead fix at merge: the last picture of a 'So count' step showed the final running total (the answer) in blue; it now shows a blue ? in its place (plates, number line and the ways table). Text unchanged.
+
+Merge check round 4 (18 Dec): the 3 blocks pasted together; full dump against the round 3 dump: 267 untyped problems typed (identify-angles 61, compare-small 126, equal-groups 80), no problem changed type, no other type's steps changed, rule checks 0 faults.
