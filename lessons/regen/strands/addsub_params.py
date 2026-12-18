@@ -180,9 +180,18 @@ def wording(t, text, answer="", svg=""):
         if op:
             P["op"] = op
     elif t == "addsub_adjust":
-        m = re.search(r"([+−]) (9|99|999|9,999)\. Round", first)
+        m = re.search(r"([+−]) (9|99|999|9,999)\. (?:Round|Circle)", first)
         if m:
             P.update(op=m.group(1), k=int(m.group(2).replace(",", "")))
+    elif t == "addsub_balance" and "△" in text:
+        m = re.search(rf"({NUM}) ([+−]) ({NUM}) = ", text)
+        if m:
+            P.update(op=m.group(2), D=max(2, len(m.group(1).replace(",", ""))))
+    elif t == "addsub_estimate" and first.startswith("Circle the best estimate"):
+        m = re.search(rf"({NUM}) ([+−]) ({NUM})", first)
+        if m:
+            D = len(m.group(1).replace(",", ""))
+            P.update(op=m.group(2), D=D, u=1000 if D >= 4 else 100 if D == 3 else 10)
     elif t == "addsub_invpick":
         if "checks it" in first:
             P["ask"] = "checks"
