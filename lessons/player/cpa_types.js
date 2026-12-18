@@ -4092,7 +4092,7 @@
   const FDP_CORE = /^(g3-(tenths-as-fractions|tenths-as-decimals|hundredths-as-fractions|hundredths-as-decimals|halves-and-quarters-as-decimals|make-a-whole-with-tenths|make-a-whole-with-hundredths)|g4-(complements-to-1|equivalent-fractions-and-decimals(-tenths|-hundredths)?|equivalent-fractions-decimals-and-percentages|understand-percentages|percentages-as-fractions|percentages-as-decimals)|g5-(decimal-and-fraction-equivalents|equivalent-fractions-decimals-and-percentages|understand-percentages|fractions-to-percentages|order-fractions-decimals-and-percentages))$/;
   const FDP_ONE = { 2: 'half', 4: 'fourth', 5: 'fifth', 10: 'tenth', 20: 'twentieth', 25: 'twenty-fifth', 50: 'fiftieth', 100: 'hundredth' };
   const FDP_MANY = { 2: 'halves', 4: 'fourths', 5: 'fifths', 10: 'tenths', 20: 'twentieths', 25: 'twenty-fifths', 50: 'fiftieths', 100: 'hundredths' };
-  const fdpName = (n, d) => `${n} ${n === 1 ? FDP_ONE[d] : FDP_MANY[d]}`;
+  const fdpName = (n, d) => [20, 25, 50].includes(d) ? `${n}/${d}` : `${n} ${n === 1 ? FDP_ONE[d] : FDP_MANY[d]}`;   // 20, 25 and 50: the fraction form
   // the amounts named in the words, in order: {h: hundredths, n, d, form, at, s}; o.big: also numbers of 1 or more (choices)
   function fdpVals(t, o) {
     o = o || {}; const out = [], used = [], WD = { half: 2, halves: 2, fourth: 4, fourths: 4, quarter: 4, quarters: 4, fifth: 5, fifths: 5, tenth: 10, tenths: 10, twentieth: 20, twentieths: 20, hundredth: 100, hundredths: 100 };
@@ -4101,23 +4101,25 @@
       if (!(d in FDP_ONE) || n < 0 || n > d) { out.push(o.big && n >= d ? { big: true, at: a, s: m[0].trim() } : { bad: true, at: a, s: m[0].trim() }); return; }
       const h = n * 100 / d; if (!Number.isInteger(h)) { out.push({ bad: true, at: a, s: m[0].trim() }); return; } out.push({ h, n, d, form, at: a, s: (s || m[0]).trim() }); };
     for (const m of t.matchAll(/\b(\d) tenths? and (\d) hundredths?\b/gi)) push(+m[1] * 10 + +m[2], 100, 'mix', m);
+    for (const m of t.matchAll(/\b(\d{1,3}) (?:out )?of (10|100) (?:equal |small )?(?:parts|squares)(?: (?:are|is) shaded)?/gi)) push(+m[1], +m[2], 'oo', m, `${m[1]} of ${m[2]} ${/squares/.test(m[0]) ? 'squares' : 'parts'}`);
     for (const m of t.matchAll(/\b(\d{1,3}) (?:small )?squares (?:are )?shaded\b/gi)) push(+m[1], 100, 'sq', m, `${m[1]} squares`);
     for (const m of t.matchAll(/\b(\d{1,3}) out of 100\b/gi)) push(+m[1], 100, 'oo', m);
-    for (const m of t.matchAll(/\b(\d{1,3}) (?:out )?of (10|100) (?:equal |small )?(?:parts|squares)(?: (?:are|is) shaded)?/gi)) push(+m[1], +m[2], 'oo', m, `${m[1]} of ${m[2]} ${/squares/.test(m[0]) ? 'squares' : 'parts'}`);
     for (const m of t.matchAll(/\b(\d{1,2}) full columns?\b/gi)) push(+m[1] * 10, 100, 'col', m, `${m[1]} full column${m[1] === '1' ? '' : 's'}`);
     for (const m of t.matchAll(/(?<![\d.\/])(\d{1,3})\/(\d{1,3})(?![\d\/])/g)) push(+m[1], +m[2], 'frac', m);
     for (const m of t.matchAll(/\b(\d{1,3}|one|a) (halves|half|fourths?|quarters?|fifths?|tenths?|twentieths?|hundredths?)\b/gi)) push(+m[1] || 1, WD[m[2].toLowerCase()], 'word', m);
     for (const m of t.matchAll(/(?<![\d.])(\d{1,3})\s?%/g)) push(+m[1], 100, 'pct', m);
-    for (const m of t.matchAll(/(?<![\d.])0\.(\d{1,2})(?![\d.])/g)) push(+m[1], m[1].length === 1 ? 10 : 100, 'dec', m);
+    for (const m of t.matchAll(/(?<![\d.])0\.(\d{1,2})(?!\d|\.\d)/g)) push(+m[1], m[1].length === 1 ? 10 : 100, 'dec', m);
     if (o.big) for (const m of t.matchAll(/(?<![\d.\/])\d+(?:\.\d+)?(?![\d\/%.])/g)) { const a = m.index; if (free(a, a + m[0].length) && +m[0] >= 1) { used.push([a, a + m[0].length]); out.push({ big: true, at: a, s: m[0] }); } }
     return out.sort((a, b) => a.at - b.at);
   }
   const fdpSay = v => v.big ? v.s : v.form === 'pct' ? `${v.n}%` : v.form === 'dec' || v.form === 'mix' || v.form === 'sq' || v.form === 'oo' || v.form === 'col' ? v.s : fdpName(v.n, v.d);
+  const fdpBigLab = v => +v.s === 1 ? `${v.s}: 1 whole` : `${v.s}: more than 1 whole`;
   const fdpParts = d => [2, 4, 5, 20, 25, 50].includes(d) ? d : 0;
   // a hundred square: the first h squares shaded down the columns (o.parts: lines for 2, 4, 5, 20, 25 or 50 equal parts, shaded part by part);
-  // o.h2: more squares in a second color; o.unit: one column and one square ringed, with their names; o.q: a ? on the white part
+  // o.h2: more squares in a second color; o.unit: one column and one square ringed, with their names (o.short: no third line, when the key is the unit fact);
+  // o.q: a ? beside the square, pointing at the white part (it never covers a square); o.c: cell size (24)
   function fdpSq(h, o) {
-    o = o || {}; const c = 24, x0 = 20, y0 = 20, S = c * 10, d = o.parts || 0, W = S + 40 + (o.unit ? 250 : 0), H = S + 40;
+    o = o || {}; const c = o.c || 24, x0 = 20, y0 = 20, S = c * 10, d = o.parts || 0, W = S + 40 + (o.unit ? 250 : 0) + (o.q ? 80 : 0), H = S + 40;
     const cell = k => { if (d === 4) { const q = Math.floor(k / 25), r = k % 25; return [(q % 2) * 5 + Math.floor(r / 5), Math.floor(q / 2) * 5 + r % 5]; }
       if (d === 25) { const q = Math.floor(k / 4), r = k % 4; return [(q % 5) * 2 + Math.floor(r / 2), Math.floor(q / 5) * 2 + r % 2]; }
       return [Math.floor(k / 10), k % 10]; };
@@ -4138,9 +4140,11 @@
     s += `<rect x="${x0}" y="${y0}" width="${S}" height="${S}" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
     if (o.unit) { const cx = x0 + 9 * c, ux = x0 + S + 24;
       s += `<rect x="${cx - 2}" y="${y0 - 2}" width="${c + 4}" height="${S + 4}" fill="none" stroke="${GOLD}" stroke-width="4"/>` + `<rect x="${x0 - 3}" y="${y0 + 9 * c - 3}" width="${c + 6}" height="${c + 6}" fill="none" stroke="${RED}" stroke-width="4"/>`;
-      const U = o.unit === 'pct' ? ['1 column', '= 1 tenth', '= 10%', '1 square', '= 1 hundredth', '= 1%'] : ['1 column', '= 1 tenth', '= 10 hundredths', '1 square', '= 1 hundredth', ''];
+      const U = o.short ? ['1 column', '= 1 tenth', '', '1 square', '= 1 hundredth', ''] : o.unit === 'pct' ? ['1 column', '= 1 tenth', '= 10%', '1 square', '= 1 hundredth', '= 1%'] : ['1 column', '= 1 tenth', '= 10 hundredths', '1 square', '= 1 hundredth', ''];
       U.forEach((u, k) => { if (u) s += txt(ux, y0 + 40 + k * 30 + (k > 2 ? 30 : 0), u, { size: 22, anchor: 'start', fill: k > 2 ? RED : '#6E4300' }); }); }
-    if (o.q) s += `<circle cx="${x0 + S - 40}" cy="${y0 + S - 40}" r="26" fill="#fff" stroke="${GOLD}" stroke-width="3"/>` + txt(x0 + S - 40, y0 + S - 38, '?', { size: 30, fill: '#6E4300' });
+    if (o.q) { const qx = x0 + S + 50, qy = y0 + S - 30, tx = x0 + S - c / 2, ty = y0 + S - c / 2;
+      s += `<line x1="${qx - 26}" y1="${qy}" x2="${tx + 4}" y2="${ty}" stroke="${GOLD}" stroke-width="3"/><circle cx="${tx}" cy="${ty}" r="4" fill="${GOLD}"/>`
+        + `<circle cx="${qx}" cy="${qy}" r="26" fill="#fff" stroke="${GOLD}" stroke-width="3"/>` + txt(qx, qy + 2, '?', { size: 30, fill: '#6E4300' }); }
     return svg(W, H, s);
   }
   // a bar of 10 equal parts, the first n shaded (o.n2 more in a second color); o.lab: a label in each part; o.parts: 2 or 5 equal parts drawn thick; o.q: ? under the white parts
@@ -4151,7 +4155,7 @@
       if (o.lab) s += txt(x0 + k * pw + pw / 2, y0 + 35, o.lab, { size: o.lab.length > 3 ? 13 : 18, w: 600 }); }
     if (o.parts) for (let k = 10 / o.parts; k < 10; k += 10 / o.parts) s += `<line x1="${x0 + k * pw}" x2="${x0 + k * pw}" y1="${y0 - 6}" y2="${y0 + 76}" stroke="${INK}" stroke-width="5"/>`;
     s += `<rect x="${x0}" y="${y0}" width="${pw * 10}" height="70" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
-    s += `<path d="M${x0} ${y0 - 16}H${x0 + pw * 5 - 46}M${x0 + pw * 5 + 46} ${y0 - 16}H${x0 + pw * 10}M${x0} ${y0 - 24}V${y0 - 8}M${x0 + pw * 10} ${y0 - 24}V${y0 - 8}" stroke="${INK}" stroke-width="2.4"/>` + txt(x0 + pw * 5, y0 - 16, '1 whole', { size: 18, w: 600 });
+    s += `<path d="M${x0} ${y0 - 16}H${x0 + pw * 5 - 46}M${x0 + pw * 5 + 46} ${y0 - 16}H${x0 + pw * 10}M${x0} ${y0 - 24}V${y0 - 8}M${x0 + pw * 10} ${y0 - 24}V${y0 - 8}" stroke="${INK}" stroke-width="2.4"/>` + txt(x0 + pw * 5, y0 - 16, o.whole || '1 whole', { size: 18, w: 600 });
     if (o.q) s += txt(x0 + (n + (o.n2 || 0) + 10) / 2 * pw, y0 + 100, '?', { size: 28, fill: '#6E4300' });
     return svg(W, o.q ? 156 : 126, s);
   }
@@ -4161,13 +4165,30 @@
       for (let i = 0; i < 10; i++) for (let j = 0; j < 10; j++) { const k = i * 10 + j; s += `<rect x="${x + i * c}" y="${14 + j * c}" width="${c}" height="${c}" fill="${k < hh ? '#7FB2E5' : '#fff'}" stroke="#9AA4B2" stroke-width="0.8"/>`; }
       for (let i = 1; i < 10; i++) s += `<line x1="${x + i * c}" x2="${x + i * c}" y1="14" y2="${14 + 10 * c}" stroke="${INK}" stroke-width="1.2"/>`;
       if (prt === 2 || prt === 5) for (let i = 10 / prt; i < 10; i += 10 / prt) s += `<line x1="${x + i * c}" x2="${x + i * c}" y1="14" y2="${14 + 10 * c}" stroke="${INK}" stroke-width="3.5"/>`;
-      return s + `<rect x="${x}" y="14" width="${10 * c}" height="${10 * c}" fill="none" stroke="${INK}" stroke-width="3"/>` + txt(x + 5 * c, 14 + 10 * c + 26, v.big ? `${v.s}: 1 whole or more` : fdpSay(v), { size: v.big ? 17 : 22 }); };
+      return s + `<rect x="${x}" y="14" width="${10 * c}" height="${10 * c}" fill="none" stroke="${INK}" stroke-width="3"/>` + txt(x + 5 * c, 14 + 10 * c + 26, v.big ? fdpBigLab(v) : fdpSay(v), { size: v.big ? 17 : 22 }); };
     const fixA = a.d === 4 ? Object.assign({}, a) : a;
     return svg(420, 220, one(fixA, 30) + one(b, 240));
   }
+  // the card's 2 bars the same length: the top one 1 whole with 0.1 in each part, the bottom one 100% (no percent is written in a part)
+  function fdpBars2() {
+    const pw = 52, x0 = 20, W = pw * 10 + 40; let s = '';
+    [[40, '0.1'], [150, '']].forEach(([y, lab]) => { for (let k = 0; k < 10; k++) { s += `<rect x="${x0 + k * pw}" y="${y}" width="${pw}" height="56" fill="#fff" stroke="${INK}" stroke-width="2.4"/>`; if (lab) s += txt(x0 + k * pw + pw / 2, y + 30, lab, { size: 18, w: 600 }); }
+      s += `<rect x="${x0}" y="${y}" width="${pw * 10}" height="56" fill="none" stroke="${INK}" stroke-width="3.5"/>`; });
+    s += txt(x0 + pw * 5, 26, '1 whole', { size: 18, w: 600 }) + txt(x0 + pw * 5, 236, '100%', { size: 20, w: 700 });
+    return svg(W, 250, s);
+  }
+  // one amount on a small hundred square, its name under it (a choice: the given amount is drawn once, in its own step)
+  function fdpOne(v) {
+    const c = 15; let s = ''; const hh = v.big ? 100 : v.h, prt = v.big ? 0 : fdpParts(v.d), x = 30;
+    for (let i = 0; i < 10; i++) for (let j = 0; j < 10; j++) { const k = i * 10 + j; s += `<rect x="${x + i * c}" y="${14 + j * c}" width="${c}" height="${c}" fill="${k < hh ? '#7FB2E5' : '#fff'}" stroke="#9AA4B2" stroke-width="0.8"/>`; }
+    for (let i = 1; i < 10; i++) s += `<line x1="${x + i * c}" x2="${x + i * c}" y1="14" y2="${14 + 10 * c}" stroke="${INK}" stroke-width="1.2"/>`;
+    if (prt === 2 || prt === 5) for (let i = 10 / prt; i < 10; i += 10 / prt) s += `<line x1="${x + i * c}" x2="${x + i * c}" y1="14" y2="${14 + 10 * c}" stroke="${INK}" stroke-width="3.5"/>`;
+    s += `<rect x="${x}" y="14" width="${10 * c}" height="${10 * c}" fill="none" stroke="${INK}" stroke-width="3"/>` + txt(x + 5 * c, 14 + 10 * c + 26, v.big ? fdpBigLab(v) : fdpSay(v), { size: v.big ? 17 : 22 });
+    return svg(v.big ? 260 : 210, 220, s);
+  }
   // up to 3 amounts side by side, each shaded on a small hundred square (o(v).parts: equal parts drawn) or a small bar of 10, its name under it
   function fdpRow(vals, o) {
-    const c = 13, S = c * 10, gap = 74, W = vals.length * S + (vals.length - 1) * gap + 40; let s = '';
+    const c = 16, S = c * 10, gap = 74, W = vals.length * S + (vals.length - 1) * gap + 40; let s = '';
     vals.forEach((v, n) => { const x = 20 + n * (S + gap), q = o(v);
       if (q.bar) { const pw = S / 10; for (let k = 0; k < 10; k++) s += `<rect x="${x + k * pw}" y="60" width="${pw}" height="40" fill="${k < v.h / 10 ? '#7FB2E5' : '#fff'}" stroke="${INK}" stroke-width="1.6"/>`;
         if (q.parts) for (let k = 10 / q.parts; k < 10; k += 10 / q.parts) s += `<line x1="${x + k * pw}" x2="${x + k * pw}" y1="56" y2="104" stroke="${INK}" stroke-width="4"/>`;
@@ -4177,6 +4198,24 @@
       s += txt(x + S / 2, 14 + S + 26, fdpSay(v), { size: 22 }); });
     return svg(W, S + 66, s);
   }
+  // what the card's own picture is: {sq: hundred squares, sh: shaded cells in them, bar: parts in its bars, bars: how many bars, counters (0.1 / 0.01 place value counters), frame (ten frames)}
+  function fdpCard(el) {
+    const out = { sq: 0, sh: 0, bar: 0, bars: 0, counters: false, c01: false, c1: false, frame: false };
+    if (!el || !el.querySelectorAll) return out;
+    const svs = [...el.querySelectorAll('svg')].filter(x => !(x.parentElement && x.parentElement.closest('svg')) && !x.closest('.answer, button, .pm, .ps-btn, .fbb'));
+    const n = {}, sh = {}; let circ = 0; const tx = [];
+    svs.forEach(v => { v.querySelectorAll('rect').forEach(r => { const w = Math.round(+r.getAttribute('width')), h = Math.round(+r.getAttribute('height')), f = String(r.getAttribute('fill') || '').toLowerCase();
+      if (!(w > 4 && h > 4)) return; const k = `${w}x${h}`; n[k] = (n[k] || 0) + 1; if (!/^(#fff|#ffffff|white|none|)$/.test(f)) sh[k] = (sh[k] || 0) + 1; });
+      circ += v.querySelectorAll('circle').length; v.querySelectorAll('text').forEach(t => tx.push(String(t.textContent || '').trim())); });
+    const ks = Object.keys(n).sort((a, b) => n[b] - n[a]);
+    const g = ks.find(k => n[k] >= 100 && n[k] % 100 === 0 && k.split('x')[0] === k.split('x')[1]);
+    if (g) { out.sq = n[g] / 100; out.sh = sh[g] || 0; return out; }
+    out.counters = circ > 0 && tx.some(t => /^0\.0?1$/.test(t)); out.c01 = tx.includes('0.01'); out.c1 = out.counters && tx.includes('1');
+    if (out.counters) return out;
+    const b = ks.find(k => [4, 5, 10, 20].includes(n[k]));
+    if (b) { const [w, h] = b.split('x').map(Number); out.frame = n[b] % 10 === 0 && w === h && circ > 0; if (!out.frame) { out.bars = n[b] === 20 ? 2 : 1; out.bar = n[b] / out.bars; } }
+    return out;
+  }
   T.push({ id: 'fraction-decimal-percent', match(t, ctx) {
     ctx = ctx || {};
     const L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase();
@@ -4185,8 +4224,14 @@
     const core = FDP_CORE.test(L), warm = /^(Fractions and decimals|Fractions, decimals|Decimals|Percentages?|Percents?)\s*(?=[A-Z0-9])/.test(t);
     if (!core && !warm) return null;
     const w = t.replace(HD, '').replace(/^[^\w.]*(\d{1,2}\.\s+)?★*\s*/, '').replace(/\s+/g, ' ').trim();
+    // the unit facts: how many tenths (hundredths) make 1 whole, 10 tenths = ? whole, 1 whole = ? hundredths
+    const uf = /^how many (tenths|hundredths) make 1 whole\?$/i.exec(w) || /^1 whole = (tenths|hundredths)$/i.exec(w), uw = /^(10 tenths|100 hundredths) = whole$/i.exec(w);
+    if (uf || uw) { const ten = /tenth/i.test((uf || uw)[1]);
+      const st = uw ? { text: ten ? 'Draw a bar of 10 equal parts. Shade all 10 tenths. How many wholes is that?' : 'Take a hundred square. Shade all 100 hundredths. How many wholes is that?', pic: ten ? () => fdpBar(10, {}) : () => fdpSq(100, {}) }
+        : { text: ten ? 'Draw a bar of 10 equal parts. It is 1 whole. Each part is 1 tenth. Count the parts.' : 'Take a hundred square. It is 1 whole. Each small square is 1 hundredth. Count the columns in 10s.', pic: ten ? () => fdpBar(0, { lab: '1 tenth' }) : () => fdpSq(0, {}) };
+      return { type: 'fraction-decimal-percent', kind: 'unit', make: [], see: ctx.mode === 'quick' ? [st] : [st, { text: uw ? 'So write the number of wholes.' : `So write how many ${ten ? 'tenths' : 'hundredths'} make 1 whole.` }] }; }
     // other types: number lines, ordering and comparing, place value, money, measures, thousandths, mixed numbers, stories, simplifying
-    if (/number line|\bline\b|intervals?|arrow|order|smallest|greatest|largest|larger|smaller|greater|less than|more than|more or less|[<>]|place value|partition|\bQR\b|riyals?|dirhams?|\bdh\b|\bm\b|\bcm\b|\bkm\b|\bkg\b|\bm?l\b|ribbon|string|seats|students|class|cake|scored|spends?|buys?|how many more|who shades|thousandths?|0\.\d{3}|\d\.\d{3}|1,000|\b\d{4}\b|count (in|on|back)|comes next|what number|[×÷]|\d\s*-\s*\d|−|tenths of|pie|chart|table|division|divide|(?<!out )\bof \d+\b(?! (?:equal |small )?(?:parts|squares))|denominator is|always|simplif|simplest|mixed number|(?<!\/)\b\d+ \d+\/\d+|each (hundred square|bar) is 1 whole|ways to make|half part|means \d+ out of|thinks of|hundreds\b|thirds?\b|sixths?|sevenths?|eighths?|ninths?|twelfths?|\bof the (?!bar\b|whole\b|square\b|strip\b|hundred\b)[a-z]+ (are|is)\b|straws|pencils|flowers|gives|= ?whole\b|missing part|because|\bones\b|\b\d+ and \d+ (tenths?|hundredths?)|\b(?!10\b|100\b)\d+ equal parts|make 1 whole\?|\b\d+ (?:out )?of (?!10\b|100\b)\d+\b/i.test(w)) return null;
+    if (/number line|\bline\b|intervals?|arrow|(?<!not in )order|smallest|greatest|largest|larger|smaller|greater|less than|more than|more or less|[<>]|place value|partition|\bQR\b|riyals?|dirhams?|\bdh\b|\bm\b|\bcm\b|\bkm\b|\bkg\b|\bm?l\b|ribbon|string|seats|students|class|cake|scored|spends?|buys?|how many more(?! to fill the ten frame)|who shades|thousandths?|0\.\d{3}|\d\.\d{3}|1,000|\b\d{4}\b|count (in|on|back)|comes next|what number|÷|×(?! number)|\d\s*-\s*\d|−(?= ?\d)(?<!100% −)|tenths of(?! the (?:bar|hundred square|square|strip)\b)|pie|chart|table|division|divide|(?<!out |complement )\bof \d+\b(?! (?:equal |small )?(?:parts|squares))|(?<!because the )denominator is|always|simplif|simplest|mixed number|(?<!\/)\b\d+ \d+\/\d+|each (hundred square|bar) is 1 whole|ways to make|half part|means \d+ out of|thinks of|hundreds\b|thirds?\b|sixths?|sevenths?|eighths?|ninths?|twelfths?|\bof the (?!bar\b|whole\b|square\b|strip\b|hundred\b)[a-z]+ (are|is)\b|straws|pencils|flowers|gives|= ?whole\b|missing part|(?<!says\b.{0,60})because|\bones\b|\b\d+ and \d+ (tenths?|hundredths?)|\b(?!10\b|100\b)\d+ equal parts|make 1 whole\?|\b\d+ (?:out )?of (?!10\b|100\b)\d+\b/i.test(w)) return null;
     if (/(?<![\d.])[1-9]\.\d/.test(w) && !/\bor\b[^?]*\?$|\b[a-d]\)|circle (all|one|it)/i.test(w)) return null;
     const cm = ((ctx.card || {}).make || []).join(' '), cs = ((ctx.card || {}).see || []).join(' ');
     const pct = /percent|%/i.test(w), quick = ctx.mode === 'quick', who = (/\b([A-Z][a-z]+) says\b/.exec(w) || [])[1];
@@ -4201,17 +4246,17 @@
       if (/^decimal/.test(s) || s === '=') addT('dec'); else if (/^percent|%/.test(s)) addT('pct'); else if (/^fraction|^\/\d?$|^\/[2-9]\d?$/.test(s) && !/\/100|\/10$/.test(s)) addT('frac');
       else if (/hundredths|\/100/.test(s)) addT('hun'); else if (/tenths|\/10/.test(s)) addT('ten'); else if (/words/.test(s)) addT('words'); }
     for (const m of w.matchAll(/how many (hundredths|tenths)|what (fraction|decimal|percent(?:age)?)\b|is how many (hundredths|tenths)|write the (fraction|decimal|percent)s?\b(?! as)/gi)) { const k = (m[1] || m[2] || m[3] || m[4]).toLowerCase(); addT(k === 'hundredths' ? 'hun' : k === 'tenths' ? 'ten' : k === 'fraction' ? 'frac' : k === 'decimal' ? 'dec' : 'pct'); }
-    if (/\b(3|three) ways\b/i.test(w) && tg.length < 2) (pct ? ['frac', 'dec', 'pct'] : ['ten', 'frac', 'dec']).forEach(addT);
+    if (/\b(3|three) ways\b/i.test(w)) (pct ? ['frac', 'dec', 'pct'] : ['ten', 'frac', 'dec']).forEach(addT);
     if (tg.includes('hun') && tg.includes('frac')) tg.splice(tg.indexOf('frac'), 1);
     const RK = { words: 0, ten: 1, hun: 1, frac: 2, dec: 3, pct: 4 };
     tg.sort((a, b) => RK[a] - RK[b]);
     const TN = { dec: 'a decimal', pct: 'a percent', frac: 'a fraction', hun: 'hundredths', ten: 'tenths', words: 'words' };
     const list = a => a.length === 1 ? a[0] : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];
-    const writeAs = tg.length ? `as ${list(tg.map(k => TN[k]))}` : '';
+    const asList = a => !a.length ? '' : a.includes('words') ? list(a.map(k => k === 'words' ? 'in words' : `as ${TN[k]}`)) : `as ${list(a.map(k => TN[k]))}`, writeAs = asList(tg);
     const sqPic = (h, o) => () => fdpSq(h, o);
-    const unitStep = { text: pct ? '1 column is 1 tenth, or 10%. 1 small square is 1 hundredth, or 1%.' : '1 column is 1 tenth. It is 10 hundredths. 1 small square is 1 hundredth.', pic: sqPic(0, { unit: pct ? 'pct' : 'dec' }) };
-    const make = [], see = []; let kind = '';
-    const cardPic = cmCardPic(ctx.el);
+    const make = [], see = []; let kind = '', qText = null;
+    const cardPic = cmCardPic(ctx.el), CK = fdpCard(ctx.el);
+    const whos = [...new Set([...w.matchAll(/\b([A-Z][a-z]+) says\b/g)].map(m => m[1]))];
     // the amounts: drop a unit fact ("Each part is 1 tenth"), keep the given ones (each one before an empty box, after "Write", "Change", "Shade")
     if (fdpVals(w).some(v => v.bad)) return null;
     const all = fdpVals(w).filter(v => !/\b(each|every) [a-z ]{0,25}\bis\s*$/i.test(w.slice(0, v.at)));
@@ -4224,9 +4269,23 @@
       return /^(sq|oo|col)$/.test(v.form) || /\b(write|change|shade|colou?r)\s+$/i.test(before); });
     if (!given.length) all.forEach(v => { if (/^\s+(is|are) shaded\b/i.test(w.slice(rawEnd(v)))) given.push(v); });
     void ends;
+    // the key is the unit fact itself (1 tenth, 0.1, 10%, 1 hundredth, 0.01, 1%): then no step and no picture label says "1 tenth = 10%" or "= 10 hundredths"
+    const unitKey = all.some(v => v.h === 10 || v.h === 1);
+    const unitStep = { text: unitKey ? '1 column is 1 tenth. 1 small square is 1 hundredth.' : pct ? '1 column is 1 tenth, or 10%. 1 small square is 1 hundredth, or 1%.' : '1 column is 1 tenth. It is 10 hundredths. 1 small square is 1 hundredth.', pic: sqPic(0, { unit: pct ? 'pct' : 'dec', short: unitKey }) };
+    const countStep = { text: 'Count the shaded columns in 10s. Then count the small squares in 1s.' };
     const isWhole = /\+\s*=\s*1\b|^\s*\+|\+ ?[\d.\/]+ ?= ?1\b(?![\d.\/])|\+ ?\/ ?\d+ ?= ?1\b|fills? the whole|make 1 whole|complement|not shaded|left\b.*right\b/i.test(w);
     const isTF = /\btrue\b|\bfalse\b|\bsays?\b|who is correct|\bagree\b|is .{1,30} (right|correct)\?|^is \S.{0,30} equal to/i.test(w);
-    if (isWhole) {   // the missing part to 1 whole
+    const cmpC = /complement of (0\.\d{1,2}) to 1\? Circle/i.exec(w);
+    if (cmpC) {   // which choice is the complement: shade the amount, the white part is the complement, check each choice against it
+      const A = fdpVals(cmpC[1])[0], ch = fdpVals(w.slice(cmpC.index + cmpC[0].length), { big: true });
+      if (!A || ch.length < 2 || ch.length > 4) return null;
+      kind = 'whole';
+      if (objs && !quick) make.push({ text: 'Take a hundred square. It is 1 whole.', pic: sqPic(0, {}) });
+      see.push({ text: `Shade ${fdpSay(A)} on a hundred square. The white part is the complement.`, pic: sqPic(A.h, { q: true }) });
+      see.push({ text: 'Count the white squares: full columns in 10s, then small squares in 1s.' });
+      ch.forEach(v => see.push({ text: v.big ? `${v.s} is ${+v.s === 1 ? '1 whole' : `${v.s} wholes`}. Is it the same as the white part?` : `${fdpSay(v)}: shade it. Is it the same as the white part?`, pic: () => fdpOne(v) }));
+      see.push({ text: 'So circle the one that matches the white part.' });
+    } else if (isWhole) {   // the missing part to 1 whole
       const segs = w.split(/=\s*1\b(?![\d\/]|\.\d)(?: whole)?/).slice(0, -1).filter(s => /\+/.test(s));
       const eqs = segs.map(s => s.replace(/^.*[.:?!”]\s+(?=\S)/, '')).map(s => ({ s, v: fdpVals(s).filter(v => !/\b(each|every) [a-z ]{0,25}\bis\s*$/i.test(s.slice(0, v.at))) }))
         .filter(e => /\+\s*$|^\s*\+|\+\s*\+|^[^+]*\+[^\d\/]*$|\+\s*\/\s*\d+\s*$|^\s*\/\s*\d+\s*\+/.test(e.s.trim() + ' ') && e.v.length && e.v.length <= 2);
@@ -4234,9 +4293,10 @@
       if (isTF && claim.length !== 2) return null;
       const shOne = all.length === 1 && /^(shade|color)\b/i.test(w);
       if (!eqs.length) {   // the card's picture: how much is shaded, how much is not (or the beads on the left and on the right)
-        if (!/shaded|beads?|left/i.test(w) || !cardPic || all.some(v => !/\beach\b/i.test(w.slice(Math.max(0, v.at - 30), v.at)) && !/\b(sq|col)\b/.test(v.form))) { if (!(all.length === 1 && /sq|oo/.test(all[0].form) || shOne)) return null; }
+        const sub100 = /100% − \d+ ?%/.test(w) && CK.sq > 0;
+        if (!sub100 && (!/shaded|beads?|left/i.test(w) || !cardPic || all.some(v => !/\beach\b/i.test(w.slice(Math.max(0, v.at - 30), v.at)) && !/\b(sq|col)\b/.test(v.form)))) { if (!(all.length === 1 && /sq|oo/.test(all[0].form) || shOne)) return null; }
         const g1 = all.length === 1 && /sq|oo/.test(all[0].form) || shOne ? all[0] : null;
-        kind = 'whole-read'; const tenB = !hun || /each (column|row) is 1 tenth/i.test(w), rowT = /each row is 1 tenth/i.test(w);
+        kind = 'whole-read'; const tenB = !sub100 && (!hun || /each (column|row) is 1 tenth/i.test(w)), rowT = /each row is 1 tenth/i.test(w);
         if (g1) {
           if (objs && !quick) make.push({ text: `Take a hundred square. Shade ${g1.h} small squares.`, pic: sqPic(0, {}) });
           see.push({ text: `Shade ${g1.h} squares on a hundred square. They are ${g1.h} out of 100.`, pic: sqPic(g1.h, { q: true }) });
@@ -4251,8 +4311,9 @@
         } else {
           if (objs && !quick) make.push({ text: tenB ? 'Fold a paper square into 10 strips. Shade the same strips as the card.' : 'Take a hundred square. Cover the same squares as the card with counters.' });
           see.push({ text: 'Look at the card. The square is 1 whole.', pic: cardPic });
-          see.push(tenB ? { text: 'Count the shaded strips. Each one is 1 tenth.', pic: () => fdpBar(0, { lab: pct ? '10%' : '1 tenth' }) } : Object.assign({}, unitStep, { text: `${unitStep.text} Count the shaded columns in 10s, then the small squares in 1s.` }));
+          if (tenB) see.push({ text: 'Count the shaded strips. Each one is 1 tenth.', pic: () => fdpBar(0, { lab: pct ? '10%' : '1 tenth' }) }); else see.push(unitStep, countStep);
           see.push({ text: tenB ? 'Count the white strips the same way.' : 'Count the white squares the same way.' });
+          if (sub100) see.push({ text: 'The square is 100%. 100% take away the shaded part is the white part.' });
           see.push({ text: `So write each count ${writeAs || 'as a decimal'}. Shaded and white make 1 whole.` });
         }
       } else {
@@ -4263,10 +4324,17 @@
         eqs.forEach((e, i) => { const h1 = e.v[0].h, h2 = e.v[1] ? e.v[1].h : 0, nm = list(e.v.map(fdpSay)), lead = eqs.length > 1 ? `${nm}: ` : '';
           if (h1 + h2 >= 100) { kind = ''; return; }
           if (objs && !quick) make.push({ text: `${lead}Put counters on ${nm}. Fill the empty ${tenB ? 'parts' : 'squares'} with counters of another color.` });
-          see.push(tenB ? { text: `${lead}Draw a bar of 10 parts. Shade ${nm}. Count the white parts: each one is 1 tenth.`, pic: () => fdpBar(h1 / 10, { n2: h2 / 10, q: true }) }
-            : { text: `${lead}Shade ${nm} on a hundred square. Count the white squares: full columns in 10s, then small squares in 1s.`, pic: sqPic(h1, { h2, q: true }) }); });
+          void lead;
+          if (tenB) see.push({ text: `Draw a bar of 10 parts. Shade ${nm}. Count the white parts: each one is 1 tenth.`, pic: () => fdpBar(h1 / 10, { n2: h2 / 10, q: true }) });
+          else see.push({ text: `Shade ${nm} on a hundred square.`, pic: sqPic(h1, { h2, q: true }) }, { text: 'Count the white squares: full columns in 10s, then small squares in 1s.' }); });
         if (!kind) return null;
         if (!tenB) see.push({ text: `${eqs.length > 1 ? 'Each white part is that many hundredths. Write each one' : 'The white part is that many hundredths. Write it'} ${tg.includes('frac') || tg.includes('hun') || eqs.some(e => e.v.some(v => v.form === 'frac')) ? 'as a fraction out of 100' : 'as a decimal'}.` });
+        // the card's second line: the same bond to 100 ("75 + = 100"), or the same parts as fractions ("/100 + /100 = 1")
+        const b100 = /(?<![\d.\/])(\d{1,2}) \+ = 100\b/.exec(w), fr2 = /(?<![\d\/])\/ ?(100|10) \+ \/ ?\1 = 1\b/.exec(w);
+        const b10 = /(?<![\d.\/])(\d) \+ = 10\b/.exec(w);
+        if (b10 && tenB) see.push({ text: `${b10[1]} + ? = 10: ${b10[1]} parts are shaded. The white parts are the missing number.` });
+        if (b100) see.push({ text: `${b100[1]} + ? = 100: ${b100[1]} small squares are shaded. The white squares are the missing number.` });
+        if (fr2) see.push({ text: `Then write the shaded part and the white part as fractions out of ${fr2[1]}.` });
         see.push({ text: isTF ? `So is the white part the same as ${fdpSay(claim[1])}? Then you can say if ${who || 'it'} is right.` : `So the white part is the missing part. The shaded part and the white part make 1 whole.` });
       }
     } else if (isTF || /circle (all|one|it|the)|which (decimal|percent|fraction|is|are|one)|ways to show|equal to|\bor\b[^?]*\?$/i.test(w)) {   // equal or not: one step per item, then one So line
@@ -4274,25 +4342,31 @@
       const st = [...scope.matchAll(/(?<!\+ ?)(\d+\/\d+|0\.\d+|\d+ ?%|\d+ (?:tenths?|hundredths?|fourths?|halves|half|fifths?|twentieths?))(?: = | is equal to | equal to | is )(\d+\/\d+|0\.\d+|\d+ ?%|\d+ (?:tenths?|hundredths?|fourths?|halves|half|fifths?|twentieths?))(?! ?[+\/\d])/g)]
         .map(m => [fdpVals(m[1])[0], fdpVals(m[2])[0]]);
       const nTF = (w.match(/true\s*false/gi) || []).length;
-      const tgt = /(?:equal to|the same as|ways to show|that equal|equal|which (?:decimal|percent|fraction) is) (\d+\/\d+|\d+ (?:tenths?|hundredths?|fourths?|halves|half|fifths?)|0\.\d+|\d+ ?%)/i.exec(w) || /^(\d+\/\d+|\d+ \w+) as an? (?:decimal|fraction|percent)\w*:/i.exec(w) || /equal to the fraction\. Circle it\. (\d+\/\d+)/i.exec(w);
-      if (st.length && st.every(p => p[0] && p[1]) && st.length <= 3 && (!nTF || nTF === st.length) && isTF) {
+      // a chain "40/100 = 0.40 = 0.4" with one True / False: check each = in turn
+      const AM = '(\\d+\\/\\d+|0\\.\\d+|\\d+ ?%)', ch3 = new RegExp(`${AM} = ${AM} = ${AM}(?! ?[+\\/\\d])`).exec(scope);
+      const chain = !!(ch3 && nTF === 1 && st.length === 1);
+      if (chain) st.splice(0, 1, [fdpVals(ch3[1])[0], fdpVals(ch3[2])[0]], [fdpVals(ch3[2])[0], fdpVals(ch3[3])[0]]);
+      const tgt = /(?:equal to|the same as|ways to show|that equal|equal|which (?:decimal|percent|fraction) is) (\d+\/\d+|\d+ (?:tenths?|hundredths?|fourths?|halves|half|fifths?)|0\.\d+|\d+ ?%)/i.exec(w) || /^(\d+\/\d+|\d+ \w+) as an? (?:decimal|fraction|percent)\w*:/i.exec(w) || /equal to the fraction[.?] Circle it\. (\d+\/\d+)/i.exec(w);
+      if (st.length && st.every(p => p[0] && p[1]) && st.length <= 3 && (!nTF || nTF === st.length || chain) && isTF) {
         kind = 'check';
         if (objs && !quick) make.push({ text: `Take a hundred square for each side of the =. Shade each amount on its own square.` });
         st.forEach(([a, b]) => see.push({ text: `${fdpSay(a)} = ${fdpSay(b)}? Shade both. Do they match?`, pic: () => fdpPair(a, b) }));
-        see.push({ text: st.length > 1 ? 'So circle True when the shading matches, and False when it does not.' : who ? `So the same shading means ${who} is right. Different shading means ${who} is not.` : 'So the same shading means true. Different shading means false.' });
+        see.push({ text: chain ? 'So circle True only when all the shading matches. Else circle False.' : st.length > 1 ? 'So circle True when the shading matches, and False when it does not.' : who ? `So the same shading means ${who} is right. Different shading means ${who} is not.` : 'So the same shading means true. Different shading means false.' });
       } else if (tgt && !isTF) {
         const T0 = fdpVals(tgt[1])[0]; if (!T0) return null;
         const ch = fdpVals(w.slice(tgt.index + tgt[0].length), { big: true });
         if (ch.length < 2 || ch.length > 5) return null;
         kind = 'check'; const p0 = { text: `Shade ${fdpSay(T0)} on a hundred square.`, pic: sqPic(T0.h, { parts: fdpParts(T0.d) }) };
+        qText = { text: `Shade ${fdpSay(T0)} on a hundred square. Shade each choice too. Which one matches?`, pic: p0.pic };
         if (objs && !quick) make.push(p0); else see.push(p0);
-        ch.forEach(v => see.push({ text: v.big ? `${v.s} is 1 whole or more. Is it the same as ${fdpSay(T0)}?` : `${fdpSay(v)}: shade it too. Is it the same as ${fdpSay(T0)}?`, pic: () => fdpPair(T0, v) }));
+        const wh = v => +v.s === 1 ? `${v.s} is 1 whole: the full square.` : Number.isInteger(+v.s) ? `${v.s} is ${+v.s} wholes. It is more than 1 square.` : `${v.s} is more than 1 whole. It is more than 1 square.`;
+        ch.forEach(v => see.push({ text: v.big ? `${wh(v)} Is it the same as ${fdpSay(T0)}?` : `${fdpSay(v)}: shade it too. Is it the same as ${fdpSay(T0)}?`, pic: () => fdpOne(v) }));
         see.push({ text: /circle all|all the|all that/i.test(w) ? 'So circle every one that matches.' : 'So circle the one that matches.' });
       } else if (isTF && !st.length && cardPic && /shaded|shows/i.test(w)) {
         kind = 'read';   // "Tiny says: 6 parts are shaded. That is 6%.": read the card, then check
       } else return null;
     } else if (/^(shade|colou?r)\b/i.test(w)) {   // shade a given amount
-      const v = given[0] || all[0]; if (!v || all.length > 2) return null;
+      const v = given[0] || all[0]; if (!v || new Set(all.map(u => u.h)).size > 2) return null;
       kind = 'shade'; const Vb = /^colou?r/i.test(w) ? 'Color' : 'Shade', tenB = v.d === 10 && !hun && !/hundred square/i.test(w) && !pct, fr = fdpParts(v.d);
       if (tenB) {
         if (objs && !quick) make.push({ text: 'Fold a paper strip into 10 equal parts. Each part is 1 tenth.', pic: () => fdpBar(0, {}) });
@@ -4300,61 +4374,95 @@
       } else {
         if (objs && !quick) make.push({ text: fr ? `${v.d <= 5 ? 'Fold' : 'Mark'} a hundred square in${v.d <= 5 ? 'to' : ''} ${v.d} equal parts.` : 'Take a hundred square. It is 1 whole: 100 small squares.', pic: sqPic(0, { parts: fr }) });
         if (fr) see.push({ text: `${fdpName(1, v.d)[0].toUpperCase() + fdpName(1, v.d).slice(1)} is 1 of ${v.d} equal parts. Shade ${v.n === 1 ? '1 part' : `${v.n} parts`}.`, pic: sqPic(0, { parts: fr }) });
-        else { see.push(unitStep); see.push({ text: v.d === 100 ? `${fdpSay(v)} is ${v.n} out of 100. Shade full columns first, then small squares.` : `Shade ${fdpSay(v)}: full columns for the tenths, then small squares for the hundredths.` }); }
+        else { see.push(unitStep); see.push({ text: v.d === 100 ? `${fdpSay(v)} is ${v.n} out of 100. Shade full columns first, then small squares.` : v.d === 10 ? `Shade ${fdpSay(v)}: 1 column for each tenth.` : `Shade ${fdpSay(v)}: full columns for the tenths, then small squares for the hundredths.` }); }
       }
       see.push({ text: tg.length && /write/i.test(w) ? `So count what you shaded. Write it ${writeAs}.` : `So the shaded part shows ${fdpSay(v)}.` });
     } else if (given.length || all.length === 1 && tg.length) {   // write a given amount another way
-      const items = (given.length ? given : all).filter((v, i, a) => !a.slice(0, i).some(u => u.h === v.h));
-      if (items.length > 3 || !tg.length || /\+/.test(w) || tg.length === 1 && tg[0] === 'dec' && items.every(v => v.form === 'dec')) return null;
+      // a worked pair the card fills in ("10/100 = 1/10 30/100 = /10"): only the amounts with an empty box are worked
+      const done = v => { const k = all.indexOf(v), nx = all[k + 1]; return !!nx && /^\s*=\s*$/.test(w.slice(rawEnd(v), nx.at)) && !given.includes(nx) && all.length > 2; };
+      const items = (given.length ? given : all).filter(v => !done(v)).filter((v, i, a) => !a.slice(0, i).some(u => u.h === v.h));
+      if (!items.length || items.length > 3 || !tg.length || /\+/.test(w) || tg.length === 1 && tg[0] === 'dec' && items.every(v => v.form === 'dec')) return null;
       kind = 'convert';
+      // "3/10 = / = %": the fraction box before a percent is hundredths
+      if (tg.includes('pct') && tg.includes('frac') && items.every(v => [2, 4, 5, 10].includes(v.d) && v.form !== 'pct')) { tg.splice(tg.indexOf('frac'), 1); if (!tg.includes('hun')) tg.unshift('hun'); }
+      const nextAt = v => { const k = all.indexOf(v); return all[k + 1] ? all[k + 1].at : w.length; };
+      // the one box right after an amount: what that amount is written as
+      const ownT = v => { const r = w.slice(rawEnd(v), nextAt(v)); if ((r.match(/=/g) || []).length !== 1) return '';
+        return /^\s*=\s*\/\s*100\b/.test(r) ? 'hun' : /^\s*=\s*\/\s*10\b/.test(r) ? 'ten' : /^\s*=\s*\//.test(r) ? 'frac' : /^\s*=\s*%/.test(r) ? 'pct' : /^\s*=\s*hundredths/.test(r) ? 'hun' : /^\s*=\s*tenths/.test(r) ? 'ten' : /^\s*=\s*$/.test(r) ? 'dec' : ''; };
+      const multi = items.length > 1, perT = multi && items.every(ownT) && new Set(items.map(ownT)).size > 1;
+      const say = fdpSay, cap = x => x[0].toUpperCase() + x.slice(1), shp = v => v.n === 1 ? 'the shaded part' : 'the shaded parts';
+      if (CK.bars === 2 && /\bbars\b/i.test(w) && pct) {   // the card's 2 bars the same length: 0.1 in each part on top, 100% below
+        if (objs && !quick) make.push({ text: 'Take 2 paper strips the same length. Fold each one into 10 equal parts.' });
+        see.push({ text: 'Look at the 2 bars. They are the same length.', pic: () => fdpBars2() });
+        see.push({ text: 'The top bar is 1 whole. Each part is 0.1.' });
+        see.push({ text: 'The bottom bar is 100%. It has 10 equal parts. How many percent is 1 part?' });
+        items.forEach(v => see.push({ text: v.form === 'pct' ? `${v.n}%: count the parts below in 10s up to ${v.n}%. Read the top bar above them.` : `${say(v)}: ${v.h / 10 === 1 ? '1 part' : `${v.h / 10} parts`} of the top bar. Count the same parts below in 10s.` }));
+        see.push({ text: `So write ${list(items.map(v => `${say(v)} as ${v.form === 'pct' ? 'a decimal' : 'a percent'}`))}.` });
+      } else {
       const toT = tg.includes('ten') && !tg.includes('hun') && !tg.includes('pct') && !tg.includes('dec');
-      const tden = fdpParts(+((/=\s*\/\s*(\d+)\b/.exec(w) || [])[1] || 0));
-      const multi = items.length > 1, isBar = v => (v.d === 10 || toT && (v.d === 2 || v.d === 5)) && !tg.includes('hun') && !tg.includes('pct') && !hun;
+      const tden = [...w.matchAll(/=\s*\/\s*(\d+)\b/g)].map(m => fdpParts(+m[1])).find(Boolean) || 0;
+      const isBar = v => (v.d === 10 || tg.includes('ten') && (v.d === 2 || v.d === 5)) && !tg.includes('hun') && !tg.includes('pct') && !hun;
       const tdOf = v => tden && !fdpParts(v.d) && v.d === 100 && v.h % (100 / tden) === 0 ? tden : 0, prt = v => fdpParts(v.d) || tdOf(v);
-      if (objs && !quick && multi) make.push({ text: `Take a ${items.every(isBar) ? 'paper strip' : 'hundred square'} for each one. Shade ${list(items.map(fdpSay))}.`, pic: () => fdpRow(items, v => ({ bar: isBar(v), parts: prt(v) })) });
-      items.forEach((v, i) => {
-        const fr = fdpParts(v.d), td = tdOf(v), barT = isBar(v), lead = multi ? `${fdpSay(v)}: ` : '', one = !multi;
+      const fracOnly = !multi && tg.length === 1 && tg[0] === 'frac' && items[0].form === 'word' && [2, 4, 5].includes(items[0].d);
+      const big = { c: 18 };   // each item of a multi-item problem gets its own square, big enough to count
+      if (objs && !quick && multi) make.push({ text: `Take a ${items.every(isBar) ? 'paper strip' : 'hundred square'} for each one. Shade ${list(items.map(say))}.`, pic: () => fdpRow(items, v => ({ bar: isBar(v), parts: prt(v) })) });
+      items.forEach(v => {
+        const fr = fdpParts(v.d), td = tdOf(v), barT = isBar(v), lead = multi ? `${say(v)}: ` : '', one = !multi, t = ownT(v);
         if (barT) {
-          const bp = v.d === 10 ? 0 : v.d;
-          if (objs && !quick && one) make.push({ text: v.d === 10 ? `Fold a paper strip into 10 equal parts. Shade ${fdpSay(v)}.` : `Fold a tenths strip into ${v.d} equal parts. Shade ${v.n === 1 ? '1 part' : `${v.n} parts`}.`, pic: () => fdpBar(0, { parts: bp }) });
-          see.push({ text: v.d === 10 ? `${lead}Draw a bar of 10 parts. Shade ${fdpSay(v)}. Each part is 1 tenth.` : `${lead}A bar of 10 tenths in ${v.d} equal parts. Count the tenths in ${v.n === 1 ? 'the shaded part' : 'the shaded parts'}.`, pic: one ? () => fdpBar(v.h / 10, { parts: bp }) : undefined });
+          const tb = tden && tden !== 10 && v.d === 10 && v.h % (100 / tden) === 0 ? tden : 0, bp = v.d === 10 ? tb : v.d;
+          if (objs && !quick && one) make.push({ text: v.d === 10 ? `Fold a paper strip into 10 equal parts. Shade ${say(v)}.` : `Fold a tenths strip into ${v.d} equal parts. Shade ${v.n === 1 ? '1 part' : `${v.n} parts`}.`, pic: () => fdpBar(0, { parts: v.d === 10 ? 0 : bp }) });
+          see.push({ text: v.d === 10 ? `Draw a bar of 10 parts. Shade ${say(v)}. Each part is 1 tenth.${toT ? ' Count the shaded parts.' : ''}` : `${lead}A bar of 10 tenths in ${v.d} equal parts. Count the tenths in ${shp(v)}.`, pic: () => fdpBar(v.h / 10, { parts: bp }) });
+          if (tb) see.push({ text: `The bar is in ${tb} equal parts. How many of them are shaded?` });
         } else if (td) {
-          if (objs && !quick && one) make.push({ text: `Shade ${fdpSay(v)} on a hundred square. Fold it into ${td} equal parts.`, pic: sqPic(v.h, {}) });
-          see.push({ text: multi ? `${lead}how many of the ${td} equal parts are shaded?` : `Shade ${fdpSay(v)}. The square is in ${td} equal parts. How many parts are shaded?`, pic: one ? sqPic(v.h, { parts: td }) : undefined });
+          if (objs && !quick && one) make.push({ text: `Shade ${say(v)} on a hundred square. Fold it into ${td} equal parts.`, pic: sqPic(0, {}) });
+          see.push({ text: multi ? `${lead}how many of the ${td} equal parts are shaded?` : `Shade ${say(v)}. The square is in ${td} equal parts. How many parts are shaded?`, pic: sqPic(v.h, Object.assign({ parts: td }, one ? {} : big)) });
         } else {
-          if (objs && !quick && one) make.push({ text: fr ? `${v.d <= 5 ? 'Fold' : 'Mark'} a hundred square in${v.d <= 5 ? 'to' : ''} ${v.d} equal parts. Shade ${v.n === 1 ? '1 part' : `${v.n} parts`}.` : `Shade ${fdpSay(v)} on a hundred square.`, pic: fr ? sqPic(0, { parts: fr }) : sqPic(v.h, {}) });
-          see.push(fr ? { text: `${lead}100 squares in ${v.d} equal parts. How many squares in each part? Count the squares in ${v.n === 1 ? 'the shaded part' : 'the shaded parts'}.`, pic: one ? sqPic(v.h, { parts: fr }) : undefined }
-            : { text: v.d === 10 && !tg.includes('hun') ? `${lead}Shade ${fdpSay(v)}: 1 column for each tenth. Count the shaded columns.` : `${lead}Count the shaded squares: full columns in 10s, then small squares in 1s.`, pic: one ? sqPic(v.h, { unit: pct ? 'pct' : 'dec' }) : undefined });
+          if (objs && !quick && one) make.push({ text: fr ? `${v.d <= 5 ? 'Fold' : 'Mark'} a hundred square in${v.d <= 5 ? 'to' : ''} ${v.d} equal parts. Shade ${v.n === 1 ? '1 part' : `${v.n} parts`}.` : `Shade ${say(v)} on a hundred square.`, pic: fr ? sqPic(0, { parts: fr }) : sqPic(0, {}) });
+          if (fracOnly) see.push({ text: `${cap(say(v))} ${v.n === 1 ? 'is' : 'are'} ${v.n} of ${v.d} equal parts.`, pic: sqPic(v.h, { parts: fr }) });
+          else if (fr) { see.push({ text: `${lead}100 squares in ${v.d} equal parts. How many squares are in each part?`, pic: sqPic(v.h, Object.assign({ parts: fr }, one ? {} : big)) });
+            if (/× number|multiplied by/i.test(w)) see.push({ text: 'The squares in each part are the × number. 1 part is that many hundredths.' });
+            see.push({ text: `Count the squares in ${shp(v)}.` }); }
+          else if (v.d === 100 && t === 'ten') see.push({ text: `${lead}Count the full columns. Each column is 1 tenth.`, pic: one ? sqPic(v.h, { unit: 'dec', short: true }) : sqPic(v.h, big) });
+          else see.push({ text: v.d === 10 && !tg.includes('hun') ? `Shade ${say(v)}: 1 column for each tenth. Count the shaded columns.` : `${lead}Count the shaded squares: full columns in 10s, then small squares in 1s.`, pic: one ? sqPic(v.h, { unit: pct ? 'pct' : 'dec', short: unitKey }) : sqPic(v.h, big) });
         }
       });
-      if (multi && items.some(v => !isBar(v) && !prt(v))) see[0].pic = sqPic(0, { unit: pct ? 'pct' : 'dec' });
-      else if (multi && !(objs && !quick)) see[0].pic = () => fdpRow(items, v => ({ bar: isBar(v), parts: prt(v) }));
-      const tenOnly = items.every(v => v.d === 10) && !hun && !pct;
-      const fact = tden && items.some(tdOf) ? `The square is in ${tden} equal parts. Each part is 1 ${FDP_ONE[tden]}.` : toT ? 'Each column is 1 tenth: count the columns, or the tenths.'
-        : pct ? (items.some(v => v.h === 10 || v.h === 1) ? 'Percent means out of 100. 1 column is 10 small squares.' : 'Percent means out of 100. 1 tenth = 0.1 = 10%. 1 hundredth = 0.01 = 1%.')
-        : tenOnly ? (items.some(v => v.h === 10) ? 'Tenths are out of 10.' : 'Tenths are out of 10. 1 tenth = 1/10 = 0.1.')
-        : (items.some(v => v.h === 1 || v.h === 10 && tg.includes('hun')) ? 'Hundredths are out of 100.' : 'Hundredths are out of 100. 1 hundredth = 1/100 = 0.01.');
-      see.push({ text: fact });
-      const own = v => tg.length === 1 && /^(pct|dec)$/.test(tg[0]) && v.form === tg[0], other = v => v.form === 'pct' ? 'dec' : v.form === 'dec' ? (pct ? 'pct' : 'frac') : 'dec';
-      if (items.length > 1 && items.some(own)) see.push({ text: `So write ${list(items.map(v => `${fdpSay(v)} as ${TN[own(v) ? other(v) : tg[0]]}`))}.` });
-      else see.push({ text: `So write ${items.length > 1 ? 'each one' : 'it'} ${writeAs}.` });
+      const allBar = items.every(isBar);
+      const fact = fracOnly ? '' : tden && items.some(tdOf) ? `The square is in ${tden} equal parts. Each part is 1 ${FDP_ONE[tden]}.`
+        : allBar ? (toT ? '' : unitKey ? 'Tenths are out of 10.' : 'Tenths are out of 10. 1 tenth = 1/10 = 0.1.')
+        : pct ? (unitKey ? 'Percent means out of 100. 1 column is 10 small squares.' : 'Percent means out of 100. 1 tenth = 0.1 = 10%. 1 hundredth = 0.01 = 1%.')
+        : (unitKey ? 'Hundredths are out of 100.' : 'Hundredths are out of 100. 1 hundredth = 1/100 = 0.01.');
+      if (fact) see.push(multi && items.some(v => !isBar(v) && !prt(v)) ? { text: fact, pic: sqPic(0, { unit: pct ? 'pct' : 'dec', short: unitKey }) } : { text: fact });
+      if (fracOnly) see.push({ text: `So write ${items[0].n} over ${items[0].d}.` });
+      else if (perT) see.push({ text: `So write ${list(items.map(v => `${say(v)} as ${TN[ownT(v)]}`))}.` });
+      else see.push({ text: `So write ${multi ? 'each one' : 'it'} ${asList(tg)}.` });
+      }
     } else if (!all.length && cardPic && /shaded|what fraction|what percent|write the (decimal|fraction|number|shaded)|counters show|find the percent|small squares|count the shaded|for each|beads?|how much/i.test(w)) {
       kind = 'read';
     } else return null;
     if (kind === 'read') {   // the card's picture: what is shaded (no count is said or drawn)
-      const tenB = /\bbar\b|\b10 (?:equal )?parts|10-part|strips?\b/i.test(w) && !/hundred square|small squares?/i.test(w) || !hun && /tenths?|10 equal parts|\bbar\b|strip|ten frame|columns?/i.test(w + ' ' + cm + ' ' + cs) && !/hundred square/i.test(cm);
-      if (objs && !quick) make.push({ text: tenB ? (/ten frame/i.test(w) ? 'Put counters in a ten frame, like the card.' : 'Fold a paper strip into 10 equal parts, like the card. Shade the same parts.') : beads ? 'Use a string of 100 beads. Push the same beads as the card.' : 'Take a hundred square. Cover the same squares as the card with counters.' });
-      see.push({ text: 'Look at the card. The whole is 1.', pic: cardPic });
-      const eachAsk = /each part is\s*(%|$|\d* ?%|[A-Z])/i.test(w), frame = /ten frame/i.test(w);
-      see.push(frame ? { text: 'The ten frame is 1 whole. Each box is 1 tenth. Count the counters.' } : tenB ? { text: eachAsk ? 'Count all the equal parts. Then count the shaded parts.' : '10 equal parts: each part is 1 tenth. Count the shaded parts.', pic: eachAsk ? undefined : () => fdpBar(0, { lab: pct ? '10%' : '1 tenth' }) }
-        : beads ? { text: 'Each bead is 1 hundredth. Count the beads: rows of 10 in 10s, then beads in 1s.' }
-        : Object.assign({}, unitStep, { text: `${unitStep.text} Count the shaded columns in 10s, then the small squares in 1s.` }));
-      see.push({ text: `So write the count ${writeAs || (tenB ? 'in tenths' : 'out of 100')}.${who ? ` Then check what ${who} says.` : ''}` });
+      const frame = /ten frame/i.test(w) || CK.frame, ctr = CK.counters && !CK.sq, multiF = frame && /\bA:.*\bB:|for each|frames\b/i.test(w);
+      const tenB = CK.sq ? false : CK.bar === 10 ? true : /\bbar\b|\b10 (?:equal )?parts|10-part|strips?\b/i.test(w) && !/hundred square|small squares?/i.test(w) || !hun && /tenths?|10 equal parts|\bbar\b|strip|ten frame|columns?/i.test(w + ' ' + cm + ' ' + cs) && !/hundred square/i.test(cm);
+      const eachGiven = /each part is \d+ ?%/i.test(w), eachAsk = !eachGiven && /[Ee]ach part is\s*(%|$|\.|[A-Z])/.test(w), pctBar = tenB && pct && !frame && !ctr;
+      if (objs && !quick) make.push({ text: ctr ? 'Take place value counters, like the card.' : tenB ? (frame ? 'Put counters in a ten frame, like the card.' : 'Fold a paper strip into 10 equal parts, like the card. Shade the same parts.') : beads ? 'Use a string of 100 beads. Push the same beads as the card.' : 'Take a hundred square. Cover the same squares as the card with counters.' });
+      see.push({ text: ctr ? 'Look at the counters on the card.' : multiF ? 'Look at the card. Each ten frame is 1 whole.' : frame ? 'Look at the ten frame on the card.' : 'Look at the card. The whole is 1.', pic: cardPic });
+      if (ctr) see.push({ text: [CK.c1 ? 'Count the 1 counters.' : '', 'Count the 0.1 counters.', CK.c01 ? 'Count the 0.01 counters.' : ''].filter(Boolean).join(' ') });
+      else if (frame) see.push({ text: multiF ? 'Each box is 1 tenth. Count the counters in each frame.' : 'The ten frame is 1 whole. Each box is 1 tenth. Count the counters.' });
+      else if (pctBar) { if (eachGiven) see.push({ text: 'Each part is 10%. Count in 10s, one count for each shaded part.' });
+        else see.push({ text: 'The bar is 100%. It has 10 equal parts. How many percent is 1 part?', pic: () => fdpBar(0, { whole: '100%' }) }, { text: 'Count in 10s, one count for each shaded part.' }); }
+      else if (tenB) see.push({ text: eachAsk ? 'Count all the equal parts. Then count the shaded parts.' : '10 equal parts: each part is 1 tenth. Count the shaded parts.', pic: eachAsk ? undefined : () => fdpBar(0, { lab: '1 tenth' }) });
+      else if (beads) see.push({ text: 'Each bead is 1 hundredth. Count the beads: rows of 10 in 10s, then beads in 1s.' });
+      else see.push(unitStep, /not in order/i.test(w) ? { text: 'The squares are not in columns. Count the shaded squares one by one.' } : quick ? { text: 'Count the shaded columns on the card in 10s. Then count the small squares in 1s.' } : countStep);
+      const chk = whos.length ? ` Then check what ${list(whos)} ${whos.length > 1 ? 'say' : 'says'}.` : '';
+      see.push({ text: ctr ? (CK.c1 ? `So write the ones, the point, then the tenths${CK.c01 ? ' and the hundredths' : ''}.` : `So write 0 and the point. Then write the tenths${CK.c01 ? ' and the hundredths' : ''}.`) + (tg.includes('words') ? ' Then write it in words.' : '')
+        : pctBar ? `So write the percent ${eachAsk ? 'for 1 part and for the shaded parts' : 'for the shaded parts'}.${chk}`
+        : multiF ? `So write each count ${writeAs || 'in tenths'}.` : `So write the count ${writeAs || (tenB ? 'in tenths' : 'out of 100')}.${chk}` });
     }
     if (!kind || !see.length) return null;
     if (quick) {
       const keep = see.filter(x => !/^So /.test(x.text) && !/^Look at/.test(x.text)), q = keep.find(x => x.pic) || see.find(x => x.pic);
-      const txt2 = kind === 'convert' ? [keep[0], keep[keep.length - 1]] : keep.slice(0, 2);
+      if (qText) return { type: 'fraction-decimal-percent', kind, make: [], see: [qText] };
+      let txt2 = kind === 'convert' ? (keep.length <= 3 ? keep : [keep[0], keep[keep.length - 1]]) : keep.slice(0, 2);
+      if (kind === 'convert' && txt2.length > 2 && txt2.map(x => x.text).join(' ').split(' ').length > 30) txt2 = txt2.slice(0, -1);   // a long quick keeps the counting and drops the fact line
       return { type: 'fraction-decimal-percent', kind, make: [], see: [{ text: [...new Set(txt2.filter(Boolean).map(x => x.text))].join(' '), pic: q && q.pic }] };
     }
     return { type: 'fraction-decimal-percent', kind, make: objs ? make : [], see };
