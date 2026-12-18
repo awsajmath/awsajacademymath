@@ -31,5 +31,57 @@
    "6 − 2 = 4."
   ],
   "answer": "6 − 2 = 4."
+ },
+ "exit-0": {
+  "goal": "We find: how many more cars Ali has than Mo.",
+  "steps": [
+   "Draw 2 bars, one under the other.",
+   "Ali: 9. Mo: 5.",
+   "The extra piece of the long bar is the ? box.",
+   "Find the difference: 9 − 5 = 4.",
+   "So Ali has 4 more cars."
+  ],
+  "why": "The difference is the extra piece of the longer bar.",
+  "say": [
+   "I compare the 2 bars.",
+   "I find the extra piece.",
+   "Ali has 4 more."
+  ],
+  "answer": "9 − 5 = 4. Ali has 4 more cars.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "wedo-0": {
+  "goal": "We find: how many fewer cookies Bilal has than Joud.",
+  "steps": [
+   "Draw 2 bars, one under the other.",
+   "Joud: 8. Bilal: 4.",
+   "The extra piece of the long bar is the ? box.",
+   "Find the difference: 8 − 4 = 4.",
+   "So Bilal has 4 fewer than Joud."
+  ],
+  "why": "The difference is the extra piece of the longer bar.",
+  "say": [
+   "I compare the 2 bars.",
+   "I find the extra piece.",
+   "Bilal has 4 fewer."
+  ],
+  "answer": "8 − 4 = 4. Bilal has 4 fewer than Joud."
+ },
+ "youdo-5": {
+  "goal": "We find: the difference between 15 and 12.",
+  "steps": [
+   "Draw 2 bars, one under the other.",
+   "Majid: 15. Tariq: 12.",
+   "The extra piece of the long bar is the ? box.",
+   "Find the difference: 15 − 12 = 3.",
+   "So the difference between 15 and 12 is 3."
+  ],
+  "why": "The difference is the extra piece of the longer bar.",
+  "say": [
+   "I compare the 2 bars.",
+   "I find the extra piece.",
+   "The difference is 3."
+  ],
+  "answer": "The difference between 15 and 12 is 3."
  }
 }

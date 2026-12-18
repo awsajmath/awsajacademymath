@@ -13,5 +13,21 @@
    "It starts at 8:45."
   ],
   "answer": "15 minutes before 9:00 is 8:45."
+ },
+ "youdo-2": {
+  "goal": "We find: how many more cards Ty has than Al.",
+  "steps": [
+   "Draw 2 bars. Ty: 15. Al: 5. The extra bit is ?.",
+   "Find the difference: 15 − 5 = 10.",
+   "Check: 5 + 10 = 15.",
+   "So Ty has 10 more cards."
+  ],
+  "why": "The bars start together, so the extra bit of the long bar is the difference.",
+  "say": [
+   "The bars start together.",
+   "The extra bit is the difference.",
+   "15 − 5 = 10."
+  ],
+  "answer": "15 − 5 = 10 more cards."
  }
 }

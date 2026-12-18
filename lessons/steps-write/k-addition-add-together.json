@@ -77,5 +77,20 @@
   ],
   "answer": "The whole is 9.",
   "note": "The Exit key is empty in the lesson data; the answer (9) is worked out and agrees with the card's teaching point."
+ },
+ "wedo-1": {
+  "goal": "We find: how many cars there are in all.",
+  "steps": [
+   "Draw a bar. The parts are 3 and 6. The whole is ?.",
+   "Add the parts: 3 + 6 = 9.",
+   "So there are 9 cars in all."
+  ],
+  "why": "The parts put together make the whole, so we add.",
+  "say": [
+   "The parts are 3 and 6.",
+   "The whole is missing. Add.",
+   "3 + 6 = 9."
+  ],
+  "answer": "3 + 6 = 9 cars."
  }
 }

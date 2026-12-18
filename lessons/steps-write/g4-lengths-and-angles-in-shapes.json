@@ -1,0 +1,54 @@
+{
+ "exit-0": {
+  "goal": "We find: angle a in the corner of the rectangle.",
+  "steps": [
+   "28° and a fill the corner of the rectangle.",
+   "The corner is a right angle: 90°.",
+   "Take 28° from 90°: 90° − 28° = 62°.",
+   "Check: 62° + 28° = 90°.",
+   "So a = 62°."
+  ],
+  "why": "Every corner of a rectangle is a right angle, 90°, so the 2 parts add to 90°.",
+  "say": [
+   "The corner is 90°.",
+   "90° − 28° = 62°.",
+   "a = 62°."
+  ],
+  "answer": "a = 62°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: angle a in the corner of the rectangle.",
+  "steps": [
+   "35° and a fill the corner of the rectangle.",
+   "The corner is a right angle: 90°.",
+   "Take 35° from 90°: 90° − 35° = 55°.",
+   "Check: 55° + 35° = 90°.",
+   "So a = 55°."
+  ],
+  "why": "Every corner of a rectangle is a right angle, 90°, so the 2 parts add to 90°.",
+  "say": [
+   "The corner is 90°.",
+   "90° − 35° = 55°.",
+   "a = 55°."
+  ],
+  "answer": "a = 55°."
+ },
+ "youdo-0": {
+  "goal": "We find: angle a in the corner of the rectangle.",
+  "steps": [
+   "60° and a fill the corner of the rectangle.",
+   "The corner is a right angle: 90°.",
+   "Take 60° from 90°: 90° − 60° = 30°.",
+   "Check: 30° + 60° = 90°.",
+   "So a = 30°."
+  ],
+  "why": "Every corner of a rectangle is a right angle, 90°, so the 2 parts add to 90°.",
+  "say": [
+   "The corner is 90°.",
+   "90° − 60° = 30°.",
+   "a = 30°."
+  ],
+  "answer": "a = 30°."
+ }
+}

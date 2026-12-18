@@ -13,5 +13,37 @@
    "6 + 3 = 9."
   ],
   "answer": "6 + 3 = 9."
+ },
+ "youdo-5": {
+  "goal": "We find: how many books the school has now.",
+  "steps": [
+   "Draw a bar. The parts are 1,550 and 1,302. The whole is ?.",
+   "Add the parts: 1,550 + 1,302 = 2,852.",
+   "So the school has 2,852 books now."
+  ],
+  "why": "The parts put together make the whole, so we add.",
+  "say": [
+   "The parts are 1,550 and 1,302.",
+   "The whole is missing. Add.",
+   "1,550 + 1,302 = 2,852."
+  ],
+  "answer": "1,550 + 1,302 = 2,852 books."
+ },
+ "youdo-6": {
+  "goal": "We find: Yusuf's points, then how many points they score altogether.",
+  "steps": [
+   "Draw a bar for Mariam: 1,323.",
+   "Yusuf's bar is the same and 230 more.",
+   "Step 1: Yusuf: 1,323 + 230 = 1,553.",
+   "Step 2: altogether: 1,323 + 1,553 = 2,876.",
+   "So Yusuf scores 1,553 points. Altogether they score 2,876 points."
+  ],
+  "why": "Yusuf's bar is Mariam's and 230 more, then both bars together make the whole.",
+  "say": [
+   "Find Yusuf first: add 230.",
+   "1,323 + 230 = 1,553.",
+   "Then add both bars."
+  ],
+  "answer": "Yusuf: 1,553 points. Altogether: 2,876 points."
  }
 }

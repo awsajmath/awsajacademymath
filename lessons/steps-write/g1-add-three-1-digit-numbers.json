@@ -138,5 +138,56 @@
   ],
   "answer": "65 is the greater number.",
   "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: how many crayons Ali has.",
+  "steps": [
+   "Draw a bar model. The parts are 6, 5 and 4.",
+   "The whole is the ? box.",
+   "6 and 4 make 10. 10 + 5 = 15.",
+   "Add the parts: 6 + 5 + 4 = 15.",
+   "So Ali has 15 crayons."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "Ali has 15 crayons."
+  ],
+  "answer": "Ali has 15 crayons. 6 + 5 + 4 = 15"
+ },
+ "wedo-2": {
+  "goal": "We find: how many things Sara has in all.",
+  "steps": [
+   "Draw a bar model. The parts are 3, 5 and 7.",
+   "The whole is the ? box.",
+   "3 and 7 make 10. 10 + 5 = 15.",
+   "Add the parts: 3 + 5 + 7 = 15.",
+   "So Sara has 15 in all."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "Sara has 15 in all."
+  ],
+  "answer": "Sara has 15 in all. 3 + 5 + 7 = 15"
+ },
+ "youdo-5": {
+  "goal": "We find: how many crayons Ali has.",
+  "steps": [
+   "Draw a bar model. The parts are 6, 6 and 5.",
+   "The whole is the ? box.",
+   "6 + 6 = 12. 12 + 5 = 17.",
+   "Add the parts: 6 + 6 + 5 = 17.",
+   "So Ali has 17 crayons."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "Ali has 17 crayons."
+  ],
+  "answer": "Ali has 17 crayons. 6 + 6 + 5 = 17"
  }
 }

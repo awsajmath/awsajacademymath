@@ -28,5 +28,21 @@
    "The longest line goes furthest."
   ],
   "answer": "The bottom line is the longest."
+ },
+ "wedo-3": {
+  "goal": "We find: how many stickers Saad has left.",
+  "steps": [
+   "Draw a bar model. The whole is 4.",
+   "2 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 4 − 2 = 2.",
+   "So Saad has 2 stickers left."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "4 is the whole.",
+   "I take away the part.",
+   "Saad has 2 left."
+  ],
+  "answer": "4 − 2 = 2. Saad has 2 stickers left."
  }
 }

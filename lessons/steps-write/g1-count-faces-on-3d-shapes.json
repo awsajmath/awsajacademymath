@@ -43,5 +43,21 @@
    "67 < 76."
   ],
   "answer": "67 < 76: 67 is less than 76."
+ },
+ "warm-2": {
+  "goal": "We find: how many stickers Ali has now.",
+  "steps": [
+   "Draw a bar. The parts are 14 and 5. The whole is ?.",
+   "Start at 14. Count on 5: 15, 16, 17, 18, 19.",
+   "Add the parts: 14 + 5 = 19.",
+   "So Ali has 19 stickers now."
+  ],
+  "why": "The parts put together make the whole, so we add.",
+  "say": [
+   "The parts are 14 and 5.",
+   "The whole is missing. Add.",
+   "14 + 5 = 19."
+  ],
+  "answer": "14 + 5 = 19 stickers."
  }
 }

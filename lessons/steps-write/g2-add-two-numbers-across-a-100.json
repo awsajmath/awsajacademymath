@@ -47,5 +47,37 @@
    "It is 40 dh."
   ],
   "answer": "The total is 40 dh."
+ },
+ "ido-1": {
+  "goal": "We find: how many points Omar and Mariam score altogether.",
+  "steps": [
+   "Draw a bar model. The parts are 371 and 263.",
+   "The whole is the ? box.",
+   "Add the parts: 371 + 263 = 634.",
+   "So they score 634 points altogether."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "They score 634 points."
+  ],
+  "answer": "371 + 263 = 634 points altogether."
+ },
+ "youdo-3": {
+  "goal": "We find: how many stickers Omar and Mariam have altogether.",
+  "steps": [
+   "Draw a bar model. The parts are 248 and 390.",
+   "The whole is the ? box.",
+   "Add the parts: 248 + 390 = 638.",
+   "So they have 638 stickers altogether."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "They have 638 stickers."
+  ],
+  "answer": "248 + 390 = 638 stickers altogether."
  }
 }

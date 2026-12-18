@@ -29,5 +29,22 @@
    "10 ones make 1 ten."
   ],
   "answer": "1 ten = 10 ones."
+ },
+ "youdo-6": {
+  "goal": "We find: how many eggs are left.",
+  "steps": [
+   "Draw a bar. The whole is 852.",
+   "226 and 315 go away. The rest is ?.",
+   "Monday: 852 − 226 = 626.",
+   "Tuesday: 626 − 315 = 311.",
+   "So 311 eggs are left."
+  ],
+  "why": "Both amounts sold are taken from the whole, one after the other.",
+  "say": [
+   "I take away two times.",
+   "852 − 226 = 626.",
+   "626 − 315 = 311."
+  ],
+  "answer": "852 − 226 = 626. 626 − 315 = 311 eggs."
  }
 }

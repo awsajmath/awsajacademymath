@@ -46,5 +46,22 @@
    "Kilo means 1,000."
   ],
   "answer": "1 kg = 1,000 g."
+ },
+ "pre-0": {
+  "goal": "We find: how many milliliters are in the jug.",
+  "steps": [
+   "Each step is 100 mL.",
+   "Start at 0, the bottom of the jug.",
+   "Count on in 100s to the water: 100, 200, 300, 400.",
+   "So the jug has 400 mL."
+  ],
+  "why": "Each mark is 100 mL more, and the water is at the 4th mark.",
+  "say": [
+   "1 mark is 100 mL.",
+   "100, 200, 300, 400.",
+   "The jug has 400 mL."
+  ],
+  "answer": "400 mL",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

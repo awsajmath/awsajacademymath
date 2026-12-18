@@ -60,5 +60,22 @@
    "The number is 306."
   ],
   "answer": "The number is 306."
+ },
+ "youdo-7": {
+  "goal": "We find: how many books are left.",
+  "steps": [
+   "Draw a bar model. The whole is 486.",
+   "125 and 140 go away. The part that is left is the ? box.",
+   "Take away 125: 486 − 125 = 361.",
+   "Take away 140: 361 − 140 = 221.",
+   "So 221 books are left."
+  ],
+  "why": "Each day takes away a part, so we subtract two times.",
+  "say": [
+   "Take away 125 first.",
+   "Then take away 140.",
+   "221 books are left."
+  ],
+  "answer": "486 − 125 = 361, 361 − 140 = 221. 221 books are left."
  }
 }

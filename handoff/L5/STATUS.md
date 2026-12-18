@@ -33,6 +33,9 @@ Started 14 Dec 2026 by the L6 + L5 thread. Branch claude/project-thread-ut1dxd (
 | money-calculation | 117 | | the L6 template's list (119; 2 had entries). Drafted by 3 agents from handoff/L5/briefs/round3-BRIEF.md, reviewed. Riyals and dirhams, totals, change by counting up, bar models. g3-complete-a-symmetric-figure warm-1: the guide reads QR 250 + QR 125 as dirhams (QR 3 and 75 dh); card and key say QR 375, followed. |
 | coordinates | 146 | | the L6 template's list. 4 agents. Read and plot (along first, then up), translate, describe a move, reflect. Starting vertices of some translations and reflections worked back from the key's new vertices (picture note). |
 | add-sub-fractions | 145 | | the L6 template's list. 4 agents. Same denominator, different denominators (split the parts to the See it's common denominator), crossing out to subtract. |
+| read-scales | 117 | | the L6 template's list. 3 agents. Step size from two labeled marks (difference ÷ small steps), then count steps from the label. |
+| bar-model-word-problem | 98 | | the L6 template's list. 2 agents. Parts and whole, add or take away. k-subtraction-take-away-how-many-left youdo-6: the card's See it step 2 adds 1 where it should take 1 away; the entry follows the key (9 − 3 = 6). The See it line needs fixing. |
+| missing-angles | 101 | | the L6 template's list. 3 agents. Add the known angles, take the total from 180° or 360°. |
 ## Review fixes (18 Dec, fraction-decimal-percent, Fable spot-check of all 372; /tmp/review-w8/REPORT-l5fdp.md)
 - Math was right everywhere (1,812 conversion pairs and 254 sums recomputed by the reviewer). 7 fault groups fixed in 33 entries, the replacement text as the report gives it:
 - Fault 1 (counters read as squares): g3-hundredths-as-decimals wedo-0 now "The picture shows 6 counters. Each counter says 0.01." / "0.01 is 1 hundredth, a tiny part of 1."; note now "The counters are only in the picture; ...".
@@ -121,7 +124,13 @@ Started 14 Dec 2026 by the L6 + L5 thread. Branch claude/project-thread-ut1dxd (
 
 - compare-multi-digit: 29 Exit tickets with an empty answer key (drafts use the guide, with a note). Many cards run their number lists together in the text ("2662", "54394740"); read with the key and guide. g3-order-numbers-to-10000 youdo-6: the guide says the last number's hundreds digit can be 7 or more, but 3,758 < 3,760, so it must be 8 or 9 (note). g5-consolidation-of-arithmetic warm-2: the teaching point talks about 0.45 and 45%, not the card's 0.45 and 0.405. g5-compare-and-order-any-integers exit-1: the guide gives the numbers but not their letters (letters only in the picture). g1-compare-numbers youdo-2 and similar multi-pair cards: the card text fills the sign boxes with the right-hand numbers ("56 [65] 65"), before and after this pass; worth a look in the card sweep.
 ## Next
-(rounding, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent and compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles and decimal-place-value, tell-time, money-calculation, coordinates and add-sub-fractions done 18 Dec.) Next: read-scales, bar-model-word-problem, missing-angles (L6 templates being written in PR 180). The rest of the L6 catalog. Then the Q4 D M S B strip for G4-G5.
+(rounding, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent and compare-multi-digit, place-value-3-4-digit, divide-by-1-digit, perimeter, area-rectangles and decimal-place-value, tell-time, money-calculation, coordinates, add-sub-fractions, read-scales, bar-model-word-problem and missing-angles done 18 Dec.) Next: measure-length, shapes-3d, pictogram-tally when their L6 templates land in PR 180. The rest of the L6 catalog. Then the Q4 D M S B strip for G4-G5.
+
+## Tests (18 Dec 2026, read-scales, bar-model-word-problem, missing-angles passes)
+- 316 entries in 62 lessons (7 new files). qc2 on every part: 0 flagged (also with ° signs removed, so angle sums are checked).
+- steps_write_test on the 62 lessons: 1774 + 2285 passed, 0 failed.
+- chain.py: 17, the same as before (4 known on main plus the 13 fraction false positives).
+- publish.py --check: up to date.
 
 ## Tests (18 Dec 2026, money-calculation, coordinates, add-sub-fractions passes)
 steps_write_test on the 74 changed lessons: 4946 passed, 0 failed. chain.py: the 4 known errors on main plus 13 false positives on correct fraction lines (it reads 4/5 − 1/5 = 3/5 as whole numbers). publish.py --check: up to date.

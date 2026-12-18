@@ -109,5 +109,37 @@
    "Mom gave 5 more."
   ],
   "answer": "Mom gave 5 more. 3 + 5 = 8."
+ },
+ "youdo-0": {
+  "goal": "We find: how many frogs there are now.",
+  "steps": [
+   "Draw a bar model. The parts are 2 and 4.",
+   "The whole is the ? box.",
+   "Add the parts: 2 + 4 = 6.",
+   "So there are 6 frogs now."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "There are 6 frogs."
+  ],
+  "answer": "2 + 4 = 6. There are 6 frogs."
+ },
+ "youdo-1": {
+  "goal": "We find: how many children are on the bus now.",
+  "steps": [
+   "Draw a bar model. The parts are 5 and 2.",
+   "The whole is the ? box.",
+   "Add the parts: 5 + 2 = 7.",
+   "So 7 children are on the bus now."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "There are 7 children."
+  ],
+  "answer": "5 + 2 = 7. There are 7 children."
  }
 }

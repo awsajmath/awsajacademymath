@@ -303,5 +303,20 @@
    "Circle before."
   ],
   "answer": "Before. 39 is less than 50."
+ },
+ "warm-2": {
+  "goal": "We find: how many birds there are now.",
+  "steps": [
+   "Draw a bar. The parts are 5 and 2. The whole is ?.",
+   "Add the parts: 5 + 2 = 7.",
+   "So there are 7 birds now."
+  ],
+  "why": "The parts put together make the whole, so we add.",
+  "say": [
+   "The parts are 5 and 2.",
+   "The whole is missing. Add.",
+   "5 + 2 = 7."
+  ],
+  "answer": "5 + 2 = 7 birds."
  }
 }

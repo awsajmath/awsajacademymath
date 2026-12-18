@@ -1,0 +1,215 @@
+{
+ "exit-0": {
+  "goal": "We find: x and the reason.",
+  "steps": [
+   "58°, 37° and x are the 3 angles of a triangle.",
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 58° + 37° = 95°.",
+   "Take that from 180°: 180° − 95° = 85°.",
+   "So x = 85° because angles in a triangle add to 180°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°.",
+  "say": [
+   "A triangle is 180°.",
+   "Add the angles you know.",
+   "x = 85°."
+  ],
+  "answer": "x = 85° because angles in a triangle add to 180°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: p.",
+  "steps": [
+   "90°, 37° and p are the 3 angles of a triangle.",
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 90° + 37° = 127°.",
+   "Take that from 180°: 180° − 127° = 53°.",
+   "So p = 53°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°.",
+  "say": [
+   "A triangle is 180°.",
+   "Add the angles you know.",
+   "Take the sum from 180°.",
+   "p = 53°."
+  ],
+  "answer": "p = 53°."
+ },
+ "ido-1": {
+  "goal": "We find: x.",
+  "steps": [
+   "92°, 47° and x are the 3 angles of a triangle.",
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 92° + 47° = 139°.",
+   "Take that from 180°: 180° − 139° = 41°.",
+   "So x = 41°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°.",
+  "say": [
+   "A triangle is 180°.",
+   "Add the angles you know.",
+   "Take the sum from 180°.",
+   "x = 41°."
+  ],
+  "answer": "x = 41°."
+ },
+ "ido-2": {
+  "goal": "We find: p.",
+  "steps": [
+   "90°, 32° and p are the 3 angles of a triangle.",
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 90° + 32° = 122°.",
+   "Take that from 180°: 180° − 122° = 58°.",
+   "So p = 58°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°.",
+  "say": [
+   "A triangle is 180°.",
+   "Add the angles you know.",
+   "Take the sum from 180°.",
+   "p = 58°."
+  ],
+  "answer": "p = 58°."
+ },
+ "pre-2": {
+  "goal": "We find: a.",
+  "steps": [
+   "A straight line is 180°. 125° and a make 180°.",
+   "Take 125° from 180°: 180° − 125° = 55°.",
+   "So a = 55°."
+  ],
+  "why": "Angles on a straight line make 180°.",
+  "say": [
+   "A straight line is 180°.",
+   "Take 125° from 180°.",
+   "a = 55°."
+  ],
+  "answer": "a = 55°."
+ },
+ "wedo-0": {
+  "goal": "We find: x.",
+  "steps": [
+   "65°, 45° and x are the 3 angles of a triangle.",
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 65° + 45° = 110°.",
+   "Take that from 180°: 180° − 110° = 70°.",
+   "So x = 70°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°.",
+  "say": [
+   "A triangle is 180°.",
+   "Add the angles you know.",
+   "Take the sum from 180°.",
+   "x = 70°."
+  ],
+  "answer": "x = 70°."
+ },
+ "wedo-1": {
+  "goal": "We find: y.",
+  "steps": [
+   "90°, 28° and y are the 3 angles of a triangle.",
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 90° + 28° = 118°.",
+   "Take that from 180°: 180° − 118° = 62°.",
+   "So y = 62°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°.",
+  "say": [
+   "A triangle is 180°.",
+   "Add the angles you know.",
+   "Take the sum from 180°.",
+   "y = 62°."
+  ],
+  "answer": "y = 62°."
+ },
+ "youdo-0": {
+  "goal": "We find: a.",
+  "steps": [
+   "50°, 60° and a are the 3 angles of a triangle.",
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 50° + 60° = 110°.",
+   "Take that from 180°: 180° − 110° = 70°.",
+   "So a = 70°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°.",
+  "say": [
+   "A triangle is 180°.",
+   "Add the angles you know.",
+   "Take the sum from 180°.",
+   "a = 70°."
+  ],
+  "answer": "a = 70°."
+ },
+ "youdo-1": {
+  "goal": "We find: b.",
+  "steps": [
+   "40°, 100° and b are the 3 angles of a triangle.",
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 40° + 100° = 140°.",
+   "Take that from 180°: 180° − 140° = 40°.",
+   "So b = 40°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°.",
+  "say": [
+   "A triangle is 180°.",
+   "Add the angles you know.",
+   "Take the sum from 180°.",
+   "b = 40°."
+  ],
+  "answer": "b = 40°."
+ },
+ "youdo-2": {
+  "goal": "We find: c.",
+  "steps": [
+   "90°, 45° and c are the 3 angles of a triangle.",
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 90° + 45° = 135°.",
+   "Take that from 180°: 180° − 135° = 45°.",
+   "So c = 45°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°.",
+  "say": [
+   "A triangle is 180°.",
+   "Add the angles you know.",
+   "Take the sum from 180°.",
+   "c = 45°."
+  ],
+  "answer": "c = 45°."
+ },
+ "youdo-3": {
+  "goal": "We find: d.",
+  "steps": [
+   "35°, 75° and d are the 3 angles of a triangle.",
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 35° + 75° = 110°.",
+   "Take that from 180°: 180° − 110° = 70°.",
+   "So d = 70°."
+  ],
+  "why": "The 3 angles of a triangle add to 180°.",
+  "say": [
+   "A triangle is 180°.",
+   "Add the angles you know.",
+   "Take the sum from 180°.",
+   "d = 70°."
+  ],
+  "answer": "d = 70°."
+ },
+ "youdo-6": {
+  "goal": "We find: a.",
+  "steps": [
+   "90°, a and a are the 3 angles of a triangle.",
+   "The angles in a triangle add to 180°.",
+   "Take 90° from 180°: 180 − 90 = 90.",
+   "2 equal angles a share 90°: 90 ÷ 2 = 45.",
+   "So a = 45°."
+  ],
+  "why": "The 3 angles add to 180°, and the 2 equal angles share what is left.",
+  "say": [
+   "A triangle is 180°.",
+   "Take away the 90°.",
+   "Share 90° by 2.",
+   "a = 45°."
+  ],
+  "answer": "a = 45°."
+ }
+}

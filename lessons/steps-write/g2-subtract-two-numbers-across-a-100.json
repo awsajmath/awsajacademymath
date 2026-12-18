@@ -31,5 +31,39 @@
    "It is 30 dirhams."
   ],
   "answer": "30 dh"
+ },
+ "youdo-3": {
+  "goal": "We find: how many books are left.",
+  "steps": [
+   "Draw a bar. The whole is 723. 157 go away.",
+   "Ones: 3 − 7? Exchange a ten. 13 − 7 = 6.",
+   "Tens: 1 − 5? Exchange a hundred. 11 − 5 = 6.",
+   "Hundreds: 6 − 1 = 5.",
+   "So 566 books are left."
+  ],
+  "why": "The whole and one part are known, so we subtract, exchanging when a column is too small.",
+  "say": [
+   "Taken out means subtract.",
+   "I exchange two times.",
+   "723 − 157 = 566."
+  ],
+  "answer": "723 − 157 = 566 books."
+ },
+ "youdo-7": {
+  "goal": "We find: how many dates are left.",
+  "steps": [
+   "Draw a bar. The whole is 852.",
+   "167 and 245 go away. The rest is ?.",
+   "Morning: 852 − 167 = 685.",
+   "Afternoon: 685 − 245 = 440.",
+   "So 440 dates are left."
+  ],
+  "why": "Both amounts sold are taken from the whole, one after the other.",
+  "say": [
+   "I take away two times.",
+   "852 − 167 = 685.",
+   "685 − 245 = 440."
+  ],
+  "answer": "852 − 167 = 685. 685 − 245 = 440 dates left."
  }
 }

@@ -346,5 +346,21 @@
    "330 and 321."
   ],
   "answer": "Any 2 of 330, 321, 312, 303"
+ },
+ "warm-3": {
+  "goal": "We find: how many cards Ali has now.",
+  "steps": [
+   "Draw a bar model. The parts are 38 and 24.",
+   "The whole is the ? box.",
+   "Add the parts: 38 + 24 = 62.",
+   "So Ali has 62 cards now."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "Ali has 62 cards."
+  ],
+  "answer": "38 + 24 = 62. Ali has 62 cards."
  }
 }

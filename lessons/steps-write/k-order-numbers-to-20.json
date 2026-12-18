@@ -45,5 +45,21 @@
   ],
   "answer": "10 and 9 more is 19.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: how many birds there are now.",
+  "steps": [
+   "Draw a bar model. The parts are 5 and 1.",
+   "The whole is the ? box.",
+   "Add the parts: 5 + 1 = 6.",
+   "So there are 6 birds now."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "There are 6 birds."
+  ],
+  "answer": "5 + 1 = 6. There are 6 birds."
  }
 }

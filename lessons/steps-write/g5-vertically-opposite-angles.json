@@ -1,0 +1,34 @@
+{
+ "pre-1": {
+  "goal": "We find: angle a on the straight line.",
+  "steps": [
+   "70° and a are on a straight line. A straight line is 180°.",
+   "Take 70° from 180°: 180° − 70° = 110°.",
+   "So a = 110°."
+  ],
+  "why": "The angles on a straight line make a half turn, 180°, so they add to 180°.",
+  "say": [
+   "A straight line is 180°.",
+   "180° − 70° = 110°.",
+   "a = 110°."
+  ],
+  "answer": "a = 110°."
+ },
+ "youdo-2": {
+  "goal": "We find: angle a on the straight line.",
+  "steps": [
+   "a is next to 30°. They are on a straight line.",
+   "A straight line is 180°.",
+   "Take 30° from 180°: 180° − 30° = 150°.",
+   "Check: 150° + 30° = 180°.",
+   "So a = 150°."
+  ],
+  "why": "The angles on a straight line make a half turn, 180°, so they add to 180°.",
+  "say": [
+   "A straight line is 180°.",
+   "180° − 30° = 150°.",
+   "a = 150°."
+  ],
+  "answer": "a = 150° (angles on a straight line)."
+ }
+}

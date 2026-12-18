@@ -286,5 +286,20 @@
    "The perimeter is 16 cm."
   ],
   "answer": "The perimeter is 16 cm."
+ },
+ "pre-2": {
+  "goal": "We find: how many milliliters are in the jug.",
+  "steps": [
+   "Each long mark is 100 mL.",
+   "The top of the water is right on a labeled mark. Read the label.",
+   "So the jug has 300 mL."
+  ],
+  "why": "The top of the water is on the 300 mL mark, so we read 300.",
+  "say": [
+   "I read the water line.",
+   "The jug has 300 mL."
+  ],
+  "answer": "300 mL",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

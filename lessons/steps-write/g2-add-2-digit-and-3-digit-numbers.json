@@ -46,5 +46,37 @@
    "It is worth 50."
   ],
   "answer": "The 5 in 252 is worth 50."
+ },
+ "wedo-4": {
+  "goal": "We find: how many dates the shop has now.",
+  "steps": [
+   "Draw a bar model. The parts are 168 and 42.",
+   "The whole is the ? box.",
+   "Add the parts: 168 + 42 = 210.",
+   "So the shop has 210 dates now."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "The shop has 210 dates."
+  ],
+  "answer": "168 + 42 = 210. The shop has 210 dates."
+ },
+ "youdo-5": {
+  "goal": "We find: how many beads Mona has now.",
+  "steps": [
+   "Draw a bar model. The parts are 286 and 69.",
+   "The whole is the ? box.",
+   "Add the parts: 286 + 69 = 355.",
+   "So Mona has 355 beads now."
+  ],
+  "why": "The whole is all the parts together, so we add.",
+  "say": [
+   "The ? is the whole.",
+   "I add the parts.",
+   "Mona has 355 beads."
+  ],
+  "answer": "286 + 69 = 355. Mona has 355 beads."
  }
 }

@@ -77,5 +77,20 @@
   ],
   "answer": "74 is the greater number.",
   "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: how many pencils Omar and Ali have altogether.",
+  "steps": [
+   "Draw a bar. The parts are 46 and 23. The whole is ?.",
+   "Add the parts: 46 + 23 = 69.",
+   "So Omar and Ali have 69 pencils altogether."
+  ],
+  "why": "The parts put together make the whole, so we add.",
+  "say": [
+   "The parts are 46 and 23.",
+   "The whole is missing. Add.",
+   "46 + 23 = 69."
+  ],
+  "answer": "46 + 23 = 69 pencils."
  }
 }

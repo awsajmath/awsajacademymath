@@ -1,0 +1,53 @@
+{
+ "exit-0": {
+  "goal": "We find: d, and the reason.",
+  "steps": [
+   "137° and d are on a straight line.",
+   "Angles on a straight line add to 180°.",
+   "Take 137° from 180°: 180° − 137° = 43°.",
+   "So d = 43° because angles on a straight line add to 180°."
+  ],
+  "why": "A straight line is a half turn, 180°, and the 2 angles share it.",
+  "say": [
+   "A straight line is 180°.",
+   "180° − 137° = 43°.",
+   "d is 43°."
+  ],
+  "answer": "d = 43° because angles on a straight line add to 180°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "pre-0": {
+  "goal": "We find: d, next to 137° on a straight line.",
+  "steps": [
+   "137° and d are on a straight line.",
+   "A straight line is 180°.",
+   "Take 137° from 180°: 180° − 137° = 43°.",
+   "So d = 43°."
+  ],
+  "why": "A straight line is a half turn, 180°, and the 2 angles share it.",
+  "say": [
+   "A straight line is 180°.",
+   "180° − 137° = 43°.",
+   "d is 43°."
+  ],
+  "answer": "d = 43°."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing angle c.",
+  "steps": [
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 40° + 85° = 125°.",
+   "Take that from 180°: 180° − 125° = 55°.",
+   "So c = 55°."
+  ],
+  "why": "The 3 corners of a triangle fit together on a straight line, so they add to 180°.",
+  "say": [
+   "Triangle angles add to 180°.",
+   "40° + 85° = 125°.",
+   "180° − 125° = 55°.",
+   "c is 55°."
+  ],
+  "answer": "180° − 125° = 55°, so c = 55°.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

@@ -44,5 +44,38 @@
    "The number is 407."
   ],
   "answer": "The number is 407."
+ },
+ "youdo-2": {
+  "goal": "We find: how many more stickers Layla has than Saad.",
+  "steps": [
+   "Draw 2 bars, one under the other.",
+   "Layla: 180. Saad: 72.",
+   "The extra piece of the long bar is the ? box.",
+   "Find the difference: 180 − 72 = 108.",
+   "So Layla has 108 more stickers."
+  ],
+  "why": "The difference is the extra piece of the longer bar.",
+  "say": [
+   "I compare the 2 bars.",
+   "I find the extra piece.",
+   "Layla has 108 more."
+  ],
+  "answer": "180 − 72 = 108. Layla has 108 more stickers."
+ },
+ "youdo-4": {
+  "goal": "We find: how many chairs are not in the hall.",
+  "steps": [
+   "Draw a bar model. The whole is 300.",
+   "One part is 47. The other part is the ? box.",
+   "Take the part from the whole: 300 − 47 = 253.",
+   "So 253 chairs are not in the hall."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "300 is the whole.",
+   "I take away the part.",
+   "253 chairs are not there."
+  ],
+  "answer": "300 − 47 = 253. 253 chairs are not in the hall."
  }
 }

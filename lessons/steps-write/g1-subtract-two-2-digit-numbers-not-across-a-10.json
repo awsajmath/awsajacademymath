@@ -47,5 +47,21 @@
    "8 − 7 = 1."
   ],
   "answer": "8 − 7 = 1."
+ },
+ "wedo-3": {
+  "goal": "We find: how many stickers Tamim has now.",
+  "steps": [
+   "Draw a bar model. The whole is 47.",
+   "16 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 47 − 16 = 31.",
+   "So Tamim has 31 stickers now."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "47 is the whole.",
+   "I take away the part.",
+   "Tamim has 31 stickers."
+  ],
+  "answer": "47 − 16 = 31. Tamim has 31 stickers."
  }
 }

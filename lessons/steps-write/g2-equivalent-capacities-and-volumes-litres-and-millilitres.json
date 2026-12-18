@@ -315,5 +315,22 @@
    "Circle True."
   ],
   "answer": "Circle True. 1,000 ÷ 4 = 250."
+ },
+ "warm-1": {
+  "goal": "We find: the mass the scale shows.",
+  "steps": [
+   "From 1 kg to 2 kg is 1,000 g. There are 10 small steps.",
+   "1,000 ÷ 10 = 100, so each step is 100 g.",
+   "Start at 1 kg, the last label before the arrow.",
+   "Count on 4 steps: 100, 200, 300, 400.",
+   "So the scale shows 1 kg 400 g."
+  ],
+  "why": "1 kg is 1,000 g, so 10 equal steps are 100 g each.",
+  "say": [
+   "Each step is 100 g.",
+   "I count on from 1 kg.",
+   "1 kg 400 g."
+  ],
+  "answer": "The scale shows 1 kg 400 g."
  }
 }

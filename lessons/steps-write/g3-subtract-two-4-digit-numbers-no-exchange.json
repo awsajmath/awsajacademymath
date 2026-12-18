@@ -47,5 +47,54 @@
   ],
   "answer": "3:45 (quarter to 4)",
   "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "ido-2": {
+  "goal": "We find: how many more steps Ali walks than Huda.",
+  "steps": [
+   "Draw 2 bars. Ali: 8,850. Huda: 4,810. The extra bit is ?.",
+   "Find the difference: 8,850 − 4,810 = 4,040.",
+   "Check: 4,810 + 4,040 = 8,850.",
+   "So Ali walks 4,040 more steps."
+  ],
+  "why": "The bars start together, so the extra bit of the long bar is the difference.",
+  "say": [
+   "The bars start together.",
+   "The extra bit is the difference.",
+   "8,850 − 4,810 = 4,040."
+  ],
+  "answer": "8,850 − 4,810 = 4,040 more steps."
+ },
+ "youdo-5": {
+  "goal": "We find: how many pencils are not blue.",
+  "steps": [
+   "Draw a bar. The whole is 3,749. 1,642 are blue. The rest is ?.",
+   "Take the part from the whole: 3,749 − 1,642 = 2,107.",
+   "Check: 2,107 + 1,642 = 3,749.",
+   "So 2,107 pencils are not blue."
+  ],
+  "why": "The whole and one part are known, so we subtract to find the other part.",
+  "say": [
+   "The whole is 3,749.",
+   "A part is missing. Subtract.",
+   "3,749 − 1,642 = 2,107."
+  ],
+  "answer": "3,749 − 1,642 = 2,107 pencils."
+ },
+ "youdo-6": {
+  "goal": "We find: how many points Huda and Ali score altogether.",
+  "steps": [
+   "Draw a bar for Huda: 1,353.",
+   "Ali's bar is 230 shorter.",
+   "Step 1: Ali: 1,353 − 230 = 1,123.",
+   "Step 2: altogether: 1,353 + 1,123 = 2,476.",
+   "So they score 2,476 points altogether."
+  ],
+  "why": "Ali's bar is Huda's bar take away 230, then both bars together make the whole.",
+  "say": [
+   "Find Ali first: subtract 230.",
+   "1,353 − 230 = 1,123.",
+   "Then add both bars."
+  ],
+  "answer": "Ali: 1,353 − 230 = 1,123 points. Altogether: 1,353 + 1,123 = 2,476 points."
  }
 }

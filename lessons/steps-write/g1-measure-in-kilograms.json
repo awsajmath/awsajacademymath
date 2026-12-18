@@ -30,5 +30,137 @@
    "10 + 5 = 15."
   ],
   "answer": "10 + 5 = 15."
+ },
+ "exit-0": {
+  "goal": "We find: the mass on the scale in kg.",
+  "steps": [
+   "Find the pointer.",
+   "The pointer is right on a labeled mark.",
+   "Read the label: 6.",
+   "So the mass is 6 kg."
+  ],
+  "why": "The pointer is on a labeled mark, so the label is the reading.",
+  "say": [
+   "I find the pointer.",
+   "It is on a label.",
+   "It is 6 kg."
+  ],
+  "answer": "The mass is 6 kg.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: the mass on the scale in kg.",
+  "steps": [
+   "The labels go up in 2s: 10, 12.",
+   "There is 1 mark between labels, so each mark is 1 kg.",
+   "The pointer is right on a labeled mark.",
+   "Read the label: 12.",
+   "So the mass is 12 kg."
+  ],
+  "why": "The pointer is on a labeled mark, so the label is the reading.",
+  "say": [
+   "The labels go up in 2s.",
+   "The pointer is on 12.",
+   "The mass is 12 kg."
+  ],
+  "answer": "The mass is 12 kg."
+ },
+ "ido-2": {
+  "goal": "We find: the mass on the scale in kg.",
+  "steps": [
+   "From 14 kg to 16 kg there are 2 small steps.",
+   "2 ÷ 2 = 1, so each step is 1 kg.",
+   "The pointer is 1 step past 14 kg.",
+   "14, 15: halfway between 14 and 16.",
+   "So the mass is 15 kg."
+  ],
+  "why": "Each small step is 1 kg, so we count on from 14 kg.",
+  "say": [
+   "Each step is 1 kg.",
+   "Halfway between 14 and 16",
+   "is 15 kg."
+  ],
+  "answer": "The mass is 15 kg."
+ },
+ "pre-0": {
+  "goal": "We find: where the pointer points.",
+  "steps": [
+   "Find the pointer.",
+   "The pointer is right on a labeled mark.",
+   "Read the label: 60.",
+   "So the mass is 60 g."
+  ],
+  "why": "The pointer is on a labeled mark, so the label is the reading.",
+  "say": [
+   "I find the pointer.",
+   "It is on a label.",
+   "It is 60 g."
+  ],
+  "answer": "The mass is 60 g."
+ },
+ "warm-1": {
+  "goal": "We find: the mass on the scale in grams.",
+  "steps": [
+   "Find the pointer.",
+   "The pointer is right on a labeled mark.",
+   "Read the label: 30.",
+   "So the mass is 30 g."
+  ],
+  "why": "The pointer is on a labeled mark, so the label is the reading.",
+  "say": [
+   "I find the pointer.",
+   "It is on a label.",
+   "It is 30 g."
+  ],
+  "answer": "The mass is 30 g."
+ },
+ "wedo-2": {
+  "goal": "We find: the mass on the scale in kg.",
+  "steps": [
+   "The scale counts in 10s.",
+   "The pointer is right on a labeled mark.",
+   "Count 10, 20, 30 to the pointer.",
+   "So the mass is 30 kg."
+  ],
+  "why": "The pointer is on a labeled mark, so the label is the reading.",
+  "say": [
+   "The scale counts in 10s.",
+   "10, 20, 30.",
+   "The mass is 30 kg."
+  ],
+  "answer": "The mass is 30 kg."
+ },
+ "youdo-1": {
+  "goal": "We find: the mass on the scale in kg.",
+  "steps": [
+   "Find the pointer.",
+   "The pointer is right on a labeled mark.",
+   "Read the label: 8.",
+   "So the mass is 8 kg."
+  ],
+  "why": "The pointer is on a labeled mark, so the label is the reading.",
+  "say": [
+   "I find the pointer.",
+   "It is on a label.",
+   "It is 8 kg."
+  ],
+  "answer": "The mass is 8 kg."
+ },
+ "youdo-3": {
+  "goal": "We find: the mass on the scale in kg.",
+  "steps": [
+   "From 16 kg to 18 kg there are 2 small steps.",
+   "2 ÷ 2 = 1, so each step is 1 kg.",
+   "Start at 16 kg. The pointer is 1 step past it.",
+   "16, 17.",
+   "So the mass is 17 kg."
+  ],
+  "why": "Each small step is 1 kg, so we count on from 16 kg.",
+  "say": [
+   "Each mark is 1 kg.",
+   "I start at 16.",
+   "The mass is 17 kg."
+  ],
+  "answer": "The mass is 17 kg."
  }
 }

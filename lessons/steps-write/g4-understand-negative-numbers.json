@@ -14,5 +14,94 @@
    "The perimeter is 20 cm."
   ],
   "answer": "The perimeter is 20 cm."
+ },
+ "exit-0": {
+  "goal": "We find: the temperature on the thermometer.",
+  "steps": [
+   "Find 2 labeled marks: −6 °C and −4 °C.",
+   "From −6 °C to −4 °C there are 2 small steps.",
+   "2 ÷ 2 = 1, so each step is 1 °C.",
+   "Start at −6 °C. Count on: −6, −5. That is 1 step.",
+   "So the temperature is −5 °C."
+  ],
+  "why": "The 2 equal steps share 2 °C, so each step is 1 °C.",
+  "say": [
+   "Each step is 1 °C.",
+   "I start at −6.",
+   "1 step more: −5.",
+   "The temperature is −5 °C."
+  ],
+  "answer": "−5 °C",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the temperature. Count down from 0.",
+  "steps": [
+   "Find 2 labeled marks: −2 °C and 0.",
+   "From −2 °C to 0 there are 2 small steps.",
+   "2 ÷ 2 = 1, so each step is 1 °C.",
+   "Start at 0. Count back: 0, −1, −2, −3. That is 3 steps.",
+   "So the temperature is −3 °C."
+  ],
+  "why": "The 2 equal steps share 2 °C, so each step is 1 °C.",
+  "say": [
+   "Each step is 1 °C.",
+   "I start at 0.",
+   "−1, −2, −3.",
+   "The temperature is −3 °C."
+  ],
+  "answer": "−3 °C",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: the temperature on the thermometer.",
+  "steps": [
+   "Find the end of the red bar.",
+   "It is right on a labeled mark. Read the label: 6.",
+   "So the temperature is 6 °C."
+  ],
+  "why": "When the end of the red bar is on a label, the label is the reading.",
+  "say": [
+   "I read the red bar.",
+   "It is on 6.",
+   "The temperature is 6 °C."
+  ],
+  "answer": "6 °C",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the temperature on the thermometer.",
+  "steps": [
+   "Find 2 labeled marks: −8 °C and −6 °C.",
+   "From −8 °C to −6 °C there are 2 small steps.",
+   "2 ÷ 2 = 1, so each step is 1 °C.",
+   "Start at −8 °C. Count on: −8, −7. That is 1 step.",
+   "So the temperature is −7 °C."
+  ],
+  "why": "The 2 equal steps share 2 °C, so each step is 1 °C.",
+  "say": [
+   "Each step is 1 °C.",
+   "I start at −8.",
+   "1 step more: −7.",
+   "The temperature is −7 °C."
+  ],
+  "answer": "−7 °C",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the temperature on the thermometer.",
+  "steps": [
+   "Find the end of the red bar.",
+   "It is right on a labeled mark. Read the label: −4.",
+   "So the temperature is −4 °C."
+  ],
+  "why": "When the end of the red bar is on a label, the label is the reading.",
+  "say": [
+   "I read the red bar.",
+   "It is on −4.",
+   "The temperature is −4 °C."
+  ],
+  "answer": "−4 °C",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

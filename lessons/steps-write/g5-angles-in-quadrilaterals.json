@@ -16,5 +16,201 @@
    "x is 94°."
   ],
   "answer": "x is 94°."
+ },
+ "exit-0": {
+  "goal": "We find: the missing angle a.",
+  "steps": [
+   "The 4 angles of a quadrilateral add to 360°.",
+   "Add the angles you know: 156° + 64° + 43° = 263°.",
+   "Take that from 360°: 360° − 263° = 97°.",
+   "So a = 97°."
+  ],
+  "why": "The 4 angles of a quadrilateral make a full turn, so they add to 360°.",
+  "say": [
+   "Quadrilateral angles add to 360°.",
+   "156° + 64° + 43° = 263°.",
+   "360° − 263° = 97°.",
+   "a is 97°."
+  ],
+  "answer": "360° − 263° = 97°, so a = 97°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the missing angle x.",
+  "steps": [
+   "The 4 angles of a quadrilateral add to 360°.",
+   "Add the angles you know: 90° + 90° + 130° = 310°.",
+   "Take that from 360°: 360° − 310° = 50°.",
+   "So x = 50°."
+  ],
+  "why": "The 4 angles of a quadrilateral make a full turn, so they add to 360°.",
+  "say": [
+   "Quadrilateral angles add to 360°.",
+   "90° + 90° + 130° = 310°.",
+   "360° − 310° = 50°.",
+   "x is 50°."
+  ],
+  "answer": "360° − 310° = 50°, so x = 50°.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-2": {
+  "goal": "We find: the missing angle x.",
+  "steps": [
+   "The 4 angles of a quadrilateral add to 360°.",
+   "Add the angles you know: 90° + 90° + 105° = 285°.",
+   "Take that from 360°: 360° − 285° = 75°.",
+   "So x = 75°."
+  ],
+  "why": "The 4 angles of a quadrilateral make a full turn, so they add to 360°.",
+  "say": [
+   "Quadrilateral angles add to 360°.",
+   "90° + 90° + 105° = 285°.",
+   "360° − 285° = 75°.",
+   "x is 75°."
+  ],
+  "answer": "360° − 285° = 75°, so x = 75°.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-1": {
+  "goal": "We find: the missing angle x.",
+  "steps": [
+   "The angles in a triangle add to 180°.",
+   "Add the angles you know: 70° + 50° = 120°.",
+   "Take that from 180°: 180° − 120° = 60°.",
+   "So x = 60°."
+  ],
+  "why": "The 3 corners of a triangle fit together on a straight line, so they add to 180°.",
+  "say": [
+   "Triangle angles add to 180°.",
+   "70° + 50° = 120°.",
+   "180° − 120° = 60°.",
+   "x is 60°."
+  ],
+  "answer": "180° − 120° = 60°, so x = 60°."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing angle y.",
+  "steps": [
+   "The 4 angles of a quadrilateral add to 360°.",
+   "Add the angles you know: 87° + 113° + 91° = 291°.",
+   "Take that from 360°: 360° − 291° = 69°.",
+   "So y = 69°."
+  ],
+  "why": "The 4 angles of a quadrilateral make a full turn, so they add to 360°.",
+  "say": [
+   "Quadrilateral angles add to 360°.",
+   "87° + 113° + 91° = 291°.",
+   "360° − 291° = 69°.",
+   "y is 69°."
+  ],
+  "answer": "360° − 291° = 69°, so y = 69°.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing angle x.",
+  "steps": [
+   "The 4 angles of a quadrilateral add to 360°.",
+   "Add the angles you know: 80° + 100° + 100° = 280°.",
+   "Take that from 360°: 360° − 280° = 80°.",
+   "So x = 80°."
+  ],
+  "why": "The 4 angles add to 360°. Check: in a parallelogram, x is opposite 80°, and they match.",
+  "say": [
+   "Quadrilateral angles add to 360°.",
+   "80° + 100° + 100° = 280°.",
+   "360° − 280° = 80°.",
+   "x is 80°."
+  ],
+  "answer": "360° − 280° = 80°, so x = 80°.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing angle a.",
+  "steps": [
+   "The 4 angles of a quadrilateral add to 360°.",
+   "Add the angles you know: 90° + 63° + 90° = 243°.",
+   "Take that from 360°: 360° − 243° = 117°.",
+   "So a = 117°."
+  ],
+  "why": "The 4 angles of a quadrilateral make a full turn, so they add to 360°.",
+  "say": [
+   "Quadrilateral angles add to 360°.",
+   "90° + 63° + 90° = 243°.",
+   "360° − 243° = 117°.",
+   "a is 117°."
+  ],
+  "answer": "360° − 243° = 117°, so a = 117°.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing angle x.",
+  "steps": [
+   "The 4 angles of a quadrilateral add to 360°.",
+   "Add the angles you know: 70° + 110° + 80° = 260°.",
+   "Take that from 360°: 360° − 260° = 100°.",
+   "So x = 100°."
+  ],
+  "why": "The 4 angles of a quadrilateral make a full turn, so they add to 360°.",
+  "say": [
+   "Quadrilateral angles add to 360°.",
+   "70° + 110° + 80° = 260°.",
+   "360° − 260° = 100°.",
+   "x is 100°."
+  ],
+  "answer": "360° − 260° = 100°, so x = 100°.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing angle b.",
+  "steps": [
+   "The 4 angles of a quadrilateral add to 360°.",
+   "Add the angles you know: 57° + 123° + 123° = 303°.",
+   "Take that from 360°: 360° − 303° = 57°.",
+   "So b = 57°."
+  ],
+  "why": "The 4 angles of a quadrilateral make a full turn, so they add to 360°.",
+  "say": [
+   "Quadrilateral angles add to 360°.",
+   "57° + 123° + 123° = 303°.",
+   "360° − 303° = 57°.",
+   "b is 57°."
+  ],
+  "answer": "360° − 303° = 57°, so b = 57°.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing angle c.",
+  "steps": [
+   "The 4 angles of a quadrilateral add to 360°.",
+   "Add the angles you know: 45° + 135° + 135° = 315°.",
+   "Take that from 360°: 360° − 315° = 45°.",
+   "So c = 45°."
+  ],
+  "why": "The 4 angles add to 360°. Check: in a parallelogram, c is opposite 45°, and they match.",
+  "say": [
+   "Quadrilateral angles add to 360°.",
+   "45° + 135° + 135° = 315°.",
+   "360° − 315° = 45°.",
+   "c is 45°."
+  ],
+  "answer": "360° − 315° = 45°, so c = 45°.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing angle x.",
+  "steps": [
+   "The 4 angles of a quadrilateral add to 360°.",
+   "Add the angles you know: 85° + 95° + 120° = 300°.",
+   "Take that from 360°: 360° − 300° = 60°.",
+   "So x = 60°."
+  ],
+  "why": "The 4 angles of a quadrilateral make a full turn, so they add to 360°.",
+  "say": [
+   "Quadrilateral angles add to 360°.",
+   "85° + 95° + 120° = 300°.",
+   "360° − 300° = 60°.",
+   "x is 60°."
+  ],
+  "answer": "360° − 300° = 60°, so x = 60°."
  }
 }

@@ -44,5 +44,167 @@
    "The other part is 4."
   ],
   "answer": "The other part is 4."
+ },
+ "ido-0": {
+  "goal": "We find: how many birds are left.",
+  "steps": [
+   "Draw a bar model. The whole is 5.",
+   "3 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 5 − 3 = 2.",
+   "So 2 birds are left."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "5 is the whole.",
+   "I take away the part.",
+   "2 birds are left."
+  ],
+  "answer": "5 − 3 = 2. 2 birds are left."
+ },
+ "ido-1": {
+  "goal": "We find: the subtraction for 7 counters with 2 taken away.",
+  "steps": [
+   "Draw a bar model. The whole is 7.",
+   "2 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 7 − 2 = 5.",
+   "So the subtraction is 7 − 2 = 5."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "7 is the whole.",
+   "I take away the part.",
+   "7 − 2 = 5."
+  ],
+  "answer": "7 − 2 = 5"
+ },
+ "wedo-0": {
+  "goal": "We find: the subtraction for 10 counters with 3 taken away.",
+  "steps": [
+   "Draw a bar model. The whole is 10.",
+   "3 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 10 − 3 = 7.",
+   "So the subtraction is 10 − 3 = 7."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "10 is the whole.",
+   "I take away the part.",
+   "10 − 3 = 7."
+  ],
+  "answer": "10 − 3 = 7"
+ },
+ "wedo-1": {
+  "goal": "We find: how many counters are left.",
+  "steps": [
+   "Draw a bar model. The whole is 6.",
+   "4 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 6 − 4 = 2.",
+   "So 2 counters are left: 2 = 6 − 4."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "6 is the whole.",
+   "I take away the part.",
+   "2 = 6 − 4."
+  ],
+  "answer": "2 = 6 − 4"
+ },
+ "wedo-2": {
+  "goal": "We find: how many children are left in the pool.",
+  "steps": [
+   "Draw a bar model. The whole is 8.",
+   "3 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 8 − 3 = 5.",
+   "So 5 children are left."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "8 is the whole.",
+   "I take away the part.",
+   "5 children are left."
+  ],
+  "answer": "8 − 3 = 5. 5 children are left."
+ },
+ "wedo-3": {
+  "goal": "We find: how many cookies are left.",
+  "steps": [
+   "Draw a bar model. The whole is 7.",
+   "3 and 2 go away. The part that is left is the ? box.",
+   "3 and 2 make 5 taken away.",
+   "7 − 5 = 2.",
+   "So 2 cookies are left."
+  ],
+  "why": "Both parts that go away come off the whole.",
+  "say": [
+   "7 is the whole.",
+   "3 and 2 make 5.",
+   "2 cookies are left."
+  ],
+  "answer": "7 − 5 = 2. 2 cookies are left."
+ },
+ "youdo-0": {
+  "goal": "We find: the subtraction for 9 counters with 4 taken away.",
+  "steps": [
+   "Draw a bar model. The whole is 9.",
+   "4 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 9 − 4 = 5.",
+   "So the subtraction is 9 − 4 = 5."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "9 is the whole.",
+   "I take away the part.",
+   "9 − 4 = 5."
+  ],
+  "answer": "9 − 4 = 5"
+ },
+ "youdo-3": {
+  "goal": "We find: how many cars are left.",
+  "steps": [
+   "Draw a bar model. The whole is 10.",
+   "4 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 10 − 4 = 6.",
+   "So 6 cars are left."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "10 is the whole.",
+   "I take away the part.",
+   "6 cars are left."
+  ],
+  "answer": "10 − 4 = 6. 6 cars are left."
+ },
+ "youdo-5": {
+  "goal": "We find: how many apples are left on the tree.",
+  "steps": [
+   "Draw a bar model. The whole is 9.",
+   "2 go away. The part that is left is the ? box.",
+   "Take the part from the whole: 9 − 2 = 7.",
+   "So 7 apples are left."
+  ],
+  "why": "The whole take away one part leaves the other part.",
+  "say": [
+   "9 is the whole.",
+   "I take away the part.",
+   "7 apples are left."
+  ],
+  "answer": "9 − 2 = 7. 7 apples are left."
+ },
+ "youdo-6": {
+  "goal": "We find: how many balloons are left.",
+  "steps": [
+   "Draw a bar model. The whole is 9.",
+   "2 go away. Then 1 more goes away.",
+   "2 and 1 make 3 taken away.",
+   "9 − 3 = 6.",
+   "So 6 balloons are left."
+  ],
+  "why": "Both parts that pop come off the whole.",
+  "say": [
+   "9 is the whole.",
+   "2 and 1 make 3.",
+   "6 balloons are left."
+  ],
+  "answer": "9 − 3 = 6. 6 balloons are left."
  }
 }
