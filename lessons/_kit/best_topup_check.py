@@ -71,7 +71,12 @@ if __name__ == '__main__':
         e, n = check(f); bad += n
         if e: allent += e
     if merge:
-        d = {}
+        d = {}; key = lambda s, x: (s, x['src'], json.dumps(x['old'], sort_keys=True))
+        adds = {}
+        for slug, x in allent: adds.setdefault(key(slug, x), set()).add(json.dumps(x['new'], sort_keys=True))
+        clash = {k for k, v in adds.items() if len(v) > 1}     # same row copied onto problems that got different tools
+        print('left out (same row, different problems):', sum(1 for s, x in allent if key(s, x) in clash), 'problems')
+        allent = [(s, x) for s, x in allent if key(s, x) not in clash]
         for slug, x in allent:
             L = d.setdefault(slug, [])
             if not any(y['src'] == x['src'] and y['old'] == x['old'] for y in L): L.append(x)
