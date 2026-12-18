@@ -22,6 +22,12 @@
 
   /* ---------------- pictures in a 100 x 100 box (the kit's own first: tools2 ICON, p1 MORE) */
   const OWN = {
+    circle: c => `<circle cx="50" cy="54" r="38" fill="${c}" ${SW}/>`,
+    square: c => `<rect x="14" y="18" width="72" height="72" rx="4" fill="${c}" ${SW}/>`,
+    rectangle: c => `<rect x="6" y="34" width="88" height="56" rx="4" fill="${c}" ${SW}/>`,
+    triangle: c => `<path d="M50 12 L90 88 H10z" fill="${c}" ${SW}/>`,
+    pencil: () => `<g transform="rotate(-35 50 50)"><rect x="12" y="40" width="62" height="20" fill="#f5c518" ${SW}/><path d="M74 40 L94 50 L74 60z" fill="#f1c9a0" ${SW}/><path d="M88 47 L94 50 L88 53z" fill="${INK}"/><rect x="4" y="40" width="10" height="20" rx="3" fill="#f28c28" ${SW}/></g>`,
+    lollipop: () => `<rect x="47" y="50" width="6" height="46" fill="#fff" ${SW}/><circle cx="50" cy="34" r="28" fill="#e85d9b" ${SW}/><path d="M50 34 m-16 0 a16 16 0 1 0 16 -16" fill="none" stroke="#fff" stroke-width="5"/>`,
     cat: c => `<path d="M24 40 l6 -26 l16 16 h8 l16 -16 l6 26" fill="${c}" ${SW}/><ellipse cx="50" cy="52" rx="28" ry="24" fill="${c}" ${SW}/><ellipse cx="50" cy="84" rx="26" ry="12" fill="${c}" ${SW}/><circle cx="40" cy="48" r="4" fill="${INK}"/><circle cx="60" cy="48" r="4" fill="${INK}"/><path d="M46 58 q4 4 8 0" fill="none" ${SW}/>`,
     dog: c => `<ellipse cx="50" cy="54" rx="26" ry="24" fill="${c}" ${SW}/><ellipse cx="24" cy="50" rx="9" ry="20" fill="#7a4a24" ${SW}/><ellipse cx="76" cy="50" rx="9" ry="20" fill="#7a4a24" ${SW}/><circle cx="42" cy="48" r="4" fill="${INK}"/><circle cx="58" cy="48" r="4" fill="${INK}"/><ellipse cx="50" cy="62" rx="7" ry="5" fill="${INK}"/><ellipse cx="50" cy="88" rx="22" ry="9" fill="${c}" ${SW}/>`,
     bird: c => `<ellipse cx="50" cy="58" rx="32" ry="24" fill="${c}" ${SW}/><circle cx="72" cy="38" r="16" fill="${c}" ${SW}/><path d="M86 38 l12 4 l-12 4z" fill="#f5a623" ${SW}/><circle cx="75" cy="34" r="3" fill="${INK}"/>`,
@@ -106,9 +112,17 @@
 
   /* ---------------- the set-up */
   function parse(cfg) {
-    const items = (Array.isArray(cfg.items) ? cfg.items : []).filter(x => Array.isArray(x) && x.length >= 3).map(x => [String(x[0]), lc(x[1]), String(x[2])]);
+    const items = (Array.isArray(cfg.items) ? cfg.items : []).filter(x => Array.isArray(x) && x.length >= 3).map(x => [String(x[0]), lc(x[1]), String(x[2])].concat(x.length > 3 ? [String(x[3])] : []));
     const isPath = Array.isArray(cfg.path) || (items.length > 1 && items.every(x => /^(road|path)$/.test(lc(x[2]))));
     const ask = String(cfg.ask == null ? '' : cfg.ask);
+    // left of / right of / between two things: a row on a table, seen from the class (18 Dec)
+    const LR = /^(?:to the )?(left|right)(?: of)?$|^between$/;
+    if (items.length === 1 && LR.test(items[0][1]) && (items[0][1] !== 'between' || items[0][3] != null)) {
+      const [t, w0, r1] = items[0], w = w0 === 'between' ? 'between' : w0.match(/left|right/)[0], r2 = String(cfg.items[0][3] || '');
+      const row = w === 'left' ? [t, r1] : w === 'right' ? [r1, t] : [r1, t, r2];
+      const a = lc(ask).replace(/^(?:to the )?(left|right)(?: of)?$/, '$1');
+      return { m: 'lr', row, ti: row.indexOf(t), t, w, refs: w === 'between' ? [r1, r2] : [r1], ask: a, ans: a === w || (!a && w) ? 0 : -1, seen: {}, lit: [] };
+    }
     if (isPath) return { m: 'path', places: items.map(x => x[0]), road: lc((items[0] || [])[2]) || 'road', above: !!cfg.above, ask: lc(ask), at: 0, seen: {}, lit: [] };
     if (items.length) {
       // one picture each when the places would crowd one thing (in, on and behind the same box): A, B, C side by side
@@ -137,7 +151,7 @@
       const s = ctx.s;
       return [{ t: 'btn', k: 'clear', label: 'Start again', ic: 'rotate-ccw', clear: true, run: () => { const n = JSON.parse(ctx.start || 'null'); if (n) Object.keys(n).forEach(k => { if (k !== 'ink') s[k] = n[k]; }); s.all = false; } }];
     },
-    shows(ctx) { const s = ctx.s, out = []; if (s.m === 'spot') s.things.forEach((t, i) => { if (s.seen[i] || !s.hide || (s.all && s.ans.includes(i))) out.push(t.w); }); return out; },
+    shows(ctx) { const s = ctx.s, out = []; if (s.m === 'lr') { if (s.seen[s.ti] || !s.hide || s.all) out.push(s.w); return out; } if (s.m === 'spot') s.things.forEach((t, i) => { if (s.seen[i] || !s.hide || (s.all && s.ans.includes(i))) out.push(t.w); }); return out; },
     steps(ctx) { const p = def.demo(ctx, {}); return p ? p.steps.map(x => ({ say: x.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(), run: x.run })) : []; },
     demo(ctx) { const s0 = JSON.parse(ctx.start || 'null'); return s0 && PLAN[s0.m] ? PLAN[s0.m](s0) : null; },
     draw(ctx) {
@@ -154,6 +168,7 @@
         if (th) { const i = +th.dataset.th; return ctx.act(() => { s.seen[i] = !s.seen[i]; s.pick = i; }); }
         if (sp && s.things.length === 1) return ctx.act(() => { s.things[0].w = sp.dataset.sp; s.seen = {}; });
       }
+      if (s.m === 'lr' && th) { const i = +th.dataset.th; if (i === s.ti) return ctx.act(() => { s.seen[i] = !s.seen[i]; }); return; }
       if (s.m === 'path' && pl) return ctx.act(() => { s.at = +pl.dataset.pl; s.seen[s.at] = true; });
       if (s.m === 'row' && th) return ctx.act(() => { s.names.reverse(); });
     },
@@ -176,6 +191,24 @@
 
   /* ---------------- drawing */
   const DRAW = {
+    lr(ctx, s) {
+      const n = s.row.length, z = n > 2 ? 150 : 180, gap = (W - 120 - n * z) / Math.max(1, n - 1), TOP = 330;
+      let g = `<rect x="0" y="0" width="${W}" height="${H}" fill="#eef6fd"/><rect x="0" y="${FLOOR + 20}" width="${W}" height="${H - FLOOR - 20}" fill="#e9dfcf"/>`;
+      g += `<rect x="40" y="${TOP}" width="${W - 80}" height="22" rx="6" fill="#c98a4a" ${SW}/><rect x="70" y="${TOP + 22}" width="20" height="${FLOOR + 20 - TOP - 22}" fill="#c98a4a" ${SW}/><rect x="${W - 90}" y="${TOP + 22}" width="20" height="${FLOOR + 20 - TOP - 22}" fill="#c98a4a" ${SW}/>`;
+      const show = ctx.mode === 'show', on = s.seen[s.ti] || !s.hide || s.all;
+      s.row.forEach((k, i) => {
+        const x = 60 + i * (z + gap), y = TOP - z - 4, lit = s.lit.includes(i), me = i === s.ti, A = me && (s.all || (show && s.seen[i]));
+        g += `<g data-th="${i}"><rect class="w2-hit" x="${x - 8}" y="${y - 8}" width="${z + 16}" height="${z + 16}" rx="18" fill="${lit ? C_Y : 'transparent'}" stroke="${A ? BLUE : lit ? C_YB : 'none'}" stroke-width="${A ? 6 : 3}"/>${pic(k, x, y, z)}</g>`;
+        g += `<text x="${x + z / 2}" y="${TOP + 56}" text-anchor="middle" font-size="24" font-weight="800" fill="${INK}" pointer-events="none">${esc(k)}</text>`;
+      });
+      // left and right arrows under the table (the class's left), the left hand in the corner
+      const ly = FLOOR + 56, lw = s.w === 'left' && on, rw = s.w === 'right' && on;
+      const arr = (x0, x1, c, t) => `<path d="M${x0} ${ly} H${x1} m0 0 ${x1 < x0 ? 'l18 -14 m-18 14 l18 14' : 'l-18 -14 m18 14 l-18 14'}" stroke="${c}" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="${(x0 + x1) / 2}" y="${ly - 14}" text-anchor="middle" font-size="28" font-weight="800" fill="${c}">${t}</text>`;
+      if (s.w !== 'between') g += `<g pointer-events="none">${arr(W / 2 - 30, 140, lw ? BLUE : GREY, 'left')}${arr(W / 2 + 30, W - 140, rw ? BLUE : GREY, 'right')}</g>`;
+      if (s.w !== 'between' && (s.lit.includes('hand') || on)) g += `<g pointer-events="none"><text x="22" y="70" font-size="54">✋</text><text x="18" y="102" font-size="20" font-weight="800" fill="${INK}">your left hand</text></g>`;
+      if (on) { const x = 60 + s.ti * (z + gap) + z / 2; g += `<g pointer-events="none"><rect x="${x - 80}" y="${TOP - z - 66}" width="160" height="44" rx="12" fill="#fff" stroke="${s.all || show ? BLUE : '#b9c2cc'}" stroke-width="${s.all || show ? 4 : 2.5}"/><text x="${x}" y="${TOP - z - 34}" text-anchor="middle" font-size="26" font-weight="800" fill="${s.all || show ? BLUE : INK}">${esc(s.w)}</text></g>`; }
+      return g;
+    },
     spot(ctx, s) {
       const RS = refsOf(s), Rof = t => RS[t.r];
       let g = `<rect x="0" y="0" width="${W}" height="${FLOOR}" fill="#eef6fd"/><rect x="0" y="${FLOOR}" width="${W}" height="${H - FLOOR}" fill="#e9dfcf"/>`;
@@ -235,6 +268,17 @@
   const EQ = TK.EQ;
   const WHY = { between: 'It is in the middle of them.', on: 'It sits on the top.', under: 'It is lower, below the top.', below: 'It is lower down.', in: 'It is inside.', 'next to': 'It is beside it.', 'in front of': 'It is closer to us.', behind: 'It is at the back, half hidden.', above: 'It is higher up, not touching.' };
   const PLAN = {
+    lr(s) {
+      if (s.ans < 0) return null;
+      const t = s.t, w = s.w, ref = w === 'between' ? `${the(s.refs[0])} and ${the(s.refs[1])}` : the(s.refs[0]), ph = w === 'between' ? 'between' : `on the ${w} of`;
+      const steps = [{ say: `Find ${ref}.`, run: S => { S.lit = S.row.map((_, i) => i).filter(i => i !== S.ti); } }];
+      steps.push(w === 'between' ? { say: `Look at ${the(t)}. There is one thing on each side.`, run: S => { S.lit = [S.ti]; } }
+        : { say: `Hold up your left hand. It makes an L. That side is left.`, run: S => { S.lit = ['hand']; } });
+      const why = w === 'between' ? 'It is in the middle of them.' : w === 'left' ? `${cap(the(t))} is on the same side as your left hand.` : `${cap(the(t))} is on the side of your right hand.`;
+      steps.push({ say: `${cap(the(t))} is ${w === 'between' ? SP('a', 'between') : `on the ${SP('a', w)} of`} ${ref}.` + EQ.end(why, `${cap(the(t))} is ${w === 'between' ? B('between') : `on the ${B(w)} of`} ${ref}.`), run: S => { S.lit = []; S.seen = {}; S.seen[S.ti] = true; } });
+      const eq = d => `<span class="eq-op">${esc(cap(the(t)))} is${w === 'between' ? '' : ' on the'}</span>${EQ.a(w, d)}<span class="eq-op">${w === 'between' ? '' : 'of '}${esc(ref)}.</span>`;
+      return { eq, steps, hint: 'Tap a thing to see the word.', hidden: true };
+    },
     spot(s) {
       if (!s.ans.length) return null;
       const many = s.things.length > 1, ref = t => s.refs[t.r], A = s.ans.map(i => s.things[i]);

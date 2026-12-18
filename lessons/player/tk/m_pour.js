@@ -32,7 +32,14 @@
   const SHP = [['tall', 0.6, 85, 270, ''], ['wide', 1.4, 230, 135, ''], ['bottle', 0.8, 100, 175, 'neck'], ['bucket', 1.2, 190, 215, 'bail'], ['tank', 1.4, 250, 260, 'tap'],
     ['pot', 1.35, 210, 150, 'pot'], ['jug', 1, 150, 215, 'jug'], ['pitcher', 1, 150, 215, 'jug'], ['mug', 0.85, 110, 105, 'mug'], ['cup', 0.85, 110, 105, 'mug'],
     ['big', 1.15, 140, 185, ''], ['small', 0.8, 85, 120, ''], ['glass', 0.85, 95, 150, ''], ['bowl', 1.4, 200, 110, '']];
-  const shp = name => { const n = lc(name); return SHP.find(r => n.includes(r[0])) || ['', 1, 120, 150, '']; };
+  // "big cup" / "small bottle": the container's own shape, drawn bigger or smaller (18 Dec: both drew the same size)
+  const SZ = n => /\b(big|large|giant)\b/.test(n) ? 1.3 : /\b(small|little|tiny)\b/.test(n) ? 0.7 : 1;
+  const shp = name => {
+    const n = lc(name), own = SHP.find(r => r[0] !== 'big' && r[0] !== 'small' && n.includes(r[0]));
+    if (!own) return SHP.find(r => n.includes(r[0])) || ['', 1, 120, 150, ''];
+    const f = SZ(n); return f === 1 ? own : [own[0], own[1] * f, own[2] * f, own[3] * f, own[4]];
+  };
+  const LESS = a => /^(less|least|fewer|fewest|smaller|smallest)$/.test(a);
   const nm = name => { const n = lc(name) || 'glass'; return /^(tall|wide|small|big)$/.test(n) ? n + ' glass' : n; };
   const EXT = { mug: [0, 0.42], jug: [0.18, 0.42], pot: [0.14, 0.14], bail: [0.05, 0.05], tap: [0, 0.1] };
   function cont(o) {
@@ -130,28 +137,34 @@
         steps.push({ say: `The ${esc(N)} is full. It holds ${SP('a', H)} ${esc(pl(U, H))}.` + EQ.end(`We count the ${esc(plw(U))} that fill it.`, echo), run: S => { S.C[0].n = H; } });
         return { eq: d => `<span class="eq-op">The ${esc(N)} holds</span>${EQ.a(H, d)}<span class="eq-op">${esc(pl(U, H))}.</span>`, steps, hint: `Tap the ${U} to ${s0.liquid ? 'pour it in' : 'put it in'}. Count.`, hidden: true };
       }
-      const hs = C.map(c => c.holds), mx = Math.max(...hs);
+      const hs = C.map(c => c.holds), lo = LESS(s0.ask), mx = lo ? Math.min(...hs) : Math.max(...hs);
       if (hs.filter(h => h === mx).length > 1) return null;
-      const ai = hs.indexOf(mx), A = lab(s0, ai), most = n > 2 ? 'the most' : 'more', steps = [];
+      const ai = hs.indexOf(mx), A = lab(s0, ai), most = lo ? (n > 2 ? 'the least' : 'less') : (n > 2 ? 'the most' : 'more'), steps = [];
       C.forEach((c, i) => steps.push({ say: `Fill the ${esc(lab(s0, i))}. Count the ${esc(plw(U))}: ${SP('y', c.holds)}.`, run: S => { S.C[i].n = c.holds; S.lit = [i]; } }));
-      const other = hs.filter((_, i) => i !== ai), cmpS = n === 2 ? `${mx} is more than ${other[0]}.` : `${mx} is the most.`;
-      steps.push({ say: `${cmpS} The ${SP('a', A)} holds ${most}.` + EQ.end(`More ${esc(plw(U))} go in the ${esc(A)}.`, hs.map(h => `${B(h)} ${esc(pl(U, h))}.`).join(' ') + ` The ${B(A)} holds ${most}.`), run: S => { S.lit = []; } });
+      const other = hs.filter((_, i) => i !== ai), cmpS = n === 2 ? `${mx} is ${lo ? 'less' : 'more'} than ${other[0]}.` : `${mx} is the ${lo ? 'least' : 'most'}.`;
+      steps.push({ say: `${cmpS} The ${SP('a', A)} holds ${most}.` + EQ.end(lo ? `Fewer ${esc(plw(U))} fill the ${esc(A)}.` : `More ${esc(plw(U))} go in the ${esc(A)}.`, hs.map(h => `${B(h)} ${esc(pl(U, h))}.`).join(' ') + ` The ${B(A)} holds ${most}.`), run: S => { S.lit = []; } });
       return { eq: d => `<span class="eq-op">Which holds ${most}?</span>${EQ.a(A, d)}`, steps, hint: `Tap a container. Then tap the ${U}.`, hidden: true };
     }
     const L = layout(s0), ask = s0.ask;
     // no ask, two different containers, one full and one empty: pour one into the other (which holds more?)
     const pair = !ask && n === 2 && !allSame(s0) && C.some(c => word(c.lv) === 'full') && C.some(c => word(c.lv) === 'empty');
-    if (ask === 'more' || ask === 'most' || pair) {
+    const lo = LESS(ask);
+    const fa = C.findIndex(c => word(c.lv) === 'full'), fb = C.findIndex((c, i) => i !== fa && word(c.lv) === 'empty');
+    // "less" with the same glasses and no full/empty pair: which has less water (below)
+    if ((ask === 'more' || ask === 'most' || lo || pair) && !(lo && allSame(s0) && (n !== 2 || fa < 0 || fb < 0))) {
       if (n !== 2) return null;
-      const a = C.findIndex(c => word(c.lv) === 'full'), b = C.findIndex((c, i) => i !== a && word(c.lv) === 'empty');
+      const a = fa, b = fb;
       if (a < 0 || b < 0) return null;
       const ca = capOf(L, a), cb = capOf(L, b); if (Math.abs(ca - cb) < 1) return null;
-      const An = lab(s0, a), Bn = lab(s0, b), big = cb > ca ? Bn : An, steps = [];
+      const An = lab(s0, a), Bn = lab(s0, b), big = lo ? (cb > ca ? An : Bn) : (cb > ca ? Bn : An), steps = [];
       steps.push({ say: `The ${esc(An)} is full. The ${esc(Bn)} is empty.`, run: S => { S.lit = [a]; } });
       steps.push({ say: `Pour the ${esc(An)} into the ${esc(Bn)}.`, run: S => { pourAB(S, a, b); S.lit = []; S.arrow = [a, b]; } });
-      if (cb > ca) steps.push({ say: `The ${esc(Bn)} is not full. The ${SP('a', Bn)} holds more.` + EQ.end(`The ${esc(An)}'s water fits. The ${esc(Bn)} still has room.`, `Room left in the ${esc(Bn)}. The ${B(Bn)} holds more.`), run: S => { S.arrow = null; } });
+      if (lo) {
+        if (cb > ca) steps.push({ say: `The ${esc(Bn)} is not full. The ${SP('a', An)} holds less.` + EQ.end(`All the ${esc(An)}'s water fits, with room left over.`, `Room left in the ${esc(Bn)}. The ${B(An)} holds less.`), run: S => { S.arrow = null; } });
+        else steps.push({ say: `The ${esc(Bn)} is full. Water is left in the ${esc(An)}. The ${SP('a', Bn)} holds less.` + EQ.end(`Not all the water fits in the ${esc(Bn)}.`, `Water is left over. The ${B(Bn)} holds less.`), run: S => { S.arrow = null; } });
+      } else if (cb > ca) steps.push({ say: `The ${esc(Bn)} is not full. The ${SP('a', Bn)} holds more.` + EQ.end(`The ${esc(An)}'s water fits. The ${esc(Bn)} still has room.`, `Room left in the ${esc(Bn)}. The ${B(Bn)} holds more.`), run: S => { S.arrow = null; } });
       else steps.push({ say: `The ${esc(Bn)} is full. Water is left in the ${esc(An)}. The ${SP('a', An)} holds more.` + EQ.end(`Not all the water fits in the ${esc(Bn)}.`, `Water is left over. The ${B(An)} holds more.`), run: S => { S.arrow = null; } });
-      return { eq: d => `<span class="eq-op">Which holds more?</span>${EQ.a(big, d)}`, steps, hint: 'Drag one container onto the other to pour.', hidden: true };
+      return { eq: d => `<span class="eq-op">Which holds ${lo ? 'less' : 'more'}?</span>${EQ.a(big, d)}`, steps, hint: 'Drag one container onto the other to pour.', hidden: true };
     }
     if (ask === 'full' || ask === 'empty') {
       if (n === 1) {
@@ -170,10 +183,11 @@
     }
     // no ask: the same containers with different water: which has more water?
     if (n < 2 || !allSame(s0)) return null;
-    const lv = C.map(c => c.lv), mx = Math.max(...lv); if (lv.filter(v => Math.abs(v - mx) < 0.02).length > 1) return null;
-    const i = lv.indexOf(mx), A = lab(s0, i), N = C[0].name, more = n > 2 ? 'the most' : 'more';
+    const lv = C.map(c => c.lv), mx = lo ? Math.min(...lv) : Math.max(...lv); if (lv.filter(v => Math.abs(v - mx) < 0.02).length > 1) return null;
+    const i = lv.indexOf(mx), A = lab(s0, i), N = C[0].name, more = lo ? (n > 2 ? 'the least' : 'less') : (n > 2 ? 'the most' : 'more');
+    const hi = lo ? (n > 2 ? 'lowest' : 'lower') : (n > 2 ? 'highest' : 'higher');
     const steps = [{ say: `The ${esc(plw(N))} are the same size. Look at the water.`, run: S => { S.lit = S.C.map((_, k) => k); } },
-      { say: `The water is ${n > 2 ? 'highest' : 'higher'} in the ${SP('a', A)}. It has ${more} water.` + EQ.end(`Same size ${esc(plw(N))}: higher water means more.`, `Same ${esc(plw(N))}. Higher water. ${cap1(more)} water.`), run: S => { S.lit = []; } }];
+      { say: `The water is ${hi} in the ${SP('a', A)}. It has ${more} water.` + EQ.end(`Same size ${esc(plw(N))}: ${lo ? 'lower water means less' : 'higher water means more'}.`, `Same ${esc(plw(N))}. ${cap1(lo ? 'lower' : 'higher')} water. ${cap1(more)} water.`), run: S => { S.lit = []; } }];
     return { eq: d => `<span class="eq-op">Which ${esc(N)} has ${more} water?</span>${EQ.a(A, d)}`, steps, hint: 'Drag one onto another to pour. Tap the one you pick.', hidden: true };
   }
   const cap1 = w => w.charAt(0).toUpperCase() + w.slice(1);
