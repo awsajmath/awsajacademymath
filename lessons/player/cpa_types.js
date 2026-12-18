@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -2913,6 +2913,322 @@
     }
     return null;
   } });
+
+  /* ---------------------------------------------------------------- convert-units: convert lengths, masses and capacities, metric and customary (G2-G5)
+     Follows the cards: N meter sticks (1 kg bags, 1 L bottles, 1 cm rods, cards of 1,000 m, foot rulers ...) laid out and
+     counted in 100s (1,000s, 12s ...); a bar of N parts with the small unit in each part; small to big: groups of the
+     factor, or a double number line (the big unit on top, the small one below) with the answer an empty box; mixed units
+     (2 km 400 m) as a bar 1,000 | 1,000 | 400; partition (316 cm) into the hundreds and the rest; 1/2 or 1/4 of a unit as a
+     bar in equal parts; "650 g + ? = 1 kg" as a bar of 1,000 with the gap; metric to customary (1 inch ≈ 2.5 cm,
+     5 miles ≈ 8 km) on a double number line, or a table with × k for big steps. G4-G5 decimals (3.5 m, 47,500 mm) and big
+     numbers use the powers-of-10 place value chart (each digit moves 2 places). No step or picture gives the answer.
+     Time (time-durations) and money (count-money) are not read here; stories, true or false, compare and claims are left out. */
+  const CU_UNITS = [   // id, word pattern, label in pictures and steps (metric) or [singular, plural] (customary)
+    ['mm', 'mm|millimet(?:er|re)s?'], ['cm', 'cm|centimet(?:er|re)s?'], ['km', 'km|kilomet(?:er|re)s?'], ['m', 'm|met(?:er|re)s?'],
+    ['kg', 'kg|kilograms?'], ['g', 'g|grams?'], ['mL', 'm[lL]|millilit(?:er|re)s?'], ['L', 'L|lit(?:er|re)s?'],
+    ['inch', 'inch(?:es)?'], ['foot', 'foot|feet|ft'], ['yard', 'yards?|yd'], ['mile', 'miles?'],
+    ['oz', 'ounces?|oz'], ['lb', 'pounds?|lbs?'], ['ton', 'tons?'], ['cup', 'cups?'], ['pint', 'pints?'], ['quart', 'quarts?'], ['gallon', 'gallons?']];
+  const CU_RX = CU_UNITS.map(u => u[1]).join('|');
+  const cuId = w => { for (const [id, p] of CU_UNITS) if (new RegExp(`^(?:${p})$`, id === 'L' || id === 'm' || id === 'g' ? '' : 'i').test(w)) return id; return null; };
+  const CU_WORD = { mm: 'millimeters', cm: 'centimeters', m: 'meters', km: 'kilometers', g: 'grams', kg: 'kilograms', mL: 'milliliters', L: 'liters', inch: 'inches', foot: 'feet', yard: 'yards', mile: 'miles', oz: 'ounces', lb: 'pounds', ton: 'tons', cup: 'cups', pint: 'pints', quart: 'quarts', gallon: 'gallons' };
+  const CU_ONE = { inch: 'inch', foot: 'foot', yard: 'yard', mile: 'mile', oz: 'ounce', lb: 'pound', ton: 'ton', cup: 'cup', pint: 'pint', quart: 'quart', gallon: 'gallon' };
+  const CU_METRIC = new Set(['mm', 'cm', 'm', 'km', 'g', 'kg', 'mL', 'L']);
+  const CU_F = { 'km>m': 1000, 'm>cm': 100, 'cm>mm': 10, 'm>mm': 1000, 'kg>g': 1000, 'L>mL': 1000, 'foot>inch': 12, 'yard>foot': 3, 'yard>inch': 36, 'mile>foot': 5280, 'mile>yard': 1760, 'lb>oz': 16, 'ton>lb': 2000, 'gallon>quart': 4, 'quart>pint': 2, 'pint>cup': 2, 'gallon>pint': 8, 'gallon>cup': 16, 'quart>cup': 4 };
+  const CU_APX = { 'inch>cm': [1, 2.5], 'kg>lb': [1, 2.2], 'mile>km': [5, 8] };   // 1 inch ≈ 2.5 cm, 5 miles ≈ 8 km (the cards' facts; a given fact in the words wins)
+  // what you hold for 1 big unit: [name, plural, shape]
+  const CU_OBJ = { m: ['meter stick', 'meter sticks', 'stick'], cm: ['rod', 'rods', 'rod', 1], km: ['card', 'cards', 'card', 1], kg: ['bag', 'bags', 'bag', 1], L: ['bottle', 'bottles', 'bottle', 1],
+    foot: ['foot ruler', 'foot rulers', 'stick'], yard: ['yardstick', 'yardsticks', 'stick'], mile: ['card', 'cards', 'card', 1], lb: ['bag', 'bags', 'bag', 1], ton: ['card', 'cards', 'card', 1],
+    gallon: ['gallon jug', 'gallon jugs', 'bottle'], quart: ['quart jug', 'quart jugs', 'bottle'], pint: ['pint jug', 'pint jugs', 'bottle'] };   // [one, many, shape, says "of 1 kg"]
+  const cuNum = s => { s = String(s).trim(); const f = /^(\d+)\/(\d+)$/.exec(s); if (f) return +f[1] / +f[2]; return parseFloat(s.replace(/,/g, '')); };
+  const cuFmt = v => { const r = Math.round(v * 1000) / 1000; return Number.isInteger(r) ? fmt(r) : r.toLocaleString('en-US', { maximumFractionDigits: 3 }); };
+  const cuLab = (v, u) => CU_METRIC.has(u) ? `${cuFmt(v)}\u00a0${u}` : `${cuFmt(v)}\u00a0${v === 1 ? CU_ONE[u] : CU_WORD[u]}`;
+  const cuU = (u, v) => CU_METRIC.has(u) ? u : v === 1 ? CU_ONE[u] : CU_WORD[u];   // the unit as the steps say it
+  const cuRel = (a, b) => CU_F[`${a}>${b}`] ? { big: a, small: b, F: CU_F[`${a}>${b}`] } : CU_F[`${b}>${a}`] ? { big: b, small: a, F: CU_F[`${b}>${a}`] } : null;
+  // one unit object: a ruler stick, a rod, a card, a bag or a bottle, w x h at (x, y), with its two labels
+  function cuObj(shape, x, y, w, h, top, low, o) {
+    o = o || {}; const dash = o.dash ? ' stroke-dasharray="7 5"' : '', fill = o.dash ? '#fff' : o.fill || '#FFF3D6', st = o.dash ? MUTE : INK; let s = '';
+    if (shape === 'bag') s += `<path d="M${x + w * .18} ${y + 10}Q${x + w / 2} ${y - 4} ${x + w * .82} ${y + 10}L${x + w} ${y + h}L${x} ${y + h}Z" fill="${o.dash ? '#fff' : '#F3E3C3'}" stroke="${st}" stroke-width="2.2"${dash}/>`;
+    else if (shape === 'bottle') s += `<path d="M${x + w * .36} ${y}h${w * .28}v${h * .16}l${w * .3} ${h * .14}v${h * .7}h${-w * .88}v${-h * .7}l${w * .3} ${-h * .14}z" fill="${o.dash ? '#fff' : '#DCEBFA'}" stroke="${st}" stroke-width="2.2"${dash}/>`;
+    else { s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${shape === 'card' ? 8 : 3}" fill="${shape === 'card' ? (o.dash ? '#fff' : '#E8F0FB') : fill}" stroke="${st}" stroke-width="2.2"${dash}/>`;
+      if ((shape === 'stick' || shape === 'rod') && !o.dash) for (let k = 1; k < 10; k++) s += `<line x1="${x + k * w / 10}" x2="${x + k * w / 10}" y1="${y}" y2="${y + (k === 5 ? 12 : 7)}" stroke="${INK}" stroke-width="1.3"/>`; }
+    const ty = shape === 'bag' || shape === 'bottle' ? y + h * .62 : y + h / 2 + 1;
+    if (top) s += txt(x + w / 2, ty, top, { size: o.fs || 17, fill: o.dash ? MUTE : INK });
+    if (low != null) s += txt(x + w / 2, y + h + 18, low, { size: o.fs2 || 15, w: 600, fill: o.dash ? MUTE : '#5F6B7A' });
+    return s;
+  }
+  // a row of n objects for 1 big unit each (o.extra: a last smaller piece {top, low, frac}; o.totals: [labels] under each, '' = empty box; o.dashFrom)
+  function cuObjs(n, big, small, F, o) {
+    o = o || {}; const [, , shape] = CU_OBJ[big] || ['', '', 'card'], long = shape === 'stick' || shape === 'card';
+    const all = n + (o.extra ? 1 : 0), per = long ? Math.min(all, 4) : Math.min(all, 6), w = long ? (per <= 3 ? 150 : 128) : shape === 'rod' ? 92 : 84, h = long ? 46 : shape === 'rod' ? 34 : 78, gx = long ? 8 : 16;
+    const rows = Math.ceil(all / per), rh = h + (o.totals ? 84 : 40), W = Math.max(300, 20 + per * (w + gx)), H = 18 + rows * rh;
+    let s = '';
+    for (let i = 0; i < all; i++) { const r = Math.floor(i / per), c = i % per, x = 10 + c * (w + gx), y = 14 + r * rh, ex = o.extra && i === n;
+      const ww = ex ? Math.max(56, w * Math.min(1, o.extra.frac || .5)) : w;
+      s += cuObj(shape, x, y, ww, h, ex ? o.extra.top : cuLab(1, big), ex ? o.extra.low : o.ask ? `? ${cuU(small, 2)}` : cuLab(F, small), { dash: o.dashFrom != null && i >= o.dashFrom, fill: ex ? '#FDECEC' : null, fs: Math.max(11, Math.min(17, Math.floor((ww - (shape === 'bag' ? 22 : 10)) / (0.6 * String(ex ? o.extra.top : cuLab(1, big)).length)))) });
+      if (o.totals && i < o.totals.length) { const v = o.totals[i], need = Math.max(76, String(v).length * 13 + 22), bw = Math.min(need, w + gx - 6), tfs = need > bw ? 15 : 18, bx = x + ww / 2 - bw / 2, by = y + h + 32;
+        s += `<rect x="${bx}" y="${by}" width="${bw}" height="38" rx="6" fill="#fff" stroke="${v ? GOLD : INK}" stroke-width="${v ? 2.8 : 2.2}"${v ? '' : ' stroke-dasharray="6 4"'}/>`;
+        if (v) s += txt(x + ww / 2, by + 20, v, { size: tfs, fill: '#6E4300' }); } }
+    return svg(W, H, s);
+  }
+  // a bar in parts: parts [{lab, w, shade, dash, q}] (w: share of the width), o.top: the bracket label over the whole ('' none), o.under: [label | '' box | null] under each part
+  function cuBar(parts, o) {
+    o = o || {}; const W = 600, x0 = 20, BW = W - 40, y = o.top ? 70 : 20, bh = 60, tw = parts.reduce((a, p) => a + (p.w || 1), 0); let s = '', x = x0;
+    if (o.top) s += `<path d="M${x0} ${y - 10}V${y - 26}H${x0 + BW}V${y - 10}" fill="none" stroke="${INK}" stroke-width="2.2"/>` + txt(x0 + BW / 2, y - 44, o.top, { size: 21, fill: o.top.startsWith('?') ? '#6E4300' : INK });
+    parts.forEach((p, i) => { const w = BW * (p.w || 1) / tw;
+      s += `<rect x="${x}" y="${y}" width="${w}" height="${bh}" fill="${p.shade ? '#FFE08A' : p.dash ? '#fff' : p.fill || '#E8F0FB'}" stroke="${p.dash ? MUTE : INK}" stroke-width="2.4"${p.dash ? ' stroke-dasharray="7 5"' : ''}/>`;
+      const fsz = Math.min(20, Math.max(11, (w - 8) / (0.6 * Math.max(3, String(p.lab || '').length))));
+      if (p.lab) s += txt(x + w / 2, y + bh / 2 + 1, p.lab, { size: fsz, fill: p.q ? '#6E4300' : INK });
+      if (o.under && o.under[i] != null) { const v = o.under[i], bw = Math.max(Math.min(w - 6, 90), 54);
+        s += `<rect x="${x + w / 2 - bw / 2}" y="${y + bh + 12}" width="${bw}" height="36" rx="6" fill="#fff" stroke="${v ? GOLD : INK}" stroke-width="2.4"${v ? '' : ' stroke-dasharray="6 4"'}/>`;
+        if (v) s += txt(x + w / 2, y + bh + 31, v, { size: Math.min(18, fsz), fill: '#6E4300' }); }
+      x += w; });
+    return svg(W, y + bh + (o.under ? 60 : 16), s);
+  }
+  // a double number line: n + 1 ticks, top[i] / bot[i] labels (null: none, '': an empty box), units at the left; o.jump: a gold arc on the top line from 0 to that tick
+  function cuDNL(n, top, bot, uT, uB, o) {
+    o = o || {}; const W = 620, x0 = 96, x1 = W - 52, X = i => x0 + (x1 - x0) * i / n, yT = 70, yB = 150; let s = defs;
+    s += txt(x0 - 22, yT, uT, { size: 18, anchor: 'end', fill: BLUE }) + txt(x0 - 22, yB, uB, { size: 18, anchor: 'end', fill: RED });
+    s += `<line x1="${x0}" x2="${x1 + 14}" y1="${yT}" y2="${yT}" stroke="${INK}" stroke-width="3"/><line x1="${x0}" x2="${x1 + 14}" y1="${yB}" y2="${yB}" stroke="${INK}" stroke-width="3"/>`;
+    const fs = n > 10 ? 14 : n > 6 ? 16 : 19;
+    for (let i = 0; i <= n; i++) { const x = X(i);
+      s += `<line x1="${x}" x2="${x}" y1="${yT - 9}" y2="${yT + 9}" stroke="${INK}" stroke-width="2"/><line x1="${x}" x2="${x}" y1="${yB - 9}" y2="${yB + 9}" stroke="${INK}" stroke-width="2"/>`;
+      [[top[i], yT - 26, BLUE], [bot[i], yB + 28, RED]].forEach(([v, y, c]) => {
+        if (v === '') s += `<rect x="${x - 30}" y="${y - 17}" width="60" height="34" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>`;
+        else if (v != null) s += txt(x, y, v, { size: fs, fill: c }); }); }
+    if (o.jump) s += `<path d="M${X(0)} ${yT - 44}Q${(X(0) + X(o.jump)) / 2} ${yT - 74} ${X(o.jump)} ${yT - 44}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>`;
+    return svgV(W, o.jump ? -12 : 20, o.jump ? 222 : 186, s);
+  }
+  // a two-row table: [a1, b1] → [a2, b2] with a × k arrow on each side; null b2 = empty box
+  function cuTable(a1, b1, a2, b2, uA, uB, kl) {
+    const W = 520, cx = [150, 370], y1 = 70, y2 = 170; let s = defs;
+    s += txt(cx[0], 24, uA, { size: 19, fill: BLUE }) + txt(cx[1], 24, uB, { size: 19, fill: RED });
+    [[a1, b1, y1], [a2, b2, y2]].forEach(([a, b, y]) => { s += box(cx[0], y, a, BLUE, 24);
+      s += b == null ? `<rect x="${cx[1] - 44}" y="${y - 24}" width="88" height="48" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` : box(cx[1], y, b, RED, 24); });
+    s += `<path d="M${cx[0] - 70} ${y1 + 6}Q${cx[0] - 112} ${(y1 + y2) / 2} ${cx[0] - 70} ${y2 - 6}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + txt(cx[0] - 118, (y1 + y2) / 2, kl, { size: 19, fill: '#6E4300', anchor: 'end' });
+    s += `<path d="M${cx[1] + 70} ${y1 + 6}Q${cx[1] + 112} ${(y1 + y2) / 2} ${cx[1] + 70} ${y2 - 6}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + txt(cx[1] + 118, (y1 + y2) / 2, kl, { size: 19, fill: '#6E4300', anchor: 'start' });
+    return svg(W + 20, 210, s);
+  }
+  // a measuring jug (or scale bowl) for 1 big unit with A small units in it
+  function cuJug(A, F, small, big) {
+    const W = 360, x = 110, y = 20, w = 140, h = 220, lev = y + h - h * A / F; let s = '';
+    s += `<rect x="${x}" y="${lev}" width="${w}" height="${y + h - lev}" fill="#BBDDF7"/>`;
+    s += `<path d="M${x} ${y}V${y + h}H${x + w}V${y}" fill="none" stroke="${INK}" stroke-width="3"/>`;
+    for (let k = 1; k <= 10; k++) { const yy = y + h - h * k / 10; s += `<line x1="${x}" x2="${x + (k % 5 ? 16 : 28)}" y1="${yy}" y2="${yy}" stroke="${INK}" stroke-width="1.6"/>`;
+      if (k === 10) s += txt(x - 10, yy, cuLab(1, big), { size: 16, anchor: 'end' }); }
+    s += `<line x1="${x - 6}" x2="${x + w + 6}" y1="${lev}" y2="${lev}" stroke="${RED}" stroke-width="2.6"/>` + txt(x + w + 12, lev, cuLab(A, small), { size: 17, anchor: 'start', fill: RED });
+    return svg(W + 40, y + h + 20, s);
+  }
+
+  T.push({ id: 'convert-units', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase().replace(/^G/, ''); if (!/^[2-5]$/.test(G)) return null;
+    const lid = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-');
+    const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
+    if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
+    t = t.replace(/^[★\s]+/, '').replace(/\s+/g, ' ').replace(/\bis about\b/gi, '≈').replace(/\s*≈\s*/g, ' ≈ ');
+    t = t.replace(/\bSay: big to small, multiply\. Small to big, divide\. ?/, '');   // a chant, not a problem
+    t = t.replace(/:\s*[\d,.]+\s*,\s*[\d,.]+\s*,?\s*or\s*[\d,.]+\s*\?/g, '.');   // "1 m = cm: 10, 100 or 1,000?" (the choices are not numbers to read)
+    if (/true|false|\bsays?\b|correct|explain|wrong|mistake|\bcircle\b|compare|[<>]|greater|greatest|\bless\b|least|longer|shorter|heavier|lighter|farther|taller|\bwhich\b|\bwho\b|\border\b|estimate|measure|perimeter|\barea\b|speed|per hour|recipe|how far|how long|\bleft\b|in all|total|altogether|\bbuys?\b|\bcuts?\b|\bpours?\b|\blaps?\b|\bdraw\b|interval|\bmore than|\bminutes?\b|\bhours?\b|\bdays?\b|dirham|riyal|\bdh\b|\bQR\b|[+−-]\s*\d|\d\s*[+−]|\bunder\b/i.test(t) || /\buses?\b/.test(t)) {
+      if (!/^(?:[A-Z][^.]*\. )?(?:[\d,]+ (?:mL|g|m|cm|mm|ml)) \+ (?:mL|g|m|cm|mm|ml) = 1 (?:L|kg|m|cm|km)\b/.test(t.replace(/^Complete\. /, ''))) return null; }
+    const N = '(\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?|\\d+\\/\\d+)', U = `(${CU_RX})`, B = '(?![\\w\\u00b2])';
+    const NX = `(?! ?\\d[\\d,.]* ?(?:${CU_RX})${B}(?! ?[=≈]))`;   // the answer unit, not "= m 45 cm" (a next problem "3 km = m" may follow)
+    let w = ' ' + t + ' ';
+    const tasks = [], given = {}, blank = (m) => { w = w.slice(0, m.index) + ' '.repeat(m[0].length) + w.slice(m.index + m[0].length); };
+    const each = (rx, fn) => { let m; const re = new RegExp(rx, 'g'); const found = []; while ((m = re.exec(w))) found.push(m); found.forEach(m0 => { if (fn(m0) !== false) blank(m0); }); };
+    // given facts: "1 foot = 12 inches", "1 inch ≈ 2.5 cm", "5 miles ≈ 8 km", "Each bar is 1 m"
+    each(`(?<![\\d.,/])${N} ${U}${B} (=|≈) ${N} ${U}${B}`, m => { const a = cuNum(m[1]), b = cuNum(m[4]), u1 = cuId(m[2]), u2 = cuId(m[5]); if (!u1 || !u2) return false;
+      if (m[3] === '≈') { given[`${u1}>${u2}`] = [a, b]; return; }
+      const r = cuRel(u1, u2); if (!r) return false; if (a !== 1 && b !== 1) return false; given.f = given.f || []; given.f.push(m[0]); });
+    each(`\\b[Ee]ach (?:bar|part|rod|stick|card|step) is 1 ${U}${B}`, m => !!cuId(m[1]));
+    // scaffolds the card prints: "2 × 16 =", "1,000 ÷ 4 ="
+    const scaf = []; each(`(?<![\\d.,])${N} ([×÷]) ${N} =`, m => { scaf.push([cuNum(m[1]), m[2], cuNum(m[3])]); });
+    const add = (o, idx) => { if (!o) return false; const k = [o.kind, o.a, o.b, o.u1, o.u2, o.u3].join('|'); if (!tasks.some(x => x.key === k)) tasks.push(Object.assign(o, { key: k, idx })); };
+    // mixed to small: "2 km 400 m = m"
+    each(`(?<![\\d.,/])${N} ${U}${B} (?:and )?${N} ${U}${B} = ${U}${B}${NX}`, m => { const u1 = cuId(m[2]), u2 = cuId(m[4]), u3 = cuId(m[5]), r = cuRel(u1, u2);
+      if (!r || r.big !== u1 || u3 !== u2) return false; return add({ kind: 'm2s', a: cuNum(m[1]), b: cuNum(m[3]), u1, u2, F: r.F }, m.index); });
+    // small to mixed: "316 cm = m cm", "63 mm = cm and mm"
+    each(`(?<![\\d.,/])${N} ${U}${B} = ${U}${B} (?:and )?${U}${B}${NX}`, m => { const u1 = cuId(m[2]), u2 = cuId(m[3]), u3 = cuId(m[4]), r = cuRel(u1, u2);
+      if (!r || r.big !== u2 || u3 !== u1) return false; return add({ kind: 's2m', a: cuNum(m[1]), u1, u2, F: r.F }, m.index); });
+    // a fraction of a unit: "1/4 L = mL", "1 half of a liter = mL"
+    each(`(?<![\\d.,/])(\\d\\/\\d|1 half of an?|half of an?) ${U}${B} = ${U}${B}${NX}`, m => { const u1 = cuId(m[2]), u2 = cuId(m[3]), r = cuRel(u1, u2), fr = /\//.test(m[1]) ? m[1].split('/').map(Number) : [1, 2];
+      if (!r || r.big !== u1 || ![2, 4].includes(fr[1]) || fr[0] >= fr[1]) return false; return add({ kind: 'frac', a: fr[0] / fr[1], n: fr[0], d: fr[1], u1, u2, F: r.F }, m.index); });
+    // to 1 big unit: "750 mL + mL = 1 L"
+    each(`(?<![\\d.,/])${N} ${U}${B} \\+ ${U}${B} = 1 ${U}${B}`, m => { const u1 = cuId(m[2]), u2 = cuId(m[3]), u3 = cuId(m[4]), r = cuRel(u1, u3);
+      if (!r || u1 !== u2 || r.small !== u1 || cuNum(m[1]) >= r.F) return false; return add({ kind: 'one', a: cuNum(m[1]), u1, u2: u3, F: r.F }, m.index); });
+    // the plain form: "3 m = cm", "15 miles ≈ km"
+    each(`(?<![\\d.,/])${N} ${U}${B} (=|≈) ${U}${B}${NX}`, m => { const u1 = cuId(m[2]), u2 = cuId(m[4]); if (!u1 || !u2) return false; return add(cuTask(cuNum(m[1]), u1, u2, m[3] === '≈', given), m.index); });
+    // the big unit missing: "km = 8,000 m", "cm = 1 m"
+    each(`(?<![\\d,/] ?)(?<!\\d\\. ?)(?<=[\\s.:])${U}${B} = ${N} ${U}${B}`, m => { const u1 = cuId(m[1]), u2 = cuId(m[3]); if (!u1 || !u2) return false; return add(cuTask(cuNum(m[2]), u2, u1, false, given), m.index); });
+    // in words: "Convert 3 quarts to pints.", "Find 4 cm in mm.", "Write 3,500 m in km and m."
+    each(`\\b(?:[Cc]onvert|[Ff]ind|[Ww]rite) ${N} ${U}${B} (?:to|in|into) ${U}${B}(?: and ${U}${B})?`, m => { const u1 = cuId(m[2]), u2 = cuId(m[3]), u3 = m[4] ? cuId(m[4]) : null; if (!u1 || !u2) return false;
+      if (u3) { const r = cuRel(u1, u2); if (!r || r.big !== u2 || u3 !== u1) return false; return add({ kind: 's2m', a: cuNum(m[1]), u1, u2, F: r.F }, m.index); }
+      return add(cuTask(cuNum(m[1]), u1, u2, !cuRel(u1, u2), given), m.index); });
+    each(`\\b[Tt]here are ${U}${B} in 1 ${U}${B}`, m => { const u1 = cuId(m[2]), u2 = cuId(m[1]); if (!u1 || !u2) return false; return add(cuTask(1, u1, u2, false, given), m.index); });
+    each(`\\b(?:[Ff]ind )?[Hh]ow many ${U}${B} (?:are )?in 1 ${U}${B}`, m => { const u1 = cuId(m[2]), u2 = cuId(m[1]); if (!u1 || !u2) return false; return add(cuTask(1, u1, u2, false, given), m.index); });
+    if (!tasks.length) return null;
+    // the same number and unit said again ("Partition 316 cm.", "The road is 3 km long.") is not a new number
+    tasks.forEach(k => { each(`(?<![\\d.,/])${N} ${U}${B}`, m => (cuNum(m[1]) === k.a && cuId(m[2]) === k.u1) || (k.kind === 'm2s' && cuNum(m[1]) === k.b && cuId(m[2]) === k.u2) ? undefined : false); });
+    if (/\d/.test(w)) return null;   // any other number: a story, or a fact this type does not read
+    tasks.sort((p, q) => p.idx - q.idx);
+    if (tasks.length > 4 || tasks.some(k => !k.kind)) return null;
+    for (const s0 of scaf) if (!tasks.some(k => (s0[0] === k.a && (s0[2] === k.F || (k.apx && s0[2] === k.r))) || (s0[1] === '÷' && s0[0] === k.F))) return null;   // a printed step that is not this conversion
+    if (tasks.some(k => k.kind === 'one') && tasks.length > 1) return null;
+    return cuSteps(tasks, t, ctx, G, lid);
+  } });
+  // one task from a number, its unit and the unit asked: big to small, small to big, a fact, or an approximate conversion
+  function cuTask(a, u1, u2, apx, given) {
+    if (!(a > 0) || u1 === u2) return null;
+    const r = cuRel(u1, u2);
+    if (r && !apx) { if (r.big === u1) return { kind: a === 1 ? 'fact' : 'b2s', a, u1, u2, F: r.F };
+      const q = a / r.F; return { kind: 's2b', a, u1, u2, F: r.F, q }; }
+    for (const [k, def] of Object.entries(CU_APX)) { const [p, s] = k.split('>'), g = given[`${p}>${s}`] || given[`${s}>${p}`] && given[`${s}>${p}`].slice().reverse() || def;
+      if (u1 === p && u2 === s) return { kind: 'apx', a, u1, u2, s1: g[0], s2: g[1], fwd: true };
+      if (u1 === s && u2 === p) return { kind: 'apx', a, u1: p, u2: s, s1: g[0], s2: g[1], fwd: false, b: a }; }
+    return null;
+  }
+  function cuSteps(tasks, t, ctx, G, lid) {
+    const quick = ctx.mode === 'quick', k0 = tasks[0], gi = +G;
+    const W = u => CU_WORD[u];
+    const obj = u => CU_OBJ[u] || ['card', 'cards', 'card', 1];
+    const take = (n, u) => { const o = obj(u); return `${n === 1 ? `1 ${o[0]}` : `${n} ${o[1]}`}${o[3] ? ` of ${cuLab(1, u)}` : ''}`; };
+    const chartOK = k => CU_METRIC.has(k.u1) && CU_METRIC.has(k.u2) && [10, 100, 1000].includes(k.F) && gi >= 4;
+    // a task as the problem writes it, with an empty box
+    const say = k => k.kind === 'm2s' ? `${cuLab(k.a, k.u1)} ${cuLab(k.b, k.u2)} = ☐ ${cuU(k.u2, 2)}` : k.kind === 's2m' ? `${cuLab(k.a, k.u1)} = ☐ ${cuU(k.u2, 2)} ☐ ${cuU(k.u1, 2)}`
+      : k.kind === 'frac' ? `${k.n}/${k.d} ${cuU(k.u1, 1)} = ☐ ${cuU(k.u2, 2)}` : k.kind === 'one' ? `${cuLab(k.a, k.u1)} + ☐ = ${cuLab(1, k.u2)}`
+      : k.kind === 'apx' ? (k.fwd ? `${cuLab(k.a, k.u1)} ≈ ☐ ${cuU(k.u2, 2)}` : `${cuLab(k.b, k.u2)} ≈ ☐ ${cuU(k.u1, 2)}`) : `${cuLab(k.a, k.u1)} = ☐ ${cuU(k.u2, 2)}`;
+    // ---- the place value chart (G4-G5 metric decimals and big numbers): the powers-of-10 picture
+    const chart = k => {
+      const big2s = k.kind === 'b2s' || k.kind === 'fact', P = k.F, sh = (big2s ? 1 : -1) * Math.round(Math.log10(P)), d = p10Dig(String(k.a)), rg = p10Range(d, sh); if (!rg) return null;
+      const [lo, hi] = rg, mv = p10Move(d, sh), op = big2s ? '×' : '÷', dir = big2s ? 'left' : 'right', pl = Math.abs(sh) === 1 ? '1 place' : `${Math.abs(sh)} places`;
+      const cnt = {}; Object.keys(d).forEach(q => { if (d[q]) cnt[q] = d[q]; });
+      const newCols = []; Object.keys(cnt).map(Number).forEach(q => { if (!cnt[q + sh]) newCols.push(q + sh); });
+      const big = big2s ? k.u1 : k.u2, small = big2s ? k.u2 : k.u1;
+      const fact = `1 ${cuU(big, 1)} = ${cuLab(P, small)}. ${big2s ? `Big to small: multiply by ${fmt(P)}.` : `Small to big: divide by ${fmt(P)}.`}`;
+      return { make: [{ text: fact },
+        { text: `Make ${cuFmt(k.a)} with place value counters: ${p10Parts(d)}.`, pic: () => p10Chart(hi, lo, { cnt }) },
+        { text: `${big2s ? 'Multiply' : 'Divide'} by ${fmt(P)}. Exchange each counter for one ${fmt(P)} times ${big2s ? 'bigger' : 'smaller'}.`, pic: () => p10Chart(hi, lo, { cnt, arrows: sh, newCols }) },
+        { text: `Count the new counters. That is the number of ${W(k.u2)}.` }],
+        qk: { text: `${fact} Each digit moves ${pl} to the ${dir}.`, pic: () => p10Chart(hi, lo, { digits: d, arrows: sh, boxes: true, label: `${op} ${fmt(P)}`, from: mv.from, bx: p10Bx(d, sh) }) },
+        see: [{ text: fact },
+          { text: `Draw a place value chart. Write ${cuFmt(k.a)}.`, pic: () => p10Chart(hi, lo, { digits: d }) },
+          { text: `${big2s ? 'Multiply' : 'Divide'} by ${fmt(P)}. Each digit moves ${pl} to the ${dir}.`, pic: () => p10Chart(hi, lo, { digits: d, arrows: sh, boxes: true, label: `${op} ${fmt(P)}`, from: mv.from, bx: p10Bx(d, sh) }) }]
+          .concat(mv.zero ? [{ text: 'Write 0 in each empty box.' }] : []) };
+    };
+    // ---- one task's own steps
+    const steps = k => {
+      const up = k.kind === 's2b' || k.kind === 's2m' || k.kind === 'one', big = up ? k.u2 : k.u1, small = up ? k.u1 : k.u2, F = k.F, [o1, oN, shape] = obj(big);
+      if (k.kind === 'b2s') {
+        const whole = Number.isInteger(k.a);
+        if (chartOK(k) && (!whole || k.a > 10 || /convert-metric|ladder/.test(lid + ' ' + t.toLowerCase()))) return chart(k);
+        if (!whole || k.a > 12) return null;
+        const n = k.a, run = [cuLab(F, small)].concat(n > 2 ? [cuLab(2 * F, small)] : []);
+        const make = [{ text: `Take ${take(n, big)}. Each one is ${cuLab(F, small)}.`, pic: () => cuObjs(n, big, small, F) },
+          { text: `Count in ${fmt(F)}s, 1 ${o1} at a time.`, pic: () => cuObjs(n, big, small, F, { totals: run.concat(Array(n - run.length).fill('')) }) }];
+        const dnl = /double number line/i.test(t) && n <= 10, tbl = !dnl && /\btable\b/i.test(t);
+        const tpic = () => cuTable('1', cuFmt(F), fmt(n), null, cuU(big, 2), cuU(small, 2), `× ${fmt(n)}`);
+        const see = tbl ? [{ text: `${cuLab(1, big)} = ${cuLab(F, small)}. ${cuLab(n, big)} is ${cuLab(1, big)} × ${fmt(n)}.`, pic: tpic }, { text: `Do the same to the other side: ${fmt(F)} × ${fmt(n)}.`, pic: tpic }]
+          : dnl ? [{ text: `Draw a double number line: ${W(big)} on top, ${W(small)} below.`, pic: () => cuDNL(n, Array.from({ length: n + 1 }, (_, i) => fmt(i)), [fmt(0), cuFmt(F)].concat(Array(n - 1).fill(null)), cuU(big, 2), cuU(small, 2)) },
+            { text: `Count on in ${fmt(F)}s under 1, 2, 3 ... Stop under ${fmt(n)}.`, pic: () => cuDNL(n, Array.from({ length: n + 1 }, (_, i) => fmt(i)), Array.from({ length: n + 1 }, (_, i) => i === n ? '' : i <= Math.min(2, n - 1) ? cuFmt(i * F) : null), cuU(big, 2), cuU(small, 2)) }]
+          : [{ text: `1 ${cuU(big, 1)} = ${cuLab(F, small)}. Draw a bar of ${n} parts. Write ${cuLab(F, small)} in each part.`, pic: () => cuBar(Array.from({ length: n }, () => ({ lab: cuLab(F, small) })), { top: `? ${cuU(small, 2)}` }) },
+            { text: `Count in ${fmt(F)}s along the bar.`, pic: () => cuBar(Array.from({ length: n }, () => ({ lab: cuLab(F, small) })), { top: `? ${cuU(small, 2)}`, under: run.map(x => x.replace(/\u00a0.*/, '')).concat(Array(n - run.length).fill('')) }) }];
+        return { make, see, qk: { text: `1 ${cuU(big, 1)} = ${cuLab(F, small)}. Count in ${fmt(F)}s ${n} times.`, pic: see[0].pic } };
+      }
+      if (k.kind === 'fact') {
+        const parts = F === 1000 || F === 100 ? 10 : F === 36 ? 3 : F <= 16 ? F : 0, pv = parts ? F / parts : 0; if (!parts) return null;
+        const how = { m: `Look at a meter stick. Count the centimeters in ${small === 'mm' ? '100s' : '10s'}.`, cm: 'Look at 1 cm on a ruler. Count the small marks.', km: 'Walk 1 km: 10 laps of 100 m. Count the meters in 100s.',
+          kg: 'Put 100 g weights on a scale, 1 at a time, until it shows 1 kg. Count in 100s.', L: 'Pour 100 mL cups into a 1 L jug until it is full. Count in 100s.',
+          foot: 'Look at a foot ruler. Count the inch marks.', yard: small === 'foot' ? 'Lay foot rulers along a yardstick. Count them.' : 'Look at a yardstick. Count the inches, 12 in each foot.',
+          lb: 'Put 1 ounce weights on a scale until it shows 1 pound. Count them.', gallon: `Fill ${small}s and pour them into a gallon jug until it is full. Count them.`, quart: `Fill ${small}s and pour them into a quart jug until it is full. Count them.`, pint: 'Fill cups and pour them into a pint jug until it is full. Count them.' }[big];
+        if (!how) return null;
+        const bar = shade => cuBar(Array.from({ length: parts }, (_, i) => ({ lab: cuLab(pv, small), shade: shade && i < shade })), { top: `${cuLab(1, big)} = ? ${cuU(small, 2)}` });
+        const see = [{ text: pv === 1 ? `Draw a bar for 1 ${cuU(big, 1)}. Split it into parts of 1 ${cuU(small, 1)} each.` : `Draw a bar for 1 ${cuU(big, 1)}. Split it into ${parts} equal parts of ${cuLab(pv, small)}.`, pic: () => bar(0) },
+          { text: `Count the ${W(small)} in the whole bar${pv > 1 ? `: count in ${fmt(pv)}s` : ''}.`, pic: () => bar(Math.min(2, parts - 1)) }];
+        return { make: [{ text: how, pic: shape === 'stick' || shape === 'rod' || shape === 'bottle' || shape === 'bag' ? () => cuObjs(1, big, small, F, { ask: true }) : undefined }], see,
+          qk: { text: pv === 1 ? `Think of 1 ${cuU(big, 1)} in parts of 1 ${cuU(small, 1)}. Count them.` : `Think of 1 ${cuU(big, 1)} in ${parts} equal parts of ${cuLab(pv, small)}. Count them in ${fmt(pv)}s.`, pic: () => bar(0) } };
+      }
+      if (k.kind === 's2b') {
+        if (chartOK(k) && (!Number.isInteger(k.q) || k.q > 10 || /convert-metric|ladder/.test(lid + ' ' + t.toLowerCase()))) return chart(k);
+        if (!Number.isInteger(k.q) || k.q > 10 || k.q < 1) return null;
+        const q = k.q, N = k.a;
+        const make = [{ text: `${cuLab(N, small)}: make groups of ${cuLab(F, small)}. Each group is 1 ${cuU(big, 1)}.`, pic: () => cuObjs(q, big, small, F, { dashFrom: 1 }) },
+          { text: `How many groups? Count them.` }];
+        const topL = Array.from({ length: q + 1 }, (_, i) => i === q ? '' : i <= 1 ? fmt(i) : null), botL = Array.from({ length: q + 1 }, (_, i) => cuFmt(i * F));
+        const see = [{ text: `Draw a double number line: ${W(big)} on top, ${W(small)} below. 1 ${cuU(big, 1)} is over ${cuLab(F, small)}.`, pic: () => cuDNL(q, [fmt(0), fmt(1)].concat(Array(q - 1).fill(null)), [fmt(0), cuFmt(F)].concat(Array(q - 1).fill(null)), cuU(big, 2), cuU(small, 2)) },
+          { text: `Count in ${fmt(F)}s below to ${cuFmt(N)}. Count the jumps on top. Write that number in the box.`, pic: () => cuDNL(q, topL, botL, cuU(big, 2), cuU(small, 2)) }];
+        return { make, see, qk: { text: `How many groups of ${cuLab(F, small)} make ${cuLab(N, small)}?`, pic: () => cuBar(Array.from({ length: q }, (_, i) => ({ lab: i ? '' : cuLab(F, small), dash: i > 0 })), { top: cuLab(N, small) }) } };
+      }
+      if (k.kind === 'm2s') {
+        if (!Number.isInteger(k.a) || k.a > 8 || k.b >= F) return null;
+        const n = k.a, ex = { top: cuLab(k.b, small), low: '', frac: Math.max(.3, k.b / F) };
+        const make = [{ text: `Take ${take(n, big)} and ${cuLab(k.b, small)} more.`, pic: () => cuObjs(n, big, small, F, { extra: ex }) },
+          { text: `Count in ${fmt(F)}s for the ${n === 1 ? o1 : oN}. Then count on ${cuLab(k.b, small)}.` }];
+        const parts = Array.from({ length: n }, () => ({ lab: cuLab(F, small) })).concat([{ lab: cuLab(k.b, small), fill: '#FDECEC', w: Math.max(.45, k.b / F) }]);
+        const see = [{ text: `Draw a bar: ${n} part${n > 1 ? 's' : ''} of ${cuLab(F, small)} and 1 part of ${cuLab(k.b, small)}.`, pic: () => cuBar(parts, { top: `? ${cuU(small, 2)}` }) },
+          { text: 'Add the parts.' }];
+        return { make, see, qk: { text: `${cuLab(n, big)} is ${n === 1 ? '' : `${n} × `}${cuLab(F, small)}. Then add ${cuLab(k.b, small)}.`, pic: () => cuBar(parts, { top: `? ${cuU(small, 2)}` }) } };
+      }
+      if (k.kind === 's2m') {
+        const N = k.a, q = Math.floor(N / F); if (!Number.isInteger(N) || q < 1 || q > 9 || N % F === 0) return null;
+        const make = [{ text: `Take ${cuLab(N, small)}. Make groups of ${cuLab(F, small)}, 1 group at a time.`, pic: () => cuObjs(2, big, small, F, { dashFrom: 1 }) },
+          { text: `How many groups? How many ${W(small)} are left over?` }];
+        const see = [{ text: `Split ${cuLab(N, small)} into ${cuLab(F, small)} parts and the rest.`, pic: () => cuBar([{ lab: `${fmt(F)}s`, w: q }, { lab: 'the rest', fill: '#FDECEC', w: Math.max(.6, (N - q * F) / F) }], { top: cuLab(N, small), under: ['', ''] }) },
+          { text: `Each ${cuLab(F, small)} is 1 ${cuU(big, 1)}. The rest stays in ${W(small)}.` }];
+        return { make, see, qk: { text: `Split ${cuLab(N, small)} into ${cuLab(F, small)} parts and the rest. Each ${cuLab(F, small)} is 1 ${cuU(big, 1)}.`, pic: see[0].pic } };
+      }
+      if (k.kind === 'frac') {
+        const d = k.d, n = k.n;
+        const bar = sh => cuBar(Array.from({ length: d }, (_, i) => ({ lab: sh && i < n ? (i === 0 ? '?' : '') : '', shade: sh && i < n, q: true })), { top: `${cuLab(1, big)} = ${cuLab(F, small)}` });
+        const make = [{ text: `1 ${cuU(big, 1)} is ${cuLab(F, small)}. Share it into ${d} equal parts.`, pic: () => bar(false) },
+          { text: n === 1 ? 'How much is in 1 part?' : `How much is in 1 part? Then take ${n} parts.` }];
+        const see = [{ text: `Draw a bar for ${cuLab(F, small)}. Split it into ${d} equal parts.`, pic: () => bar(false) },
+          { text: `Find ${cuFmt(F)} ÷ ${d}. That is 1 part.${n > 1 ? ` Then find ${n} parts.` : ''}`, pic: () => bar(true) }];
+        return { make, see, qk: { text: `1 ${cuU(big, 1)} = ${cuLab(F, small)}. Find ${cuFmt(F)} ÷ ${d}.${n > 1 ? ` Then ${n} parts.` : ''}`, pic: () => bar(true) } };
+      }
+      if (k.kind === 'one') {
+        const A = k.a, rest = F - A, step = F >= 1000 ? 100 : F >= 100 ? 10 : 1;
+        const mk = big === 'L' ? [{ text: `Pour ${cuLab(A, small)} into a 1 L jug.`, pic: () => cuJug(A, F, small, big) }, { text: `Add 100 mL cups until it reaches 1 L. Count the milliliters you add.` }]
+          : big === 'kg' ? [{ text: `Put ${cuLab(A, small)} on a scale.` }, { text: `Add more until it shows 1,000 g. Count the grams you add.` }]
+          : [{ text: `Lay ${cuLab(A, small)} along a ${o1}.` }, { text: `Count on to the end of it.` }];
+        const see = [{ text: `Draw a bar for 1 ${cuU(big, 1)} = ${cuLab(F, small)}. Shade ${cuLab(A, small)}.`, pic: () => cuBar([{ lab: cuLab(A, small), shade: true, w: A }, { lab: '?', q: true, dash: true, w: Math.max(rest, F * .18) }], { top: cuLab(F, small) }) },
+          { text: A % step ? `Count on from ${cuFmt(A)} to the next ${fmt(step)}, then in ${fmt(step)}s to ${cuFmt(F)}.` : `Count on in ${fmt(step)}s from ${cuFmt(A)} to ${cuFmt(F)}.` }];
+        return { make: mk, see, qk: { text: `1 ${cuU(big, 1)} = ${cuLab(F, small)}. Count on from ${cuFmt(A)} to ${cuFmt(F)}.`, pic: see[0].pic } };
+      }
+      if (k.kind === 'apx') {
+        const s1 = k.s1, s2 = k.s2, giv = k.fwd ? k.a : k.b, sg = k.fwd ? s1 : s2, j = giv / sg; if (!(j > 0) || j === 1 || Math.abs(j - Math.round(j * 2) / 2) > 1e-9) return null;
+        const uT = cuU(k.u1, 2), uB = cuU(k.u2, 2), fact = `${cuLab(s1, k.u1)} ≈ ${cuLab(s2, k.u2)}.`;
+        const make = [{ text: `Make a paper strip: ${W(k.u1)} on top, ${W(k.u2)} below. Mark ${cuLab(s1, k.u1)} over ${cuLab(s2, k.u2)}.`, pic: () => cuDNL(1, [fmt(0), cuFmt(s1)], [fmt(0), cuFmt(s2)], uT, uB) },
+          { text: j === .5 ? `Fold the strip in half. Read both sides at the fold.` : `Step along the strip until you reach ${cuLab(giv, k.fwd ? k.u1 : k.u2)}. Read the other side.` }];
+        if (j > 10 || !Number.isInteger(j) || (/\btable\b/i.test(t) && j > 1)) {
+          if (!Number.isInteger(j) && j !== .5) return null;
+          const half = j === .5, kl = half ? '÷ 2' : `× ${cuFmt(j)}`, other = k.fwd ? s2 : s1;
+          const pic = () => k.fwd ? cuTable(cuFmt(s1), cuFmt(s2), cuFmt(giv), null, uT, uB, kl) : cuTable(cuFmt(s2), cuFmt(s1), cuFmt(giv), null, uB, uT, kl);
+          const see = [{ text: half ? `${fact} ${cuFmt(giv)} is half of ${cuFmt(sg)}.` : `${fact} ${cuFmt(giv)} is ${cuFmt(sg)} × ${cuFmt(j)}.`, pic },
+            { text: half ? `Do the same to the other side: find half of ${cuFmt(other)}.` : `Do the same to the other side: ${cuFmt(other)} × ${cuFmt(j)}.` }];
+          return { make, see, qk: { text: `${see[0].text} ${see[1].text}`, pic } };
+        }
+        const n = j, top = Array.from({ length: n + 1 }, (_, i) => k.fwd ? cuFmt(i * s1) : i === n ? '' : i <= 1 ? cuFmt(i * s1) : null), bot = Array.from({ length: n + 1 }, (_, i) => k.fwd ? (i === n ? '' : i <= 1 ? cuFmt(i * s2) : null) : cuFmt(i * s2));
+        const see = [{ text: `Draw a double number line: ${W(k.u1)} on top, ${W(k.u2)} below. ${fact}`, pic: () => cuDNL(n, [fmt(0), cuFmt(s1)].concat(Array(n - 1).fill(null)), [fmt(0), cuFmt(s2)].concat(Array(n - 1).fill(null)), uT, uB) },
+          { text: k.fwd ? `Step on ${cuFmt(s1)} at a time on top to ${cuFmt(giv)}. Step on ${cuFmt(s2)} below each time.` : `Step on ${cuFmt(s2)} at a time below to ${cuFmt(giv)}. Step on ${cuFmt(s1)} on top each time.`, pic: () => cuDNL(n, top, bot, uT, uB) }];
+        return { make, see, qk: { text: `${fact} Step on to ${cuLab(giv, k.fwd ? k.u1 : k.u2)} on a double number line.`, pic: () => cuDNL(n, top, bot, uT, uB) } };
+      }
+      return null;
+    };
+    const s0 = steps(k0); if (!s0) return null;
+    let make = s0.make.slice(), see = s0.see.slice();
+    // later facts: one step each
+    for (const k of tasks.slice(1)) {
+      if (!steps(k)) return null;
+      const same = k.kind === k0.kind && k.u1 === k0.u1 && k.u2 === k0.u2;
+      const hint = k.kind === 'fact' ? `How many ${W(k.u2)} make 1 ${cuU(k.u1, 1)}?` : k.kind === 'b2s' && /\btable\b/i.test(t) && !/double number line/i.test(t) && Number.isInteger(k.a) && k.a <= 12 && !(chartOK(k) && /convert-metric|ladder/.test(lid + ' ' + t.toLowerCase())) ? `Find ${fmt(k.F)} × ${cuFmt(k.a)}.` : k.kind === 'b2s' ? (chartOK(k) && (!Number.isInteger(k.a) || k.a > 10) ? `Multiply by ${fmt(k.F)}.` : `Count in ${fmt(k.F)}s ${cuFmt(k.a)} times.`)
+        : k.kind === 's2b' ? (chartOK(k) && (!Number.isInteger(k.q) || k.q > 10) ? `Divide by ${fmt(k.F)}.` : `How many groups of ${cuLab(k.F, k.u1)}?`)
+        : k.kind === 'm2s' ? `Count in ${fmt(k.F)}s, then add ${cuLab(k.b, k.u2)}.` : k.kind === 's2m' ? `Split it into ${cuLab(k.F, k.u1)} parts and the rest.`
+        : k.kind === 'frac' ? `Find ${cuFmt(k.F)} ÷ ${k.d}.` : k.kind === 'apx' ? 'Use the double number line again.' : '';
+      see.push({ text: same && tasks.length === 2 ? `Do the same for ${say(k).split(' = ')[0].split(' ≈ ')[0]}.` : `Now ${say(k)}. ${hint}` });
+    }
+    if (/Complete the double number line/i.test(t) && see.length) see[0] = Object.assign({}, see[0], { text: see[0].text.replace(/^Draw a double number line/, 'Look at the double number line') });
+    // conversions always get Make it, open (K-3 always; G4-G5 conversions, DECIDED)
+    return { type: 'convert-units', make: quick ? [] : make, see: quick ? [tasks.length > 1 ? Object.assign({}, s0.qk, { text: `${s0.qk.text} Do the same for the others.` }) : s0.qk] : see, full: true };
+  }
 
   /* ---------------------------------------------------------------- API */
   // the problem's own words (no answers, no buttons), as text
