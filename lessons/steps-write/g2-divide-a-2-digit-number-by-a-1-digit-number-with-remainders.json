@@ -28,5 +28,191 @@
    "354 is greater than 345."
   ],
   "answer": "345 < 354."
+ },
+ "ido-0": {
+  "goal": "We find: 9 ÷ 4 = ? r ?",
+  "steps": [
+   "Draw 9 dots. Ring 4 at a time.",
+   "Count in 4s as you ring: 4, 8.",
+   "The dots left cannot make a group of 4.",
+   "So 2 rings, 1 left over. 9 ÷ 4 = 2 r 1."
+  ],
+  "why": "Each ring is a group of 4. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 4.",
+   "Count the rings.",
+   "Count the dots left.",
+   "9 ÷ 4 = 2 r 1."
+  ],
+  "answer": "9 ÷ 4 = 2 r 1."
+ },
+ "ido-1": {
+  "goal": "We find: 25 ÷ 3 = ? r ?",
+  "steps": [
+   "Draw a number line from 0 to 25.",
+   "Jump 3 at a time: 3, 6, 9 ... 24.",
+   "The next jump, 27, passes 25. The gap from 24 to 25 is left over.",
+   "So 8 jumps, 1 left over. 25 ÷ 3 = 8 r 1."
+  ],
+  "why": "Each jump is a group of 3. The gap at the end is the remainder.",
+  "say": [
+   "Jump 3 at a time.",
+   "Stop before you pass 25.",
+   "Count the jumps.",
+   "25 ÷ 3 = 8 r 1."
+  ],
+  "answer": "25 ÷ 3 = 8 r 1."
+ },
+ "ido-2": {
+  "goal": "We find: 47 ÷ 4 = ? r ?",
+  "steps": [
+   "Share the 4 tens into 4 rows: 1 ten in each row.",
+   "Share the 7 ones into 4 rows: 1 one each. 3 ones are left over.",
+   "So one row is 1 ten and 1 one, with 3 left over. 47 ÷ 4 = 11 r 3."
+  ],
+  "why": "We share the tens first, then the ones. Every row gets the same. What cannot go round is the remainder.",
+  "say": [
+   "Share the tens first.",
+   "Read one row.",
+   "47 ÷ 4 = 11 r 3."
+  ],
+  "answer": "47 ÷ 4 = 11 r 3."
+ },
+ "wedo-0": {
+  "goal": "We find: 17 ÷ 5 = ? r ?",
+  "steps": [
+   "Draw 17 dots. Ring 5 at a time.",
+   "Count in 5s as you ring: 5, 10, 15.",
+   "The dots left cannot make a group of 5.",
+   "So 3 rings, 2 left over. 17 ÷ 5 = 3 r 2."
+  ],
+  "why": "Each ring is a group of 5. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 5.",
+   "Count the rings.",
+   "Count the dots left.",
+   "17 ÷ 5 = 3 r 2."
+  ],
+  "answer": "17 ÷ 5 = 3 r 2."
+ },
+ "wedo-1": {
+  "goal": "We find: 22 ÷ 4 = ? r ?",
+  "steps": [
+   "Draw a number line from 0 to 22.",
+   "Jump 4 at a time: 4, 8, 12, 16, 20.",
+   "The next jump, 24, passes 22. The gap from 20 to 22 is left over.",
+   "So 5 jumps, 2 left over. 22 ÷ 4 = 5 r 2."
+  ],
+  "why": "Each jump is a group of 4. The gap at the end is the remainder.",
+  "say": [
+   "Jump 4 at a time.",
+   "Stop before you pass 22.",
+   "Count the jumps.",
+   "22 ÷ 4 = 5 r 2."
+  ],
+  "answer": "22 ÷ 4 = 5 r 2."
+ },
+ "youdo-0": {
+  "goal": "We find: 14 ÷ 3 = ? r ?",
+  "steps": [
+   "Draw 14 dots. Ring 3 at a time.",
+   "Count in 3s as you ring: 3, 6, 9, 12.",
+   "The dots left cannot make a group of 3.",
+   "So 4 rings, 2 left over. 14 ÷ 3 = 4 r 2."
+  ],
+  "why": "Each ring is a group of 3. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 3.",
+   "Count the rings.",
+   "Count the dots left.",
+   "14 ÷ 3 = 4 r 2."
+  ],
+  "answer": "14 ÷ 3 = 4 r 2."
+ },
+ "youdo-3": {
+  "goal": "We find: 26 ÷ 5 = ? r ?",
+  "steps": [
+   "Draw a number line from 0 to 26.",
+   "Jump 5 at a time: 5, 10, 15, 20, 25.",
+   "The next jump, 30, passes 26. The gap from 25 to 26 is left over.",
+   "So 5 jumps, 1 left over. 26 ÷ 5 = 5 r 1."
+  ],
+  "why": "Each jump is a group of 5. The gap at the end is the remainder.",
+  "say": [
+   "Jump 5 at a time.",
+   "Stop before you pass 26.",
+   "Count the jumps.",
+   "26 ÷ 5 = 5 r 1."
+  ],
+  "answer": "26 ÷ 5 = 5 r 1."
+ },
+ "exit-0": {
+  "goal": "We find: 26 ÷ 4 = ? r ?",
+  "steps": [
+   "Draw a number line from 0 to 26.",
+   "Jump 4 at a time: 4, 8, 12, 16, 20, 24.",
+   "The next jump, 28, passes 26. The gap from 24 to 26 is left over.",
+   "So 6 jumps, 2 left over. 26 ÷ 4 = 6 r 2."
+  ],
+  "why": "Each jump is a group of 4. The gap at the end is the remainder.",
+  "say": [
+   "Jump 4 at a time.",
+   "Stop before you pass 26.",
+   "Count the jumps.",
+   "26 ÷ 4 = 6 r 2."
+  ],
+  "answer": "26 ÷ 4 = 6 r 2.",
+  "note": "The Exit key is empty; the answer is worked out from the card's numbers."
+ },
+ "youdo-1": {
+  "goal": "We find: 19 ÷ 4 = ? r ?",
+  "steps": [
+   "Draw 19 dots. Ring 4 at a time.",
+   "Count in 4s as you ring: 4, 8, 12, 16.",
+   "The dots left cannot make a group of 4.",
+   "So 4 rings, 3 left over. 19 ÷ 4 = 4 r 3."
+  ],
+  "why": "Each ring is a group of 4. The dots that cannot make a ring are the remainder.",
+  "say": [
+   "Ring groups of 4.",
+   "Count the rings.",
+   "Count the dots left.",
+   "19 ÷ 4 = 4 r 3."
+  ],
+  "answer": "19 ÷ 4 = 4 r 3."
+ },
+ "youdo-2": {
+  "goal": "We find: 20 ÷ 3 = ? r ?",
+  "steps": [
+   "Draw a number line from 0 to 20.",
+   "Jump 3 at a time: 3, 6, 9, 12, 15, 18.",
+   "The next jump, 21, passes 20. The gap from 18 to 20 is left over.",
+   "So 6 jumps, 2 left over. 20 ÷ 3 = 6 r 2."
+  ],
+  "why": "Each jump is a group of 3. The gap at the end is the remainder.",
+  "say": [
+   "Jump 3 at a time.",
+   "Stop before you pass 20.",
+   "Count the jumps.",
+   "20 ÷ 3 = 6 r 2."
+  ],
+  "answer": "20 ÷ 3 = 6 r 2."
+ },
+ "youdo-5": {
+  "goal": "We find: how many bags Sara fills and how many dates are left.",
+  "steps": [
+   "Draw a number line from 0 to 29.",
+   "Jump 3 at a time: 3, 6, 9 ... 27.",
+   "The next jump, 30, passes 29. The gap from 27 to 29 is left over.",
+   "So 29 ÷ 3 = 9 r 2. Sara fills 9 bags. 2 dates are left."
+  ],
+  "why": "Each jump is a group of 3. The gap at the end is the remainder.",
+  "say": [
+   "Jump 3 at a time.",
+   "Stop before you pass 29.",
+   "Count the jumps.",
+   "29 ÷ 3 = 9 r 2."
+  ],
+  "answer": "29 ÷ 3 = 9 r 2. Sara fills 9 bags. 2 dates are left."
  }
 }

@@ -29,5 +29,19 @@
    "Kilo means 1,000."
   ],
   "answer": "1 kg = 1,000 g."
+ },
+ "warm-2": {
+  "goal": "We find: 250 ÷ 5 = ?",
+  "steps": [
+   "2 is less than 5: start with 25. 25 ÷ 5 = 5. 0 ÷ 5 = 0.",
+   "So 250 ÷ 5 = 50."
+  ],
+  "why": "We divide each place from the left. Every place shares with nothing left.",
+  "say": [
+   "Divide each place from the left.",
+   "Write each digit above.",
+   "250 ÷ 5 = 50."
+  ],
+  "answer": "250 ÷ 5 = 50."
  }
 }

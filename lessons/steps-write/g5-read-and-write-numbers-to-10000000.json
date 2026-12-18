@@ -47,5 +47,19 @@
    "0.5 is greater."
   ],
   "answer": "0.5 is the greater number."
+ },
+ "warm-0": {
+  "goal": "We find: 96 ÷ 4 = ?",
+  "steps": [
+   "9 ÷ 4 = 2 r 1. Exchange: 1 small before the next digit. 16 ÷ 4 = 4.",
+   "So 96 ÷ 4 = 24."
+  ],
+  "why": "We divide each place from the left. What is left is exchanged into the next place.",
+  "say": [
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "96 ÷ 4 = 24."
+  ],
+  "answer": "96 ÷ 4 = 24."
  }
 }

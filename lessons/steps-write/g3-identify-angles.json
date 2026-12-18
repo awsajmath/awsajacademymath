@@ -1,0 +1,17 @@
+{
+ "warm-2": {
+  "goal": "We find: 72 ÷ 3 = ?",
+  "steps": [
+   "7 tens into 3 rows: 2 tens each. 1 ten is left.",
+   "Exchange it: 12 ones into 3 rows, 4 in each row.",
+   "So 72 ÷ 3 = 24."
+  ],
+  "why": "We share the tens, exchange the ten left for 10 ones, then share the ones.",
+  "say": [
+   "Share the biggest place first.",
+   "Read one row.",
+   "72 ÷ 3 = 24."
+  ],
+  "answer": "72 ÷ 3 = 24."
+ }
+}
