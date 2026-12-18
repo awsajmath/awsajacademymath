@@ -1,15 +1,15 @@
 # compare-multi-digit: the problems (L6 type 20)
 
-237 problems in 71 lessons (K 27, G1 46, G2 30, G3 54, G4 61, G5 19; line 100, quick 75, full 39, pill 23). Kinds: sym 112, pick 70, order 38, filter 8, tf 6, words 3. Built 18 Dec by the L6 builder from main 3b7b0633bb. Catalog estimate 346: it also counted compares that other live types already hold (compare-measures, tens-ones, number-line-position, quick-fact, rounding), compares to 20 (compare-small), money and measures, stories, number line places, fractions and the items left out below. No problem changed type and no other type's steps changed (dump diffed against /tmp/golive/all-after.json, all 19,798 problems).
+241 problems (K 29, G1 46, G2 30, G3 55, G4 62, G5 19; was 237 before the Fable fixes: 3 broken-chip Warm-ups declined, 7 claimed). Kinds: sym 112, pick 70, order 38, filter 8, tf 6, words 3. Built 18 Dec by the L6 builder from main 3b7b0633bb. Catalog estimate 346: it also counted compares that other live types already hold (compare-measures, tens-ones, number-line-position, quick-fact, rounding), compares to 20 (compare-small), money and measures, stories, number line places, fractions and the items left out below. No problem changed type and no other type's steps changed (dump diffed against /tmp/golive/all-after.json, all 19,798 problems).
 
 ## Rules
-- Make it (line and full): build the numbers, one under the other, columns lined up. K-G3 whole numbers under 1,000: base ten (cubes, ten rods, hundred flats). G4-G5, any decimal, and any number of 1,000 or more: place value counters (1, 10, 100 ... and 0.1, 0.01, 0.001), with the decimal point dot. Then "Start with the biggest column. The tens are the same. Go to the next column." and "Compare the hundreds: 4 and 6. Which has more?" with that column ringed in gold. A number with no digit in the biggest column says so ("66 has no hundreds.").
+- Make it (line and full): build the numbers, one under the other, columns lined up. K-G3 whole numbers under 1,000: base ten (cubes, ten rods, hundred flats). G4-G5, any decimal, and any number of 1,000 or more: place value counters (1, 10, 100 ... and 0.1, 0.01, 0.001), with the decimal point dot. Then "Start with the biggest column. The tens are the same. Go to the next column." and "Compare the hundreds: 4 and 6. Which has more?" with that column ringed in gold. Columns that are 0 in both: "No ones in both. Go to the tenths." (3+ numbers: "No number has ones."). Each row is as tall as its most blocks or counters; a hundred flat is as tall as a ten rod; counter labels on every column or none; decimal point r 8 at digit mid-height. A number with no digit in the biggest column says so ("66 has no hundreds.").
 - See it: the numbers in a place value chart (a tens and ones chart for 2-digit pairs), one under the other, the first number red and the second blue, decimal points lined up; when decimal places differ, "Write 0 in the empty places at the end. Now each number has 2 decimal places." (the zeros gold); the same columns grayed and marked "same"; "The first different column is the hundreds. Circle it. Compare 4 and 6. Which is greater?" Equal numbers: "Compare each column, from the biggest. Is any column different?"
 - Ordering 3 to 6 numbers: one chart with all the numbers; "Start with the biggest column. Circle the hundreds. Compare 3, 5, 3 and 1."; then for each tie "345 and 367 have the same hundreds. Compare the tens: 4 and 6." (other rows dimmed, up to 4 ties).
 - Circle all the numbers greater or less than T: T on top in red, the rest under it; a number with a bigger column than T is named first ("1,000 has thousands. 718 has none."), then "Look at the hundreds. Circle the column. Fewer hundreds than 718: the number is less.", then "The same hundreds as 718? Compare the next column. Go on until a column is different."
 - More pairs on one card: the first pair in full, then "Do the same for A and B." (Make it) and one line per pair in See it.
 - Quick (Warm-up, Check): See it only, one step: "Line up A and B in a place value chart. Find the first column that is different. Compare those digits." with the chart (column ringed).
-- Last step (the only one starting with So) says the task, never the answer: "So write <, > or =. The open side faces the greater number. Equal numbers get =." / "So circle the greater number." / "So write the numbers from smallest to greatest." / "So circle True or False." / "So circle the words that make it true." / "So circle all the numbers less than 718."
+- Last step (the only one starting with So) says the task, never the answer: "So write <, > or =. The open side faces the greater number. No column different? Write =." (the last sentence only where the card offers =) / "So circle the greater number." / "So write the numbers from smallest to greatest." / "So read the sign. Is it true? Circle True or False." / "So read each sign. Circle the one that is true." / "So circle the words that make it true." / "So circle all the numbers less than 718."
 - The numbers come from the problem text, the card's choice chips, a) b) c) options, or the card's own picture (number cards, or a place value chart picture read as headings and digits). The answer key is never read.
 - Claimed only when there are 2 to 6 numbers, at least one over 20 or a decimal, at most 7 whole digits and 3 decimal places.
 
@@ -17,15 +17,23 @@
 - Number line positions and number line compares (number-line-position), rounding and estimating (rounding).
 - Expressions and calculations to compare (60 + 7 and 5 tens 1 one, 4,000 + 10,000, ×, ÷, −), missing digits ("Write a digit to make it true"), "a number between", digit cards ("Use the cards to make the greatest number"), "Write a number" that makes it true.
 - Money, prices (riyals, QR, dh), measures with units (cm, kg, mL, ...; compare-measures), time, stories with names or objects ("Car A costs", flour, heights, masses).
-- Reasoning cards: says / thinks / right? / agree / Tiny / explain why with a claim to judge, "Which list is in ascending order?", "Is it in order?", "Which number is less than 0.7?" (pick from a list against a target), "Circle all the numbers between", "Write < or >. Then circle the order".
+- Reasoning cards: says / thinks / right? / agree / Tiny / explain why with a claim to judge, "Which list is in ascending order?", "Is it in order?", "Circle all the numbers between", "Write < or >. Then circle the order".
 - Numbered parts on one card (1. ... 2. ...), letters A-D to order (the answer is letters), "Count each group", pictures of base ten or counters with no readable numbers (the template would have to count the picture).
 - Compares within 20 (compare-small), fractions, negative numbers, mixed numbers.
 - Problems other live types already hold stay with them.
 
+## Fable design check fixes (18 Dec, L6 fixer)
+- Broken comma chips ("3" "405" "3" "450"): declined when two chips have the same value (g3-divide-a-2-digit-number-by-10 Warm-up 3, g3-order-numbers-to-10000 Check 5, g4-round-within-1000000 Warm-up 3; the review calls them warm-2, pre-0, warm-2). The cards themselves are broken on main (lesson data): for Tim.
+- Filter: the target's first column with a digit that is not 0 (0.7: the tenths); rule first, then "66 has no hundreds."; rows already ruled out (more columns) grayed when the column is ringed; "No column different? It is equal. Do not circle it." when the target is in the list. Make it builds the target only, so the tool is chosen from the target (G2 718: base ten).
+- Pick from 3+: ties followed only in the leading group (most for greatest, fewest for smallest). Order: all ties.
+- Ties where the numbers have no digit in a column: "These numbers have no ten thousands. Compare the thousands: ..." / "908 and 972 have no thousands and the same hundreds." Lists of 3+ comma numbers are counted ("3 numbers have no ten thousands").
+- No step has 4 sentences: later pairs with zeros or a missing column take two steps; "Which is greater, 4 or 7?"; quick steps shortened.
+- New claims: "Circle all the numbers that are greater than", "Circle the smaller number: 50 or 10.", "a) A: 30,500 b) B: 38,890", "Which is true? a) 51 < 24 b) 51 > 24 c) 51 = 24", "Circle all the numbers that make it true. 63 < ...", "Which number is less than 0.7? Circle it.", and lists split by spaces (g3-tenths-as-decimals You Do 7, order 0.7 0.2 0.9 0.4).
+
 ## Doubtful (for Tim or Fable)
-- g2-compare-numbers-to-1000 You Do 4 (Circle all the numbers less than 718) uses place value counters because 1,000 is in the list; the rest of G2 uses base ten.
+- Ruled: g2-compare-numbers-to-1000 You Do 4 now base ten (the tool comes from the built number, 718).
 - g2-order-numbers-to-1000: the card's own Make it says counters; the template uses base ten (the K-G3 rule).
-- "Equal numbers get =." is said in every <, > or = last step even when no pair is equal (it says the rule, not the answer).
+- Ruled: "No column different? Write =." replaces "Equal numbers get =." (only where the card offers =).
 - 7-digit numbers in Make it make tall counter pictures (counter labels are left off when too small; the column heading names them).
 - 23 claimed problems have no answer key on the card, so the key check could not run on them; their steps were read by hand.
 - Browser tests were not run: Chromium is off in this session. jsdom (dump.js) and resvg (render.js) only.
@@ -167,7 +175,6 @@ dump.js per grade (K-G5), diff against all-after.json (no type changes, no other
 | g3-compare-numbers-to-10000 | 20 | Extra Practice 1 ★ | line | sym | ★ Write <, > or =. 1,490 2,075 |
 | g3-compare-numbers-to-10000 | 21 | Extra Practice 2 ★ | line | pick | ★ Circle the greater number. 6,2016,235 |
 | g3-compare-numbers-to-10000 | 22 | Extra Practice 3 ★★ | line | tf | ★★ True or false? 4,512 > 4,521 TrueFalse |
-| g3-divide-a-2-digit-number-by-10 | 2 | Warm-up 3 | quick | pick | Place valueCircle the greater number. 34053450 |
 | g3-divide-a-3-digit-number-by-a-1-digit-number | 2 | Warm-up 2 | quick | sym | Compare numbersWrite > or <. 435 453 |
 | g3-fractions-on-a-number-line | 2 | Warm-up 4 | quick | pick | Place valueWhich is greater? Circle. 389398 |
 | g3-multiples-of-3 | 2 | Warm-up 3 | quick | pick | Place valueWhich is greater? Circle. 468486 |
@@ -181,7 +188,6 @@ dump.js per grade (K-G5), diff against all-after.json (no type changes, no other
 | g3-order-decimals | 15 | You Do 3 ★ | line | order | ★ Order in descending order. , , , |
 | g3-order-decimals | 20 | Exit 1 | pill | order | Order in ascending order: 3.65, 6.53, 3.56, 5.63 , , , |
 | g3-order-decimals | 20 | Exit 2 | pill | order | Order in descending order: 0.82, 0.28, 0.8 , , |
-| g3-order-numbers-to-10000 | 5 | Check 5 | quick | pick | Circle the greater number. 25402600 |
 | g3-order-numbers-to-10000 | 5 | Check 7 | quick | pick | Circle the smallest number: 625, 1,400, 4,000 |
 | g3-order-numbers-to-10000 | 9 | I Do 2 | full | order | Order the numbers from greatest to smallest. > > |
 | g3-order-numbers-to-10000 | 11 | We Do 1 | full | pick | Circle the greatest number. 1,7003,8037,5005,270 |
@@ -252,7 +258,6 @@ dump.js per grade (K-G5), diff against all-after.json (no type changes, no other
 | g4-order-and-compare-decimals-same-number-of-decimal-places | 22 | Extra Practice 4 ★★ | line | pick | ★★ Which number is the greatest? Circle it. a) 0.719b) 0.791c) 0.917d) 0.197 |
 | g4-order-and-compare-decimals-same-number-of-decimal-places | 23 | Extra Practice 5 ★★★ | line | pick | ★★★ Which is greater, 0.565 or 0.556? Explain how you know. 0.5650.556 |
 | g4-round-to-the-nearest-10-100-or-1000 | 2 | Warm-up 3 | quick | sym | Compare numbers72,160 71,980 |
-| g4-round-within-1000000 | 2 | Warm-up 3 | quick | pick | CompareWhich is greater? Circle. 407980470980 |
 | g5-add-and-subtract-decimals | 5 | Check 7 | quick | pick | Which is greater? Circle. 0.50.45 |
 | g5-compare-and-order-any-integers | 5 | Check 6 | quick | pick | Greatest: 96,211, 96,121 or 92,611? |
 | g5-compare-and-order-any-integers | 9 | I Do 2 | full | sym | Compare. Write <, > or =. 247,612 247,162 |
@@ -272,3 +277,10 @@ dump.js per grade (K-G5), diff against all-after.json (no type changes, no other
 | g5-read-and-write-numbers-to-10000000 | 2 | Warm-up 4 | quick | pick | DecimalsWhich is greater? Circle. 0.450.5 |
 | g5-round-decimals | 2 | Warm-up 2 | quick | sym | Compare decimalsWrite <, > or =. 289.68 289.7 |
 | g5-use-ratio-language | 2 | Warm-up 4 | quick | pick | DecimalsCircle the greater number. 0.80.75 |
+| k-compare-any-two-numbers | 14 | Extra Practice 1 | line | tf | Which is true? Circle it. a) 51 < 24b) 51 > 24c) 51 = 24 |
+| k-compare-numbers-with-the-same-number-of-tens | 23 | Extra Practice 1 ★★★ | line | filter | ★★★ Circle all the numbers that make it true. 63 < 65616862 |
+| k-recognise-notes-us-dollars-cents | 5 | Check 7 | quick | pick | Circle the smaller number: 50 or 10. |
+| g3-compare-numbers-to-10000 | 12 | We Do 2 | line | filter | Circle all the numbers that are greater than 4,500. 7,0003,9604,4999854,526 |
+| g3-tenths-as-decimals | 26 | Extra Practice 6 ★★★ | line | order | ★★★ Order from smallest to greatest. 0.7 0.2 0.9 0.4 , , , |
+| g4-compare-and-order-numbers-to-100000 | 15 | Extra Practice 2 | line | pick | Which is greater? Circle it. a) A: 30,500b) B: 38,890 |
+| g4-order-and-compare-any-decimals-with-up-to-3-decimal-places | 21 | Extra Practice 1 ★★ | line | filter | ★★ Which number is less than 0.7? Circle it. a) 0.71b) 0.698c) 0.8d) 0.70 |
