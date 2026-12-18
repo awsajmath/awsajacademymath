@@ -339,3 +339,8 @@ html.aplus :is(#guide,#apSupport) .g3-say .g3tsub p,html.aplus :is(#guide,#apSup
 #apSupport .g3sec-stuck{--st:#FDECEC;--sb:#C0392B;--sh:#9B2226}
 html.aplus[data-theme=dark] #apSupport .g3grpbox .g3sec.g3supsec{background:color-mix(in srgb,var(--sb) 18%,#1b2433);border-color:color-mix(in srgb,var(--sb) 45%,#1b2433);border-left-color:var(--sb)}
 html.aplus[data-theme=dark] #apSupport .g3supsec .g3secn{color:color-mix(in srgb,var(--sb) 45%,#fff)}
+
+/* Support tab Feedback button (Tim 18 Dec) */
+#apSupport .g3suph{align-items:center}#apSupport .g3supfb{display:inline-flex;align-items:center;gap:5px;min-height:34px;padding:0 12px;border-radius:17px;border:1.5px solid currentColor;background:transparent;color:#1F4E8C;font:600 13px Lexend,sans-serif;cursor:pointer;opacity:.85;flex:none}
+#apSupport .g3suph .g3supfb{margin-left:auto}#apSupport .g3sup-lab+.g3supfb{margin-left:0}#apSupport .g3supfb:hover,#apSupport .g3supfb:focus-visible{opacity:1}
+html.aplus[data-theme=dark] #apSupport .g3supfb{color:#9cc3ff}@media print{#apSupport .g3supfb{display:none}}

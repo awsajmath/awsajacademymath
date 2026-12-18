@@ -290,6 +290,7 @@ function checkChoices(p, s, what) {
   const c = p.choices;
   if (c.style === 'circle') return checkCircle(p, s, what);
   if (c.style === 'rows') return checkRows(p, s, what);
+  if (c.style === 'picture') return checkPicture(p, s, what);
   ok(c.style === 'list' && c.items.length >= 2 && c.items.length <= 4, what + ': 2 to 4 lettered choices');
   ok(JSON.stringify(c.letters) === JSON.stringify(['A', 'B', 'C', 'D'].slice(0, c.items.length)), what + ': choices lettered A, B, C');
   ok(new Set(c.items).size === c.items.length, what + ': the choices are all different');
@@ -309,10 +310,23 @@ function checkCircle(p, s, what) {
   ok(Array.isArray(s.correct) && s.correct.length === 1, what + ': exactly one circle item is right');
   ok(s.correct && s.correct[0] === c.right && p.answer === c.items[c.right], what + ': answer is correct');
   ok(p.boxes.length === 0 && p.answerParts.length === 1 && p.answerParts[0] === p.answer, what + ': a circle problem has no digit boxes');
-  ok(c.items.every((x) => /^[\d,]+$/.test(x)), what + ': circle items are plain numbers');
+  // the PK and K picture family (types/pk.js) circles words too: double / not double, odd / even, Yes / No, fewer / more
+  ok(c.items.every((x) => /^[\d,]+$/.test(x) || (/^pk_/.test(p.type) && /^[A-Za-z ]+$/.test(x))), what + ': circle items are plain numbers');
   ok(c.items.every((x, i) => i === c.right || (c.why[i] && p.key.mistake.indexOf(x + ' = ' + c.why[i]) >= 0)), what + ': the key names the mistake behind each wrong item');
   ok(!c.items.some((x) => /^0$/.test(x)) || c.items[c.right] === '0', what + ': no 0 as a wrong item');
   ok(/Circle/.test(p.prompt), what + ': the prompt says Circle');
+}
+// circle the picture (choices.style 'picture', types/pk.js as strands/compare.js): the things drawn ARE the choices; the items
+// name them for the key (the letter A, B, C by each set at K); exactly one is right; the key picture loops it
+function checkPicture(p, s, what) {
+  const c = p.choices;
+  ok(c.items.length >= 2 && c.items.length <= 4 && new Set(c.items).size === c.items.length, what + ': 2 to 4 different pictures to circle');
+  ok(c.letters.length === 0, what + ': picture choices have no list letters');
+  ok(Array.isArray(s.correct) && s.correct.length === 1, what + ': exactly one picture is right');
+  ok(s.correct && s.correct[0] === c.right && p.answer === c.items[c.right], what + ': answer is correct');
+  ok(p.boxes.length === 0 && !!(p.meta && p.meta.keyPicture), what + ': no digit boxes; the key draws the circled picture');
+  ok(c.items.every((x, i) => i === c.right || c.why[i]), what + ': the key names the mistake behind each wrong picture');
+  ok(/Circle|Color|Find/.test(p.prompt), what + ': the prompt says Circle');
 }
 // rows (True or False for each one): 2 to 4 lines, each with the same 2 items to circle and its own right one (worked
 // out by the solver); the answer lists each line's item; no letters, no digit boxes
@@ -346,6 +360,19 @@ function checkProblem(p, what) {
     ok(typeof s.value === 'function' && p.line.accept.every((a) => s.value(a)), what + ': every way the key lists is right');
     ok(p.boxSize === BOX_CM[p.grade], what + ': box size for the grade');
     ok(!p.line.accept.some((a) => R.studentText(p).replace(/\s+/g, ' ').toLowerCase().indexOf(a.toLowerCase()) >= 0), what + ': answer not on the student page');
+    ok(p.steps.length >= 2 && p.steps.length <= 6, what + ': 2 to 6 steps');
+    ok(p.steps.every((st) => st.text && st.text.split(' ').length <= 12 && st.say), what + ': each step is short, with teacher words');
+    ok(p.steps[p.steps.length - 1].change.indexOf(p.answer) >= 0, what + ': the last step gives the answer');
+    const visible = [p.prompt, p.story, p.frame, p.key.mistake, ...p.steps.map((x) => x.text + ' ' + x.say + ' ' + x.change)].join(' ');
+    ok(!BANNED.test(visible), what + ': US spelling, no em dashes, no banned words');
+    ok(!/<svg/.test(p.prompt + p.frame), what + ': text has no markup');
+    return s;
+  }
+  if (p.meta && p.meta.check === 'teacher') {
+    // a drawing (types/pk.js Draw it, as strands_test.js): no boxes, nothing the app can mark; the key is a finished picture
+    // (meta.keyPicture) the teacher checks the drawing against, and the solver reads that picture on its own (s.key)
+    ok(p.boxes.length === 0 && p.answerParts.length === 0 && !!p.meta.keyPicture && typeof s.key === 'string' && s.key === p.answer, what + ': a drawing has a key picture the solver reads');
+    ok(p.boxSize === BOX_CM[p.grade], what + ': box size for the grade');
     ok(p.steps.length >= 2 && p.steps.length <= 6, what + ': 2 to 6 steps');
     ok(p.steps.every((st) => st.text && st.text.split(' ').length <= 12 && st.say), what + ': each step is short, with teacher words');
     ok(p.steps[p.steps.length - 1].change.indexOf(p.answer) >= 0, what + ': the last step gives the answer');

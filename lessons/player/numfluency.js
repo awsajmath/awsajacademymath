@@ -45,6 +45,7 @@
     monitor: '<rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/>',
     list: '<path d="M3 5h.01"/><path d="M3 12h.01"/><path d="M3 19h.01"/><path d="M8 5h13"/><path d="M8 12h13"/><path d="M8 19h13"/>',
     up: '<path d="M7 7h10v10"/><path d="M7 17 17 7"/>',
+    chat: '<path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/>',   // Lucide message-square (ISC)
     vol: '<path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/>',
     mute: '<path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/>',
     tup: '<path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/>',
@@ -114,7 +115,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .ldiv{display:inline-flex;align-items:flex-end;vertical-align:middle}.nf .ldiv .dv{padding-right:.12em}.nf .ldiv .dd{border-top:.07em solid currentColor;border-left:.07em solid currentColor;border-top-left-radius:.35em;padding:0 .12em 0 .25em}
 .nf .dots{display:inline-grid;gap:.12em;vertical-align:middle;border:3px solid #222;border-radius:.25em;padding:.14em;background:#fff}.nf .dots i{width:.6em;height:.6em;border-radius:50%;background:#d62828;border:2px solid #222;display:block}
 .nf .tf{display:inline-grid;grid-template-columns:repeat(5,.9em);border:3px solid #222;vertical-align:middle}.nf .tf i{width:.9em;height:.9em;border:1.5px solid #222;display:flex;align-items:center;justify-content:center}.nf .tf i b{width:.6em;height:.6em;border-radius:50%;background:#d62828;border:2px solid #222}
-.nf .pic svg{height:1.6em;width:auto;vertical-align:middle}.nf .gpic{display:inline-flex;vertical-align:middle;margin-right:.35em}.nf .gpic svg.aclock{width:2.6em;height:2.6em}.nf .gpic svg.notes{height:1.7em;width:auto;max-width:9em}.nf .gq{vertical-align:middle;white-space:nowrap}.nf .ab b.co{display:inline-flex;align-items:center;padding:0 .08em;font-weight:700;border-left:2px dashed #888;border-right:2px dashed #888}
+.nf .pic svg{height:1.6em;width:auto;vertical-align:middle}.nf .gpic{display:inline-flex;vertical-align:middle;margin-right:.35em}.nf .gpic svg.aclock{width:2.6em;height:2.6em}.nf .gpic svg.notes{height:1.7em;width:auto;max-width:9em}.nf .gpic svg.fpic{height:2.4em;width:auto}.nf .gpic svg.fpic.bar{height:auto;width:7em}.nf .frac.fab>span:first-child{padding-bottom:.08em;margin-bottom:.06em}.nf .frac .frac.fab{font-size:1em}.nf .gq{vertical-align:middle;white-space:nowrap}.nf .ab b.co{display:inline-flex;align-items:center;padding:0 .08em;font-weight:700;border-left:2px dashed #888;border-right:2px dashed #888}
 .nf .seg{display:flex;background:#ECEAE4;border-radius:14px;padding:4px;gap:4px}
 .nf .seg button{flex:1;min-height:52px;border:0;border-radius:11px;background:transparent;font:700 17px Lexend;color:#38424D;padding:0 10px;white-space:nowrap}
 .nf .seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.18)}
@@ -222,12 +223,18 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .pgside{width:340px;flex:none;display:flex;flex-direction:column;gap:10px;background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px;overflow:auto}.nf .pgside .go{width:100%}.nf .pgsecs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.nf .pgsecs .b{min-height:48px;padding:0 6px}
 .nf .pglast{display:flex;flex-direction:column;gap:6px}.nf .pglast .sup{flex-direction:column;align-items:flex-start;padding:10px 14px;gap:10px}.nf .pglast .spic{zoom:.6}.nf .pglast .sst{font-size:18px}.nf .pglast .secho{font-size:17px}
 .nf .box.sel{outline:4px solid #F6C96A;outline-offset:-2px}
+.nf .fb{padding:64px 24px 24px}.nf .fb>.n{width:54px;height:54px;font-size:26px;left:16px;top:16px}.nf .fb .bf{color:#1C2733}.nf .fb.on{border-color:#2E7D32;background:#F1F8F1}.nf .fb.on .ab i{color:#C62828}
+.nf .ccol{display:flex;flex-direction:column;align-items:center;gap:22px;width:100%;padding:16px}.nf .ctrk{display:flex;gap:10px;align-items:center;justify-content:center}
+.nf .cst,.nf .cgo{width:92px;height:92px;border-radius:50%;background:#1F4E8C;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 34px Andika,Lexend;flex:none}.nf .cst small,.nf .cgo{font:700 13px Lexend;letter-spacing:.08em;text-transform:uppercase}.nf .cgo{background:none;color:#1F4E8C}
+.nf .ctl{min-width:84px;height:72px;border:2px solid #9DB0C8;border-radius:12px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 26px Andika,Lexend;padding:0 8px;color:#1C2733;flex:none}.nf .ctl small{font:400 14px Lexend;color:var(--mute)}
+.nf .ctl.now{background:#F6C96A;border-color:#1A1614}.nf .ctl.todo{border-style:dashed;color:#8A9BB3}.nf .ctl.cr{min-width:clamp(140px,9.5vw,190px);height:clamp(132px,17vh,184px);gap:2px;font-size:clamp(26px,3vh,34px)}.nf .ctl.cr b{font:700 clamp(46px,5.6vh,64px)/1.1 Andika,Lexend;color:#8A9BB3}.nf .ctl.cr.on b{color:#C62828}.nf .ctl.cr.now{background:#FFF4DC}
+.nf .cbig{font-size:200px;line-height:1.05;white-space:nowrap;color:#1F4E8C;max-width:100%}.nf .csay{font:400 26px Lexend;color:#38424D;text-align:center}
 .nf .mk1 .bigf{line-height:1.1;white-space:nowrap}
 @media (max-width:1100px){.nf .side{width:330px}.nf .t{min-width:0;padding:0 12px}.nf .t small{display:none}}
 `;
 
   /* ---------------------------------------------------------------- settings (no student data, settings only) */
-  const DEF = { sec: 7, count: 10, answer: 'paper', sound: 'loud', beeps3: true, beepEach: true, rw: true, end: 'boxes', who: 'class', seats: 10, rec: '10x4', ptype: 'across', pcount: 'fit', ptimer: 0, pkey: true, psets: 1, pnod: false, nodHalf: 0 };
+  const DEF = { sec: 7, count: 10, answer: 'paper', sound: 'loud', beeps3: true, beepEach: true, rw: true, end: 'boxes', who: 'class', seats: 10, rec: '10x4', ptype: 'across', pcount: 'fit', ptimer: 0, pkey: true, psets: 1, pnod: false, nodHalf: 0, round: 'one', csteps: 8 };
   let SET = Object.assign({}, DEF);
   try { Object.assign(SET, JSON.parse(localStorage.getItem('awsajNF:set') || '{}')); } catch (e) { }
   const save = () => { try { localStorage.setItem('awsajNF:set', JSON.stringify(SET)); } catch (e) { } };
@@ -279,7 +286,9 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   }
 
   /* ---------------------------------------------------------------- one fact as HTML */
-  function boxHTML(a, show) { return '<span class="ab">' + String(a).split('').map(d => d === ':' ? '<b class="co">:</b>' : '<i>' + (show ? esc(d) : '') + '</i>').join('') + '</span>'; }
+  const frT = h => h.replace(/(\d+|□)\/(\d+|□)/g, (m, n, d) => '<span class="frac"><span>' + n + '</span><span>' + d + '</span></span>');   // "3/4", "□/8" drawn stacked
+  function boxHTML(a, show) { if (/^\d+\/\d+$/.test(a)) { const [n, d] = String(a).split('/'); return '<span class="frac fab"><span>' + boxHTML(n, show) + '</span><span>' + boxHTML(d, show) + '</span></span>'; }
+    return '<span class="ab">' + String(a).split('').map(d => d === ':' ? '<b class="co">:</b>' : '<i>' + (show ? esc(d) : '') + '</i>').join('') + '</span>'; }
   function dotsHTML(n) {
     if (n <= 6) {
       const pos = { 1: [5], 2: [1, 9], 3: [1, 5, 9], 4: [1, 3, 7, 9], 5: [1, 3, 5, 7, 9], 6: [1, 3, 4, 6, 7, 9] }[n] || [];
@@ -298,21 +307,41 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
       h += `<rect x="${x}" y="${y}" width="${W}" height="${H}" rx="4" fill="${NOTE[n] || '#E5E5E5'}" stroke="#555" stroke-width="1.5"/><rect x="${x + 4}" y="${y + 4}" width="${W - 8}" height="${H - 8}" rx="2.5" fill="none" stroke="#888" stroke-width=".8"/><text x="${x + W / 2}" y="${y + H / 2 + 1}" text-anchor="middle" dominant-baseline="central" font-family="Andika, Lexend, sans-serif" font-weight="700" font-size="15" fill="#222">QR ${n}</text>`; });
     return h + '</svg>';
   }
+  // pictures for the fraction skills: a bar, circle or rectangle cut into d equal parts, n shaded (one strong blue, dark lines)
+  function fracSVG(g) {
+    const n = g.n, d = g.d, F = '#2F7DD3', L = '#1C2733', s = i => i < n ? F : '#fff';
+    let w, h, b = '';
+    if (g.sh === 'circle') {
+      w = h = 132; const c = 66, r = 62;
+      if (d === 1) b = `<circle cx="${c}" cy="${c}" r="${r}" fill="${s(0)}"/>`;
+      else for (let i = 0; i < d; i++) { const a0 = 2 * Math.PI * i / d - Math.PI / 2, a1 = 2 * Math.PI * (i + 1) / d - Math.PI / 2, p = a => (c + r * Math.cos(a)).toFixed(2) + ' ' + (c + r * Math.sin(a)).toFixed(2);
+        b += `<path d="M${c} ${c}L${p(a0)}A${r} ${r} 0 ${a1 - a0 > Math.PI ? 1 : 0} 1 ${p(a1)}Z" fill="${s(i)}" stroke="${L}" stroke-width="3" stroke-linejoin="round"/>`; }
+      b += `<circle cx="${c}" cy="${c}" r="${r}" fill="none" stroke="${L}" stroke-width="4"/>`;
+    } else {
+      const rows = g.sh === 'rect' ? ({ 4: 2, 6: 2, 8: 2, 9: 3, 10: 2, 12: 3 }[d] || 1) : 1, cols = d / rows;
+      const cw = g.sh === 'rect' ? 44 : Math.min(48, 240 / d), ch = g.sh === 'rect' ? 44 : 52;
+      w = cols * cw + 4; h = rows * ch + 4;
+      for (let i = 0; i < d; i++) b += `<rect x="${2 + (i % cols) * cw}" y="${2 + Math.floor(i / cols) * ch}" width="${cw}" height="${ch}" fill="${s(i)}" stroke="${L}" stroke-width="3"/>`;
+      b += `<rect x="2" y="2" width="${cols * cw}" height="${rows * ch}" fill="none" stroke="${L}" stroke-width="4"/>`;
+    }
+    return `<svg class="fpic ${g.sh}" viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${n} of ${d} equal parts shaded">${b}</svg>`;
+  }
   function gPic(g, size) {
     if (g.k === 'clock') return window.AwsajClock ? window.AwsajClock.clockSVG(g.h, g.m, { size: size || '4.5cm' }) : '<b>' + g.h + ':' + String(g.m).padStart(2, '0') + '</b>';
     if (g.k === 'money') return notesSVG(g.v);
+    if (g.k === 'frac') return fracSVG(g);
     return '';
   }
   if (!window.AwsajClock && !document.querySelector('script[src$="paper/clock.js"]')) { const sc = document.createElement('script'); sc.src = DIR + '../paper/clock.js'; document.head.appendChild(sc); }
   // show: false = the problem only; true = with its answer (in the box, or "= answer" after it)
   function factHTML(f, show) {
     let core;
-    if (f.g) return '<span class="gpic">' + gPic(f.g, '1em') + '</span><span class="gq">' + f.t.replace(/^[^?]*\?\s*/, '').split('□').map(esc).join(boxHTML(f.a, show)) + '</span>';
+    if (f.g) return '<span class="gpic">' + gPic(f.g, '1em') + '</span><span class="gq">' + frT(esc(f.t.replace(/^[^?]*\?\s*/, ''))).split('□').join(boxHTML(f.a, show)) + '</span>';
     if (f.f === 'bar' && f.x) core = '<span class="frac"><span>' + esc(f.x[0]) + '</span><span>' + esc(f.x[1]) + '</span></span>';
     else if (f.f === 'bracket' && f.x) core = '<span class="ldiv"><span class="dv">' + esc(f.x[1]) + '</span><span class="dd">' + esc(f.x[0]) + '</span></span>';
     else if (f.p) core = '<span class="pic">' + f.p + '</span>';
     else if (f.d) core = dotsHTML(f.d);
-    else if (f.t.indexOf('□') >= 0) return f.t.split('□').map(esc).join(boxHTML(f.a, show));
+    else if (f.t.indexOf('□') >= 0) return frT(esc(f.t)).split('□').join(boxHTML(f.a, show));
     else core = esc(f.t);
     if (f.p || f.d) core = '<span style="font-size:.5em;vertical-align:middle;margin-right:.3em">How many?</span>' + core;
     return core + (show ? ' = <span style="color:#0D47A1">' + esc(f.a) + '</span>' : '');
@@ -384,7 +413,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     const T = (k, ic, b, s) => `<button class="t${tab === k ? ' on' : ''}" data-tab="${k}"><b>${I(ic)}${b}</b><small>${s}</small></button>`;
     const nsk = INDEX ? Object.values(INDEX.grades).reduce((s, g) => s + g.skills.length, 0) : '';
     return `<div class="fnav"><div class="strip"><div class="tagv">${I('zap')}</div>${T('mix', 'star', 'This lesson’s mix', 'Recommended')}${T('pick', 'list', 'Pick skills', nsk ? nsk + ' skills, 7 grades' : 'Ladders, strands, grades')}${T('print', 'printer', 'Print', 'Sheets and recording paper')}</div>
-      <span class="sp"></span><button class="b" data-act="close">${I('x')} Close</button></div>`;
+      <span class="sp"></span><button class="b" data-act="fb" title="Feedback on Number Fluency: tell us what is wrong or what you need">${I('chat')} Feedback</button><button class="b" data-act="close">${I('x')} Close</button></div>`;
   }
   function render() {
     if (!root || root.classList.contains('full')) return;
@@ -414,7 +443,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   function side() {
     const n = SET.count, s = SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' seconds each';
     return `<div class="side"><div class="playbox"><div class="gh">${I('play')} Play</div>
-      <button class="big" data-act="play" data-who="class">${I('monitor')}<span><b>Whole class on the board</b><small>${n} problems · ${s} · ${SET.answer === 'say' ? 'say it, around the class' : 'write on the recording paper'}</small></span></button>
+      <button class="big" data-act="play" data-who="class">${I('monitor')}<span><b>Whole class on the board</b><small>${clsLine() || `${n} problems · ${s} · ${SET.answer === 'say' ? 'say it, around the class' : 'write on the recording paper'}`}</small></span></button>
       <button class="big w" data-act="play" data-who="one">${I('user')}<span><b>One student</b><small>${n} problems · says the answer · you tap Right or Wrong</small></span></button>
       <button class="big w" data-tab="set">${I('timer')}<span><b>Settings</b><small>Time, problems, how students answer, sounds</small></span></button></div>
       <div class="printbox"><div class="gh">${I('printer')} Print</div>
@@ -437,7 +466,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
     return `<div class="body"><div style="flex:1;display:flex;flex-direction:column;min-width:0"><div class="tabs">${T('ladder', 'Skill ladders', 'level by level')}${T('strand', 'By strand', (INDEX ? INDEX.strands.length : 6) + ' strands')}${T('grade', 'By grade', 'PK4 to Grade 5')}</div><div class="tabpanel">${inner}</div></div>
       <div class="side"><div class="card" style="flex:1;display:flex;flex-direction:column;overflow:auto"><div class="kick">Your pick</div><div class="h2" style="margin:4px 0 10px">${picks.length} ${picks.length === 1 ? 'choice' : 'choices'}${picks.length > 1 ? ', mixed' : ''}</div>${yp || '<div class="sub">Tick a level or a skill to add it.</div>'}
       ${picks.length ? '' : '<div class="sub" style="margin-top:4px">Tick to add, tap ✕ to take one out. Up to 6. Problems take turns from each choice.</div>'}<span class="sp"></span>
-      <button class="go" data-act="play" data-who="class" ${picks.length ? '' : 'disabled'}><span>${I('monitor')} Whole class</span><small>${SET.count} problems · ${SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' s each'}</small></button>
+      <button class="go" data-act="play" data-who="class" ${picks.length ? '' : 'disabled'}><span>${I('monitor')} Whole class</span><small>${clsLine() || `${SET.count} problems · ${SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' s each'}`}</small></button>
       <button class="b" style="margin-top:8px;width:100%" data-act="play" data-who="one" ${picks.length ? '' : 'disabled'}>${I('user')} One student</button>
       <div class="lab" style="margin:14px 0 6px;display:flex;align-items:center;gap:8px">${I('printer')} Print these skills</div>
       <div class="pq"><button class="b" data-act="pquick" data-t="across" ${picks.length ? '' : 'disabled'}><b>Mixed</b><small>one page, shuffled</small></button><button class="b" data-act="pquick" data-t="sections" ${picks.length > 1 ? '' : 'disabled'}><b>By section</b><small>A, B, C bands</small></button><button class="b" data-act="pquick" data-t="each" ${picks.length ? '' : 'disabled'}><b>Page each</b><small>one per skill</small></button></div>
@@ -477,21 +506,22 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   function sw(key, b, s) { return `<div class="sw"><div style="flex:1"><b>${b}</b><small>${s}</small></div><button class="tog${SET[key] ? ' on' : ''}" data-tg="${key}" role="switch" aria-checked="${!!SET[key]}" aria-label="${esc(b)}"></button></div>`; }
   function chips() { return picks.map((p, i) => `<span class="chip pl" style="font-size:15px;padding:6px 10px"><span class="n" style="width:26px;height:26px;font-size:14px">${LET[i]}</span>${esc(pickName(p).t)}</span>`).join(''); }
   function setView() {
-    const who = SET.who;
-    const goT = who === 'one' ? `Start: one student, ${SET.count} problems` : `Start: ${SET.count} problems, ${SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' seconds each'}`;
-    const goS = who === 'one' ? 'The student says each answer · you tap Right or Wrong' : (SET.beeps3 ? '3 beeps, then ' : '') + (SET.answer === 'say' ? 'one seat answers each problem' : 'answers as boxes at the end');
+    const who = SET.who, rd = who === 'class' ? SET.round : 'one', b3 = SET.beeps3 ? '3 beeps, then ' : '';
+    const goT = who === 'one' ? `Start: one student, ${SET.count} problems` : rd !== 'one' ? 'Start: ' + clsLine().replace(/ · /g, ', ').toLowerCase() : `Start: ${SET.count} problems, ${SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' seconds each'}`;
+    const goS = who === 'one' ? 'The student says each answer · you tap Right or Wrong' : rd === 'four' ? b3 + '4 problems at once · tap a box to show its answer · four-box paper' : rd === 'chain' ? b3 + 'one step at a time · students write each total on the chain paper · then review' : b3 + (SET.answer === 'say' ? 'one seat answers each problem' : 'answers as boxes at the end');
     return `<div class="body" style="flex-direction:column"><div class="card" style="flex:1;overflow:auto;display:flex;flex-direction:column">
       <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid var(--line)">${I('timer')}<span class="h1">${who === 'one' ? 'One student' : 'Class round'}</span>${chips()}<span class="sp"></span><span class="sub">Saved on this device</span></div>
       <div style="display:flex;gap:40px;margin-top:6px;flex-wrap:wrap">
       <div style="flex:1;min-width:380px"><div class="lab">Who plays</div>${seg('who', [['class', 'Whole class'], ['one', 'One student']])}
-       <div class="lab">Time for each problem</div>${seg('sec', [[3, '3 s'], [5, '5 s'], [7, '7 s'], [10, '10 s'], [15, '15 s'], [20, '20 s'], ['tap', 'Tap']])}
-       <div class="lab">Problems</div>${seg('count', [[10, '10'], [15, '15'], [20, '20']])}
-       ${who === 'class' ? `<div class="lab">How students answer</div>${seg('answer', [['paper', 'Write on the recording paper'], ['say', 'Say it, around the class']])}
+       ${who === 'class' ? `<div class="lab">Round</div>${seg('round', [['one', 'One at a time'], ['four', 'Four boxes'], ['chain', 'Chain']])}` : ''}
+       <div class="lab">${rd === 'chain' ? 'Time for each step' : 'Time for each problem'}</div>${seg('sec', [[3, '3 s'], [5, '5 s'], [7, '7 s'], [10, '10 s'], [15, '15 s'], [20, '20 s'], ['tap', 'Tap']])}
+       ${rd === 'four' ? `<div class="sub" style="margin-top:8px">A set of 4 gets 4 times this: ${SET.sec === 'tap' ? 'no timer' : SET.sec * 4 + ' seconds'}. Two sets, as on the four-box answer sheet.</div>` : rd === 'chain' ? `<div class="lab">Steps in a chain</div>${seg('csteps', [[5, '5'], [8, '8'], [10, '10']])}<div class="sub" style="margin-top:8px">Three chains, as on the chain answer sheet.</div>` : `<div class="lab">Problems</div>${seg('count', [[10, '10'], [15, '15'], [20, '20']])}`}
+       ${who === 'class' && rd === 'one' ? `<div class="lab">How students answer</div>${seg('answer', [['paper', 'Write on the recording paper'], ['say', 'Say it, around the class']])}
        <div class="sub" style="margin-top:8px">Recording paper: answers at the end as boxes. Say it: one seat for each problem, you tap thumbs up or down.</div>
-       ${SET.answer === 'say' ? `<div class="lab">Seats</div>${seg('seats', [[6, '6'], [8, '8'], [10, '10'], [12, '12']])}` : ''}` : `<div class="sub" style="margin-top:12px">The student says the answer out loud. You tap Right or Wrong (or press R, W, S to skip). When time runs out the problem counts as not yet.</div>`}</div>
+       ${SET.answer === 'say' ? `<div class="lab">Seats</div>${seg('seats', [[6, '6'], [8, '8'], [10, '10'], [12, '12']])}` : ''}` : who === 'class' ? `<div class="sub" style="margin-top:8px">Print the answer sheet: Print, Recording paper, More answer sheets (${rd === 'four' ? 'four boxes' : 'chains'}).</div>` : `<div class="sub" style="margin-top:12px">The student says the answer out loud. You tap Right or Wrong (or press R, W, S to skip). When time runs out the problem counts as not yet.</div>`}</div>
       <div style="flex:1;min-width:380px"><div class="lab">Sounds</div>${seg('sound', [['loud', 'Loud'], ['soft', 'Soft'], ['off', 'Off']])}
        ${sw('beeps3', '3 beeps before it starts', 'Beep 3, beep 2, beep 1, then problem 1.')}${sw('beepEach', 'Beep on each new problem', 'A loud beep when the next problem comes.')}${sw('rw', 'Right and Wrong sounds', 'A happy sound for thumbs up, a low sound for thumbs down.')}
-       ${who === 'class' && SET.answer === 'paper' ? `<div class="lab">At the end</div>${seg('end', [['boxes', 'Problems as boxes'], ['all', 'Show every answer']])}` : ''}</div></div>
+       ${who === 'class' && rd === 'one' && SET.answer === 'paper' ? `<div class="lab">At the end</div>${seg('end', [['boxes', 'Problems as boxes'], ['all', 'Show every answer']])}` : ''}</div></div>
       </div><div style="display:flex;gap:12px;margin-top:12px"><button class="b" style="min-height:76px" data-tab="mix">${I('left')} Back</button><button class="go" style="flex:1;min-height:76px" data-act="play" data-who="${who}"><span>${I('play')} ${goT}</span><small>${goS}</small></button></div></div>`;
   }
 
@@ -501,14 +531,23 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   const psubTabs = () => `<div class="tabs" style="margin-bottom:12px"><button class="tb${psub === 'sheets' ? ' on' : ''}" data-psub="sheets">Practice sheets <small>problems on paper</small></button><button class="tb${psub === 'rec' ? ' on' : ''}" data-psub="rec">Recording paper <small>for the board rounds</small></button></div>`;
   function printView() {
     if (psub === 'sheets') return sheetsView();
+    if (!window.AwsajNFTemplates && !npWait) NPload(render);
     const cards = RECS.map(([k, n, r]) => `<button class="rec${SET.rec === k ? ' on' : ''}" data-set="rec" data-v="${k}"><b>${n} answers a round</b><small>${r} ${r > 1 ? 'rounds' : 'round'} on one sheet</small>${recMini(n, r)}</button>`).join('');
     return `<div class="body"><div class="card" style="flex:1;overflow:auto">${psubTabs()}<div style="display:flex;align-items:center;gap:12px">${I('printer')}<span class="h1">Recording paper</span></div>
       <div class="sub" style="margin-top:6px">For the whole class round. Each number has an answer box and a circle to tick or cross. Every round has its own Date, Skill and Score. The sheet works with any skill, so print a stack once.</div>
       <div class="recs">${cards}</div>
+      ${window.AwsajNFTemplates ? `<div class="lab" style="margin-top:14px">More answer sheets</div><div class="recs">${window.AwsajNFTemplates.list.map(t => `<button class="rec" data-act="ptmpl" data-v="${t.id}"><b>${esc(t.name)}</b><small>${esc(t.what)}</small></button>`).join('')}</div>` : ''}
       <div style="display:flex;gap:10px;margin-top:16px"><button class="go" style="width:auto;flex:1" data-act="printrec"><span>${I('printer')} Print the recording paper</span><small>${(RECS.find(x => x[0] === SET.rec) || RECS[0]).slice(1).join(' answers × ')} rounds · A4 · opens a new tab</small></button></div>
       </div>${side()}</div>`;
   }
-  /* --- Print: practice sheets (nfprint.js, loaded the first time) */
+  /* --- Print: practice sheets (nfprint.js, then the page files that add more page types, loaded the first time) */
+  const NP_FILES = ['nfprint.js', 'nfpages-a.js', 'nfpages-b.js', 'nfpages-c.js'];
+  let npWait = null;
+  function NPload(cb) {
+    if (window.AwsajNFPrint && window.AwsajNFPrint.ready) return cb();
+    if (!npWait) { npWait = []; let i = 0; const next = () => { if (i >= NP_FILES.length) { window.AwsajNFPrint.ready = true; const w = npWait; npWait = null; w.forEach(f => f()); return; } const sc = document.createElement('script'); sc.src = DIR + NP_FILES[i++]; sc.onload = next; sc.onerror = next; document.body.appendChild(sc); }; next(); }
+    npWait.push(cb);
+  }
   const PNAME = p => { if (p.k === 'L') return 'Level ' + p.id; const D = cache[p.g] && cache[p.g].v, sk = D && skillOf(D, p.id); return sk ? sk.name : String(p.id); };
   const PLEVEL = p => p.k === 'L' ? p.id : 0;   // a skill spans levels: its pill names it, no level pill
   const printPicks = () => picks.map(p => ({ name: PNAME(p), level: PLEVEL(p), facts: pool(p) })).filter(p => p.facts.length);
@@ -523,12 +562,12 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   function sheetsView() {
     SET.psets2 = SET.psets > 1;
     const NP = window.AwsajNFPrint;
-    if (!NP) { const sc = document.createElement('script'); sc.src = DIR + 'nfprint.js'; sc.onload = render; if (!document.querySelector('script[src$="nfprint.js"]')) document.body.appendChild(sc); return `<div class="body"><div class="card" style="flex:1">${psubTabs()}<div class="sub">Loading…</div></div>${side()}</div>`; }
+    if (!NP || !NP.ready) { NPload(render); return `<div class="body"><div class="card" style="flex:1">${psubTabs()}<div class="sub">Loading…</div></div>${side()}</div>`; }
     const need = picks.filter(p => !(cache[p.g] && cache[p.g].v));
     if (need.length) { Promise.all(need.map(p => loadV(p.g))).then(render); return `<div class="body"><div class="card" style="flex:1">${psubTabs()}<div class="sub">Loading…</div></div>${side()}</div>`; }
     const P = printPicks(), opt = pOpt();
     const tiles = NP.TYPES.map(t => { const pl = NP.plan(t.id, P, opt), on = SET.ptype === t.id;
-      return `<button class="ptile${on && !SET.pnod ? ' on' : ''}${pl.ok ? '' : ' off'}" data-set="ptype" data-v="${t.id}" ${pl.ok ? '' : 'disabled'}><span class="sk ${t.id}">${PSKETCH[t.id]}</span><span style="min-width:0"><b>${t.name}</b><small>${esc(pl.ok ? t.what : pl.why)}</small></span></button>`; }).join('')
+      return `<button class="ptile${on && !SET.pnod ? ' on' : ''}${pl.ok ? '' : ' off'}" data-set="ptype" data-v="${t.id}" ${pl.ok ? '' : 'disabled'}><span class="sk ${t.id}">${PSKETCH[t.id] || t.sketch || ''}</span><span style="min-width:0"><b>${t.name}</b><small>${esc(pl.ok ? t.what : pl.why)}</small></span></button>`; }).join('')
       + `<button class="ptile nod${SET.pnod ? ' on' : ''}" data-act="pnod"><span class="sk nod"><u>12</u><i></i><i></i><i></i><i></i></span><span style="min-width:0"><b>Number of the Day</b><small>One number, many jobs: trace it, build it, round it, compare it. A new number every print, Levels 1 to 7.</small></span></button>`;
     let pl = NP.plan(SET.ptype, P, opt);
     if (!pl.ok) { const first = NP.TYPES.find(t => NP.plan(t.id, P, opt).ok); if (first) { SET.ptype = first.id; pl = NP.plan(first.id, P, opt); } }
@@ -623,6 +662,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   function startPlay(who) {
     if (!picks.length) return;
     Promise.all(picks.map(p => loadV(p.g))).then(() => {
+      if (who === 'class' && SET.round !== 'one') return startBoard();
       const list = facts(picks, +SET.count);
       if (!list.length) return;
       stopPlay();
@@ -633,20 +673,21 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     });
   }
   function steps() {
+    if (G.hd) return G.hd();
     return G.list.map((f, i) => { const m = G.marks[i]; // paper rounds have no marks: the problems shown are plain filled numbers (students mark their own paper)
       const cls = i === G.i && !G.end ? 'n now' : m === 'r' ? 'n done' : m === 'w' || m === 't' ? 'n miss' : m === 's' ? 'n off' : i < G.i ? 'n' : 'n todo';
       return `<span class="${cls}">${m === 'r' ? I('check') : i + 1}</span>`; }).join('');
   }
   function top(sub) {
     return `<div class="top"><button class="b" data-act="stop">${I('x')} Stop</button>${TILE(40)}<div class="ttl"><b>${esc(title())}</b><small>${sub}</small></div><span class="sp"></span>
-      <div class="steps">${steps()}</div><button class="b" data-act="snd">${I(SET.sound === 'off' ? 'mute' : 'vol')} Sound ${SET.sound === 'off' ? 'off' : 'on'}</button>${G.end ? '' : `<button class="b" data-act="pause">${I(G.paused ? 'play' : 'pause')} ${G.paused ? 'Go on' : 'Pause'}</button>`}</div>`;
+      <div class="steps">${steps()}</div><button class="b" data-act="fb" title="Feedback on Number Fluency: tell us what is wrong or what you need">${I('chat')} Feedback</button><button class="b" data-act="snd">${I(SET.sound === 'off' ? 'mute' : 'vol')} Sound ${SET.sound === 'off' ? 'off' : 'on'}</button>${G.end ? '' : `<button class="b" data-act="pause">${I(G.paused ? 'play' : 'pause')} ${G.paused ? 'Go on' : 'Pause'}</button>`}</div>`;
   }
-  const subOf = () => G.mode === 'one' ? 'One student · says it out loud' : G.mode === 'say' ? 'Whole class · say it, around the class' : 'Whole class · write the answer on your paper';
+  const subOf = () => G.mode === 'one' ? 'One student · says it out loud' : G.mode === 'say' ? 'Whole class · say it, around the class' : G.mode === 'four' ? 'Whole class · four boxes · work in the same box on your paper' : G.mode === 'chain' ? 'Whole class · chain · write each total on your paper' : 'Whole class · write the answer on your paper';
   function countIn() {
     let k = 3;
-    const draw = () => { root.innerHTML = top(subOf()) + `<div class="stage"><div class="pc"><div style="text-align:center"><div class="sub" style="font-size:28px">Get ready</div><div class="count">${k}</div><div class="sub" style="font-size:22px">${G.mode === 'paper' ? 'Pencils ready. Write each answer in its box.' : G.mode === 'say' ? 'Seat 1 answers first.' : 'Say each answer out loud.'}</div></div></div></div>`; SND.count(); };
+    const draw = () => { root.innerHTML = top(subOf()) + `<div class="stage"><div class="pc"><div style="text-align:center"><div class="sub" style="font-size:28px">Get ready</div><div class="count">${k}</div><div class="sub" style="font-size:22px">${G.mode === 'say' ? 'Seat 1 answers first.' : G.mode === 'one' ? 'Say each answer out loud.' : 'Pencils ready. Write each answer in its box.'}</div></div></div></div>`; SND.count(); };
     draw();
-    G.intv = setInterval(() => { if (!G || G.paused) return; k--; if (k <= 0) { clearInterval(G.intv); G.intv = null; SND.start(); showProblem(true); } else draw(); }, 1000);
+    G.intv = setInterval(() => { if (!G || G.paused) return; k--; if (k <= 0) { clearInterval(G.intv); G.intv = null; SND.start(); (G.draw || showProblem)(true); } else draw(); }, 1000);
     keyFn = e => { if (e.key === 'Escape') stopToPanel(); };
   }
   function fit() {
@@ -678,7 +719,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (!manual) runTimer();
   }
   function runTimer() {
-    const dur = SET.sec * 1000; G.left = G.left != null ? G.left : dur; let last = performance.now();
+    const dur = G.dur || SET.sec * 1000; G.left = G.left != null ? G.left : dur; let last = performance.now();
     cancelAnimationFrame(G.raf);
     const tick = now => {
       if (!G) return;
@@ -686,7 +727,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       const bar = root.querySelector('#nfBar'), lt = root.querySelector('#nfLeft');
       if (bar) bar.style.width = Math.max(0, G.left / dur * 100) + '%';
       if (lt) lt.textContent = Math.max(0, Math.ceil(G.left / 1000)) + ' s';
-      if (G.left <= 0) { G.left = null; if (G.mode === 'paper') next(); else mark('t'); return; }
+      if (G.left <= 0) { G.left = null; if (G.onEnd) G.onEnd(); else if (G.mode === 'paper') next(); else mark('t'); return; }
       G.raf = requestAnimationFrame(tick);
     };
     G.raf = requestAnimationFrame(tick);
@@ -701,7 +742,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   function togglePause() {
     if (!G || G.end) return; G.paused = !G.paused;
     if (G.intv) { root.querySelector('.top').outerHTML = top(subOf()); return; }
-    const left = G.left; showProblem(true); G.left = left; if (SET.sec !== 'tap') runTimer();
+    const left = G.left; (G.draw || showProblem)(true); G.left = left; if (SET.sec !== 'tap' && !G.draw) runTimer();
   }
   function finish() {
     G.end = true; cancelAnimationFrame(G.raf); SND.done();
@@ -740,15 +781,113 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   }
   function stopToPanel() { stopPlay(); root.classList.remove('full'); root.style.top = headerBottom() + 'px'; render(); }
 
+  /* ---------------------------------------------------------------- board rounds (Tim 18 Dec; catalog S10, S12; mockups print/png/39, 40)
+     Four boxes: 2 sets of 4 problems in a 2 x 2 (one for each sign the picks have), one timer for the set (4 x the seconds),
+     tap a box or press 1 to 4 for its answer. Paper: answer sheet 'recfour'. Chain: 3 chains shown one step at a time
+     (steps from nfpages-b.js, NP.chainFor); students write each running total on 'recchain', then a review shows them. */
+  function clsLine() {
+    const t = SET.sec === 'tap';
+    return SET.round === 'four' ? 'Four boxes · 2 sets · ' + (t ? 'tap to go on' : SET.sec * 4 + ' seconds a set') : SET.round === 'chain' ? 'Chain · 3 chains of ' + SET.csteps + ' steps · ' + (t ? 'tap to go on' : SET.sec + ' seconds a step') : '';
+  }
+  const SIGNS = ['+', '−', '×', '÷'];
+  const sgn = f => f.g || f.p || f.d ? '' : f.f && f.x ? '÷' : (s => s.length === 1 ? s[0] : '')(SIGNS.filter(o => f.t.indexOf(o) >= 0));
+  const fkey = f => f.t + '|' + f.a, si = f => (SIGNS.indexOf(sgn(f)) + 5) % 5;
+  function fourSets() {
+    const all = picks.flatMap(p => pool(p).map(f => Object.assign({ pick: p }, f))), used = new Set(), sets = [];
+    const add = (s, f) => { s.push(f); used.add(fkey(f)); };
+    for (let k = 0; k < 2; k++) {
+      const s = [];
+      SIGNS.forEach(o => { const c = all.filter(f => sgn(f) === o && !used.has(fkey(f))); if (c.length) add(s, c[Math.floor(Math.random() * c.length)]); });
+      facts(picks, 24).forEach(f => s.length < 4 && !used.has(fkey(f)) && add(s, f));
+      while (s.length < 4) s.push(facts(picks, 1)[0]);   // a very small pool: a fact can come twice
+      sets.push(s.sort((a, b) => si(a) - si(b)));
+    }
+    return sets;
+  }
+  function startBoard() {
+    const go = () => {
+      stopPlay();
+      const NP = window.AwsajNFPrint, len = +SET.csteps || 8, all = picks.flatMap(pool), C = [];
+      if (SET.round === 'four') G = { who: 'class', mode: 'four', sets: fourSets(), set: 0, draw: drawFour, fit: fitBoard };
+      else {
+        for (let k = 0; k < 3 && NP && NP.chainFor; k++) { const p = picks[k % picks.length], c = (picks.length > 1 && NP.chainFor(pool(p), len, Math.random)) || NP.chainFor(all, len, Math.random); if (!c) break; C.push(c); }
+        G = { who: 'class', mode: 'chain', chains: C.length === 3 ? C : [], c: 0, draw: drawChain, fit: fitBoard };
+      }
+      G.hd = () => `<span class="chip pl" style="font-size:18px;padding:8px 14px">${G.mode === 'four' ? 'Set ' + (G.set + 1) + ' of 2' : 'Chain ' + (G.c + 1) + ' of 3 · ' + (G.rev ? 'review' : G.k ? 'step ' + G.k + ' of ' + len : 'start')}</span>`;
+      root.classList.add('full'); root.style.top = '0px';
+      boardGo();
+    };
+    Promise.all(picks.map(p => loadV(p.g))).then(() => SET.round === 'chain' ? NPload(go) : go());
+  }
+  function boardGo() {   // a new set or chain: 3 beeps (when on), then its first step
+    const C = G.chains && G.chains[G.c];
+    Object.assign(G, { list: G.mode === 'four' ? G.sets[G.set] : [], k: 0, rev: false, last: null, left: null, up: false, paused: false, dur: 0, onEnd: null });
+    G.shown = (G.mode === 'four' ? G.list : C ? C.steps : []).map(() => false);
+    if (SET.beeps3 && (G.mode === 'four' || C)) countIn(); else G.draw();
+  }
+  const pauseHTML = () => G.paused ? `<div class="paused">${I('pause')} Paused<button class="b pri" data-act="pause">${I('play')} Go on</button></div>` : '';
+  const timing = () => SET.sec !== 'tap' && !G.up && !G.rev;
+  function strip(meta, btns) {
+    return `<div class="tstrip">${I('timer')}${timing() ? `<span class="left" id="nfLeft">${Math.ceil((G.left != null ? G.left : G.dur) / 1000)} s</span><div class="tbar"><i id="nfBar"></i></div>` : ''}<span class="meta" style="${timing() ? '' : 'flex:1;white-space:normal'}">${meta}</span>${btns}</div>`;
+  }
+  function boardKeys(more) {
+    keyFn = e => { const k = e.key.toLowerCase(); if (k === 'escape') return stopToPanel(); if (k === 'p' && timing()) return togglePause(); more(k, e); };
+  }
+  function drawFour(noBeep) {
+    if (!noBeep) SND.next();
+    const S = G.list, last = G.set === 1; G.dur = SET.sec * 4000; G.onEnd = () => { G.up = true; SND.done(); drawFour(true); };
+    const cells = S.map((f, i) => `<button class="box fb${G.shown[i] ? ' on' : ''}${G.last === i ? ' sel' : ''}" data-act="fflip" data-i="${i}"><span class="n">${i + 1}</span><span class="bf fact">${factHTML(f, G.shown[i])}</span></button>`).join('');
+    root.innerHTML = top(subOf()) + `<div class="stage" style="position:relative"><div class="grid" style="grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr">${cells}</div>
+      ${G.last != null && supHTML(S[G.last]) ? `<div class="supbar"><span class="n">${G.last + 1}</span>${supHTML(S[G.last])}</div>` : ''}
+      ${strip(timing() ? SET.sec * 4 + ' seconds for all 4' : (G.up ? '<b>Time is up.</b> ' : '') + 'Tap a box (or press 1 to 4) to show its answer.', `<button class="b" data-act="fall">${I('eye')} Show all</button>${last ? `<button class="b" data-act="again">${I('redo')} New problems</button><button class="b pri" data-act="done">Done</button>` : `<button class="b pri" data-act="fnext">Next set ${I('right')}</button>`}`)}${pauseHTML()}</div>`;
+    fitBoard(); if (timing()) runTimer();
+    boardKeys((k, e) => { if (k >= '1' && k <= '4') root.querySelector(`[data-i="${+k - 1}"]`).click(); else if (k === 'a') root.querySelector('[data-act="fall"]').click(); else if (k === 'enter' || k === 'n' || k === 'arrowright') { const b = root.querySelector('[data-act="fnext"]'); if (b) b.click(); } else if (k === ' ' && timing()) togglePause(); });
+  }
+  const cf = n => n.toLocaleString('en-US');
+  const cop = s => s.op === 'double' ? 'double' : s.op === 'halve' ? 'halve' : s.op + ' ' + cf(s.b);
+  function cnext() {
+    if (!G || G.paused) return; cancelAnimationFrame(G.raf); G.left = null;
+    if (G.k >= G.chains[G.c].steps.length) { G.rev = true; SND.done(); return drawChain(true); }
+    G.k++; drawChain();
+  }
+  function drawChain(noBeep) {
+    const C = G.chains[G.c];
+    if (!C) { root.innerHTML = top(subOf()) + `<div class="stage"><div class="pc"><div class="csay" style="padding:30px">These skills have no whole-number steps for a chain.<br>Pick skills like 7 + 5, 6 × 4, double or half.<br><br><button class="b pri" data-act="stop">${I('left')} Back</button></div></div></div>`; return boardKeys(() => 0); }
+    const len = C.steps.length, k = G.k, more = G.c < 2;
+    if (G.rev) {   // review: each running total, tap to show
+      const tile = j => { const s = C.steps[j]; return `<button class="ctl cr${G.shown[j] ? ' on' : ''}${G.last === j ? ' now' : ''}" data-act="fflip" data-i="${j}"><small>step ${j + 1}</small>${esc(cop(s))}<b>${G.shown[j] ? cf(s.x) : '?'}</b></button>`; };
+      const rows = []; for (let j = 0; j < len; j += 5) rows.push(`<div class="ctrk">${j ? '<span class="cgo">Go on</span>' : `<span class="cst"><small>Start</small>${cf(C.start)}</span>`}${C.steps.slice(j, j + 5).map((_, q) => tile(j + q)).join('')}</div>`);
+      const L = G.last, prev = L ? C.steps[L - 1].x : C.start, s = L != null && C.steps[L];
+      const sf = s && { t: s.op === 'double' ? 'Double ' + cf(prev) : s.op === 'halve' ? 'Half of ' + cf(prev) : cf(prev) + ' ' + s.op + ' ' + cf(s.b), a: cf(s.x) };
+      root.innerHTML = top(subOf()) + `<div class="stage"><div class="pc"><div class="ccol"><div class="csay">Check your chain. Tap a step to show its total.</div>${rows.join('')}</div></div>
+        ${sf && supHTML(sf) ? `<div class="supbar"><span class="n">${L + 1}</span>${supHTML(sf)}</div>` : ''}
+        ${strip('The last total is the answer to circle.', `<button class="b" data-act="fone" ${G.shown.every(x => x) ? 'disabled' : ''}>${I('eye')} Show next</button><button class="b" data-act="fall">${I('eye')} Show all</button><button class="b" data-act="fhide">Hide all</button>${more ? `<button class="b pri" data-act="fnext">Next chain ${I('right')}</button>` : `<button class="b" data-act="again">${I('redo')} New chains</button><button class="b pri" data-act="done">Done</button>`}`)}</div>`;
+      return boardKeys(k => { if (/^[0-9]$/.test(k)) { const b = root.querySelector(`[data-i="${(+k + 9) % 10}"]`); if (b) b.click(); } else if (k === ' ' || k === 'enter' || k === 'arrowright') root.querySelector('[data-act="fone"]').click(); else if (k === 'a') root.querySelector('[data-act="fall"]').click(); else if (k === 'n' && more) root.querySelector('[data-act="fnext"]').click(); });
+    }
+    if (!noBeep) SND.next();
+    G.dur = SET.sec * 1000; G.onEnd = cnext;
+    const trk = `<div class="ctrk"><span class="cst"><small>Start</small>${cf(C.start)}</span>${C.steps.map((x, j) => `<span class="ctl${j + 1 === k ? ' now' : j >= k ? ' todo' : ''}"><small>step ${j + 1}</small>${j < k ? esc(cop(x)) : '?'}</span>`).join('')}</div>`;
+    root.innerHTML = top(subOf()) + `<div class="stage" style="position:relative"><div class="pc"><div class="ccol">${trk}<div class="cbig fact">${k ? esc(cop(C.steps[k - 1])) : 'Start with ' + cf(C.start)}</div>
+      <div class="csay">${k ? 'Keep the total in your head. Write it in step box ' + k + '.' : 'Write ' + cf(C.start) + ' in the START circle.'}</div></div></div>
+      ${strip(timing() ? SET.sec + ' seconds a step' : 'Tap Next step when the class is ready.', `<button class="b" data-act="crev">Review steps</button><button class="go" style="width:auto;min-height:56px;padding:4px 22px" data-act="cnext"><span>${k < len ? 'Next step' : 'Review'} ${I('right')}</span><small>or press Space</small></button>`)}${pauseHTML()}</div>`;
+    fitBoard(); if (timing()) runTimer();
+    boardKeys(k => { if (k === ' ' || k === 'enter' || k === 'arrowright' || k === 'n') cnext(); });
+  }
+  function fitBoard() {   // the biggest font that fits each box
+    root.querySelectorAll('.fb .bf, .cbig').forEach(e => { const b = e.parentNode, cb = e.classList.contains('cbig'); let fs = Math.min(cb ? b.parentNode.clientHeight * 0.42 : b.clientHeight * 0.5, cb ? 220 : 130); e.style.fontSize = fs + 'px';
+      for (let i = 0; i < 40 && (e.scrollWidth > b.clientWidth - (cb ? 40 : 64) || (!cb && e.scrollHeight > b.clientHeight - 70)); i++) { fs *= 0.92; e.style.fontSize = fs + 'px'; } });
+  }
+
   /* ---------------------------------------------------------------- sheet codes (Tim 18 Dec: the code holds the whole sheet)
      NF-<4-digit seed>-<letters>[-set]. The letters carry the page type, problems, timer, twin sets and the picks, so the
      same sheet can be rebuilt on any computer to mark it on the board. Nothing is stored anywhere. */
   const B32 = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
-  const C_TYPES = ['across', 'stacked', 'runs', 'sections', 'div3', 'pics'], C_COUNT = ['fit', 20, 30, 40], C_TIMER = [0, 30, 60, 120, 180, 300];
+  // v1 codes had 3 bits for the page type; v2 (18 Dec, more page types) has 4. Append new types at the end only.
+  const C_TYPES = ['across', 'stacked', 'runs', 'sections', 'div3', 'pics', 'sprint', 'eight', 'ladder20', 'hwhalf', 'fourcards', 'fourwork', 'chains', 'steppr'], C_COUNT = ['fit', 20, 30, 40], C_TIMER = [0, 30, 60, 120, 180, 300];
   const ck = (bits, seed) => (bits.reduce((s, b, i) => s + b * (i % 7 + 1), 0) + seed) % 32;
   function encCode(type, ps, opt, seed) {
     const bits = [], put = (v, n) => { for (let i = n - 1; i >= 0; i--) bits.push(v >> i & 1); };
-    put(1, 2); put(Math.max(0, C_TYPES.indexOf(type)), 3); put(Math.max(0, C_COUNT.indexOf(opt.count === 'fit' ? 'fit' : +opt.count)), 2);
+    const ti = Math.max(0, C_TYPES.indexOf(type)); if (ti < 6) { put(1, 2); put(ti, 3); } else { put(2, 2); put(ti, 4); } put(Math.max(0, C_COUNT.indexOf(opt.count === 'fit' ? 'fit' : +opt.count)), 2);
     put(Math.max(0, C_TIMER.indexOf(+opt.timer || 0)), 3); put(opt.sets > 1 ? 1 : 0, 1); put(ps.length - 1, 3);
     for (const p of ps) { const D = cache[p.g] && cache[p.g].v; put(GRADES.indexOf(p.g), 3); put(p.k === 'L' ? 0 : 1, 1); put(p.k === 'L' ? p.id - 1 : Math.max(0, (D.skills || []).findIndex(s => s.id === p.id)), 5); }
     while (bits.length % 5) bits.push(0); put(ck(bits, seed), 5);   // the last letter is the check
@@ -761,8 +900,8 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const seed = +m[1], bits = [];
     for (const c of m[2]) { const v = B32.indexOf(c); if (v < 0) return null; for (let i = 4; i >= 0; i--) bits.push(v >> i & 1); }
     let at = 0; const get = n => { let v = 0; for (let i = 0; i < n; i++) v = v * 2 + (bits[at++] || 0); return v; };
-    if (get(2) !== 1) return null;
-    const type = C_TYPES[get(3)], count = C_COUNT[get(2)], timer = C_TIMER[get(3)], sets = get(1) ? 2 : 1, np = get(3) + 1, ps = [];
+    const ver = get(2); if (ver !== 1 && ver !== 2) return null;
+    const type = C_TYPES[get(ver === 1 ? 3 : 4)], count = C_COUNT[get(2)], timer = C_TIMER[get(3)], sets = get(1) ? 2 : 1, np = get(3) + 1, ps = [];
     for (let i = 0; i < np; i++) { const g = GRADES[get(3)], k = get(1) ? 'S' : 'L', id = get(5); if (!g) return null; ps.push({ g, k, n: id }); }
     const body = bits.slice(0, bits.length - 5); if (at > body.length || body.slice(at).some(x => x)) return null;
     at = body.length; const c = get(5);
@@ -792,6 +931,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const ans = num(f.a), p = opOf(f), say = echoOf(f);
     let pic = '', cap = '', strat = '';
     if (f.g && f.g.k === 'clock') return { pic: '', cap: '', strat: f.g.m === 0 ? 'The long hand is on 12: o’clock. The short hand shows the hour.' : f.g.m === 30 ? 'The long hand is on 6: half past. The short hand is just past the hour.' : 'Short hand: the hour it has passed. Long hand: count the minutes by 5s from 12.', say };
+    if (f.g && f.g.k === 'frac') return { pic: '', cap: '', strat: 'Count all the equal parts: ' + f.g.d + '. That is the bottom number. Count the shaded parts: ' + f.g.n + '. That is the top number.', say };
     if (f.g && f.g.k === 'money') { const v = f.g.v.slice().sort((a, b) => b - a); return { pic: '', cap: '', strat: 'Start with the biggest note: ' + v.map((n, i) => v.slice(0, i + 1).reduce((s, x) => s + x, 0)).join(', ') + '.', say }; }
     if (p && /^\d+$/.test(String(f.a).replace(/,/g, ''))) {
       const { a, o, b } = p;
@@ -813,6 +953,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   // Class echo line: the fact said in words, the answer last (Class echo rules: short chunks)
   function echoOf(f) {
     if (f.d || f.p) return 'There are / <b>' + esc(f.a) + '</b>.';
+    if (f.g && f.g.k === 'frac') return f.g.n + ' of ' + f.g.d + ' equal parts / are shaded: <b>' + esc(f.a) + '</b>.';
     if (f.g) return f.g.k === 'clock' ? 'It is / <b>' + esc(f.a) + '</b>.' : 'There are / <b>QR ' + esc(f.a) + '</b>.';
     let m = /^(.+) = □ (.+)$/.exec(f.t); if (m && !/[+−×÷]/.test(m[1])) return esc(m[1]) + ' / is <b>' + esc(f.a) + ' ' + esc(m[2]) + '</b>.';
     if ((m = /^From (.+) to (.+) is □ minutes$/.exec(f.t))) return 'From ' + esc(m[1]) + ' to ' + esc(m[2]) + ' / is <b>' + esc(f.a) + ' minutes</b>.';
@@ -842,7 +983,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       const secs_ = D.html.split('<section class="sheet').slice(1).map(x => '<section class="sheet' + x.replace(/<\/body>[\s\S]*$/, ''));
       MK.found = { page: { css: (/<style>([\s\S]*?)<\/style>/.exec(D.html) || [])[1] || '', sheet: secs_[2 * (c.set - 1)], key: secs_[2 * (c.set - 1) + 1] }, title: it.title, list: it.list, secs: it.secs, code: it.code, info: tname + ' · ' + it.list.length + ' problems · ' + pickList(ps) + (c.sets > 1 ? ' · Set ' + c.set : '') };
     });
-    return window.AwsajNFPrint ? NPgo() : new Promise(res => { const sc = document.createElement('script'); sc.src = DIR + 'nfprint.js'; sc.onload = () => NPgo().then(res); document.body.appendChild(sc); });
+    return new Promise(res => NPload(() => NPgo().then(res)));
   }
   // "Grade 3 · Levels 2, 5 and 9" rather than a long list
   function pickList(ps) {
@@ -875,7 +1016,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     root.classList.add('full'); root.style.top = '0px'; drawMark();
   }
   function mtop() {
-    return `<div class="top"><button class="b" data-act="mstop">${I('x')} Stop</button>${TILE(40)}<div class="ttl" style="flex:none"><b>Mark a sheet</b><small>Tick your own sheet</small></div><span class="mchip">Sheet ${esc(M.code)}</span><span class="sp"></span>
+    return `<div class="top"><button class="b" data-act="mstop">${I('x')} Stop</button>${TILE(40)}<div class="ttl" style="flex:none"><b>Mark a sheet</b><small>Tick your own sheet</small></div><span class="mchip">Sheet ${esc(M.code)}</span><span class="sp"></span><button class="b" data-act="fb" title="Feedback on Number Fluency: tell us what is wrong or what you need">${I('chat')} Feedback</button>
       ${M.mode === 'one' ? `<span class="mprog"><b>Problem ${M.i + 1} of ${M.list.length}</b><span class="tbar"><i style="width:${(M.i + 1) / M.list.length * 100}%"></i></span></span>` : ''}</div>`;
   }
   function drawMark() {
@@ -989,6 +1130,11 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (d.psub) { psub = d.psub; if (d.tab) tab = d.tab; return render(); }
     const a = d.act;
     if (a === 'close') return close();
+    // Feedback (Tim 18 Dec: feedback on every new panel): the player's own Feedback box, named after the screen open now
+    if (a === 'fb') { const P = window.AwsajPlayer, m = document.getElementById('fbm'); if (!P || !P.feedback) return;
+      if (G && !G.end && !G.paused) togglePause();   // the clock stops while the teacher writes
+      const part = 'Number Fluency · ' + (M ? 'Mark a sheet' : G ? 'Playing' : ({ mix: 'This lesson’s mix', pick: 'Pick skills', print: SET.pnod ? 'Print · Number of the Day' : 'Print' })[tab] || tab);
+      if (m) m.style.zIndex = '100000'; P.feedback({ part }); return; }
     if (a === 'lvl') { const D = cache[GID].v, cur = picks.length === 1 && picks[0].k === 'L' && picks[0].g === GID ? picks[0].id : lessonLevel; picks = [{ g: GID, k: 'L', id: Math.max(1, Math.min(D.levels.length, cur + +d.d)) }]; return render(); }
     if (a === 'mix') { picks = [{ g: GID, k: 'L', id: lessonLevel }]; tab = 'mix'; return render(); }
     if (a === 'lgrade') { lgrade = d.g; return render(); }
@@ -1001,6 +1147,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'unpick') { picks.splice(+d.i, 1); return render(); }
     if (a === 'play') { SET.who = d.who; save(); return startPlay(d.who); }
     if (a === 'printrec') return printRec();
+    if (a === 'ptmpl') { const win = window.open('', '_blank'); return NPload(() => { const T = window.AwsajNFTemplates; if (!T) { if (win) win.close(); return; } (T.load ? T.load() : Promise.resolve()).then(() => T.open(d.v, { grade: GID, win, fonts: new URL(DIR + 'fonts/', location.href).href })); }); }
     if (a === 'recq') { SET.rec = d.v; save(); return printRec(); }
     if (a === 'pnod') { SET.pnod = true; save(); return render(); }
     if (a === 'nodlv') { nodLv = +d.v; return render(); }
@@ -1028,7 +1175,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
       const win = window.open('', '_blank');   // opened now, while it is still the click, so the browser lets it through
       if (win) win.document.write('<p style="font:18px system-ui;padding:20px">Making the sheet…</p>');
       const go = () => Promise.all(picks.map(p => loadV(p.g))).then(() => window.AwsajNFPrint.open(d.t, printPicks(), Object.assign(pOpt(), codeOpt(d.t), { key: true, win })));
-      if (window.AwsajNFPrint) go(); else { const sc = document.createElement('script'); sc.src = DIR + 'nfprint.js'; sc.onload = go; document.body.appendChild(sc); }
+      NPload(go);
       return;
     }
     if (a === 'pnew') { pcode = 1000 + Math.floor(Math.random() * 8990); return render(); }
@@ -1036,6 +1183,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     // in play
     if (a === 'stop') return stopToPanel();
     if (a === 'pause') return togglePause();
+    if (a === 'snd' && G && G.draw && !G.intv) { SET.sound = SET.sound === 'off' ? 'loud' : 'off'; save(); return G.draw(true); }
     if (a === 'snd') { SET.sound = SET.sound === 'off' ? 'loud' : 'off'; save(); const t = root.querySelector('.top'); if (t) t.outerHTML = top(G.end ? (G.mode === 'paper' ? 'Time is up · mark your paper' : 'Finished') : subOf()); return; }
     if (a === 'mark') return mark(d.m);
     if (a === 'next') return next();
@@ -1045,6 +1193,13 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (a === 'hideall') { G.shown = G.list.map(() => false); G.last = null; return boxes(); }
     if (a === 'shownext') { const i = G.shown.indexOf(false); if (i >= 0) { G.shown[i] = true; G.last = i; } return boxes(); }
     if (a === 'score') { b.textContent = 'Hands up: ' + G.list.length + ' right? ' + (G.list.length - 1) + '? ' + (G.list.length - 2) + '?…'; return; }
+    if (a === 'fflip') { const i = +d.i; G.shown[i] = !G.shown[i]; G.last = G.shown[i] ? i : null; return G.draw(true); }
+    if (a === 'fall') { G.shown = G.shown.map(() => true); G.last = null; return G.draw(true); }
+    if (a === 'fhide') { G.shown = G.shown.map(() => false); G.last = null; return G.draw(true); }
+    if (a === 'fone') { const i = G.shown.indexOf(false); if (i >= 0) { G.shown[i] = true; G.last = i; } return G.draw(true); }
+    if (a === 'fnext') { if (G.mode === 'four') G.set++; else G.c++; return boardGo(); }
+    if (a === 'cnext') return cnext();
+    if (a === 'crev') { cancelAnimationFrame(G.raf); G.left = null; G.rev = true; return G.draw(true); }
     if (a === 'again') { const who = G.who; return startPlay(who); }
     if (a === 'levelup') { const p = picks[0]; picks = [{ g: p.g, k: 'L', id: p.id + 1 }]; return stopToPanel(); }
     if (a === 'done') return stopToPanel();
@@ -1056,7 +1211,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     if (keyFn && root.classList.contains('full')) { e.preventDefault(); e.stopImmediatePropagation(); keyFn(e); return; }
     if (e.key === 'Escape') { e.stopImmediatePropagation(); close(); }
   }, true);
-  window.addEventListener('resize', () => { if (isOpen() && !root.classList.contains('full')) root.style.top = headerBottom() + 'px'; if (G && !G.end) fit(); });
+  window.addEventListener('resize', () => { if (isOpen() && !root.classList.contains('full')) root.style.top = headerBottom() + 'px'; if (G && G.fit) G.fit(); else if (G && !G.end) fit(); });
 
   /* ---------------------------------------------------------------- the header button */
   let bound = false;
@@ -1098,6 +1253,6 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     let k = 0; const ft = setInterval(() => { fitTitle(); if (++k > 20) clearInterval(ft); }, 750);
     if (window.ResizeObserver) { const ro = new ResizeObserver(() => fitTitle()); const w = setInterval(() => { const h = $('aphdr'); if (h) { [...h.children].forEach(c => ro.observe(c)); clearInterval(w); } }, 500); }
     let n = 0; if (place()) return; const t = setInterval(() => { if (place() || ++n > 30) clearInterval(t); }, 300); }
-  window.AwsajNF = { open, close, facts: (ps, n) => facts(ps || picks, n || 10), loadV, factHTML, plain, notesSVG, gPic };
+  window.AwsajNF = { open, close, facts: (ps, n) => facts(ps || picks, n || 10), loadV, factHTML, plain, notesSVG, fracSVG, gPic };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
