@@ -342,6 +342,8 @@ const VIEW = () => {
     ok(L && L.hops >= 3 && L.heads >= L.hops, `arrows: every hop has a filled arrowhead (${L && L.heads} heads, ${L && L.hops} hops)`);
     ok(L && L.endOff <= 2, `arrows: every arrow ends on its tick (${L && L.endOff})`);
     ok(!errs.length, `arrows: no page errors (${errs.slice(0, 3).join(' | ')})`);
+    // house style for a generated run (no Write it data in g3-represent-numbers-to-1000): a goal line and a "Point to" Why pill on the last step
+    ok(L && L.st.source !== 'write' && L.st.goal && /^Why\? Point to /.test(L.why), `house style: a goal line and a generated Why pill on the last step (${L && L.st.goal} / ${L && L.why})`);
     // "4 + 4 + 4 =": one number line from 0, one + 4 hop per group, no parts and no "carry down", 12 at the end
     ({ v, errs } = await runIn('g2-partition-a-rectangle-into-rows-and-columns-of-squares', 'pre-1')); L = v[v.length - 1];
     ok(L && v.every(x => x.parts <= 1 && !x.carry), `4 + 4 + 4: one number line, no Part 2 and no "carry down" (${v.map(x => x.parts)})`);
@@ -394,7 +396,7 @@ const VIEW = () => {
     // the number line over a context range (Tim, 6 Dec): 1 less than 7 on 0 to 10, every tick labelled
     ({ v, errs } = await runIn('k-1-less', 'ido-0')); L = v[v.length - 1];
     ok(L && L.st.visual === 'hops' && ['0', '1', '5', '10'].every(n => L.ctx.includes(n)), `context range: 1 less than 7 on a 0 to 10 line (${L && L.ctx.join(' ')})`);
-    ok(L && L.st.goal && /^Why\? \S/.test(L.why), `house style: a goal line and a Why pill on the last step (k-1-less ido-0 now has L5 Write it data, so its Why is the written line, not a Point to prompt) (${L && L.st.goal} / ${L && L.why})`);
+    ok(L && L.st.source === 'write' && L.st.goal === 'We find: 1 less than 7.' && L.why === 'Why? 1 less is 1 jump back: 7 jump back 1 is 6.', `house style: k-1-less ido-0 (L5 Write it data) shows its written goal and Why pill on the last step (${L && L.st.goal} / ${L && L.why})`);
     // stacked fractions: "Write 1 over 4." in a fraction lesson is written 1/4, stacked
     { const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage();
       await p.goto(`http://127.0.0.1:${PORT}/lessons/g1-recognise-a-quarter/index.html`, { waitUntil: 'load' });

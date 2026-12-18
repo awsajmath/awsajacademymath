@@ -265,13 +265,13 @@
    "1 more than a number is 24.",
    "Step back 1 from 24.",
    "1 less than a number is 27.",
-   "Step on 1 from 27.",
+   "Step forward 1 from 27.",
    "So 1 more than 23 is 24. 1 less than 28 is 27."
   ],
   "why": "23 is just before 24, and 28 is just after 27.",
   "say": [
    "Go back 1 from 24: 23.",
-   "Go on 1 from 27: 28."
+   "Count on 1 from 27: 28."
   ],
   "answer": "The missing numbers are 23 and 28."
  },

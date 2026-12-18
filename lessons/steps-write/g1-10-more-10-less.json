@@ -117,7 +117,7 @@
    "10 less than 23: the tens go down 1. That is 13.",
    "10 more than what is 43? Think 10 less than 43: 33.",
    "10 less than what is 73? Think 10 more than 73: 83.",
-   "So 33, 13, 33 and 83."
+   "So 10 more than 23 is 33. 10 less than 23 is 13. The starts are 33 and 83."
   ],
   "why": "Each time only the tens change by 1. The ones stay the same.",
   "say": [
@@ -125,7 +125,7 @@
    "10 less: tens go down 1.",
    "The ones stay the same."
   ],
-  "answer": "10 more than 23 is 33, 10 less than 23 is 13, 10 more than 33 is 43, 10 less than 83 is 73."
+  "answer": "10 more than 23 is 33. 10 less than 23 is 13. 10 more than 33 is 43. 10 less than 83 is 73."
  },
  "wedo-3": {
   "goal": "We find: the new prices, each 10 dh less.",

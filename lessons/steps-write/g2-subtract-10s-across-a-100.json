@@ -135,9 +135,9 @@
   "steps": [
    "The numbers go back 10 each time.",
    "Find 10 less than 500.",
-   "500 has 0 tens. Exchange 1 hundred for 10 tens. Take 1 ten.",
-   "Look at 499, 490 and 400.",
-   "So circle 490."
+   "500 has 0 tens. Exchange 1 hundred for 10 tens.",
+   "Take 1 ten.",
+   "So circle 490, not 499 or 400."
   ],
   "why": "10 less than 500 is 4 hundreds and 9 tens: 490.",
   "say": [

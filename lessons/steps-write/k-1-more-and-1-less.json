@@ -170,7 +170,7 @@
  "youdo-0": {
   "goal": "We find: how many children now.",
   "steps": [
-   "Count the children in fives: 5, 10, 11, 12, 13.",
+   "Count the children: 5, 10, then 11, 12, 13.",
    "1 more child sits down.",
    "Say the next number after 13.",
    "So 1 more than 13 is 14."
@@ -293,7 +293,7 @@
   "goal": "We find: the missing numbers.",
   "steps": [
    "13 is 1 more than a number. Step back 1 from 13.",
-   "12 is 1 less than a number. Step on 1 from 12.",
+   "12 is 1 less than a number. Step forward 1 from 12.",
    "So 13 is 1 more than 12. 12 is 1 less than 13."
   ],
   "why": "12 and 13 are next to each other: 13 is 1 more, 12 is 1 less.",

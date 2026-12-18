@@ -17,7 +17,7 @@
  "ido-0": {
   "goal": "We find: 1,000, 100, 10 and 1 more and less than 3,615.",
   "steps": [
-   "Name the place: 1,000 thousands, 100 hundreds, 10 tens, 1 ones.",
+   "1,000 is thousands. 100 is hundreds. 10 is tens. 1 is ones.",
    "More: add 1 in that place. 4,615, 3,715, 3,625, 3,616.",
    "Less: take 1 from that place. 2,615, 3,515, 3,605, 3,614.",
    "So more: 4,615, 3,715, 3,625, 3,616. Less: 2,615, 3,515, 3,605, 3,614."
