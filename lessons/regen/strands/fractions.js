@@ -3660,7 +3660,7 @@
       s.push({ text: 'Write the ' + (sub ? 'subtraction.' : 'sum.'), change: ax + ' ' + op + ' ' + F(X, L) + ' = ' + cx, say: 'Check: it makes ' + cx + '.' });
       if (show === 'num') {
         var wrong = sub ? (A + Cn) : (Cn + A), wtxt = sub ? 'added, not subtracted.' : 'added, not found the missing part.';
-        if (a.d !== L && !a.w) { wrong = sub ? Math.abs(a.n - Cn) : Cn - a.n; wtxt = 'did not change ' + F(a.n, a.d) + ' to ' + denWord(L) + '.'; }
+        if (a.d !== L && !a.w) { wrong = sub ? Math.abs(a.n - Cn) : Cn - a.n; wtxt = 'did not change ' + F(a.n, a.d) + ' to ' + (L === 100 ? 'hundredths' : denWord(L)) + '.'; }
         if (wrong === X || wrong < 1) { wrong = sub ? A + Cn : Cn + A; wtxt = 'added, not found the missing part.'; }
         return out({ prompt: 'Find the missing numerator.', frame: frame, picture: '', steps: s, mistake: wrong + ' = ' + wtxt },
           { ans: [String(X)], format: 'number', text: F(X, L) }, { id: v.id });
@@ -3920,7 +3920,7 @@
           st9 = cx[0].replace('{N}', K.fmt(N9)).replace('{A}', A) + ' ' + f1 + ' ' + cx[1] + ' ' + f2 + ' ' + cx[2]; q9 = cx[3]; fr9 = '[] ' + cx[4];
           s.push(ofStep(f1, N9, p1, 'There are ' + K.fmt(p1) + ' ' + cx[4] + '.'));
           s.push(ofStep(f2, p1, ans9, ''));
-          mk9 = K.fmt(N9 / v.f2[1] * v.f2[0]) + ' = found ' + f2 + ' of all ' + K.fmt(N9) + '.';
+          mk9 = (N9 * v.f2[0]) % v.f2[1] ? 'Found ' + f2 + ' of all ' + K.fmt(N9) + ', not of the ' + cx[4] + '.' : K.fmt(N9 / v.f2[1] * v.f2[0]) + ' = found ' + f2 + ' of all ' + K.fmt(N9) + '.';
         } else if (v.c === 'rest') {
           var left9 = N9 - p1; ans9 = left9 - left9 / v.f2[1] * v.f2[0];
           st9 = A + ' has QR ' + K.fmt(N9) + '. ' + A + ' spends ' + f1 + ' of it. Then ' + A + ' spends ' + f2 + ' of what is left.'; q9 = 'How much money does ' + A + ' have now?'; fr9 = 'QR []';
@@ -3928,14 +3928,14 @@
           s.push({ text: 'Find what is left.', change: K.fmt(N9) + ' − ' + K.fmt(p1) + ' = ' + K.fmt(left9), say: 'QR ' + K.fmt(left9) + ' is left.' });
           s.push(ofStep(f2, left9, left9 / v.f2[1] * v.f2[0], ''));
           s.push({ text: 'Take it away.', change: K.fmt(left9) + ' − ' + K.fmt(left9 / v.f2[1] * v.f2[0]) + ' = ' + K.fmt(ans9), say: A + ' has QR ' + K.fmt(ans9) + ' now.' });
-          mk9 = K.fmt(N9 - p1 - N9 / v.f2[1] * v.f2[0]) + ' = found ' + f2 + ' of QR ' + K.fmt(N9) + ', not of what is left.';
+          mk9 = (N9 * v.f2[0]) % v.f2[1] ? 'Took ' + f2 + ' of QR ' + K.fmt(N9) + ', not of what is left.' : K.fmt(N9 - p1 - N9 / v.f2[1] * v.f2[0]) + ' = took ' + f2 + ' of QR ' + K.fmt(N9) + ', not of what is left.';
         } else if (v.c === 'other') {
           var oth = N9 - p1; ans9 = oth / v.f2[1] * v.f2[0];
           st9 = A + '\'s school has ' + K.fmt(N9) + ' students. ' + f1 + ' of them are girls. The rest are boys. ' + f2 + ' of the boys play football.'; q9 = 'How many boys play football?'; fr9 = '[] boys';
           s.push(ofStep(f1, N9, p1, 'There are ' + K.fmt(p1) + ' girls.'));
           s.push({ text: 'Find the number of boys.', change: K.fmt(N9) + ' − ' + K.fmt(p1) + ' = ' + K.fmt(oth), say: 'The rest are boys.' });
           s.push(ofStep(f2, oth, ans9, ''));
-          mk9 = K.fmt(p1 / v.f2[1] * v.f2[0]) + ' = found ' + f2 + ' of the girls.';
+          mk9 = (p1 * v.f2[0]) % v.f2[1] ? 'Found ' + f2 + ' of the girls, not of the boys.' : K.fmt(p1 / v.f2[1] * v.f2[0]) + ' = found ' + f2 + ' of the girls.';
         } else {
           var s1 = N9 / v.f1[1] * v.f1[0], s2 = N9 / v.f2[1] * v.f2[0]; ans9 = N9 - s1 - s2;
           st9 = A + '\'s shop has ' + K.fmt(N9) + ' boxes of dates. ' + A + ' sells ' + f1 + ' of the boxes on Monday and ' + f2 + ' of the boxes on Tuesday.'; q9 = 'How many boxes are left?'; fr9 = '[] boxes';
