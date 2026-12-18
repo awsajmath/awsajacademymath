@@ -246,7 +246,7 @@ close_gaps(L, {
     dict(intro="In this box we check a right angle.", steps=["Hold a paper corner on the angle.", "It fits exactly: yes."], point="A right angle is a square corner.",
          ell="Frame: “It is a right angle.”", tier2="Fold a paper corner to use as a checker.", watch="Saying no because it is turned. Response: “Turn the checker too.”", tools=[_a(90)],
          support=S(["Fold paper twice to make a corner.", "Put it on the angle: it fits."], ["Draw a small square in the corner."], "“It fits the square corner.”", [_a(90)])),
-    dict(intro="In this box we add 45 + 45.", steps=["Tens: 40 + 40 = 80.", "Ones: 5 + 5 = 10.", "80 + 10 = 90."], point="Double 45: 5 and 5 make a new ten.",
+    dict(intro="In this box we add 45 + 45.", steps=["Ones: 5 + 5 = 10.", "Tens: 40 + 40 = 80.", "80 + 10 = 90."], point="Double 45: 5 and 5 make a new ten.",
          ell="Frame: “45 + 45 = ___.”", tier2="Build it with base 10.", watch="Writing 810. Response: “10 ones make 1 ten.”", tools=[COL("+", 45, 45)],
          support=S(["Build 45 twice. 10 cubes: swap for a rod.", "9 rods: 90."], ["Draw sticks and dots. Ring 10 dots."], "“5 and 5 make 10.”", [BUN(90), COL("+", 45, 45)])),
     dict(intro="In this box we find half of 12.", steps=["Share 12 into 2 equal groups.", "Each group has 6."], point="Half means 2 equal parts.",

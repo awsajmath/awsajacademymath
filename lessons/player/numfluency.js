@@ -1,0 +1,698 @@
+/* Number Fluency (job M2, Tim 13-17 Dec). Spec: /mnt/project-files/m-jobs/fast-facts/NUMBER_FLUENCY.md; approved
+   mockups /mnt/project-files/m-jobs/fast-facts/number-fluency/.
+   A "Number Fluency" button (dark tile, gold lightning bolt) in the lesson header, by Resources and Print. It opens a
+   panel under the header with three tabs:
+     This lesson's mix  the lesson's level of its grade's fluency ladder; Easier / Harder move a level
+     Pick skills        Skill ladders (default), By strand, By grade; up to 6 picks, played mixed
+     Print              recording paper: 10, 15, 20 or 30 answers a round, several rounds a sheet
+   Play:
+     Whole class        like Daily 10: 3 beeps, one problem at a time with a draining timer and a beep, then every
+                        problem as a box (tap = answer) for students to tick or cross their recording paper.
+                        Or "Say it, around the class": a seat answers each problem and the teacher taps thumbs up/down.
+     One student        the student says the answer, the teacher taps Right or Wrong (keys R, W, S = skip).
+   Facts: lessons/player/fluency/<grade>.json, made by lessons/_kit/build_number_fluency.py from the paper ladders.
+   No student or class data is kept (Tim, 14 Dec): only the settings are saved, in localStorage awsajNF:set.
+   Loaded by nav.js. API: window.AwsajNF = { open(tab), close(), facts(picks, n) }. */
+(function () {
+  'use strict';
+  if (window.AwsajNF) return;
+  const HERE = (document.currentScript && document.currentScript.src) || '';
+  const DIR = HERE ? HERE.slice(0, HERE.lastIndexOf('/') + 1) : '../player/';
+  const L = window.LESSON || {};
+  const slug = (location.pathname.match(/\/lessons\/([^/]+)\/(?:index\.html)?$/) || [])[1] || '';
+  const GID = L.grade || ({ pk: 'PK', k: 'K', g1: 'G1', g2: 'G2', g3: 'G3', g4: 'G4', g5: 'G5' })[(slug.split('-')[0] || '')] || 'G3';
+  const GRADES = ['PK', 'K', 'G1', 'G2', 'G3', 'G4', 'G5'];
+  const GNAME = g => g === 'PK' ? 'PK4' : g === 'K' ? 'Kindergarten' : 'Grade ' + g.slice(1);
+  const GSHORT = g => g === 'PK' ? 'PK4' : g === 'K' ? 'K' : g.slice(1);
+  const LET = 'ABCDEF';
+  const SCOL = { count: ['#7A9AC2', '#D5E1EF'], addsub: ['#F2C8A0', '#FAE7D2'], muldiv: ['#8B7FC0', '#DCD7EE'], pv: ['#7A9AC2', '#D5E1EF'], fdp: ['#F6C96A', '#FFF1C9'] };
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+  /* ---------------------------------------------------------------- icons (Lucide paths, as the mockups) */
+  const P = {
+    zap: '<path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/>',
+    user: '<path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>',
+    printer: '<path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/>',
+    play: '<polygon points="6 3 20 12 6 21 6 3"/>', pause: '<rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/>',
+    check: '<path d="M20 6 9 17l-5-5"/>', x: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+    right: '<path d="m9 18 6-6-6-6"/>', left: '<path d="m15 18-6-6 6-6"/>',
+    timer: '<line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/>',
+    plus: '<path d="M5 12h14"/><path d="M12 5v14"/>', minus: '<path d="M5 12h14"/>',
+    eye: '<path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/>',
+    redo: '<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/>',
+    star: '<path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/>',
+    monitor: '<rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/>',
+    list: '<path d="M3 5h.01"/><path d="M3 12h.01"/><path d="M3 19h.01"/><path d="M8 5h13"/><path d="M8 12h13"/><path d="M8 19h13"/>',
+    up: '<path d="M7 7h10v10"/><path d="M7 17 17 7"/>',
+    vol: '<path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/>',
+    mute: '<path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><line x1="22" x2="16" y1="9" y2="15"/><line x1="16" x2="22" y1="9" y2="15"/>',
+    tup: '<path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/>',
+    tdown: '<path d="M17 14V2"/><path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"/>',
+    file: '<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M16 13H8"/><path d="M16 17H8"/>',
+  };
+  const I = (n, cls) => `<svg class="ic${cls ? ' ' + cls : ''}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n]}</svg>`;
+  const TILE = s => `<span class="nf-tile"${s ? ` style="width:${s}px;height:${s}px"` : ''}>${I('zap')}</span>`;
+
+  /* ---------------------------------------------------------------- styles (the player's own: aplus.css, Settings panel) */
+  const CSS = `
+.nf-tile{width:30px;height:30px;border-radius:8px;background:#1C2733;color:#F6C96A;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.nf-tile .ic{width:19px;height:19px;fill:#F6C96A;stroke:#F6C96A}
+html.aplus #aphdr #apNF.on{background:#E6EEF8;border-color:#1F4E8C}
+html.aplus #aphdr #apNF .bs{display:none}
+@media (max-width:1500px){html.aplus #aphdr #apNF .bl{display:none}html.aplus #aphdr #apNF .bs{display:inline}}
+@media (max-width:1240px){html.aplus #aphdr #apNF .bs{display:none}html.aplus #aphdr #apNF{min-width:56px;padding-left:10px;padding-right:10px}}
+html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:none}
+#navbar .nb-nf{background:#fff;color:#1C2733;border:2px solid #1C2733;margin-right:10px;display:inline-flex;align-items:center;gap:6px}
+@media (max-width:1300px){#navbar .nb-nf .rl{display:none}}
+`;
+  const CSS_IN = `
+.nf-tile{width:30px;height:30px;border-radius:8px;background:#1C2733;color:#F6C96A;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.nf-tile .ic{width:19px;height:19px;fill:#F6C96A;stroke:#F6C96A}
+.nf,.nf *{box-sizing:border-box}
+.nf{--bg:#F3F1EC;--ink:#1C2733;--mute:#55606C;--line:#DDD8CE;--acc:#1F4E8C;--soft:#E6EEF8;--tabbar:#E6E2D9;--lbl:#5F5547;--now:#F6C96A;--ok:#2E7D32;--okink:#1B6130;--oksoft:#e6f4ea;--miss:#8A4300;--missb:#C26A00;--x:#B42318;
+ position:fixed;left:0;right:0;bottom:0;top:64px;background:var(--bg);z-index:9750;font:16px/1.3 Lexend,'Segoe UI',sans-serif;color:var(--ink);display:flex;flex-direction:column;overflow:hidden;text-align:left}
+.nf.full{top:0;z-index:99990}
+.nf button{font-family:inherit;cursor:pointer}
+.nf .ic{width:22px;height:22px;flex:none}
+.nf .fact{font-family:Andika,Lexend,'Segoe UI',sans-serif;font-weight:700}
+.nf .fnav{flex:none;display:flex;align-items:center;gap:8px;height:64px;padding:6px 10px;background:#fff;border-bottom:1px solid var(--line)}
+.nf .strip{display:flex;align-items:stretch;height:52px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.nf .tagv{width:48px;background:var(--ink);color:#F6C96A;display:flex;align-items:center;justify-content:center}.nf .tagv .ic{width:24px;height:24px;fill:#F6C96A}
+.nf .t{display:flex;flex-direction:column;justify-content:center;padding:0 18px;border:0;border-right:1px solid var(--line);background:#fff;min-width:130px;position:relative;text-align:left}
+.nf .t:last-child{border-right:0}
+.nf .t b{font:700 17px Lexend;color:var(--ink);display:flex;align-items:center;gap:6px;white-space:nowrap}.nf .t b .ic{width:19px;height:19px}
+.nf .t small{font:400 12.5px Lexend;color:var(--mute);white-space:nowrap}
+.nf .t.on{background:var(--soft)}.nf .t.on b{color:var(--acc)}
+.nf .t.on::after{content:'';position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--acc)}
+.nf .sp{flex:1}
+.nf .b{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:56px;min-width:56px;padding:0 16px;border-radius:14px;border:2px solid var(--line);background:#fff;color:var(--ink);font:700 17px Lexend;white-space:nowrap;flex:none}
+.nf .b:hover{border-color:var(--acc)}
+.nf .b.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.nf .b.on{background:var(--soft);border-color:var(--acc)}
+.nf .b.sm{min-height:48px;font-size:15.5px;padding:0 12px;border-radius:12px}
+.nf .b:disabled{opacity:.4;cursor:default}
+.nf .go{display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;min-height:68px;background:var(--acc);color:#fff;border:0;border-radius:12px;padding:8px 12px;font:700 20px Lexend;text-align:center}
+.nf .go span{display:flex;align-items:center;gap:8px}.nf .go small{font:400 13.5px Lexend;color:#dbe7f7;margin-top:2px}
+.nf .body{flex:1;min-height:0;display:flex;gap:12px;padding:12px}
+.nf .card{background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px 16px;min-height:0}
+.nf .kick{font:700 13px Lexend;letter-spacing:.08em;text-transform:uppercase;color:var(--lbl)}
+.nf .h1{font:700 26px Lexend;margin:0}.nf .h2{font:700 19px Lexend;margin:0}
+.nf .sub{font:400 15.5px/1.4 Lexend;color:var(--mute)}
+.nf .n{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#1f4e8c;color:#fff;font:700 16px Lexend;width:30px;height:30px;flex:none;line-height:1;border:0;padding:0}
+.nf .n.s44{width:46px;height:46px;font-size:22px}.nf .n.s56{width:58px;height:58px;font-size:28px}.nf .n.s84{width:92px;height:92px;font-size:48px}
+.nf .n.done{background:var(--ok)}.nf .n.done .ic{width:18px;height:18px;stroke-width:3}.nf .n.todo{background:#fff;color:#1f4e8c;box-shadow:inset 0 0 0 2.5px #1f4e8c}
+.nf .n.now{outline:4px solid var(--now);outline-offset:2px}
+.nf .n.miss{background:#fff;color:var(--miss);border:2.5px dashed var(--missb)}
+.nf .n.off{background:#fff;color:#8a94a0;box-shadow:inset 0 0 0 2px #c5ccd5}
+.nf .chip{display:inline-flex;align-items:center;gap:5px;border-radius:7px;padding:4px 9px;font:700 14px Lexend;background:#F6C96A;color:#1A1614;white-space:nowrap}
+.nf .chip.pl{background:#F7F5F1;color:#38424D;border:1.5px solid #DDD8CE}
+.nf .ab{display:inline-flex;border:3px solid #111;border-radius:6px;background:#fff;vertical-align:middle;overflow:hidden;margin:0 .12em}
+.nf .ab i{display:flex;align-items:center;justify-content:center;font-style:normal;width:.85em;height:1.1em;font:700 1em/1 Andika,Lexend,sans-serif;color:#0D47A1}
+.nf .ab i+i{border-left:2px dashed #888}
+.nf .frac{display:inline-flex;flex-direction:column;align-items:center;line-height:1.02;vertical-align:middle}.nf .frac>span:first-child{border-bottom:.07em solid currentColor;padding:0 .15em}
+.nf .ldiv{display:inline-flex;align-items:flex-end;vertical-align:middle}.nf .ldiv .dv{padding-right:.12em}.nf .ldiv .dd{border-top:.07em solid currentColor;border-left:.07em solid currentColor;border-top-left-radius:.35em;padding:0 .12em 0 .25em}
+.nf .dots{display:inline-grid;gap:.12em;vertical-align:middle;border:3px solid #222;border-radius:.25em;padding:.14em;background:#fff}.nf .dots i{width:.6em;height:.6em;border-radius:50%;background:#d62828;border:2px solid #222;display:block}
+.nf .tf{display:inline-grid;grid-template-columns:repeat(5,.9em);border:3px solid #222;vertical-align:middle}.nf .tf i{width:.9em;height:.9em;border:1.5px solid #222;display:flex;align-items:center;justify-content:center}.nf .tf i b{width:.6em;height:.6em;border-radius:50%;background:#d62828;border:2px solid #222}
+.nf .pic svg{height:1.6em;width:auto;vertical-align:middle}
+.nf .seg{display:flex;background:#ECEAE4;border-radius:14px;padding:4px;gap:4px}
+.nf .seg button{flex:1;min-height:52px;border:0;border-radius:11px;background:transparent;font:700 17px Lexend;color:#38424D;padding:0 10px;white-space:nowrap}
+.nf .seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.nf .lab{font:700 16px Lexend;color:var(--lbl);margin:14px 0 6px}.nf .lab:first-child{margin-top:4px}
+.nf .sw{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.nf .sw:last-child{border-bottom:0}
+.nf .sw b{display:block;font:700 18px Lexend}.nf .sw small{display:block;font:400 14.5px Lexend;color:var(--mute)}
+.nf .tog{width:76px;height:44px;border-radius:22px;border:0;background:#c5ccd5;position:relative;flex:none}
+.nf .tog::after{content:'';position:absolute;top:5px;left:5px;width:34px;height:34px;border-radius:50%;background:#fff;transition:left .15s}
+.nf .tog.on{background:var(--acc)}.nf .tog.on::after{left:37px}
+.nf .tabs{display:flex;align-items:flex-end;gap:4px;background:var(--tabbar);padding:6px 8px 0;border-radius:12px 12px 0 0;flex:none}
+.nf .tabs .tb{min-height:52px;padding:0 20px;display:flex;align-items:center;gap:8px;font:700 17px Lexend;color:#38424D;border:0;background:transparent;border-radius:12px 12px 0 0}
+.nf .tabs .tb.on{background:#fff;color:var(--ink);box-shadow:inset 0 3px 0 var(--acc)}
+.nf .tabs .tb small{font:400 13px Lexend;color:var(--mute)}
+.nf .tabpanel{background:#fff;border-radius:0 0 14px 14px;flex:1;min-height:0;padding:14px;overflow:auto}
+.nf .row{display:flex;align-items:center;gap:12px;min-height:60px;background:#f3f6fb;border:2px solid #c9d6ea;border-radius:12px;padding:8px 12px;margin-bottom:8px;width:100%;text-align:left;color:#1b1b1b}
+.nf .row.on{background:var(--oksoft);border-color:var(--ok)}
+.nf .row b{display:block;font:700 17px Lexend}.nf .row small{display:block;font:400 13.5px Lexend;color:#555}
+.nf .row .sbar{width:6px;align-self:stretch;border-radius:3px;flex:none}
+.nf .cb{width:28px;height:28px;border-radius:6px;border:2px solid #6b7280;background:#fff;flex:none;display:inline-flex;align-items:center;justify-content:center;color:#fff}
+.nf .cb.on{background:var(--acc);border-color:var(--acc)}.nf .cb .ic{width:20px;height:20px;stroke-width:3}
+.nf .ex{margin-left:auto;font-size:26px;white-space:nowrap;color:var(--ink)}
+.nf .mixrow{display:flex;align-items:center;gap:14px;border:2px solid #c9d6ea;background:#f3f6fb;border-radius:14px;padding:10px 14px;margin-top:10px}
+.nf .mixrow .ex{margin-left:0;min-width:230px;background:#fff;border:2px solid #1F4E8C;border-radius:4px;padding:6px 14px;text-align:center;font-size:30px}
+.nf .lad{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 4px}
+.nf .lad .n{width:50px;height:50px;font-size:21px;cursor:pointer}
+.nf .pick{display:flex;align-items:center;gap:10px;border:2px solid var(--line);border-radius:12px;padding:8px 10px;margin-bottom:8px}
+.nf .pick b{display:block;font:700 16.5px Lexend}.nf .pick small{display:block;font:400 13px Lexend;color:var(--mute)}
+.nf .pick .b{margin-left:auto;min-height:48px;min-width:48px;padding:0}
+.nf .side{width:400px;flex:none;display:flex;flex-direction:column;gap:12px;overflow:auto}
+.nf .playbox{border-radius:14px;background:#E8F0FB;border-left:6px solid #1F5FA8;padding:12px}
+.nf .playbox .gh{font:700 19px Lexend;color:#1A56A0;display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.nf .printbox{border-radius:14px;background:#e6f4e8;border-left:6px solid #2E7D32;padding:12px}
+.nf .printbox .gh{font:700 19px Lexend;color:#1C6B2A;display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.nf .big{display:flex;align-items:center;gap:12px;width:100%;border:0;border-radius:12px;background:#1F4E8C;color:#fff;padding:12px 14px;text-align:left;min-height:76px}
+.nf .big b{display:block;font:700 20px Lexend}.nf .big small{display:block;font:400 14px Lexend;color:#dbe7f7}
+.nf .big.w{background:#fff;color:var(--ink);border:2px solid var(--line);margin-top:10px}.nf .big.w small{color:var(--mute)}
+.nf .big .ic{width:30px;height:30px}
+/* play */
+.nf .top{flex:none;height:70px;display:flex;align-items:center;gap:10px;padding:0 12px;background:#fff;border-bottom:1px solid var(--line)}
+.nf .top .ttl{display:flex;flex-direction:column;min-width:0}.nf .top .ttl b{font:700 21px Lexend;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.nf .top .ttl small{font:400 14px Lexend;color:var(--mute)}
+.nf .steps{display:flex;align-items:center;gap:7px;flex-wrap:nowrap;overflow:hidden;padding:7px}
+.nf .steps .n{width:34px;height:34px;font-size:15px}
+.nf .stage{flex:1;min-height:0;display:flex;flex-direction:column;gap:12px;padding:12px}
+.nf .pc{position:relative;flex:1;min-height:0;background:#fff;border:2px solid #1F4E8C;border-radius:6px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.nf .pc>.n{position:absolute;left:18px;top:18px}.nf .pc .sk{position:absolute;right:20px;top:14px;font:400 22px Lexend;color:#38557A;max-width:45%;text-align:right}
+.nf .pc .bigf{font-size:200px;line-height:1.1;white-space:nowrap;color:#1C2733;padding:0 40px}
+.nf .pc .note{position:absolute;left:18px;bottom:14px}
+.nf .pc .ans{position:absolute;right:22px;bottom:14px;font:700 36px Andika,Lexend;color:#0D47A1}
+.nf .thumbs{flex:none;display:flex;gap:14px;height:200px}
+.nf .thumbs button{flex:1;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:22px;font:700 60px Lexend}
+.nf .thumbs .ic{width:84px;height:84px}
+.nf .thumbs .ok{background:#1B6130;border:3px solid #1B6130;color:#fff}.nf .thumbs .no{background:#fff;border:3px solid var(--x);color:var(--x)}
+.nf .tstrip{flex:none;display:flex;align-items:center;gap:16px;min-height:74px;background:#fff;border:2px solid var(--line);border-radius:14px;padding:8px 14px}
+.nf .tstrip .left{font:700 30px Lexend;min-width:96px;white-space:nowrap}
+.nf .tbar{flex:1;height:22px;background:#E6E2D9;border-radius:11px;overflow:hidden}.nf .tbar i{display:block;height:100%;background:#1F4E8C;border-radius:11px;width:100%}
+.nf .tstrip .meta{font:400 17px Lexend;color:var(--mute);white-space:nowrap}
+.nf .tstrip .sa{border-left:1px solid var(--line);padding-left:16px;font:400 17px Lexend;color:var(--mute);white-space:nowrap;background:transparent;border-top:0;border-right:0;border-bottom:0;min-height:56px}
+.nf .tstrip .sa b{font:700 30px Andika,Lexend;color:var(--ink);margin:0 4px}
+.nf .count{font:700 300px Lexend;color:#1F4E8C;line-height:1}
+.nf .grid{flex:1;min-height:0;display:grid;gap:12px}
+.nf .box{position:relative;background:#fff;border:2px solid #c9d0da;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:46px 8px 10px;min-height:0;overflow:hidden}
+.nf .box>.n{position:absolute;left:12px;top:12px;width:40px;height:40px;font-size:19px}
+.nf .box .bf{font-size:46px;white-space:nowrap;line-height:1.15}
+.nf .box small{font:400 15px Lexend;color:var(--mute)}
+.nf .box.on{border-color:#1F4E8C;background:#F5F9FE}
+.nf .res{flex:1;display:flex;gap:16px;min-height:0}
+.nf .score{font:700 110px Lexend;line-height:1;color:#1F4E8C}
+.nf .goal{display:inline-flex;align-items:center;gap:8px;border-radius:10px;padding:8px 14px;font:700 20px Lexend}
+.nf .goal.met{background:#e6f4ea;color:#1B6130;border:2px solid #2E7D32}.nf .goal.not{background:#fff1de;color:#8A4300;border:2px dashed #C26A00}
+.nf .mlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;margin-top:10px}
+.nf .mlist div{border:2px solid #c9d0da;border-radius:10px;padding:8px 12px;font-size:28px;display:flex;align-items:center;gap:10px}
+.nf .seat{font:700 22px Lexend;color:#1F4E8C;background:#E6EEF8;border-radius:10px;padding:6px 12px;position:absolute;left:50%;transform:translateX(-50%);top:16px}
+.nf .paused{position:absolute;inset:0;background:rgba(243,241,236,.92);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px;font:700 40px Lexend;z-index:5}
+.nf .recs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:10px}
+.nf .rec{border:2px solid #c9d6ea;border-radius:14px;background:#f3f6fb;padding:12px;text-align:left;display:flex;flex-direction:column;gap:4px;min-height:96px}
+.nf .rec b{font:700 20px Lexend}.nf .rec small{font:400 14px Lexend;color:var(--mute)}
+.nf .rec.on{border-color:var(--acc);background:var(--soft)}
+@media (max-width:1100px){.nf .side{width:330px}.nf .t{min-width:0;padding:0 12px}.nf .t small{display:none}}
+`;
+
+  /* ---------------------------------------------------------------- settings (no student data, settings only) */
+  const DEF = { sec: 7, count: 10, answer: 'paper', sound: 'loud', beeps3: true, beepEach: true, rw: true, end: 'boxes', who: 'class', seats: 10, rec: '10x4' };
+  let SET = Object.assign({}, DEF);
+  try { Object.assign(SET, JSON.parse(localStorage.getItem('awsajNF:set') || '{}')); } catch (e) { }
+  const save = () => { try { localStorage.setItem('awsajNF:set', JSON.stringify(SET)); } catch (e) { } };
+
+  /* ---------------------------------------------------------------- data */
+  const cache = {};
+  const load = g => cache[g] || (cache[g] = fetch(DIR + 'fluency/' + g + '.json').then(r => r.ok ? r.json() : null).catch(() => null));
+  let INDEX = null;
+  const loadIndex = () => INDEX ? Promise.resolve(INDEX) : fetch(DIR + 'fluency/index.json').then(r => r.ok ? r.json() : null).catch(() => null).then(d => (INDEX = d));
+  const skillOf = (D, id) => (D.skills || []).find(s => s.id === id);
+  const levelOf = (D, l) => (D.levels || []).find(x => x.l === l);
+  let lessonLevel = 0;
+  // picks: [{g, k: 'L' (a ladder level) | 'S' (one skill), id}]
+  let picks = [];
+  try { const p = JSON.parse(sessionStorage.getItem('awsajNF:picks:' + slug) || 'null'); if (Array.isArray(p) && p.length) picks = p; } catch (e) { }
+  const savePicks = () => { try { sessionStorage.setItem('awsajNF:picks:' + slug, JSON.stringify(picks)); } catch (e) { } };
+  const same = (a, b) => a.g === b.g && a.k === b.k && String(a.id) === String(b.id);
+  const isMix = () => picks.length === 1 && picks[0].k === 'L' && picks[0].g === GID && picks[0].id === lessonLevel;
+  function pickName(p) {
+    const D = cache[p.g] && cache[p.g].v;
+    if (p.k === 'L') { const lv = D && levelOf(D, p.id); return { t: GNAME(p.g) + ' · Level ' + p.id, s: lv ? lv.skills.map(id => (skillOf(D, id) || {}).name).filter(Boolean).join(', ') : '' }; }
+    const s = D && skillOf(D, p.id);
+    const ix = !s && INDEX && INDEX.grades[p.g] && INDEX.grades[p.g].skills.find(x => x[0] === p.id);
+    return { t: s ? s.name : ix ? ix[1] : p.id, s: GNAME(p.g) + (s ? ' · Level ' + range(s.levels) : ix ? ' · Level ' + range(ix[3]) : '') };
+  }
+  const range = a => a.length > 1 ? a[0] + ' to ' + a[a.length - 1] : String(a[0]);
+  // keep the resolved data next to the promise, so names can be drawn at once
+  const loadV = g => load(g).then(d => { cache[g].v = d; return d; });
+  function pool(p) {
+    const D = cache[p.g] && cache[p.g].v; if (!D) return [];
+    if (p.k === 'L') { const lv = levelOf(D, p.id); return lv ? lv.facts : []; }
+    const s = skillOf(D, p.id); return s ? s.facts : [];
+  }
+  // n facts, taking turns across the picks, random within each pick, no fact twice when the pool allows it
+  function facts(ps, n) {
+    const pools = ps.map(p => ({ p, f: pool(p).slice() })).filter(x => x.f.length);
+    if (!pools.length) return [];
+    const out = [], used = new Set();
+    for (let i = 0; out.length < n && i < n * 40; i++) {
+      const P_ = pools[out.length % pools.length], f = P_.f[Math.floor(Math.random() * P_.f.length)];
+      const key = f.t + '|' + f.a + '|' + (f.d || '') + (f.p ? f.p.length : '');
+      const last = out[out.length - 1];
+      if (used.has(key) && used.size < pools.reduce((s, x) => s + x.f.length, 0) && i < n * 30) continue;
+      if (last && last.a === f.a && i < n * 30 && P_.f.length > 2) continue;
+      used.add(key); out.push(Object.assign({ pick: P_.p }, f));
+    }
+    return out;
+  }
+
+  /* ---------------------------------------------------------------- one fact as HTML */
+  function boxHTML(a, show) { return '<span class="ab">' + String(a).split('').map(d => '<i>' + (show ? esc(d) : '') + '</i>').join('') + '</span>'; }
+  function dotsHTML(n) {
+    if (n <= 6) {
+      const pos = { 1: [5], 2: [1, 9], 3: [1, 5, 9], 4: [1, 3, 7, 9], 5: [1, 3, 5, 7, 9], 6: [1, 3, 4, 6, 7, 9] }[n] || [];
+      let h = ''; for (let i = 1; i <= 9; i++) h += pos.includes(i) ? '<i></i>' : '<i style="visibility:hidden"></i>';
+      return '<span class="dots" style="grid-template-columns:repeat(3,.6em)">' + h + '</span>';   // a dice face
+    }
+    let h = ''; for (let i = 0; i < 10; i++) h += '<i>' + (i < n ? '<b></b>' : '') + '</i>';
+    return '<span class="tf">' + h + '</span>';
+  }
+  // show: false = the problem only; true = with its answer (in the box, or "= answer" after it)
+  function factHTML(f, show) {
+    let core;
+    if (f.f === 'bar' && f.x) core = '<span class="frac"><span>' + esc(f.x[0]) + '</span><span>' + esc(f.x[1]) + '</span></span>';
+    else if (f.f === 'bracket' && f.x) core = '<span class="ldiv"><span class="dv">' + esc(f.x[1]) + '</span><span class="dd">' + esc(f.x[0]) + '</span></span>';
+    else if (f.p) core = '<span class="pic">' + f.p + '</span>';
+    else if (f.d) core = dotsHTML(f.d);
+    else if (f.t.indexOf('□') >= 0) return f.t.split('□').map(esc).join(boxHTML(f.a, show));
+    else core = esc(f.t);
+    if (f.p || f.d) core = '<span style="font-size:.5em;vertical-align:middle;margin-right:.3em">How many?</span>' + core;
+    return core + (show ? ' = <span style="color:#0D47A1">' + esc(f.a) + '</span>' : '');
+  }
+  const plain = f => f.t.indexOf('□') >= 0 ? f.t.replace('□', f.a) : (f.d || f.p ? 'How many? ' + f.a : (f.f && f.x ? f.x[0] + ' ÷ ' + f.x[1] : f.t) + ' = ' + f.a);
+
+  /* ---------------------------------------------------------------- sounds (Web Audio: nothing to download) */
+  let AC = null;
+  function tone(freq, dur, type, vol, when) {
+    if (SET.sound === 'off') return;
+    try {
+      AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+      if (AC.state === 'suspended') AC.resume();
+      const t0 = AC.currentTime + (when || 0), o = AC.createOscillator(), g = AC.createGain();
+      o.type = type || 'sine'; o.frequency.setValueAtTime(freq, t0);
+      const v = (vol || 0.4) * (SET.sound === 'soft' ? 0.3 : 1);
+      g.gain.setValueAtTime(0.0001, t0); g.gain.exponentialRampToValueAtTime(v, t0 + 0.015); g.gain.exponentialRampToValueAtTime(0.0001, t0 + dur);
+      o.connect(g); g.connect(AC.destination); o.start(t0); o.stop(t0 + dur + 0.05);
+    } catch (e) { }
+  }
+  const SND = {
+    count: () => tone(660, 0.22, 'square', 0.25),
+    start: () => tone(990, 0.35, 'square', 0.3),
+    next: () => SET.beepEach && tone(880, 0.3, 'square', 0.45),
+    right: () => SET.rw && (tone(660, 0.14, 'triangle', 0.5), tone(990, 0.24, 'triangle', 0.5, 0.12)),
+    wrong: () => SET.rw && (tone(220, 0.18, 'sawtooth', 0.25), tone(165, 0.3, 'sawtooth', 0.25, 0.15)),
+    done: () => [523, 659, 784, 1047].forEach((f, i) => tone(f, 0.25, 'triangle', 0.35, i * 0.12)),
+  };
+
+  /* ---------------------------------------------------------------- the panel */
+  let root = null, tab = 'mix', ptab = 'ladder', lgrade = GID, bgrade = GID, keyFn = null;
+  function ensureRoot() {
+    if (root) return root;
+    const host = document.createElement('div'); host.id = 'nfRoot'; document.body.appendChild(host);
+    const sr = host.attachShadow({ mode: 'open' });
+    sr.innerHTML = '<style>' + CSS_IN + '</style><div class="nf" role="dialog" aria-label="Number Fluency" style="display:none"></div>';
+    root = sr.querySelector('.nf');
+    root.addEventListener('click', onClick);
+    return root;
+  }
+  function headerBottom() { const h = $('aphdr') || $('navbar'); return h ? Math.round(h.getBoundingClientRect().bottom) : 64; }
+  function setBtns(on) { document.querySelectorAll('.nf-btn').forEach(b => b.classList.toggle('on', on)); }
+  function open(t) {
+    ensureRoot(); if (t) tab = t;
+    if (window.AwsajRes && window.AwsajRes.close) window.AwsajRes.close();
+    if (window.AwsajNav && window.AwsajNav.closeAll) window.AwsajNav.closeAll();
+    root.classList.remove('full'); root.style.top = headerBottom() + 'px'; root.style.display = 'flex'; setBtns(true);
+    root.innerHTML = '<div class="body"><div class="card" style="flex:1"><div class="sub">Loading the fluency ladder…</div></div></div>';
+    loadV(GID).then(D => {
+      if (!D) { root.innerHTML = '<div class="body"><div class="card" style="flex:1"><div class="h2">The fluency facts could not load.</div><div class="sub">Check the internet connection and try again.</div></div></div>'; return; }
+      lessonLevel = (D.lessons || {})[slug] || 0;
+      if (!picks.length) picks = [{ g: GID, k: 'L', id: lessonLevel || 9 }];
+      if (!lessonLevel) lessonLevel = 9;
+      return Promise.all(picks.map(p => loadV(p.g))).then(render);
+    });
+  }
+  function close() { stopPlay(); if (root) { root.style.display = 'none'; root.innerHTML = ''; } setBtns(false); }
+  const isOpen = () => root && root.style.display === 'flex';
+
+  function nav() {
+    const T = (k, ic, b, s) => `<button class="t${tab === k ? ' on' : ''}" data-tab="${k}"><b>${I(ic)}${b}</b><small>${s}</small></button>`;
+    const nsk = INDEX ? Object.values(INDEX.grades).reduce((s, g) => s + g.skills.length, 0) : '';
+    return `<div class="fnav"><div class="strip"><div class="tagv">${I('zap')}</div>${T('mix', 'star', 'This lesson’s mix', 'Recommended')}${T('pick', 'list', 'Pick skills', nsk ? nsk + ' skills, 7 grades' : 'Ladders, strands, grades')}${T('print', 'printer', 'Print', 'Recording paper')}</div>
+      <span class="sp"></span><button class="b" data-act="close">${I('x')} Close</button></div>`;
+  }
+  function render() {
+    if (!root || root.classList.contains('full')) return;
+    savePicks();
+    let h = nav();
+    if (tab === 'mix') h += mixView(); else if (tab === 'pick') h += pickView(); else if (tab === 'print') h += printView(); else if (tab === 'set') h += setView();
+    root.innerHTML = h;
+  }
+
+  /* --- This lesson's mix */
+  function mixView() {
+    const D = cache[GID].v, p = picks.length === 1 && picks[0].k === 'L' && picks[0].g === GID ? picks[0] : null;
+    const lv = levelOf(D, p ? p.id : lessonLevel), atLesson = lv.l === lessonLevel;
+    const rows = lv.skills.map((id, i) => {
+      const s = skillOf(D, id), f = lv.facts.find(x => x.s === id) || s.facts[0];
+      return `<div class="mixrow"><span class="n s44">${LET[i] || i + 1}</span><div style="flex:1;min-width:0"><b style="font:700 19px Lexend;display:block">${esc(s.name)}</b><small class="sub">${lv.facts.filter(x => x.s === id).length} facts in this level</small></div><span class="ex fact">${factHTML(f, false)}</span></div>`;
+    }).join('');
+    const custom = !p ? `<div class="mixrow" style="background:#fff1de;border:2px dashed #C26A00">You are playing your own pick (${picks.length} ${picks.length > 1 ? 'skills' : 'skill'}). <button class="b sm" data-act="mix" style="margin-left:auto">${I('redo')} Back to the lesson’s mix</button></div>` : '';
+    return `<div class="body"><div class="card" style="flex:1;overflow:auto">
+      <div style="display:flex;align-items:center;gap:14px">${TILE(56)}<div><div class="kick">Recommended for this lesson</div><h2 class="h1">This lesson’s mix</h2></div><span class="sp"></span><span class="chip">${GNAME(GID)} · Level ${lv.l} of ${D.levels.length}</span></div>
+      <div class="sub" style="margin-top:8px">Picked for <b style="color:#1C2733">${esc(L.title || 'this lesson')}</b>: Level ${lv.l} of the ${GNAME(GID)} fluency ladder${atLesson ? ', the level this lesson is at' : ''}. It mixes the facts of this part of the year with facts from earlier weeks.</div>
+      <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap"><button class="b" data-act="lvl" data-d="-1" ${lv.l <= 1 ? 'disabled' : ''}>${I('minus')} Easier: Level ${Math.max(1, lv.l - 1)}</button><button class="b" data-act="lvl" data-d="1" ${lv.l >= D.levels.length ? 'disabled' : ''}>${I('plus')} Harder: Level ${Math.min(D.levels.length, lv.l + 1)}</button>
+      ${atLesson ? '' : `<button class="b" data-act="mix">${I('redo')} Back to Level ${lessonLevel}</button>`}<button class="b" data-tab="pick">${I('list')} Change the skills</button></div>
+      ${custom}${rows}
+      </div>${side()}</div>`;
+  }
+  function side() {
+    const n = SET.count, s = SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' seconds each';
+    return `<div class="side"><div class="playbox"><div class="gh">${I('play')} Play</div>
+      <button class="big" data-act="play" data-who="class">${I('monitor')}<span><b>Whole class on the board</b><small>${n} problems · ${s} · ${SET.answer === 'say' ? 'say it, around the class' : 'write on the recording paper'}</small></span></button>
+      <button class="big w" data-act="play" data-who="one">${I('user')}<span><b>One student</b><small>${n} problems · says the answer · you tap Right or Wrong</small></span></button>
+      <button class="big w" data-tab="set">${I('timer')}<span><b>Settings</b><small>Time, problems, how students answer, sounds</small></span></button></div>
+      <div class="printbox"><div class="gh">${I('printer')} Print</div>
+      <button class="big w" style="margin-top:0" data-tab="print">${I('file')}<span><b>Recording paper</b><small>Students write their answers, then tick or cross. Works with any skill.</small></span></button>
+      ${GID && cache[GID].v ? `<button class="big w" data-act="flupage">${I('file')}<span><b>Fluency page and answer card</b><small>${GNAME(GID)} · Level ${lessonLevel} · 40 facts on paper</small></span></button>` : ''}</div>
+      <div class="card" style="display:flex;gap:12px;align-items:center">${TILE(44)}<div class="sub" style="color:#1C2733"><b>Nothing about students is saved.</b> Scores stay on the recording paper. Only your settings are kept on this device.</div></div></div>`;
+  }
+
+  /* --- Pick skills */
+  function pickView() {
+    const T = (k, b, s) => `<button class="tb${ptab === k ? ' on' : ''}" data-ptab="${k}">${b} <small>${s}</small></button>`;
+    let inner = '';
+    if (ptab === 'ladder') inner = ladderView(); else if (ptab === 'strand') inner = strandView(); else inner = gradeView();
+    const yp = picks.map((p, i) => { const nm = pickName(p); return `<div class="pick"><span class="n">${LET[i]}</span><div style="min-width:0"><b>${esc(nm.t)}</b><small>${esc(nm.s)}</small></div><button class="b" data-act="unpick" data-i="${i}" aria-label="Take out">${I('x')}</button></div>`; }).join('');
+    return `<div class="body"><div style="flex:1;display:flex;flex-direction:column;min-width:0"><div class="tabs">${T('ladder', 'Skill ladders', 'level by level')}${T('strand', 'By strand', '5 strands')}${T('grade', 'By grade', 'PK4 to Grade 5')}</div><div class="tabpanel">${inner}</div></div>
+      <div class="side"><div class="card" style="flex:1;display:flex;flex-direction:column"><div class="kick">Your pick</div><div class="h2" style="margin:4px 0 10px">${picks.length} ${picks.length === 1 ? 'choice' : 'choices'}${picks.length > 1 ? ', mixed' : ''}</div>${yp || '<div class="sub">Tick a level or a skill to add it.</div>'}
+      <div class="sub" style="margin-top:4px">Tick to add, tap ✕ to take one out. Up to 6. Problems take turns from each choice.</div><span class="sp"></span>
+      <button class="go" data-act="play" data-who="class" ${picks.length ? '' : 'disabled'}><span>${I('monitor')} Whole class</span><small>${SET.count} problems · ${SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' s each'}</small></button>
+      <button class="b" style="margin-top:8px;width:100%" data-act="play" data-who="one" ${picks.length ? '' : 'disabled'}>${I('user')} One student</button></div></div></div>`;
+  }
+  const gradeSeg = (cur, act) => `<div class="seg" style="margin-bottom:12px">${GRADES.map(g => `<button class="${g === cur ? 'on' : ''}" data-act="${act}" data-g="${g}">${GNAME(g)}</button>`).join('')}</div>`;
+  function ladderView() {
+    const D = cache[lgrade] && cache[lgrade].v;
+    if (!D) { loadV(lgrade).then(render); return gradeSeg(lgrade, 'lgrade') + '<div class="sub">Loading…</div>'; }
+    const lad = D.levels.map(lv => { const p = { g: lgrade, k: 'L', id: lv.l }, on = picks.some(x => same(x, p)); const here = lgrade === GID && lv.l === lessonLevel;
+      return `<button class="n ${on ? '' : 'todo'}${here ? ' now' : ''}" data-act="tog" data-g="${lgrade}" data-k="L" data-id="${lv.l}" aria-label="Level ${lv.l}">${lv.l}</button>`; }).join('');
+    const rows = D.levels.map(lv => { const p = { g: lgrade, k: 'L', id: lv.l }, on = picks.some(x => same(x, p)), f = lv.facts[0];
+      return `<button class="row${on ? ' on' : ''}" data-act="tog" data-g="${lgrade}" data-k="L" data-id="${lv.l}"><span class="cb${on ? ' on' : ''}">${on ? I('check') : ''}</span><span class="n${lgrade === GID && lv.l === lessonLevel ? ' now' : ' todo'}" style="pointer-events:none">${lv.l}</span><span style="min-width:0"><b>Level ${lv.l}${lgrade === GID && lv.l === lessonLevel ? ' · this lesson' : ''}</b><small>${esc(lv.skills.map(id => skillOf(D, id).name).join(' · '))}</small></span><span class="ex fact">${factHTML(f, false)}</span></button>`; }).join('');
+    return gradeSeg(lgrade, 'lgrade') + `<div class="sub">Each grade has one ladder of ${D.levels.length} levels, two school weeks each. Every level mixes new facts with facts from earlier levels. The gold ring is this lesson’s level.</div><div class="lad">${lad}</div>` + rows;
+  }
+  function skillRow(g, s) {
+    const p = { g, k: 'S', id: s[0] }, on = picks.some(x => same(x, p)), col = (SCOL[s[2]] || SCOL.addsub)[0];
+    return `<button class="row${on ? ' on' : ''}" data-act="tog" data-g="${g}" data-k="S" data-id="${esc(s[0])}"><span class="cb${on ? ' on' : ''}">${on ? I('check') : ''}</span><span class="sbar" style="background:${col}"></span><span style="min-width:0"><b>${esc(s[1])}</b><small>${GNAME(g)} · Level ${range(s[3])} · ${s[4]} facts</small></span></button>`;
+  }
+  function strandView() {
+    if (!INDEX) { loadIndex().then(render); return '<div class="sub">Loading…</div>'; }
+    return INDEX.strands.map(([k, name]) => {
+      const rows = GRADES.map(g => (INDEX.grades[g].skills || []).filter(s => s[2] === k).map(s => skillRow(g, s)).join('')).join('');
+      const c = SCOL[k] || SCOL.addsub;
+      return rows ? `<div style="background:${c[1]};border-left:6px solid ${c[0]};border-radius:12px;padding:10px 12px;margin-bottom:14px"><div class="h2" style="margin-bottom:8px">${esc(name)}</div>${rows}</div>` : '';
+    }).join('') + `<div class="sub">Measurement, time and money facts are not in the ladders yet.</div>`;
+  }
+  function gradeView() {
+    if (!INDEX) { loadIndex().then(render); return '<div class="sub">Loading…</div>'; }
+    const G = INDEX.grades[bgrade];
+    return gradeSeg(bgrade, 'bgrade') + `<div class="sub" style="margin-bottom:10px">Every ${GNAME(bgrade)} skill on its own. Pick one to practice just that skill.</div>` + G.skills.map(s => skillRow(bgrade, s)).join('');
+  }
+
+  /* --- Settings (the player's Settings panel: two columns, segmented choices and switches) */
+  function seg(key, opts) { return `<div class="seg">${opts.map(([v, t]) => `<button class="${String(SET[key]) === String(v) ? 'on' : ''}" data-set="${key}" data-v="${v}">${t}</button>`).join('')}</div>`; }
+  function sw(key, b, s) { return `<div class="sw"><div style="flex:1"><b>${b}</b><small>${s}</small></div><button class="tog${SET[key] ? ' on' : ''}" data-tg="${key}" role="switch" aria-checked="${!!SET[key]}" aria-label="${esc(b)}"></button></div>`; }
+  function chips() { return picks.map((p, i) => `<span class="chip pl" style="font-size:15px;padding:6px 10px"><span class="n" style="width:26px;height:26px;font-size:14px">${LET[i]}</span>${esc(pickName(p).t)}</span>`).join(''); }
+  function setView() {
+    const who = SET.who;
+    const goT = who === 'one' ? `Start: one student, ${SET.count} problems` : `Start: ${SET.count} problems, ${SET.sec === 'tap' ? 'tap to go on' : SET.sec + ' seconds each'}`;
+    const goS = who === 'one' ? 'The student says each answer · you tap Right or Wrong' : (SET.beeps3 ? '3 beeps, then ' : '') + (SET.answer === 'say' ? 'one seat answers each problem' : 'answers as boxes at the end');
+    return `<div class="body" style="flex-direction:column"><div class="card" style="flex:1;overflow:auto;display:flex;flex-direction:column">
+      <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid var(--line)">${I('timer')}<span class="h1">${who === 'one' ? 'One student' : 'Class round'}</span>${chips()}<span class="sp"></span><span class="sub">Saved on this device</span></div>
+      <div style="display:flex;gap:40px;margin-top:6px;flex-wrap:wrap">
+      <div style="flex:1;min-width:380px"><div class="lab">Who plays</div>${seg('who', [['class', 'Whole class'], ['one', 'One student']])}
+       <div class="lab">Time for each problem</div>${seg('sec', [[3, '3 s'], [5, '5 s'], [7, '7 s'], [10, '10 s'], [15, '15 s'], [20, '20 s'], ['tap', 'Tap']])}
+       <div class="lab">Problems</div>${seg('count', [[10, '10'], [15, '15'], [20, '20']])}
+       ${who === 'class' ? `<div class="lab">How students answer</div>${seg('answer', [['paper', 'Write on the recording paper'], ['say', 'Say it, around the class']])}
+       <div class="sub" style="margin-top:8px">Recording paper: answers at the end as boxes. Say it: one seat for each problem, you tap thumbs up or down.</div>
+       ${SET.answer === 'say' ? `<div class="lab">Seats</div>${seg('seats', [[6, '6'], [8, '8'], [10, '10'], [12, '12']])}` : ''}` : `<div class="sub" style="margin-top:12px">The student says the answer out loud. You tap Right or Wrong (or press R, W, S to skip). When time runs out the problem counts as not yet.</div>`}</div>
+      <div style="flex:1;min-width:380px"><div class="lab">Sounds</div>${seg('sound', [['loud', 'Loud'], ['soft', 'Soft'], ['off', 'Off']])}
+       ${sw('beeps3', '3 beeps before it starts', 'Beep 3, beep 2, beep 1, then problem 1.')}${sw('beepEach', 'Beep on each new problem', 'A loud beep when the next problem comes.')}${sw('rw', 'Right and Wrong sounds', 'A happy sound for thumbs up, a low sound for thumbs down.')}
+       ${who === 'class' && SET.answer === 'paper' ? `<div class="lab">At the end</div>${seg('end', [['boxes', 'Problems as boxes'], ['all', 'Show every answer']])}` : ''}</div></div>
+      </div><div style="display:flex;gap:12px;margin-top:12px"><button class="b" style="min-height:76px" data-tab="mix">${I('left')} Back</button><button class="go" style="flex:1;min-height:76px" data-act="play" data-who="${who}"><span>${I('play')} ${goT}</span><small>${goS}</small></button></div></div>`;
+  }
+
+  /* --- Print: recording paper */
+  const RECS = [['10x4', 10, 4], ['10x5', 10, 5], ['15x3', 15, 3], ['20x2', 20, 2], ['30x1', 30, 1]];
+  function printView() {
+    const cards = RECS.map(([k, n, r]) => `<button class="rec${SET.rec === k ? ' on' : ''}" data-set="rec" data-v="${k}"><b>${n} answers a round</b><small>${r} ${r > 1 ? 'rounds' : 'round'} on one sheet</small>${recMini(n, r)}</button>`).join('');
+    return `<div class="body"><div class="card" style="flex:1;overflow:auto"><div style="display:flex;align-items:center;gap:12px">${I('printer')}<span class="h1">Recording paper</span></div>
+      <div class="sub" style="margin-top:6px">For the whole class round. Each number has an answer box and a circle to tick or cross. Every round has its own Date, Skill and Score. The sheet works with any skill, so print a stack once.</div>
+      <div class="recs">${cards}</div>
+      <div style="display:flex;gap:10px;margin-top:16px"><button class="go" style="width:auto;flex:1" data-act="printrec"><span>${I('printer')} Print the recording paper</span><small>${(RECS.find(x => x[0] === SET.rec) || RECS[0]).slice(1).join(' answers × ')} rounds · A4 · opens a new tab</small></button></div>
+      </div>${side()}</div>`;
+  }
+  function recMini(n, r) {
+    let h = '<span style="display:block;margin-top:6px;background:#fff;border:1px solid #c9d6ea;padding:4px;width:110px">';
+    for (let i = 0; i < r; i++) { h += '<span style="display:block;height:5px;background:#1F4E8C;margin-top:' + (i ? 4 : 0) + 'px"></span>'; for (let j = 0; j < n / 5; j++) h += '<span style="display:block;height:4px;border-bottom:1px solid #c9d6ea"></span>'; }
+    return h + '</span>';
+  }
+  const SPACES = { PK: 2, K: 2, G1: 3, G2: 3, G3: 4, G4: 4, G5: 5 };
+  function printRec() {
+    const [, n, r] = RECS.find(x => x[0] === SET.rec) || RECS[0], sp = SPACES[GID] || 3;
+    // rows share out the page, so young writers get room
+    const rowH = n === 30 ? 108 : n === 20 ? 84 : n === 15 ? 74 : r === 5 ? 60 : 78;
+    const box = '<span class="ab">' + Array.from({ length: sp }, () => '<i></i>').join('') + '</span>';
+    let rounds = '';
+    for (let k = 1; k <= r; k++) {
+      let cells = ''; for (let i = 1; i <= n; i++) cells += `<div class="q"><span class="n">${i}</span>${box}<span class="tc"></span></div>`;
+      rounds += `<div class="round"><div class="band">Round ${k}<small>Date ____________ · Skill ____________________</small><span class="sc">Score _____ / ${n}</span></div><div class="grid">${cells}</div></div>`;
+    }
+    const css = `@page{size:A4;margin:0}body{margin:0;background:#E9E6DF;font-family:Andika,Lexend,'Segoe UI',sans-serif;color:#111}
+.tools{padding:10px;font:15px Lexend,system-ui;text-align:center}.tools button{font:700 16px Lexend,system-ui;padding:10px 18px;border-radius:10px;border:2px solid #1F4E8C;background:#1F4E8C;color:#fff;cursor:pointer}
+.paper{width:210mm;height:297mm;margin:0 auto 10px;background:#fff;box-sizing:border-box;padding:12mm 13mm 9mm;display:flex;flex-direction:column;position:relative}
+.nd{display:flex;align-items:flex-end;gap:10px;font-size:14px;height:30px;padding-right:60px}.nd i{border-bottom:1.5px solid #333;height:18px;display:inline-block}
+.pg{position:absolute;right:13mm;top:9mm;width:44px;height:44px;border-radius:50%;background:#1f4e8c;color:#fff;font:700 24px Lexend,sans-serif;display:flex;align-items:center;justify-content:center}
+h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{font-size:12.5px;color:#555;text-align:center;padding-bottom:6px;border-bottom:2px solid #333}
+.fican{background:#E8F0FB;border:2px solid #1F4E8C;border-radius:3px;padding:7px 12px;font:700 15px/1.3 Andika,sans-serif;margin:8px 0 4px}
+.band{background:#1F4E8C;color:#fff;font:700 16px Andika,sans-serif;padding:5px 12px;display:flex;align-items:baseline;gap:12px;margin-top:8px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.band small{font-size:13px;font-weight:400}.band .sc{margin-left:auto;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-left:1px solid #8FA9CF;border-top:1px solid #8FA9CF}
+.q{display:flex;align-items:center;justify-content:center;gap:5px;min-width:0;height:${rowH}px;border-right:1px solid #8FA9CF;border-bottom:1px solid #8FA9CF}
+.n{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:#1f4e8c;color:#fff;font:700 12.5px Lexend,sans-serif;flex:none;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.ab{display:inline-flex;border:2.5px solid #111;border-radius:4px}.ab i{width:${sp > 4 ? 14 : sp > 3 ? 17 : 21}px;height:34px;display:block}.ab i+i{border-left:1.5px dashed #888}
+.tc{width:19px;height:19px;border-radius:50%;border:2px solid #666;flex:none}
+.foot{margin-top:auto;font-size:11px;color:#777;display:flex;justify-content:space-between}
+@media print{body{background:#fff}.tools{display:none}.paper{margin:0}}`;
+    const page = `<div class="paper"><div class="nd">Name: <i style="width:250px"></i> <span style="margin-left:26px">Date:</span> <i style="width:110px"></i></div><div class="pg">1</div>
+      <h1>Number Fluency: recording paper</h1><div class="gl">Awsaj Academy · ${n} answers a round · ${r} ${r > 1 ? 'rounds' : 'round'} on this sheet</div>
+      <div class="fican">Write each answer in the box with the same number. At the end, tick or cross the circle.</div>${rounds}
+      <div class="foot"><span>Number Fluency · recording paper · ${n} answers × ${r} ${r > 1 ? 'rounds' : 'round'} · works with any skill</span><span>Awsaj Academy</span></div></div>`;
+    const w = window.open('', '_blank'); if (!w) return;
+    w.document.write(`<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Number Fluency recording paper</title><style>${css}</style></head><body><div class="tools"><button onclick="print()">Print or save as PDF</button> &nbsp; One A4 page. Print as many copies as you need.</div>${page}</body></html>`);
+    w.document.close();
+  }
+
+  /* ---------------------------------------------------------------- play */
+  let G = null;   // the game: {who, mode, list, i, marks[], t0, dur, raf, paused}
+  function stopPlay() {
+    if (G) { cancelAnimationFrame(G.raf); clearTimeout(G.to); G.intv && clearInterval(G.intv); }
+    G = null; keyFn = null;
+  }
+  function title() { return isMix() ? 'This lesson’s mix' : picks.length === 1 ? pickName(picks[0]).t : picks.length + ' skills, mixed'; }
+  function startPlay(who) {
+    if (!picks.length) return;
+    Promise.all(picks.map(p => loadV(p.g))).then(() => {
+      const list = facts(picks, +SET.count);
+      if (!list.length) return;
+      stopPlay();
+      const mode = who === 'one' ? 'one' : SET.answer === 'say' ? 'say' : 'paper';
+      G = { who, mode, list, i: 0, marks: list.map(() => null), paused: false, showAns: true, seat0: 0 };
+      root.classList.add('full'); root.style.top = '0px';
+      if (SET.beeps3) countIn(); else showProblem();
+    });
+  }
+  function steps() {
+    return G.list.map((f, i) => { const m = G.marks[i]; // paper rounds have no marks: the problems shown are plain filled numbers (students mark their own paper)
+      const cls = i === G.i && !G.end ? 'n now' : m === 'r' ? 'n done' : m === 'w' || m === 't' ? 'n miss' : m === 's' ? 'n off' : i < G.i ? 'n' : 'n todo';
+      return `<span class="${cls}">${m === 'r' ? I('check') : i + 1}</span>`; }).join('');
+  }
+  function top(sub) {
+    return `<div class="top"><button class="b" data-act="stop">${I('x')} Stop</button>${TILE(40)}<div class="ttl"><b>${esc(title())}</b><small>${sub}</small></div><span class="sp"></span>
+      <div class="steps">${steps()}</div><button class="b" data-act="snd">${I(SET.sound === 'off' ? 'mute' : 'vol')} Sound ${SET.sound === 'off' ? 'off' : 'on'}</button>${G.end ? '' : `<button class="b" data-act="pause">${I(G.paused ? 'play' : 'pause')} ${G.paused ? 'Go on' : 'Pause'}</button>`}</div>`;
+  }
+  const subOf = () => G.mode === 'one' ? 'One student · says it out loud' : G.mode === 'say' ? 'Whole class · say it, around the class' : 'Whole class · write the answer on your paper';
+  function countIn() {
+    let k = 3;
+    const draw = () => { root.innerHTML = top(subOf()) + `<div class="stage"><div class="pc"><div style="text-align:center"><div class="sub" style="font-size:28px">Get ready</div><div class="count">${k}</div><div class="sub" style="font-size:22px">${G.mode === 'paper' ? 'Pencils ready. Write each answer in its box.' : G.mode === 'say' ? 'Seat 1 answers first.' : 'Say each answer out loud.'}</div></div></div></div>`; SND.count(); };
+    draw();
+    G.intv = setInterval(() => { if (!G || G.paused) return; k--; if (k <= 0) { clearInterval(G.intv); G.intv = null; SND.start(); showProblem(true); } else draw(); }, 1000);
+    keyFn = e => { if (e.key === 'Escape') stopToPanel(); };
+  }
+  function fit() {
+    const el = root.querySelector('.bigf'), box = root.querySelector('.pc'); if (!el || !box) return;
+    let fs = Math.min(box.clientHeight * 0.55, 260); el.style.fontSize = fs + 'px';
+    for (let i = 0; i < 40 && (el.scrollWidth > box.clientWidth - 60 || el.scrollHeight > box.clientHeight - 90); i++) { fs *= 0.92; el.style.fontSize = fs + 'px'; }
+  }
+  function showProblem(noBeep) {
+    if (!G) return;
+    if (G.i >= G.list.length) return finish();
+    if (!noBeep) SND.next();
+    const f = G.list[G.i], nm = pickName(f.pick), sk = (cache[f.pick.g].v && skillOf(cache[f.pick.g].v, f.s) || {}).name || nm.t;
+    const say = G.mode !== 'paper', seat = G.mode === 'say' ? (G.i % SET.seats) + 1 : 0;
+    const manual = SET.sec === 'tap';
+    let h = top(subOf()) + `<div class="stage"><div class="pc"><span class="n s84">${G.i + 1}</span><span class="sk">${esc(sk)}</span>${seat ? `<span class="seat">Seat ${seat}</span>` : ''}<div class="bigf fact">${factHTML(f, false)}</div>
+      ${G.mode === 'paper' && SET.beepEach && !manual ? `<span class="note chip" style="background:#FFF4DC;color:#5A3D00;border:1.5px solid #E8D2A8;font-size:16px">${I('vol')} Loud beep when the next problem comes</span>` : ''}${G.paused ? `<div class="paused">${I('pause')} Paused<button class="b pri" data-act="pause">${I('play')} Go on</button></div>` : ''}</div>`;
+    if (say) h += `<div class="thumbs"><button class="ok" data-act="mark" data-m="r">${I('tup')} Right</button><button class="no" data-act="mark" data-m="w">${I('tdown')} Wrong</button></div>`;
+    h += `<div class="tstrip">${I('timer')}<span class="left" id="nfLeft">${manual ? '' : SET.sec + ' s'}</span>${manual ? '<span class="sp"></span>' : '<div class="tbar"><i id="nfBar"></i></div>'}
+      <span class="meta">${manual ? 'Tap Next when the class is ready' : G.mode === 'paper' ? SET.sec + ' seconds · then ' + (G.i + 1 < G.list.length ? 'problem ' + (G.i + 2) : 'the answers') : SET.sec + ' s a problem'}</span>
+      ${say ? `<button class="sa" data-act="hideans">Answer <b>${G.showAns ? esc(f.a) : '•••'}</b> · tap to ${G.showAns ? 'hide' : 'show'}</button><button class="b" data-act="mark" data-m="s">${I('right')} Skip</button>` : manual ? `<button class="b pri" data-act="next">Next ${I('right')}</button>` : ''}</div></div>`;
+    root.innerHTML = h; fit();
+    keyFn = e => {
+      const k = e.key.toLowerCase();
+      if (k === 'escape') return stopToPanel();
+      if (k === ' ' || k === 'p') return togglePause();
+      if (say && (k === 'r' || k === 'w' || k === 's')) return mark(k);
+      if (!say && manual && (k === 'enter' || k === 'arrowright' || k === 'n')) return next();
+    };
+    if (!manual) runTimer();
+  }
+  function runTimer() {
+    const dur = SET.sec * 1000; G.left = G.left != null ? G.left : dur; let last = performance.now();
+    cancelAnimationFrame(G.raf);
+    const tick = now => {
+      if (!G) return;
+      if (!G.paused) G.left -= now - last; last = now;
+      const bar = root.querySelector('#nfBar'), lt = root.querySelector('#nfLeft');
+      if (bar) bar.style.width = Math.max(0, G.left / dur * 100) + '%';
+      if (lt) lt.textContent = Math.max(0, Math.ceil(G.left / 1000)) + ' s';
+      if (G.left <= 0) { G.left = null; if (G.mode === 'paper') next(); else mark('t'); return; }
+      G.raf = requestAnimationFrame(tick);
+    };
+    G.raf = requestAnimationFrame(tick);
+  }
+  function next() { if (!G) return; cancelAnimationFrame(G.raf); G.left = null; G.i++; showProblem(); }
+  function mark(m) {
+    if (!G || G.end || G.paused) return; cancelAnimationFrame(G.raf); G.left = null;
+    G.marks[G.i] = m; if (m === 'r') SND.right(); else if (m === 'w' || m === 't') SND.wrong();
+    G.i++; if (G.i >= G.list.length) return finish();
+    setTimeout(() => G && showProblem(), m === 'r' || m === 'w' ? 350 : 0);
+  }
+  function togglePause() {
+    if (!G || G.end) return; G.paused = !G.paused;
+    if (G.intv) { root.querySelector('.top').outerHTML = top(subOf()); return; }
+    const left = G.left; showProblem(true); G.left = left; if (SET.sec !== 'tap') runTimer();
+  }
+  function finish() {
+    G.end = true; cancelAnimationFrame(G.raf); SND.done();
+    if (G.mode === 'paper') return boxes(SET.end === 'all');
+    result();
+  }
+  function boxes(all) {
+    const n = G.list.length, cols = 5, rows = Math.ceil(n / cols);
+    G.shown = G.shown || G.list.map(() => all);
+    const cells = G.list.map((f, i) => `<button class="box${G.shown[i] ? ' on' : ''}" data-act="flip" data-i="${i}"><span class="n">${i + 1}</span><span class="bf fact">${factHTML(f, G.shown[i])}</span><small>${G.shown[i] ? '' : 'Tap to show the answer'}</small></button>`).join('');
+    root.innerHTML = top('Time is up · mark your paper') + `<div class="stage"><div style="display:flex;align-items:center;gap:14px;flex:none"><span class="h1">Mark your recording paper</span><span class="sub">Tap a box to show its answer. Tick it if you got it right, cross it if not.</span><span class="sp"></span><button class="b" data-act="showall">${I('eye')} Show all</button></div>
+      <div class="grid" style="grid-template-columns:repeat(${cols},1fr);grid-template-rows:repeat(${rows},1fr)">${cells}</div>
+      <div style="display:flex;gap:12px;flex:none"><button class="b" style="flex:1;min-height:68px" data-act="again">${I('redo')} Same skills, new problems</button><button class="b" style="flex:1;min-height:68px" data-act="score">Score: count hands for ${n}, ${n - 1}, ${n - 2}…</button><button class="go" style="flex:1" data-act="done">Done</button></div></div>`;
+    // shrink a long fact to fit its box; words ("Round 629 to the nearest 100") wrap onto two lines before they get small
+    const fs = rows > 3 ? 34 : rows > 2 ? 40 : 46; root.querySelectorAll('.bf').forEach(e => { e.style.fontSize = fs + 'px'; let s = fs; const w = () => e.scrollWidth > e.parentNode.clientWidth - 16;
+      const hasBox = !!e.querySelector('.ab');   // a long counting list (with its box) wraps after a comma instead of getting tiny
+      while (w() && s > (hasBox ? 28 : 30)) { s -= 2; e.style.fontSize = s + 'px'; }
+      if (w()) { e.style.whiteSpace = 'normal'; e.style.textAlign = 'center'; while ((w() || e.scrollHeight > e.parentNode.clientHeight - 60) && s > 16) { s -= 2; e.style.fontSize = s + 'px'; } } });
+    keyFn = e => { if (e.key === 'Escape') stopToPanel(); };
+  }
+  function result() {
+    const n = G.list.length, r = G.marks.filter(m => m === 'r').length, pct = Math.round(r / n * 100), met = pct >= 90;
+    const miss = G.list.map((f, i) => [f, G.marks[i], i]).filter(x => x[1] !== 'r');
+    const lp = picks.length === 1 && picks[0].k === 'L' ? picks[0] : null, D = lp && cache[lp.g].v;
+    const up = met && lp && D && lp.id < D.levels.length;
+    root.innerHTML = top(G.mode === 'one' ? 'One student · finished' : 'Whole class · finished') + `<div class="stage"><div class="res"><div class="card" style="width:420px;flex:none;display:flex;flex-direction:column;gap:14px;align-items:flex-start">
+      <div class="kick">This round</div><div class="score">${r}<span style="font-size:54px;color:#55606C"> / ${n}</span></div><div style="font:700 28px Lexend">${pct}% right</div>
+      <span class="goal ${met ? 'met' : 'not'}">${met ? I('check') + ' Goal met: 90% or more' : 'Goal: 90% (' + Math.ceil(n * 0.9) + ' right)'}</span>
+      <div class="sub">${met ? (up ? 'Ready for the next level.' : 'Well done. Keep these facts fresh.') : 'Practice the facts below, then play again.'} Nothing is saved: write the score on the recording paper if you want to keep it.</div>
+      <span class="sp"></span>${up ? `<button class="go" data-act="levelup"><span>${I('up')} Move up to Level ${lp.id + 1}</span><small>${GNAME(lp.g)} ladder</small></button>` : ''}
+      <div style="display:flex;gap:10px;width:100%"><button class="b" style="flex:1" data-act="again">${I('redo')} Play again</button><button class="b pri" style="flex:1" data-act="done">Done</button></div></div>
+      <div class="card" style="flex:1;overflow:auto"><div class="h2">${miss.length ? 'Facts to practice (' + miss.length + ')' : 'Every answer was right.'}</div>
+      <div class="mlist">${miss.map(([f, m, i]) => `<div class="fact"><span class="n">${i + 1}</span>${factHTML(f, true)}<small class="sub" style="margin-left:auto;font-size:13px">${m === 't' ? 'time' : m === 's' ? 'skipped' : ''}</small></div>`).join('')}</div></div></div></div>`;
+    keyFn = e => { if (e.key === 'Escape') stopToPanel(); };
+  }
+  function stopToPanel() { stopPlay(); root.classList.remove('full'); root.style.top = headerBottom() + 'px'; render(); }
+
+  /* ---------------------------------------------------------------- clicks */
+  function onClick(e) {
+    const b = e.target.closest('button'); if (!b || !root.contains(b)) return;
+    const d = b.dataset;
+    if (d.tab) { tab = d.tab; if (tab === 'pick' && !INDEX) loadIndex().then(render); return render(); }
+    if (d.ptab) { ptab = d.ptab; return render(); }
+    if (d.set) { SET[d.set] = /^\d+$/.test(d.v) ? +d.v : d.v; save(); return render(); }
+    if (d.tg) { SET[d.tg] = !SET[d.tg]; save(); return render(); }
+    const a = d.act;
+    if (a === 'close') return close();
+    if (a === 'lvl') { const D = cache[GID].v, cur = picks.length === 1 && picks[0].k === 'L' && picks[0].g === GID ? picks[0].id : lessonLevel; picks = [{ g: GID, k: 'L', id: Math.max(1, Math.min(D.levels.length, cur + +d.d)) }]; return render(); }
+    if (a === 'mix') { picks = [{ g: GID, k: 'L', id: lessonLevel }]; tab = 'mix'; return render(); }
+    if (a === 'lgrade') { lgrade = d.g; return render(); }
+    if (a === 'bgrade') { bgrade = d.g; return render(); }
+    if (a === 'tog') {
+      const p = { g: d.g, k: d.k, id: d.k === 'L' ? +d.id : d.id }, j = picks.findIndex(x => same(x, p));
+      if (j >= 0) picks.splice(j, 1); else { if (picks.length >= 6) { picks.shift(); } picks.push(p); }
+      return loadV(p.g).then(render);
+    }
+    if (a === 'unpick') { picks.splice(+d.i, 1); return render(); }
+    if (a === 'play') { SET.who = d.who; save(); return startPlay(d.who); }
+    if (a === 'printrec') return printRec();
+    if (a === 'flupage') { const go = () => window.AwsajFluencyPage.open(GID, slug, L.title || '', '../../'); if (window.AwsajFluencyPage) go(); else { const s = document.createElement('script'); s.src = DIR + 'fluencypage.js'; s.onload = go; document.body.appendChild(s); } return; }
+    // in play
+    if (a === 'stop') return stopToPanel();
+    if (a === 'pause') return togglePause();
+    if (a === 'snd') { SET.sound = SET.sound === 'off' ? 'loud' : 'off'; save(); const t = root.querySelector('.top'); if (t) t.outerHTML = top(G.end ? (G.mode === 'paper' ? 'Time is up · mark your paper' : 'Finished') : subOf()); return; }
+    if (a === 'mark') return mark(d.m);
+    if (a === 'next') return next();
+    if (a === 'hideans') { G.showAns = !G.showAns; const f = G.list[G.i]; b.innerHTML = `Answer <b>${G.showAns ? esc(f.a) : '•••'}</b> · tap to ${G.showAns ? 'hide' : 'show'}`; return; }
+    if (a === 'flip') { G.shown[+d.i] = !G.shown[+d.i]; return boxes(); }
+    if (a === 'showall') { G.shown = G.list.map(() => true); return boxes(); }
+    if (a === 'score') { b.textContent = 'Hands up: ' + G.list.length + ' right? ' + (G.list.length - 1) + '? ' + (G.list.length - 2) + '?…'; return; }
+    if (a === 'again') { const who = G.who; return startPlay(who); }
+    if (a === 'levelup') { const p = picks[0]; picks = [{ g: p.g, k: 'L', id: p.id + 1 }]; return stopToPanel(); }
+    if (a === 'done') return stopToPanel();
+  }
+  window.addEventListener('keydown', e => {
+    if (!isOpen()) return;
+    const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+    // while Number Fluency is open the lesson player must not move slides under it
+    if (keyFn && root.classList.contains('full')) { e.preventDefault(); e.stopImmediatePropagation(); keyFn(e); return; }
+    if (e.key === 'Escape') { e.stopImmediatePropagation(); close(); }
+  }, true);
+  window.addEventListener('resize', () => { if (isOpen() && !root.classList.contains('full')) root.style.top = headerBottom() + 'px'; if (G && !G.end) fit(); });
+
+  /* ---------------------------------------------------------------- the header button */
+  let bound = false;
+  function toggle(e) { e.stopPropagation(); if (isOpen()) close(); else open('mix'); }
+  function place() {
+    if (!slug) return true;
+    if (!bound) { const st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st); bound = true; }
+    const tip = 'Number Fluency: quick facts for the whole class, one student, or on paper';
+    const ap = $('apRes') || $('apHdrPrint');
+    if (ap && !$('apNF')) {
+      ap.insertAdjacentHTML('beforebegin', `<button id="apNF" class="ap-btn nf-btn" title="${tip}" aria-haspopup="dialog">${TILE()}<span class="bl">Number Fluency</span><span class="bs">Fluency</span></button>`);
+      $('apNF').onclick = toggle;
+    }
+    const np = $('navRes') || $('navPrint');
+    if (np && !$('navNF')) {
+      np.insertAdjacentHTML('beforebegin', `<button id="navNF" class="nb nb-nf nf-btn" title="${tip}" aria-haspopup="dialog">${TILE(26)}<span class="rl">Number Fluency</span></button>`);
+      $('navNF').onclick = toggle;
+    }
+    // right before Resources, as in the approved mockup (Resources and the Taught button come a moment later)
+    const nf = $('apNF'), rs = $('apRes'); if (nf && rs && nf.nextElementSibling !== rs) rs.parentNode.insertBefore(nf, rs);
+    const nn = $('navNF'), nr = $('navRes'); if (nn && nr && nn.nextElementSibling !== nr) nr.parentNode.insertBefore(nn, nr);
+    fitTitle();
+    return !!nf && !!rs;
+  }
+  // the lesson title sits centered over the header (coach.css); the new button makes the right group wider, so when
+  // they would meet, the title moves to the left beside Back and gives up the room (as in the approved mockup 01)
+  function fitTitle() {
+    const hdr = $('aphdr'), t = hdr && hdr.querySelector('.ttl'), back = $('apBack'); if (!t || !back) return;
+    t.style.left = t.style.transform = t.style.maxWidth = t.style.textAlign = '';
+    if (getComputedStyle(t).position !== 'absolute') return;
+    const right = [...hdr.children].filter(x => x !== t && x !== back && x.getBoundingClientRect().width > 0).reduce((m, x) => Math.min(m, x.getBoundingClientRect().left), innerWidth);
+    const r = t.getBoundingClientRect(), br = back.getBoundingClientRect().right;
+    if (r.right <= right - 10 && r.left >= br + 10) return;
+    t.style.left = (br + 14) + 'px'; t.style.transform = 'none'; t.style.textAlign = 'left'; t.style.maxWidth = Math.max(60, right - br - 28) + 'px';
+  }
+  window.addEventListener('resize', () => setTimeout(fitTitle, 50));
+  function init() {
+    // the header's chips (timer, lesson clock, Taught) arrive over the first seconds: keep the title fitted while they do
+    let k = 0; const ft = setInterval(() => { fitTitle(); if (++k > 20) clearInterval(ft); }, 750);
+    if (window.ResizeObserver) { const ro = new ResizeObserver(() => fitTitle()); const w = setInterval(() => { const h = $('aphdr'); if (h) { [...h.children].forEach(c => ro.observe(c)); clearInterval(w); } }, 500); }
+    let n = 0; if (place()) return; const t = setInterval(() => { if (place() || ++n > 30) clearInterval(t); }, 300); }
+  window.AwsajNF = { open, close, facts: (ps, n) => facts(ps || picks, n || 10), loadV, factHTML, plain };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();

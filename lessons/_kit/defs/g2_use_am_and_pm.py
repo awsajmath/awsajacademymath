@@ -234,7 +234,7 @@ L["warm4_guides"] = [
     _gd0(intro="Box 2: we say a length fact.", steps=["A foot ruler has 12 inches.", "Write 12."], point="1 foot is 12 inches long: the inch marks on a foot ruler go up to 12.", ell="Frame: “1 foot = 12 inches.”",
          tier2="Count the inches on a ruler.", watch="Writing 10. Response: “Count the inch marks.”", tools=[{"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 12}],
          support=_S(["Lay 12 one-inch tiles along a foot ruler.", "Count: 12."], ["Draw a ruler with 12 inch marks."], "“12 inches make 1 foot.”", [{"k": "ruler", "unit": "in", "length": 12, "start": 0, "end": 12}])),
-    _gd0(intro="Box 3: we add 46 and 37.", steps=["Tens: 40 + 30 = 70.", "Ones: 6 + 7 = 13.", "70 + 13 = 83."], point="Tens with tens, ones with ones; 13 ones make 1 ten and 3 ones.", ell="Frame: “46 + 37 = ___.”",
+    _gd0(intro="Box 3: we add 46 and 37.", steps=["Ones: 6 + 7 = 13.", "Tens: 40 + 30 = 70.", "70 + 13 = 83."], point="Tens with tens, ones with ones; 13 ones make 1 ten and 3 ones.", ell="Frame: “46 + 37 = ___.”",
          tier2="Use base 10.", watch="Writing 713. Response: “13 ones: make a ten.”", tools=[{"k": "column", "op": "+", "a": 46, "b": 37}],
          support=_S(["Make 46 and 37 with base 10.", "13 ones: swap 10 for a rod.", "8 tens, 3 ones: 83."], ["Number line: 46, jump 30 to 76, jump 7 to 83."], "“10 ones make 1 ten.”",
                     [{"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[46, 76, "+30"], [76, 83, "+7"]]}])),
