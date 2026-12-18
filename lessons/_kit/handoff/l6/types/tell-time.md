@@ -1,7 +1,7 @@
 # tell-time: the problems (L6 type 26)
 
-255 problems (built 18 Dec by the L6 builder from e1c1c272a4): K 23, G1 81, G2 99, G3 50, G4 2, G5 0. Modes: quick 113, line 99, full 32, pill 11 (K line 15, full 4, quick 2, pill 2; G1 line 41, quick 22, full 13, pill 5; G2 quick 49, line 35, full 12, pill 3; G3 quick 38, line 8, full 3, pill 1; G4 quick 2).
-Kinds: read 174, draw 39, read-choice 29, where 6, w2d 3, w2d-choice 2, d2w-choice 1, past2to 1.
+257 problems (built 18 Dec by the L6 builder from e1c1c272a4; design-check fixes 18 Dec added 2): K 23, G1 83, G2 99, G3 50, G4 2, G5 0. Modes: quick 113, line 99, full 32, pill 11 (K line 15, full 4, quick 2, pill 2; G1 line 41, quick 22, full 13, pill 5; G2 quick 49, line 35, full 12, pill 3; G3 quick 38, line 8, full 3, pill 1; G4 quick 2).
+Kinds: read 174, draw 39, read-choice 31, where 6, w2d 3, w2d-choice 2, d2w-choice 1, past2to 1.
 By grade: K read 13, draw 6, read-choice 2, where 2. G1 read 53, draw 18, read-choice 8, where 2. G2 read 64, read-choice 18, draw 13, w2d 1, d2w-choice 1, where 1, past2to 1. G3 read 43, draw 2, w2d-choice 2, where 1, w2d 1, read-choice 1. G4 w2d 1, read 1.
 CATALOG.md counted about 288 time problems; the rest are declined (below), held by time-durations, or wait on the times-table-array HOLD.
 
@@ -27,7 +27,7 @@ The template is the last in the list, so it only sees problems no other type tak
 - 24-hour items (time-durations' scope), including "Draw the hands to show 19:50" and "Write the time on the 24-hour clock".
 - Elapsed time: "30 minutes after", "1 hour after 5 o'clock", lasts, starts, ends, timetables, bus, train, asleep.
 - "Write the time 2 ways", another way, patterns (k youdo-4), "next?".
-- Turns, angles, degrees; hand facts ("Which hand is longer?", "Is the hour hand long or short?", "Which number is at the bottom?"); "Count in 5s round the clock"; the stopwatch; "Circle past or to. Write the hour."; units ("How many minutes in an hour?").
+- Turns, angles, degrees; hand facts ("Which hand is longer?", "Is the hour hand long or short?", "Which number is at the bottom?"); "Count in 5s round the clock"; the stopwatch; units ("How many minutes in an hour?").
 - Stories: "A lesson starts at ... Draw the hands".
 - Pictures that cannot be read: more than one clock with hands, a clock with hands and a blank clock, or a clock that does not match its label.
 
@@ -42,6 +42,26 @@ The template is the last in the list, so it only sees problems no other type tak
 - g1-tell-time-to-the-hour pre-0 and g2-tell-the-time-to-the-minute warm-1: key "20" (minutes only) for clocks at 2:20 and 8:20.
 - About 11 Exit tickets have empty keys.
 - The g2 roman numerals clock uses other hand colors (blue minute hand, black hour hand) than the other cards (red minute hand, blue hour hand).
+
+## Design-check fixes (18 Dec)
+- K, and G1 outside the quarter lessons: no "4 quarters" or dashed cross in "where" pictures; half past shades the right half.
+- "To" draw pictures: the 5s ring back from 12 shows only 5 to 30 on the left, no label on 12.
+- Choices read the whole text ("Half past 5 or 5 o'clock?"); a free "What time does the clock show?" takes half past or quarter from the card's words when they hold no H:MM.
+- Hour hand: halfway at :30 in every grade; "nearly at a number, but not there yet. Which number has it gone past?" at :50 and :55; "going to the next number" at 20 and 25 minutes to; K "Which 2 numbers?" where the card asks "between ☐ and ☐".
+- Digital o'clock: "That is o'clock: 0 minutes."; Make it follows the short hand.
+- Past or to (g2-tell-the-time-to-5-minutes youdo-3, g1-quarter-past-and-quarter-to exit-1): the side is asked first, never told.
+- 1-minute times: Make it "Count every small mark it passes." (under 5: "Count the small marks in 1s."); "to" See it keeps going back in 1s.
+- Quick draw shows only the last step; full draw last step has no picture.
+- The 1s "?" box sits one ring further out (canvas 460 for those pictures); minute hand stops inside the numbers; blue hand on top when the hands are close.
+- G1 half past to digits: "Half past is 30 minutes. Now write it: the hour, then :, then the minutes."
+- o'clock written with the curly mark; words to digits for "to" times: "20 minutes to 3: 60 − 20 = ☐."
+- Digital clock picture: 14 px more room below.
+- New claims: g1-describe-turns pre-2 (a face with only 12, 3, 6, 9), g1-quarter-past-and-quarter-to exit-1.
+
+## Later
+- "Pick the clock" kind, not built (10): k-tell-the-time-to-the-half-hour wedo-0, youdo-4; k-tell-the-time-to-the-hour wedo-0; g1-o-clock-and-half-past wedo-0, youdo-4; g1-quarter-past-and-quarter-to wedo-0, youdo-5; g1-tell-time-past-the-hour wedo-0; g1-tell-time-to-the-hour youdo-6; g2-read-time-on-a-digital-clock youdo-6.
+- Could claim later: g2-read-time-on-a-digital-clock youdo-7, g1-tell-time-past-the-hour youdo-6.
+- Card faults for Tim: card texts that carry the answer (g2-solve-problems-with-time warm-2, pre-1; g2-units-of-time warm-1; g1-doubling-and-halving warm-3); the g2 roman clock's hand colors.
 
 ## Checks
 node --check; publish.py --check OK. Full dump one grade at a time (/tmp/time/{k,g1,g2,g3,g4,g5}.json, with key and kind) against /tmp/timebase (e1c1c272a4), /tmp/mainmerge/{k,g1} and /tmp/namefix/{g2..g5}, all 19,798: only untyped problems became tell-time (255); no other type or step changed; no times-table-array claim. Every key the template read checked against the card answer: 255, 0 mismatches (11 with no card key). Rule script on every step: no undefined/NaN/null, em dash, he/she, swap/regroup/trade/borrow/carry, UK spelling, no So; the times in earlier steps are all the given time (draw, d2w-choice), never the answer.
@@ -306,3 +326,5 @@ Browser tests not run (no Chromium here).
 | G3 | g3-understand-the-whole | warm-3 | quick | read | 8:55 |
 | G4 | g4-follow-a-given-rule-to-extend-a-number-pattern | warm-3 | quick | w2d | 8:45 |
 | G4 | g4-numbers-to-10000 | warm-1 | quick | read | 3:15 |
+| G1 | g1-describe-turns | pre-2 | quick | read-choice | 3:00 |
+| G1 | g1-quarter-past-and-quarter-to | exit-1 | line | read-choice | 1:45 |

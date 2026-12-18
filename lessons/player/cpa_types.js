@@ -7803,7 +7803,7 @@
       const sv = c.closest('svg'); if (!sv || out.clocks.some(q => q.sv === sv)) return;
       const tx = [...sv.querySelectorAll('text')].filter(x => x.closest('svg') === sv).map(x => x.textContent.trim());
       const roman = tx.filter(x => /^[IVX]+$/.test(x)).length >= 12, nums = new Set(tx.filter(x => /^(1[0-2]|[1-9])$/.test(x)));
-      if (!roman && nums.size < 12) return;   // a clock face has the numbers 1 to 12
+      if (!roman && nums.size < 12 && !(nums.size === 4 && ['12', '3', '6', '9'].every(x => nums.has(x)))) return;   // a clock face has the numbers 1 to 12 (or just 12, 3, 6, 9)
       const ls = [...sv.querySelectorAll('line')].filter(l => l.closest('svg') === sv && Math.abs(+l.getAttribute('x1') - cx) < .6 && Math.abs(+l.getAttribute('y1') - cy) < .6)
         .map(l => { const dx = +l.getAttribute('x2') - cx, dy = cy - +l.getAttribute('y2'); let a = Math.atan2(dx, dy) * 180 / Math.PI; return { a: a < 0 ? a + 360 : a, len: Math.hypot(dx, dy) }; })
         .filter(l => l.len > r * .2);
@@ -7823,7 +7823,7 @@
   // a time in words: {h, m, say} (o'clock, half past, quarter past / to, n minutes past / to, 4:30)
   function ttWords(s) {
     let m;
-    if ((m = /\b(\d{1,2}) o['’]clock\b/i.exec(s))) return { h: +m[1], m: 0, say: 'oc', raw: m[0] };
+    if ((m = /\b(\d{1,2}) o['’]clock\b/i.exec(s))) return { h: +m[1], m: 0, say: 'oc', raw: `${m[1]} o’clock` };
     if ((m = /\bhalf past (\d{1,2})\b/i.exec(s))) return { h: +m[1], m: 30, say: 'half', raw: m[0] };
     if ((m = /\bquarter past (\d{1,2})\b/i.exec(s))) return { h: +m[1], m: 15, say: 'qp', raw: m[0] };
     if ((m = /\bquarter to (\d{1,2})\b/i.exec(s))) return { h: +m[1] === 1 ? 12 : +m[1] - 1, m: 45, say: 'qt', to: +m[1], raw: m[0] };
@@ -7837,7 +7837,7 @@
   // the clock drawn big: o.hands ('both' | 'none'), o.roman, o.shade [from, to] minutes, o.quarters (dashed lines 12-6, 3-9),
   // o.ring {dir: 1 past | -1 back, n: 5s shown, ask: the last is a ? box, all: every 5 round the face}, o.ones {from, n, back} small marks in gold, o.arc [a, b]
   function ttClock(h, m, o) {
-    o = o || {}; const cx = 200, cy = 200, R = 136, P = (mn, r) => [cx + r * Math.sin(mn / 60 * 2 * Math.PI), cy - r * Math.cos(mn / 60 * 2 * Math.PI)];
+    o = o || {}; const far = !!(o.onesAsk && o.ring), C0 = far ? 230 : 200, cx = C0, cy = C0, R = 136, P = (mn, r) => [cx + r * Math.sin(mn / 60 * 2 * Math.PI), cy - r * Math.cos(mn / 60 * 2 * Math.PI)];
     let s = defs;
     if (o.shade) { const [a, b] = o.shade, [ax, ay] = P(a, R), [bx, by] = P(b, R); s += `<path d="M${cx} ${cy}L${ax} ${ay}A${R} ${R} 0 ${b - a > 30 ? 1 : 0} 1 ${bx} ${by}Z" fill="#FFE08A" opacity=".75"/>`; }
     s += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="${o.shade ? 'none' : '#fff'}" stroke="${INK}" stroke-width="5"/>`;
@@ -7847,20 +7847,22 @@
     for (let k = 1; k <= 12; k++) { const [x, y] = P(k * 5, R - 40); s += txt(x, y + 1, o.roman ? ttRom[k] : k, { size: o.roman ? (k === 8 || k === 12 ? 18 : 22) : 28 }); }
     if (o.arc) { const [a, b] = o.arc, r = R + 10, [ax, ay] = P(a, r), [bx, by] = P(b, r); const big = ((b - a + 60) % 60) > 30;
       s += `<path d="M${ax} ${ay}A${r} ${r} 0 ${big ? 1 : 0} ${o.arc[2] ? 0 : 1} ${bx} ${by}" fill="none" stroke="${GOLD}" stroke-width="5" marker-end="url(#cpaAh)"/>`; }
-    if (o.ring) { const g = o.ring, n = g.all ? 12 : g.n;
+    if (o.ring) { const g = o.ring, n = g.all ? (g.dir < 0 ? 6 : 12) : g.n;   // back from 12: only 5 to 30, the "to" side
       for (let k = 1; k <= n; k++) { const mn = g.dir < 0 ? 60 - k * 5 : k * 5, [x, y] = P(mn, R + 38), last = g.ask && k === n;
         if (last) s += `<rect x="${x - 22}" y="${y - 18}" width="44" height="36" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` + txt(x, y + 1, '?', { size: 22 });
         else s += `<rect x="${x - 21}" y="${y - 15}" width="42" height="30" rx="7" fill="#FFF3CC" stroke="${GOLD}" stroke-width="1.6"/>` + txt(x, y + 1, k * 5, { size: 18, fill: '#6E4300' }); } }
-    if (o.onesAsk) { const [x, y] = P(o.onesAsk, R + 38); s += `<rect x="${x - 22}" y="${y - 18}" width="44" height="36" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` + txt(x, y + 1, '?', { size: 22 }); }
-    if (o.hands !== 'none') { const [hx, hy] = P(((h % 12) + m / 60) * 5, R * .44), [mx, my] = P(m, R - 50);
-      s += `<line x1="${cx}" y1="${cy}" x2="${hx}" y2="${hy}" stroke="${BLUE}" stroke-width="14" stroke-linecap="round"/><line x1="${cx}" y1="${cy}" x2="${mx}" y2="${my}" stroke="${RED}" stroke-width="7" stroke-linecap="round"/>`; }
+    if (o.onesAsk) { const [x, y] = P(o.onesAsk, far ? R + 74 : R + 38);   // one ring further out than the 5s, so the box never covers a label
+      s += `<rect x="${x - 22}" y="${y - 18}" width="44" height="36" rx="6" fill="#fff" stroke="${INK}" stroke-width="2.6"/>` + txt(x, y + 1, '?', { size: 22 }); }
+    if (o.hands !== 'none') { const hm = ((h % 12) + m / 60) * 5, [hx, hy] = P(hm, R * .44), [mx, my] = P(m, R - 60), d = Math.abs(hm - m) % 60;
+      const HB = `<line x1="${cx}" y1="${cy}" x2="${hx}" y2="${hy}" stroke="${BLUE}" stroke-width="14" stroke-linecap="round"/>`, HR = `<line x1="${cx}" y1="${cy}" x2="${mx}" y2="${my}" stroke="${RED}" stroke-width="7" stroke-linecap="round"/>`;
+      s += Math.min(d, 60 - d) < 3 ? HR + HB : HB + HR; }   // hands close together: the short blue hand on top
     s += `<circle cx="${cx}" cy="${cy}" r="9" fill="${INK}"/>`;
-    return svg(400, 400, s);
+    return svg(2 * C0, 2 * C0, s);
   }
   // a digital clock showing s (or empty boxes: h ':' mm)
   function ttDigital(s) {
     const w = Math.max(240, s.length * 40 + 60);
-    return svg(w, 130, `<rect x="4" y="4" width="${w - 8}" height="122" rx="18" fill="#3b4a5a" stroke="${INK}" stroke-width="3"/><rect x="20" y="20" width="${w - 40}" height="90" rx="8" fill="#eef7e8"/>` + txt(w / 2, 68, s, { size: 60 }));
+    return svg(w, 144, `<rect x="4" y="4" width="${w - 8}" height="122" rx="18" fill="#3b4a5a" stroke="${INK}" stroke-width="3"/><rect x="20" y="20" width="${w - 40}" height="90" rx="8" fill="#eef7e8"/>` + txt(w / 2, 68, s, { size: 60 }));
   }
   T.push({ id: 'tell-time', match(t, ctx) {
     ctx = ctx || {}; const el = ctx.el && ctx.el.querySelectorAll ? ctx.el : null, quick = ctx.mode === 'quick';
@@ -7882,14 +7884,15 @@
     const fives = n => { const a = []; for (let k = 1; k < n; k++) a.push(k * 5); a.push('☐'); return a.join(', '); };
     // ---- the minute steps for a time h:m read in style st ('oc' | 'half' | 'qp' | 'qt' | 'past' | 'to' | 'dig')
     function minuteSee(h, m, st, pic) {
-      if (st === 'oc' || (st === 'dig' && m === 0)) return { text: `The ${LH} points to ${rn(12)}. That is o’clock.`, pic: pic({}) };
+      if (st === 'dig' && m === 0) return { text: `The ${LH} points to ${rn(12)}. That is o’clock: 0 minutes.`, pic: pic({}) };
+      if (st === 'oc') return { text: `The ${LH} points to ${rn(12)}. That is o’clock.`, pic: pic({}) };
       if (st === 'half') return { text: `The ${LH} points to ${rn(6)}. It has gone half way round: half past.`, pic: pic({ shade: [0, 30] }) };
       if (st === 'qp') return { text: `The ${LH} points to 3. It has gone a quarter of the way round: quarter past.`, pic: pic({ shade: [0, 15] }) };
       if (st === 'qt') return { text: `The ${LH} points to 9. It has a quarter of the way to go to 12: quarter to.`, pic: pic({ shade: [45, 60] }) };
       if (st === 'to') { const b = 60 - m, k = Math.floor(b / 5), r = b % 5;
         if (!r) return { text: `The ${LH} is on the left: the “to” side. Count back in 5s from 12 to it: ${fives(k)}.`, pic: pic({ ring: { dir: -1, n: k, ask: true }, shade: [30, 60] }) };
         if (!k) return { text: `The ${LH} is just before 12. Count back the small marks from 12 in 1s: ☐.`, pic: pic({ ones: { from: 0, n: r, back: true }, onesAsk: 60 - r }) };
-        return { text: `Count back in 5s from 12: ${Array.from({ length: k }, (_, i) => (i + 1) * 5).join(', ')}. Then count on in 1s, one small mark at a time: ☐.`, pic: pic({ ring: { dir: -1, n: k }, ones: { from: 60 - k * 5, n: r, back: true }, onesAsk: 60 - b }) }; }
+        return { text: `Count back in 5s from 12: ${Array.from({ length: k }, (_, i) => (i + 1) * 5).join(', ')}. Then keep going back in 1s, one small mark at a time: ☐.`, pic: pic({ ring: { dir: -1, n: k }, ones: { from: 60 - k * 5, n: r, back: true }, onesAsk: 60 - b }) }; }
       const k = Math.floor(m / 5), r = m % 5;   // past, dig: count on from 12
       if (!r) return { text: `Count in 5s from 12 to the ${LH}: ${fives(k)}.`, pic: pic({ ring: { dir: 1, n: k, ask: true } }) };
       if (!k) return { text: `The ${LH} is just past 12. Count the small marks from 12 in 1s: ☐.`, pic: pic({ ones: { from: 0, n: r }, onesAsk: m }) };
@@ -7897,14 +7900,18 @@
     }
     function hourSee(h, m, st, pic) {
       if (m === 0) return { text: `Look at the ${SH}. Which number does it point to? That is the hour.` };
+      if (m === 30 && /hour hand is between and/i.test(t)) return { text: `The ${SH} is halfway between 2 numbers. Which 2 numbers? Which one has it just gone past? That is the hour.` };
       if (m === 30 && (st === 'half' || gn <= 1)) return { text: `The ${SH} is halfway between 2 numbers. Which number has it just gone past? That is the hour.` };
+      if (m === 30) return { text: `The ${SH} is halfway between 2 numbers. Which number has it gone past? That is the hour.` };
+      if ((st === 'qt' || st === 'to') && m < 45) return { text: `The ${SH} is going to the next number. Which number? That is the hour it is going to.` };
       if (st === 'qt' || st === 'to') return { text: `The ${SH} is nearly at a number. Which number? That is the hour it is going to.` };
+      if (m >= 50) return { text: `The ${SH} is nearly at a number, but not there yet. Which number has it gone past? That is the hour.` };
       if (m > 30) return { text: `The ${SH} is between 2 numbers. Which number has it gone past? That is the hour.` };
       return { text: `The ${SH} has just gone past a number. Which number? That is the hour.` };
     }
     const sayLast = { oc: 'Say the time: ☐ o’clock.', half: 'Say the time: half past ☐.', qp: 'Say the time: quarter past ☐.', qt: 'Say the time: quarter to ☐.', past: 'Say the time: ☐ minutes past ☐.', to: 'Say the time: ☐ minutes to ☐.', dig: 'Write the hour, then :, then the minutes. The minutes always have 2 digits.' };
     // ---- 1. read the card's clock (one clock with hands, no other clock)
-    const asks = /what time|write the (digital )?time|write it on the digital|the time\b|circle the time|^it is half past|^it is \S+ o['’]clock/i.test(t) || /^It is half past\s*\.?$/i.test(t);
+    const asks = /what time|^circle past or to\b|write the (digital )?time|write it on the digital|the time\b|circle the time|^it is half past|^it is \S+ o['’]clock/i.test(t) || /^It is half past\s*\.?$/i.test(t);
     let rd = null;
     if (an.length === 1 && blank.length === 0 && !R.dig.length && asks) rd = an[0];
     // the hands in words: "The long hand is on 12. The short hand is on 9." / "The short hand is between 3 and 4." / "the hour hand is near 5, the minute hand on 9"
@@ -7920,7 +7927,8 @@
       const { h, m } = rd, rest = t.replace(/^.*?\?\s*/, '');
       let st = null;
       const choice = /circle the time|\bor\b.*\?|half past \d+ or|o['’]clock or/i.test(t);
-      if (/minutes past\s*(?:___)?\s*to\b|past\s+to\s*$/i.test(t)) st = 'pastto';
+      if (/^Circle past or to\. Write the hour\. quarter past quarter to$/i.test(t)) st = 'circlept';
+      else if (/minutes past\s*(?:___)?\s*to\b|past\s+to\s*$/i.test(t)) st = 'pastto';
       else if (choice) st = 'choice';
       else if (/minutes past/i.test(rest)) st = 'past'; else if (/minutes to/i.test(rest)) st = 'to';
       else if (/quarter past/i.test(rest)) st = 'qp'; else if (/quarter to/i.test(rest)) st = 'qt';
@@ -7929,34 +7937,44 @@
       else if (/digital|:\s*$|[ap]\.m\.\s*$/i.test(t)) st = 'dig';
       else st = 'free';
       // the card's words must fit the clock
-      const fit = { oc: m === 0, half: m === 30, 'half+dig': m === 30, qp: m === 15, qt: m === 45, past: m > 0 && m <= 30, to: m >= 30 && m < 60, pastto: m > 0 && m !== 30, dig: true, free: true, choice: true }[st];
+      const fit = { oc: m === 0, half: m === 30, 'half+dig': m === 30, qp: m === 15, qt: m === 45, past: m > 0 && m <= 30, to: m >= 30 && m < 60, pastto: m > 0 && m !== 30 && m % 5 === 0, circlept: m === 15 || m === 45, dig: true, free: true, choice: true }[st];
       if (!fit) return null;
       if (/hour hand is between and/i.test(t) && m !== 30) return null;
       // the style the steps read in
       let sty = st;
       if (st === 'pastto') sty = m < 30 ? 'past' : 'to';
       if (st === 'half+dig') sty = 'half';
-      if (st === 'free' || st === 'choice') { const ch = t.replace(/^.*?(?:Circle the time\.?|\?)\s*/i, '');
-        if (m === 0) sty = 'oc'; else if (m === 30 && (gn <= 1 || /half past/i.test(ch))) sty = 'half';
-        else if (m === 15 && (gn <= 1 || /quarter/i.test(ch))) sty = 'qp'; else if (m === 45 && (gn <= 1 || /quarter/i.test(ch))) sty = 'qt';
+      if (st === 'free' || st === 'choice') { const ch = st === 'choice' ? t : t.replace(/^.*?(?:Circle the time\.?|\?)\s*/i, ''), chq = ch + (st === 'free' && !/\d{1,2}:\d\d/.test(card.tp || '') ? ' ' + (card.tp || '') : '');
+        if (m === 0) sty = 'oc'; else if (m === 30 && (gn <= 1 || /half past/i.test(chq))) sty = 'half';
+        else if (m === 15 && (gn <= 1 || /quarter/i.test(chq))) sty = 'qp'; else if (m === 45 && (gn <= 1 || /quarter/i.test(chq))) sty = 'qt';
         else if (/minutes to/i.test(ch) && m > 30) sty = 'to'; else if (/minutes past/i.test(ch)) sty = 'past';
         else sty = gn <= 1 ? (m <= 30 ? 'past' : 'to') : 'dig'; }
       if (sty === 'past' && m > 30 || sty === 'to' && m <= 30) return null;
       const P = o => CL(h, m, o), mk = [], see = [];
+      if (st === 'pastto' || st === 'circlept') {   // the child picks past or to: the side is asked first, never told
+        const side = m < 30 ? 1 : -1, k = (side > 0 ? m : 60 - m) / 5;
+        mk.push({ text: `Set a geared clock to look like the card’s clock.`, pic: P({}) }, { text: `Turn the ${LH} to 12 the short way. ${st === 'pastto' ? 'Count in 5s.' : `Watch the ${SH} move too.`}` });
+        see.push({ text: `Is the ${LH} on the right, the “past” side, or on the left, the “to” side?`, pic: P({}) });
+        if (st === 'pastto') see.push({ text: `Count in 5s from 12 to the ${LH}, the short way: ${fives(k)}.`, pic: P({ ring: { dir: side, n: k, ask: true } }) });
+        see.push({ text: `Past: which number has the ${SH} gone past? To: which number is it going to?` });
+        see.push({ text: st === 'pastto' ? 'Say the time: ☐ minutes past or to ☐.' : 'Circle quarter past or quarter to. Write the hour: ☐.' });
+        return out(st === 'pastto' ? 'read' : 'read-choice', mk, see, { text: `${see[0].text} ${see[1].text}`, pic: P({}) }, `${h}:${pad(m)}`);
+      }
       if (fromWords) mk.push({ text: `Set a geared clock: the ${LH} on ${fromWords.lm}, the ${SH} ${fromWords.sm[1]} ${fromWords.sm[2]}${fromWords.sm[3] ? ` and ${fromWords.sm[3]}` : ''}.`, pic: P({}) });
       else mk.push({ text: `Set a geared clock to look like the card’s clock.`, pic: P({}) });
-      if (sty === 'oc') mk.push({ text: `Put a finger on the ${SH}. Follow it to the number.` });
-      else if (sty === 'half') mk.push({ text: `Turn the ${LH} back to 12. Now turn it slowly to 6 again: half way round.` });
-      else if (sty === 'qp') mk.push({ text: `Turn the ${LH} back to 12. Now turn it to 3 again: a quarter of the way round.` });
-      else if (sty === 'qt') mk.push({ text: `Turn the ${LH} on to 12. It goes a quarter of the way round.` });
-      else if (sty === 'to') mk.push({ text: `Turn the ${LH} on to 12. Count as it goes${m % 5 ? ': in 5s past each number, then in 1s past the small marks' : ': in 5s past each number'}.` });
+      if (sty === 'oc' || m === 0) mk.push({ text: `Put a finger on the ${SH}. Follow it to the number.` });
+      else if (sty === 'half') mk.push({ text: `Turn the ${LH} back to 12. Now turn it slowly to 6 again: half way round. Watch the ${SH} move too.` });
+      else if (sty === 'qp') mk.push({ text: `Turn the ${LH} back to 12. Now turn it to 3 again: a quarter of the way round. Watch the ${SH} move too.` });
+      else if (sty === 'qt') mk.push({ text: `Turn the ${LH} on to 12. It goes a quarter of the way round. Watch the ${SH} move too.` });
+      else if (sty === 'to') mk.push({ text: `Turn the ${LH} on to 12. ${!((60 - m) % 5) ? 'Count as it goes: in 5s past each number.' : 60 - m < 5 ? 'Count the small marks in 1s.' : 'Count every small mark it passes.'}` });
+      else if (m < 5) mk.push({ text: `Turn the ${LH} back to 12. Turn it slowly on again to where it was. Count the small marks in 1s.` });
       else mk.push({ text: `Turn the ${LH} back to 12. Turn it slowly on again to where it was. Count as it goes${m % 5 ? ': in 5s past each number, then in 1s past the small marks' : ': in 5s past each number'}.` });
       see.push(minuteSee(h, m, sty, P), hourSee(h, m, sty, P));
       let last;
       if (st === 'pastto') last = `Is the ${LH} on the right, the “past” side, or on the left, the “to” side? Say the time: ☐ minutes past or to ☐.`;
       else if (st === 'choice') last = /Circle/i.test(t) ? 'Circle the time that matches.' : 'Say the time that matches.';
       else if (st === 'free') last = sty === 'dig' ? 'Say the hour, then the minutes past.' : 'Say the time.';
-      else if (st === 'half+dig') last = 'Say the time: half past ☐. Then write it the digital way: the hour, then :, then 30.';
+      else if (st === 'half+dig') last = 'Say the time: half past ☐. Half past is 30 minutes. Now write it: the hour, then :, then the minutes.';
       else if (/hour hand points to/i.test(t)) last = 'Write the number. Say the time: ☐ o’clock.';
       else last = sayLast[sty === 'dig' || st === 'dig' ? 'dig' : sty];
       if (st === 'dig' && sty !== 'dig') last = sayLast.dig;
@@ -7993,8 +8011,8 @@
         see.push({ text: `${w.say === 'dig' ? `${ph} is ${m} minutes past ${h}. ` : ''}Count in 5s from 12 to ${k * 5}.${r ? ` Then count on ${r} small ${r === 1 ? 'mark' : 'marks'}.` : ''} Stop there.`, pic: E({ ring: { dir: 1, all: true } }) });
         minT = r ? `the ${LH} points ${r} small ${r === 1 ? 'mark' : 'marks'} past ${k || 12}` : `the ${LH} points to ${k || 12}`;
         hourT = m < 30 ? `the ${SH} has just gone past ${h}` : m === 30 ? `the ${SH} is halfway between ${h} and ${ttNext(h)}` : `the ${SH} has gone past ${h}: it is between ${h} and ${ttNext(h)}`; }
-      see.push({ text: `${ph[0].toUpperCase() + ph.slice(1)}: ${minT}, and ${hourT}. Draw both hands: the ${LH} long and thin, the ${SH} short and thick.`, pic: E({}) });
-      const qk = { text: `${see[0].text} ${see[1].text}`, pic: see[0].pic };
+      see.push({ text: `${ph[0].toUpperCase() + ph.slice(1)}: ${minT}, and ${hourT}. Draw both hands: the ${LH} long and thin, the ${SH} short and thick.` });
+      const qk = { text: see[see.length - 1].text, pic: E({}) };
       return out('draw', mk, see, qk, `${h}:${pad(m)}`);
     }
     // ---- 3. where the hands point at a time: "At quarter to 5, the minute hand points to . The hour hand is between and ."
@@ -8014,10 +8032,11 @@
         const say = { oc: 'o’clock', half: 'half past', qp: 'quarter past', qt: 'quarter to' }[w.say];
         const rule = { oc: 'At o’clock the minute hand has gone all the way round, back to the top.', half: 'At half past the minute hand has gone half way round from 12.', qp: 'At quarter past the minute hand has gone a quarter of the way round from 12.', qt: 'At quarter to the minute hand has a quarter of the way to go to 12.' }[w.say];
         const mk = [{ text: `Take a geared clock. Start at 12 o’clock.`, pic: EMPTY({}) }, { text: `Turn the minute hand ${w.say === 'oc' ? 'all the way round' : w.say === 'half' ? 'half way round' : w.say === 'qp' ? 'a quarter of the way round' : 'three quarters of the way round'}.${w.say === 'qt' ? ' A quarter is left to 12.' : ''}` }];
-        const see = [{ text: `Split the clock into 4 quarters. ${rule}`, pic: EMPTY({ quarters: w.say !== 'oc' }) }];
+        const qtr = gn >= 2 || /quarter/i.test((window.LESSON || {}).title || '') || w.say === 'qp' || w.say === 'qt';   // K, and G1 outside the quarter lessons: no quarters
+        const see = [qtr ? { text: `Split the clock into 4 quarters. ${rule}`, pic: EMPTY({ quarters: w.say !== 'oc' }) } : { text: rule, pic: EMPTY(w.say === 'half' ? { shade: [0, 30] } : {}) }];
         see.push({ text: /Circle/i.test(t) ? 'Which number does it point to? Circle it.' : 'Which number does the minute hand point to?' });
         if (hourQ) see.push({ text: `${say[0].toUpperCase() + say.slice(1)} ${w.to || w.h}: ${w.say === 'qt' ? `it is not ${w.to} o’clock yet. The hour hand is nearly at ${w.to}` : `the hour hand has just gone past ${w.h}`}. Which 2 numbers is it between?` });
-        return out('where', mk, see, { text: `${rule} Which number does it point to?`, pic: EMPTY({ quarters: w.say !== 'oc' }) }, `${w.m}`);
+        return out('where', mk, see, { text: `${rule} Which number does it point to?`, pic: see[0].pic }, `${w.m}`);
       }
     }
     // ---- 4. words to digital: "Write quarter to 9 in digits." "Half past 7 is 7: " "Write the digital time for quarter past 9 in the evening."
@@ -8033,7 +8052,8 @@
         const see = [];
         if (w.say === 'qt' || w.say === 'to') see.push({ text: `${w.raw[0].toUpperCase() + w.raw.slice(1)} is before ${w.to} o’clock. The ${SH} has not reached ${w.to} yet. Which number has it gone past? That is the hour.`, pic: CL(h, mm, {}) });
         else see.push({ text: `${w.raw[0].toUpperCase() + w.raw.slice(1)}: the hour is ${h}.`, pic: CL(h, mm, {}) });
-        if (mm) see.push({ text: `Count in 5s from 12 all the way to the ${LH}: ${fives(k)}. These are the minutes past.`, pic: CL(h, mm, { ring: { dir: 1, n: k, ask: true } }) });
+        if (mm && (w.say === 'qt' || w.say === 'to')) see.push({ text: `${w.raw[0].toUpperCase() + w.raw.slice(1)}: 60 − ${60 - mm} = ☐. These are the minutes past.`, pic: CL(h, mm, { ring: { dir: 1, n: k, ask: true } }) });
+        else if (mm) see.push({ text: `Count in 5s from 12 all the way to the ${LH}: ${fives(k)}. These are the minutes past.`, pic: CL(h, mm, { ring: { dir: 1, n: k, ask: true } }) });
         see.push({ text: pick ? 'Write the hour, then :, then the minutes. Circle that time.' : 'Write the hour, then :, then the minutes.' });
         const qk = { text: `${see[0].text} ${see[1] ? see[1].text : ''}`.trim(), pic: see[see.length > 1 ? 1 : 0].pic };
         return out(pick ? 'w2d-choice' : kind, mk, see, qk, `${h}:${pad(mm)}`);
