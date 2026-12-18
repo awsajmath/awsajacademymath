@@ -1050,16 +1050,29 @@
   function qfFrames(n, col, labs) {
     const fr = n > 10 ? 2 : 1, x0 = labs ? qfLW(labs) + 44 : 20; let s = labs ? qfLabs(labs, 20 + C / 2, C) : '';
     for (let f = 0; f < fr; f++) s += frame(x0 + f * (5 * C + 30), 20, i => { const k = f * 10 + i; return k < n ? col(k) : null; });
-    return svg(x0 + 20 + fr * 5 * C + (fr - 1) * 30, 2 * C + 40, s);
+    return qfBig(svg(x0 + 20 + fr * 5 * C + (fr - 1) * 30, 2 * C + 40, s));
   }
+  // a short picture (one ten frame, a short row of counters) drawn about 1.4x bigger, so it fills its half (to 640 wide)
+  const qfBig = p => { const m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(p), w = +m[1], h = +m[2]; if (w > 460) return p;
+    const k = Math.min(1.4, 640 / w); return p.replace(/ width="[\d.]+" height="[\d.]+"/, ` width="${Math.round(w * k)}" height="${Math.round(h * k)}"`); };
   // m place value counters of P (rows of 10); o.add n more in blue (gold ring) or o.gone the last n crossed out; labs as above
   function qfCounters(P, m, o, labs) {
-    o = o || {}; const tot = m + (o.add || 0), r = 29, g = 68, per = 10, rows = Math.ceil(tot / per), x0 = labs ? qfLW(labs) + 36 : 20, W = x0 + 20 + Math.min(tot, per) * g, H = Math.max(30 + rows * g, labs ? 40 + labs.length * 60 : 0);
-    const lab = fmt(P), fs = lab.length <= 2 ? 22 : lab.length <= 3 ? 19 : lab.length <= 5 ? 14 : 11; let s = labs ? qfLabs(labs, 15 + g / 2, 60) : '';
+    o = o || {}; const lab = fmt(P), wide = lab.length >= 5, tot = m + (o.add || 0), r = wide ? 34 : 29, g = wide ? 78 : 68, per = 10, rows = Math.ceil(tot / per), x0 = labs ? qfLW(labs) + 36 : 20, W = x0 + 20 + Math.min(tot, per) * g, H = Math.max(30 + rows * g, labs ? 40 + labs.length * 60 : 0);
+    const fs = lab.length <= 2 ? 22 : lab.length <= 3 ? 19 : 14, xd = Math.round(r * .59); let s = labs ? qfLabs(labs, 15 + g / 2, 60) : '';
     for (let i = 0; i < tot; i++) { const cx = x0 + g / 2 + (i % per) * g, cy = 15 + g / 2 + Math.floor(i / per) * g, nw = i >= m, gone = o.gone && i >= m - o.gone;
       s += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${gone ? '#fff' : nw ? BLUE : RED}" stroke="${gone ? MUTE : nw ? GOLD : INK}" stroke-width="${nw ? 4 : 1.6}" ${gone ? 'stroke-dasharray="4 3"' : ''}/>`;
-      s += gone ? `<path d="M${cx - 17} ${cy - 17}L${cx + 17} ${cy + 17}M${cx + 17} ${cy - 17}L${cx - 17} ${cy + 17}" stroke="${GOLD}" stroke-width="4.5" stroke-linecap="round"/>` : txt(cx, cy + 1, lab, { size: fs, fill: '#fff' }); }
-    return svg(Math.max(W, 200), H, s);
+      s += gone ? `<path d="M${cx - xd} ${cy - xd}L${cx + xd} ${cy + xd}M${cx + xd} ${cy - xd}L${cx - xd} ${cy + xd}" stroke="${GOLD}" stroke-width="4.5" stroke-linecap="round"/>` : txt(cx, cy + 1, lab, { size: fs, fill: '#fff' }); }
+    return qfBig(svg(Math.max(W, 200), H, s));
+  }
+  // the start number the card's guide lines name for a + b, or null
+  function qfStart(card, a, b) {
+    card = card || {}; const c = [card.tp || ''].concat(card.make || [], card.see || []).join(' '), ok = v => (v === a || v === b) && a !== b ? v : null;
+    let m = /\bStart at (\d+)\b/i.exec(c); if (m && ok(+m[1]) != null) return +m[1];
+    m = /\bMake 10:\s*(\d+)\s*(?:\+|and)\s*\d/i.exec(c); if (m && ok(+m[1]) != null) return +m[1];
+    m = /\bMove (\d+)(?: counters?)? (?:over )?to fill the first\b/i.exec(c); if (m && ok(10 - m[1]) != null) return 10 - m[1];
+    m = /\b(\d+) needs (\d+) to make 10\b/i.exec(c); if (m && ok(+m[1]) != null) return +m[1];
+    m = /\b(?:Show|Put) (\d+)(?: red)?(?: counters)? (?:in|on) (?:a|one|the first) ten frame\b/i.exec(c); if (m && ok(+m[1]) != null) return +m[1];
+    return null;
   }
   T.push({ id: 'quick-fact', match(t, ctx) {
     ctx = ctx || {}; if (ctx.mode !== 'quick') return null;
@@ -1079,7 +1092,8 @@
       if (a % P || b % P || !a || !b) return null;
       const ma = a / P, mb = b / P; if (Math.max(ma, mb, res / P) > 20) return null;
       const u = { 10: ['ten', 'tens'], 100: ['hundred', 'hundreds'], 1000: ['thousand', 'thousands'], 10000: ['ten thousand', 'ten thousands'] }[P], un = v => `${v} ${v === 1 ? u[0] : u[1]}`;
-      const tx = `${fmt(a)} is ${un(ma)}. ${fmt(b)} is ${un(mb)}. Think ${ma}\u00a0${op}\u00a0${mb}.`;
+      const tx = /\bcount on\b/i.test(pre) && op === '+' ? `${fmt(a)} is ${un(ma)}. Count on ${un(mb)}.` : /\bcount back\b/i.test(pre) && op === '−' ? `${fmt(a)} is ${un(ma)}. Count back ${un(mb)}.`
+        : `${fmt(a)} is ${un(ma)}. ${fmt(b)} is ${un(mb)}. Think ${ma}\u00a0${op}\u00a0${mb}.`;   // "Count on 1,000: 3,000 + 1,000 =": the card counts on
       return see(tx, () => op === '+' ? qfCounters(P, ma, { add: mb }, [[fmt(a), RED], ['+' + fmt(b), BLUE]]) : qfCounters(P, ma, { gone: mb }, [[fmt(a), RED], ['−' + fmt(b), GOLD]]));
     }
     // facts within 20
@@ -1087,8 +1101,11 @@
       if (!a || !b) { const v = a || b; return see(`0 means none. ${K ? 'Point to the' : 'Look at the'} ${v}. Nothing joins.`, () => qfFrames(v, () => ({ c: RED }), [[v, RED], ['+0', BLUE]])); }
       const both = () => qfFrames(a + b, i => ({ c: i < a ? RED : BLUE }), [[a, RED], ['+' + b, BLUE]]), bigFirst = () => qfFrames(a + b, i => ({ c: i < Math.max(a, b) ? RED : BLUE }), [[Math.max(a, b), RED], ['+' + Math.min(a, b), BLUE]]);   // G1+: the start number (the bigger) in red
       if (K) return see(`Point to the ${a} red ${a === 1 ? 'counter' : 'counters'}. Point to the ${b} blue ${b === 1 ? 'counter' : 'counters'}. Count them all.`, both);
-      const big = Math.max(a, b), sm = Math.min(a, b), first = a >= b ? '' : `, the bigger number`;
-      if (a + b <= 10) return see(`Look at the ten frame. Start at ${big}${first}. Count on ${sm}.`, bigFirst);
+      // the start: the bigger number (Tim, 6 Dec), unless the card's own lines start somewhere else ("Start at 3",
+      // "Make 10: 7 + 3", "Move 5 to fill the first frame", "8 needs 2 to make 10", "Show 3 in a ten frame")
+      const cs = qfStart(ctx.card, a, b), big = cs != null ? cs : Math.max(a, b), sm = a + b - big, first = big === Math.max(a, b) && a < b ? `, the bigger number` : '';
+      const startFirst = cs == null ? bigFirst : () => qfFrames(a + b, i => ({ c: i < big ? RED : BLUE }), [[big, RED], ['+' + sm, BLUE]]);
+      if (a + b <= 10) return see(`Look at the ten frame. Start at ${big}${first}. Count on ${sm}.`, startFirst);
       if (big < 10) { const n = 10 - big, r = sm - n;   // make 10
         return see(`Start at ${big}${first}. Jump ${n} to make 10. Then jump ${r} more.`, () => jumpLinePic(big, [[n, r]], { mid: [10] })); }
       if (big === 10) return see(`One full ten and ${sm} more.`, bigFirst);
@@ -1099,7 +1116,7 @@
     if (K) return see(`Point to the ${a} ${a === 1 ? 'counter' : 'counters'}. ${b} ${b === 1 ? 'goes' : 'go'} away. Count the ones left.`, gone);
     if (a <= 10) return see(`Look at the ten frame. Take away ${b}. Count what is left.`, gone);
     const u = a - 10;
-    if (b > 10) return see(`Start at ${a}. Jump back 10. Then jump back ${b - 10} more.`, () => jumpLinePic(a, [[-10, -(b - 10)].filter(Boolean)], { mid: [a - 10] }));
+    if (b > 10) return see(`Start at ${a}. Jump back 10 to ${a - 10}. Then jump back ${b - 10} more.`, () => jumpLinePic(a, [[-10, -(b - 10)].filter(Boolean)], { mid: [a - 10] }));
     if (b === 10) return see(`Take away the full ten.`, () => qfFrames(a, i => i < 10 ? { gone: true } : { c: RED }, [[a, RED], ['−10', GOLD]]));
     if (b <= u) return see(`${a} is 10 and ${u}. Think ${u}\u00a0−\u00a0${b}.`, gone);
     if (!u) return see(`Start at ${a}. Jump back ${b}.`, () => jumpLinePic(a, [[-b]]));
