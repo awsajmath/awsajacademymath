@@ -31,18 +31,18 @@
   "answer": "5 × 3 = 15."
  },
  "exit-1": {
-  "goal": "We decide: is Tiny right that 3 times as many as 4 is 7?",
+  "goal": "We decide: is Fatima right that 3 times as many as 4 is 7?",
   "steps": [
    "3 times as many as 4 means 3 groups of 4.",
    "Count in 4s, 3 times: 4, 8, 12. 3 × 4 = 12.",
    "7 is 4 + 3. That is 3 more, not 3 times.",
    "So circle No. 3 times as many as 4 is 12."
   ],
-  "why": "3 × 4 = 12. Tiny added 3 instead of multiplying.",
+  "why": "3 × 4 = 12. Fatima added 3 instead of multiplying.",
   "say": [
    "3 × 4 = 12.",
    "7 is 3 more.",
-   "Tiny is not right."
+   "Fatima is not right."
   ],
   "answer": "No. 3 × 4 = 12. 7 is 3 more, not 3 times."
  },

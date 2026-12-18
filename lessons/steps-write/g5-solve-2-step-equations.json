@@ -14,9 +14,9 @@
   "answer": "7 × 9 = 63."
  },
  "wedo-3": {
-  "goal": "We decide: is Tiny right that x = 4 in 2x + 6 = 20?",
+  "goal": "We decide: is Ebtisam right that x = 4 in 2x + 6 = 20?",
   "steps": [
-   "Check Tiny: 2 × 4 + 6 = 14. 14 is not 20.",
+   "Check Ebtisam: 2 × 4 + 6 = 14. 14 is not 20.",
    "6 was added last, so take away 6 first: 20 − 6 = 14. 2x = 14.",
    "Then divide by 2: 14 ÷ 2 = 7. x = 7.",
    "Check: 2 × 7 + 6 = 20.",
@@ -26,7 +26,7 @@
   "say": [
    "2x = 14.",
    "x = 7.",
-   "Tiny is not right."
+   "Ebtisam is not right."
   ],
   "answer": "False. 2x = 14, x = 7."
  }

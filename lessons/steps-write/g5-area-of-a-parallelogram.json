@@ -43,7 +43,7 @@
   "answer": "9 × 4 = 36."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that the area is 9 × 6 = 54 cm²?",
+  "goal": "We decide: is Luay right that the area is 9 × 6 = 54 cm²?",
   "steps": [
    "The area of a parallelogram is base × perpendicular height.",
    "Find the right-angle mark. The height is 5 cm.",
@@ -54,7 +54,7 @@
   "say": [
    "6 cm is the slant.",
    "9 × 5 = 45 cm².",
-   "Tiny is not right."
+   "Luay is not right."
   ],
   "answer": "No. 6 cm is the slant side. 9 × 5 = 45 cm²."
  },

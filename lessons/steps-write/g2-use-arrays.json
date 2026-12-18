@@ -304,7 +304,7 @@
   "answer": "4 × 10 = 40 and 10 × 4 = 40."
  },
  "wedo-3": {
-  "goal": "We decide: what mistake did Tiny make with 5 × 5 = 24?",
+  "goal": "We decide: what mistake did Badr make with 5 × 5 = 24?",
   "steps": [
    "An array needs equal rows.",
    "Look at the rows: the last row has only 4.",

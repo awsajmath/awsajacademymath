@@ -295,7 +295,7 @@
   "answer": "12 ÷ 4 = 3, 12 ÷ 3 = 4. A plate has more."
  },
  "youdo-6": {
-  "goal": "We decide: is Tiny right that 8 × 4 is more than 4 × 8?",
+  "goal": "We decide: is Laith right that 8 × 4 is more than 4 × 8?",
   "steps": [
    "8 × 4 is 8 groups of 4: 32.",
    "4 × 8 is 4 groups of 8: 32.",
@@ -306,7 +306,7 @@
   "say": [
    "The factors change places.",
    "32 = 32.",
-   "Tiny is not right."
+   "Laith is not right."
   ],
   "answer": "No. 8 × 4 = 4 × 8 = 32."
  },

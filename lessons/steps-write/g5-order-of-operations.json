@@ -108,11 +108,11 @@
   "answer": "24."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that 10 + 6 × 2 = 32? We add brackets to make 32.",
+  "goal": "We decide: is Lulwa right that 10 + 6 × 2 = 32? We add brackets to make 32.",
   "steps": [
    "× has priority: 6 × 2 = 12.",
    "Then 10 + 12 = 22, not 32.",
-   "Tiny added first. Brackets do that: (10 + 6) × 2.",
+   "Lulwa added first. Brackets do that: (10 + 6) × 2.",
    "16 × 2 = 32.",
    "So circle No. 10 + 6 × 2 = 22, and (10 + 6) × 2 = 32."
   ],
@@ -120,7 +120,7 @@
   "say": [
    "6 × 2 = 12.",
    "10 + 12 = 22, not 32.",
-   "Tiny is not right."
+   "Lulwa is not right."
   ],
   "answer": "No. 10 + 6 × 2 = 22. (10 + 6) × 2 = 32."
  },

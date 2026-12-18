@@ -95,7 +95,7 @@
   "answer": "Even. 6 is even, so 6 × 7 = 42 is even."
  },
  "wedo-3": {
-  "goal": "We decide: is Tiny right that the 10 column is double the 5 column?",
+  "goal": "We decide: is Khawla right that the 10 column is double the 5 column?",
   "steps": [
    "Find 5 × 4 = 20.",
    "Find 10 × 4: count in 4s, 10 times to 40. 10 × 4 = 40.",

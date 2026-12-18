@@ -14,7 +14,7 @@
   "answer": "72 ÷ 8 = 9."
  },
  "wedo-1": {
-  "goal": "We decide: is Tiny right that ÷ 2, ÷ 2, ÷ 2 divides by 6?",
+  "goal": "We decide: is Rashid right that ÷ 2, ÷ 2, ÷ 2 divides by 6?",
   "steps": [
    "÷ 2, then ÷ 2, then ÷ 2 divides by 2 × 2 × 2.",
    "2 × 2 × 2 = 8. That divides by 8, not 6.",

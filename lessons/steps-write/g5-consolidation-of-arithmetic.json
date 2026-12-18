@@ -58,18 +58,18 @@
   "answer": "4 × 2."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that 6 + 4 × 5 = 50?",
+  "goal": "We decide: is Hamad right that 6 + 4 × 5 = 50?",
   "steps": [
    "Multiply first: 4 × 5 = 20.",
    "Then add: 6 + 20 = 26.",
-   "Tiny added first: 6 + 4 = 10, 10 × 5 = 50.",
+   "Hamad added first: 6 + 4 = 10, 10 × 5 = 50.",
    "So circle False. 6 + 4 × 5 = 26."
   ],
   "why": "× comes before +.",
   "say": [
    "4 × 5 = 20.",
    "6 + 20 = 26.",
-   "Tiny is not right."
+   "Hamad is not right."
   ],
   "answer": "False. 4 × 5 = 20, then 6 + 20 = 26."
  },

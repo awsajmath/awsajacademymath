@@ -78,7 +78,7 @@
   "answer": "1 × 12, 2 × 6, 3 × 4."
  },
  "youdo-7": {
-  "goal": "We decide: is Tiny right that a and b must both be odd in ab + b = 18?",
+  "goal": "We decide: is Ahmed right that a and b must both be odd in ab + b = 18?",
   "steps": [
    "Test a = 2, b = 6.",
    "2 × 6 = 12. 12 + 6 = 18. It works.",
@@ -89,7 +89,7 @@
   "say": [
    "12 + 6 = 18.",
    "Both are even.",
-   "Tiny is not right."
+   "Ahmed is not right."
   ],
   "answer": "False. 2 × 6 + 6 = 12 + 6 = 18, and 2 and 6 are even."
  }

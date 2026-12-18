@@ -79,7 +79,7 @@
   "answer": "48 ÷ 4 = 12. Each row has 1 ten and 2 ones."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that 44 ÷ 4 = 22?",
+  "goal": "We decide: is Dalal right that 44 ÷ 4 = 22?",
   "steps": [
    "44 is 4 tens and 4 ones.",
    "Share the tens into 4 rows: 40 ÷ 4 = 10.",
@@ -87,10 +87,10 @@
    "Each row is 10 and 1: 11. It is not 22.",
    "So circle False. 44 ÷ 4 = 11."
   ],
-  "why": "4 × 11 = 44. Tiny counted counters, not their value.",
+  "why": "4 × 11 = 44. Dalal counted counters, not their value.",
   "say": [
    "44 ÷ 4 = 11.",
-   "Tiny is not right."
+   "Dalal is not right."
   ],
   "answer": "False. 44 ÷ 4 = 11."
  },

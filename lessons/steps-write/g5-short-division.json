@@ -28,7 +28,7 @@
   "answer": "42 ÷ 6 = 7."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that 8,036 ÷ 4 = 209?",
+  "goal": "We decide: is Jaber right that 8,036 ÷ 4 = 209?",
   "steps": [
    "Thousands: 8 ÷ 4 = 2.",
    "Hundreds: 0 ÷ 4 = 0. Write 0.",
@@ -36,7 +36,7 @@
    "Ones: 36 ÷ 4 = 9.",
    "So circle False. 8,036 ÷ 4 = 2,009."
   ],
-  "why": "Tiny lost the 0s. Check: 209 × 4 = 836, not 8,036.",
+  "why": "Jaber lost the 0s. Check: 209 × 4 = 836, not 8,036.",
   "say": [
    "No groups, so I write 0.",
    "8,036 ÷ 4 = 2,009.",
