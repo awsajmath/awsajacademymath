@@ -114,7 +114,7 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
 .nf .ldiv{display:inline-flex;align-items:flex-end;vertical-align:middle}.nf .ldiv .dv{padding-right:.12em}.nf .ldiv .dd{border-top:.07em solid currentColor;border-left:.07em solid currentColor;border-top-left-radius:.35em;padding:0 .12em 0 .25em}
 .nf .dots{display:inline-grid;gap:.12em;vertical-align:middle;border:3px solid #222;border-radius:.25em;padding:.14em;background:#fff}.nf .dots i{width:.6em;height:.6em;border-radius:50%;background:#d62828;border:2px solid #222;display:block}
 .nf .tf{display:inline-grid;grid-template-columns:repeat(5,.9em);border:3px solid #222;vertical-align:middle}.nf .tf i{width:.9em;height:.9em;border:1.5px solid #222;display:flex;align-items:center;justify-content:center}.nf .tf i b{width:.6em;height:.6em;border-radius:50%;background:#d62828;border:2px solid #222}
-.nf .pic svg{height:1.6em;width:auto;vertical-align:middle}.nf .gpic{display:inline-flex;vertical-align:middle;margin-right:.35em}.nf .gpic svg.aclock{width:2.6em;height:2.6em}.nf .gpic svg.notes{height:1.7em;width:auto;max-width:9em}.nf .gq{vertical-align:middle;white-space:nowrap}.nf .ab b.co{display:inline-flex;align-items:center;padding:0 .08em;font-weight:700;border-left:2px dashed #888;border-right:2px dashed #888}
+.nf .pic svg{height:1.6em;width:auto;vertical-align:middle}.nf .gpic{display:inline-flex;vertical-align:middle;margin-right:.35em}.nf .gpic svg.aclock{width:2.6em;height:2.6em}.nf .gpic svg.notes{height:1.7em;width:auto;max-width:9em}.nf .gpic svg.fpic{height:2.4em;width:auto}.nf .gpic svg.fpic.bar{height:auto;width:7em}.nf .frac.fab>span:first-child{padding-bottom:.08em;margin-bottom:.06em}.nf .frac .frac.fab{font-size:1em}.nf .gq{vertical-align:middle;white-space:nowrap}.nf .ab b.co{display:inline-flex;align-items:center;padding:0 .08em;font-weight:700;border-left:2px dashed #888;border-right:2px dashed #888}
 .nf .seg{display:flex;background:#ECEAE4;border-radius:14px;padding:4px;gap:4px}
 .nf .seg button{flex:1;min-height:52px;border:0;border-radius:11px;background:transparent;font:700 17px Lexend;color:#38424D;padding:0 10px;white-space:nowrap}
 .nf .seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.18)}
@@ -279,7 +279,9 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
   }
 
   /* ---------------------------------------------------------------- one fact as HTML */
-  function boxHTML(a, show) { return '<span class="ab">' + String(a).split('').map(d => d === ':' ? '<b class="co">:</b>' : '<i>' + (show ? esc(d) : '') + '</i>').join('') + '</span>'; }
+  const frT = h => h.replace(/(\d+|□)\/(\d+|□)/g, (m, n, d) => '<span class="frac"><span>' + n + '</span><span>' + d + '</span></span>');   // "3/4", "□/8" drawn stacked
+  function boxHTML(a, show) { if (/^\d+\/\d+$/.test(a)) { const [n, d] = String(a).split('/'); return '<span class="frac fab"><span>' + boxHTML(n, show) + '</span><span>' + boxHTML(d, show) + '</span></span>'; }
+    return '<span class="ab">' + String(a).split('').map(d => d === ':' ? '<b class="co">:</b>' : '<i>' + (show ? esc(d) : '') + '</i>').join('') + '</span>'; }
   function dotsHTML(n) {
     if (n <= 6) {
       const pos = { 1: [5], 2: [1, 9], 3: [1, 5, 9], 4: [1, 3, 7, 9], 5: [1, 3, 5, 7, 9], 6: [1, 3, 4, 6, 7, 9] }[n] || [];
@@ -298,21 +300,41 @@ html.aplus #aphdr:has(#stChip:not([data-st=off])) #apNF :is(.bl,.bs){display:non
       h += `<rect x="${x}" y="${y}" width="${W}" height="${H}" rx="4" fill="${NOTE[n] || '#E5E5E5'}" stroke="#555" stroke-width="1.5"/><rect x="${x + 4}" y="${y + 4}" width="${W - 8}" height="${H - 8}" rx="2.5" fill="none" stroke="#888" stroke-width=".8"/><text x="${x + W / 2}" y="${y + H / 2 + 1}" text-anchor="middle" dominant-baseline="central" font-family="Andika, Lexend, sans-serif" font-weight="700" font-size="15" fill="#222">QR ${n}</text>`; });
     return h + '</svg>';
   }
+  // pictures for the fraction skills: a bar, circle or rectangle cut into d equal parts, n shaded (one strong blue, dark lines)
+  function fracSVG(g) {
+    const n = g.n, d = g.d, F = '#2F7DD3', L = '#1C2733', s = i => i < n ? F : '#fff';
+    let w, h, b = '';
+    if (g.sh === 'circle') {
+      w = h = 132; const c = 66, r = 62;
+      if (d === 1) b = `<circle cx="${c}" cy="${c}" r="${r}" fill="${s(0)}"/>`;
+      else for (let i = 0; i < d; i++) { const a0 = 2 * Math.PI * i / d - Math.PI / 2, a1 = 2 * Math.PI * (i + 1) / d - Math.PI / 2, p = a => (c + r * Math.cos(a)).toFixed(2) + ' ' + (c + r * Math.sin(a)).toFixed(2);
+        b += `<path d="M${c} ${c}L${p(a0)}A${r} ${r} 0 ${a1 - a0 > Math.PI ? 1 : 0} 1 ${p(a1)}Z" fill="${s(i)}" stroke="${L}" stroke-width="3" stroke-linejoin="round"/>`; }
+      b += `<circle cx="${c}" cy="${c}" r="${r}" fill="none" stroke="${L}" stroke-width="4"/>`;
+    } else {
+      const rows = g.sh === 'rect' ? ({ 4: 2, 6: 2, 8: 2, 9: 3, 10: 2, 12: 3 }[d] || 1) : 1, cols = d / rows;
+      const cw = g.sh === 'rect' ? 44 : Math.min(48, 240 / d), ch = g.sh === 'rect' ? 44 : 52;
+      w = cols * cw + 4; h = rows * ch + 4;
+      for (let i = 0; i < d; i++) b += `<rect x="${2 + (i % cols) * cw}" y="${2 + Math.floor(i / cols) * ch}" width="${cw}" height="${ch}" fill="${s(i)}" stroke="${L}" stroke-width="3"/>`;
+      b += `<rect x="2" y="2" width="${cols * cw}" height="${rows * ch}" fill="none" stroke="${L}" stroke-width="4"/>`;
+    }
+    return `<svg class="fpic ${g.sh}" viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="${n} of ${d} equal parts shaded">${b}</svg>`;
+  }
   function gPic(g, size) {
     if (g.k === 'clock') return window.AwsajClock ? window.AwsajClock.clockSVG(g.h, g.m, { size: size || '4.5cm' }) : '<b>' + g.h + ':' + String(g.m).padStart(2, '0') + '</b>';
     if (g.k === 'money') return notesSVG(g.v);
+    if (g.k === 'frac') return fracSVG(g);
     return '';
   }
   if (!window.AwsajClock && !document.querySelector('script[src$="paper/clock.js"]')) { const sc = document.createElement('script'); sc.src = DIR + '../paper/clock.js'; document.head.appendChild(sc); }
   // show: false = the problem only; true = with its answer (in the box, or "= answer" after it)
   function factHTML(f, show) {
     let core;
-    if (f.g) return '<span class="gpic">' + gPic(f.g, '1em') + '</span><span class="gq">' + f.t.replace(/^[^?]*\?\s*/, '').split('□').map(esc).join(boxHTML(f.a, show)) + '</span>';
+    if (f.g) return '<span class="gpic">' + gPic(f.g, '1em') + '</span><span class="gq">' + frT(esc(f.t.replace(/^[^?]*\?\s*/, ''))).split('□').join(boxHTML(f.a, show)) + '</span>';
     if (f.f === 'bar' && f.x) core = '<span class="frac"><span>' + esc(f.x[0]) + '</span><span>' + esc(f.x[1]) + '</span></span>';
     else if (f.f === 'bracket' && f.x) core = '<span class="ldiv"><span class="dv">' + esc(f.x[1]) + '</span><span class="dd">' + esc(f.x[0]) + '</span></span>';
     else if (f.p) core = '<span class="pic">' + f.p + '</span>';
     else if (f.d) core = dotsHTML(f.d);
-    else if (f.t.indexOf('□') >= 0) return f.t.split('□').map(esc).join(boxHTML(f.a, show));
+    else if (f.t.indexOf('□') >= 0) return frT(esc(f.t)).split('□').join(boxHTML(f.a, show));
     else core = esc(f.t);
     if (f.p || f.d) core = '<span style="font-size:.5em;vertical-align:middle;margin-right:.3em">How many?</span>' + core;
     return core + (show ? ' = <span style="color:#0D47A1">' + esc(f.a) + '</span>' : '');
@@ -800,6 +822,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     const ans = num(f.a), p = opOf(f), say = echoOf(f);
     let pic = '', cap = '', strat = '';
     if (f.g && f.g.k === 'clock') return { pic: '', cap: '', strat: f.g.m === 0 ? 'The long hand is on 12: o’clock. The short hand shows the hour.' : f.g.m === 30 ? 'The long hand is on 6: half past. The short hand is just past the hour.' : 'Short hand: the hour it has passed. Long hand: count the minutes by 5s from 12.', say };
+    if (f.g && f.g.k === 'frac') return { pic: '', cap: '', strat: 'Count all the equal parts: ' + f.g.d + '. That is the bottom number. Count the shaded parts: ' + f.g.n + '. That is the top number.', say };
     if (f.g && f.g.k === 'money') { const v = f.g.v.slice().sort((a, b) => b - a); return { pic: '', cap: '', strat: 'Start with the biggest note: ' + v.map((n, i) => v.slice(0, i + 1).reduce((s, x) => s + x, 0)).join(', ') + '.', say }; }
     if (p && /^\d+$/.test(String(f.a).replace(/,/g, ''))) {
       const { a, o, b } = p;
@@ -821,6 +844,7 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
   // Class echo line: the fact said in words, the answer last (Class echo rules: short chunks)
   function echoOf(f) {
     if (f.d || f.p) return 'There are / <b>' + esc(f.a) + '</b>.';
+    if (f.g && f.g.k === 'frac') return f.g.n + ' of ' + f.g.d + ' equal parts / are shaded: <b>' + esc(f.a) + '</b>.';
     if (f.g) return f.g.k === 'clock' ? 'It is / <b>' + esc(f.a) + '</b>.' : 'There are / <b>QR ' + esc(f.a) + '</b>.';
     let m = /^(.+) = □ (.+)$/.exec(f.t); if (m && !/[+−×÷]/.test(m[1])) return esc(m[1]) + ' / is <b>' + esc(f.a) + ' ' + esc(m[2]) + '</b>.';
     if ((m = /^From (.+) to (.+) is □ minutes$/.exec(f.t))) return 'From ' + esc(m[1]) + ' to ' + esc(m[2]) + ' / is <b>' + esc(f.a) + ' minutes</b>.';
@@ -1106,6 +1130,6 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     let k = 0; const ft = setInterval(() => { fitTitle(); if (++k > 20) clearInterval(ft); }, 750);
     if (window.ResizeObserver) { const ro = new ResizeObserver(() => fitTitle()); const w = setInterval(() => { const h = $('aphdr'); if (h) { [...h.children].forEach(c => ro.observe(c)); clearInterval(w); } }, 500); }
     let n = 0; if (place()) return; const t = setInterval(() => { if (place() || ++n > 30) clearInterval(t); }, 300); }
-  window.AwsajNF = { open, close, facts: (ps, n) => facts(ps || picks, n || 10), loadV, factHTML, plain, notesSVG, gPic };
+  window.AwsajNF = { open, close, facts: (ps, n) => facts(ps || picks, n || 10), loadV, factHTML, plain, notesSVG, fracSVG, gPic };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
