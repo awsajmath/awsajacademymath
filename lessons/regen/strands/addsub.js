@@ -3186,5 +3186,98 @@
       { label: 'G4, total and difference', params: { grade: 'G4', kind: 'diff', frame: 'labels', round: 100, tier: 3 }, values: { kind: 'diff', k: '4d', T: 2900, p: 800, o: 2100, res: 1300 }, src: 'Grade 4 · Multi-step problems · We Do: "Two numbers have a total of 2,900. One number is 800. Find the difference." (exact)' }]
   });
 
+  // ------------------------------------------------------------ 41. exchanges: which one, how many, is the claim right (regen-80 round 3)
+  // P.form which (P.cond ones | tens | two | none; P.n 3 or 4 cards; P.letters) | count ("How many exchanges are in 294 + 528?")
+  //        | claim (P.claim one | onesonly | notens; "Ahmed says 567 + 345 has only one exchange.") | need ("Does 346 − 125 need an exchange?")
+  // Tiers are the digits (D). Columns are read right to left; a carry or a borrow counts as an exchange in that column.
+  function exCols(a, b, op) {
+    var out = [], carry = 0, D = Math.max(nd(a), nd(b));
+    for (var k = 0; k < D; k++) {
+      var x = K.digitAt(a, k), y = K.digitAt(b, k);
+      carry = op === '+' ? (x + y + carry >= 10 ? 1 : 0) : (x - carry < y ? 1 : 0);
+      out.push(!!carry);
+    }
+    return out;
+  }
+  function xoneTest(cond, cols) {
+    var n = cols.filter(Boolean).length;
+    return cond === 'ones' ? cols[0] && n === 1 : cond === 'tens' ? cols[1] && n === 1 : cond === 'two' ? n === 2 : n === 0;
+  }
+  var XONE_COND = { ones: 'needs an exchange in the ones', tens: 'needs an exchange in the tens', two: 'has 2 exchanges', none: 'needs no exchange' };
+  var XONE_CLAIM = { one: 'has only one exchange', onesonly: 'only has an exchange in the ones', notens: 'has no exchange in the tens' };
+  function xoneClaim(claim, cols) { var n = cols.filter(Boolean).length; return claim === 'one' ? n === 1 : claim === 'onesonly' ? cols[0] && n === 1 : !cols[1]; }
+  function xonePair(r, D, op, want) {
+    for (var t = 0; t < 400; t++) {
+      var a = K.randD(r, D), b = op === '+' ? K.randD(r, D) : ri(r, Math.pow(10, D - 1), a - 1);
+      if (op === '+' && nd(a + b) > D) continue;
+      if (op === MINUS && (a - b < 10 || b < Math.pow(10, D - 1))) continue;
+      if (!want || want(exCols(a, b, op))) return { a: a, b: b };
+    }
+    return null;
+  }
+  Regen.register('addsub_xone', {
+    label: 'Exchanges: which one, how many, is it right?', grades: ['G2', 'G3', 'G4'],
+    defaults: { G2: 1, G3: 1, G4: 2 },
+    tiers: function (P) { return [2, 3, 4].filter(function (D) { return !((P.form || 'which') === 'which' && (P.cond || 'tens') !== 'ones' && (P.cond || 'tens') !== 'none' && D < 3) && !(P.form === 'claim' && P.claim !== 'one' && D < 3); }).map(function (D) { return { D: D, simple: 1 }; }); },
+    pick: function (r, t, P) {
+      var op = P.op === MINUS ? MINUS : '+', form = P.form || 'which';
+      for (var tries = 0; tries < 300; tries++) {
+        if (form === 'which') {
+          var cond = P.cond || 'tens', n = P.n || 3, right = xonePair(r, t.D, op, function (c) { return xoneTest(cond, c); }), cards = [right];
+          if (!right) continue;
+          for (var k = 0; k < 40 && cards.length < n; k++) {
+            var w = xonePair(r, t.D, op, function (c) { return !xoneTest(cond, c); });
+            if (w && !cards.some(function (x) { return x.a === w.a && x.b === w.b; })) cards.push(w);
+          }
+          if (cards.length < n) continue;
+          return { form: form, op: op, cond: cond, cards: cards, ord: Math.floor(r() * 1e9) };
+        }
+        var truth = r() < 0.5, p = xonePair(r, t.D, op, form === 'count' ? function (c) { return t.D === 2 || c.filter(Boolean).length === ri(r, 0, 2); } : form === 'claim' ? function (c) { return xoneClaim(P.claim || 'one', c) === truth && c.some(Boolean); } : function (c) { return c.some(Boolean) === truth; });
+        if (p) return { form: form, op: op, a: p.a, b: p.b, claim: P.claim || 'one' };
+      }
+      throw new Error('addsub_xone');
+    },
+    build: function (v, P) {
+      var S = v.op === '+' ? 'sum' : 'subtraction', ex = function (a, b) { return fmt(a) + ' ' + v.op + ' ' + fmt(b); };
+      var colName = ['ones', 'tens', 'hundreds', 'thousands'], items, right, why, prompt, story = '', steps, mistake, size;
+      if (v.form === 'which') {
+        var rr = mulberry(v.ord || 1), ord = K.shuffle(rr, v.cards.map(function (c, i) { return i; }));
+        items = ord.map(function (i, j) { var c = v.cards[i]; return (P.letters ? 'abcd'[j] + ') ' : '') + ex(c.a, c.b); });
+        right = ord.indexOf(0);
+        why = ord.map(function (i) { if (i === 0) return ''; var c = exCols(v.cards[i].a, v.cards[i].b, v.op), n = c.filter(Boolean).length; return n === 0 ? 'No column needs an exchange.' : n + (n === 1 ? ' exchange, in the ' + colName[c.indexOf(true)] + '.' : ' exchanges.'); });
+        prompt = 'Which ' + S + ' ' + (v.cond === 'two' && v.op === MINUS ? 'needs 2 exchanges' : XONE_COND[v.cond]) + '? Circle ' + (P.it ? 'it.' : 'one.');
+        var rc = exCols(v.cards[0].a, v.cards[0].b, v.op);
+        steps = [{ text: 'Check each column, ones first.', change: 'look for ' + (v.op === '+' ? '10 or more' : 'a top digit that is too small'), say: v.op === '+' ? 'Add the digits in each column.' : 'Is the top digit big enough?' },
+          { text: 'Find the one that fits.', change: items[right] + ': ' + (rc.filter(Boolean).length ? rc.map(function (x, k) { return x ? colName[k] : ''; }).filter(Boolean).join(' and ') : 'no exchange'), say: 'Circle ' + items[right] + '.' }];
+        mistake = items[(right + 1) % items.length] + ' = ' + why[(right + 1) % items.length];
+        size = Math.max.apply(null, v.cards.map(function (c) { return c.a; }));
+      } else {
+        var cols = exCols(v.a, v.b, v.op), n = cols.filter(Boolean).length, where = cols.map(function (x, k) { return x ? colName[k] : ''; }).filter(Boolean).join(' and ') || 'none';
+        size = v.a;
+        if (v.form === 'count') {
+          items = ['0', '1', '2']; right = n; prompt = 'How many exchanges are in ' + ex(v.a, v.b) + '? Circle one.';
+          why = items.map(function (x, i) { return i === n ? '' : 'Count the columns that need an exchange: ' + where + '.'; });
+        } else if (v.form === 'claim') {
+          var truth = xoneClaim(v.claim, cols), who = K.storyName(mulberry(v.a * 7 + v.b));
+          items = ['True', 'False']; right = truth ? 0 : 1;
+          if (P.who === 'none') prompt = 'True or false? ' + ex(v.a, v.b) + ' ' + XONE_CLAIM[v.claim] + '.';
+          else { story = who + ' says ' + ex(v.a, v.b) + ' ' + XONE_CLAIM[v.claim] + '.'; prompt = 'True or false? Circle one.'; }
+          why = truth ? ['', 'Check again: exchanges in the ' + where + '.'] : ['Check again: exchanges in the ' + where + '.', ''];
+        } else {
+          items = P.lower ? ['yes', 'no'] : ['Yes', 'No']; right = n ? 0 : 1;
+          prompt = 'Does ' + ex(v.a, v.b) + ' need an exchange? Circle ' + (P.lower ? 'yes or no.' : 'Yes or No.');
+          why = n ? ['', 'Look again at the ' + colName[cols.indexOf(true)] + '.'] : ['Every column works without an exchange.', ''];
+        }
+        steps = [{ text: 'Work column by column, ones first.', change: ex(v.a, v.b) + ' = ' + fmt(calc(v.a, v.op, v.b)), say: 'Watch for exchanges.' },
+          { text: 'Count the exchanges.', change: n + (n === 1 ? ' exchange: ' : ' exchanges: ') + where + ', so ' + items[right], say: 'Circle ' + items[right] + '.' }];
+        mistake = items[right === 0 ? 1 : 0] + ' = ' + (why[right === 0 ? 1 : 0] || 'did not check each column.');
+      }
+      return { prompt: prompt, story: story, frame: '', picture: '', ans: [items[right]], choices: { style: 'circle', items: items, right: right, why: why }, steps: steps, mistake: mistake, meta: { form: v.form, max: size } };
+    },
+    demo: [
+      { label: 'G3, exchange in the tens', params: { grade: 'G3', form: 'which', cond: 'tens', tier: 1 }, values: { form: 'which', op: '+', cond: 'tens', cards: [{ a: 365, b: 273 }, { a: 315, b: 421 }, { a: 204, b: 152 }], ord: 2 }, src: 'Grade 3 · Add two numbers, one exchange · You Do: "Which sum needs an exchange in the tens? Circle one. 315 + 421 / 365 + 273 / 204 + 152" (exact)' },
+      { label: 'G3, how many exchanges', params: { grade: 'G3', form: 'count', tier: 1 }, values: { form: 'count', op: '+', a: 294, b: 528 }, src: 'Grade 3 · Add, more than one exchange · Exit: "How many exchanges are in 294 + 528? Circle one. 0 1 2" (exact)' }]
+  });
+
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'addsub' };
 })(typeof window !== 'undefined' ? window : this);

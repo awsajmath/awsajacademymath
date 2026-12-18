@@ -1009,3 +1009,32 @@ Object.assign(module.exports.params, {
     { kind: 'diff', frame: 'labels', round: 100, grades: ['G4'] }, { kind: 'diff', ctx: 'people', grades: ['G4'] }, { kind: 'need', grades: ['K', 'G1'] }]
 });
 module.exports.pages.push([[{ type: 'addsub_wp2', params: { grade: 'G2', kind: 'chain' } }, { type: 'addsub_wp2', params: { grade: 'G4', kind: 'diff', frame: 'labels' } }], { count: 6, level: 'mixed' }]);
+
+// ---- addsub_xone: counts the exchanges column by column, ones first
+const exColsT = (a, b, op) => { const out = []; let c = 0; const D = Math.max(nd(a), nd(b)); for (let k = 0; k < D; k++) { const x = Math.floor(a / 10 ** k) % 10, y = Math.floor(b / 10 ** k) % 10; c = op === '+' ? (x + y + c >= 10 ? 1 : 0) : (x - c < y ? 1 : 0); out.push(!!c); } return out; };
+S.addsub_xone = function (p, H) {
+  const c = p.choices, items = c.items, pr = p.prompt, st = p.story || '';
+  const parse = (s) => { const m = /^(?:[a-d]\) )?([\d,]+) ([+−]) ([\d,]+)$/.exec(s); return { a: n(m[1]), op: m[2], b: n(m[3]) }; };
+  let right, m, D;
+  if ((m = /^Which (sum|subtraction) (needs an exchange in the ones|needs an exchange in the tens|has 2 exchanges|needs 2 exchanges|needs no exchange)\? Circle (?:one|it)\.$/.exec(pr))) {
+    const fits = items.map((s) => { const q = parse(s), cols = exColsT(q.a, q.b, q.op), k = cols.filter(Boolean).length; H.ok((q.op === '+') === (m[1] === 'sum'), 'addsub_xone: the cards match the question'); return /ones/.test(m[2]) ? cols[0] && k === 1 : /tens/.test(m[2]) ? cols[1] && k === 1 : /2 exch/.test(m[2]) ? k === 2 : k === 0; });
+    H.ok(fits.filter(Boolean).length === 1, 'addsub_xone: exactly one card fits'); right = fits.indexOf(true); D = nd(parse(items[0]).a);
+  } else if ((m = /^How many exchanges are in ([\d,]+) ([+−]) ([\d,]+)\? Circle one\.$/.exec(pr))) {
+    const k = exColsT(n(m[1]), n(m[3]), m[2]).filter(Boolean).length; right = items.indexOf(String(k)); D = nd(n(m[1]));
+  } else if ((m = /^(?:\w+ says |True or false\? )?([\d,]+) ([+−]) ([\d,]+) (has only one exchange|only has an exchange in the ones|has no exchange in the tens)\.$/.exec(st || pr))) {
+    const cols = exColsT(n(m[1]), n(m[3]), m[2]), k = cols.filter(Boolean).length;
+    const t = /only one/.test(m[4]) ? k === 1 : /in the ones/.test(m[4]) ? cols[0] && k === 1 : !cols[1];
+    right = t ? 0 : 1; D = nd(n(m[1])); H.ok(items.join() === 'True,False', 'addsub_xone: True or False');
+  } else {
+    m = /^Does ([\d,]+) ([+−]) ([\d,]+) need an exchange\? Circle (?:Yes or No|yes or no)\.$/.exec(pr);
+    right = exColsT(n(m[1]), n(m[3]), m[2]).some(Boolean) ? 0 : 1; D = nd(n(m[1]));
+  }
+  H.ok(right >= 0 && c.why.every((w, i) => (i === right) === !w), 'addsub_xone: each wrong choice says why');
+  return { right, answer: [items[right]], score: [D] };
+};
+Object.assign(module.exports.params, {
+  addsub_xone: [{ form: 'which', cond: 'tens', grades: ['G3'] }, { form: 'which', cond: 'two', n: 4, grades: ['G3'] }, { form: 'which', cond: 'two', op: '−', letters: 1, it: 1, grades: ['G3'] },
+    { form: 'which', cond: 'ones', op: '−', n: 2, grades: ['G2'] }, { form: 'count', grades: ['G3'] }, { form: 'claim', claim: 'one', grades: ['G3'] }, { form: 'claim', claim: 'onesonly', grades: ['G2'] },
+    { form: 'claim', claim: 'notens', who: 'none', grades: ['G2'] }, { form: 'need', op: '−', lower: 1, grades: ['G3'] }]
+});
+module.exports.pages.push([[{ type: 'addsub_xone', params: { grade: 'G3', form: 'which', cond: 'tens' } }, { type: 'addsub_xone', params: { grade: 'G3', form: 'count' } }], { count: 6, level: 'mixed' }]);

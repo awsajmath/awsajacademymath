@@ -215,6 +215,8 @@ def wording(t, text, answer="", svg=""):
         P.update(digits_params(text, answer, svg))
     elif t == "addsub_fill":
         P.update(fill_params(text))
+    elif t == "addsub_xone":
+        P.update(xone_params(text))
     elif t == "addsub_wp2":
         P.update(wp2_params(text, answer))
     elif t == "addsub_circleall":
@@ -712,4 +714,36 @@ def wp2_params(text, answer):
         P.pop("_f", None)
         if P["k"] == "w10" and big <= 5:
             P["k"] = "w5"
+    return P
+
+
+def xone_params(text):
+    """addsub_xone (round 3, regen-80): which card has the exchange, how many exchanges, a claim about exchanges, does it
+    need one; the operation, the number of cards and the digits (D)."""
+    P = {}
+    nums = [int(x.replace(",", "")) for x in re.findall(NUM, text)]
+    big = max([x for x in nums if x > 2] or [100])
+    P["D"] = max(2, min(4, len(str(big))))
+    if MINUS in text:
+        P["op"] = MINUS
+    if text.startswith("Which"):
+        P["form"] = "which"
+        P["cond"] = "two" if "2 exchanges" in text else "ones" if re.search(r"in the ones|Look at the ones", text) else "none" if "no exchange" in text else "tens"
+        body = text.split(" | ", 1)[1] if " | " in text else ""
+        P["n"] = max(2, len(re.findall(rf"(?:{NUM}) [+−] (?:{NUM})", body)) - (1 if re.search(r"= *$", body) else 0))
+        if re.search(r"\ba\) ", body):
+            P["letters"] = 1
+        if "Circle it." in text:
+            P["it"] = 1
+    elif text.startswith("How many exchanges"):
+        P["form"] = "count"
+    elif re.search(r"^Does .* need an exchange", text):
+        P["form"] = "need"
+        if re.search(r"\| yes no", text):
+            P["lower"] = 1
+    else:
+        P["form"] = "claim"
+        P["claim"] = "onesonly" if "only has an exchange in the ones" in text else "notens" if "no exchange in the tens" in text else "one"
+        if text.startswith("True or false?"):
+            P["who"] = "none"
     return P
