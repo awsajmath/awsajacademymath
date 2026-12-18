@@ -15,7 +15,7 @@
   "c32eab69ed": "I count the *quarter turns*. / 1, 2, 3. | It is a / [three-quarter turn] / clockwise.",
   "1d38b46af9": "Against the clock / is *counterclockwise*. / Left to down. | It is a quarter turn / [counterclockwise].",
   "dff79fb7a2": "12 to 6 is / *half way* around. | It is a [half turn]. / I circle [b].",
-  "28c699decf": "A *half turn* either way / ends facing / the opposite way. | It is [true].",
+  "ea3ce7ac24": "A *half turn* either way / ends facing / the opposite way. | It is [true].",
   "4380225dcd": "Up to down is / 2 *quarter turns*. | It is a [half turn].",
   "9e61e807b7": "A *half turn* faces / the opposite way. / East, then west. | Sara faces [west].",
   "fecf4cea17": "1 turn at a time. / A *half turn* faces / the opposite way. | After turn 1: [east]. / After turn 2: [west].",
@@ -25,6 +25,6 @@
   "79fdaf862b": "Up, then a *quarter turn* / clockwise. | The arrow points [right].",
   "cd4c3cb2f3": "A *half turn* either way / ends pointing down. | I circle [a] and [c].",
   "56f3c9621e": "12 to 3, 3 to 6, / 6 to 9. / 3 *quarter turns*. | It is a / [three-quarter turn]. / I circle [c].",
-  "31f2b65b06": "3 quarters one way / and 1 quarter back / make a *full turn*. | Both end pointing [left]. / It is [true]."
+  "e8f8f4e115": "3 quarters one way / and 1 quarter back / make a *full turn*. | Both end pointing [left]. / It is [true]."
  }
 }

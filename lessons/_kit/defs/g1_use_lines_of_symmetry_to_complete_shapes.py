@@ -1,6 +1,6 @@
 """G1 · Use lines of symmetry to complete shapes. WRM Y2 Autumn Block 3 (Shape) Step 6.
 Sources: the step's teaching slides (complete rectangles by counting squares, Eman plots the vertices then joins a
-diagonal edge, Tiny's lines do not meet the mirror line, Talal's side is 4 squares not 3) and worksheet (complete
+diagonal edge, Ebtisam's lines do not meet the mirror line, Talal's side is 4 squares not 3) and worksheet (complete
 shapes on grids, Khadija's mistake, half a star, complete a picture), plus its Guide D teaching guide.
 Only the vertical line of symmetry, on squared grids (defs/_g1_shapes.py paper()).
 CCSS tests (G Q9, Q10, 4.G.A.3): circle the shapes that have a line of symmetry; draw a line of symmetry on each figure.
@@ -75,10 +75,10 @@ L = dict(
         dict(prompt="Complete the shape. Count the squares.", wide=True, svg=half([(1, 1), (3, 1), (3, 5), (2, 5), (2, 3), (1, 3)], fill="green"), work="",
              a="the mirror on the right: vertices 1 and 2 squares right of the line; a T shape",
              notes="Partners: A counts the squares to each vertex, B marks the vertex on the other side. Join with a ruler."),
-        dict(prompt="Tiny completed the shape. Is Tiny right?", wide=True,
+        dict(prompt="Ebtisam completed the shape. Is Ebtisam right?", wide=True,
              svg=full([(3, 1), (1, 5), (3, 5)], [(5, 1), (3, 5), (5, 5)], fill="pink"), work=choices(["Yes", "No"]),
-             a="No. Tiny drew the same half again (a copy), not a reflection.",
-             notes="ASK: “Do both halves match when we fold?” No: Tiny copied the half. The reflection leans the other way."),
+             a="No. Ebtisam drew the same half again (a copy), not a reflection.",
+             notes="ASK: “Do both halves match when we fold?” No: Ebtisam copied the half. The reflection leans the other way."),
         dict(prompt="Circle the shapes that have a line of symmetry.", wide=True, svg=SYM5(), work="", a="B, C and E (rectangle, house, hexagon)",
              notes="Fold each in your mind. The right triangle and the parallelogram do not match when folded."),
         dict(prompt="Draw a line of symmetry on each shape.", wide=True, svg=DRAW_LINE(("circle", "blue"), (TRAP, "pink"), (DIAMOND, "yellow")), work="",
@@ -121,7 +121,7 @@ L["guide"] = guide(
            "“Plot the vertices first. Then join them.”", "“Check with the mirror: do both halves match?”"],
     routine="Point to a vertex, count squares to the line, count the same on the other side, mark it, join, check with a mirror.",
     route=["Complete a rectangle: count squares each side.", "Eman: plot the vertex, then join: a slanted side.", "Check with a mirror."],
-    ido_watch=["<b>Miscounts</b>: “Touch each square. Start at the line.”", "<b>Copies the half</b> (Tiny): “Fold it. Does it match?”"],
+    ido_watch=["<b>Miscounts</b>: “Touch each square. Start at the line.”", "<b>Copies the half</b> (Ebtisam): “Fold it. Does it match?”"],
     talk="Partner A counts squares to a vertex, partner B marks the vertex on the other side. Swap for the next vertex.",
     wedo_watch=["<b>Lines that do not meet the mirror line</b>: “The shape must touch the line.”", "<b>Circles the parallelogram</b>: “Fold it in your mind. Do the slants match?”"],
     stuck="Stand a mirror on the line. Look in it, then draw what you see.",
@@ -163,8 +163,8 @@ finish(L, {
     "wedo": [
         N("In this problem we complete an L shape.", "Every vertex has a partner the same number of squares from the line.", ["Count to each vertex.", "Mark each on the other side.", "Join in order."],
           "Partners say the stem.", "Mirror on the line.", "Missing a vertex. Response: “Count the vertices on each side.”", tools=[GT()]),
-        N("In this problem we check Tiny's shape.", "Tiny copied the half; a reflection leans the other way. The halves do not match when folded.", ["Fold on the line.", "Do the halves match? No.", "Circle No."],
-          "Frame: “Tiny is not right because ___.”", "Mirror on the line.", "Agreeing with Tiny. Response: “Fold it. Does it land on top?”", tools=[GT()]),
+        N("In this problem we check Ebtisam's shape.", "Ebtisam copied the half; a reflection leans the other way. The halves do not match when folded.", ["Fold on the line.", "Do the halves match? No.", "Circle No."],
+          "Frame: “Ebtisam is not right because ___.”", "Mirror on the line.", "Agreeing with Ebtisam. Response: “Fold it. Does it land on top?”", tools=[GT()]),
         N("In this problem we circle the shapes that have a line of symmetry.", "A shape has a line of symmetry when it folds onto itself: the rectangle, house and hexagon do.",
           ["Fold each in your mind.", "Do the halves match?", "Circle B, C, E."], "Frame: “___ has a line of symmetry.”", "Cut-out shapes to fold.",
           "Circling the parallelogram. Response: “Fold it. Do the slants match?”", tools=[{"k": "shapes2d", "shapes": ["right triangle", "rectangle", "pentagon", "parallelogram", "hexagon"], "show": ["symmetry"]}]),
@@ -246,7 +246,7 @@ _add("prereq", [
 ])
 _add("ido", [_comp("rectangle", "2 squares"), _comp("triangle", "2 squares")])
 _add("wedo", [_comp("L shape", "1 or 2 squares"),
-              _s(["Make Tiny's 2 halves with pattern blocks.", "Stand a mirror on the line: the reflection leans the other way.", "Tiny copied the half: No."], ["Fold the picture on the line: the halves do not match."], "“A reflection is a mirror picture, not a copy.”", [GT(), {"k": "patternblocks"}]),
+              _s(["Make Ebtisam's 2 halves with pattern blocks.", "Stand a mirror on the line: the reflection leans the other way.", "Ebtisam copied the half: No."], ["Fold the picture on the line: the halves do not match."], "“A reflection is a mirror picture, not a copy.”", [GT(), {"k": "patternblocks"}]),
               _which(["right triangle", "rectangle", "pentagon", "parallelogram", "hexagon"]), _draw(["circle", "trapezoid", "rhombus"])])
 _add("youdo", [_comp("rectangle", "2 squares"), _comp("triangle", "1 square"), _comp("trapezoid", "1 and 2 squares"), _draw(["rectangle", "hexagon", "kite", "isosceles triangle"]),
                _which(["square", "parallelogram", "pentagon", "right triangle", "circle"]), _comp("I shape", "1 or 2 squares"), _comp("arrow", "2 and 1 squares"),
@@ -300,7 +300,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'the mirror on the right: vertices ___ and ... squares right of the line.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': 'the mirror on the right: vertices 1 and ___ squares right of the line.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}], correct_when='Says 1 and 2 (or holds up the cards): the mirror on the right: vertices 1 and 2 squares right of the line; a ...', tool={'k': 'grid', 'cols': 6, 'rows': 6}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Tiny drew the same half again (a copy), not a reflection.', tool={'k': 'grid', 'cols': 6, 'rows': 6}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ebtisam right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Ebtisam drew the same half again (a copy), not a reflection.', tool={'k': 'grid', 'cols': 6, 'rows': 6}),
         dict(mode='tap', card='word', prompt='Point to the shapes that have a line of symmetry.', choices=['A', 'B', 'C', 'D', 'E'], answers=['B', 'C', 'E'], correct_when='Points to B, C and E (rectangle, house, hexagon)', tool={'k': 'shapes2d', 'shapes': ['right triangle', 'rectangle', 'pentagon', 'parallelogram', 'hexagon'], 'show': ['symmetry']}),
         dict(mode='build', prompt='Use squares on the grid to show a line of symmetry on each shape.', correct_when='Builds it: a vertical line down the middle of each shape', tool={'k': 'grid', 'cols': 6, 'rows': 6}),
     ],

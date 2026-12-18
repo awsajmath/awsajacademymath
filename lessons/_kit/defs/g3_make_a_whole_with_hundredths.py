@@ -62,11 +62,11 @@ L = dict(
         dict(prompt="Complete the part-whole model.", svg=pw("1", ["0.85", "?"], r=50, fs=28),
              work=frame(f'0.85 + {BOX} = 1'), a="0.15",
              notes="ASK: '85 and how many make 100?' (15.) SAY: '85 hundredths and 15 hundredths make 1 whole: 0.85 + 0.15 = 1.'"),
-        dict(prompt="Tiny says, “0.6 + 0.94 = 1.” Is Tiny correct?", svg=dgrid(60, s=130),
+        dict(prompt="Nasser says, “0.6 + 0.94 = 1.” Is Nasser correct?", svg=dgrid(60, s=130),
              work=choices(["Yes", "No"]) + frame(f'0.6 + {BOX} = 1'),
              a="No. 0.6 is 60 hundredths. 60 + 40 = 100, so 0.6 + 0.4 = 1.",
              notes="ASK: 'How many hundredths is 0.6?' Count the columns: 6 tenths = 60 hundredths. "
-                   "SAY: 'Tiny used 6 + 94 = 100. But 0.6 is 60 hundredths, not 6. 60 + 40 = 100, so 0.6 + 0.4 = 1.'"),
+                   "SAY: 'Nasser used 6 + 94 = 100. But 0.6 is 60 hundredths, not 6. 60 + 40 = 100, so 0.6 + 0.4 = 1.'"),
         dict(prompt="Joud has 1 m of string (100 cm). Joud cuts 36 cm for Khadija. Joud cuts 22 cm for Mo. How much string is left?",
              work=frame(f'{BOX} cm') + frame(f'{BOX} m'),
              a="42 cm = 0.42 m (36 + 22 = 58, 100 − 58 = 42)",
@@ -91,7 +91,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Complete.", work=frame(f'0.34 + {BOX} = 1') + frame(f'<span class="sfrac fbox"><span class="fn">{BOX}</span><span class="fd">100</span></span> + <span class="sfrac fbox"><span class="fn">{BOX}</span><span class="fd">100</span></span> = 1'),
              a="0.66 · 34/100 + 66/100 = 1"),
-        dict(wide=True, prompt="Tiny says, “0.8 + 0.92 = 1.” Is Tiny correct?", calc=False,
+        dict(wide=True, prompt="Maha says, “0.8 + 0.92 = 1.” Is Maha correct?", calc=False,
              work=choices(["Yes", "No"]) + frame(f'0.8 + {BOX} = 1'), a="No. 0.8 = 80 hundredths. 0.8 + 0.2 = 1."),
     ],
 )
@@ -113,11 +113,11 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Grid: 91 hundredths shaded, 9 more: 0.91 + 0.09 = 1.</li><li>Grid: 23 hundredths shaded, 77 more: 0.23 + 0.77 = 1.</li></ol>
 <h4>Watch for</h4><ul><li><b>0.9 for 9 hundredths:</b> “9 hundredths is 0.09: no tenths.”</li><li><b>Counts every square one by one:</b> “Count full columns in tens.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the bond to 100, partner B says it in hundredths; swap.</p>
-<h4>Watch for</h4><ul><li><b>Tiny (0.6 + 0.94):</b> “0.6 is 60 hundredths. 60 + 40 = 100.”</li><li><b>String: answers 58:</b> “58 cm is cut. How much is left?”</li></ul>
+<h4>Watch for</h4><ul><li><b>Nasser (0.6 + 0.94):</b> “0.6 is 60 hundredths. 60 + 40 = 100.”</li><li><b>String: answers 58:</b> “58 cm is cut. How much is left?”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “More to make 1: is it 0.4 or 0.94?” then prove it on the grid.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Hundred grids on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: 100 hundredths = 1 whole, find the missing hundredths on the grid. Leave the ★★★ problems until the grid bonds are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0.34 + 0.66 = 1; 34/100 + 66/100 = 1. Shows: a hundredths bond as a decimal and a fraction.</li><li>Tiny: 0.8 + 0.2 = 1, not 0.92. Shows: does not mix tenths and hundredths.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0.34 + 0.66 = 1; 34/100 + 66/100 = 1. Shows: a hundredths bond as a decimal and a fraction.</li><li>Maha: 0.8 + 0.2 = 1, not 0.92. Shows: does not mix tenths and hundredths.</li></ul>
 <h4>Show call</h4><p>Show a grid with 57 hundredths shaded. “How many more make 1? How do you know?” (0.43.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ hundredths + ___ hundredths = 1 whole.” “100 hundredths make 1 whole.”</p><h4>Support</h4><p>Hundred grids, a 100-bead rack and a hundred square for bonds to 100.</p>""",
@@ -184,13 +184,13 @@ for p, g in zip(L["wedo"], [
         say="“85 and how many make 100?”", student="“0.85 + 0.15 = 1.”",
         ell="Frame: “85 hundredths and ___ hundredths make 1.”", tier2="Shade 85 on a grid; count the white squares.",
         watch="Writing 0.25 (5 + 5 and 8 + 2). Response: “Count on from 85 to 100: 15.”"),
-    _gd(intro="In this problem we check Tiny. Tiny says 0.6 + 0.94 = 1.",
+    _gd(intro="In this problem we check Nasser. Nasser says 0.6 + 0.94 = 1.",
         steps=["0.6 is 6 tenths: 60 hundredths.", "60 + 40 = 100.", "Circle No. Write 0.4."],
         tools=[{"k": "decimalgrid", "grid": 100, "shaded": 60}],
         point="Do not mix tenths and hundredths: 0.6 is 60 hundredths.",
-        say="“How many hundredths is 0.6?”", student="“Tiny is not correct. 0.6 + 0.4 = 1.”",
-        ell="Frame: “Tiny is not correct because ___.”", tier2="Count the shaded columns in tens.",
-        watch="Agreeing with Tiny. Response: “0.6 is 6 columns: 60 squares. How many more make 100?”"),
+        say="“How many hundredths is 0.6?”", student="“Nasser is not correct. 0.6 + 0.4 = 1.”",
+        ell="Frame: “Nasser is not correct because ___.”", tier2="Count the shaded columns in tens.",
+        watch="Agreeing with Nasser. Response: “0.6 is 6 columns: 60 squares. How many more make 100?”"),
     _gd(intro="In this problem we find how much string is left.",
         steps=["1 m is 100 cm.", "36 + 22 = 58 cm is cut.", "100 − 58 = 42 cm left.", "42 cm is 0.42 m."],
         tools=[{"k": "barmodel", "mode": "partwhole", "whole": 100, "parts": [36, 22, "?"], "answer": 42, "unit": "cm"}, {"k": "decimalgrid", "grid": 100, "shaded": 58}],
@@ -258,12 +258,12 @@ for p, g in zip(L["exit"], [
         point="A hundredths bond as a decimal and a fraction.", ell="Read the prompt aloud.",
         tier2="Allow a hundred grid.", watch="Writing 0.76. Response: “Count on from 34 to 100.”",
         reveals="Hundredths bonds as a decimal and a fraction."),
-    _gd(intro="In this problem we check Tiny. Tiny says 0.8 + 0.92 = 1.",
+    _gd(intro="In this problem we check Maha. Maha says 0.8 + 0.92 = 1.",
         steps=["0.8 is 80 hundredths.", "80 + 20 = 100.", "Circle No. Write 0.2."],
         tools=[{"k": "decimalgrid", "grid": 100, "shaded": 80}],
-        point="Do not mix tenths and hundredths.", ell="Frame: “Tiny is not correct because ___.”",
+        point="Do not mix tenths and hundredths.", ell="Frame: “Maha is not correct because ___.”",
         tier2="Allow a hundred grid.", watch="Circling Yes. Response: “How many hundredths is 0.8?”",
-        reveals="Students who agree with Tiny need the grid again tomorrow."),
+        reveals="Students who agree with Maha need the grid again tomorrow."),
 ]): p["guide"] = g
 
 # ---------- Spaced warm-up: 4 large boxes in a 2x2 grid, boxes 1-2 easier, 3-4 harder (Tim, 24 Nov, Q1, Q2, Q11).

@@ -76,7 +76,7 @@
   {
    "n": 9,
    "say": "Fold on the line and check that the halves match.",
-   "ask": "Is Tiny's line a line of symmetry?",
+   "ask": "Is Nouf's line a line of symmetry?",
    "look_for": {
     "right": "No",
     "mistake": "Says yes: thinks any line in the middle is a line of symmetry."
@@ -211,7 +211,7 @@
   {
    "n": 24,
    "say": "Picture folding the parallelogram on the dashed line.",
-   "ask": "Why is Tiny wrong?",
+   "ask": "Why is Talal wrong?",
    "look_for": {
     "right": "match",
     "mistake": "Writes equal: does not check that the parts match."

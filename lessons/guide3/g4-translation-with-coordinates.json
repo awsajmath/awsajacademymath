@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Move (3, 2) 4 squares right in your head.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Badr right?",
    "look_for": {
     "right": "False. (7, 2)",
     "mistake": "Circles True: changes y, not x."

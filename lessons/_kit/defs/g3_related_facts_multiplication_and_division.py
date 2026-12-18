@@ -47,8 +47,8 @@ L = dict(
         dict(prompt="I know 4 × 6 = 24. Complete.", work=frs("4 × 6 tens = {B} tens", "4 × 60 = {B}", "4 × 600 = {B}"),
              a="24 tens. 240. 2,400."),
         dict(prompt="I know 36 ÷ 4 = 9. Complete.", work=frs("36 ÷ 4 = {B}", "360 ÷ 4 = {B}", "3,600 ÷ 4 = {B}"), a="9. 90. 900.", calc=False),
-        dict(prompt="Tiny says: “12 ÷ 3 = 4, so 12 ÷ 30 = 40.” Is Tiny right? Explain.",
-             svg=svg.speech("Tiny", "12 ÷ 30 = 40", 230), work=yes_no() + lines(1),
+        dict(prompt="Joud says: “12 ÷ 3 = 4, so 12 ÷ 30 = 40.” Is Joud right? Explain.",
+             svg=svg.speech("Joud", "12 ÷ 30 = 40", 230), work=yes_no() + lines(1),
              a="No. 120 ÷ 3 = 40. 12 ÷ 30 is not 40: only × can swap."),
         dict(prompt="1 bus ticket costs QR 30. How much do 7 tickets cost?", work=fr("7 × 30 = QR {B}"), a="QR 210"),
     ],
@@ -112,7 +112,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>3 × 5 with ones, tens, hundreds: 15, 150, 1,500.</li><li>18 tens ÷ 3 = 6 tens = 60.</li><li>One array of tens gives a fact family: 4 × 30, 30 × 4, 120 ÷ 4, 120 ÷ 30.</li></ol>
 <h4>Watch for</h4><ul><li><b>Wrong number of zeros:</b> “Say the unit first: 15 hundreds. What number is that?”</li><li><b>Scaling both numbers:</b> “Only one number is 10 times the size.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A says the known fact. B says the stem “so ___ × ___ tens = ___ tens”. Swap.</p>
-<h4>Watch for</h4><ul><li><b>12 ÷ 30 = 40 (Tiny):</b> “Share 12 into 30 groups. Is each group 40?” Only × can swap.</li></ul>
+<h4>Watch for</h4><ul><li><b>12 ÷ 30 = 40 (Joud):</b> “Share 12 into 30 groups. Is each group 40?” Only × can swap.</li></ul>
 <h4>If stuck</h4><p>Go back to the ones fact. Then read the same array as tens.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters and a multiplication chart on every desk. The word problem has grid paper: write both steps.</p>
 <h4>Skip if overloaded</h4><p>Protect: scale one × fact and one ÷ fact. Leave Talal and Amna and the 4 facts (★★★) until scaling is secure.</p>""",
@@ -176,10 +176,10 @@ for p, g in zip(L["wedo"], [
         say="“360 is 36 tens. Share 36 tens into 4.”", ell="Frame: “36 tens ÷ 4 = ___ tens.”",
         tier2="Write 36 tens above 360 and 36 hundreds above 3,600.", watch="Writing 9 for each. Response: “9 what? Say the unit.”",
         tools=[{"k": "pvchart", "digits": "360", "cols": ["Th", "H", "T", "O"]}]),
-    _gd(intro="In this problem we check Tiny's idea.", point="Division does not swap. 12 ÷ 3 = 4 gives 120 ÷ 3 = 40, not 12 ÷ 30.",
-        say="“Share 12 into 30 groups. Can each group get 40?”", student="“Tiny is not right because 120 ÷ 3 = 40.”",
-        ell="Frame: “Tiny is not right because ___.” Partners rehearse.", tier2="12 counters: try to make 30 groups. It does not work.",
-        watch="Agreeing with Tiny. Response: “Check: 40 × 30 = 1,200, not 12.”", tools=[{"k": "counters", "n": 12, "rows": 4}]),
+    _gd(intro="In this problem we check Joud's idea.", point="Division does not swap. 12 ÷ 3 = 4 gives 120 ÷ 3 = 40, not 12 ÷ 30.",
+        say="“Share 12 into 30 groups. Can each group get 40?”", student="“Joud is not right because 120 ÷ 3 = 40.”",
+        ell="Frame: “Joud is not right because ___.” Partners rehearse.", tier2="12 counters: try to make 30 groups. It does not work.",
+        watch="Agreeing with Joud. Response: “Check: 40 × 30 = 1,200, not 12.”", tools=[{"k": "counters", "n": 12, "rows": 4}]),
     _gd(intro="In this problem we find the cost of 7 tickets.", point="7 × 3 = 21, so 7 × 3 tens = 21 tens = 210. 7 tickets cost QR 210.",
         say="“What fact helps? 7 × 3.”", ell="Pre-teach “ticket” and “cost”. Frame: “7 tickets cost QR ___.”",
         tier2="7 rows of 3 ten-counters: each row is one ticket.", watch="Writing QR 37 (adding). Response: “7 tickets: 7 groups of 30.”",
@@ -271,7 +271,7 @@ _SUP = {
           ["Write 360 as 36 tens and 3,600 as 36 hundreds.", "Divide 36 by 4 each time."], "“36 tens ÷ 4 = 9 tens.”", "Say the unit after each answer.",
           [{"k": "equalgroups", "groups": 4, "each": 9, "total": 36}]),
         S(["Take 12 counters.", "Try to share them into 30 groups: not possible with 40 in each.", "Share 120 (12 tens) into 3 groups: 4 tens = 40 each."],
-          ["Write 12 ÷ 3 = 4.", "Write 120 ÷ 3 = 40.", "Check Tiny: 40 × 30 = 1,200, not 12."], "“Only × can swap. For ÷, the total gets bigger.”", "Check with ×: does 40 × 30 make 12?",
+          ["Write 12 ÷ 3 = 4.", "Write 120 ÷ 3 = 40.", "Check Joud: 40 × 30 = 1,200, not 12."], "“Only × can swap. For ÷, the total gets bigger.”", "Check with ×: does 40 × 30 make 12?",
           [{"k": "equalgroups", "groups": 3, "each": 40, "total": 120}]),
         S(["Use 7 rows of 3 ten counters (7 tickets of QR 30).", "Count: 21 tens = 210."], ["Draw 7 notes of QR 30 as 3 tens each.", "Write 7 × 3 = 21, so 7 × 30 = 210."],
           "“7 × 3 = 21, so 7 × 3 tens = 21 tens.”", "Count in 30s: 30, 60, 90 ... 210.", [{"k": "array", "rows": 7, "cols": 3, "showTotal": True}]),

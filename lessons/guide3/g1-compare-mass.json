@@ -23,6 +23,6 @@
   {"n": 21, "say": "Touch each cube as you count.", "ask": "How many cubes balance the car?", "look_for": {"right": "6", "mistake": "Counts a cube twice and writes 7."}},
   {"n": 22, "say": "Fewer cubes is lighter.", "ask": "Which balances fewer cubes?", "look_for": {"right": "cup", "mistake": "Circles the bag because it has 6, a bigger number."}},
   {"n": 23, "say": "More than 1 answer can be right.", "ask": "Which side is down?", "look_for": {"right": "The bottle is heavier. The pencil is lighter.", "mistake": "Circles only one true sentence."}},
-  {"n": 24, "say": "Look at which side is down.", "ask": "Which side is down?", "look_for": {"right": "No: the book side is down, so the book is heavier", "mistake": "Agrees with Tiny that the side that is up is heavier."}},
+  {"n": 24, "say": "Look at which side is down.", "ask": "Which side is down?", "look_for": {"right": "No: the book side is down, so the book is heavier", "mistake": "Agrees with Khawla that the side that is up is heavier."}},
   {"n": 25, "say": "More cubes means heavier.", "ask": "Which balances more cubes?", "look_for": {"right": "melon (5 cubes is more than 3)", "mistake": "Circles the apple: thinks fewer cubes means heavier."}}
  ]}

@@ -77,8 +77,8 @@ L = dict(
     exit=[
         dict(prompt="Use base 10. Work out 43 − 25. Do you need to exchange?", svg=to_chart([(4, 3)], s=14, cs=22, write=True),
              work=yes_no() + eq("43 − 25 = {B}"), a="Yes (3 − 5) · 43 − 25 = 18"),
-        dict(wide=True, prompt="Tiny says 65 − 29 = 44. Tiny did 9 − 5 in the ones. What mistake has Tiny made?",
-             work=eq("65 − 29 = {B}"), a="Tiny did 9 − 5, not 5 − 9. Exchange: 15 − 9 = 6, 5 − 2 = 3 tens. 65 − 29 = 36"),
+        dict(wide=True, prompt="Joud says 65 − 29 = 44. Joud did 9 − 5 in the ones. What mistake has Joud made?",
+             work=eq("65 − 29 = {B}"), a="Joud did 9 − 5, not 5 − 9. Exchange: 15 − 9 = 6, 5 − 2 = 3 tens. 65 − 29 = 36"),
     ],
 )
 
@@ -97,13 +97,13 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“Look at the ones. Are there enough to take away?”</li><li>“Not enough: exchange 1 ten for 10 ones.”</li><li>“How many tens are left now?”</li></ul>
 <h4>Routine</h4><p>Check the ones, exchange, take away the ones, take away the tens, say it. Rehearse: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Build the whole.</li><li>Look at the ones: enough or not?</li><li>Not enough: swap 1 rod for 10 cubes.</li><li>Take away the ones, then the tens.</li><li>Read the answer and write the number sentence.</li></ol>
-<h4>Watch for</h4><ul><li><b>5 − 3 instead of 3 − 5 (Tiny):</b> “Can we do 3 ones − 5 ones? No. Exchange first.”</li><li><b>Keeps 4 tens after the exchange:</b> “Now there is one ten fewer.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>5 − 3 instead of 3 − 5 (Joud):</b> “Can we do 3 ones − 5 ones? No. Exchange first.”</li><li><b>Keeps 4 tens after the exchange:</b> “Now there is one ten fewer.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A decides “enough or not?”, partner B makes the exchange; swap.</p>
 <h4>Watch for</h4><ul><li><b>Forgets to exchange:</b> “Check the ones first.”</li><li><b>Miscounts the new ones:</b> count all the ones on the chart before taking away.</li></ul>
 <h4>If stuck</h4><p>Go back to taking ones only (34 − 5), then a 2-digit number.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep base 10 and a Tens / Ones chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: spot the exchange, exchange, take away. Leave the ★★★ difference and fact family problems until the exchange is secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>43 − 25: yes, exchange; 18. Shows: recognizes and does the exchange.</li><li>Tiny's 65 − 29 = 44: did 9 − 5, not 5 − 9; the answer is 36. Shows: spots the flipped-ones error.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>43 − 25: yes, exchange; 18. Shows: recognizes and does the exchange.</li><li>Joud's 65 − 29 = 44: did 9 − 5, not 5 − 9; the answer is 36. Shows: spots the flipped-ones error.</li></ul>
 <h4>Show call</h4><p>Show 41 − 6 in base 10: “Are there enough ones? What do we do? One ten becomes…?” (10 ones: 3 tens and 11 ones, 35)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“There are not enough ones, so I exchange 1 ten for 10 ones.”</p><h4>Support</h4><p>Base 10 and a Tens / Ones chart on the tables.</p>""",
@@ -220,10 +220,10 @@ for p, g in zip(L["exit"], [
         watch="Writing 22 (did 5 − 3). Response: “3 ones on top. Can 3 take away 5?”",
         reveals="Yes; 43 − 25 = 18."),
     _gd(point="Spot the flipped-ones error.",
-        ell="Read Tiny's words aloud. Frame: “Tiny's mistake is ___.”",
+        ell="Read Joud's words aloud. Frame: “Joud's mistake is ___.”",
         tier2="Allow base 10 to build 65; students may say the mistake to an adult.",
-        watch="Agreeing with Tiny. Response: “The ones are 5 − 9. Can we do that?”",
-        reveals="9 − 5 instead of 5 − 9; 65 − 29 = 36. Students who agree with Tiny need the exchange routine again."),
+        watch="Agreeing with Joud. Response: “The ones are 5 − 9. Can we do that?”",
+        reveals="9 − 5 instead of 5 − 9; 65 − 29 = 36. Students who agree with Joud need the exchange routine again."),
 ]): p["guide"] = g
 
 
@@ -271,7 +271,7 @@ upall(L, {
     ],
     "exit": [
         dict(intro="In this problem we work out 43 − 25.", steps=["3 − 5? Exchange: yes.", "13 − 5 = 8. 3 − 2 = 1 ten.", "Write 18."]),
-        dict(intro="In this problem we find Tiny's mistake.", steps=["5 − 9? Not enough.", "Exchange: 15 − 9 = 6.", "5 − 2 = 3 tens: 36."]),
+        dict(intro="In this problem we find Joud's mistake.", steps=["5 − 9? Not enough.", "Exchange: 15 − 9 = 6.", "5 − 2 = 3 tens: 36."]),
     ],
 })
 
@@ -377,6 +377,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: do you need to exchange?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes: Yes (3 − 5) · 43 − 25 = 18', tool={'k': 'bundles', 'tens': 4, 'ones': 3}),
-        dict(mode='hold_up', card='number', prompt='Show the answer to 65 − 29 with your number cards.', choices=[35, 36, 37], answer=36, correct_when='Shows 36 after the steps: Tiny did 9 − 5, not 5 − 9. Exchange: 15 − 9 = 6, 5 − 2 = 3 tens. 65 − 29 = 36', tool={'k': 'bundles', 'tens': 6, 'ones': 5}),
+        dict(mode='hold_up', card='number', prompt='Show the answer to 65 − 29 with your number cards.', choices=[35, 36, 37], answer=36, correct_when='Shows 36 after the steps: Joud did 9 − 5, not 5 − 9. Exchange: 15 − 9 = 6, 5 − 2 = 3 tens. 65 − 29 = 36', tool={'k': 'bundles', 'tens': 6, 'ones': 5}),
     ],
 })

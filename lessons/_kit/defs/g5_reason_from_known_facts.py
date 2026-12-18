@@ -62,9 +62,9 @@ L = dict(
              a="a), b) and c). 6,000 − 1,999 = 4,001."),
         dict(stars=3, wide=True, prompt="A pen costs QR 0.99. Omar buys 8 pens. How much does he pay?",
              work=frs("8 × QR&nbsp;1 = QR&nbsp;{B}", "8 × QR&nbsp;0.01 = QR&nbsp;{B}", "Omar pays QR&nbsp;{B}"), a="QR 8; QR 0.08; QR 7.92", multistep=True),
-        dict(stars=3, wide=True, prompt="Tiny says: “834 − 309 = 843 − 300.” Explain why Tiny is wrong.",
+        dict(stars=3, wide=True, prompt="Esraa says: “834 − 309 = 843 − 300.” Explain why Esraa is wrong.",
              work=frs("834 − 9 = {B}", "{B} − 300 = {B}") + lines(1),
-             a="825; 825 − 300 = 525. For a difference, take 9 from BOTH numbers. Tiny added 9 to one.", multistep=True),
+             a="825; 825 − 300 = 525. For a difference, take 9 from BOTH numbers. Esraa added 9 to one.", multistep=True),
     ],
     exit=[
         dict(wide=True, prompt="Use 8 × 9 = 72.", work=frs("720 ÷ 9 = {B}", "720 ÷ 8 = {B}"), a="80; 90"),
@@ -158,9 +158,9 @@ attach(L, {
           ["8 × QR 1 = QR 8.", "8 × QR 0.01 = QR 0.08.", "QR 8 − QR 0.08 = QR 7.92."], "Pre-teach “costs” and “pay”. Frame: “He pays QR ___.”",
           "Coins: 8 riyal coins, take 1 dirham from each.", "Writing QR 7.99. Response: “8 pens: 1 dirham less each time.”", tell="“Round QR 0.99 to QR 1 first.”",
           reveals="Uses a near fact with money. Skip if overloaded.", tools=[{"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1]}]),
-        N("In this problem we explain Tiny's mistake.", "To keep a difference the same, change both numbers the same way: 834 − 9 and 309 − 9: 825 − 300 = 525.",
-          ["Take 9 from both.", "825 − 300.", "525."], "Frame: “Tiny is wrong because ___.”", "Number line: slide both ends left by 9.",
-          "Agreeing with Tiny. Response: “Tiny moved the numbers different ways. Does the gap stay the same?”", tell="“Both numbers move the same way.”",
+        N("In this problem we explain Esraa's mistake.", "To keep a difference the same, change both numbers the same way: 834 − 9 and 309 − 9: 825 − 300 = 525.",
+          ["Take 9 from both.", "825 − 300.", "525."], "Frame: “Esraa is wrong because ___.”", "Number line: slide both ends left by 9.",
+          "Agreeing with Esraa. Response: “Esraa moved the numbers different ways. Does the gap stay the same?”", tell="“Both numbers move the same way.”",
           reveals="Adjusts a difference. Skip if overloaded.", tools=[{"k": "numberline", "from": 200, "to": 900, "step": 100}]),
     ],
     "exit": [
@@ -230,7 +230,7 @@ _support(L, {
                                     [{"k": "numberline", "from": 1000, "to": 7000, "step": 1000, "labels": "all", "marks": [1999, 2000, 2001, 5999, 6000, 6001]}]),
               SC(["Play money: 8 pens at QR 1 = QR 8 (8 notes).", "Each pen is 1 dirham less: give back 8 dirhams: QR 7.92."], ["Bar: 8 parts of QR 0.99 is 8 parts of QR 1 minus 8 × 0.01.", "8 − 0.08 = 7.92."],
                  "“QR 0.99 is 1 dirham less than QR 1.”", [{"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1, 1], "price": "QR 7.92"}, {"k": "column", "op": "-", "a": "8.00", "b": "0.08"}]),
-              SC(["Number line: 309 to 834. Slide both 9 left: 300 to 825. The gap stays 525.", "Tiny moved 834 up and 309 down: the gap changed."], ["Two number lines: 309 to 834 and 300 to 825: same length."],
+              SC(["Number line: 309 to 834. Slide both 9 left: 300 to 825. The gap stays 525.", "Esraa moved 834 up and 309 down: the gap changed."], ["Two number lines: 309 to 834 and 300 to 825: same length."],
                  "“For a difference, move both numbers the same way.”", [{"k": "numberline", "from": 300, "to": 850, "step": 50, "labels": "all", "marks": [300, 309, 825, 834]}])],
     "exit": [_inv(8, 9, 720), _adj(85, 5, 425)],
 }, [

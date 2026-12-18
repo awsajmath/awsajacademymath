@@ -15,7 +15,7 @@
   "d88cd67e9a": "Fewer: draw the bottom side only, 4 squares like the top. Then the left side.",
   "02fa3fd0c0": "Smaller: a square with sides of 1 square first. Then 3 squares.",
   "fa46f14ad7": "Choice of 2: pentagon or hexagon? Count the sides together first.",
-  "9cc770bceb": "Give the first step: top is 4 squares, side is 2 squares. Ask, are they equal?",
+  "889afbb952": "Give the first step: top is 4 squares, side is 2 squares. Ask, are they equal?",
   "4c796aac2b": "Give the first step: both dots are marked. Student lays the ruler and draws the line.",
   "0c5f8fe0f5": "Choice of 2: square or rectangle? Compare a long side and a short side first.",
   "320f19685b": "Partly done: 2 sides are drawn. Student draws the other 2, each 2 squares long.",

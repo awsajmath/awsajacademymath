@@ -103,7 +103,7 @@
   {
    "n": 12,
    "say": "Go up from 3 minutes to the line, then across.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Saad right?",
    "look_for": {
     "right": "True. The line is flat at 30 from 2 to 3 minutes.",
     "mistake": "Circles False: reads the line at 4 minutes, which is 20 liters."

@@ -44,10 +44,10 @@
   {
    "id": "G3_Make_a_whole_with_tenths-exit-2",
    "n": 2,
-   "prompt": "Tiny says, “0.9 + 0.1 = 0.10.” Is Tiny correct?",
+   "prompt": "Tamim says, “0.9 + 0.1 = 0.10.” Is Tamim correct?",
    "kind": "text",
    "answer_line": "Yes No\n0.9 + 0.1 = ___",
-   "read_aloud": "Say: \"Tiny says, “0.9 + 0.1 = 0.10.” Is Tiny correct?\"",
+   "read_aloud": "Say: \"Tamim says, “0.9 + 0.1 = 0.10.” Is Tamim correct?\"",
    "ccss": "3.NF.A.1, 4.NF.C.6",
    "source_lesson": {
     "title": "Make a whole with tenths",
@@ -58,8 +58,8 @@
    "answer_full": "No. 10 tenths = 1 whole. 0.9 + 0.1 = 1.",
    "work": "<p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p><p class=\"frame\">0.9 + 0.1 = <span class=\"box\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we check Tiny. Tiny says 0.9 + 0.1 = 0.10.",
-    "ell": "Frame: “Tiny is not correct because ___.”",
+    "introduce": "In this problem we check Tamim. Tamim says 0.9 + 0.1 = 0.10.",
+    "ell": "Frame: “Tamim is not correct because ___.”",
     "tier2": "Allow a ten frame."
    }
   }

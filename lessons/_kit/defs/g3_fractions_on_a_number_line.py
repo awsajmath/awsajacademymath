@@ -117,7 +117,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rulers and paper strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: count intervals, name 1/n, hop to a/n. Leave the ★★★ problems until that is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 intervals: each is 1/7. Shows: counts intervals.</li><li>5 intervals need 4 marks. Shows: marks and intervals.</li></ul>
-<h4>Show call</h4><p>Tiny draws 6 marks between 0 and 1 and says the line shows sixths. “Is Tiny right?” (No. 6 marks make 7 intervals: sevenths.)</p>""",
+<h4>Show call</h4><p>Khawla draws 6 marks between 0 and 1 and says the line shows sixths. “Is Khawla right?” (No. 6 marks make 7 intervals: sevenths.)</p>""",
     "Sheet": sheet_guide("“0 to 1 is split into ___ equal intervals. Each interval is 1/___.” “I drew ___ marks.” “___ hops of 1/___ is ___.”",
                          "Paper strips to fold, rulers, a big 0 to 1 number line on the floor, counters to hop."),
 }

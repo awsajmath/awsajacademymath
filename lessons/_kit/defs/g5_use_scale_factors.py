@@ -60,7 +60,7 @@ L = dict(
         dict(wide=True, prompt="Rectangle A is enlarged to make rectangle B. Find the scale factor.",
              svg=two_rects(("3 cm", "2 cm", 60, 40, "A", SHAPE), ("9 cm", "6 cm", 180, 120, "B", SHAPE2)),
              work=fr("The scale factor is {B}"), a="3 (3 × 3 = 9, 2 × 3 = 6)"),
-        dict(prompt="Tiny says: “Scale factor 3 means add 3 to every side.” Is Tiny right? Explain.", work=yes_no() + lines(1),
+        dict(prompt="Wafa says: “Scale factor 3 means add 3 to every side.” Is Wafa right? Explain.", work=yes_no() + lines(1),
              a="No. Multiply every side by 3. A 4 cm side becomes 12 cm, not 7 cm."),
         dict(prompt="A side is 12 cm. Enlarge it by scale factor 1 1/2.", work=fr("12 × 1 1/2 = {B} cm"),
              a="18 cm (12 + half of 12)"),
@@ -116,7 +116,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Squared paper and a multiplication chart on every desk. The ★★★ problems have grid paper: write each step.</p>
 <h4>Skip if overloaded</h4><p>Protect: enlarge by a whole number scale factor and find the scale factor. Leave the original-side and perimeter problems (★★★) until enlarging is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5 cm by 3 cm × 4 = 20 cm by 12 cm: multiplies every side.</li><li>9 cm after scale factor 3: original 3 cm: uses the inverse.</li></ul>
-<h4>Show call</h4><p>Show Tiny's “add 3”. “Draw a 4 cm side 3 times as long. Is it 7 cm?” (No: 12 cm.)</p>""",
+<h4>Show call</h4><p>Show Wafa's “add 3”. “Draw a 4 cm side 3 times as long. Is it 7 cm?” (No: 12 cm.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“Each side is ___ times as long, so the scale factor is ___.” “___ × ___ = ___.” “It was enlarged by ___, so I divide by ___.”</p><h4>Support</h4><p>1 cm squared paper, a ruler, a multiplication chart, cubes.</p>""",
 }
@@ -165,9 +165,9 @@ for p, g in zip(L["wedo"], [
         say="“3 times what is 9? Check: 2 times that is 6?”", ell="Frame: “Each side is 3 times as long.”",
         tier2="Multiplication chart: find 9 in the 3 row.", watch="Writing 6 (9 − 3). Response: “Times or add? 3 + 6 is 9, but 2 + 6 is not 6.”",
         tools=[RT("× 3", [3, 2])]),
-    _gd(intro="In this problem we check Tiny's idea.", point="Scale factor 3 means × 3. Adding 3 changes the shape: 2 by 1 becomes 5 by 4, not a match.",
-        say="“Draw a 4 cm side 3 times as long. Is it 7 cm?”", student="“Tiny is not right because we multiply, not add.”",
-        ell="Frame: “Tiny is not right because ___.”", tier2="Cube towers: 4 cubes, 3 times as tall.", watch="Agreeing with Tiny. Response: “3 times as long means × 3.”",
+    _gd(intro="In this problem we check Wafa's idea.", point="Scale factor 3 means × 3. Adding 3 changes the shape: 2 by 1 becomes 5 by 4, not a match.",
+        say="“Draw a 4 cm side 3 times as long. Is it 7 cm?”", student="“Wafa is not right because we multiply, not add.”",
+        ell="Frame: “Wafa is not right because ___.”", tier2="Cube towers: 4 cubes, 3 times as tall.", watch="Agreeing with Wafa. Response: “3 times as long means × 3.”",
         tools=[{"k": "barmodel", "mode": "equal", "groups": 3, "each": 4, "total": "?"}]),
     _gd(intro="In this problem we use scale factor 1 1/2.", point="× 1 1/2 is 1 whole lot plus a half lot: 12 + 6 = 18 cm. Still bigger.",
         say="“12 × 1 is 12. Half of 12 is 6. Add them.”", ell="Frame: “12 and half of 12 is ___.”", tier2="A 12-part bar and half of it again.",

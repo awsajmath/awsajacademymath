@@ -86,9 +86,9 @@ L = dict(
              notes="Fold each paper shape on a vertical line. The right-angled triangle: the halves do not match. The cross and the triangle: they match. ASK: 'What happens if you turn A around?' (It still has no vertical line of symmetry.)"),
     ],
     wedo=[
-        dict(prompt="Tiny drew this line. Is it a line of symmetry? Circle Yes or No.", svg=pic(PARA, 175, "green", vline=1.3, write=False),
+        dict(prompt="Faisal drew this line. Is it a line of symmetry? Circle Yes or No.", svg=pic(PARA, 175, "green", vline=1.3, write=False),
              work=yes_no(), a="No. The two sides are not the same.",
-             notes="SAY: 'Tiny says: I started in the middle, so it is right.' ASK: 'Fold on the line. Do the halves match?' (No: the slanted sides lean the same way, so the halves do not land on top of each other.) SAY: 'A middle line is not always a line of symmetry. Fold to check.'"),
+             notes="SAY: 'Faisal says: I started in the middle, so it is right.' ASK: 'Fold on the line. Do the halves match?' (No: the slanted sides lean the same way, so the halves do not land on top of each other.) SAY: 'A middle line is not always a line of symmetry. Fold to check.'"),
         dict(prompt="Draw the vertical line of symmetry.", svg=wsvg(svg.side_by_side(pic(HOUSE, 120, "pink", write=False), pic(DIAMOND, 120, "yellow", write=False), gap=50)),
              a="a line straight down the middle of each shape, from the top vertex to the bottom",
              notes="ASK: 'Where is the middle? Put your finger on the top vertex.' Draw with a ruler, straight up and down, from top to bottom. ASK: 'Is it vertical? Is it in the middle? Fold: do the halves match?'"),
@@ -141,9 +141,9 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>symmetrical</b> = the same on both sides</li><li><b>vertical</b> = straight up and down</li><li><b>line of symmetry</b> = the fold line where the halves match</li></ul>
 <h4>Teacher words</h4><ul><li>“Is the line vertical, straight up and down?”</li><li>“Fold on the line. Do both halves match?”</li><li>“Is the shape the same on both sides?”</li><li>“Is the line exactly in the middle?”</li></ul>
 <h4>Routine</h4><p>See it, fold it, say it, draw it.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Fix vertical (up and down) versus horizontal.</li><li>Butterflies: the same on both sides = symmetrical.</li><li>Fold a cut-out shape on the line to test it.</li><li>Look at shapes with the line drawn: does it split into a mirror match?</li><li>Draw the vertical line yourself, exactly in the middle.</li><li>Reason: is the line correct (Tiny)? Can looks fool us (Rashid)?</li></ol>""",
+    "I Do": """<h4>Teaching route</h4><ol><li>Fix vertical (up and down) versus horizontal.</li><li>Butterflies: the same on both sides = symmetrical.</li><li>Fold a cut-out shape on the line to test it.</li><li>Look at shapes with the line drawn: does it split into a mirror match?</li><li>Draw the vertical line yourself, exactly in the middle.</li><li>Reason: is the line correct (Faisal)? Can looks fool us (Rashid)?</li></ol>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A folds or holds the mirror, partner B says the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>“Middle line = symmetrical” (Tiny):</b> “Fold on it: do the halves match?”</li><li><b>“It looks the same” (Rashid):</b> “Fold it: is everything on top a match?” The dots do not match.</li><li><b>Line not vertical:</b> “Is it straight up and down? Today only vertical counts.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>“Middle line = symmetrical” (Faisal):</b> “Fold on it: do the halves match?”</li><li><b>“It looks the same” (Rashid):</b> “Fold it: is everything on top a match?” The dots do not match.</li><li><b>Line not vertical:</b> “Is it straight up and down? Today only vertical counts.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rulers, mirrors and cut-out shapes on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: fold to test, identify, draw a vertical line. Leave the ★★★ complete-the-shape and the 6-sided drawing until the vertical line is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw the vertical line on a rectangle and a triangle. Shows: accurate, central, top-to-bottom line.</li><li>A right-angled triangle: no vertical line of symmetry. Shows: identifies and justifies by folding.</li></ul>
@@ -177,8 +177,8 @@ for p, g in zip(L["ido"], [
         watch="Marking the right-angled triangle because it is a triangle. Response: “Fold it. Do the halves match?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we check Tiny's line.", point="A line in the middle is not always a line of symmetry.", say="“Fold on Tiny's line. Do the halves match?”", student="“Tiny is wrong. Both sides are not the same.”",
-        ell="Frame: “The two sides are not the same.”", tier2="Cut out the shape and fold on Tiny's line.",
+    _gd(intro="In this problem we check Faisal's line.", point="A line in the middle is not always a line of symmetry.", say="“Fold on Faisal's line. Do the halves match?”", student="“Faisal is wrong. Both sides are not the same.”",
+        ell="Frame: “The two sides are not the same.”", tier2="Cut out the shape and fold on Faisal's line.",
         watch="Agreeing because the line is in the middle. Response: “Middle is not enough. The halves must match.”", reveals="Whether students test by folding."),
     _gd(intro="In this problem we draw a vertical line of symmetry.", point="Draw the line from the top vertex straight down the middle.", steps="1. Find the top middle. 2. Ruler straight down. 3. Fold to check.", say="“Is it vertical? Is it in the middle?”",
         ell="Students say “up and down, in the middle” as they draw.", tier2="Mark the top and bottom middle points with dots first, then join with a ruler.",
@@ -297,7 +297,7 @@ add_support_tools(L, {
     ],
     "ido": [(FOLD(["oval"], "Yes."), [SH("oval")]), (FOLD(["right triangle", "isosceles triangle"], "The triangle B side: yes; A: no."), [SH("right triangle", "isosceles triangle"), GR])],
     "wedo": [
-        (SUP(["Cut out a parallelogram.", "Fold it on Tiny's line.", "The slanted sides do not land on each other: no."], ["Draw the shape again on the other side of the line as a mirror.", "It does not match the real shape."],
+        (SUP(["Cut out a parallelogram.", "Fold it on Faisal's line.", "The slanted sides do not land on each other: no."], ["Draw the shape again on the other side of the line as a mirror.", "It does not match the real shape."],
              "“A middle line is not always a line of symmetry. Fold to check.”", [SH("parallelogram")]), [SH("parallelogram")]),
         (DRAW(["house", "rhombus"]), [SH("pentagon", "rhombus")]),
         (SUP(["Copy both shapes on squared paper.", "Count the squares left of the line and right of the line.", "The same on each side: both right."],

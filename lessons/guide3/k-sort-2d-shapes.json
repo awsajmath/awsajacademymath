@@ -11,7 +11,7 @@
   {"n": 9, "say": "Let's sort shapes into circles and squares.", "ask": "Which letters go in each group?", "look_for": {"right": "circles: A, D · squares: B, C · E is in no group", "mistake": "Leaves B out: thinks a turned square is not a square."}},
   {"n": 10, "say": "Let's find the rule for the groups.", "ask": "How are the shapes sorted?", "look_for": {"right": "by shape (triangles and squares)", "mistake": "Circles by color: does not check the colors in each group."}},
   {"n": 11, "say": "Let's sort by the number of sides.", "ask": "Which letters go in each group?", "look_for": {"right": "3 sides: A, D · 4 sides: B, C, E", "mistake": "Leaves B out of 4 sides: thinks only squares have 4."}},
-  {"n": 12, "say": "Let's check Tiny's groups.", "ask": "Which one is the mistake?", "look_for": {"right": "the rectangle in the squares group", "mistake": "Circles the turned square: thinks it is not a square."}},
+  {"n": 12, "say": "Let's check Ahmed's groups.", "ask": "Which one is the mistake?", "look_for": {"right": "the rectangle in the squares group", "mistake": "Circles the turned square: thinks it is not a square."}},
   {"n": 13, "say": "Let's see a new way to sort.", "ask": "How are the shapes sorted?", "look_for": {"right": "by color (red and blue)", "mistake": "Circles by shape: thinks we only sort by shape."}},
   {"n": 14, "say": "Let's name a group of squares.", "ask": "Which label fits this group?", "look_for": {"right": "triangles", "mistake": "Circles rectangles: thinks turned squares are not squares."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "How are the shapes sorted?", "look_for": {"right": "by color (yellow and red)", "mistake": "Guesses without looking at the picture."}},

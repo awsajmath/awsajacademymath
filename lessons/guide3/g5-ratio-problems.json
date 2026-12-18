@@ -103,7 +103,7 @@
   {
    "n": 12,
    "say": "10 apples is 10 groups of 1.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Talal right?",
    "look_for": {
     "right": "False. 30 oranges.",
     "mistake": "Says true: adds 10 to 3 instead of multiplying by 10."
@@ -229,7 +229,7 @@
   {
    "n": 26,
    "say": "Let's check if adding keeps a ratio the same.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Wafa right?",
    "look_for": {
     "right": "False. multiply",
     "mistake": "Agreeing that 2 : 3 is 5 : 6."

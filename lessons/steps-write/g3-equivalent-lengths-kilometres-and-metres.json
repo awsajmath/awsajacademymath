@@ -264,7 +264,7 @@
   "steps": [
    "1 km = 1,000 m, so 4 km = 4,000 m, not 400 m.",
    "Join: 4,000 m and 70 m.",
-   "So 4 km 70 m = 4,070 m. Tiny used 400 m for 4 km."
+   "So 4 km 70 m = 4,070 m. Badr used 400 m for 4 km."
   ],
   "why": "4,000 + 70 = 4,070, with 0 in the hundreds place.",
   "say": [
@@ -272,6 +272,6 @@
    "Add 70 m.",
    "4,070 m."
   ],
-  "answer": "4 km 70 m = 4,070 m. Tiny used 400 m for 4 km."
+  "answer": "4 km 70 m = 4,070 m. Badr used 400 m for 4 km."
  }
 }

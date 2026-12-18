@@ -172,12 +172,12 @@
   "answer": "10 = 6 + 4."
  },
  "wedo-2": {
-  "goal": "We decide: Tiny writes 4 = 9 + 5. Is Tiny right?",
+  "goal": "We decide: Bilal writes 4 = 9 + 5. Is Bilal right?",
   "steps": [
    "The whole is 9. The parts are 5 and 4.",
-   "Tiny put 4 first, as the whole.",
+   "Bilal put 4 first, as the whole.",
    "4 is a part, not the whole.",
-   "So No, Tiny is not right. 9 = 5 + 4."
+   "So No, Bilal is not right. 9 = 5 + 4."
   ],
   "why": "9 is the whole, the biggest number, so 9 goes first.",
   "say": [

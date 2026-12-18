@@ -84,7 +84,7 @@
   },
   {
    "n": 10,
-   "say": "Tiny looks at the wrong digit.",
+   "say": "Ahmed looks at the wrong digit.",
    "ask": "Which digit tells us how to round to the nearest 1,000?",
    "look_for": {
     "right": "33,000 (look at the hundreds: 8)",

@@ -1358,9 +1358,9 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g5-standard | standard-w14 2 | Find the answers. | Find the answers. 1/6 ÷ 2 = (a) ___ / 5/8 ÷ 2 = (b) ___ / Type the answers in order, with a ; between them. | 5/16 |
 | quiz-g5-standard | standard-w15 2 | Write each decimal as a fraction. | Write each decimal as a fraction. 0.9 = (a) ___ / 0.09 = (b) ___ / Type the answers in order, with a ; between them. | 9/10 |
 | quiz-g5-standard | standard-w17 2 | Convert. | Convert. 4 km = (a) ___ m 9 m = (b) ___ cm Type the answers in order, with a ; between them. | 4,000; 900 |
-| quiz-g5-standard | standard-w18 3 | Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. | Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. Add 14: (a) ___ Multiply by 3: (b) ___ Type the answers in order, with a ; between them. | 35; 63 |
+| quiz-g5-standard | standard-w18 3 | Nasser says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. | Nasser says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. Add 14: (a) ___ Multiply by 3: (b) ___ Type the answers in order, with a ; between them. | 35; 63 |
 | quiz-g5-standard | standard-w18 4 | Omar reads for 5/6 of an hour. He reads a comic for 3/4 of that time. What fraction of an hour is the comic? | Omar reads for 5/6 of an hour. He reads a comic for 3/4 of that time. What fraction of an hour is the comic? 3/4 × 5/6 = (a) ___ / Type the answers in order, with a ; between them. | 15/24 = 5/8 of an hour |
-| quiz-g5-standard | standard-w20 4 | Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. | Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. Add 14: (a) ___ Multiply by 3: (b) ___ Type the answers in order, with a ; between them. | 35; 63 |
+| quiz-g5-standard | standard-w20 4 | Nasser says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. | Nasser says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. Add 14: (a) ___ Multiply by 3: (b) ___ Type the answers in order, with a ; between them. | 35; 63 |
 | quiz-g5-standard | standard-w23 2 | J is (4, 2). K is (4, 7). Write a new point on the same line. | J is (4, 2). K is (4, 7). Write a new point on the same line. New ( (a) ___ , (b) ___ ) Type the answers in order, with a ; between them. | (4, 2); (4, 7); (4, 9) |
 | quiz-g5-standard | standard-w23 3 | Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume. | Prism A is 4 cm by 3 cm by 2 cm. Prism B is 5 cm by 2 cm by 2 cm. Find the total volume. A = (a) ___ cm³ B = (b) ___ cm³ Total = (c) ___ cm³ Type the answers in order, with a ; between them. | 24; 20; 44 |
 | quiz-g5-standard | standard-w26 2 | Work out QR 10 − QR 6.99. Count on. | Work out QR 10 − QR 6.99. Count on. QR 6.99 → QR 7 is (a) ___ QR 7 → QR 10 is (b) ___ QR 10 − QR 6.99 = (c) ___ Type the answers in order, with a ; between them. | 0.01; 3; 3.01 |
@@ -2068,7 +2068,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | rung-multiplication-division-operations-g4 | rung-post 12 | Write two sentences for 30 = 6 × 5. | Write two sentences for 30 = 6 × 5. 30 is (a) ___ times as many as 5. 30 is (b) ___ times as many as 6. Type the answers in order, with a ; between them. | 6; 5 |
 | rung-multiplication-division-operations-g4 | rung-post 13 | 6 packs of 24 stickers are shared between 3 people. How many stickers does each person get? | 6 packs of 24 stickers are shared between 3 people. How many stickers does each person get? 6 × 24 = n, n = (a) ___ n ÷ 3 = (b) ___ stickers Type the answers in order, with a ; between them. | 6 × 24 = 144, 144 ÷ 3 = 48 stickers each |
 | rung-multiplication-division-operations-g4 | rung-post 14 | 47 apples. A bag holds 5. How many full bags? | 47 apples. A bag holds 5. How many full bags? 47 ÷ 5 = (a) ___ Answer: (b) ___ full bags Type the answers in order, with a ; between them. | 47 ÷ 5 = 9 r 2, so 9 full bags |
-| rung-multiplication-division-operations-g4 | rung-postb 6 | Tiny says 36 × 24 = 844. Find the mistake. | Tiny says 36 × 24 = 844. Find the mistake. The mistake is (a) ___ 36 × 24 = (b) ___ Type the answers in order, with a ; between them. | 144,; 864 |
+| rung-multiplication-division-operations-g4 | rung-postb 6 | Majid says 36 × 24 = 844. Find the mistake. | Majid says 36 × 24 = 844. Find the mistake. The mistake is (a) ___ 36 × 24 = (b) ___ Type the answers in order, with a ; between them. | 144,; 864 |
 | rung-multiplication-division-operations-g4 | rung-postb 11 | 30 = 5 × 6. Write two sentences. | 30 = 5 × 6. Write two sentences. 30 is (a) ___ times as many as 6. 30 is (b) ___ times as many as 5. Type the answers in order, with a ; between them. | 5; 6 |
 | rung-multiplication-division-operations-g4 | rung-postb 12 | Kim has QR 8. Joe has 4 times as much money. How much does Joe have? | Kim has QR 8. Joe has 4 times as much money. How much does Joe have? j = (a) ___ × (b) ___ Joe has QR (c) ___ Type the answers in order, with a ; between them. | 4; 8 = 32; 32 |
 | rung-multiplication-division-operations-g4 | rung-postb 13 | 30 children. A car takes 4. How many cars are needed? | 30 children. A car takes 4. How many cars are needed? 30 ÷ 4 = (a) ___ Answer: (b) ___ cars Type the answers in order, with a ; between them. | 30 ÷ 4 = 7 r 2, so 8 cars |
@@ -2916,12 +2916,12 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g4-standard | standard-w31 3 | Circle True or False. | True |
 | quiz-g4-standard | standard-w33 2 | Circle all the prime numbers. | 53, 59, 61, 67, 71, 73, 79 |
 | quiz-g4-standard | standard-w34 6 | Circle True or False. | True, False, True |
-| quiz-g5-essential | essential-w05 1 | Tiny says 832 ÷ 16 = 52. Circle True or False. Explain. | True: 16 × 52 = 832 |
+| quiz-g5-essential | essential-w05 1 | Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. | True: 16 × 52 = 832 |
 | quiz-g5-essential | essential-w15 2 | Circle True or False for each one. | True |
 | quiz-g5-essential | essential-w19 4 | Circle True or False for each one. | True |
 | quiz-g5-essential | essential-w22 3 | Circle True or False for each one. | True |
 | quiz-g5-essential | essential-w23 2 | Plot the 3 points. Label them. | (3, 8); (6, 2); (0, 4) |
-| quiz-g5-priority | priority-w05 1 | Tiny says 832 ÷ 16 = 52. Circle True or False. Explain. | True: 16 × 52 = 832 |
+| quiz-g5-priority | priority-w05 1 | Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. | True: 16 × 52 = 832 |
 | quiz-g5-priority | priority-w14 3 | Circle True or False for each one. | True |
 | quiz-g5-priority | priority-w16 4 | Circle True or False for each one. | True |
 | quiz-g5-priority | priority-w18 4 | Circle True or False for each one. | True |
@@ -2929,8 +2929,8 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-g5-priority | priority-w23 4 | Circle True or False for each one. | True |
 | quiz-g5-priority | priority-w25 1 | Draw a line graph of the temperature. | Points 24, 27, 30, 33, 35, 34 plotted above each time and joined |
 | quiz-g5-priority | priority-w25 5 | Plot the 3 points. Join them. Write the next point. | A straight line |
-| quiz-g5-standard | standard-w04 3 | Tiny says 832 ÷ 16 = 52. Circle True or False. Explain. | True: 16 × 52 = 832 |
-| quiz-g5-standard | standard-w05 5 | Tiny says 832 ÷ 16 = 52. Circle True or False. Explain. | True: 16 × 52 = 832 |
+| quiz-g5-standard | standard-w04 3 | Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. | True: 16 × 52 = 832 |
+| quiz-g5-standard | standard-w05 5 | Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. | True: 16 × 52 = 832 |
 | quiz-g5-standard | standard-w15 3 | Circle True or False for each one. | True |
 | quiz-g5-standard | standard-w15 4 | Circle True or False for each one. | True |
 | quiz-g5-standard | standard-w19 5 | Circle True or False for each one. | True |
@@ -3131,7 +3131,7 @@ Curriculum lead, 28 Nov: a Draw / Shade question or a sentence frame becomes one
 | quiz-path-multiplication-division-operations-g3 | pathway-w03 3 | Write the fact family. | 35; 5; 5; 5 |
 | quiz-path-multiplication-division-operations-g3 | pathway-w04 7 | Complete. Find 86 ÷ 2. | 40 + 3 = 43 |
 | quiz-path-multiplication-division-operations-g4 | pathway-w04 4 | Circle all the prime numbers. | 53, 59, 61, 67, 71, 73, 79 |
-| quiz-path-multiplication-division-operations-g5 | pathway-w02 5 | Tiny says 832 ÷ 16 = 52. Circle True or False. Explain. | True: 16 × 52 = 832 |
+| quiz-path-multiplication-division-operations-g5 | pathway-w02 5 | Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. | True: 16 × 52 = 832 |
 | quiz-path-multiplication-division-operations-k | pathway-w01 1 | Fill the track. Count back in 10s. | 30, 20 |
 | quiz-path-multiplication-division-operations-pk | pathway-w01 3 | Draw 2 raisins on each cookie. | 2 raisins on each of the 3 cookies |
 | quiz-path-multiplication-division-operations-pk | pathway-w01 4 | 1. Circle groups of 2. 2. Circle the number of groups. | 3 loops of 2; circle 3 |

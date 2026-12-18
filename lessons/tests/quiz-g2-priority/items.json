@@ -3748,8 +3748,8 @@
        "ccss": [
         "2.NBT.B.5"
        ],
-       "prompt": "Tiny says 65 − 29 = 44. Tiny did 9 − 5 in the ones. What mistake has Tiny made?",
-       "form_prompt": "Tiny says 65 − 29 = 44. Tiny did 9 − 5 in the ones. What mistake has Tiny made? 65 − 29 = ___",
+       "prompt": "Joud says 65 − 29 = 44. Joud did 9 − 5 in the ones. What mistake has Joud made?",
+       "form_prompt": "Joud says 65 − 29 = 44. Joud did 9 − 5 in the ones. What mistake has Joud made? 65 − 29 = ___",
        "form": "as on paper",
        "kind": "number",
        "choices": [],
@@ -3757,11 +3757,11 @@
        "accept": [
         "36"
        ],
-       "paper_answer": "Tiny did 9 − 5, not 5 − 9",
-       "answer_full": "Tiny did 9 − 5, not 5 − 9. Exchange: 15 − 9 = 6, 5 − 2 = 3 tens. 65 − 29 = 36",
+       "paper_answer": "Joud did 9 − 5, not 5 − 9",
+       "answer_full": "Joud did 9 − 5, not 5 − 9. Exchange: 15 − 9 = 6, 5 − 2 = 3 tens. 65 − 29 = 36",
        "points": 1,
-       "help": "Tiny says 65 − 29 = 44. Tiny did 9 − 5 in the ones. What mistake has Tiny made? What is 65 minus 29?",
-       "read_aloud": "Tiny says 65 − 29 = 44. Tiny did 9 − 5 in the ones. What mistake has Tiny made? What is 65 minus 29?",
+       "help": "Joud says 65 − 29 = 44. Joud did 9 − 5 in the ones. What mistake has Joud made? What is 65 minus 29?",
+       "read_aloud": "Joud says 65 − 29 = 44. Joud did 9 − 5 in the ones. What mistake has Joud made? What is 65 minus 29?",
        "model_boxes": false,
        "answer_line": "65 − 29 = ___",
        "scoring": "auto",
@@ -6683,8 +6683,8 @@
        "ccss": [
         "2.MD.D.10"
        ],
-       "prompt": "Tiny drew the graph. Circle the wrong bar.",
-       "form_prompt": "Tiny drew the graph. Circle the wrong bar.",
+       "prompt": "Laith drew the graph. Circle the wrong bar.",
+       "form_prompt": "Laith drew the graph. Circle the wrong bar.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -6700,8 +6700,8 @@
        "paper_answer": "Walk",
        "answer_full": "Walk (it shows 5, the table says 3)",
        "points": 1,
-       "help": "Tiny drew the graph. Circle the wrong bar. Is it Car, Walk or Bus?",
-       "read_aloud": "Tiny drew the graph. Circle the wrong bar. Is it Car, Walk or Bus?",
+       "help": "Laith drew the graph. Circle the wrong bar. Is it Car, Walk or Bus?",
+       "read_aloud": "Laith drew the graph. Circle the wrong bar. Is it Car, Walk or Bus?",
        "model_boxes": false,
        "answer_line": "Car Walk Bus",
        "scoring": "auto",

@@ -94,7 +94,7 @@
   {
    "n": 11,
    "say": "Use the bar: the whole bar is 100%.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Faisal right?",
    "look_for": {
     "right": "No. 3 tenths = 30 hundredths = 30%.",
     "mistake": "Says yes: makes the bottom 100 but does not change the top."

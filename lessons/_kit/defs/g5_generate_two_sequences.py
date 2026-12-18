@@ -93,7 +93,7 @@ L = dict(
         dict(stars=2, prompt="Find each rule. Then compare the columns.",
              svg=T([(None, [0, 6, 12, 18, 24]), (None, [0, 12, 24, 36, 48])], link=""), work="",
              a="Pattern A: Add 6. Pattern B: Add 12. Each B term is 2 times the A term."),
-        dict(stars=2, prompt="Tiny says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No.",
+        dict(stars=2, prompt="Amal says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No.",
              svg=T([("Add 3", [0, 3, 6, 9, 12]), ("Add 9", [0, 9, 18, 27, 36])]),
              work=f'{choices(["Yes", "No"])}<p class="frame">Each B term is {SBOX} times the A term.</p>',
              a="No. 9 is 3 times 3, 18 is 3 times 6. Each Add 9 term is 3 times the Add 3 term."),
@@ -136,7 +136,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Number line and times chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: fill a pattern from a rule, and compare one column. Reduce or skip the ★★★ problems (no full table; make a rule) until filling and comparing are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Add 4 and add 8 from 0: 0, 4, 8, 12 and 0, 8, 16, 24. Shows: generates two patterns.</li><li>Each Add 8 term is 2 times the Add 4 term. Shows: compares corresponding terms.</li></ul>
-<h4>Show call</h4><p>Add 5 and Add 15 from 0. Tiny's claim: “Each Add 15 term is 10 more than the Add 5 term.” “Check the column 10 and 30. Is it 10 more?” (No: 30 is 3 times 10.)</p>""",
+<h4>Show call</h4><p>Add 5 and Add 15 from 0. Amal's claim: “Each Add 15 term is 10 more than the Add 5 term.” “Check the column 10 and 30. Is it 10 more?” (No: 30 is 3 times 10.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4-box warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The rule is add ___.” · “Each term in pattern B is ___ times the term in pattern A.”</p><h4>Support</h4><p>Number line and times chart on the tables. Pattern A is always blue, pattern B always red.</p>""",
 }
@@ -198,9 +198,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="Find each rule from the jumps, then compare.", steps="1. Find the jump in the blue row: the rule. 2. Find the jump in the red row. 3. Compare a column.",
         tell="“The rule is the jump between terms. Find it in each row.”", ell="Frame: “The rule is add ___.”",
         tier2="Draw the jump arcs yourself between the boxes.", watch="Writing the next term as the rule. Response: “The rule is the jump, not the next number.”"),
-    _gd(point="Corresponding terms are 3 times, not 3 more.", steps="1. Check Tiny's claim on one column. 2. Check another column. 3. Decide. 4. Write the real relationship.",
-        tell="“Test Tiny on more than one column. 6 and 18: is that 3 more?”", student="“Tiny is wrong. 18 is 3 times 6, not 3 more.”",
-        ell="Frame: “Tiny is ___ because ___.”", tier2="Forced choice on the 6 and 18 column: “3 more or 3 times?”",
+    _gd(point="Corresponding terms are 3 times, not 3 more.", steps="1. Check Amal's claim on one column. 2. Check another column. 3. Decide. 4. Write the real relationship.",
+        tell="“Test Amal on more than one column. 6 and 18: is that 3 more?”", student="“Amal is wrong. 18 is 3 times 6, not 3 more.”",
+        ell="Frame: “Amal is ___ because ___.”", tier2="Forced choice on the 6 and 18 column: “3 more or 3 times?”",
         watch="Agreeing because 0 to 9 looks like adding. Response: “Check 6 and 18. 6 + 3 is 9, not 18.”", reveals="Additive versus multiplicative thinking about corresponding terms."),
     _gd(point="A real pattern: wheels are 4 times the cars.", steps="1. Fill the cars row: add 1. 2. Fill the wheels row: add 4. 3. Compare a column. 4. Write wheels = 4 × cars.",
         tell="“One car has 4 wheels. Two cars have…?”", ell="Teach “wheel” and “car” with a quick sketch.",
@@ -229,7 +229,7 @@ intros(L, "wedo", ["In this problem we make Add 2 and Add 4 patterns and compare
                    "In this problem pattern A is the bigger one.", "In this problem we compare how much Saad and Khadija save."])
 intros(L, "youdo", ["In this problem we write the next terms for Add 5.", "In this problem we fill Add 4 and Add 12 and compare them.",
                     "In this problem we compare Add 5 and Add 10.", "In this problem we find each rule from the terms.",
-                    "In this problem we check Tiny's idea about Add 3 and Add 9.", "In this problem we count the wheels on cars.",
+                    "In this problem we check Amal's idea about Add 3 and Add 9.", "In this problem we count the wheels on cars.",
                     "In this problem we find a term far along the pattern.", "In this problem we write our own rule for pattern B."])
 intros(L, "exit", ["In this problem we write the first 4 terms of two patterns.", "In this problem we compare the two patterns."])
 L["student_intro"] = "In this lesson we will make two patterns from two rules. We will compare the terms in the same column."
@@ -303,7 +303,7 @@ _sup(L, {
         ([ST("A: add 4", [0, 4, 8, 12, 16], "B: add 12", [0, 12, 24, 36, 48], hide=(4, 8, 12, 16)), RTX(3, [4, 8, 12, 16])], ["Build towers that grow by 4 and by 12.", "Each red tower is 3 blue towers."], ["Fill both rows.", "Arrow down each column: × 3."], "“One jump of 12 is three jumps of 4.”"),
         ([ST("A: add 5", [0, 5, 10, 15, 20], "B: add 10", [0, 10, 20, 30, 40], hideb=()), RTX(2, [5, 10, 15, 20])], ["Put a 5-tower beside a 10-tower.", "Two 5-towers make a 10-tower."], ["Arrow down a column: 15 to 30.", "Write × 2."], "“Check more than one column.”"),
         ([ST("A", [0, 6, 12, 18, 24], "B", [0, 12, 24, 36, 48], hideb=()), JL(24, 6)], ["Count the jump between blue terms with cubes: 6.", "Count the jump between red terms: 12.", "Put a 6-tower beside a 12-tower: 2 times."], ["Draw the jump arcs on each row.", "Arrow down a column: × 2."], "“The rule is the jump. The link down the column is × 2.”"),
-        ([ST("A: add 3", [0, 3, 6, 9, 12], "B: add 9", [0, 9, 18, 27, 36], hideb=()), RTX(3, [3, 6, 9, 12])], ["Put a 6-tower beside an 18-tower.", "Is it 3 more? No: it is 3 towers of 6."], ["Test Tiny on 6 and 18: 6 + 3 = 9, not 18.", "6 × 3 = 18."], "“Test every column. 3 times works each time; 3 more does not.”"),
+        ([ST("A: add 3", [0, 3, 6, 9, 12], "B: add 9", [0, 9, 18, 27, 36], hideb=()), RTX(3, [3, 6, 9, 12])], ["Put a 6-tower beside an 18-tower.", "Is it 3 more? No: it is 3 towers of 6."], ["Test Amal on 6 and 18: 6 + 3 = 9, not 18.", "6 × 3 = 18."], "“Test every column. 3 times works each time; 3 more does not.”"),
         ([ST("Cars", [0, 1, 2, 3, 4], "Wheels", [0, 4, 8, 12, 16], hide=(3, 4), hideb=(8, 12, 16)), {"k": "equalgroups", "groups": 4, "each": 4, "total": 16, "item": "wheels"}], ["Draw cars; put 4 counters on each car for wheels.", "Count the wheels for 1, 2, 3, 4 cars."], ["Fill the table.", "Wheels = 4 × cars."], "“Each car adds 4 wheels.”"),
         ([RTX(2, [7, 14, 35]), {"k": "barmodel", "mode": "equal", "groups": 2, "each": 35, "total": "?", "answer": 70}], ["Put a 7-tower beside a 14-tower: 2 times.", "Make 2 groups of 35: 70."], ["Arrow from 35 to the B term: × 2.", "Bar of 2 parts of 35."], "“We use the link down the column to jump ahead.”"),
         ([ST("A: add 2", [0, 2, 4, 6, 8], "B: add ?", [0, 8, 16, 24, 32]), RTX(4, [2, 4, 6, 8])], ["Build the blue 2-tower. Make 4 of them: 8.", "So each B jump is 8."], ["Write 4 × each A term under it: 8, 16, 24, 32.", "The jump is 8: add 8."], "“4 times a jump of 2 is a jump of 8.”"),

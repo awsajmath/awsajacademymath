@@ -43,7 +43,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Find the missing number.", svg=teen(15, cell=50), work=fr("10 + {B}<br>= 15"), a="5"),
-        dict(prompt="Tiny says: “1 ten and 4 ones is 41.” Circle True or False.", svg=teen(14, cell=50),
+        dict(prompt="Esraa says: “1 ten and 4 ones is 41.” Circle True or False.", svg=teen(14, cell=50),
              work=TF + fr("It is {B}."), a="False. It is 14."),
         dict(prompt="Complete the part-whole model.", svg=pw(16, [10, None]), work=fr("16 is 10 and {B}."), a="6",
              notes="The whole is 16. One part is the ten. The other part is 6 ones."),
@@ -85,7 +85,7 @@ L["guide"] = guide(
            "Repeat for 15 and 16 on a bead string.", "Show the part-whole: 10 and ___.", "Write 10 + ___ = the teen number."],
     ido_watch=["<b>Writes 41 for 14:</b> “Which is the ten? Write the ten first.”", "<b>Says “fiveteen”:</b> “fif-teen: 1 ten, 5 ones.”"],
     talk="Partner A shows a teen on two frames. Partner B says the stem and writes 10 + ___ = ___. Swap.",
-    wedo_watch=["<b>Agrees with Tiny (41):</b> “The ten is written first: 14.”",
+    wedo_watch=["<b>Agrees with Esraa (41):</b> “The ten is written first: 14.”",
                 "<b>Writes 15 in 10 + ___ = 15:</b> “10 is there. How many more make 15?”"],
     stuck="Cover the full frame: “That is 10.” Then count only the ones.",
     indep="Check every student's first ★ problem within 2 minutes. Two ten frames and cubes on the tables. Read each question aloud.",
@@ -125,7 +125,7 @@ attach(L, {
     "wedo": [
         N("In this problem we find the missing number.", "15 is 10 and 5, so 10 + 5 = 15.", ["10 is the full frame.", "Count the ones: 5.", "Write 5."],
           "Frame: “10 and 5 make 15.”", "Cover the full frame, count the rest.", "Writing 15. Response: “10 is there. How many more?”", tools=[TF2(15), PW(15)]),
-        N("In this problem we check Tiny's idea.", "1 ten and 4 ones is written 14; 41 is a different number.", ["Say 1 ten and 4 ones.", "Write 14.", "Circle False."],
+        N("In this problem we check Esraa's idea.", "1 ten and 4 ones is written 14; 41 is a different number.", ["Say 1 ten and 4 ones.", "Write 14.", "Circle False."],
           "Frame: “False. It is 14.”", "Lay card 4 over the 0 of card 10.", "Circling True. Response: “Which is written first?”", tools=[TF2(14)]),
         N("In this problem we fill a part-whole model.", "16 is the whole; 10 and 6 are the parts.", ["The whole: 16.", "One part: 10.", "The other part: 6."],
           "Frame: “The whole is 16. The parts are 10 and 6.”", "Put 16 cubes on the mat: 10 in one part.", "Writing 16 in the part. Response: “The part is smaller.”",
@@ -295,7 +295,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'tenframe', 'count': 10, 'count2': 5, 'frames': 2}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. It is 14.', tool={'k': 'tenframe', 'count': 10, 'count2': 4, 'frames': 2}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Esraa right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. It is 14.', tool={'k': 'tenframe', 'count': 10, 'count2': 4, 'frames': 2}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'partwhole', 'whole': 16, 'parts': [10, '?'], 'answer': 6}),
     ],
     "youdo": [

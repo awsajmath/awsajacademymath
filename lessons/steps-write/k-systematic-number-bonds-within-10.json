@@ -170,22 +170,22 @@
   "answer": "The missing bond is 4 + 3 = 7."
  },
  "wedo-2": {
-  "goal": "We decide: Tiny found 2 + 1 and 1 + 2 for 3. Has Tiny found them all?",
+  "goal": "We decide: Khadija found 2 + 1 and 1 + 2 for 3. Has Khadija found them all?",
   "steps": [
-   "Start with all red: 3 + 0. Tiny does not have it.",
-   "Turn over 1: 2 + 1. Tiny has it.",
-   "Turn over 1 more: 1 + 2. Tiny has it.",
-   "All yellow: 0 + 3. Tiny does not have it.",
-   "So No. Tiny is missing 3 + 0 and 0 + 3."
+   "Start with all red: 3 + 0. Khadija does not have it.",
+   "Turn over 1: 2 + 1. Khadija has it.",
+   "Turn over 1 more: 1 + 2. Khadija has it.",
+   "All yellow: 0 + 3. Khadija does not have it.",
+   "So No. Khadija is missing 3 + 0 and 0 + 3."
   ],
-  "why": "There are 4 bonds to 3, and Tiny has only 2.",
+  "why": "There are 4 bonds to 3, and Khadija has only 2.",
   "say": [
    "All means none missing.",
    "3 + 0 is missing.",
    "0 + 3 is missing.",
    "I circle No."
   ],
-  "answer": "No. Tiny is missing 3 + 0 = 3 and 0 + 3 = 3."
+  "answer": "No. Khadija is missing 3 + 0 = 3 and 0 + 3 = 3."
  },
  "youdo-0": {
   "goal": "We find: the bond when all are yellow.",
@@ -285,20 +285,20 @@
   "answer": "The last bonds are 1 + 4 = 5 and 0 + 5 = 5."
  },
  "exit-1": {
-  "goal": "We decide: Tiny wrote 3 + 1, 2 + 2, 1 + 3 for 4. Has Tiny found them all?",
+  "goal": "We decide: Badr wrote 3 + 1, 2 + 2, 1 + 3 for 4. Has Badr found them all?",
   "steps": [
    "Is 4 + 0 there? No.",
    "3 + 1, 2 + 2, 1 + 3 are there.",
    "Is 0 + 4 there? No.",
-   "So No. Tiny is missing 4 + 0 and 0 + 4."
+   "So No. Badr is missing 4 + 0 and 0 + 4."
   ],
-  "why": "There are 5 bonds to 4, and Tiny has only 3.",
+  "why": "There are 5 bonds to 4, and Badr has only 3.",
   "say": [
    "All means none missing.",
    "4 + 0 is missing.",
    "0 + 4 is missing.",
    "I circle No."
   ],
-  "answer": "No. Tiny is missing 4 + 0 = 4 and 0 + 4 = 4."
+  "answer": "No. Badr is missing 4 + 0 = 4 and 0 + 4 = 4."
  }
 }

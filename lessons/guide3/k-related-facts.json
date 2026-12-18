@@ -19,5 +19,5 @@
   {"n": 17, "say": "Show me what you learned today.", "ask": "Is each fact true or false?", "look_for": {"right": "True · True · False", "mistake": "Circles True for 6 − 8 = 2."}},
   {"n": 18, "say": "Let's write 2 facts.", "ask": "What are the 2 facts?", "look_for": {"right": "8 + 10 = 18, 18 − 10 = 8", "mistake": "Writes 18 + 8: adds the whole as a part."}},
   {"n": 19, "say": "Let's circle all the facts that match.", "ask": "Which ones match?", "look_for": {"right": "10 + 7 = 17, 17 − 7 = 10, 7 + 10 = 17", "mistake": "Circles 7 − 17 = 10: does not start with the whole."}},
-  {"n": 20, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "No. The whole comes first: 13 − 4 = 9.", "mistake": "Circles Yes: thinks order does not matter in take-away."}}
+  {"n": 20, "say": "Let's check Saad.", "ask": "Is Saad right?", "look_for": {"right": "No. The whole comes first: 13 − 4 = 9.", "mistake": "Circles Yes: thinks order does not matter in take-away."}}
  ]}

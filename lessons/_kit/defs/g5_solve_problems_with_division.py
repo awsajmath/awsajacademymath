@@ -47,7 +47,7 @@ L = dict(
     wedo=[
         dict(prompt="Use a part-whole model: 780 ÷ 6.", svg=pw(780, [None, None]),
              work=frs("{B} ÷ 6 = {B}", "{B} ÷ 6 = {B}", "780 ÷ 6 = {B}"), a="600 ÷ 6 = 100; 180 ÷ 6 = 30; 130"),
-        dict(prompt="Tiny says: “To divide by 6, divide by 2, then by 2, then by 2.” Is Tiny correct? Explain.",
+        dict(prompt="Rashid says: “To divide by 6, divide by 2, then by 2, then by 2.” Is Rashid correct? Explain.",
              work=yes_no() + fr("2 × 2 × 2 = {B}") + lines(1), a="No. 2 × 2 × 2 = 8, so that divides by 8. Divide by 2, then by 3."),
         dict(prompt="68,000 ÷ 20 = ? Circle the answer.", work=mc(["340", "3,400", "34,000", "1,360,000"]), a="b) 3,400"),
     ],
@@ -92,7 +92,7 @@ L["guide"] = guide(
            "Remainders in stories: buses round up, full boxes round down."],
     ido_watch=["<b>Partitions 560 as 500 + 60:</b> “Does 500 divide by 4 easily? Find parts that do.”", "<b>Answers 3 buses:</b> “Where do the 10 extra people sit?”"],
     talk="Partner A says: “I partition 780 into 600 and 180.” Partner B says: “Both divide by 6.” Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “2 × 2 × 2 = ? That divides by 8, not 6.”", "<b>Circles 34,000:</b> “68 ÷ 2 = 34. How many thousands? Then ÷ 10.”"],
+    wedo_watch=["<b>Agrees with Rashid:</b> “2 × 2 × 2 = ? That divides by 8, not 6.”", "<b>Circles 34,000:</b> “68 ÷ 2 = 34. How many thousands? Then ÷ 10.”"],
     stuck="Give the parts: write 600 and 180 under 780. The student only divides each part.",
     indep="Check every student's first ★ problem within 2 minutes. Part-whole mats and multiplication charts on the tables.",
     skip="Protect: the part-whole problems (★). Leave the ★★★ story problems if needed.",
@@ -135,9 +135,9 @@ attach(L, {
     "wedo": [
         N("In this problem we choose the parts.", "600 and 180 both divide by 6: 100 + 30 = 130.", ["Choose 600 (6 × 100).", "The rest: 180.", "600 ÷ 6, 180 ÷ 6.", "Add: 130."],
           "Partners choose the parts together.", "Give the first part: 600.", "Choosing 700 + 80. Response: “Does 700 divide by 6 easily?”", tools=[PW_T(780, [600, 180])]),
-        N("In this problem we check Tiny.", "÷ 2, ÷ 2, ÷ 2 is ÷ 8 because 2 × 2 × 2 = 8. For ÷ 6 we need 2 × 3.",
+        N("In this problem we check Rashid.", "÷ 2, ÷ 2, ÷ 2 is ÷ 8 because 2 × 2 × 2 = 8. For ÷ 6 we need 2 × 3.",
           ["2 × 2 × 2 = 8.", "8 is not 6.", "Circle No. Say: ÷ 2, then ÷ 3."], "Frame: “I disagree because ___.”", "Try it on 48: 48 ÷ 2 ÷ 2 ÷ 2 = 6, not 8.",
-          "Agreeing with Tiny. Response: “What is 2 × 2 × 2?”", tools=[{"k": "multchart", "col": 2}]),
+          "Agreeing with Rashid. Response: “What is 2 × 2 × 2?”", tools=[{"k": "multchart", "col": 2}]),
         N("In this problem we use a fact.", "68,000 ÷ 20: 68 thousands ÷ 2 = 34 thousands = 34,000; then ÷ 10 = 3,400.", ["68 ÷ 2 = 34.", "68,000 ÷ 2 = 34,000.", "÷ 10: 3,400.", "Circle b)."],
           "Frame: “68,000 ÷ 20 = ___.”", "Place value chart.", "Circling 34,000. Response: “We still need ÷ 10.”", tools=[{"k": "pvchart", "digits": 3400}]),
     ],
@@ -271,7 +271,7 @@ _sb(L, {
     ],
     "wedo": [
         [{"k": "barmodel", "mode": "partwhole", "whole": 780, "parts": [600, 180]}, {"k": "partwhole", "whole": 780, "parts": [600, 180]}, {"k": "equalgroups", "groups": 6, "each": 130, "total": 780}],
-        [{"k": "barbuilder", "story": "Tiny says: “To divide by 6, divide by 2, then by 2, then by 2.” Is Tiny correct? Explain.", "target": {"mode": "share", "total": 48, "groups": 6, "each": 8, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 48, "groups": 6, "each": 8}, {"k": "equalgroups", "groups": 6, "each": 8, "total": 48}],
+        [{"k": "barbuilder", "story": "Rashid says: “To divide by 6, divide by 2, then by 2, then by 2.” Is Rashid correct? Explain.", "target": {"mode": "share", "total": 48, "groups": 6, "each": 8, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 48, "groups": 6, "each": 8}, {"k": "equalgroups", "groups": 6, "each": 8, "total": 48}],
         [{"k": "column", "op": "÷", "a": "68,000", "b": "20", "mode": "steps"}, {"k": "pvchart", "digits": 3400}, {"k": "base10", "a": 3400, "op": "show"}],
     ],
     "youdo": [

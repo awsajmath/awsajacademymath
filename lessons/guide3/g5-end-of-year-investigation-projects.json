@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Find the biggest number in the table.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Dalal right?",
    "look_for": {
     "right": "False. Football has the most: 12 students.",
     "mistake": "Agreeing because swimming sounds popular."

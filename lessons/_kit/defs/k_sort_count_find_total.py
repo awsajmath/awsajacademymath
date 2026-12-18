@@ -180,7 +180,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we find the group with fewer.", steps=["Count the cars: 4.", "Count the bears: 6.", "4 is fewer than 6.", "Circle cars."],
         tools=[{"k": "counters", "n": 6}], point="Compare the groups.", say="“Which group has fewer?”", student="“There are fewer cars.”", ell="Gesture: small hands for fewer.",
         tier2="Line up cars and bears one to one.", watch="Circling bears (more). Response: “Fewer means not as many.”"),
-    _gd(intro="In this problem we check how Tiny sorted.", steps=["Say the name of each thing in the apples hoop.", "Find the ball.", "Circle the ball."],
+    _gd(intro="In this problem we check how Bilal sorted.", steps=["Say the name of each thing in the apples hoop.", "Find the ball.", "Circle the ball."],
         point="Check a sort.", say="“Is every one an apple?”", student="“The ball is in the wrong group.”", ell="Frame: “The ___ is in the wrong group.”",
         tier2="Forced choice: point to the ball or an apple.", watch="Circling an apple. Response: “Say its name. Is it an apple?”"),
 ]): p["guide"] = g

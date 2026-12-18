@@ -202,7 +202,7 @@
   {
    "n": 23,
    "say": "Let's compare 2 number sentences.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Laith right?",
    "look_for": {
     "right": "True. Both make 20.",
     "mistake": "Circles False: thinks more groups make more."

@@ -103,7 +103,7 @@
   "answer": "6.97 rounds to 7."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that 5.2 rounds down to 4?",
+  "goal": "We decide: is Saad right that 5.2 rounds down to 4?",
   "steps": [
    "5.2 is between 5 and 6.",
    "Mark halfway: 5.5. 5.2 is before halfway.",

@@ -42,7 +42,7 @@ def colpic(a, b, op="+", answer=False, blanks=True, ex=False, cw=56, rh=64, fs=4
     answer: show the answer digits. blanks: an empty box in every answer column (students write in). ex: show the
     exchanges (addition: small blue digits under the answer row; subtraction: the top digit crossed out in red with
     its new value small above it). shift / shown / title (picture fixes G4): someone's wrong working: b moved `shift`
-    columns to the left, `shown` printed in red as their answer, and a title ("Tiny's work") above the columns."""
+    columns to the left, `shown` printed in red as their answer, and a title ("Fatima's work") above the columns."""
     t = a + b if op == "+" else a - b
     n = max(len(str(a)), len(str(b)) + shift, len(str(t)), len(str(shown or "")))
     keys = KEYS[-n:]
@@ -146,9 +146,9 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Add. Use the columns.", svg=colpic(8113, 3926), a="12,039"),
-        dict(prompt="Tiny says 17,654 + 2,935 = 47,004. Circle True or False. Explain.",
-             svg=colpic(17654, 2935, shift=1, shown=47004, blanks=False, title="Tiny's work"),
-             work=TF + fr("The sum is {B}"), a="False. Tiny did not line up the digits. 17,654 + 2,935 = 20,589."),
+        dict(prompt="Fatima says 17,654 + 2,935 = 47,004. Circle True or False. Explain.",
+             svg=colpic(17654, 2935, shift=1, shown=47004, blanks=False, title="Fatima's work"),
+             work=TF + fr("The sum is {B}"), a="False. Fatima did not line up the digits. 17,654 + 2,935 = 20,589."),
         dict(prompt="5,368 + ___ = 10,000. Which number is missing? Circle it.", work=mc(["4,632", "5,632", "4,742", "5,742"]),
              a="a) 4,632"),
         dict(prompt="At a match there are 53,640 home fans and 12,930 away fans. Find how many fans there are in total.",
@@ -197,7 +197,7 @@ L["guide"] = guide(
            "Model with counters first, then fade to the columns only."],
     ido_watch=["<b>Digits not lined up:</b> “Ones under ones. Use the headings.”", "<b>Exchange forgotten:</b> “You exchanged 1. Add it in.”"],
     talk="Partner A says each column (“5 ones add 7 ones is 12 ones”). Partner B writes it and checks the exchange.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Is the 2 in 2,935 a ten thousand? Line up the ones.”", "<b>Picks 5,632:</b> “Add it back. Do you get 10,000?”"],
+    wedo_watch=["<b>Agrees with Fatima:</b> “Is the 2 in 2,935 a ten thousand? Line up the ones.”", "<b>Picks 5,632:</b> “Add it back. Do you get 10,000?”"],
     stuck="Forced choice: “12 ones: do we exchange, yes or no?” Then point to where the 1 goes.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Word problems have a grid to work on.",
     skip="Protect: line up, smallest first, exchange, record it. Leave the 3-match problem (★★★) until the method is secure.",
@@ -242,8 +242,8 @@ attach(L, {
         N("In this problem we add 8,113 and 3,926.", "Ones 9. Tens 1 + 2 = 3. Hundreds 1 + 9 = 10: write 0, exchange 1. Thousands 8 + 3 + 1 = 12: 12,039.",
           ["Ones: 9.", "Tens: 3.", "Hundreds: 10, write 0, exchange.", "Thousands: 12."], "Frame: “10 hundreds is 1 thousand, so I exchange.”",
           "Counters for the hundreds column.", "Writing 11,039. Response: “Did you add the exchanged 1?”", tools=[COL(8113, 3926)]),
-        N("In this problem we check Tiny's answer.", "Tiny put the 2 of 2,935 under the ten thousands. Lined up, the answer is 20,589.",
-          ["Line up the ones.", "Add: 20,589.", "Circle False."], "Frame: “Tiny is wrong because ___.”", "Write both numbers in headed columns.",
+        N("In this problem we check Fatima's answer.", "Fatima put the 2 of 2,935 under the ten thousands. Lined up, the answer is 20,589.",
+          ["Line up the ones.", "Add: 20,589.", "Circle False."], "Frame: “Fatima is wrong because ___.”", "Write both numbers in headed columns.",
           "Circling True. Response: “Is 2,935 more than 20,000?”", tools=[COL(17654, 2935)]),
         N("In this problem we find the missing part of 10,000.", "Count on: 5,368 + 2 = 5,370, + 30 = 5,400, + 600 = 6,000, + 4,000 = 10,000. 4,632.",
           ["Count on to the next 10, 100, 1,000.", "Add the jumps: 4,632.", "Check by adding."], "Frame: “5,368 + ___ = 10,000.”",
@@ -347,7 +347,7 @@ _add_support(L, {
     "ido": [_ca(26584, 13201), _ca(25367, 14448), _ca(324846, 12475)],
     "wedo": [
         _ca(8113, 3926),
-        _ca(17654, 2935, "Tiny's way puts the 2 thousands under the ten thousands: compare the 2 drawings."),
+        _ca(17654, 2935, "Fatima's way puts the 2 thousands under the ten thousands: compare the 2 drawings."),
         _sup(["Build 5,368 with counters.", "Add counters to make full columns: 2 ones, 3 tens, 6 hundreds, 4 thousands.", "Count what you added: 4,632."],
              ["Number line: 5,368 jump 2, 30, 600, 4,000 to 10,000.", "Add the jumps: 4,632."], "“Count on to 10,000. The jumps make the missing part.”",
              [{"k": "numberline", "from": 5000, "to": 10000, "step": 1000, "open": True, "jumps": [[5368, 5370, "+ 2"], [5370, 5400, "+ 30"], [5400, 6000, "+ 600"], [6000, 10000, "+ 4,000"]]},

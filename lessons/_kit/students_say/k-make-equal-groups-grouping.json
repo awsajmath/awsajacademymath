@@ -12,7 +12,7 @@
   "7d085112eb": "I keep the groups / the *same size*: 2. | 2, 4, 6, 8. / There are [4] groups of 2. / [8] in all.",
   "292202bd4f": "3 and 3 make 6. / Each group has *3*. | There are [2] groups of 3.",
   "0643abdc65": "4 and 4 make 8. / Each group has *4*. | There are [2] groups of 4.",
-  "283d548121": "Each ring has *2*. / I count the rings. | There are [6] groups of 2. / It is [true].",
+  "ac260bf4c1": "Each ring has *2*. / I count the rings. | There are [6] groups of 2. / It is [true].",
   "30dec14032": "Each group has *5*. / 5, 10, 15, 20. | There are [4] groups of 5.",
   "00446b0f2c": "Each group has *2*. / 2, 4, 6. | There are [3] groups of 2.",
   "50ae57c027": "I count the *rings*. | There are [3] groups of 3.",
@@ -22,7 +22,7 @@
   "b49da8d756": "Each group has *3*. / 3, 6, 9, 12. | There are [4] groups of 3.",
   "c4105abbec": "Each group has *2*. / 2, 4, 6, 8, 10. | There are [5] groups. / I circle [b].",
   "1ad7cd3a78": "Each group has *10*. / Each row is 10. | There are [2] groups of 10.",
-  "44109f82f9": "Each group has *2*. / 2, 4, 6, 8. | There are [4] groups of 2. / It is [true].",
+  "f81b41796c": "Each group has *2*. / 2, 4, 6, 8. | There are [4] groups of 2. / It is [true].",
   "8b13ba27d2": "Each group has *10*. / 10, 20, 30. | There are [3] groups of 10."
  }
 }

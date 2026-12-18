@@ -251,12 +251,12 @@
   "note": "The card says 'Draw lines', but 1 line is enough to make 2 parts that are not equal."
  },
  "youdo-7": {
-  "goal": "We decide: is Tiny right that the groups are unequal because they look different?",
+  "goal": "We decide: is Ahmed right that the groups are unequal because they look different?",
   "steps": [
    "Count the first group: 4.",
    "Count the second group: 4.",
    "Same number, so the groups are equal.",
-   "So Tiny is not right. Circle No."
+   "So Ahmed is not right. Circle No."
   ],
   "why": "Each group has 4, so the groups are equal even though they look different.",
   "say": [
@@ -264,7 +264,7 @@
    "Each group has 4.",
    "I circle No."
   ],
-  "answer": "Tiny is not right: each group has 4, so the groups are equal."
+  "answer": "Ahmed is not right: each group has 4, so the groups are equal."
  },
  "warm-0": {
   "goal": "We find: 9 + 4 = ?",

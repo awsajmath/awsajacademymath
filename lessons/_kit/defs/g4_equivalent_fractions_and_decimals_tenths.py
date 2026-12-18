@@ -69,7 +69,7 @@ L = dict(
         dict(stars=3, work=True, multistep=True,
              prompt="A ribbon is 1 meter long. Sara cuts it into 10 equal pieces. She uses 3 pieces. How much ribbon is left? Write it as a fraction and as a decimal.",
              a="10 − 3 = 7 pieces. 7/10 m = 0.7 m."),
-        dict(stars=3, prompt="Tiny counts: “0.8, 0.9, 0.10.” Is Tiny right? Explain.", svg=svg.speech("Tiny", "0.8, 0.9, 0.10", 230),
+        dict(stars=3, prompt="Laith counts: “0.8, 0.9, 0.10.” Is Laith right? Explain.", svg=svg.speech("Laith", "0.8, 0.9, 0.10", 230),
              work=yes_no() + lines(1), a="No. 10 tenths make 1 whole, so after 0.9 comes 1. 0.10 is 1 tenth."),
     ],
     exit=[
@@ -98,7 +98,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>0.9, 0.10:</b> “10 tenths make 1 whole: 0.9, 1.”</li></ul>
 <h4>If stuck</h4><p>Go back to the bar: count the shaded parts aloud.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction bars and a 0 to 1 number line on every desk. The ribbon problem has grid paper.</p>
-<h4>Skip if overloaded</h4><p>Protect: fraction to decimal and back within 1. Leave the ribbon and Tiny (★★★) until within 1 is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: fraction to decimal and back within 1. Leave the ribbon and Laith (★★★) until within 1 is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/10 = 0.3: fraction to decimal for tenths.</li><li>2 7/10 = 2.7: a mixed number beyond 1.</li></ul>
 <h4>Show call</h4><p>Show Hamad's hundred square with 6 squares shaded. “He says this is 0.6. What mistake has he made?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -183,10 +183,10 @@ for p, g in zip(L["youdo"], [
         tell="“Find what is left first. Then write it 2 ways.”", ell="Pre-teach “ribbon”, “meter”, “pieces”. Frame: “___ pieces are left.”",
         tier2="A paper strip folded into 10; tear off 3.", watch="Writing 3/10 (what she used). Response: “The question asks what is left.”",
         tools=[dict(FB, shaded=7)]),
-    _gd(intro="In this problem we check Tiny's count and explain.", point="★★★ After 0.9 comes 1: 10 tenths make 1 whole. 0.10 is only 1 tenth.",
-        steps="1. Count in tenths on a number line. 2. See what comes after 0.9. 3. Write why Tiny is not right.",
-        tell="“Look at the number line. What comes after 0.9?”", ell="Frame: “Tiny is not right because ___.”", tier2="Number line 0 to 2 in tenths.",
-        watch="Agreeing with Tiny. Response: “Is 0.10 bigger than 0.9? Put both on the line.”", reveals="Knows 10 tenths = 1 whole.", tools=[NL(0, 2)]),
+    _gd(intro="In this problem we check Laith's count and explain.", point="★★★ After 0.9 comes 1: 10 tenths make 1 whole. 0.10 is only 1 tenth.",
+        steps="1. Count in tenths on a number line. 2. See what comes after 0.9. 3. Write why Laith is not right.",
+        tell="“Look at the number line. What comes after 0.9?”", ell="Frame: “Laith is not right because ___.”", tier2="Number line 0 to 2 in tenths.",
+        watch="Agreeing with Laith. Response: “Is 0.10 bigger than 0.9? Put both on the line.”", reveals="Knows 10 tenths = 1 whole.", tools=[NL(0, 2)]),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(intro="In this problem we write a fraction as a decimal.", point="3/10 = 0.3.", reveals="Converts a tenths fraction to a decimal.",
@@ -195,9 +195,9 @@ for p, g in zip(L["exit"], [
         tools=[dict(FB, shaded=27, bars=3), {"k": "pvchart", "cols": ["O", "t"], "digits": "2.7"}],
         ell="Read it aloud. Point to the box.", tier2="Allow 2 fraction bars.", watch="Writing 0.27 or 27.0. Note it; reteach the whole before the point."),
 ]): p["guide"] = g
-L["ido"].pop(1)  # the tenths number line is practised in You Do 4 (arrows) and You Do 8 (Tiny's count); keeps 5 pages
+L["ido"].pop(1)  # the tenths number line is practised in You Do 4 (arrows) and You Do 8 (Laith's count); keeps 5 pages
 L["youdo"].pop(2)  # decimal to fraction (0.4, 0.8) is We Do 2 (0.6 = 6 tenths) and You Do 5 (circle all equal to 0.7)
-L["wedo"].pop(3)  # counting in tenths across 1 is You Do 8 (Tiny: 0.8, 0.9, 0.10) and the Learn talk
+L["wedo"].pop(3)  # counting in tenths across 1 is You Do 8 (Laith: 0.8, 0.9, 0.10) and the Learn talk
 L["wedo"].pop(2)  # Hamad's hundred square (0.06 is not 0.6) is the exit Show call; keeps the sheet at 5 pages
 big_boxes(L)
 finish(L)

@@ -175,9 +175,9 @@
   {
    "n": 20,
    "say": "Check each partial product.",
-   "ask": "What is Tiny's mistake?",
+   "ask": "What is Majid's mistake?",
    "look_for": {
-    "right": "Tiny forgot to exchange: 36 × 4 = 144, not 124. 144 + 720 = 864",
+    "right": "Majid forgot to exchange: 36 × 4 = 144, not 124. 144 + 720 = 864",
     "mistake": "Says the mistake is in 720: does not check 36 × 4."
    }
   },

@@ -25,6 +25,6 @@
   "596daed703": "+ 100 or − 100 changes / only the *hundreds digit*. | 4,150 + 100 = [4,250]. / 4,150 − 100 = [4,050].",
   "2241502879": "I check *each one* / in my head. / I keep the place value. | 5,000 − 999 = 4,001: [true]. / 4,826 + 300 = [5,126]: [false]. / 8,240 − 100 + 2: [true].",
   "f96f35cdb6": "*Ones under ones*, / start with the ones. / 4 − 8: I exchange 1 ten. | 14 − 8 = [6]. / 6,254 − 2,138 = [4,116].",
-  "c4a3fe41a4": "− 1,000 takes *1 too many*, / so I add 1 back. | 5,241 − 999 = [4,242]. / Tiny is [not right]."
+  "d40625c232": "− 1,000 takes *1 too many*, / so I add 1 back. | 5,241 − 999 = [4,242]. / Luay is [not right]."
  }
 }

@@ -23,6 +23,6 @@
   {"n": 21, "say": "Compare the tens first.", "ask": "Which is more, 35 dh or 53 dh?", "look_for": {"right": "<", "mistake": "Writes >, looking at the 5 in 35 first."}},
   {"n": 22, "say": "Count A and B, then pick the sign.", "ask": "How much is in each one?", "look_for": {"right": "= (50 dh and 50 dh)", "mistake": "Writes > because A has more coins."}},
   {"n": 23, "say": "Read all 4 answers first.", "ask": "Which has the most riyals?", "look_for": {"right": "d) QR 5 and 20 dh", "mistake": "Picks c) because 50 dh is the biggest number."}},
-  {"n": 24, "say": "Count the value, not the coins.", "ask": "How much is in B?", "look_for": {"right": "No: A is 20 dh, B is 35 dh", "mistake": "Agrees with Tiny because A has more coins."}},
+  {"n": 24, "say": "Count the value, not the coins.", "ask": "How much is in B?", "look_for": {"right": "No: A is 20 dh, B is 35 dh", "mistake": "Agrees with Badr because A has more coins."}},
   {"n": 25, "say": "A riyal is worth more than a dirham.", "ask": "Which is more, QR 3 or 30 dh?", "look_for": {"right": "Ali (a riyal is worth more than a dirham)", "mistake": "Picks Sara because 30 is bigger than 3."}}
  ]}

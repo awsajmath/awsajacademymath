@@ -101,21 +101,21 @@
   "answer": "The missing numbers are 33, 30, 27, 24, 21 and 18."
  },
  "wedo-3": {
-  "goal": "We find: the number Tiny misses in the 3s count.",
+  "goal": "We find: the number Dalal misses in the 3s count.",
   "steps": [
    "Count in 3s. Touch each colored number.",
    "3, 6, 9, 12, 15 are colored.",
    "15 + 3 = 18. 18 is not colored.",
-   "So Tiny misses 18."
+   "So Dalal misses 18."
   ],
   "why": "18 is in the 3s count, but it is not colored.",
   "say": [
    "Count in 3s.",
    "Each 3s number is colored.",
    "12, 15, 18.",
-   "Tiny misses 18."
+   "Dalal misses 18."
   ],
-  "answer": "Tiny misses 18."
+  "answer": "Dalal misses 18."
  },
  "wedo-4": {
   "goal": "We find: the wrong number in Rami's count in 3s.",

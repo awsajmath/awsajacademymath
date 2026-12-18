@@ -85,10 +85,10 @@
   {
    "n": 10,
    "say": "6 is 2 times 3, not 3 plus 3.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Dalal right?",
    "look_for": {
     "right": "No. 252 ÷ 6 = 42",
-    "mistake": "Agrees with Tiny: splits 6 as 3 + 3."
+    "mistake": "Agrees with Dalal: splits 6 as 3 + 3."
    }
   },
   {

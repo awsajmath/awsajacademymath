@@ -65,7 +65,7 @@ L = dict(
         dict(stars=2, prompt="Order the capacities from smallest to largest.", work=big("bucket · spoon · cup") + fr("{B}, {B}, {B}"), a="spoon, cup, bucket"),
         dict(stars=3, prompt="A bottle holds 1 L. Sara pours 3 glasses of 200 mL. How much water is left in the bottle?",
              work=frs("3 × 200 = {B} mL", "1,000 − {B} = {B} mL"), a="600 mL; 400 mL", multistep=True),
-        dict(stars=3, prompt="A jug is half full with 200 mL inside. Tiny says: “The capacity is 200 mL.” Explain why Tiny is wrong.",
+        dict(stars=3, prompt="A jug is half full with 200 mL inside. Jaber says: “The capacity is 200 mL.” Explain why Jaber is wrong.",
              work=fr(SP.join(["Volume: {B} mL", "Capacity: {B} mL"])), a="200 mL is the volume. The capacity is about 400 mL.", multistep=True),
     ],
     exit=[
@@ -155,9 +155,9 @@ attach(L, {
           "Pre-teach “pours”, “left”. Frame: “___ mL is left.”", "A bar model of 1,000 mL.", "Writing 1 − 600. Response: “Change 1 L to mL.”",
           tell="“2 steps: multiply, then subtract.”", reveals="Uses L and mL in a 2-step story. Skip if overloaded.",
           tools=[{"k": "barmodel", "mode": "partwhole", "whole": 1000, "parts": [600, "?"], "unit": "mL"}]),
-        N("In this problem we explain Tiny's mistake.", "200 mL is the volume inside now. Half full, so full is about 400 mL.",
+        N("In this problem we explain Jaber's mistake.", "200 mL is the volume inside now. Half full, so full is about 400 mL.",
           ["Inside now: 200 mL (volume).", "Half full: double it.", "Capacity: about 400 mL."], "Frame: “200 mL is the ___. The capacity is ___.”",
-          "Real jug and water.", "Agreeing with Tiny. Response: “Is the jug full?”", tell="“Volume or capacity?”", reveals="Tells volume from capacity. Skip if overloaded.",
+          "Real jug and water.", "Agreeing with Jaber. Response: “Is the jug full?”", tell="“Volume or capacity?”", reveals="Tells volume from capacity. Skip if overloaded.",
           tools=[JUG_T(200, 400, 50)]),
     ],
     "exit": [

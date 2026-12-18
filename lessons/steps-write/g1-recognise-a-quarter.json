@@ -311,20 +311,20 @@
   "answer": "The whole is 4 of the squares: a big square (2 by 2) or a long rectangle (4 in a row)."
  },
  "youdo-7": {
-  "goal": "We decide: is Tiny right that this shows 1 fourth because it has 4 parts?",
+  "goal": "We decide: is Laith right that this shows 1 fourth because it has 4 parts?",
   "steps": [
    "Count the parts: 4.",
    "Are they the same size? No.",
    "A fourth needs 4 equal parts, not just 4 parts.",
-   "So Tiny is not right. Circle No and \"not equal\"."
+   "So Laith is not right. Circle No and \"not equal\"."
   ],
   "why": "The 4 parts are not the same size, so 1 part is not 1 fourth.",
   "say": [
    "A fourth needs 4 equal parts.",
    "The parts are not equal.",
-   "Tiny is not right."
+   "Laith is not right."
   ],
-  "answer": "Tiny is not right: the parts are not equal."
+  "answer": "Laith is not right: the parts are not equal."
  },
  "warm-0": {
   "goal": "We find: 8 + 8 = ?",

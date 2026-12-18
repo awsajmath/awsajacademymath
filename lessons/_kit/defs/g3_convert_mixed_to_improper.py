@@ -111,7 +111,7 @@ L = dict(
         dict(stars=2, prompt="Complete. What do you notice?",
              svg=col(xeq([M(4, 2, 3), "=", (14, 3)], fs=30), row(xeq([M(5, 2, 3), "=", (None, 3)], fs=30), xeq([M(6, 2, 3), "=", (None, 3)], fs=30), gap=40), gap=4),
              work=f'<p class="frame">The numerator goes up by {BOX}</p>', a="17/3, 20/3. 1 more whole adds 3 thirds: up by 3."),
-        dict(stars=3, prompt="Tiny knows this fact. Use it to convert.", svg=bubble("Tiny", [M(4, 5, 8), "=", (37, 8)], fs=30),
+        dict(stars=3, prompt="Dhiyab knows this fact. Use it to convert.", svg=bubble("Dhiyab", [M(4, 5, 8), "=", (37, 8)], fs=30),
              work=f'{row(xeq([M(4, 4, 8), "=", (None, 8)], fs=32, write=True), xeq([M(5, 5, 8), "=", (None, 8)], fs=32, write=True), gap=40)}',
              a="4 4/8 = 36/8 (1 less eighth). 5 5/8 = 45/8 (1 more whole = 8 more eighths)."),
         dict(stars=3, prompt="Find a missing improper fraction. Convert both mixed numbers first.",
@@ -149,7 +149,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Talal (2 + 1 = 3/3):</b> “Each whole is 3 thirds.”</li><li><b>Ahmed (2 × 3 = 6/3):</b> “You found the wholes. Now add the extra part.”</li><li><b>Number line:</b> “Count the jumps, not the marks.”</li></ul>
 <h4>If stuck</h4><p>Smaller numbers first (1 1/4), times table square on the table.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Fraction strips, a 0 to 4 number line and a times table square on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: count parts in the wholes, add the fractional part, say the stem. Leave the ★★★ problems (Tiny, missing number) until the bar method is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: count parts in the wholes, add the fractional part, say the stem. Leave the ★★★ problems (Dhiyab, missing number) until the bar method is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>2 3/5 = 10/5 + 3/5 = 13/5. Shows: wholes → parts, then add.</li><li>Talal, 3 1/4 = 5/4: No, 13/4. Shows: can justify the correct conversion.</li></ul>
 <h4>Show call</h4><p>Talal (3 + 2 = 5/4) and Ahmed (3 × 2 = 6/4) for 3 1/4: “What did each get wrong? What is correct?” (13/4.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -243,7 +243,7 @@ for p, g in zip(L["youdo"], [
         watch="Thinking it goes up by 1. Response: “1 more WHOLE, not 1 more part. A whole is 3 thirds.”"),
     _gd(point="★★★ Use a known fact: 1 less part = 1 less; 1 more whole = 8 more.", student="“4 4/8 is 1 eighth less: 36/8. 5 5/8 is 1 whole more: 45/8.”",
         steps="1. 4 4/8 has 1 eighth less than 4 5/8: 37 − 1 = 36. 2. 5 5/8 has 1 whole more: 37 + 8 = 45.",
-        tell="“Compare with Tiny's number. What is different?”",
+        tell="“Compare with Dhiyab's number. What is different?”",
         ell="Frame: “It is 1 ___ less, so ___.”", tier2="Work it out with × then +, then compare with 37/8.",
         watch="Adding 1 for 1 more whole (38/8). Response: “1 whole is 8 eighths. Add 8.”",
         reveals="Understands what each part of the mixed number is worth."),

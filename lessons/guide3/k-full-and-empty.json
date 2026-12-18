@@ -12,7 +12,7 @@
   {"n": 10, "say": "Look at the water in the glass.", "ask": "Is it nearly empty or nearly full?", "look_for": {"right": "nearly full", "mistake": "Circles nearly empty: mixes up the 2 words."}},
   {"n": 11, "say": "Let's compare a cup and a jug.", "ask": "Which can hold more?", "look_for": {"right": "B (the jug)", "mistake": "Circles A, the cup: mixes up more and less."}},
   {"n": 12, "say": "Look at the water in the glass.", "ask": "Which words tell about the water?", "look_for": {"right": "nearly empty", "mistake": "Circles empty: sees a little water as no water."}},
-  {"n": 13, "say": "Tiny thinks different glasses cannot both be nearly full.", "ask": "Is Tiny right?", "look_for": {"right": "False. Both are close to the top: both are nearly full.", "mistake": "Circles True: thinks different glasses cannot match."}},
+  {"n": 13, "say": "Faisal thinks different glasses cannot both be nearly full.", "ask": "Is Faisal right?", "look_for": {"right": "False. Both are close to the top: both are nearly full.", "mistake": "Circles True: thinks different glasses cannot match."}},
   {"n": 14, "say": "Let's draw nearly full.", "ask": "Where does the water go up to?", "look_for": {"right": "water close to the top, not to the top", "mistake": "Draws water to the top: that is full, not nearly full."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "Which can hold more?", "look_for": {"right": "A (the bucket)", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "Is it empty or full?", "look_for": {"right": "empty", "mistake": "Guesses without looking at the picture."}},

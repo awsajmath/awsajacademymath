@@ -24,6 +24,6 @@
   {"n": 22, "say": "Think about how heavy a pencil is.", "ask": "Which unit fits a pencil?", "look_for": {"right": "g", "mistake": "Circles kg: thinks 5 is small, so any unit fits."}},
   {"n": 23, "say": "5 intervals share 1,000 g.", "ask": "What is each interval worth?", "look_for": {"right": "200 g", "mistake": "Writes 100: thinks every interval is 100 g, not 1,000 ÷ 5."}},
   {"n": 24, "say": "There are 5 intervals, so find what each one is worth first.", "ask": "What is the mass?", "look_for": {"right": "2 kg 600 g", "mistake": "Writes 2 kg 300 g: counts each interval as 100 g, not 200 g."}},
-  {"n": 25, "say": "Read the numbers, not how far the arrow goes.", "ask": "Which box is heavier?", "look_for": {"right": "3; 5; B", "mistake": "Agrees with Tiny: looks at how far the arrow turns, not the numbers."}},
+  {"n": 25, "say": "Read the numbers, not how far the arrow goes.", "ask": "Which box is heavier?", "look_for": {"right": "3; 5; B", "mistake": "Agrees with Dana: looks at how far the arrow turns, not the numbers."}},
   {"n": 26, "say": "Change 1 kg to grams, then compare.", "ask": "Which mass is heavier?", "look_for": {"right": "1 kg; 1,000", "mistake": "Circles 900 g: thinks 900 is more than 1."}}
  ]}

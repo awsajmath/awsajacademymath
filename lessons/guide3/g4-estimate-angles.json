@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Name the type first, then check Tiny's estimate.",
-   "ask": "Is Tiny right?",
+   "say": "Name the type first, then check Majid's estimate.",
+   "ask": "Is Majid right?",
    "look_for": {
     "right": "False. The angle is acute: less than 90°. It is about 30°.",
-    "mistake": "Agrees with Tiny: does not compare the angle with 90°."
+    "mistake": "Agrees with Majid: does not compare the angle with 90°."
    }
   },
   {

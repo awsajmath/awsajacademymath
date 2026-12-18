@@ -211,10 +211,10 @@
   {
    "n": 24,
    "say": "The bottom number stays the same when you split.",
-   "ask": "What is Tiny's mistake?",
+   "ask": "What is Hamad's mistake?",
    "look_for": {
     "right": "The denominator stays 10: 4/10 = 1/10 + 3/10",
-    "mistake": "Agrees with Tiny: thinks fifths and tenths are the same size."
+    "mistake": "Agrees with Hamad: thinks fifths and tenths are the same size."
    }
   },
   {

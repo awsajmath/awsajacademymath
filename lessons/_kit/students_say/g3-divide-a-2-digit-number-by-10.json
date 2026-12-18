@@ -15,7 +15,7 @@
   "29726a1aae": "Divide by 10: / *every digit* moves / 1 place right. | 3 tens become [3 ones]. / 5 ones become [5 tenths]. / 35 ÷ 10 = [3.5].",
   "1b23753a71": "*Any number* / can be divided by 10. / The digits move right. | 13 ÷ 10 = [1.3]. / I circle [Disagree].",
   "584be42062": "I split into / tens and ones. / I *divide each part* by 10. | 50 ÷ 10 = [5]. / 6 ÷ 10 = [0.6]. / 5 + 0.6 = [5.6].",
-  "e568241084": "Divide makes it *less*. / The digits move right, / not left. | 37 ÷ 10 = [3.7], / not 370. / I circle [No].",
+  "85bc87d1a0": "Divide makes it *less*. / The digits move right, / not left. | 37 ÷ 10 = [3.7], / not 370. / I circle [No].",
   "8d388aa285": "Divide by 10: / *every digit* moves / 1 place right. | 8 tens ÷ 10 = [8]. / 8 ones ÷ 10 = [0.8].",
   "604886a04f": "Divide by 10: / *every digit* moves / 1 place right. | 2 tens become [2 ones]. / 4 ones become [4 tenths]. / 24 ÷ 10 = [2.4].",
   "204f526bec": "Divide by 10: / *every digit* moves / 1 place right. | 37 ÷ 10 = [3.7]. / 48 ÷ 10 = [4.8]. / 99 ÷ 10 = [9.9].",

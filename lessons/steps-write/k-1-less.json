@@ -162,7 +162,7 @@
   "say": [
    "1 less than 6 is 5.",
    "7 is 1 more.",
-   "Tiny is not right."
+   "Jaber is not right."
   ],
   "answer": "False. 1 less than 6 is 5."
  },
@@ -298,7 +298,7 @@
   "why": "1 take away 1 leaves 0.",
   "say": [
    "1 less than 1 is 0.",
-   "Tiny is right."
+   "Fatima is right."
   ],
   "answer": "True. 1 less than 1 is 0."
  },

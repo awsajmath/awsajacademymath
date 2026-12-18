@@ -11,7 +11,7 @@
   "ba46a4d8bc": "Not enough tens? / I *exchange* 1 hundred / for 10 tens. | The number is / [the same].",
   "32ced28376": "Not enough tens: / I *exchange* 1 hundred. | 6 − 4 = [2]. / 12 − 3 = [9]. / It is [192].",
   "3edcba4b49": "I *check every column*: / ones, then tens. | 537 − 252 = [285]: / [1] exchange. / 531 − 252 = [279]: [2] exchanges.",
-  "ebee19a37c": "I *exchange* 1 hundred: / 6 becomes 5. | 627 − 354 = [273]. / Tiny is [not right].",
+  "aff2ce8f99": "I *exchange* 1 hundred: / 6 becomes 5. | 627 − 354 = [273]. / Tamim is [not right].",
   "b0ec73d1be": "Not enough tens: / I *exchange* 1 hundred. | 4 − 2 = [2]. / 14 − 6 = [8]. / It is [182].",
   "8dd2a4702a": "I check the *ones*, / then the *tens*. | None: [563 − 213]. / A ten: [480]. A hundred: [628]. / Both: [752 − 168].",
   "2c95579b92": "I *exchange* two times: / a ten, then a hundred. | 14 − 7 = [7]. / 12 − 5 = [7]. / 834 − 157 = [677].",

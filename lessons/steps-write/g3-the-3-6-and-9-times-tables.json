@@ -201,15 +201,15 @@
    "Count in 6s: 6, 12, 18.",
    "9 is in the 3s but not in the 6s.",
    "One number that breaks it makes it false.",
-   "So Tiny is wrong. Circle False."
+   "So Tamim is wrong. Circle False."
   ],
   "why": "9 is a multiple of 3 but not a multiple of 6.",
   "say": [
    "9 is in the 3s.",
    "9 is not in the 6s.",
-   "Tiny is wrong."
+   "Tamim is wrong."
   ],
-  "answer": "Tiny is wrong, so we circle False."
+  "answer": "Tamim is wrong, so we circle False."
  },
  "youdo-0": {
   "goal": "We find: 2 × 6 = ? and 2 × 9 = ? (use 2 × 3 = 6)",
@@ -330,13 +330,13 @@
   "answer": "There are 30 muffins left."
  },
  "youdo-7": {
-  "goal": "We decide: why is Tiny wrong about 6 × 8?",
+  "goal": "We decide: why is Esraa wrong about 6 × 8?",
   "steps": [
    "3 × 8 = 24.",
    "6 is double 3, so double 24.",
    "24 + 24 = 48.",
-   "Tiny halved 24. The 6s are double, not half.",
-   "So Tiny is wrong. 6 × 8 = 48, not 12."
+   "Esraa halved 24. The 6s are double, not half.",
+   "So Esraa is wrong. 6 × 8 = 48, not 12."
   ],
   "why": "The 6s are double the 3s, so 6 × 8 is double 24, which is 48.",
   "say": [
@@ -344,7 +344,7 @@
    "Double 24 is 48.",
    "The 6s are double, not half."
   ],
-  "answer": "Tiny is wrong, because 6 × 8 = 48, not 12."
+  "answer": "Esraa is wrong, because 6 × 8 = 48, not 12."
  },
  "exit-0": {
   "goal": "We find: 9 × 6 = ? and 9 × 9 = ? (use 9 × 3 = 27)",

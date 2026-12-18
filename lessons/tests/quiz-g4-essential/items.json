@@ -2519,8 +2519,8 @@
        "ccss": [
         "4.NF.A.1"
        ],
-       "prompt": "Tiny says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tiny right? Explain.",
-       "form_prompt": "Tiny says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tiny right? Explain.",
+       "prompt": "Tamim says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tamim right? Explain.",
+       "form_prompt": "Tamim says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tamim right? Explain.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
@@ -2532,8 +2532,8 @@
        "paper_answer": "No",
        "answer_full": "No. You must multiply or divide, not add. 8/12 = 2/3 but 10/14 = 5/7.",
        "points": 1,
-       "help": "Tiny says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tiny right? Explain.",
-       "read_aloud": "Tiny says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tiny right? Explain.",
+       "help": "Tamim says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tamim right? Explain.",
+       "read_aloud": "Tamim says 8/12 = 10/14 because “I added 2 to the numerator and the denominator.” Is Tamim right? Explain.",
        "model_boxes": false,
        "answer_line": "Yes No",
        "scoring": "auto",

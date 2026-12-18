@@ -14,7 +14,7 @@
   "c49c088089": "The *rule* tells me / what to do / to each input. | 15 − 3 = [12]. / 20 − 3 = [17].",
   "22fcb3c017": "Each output is / *10 more* / than its input. | The rule is [add 10]. / 9 + 10 = [19].",
   "7280787acb": "3 + 4 is 7, not 9. / So I try *multiply*. | 3 × 3 = 9. / The rule is [multiply by 3]. / 6 × 3 = [18].",
-  "412548e65b": "A *rule* must work / for every pair. | 3 + 2 = [5], not 6. / Tiny is [not right]. / The rule is [multiply by 2].",
+  "25aa50c1e9": "A *rule* must work / for every pair. | 3 + 2 = [5], not 6. / Dawood is [not right]. / The rule is [multiply by 2].",
   "9c560caf81": "Each table adds / *4 more* chairs. / Chairs = tables × 4. | 3 × 4 = [12] chairs. / 4 × 4 = [16] chairs.",
   "d217173742": "Each output is / *2 more* than its input. | The rule is [add 2]. / 4 + 2 = [6].",
   "12e0404723": "The *rule* is add 5. / I add 5 / to each input. | 6 + 5 = [11]. / 8 + 5 = [13].",

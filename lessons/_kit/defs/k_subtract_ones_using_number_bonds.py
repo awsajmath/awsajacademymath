@@ -56,7 +56,7 @@ L = dict(
     wedo=[
         dict(prompt="Complete.", svg=TWO(17, 2), work=S(7, 2) + S(17, 2), a="5. 15."),
         dict(prompt="Use the fact. Complete.", svg=TWO(19, 4), work=fr(f"I know 9 {M} 4 = 5.") + S(19, 4), a="15"),
-        dict(prompt=f"Tiny says: “19 {M} 8 = 1.” Circle True or False.", svg=TWO(19, 8), work=TF, a="False. 9 − 8 = 1, so 19 − 8 = 11."),
+        dict(prompt=f"Khawla says: “19 {M} 8 = 1.” Circle True or False.", svg=TWO(19, 8), work=TF, a="False. 9 − 8 = 1, so 19 − 8 = 11."),
         dict(prompt="Complete.", work=S(6, 4) + S(16, 4), a="2. 12."),
     ],
     youdo=[
@@ -92,7 +92,7 @@ L["guide"] = guide(
            "Compare: “What is the same? What is different?”", "Say: “I know 8 − 3 = 5, so 18 − 3 = 15.”"],
     ido_watch=["<b>Counts back from 18 in ones</b>: “Use the fact. What is 8 − 3?”", "<b>Crosses out counters in the full ten</b>: “The ten stays. Take from the ones.”"],
     talk="Partner A says a ones fact (“9 − 4 = 5”). Partner B says the teen fact (“19 − 4 = 15”). Swap.",
-    wedo_watch=["<b>Agrees with Tiny (19 − 8 = 1)</b>: “Where is the ten? It is still there: 11.”", "<b>Writes 5 for 17 − 2</b>: “Add back the ten: 15.”"],
+    wedo_watch=["<b>Agrees with Khawla (19 − 8 = 1)</b>: “Where is the ten? It is still there: 11.”", "<b>Writes 5 for 17 − 2</b>: “Add back the ten: 15.”"],
     stuck="Give 2 real ten frames. Cover the full ten with a hand, solve the ones, then lift the hand.",
     indep="Check every student's first ★ problem within 2 minutes. Ten frames and counters on the tables. Read each problem aloud.",
     skip="Protect: the ones fact, then the teen fact, the ten stays. Leave the circle-1 and True or False problems until the pairs are secure.",
@@ -136,7 +136,7 @@ fin(L, {
           "Cover the full ten first.", "Writing 5 twice. Response: “Where is the ten?”", tools=[TFT(17)]),
         N("In this problem we use a fact.", "9 − 4 = 5, so 19 − 4 = 15.", ["Read the fact: 9 − 4 = 5.", "The ten stays.", "Write 15."],
           "Frame: “I know 9 − 4 = 5, so 19 − 4 = 15.”", "2 real frames.", "Counting back 4 and missing one. Response: “Use the fact.”", tools=[TFT(19)]),
-        N("In this problem we check Tiny's idea.", "9 − 8 = 1, but the ten stays: 19 − 8 = 11.", ["Look at the ones: 9 − 8 = 1.", "The ten is still there.", "11, not 1: circle False."],
+        N("In this problem we check Khawla's idea.", "9 − 8 = 1, but the ten stays: 19 − 8 = 11.", ["Look at the ones: 9 − 8 = 1.", "The ten is still there.", "11, not 1: circle False."],
           "Frame: “It is false. 19 − 8 = 11.”", "Build 19; take 8 from the ones.", "Circling True. Response: “Where is the ten?”", tools=[TFT(19)]),
         N("In this problem we do a pair of facts.", "6 − 4 = 2, so 16 − 4 = 12.", ["6 − 4 = 2.", "Add the ten: 12."],
           "Frame: “I know 6 − 4 = 2, so 16 − 4 = 12.”", "Fingers for 6 − 4.", "Writing 2 for 16 − 4. Response: “The ten stays.”", tools=[PW(16, [4, "?"])]),
@@ -315,7 +315,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5. 15.', tool={'k': 'tenframe', 'count': 10, 'count2': 7, 'frames': 2}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[14, 15, 16], answer=15, correct_when='Shows the 15 card: 15', tool={'k': 'tenframe', 'count': 10, 'count2': 9, 'frames': 2}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 9 − 8 = 1, so 19 − 8 = 11.', tool={'k': 'tenframe', 'count': 10, 'count2': 9, 'frames': 2}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Khawla right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 9 − 8 = 1, so 19 − 8 = 11.', tool={'k': 'tenframe', 'count': 10, 'count2': 9, 'frames': 2}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2. 12.', tool={'k': 'tenframe', 'count': 10, 'count2': 6, 'frames': 2}),
     ],
     "youdo": [

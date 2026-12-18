@@ -11,7 +11,7 @@
   {"n": 9, "say": "Let's find how many fewer cookies Bilal has.", "ask": "How many fewer does Bilal have?", "look_for": {"right": "Bilal has 4 fewer than Joud.", "mistake": "Writes 8: gives Joud's cookies, not the difference."}},
   {"n": 10, "say": "Let's compare 2 towers.", "ask": "What is the difference?", "look_for": {"right": "3. 7 − 4 = 3.", "mistake": "Writes 11: adds 7 and 4."}},
   {"n": 11, "say": "Let's check a difference.", "ask": "Is it true or false?", "look_for": {"right": "True. 11 − 4 = 7.", "mistake": "Circles False: adds 11 and 4 and gets 15."}},
-  {"n": 12, "say": "Tiny has 2 more than Khawla.", "ask": "How many marbles does Khawla have?", "look_for": {"right": "4. 6 − 2 = 4.", "mistake": "Writes 8: adds 2 because it says more."}},
+  {"n": 12, "say": "Hamad has 2 more than Khawla.", "ask": "How many marbles does Khawla have?", "look_for": {"right": "4. 6 − 2 = 4.", "mistake": "Writes 8: adds 2 because it says more."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "How many more stars are in row B?", "look_for": {"right": "B has 2 more.", "mistake": "Guesses without looking at the picture."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "How many fewer balls are in row B?", "look_for": {"right": "B has 2 fewer.", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "a) 4", "mistake": "Guesses without looking at the picture."}},
@@ -20,8 +20,8 @@
   {"n": 18, "say": "Now try this one on your own.", "ask": "What is the difference?", "look_for": {"right": "3", "mistake": "Guesses without looking at the picture."}},
   {"n": 19, "say": "Now try this one on your own.", "ask": "What is the difference?", "look_for": {"right": "3", "mistake": "Guesses without looking at the picture."}},
   {"n": 20, "say": "Tariq has 12 crayons and Majid has 15.", "ask": "What is the difference between 15 and 12?", "look_for": {"right": "3", "mistake": "Writes 27: adds 12 and 15."}},
-  {"n": 21, "say": "Tiny has 4 more than Khawla.", "ask": "How many marbles does Khawla have?", "look_for": {"right": "8. 12 − 4 = 8.", "mistake": "Writes 16: adds 4 because it says more."}},
+  {"n": 21, "say": "Hamad has 4 more than Khawla.", "ask": "How many marbles does Khawla have?", "look_for": {"right": "8. 12 − 4 = 8.", "mistake": "Writes 16: adds 4 because it says more."}},
   {"n": 22, "say": "Let's check a difference.", "ask": "Is it true or false?", "look_for": {"right": "True. 8 − 3 = 5.", "mistake": "Circles False: adds 8 and 3 and gets 11."}},
-  {"n": 23, "say": "Tiny has 2 more than Khawla.", "ask": "How many marbles does Khawla have?", "look_for": {"right": "4. 6 − 2 = 4.", "mistake": "Writes 8: adds 2 because it says more."}},
+  {"n": 23, "say": "Hamad has 2 more than Khawla.", "ask": "How many marbles does Khawla have?", "look_for": {"right": "4. 6 − 2 = 4.", "mistake": "Writes 8: adds 2 because it says more."}},
   {"n": 24, "say": "Let's check a difference.", "ask": "Is it true or false?", "look_for": {"right": "False. The difference is 4.", "mistake": "Circles True: adds 6 and 10."}}
  ]}

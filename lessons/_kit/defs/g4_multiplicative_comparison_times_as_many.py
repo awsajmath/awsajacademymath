@@ -97,7 +97,7 @@ L = dict(
              svg=cmp_bars([dict(name="Maha", n=5, cell="", fill="white"), dict(name="Luay", n=5, cell="", fill="white")],
                           unit=50, lw=80, write=True),
              work=S("l = □ × □ = □"), a="Maha: shade 1 box (7). Luay: shade 3 boxes (7 each). l = 3 × 7 = 21 stickers."),
-        dict(stars=3, prompt="Tiny says: “12 = 3 × 4 means 12 is 3 more than 4.” Is Tiny right?",
+        dict(stars=3, prompt="Saad says: “12 = 3 × 4 means 12 is 3 more than 4.” Is Saad right?",
              work=yes_no() + lines(2), a="No. 3 more than 4 is 7. 12 is 3 times as many as 4."),
         dict(stars=3, prompt="Fill in both numbers.",
              work=f'<p class="frame" style="line-height:11mm">56 is {SBOX} times as many as 8.</p><p class="frame" style="line-height:11mm">56 is {SBOX} times as many as 7.</p>',
@@ -221,10 +221,10 @@ for p, g in zip(L["youdo"], [
         ell="Teach “shade” = color in. Frame: “Luay has 3 times as many as Maha.”",
         tier2="Build with cubes first: 1 tower of 7, then 3 towers.",
         watch="Shading 7 cells. “Each cell stands for 7 stickers.”"),
-    _gd(point="★★★ Tiny mixes up more and times: 12 is 3 times as many as 4.", student="“Tiny is wrong. 3 more than 4 is 7. 12 is 3 times as many as 4.”",
+    _gd(point="★★★ Saad mixes up more and times: 12 is 3 times as many as 4.", student="“Saad is wrong. 3 more than 4 is 7. 12 is 3 times as many as 4.”",
         steps="1. Find 3 more than 4: 7. 2. Is that 12? No. 3. Circle No. 4. Write: “12 is 3 times as many as 4.”",
-        tell="“Check Tiny: what is 3 more than 4?”",
-        ell="Frame: “Tiny is wrong because ___.” Partners say it first.",
+        tell="“Check Saad: what is 3 more than 4?”",
+        ell="Frame: “Saad is wrong because ___.” Partners say it first.",
         tier2="Show bars A and B from We Do.", watch="Agreeing because 12 is bigger than 4. “What is 4 + 3?”",
         reveals="Separates times as many from more. Skip if overloaded."),
     _gd(point="★★★ 56 = 7 × 8: 7 times as many as 8, 8 times as many as 7.",
@@ -252,7 +252,7 @@ from defs._yb31 import upgrade, done, big_boxes, Wm, big, mc, TF, BAR, MC, ARR, 
 
 L["youdo"][2].update(prompt="15 is 3 times as many as 5. Circle the equation.",
                      work=mc(["15 = 3 + 5", "15 = 3 × 5", "5 = 3 × 15", "15 = 5 − 3"]), a="b) 15 = 3 × 5")
-L["youdo"][6].update(prompt="Tiny says: “12 = 3 × 4 means 12 is 3 more than 4.” Is it true or false?",
+L["youdo"][6].update(prompt="Saad says: “12 = 3 × 4 means 12 is 3 more than 4.” Is it true or false?",
                      work=TF + lines(1), a="False. 3 more than 4 is 7. 12 is 3 times as many as 4.")
 
 WARM4 = [
@@ -289,8 +289,8 @@ upgrade(L, {
         dict(intro="In this problem we write two sentences for 42.", tools=[MC(7)]),
         dict(intro="In this problem Jaber has 4 times as much money.", tools=[BAR(("Khadija", 8), ("Jaber", 32))]),
         dict(intro="In this problem we shade the bars.", tools=[BAR(("Maha", 7), ("Luay", 21))]),
-        dict(intro="In this problem we check Tiny's sentence.", point="★★★ 12 = 3 × 4 means 3 copies of 4, not 3 more, so it is false.",
-             steps="1. 3 more than 4 is 7. 2. 3 times as many as 4 is 12. 3. Tiny is wrong: circle False.",
+        dict(intro="In this problem we check Saad's sentence.", point="★★★ 12 = 3 × 4 means 3 copies of 4, not 3 more, so it is false.",
+             steps="1. 3 more than 4 is 7. 2. 3 times as many as 4 is 12. 3. Saad is wrong: circle False.",
              tell="“More means add. Times as many means copies.”", ell="Frame: “It is false because 12 is ___ times as many as 4.”",
              tier2="Cubes: build 4, then 3 copies of 4.", watch="Circling True. Response: “Is 4 + 3 equal to 12?”", tools=[BAR(("4", 4), ("12", 12))]),
         dict(intro="In this problem we fill in both numbers for 56.", tools=[MC(8)]),
@@ -418,7 +418,7 @@ _sb(L, {
         [{"k": "multchart", "col": 7}, {"k": "barbuilder", "story": "42 = 6 × 7. Write two sentences.", "target": {"mode": "compare", "bars": [{"label": "7", "value": 7}, {"label": "42", "value": 42}]}}, {"k": "column", "op": "x", "a": "6", "b": "7"}],
         [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Khadija", "value": 8}, {"label": "Jaber", "value": 32}]}, {"k": "barbuilder", "story": "Khadija has QR 8. Jaber has 4 times as much money. How much does Jaber have?", "target": {"mode": "compare", "bars": [{"label": "Khadija", "value": 8}, {"label": "Jaber", "value": 32}]}}],
         [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Maha", "value": 7}, {"label": "Luay", "value": 21}]}, {"k": "barbuilder", "story": "Maha has 7 stickers. Luay has 3 times as many. Shade the bars. Write the equation.", "target": {"mode": "compare", "bars": [{"label": "Maha", "value": 7}, {"label": "Luay", "value": 21}]}}],
-        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "4", "value": 4}, {"label": "12", "value": 12}]}, {"k": "barbuilder", "story": "Tiny says: “12 = 3 × 4 means 12 is 3 more than 4.” Is it true or false?", "target": {"mode": "compare", "bars": [{"label": "4", "value": 4}, {"label": "12", "value": 12}]}}, {"k": "column", "op": "x", "a": "3", "b": "4"}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "4", "value": 4}, {"label": "12", "value": 12}]}, {"k": "barbuilder", "story": "Saad says: “12 = 3 × 4 means 12 is 3 more than 4.” Is it true or false?", "target": {"mode": "compare", "bars": [{"label": "4", "value": 4}, {"label": "12", "value": 12}]}}, {"k": "column", "op": "x", "a": "3", "b": "4"}],
         [{"k": "multchart", "col": 8}, {"k": "array", "rows": 7, "cols": 8, "showTotal": True}, {"k": "countingstick", "step": 8}],
     ],
     "exit": [

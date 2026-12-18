@@ -64,7 +64,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Find 10 less than 504.", work=fr(f'10 less than 504 is {BOX}'), a="494"),
         dict(stars=2, prompt="What is 100 more than 718? Circle the digit that changes.", work=fr(f'100 more: {BOX}') + choices(["ones", "tens", "hundreds"]), a="818 · hundreds"),
         dict(stars=3, wide=True, prompt="10 more than what number is 297?", work=fr(f'10 more than {BOX} is 297'), a="287"),
-        dict(stars=3, wide=True, prompt="Tiny says: “1 more than 459 is 4510.” Is Tiny right? Circle Yes or No.", work=yes_no() + fr(f'1 more than 459 is {BOX}'), a="No · 460"),
+        dict(stars=3, wide=True, prompt="Lulwa says: “1 more than 459 is 4510.” Is Lulwa right? Circle Yes or No.", work=yes_no() + fr(f'1 more than 459 is {BOX}'), a="No · 460"),
     ],
     exit=[
         dict(wide=True, prompt="Complete.", work=fr(f'10 less than 109 is {BOX}'), a="99"),
@@ -153,8 +153,8 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we know the answer: 297.", steps=["297 is 10 more than the number.", "So the number is 10 less than 297.", "Write 287."], tools=[PV(297)],
         point="★★★ Work backwards.", tell="“The answer is 297. What was the start?”", ell="Frame: “10 more than ___ is 297.”", tier2="Build 297. Take away 1 ten.",
         watch="Writing 307. Response: “Check: is 10 more than 307 equal to 297?”", reveals="Uses the inverse. Skip if overloaded."),
-    _gd(intro="In this problem Tiny says 1 more than 459 is 4510.", steps=["Add 1 one: 10 ones.", "Exchange: 6 tens, 0 ones.", "Circle No. Write 460."], tools=[PV(459)],
-        point="★★★ Spot the exchange mistake.", tell="“A place holds only one digit.”", ell="Frame: “Tiny is wrong. It is 460.”", tier2="Do it with counters.",
+    _gd(intro="In this problem Lulwa says 1 more than 459 is 4510.", steps=["Add 1 one: 10 ones.", "Exchange: 6 tens, 0 ones.", "Circle No. Write 460."], tools=[PV(459)],
+        point="★★★ Spot the exchange mistake.", tell="“A place holds only one digit.”", ell="Frame: “Lulwa is wrong. It is 460.”", tier2="Do it with counters.",
         watch="Circling Yes. Response: “Is 4510 near 459?”", reveals="Exchanges at a boundary. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -370,7 +370,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[493, 494, 495], answer=494, correct_when='Shows 494 (number cards, arrow cards or base ten): 494', tool={'k': 'pvchart', 'digits': 504, 'show': 'hidden'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[817, 818, 819], answer=818, correct_when='Shows 818 (number cards, arrow cards or base ten): 818 · hundreds', tool={'k': 'pvchart', 'digits': 718, 'show': 'hidden'}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[286, 287, 288], answer=287, correct_when='Shows 287 (number cards, arrow cards or base ten): 287', tool={'k': 'pvchart', 'digits': 297, 'show': 'hidden'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No · 460', tool={'k': 'pvchart', 'digits': 459, 'show': 'hidden'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Lulwa right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No · 460', tool={'k': 'pvchart', 'digits': 459, 'show': 'hidden'}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[98, 99, 100], answer=99, correct_when='Shows 99 (the number cards): 99', tool={'k': 'pvchart', 'digits': 109, 'show': 'hidden'}),

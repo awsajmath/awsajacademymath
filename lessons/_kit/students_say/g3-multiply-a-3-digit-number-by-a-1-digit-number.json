@@ -12,7 +12,7 @@
   "37395a4cf5": "I multiply / each *place*. / 10 or more: I exchange. | I exchange when / a place has [10 or more].",
   "a94ea68ebc": "*Multiply* is equal groups. / 4 groups of 243. / I multiply each place. | Ones: 12, tens: [17]. / Hundreds: 8 + 1 = [9]. / 243 × 4 = [972].",
   "011a088fc0": "15 tens is / 1 hundred and 5 tens. / I *exchange* 1 hundred. | Hundreds: 6 + 1 = [7]. / 251 × 3 = [753].",
-  "5ecad85a9d": "0 ones: I write *0* / to hold the place. | 150 × 3 = [450], not 45. / Tiny is [not right].",
+  "0aba5a4a2f": "0 ones: I write *0* / to hold the place. | 150 × 3 = [450], not 45. / Saad is [not right].",
   "503762b5d5": "No place has 10, / so *no exchange*. | 9 ones, 3 tens, / 6 hundreds. / 213 × 3 = [639].",
   "3869794a65": "24 ones is / 2 tens and 4 ones. / I *exchange* 2 tens. | Tens: 4 + 2 = [6]. / 216 × 4 = [864].",
   "705aa14371": "I *add* the exchanges. | Tens: 25 + 1 = [26]. / 152 × 5 = [760]. / Moe is [not right].",
@@ -24,7 +24,7 @@
   "5e7bfa6e67": "I *estimate* first. / 198 is close to 200. | 200 × 3 = [600]. / 198 × 3 = [594].",
   "8d25084e85": "No place has 10, / so *no exchange*. | 8 ones, 8 tens, / 4 hundreds. / 122 × 4 = [488].",
   "117e94168a": "30 ones is / 3 tens and 0 ones. / I *exchange* 3 tens. | Tens: 0 + 3 = [3]. / 106 × 5 = [530].",
-  "cc61b58169": "0 tens × 3 / is *0 tens*. | 301 × 3 = [903]. / Tiny is [not right].",
+  "5cc22608ea": "0 tens × 3 / is *0 tens*. | 301 × 3 = [903]. / Amal is [not right].",
   "f0318b2b4f": "I *estimate*: / 200 × 5 = 1,000. / 5 × 5 ends in 5. | 245 × 5 = [1,225]. / I circle [Both].",
   "457bd1a244": "Equal grades: / I *multiply*. / 7 groups of 112. | Ones 14, tens [8]. / Hundreds [7]. / 112 × 7 = [784] students."
  }

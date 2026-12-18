@@ -104,7 +104,7 @@
   "answer": "There are 2 on each plate, so a fourth of 8 is 2."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that a fourth of 8 is 4?",
+  "goal": "We decide: is Amal right that a fourth of 8 is 4?",
   "steps": [
    "Share 8 onto 4 plates, 1 at a time.",
    "Count 1 plate: 2. That is a fourth.",

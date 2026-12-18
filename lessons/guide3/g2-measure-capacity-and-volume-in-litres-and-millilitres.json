@@ -13,7 +13,7 @@
   {"n": 11, "say": "Find what each interval is worth, then count up.", "ask": "What is the volume?", "look_for": {"right": "400 mL", "mistake": "Writing 4: counting the marks."}},
   {"n": 12, "say": "Find 1 L, then count on in the intervals above it.", "ask": "What is the volume?", "look_for": {"right": "1 L 600 mL", "mistake": "Writing 1 L 300 mL: counting marks as 100."}},
   {"n": 13, "say": "Read the marks on the jug and find 600 mL.", "ask": "Where do you shade to?", "look_for": {"right": "Shade up to the 600 mL mark (the 3rd mark).", "mistake": "Shading to the 6th mark."}},
-  {"n": 14, "say": "Change 3 L to milliliters before you choose.", "ask": "Is Tiny right?", "look_for": {"right": "False; 3,000", "mistake": "Circles True: thinks 300 is more than 3 and forgets the units."}},
+  {"n": 14, "say": "Change 3 L to milliliters before you choose.", "ask": "Is Dhiyab right?", "look_for": {"right": "False; 3,000", "mistake": "Circles True: thinks 300 is more than 3 and forgets the units."}},
   {"n": 15, "say": "Start at the first star and go as far as you can.", "ask": "What is the volume in problem 1?", "look_for": {"right": "300 mL", "mistake": "Writing 3 for 300 mL."}},
   {"n": 16, "say": "Find what each interval is worth, then count up.", "ask": "What is the volume?", "look_for": {"right": "500 mL", "mistake": "Writes 5: counts the marks, not the mL."}},
   {"n": 17, "say": "The water is halfway between 200 and 400.", "ask": "What number is halfway between 200 and 400?", "look_for": {"right": "300 mL (halfway between 200 and 400)", "mistake": "Writes 200 or 400: reads a mark, not halfway."}},
@@ -26,5 +26,5 @@
   {"n": 24, "say": "Read the marks on the jug and find 750 mL.", "ask": "Where do you shade to?", "look_for": {"right": "Shade up to the 3rd mark (750 mL).", "mistake": "Shading to the top."}},
   {"n": 25, "say": "Read both jugs in the same units, then compare.", "ask": "Which jug has more water?", "look_for": {"right": "700 mL; 1 L 200 mL; B", "mistake": "Circling A because the water looks higher."}},
   {"n": 26, "say": "Find 1 L, then count on in the intervals above it.", "ask": "What is the volume?", "look_for": {"right": "1 L 200 mL", "mistake": "Writes 1 L 100 mL: counts each interval as 100 mL."}},
-  {"n": 27, "say": "Change 3 L to milliliters before you choose.", "ask": "Is Tiny right?", "look_for": {"right": "False; 3,000", "mistake": "Circles True: thinks 300 is more than 3 and forgets the units."}}
+  {"n": 27, "say": "Change 3 L to milliliters before you choose.", "ask": "Is Dhiyab right?", "look_for": {"right": "False; 3,000", "mistake": "Circles True: thinks 300 is more than 3 and forgets the units."}}
  ]}

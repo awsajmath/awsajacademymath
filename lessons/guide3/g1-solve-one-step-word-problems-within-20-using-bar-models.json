@@ -24,6 +24,6 @@
   {"n": 22, "say": "Start with 9, then count on 5.", "ask": "What is 9 + 5?", "look_for": {"right": "5 + 9 = 14 cubes", "mistake": "Writes 4, taking away."}},
   {"n": 23, "say": "Fewer is still the gap, so take away.", "ask": "What is 16 − 9?", "look_for": {"right": "16 − 9 = 7 fewer", "mistake": "Writes 25, adding."}},
   {"n": 24, "say": "Parts go on the bottom and the whole goes on top.", "ask": "What is 7 + 8?", "look_for": {"right": "whole ?, parts 7 and 8 · 7 + 8 = 15 cars", "mistake": "Puts 15 in a part box, not ? on top as the whole."}},
-  {"n": 25, "say": "Look at where the question mark is in the bar model.", "ask": "What is 18 − 9?", "look_for": {"right": "False. A part is missing, so subtract: 18 − 9 = 9 cookies.", "mistake": "Agrees with Tiny that it is 27."}},
+  {"n": 25, "say": "Look at where the question mark is in the bar model.", "ask": "What is 18 − 9?", "look_for": {"right": "False. A part is missing, so subtract: 18 − 9 = 9 cookies.", "mistake": "Agrees with Rania that it is 27."}},
   {"n": 26, "say": "Cups break, so take away.", "ask": "What is 16 − 7?", "look_for": {"right": "16 − 7 = 9 cups", "mistake": "Writes 23, adding."}}
  ]}

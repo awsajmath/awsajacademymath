@@ -104,7 +104,7 @@ L = dict(
         dict(stars=3, work=True, multistep=True,
              prompt="There are 30 students in Class 4B. 2/5 of them walk to school. 50% come by bus. The rest come by car. What percentage come by car?",
              a="2/5 = 40%. 40% + 50% = 90%. 100% − 90% = 10%."),
-        dict(stars=3, prompt="Tiny says 1/4 = 0.4 because the denominator is 4. Is Tiny right? Explain.",
+        dict(stars=3, prompt="Nouf says 1/4 = 0.4 because the denominator is 4. Is Nouf right? Explain.",
              work=yes_no() + lines(2),
              a="No. 1/4 = 25/100 = 0.25. 0.4 is 4 tenths, which is 2/5."),
     ],
@@ -136,7 +136,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>3/4 = 0.34:</b> “100 ÷ 4 = 25, so × 25: 75/100.”</li><li><b>1/5 is larger than 25% (5 vs 25):</b> “Change both to percentages first.”</li></ul>
 <h4>If stuck</h4><p>Go back to the hundred square: shade the amount, count out of 100.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Hundred squares and 100% bars on every desk. The bus problem has grid paper.</p>
-<h4>Skip if overloaded</h4><p>Protect: tenths, halves and quarters through hundredths. Leave the fifths true or false, the bus problem and Tiny (★★★) until the core set is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: tenths, halves and quarters through hundredths. Leave the fifths true or false, the bus problem and Nouf (★★★) until the core set is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/4 = 0.25 = 25% and 9/10 = 0.9 = 90%: quarters and tenths through hundredths.</li><li>3/10 = 30%, larger than 25%: compares after changing to one form.</li></ul>
 <h4>Show call</h4><p>Show a hundred square with 50 squares shaded. “Write this as a fraction, a decimal and a percentage.”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -220,10 +220,10 @@ for p, g in zip(L["youdo"], [
         tell="“The whole class is 100%. Find what is left.”", ell="Pre-teach “walk”, “bus”, “the rest”. Frame: “___% come by car.”",
         tier2="Draw a 100% bar on the grid in 10 parts; shade walk and bus.", watch="Answering 90% (stops at step 2). Response: “The question asks about the rest.”",
         tools=[{"k": "barmodel", "mode": "partwhole", "whole": "100%", "parts": ["40%", "50%", "?"]}]),
-    _gd(intro="In this problem we check Tiny's idea and explain.", point="★★★ 1/4 = 25/100 = 0.25. 0.4 is 4 tenths (2/5). The denominator is not the decimal digit.",
-        steps="1. Make 1/4 out of 100: 25. 2. Write 0.25. 3. Compare with 0.4. 4. Write why Tiny is not right.",
-        tell="“Make it out of 100 first. Then check Tiny.”", ell="Frame: “Tiny is not right because ___.”",
-        tier2="Shade 1/4 and 0.4 on 2 hundred squares.", watch="Agreeing with Tiny. Response: “Shade 0.4. Is that 1 quarter?”",
+    _gd(intro="In this problem we check Nouf's idea and explain.", point="★★★ 1/4 = 25/100 = 0.25. 0.4 is 4 tenths (2/5). The denominator is not the decimal digit.",
+        steps="1. Make 1/4 out of 100: 25. 2. Write 0.25. 3. Compare with 0.4. 4. Write why Nouf is not right.",
+        tell="“Make it out of 100 first. Then check Nouf.”", ell="Frame: “Nouf is not right because ___.”",
+        tier2="Shade 1/4 and 0.4 on 2 hundred squares.", watch="Agreeing with Nouf. Response: “Shade 0.4. Is that 1 quarter?”",
         reveals="Uses the value, not the digits.", tools=[DG(25)]),
 ]): p["guide"] = g
 

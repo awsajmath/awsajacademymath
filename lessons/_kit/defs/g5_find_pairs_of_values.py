@@ -84,7 +84,7 @@ L = dict(
         dict(stars=2, prompt="3a + b = 12. Find every pair.", svg=ptab("a", "b", [0, 1, 2, 3, 4], ["?"] * 5), work="", a="12, 9, 6, 3, 0"),
         dict(stars=3, prompt="Pens cost QR 2. Pencils cost QR 1. Sara spends QR 7. She buys at least 1 of each. Find every pair.",
              svg=ptab("pens", "pencils", [1, 2, 3], ["?"] * 3), work="", a="5, 3, 1 (2 × 1 + 5 = 7; 2 × 2 + 3 = 7; 2 × 3 + 1 = 7)", multistep=True),
-        dict(stars=3, prompt="ab + b = 18. Tiny says: “a and b must both be odd.” Circle True or False. Test a = 2, b = 6.",
+        dict(stars=3, prompt="ab + b = 18. Ahmed says: “a and b must both be odd.” Circle True or False. Test a = 2, b = 6.",
              work=TF + fr("2 × 6 + 6 = {B}"), a="False. 12 + 6 = 18 and 2 and 6 are even.", multistep=True),
     ],
     exit=[
@@ -114,9 +114,9 @@ L["guide"] = guide(
     wedo_watch=["<b>Writes f = 16 for e = 10:</b> “e − f = 6: 10 − ? = 6.”", "<b>Reads ab as a 2-digit number:</b> “ab means a × b.”"],
     stuck="Use counters: 5 counters split into 2 groups in every way, in order.",
     indep="Check every student's first ★ problem within 2 minutes. Multiplication charts on the tables.",
-    skip="Protect: sums in order and factor pairs (★). Leave the money problem and Tiny until secure.",
+    skip="Protect: sums in order and factor pairs (★). Leave the money problem and Ahmed until secure.",
     exits=["All 9 pairs, in order with 0. Shows: systematic listing.", "3 factor pairs of 24. Shows: uses factor pairs."],
-    show="Show Tiny: for ab + b = 18, “a and b must both be odd.” “Is Tiny correct?” (No: a = 2, b = 6 gives 12 + 6 = 18.)",
+    show="Show Ahmed: for ab + b = 18, “a and b must both be odd.” “Is Ahmed correct?” (No: a = 2, b = 6 gives 12 + 6 = 18.)",
     stems="“In a + b = ___, if a = ___ then b = ___.” “I go in order so I find every pair.” “___ and ___ is a pair because ___.”",
     support="Counters, a 2-row table, a multiplication chart, a rule table (in, out).",
 )
@@ -172,8 +172,8 @@ attach(L, {
         N("In this problem we find what Sara buys.", "2 × pens + pencils = 7: 1 pen and 5 pencils, 2 and 3, 3 and 1.", ["1 pen: QR 2, 5 pencils.", "2 pens: QR 4, 3 pencils.", "3 pens: QR 6, 1 pencil."],
           "Pre-teach “at least 1 of each”. Frame: “___ pens and ___ pencils.”", "Coins: QR 7 in 1s.", "Including 0 pens. Response: “At least 1 of each.”",
           tell="“Fix the pens first.”", reveals="Finds pairs in a money story. Skip if overloaded.", tools=[R("7 − 2 ×", [1, 2, 3], [])]),
-        N("In this problem we test Tiny.", "a = 2, b = 6: 2 × 6 + 6 = 18, and both are even, so Tiny is wrong.", ["2 × 6 = 12.", "12 + 6 = 18.", "Circle False."],
-          "Frame: “Tiny is wrong because ___.”", "Rule table.", "Agreeing without testing. Response: “Test a = 2, b = 6.”", tell="“1 example can prove it false.”",
+        N("In this problem we test Ahmed.", "a = 2, b = 6: 2 × 6 + 6 = 18, and both are even, so Ahmed is wrong.", ["2 × 6 = 12.", "12 + 6 = 18.", "Circle False."],
+          "Frame: “Ahmed is wrong because ___.”", "Rule table.", "Agreeing without testing. Response: “Test a = 2, b = 6.”", tell="“1 example can prove it false.”",
           reveals="Uses a counterexample. Skip if overloaded.", tools=[R("× b + b", [2], [])]),
     ],
     "exit": [
@@ -260,7 +260,7 @@ _sup(L, {
         ([DT("pens", "pencils", [1, 2, 3], [5, 3, 1]), {"k": "coins", "bills": [1, 1, 1, 1, 1, 1, 1], "price": "QR 7", "grade": "Grade 5"}],
          ["Take 7 QR 1 notes.", "1 pen: pay 2 notes, 5 notes left: 5 pencils.", "2 pens: 4 notes, 3 left. 3 pens: 6 notes, 1 left."], ["Bar of QR 7: pen parts of 2, pencil parts of 1.", "Fill the table."], "“Fix the pens first. The money left buys pencils.”"),
         ([DT("a", "b", [2], [6]), {"k": "barmodel", "mode": "partwhole", "whole": 18, "parts": [6, 6, 6]}],
-         ["Make 2 groups of 6 counters (ab = 2 × 6).", "Add 6 more (+ b).", "Count: 18. Both 2 and 6 are even."], ["Bar of 18: 2 parts of 6, then 1 more 6."], "“One example that works with even numbers shows Tiny is wrong.”"),
+         ["Make 2 groups of 6 counters (ab = 2 × 6).", "Add 6 more (+ b).", "Count: 18. Both 2 and 6 are even."], ["Bar of 18: 2 parts of 6, then 1 more 6."], "“One example that works with even numbers shows Ahmed is wrong.”"),
     ],
     "exit": [
         ([DT("a", "b", list(range(9)), [8, 7, 6, 5, 4, 3, 2, 1, 0]), {"k": "partwhole", "whole": 8, "parts": [0, 8]}],

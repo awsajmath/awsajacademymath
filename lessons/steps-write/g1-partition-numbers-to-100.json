@@ -183,12 +183,12 @@
   "answer": "79 has 7 tens and 9 ones."
  },
  "wedo-3": {
-  "goal": "We decide: is Tiny right that 32 is 3 and 2?",
+  "goal": "We decide: is Faisal right that 32 is 3 and 2?",
   "steps": [
-   "Add Tiny's parts: 3 + 2 = 5.",
+   "Add Faisal's parts: 3 + 2 = 5.",
    "5 is not 32. The parts must make the whole.",
    "The 3 is 3 tens. 3 tens is 30.",
-   "So Tiny is not right. Circle No. 32 = 30 + 2."
+   "So Faisal is not right. Circle No. 32 = 30 + 2."
   ],
   "why": "3 + 2 is only 5. The tens part is worth 30.",
   "say": [
@@ -318,12 +318,12 @@
   "answer": "The whole is 59."
  },
  "youdo-7": {
-  "goal": "We decide: is Tiny right that the whole is 39?",
+  "goal": "We decide: is Dana right that the whole is 39?",
   "steps": [
    "The parts are 90 and 3.",
    "90 is 9 tens. 3 is 3 ones.",
    "9 tens and 3 ones is 93.",
-   "So Tiny is not right. Circle No. The whole is 93."
+   "So Dana is not right. Circle No. The whole is 93."
   ],
   "why": "The 90 part is 9 tens, so the tens digit is 9: 93, not 39.",
   "say": [

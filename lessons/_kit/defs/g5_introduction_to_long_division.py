@@ -259,7 +259,7 @@ L = dict(
         dict(prompt="Divide 442 ÷ 13. Multiples of 13: " + mlist(13, 5) + ".", svg=ldiv(442, 13, show="none"), a="34", stars=1),
         dict(stars=1, prompt="Complete the multiples of 23.", svg=mtrack(23, 8, blanks=(4, 5, 6, 7, 8), per=4), a="92, 115, 138, 161, 184"),
         dict(prompt="Divide 943 ÷ 23. Multiples of 23: " + mlist(23, 5) + ".", svg=ldiv(943, 23, show="none"), a="41", stars=2),
-        dict(stars=2, prompt="Tiny says 832 ÷ 16 = 52. Circle True or False. Explain.", work=TF + fr("16 × 52 = {B}"),
+        dict(stars=2, prompt="Khawla says 832 ÷ 16 = 52. Circle True or False. Explain.", work=TF + fr("16 × 52 = {B}"),
              a="True: 16 × 52 = 832"),
         dict(stars=2, prompt="A bus trip costs QR 3,264. 32 students share the cost equally. How much does each student pay?",
              work=fr("QR {B}"), a="QR 102 (3,264 ÷ 32)", multistep=True),

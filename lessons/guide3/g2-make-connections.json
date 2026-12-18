@@ -21,7 +21,7 @@
   {"n": 19, "say": "The whole is 70, and the parts are 40 and 30.", "ask": "What is 70 − 40?", "look_for": {"right": "30. 40.", "mistake": "Writing 110: adding."}},
   {"n": 20, "say": "Add the tens, then say what they are worth.", "ask": "What is 8 tens + 5 tens?", "look_for": {"right": "b) 130 (13 tens)", "mistake": "Circles 13: forgets that 13 tens is worth 130."}},
   {"n": 21, "say": "Think of the ones fact first, then use hundreds.", "ask": "What is 500 + ___ = 900?", "look_for": {"right": "400. 700.", "mistake": "Writes 1,400 for 500 + ___ = 900: adds 500 and 900."}},
-  {"n": 22, "say": "Count the tens in 60 and in 50.", "ask": "Is Tiny right?", "look_for": {"right": "No. 6 tens + 5 tens = 11 tens = 110.", "mistake": "Circles Yes: writes 11 tens as 1,100."}},
+  {"n": 22, "say": "Count the tens in 60 and in 50.", "ask": "Is Asma right?", "look_for": {"right": "No. 6 tens + 5 tens = 11 tens = 110.", "mistake": "Circles Yes: writes 11 tens as 1,100."}},
   {"n": 23, "say": "Use 13 − 6 = 7 to help you.", "ask": "What is 130 − 60?", "look_for": {"right": "70. 7 tens.", "mistake": "Writes 124: takes away 6 ones, not 6 tens."}},
   {"n": 24, "say": "Use 35 + 24 = 59 to help you add in columns.", "ask": "What is 350 + 240?", "look_for": {"right": "590", "mistake": "Lining up 240 under the wrong columns."}}
  ]}

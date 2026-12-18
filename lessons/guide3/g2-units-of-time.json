@@ -12,7 +12,7 @@
   {"n": 10, "say": "Change each time to seconds first.", "ask": "Which time is the shortest?", "look_for": {"right": "C, A, B", "mistake": "Writes A, C, B: thinks 1 minute is shorter than 45 seconds."}},
   {"n": 11, "say": "A night's sleep is a long time.", "ask": "Which unit fits?", "look_for": {"right": "hours", "mistake": "Circles minutes: does not see 9 minutes is far too short for a night."}},
   {"n": 12, "say": "Change 1 hour into minutes first.", "ask": "Is 100 minutes more or less than 1 hour?", "look_for": {"right": "> (100 minutes is more than 1 hour)", "mistake": "Writes <: thinks 1 hour sounds longer."}},
-  {"n": 13, "say": "1 minute is 60 seconds.", "ask": "Is Tiny correct?", "look_for": {"right": "False. 59 seconds is shorter than 60 seconds.", "mistake": "Circles True: compares 59 and 1."}},
+  {"n": 13, "say": "1 minute is 60 seconds.", "ask": "Is Dalal correct?", "look_for": {"right": "False. 59 seconds is shorter than 60 seconds.", "mistake": "Circles True: compares 59 and 1."}},
   {"n": 14, "say": "Change each time to seconds first.", "ask": "Which time is the shortest?", "look_for": {"right": "C, B, A", "mistake": "Writes C, A, B: orders the numbers 1, 2, 100 and ignores the units."}},
   {"n": 15, "say": "Think how long a shower really takes.", "ask": "Which unit fits a shower?", "look_for": {"right": "minutes", "mistake": "Circles seconds: does not think how long a shower takes."}},
   {"n": 16, "say": "Change 2 minutes into seconds first.", "ask": "Is 2 minutes the same as 120 seconds?", "look_for": {"right": "=", "mistake": "Writes <: compares 2 and 120 and ignores the units."}},

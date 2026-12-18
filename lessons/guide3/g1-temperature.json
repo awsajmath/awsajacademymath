@@ -11,7 +11,7 @@
   {"n": 9, "say": "Read the end of the red line.", "ask": "What number is the red line on?", "look_for": {"right": "35 °C", "mistake": "Writes 30 °C: reads the mark below the red line."}},
   {"n": 10, "say": "Stop on the 30 mark.", "ask": "Where does the red line stop?", "look_for": {"right": "Red line to 30 °C", "mistake": "Colors to 3 or to 35."}},
   {"n": 11, "say": "Read the end of the red line.", "ask": "What is each mark worth?", "look_for": {"right": "70 °C", "mistake": "Writes 7 °C, counting each mark as 1."}},
-  {"n": 12, "say": "Each mark is 2.", "ask": "What is 36 + 2?", "look_for": {"right": "False. Each mark is 2. It is 38 °C.", "mistake": "Agrees with Tiny that it is 35 °C."}},
+  {"n": 12, "say": "Each mark is 2.", "ask": "What is 36 + 2?", "look_for": {"right": "False. Each mark is 2. It is 38 °C.", "mistake": "Agrees with Hamad that it is 35 °C."}},
   {"n": 13, "say": "A longer red line is warmer.", "ask": "Which is greater, 24 or 18?", "look_for": {"right": "B (24 °C is warmer than 18 °C)", "mistake": "Circles A, the colder one."}},
   {"n": 14, "say": "Warmer means add.", "ask": "What is 12 + 5?", "look_for": {"right": "17 °C", "mistake": "Writes 7 °C, taking away."}},
   {"n": 15, "say": "Start at 1 star and go as far as you can.", "ask": "What is 32 − 14?", "look_for": {"right": "1: 9 °C · 2: 40 °C · 3: 2 · 16 °C · 4: 18 °C", "mistake": "For 3 stars, writes 46, adding."}},

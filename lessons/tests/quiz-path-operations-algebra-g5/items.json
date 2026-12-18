@@ -578,8 +578,8 @@
        "ccss": [
         "5.OA.B.3"
        ],
-       "prompt": "Tiny says the pair from the 3rd column is (6, 3). Circle Yes or No.",
-       "form_prompt": "Tiny says the pair from the 3rd column is (6, 3). Circle Yes or No.",
+       "prompt": "Nouf says the pair from the 3rd column is (6, 3). Circle Yes or No.",
+       "form_prompt": "Nouf says the pair from the 3rd column is (6, 3). Circle Yes or No.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -592,10 +592,10 @@
         "no"
        ],
        "paper_answer": "No",
-       "answer_full": "No. The 3rd column is x = 6, y = 12: (6, 12). Tiny swapped the terms.",
+       "answer_full": "No. The 3rd column is x = 6, y = 12: (6, 12). Nouf swapped the terms.",
        "points": 1,
-       "help": "Tiny says the pair from the 3rd column is (6, 3). Circle Yes or No. Is it No or Yes?",
-       "read_aloud": "Tiny says the pair from the 3rd column is (6, 3). Circle Yes or No. Is it No or Yes?",
+       "help": "Nouf says the pair from the 3rd column is (6, 3). Circle Yes or No. Is it No or Yes?",
+       "read_aloud": "Nouf says the pair from the 3rd column is (6, 3). Circle Yes or No. Is it No or Yes?",
        "model_boxes": false,
        "answer_line": "No Yes The pair is ( ___ , ___ )",
        "scoring": "auto",
@@ -679,8 +679,8 @@
        "ccss": [
         "5.OA.B.3"
        ],
-       "prompt": "Tiny says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No.",
-       "form_prompt": "Tiny says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No.",
+       "prompt": "Amal says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No.",
+       "form_prompt": "Amal says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -695,8 +695,8 @@
        "paper_answer": "No",
        "answer_full": "No. 9 is 3 times 3, 18 is 3 times 6. Each Add 9 term is 3 times the Add 3 term.",
        "points": 1,
-       "help": "Tiny says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No. Is it No or Yes?",
-       "read_aloud": "Tiny says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No. Is it No or Yes?",
+       "help": "Amal says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No. Is it No or Yes?",
+       "read_aloud": "Amal says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No. Is it No or Yes?",
        "model_boxes": false,
        "answer_line": "No Yes Each B term is ___ times the A term.",
        "scoring": "auto",

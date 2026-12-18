@@ -1,7 +1,7 @@
 """Kindergarten · Measure length in centimeters (US spelling everywhere; the WRM step is "Measure length in centimetres").
 Sources: WRM Y1 Spring Block 4 (Length and height) Step 3 teaching slides, worksheet, TA pre-teach, TA worksheet,
 answers, true or false, and its Guide D teaching guide (Curriculum Hub). Pictures are redrawn: plain objects lying on
-a 0 to 15 cm ruler with dashed lines from their ends, a cube tower beside an upright ruler, Tiny's line that does
+a 0 to 15 cm ruler with dashed lines from their ends, a cube tower beside an upright ruler, Nasser's line that does
 not start at 0. Whole centimeters only (and the nearest cm in We Do): no mm, no half-cm, no meters."""
 import svg
 from lessons import SBOX, choices, _gd
@@ -100,9 +100,9 @@ L = dict(
         dict(wide=True, prompt="How long is the pencil?", svg=cm("pencil", 8), work=fr("The pencil is {B} cm long."), a="8 cm",
              notes="SAY: 'The start is lined up with 0 cm.' Trace the red dashed line from the pencil tip down: 'The end is lined up with 8 cm.' "
                    "'The pencil is 8 cm long.' Link: cubes can be different sizes, but 1 cm is always the same."),
-        dict(wide=True, prompt="Tiny says the line is 6 cm long. Is Tiny right? Circle.", svg=cm("ribbon", 4, start=2, n=10, color="#1f63c6"),
+        dict(wide=True, prompt="Eman says the line is 6 cm long. Is Eman right? Circle.", svg=cm("ribbon", 4, start=2, n=10, color="#1f63c6"),
              work=choices(["Yes", "No"]), a="No. The line does not start at 0. It starts at 2, so it is 4 cm long.",
-             notes="ASK: 'Is the start lined up with 0?' (No, with 2.) SAY: 'Tiny read the end number but did not start at 0.' "
+             notes="ASK: 'Is the start lined up with 0?' (No, with 2.) SAY: 'Eman read the end number but did not start at 0.' "
                    "Slide a real strip so its start touches 0: now the end is on 4. 'It is 4 cm long.'"),
     ],
     wedo=[
@@ -113,7 +113,7 @@ L = dict(
         dict(prompt="The end is between 2 marks. How long is it to the nearest cm?", svg=cm("ribbon", 5.3, n=7, color="#2e9e4f"),
              work=fr("It is about {B} cm long."), a="about 5 cm (nearer to 5 than to 6)",
              notes="ASK: 'Is the end on a mark?' (No, between 5 and 6.) 'Is it nearer to 5 or to 6?' (5.) SAY: 'It is 5 cm to the nearest cm.'"),
-        dict(prompt="Tiny's line is longer than 7 cm. It is shorter than 10 cm. Circle how long it could be.", svg=two(7, 10, n=11),
+        dict(prompt="Nasser's line is longer than 7 cm. It is shorter than 10 cm. Circle how long it could be.", svg=two(7, 10, n=11),
              work=choices([6, 8, 11]), a="8 cm (8 or 9 cm are both right)",
              notes="ASK: 'Longer than 7: bigger than 7. Shorter than 10: smaller than 10.' Test each card. SAY: '8 cm or 9 cm can both be right.'"),
     ],
@@ -150,7 +150,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>centimeter (cm)</b> = a small unit of length; it is always the same size</li><li><b>ruler</b> = a tool to measure length in cm</li><li><b>length</b> = how long something is</li></ul>
 <h4>Teacher words</h4><ul><li>“Is the start lined up with 0?”</li><li>“What number is the end lined up with?”</li><li>“So how long is it, in centimeters?”</li><li>“Nearer to which number? That is the nearest cm.”</li></ul>
 <h4>Routine</h4><p>See it, touch 0, say the end number, write the cm. Rehearse: choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Show the ruler: find 0, the cm label and the numbers to 15.</li><li>Line the start up with 0; read the end; say the stem.</li><li>Tiny did not start at 0: fix it together.</li><li>You Do: measure a height; the ruler stands up, 0 at the bottom.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Show the ruler: find 0, the cm label and the numbers to 15.</li><li>Line the start up with 0; read the end; say the stem.</li><li>Eman did not start at 0: fix it together.</li><li>You Do: measure a height; the ruler stands up, 0 at the bottom.</li></ol>
 <h4>Watch for</h4><ul><li><b>Starts at the ruler's edge or at 1:</b> “Line the start up with 0.”</li><li><b>Counts the marks:</b> “Just read the number at the end.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A checks the start is on 0. B reads the end and says the stem. Swap.</p>
 <h4>Watch for</h4><ul><li><b>End between marks:</b> “Nearer to 5 or 6? Nearer 5, so 5 cm.”</li><li><b>Compares by looks only:</b> “Read both numbers. Which is greater?”</li></ul>""",
@@ -184,8 +184,8 @@ for p, g in zip(L["ido"], [
         say="“The start is lined up with 0 cm.”", student="“The pencil is 8 cm long.”", ell="Point to 0, then to 8, as you say the stem.",
         tier2="Measure a real pencil with a real ruler.", watch="Reading 9 (the next number). Response: “Follow the dashed line down. Which number?”"),
     _gd(point="A length must start at 0. The line starts at 2, so it is not 6 cm.", steps=["Check the start: is it on 0?", "No: it is on 2.", "Circle No.", "Slide it to 0: it is 4 cm."],
-        say="“Did Tiny line up the start with 0?”", student="“Tiny is not right. The line does not start at 0.”", ell="Forced choice: “Is the start on 0: yes or no?”",
-        tier2="Move a paper strip from 2 to 0 on a real ruler.", watch="Agreeing with Tiny. Response: “Where does the line start?”"),
+        say="“Did Eman line up the start with 0?”", student="“Eman is not right. The line does not start at 0.”", ell="Forced choice: “Is the start on 0: yes or no?”",
+        tier2="Move a paper strip from 2 to 0 on a real ruler.", watch="Agreeing with Eman. Response: “Where does the line start?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="Measure: start on 0, read the end.", steps=["Partner A: is the start on 0?", "Partner B: read the end: 6.", "Write 6 cm."],
@@ -198,7 +198,7 @@ for p, g in zip(L["wedo"], [
         say="“Nearer to 5 or to 6?”", student="“It is about 5 cm long.”", ell="Teach “nearer” with 2 hands.",
         tier2="Forced choice: 5 or 6?", watch="Writing 6 (the next number). Response: “Look: is the end closer to 5 or 6?”"),
     _gd(point="Longer than 7 and shorter than 10: 8 or 9.", steps=["Longer than 7: more than 7.", "Shorter than 10: less than 10.", "Test 6, 8, 11.", "Circle 8."],
-        say="“Is 6 longer than 7?”", student="“Tiny's line could be 8 cm.”", ell="Point to A for “longer than” and B for “shorter than”.",
+        say="“Is 6 longer than 7?”", student="“Nasser's line could be 8 cm.”", ell="Point to A for “longer than” and B for “shorter than”.",
         tier2="Put a finger on 7 and on 10 on the ruler; the answer is between.", watch="Circling 11. Response: “Is 11 shorter than 10?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
@@ -232,9 +232,9 @@ for p, g in zip(L["exit"], [
 # ---------- New design (Tim, 24 Nov): intro lines, tools, spaced warm-up ----------
 add_intros(L,
     prereq=["In this problem we find the longer pencil.", "In this problem we measure with cubes.", "In this problem we count on from 7."],
-    ido=["In this problem we measure a pencil in cm.", "In this problem we check Tiny. Does the line start at 0?"],
+    ido=["In this problem we measure a pencil in cm.", "In this problem we check Eman. Does the line start at 0?"],
     wedo=["In this problem we measure a crayon.", "In this problem we compare 2 lines.", "In this problem we find the nearest cm.",
-          "In this problem we find how long Tiny's line could be."],
+          "In this problem we find how long Nasser's line could be."],
     youdo=["In this problem we measure a marker.", "In this problem we measure an eraser.", "In this problem we measure a ribbon.",
            "In this problem we measure a tower.", "In this problem we compare 2 ribbons.", "In this problem we find the nearest cm.",
            "In this problem we check Joud. Does the strip start at 0?", "In this problem we find how tall Saad's tower could be."],
@@ -291,7 +291,7 @@ _SUP = {
                dict(concrete=["Put a finger on 6 on a real ruler.", "Slide to the next number: 7, then 8."], visual=["Point to 6, 7 on a number line.", "The next number is 8."],
                     say="“6, 7, 8. The ruler numbers go up in 1s.”", tools=[{"k": "numberline", "from": 0, "to": 15, "marks": [6, 7, {"at": 8, "show": "?"}]}])],
     "ido": [_m("pencil", 8), dict(_m("ribbon", 4, start=2), concrete=["Put a paper strip on a ruler from 2 to 6.", "Slide it so its start touches 0.", "Now the end is on 4: it is 4 cm, not 6."],
-                                  say="“Tiny read the end, 6, but the start was on 2. It is 4 cm long.”")],
+                                  say="“Eman read the end, 6, but the start was on 2. It is 4 cm long.”")],
     "wedo": [_m("crayon", 6), _two(7, 10), _m("ribbon", 5.3, near=5),
              dict(concrete=["Cut strips of 6, 8 and 11 cm.", "Lay each next to the 7 cm and 10 cm lines.", "Only 8 is longer than 7 and shorter than 10."],
                   visual=["Ring 7 and 10 on a ruler.", "The answer is between them: 8 or 9."], say="“Longer than 7 and shorter than 10: 8 cm.”",
@@ -412,7 +412,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8 cm', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 0, 'end': 8, 'object': 'pencil'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The line does not start at 0. It starts at 2, so it is 4 cm long.', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 2, 'end': 6, 'object': 'ribbon'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Eman right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The line does not start at 0. It starts at 2, so it is 4 cm long.', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 2, 'end': 6, 'object': 'ribbon'}),
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6 cm', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 0, 'end': 6, 'object': 'crayon'}),

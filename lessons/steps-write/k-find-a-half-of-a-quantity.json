@@ -218,19 +218,19 @@
   "answer": "5 is half of 10."
  },
  "youdo-6": {
-  "goal": "We decide: is Tiny's idea true or false? Then we find half of 8.",
+  "goal": "We decide: is Tariq's idea true or false? Then we find half of 8.",
   "steps": [
    "Count all: 8.",
    "Share 8 into 2 equal groups: 4 and 4.",
    "Count 1 group: 4.",
-   "Tiny said 2. 4 is not 2.",
+   "Tariq said 2. 4 is not 2.",
    "So circle False. Half of 8 is 4."
   ],
   "why": "8 shared into 2 equal groups is 4 and 4, so half of 8 is 4, not 2.",
   "say": [
    "Half is 1 of 2 equal groups.",
    "Half of 8 is 4, not 2.",
-   "Tiny is not right."
+   "Tariq is not right."
   ],
   "answer": "False: half of 8 is 4."
  },

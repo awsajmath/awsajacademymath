@@ -65,7 +65,7 @@ L = dict(
     wedo=[
         dict(prompt="Read the volume.", svg=B(15, maxv=20, n=4, labels="all"), work=LINE(), a="5 L; 15 L"),
         dict(prompt="Each bottle holds 2 L. Find the total.", svg=bottles(["2 L"] * 4, s=1.1, fs=28), work=frs("2, 4, 6, {B}", "{B} L"), a="8; 8 L"),
-        dict(prompt="Tiny says: “I measure a can of juice in liters.” Circle True or False.", work=TF + fr("A can is {B}. I use milliliters."),
+        dict(prompt="Rania says: “I measure a can of juice in liters.” Circle True or False.", work=TF + fr("A can is {B}. I use milliliters."),
              a="small · False"),
         dict(prompt="The bucket is half full. It has 3 L of water. Find the capacity of the bucket.", svg=B(3, maxv=6, n=6, labels=[3]),
              work=fr("The capacity is {B} L."), a="6 L"),
@@ -113,7 +113,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Read each question aloud. Real bottles and a bucket at a station.",
     skip="Protect: find what each line is worth and read on a line. Leave halfway (★★ 5) and shading (★★★ 7) until on-line reading is secure.",
     exits=["4 L: lines worth 2.", "Liters: a bath is a big amount."],
-    show="Show Tiny's can: “Should we measure a can of juice in liters? Why?” False: a can is small, use milliliters.",
+    show="Show Rania's can: “Should we measure a can of juice in liters? Why?” False: a can is small, use milliliters.",
     stems="“Each line is worth ___ L.” “The volume is ___ L.” “The capacity is ___ L.” “I use liters because it is a big amount.”",
     support="A bucket with a liter scale, 1 L and 2 L bottles, water or rice, a number line in 2s and 5s.",
 )

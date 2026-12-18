@@ -102,8 +102,8 @@
   },
   {
    "n": 12,
-   "say": "Read Tiny's tens line and check it.",
-   "ask": "Is Tiny's tens line right?",
+   "say": "Read Jaber's tens line and check it.",
+   "ask": "Is Jaber's tens line right?",
    "look_for": {
     "right": "False. The 4 is 4 tens: 2,541 × 40 = 101,640 (0 placeholder).",
     "mistake": "Says True: forgets the 0 placeholder."
@@ -219,7 +219,7 @@
   },
   {
    "n": 25,
-   "say": "Read Tiny's tens line and check it.",
+   "say": "Read Dana's tens line and check it.",
    "ask": "What is the mistake?",
    "look_for": {
     "right": "a) it should be × 30",

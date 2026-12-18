@@ -131,7 +131,7 @@ L = dict(
         P(350, 80, stars=2, helper=True),
         P(60, 20, stars=3, unit="riyals", prompt="A shirt costs QR 60. It is 20% off. How many riyals off?"),
         P(40, 75, stars=3, prompt="There are 40 students. 75% walk to school. How many students walk?", multistep=True),
-        dict(stars=3, prompt="Tiny says: “10% of 50 is 10.” Circle True or False. Explain.", svg=pbar(50, 10, upto=0, ask=False),
+        dict(stars=3, prompt="Asma says: “10% of 50 is 10.” Circle True or False. Explain.", svg=pbar(50, 10, upto=0, ask=False),
              work=frame('True &nbsp; False') + frame(f'10% of 50 = {BOX}'), wide=True, a="5 (False: 10% of 50 = 50 ÷ 10 = 5)"),
     ],
     exit=[
@@ -208,7 +208,7 @@ finish(L, {
         note(60, 20, "★★★ 20% off means the riyals taken off the price.", tell="“Find 20% of QR 60.”",
              watch="Writing QR 48 (the new price). Response: “The question asks how many riyals off.”"),
         note(40, 75, "★★★", tell="“75% is 3 of 4 equal parts.”", ell="Show 4 groups of 10 students. Frame: “30 students walk.”"),
-        N("We check if 10% of 50 is 10.", "★★★ 10% is the whole ÷ 10, so it depends on the whole.", ["100% is 50.", "10% = 50 ÷ 10 = 5.", "Tiny is wrong: False."],
+        N("We check if 10% of 50 is 10.", "★★★ 10% is the whole ÷ 10, so it depends on the whole.", ["100% is 50.", "10% = 50 ÷ 10 = 5.", "Asma is wrong: False."],
           "Frame: “False. 10% of 50 is 5.”", "Give the bar with 50 written under 100%. Student finds one part.",
           "Circling True. Response: “What is 50 ÷ 10?”", tell="“Find 10% of 50. Then decide.”",
           tools=[BAR(50)], best=[BAR(50), PG(10)], support=sup(50, 10)),

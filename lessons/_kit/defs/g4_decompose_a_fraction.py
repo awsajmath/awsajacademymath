@@ -116,8 +116,8 @@ L = dict(
                                                                      xeq([("m", 2, 3, 5), "=", "1", "+", "1", "+", (3, 5)], fs=34),
                                                                      xeq([("m", 2, 3, 5), "=", (None, 5), "+", (None, 5), "+", (3, 5)], fs=34), gap=6),
              a="2 3/5 = 5/5 + 5/5 + 3/5"),
-        dict(stars=3, prompt="Tiny is wrong. Explain the mistake. Write it the right way.", svg=bubble("Tiny", [(4, 10), "=", (1, 5), "+", (3, 5)], fs=44),
-             work=lines(2) + f'<div class="vis">{blank_eq((4, 10), 2, fs=36)}</div>', a="Tiny split the denominator too. The denominator stays 10: 4/10 = 1/10 + 3/10 (or 2/10 + 2/10). (1/5 + 3/5 = 4/5, too big.)"),
+        dict(stars=3, prompt="Hamad is wrong. Explain the mistake. Write it the right way.", svg=bubble("Hamad", [(4, 10), "=", (1, 5), "+", (3, 5)], fs=44),
+             work=lines(2) + f'<div class="vis">{blank_eq((4, 10), 2, fs=36)}</div>', a="Hamad split the denominator too. The denominator stays 10: 4/10 = 1/10 + 3/10 (or 2/10 + 2/10). (1/5 + 3/5 = 4/5, too big.)"),
     ],
     exit=[
         dict(wide=True, prompt="Write 4/6 as a sum in two different ways.", svg=col(blank_eq((4, 6), 2, fs=40), blank_eq((4, 6), 3, fs=40), gap=14),
@@ -148,7 +148,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Thinks there is only one answer:</b> collect different answers on the board; all are right if the numerators add up.</li><li><b>Forgets that 1 whole = d/d:</b> “How many quarters make 1 whole?”</li></ul>
 <h4>If stuck</h4><p>Forced choice: “Is it 2/10 or 3/10? Count the steps.”</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Colored pencils, fraction strips and number lines on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: read a colored bar as a sum, and write one decomposition. Leave mixed numbers and Tiny (★★★) until splitting is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: read a colored bar as a sum, and write one decomposition. Leave mixed numbers and Hamad (★★★) until splitting is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4/6 two ways. Shows: more than one decomposition, same denominator.</li><li>1 2/5 = 5/5 + 2/5. Shows: a whole is d/d.</li></ul>
 <h4>Show call</h4><p>Show 5/12 = 2/6 + 3/6: “What mistake was made?” (The denominator was split too: 6 + 6 = 12. 2/6 + 3/6 = 5/6. It should be 5/12 = 2/12 + 3/12.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -213,9 +213,9 @@ for p, g in zip(L["youdo"], [
         tell="“A whole bar is 5 fifths.”", ell="Frame: “1 whole is ___ fifths.”",
         tier2="SPED access: “Is this bar a whole or a part?”", watch="Writing 1/5 + 1/5 + 3/5. “Each whole is all 5 parts.”",
         reveals="Links wholes to fractions. Skip if overloaded."),
-    _gd(intro="Find Tiny's mistake.", point="★★★ Tiny split the denominator: 4/10 = 1/10 + 3/10.", steps="1. Check the denominators: are they 10? 2. Add Tiny's sum: 1/5 + 3/5 = 4/5. 3. Is that 4/10? 4. Write it right.",
-        tell="“Look out: the bottom number stays the same when you split.”", ell="Frame: “Tiny is wrong because ___.”",
-        tier2="Draw 1/5 + 3/5 on a bar and compare with 4/10.", watch="Agreeing with Tiny. “Are fifths the same size as tenths?”",
+    _gd(intro="Find Hamad's mistake.", point="★★★ Hamad split the denominator: 4/10 = 1/10 + 3/10.", steps="1. Check the denominators: are they 10? 2. Add Hamad's sum: 1/5 + 3/5 = 4/5. 3. Is that 4/10? 4. Write it right.",
+        tell="“Look out: the bottom number stays the same when you split.”", ell="Frame: “Hamad is wrong because ___.”",
+        tier2="Draw 1/5 + 3/5 on a bar and compare with 4/10.", watch="Agreeing with Hamad. “Are fifths the same size as tenths?”",
         reveals="Understands the denominator names the part size. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [

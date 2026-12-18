@@ -45,10 +45,10 @@
   {
    "id": "K_Number_bonds_within_10-exit-2",
    "n": 2,
-   "prompt": "Tiny says 5 + 1 is a bond to 5. Is Tiny right? Circle yes or no.",
+   "prompt": "Joud says 5 + 1 is a bond to 5. Is Joud right? Circle yes or no.",
    "kind": "text",
    "answer_line": "Yes No\n5 + 1 = ___",
-   "read_aloud": "Say: \"Tiny says 5 + 1 is a bond to 5. Is Tiny right? Circle yes or no.\" Point to the picture.",
+   "read_aloud": "Say: \"Joud says 5 + 1 is a bond to 5. Is Joud right? Circle yes or no.\" Point to the picture.",
    "ccss": "K.OA.A.3",
    "source_lesson": {
     "title": "Number bonds within 10",
@@ -60,7 +60,7 @@
    "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 316.8 48\" width=\"316.8\" height=\"48\"><circle data-cell=\"0\" cx=\"24\" cy=\"24\" r=\"20\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"72\" cy=\"24\" r=\"20\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"120\" cy=\"24\" r=\"20\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"168\" cy=\"24\" r=\"20\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"216\" cy=\"24\" r=\"20\" fill=\"#d62828\" stroke=\"#222\" stroke-width=\"2.2\"/><circle data-cell=\"0\" cx=\"292.8\" cy=\"24\" r=\"20\" fill=\"#f2c300\" stroke=\"#222\" stroke-width=\"2.2\"/></svg>",
    "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">5 + 1 = <span class=\"box\"></span></p>",
    "teacher": {
-    "introduce": "In this problem we check Tiny: is 5 + 1 a bond to 5?",
+    "introduce": "In this problem we check Joud: is 5 + 1 a bond to 5?",
     "ell": "Read aloud; thumbs up or down before they circle.",
     "tier2": "Read aloud; let them touch-count the 6 counters."
    }

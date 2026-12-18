@@ -90,7 +90,7 @@ L = dict(
              work=tf_rows("623 + 1,240 = 1,863", "2,483 − 617 = 1,866", "1,860 + 623 = 2,493"), a="True. True. False (2,483)."),
         dict(stars=2, prompt="Find 5,203 − 1,189. Then check with the inverse.",
              work=fr("5,203 − 1,189 = {B}") + fr("{B} + 1,189") + fr("= {B}"), a="4,014. 4,014 + 1,189 = 5,203.", multistep=True),
-        dict(stars=3, prompt="Tiny says: 627 + ? = 943. The missing number is 1,570. Estimate to show Tiny is wrong. Explain why.",
+        dict(stars=3, prompt="Tamim says: 627 + ? = 943. The missing number is 1,570. Estimate to show Tamim is wrong. Explain why.",
              work=fr("900 − 600 = {B}") + lines(1), a="About 300, so 1,570 is far too big. The missing number is 316 (943 − 627).", multistep=True),
         dict(stars=3, prompt="Find 6,004 − 729. Then check with the inverse.",
              work=fr("6,004 − 729 = {B}") + fr("{B} + 729 = {B}"), a="5,275. 5,275 + 729 = 6,004.", multistep=True),
@@ -122,9 +122,9 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Talal's check:</b> “The same addition gives the same mistake. Use the inverse.”</li><li><b>Circling 271 − 787:</b> “Can we take the whole from a part?”</li></ul>
 <h4>If stuck</h4><p>Small numbers first: 6 + 4 = 10, check 10 − 4 = 6. Then the 4-digit numbers.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Draw a bar for every check.</p>
-<h4>Skip if overloaded</h4><p>Protect: one inverse check (whole − part) with a bar. Leave the estimate reasoning (Tiny) until inverse checking is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: one inverse check (whole − part) with a bar. Leave the estimate reasoning (Tamim) until inverse checking is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4,647 − 1,432 = 3,215. Shows: uses the inverse from the whole.</li><li>Mo: 2,317 + 1,195 = 3,512, not 3,412. Shows: uses the inverse to find a wrong answer.</li></ul>
-<h4>Show call</h4><p>Tiny: 627 + ? = 943, “I think it is 1,570.” “Show by estimating that Tiny is wrong.” (About 900 − 600 = 300; the answer is 316.)</p>""",
+<h4>Show call</h4><p>Tamim: 627 + ? = 943, “I think it is 1,570.” “Show by estimating that Tamim is wrong.” (About 900 − 600 = 300; the answer is 316.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“If ___ is the whole and ___ is a part, then ___ is the other part.” “The inverse of + is −.” “To check I subtracted, I add the 2 parts.”</p><h4>Support</h4><p>Bar model cards, place value counters, a Th H T O grid.</p>""",
 }
@@ -218,9 +218,9 @@ _NOTES = {
              steps="1. Subtract on the grid (exchange across the 0). 2. Add your answer and 1,189. 3. Do you get 5,203?", tell="“First calculate. Then check with the inverse.”",
              ell="Frame: “I check with ___ + ___.”", tier2="Counters for the exchange.", watch="Writing 4,186 (smaller from bigger). Response: “The check will show it: add back.”",
              tools=[COLT("5,203", "1,189"), COLT("4,014", "1,189", "+")]),
-        dict(intro="In this problem we estimate to show Tiny is wrong.", point="★★★ 943 − 627 ≈ 900 − 600 = 300. 1,570 is far too big; the missing number is 316.",
+        dict(intro="In this problem we estimate to show Tamim is wrong.", point="★★★ 943 − 627 ≈ 900 − 600 = 300. 1,570 is far too big; the missing number is 316.",
              steps="1. The missing number = 943 − 627. 2. Round: 900 − 600 = 300. 3. 1,570 is not near 300. 4. Explain.", tell="“A missing part is smaller than the whole.”",
-             ell="Frame: “Tiny is wrong because ___.”", tier2="Bar model: whole 943, parts 627 and ?.", watch="Adding 627 + 943. Response: “Is 943 the whole or a part?”",
+             ell="Frame: “Tamim is wrong because ___.”", tier2="Bar model: whole 943, parts 627 and ?.", watch="Adding 627 + 943. Response: “Is 943 the whole or a part?”",
              tools=[BM(943, [627, "?"])], reveals="Uses an estimate to judge an answer. Skip if overloaded."),
         dict(intro="In this problem we subtract 6,004 − 729, then check.", point="★★★ Across 2 zeros: 5,275. Check: 5,275 + 729 = 6,004.",
              steps="1. Line up 729 under the ones. 2. Exchange across the zeros. 3. Add your answer and 729 to check.", tell="“Line up the ones first.”",

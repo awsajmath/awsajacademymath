@@ -124,7 +124,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Times table square on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: listing multiples and ringing the common ones. Leave ★★★ (towers, hot dogs) until lists are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 and 8: 8, 16, 24. Shows: the first common multiple is not the product (32).</li><li>Every 4 and every 6 days: 12 days. Shows: uses the first common multiple in context.</li></ul>
-<h4>Show call</h4><p>Tiny says: “4 × 10 = 40, so the common multiples of 4 and 10 are 40, 80, 120.” “What did Tiny miss?” (20 and 60.) Then true or false: “Any two numbers have common multiples that never run out.” (True.)</p>""",
+<h4>Show call</h4><p>Lulwa says: “4 × 10 = 40, so the common multiples of 4 and 10 are 40, 80, 120.” “What did Lulwa miss?” (20 and 60.) Then true or false: “Any two numbers have common multiples that never run out.” (True.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The multiples of ___ are ___.” “___ is a common multiple of ___ and ___ because ___.” “The first common multiple is ___.”</p><h4>Support</h4><p>Times table square, hundred square, cubes.</p>""",
 }

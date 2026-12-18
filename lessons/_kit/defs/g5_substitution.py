@@ -66,7 +66,7 @@ L = dict(
         cq("p = 7 and q = 3. Find the value of 2p + q.", "2p + q =", "17 (14 + 3)", stars=2, multistep=True),
         dict(stars=3, prompt="The rule for a pattern is 4n + 1. Complete the table.", svg=stable(["n", "4n + 1"], [["1", None], ["2", None], ["10", None]]),
              a="5; 9; 41"),
-        dict(stars=3, prompt="a = 4. Tiny says: “3a + 1 = 4, because a is 1.” Circle True or False. Explain.",
+        dict(stars=3, prompt="a = 4. Dhiyab says: “3a + 1 = 4, because a is 1.” Circle True or False. Explain.",
              work=TF + fr("a = 4, so 3a + 1 = {B}."), a="13; False: the value of a is given as 4"),
     ],
     exit=[
@@ -173,7 +173,7 @@ attach(L, {
           "Build each term with cubes worth n and 1 counter.", "Writing 13 for n = 10 (counting on by 4). Response: “Substitute 10: 4 × 10 + 1.”",
           tell="“Substitute n. Do not count on.”", tools=[RT("× 4 + 1", [1, 2, 10])],
           reveals="Uses the rule for any term."),
-        N("In this problem we explain Tiny's mistake.", "The value of a is given: a = 4. Tiny used 1 because a is the first letter. 3 × 4 + 1 = 13.",
+        N("In this problem we explain Dhiyab's mistake.", "The value of a is given: a = 4. Dhiyab used 1 because a is the first letter. 3 × 4 + 1 = 13.",
           ["Read “a = 4”.", "3 × 4 + 1 = 13.", "Circle False."], "Frame: “a = 4, so 3a + 1 = 13.”",
           "Point to “a = 4” in the question.", "Circling True. Response: “What does the question say a is?”",
           tell="“The question tells you the value.”",

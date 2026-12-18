@@ -261,3 +261,805 @@ def size_class(t, text):
         g = nums(r"÷ (\d+)")
         return {"big": 1 if g[0] > 9 else 0} if g else {}
     return {}
+
+
+# ---------------------------------------------------------------- round 4 (Dec 18): Tiny checks, Draw it, Circle the picture
+# Each returns the lesson's own params, and the tier field c read from the lesson's own numbers (the same classes the
+# solvers in multdiv4_test.js use), so Same is the lesson's own level.
+NOUN4 = {"cookies": "cookie", "apples": "apple", "buttons": "button", "counters": "counter", "coins": "coin", "strawberries": "strawberry",
+         "dates": "date", "shells": "shell", "sheep": "sheep", "cows": "cow", "chicks": "chick", "cakes": "cake", "raisins": "raisin",
+         "cubes": "cube", "seeds": "seed"}
+
+
+def _band(x, cuts):
+    i = 0
+    while i < len(cuts) and x > cuts[i]:
+        i += 1
+    return i
+
+
+def _isprime(n):
+    return n > 1 and all(n % d for d in range(2, int(n ** 0.5) + 1))
+
+
+def claim_class(s):
+    """the claim's kind and class (multdiv4_test.js claim()), or None"""
+    N = lambda x: int(x.replace(",", ""))
+    m = re.match(r"([\d,]+) × ([\d,]+) = [\d,]+$", s)
+    if m:
+        a, b = N(m[1]), N(m[2])
+        if a <= 1 or b <= 1:
+            return "zero", _band(b if a <= 1 else a, [12, 99])
+        big, small = max(a, b), min(a, b)
+        c = 5 if small >= 13 else 4 if big >= 1000 else 3 if big >= 100 else 2 if big >= 13 else 0 if (a in (2, 5, 10) or b in (2, 5, 10)) and big <= 10 else 1
+        return "mul", c
+    m = re.match(r"([\d,]+) ÷ (\d+) = ([\d,]+) r \d+$", s)
+    if m:
+        a, b = N(m[1]), int(m[2])
+        return "rem", 3 if b >= 12 else 2 if a >= 1000 else 1 if a >= 100 else 0
+    m = re.match(r"([\d,]+) ÷ ([\d,]+) = [\d,]+$", s)
+    if m:
+        a, b = N(m[1]), N(m[2])
+        q = a / b
+        return "div", (5 if a >= 1000 else 4) if b >= 12 else 3 if a >= 1000 else 2 if a >= 100 and q >= 12 else 1 if q >= 12 else 0
+    m = re.match(r"half of (\d+) is \d+$", s, re.I)
+    if m:
+        return "half", _band(int(m[1]) // 2, [5, 10, 24])
+    m = re.match(r"double (\d+) is \d+$", s, re.I)
+    if m:
+        return "double", _band(int(m[1]), [5, 10, 24])
+    m = re.match(r"([\d,]+) is (?:even|odd)$", s)
+    if m:
+        return "even", _band(N(m[1]), [20, 99])
+    m = re.match(r"[\d,]+ is a multiple of (\d+)$", s)
+    if m:
+        d = int(m[1])
+        return "multiple", 0 if d in (2, 5, 10) else 1 if d <= 4 else 2 if d <= 9 else 3
+    m = re.match(r"\d+ is a factor of (\d+)$", s)
+    if m:
+        return "factor", _band(int(m[1]), [20, 50])
+    m = re.match(r"\d+, \d+ and \d+ are factors of (\d+)$", s)
+    if m:
+        return "factors3", _band(int(m[1]), [12, 30])
+    m = re.match(r"(\d+) is (?:a )?prime(?: number)?$", s)
+    if m:
+        return "prime", _band(int(m[1]), [20, 50])
+    m = re.match(r"(?:All multiples of (\d+) are multiples of|Every number divisible by (\d+) is divisible by) (\d+)$", s)
+    if m:
+        a, b = int(m[1] or m[2]), int(m[3])
+        sm = (2, 4, 5, 10)
+        return "allmult", 0 if a in sm and b in sm else 2 if max(a, b) >= 12 else 1
+    return None
+
+
+SENT4 = (r"[\d,]+ [×÷] [\d,]+ = [\d,]+(?: r \d+)?|half of \d+ is \d+|double \d+ is \d+|\d+ is (?:even|odd)|\d+ is a multiple of \d+"
+         r"|\d+, \d+ and \d+ are factors of \d+|\d+ is prime|All multiples of \d+ are multiples of \d+|Every number divisible by \d+ is divisible by \d+")
+
+
+def _claim(text):
+    story, work = (text.split(" | ", 1) + [""])[:2]
+    P = {}
+    rows = re.findall(r"(\d+ is a factor of \d+|\d+ is a prime number)\. True False", work)
+    if story == "Circle True or False." and len(rows) == 3:
+        cs = [claim_class(x) for x in rows]
+        return {"kind": cs[0][0], "rows": 1, "c": max(c for k, c in cs)}
+    m = re.search(SENT4, story, re.I)
+    s = m.group(0) if m else ""
+    sp = re.match(r"(Tiny|[A-Z][a-z]+) says", story)
+    sp = sp.group(1) if sp else None
+    c = claim_class(s)
+    if not c:
+        return {}
+    P["kind"], P["c"] = c
+    P["who"] = "tiny" if sp == "Tiny" else "name" if sp else "none"
+    P["ask"] = "tf" if "True or False" in story else "correct" if "correct?" in story else "agree" if "Agree" in story else "yesno"
+    if s.startswith("Every number divisible"):
+        P["phrase"] = "div"
+    return P
+
+
+def _fairpic(text):
+    for k, rx in (("fairyes", r"Circle yes if it is fair"), ("pickfair", r"Circle the plates that are fair"), ("pickeq", r"Circle the equal groups"), ("double", r"Is it a double"),
+                  ("same", r"The same\?"), ("parts", r"Are the 2 parts equal"), ("equal", r"Are the (?:2 )?groups equal"), ("fair", r"Is it fair")):
+        if re.search(rx, text):
+            return {"ask": k}
+    return {}
+
+
+def _pkdraw(text):
+    P = {}
+    m = re.search(r"(\d+) ([a-z]+)", text)
+    nums = [int(x) for x in re.findall(r"\d+", text.split(" | ")[0])]
+    w = re.search(r"\b(" + "|".join(NOUN4) + r")\b", text)
+    if w:
+        P["obj"] = NOUN4[w.group(1)]
+    if text.startswith("Share the"):
+        P["form"] = "onplates"
+    elif text.startswith("Draw the"):
+        P["form"] = "counters"
+    elif "equal groups of" in text:
+        P["form"] = "equal"
+    elif text.startswith("Put the"):
+        P["form"] = "put"
+    if "teddies" in text:
+        P["holder"] = "teddies"
+    if "Circle how many each" in text:
+        P["ask"] = "circle"
+    elif "left over" in text:
+        P["ask"] = "left"
+    n = nums[0] if nums else 4
+    g = nums[1] if len(nums) > 1 else 2
+    P["c"] = 3 if n > 12 else (0 if n <= 4 else 1) if g == 2 else 2
+    return P
+
+
+PKGROUP_LEADS = [
+    (r"^Put (\d+) sheep in each field\. How many fields do we need\?", "Put {k} sheep in each field. How many fields do we need?", "sheep", {}),
+    (r"^Put the (\d+) sheep (\d+) in a field\.", "Put the {n} sheep {k} in a field. How many fields do you use? Circle.", "sheep", {"circ": 1, "nk": 1}),
+    (r"^Put the cows in groups of (\d+)\.", "Put the cows in groups of {k}. How many fields?", "cow", {}),
+    (r"^Put the chicks in groups of (\d+)\.", "Put the chicks in groups of {k}. How many are left over?", "chick", {"ask": "left"}),
+    (r"^Put (\d+) cakes on each plate\.", "Put {k} cakes on each plate. How many plates?", "cake", {}),
+    (r"^Show (\d+) raisins on each cookie\.", "Show {k} raisins on each cookie. Count the cookies.", "raisin", {}),
+    (r"^Show towers of (\d+) cubes\.", "Show towers of {k} cubes. Count the towers.", "cube", {}),
+    (r"^Show (\d+) seeds in each pot\.", "Show {k} seeds in each pot. Find what is left.", "seed", {"ask": "left"}),
+    (r"^Count the groups of (\d+)\. Circle the number\.", "Count the groups of {k}. Circle the number.", "counter", {"circ": 1}),
+    (r"^1\. Circle groups of (\d+)\. 2\. Circle the number of groups\.", "1. Circle groups of {k}. 2. Circle the number of groups.", "counter", {"circ": 1}),
+    (r"^1\. Circle groups of (\d+)\. 2\. Color the one left over\.", "1. Circle groups of {k}. 2. How many are left over?", "counter", {"ask": "left"}),
+    (r"^Draw a loop around each group of (\d+)\. Circle the one left over\.", "Draw a loop around each group of {k}. How many are left over?", "counter", {"ask": "left"}),
+    (r"^Draw a loop around each group of (\d+)\. \|", "Draw a loop around each group of {k}. How many groups?", "counter", {}),
+    (r"^\| Put (\d+) counters in groups of (\d+)\.", "Put {n} counters in groups of {k}. How many groups?", "counter", {"unit": 1, "nk": 1}),
+]
+
+
+def _pkgroup(text):
+    for rx, lead, obj, extra in PKGROUP_LEADS:
+        m = re.search(rx, text)
+        if m:
+            P = {"lead": lead, "obj": obj}
+            P.update({k: v for k, v in extra.items() if k != "nk"})
+            if extra.get("nk"):
+                n = int(m.group(1))
+                P["c"] = 0 if n <= 8 else 1 if n <= 12 else 2 if n <= 16 else 3
+            return P
+    return {}
+
+
+def _oddeven(text):
+    m = re.match(r"Show (\d+) counters in 2 groups\. (Circle|Find:) (odd or even|even or odd)\.", text)
+    if m:
+        n = int(m.group(1))
+        return {"form": "pic", "lead": "Show {n} counters in 2 groups. " + m.group(2) + " " + m.group(3) + ".", "order": "eo" if m.group(3).startswith("even") else "oe", "c": _band(n, [5, 10, 20])}
+    if text.startswith("Count all the counters"):
+        return {"form": "pic", "order": "eo"}
+    m = re.match(r"(Circle the pairs|Make pairs)\. Is (\d+) odd or even\?", text)
+    if m:
+        return {"form": "num", "lead": m.group(1) + ". Is {n} odd or even?", "c": _band(int(m.group(2)), [5, 10, 20, 99])}
+    if text.startswith("Circle odd or even."):
+        ns = [int(x) for x in re.findall(r"(\d+) is odd even", text)]
+        return {"form": "rows", "c": _band(max(ns), [5, 10, 20, 99])}
+    return {}
+
+
+def _circleall(text):
+    head, work = (text.split(" | ", 1) + [""])[:2]
+    m = re.search(r"multiples of (\d+)", head)
+    if m:
+        d = int(m.group(1))
+        return {"kind": "multiple", "m": d, "c": 0 if d in (2, 5, 10) else 1 if d <= 4 else 2 if d <= 9 else 3}
+    m = re.search(r"factors of (\d+)", head)
+    if m:
+        return {"kind": "factor", "c": _band(int(m.group(1)), [20, 50])}
+    nums = [int(x) for x in re.findall(r"\b\d+\b", re.sub(r"[a-d]\) ", "", work))] or [int(x) for x in re.findall(r"\d+", head)]
+    if "prime" in head:
+        return {"kind": "prime", "c": _band(max(nums or [20]), [20, 50])}
+    m = re.search(r"divisible by (\d+)", head)
+    if m:
+        d = int(m.group(1))
+        return {"kind": "divisible", "m": d, "c": 0 if d in (2, 5, 10) else 1 if d in (3, 9) else 2}
+    if "even" in head:
+        return {"kind": "even", "c": _band(max(nums or [20]), [20, 99])}
+    return {}
+
+
+ROUND4 = {"multdiv_claim": _claim, "multdiv_fairpic": _fairpic, "multdiv_pkdraw": _pkdraw, "multdiv_pkgroup": _pkgroup, "multdiv_oddeven": _oddeven, "multdiv_circleall": _circleall}
+ROUND3.update(ROUND4)
+
+
+# ---- round 4b: multdiv_lines (a frame of number lines with boxes; the lesson's numbers become a template) ----
+from fractions import Fraction as _F
+
+_NUM5 = r"\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?"
+_TOK5 = re.compile(r"\s*(" + _NUM5 + r"|[×÷+−=])")
+
+
+def _tok5(s):
+    out, i, s = [], 0, s.strip()
+    while i < len(s):
+        m = _TOK5.match(s, i)
+        if not m:
+            return None
+        g = m.group(1)
+        out.append(_F(g.replace(",", "")) if g[0].isdigit() else g)
+        i = m.end()
+        while i < len(s) and s[i] == " ":
+            i += 1
+    return out
+
+
+def _parses5(toks):
+    """Every way to read the flat frame as lines of segments; a box ("B") goes where a number is missing."""
+    res = []
+
+    def go(i, lines, segs, seg, expect):
+        if len(res) > 64:
+            return
+        if expect == "E":
+            if i < len(toks) and not isinstance(toks[i], str):
+                go(i + 1, lines, segs, seg + [toks[i]], "O")
+            else:
+                go(i, lines, segs, seg + ["B"], "O")
+            if seg == [] and segs and i < len(toks) and toks[i] != "=":  # "= 1 × 8" or "= × 3": a box here, then a new line
+                go(i, lines + [segs + [["B"]]], [], [], "E")
+            return
+        if i == len(toks):
+            res.append(lines + [segs + [seg]])
+            return
+        t = toks[i]
+        if not isinstance(t, str):
+            go(i, lines + [segs + [seg]], [], [], "E")
+        elif t == "=":
+            go(i + 1, lines, segs + [seg], [], "E")
+        else:
+            go(i + 1, lines, segs, seg + [t], "E")
+            if segs:  # "= 0.332 ÷ 10": the line may end at the number and the next one start with a box
+                go(i, lines + [segs + [seg]], [], [], "E")
+
+    go(0, [], [], [], "E")
+    return res
+
+
+def _ev5(seg):
+    """Value of a segment with no box (× ÷ before + −)."""
+    terms, ops, cur, op = [], [], seg[0], None
+    for j in range(1, len(seg), 2):
+        o, x = seg[j], seg[j + 1]
+        if o in "×÷":
+            if o == "÷" and x == 0:
+                return None
+            cur = cur * x if o == "×" else cur / x
+        else:
+            terms.append(cur)
+            ops.append(o)
+            cur = x
+    terms.append(cur)
+    v = terms[0]
+    for o, x in zip(ops, terms[1:]):
+        v = v + x if o == "+" else v - x
+    return v
+
+
+def _solve5(seg, V):
+    """The box value that makes the segment equal V (one box)."""
+    lo, hi = _F(0), _F(1)
+    a = _ev5([x if x != "B" else lo for x in seg]) if True else None
+    try:
+        a = _ev5([x if x != "B" else _F(0) for x in seg])
+        b = _ev5([x if x != "B" else _F(1) for x in seg])
+        c = _ev5([x if x != "B" else _F(2) for x in seg])
+    except ZeroDivisionError:
+        a = None
+    if a is not None and b is not None and c is not None and b - a == c - b and b != a:
+        return (V - a) / (b - a)  # linear in the box
+    # the box divides: seg = k / box (a ÷ box, possibly × or ÷ after)
+    try:
+        k = _ev5([x if x != "B" else _F(1) for x in seg])
+        k2 = _ev5([x if x != "B" else _F(2) for x in seg])
+    except ZeroDivisionError:
+        return None
+    if k is not None and k2 is not None and k2 * 2 == k and V != 0:
+        return k / V
+    return None
+
+
+def _term5(x):
+    return x.denominator & (x.denominator - 1) == 0 or all(p in (2, 5) for p in _pf5(x.denominator))
+
+
+def _pf5(n):
+    out, d = [], 2
+    while d * d <= n:
+        while n % d == 0:
+            out.append(d)
+            n //= d
+        d += 1
+    if n > 1:
+        out.append(n)
+    return out
+
+
+def _check5(lines):
+    """Solve a parse; None if it does not work. Returns (values of the boxes, line kinds)."""
+    vals, boxes, kinds = [], [], []
+    for segs in lines:
+        nb = sum(s.count("B") for s in segs)
+        if len(segs) < 2:
+            return None
+        if len(segs) == 2 and segs[0] in (["B", "+", "B"], ["B", "−", "B"]) and segs[1] == ["B"] and len(vals) >= 2:
+            r = vals[-2] + vals[-1] if segs[0][1] == "+" else vals[-2] - vals[-1]
+            if r < 0:
+                return None
+            boxes += [vals[-2], vals[-1], r]
+            vals.append(r)
+            kinds.append("sum")
+            continue
+        segs = [list(s) for s in segs]
+        kind = "line"
+        full = [s for s in segs if "B" not in s]
+        if not full and segs[0][0] == "B" and vals:
+            segs[0][0] = vals[-1]
+            boxes.append(vals[-1])
+            kind = "carry"
+            full = [s for s in segs if "B" not in s]
+        if not full or any(s.count("B") > 1 for s in segs):
+            return None
+        V = _ev5(full[0])
+        if V is None or V < 0 or any(_ev5(s) != V for s in full):
+            return None
+        for s in segs:
+            if "B" in s:
+                x = _solve5(s, V)
+                if x is None or x < 0 or not _term5(x):
+                    return None
+                boxes.append(x)
+        vals.append(V)
+        kinds.append(kind)
+    return boxes, kinds
+
+
+def _key5(lines, r):
+    """How likely a reading is the lesson's own. A line with 3 or more full sides is 3 lines run together (320 ÷ 10 = 3,200 ÷ 100 ...);
+    "2 × 5 = × 2 =" is a box that carries the line above (unless the box is the line above's answer: "9 × 5 = − 5" after 10 × 5 = 50);
+    a later line starting with a box is rare; then fewer lines, then fewer boxes."""
+    boxes, kinds = r
+    vals, pen, runs = [], 0, 0
+    for i, segs in enumerate(lines):
+        full = [s for s in segs if "B" not in s]
+        p10 = [f for f in full if len(f) == 3 and f[1] in "×÷" and f[2] in (10, 100, 1000)]
+        runs += len(full) >= 3 or (len(full) >= 2 and len(p10) == len(full))
+        if kinds[i] == "carry":
+            pen += 2
+        elif i and segs[0][0] == "B":
+            pen += 1
+        if kinds[i] == "line" and len(segs) > 2 and segs[1][0] == "B" and len(segs[1]) > 1:
+            V = _ev5(full[0]) if full else None
+            box = _solve5(segs[1], V) if V is not None else None
+            if box is None or box not in vals:
+                pen += 3
+        full = [s for s in segs if "B" not in s]
+        if kinds[i] == "line" and full:
+            vals.append(_ev5(full[0]))
+        elif kinds[i] == "sum":
+            vals.append(boxes[-1] if False else None)
+    return (-runs, -pen, -len(lines), -len(boxes))
+
+
+def _parse5(frame):
+    toks = _tok5(frame)
+    if not toks:
+        return None
+    if not any(t in ("×", "÷") for t in toks if isinstance(t, str)) and not (len(toks) <= 4 and "=" in toks):
+        return None  # + and − only: one short sentence (a prerequisite "40 − 4 =" or "26 = 20 +")
+    best = None
+    for lines in _parses5(toks):
+        r = _check5(lines)
+        if r is None or not r[0]:
+            continue
+        key = _key5(lines, r)
+        if best is None or key > best[0]:
+            best = (key, lines, r)
+    return best and (best[1], best[2])
+
+
+def _dstr5(x):
+    if x.denominator == 1:
+        return str(x.numerator)
+    s = "%.6f" % float(x)
+    return s.rstrip("0").rstrip(".")
+
+
+def _lvl5(x):
+    """(level, e): the number is m × 10^e, m not ending in 0; level sizes m."""
+    s = _dstr5(x)
+    e = -len(s.split(".")[1]) if "." in s else 0
+    m = int(s.replace(".", ""))
+    while m and m % 10 == 0:
+        m //= 10
+        e += 1
+    if m <= 1:
+        return None, e
+    lv = 0 if m <= 5 else 1 if m <= 9 else 2 if m <= 12 else 3 if m <= 99 else 4 if m <= 999 else 5 if m <= 9999 else 6
+    return lv, e
+
+
+LINES_LEADS = re.compile(r"^(?:Complete\.|Work out\.|Find the missing numbers?\.|Write the missing numbers?\.|Multiply\.|Divide\.|Complete the division\.|"
+                         r"Complete the multiplication\.|Use the array\. Complete\.|Use factors\. Complete\.|Write the multiplications for the arrays\.)?")
+
+
+def _model5(lines, head):
+    """The lesson's numbers as letters (a, b ... smallest first), their sizes, the links between them and the lead."""
+    nums = [t for segs in lines for s in segs for t in s if not isinstance(t, str)]
+    hn = [_F(x.replace(",", "")) for x in re.findall(_NUM5, head)]
+    two = bool(re.search(r"\b(?:[Dd]ouble|[Hh]alve|[Hh]alf|twice)\b", head))
+    plus = any(t in ("+", "−") for segs in lines for s in segs for t in s) or bool(re.search(r"[+−]|[Pp]artition| and \d", head))
+
+    def const(x):
+        if x in (0, 1) or (two and x == 2):
+            return True
+        lv, e = _lvl5(x)
+        return lv is None
+    vs = sorted({x for x in nums + hn if not const(x)})
+    if len(vs) > 10:
+        return None
+    name = {x: "abcdefghij"[i] for i, x in enumerate(vs)}
+
+    def nm(x):
+        return name.get(x) or _dstr5(x)
+    tpl = " / ".join(" = ".join(" ".join(nm(t) if not isinstance(t, str) else t for t in s) for s in segs) for segs in lines)
+    lead = re.sub(_NUM5, lambda m: "{" + name[_F(m.group(0).replace(",", ""))] + "}" if _F(m.group(0).replace(",", "")) in name else m.group(0), head)
+    cls = []
+    for x in vs:
+        lv, e = _lvl5(x)
+        cls.append("%s:%d:%d" % (name[x], lv, e))
+    allv = vs + sorted({x for x in nums + hn if const(x) and x not in (0, 1)} | {_F(1), _F(10), _F(100), _F(1000)} | ({_F(2)} if two else set()))
+    cons = []
+    # 9 next to 10 (9 × 5 = 10 × 5 − 5): one less than 10 is the lesson's link, not 3 × 3 (the 9 and 11 tables keep their 9, 11)
+    near = {x for x in vs for p in (10, 100, 1000) if 0 < p - x <= 2 and (_F(p) in set(nums + hn) or p >= 100)}
+    for x in vs:  # 6 is 2 × 3, 9 is 3 × 3 (the 3, 6 and 9 tables; 36 × 5 = 18 × 10)
+        for k in (2, 3):
+            if x >= 3 and x * k in name and _F(k) not in name and x * k not in near:
+                cons.append("%d*%s=%s" % (k, name[x], name[x * k]))
+    for i, x in enumerate(allv):
+        for y in allv[i:]:
+            for op in ("*", "+"):
+                if op == "+" and not plus and not (x in name and y in name and max(_lvl5(x)[1], _lvl5(y)[1]) >= 1 and min(x, y) * 10 <= max(x, y)):
+                    continue
+                z = x * y if op == "*" else x + y
+                if op == "*" and x == y and x in (2, 3) and z in name and x in name:  # 3 × 3 = 9 on the 3, 6, 9 tracks: 9 is 3 times the 3
+                    if z not in near:
+                        cons.append("%d*%s=%s" % (x, name[x], name[z]))
+                    continue
+                if z in name and z != x and z != y and not (op == "*" and (x == 1 or y == 1 or (x == y and x < 3))):
+                    cons.append("%s%s%s=%s" % (nm(x), op, nm(y), name[z]))
+    made = {c.split("=")[1] for c in cons}
+    for i, x in enumerate(vs):  # 13 × 3 and 11 × 3 from 12 × 3: one more, one less
+        for z in vs[i + 1:]:
+            if x >= 10 and z - x in (1, 2, 3) and name[z] not in made:
+                cons.append("%s+%d=%s" % (name[x], z - x, name[z]))
+                made.add(name[z])
+    for x in vs:  # 9 × 5 next to 10 × 5: one less than 10; 99 and 999 are always one less than 100 and 1,000
+        for p in (10, 100, 1000):
+            if 0 < p - x <= 2 and name[x] not in made and (_F(p) in set(nums + hn) or p >= 100):
+                cons.append("%d-%d=%s" % (p, p - x, name[x]))
+                made.add(name[x])
+    return {"tpl": tpl, "cls": ",".join(cls), "cons": ";".join(cons), "lead": lead, "name": name, "nm": nm}
+
+
+def _lines(text):
+    head, frame = (text.split("|", 1) + [""])[:2]
+    head = head.strip()
+    know = 0
+    if frame.strip().startswith("I know: "):  # "I know: 3 × 4 = 12  3 × 40 = ..." (the known fact first)
+        frame, know = frame.strip()[len("I know: "):], 1
+    got = _parse5(frame)
+    if not got:
+        return {}
+    lines, (boxes, kinds) = got
+    if know and any(x == "B" for seg in lines[0] for x in seg):
+        return {}
+    M = _model5(lines, head)
+    if not M:
+        return {}
+    blk = ",".join(("i" if b.denominator == 1 else "d") + str(-1 if b == 0 or _lvl5(b)[0] is None else _lvl5(b)[0]) for b in boxes)
+    out = {"tpl": M["tpl"], "cls": M["cls"], "cons": M["cons"], "lead": M["lead"], "blk": blk, "c": 0}
+    if know:
+        out["know"] = 1
+    return out
+
+
+ROUND3["multdiv_lines"] = _lines
+
+
+def _side5(s):
+    t = _tok5(s)
+    if not t or "=" in t or isinstance(t[0], str) or isinstance(t[-1], str):
+        return None
+    if any(isinstance(a, str) == isinstance(b, str) for a, b in zip(t, t[1:])):
+        return None
+    return t
+
+
+def _tfrows(text):
+    """True or False for each number sentence: rows "left = right True False", or one sentence in the words."""
+    head, frame = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    sents, lead = [], head
+    if "True False" in frame and frame.replace("True False", "").strip():
+        parts = [x.strip() for x in frame.split("True False")]
+        if parts[-1]:
+            return {}
+        sents = parts[:-1]
+    else:
+        m = re.match(r"^(?:Is (.+?)\? Circle True or False\.|True or false\? (.+?)|Is it true or false\? Circle\. \| (.+))$", head)
+        if not m or frame not in ("True False", ""):
+            return {}
+        sents = [next(g for g in m.groups() if g)]
+        lead = "Circle True or False."
+    rows = []
+    for sn in sents:
+        if sn.count(" = ") != 1:
+            return {}
+        l, r = [_side5(x) for x in sn.split(" = ")]
+        if not l or not r:
+            return {}
+        rows.append([l, r])
+    if not 1 <= len(rows) <= 4:
+        return {}
+    M = _model5(rows, lead if lead != head or len(rows) > 1 else head)
+    if not M:
+        return {}
+    tf, off, set_ = "", [], set()
+    allnums = [t for row in rows for side in row for t in side if not isinstance(t, str)] + [_F(x.replace(",", "")) for x in re.findall(_NUM5, M["lead"])]
+    once = {x for x in allnums if allnums.count(x) == 1}
+    for i, (l, r) in enumerate(rows):
+        a, b = _ev5(l), _ev5(r)
+        if a is None or b is None:
+            return {}
+        tf += "T" if a == b else "F"
+        # a side that is one number is set from the other side (the lesson's own gap: 0 when true, 32 is 36 − 4)
+        if len(r) == 1 and r[0] in M["name"] and r[0] in once and len(l) > 1:
+            k, x = r[0] - a, r[0]
+        elif len(l) == 1 and l[0] in M["name"] and l[0] in once and len(r) > 1:
+            k, x = l[0] - b, l[0]
+        else:
+            continue
+        set_.add(x)
+        off.append("%d:%s" % (i, ("-" if k < 0 else "") + _dstr5(abs(k))))
+    gone = {M["name"][x] for x in set_}
+    M["cons"] = ";".join(c for c in M["cons"].split(";") if c and not (set(re.findall(r"[a-j]", c)) & gone))
+    if "{" in M["lead"] and len(rows) == 1 and lead == "Circle True or False.":
+        M["lead"] = lead
+    return {"tpl": M["tpl"], "cls": M["cls"], "cons": M["cons"], "lead": M["lead"], "tf": tf, "off": ",".join(off), "c": 0}
+
+
+_EXPR5 = _NUM5.join(["(?:", r")(?: [×÷+−] (?:", "))+"])
+
+
+def _pick(text):
+    """Circle the answer: the question's expression, a known fact in the words, the choices (a) b) c) or bare numbers)."""
+    head, frame = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    m = re.match(r"^(" + _EXPR5 + r") = \? Circle\.((?: (?:" + _NUM5 + r")){3,4})$", frame)
+    if m and not head:
+        q, opts, let, lead = m.group(1), m.group(2).split(), 0, ""
+    else:
+        lt = re.findall(r"(?:^| )[a-d]\) (" + _NUM5 + r")(?= [a-d]\)|$)", frame)
+        bare = frame.split() if re.fullmatch(r"(?:" + _NUM5 + r")(?: (?:" + _NUM5 + r")){2,3}", frame) else []
+        opts, let = (lt, 1) if len(lt) >= 3 else (bare, 0)
+        if not opts:
+            return {}
+        exprs = [x for x in re.finditer(_EXPR5, head) if not re.match(r" = " + _NUM5, head[x.end():])]
+        if not exprs:
+            return {}
+        q, lead = exprs[-1].group(0), head
+    qt = _side5(q)
+    if not qt:
+        return {}
+    facts = []
+    for f in re.finditer("(" + _EXPR5 + r") = (" + _NUM5 + ")", head):
+        l, r = _side5(f.group(1)), _side5(f.group(2))
+        if l and r and _ev5(l) == _ev5(r):
+            facts.append([l, r])
+    lines = facts + [[qt, ["B"]]]
+    A = _ev5(qt)
+    vals = [_F(o.replace(",", "")) for o in opts]
+    if A is None or vals.count(A) != 1 or len(set(vals)) != len(vals):
+        return {}
+    M = _model5(lines, lead)
+    if not M:
+        return {}
+    name = M["name"]
+    dis = []
+    for v in vals:
+        if v == A:
+            continue
+        code = None
+        for k in (1, -1, 2, -2, 3, -3, 4, -4):
+            if v == A * _F(10) ** k:
+                code = "p:%d" % k
+                break
+        ops = [t for t in qt if not isinstance(t, str)]
+        for k in (2, 3, 4):
+            if code is None and v == A * k:
+                code = "x:%d" % k
+            if code is None and v * k == A:
+                code = "q:%d" % k
+        if code is None and v.denominator == 1 and A.denominator == 1 and A >= 10 and str(v.numerator) == str(A.numerator)[::-1]:
+            code = "rev"
+        if code is None and len(ops) == 2:
+            a, b = ops
+            for c, w in (("sum", a + b), ("dif", abs(a - b)), ("op", a * b if "÷" in qt else (a / b if b else None)),
+                         ("cat", _F(_dstr5(a) + _dstr5(b)) if a.denominator == b.denominator == 1 else None)):
+                if w is not None and v == w:
+                    code = c
+                    break
+        if code is None:
+            for x, n in sorted(name.items()):
+                for k in range(-3, 4):
+                    if v == x * _F(10) ** k:
+                        code = "v:%s:%d" % (n, k)
+                        break
+                if code:
+                    break
+        if code is None:
+            d = v - A
+            hit = [n for x, n in sorted(name.items()) if x == abs(d)]
+            code = ("+" if d > 0 else "-") + (hit[0] if hit else _dstr5(abs(d)))
+        dis.append(code)
+    lv = _lvl5(A)[0]
+    blk = ("i" if A.denominator == 1 else "d") + str(-1 if A == 0 or lv is None else lv)
+    return {"tpl": M["tpl"], "cls": M["cls"], "cons": M["cons"], "lead": M["lead"], "blk": blk, "dis": ",".join(dis), "at": vals.index(A), "let": let, "c": 0}
+
+
+ROUND3["multdiv_tfrows"] = _tfrows
+ROUND3["multdiv_pick"] = _pick
+
+
+def _dbl(text):
+    """Doubles in words and boxes: the form, the lesson's lead ({n} the number, {m} its double), the size class c."""
+    head, frame = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    band = lambda n: 0 if n <= 5 else 1 if n <= 10 else 2 if n <= 20 else 3
+
+    def lead_of(h, n):
+        m = 2 * n
+        return re.sub(r"\b\d+\b", lambda x: "{n}" if int(x.group(0)) == n else "{m}" if int(x.group(0)) == m else x.group(0), h)
+    mm = re.match(r"^(?:Count (\d+) and \d+\. Complete: double \d+ is ___\.|Count the spots\. Double (\d+) is ___\.|1\. Find double (\d+)\. 2\. Find it on the caterpillar\.)$", head)
+    if mm:
+        n = int(next(g for g in mm.groups() if g))
+        lead = "Find double {n}." if head.startswith("1.") else lead_of(head, n)
+        return {"form": "is", "lead": lead, "c": band(n)}
+    mm = re.match(r"^(Find|Circle) the number (?:that was )?doubled to make (\d+)\.$", head)
+    if mm:
+        n = int(mm.group(2)) // 2
+        return {"form": "backc" if mm.group(1) == "Circle" else "back", "lead": lead_of(head, n), "c": band(n)}
+    mm = re.match(r"^\+ = (\d+)$", frame)
+    if mm and head == "Write the same number in both boxes.":
+        return {"form": "same", "c": band(int(mm.group(1)) // 2)}
+    mm = re.match(r"^(?:Half of|Halve) (\d+) =$", frame)
+    if mm and head.startswith("Draw counters to show half of"):
+        n = int(mm.group(1)) // 2
+        return {"form": "half", "lead": lead_of(head, n), "hv": 1 if frame.startswith("Halve") else 0, "c": band(n)}
+    ms = re.findall(r"(\d+) = \+", frame)
+    if ms and re.fullmatch(r"(?:\d+ = \+ ?)+", frame):
+        ns = [int(x) // 2 for x in ms]
+        return {"form": "dfact", "k": len(ns), "lead": lead_of(head, ns[0]) if len(ns) == 1 else head, "c": band(max(ns))}
+    parts = re.findall(r"(Double|Half of|Halve) (\d+ )?= (\d+)?", frame)
+    if parts and head == "Find the missing numbers.":
+        seq, ns = [], []
+        for w, a, b in parts:
+            if a and not b:
+                seq.append("D" if w == "Double" else "H")
+                ns.append(int(a) if w == "Double" else int(a) // 2)
+            elif b and not a:
+                seq.append("Db" if w == "Double" else "Hv" if w == "Halve" else "Hb")
+                ns.append(int(b) // 2 if w == "Double" else int(b))
+            else:
+                return {}
+        return {"form": "miss", "seq": ",".join(seq), "c": band(max(ns))}
+    return {}
+
+
+ROUND3["multdiv_dbl"] = _dbl
+
+
+_UN5 = {"one": 0, "ones": 0, "ten": 1, "tens": 1, "hundred": 2, "hundreds": 2, "thousand": 3, "thousands": 3}
+
+
+def _units(text):
+    head, frame = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    band = lambda k: 0 if k == 1 else 1 if k <= 9 else 2
+    pre = 1 if frame.startswith("Complete. ") else 0
+    f = frame[10:] if pre else frame
+    m = re.match(r"^(\d+) (ones?|tens?|hundreds?|thousands?) = (ones?|tens?|hundreds?|thousands?)$", f)
+    if m:
+        k, a, b = int(m.group(1)), _UN5[m.group(2)], _UN5[m.group(3)]
+        if a > b:
+            return {"form": "eq", "u1": a, "u2": b, "pre": pre, "c": band(k)}
+        if b > a and k % 10 ** (b - a) == 0:
+            return {"form": "rev", "u1": b, "u2": a, "pre": pre, "c": band(k // 10 ** (b - a))}
+        return {}
+    m = re.match(r"^How many (ones|tens|hundreds) (?:are in ([\d,]+)|make (\d+) (ten|hundred|thousand)s?)\? (?:ones|tens|hundreds)$", f)
+    if m:
+        b = _UN5[m.group(1)]
+        if m.group(2):
+            n = int(m.group(2).replace(",", ""))
+            return {"form": "in", "u1": b, "u2": b, "c": band(n // 10 ** b)} if n % 10 ** b == 0 else {}
+        return {"form": "make", "u1": _UN5[m.group(4)], "u2": b, "c": band(int(m.group(3)))}
+    return {}
+
+
+ROUND3["multdiv_units"] = _units
+
+
+def _circlex(text):
+    """Circle all that match: the options (lettered or not), the target in the words, or the options' own sentences."""
+    head, frame = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    ex = _EXPR5
+    tgt = None
+    m = re.search(r"(?:product of|an answer of|that equal|that are equal to|divisions that equal|facts that equal) (" + _NUM5 + r")\.", head)
+    if m:
+        tgt = [_F(m.group(1).replace(",", ""))]
+    m2 = re.search(r"ways that find (" + ex + r")\.", head)
+    if m2:
+        tgt = _side5(m2.group(1))
+    eq = 1 if re.search(r"Circle all that are true\.|Which facts are true\?", head) else 0
+    body = re.sub(r"(?:^| )[a-d]\) ", " ", " " + frame).strip()
+    if eq:
+        sents = re.findall("(" + ex + r") = (" + _NUM5 + ")", body)
+        rows = [[_side5(a), _side5(b)] for a, b in sents]
+        if re.sub("(" + ex + r") = (" + _NUM5 + ")", "", body).strip():
+            return {}
+    else:
+        if tgt is None:
+            return {}
+        opts = re.findall(ex, body)
+        if re.sub(ex, "", body).strip():
+            return {}
+        rows = [[_side5(o), list(tgt)] for o in opts]
+    if not 3 <= len(rows) <= 4 or any(not a or not b for a, b in rows):
+        return {}
+    lead = re.sub(r" Circle all that apply\.", "", head)
+    extra = None
+    if m2 and len(tgt) == 3 and tgt[1] == "÷" and tgt[2] and (tgt[0] / tgt[2]).denominator == 1:
+        extra = [[tgt[2], "×", tgt[0] / tgt[2]], [tgt[0]]]  # the dividend stays a multiple of the divisor
+    M = _model5(rows + ([extra] if extra else []), lead)
+    if not M:
+        return {}
+    if extra:
+        M["tpl"] = " / ".join(M["tpl"].split(" / ")[:-1])
+    tf = "".join("T" if _ev5(a) == _ev5(b) else "F" for a, b in rows)
+    if "T" not in tf or "F" not in tf:
+        return {}
+    off = []
+    if eq:
+        allnums = [t for row in rows for side in row for t in side if not isinstance(t, str)]
+        for i, (a, b) in enumerate(rows):
+            if len(b) == 1 and b[0] in M["name"] and allnums.count(b[0]) == 1:
+                k = b[0] - _ev5(a)
+                off.append("%d:%s" % (i, ("-" if k < 0 else "") + _dstr5(abs(k))))
+        gone = {M["name"][rows[int(o.split(":")[0])][1][0]] for o in off}
+        M["cons"] = ";".join(c for c in M["cons"].split(";") if c and not (set(re.findall(r"[a-j]", c)) & gone))
+    return {"tpl": M["tpl"], "cls": M["cls"], "cons": M["cons"], "cxl": M["lead"], "tf": tf, "off": ",".join(off), "eq": eq, "c": 0}
+
+
+ROUND3["multdiv_circlex"] = _circlex
+
+
+def _divcheck(text):
+    """Check 702 for 3, 6 and 9. | ÷ 3? ÷ 6? ÷ 9?  /  Use the digit sum. Divisible by 9? | 63: ÷ 9? 57: ÷ 9?"""
+    head, frame = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    m = re.match(r"^Check ([\d,]+) for (\d+(?:(?:,|,? and) (?:for )?\d+)*)\.( Explain\.)?$", head)
+    if m:
+        n = int(m.group(1).replace(",", ""))
+        ds = re.findall(r"\d+", m.group(2))
+        if frame != " ".join("÷ %s?" % d for d in ds) or not 10 <= n < 100000:
+            return {}
+        return {"form": "check", "ds": ",".join(ds), "c": len(str(n)) - 2, "exp": 1 if m.group(3) else 0}
+    m = re.match(r"^(Use the digit sum\. )?Divisible by (\d+)\?$", head)
+    rows = re.findall(r"([\d,]+): ÷ (\d+)\?", frame)
+    if m and len(rows) >= 2 and all(d == m.group(2) for _, d in rows) and re.sub(r"[\d,]+: ÷ \d+\?", "", frame).strip() == "":
+        ns = [int(x.replace(",", "")) for x, _ in rows]
+        if not all(10 <= x < 100000 for x in ns):
+            return {}
+        return {"form": "list", "ds": m.group(2), "k": len(ns), "c": len(str(max(ns))) - 2, "dl": head}
+    return {}
+
+
+ROUND3["multdiv_divcheck"] = _divcheck

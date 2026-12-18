@@ -48,9 +48,9 @@ L = dict(
     wedo=[
         dict(prompt="Link 4 and 12 in 2 ways.", svg=arrows2(4, 12, False, False), work=fr(f"12 is {BOX} more than 4.") + fr(f"12 is {BOX} times the size of 4."), a="8 and 3",
              notes="Partner A finds the add link (+ 8), partner B the multiply link (× 3). Both say the 2 stems and the inverses (− 8, ÷ 3)."),
-        dict(prompt="Tiny says, “4, 12, … the next number is 16, because 4 + 12 = 16.” Do you agree?", svg=seqrow([4, 12, None]),
+        dict(prompt="Amal says, “4, 12, … the next number is 16, because 4 + 12 = 16.” Do you agree?", svg=seqrow([4, 12, None]),
              work=choices(["Agree", "Disagree"]) + fr(f"Add 8: {BOX}") + fr(f"Multiply by 3: {BOX}"), a="Disagree. Use the same step: + 8 gives 20, × 3 gives 36.",
-             notes="ASK: “What is the step from 4 to 12?” (+ 8 or × 3.) SAY: “Use the SAME step again: 12 + 8 = 20, or 12 × 3 = 36.” Tiny added the 2 numbers."),
+             notes="ASK: “What is the step from 4 to 12?” (+ 8 or × 3.) SAY: “Use the SAME step again: 12 + 8 = 20, or 12 × 3 = 36.” Amal added the 2 numbers."),
         dict(wide=True, prompt="Complete the double number line.", svg=dnl2([0, 2, 4, 6, 8], [0, 6, None, None, None], kdown="× 3"), work="", a="12, 18, 24",
              notes="SAY: “Both lines start at 0.” ASK: “Across the top: + 2. Across the bottom: + 6. Down: 2 to 6 is × 3.” 4 × 3 = 12, 6 × 3 = 18, 8 × 3 = 24."),
         dict(prompt="Circle all that are true for 10 and 100.",
@@ -72,7 +72,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Link 3 and 9 in 2 ways.", svg=arrows2(3, 9, False, False), work=fr(f"9 is {BOX} more than 3.") + fr(f"9 is {BOX} times the size of 3."), a="6 and 3"),
-        dict(wide=True, prompt="Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
+        dict(wide=True, prompt="Nasser says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
              work=fr(f"Add 14: {BOX}") + fr(f"Multiply by 3: {BOX}"), a="35 and 63"),
     ],
 )
@@ -94,7 +94,7 @@ L["guide"] = guide(
     route=["2 and 8 by adding: + 6, − 6.", "2 and 8 by multiplying: × 4, ÷ 4; a quarter the size.", "3, 6, then 9 (+ 3) or 12 (× 2)."],
     ido_watch=["<b>Sees only the add link:</b> “Now how many times the size? What do you multiply by?”", "<b>“2 is 4 times smaller”:</b> say “a quarter the size”."],
     talk="Partner A gives the add link, partner B the multiply link. Both say the inverses.",
-    wedo_watch=["<b>Adds the 2 terms (Tiny):</b> “What is the step from 4 to 12? Use the same step again.”", "<b>Double number line not from 0:</b> “Line up 0 with 0.”"],
+    wedo_watch=["<b>Adds the 2 terms (Amal):</b> “What is the step from 4 to 12? Use the same step again.”", "<b>Double number line not from 0:</b> “Line up 0 with 0.”"],
     stuck="Forced choice: “Add the same, or multiply by the same?” Start with a friendly pair (2 and 6).",
     indep="Check every student's first ★ problem within 2 minutes. Cubes, a multiplication chart and bar strips on the tables.",
     skip="Protect: one pair, both links, with the stems. Leave the double number line and “who is right” items until the pair is secure.",
@@ -131,7 +131,7 @@ for p, g in zip(L["wedo"], [
     dict(intro="In this problem we link 4 and 12 in 2 ways.", point="12 = 4 + 8 and 12 = 4 × 3.",
          steps=["How much more: + 8.", "How many times: × 3.", "Say both stems."],
          ell="Partners say a stem each.", tier2="Bars of 4 and 12.", watch="Writing 8 for both. Response: “How many 4s fit in 12?”", tools=[CMP(4, 12), EQB(3, 4)]),
-    dict(intro="In this problem we check Tiny's sequence.", point="A rule repeats the same step; 4 + 12 is not a step. + 8 gives 20; × 3 gives 36.",
+    dict(intro="In this problem we check Amal's sequence.", point="A rule repeats the same step; 4 + 12 is not a step. + 8 gives 20; × 3 gives 36.",
          steps=["Find the step: + 8 or × 3.", "Use the same step: 20 or 36.", "Disagree."],
          ell="Frame: “I disagree because ___.”", tier2="Number line jumps of 8.", watch="Agreeing. Response: “What is the step from 4 to 12?”", tools=[NL_T(0, 40, 4)]),
     dict(intro="In this problem we complete a double number line.", point="Across: + 2 and + 6. Down: × 3 every time.",
@@ -170,7 +170,7 @@ for p, g in zip(L["youdo"], [
 for p, g in zip(L["exit"], [
     dict(intro="In this problem we link 3 and 9 in 2 ways.", point="6 more and 3 times the size.", ell="Read the task aloud once.",
          tier2="No prompting.", watch="3 for both. Note who sees only one link.", reveals="Links a pair both ways.", tools=[CMP(3, 9)]),
-    dict(intro="In this problem we fix Tiny's next number.", point="+ 14: 35. × 3: 63.", ell="Read the task aloud once.",
+    dict(intro="In this problem we fix Nasser's next number.", point="+ 14: 35. × 3: 63.", ell="Read the task aloud once.",
          tier2="No prompting.", watch="28 again. Note who adds the terms.", reveals="Uses one rule consistently.", tools=[MC_T(3)]),
 ]): p["g"] = g
 

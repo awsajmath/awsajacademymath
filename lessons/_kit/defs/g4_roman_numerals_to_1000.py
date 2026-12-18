@@ -50,7 +50,7 @@ L = dict(
     wedo=[
         dict(prompt="Write the numbers.", work=P2("CCL = {B}", "XC = {B}"), a="250; 90"),
         dict(prompt="Write 238 in Roman numerals.", work=P2(*map(R, ("200 = {R}", "30 = {R}", "8 = {R}"))) + fr(R("238 = {R}")), a="CC; XXX; VIII; CCXXXVIII"),
-        dict(prompt="Tiny says: “IC = 99.” Circle True or False.", work=TF + P2(*map(R, ("90 = {R}", "9 = {R}", "99 = {R}"))), a="False. 99 = XCIX (90 + 9)."),
+        dict(prompt="Nouf says: “IC = 99.” Circle True or False.", work=TF + P2(*map(R, ("90 = {R}", "9 = {R}", "99 = {R}"))), a="False. 99 = XCIX (90 + 9)."),
     ],
     youdo=[
         dict(stars=1, prompt="Write the numbers.", work=P2("XL = {B}", "LX = {B}"), a="40; 60"),
@@ -87,7 +87,7 @@ L["guide"] = guide(
     route=["The key: I, V, X, L, C, D, M.", "Add: DC = 600. Subtract: CD = 400.", "974 = CM + LXX + IV.", "238 = CC + XXX + VIII.", "99 = XCIX, not IC."],
     ido_watch=["<b>Reads CD as 600:</b> “C is before D. Before means subtract.”", "<b>Writes DCCCC for 900:</b> “Never 4 of the same. 900 is CM.”"],
     talk="Partner A writes a number in Roman numerals; partner B reads it back. Swap.",
-    wedo_watch=["<b>Agrees with Tiny (IC):</b> “Partition 99: 90 and 9.”", "<b>Writes CCXXXIIX for 238:</b> “8 is VIII: 5 + 3.”"],
+    wedo_watch=["<b>Agrees with Nouf (IC):</b> “Partition 99: 90 and 9.”", "<b>Writes CCXXXIIX for 238:</b> “8 is VIII: 5 + 3.”"],
     stuck="Give the key and a part-whole: hundreds, tens, ones. Write each part on its own card, then join.",
     indep="Check every student's first ★ problem within 2 minutes. Keys on the tables.",
     skip="Protect: reading and writing hundreds and tens (★). Leave the word problem and Explain until the rules are secure.",
@@ -125,7 +125,7 @@ attach(L, {
           "Partners say “before” or “after”.", "Key card.", "Reading XC as 110. Response: “X is before C.”", tools=[RT]),
         N("In this problem we write 238.", "200 = CC, 30 = XXX, 8 = VIII: CCXXXVIII.", ["Partition.", "Write each part.", "Join."],
           "Frame: “238 is 200, 30 and 8.”", "Part-whole.", "Writing IIX for 8. Response: “8 is 5 + 3.”", tools=[PW_T(238, [200, 30, 8])]),
-        N("In this problem we check Tiny.", "Partition 99 = 90 + 9 = XC + IX = XCIX. IC is not allowed: I only goes before V and X.",
+        N("In this problem we check Nouf.", "Partition 99 = 90 + 9 = XC + IX = XCIX. IC is not allowed: I only goes before V and X.",
           ["90 = XC.", "9 = IX.", "99 = XCIX. Circle False."], "Frame: “I disagree because ___.”", "Part-whole.", "Agreeing. Response: “Partition 99 first.”",
           tools=[PW_T(99, [90, 9])]),
     ],

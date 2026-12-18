@@ -67,7 +67,7 @@ L = dict(
              a="scissors 4, eraser 9, pen 6 blocks"),
         dict(stars=2, prompt="Circle all the pets chosen by more than 5 children.", svg=PET, work=choices(["cat", "dog", "fish", "bird"]), a="cat and dog"),
         dict(stars=3, prompt="Find how many children chose a cat, a dog or a bird. Write the number.", svg=PET, work=True, a="6 + 8 + 5 = 19 children"),
-        dict(stars=3, prompt="Tiny says: “2 more children chose orange than red.” Circle Yes or No. Explain why.", wide=True, svg=COL,
+        dict(stars=3, prompt="Dawood says: “2 more children chose orange than red.” Circle Yes or No. Explain why.", wide=True, svg=COL,
              work=yes_no() + fr("9 − 5 = {S}"), a="No. Orange 9, red 5. 9 − 5 = 4 more."),
     ],
     exit=[
@@ -103,7 +103,7 @@ L["guide"] = guide(
                 "<b>Shades the wrong height:</b> “Find 8 on the scale first, then shade up to it.”"],
     stuck="Stand 2 cube towers side by side and count the gap between their tops.",
     indep="Check every student's first ★ problem within 2 minutes. Cubes and a ruler (to read across) on the tables. Read each question aloud.",
-    skip="Protect: read a column, most and least. Leave the ★★★ problems (total of 3 columns, explain Tiny) until reading heights is secure.",
+    skip="Protect: read a column, most and least. Leave the ★★★ problems (total of 3 columns, explain Dawood) until reading heights is secure.",
     exits=["Yellow 11, red 5: 6 more. Finds the gap.", "Mint: 3. Reads one column."],
     show="Show the ice cream diagram. “Which flavor is most popular? How do you know?” (chocolate, the tallest column, 9.)",
     stems="“There are ___ blocks shaded.” “This means ___ children chose ___.” “___ is most popular. It is the tallest column.” “The gap is ___.”",
@@ -172,8 +172,8 @@ attach(L, {
           "Use a number track; jump each number.", "Adding fish too (21). Response: “Only cat, dog and bird.”",
           tell="“Read the 3 pets first. Then add.”", reveals="Totals columns in steps. Skip if overloaded.",
           tools=[{"k": "barchart", "cats": ["cat", "dog", "fish", "bird"], "vals": [6, 8, 2, 5], "step": 1, "max": 10}, {"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [6, 8, 5], "answer": 19}]),
-        N("In this problem we check Tiny's idea.", "★★★ Orange 9 and red 5: the gap is 4, not 2.", ["Read orange: 9.", "Read red: 5.", "9 − 5 = 4.", "Circle no."],
-          "Frame: “Tiny is wrong. 9 − 5 = 4.”", "Cube towers 9 and 5.", "Agreeing with Tiny. Response: “Count the gap.”",
+        N("In this problem we check Dawood's idea.", "★★★ Orange 9 and red 5: the gap is 4, not 2.", ["Read orange: 9.", "Read red: 5.", "9 − 5 = 4.", "Circle no."],
+          "Frame: “Dawood is wrong. 9 − 5 = 4.”", "Cube towers 9 and 5.", "Agreeing with Dawood. Response: “Count the gap.”",
           tell="“Read both columns. Then find the gap.”", reveals="Checks a claim with the gap. Skip if overloaded.", tools=[{"k": "barchart", "cats": ["yellow", "orange", "red", "blue"], "vals": [11, 9, 5, 9], "step": 1, "max": 12}, CMP(9, 5, "orange", "red")]),
     ],
     "exit": [
@@ -384,7 +384,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Stack cubes to show each number in the block diagram.', correct_when='Builds it: scissors 4, eraser 9, pen 6 blocks', tool={'k': 'tally', 'cats': ['scissors', 'eraser', 'pen'], 'counts': [4, 9, 6]}),
         dict(mode='tap', card='word', prompt='Point to all the pets chosen by more than 5 children.', choices=['cat', 'dog', 'fish', 'bird'], answers=['cat', 'dog'], correct_when='Points to cat and dog', tool={'k': 'barchart', 'cats': ['cat', 'dog', 'fish', 'bird'], 'vals': [6, 8, 2, 5], 'step': 1, 'max': 10}),
         dict(mode='hold_up', card='number', prompt='Show the number with your number cards.', choices=[18, 19, 20], answer=19, correct_when='Shows 19 after the steps: 6 + 8 + 5 = 19 children', tool={'k': 'barchart', 'cats': ['cat', 'dog', 'fish', 'bird'], 'vals': [6, 8, 2, 5], 'step': 1, 'max': 10}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Orange 9, red 5. 9 − 5 = 4 more.', tool={'k': 'barchart', 'cats': ['yellow', 'orange', 'red', 'blue'], 'vals': [11, 9, 5, 9], 'step': 1, 'max': 12}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dawood right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Orange 9, red 5. 9 − 5 = 4 more.', tool={'k': 'barchart', 'cats': ['yellow', 'orange', 'red', 'blue'], 'vals': [11, 9, 5, 9], 'step': 1, 'max': 12}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 after the steps: 11 − 5 = 6 more', tool={'k': 'barchart', 'cats': ['yellow', 'red'], 'vals': [11, 5], 'step': 1, 'max': 12}),

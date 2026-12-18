@@ -220,10 +220,10 @@
   {
    "n": 25,
    "say": "We must multiply or divide, not add.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Tamim right?",
    "look_for": {
     "right": "No. You must multiply or divide, not add. 8/12 = 2/3 but 10/14 = 5/7.",
-    "mistake": "Agrees with Tiny: adds 2 to the top and the bottom."
+    "mistake": "Agrees with Tamim: adds 2 to the top and the bottom."
    }
   }
  ]

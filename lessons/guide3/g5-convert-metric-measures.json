@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "Think about which unit is bigger, m or km.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Ebtisam right?",
    "look_for": {
     "right": "No. m to km is small to big, so there are fewer km: divide by 1,000 (3,000 m = 3 km).",
     "mistake": "Says yes: thinks we always multiply by 1,000 to convert."
@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "Think about which unit is bigger, m or km.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Ebtisam right?",
    "look_for": {
     "right": "No. m to km is small to big, so there are fewer km: divide by 1,000 (3,000 m = 3 km).",
     "mistake": "Says yes: thinks we always multiply by 1,000 to convert."

@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Count the fourths: the denominator stays 4.",
-   "ask": "Is Tiny right that 3/4 + 3/4 = 6/8?",
+   "ask": "Is Majid right that 3/4 + 3/4 = 6/8?",
    "look_for": {
     "right": "No. 3/4 + 3/4 = 6/4 = 1 2/4. The denominator stays 4. 6/8 is less than 1 whole.",
-    "mistake": "Agrees with Tiny: adds 4 + 4 and writes 6/8."
+    "mistake": "Agrees with Majid: adds 4 + 4 and writes 6/8."
    }
   },
   {

@@ -109,20 +109,20 @@
   "answer": "The numbers are 4, 3, 2."
  },
  "wedo-3": {
-  "goal": "We decide: is Tiny right? 6, 5, 3, 2",
+  "goal": "We decide: is Majid right? 6, 5, 3, 2",
   "steps": [
-   "Count back with Tiny: 6, 5.",
+   "Count back with Majid: 6, 5.",
    "After 5 comes 4.",
-   "Tiny said 3. Tiny missed 4.",
-   "So Tiny is not right. Circle False."
+   "Majid said 3. Majid missed 4.",
+   "So Majid is not right. Circle False."
   ],
   "why": "Counting back, we say every number: 6, 5, 4, 3, 2.",
   "say": [
    "Counting back, I say every number.",
    "After 5 comes 4.",
-   "Tiny is not right."
+   "Majid is not right."
   ],
-  "answer": "False. Tiny missed 4."
+  "answer": "False. Majid missed 4."
  },
  "youdo-0": {
   "goal": "We find: 4, 3, ?, ?",
@@ -285,19 +285,19 @@
   "answer": "The numbers are 6, 5, 4."
  },
  "youdo-8": {
-  "goal": "We decide: is Tiny right? Before 1 is 0.",
+  "goal": "We decide: is Joud right? Before 1 is 0.",
   "steps": [
    "Count back: 2, 1.",
    "Step back 1 from 1.",
    "None left. That is 0.",
-   "So before 1 is 0. Tiny is right. Circle True."
+   "So before 1 is 0. Joud is right. Circle True."
   ],
   "why": "0 means none left, and 0 comes just before 1.",
   "say": [
    "0 means none left.",
    "2, 1, 0.",
    "Before 1 is 0.",
-   "Tiny is right."
+   "Joud is right."
   ],
   "answer": "True. Before 1 is 0."
  },

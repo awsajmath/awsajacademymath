@@ -140,7 +140,7 @@
       return finishTF(v, P, fmt(v.x) + ' ' + v.sym + ' ' + fmt(v.y) + '.', truth, steps, mistake, { x: v.x, y: v.y, truth: truth, max: big });
     },
     demo: [
-      { label: 'K, 7 > 4', params: { grade: 'K', tier: 0 }, values: { x: 7, sym: '>', y: 4, ctx: 3 }, src: 'KG · Less than, greater than, equal to · You Do: "Tiny says: 7 > 4. Circle True or False." (exact)' },
+      { label: 'K, 7 > 4', params: { grade: 'K', tier: 0 }, values: { x: 7, sym: '>', y: 4, ctx: 3 }, src: 'KG · Less than, greater than, equal to · You Do: "Asma says: 7 > 4. Circle True or False." (exact)' },
       { label: 'G4, 32,011 > 31,520', params: { grade: 'G4', tier: 13 }, values: { x: 32011, sym: '>', y: 31520, ctx: 5 }, src: 'Grade 4 · Compare and order numbers to 100,000 · You Do: "32,011 > 31,520. Circle True or False." (exact)' },
       { label: 'G4, 7,489 > 74,890', params: { grade: 'G4', tier: 12 }, values: { x: 7489, sym: '>', y: 74890, ctx: 8 }, src: 'Grade 4 · Compare and order numbers to 1,000,000 · We Do: "7,489 > 74,890 because 7 > 4." (exact numbers)' }
     ]
@@ -196,8 +196,8 @@
       return finishTF(v, P, fmt(d) + ' ' + dir + ' than ' + fmt(v.n) + ' is ' + fmt(v.c) + '.', truth, steps, mistake, { n: v.n, c: v.c, truth: truth, cross: cross, max: v.n });
     },
     demo: [
-      { label: 'K, 1 more than 5', params: { grade: 'K', delta: 1, dir: 'more', tier: 0 }, values: { n: 5, c: 4, ctx: 2 }, src: 'KG · 1 more · We Do: "Tiny says: 1 more than 5 is 4. Circle True or False." (exact)' },
-      { label: 'K, 1 less than 6', params: { grade: 'K', delta: 1, dir: 'less', tier: 0 }, values: { n: 6, c: 7, ctx: 4 }, src: 'KG · 1 less · We Do: "Tiny says: 1 less than 6 is 7." (exact)' },
+      { label: 'K, 1 more than 5', params: { grade: 'K', delta: 1, dir: 'more', tier: 0 }, values: { n: 5, c: 4, ctx: 2 }, src: 'KG · 1 more · We Do: "Luay says: 1 more than 5 is 4. Circle True or False." (exact)' },
+      { label: 'K, 1 less than 6', params: { grade: 'K', delta: 1, dir: 'less', tier: 0 }, values: { n: 6, c: 7, ctx: 4 }, src: 'KG · 1 less · We Do: "Jaber says: 1 less than 6 is 7." (exact)' },
       { label: 'G4, 100 less than 2,062', params: { grade: 'G4', delta: 100, dir: 'less', tier: 2 }, values: { n: 2062, c: 2962, ctx: 6 }, src: 'Grade 4 · 10, 100, 1,000 ... more or less · We Do: "100 less than 2,062 is 2,962." (exact)' },
       { label: 'G4, 10 more than 312,368', params: { grade: 'G4', delta: 10, dir: 'more', tier: 8 }, values: { n: 312368, c: 312468, ctx: 9 }, src: 'Grade 4 · 10, 100, 1,000 ... more or less · You Do: "10 more than 312,368 ..." (modeled: the claim shows a wrong-place mistake)' }
     ]
@@ -297,9 +297,9 @@
       return finishTF(v, P, statement, truth, steps, mistake, { n: v.n, c: v.c, truth: truth, kind: kind, max: v.n });
     },
     demo: [
-      { label: 'K, 1 ten and 4 ones', params: { grade: 'K', tier: 0 }, values: { form: 'units', n: 14, c: 41, ctx: 1 }, src: 'KG · Understand 14, 15 and 16 · We Do: "Tiny says: 1 ten and 4 ones is 41." (exact)' },
+      { label: 'K, 1 ten and 4 ones', params: { grade: 'K', tier: 0 }, values: { form: 'units', n: 14, c: 41, ctx: 1 }, src: 'KG · Understand 14, 15 and 16 · We Do: "Esraa says: 1 ten and 4 ones is 41." (exact)' },
       { label: 'G1, 3 tens and 5 ones', params: { grade: 'G1', tier: 0 }, values: { form: 'units', n: 35, c: 53, ctx: 7 }, src: 'Grade 1 · Use a place value chart · You Do: "3 tens and 5 ones is 53. True or False" (exact)' },
-      { label: 'G1, 2 tens', params: { grade: 'G1', tier: 1 }, values: { form: 'units', n: 20, c: 2, ctx: 4 }, src: 'Grade 1 · Numbers to 20 · You Do: "Tiny makes a number with 2 tens. Tiny says: That is 2." (exact)' },
+      { label: 'G1, 2 tens', params: { grade: 'G1', tier: 1 }, values: { form: 'units', n: 20, c: 2, ctx: 4 }, src: 'Grade 1 · Numbers to 20 · You Do: "Jaber makes a number with 2 tens. Jaber says: That is 2." (exact)' },
       { label: 'G4, 40,020', params: { grade: 'G4', tier: 10 }, values: { form: 'value', n: 40020, k: 4, c: 4000, ctx: 2 }, src: 'Grade 4 · Numbers to 100,000 · We Do: "40,020 is 4,020." (modeled: the 4 is worth 40,000)' }
     ]
   });
@@ -404,7 +404,7 @@
     },
     demo: [
       { label: 'G1, 7 + 60 = 76', params: { grade: 'G1', tier: 2 }, values: { form: 'sum', parts: [7, 60], c: 76, ctx: 3 }, src: 'Grade 1 · Write numbers to 100 in expanded form · Exit ticket: "Is 7 + 60 = 76? Circle True or False." (exact)' },
-      { label: 'G1, 56 = 40 + 6', params: { grade: 'G1', tier: 3 }, values: { form: 'eq', n: 56, parts: [40, 6], ctx: 5 }, src: 'Grade 1 · Flexibly partition numbers to 100 · We Do: "Tiny says: 56 = 40 + 6." (exact)' },
+      { label: 'G1, 56 = 40 + 6', params: { grade: 'G1', tier: 3 }, values: { form: 'eq', n: 56, parts: [40, 6], ctx: 5 }, src: 'Grade 1 · Flexibly partition numbers to 100 · We Do: "Bilal says: 56 = 40 + 6." (exact)' },
       { label: 'G2, 538 = 500 + 3 + 8', params: { grade: 'G2' }, values: { form: 'eq', n: 538, parts: [500, 3, 8], ctx: 2 }, src: 'Grade 2 · Partition numbers to 1,000 · You Do: "538 = 500 + 3 + 8. Circle True or False." (exact)' },
       { label: 'G4, 900,000 + 4,000 + 6', params: { grade: 'G4', tier: 18 }, values: { form: 'sum', parts: [900000, 4000, 6], c: 904600, ctx: 6 }, src: 'Grade 4 · Read and write numbers to 1,000,000 · You Do: "900,000 + 4,000 + 6 = 904,600." (exact)' }
     ]
@@ -454,7 +454,7 @@
       return finishTF(v, P, fmt(v.n) + ' rounded to the nearest ' + fmt(p) + ' is ' + fmt(v.c) + '.', truth, steps, mistake, { n: v.n, c: v.c, truth: truth, max: v.n });
     },
     demo: [
-      { label: 'G3, 523 to the nearest 100', params: { grade: 'G3', place: 100, tier: 0 }, values: { n: 523, c: 520, ctx: 4 }, src: 'Grade 3 · Round to the nearest 100 · We Do: "Tiny says 523 rounded to the nearest 100 is 520." (exact)' },
+      { label: 'G3, 523 to the nearest 100', params: { grade: 'G3', place: 100, tier: 0 }, values: { n: 523, c: 520, ctx: 4 }, src: 'Grade 3 · Round to the nearest 100 · We Do: "Dhiyab says 523 rounded to the nearest 100 is 520." (exact)' },
       { label: 'G4, 53,555 to the nearest 10,000', params: { grade: 'G4', place: 10000, tier: 0 }, values: { n: 53555, c: 60000, ctx: 6 }, src: 'Grade 4 · Round within 100,000 · We Do: "53,555 rounded to the nearest 10,000 is 60,000." (exact)' },
       { label: 'G4, 849,999 to the nearest 100,000', params: { grade: 'G4', place: 100000, tier: 0 }, values: { n: 849999, c: 900000, ctx: 1 }, src: 'Grade 4 · Round within 1,000,000 · You Do: "849,999 rounds to 900,000 (nearest 100,000)." (exact)' },
       { label: 'G5, 4,050 to the nearest 100', params: { grade: 'G5', place: 100, tier: 4 }, values: { n: 4050, c: 4000, ctx: 8 }, src: 'Grade 5 · Round any integer (modeled: a halfway number)' }

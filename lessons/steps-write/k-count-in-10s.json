@@ -48,14 +48,14 @@
   "answer": "The missing numbers are 20 and 10."
  },
  "wedo-2": {
-  "goal": "We decide: which numbers will Tiny say?",
+  "goal": "We decide: which numbers will Ebtisam say?",
   "steps": [
    "Count back in 10s from 50: 40, 30, 20, 10, 0.",
    "12: not said. 40: said, circle it.",
    "30: said, circle it. 28: not said.",
    "20: said, circle it. 45: not said.",
    "10: said, circle it. 0: said, circle it.",
-   "So Tiny says 40, 30, 20, 10 and 0."
+   "So Ebtisam says 40, 30, 20, 10 and 0."
   ],
   "why": "Counting back in 10s from 50, each number ends in 0.",
   "say": [
@@ -63,7 +63,7 @@
    "the ones digit stays 0.",
    "40, 30, 20, 10, 0."
   ],
-  "answer": "Tiny says 40, 30, 20, 10 and 0."
+  "answer": "Ebtisam says 40, 30, 20, 10 and 0."
  },
  "youdo-0": {
   "goal": "We find: how many muffins?",
@@ -196,13 +196,13 @@
   "answer": "Yes, Tom has enough: Tom has 50 balloons."
  },
  "youdo-7": {
-  "goal": "We decide: is Tiny right? How many counters are there?",
+  "goal": "We decide: is Dawood right? How many counters are there?",
   "steps": [
    "A full ten frame has 10 counters.",
    "Count the frames: 3.",
    "Count the frames in 10s: 10, 20, 30.",
-   "Tiny counts the frames, not the counters.",
-   "So No, Tiny is not right. There are 30 counters."
+   "Dawood counts the frames, not the counters.",
+   "So No, Dawood is not right. There are 30 counters."
   ],
   "why": "Each full frame is 10, so 3 frames is 30 counters, not 3.",
   "say": [

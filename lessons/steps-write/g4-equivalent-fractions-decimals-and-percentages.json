@@ -254,7 +254,7 @@
   "answer": "1/5 = 0.15 is false (1/5 = 0.2); 0.3 = 30% is true; 2/5 = 40% is true."
  },
  "youdo-7": {
-  "goal": "We decide: is Tiny right that 1/4 = 0.4?",
+  "goal": "We decide: is Nouf right that 1/4 = 0.4?",
   "steps": [
    "1/4: make the denominator 100. 4 × 25 = 100.",
    "1/4 = 25/100 = 0.25.",

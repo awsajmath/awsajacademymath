@@ -13,7 +13,7 @@
   {"n": 11, "say": "Loop pairs and look for one left over.", "ask": "Is 1 left over?", "look_for": {"right": "odd", "mistake": "Says even: loops 4 pairs and forgets the counter left over."}},
   {"n": 12, "say": "Make groups of 2.", "ask": "Is any left over?", "look_for": {"right": "even", "mistake": "Says odd because 16 has a 1."}},
   {"n": 13, "say": "Look at the ones digit.", "ask": "What is the ones digit of 13?", "look_for": {"right": "5, 13 and 27", "mistake": "Circles 10 too: thinks the 1 in 10 makes it odd."}},
-  {"n": 14, "say": "Think about the rule for even numbers.", "ask": "What is the ones digit of 70?", "look_for": {"right": "False: 70 is even", "mistake": "Agrees with Tiny because 7 is odd."}},
+  {"n": 14, "say": "Think about the rule for even numbers.", "ask": "What is the ones digit of 70?", "look_for": {"right": "False: 70 is even", "mistake": "Agrees with Dalal because 7 is odd."}},
   {"n": 15, "say": "Loop 2 at a time.", "ask": "Is 1 left over?", "look_for": {"right": "even", "mistake": "Says odd because 10 has a 1."}},
   {"n": 16, "say": "Look at the ones digit.", "ask": "Is 5 odd or even?", "look_for": {"right": "odd", "mistake": "Says even: mixes up which ones digits are odd and even."}},
   {"n": 17, "say": "Look at the ones digit of each number.", "ask": "Is the ones digit of 26 even?", "look_for": {"right": "12, 26 and 40", "mistake": "Circles 15 or 31: looks at the tens digit, not the ones."}},

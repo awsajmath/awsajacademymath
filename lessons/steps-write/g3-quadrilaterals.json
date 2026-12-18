@@ -253,22 +253,22 @@
   "answer": "It has 4 sides and 1 pair of parallel sides."
  },
  "youdo-5": {
-  "goal": "We decide: is Tiny right?",
+  "goal": "We decide: is Luay right?",
   "steps": [
    "Check the sides: all 4 are equal.",
    "Test the angles with a paper corner: no right angles.",
-   "A square needs 4 right angles. Tiny is not right.",
+   "A square needs 4 right angles. Luay is not right.",
    "So circle False. It is a rhombus. It has no right angles."
   ],
   "why": "It has 4 equal sides but no right angles, so it is a rhombus, not a square.",
   "say": [
    "A square needs 4 right angles.",
    "This shape has none.",
-   "Tiny is not right.",
+   "Luay is not right.",
    "It is a rhombus."
   ],
   "answer": "False: it is a rhombus, because it has no right angles.",
-  "note": "The guide's class echo says \"Tiny is [False]\"; the say lines use \"Tiny is not right.\""
+  "note": "The guide's class echo says \"Luay is [False]\"; the say lines use \"Luay is not right.\""
  },
  "youdo-6": {
   "goal": "We find: a way to draw 2 different quadrilaterals, then 2 shapes that are not quadrilaterals.",

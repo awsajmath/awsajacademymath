@@ -14,7 +14,7 @@
   "9ba1028f02": "I *split* 14 / into 7 × 2. / I multiply in *any order*. | 2 × 6 = [12]. / 7 × 12 = [84]. / So 14 × 6 = [84].",
   "2015c63435": "I *split* 6 / into 3 × 2. | 4 × 3 = [12]. / 12 × 2 = [24]. / So 4 × 6 = [24].",
   "f901a5d88d": "I *split* 6 / into 3 × 2. | 13 × 3 = [39]. / 39 × 2 = [78]. / So 13 × 6 = [78].",
-  "69a06696c5": "A *factor pair* multiplies. / 10 + 8 = 18, / but 10 × 8 = 80. | It is [false]. / 18 = [9] × [2]. / 18 × 7 = [126].",
+  "027e69bc03": "A *factor pair* multiplies. / 10 + 8 = 18, / but 10 × 8 = 80. | It is [false]. / 18 = [9] × [2]. / 18 × 7 = [126].",
   "bb98dc24cf": "*Same factors*, / any order, / same answer. | 2 × 6 × 4 = [48]. / I circle [b].",
   "a1a2a7fd0c": "I *split* 9 / into 3 × 3. | 7 × 3 = [21]. / 21 × 3 = [63]. / So 7 × 9 = [63].",
   "c795f6e351": "I *split* 16 / into 8 × 2. / Then 2 × 5 first. | 2 × 5 = [10]. / 8 × 10 = [80]. / So 16 × 5 = [80].",

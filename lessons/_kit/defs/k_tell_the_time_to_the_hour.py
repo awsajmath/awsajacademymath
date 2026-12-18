@@ -62,8 +62,8 @@ L = dict(
              notes="The long hand is on 12: o’clock. The short hand points to 8: 8 o’clock."),
         dict(prompt="Draw the hands. Show 4 o’clock.", svg=blank(), a="minute hand to 12, hour hand to 4",
              notes="Long hand to 12. Short hand to 4."),
-        dict(wide=True, prompt="Tiny says: “It is 12 o’clock.” Circle True or False.", svg=clk(5, 0), work=TF + OC, a="False. It is 5 o’clock.",
-             notes="Tiny read the long hand. The SHORT hand tells the hour: 5. It is 5 o’clock."),
+        dict(wide=True, prompt="Nouf says: “It is 12 o’clock.” Circle True or False.", svg=clk(5, 0), work=TF + OC, a="False. It is 5 o’clock.",
+             notes="Nouf read the long hand. The SHORT hand tells the hour: 5. It is 5 o’clock."),
     ],
     youdo=[
         dict(stars=1, prompt="What time is it?", svg=clk(2, 0), work=OC, a="2"),
@@ -75,7 +75,7 @@ L = dict(
              work=OC, a="4"),
         dict(stars=2, wide=True, prompt="Mo eats lunch at school. Circle the clock with the better time.", svg=clocks([(3, 0), (12, 0)]),
              work=choices(["A", "B"]), a="B (12 o’clock)"),
-        dict(stars=3, wide=True, prompt="Tiny says: “It is 12 o’clock.” Circle True or False.", svg=clk(4, 0), work=TF + OC, a="False. It is 4 o’clock."),
+        dict(stars=3, wide=True, prompt="Talal says: “It is 12 o’clock.” Circle True or False.", svg=clk(4, 0), work=TF + OC, a="False. It is 4 o’clock."),
         dict(stars=3, wide=True, prompt="Khawla goes to bed at 6 o’clock. Bilal goes to bed at 8 o’clock. Who goes to bed first?",
              svg=named([clk(6, 0, r=64), clk(8, 0, r=64)], ["Khawla", "Bilal"], gap=60), work=mc(["Khawla", "Bilal"]), a="a) Khawla"),
     ],
@@ -107,7 +107,7 @@ L["guide"] = guide(
     ido_watch=["<b>Reads the hour from the long hand (says 12 o’clock every time):</b> “The SHORT hand tells the hour.”",
                "<b>Draws both hands the same length:</b> “Long hand to 12. Short hand to the hour.”"],
     talk="Partner A sets a clock to an o’clock time. Partner B points to each hand and says “The hour hand is pointing to ___. It is ___ o’clock.” Swap.",
-    wedo_watch=["<b>Agrees with Tiny (12 o’clock):</b> “Which hand is short? Where does it point?”",
+    wedo_watch=["<b>Agrees with Nouf (12 o’clock):</b> “Which hand is short? Where does it point?”",
                 "<b>Puts the long hand on the hour:</b> “The long hand goes to 12 for o’clock.”"],
     stuck="Use a geared clock. Turn the long hand once around and watch the short hand move to the next number.",
     indep="Check every student's first ★ problem within 2 minutes. Keep a demo clock and pupil clocks on the tables. Read each question aloud.",
@@ -152,8 +152,8 @@ attach(L, {
           "Frame: “It is 8 o’clock.”", "Point to each hand with a finger.", "Writing 12. Response: “Which hand is short?”", tools=[CLK(8)]),
         N("In this problem we draw 4 o’clock.", "Long hand to 12 for o’clock; short hand to 4 for the hour.", ["Long hand to 12.", "Short hand to 4."],
           "Frame: “Long hand to 12. Short hand to 4.”", "Set a pupil clock, then draw.", "Long hand to 4. Response: “The long hand goes to 12.”", tools=[CLK(4)]),
-        N("In this problem Tiny says it is 12 o’clock.", "Tiny read the long hand. The short hand tells the hour: 5. So it is 5 o’clock.",
-          ["Short hand: 5.", "Long hand: 12, o’clock.", "Circle False.", "Write 5."], "Frame: “Tiny is wrong. It is 5 o’clock.”",
+        N("In this problem Nouf says it is 12 o’clock.", "Nouf read the long hand. The short hand tells the hour: 5. So it is 5 o’clock.",
+          ["Short hand: 5.", "Long hand: 12, o’clock.", "Circle False.", "Write 5."], "Frame: “Nouf is wrong. It is 5 o’clock.”",
           "Cover the long hand. Read the short hand.", "Circling True. Response: “Which hand tells the hour?”", tools=[CLK(5)]),
     ],
     "youdo": [
@@ -175,8 +175,8 @@ attach(L, {
         N("In this problem we choose a lunch time.", "★★ We eat lunch in the middle of the day: 12 o’clock.", ["Read A: 3 o’clock.", "Read B: 12 o’clock.", "Circle B."],
           "Frame: “Lunch is at 12 o’clock.”", "Talk about the school day.", "Circling A. Response: “When do we eat lunch at school?”",
           tell="“Think about your school day.”", tools=[CLK(12)]),
-        N("In this problem Tiny says it is 12 o’clock.", "★★★ The short hand points to 4: 4 o’clock. Tiny read the long hand.",
-          ["Short hand: 4.", "Circle False.", "Write 4."], "Frame: “Tiny is wrong. It is 4 o’clock.”", "Cover the long hand.",
+        N("In this problem Talal says it is 12 o’clock.", "★★★ The short hand points to 4: 4 o’clock. Talal read the long hand.",
+          ["Short hand: 4.", "Circle False.", "Write 4."], "Frame: “Talal is wrong. It is 4 o’clock.”", "Cover the long hand.",
           "Circling True. Response: “Which hand tells the hour?”", tell="“Check the short hand.”", reveals="Reads the hour hand, not the minute hand. Skip if overloaded.",
           tools=[CLK(4)]),
         N("In this problem we compare bedtimes.", "★★★ 6 o’clock comes before 8 o’clock, so Khawla goes to bed first.", ["Khawla: 6 o’clock.", "Bilal: 8 o’clock.", "6 comes before 8.", "Circle Khawla."],
@@ -231,7 +231,7 @@ for p, s in zip(L["prereq"], [
 ]): _set(p, support=s, tools=s["tools"])
 for p, s in zip(L["ido"], [read(3), draw(10)]): _set(p, support=s)
 w1 = read(9); w1["concrete"] = ["Set 3 teaching clocks to 5, 9 and 2 o’clock.", "All the long hands point to 12. Look at the short hands.", "The short hand on 9: that clock is 9 o’clock."]
-w4 = read(5); w4["say"] = "“Tiny read the long hand. The long hand on 12 only tells o’clock. The short hand points to 5, so it is 5 o’clock.”"
+w4 = read(5); w4["say"] = "“Nouf read the long hand. The long hand on 12 only tells o’clock. The short hand points to 5, so it is 5 o’clock.”"
 for p, s in zip(L["wedo"], [w1, read(8), draw(4), w4]): _set(p, support=s)
 pat = _S(["Set a teaching clock to 1 o’clock. Turn the long hand once all the way round: 2 o’clock.", "Again: 3 o’clock. Again: 4 o’clock."],
          ["Number track 1 to 12: hop 1, 2, 3, then 4."], "“Each full turn of the long hand is 1 hour. After 3 o’clock comes 4 o’clock.”", [CLK(3), CLK(4)])
@@ -344,7 +344,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the clock that shows 9 o’clock.', at=2, correct_when='Points to B', tool={'k': 'clock', 'time': '9:00'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'clock', 'time': '8:00'}),
         dict(mode='build', prompt='Use the clock hands to show 4 o’clock.', correct_when='Builds it: minute hand to 12, hour hand to 4', tool={'k': 'clock', 'time': '4:00'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. It is 5 o’clock.', tool={'k': 'clock', 'time': '5:00'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Nouf right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. It is 5 o’clock.', tool={'k': 'clock', 'time': '5:00'}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2', tool={'k': 'clock', 'time': '2:00'}),
@@ -353,7 +353,7 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use the clock hands to show 1 o’clock.', correct_when='Builds it: minute hand to 12, hour hand to 1', tool={'k': 'clock', 'time': '1:00'}),
         dict(mode='tap', card='number', prompt='Point to the number that comes next.', choices=[3, 4, 5], answer=4, correct_when='Points to or taps 4: 4', tool={'k': 'clock', 'time': '4:00'}),
         dict(mode='point', prompt='Point to the clock with the better time.', at=2, correct_when='Points to B (12 o’clock)', tool={'k': 'clock', 'time': '12:00'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. It is 4 o’clock.', tool={'k': 'clock', 'time': '4:00'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Talal right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. It is 4 o’clock.', tool={'k': 'clock', 'time': '4:00'}),
         dict(mode='point', prompt='Point to the answer.', correct_when='Points to a) Khawla', tool={'k': 'clock', 'time': '6:00', 'to': '8:00'}),
     ],
     "exit": [

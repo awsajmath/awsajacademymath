@@ -23,5 +23,5 @@
   {"n": 21, "say": "Work alone, then tick how you feel.", "ask": "Which sign goes between 50 cm and 1 m?", "look_for": {"right": "1: < (1 m = 100 cm) · 2: 80 mm, so 94 mm is longer", "mistake": "Writing > because 50 is more than 1."}},
   {"n": 22, "say": "Change to the same unit, then order.", "ask": "What is the shortest length?", "look_for": {"right": "2 cm, 98 cm, 3 m", "mistake": "Putting 3 m first: the smallest number."}},
   {"n": 23, "say": "Change 6 cm into mm, then compare.", "ask": "Which length is longer?", "look_for": {"right": "60 mm, so 6 cm is longer", "mistake": "Circling 50 mm because 50 > 6."}},
-  {"n": 24, "say": "Think how big the number is if we use mm.", "ask": "Is Tiny right?", "look_for": {"right": "No. You can, but the number is very big. The best unit is m.", "mistake": "Circles Yes: thinks a small unit cannot measure a big object."}}
+  {"n": 24, "say": "Think how big the number is if we use mm.", "ask": "Is Khawla right?", "look_for": {"right": "No. You can, but the number is very big. The best unit is m.", "mistake": "Circles Yes: thinks a small unit cannot measure a big object."}}
  ]}

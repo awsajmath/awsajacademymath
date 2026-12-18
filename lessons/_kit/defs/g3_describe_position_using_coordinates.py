@@ -58,7 +58,7 @@ L = dict(
              a="(4, 1)"),
         dict(prompt="Find 2 shapes with the same y-coordinate.", svg=hstack(grid_plus(8, 8, cell=36, shapes=SH, hline=4), vstack(wline(["the", None]), wline(["and the", None]), gap=16, center=False), gap=30), a="The star (1, 4) and the hexagon (5, 4)"),
         dict(prompt="Write the coordinates of the triangle.", svg=hstack(grid_plus(4, 4, cell=56, shapes=[(2, 0, "triangle", PNK)], trace=(2, 0)),
-                                                                       vstack(bubble("Tiny", "We cannot write|the y-coordinate."), pbox(), gap=16), gap=24),
+                                                                       vstack(bubble("Hamad", "We cannot write|the y-coordinate."), pbox(), gap=16), gap=24),
              a="(2, 0). The y-coordinate is 0."),
     ],
     wedo=[
@@ -156,7 +156,7 @@ finish(L, {
              say="“Same y-coordinate: same height.”", student="“The star and the hexagon are both 4 up.”", ell="Frame: “The ___ and the ___ are both ___ up.”",
              tier2="Slide a ruler along the dashed line.", watch="Choosing the square and the triangle. Response: “Is the square 4 up?”", tools=[{"k": "gridmap", "coords": True, "cols": 8, "rows": 8, "items": [[3, 2, "square"], [5, 4, "hexagon"], [1, 4, "star"], [6, 1, "triangle"]], "start": [0, 0]}]),
         dict(intro="We find a point on the x-axis.", point="2 across, 0 up: (2, 0). 0 is a number, so we write it.", steps=["Go across to 2.", "Do not go up: 0.", "Write (2, 0)."],
-             say="“How many up? 0. We write 0.”", student="“Tiny is not right. It is (2, 0).”", ell="Frame: “It is ___ up.”",
+             say="“How many up? 0. We write 0.”", student="“Hamad is not right. It is (2, 0).”", ell="Frame: “It is ___ up.”",
              tier2="Hold the ruler on the x-axis: no moving up.", watch="Writing (2) or (0, 2). Response: “We always write 2 numbers: across, then up.”", tools=[{"k": "gridmap", "coords": True, "cols": 4, "rows": 4, "items": [[2, 0, "triangle"]], "start": [0, 0]}]),
     ],
     "wedo": [

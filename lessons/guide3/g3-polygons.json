@@ -10,7 +10,7 @@
   {"n": 8, "say": "I check each shape: closed, with straight sides.", "ask": "Which shapes are polygons?", "look_for": {"right": "A, D and F", "mistake": "Circles E: misses its curved side."}},
   {"n": 9, "say": "All the sides are equal; now I check the angles.", "ask": "Are all the angles equal?", "look_for": {"right": "Irregular: the sides are equal but the angles are not.", "mistake": "Says regular: checks only the sides."}},
   {"n": 10, "say": "Let's count the sides, then name the shape.", "ask": "How many sides does it have?", "look_for": {"right": "8 sides: octagon", "mistake": "Says hexagon: miscounts the sides."}},
-  {"n": 11, "say": "Tiny says equal sides make the shape regular.", "ask": "Are the angles equal?", "look_for": {"right": "False: the sides are equal, but some angles point in.", "mistake": "Says true: checks only the sides."}},
+  {"n": 11, "say": "Wafa says equal sides make the shape regular.", "ask": "Are the angles equal?", "look_for": {"right": "False: the sides are equal, but some angles point in.", "mistake": "Says true: checks only the sides."}},
   {"n": 12, "say": "Let's check the sides and the angles of each shape.", "ask": "Which polygons are regular?", "look_for": {"right": "A, C and E (square, equal triangle, regular hexagon)", "mistake": "Circles a rectangle: its sides are not all equal."}},
   {"n": 13, "say": "A regular hexagon has 6 equal sides.", "ask": "What is 6 × 4?", "look_for": {"right": "6 × 4 = 24 cm", "mistake": "Writes 10 cm: adds 6 + 4."}},
   {"n": 14, "say": "In this problem we name a pentagon.", "ask": "What do you do first?", "look_for": {"right": "pentagon", "mistake": "Writes hexagon."}},

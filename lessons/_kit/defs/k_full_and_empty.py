@@ -2,7 +2,7 @@
 Sources: WRM Y1 Spring Block 5 (Mass and volume) Step 4 teaching slides, worksheet, answers, true or false, TA
 pre-teach, TA worksheet and its Guide D teaching guide (Curriculum Hub). Capacity is the most a container can hold;
 volume is what is inside now, described in words only: empty, nearly empty, nearly full, full. No numbers or units.
-Test formats added: circle all that apply, true or false (Tiny). Pictures are our own: plain clear containers with
+Test formats added: circle all that apply, true or false (Faisal). Pictures are our own: plain clear containers with
 water. Year build yb52 (24 Nov)."""
 from defs._yb52 import (N, attach, finish_warm, guide, gd, finish, big, choices, TF, wq, Wm, cube_scale, balance, glass,
                         eglass, word_glasses, glasses_ab, JUG, CT, SC, NT)
@@ -54,7 +54,7 @@ L = dict(
     wedo=[
         dict(prompt="Which can hold more? Circle.", svg=glasses_ab([0, 0], ["cup", "jug"], s=1.1), work=choices(["A", "B"]), a="B (the jug)"),
         dict(prompt="Circle the words.", svg=glass(0.15, "glass", 1.4), work=FOUR, a="nearly empty"),
-        dict(prompt="Tiny says: “They look different. They cannot both be nearly full.” Circle True or False.",
+        dict(prompt="Faisal says: “They look different. They cannot both be nearly full.” Circle True or False.",
              svg=glasses_ab([0.85, 0.85], ["glass", "tall"], s=1.0), work=TF, a="False. Both are close to the top: both are nearly full."),
         dict(prompt="Draw the water. Make the glass nearly full.", svg=eglass("glass", 1.4), a="water close to the top, not to the top"),
     ],
@@ -64,7 +64,7 @@ L = dict(
         dict(stars=1, prompt="Circle the word.", svg=glass(1, "tall", 1.0), work=FOUR, a="full"),
         dict(stars=2, prompt="Circle the words.", svg=glass(0.85, "jug", 1.2), work=FOUR, a="nearly full"),
         dict(stars=2, prompt="Circle the glass that is nearly empty.", svg=glasses_ab([0.85, 0.12, 1]), work=choices(["A", "B", "C"]), a="B"),
-        dict(stars=2, prompt="Tiny says: “The jug is bigger, so it has more water.” Circle True or False.",
+        dict(stars=2, prompt="Lulwa says: “The jug is bigger, so it has more water.” Circle True or False.",
              svg=glasses_ab([0, 0.6], ["jug", "glass"], s=1.0), work=TF, a="False. The jug is empty. The glass has more water."),
         dict(stars=3, prompt="Draw the water. Make the glass nearly empty.", svg=eglass("glass", 1.4), a="a little water at the bottom"),
         dict(stars=3, prompt="Circle all the full glasses.", svg=glasses_ab([1, 0.5, 1, 0], s=0.95, gap=34), work=choices(["A", "B", "C", "D"]), a="A and C"),
@@ -93,7 +93,7 @@ L["guide"] = guide(
            "“Is it empty, nearly empty, nearly full or full?”", "“Is it right to the top?”"],
     routine="See it, touch the level, say the word, write or circle it.",
     route=["Compare 2 containers: which can hold more? (capacity)", "Fill one: the water inside is the volume.", "Describe empty and full.",
-           "Then nearly empty and nearly full.", "Tiny: look, size and shape do not decide."],
+           "Then nearly empty and nearly full.", "Lulwa: look, size and shape do not decide."],
     ido_watch=["<b>Says full for nearly full:</b> “Is it right to the top? No, so it is nearly full.”",
                "<b>Picks the taller container for capacity:</b> “Pour one into the other to check.”"],
     talk="Partner A points to the water level. Partner B says the word: empty, nearly empty, nearly full or full. Swap.",
@@ -101,7 +101,7 @@ L["guide"] = guide(
                 "<b>Draws water to the very top for nearly full:</b> “Leave a little gap at the top.”"],
     stuck="Forced choice first: “Empty or full?” Then add the nearly words.",
     indep="Check every student's first ★ problem within 2 minutes. A jug, water and 4 clear glasses at the front. Read each word aloud.",
-    skip="Protect: which holds more and empty or full. Leave Tiny and the drawing until the 4 words are secure.",
+    skip="Protect: which holds more and empty or full. Leave Lulwa and the drawing until the 4 words are secure.",
     exits=["B: compares capacity (the bucket is bigger).", "B: tells nearly full from full and nearly empty."],
     show="Pour water to a middle level. “Nearly empty or nearly full? How do you know?” Check they look at the level.",
     stems="“The glass is empty / nearly empty / nearly full / full.” “The ___ has a greater capacity.” “There is more inside, so the volume is greater.”",
@@ -139,7 +139,7 @@ attach(L, {
           "Pour a full cup into the jug: it does not fill it.", "Circling the cup. Response: “Pour to check.”", tools=[JUG(0, 0)]),
         N("In this problem the water is low.", "A little water at the bottom is nearly empty.", ["Find the level.", "Empty? No.", "A little? Yes.", "Circle nearly empty."],
           "Frame: “The glass is nearly empty.”", "Forced choice: “Empty or nearly empty?”", "Circling empty. Response: “Is there any water?”", tools=[JUG(0.15)]),
-        N("In this problem Tiny thinks different glasses cannot both be nearly full.", "Both levels are close to the top, so both are nearly full.",
+        N("In this problem Faisal thinks different glasses cannot both be nearly full.", "Both levels are close to the top, so both are nearly full.",
           ["Check glass A.", "Check glass B.", "Both nearly full.", "Circle False."], "Frame: “False. They are both nearly full.”",
           "Two different real glasses.", "Circling True. Response: “Check each level.”", tools=[JUG(0.85, 0.85)]),
         N("In this problem we draw nearly full.", "Nearly full: draw the water close to the top, leave a small gap.", ["Find the top.", "Go down a little.", "Draw a line.", "Color under it."],
@@ -157,7 +157,7 @@ attach(L, {
         N("In this problem we find nearly empty.", "B has a little water at the bottom.", ["Look at A, B, C.", "Which has a little?", "Circle B."],
           "Frame: “Glass B is nearly empty.”", "Point to each level.", "Circling A. Response: “A little water: nearly empty.”", tell="“Look for a little water.”",
           tools=[JUG(0.85, 0.12, 1)]),
-        N("In this problem Tiny thinks the bigger jug has more water.", "The jug is empty; the glass has water: the glass has more.",
+        N("In this problem Lulwa thinks the bigger jug has more water.", "The jug is empty; the glass has water: the glass has more.",
           ["Look inside the jug: empty.", "Look inside the glass: water.", "Circle False."], "Frame: “False. The glass has more water.”",
           "A big empty jug and a small glass with water.", "Circling True. Response: “Look inside, not at the size.”",
           tell="“Bigger does not mean more water.”", tools=[JUG(0, 0.6)]),
@@ -359,7 +359,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='point', prompt='Point to the one that can hold more.', at=2, correct_when='Points to B (the jug)', tool={'k': 'jug', 'scale': False, 'jugs': [0, 0]}),
         dict(mode='hold_up', card='word', prompt='Show the full card or the empty card.', choices=['full', 'empty'], answer='empty', correct_when='Shows empty: nearly empty', tool={'k': 'jug', 'scale': False, 'jugs': [0.15]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Both are close to the top: both are nearly full.', tool={'k': 'jug', 'scale': False, 'jugs': [0.85, 0.85]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Faisal right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Both are close to the top: both are nearly full.', tool={'k': 'jug', 'scale': False, 'jugs': [0.85, 0.85]}),
         dict(mode='build', prompt='Use water in the jug to make the glass nearly full.', correct_when='Builds it: water close to the top, not to the top', tool={'k': 'jug', 'scale': False, 'jugs': [0.85]}),
     ],
     "youdo": [
@@ -368,7 +368,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the full card or the empty card.', choices=['full', 'empty'], answer='full', correct_when='Shows full: full', tool={'k': 'jug', 'scale': False, 'jugs': [1]}),
         dict(mode='hold_up', card='word', prompt='Show the full card or the empty card.', choices=['full', 'empty'], answer='full', correct_when='Shows full: nearly full', tool={'k': 'jug', 'scale': False, 'jugs': [0.85]}),
         dict(mode='point', prompt='Point to the glass that is nearly empty.', at=2, correct_when='Points to B', tool={'k': 'jug', 'scale': False, 'jugs': [0.85, 0.12, 1]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. The jug is empty. The glass has more water.', tool={'k': 'jug', 'scale': False, 'jugs': [0, 0.6]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Lulwa right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. The jug is empty. The glass has more water.', tool={'k': 'jug', 'scale': False, 'jugs': [0, 0.6]}),
         dict(mode='build', prompt='Use water in the jug to make the glass nearly empty.', correct_when='Builds it: a little water at the bottom', tool={'k': 'jug', 'scale': False, 'jugs': [0.15]}),
         dict(mode='point', prompt='Point to all the full glasses.', correct_when='Points to A and C', tool={'k': 'jug', 'scale': False, 'jugs': [1, 0.5, 1]}),
     ],

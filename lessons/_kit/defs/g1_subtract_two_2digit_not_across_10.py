@@ -42,9 +42,9 @@ L = dict(
         dict(prompt="Use base 10. Work out 57 − 25.", svg=fit(to_chart([(5, 7)], cross=[(2, 5)], s=14, cs=22), 300),
              work=eq("7 − 5 = {B} ones") + eq("57 − 25 = {B}"), a="7 − 5 = 2 ones · 5 − 2 = 3 tens · 57 − 25 = 32",
              notes="DO: Build ONLY 57. SAY: 'Ones first. Take away 5 ones.' Cross out 5 cubes. '7 ones − 5 ones = 2 ones. The number is now 52.' 'Now take away 2 tens.' Cross out 2 rods. '5 tens − 2 tens = 3 tens. 32.' ASK: 'How much did we take away altogether?' (25)."),
-        dict(prompt="Tiny made 45 and 13. What mistake has Tiny made?", svg=fit(to_chart([(4, 5), (1, 3)], sign="−"), 330),
-             work=eq("Make only {S}.") + eq("45 − 13 = {B}"), a="Tiny made both numbers. Make only 45, then take away 13: 32",
-             notes="SAY: 'Tiny made both numbers. For subtraction we make only the whole, 45. Then we take 13 away from it.' Rebuild 45, cross out 3 ones then 1 ten: 32."),
+        dict(prompt="Bilal made 45 and 13. What mistake has Bilal made?", svg=fit(to_chart([(4, 5), (1, 3)], sign="−"), 330),
+             work=eq("Make only {S}.") + eq("45 − 13 = {B}"), a="Bilal made both numbers. Make only 45, then take away 13: 32",
+             notes="SAY: 'Bilal made both numbers. For subtraction we make only the whole, 45. Then we take 13 away from it.' Rebuild 45, cross out 3 ones then 1 ten: 32."),
     ],
     wedo=[
         dict(prompt="Make 76. Cross out 43. What is left?", svg=fit(to_chart([(7, 6)], s=14, cs=22, write=True), 300),
@@ -94,7 +94,7 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“Subtract the ones first. How many ones?”</li><li>“Now subtract the tens. How many tens?”</li><li>“3 tens: what is that worth?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Build only the whole in the chart.</li><li>Take away the ones: “___ ones − ___ ones = ___ ones.”</li><li>Take away the tens: “___ tens − ___ tens = ___ tens.”</li><li>Read what is left and write the number sentence.</li><li>Then missing parts, bar models and word problems.</li></ol>
-<h4>Watch for</h4><ul><li><b>Builds both numbers (Tiny):</b> “Build only your whole, 45. Now take 13 away.”</li><li><b>Says 3, not 30:</b> “3 tens: how much is that worth?”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Builds both numbers (Bilal):</b> “Build only your whole, 45. Now take 13 away.”</li><li><b>Says 3, not 30:</b> “3 tens: how much is that worth?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A crosses out, partner B says the stem; swap.</p>
 <h4>Watch for</h4><ul><li><b>Starts with the tens:</b> “Ones first. How many ones are left?”</li><li><b>Adds instead of subtracts in a missing part:</b> “Is the whole missing or a part?”</li></ul>
 <h4>If stuck</h4><p>Use smaller numbers (25 − 12), then return.</p>""",
@@ -134,7 +134,7 @@ for p, g in zip(L["ido"], [
         tier2="Remove real cubes and rods as you say each step.",
         watch="Starting with the tens. Response: “Ones first. It builds the habit for tomorrow.”"),
     _gd(point="Subtraction starts from the whole only.", say="“Do we need to make both numbers?”", student="“I start with the whole and take a part away.”",
-        ell="Pre-teach “mistake” and “whole”. Frame: “Tiny's mistake is ___.”",
+        ell="Pre-teach “mistake” and “whole”. Frame: “Bilal's mistake is ___.”",
         tier2="Forced choice: “Build 45 only, or 45 and 13?” Then rebuild 45 and take 13 away.",
         watch="Building both numbers and counting everything (58).", reveals="Sees subtraction as taking a part from the whole."),
 ]): p["guide"] = g
@@ -245,8 +245,8 @@ upall(L, {
         dict(intro="In this problem we work out 57 − 25.", tools=[PV(57), {"k": "bundles", "tens": 5, "ones": 7}],
              steps=["Build 57 only.", "Cross out 5 ones: 2 ones left.", "Cross out 2 tens: 3 tens left.", "Write 32."],
              say="“We build only 57, because 25 is the part we take away from it.”"),
-        dict(intro="In this problem we find Tiny's mistake.", tools=[PV(45)],
-             steps=["Tiny built 45 and 13.", "We build only 45.", "Take away 13 from it.", "Write 32."]),
+        dict(intro="In this problem we find Bilal's mistake.", tools=[PV(45)],
+             steps=["Bilal built 45 and 13.", "We build only 45.", "Take away 13 from it.", "Write 32."]),
     ],
     "wedo": [
         dict(intro="In this problem we take 43 from 76.", tools=[PV(76)], steps=["Make 76.", "Cross out 3 ones.", "Cross out 4 tens.", "Write 33."]),
@@ -368,7 +368,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='7 − 5 = ___ ones, 57 − 25 = ___', correct_when='Says 7 − 5 = 2 ones · 5 − 2 = 3 tens · 57 − 25 = 32 (or holds up the cards): 7 − 5 = 2 ones · 5 − 2 = 3 tens ...', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 57}),
-        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='Make only ___., 45 − 13 = ___', correct_when='Says 45, 13 and 32 (or holds up the cards): Tiny made both numbers. Make only 45, then take away 13: 32', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 45}),
+        dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='Make only ___., 45 − 13 = ___', correct_when='Says 45, 13 and 32 (or holds up the cards): Bilal made both numbers. Make only 45, then take away 13: 32', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 45}),
     ],
     "wedo": [
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='76 − 43 = ___', correct_when='Says 3, 3, 76, 43 and 33 (or holds up the cards): 3 ones · 3 tens · 76 − 43 = 33', tool={'k': 'pvchart', 'cols': ['T', 'O'], 'digits': 76}),

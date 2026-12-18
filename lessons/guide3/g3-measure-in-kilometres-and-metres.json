@@ -11,7 +11,7 @@
   {"n": 9, "say": "I change 4 km to 4,000 m, then add 800 m.", "ask": "How many meters in all?", "look_for": {"right": "4,800 m", "mistake": "Writes 4,800 km: keeps the wrong unit."}},
   {"n": 10, "say": "Doha to Al Khor is a long road.", "ask": "Which unit is best for this distance?", "look_for": {"right": "c) km", "mistake": "Circles m: does not think how long the road is."}},
   {"n": 11, "say": "Let's change between km and m.", "ask": "How many whole 1,000s are in 2,500 m?", "look_for": {"right": "7,350 m; 2 km 500 m", "mistake": "Writes 25 km for 2,500 m: drops the zeros."}},
-  {"n": 12, "say": "Tiny says 2 km 50 m is shorter than 1 km 750 m.", "ask": "Is Tiny right?", "look_for": {"right": "False: 2,050 m is longer than 1,750 m.", "mistake": "Circles True: compares 50 and 750, not the km first."}},
+  {"n": 12, "say": "Dhiyab says 2 km 50 m is shorter than 1 km 750 m.", "ask": "Is Dhiyab right?", "look_for": {"right": "False: 2,050 m is longer than 1,750 m.", "mistake": "Circles True: compares 50 and 750, not the km first."}},
   {"n": 13, "say": "In this problem we convert.", "ask": "What do you do first?", "look_for": {"right": "5,000 m; 6 km", "mistake": "Writes 500."}},
   {"n": 14, "say": "In this problem we write a distance in meters.", "ask": "What do you do first?", "look_for": {"right": "2,400 m", "mistake": "Writes 2,004 or 600."}},
   {"n": 15, "say": "In this problem we compare.", "ask": "What do you do first?", "look_for": {"right": "<, =", "mistake": "Writes > for 3 km (3 > 3,100?)."}},

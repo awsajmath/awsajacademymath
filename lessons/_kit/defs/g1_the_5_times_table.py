@@ -62,7 +62,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Compare. Circle <, > or =.", work=big("6 × 5 &nbsp;?&nbsp; 4 × 5 + 2 × 5") + choices(["<", ">", "="]), a="= (both are 30)"),
         dict(stars=3, work=True, multistep=True, prompt="A sandwich costs 5 dh. Jassim buys 4 sandwiches. Jassim pays with 50 dh. How much change does Jassim get?",
              a="30 dh. 4 × 5 = 20, 50 − 20 = 30."),
-        dict(stars=3, prompt="Tiny says: “5 × 7 = 30.” Is Tiny right?", svg=nline(5, 7, unit=50), work=yes_no() + eq("5 × 7 = {B}"), a="No. 7 jumps of 5: 35."),
+        dict(stars=3, prompt="Asma says: “5 × 7 = 30.” Is Asma right?", svg=nline(5, 7, unit=50), work=yes_no() + eq("5 × 7 = {B}"), a="No. 7 jumps of 5: 35."),
     ],
     exit=[
         dict(wide=True, prompt="Find the missing numbers.", work=eqs("10 × 5 = {B}", "{B} × 5 = 15"), a="50 · 3"),
@@ -151,8 +151,8 @@ for p, g in zip(L["youdo"], [
         tools=[COINS(4), {"k": "barmodel", "mode": "partwhole", "whole": 50, "parts": [20, "?"]}], point="★★★ Multiply, then find the change.",
         ell="Teach “change”: money you get back.", tier2="Act it out with 5 dh coins and a 50 dh note.", tell="“2 steps. Write each step on the grid.”",
         watch="Stopping at 20. Response: “Jassim pays 50. What does Jassim get back?”", reveals="Two-step money problem. Skip if overloaded."),
-    _gd(intro="In this problem we check Tiny. Is 5 × 7 = 30?", steps=["5 × 7 = 7 × 5: 7 jumps of 5.", "Count: 35.", "Circle No."], tools=[NL(7)],
-        point="★★★ 5 × 7 = 35.", ell="Frame: “Tiny is wrong because ___.”", tier2="Count jumps on the line.", tell="“Count 7 jumps.”",
+    _gd(intro="In this problem we check Asma. Is 5 × 7 = 30?", steps=["5 × 7 = 7 × 5: 7 jumps of 5.", "Count: 35.", "Circle No."], tools=[NL(7)],
+        point="★★★ 5 × 7 = 35.", ell="Frame: “Asma is wrong because ___.”", tier2="Count jumps on the line.", tell="“Count 7 jumps.”",
         watch="Agreeing. Response: “Count the jumps.”", reveals="Checks a fact. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -264,7 +264,7 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['1 times-table', '2 times-table', '5 times-table'], answer='5 times-table', correct_when='Points to or taps 5 times-table: c) 5 times-table: the jumps are 5', tool={'k': 'numberline', 'from': 0, 'to': 15, 'step': 5, 'labels': 'all', 'jumps': [[0, 5, '+5'], [5, 10, '+5'], [10, 15, '+5']]}),
         dict(mode='hold_up', card='word', prompt='Show the sign card: greater than, less than or equal to.', choices=['<', '=', '>'], answer='=', correct_when='Shows =: = (both are 30)', tool={'k': 'multchart', 'col': 5, 'upTo': 12}),
         dict(mode='tap', card='word', prompt='Point to the right amount.', choices=['20 dh', '30 dh', '40 dh'], answer='30 dh', correct_when='Points to or taps 30 dh: 30 dh. 4 × 5 = 20, 50 − 20 = 30.', tool={'k': 'coins', 'coins': [5, 5, 5, 5]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 7 jumps of 5: 35.', tool={'k': 'numberline', 'from': 0, 'to': 35, 'step': 5, 'labels': 'all', 'jumps': [[0, 5, '+5'], [5, 10, '+5'], [10, 15, '+5'], [15, 20, '+5'], [20, 25, '+5'], [25, 30, '+5'], [30, 35, '+5']]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Asma right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 7 jumps of 5: 35.', tool={'k': 'numberline', 'from': 0, 'to': 35, 'step': 5, 'labels': 'all', 'jumps': [[0, 5, '+5'], [5, 10, '+5'], [10, 15, '+5'], [15, 20, '+5'], [20, 25, '+5'], [25, 30, '+5'], [30, 35, '+5']]}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '10 × 5 = ___.', 'choices': [49, 50, 51], 'answer': 50, 'card': 'number'}, {'prompt': '___ × 5 = 15.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}], correct_when='Says 50 and 3 (or holds up the cards): 50 · 3', tool={'k': 'numberline', 'from': 0, 'to': 50, 'step': 5, 'labels': 'all', 'jumps': [[0, 5, '+5'], [5, 10, '+5'], [10, 15, '+5'], [15, 20, '+5'], [20, 25, '+5'], [25, 30, '+5'], [30, 35, '+5'], [35, 40, '+5'], [40, 45, '+5'], [45, 50, '+5']]}),

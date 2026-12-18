@@ -210,8 +210,8 @@
   },
   {
    "n": 24,
-   "say": "Let's check Tiny's frames.",
-   "ask": "Is Tiny right?",
+   "say": "Let's check Reem's frames.",
+   "ask": "Is Reem right?",
    "look_for": {
     "right": "False. 21 in all.",
     "mistake": "Says True: does not count the ones."

@@ -84,7 +84,7 @@ L = dict(
              work=fr("? = {B}"), a="whole ?, parts 7 and 8 · 7 + 8 = 15 cars"),
         dict(stars=3, prompt="Some fish are in a tank. 6 more fish go in. Now there are 13 fish. Find how many fish were in the tank at first.", svg=bm(13, ["?", 6], W=BW),
              work=fr("? = {B}"), a="? + 6 = 13 · ? = 7 fish"),
-        dict(stars=3, prompt="There are 18 cookies. 9 are eaten. Tiny writes 18 + 9 = 27. Circle True or False.", svg=bm(18, [9, "?"], W=BW), work=TF + fr("? = {B}"),
+        dict(stars=3, prompt="There are 18 cookies. 9 are eaten. Rania writes 18 + 9 = 27. Circle True or False.", svg=bm(18, [9, "?"], W=BW), work=TF + fr("? = {B}"),
              a="False. A part is missing, so subtract: 18 − 9 = 9 cookies."),
     ],
     exit=[
@@ -118,7 +118,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A reads the story. B points to the ? and says “whole” or “part”. Together write the number sentence.</p>
 <h4>Watch for</h4><ul><li><b>“More” means add:</b> in “gets some more, now has 11” the whole is 11; subtract.</li><li><b>Puts the bigger number as a part:</b> “The whole is the biggest number.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep cubes and a number line to 20 on the tables. Read each story aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (whole missing and part missing). Leave the start-unknown fish and Tiny until secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: the 3 ★ problems (whole missing and part missing). Leave the start-unknown fish and Rania until secure.</p>""",
     "Exit": """<h4>Exit ticket (about 5 minutes)</h4><ul><li>11 + 3 = 14 pencils. Shows: draws a bar model and adds.</li><li>16 − 7 = 9 cups. Shows: a part is missing, subtracts.</li></ul>
 <h4>Show call</h4><p>Show 15 − 6 written for “8 red pens and 5 blue pens”. “Is it right? How do you know?” (No: the whole is missing, so add 8 + 5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -181,8 +181,8 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we find how many fish were there at first.", steps=["The whole is 13 (now).", "One part is 6 (went in).", "The first part is missing: 13 − 6 = 7."], tools=[BAR(13, ["?", 6])],
         point="★★★ The start is missing, but it is still a part: 13 is the whole and 6 is a part, so 13 − 6.", tell="“The ? is at the start of the story.”", ell="Teach “at first”.", tier2="Act it out with 13 counters: take 6 off.",
         watch="Writing 19 (adds). Response: “13 is all the fish now. Find the part.”", reveals="Solves a start-unknown story. Skip if overloaded."),
-    _gd(intro="In this problem Tiny writes 18 + 9 = 27. Is Tiny right?", steps=["The whole is 18.", "9 are eaten: a part.", "A part is missing: subtract.", "Circle False. 18 − 9 = 9."], tools=[BAR(18, [9, "?"])],
-        point="★★★ 18 is the whole, so the ? is a part and must be less than 18: subtract, not add.", tell="“Can 27 cookies be left from 18?”", ell="Frame: “Tiny is wrong. 18 take away 9 is 9.”", tier2="Act it out with counters.",
+    _gd(intro="In this problem Rania writes 18 + 9 = 27. Is Rania right?", steps=["The whole is 18.", "9 are eaten: a part.", "A part is missing: subtract.", "Circle False. 18 − 9 = 9."], tools=[BAR(18, [9, "?"])],
+        point="★★★ 18 is the whole, so the ? is a part and must be less than 18: subtract, not add.", tell="“Can 27 cookies be left from 18?”", ell="Frame: “Rania is wrong. 18 take away 9 is 9.”", tier2="Act it out with counters.",
         watch="Circling True. Response: “Eaten means fewer are left.”", reveals="Chooses the operation from the model. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -254,7 +254,7 @@ _fish = (["Put 13 counters in a tank (a box): all the fish now.", "Take out the 
          "“13 is the whole. The start is a missing part: 13 − 6 = 7 fish.”", [BAR(13, ["?", 6]), {"k": "counters", "n": 13}, _NL(13, 7, "−6")])
 _tiny = (["Make a tower of 18 cubes: all the cookies.", "Take away 9: eaten.", "Count what is left: 9. Can 27 be left? No."],
          ["Draw the bar: 18 on top, 9 and ? below.", "The ? is a part, so it is less than 18. Jump back 9 from 18 to 9."],
-         "“A part is always smaller than the whole. 27 is more than 18, so Tiny is wrong: 18 − 9 = 9.”", [BAR(18, [9, "?"]), {"k": "tenframe", "count": 10, "count2": 8}, _NL(18, 9, "−9")])
+         "“A part is always smaller than the whole. 27 is more than 18, so Rania is wrong: 18 − 9 = 9.”", [BAR(18, [9, "?"]), {"k": "tenframe", "count": 10, "count2": 8}, _NL(18, 9, "−9")])
 _ys = [_add(7, 6, "apples"), _sub(12, 4, "birds"), _add(5, 9, "cubes"), _sub(17, 8, "girls"), _cmp(9, 16, "Lulwa", "Asma", "fewer stickers"), _add(7, 8, "cars"), _fish, _tiny]
 for _p, _s in zip(L["youdo"], _ys):
     _sup(_p, *_s)
@@ -326,7 +326,7 @@ _sb(L, {
         [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Lulwa", "value": 9}, {"label": "Asma", "value": 16}], "diff": "?"}, {"k": "barbuilder", "story": "Asma has 16 stickers. Lulwa has 9 stickers. Find how many fewer stickers Lulwa has.", "target": {"mode": "compare", "bars": [{"label": "Lulwa", "value": 9}, {"label": "Asma", "value": 16}], "diff": "?"}}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 16], "jumps": [[9, 16, "+7"]]}],
         [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [7, 8]}, {"k": "barbuilder", "story": "Write the numbers in the bar model. There are 7 red cars and 8 blue cars. Find how many cars in all.", "target": {"mode": "partwhole", "whole": "?", "parts": [7, 8]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [8, 15], "jumps": [[8, 15, "+7"]]}],
         [{"k": "barmodel", "mode": "partwhole", "whole": 13, "parts": ["?", 6]}, {"k": "barbuilder", "story": "Some fish are in a tank. 6 more fish go in. Now there are 13 fish. Find how many fish were in the tank at first.", "target": {"mode": "partwhole", "whole": 13, "parts": ["?", 6]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [7, 13], "jumps": [[13, 7, "−6"]]}],
-        [{"k": "barmodel", "mode": "partwhole", "whole": 18, "parts": [9, "?"]}, {"k": "barbuilder", "story": "There are 18 cookies. 9 are eaten. Tiny writes 18 + 9 = 27. Circle True or False.", "target": {"mode": "partwhole", "whole": 18, "parts": [9, "?"]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 18], "jumps": [[18, 9, "−9"]]}],
+        [{"k": "barmodel", "mode": "partwhole", "whole": 18, "parts": [9, "?"]}, {"k": "barbuilder", "story": "There are 18 cookies. 9 are eaten. Rania writes 18 + 9 = 27. Circle True or False.", "target": {"mode": "partwhole", "whole": 18, "parts": [9, "?"]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [9, 18], "jumps": [[18, 9, "−9"]]}],
     ],
     "exit": [
         [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [11, 3]}, {"k": "barbuilder", "story": "Write the numbers in the bar model. There are 11 pencils. Ali brings 3 more. Find how many pencils there are now.", "target": {"mode": "partwhole", "whole": "?", "parts": [11, 3]}}, {"k": "numberline", "from": 0, "to": 20, "marks": [11, 14], "jumps": [[11, 14, "+3"]]}],

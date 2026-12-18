@@ -16,7 +16,7 @@
   "ef4a73c276": "A *ray* has / 1 endpoint and 1 arrow. | B has 1 endpoint / and 1 arrow. / I circle [B].",
   "6a0b76929d": "A *ray* has / 1 endpoint and 1 arrow. / It starts at C. | I draw from C / past D / and add [1] arrow.",
   "b8849ba273": "A *line segment* / has 2 endpoints. / I count each one once. | 4 sides and 1 inside. / There are [5] line segments.",
-  "d8fa20ad6f": "A *ray* has / 1 endpoint and 1 arrow. | It has an arrow. / It is a [ray]. / I circle [No].",
+  "785748ec6a": "A *ray* has / 1 endpoint and 1 arrow. | It has an arrow. / It is a [ray]. / I circle [No].",
   "6d21987cb2": "A *line* has / 2 arrows. / It goes on forever both ways. | B has 2 arrows. / I circle [B].",
   "f07425c755": "A *line* has / 2 arrows. / It goes on forever both ways. | It has 2 arrows. / It is a [line].",
   "bca71ba51e": "A *line segment* / has 2 endpoints. / No arrows. | I draw from E to F / and stop. / It is [line segment EF].",

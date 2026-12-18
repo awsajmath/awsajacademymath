@@ -23,5 +23,5 @@
   {"n": 21, "say": "Split 0.74 in 2 ways.", "ask": "What goes with 0.6 to make 0.74?", "look_for": {"right": "0.04 and 0.14", "mistake": "Writes 0.04 twice: does not move a tenth for the second way."}},
   {"n": 22, "say": "Find the parts that make each whole.", "ask": "How many hundredths is 0.1?", "look_for": {"right": "0.15 and 0.23", "mistake": "Writes 0.24 for 0.25 = 0.1 + ?: thinks 0.1 is 1 hundredth."}},
   {"n": 23, "say": "Find the parts that make each whole.", "ask": "Is the 7 in 0.7 tenths or hundredths?", "look_for": {"right": "0.7 and 0.25", "mistake": "Writes 0.07: puts the 7 in the hundredths."}},
-  {"n": 24, "say": "Tiny says 0.57 = 0.4 + 0.01 + 0.07.", "ask": "Is 0.01 one tenth?", "look_for": {"right": "No: 0.4 + 0.01 + 0.07 = 0.48; 0.57 = 0.4 + 0.1 + 0.07.", "mistake": "Agrees with Tiny: thinks 0.01 is 1 tenth."}}
+  {"n": 24, "say": "Majid says 0.57 = 0.4 + 0.01 + 0.07.", "ask": "Is 0.01 one tenth?", "look_for": {"right": "No: 0.4 + 0.01 + 0.07 = 0.48; 0.57 = 0.4 + 0.1 + 0.07.", "mistake": "Agrees with Majid: thinks 0.01 is 1 tenth."}}
  ]}

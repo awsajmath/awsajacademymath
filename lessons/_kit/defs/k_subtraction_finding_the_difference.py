@@ -1,6 +1,6 @@
 """Kindergarten · Subtraction - finding the difference.
 Sources: WRM Y1 Spring Block 2 (Addition and subtraction within 20) Step 8 teaching slides, worksheet (Mo and Fatima's
-strawberries, Bilal and Joud's cakes, Tariq and Majid's crayons, Tiny has 4 more marbles than Khawla), TA pre-teach, true or
+strawberries, Bilal and Joud's cakes, Tariq and Majid's crayons, Hamad has 4 more marbles than Khawla), TA pre-teach, true or
 false and its Guide D teaching guide (Curriculum Hub). Kindergarten support-block lesson: line the two groups up one
 to one; the extra ones are the difference: “The difference between ___ and ___ is ___.” Pictures are our own: two
 lined-up rows with names, cube towers side by side. Year build yb35."""
@@ -51,7 +51,7 @@ L = dict(
              work=DIFF(7, 4) + big("7 − 4 = {B}"), a="3. 7 − 4 = 3."),
         dict(prompt="The difference between 11 and 4 is 7. Circle True or False.", svg=diff_rows(11, 4, names=("11", "4"), s=30, gap=6),
              work=TF, a="True. 11 − 4 = 7."),
-        dict(prompt="Tiny has 6 marbles. Tiny has 2 more than Khawla. How many marbles does Khawla have?", svg=plain_row(6, "marble", s=44),
+        dict(prompt="Hamad has 6 marbles. Hamad has 2 more than Khawla. How many marbles does Khawla have?", svg=plain_row(6, "marble", s=44),
              work=fr("Khawla has {B} marbles."), a="4. 6 − 2 = 4."),
     ],
     youdo=[
@@ -67,7 +67,7 @@ L = dict(
              work=mc(["4", "14", "5"]), a="a) 4"),
         dict(stars=2, wide=True, prompt="Tariq has 12 crayons. Majid has 15 crayons. Find the difference.", svg=diff_rows(12, 15, "crayon", ("Tariq", "Majid"), s=40, gap=4),
              work=DIFF(15, 12), a="3"),
-        dict(stars=3, prompt="Tiny has 12 marbles. Tiny has 4 more than Khawla. How many marbles does Khawla have?", svg=plain_row(12, "marble", s=36, per=6),
+        dict(stars=3, prompt="Hamad has 12 marbles. Hamad has 4 more than Khawla. How many marbles does Khawla have?", svg=plain_row(12, "marble", s=36, per=6),
              work=fr("Khawla has {B} marbles."), a="8. 12 − 4 = 8."),
         dict(stars=3, wide=True, prompt="The difference between 6 and 10 is 16. Circle True or False.", svg=diff_rows(6, 10, "counter", ("6", "10"), s=44, gap=8),
              work=TF + DIFF(10, 6), a="False. The difference is 4."),
@@ -98,10 +98,10 @@ L["guide"] = guide(
            "Link: the difference between 5 and 3 is 2, and 5 − 3 = 2."],
     ido_watch=["<b>Counts all 8</b>: “We want only the extra ones. Which have no partner?”", "<b>Rows not lined up</b>: “Put one under each one.”"],
     talk="Partner A builds a cube tower, partner B builds a taller one. Stand them side by side. Say “The difference between ___ and ___ is ___.”",
-    wedo_watch=["<b>Says “Bilal has 8 fewer”</b>: “Count only the cookies with no partner.”", "<b>Khawla has 8</b> (adds 2): “Tiny has MORE. So Khawla has fewer.”"],
+    wedo_watch=["<b>Says “Bilal has 8 fewer”</b>: “Count only the cookies with no partner.”", "<b>Khawla has 8</b> (adds 2): “Hamad has MORE. So Khawla has fewer.”"],
     stuck="Use real cubes: build both towers, stand them side by side, snap off the extra cubes and count them.",
     indep="Check every student's first ★ problem within 2 minutes. Cubes and number tracks on the tables. Read each problem aloud.",
-    skip="Protect: line up, count the extra ones, say the stem with groups to 10. Leave Tariq and Majid (12 and 15) and Tiny's marbles until this is secure.",
+    skip="Protect: line up, count the extra ones, say the stem with groups to 10. Leave Tariq and Majid (12 and 15) and Hamad's marbles until this is secure.",
     exits=["Ali has 4 more than Mo. Shows: lines up and counts the extra ones.", "True: 8 − 3 = 5. Shows: judges a difference statement."],
     show="True or false: “The difference between 11 and 4 is 7.” (True: line up 11 and 4, 7 have no partner.)",
     stems="“The difference between ___ and ___ is ___.” “___ has ___ more than ___.” “___ has ___ fewer than ___.”",
@@ -149,10 +149,10 @@ fin(L, {
           ["Match the 4 to 4 of the 11.", "Count the extra ones: 7.", "The sentence says 7: circle True."],
           "Thumbs up for true. Frame: “It is true. The difference is 7.”", "Count on from 4 to 11 on a number track: 7 jumps.",
           "Circling False without checking. Response: “Count the ones with no partner.”", tools=[NT(4, 11)]),
-        N("In this problem Tiny has 2 more than Khawla.", "Tiny has MORE, so Khawla has fewer: 6 − 2 = 4.",
-          ["Tiny has 6.", "Tiny has 2 more, so Khawla has 2 fewer.", "Cross out 2: 4 left.", "Write 4."],
-          "Pre-teach “more than”. Frame: “Khawla has ___ marbles.”", "Build Tiny's 6 cubes. Snap off 2 for the extra.",
-          "Writing 8 (adds 2). Response: “Who has more, Tiny or Khawla?”", tools=[CMP(6, "Tiny", "?", "Khawla")]),
+        N("In this problem Hamad has 2 more than Khawla.", "Hamad has MORE, so Khawla has fewer: 6 − 2 = 4.",
+          ["Hamad has 6.", "Hamad has 2 more, so Khawla has 2 fewer.", "Cross out 2: 4 left.", "Write 4."],
+          "Pre-teach “more than”. Frame: “Khawla has ___ marbles.”", "Build Hamad's 6 cubes. Snap off 2 for the extra.",
+          "Writing 8 (adds 2). Response: “Who has more, Hamad or Khawla?”", tools=[CMP(6, "Hamad", "?", "Khawla")]),
     ],
     "youdo": [
         N("In this problem we find how many more stars row B has.", "Line them up: 2 stars in B have no partner.",
@@ -174,10 +174,10 @@ fin(L, {
           ["1. Match Tariq's crayons to Majid's.", "2. Count Majid's crayons with no partner.", "3. Write 3."], "Frame: “The difference between 15 and 12 is 3.”",
           "Count on from 12 to 15 on a number track.", "Writing 27. Response: “Count the extra crayons.”", tell="“The rows are lined up. Look at the end.”",
           tools=[CMP(12, "Tariq", 15, "Majid")]),
-        N("In this problem Tiny has 4 more than Khawla.", "★★★ Tiny has more, so Khawla has 4 fewer: 12 − 4 = 8.",
-          ["1. Tiny has 12.", "2. Khawla has 4 fewer.", "3. Cross out 4 marbles: 8 left. Write 8."], "Frame: “Khawla has ___ marbles.”",
-          "12 cubes; snap off 4.", "Writing 16. Response: “Who has more?”", tell="“Tiny has more than Khawla.”",
-          reveals="Finds a missing amount from the difference. Skip if overloaded.", tools=[CMP(12, "Tiny", "?", "Khawla")]),
+        N("In this problem Hamad has 4 more than Khawla.", "★★★ Hamad has more, so Khawla has 4 fewer: 12 − 4 = 8.",
+          ["1. Hamad has 12.", "2. Khawla has 4 fewer.", "3. Cross out 4 marbles: 8 left. Write 8."], "Frame: “Khawla has ___ marbles.”",
+          "12 cubes; snap off 4.", "Writing 16. Response: “Who has more?”", tell="“Hamad has more than Khawla.”",
+          reveals="Finds a missing amount from the difference. Skip if overloaded.", tools=[CMP(12, "Hamad", "?", "Khawla")]),
         N("In this problem we check a difference.", "★★★ 10 and 6: 4 cubes are extra, not 16. 16 is 6 + 10.",
           ["1. Look above the short tower.", "2. Count the extra cubes: 4.", "3. Circle False. Write 4."], "Frame: “It is false. The difference is 4.”",
           "Build 6 and 10 with cubes.", "Circling True. Response: “Is 16 the extra cubes?”", tell="“Difference is not adding.”",
@@ -213,13 +213,13 @@ def add_support(L, cards):
 
 
 def KAY(tiny, more):
-    """Tiny has `more` more than Khawla: the difference is known, Khawla is the unknown."""
-    return {"k": "barmodel", "mode": "compare", "bars": [{"label": "Tiny", "value": tiny}, {"label": "Khawla", "value": "?"}], "diff": more, "answer": tiny - more}
+    """Hamad has `more` more than Khawla: the difference is known, Khawla is the unknown."""
+    return {"k": "barmodel", "mode": "compare", "bars": [{"label": "Hamad", "value": tiny}, {"label": "Khawla", "value": "?"}], "diff": more, "answer": tiny - more}
 
 
-# Tiny / Khawla: the tool had the difference as the unknown; Khawla's amount is the unknown
+# Hamad / Khawla: the tool had the difference as the unknown; Khawla's amount is the unknown
 for i, (t, m) in [(L["wedo"][3], (6, 2)), (L["youdo"][6], (12, 4))]:
-    old = _html.escape(_json.dumps([CMP(t, "Tiny", "?", "Khawla")]))
+    old = _html.escape(_json.dumps([CMP(t, "Hamad", "?", "Khawla")]))
     assert old in str(i["guide"]), t
     i["guide"] = str(i["guide"]).replace(old, _html.escape(_json.dumps([KAY(t, m)])))
 # exit: no tools yet
@@ -252,8 +252,8 @@ add_support(L, {
         D(4, 8, "Bilal", "Joud", "“Joud's 4 extra cookies are the difference: Bilal has 4 fewer.”"),
         D(4, 7, "A", "B", "“Look above the short tower: 3 extra cubes. 7 − 4 = 3.”", extra=[TW(4, 7)]),
         D(11, 4, "11", "4", "“7 have no partner, so the sentence is true.”"),
-        S(["Build Tiny's tower of 6 cubes.", "Tiny has 2 more, so snap off 2.", "Khawla's tower is what is left: 4."], ["Draw 6 dots for Tiny.", "Cross out 2 extra dots. Count: 4."],
-          "“Tiny has more. Take the 2 extra away to find Khawla: 4.”", [KAY(6, 2), {"k": "numbertrack", "from": 6, "to": 0, "marker": 6}]),
+        S(["Build Hamad's tower of 6 cubes.", "Hamad has 2 more, so snap off 2.", "Khawla's tower is what is left: 4."], ["Draw 6 dots for Hamad.", "Cross out 2 extra dots. Count: 4."],
+          "“Hamad has more. Take the 2 extra away to find Khawla: 4.”", [KAY(6, 2), {"k": "numbertrack", "from": 6, "to": 0, "marker": 6}]),
     ],
     "youdo": [
         D(2, 4, "A", "B", "“2 stars in row B have no partner: 2 more.”"),
@@ -262,8 +262,8 @@ add_support(L, {
         D(9, 5, "9", "5", "“4 have no partner. The difference is 4, not 14.”"),
         D(10, 7, "10", "7", "“3 have no partner: 10 − 7 = 3.”"),
         D(12, 15, "Tariq", "Majid", "“12 crayons have partners. Majid's 3 extra are the difference.”", thing="cubes (crayons)"),
-        S(["Build Tiny's tower of 12 cubes.", "Tiny has 4 more, so snap off 4.", "Khawla's tower is what is left: 8."], ["Draw 12 dots for Tiny.", "Cross out 4 extra dots. Count: 8."],
-          "“Tiny has more. Take the 4 extra away to find Khawla: 8.”", [KAY(12, 4), {"k": "numbertrack", "from": 12, "to": 0, "marker": 12}]),
+        S(["Build Hamad's tower of 12 cubes.", "Hamad has 4 more, so snap off 4.", "Khawla's tower is what is left: 8."], ["Draw 12 dots for Hamad.", "Cross out 4 extra dots. Count: 8."],
+          "“Hamad has more. Take the 4 extra away to find Khawla: 8.”", [KAY(12, 4), {"k": "numbertrack", "from": 12, "to": 0, "marker": 12}]),
         D(6, 10, "A", "B", "“4 extra cubes, not 16. 16 is both towers added.”", extra=[TW(6, 10)]),
     ],
     "exit": [
@@ -298,14 +298,14 @@ L["warm4_guides"] = [
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # The difference is a COMPARISON: line the 2 groups up 1 to 1 and count the ones with no partner (planned matchline,
 # the lesson's "line up 2 groups") first; the two cube towers side by side (snap off the extra cubes; built) second;
-# the bar model compare (the same extra as a "?" bar, the bridge to 5 - 3 = 2) third. "Tiny has 2 more than Khawla":
+# the bar model compare (the same extra as a "?" bar, the bridge to 5 - 3 = 2) third. "Hamad has 2 more than Khawla":
 # the bar model with Khawla's bar as the "?" first.
 from lessons import set_best, set_support_tools  # noqa: E402
 ML = lambda a, b, ka="counter", kb=None: {"k": "matchline", "a": a, "b": b, "kind_a": ka, "kind_b": kb or ka, "spread": "even"}
 TW = lambda a, b: {"k": "cube", "towers": [a, b]}
 BC = lambda la, a, lb, b: {"k": "barmodel", "mode": "compare", "bars": [{"label": la, "value": a}, {"label": lb, "value": b}], "diff": "?", "answer": abs(a - b)}
 DIF = lambda la, a, lb, b, kind="counter": [ML(a, b, kind), TW(a, b), BC(la, a, lb, b)]
-MORE = lambda big, d: [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Tiny", "value": big}, {"label": "Khawla", "value": "?"}], "diff": d, "answer": big - d}, TW(big, big - d), {"k": "numberline", "from": 0, "to": max(10, big + 1), "jumps": [[big - i, big - i - 1, ""] for i in range(d)], "marks": [big, {"at": big - d, "show": "?", "answer": big - d}]}]
+MORE = lambda big, d: [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Hamad", "value": big}, {"label": "Khawla", "value": "?"}], "diff": d, "answer": big - d}, TW(big, big - d), {"k": "numberline", "from": 0, "to": max(10, big + 1), "jumps": [[big - i, big - i - 1, ""] for i in range(d)], "marks": [big, {"at": big - d, "show": "?", "answer": big - d}]}]
 set_best(L, {
     "warm": [
         [{"k": "countmat", "n": 6, "kind": "cube", "layout": "line"}, {"k": "cube", "n": 6}, {"k": "tenframe", "count": 6}],
@@ -363,7 +363,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): Bilal has 4 fewer than Joud.', tool={'k': 'matchline', 'a': 4, 'b': 8, 'kind_a': 'cookie', 'kind_b': 'cookie', 'spread': 'even'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3. 7 − 4 = 3.', tool={'k': 'matchline', 'a': 4, 'b': 7, 'kind_a': 'counter', 'kind_b': 'counter', 'spread': 'even'}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it true?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True. 11 − 4 = 7.', tool={'k': 'matchline', 'a': 11, 'b': 4, 'kind_a': 'counter', 'kind_b': 'counter', 'spread': 'even'}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many marbles with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4. 6 − 2 = 4.', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Tiny', 'value': 6}, {'label': 'Khawla', 'value': '?'}], 'diff': 2, 'answer': 4}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many marbles with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4. 6 − 2 = 4.', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Hamad', 'value': 6}, {'label': 'Khawla', 'value': '?'}], 'diff': 2, 'answer': 4}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): B has 2 more.', tool={'k': 'matchline', 'a': 2, 'b': 4, 'kind_a': 'star', 'kind_b': 'star', 'spread': 'even'}),
@@ -372,7 +372,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): a) 4', tool={'k': 'matchline', 'a': 9, 'b': 5, 'kind_a': 'counter', 'kind_b': 'counter', 'spread': 'even'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3. 10 − 7 = 3.', tool={'k': 'matchline', 'a': 10, 'b': 7, 'kind_a': 'counter', 'kind_b': 'counter', 'spread': 'even'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Tariq', 'value': 12}, {'label': 'Majid', 'value': 15}], 'diff': '?', 'answer': 3}),
-        dict(mode='hold_up', card='fingers', prompt='Show how many marbles with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8. 12 − 4 = 8.', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Tiny', 'value': 12}, {'label': 'Khawla', 'value': '?'}], 'diff': 4, 'answer': 8}),
+        dict(mode='hold_up', card='fingers', prompt='Show how many marbles with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8. 12 − 4 = 8.', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Hamad', 'value': 12}, {'label': 'Khawla', 'value': '?'}], 'diff': 4, 'answer': 8}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it true?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. The difference is 4.', tool={'k': 'matchline', 'a': 6, 'b': 10, 'kind_a': 'counter', 'kind_b': 'counter', 'spread': 'even'}),
     ],
     "exit": [

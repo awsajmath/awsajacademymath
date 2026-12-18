@@ -93,7 +93,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value charts and counters on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: × 100 on the chart and 1-digit × 100. Leave the ★★★ problems until this is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>27 × 100 = 2,700. Shows: × 100 by place value.</li><li>60 × 100 = 600 × 10 (both 6,000). Shows: works out both sides, not “× 100 is always bigger”.</li></ul>
-<h4>Show call</h4><p>Tiny says, “23 × 100 = 230.” “What did Tiny do?” (× 10, 1 column. × 100 moves 2 columns: 2,300.)</p>""",
+<h4>Show call</h4><p>Majid says, “23 × 100 = 230.” “What did Majid do?” (× 10, 1 column. × 100 moves 2 columns: 2,300.)</p>""",
     "Sheet": sheet_guide("“___ ones become ___ hundreds.” “___ × 100 = ___.” “× 100 is × 10, then × 10 again.”",
                          "Place value charts (Th H T O) and counters, base ten flats, plain QR 100 notes."),
 }

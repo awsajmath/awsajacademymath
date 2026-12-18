@@ -103,10 +103,10 @@
   {
    "n": 12,
    "say": "Partition 99 into 90 and 9 first.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Nouf right?",
    "look_for": {
     "right": "False. 99 = XCIX.",
-    "mistake": "Agrees with Tiny: writes IC."
+    "mistake": "Agrees with Nouf: writes IC."
    }
   },
   {

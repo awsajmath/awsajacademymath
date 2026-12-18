@@ -13,7 +13,7 @@
   {"n": 11, "say": "Let's build 13.", "ask": "What goes in the boxes?", "look_for": {"right": "1 ten and 3 ones", "mistake": "Writes 3 tens: mixes up tens and ones."}},
   {"n": 12, "say": "Let's count beads.", "ask": "How many beads?", "look_for": {"right": "2 ones. There are 12.", "mistake": "Writes 21: writes the ones first."}},
   {"n": 13, "say": "Let's match the word twelve.", "ask": "Which one is the number for twelve?", "look_for": {"right": "12", "mistake": "Circles 21: hears the 2 first in twelve."}},
-  {"n": 14, "say": "Let's check Tiny's idea.", "ask": "Is Tiny right?", "look_for": {"right": "False. It is 13.", "mistake": "Circles True: writes 10, then 3."}},
+  {"n": 14, "say": "Let's check Bilal's idea.", "ask": "Is Bilal right?", "look_for": {"right": "False. It is 13.", "mistake": "Circles True: writes 10, then 3."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What goes in the boxes?", "look_for": {"right": "1 ten and 2 ones", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 1 ten and 2 ones", "mistake": "1: writes 12 ones: does not see the full ten."}},
   {"n": 17, "say": "Work on your own now.", "ask": "How many beads?", "look_for": {"right": "1: 3 ones · 2: 13", "mistake": "Guesses without looking at the picture."}},
@@ -25,6 +25,6 @@
   {"n": 23, "say": "Let's draw 12.", "ask": "How many counters go in the second frame?", "look_for": {"right": "2 counters in the second frame. 2 ones.", "mistake": "Draws 12 counters: does not see the full ten."}},
   {"n": 24, "say": "Let's count beads.", "ask": "How many beads?", "look_for": {"right": "11", "mistake": "Writes 12: counts a bead twice."}},
   {"n": 25, "say": "Let's find 1 more.", "ask": "What is 1 more than 12?", "look_for": {"right": "13", "mistake": "Writes 11 (1 less)."}},
-  {"n": 26, "say": "Let's check Tiny's idea.", "ask": "Is Tiny right?", "look_for": {"right": "False. It is 13.", "mistake": "Circles True: writes 10, then 3."}},
+  {"n": 26, "say": "Let's check Bilal's idea.", "ask": "Is Bilal right?", "look_for": {"right": "False. It is 13.", "mistake": "Circles True: writes 10, then 3."}},
   {"n": 27, "say": "Let's find every picture of 13.", "ask": "Which pictures show 13?", "look_for": {"right": "A and B (C shows 12)", "mistake": "Circles only A: does not see the rod is 1 ten."}}
  ]}

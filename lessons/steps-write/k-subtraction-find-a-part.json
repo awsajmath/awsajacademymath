@@ -321,11 +321,11 @@
   "answer": "9 − 6 = 3 and 9 − 3 = 6."
  },
  "youdo-7": {
-  "goal": "We decide: Tiny writes 2 − 5 = 3. True or False?",
+  "goal": "We decide: Wafa writes 2 − 5 = 3. True or False?",
   "steps": [
    "The whole is 5. The parts are 2 and 3.",
    "In take away, the whole comes first.",
-   "Tiny starts with 2, a part.",
+   "Wafa starts with 2, a part.",
    "So 2 − 5 = 3 is False. The right one is 5 − 2 = 3."
   ],
   "why": "We take a part from the whole, so 5 must go first.",

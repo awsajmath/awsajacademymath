@@ -55,10 +55,10 @@ L = dict(
              svg=row_of([C(1000, 1000, per=2), shop([("cap", "QR 12")], s=80)], 50),
              work=frs("10 + 10 = {B}", "{B} − 12 = {B}"), a="QR 20; QR 20 − QR 12 = QR 8", multistep=True,
              notes="Step 1: Tariq's money, 10 + 10 = 20. Step 2: 20 − 12 = 8. QR 8."),
-        dict(prompt="A juice costs 45 dh. An apple costs 30 dh. Tiny buys both and pays QR 1. Tiny says: “My change is 75 dh.” True or false? Explain.",
+        dict(prompt="A juice costs 45 dh. An apple costs 30 dh. Dhiyab buys both and pays QR 1. Dhiyab says: “My change is 75 dh.” True or false? Explain.",
              svg=shop([("juice", "45 dh"), ("apple", "30 dh")], s=80),
              work=TF + fr("The change is {B} dh.") + fr("I know because ___."), a="False. 75 dh is the total cost. 100 − 75 = 25: the change is 25 dh.",
-             multistep=True, notes="Tiny did only step 1: 45 + 30 = 75 is the cost. Step 2: 100 − 75 = 25. False."),
+             multistep=True, notes="Dhiyab did only step 1: 45 + 30 = 75 is the cost. Step 2: 100 − 75 = 25. False."),
         dict(prompt="Mona buys a book for QR 25, a bag for QR 32 and a kite for QR 19. Find the total.",
              svg=shop([("book", "QR 25"), ("bag", "QR 32"), ("kite", "QR 19")], s=76),
              work=frs("25 + 32 = {B}", "{B} + 19 = {B}"), a="QR 57; QR 57 + QR 19 = QR 76", multistep=True,
@@ -112,7 +112,7 @@ L["guide"] = guide(
     ido_watch=["<b>Stops at QR 27:</b> “Is that the question? Saad buys a ball next.”", "<b>Adds 100 to 61:</b> “Change is less than what we pay.”"],
     talk="Partner A says step 1 and does it. Partner B says step 2 and does it. Both check the answer with play money.",
     wedo_watch=["<b>Adds 3 prices in one go and loses a number:</b> “Add 2 first. Ring it. Then add the third.”",
-                "<b>Agrees with Tiny:</b> “Is 75 dh the cost or the change?”"],
+                "<b>Agrees with Dhiyab:</b> “Is 75 dh the cost or the change?”"],
     stuck="Act it out with play money: give the money, take or add the money for each step.",
     indep="Check every student's first ★ problem within 2 minutes. Bar model mats, play notes and coins on the tables. Read each question aloud.",
     skip="Protect: total then what is left; total then change. Leave the ★★★ compare and Bilal's mistake until 2 steps are secure.",
@@ -155,7 +155,7 @@ attach(L, {
     "wedo": [
         N("In this problem Tariq has 2 notes.", "Step 1: QR 20. Step 2: 20 − 12 = 8.", ["10 + 10 = 20.", "20 − 12 = 8.", "QR 8."],
           "Partner A says step 1, partner B says step 2.", "Use play notes.", "Writing QR 22 (10 + 12). Response: “Tariq buys: take away.”", tools=[CO((10, 10)), BM(20, [12, None])]),
-        N("In this problem we check Tiny.", "75 dh is the cost, step 1 only. Step 2: 100 − 75 = 25. False.", ["45 + 30 = 75.", "100 − 75 = 25.", "False."],
+        N("In this problem we check Dhiyab.", "75 dh is the cost, step 1 only. Step 2: 100 − 75 = 25. False.", ["45 + 30 = 75.", "100 − 75 = 25.", "False."],
           "Frame: “False. The change is 25 dh because ___.”", "Act it: pay QR 1 with play coins.", "Saying true. Response: “Is 75 dh the cost or the change?”",
           reveals="Sees a one-step answer is not enough.", tools=[BM(100, [75, None], "dh")]),
         N("In this problem we add 3 prices.", "Add 2 first, ring it, add the third: 57 + 19 = 76.", ["25 + 32 = 57.", "Ring 57.", "57 + 19 = 76.", "QR 76."],
@@ -230,7 +230,7 @@ _add("ido", [
 ])
 _add("wedo", [
     _two(["Give Tariq 2 play QR 10 notes: QR 20.", "Pay QR 12 for the cap: swap a QR 10 note for 10 QR 1 notes, take 12.", "Count what is left: QR 8."], ["Draw a bar: 20 whole, 12 and ?."], "“Tariq's money first, then take the cap away.”", [CO((10, 10)), BM(20, [12, None])]),
-    _two(["Put out 45 dh and 30 dh in coins: 75 dh. That is the cost.", "Pay with QR 1 = 100 dh.", "Count on from 75 to 100: 25 dh change."], ["Draw a bar: 100 whole, 75 and ?."], "“75 dh is what Tiny pays for. The change is what comes back.”", [BM(100, [75, None], "dh"), CO((), (25,))]),
+    _two(["Put out 45 dh and 30 dh in coins: 75 dh. That is the cost.", "Pay with QR 1 = 100 dh.", "Count on from 75 to 100: 25 dh change."], ["Draw a bar: 100 whole, 75 and ?."], "“75 dh is what Dhiyab pays for. The change is what comes back.”", [BM(100, [75, None], "dh"), CO((), (25,))]),
     _two(["Build 25 and 32 with base 10: 57. Ring it.", "Add 19 more: 7 tens and 6 ones.", "QR 76."], ["Draw a bar with 3 parts: 25, 32, 19.", "Add 2 parts, then the third."], "“Add 2 prices first, then the third.”", [BM(None, [25, 32, 19]), {"k": "column", "op": "+", "a": 57, "b": 19}]),
     _two(["Build 64: 6 rods, 4 cubes.", "Need 8 ones: exchange 1 rod for 10 cubes. 14 ones.", "Take 8 cubes, then 2 rods: 3 tens 6 ones."], ["Draw 64 as sticks and dots.", "Break 1 stick into 10 dots, cross out 28."], "“We exchange 1 ten for 10 ones so there are enough ones.”", [{"k": "column", "op": "-", "a": 64, "b": 28}, {"k": "bundles", "tens": 6, "ones": 4}]),
 ])

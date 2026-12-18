@@ -189,12 +189,12 @@
   "answer": "I drew a triangle with 3 straight sides and 3 corners."
  },
  "youdo-6": {
-  "goal": "We decide: can Tiny build a square with 3 sticks? Circle True or False.",
+  "goal": "We decide: can Joud build a square with 3 sticks? Circle True or False.",
   "steps": [
    "A square has 4 sides.",
    "Each side is 1 stick, so a square needs 4 sticks.",
    "3 sticks leave a gap. 3 is not 4.",
-   "Tiny is not right.",
+   "Joud is not right.",
    "So circle False. A square needs 4 sticks."
   ],
   "why": "A square has 4 sides, so it needs 4 sticks, not 3.",
