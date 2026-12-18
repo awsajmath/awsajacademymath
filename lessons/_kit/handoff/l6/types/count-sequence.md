@@ -1,5 +1,7 @@
 # count-sequence: the problems (L6 type 4)
 
+Go-live fix wave (18 Dec): Make it "Say" lists stop at the last given number before a gap ("Say 30, 33, 36, then keep going."), never a missing number; before / after items have their own steps (1 box back / on, a tower when the lesson uses towers); count on, then back gets the back steps; "counts on from 3" starts at 3; "a tower of 1 cube". 257 problems.
+
 314 problems in 123 lessons, typed by their own text (count on, count back, count in 2s to 1,000s, number tracks, comes before/after). Slide numbers count from 1 (Title = 1). Mode: full = Make it + See it, line = See it first with Make it folded, quick = last See it step only, pill = Exit. Made by the L6 thread on 14 Dec from the l6 branch (main merged at c7417fb829). L5 Write it text for these and the core counting lessons: 409 entries on the L5 branch (fdfc324989).
 
 | lesson | slide | part | mode | problem |

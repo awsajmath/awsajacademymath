@@ -1,5 +1,7 @@
 # fraction-of-shape: the problems (L6 type 6)
 
+Go-live fix wave (18 Dec): left out in compose / recompose, sort-, read-and-write, numbers-to and estimate-area lessons (except "Fractions" review warm-ups); "3 fourths look like this"; "How many thirds are not shaded?" adds the NOT shaded check step. 268 problems.
+
 275 problems in 60 lessons, typed by their own text: name, shade, split into equal parts, check equal parts, and find the whole for fractions of one shape (circle, square, rectangle, bar, triangle). Fractions of a set, number lines, comparing, equivalent fractions, adding, mixed numbers, decimals, measures and money are left to their own types, and so are cards whose parts are not equal. Made by the L6 thread on 14 Dec.
 
 | lesson | slide | part | mode | problem |
