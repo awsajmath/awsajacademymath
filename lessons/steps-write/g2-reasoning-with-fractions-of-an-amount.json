@@ -231,21 +231,21 @@
   "answer": "8 + 12 = 20. 2 fifths + 3 fifths = 5 fifths, the whole."
  },
  "exit-1": {
-  "goal": "We find: how much money Sam had.",
+  "goal": "We find: how much money Saad had.",
   "steps": [
-   "Draw a bar in 3 equal parts. Sam spends 1 part.",
+   "Draw a bar in 3 equal parts. Saad spends 1 part.",
    "8 riyals is the other 2 parts.",
    "Find 1 part: 8 ÷ 2 = 4.",
    "All 3 parts: 3 × 4 = 12.",
-   "So Sam had 12 riyals."
+   "So Saad had 12 riyals."
   ],
   "why": "Check: 12 ÷ 3 = 4 spent, and 12 − 4 = 8 left.",
   "say": [
    "8 riyals is 2 parts.",
    "1 part is 4 riyals.",
-   "Sam had 12 riyals."
+   "Saad had 12 riyals."
   ],
-  "answer": "Sam had 12 riyals."
+  "answer": "Saad had 12 riyals."
  },
  "youdo-5": {
   "goal": "We find: how much money Ali had.",

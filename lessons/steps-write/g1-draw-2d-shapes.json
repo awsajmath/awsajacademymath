@@ -154,7 +154,7 @@
    "Use a ruler. Start each line at a vertex.",
    "Draw a kite: 2 short sides and 2 long sides.",
    "Check: 4 sides, 4 vertices. Not a square or a rectangle.",
-   "So Kim's shape can be a kite. It has 4 sides."
+   "So Khadija's shape can be a kite. It has 4 sides."
   ],
   "why": "4 vertices means 4 sides, and a kite has 4 sides but is not a square or a rectangle.",
   "say": [

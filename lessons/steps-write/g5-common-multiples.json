@@ -100,7 +100,7 @@
   "answer": "The common multiple of 5 and 7 is 35."
  },
  "wedo-2": {
-  "goal": "We decide: who is right, Jack or Reem?",
+  "goal": "We decide: who is right, Jassim or Reem?",
   "steps": [
    "Count in 6s: 6, 12, 18, 24, 30, 36.",
    "Count in 4s: 4, 8, 12 ... 24 ... 36.",
@@ -108,7 +108,7 @@
    "Adding on 24 skips 12 and 36.",
    "So circle Reem."
   ],
-  "why": "12 and 36 are common multiples of 4 and 6 that Jack misses.",
+  "why": "12 and 36 are common multiples of 4 and 6 that Jassim misses.",
   "say": [
    "Adding on the product",
    "can miss common multiples.",
@@ -215,7 +215,7 @@
   "note": "Exit key is empty in the lesson data; the answer follows the guide."
  },
  "exit-1": {
-  "goal": "We find: in how many days Nia and Kim next play on the same day.",
+  "goal": "We find: in how many days Nia and Khadija next play on the same day.",
   "steps": [
    "Same day means the first common multiple of 4 and 6.",
    "Count in 6s: 6, 12.",

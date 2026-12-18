@@ -281,22 +281,22 @@
   "answer": "3 + 3 + 3 + 3 + 3 + 3 = 18 and 6 × 3 = 18."
  },
  "youdo-6": {
-  "goal": "We decide: Dora says 6 groups of 3 is 6 more than 5 groups of 3. Is Dora correct?",
+  "goal": "We decide: Dana says 6 groups of 3 is 6 more than 5 groups of 3. Is Dana correct?",
   "steps": [
    "Find 5 × 3: 3, 6, 9, 12, 15.",
    "Find 6 × 3: one more 3 makes 18.",
    "From 15 to 18 is 3 more.",
-   "Dora said 6 more. That is not right.",
-   "So No, Dora is not correct. It is 3 more."
+   "Dana said 6 more. That is not right.",
+   "So No, Dana is not correct. It is 3 more."
   ],
   "why": "One more group of 3 adds 3, not 6: 15, then 18.",
   "say": [
    "One more group of 3.",
    "15, then 18.",
    "It is 3 more, not 6.",
-   "Dora is not correct."
+   "Dana is not correct."
   ],
-  "answer": "No, Dora is not correct, because it is 3 more."
+  "answer": "No, Dana is not correct, because it is 3 more."
  },
  "youdo-7": {
   "goal": "We find: use 10 × 3 = 30 to find 12 × 3.",
