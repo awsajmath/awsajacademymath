@@ -758,7 +758,7 @@
     "tier": 0
    },
    "nparam": "n",
-   "r80": 1
+   "note": "regen-80 (CPV): K and G1 picture wordings"
   },
   {
    "type": "tensones",
@@ -769,7 +769,7 @@
     "tier": 1
    },
    "nparam": "n",
-   "r80": 1
+   "note": "regen-80 (CPV): K and G1 picture wordings"
   },
   {
    "type": "tensones",
@@ -777,7 +777,7 @@
    "grades": "K G1",
    "answer": "^\\s*[2-9]\\d\\s*$",
    "number": "\\|\\s*(\\d+)\\s*$",
-   "r80": 1
+   "note": "regen-80 (CPV): K and G1 picture wordings"
   },
   {
    "type": "pv_frames",
@@ -787,7 +787,7 @@
     "ask": "both",
     "model": "frames"
    },
-   "r80": 1
+   "note": "regen-80 (CPV): K and G1 picture wordings"
   },
   {
    "type": "pv_frames",
@@ -798,7 +798,7 @@
     "model": "frames",
     "q": "there"
    },
-   "r80": 1
+   "note": "regen-80 (CPV): K and G1 picture wordings"
   },
   {
    "type": "pv_frames",
@@ -809,7 +809,7 @@
     "model": "rods",
     "q": "there"
    },
-   "r80": 1
+   "note": "regen-80 (CPV): K and G1 picture wordings"
   },
   {
    "type": "pv_frames",
@@ -819,7 +819,7 @@
     "ask": "tens",
     "model": "rods"
    },
-   "r80": 1
+   "note": "regen-80 (CPV): K and G1 picture wordings"
   },
   {
    "type": "pv_units",
@@ -830,7 +830,7 @@
     "u": 10
    },
    "nparam": "n",
-   "r80": 1
+   "note": "regen-80 (CPV): K and G1 picture wordings"
   }
  ]
 }
