@@ -3211,7 +3211,7 @@
     }
   };
   D.multdiv_estimate.demo = [{ label: 'G5 Multiply 4-digit by 2-digit: the best estimate', params: { grade: 'G5', kind: 'mul', n: 4, lead: 'Which is the best estimate for {a} × {b}? Circle.', tier: 2 },
-    values: { kind: 'mul', a: 2031, b: 29, ra: 2000, rb: 30, at: 2, n: 4 }, src: 'G5 Multiply_up_to_a_4_digit_number_by_a_2_digit_number youdo 4: "Which is the best estimate for 2,031 × 29? Circle."' },
+    values: { kind: 'mul', a: 2031, b: 29, ra: 2000, rb: 30, at: 2, n: 4 }, src: 'G5 Multiply_up_to_a_4_digit_number_by_a_2_digit_number youdo 3: "Which is the best estimate for 2,031 × 29? Circle."' },
     { label: 'G5 Mental calculations: estimate a difference', params: { grade: 'G5', kind: 'sub', form: 'work', near: 1, tier: 0 }, values: { kind: 'sub', a: 680, b: 410, ra: 700, rb: 400 },
       src: 'G5 Mental_calculations_and_estimation wedo 2: "Estimate 680 − 410. Round to the nearest 100."' }];
   D.multdiv_whichop.demo = [{ label: 'G3 One-step problems: circle the number sentence for 4 groups of 3', params: { grade: 'G3', kind: 'groups', ops: '+×−', tier: 0 }, values: { kind: 'groups', a: 4, b: 3, ops: '+×−', set: 0, ord: [0, 1, 2] },
