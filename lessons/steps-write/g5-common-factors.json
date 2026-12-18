@@ -343,5 +343,22 @@
    "4 pencils and 3 erasers each."
   ],
   "answer": "There are 6 bags, each with 4 pencils and 3 erasers."
+ },
+ "warm-1": {
+  "goal": "We find: 7.46 rounded to 1 decimal place.",
+  "steps": [
+   "Count in tenths: 7.46 is between 7.4 and 7.5.",
+   "Mark halfway: 7.45.",
+   "7.46 is after halfway.",
+   "7.46 is nearer 7.5 than 7.4.",
+   "So 7.46 rounds to 7.5."
+  ],
+  "why": "7.46 is after halfway, 7.45, so it is nearer 7.5.",
+  "say": [
+   "7.46 is between 7.4 and 7.5.",
+   "It is after halfway.",
+   "7.46 rounds to 7.5."
+  ],
+  "answer": "7.46 rounds to 7.5."
  }
 }

@@ -284,5 +284,22 @@
    "The perimeter is 16 cm."
   ],
   "answer": "The perimeter is 16 cm."
+ },
+ "warm-1": {
+  "goal": "We find: 482 rounded to the nearest 100.",
+  "steps": [
+   "482 is between 400 and 500.",
+   "Mark halfway: 450.",
+   "482 is after halfway.",
+   "482 is nearer 500 than 400.",
+   "So 482 rounds to 500."
+  ],
+  "why": "482 is after halfway, 450, so it is nearer 500.",
+  "say": [
+   "482 is between 400 and 500.",
+   "It is after halfway.",
+   "482 rounds to 500."
+  ],
+  "answer": "482 rounds to 500."
  }
 }

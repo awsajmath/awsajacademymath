@@ -459,8 +459,8 @@
   }
   /* ---------------------------------------------------------------- rounding (M14; Tim, 8 Dec: mockup D, locked in;
      handoff/mockups/rounding/D3.png, D4.png). On every rounding problem: the number written large, the digit in the place
-     we round to circled, the digit next to it (the decider) underlined; the rhyme ("5 or more? Raise the score! 4 or less?
-     Let it rest."), the Rounding mountain (0 to 4 rest, 5 to 9 roll over), the student decides Rest or Up before anything
+     we round to circled, the digit next to it (the decider) underlined; the rule card ("5 or more: round up." / "4 or less: it
+     stays."; Tim, 18 Dec: no rhyme), the Rounding mountain (0 to 4 rest, 5 to 9 roll over), the student decides Rest or Up before anything
      moves; then the digit rolls up (or rests) in a place value chart and every digit after it turns to 0; the number line is
      the second way to check. Five steps a number; a problem with several numbers ("Round each number ...") gives the first
      number all five and each next number three (circle and underline, decide, roll and check). */
@@ -601,7 +601,7 @@
       if (first) {
         step({ text: `Circle the ${pw} digit: ${R}.`, say: `We round to the nearest ${rpLabel(x)}, so we circle the ${pw} digit: ${R}.`, ask: `Which digit is in the ${pw} place?`, look: { right: `${R} circled`, mistake: 'Circling the first digit instead of the digit in the place we round to.' }, lit }, V(0));
         step({ text: `Underline the decider next to it: ${D}.`, say: `The digit next to it decides. We underline ${D}.`, ask: 'Which digit decides?', look: { right: `${D} underlined`, mistake: 'Looking at the wrong digit.' }, lit }, V(1));
-        step({ text: `You decide: is ${D} Rest or Up?`, say: `Say the rhyme: 5 or more? Raise the score! 4 or less? Let it rest. Is ${D} Rest or Up?`, ask: `Is ${D} Rest or Up? Point to ${D} on the Rounding mountain.`, look: { right: up ? 'Up' : 'Rest', mistake: up ? 'Rest: the decider was not compared with 5.' : 'Up: the decider was not compared with 5.' }, decide: { d: D, up }, lit: [] }, V(2));
+        step({ text: `You decide: is ${D} Rest or Up?`, say: `Is ${D} 5 or more? Then round up. 4 or less? It stays. Is ${D} Rest or Up?`, ask: `Is ${D} Rest or Up? Point to ${D} on the Rounding mountain.`, look: { right: up ? 'Up' : 'Rest', mistake: up ? 'Rest: the decider was not compared with 5.' : 'Up: the decider was not compared with 5.' }, decide: { d: D, up }, lit: [] }, V(2));
         step({ text: `${decided} ${rowTo}`, say: `${decided} ${rowTo}`, lit: [] }, V(3));
         step(Object.assign({ text: `${zeros} So ${x.shown} rounds to ${x.ansS}.`, say: `${zeros} ${x.shown} rounds to ${x.ansS}. Check on the number line: ${nearer}`, lit: [] }, fill), V(4, { final: true }));
       } else if (its[j - 1].raw === x.raw) {
@@ -620,7 +620,7 @@
     const goal = its.length === 1 ? `We find: ${x0.shown} to the nearest ${rpLabel(x0)}` : same ? `We find: ${x0.shown} to the nearest ${its.slice(0, -1).map(rpLabel).join(', ')} and ${rpLabel(its[its.length - 1])}` : `We find: each number to the nearest ${rpLabel(x0)}`;
     return { kind: 'round', vis: 'round', items: its, views, script, ans: its.map(x => x.ansS).join(' · '), why, goal };
   }
-  // the picture (viewBox 1000 wide): the number big (circled place, underlined decider), the rhyme card, the Rounding
+  // the picture (viewBox 1000 wide): the number big (circled place, underlined decider), the rule card, the Rounding
   // mountain, the place value chart (from the roll up step), the number line (the answer green on the last step)
   const RD = { blue: '#1565C0', orange: '#C25E00', ball: '#E07B00', green: '#2E7D32', olive: '#6B5B00', ink: '#1F2937', soft: '#5F6B7A', hill: '#FFF6E0' };
   // the Write it number line (L5 rounding): the number, the two multiples, halfway, the green jump to the nearer one
@@ -644,7 +644,7 @@
     if (p.line) return drawRoundLine(p, st);
     const v = p.views[Math.min(st.k, p.views.length - 1)] || p.views[0], x = p.items[v.item], k = v.k;
     const tx = (X, Y, s, o) => `<text x="${(+X).toFixed(1)}" y="${(+Y).toFixed(1)}"${o || ''}>${esc(s)}</text>`;
-    let s = svgOpen(690, 'ps-round', 'rounding: the number, the rhyme, the Rounding mountain, the number line');
+    let s = svgOpen(690, 'ps-round', 'rounding: the number, the rule card, the Rounding mountain, the number line');
     /* the number, big: one slot per character, the place circled, the decider underlined */
     const ds = []; const nTop = Math.max(x.e, ...Object.keys(x.dig).map(Number));
     for (let e = nTop; e >= Math.min(...Object.keys(x.dig).map(Number), x.e - 1); e--) { ds.push({ e, d: x.dig[e] != null ? x.dig[e] : 0, ghost: x.dig[e] == null });
@@ -668,11 +668,11 @@
     s += tx(rX, ly, 'round this', ` text-anchor="middle" font-size="${lab.toFixed(1)}" font-weight="700" fill="${RD.blue}"`);
     if (k >= 1) { s += `<line x1="${(cD.x - fs * 0.34).toFixed(1)}" y1="${(y0 + fs * 0.13).toFixed(1)}" x2="${(cD.x + fs * 0.34).toFixed(1)}" y2="${(y0 + fs * 0.13).toFixed(1)}" stroke="${RD.orange}" stroke-width="${Math.max(6, fs * 0.07).toFixed(1)}" class="rd-under"/>`;
       s += tx(dX0, ly, 'decider', ` text-anchor="middle" font-size="${lab.toFixed(1)}" font-weight="700" fill="${RD.orange}"`); }
-    /* the rhyme card */
+    /* the rule card (plain words, no rhyme: Tim, 18 Dec) */
     s += `<rect x="480" y="18" width="516" height="150" rx="18" fill="#1F2937"/>`;
-    s += tx(500, 80, '5 or more? Raise the score!', ` font-size="32" font-weight="800" fill="#FDBA4D" style="stroke:none"`);
+    s += tx(500, 80, '5 or more: round up.', ` font-size="32" font-weight="800" fill="#FDBA4D" style="stroke:none"`);
     s += `<path d="M962,52 l20,22 h-12 v18 h-16 v-18 h-12 z" fill="#FDBA4D"/>`;
-    s += tx(500, 138, '4 or less? Let it rest.', ` font-size="32" font-weight="800" fill="#9CC3FF" style="stroke:none"`);
+    s += tx(500, 138, '4 or less: it stays.', ` font-size="32" font-weight="800" fill="#9CC3FF" style="stroke:none"`);
     /* the Rounding mountain: 0 to 9 over the top, the decider's ball on its number from the decide step */
     const MX0 = 40, MX1 = 560, MY = 458, PK = 300, ay = X => MY - (PK > 0 ? (MY - PK) * (1 - Math.pow((X - (MX0 + MX1) / 2) / ((MX1 - MX0) / 2), 2)) : 0);
     s += tx((MX0 + MX1) / 2, 240, 'Rounding mountain', ` text-anchor="middle" font-size="27" font-weight="800" fill="${RD.olive}"`);
@@ -3899,7 +3899,7 @@
     if (S.open) close(true);
     const r = it.el.getBoundingClientRect();
     const small = r.width < SMALL_W || r.height < SMALL_H || it.kind === 'row';
-    // rounding plays full screen, as in mockup D (M14): the number, the rhyme, the mountain, the chart and the line need the room
+    // rounding plays full screen, as in mockup D (M14): the number, the rule card, the mountain, the chart and the line need the room
     const mode = sheet ? 'popup' : opts.mode || (data.src.example || small || data.model.kind === 'round' ? 'popup' : 'inplace');
     const sb = document.getElementById('sheet');
     const st = S.open = { it, data, k: 0, mode, from: sheet ? 'sheet' : 'slides', sheetBtn: sheet ? opts.btn || null : null,
@@ -4250,7 +4250,7 @@
   // choice is answered (Yes, or Look again) and kept while the steps are open
   function decideHTML(st, k, dc) {
     const ch = (st.choice || {})[k], right = dc.up ? 'up' : 'rest';
-    const fb = !ch ? '' : ch === right ? `<span class="ps-dfb ps-dok" role="status">Yes! ${dc.d} is ${dc.up ? '5 or more' : '4 or less'}.</span>` : `<span class="ps-dfb ps-dno" role="status">Look again: ${dc.d} is ${dc.up ? '5 or more' : '4 or less'}. Say the rhyme.</span>`;
+    const fb = !ch ? '' : ch === right ? `<span class="ps-dfb ps-dok" role="status">Yes! ${dc.d} is ${dc.up ? '5 or more' : '4 or less'}.</span>` : `<span class="ps-dfb ps-dno" role="status">Look again: ${dc.d} is ${dc.up ? '5 or more, so it rounds up' : '4 or less, so it stays'}.</span>`;
     return `<span class="ps-decide" role="group" aria-label="Rest or Up"><button type="button" class="ps-dec ps-rest${ch === 'rest' ? ' ps-on' : ''}" data-v="rest" aria-pressed="${ch === 'rest'}">Rest</button><button type="button" class="ps-dec ps-up${ch === 'up' ? ' ps-on' : ''}" data-v="up" aria-pressed="${ch === 'up'}">Up</button></span>${fb}`;
   }
   // a wide steps view (Tim, 5 Dec, night: pictures fill the Steps area): the picture left, as big as the room, the notes in

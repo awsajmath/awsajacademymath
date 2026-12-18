@@ -3,10 +3,12 @@
 Branch `m14-build` (not pushed). Tim locked in mockup D on 8 Dec (`handoff/mockups/rounding/D3.png`, `D4.png`).
 
 ## What a rounding problem's Steps do now
+18 Dec: this mountain run now serves papers, assessment keys and any problem with no Write it entry. Every lesson problem the L6
+rounding template claims has a Write it entry (halfway steps, number line alone); see handoff/L5/STATUS.md "No rhyme".
 Code: `lessons/player/probsteps.js` (`rpTasks`, `rpItem`, `roundModel`, `drawRound`, `decideHTML`), `probsteps.css`.
 - Full screen Steps (like the mockup), goal line "We find: 27 to the nearest 10", one step per Next, earlier steps grey.
 - Picture: the number written large, the place we round to circled (blue, "round this"), the digit next to it underlined
-  (orange, "decider"); the rhyme card "5 or more? Raise the score! 4 or less? Let it rest."; the Rounding mountain
+  (orange, "decider"); the rule card "5 or more: round up." / "4 or less: it stays." (Tim, 18 Dec: no rhyme; was a rhyme card before); the Rounding mountain
   (0 to 4 rest, 5 to 9 roll over), the decider's ball on it from the decide step.
 - Step 1 circle the place; step 2 underline the decider; step 3 "You decide: is 7 Rest or Up?" with Rest and Up buttons
   (Yes! / Look again, kept until Start over); step 4 "7 is 5 or more: Up! 2 tens rolls up to 3 tens." with C's place

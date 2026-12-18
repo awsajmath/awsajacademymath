@@ -1,0 +1,19 @@
+{
+ "warm-3": {
+  "goal": "We find: 481 rounded to the nearest 100.",
+  "steps": [
+   "481 is between 400 and 500.",
+   "Mark halfway: 450.",
+   "481 is after halfway.",
+   "481 is nearer 500 than 400.",
+   "So 481 rounds to 500."
+  ],
+  "why": "481 is after halfway, 450, so it is nearer 500.",
+  "say": [
+   "481 is between 400 and 500.",
+   "It is after halfway.",
+   "481 rounds to 500."
+  ],
+  "answer": "481 rounds to 500."
+ }
+}

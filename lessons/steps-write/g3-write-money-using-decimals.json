@@ -127,5 +127,23 @@
    "It is 0.32."
   ],
   "answer": "3 tenths and 2 hundredths = 0.32."
+ },
+ "warm-3": {
+  "goal": "We find: 345 rounded to the nearest 10.",
+  "steps": [
+   "345 is between 340 and 350.",
+   "Mark halfway: 345.",
+   "345 is exactly halfway.",
+   "Halfway rounds up to 350.",
+   "So 345 rounds to 350."
+  ],
+  "why": "345 is exactly halfway between 340 and 350, and halfway rounds up.",
+  "say": [
+   "345 is between 340 and 350.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "345 rounds to 350."
+  ],
+  "answer": "345 rounds to 350."
  }
 }

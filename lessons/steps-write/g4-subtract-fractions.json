@@ -1,0 +1,19 @@
+{
+ "warm-1": {
+  "goal": "We find: 2,486 rounded to the nearest 10.",
+  "steps": [
+   "2,486 is between 2,480 and 2,490.",
+   "Mark halfway: 2,485.",
+   "2,486 is after halfway.",
+   "2,486 is nearer 2,490 than 2,480.",
+   "So 2,486 rounds to 2,490."
+  ],
+  "why": "2,486 is after halfway, 2,485, so it is nearer 2,490.",
+  "say": [
+   "2,486 is between 2,480 and 2,490.",
+   "It is after halfway.",
+   "2,486 rounds to 2,490."
+  ],
+  "answer": "2,486 rounds to 2,490."
+ }
+}

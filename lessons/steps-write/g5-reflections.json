@@ -14,5 +14,22 @@
    "3 fifths of 25 is 15."
   ],
   "answer": "3 fifths of 25 is 15."
+ },
+ "warm-1": {
+  "goal": "We find: 5,280 rounded to the nearest 100.",
+  "steps": [
+   "5,280 is between 5,200 and 5,300.",
+   "Mark halfway: 5,250.",
+   "5,280 is after halfway.",
+   "5,280 is nearer 5,300 than 5,200.",
+   "So 5,280 rounds to 5,300."
+  ],
+  "why": "5,280 is after halfway, 5,250, so it is nearer 5,300.",
+  "say": [
+   "5,280 is between 5,200 and 5,300.",
+   "It is after halfway.",
+   "5,280 rounds to 5,300."
+  ],
+  "answer": "5,280 rounds to 5,300."
  }
 }

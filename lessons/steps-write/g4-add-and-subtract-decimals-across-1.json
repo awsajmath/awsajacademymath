@@ -1,0 +1,19 @@
+{
+ "warm-2": {
+  "goal": "We find: 4.7 rounded to the nearest whole number.",
+  "steps": [
+   "4.7 is between 4 and 5.",
+   "Mark halfway: 4.5.",
+   "4.7 is after halfway.",
+   "4.7 is nearer 5 than 4.",
+   "So 4.7 rounds to 5."
+  ],
+  "why": "4.7 is after halfway, 4.5, so it is nearer 5.",
+  "say": [
+   "4.7 is between 4 and 5.",
+   "It is after halfway.",
+   "4.7 rounds to 5."
+  ],
+  "answer": "4.7 rounds to 5."
+ }
+}

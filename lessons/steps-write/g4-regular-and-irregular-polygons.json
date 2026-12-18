@@ -309,5 +309,22 @@
   ],
   "answer": "A rhombus: 4 equal sides, but the angles are not 90°.",
   "note": "Open answer: any rhombus that is not a square is correct; the steps follow the guide's 5-unit rhombus."
+ },
+ "warm-3": {
+  "goal": "We find: 4,672 rounded to the nearest 100.",
+  "steps": [
+   "4,672 is between 4,600 and 4,700.",
+   "Mark halfway: 4,650.",
+   "4,672 is after halfway.",
+   "4,672 is nearer 4,700 than 4,600.",
+   "So 4,672 rounds to 4,700."
+  ],
+  "why": "4,672 is after halfway, 4,650, so it is nearer 4,700.",
+  "say": [
+   "4,672 is between 4,600 and 4,700.",
+   "It is after halfway.",
+   "4,672 rounds to 4,700."
+  ],
+  "answer": "4,672 rounds to 4,700."
  }
 }

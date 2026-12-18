@@ -45,5 +45,22 @@
    "The perimeter is 22 cm."
   ],
   "answer": "The perimeter is 22 cm."
+ },
+ "warm-2": {
+  "goal": "We find: 4.68 rounded to the nearest tenth.",
+  "steps": [
+   "Count in tenths: 4.68 is between 4.6 and 4.7.",
+   "Mark halfway: 4.65.",
+   "4.68 is after halfway.",
+   "4.68 is nearer 4.7 than 4.6.",
+   "So 4.68 rounds to 4.7."
+  ],
+  "why": "4.68 is after halfway, 4.65, so it is nearer 4.7.",
+  "say": [
+   "4.68 is between 4.6 and 4.7.",
+   "It is after halfway.",
+   "4.68 rounds to 4.7."
+  ],
+  "answer": "4.68 rounds to 4.7."
  }
 }

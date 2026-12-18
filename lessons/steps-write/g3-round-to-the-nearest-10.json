@@ -302,5 +302,39 @@
    "It is 95 dh."
   ],
   "answer": "The total is 95 dh."
+ },
+ "ido-0": {
+  "goal": "We find: 73 rounded to the nearest 10.",
+  "steps": [
+   "73 is between 70 and 80.",
+   "Mark halfway: 75.",
+   "73 is before halfway.",
+   "73 is closer to 70 than 80.",
+   "So 73 is between 70 and 80. It is closer to 70. 73 rounds to 70."
+  ],
+  "why": "73 is before halfway, 75, so it is closer to 70.",
+  "say": [
+   "73 is between 70 and 80.",
+   "It is before halfway.",
+   "73 rounds to 70."
+  ],
+  "answer": "73 is between 70 and 80. It is closer to 70. 73 rounded to the nearest 10 is 70."
+ },
+ "youdo-0": {
+  "goal": "We find: 27 rounded to the nearest 10.",
+  "steps": [
+   "27 is between 20 and 30.",
+   "Mark halfway: 25.",
+   "27 is after halfway.",
+   "27 is nearer 30 than 20.",
+   "So 27 rounds to 30."
+  ],
+  "why": "27 is after halfway, 25, so it is nearer 30.",
+  "say": [
+   "27 is between 20 and 30.",
+   "It is after halfway.",
+   "27 rounds to 30."
+  ],
+  "answer": "27 rounds to 30."
  }
 }

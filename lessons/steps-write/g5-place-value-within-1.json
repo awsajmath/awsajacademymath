@@ -262,5 +262,22 @@
    "It is worth 0.09."
   ],
   "answer": "The 9 in 0.392 is worth 0.09 (9 hundredths)."
+ },
+ "warm-2": {
+  "goal": "We find: 3,748,215 rounded to the nearest million.",
+  "steps": [
+   "3,748,215 is between 3,000,000 and 4,000,000.",
+   "Mark halfway: 3,500,000.",
+   "3,748,215 is after halfway.",
+   "3,748,215 is nearer 4,000,000 than 3,000,000.",
+   "So 3,748,215 rounds to 4,000,000."
+  ],
+  "why": "3,748,215 is after halfway, 3,500,000, so it is nearer 4,000,000.",
+  "say": [
+   "3,748,215 is between 3,000,000 and 4,000,000.",
+   "It is after halfway.",
+   "3,748,215 rounds to 4,000,000."
+  ],
+  "answer": "3,748,215 rounds to 4,000,000."
  }
 }

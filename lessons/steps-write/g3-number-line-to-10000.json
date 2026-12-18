@@ -321,5 +321,22 @@
    "There are 5 intervals."
   ],
   "answer": "There are 5 intervals from 0 to 1,000."
+ },
+ "warm-2": {
+  "goal": "We find: 460 rounded to the nearest 100.",
+  "steps": [
+   "460 is between 400 and 500.",
+   "Mark halfway: 450.",
+   "460 is after halfway.",
+   "460 is nearer 500 than 400.",
+   "So 460 rounds to 500."
+  ],
+  "why": "460 is after halfway, 450, so it is nearer 500.",
+  "say": [
+   "460 is between 400 and 500.",
+   "It is after halfway.",
+   "460 rounds to 500."
+  ],
+  "answer": "460 rounds to 500."
  }
 }

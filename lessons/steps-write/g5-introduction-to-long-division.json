@@ -43,5 +43,22 @@
    "The area is 54 cm²."
   ],
   "answer": "The area is 54 cm²."
+ },
+ "warm-2": {
+  "goal": "We find: 356,812 rounded to the nearest 1,000.",
+  "steps": [
+   "356,812 is between 356,000 and 357,000.",
+   "Mark halfway: 356,500.",
+   "356,812 is after halfway.",
+   "356,812 is nearer 357,000 than 356,000.",
+   "So 356,812 rounds to 357,000."
+  ],
+  "why": "356,812 is after halfway, 356,500, so it is nearer 357,000.",
+  "say": [
+   "356,812 is between 356,000 and 357,000.",
+   "It is after halfway.",
+   "356,812 rounds to 357,000."
+  ],
+  "answer": "356,812 rounds to 357,000."
  }
 }

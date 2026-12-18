@@ -401,5 +401,22 @@
    "7 tenths is 0.7."
   ],
   "answer": "7 tenths = 0.7."
+ },
+ "warm-1": {
+  "goal": "We find: 8.3 rounded to the nearest whole number.",
+  "steps": [
+   "8.3 is between 8 and 9.",
+   "Mark halfway: 8.5.",
+   "8.3 is before halfway.",
+   "8.3 is nearer 8 than 9.",
+   "So 8.3 rounds to 8."
+  ],
+  "why": "8.3 is before halfway, 8.5, so it is nearer 8.",
+  "say": [
+   "8.3 is between 8 and 9.",
+   "It is before halfway.",
+   "8.3 rounds to 8."
+  ],
+  "answer": "8.3 rounds to 8."
  }
 }

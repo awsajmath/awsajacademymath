@@ -347,5 +347,22 @@
    "The answer is 90."
   ],
   "answer": "90 is a common multiple of 5 and 9 between 60 and 100."
+ },
+ "warm-1": {
+  "goal": "We find: 638 rounded to the nearest 10.",
+  "steps": [
+   "638 is between 630 and 640.",
+   "Mark halfway: 635.",
+   "638 is after halfway.",
+   "638 is nearer 640 than 630.",
+   "So 638 rounds to 640."
+  ],
+  "why": "638 is after halfway, 635, so it is nearer 640.",
+  "say": [
+   "638 is between 630 and 640.",
+   "It is after halfway.",
+   "638 rounds to 640."
+  ],
+  "answer": "638 rounds to 640."
  }
 }

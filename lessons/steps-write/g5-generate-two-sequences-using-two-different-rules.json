@@ -14,5 +14,22 @@
    "2/5 of 35 is 14."
   ],
   "answer": "2/5 of 35 = 14."
+ },
+ "warm-1": {
+  "goal": "We find: 5,349 rounded to the nearest hundred.",
+  "steps": [
+   "5,349 is between 5,300 and 5,400.",
+   "Mark halfway: 5,350.",
+   "5,349 is before halfway.",
+   "5,349 is nearer 5,300 than 5,400.",
+   "So 5,349 rounds to 5,300."
+  ],
+  "why": "5,349 is before halfway, 5,350, so it is nearer 5,300.",
+  "say": [
+   "5,349 is between 5,300 and 5,400.",
+   "It is before halfway.",
+   "5,349 rounds to 5,300."
+  ],
+  "answer": "5,349 rounds to 5,300."
  }
 }

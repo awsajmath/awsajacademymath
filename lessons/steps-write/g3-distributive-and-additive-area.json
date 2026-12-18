@@ -207,5 +207,22 @@
    "Add the 2 areas."
   ],
   "answer": "The area is 51 square m."
+ },
+ "warm-1": {
+  "goal": "We find: 347 rounded to the nearest 100.",
+  "steps": [
+   "347 is between 300 and 400.",
+   "Mark halfway: 350.",
+   "347 is before halfway.",
+   "347 is nearer 300 than 400.",
+   "So 347 rounds to 300."
+  ],
+  "why": "347 is before halfway, 350, so it is nearer 300.",
+  "say": [
+   "347 is between 300 and 400.",
+   "It is before halfway.",
+   "347 rounds to 300."
+  ],
+  "answer": "347 rounds to 300."
  }
 }

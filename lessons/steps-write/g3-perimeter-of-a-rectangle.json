@@ -137,5 +137,22 @@
    "The width is 4 cm."
   ],
   "answer": "The width is 4 cm."
+ },
+ "warm-3": {
+  "goal": "We find: 4,362 rounded to the nearest 100.",
+  "steps": [
+   "4,362 is between 4,300 and 4,400.",
+   "Mark halfway: 4,350.",
+   "4,362 is after halfway.",
+   "4,362 is nearer 4,400 than 4,300.",
+   "So 4,362 rounds to 4,400."
+  ],
+  "why": "4,362 is after halfway, 4,350, so it is nearer 4,400.",
+  "say": [
+   "4,362 is between 4,300 and 4,400.",
+   "It is after halfway.",
+   "4,362 rounds to 4,400."
+  ],
+  "answer": "4,362 rounds to 4,400."
  }
 }

@@ -29,5 +29,22 @@
    "The perimeter is 28 cm."
   ],
   "answer": "The perimeter is 28 cm."
+ },
+ "warm-2": {
+  "goal": "We find: 486 rounded to the nearest 10.",
+  "steps": [
+   "486 is between 480 and 490.",
+   "Mark halfway: 485.",
+   "486 is after halfway.",
+   "486 is nearer 490 than 480.",
+   "So 486 rounds to 490."
+  ],
+  "why": "486 is after halfway, 485, so it is nearer 490.",
+  "say": [
+   "486 is between 480 and 490.",
+   "It is after halfway.",
+   "486 rounds to 490."
+  ],
+  "answer": "486 rounds to 490."
  }
 }
