@@ -2977,10 +2977,12 @@
   //        need   : needs T, has a, then gets b; how many more
   // P.frame steps | labels | none (the lesson's own working lines); P.u 1|10|100: A and B are 1-digit numbers of ones, tens
   // or hundreds (G2 "526 + 3, then − 2"); P.round 10|100: every number is a multiple of it. Tiers are the size (k).
-  var WP2_K = { w10: [1, 9, 10], w20: [1, 19, 20], '2d': [10, 99, 99], '3d': [100, 999, 999], '4d': [1000, 9999, 9999], '5d': [10000, 99999, 999999] };
-  var WP2_ORDER = ['w10', 'w20', '2d', '3d', '4d', '5d'];
+  var WP2_K = { w5: [1, 4, 5], w10: [1, 9, 10], w20: [1, 19, 20], '2d': [10, 99, 99], '3d': [100, 999, 999], '4d': [1000, 9999, 9999], '5d': [10000, 99999, 999999] };
+  var WP2_ORDER = ['w5', 'w10', 'w20', '2d', '3d', '4d', '5d'];
   function wp2Tiers(P) {
     var u = P.u || 0, ks = WP2_ORDER.filter(function (k) { return !u || WP2_K[k][0] >= u * (u === 1 ? 10 : 1); });
+    if (P.kind !== 'cmp1') ks = ks.filter(function (k) { return k !== 'w5'; });
+    else ks = ks.slice(0, 4);
     if (P.kind === 'diff') ks = ks.filter(function (k) { return k !== 'w10'; });
     return ks.map(function (k) { return { k: k, simple: 1 }; });
   }
@@ -3014,6 +3016,14 @@
         v.a = wp2Num(r, t, P); v.d = wp2Num(r, t, P, r() < 0.5); v.op = P.op || '+'; v.b = calc(v.a, v.op, v.d); v.res = v.a + v.b;
         if (v.b < 1 || v.b === v.d || v.res > cap || (t.k !== 'w10' && v.b < lo)) continue;
         given = [v.a, v.d]; out = [v.b, v.res];
+      } else if (kind === 'cmp1') {
+        // one step, K (round 3): "Khadija has 1 more than Mo", "How many more does Fatima have?", "Tiny has 2 more than Khawla"
+        v.ask = P.ask || 'res'; v.op = P.op || '+'; v.a = wp2Num(r, t, P); v.d = P.small ? ri(r, 1, 2) : wp2Num(r, t, P, true);
+        if (v.ask === 'res') { v.res = calc(v.a, v.op, v.d); given = [v.a, v.d]; out = [v.res]; }
+        else if (v.ask === 'diff') { v.b = v.a + v.d; v.res = v.d; given = [v.a, v.b]; out = [v.d]; }
+        else { v.res = v.a - v.d; given = [v.a, v.d]; out = [v.res]; }
+        if (v.res < 1 || Math.max(v.a, v.b || 0, v.res) > cap || (t.k !== 'w5' && Math.max(v.a, v.b || 0, v.res) <= WP2_K[WP2_ORDER[WP2_ORDER.indexOf(t.k) - 1]][2])) continue;
+        if (P.small && v.ask === 'res' && t.k === 'w5' && v.res > 5) continue;
       } else if (kind === 'diff') {
         v.T = wp2Num(r, t, P); v.p = wp2Num(r, t, P, r() < 0.5); v.o = v.T - v.p; v.res = Math.abs(v.o - v.p);
         if (v.o < 1 || v.res < 1 || v.p * 5 < v.T && r() < 0.5) continue;
@@ -3023,9 +3033,9 @@
         if (v.res < 1 || v.T > cap) continue;
         given = [v.a, v.b, v.T]; out = [v.m, v.res];
       }
-      if (given.some(function (x, i) { return x < 2 && !(P.small && kind === 'chain' && i > 0); })) continue;
+      if (given.some(function (x, i) { return x < 2 && !(P.small && (kind === 'chain' || kind === 'cmp1') && i > 0) && !(kind === 'cmp1' && t.k === 'w5'); })) continue;
       var all = P.small && kind === 'chain' ? [v.S, v.m, v.res] : given.concat(out);
-      if (new Set(all).size !== all.length || (P.small && [v.m, v.res].some(function (x) { return x === v.A || x === v.B; }))) continue;
+      if (new Set(all).size !== all.length || (P.small && kind === 'chain' && [v.m, v.res].some(function (x) { return x === v.A || x === v.B; }))) continue;
       if (t.k === 'w20' && Math.max.apply(null, all) <= 10) continue;
       if (P.round && P.round <= lo && all.some(function (x) { return x % P.round; })) continue;
       return v;
@@ -3085,6 +3095,33 @@
       steps = [{ text: 'Find ' + B + (P.days ? '\'s number.' : '\'s amount.'), change: f(v.a) + ' ' + sym(v.op) + ' ' + f(v.d) + ' = ' + f(v.b), say: (more ? 'More' : 'Fewer') + ' means ' + (more ? 'add.' : 'subtract.') },
         { text: 'Add both amounts.', change: f(v.a) + ' + ' + f(v.b) + ' = ' + f(v.res), say: 'Altogether means add them.' }];
       mistake = f(v.a + v.d) === f(v.res) ? f(v.b) + ' = found one amount only.' : f(v.a + v.d) + ' = added the two numbers in the story.';
+    } else if (v.kind === 'cmp1') {
+      var mo = v.op === '+';
+      if (v.ask === 'res') {
+        story = N + ' has ' + v.a + ' ' + it + '. ' + N2 + ' has ' + v.d + (mo ? ' more ' : ' fewer ') + it + (P.short ? '.' : ' than ' + N + '.');
+        q = 'Find how many ' + it + ' ' + N2 + ' has.';
+        frame = F2 === 'none' ? '[] ' + it : v.a + ' ' + sym(v.op) + ' ' + v.d + ' = []';
+        steps = [{ text: mo ? 'More means add.' : 'Fewer means take away.', change: v.a + ' ' + sym(v.op) + ' ' + v.d + ' = ' + v.res, say: (mo ? 'Count on ' : 'Count back ') + v.d + ' from ' + v.a + '.' },
+          { text: 'Write the answer.', change: v.res + ' ' + it, say: N2 + ' has ' + v.res + '.' }];
+        mistake = calc(v.a, mo ? MINUS : '+', v.d) + ' = ' + (mo ? 'took away instead of adding.' : 'added instead of taking away.');
+      } else if (v.ask === 'diff') {
+        story = N + ' has ' + v.a + ' ' + it + '. ' + N2 + ' has ' + v.b + ' ' + it + '.';
+        q = P.find ? 'Find the difference.' : mo ? 'How many more does ' + N2 + ' have?' : 'How many fewer does ' + N + ' have?';
+        var hasL = mo ? N2 + ' has [] more than ' + N + '.' : N + ' has [] fewer than ' + N2 + '.', difL = 'The difference between ' + v.b + ' and ' + v.a + ' is [].';
+        frame = F2 === 'both' ? hasL + '\n' + difL : F2 === 'diff' ? difL : F2 === 'short' ? (mo ? N2 + ' has [] more.' : N + ' has [] fewer.') : F2 === 'none' ? '[] ' + (mo ? 'more' : 'fewer') : hasL;
+        ans = F2 === 'both' ? [v.d, v.d] : [v.d];
+        steps = [{ text: 'Line them up. Find the extra ones.', change: v.b + ' ' + MINUS + ' ' + v.a + ' = ' + v.d, say: 'Count on from ' + v.a + ' to ' + v.b + '.' },
+          { text: 'Write the difference.', change: String(v.d), say: 'The difference is ' + v.d + '.' }];
+        mistake = v.b + ' = wrote the bigger number, not the difference.';
+      } else {
+        story = N + ' has ' + v.a + ' ' + it + '. ' + N + ' has ' + v.d + ' more ' + it + ' than ' + N2 + '.';
+        q = 'How many ' + it + ' does ' + N2 + ' have?';
+        frame = N2 + ' has [] ' + it + '.';
+        steps = [{ text: N + ' has more, so ' + N2 + ' has fewer.', change: v.a + ' ' + MINUS + ' ' + v.d + ' = ' + v.res, say: 'Take away ' + v.d + '.' },
+          { text: 'Write the answer.', change: v.res + ' ' + it, say: N2 + ' has ' + v.res + '.' }];
+        mistake = (v.a + v.d) + ' = added because the story says more.';
+      }
+      if (!ans) ans = [v.res];
     } else if (v.kind === 'diff') {
       var big = v.o > v.p;
       if (P.ctx === 'people') {

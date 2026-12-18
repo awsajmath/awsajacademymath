@@ -601,6 +601,23 @@ def wp2_params(text, answer):
             P["ctx"] = "people"
     elif re.search(r"\bneeds \d+", s):
         P["kind"] = "need"
+    elif re.search(r"^(\w+) has \d+ \w+\. \1 has \d+ more than (\w+)\. How many", s):
+        P["kind"], P["ask"], P["frame"] = "cmp1", "start", "labels"
+    elif re.search(r"^\w+ has \d+ \w+\. \w+ has \d+ \w+\. (?:How many (?:more|fewer) does|Find the difference)", s):
+        P["kind"], P["ask"] = "cmp1", "diff"
+        if "How many fewer" in s:
+            P["op"] = MINUS
+        if "Find the difference" in s:
+            P["find"] = 1
+        dif, has = "The difference between" in body, re.search(r"(?:more|fewer) than", body)
+        P["_f"] = "both" if dif and has else "diff" if dif else "has" if has else "short"
+    elif re.search(r"^\w+ has \d+ \w+\. \w+ has \d+ (?:more|fewer)(?: than \w+)?\. Find how many \w+ has\.", s):
+        P["kind"], P["ask"] = "cmp1", "res"
+        P["op"] = MINUS if "fewer" in s else "+"
+        if not re.search(r"(?:more|fewer) than", s):
+            P["short"] = 1
+        if int(re.findall(r"\d+", s)[1]) <= 2:
+            P["small"] = 1
     elif re.search(r"(?:more|fewer|less)(?: \w+)? than |visit the museum|\d+ (?:\w+ )?(?:more|fewer)\.|\d+ (?:\w+ )?less\.|more than that", s) and not re.search(r"\bThen\b", s):
         P["kind"] = "cmp"
         P["op"] = MINUS if re.search(r"\b(?:fewer|less)\b", s) else "+"
@@ -671,4 +688,14 @@ def wp2_params(text, answer):
         P["frame"] = "steps"
     if P["kind"] == "diff":
         P["frame"] = "labels"
+    if P["kind"] == "cmp1":
+        if P["ask"] == "start":
+            P["frame"] = "labels"
+        elif P["ask"] == "diff":
+            P["frame"] = P["_f"]
+        else:
+            P["frame"] = "steps" if re.search(r"\d+ [+−] \d+ =", body) else "none"
+        P.pop("_f", None)
+        if P["k"] == "w10" and big <= 5:
+            P["k"] = "w5"
     return P

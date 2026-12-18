@@ -951,6 +951,16 @@ S.addsub_wp2 = function (p, H) {
     const T = n(m[1]), p1 = n(m[2]), o = T - p1; first = o; res = Math.abs(o - p1);
     if (m[3]) H.ok(q === 'How many more ' + (o > p1 ? m[4] + ' than ' + m[3] : m[3] + ' than ' + m[4]) + ' are there?', 'addsub_wp2: asks more of the greater part');
     kids = [o, res];
+  } else if ((m = /^(\w+) has (\d+) \w+\. (\w+) has (\d+) (more|fewer) \w+(?: than \1)?\.$/.exec(st)) && /^Find how many \w+ \w+ has\.$/.test(q)) {
+    const a = +m[2], d = +m[4]; first = m[5] === 'more' ? a + d : a - d; res = first; kids = [res];
+    if (/\[\] = /.test(f) || / = \[\]$/.test(f)) H.ok(f === a + ' ' + (m[5] === 'more' ? '+' : '−') + ' ' + d + ' = []', 'addsub_wp2: the number sentence matches the story');
+  } else if ((m = /^(\w+) has (\d+) \w+\. (\w+) has (\d+) \w+\.$/.exec(st))) {
+    const a = +m[2], b = +m[4]; first = res = Math.abs(b - a);
+    if (/^How many more does (\w+) have\?$/.test(q)) H.ok(q.includes(b > a ? m[3] : m[1]), 'addsub_wp2: more is asked of the one with more');
+    if (/^How many fewer does (\w+) have\?$/.test(q)) H.ok(q.includes(b > a ? m[1] : m[3]), 'addsub_wp2: fewer is asked of the one with fewer');
+    kids = (f.match(/\[\]/g) || []).map(() => res);
+  } else if ((m = /^(\w+) has (\d+) \w+\. \1 has (\d+) more \w+ than (\w+)\.$/.exec(st))) {
+    first = res = +m[2] - +m[3]; kids = [res]; H.ok(f.startsWith(m[4] + ' has []'), 'addsub_wp2: the frame names the one asked about');
   } else if ((m = /^(\w+) needs (\d+) \w+\. \1 has (\d+), then gets (\d+)\.$/.exec(st))) {
     first = +m[3] + +m[4]; res = +m[2] - first; kids = /\[\] \+ \[\]/.test(f) ? [first, first, res] : [res];
   } else if ((m = /^(\w+) has (?:QR )?([\d,]+)(?: \w+)?\. (\w+) has (?:QR )?([\d,]+) (?:(more|fewer) \w+|(more|less)) than \1\.$/.exec(st)) || (m = /^(\w+) \w+ ([\d,]+) (\w+) on Monday\. On Tuesday \1 \w+ ([\d,]+) \3 (more|fewer)\.$/.exec(st))) {
@@ -984,7 +994,9 @@ S.addsub_wp2 = function (p, H) {
   return { answer: kids.map((x) => x.toLocaleString('en-US')), score: [mx <= 10 ? 0 : mx <= 20 ? 1 : nd(mx), mx] };
 };
 Object.assign(module.exports.params, {
-  addsub_wp2: [{ kind: 'chain', grades: ['K', 'G1', 'G2'], frame: 'none' }, { kind: 'chain', grades: ['G1'], round: 10 }, { kind: 'chain', u: 1, place: 1, grades: ['G2'] },
+  addsub_wp2: [{ kind: 'cmp1', ask: 'res', small: 1, grades: ['K'] }, { kind: 'cmp1', ask: 'res', op: '−', small: 1, short: 1, frame: 'none', grades: ['K'] }, { kind: 'cmp1', ask: 'diff', frame: 'both', grades: ['K'] },
+    { kind: 'cmp1', ask: 'diff', op: '−', grades: ['K'] }, { kind: 'cmp1', ask: 'diff', find: 1, frame: 'diff', grades: ['K', 'G1'] }, { kind: 'cmp1', ask: 'diff', frame: 'short', grades: ['K'] }, { kind: 'cmp1', ask: 'start', grades: ['K', 'G1'] },
+    { kind: 'chain', grades: ['K', 'G1', 'G2'], frame: 'none' }, { kind: 'chain', grades: ['G1'], round: 10 }, { kind: 'chain', u: 1, place: 1, grades: ['G2'] },
     { kind: 'chain', u: 10, money: 1, grades: ['G2'] }, { kind: 'chain', u: 100, place: 1, grades: ['G2'] }, { kind: 'chain', sold: 1, place: 1, grades: ['G3', 'G4'] }, { kind: 'chain', sold: 1, frame: 'none', grades: ['G3'] },
     { kind: 'chain', ops: '−−', grades: ['K'] }, { kind: 'three', frame: 'none', grades: ['G1', 'G2', 'G4'] }, { kind: 'three', grades: ['K'] },
     { kind: 'cmp', op: '+', grades: ['K', 'G1', 'G3'] }, { kind: 'cmp', op: '−', grades: ['G2'] }, { kind: 'cmp', op: '+', frame: 'none', grades: ['G3'] }, { kind: 'cmp', op: '−', money: 1, frame: 'labels', grades: ['G4'] },
