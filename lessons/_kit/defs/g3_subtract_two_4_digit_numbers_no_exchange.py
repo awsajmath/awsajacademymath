@@ -92,7 +92,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>To subtract two 4-digit numbers, line up the digits and subtract each place on its own, starting with the ones; today every place has enough, so no exchange: “___ ones subtract ___ ones is equal to ___ ones.”</p>
 <div class="dnm"><b>Do not miss:</b> make ONLY the greater number in counters, then cross out. Line up the digits by place value (most of all with a 3-digit number). Always top take away bottom.</div>
 <h4>Key model</h4><p>A Th | H | T | O chart with the greater number as counters (the ones we take away crossed out), next to the column method on squared paper.</p>
-<h4>Avoid</h4><p>Building both numbers in counters (Tiny gets the first number back). Any exchange (next lesson).</p>""",
+<h4>Avoid</h4><p>Building both numbers in counters (Ebtisam gets the first number back). Any exchange (next lesson).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: multiply (fluency), time (last term), money (last month), fractions (last week).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>3-digit column subtraction, no exchange: 753 − 242.</li><li>Place value: the hundreds in 4,562.</li><li>Facts within 10: 8 − 3.</li></ul>
 <div class="dnm"><b>Gate:</b> if 753 − 242 is not secure, run the instructional assistant pre-teach first (counters, then the column method).</div>""",
@@ -107,7 +107,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Place value counters and squared paper on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: line up, make only the greater number, subtract each place from the ones. Leave the two-step problem and Aisha until the method is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>5,624 − 2,301 = 3,323. Shows: column subtraction, no exchange.</li><li>7,405 − 404 = 7,001. Shows: lines up a 3-digit number and handles 0s.</li></ul>
-<h4>Show call</h4><p>Tiny: 6,875 − 432 = 2,555. “What mistake did Tiny make?” (The digits are not lined up: 6,443.)</p>""",
+<h4>Show call</h4><p>Ebtisam: 6,875 − 432 = 2,555. “What mistake did Ebtisam make?” (The digits are not lined up: 6,443.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ ones subtract ___ ones is equal to ___ ones.” “There are none to take away, so the digit stays the same.”</p><h4>Support</h4><p>Place value counters (1, 10, 100, 1,000), a Th | H | T | O chart and squared paper.</p>""",
 }

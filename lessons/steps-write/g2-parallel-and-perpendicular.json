@@ -160,20 +160,20 @@
   "note": "Key example (5, 4) to (7, 1) goes 2 right and 3 down in usual grid numbering, not 3 up; check it against the drawn line. Grid points are also beyond G2, so the steps leave them out."
  },
  "wedo-2": {
-  "goal": "We decide: if Tiny is right that the lines are not perpendicular.",
+  "goal": "We decide: if Ebtisam is right that the lines are not perpendicular.",
   "steps": [
    "Make the short line longer with a ruler.",
    "Find where the 2 lines meet.",
    "Put a paper corner there. It fits: a right angle.",
    "The lines are perpendicular.",
-   "So circle No. Tiny is not right."
+   "So circle No. Ebtisam is not right."
   ],
   "why": "Made longer, the lines meet at a right angle, so they are perpendicular.",
   "say": [
    "I make the lines longer.",
    "They meet at a right angle.",
    "They are perpendicular.",
-   "Tiny is not right."
+   "Ebtisam is not right."
   ],
   "answer": "No: made longer, the lines meet at a right angle, so they are perpendicular."
  },

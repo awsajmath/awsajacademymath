@@ -10,7 +10,7 @@
   {"n": 8, "say": "I join 5 squares side to side.", "ask": "What is the area of my shape?", "look_for": {"right": "5 squares, 5 square units.", "mistake": "Joins squares only at a corner."}},
   {"n": 9, "say": "I count the squares in shape A, then shape B.", "ask": "Which shape has the greater area?", "look_for": {"right": "6 and 6: different shapes, the same area.", "mistake": "Says A has more area because it is longer."}},
   {"n": 10, "say": "Let's count the shaded squares first.", "ask": "How many more squares make 11?", "look_for": {"right": "5 more squares (6 + 5 = 11)", "mistake": "Shades 11 more: does not count the 6 already shaded."}},
-  {"n": 11, "say": "Tiny says the 4 squares make 1 shape.", "ask": "Is Tiny right?", "look_for": {"right": "No: the squares only touch at the corners.", "mistake": "Says yes: thinks corners touching is enough."}},
+  {"n": 11, "say": "Rashid says the 4 squares make 1 shape.", "ask": "Is Rashid right?", "look_for": {"right": "No: the squares only touch at the corners.", "mistake": "Says yes: thinks corners touching is enough."}},
   {"n": 12, "say": "Count the squares in every shape.", "ask": "Which shapes have an area of 10?", "look_for": {"right": "a and c (b is 8, d is 9)", "mistake": "Leaves out c: does not count the squares because the shape has a gap."}},
   {"n": 13, "say": "Let's draw 7 squares joined side to side.", "ask": "How many squares did you draw?", "look_for": {"right": "Any 7 whole squares joined side to side, like a row of 4 and a row of 3.", "mistake": "Stops at 6 or draws 8 squares."}},
   {"n": 14, "say": "In this problem we draw a shape with an area of 6.", "ask": "What do you do first?", "look_for": {"right": "Any 6 whole squares joined side to side.", "mistake": "Corners only."}},

@@ -68,7 +68,7 @@
   "answer": "2.8 rounds to 3."
  },
  "wedo-1": {
-  "goal": "We decide: is Tiny right that 2.5 rounds to 2?",
+  "goal": "We decide: is Tariq right that 2.5 rounds to 2?",
   "steps": [
    "2.5 is between 2 and 3.",
    "Mark halfway: 2.5.",
@@ -269,7 +269,7 @@
   "answer": "12.209 rounds to 12 (nearest whole number), 12.2 (nearest tenth) and 12.21 (nearest hundredth)."
  },
  "youdo-7": {
-  "goal": "We decide: is Tiny right that 4.96 rounds to 4.10?",
+  "goal": "We decide: is Maha right that 4.96 rounds to 4.10?",
   "steps": [
    "Count in tenths: 4.96 is between 4.9 and 5.0.",
    "Mark halfway: 4.95. 4.96 is after halfway.",

@@ -72,8 +72,8 @@ L = dict(
         dict(stars=3, wide=True, prompt="Partition 3,472 in 2 new ways.", work=frs("3,472 = {B} + {B} + {B}", "3,472 = {B} + {B} + {B}"),
              a="For example 3,000 + 400 + 72 and 2,000 + 1,400 + 72"),
         dict(stars=3, wide=True, work=True, multistep=True,
-             prompt="Tiny says 5,000 + 1,400 + 20 + 9 = 51,429. 1. Find the total. 2. Is Tiny right? Explain.",
-             a="5,000 + 1,400 = 6,400. 6,400 + 29 = 6,429. Tiny is not right: 1,400 is 1 thousand and 4 hundreds, so the total is 6,429."),
+             prompt="Esraa says 5,000 + 1,400 + 20 + 9 = 51,429. 1. Find the total. 2. Is Esraa right? Explain.",
+             a="5,000 + 1,400 = 6,400. 6,400 + 29 = 6,429. Esraa is not right: 1,400 is 1 thousand and 4 hundreds, so the total is 6,429."),
     ],
     exit=[
         dict(wide=True, prompt="Complete.", work=fr("2,339 = 2,000 + 300 + {B} + 19"), a="20"),
@@ -181,9 +181,9 @@ _NOTES = {
           ["Exchange 1 thousand or 1 hundred.", "Write the new parts.", "Add back to check."], "Frame: “3,472 = ___ + ___ + ___.”",
           "Use counters to exchange.", "Parts that do not total 3,472. Response: “Add them back.”", tell="“Check each way: add the parts.”",
           reveals="Many partitions. Skip if overloaded.", tools=[PV(3472)]),
-        N("In this problem we solve a 2-step problem.", "★★★ 5,000 + 1,400 = 6,400, then + 20 + 9 = 6,429. Tiny joined the digits.",
-          ["Step 1: 5,000 + 1,400 = 6,400.", "Step 2: 6,400 + 29 = 6,429.", "Tiny is not right."], "Frame: “Tiny is not right because the total is ___.”",
-          "Build 1,400 on a chart: 1 thousand and 4 hundreds.", "Agreeing with Tiny. Response: “Can 1,400 fit in the hundreds column?”",
+        N("In this problem we solve a 2-step problem.", "★★★ 5,000 + 1,400 = 6,400, then + 20 + 9 = 6,429. Esraa joined the digits.",
+          ["Step 1: 5,000 + 1,400 = 6,400.", "Step 2: 6,400 + 29 = 6,429.", "Esraa is not right."], "Frame: “Esraa is not right because the total is ___.”",
+          "Build 1,400 on a chart: 1 thousand and 4 hundreds.", "Agreeing with Esraa. Response: “Can 1,400 fit in the hundreds column?”",
           tell="“Step 1: add the big parts. Step 2: add the rest.”", reveals="Values, not digit strings. Skip if overloaded.", tools=[PV(6429)]),
     ],
     "exit": [

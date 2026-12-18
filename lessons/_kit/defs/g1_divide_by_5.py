@@ -55,7 +55,7 @@ L = dict(
     wedo=[
         dict(prompt="25 dirhams in 5 dh coins. Find the coins.", svg=coins_row(5, 5, r=34), work=big("25 ÷ 5 = {B}"), a="5"),
         dict(prompt="Complete the facts.", svg=nc(arr(4, 5, r=16, gap=44)), work=big("4 × 5 = {B}") + big("20 ÷ 5 = {B}"), a="20 · 4"),
-        dict(prompt="Tiny says: “35 ÷ 5 = 6.” Circle True or False. Explain.", work=TF + big("{B} × 5 = 35"), a="False. It is 7."),
+        dict(prompt="Badr says: “35 ÷ 5 = 6.” Circle True or False. Explain.", work=TF + big("{B} × 5 = 35"), a="False. It is 7."),
     ],
     youdo=[
         dict(stars=1, prompt="Make groups of 5. Find the groups.", svg=G5(2), work=big("10 ÷ 5 = {B}"), a="2"),
@@ -94,12 +94,12 @@ L["guide"] = guide(
            "Link to the fact: “4 × 5 = 20, so 20 ÷ 5 = 4.”", "Count the jumps of 5 on a number line.", "Then arrays and word problems."],
     ido_watch=["<b>Counts all the counters (15):</b> “How many GROUPS?”", "<b>Mixes grouping and sharing:</b> “Groups OF 5, or INTO 5 groups? Act it out.”"],
     talk="Partner A says a 5 times-table fact. Partner B says the division that goes with it.",
-    wedo_watch=["<b>Counts dirhams, not coins:</b> “How many coins?”", "<b>Agrees with Tiny:</b> “Count in 5s to 35. How many jumps?”"],
+    wedo_watch=["<b>Counts dirhams, not coins:</b> “How many coins?”", "<b>Agrees with Badr:</b> “Count in 5s to 35. How many jumps?”"],
     stuck="Give 5 plates and cubes. Act out the problem. Then say the 5 times-table fact.",
     indep="Check every child's first ★ problem within 2 minutes. Counters and a 5s number line on every table. Read each problem aloud.",
     skip="Protect: grouping in 5s with counters and the matching fact. Leave the 2-step sticker problem (★★★) until the facts are secure.",
     exits=["20 ÷ 5 = 4 (groups of 5).", "40 ÷ 5 = 8 (shared into 5)."],
-    show="Show 55 ÷ 5 = 10. “Tiny says this. Count in 5s: is it right?” (11 jumps: 11.)",
+    show="Show 55 ÷ 5 = 10. “Badr says this. Count in 5s: is it right?” (11 jumps: 11.)",
     stems="“___ × 5 = ___, so ___ ÷ 5 = ___.” “There are ___ groups of 5.” “Each group has ___.”",
     support="Counters, paper plates, 5 dh coins, a 5s number line, a multiplication chart.",
 )
@@ -135,7 +135,7 @@ attach(L, {
           tools=[{"k": "coins", "coins": [5, 5, 5, 5, 5]}]),
         N("In this problem we use an array.", "4 rows of 5 is 20. So 20 ÷ 5 = 4.", ["Count the rows: 4.", "4 × 5 = 20.", "20 ÷ 5 = 4."],
           "Frame: “4 × 5 = 20, so 20 ÷ 5 = 4.”", "Cover all but 1 row.", "Writing 5 for 20 ÷ 5. Response: “How many rows of 5?”", tools=[ARR(4, 5)]),
-        N("In this problem we check Tiny.", "Count in 5s to 35: 7 jumps. 35 ÷ 5 = 7, not 6.", ["Count in 5s to 35.", "7 jumps.", "Circle False."],
+        N("In this problem we check Badr.", "Count in 5s to 35: 7 jumps. 35 ÷ 5 = 7, not 6.", ["Count in 5s to 35.", "7 jumps.", "Circle False."],
           "Frame: “7 × 5 = 35, so 35 ÷ 5 = 7.”", "5s number line.", "Circling True. Response: “6 × 5 is 30.”", tools=[NL(7)]),
     ],
     "youdo": [

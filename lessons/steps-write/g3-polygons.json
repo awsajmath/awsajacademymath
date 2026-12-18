@@ -115,12 +115,12 @@
   "answer": "It has 8 sides, so it is an octagon."
  },
  "wedo-1": {
-  "goal": "We decide: is Tiny right that the shape is regular? Circle True or False.",
+  "goal": "We decide: is Wafa right that the shape is regular? Circle True or False.",
   "steps": [
    "Regular needs equal sides and equal angles.",
    "Test the sides: all 12 are equal. Yes.",
    "Test the angles: some point in, some point out. No.",
-   "Tiny is not right.",
+   "Wafa is not right.",
    "So circle False."
   ],
   "why": "The sides are equal but the angles are not, so the shape is not regular.",
@@ -128,10 +128,10 @@
    "Regular needs 2 tests:",
    "sides and angles.",
    "The angles are not equal.",
-   "Tiny is not right."
+   "Wafa is not right."
   ],
   "answer": "False: the sides are equal, but the angles are not, so it is not regular.",
-  "note": "The guide's class echo says \"It is [False]\"; the say lines use \"Tiny is not right.\""
+  "note": "The guide's class echo says \"It is [False]\"; the say lines use \"Wafa is not right.\""
  },
  "wedo-2": {
   "goal": "We find: all the regular polygons.",

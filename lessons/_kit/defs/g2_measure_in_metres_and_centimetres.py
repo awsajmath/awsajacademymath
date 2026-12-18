@@ -51,7 +51,7 @@ L = dict(
     wedo=[
         dict(prompt="Find the length of the paintbrush.", wide=True, svg=on_ruler(12, kind="brush", n=15), work=CM(), a="12 cm"),
         dict(wide=True, prompt="Draw a line 9 cm long. Start at the dot.", svg=draw_on(10), work="", a="a line from 0 to 9 cm"),
-        dict(wide=True, prompt="Tiny says, “The eraser is 6 cm long.” Is Tiny right? Circle.", svg=on_ruler(5, kind="eraser", start=1, n=8),
+        dict(wide=True, prompt="Nasser says, “The eraser is 6 cm long.” Is Nasser right? Circle.", svg=on_ruler(5, kind="eraser", start=1, n=8),
              work=choices(["Yes", "No"]) + frame(f'The eraser is {BOX} cm long.'), a="No. It starts at 1, not 0. It is 5 cm long."),
         dict(prompt="Find the height of the plant.", svg=tall(130, "plant"), work=MCM(), a="1 m and 30 cm"),
     ],
@@ -152,11 +152,11 @@ finish(L, {
              steps=["Put the pencil on the dot at 0.", "Find 9 and make a mark.", "Join the dot and the mark."],
              ell="Frame: “I start at 0. I stop at 9.”", tier2="Put a sticker on the 9 cm mark first.",
              watch="Starting at the end of the ruler. Response: “The line starts at the dot, at 0.”", tools=[RU(0, 9, "ribbon")]),
-        dict(intro="In this problem we check Tiny's answer.", point="The eraser starts at 1, so 6 is not its length. From 1 to 6 is 5 cm.",
+        dict(intro="In this problem we check Nasser's answer.", point="The eraser starts at 1, so 6 is not its length. From 1 to 6 is 5 cm.",
              steps=["Find the start: 1.", "Find the end: 6.", "Count the spaces: 5.", "Circle No."],
-             say="“Tiny says 6 cm. Where does the eraser start?”", student="“No. It starts at 1, so it is 5 cm long.”",
-             ell="Frame: “Tiny is not right because it starts at ___.”", tier2="Jump a finger from 1 to 6 and count the jumps.",
-             watch="Agreeing with Tiny. Response: “Is the start at 0? Count the centimeters.”", tools=[RU(1, 6, "stick")]),
+             say="“Nasser says 6 cm. Where does the eraser start?”", student="“No. It starts at 1, so it is 5 cm long.”",
+             ell="Frame: “Nasser is not right because it starts at ___.”", tier2="Jump a finger from 1 to 6 and count the jumps.",
+             watch="Agreeing with Nasser. Response: “Is the start at 0? Count the centimeters.”", tools=[RU(1, 6, "stick")]),
         dict(intro="In this problem we measure the plant.", point="Past 1 m by 3 tens of cm: 1 m and 30 cm.",
              steps=["Follow the red line to the stick.", "Find 1 m.", "Count on in 10s: 10, 20, 30."],
              ell="Frame: “The plant is ___ m and ___ cm tall.”", tier2="Forced choice: “1 m and 30 cm, or 1 m and 3 cm?”",
@@ -396,7 +396,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 cm (the number cards): 12 cm', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 0, 'end': 12, 'object': 'stick'}),
         dict(mode='build', prompt='Use the ruler to show a line 9 cm long.', correct_when='Builds it: a line from 0 to 9 cm', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 0, 'end': 9, 'object': 'ribbon'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. It starts at 1, not 0. It is 5 cm long.', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 1, 'end': 6, 'object': 'stick'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Nasser right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. It starts at 1, not 0. It is 5 cm long.', tool={'k': 'ruler', 'unit': 'cm', 'length': 15, 'start': 1, 'end': 6, 'object': 'stick'}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ m and ... cm.', 'choices': [0, 1, 2], 'answer': 1, 'card': 'fingers'}, {'prompt': '1 m and ___ cm.', 'choices': [29, 30, 31], 'answer': 30, 'card': 'number'}], correct_when='Says 1 m and 30 cm (or holds up the number cards): 1 m and 30 cm', tool={'k': 'doublenumberline', 'top': {'from': 0, 'to': 2, 'step': 1, 'label': 'm'}, 'bottom': {'from': 0, 'to': 200, 'step': 100, 'label': 'cm'}, 'pairs': [[1, 100], [2, 200]]}),
     ],
     "youdo": [

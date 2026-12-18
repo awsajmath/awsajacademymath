@@ -26,5 +26,5 @@
   {"n": 24, "say": "Now try this one on your own.", "ask": "How many counters?", "look_for": {"right": "5", "mistake": "Guesses without looking at the picture."}},
   {"n": 25, "say": "Let's find the frame that shows 9.", "ask": "Which ten frame shows 9?", "look_for": {"right": "B", "mistake": "Circles A: A has 8, one space is still empty."}},
   {"n": 26, "say": "Let's check if the frame is full.", "ask": "Is the ten frame full?", "look_for": {"right": "Yes. 10 counters fill the ten frame.", "mistake": "Circles No: does not match each cookie to a counter."}},
-  {"n": 27, "say": "Let's check what Tiny says.", "ask": "Is Tiny right?", "look_for": {"right": "False. It shows 8.", "mistake": "Circles True: misses 1 counter in the bottom row."}}
+  {"n": 27, "say": "Let's check what Maha says.", "ask": "Is Maha right?", "look_for": {"right": "False. It shows 8.", "mistake": "Circles True: misses 1 counter in the bottom row."}}
  ]}

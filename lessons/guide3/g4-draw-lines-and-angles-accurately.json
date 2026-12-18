@@ -102,10 +102,10 @@
   },
   {
    "n": 12,
-   "say": "Look at where Tiny's arm crosses each scale.",
+   "say": "Look at where Dawood's arm crosses each scale.",
    "ask": "What went wrong?",
    "look_for": {
-    "right": "a) Tiny read the wrong scale. 30° is acute; this angle is 150°, obtuse.",
+    "right": "a) Dawood read the wrong scale. 30° is acute; this angle is 150°, obtuse.",
     "mistake": "Picks c): thinks the angle is a right angle."
    }
   },

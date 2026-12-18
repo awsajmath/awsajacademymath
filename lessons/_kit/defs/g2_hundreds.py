@@ -74,7 +74,7 @@ L = dict(
              work=picks("500", "50", "900") + picks("99", "1,000", "10"), a="500, 900, 1,000"),
         dict(stars=3, prompt="Amir needs 700 counters. Amir has 400 counters. Each bag has 100 counters. How many more bags does Amir need?",
              svg=bags(4, color="#cfe6f7"), work=eq("{B} more bags"), a="3 more bags (400 + 300 = 700)"),
-        dict(stars=3, wide=True, prompt="Tiny says: “I have ten hundreds.” Write the number another way.", svg=flats(10, s=6, per_row=5),
+        dict(stars=3, wide=True, prompt="Asma says: “I have ten hundreds.” Write the number another way.", svg=flats(10, s=6, per_row=5),
              work=eq("10 hundreds = {B}"), a="1,000"),
     ],
     exit=[

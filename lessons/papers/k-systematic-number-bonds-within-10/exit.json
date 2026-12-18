@@ -44,10 +44,10 @@
   {
    "id": "K_Systematic_number_bonds_within_10-exit-2",
    "n": 2,
-   "prompt": "Tiny wrote 3 + 1, 2 + 2, 1 + 3 for 4. Has Tiny found them all? Circle yes or no.",
+   "prompt": "Badr wrote 3 + 1, 2 + 2, 1 + 3 for 4. Has Badr found them all? Circle yes or no.",
    "kind": "text",
    "answer_line": "Yes No",
-   "read_aloud": "Say: \"Tiny wrote 3 + 1, 2 + 2, 1 + 3 for 4. Has Tiny found them all? Circle yes or no.\"",
+   "read_aloud": "Say: \"Badr wrote 3 + 1, 2 + 2, 1 + 3 for 4. Has Badr found them all? Circle yes or no.\"",
    "ccss": "K.OA.A.3",
    "source_lesson": {
     "title": "Systematic number bonds within 10",
@@ -58,8 +58,8 @@
    "answer_full": "No. Missing 4 + 0 and 0 + 4",
    "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p>",
    "teacher": {
-    "introduce": "In this problem we check Tiny's bonds to 4.",
-    "ell": "Read Tiny's list aloud; thumbs up or down before writing.",
+    "introduce": "In this problem we check Badr's bonds to 4.",
+    "ell": "Read Badr's list aloud; thumbs up or down before writing.",
     "tier2": "Read aloud; allow 4 counters to check."
    }
   }

@@ -66,7 +66,7 @@ L = dict(
              a="a), c) and d). 62 + 3 = 65 stays in the same ten."),
         dict(stars=3, prompt="Amna has 57 dh. She gets 6 dh. Then she gets 5 dh. How much money does she have now?",
              work=frs("57 + 6 = {B}", "{B} + 5 = {B}") + big("{B} dh"), a="63; 63 + 5 = 68. 68 dh.", multistep=True),
-        dict(stars=3, prompt="Tiny says: “845 + 9 = 954.” Explain why Tiny is wrong.",
+        dict(stars=3, prompt="Luay says: “845 + 9 = 954.” Explain why Luay is wrong.",
              work=frs("845 + 5 = {B}", "850 + 4 = {B}") + lines(1), a="850; 854. The hundreds do not change. 845 + 9 = 854.", multistep=True),
     ],
     exit=[
@@ -164,9 +164,9 @@ attach(L, {
         N("In this problem we add 2 amounts.", "57 + 6 crosses 60: 63. 63 + 5 crosses no ten: 68.", ["57 + 3 = 60, + 3 = 63.", "63 + 5 = 68.", "68 dh."],
           "Pre-teach “then she gets”. Frame: “She has ___ dh now.”", "Coins: 57 dh as 50 dh, 5 dh, 1 dh, 1 dh.", "Adding only 6. Response: “She gets money 2 times.”",
           tell="“Do 1 step at a time.”", reveals="Adds across a ten in a story. Skip if overloaded.", tools=[{"k": "coins", "coins": [50, 5, 1, 1]}, NL_T(57, 68, 1, jumps=[[57, 60, "+3"], [60, 63, "+3"], [63, 68, "+5"]])]),
-        N("In this problem we explain Tiny's mistake.", "845 + 5 = 850, then 4 more is 854. Crossing a ten changes the tens, not the hundreds.",
-          ["845 + 5 = 850.", "850 + 4 = 854.", "Tiny changed the hundreds."], "Frame: “Tiny is wrong because ___.”", "Number line 845 to 855.",
-          "Agreeing with Tiny. Response: “Which digits change when we cross a ten?”", tell="“Check which digit changes.”",
+        N("In this problem we explain Luay's mistake.", "845 + 5 = 850, then 4 more is 854. Crossing a ten changes the tens, not the hundreds.",
+          ["845 + 5 = 850.", "850 + 4 = 854.", "Luay changed the hundreds."], "Frame: “Luay is wrong because ___.”", "Number line 845 to 855.",
+          "Agreeing with Luay. Response: “Which digits change when we cross a ten?”", tell="“Check which digit changes.”",
           reveals="Knows which digit changes. Skip if overloaded.", tools=[NL_T(845, 855, 1, jumps=[[845, 850, "+5"], [850, 854, "+4"]])]),
     ],
     "exit": [

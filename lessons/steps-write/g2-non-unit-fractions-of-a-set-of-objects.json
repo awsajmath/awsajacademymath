@@ -81,12 +81,12 @@
   "answer": "3/5 of 15 = 9."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny’s way to find 3/4 of 12 right?",
+  "goal": "We decide: is Jassim’s way to find 3/4 of 12 right?",
   "steps": [
    "The bottom number, 4, tells the equal parts. Divide by 4.",
    "12 ÷ 4 = 3. That is 1 part.",
    "The top number, 3, tells the parts we take: 3 × 3 = 9.",
-   "Tiny divides by 3 and multiplies by 4. That is the wrong way round.",
+   "Jassim divides by 3 and multiplies by 4. That is the wrong way round.",
    "So circle Disagree. Divide by 4, then multiply by 3: 9."
   ],
   "why": "3/4 means 3 of 4 equal parts, so we divide by 4 first.",

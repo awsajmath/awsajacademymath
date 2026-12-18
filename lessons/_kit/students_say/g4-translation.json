@@ -15,7 +15,7 @@
   "ea752989cd": "*Every vertex* moves / 5 squares left. | Each vertex moves / [5] squares [left].",
   "98ebf14e49": "*Every vertex* moves / right, then down. | [2] squares right / and [3] squares down.",
   "4bbadbe8d4": "I count from / the *same vertex*. | A to B is [3] squares [left] / and [1] square [up].",
-  "cb9effeb63": "A *translation* keeps / the same size. / B is bigger. | It is not a translation. / I circle [No].",
+  "8aae4a1a29": "A *translation* keeps / the same size. / B is bigger. | It is not a translation. / I circle [No].",
   "6c595701b1": "I *translate* across first, / then down. | [3] squares right, / [1] square down.",
   "f927bdd403": "*Every vertex* moves / 4 squares left. | Each vertex moves / [4] squares [left].",
   "39c13be0c0": "I count from / the *same vertex*. | A moves [5] squares right.",

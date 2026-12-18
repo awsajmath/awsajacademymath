@@ -1,5 +1,5 @@
 """G5 · Compare and order (denominator). WRM Y6 Autumn Block 3 (Fractions A) Step 3.
-Sources: the step's Guide D teaching guide, teaching slides (same denominator: compare the numerators; Tiny's error
+Sources: the step's Guide D teaching guide, teaching slides (same denominator: compare the numerators; Badr's error
 11/18 > 2/3; one denominator a multiple of the other: change one; neither: find a common multiple and change both;
 Reem and Amir's cakes 5/6 and 4/5) and worksheet (compare, order sets, explain). Pictures are our own: two bars of the
 same length cut into the common denominator, so the parts line up; a < > = circle to write in."""
@@ -61,7 +61,7 @@ L = dict(
         pcmp((3, 5), (7, 10), 10, a="6/10 &lt; 7/10, so 3/5 &lt; 7/10"),
         pcmp((5, 6), (7, 12), 12, bars=False, a="10/12 &gt; 7/12, so 5/6 &gt; 7/12"),
         pcmp((2, 3), (4, 5), 15, bars=False, a="10/15 &lt; 12/15, so 2/3 &lt; 4/5"),
-        dict(prompt="Tiny says 7/12 &gt; 2/3 because 7 &gt; 2. Is Tiny right?", svg=cmp_bars((7, 12), (2, 3), 12), work=choices(["Yes", "No"]),
+        dict(prompt="Khawla says 7/12 &gt; 2/3 because 7 &gt; 2. Is Khawla right?", svg=cmp_bars((7, 12), (2, 3), 12), work=choices(["Yes", "No"]),
              a="No. 2/3 = 8/12 and 7/12 &lt; 8/12."),
     ],
     youdo=[
@@ -99,7 +99,7 @@ L["guide"] = guide(
     one="To compare fractions with different denominators, make the denominators the same, then compare the numerators: “I can use 12 as the denominator. 9/12 is greater than 8/12.”",
     dnm="compare the numerators only when the denominators match. Is one denominator a multiple of the other? Change one fraction. If not, find a common multiple and change both.",
     model="Two bars of the same length cut into the same number of parts, so the parts line up; then × arrows to the common denominator.",
-    avoid="Comparing numerators before the denominators match (Tiny: 7 > 2). “Bigger denominator, bigger fraction.” Cross-multiplying tricks.",
+    avoid="Comparing numerators before the denominators match (Khawla: 7 > 2). “Bigger denominator, bigger fraction.” Cross-multiplying tricks.",
     strands=["multiply facts", "order of operations", "coordinates", "round decimals"],
     checks=["Equivalent fractions: 2/5 = 8/20.", "First common multiple of 4 and 6: 12.", "Same denominator: 3/8 < 5/8."],
     gate="if students cannot make equivalent fractions, they cannot reach a common denominator: rebuild × top and bottom (Step 1) first.",
@@ -110,12 +110,12 @@ L["guide"] = guide(
     route=["2/3 and 11/18: 18 is a multiple of 3; 2/3 = 12/18 > 11/18.", "2/3 and 3/4: list multiples, 12; 8/12 < 9/12.", "Order 1/2, 3/8, 3/4: change all to eighths."],
     ido_watch=["<b>Comparing numerators first</b> (11 > 2): “Are the denominators the same?”", "<b>Using 3 × 4 = 12 every time</b>: fine, but look for a smaller one first."],
     talk="Partner A finds the common denominator, partner B changes the fractions; together write the sign. Stem: “I can use ___ as the denominator.”",
-    wedo_watch=["<b>Changing only the numerator</b>: “× the top and the bottom.”", "<b>Agreeing with Tiny</b>: line up the bars."],
+    wedo_watch=["<b>Changing only the numerator</b>: “× the top and the bottom.”", "<b>Agreeing with Khawla</b>: line up the bars."],
     stuck="Forced choice: “Is one denominator a multiple of the other, yes or no?” Then ask the next step.",
     indep="Check every student's first ★ problem within 2 minutes. Fraction strips and a multiplication chart on the tables.",
     skip="Protect: change one fraction, compare. Leave ordering three fractions and the cake problem for later.",
     exits=["3/5 and 2/3: 9/15 < 10/15. Shows: finds a common denominator for both.", "True. Shows: states the rule."],
-    show="Show Tiny: “11/18 > 2/3 because 11 > 2.” “Agree? Prove it.” (2/3 = 12/18 > 11/18.)",
+    show="Show Badr: “11/18 > 2/3 because 11 > 2.” “Agree? Prove it.” (2/3 = 12/18 > 11/18.)",
     stems="“I am comparing ___ and ___.” · “I can use ___ as the denominator.” · “___ is greater than ___.”",
     support="Fraction strips, the Compare fraction lines tool, multiplication chart for multiples.",
 )
@@ -187,7 +187,7 @@ finish(L, {
               "Writing &gt;. Response: “Which bar has more parts shaded?”", [FL([8], ["3/8", "5/8"])], you=False),
     ],
     "ido": [
-        nc((2, 3), (11, 18), 18, you=False, say="“Tiny says 11 > 2. Are the denominators the same? No. Change 2/3.”", student="“2/3 = 12/18. 12/18 is greater than 11/18.”"),
+        nc((2, 3), (11, 18), 18, you=False, say="“Badr says 11 > 2. Are the denominators the same? No. Change 2/3.”", student="“2/3 = 12/18. 12/18 is greater than 11/18.”"),
         nc((2, 3), (3, 4), 12, you=False, say="“Multiples of 3: 3, 6, 9, 12. Multiples of 4: 4, 8, 12.”", student="“8/12 is less than 9/12.”"),
         no([(1, 2), (3, 8), (3, 4)], 8, you=False, say="“Eighths for all: 4/8, 3/8, 6/8.”"),
     ],
@@ -195,8 +195,8 @@ finish(L, {
         nc((3, 5), (7, 10), 10, you=False),
         nc((5, 6), (7, 12), 12, you=False),
         nc((2, 3), (4, 5), 15, you=False),
-        n_gen("We check what Tiny says.", "2/3 = 8/12. 7/12 < 8/12, so Tiny is not right: compare only when the denominators match.",
-              ["Change 2/3 to 8/12.", "Compare 7 and 8.", "7/12 &lt; 2/3.", "Circle No."], "Frame: “Tiny is not right because ___.”",
+        n_gen("We check what Khawla says.", "2/3 = 8/12. 7/12 < 8/12, so Khawla is not right: compare only when the denominators match.",
+              ["Change 2/3 to 8/12.", "Compare 7 and 8.", "7/12 &lt; 2/3.", "Circle No."], "Frame: “Khawla is not right because ___.”",
               "Look at the two bars: which is longer?", "Agreeing because 7 > 2. Response: “Are the parts the same size?”", [FL([3, 12], ["7/12", "2/3"])], you=False),
     ],
     "youdo": [

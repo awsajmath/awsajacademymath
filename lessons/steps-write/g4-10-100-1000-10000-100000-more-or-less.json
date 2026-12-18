@@ -158,7 +158,7 @@
    "Hundreds: 0. We cannot take 1 hundred.",
    "Exchange 1 thousand for 10 hundreds.",
    "Take 1 hundred: 9 hundreds are left. 1 thousand is left.",
-   "Tiny did not exchange the thousand.",
+   "Faisal did not exchange the thousand.",
    "So circle False. 100 less than 2,062 is 1,962."
   ],
   "why": "With 0 hundreds we exchange 1 thousand, so the thousands go down to 1.",

@@ -56,6 +56,7 @@ def _text(v):
 def strand_rows(strand_id):
     """Same reader as coverage.rows() (copied, so that a non-text prompt field is skipped instead of failing)."""
     sys.path.insert(0, str(cpv.KIT))
+    import tiny_names as TN
     defs = {}
     for f in sorted((cpv.KIT / "defs").glob("*.py")):
         for m in re.finditer(r'id="([A-Za-z0-9_]+)"', f.read_text()):
@@ -79,12 +80,15 @@ def strand_rows(strand_id):
                 if not isinstance(p, dict):
                     continue
                 t = _text(p.get("prompt")) + " | " + _text(p.get("work") or p.get("q"))
-                svg = _text(p.get("svg")) + " " + " ".join(re.findall(r"<svg.*?</svg>", t, flags=re.S))
+                # a find-the-mistake problem's local name reads as "Tiny" (the rules and params know that one word)
+                t = TN.canon_problem(L, part, k, t)
+                svg = TN.canon_problem(L, part, k, _text(p.get("svg"))) + " " + " ".join(re.findall(r"<svg.*?</svg>", t, flags=re.S))
                 pic = PicNums(pic_numbers(svg))
                 pic.svg = svg
                 t = re.sub(r"<svg.*?</svg>", "[PIC]", t, flags=re.S)
                 t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
                 ans = p.get("a")
+                ans = TN.canon_problem(L, part, k, ans) if isinstance(ans, str) else ans
                 out.append(dict(grade=grade, lesson=lid, part=part, n=k, text=t, answer="" if ans is None else html.unescape(_text(ans) if not isinstance(ans, (int, float)) else str(ans)),
                                 pic=pic, pictext=PicText(pic_text(svg), svg)))
     return out, skipped
@@ -502,7 +506,7 @@ def params_for(t, text, grade, answer="", pic=()):
         P.update(compare_params.wording(t, text, answer, pic, grade))  # the lesson's words, objects, K letters, Harder kind (tier)
     P.update(cpv.strand_words(t, text, P))  # a yesno rule's own params, the lesson's own instruction (L2 round 2)
     if t.startswith("addsub_") or t == "check_addsub":
-        P.update(addsub_params.wording(t, text, answer))  # op, form, kind (tier field k) and the lesson's own instruction
+        P.update(addsub_params.wording(t, text, answer, getattr(pic, "svg", "")))  # op, form, kind (tier field k) and the lesson's own instruction
     if t in ("fractions_compare", "fractions_order"):
         k = frac_kind(t, _fracs(text) if len(_fracs(text)) >= 2 else _fracs(answer or ""))
         if k:
@@ -574,13 +578,21 @@ def tiers_for(items):
     return res
 
 
+def wp_tags():
+    """lessonId|part|n -> the word-problem bank type of its hand tag (lessons/regen/banks/wp_tags.json)"""
+    tags = json.loads((HERE / "banks" / "wp_tags.json").read_text(encoding="utf-8"))["tags"]
+    return {k: v["type"] for k, v in tags.items()}
+
+
 def run(f, nsamples):
     strand, nyet, rules = load_rules(f)
     rs, skipped = strand_rows(strand)
     by_type, by_grade, total_grade, lessons = Counter(), defaultdict(Counter), Counter(), defaultdict(set)
     samples = defaultdict(list)
+    wp = wp_tags()
     for r in rs:
-        t = classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
+        # a word problem tagged by hand (banks/wp_tags.json) counts once, under its bank type, before the strand's rules
+        t = wp.get(f"{r['lesson']}|{r['part']}|{r['n']}") or classify(r["text"], r["grade"], nyet, rules, r.get("pictext", ""))
         key = t or "not yet"
         total_grade[r["grade"]] += 1
         by_type[key] += 1

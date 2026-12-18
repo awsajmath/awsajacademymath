@@ -65,7 +65,7 @@ L = dict(
         dict(prompt="Complete the equivalent improper fractions.", svg=nc(dnl(4, 8, 1, 2, top="improper", bot="improper", ring=[1, 2], w=380, fs=28)),
              a="5/4 = 10/8 and 6/4 = 12/8",
              notes="SAY: 'Improper fractions work the same way.' Follow the frame down from 5/4: 10/8. Then 6/4: 12/8."),
-        dict(prompt="Tiny says, “2/3 is equivalent to 3/4 because they line up.” Is Tiny right?", svg=col(nl(3, 0, 1, w=480, fs=26, label_all=True), nl(4, 0, 1, w=320, fs=26, label_all=True), gap=0),
+        dict(prompt="Amna says, “2/3 is equivalent to 3/4 because they line up.” Is Amna right?", svg=col(nl(3, 0, 1, w=480, fs=26, label_all=True), nl(4, 0, 1, w=320, fs=26, label_all=True), gap=0),
              work=choices(["Yes", "No"]) + f'<p class="frame">The lines are not the {BOX} length.</p>', a="No. The lines are different lengths, so 0 and 1 are not lined up. 2/3 is not equal to 3/4.",
              notes="ASK: 'Are the lines the same length? Are 0 and 1 lined up?' (No.) SAY: 'Line up 0 and 1 first. Only then do marks at the same point show equivalent fractions.'"),
     ],
@@ -102,7 +102,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>Equivalent fractions sit at the same point on the number line: when two lines of the same length are split into different equal parts, the marks that line up name the same value. “___ and ___ are at the same point, so ___ = ___.”</p>
 <div class="dnm"><b>Do not miss:</b> the lines must be the same length with the whole numbers lined up. Match by position, not by counting ticks.</div>
 <h4>Key model</h4><p>A double number line (0 to 1, then 1 to 3) with a ruler straight down.</p>
-<h4>Avoid</h4><p>A written “× top and bottom” rule (later). Lines of different lengths, except as Tiny's mistake to spot.</p>""",
+<h4>Avoid</h4><p>A written “× top and bottom” rule (later). Lines of different lengths, except as Amna's mistake to spot.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: shapes, add and subtract, times, money.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count in unit fractions on a line.</li><li>Equivalent = the same value.</li><li>Mixed numbers on a line between 1 and 2.</li></ul>
 <div class="dnm"><b>Gate:</b> if students count ticks instead of jumps, stay here. Count the jumps from 0 to 1 aloud on a printed line first.</div>""",
@@ -112,12 +112,12 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>0 to 1: thirds over twelfths.</li><li>1 to 3: quarters over eighths with mixed numbers.</li><li>An unlabeled line: count the divisions first.</li></ol>
 <h4>Watch for</h4><ul><li><b>Matches by counting ticks:</b> “Use the ruler. Same point?”</li><li><b>Misreads the unit:</b> “How many equal divisions between 1 and 2?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A runs a finger or ruler down; partner B reads the bottom line; both say the stem.</p>
-<h4>Watch for</h4><ul><li><b>Tiny (lines of different lengths):</b> “Line up 0 and 1 first.”</li><li><b>Improper unsure:</b> “Same lines, same method.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Amna (lines of different lengths):</b> “Line up 0 and 1 first.”</li><li><b>Improper unsure:</b> “Same lines, same method.”</li></ul>
 <h4>If stuck</h4><p>Give printed lines of the same length and a ruler.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Rulers on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: read equivalents straight down on 0 to 1 lines. Leave 3 to 6 and improper lines until 0 to 1 is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>1/3 = 4/12. Shows: reads an equivalent from aligned lines.</li><li>3 1/3 and 6 2/6: No. Shows: justifies with position.</li></ul>
-<h4>Show call</h4><p>Tiny's lines: “What mistake did Tiny make?” (The lines are different lengths, so 0 and 1 are not lined up.)</p>""",
+<h4>Show call</h4><p>Amna's lines: “What mistake did Amna make?” (The lines are different lengths, so 0 and 1 are not lined up.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“___ and ___ are at the same point, so ___ is equivalent to ___.” “There are ___ equal divisions, so it counts in ___.”</p><h4>Support</h4><p>A ruler and printed lines of the same length.</p>""",
 }
@@ -165,7 +165,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Improper fractions line up the same way.", say="“Same lines, same method.”", student="“5/4 is equivalent to 10/8.”",
         ell="Point to top then bottom while reading.", tier2="Use a ruler.",
         watch="Writing 5/8. Response: “Read the bottom label straight down.”"),
-    _gd(point="Lines must be the same length with 0 and 1 lined up (Tiny).", say="“Are the lines the same length?”", student="“No. Tiny's lines are different lengths.”",
+    _gd(point="Lines must be the same length with 0 and 1 lined up (Amna).", say="“Are the lines the same length?”", student="“No. Amna's lines are different lengths.”",
         ell="Frame: “The lines are not the same ___.”", tier2="Lay a ruler under both 0s, then both 1s.",
         watch="Agreeing because the marks look lined up. Response: “Check 0 and 1 first. Do they line up?”"),
 ]): p["guide"] = g
@@ -285,7 +285,7 @@ upgrade(L, {
              ell="Frame: “___ is equal to ___ because they are at the same point.” Point to “equal”.",
              tier2="Lay a ruler straight down from 1/4. Count the eighth jumps with a finger.",
              watch="Circling 1/8 (same numerator). Response: “Is 1/8 at the same point as 1/4? Use the ruler.”"),
-        dict(intro="In this problem we check what Tiny says.", tools=[FL([3, 4], ["2/3", "3/4"])],
+        dict(intro="In this problem we check what Amna says.", tools=[FL([3, 4], ["2/3", "3/4"])],
              steps=["Are the lines the same length? No.", "0 and 1 are not lined up.", "Circle No.", "2/3 and 3/4 are not equal."],
              point="We can only compare points when 0 and 1 line up: the whole must be the same size."),
     ],

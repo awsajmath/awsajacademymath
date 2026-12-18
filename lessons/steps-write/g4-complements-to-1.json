@@ -121,7 +121,7 @@
   "answer": "0.49 + 0.51 = 1."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that 0.22 + 0.88 = 1?",
+  "goal": "We decide: is Fatima right that 0.22 + 0.88 = 1?",
   "steps": [
    "0.22 is 22 hundredths. 0.88 is 88 hundredths.",
    "22 + 88 = 110 hundredths: more than 1 whole.",

@@ -241,7 +241,7 @@
   "answer": "The crayon is shorter than the pencil."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny correct that A is longer?",
+  "goal": "We decide: is Tamim correct that A is longer?",
   "steps": [
    "The ribbons do not start at the same line.",
    "Line them up at the same start first.",

@@ -103,10 +103,10 @@
   {
    "n": 12,
    "say": "Some cubes are hidden under the top layer.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Bilal right?",
    "look_for": {
     "right": "No. 2 cubes are hidden at the back, under the top layer. Bottom 6 + top 4 = 10 cm³.",
-    "mistake": "Agrees with Tiny: counts only the cubes it can see."
+    "mistake": "Agrees with Bilal: counts only the cubes it can see."
    }
   },
   {

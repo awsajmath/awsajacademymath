@@ -21,5 +21,5 @@
   {"n": 19, "say": "Double 10 × 2 to get 10 × 4.", "ask": "What is 10 × 8?", "look_for": {"right": "40; 80", "mistake": "Writes 18 for 10 × 8: adds, not multiplies."}},
   {"n": 20, "say": "Ask how many 8s make 40.", "ask": "What are the missing numbers?", "look_for": {"right": "5; 8", "mistake": "Writes 32: does 40 − 8."}},
   {"n": 21, "say": "Use doubles to check each fact.", "ask": "Is 7 × 4 = 24 true?", "look_for": {"right": "True, False (28), True", "mistake": "Circles True for 7 × 4 = 24: mixes it up with 6 × 4."}},
-  {"n": 22, "say": "Use 4 × 6 to check Tiny.", "ask": "Why is Tiny wrong?", "look_for": {"right": "24; double 24 is 48, so 8 × 6 = 48", "mistake": "Agrees with Tiny: 46 is close to 48."}}
+  {"n": 22, "say": "Use 4 × 6 to check Nasser.", "ask": "Why is Nasser wrong?", "look_for": {"right": "24; double 24 is 48, so 8 × 6 = 48", "mistake": "Agrees with Nasser: 46 is close to 48."}}
  ]}

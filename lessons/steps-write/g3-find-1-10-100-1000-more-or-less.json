@@ -99,19 +99,19 @@
   "note": "Card text shows only 'Complete the table'; the number 3,567 and the headings come from the key and guide."
  },
  "wedo-3": {
-  "goal": "We decide: 3,562 is 1,000 more than what number? Is Tiny correct?",
+  "goal": "We decide: 3,562 is 1,000 more than what number? Is Wafa correct?",
   "steps": [
    "The missing number is smaller than 3,562.",
    "Work backwards: take 1,000 away.",
    "3 thousands − 1 thousand = 2 thousands.",
-   "Tiny added 1,000 instead.",
+   "Wafa added 1,000 instead.",
    "So circle No. The number is 2,562."
   ],
   "why": "1,000 more than 2,562 is 3,562.",
   "say": [
    "I work backwards.",
    "3,562 − 1,000 = 2,562.",
-   "Tiny is not right."
+   "Wafa is not right."
   ],
   "answer": "No. 3,562 is 1,000 more than 2,562."
  },

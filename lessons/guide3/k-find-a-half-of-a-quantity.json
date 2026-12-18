@@ -22,6 +22,6 @@
   {"n": 20, "say": "Let's find the missing number.", "ask": "7 is half of what number?", "look_for": {"right": "14", "mistake": "Writes 3: halves 7 instead of doubling it."}},
   {"n": 21, "say": "Let's find half of 16.", "ask": "What is half of 16?", "look_for": {"right": "Half of 16 is 8.", "mistake": "Writes 16: counts all, not half."}},
   {"n": 22, "say": "Let's find the missing number.", "ask": "5 is half of what number?", "look_for": {"right": "10", "mistake": "Writes 5: copies the number it sees."}},
-  {"n": 23, "say": "Tiny says half of 8 is 2.", "ask": "Is Tiny right?", "look_for": {"right": "False. Half of 8 is 4.", "mistake": "Circles True: makes 4 groups of 2, not 2 groups."}},
+  {"n": 23, "say": "Tariq says half of 8 is 2.", "ask": "Is Tariq right?", "look_for": {"right": "False. Half of 8 is 4.", "mistake": "Circles True: makes 4 groups of 2, not 2 groups."}},
   {"n": 24, "say": "Let's find the missing number.", "ask": "6 is half of what number?", "look_for": {"right": "12. Double 6 is 12.", "mistake": "Writes 3: halves 6 instead of doubling it."}}
  ]}

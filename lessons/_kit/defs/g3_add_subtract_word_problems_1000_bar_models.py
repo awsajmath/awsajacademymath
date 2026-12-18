@@ -111,7 +111,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Base 10 blocks and a place value chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: find the whole, find a part. Leave the two-step and checking problems (★★★) until the bar model is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 5 minutes)</h4><ul><li>425 + 238 = 663. Shows: finds the whole.</li><li>760 − 385 = 375. Shows: finds a part.</li></ul>
-<h4>Show call</h4><p>“Khalid has 147 more than Ali. Tiny subtracts.” Draw the bars: who is longer? (Khalid: add.)</p>""",
+<h4>Show call</h4><p>“Khalid has 147 more than Ali. Fatima subtracts.” Draw the bars: who is longer? (Khalid: add.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“The whole is ___. The parts are ___ and ___.” “I add because ___.” “It makes sense because ___.”</p><h4>Support</h4><p>Base 10 blocks, place value chart, grid paper for the column method.</p>""",
 }

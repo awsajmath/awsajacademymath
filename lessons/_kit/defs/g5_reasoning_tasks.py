@@ -38,7 +38,7 @@ L = dict(
     ido=[
         dict(prompt="The sum of 2 odd numbers is even. Circle always, sometimes or never.", work=ASN,
              a="always (3 + 5 = 8, 7 + 9 = 16: the 2 odd ones make a pair)", notes="Try examples: 3 + 5 = 8, 1 + 7 = 8, 11 + 9 = 20. Each odd number has 1 left over; 2 left overs make a pair."),
-        dict(multistep=True, prompt="Tiny says: “Multiplying always makes a number bigger.” Circle True or False. Explain.", work=TF,
+        dict(multistep=True, prompt="Bilal says: “Multiplying always makes a number bigger.” Circle True or False. Explain.", work=TF,
              a="False. 6 × 1 = 6 and 6 × 0.5 = 3. 1 example shows it is not always true.", notes="Look for a counterexample: × 1 keeps it the same; × 0.5 makes it smaller."),
         dict(multistep=True, prompt="Circle the odd one out. Explain.", work=mc(["1/2", "0.5", "5/10", "0.05"]), a="d) 0.05 (the others are all one half)",
              notes="1/2 = 0.5 = 5/10. 0.05 is 5 hundredths, not 5 tenths."),
@@ -56,12 +56,12 @@ L = dict(
         dict(multistep=True, stars=1, prompt="Circle the odd one out. Explain.", work=mc(["12", "18", "24", "32"]), a="d) 32 (the others are multiples of 6)"),
         dict(stars=2, prompt="The product of 2 even numbers is a multiple of 4. Circle always, sometimes or never.", work=ASN,
              a="always (each even number has a factor 2, so 2 × 2 = 4 is a factor)"),
-        dict(multistep=True, stars=2, prompt="Tiny says: “0.25 is greater than 0.3, because 25 is greater than 3.” Circle True or False. Explain.", work=TF,
+        dict(multistep=True, stars=2, prompt="Eman says: “0.25 is greater than 0.3, because 25 is greater than 3.” Circle True or False. Explain.", work=TF,
              a="False. 0.3 = 0.30 and 30 hundredths is more than 25 hundredths."),
         dict(stars=2, prompt="Circle all the numbers equal to 1/4.", work=choices(["0.25", "25/100", "2/8", "0.4"]), a="0.25, 25/100 and 2/8"),
         dict(stars=3, prompt="2 numbers have a sum of 20 and a product of 96. Find the numbers.", work=fr("{B} and {B}"), a="8 and 12 (8 + 12 = 20, 8 × 12 = 96)",
              multistep=True),
-        dict(multistep=True, stars=3, prompt="Tiny says: “Add 1 to the numerator and the denominator. The fraction stays equal.” Circle True or False. Explain.", work=TF,
+        dict(multistep=True, stars=3, prompt="Nasser says: “Add 1 to the numerator and the denominator. The fraction stays equal.” Circle True or False. Explain.", work=TF,
              a="False. 1/2 becomes 2/3, and 2/3 is not equal to 1/2."),
     ],
     exit=[
@@ -87,7 +87,7 @@ L["guide"] = guide(
     routine="Read the statement. Try 3 examples. Look for one that does not work. Decide. Explain with the stem and a model.",
     route=["Odd + odd with counters in pairs.", "A counterexample: × 1, × 0.5.", "Odd one out: the same value in 3 forms.", "Multiples and factors.",
            "Shapes: sometimes true.", "Find all the possibilities in order."],
-    ido_watch=["<b>Says “sometimes” after 1 try:</b> “Try 3 more. Is there one that does not work?”", "<b>Agrees with Tiny:</b> “Try 6 × 0.5.”"],
+    ido_watch=["<b>Says “sometimes” after 1 try:</b> “Try 3 more. Is there one that does not work?”", "<b>Agrees with Bilal:</b> “Try 6 × 0.5.”"],
     talk="Partner A tries 2 examples. Partner B looks for 1 that does not work. Together: decide and say the stem.",
     wedo_watch=["<b>Says a rectangle is never a square:</b> “Is a square a rectangle with equal sides?”", "<b>Finds 3 numbers:</b> “Start with 1 first: 123, 132. Then 2 first.”"],
     stuck="Give counters, a place value chart and fraction bars. Build 2 examples before deciding.",
@@ -293,7 +293,7 @@ _sb(L, {
     ],
     "ido": [
         [{"k": "counters", "n": 8, "rows": 2}, {"k": "sharemat", "total": 8, "mode": "fair", "pairs": True}],
-        [{"k": "barbuilder", "story": "Tiny says: “Multiplying always makes a number bigger.” Circle True or False. Explain.", "target": {"mode": "share", "total": 6, "groups": 2, "each": "?", "answer": 3, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 6, "groups": 2, "each": "?", "answer": 3}, {"k": "numberline", "from": 0, "to": 12}],
+        [{"k": "barbuilder", "story": "Bilal says: “Multiplying always makes a number bigger.” Circle True or False. Explain.", "target": {"mode": "share", "total": 6, "groups": 2, "each": "?", "answer": 3, "k": "barmodel"}}, {"k": "barmodel", "mode": "share", "total": 6, "groups": 2, "each": "?", "answer": 3}, {"k": "numberline", "from": 0, "to": 12}],
         [{"k": "decimalgrid", "shaded": 50}, {"k": "pvchart", "digits": "0.50", "cols": ["O", "t", "h"]}, {"k": "thousandgrid", "shaded": 500}],
     ],
     "wedo": [

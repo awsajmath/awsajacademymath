@@ -139,13 +139,13 @@
   "answer": "A and D have 3 sides, and B, C and E have 4 sides."
  },
  "wedo-2": {
-  "goal": "We find: the mistake in Tiny's groups.",
+  "goal": "We find: the mistake in Ahmed's groups.",
   "steps": [
-   "Look at Tiny's squares group.",
+   "Look at Ahmed's squares group.",
    "Check each shape: are all 4 sides the same?",
    "The turned square: 4 sides, all the same. Yes.",
    "The long shape: 2 long sides, 2 short sides. No.",
-   "So Tiny is not right. Circle the rectangle in the squares group."
+   "So Ahmed is not right. Circle the rectangle in the squares group."
   ],
   "why": "The rectangle has 2 long and 2 short sides, so it is not a square.",
   "say": [
@@ -154,7 +154,7 @@
    "The rectangle is",
    "in the wrong group."
   ],
-  "answer": "Tiny is not right: the rectangle is in the squares group."
+  "answer": "Ahmed is not right: the rectangle is in the squares group."
  },
  "wedo-3": {
   "goal": "We decide: how these shapes are sorted, by color or by shape.",

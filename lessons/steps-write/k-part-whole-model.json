@@ -173,13 +173,13 @@
   "answer": "5 is a part. 4 is a part. The whole is 9."
  },
  "youdo-4": {
-  "goal": "We decide: Tiny says 7 is a part, 2 is a part, the whole is 5. Is Tiny right?",
+  "goal": "We decide: Ebtisam says 7 is a part, 2 is a part, the whole is 5. Is Ebtisam right?",
   "steps": [
    "The parts are 7 and 2.",
    "7 is bigger than 5.",
    "A part cannot be bigger than the whole.",
    "Count on from 7: 8, 9.",
-   "So No, Tiny is not right. The whole is 9."
+   "So No, Ebtisam is not right. The whole is 9."
   ],
   "why": "7 and 2 make 9, not 5.",
   "say": [

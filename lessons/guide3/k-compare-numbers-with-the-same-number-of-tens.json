@@ -12,7 +12,7 @@
   {"n": 10, "say": "Let's find equal numbers.", "ask": "Which sign: <, > or =?", "look_for": {"right": "55 = 55", "mistake": "Writes < or >: does not see they are the same."}},
   {"n": 11, "say": "Let's compare 43 and 47.", "ask": "Which sign: <, > or =?", "look_for": {"right": "43 < 47", "mistake": "Writes 43 > 47: turns the sign the wrong way."}},
   {"n": 12, "say": "Let's compare without a picture.", "ask": "Which sign: <, > or =?", "look_for": {"right": "26 < 29 · 93 > 92", "mistake": "Writes = for 26 and 29: looks at the tens only."}},
-  {"n": 13, "say": "Let's check Tiny's rule.", "ask": "Is Tiny right?", "look_for": {"right": "True. 34 and 36 both have 3 tens. 4 ones < 6 ones.", "mistake": "Circles False: thinks we compare the tens."}},
+  {"n": 13, "say": "Let's check Amna's rule.", "ask": "Is Amna right?", "look_for": {"right": "True. 34 and 36 both have 3 tens. 4 ones < 6 ones.", "mistake": "Circles False: thinks we compare the tens."}},
   {"n": 14, "say": "Let's choose the number that is less.", "ask": "Which number is less?", "look_for": {"right": "a) 74", "mistake": "Circles 79: picks the greatest number."}},
   {"n": 15, "say": "Turn to your page and start at 1 star.", "ask": "Which sign: <, > or =?", "look_for": {"right": "32 < 35", "mistake": "Writes 32 > 35: turns the sign the wrong way."}},
   {"n": 16, "say": "Count the bundles first.", "ask": "What is your answer?", "look_for": {"right": "46 > 43", "mistake": "Counting every straw."}},

@@ -66,7 +66,7 @@ L = dict(
              a="False (7 hundredths). True. True."),
         dict(stars=3, prompt="Use each digit once: 0, 3, 5, 8. Make the smallest number less than 1 with 3 decimal places.",
              work=fr("The number is {B}.") + lines(1), a="0.358 (0 ones, then 3, 5, 8 from the smallest).", multistep=True),
-        dict(stars=3, wide=True, prompt="Tiny says: “0.07 is greater than 0.1 because 7 is greater than 1.” Explain why Tiny is wrong.",
+        dict(stars=3, wide=True, prompt="Jassim says: “0.07 is greater than 0.1 because 7 is greater than 1.” Explain why Jassim is wrong.",
              work=big("0.1 = {B} hundredths") + big("0.07 = {B} hundredths") + lines(1), a="10; 7. 0.1 is 10 hundredths, so 0.1 is greater."),
     ],
     exit=[
@@ -162,9 +162,9 @@ attach(L, {
           ["Put 0 in the ones.", "Smallest digit in tenths: 3.", "Then 5, then 8.", "0.358."], "Frame: “The smallest digit goes in the tenths.”",
           "Digit cards on a chart.", "Writing 0.853. Response: “Which place is worth most?”", tell="“The tenths are worth the most.”",
           reveals="Uses place value to order. Skip if overloaded.", tools=[PVD("0.358")]),
-        N("In this problem we explain Tiny's mistake.", "0.1 = 10 hundredths and 0.07 = 7 hundredths, so 0.1 is greater. Compare the same place.",
-          ["0.1 = 10 hundredths.", "0.07 = 7 hundredths.", "10 > 7."], "Frame: “Tiny is wrong because ___.”", "Hundred square: shade both.",
-          "Agreeing with Tiny. Response: “Which is bigger: 1 tenth or 7 hundredths? Shade them.”", tell="“Compare the same column.”",
+        N("In this problem we explain Jassim's mistake.", "0.1 = 10 hundredths and 0.07 = 7 hundredths, so 0.1 is greater. Compare the same place.",
+          ["0.1 = 10 hundredths.", "0.07 = 7 hundredths.", "10 > 7."], "Frame: “Jassim is wrong because ___.”", "Hundred square: shade both.",
+          "Agreeing with Jassim. Response: “Which is bigger: 1 tenth or 7 hundredths? Shade them.”", tell="“Compare the same column.”",
           reveals="Compares by place value. Skip if overloaded.", tools=[DG(10)]),
     ],
     "exit": [

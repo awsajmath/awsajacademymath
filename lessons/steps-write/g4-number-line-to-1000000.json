@@ -105,7 +105,7 @@
    "The arrow is 3 intervals after 0.",
    "So circle False. The arrow points to 600,000."
   ],
-  "why": "Tiny counted 4 marks, but there are 5 intervals.",
+  "why": "Eman counted 4 marks, but there are 5 intervals.",
   "say": [
    "Count the intervals: 5.",
    "Each is 200,000.",

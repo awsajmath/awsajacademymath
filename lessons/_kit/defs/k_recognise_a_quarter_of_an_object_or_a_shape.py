@@ -124,7 +124,7 @@ L = dict(
         dict(prompt="Is the orange split into quarters?", svg=one("orange", size=170, cut=CROSS), work=YN,
              a="Yes. The whole is split into 4 equal parts.",
              notes="DO: Point to the whole orange. Count the parts: 1, 2, 3, 4. ASK: “Are the 4 parts the same size?” SAY: “Yes. 4 equal parts. Each part is a quarter.”"),
-        dict(prompt="Tiny says: “I cut the cake into quarters.” Is Tiny right? Then circle equal or not equal.", svg=one("cake", size=170, cut=BAD), work=YN + EQ,
+        dict(prompt="Ahmed says: “I cut the cake into quarters.” Is Ahmed right? Then circle equal or not equal.", svg=one("cake", size=170, cut=BAD), work=YN + EQ,
              a="No. There are 4 parts, but they are not equal.",
              notes="THINK ALOUD: “I count 4 parts. Is one part bigger? Yes. The parts are not equal, so they are not quarters.”"),
     ],
@@ -148,7 +148,7 @@ L = dict(
              svg=row([Q("square", XX, shade=[(1, 1)]), strips4("square", across=True, shade=(0,)), strips4("square", eq=False, across=True, shade=(0,))], size=120, per=2),
              a="A and B"),
         dict(stars=2, prompt="Count the quarters.", svg=one("circle", size=150, cut=CROSS, fill="#fbe3a8"), work=QF, a="4"),
-        dict(stars=3, prompt="Tiny says: “This triangle is not cut into quarters.” Is Tiny right?", svg=tri4(), work=YN,
+        dict(stars=3, prompt="Wafa says: “This triangle is not cut into quarters.” Is Wafa right?", svg=tri4(), work=YN,
              a="No. The 4 small triangles are equal, so they are quarters."),
         dict(stars=3, prompt="True or false? This triangle is cut into quarters.", svg=tri4(mid=False), work=TF,
              a="False. There are 4 parts, but they are not equal."),
@@ -174,7 +174,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>whole</b> = all of it</li><li><b>equal parts</b> = parts that are the same size</li><li><b>quarter</b> = 1 of 4 equal parts</li></ul>
 <h4>Teacher words</h4><ul><li>“How many parts is the whole split into?”</li><li>“Are all 4 parts equal? How do you know?”</li><li>“Fold it in half, then in half again.”</li></ul>
 <h4>Routine</h4><p>Fold it, check the parts are equal, count 4, say “a quarter”. Choral, partner, on your own.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Show a whole orange cut into 4 equal parts.</li><li>Count the parts: 4. Are they equal? Yes: each part is a quarter.</li><li>Tiny's cake: 4 parts that are not equal. Not quarters.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Show a whole orange cut into 4 equal parts.</li><li>Count the parts: 4. Are they equal? Yes: each part is a quarter.</li><li>Ahmed's cake: 4 parts that are not equal. Not quarters.</li></ol>
 <h4>Watch for</h4><ul><li><b>“4 parts = quarters”:</b> “Are the 4 parts equal? A quarter needs equal parts.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A counts the parts. B says “equal” or “not equal”. Together: “quarters” or “not quarters”. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Only the cross counts:</b> “Corner to corner also makes 4 equal parts.”</li><li><b>Calls 2 parts a quarter:</b> “How many equal parts for quarters? 4, not 2.”</li></ul>""",
@@ -213,7 +213,7 @@ for p, g in zip(L["ido"], [
         point="4 equal parts: each part is a quarter, because the parts are the same size.", say="“The whole is split into 4 equal parts.”",
         student="“There are 4 quarters in a whole.”", ell="Say “quarter” and point to each part; students echo.",
         tier2="Fold a paper circle in half, then in half again.", watch="Saying 2 quarters. Response: “Count the parts: 1, 2, 3, 4.”"),
-    _gd(intro="In this problem we check Tiny. Tiny says the cake is in quarters.", tools=[tool("circle")],
+    _gd(intro="In this problem we check Ahmed. Ahmed says the cake is in quarters.", tools=[tool("circle")],
         steps=["Count the parts: 4.", "Ask: “Are the parts equal?”", "No: one part is bigger.", "Say: “Not equal, so not quarters.”"],
         point="4 parts is not enough: they must be equal to be quarters.", say="“Is one part bigger?”", student="“No. The parts are not equal.”",
         ell="Teach “equal” (2 hands level) and “not equal” (hands at different heights).",
@@ -261,11 +261,11 @@ for p, g in zip(L["youdo"], [
         steps=["Touch each part.", "Count: 1, 2, 3, 4.", "Write 4."],
         point="★★ There are 4 quarters in a whole.", tell="“Count every part once.”", ell="Frame: “There are 4 quarters in a whole.”",
         tier2="Fold and count paper quarters.", watch="Writing 2. Response: “Touch and count every part.”"),
-    _gd(intro="In this problem we check Tiny. Tiny says the triangle is not in quarters.", tools=[tool("triangle"), {"k": "patternblocks"}],
+    _gd(intro="In this problem we check Wafa. Wafa says the triangle is not in quarters.", tools=[tool("triangle"), {"k": "patternblocks"}],
         steps=["Count the small triangles: 4.", "Are they the same size? Yes.", "So they are quarters. Circle no."],
         point="★★★ 4 equal small triangles are quarters, even if the middle one is upside down.", tell="“Look at all 4 small triangles.”",
-        ell="Frame: “Tiny is not right. The 4 parts are equal.”", tier2="Use 4 green triangle pattern blocks to cover a big triangle.",
-        watch="Agreeing with Tiny. Response: “Turn the middle one. Is it the same as the others?”", reveals="Sees equal parts in any position. Skip if overloaded."),
+        ell="Frame: “Wafa is not right. The 4 parts are equal.”", tier2="Use 4 green triangle pattern blocks to cover a big triangle.",
+        watch="Agreeing with Wafa. Response: “Turn the middle one. Is it the same as the others?”", reveals="Sees equal parts in any position. Skip if overloaded."),
     _gd(intro="In this problem we check if the triangle is in quarters.", tools=[tool("triangle")],
         steps=["Count the parts: 4.", "Are they equal? No: the bottom parts are bigger.", "Circle false."],
         point="★★★ 4 parts that are not equal are not quarters.", tell="“Compare the top parts and the bottom parts.”",
@@ -322,7 +322,7 @@ _SUP = {
               _pick("squares", ["A", "B", "C"], "A and B: 1 of 4 equal parts shaded. C: strips not equal."),
               dict(concrete=["Fold a paper circle into quarters.", "Cut the 4 parts out.", "Count them: 4 quarters make the whole."],
                    visual=["Touch and count each part.", "Write 4."], say="“There are 4 quarters in a whole.”", tools=[FB(4)]),
-              dict(_rq("triangle", True), concrete=["Cover a big triangle with 4 green triangle pattern blocks.", "Turn the middle one: it is the same.", "4 equal parts: Tiny is not right."],
+              dict(_rq("triangle", True), concrete=["Cover a big triangle with 4 green triangle pattern blocks.", "Turn the middle one: it is the same.", "4 equal parts: Wafa is not right."],
                    tools=[{"k": "patternblocks", "pieces": ["triangle", "triangle", "triangle", "triangle"]}, {"k": "shapes2d", "shape": "triangle"}]),
               _rq("triangle", False)],
     "exit": [_pick("squares", ["A", "B"], "B: 4 parts that match. A: not equal."),
@@ -440,7 +440,7 @@ set_nopencil(L, {
     ],
     "ido": [
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is the orange split into quarters?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. The whole is split into 4 equal parts.', tool={'k': 'partition', 'shape': 'circle', 'parts': 4, 'shade': 0}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. There are 4 parts, but they are not equal.', tool={'k': 'partition', 'shape': 'circle', 'parts': 4, 'shade': 0, 'unequal': True}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ahmed right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. There are 4 parts, but they are not equal.', tool={'k': 'partition', 'shape': 'circle', 'parts': 4, 'shade': 0, 'unequal': True}),
     ],
     "wedo": [
         dict(mode='point', prompt='Point to the squares split into quarters.', correct_when='Points to A and C', tool={'k': 'partition', 'shape': 'square', 'parts': 4, 'shade': 0, 'ways': 2}),
@@ -454,7 +454,7 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to the shapes with one quarter shaded.', at=1, correct_when='Points to A', tool={'k': 'partition', 'shape': 'circle', 'parts': 4, 'shade': 1}),
         dict(mode='point', prompt='Point to the shapes with one quarter shaded.', correct_when='Points to A and B', tool={'k': 'partition', 'shape': 'square', 'parts': 4, 'shade': 1, 'ways': 2}),
         dict(mode='hold_up', card='fingers', prompt='Show how many quarters with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'partition', 'shape': 'circle', 'parts': 4, 'shade': 4}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The 4 small triangles are equal, so they are quarters.', tool={'k': 'partition', 'shape': 'triangle', 'parts': 4, 'shade': 0}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Wafa right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. The 4 small triangles are equal, so they are quarters.', tool={'k': 'partition', 'shape': 'triangle', 'parts': 4, 'shade': 0}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is it true?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. There are 4 parts, but they are not equal.', tool={'k': 'partition', 'shape': 'triangle', 'parts': 4, 'shade': 0, 'unequal': True}),
     ],
     "exit": [

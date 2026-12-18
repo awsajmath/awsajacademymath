@@ -10,7 +10,7 @@
   {"n": 8, "say": "Descending means greatest first.", "ask": "Which number is the greatest?", "look_for": {"right": "1.68, 1.35, 1.32, 1.18", "mistake": "Writes 1.18 first: puts the smallest first."}},
   {"n": 9, "say": "Ascending means smallest first, so I compare the ones.", "ask": "Which number is the smallest?", "look_for": {"right": "3.36, 3.53, 4.23, 5.21", "mistake": "Writes 5.21 first: puts the greatest first."}},
   {"n": 10, "say": "Let's read A, B, C and D on the number line.", "ask": "Which number is the smallest?", "look_for": {"right": "0.3, 0.8, 1.1, 1.4", "mistake": "Writes 1.4 first: starts on the right."}},
-  {"n": 11, "say": "Let's check Tiny's order, ones first.", "ask": "Is Tiny right?", "look_for": {"right": "No: 0.07, 0.36, 0.98, 1.56", "mistake": "Says yes: does not compare the ones digit first."}},
+  {"n": 11, "say": "Let's check Nouf's order, ones first.", "ask": "Is Nouf right?", "look_for": {"right": "No: 0.07, 0.36, 0.98, 1.56", "mistake": "Says yes: does not compare the ones digit first."}},
   {"n": 12, "say": "Compare the ones, then the tenths.", "ask": "Which is greater, 1.42 or 1.24?", "look_for": {"right": "4.12, 2.41, 1.42, 1.24", "mistake": "Puts 1.24 before 1.42: looks at the last digits."}},
   {"n": 13, "say": "Now do the problems on page 4.", "ask": "Who has the smallest time?", "look_for": {"right": "0.97, 1.45, 1.81, 2.38", "mistake": "Puts Sara first: picks the biggest time as the fastest."}},
   {"n": 14, "say": "Ascending goes up.", "ask": "What is your answer?", "look_for": {"right": "<, <. ascending", "mistake": "Answers without counting or checking."}},

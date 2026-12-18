@@ -70,7 +70,7 @@
    "ask": "Is 73,421 greater or less than 132,812?",
    "look_for": {
     "right": "<",
-    "mistake": "Agreeing with Tiny because 7 > 1."
+    "mistake": "Agreeing with Laith because 7 > 1."
    }
   },
   {

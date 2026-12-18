@@ -130,7 +130,7 @@
    "More goes right.",
    "So 28 goes right of 25."
   ],
-  "why": "Tiny put 28 on the left, but 28 is more than 25.",
+  "why": "Reem put 28 on the left, but 28 is more than 25.",
   "say": [
    "Halfway is 25.",
    "28 is more.",
@@ -285,7 +285,7 @@
    "31 is 1 more than 30.",
    "So 31 goes just past 30."
   ],
-  "why": "Tiny read the line as 30 to 40, but it starts at 20.",
+  "why": "Saad read the line as 30 to 40, but it starts at 20.",
   "say": [
    "Read both ends.",
    "Halfway is 30.",

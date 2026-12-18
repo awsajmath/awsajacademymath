@@ -63,7 +63,7 @@ L = dict(
         dict(stars=2, prompt="Find the missing numbers.", svg=eqs("0.25 = 0.1 + {B}", "0.73 = 0.5 + {B}", fs=40), a="0.15 and 0.23"),
         dict(stars=2, prompt="Find the missing numbers.", svg=eqs("{B} + 0.16 = 0.86", "0.95 = {B} + 0.7", fs=40), a="0.7 and 0.25"),
         dict(stars=3, prompt="Find the missing numbers.", svg=eqs("1.53 = 1.1 + {B} + 0.03", "2.78 = 1 + 0.08 + {B}", fs=36), a="0.4 and 1.7"),
-        dict(stars=3, prompt="Tiny partitions 0.57. Is Tiny right?", svg=col(bubble("Tiny", "0.57 = 0.4 + 0.01 + 0.07"), eqs("0.57 = 0.4 + {B} + 0.07", fs=36), gap=10),
+        dict(stars=3, prompt="Majid partitions 0.57. Is Majid right?", svg=col(bubble("Majid", "0.57 = 0.4 + 0.01 + 0.07"), eqs("0.57 = 0.4 + {B} + 0.07", fs=36), gap=10),
              work=choices(["Yes", "No"]), a="No. 0.4 + 0.01 + 0.07 = 0.48. 0.57 = 0.4 + 0.1 + 0.07."),
     ],
     exit=[
@@ -164,9 +164,9 @@ finish(L, {
         dict(intro="Find the missing numbers.", point="1.53 = 1.1 + 0.4 + 0.03. 2.78 = 1 + 0.08 + 1.7.", steps=["1. Add the parts you know.", "2. Find what is left of the whole.", "3. Check by adding all 3 parts."],
              tell="“Add the parts you know first.”", ell="Frame: “1.1 + 0.03 = ___.”", tier2="Build 1.53 with counters.",
              watch="Writing 0.7 for 2.78. Response: “Check: 1 + 0.08 + 0.7 = 1.78.”", tools=[PV("1.53")], reveals="Partitions numbers greater than 1 flexibly."),
-        dict(intro="Check what Tiny says.", point="0.4 + 0.01 + 0.07 = 0.48, not 0.57. It should be 0.4 + 0.1 + 0.07.", steps=["1. Add Tiny's parts.", "2. Compare with 0.57.", "3. Fix the middle part. Circle No."],
-             tell="“Add the parts back. Do they make the whole?”", ell="Frame: “Tiny is not right because ___.”", tier2="Build Tiny's parts with counters and count.",
-             watch="Agreeing with Tiny. Response: “Is 0.01 one tenth?”", tools=[DG(40, 17)], reveals="Checks a partition by adding."),
+        dict(intro="Check what Majid says.", point="0.4 + 0.01 + 0.07 = 0.48, not 0.57. It should be 0.4 + 0.1 + 0.07.", steps=["1. Add Majid's parts.", "2. Compare with 0.57.", "3. Fix the middle part. Circle No."],
+             tell="“Add the parts back. Do they make the whole?”", ell="Frame: “Majid is not right because ___.”", tier2="Build Majid's parts with counters and count.",
+             watch="Agreeing with Majid. Response: “Is 0.01 one tenth?”", tools=[DG(40, 17)], reveals="Checks a partition by adding."),
     ],
     "exit": [
         dict(intro="Partition 0.62 in 2 ways.", point="For example 0.6 + 0.02 and 0.5 + 0.12.", ell="Read aloud. Frame: “0.62 = ___ + ___.”", tier2="Allow counters.",
@@ -224,7 +224,7 @@ done(L, warm=[
           "“Take away the part you know.”", [DG(16, 70), DG(70, 25)]),
         S(["Build 1.53: 1.1 is 1 one and 1 tenth. 0.03 is 3 hundredths. 4 tenths are left: 0.4.", "Build 2.78: take 1 and 0.08. 1 one and 7 tenths are left: 1.7."], ["Write each number in the O t h chart.", "Cross out the parts you know. Read what is left."],
           "“Take away the parts you know.”", [PVD("1.53"), PVD("2.78")]),
-        S(["Build Tiny's parts: 0.4, 0.01, 0.07. Count: 0.48.", "0.57 needs 5 tenths: 0.4 + 0.1 + 0.07."], ["Shade 0.57 on a hundred square: 5 columns and 7.", "Ring 4 columns, 1 column, 7 squares."],
+        S(["Build Majid's parts: 0.4, 0.01, 0.07. Count: 0.48.", "0.57 needs 5 tenths: 0.4 + 0.1 + 0.07."], ["Shade 0.57 on a hundred square: 5 columns and 7.", "Ring 4 columns, 1 column, 7 squares."],
           "“0.01 is 1 hundredth. 0.1 is 1 tenth.”", [DG(40, 17), PVD("0.57")]),
     ],
     "exit": [

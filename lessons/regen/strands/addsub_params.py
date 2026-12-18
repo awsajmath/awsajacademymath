@@ -67,7 +67,7 @@ def calc_kind(a, op, b):
 TAKE_OBJ = r"counters|birds|frogs|children on the bus|balls|apples|cookies|cars"
 
 
-def wording(t, text, answer=""):
+def wording(t, text, answer="", svg=""):
     P, first = {}, _first(text)
     if t == "addsub_sentence":
         body = text.split(" | ", 1)[1] if " | " in text else ""
@@ -90,6 +90,12 @@ def wording(t, text, answer=""):
             P["lead"] = _tmpl(first, ["a", "b"])
         elif not re.search(r"\d", first):
             P["lead"] = first.replace("Count the green.", "Count the yellow.")  # the counters are red and yellow
+    elif t == "addsub_cols":
+        P.update(cols_params(text, answer, svg))
+    elif t == "addsub_machine":
+        P.update(machine_params(text, svg))
+    elif t == "addsub_pk":
+        P.update(pk_params(text, svg))
     elif t == "addsub_takenow":
         m = re.match(r"\d+ (" + TAKE_OBJ + r")\.", first)
         if m:
@@ -174,9 +180,18 @@ def wording(t, text, answer=""):
         if op:
             P["op"] = op
     elif t == "addsub_adjust":
-        m = re.search(r"([+−]) (9|99|999|9,999)\. Round", first)
+        m = re.search(r"([+−]) (9|99|999|9,999)\. (?:Round|Circle)", first)
         if m:
             P.update(op=m.group(1), k=int(m.group(2).replace(",", "")))
+    elif t == "addsub_balance" and "△" in text:
+        m = re.search(rf"({NUM}) ([+−]) ({NUM}) = ", text)
+        if m:
+            P.update(op=m.group(2), D=max(2, len(m.group(1).replace(",", ""))))
+    elif t == "addsub_estimate" and first.startswith("Circle the best estimate"):
+        m = re.search(rf"({NUM}) ([+−]) ({NUM})", first)
+        if m:
+            D = len(m.group(1).replace(",", ""))
+            P.update(op=m.group(2), D=D, u=1000 if D >= 4 else 100 if D == 3 else 10)
     elif t == "addsub_invpick":
         if "checks it" in first:
             P["ask"] = "checks"
@@ -194,4 +209,223 @@ def wording(t, text, answer=""):
         m = re.fullmatch(rf"Use base 10\. Work out {NUM} ([+−]) {NUM}\.", first)
         if m:
             P["lead"] = "Use base 10. Work out {a} " + m.group(1) + " {b}."
+    elif t == "addsub_tiny":
+        P.update(tiny_params(text))
+    elif t == "addsub_digits":
+        P.update(digits_params(text, answer, svg))
+    elif t == "addsub_kparts":
+        P.update(kparts_params(text, svg))
+        m = re.search(r"whole is (\d+)|(\d+) is the whole", answer)
+        if m:
+            w = int(m.group(1) or m.group(2))
+            P["lo"] = 2 if w <= 3 else 4 if w <= 5 else 6 if w <= 8 else 9  # the lesson's own whole (a tier field)
+    return P
+
+
+def tiny_params(text):
+    """addsub_tiny (round 4): the statement's kind, the lesson's question (True / False or Yes / No), who speaks (Tiny
+    stays Tiny), how many lines (rows) and the one operation; k for the "both sides" kind (a tier field, so Same keeps it)"""
+    P, first = {}, _first(text)
+    body = text.split(" | ", 1)[1] if " | " in text else ""
+    nrows = max(len(re.findall(r"True False", body)), len(re.findall(r"Yes No", body)))
+    if re.search(r"exchange", text):
+        P["kind"] = "exch"
+    elif re.search(r"Do they make", text):
+        P["kind"] = "make"
+    elif re.search(r"is a part\.|One part is", text):
+        P["kind"] = "parts"
+        if "One part is" in text:
+            P["pform"] = "other"
+    elif re.search(r"^\d+ \w+\. \d+ (?!is a part)[\w ]+\. \w+ says", text):
+        P["kind"] = "story"
+    elif re.search(rf"(?:{NUM}) [+−] (?:{NUM}) = (?:{NUM}) [+−] (?:{NUM})", text):
+        P["kind"] = "two"
+        m = re.search(rf"({NUM}) [+−] ({NUM}) = ({NUM}) [+−] ({NUM})", text)
+        ns = [_n(x) for x in m.groups()]
+        D = len(str(max(ns)))
+        P["k"] = "c4" if D >= 4 else "c3" if D == 3 else "make10" if re.search(r"= 10 \+ \d\b", text) else "w20" if max(ns) <= 20 else "tens"
+    elif re.search(rf"(?<![\d,] [+−] )\b(?:{NUM}) = (?:{NUM}) \+ (?:{NUM})", text):
+        P["kind"] = "wf"
+    else:
+        P["kind"] = "eq"
+    if nrows > 1:
+        P["lines"] = nrows
+    if re.search(r"True or False", text, re.I):
+        P["ask"] = "tf"
+    elif re.search(r"Yes or No|yes or no|Is \w+ (?:right|correct)\?|Yes No", text):
+        P["ask"] = "yesno"
+    who = re.match(r"(?:\d+ \w+\. \d+ [\w ]+\. )?(\w+) (says|writes|wrote)\b", first)
+    P["who"] = "none" if not who else "tiny" if who.group(1) == "Tiny" else "name"
+    if who and who.group(2) in ("writes", "wrote"):
+        P["verb"] = "writes"
+    ops = set(re.findall(r"\d ([+−]) \d", text))
+    if P["kind"] == "story":
+        ops = {"+"} if re.search(r"\d+ more\.", text) else {MINUS}
+    if len(ops) == 1 and P["kind"] in ("eq", "exch", "story", "two"):
+        P["op"] = ops.pop()
+    if re.search(r"Are the two sides equal", text):
+        P["lead"] = "Circle Yes or No. Are the two sides equal?"
+    return P
+
+
+def digits_params(text, answer, svg):
+    """addsub_digits (round 4): the operation (the picture's sign), how many gaps (the picture's empty boxes) and, when the
+    lesson's answer writes the whole calculation ("2 (214 + 256 = 470)"), its digits and exchanges (tier fields D, ex)"""
+    P = {}
+    op = re.findall(r">\s*([+−])\s*<", svg)
+    if op:
+        P["op"] = op[0]
+    gaps = len(re.findall(r"<rect[^>]*\brx=", svg))
+    if 1 <= gaps <= 3:
+        P["miss"] = gaps
+    ms = [m for m in re.finditer(rf"({NUM}) ([+−]) ({NUM}) = ({NUM})", answer) if _n(m.group(1)) >= 10]
+    m = max(ms, key=lambda m: _n(m.group(1))) if ms else None  # the whole calculation, not "Ones: 2 + 3 = 5"
+    if m:
+        a, o, b = _n(m.group(1)), m.group(2), _n(m.group(3))
+        P["D"], P["ex"] = len(str(max(a, _n(m.group(4))))), min(2, _exch(a, b, o))
+    if re.match(r"What are the missing digits\?", text):
+        P["lead"] = "What are the missing digits?"
+    return P
+
+
+def kparts_params(text, svg):
+    """addsub_kparts (round 4): the lesson's picture (two hoops, two rows, a part-whole model), its kind of objects, a 0
+    part, where the whole sits, numbers or objects in the parts, and its own words"""
+    P, first = {}, _first(text)
+    if re.search(r"whole is (at the bottom|on the side)|whole in the circle|counters in the whole", first):
+        P["form"], P["ask"] = "model", "whole"
+        P["orient"] = "bottom" if "bottom" in first else "side" if "side" in first else "top"
+        if re.search(r"<text[^>]*>\s*\d+\s*</text>", svg):
+            P["show"] = "numbers"
+        elif re.search(r"bees|ant\b|dogs|cats", first):
+            P["set"] = "animals"
+        if "Draw counters" in first:
+            P["draw"] = 1
+        if "Write it." in first:
+            P["lead"] = "The whole is at the bottom. Write it."
+        return P
+    P["form"] = "rows" if re.search(r"log|sky|pond|tree", first) else "hoops"
+    P["set"] = ("log" if "log" in first else "sky" if "sky" in first else "fruit" if "fruit" in first else
+                "animals" if re.search(r"dogs?|cats?|pets?", first) else "hoop" if "hoop" in first else "counters")
+    if re.search(r"\b0 \w+ (are|is) out|not fruit|\b0\b", first):
+        P["zero"] = 1
+    if P["form"] == "rows":
+        P["lead"] = first if "Find the parts" in first else first + " Find the parts and the whole."
+    elif re.fullmatch(r"The children sort the fruit\.", first):
+        P["lead"] = "The children sort the fruit. Find the parts and the whole."
+    return P
+
+
+PK_OBJ = {"apple": "apple", "bun": "cookie", "fish": "fish", "duck": "duck", "cookie": "cookie", "frog": "frog"}
+
+
+def pk_params(text, svg):
+    """addsub_pk (round 4): the PK form from its own words, the object, and the level from the whole (3 to 5, 6 to 8,
+    9 or 10). The whole is the biggest number in the words and the cards, or the start and the more added together."""
+    P, first = {}, _first(text)
+    forms = [(r"^Draw an X on \d+", "xleft"), (r"^Draw \d+ more counters", "more"), (r"^Start with \d+\. Add", "start"),
+             (r"yellow counters\. Circle how many were added", "added"), (r"empty circles", "taken"), (r"^Count all the counters", "all"),
+             (r"Draw more \w+ to make", "tomake"), (r"^There (?:are|is) \d+ \w+\. Draw \d+ more", "objmore"),
+             (r"[Cc]olor yellow counters to make|^Add yellow counters to make", "color"), (r"Draw an X on the ones taken away", "xtaken")]
+    for rx, f in forms:
+        if re.search(rx, first):
+            P["form"] = f
+            break
+    m = re.search(r"\b(apple|bun|fish|duck|cookie|frog)s?\b", first)
+    if m and P.get("form") in ("xleft", "tomake", "objmore"):
+        P["obj"] = PK_OBJ[m.group(1)]
+    nums = [int(x) for x in re.findall(r"\d+", first)]
+    cards = [int(x) for x in re.findall(r"<text[^>]*>\s*(\d+)\s*</text>", svg or "")]
+    if P.get("form") in ("start", "objmore") and len(nums) >= 2:
+        w = nums[0] + nums[1]
+    else:
+        w = max(nums + [x for x in cards if x <= 10] + [0])
+    if w:
+        P["lo"] = 3 if w <= 5 else 6 if w <= 8 else 9
+    return P
+
+
+COLS_K = ["w5", "w10", "w20", "2d1", "10s", "2d10", "2d2", "3d1", "3d10", "3d2", "3d3", "4d", "5d"]
+
+
+def cols_kind(a, op, b):
+    if (a + b <= 5) if op == "+" else (a <= 5):
+        return "w5"
+    k = calc_kind(a, op, b)
+    if k in ("2d10", "2d2") and (a % 10 == 0 or b % 10 == 0):
+        return "10s" if a % 10 == 0 and b % 10 == 0 else "2d10"
+    return k
+
+
+def _svg_tokens(svg):
+    out = [w for x in re.findall(r"<text[^>]*>([^<]*)</text>", svg or "") for w in x.split()]
+    return out[len(out) - out[::-1].index("="):] if "=" in out else out  # a sentence before the column: keep the column
+
+
+def cols_params(text, answer, svg):
+    """addsub_cols (round 4): the columns in the lesson picture (digits are drawn one by one, so each column's digits
+    are split into two numbers whose answer is in the key), their signs, place headers, and the hardest kind"""
+    P, toks = {}, _svg_tokens(svg)
+    P["pv"] = 1 if any(x in ("T", "O", "H", "Th", "TTh") for x in toks) else 0
+    toks = [x.replace(",", "") for x in toks if x not in ("T", "O", "H", "Th", "TTh", "=")]
+    segs, cur, signs = [], [], []
+    for x in toks:
+        if x in ("+", MINUS):
+            signs.append(x); segs.append(cur); cur = []
+        else:
+            cur.append(x)
+    if cur and segs:
+        if len(signs) == 1:
+            segs[0] = segs[0] + cur
+        # trailing digits after the last sign belong to that column (sign drawn between rows)
+        else:
+            segs[-1] = segs[-1] + cur
+    ansn = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", answer)]
+    kinds = []
+    for seg, op in zip(segs, signs):
+        best = None
+        if len(seg) == 2 and all(len(x) > 1 for x in seg):
+            cands = [(int(seg[0]), int(seg[1]))]
+        else:
+            dg = "".join(seg)
+            cands = [(int(dg[:i]), int(dg[i:])) for i in range(len(dg) - 1, 0, -1) if dg.isdigit() and not (dg[i] == "0" and i < len(dg) - 1)]
+        for a, b in sorted(cands, key=lambda c: -len(str(c[0]))):
+            r = a + b if op == "+" else a - b
+            if r >= 0 and r in ansn and len(str(a)) >= len(str(b)):
+                best = (a, b)
+                break
+        if best:
+            kinds.append(COLS_K.index(cols_kind(best[0], op, best[1])))
+    P["cols"] = max(1, min(3, len(signs)))
+    P["op"] = "mix" if len(set(signs)) > 1 else (signs[0] if signs else "+")
+    if kinds:
+        P["k"] = COLS_K[max(kinds)]
+    return P
+
+
+def machine_params(text, svg):
+    """addsub_machine (round 4): out (what comes out), in (what went in) or steps; the rule's sign and size; across a
+    hundred when a tens rule changes the hundreds"""
+    P, first = {}, _first(text)
+    toks = [w for x in re.findall(r"<text[^>]*>([^<]*)</text>", svg or "") for w in x.split()]
+    rules = [(toks[i], int(toks[i + 1].replace(",", ""))) for i in range(len(toks) - 1) if toks[i] in ("+", MINUS) and re.fullmatch(r"[\d,]+", toks[i + 1])]
+    P["form"] = "in" if "went in" in first else "steps" if len(rules) > 1 else "out"
+    if rules:
+        P["op"] = rules[0][0]
+        m = re.match(r"([\d,]+)", first)
+        a = int(m.group(1).replace(",", "")) if m else 0
+        if P["form"] == "in":
+            a = a - rules[0][1] if rules[0][0] == "+" else a + rules[0][1]
+        cross, cur = False, a
+        for op, k in rules:
+            pl = 100 if k >= 100 else 10 if k >= 10 else 1
+            d, mm = cur // pl % 10, k // pl
+            cross = cross or (d + mm >= 10 if op == "+" else d < mm)
+            cur = cur + k if op == "+" else cur - k
+        if cross:
+            P["k"] = "x"
+        elif P["form"] == "steps":
+            P["k"] = [1, 10, 100][min(2, len(rules) - 1)]
+        else:
+            P["k"] = 100 if rules[0][1] >= 100 else 10 if rules[0][1] >= 10 else 1
     return P

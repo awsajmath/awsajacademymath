@@ -102,22 +102,22 @@
   "answer": "One fourth of 16 is 4, and three fourths of 16 is 12."
  },
  "wedo-1": {
-  "goal": "We decide: is Tiny right that three fourths of 12 is 3?",
+  "goal": "We decide: is Ebtisam right that three fourths of 12 is 3?",
   "steps": [
    "Share 12 into 4 equal groups.",
    "Each group has 3. That is one fourth.",
    "Three fourths is 3 groups: 3 + 3 + 3 = 9.",
-   "Tiny found one fourth, not three fourths.",
-   "So Tiny is not right. Circle No."
+   "Ebtisam found one fourth, not three fourths.",
+   "So Ebtisam is not right. Circle No."
   ],
   "why": "3 is only one fourth of 12; three fourths of 12 is 9.",
   "say": [
    "3 is one fourth of 12.",
    "Three fourths is 3 groups.",
    "3 + 3 + 3 = 9.",
-   "Tiny is not right."
+   "Ebtisam is not right."
   ],
-  "answer": "Tiny is not right: three fourths of 12 is 9, not 3."
+  "answer": "Ebtisam is not right: three fourths of 12 is 9, not 3."
  },
  "wedo-2": {
   "goal": "We find: the number in each part and three fourths of 20.",

@@ -18,6 +18,7 @@
 //  7. The setting "Open tools with this problem's numbers" stays off: opening a tool never loads the problem.
 //  8. Clear (Tim, 4 Dec: every tool has one, on the bottom bar, never behind the gear): after moves and a pen line,
 //     Clear wipes the drawing and the class's marks (the tool's own clear, or back to the start when that is the same).
+//  9. Bundles Show me plans; 10. Cube towers Show me plans and Try it (tools audit 18 Dec).
 'use strict';
 const PW = ['/opt/node22/lib/node_modules/playwright', '/opt/node-tools/node_modules/playwright', 'playwright'].find(p => { try { require.resolve(p); return true; } catch (e) { return false; } });
 const { chromium } = require(PW);
@@ -401,6 +402,127 @@ async function clearBtn(b) {
   }
 }
 
+// ---------------------------------------------------------------- 9: Bundles Show me plans (tools audit 18 Dec, mockup
+// 11-bundles-rebuild): the set-up is only { tens, ones }, so the plan reads the problem's words. An exchange each way
+// (tie 10 ones into a ten, untie a ten), 10 more, a count with the number hidden until the last step, a compare, and no
+// plan when the plan would not land on the problem's answer.
+async function bundlesDemo(b) {
+  if (!KEYS.includes('bundles')) return;
+  console.log('9. Bundles Show me plans (problem words, exchanges)');
+  const { ctx, p } = await open(b); await tool(p, 'bundles');
+  // [text, answers, set-up, want: { n steps, last words, eq answer, a tie / an untie step } or null]
+  const CASES = [
+    ['63 + 29 =', [92], { tens: 9, ones: 2 }, { n: 5, last: '63 + 29 = 92.', ans: '92', tie: true }],
+    ['63 − 27 =', [36], { tens: 6, ones: 3 }, { n: 5, last: '63 − 27 = 36.', ans: '36', untie: true }],
+    ['34 + 25 =', [], { tens: 3, ones: 4 }, { n: 4, last: '34 + 25 = 59.', ans: '59' }],
+    ['43 + 10 =', [53], { tens: 4, ones: 3 }, { n: 2, last: '43 + 10 = 53.', ans: '53' }],
+    ['2 tens 6 ones =', [26], { tens: 2, ones: 6 }, { n: 3, last: '2 tens and 6 ones is 26.', ans: '26' }],
+    ['Circle the greater number. 47 74', [74], { tens: 4, ones: 7 }, { n: 3, last: '74 is greater.', ans: '&lt;' }],
+    ['35 + 21 =', [99], { tens: 3, ones: 5 }, null],
+    ['Count in 10s: 20, , 40', [30], { tens: 4, ones: 0 }, null],
+  ];
+  for (const [text, ans, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, ans, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.bundles, P = { text, ex: TK.probExpr(text), ans, gives: [] };
+      const S0 = d.init(Object.assign({ k: 'bundles' }, cfg), {}); S0.rev = {}; S0.col = { h: [], t: [], o: [] };
+      const plan = d.demo({ start: JSON.stringify(S0) }, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const says = plan.steps.map(st => st.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').replace(/ ([.,])/g, '$1').trim());
+      return { plan: true, n: says.length, says, last: says[says.length - 1], eq0: plan.eq(false), eq1: plan.eq(true),
+        tie: pics.some(D => D && D.ring && D.arrow === 'tie' && D.T.some(x => x.s === 'new')), untie: pics.some(D => D && D.arrow === 'untie' && D.T.some(x => x.s === 'ghost') && D.O.filter(x => x.s === 'new').length === 10),
+        anim: plan.steps.slice(1).every(st => typeof st.anim === 'function') };
+    }, [text, ans, cfg]);
+    if (!want) { ok(!r.plan, `bundles "${text}" (${ans}): no Show me plan`); continue; }
+    ok(r.plan, `bundles "${text}": Show me has a plan`); if (!r.plan) continue;
+    ok(r.n === want.n, `bundles "${text}": ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 200)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `bundles "${text}": the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(!/eq-a/.test(r.eq0) && r.eq1.includes(`<span class="eq-a">${want.ans}</span>`), `bundles "${text}": the answer box is empty, then ${want.ans} in blue`);
+    if (want.tie) ok(r.tie, `bundles "${text}": a step rings 10 ones and ties them into a new ten`);
+    if (want.untie) ok(r.untie, `bundles "${text}": a step unties a ten into 10 ones`);
+    ok(r.anim, `bundles "${text}": each step after the first moves the picture from the step before`);
+  }
+  ok(!p.errs.length, `bundles plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
+// ---------------------------------------------------------------- 10: Cube towers Show me plans and Try it (tools audit
+// 18 Dec, mockup 13-cube-rebuild): the set-up is only the towers, so the plan reads the problem's words. A compare (the
+// bottoms level, a dashed line across, the extra cubes ringed), 1 more (a cube drops on top), 1 less (a cube lifts off), odd
+// or even (pairs, 1 left over), a ten and more (count on 11 … 16), how many more on a block diagram, make a ten, and no plan
+// where the cubes do not fit (position, a sum that does not land on the answer, a block diagram's names). Try it: a dashed
+// box over each tower (tap: +1 cube), the counts "?" until tapped, no Difference / Total readings and no "new" label.
+async function cubeDemo(b) {
+  if (!KEYS.includes('cube')) return;
+  console.log('10. Cube towers Show me plans (problem words) and Try it');
+  const { ctx, p } = await open(b); await tool(p, 'cube');
+  // [text, answers, towers, want: { n steps, last words, eq answer, pic: what the last picture has } or null]
+  const CASES = [
+    ['Tiny says: “The balloon is heavier. It is bigger.” Circle True or False. 2 cubesA5 cubesB True False', [2], [2, 5], { n: 3, last: 'The red tower has 3 more cubes.', ans: '3', pic: 'ring3' }],
+    ['Circle the taller tower.', [], [5, 8], { n: 3, last: 'So 8 is taller.', ans: '8', pic: 'ring3' }],
+    ['There are 6 cubes. Add 1 more cube. How many now? 1 more than 6 is .', [7], [6, 7], { n: 2, last: '6 and 1 more is 7. 7 is the next number.', ans: '7', pic: 'drop' }],
+    ['Take 1 cube away. How many now? 1 less than 7 is .', [6], [7], { n: 2, last: '6 are left.', ans: '6', pic: 'off' }],
+    ['Is 17 odd or even?', [], [9, 8], { n: 3, last: '8 pairs, 1 left over. 17 is odd.', ans: 'odd', pic: 'pairs' }],
+    ['Count the cubes. Circle the number. 16 6 10', [], [10, 6], { n: 2, last: '10 and 6 more is 16.', ans: '16', pic: 'count16' }],
+    ['Find how many more like yellow than red. yellow orange red blue', [11, 5, 6], [11, 9, 5, 9], { n: 3, last: 'The blue tower has 6 more cubes.', ans: '6', pic: 'ring6' }],
+    ['Tiny says 6 + 7 = 12. Circle True or False. 6 + 7 =', [13], [6, 7], { n: 3, last: '6 + 7 = 13.', ans: '13', pic: 'ten' }],
+    ['The cup is the book. Circle the word. above below', [], [3], null],
+    ['8 + 5 =', [99], [8, 5], null],
+    ['Find how many children chose a dog. cat dog fish bird', [8], [6, 8, 2, 5], null],
+    ['Show the same tower.', [], [3], null],
+  ];
+  for (const [text, ans, towers, want] of CASES) {
+    const r = await p.evaluate(([text, ans, towers]) => {
+      const TK = window.AwsajTK, d = TK.defs.cube, P = { text, ex: TK.probExpr(text), ans, gives: [] };
+      const S0 = d.init({ k: 'cube', towers }, {}); S0.col = {};
+      const plan = d.demo({ start: JSON.stringify(S0) }, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const says = plan.steps.map(st => st.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').replace(/ ([.,])/g, '$1').trim());
+      const L = pics[pics.length - 1] || { T: [] }, cubes = L.T.flatMap(t => t.cs), lab = cubes.map(c => c.l).filter(Boolean);
+      const pic = {
+        ring3: !!(L.ring && L.ring.ids.length === 3 && L.ring.c === 'g' && L.line && L.more && /3 more/.test(L.more.t)),
+        ring6: !!(L.ring && L.ring.ids.length === 6 && L.line && L.T.filter(t => t.dim).length === 2),
+        drop: !!(L.from && cubes.some(c => c.s === 'new' && L.from[c.id] === '@above') && lab.join(',') === '1,2,3,4,5,6,7' && L.plus),
+        off: cubes.filter(c => c.s === 'off').length === 1 && cubes.length === 7 && !!L.plus,
+        pairs: !!L.pairs && cubes.length === 17 && cubes.filter(c => c.s === 'left').length === 1 && !!L.ring && /8 pairs and 1 left over/.test((L.note || {}).t || ''),
+        count16: L.T.length === 2 && L.T[0].cs.length === 10 && lab.join(',') === '11,12,13,14,15,16' && !!L.T[0].t,
+        ten: L.T.length === 2 && L.T[0].cs.length === 10 && L.T[1].cs.length === 3 && lab.join(',') === '11,12,13',
+      };
+      return { plan: true, n: says.length, says, last: says[says.length - 1], eq0: plan.eq(false), eq1: plan.eq(true), pic,
+        anim: plan.steps.slice(1).every(st => typeof st.anim === 'function') };
+    }, [text, ans, towers]);
+    const tag = `cube "${text.slice(0, 50)}"`;
+    if (!want) { ok(!r.plan, `${tag} (${ans}): no Show me plan`); continue; }
+    ok(r.plan, `${tag}: Show me has a plan`); if (!r.plan) continue;
+    ok(r.n === want.n, `${tag}: ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 200)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `${tag}: the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(!/eq-a/.test(r.eq0) && r.eq1.includes(`<span class="eq-a">${want.ans}</span>`), `${tag}: the answer box is empty, then ${want.ans} in blue`);
+    ok(r.pic[want.pic], `${tag}: the last picture shows it (${want.pic})`);
+    ok(r.anim, `${tag}: each step after the first moves the picture from the step before`);
+  }
+  // Try it on the live tool: a dashed box over each tower adds a cube, the counts are "?" until tapped, no readings, no "new"
+  const t = await p.evaluate(async ([C]) => {
+    const c = eval(C)('cube'), sleep = ms => new Promise(r => setTimeout(r, ms)), out = {};
+    c.s.tw = [[{ id: 0, b: 0 }, { id: 1, b: 0 }], [{ id: 2, b: 1 }, { id: 3, b: 1 }, { id: 4, b: 1 }]]; c.s.nid = 5; c.s.rev = {}; c.draw(); await sleep(60);
+    out.adds = c.v.box.querySelectorAll('[data-add]').length;
+    out.q = [...c.v.box.querySelectorAll('[data-tower] text')].map(x => x.textContent);
+    out.reads = c.def.read(c).length; out.newLab = /\bnew\b/.test(c.v.box.textContent);
+    const a = c.v.box.querySelector('[data-add="0"]'); c.def.tap(c, a, a.getBoundingClientRect()); await sleep(60);
+    out.h0 = c.s.tw[0].length;
+    const q0 = c.v.box.querySelector('[data-tower="0"]'); c.def.tap(c, q0, q0.getBoundingClientRect()); await sleep(60);
+    out.q0 = c.v.box.querySelector('[data-tower="0"] text').textContent;
+    return out;
+  }, [C]);
+  ok(t.adds === 2, `cube Try it: a dashed box over each tower (${t.adds})`);
+  ok(t.q.join(',') === '?,?', `cube Try it: the counts are "?" until tapped (${t.q.join(',')})`);
+  ok(t.reads === 0 && !t.newLab, `cube Try it: no Difference / Total readings (${t.reads}) and no "new" place`);
+  ok(t.h0 === 3, `cube Try it: a tap on the dashed box puts 1 more cube on the tower (${t.h0})`);
+  ok(t.q0 === '3', `cube Try it: a tap on a "?" shows the count (${t.q0})`);
+  ok(!p.errs.length, `cube plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
 async function shots(b) {
   if (!SHOTS) return;
@@ -424,7 +546,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await cubeDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();

@@ -129,7 +129,7 @@
   "note": "Card text shows only 'Compare'; 100 minutes and 1 hour are from the guide."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny correct?",
+  "goal": "We decide: is Dalal correct?",
   "steps": [
    "Change to the same unit: seconds.",
    "1 minute is 60 seconds.",
@@ -140,10 +140,10 @@
   "say": [
    "1 minute is 60 seconds.",
    "59 is less than 60.",
-   "Tiny is not right."
+   "Dalal is not right."
   ],
   "answer": "False. 59 seconds is shorter than 1 minute.",
-  "note": "Card text does not show Tiny’s words; the claim (59 seconds against 1 minute) is from the guide."
+  "note": "Card text does not show Dalal’s words; the claim (59 seconds against 1 minute) is from the guide."
  },
  "wedo-3": {
   "goal": "We find: the order, shortest first.",

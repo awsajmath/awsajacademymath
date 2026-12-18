@@ -52,7 +52,7 @@ L = dict(
              notes="Scale first: it goes up in 2s. The music bar ends halfway between 2 and 4, so it is 3."),
     ],
     wedo=[
-        dict(prompt="Tiny says: “1 circle stands for 1 child.” Circle True or False.", svg=picgraph(["Class A", "Class B"], [6, 8], key=2),
+        dict(prompt="Hamad says: “1 circle stands for 1 child.” Circle True or False.", svg=picgraph(["Class A", "Class B"], [6, 8], key=2),
              work=TF, a="False. The key says 1 circle = 2 children."),
         dict(prompt="Draw the bars. Use the table.", wide=True,
              svg=bar_graph(["Blue", "Yellow", "Green", "Red"], [None] * 4, 16, step=2, cw=90, gap=30, ylab="Votes", fs=34),
@@ -79,7 +79,7 @@ L = dict(
     ],
     exit=[
         dict(prompt="1 circle = 2 children. How many children?", svg=picgraph(["Swim"], [8], key=2), work=fr("{B} children"), a="8"),
-        dict(prompt="Tiny says: “1 circle stands for 4 children.” Circle True or False.", svg=picgraph(["Run", "Jump"], [6, 4], key=2),
+        dict(prompt="Eman says: “1 circle stands for 4 children.” Circle True or False.", svg=picgraph(["Run", "Jump"], [6, 4], key=2),
              work=TF, a="False. 1 circle = 2 children."),
     ],
 )
@@ -125,7 +125,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Rulers out. Read each question aloud.",
     skip="Protect: read the key and the scale in 2s. Leave drawing the bars and the total until reading is secure.",
     exits=["Key 2, 4 symbols: 8.", "True or False: 1 circle = 4 when the key says 2: False."],
-    show="Show Tiny's claim: “The shop sold 6 T-shirts” (6 symbols, key 2). “What mistake did Tiny make?”",
+    show="Show Eman's claim: “The shop sold 6 T-shirts” (6 symbols, key 2). “What mistake did Eman make?”",
     stems="“In the picture graph, 1 ___ stands for ___.” “The scale goes up in ___s.” “Half a symbol is ___.” “There are ___ in all.”",
     support="Rulers, squared paper, counters for the key, a hundred square to count in 2s and 4s.",
 )
@@ -158,7 +158,7 @@ attach(L, {
           "Write the odd numbers beside the scale in pencil.", "Saying 2. Response: “Is it on 2 or past it?”", tools=[{"k": "barchart", "cats": ["Art", "Music", "PE", "Math"], "vals": [6, 3, 8, 5], "step": 2, "max": 10, "axis": "Children"}]),
     ],
     "wedo": [
-        N("In this problem we check Tiny's idea.", "The key says 1 circle = 2 children, so Tiny is wrong.", ["Read the key.", "It says 2.", "Circle False."],
+        N("In this problem we check Hamad's idea.", "The key says 1 circle = 2 children, so Hamad is wrong.", ["Read the key.", "It says 2.", "Circle False."],
           "Frame: “It is false. 1 circle stands for 2 children.”", "Cover the graph; show only the key.", "Circling True. Response: " + TK, tools=[{"k": "barchart", "mode": "picture", "cats": ["Class A", "Class B"], "vals": [6, 8], "key": 2}]),
         N("In this problem we draw bars on a scale of 2.", "The scale goes up in 2s, so 8 and 12 sit on gridlines, 5 and 13 sit halfway between.",
           ["Read Blue: 8. Draw to the 8 line.", "Yellow 5: halfway between 4 and 6.", "Green 13, Red 12."], "Partners: A reads the table, B draws.",
@@ -222,7 +222,7 @@ _SUP = {
           "“The scale goes up in 2s. Halfway between 2 and 4 is 3.”", "Count up the scale in 2s first.", [BG(["Art", "Music", "PE", "Math"], [6, 3, 8, 5], 2, 10)]),
     ],
     "wedo": [
-        S([KEYC(2), "Class A: 2, 4, 6. Tiny said 3: is it right?"], ["Point to the key.", "Write 2 in each circle."], "“The key tells what 1 circle is worth.”", "Cover the graph. Read only the key.", [PG(["Class A", "Class B"], [6, 8], 2)]),
+        S([KEYC(2), "Class A: 2, 4, 6. Hamad said 3: is it right?"], ["Point to the key.", "Write 2 in each circle."], "“The key tells what 1 circle is worth.”", "Cover the graph. Read only the key.", [PG(["Class A", "Class B"], [6, 8], 2)]),
         S(["Build cube towers: 8, 5, 13, 12.", "Stand each tower by the scale to see the height.", "Draw each bar to the top of its tower."], ["Put a dot at each height first.", "5: halfway between 4 and 6.", "Draw the bars with a ruler."],
           "“The scale goes up in 2s. Odd numbers are halfway between lines.”", "Draw Blue 8 and Red 12 first: they are on lines.", [BG(["Blue", "Yellow", "Green", "Red"], [8, 5, 13, 12], 2, 16)]),
     ],

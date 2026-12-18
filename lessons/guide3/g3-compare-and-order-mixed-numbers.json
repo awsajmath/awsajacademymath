@@ -13,7 +13,7 @@
   {"n": 11, "say": "Count the whole bars first.", "ask": "Which has more wholes, 3 2/5 or 2 4/5?", "look_for": {"right": "3 2/5 > 2 4/5", "mistake": "Picks 2 4/5 because 4 fifths is more than 2 fifths."}},
   {"n": 12, "say": "Check if 6 7/9 < 6 2/9 is true.", "ask": "Which is greater, 7/9 or 2/9?", "look_for": {"right": "False. 6 7/9 > 6 2/9.", "mistake": "Circles True: compares 7 and 2 the wrong way round."}},
   {"n": 13, "say": "Find each mixed number on the number line.", "ask": "How many steps after 2 is 2 3/4?", "look_for": {"right": "Order: 1 1/4, 2 1/4, 2 3/4", "mistake": "Counts the tick marks, with the start, not the jumps."}},
-  {"n": 14, "say": "Tiny says 3 1/10 is less than 2 9/10.", "ask": "Which has more wholes?", "look_for": {"right": "Disagree. 3 1/10 > 2 9/10.", "mistake": "Agrees with Tiny because 9 tenths is big."}},
+  {"n": 14, "say": "Amna says 3 1/10 is less than 2 9/10.", "ask": "Which has more wholes?", "look_for": {"right": "Disagree. 3 1/10 > 2 9/10.", "mistake": "Agrees with Amna because 9 tenths is big."}},
   {"n": 15, "say": "In this problem we read the bars and compare.", "ask": "Is the last bar full?", "look_for": {"right": "3 1/2 > 2 1/2", "mistake": "Writes 7 halves."}},
   {"n": 16, "say": "In this problem we circle every number greater than 3 and 2 fourths.", "ask": "What do you do first?", "look_for": {"right": "3 3/4 and 4 1/4", "mistake": "Circles only one, or circling 3 and 1 fourth."}},
   {"n": 17, "say": "In this problem we decide who is right and explain why.", "ask": "Who is right?", "look_for": {"right": "Amir. Compare the wholes first: 3 > 1.", "mistake": "Chooses Dana."}},

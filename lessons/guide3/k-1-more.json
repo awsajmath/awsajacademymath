@@ -13,7 +13,7 @@
   {"n": 11, "say": "There are 6 cubes.", "ask": "What is 1 more than 6?", "look_for": {"right": "7", "mistake": "Says 6: forgets to count the new cube."}},
   {"n": 12, "say": "Let's draw 1 more counter.", "ask": "What is 1 more than 7?", "look_for": {"right": "Draw 1 counter. 1 more than 7 is 8.", "mistake": "Draws 2 counters."}},
   {"n": 13, "say": "Let's circle 1 more on the track.", "ask": "Which is 1 more than 6?", "look_for": {"right": "Circle 7.", "mistake": "Circles 6: circles the start number, not 1 more."}},
-  {"n": 14, "say": "Let's check Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "False. 1 more than 5 is 6.", "mistake": "Circles True: mixes up 1 more and 1 less."}},
+  {"n": 14, "say": "Let's check Luay.", "ask": "Is Luay right?", "look_for": {"right": "False. 1 more than 5 is 6.", "mistake": "Circles True: mixes up 1 more and 1 less."}},
   {"n": 15, "say": "Let's find the missing number.", "ask": "What is the missing number?", "look_for": {"right": "4", "mistake": "Writes 6: finds 1 more than 5, not 1 less."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "How many now?", "look_for": {"right": "4", "mistake": "Guesses without looking at the picture."}},
   {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 4", "mistake": "Writes 3: does not count the new cube."}},

@@ -1,5 +1,5 @@
 """G4 · Subtract from a mixed number - breaking the whole. WRM Y5 Autumn Block 4 (Fractions A) Step 16.
-Sources: the step's Guide D teaching guide, teaching slides (Tiny: 2 1/4 − 5/12 is "impossible"; break one whole into
+Sources: the step's Guide D teaching guide, teaching slides (Esraa: 2 1/4 − 5/12 is "impossible"; break one whole into
 twelfths on the bar; 2 1/5 − 7/10 and 2 1/6 − 2/3 by the improper-fraction method; which one breaks the whole?) and
 worksheet (bars, calculations, Aisha's sugar, the flexible partition 5 1/10 = 4 + 11/10). Denominators the same or
 one a multiple of the other. Pictures are our own: bars cut into the common denominator, the parts taken crossed out
@@ -43,7 +43,7 @@ L = dict(
         stem="There are not enough ___ to subtract, so I break 1 whole into ___ parts.",
     ),
     ido=[
-        psub(M(2, 1, 4), (5, 12), prompt="Tiny says 2 1/4 − 5/12 is impossible. Find 2 1/4 − 5/12."),
+        psub(M(2, 1, 4), (5, 12), prompt="Esraa says 2 1/4 − 5/12 is impossible. Find 2 1/4 − 5/12."),
         psub(M(2, 1, 5), (7, 10)),
         psub(M(3, 1, 6), (5, 6)),
     ],
@@ -90,7 +90,7 @@ L["guide"] = guide(
     words=["“Are the denominators the same?”", "“Is there enough to subtract?”", "“Break 1 whole. How many parts is 1 whole?”",
            "“What is left?”"],
     routine="Read it, model it on the bar, say “break” or “no break”, solve it, check it. Choral, partner, alone.",
-    route=["Tiny: 2 1/4 − 5/12. 1/4 = 3/12: not enough. 2 3/12 = 1 15/12. 15/12 − 5/12 = 10/12, so 1 10/12.",
+    route=["Esraa: 2 1/4 − 5/12. 1/4 = 3/12: not enough. 2 3/12 = 1 15/12. 15/12 − 5/12 = 10/12, so 1 10/12.",
            "2 1/5 − 7/10: 2 2/10 = 1 12/10; 12/10 − 7/10 = 5/10: 1 5/10. (Improper: 22/10 − 7/10 = 15/10.)",
            "3 1/6 − 5/6 = 2 7/6 − 5/6 = 2 2/6."],
     ido_watch=["<b>Taking 1/4 from 5/12 the wrong way</b>: “Is 3/12 enough to take 5/12?”", "<b>Forgetting the broken whole</b> (2 10/12): “We used 1 whole. How many are left?”"],

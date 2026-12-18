@@ -1172,8 +1172,8 @@
        "ccss": [
         "5.NBT.B.6"
        ],
-       "prompt": "Tiny says 832 ÷ 16 = 52. Circle True or False. Explain.",
-       "form_prompt": "Tiny says 832 ÷ 16 = 52. Circle True or False. Explain. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain.",
+       "form_prompt": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1184,8 +1184,8 @@
        "paper_answer": "True: 16 × 52 = 832",
        "answer_full": "True: 16 × 52 = 832",
        "points": 1,
-       "help": "Tiny says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
-       "read_aloud": "Tiny says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
+       "help": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
+       "read_aloud": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
        "model_boxes": false,
        "answer_line": "True False 16 × 52 = ___",
        "scoring": "auto",
@@ -1652,8 +1652,8 @@
        "ccss": [
         "5.NBT.B.6"
        ],
-       "prompt": "Tiny says 832 ÷ 16 = 52. Circle True or False. Explain.",
-       "form_prompt": "Tiny says 832 ÷ 16 = 52. Circle True or False. Explain. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain.",
+       "form_prompt": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -1664,8 +1664,8 @@
        "paper_answer": "True: 16 × 52 = 832",
        "answer_full": "True: 16 × 52 = 832",
        "points": 1,
-       "help": "Tiny says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
-       "read_aloud": "Tiny says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
+       "help": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
+       "read_aloud": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
        "model_boxes": false,
        "answer_line": "True False 16 × 52 = ___",
        "scoring": "auto",
@@ -5730,8 +5730,8 @@
        "ccss": [
         "4.OA.C.5"
        ],
-       "prompt": "Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
-       "form_prompt": "Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. Add 14: (a) ___ Multiply by 3: (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Nasser says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
+       "form_prompt": "Nasser says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. Add 14: (a) ___ Multiply by 3: (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -5743,8 +5743,8 @@
        "paper_answer": "35 and 63",
        "answer_full": "35 and 63",
        "points": 1,
-       "help": "Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
-       "read_aloud": "Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
+       "help": "Nasser says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
+       "read_aloud": "Nasser says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
        "model_boxes": false,
        "answer_line": "Add 14: ___ Multiply by 3: ___",
        "scoring": "auto",
@@ -6389,8 +6389,8 @@
        "ccss": [
         "4.OA.C.5"
        ],
-       "prompt": "Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
-       "form_prompt": "Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. Add 14: (a) ___ Multiply by 3: (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Nasser says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
+       "form_prompt": "Nasser says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers. Add 14: (a) ___ Multiply by 3: (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
@@ -6402,8 +6402,8 @@
        "paper_answer": "35 and 63",
        "answer_full": "35 and 63",
        "points": 1,
-       "help": "Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
-       "read_aloud": "Tiny says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
+       "help": "Nasser says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
+       "read_aloud": "Nasser says the next number in 7, 21 is 28, because 7 + 21 = 28. Write 2 real next numbers.",
        "model_boxes": false,
        "answer_line": "Add 14: ___ Multiply by 3: ___",
        "scoring": "auto",
@@ -8026,8 +8026,8 @@
        "ccss": [
         "5.OA.B.3"
        ],
-       "prompt": "Tiny says the pair from the 3rd column is (6, 3). Circle Yes or No.",
-       "form_prompt": "Tiny says the pair from the 3rd column is (6, 3). Circle Yes or No.",
+       "prompt": "Nouf says the pair from the 3rd column is (6, 3). Circle Yes or No.",
+       "form_prompt": "Nouf says the pair from the 3rd column is (6, 3). Circle Yes or No.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -8040,10 +8040,10 @@
         "no"
        ],
        "paper_answer": "No",
-       "answer_full": "No. The 3rd column is x = 6, y = 12: (6, 12). Tiny swapped the terms.",
+       "answer_full": "No. The 3rd column is x = 6, y = 12: (6, 12). Nouf swapped the terms.",
        "points": 1,
-       "help": "Tiny says the pair from the 3rd column is (6, 3). Circle Yes or No. Is it No or Yes?",
-       "read_aloud": "Tiny says the pair from the 3rd column is (6, 3). Circle Yes or No. Is it No or Yes?",
+       "help": "Nouf says the pair from the 3rd column is (6, 3). Circle Yes or No. Is it No or Yes?",
+       "read_aloud": "Nouf says the pair from the 3rd column is (6, 3). Circle Yes or No. Is it No or Yes?",
        "model_boxes": false,
        "answer_line": "No Yes The pair is ( ___ , ___ )",
        "scoring": "auto",
@@ -8078,8 +8078,8 @@
        "ccss": [
         "5.OA.B.3"
        ],
-       "prompt": "Tiny says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No.",
-       "form_prompt": "Tiny says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No.",
+       "prompt": "Amal says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No.",
+       "form_prompt": "Amal says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No.",
        "form": "as on paper",
        "kind": "choice",
        "choices": [
@@ -8094,8 +8094,8 @@
        "paper_answer": "No",
        "answer_full": "No. 9 is 3 times 3, 18 is 3 times 6. Each Add 9 term is 3 times the Add 3 term.",
        "points": 1,
-       "help": "Tiny says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No. Is it No or Yes?",
-       "read_aloud": "Tiny says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No. Is it No or Yes?",
+       "help": "Amal says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No. Is it No or Yes?",
+       "read_aloud": "Amal says each Add 9 term is 3 more than the Add 3 term. Circle Yes or No. Is it No or Yes?",
        "model_boxes": false,
        "answer_line": "No Yes Each B term is ___ times the A term.",
        "scoring": "auto",

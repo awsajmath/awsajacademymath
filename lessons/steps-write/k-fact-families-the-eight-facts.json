@@ -263,17 +263,17 @@
   "answer": "9 − 6 = 3, 9 − 3 = 6, 3 = 9 − 6, 6 = 9 − 3."
  },
  "youdo-5": {
-  "goal": "We decide: Tiny wrote 1 − 6 = 5. Is Tiny right?",
+  "goal": "We decide: Jassim wrote 1 − 6 = 5. Is Jassim right?",
   "steps": [
    "The whole is 6. The parts are 1 and 5.",
    "In take away, the whole comes first.",
-   "Tiny put 1 first. 1 is a part.",
-   "So No, Tiny is not right. 6 − 1 = 5."
+   "Jassim put 1 first. 1 is a part.",
+   "So No, Jassim is not right. 6 − 1 = 5."
   ],
   "why": "We take a part away from the whole, so 6 must go first.",
   "say": [
    "In subtract, the whole comes first.",
-   "Tiny is not right.",
+   "Jassim is not right.",
    "6 − 1 = 5."
   ],
   "answer": "No. The right fact is 6 − 1 = 5."

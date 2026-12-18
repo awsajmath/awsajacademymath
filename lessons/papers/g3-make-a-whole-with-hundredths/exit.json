@@ -43,10 +43,10 @@
   {
    "id": "G3_Make_a_whole_with_hundredths-exit-2",
    "n": 2,
-   "prompt": "Tiny says, “0.8 + 0.92 = 1.” Is Tiny correct?",
+   "prompt": "Maha says, “0.8 + 0.92 = 1.” Is Maha correct?",
    "kind": "text",
    "answer_line": "Yes No\n0.8 + ___ = 1",
-   "read_aloud": "Say: \"Tiny says, “0.8 + 0.92 = 1.” Is Tiny correct?\"",
+   "read_aloud": "Say: \"Maha says, “0.8 + 0.92 = 1.” Is Maha correct?\"",
    "ccss": "3.NF.A.1, 4.NF.C.6",
    "source_lesson": {
     "title": "Make a whole with hundredths",
@@ -57,8 +57,8 @@
    "answer_full": "No. 0.8 = 80 hundredths. 0.8 + 0.2 = 1.",
    "work": "<p class=\"choices\"><span class=\"ch\">Yes</span><span class=\"ch\">No</span></p><p class=\"frame\">0.8 + <span class=\"box\"></span> = 1</p>",
    "teacher": {
-    "introduce": "In this problem we check Tiny. Tiny says 0.8 + 0.92 = 1.",
-    "ell": "Frame: “Tiny is not correct because ___.”",
+    "introduce": "In this problem we check Maha. Maha says 0.8 + 0.92 = 1.",
+    "ell": "Frame: “Maha is not correct because ___.”",
     "tier2": "Allow a hundred grid."
    }
   }

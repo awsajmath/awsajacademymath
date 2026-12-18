@@ -656,8 +656,8 @@
        "ccss": [
         "5.NBT.B.6"
        ],
-       "prompt": "Tiny says 832 ÷ 16 = 52. Circle True or False. Explain.",
-       "form_prompt": "Tiny says 832 ÷ 16 = 52. Circle True or False. Explain. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "prompt": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain.",
+       "form_prompt": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
        "form": "paper",
        "kind": "number",
        "choices": [],
@@ -668,8 +668,8 @@
        "paper_answer": "True: 16 × 52 = 832",
        "answer_full": "True: 16 × 52 = 832",
        "points": 1,
-       "help": "Tiny says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
-       "read_aloud": "Tiny says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
+       "help": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
+       "read_aloud": "Khawla says 832 ÷ 16 = 52. Circle True or False. Explain. What is 16 times 52?",
        "model_boxes": false,
        "answer_line": "True False 16 × 52 = ___",
        "scoring": "auto",

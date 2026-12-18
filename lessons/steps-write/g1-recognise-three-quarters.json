@@ -166,7 +166,7 @@
   "answer": "Color any 3 of the 4 parts of the bar."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that this is three fourths?",
+  "goal": "We decide: is Khawla right that this is three fourths?",
   "steps": [
    "Count the equal parts: 4.",
    "Count the shaded parts: 2.",
@@ -311,18 +311,18 @@
   "answer": "One fourth is not shaded."
  },
  "youdo-7": {
-  "goal": "We find: the word that says why Tiny is wrong.",
+  "goal": "We find: the word that says why Ahmed is wrong.",
   "steps": [
-   "Look at the parts of Tiny's shape.",
+   "Look at the parts of Ahmed's shape.",
    "Check: are the parts the same size? No.",
    "Fourths must be equal parts.",
-   "So write equal: the parts are not equal. Tiny is not right."
+   "So write equal: the parts are not equal. Ahmed is not right."
   ],
   "why": "3 parts are shaded, but the parts are not the same size, so they are not fourths.",
   "say": [
    "Fourths must be equal parts.",
    "The parts are not equal.",
-   "Tiny is not right."
+   "Ahmed is not right."
   ],
   "answer": "The parts are not equal, so it is not three fourths."
  },

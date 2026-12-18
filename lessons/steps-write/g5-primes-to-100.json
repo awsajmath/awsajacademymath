@@ -215,7 +215,7 @@
   "answer": "Prime: 2, 3, 5, 7, 11. Composite: 4, 6, 8, 9, 10."
  },
  "youdo-6": {
-  "goal": "We decide: is Tiny right that 87 is prime because it is odd?",
+  "goal": "We decide: is Nouf right that 87 is prime because it is odd?",
   "steps": [
    "Odd is not always prime.",
    "Add the digits: 8 + 7 = 15.",
@@ -227,7 +227,7 @@
   "say": [
    "Odd is not always prime.",
    "87 = 3 × 29.",
-   "Tiny is not right."
+   "Nouf is not right."
   ],
   "answer": "No. 8 + 7 = 15, and 87 = 3 × 29, so 87 is not prime."
  },

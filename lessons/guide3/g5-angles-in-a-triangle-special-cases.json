@@ -111,8 +111,8 @@
   },
   {
    "n": 13,
-   "say": "Let's check Tiny's work on this isosceles triangle.",
-   "ask": "Is Tiny right?",
+   "say": "Let's check Majid's work on this isosceles triangle.",
+   "ask": "Is Majid right?",
    "look_for": {
     "right": "False. Both base angles are 50°. a = 180 − 100 = 80°.",
     "mistake": "Says True: forgets the other base angle is also 50°."

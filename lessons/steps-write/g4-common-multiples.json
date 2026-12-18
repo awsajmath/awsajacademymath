@@ -150,7 +150,7 @@
   "answer": "Both: 18 and 36. Multiples of 2 only: 4, 14 and 40. Multiples of 9 only: 9, 27 and 45."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that the first common multiple of 6 and 10 is 60?",
+  "goal": "We decide: is Joud right that the first common multiple of 6 and 10 is 60?",
   "steps": [
    "Write the 10s: 10, 20, 30, 40, 50, 60.",
    "Check each in the 6s: 6, 12, 18, 24, 30.",

@@ -51,9 +51,9 @@ L = dict(
              notes="1/2: 2 equal parts. Copy 3 counters into the other box. Count them all: 6."),
         dict(prompt="Find the whole.", svg=cbar(4, fill=[2, None, None, None], whole="?"), work=fr("1/4 of {S} = 2"), a="8",
              notes="4 equal parts, 2 in each. Draw 2 in every box. 2, 4, 6, 8. The whole is 8."),
-        dict(prompt="Tiny says: “1/2 of ___ = 8, so the whole is 4.” Is Tiny right? Circle Yes or No.", svg=cbar(2, num=[8, None], whole="?"),
+        dict(prompt="Tariq says: “1/2 of ___ = 8, so the whole is 4.” Is Tariq right? Circle Yes or No.", svg=cbar(2, num=[8, None], whole="?"),
              work=yes_no() + fr("The whole is {S}."), a="No. 1/2 of 16 = 8. The whole is 16.",
-             notes="Tiny halved 8. But 8 is a PART. 2 equal parts of 8: 8 + 8 = 16."),
+             notes="Tariq halved 8. But 8 is a PART. 2 equal parts of 8: 8 + 8 = 16."),
         dict(prompt="1/3 of the whole is 2. Write 2 in each part. Find the whole.", work=fr("1/3 of {S} = 2"), svg=cbar(3, whole="?", write=True), a="6",
              notes="1/3: 3 equal boxes. Write 2 in each box. 2, 4, 6. The whole is 6."),
     ],
@@ -101,7 +101,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Keep counters and bar mats on the tables. Read each question aloud.",
     skip="Protect: one part known, copy into each box, count to the whole. Leave the ★★★ ribbon and compare problems until part to whole is secure.",
     exits=["1/3 of 15 = 5: builds the whole from one part.", "The race is 20 m: uses part to whole in a length problem."],
-    show="Tiny: “1/2 of ___ = 6, so the whole is 3.” “Do you agree?” (No: 6 is one part, the whole is 12.)",
+    show="Tariq: “1/2 of ___ = 6, so the whole is 3.” “Do you agree?” (No: 6 is one part, the whole is 12.)",
     stems="“The whole is split into ___ equal parts.” “One part is ___, so the whole is ___.” “I copied the part into every box.”",
     support="Counters, bar mats with 2, 3 and 4 boxes, and cubes on the tables.",
 )
@@ -150,10 +150,10 @@ attach(L, {
         N("In this problem 1/4 of the whole is 2.", "4 equal parts of 2 make 8.",
           ["4 boxes. One has 2.", "Draw 2 in every box.", "Count: 2, 4, 6, 8.", "Write 8."], "Frame: “One part is 2, so the whole is 8.”",
           "Count in 2s together.", "Drawing in only one more box. Response: “How many boxes? Fill them all.”", tools=[BM(4, 2, 8)]),
-        N("In this problem we check Tiny's answer.", "8 is one part, not the whole. 2 parts of 8 is 16.",
+        N("In this problem we check Tariq's answer.", "8 is one part, not the whole. 2 parts of 8 is 16.",
           ["Is 8 a part or the whole? A part.", "2 equal parts: 8 and 8.", "8 + 8 = 16.", "Circle no. Write 16."],
-          "Frame: “Tiny is wrong. The whole is 16.”", "Show 8 counters in each of 2 boxes.",
-          "Agreeing with Tiny (halving). Response: “Is 8 the part or the whole? Then build up.”", tools=[BM(2, 8, 16)]),
+          "Frame: “Tariq is wrong. The whole is 16.”", "Show 8 counters in each of 2 boxes.",
+          "Agreeing with Tariq (halving). Response: “Is 8 the part or the whole? Then build up.”", tools=[BM(2, 8, 16)]),
         N("In this problem 1/3 of the whole is 2.", "3 equal parts of 2 make 6.",
           ["1/3: 3 boxes.", "Write 2 in each box.", "Count: 2, 4, 6.", "Write 6."], "Frame: “One part is 2, so the whole is 6.”",
           "Use 2 counters in each box of a 3-box mat.", "Writing 5 (2 + 3). Response: “3 is the number of boxes. Each box is 2.”", tools=[BM(3, 2, 6)]),
@@ -289,7 +289,7 @@ _sb(L, {
     "wedo": [
         [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 3, "total": "?", "answer": 6}, {"k": "equalgroups", "groups": 2, "each": 3, "total": 6}, {"k": "sharemat", "total": "?", "groups": 2, "mode": "share"}],
         [{"k": "barmodel", "mode": "equal", "groups": 4, "each": 2, "total": "?", "answer": 8}, {"k": "equalgroups", "groups": 4, "each": 2, "total": 8}, {"k": "sharemat", "total": "?", "groups": 4, "mode": "share"}],
-        [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 8, "total": "?", "answer": 16}, {"k": "barbuilder", "story": "Tiny says: “1/2 of ___ = 8, so the whole is 4.” Is Tiny right? Circle Yes or No.", "target": {"mode": "equal", "groups": 2, "each": 8, "total": "?", "answer": 16}}, {"k": "equalgroups", "groups": 2, "each": 8, "total": 16}],
+        [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 8, "total": "?", "answer": 16}, {"k": "barbuilder", "story": "Tariq says: “1/2 of ___ = 8, so the whole is 4.” Is Tariq right? Circle Yes or No.", "target": {"mode": "equal", "groups": 2, "each": 8, "total": "?", "answer": 16}}, {"k": "equalgroups", "groups": 2, "each": 8, "total": 16}],
         [{"k": "barmodel", "mode": "equal", "groups": 3, "each": 2, "total": "?", "answer": 6}, {"k": "barbuilder", "story": "1/3 of the whole is 2. Write 2 in each part. Find the whole.", "target": {"mode": "equal", "groups": 3, "each": 2, "total": "?", "answer": 6}}, {"k": "equalgroups", "groups": 3, "each": 2, "total": 6}],
     ],
     "youdo": [
@@ -369,7 +369,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'barmodel', 'mode': 'equal', 'groups': 2, 'each': 3, 'total': '?', 'answer': 6}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'barmodel', 'mode': 'equal', 'groups': 4, 'each': 2, 'total': '?', 'answer': 8}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. a half of 16 = 8. The whole is 16.', tool={'k': 'barmodel', 'mode': 'equal', 'groups': 2, 'each': 8, 'total': '?', 'answer': 16}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tariq right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. a half of 16 = 8. The whole is 16.', tool={'k': 'barmodel', 'mode': 'equal', 'groups': 2, 'each': 8, 'total': '?', 'answer': 16}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'barmodel', 'mode': 'equal', 'groups': 3, 'each': 2, 'total': '?', 'answer': 6}),
     ],
     "youdo": [

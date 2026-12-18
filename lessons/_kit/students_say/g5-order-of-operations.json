@@ -14,7 +14,7 @@
   "40af1177ee": "Same numbers. / The *order* changes / the answer. | 8 − 2 × 3 = [2]. / (8 − 2) × 3 = [18].",
   "77e8860bd2": "*Brackets* come first. | 2 + 1 = [3]. / 3 × 3 = [9].",
   "ef6f30b802": "÷ has *greater priority* / than −. | 12 ÷ 4 = [3]. / 20 − 3 = [17].",
-  "0546b80368": "× has *priority*. | 6 × 2 = 12. / 10 + 12 = [22], not 32. / Tiny is [not right].",
+  "9df31d152f": "× has *priority*. | 6 × 2 = 12. / 10 + 12 = [22], not 32. / Lulwa is [not right].",
   "e5955c30c8": "+ and − are / on the *same level*. / I go left to right. | 10 − 3 = [7]. / 7 + 4 = [11].",
   "ac49e642fe": "× has *greater priority* / than +. | 3 × 5 = [15]. / 4 + 15 = [19].",
   "9ca7c3b588": "*Brackets* change / the order. | [(35 − 27)] ÷ 2 = 4. / [(3 + 2)] × 4 = 20.",

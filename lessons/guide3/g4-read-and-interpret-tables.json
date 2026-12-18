@@ -112,7 +112,7 @@
   {
    "n": 13,
    "say": "In a race, the smallest time wins.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Amal right?",
    "look_for": {
     "right": "False. Rami wins with 8 seconds.",
     "mistake": "Circles True: thinks the biggest number wins."
@@ -211,10 +211,10 @@
   {
    "n": 24,
    "say": "Read the last row carefully.",
-   "ask": "Why is Tiny wrong?",
+   "ask": "Why is Tamim wrong?",
    "look_for": {
     "right": "It could be more: we do not know the exact number.",
-    "mistake": "Agrees with Tiny: reads the last row as exactly 5."
+    "mistake": "Agrees with Tamim: reads the last row as exactly 5."
    }
   },
   {

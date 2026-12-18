@@ -54,7 +54,7 @@ L = dict(
         dict(prompt="Find the number with a 6 in the thousands place. Circle.", work=choices(["16,520", "61,520", "15,620", "15,260"]),
              a="16,520"),
         dict(prompt="Write the number the arrow points to.", svg=nline(60000, 65000, 1000, at=62000), work=fr(bx("62,000")), a="62,000"),
-        dict(prompt="Tiny says: “40,020 is 4,020.” Circle True or False.", work=TF + fr(f"40,020 = {bx(6)} + 20"),
+        dict(prompt="Tariq says: “40,020 is 4,020.” Circle True or False.", work=TF + fr(f"40,020 = {bx(6)} + 20"),
              a="False. 40,020 = 40,000 + 20: the 0s hold the thousands and hundreds."),
     ],
     youdo=[
@@ -142,8 +142,8 @@ NOTES = {
         N("In this problem we read a number line.", "60,000 to 65,000 has 5 jumps, so each mark is 1,000. The arrow is 2 marks on: 62,000.",
           ["Read the ends.", "Each mark: 1,000.", "Count: 61,000, 62,000."], "Frame: “Each mark is worth ___.”", "Count the jumps with a finger.",
           "Writing 60,002. Response: “What is each mark worth?”", tools=[NL_T(60000, 65000, 1000)]),
-        N("In this problem we check Tiny.", "4,020 is 4 thousands and 2 tens. 40,020 is 4 ten thousands and 2 tens: the 0s hold the thousands and hundreds.",
-          ["Build 40,020.", "Build 4,020.", "Compare.", "Circle False."], "Frame: “Tiny forgot the ___.”", "Two charts side by side.",
+        N("In this problem we check Tariq.", "4,020 is 4 thousands and 2 tens. 40,020 is 4 ten thousands and 2 tens: the 0s hold the thousands and hundreds.",
+          ["Build 40,020.", "Build 4,020.", "Compare.", "Circle False."], "Frame: “Tariq forgot the ___.”", "Two charts side by side.",
           "Circling True. Response: “Is the 4 worth 40,000 or 4,000?”", tools=[PVT(40020, C5)]),
     ],
     "youdo": [
@@ -405,7 +405,7 @@ fill_teacher(L, {
                ("“Cover the 0. What number is left?”", "Reteach the prerequisite: the 0 placeholder. Build 2,050 with no hundreds counters.")],
     "ido": [(None, _R), ("“3 more tens. 3 more hundreds. Which places change?”", _X)],
     "wedo": [(None, None), ("“Which place is the 5 in? What is it worth?”", _V), ("“Count 4 places from the right. Is it a 6?”", _V),
-             ("“What is each mark worth? Count in 1,000s.”", _N), ("“Is Tiny right? Build 40,020.”", "Reteach the prerequisite: the 0 placeholder. Build 4,020 and 40,020 side by side.")],
+             ("“What is each mark worth? Count in 1,000s.”", _N), ("“Is Tariq right? Build 40,020.”", "Reteach the prerequisite: the 0 placeholder. Build 4,020 and 40,020 side by side.")],
     "youdo": [(None, _R), (None, None), (None, None), (None, _V), (None, _V), (None, _V),
               (None, "Reteach the prerequisite: read a number in 2 parts. Say 41, then thousand, then 206."), (None, _N), (None, _X),
               (None, "Reteach the prerequisite: the 0 placeholder. Build 30,500 and 3,500 side by side.")],

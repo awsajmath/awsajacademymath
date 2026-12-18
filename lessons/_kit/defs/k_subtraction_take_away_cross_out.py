@@ -54,9 +54,9 @@ L = dict(
         dict(prompt="6 children on the bus. 2 get off. Complete the sentence.", svg=take_row(6, 2, "child"),
              work=NOW, a="Now there are 4. (First there were 6. Then 2 were taken away.)",
              notes="The crossed-out children got off the bus. Count the children still on: 4."),
-        dict(prompt="7 cars. 2 drive away. Tiny says now there are 9. Circle True or False.", svg=take_row(7, 2, "car"),
+        dict(prompt="7 cars. 2 drive away. Laith says now there are 9. Circle True or False.", svg=take_row(7, 2, "car"),
              work=TF, a="False. Now there are 5.",
-             notes="Tiny counted on. Take away means fewer. Count only the cars left: 5."),
+             notes="Laith counted on. Take away means fewer. Count only the cars left: 5."),
         dict(prompt="8 counters. 3 are taken away. Complete the sentence.", svg=tfn(8, take=3, cell=52),
              work=NOW, a="Now there are 5. (First there were 8. Then 3 were taken away.)",
              notes="The crossed-out counters are gone. Count the counters left: 5."),
@@ -108,7 +108,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Count the whole set.</li><li>Take away a part with real counters: “in my hand”.</li><li>Count how many are left.</li><li>Say First, Then, Now together.</li><li>On a picture: cross out the part that goes, one at a time.</li><li>Count only the ones not crossed out.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts the crossed-out ones:</b> “Those are taken away. Count only the ones left.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A takes some counters away. Partner B says “First there were ___. Then ___ were taken away. Now there are ___.” Swap.</p>
-<h4>Watch for</h4><ul><li><b>Gives the whole (7) as the answer:</b> cover the crossed ones with a hand: “How many now?”</li><li><b>Counts on (Tiny's 9):</b> “Take away means fewer. Is 9 more or fewer than 7?”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Gives the whole (7) as the answer:</b> cover the crossed ones with a hand: “How many now?”</li><li><b>Counts on (Laith's 9):</b> “Take away means fewer. Is 9 more or fewer than 7?”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters and ten frames on the tables. Read each question aloud.</p>
 <h4>Skip if overloaded</h4><p>Protect: cross out, count what is left, say First, Then, Now. Leave the ★★★ reasoning problems until crossing out is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>6 cookies, cross out 4: 2 left. Shows: crosses out and counts what is left.</li><li>First 5, then 3 taken away: now 2. Shows: uses the First, Then, Now stem.</li></ul>
@@ -172,12 +172,12 @@ for p, g in zip(L["wedo"], [
         point="Getting off the bus is taking away. The children still on the bus are left.", say="“First there were 6. Then 2 got off. How many are still on?”",
         ell="Act it out: 6 students sit on chairs, 2 stand up and walk away.", tier2="Use 6 counters on a drawn bus; move 2 off.",
         watch="Counting the 2 that got off. Response: “They got off. Are they still on the bus?”"),
-    _gd(intro="In this problem 7 cars. 2 drive away. Tiny says 9.",
+    _gd(intro="In this problem 7 cars. 2 drive away. Laith says 9.",
         steps=["Count all the cars: 7.", "2 drive away: are there more or fewer now? Fewer.", "Count the cars left: 5.", "Circle False. Say: “Now there are 5.”"],
         tools=[OB("car", 7), CT(7)],
         point="Take away makes fewer: the answer is less than 7, so 9 cannot be right.", say="“Take away means fewer. Is 9 more or fewer than 7?”", student="“False. Now there are 5.”",
-        ell="Thumbs down for false. Frame: “Tiny is wrong. Now there are ___.”", tier2="Forced choice: “Are there 9 or 5 cars left?”",
-        watch="Agreeing with Tiny. Response: “Did cars come or go? Count the cars left.”"),
+        ell="Thumbs down for false. Frame: “Laith is wrong. Now there are ___.”", tier2="Forced choice: “Are there 9 or 5 cars left?”",
+        watch="Agreeing with Laith. Response: “Did cars come or go? Count the cars left.”"),
     _gd(intro="In this problem a ten frame has 8 counters. 3 are taken away.",
         steps=["Count all the counters: 8.", "Find the 3 crossed out.", "Count the counters left: 5.", "Count how many are left."],
         tools=[TFK(8), CT(8)],
@@ -451,7 +451,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): Now there are 4. (First there were 6. Then 2 were taken away.)', tool={'k': 'counters', 'n': 6, 'rows': 6}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Now there are 5.', tool={'k': 'objects', 'items': [{'kind': 'car', 'n': 7}]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Laith right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. Now there are 5.', tool={'k': 'objects', 'items': [{'kind': 'car', 'n': 7}]}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): Now there are 5. (First there were 8. Then 3 were taken away.)', tool={'k': 'tenframe', 'count': 8}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): Now there are 6. (First there were 10. Then 4 were taken away.)', tool={'k': 'tenframe', 'count': 10}),
     ],

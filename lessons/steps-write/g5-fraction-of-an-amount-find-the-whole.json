@@ -80,14 +80,14 @@
   "answer": "There are 500 people in the town."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that the number is 18?",
+  "goal": "We decide: is Dawood right that the number is 18?",
   "steps": [
    "Draw a bar in 4 equal parts. 3 parts are 24.",
    "Find 1 part: 24 ÷ 3 = 8.",
    "All 4 parts: 4 × 8 = 32.",
    "So circle Disagree. The number is 32."
   ],
-  "why": "24 is only 3 parts, so the whole must be more than 24. Tiny found 3/4 of 24.",
+  "why": "24 is only 3 parts, so the whole must be more than 24. Dawood found 3/4 of 24.",
   "say": [
    "3 parts are 24.",
    "1 part is 8.",

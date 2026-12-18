@@ -11,7 +11,7 @@
   "29e516c964": "Point: student points to the ones column, then tens, then hundreds, before any adding.",
   "e8dbb7bc00": "Fewer: do the ones only (2 + 7). Then the tens (1 + 4) when ready.",
   "cb96fed2c1": "Smaller: 51 + 13 first (ones, then tens). Then 351 + 213.",
-  "68f562142d": "Prerequisite first: say 32 is 3 tens and 2 ones. Then ask, where does the 2 go?",
+  "1eda19b438": "Prerequisite first: say 32 is 3 tens and 2 ones. Then ask, where does the 2 go?",
   "d122a126de": "Prerequisite first: 0 + 0 = 0. Then 206 + 503, ones first.",
   "44257148c2": "Partly done: 314 + 121 = 435 is filled in. Student does 121 + 420.",
   "ef6fe4f7e8": "Give the fact: 2 + 3 = 5 is written. Student finds the hundreds digit: ? + 3 = 9.",

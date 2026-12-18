@@ -61,7 +61,7 @@ L = dict(
     wedo=[
         dict(prompt="How many children visited the museum in February?", svg=MUSEUM(), work=fr("{B} children"), a="1,000"),
         dict(prompt="Find the difference between adults and children in March.", svg=MUSEUM(), work=fr("{B} visitors"), a="200 (700 − 500)"),
-        dict(prompt="Tiny says: “Each line on the museum scale is worth 1.” Circle True or False.", svg=None, work=TF,
+        dict(prompt="Ahmed says: “Each line on the museum scale is worth 1.” Circle True or False.", svg=None, work=TF,
              a="False. The labeled lines go up in 200s; the light lines are worth 100."),
         dict(wide=True, prompt="Draw the Class B bars. Class B: Blue 6, Yellow 9, Green 10, Red 7.",
              svg=dbar(["Blue", "Yellow", "Green", "Red"], [8, 5, 13, 12], [None] * 4, 2, 14, key=("Class A", "Class B"), ph=230, fs=22, cw=120, ylab="Votes"),
@@ -147,7 +147,7 @@ attach(L, {
           "Frame: “Each line is worth 200.”", "Count the scale aloud: 0, 200, 400 ...", "Writing 10. Response: “Read the scale numbers.”", tools=[{"k": "barchart", "cats": ["Jan", "Feb", "Mar", "Apr"], "vals": [600, 800, 700, 900], "step": 200, "max": 1000, "vals2": [400, 1000, 500, 600], "series": ["Adults", "Children"], "axis": "Visitors"}] + TOOLS[1:] + [NL(0, 1000, 100)]),
         N("In this problem we find a difference.", "March: adults 700, children 500; difference 700 − 500 = 200.", ["Read both March bars.", "Subtract: 700 − 500.", "Write 200."],
           "Frame: “The difference between 700 and 500 is 200.”", "Ruler across each bar.", "Writing 1,200. Response: “Difference: subtract.”", tools=[{"k": "barchart", "cats": ["Jan", "Feb", "Mar", "Apr"], "vals": [600, 800, 700, 900], "step": 200, "max": 1000, "vals2": [400, 1000, 500, 600], "series": ["Adults", "Children"], "axis": "Visitors"}] + TOOLS[1:]),
-        N("In this problem we check Tiny.", "The lines are worth 100 (light) and 200 (labeled), not 1.", ["Read the scale numbers.", "They go up in 200s.", "Circle False."], "Frame: “Each labeled line is worth 200.”",
+        N("In this problem we check Ahmed.", "The lines are worth 100 (light) and 200 (labeled), not 1.", ["Read the scale numbers.", "They go up in 200s.", "Circle False."], "Frame: “Each labeled line is worth 200.”",
           "Count the scale aloud.", "Circling True. Response: “Look at the numbers on the scale.”", tools=[NL(0, 1000, 100)]),
         N("In this problem we draw bars.", "Each bar goes up to its number; 9 and 7 are on the light halfway marks because the scale is in 2s.", ["Find 6 on the scale.", "Draw the bar beside the Class A bar.", "Do 9, 10 and 7."],
           "Frame: “The Class B bar for ___ goes up to ___.”", "Use a ruler; mark the top first, then shade.", "Drawing 9 at the line labeled 8. Response: “9 is halfway between 8 and 10.”", tools=[{"k": "barchart", "cats": ["Blue", "Yellow", "Green", "Red"], "vals": [8, 5, 13, 12], "step": 2, "max": 14, "vals2": [0, 0, 0, 0], "series": ["Class A", "Class B"], "axis": "Votes"}] + TOOLS[1:]),

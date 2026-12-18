@@ -11,7 +11,7 @@
   {"n": 9, "say": "Let's compare a minute and an hour.", "ask": "Which one is the longer time?", "look_for": {"right": "1 hour", "mistake": "Circles 1 minute: thinks both are the same because of 1."}},
   {"n": 10, "say": "Let's find the unit for sleep.", "ask": "Does sleep take seconds, minutes or hours?", "look_for": {"right": "hours", "mistake": "Circles minutes: thinks of a short nap, not a night."}},
   {"n": 11, "say": "Let's find the unit for brushing teeth.", "ask": "Does brushing teeth take seconds, minutes or hours?", "look_for": {"right": "minutes", "mistake": "Circles seconds: thinks brushing is as quick as a clap."}},
-  {"n": 12, "say": "Let's check Tiny’s idea.", "ask": "Is Tiny right?", "look_for": {"right": "False", "mistake": "Circles True: mixes up which unit is longer."}},
+  {"n": 12, "say": "Let's check Asma’s idea.", "ask": "Is Asma right?", "look_for": {"right": "False", "mistake": "Circles True: mixes up which unit is longer."}},
   {"n": 13, "say": "Let's find the faster child.", "ask": "Who was faster?", "look_for": {"right": "Ali (9 seconds is less time)", "mistake": "Circles Sara: thinks the bigger number is faster."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "seconds", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "hours", "mistake": "Guesses without looking at the picture."}},

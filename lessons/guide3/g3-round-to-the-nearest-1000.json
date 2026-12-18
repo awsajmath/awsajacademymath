@@ -13,7 +13,7 @@
   {"n": 11, "say": "7,800 is between 7,000 and 8,000.", "ask": "Which thousand is closer?", "look_for": {"right": "8,000 (200 to 8,000, 800 to 7,000)", "mistake": "Writes 7,000: keeps the thousands digit."}},
   {"n": 12, "say": "This is 1,602; let's look at the hundreds.", "ask": "How many hundreds are there?", "look_for": {"right": "2,000 (6 hundreds: the next thousand)", "mistake": "Writes 1,000: sees no tens and rounds down."}},
   {"n": 13, "say": "Find the 2 thousands each number is between.", "ask": "Does 3,300 round to 4,000?", "look_for": {"right": "3,850 and 4,230", "mistake": "Circles 4,800: sees 4 thousands and does not look at the 8 hundreds."}},
-  {"n": 14, "say": "Tiny says 6,432 rounds to 5,000.", "ask": "Is Tiny correct?", "look_for": {"right": "No: 6,432 is between 6,000 and 7,000; it rounds to 6,000.", "mistake": "Says yes: goes to the thousand below 6,000."}},
+  {"n": 14, "say": "Rania says 6,432 rounds to 5,000.", "ask": "Is Rania correct?", "look_for": {"right": "No: 6,432 is between 6,000 and 7,000; it rounds to 6,000.", "mistake": "Says yes: goes to the thousand below 6,000."}},
   {"n": 15, "say": "In this problem we round 2,700.", "ask": "Which is nearer?", "look_for": {"right": "3,000", "mistake": "Writes 2,000."}},
   {"n": 16, "say": "In this problem we round 3 numbers.", "ask": "What do you do first?", "look_for": {"right": "4,000 · 2,000 · 5,000", "mistake": "Writes 3,000 for 3,500."}},
   {"n": 17, "say": "In this problem we find the missing hundreds digit.", "ask": "Circle the digits that can be ?", "look_for": {"right": "5, 6, 7, 8 or 9", "mistake": "Circles only 5."}},

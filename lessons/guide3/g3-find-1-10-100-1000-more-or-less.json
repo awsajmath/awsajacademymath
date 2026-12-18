@@ -12,7 +12,7 @@
   {"n": 10, "say": "Find 1 more than 1,239.", "ask": "What do 10 ones make?", "look_for": {"right": "1,240 (10 ones make 1 ten)", "mistake": "Writes 1,2310: puts 10 in the ones and does not exchange."}},
   {"n": 11, "say": "1,302 has no tens, so we exchange first.", "ask": "What do we exchange to get tens?", "look_for": {"right": "1,292 (exchange 1 hundred for 10 tens)", "mistake": "Takes 1 from the ones and writes 1,301."}},
   {"n": 12, "say": "Each heading changes one place.", "ask": "Which boxes are less and which are more?", "look_for": {"right": "3,467, 3,557, 3,567, 3,577, 3,667", "mistake": "Mixes up the more and less boxes."}},
-  {"n": 13, "say": "Tiny says 3,562 is 1,000 more than 4,562.", "ask": "Is the missing number bigger or smaller?", "look_for": {"right": "No, the missing number is 1,000 less: 2,562.", "mistake": "Agrees with Tiny: adds instead of subtracting."}},
+  {"n": 13, "say": "Wafa says 3,562 is 1,000 more than 4,562.", "ask": "Is the missing number bigger or smaller?", "look_for": {"right": "No, the missing number is 1,000 less: 2,562.", "mistake": "Agrees with Wafa: adds instead of subtracting."}},
   {"n": 14, "say": "In this problem we read the number.", "ask": "What number is shown?", "look_for": {"right": "2,436 · 2,536", "mistake": "Changing the thousands (3,436)."}},
   {"n": 15, "say": "In this problem we read the number.", "ask": "What number is shown?", "look_for": {"right": "3,251 · 3,241", "mistake": "Takes away from the ones (3,250)."}},
   {"n": 16, "say": "In this problem we find 1,000 more and 1,000 less than 4,523.", "ask": "What do you do first?", "look_for": {"right": "5,523 · 3,523", "mistake": "Changing the hundreds (4,623)."}},

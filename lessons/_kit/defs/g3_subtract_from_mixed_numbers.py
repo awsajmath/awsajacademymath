@@ -37,7 +37,7 @@ L = dict(
              notes="SAY: 'Am I taking wholes or a fraction? Wholes.' Cross out 2 whole bars. 'The fraction does not change: still 3/4.' Write 1 3/4. Students say: 'I subtract the whole number; the fraction stays the same.'"),
         dict(prompt="Take away a fraction: 1 9/10 − 3/10.", svg=pic(mb(10, 1, 9, xp=3), E(M(1, 9, 10), MINUS, (3, 10), "=", M(None, None, 10))), work="", a="1 6/10",
              notes="SAY: 'Now I take a fraction. Cross out 3 tenths. The whole stays: 1.' Write 1 6/10. Watch for 6/10 (dropping the whole)."),
-        dict(prompt="Tiny says 1 1/4 − 3/4 is not possible. Break a whole to show it is.", svg=pic(mb(4, 1, 1, xp=3), E(M(1, 1, 4), MINUS, (3, 4), "=", (None, None))), work="", a="2/4",
+        dict(prompt="Esraa says 1 1/4 − 3/4 is not possible. Break a whole to show it is.", svg=pic(mb(4, 1, 1, xp=3), E(M(1, 1, 4), MINUS, (3, 4), "=", (None, None))), work="", a="2/4",
              notes="THINK ALOUD: 'Only 1 quarter. I need 3. There aren't enough parts, so I break one whole into 4 quarters. Now there are 5 quarters.' Cross out 3: 2/4 left. SAY: 'It IS possible: 2/4.'"),
     ],
     wedo=[
@@ -87,14 +87,14 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“Are you subtracting a whole, or a fraction?”</li><li>“If a whole is taken, does the fraction change?” (No.)</li><li>“Are there enough parts? If not, break a whole into parts.”</li><li>“How can you partition the fraction to count back to the whole?”</li></ul>
 <h4>Routine</h4><p>Read it, model it with bars, say the case (whole or fraction?), solve, justify.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Subtract a whole: the fraction stays.</li><li>Subtract a small fraction: the whole stays.</li><li>Fraction too big: exchange one whole, then subtract.</li></ol>
-<h4>Watch for</h4><ul><li><b>“1 1/4 − 3/4 is impossible” (Tiny):</b> “Break 1 whole into quarters: now there are 5/4.”</li><li><b>1 9/10 − 3/10 = 6/10:</b> “The whole stays: 1 6/10.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>“1 1/4 − 3/4 is impossible” (Esraa):</b> “Break 1 whole into quarters: now there are 5/4.”</li><li><b>1 9/10 − 3/10 = 6/10:</b> “The whole stays: 1 6/10.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says “whole” or “fraction”; partner B crosses out; swap.</p>
 <h4>Watch for</h4><ul><li><b>2 1/6 − 4/6 = 1:</b> “Take 1/6, then 3/6 more from a broken whole: 1 3/6.”</li><li><b>One big jump on the number line:</b> partition to the whole first.</li></ul>
 <h4>If stuck</h4><p>Teach the three cases separately; simpler denominators first.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep fraction strips (one per whole) on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: subtract a whole (fraction stays), then a fraction (whole stays). Leave across-a-whole and the ★★★ number line methods until the two simple cases are secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>4 5/6 − 3 = 1 5/6 and 4 5/6 − 3/6 = 4 2/6. Shows: whole versus fraction, what stays.</li><li>2 3/5 − 4/5 = 1 4/5. Shows: subtracting across a whole.</li></ul>
-<h4>Show call</h4><p>Tiny's slip: “1 2/5 − 4/5 is not possible.” “Do you agree? Prove it with a bar model.” (3/5.)</p>""",
+<h4>Show call</h4><p>Esraa's slip: “1 2/5 − 4/5 is not possible.” “Do you agree? Prove it with a bar model.” (3/5.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I subtract the whole number; the fraction stays the same.” · “There aren't enough parts, so I break one whole.”</p><h4>Support</h4><p>Fraction strips and a number line.</p>""",
 }
@@ -238,7 +238,7 @@ upgrade(L, warm4=[
     "ido": [
         dict(intro="In this problem we take 2 wholes from 3 3/4.", steps=["Am I taking wholes or a fraction? Wholes.", "Cross out 2 whole bars.", "The fraction stays 3/4.", "Write 1 3/4."], tools=[MX(3, 3, 4), FB(4, 15, 4)]),
         dict(intro="In this problem we take 3/10 from 1 9/10.", steps=["Taking a fraction.", "Cross out 3 tenths.", "The whole stays 1.", "Write 1 6/10."], tools=[MX(1, 9, 10), FB(10, 19, 2)]),
-        dict(intro="In this problem we check Tiny: 1 1/4 − 3/4.", steps=["Only 1 quarter. We need 3.", "Break 1 whole into 4 quarters: 5 quarters.", "Cross out 3: 2 quarters left.", "Write 2/4."], tools=[MX(1, 1, 4), FB(4, 5, 2)]),
+        dict(intro="In this problem we check Esraa: 1 1/4 − 3/4.", steps=["Only 1 quarter. We need 3.", "Break 1 whole into 4 quarters: 5 quarters.", "Cross out 3: 2 quarters left.", "Write 2/4."], tools=[MX(1, 1, 4), FB(4, 5, 2)]),
     ],
     "wedo": [
         dict(intro="In this problem we take 1 whole from 2 2/5.", steps=["Taking a whole.", "Cross out 1 bar.", "Write 1 2/5."], tools=[MX(2, 2, 5)]),

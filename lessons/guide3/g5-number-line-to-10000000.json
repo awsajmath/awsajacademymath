@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Let's find halfway between 3,000,000 and 4,000,000.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Amna right?",
    "look_for": {
     "right": "False. 3,500,000",
     "mistake": "Says true: thinks halfway adds 50,000, not 500,000."
@@ -265,7 +265,7 @@
   {
    "n": 30,
    "say": "Let's find halfway between 3,000,000 and 4,000,000.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Amna right?",
    "look_for": {
     "right": "False. 3,500,000",
     "mistake": "Says true: thinks halfway adds 50,000, not 500,000."

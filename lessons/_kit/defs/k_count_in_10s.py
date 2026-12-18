@@ -54,7 +54,7 @@ L = dict(
              notes="Choral: '0, 10, 20 ...' Partners: A points to each box, B says the ten. ASK: 'Each step is 1 more ten.'"),
         dict(prompt="Count back in 10s.", svg=trk([40, 30, None, None, 0], cell=64, h=58, fs=28), a="20, 10",
              notes="ASK: 'Forwards or backwards?' (back). Take 1 ten away each time: 40, 30, 20, 10, 0. Zero is the end."),
-        dict(prompt="Tiny counts back in 10s from 50. Which numbers will Tiny say? Circle them.", work=choices([12, 40, 30, 28, 20, 45, 10, 0]),
+        dict(prompt="Ebtisam counts back in 10s from 50. Which numbers will Ebtisam say? Circle them.", work=choices([12, 40, 30, 28, 20, 45, 10, 0]),
              a="40, 30, 20, 10, 0",
              notes="SAY together: '50, 40, 30, 20, 10, 0.' Tick each one you say. ASK: 'Did we say 45? No. Counting in 10s, the ones digit stays 0.'"),
         dict(prompt="Khadija counts in 10s from 10. Which numbers does Khadija say?", svg=hwin(1, rows=5, cols=10, shade=(10, 20, 30, 40, 50), cell=40, fs=18),
@@ -70,7 +70,7 @@ L = dict(
         dict(stars=2, prompt="How many?", svg=tfn(50, cell=24, per=3), work=fr("5 groups of 10 are equal to {B}."), a="50"),
         dict(stars=3, prompt="Tariq has these bags of balloons. Tariq needs 40 balloons. Does Tariq have enough?", svg=packs10(5, s=44),
              work=yes_no() + fr("Tariq has {B} balloons."), a="Yes. 10, 20, 30, 40, 50. Tariq has 50."),
-        dict(stars=3, prompt="Tiny says: “There are 3 full ten frames, so there are 3 counters.” Is Tiny right?", svg=tfn(30, cell=26, per=2),
+        dict(stars=3, prompt="Dawood says: “There are 3 full ten frames, so there are 3 counters.” Is Dawood right?", svg=tfn(30, cell=26, per=2),
              work=yes_no() + fr("There are {B} counters."), a="No. Each frame is 10: 30 counters."),
     ],
     exit=[
@@ -97,9 +97,9 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Fill a ten frame: one full frame is 10.</li><li>Add frames or groups one at a time: 10, 20, 30.</li><li>Say “___ groups of 10 are equal to ___.”</li><li>Move to the track, then count back.</li></ol>
 <h4>Watch for</h4><ul><li><b>Says 4, not 40:</b> “Each frame is 10. 10, 20, 30, 40.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A points to each box or frame, B says the ten. Swap and count back.</p>
-<h4>Watch for</h4><ul><li><b>Picks 45 or 28 for Tiny:</b> “Counting in 10s, the ones digit stays the same.”</li><li><b>13 for 30:</b> stretch the ending: “thir-TY.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Picks 45 or 28 for Ebtisam:</b> “Counting in 10s, the ones digit stays the same.”</li><li><b>13 for 30:</b> stretch the ending: “thir-TY.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep ten frames and a tens track on the tables. Read each question aloud.</p>
-<h4>Skip if overloaded</h4><p>Protect: full frames and groups, then the tracks. Leave Tariq's balloons and Tiny until counting to 50 is fluent.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: full frames and groups, then the tracks. Leave Tariq's balloons and Dawood until counting to 50 is fluent.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>50, 40, 30, 20, 10. Shows: counts back in 10s.</li><li>Saad: 6, 16, 26, 36, 46. Yes, Saad says 26. Shows: sees the pattern, not just reciting.</li></ul>
 <h4>Show call</h4><p>“4 groups of 10 is equal to 40. True or false?” (True: 10, 20, 30, 40.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: warm-up (one side) and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -133,7 +133,7 @@ for p, g in zip(L["wedo"], [
         ell="Choral first, then partners.", tier2="Put a full ten frame on each box.", watch="Writing 11 and 12. Response: “We count in 10s, not 1s.”"),
     _gd(point="Count back in 10s: take 1 ten away.", say="“Forwards or backwards?”", student="“40, 30, 20, 10, 0.”",
         ell="Point down or left for “backwards”.", tier2="Take away 1 full frame each time.", watch="Writing 29 (back 1). Response: “Take away a whole ten.”"),
-    _gd(point="Counting in 10s from 50, the ones digit stays 0.", say="“Did we say 45?”", student="“Tiny says 40, 30, 20, 10, 0.”",
+    _gd(point="Counting in 10s from 50, the ones digit stays 0.", say="“Did we say 45?”", student="“Ebtisam says 40, 30, 20, 10, 0.”",
         ell="Teach “circle” with a finger loop.", tier2="Say the count first, then look for each number.", watch="Circling 45 or 28. Response: “Say the count. Did you say it?”"),
     _gd(point="On the grid, 10 more is 1 step down.", say="“What stays the same?”", student="“Each number ends in 0.”",
         ell="Teach “column”: run your finger down.", tier2="Cover the grid except the yellow column.", watch="Moving right (11, 12). Response: “Go down, not across.”"),
@@ -159,9 +159,9 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★★ Count in 10s to answer a question.", ell="Teach “enough”: “as many as you need, or more.”", tier2="Use 5 real bags of 10.",
         steps=["Count the bags in 10s: 10, 20, 30, 40, 50.", "Tariq has 50.", "50 is more than 40, so yes."], tell="“Count first, then compare with 40.”",
         watch="Saying no (5 bags is less than 40). Response: “Each bag is 10. Count in 10s.”", reveals="Uses counting in 10s to compare. Skip if overloaded."),
-    _gd(point="★★★ Spot the mistake: frames are tens.", ell="Thumbs up for right, thumbs down for wrong. Frame: “Tiny is wrong. There are 30.”",
+    _gd(point="★★★ Spot the mistake: frames are tens.", ell="Thumbs up for right, thumbs down for wrong. Frame: “Dawood is wrong. There are 30.”",
         tier2="Count one frame in 1s to show it is 10.", steps=["Count the frames: 3.", "Each frame is 10.", "10, 20, 30.", "Circle No, write 30."],
-        tell="“Tiny counted the frames, not the counters.”", watch="Agreeing with Tiny. Response: “How many counters in one frame?”", reveals="Unitizes a ten. Skip if overloaded."),
+        tell="“Dawood counted the frames, not the counters.”", watch="Agreeing with Dawood. Response: “How many counters in one frame?”", reveals="Unitizes a ten. Skip if overloaded."),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Count back in 10s on a track.", reveals="30, 20. Students who write 49, 48 need tomorrow's pre-teach.", ell="Read the question aloud.",
@@ -198,10 +198,10 @@ add_intros(L,
     prereq=["In this problem we count a full ten frame.", "In this problem we find fifty.", "In this problem we count in 10s."],
     ido=["In this problem we count the bead string in 10s.", "In this problem we count full ten frames.", "In this problem we count rows of 10."],
     wedo=["In this problem we count in 10s on a track.", "In this problem we count back in 10s.",
-          "In this problem we circle the numbers Tiny says.", "In this problem we count in 10s on the hundred square."],
+          "In this problem we circle the numbers Ebtisam says.", "In this problem we count in 10s on the hundred square."],
     youdo=["In this problem we count trays of 10 muffins.", "In this problem we count groups of 10 apples.", "In this problem we count full ten frames.",
            "In this problem we count in 10s on a track.", "In this problem we count back in 10s.", "In this problem we choose what comes next.",
-           "In this problem we check if Tariq has enough balloons.", "In this problem we check Tiny's idea."],
+           "In this problem we check if Tariq has enough balloons.", "In this problem we check Dawood's idea."],
     exit=["In this problem we count back in 10s.", "In this problem we count in 10s from 6."])
 TF = lambda n: {"k": "tenframe", "count": 10, "frames": n}
 HS = lambda sh: {"k": "hundred", "window": [1, 50], "shade": sh}
@@ -418,7 +418,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='say', prompt='Say the numbers.', frame='20, ___', correct_when='Says it (or points while the adult says it): 20, 30', tool={'k': 'hundred', 'window': [1, 50], 'shade': [10, 20, 30, 40, 50]}),
         dict(mode='say', prompt='Count out loud.', frame='20, ___', correct_when='Says it (or points while the adult says it): 20, 10', tool={'k': 'hundred', 'window': [1, 50], 'shade': [10, 20, 30, 40]}),
-        dict(mode='tap', card='number', prompt='Point to the numbers Tiny will say.', choices=[12, 40, 30, 28, 20, 45, 10, 0], answers=[40, 30, 20, 10, 0], correct_when='Points to 40, 30, 20, 10, 0', tool={'k': 'hundred', 'window': [1, 50], 'shade': [10, 20, 30, 40, 50]}),
+        dict(mode='tap', card='number', prompt='Point to the numbers Ebtisam will say.', choices=[12, 40, 30, 28, 20, 45, 10, 0], answers=[40, 30, 20, 10, 0], correct_when='Points to 40, 30, 20, 10, 0', tool={'k': 'hundred', 'window': [1, 50], 'shade': [10, 20, 30, 40, 50]}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many muffins with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3 trays. 30 muffins.', tool={'k': 'equalgroups', 'groups': 3, 'each': 10, 'total': '?', 'answer': 30, 'item': 'muffins'}),
@@ -428,7 +428,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Say the answer.', frame='50, 30, ___', correct_when='Says it (or points while the adult says it): 50, 30, 10', tool={'k': 'hundred', 'window': [1, 50], 'shade': [10, 20, 30, 40, 50]}),
         dict(mode='tap', card='number', prompt='Point to the number that comes next.', choices=[40, 50, 60], answer=50, correct_when='Points to or taps 50: 50', tool={'k': 'hundred', 'window': [1, 50], 'shade': [20, 30, 40]}),
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: does Tariq have enough?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): Yes. 10, 20, 30, 40, 50. Tariq has 50.', tool={'k': 'bundles', 'tens': 5, 'ones': 0}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. Each frame is 10: 30 counters.', tool={'k': 'equalgroups', 'groups': 3, 'each': 10, 'total': '?', 'answer': 30, 'item': 'counters'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dawood right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. Each frame is 10: 30 counters.', tool={'k': 'equalgroups', 'groups': 3, 'each': 10, 'total': '?', 'answer': 30, 'item': 'counters'}),
     ],
     "exit": [
         dict(mode='say', prompt='Say the answer.', frame='30, ___', correct_when='Says it (or points while the adult says it): 30, 20', tool={'k': 'hundred', 'window': [1, 50], 'shade': [10, 20, 30, 40, 50]}),

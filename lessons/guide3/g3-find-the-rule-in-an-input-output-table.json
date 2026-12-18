@@ -12,7 +12,7 @@
   {"n": 10, "say": "The rule is subtract 3.", "ask": "What is each input take away 3?", "look_for": {"right": "12, 17", "mistake": "Adds 3 instead of subtracting."}},
   {"n": 11, "say": "Find the rule, then use it on 9.", "ask": "How much more is each output than its input?", "look_for": {"right": "add 10; 19", "mistake": "Writes add 2 for the rule: reads along the output row, 13 to 15."}},
   {"n": 12, "say": "Check add, then check multiply.", "ask": "What is 6 × 3?", "look_for": {"right": "multiply by 3; 18", "mistake": "Writes 15: adds 3 along the output row."}},
-  {"n": 13, "say": "Tiny says the rule is add 2.", "ask": "What is 3 + 2?", "look_for": {"right": "No: 3 + 2 = 5, not 6; the rule is multiply by 2.", "mistake": "Circles Yes after checking only 2 → 4."}},
+  {"n": 13, "say": "Dawood says the rule is add 2.", "ask": "What is 3 + 2?", "look_for": {"right": "No: 3 + 2 = 5, not 6; the rule is multiply by 2.", "mistake": "Circles Yes after checking only 2 → 4."}},
   {"n": 14, "say": "Each table has 4 chairs.", "ask": "How many chairs do 3 tables have?", "look_for": {"right": "12, 16 (multiply by 4)", "mistake": "Writes 9, 10: adds 1 each time."}},
   {"n": 15, "say": "We find an add rule.", "ask": "What do you do first?", "look_for": {"right": "add 2. 6", "mistake": "Writes add 1 (reads the Out row)."}},
   {"n": 16, "say": "We use the rule add 5.", "ask": "What do you do first?", "look_for": {"right": "11, 13", "mistake": "Writes 11, 13 in the wrong cells."}},

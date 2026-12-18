@@ -257,7 +257,7 @@
   "answer": "b) 35,000 rounds to 40,000."
  },
  "youdo-6": {
-  "goal": "We decide: why is Tiny wrong that 24,555 rounds to 30,000?",
+  "goal": "We decide: why is Esraa wrong that 24,555 rounds to 30,000?",
   "steps": [
    "24,555 is between 20,000 and 30,000.",
    "Mark halfway: 25,000. The thousands digit is 4.",

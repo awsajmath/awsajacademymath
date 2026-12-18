@@ -47,7 +47,7 @@ L = dict(
     ido=[
         dict(prompt="What is each interval?", svg=NL(4), work=EACH(), a="1/4 (4 equal parts)"),
         dict(wide=True, prompt="What is each interval?", svg=NL(5), work=EACH(), a="1/5 (5 equal parts)"),
-        dict(prompt="Tiny wants 4 equal parts. How many lines go inside 0 and 1?", svg=NL(4, blank=True, guides=4),
+        dict(prompt="Jaber wants 4 equal parts. How many lines go inside 0 and 1?", svg=NL(4, blank=True, guides=4),
              work=choices(["3 lines", "4 lines", "5 lines"]), a="3 lines"),
     ],
     wedo=[
@@ -89,7 +89,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>interval</b> = the gap between two marks</li><li><b>number line</b> = numbers at points on a line</li><li><b>equal parts</b> = the same size</li></ul>
 <h4>Teacher words</h4><ul><li>“What is an interval? Are all the intervals equal?”</li><li>“Why can we not just count the marks?”</li><li>“To make 5 parts, how many lines do we draw?”</li></ul>
 <h4>Routine</h4><p>Mark 0 and 1, jump the gaps, say “___ equal parts”, write 1/n over each interval.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Quarters: 4 gaps, each 1/4.</li><li>Fifths: 5 gaps, each 1/5.</li><li>Tiny: 4 parts need 3 lines inside.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Quarters: 4 gaps, each 1/4.</li><li>Fifths: 5 gaps, each 1/5.</li><li>Jaber: 4 parts need 3 lines inside.</li></ol>
 <h4>Watch for</h4><ul><li><b>Counts the marks:</b> “Jump each gap. Count the jumps.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A jumps the gaps with a finger, B says “Split into ___ equal parts. Each interval is 1/___.”</p>
 <h4>Watch for</h4><ul><li><b>Writes the fraction on a mark:</b> “The fraction goes over the gap.”</li><li><b>Names unequal parts:</b> “Only equal parts can be quarters.”</li></ul>
@@ -132,7 +132,7 @@ finish(L, {
              say="“How many equal intervals? What is each one worth?”", student="“Each interval is 1/5.”",
              ell="Frame: “Each interval is 1/___.”", tier2="Put a counter in each gap, then count the counters.",
              watch="Writing 1/6. Response: “6 marks, but how many gaps?”", tools=TL(5)),
-        dict(intro="In this problem we check Tiny's plan.", point="4 equal parts need only 3 lines inside: the 0 and the 1 already make the ends.",
+        dict(intro="In this problem we check Jaber's plan.", point="4 equal parts need only 3 lines inside: the 0 and the 1 already make the ends.",
              steps=["Look at the dots: they show where the lines go.", "Count the dots: 3.", "3 lines make 4 parts."],
              say="“To make 4 parts, how many lines do we draw?”", student="“To make 4 parts I draw 3 lines inside.”",
              ell="Frame: “I draw ___ lines.”", tier2="Draw 3 lines on a strip; count the parts: 4.",

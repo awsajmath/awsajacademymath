@@ -56,7 +56,7 @@
    "32,847 is between 32,000 and 33,000.",
    "Mark halfway: 32,500.",
    "Look at the hundreds, not the 2: 8 hundreds is after halfway.",
-   "So 32,847 rounds to 33,000. Tiny is not right."
+   "So 32,847 rounds to 33,000. Ahmed is not right."
   ],
   "why": "32,847 is after 32,500, so it is nearer 33,000. The hundreds digit, 8, tells us.",
   "say": [

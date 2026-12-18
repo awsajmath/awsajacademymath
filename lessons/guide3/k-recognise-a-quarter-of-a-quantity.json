@@ -21,7 +21,7 @@
   {"n": 19, "say": "Show me what you learned today.", "ask": "What is a fourth of 20?", "look_for": {"right": "A fourth of 20 is 5.", "mistake": "Writes 4: counts the groups, not 1 group."}},
   {"n": 20, "say": "Let's look at a bar of 12 in 4 parts.", "ask": "What is a fourth of 12?", "look_for": {"right": "A fourth of 12 is 3.", "mistake": "Writes 12: writes the whole, not 1 part."}},
   {"n": 21, "say": "Now try this one on your own.", "ask": "Are these fourths?", "look_for": {"right": "No. The groups are not equal.", "mistake": "Guesses without looking at the picture."}},
-  {"n": 22, "say": "Tiny says a fourth of 8 is 4.", "ask": "Is Tiny right?", "look_for": {"right": "False. A fourth of 8 is 2. Half of 8 is 4.", "mistake": "Circles True: mixes up half and fourth."}},
+  {"n": 22, "say": "Dawood says a fourth of 8 is 4.", "ask": "Is Dawood right?", "look_for": {"right": "False. A fourth of 8 is 2. Half of 8 is 4.", "mistake": "Circles True: mixes up half and fourth."}},
   {"n": 23, "say": "Let's count each plate.", "ask": "Are these fourths?", "look_for": {"right": "No. The groups are not equal.", "mistake": "Circles Yes: sees 4 groups but does not check equal."}},
   {"n": 24, "say": "Joud says a fourth of 20 is 4.", "ask": "Is Joud right?", "look_for": {"right": "False. A fourth of 20 is 5.", "mistake": "Circles True: counts the 4 parts, not 1 part."}}
  ]}

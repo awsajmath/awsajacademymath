@@ -10,7 +10,7 @@
   "fe2f898548": "I compare / the *tens* first. | 2 tens is greater / than 1 ten. / [20] is greater than 14.",
   "c8e7f0d09a": "I compare / the *tens* first. / If the same, the ones. | 6 tens is greater / than 3 tens. / [63] is greater than 36.",
   "4c5bff71f0": "I compare / the *tens* first. | 6 tens is greater / than 2 tens. / 65 [>] 25.",
-  "6e640a2ebc": "I compare / the *tens* first. / Not the ones. | 8 tens is greater / than 1 ten. / 81 > 18. It is [False].",
+  "49e1ed6df6": "I compare / the *tens* first. / Not the ones. | 8 tens is greater / than 1 ten. / 81 > 18. It is [False].",
   "ee3aee7e3a": "I compare / the *tens* first. | 7 tens is greater / than 3 tens. / 73 [>] 37.",
   "ca1d935d24": "Further along the line / is *greater*. | 41 is after 38. / 41 is [greater than] 38.",
   "697e1a0a29": "I compare / the *tens* first. / If the same, the ones. | 47 [<] 91. / 47 [>] 39. / 47 [>] 45.",
@@ -25,7 +25,7 @@
   "ad8585ded7": "I compare / the *tens* first. | 19 [<] 90. / 8 tens [>] 9 ones. / 30 ones [=] 3 tens.",
   "7deae99c51": "*Between* means / greater than 32 / and less than 35. | I could be / [33] or [34].",
   "d65e2db720": "9 tens is 90. / 9 ones is 9. | 90 > 9. / [9 tens] is greater.",
-  "5c1c6bb1a2": "10 ones make *1 ten*. / 13 ones is / 1 ten and 3 ones. | 2 tens and 13 ones / is [33]. / 33 > 30. It is [False].",
+  "ca5348c63a": "10 ones make *1 ten*. / 13 ones is / 1 ten and 3 ones. | 2 tens and 13 ones / is [33]. / 33 > 30. It is [False].",
   "0f789ee01a": "I work out each side. / Then I *compare*. | 50 [<] 57. / 45 [=] 45. / 30 [>] 26.",
   "ba2b2e3476": "I compare / the *tens* first. / 6 tens is 60. | 48 > [40], for example. / [10] < 15, for example. / 6 tens = [60]."
  }

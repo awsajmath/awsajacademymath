@@ -314,22 +314,22 @@
   "answer": "28 stickers are left."
  },
  "youdo-7": {
-  "goal": "We decide: why is Tiny wrong that 8 × 6 = 46? We use 4 × 6.",
+  "goal": "We decide: why is Nasser wrong that 8 × 6 = 46? We use 4 × 6.",
   "steps": [
    "Count in 6s, 4 times: 6, 12, 18, 24.",
    "4 × 6 = 24.",
    "8 × 6 is double 4 × 6.",
    "Double 24 is 48.",
-   "So 4 × 6 = 24 and 8 × 6 = 48, not 46. Tiny is wrong."
+   "So 4 × 6 = 24 and 8 × 6 = 48, not 46. Nasser is wrong."
   ],
   "why": "Double 24 is 48, so 8 × 6 cannot be 46.",
   "say": [
    "4 × 6 = 24.",
    "Double 24 is 48.",
    "8 × 6 = 48, not 46.",
-   "Tiny is wrong."
+   "Nasser is wrong."
   ],
-  "answer": "Tiny is wrong, because 8 × 6 = 48, not 46."
+  "answer": "Nasser is wrong, because 8 × 6 = 48, not 46."
  },
  "exit-0": {
   "goal": "We find: 6 × 4 and 6 × 8, using 6 × 2 = 12.",

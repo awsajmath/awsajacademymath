@@ -121,10 +121,10 @@
   {
    "n": 14,
    "say": "Look at the numerators first, then the size of the parts.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Badr right?",
    "look_for": {
     "right": "No. 4/5 > 4/9 (fifths are bigger than ninths).",
-    "mistake": "Agrees with Tiny: thinks 4/9 is bigger because 9 is bigger."
+    "mistake": "Agrees with Badr: thinks 4/9 is bigger because 9 is bigger."
    }
   },
   {

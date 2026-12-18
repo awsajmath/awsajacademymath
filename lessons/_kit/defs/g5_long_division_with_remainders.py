@@ -63,7 +63,7 @@ L = dict(
     wedo=[
         dict(prompt="Divide 764 ÷ 14. Multiples of 14: " + mlist(14, 6) + ".", svg=ldiv(764, 14, show="none"), a="54 r 8",
              notes="76 ÷ 14 = 5, 6 left. Bring down 4: 64. 64 ÷ 14 = 4, 8 left. 54 r 8."),
-        dict(prompt="Tiny says 835 ÷ 17 = 48 r 19. Circle True or False. Explain.", work=TF + fr("19 is " + pick("greater than", "less than") + " 17."),
+        dict(prompt="Reem says 835 ÷ 17 = 48 r 19. Circle True or False. Explain.", work=TF + fr("19 is " + pick("greater than", "less than") + " 17."),
              a="False: 19 is greater than 17, so divide once more. 835 ÷ 17 = 49 r 2."),
         dict(prompt="380 cupcakes go in boxes. 1 box holds 15. How many boxes are needed for all the cupcakes? Circle it.",
              work=mc(["25", "25 r 5", "26"]), a="c) 26 (380 ÷ 15 = 25 r 5: round up)"),
@@ -116,7 +116,7 @@ L["guide"] = guide(
     ido_watch=["<b>Remainder too big:</b> “Is 19 bigger than 17? Then 1 more group fits. Divide again.”",
                "<b>Always rounds down:</b> “The 5 people left over: do they need a table?”"],
     talk="Partner A divides. Partner B says “The remainder is ___. It means ___.” Swap for each problem.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Compare 19 and 17. Can 17 go in once more?”", "<b>Picks 25 r 5:</b> “Can you buy 25 r 5 boxes? Every cupcake needs a box.”"],
+    wedo_watch=["<b>Agrees with Reem:</b> “Compare 19 and 17. Can 17 go in once more?”", "<b>Picks 25 r 5:</b> “Can you buy 25 r 5 boxes? Every cupcake needs a box.”"],
     stuck="Give a forced choice: “Do the people left over need a table, yes or no?” Show the remainder as counters outside the groups.",
     indep="Check every student's first ★ problem within 2 minutes. Read each problem aloud. Word problems have a grid to work on.",
     skip="Protect: divide with a remainder and check it is less than the divisor (★). Leave the balloons cost and ★ problem (★★★) until the method is secure.",
@@ -161,8 +161,8 @@ attach(L, {
         N("In this problem we divide 764 by 14.", "76 ÷ 14 = 5, 6 left. Bring down 4: 64. 64 ÷ 14 = 4, 8 left. 8 is less than 14: 54 r 8.",
           ["D: 76 ÷ 14 = 5.", "M: 70. S: 6.", "B: 64. D: 4.", "M: 56. S: 8."], "Frame: “The remainder is 8. 8 is less than 14.”",
           "Multiples list on a card.", "Picking 14 × 6 = 84 for 76. Response: “Is 84 more than 76? Use the one before.”", tools=[COL(764, 14)]),
-        N("In this problem we test Tiny's remainder.", "A remainder of 19 means one more group of 17 fits (19 − 17 = 2). So 835 ÷ 17 = 49 r 2. Tiny is wrong.",
-          ["Compare 19 and 17.", "19 is greater: 1 more group.", "49 r 2: circle False."], "Frame: “Tiny is wrong because 19 is greater than 17.”",
+        N("In this problem we test Reem's remainder.", "A remainder of 19 means one more group of 17 fits (19 − 17 = 2). So 835 ÷ 17 = 49 r 2. Reem is wrong.",
+          ["Compare 19 and 17.", "19 is greater: 1 more group.", "49 r 2: circle False."], "Frame: “Reem is wrong because 19 is greater than 17.”",
           "Counters: 19 counters make 1 group of 17 and 2 left.", "Circling True. Response: “Can 17 go into 19?”", tools=[COL(835, 17)]),
         N("In this problem we choose how many boxes.", "380 ÷ 15 = 25 r 5. 5 cupcakes still need a box, so 26 boxes.",
           ["Divide: 25 r 5.", "Every cupcake needs a box.", "Round up: 26."], "Frame: “I need 1 more box for the ___ cupcakes left over.”",
@@ -254,7 +254,7 @@ _cards("prereq", [
 ])
 _cards("ido", [LD(359, 16), LD(215, 14, "5 people are left: they need 1 more table. 16 tables.", "people"),
                LD(200, 14, "4 stickers are left: not a full bag. 14 full bags.", "stickers")])
-_cards("wedo", [LD(764, 14), LD(835, 17, "Tiny's 19 left makes 1 more group of 17 and 2 left: 49 r 2."), LD(380, 15, "5 cupcakes are left: 1 more box. 26 boxes.", "cupcakes"),
+_cards("wedo", [LD(764, 14), LD(835, 17, "Reem's 19 left makes 1 more group of 17 and 2 left: 49 r 2."), LD(380, 15, "5 cupcakes are left: 1 more box. 26 boxes.", "cupcakes"),
                 LD(1840, 18, "After 18 hundreds, 4 tens will not make a group of 18: write 0 tens, exchange for 40 ones.")])
 _cards("youdo", [LD(760, 15), LD(946, 15),
                  _sup(["Take 12 counters: they make 1 full group of 12.", "15 counters make 1 group and 3 left.", "Only 0 to 11 can be left over."],

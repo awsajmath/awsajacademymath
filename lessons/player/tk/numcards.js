@@ -4,7 +4,8 @@
    On the shared touch frame (TOOLS_PLAN, 4 Dec): no pop-ups. Tap a card = turn it over (a face-down card shows its number;
    tap again turns it face down); drag a card to a new place in the row (the others make room). Under the picture: "In order?"
    (a ? until shown) and Mix them up. Behind the gear: From − / +, To − / +, Put them in order, Turn them all face up.
-   Show steps: put the cards in order, then count on to each face-down card. */
+   Show steps: put the cards in order, then count on to each face-down card. A set-up that counts back (order: "desc", from
+   bigger than to, hide listed biggest first, or a "count back" problem) lays the cards biggest first and counts back. */
 (function () {
   'use strict';
   const TK = window.AwsajTK, W1 = window.AwsajW1, W3 = window.AwsajW3; if (!TK || !W1 || !W3) return;
@@ -25,14 +26,29 @@
     if (mix) { let r = seed || 7; const rnd = () => { r = (r * 9301 + 49297) % 233280; return r / 233280; }; for (let i = v.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [v[i], v[j]] = [v[j], v[i]]; } if (v.length > 1 && v.every((x, i) => i === 0 || x > v[i - 1])) [v[0], v[1]] = [v[1], v[0]]; }
     return v;
   }
-  const inOrder = s => s.c.every((c, i) => i === 0 || c.v > s.c[i - 1].v);
+  // counting back (tool audit 18 Dec: "count back from 5" put 5 last): the cards are laid biggest first, left to right, top
+  // to bottom (5, 4, 3, 2, 1, 0), and "in order" means that order. The set-up counts back when it says so (order: 'desc' |
+  // 'back' | 'down' | 'reverse', back / desc: true), when from is bigger than to, when its face-down cards are listed
+  // biggest first (hide: [4, 3, 2, 1, 0]), or when the problem says "count back" / "backwards"
+  function countsBack(cfg) {
+    const c = cfg || {}, o = String(c.order || '').toLowerCase();
+    if (/^(desc|descending|back|backwards?|down|reverse)$/.test(o) || c.back === true || c.desc === true || c.reverse === true) return true;
+    if (o === 'shuffle' || o === 'asc' || o === 'up') return false;
+    if (c.from != null && c.to != null && int(c.from, 0) > int(c.to, 0)) return true;
+    const h = Array.isArray(c.hide) ? c.hide.map(x => int(x, NaN)).filter(Number.isFinite) : [];
+    if (h.length >= 2 && h.every((x, i) => i === 0 || x < h[i - 1])) return true;
+    try { const P = window.AwsajPlayer, pr = P && P.currentProblem ? P.currentProblem() : null; return !!(pr && /\bcount(s|ing)?\s+(back|down)\b|\bbackwards?\b/i.test([pr.text, pr.label].filter(Boolean).join(' '))); } catch (e) { return false; }
+  }
+  const inOrder = s => s.c.every((c, i) => i === 0 || (s.desc ? c.v < s.c[i - 1].v : c.v > s.c[i - 1].v));
+  const bySize = s => (x, y) => s.desc ? y.v - x.v : x.v - y.v;
   const def = {
     key: 'numcards', title: 'Number cards', icon: '🃏', place: 'band', kit: 'Cards', ctrlAt: 'under', headH: 0, winId: 'p-numcards', fluid: 'both',
     winW: (ctx, AW) => Math.min(AW * 0.6, 900),
     init(cfg) {
       let a = int(cfg.from, 1), z = int(cfg.to, 5); if (z < a) [a, z] = [z, a]; z = Math.min(z, a + 20);
       const hide = (Array.isArray(cfg.hide) ? cfg.hide : cfg.hide != null ? [cfg.hide] : []).map(x => int(x, NaN)), mix = cfg.order === 'shuffle';
-      return { a, z, mix, c: deal(a, z, mix, a * 31 + z).map(v => ({ v, down: hide.includes(v) })), rev: { a: true, z: true, o: true } };
+      const desc = !mix && countsBack(cfg), v0 = deal(a, z, mix, a * 31 + z);
+      return { a, z, mix, desc, c: (desc ? v0.reverse() : v0).map(v => ({ v, down: hide.includes(v) })), rev: { a: true, z: true, o: true } };
     },
     // the cards show From and To: the one reading is "In order?" (a ? until shown)
     read: ctx => [{ k: 'ok', label: 'In order?', val: inOrder(ctx.s) ? 'Yes' : 'Not yet' }],
@@ -42,7 +58,7 @@
         { t: 'btn', k: 'mix', label: 'Mix them up', ic: 'split', dis: n < 2, why: 'Mix needs 2 or more cards', run: () => { s.mix = true; def.redeal(s, s.a, s.z, (n * 13 + ctx.hist.length * 7 + (s.seed = (s.seed || 1) + 1)) | 0); } },
         { t: 'step', k: 'a', label: 'From', val: s.a, min: 0, max: 9999, opt: true, inc: () => { if (s.a >= s.z) { ctx.toast('From is the last card'); return false; } def.redeal(s, s.a + 1, s.z); }, dec: () => { if (s.z - (s.a - 1) > 20) { ctx.toast('Up to 21 cards'); return false; } def.redeal(s, s.a - 1, s.z); } },
         { t: 'step', k: 'z', label: 'To', val: s.z, min: 0, max: 10019, opt: true, inc: () => { if (s.z + 1 - s.a > 20) { ctx.toast('Up to 21 cards'); return false; } def.redeal(s, s.a, s.z + 1); }, dec: () => { if (s.z <= s.a) { ctx.toast('To is the first card'); return false; } def.redeal(s, s.a, s.z - 1); } },
-        { t: 'btn', k: 'sort', label: 'Put them in order', ic: 'next', opt: true, dis: inOrder(s), why: 'They are in order', run: () => { s.c.sort((x, y) => x.v - y.v); s.mix = false; } },
+        { t: 'btn', k: 'sort', label: 'Put them in order', ic: 'next', opt: true, dis: inOrder(s), why: 'They are in order', run: () => { s.c.sort(bySize(s)); s.mix = false; } },
         { t: 'btn', k: 'up', label: 'Turn them all face up', ic: 'eye', opt: true, dis: !s.c.some(c => c.down), why: 'Every card is face up', run: () => { s.c.forEach(c => { if (c.down) s.rev['v' + c.v] = true; }); } },
       ];
     },
@@ -59,14 +75,15 @@
     // Show steps: mixed-up cards go in order (all lit), then count on along the row, a card a step (a few when there are
     // many), each lit, up to the last face-down card, which each turns over as it is reached
     steps(ctx) {
-      const s = ctx.s, out = [], all = s.c.map(c => c.v).sort((x, y) => x - y), down = new Set(s.c.filter(c => c.down).map(c => c.v));
-      if (!inOrder(s)) out.push({ say: `Put them in order, smallest first: ${all.map(v => down.has(v) ? '?' : v).join(', ')}`, hi: '[data-card]', run: X => { X.c.sort((x, y) => x.v - y.v); } });
+      const s = ctx.s, out = [], all = s.c.map(c => c.v).sort((x, y) => s.desc ? y - x : x - y), down = new Set(s.c.filter(c => c.down).map(c => c.v));
+      const on = s.desc ? 'Count back' : 'Count on';
+      if (!inOrder(s)) out.push({ say: `Put them in order, ${s.desc ? 'biggest' : 'smallest'} first: ${all.map(v => down.has(v) ? '?' : v).join(', ')}`, hi: '[data-card]', run: X => { X.c.sort(bySize(X)); } });
       const lastDown = Math.max(-1, ...all.map((v, i) => down.has(v) ? i : -1)), end = lastDown >= 0 ? lastDown + 1 : all.length;
       const per = Math.max(1, Math.ceil(end / (10 - out.length)));
       for (let k = 0; k < end; k += per) {
         const e = Math.min(end, k + per), vs = all.slice(k, e), dn = vs.filter(v => down.has(v)), prev = k > 0 ? all[k - 1] : null;
-        let say = dn.length ? (vs.length === 1 && prev != null ? `After ${prev} comes ${vs[0]}` : vs.length === 1 && all[1] != null ? `${vs[0]} comes just before ${all[1]}` : `Count on: ${vs.join(', ')}`)
-          : k ? `${vs.join(', ')}. Count on: ${all.slice(Math.max(0, e - 5), e).join(', ')}` : `Start at ${vs[0]}` + (vs.length > 1 ? `: ${vs.join(', ')}` : '');
+        let say = dn.length ? (vs.length === 1 && prev != null ? (s.desc ? `1 less than ${prev} is ${vs[0]}` : `After ${prev} comes ${vs[0]}`) : vs.length === 1 && all[1] != null ? (s.desc ? `${vs[0]} is 1 more than ${all[1]}` : `${vs[0]} comes just before ${all[1]}`) : `${on}: ${vs.join(', ')}`)
+          : k ? `${vs.join(', ')}. ${on}: ${all.slice(Math.max(0, e - 5), e).join(', ')}` : `Start at ${vs[0]}` + (vs.length > 1 ? `: ${vs.join(', ')}` : '');
         if (dn.length) say += `. The card is ${dn.join(' and ')}`;
         const hi = []; for (let i = k; i < e; i++) hi.push(`[data-card="${i}"]`);
         out.push({ say, hi, run: dn.length ? X => { dn.forEach(v => { X.rev['v' + v] = true; }); } : null });
@@ -76,8 +93,8 @@
       if (!down.size) L.say += '. The cards are in order';
       return out;
     },
-    redeal(s, a, z, seed) { const down = new Set(s.c.filter(c => c.down).map(c => c.v)); s.a = a; s.z = z; s.c = deal(a, z, s.mix, seed || a * 31 + z).map(v => ({ v, down: down.has(v) })); s.rev.ok = false; },
-    summary: ctx => { const s = ctx.s; return { from: s.a, to: s.z, mix: s.mix, order: s.c.map(c => c.v), down: s.c.filter(c => c.down).map(c => c.v), inOrder: inOrder(s), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
+    redeal(s, a, z, seed) { const down = new Set(s.c.filter(c => c.down).map(c => c.v)), v0 = deal(a, z, s.mix, seed || a * 31 + z); s.a = a; s.z = z; s.c = (s.desc && !s.mix ? v0.reverse() : v0).map(v => ({ v, down: down.has(v) })); s.rev.ok = false; },
+    summary: ctx => { const s = ctx.s; return { from: s.a, to: s.z, mix: s.mix, back: !!s.desc, order: s.c.map(c => c.v), down: s.c.filter(c => c.down).map(c => c.v), inOrder: inOrder(s), coloured: Object.keys(s.col).length, ink: s.ink.length }; },
     // the cards take as many rows as draw them biggest in the tool's room (fluid); kept off the saved state
     fit(ctx) {
       const s = ctx.s, rm = ctx.room(), n = s.c.length, set = p => Object.defineProperty(s, '_per', { value: p, writable: true, configurable: true, enumerable: false });

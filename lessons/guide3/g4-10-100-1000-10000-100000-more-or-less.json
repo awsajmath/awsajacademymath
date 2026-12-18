@@ -124,7 +124,7 @@
    "ask": "What is 100 less than 2,062?",
    "look_for": {
     "right": "False. 1,962",
-    "mistake": "Agrees with Tiny: writes 9 hundreds but does not take 1 from the thousands."
+    "mistake": "Agrees with Faisal: writes 9 hundreds but does not take 1 from the thousands."
    }
   },
   {
@@ -187,7 +187,7 @@
    "ask": "What is 100 less than 2,062?",
    "look_for": {
     "right": "False. 1,962",
-    "mistake": "Agrees with Tiny: writes 9 hundreds but does not take 1 from the thousands."
+    "mistake": "Agrees with Faisal: writes 9 hundreds but does not take 1 from the thousands."
    }
   },
   {

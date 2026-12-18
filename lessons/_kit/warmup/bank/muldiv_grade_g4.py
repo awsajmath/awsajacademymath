@@ -23,6 +23,8 @@ never from the generator's own result.
 import math
 import re
 
+import tiny_names as TN
+
 from .. import items as I
 from . import muldiv_grade_g4_pics as P
 
@@ -1173,7 +1175,9 @@ def g_interp(grade, level, rng):
                   steps=[(f'{n} ÷ {c} = {q} r {r}.', ''), ('Drop the remainder.', q)])
     said = rng.choice([q, q + 1])
     opts, ri = yes_no(rng, said == q + 1)
-    return mk('g4interp', grade, level, f'{n} people. A van takes {c}. Tiny says {said} vans are needed. Is Tiny right?', circle_text(opts, ri), '',
+    q_ = f'{n} people. A van takes {c}. Tiny says {said} vans are needed. Is Tiny right?'
+    who = TN.name_for_text(q_)          # the find-the-mistake character: a local name from the problem's own text
+    return mk('g4interp', grade, level, q_.replace('Tiny', who), circle_text(opts, ri), '',
               dict(g4='vans', a=n, b=c, said=said, opts=opts),
               mistakes='Forgot that the people left over need a van too.' if said == q else 'Thought the extra van is not needed.',
               say=f'{n} ÷ {c} = {q} r {r}. Who rides in the last van?', stuck='Draw the vans and fill them.',

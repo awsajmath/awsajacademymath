@@ -120,8 +120,8 @@
   },
   {
    "n": 14,
-   "say": "Let's check Tiny's reason with the same denominator.",
-   "ask": "Is Tiny right?",
+   "say": "Let's check Khawla's reason with the same denominator.",
+   "ask": "Is Khawla right?",
    "look_for": {
     "right": "No. 2/3 = 8/12 and 7/12 < 8/12 .",
     "mistake": "Agreeing because 7 > 2."

@@ -102,7 +102,7 @@
   "answer": "the whole numbers are 7 and 8. 7.4 rounds to 7."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that 8.2 rounds to 7?",
+  "goal": "We decide: is Nasser right that 8.2 rounds to 7?",
   "steps": [
    "8.2 is between 8 and 9.",
    "Mark halfway: 8.5. 8.2 is before halfway.",

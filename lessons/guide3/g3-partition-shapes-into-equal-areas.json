@@ -22,6 +22,6 @@
   {"n": 20, "say": "Do the exit ticket on your own.", "ask": "What is 1 of 3 equal parts?", "look_for": {"right": "1: 1 third · 2: Equal, 3 squares in each part", "mistake": "Writes 3: names the number of parts, not the fraction."}},
   {"n": 21, "say": "Check that the parts of each shape are the same size.", "ask": "Is the line in the middle?", "look_for": {"right": "A and C", "mistake": "Picks D: the line is straight but not in the middle."}},
   {"n": 22, "say": "Count the squares, then split them into 4 equal groups.", "ask": "How many squares in each part?", "look_for": {"right": "Each part has 4 squares; shade 1 part.", "mistake": "Makes parts of 3, 4, 4 and 5 squares: draws lines without counting."}},
-  {"n": 23, "say": "Tiny says the shape is in thirds because it has 3 parts.", "ask": "Is Tiny right?", "look_for": {"right": "No: the parts have 2, 2 and 4 squares.", "mistake": "Agrees with Tiny: does not count the squares."}},
+  {"n": 23, "say": "Rashid says the shape is in thirds because it has 3 parts.", "ask": "Is Rashid right?", "look_for": {"right": "No: the parts have 2, 2 and 4 squares.", "mistake": "Agrees with Rashid: does not count the squares."}},
   {"n": 24, "say": "Make 3 parts of different shapes with the same area.", "ask": "How many squares in each part?", "look_for": {"right": "Each part has 4 squares, like a 2 by 2 square and two L shapes.", "mistake": "Makes parts of 3, 4 and 5 squares: changes the shape and the area."}}
  ]}

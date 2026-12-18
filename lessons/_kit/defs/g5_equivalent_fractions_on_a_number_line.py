@@ -49,7 +49,7 @@ L = dict(
         dict(prompt="Write the point two ways.", svg=fl2(5, 10, 2, 4), a="2/5 = 4/10"),
         dict(prompt="Count on in 3/5. Write each fraction.", svg=nline(5, hi=2, w=280, fs=30, labels="ends", hops=[(3, C1, None), (3, C2, None), (3, C3, None)]),
              a="3/5, 6/5 = 1 1/5, 9/5 = 1 4/5"),
-        dict(prompt="Tiny says the point is 3/6. Is Tiny right? Circle Yes or No.", svg=fl(5, k=3, given=(3, 6)), work=choices(["Yes", "No"]),
+        dict(prompt="Amal says the point is 3/6. Is Amal right? Circle Yes or No.", svg=fl(5, k=3, given=(3, 6)), work=choices(["Yes", "No"]),
              a="No. There are 5 intervals, not 6. The point is 3/5."),
     ],
     youdo=[
@@ -89,7 +89,7 @@ L["guide"] = guide(
     route=["Line in sixths: count the gaps, the point is 4/6.", "Sixths over thirds: 2/6 and 1/3 are the same point.", "Thirds over ninths: 1/3 = 3/9 (× 3)."],
     ido_watch=["<b>Counting marks</b> (7 marks, so sevenths): “Count the gaps from 0 to 1.”", "<b>Changing only the top</b> (1/3 = 3/3): “Do the same to the bottom.”"],
     talk="Partner A names the point on line A, partner B on line B; together write the equation. Stem: “This point is ___, which is the same as ___.”",
-    wedo_watch=["<b>Losing count past 1</b>: “5/5 is 1 whole. 6/5 is 1 and 1/5.”", "<b>Agreeing with Tiny</b> (3/6): count the gaps: 5."],
+    wedo_watch=["<b>Losing count past 1</b>: “5/5 is 1 whole. 6/5 is 1 and 1/5.”", "<b>Agreeing with Amal</b> (3/6): count the gaps: 5."],
     stuck="Forced choice: “Is this point 1/2 or 3/6? Both name it.” Then ask them to explain.",
     indep="Check every student's first ★ problem within 2 minutes. Fraction strips and rulers to line up the two lines.",
     skip="Protect: read a line, name the same point two ways, simplify. Leave the eighths to sixteenths problem for later.",
@@ -186,8 +186,8 @@ finish(L, {
         two(4, 8, 3, 6, you=False),
         two(5, 10, 2, 4, you=False),
         hop(5, 3, 3, "3/5, 6/5 = 1 1/5, 9/5 = 1 4/5", you=False),
-        n_gen("We check what Tiny says.", "There are 5 intervals from 0 to 1 (6 marks). The point is 3 intervals from 0: 3/5, not 3/6.",
-              ["Count the gaps: 5.", "Count to the point: 3.", "The point is 3/5.", "Circle No."], "Frame: “Tiny counted the ___.”",
+        n_gen("We check what Amal says.", "There are 5 intervals from 0 to 1 (6 marks). The point is 3 intervals from 0: 3/5, not 3/6.",
+              ["Count the gaps: 5.", "Count to the point: 3.", "The point is 3/5.", "Circle No."], "Frame: “Amal counted the ___.”",
               "Color each gap on the line.", "Agreeing because there are 6 marks. Response: “Count the gaps, not the marks.”", [NLf(5)], you=False),
     ],
     "youdo": [

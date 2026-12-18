@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Think about how cubes fit inside a round shape.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Joud right?",
    "look_for": {
     "right": "False. Cubes cannot fill a sphere exactly. We can only estimate: about 30 cm³.",
     "mistake": "Says True: thinks cubes fill curved shapes exactly."

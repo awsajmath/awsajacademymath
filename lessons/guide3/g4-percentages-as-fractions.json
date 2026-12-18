@@ -94,10 +94,10 @@
   {
    "n": 11,
    "say": "Make tenths into hundredths first.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Fatima right?",
    "look_for": {
     "right": "No. 3/10 = 30/100 = 30%.",
-    "mistake": "Agrees with Tiny: writes 3%."
+    "mistake": "Agrees with Fatima: writes 3%."
    }
   },
   {

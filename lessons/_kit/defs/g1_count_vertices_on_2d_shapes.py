@@ -112,9 +112,9 @@ L = dict(
              work=frame(f'The numbers are the {GAP}'),
              a="triangle 3 sides 3 vertices · square 4 sides 4 vertices. The numbers are the same.",
              notes="SAY: 'Dana noticed a pattern.' Count sides, then vertices, on each shape. ASK: 'What do you notice?' (The same number.) SAY: 'A shape has the same number of sides and vertices.'"),
-        dict(prompt="Tiny says it has 5 vertices. Circle Yes or No.", svg=pic(star(5), 210, "yellow", rings=[0, 2, 4, 6, 8]),
-             work=yes_no() + frame(f'It has {BOX} vertices.'), a="No. Tiny missed the inside vertices. It has 10 vertices.",
-             notes="ASK: 'Look at Tiny's circles. Has Tiny circled every place where two sides meet?' Point to an inside corner. SAY: 'Two sides meet here too. It is a vertex.' Circle the 5 inside ones: 10 in all."),
+        dict(prompt="Dawood says it has 5 vertices. Circle Yes or No.", svg=pic(star(5), 210, "yellow", rings=[0, 2, 4, 6, 8]),
+             work=yes_no() + frame(f'It has {BOX} vertices.'), a="No. Dawood missed the inside vertices. It has 10 vertices.",
+             notes="ASK: 'Look at Dawood's circles. Has Dawood circled every place where two sides meet?' Point to an inside corner. SAY: 'Two sides meet here too. It is a vertex.' Circle the 5 inside ones: 10 in all."),
         dict(prompt="A shape has 4 vertices. Circle what it could be.",
              svg=pics([(SQUARE, "blue"), (TRI, "green"), (turn(RECT, -15), "yellow"), (PENT, "pink"), ("circle", "orange"), (KITE, "purple")], size=82, per=3, gap=40),
              a="A, C and F (square, rectangle, kite)",
@@ -161,7 +161,7 @@ L["guide"] = {
 <h4>Routine</h4><p>See it, touch each vertex, mark it, say the total. Rehearse the stem: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Recap: count sides, marking each one.</li><li>Define: a vertex is where two sides meet.</li><li>Circle every vertex on a standard shape, then count.</li><li>Mark each vertex with a dot (Mo's method).</li><li>Count on rotated and irregular shapes.</li><li>Then reason: sides = vertices; what could a shape be?</li></ol>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A circles, partner B counts aloud and says the stem; swap.</p>
-<h4>Watch for</h4><ul><li><b>Star counted as 5 (Tiny):</b> “Mark every point where two sides meet.” Circle all 10.</li><li><b>Sides and vertices with different counts:</b> count both on the same shape: they match.</li><li><b>“2 vertices” is possible:</b> try to draw it, the sides will not close. The fewest is 3.</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Star counted as 5 (Dawood):</b> “Mark every point where two sides meet.” Circle all 10.</li><li><b>Sides and vertices with different counts:</b> count both on the same shape: they match.</li><li><b>“2 vertices” is possible:</b> try to draw it, the sides will not close. The fewest is 3.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep shape cards and pencils for marking on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: define vertex, mark, count on standard shapes. Leave the ★★★ pattern and “what could it be” until counting is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>A wonky pentagon has 5 vertices, a wonky hexagon has 6. Shows: counts vertices on named shapes, whatever they look like.</li><li>Arrow shape: 7 vertices. Shows: marking method, no missed vertices.</li></ul>
@@ -228,12 +228,12 @@ for p, g in zip(L["wedo"], [
         point="A shape has the same number of sides and vertices, because each side ends at a vertex and the next side starts there.", say="“How many sides? How many vertices? What do you notice?”", student="“It has the same number of sides and vertices.”",
         ell="Sentence frame on the board: “A triangle has ___ sides and ___ vertices.”", tier2="Count sides with one color of mark and vertices with another.",
         watch="Different numbers for sides and vertices. Response: “Count both again on the same shape. They match.”"),
-    _gd(intro="In this problem we check Tiny's count on a star.",
-        steps=["Look at Tiny's red rings.", "Find the inside vertices with no ring.", "Count all the vertices: 10.", "Circle No."],
+    _gd(intro="In this problem we check Dawood's count on a star.",
+        steps=["Look at Dawood's red rings.", "Find the inside vertices with no ring.", "Count all the vertices: 10.", "Circle No."],
         tools=[{"k": "counters", "n": 10, "rows": 5}, {"k": "numbertrack", "from": 1, "to": 10, "hide": [10]}],
-        point="A star has 10 vertices: 5 outside and 5 inside.", say="“Mark every point where two sides meet.”", student="“Tiny is wrong. Tiny missed the inside vertices. It has 10.”",
+        point="A star has 10 vertices: 5 outside and 5 inside.", say="“Mark every point where two sides meet.”", student="“Dawood is wrong. Dawood missed the inside vertices. It has 10.”",
         ell="Point and say “inside vertex, outside vertex”.", tier2="Put a dot sticker on each vertex, then count the stickers.",
-        watch="Counting only the 5 points (Tiny's answer). Response: “Do two sides meet here, inside the star?”", reveals="Whether students check every place two sides meet."),
+        watch="Counting only the 5 points (Dawood's answer). Response: “Do two sides meet here, inside the star?”", reveals="Whether students check every place two sides meet."),
     _gd(intro="In this problem we find shapes with 4 vertices.",
         steps=["Count the vertices of each shape.", "Is it 4?", "Circle the shapes with 4."],
         tools=[_SV("square", "triangle", "rectangle", "pentagon", "circle", "kite")],
@@ -514,7 +514,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many on your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6 vertices', tool={'k': 'shapes2d', 'shapes': [{'name': 'hexagon', 'regular': False}], 'show': ['vertices']}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'triangle ___ sides ... vertices.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': 'triangle 3 sides ___ vertices.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': 'square ___ sides ... vertices.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}, {'prompt': 'square 4 sides ___ vertices.', 'choices': [3, 4, 5], 'answer': 4, 'card': 'fingers'}], correct_when='Says 3, 3, 4 and 4 (or holds up the cards): triangle 3 sides 3 vertices · square 4 sides 4 vertices. The ...', tool={'k': 'shapes2d', 'shapes': ['triangle', 'square'], 'show': ['sides', 'vertices']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Tiny missed the inside vertices. It has 10 vertices.', tool={'k': 'partwhole', 'whole': 10, 'parts': [5, 5]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dawood right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Dawood missed the inside vertices. It has 10 vertices.', tool={'k': 'partwhole', 'whole': 10, 'parts': [5, 5]}),
         dict(mode='tap', card='word', prompt='Point to what it could be.', choices=['A', 'B', 'C', 'D', 'E', 'F'], answers=['A', 'C', 'F'], correct_when='Points to A, C and F (square, rectangle, kite)', tool={'k': 'shapes2d', 'shapes': ['square', 'triangle', 'rectangle', 'pentagon', 'circle', 'kite'], 'show': ['vertices']}),
     ],
     "youdo": [

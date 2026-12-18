@@ -80,7 +80,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "wedo-1": {
-  "goal": "We decide: is Tiny right that 0.6 + 0.4 = 0.10?",
+  "goal": "We decide: is Khawla right that 0.6 + 0.4 = 0.10?",
   "steps": [
    "0.6 is 6 tenths. 0.4 is 4 tenths.",
    "6 tenths + 4 tenths = 10 tenths.",
@@ -270,7 +270,7 @@
   "answer": "0.2 + 0.2 + 0.6 = 1."
  },
  "exit-1": {
-  "goal": "We decide: is Tiny right that 0.9 + 0.1 = 0.10?",
+  "goal": "We decide: is Tamim right that 0.9 + 0.1 = 0.10?",
   "steps": [
    "0.9 is 9 tenths. 0.1 is 1 tenth.",
    "9 tenths + 1 tenth = 10 tenths.",

@@ -14,7 +14,7 @@
   "872df7fb1a": "I change to / the *same unit*. / 1 minute = 60 seconds. | 45, 60, 90 seconds. / The order is [C], [A], [B].",
   "13248a65a8": "Quick or long? / A long time takes *hours*. | A night of sleep / takes [hours].",
   "3942c60a25": "I change to / the *same unit*. / 1 hour = 60 minutes. | 100 is greater than 60. / 100 minutes [>] 1 hour.",
-  "2b35ccbdea": "I change to / the *same unit*. / 1 minute = 60 seconds. | 59 is less than 60. / Tiny is [not right].",
+  "2aaee6a91c": "I change to / the *same unit*. / 1 minute = 60 seconds. | 59 is less than 60. / Dalal is [not right].",
   "4feb41ec2f": "I change to / the *same unit*. / 2 minutes = 120 seconds. | 60, 100, 120 seconds. / The order is [C], [B], [A].",
   "aa9b400d51": "Quick or long? / A shower takes *minutes*. | A shower takes / a few [minutes].",
   "873f37e5f3": "1 minute is / *60 seconds*. | 60 + 60 = 120. / 2 minutes [=] 120 seconds.",

@@ -111,8 +111,8 @@
   },
   {
    "n": 13,
-   "say": "Tiny talks about x + 3 and 3 lots of x.",
-   "ask": "Is Tiny right?",
+   "say": "Dana talks about x + 3 and 3 lots of x.",
+   "ask": "Is Dana right?",
    "look_for": {
     "right": "False. x + 3 is x add 3. 3 lots of x is 3x.",
     "mistake": "Agreeing that x + 3 means 3x."
@@ -210,8 +210,8 @@
   },
   {
    "n": 24,
-   "say": "Tiny writes the 3 first in the equation.",
-   "ask": "Is Tiny right?",
+   "say": "Badr writes the 3 first in the equation.",
+   "ask": "Is Badr right?",
    "look_for": {
     "right": "True; the box is 3. 2n + 3 = 3 + 2n: adding works in any order.",
     "mistake": "Saying false because 3 is written first."

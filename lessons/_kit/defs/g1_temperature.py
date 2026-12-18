@@ -52,7 +52,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Read the thermometer.", svg=hthermo(100, 10, 20, value=70), work=fr("It is {B} °C."), a="70 °C"),
-        dict(prompt="Tiny says: “It is 35 °C.” Circle True or False. Explain.", svg=hthermo(40, 2, 10, value=38), work=TF + fr("It is {B} °C."),
+        dict(prompt="Hamad says: “It is 35 °C.” Circle True or False. Explain.", svg=hthermo(40, 2, 10, value=38), work=TF + fr("It is {B} °C."),
              a="False. Each mark is 2. It is 38 °C."),
         dict(prompt="Which is warmer? Circle A or B.", svg=hthermos([dict(hi=30, step=2, label_every=10, value=18), dict(hi=30, step=2, label_every=10, value=24)]),
              a="B (24 °C is warmer than 18 °C)"),
@@ -67,7 +67,7 @@ L = dict(
         dict(stars=2, prompt="Which temperature is the coldest? Circle it.", work=mc(["25 °C", "9 °C", "31 °C"]), a="b) 9 °C"),
         dict(stars=3, prompt="It is 32 °C in Doha. It is 14 °C in London. How much warmer is Doha?", work=fr("{B} °C"),
              a="18 °C", multistep=True),
-        dict(stars=3, prompt="Tiny says: “The red line is between 18 and 20, so it is 19 °C.” Circle True or False.",
+        dict(stars=3, prompt="Reem says: “The red line is between 18 and 20, so it is 19 °C.” Circle True or False.",
              svg=hthermo(20, 1, 2, value=19, w=520), work=TF, a="True"),
     ],
     exit=[
@@ -97,12 +97,12 @@ L["guide"] = guide(
            "Read between numbered marks: between 18 and 20 is 19.", "Color a thermometer to a given temperature.", "Then warmer, colder and how much warmer."],
     ido_watch=["<b>Thinks every mark is 1:</b> “How many jumps from 0 to 10? What is each worth?”", "<b>Reads the bottom of the bulb:</b> “Read the end of the red line.”"],
     talk="Partner A says what each mark is worth. Partner B counts up to the red line and says the temperature.",
-    wedo_watch=["<b>Agrees with Tiny (35):</b> “Each mark is 2. Count up from 30.”", "<b>Picks the shorter line as warmer:</b> “A longer red line is warmer.”"],
+    wedo_watch=["<b>Agrees with Hamad (35):</b> “Each mark is 2. Count up from 30.”", "<b>Picks the shorter line as warmer:</b> “A longer red line is warmer.”"],
     stuck="Lay a number line beside the thermometer and count up together.",
     indep="Check every child's first ★ problem within 2 minutes. Read each question aloud. A ruler helps to read across to the scale.",
     skip="Protect: find the mark value and read the temperature. Leave the Doha difference (★★★) until reading is secure.",
     exits=["Each mark is 2; it is 12 °C.", "17 − 3 = 14 °C."],
-    show="Show a thermometer at 38 °C (marks of 2). “Tiny says 35. Is it halfway? Count the marks.”",
+    show="Show a thermometer at 38 °C (marks of 2). “Hamad says 35. Is it halfway? Count the marks.”",
     stems="“Each mark is worth ___.” “The temperature is ___ °C.” “___ °C is warmer than ___ °C.”",
     support="A real or paper thermometer, a number line, red crayons.",
 )
@@ -134,7 +134,7 @@ attach(L, {
     "wedo": [
         N("In this problem the marks are 10s.", "Labels go up in 20s, marks in 10s. The line stops at 70.", ["Each mark is 10.", "Count up to the line: 70."],
           "Frame: “Each mark is worth 10.”", "Count in 10s.", "Writing 65. Response: “Each mark is 10.”", tools=[NL(100, 10)]),
-        N("In this problem we check Tiny.", "Each mark is 2. From 30: 32, 34, 36, 38. It is 38 °C, not 35.", ["Each mark is 2.", "Count up from 30: 38.", "Circle False."],
+        N("In this problem we check Hamad.", "Each mark is 2. From 30: 32, 34, 36, 38. It is 38 °C, not 35.", ["Each mark is 2.", "Count up from 30: 38.", "Circle False."],
           "Frame: “It is 38 °C because each mark is 2.”", "Count every mark aloud.", "Circling True. Response: “Is it halfway or near 40?”", tools=[NL(40, 2)]),
         N("In this problem we compare 2 thermometers.", "B reads 24 °C and A reads 18 °C. The longer red line is warmer: B.", ["Read A: 18.", "Read B: 24.", "Circle B."],
           "Frame: “24 °C is warmer than 18 °C.”", "Line up the 2 red lines with a ruler.", "Circling A. Response: “Which red line is longer?”"),

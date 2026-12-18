@@ -103,10 +103,10 @@
   {
    "n": 12,
    "say": "Put 38 in the chart and move the digits for × 1,000.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Ahmed right?",
    "look_for": {
-    "right": "No. Tiny moved the digits only 2 places (that is × 100). 38 × 1,000 = 38,000",
-    "mistake": "Agrees with Tiny: moves the digits only 2 places."
+    "right": "No. Ahmed moved the digits only 2 places (that is × 100). 38 × 1,000 = 38,000",
+    "mistake": "Agrees with Ahmed: moves the digits only 2 places."
    }
   },
   {

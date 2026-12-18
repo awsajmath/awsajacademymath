@@ -23,5 +23,5 @@
   {"n": 21, "say": "Each small square is 1 dh.", "ask": "How many squares are shaded?", "look_for": {"right": "QR 0.76", "mistake": "Writes QR 76: puts the dirhams before the point."}},
   {"n": 22, "say": "Find every way to show 25 dirhams.", "ask": "Is QR 25 the same as 25 dh?", "look_for": {"right": "a) and b)", "mistake": "Circles c) QR 25: mixes up riyals and dirhams."}},
   {"n": 23, "say": "Show QR 6 with notes and 46 dh with coins.", "ask": "Which coins make 46 dh?", "look_for": {"right": "For example QR 5 + QR 1 + 0.25 + 0.10 + 0.10 + 0.01", "mistake": "Uses coins that make 64 dh: swaps the digits."}},
-  {"n": 24, "say": "Tiny says 3 coins make exactly QR 1.50.", "ask": "Which coin can you use 3 times?", "look_for": {"right": "True: 0.50 + 0.50 + 0.50 = QR 1.50.", "mistake": "Says false: thinks you need a QR 1 note."}}
+  {"n": 24, "say": "Talal says 3 coins make exactly QR 1.50.", "ask": "Which coin can you use 3 times?", "look_for": {"right": "True: 0.50 + 0.50 + 0.50 = QR 1.50.", "mistake": "Says false: thinks you need a QR 1 note."}}
  ]}

@@ -22,5 +22,5 @@
   {"n": 20, "say": "Show me what you learned today on your own.", "ask": "How many more like yellow than red?", "look_for": {"right": "1: 11 − 5 = 6 more · 2: 3", "mistake": "Writes 16, adding the columns."}},
   {"n": 21, "say": "Count the tally, then shade.", "ask": "How many tally marks for eraser?", "look_for": {"right": "scissors 4, eraser 9, pen 6 blocks", "mistake": "Shades 5 for eraser: counts a group of 5 tally marks as 1."}},
   {"n": 22, "say": "Circle all the pets above 5.", "ask": "Is 5 more than 5?", "look_for": {"right": "cat and dog", "mistake": "Circles bird too, which is exactly 5."}},
-  {"n": 23, "say": "Read both columns, then find the gap.", "ask": "How many chose orange?", "look_for": {"right": "No. Orange 9, red 5. 9 − 5 = 4 more.", "mistake": "Agrees with Tiny without reading the scale."}}
+  {"n": 23, "say": "Read both columns, then find the gap.", "ask": "How many chose orange?", "look_for": {"right": "No. Orange 9, red 5. 9 − 5 = 4 more.", "mistake": "Agrees with Dawood without reading the scale."}}
  ]}

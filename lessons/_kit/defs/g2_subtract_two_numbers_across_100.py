@@ -36,10 +36,10 @@ L = dict(
              work=frame("537 − 252: " + pick("1 exchange", "2 exchanges")) + frame("531 − 252: " + pick("1 exchange", "2 exchanges")),
              a="537 − 252 = 285 (1 exchange, in the tens) · 531 − 252 = 279 (2 exchanges: a ten, then a hundred)",
              notes="SAY: '537 − 252. Ones: 7 − 2 = 5. Tens: 3 − 5, exchange a hundred: 13 − 5 = 8. Hundreds: 4 − 2 = 2. 285.' Then: '531 − 252. Ones: 1 − 2, exchange a ten. 11 − 2 = 9. Tens: now 2 − 5, exchange a hundred. 12 − 5 = 7. 4 − 2 = 2. 279.' ASK: 'Why did the second one need two?'"),
-        dict(prompt="Tiny says 627 − 354 = 373. Is Tiny right? Circle Yes or No.", svg=colm("627", "354", "−", ans="373"),
+        dict(prompt="Tamim says 627 − 354 = 373. Is Tamim right? Circle Yes or No.", svg=colm("627", "354", "−", ans="373"),
              work=frame(pick("Yes", "No")) + eqn("627 − 354 = {B}"),
-             a="No. Tiny exchanged a hundred but did not cross out the 6. 627 − 354 = 273",
-             notes="SAY: 'Ones: 7 − 4 = 3. Tens: 2 − 5, exchange: 12 − 5 = 7. Hundreds: Tiny did 6 − 3 = 3. But 1 hundred was exchanged.' Fix: 5 − 3 = 2. 273. ASK: 'What must you do to the hundreds digit after an exchange?'"),
+             a="No. Tamim exchanged a hundred but did not cross out the 6. 627 − 354 = 273",
+             notes="SAY: 'Ones: 7 − 4 = 3. Tens: 2 − 5, exchange: 12 − 5 = 7. Hundreds: Tamim did 6 − 3 = 3. But 1 hundred was exchanged.' Fix: 5 − 3 = 2. 273. ASK: 'What must you do to the hundreds digit after an exchange?'"),
     ],
     wedo=[
         dict(prompt="Use place value counters. Find 444 − 262.", svg=side(pvc([(4, 4, 4)], write=True), colm("444", "262", "−")),
@@ -95,7 +95,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>exchange</b> = swap 1 hundred for 10 tens</li><li><b>not enough tens</b> = too few tens to take away</li><li><b>check each column</b> = ones, then tens, then hundreds</li></ul>
 <h4>Teacher words</h4><ul><li>“Can you subtract ___ tens from ___ tens?”</li><li>“Which column needs an exchange?”</li><li>“What is the new hundreds digit?”</li></ul>
 <h4>Routine</h4><p>Make the top number, check the ones, check the tens, exchange where needed, subtract, read the answer back.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>One exchange in the tens with counters and column together (326 − 134).</li><li>Twins: 537 − 252 needs one exchange, 531 − 252 needs two.</li><li>Tiny's mistake: the hundreds digit was not changed.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>One exchange in the tens with counters and column together (326 − 134).</li><li>Twins: 537 − 252 needs one exchange, 531 − 252 needs two.</li><li>Tamim's mistake: the hundreds digit was not changed.</li></ol>
 <h4>Watch for</h4><ul><li><b>2 − 3 done as 3 − 2:</b> “Bottom from top. Not enough? Exchange.”</li><li><b>Hundreds digit not crossed out:</b> “You gave a hundred away. How many are left?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A checks each column out loud (“enough” or “not enough”), B makes the exchange and writes it; swap.</p>
 <h4>Watch for</h4><ul><li><b>Tens digit changed twice and lost:</b> “After the first exchange there are 2 tens. Now exchange again: 12 tens.”</li><li><b>Exchanging in a column that has enough:</b> “Only exchange when you need to.”</li></ul>
@@ -138,9 +138,9 @@ for p, g in zip(L["ido"], [
         ell="Point to each column in turn. Frame: “There are enough / not enough ___.”",
         tier2="Cover all but one column at a time.",
         watch="289 for 531 − 252 (forgets the tens went down). Response: “You exchanged a ten. How many tens are left?”"),
-    _gd(point="Find the mistake: change the hundreds digit.", say="“Tiny exchanged a hundred. Did Tiny cross it out?”",
+    _gd(point="Find the mistake: change the hundreds digit.", say="“Tamim exchanged a hundred. Did Tamim cross it out?”",
         student="“There are 5 hundreds after the exchange, so the answer is 273.”",
-        ell="Frame: “Tiny forgot to ___.”",
+        ell="Frame: “Tamim forgot to ___.”",
         tier2="Make 627 with counters and do the exchange.",
         watch="Agreeing with 373. Response: “Count the hundred counters after the exchange.”"),
 ]): p["guide"] = g
@@ -246,7 +246,7 @@ upgrade(L, {
     "prereq": [E("In this problem we subtract tens.", {"k": "bundles", "tens": 13, "ones": 0}), E("In this problem we partition 537.", pvx(537)),
                E("In this problem we subtract with an exchange in the tens.", col("-", 451, 325))],
     "ido": [E("In this problem we exchange 1 hundred for 10 tens.", pvx(326), col("-", 326, 134)), E("In this problem we count the exchanges.", col("-", 537, 252), col("-", 531, 252)),
-            E("In this problem we check Tiny's answer.", col("-", 627, 354))],
+            E("In this problem we check Tamim's answer.", col("-", 627, 354))],
     "wedo": [E("In this problem we subtract with counters.", pvx(444), col("-", 444, 262)), E("In this problem we sort by the exchanges.", col("-", 752, 168), col("-", 480, 112)),
              E("In this problem we make 2 exchanges.", col("-", 834, 157)), E("In this problem we find Ali's stickers.", col("-", 528, 163))],
     "youdo": [E("In this problem we complete a column subtraction.", col("-", 514, 241)), E("In this problem we use a chart, then columns.", pvx(745), col("-", 745, 372)),
@@ -328,7 +328,7 @@ L["warm4_guides"] = [
 ]
 
 # QA qw3 (27 Nov): with I Do on the sheet, the 5-page cap pushed We Do 3 to 5 to Extra Practice and the 2-page Extra cap
-# then dropped them from the sheet AND the slides. The I Do (3 modeled problems, Tiny's check back as I Do 3) is modeled on
+# then dropped them from the sheet AND the slides. The I Do (3 modeled problems, Tamim's check back as I Do 3) is modeled on
 # the slides ("Watch"), so it stays on the slides only.
 L["sheet_skip"] = ["ido"]
 
@@ -432,7 +432,7 @@ set_nopencil(L, {
     "ido": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 326 − 134 with your number cards.', choices=[191, 192, 193], answer=192, correct_when='Shows 192 (number cards, arrow cards or base ten): Ones: 6 − 4 = 2 · Tens: 2 − 3, exchange: 12 − 3 = 9 · Hundreds: 2 − 1 = 1 · 192', tool={'k': 'base10', 'a': 326, 'b': 134, 'op': '-'}),
         dict(mode='tap', card='number', prompt='Point to the answer.', choices=[278, 279, 280], answer=279, correct_when='Points to or taps 279: 537 − 252 = 285 (1 exchange, in the tens) · 531 − 252 = 279 (2 exchanges: a ten, then a ...', tool={'k': 'base10', 'a': 537, 'b': 252, 'op': '-'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Tiny exchanged a hundred but did not cross out the 6. 627 − 354 = 273', tool={'k': 'base10', 'a': 627, 'b': 354, 'op': '-'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tamim right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. Tamim exchanged a hundred but did not cross out the 6. 627 − 354 = 273', tool={'k': 'base10', 'a': 627, 'b': 354, 'op': '-'}),
     ],
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 444 − 262 with your number cards.', choices=[181, 182, 183], answer=182, correct_when='Shows 182 (number cards, arrow cards or base ten): 4 − 2 = 2 · 4 − 6: exchange, 14 − 6 = 8 · 3 − 2 = 1 · 182', tool={'k': 'pvchart', 'digits': 444}),

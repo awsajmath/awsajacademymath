@@ -66,8 +66,8 @@ L = dict(
         dict(prompt="Which bar model shows 3 times as many boys as girls? Circle.", wide=True,
              svg=labeled([cmp_bars([("girls", 1, ""), ("boys", 4, "")], unit=44, h=40, lab_w=80), cmp_bars([("girls", 1, ""), ("boys", 3, "")], unit=44, h=40, lab_w=80)], gap=60),
              work=choices(["A", "B"]), a="B", notes="Count the boys' parts: A has 4, B has 3. 3 times as many: B."),
-        dict(prompt="Tiny says: “Twice as many as 6 is 8.” Is Tiny right? Circle.", svg=cmp_bars([("6", 1, "6"), ("twice", 2, "6")]), work=yes_no(),
-             a="No. 2 × 6 = 12. Tiny added 2.", notes="ASK: “Twice as many: add 2, or 2 times?” 2 × 6 = 12."),
+        dict(prompt="Bilal says: “Twice as many as 6 is 8.” Is Bilal right? Circle.", svg=cmp_bars([("6", 1, "6"), ("twice", 2, "6")]), work=yes_no(),
+             a="No. 2 × 6 = 12. Bilal added 2.", notes="ASK: “Twice as many: add 2, or 2 times?” 2 × 6 = 12."),
     ],
     youdo=[
         dict(stars=1, prompt="Complete the sentence.", svg=two_rows(2, 6, la="cats", lb="dogs"), work=fr("There are {S} times as many dogs as cats."), a="3"),
@@ -87,7 +87,7 @@ L = dict(
     exit=[
         dict(wide=True, prompt="Rashid has 5 bananas. Ebtisam has 6 times as many. Find how many Ebtisam has.", svg=cmp_bars([("Rashid", 1, "5"), ("Ebtisam", 6, None)], unit=52, whole=(1, "?")),
              work=fr("{S} bananas"), a="6 × 5 = 30 bananas"),
-        dict(wide=True, prompt="Tiny says: “3 times as many as 4 is 7.” Is Tiny right? Explain why.", work=yes_no() + fr("3 × 4 = {S}"), a="No. 3 × 4 = 12. 7 is 3 more, not 3 times."),
+        dict(wide=True, prompt="Fatima says: “3 times as many as 4 is 7.” Is Fatima right? Explain why.", work=yes_no() + fr("3 × 4 = {S}"), a="No. 3 × 4 = 12. 7 is 3 more, not 3 times."),
     ],
 )
 L["student_intro"] = "In this lesson we will solve “times as many” problems. Times as many means multiply."
@@ -164,8 +164,8 @@ attach(L, {
         N("In this problem we match a bar model to a sentence.", "3 times as many boys means the boys' bar has 3 parts: B.",
           ["Count the boys' parts in A: 4.", "Count in B: 3.", "Circle B."], "Frame: “B shows 3 times as many.”", "Cover A, then B.",
           "Circling A. Response: “Count the parts.”", tools=[BM(1, 3, "girls", "boys")]),
-        N("In this problem we check Tiny's idea.", "Twice as many as 6 is 2 × 6 = 12, not 6 + 2.", ["Twice: 2 copies.", "2 × 6 = 12.", "Circle no."],
-          "Frame: “Tiny is wrong. Twice as many as 6 is 12.”", "2 groups of 6 counters.", "Agreeing with Tiny. Response: “Copies or more?”", tools=[BM(6, 2, "6", "twice")]),
+        N("In this problem we check Bilal's idea.", "Twice as many as 6 is 2 × 6 = 12, not 6 + 2.", ["Twice: 2 copies.", "2 × 6 = 12.", "Circle no."],
+          "Frame: “Bilal is wrong. Twice as many as 6 is 12.”", "2 groups of 6 counters.", "Agreeing with Bilal. Response: “Copies or more?”", tools=[BM(6, 2, "6", "twice")]),
     ],
     "youdo": [
         N("In this problem we compare cats and dogs.", "6 dogs is 3 groups of 2 cats: 3 times as many.", ["Cats: 2.", "Dogs: 6.", "Ring the dogs in 2s: 3 groups."],
@@ -194,8 +194,8 @@ attach(L, {
     "exit": [
         N("In this problem Ebtisam has 6 times as many.", "6 parts of 5: 30.", ["Rashid: 5.", "Ebtisam: 6 parts of 5.", "6 × 5 = 30."],
           "Read the question aloud.", "Read aloud. Allow counters.", "Writing 11. Note it; do not correct during the exit ticket.", reveals="Scales up with a bar model.", tools=[BM(5, 6, "Rashid", "Ebtisam")]),
-        N("In this problem we check Tiny's idea.", "3 times as many as 4 is 12; 7 is 3 more.", ["3 × 4 = 12.", "Circle no."],
-          "Read the question aloud.", "Read aloud.", "Agreeing with Tiny. Note it for tomorrow.", reveals="Knows times is not more.", tools=[BM(4, 3, "4", "3 times")]),
+        N("In this problem we check Fatima's idea.", "3 times as many as 4 is 12; 7 is 3 more.", ["3 × 4 = 12.", "Circle no."],
+          "Read the question aloud.", "Read aloud.", "Agreeing with Fatima. Note it for tomorrow.", reveals="Knows times is not more.", tools=[BM(4, 3, "4", "3 times")]),
     ],
 })
 finish(L)
@@ -232,7 +232,7 @@ sup(L, {
     "wedo": [_howmany(4, 16, "spotty", "plain"), _sc(3, 4, "purple", "pink"),
              S(["Make 1 cube for girls. Make 3 cubes for boys.", "Boys is 3 of the girls’ cube: 3 times as many."], ["Look at each bar model: is the boys bar 3 equal girls bars?"],
                "“3 times as many: 3 equal bars.”", [CMP("girls", 1, "boys", 3, answer=3), CUBES([1, 1, 1])]),
-             S(["Make a tower of 6. Make 2 towers of 6 for twice: 12.", "Tiny made 6 + 2 = 8. That is 2 more, not twice."], ["Draw a bar of 6. Draw 2 bars of 6: 12."],
+             S(["Make a tower of 6. Make 2 towers of 6 for twice: 12.", "Bilal made 6 + 2 = 8. That is 2 more, not twice."], ["Draw a bar of 6. Draw 2 bars of 6: 12."],
                "“Twice means 2 groups of 6, not 2 more.”", [CMP("6", 6, "twice", 12, answer=12), CUBES([6, 6])])],
     "youdo": [_howmany(2, 6, "cats", "dogs"), _sc(5, 2, "red", "blue", "m"), _sc(4, 3, "Saad", "Laith"), _sc(8, 5, "red", "blue", "m"), _sc(4, 5, "Rashid", "Ebtisam"),
               S(["Make a tower of 4. Make 3 towers of 4: 12."], ["Draw 3 bars of 4 end to end: 12."], "“3 times 4 is 3 groups of 4: 12.”",
@@ -293,7 +293,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4 (16 = 4 × 4)', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'spotty', 'value': 4}, {'label': 'plain', 'value': 16}], 'diff': '?', 'answer': 16}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 4 × 3 with your number cards.', choices=[11, 12, 13], answer=12, correct_when='Shows 12 (the number cards): 12 pink balloons', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'purple', 'value': 3}, {'label': 'pink', 'value': 12}], 'diff': '?', 'answer': 12}),
         dict(mode='point', prompt='Point to the one: which bar model shows 3 times as many boys as girls?', correct_when='Points to B', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'girls', 'value': 1}, {'label': 'boys', 'value': 3}], 'diff': '?', 'answer': 3}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 2 × 6 = 12. Tiny added 2.', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': '6', 'value': 6}, {'label': 'twice', 'value': 12}], 'diff': '?', 'answer': 12}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Bilal right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 2 × 6 = 12. Bilal added 2.', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': '6', 'value': 6}, {'label': 'twice', 'value': 12}], 'diff': '?', 'answer': 12}),
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'equalgroups', 'groups': 3, 'each': 2}),
@@ -307,6 +307,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[20, 30, 40], answer=30, correct_when='Shows 30 bananas (the number cards): 6 × 5 = 30 bananas', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': 'Rashid', 'value': 5}, {'label': 'Ebtisam', 'value': 30}], 'diff': '?', 'answer': 30}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 3 × 4 = 12. 7 is 3 more, not 3 times.', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': '4', 'value': 4}, {'label': '3 times', 'value': 12}], 'diff': '?', 'answer': 12}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Fatima right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 3 × 4 = 12. 7 is 3 more, not 3 times.', tool={'k': 'barmodel', 'mode': 'compare', 'bars': [{'label': '4', 'value': 4}, {'label': '3 times', 'value': 12}], 'diff': '?', 'answer': 12}),
     ],
 })

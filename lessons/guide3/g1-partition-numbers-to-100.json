@@ -25,5 +25,5 @@
   {"n": 23, "say": "Let's check what each one makes.", "ask": "What are 8 tens worth?", "look_for": {"right": "80 + 7", "mistake": "Circles 8 + 7: reads the digits, not their values."}},
   {"n": 24, "say": "Let's check what the 3 in 32 is worth.", "ask": "What are 3 tens worth?", "look_for": {"right": "No. 32 = 30 + 2", "mistake": "Says Yes because 32 has a 3 and a 2."}},
   {"n": 25, "say": "The first card is the tens.", "ask": "What is 59 split into tens and ones?", "look_for": {"right": "For example 59 = 50 + 9 or 15 = 10 + 5.", "mistake": "Makes 59 and writes 5 + 9: forgets 5 tens is 50."}},
-  {"n": 26, "say": "Find which part is the tens.", "ask": "What is 90 + 3?", "look_for": {"right": "No. 90 + 3 = 93", "mistake": "Agrees with Tiny that it is 39."}}
+  {"n": 26, "say": "Find which part is the tens.", "ask": "What is 90 + 3?", "look_for": {"right": "No. 90 + 3 = 93", "mistake": "Agrees with Dana that it is 39."}}
  ]}

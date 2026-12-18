@@ -47,7 +47,7 @@ L = dict(
     wedo=[
         dict(prompt="Count. Write &lt;, &gt; or =.", svg=pair(43, 47, labels=True), work=sign(43, 47), a="43 &lt; 47"),
         dict(prompt="Write &lt;, &gt; or =.", work=sign(26, 29) + sign(93, 92), a="26 &lt; 29 · 93 &gt; 92"),
-        dict(prompt="Tiny says: “The tens are the same. I compare the ones.” Circle True or False.", svg=pair(34, 36, labels=True),
+        dict(prompt="Amna says: “The tens are the same. I compare the ones.” Circle True or False.", svg=pair(34, 36, labels=True),
              work=TF, a="True. 34 and 36 both have 3 tens. 4 ones &lt; 6 ones."),
         dict(prompt="Circle the number that is less.", work=mc([74, 79, 77]), a="a) 74"),
     ],
@@ -88,7 +88,7 @@ L["guide"] = guide(
     ido_watch=["<b>Compares the tens digits (5 and 5) and says equal:</b> “The tens are the same. Now look at the ones.”",
                "<b>Mixes up &lt; and &gt;:</b> “The open side faces the greater number.”"],
     talk="Partner A builds 2 numbers with the same tens. Partner B says the sentence and writes the sign. Swap.",
-    wedo_watch=["<b>Circles 79 as less:</b> “Same tens. Which has fewer ones?”", "<b>Says False for Tiny:</b> “Touch the tens. Are they the same?”"],
+    wedo_watch=["<b>Circles 79 as less:</b> “Same tens. Which has fewer ones?”", "<b>Says False for Amna:</b> “Touch the tens. Are they the same?”"],
     stuck="Build both numbers with base 10. Put a card over the tens. Compare the ones only.",
     indep="Check every child's first ★ problem within 2 minutes. Base 10 on every table. Read each question aloud.",
     skip="Protect: same tens, compare the ones, write the sign. Leave ★★★ (circle all, between) until the signs are secure.",
@@ -131,8 +131,8 @@ attach(L, {
         N("In this problem we compare without a picture.", "26 and 29: 2 tens each, 6 ones &lt; 9 ones. 93 and 92: 9 tens each, 3 ones &gt; 2 ones.",
           ["Say the tens: same.", "Compare the ones.", "Write the sign."], "Frame: “The tens are the same, so I compare the ones.”",
           "Build 26 and 29 with base 10 first.", "Comparing the tens digit only. Response: “Same tens. Look at the ones.”", tools=[PV(29)]),
-        N("In this problem we check Tiny's rule.", "Tiny is right: same tens, so the ones decide. 34 &lt; 36.", ["Touch the tens: 3 and 3.", "Ones: 4 and 6.", "Circle True."],
-          "Frame: “Tiny is right because the tens are the same.”", "Point to tens, then ones.", "Circling False. Response: “Are the tens the same?”"),
+        N("In this problem we check Amna's rule.", "Amna is right: same tens, so the ones decide. 34 &lt; 36.", ["Touch the tens: 3 and 3.", "Ones: 4 and 6.", "Circle True."],
+          "Frame: “Amna is right because the tens are the same.”", "Point to tens, then ones.", "Circling False. Response: “Are the tens the same?”"),
         N("In this problem we choose the number that is less.", "74, 79, 77 all have 7 tens. 4 ones is the fewest, so 74 is less.",
           ["Tens: all 7.", "Ones: 4, 9, 7.", "Circle 74."], "Frame: “74 is less than 79.”", "Show 3 numbers on a hundred square row.",
           "Circling 79. Response: “Less means fewer ones here.”", tools=[HS(74, 77, 79)]),
@@ -373,7 +373,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='43 is ___ 47.', correct_when='Says it: 43 < 47 (43 is less than 47)', tool={'k': 'compare', 'a': 43, 'b': 47}),
         dict(mode='say', prompt='Say greater than, less than or equal to.', frame='26 is ___ 29.', correct_when='Says it: 26 < 29 · 93 > 92 (26 is less than 29)', tool={'k': 'compare', 'a': 26, 'b': 29}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True. 34 and 36 both have 3 tens. 4 ones < 6 ones.', tool={'k': 'compare', 'a': 34, 'b': 36}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Amna right?', choices=['yes', 'no'], answer='yes', correct_when='Shows yes (card or thumb up): True. 34 and 36 both have 3 tens. 4 ones < 6 ones.', tool={'k': 'compare', 'a': 34, 'b': 36}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[73, 74, 75], answer=74, correct_when='Shows the 74 card: a) 74', tool={'k': 'hundred', 'shade': [74, 77, 79]}),
     ],
     "youdo": [

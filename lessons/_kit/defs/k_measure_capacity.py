@@ -50,7 +50,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Count the full cups that fill the bottle.", svg=cups_fill("bottle", 3), wide=True, work=fr("The capacity is {B} cups."), a="3"),
-        dict(prompt="Tiny says: “The capacity of the jug is 3 cups.” Look at the cups. Circle True or False.",
+        dict(prompt="Rashid says: “The capacity of the jug is 3 cups.” Look at the cups. Circle True or False.",
              svg=cups_fill("jug", 3, full=False), wide=True, work=TF, a="False. The cups are not full."),
         dict(prompt="4 cups fill 1 jug. How many cups fill 2 jugs?", svg=cups_fill("jug", 4, s=0.7), wide=True, work=fr("{B} cups"),
              a="8 (4 and 4 more)"),
@@ -61,7 +61,7 @@ L = dict(
         dict(stars=1, prompt="Count the full cups.", svg=cups_fill("pot", 5, s=0.7), wide=True, work=fr("The capacity is {B} cups."), a="5"),
         dict(stars=1, prompt="Count the full cups.", svg=cups_fill("tall", 2, s=0.8), wide=True, work=fr("The capacity is {B} cups."), a="2"),
         dict(stars=1, prompt="Count the full cups.", svg=cups_fill("bucket", 7, s=0.7), wide=True, work=fr("The capacity is {B} cups."), a="7"),
-        dict(stars=2, prompt="Tiny says: “The capacity of the bottle is 6 cups.” Look at the cups. Circle True or False.",
+        dict(stars=2, prompt="Rashid says: “The capacity of the bottle is 6 cups.” Look at the cups. Circle True or False.",
              svg=cups_fill("bottle", 6, full=False, s=0.7), wide=True, work=TF, a="False. The cups are not full."),
         dict(stars=2, prompt="3 cups fill 1 bottle. How many cups fill 2 bottles?", svg=cups_fill("bottle", 3, s=0.7), wide=True, work=fr("{B} cups"), a="6"),
         dict(stars=2, prompt="Which has the greater capacity? Circle it.", svg=labeled([cups_fill("tank", 9, s=0.55), cups_fill("jug", 4, s=0.55)], gap=40),
@@ -74,7 +74,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="2 cups fill 1 glass. How many cups fill 2 glasses?", svg=cups_fill("tall", 2, s=0.6), work=fr("{B} cups"), a="4"),
-        dict(wide=True, prompt="Tiny says: “The capacity of the bucket is 4 cups.” The cups are not full. Is Tiny right?",
+        dict(wide=True, prompt="Rashid says: “The capacity of the bucket is 4 cups.” The cups are not full. Is Rashid right?",
              svg=cups_fill("bucket", 4, full=False, s=0.6), work=YN, a="No. Each cup must be full."),
     ],
 )
@@ -98,12 +98,12 @@ L["guide"] = guide(
     ido_watch=["<b>Counts cups that are not full:</b> “Is the cup full? Fill it to the top.”",
                "<b>Loses count:</b> “Put a cube in a pot for each cup you pour.”"],
     talk="A pours, B counts. B says the stem: “___ cups fill the jug.” Swap.",
-    wedo_watch=["<b>Agrees with Tiny (cups not full):</b> “Look at each cup. Is it full to the top?”",
+    wedo_watch=["<b>Agrees with Rashid (cups not full):</b> “Look at each cup. Is it full to the top?”",
                 "<b>Says 4 for 2 jugs:</b> “4 for 1 jug and 4 more for the next. Count them all.”"],
     stuck="Use real cups and a jug. Pour one cup at a time and put a cube aside for each cup.",
     indep="Check every student's first ★ problem within 2 minutes. Cups, a jug and water or rice on a tray. Read each problem aloud.",
     skip="Protect: count full cups and say the stem. Leave the ★★★ problems until counting full cups is secure.",
-    exits=["2 cups for 1 glass, 4 for 2 glasses: scales up.", "Bucket, cups not full: Tiny is not right (every cup must be full)."],
+    exits=["2 cups for 1 glass, 4 for 2 glasses: scales up.", "Bucket, cups not full: Rashid is not right (every cup must be full)."],
     show="Pour 3 cups that are not full into a jug. “Is the capacity 3 cups? How do you know?” (No: the cups are not full.)",
     stems="“___ cups fill the ___.” “The capacity of the ___ is ___ cups.”",
     support="Plastic cups (all the same), a jug, a bucket, a bottle, water or rice, a tray, cubes to tally.",
@@ -135,7 +135,7 @@ attach(L, {
     "wedo": [
         N("In this problem 3 cups fill the bottle.", "3 full cups: capacity 3 cups.", ["Count the full cups.", "Write 3."], "Partner says the stem.",
           "Point and count.", "Writing 4. Response: “Touch each cup.”", tools=[CT(3)]),
-        N("In this problem we check Tiny.", "The cups are not full, so they do not count as 3 full cups. Tiny is not right.",
+        N("In this problem we check Rashid.", "The cups are not full, so they do not count as 3 full cups. Rashid is not right.",
           ["Look at each cup.", "Full? No.", "Circle False."], "Frame: “False. The cups are not full.”", "Pour 3 half cups into a real jug.",
           "Circling True. Response: “Is each cup full to the top?”", tools=[JUG([1.0, 0.5])]),
         N("In this problem we fill 2 jugs.", "4 cups for 1 jug and 4 more for the next: 8 cups.", ["4 for the first jug.", "Count on 4 more: 5, 6, 7, 8."],
@@ -151,7 +151,7 @@ attach(L, {
           "Frame: “The capacity is 2 cups.”", "Point and count.", "Writing 1. Response: “Touch each cup.”", tell="“Touch each cup.”", tools=[CT(2)]),
         N("In this problem 7 cups fill the bucket.", "★ 7 full cups: capacity 7 cups.", ["Count the top row: 5.", "Count on: 6, 7."],
           "Frame: “The capacity is 7 cups.”", "Cross off each cup.", "Writing 5. Response: “Count the second row too.”", tell="“Count both rows.”", tools=[CT(7)]),
-        N("In this problem we check Tiny.", "★★ The cups are not full: Tiny is not right.", ["Is each cup full?", "Circle False."],
+        N("In this problem we check Rashid.", "★★ The cups are not full: Rashid is not right.", ["Is each cup full?", "Circle False."],
           "Frame: “False. The cups are not full.”", "Show half cups with real water.", "Circling True. Response: “Look at the top of each cup.”",
           tell="“Every cup must be full.”", tools=[JUG([1.0, 0.55])]),
         N("In this problem we fill 2 bottles.", "★★ 3 cups fill 1 bottle, and 3 more fill the next: 6 cups.", ["3 for 1 bottle.", "3 more for the next.", "Count all: 6."],
@@ -169,7 +169,7 @@ attach(L, {
     "exit": [
         N("In this problem we fill 2 glasses.", "2 cups for 1 glass and 2 more for the next: 4.", ["2 for 1 glass.", "2 more for the next.", "Write 4."], "Read it aloud.", "Read aloud; allow counters.",
           "Writing 2. Note it.", reveals="Scales the unit count up.", tools=[CT(4)]),
-        N("In this problem we check Tiny.", "The cups are not full, so 4 cups that are not full are not 4 cups: Tiny is not right.", ["Look at the cups.", "Full? No.", "Circle No."], "Read it aloud.",
+        N("In this problem we check Rashid.", "The cups are not full, so 4 cups that are not full are not 4 cups: Rashid is not right.", ["Look at the cups.", "Full? No.", "Circle No."], "Read it aloud.",
           "Read aloud.", "Circling Yes. Note it; reteach full cups.", reveals="Knows every unit must be full.", tools=[JUG([1.0, 0.5])]),
     ],
 })
@@ -255,7 +255,7 @@ L["warm4_guides"] = [
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Capacity as "how many full cups fill it": pouring full cups and counting each pour (planned pourfill) is the structure;
 # the measuring jug read in cups is the built picture of the same fill; the cups themselves (picture counters) are the
-# count. Tiny's half cups: the half-full non-example. "2 jugs?": equal groups of cups. Warm-ups: their own skill.
+# count. Rashid's half cups: the half-full non-example. "2 jugs?": equal groups of cups. Warm-ups: their own skill.
 from lessons import set_best, set_support_tools  # noqa: E402
 PF = lambda cont, n, **k: dict({"k": "pourfill", "container": cont, "cups": n, "unit": "cup", "answer": n}, **k)
 JC = lambda n: {"k": "jug", "value": n, "max": max(8, n), "step": 1, "unit": "cups"}
@@ -340,7 +340,7 @@ set_nopencil(L, {
     ],
     "wedo": [
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 (fingers or the 3 card): 3', tool={'k': 'jug', 'value': 3, 'max': 8, 'step': 1, 'unit': 'cups'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. The cups are not full.', tool={'k': 'jug', 'scale': False, 'jugs': [1.0, 0.5]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Rashid right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. The cups are not full.', tool={'k': 'jug', 'scale': False, 'jugs': [1.0, 0.5]}),
         dict(mode='hold_up', card='fingers', prompt='Show how many cups with your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8 (4 and 4 more)', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'total': '?', 'answer': 8, 'item': 'cups'}),
         dict(mode='point', prompt='Point to the one that has the greater capacity.', at=1, correct_when='Points to A (4 cups is more than 2 cups)', tool={'k': 'cube', 'towers': [4, 2]}),
     ],
@@ -348,7 +348,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[4, 5, 6], answer=5, correct_when='Shows 5 (fingers or the 5 card): 5', tool={'k': 'jug', 'value': 5, 'max': 8, 'step': 1, 'unit': 'cups'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[1, 2, 3], answer=2, correct_when='Shows 2 (fingers or the 2 card): 2', tool={'k': 'jug', 'value': 2, 'max': 8, 'step': 1, 'unit': 'cups'}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7', tool={'k': 'jug', 'value': 7, 'max': 8, 'step': 1, 'unit': 'cups'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. The cups are not full.', tool={'k': 'jug', 'scale': False, 'jugs': [1.0, 0.55]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Rashid right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. The cups are not full.', tool={'k': 'jug', 'scale': False, 'jugs': [1.0, 0.55]}),
         dict(mode='hold_up', card='fingers', prompt='Show how many cups with your fingers or a card.', choices=[5, 6, 7], answer=6, correct_when='Shows 6 (fingers or the 6 card): 6', tool={'k': 'equalgroups', 'groups': 2, 'each': 3, 'total': '?', 'answer': 6, 'item': 'cups'}),
         dict(mode='point', prompt='Point to the one that has the greater capacity.', at=1, correct_when='Points to A (9 cups)', tool={'k': 'cube', 'towers': [9, 4]}),
         dict(mode='point', prompt='Point to all the rows of full cups.', correct_when='Points to A and C', tool={'k': 'jug', 'scale': False, 'jugs': [1.0, 0.55]}),
@@ -356,6 +356,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show how many cups with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'equalgroups', 'groups': 2, 'each': 2, 'total': '?', 'answer': 4, 'item': 'cups'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. Each cup must be full.', tool={'k': 'jug', 'scale': False, 'jugs': [1.0, 0.5]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Rashid right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. Each cup must be full.', tool={'k': 'jug', 'scale': False, 'jugs': [1.0, 0.5]}),
     ],
 })

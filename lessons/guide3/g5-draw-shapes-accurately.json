@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "The angles in a triangle add to 180°.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Khawla right?",
    "look_for": {
     "right": "False. 100 + 90 = 190. The angles in a triangle sum to 180°.",
     "mistake": "Agreeing that 100° and 90° can fit."
@@ -184,7 +184,7 @@
   {
    "n": 21,
    "say": "The angles in a triangle add to 180°.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Khawla right?",
    "look_for": {
     "right": "False. 100 + 90 = 190. The angles in a triangle sum to 180°.",
     "mistake": "Agreeing that 100° and 90° can fit."

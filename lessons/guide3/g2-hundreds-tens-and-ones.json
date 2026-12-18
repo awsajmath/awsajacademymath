@@ -202,7 +202,7 @@
   {
    "n": 23,
    "say": "Look at the value on each counter, not just the column.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Hamad right?",
    "look_for": {
     "right": "No. The 100 counters are in the tens column. The number is 501",
     "mistake": "Says yes: counts 5 counters in the tens, not their value."
@@ -229,10 +229,10 @@
   {
    "n": 26,
    "say": "Put the hundreds first, then the tens, then the ones.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Nouf right?",
    "look_for": {
     "right": "No. The number is 326",
-    "mistake": "Says yes: writes the digits in the order Tiny says them."
+    "mistake": "Says yes: writes the digits in the order Nouf says them."
    }
   },
   {

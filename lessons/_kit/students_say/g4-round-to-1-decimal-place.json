@@ -14,7 +14,7 @@
   "604287db31": "6.95 is *halfway* / between 6.90 and 7.00. / Halfway rounds up. | 6.95 rounds to [7.0]. / I keep 1 decimal place.",
   "7a58ff0a63": "5.63 is between / 5.60 and 5.70. / *Halfway* is 5.65. | 5.63 is before halfway. / 5.63 rounds to [5.6].",
   "e08aa19024": "3.75 is *halfway* / between 3.70 and 3.80. / Halfway rounds up. | 3.75 rounds to [3.8].",
-  "c185e83d99": "1 decimal place / keeps a *tenths digit*. | 34.04 rounds to [34.0], / not 34. / I circle [False].",
+  "9ee479baf4": "1 decimal place / keeps a *tenths digit*. | 34.04 rounds to [34.0], / not 34. / I circle [False].",
   "f9b24e4068": "10.65 is *halfway* / between 10.60 and 10.70. / Halfway rounds up. | 10.65 rounds to [10.7]. / I circle [b].",
   "2412a8aea0": "2.31 is between / 2.30 and 2.40. / *Halfway* is 2.35. | 2.31 is before halfway. / 2.31 rounds to [2.3].",
   "4813028265": "8.57 is between / 8.50 and 8.60. / *Halfway* is 8.55. | 8.57 is past halfway. / 8.57 rounds to [8.6].",

@@ -23,9 +23,9 @@
   "b7d9ceebd4": "Each digit says / *how many* / in its column. | I drew [4] hundreds, / [7] tens / and [6] ones.",
   "06d39908ca": "The digit's *place* / gives its value. | 832 has [3] tens. / 457 has [4] hundreds.",
   "bc7d500aab": "A 0 or / no digit / means *none*. | 209 has [0] tens. / 73 has [0] hundreds.",
-  "3d51b282f0": "The *label* / tells the value. | 5 hundreds and 1 one. / The number is [501]. / Tiny is [not right].",
+  "d4a48e7cb6": "The *label* / tells the value. | 5 hundreds and 1 one. / The number is [501]. / Hamad is [not right].",
   "27e347c7b2": "10 tens make / *1 hundred*. / 10 ones make 1 ten. | 400 + 210 + 14 / = [624].",
   "5b87ac8f0c": "Each column has / its *own value*. / 3 counters are tens or ones. | Mo can make [330], / [321], [312] or [303].",
-  "ee08506000": "The *order* does not / change the number. | 3 hundreds, 2 tens, / 6 ones is [326]. / Tiny is [not right]."
+  "c96be12c34": "The *order* does not / change the number. | 3 hundreds, 2 tens, / 6 ones is [326]. / Nouf is [not right]."
  }
 }

@@ -58,7 +58,7 @@ L = dict(
         dict(stars=1, wide=True, prompt="How many 10 dh coins?", svg=kcoins(10, 1, 10, 50, 10, 10), work=kfr("{B} coins"), a="4"),
         dict(stars=2, wide=True, prompt="Circle all the 50 dh coins.", svg=kcoins(50, 5, 50, 25, 1, 50), a="the 1st, 3rd and 6th coins (3 coins)"),
         dict(stars=2, wide=True, prompt="Circle the coin with the smallest value.", svg=kcoins(25, 5, 10, 1), a="the 1 dh coin"),
-        dict(stars=3, wide=True, prompt="Tiny says: “QR 1 is a coin.” Is Tiny right?", svg=kmoney([1], [1]), work=yes_no(),
+        dict(stars=3, wide=True, prompt="Tamim says: “QR 1 is a coin.” Is Tamim right?", svg=kmoney([1], [1]), work=yes_no(),
              a="No. QR 1 is a note (paper money). The 1 dh coin is round."),
     ],
     exit=[
@@ -84,7 +84,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A reads each coin. B points and says the stem. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Counts all coins:</b> “Touch only the 5 dh coins.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each question aloud. Real or paper coins on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: naming each coin by its value. Leave Tiny (★★★) for later.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: naming each coin by its value. Leave Tamim (★★★) for later.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Finds the 50 dh coin.</li><li>Counts the 25 dh coins: 2.</li></ul>
 <h4>Show call</h4><p>Hold up a 5 dh and a 10 dh coin. “Which has the greater value? How do you know?” (10: read the number.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -127,7 +127,7 @@ for p, g in zip(L["youdo"], [
     _gd(point="★★ Smallest value: 1 dh.", steps=["Read the numbers: 25, 5, 10, 1.", "Find the smallest number.", "Circle it."], tell="“Smallest value means the smallest number.”",
         ell="Teach smallest = worth the least.", tier2="Number cards in order.", watch="Circling 5 or 10. Response: “Which number is the smallest?”", tools=[M([25, 5, 10, 1])]),
     _gd(point="★★★ QR 1 is a note, not a coin.", steps=["Look: is it round or paper?", "QR 1 is paper: a note.", "Circle No."], tell="“Coins are round. Notes are paper.”",
-        ell="Frame: “Tiny is not right because ___.”", tier2="Hold a paper note and a coin.", watch="Saying yes because it says 1. Response: “Is it round?”",
+        ell="Frame: “Tamim is not right because ___.”", tier2="Hold a paper note and a coin.", watch="Saying yes because it says 1. Response: “Is it round?”",
         reveals="Tells coins and notes apart. Skip if overloaded.", tools=[M([1], [1])]),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
@@ -139,7 +139,7 @@ add_intros(L,
     ido=["In this problem we name each coin.", "In this problem we count coins and notes."],
     wedo=["In this problem we find the 25 dh coin.", "In this problem we count the 5 dh coins.", "In this problem we find the greatest value."],
     youdo=["In this problem we find the 1 dh coin.", "In this problem we count the 10 dh coins.", "In this problem we circle all the 50 dh coins.",
-           "In this problem we find the smallest value.", "In this problem we check Tiny's idea."],
+           "In this problem we find the smallest value.", "In this problem we check Tamim's idea."],
     exit=["In this problem we find the 50 dh coin.", "In this problem we count the 25 dh coins."])
 
 # ---------- 26 Nov additions (QA qw1 w4): per-problem tools + Visual / concrete support card ----------
@@ -185,7 +185,7 @@ _SUP = {
                    visual=["Read each coin aloud.", "Ring every coin that says 50: 3 rings."], say="“Circle all: every 50 dh coin, not just one.”", tools=[M([50, 5, 50, 25, 1, 50])]),
               _cmpv([25, 5, 10, 1], most=False),
               dict(concrete=["Hold a paper QR 1 note and a 1 dh coin.", "Feel them: the coin is round and hard, the note is paper."], visual=["Ring the round one: coin.", "Box the paper one: note."],
-                   say="“QR 1 is paper, so it is a note. Tiny is not right.”", tools=[M([1], [1])])],
+                   say="“QR 1 is paper, so it is a note. Tamim is not right.”", tools=[M([1], [1])])],
     "exit": [_find([5, 50, 10], 50), _find([25, 1, 25], 25, "count")],
 }
 for _k, _lst in _SUP.items():
@@ -301,7 +301,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'coins', 'coins': [10, 1, 10, 50, 10, 10], 'bills': []}),
         dict(mode='point', prompt='Point to all the 50 dh coins.', at=1, correct_when='Points to the 1st, 3rd and 6th coins (3 coins)', tool={'k': 'coins', 'coins': [50, 5, 50, 25, 1, 50], 'bills': []}),
         dict(mode='point', prompt='Point to the coin with the smallest value.', correct_when='Points to the 1 dh coin', tool={'k': 'coins', 'coins': [25, 5, 10, 1], 'bills': []}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. QR 1 is a note (paper money). The 1 dh coin is round.', tool={'k': 'coins', 'coins': [1], 'bills': [1]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tamim right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. QR 1 is a note (paper money). The 1 dh coin is round.', tool={'k': 'coins', 'coins': [1], 'bills': [1]}),
     ],
     "exit": [
         dict(mode='point', prompt='Point to the 50 dh coin.', at=2, correct_when='Points to the 50 dh coin (2nd)', tool={'k': 'coins', 'coins': [5, 50, 10], 'bills': []}),

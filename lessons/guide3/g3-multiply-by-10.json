@@ -13,7 +13,7 @@
   {"n": 11, "say": "Let's find 7 groups of 10.", "ask": "What is 7 × 10?", "look_for": {"right": "70", "mistake": "Writes 17: adds 7 + 10."}},
   {"n": 12, "say": "Let's move every counter 1 column to the left.", "ask": "What is 35 × 10?", "look_for": {"right": "350", "mistake": "Draws 3 tens and 5 ones again: does not move the counters."}},
   {"n": 13, "say": "7 × 6 = 42, so 7 tens × 6 = 42 tens.", "ask": "What are 42 tens worth?", "look_for": {"right": "420 (42 tens)", "mistake": "Writes 42: forgets the answer is tens."}},
-  {"n": 14, "say": "Tiny says 45 × 10 = 4,500.", "ask": "Is Tiny right?", "look_for": {"right": "No: 45 × 10 = 450.", "mistake": "Says yes: moves the digits 2 places, which is × 100."}},
+  {"n": 14, "say": "Dalal says 45 × 10 = 4,500.", "ask": "Is Dalal right?", "look_for": {"right": "No: 45 × 10 = 450.", "mistake": "Says yes: moves the digits 2 places, which is × 100."}},
   {"n": 15, "say": "Multiply by 10.", "ask": "What is 10 × 6?", "look_for": {"right": "40, 60, 90", "mistake": "Writes 14."}},
   {"n": 16, "say": "Multiply in a column.", "ask": "What do you do first?", "look_for": {"right": "300", "mistake": "Writes 30."}},
   {"n": 17, "say": "Solve the word problem.", "ask": "How many meters does she run?", "look_for": {"right": "180 m", "mistake": "Writes 36."}},

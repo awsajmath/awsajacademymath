@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Look at the ends, not the letters.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Talal right?",
    "look_for": {
     "right": "No. It is a ray.",
     "mistake": "Says Yes because it has 2 letters."

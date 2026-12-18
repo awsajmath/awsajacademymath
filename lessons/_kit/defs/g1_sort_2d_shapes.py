@@ -78,10 +78,10 @@ L = dict(
              notes="ASK: 'What is the same about every shape in this group?' Count the sides of each: 3, 3, 3. Then 4, 4, 4. SAY: 'These shapes are grouped together because they have 3 sides.' Write the labels in the blank boxes. ASK: 'Did color help? No: the colors are mixed.'"),
     ],
     wedo=[
-        dict(prompt="Tiny sorted these. Circle 2 mistakes.",
+        dict(prompt="Rashid sorted these. Circle 2 mistakes.",
              svg=hp(["squares", "pentagons"], [[(SQUARE, "blue"), (THIN, "blue"), (turn(SQUARE, 25), "blue")], [(PENT, "green"), (HEX, "green"), (PENT_IRR, "green")]], write=True),
              a="The rectangle is not a square. The hexagon is not a pentagon.",
-             notes="ASK: 'What mistakes has Tiny made?' Count the sides of every shape before you decide. The thin shape has 4 sides but they are not equal: a rectangle. One green shape has 6 sides: a hexagon. Circle both."),
+             notes="ASK: 'What mistakes has Rashid made?' Count the sides of every shape before you decide. The thin shape has 4 sides but they are not equal: a rectangle. One green shape has 6 sides: a hexagon. Circle both."),
         dict(prompt="Sort: triangle or not a triangle.", svg=sortpic([(TRI, "yellow"), (TRI5, "blue"), (SCALENE, "pink"), (SQUARE, "green"), (TRI_R, "orange")], ["triangle", "not a triangle"]),
              a="triangle: A, C, E · not a triangle: B, D",
              notes="ASK: 'Which shape was hardest to sort? Why?' B looks a bit like a triangle, but count: it has 5 sides. SAY: 'Count, do not guess.'"),
@@ -141,7 +141,7 @@ L["guide"] = {
 <h4>Routine</h4><p>See it, touch (count the sides), place it, say the rule.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Name the shapes and count sides and vertices.</li><li>Sort into given labeled groups first (triangles, squares).</li><li>Read a finished sort: “What is the rule?”</li><li>Choose your own rule and sort.</li><li>Order shapes from fewest to most sides.</li><li>Draw shapes that fit a rule.</li></ol>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A places a shape, partner B says the rule; swap.</p>
-<h4>Watch for</h4><ul><li><b>Mis-grouped irregular shapes (Tiny):</b> “Count the sides of every shape before you group it.”</li><li><b>Judging by look:</b> the 5-sided shape that looks like a triangle.</li><li><b>Curved shapes:</b> a half circle has a curve, so it goes in curved.</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Mis-grouped irregular shapes (Rashid):</b> “Count the sides of every shape before you group it.”</li><li><b>Judging by look:</b> the 5-sided shape that looks like a triangle.</li><li><b>Curved shapes:</b> a half circle has a curve, so it goes in curved.</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ sort within 2 minutes. Shape tiles and hoops on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: sort by number of sides into two labeled hoops and say the rule. Leave ordering, drawing and “make your own rule” until sorting by one rule is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Khawla's triangles and hexagons: correct. Shows: reads a sort by counting sides, not by look.</li><li>The right triangle: a) triangle. Shows: names a shape by counting its sides, not by look.</li></ul>
@@ -176,7 +176,7 @@ for p, g in zip(L["ido"], [
         watch="Saying “color” when colors are mixed. Response: “Look again: count the sides.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we find Tiny's 2 mistakes.", point="Check a sort by counting every shape.", say="“What mistakes has Tiny made?”", student="“The rectangle is not a square because its sides are not equal.”",
+    _gd(intro="In this problem we find Rashid's 2 mistakes.", point="Check a sort by counting every shape.", say="“What mistakes has Rashid made?”", student="“The rectangle is not a square because its sides are not equal.”",
         ell="Teach “mistake” = in the wrong group.", tier2="Count each shape's sides and write the number beside it.",
         watch="Missing the thin rectangle. Response: “4 sides, but are they all the same length?”", reveals="Counts every shape, not just the look."),
     _gd(intro="In this problem we sort: triangle or not a triangle.", point="Triangle or not: count the sides, do not guess.", say="“Which shape was hardest to sort? Why?”", student="“B is not a triangle because it has 5 sides.”",
@@ -284,7 +284,7 @@ SUPPORT = {
     "ido": [S_sort("triangles", "squares", ["triangle", {"name": "square", "rotate": 20}, "isosceles triangle", "square"]),
             S(["Put the tiles of each hoop in 2 piles.", "Count the sides of every tile in pile 1: 3, 3, 3.", "Pile 2: 4, 4, 4."], ["Write the number of sides under each shape.", "What number is the same in each hoop?"],
               "“The rule is what every shape in the group has.”", [SH("triangle", "right triangle", "square", "rectangle", "kite")])],
-    "wedo": [S(["Make Tiny's 2 hoops with tiles.", "Count the sides of every tile.", "Lay a ruler on each side of the thin shape: not equal, a rectangle.", "Find the 6-sided one."],
+    "wedo": [S(["Make Rashid's 2 hoops with tiles.", "Count the sides of every tile.", "Lay a ruler on each side of the thin shape: not equal, a rectangle.", "Find the 6-sided one."],
                ["Write the side count next to each shape.", "Circle the ones that do not match the label."], "“Count every shape. Do not trust the look.”",
                [SH("square", "rectangle", "pentagon", "hexagon")]),
              S_sort("triangle", "not a triangle", ["triangle", IRR("pentagon"), IRR("triangle"), "square", "right triangle"]),

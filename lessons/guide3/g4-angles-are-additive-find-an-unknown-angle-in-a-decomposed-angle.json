@@ -120,11 +120,11 @@
   },
   {
    "n": 14,
-   "say": "Check Tiny's answer: subtract the part from the whole.",
-   "ask": "Is Tiny right that the missing angle is 125°?",
+   "say": "Check Dhiyab's answer: subtract the part from the whole.",
+   "ask": "Is Dhiyab right that the missing angle is 125°?",
    "look_for": {
     "right": "No. 90° − 35° = 55°.",
-    "mistake": "Agrees with Tiny: adds 90 + 35."
+    "mistake": "Agrees with Dhiyab: adds 90 + 35."
    }
   },
   {

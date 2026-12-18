@@ -15,7 +15,7 @@
   "e753e8846b": "A square has / *4 equal sides*. | 36 ÷ 4 = [9]. / 1 side is [9] cm.",
   "4cfad263b2": "Each corner is *60°*. / 2 corners meet at a. | 60 + 60 = [120]. / a = [120]°.",
   "645bb4afb6": "*Opposite sides* / of a rectangle are equal. | a = [9] cm. / b = [4] cm.",
-  "4575645540": "The diagonal cuts 90° / into *2 equal parts*. | 90 ÷ 2 = [45], not 40. / It is [false].",
+  "19a6681501": "The diagonal cuts 90° / into *2 equal parts*. | 90 ÷ 2 = [45], not 40. / It is [false].",
   "7eaa6828d4": "The corner is *90°*. / 60° is one part. | 90 − 60 = [30]. / a = [30]°.",
   "93ea22bb08": "*Opposite sides* / of a rectangle are equal. | a = [12] cm. / b = [5] cm.",
   "d251917920": "*Whole − part*: / bottom 10 is top 6 and a. / Left 7 is 3 and b. | 10 − 6 = [4]. / 7 − 3 = [4].",

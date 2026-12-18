@@ -106,7 +106,7 @@
    "ask": "What is 5,000 ÷ 100?",
    "look_for": {
     "right": "No. 5,000 ÷ 100 = 50",
-    "mistake": "Agrees with Tiny: moves the 5 only 1 place."
+    "mistake": "Agrees with Rashid: moves the 5 only 1 place."
    }
   },
   {

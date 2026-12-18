@@ -23,6 +23,6 @@
   {"n": 21, "say": "Add the values of the hundreds, tens and ones.", "ask": "What is the number?", "look_for": {"right": "257", "mistake": "Writes 1157: writes 1 hundred, 15 tens and 7 ones side by side."}},
   {"n": 22, "say": "Exchange 1 ten for 10 ones.", "ask": "What is 427 = 400 + 10 + ___?", "look_for": {"right": "17", "mistake": "Writes 7: does not exchange; 400 + 10 + 7 is only 417."}},
   {"n": 23, "say": "Each ten is worth 10, so count the tens in 10s.", "ask": "What is 25 tens worth?", "look_for": {"right": "250", "mistake": "Circles 25: reads 25 tens as 25 ones."}},
-  {"n": 24, "say": "Think about what 18 ones and 18 tens are worth.", "ask": "Is Tiny right?", "look_for": {"right": "No · 180 = 18 tens", "mistake": "Circles Yes: mixes up 18 ones and 18 tens."}},
+  {"n": 24, "say": "Think about what 18 ones and 18 tens are worth.", "ask": "Is Bilal right?", "look_for": {"right": "No · 180 = 18 tens", "mistake": "Circles Yes: mixes up 18 ones and 18 tens."}},
   {"n": 25, "say": "Exchange a hundred or a ten, and check the parts make 352.", "ask": "What is one new way to split 352?", "look_for": {"right": "For example 200 + 150 + 2 · 300 + 40 + 12", "mistake": "Writes 200 + 50 + 2: takes away a hundred but adds no tens."}}
  ]}

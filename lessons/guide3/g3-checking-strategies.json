@@ -16,7 +16,7 @@
   {"n": 14, "say": "Let's write the fact family for 4,563.", "ask": "Which number starts each subtraction?", "look_for": {"right": "2,160 + 2,403 = 4,563. 4,563 − 2,403 = 2,160.", "mistake": "Writes 2,403 − 2,160: starts from a part."}},
   {"n": 15, "say": "In this problem we check 371 + 465 = 836.", "ask": "What is 371 + 465?", "look_for": {"right": "371. Correct.", "mistake": "Doing 465 − 371."}},
   {"n": 16, "say": "In this problem we check Sara's answer.", "ask": "Is Sara right?", "look_for": {"right": "2,411. Yes, Sara is right.", "mistake": "Subtracts again."}},
-  {"n": 17, "say": "In this problem we estimate to show Tiny is wrong.", "ask": "Tiny says: 627 + ?", "look_for": {"right": "About 300, so 1,570 is far too big. The missing number is 316 (943 − 627).", "mistake": "Adds 627 + 943."}},
+  {"n": 17, "say": "In this problem we estimate to show Tamim is wrong.", "ask": "Tamim says: 627 + ?", "look_for": {"right": "About 300, so 1,570 is far too big. The missing number is 316 (943 − 627).", "mistake": "Adds 627 + 943."}},
   {"n": 18, "say": "Let's check your answers.", "ask": "Why is 1,570 far too big?", "look_for": {"right": "1: 371. Correct. · 2: 2,411. Yes, Sara is right. · 3: About 300. The missing number is 316.", "mistake": "Adds 627 + 943 for box 3: thinks 943 is a part."}},
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What is 2,317 + 1,195?", "look_for": {"right": "1: 4,647 − 1,432 = 3,215 · 2: 3,512, not 3,412. No.", "mistake": "Writes 3,215 − 1,432 for box 1: part take away part."}},
   {"n": 20, "say": "Check 567 − 152 = 415 by adding the 2 parts.", "ask": "What is 415 + 152?", "look_for": {"right": "567. Correct.", "mistake": "Subtracts again instead of adding back."}},

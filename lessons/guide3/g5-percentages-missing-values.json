@@ -102,11 +102,11 @@
   },
   {
    "n": 12,
-   "say": "Read Tiny's steps, then check them with the bar.",
-   "ask": "Is Tiny right?",
+   "say": "Read Maha's steps, then check them with the bar.",
+   "ask": "Is Maha right?",
    "look_for": {
     "right": "False. 200 × 10 = 2,000.",
-    "mistake": "Circles True: divides by 10 like Tiny instead of multiplying."
+    "mistake": "Circles True: divides by 10 like Maha instead of multiplying."
    }
   },
   {

@@ -21,5 +21,5 @@
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What is 848 ÷ 4?", "look_for": {"right": "1: 100; 6; 106 · 2: 212 cm", "mistake": "Writes 16 for 636 ÷ 6: drops the 0 tens."}},
   {"n": 20, "say": "Check each division fact.", "ask": "What is 400 ÷ 4?", "look_for": {"right": "True, True, False (102)", "mistake": "Circles True for 408 ÷ 4 = 12: drops the 0 tens."}},
   {"n": 21, "say": "Use 300 + 60 + 15 to divide by 3.", "ask": "What is 6 tens ÷ 3?", "look_for": {"right": "100 + 20 + 5 = 125", "mistake": "Writes 2 for 60 ÷ 3: forgets it is 2 tens."}},
-  {"n": 22, "say": "Tiny says 317 ÷ 5 = 63 r 2.", "ask": "What is 5 × 63 + 2?", "look_for": {"right": "True: 5 × 63 = 315; 315 + 2 = 317.", "mistake": "Circles False without checking by multiplying."}}
+  {"n": 22, "say": "Jassim says 317 ÷ 5 = 63 r 2.", "ask": "What is 5 × 63 + 2?", "look_for": {"right": "True: 5 × 63 = 315; 315 + 2 = 317.", "mistake": "Circles False without checking by multiplying."}}
  ]}

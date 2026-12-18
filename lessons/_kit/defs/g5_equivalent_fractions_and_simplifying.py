@@ -1,6 +1,6 @@
 """G5 · Equivalent fractions and simplifying. WRM Y6 Autumn Block 3 (Fractions A) Step 1.
 Sources: the step's Guide D teaching guide, teaching slides (two bars with the same shaded amount; list and ring the
-common factors of 6 and 9; fraction wall 5/10 = 1/2; Tiny's error 35/40 = 7/10; one step with the greatest common factor)
+common factors of 6 and 9; fraction wall 5/10 = 1/2; Jassim's error 35/40 = 7/10; one step with the greatest common factor)
 and worksheet (simplify, explain which do not simplify, build fractions to a target). Pictures are our own: fraction bars
 of the same length, factor lists with the common factors ringed, and ÷ arrows top and bottom."""
 from defs._yb17 import (BOX, SBOX, choices, finish, warm_guide, guide, learn_guide, xeq, fbars, R, col, C1, C2,
@@ -65,8 +65,8 @@ L = dict(
         dict(prompt="Simplify 4/8.", svg=stack(bars2((4, 8), (1, 2)), E((4, 8), "=", (None, None), fs=40)), a="4/8 = 1/2 (÷ 4)"),
         dict(prompt="Simplify 6/10.", svg=simp_pic(6, 10, 2), a="÷ 2: 6/10 = 3/5"),
         dict(prompt="Simplify 30/42 in one step.", svg=simp_pic(30, 42, 6), a="÷ 6: 30/42 = 5/7"),
-        dict(prompt="Tiny says 35/40 = 7/10. Circle Yes or No.", svg=E((35, 40), "=", (None, None), fs=44), work=choices(["Yes", "No"]),
-             a="No. ÷ 5 top and bottom: 35/40 = 7/8. Tiny divided 40 by 4."),
+        dict(prompt="Jassim says 35/40 = 7/10. Circle Yes or No.", svg=E((35, 40), "=", (None, None), fs=44), work=choices(["Yes", "No"]),
+             a="No. ÷ 5 top and bottom: 35/40 = 7/8. Jassim divided 40 by 4."),
     ],
     youdo=[
         dict(stars=1, prompt="Simplify 2/4.", svg=stack(bars2((2, 4), (1, 2)), E((2, 4), "=", (None, None), fs=40)), a="2/4 = 1/2"),
@@ -105,7 +105,7 @@ L["guide"] = guide(
     route=["6/9: ring 3 in both lists; ÷ 3 = 2/3. Bars show the same amount.", "12/16: ÷ 2 twice, or ÷ 4 in one step.", "5/10 on the bars: 5/10 = 1/2."],
     ido_watch=["<b>Different numbers top and bottom</b>: “Same factor, top and bottom.”", "<b>Stopping too soon</b> (6/8): “Any common factor left?”"],
     talk="Partner A finds a common factor, partner B divides; then check together for another common factor. Stem: “Both ___ and ___ can be divided by ___.”",
-    wedo_watch=["<b>Agreeing with Tiny</b> (35/40 = 7/10): “35 ÷ 5 = 7. 40 ÷ 5 = 8.”", "<b>Only halving</b>: “2 is not a factor of 35. Try 5.”"],
+    wedo_watch=["<b>Agreeing with Jassim</b> (35/40 = 7/10): “35 ÷ 5 = 7. 40 ÷ 5 = 8.”", "<b>Only halving</b>: “2 is not a factor of 35. Try 5.”"],
     stuck="Forced choice: “Divide by 2 or by 3?” Then ask them to check both numbers.",
     indep="Check every student's first ★ problem within 2 minutes. Multiplication charts on the tables for finding factors.",
     skip="Protect: divide by a common factor and check again. Leave the mixed number and the build-to-2/5 problem for later.",
@@ -163,8 +163,8 @@ finish(L, {
         sn("We simplify 6/10.", 6, 10, 2, you=False),
         sn("We simplify 30/42 in one step.", 30, 42, 6, you=False, extra_pt="6 is the greatest common factor.",
            watch="Stopping at 15/21. Response: “15 and 21 are both in the 3 times table. Divide again, or use 6.”"),
-        n_gen("We check what Tiny says.", "Tiny divided 35 by 5 but 40 by 4. ÷ 5 both: 35/40 = 7/8.", ["35 ÷ 5 = 7.", "40 ÷ 5 = 8.", "7/8, not 7/10.", "Circle No."],
-              "Frame: “Tiny is not right because ___.”", "Multiplication chart: column 5, find 35 and 40.", "Agreeing because 7/10 looks simple. Response: “Same factor top and bottom?”",
+        n_gen("We check what Jassim says.", "Jassim divided 35 by 5 but 40 by 4. ÷ 5 both: 35/40 = 7/8.", ["35 ÷ 5 = 7.", "40 ÷ 5 = 8.", "7/8, not 7/10.", "Circle No."],
+              "Frame: “Jassim is not right because ___.”", "Multiplication chart: column 5, find 35 and 40.", "Agreeing because 7/10 looks simple. Response: “Same factor top and bottom?”",
               [MC(5), FL([8, 40], ["35/40"])], you=False),
     ],
     "youdo": [
@@ -238,7 +238,7 @@ _add_support(L, {
     "ido": [SS(6, 9, 3), SS(12, 16, 4, "“Groups of 4 (or halve twice): 3 of 4 groups.”"), SS(5, 10, 5, "“5 tenths line up with 1 half.”")],
     "wedo": [SS(4, 8, 4), SS(6, 10, 2), SS(30, 42, 6, "“6 is the greatest common factor: one step.”"),
              _S(["Lay 40 strips of 1/40, shade 35 (or use a bar in 8 groups of 5).", "Group in 5s: 7 of 8 groups.", "Lay 10 tenth strips with 7 shaded: it is shorter."],
-                ["Draw a bar of 8 parts, shade 7. Draw a bar of 10 parts, shade 7. They do not match."], "“35 ÷ 5 = 7 and 40 ÷ 5 = 8. Tiny divided by different numbers.”",
+                ["Draw a bar of 8 parts, shade 7. Draw a bar of 10 parts, shade 7. They do not match."], "“35 ÷ 5 = 7 and 40 ÷ 5 = 8. Jassim divided by different numbers.”",
                 [{"k": "fractionbar", "den": 8, "shaded": 7}, {"k": "fractionbar", "den": 10, "shaded": 7}, MC(5)])],
     "youdo": [SS(2, 4, 2), SS(3, 9, 3), SS(4, 10, 2), SS(10, 15, 5), SS(18, 24, 6),
               _S(["Put out 4 whole strips. Next to them, 16 sixteenth strips with 12 shaded.", "Group the sixteenths in 4s: 3 of 4 groups.", "The 4 wholes stay."],

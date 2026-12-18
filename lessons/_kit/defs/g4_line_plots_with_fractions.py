@@ -68,7 +68,7 @@ L = dict(
              svg=WR(side(P(0, 2, 4, [E(1, 4), E(3, 4), E(3, 4), E(5, 4), E(7, 4)], W=760, fs=23), xeq([("m", None, None, 4), "−", (None, 4), "=", ("m", None, None, 4)], fs=40), gap=40)), a="1 3/4 − 1/4 = 1 2/4 inches"),
         dict(prompt="Find how many leaves are longer than 4/8 inch.", svg=P(0, 1, 8, [E(2), E(4), E(4), E(5), E(6), E(6), E(7)]),
              work=frame(f'{BOX} leaves'), a="4 leaves"),
-        dict(prompt="Tiny says the difference between the longest and the shortest is 5/8. Is Tiny right?",
+        dict(prompt="Esraa says the difference between the longest and the shortest is 5/8. Is Esraa right?",
              svg=P(0, 1, 8, [E(3), E(4), E(4), E(5), E(7)]), work=choices(["Yes", "No"]), a="No. 7/8 − 3/8 = 4/8."),
     ],
     youdo=[
@@ -166,7 +166,7 @@ finish(L, {
              ell="Frame: “The difference is ___.”", tier2="Count the quarter jumps from 1/4 to 1 3/4: 6.", watch="Writing 1 3/4. Response: “Subtract the shortest.”", tools=[NL(0, 2, 4, ["1/4", "7/4"])]),
         dict(intro="We count the leaves longer than 4/8 inch.", point="The X marks to the right of 4/8: 4.", steps=["Find 4/8.", "Look to the right.", "Count: 4."],
              ell="Frame: “___ leaves are longer than 4/8 inch.”", tier2="Cover the plot up to 4/8.", watch="Counting the 4/8 column too (6). Response: “Longer than: start after 4/8.”"),
-        dict(intro="We check what Tiny says.", point="7/8 − 3/8 = 4/8, not 5/8.", steps=["Longest: 7/8.", "Shortest: 3/8.", "4/8. Circle No."],
+        dict(intro="We check what Esraa says.", point="7/8 − 3/8 = 4/8, not 5/8.", steps=["Longest: 7/8.", "Shortest: 3/8.", "4/8. Circle No."],
              say="“Find the longest and shortest first.”", student="“No. The difference is 4/8.”",
              ell="Frame: “I do not agree because ___.”", tier2="Finger on each end X.", watch="Using 2/8 as the shortest. Response: “Is there an X at 2/8?”"),
     ],
