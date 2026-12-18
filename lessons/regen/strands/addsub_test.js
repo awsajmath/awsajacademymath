@@ -961,6 +961,10 @@ S.addsub_wp2 = function (p, H) {
     kids = (f.match(/\[\]/g) || []).map(() => res);
   } else if ((m = /^(\w+) has (\d+) \w+\. \1 has (\d+) more \w+ than (\w+)\.$/.exec(st))) {
     first = res = +m[2] - +m[3]; kids = [res]; H.ok(f.startsWith(m[4] + ' has []'), 'addsub_wp2: the frame names the one asked about');
+  } else if ((m = /^(\w+) says, “I (add|subtract) ([\d,]+) (?:to|from) my number\. I get ([\d,]+)\.”$/.exec(st)) || (m = /^(\w+) says, “([\d,]+) (more|less) than my number is ([\d,]+)\.”$/.exec(st)) || (m = /^(\w+) (adds|subtracts) ([\d,]+) (?:to|from) a number\. \1 gets ([\d,]+)\.$/.exec(st))) {
+    const up = /add|more/.test(m[2] + m[3]), A = n(/\d/.test(m[2]) ? m[2] : m[3]), B = n(m[4]);
+    first = res = up ? B - A : B + A; kids = [res];
+    if (/\[\] [+−]/.test(f)) H.ok(f === '[] ' + (up ? '+' : '−') + ' ' + A.toLocaleString('en-US') + ' = ' + B.toLocaleString('en-US'), 'addsub_wp2: the frame is the story forward');
   } else if ((m = /^(\w+) needs (\d+) \w+\. \1 has (\d+), then gets (\d+)\.$/.exec(st))) {
     first = +m[3] + +m[4]; res = +m[2] - first; kids = /\[\] \+ \[\]/.test(f) ? [first, first, res] : [res];
   } else if ((m = /^(\w+) has (?:QR )?([\d,]+)(?: \w+)?\. (\w+) has (?:QR )?([\d,]+) (?:(more|fewer) \w+|(more|less)) than \1\.$/.exec(st)) || (m = /^(\w+) \w+ ([\d,]+) (\w+) on Monday\. On Tuesday \1 \w+ ([\d,]+) \3 (more|fewer)\.$/.exec(st))) {
@@ -994,7 +998,8 @@ S.addsub_wp2 = function (p, H) {
   return { answer: kids.map((x) => x.toLocaleString('en-US')), score: [mx <= 10 ? 0 : mx <= 20 ? 1 : nd(mx), mx] };
 };
 Object.assign(module.exports.params, {
-  addsub_wp2: [{ kind: 'cmp1', ask: 'res', small: 1, grades: ['K'] }, { kind: 'cmp1', ask: 'res', op: '−', small: 1, short: 1, frame: 'none', grades: ['K'] }, { kind: 'cmp1', ask: 'diff', frame: 'both', grades: ['K'] },
+  addsub_wp2: [{ kind: 'think', form: 'add', grades: ['G4'] }, { kind: 'think', form: 'sub', frame: 'none', grades: ['G4'] }, { kind: 'think', form: 'less', small: 1, frame: 'eq', grades: ['K'] },
+    { kind: 'think', form: 'more', frame: 'none', grades: ['G1'] }, { kind: 'think', form: 'subtracts', frame: 'labels', grades: ['G2'] }, { kind: 'cmp1', ask: 'res', small: 1, grades: ['K'] }, { kind: 'cmp1', ask: 'res', op: '−', small: 1, short: 1, frame: 'none', grades: ['K'] }, { kind: 'cmp1', ask: 'diff', frame: 'both', grades: ['K'] },
     { kind: 'cmp1', ask: 'diff', op: '−', grades: ['K'] }, { kind: 'cmp1', ask: 'diff', find: 1, frame: 'diff', grades: ['K', 'G1'] }, { kind: 'cmp1', ask: 'diff', frame: 'short', grades: ['K'] }, { kind: 'cmp1', ask: 'start', grades: ['K', 'G1'] },
     { kind: 'chain', grades: ['K', 'G1', 'G2'], frame: 'none' }, { kind: 'chain', grades: ['G1'], round: 10 }, { kind: 'chain', u: 1, place: 1, grades: ['G2'] },
     { kind: 'chain', u: 10, money: 1, grades: ['G2'] }, { kind: 'chain', u: 100, place: 1, grades: ['G2'] }, { kind: 'chain', sold: 1, place: 1, grades: ['G3', 'G4'] }, { kind: 'chain', sold: 1, frame: 'none', grades: ['G3'] },

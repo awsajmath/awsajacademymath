@@ -3024,6 +3024,13 @@
         else { v.res = v.a - v.d; given = [v.a, v.d]; out = [v.res]; }
         if (v.res < 1 || Math.max(v.a, v.b || 0, v.res) > cap || (t.k !== 'w5' && Math.max(v.a, v.b || 0, v.res) <= WP2_K[WP2_ORDER[WP2_ORDER.indexOf(t.k) - 1]][2])) continue;
         if (P.small && v.ask === 'res' && t.k === 'w5' && v.res > 5) continue;
+      } else if (kind === 'think') {
+        // "I add 4,550 to my number. I get 7,460." "1 less than my number is 6." (round 3): find the start with the inverse
+        v.form = P.form || 'add'; v.x = wp2Num(r, t, P); v.A = P.small ? ri(r, 1, 2) : wp2Num(r, t, P, r() < 0.5);
+        var up = v.form === 'add' || v.form === 'more' || v.form === 'adds';
+        v.B = up ? v.x + v.A : v.x - v.A; v.res = v.x;
+        if (v.B < 1 || v.B > cap) continue;
+        given = [v.A, v.B]; out = [v.x];
       } else if (kind === 'diff') {
         v.T = wp2Num(r, t, P); v.p = wp2Num(r, t, P, r() < 0.5); v.o = v.T - v.p; v.res = Math.abs(v.o - v.p);
         if (v.o < 1 || v.res < 1 || v.p * 5 < v.T && r() < 0.5) continue;
@@ -3037,6 +3044,7 @@
       var all = P.small && kind === 'chain' ? [v.S, v.m, v.res] : given.concat(out);
       if (new Set(all).size !== all.length || (P.small && kind === 'chain' && [v.m, v.res].some(function (x) { return x === v.A || x === v.B; }))) continue;
       if (t.k === 'w20' && Math.max.apply(null, all) <= 10) continue;
+      if (t.k === '2d' && Math.max.apply(null, all) <= 20) continue;
       if (P.round && P.round <= lo && all.some(function (x) { return x % P.round; })) continue;
       return v;
     }
@@ -3122,6 +3130,17 @@
         mistake = (v.a + v.d) + ' = added because the story says more.';
       }
       if (!ans) ans = [v.res];
+    } else if (v.kind === 'think') {
+      var upw = v.form === 'add' || v.form === 'more' || v.form === 'adds', A = f(v.A), B = f(v.B);
+      if (v.form === 'add' || v.form === 'sub') story = N + ' says, “I ' + (upw ? 'add ' + A + ' to' : 'subtract ' + A + ' from') + ' my number. I get ' + B + '.”';
+      else if (v.form === 'more' || v.form === 'less') story = N + ' says, “' + A + (upw ? ' more' : ' less') + ' than my number is ' + B + '.”';
+      else story = N + (upw ? ' adds ' + A + ' to' : ' subtracts ' + A + ' from') + ' a number. ' + N + ' gets ' + B + '.';
+      q = /s$/.test(v.form) && v.form !== 'less' ? 'Find the number ' + N + ' started with.' : 'What is ' + N + '\'s number?';
+      frame = F2 === 'eq' ? '[] ' + (upw ? '+' : MINUS) + ' ' + A + ' = ' + B : F2 === 'labels' ? 'Start: []' : '[]';
+      ans = [v.x];
+      steps = [{ text: 'Work backward. Do the inverse.', change: B + ' ' + (upw ? MINUS : '+') + ' ' + A + ' = ' + f(v.x), say: upw ? 'Adding is undone by taking away.' : 'Taking away is undone by adding.' },
+        { text: 'Check it forward.', change: f(v.x) + ' ' + (upw ? '+' : MINUS) + ' ' + A + ' = ' + B, say: 'The number is ' + f(v.x) + '.' }];
+      mistake = f(upw ? v.B + v.A : Math.max(1, v.B - v.A)) + ' = did the same step again, not the inverse.';
     } else if (v.kind === 'diff') {
       var big = v.o > v.p;
       if (P.ctx === 'people') {

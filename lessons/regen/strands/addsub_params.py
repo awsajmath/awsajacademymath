@@ -599,6 +599,12 @@ def wp2_params(text, answer):
         P["kind"] = "diff"
         if not s.startswith("Two numbers"):
             P["ctx"] = "people"
+    elif re.search(r"my number|from a number\. \w+ gets|to a number\. \w+ gets", s):
+        P["kind"] = "think"
+        m = re.search(r"I (add|subtract) [\d,]+ (?:to|from) my number|([\d,]+) (more|less) than my number|(adds|subtracts) [\d,]+ (?:to|from) a number", s)
+        P["form"] = {"subtract": "sub"}.get(m.group(1), m.group(1)) or m.group(3) or m.group(4)
+        if m.group(2) and int(m.group(2).replace(",", "")) <= 2:
+            P["small"] = 1
     elif re.search(r"\bneeds \d+", s):
         P["kind"] = "need"
     elif re.search(r"^(\w+) has \d+ \w+\. \1 has \d+ more than (\w+)\. How many", s):
@@ -688,6 +694,14 @@ def wp2_params(text, answer):
         P["frame"] = "steps"
     if P["kind"] == "diff":
         P["frame"] = "labels"
+    if P["kind"] == "think":
+        P["frame"] = "eq" if re.search(r"^\[?\]? ?[+−] [\d,]+ = [\d,]+$|^[+−] [\d,]+ = [\d,]+$", body) else "labels" if body.startswith("Start:") else "none"
+        nums2 = [int(x.replace(",", "")) for x in re.findall(NUM, s)]
+        if len(nums2) >= 2:
+            a, b = nums2[-2], nums2[-1]
+            x = b - a if P["form"] in ("add", "more", "adds") else b + a
+            big = max(a, b, x)
+            P["k"] = "w10" if big <= 10 else "w20" if big <= 20 else "2d" if big <= 99 else "3d" if big <= 999 else "4d" if big <= 9999 else "5d"
     if P["kind"] == "cmp1":
         if P["ask"] == "start":
             P["frame"] = "labels"
