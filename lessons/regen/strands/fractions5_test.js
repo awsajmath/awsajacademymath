@@ -111,16 +111,109 @@ const solve = {
   }
 };
 
+// ---------------------------------------------------------- shapes (fractions_shapepick, fractions_shade)
+const BLUE = '#9ecbe8';
+// one shape in <g data-part="shape0">: its parts (rects, or circle sectors), equal or not, and how many are blue
+function readParts(H, svg, what) {
+  const g = H.part(svg, 'shape0');
+  if (!g) return null;
+  const shape = (/data-shape="(\w+)"/.exec(g) || [])[1];
+  let parts = [...g.matchAll(/<rect x="([\d.]+)" y="([\d.]+)" width="([\d.]+)" height="([\d.]+)" fill="([^"]+)"/g)].filter((m) => m[5] !== 'none').map((m) => ({ a: +m[3] * +m[4], fill: m[5] }));
+  if (!parts.length) {
+    parts = [...g.matchAll(/<path d="M ([\d.]+) ([\d.]+) L ([\d.-]+) ([\d.-]+) A [\d.]+ [\d.]+ 0 [01] 1 ([\d.-]+) ([\d.-]+) Z" fill="([^"]+)"/g)].map((m) => {
+      const cx = +m[1], cy = +m[2]; let da = Math.atan2(+m[6] - cy, +m[5] - cx) - Math.atan2(+m[4] - cy, +m[3] - cx);
+      while (da <= 1e-9) da += 2 * Math.PI;
+      return { a: da, fill: m[7] };
+    });
+    if (!parts.length && /<circle/.test(g)) parts = [{ a: 1, fill: '#fff' }];
+    else H.ok(Math.abs(parts.reduce((t, x) => t + x.a, 0) - 2 * Math.PI) < 1e-3, what + ': the sectors make a whole circle');
+  }
+  const mn = Math.min(...parts.map((x) => x.a)), mx = Math.max(...parts.map((x) => x.a)), eq = mx / mn < 1.005;
+  H.ok(eq || mn / mx <= 0.81, what + ': unequal parts look unequal');
+  return { shape, n: parts.length, k: parts.filter((x) => x.fill === BLUE).length, eq, ratio: mn / mx };
+}
+const SAY = { 'one half': [1, 2], half: [1, 2], '1 quarter': [1, 4], 'one quarter': [1, 4], 'three quarters': [3, 4] };
+// "one half", "3/8", "6 tenths", "45 hundredths", "0.35": [n, d] as said (never reduced)
+function said(t) {
+  let m;
+  if (SAY[t]) return SAY[t].slice();
+  if ((m = /^(\d+)\/(\d+)$/.exec(t))) return [+m[1], +m[2]];
+  if ((m = /^(\d+) (tenths|hundredths)$/.exec(t))) return [+m[1], m[2] === 'tenths' ? 10 : 100];
+  if ((m = /^0\.(\d+)$/.exec(t))) return [+m[1], 10 ** m[1].length];
+  return null;
+}
+function spAsk(words) {
+  let m;
+  if ((m = /^with (\d+) equal parts$/.exec(words))) return { ask: 'nparts', n: +m[1] };
+  if (/^with equal parts$/.test(words)) return { ask: 'equal' };
+  if (/1 equal part shaded/.test(words)) return { ask: 'unit' };
+  if (/three quarters/.test(words)) return { ask: 'frac', f: [3, 4] };
+  if (/quarter/.test(words)) return { ask: 'frac', f: [1, 4] };
+  if (/half/.test(words)) return { ask: 'frac', f: [1, 2] };
+  return null;
+}
+solve.fractions_shapepick = function (p, H) {
+  const m = /^Circle (all )?the ([a-z]+?)s? (.+)\.$/.exec(p.prompt), A = m && spAsk(m[3]);
+  H.ok(!!A, 'fractions_shapepick: a known question');
+  const opts = [];
+  for (let i = 0; i < 4; i++) { const g = H.part(p.picture, 'opt' + i); if (g) opts.push(readParts(H, g, 'fractions_shapepick')); }
+  const right = opts.map((o, i) => [o, i]).filter(([o]) => o.eq && (A.ask === 'equal' || (A.ask === 'nparts' ? o.n === A.n : A.ask === 'unit' ? o.k === 1 : o.k * A.f[1] === A.f[0] * o.n))).map(([, i]) => i);
+  const L = right.map((i) => 'ABCD'[i]), subtle = opts.some((o) => !o.eq && o.ratio >= 0.57) ? 1 : 0;
+  H.ok(opts.some((o) => !o.eq), 'fractions_shapepick: one wrong shape has parts that are not equal');
+  if (m[1]) {
+    H.ok(right.length === 2, 'fractions_shapepick: two shapes are right');
+    return { answer: [L.join(', ')], value: (a) => a.replace(/ and /g, ', ') === L.join(', '), score: [opts.length, subtle] };
+  }
+  H.ok(right.length === 1 && p.choices.items.join('') === 'ABCD'.slice(0, opts.length), 'fractions_shapepick: one shape is right');
+  return { answer: [L[0]], right: right[0], score: [opts.length, subtle] };
+};
+const dBand5 = (d) => (d <= 5 ? 0 : d <= 8 ? 1 : d <= 12 ? 2 : 3);
+solve.fractions_shade = function (p, H) {
+  let m;
+  const key = p.meta && p.meta.keyPicture;
+  if ((m = /^Shade the bottom bar to show the same amount\. Complete\.$/.exec(p.prompt))) {
+    const f = /^(\d+)\/(\d+) = \[\]\/(\d+)$/.exec(p.frame), a = +f[1], b = +f[2], B = +f[3];
+    const top = H.part(p.picture, 'bar0'), bot = H.part(p.picture, 'bar1');
+    const cnt = (g) => (g.match(/<rect /g) || []).length, blue = (g) => (g.match(new RegExp('fill="' + BLUE + '"', 'g')) || []).length;
+    H.ok(cnt(top) === b && blue(top) === a && cnt(bot) === B && blue(bot) === 0 && B % b === 0, 'fractions_shade: same: the top bar shows the fraction, the bottom bar is cut and white');
+    const kb = H.part(key, 'bar1');
+    H.ok(blue(kb) * b === a * B, 'fractions_shade: same: the key bottom bar shows the same amount');
+    const c = B / b;
+    return { answer: [String(a * c)], score: [B <= 6 ? 0 : B <= 9 ? 1 : B <= 12 ? 2 : 3] };
+  }
+  if ((m = /^Split the ([a-z ]+) into (\d+) equal parts\. Shade 1 part\. Write the fraction\.$/.exec(p.prompt))) {
+    const d = +m[2], s = readParts(H, p.picture, 'fractions_shade'), k = readParts(H, key, 'fractions_shade');
+    H.ok(s.n === 1 && k.n === d && k.eq && k.k === 1, 'fractions_shade: split: an uncut shape; the key cut in equal parts');
+    return { answer: ['1', String(d)], score: [d === 2 ? 0 : d === 3 ? 1 : d === 4 ? 2 : 3] };
+  }
+  m = /^(?:(?:Color|Shade) (.+?) of the ([a-z ]+)\.|Shade the ([a-z ]+) to show (0\.\d+)\.|Shade (.+?)\.)( Write the (fraction|decimal)\.)?$/.exec(p.prompt);
+  H.ok(!!m, 'fractions_shade: a known question');
+  const f = said(m[1] || m[4] || m[5]), s = readParts(H, p.picture, 'fractions_shade'), k = readParts(H, key, 'fractions_shade');
+  H.ok(!!f && s.n === f[1] && s.eq && s.k === 0 && k.n === f[1] && k.k === f[0], 'fractions_shade: a white shape in equal parts; the key colors the fraction');
+  const words = SAY[m[1]] ? 1 : 0;
+  const score = words ? [f[0] === 1 && f[1] === 2 ? 0 : f[0] === 1 ? 1 : 2, s.shape === 'pie' ? 1 : 0] : m[7] === 'decimal' || m[4] || /tenths|hundredths/.test(m[1] || m[5] || '') ? [f[1] === 10 ? 0 : 1] : [dBand5(f[1])];
+  if (m[7] === 'fraction') return { answer: [String(f[0]), String(f[1])], score };
+  if (m[7] === 'decimal') return { answer: [(f[0] / f[1]).toFixed(f[1] === 10 ? 1 : 2)], score };
+  return { answer: [], key: f[0] + ' of ' + f[1] + ' parts colored', score };
+};
+
 const params = {
   fractions_claim: ['fracof', 'unit', 'whole', 'cmpfrac', 'cmpdec', 'next', 'round', 'fracdec', 'pvw', 'mixsum', 'decsum', 'equiv'].map((k, i) => ({ kind: k, ask: ['tf', 'yesno', 'agree'][i % 3] }))
     .concat([].concat(...Object.entries({ fracof: 5, unit: 3, whole: 3, cmpfrac: 6, cmpdec: 4, next: 4, round: 6, fracdec: 4, pvw: 4, mixsum: 5, finished: 4, decsum: 4, equiv: 3 })
       .map(([k, n]) => Array.from({ length: n }, (x, i) => ({ kind: k, tier: i, ask: k === 'finished' ? 'finished' : 'yesno', grades: ['G4'] })))))
-    .concat([{ kind: 'finished', ask: 'finished' }, { kind: 'cmpdec', sym: 1, who: 'none' }, { kind: 'fracof', eq: 1, exp: 1 }, { kind: 'next', form: 'count', ask: 'yesno' }, { kind: 'cmpfrac', sym: 1, ask: 'yesno' }])
+    .concat([{ kind: 'finished', ask: 'finished' }, { kind: 'cmpdec', sym: 1, who: 'none' }, { kind: 'fracof', eq: 1, exp: 1 }, { kind: 'next', form: 'count', ask: 'yesno' }, { kind: 'cmpfrac', sym: 1, ask: 'yesno' }]),
+  fractions_shapepick: ['equal', 'nparts', 'half', 'quarter', 'threeq', 'unit'].map((a) => ({ ask: a, grades: ['K', 'G1', 'G3'] }))
+    .concat(['equal', 'half', 'quarter', 'threeq', 'unit'].map((a) => ({ ask: a, all: 1, grades: ['G1'] })))
+    .concat([{ ask: 'nparts', n: 3, noun: 'shape' }, { ask: 'half', words: 'with half shaded', all: 1 }, { ask: 'equal', all: 1, words: 'with equal parts', grades: ['K'] }]),
+  fractions_shade: [{ form: 'color', grades: ['G1', 'G2'] }, { form: 'write', grades: ['G1', 'G3'] }, { form: 'split', grades: ['G1', 'G3'] }, { form: 'dec', grades: ['G4'] }, { form: 'same', grades: ['G3'] },
+    { form: 'color', fw: 'digits', grades: ['G3'] }, { form: 'color', fw: 'dec', grades: ['G4'] }, { form: 'color', fw: 'tenths', verb: 'Shade', grades: ['G4'] }, { form: 'dec', fw: 'digits', grades: ['G4'] },
+    { form: 'color', fw: 'words', bar: 'rectangle', grades: ['G1'] }, { form: 'split', bar: 'rectangle', grades: ['G3'] }]
 };
 
 const pages = [
   [[{ type: 'fractions_claim', params: { grade: 'G4', kind: 'round', ask: 'tf' } }], { count: 8, level: 'mixed' }],
-  [[{ type: 'fractions_claim', params: { grade: 'G3', kind: 'cmpdec', ask: 'yesno' } }], { count: 8, level: 'same' }]
+  [[{ type: 'fractions_claim', params: { grade: 'G3', kind: 'cmpdec', ask: 'yesno' } }], { count: 8, level: 'same' }],
+  [[{ type: 'fractions_shapepick', params: { grade: 'G1', ask: 'half' } }, { type: 'fractions_shade', params: { grade: 'G1', form: 'write' } }], { count: 8, level: 'mixed' }]
 ];
 
 module.exports = { strand: 'fractions5', solve, params, pages, names: ['Tiny'] };

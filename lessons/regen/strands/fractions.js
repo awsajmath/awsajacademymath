@@ -2278,6 +2278,207 @@
       };
     }
   });
+
+  // ================================================================ 5b. fractions_shapepick: circle the shape (A, B, C, D)
+  // Two to four lettered shapes, each cut into parts (bars, squares, circles, a square cut in 4). params.ask:
+  //   'equal'  the shape with equal parts          'nparts' the shape with params.n equal parts
+  //   'half', 'quarter', 'threeq', 'unit'           the shape with one half / 1 quarter / three quarters / 1 equal part shaded
+  // params.all: "Circle all the shapes ..." (2 shapes are right; the answer is the letters, written on a line).
+  // params.words: the lesson's own words after "shape(s)" ("that show one half", "with half shaded"); params.noun ('square').
+  // Wrong shapes are the real mistakes: parts not equal, the wrong number of parts, the wrong number shaded.
+  // Tiers: 2 shapes, 3 shapes, 4 shapes with parts that are only a little unequal.
+  var SP5 = [{ m: 2, lo: 0.3, hi: 0.5, shapes: ['bar', 'square'] }, { m: 3, lo: 0.3, hi: 0.55, shapes: ['bar', 'square', 'pie'] }, { m: 4, lo: 0.58, hi: 0.7, shapes: ['bar', 'square', 'pie', 'grid2'] }];
+  // circle all (2 shapes are right): 3 shapes, 4 shapes, 4 shapes with parts only a little unequal
+  var SP5_ALL = [{ m: 3, lo: 0.3, hi: 0.5, shapes: ['bar', 'square'] }, { m: 4, lo: 0.3, hi: 0.55, shapes: ['bar', 'square', 'pie'] }, { m: 4, lo: 0.58, hi: 0.7, shapes: ['bar', 'square', 'pie', 'grid2'] }];
+  SP5.concat(SP5_ALL).forEach(function (t) { t.simple = 1; });
+  var SP5_FR = { half: [1, 2], quarter: [1, 4], threeq: [3, 4] };
+  var SP5_WORDS = { equal: 'with equal parts', half: 'that shows one half', quarter: 'with 1 quarter shaded', threeq: 'that shows three quarters', unit: 'with 1 equal part shaded' };
+  function innerSvg5(s) { return s.replace(/^<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '').replace(/<title>[\s\S]*?<\/title>/, ''); }
+  function svgSize5(s) { var m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(s) || /width="([\d.]+)" height="([\d.]+)"/.exec(s); return [+m[1], +m[2]]; }
+  // the options side by side (2 or 3), or 2 by 2 (4); each one <g data-part="optI"> with its letter above it
+  function optionsPic5(svgs, keyIdx) {
+    var cols = svgs.length === 4 ? 2 : svgs.length, cw = cols === 2 ? 270 : 210, ch = 200, s = '';
+    svgs.forEach(function (sv, i) {
+      var wh = svgSize5(sv), sc = Math.min((cw - 30) / wh[0], (ch - 60) / wh[1]), col = i % cols, row = Math.floor(i / cols);
+      var x0 = col * cw + (cw - wh[0] * sc) / 2, y0 = row * ch + 48;
+      s += '<g data-part="opt' + i + '">' + txt(col * cw + cw / 2, row * ch + 34, 'ABCD'.charAt(i), 30) +
+        '<g transform="translate(' + f2(x0) + ',' + f2(y0) + ') scale(' + f2(sc) + ')">' + innerSvg5(sv) + '</g>' +
+        ((keyIdx || []).indexOf(i) >= 0 ? '<ellipse data-key="1" cx="' + f2(col * cw + cw / 2) + '" cy="' + f2(row * ch + 108) + '" rx="' + f2(cw / 2 - 6) + '" ry="' + (ch / 2 - 6) + '" fill="none" stroke="#c0392b" stroke-width="4"/>' : '') + '</g>';
+    });
+    return svgWrap(cols * cw, Math.ceil(svgs.length / cols) * ch + 10, s, 'shapes to circle');
+  }
+  function spRight5(ask, P, o) {
+    if (!o.eq) return false;
+    if (ask === 'equal') return true;
+    if (ask === 'nparts') return o.n === (P.n || 4);
+    if (ask === 'unit') return o.k === 1;
+    var f = SP5_FR[ask]; return o.n === f[1] && o.k === f[0];
+  }
+  function spOption5(r, t, ask, P, right, uneq) {
+    for (var tries = 0; tries < 400; tries++) {
+      var shape = pick(r, P.noun === 'square' ? ['square', 'grid2'] : t.shapes), n, k = 0, eq = true;
+      if (ask === 'equal') n = ri(r, 2, t.m === 4 ? 6 : 4);
+      else if (ask === 'nparts') n = P.n || 4;
+      else if (ask === 'unit') { n = ri(r, 2, 6); k = 1; }
+      else { n = SP5_FR[ask][1]; k = SP5_FR[ask][0]; }
+      if (!right) {
+        var how = uneq ? 'uneq' : pick(r, ask === 'equal' ? ['uneq'] : ask === 'nparts' ? ['uneq', 'count'] : ['uneq', 'count', 'shade']);
+        if (how === 'uneq') eq = false;
+        else if (how === 'count') { n = ask === 'nparts' ? pick(r, [n - 1, n + 1].filter(function (x) { return x >= 2; })) : pick(r, [3, 5, 6].filter(function (x) { return x !== n; })); if (ask === 'half' || ask === 'quarter') k = 1; }
+        else { k = ask === 'unit' ? 2 : SP5_FR[ask][0] === 1 ? 2 : 1; if (k >= n) continue; }
+        if (ask === 'unit' && how === 'count') continue;
+      }
+      if (shape === 'grid2' && n !== 4) shape = 'square';
+      if (shape === 'pie' && n > 6) continue;
+      if (k >= n && ask !== 'equal' && ask !== 'nparts') continue;
+      var o = { shape: shape, n: n, k: k, eq: eq, sizes: eqSizes(shape, n, eq, r, t.lo, t.hi) };
+      if (shape !== 'grid2') o.sizes = o.sizes.slice();
+      if (spRight5(ask, P, o) !== right) continue;
+      // a wrong shape with the right value in other parts (2 of 4 for one half) is never shown: it would be right too
+      if (!right && o.eq && ask !== 'equal' && ask !== 'nparts' && ask !== 'unit' && o.k * SP5_FR[ask][1] === SP5_FR[ask][0] * o.n) continue;
+      o.shaded = []; for (var i = 0; i < k; i++) o.shaded.push(i);
+      return o;
+    }
+    throw new Error('fractions_shapepick: no shape');
+  }
+  reg('fractions_shapepick', {
+    label: 'Circle the shape: equal parts, one half, one quarter', grades: ['K', 'G1', 'G2', 'G3'],
+    tiers: function (P) { return P.all ? SP5_ALL : SP5; },
+    defaultTier: function () { return 1; },
+    pick: function (r, t, P) {
+      var ask = P.ask || 'equal', m = t.m, nr = P.all ? 2 : 1;
+      var rights = shuffle(r, [0, 1, 2, 3].slice(0, m)).slice(0, nr), opts = [], firstWrong = -1;
+      for (var i = 0; i < m; i++) { var ok = rights.indexOf(i) >= 0; if (!ok && firstWrong < 0) firstWrong = i; opts.push(spOption5(r, t, ask, P, ok, i === firstWrong)); }
+      return { ask: ask, opts: opts };
+    },
+    build: function (v, P) {
+      var ask = v.ask, right = [], svgs = v.opts.map(function (o) { return eqShape(o.shape, o.sizes, o.shaded); });
+      v.opts.forEach(function (o, i) { if (spRight5(ask, P, o)) right.push(i); });
+      var L = right.map(function (i) { return 'ABCD'.charAt(i); });
+      var words = P.words || (ask === 'nparts' ? 'with ' + (P.n || 4) + ' equal parts' : SP5_WORDS[ask]);
+      if (P.all) words = words.replace(/\bshows\b/, 'show');
+      var noun = P.noun || 'shape', prompt = P.all ? 'Circle all the ' + noun + 's ' + words + '.' : 'Circle the ' + noun + ' ' + words + '.';
+      var check = ask === 'equal' || ask === 'nparts' ? 'Are the parts the same size?' : 'Are the parts equal? Count the shaded parts.';
+      var whys = v.opts.map(function (o) { return !o.eq ? 'the parts are not equal' : ask === 'nparts' && o.n !== (P.n || 4) ? 'it has ' + o.n + ' parts' : o.k ? o.k + ' of ' + o.n + ' parts ' + (o.k === 1 ? 'is' : 'are') + ' shaded' : 'it has ' + o.n + ' equal parts'; });
+      var steps = [{ text: check, change: whys.map(function (w, i) { return 'ABCD'.charAt(i) + ': ' + w; }).join('; '), say: 'Look at each shape.' },
+        { text: 'Circle the right ' + (P.all ? noun + 's' : noun) + '.', change: L.join(', '), say: 'Circle ' + L.join(' and ') + '.' }];
+      var core = { prompt: prompt, picture: optionsPic5(svgs), steps: steps, meta: { keyPicture: optionsPic5(svgs, right), ask: ask } };
+      if (P.all) {
+        core.ans = L; core.join = ', '; core.leak = 'joined'; core.line = [L.join(', '), L.join(' and ')];
+        core.mistake = 'Circling a shape whose parts are not equal.';
+      } else {
+        core.ans = [L[0]];
+        core.choices = { style: 'picture', items: v.opts.map(function (o, i) { return 'ABCD'.charAt(i); }), right: right[0], why: whys.map(function (w, i) { return i === right[0] ? '' : w + '.'; }) };
+        core.mistake = 'Circling a shape whose parts are not equal.';
+      }
+      return core;
+    }
+  });
+
+  // ================================================================ 5c. fractions_shade: color a fraction of a shape (Draw it)
+  // The shape is cut into equal parts; the student colors. params.form:
+  //   'color'   Color one half of the square. (no boxes: the key picture shows it colored; the teacher checks)
+  //   'write'   Color three quarters of the circle. Write the fraction. (the fraction in boxes, the key picture colored)
+  //   'split'   Split the square into 4 equal parts. Shade 1 part. Write the fraction. (an uncut shape; the fraction in boxes)
+  //   'dec'     Shade 6 tenths. Write the decimal. (a bar of 10 or a hundred square; the decimal in a box)
+  //   'same'    Shade the bottom bar to show the same amount. (a/b on the top bar; the bottom bar cut in c x b: []/cb)
+  // params.fw: how the fraction is said: 'words' (one half, 1 quarter, three quarters), 'digits' (3/8), 'tenths' (6 tenths), 'dec' (0.35)
+  // params.bar: the lesson's word for a bar (rectangle).
+  var SH5 = {
+    words: [{ fr: [1, 2], sh: ['square', 'bar', 'pie'] }, { fr: [1, 4], sh: ['grid2', 'bar', 'pie'] }, { fr: [3, 4], sh: ['grid2', 'bar', 'pie'] }],
+    digits: [{ ds: [3, 4, 5], sh: ['bar', 'pie'] }, { ds: [6, 8], sh: ['bar', 'pie'] }, { ds: [10], sh: ['bar'] }, { ds: [100], sh: ['h100'] }],
+    split: [{ ds: [2], sh: ['square', 'bar', 'pie'] }, { ds: [3], sh: ['bar', 'pie', 'square'] }, { ds: [4], sh: ['grid2', 'bar', 'pie'] }, { ds: [6, 8], sh: ['bar', 'pie'] }],
+    dec: [{ ds: [10], sh: ['bar'] }, { ds: [100], sh: ['h100'] }],
+    // (top parts, bottom parts in each): the bottom bar has 4 to 6, 8 or 9, 10 to 12, 15 to 18 parts
+    same: [{ pairs: [[2, 2], [3, 2], [2, 3]] }, { pairs: [[4, 2], [3, 3], [2, 4]] }, { pairs: [[5, 2], [4, 3], [6, 2], [3, 4]] }, { pairs: [[5, 3], [4, 4], [6, 3]] }]
+  };
+  Object.keys(SH5).forEach(function (k) { SH5[k].forEach(function (t) { t.simple = 1; }); });
+  var SH5_NOUN = { square: 'square', grid2: 'square', bar: 'bar', pie: 'circle', h100: 'hundred square' };
+  function h100Pic5(k) {
+    var s = '<g data-part="shape0" data-shape="h100">', c = 26;
+    for (var j = 0; j < 10; j++) for (var i = 0; i < 10; i++) { var idx = j * 10 + i; s += '<rect x="' + (4 + j * c) + '" y="' + (4 + i * c) + '" width="' + c + '" height="' + c + '" fill="' + (idx < k ? BLUE : '#fff') + '" stroke="' + INK + '" stroke-width="1"/>'; }
+    return svgWrap(10 * c + 8, 10 * c + 8, s + '<rect x="4" y="4" width="' + 10 * c + '" height="' + 10 * c + '" fill="none" stroke="' + INK + '" stroke-width="2.5"/></g>', 'a hundred square');
+  }
+  function shadePic5(shape, n, k) {
+    if (shape === 'h100') return h100Pic5(k);
+    var sh = []; for (var i = 0; i < k; i++) sh.push(i);
+    return eqShape(shape, eqSizes(shape, n, true), sh);
+  }
+  var FRW5 = { '1/2': 'one half', '1/4': '1 quarter', '3/4': 'three quarters' };
+  function sayFrac5(n, d, fw) {
+    if (fw === 'words') return FRW5[n + '/' + d];
+    if (fw === 'tenths') return n + (d === 10 ? ' tenths' : ' hundredths');
+    if (fw === 'dec') return decOf5(q5(n, d), d === 100 ? 2 : 1);
+    return n + '/' + d;
+  }
+  reg('fractions_shade', {
+    label: 'Draw it: color a fraction of a shape', grades: ['G1', 'G2', 'G3', 'G4'],
+    tiers: function (P) { var f = P.form || 'color'; return f === 'split' ? SH5.split : f === 'dec' || P.fw === 'dec' || P.fw === 'tenths' ? SH5.dec : f === 'same' ? SH5.same : f === 'write' || P.fw === 'words' || (!P.fw && P.grade === 'G1') ? SH5.words : SH5.digits; },
+    defaultTier: function () { return 1; },
+    pick: function (r, t, P) {
+      var form = P.form || 'color';
+      for (var tries = 0; tries < 400; tries++) {
+        if (form === 'same') { var pr = pick(r, t.pairs); return { form: form, n: ri(r, 1, pr[0] - 1), d: pr[0], c: pr[1] }; }
+        var shape = pick(r, t.sh), n, d;
+        if (t.fr) { n = t.fr[0]; d = t.fr[1]; }
+        else {
+          d = pick(r, t.ds); n = form === 'split' ? 1 : ri(r, 1, d - 1);
+          if (d === 100 && n % 10 === 0) continue;
+          if (form !== 'split' && d !== 100 && n === 1 && d > 3 && r() < 0.6) continue;
+        }
+        if (shape === 'pie' && d > 8) shape = 'bar';
+        if (shape === 'grid2' && d !== 4) shape = 'square';
+        return { form: form, n: n, d: d, shape: shape };
+      }
+      throw new Error('fractions_shade');
+    },
+    build: function (v, P) {
+      var form = v.form, fw = form === 'write' ? 'words' : P.fw || (form === 'dec' ? 'tenths' : P.grade === 'G1' ? 'words' : 'digits');
+      if (form === 'same') {
+        var B = v.c * v.d, top = barG('bar0', 4, 4, 460, 70, v.d, fillsK(v.d, v.n)), bot = barG('bar1', 4, 94, 460, 70, B, []);
+        var keyBot = barG('bar1', 4, 94, 460, 70, B, fillsK(B, v.n * v.c));
+        return out({
+          prompt: (P.lead || 'Shade the bottom bar to show the same amount.') + ' Complete.', frame: F(v.n, v.d) + ' = []/' + B,
+          picture: svgWrap(468, 170, top + bot, 'two fraction bars'),
+          steps: [{ text: 'Each top part is ' + v.c + ' bottom parts.', change: v.d + ' × ' + v.c + ' = ' + B, say: 'Split each part into ' + v.c + '.' },
+            { text: 'Shade ' + v.n + ' × ' + v.c + ' bottom parts.', change: v.n * v.c + ' parts', say: 'Shade the same amount.' },
+            { text: 'Write the fraction.', change: F(v.n, v.d) + ' = ' + F(v.n * v.c, B), say: 'They are equivalent.' }],
+          mistake: F(v.n, B) + ' = shaded only ' + v.n + ' small parts.'
+        }, { ans: [String(v.n * v.c)], format: 'number', text: String(v.n * v.c) }, { keyPicture: svgWrap(468, 170, top + keyBot, 'two fraction bars') });
+      }
+      // params.bar: the lesson's word for a bar ('rectangle'); the shape itself changes from problem to problem
+      var noun = v.shape === 'bar' && P.bar ? P.bar : SH5_NOUN[v.shape], what = sayFrac5(v.n, v.d, fw);
+      var pic = form !== 'split' ? shadePic5(v.shape, v.d, 0) : v.shape === 'pie' ? svgWrap(248, 248, '<g data-part="shape0" data-shape="pie"><circle cx="124" cy="124" r="118" fill="#fff" stroke="' + INK + '" stroke-width="3"/></g>', 'a circle') : eqShape(v.shape === 'grid2' ? 'square' : v.shape, [1], []);
+      var key = shadePic5(v.shape, v.d, v.n);
+      if (form === 'split') {
+        return out({
+          prompt: 'Split the ' + noun + ' into ' + v.d + ' equal parts. Shade 1 part. Write the fraction.', picture: pic, frame: '[]',
+          steps: [{ text: 'Draw lines to make ' + v.d + ' equal parts.', change: v.d + ' equal parts', say: 'All the parts are the same size.' },
+            { text: 'Shade 1 part.', change: '1 part shaded', say: 'Shade one part.' },
+            { text: 'Write the fraction.', change: F(1, v.d), say: '1 out of ' + v.d + ' equal parts.' }],
+          mistake: F(1, v.d + 1) + ' = counted the lines, not the parts.'
+        }, ansFrac(1, v.d), { keyPicture: key, d: v.d });
+      }
+      var steps = [{ text: 'Count the equal parts.', change: v.d + ' equal parts', say: 'The ' + noun + ' has ' + v.d + ' equal parts.' },
+        { text: 'Color ' + v.n + (v.n === 1 ? ' part.' : ' parts.'), change: v.n + ' of ' + v.d + ' parts colored', say: what + ' is ' + v.n + ' of the ' + v.d + ' parts.' }];
+      if (form === 'color') {
+        return {
+          prompt: (fw === 'dec' ? 'Shade the ' + noun + ' to show ' + what + '.' : (P.verb || 'Color') + ' ' + what + ' of the ' + noun + '.'), picture: pic, ans: [], steps: steps,
+          mistake: 'Coloring ' + (v.d - v.n) + ' parts: the parts left white, not the parts colored.',
+          meta: { keyPicture: key, check: 'teacher', answerText: v.n + ' of ' + v.d + ' parts colored', checkNote: 'Teacher check: ' + v.n + ' of the ' + v.d + ' equal parts colored.', d: v.d }
+        };
+      }
+      if (form === 'dec') {
+        var dec = decOf5(q5(v.n, v.d), v.d === 100 ? 2 : 1);
+        steps.push({ text: 'Write the decimal.', change: dec, say: what + ' is ' + dec + '.' });
+        return out({ prompt: 'Shade ' + what + (v.d === 100 && fw === 'digits' ? ' of the hundred square' : '') + '. Write the decimal.', picture: pic, frame: '[]', steps: steps,
+          mistake: (v.d === 10 ? '0.0' + v.n : '0.' + v.n * 10) + ' = put the digits in the wrong place.' }, ansNum(dec), { keyPicture: key, d: v.d });
+      }
+      steps.push({ text: 'Write the fraction.', change: F(v.n, v.d), say: v.n + ' out of ' + v.d + ' equal parts.' });
+      return out({ prompt: (P.verb || 'Color') + ' ' + what + ' of the ' + noun + '. Write the fraction.', picture: pic, frame: '[]', steps: steps,
+        mistake: F(v.d - v.n, v.d) + ' = the parts not colored.' }, ansFrac(v.n, v.d), { keyPicture: key, d: v.d });
+    }
+  });
   // ======================================================================== END ROUND 5
 
   Regen.fractions = { gcd: gcd, lcm: lcm, low: low, toMixed: toMixed, dstr: dstr, types: Object.keys(DEFS) };

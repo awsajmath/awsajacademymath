@@ -249,3 +249,89 @@ def claim_params(text):
 # ---------------------------------------------------------------- round 5: the other types' rules and params
 ROUND5_RULES = []
 ROUND5_SKIP = []
+
+
+# ---------------------------------------------------------------- round 5b: circle the shape (fractions_shapepick)
+SHAPEPICK_ASK = {"with equal parts": "equal", "that shows one half": "half", "that show one half": "half", "with half shaded": "half",
+                 "with 1 quarter shaded": "quarter", "with 1 equal part shaded": "unit", "that shows three quarters": "threeq",
+                 "that show three quarters": "threeq"}
+SHAPEPICK_PATTERN = (r"^(?:\| )?Circle (all )?the (shape|square)(s?) (with equal parts|with \d equal parts|that shows? one half|with half shaded"
+                     r"|with 1 quarter shaded|with 1 equal part shaded|that shows? three quarters)\.(?: ?\|.*| \[PIC\].*)?$")
+
+
+def shapepick_params(text, answer, pic, P):
+    m = re.match(SHAPEPICK_PATTERN, text)
+    if not m:
+        return {}
+    words, Q = m.group(4), {"key": None}
+    n = re.match(r"with (\d) equal parts", words)
+    Q["ask"] = "nparts" if n else SHAPEPICK_ASK[words]
+    if n:
+        Q["n"] = int(n.group(1))
+    if m.group(2) == "square":
+        Q["noun"] = "square"
+    if m.group(1) or m.group(3):
+        Q["all"] = 1
+        if words not in ("with equal parts",) and not n:
+            Q["words"] = words.replace("shows", "show")
+        Q["tier"] = 1 if re.search(r"\bA B C D\b", text) else 0
+    else:
+        if words != "with equal parts" and not n:
+            Q["words"] = words
+        Q["tier"] = 0 if re.search(r"\[PIC\] A B$", text) or P.get("grade") == "K" else 1
+    return Q
+
+
+# ---------------------------------------------------------------- round 5c: shade it (fractions_shade)
+SHADE_WORDS = {"one half": 0, "half": 0, "1 quarter": 1, "one quarter": 1, "three quarters": 2}
+SHADE_PATTERN = (r"^(?:(Color|Shade) (one half|half|1 quarter|three quarters|\d+/\d+|\d+ tenths) of (?:the|each) (square|circle|rectangle|bar|shape|hundred square)\.(?: Write the fraction\.)?"
+                 r"|Color 1 quarter\. Write the fraction\."
+                 r"|Split the (square|circle|rectangle|bar) (?:in half|into (\d) equal parts)\. Shade 1 part\. Write the fraction\."
+                 r"|Shade (\d+) tenths\. Write the decimal\."
+                 r"|Shade the hundred square to show 0\.\d\d\."
+                 r"|Shade the bottom bar to show the same amount\.)(?: ?\|.*)?$")
+
+
+def shade_params(text, answer, pic, P):
+    m = re.match(SHADE_PATTERN, text)
+    if not m:
+        return {}
+    Q = {"key": None}
+    if text.startswith("Split"):
+        d = int(m.group(5) or 2)
+        Q.update(form="split", tier={2: 0, 3: 1, 4: 2}.get(d, 3))
+        if m.group(4) == "rectangle":
+            Q["bar"] = "rectangle"
+    elif text.startswith("Color 1 quarter. Write"):
+        Q.update(form="write", tier=1)
+    elif m.group(6):
+        Q.update(form="dec", tier=0)
+    elif text.startswith("Shade the hundred square"):
+        Q.update(form="color", fw="dec", tier=1)
+    elif text.startswith("Shade the bottom bar"):
+        Q.update(form="same", tier=1)
+    else:
+        verb, what, noun = m.group(1), m.group(2), m.group(3)
+        Q["form"] = "write" if "Write the fraction" in text else "color"
+        if verb == "Shade":
+            Q["verb"] = "Shade"
+        if noun == "rectangle":
+            Q["bar"] = "rectangle"
+        if what in SHADE_WORDS:
+            Q.update(fw="words", tier=SHADE_WORDS[what])
+            Q["form"] = "write" if Q["form"] == "write" else "color"
+        elif "tenths" in what:
+            Q.update(fw="tenths", tier=0)
+        else:
+            d = int(what.split("/")[1])
+            Q.update(fw="digits", tier=0 if d <= 5 else 1 if d <= 8 else 2 if d <= 12 else 3)
+    return Q
+
+
+ROUND5_PARAMS.update(fractions_shapepick=shapepick_params, fractions_shade=shade_params)
+ROUND5_RULES += [
+    {"type": "fractions_shapepick", "grades": "K G1 G2 G3", "note": "round 5: circle the shape (all the shapes) with equal parts, one half, 1 quarter",
+     "pattern": SHAPEPICK_PATTERN},
+    {"type": "fractions_shade", "grades": "G1 G2 G3 G4", "note": "round 5: color a fraction of a shape; split it; shade tenths or hundredths",
+     "pattern": SHADE_PATTERN},
+]
