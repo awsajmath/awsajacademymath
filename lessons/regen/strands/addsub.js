@@ -3195,7 +3195,7 @@
       ans = [v.x];
       steps = [{ text: 'Work backward. Do the inverse.', change: B + ' ' + (upw ? MINUS : '+') + ' ' + A + ' = ' + f(v.x), say: upw ? 'Adding is undone by taking away.' : 'Taking away is undone by adding.' },
         { text: 'Check it forward.', change: f(v.x) + ' ' + (upw ? '+' : MINUS) + ' ' + A + ' = ' + B, say: 'The number is ' + f(v.x) + '.' }];
-      mistake = f(upw ? v.B + v.A : Math.max(1, v.B - v.A)) + ' = did the same step again, not the inverse.';
+      mistake = upw || v.B - v.A > 0 ? f(upw ? v.B + v.A : v.B - v.A) + ' = did the same step again, not the inverse.' : B + ' = wrote the number ' + N + ' gets, not the start.';
     } else if (v.kind === 'diff') {
       var big = v.o > v.p;
       if (P.ctx === 'people') {
