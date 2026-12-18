@@ -476,7 +476,7 @@ Object.assign(S, {
     let res, k, m;
     if ((m = /([\d,]+) \+ \[\] = ([\d,]+)/.exec(p.prompt))) { res = n(m[2]) - n(m[1]); k = 10 + String(n(m[2])).length; }
     else if ((m = /difference between ([\d,]+) and ([\d,]+)/.exec(p.prompt))) { const a = n(m[1]), b = n(m[2]); res = Math.abs(a - b); k = PICK_K.indexOf(calcKind(Math.max(a, b), '−', Math.min(a, b))); }
-    else { m = /([\d,]+) (\+|−) ([\d,]+)/.exec(p.prompt); const a = n(m[1]), b = n(m[3]); res = calc(a, m[2], b); k = /^10+$/.test(String(a)) && m[2] === '−' ? 10 + String(a).length : PICK_K.indexOf(calcKind(a, m[2], b)); }
+    else { m = /([\d,]+) (\+|−) ([\d,]+)/.exec(p.prompt); const a = n(m[1]), b = n(m[3]); res = calc(a, m[2], b); k = /^100+$/.test(String(a)) && m[2] === '−' ? 10 + String(a).length : PICK_K.indexOf(calcKind(a, m[2], b)); }
     const its = p.choices.items, right = its.indexOf(H.fmt(res));
     H.ok(right >= 0 && its.filter((x) => x === H.fmt(res)).length === 1 && new Set(its).size === its.length, 'addsub_pick: exactly one choice is the answer');
     H.ok(its.every((x) => n(x) > 0), 'addsub_pick: every choice is a whole number');
