@@ -14,5 +14,21 @@
    "It is QR 1 and 35 dh."
   ],
   "answer": "The total is QR 1 and 35 dh."
+ },
+ "warm-2": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 6: 30 minutes, half past.",
+   "Find the short hand. It has just passed 4.",
+   "So it is 4:30, half past 4."
+  ],
+  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "say": [
+   "Long hand on 6: half past.",
+   "Short hand just past 4.",
+   "It is half past 4."
+  ],
+  "answer": "4:30",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

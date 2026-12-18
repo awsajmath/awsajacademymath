@@ -206,5 +206,22 @@
   ],
   "answer": "The area is 51 square m.",
   "note": "The side lengths are only in the card's picture; they are taken from the guide and key."
+ },
+ "warm-2": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 3: quarter past.",
+   "Count in 5s from the 12 to the 3: 5, 10, 15.",
+   "Find the short hand. It has just passed 7: the hour is 7.",
+   "So it is 7:15, quarter past 7."
+  ],
+  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "say": [
+   "Long hand on 3: quarter past.",
+   "Short hand just past 7.",
+   "It is 7:15."
+  ],
+  "answer": "7:15 (quarter past 7)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

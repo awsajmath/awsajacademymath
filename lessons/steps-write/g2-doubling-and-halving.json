@@ -76,5 +76,22 @@
   ],
   "answer": "5 tens and 6 ones is 56.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 6: half past.",
+   "Find the short hand. It is between 7 and 8.",
+   "The hour is 7.",
+   "So it is half past 7."
+  ],
+  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "say": [
+   "Long hand on 6: half past.",
+   "Short hand between 7 and 8.",
+   "It is half past 7."
+  ],
+  "answer": "half past 7",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

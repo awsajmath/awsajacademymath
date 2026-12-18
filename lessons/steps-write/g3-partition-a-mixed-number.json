@@ -30,5 +30,22 @@
    "The other part is 2."
   ],
   "answer": "52 = 50 + 2."
+ },
+ "warm-3": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 9: quarter to, 45 minutes.",
+   "Find the short hand. It has passed 7 but not reached 8.",
+   "The hour is still 7.",
+   "So it is 7:45, quarter to 8."
+  ],
+  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "say": [
+   "Long hand on 9: 45 minutes.",
+   "The hour is still 7.",
+   "It is 7:45."
+  ],
+  "answer": "7:45",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

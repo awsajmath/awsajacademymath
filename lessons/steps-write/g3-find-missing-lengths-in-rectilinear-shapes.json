@@ -29,5 +29,24 @@
    "Half of 20 is 10."
   ],
   "answer": "Half of 20 = 10."
+ },
+ "warm-1": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is just past the 9.",
+   "Count in 5s to the 9: 45.",
+   "Count on in 1s: 46, 47. That is 47 minutes.",
+   "Find the short hand. It has passed 3 but not 4.",
+   "Check: count back from the 12. It is 13 minutes to 4.",
+   "So it is 3:47."
+  ],
+  "why": "The short hand gives the hour; each number the long hand passes is 5 minutes.",
+  "say": [
+   "The hour is 3.",
+   "The minutes are 47.",
+   "It is 3:47."
+  ],
+  "answer": "3:47",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

@@ -315,5 +315,20 @@
    "It is 1 half."
   ],
   "answer": "1 half is shaded."
+ },
+ "warm-2": {
+  "goal": "We find: the time the hands show.",
+  "steps": [
+   "The long hand is on 12: o'clock.",
+   "The short hand is on 9.",
+   "So the time is 9 o'clock."
+  ],
+  "why": "At o'clock the long hand is on the 12 and the short hand is on the hour.",
+  "say": [
+   "Long hand on 12: o'clock.",
+   "Short hand on 9.",
+   "It is 9 o'clock."
+  ],
+  "answer": "9 o'clock"
  }
 }

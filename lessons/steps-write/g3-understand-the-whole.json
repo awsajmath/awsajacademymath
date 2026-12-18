@@ -309,5 +309,24 @@
    "It is QR 1 and 35 dh."
   ],
   "answer": "The total is QR 1 and 35 dh."
+ },
+ "warm-3": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 11.",
+   "The 6 is 30 minutes. Count on in 5s to the 9: 35, 40, 45.",
+   "Keep counting to the 11: 50, 55.",
+   "Find the short hand. It is nearly at 9: the hour is still 8.",
+   "So it is 8:55."
+  ],
+  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "say": [
+   "Long hand on 11: 55 minutes.",
+   "Short hand nearly at 9.",
+   "The hour is still 8.",
+   "It is 8:55."
+  ],
+  "answer": "8:55",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

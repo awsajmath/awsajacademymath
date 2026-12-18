@@ -290,5 +290,23 @@
   ],
   "answer": "10 tenths comes next: 10/10 = 1.",
   "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "warm-1": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "The long hand is at the 9.",
+   "Count in 5s from the 12 to the 9: 9 fives is 45.",
+   "The short hand is between 3 and 4: the hour is 3.",
+   "3:45 is quarter to 4.",
+   "So the time is 3:45, quarter to 4."
+  ],
+  "why": "Each number on the clock is 5 more minutes for the long hand.",
+  "say": [
+   "Long hand on 9: 45 minutes.",
+   "Short hand past 3.",
+   "It is quarter to 4."
+  ],
+  "answer": "3:45 (quarter to 4)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

@@ -29,5 +29,21 @@
    "10 ones make 1 ten."
   ],
   "answer": "1 ten = 10 ones."
+ },
+ "warm-1": {
+  "goal": "We find: the hour for o'clock.",
+  "steps": [
+   "Find the long hand. It is at the 12: o'clock.",
+   "Find the short hand. It is on the 3.",
+   "So it is 3 o'clock."
+  ],
+  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "say": [
+   "Long hand on 12: o'clock.",
+   "Short hand on 3.",
+   "It is 3 o'clock."
+  ],
+  "answer": "3 o'clock",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

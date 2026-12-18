@@ -1,0 +1,19 @@
+{
+ "warm-3": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 3: quarter past.",
+   "Count in 5s from the 12 to the 3: 5, 10, 15.",
+   "Find the short hand. It has just passed 8: the hour is 8.",
+   "So it is 8:15, quarter past 8."
+  ],
+  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "say": [
+   "Long hand on 3: quarter past.",
+   "Short hand just past 8.",
+   "It is 8:15."
+  ],
+  "answer": "8:15 (quarter past 8)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ }
+}

@@ -309,5 +309,22 @@
    "It is 75 minutes."
   ],
   "answer": "1 hour and 15 minutes is 75 minutes."
+ },
+ "warm-1": {
+  "goal": "We find: the time the clock shows.",
+  "steps": [
+   "Find the long hand first.",
+   "The long hand is at the 12: o'clock.",
+   "The short hand is on the 3.",
+   "So it is 3 o'clock."
+  ],
+  "why": "The long hand shows the minutes; the short hand shows the hour.",
+  "say": [
+   "Long hand on 12.",
+   "O'clock.",
+   "Short hand on 3."
+  ],
+  "answer": "3 o'clock",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

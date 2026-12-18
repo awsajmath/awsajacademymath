@@ -328,5 +328,20 @@
    "40 is 4 tens."
   ],
   "answer": "40 = 4 tens."
+ },
+ "warm-2": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "The long hand is on the 6: 30 minutes, half past.",
+   "The short hand is between 3 and 4: the hour is 3.",
+   "So it is 3:30, half past 3."
+  ],
+  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "say": [
+   "Long hand on 6: half past.",
+   "Short hand between 3 and 4.",
+   "It is 3:30."
+  ],
+  "answer": "3:30 (half past 3)"
  }
 }

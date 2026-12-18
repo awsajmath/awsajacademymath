@@ -1,0 +1,19 @@
+{
+ "warm-3": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "The long hand is at the 7.",
+   "Count in 5s from the 12 to the 7: 7 fives is 35.",
+   "The short hand is between 4 and 5: the hour is 4.",
+   "So the time is 4:35."
+  ],
+  "why": "Each number on the clock is 5 more minutes for the long hand.",
+  "say": [
+   "Long hand on 7: 35 minutes.",
+   "Short hand past 4.",
+   "It is 4:35."
+  ],
+  "answer": "4:35",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ }
+}

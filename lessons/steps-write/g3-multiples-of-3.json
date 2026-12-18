@@ -50,5 +50,22 @@
   ],
   "answer": "486 is the greater number.",
   "note": "The card's number list runs together in the lesson text; read with the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: the time the clock shows.",
+  "steps": [
+   "Find the long hand. It is on the 5.",
+   "Count in 5s from the 12 to the 5: 5, 10, 15, 20, 25.",
+   "The short hand has just passed 4.",
+   "So it is 25 minutes past 4: 4:25."
+  ],
+  "why": "The long hand shows the minutes past; the short hand shows the hour.",
+  "say": [
+   "Long hand on 5: 25.",
+   "Short hand past 4.",
+   "Write 4:25."
+  ],
+  "answer": "4:25",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

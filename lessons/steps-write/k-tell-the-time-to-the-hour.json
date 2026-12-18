@@ -60,5 +60,114 @@
    "1 ten and 7 ones is 17."
   ],
   "answer": "1 ten and 7 ones is 17."
+ },
+ "exit-0": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 12: o'clock.",
+   "Find the short hand. It is on the 2.",
+   "So it is 2 o'clock. Write 2."
+  ],
+  "why": "At o'clock the long hand is on the 12 and the short hand is on the hour.",
+  "say": [
+   "Long hand on 12: o'clock.",
+   "Short hand on 2.",
+   "It is 2 o'clock."
+  ],
+  "answer": "2 (It is 2 o'clock.)",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: where to draw the hands for 10 o'clock.",
+  "steps": [
+   "Long hand first: for o'clock it points straight up to the 12.",
+   "Then the short hand: it points to the 10.",
+   "So the long hand points to 12, the short hand to 10."
+  ],
+  "why": "At o'clock the long hand is on the 12 and the short hand is on the hour.",
+  "say": [
+   "Long hand to 12.",
+   "Short hand to 10.",
+   "It is 10 o'clock."
+  ],
+  "answer": "Long hand to 12, short hand to 10 (10 o'clock)."
+ },
+ "wedo-1": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 12: o'clock.",
+   "Find the short hand. It is on the 8.",
+   "So it is 8 o'clock. Write 8."
+  ],
+  "why": "At o'clock the long hand is on the 12 and the short hand is on the hour.",
+  "say": [
+   "Long hand on 12: o'clock.",
+   "Short hand on 8.",
+   "It is 8 o'clock."
+  ],
+  "answer": "8 (It is 8 o'clock.)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: where to draw the hands for 4 o'clock.",
+  "steps": [
+   "Long hand first: for o'clock it points straight up to the 12.",
+   "Then the short hand: it points to the 4.",
+   "So the long hand points to 12, the short hand to 4."
+  ],
+  "why": "At o'clock the long hand is on the 12 and the short hand is on the hour.",
+  "say": [
+   "Long hand to 12.",
+   "Short hand to 4.",
+   "It is 4 o'clock."
+  ],
+  "answer": "Long hand to 12, short hand to 4 (4 o'clock)."
+ },
+ "youdo-0": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 12: o'clock.",
+   "Find the short hand. It is on the 2.",
+   "So it is 2 o'clock. Write 2."
+  ],
+  "why": "At o'clock the long hand is on the 12 and the short hand is on the hour.",
+  "say": [
+   "Long hand on 12: o'clock.",
+   "Short hand on 2.",
+   "It is 2 o'clock."
+  ],
+  "answer": "2 (It is 2 o'clock.)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 12: o'clock.",
+   "Find the short hand. It is on the 6.",
+   "So it is 6 o'clock. Write 6."
+  ],
+  "why": "At o'clock the long hand is on the 12 and the short hand is on the hour.",
+  "say": [
+   "Long hand on 12: o'clock.",
+   "Short hand on 6.",
+   "It is 6 o'clock."
+  ],
+  "answer": "6 (It is 6 o'clock.)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: where to draw the hands for 1 o'clock.",
+  "steps": [
+   "Long hand first: for o'clock it points straight up to the 12.",
+   "Then the short hand: it points to the 1.",
+   "So the long hand points to 12, the short hand to 1."
+  ],
+  "why": "At o'clock the long hand is on the 12 and the short hand is on the hour.",
+  "say": [
+   "Long hand to 12.",
+   "Short hand to 1.",
+   "It is 1 o'clock."
+  ],
+  "answer": "Long hand to 12, short hand to 1 (1 o'clock)."
  }
 }

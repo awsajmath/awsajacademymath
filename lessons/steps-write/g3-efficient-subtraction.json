@@ -27,5 +27,22 @@
    "1 m = 100 cm."
   ],
   "answer": "1 m = 100 cm."
+ },
+ "warm-3": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 4.",
+   "Count in 5s from the 12 to the 4: 5, 10, 15, 20.",
+   "Find the short hand. It has just passed 7.",
+   "So the time is 7:20."
+  ],
+  "why": "Each number on the clock is 5 more minutes for the long hand.",
+  "say": [
+   "Long hand: 20 minutes.",
+   "Short hand: past 7.",
+   "It is 7:20."
+  ],
+  "answer": "7:20",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

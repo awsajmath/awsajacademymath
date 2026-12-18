@@ -276,5 +276,22 @@
    "5,000 points."
   ],
   "answer": "9,000 points · 5,000 points"
+ },
+ "warm-3": {
+  "goal": "We find: the time the clock shows.",
+  "steps": [
+   "Find the long hand. It is on the 8.",
+   "Count in 5s from the 12 to the 8: 5, 10 … 40.",
+   "The short hand has passed 7.",
+   "So it is 40 minutes past 7: 7:40."
+  ],
+  "why": "The long hand shows the minutes past; the short hand shows the hour.",
+  "say": [
+   "Count in 5s to 40.",
+   "Short hand past 7.",
+   "Write 7:40."
+  ],
+  "answer": "7:40",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

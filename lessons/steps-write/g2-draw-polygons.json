@@ -367,5 +367,22 @@
    "40 + 30 = 70."
   ],
   "answer": "40 + 30 = 70."
+ },
+ "warm-1": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 9: quarter to.",
+   "Count in 5s to the 9: 5, 10, 15, 20, 25, 30, 35, 40, 45.",
+   "Find the short hand. It is just before 3, so the hour is 2.",
+   "So it is 2:45, quarter to 3."
+  ],
+  "why": "The short hand has not reached 3 yet, so the hour is still 2.",
+  "say": [
+   "Long hand on 9: 45 minutes.",
+   "The hour is 2.",
+   "It is 2:45."
+  ],
+  "answer": "2:45 (quarter to 3)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

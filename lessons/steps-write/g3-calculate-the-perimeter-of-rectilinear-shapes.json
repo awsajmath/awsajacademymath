@@ -132,5 +132,24 @@
    "The perimeter is 28 feet."
   ],
   "answer": "The perimeter is 28 feet."
+ },
+ "warm-1": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the short hand. It has just passed 10: the hour is 10.",
+   "Find the long hand. It is 2 marks past the 4.",
+   "Count in 5s from the 12 to the 4: 5, 10, 15, 20.",
+   "Count on 2 more minutes: 21, 22.",
+   "So it is 10:22."
+  ],
+  "why": "The short hand shows the hour, and each small mark is 1 minute.",
+  "say": [
+   "Short hand just past 10.",
+   "Count in 5s to 20.",
+   "Then 2 more: 22.",
+   "It is 10:22."
+  ],
+  "answer": "10:22",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

@@ -29,5 +29,21 @@
    "It is 26 dirhams."
   ],
   "answer": "The total is 26 dirhams."
+ },
+ "warm-3": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 6: half past.",
+   "Find the short hand. It has just passed 7.",
+   "So it is 7:30, half past 7."
+  ],
+  "why": "The short hand tells the hour; it has passed the hour but not reached the next one.",
+  "say": [
+   "Long hand on 6: half past.",
+   "Short hand just past 7.",
+   "It is 7:30."
+  ],
+  "answer": "7:30 (half past 7)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

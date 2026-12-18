@@ -111,5 +111,23 @@
    "Write what is left as r."
   ],
   "answer": "89 ÷ 4 = 22 r 1."
+ },
+ "warm-3": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is on the 8.",
+   "Count in 5s to the 8: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "Find the short hand. It has passed 9 but not 10.",
+   "Check: count back from the 12. It is 20 minutes to 10.",
+   "So it is 9:40."
+  ],
+  "why": "The short hand gives the hour; each number the long hand passes is 5 minutes.",
+  "say": [
+   "The hour is 9.",
+   "The minutes are 40.",
+   "It is 9:40."
+  ],
+  "answer": "9:40",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

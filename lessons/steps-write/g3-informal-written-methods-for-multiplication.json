@@ -1,0 +1,20 @@
+{
+ "warm-2": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 4.",
+   "Count in 5s from the 12 to the 4: 5, 10, 15, 20.",
+   "Find the short hand. It has just passed 9: the hour is 9.",
+   "So it is 9:20."
+  ],
+  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "say": [
+   "Long hand on 4.",
+   "Count in 5s: 20 minutes.",
+   "The hour is 9.",
+   "It is 9:20."
+  ],
+  "answer": "9:20",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ }
+}

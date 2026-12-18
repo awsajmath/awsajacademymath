@@ -344,5 +344,21 @@
   ],
   "answer": "2 hundreds, 0 tens, 1 one are missing.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "The long hand is at the 6: 30 minutes.",
+   "The short hand is between 6 and 7: the hour is 6.",
+   "So the time is 6:30."
+  ],
+  "why": "Half past means the long hand has gone halfway round, to the 6.",
+  "say": [
+   "Long hand on 6: 30 minutes.",
+   "Short hand past 6.",
+   "It is 6:30."
+  ],
+  "answer": "6:30",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

@@ -31,5 +31,22 @@
    "50 − 20 = 30."
   ],
   "answer": "50 − 20 = 30."
+ },
+ "warm-1": {
+  "goal": "We find: the hour for half past.",
+  "steps": [
+   "Find the long hand first.",
+   "The long hand is at the 6: half past.",
+   "The short hand has just passed 9.",
+   "So it is half past 9. Write 9."
+  ],
+  "why": "The long hand shows the minutes; the short hand shows the hour.",
+  "say": [
+   "Long hand on 6.",
+   "Half past.",
+   "The short hand tells the hour."
+  ],
+  "answer": "half past 9 (write 9)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

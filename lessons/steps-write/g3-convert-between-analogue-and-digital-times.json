@@ -47,5 +47,54 @@
    "It ends at 3:15 p.m."
   ],
   "answer": "The bus arrives at 3:15 p.m."
+ },
+ "pre-0": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is on the 5.",
+   "Count in 5s to the 5: 5, 10, 15, 20, 25.",
+   "Find the short hand. It has passed 2 but not 3.",
+   "So it is 2:25."
+  ],
+  "why": "The short hand gives the hour; each number the long hand passes is 5 minutes.",
+  "say": [
+   "The hour is 2.",
+   "The minutes are 25.",
+   "It is 2:25."
+  ],
+  "answer": "2:25",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: where the hands go for 10:40.",
+  "steps": [
+   "Count in 5s from the 12: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "40 minutes is the 8: draw the long hand to the 8.",
+   "The short hand goes past the 10, nearer to 11.",
+   "So the long hand points to 8, the short hand nearer 11."
+  ],
+  "why": "Each number on the clock is 5 minutes, and 40 ÷ 5 = 8.",
+  "say": [
+   "Each number is 5 minutes.",
+   "40 is 8 fives.",
+   "Long hand to 8."
+  ],
+  "answer": "Minute hand on 8. Hour hand between 10 and 11, nearer 11."
+ },
+ "youdo-2": {
+  "goal": "We find: where the hands go for 4:30.",
+  "steps": [
+   "4:30 is 30 minutes past 4: half past 4.",
+   "Half past: the long hand goes halfway round, to the 6.",
+   "The short hand goes halfway between 4 and 5.",
+   "So the long hand points to 6, the short hand halfway between 4 and 5."
+  ],
+  "why": "In half an hour the long hand goes halfway round, and the short hand goes halfway to the next hour.",
+  "say": [
+   "4:30 is half past 4.",
+   "Long hand to 6.",
+   "Short hand between 4 and 5."
+  ],
+  "answer": "Minute hand on 6. Hour hand halfway between 4 and 5."
  }
 }

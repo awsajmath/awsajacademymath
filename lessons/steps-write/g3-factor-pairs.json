@@ -314,5 +314,22 @@
    "The number is 306."
   ],
   "answer": "The number is 306."
+ },
+ "warm-2": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "The long hand is at the 3: 15 minutes, quarter past.",
+   "Count in 5s from the 12 to the 3: 5, 10, 15.",
+   "The short hand has just passed 9.",
+   "So the time is 9:15."
+  ],
+  "why": "Each number on the clock is 5 more minutes for the long hand.",
+  "say": [
+   "Long hand on 3: 15 minutes.",
+   "Short hand past 9.",
+   "It is 9:15."
+  ],
+  "answer": "9:15",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

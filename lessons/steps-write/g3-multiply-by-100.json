@@ -323,5 +323,23 @@
    "It is worth 300."
   ],
   "answer": "The 3 in 1,350 is worth 300."
+ },
+ "warm-3": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is on the 10.",
+   "10 fives is 50: 50 minutes past.",
+   "Find the short hand. It has passed 2 but not 3.",
+   "Check: count back from the 12. It is 10 minutes to 3.",
+   "So it is 2:50."
+  ],
+  "why": "The short hand gives the hour; each number the long hand passes is 5 minutes.",
+  "say": [
+   "The hour is 2.",
+   "The minutes are 50.",
+   "It is 2:50."
+  ],
+  "answer": "2:50",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

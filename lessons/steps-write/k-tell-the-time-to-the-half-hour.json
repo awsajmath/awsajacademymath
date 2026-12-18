@@ -29,5 +29,160 @@
    "There are 8 balls."
   ],
   "answer": "There are 8 balls."
+ },
+ "exit-0": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 6: half past.",
+   "Find the short hand. It has just passed 8.",
+   "So it is half past 8."
+  ],
+  "why": "The short hand tells the hour; it has passed the hour but not reached the next one.",
+  "say": [
+   "Long hand on 6: half past.",
+   "Short hand just past 8.",
+   "It is half past 8."
+  ],
+  "answer": "half past 8",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: where the hands go for half past 11.",
+  "steps": [
+   "Half past: the long hand goes halfway round, to the 6.",
+   "The short hand goes halfway between 11 and 12.",
+   "So the long hand points to 6, the short hand halfway between 11 and 12."
+  ],
+  "why": "In half an hour the long hand goes halfway round, and the short hand goes halfway to the next hour.",
+  "say": [
+   "Long hand to 6.",
+   "Short hand between 11 and 12."
+  ],
+  "answer": "Long hand to 6; short hand halfway between 11 and 12."
+ },
+ "ido-0": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 6: half past.",
+   "Find the short hand, the hour hand. It is between 1 and 2.",
+   "It has passed 1, but not reached 2.",
+   "So it is half past 1."
+  ],
+  "why": "The short hand tells the hour; it has passed the hour but not reached the next one.",
+  "say": [
+   "Long hand on 6: half past.",
+   "Short hand between 1 and 2.",
+   "It is half past 1."
+  ],
+  "answer": "The hour hand is between 1 and 2. It is half past 1.",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 6: half past.",
+   "Find the short hand. It has just passed 7.",
+   "So it is half past 7."
+  ],
+  "why": "The short hand tells the hour; it has passed the hour but not reached the next one.",
+  "say": [
+   "Long hand on 6: half past.",
+   "Short hand just past 7.",
+   "It is half past 7."
+  ],
+  "answer": "half past 7",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 12: o'clock.",
+   "Find the short hand. It is on the 4.",
+   "So it is 4 o'clock."
+  ],
+  "why": "When the long hand is on the 12, the short hand points right at the hour.",
+  "say": [
+   "Long hand on 12: o'clock.",
+   "Short hand on 4.",
+   "It is 4 o'clock."
+  ],
+  "answer": "4 (4 o'clock)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 6: half past.",
+   "Find the short hand. It has just passed 9.",
+   "So it is half past 9."
+  ],
+  "why": "The short hand tells the hour; it has passed the hour but not reached the next one.",
+  "say": [
+   "Long hand on 6: half past.",
+   "Short hand just past 9.",
+   "It is half past 9."
+  ],
+  "answer": "half past 9",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: where the hands go for half past 2.",
+  "steps": [
+   "Half past: the long hand goes halfway round, to the 6.",
+   "The short hand goes halfway between 2 and 3.",
+   "So the long hand points to 6, the short hand halfway between 2 and 3."
+  ],
+  "why": "In half an hour the long hand goes halfway round, and the short hand goes halfway to the next hour.",
+  "say": [
+   "Long hand to 6.",
+   "Short hand between 2 and 3."
+  ],
+  "answer": "Long hand to 6; short hand halfway between 2 and 3."
+ },
+ "youdo-0": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 6: half past.",
+   "Find the short hand. It has just passed 4.",
+   "So it is half past 4."
+  ],
+  "why": "The short hand tells the hour; it has passed the hour but not reached the next one.",
+  "say": [
+   "Long hand on 6: half past.",
+   "Short hand just past 4.",
+   "It is half past 4."
+  ],
+  "answer": "half past 4",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 6: half past.",
+   "Find the short hand. It has just passed 10.",
+   "So it is half past 10."
+  ],
+  "why": "The short hand tells the hour; it has passed the hour but not reached the next one.",
+  "say": [
+   "Long hand on 6: half past.",
+   "Short hand just past 10.",
+   "It is half past 10."
+  ],
+  "answer": "half past 10",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: where the hands go for half past 5.",
+  "steps": [
+   "Half past: the long hand goes halfway round, to the 6.",
+   "The short hand goes halfway between 5 and 6.",
+   "So the long hand points to 6, the short hand halfway between 5 and 6."
+  ],
+  "why": "In half an hour the long hand goes halfway round, and the short hand goes halfway to the next hour.",
+  "say": [
+   "Long hand to 6.",
+   "Short hand between 5 and 6."
+  ],
+  "answer": "Long hand to 6; short hand halfway between 5 and 6."
  }
 }

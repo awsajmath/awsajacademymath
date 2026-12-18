@@ -27,5 +27,55 @@
    "The perimeter is 16 cm."
   ],
   "answer": "The perimeter is 16 cm."
+ },
+ "ido-2": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at XII: o'clock.",
+   "Find the short hand. It is on III.",
+   "III is 3.",
+   "So it is 3 o'clock."
+  ],
+  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "say": [
+   "Long hand on XII: o'clock.",
+   "Short hand on III.",
+   "III is 3: 3 o'clock."
+  ],
+  "answer": "3 o'clock",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at XII: o'clock.",
+   "Find the short hand. It is on IX.",
+   "IX is 9.",
+   "So it is 9 o'clock."
+  ],
+  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "say": [
+   "Long hand on XII: o'clock.",
+   "Short hand on IX.",
+   "IX is 9: 9 o'clock."
+  ],
+  "answer": "9 o'clock",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "youdo-7": {
+  "goal": "We find: where to draw the hands for half past 4.",
+  "steps": [
+   "Half past is the 6. On this clock the 6 is VI.",
+   "Draw the long hand to VI.",
+   "The short hand goes halfway between IV and V.",
+   "So the long hand points to VI, the short hand halfway between IV and V."
+  ],
+  "why": "The long hand shows the minutes, and the short hand moves a little toward the next hour.",
+  "say": [
+   "Half past: long hand to VI.",
+   "Short hand between IV and V.",
+   "Long hand first, then short."
+  ],
+  "answer": "Long hand to VI. Short hand halfway between IV and V."
  }
 }

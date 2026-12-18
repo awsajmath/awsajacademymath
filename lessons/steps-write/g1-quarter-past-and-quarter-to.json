@@ -31,5 +31,168 @@
    "70 − 30 = 40."
   ],
   "answer": "70 − 30 = 40."
+ },
+ "exit-0": {
+  "goal": "We find: where to draw the hands for quarter past 12.",
+  "steps": [
+   "Long hand first: quarter past is a quarter of the way round from the 12.",
+   "Draw the long hand to the 3.",
+   "Then the short hand: just past the 12, on the way to 1.",
+   "So the long hand points to 3, the short hand just past 12."
+  ],
+  "why": "Quarter past means the long hand has gone a quarter of the way round.",
+  "say": [
+   "Long hand to 3.",
+   "Short hand just past 12.",
+   "It is quarter past 12."
+  ],
+  "answer": "Long hand to 3, short hand just past 12 (quarter past 12).",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the hour for quarter past.",
+  "steps": [
+   "Find the long hand. It is at the 3: quarter past.",
+   "Find the short hand. It has just passed 4.",
+   "So it is quarter past 4. Write 4."
+  ],
+  "why": "Quarter past means the long hand has gone a quarter of the way round.",
+  "say": [
+   "Long hand on 3: quarter past.",
+   "Short hand just past 4.",
+   "It is quarter past 4."
+  ],
+  "answer": "4 (It is quarter past 4.)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: the hour for quarter to.",
+  "steps": [
+   "Find the long hand. It is at the 9: quarter to.",
+   "Find the short hand. It is nearly at 5.",
+   "Quarter to: say the next hour, 5.",
+   "So it is quarter to 5. Write 5."
+  ],
+  "why": "Quarter to means the long hand is a quarter of the way from the next hour.",
+  "say": [
+   "Long hand on 9: quarter to.",
+   "Short hand nearly at 5.",
+   "It is quarter to 5."
+  ],
+  "answer": "5 (It is quarter to 5.)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "pre-0": {
+  "goal": "We find: the hour for half past.",
+  "steps": [
+   "Find the long hand. It is at the 6: half past.",
+   "Find the short hand. It has just passed 7.",
+   "So it is half past 7. Write 7."
+  ],
+  "why": "Half past means the long hand has gone halfway round, to the 6.",
+  "say": [
+   "Long hand on 6: half past.",
+   "Short hand just past 7.",
+   "It is half past 7."
+  ],
+  "answer": "7 (half past 7)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: the hour for half past.",
+  "steps": [
+   "Find the long hand. It is at the 6: half past.",
+   "Find the short hand. It has just passed 5.",
+   "So it is half past 5. Write 5."
+  ],
+  "why": "Half past means the long hand has gone halfway round, to the 6.",
+  "say": [
+   "Long hand on 6: half past.",
+   "Short hand just past 5.",
+   "It is half past 5."
+  ],
+  "answer": "5 (It is half past 5.)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the hour for quarter past.",
+  "steps": [
+   "Find the long hand. It is at the 3: quarter past.",
+   "Find the short hand. It has just passed 8.",
+   "So it is quarter past 8. Write 8."
+  ],
+  "why": "Quarter past means the long hand has gone a quarter of the way round.",
+  "say": [
+   "Long hand on 3: quarter past.",
+   "Short hand just past 8.",
+   "It is quarter past 8."
+  ],
+  "answer": "8 (It is quarter past 8.)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: where to draw the hands for quarter past 3.",
+  "steps": [
+   "Long hand first: quarter past is a quarter of the way round from the 12.",
+   "Draw the long hand to the 3.",
+   "Then the short hand: just past the 3, on the way to 4.",
+   "So the long hand points to 3, the short hand just past 3."
+  ],
+  "why": "Quarter past means the long hand has gone a quarter of the way round.",
+  "say": [
+   "Long hand to 3.",
+   "Short hand just past 3.",
+   "It is quarter past 3."
+  ],
+  "answer": "Long hand to 3, short hand just past 3 (quarter past 3)."
+ },
+ "youdo-0": {
+  "goal": "We find: the hour for quarter past.",
+  "steps": [
+   "Find the long hand. It is at the 3: quarter past.",
+   "Find the short hand. It has just passed 2.",
+   "So it is quarter past 2. Write 2."
+  ],
+  "why": "Quarter past means the long hand has gone a quarter of the way round.",
+  "say": [
+   "Long hand on 3: quarter past.",
+   "Short hand just past 2.",
+   "It is quarter past 2."
+  ],
+  "answer": "2 (It is quarter past 2.)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the hour for quarter to.",
+  "steps": [
+   "Find the long hand. It is at the 9: quarter to.",
+   "Find the short hand. It is nearly at 11.",
+   "Quarter to: say the next hour, 11.",
+   "So it is quarter to 11. Write 11."
+  ],
+  "why": "Quarter to means the long hand is a quarter of the way from the next hour.",
+  "say": [
+   "Long hand on 9: quarter to.",
+   "Short hand nearly at 11.",
+   "It is quarter to 11."
+  ],
+  "answer": "11 (It is quarter to 11.)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "youdo-3": {
+  "goal": "We find: where to draw the hands for quarter to 9.",
+  "steps": [
+   "Long hand first: quarter to is a quarter of the way before the 12.",
+   "Draw the long hand to the 9.",
+   "Then the short hand: nearly at the 9, between 8 and 9.",
+   "So the long hand points to 9, the short hand nearly at 9."
+  ],
+  "why": "Quarter to means the long hand is a quarter of the way from the next hour.",
+  "say": [
+   "Long hand to 9.",
+   "Short hand nearly at 9.",
+   "It is quarter to 9."
+  ],
+  "answer": "Long hand to 9, short hand nearly at 9, between 8 and 9 (quarter to 9)."
  }
 }

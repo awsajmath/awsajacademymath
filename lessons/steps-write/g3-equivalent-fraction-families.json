@@ -29,5 +29,22 @@
    "The number is 524."
   ],
   "answer": "The number is 524."
+ },
+ "warm-1": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 3: quarter past.",
+   "Count in 5s from the 12 to the 3: 5, 10, 15.",
+   "Find the short hand. It has just passed 6: the hour is 6.",
+   "So it is 6:15, quarter past 6."
+  ],
+  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "say": [
+   "Long hand on 3: quarter past.",
+   "Short hand just past 6.",
+   "It is 6:15."
+  ],
+  "answer": "6:15",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

@@ -303,5 +303,40 @@
    "The perimeter is 20 cm."
   ],
   "answer": "The perimeter is 20 cm."
+ },
+ "pre-2": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is on the 2.",
+   "Count in 5s to the 2: 5, 10.",
+   "Find the short hand. It has passed 3 but not 4.",
+   "So it is 3:10."
+  ],
+  "why": "The short hand gives the hour; each number the long hand passes is 5 minutes.",
+  "say": [
+   "The hour is 3.",
+   "The minutes are 10.",
+   "It is 3:10."
+  ],
+  "answer": "3:10",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "warm-1": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is on the 7.",
+   "Count in 5s to the 7: 5, 10, 15, 20, 25, 30, 35.",
+   "Find the short hand. It has passed 4 but not 5.",
+   "Check: count back from the 12. It is 25 minutes to 5.",
+   "So it is 4:35."
+  ],
+  "why": "The short hand gives the hour; each number the long hand passes is 5 minutes.",
+  "say": [
+   "The hour is 4.",
+   "The minutes are 35.",
+   "It is 4:35."
+  ],
+  "answer": "4:35",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

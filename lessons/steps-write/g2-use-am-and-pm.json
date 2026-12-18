@@ -27,5 +27,42 @@
    "1 foot = 12 inches."
   ],
   "answer": "1 foot = 12 inches."
+ },
+ "pre-0": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 2.",
+   "Count in 5s from the 12 to the 2: 5, 10.",
+   "Find the short hand. It has just passed 3: the hour is 3.",
+   "So it is 3:10."
+  ],
+  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "say": [
+   "Long hand on 2.",
+   "Count in 5s: 10 minutes.",
+   "The hour is 3.",
+   "It is 3:10."
+  ],
+  "answer": "3:10",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "warm-3": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 7.",
+   "The 6 is 30 minutes.",
+   "Count on in 5s to the 7: 35.",
+   "Find the short hand. It has just passed 4: the hour is 4.",
+   "So it is 4:35."
+  ],
+  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "say": [
+   "Long hand on 7.",
+   "Count in 5s: 35 minutes.",
+   "The hour is 4.",
+   "It is 4:35."
+  ],
+  "answer": "4:35",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

@@ -288,5 +288,21 @@
    "Maha is right."
   ],
   "answer": "Yes. 1 day = 24 hours, and 24 + 24 = 48."
+ },
+ "warm-1": {
+  "goal": "We find: the time the hands show.",
+  "steps": [
+   "The short hand is just past 4: the hour is 4.",
+   "The long hand is on 5.",
+   "Count in 5s from the 12 to the 5: 5, 10, 15, 20, 25.",
+   "So the time is 4:25."
+  ],
+  "why": "Each number on the clock is 5 more minutes for the long hand.",
+  "say": [
+   "Short hand past 4.",
+   "Long hand on 5: 25 minutes.",
+   "It is 4:25."
+  ],
+  "answer": "4:25"
  }
 }

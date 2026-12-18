@@ -348,5 +348,21 @@
    "It is QR 1 and 80 dh."
   ],
   "answer": "The total is QR 1 and 80 dh."
+ },
+ "warm-1": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is on the 3: 15 minutes.",
+   "The short hand has just passed 7. The hour is 7.",
+   "So it is quarter past 7: 7:15."
+  ],
+  "why": "The long hand shows the minutes past; the short hand shows the hour.",
+  "say": [
+   "Long hand on 3: 15.",
+   "Short hand past 7.",
+   "Write 7:15."
+  ],
+  "answer": "7:15 (quarter past 7)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

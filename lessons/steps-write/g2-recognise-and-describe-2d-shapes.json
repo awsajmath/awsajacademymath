@@ -323,5 +323,21 @@
    "Yes, 1 half is shaded."
   ],
   "answer": "Yes, 1 half is shaded."
+ },
+ "warm-1": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is at the 3: quarter past, 15 minutes.",
+   "Find the short hand. It has just passed 4.",
+   "So it is 4:15, quarter past 4."
+  ],
+  "why": "The long hand on the 3 has gone a quarter of the way round: 15 minutes.",
+  "say": [
+   "Long hand on 3: quarter past.",
+   "Short hand just past 4.",
+   "It is 4:15."
+  ],
+  "answer": "4:15 (quarter past 4)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

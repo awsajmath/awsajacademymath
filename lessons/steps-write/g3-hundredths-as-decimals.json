@@ -324,5 +324,22 @@
    "It is worth 70."
   ],
   "answer": "The 7 in 572 is worth 70."
+ },
+ "warm-3": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "The long hand is at the 3: 15 minutes.",
+   "The short hand has just passed 9.",
+   "9:15 is 15 minutes past 9: quarter past 9.",
+   "So the time is 9:15, quarter past 9."
+  ],
+  "why": "Quarter past means the long hand has gone a quarter of the way round.",
+  "say": [
+   "Long hand on 3: 15 minutes.",
+   "Short hand past 9.",
+   "It is 9:15."
+  ],
+  "answer": "9:15",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }

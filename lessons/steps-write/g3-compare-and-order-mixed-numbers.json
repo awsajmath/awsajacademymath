@@ -14,5 +14,22 @@
    "It is QR 1 and 50 dh."
   ],
   "answer": "The total is QR 1 and 50 dh."
+ },
+ "warm-1": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the minute hand. It is at the 9: quarter to, 45 minutes.",
+   "Find the hour hand. It has passed 4 but not reached 5.",
+   "The hour is still 4.",
+   "So it is 4:45, quarter to 5."
+  ],
+  "why": "The long hand shows the minutes and the short hand shows the hour.",
+  "say": [
+   "Minute hand on 9: 45 minutes.",
+   "The hour is still 4.",
+   "It is 4:45."
+  ],
+  "answer": "4:45",
+  "note": "The card gives the hand positions in words; the answer agrees with the key and guide."
  }
 }

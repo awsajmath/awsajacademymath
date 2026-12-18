@@ -28,5 +28,153 @@
    "It is 85 dh."
   ],
   "answer": "The total is 85 dh."
+ },
+ "exit-0": {
+  "goal": "We find: where the hands go for 10:40.",
+  "steps": [
+   "Count in 5s from the 12: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "40 minutes is the 8: draw the long hand to the 8.",
+   "The short hand goes past the 10, nearly at 11.",
+   "So the long hand points to 8, the short hand nearly at 11."
+  ],
+  "why": "Each number on the clock is 5 minutes, and 40 ÷ 5 = 8.",
+  "say": [
+   "Each number is 5 minutes.",
+   "40 is 8 fives.",
+   "Long hand to 8."
+  ],
+  "answer": "Long hand on 8. Short hand between 10 and 11, nearly at 11.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the time, in minutes past the hour.",
+  "steps": [
+   "Find the long hand. It is on the 4, on the right side: past.",
+   "Count in 5s from the 12 to the 4: 5, 10, 15, 20.",
+   "Find the short hand. It has just passed 5.",
+   "So it is 20 minutes past 5."
+  ],
+  "why": "Each number on the clock is 5 minutes, counted from the 12.",
+  "say": [
+   "Long hand on 4.",
+   "That is 20 minutes past.",
+   "It is 20 minutes past 5."
+  ],
+  "answer": "20 minutes past 5",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "wedo-0": {
+  "goal": "We find: the time, in minutes to the hour.",
+  "steps": [
+   "Find the long hand. It is on the 10, on the left side: to.",
+   "Count in 5s back from the 12 to the 10: 5, 10.",
+   "Find the short hand. It has not reached 9 yet.",
+   "So it is 10 minutes to 9."
+  ],
+  "why": "On the left side we count back to the 12: the minutes left until the next hour.",
+  "say": [
+   "Long hand on 10: to.",
+   "Count back: 10 minutes.",
+   "It is 10 minutes to 9."
+  ],
+  "answer": "10 minutes to 9",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "wedo-1": {
+  "goal": "We find: where the hands go for 10:40.",
+  "steps": [
+   "Count in 5s from the 12: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "40 minutes is the 8: draw the long hand to the 8.",
+   "The short hand goes past the 10, nearly at 11.",
+   "So the long hand points to 8, the short hand nearly at 11."
+  ],
+  "why": "Each number on the clock is 5 minutes, and 40 ÷ 5 = 8.",
+  "say": [
+   "Each number is 5 minutes.",
+   "40 is 8 fives.",
+   "Long hand to 8."
+  ],
+  "answer": "Long hand on 8. Short hand between 10 and 11, nearly at 11."
+ },
+ "wedo-3": {
+  "goal": "We find: where the hands go for quarter to 9.",
+  "steps": [
+   "Quarter to: the long hand is a quarter of the way back from the 12.",
+   "Draw the long hand to the 9.",
+   "The short hand goes just before the 9.",
+   "So the long hand points to 9, the short hand nearly at 9."
+  ],
+  "why": "At quarter to 9 it is not 9 yet, so the short hand is just before the 9.",
+  "say": [
+   "Quarter to: long hand to 9.",
+   "Short hand just before 9."
+  ],
+  "answer": "Long hand on 9. Short hand nearly at 9."
+ },
+ "youdo-1": {
+  "goal": "We find: the time, in minutes past the hour.",
+  "steps": [
+   "Find the long hand. It is on the 1, on the right side: past.",
+   "Count in 5s from the 12 to the 1: 5.",
+   "Find the short hand. It has just passed 11.",
+   "So it is 5 minutes past 11."
+  ],
+  "why": "Each number on the clock is 5 minutes, counted from the 12.",
+  "say": [
+   "Long hand on 1.",
+   "That is 5 minutes past.",
+   "It is 5 minutes past 11."
+  ],
+  "answer": "5 minutes past 11",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "youdo-2": {
+  "goal": "We find: where the hands go for 7:35.",
+  "steps": [
+   "Count in 5s from the 12: 5, 10, 15, 20, 25, 30, 35.",
+   "35 minutes is the 7: draw the long hand to the 7.",
+   "The short hand goes past the 7, on the way to 8.",
+   "So the long hand points to 7, the short hand between 7 and 8."
+  ],
+  "why": "Each number on the clock is 5 minutes, and 35 ÷ 5 = 7.",
+  "say": [
+   "Each number is 5 minutes.",
+   "35 is 7 fives.",
+   "Long hand to 7."
+  ],
+  "answer": "Long hand on 7. Short hand between 7 and 8."
+ },
+ "youdo-3": {
+  "goal": "We find: the time, in minutes to the hour.",
+  "steps": [
+   "Find the long hand. It is on the 9, on the left side: to.",
+   "Count in 5s back from the 12 to the 9: 5, 10, 15.",
+   "Find the short hand. It has not reached 2 yet.",
+   "So it is 15 minutes to 2, quarter to 2."
+  ],
+  "why": "On the left side we count back to the 12: the minutes left until the next hour.",
+  "say": [
+   "Long hand on 9: to.",
+   "Count back: 15 minutes.",
+   "It is 15 minutes to 2."
+  ],
+  "answer": "15 minutes to 2 (quarter to 2)",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
+ },
+ "youdo-5": {
+  "goal": "We find: where the hands go for 20 minutes to 4.",
+  "steps": [
+   "Count in 5s back from the 12: 5, 10, 15, 20.",
+   "20 minutes to is the 8: draw the long hand to the 8.",
+   "It is not 4 yet: the short hand goes just before the 4.",
+   "So the long hand points to 8, the short hand nearly at 4."
+  ],
+  "why": "Minutes to are counted back from the 12, and the hour has not come yet.",
+  "say": [
+   "Count back 4 numbers.",
+   "Long hand to 8.",
+   "Short hand nearly at 4."
+  ],
+  "answer": "Long hand on 8. Short hand nearly at 4."
  }
 }

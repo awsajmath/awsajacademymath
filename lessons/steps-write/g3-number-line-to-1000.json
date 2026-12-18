@@ -325,5 +325,22 @@
    "Count to 300."
   ],
   "answer": "Each interval is 100 g. Draw the arrow on the 3rd mark after 0 g."
+ },
+ "warm-3": {
+  "goal": "We find: the time on the clock.",
+  "steps": [
+   "Find the long hand. It is on the 8.",
+   "Count in 5s from the 12 to the 8: 40 minutes.",
+   "The short hand is between 3 and 4. It has passed 3.",
+   "So it is 40 minutes past 3: 3:40."
+  ],
+  "why": "The long hand shows the minutes past; the short hand shows the hour.",
+  "say": [
+   "Long hand on 8: 40.",
+   "Short hand past 3.",
+   "Write 3:40."
+  ],
+  "answer": "3:40",
+  "note": "The time is only in the card's picture; it is taken from the key and guide."
  }
 }
