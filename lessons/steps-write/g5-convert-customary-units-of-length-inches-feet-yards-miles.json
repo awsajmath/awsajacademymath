@@ -311,8 +311,7 @@
   "goal": "We find: how many laps make 1 mile.",
   "steps": [
    "1 mile = 1,760 yards. 1 lap is 440 yards.",
-   "Count in 440s: 440, 880, 1,320, 1,760.",
-   "Count the jumps.",
+   "Count in 440s to 1,760: 440, 880, 1,320, 1,760. Count the jumps.",
    "So 1,760 ÷ 440 = 4 laps."
   ],
   "why": "4 × 440 = 1,760 yards, and that is 1 mile.",

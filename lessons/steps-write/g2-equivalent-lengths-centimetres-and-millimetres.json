@@ -230,7 +230,7 @@
   "steps": [
    "1 cm = 10 mm.",
    "Split 72 mm: 70 mm and 2 mm.",
-   "70 mm is 7 groups of 10 mm: 7 cm, not 70 cm.",
+   "70 mm is 7 groups of 10 mm: 7 cm.",
    "So circle No. 72 mm = 7 cm 2 mm."
   ],
   "why": "70 mm is 7 cm, so 72 mm is 7 cm and 2 mm.",

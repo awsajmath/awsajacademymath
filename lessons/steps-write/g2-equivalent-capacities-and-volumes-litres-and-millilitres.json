@@ -190,7 +190,7 @@
   "goal": "We decide: is 100 mL = 1 L true?",
   "steps": [
    "1 L = 1,000 mL.",
-   "100 mL is much less than 1,000 mL.",
+   "Compare 100 mL and 1,000 mL.",
    "So circle False. 1 L = 1,000 mL."
   ],
   "why": "1,000 mL fill 1 L. 100 mL is only part of it.",

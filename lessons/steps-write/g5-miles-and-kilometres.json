@@ -212,8 +212,8 @@
   "steps": [
    "5 miles ≈ 8 km.",
    "10 miles is 2 times 5 miles. Do the same to 8 km.",
-   "Huda added 5 to both. We multiply both instead.",
-   "So circle False. 10 miles ≈ 8 × 2 = 16 km."
+   "Huda added 5. Check: do we add or multiply?",
+   "So circle False. Multiply both: 10 miles ≈ 8 × 2 = 16 km."
   ],
   "why": "Both sides change by the same factor: × 2.",
   "say": [

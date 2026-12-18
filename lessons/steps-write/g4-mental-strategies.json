@@ -29,5 +29,21 @@
    "10 and 6 is 16."
   ],
   "answer": "9 + 7 = 16."
+ },
+ "warm-2": {
+  "goal": "We find: 1 km = ? m. Is it 10, 100 or 1,000?",
+  "steps": [
+   "Kilo means 1,000.",
+   "Think of 1 km as 10 equal parts of 100 m.",
+   "Count the parts in 100s.",
+   "So 1 km = 1,000 m. Circle 1,000."
+  ],
+  "why": "10 parts of 100 m make 1,000 m.",
+  "say": [
+   "Kilo means 1,000.",
+   "10 parts of 100 m.",
+   "1 km = 1,000 m."
+  ],
+  "answer": "1 km = 1,000 m."
  }
 }

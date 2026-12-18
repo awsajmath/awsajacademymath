@@ -263,8 +263,8 @@
  "youdo-5": {
   "goal": "We find: the lengths in order, shortest first.",
   "steps": [
-   "Change all to m: 1 km 200 m = 1,200 m, 2 km = 2,000 m.",
-   "Compare 1,200 m, 900 m and 2,000 m.",
+   "Change to m: 1 km 200 m = 1,200 m.",
+   "2 km = 2,000 m. Compare 1,200 m, 900 m and 2,000 m.",
    "So the order is 900 m, 1 km 200 m, 2 km."
   ],
   "why": "900 is less than 1,200, and 1,200 is less than 2,000.",

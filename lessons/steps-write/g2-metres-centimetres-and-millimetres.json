@@ -258,8 +258,8 @@
  "youdo-4": {
   "goal": "We find: the lengths in order, shortest first.",
   "steps": [
-   "3 m is the longest. It is 300 cm.",
-   "Compare 2 cm and 98 cm.",
+   "Change 3 m to cm: 3 × 100 = 300 cm.",
+   "Compare 2 cm, 98 cm and 300 cm.",
    "So the order is 2 cm, 98 cm, 3 m."
   ],
   "why": "2 is less than 98, and 98 cm is less than 1 m.",

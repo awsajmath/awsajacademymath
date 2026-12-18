@@ -260,7 +260,7 @@
   "steps": [
    "1 L is a big bottle.",
    "A cup holds about a fourth of 1 L: 1,000 ÷ 4.",
-   "25 L and 250 L are far too big. 25 mL is a spoonful or two.",
+   "25 L and 250 L are far too big. 25 mL is a spoonful.",
    "So circle b) 250 mL."
   ],
   "why": "1,000 ÷ 4 = 250, and a cup holds about a fourth of a liter.",
