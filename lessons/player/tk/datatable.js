@@ -78,6 +78,8 @@
     // a cell that is the problem's answer (not a number it gives) becomes a "?" (its answer kept, in reading order)
     hideAnswer(cfg, A) {
       if (!Array.isArray(cfg.data)) return cfg;
+      // a table that already asks with "?" keeps every number it gives (18 Dec audit: a given clue was hidden)
+      if (cfg.data.some(row => Array.isArray(row) && row.some(isQ))) return cfg;
       const old = cfg.answers != null ? [].concat(cfg.answers) : cfg.answer != null ? [cfg.answer] : []; let k = 0, hit = false; const ans = [];
       cfg.data = cfg.data.map(row => !Array.isArray(row) ? row : row.map(v => {
         if (isQ(v)) { ans.push(old[k++]); return v; }
