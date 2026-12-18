@@ -59,5 +59,19 @@
    "Half of 4 is 2."
   ],
   "answer": "Half of 4 = 2."
+ },
+ "warm-1": {
+  "goal": "We decide: which is lighter?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The cup side is up.",
+   "So circle the cup. It is lighter."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "The lighter side goes up.",
+   "The cup is lighter."
+  ],
+  "answer": "The cup is lighter."
  }
 }

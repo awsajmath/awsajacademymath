@@ -13,5 +13,264 @@
    "3 + 3 = 6."
   ],
   "answer": "3 + 3 = 6."
+ },
+ "ido-0": {
+  "goal": "We decide: does glass A have more or less water than glass B?",
+  "steps": [
+   "The glasses are the same.",
+   "Find the water line in glass A and in glass B.",
+   "The water in glass A is higher.",
+   "So circle more. Glass A has more water than glass B."
+  ],
+  "why": "In the same containers, the higher water is more.",
+  "say": [
+   "Same glasses:",
+   "higher water is more."
+  ],
+  "answer": "Glass A has more water than glass B."
+ },
+ "ido-1": {
+  "goal": "We decide: does glass A have more or less water than glass B?",
+  "steps": [
+   "The glasses are the same.",
+   "Find the water line in glass A and in glass B.",
+   "The water in glass A is lower.",
+   "So circle less. Glass A has less water than glass B."
+  ],
+  "why": "In the same containers, the higher water is more.",
+  "say": [
+   "Lower water is less.",
+   "Glass A has less."
+  ],
+  "answer": "Glass A has less water than glass B."
+ },
+ "wedo-0": {
+  "goal": "We decide: does bottle A have more or less water than bottle B?",
+  "steps": [
+   "The bottles are the same.",
+   "Find the water line in bottle A and in bottle B.",
+   "The water in bottle A is lower.",
+   "So circle less. Bottle A has less water than bottle B."
+  ],
+  "why": "In the same containers, the higher water is more.",
+  "say": [
+   "Lower water is less.",
+   "Bottle A has less."
+  ],
+  "answer": "Bottle A has less water than bottle B."
+ },
+ "wedo-1": {
+  "goal": "We decide: which glass has the most water?",
+  "steps": [
+   "The glasses are the same.",
+   "Find the water line in A, B, C and D.",
+   "The water in B is the highest.",
+   "So circle B. It has the most water."
+  ],
+  "why": "In the same glasses, the highest water is the most.",
+  "say": [
+   "Same glasses:",
+   "highest water is the most."
+  ],
+  "answer": "B has the most water."
+ },
+ "youdo-0": {
+  "goal": "We decide: does glass A have more or less water than glass B?",
+  "steps": [
+   "The glasses are the same.",
+   "Find the water line in glass A and in glass B.",
+   "The water in glass A is higher.",
+   "So circle more. Glass A has more water than glass B."
+  ],
+  "why": "In the same containers, the higher water is more.",
+  "say": [
+   "Higher water is more.",
+   "Glass A has more."
+  ],
+  "answer": "Glass A has more water than glass B."
+ },
+ "youdo-1": {
+  "goal": "We decide: does glass A have more or less water than glass B?",
+  "steps": [
+   "The glasses are the same.",
+   "Find the water line in glass A and in glass B.",
+   "The water in glass A is lower.",
+   "So circle less. Glass A has less water than glass B."
+  ],
+  "why": "In the same containers, the higher water is more.",
+  "say": [
+   "Lower water is less.",
+   "Glass A has less."
+  ],
+  "answer": "Glass A has less water than glass B."
+ },
+ "youdo-3": {
+  "goal": "We decide: which glass has the least water?",
+  "steps": [
+   "The glasses are the same.",
+   "Find the water line in A, B, C and D.",
+   "The water in B is the lowest.",
+   "So circle B. It has the least water."
+  ],
+  "why": "In the same glasses, the lowest water is the least.",
+  "say": [
+   "Lowest water is the least.",
+   "B has the least water."
+  ],
+  "answer": "B has the least water."
+ },
+ "youdo-4": {
+  "goal": "We decide: does jug B have more or less water than jug A?",
+  "steps": [
+   "The jugs are the same.",
+   "Find the water line in jug B and in jug A.",
+   "The water in jug B is lower.",
+   "So circle less. Jug B has less water than jug A."
+  ],
+  "why": "In the same containers, the higher water is more.",
+  "say": [
+   "Lower water is less.",
+   "Jug B has less."
+  ],
+  "answer": "Jug B has less water than jug A."
+ },
+ "youdo-5": {
+  "goal": "We find: the glasses in order, least water first.",
+  "steps": [
+   "The glasses are the same.",
+   "Find the water line in A, B and C.",
+   "B is lowest. C is highest.",
+   "So the order is B, A, C."
+  ],
+  "why": "In the same glasses, the lowest water is the least.",
+  "say": [
+   "Least to most:",
+   "lowest water first."
+  ],
+  "answer": "The order is B, A, C."
+ },
+ "ido-2": {
+  "goal": "We decide: which glass is half full?",
+  "steps": [
+   "Find the middle of each glass.",
+   "Half full is water up to the middle.",
+   "The water in B is halfway up.",
+   "So circle B. It is half full."
+  ],
+  "why": "Half full is halfway up.",
+  "say": [
+   "Half full is halfway up.",
+   "B is half full."
+  ],
+  "answer": "B is half full."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tiny right that they have the same water?",
+  "steps": [
+   "The water is at the same height.",
+   "B is wider than A.",
+   "A wider glass holds more at the same height.",
+   "So circle False. B has more water."
+  ],
+  "why": "Same height, but B is wider, so B holds more water.",
+  "say": [
+   "Same height, but B is wider.",
+   "B has more water."
+  ],
+  "answer": "False. B is wider, so B has more water."
+ },
+ "wedo-3": {
+  "goal": "We find: where to draw the water in glass B.",
+  "steps": [
+   "Look at the water line in glass A.",
+   "B has less water than A.",
+   "Less water means a lower line in the same glass.",
+   "So draw the water in B lower than in A."
+  ],
+  "why": "B has less than A, so B's water is lower. Many answers work.",
+  "say": [
+   "B has less,",
+   "so B's water is lower."
+  ],
+  "answer": "Draw water in glass B lower than in glass A.",
+  "note": "Answers vary: any water line lower than A's."
+ },
+ "youdo-2": {
+  "goal": "We decide: which glass is half full?",
+  "steps": [
+   "Find the middle of each glass.",
+   "Half full is water up to the middle.",
+   "The water in B is halfway up.",
+   "So circle B. It is half full."
+  ],
+  "why": "Half full is halfway up.",
+  "say": [
+   "Half full is halfway up.",
+   "B is half full."
+  ],
+  "answer": "B is half full."
+ },
+ "exit-0": {
+  "goal": "We decide: does A have more or less water than B?",
+  "steps": [
+   "A is nearly full: close to the top.",
+   "B is nearly empty: a little water.",
+   "Nearly full is more than nearly empty.",
+   "So circle more. A has more water than B."
+  ],
+  "why": "Nearly full has more water than nearly empty.",
+  "say": [
+   "Nearly full has more water.",
+   "A has more water than B."
+  ],
+  "answer": "A has more water than B.",
+  "note": "Empty Exit key; the answer is from the guide."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Tiny right that they have the same water?",
+  "steps": [
+   "The water is at the same height.",
+   "A is wider than B.",
+   "A wider glass holds more at the same height.",
+   "So circle False. A has more water."
+  ],
+  "why": "Same height, but A is wider, so A holds more water.",
+  "say": [
+   "Same height, but A is wider.",
+   "A has more water."
+  ],
+  "answer": "False. A is wider, so A has more water."
+ },
+ "youdo-7": {
+  "goal": "We find: where to draw the water in glass A.",
+  "steps": [
+   "Look at the water line in glass B.",
+   "A has less water than B.",
+   "Less water means a lower line in the same glass.",
+   "So draw the water in A lower than in B."
+  ],
+  "why": "A has less than B, so A's water is lower. Many answers work.",
+  "say": [
+   "A has less,",
+   "so A's water is lower."
+  ],
+  "answer": "Draw water in glass A lower than in glass B.",
+  "note": "Answers vary: any water line lower than B's."
+ },
+ "exit-1": {
+  "goal": "We find: where to draw the water to make the glass half full.",
+  "steps": [
+   "Find the top and the bottom of the glass.",
+   "Find the middle.",
+   "Draw a line there. Color under it.",
+   "So the glass is half full: water halfway up."
+  ],
+  "why": "Half full is halfway up.",
+  "say": [
+   "Half full is halfway up.",
+   "Draw water halfway up the glass."
+  ],
+  "answer": "Draw water halfway up the glass.",
+  "note": "Answers vary: water drawn about halfway up is right."
  }
 }

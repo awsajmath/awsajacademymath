@@ -300,5 +300,20 @@
    "Omar is right."
   ],
   "answer": "Yes. 90 minutes after 3:00 is 4:30."
+ },
+ "warm-3": {
+  "goal": "We decide: which is heavier: 900 g or 2 kg?",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "2 kg is 2 groups of 1,000 g: 2,000 g.",
+   "2,000 has more digits than 900, so 2,000 is greater.",
+   "So circle 2 kg. It is heavier."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "I compare in the same unit.",
+   "1 kg is 1,000 g."
+  ],
+  "answer": "2 kg is heavier than 900 g."
  }
 }

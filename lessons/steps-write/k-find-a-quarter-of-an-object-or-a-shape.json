@@ -336,5 +336,19 @@
    "4 + 4 = 8."
   ],
   "answer": "4 + 4 = 8."
+ },
+ "warm-1": {
+  "goal": "We decide: which line is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The top line goes further.",
+   "So circle the top line. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "I line up the starts.",
+   "I look at the ends."
+  ],
+  "answer": "The top line is longer."
  }
 }

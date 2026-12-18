@@ -14,5 +14,19 @@
    "There are 10 counters."
   ],
   "answer": "There are 10 counters."
+ },
+ "warm-1": {
+  "goal": "We decide: which line is the longest?",
+  "steps": [
+   "They start at the same line.",
+   "The bottom line goes furthest.",
+   "So circle the bottom line. It is the longest."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Line up the starts.",
+   "The longest line goes furthest."
+  ],
+  "answer": "The bottom line is the longest."
  }
 }

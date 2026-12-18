@@ -29,5 +29,19 @@
    "There are 7 dots."
   ],
   "answer": "There are 7 dots."
+ },
+ "warm-1": {
+  "goal": "We decide: which ribbon is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The top ribbon goes further.",
+   "So circle the top ribbon. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Line up the ends.",
+   "Longer goes further."
+  ],
+  "answer": "The top ribbon is longer."
  }
 }

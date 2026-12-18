@@ -314,5 +314,19 @@
    "There are 8 cars."
   ],
   "answer": "There are 8 cars."
+ },
+ "warm-3": {
+  "goal": "We decide: which tower is taller?",
+  "steps": [
+   "They stand on the same floor.",
+   "The 2nd tower reaches higher.",
+   "So circle the 2nd tower. It is taller."
+  ],
+  "why": "On the same floor, the one that reaches higher is taller: 6 cubes is taller than 3.",
+  "say": [
+   "Line up the bottoms.",
+   "The taller one goes higher."
+  ],
+  "answer": "The 2nd tower is taller."
  }
 }

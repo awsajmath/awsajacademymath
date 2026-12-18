@@ -31,5 +31,21 @@
    "40 + 30 = 70."
   ],
   "answer": "40 + 30 = 70."
+ },
+ "youdo-6": {
+  "goal": "We decide: which beaker has more water?",
+  "steps": [
+   "Read the water line in A: 55 mL.",
+   "Read the water line in B: 75 mL.",
+   "Compare the tens: 5 and 7. 75 is greater.",
+   "So circle B. It has more water."
+  ],
+  "why": "More mL means more water.",
+  "say": [
+   "More mL means more water.",
+   "B has more water: 75 mL."
+  ],
+  "answer": "B has more water: 75 mL.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
  }
 }

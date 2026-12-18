@@ -14,5 +14,19 @@
    "There are 9 counters."
   ],
   "answer": "There are 9 counters."
+ },
+ "warm-1": {
+  "goal": "We decide: which pencil is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The top pencil goes further.",
+   "So circle the top pencil. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "The ends line up.",
+   "The longer pencil goes further."
+  ],
+  "answer": "The top pencil is longer."
  }
 }

@@ -274,5 +274,19 @@
    "4 pints are left."
   ],
   "answer": "3 quarts = 6 pints. 6 − 2 = 4 pints are left."
+ },
+ "pre-2": {
+  "goal": "We decide: which holds more?",
+  "steps": [
+   "Think: fill the cup. Pour it into the gallon jug.",
+   "It takes many cups to fill a gallon.",
+   "So circle the gallon. It holds more."
+  ],
+  "why": "A gallon holds more than a cup.",
+  "say": [
+   "A gallon is a big unit.",
+   "The gallon holds more."
+  ],
+  "answer": "The gallon holds more."
  }
 }

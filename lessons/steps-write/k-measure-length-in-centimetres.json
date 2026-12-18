@@ -30,5 +30,67 @@
    "There are 7 stars."
   ],
   "answer": "There are 7 stars."
+ },
+ "pre-0": {
+  "goal": "We decide: which pencil is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The top pencil goes further.",
+   "So circle the top pencil. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "I line up the ends.",
+   "The top pencil is longer."
+  ],
+  "answer": "The top pencil is longer."
+ },
+ "wedo-1": {
+  "goal": "We decide: which line is longer?",
+  "steps": [
+   "Measure A from 0: 7 cm.",
+   "Measure B from 0: 10 cm.",
+   "10 is greater than 7.",
+   "So circle B. It is longer."
+  ],
+  "why": "Same unit: the greater number is longer.",
+  "say": [
+   "The greater number is longer.",
+   "B is longer: 10 cm."
+  ],
+  "answer": "B is longer: 10 cm.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-4": {
+  "goal": "We decide: which ribbon is longer?",
+  "steps": [
+   "Measure A from 0: 6 cm.",
+   "Measure B from 0: 11 cm.",
+   "11 is greater than 6.",
+   "So circle B. It is longer."
+  ],
+  "why": "Same unit: the greater number is longer.",
+  "say": [
+   "The greater number is longer.",
+   "B is longer: 11 cm."
+  ],
+  "answer": "B is longer: 11 cm.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "exit-1": {
+  "goal": "We decide: which line is longer?",
+  "steps": [
+   "Measure A from 0: 5 cm.",
+   "Measure B from 0: 8 cm.",
+   "8 is greater than 5.",
+   "So circle B. It is longer."
+  ],
+  "why": "Same unit: the greater number is longer.",
+  "say": [
+   "The greater number is longer.",
+   "B is longer: 8 cm."
+  ],
+  "answer": "B is longer: 8 cm.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
  }
 }

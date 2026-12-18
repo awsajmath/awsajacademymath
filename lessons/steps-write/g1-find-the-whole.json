@@ -304,5 +304,19 @@
    "The whole is 12."
   ],
   "answer": "The whole is 12."
+ },
+ "warm-1": {
+  "goal": "We decide: which tower is taller?",
+  "steps": [
+   "They stand on the same floor.",
+   "The 2nd tower reaches higher.",
+   "So circle the 2nd tower. It is taller."
+  ],
+  "why": "On the same floor, the one that reaches higher is taller. It has 8 cubes.",
+  "say": [
+   "The taller tower has more cubes.",
+   "The 2nd tower is taller."
+  ],
+  "answer": "The 2nd tower is taller."
  }
 }

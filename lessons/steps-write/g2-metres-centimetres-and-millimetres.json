@@ -299,5 +299,19 @@
    "The best unit is m."
   ],
   "answer": "Circle No. The best unit for a door is m."
+ },
+ "pre-2": {
+  "goal": "We decide: which is longer: 1 m or 1 mm?",
+  "steps": [
+   "1 m = 1,000 mm.",
+   "1,000 has more digits than 1, so 1,000 is greater.",
+   "So circle 1 m. It is longer."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "mm is the smallest unit.",
+   "m is the longest unit."
+  ],
+  "answer": "1 m is longer than 1 mm."
  }
 }

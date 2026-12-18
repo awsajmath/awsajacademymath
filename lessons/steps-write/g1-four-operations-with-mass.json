@@ -46,5 +46,18 @@
    "Half of 12 is 6."
   ],
   "answer": "Half of 12 is 6."
+ },
+ "pre-1": {
+  "goal": "We decide: which is heavier: 12 g or 24 g?",
+  "steps": [
+   "Compare the tens: 1 and 2. 12 is less than 24.",
+   "So circle 24 g. It is heavier."
+  ],
+  "why": "Same unit: compare the numbers.",
+  "say": [
+   "Heavier has more grams.",
+   "24 g is heavier than 12 g."
+  ],
+  "answer": "24 g is heavier than 12 g."
  }
 }

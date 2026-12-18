@@ -335,5 +335,33 @@
    "Circle False. Noor needs 4."
   ],
   "answer": "False. Noor has 7 cubes. Noor needs only 4 cubes."
+ },
+ "warm-2": {
+  "goal": "We decide: which pencil is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The top pencil goes further.",
+   "So circle the top pencil. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Line up the ends.",
+   "Longer goes further."
+  ],
+  "answer": "The top pencil is longer."
+ },
+ "warm-3": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The book side is down.",
+   "So circle the book. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The book is heavier."
+  ],
+  "answer": "The book is heavier."
  }
 }

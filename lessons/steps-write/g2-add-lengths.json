@@ -56,5 +56,19 @@
    "1 m = 100 cm."
   ],
   "answer": "1 m = 100 cm."
+ },
+ "warm-3": {
+  "goal": "We decide: which is longer: 90 cm or 1 m?",
+  "steps": [
+   "1 m = 100 cm.",
+   "100 has more digits than 90, so 100 is greater.",
+   "So circle 1 m. It is longer."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "1 m is 100 cm.",
+   "100 is greater than 90."
+  ],
+  "answer": "1 m is longer than 90 cm."
  }
 }

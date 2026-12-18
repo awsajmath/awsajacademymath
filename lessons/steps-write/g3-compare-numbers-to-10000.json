@@ -13,5 +13,19 @@
    "It is 60 dh."
   ],
   "answer": "The total is 60 dh."
+ },
+ "youdo-5": {
+  "goal": "We find: <, > or = for 2,500 m and 2,060 m.",
+  "steps": [
+   "The thousands are the same. Compare the hundreds: 5 and 0.",
+   "2,500 is greater than 2,060.",
+   "So write >: 2,500 m > 2,060 m."
+  ],
+  "why": "The open side of the sign faces the longer amount.",
+  "say": [
+   "Same units: m.",
+   "Same thousands, so the hundreds decide."
+  ],
+  "answer": "2,500 m > 2,060 m."
  }
 }

@@ -63,5 +63,19 @@
    "9 − 4 = 5."
   ],
   "answer": "9 − 4 = 5."
+ },
+ "warm-2": {
+  "goal": "We decide: which is lighter?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The apple side is up.",
+   "So circle the apple. It is lighter."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "The heavy side goes down.",
+   "The side that is up is lighter."
+  ],
+  "answer": "The apple is lighter."
  }
 }

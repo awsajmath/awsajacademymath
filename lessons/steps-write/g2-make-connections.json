@@ -46,5 +46,20 @@
    "8 − 3 = 5."
   ],
   "answer": "8 − 3 = 5."
+ },
+ "warm-2": {
+  "goal": "We decide: which is longer: 2 m or 150 cm?",
+  "steps": [
+   "1 m = 100 cm.",
+   "2 m is 2 groups of 100 cm: 200 cm.",
+   "Compare the hundreds: 2 and 1. 200 is greater than 150.",
+   "So circle 2 m. It is longer."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "1 meter is 100 cm.",
+   "2 m is 200 cm."
+  ],
+  "answer": "2 m is longer than 150 cm."
  }
 }

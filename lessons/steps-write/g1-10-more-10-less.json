@@ -340,5 +340,19 @@
    "10 and 5 is 15."
   ],
   "answer": "8 + 7 = 15."
+ },
+ "warm-2": {
+  "goal": "We decide: which pencil is longer?",
+  "steps": [
+   "They start at the same line.",
+   "B goes further.",
+   "So circle B. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Line up the starts.",
+   "The one that goes further is longer."
+  ],
+  "answer": "B is longer."
  }
 }

@@ -326,5 +326,18 @@
    "It is 75 dirhams."
   ],
   "answer": "The total is 75 dirhams."
+ },
+ "pre-1": {
+  "goal": "We find: <, > or = for 5 kg and 2 kg.",
+  "steps": [
+   "5 is greater than 2.",
+   "So write >: 5 kg > 2 kg."
+  ],
+  "why": "The open side of the sign faces the heavier amount.",
+  "say": [
+   "The open side faces the greater amount.",
+   "5 kg > 2 kg."
+  ],
+  "answer": "5 kg > 2 kg."
  }
 }

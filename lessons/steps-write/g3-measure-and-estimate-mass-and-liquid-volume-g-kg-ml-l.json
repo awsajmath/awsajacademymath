@@ -1,0 +1,16 @@
+{
+ "pre-2": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Think: which one is harder to lift?",
+   "A melon is harder to lift than an apple.",
+   "So circle B, the melon. It is heavier."
+  ],
+  "why": "Heavier means more mass. Harder to lift is heavier.",
+  "say": [
+   "Heavier means more mass.",
+   "B, the melon, is heavier."
+  ],
+  "answer": "B, the melon, is heavier."
+ }
+}

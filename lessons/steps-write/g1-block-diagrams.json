@@ -46,5 +46,19 @@
    "9 − 7 = 2."
   ],
   "answer": "9 − 7 = 2."
+ },
+ "pre-1": {
+  "goal": "We decide: which tower is the tallest?",
+  "steps": [
+   "They stand on the same floor.",
+   "B reaches highest.",
+   "So circle B. It is the tallest."
+  ],
+  "why": "On the same floor, the one that reaches highest is the tallest. B has the most blocks: 7.",
+  "say": [
+   "The tallest tower has the most blocks.",
+   "B is the tallest."
+  ],
+  "answer": "B is the tallest."
  }
 }

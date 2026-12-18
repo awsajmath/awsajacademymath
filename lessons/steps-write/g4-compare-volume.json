@@ -1,0 +1,276 @@
+{
+ "wedo-0": {
+  "goal": "We find: <, > or = for the volumes of A and B.",
+  "steps": [
+   "Count the cubes in A: 6 cm³.",
+   "Count the cubes in B: 6 cm³.",
+   "6 and 6 are the same.",
+   "So write =: A = B."
+  ],
+  "why": "Different shapes can have the same volume: 6 cubes each.",
+  "say": [
+   "Different shapes can have the same volume.",
+   "A = B."
+  ],
+  "answer": "A = B: 6 cm³ = 6 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-1": {
+  "goal": "We find: <, > or = for the volumes of A and B.",
+  "steps": [
+   "Count the cubes in A: 8 cm³.",
+   "Count the cubes in B: 12 cm³.",
+   "8 is less than 12.",
+   "So write <: A < B."
+  ],
+  "why": "A is 1 layer of 8. B is 3 layers of 4: 4 × 3 = 12.",
+  "say": [
+   "A is 1 layer of 8.",
+   "B is 3 layers of 4."
+  ],
+  "answer": "A < B: 8 cm³ < 12 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-2": {
+  "goal": "We decide: which shape has the greatest volume?",
+  "steps": [
+   "Count the cubes in A: 4 cm³.",
+   "Count the cubes in B: 7 cm³.",
+   "Count the cubes in C: 6 cm³.",
+   "7 is the greatest.",
+   "So circle b) B. It has the greatest volume."
+  ],
+  "why": "More cubes of the same size means a greater volume.",
+  "say": [
+   "More cubes of the same size",
+   "means a greater volume."
+  ],
+  "answer": "B has the greatest volume: 7 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for the volumes of A and B.",
+  "steps": [
+   "Count the cubes in A: 5 cm³.",
+   "Count the cubes in B: 6 cm³.",
+   "5 is less than 6.",
+   "So write <: A < B."
+  ],
+  "why": "A is taller, but B has more cubes. Taller is not always greater.",
+  "say": [
+   "Taller is not always greater.",
+   "A < B."
+  ],
+  "answer": "A < B: 5 cm³ < 6 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-2": {
+  "goal": "We decide: which shape has the greater volume?",
+  "steps": [
+   "Count the cubes in A: 7 cm³.",
+   "Count the cubes in B: 9 cm³.",
+   "9 is greater than 7.",
+   "So circle B. It has the greater volume."
+  ],
+  "why": "More cubes of the same size means a greater volume.",
+  "say": [
+   "More cubes of the same size",
+   "means a greater volume."
+  ],
+  "answer": "B has the greater volume: 9 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for the volumes of A and B.",
+  "steps": [
+   "Count the cubes in A: 5 cm³.",
+   "Count the cubes in B: 6 cm³.",
+   "5 is less than 6.",
+   "So write <: A < B."
+  ],
+  "why": "The cubes are the same size, so more cubes is a greater volume.",
+  "say": [
+   "The cubes are the same size.",
+   "More cubes is a greater volume."
+  ],
+  "answer": "A < B: 5 cm³ < 6 cm³.",
+  "note": "Empty Exit key; the answer is from the guide. The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-5": {
+  "goal": "We find: <, > or = for the volumes of A and B.",
+  "steps": [
+   "A has 6 cubes in a layer and 2 layers.",
+   "6 × 2 = 12, so A is 12 cm³.",
+   "B has 4 cubes in a layer and 2 layers.",
+   "4 × 2 = 8, so B is 8 cm³.",
+   "12 is greater than 8.",
+   "So write >: A > B."
+  ],
+  "why": "Find each volume by layers, then compare.",
+  "say": [
+   "I find each volume by layers.",
+   "A > B."
+  ],
+  "answer": "A > B: 12 cm³ > 8 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-0": {
+  "goal": "We find: the volume of A and of B.",
+  "steps": [
+   "Each cube is 1 cm³, so count the cubes.",
+   "Touch and count the cubes in A.",
+   "Touch and count the cubes in B.",
+   "So A = 5 cm³ and B = 7 cm³."
+  ],
+  "why": "The number of 1 cm³ cubes is the volume. 7 is greater than 5, so B has the greater volume.",
+  "say": [
+   "Each cube is 1 cm³.",
+   "I count the cubes."
+  ],
+  "answer": "A = 5 cm³ and B = 7 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-1": {
+  "goal": "We decide: is Amir right that A has the greater volume?",
+  "steps": [
+   "The cubes are the same size. Count them.",
+   "A has 6 cubes: 6 cm³.",
+   "B has 8 cubes: 8 cm³.",
+   "8 is greater than 6.",
+   "So circle False. B has the greater volume."
+  ],
+  "why": "A is taller, but B has more cubes. Taller does not mean a greater volume.",
+  "say": [
+   "Taller does not mean greater volume.",
+   "B has the greater volume."
+  ],
+  "answer": "False. A is 6 cm³ and B is 8 cm³, so B has the greater volume.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "ido-2": {
+  "goal": "We find: the cubes in 1 layer and the volume.",
+  "steps": [
+   "Count 1 layer: 3 by 2.",
+   "1 layer is 6 cubes.",
+   "Count the layers: 2. Every layer is the same.",
+   "So 1 layer = 6 cubes, and the volume is 6 × 2 = 12 cm³."
+  ],
+  "why": "Every layer has the same cubes, so 2 layers of 6 is 6 × 2.",
+  "say": [
+   "There are 2 equal layers.",
+   "The volume is 12 cm³."
+  ],
+  "answer": "1 layer is 6 cubes. The volume is 12 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Joud right that Badr's shape has the greater volume?",
+  "steps": [
+   "Joud has 8 big cubes. Badr has 12 small cubes.",
+   "The cubes are not the same size.",
+   "We can only compare by counting with cubes of the same size.",
+   "So circle False. The cubes are not the same size."
+  ],
+  "why": "Counting cubes only works when the cubes are the same size. Joud's cubes are bigger.",
+  "say": [
+   "I count only when",
+   "the cubes are the same size."
+  ],
+  "answer": "False, because the cubes are not the same size. Joud's cubes are bigger."
+ },
+ "youdo-0": {
+  "goal": "We find: the volume of the shape.",
+  "steps": [
+   "Each cube is 1 cm³. Count each cube once.",
+   "The bottom row has 3 cubes.",
+   "On top there are 1 and 2 more: 3.",
+   "So the volume is 3 + 3 = 6 cm³."
+  ],
+  "why": "Count every cube once: 3 on the bottom and 3 on top.",
+  "say": [
+   "I count each cube once.",
+   "The volume is 6 cm³."
+  ],
+  "answer": "The volume is 6 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-3": {
+  "goal": "We find: the cubes in 1 layer and the volume.",
+  "steps": [
+   "Count 1 layer: 4 by 2.",
+   "1 layer is 8 cubes.",
+   "Count the layers: 2. Every layer is the same.",
+   "So 1 layer = 8 cubes, and the volume is 8 × 2 = 16 cm³."
+  ],
+  "why": "Every layer has the same cubes, so 2 layers of 8 is 8 × 2.",
+  "say": [
+   "Every layer is the same.",
+   "1 layer is 4 by 2.",
+   "There are 2 layers."
+  ],
+  "answer": "1 layer is 8 cubes. The volume is 16 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-6": {
+  "goal": "We find: a volume Tariq's shape could be.",
+  "steps": [
+   "Tariq's shape is greater than B: more than 12 cm³.",
+   "It is less than A: less than 18 cm³.",
+   "The numbers between 12 and 18 are 13, 14, 15, 16 and 17.",
+   "So Tariq's shape could be 15 cm³ (or 13, 14, 16 or 17)."
+  ],
+  "why": "Greater than 12 and less than 18.",
+  "say": [
+   "Greater than 12 and less than 18.",
+   "It could be 15 cm³."
+  ],
+  "answer": "Tariq's shape could be 13, 14, 15, 16 or 17 cm³."
+ },
+ "exit-1": {
+  "goal": "We find: the volume of 3 layers of 4 cubes.",
+  "steps": [
+   "Each layer has 4 cubes.",
+   "There are 3 layers. Every layer is the same.",
+   "3 groups of 4: 4 × 3.",
+   "So the volume is 12 cm³."
+  ],
+  "why": "3 layers of 4 cubes is 4 × 3 = 12.",
+  "say": [
+   "Every layer is the same.",
+   "3 layers of 4 cubes."
+  ],
+  "answer": "The volume is 12 cm³.",
+  "note": "Empty Exit key; the answer is from the guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the volume in cubic inches.",
+  "steps": [
+   "Each cube is 1 cubic inch. Some cubes are hidden.",
+   "Count 1 layer: 4 by 3. 4 × 3 = 12 cubes.",
+   "Count the layers: 2.",
+   "So the volume is 12 × 2 = 24 cubic inches."
+  ],
+  "why": "Count by layers: 12 in a layer, 2 layers.",
+  "say": [
+   "Some cubes are hidden.",
+   "I count by layers."
+  ],
+  "answer": "The volume is 24 cubic inches.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-7": {
+  "goal": "We find: 3 lengths in cm for a box of 24 cm³.",
+  "steps": [
+   "Length × width × height is the volume.",
+   "Find 3 numbers that multiply to 24.",
+   "Try 4 × 3 = 12. Then 12 × 2 = 24.",
+   "So 4 × 3 × 2 = 24: 4 cm, 3 cm and 2 cm."
+  ],
+  "why": "4 × 3 × 2 = 24. Other answers work too, such as 6 × 2 × 2.",
+  "say": [
+   "Length × width × height",
+   "is the volume."
+  ],
+  "answer": "The box could be 4 cm, 3 cm and 2 cm: 4 × 3 × 2 = 24."
+ }
+}

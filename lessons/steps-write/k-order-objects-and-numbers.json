@@ -58,5 +58,19 @@
    "There are 8 counters."
   ],
   "answer": "There are 8 counters."
+ },
+ "pre-1": {
+  "goal": "We decide: which tower is shorter?",
+  "steps": [
+   "They stand on the same floor.",
+   "The 2nd tower has the lower top.",
+   "So circle the 2nd tower. It is shorter."
+  ],
+  "why": "On the same floor, the one with the lower top is shorter. It has 3 cubes.",
+  "say": [
+   "Fewer cubes make a shorter tower.",
+   "The 2nd tower is shorter."
+  ],
+  "answer": "The 2nd tower is shorter."
  }
 }

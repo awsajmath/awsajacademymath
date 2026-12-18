@@ -12,5 +12,19 @@
    "Kilo means 1,000."
   ],
   "answer": "1 kilogram = 1,000 grams."
+ },
+ "wedo-3": {
+  "goal": "We decide: which is heavier: 900 g or 1 kg?",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "1,000 has more digits than 900, so 1,000 is greater.",
+   "So circle 1 kg. It is heavier."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "1 kg is 1,000 g.",
+   "1,000 is greater than 900."
+  ],
+  "answer": "1 kg is heavier than 900 g."
  }
 }

@@ -29,5 +29,18 @@
    "10 and 3 is 13."
   ],
   "answer": "7 + 6 = 13."
+ },
+ "pre-1": {
+  "goal": "We decide: which is longer: 12 cm or 9 cm?",
+  "steps": [
+   "12 is greater than 9.",
+   "So circle 12 cm. It is longer."
+  ],
+  "why": "Same unit: compare the numbers.",
+  "say": [
+   "Same unit:",
+   "the greater number is longer."
+  ],
+  "answer": "12 cm is longer than 9 cm."
  }
 }

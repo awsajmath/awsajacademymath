@@ -1,0 +1,18 @@
+{
+ "youdo-5": {
+  "goal": "We decide: which solid has the greater volume?",
+  "steps": [
+   "A: 9 cubes in a layer, 2 layers. 9 × 2 = 18 cm³.",
+   "B: 8 cubes in a layer, 2 layers. 8 × 2 = 16 cm³.",
+   "18 is greater than 16.",
+   "So circle A. It has the greater volume."
+  ],
+  "why": "Find both volumes, then compare: 3 × 3 × 2 = 18 and 4 × 2 × 2 = 16.",
+  "say": [
+   "I find both volumes, then compare.",
+   "A has the greater volume: 18 cm³."
+  ],
+  "answer": "A has the greater volume: 18 cm³.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ }
+}

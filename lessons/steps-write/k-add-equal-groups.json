@@ -45,5 +45,19 @@
    "There are 6 dots."
   ],
   "answer": "There are 6 dots."
+ },
+ "warm-2": {
+  "goal": "We decide: which is lighter?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The cup side is up.",
+   "So circle the cup. It is lighter."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "The lighter side goes up.",
+   "The cup is lighter."
+  ],
+  "answer": "The cup is lighter."
  }
 }

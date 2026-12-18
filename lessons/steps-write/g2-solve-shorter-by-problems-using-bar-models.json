@@ -30,5 +30,18 @@
    "It is 75 dirhams."
   ],
   "answer": "The total is 75 dirhams."
+ },
+ "pre-1": {
+  "goal": "We decide: which is shorter: 14 cm or 19 cm?",
+  "steps": [
+   "14 is less than 19.",
+   "So circle 14 cm. It is shorter."
+  ],
+  "why": "Same unit: compare the numbers.",
+  "say": [
+   "Same unit:",
+   "the number that is less is shorter."
+  ],
+  "answer": "14 cm is shorter than 19 cm."
  }
 }

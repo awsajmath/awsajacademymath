@@ -28,5 +28,49 @@
    "There are 6 apples."
   ],
   "answer": "There are 6 apples."
+ },
+ "pre-2": {
+  "goal": "We decide: which holds more?",
+  "steps": [
+   "Think: fill the cup. Pour it into the bucket.",
+   "It takes many cups to fill the bucket.",
+   "So circle the bucket. It holds more."
+  ],
+  "why": "A bucket holds more than a cup.",
+  "say": [
+   "A bucket holds more than a cup.",
+   "The bucket holds more."
+  ],
+  "answer": "The bucket holds more."
+ },
+ "wedo-3": {
+  "goal": "We decide: which has the greater capacity?",
+  "steps": [
+   "Count the cups that fill A, the jug: 4.",
+   "Count the cups that fill B, the bottle: 2.",
+   "4 is more than 2.",
+   "So circle A. It has the greater capacity."
+  ],
+  "why": "More cups means it holds more.",
+  "say": [
+   "More cups means greater capacity.",
+   "A has the greater capacity."
+  ],
+  "answer": "A has the greater capacity."
+ },
+ "youdo-5": {
+  "goal": "We decide: which has the greater capacity?",
+  "steps": [
+   "Count the cups that fill A, the tank: 9.",
+   "Count the cups that fill B, the jug: 4.",
+   "9 is more than 4.",
+   "So circle A. It has the greater capacity."
+  ],
+  "why": "More cups means it holds more.",
+  "say": [
+   "More cups means greater capacity.",
+   "A has the greater capacity."
+  ],
+  "answer": "A has the greater capacity."
  }
 }

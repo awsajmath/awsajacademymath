@@ -13,5 +13,19 @@
    "Half of 16 is 8."
   ],
   "answer": "Half of 16 = 8."
+ },
+ "warm-3": {
+  "goal": "We decide: which is longer: 45 cm or 1 m?",
+  "steps": [
+   "1 m = 100 cm.",
+   "100 has more digits than 45, so 100 is greater.",
+   "So circle 1 m. It is longer."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "Use the same unit.",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m is longer than 45 cm."
  }
 }

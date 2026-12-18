@@ -28,5 +28,19 @@
    "There are 7 balls."
   ],
   "answer": "There are 7 balls."
+ },
+ "warm-1": {
+  "goal": "We decide: which pencil is longer?",
+  "steps": [
+   "They start at the same line.",
+   "A goes further.",
+   "So circle A. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Line up the ends.",
+   "The pencil that goes further is longer."
+  ],
+  "answer": "A is longer."
  }
 }

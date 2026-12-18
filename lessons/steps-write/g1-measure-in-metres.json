@@ -62,5 +62,49 @@
    "It is 25 dh."
   ],
   "answer": "The total is 25 dh."
+ },
+ "pre-2": {
+  "goal": "We decide: which is longer, A or B?",
+  "steps": [
+   "They start at the same line.",
+   "A goes further.",
+   "So circle A. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Line up the starts.",
+   "Then look at the ends."
+  ],
+  "answer": "A is longer."
+ },
+ "ido-1": {
+  "goal": "We decide: is the chair taller or shorter than 1 m?",
+  "steps": [
+   "The chair and the 1 m stick stand on the same floor.",
+   "Look at the two tops.",
+   "The top of the chair is below the top of the stick.",
+   "So circle shorter. The chair is shorter than 1 m."
+  ],
+  "why": "Both start on the floor. A lower top is shorter.",
+  "say": [
+   "Both start on the floor.",
+   "I compare the tops."
+  ],
+  "answer": "The chair is shorter than 1 m."
+ },
+ "wedo-0": {
+  "goal": "We decide: is the bookcase taller or shorter than 1 m?",
+  "steps": [
+   "The bookcase and the 1 m stick stand on the same floor.",
+   "Look at the two tops.",
+   "The top of the bookcase is above the top of the stick.",
+   "So circle taller. The bookcase is taller than 1 m."
+  ],
+  "why": "Both start on the floor. A higher top is taller.",
+  "say": [
+   "Both start on the floor.",
+   "I compare the tops."
+  ],
+  "answer": "The bookcase is taller than 1 m."
  }
 }

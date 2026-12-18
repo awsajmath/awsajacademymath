@@ -31,5 +31,65 @@
    "50 + 20 = 70."
   ],
   "answer": "50 + 20 = 70."
+ },
+ "warm-1": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The melon side is down.",
+   "So circle the melon. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The melon is heavier."
+  ],
+  "answer": "The melon is heavier."
+ },
+ "pre-0": {
+  "goal": "We decide: which is lighter?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The apple side is up.",
+   "So circle the apple. It is lighter."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "The lighter side goes up.",
+   "The apple is lighter."
+  ],
+  "answer": "The apple is lighter."
+ },
+ "wedo-2": {
+  "goal": "We decide: which fruit is heavier?",
+  "steps": [
+   "Read the scale for A: 40 g.",
+   "Read the scale for B: 70 g.",
+   "70 is greater than 40.",
+   "So circle B. It is heavier."
+  ],
+  "why": "More grams means heavier.",
+  "say": [
+   "More grams means heavier.",
+   "B is heavier: 70 g."
+  ],
+  "answer": "B is heavier: 70 g.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-6": {
+  "goal": "We decide: which fruit is the lightest?",
+  "steps": [
+   "Read A: 58 g. Read B: 85 g.",
+   "Read C: 38 g.",
+   "Compare the tens: 5, 8 and 3. 38 is the least.",
+   "So circle C. It is the lightest."
+  ],
+  "why": "Fewer grams means lighter. 38 g is the least mass.",
+  "say": [
+   "The lightest has the least mass.",
+   "C is the lightest: 38 g."
+  ],
+  "answer": "C is the lightest: 38 g.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
  }
 }

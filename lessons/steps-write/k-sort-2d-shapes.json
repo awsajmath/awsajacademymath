@@ -325,5 +325,19 @@
    "5 − 1 = 4."
   ],
   "answer": "5 − 1 = 4."
+ },
+ "warm-1": {
+  "goal": "We decide: which line is shorter?",
+  "steps": [
+   "They start at the same line.",
+   "The bottom line stops first.",
+   "So circle the bottom line. It is shorter."
+  ],
+  "why": "From the same start, the one that stops first is shorter.",
+  "say": [
+   "Line up the ends.",
+   "The shorter line ends first."
+  ],
+  "answer": "The bottom line is shorter."
  }
 }

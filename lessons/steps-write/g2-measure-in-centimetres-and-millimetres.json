@@ -57,5 +57,21 @@
    "6 cm and 3 mm."
   ],
   "answer": "63 mm = 6 cm and 3 mm."
+ },
+ "pre-2": {
+  "goal": "We decide: which is longer: 5 cm or 5 mm?",
+  "steps": [
+   "1 cm = 10 mm.",
+   "5 cm is 5 groups of 10 mm: 50 mm.",
+   "50 has more digits than 5, so 50 is greater.",
+   "So circle 5 cm. It is longer."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "Both say 5.",
+   "cm is the longer unit.",
+   "1 cm is 10 mm."
+  ],
+  "answer": "5 cm is longer than 5 mm."
  }
 }

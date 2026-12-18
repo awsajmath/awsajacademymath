@@ -281,5 +281,19 @@
    "10 and 3 is 13."
   ],
   "answer": "9 + 4 = 13."
+ },
+ "warm-1": {
+  "goal": "We decide: which pencil is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The bottom pencil goes further.",
+   "So circle the bottom pencil. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "Line up the starts.",
+   "The one that goes further is longer."
+  ],
+  "answer": "The bottom pencil is longer."
  }
 }

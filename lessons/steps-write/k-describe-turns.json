@@ -30,5 +30,19 @@
    "There are 9 apples."
   ],
   "answer": "There are 9 apples."
+ },
+ "warm-1": {
+  "goal": "We decide: which ribbon is shorter?",
+  "steps": [
+   "They start at the same line.",
+   "The top ribbon stops first.",
+   "So circle the top ribbon. It is shorter."
+  ],
+  "why": "From the same start, the one that stops first is shorter.",
+  "say": [
+   "Line up the ends.",
+   "Shorter stops first."
+  ],
+  "answer": "The top ribbon is shorter."
  }
 }

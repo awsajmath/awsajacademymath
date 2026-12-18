@@ -342,5 +342,19 @@
    "There are 9 apples."
   ],
   "answer": "There are 9 apples."
+ },
+ "warm-1": {
+  "goal": "We decide: which tower is taller?",
+  "steps": [
+   "They stand on the same floor.",
+   "The 1st tower reaches higher.",
+   "So circle the 1st tower. It is taller."
+  ],
+  "why": "On the same floor, the one that reaches higher is taller. It has 6 cubes.",
+  "say": [
+   "Same base line.",
+   "The higher tower is taller."
+  ],
+  "answer": "The 1st tower is taller."
  }
 }

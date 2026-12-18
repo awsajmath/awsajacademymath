@@ -43,5 +43,19 @@
    "There are 10 counters."
   ],
   "answer": "There are 10 counters. The frame is full."
+ },
+ "warm-1": {
+  "goal": "We decide: which ribbon is longer?",
+  "steps": [
+   "They start at the same line.",
+   "The bottom ribbon goes further.",
+   "So circle the bottom ribbon. It is longer."
+  ],
+  "why": "From the same start, the one that goes further is longer.",
+  "say": [
+   "The ends line up.",
+   "The longer one goes further."
+  ],
+  "answer": "The bottom ribbon is longer."
  }
 }

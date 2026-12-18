@@ -12,5 +12,264 @@
    "1 liter = 1,000 milliliters."
   ],
   "answer": "1 liter = 1,000 milliliters."
+ },
+ "ido-1": {
+  "goal": "We find: <, > or = for 400 mL and 700 mL.",
+  "steps": [
+   "Compare the hundreds: 4 and 7. 400 is less than 700.",
+   "So write <: 400 mL < 700 mL."
+  ],
+  "why": "The open side of the sign faces the greater amount.",
+  "say": [
+   "Same units, so I compare the numbers.",
+   "400 mL < 700 mL."
+  ],
+  "answer": "400 mL < 700 mL."
+ },
+ "ido-2": {
+  "goal": "We find: <, > or = for 3 L and 300 mL.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "3 L is 3 groups of 1,000 mL: 3,000 mL.",
+   "3,000 has more digits than 300, so 3,000 is greater.",
+   "So write >: 3 L > 300 mL."
+  ],
+  "why": "The open side of the sign faces the greater amount.",
+  "say": [
+   "Same units first.",
+   "1 L is 1,000 mL."
+  ],
+  "answer": "3 L > 300 mL."
+ },
+ "wedo-1": {
+  "goal": "We find: <, > or = for the water in A and B.",
+  "steps": [
+   "Read the numbers, not the height.",
+   "Read the water line in A: 600 mL.",
+   "Read the water line in B: 400 mL.",
+   "Compare the hundreds: 6 and 4. 600 is greater.",
+   "So write >: A > B."
+  ],
+  "why": "The open side of the sign faces the greater amount.",
+  "say": [
+   "I read the numbers, not the height.",
+   "A > B."
+  ],
+  "answer": "A > B: 600 mL > 400 mL.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-3": {
+  "goal": "We find: the volumes in order, greatest first.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "In mL: 300, 1,000, 750.",
+   "Order the numbers, greatest first: 1,000, 750, 300.",
+   "So the order is 1 L, 750 mL, 300 mL."
+  ],
+  "why": "Use the same unit. Then order the numbers.",
+  "say": [
+   "Same units first.",
+   "1 L is 1,000 mL."
+  ],
+  "answer": "The order is 1 L, 750 mL, 300 mL."
+ },
+ "youdo-3": {
+  "goal": "We decide: which jug has more water?",
+  "steps": [
+   "Read the numbers, not the height.",
+   "Read the water line in A: 700 mL.",
+   "Read the water line in B: 300 mL.",
+   "Compare the hundreds: 7 and 3. 700 is greater.",
+   "So circle A. It has more water."
+  ],
+  "why": "More mL means more water.",
+  "say": [
+   "I read the numbers, not the height.",
+   "A has more water: 700 mL."
+  ],
+  "answer": "A has more water: 700 mL.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "exit-0": {
+  "goal": "We find: <, > or = for 5 L and 200 mL.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "5 L is 5 groups of 1,000 mL: 5,000 mL.",
+   "5,000 has more digits than 200, so 5,000 is greater.",
+   "So write >: 5 L > 200 mL."
+  ],
+  "why": "The open side of the sign faces the greater amount.",
+  "say": [
+   "Same units first.",
+   "1 L is 1,000 mL."
+  ],
+  "answer": "5 L > 200 mL.",
+  "note": "Empty Exit key; the answer is from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: <, > or = for 200 mL and 500 mL.",
+  "steps": [
+   "Compare the hundreds: 2 and 5. 200 is less than 500.",
+   "So write <: 200 mL < 500 mL."
+  ],
+  "why": "The open side of the sign faces the greater amount.",
+  "say": [
+   "Same units, so I compare the numbers.",
+   "200 mL < 500 mL."
+  ],
+  "answer": "200 mL < 500 mL."
+ },
+ "youdo-4": {
+  "goal": "We find: <, > or = for 1 L and 900 mL.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "1,000 has more digits than 900, so 1,000 is greater.",
+   "So write >: 1 L > 900 mL."
+  ],
+  "why": "The open side of the sign faces the greater amount.",
+  "say": [
+   "Same units first.",
+   "1 L is 1,000 mL."
+  ],
+  "answer": "1 L > 900 mL."
+ },
+ "youdo-5": {
+  "goal": "We decide: which is the greatest volume: 450 mL, 1 L or 800 mL?",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "In mL: 450, 1,000, 800.",
+   "1,000 is the greatest.",
+   "So circle b) 1 L. It is the greatest."
+  ],
+  "why": "Use the same unit first. Then compare the numbers.",
+  "say": [
+   "Same units first.",
+   "1 L is 1,000 mL."
+  ],
+  "answer": "1 L is the greatest."
+ },
+ "ido-0": {
+  "goal": "We find: the capacity and the volume of the jug.",
+  "steps": [
+   "Capacity is the top mark of the jug.",
+   "The top mark is 1,000 mL.",
+   "Volume is the water line.",
+   "The water line is at 600 mL.",
+   "So the capacity is 1,000 mL. The volume is 600 mL."
+  ],
+  "why": "The capacity is the most the jug holds. The volume is the water in it now.",
+  "say": [
+   "Capacity is the top mark.",
+   "Volume is the water line."
+  ],
+  "answer": "The capacity is 1,000 mL and the volume is 600 mL.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-0": {
+  "goal": "We find: how much water is in the jug.",
+  "steps": [
+   "Find 200 and 300 on the jug.",
+   "Each small mark is 50 mL.",
+   "The water line is halfway between 200 and 300.",
+   "So the jug has 250 mL."
+  ],
+  "why": "Halfway between 200 and 300 is 250.",
+  "say": [
+   "The water is halfway",
+   "between 200 and 300."
+  ],
+  "answer": "The jug has 250 mL.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tiny right that 500 mL is more than 1 L?",
+  "steps": [
+   "Tiny compares 500 and 1, but the units are not the same.",
+   "1 L = 1,000 mL.",
+   "Compare 500 mL and 1,000 mL. 500 is less.",
+   "So circle False. 1 L = 1,000 mL, so 1 L is more."
+  ],
+  "why": "Use the same unit first: 1 L is 1,000 mL.",
+  "say": [
+   "Same units first.",
+   "1 L is 1,000 mL."
+  ],
+  "answer": "False. 1 L = 1,000 mL, so 1 L is more."
+ },
+ "youdo-0": {
+  "goal": "We find: how much water is in the jug.",
+  "steps": [
+   "Find the water line.",
+   "Read the number at the water line.",
+   "So the jug has 400 mL."
+  ],
+  "why": "We read the number at the water line.",
+  "say": [
+   "I read the number",
+   "at the water line."
+  ],
+  "answer": "The jug has 400 mL.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-6": {
+  "goal": "We find: <, > or = for half a liter and 600 mL.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "Half a liter is half of 1,000 mL: 500 mL.",
+   "Compare the hundreds: 5 and 6. 500 is less than 600.",
+   "So write <: half a liter < 600 mL."
+  ],
+  "why": "Half a liter is 500 mL, and 500 mL is less than 600 mL.",
+  "say": [
+   "Half a liter is 500 mL.",
+   "Half a liter < 600 mL."
+  ],
+  "answer": "Half a liter < 600 mL, because half a liter is 500 mL."
+ },
+ "exit-1": {
+  "goal": "We decide: which is more, half a liter or 400 mL?",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "Half a liter is half of 1,000 mL: 500 mL.",
+   "Compare the hundreds: 5 and 4. 500 is more than 400.",
+   "So circle half a liter. Half a liter is 500 mL."
+  ],
+  "why": "Half a liter is 500 mL, and 500 mL is more than 400 mL.",
+  "say": [
+   "Half a liter is 500 mL.",
+   "Half a liter is more."
+  ],
+  "answer": "Half a liter is more, because half a liter is 500 mL.",
+  "note": "Empty Exit key; the answer is from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the capacity of the jug.",
+  "steps": [
+   "Capacity is the most the jug can hold.",
+   "Find the top mark on the jug.",
+   "So the capacity is 500 mL."
+  ],
+  "why": "The top mark is the capacity.",
+  "say": [
+   "Capacity is the top mark.",
+   "The capacity is 500 mL."
+  ],
+  "answer": "The capacity is 500 mL.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-7": {
+  "goal": "We decide: is each sentence true or false?",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "2 L = 2,000 mL: 2 groups of 1,000 mL. True.",
+   "4 L is 4,000 mL. 4,000 is not less than 400. False.",
+   "So circle True, then False."
+  ],
+  "why": "Change liters to mL first, then compare.",
+  "say": [
+   "Same units first.",
+   "1 L is 1,000 mL."
+  ],
+  "answer": "2 L = 2,000 mL is true. 4 L < 400 mL is false, because 4 L = 4,000 mL."
  }
 }

@@ -30,5 +30,20 @@
    "10 and 5 is 15."
   ],
   "answer": "7 + 8 = 15."
+ },
+ "wedo-2": {
+  "goal": "We find: the bags in order, heaviest to lightest.",
+  "steps": [
+   "All the masses are in g.",
+   "Compare the hundreds first, then the tens.",
+   "Order the numbers, heaviest first: 540, 450, 405.",
+   "So the order is 540 g, 450 g, 405 g."
+  ],
+  "why": "Use the same unit. Then order the numbers.",
+  "say": [
+   "Heaviest first.",
+   "I compare the hundreds, then the tens."
+  ],
+  "answer": "The order is 540 g, 450 g, 405 g."
  }
 }
