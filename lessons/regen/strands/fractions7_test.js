@@ -97,15 +97,15 @@ const solve = {
     }
     if (/^Write (each|the) (fraction|decimal|number|one|it)/.test(q) || /^Write it as a fraction\.$/.test(q)) {
       const rows = f.split(/\s{2,}/).map((t) => t.replace(/ = \[\]$/, '')), out = [];
-      let maxk = 0, mixed = 0;
+      let maxk = 0, mixed = 0, n3 = 0;
       for (const l of rows) {
         let x;
-        if ((x = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(l))) { const k = x[3].length - 1; maxk = Math.max(maxk, k); if (x[1]) mixed = 1; out.push(dstr(+(x[1] || 0) * 10 ** k + +x[2], k)); }
-        else if ((x = /^(\d+) (tenths?|hundredths?|thousandths?)$/.exec(l))) { const k = DW[x[2]]; maxk = Math.max(maxk, k); if (/decimal/.test(q)) out.push(dstr(+x[1], k)); else out.push(x[1], String(10 ** k)); }
-        else if ((x = /^0\.(\d+)$/.exec(l))) { const k = x[1].length; maxk = Math.max(maxk, k); out.push(String(Number(x[1])), String(10 ** k)); }
+        if ((x = /^(?:(\d+) )?(\d+)\/(\d+)$/.exec(l))) { const k = x[3].length - 1; maxk = Math.max(maxk, k); if (k === 3) n3++; if (x[1]) mixed = 1; out.push(dstr(+(x[1] || 0) * 10 ** k + +x[2], k)); }
+        else if ((x = /^(?:(\d+) and )?(\d+) (tenths?|hundredths?|thousandths?)$/.exec(l))) { const k = DW[x[3]]; maxk = Math.max(maxk, k); if (k === 3) n3++; if (x[1]) { mixed = 1; H.ok(/decimal/.test(q), 'fractions_frames: a whole part only for a decimal answer'); } if (/decimal/.test(q)) out.push(dstr(+(x[1] || 0) * 10 ** k + +x[2], k)); else out.push(x[2], String(10 ** k)); }
+        else if ((x = /^0\.(\d+)$/.exec(l))) { const k = x[1].length; maxk = Math.max(maxk, k); if (k === 3) n3++; out.push(String(Number(x[1])), String(10 ** k)); }
         else H.ok(false, 'fractions_frames: conv row ' + l);
       }
-      return { answer: out, score: [mixed, maxk] };
+      return { answer: out, score: [mixed, maxk, n3] };
     }
     H.ok(false, 'fractions_frames: a known frame: ' + q + ' | ' + f);
     return { answer: [], score: [0] };
@@ -119,6 +119,8 @@ const params = {
     .concat([{ form: 'fdec', ask: 'write' }, { form: 'fdec', ask: 'make', tier: 3 }, { form: 'partalt', dec: 1 }, { form: 'expand', ask: 'write' }, { form: 'th', rows: 1 },
       { form: 'conv', kind: 'd2f' }, { form: 'conv', kind: 'w2d' }, { form: 'conv', kind: 'w2f' }, { form: 'conv', rows: 1, tier: 3 }, { form: 'digpick', nch: 2 }].map((x) => Object.assign(x, { grades: G7[x.form].slice(-1) })))
     .concat([].concat(...Object.keys(G7).map((k) => Array.from({ length: N7[k] }, (x, i) => ({ form: k, tier: i, grades: G7[k].slice(-1) })))))
+    // every conversion kind at every tier, with the 2-row hint the lessons use (the ladder walks all tiers)
+    .concat([].concat(...['f2d', 'd2f', 'w2d', 'w2f'].map((kind) => [0, 1, 2, 3].map((tier) => ({ form: 'conv', kind, rows: 2, tier, grades: ['G3', 'G5'] })))))
 };
 const pages = [[[{ type: 'fractions_frames', params: { grade: 'G4', form: 'part' } }, { type: 'fractions_frames', params: { grade: 'G5', form: 'digpick' } }], { count: 6, level: 'mixed' }]];
 

@@ -3381,11 +3381,13 @@
         return Object.assign(v, { rows: rows });
       }
       if (f === 'conv') {
-        var kind = P.kind || 'f2d', items = [], nn = P.rows || (t.ks.length === 1 ? 2 : t.ks.length);
+        // a whole part only where the answer stays one box (f2d, w2d); d2f / w2f use more thousandths instead
+        var kind = P.kind || 'f2d', items = [], mixOK = kind === 'f2d' || kind === 'w2d', ks = t.mixed && !mixOK ? [2, 3, 3] : t.ks;
+        var nn = ks.length === 1 ? (P.rows || 2) : Math.max(P.rows || 0, ks.length);
         for (i = 0; i < nn; i++) {
-          var k = t.ks[i % t.ks.length], m = Math.pow(10, k), x = ri(r, 1, m - 1);
+          var k = ks[i % ks.length], m = Math.pow(10, k), x = ri(r, 1, m - 1);
           if (x % 10 === 0 && k > 1) x += 1;
-          items.push({ x: x, k: k, w: t.mixed ? ri(r, 1, 9) : 0 });
+          items.push({ x: x, k: k, w: t.mixed && mixOK ? ri(r, 1, 9) : 0 });
         }
         if (items.length > 1 && items[0].x === items[1].x) continue;
         return Object.assign(v, { kind: kind, items: items });
@@ -3449,7 +3451,7 @@
         var nd = v.a[2] ? 3 : 2, val = decStr7(v.w, v.a.slice(0, nd));
         s.push({ text: 'Put each digit in its place.', change: v.a.slice(0, nd).map(function (x, j) { return x + ' ' + DW7[j + 1]; }).join(', '), say: 'Use 0 for an empty place.' });
         s.push({ text: 'Write the decimal.', change: terms.join(' + ') + ' = ' + val, say: 'Read it back to check.' });
-        return out({ prompt: 'Write the sum as a decimal.', frame: terms.join(' + ') + ' = []', picture: '', steps: s, mistake: decStr7(v.w, v.a.filter(function (x) { return x; })) + ' = left out the 0.' }, ansNum(val));
+        return out({ prompt: 'Write the sum as a decimal.', frame: terms.join(' + ') + ' = []', picture: '', steps: s, mistake: v.a.slice(0, nd).indexOf(0) >= 0 ? decStr7(v.w, v.a.filter(function (x) { return x; })) + ' = left out the 0.' : 'Put a digit in the wrong place.' }, ansNum(val));
       }
       if (f === 'expand') {
         var xe = decStr7(v.w, v.a), fr3 = ['1/10', '1/100', '1/1000'].slice(0, v.a.length);
@@ -3469,7 +3471,7 @@
         var cnt2 = Number(v.a.join('')), dw2 = DW7[v.a.length], val2 = decStr7(v.w, v.a);
         s.push({ text: 'Write the whole number.', change: v.w + '.', say: '"And" is the decimal point.' });
         s.push({ text: 'The last digit goes in the ' + dw2 + ' place.', change: val2, say: 'Use 0 for an empty place.' });
-        return out({ prompt: 'Write the number: ' + words7(v.w) + ' and ' + words7(cnt2) + ' ' + (cnt2 === 1 ? dw2.replace(/s$/, '') : dw2) + '.', frame: '[]', picture: '', steps: s, mistake: v.w + '.' + cnt2 + ' = forgot the 0.' }, ansNum(val2));
+        return out({ prompt: 'Write the number: ' + words7(v.w) + ' and ' + words7(cnt2) + ' ' + (cnt2 === 1 ? dw2.replace(/s$/, '') : dw2) + '.', frame: '[]', picture: '', steps: s, mistake: String(cnt2).length < v.a.length ? v.w + '.' + cnt2 + ' = forgot the 0.' : 'Used the wrong place.' }, ansNum(val2));
       }
       if (f === 'pvnum') {
         var list = v.pl.map(function (p, j) { return v.a[j] + ' ' + (v.a[j] === 1 ? PLACE1[p] : PLACE7[p]); });
@@ -3491,7 +3493,7 @@
         v.items.forEach(function (it, j) {
           var den = Math.pow(10, it.k), d7 = trim0(dstr(it.w * den + it.x, it.k));
           if (v.kind === 'f2d') { lefts.push((it.w ? it.w + ' ' : '') + it.x + '/' + String(den)); ansC.push(d7); txts.push(d7); }
-          else if (v.kind === 'w2d') { lefts.push(it.x + ' ' + (it.x === 1 ? DW7[it.k].replace(/s$/, '') : DW7[it.k])); ansC.push(d7); txts.push(d7); }
+          else if (v.kind === 'w2d') { lefts.push((it.w ? it.w + ' and ' : '') + it.x + ' ' + (it.x === 1 ? DW7[it.k].replace(/s$/, '') : DW7[it.k])); ansC.push(d7); txts.push(d7); }
           else { lefts.push(v.kind === 'd2f' ? d7 : it.x + ' ' + (it.x === 1 ? DW7[it.k].replace(/s$/, '') : DW7[it.k])); ansC.push(String(it.x), String(den)); groups.push([2 * j, 2 * j + 1]); txts.push(it.x + '/' + den); }
         });
         s.push({ text: v.kind === 'd2f' ? 'The last digit tells the denominator.' : 'Find the place of the last digit.', change: v.items.map(function (it) { return DW7[it.k]; }).join(', '), say: 'Tenths, hundredths, thousandths.' });
