@@ -897,3 +897,50 @@ def _pick(text):
 
 ROUND3["multdiv_tfrows"] = _tfrows
 ROUND3["multdiv_pick"] = _pick
+
+
+def _dbl(text):
+    """Doubles in words and boxes: the form, the lesson's lead ({n} the number, {m} its double), the size class c."""
+    head, frame = [x.strip() for x in (text.split("|", 1) + [""])[:2]]
+    band = lambda n: 0 if n <= 5 else 1 if n <= 10 else 2 if n <= 20 else 3
+
+    def lead_of(h, n):
+        m = 2 * n
+        return re.sub(r"\b\d+\b", lambda x: "{n}" if int(x.group(0)) == n else "{m}" if int(x.group(0)) == m else x.group(0), h)
+    mm = re.match(r"^(?:Count (\d+) and \d+\. Complete: double \d+ is ___\.|Count the spots\. Double (\d+) is ___\.|1\. Find double (\d+)\. 2\. Find it on the caterpillar\.)$", head)
+    if mm:
+        n = int(next(g for g in mm.groups() if g))
+        lead = "Find double {n}." if head.startswith("1.") else lead_of(head, n)
+        return {"form": "is", "lead": lead, "c": band(n)}
+    mm = re.match(r"^(Find|Circle) the number (?:that was )?doubled to make (\d+)\.$", head)
+    if mm:
+        n = int(mm.group(2)) // 2
+        return {"form": "backc" if mm.group(1) == "Circle" else "back", "lead": lead_of(head, n), "c": band(n)}
+    mm = re.match(r"^\+ = (\d+)$", frame)
+    if mm and head == "Write the same number in both boxes.":
+        return {"form": "same", "c": band(int(mm.group(1)) // 2)}
+    mm = re.match(r"^(?:Half of|Halve) (\d+) =$", frame)
+    if mm and head.startswith("Draw counters to show half of"):
+        n = int(mm.group(1)) // 2
+        return {"form": "half", "lead": lead_of(head, n), "hv": 1 if frame.startswith("Halve") else 0, "c": band(n)}
+    ms = re.findall(r"(\d+) = \+", frame)
+    if ms and re.fullmatch(r"(?:\d+ = \+ ?)+", frame):
+        ns = [int(x) // 2 for x in ms]
+        return {"form": "dfact", "k": len(ns), "lead": lead_of(head, ns[0]) if len(ns) == 1 else head, "c": band(max(ns))}
+    parts = re.findall(r"(Double|Half of|Halve) (\d+ )?= (\d+)?", frame)
+    if parts and head == "Find the missing numbers.":
+        seq, ns = [], []
+        for w, a, b in parts:
+            if a and not b:
+                seq.append("D" if w == "Double" else "H")
+                ns.append(int(a) if w == "Double" else int(a) // 2)
+            elif b and not a:
+                seq.append("Db" if w == "Double" else "Hv" if w == "Halve" else "Hb")
+                ns.append(int(b) // 2 if w == "Double" else int(b))
+            else:
+                return {}
+        return {"form": "miss", "seq": ",".join(seq), "c": band(max(ns))}
+    return {}
+
+
+ROUND3["multdiv_dbl"] = _dbl

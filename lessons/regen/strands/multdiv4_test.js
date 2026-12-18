@@ -238,3 +238,23 @@ module.exports = { strand: 'multdiv4', solve, params, pages, names: ['Tiny'] };
     { tpl: 'b ÷ a = B', cls: 'a:0:1,b:3:3', cons: '', lead: '{b} ÷ {a} = ? Circle the answer.', blk: 'i3', dis: 'p:-1,p:1,op', at: 1, let: 1, c: 0, grades: ['G5'] },
     { tpl: 'a × 100 = B', cls: 'a:3:-1', cons: '', lead: '', blk: 'i3', dis: 'p:-1,p:1', at: 1, let: 0, c: 0, grades: ['G5'] }];
 }
+
+// ---- round 4b: multdiv_dbl (doubles in words and boxes)
+module.exports.solve.multdiv_dbl = function (p, H) {
+  const f = String(p.frame), pr = String(p.prompt), ans = [], ns = [];
+  let m;
+  if (p.choices) { m = /doubled to make (\d+)/.exec(pr); const n = +m[1] / 2; return { answer: [String(n)], right: p.choices.items.indexOf(String(n)), score: [n <= 5 ? 0 : n <= 10 ? 1 : n <= 20 ? 2 : 3] }; }
+  for (const line of f.split('\n')) {
+    if ((m = /^Double (\d+) (?:is|=) \[\]\.?$/.exec(line))) { ans.push(String(2 * m[1])); ns.push(+m[1]); }
+    else if ((m = /^Double \[\] (?:is|=) (\d+)\.?$/.exec(line))) { ans.push(String(m[1] / 2)); ns.push(m[1] / 2); }
+    else if ((m = /^(?:Half of|Halve) \[\] = (\d+)$/.exec(line))) { ans.push(String(2 * m[1])); ns.push(+m[1]); }
+    else if ((m = /^(?:Half of|Halve) (\d+) = \[\]$/.exec(line))) { ans.push(String(m[1] / 2)); ns.push(m[1] / 2); }
+    else if ((m = /^\[\] \+ \[\] = (\d+)$/.exec(line)) || (m = /^(\d+) = \[\] \+ \[\]$/.exec(line))) { ans.push(String(m[1] / 2), String(m[1] / 2)); ns.push(m[1] / 2); }
+    else H.ok(false, 'multdiv_dbl: a line the solver knows: ' + line);
+  }
+  H.ok(ns.every((x) => Number.isInteger(x)), 'multdiv_dbl: whole numbers');
+  const n = Math.max(...ns);
+  return { answer: ans, score: [n <= 5 ? 0 : n <= 10 ? 1 : n <= 20 ? 2 : 3] };
+};
+module.exports.params.multdiv_dbl = [{}, { form: 'back', lead: 'Find the number that was doubled to make {m}.' }, { form: 'backc' }, { form: 'same', grades: ['K', 'G1'] }, { form: 'half', hv: 1 },
+  { form: 'dfact', k: 3 }, { form: 'miss', seq: 'Db,Hv,Db' }, { form: 'miss', seq: 'Db,Hb' }, { form: 'is', lead: 'Count {n} and {n}. Complete: double {n} is ___.' }];

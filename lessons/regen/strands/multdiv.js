@@ -2636,6 +2636,64 @@
       };
     }
   };
+  // ------------------------------------------------------------------------ multdiv_dbl (round 4b)
+  // Doubles in words and boxes (PK to G2). params.form: is (Double 3 is [].), back (Double [] is 8: find the number
+  // doubled), backc (circle the number doubled to make 10), same (the same number in both boxes: [] + [] = 8),
+  // miss (lines "Double [] = 14", "Half of [] = 5", "Halve [] = 10"; params.seq Db,Hb,Hv,D,H), half (Half of 14 = [] or
+  // Halve 6 = []; params.hv), dfact (doubles facts: 18 = [] + []; params.k lines). params.lead: the lesson's words
+  // ({n} the number, {m} its double). Tiers c by the number n: 1 to 5, 6 to 10, 11 to 20, 21 to 50.
+  var DB_TIERS = [{ c: 0, lo: 1, hi: 5, simple: 1 }, { c: 1, lo: 6, hi: 10, simple: 1 }, { c: 2, lo: 11, hi: 20, simple: 1 }, { c: 3, lo: 21, hi: 49, simple: 1 }];
+  D.multdiv_dbl = {
+    label: 'Doubles in words and boxes', grades: ['PK', 'K', 'G1', 'G2'],
+    tiers: function () { return DB_TIERS; },
+    defaultTier: function (P) { return { PK: 0, K: 1, G1: 1, G2: 2 }[P.grade] || 1; },
+    pick: function (r, t, P) {
+      var form = P.form || 'is', k = form === 'miss' ? String(P.seq || 'Db,Hb').split(',').length : form === 'dfact' ? (+P.k || 1) : 1, ns = [];
+      var lo = Math.max(t.lo, form === 'same' || form === 'dfact' || form === 'back' || form === 'backc' ? 2 : 1);
+      for (var tries = 0; tries < 200 && ns.length < k; tries++) { var n = ri(r, lo, t.hi); if (ns.indexOf(n) < 0 && (n % 10 <= 4 || t.c < 3)) ns.push(n); }
+      if (ns.length < k) throw new Error('multdiv_dbl');
+      return { ns: ns, ord: Math.floor(r() * 6) };
+    },
+    build: function (v, P) {
+      var form = P.form || 'is', n = v.ns[0], m = 2 * n, frame, ans, prompt, choices = null, steps, mistake;
+      var lead = P.lead ? fill4(P.lead, { n: n, m: m }) : '';
+      if (form === 'is' || form === 'back') {
+        frame = form === 'is' ? 'Double ' + n + ' is [].' : 'Double [] is ' + m + '.';
+        ans = [String(form === 'is' ? m : n)];
+        prompt = lead || (form === 'is' ? 'Complete.' : 'Find the number doubled to make ' + m + '.');
+      } else if (form === 'backc') {
+        var its = [n, m, n === 1 ? 3 : n - 1].sort(function (a, b) { return a - b; }), right = its.indexOf(n);
+        if (v.ord % 2) its.reverse(); right = its.indexOf(n);
+        prompt = lead || 'Circle the number doubled to make ' + m + '.'; frame = ''; ans = [String(n)];
+        choices = { style: 'circle', items: its.map(String), right: right, why: its.map(function (x) { return x === n ? '' : 'Double ' + x + ' is ' + 2 * x + ', not ' + m + '.'; }) };
+      } else if (form === 'same') {
+        prompt = lead || 'Write the same number in both boxes.'; frame = '[] + [] = ' + m; ans = [String(n), String(n)];
+      } else if (form === 'half') {
+        prompt = lead || 'Find half of ' + m + '.'; frame = (P.hv ? 'Halve ' : 'Half of ') + m + ' = []'; ans = [String(n)];
+      } else if (form === 'dfact') {
+        prompt = lead || 'Complete the doubles facts.';
+        frame = v.ns.map(function (x) { return 2 * x + ' = [] + []'; }).join('\n');
+        ans = []; v.ns.forEach(function (x) { ans.push(String(x), String(x)); });
+      } else { // miss
+        var seq = String(P.seq || 'Db,Hb').split(',');
+        prompt = lead || 'Find the missing numbers.'; ans = [];
+        frame = seq.map(function (c, i) {
+          var x = v.ns[i];
+          if (c === 'Db') { ans.push(String(x)); return 'Double [] = ' + 2 * x; }
+          if (c === 'Hb' || c === 'Hv') { ans.push(String(2 * x)); return (c === 'Hv' ? 'Halve' : 'Half of') + ' [] = ' + x; }
+          if (c === 'D') { ans.push(String(2 * x)); return 'Double ' + x + ' = []'; }
+          ans.push(String(x)); return 'Half of ' + 2 * x + ' = []';
+        }).join('\n');
+      }
+      steps = [{ text: 'Double means the same number again.', change: v.ns.map(function (x) { return x + ' + ' + x + ' = ' + 2 * x; }).join('; '), say: 'Double ' + n + ' is ' + n + ' and ' + n + ' more.' },
+        { text: form === 'is' || form === 'D' ? 'Write the double.' : 'Write the number.', change: ans.join(', '), say: 'The answer is ' + ans.join(', ') + '.' }];
+      mistake = form === 'is' ? (n + 1) + ': added 1, not ' + n + '.' : form === 'half' || form === 'miss' ? 'Halving when it doubles (or doubling when it halves).' : m + ': wrote the double, not the number that was doubled.';
+      var out = { prompt: prompt, frame: frame, picture: '', ans: ans, steps: steps, mistake: mistake, meta: { n: n, max: Math.max.apply(null, v.ns) } };
+      if (ans.length > 1) { out.join = ', '; out.leak = 'joined'; }
+      if (choices) out.choices = choices;
+      return out;
+    }
+  };
   // ======================================================================== ROUND 4 END
 
   Object.keys(D).forEach(function (k) { Regen.register(k, D[k]); });

@@ -64,7 +64,12 @@ LN_SENT = LN_EX + r" = (?:" + LN_EX + r"|[\d,.]+)"
 TF_LEADS = r"(?:Circle True or False(?: for each one)?\.|True or [Ff]alse\? Circle(?: one)?\.|Is it true or false\? Circle\.)"
 PK_LEADS = (r"(?:(?:Do not work it out\. )?(?:" + LN_SENT + r"\. )?(?:Which is|What is) " + LN_EX + r"\? Circle(?: it| the answer)?\.|Find " + LN_EX + r"\. Circle the answer\."
             r"|Circle the answer to " + LN_EX + r"\.|" + LN_EX + r" = \? Circle the answer\.|Which is equal to " + LN_EX + r"\? Circle it\.)")
+DBL_PAT = (r"^(?:Count \d+ and \d+\. Complete: double \d+ is ___\.|Count the spots\. Double \d+ is ___\.|1\. Find double \d+\. 2\. Find it on the caterpillar\."
+           r"|(?:Find|Circle) the number (?:that was )?doubled to make \d+\.) \|$|^Write the same number in both boxes\. \| \+ = \d+$"
+           r"|^Draw counters to show half of \d+\. \| (?:Half of|Halve) \d+ =$|^(?:\d+ is even\. Write it as a doubles fact\.|Complete the doubles facts\.|Share \d+ counters into 2 equal groups\. Draw them\. Write the doubles fact\.) \| (?:\d+ = \+ ?){1,3}$"
+           r"|^Find the missing numbers\. \| (?:(?:Double|Half of|Halve) (?:\d+ = |= \d+ ?)){2,3}$")
 LINES_RULES = [
+ {"type": "multdiv_dbl", "grades": "PK K G1 G2", "note": "round 4b: doubles in words and boxes (double 3 is, the number doubled to make 8, doubles facts)", "pattern": DBL_PAT},
  {"type": "multdiv_tfrows", "grades": "G2 G3 G4 G5", "note": "round 4b: True or False for each number sentence (rows), or one sentence",
   "pattern": r"^(?=.*[×÷])(?:" + TF_LEADS + r" \| (?:" + LN_SENT + r" True False ?){1,4}|Is " + LN_SENT + r"\? Circle True or False\. \| True False|True or false\? " + LN_SENT + r" \| True False)$"},
  {"type": "multdiv_pick", "grades": "G2 G3 G4 G5", "note": "round 4b: circle the answer (lettered or in place)",
@@ -83,7 +88,9 @@ def main():
         old = old[old.index("(?#end4)") + len("(?#end4)"):]
     # the lines rule takes only problems the older rules leave not yet (it goes before them, as a lookahead on the old not-yet)
     lines = [dict(r, pattern="(?=.*?(?:" + old + "))" + r["pattern"]) for r in LINES_RULES]
-    d["rules"] = RULES + lines + d["rules"]
+    # and again last, without the lookahead, for the problems no older rule takes (a grade the older rule leaves out)
+    tail = [dict(r, note=r["note"] + " (last)") for r in LINES_RULES]
+    d["rules"] = RULES + lines + d["rules"] + tail
     d["not_yet"] = "(?#round4)^(?!(?:" + "|".join("(?:" + r["pattern"] + ")" for r in RULES + LINES_RULES) + "))(?#end4)" + old
     for r in RULES + LINES_RULES:
         re.compile(r["pattern"])
