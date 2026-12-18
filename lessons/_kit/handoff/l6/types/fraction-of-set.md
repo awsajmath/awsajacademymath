@@ -1,6 +1,6 @@
 # fraction-of-set: the problems (L6 type 10)
 
-292 problems in 97 lessons, typed by their own text. Kinds: part ("Find 3/4 of 12", "A fourth of 16 is", "Half of 18 =", "1 half of 84", "25% of 80", "There are 24 dates in a box. Sara eats 3/8 of the dates", "Find 3/4 of 28. 1/4 of 28 = 3/4 of 28 =") and whole ("2/5 of a number is 6", "Half of a number is 5", "1/3 of = 6", "50% of a number is 250", "Kay runs 10 m. That is 1/2 of the race", "Sara has run 2/3 of a race. She has run 3,000 m"). Percents that make 2, 4, 5 or 10 equal parts (50%, 25%, 20%, 10% and their multiples, 75%). Left out: shapes, bars and hundred squares to shade (fraction-of-shape), true or false, circle, which is more, "says" claims, how many are left or the rest (2 steps), 2 fractions or a part and then a whole in one problem, fraction times a whole (3/4 × 12, fraction-times-whole), 1%, 5%, 12% and 15% (more than 10 parts), a fraction of a liter, hour or pizza (units), 1 tenth of 600 in place value lessons (powers-of-10), halfway on a number line. Slide numbers count from 1 (Title = 1). Mode: full = Make it + See it, line = See it first with Make it folded, quick = one See it step, pill = Exit. Made by the L6 thread on 18 Dec from the l6 branch.
+293 problems in 97 lessons, typed by their own text. Kinds: part ("Find 3/4 of 12", "A fourth of 16 is", "Half of 18 =", "1 half of 84", "25% of 80", "There are 24 dates in a box. Sara eats 3/8 of the dates", "Find 3/4 of 28. 1/4 of 28 = 3/4 of 28 =") and whole ("2/5 of a number is 6", "Half of a number is 5", "1/3 of = 6", "50% of a number is 250", "Kay runs 10 m. That is 1/2 of the race", "Sara has run 2/3 of a race. She has run 3,000 m"). Percents that make 2, 4, 5 or 10 equal parts (50%, 25%, 20%, 10% and their multiples, 75%). Left out: shapes, bars and hundred squares to shade (fraction-of-shape), true or false, circle, which is more, "says" claims, how many are left or the rest (2 steps), 2 fractions or a part and then a whole in one problem, fraction times a whole (3/4 × 12, fraction-times-whole), 1%, 5%, 12% and 15% (more than 10 parts), a fraction of a liter, hour or pizza (units), 1 tenth of 600 in place value lessons (powers-of-10), halfway on a number line. Slide numbers count from 1 (Title = 1). Mode: full = Make it + See it, line = See it first with Make it folded, quick = one See it step, pill = Exit. Made by the L6 thread on 18 Dec from the l6 branch.
 
 | lesson | slide | part | mode | problem |
 |---|---|---|---|---|
@@ -86,8 +86,8 @@
 | g1-find-the-whole | 20 | Extra Practice 1 ★ | line | ★ Find the whole. 1/3 of = 3 |
 | g1-find-the-whole | 21 | Extra Practice 2 ★ | line | ★ Find the whole. 1/4 of = 1 |
 | g1-find-the-whole | 22 | Extra Practice 3 ★★ | line | ★★ Find the whole. 1/3 of = 6 |
-| g1-find-the-whole | 27 | Extra Practice 8 ★★ | line | ★★ Find the whole. 1/4 of = 3 |
 | g1-find-the-whole | 24 | Extra Practice 5 | line | Kay runs 10 m. That is 1/2 of the race. Find the length of the race. The race is m. |
+| g1-find-the-whole | 27 | Extra Practice 8 ★★ | line | ★★ Find the whole. 1/4 of = 3 |
 | g1-find-three-quarters | 2 | Warm-up 2 | quick | FractionsHalf of 10 = |
 | g1-find-three-quarters | 8 | I Do 1 | full | Find three fourths of 8. 1/4 of 8 = 3/4 of 8 = |
 | g1-find-three-quarters | 9 | I Do 2 | full | Find three fourths of 12. Use the bar model. 3/4 of 12 = |
@@ -208,7 +208,6 @@
 | g4-use-fractions-as-operators | 24 | Extra Practice 4 | line | Find 4/5 of 25. 4/5 of 25 = |
 | g5-area-of-a-right-angled-triangle | 2 | Warm-up 4 | quick | Fractions1 half of 18 = |
 | g5-area-of-a-right-angled-triangle | 5 | Check 6 | quick | Half of 24 = |
-| g5-area-of-a-right-angled-triangle | 21 | Extra Practice 2 ★ | line | ★ The rectangle is 10 square cm. The triangle is half of it. Find the area of the triangle. Area = square cm |
 | g5-area-of-a-triangle-counting-squares | 5 | Check 7 | quick | Half of 16 is |
 | g5-area-of-any-triangle | 5 | Check 7 | quick | Half of 42 = |
 | g5-calculate-angles | 2 | Warm-up 4 | quick | Fraction of an amount 3/4 of 28 = |
@@ -267,11 +266,13 @@
 | g5-nets-of-3d-shapes | 2 | Warm-up 2 | quick | Fractions of amountsFind 1/4 of 80. |
 | g5-percentage-of-an-amount-multi-step | 5 | Check 5 | quick | Find 50% of 620. |
 | g5-percentage-of-an-amount-multi-step | 5 | Check 6 | quick | Find 10% of 620. |
+| g5-percentage-of-an-amount-multi-step | 5 | Check 7 | quick | 10% of 500 is 50. Find 20% of 500. |
 | g5-percentage-of-an-amount-multi-step | 8 | I Do 1 | full | Find 30% of 500. 10% of 500 = 30% of 500 = |
 | g5-percentage-of-an-amount-multi-step | 11 | We Do 1 | full | Find 75% of 340. 25% of 340 = 75% of 340 = |
 | g5-percentage-of-an-amount-multi-step | 22 | Extra Practice 3 ★ | line | ★ Find 30% of 90. 10% of 90 = 30% of 90 = |
 | g5-percentage-of-an-amount-one-step | 8 | I Do 1 | full | Find 50% of 120. 50% of 120 = |
 | g5-percentage-of-an-amount-one-step | 9 | I Do 2 | full | Find 25% of 120. 25% of 120 = |
+| g5-percentage-of-an-amount-one-step | 10 | I Do 3 | full | Find 10% of 120. Then find 20%. 10% of 120 = 20% of 120 = |
 | g5-percentage-of-an-amount-one-step | 15 | You Do 1 ★ | line | ★ Find 50% of 624. 50% of 624 = |
 | g5-percentage-of-an-amount-one-step | 16 | You Do 2 ★ | line | ★ Find 25% of 624. 25% of 624 = |
 | g5-percentage-of-an-amount-one-step | 17 | You Do 3 ★ | line | ★ Find 10% of 3,420. 10% of 3,420 = |

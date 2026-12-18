@@ -119,3 +119,27 @@ Facts read: "N × P =", "P × N =", "N ÷ P =" (P = 10, 100, 1,000; up to 3 fact
 Self-check fixes (22 mockups in wrm-l6-l5/mockups/powers-of-10/): the leading 0 of 0.629 had its own arrow off the chart (arrows now run only from the first to the last non-zero digit, zeros between included); 2- and 3-place moves drew crossing arcs under the counters (now one arrow labeled "3 places"); the "3 places" label was cut off; the decimal point in the top row was covered by the cell; "256 × 100 = 256 × 1,000 =" dropped the second fact; 8 × 10 Warm-ups were taken from times tables (left out now).
 Count: 125 in 33 lessons (catalog estimate 401 counted the place value lessons' compare, missing number, Gattegno and "times the size" claims and the times-table facts). Full dump (by grade): times-table-array 1514, quick-fact 403, shapes-2d 350, rounding 323, fraction-of-set 292, count-sequence 278, add-sub-one-place 277, fraction-of-shape 275, count-money 203, time-durations 187, powers-of-10 125, number-bonds 121, make-10-to-add 45; every powers-of-10 problem was untyped before, no other problem changed type.
 Left: missing numbers (an inverse kind: "÷ 10 = 36" could run the chart backwards), "How many tens are in 2,000?", Gattegno chart rows, base ten pieces (rods and flats) for G1-G2 (only about 10 problems; counters used), exponents (10², g5-multiply-and-divide-decimals-by-powers-of-10-written-with-exponents is untyped).
+
+## time-durations design check fixes (18 Dec, all 10 points)
+1. tdDay: a.m. and p.m. sit inside the colored bands above the line (moved aside when a red box or jump end is near 6 or 18); tick labels within 2 of the red box or the end box are dropped, so no box covers a label.
+2. tdDay and tdLine with no jump crop the empty top of the picture (viewBox starts lower); 20 px more at the bottom.
+3. Two-part Exits ("1 day = hours 1 week = days", "6 weeks = days 60 months = years") build both conversions, one after the other ("Now 1 week = days. ...").
+4. The hours-and-minutes lessons (or a card that says "hour first") jump the whole hours first, then the minutes: 1:20 to 2:45 is 1:20, 2:20, 2:45 ("Turn the long hand to 2:20. Count the hours.").
+5. "1 week = days" / "months in a year": a row of 7 (12) empty boxes in Make it and See it ("Draw 1 box for each day ... Count the boxes.").
+6. Days to hours draws towers of 24 cubes (red 10, blue 10, gold 4), matching the words; cups of 60 show the 6 ten rods in each cup and the extra ten rods beside them ("1 hour and 20 minutes": 2 blue rods, "20"); cups and towers drawn 1.5x.
+7. One unit with extra: "Start at 60. Count on 20."
+8. 00:45: "Midnight is 12 on a 12-hour clock. What are the minutes?"
+9. "1 day = hours": Make it clock has the hour hand only (short, under the 12) with 2 gold rings; See it is the day line with "12 hours (a.m.)", "12 hours (p.m.)", "12 + 12" and an empty box at the end (no 24 printed).
+10. End and start time Make it: one jump per step ("Turn the long hand on 6 hours." with the clock at the stop, "Then turn it on 30 more minutes. Read the clock.").
+Count unchanged: 187. Mockups redrawn (28) in wrm-l6-l5/mockups/time-durations/.
+
+## fraction-of-set design check fixes (18 Dec, all 8 points)
+1. Percent problems draw cups (not plates) in every picture; "Make 45 in 1 cup".
+2. Big-number Make it: one step per place, biggest first ("Share the 8 tens into the 4 plates, 1 at a time."); an exchange step only when a place does not share equally, as its own step ("3 hundreds cannot be shared equally into 5. Exchange 3 hundreds for 30 tens." / "2 tens are left. Exchange them for 20 ones."). 84 ÷ 4 has no exchange.
+3. Counters on plates when N <= 40 or N / b <= 10 (not percents); the pile is in rows of 6 (10 past 36).
+4. Area and shape words (area, square cm, triangle, rectangle) leave a problem out (g5-area-of-a-right-angled-triangle You Do 2).
+5. Percents follow the cards: 10 parts of 10% for every multiple of 10% (20% is 2 parts, not 1 of 5), 2 parts for 50%, 4 for 25% and 75%. G3+ say "40% is 4 parts: 4 × 1 part." (K-G2 keep "add"). "Halve, then halve again" (k-find-a-quarter-of-a-quantity, g1-find-a-quarter, when the problem or card says halve again): share onto 2 plates, then each plate onto 2 small plates; See it a bar cut in the middle, then each half.
+6. K (and G1 unless the problem or card says bar) See it: dots and drawn circles ("Draw 8 dots. Draw 2 circles."), then the first round dealt with lines ("Share the dots into the circles, 1 at a time. Count the dots in 1 circle."). "Write it in each part." cut. K-G2 one-line facts: "Share 18 into 2 equal parts. How many in 1 part?" (2 short sentences, no ÷).
+7. fsWhole: the bar says "whole = ?"; with numerator 1 the part's value is printed once (in the part).
+8. Plates have 24 px right padding; under-bar labels 16 px lower (svg taller); "Ring 3 plates" plates show "?".
+Count: 292 to 293 (−1 the area problem; +2 untyped before: "10% of 500 is 50. Find 20% of 500." and "Find 10% of 120. Then find 20%." now read since 20% is 2 tenths, the same 10 parts as 10%). No other type changed. Mockups redrawn (30) in wrm-l6-l5/mockups/fraction-of-set/.
