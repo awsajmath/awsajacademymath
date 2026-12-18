@@ -246,6 +246,17 @@ def tiny_params(text):
         m = re.search(r"(?:so|then) ([\d,]+) \+ ([\d,]+)", text)
         a, b = _n(m.group(1)), _n(m.group(2))
         P["k"] = "hund" if a % 100 == 0 and b % 100 == 0 else "tens" if a % 10 == 0 and b % 10 == 0 else "next"
+    elif re.search(r"Check (?:it )?with (?:subtraction|addition)|Write an addition to check|[Ee]stimate(?: to check)?\.|Round to the nearest 10+ to check|says \d{1,3},\d{3} [+−] \d{1,3},\d{3} = [\d,]+\. Circle True or False", text) and re.search(rf"(?:{NUM}) [+−] (?:{NUM}) = (?:{NUM})", text):
+        P["kind"] = "calc"  # round 3: check a whole calculation with the inverse or an estimate
+        P["check"] = "inv" if re.search(r"Check (?:it )?with|addition to check", text) else "est" if re.search(r"[Ee]stimate|Round to the nearest", text) else None
+        if P["check"] is None:
+            del P["check"]
+        m = re.search(rf"({NUM}) ([+−]) ({NUM}) = ({NUM})", text)
+        D = len(m.group(1).replace(",", ""))
+        P["k"] = {2: "2d", 3: "3d", 4: "4d"}.get(D, "5d")
+        P["op"] = m.group(2)
+        if not re.search(r"True or False", text):
+            P["ask"] = "yesno"
     elif re.search(r"exchange", text):
         P["kind"] = "exch"
     elif re.search(r"Do they make", text):
@@ -279,6 +290,8 @@ def tiny_params(text):
     ops = set(re.findall(r"\d ([+−]) \d", text))
     if P["kind"] == "story":
         ops = {"+"} if re.search(r"\d+ more\.", text) else {MINUS}
+    if P["kind"] == "calc":
+        return P
     if len(ops) == 1 and P["kind"] in ("eq", "exch", "story", "two"):
         P["op"] = ops.pop()
     if re.search(r"Are the two sides equal", text):

@@ -629,9 +629,15 @@ function tinyStatement(x, prompt) {
     const k = D >= 4 ? 4 : D === 3 ? 3 : /= 10 \+ \d+$/.test(x) && n(m[1]) < 10 ? 1 : Math.max(n(m[1]), n(m[4])) <= 20 ? 0 : 2;
     return { truth: L === R2, score: [k] };
   }
+  if (/^(?:Check with|Estimate to check)/.test(prompt)) {
+    m = /^([\d,]+) (\+|−) ([\d,]+) = ([\d,]+)$/.exec(x); const c = calc(n(m[1]), m[2], n(m[3])), claim = n(m[4]);
+    if (/^Check with/.test(prompt)) H0.ok(prompt.startsWith('Check with ' + (m[2] === '+' ? 'subtraction' : 'addition')), 'addsub_tiny: the check is the inverse');
+    else H0.ok(claim === c || Math.abs(claim - c) >= 0.25 * c, 'addsub_tiny: a wrong claim is far from the estimate');
+    return { truth: claim === c, score: [nd(n(m[1]))] };
+  }
   m = /^([\d,]+) (\+|−) ([\d,]+) = ([\d,]+)$/.exec(x);
   const a = n(m[1]), b = n(m[3]), c = calc(a, m[2], b), top = Math.max(a, c);
-  return { truth: c === n(m[4]), score: [b >= 10 && top > 20 ? 9 : top <= 10 ? 0 : top <= 20 && nd(a) <= 2 && a <= 20 ? 1 : nd(a)] };
+  return { truth: c === n(m[4]), score: [b >= 10 && top > 20 ? 9 + nd(a) : top <= 10 ? 0 : top <= 20 && nd(a) <= 2 && a <= 20 ? 1 : nd(a)] };
 }
 let H0 = null;
 S.addsub_tiny = function (p, H) {
@@ -667,7 +673,8 @@ Object.assign(module.exports.params, {
     { kind: 'story', op: '−', who: 'tiny', grades: ['K'] }, { kind: 'story', op: '−', who: 'name', grades: ['K'] }, { kind: 'story', op: '+', who: 'tiny', ask: 'yesno', grades: ['K'] },
     { kind: 'parts', who: 'tiny', ask: 'yesno', grades: ['K'] }, { kind: 'parts', pform: 'other', who: 'none', grades: ['K'] },
     { kind: 'dbl', who: 'tiny', grades: ['K', 'G1'] }, { kind: 'ml10', who: 'name', ask: 'yesno', grades: ['G1', 'G2'] }, { kind: 'ml10', op: '−', who: 'tiny', ask: 'yesno', grades: ['G1'] },
-    { kind: 'so', who: 'name', ask: 'yesno', grades: ['G1', 'G2'] }]
+    { kind: 'so', who: 'name', ask: 'yesno', grades: ['G1', 'G2'] }, { kind: 'calc', check: 'inv', who: 'name', ask: 'yesno', grades: ['G2', 'G3'] },
+    { kind: 'calc', check: 'inv', op: '−', who: 'none', ask: 'yesno', grades: ['G2'] }, { kind: 'calc', check: 'est', who: 'name', ask: 'yesno', grades: ['G2', 'G3', 'G4'] }, { kind: 'calc', who: 'name', op: '−', ask: 'tf', grades: ['G4'] }]
 });
 module.exports.pages.push([[{ type: 'addsub_tiny', params: { grade: 'G1', kind: 'two', who: 'none' } }], { count: 8, level: 'mixed' }]);
 

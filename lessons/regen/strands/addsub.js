@@ -1847,12 +1847,14 @@
     // round 3 (regen-80): "Tiny says double 4 is 44.", "10 more than 36 is 40.", "2 + 8 = 10, so 72 + 8 = 80."
     dbl: [{ k: 'w5', simple: 1 }, { k: 'w10', simple: 1 }, { k: 'w20', simple: 1 }],
     ml10: [{ k: 'd1', simple: 1 }, { k: 'd10', simple: 1 }, { k: 'x100', simple: 1 }],
-    so: [{ k: 'tens', simple: 1 }, { k: 'next', simple: 1 }, { k: 'hund', simple: 1 }]
+    so: [{ k: 'tens', simple: 1 }, { k: 'next', simple: 1 }, { k: 'hund', simple: 1 }],
+    // round 3: "Talal says 75 + 35 = 100. Check with subtraction." "Mo says 5,312 + 3,875 = 4,187. Estimate to check." (P.check inv | est | none)
+    calc: [{ k: '2d', simple: 1 }, { k: '3d', simple: 1 }, { k: '4d', simple: 1 }, { k: '5d', simple: 1 }]
   };
   var TINY_DEF = {
     wf: { K: 'w10', G1: 'w20' }, two: { G1: 'w20', G2: 'tens', G3: 'c3', G4: 'c3' }, eq: { K: 'w10', G1: 'w20', G2: '3d1', G3: '3d1', G4: '4d1' },
     exch: { G1: '2d', G2: '3d', G3: '3d', G4: '4d' }, make: { K: 10, G1: 10, G2: 100 }, story: { K: 'w10' }, parts: { K: 'w10' },
-    dbl: { K: 'w10', G1: 'w20' }, ml10: { G1: 'd10', G2: 'x100' }, so: { G1: 'tens', G2: 'next' }
+    dbl: { K: 'w10', G1: 'w20' }, ml10: { G1: 'd10', G2: 'x100' }, so: { G1: 'tens', G2: 'next' }, calc: { G2: '2d', G3: '3d', G4: '4d' }
   };
   var STORY_OBJ = { take: [['cars', 'drive away'], ['candies', 'are eaten'], ['apples', 'fall down'], ['birds', 'fly away'], ['balloons', 'pop']],
     add: [['counters', 'more'], ['children', 'more come'], ['birds', 'more come'], ['cars', 'more come']] };
@@ -1862,6 +1864,21 @@
     // one statement: { text, truth, fact (the right fact), why (the mistake when false), size }
     var truth = r() < 0.5, op = P.op === MINUS ? MINUS : P.op === '+' ? '+' : (r() < 0.5 ? '+' : MINUS), a, b, c, d, w;
     for (var tries = 0; tries < 400; tries++) {
+      if (kind === 'calc') {
+        var CD = { '2d': 2, '3d': 3, '4d': 4, '5d': 5 }[t.k], lo2 = Math.pow(10, CD - 1);
+        a = K.randD(r, CD); b = op === '+' ? K.randD(r, CD) : ri(r, lo2, a - lo2);
+        if (op === MINUS && (b < lo2 || a - b < lo2 / 2)) continue;
+        c = calc(a, op, b);
+        var est = P.check === 'est', sh3 = c;
+        if (!truth) {
+          if (est) sh3 = c + (r() < 0.5 ? -1 : 1) * ri(r, 2, 6) * lo2 * (r() < 0.3 ? 10 : 1);
+          else sh3 = c + pick(r, CD >= 3 ? [10, -10, 100, -100, 1, -1] : [10, -10, 1, -1]);
+          if (sh3 < 1 || est && (Math.abs(sh3 - c) < 0.25 * c || sh3 < lo2)) continue;
+        }
+        var e3 = fmt(a) + ' ' + op + ' ' + fmt(b);
+        return { text: e3 + ' = ' + fmt(sh3), truth: truth, fact: e3 + ' = ' + fmt(c),
+          why: est ? 'The estimate is far from ' + fmt(sh3) + '.' : P.check === 'inv' ? 'The inverse does not give back ' + fmt(op === '+' ? b : a) + '.' : 'An exchange went wrong.', size: Math.pow(10, CD) };
+      }
       if (kind === 'wf') {
         var lo = { w5: 2, w10: 6, w20: 11, '2d': 21 }[t.k], hi = { w5: 5, w10: 10, w20: 20, '2d': 99 }[t.k];
         w = ri(r, lo, hi); a = t.k === '2d' ? (r() < 0.5 ? 10 * ri(r, 1, Math.floor(w / 10)) : ri(r, 11, w - 1)) : ri(r, 1, w - 1); b = w - a;
@@ -2044,6 +2061,7 @@
         story = who ? who + ' ' + verb + ':' : '';
         prompt = yn ? (who ? 'Is ' + who + ' right? Circle Yes or No.' : 'Is it right? Circle Yes or No.') : 'Circle True or False.';
         frame = s0.text;
+        if (kind === 'calc' && P.check) prompt = (P.check === 'est' ? 'Estimate to check.' : 'Check with ' + (/ \+ /.test(s0.text) ? 'subtraction.' : 'addition.')) + ' ' + prompt;
       }
       if (kind === 'exch' || kind === 'make') { items = YN_ITEMS; yn = true; }
       var ans = v.items.map(function (s) { return items[s.truth ? 0 : 1]; });
