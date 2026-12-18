@@ -303,10 +303,12 @@ const solve = {
     return { answer: lowest(a, b * k).map(String), score: [a % k ? 1 : 0, p.picture ? 0 : 1, a > 1 ? 1 : 0] };
   },
   fractions_div_unit(p, H) {
-    const m = /^(\d+) ÷ 1\/(\d+) = \[\]$/.exec(p.frame), w = +m[1], d = +m[2];
+    const chk = /^(\d+) ÷ 1\/(\d+) = \[\]\n\[\] × 1\/(\d+) = (\d+)$/.exec(p.frame);   // the "Then check." form (round 9)
+    if (chk) H.ok(chk[2] === chk[3] && chk[1] === chk[4] && /Then check\.$/.test(p.prompt), 'fractions_div_unit: the check row undoes the division');
+    const m = chk || /^(\d+) ÷ 1\/(\d+) = \[\]$/.exec(p.frame), w = +m[1], d = +m[2];
     if (p.picture) { const bs = readBars(H, p.picture); H.ok(bs.length === w && bs.every((b) => b.d === d), 'fractions_div_unit: one bar for each whole'); }
     const a = w * d;
-    return { answer: [String(a)], score: [p.picture ? 0 : 1, a <= 12 ? 0 : a <= 40 ? 1 : 2] };
+    return { answer: chk ? [String(a), String(a)] : [String(a)], score: [p.picture ? 0 : 1, a <= 12 ? 0 : a <= 40 ? 1 : 2] };
   },
   fractions_dec_shaded(p, H) {
     const grids = readGrids(H, p.picture), barsL = readBars(H, p.picture), hund = grids.length > 0, list = hund ? grids : barsL;
@@ -635,6 +637,7 @@ leak.fractions_order = (p, text) => { const a = solve.fractions_order(p).answer,
 
 const G = ['G3', 'G4', 'G5'];
 const params = {
+  fractions_div_unit: [{}, { form: 'check' }],  // round 9: Then check.
   fractions_line_fill: [{}, { kind: 'frac' }, { kind: 'frac', d: 10 }, { kind: 'frac', d: 5 }],
   fractions_equal_shape: [{}, { yn: 'notequal' }, { yn: 'yesno' }, { ask: 'is' }, { ask: 'is', verb: 'does' }, { ask: 'howmuch' }, { ask: 'howmuch', nch: 3 },
     { ask: 'groups' }, { ask: 'groups', yn: 'yesno' }],

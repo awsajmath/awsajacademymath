@@ -97,7 +97,7 @@ solve.multdiv_repadd = function (p, H) {
   else if (/\n\[\] × \d+ = \[\]$/.test(f)) ans = [t, n, t];
   else if (/\n(\d+) × (\d+) = \[\]$/.test(f)) { const q = /\n(\d+) × (\d+) = \[\]$/.exec(f); H.ok(+q[1] === n && +q[2] === k, 'repadd: the rows and the number in each'); ans = [t, t]; }
   else ans = [t];
-  return { answer: ans.map(String), score: [[2, 5, 10].includes(k) ? 0 : k <= 4 ? 1 : 2] };
+  return { answer: ans.map(String), score: [[2, 5, 10].includes(k) ? (n <= 2 ? -1 : 0) : k <= 4 ? 1 : 2] };
 };
 solve.multdiv_placediv = function (p, H) {
   const pr = String(p.prompt), f = String(p.frame);

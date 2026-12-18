@@ -1,0 +1,401 @@
+{
+ "note": "regen-80 round 5 (18 Dec): CPV rules for types/pk4.js (pv_pwm, pv_pick, pv_half) and more lesson wordings for older types. nparam x: no number sizes it.",
+ "rules": [
+  {
+   "type": "pw_all",
+   "match": "^(?:Find the small groups|Count the dots|Count the 10)\\. Explain what you see\\. \\|(?: I see \\d+ and \\d+\\. There are ___ in all\\.)?\\s*$",
+   "grades": "PK",
+   "number": "There are (\\d+)(?: dots)? in all",
+   "params": {
+    "q": "see",
+    "k": "n"
+   },
+   "nparam": "d",
+   "answer": "(?:I (?:can )?see|There are) \\d+ (?:here )?and \\d+(?: here)?\\. There are \\d+"
+  },
+  {
+   "type": "pw_all",
+   "match": "^Look at the plate\\. Say: “I see ___ and ___\\. There are ___\\.” \\|\\s*$",
+   "grades": "PK",
+   "number": "There are (\\d+)",
+   "params": {
+    "q": "see",
+    "k": "n"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pw_all",
+   "match": "^Show what you see\\. How many in all\\? \\|(?: I see \\d+ red and \\d+ yellow\\. There are ___ in all\\.)?\\s*$",
+   "grades": "PK",
+   "number": "There are (\\d+)",
+   "params": {
+    "q": "see",
+    "k": "n"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pw_all",
+   "match": "^(?:What do you see\\? How do you see it\\?|Can you see it in a different way\\?) \\|(?: \\d+ is a part\\. ___ is a part\\. The whole is ___\\.)?\\s*$",
+   "grades": "PK",
+   "number": "The whole is (\\d+)",
+   "params": {
+    "q": "pw",
+    "k": "n"
+   },
+   "nparam": "d",
+   "answer": "\\d+ is a part and \\d+ is a part\\. The whole is \\d+"
+  },
+  {
+   "type": "pw_all",
+   "match": "^Count the ducks(?: again)?\\. Explain what you see\\. \\|\\s*$",
+   "grades": "PK",
+   "number": "There are (\\d+) ducks",
+   "params": {
+    "q": "three",
+    "groups": 3,
+    "obj": "ducks",
+    "k": "n"
+   },
+   "nparam": "d",
+   "answer": "\\d+ here, \\d+ there and \\d+ there"
+  },
+  {
+   "type": "pw_all",
+   "match": "^Count each part\\. Find 3 parts\\. \\|\\s*$",
+   "grades": "PK",
+   "number": "There are (\\d+)(?: ducks)? in all",
+   "params": {
+    "q": "three",
+    "groups": 3,
+    "obj": "ducks",
+    "k": "n"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pw_all",
+   "match": "^Explain: “___ here, ___ there and ___ there\\. ___ in all\\.” \\|\\s*$",
+   "grades": "PK",
+   "number": "(\\d+) in all",
+   "params": {
+    "q": "three",
+    "groups": 3,
+    "obj": "ducks",
+    "k": "n"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pv_pwm",
+   "match": "^Complete the part-whole model\\. \\|\\s*$",
+   "grades": "K",
+   "answer": "^\\s*1\\d\\s*$",
+   "number": "\\|\\s*(\\d+)\\s*$",
+   "params": {
+    "ask": "whole"
+   },
+   "nparam": "num",
+   "note": "the whole of 10 and the ones"
+  },
+  {
+   "type": "pv_pwm",
+   "match": "^Complete the part-whole model\\. \\|\\s*$",
+   "grades": "G2",
+   "answer": "^\\s*[1-9]\\d[1-9]\\s*$",
+   "number": "\\|\\s*(\\d+)\\s*$",
+   "params": {
+    "ask": "whole"
+   },
+   "nparam": "num",
+   "note": "the whole of 500, 20 and 7"
+  },
+  {
+   "type": "pv_pwm",
+   "match": "^Complete the part-whole model\\. \\|\\s*$",
+   "grades": "G2",
+   "answer": "^\\s*1[1-9]0\\s*$",
+   "params": {
+    "ask": "flex"
+   },
+   "nparam": "x",
+   "note": "352 is 200, [] and 2"
+  },
+  {
+   "type": "pv_pwm",
+   "match": "^Complete the part-whole model\\. \\|\\s*$",
+   "grades": "G2",
+   "answer": "^\\s*[1-9]0\\s*$",
+   "params": {
+    "ask": "parts",
+    "blank": 1,
+    "z": 1
+   },
+   "nparam": "x",
+   "note": "540 is 500 and []"
+  },
+  {
+   "type": "pv_pwm",
+   "match": "^Complete the part-whole model\\. \\|\\s*$",
+   "grades": "G2",
+   "answer": "^\\d+, \\d+, \\d+ · \\d+ = ",
+   "number": "· (\\d+) = ",
+   "params": {
+    "ask": "parts",
+    "blank": "all"
+   },
+   "nparam": "num"
+  },
+  {
+   "type": "pv_pwm",
+   "match": "^Complete the part-whole model\\. \\|\\s*$",
+   "grades": "G2",
+   "answer": "^\\d · \\d+ = \\d+ \\+ \\d+ \\+ \\d$",
+   "number": "· (\\d+) = ",
+   "params": {
+    "ask": "parts",
+    "blank": 1
+   },
+   "nparam": "num"
+  },
+  {
+   "type": "pv_pwm",
+   "match": "^Complete the part-whole model\\. \\|(?: ?\\[PIC\\])*\\s*$",
+   "grades": "G3",
+   "answer": "(?:^|\\. )\\d{3} = \\d+ \\+ \\d+ \\+ \\d$",
+   "number": "(\\d{3}) = \\d+ \\+",
+   "params": {
+    "ask": "parts",
+    "blank": 2
+   },
+   "nparam": "num"
+  },
+  {
+   "type": "pv_pwm",
+   "match": "^Complete the part-whole model\\. \\|\\s*$",
+   "grades": "G4",
+   "answer": "^\\d{3},000, \\d,000, \\d+, \\d+, \\d$",
+   "params": {
+    "ask": "parts",
+    "blank": "all",
+    "tid": "D6"
+   },
+   "nparam": "x",
+   "note": "204,539: 5 parts"
+  },
+  {
+   "type": "pv_pwm",
+   "match": "^Complete the part-whole model\\. \\|\\s*$",
+   "grades": "G4",
+   "answer": "^\\s*1\\d0,000\\s*$",
+   "params": {
+    "ask": "flex"
+   },
+   "nparam": "x",
+   "note": "674,000 is 500,000, [] and 4,000"
+  },
+  {
+   "type": "pv_pick",
+   "match": "^Which number has an? \\d worth 10 times the \\d in [\\d,]+\\? Circle it\\. \\| a\\) .* d\\) ",
+   "grades": "G4",
+   "number": "in ([\\d,]+)\\?",
+   "params": {
+    "ask": "times",
+    "k": 4
+   },
+   "nparam": "num"
+  },
+  {
+   "type": "pv_pick",
+   "match": "^Which number has an? \\d worth 10 times the \\d in [\\d,]+\\? Circle it\\. \\| [\\d,]+ [\\d,]+ [\\d,]+\\s*$",
+   "grades": "G4",
+   "number": "in ([\\d,]+)\\?",
+   "params": {
+    "ask": "times",
+    "k": 3
+   },
+   "nparam": "num"
+  },
+  {
+   "type": "pv_pick",
+   "match": "^Look at the \\d in [\\d,]+\\. Which number has an? \\d worth 10 times as much\\? Circle\\. \\| a\\) .* d\\) ",
+   "grades": "G4",
+   "number": "in ([\\d,]+)\\.",
+   "params": {
+    "ask": "times",
+    "k": 4,
+    "q": "look"
+   },
+   "nparam": "num"
+  },
+  {
+   "type": "pv_pick",
+   "match": "^Which number has an? \\d worth 1/10 of the \\d in [\\d,]+\\? Circle it\\. \\| a\\) .* d\\) ",
+   "grades": "G4",
+   "number": "in ([\\d,]+)\\?",
+   "params": {
+    "ask": "tenth",
+    "k": 4
+   },
+   "nparam": "num"
+  },
+  {
+   "type": "pv_pick",
+   "match": "^Which number has an? \\d worth one tenth of the \\d in [\\d,]+\\? Circle it\\. \\| [\\d,]+ [\\d,]+ [\\d,]+\\s*$",
+   "grades": "G4",
+   "number": "in ([\\d,]+)\\?",
+   "params": {
+    "ask": "tenth",
+    "k": 3,
+    "q": "words"
+   },
+   "nparam": "num"
+  },
+  {
+   "type": "pv_pick",
+   "match": "^Find the number with an? \\d in the [a-z ]+ place\\. Circle\\. \\| [\\d,]+ [\\d,]+ [\\d,]+ [\\d,]+\\s*$",
+   "grades": "G4",
+   "number": "\\| ([\\d,]+) ",
+   "params": {
+    "ask": "place",
+    "k": 4
+   },
+   "nparam": "num"
+  },
+  {
+   "type": "pv_pick",
+   "match": "^Which number rounds to [\\d,]+ \\(nearest [\\d,]+\\)\\? Circle\\. \\| a\\) .* d\\) ",
+   "grades": "G4 G5",
+   "number": "rounds to ([\\d,]+)",
+   "params": {
+    "ask": "round",
+    "edge": 2
+   },
+   "nparam": "num"
+  },
+  {
+   "type": "pv_pick",
+   "match": "^Circle the number that rounds to [\\d,]+ \\(nearest [\\d,]+\\)\\. \\| a\\) .* d\\) ",
+   "grades": "G4 G5",
+   "number": "rounds to ([\\d,]+)",
+   "params": {
+    "ask": "round",
+    "edge": 1,
+    "q": "circle"
+   },
+   "nparam": "num"
+  },
+  {
+   "type": "pv_pick",
+   "match": "^Which rounds to [\\d,]+ \\(nearest [\\d,]+\\)\\? Circle it\\. \\| a\\) [\\d,]+ b\\) [\\d,]+ c\\) [\\d,]+\\s*$",
+   "grades": "G4 G5",
+   "number": "rounds to ([\\d,]+)",
+   "params": {
+    "ask": "round",
+    "edge": 1,
+    "q": "short",
+    "k": 3
+   },
+   "nparam": "num"
+  },
+  {
+   "type": "pv_half",
+   "match": "^\\| (?!1,000 )([\\d,]+) ÷ 2 =\\s*$",
+   "grades": "G2",
+   "number": "([\\d,]+) ÷ 2",
+   "params": {
+    "q": "div"
+   },
+   "nparam": "num",
+   "note": "1,000 is the G2 top: no Harder on grade"
+  },
+  {
+   "type": "pv_half",
+   "match": "^\\| ([\\d,]+) ÷ 2 =\\s*$",
+   "grades": "G3 G4 G5",
+   "number": "([\\d,]+) ÷ 2",
+   "params": {
+    "q": "div"
+   },
+   "nparam": "num"
+  },
+  {
+   "type": "pv_half",
+   "match": "^\\| Find half\\. ([\\d,]+) ÷ 2 =\\s*$",
+   "grades": "G2 G3 G4 G5",
+   "number": "([\\d,]+) ÷ 2",
+   "params": {
+    "q": "find"
+   },
+   "nparam": "num"
+  },
+  {
+   "type": "pv_half",
+   "match": "^\\| Half of ([\\d,]+) =\\s*$",
+   "grades": "G2 G3 G4 G5",
+   "number": "Half of ([\\d,]+)",
+   "params": {
+    "q": "half"
+   },
+   "nparam": "num"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^Put (\\d+) spots on the ladybug\\. \\|(?: This wing: \\d+\\. The other wing: ___)?\\s*$",
+   "grades": "PK",
+   "number": "Put (\\d+) spots",
+   "params": {
+    "ask": "both",
+    "scene": "bug"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^(?:\\d+ spots\\. )?Can you find another way\\? \\|\\s*$",
+   "grades": "PK",
+   "answer": "^“?\\d+ is a part and \\d+ is a part\\. The whole is \\d+\\.”?$",
+   "number": "The whole is (\\d+)",
+   "params": {
+    "ask": "both",
+    "scene": "bug"
+   },
+   "nparam": "d",
+   "note": "PK Composition of 6, 7 and 8: the ladybug shows the other way"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^How many frogs are on the log\\? How many are in the pool\\? \\| On the log: \\d+\\. In the pool: ___\\s*$",
+   "grades": "PK",
+   "number": "The whole is (\\d+)",
+   "params": {
+    "ask": "both",
+    "scene": "pond"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^Now there are \\d+ frogs\\. How many on the log\\? How many in the pool\\? \\|\\s*$",
+   "grades": "PK",
+   "number": "there are (\\d+) frogs",
+   "params": {
+    "ask": "both",
+    "scene": "pond"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_parts",
+   "match": "^\\d+ beanbags\\. How many are inside\\? How many are outside\\? \\| Inside: \\d+\\. Outside: ___\\s*$",
+   "grades": "PK",
+   "number": "^(\\d+) beanbags",
+   "params": {
+    "ask": "both",
+    "scene": "hoop"
+   },
+   "nparam": "d"
+  }
+ ]
+}

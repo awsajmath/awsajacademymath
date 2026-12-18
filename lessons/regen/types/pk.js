@@ -444,7 +444,7 @@
       var one = thing.replace(/s$/, ''), isAre = function (n) { return n === 1 ? 'is' : 'are'; };
       if (ask === 'both') {   // both parts: On the log: [] In the pool: []
         prompt = P.scene === 'hoop' ? w + ' ' + thing + '. How many are inside? How many are outside?' : 'How many ' + thing + ' are ' + sc.a + '? How many are ' + sc.b + '?';
-        frameT = P.scene === 'hoop' ? 'Inside: [] Outside: []' : 'On the log: [] In the pool: []';
+        frameT = P.scene === 'hoop' ? 'Inside: [] Outside: []' : P.scene === 'bug' ? 'This wing: [] The other wing: []' : 'On the log: [] In the pool: []';   // bug: round 5
       } else if (ask === 'count') {
         target = P.part === 'a' ? a : b;
         prompt = 'Count the ' + thing + ' ' + (P.part === 'a' ? sc.a : sc.b) + '. Circle the number.';

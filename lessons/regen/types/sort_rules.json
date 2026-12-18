@@ -7,5 +7,7 @@
    "number": "\\| (\\d+) < ", "params": {"dir": "greater"}},
   {"type": "sort_round", "match": "Circle all the numbers that round to [\\d,]+ \\(nearest [\\d,]+\\)", "grades": "G4 G5",
    "number": "round to ([\\d,]+)", "params": {"place": ["nearest ([\\d,]+)", 1, "int"]}},
+  {"type": "sort_round", "match": "^Circle the numbers that round to (\\d{3})\\. \\|", "grades": "G3",
+   "number": "round to ([\\d,]+)", "params": {"place": 10}, "note": "regen-80 round 5: G3 nearest 10 (3-digit numbers)"},
   {"type": "sort_place", "match": "Circle all the numbers with an? \\d (in the [a-z ]+ place|worth [\\d,]+)", "grades": "G1 G2 G3 G4 G5"}
 ]}

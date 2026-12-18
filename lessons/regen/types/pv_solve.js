@@ -306,6 +306,16 @@ module.exports = {
       if (/^Count the spots\./.test(p.prompt)) H.ok([...kinds][0] === 'counter', 'pw_all: spots are counters');
       const things = /^Count the (\w+)\. Circle how many in all\./.exec(p.prompt);
       if (things) H.ok(H.OBJ[[...kinds][0]].many === things[1], 'pw_all: the words name the things');
+      const sz = [w <= 2 ? 0 : w <= 5 ? 1 : w <= 8 ? 2 : w <= 10 ? 3 : 4];
+      // round 5: the subitising forms
+      if (p.frame === 'I see [] and []. There are [] in all.' || p.frame === '[] is a part and [] is a part. The whole is [].') {
+        H.ok(parts.length === 2 && (p.prompt === 'Find the small groups.' || p.prompt === 'What are the parts? What is the whole?'), 'pw_all: 2 groups, the question');
+        return { answer: parts.map(String).concat([String(w)]), score: sz };
+      }
+      if (p.frame === '[] here, [] there and [] there. [] in all.') {
+        H.ok(parts.length === 3 && p.prompt === 'Count each part.', 'pw_all: 3 groups');
+        return { answer: parts.map(String).concat([String(w)]), score: sz };
+      }
       if (p.frame) {   // round 4: the boxed forms
         H.ok(parts.length === 2, 'pw_all: 2 groups');
         const many = H.OBJ[[...kinds][0]].many, nm = /^How many (\w+) in each group\?/.exec(p.prompt);
@@ -347,7 +357,7 @@ module.exports = {
       { ask: 'label', q: 'missing', f: 'worth', end: 100, grades: 'G2' }, { ask: 'label', q: 'missing', f: 'worth', end: 100, off: 1, grades: 'G2' }, { ask: 'label', q: 'complete', f: 'worth', end: 100, grades: 'G2' },
       { ask: 'label', q: 'steps', f: 'is', grades: 'G2' }, { ask: 'label', q: 'write', nb: 2, grades: 'G2' }, { ask: 'label', q: 'missing', end: 100, grades: 'G2' }, { ask: 'label', q: 'steps2', f: 'is', nb: 2, grades: 'G2' }, { ask: 'label', q: 'complete', f: 'is', grades: 'G3' }, { ask: 'label', q: 'complete', f: 'is', off: 1, grades: 'G3' },
       { ask: 'label', q: 'complete', off: 1, grades: 'G3' }, { ask: 'label', q: 'label', f: 'worth', off: 1, grades: 'G4 G5' }, { ask: 'label', q: 'label', nb: 2, off: 1, grades: 'G4 G5' }],
-    pw_all: [{}, { q: 'here' }, { q: 'all' }, { q: 'whole' }, { q: 'place', groups: 3, obj: 'ducks' }, { q: 'tray' }, { q: 'spots' }, { q: 'parts' }, { q: 'things', obj: 'flowers' },
+    pw_all: [{ q: 'see', k: 'n' }, { q: 'pw', k: 'n' }, { q: 'three', groups: 3, k: 'n' }, { q: 'three', groups: 3, obj: 'ducks', k: 'n' }, {}, { q: 'here' }, { q: 'all' }, { q: 'whole' }, { q: 'place', groups: 3, obj: 'ducks' }, { q: 'tray' }, { q: 'spots' }, { q: 'parts' }, { q: 'things', obj: 'flowers' },
       { q: 'eachall' }, { q: 'eachall', named: 1, obj: 'shells' }, { q: 'mat' }, { q: 'ten' }, { q: 'tenc' }, { q: 'findparts' }],
     pv_inwords: [{}, { kind: 'dec' }, { kind: 'n' }]
   },

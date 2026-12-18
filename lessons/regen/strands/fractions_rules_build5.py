@@ -18,7 +18,7 @@ import fractions_params as fp  # noqa: E402
 RULES = [
     {"type": "fractions_claim", "grades": "G1 G2 G3 G4 G5", "note": "round 5: one claim said by Tiny or a name (True or False, Yes or No, Agree)",
      "pattern": fp.CLAIM_PATTERN},
-] + fp.ROUND5_RULES + fp.ROUND6_RULES + fp.ROUND8_RULES
+] + fp.ROUND5_RULES + fp.ROUND6_RULES + fp.ROUND8_RULES + fp.ROUND9_RULES
 
 # lesson problems a round 5 rule matches but the type cannot make at the lesson's own level: left not yet
 SKIP = fp.ROUND5_SKIP
@@ -27,7 +27,7 @@ SKIP = fp.ROUND5_SKIP
 def main():
     p = HERE / "fractions_rules.json"
     d = json.loads(p.read_text())
-    d["rules"] = [r for r in d["rules"] if not any(k in r.get("note", "") for k in ("round 5", "round 6", "round 8"))]
+    d["rules"] = [r for r in d["rules"] if not any(k in r.get("note", "") for k in ("round 5", "round 6", "round 8", "round 9"))]
     old = d["not_yet"]
     if old.startswith("(?#skip5)"):
         old = old[old.index("(?#endskip5)|") + len("(?#endskip5)|"):]
