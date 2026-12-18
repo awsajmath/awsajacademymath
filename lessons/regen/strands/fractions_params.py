@@ -1315,7 +1315,13 @@ def morewhole_params(text, answer, pic, P):
     else:  # the shaded parts are only in the picture: the answer says ("Shade 2 more. 2 quarters and 2 quarters make 1 whole.")
         f = re.search(r"(\d) (?:halves|thirds|quarters) and (\d) (?:halves|thirds|quarters)|(\d) (?:half|third|quarter) and (\d)", answer or "")
         k = int(f.group(1) or f.group(3)) if f else 1
-    return {"ask": ask, "tier": 0 if k == 1 else 1, "key": None}
+    out = {"ask": ask, "tier": 0 if k == 1 else 1, "key": None}
+    svg = getattr(pic, "svg", "") or ""
+    if ask != "eat" and svg:  # keep the lesson's model: circles stay circles, bars stay bars
+        out["shape"] = "pie" if ("<circle" in svg or "<path" in svg) else "bar" if "<rect" in svg else None
+        if not out["shape"]:
+            del out["shape"]
+    return out
 
 
 EX9_WORDS = (r"^(?:Find \d+ × 10¹, \d+ × 10² and \d+ × 10³\. Count the zeros\. What is the pattern\? \| The exponent is the number of \.|"

@@ -4174,14 +4174,14 @@
       for (var tries = 0; tries < 300; tries++) {
         var d = pick(r, t.ds), k = t.k1 ? 1 : ri(r, d === 5 || d === 8 ? 1 : 2, d - 1);
         if ((P.ask === 'more' || P.ask === 'eat') && d === 2 && !t.k1) continue;
-        return { d: d, k: k, shape: r() < 0.5 ? 'bar' : 'pie', ctx: ri(r, 1, 1e9) };
+        return { d: d, k: k, shape: P.shape === 'bar' || P.shape === 'pie' ? P.shape : r() < 0.5 ? 'bar' : 'pie', ctx: ri(r, 1, 1e9) };
       }
       throw new Error('fractions_morewhole');
     },
     build: function (v, P) {
       var ask = P.ask || 'shade', d = v.d, k = v.k, m = d - k, pl = PL9[d][1], r = mulberry(v.ctx || 1);
       var cr = []; for (var i = 0; i < k; i++) cr.push(i);
-      var pic = ask === 'eat' ? svgWrap(448, 128, barG('bar0', 4, 4, 440, 120, d, fillsK(d, 0), cr), 'fraction bar') : v.shape === 'bar' ? bars(d, k, 1, 440, 120) : pies(d, k, 1, 96);
+      var pic = ask === 'eat' ? svgWrap(448, 128, barG('bar0', 4, 4, 440, 120, d, fillsK(d, 0), cr), 'fraction bar') : v.shape === 'bar' && ask !== 'olives' ? bars(d, k, 1, 440, 120) : pies(d, k, 1, 96);
       var s1 = { text: 'Count all the equal parts.', change: d + ' ' + pl, say: d + ' ' + pl + ' make 1 whole.' };
       var s2 = { text: 'Count the shaded parts.', change: pw9(k, d), say: pw9(k, d) + (k === 1 ? ' is' : ' are') + ' shaded.' };
       var s3 = { text: 'Find the rest.', change: d + ' − ' + k + ' = ' + m, say: m + ' more make 1 whole.' };
@@ -4354,7 +4354,7 @@
     for (var i = 0; i <= d; i++) { var x = x0 + W * i / d; s += '<line data-t="1" x1="' + f2(x) + '" y1="' + (y - 18) + '" x2="' + f2(x) + '" y2="' + (y + 18) + '" stroke="' + INK + '" stroke-width="' + (i === 0 || i === d ? 4 : 3) + '"/>'; }
     s += txt(x0, y + 52, '0', 30) + txt(x0 + W, y + 52, '1', 30);
     if (k != null) s += '<g data-part="dot"><circle cx="' + f2(x0 + W * k / d) + '" cy="' + y + '" r="11" fill="#c0392b"/></g>';
-    return svgWrap(x0 * 2 + W, 100, s, 'number line');
+    return svgWrap(x0 * 2 + W, 124, s, 'number line');
   }
   reg5('fractions_intervals', {
     label: 'Equal intervals on a number line from 0 to 1', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 1, G5: 1 },
@@ -4372,7 +4372,7 @@
         steps: [s1, s2, { text: 'Write both numbers.', change: d + ', 1/' + d, say: 'Each interval is 1/' + d + '.' }], mistake: (d + 1) + ' = counted the marks, not the intervals.', meta: { format: 'number', answerText: d + ' equal intervals. Each interval is 1/' + d + '.' } };
       if (ask === 'howmany') return { prompt: 'How many equal intervals?', frame: '[] intervals', picture: pic, ans: [String(d)],
         steps: [s1, { text: 'Do not count the marks.', change: (d + 1) + ' marks, ' + d + ' intervals', say: 'There is one more mark than intervals.' }, { text: 'Write the number of intervals.', change: String(d), say: 'There are ' + d + ' intervals.' }], mistake: (d + 1) + ' = counted the marks, not the intervals.', meta: { format: 'number', answerText: String(d) } };
-      if (ask === 'which' || ask === 'over') return { prompt: ask === 'which' ? 'What fraction is each interval?' : 'Write the fraction over each interval.', frame: '[]/[]', picture: pic, ans: ['1', String(d)], join: '/', leak: 'joined',
+      if (ask === 'which' || ask === 'over') return { prompt: ask === 'which' ? 'What fraction is each interval?' : 'Write the fraction over each interval.', frame: '[]', picture: pic, ans: ['1', String(d)], join: '/', leak: 'joined',
         steps: [s1, s2, { text: 'Write the fraction.', change: '1/' + d, say: 'Each interval is one ' + pl.replace(/s$/, '') + '.' }], mistake: '1/' + (d + 1) + ' = counted the marks, not the intervals.', meta: { format: 'fraction', answerText: '1/' + d } };
       if (ask === 'marks') return { prompt: 'Count the marks between 0 and 1. Then count the intervals.', frame: 'Marks: []  Intervals: []', picture: pic, ans: [String(d - 1), String(d)], join: ', ', leak: 'joined',
         steps: [{ text: 'Count the marks between 0 and 1.', change: (d - 1) + ' marks', say: 'Do not count the marks at 0 and 1.' }, s1, { text: 'Write both numbers.', change: (d - 1) + ', ' + d, say: 'There is one more interval than marks between.' }], mistake: (d + 1) + ' = counted the marks at 0 and 1 too.', meta: { format: 'number', answerText: (d - 1) + ' marks. ' + d + ' intervals.' } };
