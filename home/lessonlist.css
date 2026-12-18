@@ -448,6 +448,13 @@
 .std-eel .mr-c.std[aria-expanded="true"]{background:#6B5CA5;color:#fff}
 .std-eet{font-size:12px;color:var(--ink-2);max-width:520px}
 .std-cnt{font-size:9.5px;letter-spacing:.06em;color:#1565C0;border:1px solid #BBD3EA;background:#fff;border-radius:5px;padding:4px 7px;cursor:pointer}
+/* test rows (Tim, 17 Dec): every test, weekly quizzes too, has its own row in the pacing, in the lesson-row look */
+.ll-tr{--tc:#1565C0;--tb:#EEF4FB;border-left:6px solid var(--tc);background:var(--tb)}
+.ll-tr-strand{--tc:#6B4FBB;--tb:#F3F0FB}.ll-tr-unit{--tc:#1565C0;--tb:#EEF4FB}.ll-tr-stop{--tc:#B3261E;--tb:#FCEEEE}.ll-tr-quiz{--tc:#8A6410;--tb:#FFF6DC}.ll-tr-dom{--tc:#B3261E;--tb:#FCEEEE}
+.ll-tr .t b{display:flex!important;align-items:center;gap:10px;flex-wrap:wrap}
+.ll-trt{font:700 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--tc);border-radius:6px;padding:5px 8px}
+.ll-trwrap{margin:14px 0 0}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ll-tr{--tb:var(--paper)}}
 
 /* Answer key button (Tim 17 Dec): red outline, after Extra Practice */
 .ll-b.ll-akey{color:#B3261E;border:2px solid #B3261E;font-weight:800}

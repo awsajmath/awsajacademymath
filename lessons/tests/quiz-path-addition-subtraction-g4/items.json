@@ -119,59 +119,6 @@
        "ccss": [
         "4.NBT.B.4"
        ],
-       "prompt": "Find 6,264 − 1,138. Use the column method.",
-       "form_prompt": "Find 6,264 − 1,138. Use the column method.",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "5,126",
-       "accept": [
-        "5,126",
-        "5126"
-       ],
-       "paper_answer": "5,126",
-       "answer_full": "5,126",
-       "points": 1,
-       "help": "Find 6,264 − 1,138. Use the column method.",
-       "read_aloud": "Find 6,264 − 1,138. Use the column method.",
-       "model_boxes": false,
-       "answer_line": null,
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-g4/w01.html",
-        "cell": "youdo-0"
-       },
-       "source_lesson": {
-        "id": "G4_Mental_strategies",
-        "title": "Mental strategies",
-        "url": "/lessons/g4-mental-strategies/",
-        "slug": "g4-mental-strategies",
-        "week": "Week 1",
-        "problem": "You Do 6",
-        "helper": "vcol"
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "2138": "1138",
-        "6254": "6264",
-        "4116": "5126"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-g4-w01-2",
-       "n": 2,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "4.NBT.B.4"
-       ],
        "prompt": "Find the answers. Jump 100.",
        "form_prompt": "Find the answers. Jump 100. 2,150 + 100 = (a) ___ 2,150 − 100 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -209,6 +156,57 @@
         "4150": "2150",
         "4050": "2050",
         "4250": "2250"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g4-w01-2",
+       "n": 2,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "4.NBT.B.4"
+       ],
+       "prompt": "Find the answers. Jump 100.",
+       "form_prompt": "Find the answers. Jump 100. 4,170 + 100 = (a) ___ 4,170 − 100 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "4,270; 4,070",
+       "accept": [
+        "4,270; 4,070",
+        "4270; 4070",
+        "4,270, 4,070"
+       ],
+       "paper_answer": "4,070",
+       "answer_full": "4,270. 4,070.",
+       "points": 1,
+       "help": "Find the answers. Jump 100. What is 4,170 plus 100? What is 4,170 minus 100?",
+       "read_aloud": "Find the answers. Jump 100. What is 4,170 plus 100? What is 4,170 minus 100?",
+       "model_boxes": false,
+       "answer_line": "4,170 + 100 = ___ 4,170 − 100 = ___",
+       "scoring": "auto",
+       "picture": false,
+       "image": null,
+       "picture_ref": null,
+       "source_lesson": {
+        "id": "G4_Mental_strategies",
+        "title": "Mental strategies",
+        "url": "/lessons/g4-mental-strategies/",
+        "slug": "g4-mental-strategies",
+        "week": "Week 1",
+        "problem": "You Do 3",
+        "helper": ""
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "4150": "4170",
+        "4050": "4070",
+        "4250": "4270"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

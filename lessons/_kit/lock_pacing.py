@@ -225,7 +225,7 @@ def T(week, tr):
 
 
 def is_fixed(st):   # a domain exam or the MAP window: never moves, never counted as a lesson
-    return st.get('f') in ('exam', 'map') or re.match(r'domain exam', st.get('n') or '', re.I) is not None
+    return st.get('f') in ('exam', 'map', 'test') or re.match(r'domain exam', st.get('n') or '', re.I) is not None
 
 
 def key(st):

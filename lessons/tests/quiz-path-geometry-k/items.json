@@ -776,22 +776,22 @@
        "ccss": [
         "K.G.B.5"
        ],
-       "prompt": "Draw over the dashed lines. Count the sides.",
-       "form_prompt": "Draw over the dashed lines. Count the sides. ___ sides",
-       "form": "as on paper",
-       "kind": "text",
+       "prompt": "Draw a triangle. Use the dots.",
+       "form_prompt": "Draw a triangle. Use the dots. (Teacher: check the paper copy. Type 1 if right, 0 if not.)",
+       "form": "paper",
+       "kind": "number",
        "choices": [],
-       "answer": "a rectangle · 4",
+       "answer": "1",
        "accept": [
-        "a rectangle · 4"
+        "1"
        ],
-       "paper_answer": "a rectangle",
-       "answer_full": "a rectangle · 4 sides",
+       "paper_answer": "any triangle: 3 straight sides, 3 corners",
+       "answer_full": "any triangle: 3 straight sides, 3 corners",
        "points": 1,
-       "help": "Draw over the dashed lines. Count the sides. How many sides?",
-       "read_aloud": "Draw over the dashed lines. Count the sides. How many sides?",
+       "help": "Draw a triangle. Use the dots.",
+       "read_aloud": "Draw a triangle. Use the dots.",
        "model_boxes": false,
-       "answer_line": "___ sides",
+       "answer_line": null,
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -805,7 +805,7 @@
         "url": "/lessons/k-build-and-draw-shapes/",
         "slug": "k-build-and-draw-shapes",
         "week": "Week 2",
-        "problem": "You Do 4",
+        "problem": "You Do 6",
         "helper": "dotgrid"
        },
        "how": "as in the lesson, no number to change",

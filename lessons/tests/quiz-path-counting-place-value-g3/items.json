@@ -32,7 +32,7 @@
      "key": "quiz-path-counting-place-value-g3/w01-key.pdf",
      "html": "quiz-path-counting-place-value-g3/w01.html",
      "key_html": "quiz-path-counting-place-value-g3/w01-key.html",
-     "pages": 2,
+     "pages": 3,
      "minutes": 12,
      "merged_weeks": [
       2
@@ -109,7 +109,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 2
+      "layout_warn": 6
      },
      "items": [
       {
@@ -219,20 +219,20 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "Partition 486.",
-       "form_prompt": "Partition 486.",
+       "prompt": "Partition 364.",
+       "form_prompt": "Partition 364.",
        "form": "as on paper",
        "kind": "text",
        "choices": [],
-       "answer": "486 = 400 + 80 + 6",
+       "answer": "364 = 300 + 60 + 4",
        "accept": [
-        "486 = 400 + 80 + 6"
+        "364 = 300 + 60 + 4"
        ],
-       "paper_answer": "486 = 400 + 80 + 6",
-       "answer_full": "486 = 400 + 80 + 6",
+       "paper_answer": "364 = 300 + 60 + 4",
+       "answer_full": "364 = 300 + 60 + 4",
        "points": 1,
-       "help": "Partition 486.",
-       "read_aloud": "Partition 486.",
+       "help": "Partition 364.",
+       "read_aloud": "Partition 364.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -248,8 +248,8 @@
         "url": "/lessons/g3-partition-numbers-to-1000/",
         "slug": "g3-partition-numbers-to-1000",
         "week": "Week 1",
-        "problem": "Exit ticket 1",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "base10_hto"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -268,20 +268,20 @@
         "2.NBT.A.1",
         "2.NBT.A.3"
        ],
-       "prompt": "Complete.",
-       "form_prompt": "Complete. How many do you complete? Type the number.",
-       "form": "rephrased",
-       "kind": "number",
+       "prompt": "Write the number shown. Partition it.",
+       "form_prompt": "Write the number shown. Partition it.",
+       "form": "as on paper",
+       "kind": "text",
        "choices": [],
-       "answer": "50",
+       "answer": "216 = 200 + 10 + 6",
        "accept": [
-        "50"
+        "216 = 200 + 10 + 6"
        ],
-       "paper_answer": "50",
-       "answer_full": "50 · 5",
+       "paper_answer": "216 = 200 + 10 + 6",
+       "answer_full": "216 = 200 + 10 + 6",
        "points": 1,
-       "help": "Complete.",
-       "read_aloud": "Complete.",
+       "help": "Write the number shown. Partition it.",
+       "read_aloud": "Write the number shown. Partition it.",
        "model_boxes": false,
        "answer_line": null,
        "scoring": "auto",
@@ -297,8 +297,8 @@
         "url": "/lessons/g3-partition-numbers-to-1000/",
         "slug": "g3-partition-numbers-to-1000",
         "week": "Week 1",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 5",
+        "helper": "pv_counters"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",

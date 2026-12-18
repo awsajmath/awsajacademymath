@@ -27,7 +27,7 @@
   "standard": {
    "name": "Standard pacing",
    "lessons_per_week": 4,
-   "test_week": "W06",
+   "test_week": "W04",
    "lessons": [
     {
      "id": "G4_Numbers_to_10000",
@@ -50,7 +50,7 @@
     {
      "id": "G4_Numbers_to_1000000",
      "title": "Numbers to 1,000,000",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "4.NBT.A.2"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G4_Read_and_write_numbers_to_1000000",
      "title": "Read and write numbers to 1,000,000",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "4.NBT.A.2"
      ],
@@ -96,7 +96,7 @@
     {
      "id": "G4_Number_line_to_1000000",
      "title": "Number line to 1,000,000",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "4.NBT.A.2"
      ],
@@ -105,7 +105,7 @@
     {
      "id": "G4_Compare_and_order_numbers_to_100000",
      "title": "Compare and order numbers to 100,000",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "4.NBT.A.2"
      ],
@@ -141,7 +141,7 @@
     {
      "id": "G4_Round_within_1000000",
      "title": "Round within 1,000,000",
-     "week": "W03",
+     "week": "W04",
      "codes": [
       "4.NBT.A.3"
      ],
@@ -150,7 +150,7 @@
     {
      "id": "G4_Place_value_10_times_and_one_tenth",
      "title": "Place value: 10 times and one tenth of a digit's value",
-     "week": "W05",
+     "week": "W04",
      "codes": [
       "4.NBT.A.1",
       "5.NBT.A.1"
@@ -160,7 +160,7 @@
     {
      "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
      "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
-     "week": "W06",
+     "week": "W04",
      "codes": [
       "4.NBT.A.1",
       "4.NBT.B.5",
@@ -195,13 +195,13 @@
       "level": "WARN",
       "where": "G4.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Numbers to 1,000,000\" (G4_Numbers_to_1000000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Numbers to 1,000,000\" (G4_Numbers_to_1000000, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Read and write numbers to 1,000,000\" (G4_Read_and_write_numbers_to_1000000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Read and write numbers to 1,000,000\" (G4_Read_and_write_numbers_to_1000000, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -225,13 +225,13 @@
       "level": "WARN",
       "where": "G4.NBT.1 Standard",
       "rule": "sampled",
-      "msg": "\"Place value: 10 times and one tenth of a digit's value\" (G4_Place_value_10_times_and_one_tenth, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Place value: 10 times and one tenth of a digit's value\" (G4_Place_value_10_times_and_one_tenth, W04) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-place-value/standard-pre.pdf",
      "key": "g4-place-value/standard-pre-key.pdf",
      "pages": 6,
@@ -357,7 +357,7 @@
         "id": "G4_Number_line_to_1000000",
         "title": "Number line to 1,000,000",
         "url": "/lessons/g4-number-line-to-1000000/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 2",
         "helper": "nl"
        },
@@ -397,7 +397,7 @@
         "id": "G4_Compare_and_order_numbers_to_100000",
         "title": "Compare and order numbers to 100,000",
         "url": "/lessons/g4-compare-and-order-numbers-to-100000/",
-        "week": "W02",
+        "week": "W03",
         "problem": "You Do 5",
         "helper": ""
        },
@@ -527,7 +527,7 @@
         "id": "G4_Round_within_1000000",
         "title": "Round within 1,000,000",
         "url": "/lessons/g4-round-within-1000000/",
-        "week": "W03",
+        "week": "W04",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -570,7 +570,7 @@
         "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
         "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
-        "week": "W06",
+        "week": "W04",
         "problem": "You Do 1",
         "helper": "counters"
        },
@@ -582,7 +582,7 @@
      "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 16"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-place-value/standard-post.pdf",
      "key": "g4-place-value/standard-post-key.pdf",
      "pages": 3,
@@ -708,7 +708,7 @@
         "id": "G4_Number_line_to_1000000",
         "title": "Number line to 1,000,000",
         "url": "/lessons/g4-number-line-to-1000000/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 2",
         "helper": "nl"
        },
@@ -748,7 +748,7 @@
         "id": "G4_Compare_and_order_numbers_to_100000",
         "title": "Compare and order numbers to 100,000",
         "url": "/lessons/g4-compare-and-order-numbers-to-100000/",
-        "week": "W02",
+        "week": "W03",
         "problem": "You Do 5",
         "helper": ""
        },
@@ -878,7 +878,7 @@
         "id": "G4_Round_within_1000000",
         "title": "Round within 1,000,000",
         "url": "/lessons/g4-round-within-1000000/",
-        "week": "W03",
+        "week": "W04",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -922,7 +922,7 @@
         "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
         "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
-        "week": "W06",
+        "week": "W04",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -936,7 +936,7 @@
   "priority": {
    "name": "Priority pacing",
    "lessons_per_week": 3,
-   "test_week": "W06",
+   "test_week": "W05",
    "lessons": [
     {
      "id": "G4_Numbers_to_10000",
@@ -950,7 +950,7 @@
     {
      "id": "G4_Numbers_to_100000",
      "title": "Numbers to 100,000",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "4.NBT.A.2"
      ],
@@ -959,7 +959,7 @@
     {
      "id": "G4_Numbers_to_1000000",
      "title": "Numbers to 1,000,000",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "4.NBT.A.2"
      ],
@@ -968,7 +968,7 @@
     {
      "id": "G4_Read_and_write_numbers_to_1000000",
      "title": "Read and write numbers to 1,000,000",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "4.NBT.A.2"
      ],
@@ -996,7 +996,7 @@
     {
      "id": "G4_Partition_numbers_to_1000000",
      "title": "Partition numbers to 1,000,000",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "4.NBT.A.2"
      ],
@@ -1005,7 +1005,7 @@
     {
      "id": "G4_Number_line_to_1000000",
      "title": "Number line to 1,000,000",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "4.NBT.A.2"
      ],
@@ -1032,7 +1032,7 @@
     {
      "id": "G4_Round_to_nearest_10_100_or_1000",
      "title": "Round to the nearest 10, 100 or 1,000",
-     "week": "W03",
+     "week": "W04",
      "codes": [
       "4.NBT.A.3"
      ],
@@ -1041,7 +1041,7 @@
     {
      "id": "G4_Round_within_100000",
      "title": "Round within 100,000",
-     "week": "W03",
+     "week": "W04",
      "codes": [
       "4.NBT.A.3"
      ],
@@ -1050,7 +1050,7 @@
     {
      "id": "G4_Round_within_1000000",
      "title": "Round within 1,000,000",
-     "week": "W03",
+     "week": "W04",
      "codes": [
       "4.NBT.A.3"
      ],
@@ -1059,7 +1059,7 @@
     {
      "id": "G4_Place_value_10_times_and_one_tenth",
      "title": "Place value: 10 times and one tenth of a digit's value",
-     "week": "W05",
+     "week": "W04",
      "codes": [
       "4.NBT.A.1",
       "5.NBT.A.1"
@@ -1069,7 +1069,7 @@
     {
      "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
      "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
-     "week": "W06",
+     "week": "W05",
      "codes": [
       "4.NBT.A.1",
       "4.NBT.B.5",
@@ -1098,19 +1098,19 @@
       "level": "WARN",
       "where": "G4.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Numbers to 100,000\" (G4_Numbers_to_100000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Numbers to 100,000\" (G4_Numbers_to_100000, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Numbers to 1,000,000\" (G4_Numbers_to_1000000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Numbers to 1,000,000\" (G4_Numbers_to_1000000, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Read and write numbers to 1,000,000\" (G4_Read_and_write_numbers_to_1000000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Read and write numbers to 1,000,000\" (G4_Read_and_write_numbers_to_1000000, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -1122,25 +1122,25 @@
       "level": "WARN",
       "where": "G4.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Partition numbers to 1,000,000\" (G4_Partition_numbers_to_1000000, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Partition numbers to 1,000,000\" (G4_Partition_numbers_to_1000000, W03) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Round within 100,000\" (G4_Round_within_100000, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Round within 100,000\" (G4_Round_within_100000, W04) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Priority",
       "rule": "sampled",
-      "msg": "\"Place value: 10 times and one tenth of a digit's value\" (G4_Place_value_10_times_and_one_tenth, W05) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Place value: 10 times and one tenth of a digit's value\" (G4_Place_value_10_times_and_one_tenth, W04) has no item: the 8-minute test samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-place-value/priority-pre.pdf",
      "key": "g4-place-value/priority-pre-key.pdf",
      "pages": 6,
@@ -1266,7 +1266,7 @@
         "id": "G4_Number_line_to_1000000",
         "title": "Number line to 1,000,000",
         "url": "/lessons/g4-number-line-to-1000000/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 2",
         "helper": "nl"
        },
@@ -1393,7 +1393,7 @@
         "id": "G4_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
-        "week": "W03",
+        "week": "W04",
         "problem": "You Do 2",
         "helper": "rline"
        },
@@ -1436,7 +1436,7 @@
         "id": "G4_Round_within_1000000",
         "title": "Round within 1,000,000",
         "url": "/lessons/g4-round-within-1000000/",
-        "week": "W03",
+        "week": "W04",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1479,7 +1479,7 @@
         "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
         "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
-        "week": "W06",
+        "week": "W05",
         "problem": "You Do 1",
         "helper": "counters"
        },
@@ -1491,7 +1491,7 @@
      "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 16"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-place-value/priority-post.pdf",
      "key": "g4-place-value/priority-post-key.pdf",
      "pages": 3,
@@ -1617,7 +1617,7 @@
         "id": "G4_Number_line_to_1000000",
         "title": "Number line to 1,000,000",
         "url": "/lessons/g4-number-line-to-1000000/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 2",
         "helper": "nl"
        },
@@ -1744,7 +1744,7 @@
         "id": "G4_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
-        "week": "W03",
+        "week": "W04",
         "problem": "You Do 2",
         "helper": "rline"
        },
@@ -1787,7 +1787,7 @@
         "id": "G4_Round_within_1000000",
         "title": "Round within 1,000,000",
         "url": "/lessons/g4-round-within-1000000/",
-        "week": "W03",
+        "week": "W04",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -1831,7 +1831,7 @@
         "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
         "title": "Multiply and divide multiples of 10 using basic facts (e.g., 90 x 50, 300 ÷ 30)",
         "url": "/lessons/g4-multiply-and-divide-multiples-of-10-using-basic-facts-e-g-90-x-50-300-30/",
-        "week": "W06",
+        "week": "W05",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -1850,7 +1850,7 @@
     {
      "id": "G4_Numbers_to_10000",
      "title": "Numbers to 10,000",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "4.NBT.A.2"
      ],
@@ -1859,7 +1859,7 @@
     {
      "id": "G4_Numbers_to_100000",
      "title": "Numbers to 100,000",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "4.NBT.A.2"
      ],
@@ -1868,7 +1868,7 @@
     {
      "id": "G4_Numbers_to_1000000",
      "title": "Numbers to 1,000,000",
-     "week": "W01",
+     "week": "W02",
      "codes": [
       "4.NBT.A.2"
      ],
@@ -1877,7 +1877,7 @@
     {
      "id": "G4_Powers_of_10",
      "title": "Powers of 10",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "4.NBT.A.1",
       "5.NBT.A.2"
@@ -1887,7 +1887,7 @@
     {
      "id": "G4_10_100_1000_10000_100000_more_or_less",
      "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "4.NBT.A.1"
      ],
@@ -1896,7 +1896,7 @@
     {
      "id": "G4_Partition_numbers_to_1000000",
      "title": "Partition numbers to 1,000,000",
-     "week": "W02",
+     "week": "W03",
      "codes": [
       "4.NBT.A.2"
      ],
@@ -1905,7 +1905,7 @@
     {
      "id": "G4_Number_line_to_1000000",
      "title": "Number line to 1,000,000",
-     "week": "W02",
+     "week": "W04",
      "codes": [
       "4.NBT.A.2"
      ],
@@ -1914,7 +1914,7 @@
     {
      "id": "G4_Compare_and_order_numbers_to_100000",
      "title": "Compare and order numbers to 100,000",
-     "week": "W02",
+     "week": "W04",
      "codes": [
       "4.NBT.A.2"
      ],
@@ -1923,29 +1923,11 @@
     {
      "id": "G4_Compare_and_order_numbers_to_1000000",
      "title": "Compare and order numbers to 1,000,000",
-     "week": "W03",
+     "week": "W05",
      "codes": [
       "4.NBT.A.2"
      ],
      "tested": false
-    },
-    {
-     "id": "G4_Round_to_nearest_10_100_or_1000",
-     "title": "Round to the nearest 10, 100 or 1,000",
-     "week": "W03",
-     "codes": [
-      "4.NBT.A.3"
-     ],
-     "tested": true
-    },
-    {
-     "id": "G4_Round_within_1000000",
-     "title": "Round within 1,000,000",
-     "week": "W03",
-     "codes": [
-      "4.NBT.A.3"
-     ],
-     "tested": true
     },
     {
      "id": "G4_Place_value_10_times_and_one_tenth",
@@ -1956,6 +1938,24 @@
       "5.NBT.A.1"
      ],
      "tested": false
+    },
+    {
+     "id": "G4_Round_to_nearest_10_100_or_1000",
+     "title": "Round to the nearest 10, 100 or 1,000",
+     "week": "W06",
+     "codes": [
+      "4.NBT.A.3"
+     ],
+     "tested": true
+    },
+    {
+     "id": "G4_Round_within_1000000",
+     "title": "Round within 1,000,000",
+     "week": "W06",
+     "codes": [
+      "4.NBT.A.3"
+     ],
+     "tested": true
     },
     {
      "id": "G4_Multiply_divide_multiples_of_10_basic_facts",
@@ -1989,25 +1989,25 @@
       "level": "WARN",
       "where": "G4.NBT.1 Essential",
       "rule": "sampled",
-      "msg": "\"Numbers to 100,000\" (G4_Numbers_to_100000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Numbers to 100,000\" (G4_Numbers_to_100000, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Essential",
       "rule": "sampled",
-      "msg": "\"Numbers to 1,000,000\" (G4_Numbers_to_1000000, W01) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Numbers to 1,000,000\" (G4_Numbers_to_1000000, W02) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Essential",
       "rule": "sampled",
-      "msg": "\"Powers of 10\" (G4_Powers_of_10, W02) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Powers of 10\" (G4_Powers_of_10, W03) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
       "where": "G4.NBT.1 Essential",
       "rule": "sampled",
-      "msg": "\"Compare and order numbers to 1,000,000\" (G4_Compare_and_order_numbers_to_1000000, W03) has no item: the 8-minute test samples the lessons"
+      "msg": "\"Compare and order numbers to 1,000,000\" (G4_Compare_and_order_numbers_to_1000000, W05) has no item: the 8-minute test samples the lessons"
      },
      {
       "level": "WARN",
@@ -2019,7 +2019,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g4-place-value/essential-pre.pdf",
      "key": "g4-place-value/essential-pre-key.pdf",
      "pages": 5,
@@ -2058,7 +2058,7 @@
         "id": "G4_Numbers_to_10000",
         "title": "Numbers to 10,000",
         "url": "/lessons/g4-numbers-to-10000/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -2102,7 +2102,7 @@
         "id": "G4_10_100_1000_10000_100000_more_or_less",
         "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
         "url": "/lessons/g4-10-100-1000-10000-100000-more-or-less/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2145,7 +2145,7 @@
         "id": "G4_Partition_numbers_to_1000000",
         "title": "Partition numbers to 1,000,000",
         "url": "/lessons/g4-partition-numbers-to-1000000/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -2189,7 +2189,7 @@
         "id": "G4_Number_line_to_1000000",
         "title": "Number line to 1,000,000",
         "url": "/lessons/g4-number-line-to-1000000/",
-        "week": "W02",
+        "week": "W04",
         "problem": "Exit ticket 2",
         "helper": "nl"
        },
@@ -2229,7 +2229,7 @@
         "id": "G4_Compare_and_order_numbers_to_100000",
         "title": "Compare and order numbers to 100,000",
         "url": "/lessons/g4-compare-and-order-numbers-to-100000/",
-        "week": "W02",
+        "week": "W04",
         "problem": "You Do 5",
         "helper": ""
        },
@@ -2272,7 +2272,7 @@
         "id": "G4_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
-        "week": "W03",
+        "week": "W06",
         "problem": "You Do 2",
         "helper": "rline"
        },
@@ -2315,7 +2315,7 @@
         "id": "G4_Round_within_1000000",
         "title": "Round within 1,000,000",
         "url": "/lessons/g4-round-within-1000000/",
-        "week": "W03",
+        "week": "W06",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -2370,7 +2370,7 @@
      "paper_numbers": "Part 1: 1 to 8; Part 2 (these items): 9 to 16"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g4-place-value/essential-post.pdf",
      "key": "g4-place-value/essential-post-key.pdf",
      "pages": 3,
@@ -2409,7 +2409,7 @@
         "id": "G4_Numbers_to_10000",
         "title": "Numbers to 10,000",
         "url": "/lessons/g4-numbers-to-10000/",
-        "week": "W01",
+        "week": "W02",
         "problem": "You Do 4",
         "helper": ""
        },
@@ -2453,7 +2453,7 @@
         "id": "G4_10_100_1000_10000_100000_more_or_less",
         "title": "10 / 100 / 1,000 / 10,000 / 100,000 more or less",
         "url": "/lessons/g4-10-100-1000-10000-100000-more-or-less/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 1",
         "helper": ""
        },
@@ -2496,7 +2496,7 @@
         "id": "G4_Partition_numbers_to_1000000",
         "title": "Partition numbers to 1,000,000",
         "url": "/lessons/g4-partition-numbers-to-1000000/",
-        "week": "W02",
+        "week": "W03",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -2540,7 +2540,7 @@
         "id": "G4_Number_line_to_1000000",
         "title": "Number line to 1,000,000",
         "url": "/lessons/g4-number-line-to-1000000/",
-        "week": "W02",
+        "week": "W04",
         "problem": "Exit ticket 2",
         "helper": "nl"
        },
@@ -2580,7 +2580,7 @@
         "id": "G4_Compare_and_order_numbers_to_100000",
         "title": "Compare and order numbers to 100,000",
         "url": "/lessons/g4-compare-and-order-numbers-to-100000/",
-        "week": "W02",
+        "week": "W04",
         "problem": "You Do 5",
         "helper": ""
        },
@@ -2623,7 +2623,7 @@
         "id": "G4_Round_to_nearest_10_100_or_1000",
         "title": "Round to the nearest 10, 100 or 1,000",
         "url": "/lessons/g4-round-to-the-nearest-10-100-or-1000/",
-        "week": "W03",
+        "week": "W06",
         "problem": "You Do 2",
         "helper": "rline"
        },
@@ -2666,7 +2666,7 @@
         "id": "G4_Round_within_1000000",
         "title": "Round within 1,000,000",
         "url": "/lessons/g4-round-within-1000000/",
-        "week": "W03",
+        "week": "W06",
         "problem": "Exit ticket 2",
         "helper": ""
        },

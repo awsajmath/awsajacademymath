@@ -31,7 +31,7 @@
     {
      "id": "G4_Multiples",
      "title": "Multiples",
-     "week": "W28",
+     "week": "W33",
      "codes": [
       "4.OA.B.4"
      ],
@@ -45,7 +45,7 @@
     {
      "id": "G4_Factors",
      "title": "Factors",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "4.OA.B.4"
      ],
@@ -59,7 +59,7 @@
     {
      "id": "G4_Prime_numbers",
      "title": "Prime numbers",
-     "week": "W29",
+     "week": "W33",
      "codes": [
       "4.OA.B.4"
      ],
@@ -73,7 +73,7 @@
     {
      "id": "G4_Multiples_of_10_100_and_1000",
      "title": "Multiples of 10, 100 and 1,000",
-     "week": "W29",
+     "week": "W34",
      "codes": [
       "4.OA.B.4"
      ],
@@ -84,9 +84,23 @@
      ]
     },
     {
+     "id": "G4_Solve_problems_with_multiplication",
+     "title": "Solve problems with multiplication",
+     "week": "W34",
+     "codes": [
+      "4.OA.A.3"
+     ],
+     "tested": false,
+     "pacings": [
+      "S",
+      "P",
+      "E"
+     ]
+    },
+    {
      "id": "G4_Multiplicative_comparison_times_as_many",
      "title": "Multiplicative comparison: times as many",
-     "week": "W29",
+     "week": "W34",
      "codes": [
       "4.OA.A.1"
      ],
@@ -100,7 +114,7 @@
     {
      "id": "G4_Multiplicative_comparison_word_problems",
      "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
-     "week": "W30",
+     "week": "W34",
      "codes": [
       "4.OA.A.2"
      ],
@@ -112,35 +126,9 @@
      ]
     },
     {
-     "id": "G4_Solve_problems_with_multiplication",
-     "title": "Solve problems with multiplication",
-     "week": "W30",
-     "codes": [
-      "4.OA.A.3"
-     ],
-     "tested": false,
-     "pacings": [
-      "S",
-      "P",
-      "E"
-     ]
-    },
-    {
-     "id": "G4_Find_missing_numbers",
-     "title": "Find missing numbers",
-     "week": "W30",
-     "codes": [
-      "4.OA.A.3"
-     ],
-     "tested": true,
-     "pacings": [
-      "S"
-     ]
-    },
-    {
      "id": "G4_Solve_problems_mult_and_div",
      "title": "Solve problems with multiplication and division",
-     "week": "W30",
+     "week": "W34",
      "codes": [
       "4.OA.A.2",
       "4.OA.A.3"
@@ -153,9 +141,21 @@
      ]
     },
     {
+     "id": "G4_Find_missing_numbers",
+     "title": "Find missing numbers",
+     "week": "W34",
+     "codes": [
+      "4.OA.A.3"
+     ],
+     "tested": true,
+     "pacings": [
+      "S"
+     ]
+    },
+    {
      "id": "G4_Read_and_interpret_tables",
      "title": "Read and interpret tables",
-     "week": "W31",
+     "week": "W35",
      "codes": [
       "4.OA.A.3"
      ],
@@ -169,7 +169,7 @@
     {
      "id": "G4_Two_way_tables",
      "title": "Two-way tables",
-     "week": "W31",
+     "week": "W35",
      "codes": [
       "4.OA.A.3"
      ],
@@ -181,7 +181,7 @@
     {
      "id": "G4_Extend_growing_shape_patterns",
      "title": "Extend growing shape patterns",
-     "week": "W31",
+     "week": "W36",
      "codes": [
       "4.OA.C.5"
      ],
@@ -195,7 +195,7 @@
     {
      "id": "G4_Find_emergent_features",
      "title": "Find emergent features (e.g., units digit cycle)",
-     "week": "W31",
+     "week": "W36",
      "codes": [
       "4.OA.C.5"
      ],
@@ -209,7 +209,7 @@
     {
      "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
      "title": "Follow a given rule to extend a number pattern",
-     "week": "W31",
+     "week": "W36",
      "codes": [
       "4.OA.C.5"
      ],
@@ -223,7 +223,7 @@
     {
      "id": "G4_Divide_and_interpret_the_remainder",
      "title": "Multi-step word problems: divide and interpret the remainder",
-     "week": "W32",
+     "week": "W36",
      "codes": [
       "4.OA.A.3",
       "5.NBT.B.6"
@@ -254,13 +254,13 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.OA Domain pre 6",
+      "where": "DOMAIN.G4.OA Domain pre 5",
       "rule": "numbers",
       "msg": "no number to change: You Do 1 of G4_Solve_problems_mult_and_div as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.OA Domain pre 7",
+      "where": "DOMAIN.G4.OA Domain pre 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 2 of G4_Solve_problems_mult_and_div as the lesson has it"
      },
@@ -290,13 +290,13 @@
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.OA Domain post 6",
+      "where": "DOMAIN.G4.OA Domain post 5",
       "rule": "numbers",
       "msg": "no number to change: Exit ticket 2 of G4_Solve_problems_mult_and_div as the lesson has it"
      },
      {
       "level": "WARN",
-      "where": "DOMAIN.G4.OA Domain post 7",
+      "where": "DOMAIN.G4.OA Domain post 6",
       "rule": "numbers",
       "msg": "no number to change: You Do 3 of G4_Solve_problems_mult_and_div as the lesson has it"
      },
@@ -316,43 +316,43 @@
       "level": "WARN",
       "where": "DOMAIN.G4.OA Domain",
       "rule": "sampled",
-      "msg": "\"Multiples\" (G4_Multiples, W28) has no problem that makes an assessment item"
+      "msg": "\"Multiples\" (G4_Multiples, W33) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G4.OA Domain",
       "rule": "sampled",
-      "msg": "\"Multiples of 10, 100 and 1,000\" (G4_Multiples_of_10_100_and_1000, W29) has no item: the exam samples the lessons"
+      "msg": "\"Multiples of 10, 100 and 1,000\" (G4_Multiples_of_10_100_and_1000, W34) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G4.OA Domain",
       "rule": "sampled",
-      "msg": "\"Solve problems with multiplication\" (G4_Solve_problems_with_multiplication, W30) has no item: the exam samples the lessons"
+      "msg": "\"Solve problems with multiplication\" (G4_Solve_problems_with_multiplication, W34) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G4.OA Domain",
       "rule": "sampled",
-      "msg": "\"Read and interpret tables\" (G4_Read_and_interpret_tables, W31) has no problem that makes an assessment item"
+      "msg": "\"Read and interpret tables\" (G4_Read_and_interpret_tables, W35) has no problem that makes an assessment item"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G4.OA Domain",
       "rule": "sampled",
-      "msg": "\"Two-way tables\" (G4_Two_way_tables, W31) has no item: the exam samples the lessons"
+      "msg": "\"Two-way tables\" (G4_Two_way_tables, W35) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
       "where": "DOMAIN.G4.OA Domain",
       "rule": "sampled",
-      "msg": "\"Extend growing shape patterns\" (G4_Extend_growing_shape_patterns, W31) has no item: the exam samples the lessons"
+      "msg": "\"Extend growing shape patterns\" (G4_Extend_growing_shape_patterns, W36) has no item: the exam samples the lessons"
      }
     ]
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "domain-g4-oa/domain-pre.pdf",
      "key": "domain-g4-oa/domain-pre-key.pdf",
      "pages": 3,
@@ -390,7 +390,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 1",
         "helper": "arrays",
         "slug": "g4-factors"
@@ -405,7 +405,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
         }
        ]
       },
@@ -441,7 +441,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "col",
         "slug": "g4-prime-numbers"
@@ -456,7 +456,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
         }
        ]
       },
@@ -492,7 +492,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": "",
         "slug": "g4-multiplicative-comparison-times-as-many"
@@ -511,7 +511,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
         }
        ]
       },
@@ -547,7 +547,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "U",
         "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier"
@@ -566,66 +566,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
         }
        ]
       },
       {
        "id": "DOMAIN_G4_OA-domain-pre-5",
        "n": 5,
-       "ccss": [
-        "4.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "4.OA.A.3",
-       "prompt": "4,342 − 666 = 4,542 − □",
-       "form_prompt": "4,342 − 666 = 4,542 − □ The missing number is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "866",
-       "accept": [
-        "866"
-       ],
-       "paper_answer": "866",
-       "answer_full": "866",
-       "points": 1,
-       "help": "Say: \"4,342 − 666 = 4,542 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"4,342 − 666 = 4,542 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The missing number is ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g4-oa/img/DOMAIN_G4_OA-domain-pre-5.png",
-       "source_lesson": {
-        "id": "G4_Find_missing_numbers",
-        "title": "Find missing numbers",
-        "url": "/lessons/g4-find-missing-numbers/",
-        "week": "W30",
-        "problem": "You Do 5",
-        "helper": "SUB",
-        "slug": "g4-find-missing-numbers"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "676": "666",
-        "2342": "4342",
-        "2542": "4542",
-        "876": "866"
-       },
-       "pacings": [
-        "S"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W28-W32"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G4_OA-domain-pre-6",
-       "n": 6,
        "ccss": [
         "4.OA.A.2",
         "4.OA.A.3"
@@ -651,12 +598,12 @@
        "answer_line": "24 × 7 = ___ Answer: ___ eggs",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-oa/img/DOMAIN_G4_OA-domain-pre-6.png",
+       "image": "/lessons/tests/domain-g4-oa/img/DOMAIN_G4_OA-domain-pre-5.png",
        "source_lesson": {
         "id": "G4_Solve_problems_mult_and_div",
         "title": "Solve problems with multiplication and division",
         "url": "/lessons/g4-solve-problems-with-multiplication-and-division/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "bar_model",
         "slug": "g4-solve-problems-with-multiplication-and-division"
@@ -671,13 +618,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
         }
        ]
       },
       {
-       "id": "DOMAIN_G4_OA-domain-pre-7",
-       "n": 7,
+       "id": "DOMAIN_G4_OA-domain-pre-6",
+       "n": 6,
        "ccss": [
         "4.OA.A.2",
         "4.OA.A.3"
@@ -703,12 +650,12 @@
        "answer_line": "96 ÷ 4 = ___ Answer: ___ stickers",
        "scoring": "auto",
        "picture": true,
-       "image": "/lessons/tests/domain-g4-oa/img/DOMAIN_G4_OA-domain-pre-7.png",
+       "image": "/lessons/tests/domain-g4-oa/img/DOMAIN_G4_OA-domain-pre-6.png",
        "source_lesson": {
         "id": "G4_Solve_problems_mult_and_div",
         "title": "Solve problems with multiplication and division",
         "url": "/lessons/g4-solve-problems-with-multiplication-and-division/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 2",
         "helper": "bar_model",
         "slug": "g4-solve-problems-with-multiplication-and-division"
@@ -723,7 +670,60 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_OA-domain-pre-7",
+       "n": 7,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "4,342 − 666 = 4,542 − □",
+       "form_prompt": "4,342 − 666 = 4,542 − □ The missing number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "866",
+       "accept": [
+        "866"
+       ],
+       "paper_answer": "866",
+       "answer_full": "866",
+       "points": 1,
+       "help": "Say: \"4,342 − 666 = 4,542 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"4,342 − 666 = 4,542 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The missing number is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-oa/img/DOMAIN_G4_OA-domain-pre-7.png",
+       "source_lesson": {
+        "id": "G4_Find_missing_numbers",
+        "title": "Find missing numbers",
+        "url": "/lessons/g4-find-missing-numbers/",
+        "week": "W34",
+        "problem": "You Do 5",
+        "helper": "SUB",
+        "slug": "g4-find-missing-numbers"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "676": "666",
+        "2342": "4342",
+        "2542": "4542",
+        "876": "866"
+       },
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W33-W37"
         }
        ]
       },
@@ -762,7 +762,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W31",
+        "week": "W36",
         "problem": "You Do 1",
         "helper": "two",
         "slug": "g4-find-emergent-features-e-g-units-digit-cycle"
@@ -777,7 +777,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
         }
        ]
       },
@@ -812,7 +812,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W31",
+        "week": "W36",
         "problem": "Exit ticket 2",
         "helper": "T",
         "slug": "g4-follow-a-given-rule-to-extend-a-number-pattern"
@@ -833,7 +833,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
         }
        ]
       },
@@ -868,7 +868,7 @@
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
-        "week": "W32",
+        "week": "W36",
         "problem": "You Do 1",
         "helper": "groups",
         "slug": "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
@@ -883,15 +883,15 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
         }
        ]
       }
      ],
-     "week": "W28"
+     "week": "W37"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "domain-g4-oa/domain-post.pdf",
      "key": "domain-g4-oa/domain-post-key.pdf",
      "pages": 3,
@@ -928,7 +928,7 @@
         "id": "G4_Factors",
         "title": "Factors",
         "url": "/lessons/g4-factors/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 2",
         "helper": "factor_bug",
         "slug": "g4-factors"
@@ -943,7 +943,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
         }
        ]
       },
@@ -978,7 +978,7 @@
         "id": "G4_Prime_numbers",
         "title": "Prime numbers",
         "url": "/lessons/g4-prime-numbers/",
-        "week": "W29",
+        "week": "W33",
         "problem": "You Do 5",
         "helper": "col",
         "slug": "g4-prime-numbers"
@@ -993,7 +993,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
         }
        ]
       },
@@ -1029,7 +1029,7 @@
         "id": "G4_Multiplicative_comparison_times_as_many",
         "title": "Multiplicative comparison: times as many",
         "url": "/lessons/g4-multiplicative-comparison-times-as-many/",
-        "week": "W29",
+        "week": "W34",
         "problem": "You Do 4",
         "helper": "",
         "slug": "g4-multiplicative-comparison-times-as-many"
@@ -1048,7 +1048,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
         }
        ]
       },
@@ -1084,7 +1084,7 @@
         "id": "G4_Multiplicative_comparison_word_problems",
         "title": "Multiplicative comparison word problems: how many times as many? (unknown multiplier)",
         "url": "/lessons/g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 1",
         "helper": "U",
         "slug": "g4-multiplicative-comparison-word-problems-how-many-times-as-many-unknown-multiplier"
@@ -1103,66 +1103,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
         }
        ]
       },
       {
        "id": "DOMAIN_G4_OA-domain-post-5",
        "n": 5,
-       "ccss": [
-        "4.OA.A.3"
-       ],
-       "review": false,
-       "ccss_label": "4.OA.A.3",
-       "prompt": "2,322 − 696 = 2,522 − □",
-       "form_prompt": "2,322 − 696 = 2,522 − □ The missing number is ___",
-       "form": "as on paper",
-       "kind": "number",
-       "choices": [],
-       "answer": "896",
-       "accept": [
-        "896"
-       ],
-       "paper_answer": "896",
-       "answer_full": "896",
-       "points": 1,
-       "help": "Say: \"2,322 − 696 = 2,522 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "read_aloud": "Say: \"2,322 − 696 = 2,522 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
-       "model_boxes": false,
-       "answer_line": "The missing number is ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": "/lessons/tests/domain-g4-oa/img/DOMAIN_G4_OA-domain-post-5.png",
-       "source_lesson": {
-        "id": "G4_Find_missing_numbers",
-        "title": "Find missing numbers",
-        "url": "/lessons/g4-find-missing-numbers/",
-        "week": "W30",
-        "problem": "You Do 5",
-        "helper": "SUB",
-        "slug": "g4-find-missing-numbers"
-       },
-       "how": "numbers changed",
-       "numbers_changed": {
-        "676": "696",
-        "2342": "2322",
-        "2542": "2522",
-        "876": "896"
-       },
-       "pacings": [
-        "S"
-       ],
-       "blocks": [
-        {
-         "id": "2",
-         "weeks": "W28-W32"
-        }
-       ]
-      },
-      {
-       "id": "DOMAIN_G4_OA-domain-post-6",
-       "n": 6,
        "ccss": [
         "4.OA.A.2",
         "4.OA.A.3"
@@ -1187,12 +1134,12 @@
        "answer_line": "6 × 24 = n, n = ___ n ÷ 3 = ___ stickers",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g4-oa/img/DOMAIN_G4_OA-domain-post-6.png",
+       "image": "/lessons/tests/domain-g4-oa/img/DOMAIN_G4_OA-domain-post-5.png",
        "source_lesson": {
         "id": "G4_Solve_problems_mult_and_div",
         "title": "Solve problems with multiplication and division",
         "url": "/lessons/g4-solve-problems-with-multiplication-and-division/",
-        "week": "W30",
+        "week": "W34",
         "problem": "Exit ticket 2",
         "helper": "",
         "slug": "g4-solve-problems-with-multiplication-and-division"
@@ -1207,13 +1154,13 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
         }
        ]
       },
       {
-       "id": "DOMAIN_G4_OA-domain-post-7",
-       "n": 7,
+       "id": "DOMAIN_G4_OA-domain-post-6",
+       "n": 6,
        "ccss": [
         "4.OA.A.2",
         "4.OA.A.3"
@@ -1238,12 +1185,12 @@
        "answer_line": "47 ÷ 5 = ___ Answer: ___ full bags",
        "scoring": "auto",
        "picture": false,
-       "image": "/lessons/tests/domain-g4-oa/img/DOMAIN_G4_OA-domain-post-7.png",
+       "image": "/lessons/tests/domain-g4-oa/img/DOMAIN_G4_OA-domain-post-6.png",
        "source_lesson": {
         "id": "G4_Solve_problems_mult_and_div",
         "title": "Solve problems with multiplication and division",
         "url": "/lessons/g4-solve-problems-with-multiplication-and-division/",
-        "week": "W30",
+        "week": "W34",
         "problem": "You Do 3",
         "helper": "",
         "slug": "g4-solve-problems-with-multiplication-and-division"
@@ -1258,7 +1205,60 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
+        }
+       ]
+      },
+      {
+       "id": "DOMAIN_G4_OA-domain-post-7",
+       "n": 7,
+       "ccss": [
+        "4.OA.A.3"
+       ],
+       "review": false,
+       "ccss_label": "4.OA.A.3",
+       "prompt": "2,322 − 696 = 2,522 − □",
+       "form_prompt": "2,322 − 696 = 2,522 − □ The missing number is ___",
+       "form": "as on paper",
+       "kind": "number",
+       "choices": [],
+       "answer": "896",
+       "accept": [
+        "896"
+       ],
+       "paper_answer": "896",
+       "answer_full": "896",
+       "points": 1,
+       "help": "Say: \"2,322 − 696 = 2,522 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "read_aloud": "Say: \"2,322 − 696 = 2,522 − □\" Point to the picture. Read the answer line: \"The missing number is blank\". Do not read out numbers that are only in the picture.",
+       "model_boxes": false,
+       "answer_line": "The missing number is ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": "/lessons/tests/domain-g4-oa/img/DOMAIN_G4_OA-domain-post-7.png",
+       "source_lesson": {
+        "id": "G4_Find_missing_numbers",
+        "title": "Find missing numbers",
+        "url": "/lessons/g4-find-missing-numbers/",
+        "week": "W34",
+        "problem": "You Do 5",
+        "helper": "SUB",
+        "slug": "g4-find-missing-numbers"
+       },
+       "how": "numbers changed",
+       "numbers_changed": {
+        "676": "696",
+        "2342": "2322",
+        "2542": "2522",
+        "876": "896"
+       },
+       "pacings": [
+        "S"
+       ],
+       "blocks": [
+        {
+         "id": "2",
+         "weeks": "W33-W37"
         }
        ]
       },
@@ -1297,7 +1297,7 @@
         "id": "G4_Find_emergent_features",
         "title": "Find emergent features (e.g., units digit cycle)",
         "url": "/lessons/g4-find-emergent-features-e-g-units-digit-cycle/",
-        "week": "W31",
+        "week": "W36",
         "problem": "You Do 4",
         "helper": "two",
         "slug": "g4-find-emergent-features-e-g-units-digit-cycle"
@@ -1312,7 +1312,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
         }
        ]
       },
@@ -1347,7 +1347,7 @@
         "id": "G4_Follow_a_given_rule_to_extend_a_number_pattern",
         "title": "Follow a given rule to extend a number pattern",
         "url": "/lessons/g4-follow-a-given-rule-to-extend-a-number-pattern/",
-        "week": "W31",
+        "week": "W36",
         "problem": "Exit ticket 2",
         "helper": "T",
         "slug": "g4-follow-a-given-rule-to-extend-a-number-pattern"
@@ -1368,7 +1368,7 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
         }
        ]
       },
@@ -1403,7 +1403,7 @@
         "id": "G4_Divide_and_interpret_the_remainder",
         "title": "Multi-step word problems: divide and interpret the remainder",
         "url": "/lessons/g4-multi-step-word-problems-divide-and-interpret-the-remainder/",
-        "week": "W32",
+        "week": "W36",
         "problem": "You Do 2",
         "helper": "groups",
         "slug": "g4-multi-step-word-problems-divide-and-interpret-the-remainder"
@@ -1418,12 +1418,12 @@
        "blocks": [
         {
          "id": "2",
-         "weeks": "W28-W32"
+         "weeks": "W33-W37"
         }
        ]
       }
      ],
-     "week": "W32"
+     "week": "W37"
     }
    }
   }
@@ -1434,11 +1434,11 @@
  "blocks": [
   {
    "id": "2",
-   "weeks": "W28-W32"
+   "weeks": "W33-W37"
   }
  ],
- "pre_week": "W28",
- "post_week": "W32",
+ "pre_week": "W33",
+ "post_week": "W37",
  "standards_taught": [
   "4.OA.A.1",
   "4.OA.A.2",

@@ -32,7 +32,7 @@
     {
      "id": "G5_Metric_measures",
      "title": "Metric measures",
-     "week": "W16",
+     "week": "W17",
      "codes": [
       "5.MD.A.1"
      ],
@@ -141,7 +141,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-converting-units/standard-pre.pdf",
      "key": "g5-converting-units/standard-pre-key.pdf",
      "pages": 3,
@@ -183,7 +183,7 @@
         "id": "G5_Metric_measures",
         "title": "Metric measures",
         "url": "/lessons/g5-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 3",
         "helper": "icon"
        },
@@ -221,7 +221,7 @@
         "id": "G5_Metric_measures",
         "title": "Metric measures",
         "url": "/lessons/g5-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 5",
         "helper": ""
        },
@@ -357,7 +357,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-converting-units/standard-post.pdf",
      "key": "g5-converting-units/standard-post-key.pdf",
      "pages": 2,
@@ -396,7 +396,7 @@
         "id": "G5_Metric_measures",
         "title": "Metric measures",
         "url": "/lessons/g5-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -437,7 +437,7 @@
         "id": "G5_Metric_measures",
         "title": "Metric measures",
         "url": "/lessons/g5-metric-measures/",
-        "week": "W16",
+        "week": "W17",
         "problem": "Exit ticket 2",
         "helper": ""
        },
@@ -599,7 +599,7 @@
     {
      "id": "G5_Calculate_with_metric_measures",
      "title": "Calculate with metric measures",
-     "week": "W17",
+     "week": "W16",
      "codes": [
       "5.MD.A.1"
      ],
@@ -674,7 +674,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-converting-units/priority-pre.pdf",
      "key": "g5-converting-units/priority-pre-key.pdf",
      "pages": 3,
@@ -878,7 +878,7 @@
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
         "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -890,7 +890,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 11"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-converting-units/priority-post.pdf",
      "key": "g5-converting-units/priority-post-key.pdf",
      "pages": 2,
@@ -1094,7 +1094,7 @@
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
         "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -1123,7 +1123,7 @@
     {
      "id": "G5_Calculate_with_metric_measures",
      "title": "Calculate with metric measures",
-     "week": "W17",
+     "week": "W16",
      "codes": [
       "5.MD.A.1"
      ],
@@ -1174,7 +1174,7 @@
    },
    "forms": {
     "pre": {
-     "name": "Pre-assessment",
+     "name": "Version A",
      "paper": "g5-converting-units/essential-pre.pdf",
      "key": "g5-converting-units/essential-pre-key.pdf",
      "pages": 3,
@@ -1297,7 +1297,7 @@
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
         "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 6",
         "helper": ""
        },
@@ -1309,7 +1309,7 @@
      "paper_numbers": "Part 1: 1 to 6; Part 2 (these items): 7 to 9"
     },
     "post": {
-     "name": "Post-assessment",
+     "name": "Version B",
      "paper": "g5-converting-units/essential-post.pdf",
      "key": "g5-converting-units/essential-post-key.pdf",
      "pages": 1,
@@ -1432,7 +1432,7 @@
         "id": "G5_Calculate_with_metric_measures",
         "title": "Calculate with metric measures",
         "url": "/lessons/g5-calculate-with-metric-measures/",
-        "week": "W17",
+        "week": "W16",
         "problem": "You Do 6",
         "helper": ""
        },
