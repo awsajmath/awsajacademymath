@@ -297,5 +297,20 @@
    "10 tenths make 1 whole."
   ],
   "answer": "10 tenths make 1 whole."
+ },
+ "warm-3": {
+  "goal": "We find: how many dots in 3 rows of 6. 3 × 6 = ?",
+  "steps": [
+   "Count the rows: 3. There are 6 in each row.",
+   "Count in 6s, row by row: 6, 12, 18.",
+   "So 3 × 6 = 18."
+  ],
+  "why": "3 rows of 6 make 18.",
+  "say": [
+   "3 rows of 6.",
+   "6, 12, 18.",
+   "3 × 6 = 18."
+  ],
+  "answer": "3 × 6 = 18."
  }
 }

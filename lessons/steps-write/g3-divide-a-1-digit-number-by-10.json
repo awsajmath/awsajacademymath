@@ -329,5 +329,34 @@
    "3 tenths is 0.3."
   ],
   "answer": "3 tenths = 0.3."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 4 = ?",
+  "steps": [
+   "Count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
+   "That is 7 jumps.",
+   "So 7 × 4 = 28."
+  ],
+  "why": "7 jumps of 4 land on 28.",
+  "say": [
+   "Count in 4s, 7 times.",
+   "7 × 4 = 28."
+  ],
+  "answer": "7 × 4 = 28."
+ },
+ "pre-0": {
+  "goal": "We find: 30 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 30: 10, 20, 30.",
+   "Count the jumps: 3.",
+   "So 30 ÷ 10 = 3."
+  ],
+  "why": "3 × 10 = 30.",
+  "say": [
+   "How many 10s in 30?",
+   "10, 20, 30.",
+   "30 ÷ 10 = 3."
+  ],
+  "answer": "30 ÷ 10 = 3."
  }
 }

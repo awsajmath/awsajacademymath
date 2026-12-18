@@ -1,0 +1,17 @@
+{
+ "warm-0": {
+  "goal": "We find: 3 × 7 = ?",
+  "steps": [
+   "Turn it: 3 × 7 = 7 × 3.",
+   "Count in 3s, 7 times: 3, 6, 9, 12, 15, 18, 21.",
+   "That is 7 jumps.",
+   "So 3 × 7 = 21."
+  ],
+  "why": "7 jumps of 3 land on 21.",
+  "say": [
+   "Count in 3s, 7 times.",
+   "3 × 7 = 21."
+  ],
+  "answer": "3 × 7 = 21."
+ }
+}

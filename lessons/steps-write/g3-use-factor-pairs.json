@@ -316,5 +316,64 @@
    "b is 3."
   ],
   "answer": "b = 3."
+ },
+ "warm-0": {
+  "goal": "We find: 4 × 9 = ?",
+  "steps": [
+   "Count in 9s, 4 times: 9, 18, 27, 36.",
+   "That is 4 jumps.",
+   "So 4 × 9 = 36."
+  ],
+  "why": "4 jumps of 9 land on 36.",
+  "say": [
+   "Count in 9s, 4 times.",
+   "9, 18, 27, 36.",
+   "4 × 9 = 36."
+  ],
+  "answer": "4 × 9 = 36."
+ },
+ "pre-2": {
+  "goal": "We find: 9 × 3 = ?",
+  "steps": [
+   "Turn it: 9 × 3 = 3 × 9.",
+   "Count in 9s, 3 times: 9, 18, 27.",
+   "That is 3 jumps.",
+   "So 9 × 3 = 27."
+  ],
+  "why": "3 jumps of 9 land on 27.",
+  "say": [
+   "Count in 9s, 3 times.",
+   "9, 18, 27.",
+   "9 × 3 = 27."
+  ],
+  "answer": "9 × 3 = 27."
+ },
+ "pre-1": {
+  "goal": "We find: the missing number. 7 × 2 = 2 × ?",
+  "steps": [
+   "7 rows of 2 and 2 rows of 7 are the same counters.",
+   "Turn the array: the numbers change places.",
+   "So 7 × 2 = 2 × 7. The missing number is 7."
+  ],
+  "why": "Both make 14.",
+  "say": [
+   "Turn the array.",
+   "7 × 2 = 2 × 7."
+  ],
+  "answer": "7 × 2 = 2 × 7."
+ },
+ "warm-2": {
+  "goal": "We find: 2 × 3 × 4 = ?",
+  "steps": [
+   "Multiply 2 numbers first: 2 × 3 = 6.",
+   "Then 6 × 4: count in 6s, 4 times: 6, 12, 18, 24.",
+   "So 2 × 3 × 4 = 24."
+  ],
+  "why": "2 × 3 = 6 and 6 × 4 = 24.",
+  "say": [
+   "2 × 3 = 6.",
+   "6 × 4 = 24."
+  ],
+  "answer": "2 × 3 × 4 = 24."
  }
 }
