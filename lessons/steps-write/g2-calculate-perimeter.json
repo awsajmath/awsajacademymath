@@ -35,13 +35,13 @@
   "goal": "We find: half of 40.",
   "steps": [
    "Draw a bar for 40 in 2 equal parts.",
-   "Half is 1 part. Find 40 ÷ 2 = 20.",
+   "Share 40 into 2 equal parts. 20 in each part.",
    "So half of 40 = 20."
   ],
   "why": "40 is 4 tens. Half of 4 tens is 2 tens: 20.",
   "say": [
-   "Half is 1 part.",
-   "40 ÷ 2 = 20.",
+   "Share 40 into 2 parts.",
+   "20 in each part.",
    "Half of 40 is 20."
   ],
   "answer": "Half of 40 = 20."

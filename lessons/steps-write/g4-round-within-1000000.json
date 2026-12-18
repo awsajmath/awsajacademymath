@@ -91,7 +91,8 @@
    "Nearest 1,000: 547,639 is between 547,000 and 548,000, after 547,500. It is nearer 548,000.",
    "Nearest 10,000: 547,639 is between 540,000 and 550,000, after 545,000. It is nearer 550,000.",
    "Nearest 100,000: 547,639 is between 500,000 and 600,000, before 550,000. It is nearer 500,000.",
-   "So 547,639 rounds to 547,600 (nearest 100), 548,000 (nearest 1,000), 550,000 (nearest 10,000) and 500,000 (nearest 100,000)."
+   "547,639 rounds to 547,600 (nearest 100) and 548,000 (nearest 1,000).",
+   "So it rounds to 550,000 (nearest 10,000) and 500,000 (nearest 100,000)."
   ],
   "why": "547,639 is before halfway for the nearest 100 and 100,000; after halfway for the nearest 1,000 and 10,000.",
   "say": [
@@ -258,7 +259,8 @@
    "Nearest 1,000: 432,442 is between 432,000 and 433,000, before 432,500. It is nearer 432,000.",
    "Nearest 10,000: 432,442 is between 430,000 and 440,000, before 435,000. It is nearer 430,000.",
    "Nearest 100,000: 432,442 is between 400,000 and 500,000, before 450,000. It is nearer 400,000.",
-   "So 432,442 rounds to 432,400 (nearest 100), 432,000 (nearest 1,000), 430,000 (nearest 10,000) and 400,000 (nearest 100,000)."
+   "432,442 rounds to 432,400 (nearest 100) and 432,000 (nearest 1,000).",
+   "So it rounds to 430,000 (nearest 10,000) and 400,000 (nearest 100,000)."
   ],
   "why": "432,442 is before halfway for the nearest 100 and 1,000 and 10,000 and 100,000.",
   "say": [

@@ -53,15 +53,15 @@
  "ido-1": {
   "goal": "We find: a fourth of 8. We halve, then halve again.",
   "steps": [
-   "Split 8 into 2 equal groups.",
-   "Count 1 group: half of 8 is 4.",
-   "Split the 4 into 2 equal groups.",
-   "Count 1 group: half of 4 is 2.",
+   "Halve 8: share 8 into 2 equal groups.",
+   "Half of 8 is 4.",
+   "Halve again: share 4 into 2 equal groups.",
+   "Half of 4 is 2.",
    "So a fourth of 8 is 2."
   ],
   "why": "Half of 8 is 4 and half of 4 is 2, so a fourth of 8 is 2.",
   "say": [
-   "Half, then half again, makes a fourth.",
+   "Halve, then halve again.",
    "Half of 8 is 4.",
    "Half of 4 is 2.",
    "A fourth of 8 is 2."
@@ -259,10 +259,10 @@
  "youdo-7": {
   "goal": "We find: half of 12 and a fourth of 12.",
   "steps": [
-   "Split 12 into 2 equal groups.",
-   "Count 1 group: half of 12 is 6.",
-   "Split the 6 into 2 equal groups.",
-   "Count 1 group: half of 6 is 3. That is a fourth.",
+   "Halve 12: share 12 into 2 equal groups.",
+   "Half of 12 is 6.",
+   "Halve again: share 6 into 2 equal groups.",
+   "Half of 6 is 3. That is a fourth.",
    "So half of 12 is 6; a fourth of 12 is 3."
   ],
   "why": "Half of 12 is 6, and half of 6 is 3, so a fourth of 12 is 3.",
@@ -309,7 +309,7 @@
   "goal": "We find: half of 8.",
   "steps": [
    "Draw a bar for 8 in 2 equal parts.",
-   "Share 8 into 2 equal parts: 4 in each part.",
+   "Share 8 into 2 equal parts. 4 in each part.",
    "So half of 8 is 4."
   ],
   "why": "2 equal parts of 4 make 8.",

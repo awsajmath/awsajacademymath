@@ -88,13 +88,13 @@
   "goal": "We find: half of 8.",
   "steps": [
    "Draw a bar for 8 in 2 equal parts.",
-   "Half is 1 part. Find 8 ÷ 2 = 4.",
+   "Share 8 into 2 equal parts. 4 in each part.",
    "So half of 8 = 4."
   ],
   "why": "2 equal parts of 4 make 8.",
   "say": [
-   "Half is 1 part.",
-   "8 ÷ 2 = 4.",
+   "Share 8 into 2 parts.",
+   "4 in each part.",
    "Half of 8 is 4."
   ],
   "answer": "Half of 8 = 4."

@@ -583,7 +583,7 @@
         let best = -1, bs = 0; its.forEach((x, j) => { if (fin[j] && its.length > 1 && j !== cur && !has(t, x.shown)) return; let sc = 0; if (has(t, x.shown)) sc += 2; if (has(t, x.loS) && has(t, x.hiS)) sc += 2; if (t.includes('nearest ' + rpLabel(x))) sc += 1; if (sc > bs || (sc && sc === bs && j === cur)) { bs = sc; best = j; } });
         if (best >= 0 && best !== cur) { cur = best; half = false; }
         if (/\bhalf(way)?\b/i.test(t)) half = true;
-        const x = its[cur], last = i === src.steps.length - 1, done = last || (has(t, x.ansS) && /\b(rounds? to|nearer|closer|round (it )?(up|down))\b|→/i.test(t) && !/\bbetween\b/i.test(t));
+        const x = its[cur], last = i === src.steps.length - 1, done = last || (has(t, x.ansS) && /\b(rounds?( up| down)? to|nearer|closer|round (it )?(up|down))\b|→/i.test(t));   // each item turns green on the step that says its nearer one (review 18 Dec: "34 is between 30 and 40, before 35. It is nearer 30.")
         if (done) fin[cur] = 1;
         return { item: cur, k: 0, line: true, half, final: !!done }; });
       return { kind: 'round', vis: 'round', line: true, items: its, views, ans: its.map(x => x.ansS).join(' · '), why: null, goal: '' };
@@ -628,15 +628,16 @@
     const v = p.views[Math.min(st.k, p.views.length - 1)] || p.views[0], x = p.items[v.item];
     const tx = (X, Y, s, o) => `<text x="${(+X).toFixed(1)}" y="${(+Y).toFixed(1)}"${o || ''}>${esc(s)}</text>`;
     let s = svgOpen(330, 'ps-round ps-round-line', 'rounding: a number line with the two multiples, halfway and the number');
-    const L0 = 90, R0 = 910, NY = 190, NX = val => L0 + (val - x.lo) / (x.hi - x.lo) * (R0 - L0), fin = !!v.final, ansHi = x.up;
+    const lng = Math.max(String(x.loS).length, String(x.hiS).length) >= 7, LF = lng ? 32 : 38;   // "700,000", "1,000,000": ends further in and smaller, so the labels stay inside
+    const L0 = lng ? 130 : 90, R0 = lng ? 870 : 910, NY = 190, NX = val => L0 + (val - x.lo) / (x.hi - x.lo) * (R0 - L0), fin = !!v.final, ansHi = x.up;
     s += `<line x1="${L0 - 30}" y1="${NY}" x2="${R0 + 30}" y2="${NY}" stroke="${RD.ink}" stroke-width="5"/>`;
     for (let i = 0; i <= 10; i++) { const X = L0 + i * (R0 - L0) / 10, big = i % 5 === 0; s += `<line x1="${X}" y1="${NY - (big ? 20 : 10)}" x2="${X}" y2="${NY + (big ? 20 : 10)}" stroke="${v.half && i === 5 ? RD.olive : RD.ink}" stroke-width="${big ? 5 : 3}"/>`; }
     if (v.half) s += tx((L0 + R0) / 2, NY + 64, 'halfway ' + x.midS, ` text-anchor="middle" font-size="30" font-weight="700" fill="${RD.olive}" class="rd-half"`);
-    const endLab = (X, str, isAns) => fin && isAns ? tag(X, NY + 62, str, 'res', 38) : tx(X, NY + 66, str, ` text-anchor="middle" font-size="38" font-weight="800" fill="${RD.ink}"`);
+    const endLab = (X, str, isAns) => fin && isAns ? tag(X, NY + 62, str, 'res', LF) : tx(X, NY + 66, str, ` text-anchor="middle" font-size="${LF}" font-weight="800" fill="${RD.ink}"`);
     s += endLab(L0, x.loS, !ansHi) + endLab(R0, x.hiS, ansHi);
     const nX = NX(x.n);
     if (fin) s += hopArc(nX, ansHi ? R0 : L0, NY, RD.green, 6, 70, ' class="ps-hop rd-ans"').svg;
-    s += `<circle cx="${nX.toFixed(1)}" cy="${NY}" r="16" fill="${RD.ball}" stroke="#fff" stroke-width="3"/>` + tx(nX, NY - (fin ? 96 : 36), x.shown, ` text-anchor="middle" font-size="38" font-weight="800" fill="${RD.orange}"`);
+    s += `<circle cx="${nX.toFixed(1)}" cy="${NY}" r="16" fill="${RD.ball}" stroke="#fff" stroke-width="3"/>` + tx(Math.min(Math.max(nX, 30 + String(x.shown).length * 11), 970 - String(x.shown).length * 11), NY - (fin ? 96 : 36), x.shown, ` text-anchor="middle" font-size="${String(x.shown).length >= 7 ? 32 : 38}" font-weight="800" fill="${RD.orange}"`);
     return s + '</svg>';
   }
   function drawRound(p, st) {
@@ -3502,7 +3503,7 @@
     // the picture's answer label says the whole answer too ("True. True. False.", not "True. True")
     if (model.kind === 'pic' && model.ans === ansT0 && ansT !== ansT0) model.ans = ansT;
     // a scripted model brings its own steps (the lesson's list is kept as src.lesson)
-    if (model.kind === 'round') src.answer = model.ans;   // the answer the steps find, as they write it (an engine's own can be off; the page's may be a sentence)
+    if (model.kind === 'round' && src.from !== 'write') src.answer = model.ans;   // a Write it run keeps its own written answer   // the answer the steps find, as they write it (an engine's own can be off; the page's may be a sentence)
     if (!model.script && !src.steps.length) return null;
     if (model.script) { src.lesson = src.steps; src.steps = model.script.map(x => Object.assign(stepOf(x), { fill: x.fill || null, lit: x.lit || null }, x.decide ? { decide: x.decide } : {})); if (!src.answer) src.answer = model.ans; }
     // Tim, 6 Dec: addition counts on from the larger number, even when the lesson's (or the engine's) own steps start

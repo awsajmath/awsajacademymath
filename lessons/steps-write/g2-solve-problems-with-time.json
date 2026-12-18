@@ -316,13 +316,13 @@
   "goal": "We find: half of 30.",
   "steps": [
    "Draw a bar for 30 in 2 equal parts.",
-   "Half is 1 part. Find 30 ÷ 2 = 15.",
+   "Share 30 into 2 equal parts. 15 in each part.",
    "So half of 30 = 15."
   ],
   "why": "30 is 3 tens: 1 ten in each part, and 10 more shared as 5 and 5: 15.",
   "say": [
-   "Half is 1 part.",
-   "30 ÷ 2 = 15.",
+   "Share 30 into 2 parts.",
+   "15 in each part.",
    "Half of 30 is 15."
   ],
   "answer": "Half of 30 = 15."

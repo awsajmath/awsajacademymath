@@ -19,7 +19,7 @@
   "goal": "We find: 1/2 of 8.",
   "steps": [
    "Draw a bar for 8 in 2 equal parts.",
-   "Share 8 into 2 equal parts: 4 in each part.",
+   "Share 8 into 2 equal parts. 4 in each part.",
    "So 1/2 of 8 is 4."
   ],
   "why": "2 equal parts of 4 make 8.",
@@ -35,7 +35,7 @@
   "steps": [
    "The whole is 8. It has 4 equal parts.",
    "Draw a bar for 8 in 4 equal parts.",
-   "Share 8 into 4 equal parts: 2 in each part.",
+   "Share 8 into 4 equal parts. 2 in each part.",
    "So each part is 2. 1/4 of 8 = 2."
   ],
   "why": "4 equal parts of 2 make 8.",

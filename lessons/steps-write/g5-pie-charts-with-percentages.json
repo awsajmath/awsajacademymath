@@ -2,8 +2,8 @@
  "pre-1": {
   "goal": "We find: 50% of 40.",
   "steps": [
-   "Draw a bar for 40 in 2 equal parts.",
-   "50% is 1 part. Find 40 ÷ 2 = 20.",
+   "Draw a bar for 40 in 2 equal parts. Each part is 50%.",
+   "Find 50%: 40 ÷ 2 = 20.",
    "So 50% of 40 = 20."
   ],
   "why": "2 equal parts of 20 make 40.",
@@ -17,8 +17,8 @@
  "pre-2": {
   "goal": "We find: 25% of 80.",
   "steps": [
-   "Draw a bar for 80 in 4 equal parts.",
-   "25% is 1 part. Find 80 ÷ 4 = 20.",
+   "Draw a bar for 80 in 4 equal parts. Each part is 25%.",
+   "Find 25%: 80 ÷ 4 = 20.",
    "So 25% of 80 = 20."
   ],
   "why": "4 equal parts of 20 make 80.",
@@ -33,13 +33,13 @@
   "goal": "We find: how many chose strawberry, 40% of 150.",
   "steps": [
    "Draw a bar for 150 in 10 equal parts. Each part is 10%.",
-   "Find 1 part: 150 ÷ 10 = 15.",
+   "Find 10%: 150 ÷ 10 = 15.",
    "40% is 4 parts: 4 × 15 = 60.",
    "So 40% of 150 = 60. 60 children chose strawberry."
   ],
-  "why": "1 part is 15, and 40% is 4 parts: 4 × 15 = 60.",
+  "why": "10% is 15, and 40% is 4 parts: 4 × 15 = 60.",
   "say": [
-   "1 part: 150 ÷ 10 = 15.",
+   "10%: 150 ÷ 10 = 15.",
    "4 parts: 4 × 15 = 60.",
    "40% of 150 is 60."
   ],

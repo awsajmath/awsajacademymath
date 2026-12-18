@@ -331,13 +331,13 @@
   "goal": "We find: half of 20.",
   "steps": [
    "Draw a bar for 20 in 2 equal parts.",
-   "Half is 1 part. Find 20 ÷ 2 = 10.",
+   "Share 20 into 2 equal parts. 10 in each part.",
    "So half of 20 = 10."
   ],
   "why": "2 equal parts of 10 make 20.",
   "say": [
-   "Half is 1 part.",
-   "20 ÷ 2 = 10.",
+   "Share 20 into 2 parts.",
+   "10 in each part.",
    "Half of 20 is 10."
   ],
   "answer": "Half of 20 = 10."

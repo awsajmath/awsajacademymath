@@ -3,13 +3,13 @@
   "goal": "We find: half of 12.",
   "steps": [
    "Draw a bar for 12 in 2 equal parts.",
-   "Half is 1 part. Find 12 ÷ 2 = 6.",
+   "Share 12 into 2 equal parts. 6 in each part.",
    "So half of 12 = 6."
   ],
   "why": "2 equal parts of 6 make 12.",
   "say": [
-   "Half is 1 part.",
-   "12 ÷ 2 = 6.",
+   "Share 12 into 2 parts.",
+   "6 in each part.",
    "Half of 12 is 6."
   ],
   "answer": "Half of 12 = 6."

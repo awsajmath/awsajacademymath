@@ -100,18 +100,21 @@
  "wedo-1": {
   "goal": "We decide: is Mo right that 31,207 + 6,529 = 96,497?",
   "steps": [
-   "31,207 rounds to 30,000. 6,529 rounds to 7,000.",
-   "30,000 + 7,000 = 37,000.",
-   "96,497 is far too big.",
-   "So 30,000 + 7,000 = 37,000. Circle No: Mo's answer is wrong."
+   "Round both to the nearest 1,000.",
+   "31,207 rounds to 31,000. 6,529 rounds to 7,000.",
+   "31,000 + 7,000 = 38,000.",
+   "Check the problem: 96,497 is far from 38,000.",
+   "So the answer is about 38,000. Circle No: Mo is wrong."
   ],
-  "why": "The answer must be about 37,000, and 96,497 is far from it. The actual answer is 37,736.",
+  "why": "The answer must be about 38,000, and 96,497 is far from it. The actual answer is 37,736.",
   "say": [
-   "The estimate is 37,000.",
+   "Round both numbers.",
+   "The estimate is 38,000.",
    "96,497 is far too big.",
    "Mo is wrong."
   ],
-  "answer": "30,000 + 7,000 = 37,000. No, Mo's answer is wrong."
+  "answer": "31,000 + 7,000 = 38,000. No, Mo's answer is wrong.",
+  "note": "Card frame and key round to different places (30,000 + 7,000 = 37,000). Review 18 Dec: round both to the nearest 1,000 (31,000 + 7,000 = 38,000); the verdict No is the same."
  },
  "wedo-2": {
   "goal": "We decide: is 2,000 a good estimate for 7,151 − 5,957?",

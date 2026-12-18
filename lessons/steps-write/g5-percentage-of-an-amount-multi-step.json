@@ -2,8 +2,8 @@
  "pre-0": {
   "goal": "We find: 50% of 620.",
   "steps": [
-   "Draw a bar for 620 in 2 equal parts.",
-   "50% is 1 part. Find 620 ÷ 2 = 310.",
+   "Draw a bar for 620 in 2 equal parts. Each part is 50%.",
+   "Find 50%: 620 ÷ 2 = 310.",
    "So 50% of 620 is 310."
   ],
   "why": "Half of 600 is 300 and half of 20 is 10: 310.",
@@ -17,8 +17,8 @@
  "pre-1": {
   "goal": "We find: 10% of 620.",
   "steps": [
-   "Draw a bar for 620 in 10 equal parts.",
-   "10% is 1 part. Find 620 ÷ 10 = 62.",
+   "Draw a bar for 620 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 620 ÷ 10 = 62.",
    "So 10% of 620 is 62."
   ],
   "why": "÷ 10 moves each digit 1 place right: 620 becomes 62.",
@@ -33,13 +33,13 @@
   "goal": "We find: 30% of 500.",
   "steps": [
    "Draw a bar for 500 in 10 equal parts. Each part is 10%.",
-   "Find 1 part: 500 ÷ 10 = 50.",
+   "Find 10%: 500 ÷ 10 = 50.",
    "30% is 3 parts: 3 × 50 = 150.",
    "So 10% of 500 = 50. 30% of 500 = 150."
   ],
-  "why": "1 part is 50, and 30% is 3 parts: 3 × 50 = 150.",
+  "why": "10% is 50, and 30% is 3 parts: 3 × 50 = 150.",
   "say": [
-   "1 part: 500 ÷ 10 = 50.",
+   "10%: 500 ÷ 10 = 50.",
    "3 parts: 3 × 50 = 150.",
    "30% of 500 is 150."
   ],
@@ -82,13 +82,13 @@
   "goal": "We find: 75% of 340.",
   "steps": [
    "Draw a bar for 340 in 4 equal parts. Each part is 25%.",
-   "Find 1 part: 340 ÷ 4 = 85.",
+   "Find 25%: 340 ÷ 4 = 85.",
    "75% is 3 parts: 3 × 85 = 255.",
    "So 25% of 340 = 85. 75% of 340 = 255."
   ],
-  "why": "1 part is 85, and 75% is 3 parts: 3 × 85 = 255.",
+  "why": "25% is 85, and 75% is 3 parts: 3 × 85 = 255.",
   "say": [
-   "1 part: 340 ÷ 4 = 85.",
+   "25%: 340 ÷ 4 = 85.",
    "3 parts: 3 × 85 = 255.",
    "75% of 340 is 255."
   ],
@@ -113,8 +113,10 @@
  "wedo-2": {
   "goal": "We decide: is 60% of 80 equal to 80% of 60?",
   "steps": [
-   "60% of 80: 10% is 8. 6 × 8 = 48.",
-   "80% of 60: 10% is 6. 8 × 6 = 48.",
+   "60% of 80: find 10%: 80 ÷ 10 = 8.",
+   "60% is 6 parts: 6 × 8 = 48.",
+   "80% of 60: find 10%: 60 ÷ 10 = 6.",
+   "80% is 8 parts: 8 × 6 = 48.",
    "Both are 48.",
    "So circle True. Both are 48."
   ],
@@ -129,7 +131,7 @@
  "wedo-3": {
   "goal": "We decide: which ways find 90% of 400.",
   "steps": [
-   "10% of 400 is 40. 90% is 9 parts: 360.",
+   "Find 10%: 400 ÷ 10 = 40. 90% is 9 parts: 9 × 40 = 360.",
    "100% − 10%: 400 − 40 = 360. Yes.",
    "9 × 10%: 9 × 40 = 360. Yes.",
    "50% + 40%: 200 + 160 = 360. Yes. 90 × 400: no.",
@@ -146,7 +148,7 @@
  "youdo-0": {
   "goal": "We find: 20% and 70% of 500.",
   "steps": [
-   "10% of 500: 500 ÷ 10 = 50.",
+   "Find 10%: 500 ÷ 10 = 50.",
    "20% is 2 parts: 2 × 50 = 100.",
    "70% is 7 parts: 7 × 50 = 350.",
    "So 20% of 500 = 100. 70% of 500 = 350."
@@ -244,13 +246,13 @@
   "goal": "We find: 30% of 90.",
   "steps": [
    "Draw a bar for 90 in 10 equal parts. Each part is 10%.",
-   "Find 1 part: 90 ÷ 10 = 9.",
+   "Find 10%: 90 ÷ 10 = 9.",
    "30% is 3 parts: 3 × 9 = 27.",
    "So 10% of 90 = 9. 30% of 90 = 27."
   ],
-  "why": "1 part is 9, and 30% is 3 parts: 3 × 9 = 27.",
+  "why": "10% is 9, and 30% is 3 parts: 3 × 9 = 27.",
   "say": [
-   "1 part: 90 ÷ 10 = 9.",
+   "10%: 90 ÷ 10 = 9.",
    "3 parts: 3 × 9 = 27.",
    "30% of 90 is 27."
   ],
@@ -275,7 +277,7 @@
  "youdo-5": {
   "goal": "We find: why Dora is right about 5%.",
   "steps": [
-   "10% is 2 groups of 5%.",
+   "10% is 2 parts of 5%.",
    "That means 5% is half of 10%.",
    "Example: 10% of 400 is 40. Half of 40 is 20.",
    "So 5% is half of 10%, so halving 10% gives 5%."

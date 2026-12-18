@@ -3,13 +3,13 @@
   "goal": "We find: half of 70.",
   "steps": [
    "Draw a bar for 70 in 2 equal parts.",
-   "Half is 1 part. Find 70 ÷ 2 = 35.",
+   "Share 70 into 2 equal parts. 35 in each part.",
    "So half of 70 is 35."
   ],
   "why": "2 parts of 35 make 70: 35 + 35 = 70.",
   "say": [
-   "Half is 1 part.",
-   "70 ÷ 2 = 35.",
+   "Share 70 into 2 parts.",
+   "35 in each part.",
    "Half of 70 is 35."
   ],
   "answer": "Half of 70 is 35."

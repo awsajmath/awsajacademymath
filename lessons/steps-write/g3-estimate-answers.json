@@ -36,10 +36,10 @@
  "ido-0": {
   "goal": "We decide: can Ron buy the bike and the helmet with QR 900?",
   "steps": [
-   "The bike is QR 437. 437 rounds to 400.",
-   "The helmet is QR 266. 266 rounds to 300.",
-   "400 + 300 = 700.",
-   "700 is less than 900.",
+   "The bike is QR 437. QR 437 rounds to QR 400.",
+   "The helmet is QR 266. QR 266 rounds to QR 300.",
+   "QR 400 + QR 300 = QR 700.",
+   "QR 700 is less than QR 900.",
    "So yes: Ron can buy both. They cost about QR 700."
   ],
   "why": "About QR 700 is less than QR 900, so Ron has enough riyals.",

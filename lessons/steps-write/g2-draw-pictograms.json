@@ -18,13 +18,13 @@
   "goal": "We find: half of 2.",
   "steps": [
    "Draw a bar for 2 in 2 equal parts.",
-   "Half is 1 part. Find 2 ÷ 2 = 1.",
+   "Share 2 into 2 equal parts. 1 in each part.",
    "So half of 2 = 1."
   ],
   "why": "2 equal parts of 1 make 2.",
   "say": [
-   "Half is 1 part.",
-   "2 ÷ 2 = 1.",
+   "Share 2 into 2 parts.",
+   "1 in each part.",
    "Half of 2 is 1."
   ],
   "answer": "Half of 2 = 1."

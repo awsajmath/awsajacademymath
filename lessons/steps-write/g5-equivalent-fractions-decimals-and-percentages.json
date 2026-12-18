@@ -2,8 +2,8 @@
  "warm-1": {
   "goal": "We find: 50% of 36.",
   "steps": [
-   "Draw a bar for 36 in 2 equal parts.",
-   "50% is 1 part. Find 36 ÷ 2 = 18.",
+   "Draw a bar for 36 in 2 equal parts. Each part is 50%.",
+   "Find 50%: 36 ÷ 2 = 18.",
    "So 50% of 36 = 18."
   ],
   "why": "2 equal parts of 18 make 36.",

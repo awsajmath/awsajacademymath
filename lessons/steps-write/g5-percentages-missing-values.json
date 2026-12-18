@@ -2,8 +2,8 @@
  "warm-1": {
   "goal": "We find: 25% of 80.",
   "steps": [
-   "Draw a bar for 80 in 4 equal parts.",
-   "25% is 1 part. Find 80 ÷ 4 = 20.",
+   "Draw a bar for 80 in 4 equal parts. Each part is 25%.",
+   "Find 25%: 80 ÷ 4 = 20.",
    "So 25% of 80 = 20."
   ],
   "why": "4 equal parts of 20 make 80.",
@@ -17,8 +17,8 @@
  "pre-0": {
   "goal": "We find: 10% of 350.",
   "steps": [
-   "Draw a bar for 350 in 10 equal parts.",
-   "10% is 1 part. Find 350 ÷ 10 = 35.",
+   "Draw a bar for 350 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 350 ÷ 10 = 35.",
    "So 10% of 350 is 35."
   ],
   "why": "10 equal parts of 35 make 350.",
@@ -65,14 +65,14 @@
   "goal": "We find: the number when 30% of it is 210.",
   "steps": [
    "Draw a bar in 10 equal parts. Each part is 10%. 3 parts are 210.",
-   "Find 1 part: 210 ÷ 3 = 70.",
+   "Find 10%: 210 ÷ 3 = 70.",
    "All 10 parts: 10 × 70 = 700.",
    "So 210 ÷ 3 = 70. 10% = 70. 100% = 700."
   ],
   "why": "Check: 700 ÷ 10 = 70, and 3 parts are 3 × 70 = 210.",
   "say": [
    "3 parts are 210.",
-   "1 part is 70.",
+   "10% is 70.",
    "The whole is 700."
   ],
   "answer": "210 ÷ 3 = 70. 10% = 70. 100% = 700."
@@ -159,11 +159,12 @@
  "youdo-3": {
   "goal": "We find: the 2 missing numbers.",
   "steps": [
-   "20% is 1 of 5 parts. 1 part is 60. 5 × 60 = 300.",
-   "10% is 1 of 10 parts. 1 part is 40. 10 × 40 = 400.",
+   "20% is 2 parts of 10%. 1 part is 60 ÷ 2 = 30.",
+   "All 10 parts: 10 × 30 = 300.",
+   "10%: 1 part is 40. All 10 parts: 10 × 40 = 400.",
    "So 20% of 300 = 60. 10% of 400 = 40."
   ],
-  "why": "5 groups of 20% and 10 groups of 10% each make 100%.",
+  "why": "Check: 10% of 300 is 30, and 20% is 2 × 30 = 60; 10% of 400 is 40.",
   "say": [
    "20% of 300 is 60.",
    "10% of 400 is 40."
@@ -173,8 +174,8 @@
  "youdo-6": {
   "goal": "We find: how many girls there are.",
   "steps": [
-   "40% is 4 groups of 10%. 10% = 188 ÷ 4 = 47.",
-   "100% is 10 groups: 10 × 47 = 470.",
+   "40% is 4 parts of 10%. Find 10%: 188 ÷ 4 = 47.",
+   "100% is 10 parts: 10 × 47 = 470.",
    "Girls = 470 − 188 = 282.",
    "So 10% = 47, 100% = 470. There are 282 girls."
   ],
@@ -238,12 +239,12 @@
  "youdo-2": {
   "goal": "We find: the number when 20% of it is 30.",
   "steps": [
-   "Draw a bar in 5 equal parts. Each part is 20%.",
-   "1 part is 30. 10% is half of 20%: 15.",
-   "All 5 parts: 5 × 30 = 150.",
+   "Draw a bar in 10 equal parts. Each part is 10%.",
+   "20% is 2 parts: 30. Find 10%: 30 ÷ 2 = 15.",
+   "All 10 parts: 10 × 15 = 150.",
    "So 10% = 15. 100% = 150."
   ],
-  "why": "Check: 150 ÷ 5 = 30.",
+  "why": "Check: 10% of 150 is 15, and 20% is 2 × 15 = 30.",
   "say": [
    "20% is 30.",
    "10% is 15.",
@@ -254,7 +255,7 @@
  "youdo-4": {
   "goal": "We find: the 2 missing percents.",
   "steps": [
-   "400 is 4 groups of 100. 100 is 1 of 4 parts: 25%.",
+   "400 is 4 parts of 100. 100 is 1 of 4 parts: 25%.",
    "30 × 10 = 300. 30 is 1 of 10 parts: 10%.",
    "So 25% of 400 = 100. 10% of 300 = 30."
   ],
@@ -286,8 +287,8 @@
  "youdo-7": {
   "goal": "We decide: why Hamad is wrong.",
   "steps": [
-   "60% is 6 groups of 10%. 10% = 30 ÷ 6 = 5.",
-   "100% is 10 groups: 10 × 5 = 50.",
+   "60% is 6 parts of 10%. Find 10%: 30 ÷ 6 = 5.",
+   "100% is 10 parts: 10 × 5 = 50.",
    "18 is less than 30. The whole must be more than 30.",
    "So the number is 50, because 10% is 5 and 100% is 50."
   ],

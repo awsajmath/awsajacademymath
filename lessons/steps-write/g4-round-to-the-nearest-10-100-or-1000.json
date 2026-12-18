@@ -52,11 +52,12 @@
  "wedo-0": {
   "goal": "We find: 86 rounded to the nearest 10, then to the nearest 100.",
   "steps": [
-   "Nearest 10: 86 is after halfway 85. It rounds to 90.",
+   "Nearest 10: 86 is after halfway, 85. It is nearer 90.",
    "Nearest 100: start from 86, not 90.",
    "86 is between 0 and 100. Mark halfway: 50.",
    "86 is after halfway, so it is nearer 100.",
-   "So 86 rounds to 90 to the nearest 10, and to 100 to the nearest 100."
+   "To the nearest 10, 86 rounds to 90.",
+   "So to the nearest 100, 86 rounds to 100."
   ],
   "why": "86 is after 50, so to the nearest 100 it is nearer 100 than 0.",
   "say": [

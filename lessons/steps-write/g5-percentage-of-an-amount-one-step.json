@@ -2,8 +2,8 @@
  "ido-0": {
   "goal": "We find: 50% of 120.",
   "steps": [
-   "Draw a bar for 120 in 2 equal parts.",
-   "50% is 1 part. Find 120 ÷ 2 = 60.",
+   "Draw a bar for 120 in 2 equal parts. Each part is 50%.",
+   "Find 50%: 120 ÷ 2 = 60.",
    "So 50% of 120 = 60."
   ],
   "why": "2 equal parts of 60 make 120.",
@@ -17,8 +17,8 @@
  "ido-1": {
   "goal": "We find: 25% of 120.",
   "steps": [
-   "Draw a bar for 120 in 4 equal parts.",
-   "25% is 1 part. Find 120 ÷ 4 = 30.",
+   "Draw a bar for 120 in 4 equal parts. Each part is 25%.",
+   "Find 25%: 120 ÷ 4 = 30.",
    "So 25% of 120 = 30."
   ],
   "why": "Half of 120 is 60, and half again is 30: 4 parts of 30 make 120.",
@@ -32,8 +32,8 @@
  "ido-2": {
   "goal": "We find: 10% of 120, then 20%.",
   "steps": [
-   "Draw a bar for 120 in 10 equal parts.",
-   "10% is 1 part: 120 ÷ 10 = 12.",
+   "Draw a bar for 120 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 120 ÷ 10 = 12.",
    "20% is 2 parts: 2 × 12 = 24.",
    "So 10% of 120 = 12. 20% of 120 = 24."
   ],
@@ -48,8 +48,8 @@
  "wedo-0": {
   "goal": "We find: 10% of QR 380.",
   "steps": [
-   "Draw a bar for 380 in 10 equal parts.",
-   "10% is 1 part. Find 380 ÷ 10 = 38.",
+   "Draw a bar for 380 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 380 ÷ 10 = 38.",
    "So 10% of QR 380 = QR 38."
   ],
   "why": "10 equal parts of 38 make 380.",
@@ -79,7 +79,7 @@
  "wedo-2": {
   "goal": "We decide: does Tiny find 50% by dividing by 50?",
   "steps": [
-   "How many groups of 50% make 100%? 2.",
+   "How many parts of 50% make 100%? 2.",
    "That means 50% is 1 of 2 equal parts.",
    "We divide by 2, not 50.",
    "So circle False. To find 50%, I divide by 2."
@@ -95,7 +95,7 @@
  "wedo-3": {
   "goal": "We decide: which finds 25% of 640.",
   "steps": [
-   "How many groups of 25% make 100%? 4.",
+   "How many parts of 25% make 100%? 4.",
    "That means 25% is 1 of 4 equal parts: divide by 4.",
    "a) ÷ 25, c) ÷ 2 and d) × 25 do not.",
    "So circle b) 640 ÷ 4."
@@ -111,8 +111,8 @@
  "youdo-0": {
   "goal": "We find: 50% of 624.",
   "steps": [
-   "Draw a bar for 624 in 2 equal parts.",
-   "50% is 1 part. Find 624 ÷ 2 = 312.",
+   "Draw a bar for 624 in 2 equal parts. Each part is 50%.",
+   "Find 50%: 624 ÷ 2 = 312.",
    "So 50% of 624 = 312."
   ],
   "why": "2 equal parts of 312 make 624.",
@@ -126,8 +126,8 @@
  "youdo-1": {
   "goal": "We find: 25% of 624.",
   "steps": [
-   "Draw a bar for 624 in 4 equal parts.",
-   "25% is 1 part. Find 624 ÷ 4 = 156.",
+   "Draw a bar for 624 in 4 equal parts. Each part is 25%.",
+   "Find 25%: 624 ÷ 4 = 156.",
    "So 25% of 624 = 156."
   ],
   "why": "Half of 624 is 312, and half again is 156.",
@@ -141,8 +141,8 @@
  "youdo-2": {
   "goal": "We find: 10% of 3,420.",
   "steps": [
-   "Draw a bar for 3,420 in 10 equal parts.",
-   "10% is 1 part. Find 3,420 ÷ 10 = 342.",
+   "Draw a bar for 3,420 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 3,420 ÷ 10 = 342.",
    "So 10% of 3,420 = 342."
   ],
   "why": "÷ 10 moves each digit 1 place right: 3,420 becomes 342.",
@@ -189,8 +189,8 @@
  "exit-0": {
   "goal": "We find: 25% and 10% of 240.",
   "steps": [
-   "25% is 1 of 4 equal parts: 240 ÷ 4 = 60.",
-   "10% is 1 of 10 equal parts: 240 ÷ 10 = 24.",
+   "25% is 1 of 4 equal parts. Find 25%: 240 ÷ 4 = 60.",
+   "10% is 1 of 10 equal parts. Find 10%: 240 ÷ 10 = 24.",
    "So 25% of 240 = 60. 10% of 240 = 24."
   ],
   "why": "4 parts of 60 and 10 parts of 24 each make 240.",
@@ -205,8 +205,8 @@
  "exit-1": {
   "goal": "We find: 20% of 380.",
   "steps": [
-   "Draw a bar for 380 in 10 equal parts.",
-   "10% is 1 part: 380 ÷ 10 = 38.",
+   "Draw a bar for 380 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 380 ÷ 10 = 38.",
    "20% is 2 parts: 2 × 38 = 76.",
    "So 10% = 38. 20% = 76."
   ],
@@ -241,7 +241,7 @@
   "steps": [
    "1% of 600: 600 ÷ 100 = 6. True.",
    "25% of 80: 80 ÷ 4 = 20, not 4. False.",
-   "20% of 90: 10% is 9. 2 × 9 = 18. True.",
+   "20% of 90: 10% is 9. 20% is 2 parts: 2 × 9 = 18. True.",
    "So True, False, True."
   ],
   "why": "The answers are 6, 20 and 18.",
@@ -255,17 +255,17 @@
  "youdo-7": {
   "goal": "We find: why 20% of 150 is not 150 ÷ 20.",
   "steps": [
-   "10% of 150: 150 ÷ 10 = 15.",
-   "20% is 2 groups of 10%: 2 × 15 = 30.",
+   "Find 10%: 150 ÷ 10 = 15.",
+   "20% is 2 parts: 2 × 15 = 30.",
    "150 ÷ 20 = 7.5. That is only 5%.",
-   "So 10% = 15, 20% = 30. 20% is 2 groups of 10%."
+   "So 10% = 15, 20% = 30. 20% is 2 parts of 10%."
   ],
-  "why": "20% is 1 of 5 equal parts, so 150 ÷ 5 = 30, not 150 ÷ 20.",
+  "why": "20% is 2 parts of 10%, so 20% of 150 is 2 × 15 = 30, not 150 ÷ 20.",
   "say": [
    "10% is 15.",
    "20% is 2 groups of 10%.",
    "20% is 30."
   ],
-  "answer": "10% of 150 = 15. 20% of 150 = 30, because 20% is 2 groups of 10%."
+  "answer": "10% = 15, 20% = 30. 20% is 2 parts of 10%."
  }
 }
