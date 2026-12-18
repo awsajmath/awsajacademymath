@@ -1019,17 +1019,55 @@
     }
     return svgWrap(W, 140, s + '</g>' + arrowDown(L + at * u, 6, y - 14), 'number line');
   }
+  // round 10 (r6): the empty line (no arrow), and the key: a red arrow (and a letter) at each number
+  function decLine10(a, dp, labels, ats, names) {
+    var L = 46, W = 520, u = (W - 2 * L) / 10, y = 104, s = '<g data-part="line"><line x1="' + (L - 14) + '" y1="' + y + '" x2="' + (W - L + 14) + '" y2="' + y + '" stroke="' + INK + '" stroke-width="3"/>';
+    for (var i = 0; i <= 10; i++) {
+      var x = L + i * u, big = labels.indexOf(i) >= 0;
+      s += '<line data-tick="1" x1="' + f2(x) + '" y1="' + (y - (big ? 14 : 10)) + '" x2="' + f2(x) + '" y2="' + (y + (big ? 14 : 10)) + '" stroke="' + INK + '" stroke-width="' + (big ? 3 : 2.2) + '"/>';
+      if (big) s += decTxt(x, y + 48, trim0(dstr(a + i, dp)), 32);
+    }
+    s += '</g>';
+    (ats || []).forEach(function (at, j) {
+      var x = L + at * u;
+      s += '<g data-part="key' + j + '"><line x1="' + f2(x) + '" y1="' + (names ? 34 : 14) + '" x2="' + f2(x) + '" y2="' + (y - 30) + '" stroke="#d62828" stroke-width="5"/>' +
+        '<polygon points="' + f2(x - 11) + ',' + (y - 30) + ' ' + f2(x + 11) + ',' + (y - 30) + ' ' + f2(x) + ',' + (y - 15) + '" fill="#d62828"/>' +
+        (names ? txt(x, 28, names[j], 26, ' fill="#d62828"') : '') + '</g>';
+    });
+    return svgWrap(W, 160, s, 'number line');
+  }
+  function listAnd10(a) { return a.length === 1 ? a[0] : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]; }
+  // params.ask: to (Draw arrows to 0.7 and 0.2.), show (Draw an arrow to show 1.6.), label (Mark and label each point: A is 0.4.
+  // B is 0.9.), label2 (Mark and label each point on the number line: A 0.532, B 0.535, C 0.538). The teacher checks.
+  function markLine10(v, P) {
+    var ask = P.ask || 'to', vals = v.ats.map(function (at) { return trim0(dstr(v.a + at, v.dp)); }), k = vals.length, lab = /^label/.test(ask);
+    var names = lab ? vals.map(function (x, i) { return 'ABCD'.charAt(i); }) : null, prompt;
+    if (ask === 'label') prompt = 'Mark and label each point: ' + vals.map(function (x, i) { return names[i] + ' is ' + x + '.'; }).join(' ');
+    else if (ask === 'label2') prompt = 'Mark and label each point on the number line: ' + vals.map(function (x, i) { return names[i] + ' ' + x; }).join(', ');
+    else prompt = (k === 1 ? 'Draw an arrow ' : 'Draw arrows ') + (ask === 'show' ? 'to show ' : 'to ') + listAnd10(vals) + '.';
+    var s0 = trim0(dstr(v.a, v.dp)), s1 = trim0(dstr(v.a + 10, v.dp)), step = trim0(dstr(1, v.dp));
+    var txtA = lab ? listAnd10(vals.map(function (x, i) { return names[i] + ' at ' + x; })) : (k === 1 ? 'An arrow at ' : 'Arrows at ') + listAnd10(vals);
+    return { prompt: prompt, frame: '', picture: decLine10(v.a, v.dp, v.labels, [], null), ans: [],
+      steps: [{ text: 'Read the start and the end.', change: s0 + ' to ' + s1, say: 'The line goes from ' + s0 + ' to ' + s1 + '.' },
+        { text: 'Each mark is worth ' + step + '.', change: '10 jumps of ' + step, say: 'There are 10 equal jumps.' },
+        { text: lab ? 'Count on. Mark and label each point.' : 'Count on. Draw the arrows.', change: txtA, say: 'Count the jumps from ' + s0 + '.' }],
+      mistake: v.dp > 1 ? 'Each mark counted as ' + trim0(dstr(10, v.dp)) + ': the marks are ' + step + ' apart.' : (v.a ? 'Starting from 0: this line starts at ' + s0 + '.' : 'Counting the labels, not the marks.'),
+      meta: { keyPicture: decLine10(v.a, v.dp, v.labels, v.ats, names), check: 'teacher', answerText: txtA, checkNote: 'Teacher check: ' + txtA + '.', dp: v.dp } };
+  }
   reg('fractions_dec_numline', {
     label: 'Decimals on a number line', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 3, G5: 3 },
     tiers: function () { return [{ dp: 1, w0: 1, mid: 1, simple: 1 }, { dp: 1, w0: 1, mid: 0, simple: 1 }, { dp: 1, w0: 0 }, { dp: 2, w0: 0, simple: 1 }, { dp: 3, w0: 0 }]; },
-    pick: function (r, t) {
+    pick: function (r, t, P) {
       var start = t.dp === 1 ? (t.w0 ? 0 : ri(r, 1, 9) * 10) : t.dp === 2 ? ri(r, 1, 99) * 10 : ri(r, 1, 999) * 10;
       if (t.dp > 1 && start % 100 === 0) start += 10;
       var labels = t.mid ? [0, 5, 10] : [0, 10], free = [];
       for (var i = 1; i < 10; i++) if (labels.indexOf(i) < 0) free.push(i);
+      // round 10: params.form 'mark' draws arrows (or labeled points) at params.k numbers on the empty line
+      if (P && P.form === 'mark') { var ats = shuffle(r, free).slice(0, Math.min(4, Math.max(1, P.k || 1))); return { a: start, dp: t.dp, labels: labels, at: ats[0], ats: ats }; }
       return { a: start, dp: t.dp, labels: labels, at: pick(r, free) };
     },
-    build: function (v) {
+    build: function (v, P) {
+      if (P && P.form === 'mark') return markLine10(v, P);
       var val = trim0(dstr(v.a + v.at, v.dp)), s0 = trim0(dstr(v.a, v.dp)), s1 = trim0(dstr(v.a + 10, v.dp)), step = trim0(dstr(1, v.dp));
       return out({
         prompt: 'What number is the arrow pointing to?', picture: decLine(v.a, v.dp, v.labels, v.at),
@@ -1357,10 +1395,30 @@
       }
       throw new Error('dec_pv');
     },
-    build: function (v) {
+    build: function (v, P) {
       var places = Object.keys(v.digs).map(Number).sort(function (a, b) { return b - a; }), w = '', f = '';
       places.forEach(function (pl) { if (pl >= 0) w += v.digs[pl]; else f += v.digs[pl]; });
       var n = String(Number(w)) + '.' + f, names = { 1: 'tens', 0: 'ones', '-1': 'tenths', '-2': 'hundredths', '-3': 'thousandths' };
+      // round 10 (r6): params.form 'draw' (Draw counters to show 3.2.: the empty chart; the key draws the counters) or
+      // 'write' (Write 7.08 in the chart.: one digit box for each column; params.one adds "One digit in each column.")
+      if (P && (P.form === 'draw' || P.form === 'write')) {
+        var empty = {}; places.forEach(function (pl) { empty[pl] = 0; });
+        var one = { 1: 'ten', 0: 'one', '-1': 'tenth', '-2': 'hundredth', '-3': 'thousandth' }, cap = function (x) { return x.charAt(0).toUpperCase() + x.slice(1); };
+        var said = places.map(function (pl) { return v.digs[pl] + ' ' + (v.digs[pl] === 1 ? one[pl] : names[pl]); });
+        var sayAll = said.length === 1 ? said[0] : said.slice(0, -1).join(', ') + ' and ' + said[said.length - 1];
+        var st0 = { text: 'Say the value of each digit in ' + n + '.', change: said.join(', '), say: 'Start with the biggest place.' };
+        if (P.form === 'draw') {
+          return { prompt: 'Draw counters to show ' + n + '.', frame: '', picture: decChart(empty), ans: [],
+            steps: [st0, /0/.test(f) ? { text: 'A 0 digit: no counters there.', change: '0 counters', say: 'Leave that column empty.' } : null,
+              { text: 'Draw the counters in each column.', change: sayAll, say: 'Count as you draw.' }].filter(Boolean),
+            mistake: 'Drawing ' + f.split('').reverse().join('') + ' in the wrong columns: the first digit after the point is tenths.',
+            meta: { keyPicture: decChart(v.digs), check: 'teacher', answerText: sayAll, checkNote: 'Teacher check: ' + sayAll + '.' } };
+        }
+        return out({ prompt: 'Write ' + n + ' in the chart.' + (P.one ? ' One digit in each column.' : ''), frame: places.map(function (pl) { return cap(names[pl]) + ' []'; }).join('   '), picture: decChart(empty),
+          steps: [st0, { text: 'Write one digit in each column.', change: places.map(function (pl) { return v.digs[pl]; }).join(', '), say: 'The point sits after the ones.' }],
+          mistake: /0/.test(f) ? 'Leaving out the 0: every column gets a digit.' : 'Writing the digits from the right: start at the biggest place.' },
+        { ans: places.map(function (pl) { return String(v.digs[pl]); }), format: 'number', text: places.map(function (pl) { return cap(names[pl]) + ' ' + v.digs[pl]; }).join(', ') }, {});
+      }
       return out({
         prompt: 'Write the number shown.', picture: decChart(v.digs),
         steps: [{ text: 'Count the counters in each column.', change: places.map(function (pl) { return v.digs[pl] + ' ' + names[pl]; }).join(', '), say: 'Start with the biggest place.' },
@@ -2406,6 +2464,11 @@
     // (top parts, bottom parts in each): the bottom bar has 4 to 6, 8 or 9, 10 to 12, 15 to 18 parts
     same: [{ pairs: [[2, 2], [3, 2], [2, 3]] }, { pairs: [[4, 2], [3, 3], [2, 4]] }, { pairs: [[5, 2], [4, 3], [6, 2], [3, 4]] }, { pairs: [[5, 3], [4, 4], [6, 3]] }]
   };
+  // round 10 (r6): 'line' (Draw 1 line. Split the rectangle into 2 equal parts.: an uncut shape; the key draws the line),
+  // 'bars' (Shade 8/3 on the bars. Then convert.: params.dir 'toimp' for a mixed number; full bars first), and
+  // 'same' with params.ask 'find' (Shade the bottom bar. Find a fraction equivalent to 1/3.).
+  SH5.line = [{ ds: [2], sh: ['square', 'bar', 'pie'] }, { ds: [4], sh: ['grid2', 'bar', 'pie'] }];
+  SH5.bars = [{ ds: [2, 3, 4], nb: 2 }, { ds: [3, 4, 5, 6], nb: 3 }, { ds: [4, 5, 6, 8], nb: 4 }];
   Object.keys(SH5).forEach(function (k) { SH5[k].forEach(function (t) { t.simple = 1; }); });
   var SH5_NOUN = { square: 'square', grid2: 'square', bar: 'bar', pie: 'circle', h100: 'hundred square' };
   function h100Pic5(k) {
@@ -2426,11 +2489,12 @@
     return n + '/' + d;
   }
   reg5('fractions_shade', {
-    label: 'Draw it: color a fraction of a shape', grades: ['G1', 'G2', 'G3', 'G4'],
-    tiers: function (P) { var f = P.form || 'color'; return f === 'split' ? SH5.split : f === 'dec' || P.fw === 'dec' || P.fw === 'tenths' ? SH5.dec : f === 'same' ? SH5.same : f === 'write' || P.fw === 'words' || (!P.fw && P.grade === 'G1') ? SH5.words : SH5.digits; },
+    label: 'Draw it: color a fraction of a shape', grades: ['K', 'G1', 'G2', 'G3', 'G4'],
+    tiers: function (P) { var f = P.form || 'color'; return f === 'line' ? SH5.line : f === 'bars' ? SH5.bars : f === 'split' ? SH5.split : f === 'dec' || P.fw === 'dec' || P.fw === 'tenths' ? SH5.dec : f === 'same' ? SH5.same : f === 'write' || P.fw === 'words' || (!P.fw && P.grade === 'G1') ? SH5.words : SH5.digits; },
     defaultTier: function () { return 1; },
     pick: function (r, t, P) {
       var form = P.form || 'color';
+      if (form === 'bars') { var db = pick(r, t.ds), kb = ri(r, 1, db - 1); if (gcd(kb, db) > 1) kb = 1; return { form: form, d: db, w: t.nb - 1, k: kb }; }
       for (var tries = 0; tries < 400; tries++) {
         if (form === 'same') { var pr = pick(r, t.pairs); return { form: form, n: ri(r, 1, pr[0] - 1), d: pr[0], c: pr[1] }; }
         var shape = pick(r, t.sh), n, d;
@@ -2448,6 +2512,38 @@
     },
     build: function (v, P) {
       var form = v.form, fw = form === 'write' ? 'words' : P.fw || (form === 'dec' ? 'tenths' : P.grade === 'G1' ? 'words' : 'digits');
+      if (form === 'bars') {
+        var nb = v.w + 1, nI = v.w * v.d + v.k, toimp = P.dir === 'toimp', mx = v.w + ' ' + F(v.k, v.d);
+        var stB = [{ text: 'Each bar is 1 whole: ' + v.d + ' ' + denWord(v.d) + '.', change: '1 = ' + F(v.d, v.d), say: 'Count the parts in one bar.' },
+          { text: 'Shade ' + v.w + ' whole bars and ' + v.k + ' more ' + (v.k === 1 ? 'part.' : 'parts.'), change: nI + ' parts shaded', say: 'Fill the bars from the left.' },
+          { text: toimp ? 'Count all the shaded parts.' : 'Count the whole bars and the parts left.', change: toimp ? mx + ' = ' + F(nI, v.d) : F(nI, v.d) + ' = ' + mx, say: toimp ? v.w + ' × ' + v.d + ' + ' + v.k + ' = ' + nI + '.' : nI + ' ÷ ' + v.d + ' = ' + v.w + ' r ' + v.k + '.' }];
+        var core = { prompt: 'Shade ' + (toimp ? mx : F(nI, v.d)) + ' on the bars. Then convert.', frame: toimp ? mx + ' = []/' + v.d : F(nI, v.d) + ' = [] []/' + v.d, picture: bars(v.d, 0, nb), steps: stB,
+          mistake: toimp ? F(v.w + v.k, v.d) + ' = added the whole number to the numerator.' : v.k + ' ' + F(v.w, v.d) + ' = the whole number and the remainder swapped.' };
+        return out(core, toimp ? { ans: [String(nI)], format: 'number', text: F(nI, v.d) } : { ans: [String(v.w), String(v.k)], format: 'number', text: mx, leak: 'joined' }, { keyPicture: bars(v.d, nI, nb), d: v.d });
+      }
+      if (form === 'line') {
+        var nounL = v.shape === 'bar' && P.bar ? P.bar : SH5_NOUN[v.shape], dL = v.d;
+        var picL = v.shape === 'pie' ? svgWrap(248, 248, '<g data-part="shape0" data-shape="pie"><circle cx="124" cy="124" r="118" fill="#fff" stroke="' + INK + '" stroke-width="3"/></g>', 'a circle') : eqShape(v.shape === 'grid2' ? 'square' : v.shape, [1], []);
+        var promptL = P.k ? (dL === 2 ? 'Draw a line to make 2 equal parts.' : 'Draw lines to make 4 equal parts.')
+          : dL === 2 ? 'Draw 1 line. Split the ' + nounL + (P.half ? ' in half.' : ' into 2 equal parts.') : 'Draw lines. Split the ' + nounL + ' into 4 equal parts.';
+        var nLines = dL === 2 ? 1 : v.shape === 'bar' ? 3 : 2, ansL = 'For example, ' + nLines + (nLines === 1 ? ' line' : ' lines') + ' through the middle: ' + dL + ' equal parts';
+        return { prompt: promptL, frame: '', picture: picL, ans: [],
+          steps: [{ text: 'Find the middle of the ' + nounL + '.', change: 'the middle', say: 'Equal parts are the same size.' },
+            { text: 'Draw ' + (nLines === 1 ? 'the line.' : 'the lines.'), change: ansL, say: 'Check: are all the parts the same size?' }],
+          mistake: 'A line away from the middle: the parts are not equal.',
+          meta: { keyPicture: shadePic5(v.shape, dL, 0), check: 'teacher', answerText: ansL, checkNote: 'Teacher check: ' + ansL + ' (any line that makes ' + dL + ' equal parts is right).', d: dL } };
+      }
+      if (form === 'same' && P.ask === 'find') {
+        var Bf = v.c * v.d, topF = barG('bar0', 4, 4, 460, 70, v.d, fillsK(v.d, v.n)), botF = barG('bar1', 4, 94, 460, 70, Bf, []);
+        return out({
+          prompt: 'Shade the bottom bar. Find a fraction equivalent to ' + F(v.n, v.d) + '.', frame: F(v.n, v.d) + ' = []',
+          picture: svgWrap(468, 170, topF + botF, 'two fraction bars'),
+          steps: [{ text: 'Each top part is ' + v.c + ' bottom parts.', change: v.d + ' × ' + v.c + ' = ' + Bf, say: 'Split each part into ' + v.c + '.' },
+            { text: 'Shade ' + v.n + ' × ' + v.c + ' bottom parts.', change: v.n * v.c + ' parts', say: 'Shade the same amount.' },
+            { text: 'Write the fraction.', change: F(v.n, v.d) + ' = ' + F(v.n * v.c, Bf), say: 'They are equivalent.' }],
+          mistake: F(v.n, Bf) + ' = shaded only ' + v.n + ' small ' + (v.n === 1 ? 'part.' : 'parts.')
+        }, ansFrac(v.n * v.c, Bf), { keyPicture: svgWrap(468, 170, topF + barG('bar1', 4, 94, 460, 70, Bf, fillsK(Bf, v.n * v.c)), 'two fraction bars') });
+      }
       if (form === 'same') {
         var B = v.c * v.d, top = barG('bar0', 4, 4, 460, 70, v.d, fillsK(v.d, v.n)), bot = barG('bar1', 4, 94, 460, 70, B, []);
         var keyBot = barG('bar1', 4, 94, 460, 70, B, fillsK(B, v.n * v.c));
@@ -4356,6 +4452,31 @@
     if (k != null) s += '<g data-part="dot"><circle cx="' + f2(x0 + W * k / d) + '" cy="' + y + '" r="11" fill="#c0392b"/></g>';
     return svgWrap(x0 * 2 + W, 124, s, 'number line');
   }
+  // round 10 (r6): params.ask 'draw' (Draw marks to split the line into 4 equal intervals.: only 0 and 1 are marked, a dot
+  // shows where each mark goes) and 'drawmark' (1. Split the line into 6 equal intervals. 2. Mark 5/6 as point A.). The key
+  // draws the marks (and A) in red; the teacher checks.
+  function ivDraw10(d, k, key) {
+    var x0 = 40, W = 520, y = 76, s = '<line x1="' + x0 + '" y1="' + y + '" x2="' + (x0 + W) + '" y2="' + y + '" stroke="' + INK + '" stroke-width="4"/>';
+    [0, d].forEach(function (i) { var x = x0 + W * i / d; s += '<line data-t="1" x1="' + f2(x) + '" y1="' + (y - 18) + '" x2="' + f2(x) + '" y2="' + (y + 18) + '" stroke="' + INK + '" stroke-width="4"/>'; });
+    for (var i = 1; i < d; i++) {
+      var x = x0 + W * i / d;
+      s += '<circle data-dot="1" cx="' + f2(x) + '" cy="' + y + '" r="6" fill="#777"/>';
+      if (key) s += '<line data-k="1" x1="' + f2(x) + '" y1="' + (y - 16) + '" x2="' + f2(x) + '" y2="' + (y + 16) + '" stroke="#d62828" stroke-width="4"/>';
+    }
+    s += txt(x0, y + 52, '0', 30) + txt(x0 + W, y + 52, '1', 30);
+    if (key && k != null) s += '<g data-part="pointA"><circle cx="' + f2(x0 + W * k / d) + '" cy="' + y + '" r="10" fill="#d62828"/>' + txt(x0 + W * k / d, y - 28, 'A', 26, ' fill="#d62828"') + '</g>';
+    return svgWrap(x0 * 2 + W, 140, s, 'number line');
+  }
+  function ivDrawBuild10(v, P) {
+    var d = v.d, mark = P.ask === 'drawmark', k = mark ? v.k : null, ans = (d - 1) + ' marks, one at each dot' + (mark ? '. A at ' + v.k + '/' + d : '');
+    return { prompt: mark ? '1. Split the line into ' + d + ' equal intervals. 2. Mark ' + v.k + '/' + d + ' as point A.' : 'Draw marks to split the line into ' + d + ' equal intervals.' + (P.dots ? ' Use the dots.' : ''),
+      frame: '', picture: ivDraw10(d, null, false), ans: [],
+      steps: [{ text: d + ' intervals need ' + (d - 1) + ' marks between 0 and 1.', change: (d - 1) + ' marks', say: 'One fewer mark than intervals.' },
+        mark ? { text: 'Count ' + v.k + ' intervals from 0.', change: v.k + '/' + d, say: 'Each interval is 1/' + d + '.' } : null,
+        { text: mark ? 'Draw the marks. Then mark A.' : 'Draw a mark at each dot.', change: ans, say: 'All the intervals are the same size.' }].filter(Boolean),
+      mistake: 'Drawing ' + d + ' marks between 0 and 1: that makes ' + (d + 1) + ' intervals.',
+      meta: { keyPicture: ivDraw10(d, k, true), check: 'teacher', answerText: ans, checkNote: 'Teacher check: ' + ans + '.' } };
+  }
   reg5('fractions_intervals', {
     label: 'Equal intervals on a number line from 0 to 1', grades: ['G3', 'G4', 'G5'], defaults: { G3: 1, G4: 1, G5: 1 },
     tiers: function () { return T9IV; },
@@ -4365,6 +4486,7 @@
       return { d: d, d2: d2, k: ri(r, 1, d - 1), truth: r() < 0.4, ctx: ri(r, 1, 1e9) };
     },
     build: function (v, P) {
+      if (P.ask === 'draw' || P.ask === 'drawmark') return ivDrawBuild10(v, P);
       var ask = P.ask || 'count', d = v.d, pic = ask === 'need' ? '' : ivLine9(d, ask === 'claim' ? v.k : null), pl = denWord(d);
       var s1 = { text: 'Count the spaces between the marks.', change: d + ' equal intervals', say: 'An interval is the space between two marks.' };
       var s2 = { text: 'Each interval is 1 part of ' + d + '.', change: '1/' + d, say: 'The line from 0 to 1 is 1 whole, cut into ' + d + ' equal parts.' };
@@ -4438,6 +4560,198 @@
     { label: 'G3, Tiny says the dot is at 1/6', params: { grade: 'G3', ask: 'claim', tier: 1 }, values: { d: 5, d2: 6, k: 1, truth: false, ctx: 1 }, src: 'G3 Fractions on a number line · You Do 6 (exact)' }]);
   demo('fractions_circled', [{ label: 'G1, write the fraction that is circled', params: { grade: 'G1', tier: 0 }, values: { n: 3, m: 1, ring: 0 }, src: 'G1 Unit fractions · We Do 1 (exact)' }]);
   // ======================================================================== END ROUND 9
+
+  // ======================================================================== ROUND 10 (r6, 19 Dec): circle one, circle all the parts
+  //   fractions_which      one right item to circle (params.kind; the items sit in place, or params.letters: a) b) c) d)):
+  //     numden    Circle the numerator of 3/8. (the 2 numbers; params.w numerator | denominator; params.q of | in | colon |
+  //               pic (Circle the numerator. + the fraction drawn) | picq (Which number is the denominator? + the fraction drawn))
+  //     worth     In 0.34, what is the 3 worth? (params.q in | what | value; params.say words: 3 ones, 3 tenths ...)
+  //     digit     Which digit of 19.08 is in the hundredths place?
+  //     find      Circle 6 hundredths. (params.q circle | which | whichdec; params.nch 3: 3 items)
+  //     wordform  Circle the word form of 0.7.
+  //     parts     Which number has 6 ones and 3 tenths?
+  //     squares   7 squares are shaded. Circle the decimal. (a hundred square)
+  //     closer    Is 4.3 closer to 4 or 5? (params.tail number: Circle the number.)
+  //   Each kind's tiers go from the smallest place (or the smallest numbers) to the biggest; every tier is a step.
+  var WH10 = {
+    numden: [{ lo: 2, hi: 5 }, { lo: 6, hi: 12 }, { lo: 2, hi: 9, imp: 1 }],
+    worth: [{ dp: 0 }, { dp: 1 }, { dp: 2 }, { dp: 3 }],
+    digit: [{ dp: 1 }, { dp: 2 }, { dp: 3 }],
+    find: [{ pl: 1 }, { pl: 2 }, { pl: 3 }],
+    wordform: [{ pl: 1 }, { pl: 2 }, { pl: 3 }],
+    parts: [{ dp: 1 }, { dp: 2 }, { dp: 3 }],
+    squares: [{ big: 0 }, { big: 1 }],
+    closer: [{ dp: 1 }, { dp: 2 }, { dp: 3 }]
+  };
+  Object.keys(WH10).forEach(function (k) { WH10[k].forEach(function (t) { t.simple = 1; }); });
+  var PL10 = { 2: ['hundred', 'hundreds'], 1: ['ten', 'tens'], 0: ['one', 'ones'], '-1': ['tenth', 'tenths'], '-2': ['hundredth', 'hundredths'], '-3': ['thousandth', 'thousandths'] };
+  function plw10(d, pl) { return d + ' ' + PL10[pl][d === 1 ? 0 : 1]; }
+  function val10(d, pl) { return pl >= 0 ? K.fmt(d * Math.pow(10, pl)) : dstr(d, -pl); }
+  // a number as its digits by place: [{ pl, d }], high to low
+  function digs10(s) { var p = s.split('.'), w = p[0], f = p[1] || '', o = []; for (var i = 0; i < w.length; i++) o.push({ pl: w.length - 1 - i, d: +w[i] }); for (i = 0; i < f.length; i++) o.push({ pl: -(i + 1), d: +f[i] }); return o; }
+  function randNum10(r, dp, w0) {
+    var w = dp === 0 ? ri(r, 11, 99) : w0 ? 0 : ri(r, 1, dp === 1 ? 9 : 19), f = '';
+    for (var i = 0; i < dp; i++) f += ri(r, i === dp - 1 ? 1 : 0, 9);
+    return dp ? w + '.' + f : String(w);
+  }
+  reg5('fractions_which', {
+    label: 'Circle the one: the numerator, a digit\'s value, the decimal', grades: ['G3', 'G4', 'G5'],
+    tiers: function (P) { return WH10[P.kind] || WH10.worth; },
+    defaultTier: function (P) { return P.kind === 'numden' || P.kind === 'squares' ? 0 : 1; },
+    pick: function (r, t, P) {
+      var kind = WH10[P.kind] ? P.kind : 'worth';
+      for (var tries = 0; tries < 500; tries++) {
+        if (kind === 'numden') { var d = ri(r, t.lo, t.hi), n = t.imp ? ri(r, d + 1, 2 * d - 1) : ri(r, 1, d - 1); if (gcd(n, d) > 1 && r() < 0.7) continue; return { n: n, d: d }; }
+        if (kind === 'find' || kind === 'wordform') return { d: kind === 'find' && r() < 0.15 ? 1 : ri(r, 2, 9), pl: t.pl };
+        if (kind === 'squares') { var k = t.big ? ri(r, 11, 99) : ri(r, 1, 9); if (k % 10 === 0) continue; return { k: k }; }
+        if (kind === 'closer') { var u = ri(r, 1, 19) * Math.pow(10, t.dp) + ri(r, 1, Math.pow(10, t.dp) - 1); if ((u % Math.pow(10, t.dp)) * 2 === Math.pow(10, t.dp)) continue; if (t.dp > 1 && u % 10 === 0) continue; return { s: dstr(u, t.dp), dp: t.dp }; }
+        var s = randNum10(r, kind === 'digit' && t.dp === 1 ? 1 : t.dp, kind === 'worth' && t.dp >= 2 && r() < 0.4), ds = digs10(s);
+        if (kind === 'digit') {
+          if (t.dp === 1) { s = ri(r, 11, 99) + '.' + ri(r, 1, 9); ds = digs10(s); }
+          var ask = ds.filter(function (x) { return x.pl === -t.dp; })[0], uniq = ds.map(function (x) { return x.d; }).filter(function (x, i, a) { return a.indexOf(x) === i; });
+          if (uniq.length < 3 || ds.filter(function (x) { return x.d === ask.d; }).length > 1) continue;
+          return { s: s, pl: ask.pl, d: ask.d };
+        }
+        if (kind === 'parts') {
+          var pd = ds.map(function (x) { return x.d; });
+          if (pd.indexOf(0) >= 0 || pd.filter(function (x, i, a) { return a.indexOf(x) === i; }).length !== pd.length || ds[0].pl !== 0) continue;
+          return { s: s };
+        }
+        // worth: a nonzero digit that is in the number once, not the ones digit of a decimal (dp 0: the tens digit)
+        var cand = ds.filter(function (x) { return x.d > 0 && (t.dp === 0 ? x.pl === 1 : x.pl < 0) && ds.filter(function (y) { return y.d === x.d; }).length === 1; });
+        if (t.dp >= 2) cand = cand.filter(function (x) { return x.pl <= -2 || r() < 0.4; });
+        if (!cand.length) continue;
+        var c = pick(r, cand);
+        return { s: s, pl: c.pl, d: c.d };
+      }
+      throw new Error('fractions_which');
+    },
+    build: function (v, P) {
+      var kind = WH10[P.kind] ? P.kind : 'worth', items, right, why = [], prompt, pic = '', steps;
+      if (kind === 'numden') {
+        var w = P.w === 'numerator' ? 'numerator' : 'denominator', fr = F(v.n, v.d), isN = w === 'numerator', lead = P.q || 'of';
+        items = [String(v.n), String(v.d)]; right = isN ? 0 : 1;
+        why = isN ? ['', 'that is the denominator: the number of equal parts'] : ['that is the numerator: the parts we count', ''];
+        prompt = lead === 'in' ? 'In ' + fr + ', which number is the ' + w + '? Circle.' : lead === 'colon' ? fr + ': which number is the ' + w + '? Circle.'
+          : lead === 'pic' ? 'Circle the ' + w + '.' : lead === 'picq' ? 'Which number is the ' + w + '?' : 'Circle the ' + w + ' of ' + fr + '.';
+        if (lead === 'pic' || lead === 'picq') pic = svgWrap(160, 150, sfrac(80, 70, v.n, v.d, 52), 'a fraction');
+        steps = [{ text: 'The numerator is on top. The denominator is at the bottom.', change: v.n + ' on top, ' + v.d + ' at the bottom', say: 'Denominator: down at the bottom.' },
+          { text: 'Circle the ' + w + '.', change: items[right], say: 'The ' + w + ' is ' + items[right] + '.' }];
+      } else if (kind === 'worth') {
+        var pls = [v.pl + 1, v.pl, v.pl - 1].filter(function (p) { return p <= 2 && p >= -3; });
+        if (pls.length < 3) pls = v.pl === -3 ? [-1, -2, -3] : [2, 1, 0];
+        var words = P.say === 'words', lw = P.q || 'what';
+        items = pls.map(function (p) { return words ? plw10(v.d, p) : val10(v.d, p); }); right = pls.indexOf(v.pl);
+        why = pls.map(function (p) { return p === v.pl ? '' : 'that is the value in the ' + PL10[p][1] + ' place'; });
+        prompt = lw === 'in' ? 'In ' + v.s + ', what is the ' + v.d + ' worth? Circle it.' : lw === 'value' ? 'Circle the value of the ' + v.d + ' in ' + v.s + '.' : 'What is the ' + v.d + ' in ' + v.s + ' worth? Circle it.';
+        steps = [{ text: 'Find the place of the ' + v.d + '.', change: 'the ' + PL10[v.pl][1] + ' place', say: 'Count the places from the decimal point.' },
+          { text: 'Say its value.', change: plw10(v.d, v.pl) + ' = ' + val10(v.d, v.pl), say: 'The ' + v.d + ' is worth ' + plw10(v.d, v.pl) + '.' },
+          { text: 'Circle it.', change: items[right], say: 'Circle ' + items[right] + '.' }];
+      } else if (kind === 'digit') {
+        var dd = digs10(v.s).map(function (x) { return x.d; }).filter(function (x, i, a) { return a.indexOf(x) === i && x !== v.d; });
+        var others = shuffle(mulberry(K.fnv(v.s)), dd).slice(0, 2);
+        items = [v.d].concat(others).sort(function (a, b) { return a - b; }).map(String); right = items.indexOf(String(v.d));
+        why = items.map(function (x) { if (+x === v.d) return ''; var at = digs10(v.s).filter(function (y) { return y.d === +x; })[0]; return 'that is the ' + PL10[at.pl][1] + ' digit'; });
+        prompt = 'Which digit of ' + v.s + ' is in the ' + PL10[v.pl][1] + ' place? Circle.';
+        steps = [{ text: 'Start at the decimal point.', change: 'tenths, hundredths, thousandths', say: 'The first place after the point is tenths.' },
+          { text: 'Find the ' + PL10[v.pl][1] + ' place.', change: v.d + ' is in the ' + PL10[v.pl][1] + ' place', say: 'Point to it.' },
+          { text: 'Circle the digit.', change: String(v.d), say: 'Circle ' + v.d + '.' }];
+      } else if (kind === 'find' || kind === 'wordform') {
+        var target = dstr(v.d, v.pl), nm = plw10(v.d, -v.pl);
+        if (kind === 'find') {
+          var opts = v.pl === 1 ? [String(v.d), dstr(v.d, 1), dstr(v.d, 2), String(v.d * 10)] : v.pl === 2 ? [dstr(v.d, 1), dstr(v.d, 2), dstr(v.d, 3), v.d + '.00'] : [dstr(v.d, 1), dstr(v.d, 2), dstr(v.d, 3), K.fmt(v.d * 1000)];
+          if (P.nch === 3) opts = opts.slice(0, 3).indexOf(target) >= 0 ? opts.slice(0, 3) : opts.slice(1);
+          items = opts; right = items.indexOf(target);
+          why = items.map(function (x) { if (x === target) return ''; var m = /^(\d+)\.(\d+)$/.exec(x); return m && +m[1] === 0 ? 'that is ' + plw10(v.d, -m[2].length) : 'that is ' + (x === v.d + '.00' ? v.d + ' ' + (v.d === 1 ? 'one' : 'ones') : x === String(v.d) ? plw10(v.d, 0) : x === String(v.d * 10) ? plw10(v.d, 1) : v.d + ' thousand'); });
+          var lf = P.q || 'circle';
+          prompt = lf === 'which' ? 'Which is ' + nm + '? Circle one.' : lf === 'whichdec' ? 'Which decimal is ' + nm + '? Circle it.' : 'Circle ' + nm + '.';
+          steps = [{ text: PL10[-v.pl][1].charAt(0).toUpperCase() + PL10[-v.pl][1].slice(1) + ': ' + v.pl + (v.pl === 1 ? ' place' : ' places') + ' after the point.', change: 'the ' + PL10[-v.pl][1] + ' place', say: 'Count the places after the point.' },
+            { text: 'Circle the number.', change: target, say: nm + ' is ' + target + '.' }];
+        } else {
+          var pp = v.pl === 1 ? [-1, -2] : [-1, -2, -3];
+          items = pp.map(function (p) { return plw10(v.d, p); }); right = pp.indexOf(-v.pl);
+          why = pp.map(function (p) { return p === -v.pl ? '' : 'that is ' + dstr(v.d, -p); });
+          prompt = 'Circle the word form of ' + target + '.';
+          steps = [{ text: 'Find the place of the last digit.', change: 'the ' + PL10[-v.pl][1] + ' place', say: 'Count the places after the point.' },
+            { text: 'Circle the words.', change: items[right], say: target + ' is ' + items[right] + '.' }];
+        }
+      } else if (kind === 'parts') {
+        var ps = digs10(v.s), body = v.s.replace('.', ''), dp = ps.length - 1;
+        var said = ps.map(function (x) { return plw10(x.d, x.pl); }), sayAll = said.slice(0, -1).join(', ') + ' and ' + said[said.length - 1];
+        if (said.length === 2) sayAll = said[0] + ' and ' + said[1];
+        var swp = body.slice(0, -2) + body.slice(-1) + body.slice(-2, -1), cand = [v.s, dp === 1 ? body : body.slice(0, 2) + '.' + body.slice(2), swp.slice(0, 1) + '.' + swp.slice(1), '0.' + body];
+        items = cand.filter(function (x, i, a) { return a.indexOf(x) === i; });
+        right = 0; var mk = mulberry(K.fnv(v.s + 'p')), sh = shuffle(mk, items.slice()); right = sh.indexOf(v.s); items = sh;
+        why = items.map(function (x) { return x === v.s ? '' : x === '0.' + body ? 'it has 0 ones' : x.indexOf('.') < 0 || x.split('.')[0].length > 1 ? 'the point is in the wrong place' : 'two digits are swapped'; });
+        prompt = 'Which number has ' + sayAll + '? Circle it.';
+        steps = [{ text: 'Write each digit in its place.', change: said.join(', '), say: 'The ones go before the point.' },
+          { text: 'Read the number.', change: v.s, say: 'Circle ' + v.s + '.' }];
+      } else if (kind === 'squares') {
+        var k10 = v.k, ok = dstr(k10, 2);
+        items = k10 < 10 ? [dstr(k10, 1), ok] : [ok, dstr(k10, 1), dstr(k10, 3)]; right = items.indexOf(ok);
+        why = items.map(function (x) { return x === ok ? '' : x === dstr(k10, 1) ? 'that is ' + k10 + ' tenths: ' + k10 * 10 + ' squares' : 'that is ' + k10 + ' thousandths'; });
+        prompt = k10 + ' squares are shaded. Circle the decimal.'; pic = h100Pic5(k10);
+        steps = [{ text: 'The whole square has 100 small squares.', change: '1 square = 0.01', say: 'Each small square is 1 hundredth.' },
+          { text: k10 + ' hundredths.', change: ok, say: k10 + ' hundredths is ' + ok + '.' }];
+      } else {
+        var wh = Math.floor(units(v.s, v.dp) / Math.pow(10, v.dp)), frac = units(v.s, v.dp) % Math.pow(10, v.dp), up = frac * 2 > Math.pow(10, v.dp);
+        items = [String(wh), String(wh + 1)]; right = up ? 1 : 0;
+        var half = dstr(wh * 10 + 5, 1);
+        why = up ? [v.s + ' is past halfway (' + half + ')', ''] : ['', v.s + ' is before halfway (' + half + ')'];
+        prompt = 'Is ' + v.s + ' closer to ' + wh + ' or ' + (wh + 1) + '? ' + (P.tail === 'number' ? 'Circle the number.' : 'Circle it.');
+        steps = [{ text: 'Halfway between ' + wh + ' and ' + (wh + 1) + ' is ' + half + '.', change: 'halfway ' + half, say: 'Look at the tenths digit.' },
+          { text: v.s + (up ? ' is past halfway.' : ' is before halfway.'), change: items[right], say: 'It is closer to ' + items[right] + '.' }];
+      }
+      var core = { prompt: prompt, picture: pic, ans: [items[right]], steps: steps, mistake: items.map(function (x, i) { return i === right ? '' : x + ' = ' + why[i]; }).filter(Boolean)[0], meta: { kind: kind } };
+      core.choices = P.letters ? { items: items, right: right, why: why } : { style: 'circle', items: items, right: right, why: why };
+      return core;
+    }
+  });
+
+  //   fractions_wholeparts  G1: "The house is the whole. Circle the parts of the house." Word cards, lettered A, B, C ...; the parts
+  //                         of the whole are right, the other things are not (2 or 3 parts). Tiers: 3, 4, 5 and 6 cards.
+  var WP10 = {
+    house: { p: ['door', 'window', 'roof', 'wall', 'step'], x: ['tree', 'car', 'ball', 'cloud', 'bird', 'cat'] },
+    tree: { p: ['leaf', 'trunk', 'branch', 'root'], x: ['bird', 'cloud', 'sun', 'kite', 'bench'] },
+    car: { p: ['wheel', 'door', 'window', 'seat', 'light'], x: ['house', 'road', 'tree', 'bus', 'cat'] },
+    hand: { p: ['finger', 'thumb', 'nail', 'palm'], x: ['shoe', 'sock', 'cup', 'hat', 'ball'] },
+    bike: { p: ['wheel', 'seat', 'pedal', 'bell'], x: ['car', 'road', 'cap', 'tree', 'dog'] },
+    chair: { p: ['leg', 'seat', 'back'], x: ['table', 'book', 'cup', 'bed', 'door'] }
+  };
+  var T10WP = [{ n: 3 }, { n: 4 }, { n: 5 }, { n: 6 }].map(function (t) { t.simple = 1; return t; });
+  reg5('fractions_wholeparts', {
+    label: 'Circle the parts of the whole (word cards)', grades: ['G1'], defaults: { G1: 1 },
+    tiers: function () { return T10WP; },
+    pick: function (r, t, P) {
+      var keys = Object.keys(WP10), wh = P.keep && WP10[P.whole] ? P.whole : pick(r, keys), b = WP10[wh];
+      var nP = t.n === 3 ? 2 : t.n === 6 ? 3 : ri(r, 2, 3), parts = shuffle(r, b.p).slice(0, nP), not = shuffle(r, b.x).slice(0, t.n - nP);
+      return { whole: wh, cards: shuffle(r, parts.map(function (w) { return { w: w, ok: 1 }; }).concat(not.map(function (w) { return { w: w, ok: 0 }; }))) };
+    },
+    build: function (v, P) {
+      var L = 'ABCDEF', right = [], art = v.whole === 'hand' ? 'A hand' : 'The ' + v.whole;
+      v.cards.forEach(function (c, i) { if (c.ok) right.push(L.charAt(i)); });
+      var letters = right, bad = v.cards.filter(function (c) { return !c.ok; })[0];
+      var prompt = art + ' is the whole. ' + (P.ask === 'all' ? 'Circle all the parts.' : 'Circle the parts of the ' + v.whole + '.') + ' Write the letters.';
+      return { prompt: prompt, frame: v.cards.map(function (c, i) { return L.charAt(i) + ')  ' + c.w; }).join(';      '), picture: '',
+        ans: letters, join: ', ', leak: 'joined', line: [letters.join(', '), letters.slice(0, -1).join(', ') + ' and ' + letters[letters.length - 1]],
+        steps: [{ text: 'Is it part of the ' + v.whole + '?', change: v.cards.map(function (c, i) { return L.charAt(i) + (c.ok ? ' yes' : ' no'); }).join(', '), say: 'A part is a piece of the whole.' },
+          { text: 'Write the letters of the parts.', change: letters.join(', '), say: 'Circle ' + letters.join(' and ') + '.' }],
+        mistake: 'Circling the ' + bad.w + ': a ' + bad.w + ' is not part of the ' + v.whole + '.', meta: { kind: 'wholeparts', whole: v.whole } };
+    }
+  });
+  // ---- round 10 demos (the lesson's own problems; added to a type's older demos)
+  var demo10 = function (type, list) { DEFS[type].demo = (DEFS[type].demo || []).concat(list); };
+  demo10('fractions_which', [
+    { label: 'G4, circle the numerator of 3/8', params: { grade: 'G4', kind: 'numden', w: 'numerator', q: 'of', tier: 1 }, values: { n: 3, d: 8 }, src: 'G4 Compare fractions less than 1 · Prereq 1 (exact)' },
+    { label: 'G4, what is the 4 in 1.45 worth?', params: { grade: 'G4', kind: 'worth', q: 'what', letters: 1, tier: 2 }, values: { s: '1.45', pl: -1, d: 4 }, src: 'G4 Add decimals with the same number of decimal places · Prereq 1 (exact)' },
+    { label: 'G4, which digit of 19.08 is in the hundredths place?', params: { grade: 'G4', kind: 'digit', tier: 1 }, values: { s: '19.08', pl: -2, d: 8 }, src: 'G4 Equivalent fractions and decimals (hundredths) · Prereq 2 (exact)' }]);
+  demo10('fractions_wholeparts', [{ label: 'G1, the house is the whole', params: { grade: 'G1', tier: 2 }, values: { whole: 'house', cards: [{ w: 'door', ok: 1 }, { w: 'window', ok: 1 }, { w: 'tree', ok: 0 }, { w: 'roof', ok: 1 }, { w: 'car', ok: 0 }] }, src: 'G1 Introduction to parts and whole · I Do 0 (exact)' }]);
+  demo10('fractions_dec_pv', [{ label: 'G3, draw counters to show 1.72', params: { grade: 'G3', form: 'draw', tier: 1 }, values: { digs: { 0: 1, '-1': 7, '-2': 2 } }, src: 'G3 Hundredths on a place value chart · You Do 3 (exact)' }]);
+  demo10('fractions_dec_numline', [{ label: 'G3, mark and label A 0.4, B 0.9, C 0.1', params: { grade: 'G3', form: 'mark', ask: 'label', k: 3, tier: 1 }, values: { a: 0, dp: 1, labels: [0, 10], at: 4, ats: [4, 9, 1] }, src: 'G3 Tenths on a number line · You Do 7 (exact)' }]);
+  demo10('fractions_intervals', [{ label: 'G3, split the line into 6, mark 5/6 as A', params: { grade: 'G3', ask: 'drawmark', tier: 1 }, values: { d: 6, d2: 5, k: 5, truth: false, ctx: 1 }, src: 'G3 Fractions on a number line · You Do 6 (exact)' }]);
+  demo10('fractions_shade', [{ label: 'G4, shade 8/3 on the bars, then convert', params: { grade: 'G4', form: 'bars', tier: 1 }, values: { form: 'bars', d: 3, w: 2, k: 2 }, src: 'G4 Convert improper fractions to mixed numbers · You Do 2 (exact)' },
+    { label: 'G1, draw 1 line: split the rectangle into 2 equal parts', params: { grade: 'G1', form: 'line', bar: 'rectangle', tier: 0 }, values: { form: 'line', n: 1, d: 2, shape: 'bar' }, src: 'G1 Equal and unequal parts · We Do 3 (exact)' }]);
+  // ======================================================================== END ROUND 10
 
   Regen.fractions = { gcd: gcd, lcm: lcm, low: low, toMixed: toMixed, dstr: dstr, types: Object.keys(DEFS) };
   if (typeof module !== 'undefined' && module.exports) module.exports = { strand: 'fractions' };

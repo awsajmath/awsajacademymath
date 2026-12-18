@@ -181,6 +181,32 @@ solve.fractions_shade = function (p, H) {
     const c = B / b;
     return { answer: [String(a * c)], score: [B <= 6 ? 0 : B <= 9 ? 1 : B <= 12 ? 2 : 3] };
   }
+  // round 10 (r6): draw the line(s) that split the shape (the key shows equal parts, none shaded)
+  if ((m = /^(?:Draw 1 line\. Split the [a-z ]+ (?:into 2 equal parts|in half)\.|Draw a line to make 2 equal parts\.|Draw lines\. Split the [a-z ]+ into (\d) equal parts\.|Draw lines to make (\d) equal parts\.)$/.exec(p.prompt))) {
+    const d = +(m[1] || m[2] || 2), s = readParts(H, p.picture, 'fractions_shade'), k = readParts(H, key, 'fractions_shade');
+    H.ok(s.n === 1 && k.n === d && k.eq && k.k === 0, 'fractions_shade: line: an uncut shape; the key cut in ' + d + ' equal parts');
+    const lines = d === 2 ? 1 : k.shape === 'bar' ? 3 : 2;
+    return { answer: [], key: 'For example, ' + lines + (lines === 1 ? ' line' : ' lines') + ' through the middle: ' + d + ' equal parts', score: [d === 2 ? 0 : 1] };
+  }
+  // round 10: shade an improper fraction (or a mixed number) on the bars, then convert
+  if ((m = /^Shade ((\d+) (\d+)\/(\d+)|(\d+)\/(\d+)) on the bars\. Then convert\.$/.exec(p.prompt))) {
+    const d = +(m[4] || m[6]), n = m[5] ? +m[5] : +m[2] * d + +m[3], nb = [0, 1, 2, 3, 4, 5].filter((i) => H.part(p.picture, 'bar' + i)).length;
+    const cnt = (g) => (g.match(/<rect /g) || []).length, blue = (g) => (g.match(new RegExp('fill="' + BLUE + '"', 'g')) || []).length;
+    H.ok([...Array(nb).keys()].every((i) => cnt(H.part(p.picture, 'bar' + i)) === d && blue(H.part(p.picture, 'bar' + i)) === 0), 'fractions_shade: bars: white bars of ' + d + ' parts');
+    const kb = [...Array(nb).keys()].map((i) => blue(H.part(key, 'bar' + i)));
+    H.ok(kb.reduce((a, b) => a + b, 0) === n && kb.slice(0, -1).every((x) => x === d) && kb[nb - 1] > 0 && kb[nb - 1] < d, 'fractions_shade: bars: the key fills whole bars first, the last one in part');
+    const w = Math.floor(n / d), r = n % d;
+    if (m[5]) { H.ok(p.frame === m[1] + ' = [] []/' + d, 'fractions_shade: bars: mixed frame'); return { answer: [String(w), String(r)], score: [nb] }; }
+    H.ok(p.frame === m[1] + ' = []/' + d, 'fractions_shade: bars: improper frame');
+    return { answer: [String(n)], score: [nb] };
+  }
+  if ((m = /^Shade the bottom bar\. Find a fraction equivalent to (\d+)\/(\d+)\.$/.exec(p.prompt))) {
+    const a = +m[1], b = +m[2], top = H.part(p.picture, 'bar0'), bot = H.part(p.picture, 'bar1');
+    const cnt = (g) => (g.match(/<rect /g) || []).length, blue = (g) => (g.match(new RegExp('fill="' + BLUE + '"', 'g')) || []).length, B = cnt(bot);
+    H.ok(cnt(top) === b && blue(top) === a && blue(bot) === 0 && B % b === 0 && B > b && p.frame === a + '/' + b + ' = []', 'fractions_shade: find: the top bar shows the fraction, the bottom bar is cut and white');
+    H.ok(blue(H.part(key, 'bar1')) * b === a * B, 'fractions_shade: find: the key bottom bar shows the same amount');
+    return { answer: [String(a * B / b), String(B)], score: [B <= 6 ? 0 : B <= 9 ? 1 : B <= 12 ? 2 : 3] };
+  }
   if ((m = /^Split the ([a-z ]+) into (\d+) equal parts\. Shade 1 part\. Write the fraction\.$/.exec(p.prompt))) {
     const d = +m[2], s = readParts(H, p.picture, 'fractions_shade'), k = readParts(H, key, 'fractions_shade');
     H.ok(s.n === 1 && k.n === d && k.eq && k.k === 1, 'fractions_shade: split: an uncut shape; the key cut in equal parts');
@@ -340,7 +366,10 @@ const params = {
     .concat([{ ask: 'nparts', n: 3, noun: 'shape' }, { ask: 'half', words: 'with half shaded', all: 1 }, { ask: 'equal', all: 1, words: 'with equal parts', grades: ['K'] }]),
   fractions_shade: [{ form: 'color', grades: ['G1', 'G2'] }, { form: 'write', grades: ['G1', 'G3'] }, { form: 'split', grades: ['G1', 'G3'] }, { form: 'dec', grades: ['G4'] }, { form: 'same', grades: ['G3'] },
     { form: 'color', fw: 'digits', grades: ['G3'] }, { form: 'color', fw: 'dec', grades: ['G4'] }, { form: 'color', fw: 'tenths', verb: 'Shade', grades: ['G4'] }, { form: 'dec', fw: 'digits', grades: ['G4'] },
-    { form: 'color', fw: 'words', bar: 'rectangle', grades: ['G1'] }, { form: 'split', bar: 'rectangle', grades: ['G3'] }],
+    { form: 'color', fw: 'words', bar: 'rectangle', grades: ['G1'] }, { form: 'split', bar: 'rectangle', grades: ['G3'] },
+    { form: 'line', grades: ['K', 'G1'] }, { form: 'line', k: 1, grades: ['K'] }, { form: 'line', bar: 'rectangle', half: 1, grades: ['G1'] }, { form: 'line', tier: 0, grades: ['G1'] },
+    { form: 'bars', grades: ['G4'] }, { form: 'bars', dir: 'toimp', grades: ['G4'] }, { form: 'bars', tier: 0, grades: ['G4'] }, { form: 'bars', tier: 2, dir: 'toimp', grades: ['G4'] },
+    { form: 'same', ask: 'find', grades: ['G4'] }, { form: 'same', ask: 'find', tier: 1, grades: ['G4'] }],
   fractions_circleall: ['between', 'greater', 'roundto', 'eqdec', 'digit', 'equiv', 'sum', 'same', 'divten', 'whole', 'max', 'min'].map((k) => ({ kind: k }))
     .concat(['unit', 'nonunit', 'improper'].map((w) => ({ kind: 'ftype', what: w })))
     .concat([{ kind: 'ftype', what: 'mixed', one: 1 }, { kind: 'ftype', what: 'simplest', one: 1 }, { kind: 'ftype', what: 'unit', one: 1, grades: ['G3'] }, { kind: 'greater', rel: 'less' },

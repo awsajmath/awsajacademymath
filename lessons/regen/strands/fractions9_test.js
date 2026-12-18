@@ -19,6 +19,22 @@ function thStr(u) {
 
 const solve = {
   fractions_intervals(p, H) {
+    let dm;
+    // round 10 (r6): draw the marks at the dots (and mark point A); the key draws them in red
+    if ((dm = /^(?:Draw marks to split the line into (\d+) equal intervals\.(?: Use the dots\.)?|1\. Split the line into (\d+) equal intervals\. 2\. Mark (\d+)\/(\d+) as point A\.)$/.exec(p.prompt))) {
+      const d = +(dm[1] || dm[2]), svg = String(p.picture), key = String(p.meta.keyPicture), xs = (s) => [...s.matchAll(/<circle data-dot="1" cx="([\d.]+)"/g)].map((m) => +m[1]);
+      const dots = xs(svg), ends = [...svg.matchAll(/<line data-t="1" x1="([\d.]+)"/g)].map((m) => +m[1]);
+      H.ok(ends.length === 2 && labels(svg).join(' ') === '0 1' && dots.length === d - 1 && dots.every((x, i) => Math.abs(x - (ends[0] + (ends[1] - ends[0]) * (i + 1) / d)) < 0.02), 'fractions_intervals: draw: a line from 0 to 1 with a dot where each mark goes');
+      const km = [...key.matchAll(/<line data-k="1" x1="([\d.]+)"/g)].map((m) => +m[1]);
+      H.ok(km.length === d - 1 && km.every((x, i) => Math.abs(x - dots[i]) < 0.02) && !/data-k=/.test(svg), 'fractions_intervals: draw: the key has a red mark at each dot');
+      let txt = (d - 1) + ' marks, one at each dot';
+      if (dm[2]) {
+        const k = +dm[3], A = /<g data-part="pointA"><circle cx="([\d.]+)"/.exec(key);
+        H.ok(+dm[4] === d && k > 0 && k < d && !!A && Math.abs(+A[1] - (ends[0] + (ends[1] - ends[0]) * k / d)) < 0.02, 'fractions_intervals: drawmark: A sits at ' + k + '/' + d);
+        txt += '. A at ' + k + '/' + d;
+      }
+      return { answer: [], key: txt, score: [d <= 4 ? 0 : d <= 7 ? 1 : d <= 10 ? 2 : 3] };
+    }
     const svg = String(p.picture), ticks = (svg.match(/data-t="1"/g) || []).length, d = ticks - 1, score = [d <= 4 ? 0 : d <= 7 ? 1 : d <= 10 ? 2 : 3];
     if (!svg) {
       const rows = [...(p.prompt + '\n' + p.frame).matchAll(/(\d+) equal intervals/g)].map((m) => +m[1]);
@@ -134,7 +150,8 @@ const params = {
     .concat(range(4).map((i) => ({ tier: i, grades: ['G5'] })), range(4).map((i) => ({ tier: i, op: '÷', grades: ['G5'] })), range(4).map((i) => ({ tier: i, op: '÷', exp: 1, grades: ['G5'] })), range(3).map((i) => ({ tier: i, form: 'mixed', grades: ['G5'] }))),
   fractions_bounds: [{}].concat(range(4).map((i) => ({ tier: i, grades: ['G4'] }))),
   fractions_intervals: [{}, { ask: 'howmany' }, { ask: 'which' }, { ask: 'over' }, { ask: 'marks' }, { ask: 'need' }, { ask: 'need', rows: 2 }, { ask: 'claim' }]
-    .concat(range(4).map((i) => ({ tier: i, ask: 'need', rows: 2, grades: ['G3'] })), range(4).map((i) => ({ tier: i, ask: 'claim', grades: ['G5'] }))),
+    .concat(range(4).map((i) => ({ tier: i, ask: 'need', rows: 2, grades: ['G3'] })), range(4).map((i) => ({ tier: i, ask: 'claim', grades: ['G5'] })),
+      [{ ask: 'draw' }, { ask: 'draw', dots: 1 }, { ask: 'drawmark' }], range(4).map((i) => ({ tier: i, ask: 'draw', grades: ['G3'] })), range(4).map((i) => ({ tier: i, ask: 'drawmark', grades: ['G3'] }))),
   fractions_circled: [{}].concat(range(3).map((i) => ({ tier: i, grades: ['G1'] }))),
   fractions_measorder: [{}, { unit: 'm', word: 'heights' }, { unit: 'km', word: 'distances', start: 'shortest' }].concat(range(5).map((i) => ({ tier: i, unit: 'kg', grades: ['G4'] })))
 };

@@ -25,6 +25,7 @@ NO_CHOICES = {"fractions_equal_shape", "fractions_circleall", "fractions_shapepi
 
 
 ROUND9_PARAMS = {}  # round 9 (r5) params readers, read after ROUND5_PARAMS (filled at the end of this file)
+ROUND10_PARAMS = {}  # round 10 (r6) params readers, read last (filled at the end of this file)
 ROUND5_PARAMS = {}  # round 5 types' own params readers (filled at the end of this file)
 
 
@@ -96,6 +97,8 @@ def wording(t, text, answer="", pic=(), P=None):
         Q.update(ROUND5_PARAMS[t](text, answer, pic, P or {}))
     if t in ROUND9_PARAMS:
         Q.update(ROUND9_PARAMS[t](text, answer, pic, P or {}))
+    if t in ROUND10_PARAMS:
+        Q.update(ROUND10_PARAMS[t](text, answer, pic, P or {}))
     if t == "fractions_addsub" and "op" not in (P or {}):
         # the sum is in the picture ("3 1 4 − 1 1 2 =" is 3 1/4 − 1 1/2): its sign, mixed numbers and denominators
         f = re.match(r"^(?:(\d+) )?(\d+) (\d+) ([+−]) (?:(\d+) )?(\d+) (\d+) =", _pic_text(pic))
@@ -1517,4 +1520,203 @@ ROUND9_RULES += [
     {"type": "fractions_intervals", "grades": "G3 G4 G5", "note": "round 9: equal intervals on a number line from 0 to 1", "pattern": "|".join("(?:" + rx + ")" for rx, a in IV9)},
     {"type": "fractions_circled", "grades": "G1", "note": "round 9: write the unit fraction that is circled", "pattern": CI9},
     {"type": "fractions_div_unit", "grades": "G5", "note": "round 9: how many unit fractions in a whole number, then check", "pattern": DU9},
+]
+
+
+# ---- round 10 (r6, 19 Dec): circle one (fractions_which), circle the parts of a whole (fractions_wholeparts), and the
+# teacher-checked draw / mark forms: draw counters or write digits in a place value chart (fractions_dec_pv), draw arrows
+# or mark points on a decimal line (fractions_dec_numline), draw the marks of equal intervals (fractions_intervals), draw a
+# line to split a shape, shade an improper fraction on bars, shade the bottom bar to find an equivalent fraction
+# (fractions_shade), the unit fraction of circled groups (fractions_circled). The tier is read from the lesson's numbers.
+ROUND10_RULES = []
+_W10 = [  # (pattern, params); the kind's tier comes from the numbers (which10_params)
+    (r"^\| In (\d\d), what is the (\d) worth\? Circle\. \d+ \d+ \d+$", {"kind": "worth", "q": "in"}),
+    (r"^\| Circle the value of the (\d) in ([\d.]+)\. a\) [\d.]+ b\) [\d.]+ c\) [\d.]+$", {"kind": "worth", "q": "value", "letters": 1}),
+    (r"^\| In ([\d.]+), what is the (\d) worth\? Circle it\. a\) \d (?:ones|tenths|hundredths) b\) \d (?:ones|tenths|hundredths) c\) \d (?:ones|tenths|hundredths)$", {"kind": "worth", "q": "in", "say": "words", "letters": 1}),
+    (r"^\| What is the (\d) in ([\d.]+) worth\? Circle it\. a\) [\d.]+ b\) [\d.]+ c\) [\d.]+$", {"kind": "worth", "q": "what", "letters": 1}),
+    (r"^\| Which digit of ([\d.]+) is in the (tenths|hundredths|thousandths) place\? Circle\. \d \d \d$", {"kind": "digit"}),
+    (r"^\| Circle (\d) (tenths|hundredths|thousandths)\. [\d.]+ [\d.]+ [\d.]+$", {"kind": "find", "nch": 3}),
+    (r"^Which is (\d) (tenths|hundredths|thousandths)\? Circle one\. \| [\d.]+ [\d.]+ [\d.]+ [\d.]+$", {"kind": "find", "q": "which"}),
+    (r"^Which decimal is (1) (tenth|hundredth|thousandth)\? Circle it\. \| a\) [\d.]+ b\) [\d.]+ c\) [\d.]+ d\) [\d.,]+$", {"kind": "find", "q": "whichdec", "letters": 1}),
+    (r"^Circle the word form of 0\.(0*)\d\. \| \d tenths \d hundredths$", {"kind": "wordform"}),
+    (r"^Which number has \d ones and \d tenths\? Circle it\. \| a\) \d+ b\) [\d.]+ c\) [\d.]+ d\) [\d.]+$", {"kind": "parts", "letters": 1, "tier": 0}),
+    (r"^(\d) squares are shaded\. Circle the decimal\. \| 0\.\d 0\.0\d$", {"kind": "squares", "tier": 0}),
+    (r"^\| Is \d+\.(\d+) closer to \d+ or \d+\? Circle (it|the number)\. \d+ \d+$", {"kind": "closer"}),
+    (r"^\| Circle the (numerator|denominator) of (\d+)/(\d+)\. \d+ \d+$", {"kind": "numden", "q": "of"}),
+    (r"^\| In (\d+)/(\d+), which number is the (numerator|denominator)\? Circle\. \d+ \d+$", {"kind": "numden", "q": "in"}),
+    (r"^\| (\d+)/(\d+): which number is the (numerator|denominator)\? Circle\. \d+ \d+$", {"kind": "numden", "q": "colon"}),
+    (r"^\| Circle the (numerator|denominator)\.\[PIC\] (\d+) (\d+)$", {"kind": "numden", "q": "pic"}),
+    (r"^\| Which number is the (numerator|denominator)\? \[PIC\] (\d+) (\d+)$", {"kind": "numden", "q": "picq"}),
+]
+
+
+def which10_params(text, answer, pic, P):
+    for rx, base in _W10:
+        m = re.match(rx, text)
+        if not m:
+            continue
+        Q = dict(base, key=None)
+        k = base["kind"]
+        if k == "worth":
+            num = m.group(1) if base["q"] != "what" and base["q"] != "value" else m.group(2)
+            Q["tier"] = len(num.split(".")[1]) if "." in num else 0
+        elif k == "digit":
+            Q["tier"] = {"tenths": 0, "hundredths": 1, "thousandths": 2}[m.group(2)]
+        elif k == "find":
+            Q["tier"] = {"tenth": 0, "hundredth": 1, "thousandth": 2}[m.group(2).rstrip("s")]
+        elif k == "wordform":
+            Q["tier"] = len(m.group(1))
+        elif k == "closer":
+            Q["tier"] = len(m.group(1)) - 1
+            if m.group(2) == "the number":
+                Q["tail"] = "number"
+        elif k == "numden":
+            g = [x for x in m.groups() if x and x.isdigit()]
+            w = next(x for x in m.groups() if x in ("numerator", "denominator"))
+            n, d = int(g[0]), int(g[1])
+            Q["w"] = w
+            Q["tier"] = 2 if n > d else 0 if d <= 5 else 1
+        return Q
+    return {}
+
+
+WP10_PAT = r"^(?:The (house|tree|car) is the whole\. Circle the parts(?: of the (?:house|tree|car))?\.|A (hand) is the whole\. Circle all the parts\.) \| ([a-z]+(?: [a-z]+){2,5})$"
+
+
+def wholeparts10_params(text, answer, pic, P):
+    m = re.match(WP10_PAT, text)
+    if not m:
+        return {}
+    n = len(m.group(3).split())
+    Q = {"tier": n - 3, "key": None}
+    if m.group(2) or "Circle the parts." in text:
+        Q["ask"] = "all"
+    return Q
+
+
+PV10 = r"^(?:Draw counters to show (\d+\.\d+)\. \|(?: tenths hundredths)?|Write (\d+\.\d+) in the chart\.( One digit in each column\.)? \|)$"
+
+
+def pv10_tier(n):
+    w, f = n.split(".")
+    if len(w) > 1:
+        return 4
+    return 0 if len(f) == 1 else (2 if "0" in f else 1) if len(f) == 2 else 3
+
+
+def pv10_params(text, answer, pic, P):
+    m = re.match(PV10, text)
+    if not m:
+        return {}
+    Q = {"form": "draw" if m.group(1) else "write", "tier": pv10_tier(m.group(1) or m.group(2)), "key": None}
+    if m.group(3):
+        Q["one"] = 1
+    return Q
+
+
+NL10 = r"^(?:Draw (?:an arrow|arrows) (to show |to )(\d+\.\d+(?:(?:, | and )\d+\.\d+){0,3})\.|Mark and label each point: ((?:[A-D] is \d+\.\d+\.(?: |$)){2,4})|Mark and label each point on the number line: ([A-D] \d+\.\d+(?:, [A-D] \d+\.\d+){1,3})) \|$"
+
+
+def numline10_params(text, answer, pic, P):
+    m = re.match(NL10.replace("(?: |$)", " ?"), text)
+    if not m:
+        return {}
+    vals = re.findall(r"\d+\.\d+", text)
+    dps = {len(v.split(".")[1]) for v in vals}
+    if len(dps) != 1:
+        return {}
+    dp = dps.pop()
+    if dp > 1 and len({v[:-1] for v in vals}) != 1:
+        return {}  # hundredths (thousandths) on one line between two tenths (hundredths)
+    ask = "label" if m.group(3) else "label2" if m.group(4) else "show" if m.group(1) == "to show " else "to"
+    labels = _pic_text(pic).split()
+    if dp == 1:
+        if len({v.split(".")[0] for v in vals}) != 1:
+            return {}
+        tier = 0 if len(labels) == 3 else 2 if vals[0].split(".")[0] != "0" else 1
+    else:
+        tier = dp + 1
+    return {"form": "mark", "ask": ask, "k": len(vals), "tier": tier, "key": None}
+
+
+IV10 = r"^(?:Draw marks to split the line into (\d+) equal intervals\.( Use the dots\.)? \| I drew marks\.|1\. Split the line into (\d+) equal intervals\. 2\. Mark (\d+)/(\d+) as point A\. \|)$"
+
+
+def intervals10_params(text, answer, pic, P):
+    m = re.match(IV10, text)
+    if not m:
+        return {}
+    d = int(m.group(1) or m.group(3))
+    if m.group(3) and int(m.group(5)) != d:
+        return {}
+    Q = {"ask": "draw" if m.group(1) else "drawmark", "tier": _iv_tier(d), "key": None}
+    if m.group(2):
+        Q["dots"] = 1
+    return Q
+
+
+SH10 = [
+    (r"^Draw a line to make 2 equal parts\. \|$", {"form": "line", "k": 1, "tier": 0}),
+    (r"^Draw 1 line\. Split the (rectangle|square) into 2 equal parts\. \|$", {"form": "line", "tier": 0}),
+    (r"^Draw 1 line\. Split the (rectangle|square) in half\. \|$", {"form": "line", "half": 1, "tier": 0}),
+    (r"^Shade (\d+)/(\d+) on the bars\. Then convert\. \|$", {"form": "bars"}),
+    (r"^Shade (\d+) (\d+)/(\d+) on the bars\. Then convert\. \|$", {"form": "bars", "dir": "toimp"}),
+    (r"^Shade the bottom bar\. Find a fraction equivalent to (\d+)/(\d+)\. \|$", {"form": "same", "ask": "find"}),
+]
+_SAME_PAIRS = [[[2, 2], [3, 2], [2, 3]], [[4, 2], [3, 3], [2, 4]], [[5, 2], [4, 3], [6, 2], [3, 4]], [[5, 3], [4, 4], [6, 3]]]
+
+
+def shade10_params(text, answer, pic, P):
+    for rx, base in SH10:
+        m = re.match(rx, text)
+        if not m:
+            continue
+        Q = dict(base, key=None)
+        if "rectangle" in text:
+            Q["bar"] = "rectangle"
+        if base["form"] == "bars":
+            g = [int(x) for x in m.groups()]
+            n, d = (g[0], g[1]) if len(g) == 2 else (g[0] * g[2] + g[1], g[2])
+            nb = -(-n // d)
+            if n % d == 0 or nb < 2 or nb > 4:
+                return {}
+            Q["tier"] = nb - 2
+        if base["form"] == "same":
+            a, b = int(m.group(1)), int(m.group(2))
+            f = re.search(r"= (\d+)/(\d+)", answer or "")
+            if not f or int(f.group(2)) % b:
+                return {}
+            pair = [b, int(f.group(2)) // b]
+            t = next((i for i, ps in enumerate(_SAME_PAIRS) if pair in ps), None)
+            if t is None:
+                return {}
+            Q["tier"] = t
+        return Q
+    return {}
+
+
+CI10 = r"^1 group is circled\. Write the fraction that is circled\. \| groups 1$"
+
+
+def circled10_params(text, answer, pic, P):
+    m = re.match(r"^(\d+) equal groups\. 1/\1 is circled", answer or "")
+    if not re.match(CI10, text) or not m:
+        return {}
+    n = int(m.group(1))
+    return {"kind": "groups", "tier": 0 if n <= 4 else 1 if n <= 7 else 2, "key": None}
+
+
+ROUND10_PARAMS.update(fractions_which=which10_params, fractions_wholeparts=wholeparts10_params, fractions_dec_pv=pv10_params,
+                      fractions_dec_numline=numline10_params, fractions_intervals=intervals10_params, fractions_shade=shade10_params,
+                      fractions_circled=circled10_params)
+NO_CHOICES.update({"fractions_which", "fractions_wholeparts"})
+ROUND10_RULES += [
+    {"type": "fractions_which", "grades": "G3 G4 G5", "note": "round 10: circle the one (numerator or denominator, a digit's value, the decimal, the closer whole number)",
+     "pattern": "|".join("(?:" + rx + ")" for rx, b in _W10)},
+    {"type": "fractions_wholeparts", "grades": "G1", "note": "round 10: circle the parts of a whole", "pattern": WP10_PAT},
+    {"type": "fractions_dec_pv", "grades": "G3 G4 G5", "note": "round 10: draw counters (teacher check) or write the digits in a place value chart", "pattern": PV10},
+    {"type": "fractions_dec_numline", "grades": "G3 G4", "note": "round 10: draw arrows or mark and label points on a decimal line (teacher check)", "pattern": NL10.replace("(?: |$)", " ?")},
+    {"type": "fractions_intervals", "grades": "G3", "note": "round 10: draw the marks of equal intervals (teacher check)", "pattern": IV10},
+    {"type": "fractions_shade", "grades": "K G1 G4", "note": "round 10: draw a line to split a shape (teacher check), shade bars then convert, find an equivalent fraction", "pattern": "|".join("(?:" + rx + ")" for rx, b in SH10)},
+    {"type": "fractions_circled", "grades": "G1", "note": "round 10: the unit fraction of circled groups", "pattern": CI10},
 ]
