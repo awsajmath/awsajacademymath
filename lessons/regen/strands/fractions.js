@@ -2906,6 +2906,21 @@
       };
     }
   });
+  // ---------------------------------------------------------------- 5g. the lesson's own problems for the demo (round 5)
+  demo('fractions_claim', [{ label: 'G4, Tiny says 4 2/9 + 5/9 = 7/9', params: { grade: 'G4', kind: 'mixsum', ask: 'yesno', tier: 1 },
+    values: { kind: 'mixsum', s: '4 2/9 + 5/9 = 7/9', truth: false, right: '4 2/9 + 5/9 = 4 7/9', why: 'the whole number 4 is missing.', work: '2/9 + 5/9 = 7/9, and 4 more: 4 7/9', ctx: 7 },
+    src: 'G4 Add to a mixed number · You Do (exact)' }]);
+  demo('fractions_shapepick', [{ label: 'G1, circle all the shapes that show one half', params: { grade: 'G1', ask: 'half', all: 1, words: 'that show one half', tier: 0 },
+    values: { ask: 'half', opts: [{ shape: 'bar', n: 2, k: 1, eq: true, sizes: [0.5, 0.5], shaded: [0] }, { shape: 'pie', n: 2, k: 1, eq: false, sizes: [0.33, 0.67], shaded: [0] }, { shape: 'square', n: 2, k: 1, eq: true, sizes: [0.5, 0.5], shaded: [0] }] },
+    src: 'G1 Recognise a half · We Do 1 (like)' }]);
+  demo('fractions_shade', [{ label: 'G1, color one half of the square', params: { grade: 'G1', form: 'color', fw: 'words', tier: 0 }, values: { form: 'color', n: 1, d: 2, shape: 'square' }, src: 'G1 Recognise a half · We Do 2 (exact)' },
+    { label: 'G3, shade the hundred square to show 0.35', params: { grade: 'G3', form: 'color', fw: 'dec', tier: 1 }, values: { form: 'color', n: 35, d: 100, shape: 'h100' }, src: 'G3 Hundredths as decimals · You Do 3 (exact)' }]);
+  demo('fractions_circleall', [{ label: 'G4, circle all the numbers that round to 8', params: { grade: 'G4', kind: 'roundto', tier: 1 },
+    values: { kind: 'roundto', one: false, lead: 'Circle all the numbers that round to 8.', rule: 'Look at the tenths digit. 5 or more rounds up.', x: '8',
+      items: [{ s: '7.5', ok: true, why: '' }, { s: '8.4', ok: true, why: '' }, { s: '8.5', ok: false, why: '8.5 rounds to 9.' }, { s: '7.49', ok: false, why: '7.49 rounds to 7.' }] },
+    src: 'G4 Round to the nearest whole number · You Do 3 (exact)' }]);
+  demo('fractions_scale', [{ label: 'G5, 3/4 × 8 ○ 8', params: { grade: 'G5', form: 'cmp', tier: 2 }, values: { form: 'cmp', f: { s: '3/4', q: { n: 3, d: 4 } }, n: 8 }, src: 'G5 Multiplication as scaling · I Do 2 (exact)' }]);
+  demo('fractions_grid', [{ label: 'G2, 3 rows and 4 columns', params: { grade: 'G2', form: 'draw', tier: 1 }, values: { form: 'draw', rows: 3, cols: 4, wide: null, part: '' }, src: 'G2 Partition a rectangle into rows and columns · You Do 3 (exact)' }]);
   // ======================================================================== END ROUND 5
 
   Regen.fractions = { gcd: gcd, lcm: lcm, low: low, toMixed: toMixed, dstr: dstr, types: Object.keys(DEFS) };
