@@ -1,0 +1,47 @@
+{
+ "warm-0": {
+  "goal": "We find: 5 − 1 = ?",
+  "steps": [
+   "Count the counters: 5.",
+   "Take away 1.",
+   "Count the counters left: 1, 2, 3, 4.",
+   "So 5 − 1 = 4."
+  ],
+  "why": "5 take away 1 leaves 4.",
+  "say": [
+   "5 take away 1.",
+   "Count the counters left.",
+   "5 − 1 = 4."
+  ],
+  "answer": "5 − 1 = 4."
+ },
+ "warm-2": {
+  "goal": "We decide: which line is shorter?",
+  "steps": [
+   "They start at the same line.",
+   "The top line stops first.",
+   "So circle the top line. It is shorter."
+  ],
+  "why": "From the same start, the one that stops first is shorter.",
+  "say": [
+   "The starts line up.",
+   "The shorter line stops first."
+  ],
+  "answer": "The top line is shorter."
+ },
+ "warm-3": {
+  "goal": "We find: 1 full ten frame and 9 more = ?",
+  "steps": [
+   "The full frame is 10.",
+   "Count on 9 ones from 10.",
+   "So 10 and 9 more is 19."
+  ],
+  "why": "1 ten is 10. 9 more ones make 19.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 9 more is 19."
+  ],
+  "answer": "10 and 9 more is 19."
+ }
+}

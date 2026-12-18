@@ -1,0 +1,373 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 5 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 5 is 2 and 3.",
+   "10 and 3 more is 13.",
+   "So 8 + 5 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "8 and 2 make 10.",
+   "5 is 2 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "8 + 5 = 13."
+ },
+ "warm-1": {
+  "goal": "We find: 14 − 6 = ?",
+  "steps": [
+   "Start at 14.",
+   "Jump back 4 to 10. 6 is 4 and 2.",
+   "10 − 2 = 8.",
+   "So 14 − 6 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 6 = 14.",
+  "say": [
+   "Jump back 4 to 10.",
+   "2 more back is 8.",
+   "14 − 6 = 8."
+  ],
+  "answer": "14 − 6 = 8."
+ },
+ "warm-2": {
+  "goal": "We find: 6 tens and 2 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50, 60.",
+   "Count on 2 ones from 60.",
+   "So 6 tens is 60. 2 more ones: 62."
+  ],
+  "why": "6 tens is 60. 2 more ones make 62.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "6 tens and 2 ones is 62."
+  ],
+  "answer": "6 tens and 2 ones is 62."
+ },
+ "warm-3": {
+  "goal": "We find: 3 tens and 5 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30.",
+   "Count on 5 ones from 30.",
+   "So 3 tens is 30. 5 more ones: 35."
+  ],
+  "why": "3 tens is 30. 5 more ones make 35.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "3 tens and 5 ones is 35."
+  ],
+  "answer": "3 tens and 5 ones is 35."
+ },
+ "pre-0": {
+  "goal": "We find: how many tens? How many ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "So there are 5 tens and 3 ones."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "5 tens and 3 ones."
+  ],
+  "answer": "There are 5 tens and 3 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "pre-2": {
+  "goal": "We find: 4 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 4 tens in 10s. Touch each one.",
+   "So 4 tens is 40."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40: 4 tens is 40.",
+  "say": [
+   "Count in 10s.",
+   "10, 20, 30, 40.",
+   "4 tens is 40."
+  ],
+  "answer": "4 tens is 40."
+ },
+ "ido-0": {
+  "goal": "We find: 53 = ? tens + ? ones and 53 = ? + ?",
+  "steps": [
+   "Count the tens: the first digit of 53.",
+   "Count the ones: the last digit of 53.",
+   "The tens are worth the tens digit, then a 0.",
+   "So 53 = 5 tens + 3 ones = 50 + 3."
+  ],
+  "why": "5 tens is worth 50. 3 ones is worth 3.",
+  "say": [
+   "53 is 5 tens, 3 ones.",
+   "5 tens is 50.",
+   "53 = 50 + 3."
+  ],
+  "answer": "53 = 5 tens + 3 ones = 50 + 3.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: 76 = ? + ?",
+  "steps": [
+   "76 is 7 tens and 6 ones.",
+   "7 tens is worth 7 tens: the tens digit, then a 0.",
+   "The ones digit is worth just its own number.",
+   "So 76 = 70 + 6."
+  ],
+  "why": "Expanded form shows the value of each digit: 70 and 6.",
+  "say": [
+   "76 is 7 tens, 6 ones.",
+   "7 tens is 70.",
+   "76 = 70 + 6."
+  ],
+  "answer": "76 = 70 + 6."
+ },
+ "wedo-0": {
+  "goal": "We find: 64 = ? + ?",
+  "steps": [
+   "64 = 6 tens + 4 ones.",
+   "6 tens is worth the tens digit, then a 0.",
+   "4 ones is worth 4.",
+   "So 64 = 60 + 4."
+  ],
+  "why": "6 tens is worth 60. 4 ones is worth 4.",
+  "say": [
+   "64 is 6 tens, 4 ones.",
+   "6 tens is 60.",
+   "64 = 60 + 4."
+  ],
+  "answer": "64 = 60 + 4."
+ },
+ "wedo-1": {
+  "goal": "We find: the tens, the ones and the number.",
+  "steps": [
+   "Count the rods: each rod is 1 ten.",
+   "Count the cubes: each cube is 1 one.",
+   "The tens are worth the tens digit, then a 0.",
+   "So 8 tens and 1 one: 80 + 1 = 81."
+  ],
+  "why": "8 tens is worth 80. 1 more one makes 81.",
+  "say": [
+   "Count the tens.",
+   "Count the ones.",
+   "80 + 1 = 81."
+  ],
+  "answer": "8 tens and 1 one: 80 + 1 = 81.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-2": {
+  "goal": "We find: 44 = ? + ?",
+  "steps": [
+   "44 is 4 tens and 4 ones.",
+   "4 tens is worth 4 tens: the tens digit, then a 0.",
+   "The ones digit is worth just its own number.",
+   "So 44 = 40 + 4."
+  ],
+  "why": "Expanded form shows the value of each digit: 40 and 4.",
+  "say": [
+   "44 is 4 tens, 4 ones.",
+   "4 tens is 40.",
+   "44 = 40 + 4."
+  ],
+  "answer": "44 = 40 + 4."
+ },
+ "wedo-3": {
+  "goal": "We decide: is the missing number 48?",
+  "steps": [
+   "Read each part. 80 is 8 tens. 4 is 4 ones.",
+   "Write the tens digit first, then the ones digit.",
+   "8 tens and 4 ones is not 48. 48 has 4 tens.",
+   "So circle False. 4 + 80 = 84."
+  ],
+  "why": "The order of the parts does not matter. The tens digit still comes first.",
+  "say": [
+   "80 is 8 tens.",
+   "4 is 4 ones.",
+   "4 + 80 = 84."
+  ],
+  "answer": "False. 4 + 80 = 84."
+ },
+ "youdo-0": {
+  "goal": "We find: 36 = ? + ?",
+  "steps": [
+   "36 is 3 tens and 6 ones.",
+   "3 tens is worth 3 tens: the tens digit, then a 0.",
+   "The ones digit is worth just its own number.",
+   "So 36 = 30 + 6."
+  ],
+  "why": "Expanded form shows the value of each digit: 30 and 6.",
+  "say": [
+   "36 is 3 tens, 6 ones.",
+   "3 tens is 30.",
+   "36 = 30 + 6."
+  ],
+  "answer": "36 = 30 + 6."
+ },
+ "youdo-1": {
+  "goal": "We find: 42 = ? + ?",
+  "steps": [
+   "42 is 4 tens and 2 ones.",
+   "4 tens is worth 4 tens: the tens digit, then a 0.",
+   "The ones digit is worth just its own number.",
+   "So 42 = 40 + 2."
+  ],
+  "why": "Expanded form shows the value of each digit: 40 and 2.",
+  "say": [
+   "42 is 4 tens, 2 ones.",
+   "4 tens is 40.",
+   "42 = 40 + 2."
+  ],
+  "answer": "42 = 40 + 2."
+ },
+ "youdo-2": {
+  "goal": "We find: 29 = ? + ?",
+  "steps": [
+   "29 is 2 tens and 9 ones.",
+   "2 tens is worth 2 tens: the tens digit, then a 0.",
+   "The ones digit is worth just its own number.",
+   "So 29 = 20 + 9."
+  ],
+  "why": "Expanded form shows the value of each digit: 20 and 9.",
+  "say": [
+   "29 is 2 tens, 9 ones.",
+   "2 tens is 20.",
+   "29 = 20 + 9."
+  ],
+  "answer": "29 = 20 + 9."
+ },
+ "exit-0": {
+  "goal": "We find: 68 in expanded form.",
+  "steps": [
+   "68 is 6 tens and 8 ones.",
+   "6 tens is worth 6 tens: the tens digit, then a 0.",
+   "The ones digit is worth just its own number.",
+   "So 68 = 60 + 8."
+  ],
+  "why": "Expanded form shows the value of each digit: 60 and 8.",
+  "say": [
+   "68 is 6 tens, 8 ones.",
+   "6 tens is 60.",
+   "68 = 60 + 8."
+  ],
+  "answer": "68 = 60 + 8.",
+  "note": "Exit answer key is empty; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is 7 + 60 = 76?",
+  "steps": [
+   "60 is 6 tens. 7 is 7 ones.",
+   "Write the tens digit first, then the ones digit.",
+   "6 tens and 7 ones is not 76. 76 has 7 tens.",
+   "So circle False. 7 + 60 = 67."
+  ],
+  "why": "The order of the parts does not matter. 60 + 7 and 7 + 60 are both 67.",
+  "say": [
+   "60 is 6 tens.",
+   "7 is 7 ones.",
+   "7 + 60 = 67."
+  ],
+  "answer": "False. 7 + 60 = 67.",
+  "note": "Exit answer key is empty; the answer is worked out from the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: 60 + 7 = ?",
+  "steps": [
+   "60 is 6 tens.",
+   "7 is 7 ones.",
+   "Write the tens digit, then the ones digit.",
+   "So 60 + 7 = 67."
+  ],
+  "why": "6 tens and 7 ones is 67.",
+  "say": [
+   "60 is 6 tens.",
+   "7 is 7 ones.",
+   "60 + 7 = 67."
+  ],
+  "answer": "60 + 7 = 67."
+ },
+ "youdo-4": {
+  "goal": "We find: 52 in expanded form.",
+  "steps": [
+   "52 is 5 tens and 2 ones.",
+   "5 tens is worth 5 tens: the tens digit, then a 0.",
+   "The ones digit is worth just its own number.",
+   "So 52 = 50 + 2."
+  ],
+  "why": "Expanded form shows the value of each digit: 50 and 2.",
+  "say": [
+   "52 is 5 tens, 2 ones.",
+   "5 tens is 50.",
+   "52 = 50 + 2."
+  ],
+  "answer": "52 = 50 + 2."
+ },
+ "youdo-5": {
+  "goal": "We find: 47 drawn in tens and ones, and 47 = ? + ?",
+  "steps": [
+   "Say 47. Draw a rod for each ten.",
+   "Draw a cube for each one.",
+   "The rods are worth the tens digit, then a 0.",
+   "So draw 4 tens and 7 ones. 47 = 40 + 7."
+  ],
+  "why": "4 tens is worth 40. 7 ones is worth 7.",
+  "say": [
+   "47 is 4 tens, 7 ones.",
+   "4 tens is 40.",
+   "47 = 40 + 7."
+  ],
+  "answer": "Draw 4 tens and 7 ones. 47 = 40 + 7."
+ },
+ "youdo-6": {
+  "goal": "We decide: which are equal to 58?",
+  "steps": [
+   "50 + 8: 5 tens and 8 ones. Yes.",
+   "5 + 8: only 13. No.",
+   "8 + 50: 5 tens and 8 ones. Yes.",
+   "80 + 5: 8 tens and 5 ones. No.",
+   "So circle 50 + 8 and 8 + 50."
+  ],
+  "why": "58 is 5 tens and 8 ones. The order of the parts does not matter.",
+  "say": [
+   "58 is 5 tens, 8 ones.",
+   "Find 50 and 8.",
+   "50 + 8 and 8 + 50."
+  ],
+  "answer": "50 + 8 and 8 + 50 are equal to 58."
+ },
+ "youdo-7": {
+  "goal": "We find: why 45 = 40 + 5.",
+  "steps": [
+   "Say 45. The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "45 has 4 tens and 5 ones.",
+   "Each ten is 10. Count the tens in 10s.",
+   "So 4 tens is 40, and 45 = 40 + 5."
+  ],
+  "why": "The 4 in 45 is in the tens place, so it is worth 40.",
+  "say": [
+   "45 is 4 tens, 5 ones.",
+   "4 tens is 40.",
+   "45 = 40 + 5."
+  ],
+  "answer": "45 has 4 tens and 5 ones. 4 tens is 40, so 45 = 40 + 5."
+ },
+ "youdo-8": {
+  "goal": "We decide: which is equal to 93?",
+  "steps": [
+   "93 is 9 tens and 3 ones.",
+   "9 tens is worth 90. 3 ones is worth 3.",
+   "9 + 3 is only 12. 30 + 9 is 39.",
+   "So circle b) 90 + 3."
+  ],
+  "why": "The tens digit 9 is worth 90.",
+  "say": [
+   "93 is 9 tens, 3 ones.",
+   "9 tens is 90.",
+   "Circle 90 + 3."
+  ],
+  "answer": "Circle b) 90 + 3."
+ }
+}

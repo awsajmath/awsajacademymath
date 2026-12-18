@@ -1,0 +1,382 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 4 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 4 is 1 and 3.",
+   "10 and 3 more is 13.",
+   "So 9 + 4 = 13."
+  ],
+  "why": "We made 10 first. 10 and 3 make 13.",
+  "say": [
+   "9 and 1 make 10.",
+   "4 is 1 and 3.",
+   "10 and 3 is 13."
+  ],
+  "answer": "9 + 4 = 13."
+ },
+ "warm-1": {
+  "goal": "We find: 15 − 7 = ?",
+  "steps": [
+   "Start at 15.",
+   "Jump back 5 to 10. 7 is 5 and 2.",
+   "10 − 2 = 8.",
+   "So 15 − 7 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 7 = 15.",
+  "say": [
+   "Jump back 5 to 10.",
+   "2 more back is 8.",
+   "15 − 7 = 8."
+  ],
+  "answer": "15 − 7 = 8."
+ },
+ "warm-2": {
+  "goal": "We find: 4 tens and 7 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40.",
+   "Count on 7 ones from 40.",
+   "So 4 tens is 40. 7 more ones: 47."
+  ],
+  "why": "4 tens is 40. 7 more ones make 47.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "4 tens and 7 ones is 47."
+  ],
+  "answer": "4 tens and 7 ones is 47."
+ },
+ "pre-2": {
+  "goal": "We find: how many tens? How many ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "So there are 3 tens and 5 ones."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "3 tens and 5 ones."
+  ],
+  "answer": "There are 3 tens and 5 ones.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "ido-1": {
+  "goal": "We find: 83 in words.",
+  "steps": [
+   "83 is 8 tens and 3 ones.",
+   "Say the tens word for 8 tens.",
+   "Say the ones word for 3.",
+   "Write them with a hyphen between.",
+   "So 83 is eighty-three."
+  ],
+  "why": "8 tens is eighty. 3 is three. A hyphen joins them.",
+  "say": [
+   "8 tens is eighty.",
+   "Three is the ones word.",
+   "83 is eighty-three."
+  ],
+  "answer": "83 in words is eighty-three."
+ },
+ "wedo-2": {
+  "goal": "We find: 39 in words.",
+  "steps": [
+   "39 is 3 tens and 9 ones.",
+   "Say the tens word for 3 tens.",
+   "Say the ones word for 9.",
+   "Write them with a hyphen between.",
+   "So 39 is thirty-nine."
+  ],
+  "why": "3 tens is thirty. 9 is nine. A hyphen joins them.",
+  "say": [
+   "3 tens is thirty.",
+   "Nine is the ones word.",
+   "39 is thirty-nine."
+  ],
+  "answer": "39 in words is thirty-nine."
+ },
+ "youdo-0": {
+  "goal": "We find: 70 in words.",
+  "steps": [
+   "70 is 7 tens and 0 ones.",
+   "Say the tens word.",
+   "So 70 is seventy."
+  ],
+  "why": "7 tens is seventy. There are no ones to add.",
+  "say": [
+   "70 is 7 tens.",
+   "Say the tens word.",
+   "70 is seventy."
+  ],
+  "answer": "70 in words is seventy.",
+  "note": "Card fault: the key text starts with the card text (for example \"1★Write 70 in words.seventy\")."
+ },
+ "youdo-1": {
+  "goal": "We find: 21 in words.",
+  "steps": [
+   "21 is 2 tens and 1 one.",
+   "Say the tens word for 2 tens.",
+   "Say the ones word for 1.",
+   "Write them with a hyphen between.",
+   "So 21 is twenty-one."
+  ],
+  "why": "2 tens is twenty. 1 is one. A hyphen joins them.",
+  "say": [
+   "2 tens is twenty.",
+   "One is the ones word.",
+   "21 is twenty-one."
+  ],
+  "answer": "21 in words is twenty-one.",
+  "note": "Card fault: the key text starts with the card text (for example \"1★Write 70 in words.seventy\")."
+ },
+ "youdo-2": {
+  "goal": "We find: 62 in words.",
+  "steps": [
+   "62 is 6 tens and 2 ones.",
+   "Say the tens word for 6 tens.",
+   "Say the ones word for 2.",
+   "Write them with a hyphen between.",
+   "So 62 is sixty-two."
+  ],
+  "why": "6 tens is sixty. 2 is two. A hyphen joins them.",
+  "say": [
+   "6 tens is sixty.",
+   "Two is the ones word.",
+   "62 is sixty-two."
+  ],
+  "answer": "62 in words is sixty-two.",
+  "note": "Card fault: the key text starts with the card text (for example \"1★Write 70 in words.seventy\")."
+ },
+ "youdo-5": {
+  "goal": "We find: 87 in words.",
+  "steps": [
+   "87 is 8 tens and 7 ones.",
+   "Say the tens word for 8 tens.",
+   "Say the ones word for 7.",
+   "Write them with a hyphen between.",
+   "So 87 is eighty-seven."
+  ],
+  "why": "8 tens is eighty. 7 is seven. A hyphen joins them.",
+  "say": [
+   "8 tens is eighty.",
+   "Seven is the ones word.",
+   "87 is eighty-seven."
+  ],
+  "answer": "87 in words is eighty-seven."
+ },
+ "ido-0": {
+  "goal": "We find: 76 in words.",
+  "steps": [
+   "76 is 7 tens and 6 ones.",
+   "Find the tens word for 7 tens in the word bank.",
+   "Find the ones word for 6.",
+   "Write them with a hyphen between.",
+   "So 76 is seventy-six."
+  ],
+  "why": "7 tens is seventy. 6 is six. A hyphen joins them.",
+  "say": [
+   "7 tens is seventy.",
+   "Six is the ones word.",
+   "76 is seventy-six."
+  ],
+  "answer": "76 in words is seventy-six."
+ },
+ "ido-2": {
+  "goal": "We find: fifty-eight as a numeral.",
+  "steps": [
+   "fifty is 5 tens.",
+   "eight is 8 ones.",
+   "Write the tens digit, then the ones digit.",
+   "So fifty-eight = 58."
+  ],
+  "why": "fifty tells the tens. eight tells the ones.",
+  "say": [
+   "fifty is 5 tens.",
+   "eight is 8 ones.",
+   "fifty-eight is 58."
+  ],
+  "answer": "fifty-eight = 58."
+ },
+ "wedo-0": {
+  "goal": "We find: 54 in words.",
+  "steps": [
+   "5 tens is fifty.",
+   "4 ones is four.",
+   "Join the 2 words with a hyphen.",
+   "So 54 is fifty-four."
+  ],
+  "why": "The tens word comes first, then the ones word.",
+  "say": [
+   "5 tens is fifty.",
+   "4 ones is four.",
+   "54 is fifty-four."
+  ],
+  "answer": "54 in words is fifty-four."
+ },
+ "wedo-1": {
+  "goal": "We find: the number in numerals and in words.",
+  "steps": [
+   "Count the tens in 10s.",
+   "Count on the ones.",
+   "Say the tens word, then the ones word.",
+   "So the number is 45: forty-five."
+  ],
+  "why": "4 tens and 5 ones is 45. 4 tens is forty. 5 is five.",
+  "say": [
+   "Count the tens, then the ones.",
+   "4 tens is forty.",
+   "45 is forty-five."
+  ],
+  "answer": "The number is 45: forty-five.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-3": {
+  "goal": "We find: how many cubes?",
+  "steps": [
+   "Each full row is 10 cubes. Count the full rows in 10s.",
+   "4 rows is 40.",
+   "Count on the cubes in the last row from 40.",
+   "So there are 48 cubes: 4 rows of 10 and 8."
+  ],
+  "why": "4 tens is 40. 8 more ones make 48.",
+  "say": [
+   "Count the full rows in 10s.",
+   "Count on the last row.",
+   "There are 48 cubes."
+  ],
+  "answer": "There are 48 cubes.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "wedo-4": {
+  "goal": "We decide: is the number after twenty-nine twenty-ten?",
+  "steps": [
+   "Count on from 29: 1 more.",
+   "29 + 1: 9 ones and 1 more make 1 new ten.",
+   "Now there are 3 tens and 0 ones.",
+   "So circle False. The number is thirty."
+  ],
+  "why": "10 ones make 1 ten. There is no number called twenty-ten.",
+  "say": [
+   "9 ones and 1 more.",
+   "That makes a new ten.",
+   "The number is thirty."
+  ],
+  "answer": "False. The number is thirty."
+ },
+ "exit-0": {
+  "goal": "We find: how many cubes, in numerals and in words.",
+  "steps": [
+   "Each full row is 10 cubes. Count the full rows in 10s.",
+   "Count on the cubes in the last row.",
+   "Say the tens word, then the ones word.",
+   "So there are 53 cubes: fifty-three."
+  ],
+  "why": "5 rows of 10 and 3 is 53. 5 tens is fifty. 3 is three.",
+  "say": [
+   "Count the rows in 10s.",
+   "Count on the ones.",
+   "53 is fifty-three."
+  ],
+  "answer": "There are 53 cubes: fifty-three.",
+  "note": "The numbers are only in the card's picture and the Exit key is empty; they are taken from the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: sixty-four as a numeral.",
+  "steps": [
+   "sixty is 6 tens.",
+   "four is 4 ones.",
+   "Write the tens digit, then the ones digit.",
+   "So sixty-four = 64."
+  ],
+  "why": "sixty tells the tens. four tells the ones.",
+  "say": [
+   "sixty is 6 tens.",
+   "four is 4 ones.",
+   "sixty-four is 64."
+  ],
+  "answer": "sixty-four = 64."
+ },
+ "youdo-4": {
+  "goal": "We find: how many cubes?",
+  "steps": [
+   "Each full row is 10 cubes. Count the full rows in 10s.",
+   "3 rows is 30.",
+   "Count on the cubes in the last row from 30.",
+   "So there are 36 cubes."
+  ],
+  "why": "3 tens is 30. 6 more ones make 36.",
+  "say": [
+   "Count the full rows in 10s.",
+   "Count on the last row.",
+   "There are 36 cubes."
+  ],
+  "answer": "There are 36 cubes.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-6": {
+  "goal": "We decide: which is forty-two?",
+  "steps": [
+   "forty is 4 tens.",
+   "two is 2 ones.",
+   "402 has 3 digits. 24 has 2 tens.",
+   "So circle b) 42."
+  ],
+  "why": "4 tens and 2 ones is 42.",
+  "say": [
+   "forty is 4 tens.",
+   "two is 2 ones.",
+   "Circle 42."
+  ],
+  "answer": "Circle b) 42."
+ },
+ "youdo-7": {
+  "goal": "We decide: which words are spelled the right way?",
+  "steps": [
+   "forty: check the word bank. Right.",
+   "fourty: no u in forty. Wrong.",
+   "twenty: check the word bank. Right.",
+   "twoty: not a word. Wrong.",
+   "So circle forty and twenty."
+  ],
+  "why": "forty has no u. 2 tens is twenty.",
+  "say": [
+   "forty: no u.",
+   "2 tens is twenty.",
+   "Circle forty and twenty."
+  ],
+  "answer": "forty and twenty are spelled the right way."
+ },
+ "youdo-8": {
+  "goal": "We decide: is 57 written as five-seven?",
+  "steps": [
+   "57 is 5 tens and 7 ones.",
+   "5 tens is not five. 5 tens is fifty.",
+   "7 ones is seven.",
+   "So circle False. 57 is fifty-seven."
+  ],
+  "why": "The tens word tells the tens: fifty, not five.",
+  "say": [
+   "5 tens is fifty.",
+   "7 ones is seven.",
+   "57 is fifty-seven."
+  ],
+  "answer": "False. 57 is fifty-seven."
+ },
+ "exit-1": {
+  "goal": "We find: ninety-one as a numeral.",
+  "steps": [
+   "ninety is 9 tens.",
+   "one is 1 one.",
+   "Write the tens digit, then the ones digit.",
+   "So ninety-one = 91."
+  ],
+  "why": "ninety tells the tens. one tells the ones.",
+  "say": [
+   "ninety is 9 tens.",
+   "one is 1 one.",
+   "ninety-one is 91."
+  ],
+  "answer": "ninety-one = 91."
+ }
+}

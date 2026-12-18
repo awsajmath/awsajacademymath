@@ -1,0 +1,48 @@
+{
+ "warm-3": {
+  "goal": "We find: 1 half of 18.",
+  "steps": [
+   "Draw a bar for 18 in 2 equal parts.",
+   "1 half is 1 part. Find 18 ÷ 2 = 9.",
+   "So 1 half of 18 = 9."
+  ],
+  "why": "2 equal parts of 9 make 18.",
+  "say": [
+   "1 half is 1 part.",
+   "18 ÷ 2 = 9.",
+   "1 half of 18 is 9."
+  ],
+  "answer": "1 half of 18 = 9."
+ },
+ "pre-1": {
+  "goal": "We find: half of 24.",
+  "steps": [
+   "Draw a bar for 24 in 2 equal parts.",
+   "Half is 1 part. Find 24 ÷ 2 = 12.",
+   "So half of 24 = 12."
+  ],
+  "why": "2 equal parts of 12 make 24.",
+  "say": [
+   "Half is 1 part.",
+   "24 ÷ 2 = 12.",
+   "Half of 24 is 12."
+  ],
+  "answer": "Half of 24 = 12."
+ },
+ "youdo-2": {
+  "goal": "We find: the area of the triangle, half of 10 square cm.",
+  "steps": [
+   "The rectangle is 10 square cm. The triangle is half of it.",
+   "Draw a bar for 10 in 2 equal parts.",
+   "Half is 1 part. Find 10 ÷ 2 = 5.",
+   "So the area of the triangle is 5 square cm."
+  ],
+  "why": "2 equal parts of 5 make 10.",
+  "say": [
+   "Half is 1 part.",
+   "10 ÷ 2 = 5.",
+   "Half of 10 is 5."
+  ],
+  "answer": "The area of the triangle is 5 square cm."
+ }
+}

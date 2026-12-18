@@ -1,0 +1,35 @@
+{
+ "youdo-3": {
+  "goal": "We find: one angle of a regular decagon.",
+  "steps": [
+   "Draw lines from 1 vertex: 10 − 2 = 8 triangles.",
+   "Each triangle has 180°: 8 × 180 = 1,440°.",
+   "Regular means all 10 angles are equal.",
+   "Share the total: 1,440 ÷ 10 = 144.",
+   "So one angle of the regular decagon is 144°."
+  ],
+  "why": "All 10 equal angles add to 1,440°, and 1,440 ÷ 10 = 144.",
+  "say": [
+   "Triangles = sides − 2.",
+   "8 × 180° = 1,440°.",
+   "1,440 ÷ 10 = 144.",
+   "One angle is 144°."
+  ],
+  "answer": "One angle of a regular decagon is 144°."
+ },
+ "warm-2": {
+  "goal": "We find: 2 kg 500 g = ? g.",
+  "steps": [
+   "Split it: 2 kg and 500 g.",
+   "1 kg = 1,000 g, so 2 kg = 2,000 g.",
+   "So 2 kg 500 g = 2,000 + 500 = 2,500 g."
+  ],
+  "why": "2 kg is 2,000 g, and 500 g more makes 2,500 g.",
+  "say": [
+   "Split it.",
+   "2 kg = 2,000 g.",
+   "Join: 2,500 g."
+  ],
+  "answer": "2 kg 500 g = 2,500 g."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: 3/4 of 20.",
+  "steps": [
+   "Draw a bar for 20 in 4 equal parts.",
+   "Find 1 part: 20 ÷ 4 = 5.",
+   "3/4 is 3 parts: 3 × 5 = 15.",
+   "So 3/4 of 20 = 15."
+  ],
+  "why": "1 part is 5, and 3/4 is 3 parts: 3 × 5 = 15.",
+  "say": [
+   "1 part: 20 ÷ 4 = 5.",
+   "3 parts: 3 × 5 = 15.",
+   "3/4 of 20 is 15."
+  ],
+  "answer": "3/4 of 20 = 15."
+ }
+}

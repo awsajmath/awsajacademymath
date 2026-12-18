@@ -1,0 +1,76 @@
+{
+ "warm-2": {
+  "goal": "We find: 7, 8, 9, ?",
+  "steps": [
+   "Count on. Each number is 1 more.",
+   "Start at 9. Jump +1.",
+   "9 + 1 = 10.",
+   "So the next number is 10."
+  ],
+  "why": "10 is 1 more than 9.",
+  "say": [
+   "Counting on, each is 1 more.",
+   "7, 8, 9, 10."
+  ],
+  "answer": "The next number is 10."
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 6 stars."
+  ],
+  "answer": "There are 6 stars."
+ },
+ "pre-2": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 7 apples."
+  ],
+  "answer": "There are 7 apples."
+ },
+ "warm-3": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "So there are 8 counters."
+  ],
+  "why": "5 on top and 3 more on the bottom make 8.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 8 counters."
+  ],
+  "answer": "There are 8 counters."
+ },
+ "pre-1": {
+  "goal": "We decide: which tower is shorter?",
+  "steps": [
+   "They stand on the same floor.",
+   "The 2nd tower has the lower top.",
+   "So circle the 2nd tower. It is shorter."
+  ],
+  "why": "On the same floor, the one with the lower top is shorter. It has 3 cubes.",
+  "say": [
+   "Fewer cubes make a shorter tower.",
+   "The 2nd tower is shorter."
+  ],
+  "answer": "The 2nd tower is shorter."
+ }
+}

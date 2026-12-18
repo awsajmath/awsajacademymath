@@ -1,0 +1,315 @@
+{
+ "warm-2": {
+  "goal": "We find: the total of QR 5, QR 1, 50 dh and 10 dh.",
+  "steps": [
+   "Count on the notes: QR 5, QR 6.",
+   "Then count on the coins in dirhams: 50, 60 dh.",
+   "So the total is QR 6 and 60 dh."
+  ],
+  "why": "The notes make QR 6 and the coins make 60 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 6.",
+   "The coins make 60 dh.",
+   "It is QR 6 and 60 dh."
+  ],
+  "answer": "The total is QR 6 and 60 dh."
+ },
+ "ido-0": {
+  "goal": "We find: 5 × 10.",
+  "steps": [
+   "Write 5 in a place value chart: 5 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "5 ones become 5 tens.",
+   "Write 0 in the empty ones place.",
+   "So 5 × 10 = 50."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 50 ÷ 10 = 5.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "5 × 10 = 50."
+  ],
+  "answer": "5 × 10 = 50."
+ },
+ "ido-1": {
+  "goal": "We find: 23 × 10.",
+  "steps": [
+   "Write 23 in a place value chart: 2 tens and 3 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "2 tens become 2 hundreds. 3 ones become 3 tens.",
+   "Write 0 in the empty ones place.",
+   "So 23 × 10 = 230."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 230 ÷ 10 = 23.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "23 × 10 = 230."
+  ],
+  "answer": "23 × 10 = 230."
+ },
+ "wedo-0": {
+  "goal": "We find: 7 × 10.",
+  "steps": [
+   "Write 7 in a place value chart: 7 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "7 ones become 7 tens.",
+   "Write 0 in the empty ones place.",
+   "So 7 × 10 = 70."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 70 ÷ 10 = 7.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "7 × 10 = 70."
+  ],
+  "answer": "7 × 10 = 70."
+ },
+ "wedo-1": {
+  "goal": "We find: 35 × 10.",
+  "steps": [
+   "Write 35 in a place value chart: 3 tens and 5 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "3 tens become 3 hundreds. 5 ones become 5 tens.",
+   "Write 0 in the empty ones place.",
+   "So 35 × 10 = 350."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 350 ÷ 10 = 35.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "35 × 10 = 350."
+  ],
+  "answer": "35 × 10 = 350."
+ },
+ "wedo-3": {
+  "goal": "We find: 45 × 10.",
+  "steps": [
+   "Write 45 in a place value chart: 4 tens and 5 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "4 tens become 4 hundreds. 5 ones become 5 tens.",
+   "Write 0 in the empty ones place.",
+   "So 45 × 10 = 450."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 450 ÷ 10 = 45.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "45 × 10 = 450."
+  ],
+  "answer": "45 × 10 = 450."
+ },
+ "youdo-0": {
+  "goal": "We find: 4 × 10, 9 × 10 and 6 × 10.",
+  "steps": [
+   "4 × 10: digits move 1 place left. 4 × 10 = 40.",
+   "9 × 10: digits move 1 place left. 9 × 10 = 90.",
+   "6 × 10: digits move 1 place left. 6 × 10 = 60.",
+   "So the answers are 40, 90 and 60."
+  ],
+  "why": "× 10 moves every digit 1 place to the left, each time.",
+  "say": [
+   "× 10: 1 place left.",
+   "Do each one.",
+   "40, 90, 60."
+  ],
+  "answer": "4 × 10 = 40. 9 × 10 = 90. 6 × 10 = 60."
+ },
+ "exit-0": {
+  "goal": "We find: 26 × 10.",
+  "steps": [
+   "Write 26 in a place value chart: 2 tens and 6 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "2 tens become 2 hundreds. 6 ones become 6 tens.",
+   "Write 0 in the empty ones place.",
+   "So 26 × 10 = 260."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 260 ÷ 10 = 26.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "26 × 10 = 260."
+  ],
+  "answer": "26 × 10 = 260."
+ },
+ "youdo-4": {
+  "goal": "We find: 31 × 10.",
+  "steps": [
+   "Write 31 in a place value chart: 3 tens and 1 one.",
+   "× 10: every digit moves 1 place to the left.",
+   "3 tens become 3 hundreds. 1 one becomes 1 ten.",
+   "Write 0 in the empty ones place.",
+   "So 31 × 10 = 310."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 310 ÷ 10 = 31.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "31 × 10 = 310."
+  ],
+  "answer": "31 × 10 = 310."
+ },
+ "ido-2": {
+  "goal": "We find: 40 × 3, using 4 × 3 = 12.",
+  "steps": [
+   "40 is 4 tens.",
+   "4 tens × 3 = 12 tens.",
+   "12 tens is 120.",
+   "So 40 × 3 = 120."
+  ],
+  "why": "4 × 3 = 12, so 4 tens × 3 = 12 tens, which is 120.",
+  "say": [
+   "4 × 3 = 12.",
+   "4 tens × 3 = 12 tens.",
+   "12 tens is 120."
+  ],
+  "answer": "40 × 3 = 120 (4 tens × 3 = 12 tens).",
+  "note": "The fact 40 × 3 is only in the picture; the key and guide give 4 tens × 3 = 12 tens."
+ },
+ "wedo-2": {
+  "goal": "We find: 70 × 6, using 7 × 6 = 42.",
+  "steps": [
+   "70 is 7 tens.",
+   "7 tens × 6 = 42 tens.",
+   "42 tens is 420.",
+   "So 70 × 6 = 420."
+  ],
+  "why": "7 × 6 = 42, so 7 tens × 6 = 42 tens, which is 420.",
+  "say": [
+   "7 × 6 = 42.",
+   "7 tens × 6 = 42 tens.",
+   "42 tens is 420."
+  ],
+  "answer": "70 × 6 = 420 (7 tens × 6 = 42 tens).",
+  "note": "The fact 70 × 6 is only in the picture; the key and guide give 7 tens × 6 = 42 tens."
+ },
+ "youdo-3": {
+  "goal": "We find: 60 × 5.",
+  "steps": [
+   "60 is 6 tens.",
+   "6 tens × 5 = 30 tens.",
+   "30 tens is 300.",
+   "So 60 × 5 = 300."
+  ],
+  "why": "6 × 5 = 30, so 6 tens × 5 = 30 tens, which is 300.",
+  "say": [
+   "6 × 5 = 30.",
+   "6 tens × 5 = 30 tens.",
+   "30 tens is 300."
+  ],
+  "answer": "60 × 5 = 300.",
+  "note": "The fact is only in the picture; the guide gives 6 tens × 5 = 30 tens."
+ },
+ "youdo-6": {
+  "goal": "We find: how many meters Sara runs.",
+  "steps": [
+   "Sara runs 30 m, 6 times: 30 × 6.",
+   "30 is 3 tens. 3 tens × 6 = 18 tens.",
+   "18 tens is 180.",
+   "So Sara runs 180 m."
+  ],
+  "why": "Check: 180 ÷ 6 = 30.",
+  "say": [
+   "30 × 6.",
+   "3 tens × 6 = 18 tens.",
+   "She runs 180 m."
+  ],
+  "answer": "Sara runs 180 m."
+ },
+ "exit-1": {
+  "goal": "We find: 50 × 4.",
+  "steps": [
+   "50 is 5 tens.",
+   "5 tens × 4 = 20 tens.",
+   "20 tens is 200.",
+   "So 50 × 4 = 200."
+  ],
+  "why": "5 × 4 = 20, so 5 tens × 4 = 20 tens, which is 200.",
+  "say": [
+   "5 × 4 = 20.",
+   "5 tens × 4 = 20 tens.",
+   "20 tens is 200."
+  ],
+  "answer": "50 × 4 = 200.",
+  "note": "Exit answer key is empty; 200 is worked out (5 tens × 4 = 20 tens)."
+ },
+ "youdo-1": {
+  "goal": "We find: 80 × 2 and 30 × 9.",
+  "steps": [
+   "80 is 8 tens. 8 tens × 2 = 16 tens: 160.",
+   "30 is 3 tens. 3 tens × 9 = 27 tens: 270.",
+   "So 80 × 2 = 160 and 30 × 9 = 270."
+  ],
+  "why": "8 × 2 = 16 and 3 × 9 = 27, so the answers are 16 tens and 27 tens.",
+  "say": [
+   "8 × 2 = 16. So 160.",
+   "3 × 9 = 27. So 270.",
+   "160 and 270."
+  ],
+  "answer": "80 × 2 = 160 and 30 × 9 = 270."
+ },
+ "youdo-2": {
+  "goal": "We find: how many pages Omar reads.",
+  "steps": [
+   "7 books of 40 pages: 7 × 40.",
+   "40 is 4 tens. 7 × 4 tens = 28 tens.",
+   "28 tens is 280.",
+   "So Omar reads 280 pages."
+  ],
+  "why": "Check: 280 ÷ 7 = 40.",
+  "say": [
+   "7 × 40.",
+   "7 × 4 tens = 28 tens.",
+   "Omar reads 280 pages."
+  ],
+  "answer": "Omar reads 280 pages."
+ },
+ "youdo-5": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "? × 10 = 140. Use the inverse: 140 ÷ 10.",
+   "÷ 10: digits move 1 place right. 14.",
+   "10 × ? = 670: 670 ÷ 10 = 67.",
+   "So 14 × 10 = 140 and 10 × 67 = 670."
+  ],
+  "why": "Check: 14 × 10 = 140 and 67 × 10 = 670.",
+  "say": [
+   "Use the inverse.",
+   "140 ÷ 10 = 14.",
+   "670 ÷ 10 = 67."
+  ],
+  "answer": "14 and 67."
+ },
+ "youdo-7": {
+  "goal": "We find: how much farther Ben walks than Eva.",
+  "steps": [
+   "Ben walks 10 times as far: 60 × 10.",
+   "× 10: digits move 1 place left. 600 m.",
+   "Compare: 600 − 60 = 540.",
+   "So Ben walks 540 m farther."
+  ],
+  "why": "Ben walks 600 m and Eva 60 m: 600 − 60 = 540.",
+  "say": [
+   "60 × 10 = 600.",
+   "600 − 60 = 540.",
+   "540 m farther."
+  ],
+  "answer": "Ben walks 540 m farther (600 − 60 = 540)."
+ },
+ "pre-0": {
+  "goal": "We find: 5 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 5 tens in 10s. Touch each one.",
+   "So 5 tens is 50."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40, 50: 5 tens is 50.",
+  "say": [
+   "Count in 10s.",
+   "Count 5 tens.",
+   "5 tens is 50."
+  ],
+  "answer": "5 tens is 50."
+ }
+}

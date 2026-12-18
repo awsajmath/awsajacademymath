@@ -1,0 +1,79 @@
+{
+ "warm-1": {
+  "goal": "We find: the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find the shape with 3 straight sides.",
+   "So the triangle is on the right. Circle it."
+  ],
+  "why": "The shape on the right has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 straight sides.",
+   "The triangle is",
+   "on the right."
+  ],
+  "answer": "The triangle is on the right."
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 7 stars."
+  ],
+  "answer": "There are 7 stars."
+ },
+ "pre-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 6 apples."
+  ],
+  "answer": "There are 6 apples."
+ },
+ "pre-1": {
+  "goal": "We find: the whole. The parts are 3 and 2.",
+  "steps": [
+   "The parts are 3 and 2.",
+   "Count on from 3: 4, 5.",
+   "So the whole is 5."
+  ],
+  "why": "3 and 2 make 5. The whole is both parts.",
+  "say": [
+   "The 2 parts make the whole.",
+   "3 and 2 make 5."
+  ],
+  "answer": "The whole is 5."
+ },
+ "pre-2": {
+  "goal": "We find: the whole is 4, one part is 3. What is the other part?",
+  "steps": [
+   "The whole is 4.",
+   "One part is 3.",
+   "Count on from 3 to 4: 4. That is 1.",
+   "So the other part is 1."
+  ],
+  "why": "3 and 1 make 4.",
+  "say": [
+   "The whole is 4.",
+   "One part is 3.",
+   "The other part is 1."
+  ],
+  "answer": "The other part is 1."
+ }
+}

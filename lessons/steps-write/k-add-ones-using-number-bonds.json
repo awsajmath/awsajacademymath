@@ -1,0 +1,371 @@
+{
+ "warm-0": {
+  "goal": "We find: how many dots?",
+  "steps": [
+   "Touch each dot.",
+   "Say one number for each dot.",
+   "The last number we say is 9.",
+   "So there are 9 dots."
+  ],
+  "why": "We said 9 for the last dot, so there are 9.",
+  "say": [
+   "The last number tells how many.",
+   "There are 9 dots."
+  ],
+  "answer": "There are 9 dots."
+ },
+ "warm-1": {
+  "goal": "We find: 12, 13, ?, ?",
+  "steps": [
+   "Start at 12. Then 13.",
+   "1 more than 13 is 14.",
+   "1 more than 14 is 15.",
+   "So the numbers are 12, 13, 14, 15."
+  ],
+  "why": "Each number is 1 more: 14 comes after 13, and 15 after 14.",
+  "say": [
+   "I count on.",
+   "1 more each time.",
+   "12, 13, 14, 15."
+  ],
+  "answer": "The missing numbers are 14 and 15."
+ },
+ "warm-2": {
+  "goal": "We find: the whole is 7, one part is 5. What is the other part?",
+  "steps": [
+   "The whole is 7.",
+   "One part is 5.",
+   "Count on from 5 to 7: 6, 7. That is 2.",
+   "So the other part is 2."
+  ],
+  "why": "5 and 2 make 7.",
+  "say": [
+   "The whole is 7.",
+   "One part is 5.",
+   "The other part is 2."
+  ],
+  "answer": "The other part is 2."
+ },
+ "warm-3": {
+  "goal": "We find: the triangle.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Count the sides of each shape.",
+   "The shape in the middle has 3 sides.",
+   "So the triangle is the shape in the middle."
+  ],
+  "why": "It has 3 straight sides and 3 corners.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 3 corners.",
+   "The triangle is in the middle."
+  ],
+  "answer": "The triangle is the shape in the middle."
+ },
+ "pre-0": {
+  "goal": "We find: 4 + 5 = ?",
+  "steps": [
+   "Show 4 fingers and 5 fingers.",
+   "Start at 4.",
+   "Count on 5: 5, 6, 7, 8, 9.",
+   "So 4 + 5 = 9."
+  ],
+  "why": "4 and 5 make 9.",
+  "say": [
+   "4 and 5 make 9.",
+   "4 + 5 = 9."
+  ],
+  "answer": "4 + 5 = 9."
+ },
+ "pre-1": {
+  "goal": "We find: 5 + ? = 9",
+  "steps": [
+   "The whole is 9. One part is 5.",
+   "Count on from 5 to 9: 6, 7, 8, 9.",
+   "That is 4.",
+   "So 5 + 4 = 9."
+  ],
+  "why": "5 and 4 make 9.",
+  "say": [
+   "The whole is 9.",
+   "One part is 5.",
+   "5 and 4 make 9."
+  ],
+  "answer": "The missing part is 4."
+ },
+ "pre-2": {
+  "goal": "We find: 1 full ten frame and 5 more. How many?",
+  "steps": [
+   "A full ten frame is 10.",
+   "Count on 5: 11, 12, 13, 14, 15.",
+   "So there are 15."
+  ],
+  "why": "10 and 5 make 15: 1 ten and 5 ones.",
+  "say": [
+   "A full frame is 10.",
+   "10 and 5 is 15."
+  ],
+  "answer": "There are 15."
+ },
+ "ido-0": {
+  "goal": "We find: 16 + 2 = ? We use 6 + 2 = 8.",
+  "steps": [
+   "16 is 1 ten and 6 ones.",
+   "Add the ones: 6 + 2 = 8.",
+   "The ten stays: 10 and 8 make 18.",
+   "So 16 + 2 = 18."
+  ],
+  "why": "6 + 2 = 8, and the full ten stays, so 18.",
+  "say": [
+   "16 is 1 ten, 6 ones.",
+   "6 + 2 = 8.",
+   "The ten stays.",
+   "So 16 + 2 = 18."
+  ],
+  "answer": "16 + 2 = 18."
+ },
+ "ido-1": {
+  "goal": "We find: 14 + 5 = ? We add the cubes.",
+  "steps": [
+   "The rod is 1 ten. 4 cubes are ones.",
+   "Add the ones: 4 + 5 = 9.",
+   "Add the ten rod: 10 and 9 make 19.",
+   "So 14 + 5 = 19."
+  ],
+  "why": "4 + 5 = 9, and the ten rod stays, so 19.",
+  "say": [
+   "The rod is 1 ten.",
+   "4 + 5 = 9.",
+   "So 14 + 5 = 19."
+  ],
+  "answer": "14 + 5 = 19."
+ },
+ "wedo-0": {
+  "goal": "We find: the whole. The parts are 13 and 4.",
+  "steps": [
+   "The parts are 13 and 4.",
+   "Add the ones: 3 + 4 = 7.",
+   "The ten stays: 10 and 7 make 17.",
+   "So the whole is 17. 13 + 4 = 17."
+  ],
+  "why": "3 and 4 make 7, and the ten stays, so 17.",
+  "say": [
+   "3 and 4 make 7.",
+   "The ten stays.",
+   "So 13 + 4 = 17."
+  ],
+  "answer": "The whole is 17."
+ },
+ "wedo-1": {
+  "goal": "We find: 15 + 3 = ?",
+  "steps": [
+   "15 is 1 ten and 5 ones.",
+   "Add the ones: 5 + 3 = 8.",
+   "The ten stays: 10 and 8 make 18.",
+   "So 15 + 3 = 18."
+  ],
+  "why": "5 + 3 = 8, and the ten stays, so 18.",
+  "say": [
+   "15 is 1 ten, 5 ones.",
+   "5 + 3 = 8.",
+   "So 15 + 3 = 18."
+  ],
+  "answer": "15 + 3 = 18."
+ },
+ "wedo-2": {
+  "goal": "We find: 12 + 7 = ? and 17 + 2 = ? We know 2 + 7 = 9.",
+  "steps": [
+   "The bond is 2 + 7 = 9.",
+   "Put a ten on the 2: 12 + 7 = 19.",
+   "Put a ten on the 7: 17 + 2 = 19.",
+   "So 12 + 7 = 19 and 17 + 2 = 19."
+  ],
+  "why": "Both have 1 ten and the ones 2 and 7, so both make 19.",
+  "say": [
+   "1 bond gives 2 facts.",
+   "12 + 7 = 19.",
+   "17 + 2 = 19."
+  ],
+  "answer": "12 + 7 = 19 and 17 + 2 = 19."
+ },
+ "wedo-3": {
+  "goal": "We find: all the additions that make 16.",
+  "steps": [
+   "14 + 2: the ones make 6. 16. Yes.",
+   "15 + 2: the ones make 7. 17. No.",
+   "10 + 6: the ones make 6. 16. Yes.",
+   "13 + 3: the ones make 6. 16. Yes.",
+   "So 14 + 2 = 16, 10 + 6 = 16, 13 + 3 = 16. Circle them."
+  ],
+  "why": "Their ones make 6 and the ten stays, so they make 16. 15 + 2 makes 17.",
+  "say": [
+   "The ones must make 6.",
+   "14 + 2 makes 16.",
+   "10 + 6 makes 16.",
+   "13 + 3 makes 16."
+  ],
+  "answer": "14 + 2, 10 + 6 and 13 + 3 make 16."
+ },
+ "youdo-0": {
+  "goal": "We find: 13 + 5 = ?",
+  "steps": [
+   "13 is 1 ten and 3 ones.",
+   "Add the ones: 3 + 5 = 8.",
+   "The ten stays: 10 and 8 make 18.",
+   "So 13 + 5 = 18."
+  ],
+  "why": "3 + 5 = 8, and the ten stays, so 18.",
+  "say": [
+   "13 is 1 ten, 3 ones.",
+   "3 + 5 = 8.",
+   "So 13 + 5 = 18."
+  ],
+  "answer": "13 + 5 = 18."
+ },
+ "youdo-1": {
+  "goal": "We find: 12 + 4 = ? We add the cubes.",
+  "steps": [
+   "The rod is 1 ten. 2 cubes are ones.",
+   "Add the ones: 2 + 4 = 6.",
+   "Add the ten rod: 10 and 6 make 16.",
+   "So 12 + 4 = 16."
+  ],
+  "why": "2 + 4 = 6, and the ten rod stays, so 16.",
+  "say": [
+   "The rod is 1 ten.",
+   "2 + 4 = 6.",
+   "So 12 + 4 = 16."
+  ],
+  "answer": "12 + 4 = 16."
+ },
+ "youdo-2": {
+  "goal": "We find: 14 + 3 = ? We use 4 + 3 = 7.",
+  "steps": [
+   "Put the ones under the ones: 3 under 4.",
+   "Add the ones: 4 + 3 = 7.",
+   "The 1 ten stays: 10 and 7 make 17.",
+   "So 14 + 3 = 17."
+  ],
+  "why": "4 + 3 = 7, and the 1 ten stays, so 17.",
+  "say": [
+   "Ones under ones.",
+   "4 + 3 = 7.",
+   "So 14 + 3 = 17."
+  ],
+  "answer": "14 + 3 = 17."
+ },
+ "youdo-3": {
+  "goal": "We find: the whole. The parts are 11 and 6.",
+  "steps": [
+   "The parts are 11 and 6.",
+   "Add the ones: 1 + 6 = 7.",
+   "The ten stays: 10 and 7 make 17.",
+   "So the whole is 17. 11 + 6 = 17."
+  ],
+  "why": "1 and 6 make 7, and the ten stays, so 17.",
+  "say": [
+   "1 and 6 make 7.",
+   "The ten stays.",
+   "So 11 + 6 = 17."
+  ],
+  "answer": "The whole is 17."
+ },
+ "youdo-4": {
+  "goal": "We find: what is 13 + 6? Then we circle it.",
+  "steps": [
+   "Add the ones: 3 + 6 = 9.",
+   "The ten stays: 10 and 9 make 19.",
+   "a) 9: no. b) 19: yes. c) 20: no.",
+   "So 13 + 6 = 19. Circle b) 19."
+  ],
+  "why": "3 + 6 = 9 and the ten stays, so 19, not 9 or 20.",
+  "say": [
+   "I add the ones.",
+   "The ten stays.",
+   "13 + 6 = 19.",
+   "I circle b."
+  ],
+  "answer": "13 + 6 = 19, so the answer is b) 19."
+ },
+ "youdo-5": {
+  "goal": "We decide: is it true? 12 + 4 = 15",
+  "steps": [
+   "Add the ones: 2 + 4 = 6.",
+   "The ten stays: 12 + 4 = 16.",
+   "16 is not 15.",
+   "So 12 + 4 = 15 is False."
+  ],
+  "why": "2 + 4 = 6, so 12 + 4 = 16, not 15.",
+  "say": [
+   "2 + 4 = 6.",
+   "So 12 + 4 = 16.",
+   "Not 15. It is false."
+  ],
+  "answer": "It is False. 12 + 4 = 16."
+ },
+ "youdo-6": {
+  "goal": "We find: ? + 5 = 19",
+  "steps": [
+   "19 is 1 ten and 9 ones.",
+   "What and 5 make 9?",
+   "Count on from 5 to 9: 6, 7, 8, 9. That is 4.",
+   "Put back the ten: 14.",
+   "So 14 + 5 = 19."
+  ],
+  "why": "4 + 5 = 9, and with the ten, 14 + 5 = 19.",
+  "say": [
+   "19 is 1 ten, 9 ones.",
+   "4 and 5 make 9.",
+   "14 + 5 = 19."
+  ],
+  "answer": "The missing number is 14."
+ },
+ "youdo-7": {
+  "goal": "We find: 15 + 4 is the same as 10 + ?",
+  "steps": [
+   "15 is 10 and 5.",
+   "Add the ones: 5 + 4 = 9.",
+   "So 15 + 4 is the same as 10 + 9."
+  ],
+  "why": "Both make 19: 15 + 4 = 19 and 10 + 9 = 19.",
+  "say": [
+   "15 is 10 and 5.",
+   "5 and 4 make 9.",
+   "15 + 4 = 10 + 9."
+  ],
+  "answer": "The missing number is 9."
+ },
+ "exit-0": {
+  "goal": "We find: 16 + 3 = ? We know 6 + 3 = 9.",
+  "steps": [
+   "16 is 1 ten and 6 ones.",
+   "Add the ones: 6 + 3 = 9.",
+   "The ten stays: 10 and 9 make 19.",
+   "So 16 + 3 = 19."
+  ],
+  "why": "6 + 3 = 9, and the ten stays, so 19.",
+  "say": [
+   "I use the fact.",
+   "6 + 3 = 9.",
+   "So 16 + 3 = 19."
+  ],
+  "answer": "16 + 3 = 19."
+ },
+ "exit-1": {
+  "goal": "We find: 3 + ? = 18",
+  "steps": [
+   "18 is 1 ten and 8 ones.",
+   "3 and what make 8?",
+   "Count on from 3 to 8: 4, 5, 6, 7, 8. That is 5.",
+   "Put back the ten: 15.",
+   "So 3 + 15 = 18."
+  ],
+  "why": "3 + 5 = 8, and with the ten, 3 + 15 = 18.",
+  "say": [
+   "18 is 1 ten, 8 ones.",
+   "3 and 5 make 8.",
+   "3 + 15 = 18."
+  ],
+  "answer": "The missing number is 15."
+ }
+}

@@ -1,0 +1,339 @@
+{
+ "warm-3": {
+  "goal": "We find: the hours in 1 day.",
+  "steps": [
+   "The hour hand goes round 2 times in 1 day.",
+   "Each time round is 12 hours: 12 + 12 = 24.",
+   "So 1 day = 24 hours."
+  ],
+  "why": "The hour hand goes round once for 12 hours, and 2 times in a day: 12 + 12 = 24.",
+  "say": [
+   "The hour hand goes round 2 times.",
+   "12 + 12 = 24.",
+   "1 day is 24 hours."
+  ],
+  "answer": "1 day = 24 hours."
+ },
+ "pre-0": {
+  "goal": "We find: the minutes in 1 hour.",
+  "steps": [
+   "The long hand goes round once in 1 hour.",
+   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "So 1 hour = 60 minutes."
+  ],
+  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "say": [
+   "The long hand goes round once.",
+   "Count in 5s.",
+   "1 hour is 60 minutes."
+  ],
+  "answer": "1 hour = 60 minutes."
+ },
+ "pre-1": {
+  "goal": "We find: the minutes from 3:00 to 3:30.",
+  "steps": [
+   "Start at 3:00.",
+   "Count on in 5s to 3:30: 05, 10, 15, 20, 25, 30.",
+   "That is 6 jumps of 5: 30 minutes.",
+   "So from 3:00 to 3:30 is 30 minutes."
+  ],
+  "why": "From 3:00 to 3:30 the long hand moves 30 minutes.",
+  "say": [
+   "Start at 3:00.",
+   "Count on in 5s.",
+   "It is 30 minutes."
+  ],
+  "answer": "From 3:00 to 3:30 is 30 minutes."
+ },
+ "ido-0": {
+  "goal": "We find: the minutes from 2:10 to 2:40.",
+  "steps": [
+   "Start at 2:10.",
+   "Count on in 5s to 2:40: 15, 20, 25, 30, 35, 40.",
+   "That is 6 jumps of 5: 30 minutes.",
+   "So from 2:10 to 2:40 is 30 minutes."
+  ],
+  "why": "From 2:10 to 2:40 the long hand moves 30 minutes.",
+  "say": [
+   "Start at 2:10.",
+   "Count on in 5s.",
+   "It is 30 minutes."
+  ],
+  "answer": "From 2:10 to 2:40 is 30 minutes."
+ },
+ "ido-1": {
+  "goal": "We find: the minutes from 3:35 to 4:12.",
+  "steps": [
+   "Start at 3:35. Jump to the o’clock first.",
+   "Jump to 4:00: 25 minutes.",
+   "Jump to 4:12: 12 minutes.",
+   "Add the jumps: 25 + 12 = 37 minutes.",
+   "So 25 + 12 = 37. From 3:35 to 4:12 is 37 minutes."
+  ],
+  "why": "The jumps 25 minutes + 12 minutes make 37 minutes.",
+  "say": [
+   "Start at 3:35.",
+   "Jump to the o’clock first.",
+   "It is 37 minutes."
+  ],
+  "answer": "25 + 12 = 37. From 3:35 to 4:12 is 37 minutes."
+ },
+ "ido-2": {
+  "goal": "We find: the hours and minutes from 1:20 to 2:45.",
+  "steps": [
+   "Start at 1:20. Jump to the o’clock first.",
+   "Jump to 2:00: 40 minutes.",
+   "Jump to 2:45: 45 minutes.",
+   "Add: 40 + 45 = 85 minutes.",
+   "85 minutes is 60 + 25: 1 hour and 25 minutes.",
+   "So from 1:20 to 2:45 is 1 hour and 25 minutes."
+  ],
+  "why": "The jumps 40 minutes + 45 minutes make 1 hour and 25 minutes.",
+  "say": [
+   "Start at 1:20.",
+   "Jump to the o’clock first.",
+   "It is 1 hour and 25 minutes."
+  ],
+  "answer": "From 1:20 to 2:45 is 1 hour and 25 minutes."
+ },
+ "wedo-0": {
+  "goal": "We find: the minutes from 5:25 to 5:50.",
+  "steps": [
+   "Start at 5:25.",
+   "Jump to 5:30: 5 minutes.",
+   "Jump to 5:50: 20 minutes.",
+   "Add the jumps: 5 + 20 = 25 minutes.",
+   "So from 5:25 to 5:50 is 25 minutes."
+  ],
+  "why": "The jumps 5 minutes + 20 minutes make 25 minutes.",
+  "say": [
+   "Start at 5:25.",
+   "Jump to 5:30 first.",
+   "It is 25 minutes."
+  ],
+  "answer": "From 5:25 to 5:50 is 25 minutes.",
+  "note": "Card text has no times (they are on the clocks); 5:25 and 5:50 are from the guide."
+ },
+ "wedo-1": {
+  "goal": "We find: the minutes from 3:50 to 4:20.",
+  "steps": [
+   "Start at 3:50. Jump to the o’clock first.",
+   "Jump to 4:00: 10 minutes.",
+   "Jump to 4:20: 20 minutes.",
+   "Add the jumps: 10 + 20 = 30 minutes.",
+   "So 10 + 20 = 30. It is 30 minutes."
+  ],
+  "why": "The jumps 10 minutes + 20 minutes make 30 minutes.",
+  "say": [
+   "Start at 3:50.",
+   "Jump to the o’clock first.",
+   "It is 30 minutes."
+  ],
+  "answer": "10 + 20 = 30. It is 30 minutes.",
+  "note": "Card text has no times (they are on the clocks); 3:50 and 4:20 are from the guide."
+ },
+ "wedo-2": {
+  "goal": "We decide: is it 70 minutes from 9:45 to 10:15?",
+  "steps": [
+   "Start at 9:45. Jump to 10:00: 15 minutes.",
+   "Jump to 10:15: 15 minutes.",
+   "Add the jumps: 15 + 15 = 30 minutes.",
+   "30 is not 70. An hour has 60 minutes, not 100.",
+   "So circle False. From 9:45 to 10:15 is 30 minutes."
+  ],
+  "why": "The 2 jumps are 15 and 15 minutes: 30 minutes.",
+  "say": [
+   "9:45 to 10:00 is 15.",
+   "15 more is 30 minutes.",
+   "It is false."
+  ],
+  "answer": "False. From 9:45 to 10:15 is 30 minutes."
+ },
+ "wedo-3": {
+  "goal": "We decide: <, > or = for the 2 durations.",
+  "steps": [
+   "9:00 to 9:40: count on 40 minutes.",
+   "2:10 to 2:45: count on in 5s, 7 jumps: 35 minutes.",
+   "Compare 40 and 35. 40 is greater.",
+   "So 9:00 to 9:40 > 2:10 to 2:45."
+  ],
+  "why": "40 minutes is longer than 35 minutes.",
+  "say": [
+   "Find each duration first.",
+   "40 minutes and 35 minutes.",
+   "40 > 35."
+  ],
+  "answer": "9:00 to 9:40 > 2:10 to 2:45 (40 minutes > 35 minutes)."
+ },
+ "youdo-0": {
+  "goal": "We find: the minutes from 6:00 to 6:30.",
+  "steps": [
+   "Start at 6:00.",
+   "Count on in 5s to 6:30: 05, 10, 15, 20, 25, 30.",
+   "That is 6 jumps of 5: 30 minutes.",
+   "So from 6:00 to 6:30 is 30 minutes."
+  ],
+  "why": "From 6:00 to 6:30 the long hand moves 30 minutes.",
+  "say": [
+   "Start at 6:00.",
+   "Count on in 5s.",
+   "It is 30 minutes."
+  ],
+  "answer": "From 6:00 to 6:30 is 30 minutes."
+ },
+ "youdo-1": {
+  "goal": "We find: the minutes from 1:05 to 1:50.",
+  "steps": [
+   "Start at 1:05.",
+   "Jump to 1:10: 5 minutes.",
+   "Jump to 1:50: 40 minutes.",
+   "Add the jumps: 5 + 40 = 45 minutes.",
+   "So from 1:05 to 1:50 is 45 minutes."
+  ],
+  "why": "The jumps 5 minutes + 40 minutes make 45 minutes.",
+  "say": [
+   "Start at 1:05.",
+   "Jump to 1:10 first.",
+   "It is 45 minutes."
+  ],
+  "answer": "From 1:05 to 1:50 is 45 minutes.",
+  "note": "Card text has no times (they are on the clocks); 1:05 and 1:50 are from the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: the minutes from 7:40 to 8:15.",
+  "steps": [
+   "Start at 7:40. Jump to the o’clock first.",
+   "Jump to 8:00: 20 minutes.",
+   "Jump to 8:15: 15 minutes.",
+   "Add the jumps: 20 + 15 = 35 minutes.",
+   "So from 7:40 to 8:15 is 35 minutes."
+  ],
+  "why": "The jumps 20 minutes + 15 minutes make 35 minutes.",
+  "say": [
+   "Start at 7:40.",
+   "Jump to the o’clock first.",
+   "It is 35 minutes."
+  ],
+  "answer": "From 7:40 to 8:15 is 35 minutes."
+ },
+ "youdo-6": {
+  "goal": "We find: each film’s duration, and the longer film.",
+  "steps": [
+   "Film A: 5:15 to 6:00 is 45 minutes. 6:00 to 6:50 is 50.",
+   "45 + 50 = 95 minutes: 1 hour and 35 minutes.",
+   "Film B: 4:55 to 5:00 is 5. 5:00 to 6:00 is 1 hour.",
+   "6:00 to 6:40 is 40. 5 + 40 = 45: 1 hour and 45 minutes.",
+   "1 hour 45 is longer than 1 hour 35.",
+   "So A is 1 hour 35, B is 1 hour 45. Circle film B."
+  ],
+  "why": "Both are over 1 hour, and 45 minutes is more than 35 minutes.",
+  "say": [
+   "Find each duration first.",
+   "A: 1 hour 35 minutes.",
+   "B: 1 hour 45. B is longer."
+  ],
+  "answer": "Film A is 1 hour and 35 minutes. Film B is 1 hour and 45 minutes. Film B is longer."
+ },
+ "exit-0": {
+  "goal": "We find: the minutes from 7:35 a.m. to 8:21 a.m.",
+  "steps": [
+   "Start at 7:35. Jump to the o’clock first.",
+   "Jump to 8:00: 25 minutes.",
+   "Jump to 8:21: 21 minutes.",
+   "Add the jumps: 25 + 21 = 46 minutes.",
+   "So from 7:35 a.m. to 8:21 a.m. is 46 minutes."
+  ],
+  "why": "The jumps 25 minutes + 21 minutes make 46 minutes.",
+  "say": [
+   "Start at 7:35.",
+   "Jump to the o’clock first.",
+   "It is 46 minutes."
+  ],
+  "answer": "From 7:35 a.m. to 8:21 a.m. is 46 minutes.",
+  "note": "Exit answer key is empty; 46 minutes is from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: which time is longer, A or B.",
+  "steps": [
+   "A: 3:00 to 3:40 is 40 minutes.",
+   "B: 3:10 to 3:45. Jump to 3:40: 30. Jump to 3:45: 5. That is 35 minutes.",
+   "40 is more than 35.",
+   "So circle A."
+  ],
+  "why": "A lasts 40 minutes and B lasts 35 minutes.",
+  "say": [
+   "Find each duration first.",
+   "A is 40 minutes. B is 35.",
+   "A is longer."
+  ],
+  "answer": "A is longer.",
+  "note": "Exit answer key is empty; A is from the guide."
+ },
+ "youdo-2": {
+  "goal": "We decide: the duration from 7:00 to 8:00.",
+  "steps": [
+   "Start at 7:00. The long hand goes all the way round to 8:00.",
+   "Once round is 1 hour.",
+   "a) 1 minute and b) 30 minutes are too short. d) 100 minutes: no.",
+   "So circle c) 1 hour."
+  ],
+  "why": "One o’clock to the next o’clock is 60 minutes: 1 hour.",
+  "say": [
+   "One o’clock to the next",
+   "is 1 hour."
+  ],
+  "answer": "From 7:00 to 8:00 is c) 1 hour."
+ },
+ "youdo-4": {
+  "goal": "We find: the minutes from 11:45 to 12:30.",
+  "steps": [
+   "Start at 11:45. Jump to the o’clock first.",
+   "Jump to 12:00: 15 minutes.",
+   "Jump to 12:30: 30 minutes.",
+   "Add the jumps: 15 + 30 = 45 minutes.",
+   "So from 11:45 to 12:30 is 45 minutes."
+  ],
+  "why": "The jumps 15 minutes + 30 minutes make 45 minutes.",
+  "say": [
+   "Start at 11:45.",
+   "Jump to the o’clock first.",
+   "It is 45 minutes."
+  ],
+  "answer": "From 11:45 to 12:30 is 45 minutes.",
+  "note": "Card text has no times (they are on the clocks); 11:45 and 12:30 are from the guide."
+ },
+ "youdo-5": {
+  "goal": "We find: how long Omar is at the park.",
+  "steps": [
+   "Start at 2:50. Jump to the o’clock first.",
+   "Jump to 3:00: 10 minutes.",
+   "Jump to 4:00: 1 hour.",
+   "Jump to 4:35: 35 minutes.",
+   "Add the minutes: 10 + 35 = 45. Then add 1 hour.",
+   "So Omar is at the park for 1 hour and 45 minutes."
+  ],
+  "why": "The jumps 10 minutes + 1 hour + 35 minutes make 1 hour and 45 minutes.",
+  "say": [
+   "Start at 2:50.",
+   "Jump to the o’clock first.",
+   "It is 1 hour and 45 minutes."
+  ],
+  "answer": "Omar is at the park for 1 hour and 45 minutes."
+ },
+ "youdo-7": {
+  "goal": "We decide: is it 60 minutes from 4:50 to 5:10?",
+  "steps": [
+   "Start at 4:50. Jump to 5:00: 10 minutes.",
+   "Jump to 5:10: 10 minutes.",
+   "Add the jumps: 10 + 10 = 20 minutes.",
+   "So circle No. From 4:50 to 5:10 is 20 minutes, not 60."
+  ],
+  "why": "The 2 jumps are 10 minutes each: 20 minutes.",
+  "say": [
+   "4:50 to 5:00 is 10.",
+   "5:00 to 5:10 is 10.",
+   "It is 20 minutes, not 60."
+  ],
+  "answer": "No. From 4:50 to 5:10 is 20 minutes."
+ }
+}

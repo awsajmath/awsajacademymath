@@ -1,0 +1,49 @@
+{
+ "warm-3": {
+  "goal": "We decide: the name of a shape with 4 sides.",
+  "steps": [
+   "A triangle has 3 sides.",
+   "A pentagon has 5 sides.",
+   "A shape with 4 straight sides is a quadrilateral.",
+   "So it is a quadrilateral."
+  ],
+  "why": "It has 4 straight sides, so it is a quadrilateral.",
+  "say": [
+   "4 straight sides",
+   "is a quadrilateral.",
+   "It is a quadrilateral."
+  ],
+  "answer": "It is a quadrilateral."
+ },
+ "warm-2": {
+  "goal": "We find: the total of QR 1, QR 1 and 50 dh.",
+  "steps": [
+   "Count the QR 1 notes: QR 1, QR 2.",
+   "Then the coin: 50 dh.",
+   "So the total is QR 2 and 50 dh."
+  ],
+  "why": "The notes make QR 2 and the coins make 50 dh.",
+  "say": [
+   "Notes first.",
+   "The notes make QR 2.",
+   "The coins make 50 dh.",
+   "It is QR 2 and 50 dh."
+  ],
+  "answer": "The total is QR 2 and 50 dh."
+ },
+ "pre-2": {
+  "goal": "We find: what fraction is shaded.",
+  "steps": [
+   "Count all the equal parts: 3. That is the denominator.",
+   "Count the shaded parts: 2. That is the numerator.",
+   "So 2/3 is shaded."
+  ],
+  "why": "2 of the 3 equal parts are shaded, so it is 2/3.",
+  "say": [
+   "Denominator: all the equal parts.",
+   "Numerator: the shaded parts.",
+   "It is 2 thirds."
+  ],
+  "answer": "2/3 is shaded."
+ }
+}

@@ -1,0 +1,383 @@
+{
+ "pre-2": {
+  "goal": "We find: how many straws in 10 bundles of 10?",
+  "steps": [
+   "Each bundle is 10 straws.",
+   "Jump +10 for each bundle.",
+   "Count in 10s: 10, 20, 30, 40, 50.",
+   "Keep going: 60, 70, 80, 90, 100.",
+   "So 10 bundles of 10 straws make 100."
+  ],
+  "why": "10 jumps of 10 land on 100.",
+  "say": [
+   "Each bundle is 10.",
+   "Count in 10s to 100.",
+   "10 tens is 100."
+  ],
+  "answer": "10 bundles of 10 straws make 100."
+ },
+ "ido-0": {
+  "goal": "We find: what comes after 99 when we count on from 97?",
+  "steps": [
+   "Start at 97. Read 98, 99.",
+   "Jump +1 from 99: 100.",
+   "Jump +1: 101. Jump +1: 102.",
+   "So after 99 comes 100. Then 101, 102."
+  ],
+  "why": "Each jump is 1 more, also past 100.",
+  "say": [
+   "Each step is 1 more.",
+   "After 99 comes 100.",
+   "Then 101, 102."
+  ],
+  "answer": "After 99 comes 100, then 101 and 102."
+ },
+ "ido-1": {
+  "goal": "We find: what comes after 109 when we count on from 107?",
+  "steps": [
+   "Start at 107. Read 108, 109.",
+   "Jump +1 from 109: 110, a new ten.",
+   "Jump +1: 111. Jump +1: 112.",
+   "So after 109 comes 110. Then 111, 112."
+  ],
+  "why": "109 and 1 more make a new ten: 110.",
+  "say": [
+   "After 109 comes a new ten.",
+   "After 109 comes 110.",
+   "Then 111, 112."
+  ],
+  "answer": "After 109 comes 110, then 111 and 112."
+ },
+ "ido-2": {
+  "goal": "We find: how many tens and ones? What is the number?",
+  "steps": [
+   "Each bundle is 1 ten. There are 11 bundles.",
+   "Count the tens: 10, 20 ... 100, 110.",
+   "There are 4 loose straws.",
+   "Count on: 111, 112, 113, 114.",
+   "So 11 tens and 4 ones. The number is 114."
+  ],
+  "why": "11 tens make 110. 4 more ones make 114.",
+  "say": [
+   "A bundle is 1 ten.",
+   "Count tens, then ones.",
+   "11 tens and 4 ones is 114."
+  ],
+  "answer": "11 tens and 4 ones. The number is 114."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers when we count on from 98.",
+  "steps": [
+   "Read 98, 99, 100, 101.",
+   "Jump +1 from 101: 102.",
+   "Jump +1 from 102: 103.",
+   "So the missing numbers are 102 and 103."
+  ],
+  "why": "Each box is 1 more: 101, 102, 103.",
+  "say": [
+   "Each box is 1 more.",
+   "98, 99, 100, 101,",
+   "102, 103."
+  ],
+  "answer": "The missing numbers are 102 and 103."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers in the 120 chart.",
+  "steps": [
+   "Across a row is 1 more. Down is 10 more.",
+   "Top row: 103, 104, 105, 106, 107.",
+   "The top gaps are 104 and 107.",
+   "113 is under 103: 10 more.",
+   "Bottom row: 113, 114, 115, 116, 117.",
+   "So the missing numbers are 104, 107, 113 and 116."
+  ],
+  "why": "Each row counts on by 1. 113 is 10 more than 103.",
+  "say": [
+   "Across is 1 more.",
+   "Down is 10 more.",
+   "104, 107, 113, 116."
+  ],
+  "answer": "The missing numbers are 104, 107, 113 and 116."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers when we count on from 99.",
+  "steps": [
+   "Read 99, 100.",
+   "Jump +1 from 100: 101. Jump +1: 102.",
+   "Read 103. Jump +1: 104.",
+   "So the missing numbers are 101, 102 and 104."
+  ],
+  "why": "After 100 the ones go 1, 2, 3, 4 again.",
+  "say": [
+   "After 100 comes 101.",
+   "Then 102, 103, 104.",
+   "Each box is 1 more."
+  ],
+  "answer": "The missing numbers are 101, 102 and 104."
+ },
+ "wedo-3": {
+  "goal": "We decide: which number is “one hundred seven”?",
+  "steps": [
+   "One hundred is 1 hundred.",
+   "Seven is 7 ones. There are 0 tens.",
+   "1 hundred, 0 tens, 7 ones is 107.",
+   "170 has 7 tens. 1007 has 4 digits.",
+   "So we circle 107."
+  ],
+  "why": "One hundred seven is 100 and 7 more: 107.",
+  "say": [
+   "One hundred seven is 100 and 7.",
+   "0 tens, 7 ones.",
+   "I circle 107, not 170."
+  ],
+  "answer": "One hundred seven is 107."
+ },
+ "wedo-4": {
+  "goal": "We find: where we land when we start at 89 and count on 7.",
+  "steps": [
+   "Start at 89. Do not count 89.",
+   "Make 7 jumps of 1.",
+   "Count on: 90, 91, 92, 93, 94, 95, 96.",
+   "So I land on 96."
+  ],
+  "why": "7 jumps of 1 from 89 land on 96.",
+  "say": [
+   "Count on 7: 7 jumps of 1.",
+   "Do not count 89.",
+   "90, 91, 92, 93, 94, 95, 96."
+  ],
+  "answer": "I land on 96."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read 102, 103.",
+   "Jump +1 from 103: 104.",
+   "Jump +1: 105. Jump +1: 106.",
+   "Check: 1 more than 106 is 107.",
+   "So the missing numbers are 104, 105 and 106."
+  ],
+  "why": "Each box is 1 more, and 106 comes just before 107.",
+  "say": [
+   "Each box is 1 more.",
+   "102, 103, 104,",
+   "105, 106, 107."
+  ],
+  "answer": "The missing numbers are 104, 105 and 106."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers when we count on to 120.",
+  "steps": [
+   "Read 115, 116.",
+   "Jump +1 from 116: 117.",
+   "Jump +1: 118. Jump +1: 119.",
+   "After 119 comes a new ten: 120.",
+   "So the missing numbers are 117, 118, 119 and 120."
+  ],
+  "why": "Each box is 1 more. 119 and 1 more make 120.",
+  "say": [
+   "Each box is 1 more.",
+   "115, 116, 117,",
+   "118, 119, 120."
+  ],
+  "answer": "The missing numbers are 117, 118, 119 and 120."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers on the track.",
+  "steps": [
+   "Read 108, 109.",
+   "After 109 comes a new ten: 110.",
+   "Jump +1: 111. Jump +1: 112.",
+   "Check: 1 more than 112 is 113.",
+   "So the missing numbers are 110, 111 and 112."
+  ],
+  "why": "109 and 1 more make a new ten: 110.",
+  "say": [
+   "After 109 comes a new ten.",
+   "108, 109, 110,",
+   "111, 112, 113."
+  ],
+  "answer": "The missing numbers are 110, 111 and 112."
+ },
+ "exit-0": {
+  "goal": "We find: the missing numbers when we count on from 96.",
+  "steps": [
+   "Read 96, 97.",
+   "Jump +1: 98. Jump +1: 99.",
+   "After 99 comes 100.",
+   "Jump +1 from 100: 101.",
+   "So the missing numbers are 98, 99, 100 and 101."
+  ],
+  "why": "Each step is 1 more, also past 100.",
+  "say": [
+   "Each step is 1 more.",
+   "96, 97, 98, 99,",
+   "100, 101."
+  ],
+  "answer": "The missing numbers are 98, 99, 100 and 101."
+ },
+ "exit-1": {
+  "goal": "We find: how many straws? What is the number?",
+  "steps": [
+   "Each bundle is 1 ten. There are 11 bundles.",
+   "Count the tens: 10, 20 ... 100, 110.",
+   "There are 3 loose straws.",
+   "Count on: 111, 112, 113.",
+   "So the number is 113."
+  ],
+  "why": "11 tens make 110. 3 more ones make 113.",
+  "say": [
+   "A bundle is 1 ten.",
+   "Count tens, then ones.",
+   "11 tens and 3 ones is 113."
+  ],
+  "answer": "The number is 113."
+ },
+ "youdo-3": {
+  "goal": "We find: the number for each number name.",
+  "steps": [
+   "One hundred twelve is 100 and 12: 112.",
+   "One hundred twenty is 100 and 20: 120.",
+   "One hundred five is 100 and 5. No tens: 105.",
+   "So one hundred twelve: 112. One hundred twenty: 120. One hundred five: 105."
+  ],
+  "why": "Each number has 1 hundred, then its tens and ones.",
+  "say": [
+   "One hundred twelve is 112.",
+   "One hundred twenty is 120.",
+   "One hundred five is 105."
+  ],
+  "answer": "The numbers are 112, 120 and 105."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers when we count back from 120.",
+  "steps": [
+   "Read 120, 119. The numbers get smaller.",
+   "Jump −1 from 119: 118.",
+   "Jump −1: 117. Jump −1: 116.",
+   "So the missing numbers are 118, 117 and 116."
+  ],
+  "why": "Count back is 1 less each time: 119, 118, 117, 116.",
+  "say": [
+   "Count back is 1 less each time.",
+   "120, 119, 118,",
+   "117, 116."
+  ],
+  "answer": "The missing numbers are 118, 117 and 116."
+ },
+ "youdo-5": {
+  "goal": "We find: how many tens and ones? What is the number?",
+  "steps": [
+   "Each bundle is 1 ten. There are 10 bundles.",
+   "Count the tens: 10, 20 ... 90, 100.",
+   "There are 6 loose straws.",
+   "Count on: 101, 102, 103, 104, 105, 106.",
+   "So 10 tens and 6 ones. The number is 106."
+  ],
+  "why": "10 tens make 100. 6 more ones make 106.",
+  "say": [
+   "A bundle is 1 ten.",
+   "10 tens is 100.",
+   "10 tens and 6 ones is 106."
+  ],
+  "answer": "10 tens and 6 ones. The number is 106."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing numbers in the 120 chart.",
+  "steps": [
+   "Across a row is 1 more. Down is 10 more.",
+   "Top row: 96, 97, 98, 99, 100.",
+   "Middle row: 106, 107, 108, 109, 110.",
+   "Bottom row: 116, 117, 118, 119, 120.",
+   "So the missing numbers are 98, 100, 107, 109, 118 and 120."
+  ],
+  "why": "Each row counts on by 1. Each row starts 10 more.",
+  "say": [
+   "Across is 1 more.",
+   "Down is 10 more.",
+   "98, 100, 107, 109, 118, 120."
+  ],
+  "answer": "The missing numbers are 98, 100, 107, 109, 118 and 120."
+ },
+ "youdo-7": {
+  "goal": "We find: the number after 109. Tiny says 200.",
+  "steps": [
+   "Tiny says 108, 109, 200.",
+   "The number after 109 is 1 more.",
+   "109 and 1 more make a new ten: 110.",
+   "200 is not 1 more. Tiny is wrong.",
+   "So after 109 comes 110, not 200."
+  ],
+  "why": "1 more than 109 is 110. The number grows by just 1.",
+  "say": [
+   "The next number is 1 more.",
+   "After 109 comes 110.",
+   "It is not 200."
+  ],
+  "answer": "After 109 comes 110, not 200."
+ },
+ "youdo-8": {
+  "goal": "We find: where we land when we start at 100 and count on 10.",
+  "steps": [
+   "Start at 100. Do not count 100.",
+   "Make 10 jumps of 1.",
+   "Count on: 101, 102, 103, 104, 105.",
+   "Keep going: 106, 107, 108, 109, 110.",
+   "So I land on 110. Circle 110."
+  ],
+  "why": "10 jumps of 1 make 1 more ten: 110.",
+  "say": [
+   "Count on 10 is 1 more ten.",
+   "100 and 10 more is 110.",
+   "I circle 110."
+  ],
+  "answer": "I land on 110."
+ },
+ "warm-0": {
+  "goal": "We find: 6 + 4 = ?",
+  "steps": [
+   "Start at 6.",
+   "Count on 4: 7, 8, 9, 10.",
+   "So 6 + 4 = 10."
+  ],
+  "why": "6 and 4 make 10. They fill the ten frame.",
+  "say": [
+   "6 and 4 make 10.",
+   "6 + 4 = 10."
+  ],
+  "answer": "6 + 4 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: 13 − 5 = ?",
+  "steps": [
+   "Start at 13.",
+   "Jump back 3 to 10. 5 is 3 and 2.",
+   "10 − 2 = 8.",
+   "So 13 − 5 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 5 = 13.",
+  "say": [
+   "Jump back 3 to 10.",
+   "2 more back is 8.",
+   "13 − 5 = 8."
+  ],
+  "answer": "13 − 5 = 8."
+ },
+ "warm-1": {
+  "goal": "We find: how many tens and ones?",
+  "steps": [
+   "Each rod is 1 ten. Count the rods.",
+   "Each cube is 1 one. Count the cubes.",
+   "Count the tens in 10s, then count on the ones.",
+   "So there are 4 tens and 3 ones: 43."
+  ],
+  "why": "The rods are the tens. The cubes are the ones.",
+  "say": [
+   "Count the tens.",
+   "Then count the ones.",
+   "4 tens and 3 ones is 43."
+  ],
+  "answer": "There are 4 tens and 3 ones: 43.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

@@ -1,0 +1,339 @@
+{
+ "pre-0": {
+  "goal": "We find: 50% of 620.",
+  "steps": [
+   "Draw a bar for 620 in 2 equal parts. Each part is 50%.",
+   "Find 50%: 620 ÷ 2 = 310.",
+   "So 50% of 620 is 310."
+  ],
+  "why": "Half of 600 is 300 and half of 20 is 10: 310.",
+  "say": [
+   "50% is 1 part.",
+   "620 ÷ 2 = 310.",
+   "50% of 620 is 310."
+  ],
+  "answer": "50% of 620 is 310."
+ },
+ "pre-1": {
+  "goal": "We find: 10% of 620.",
+  "steps": [
+   "Draw a bar for 620 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 620 ÷ 10 = 62.",
+   "So 10% of 620 is 62."
+  ],
+  "why": "÷ 10 moves each digit 1 place right: 620 becomes 62.",
+  "say": [
+   "10% is 1 part.",
+   "620 ÷ 10 = 62.",
+   "10% of 620 is 62."
+  ],
+  "answer": "10% of 620 is 62."
+ },
+ "ido-0": {
+  "goal": "We find: 30% of 500.",
+  "steps": [
+   "Draw a bar for 500 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 500 ÷ 10 = 50.",
+   "30% is 3 parts: 3 × 50 = 150.",
+   "So 10% of 500 = 50. 30% of 500 = 150."
+  ],
+  "why": "10% is 50, and 30% is 3 parts: 3 × 50 = 150.",
+  "say": [
+   "10%: 500 ÷ 10 = 50.",
+   "3 parts: 3 × 50 = 150.",
+   "30% of 500 is 150."
+  ],
+  "answer": "10% of 500 = 50. 30% of 500 = 150."
+ },
+ "ido-1": {
+  "goal": "We find: 15% of 80.",
+  "steps": [
+   "15% = 10% + 5%.",
+   "10% of 80: 80 ÷ 10 = 8.",
+   "5% is half of 10%: half of 8 is 4.",
+   "Add: 8 + 4 = 12.",
+   "So 15% of 80 = 12."
+  ],
+  "why": "10% is 8 and 5% is half of that, 4: 8 + 4 = 12.",
+  "say": [
+   "10% is 8.",
+   "5% is 4.",
+   "15% is 12."
+  ],
+  "answer": "15% of 80 = 12."
+ },
+ "ido-2": {
+  "goal": "We find: 99% of 8,000.",
+  "steps": [
+   "1% is 1 of 100 parts: 8,000 ÷ 100 = 80.",
+   "99% is the whole take away 1%.",
+   "8,000 − 80 = 7,920.",
+   "So 1% of 8,000 = 80. 99% = 8,000 − 80 = 7,920."
+  ],
+  "why": "100% − 1% = 99%, so take 80 from 8,000.",
+  "say": [
+   "1% is 80.",
+   "99% is 100% − 1%.",
+   "8,000 − 80 = 7,920."
+  ],
+  "answer": "1% of 8,000 = 80. 99% = 8,000 − 80 = 7,920."
+ },
+ "wedo-0": {
+  "goal": "We find: 75% of 340.",
+  "steps": [
+   "Draw a bar for 340 in 4 equal parts. Each part is 25%.",
+   "Find 25%: 340 ÷ 4 = 85.",
+   "75% is 3 parts: 3 × 85 = 255.",
+   "So 25% of 340 = 85. 75% of 340 = 255."
+  ],
+  "why": "25% is 85, and 75% is 3 parts: 3 × 85 = 255.",
+  "say": [
+   "25%: 340 ÷ 4 = 85.",
+   "3 parts: 3 × 85 = 255.",
+   "75% of 340 is 255."
+  ],
+  "answer": "25% of 340 = 85. 75% of 340 = 255."
+ },
+ "wedo-1": {
+  "goal": "We find: 45% of QR 500.",
+  "steps": [
+   "50% is half: 500 ÷ 2 = 250.",
+   "10% is 50. 5% is half of 10%: 25.",
+   "45% = 50% − 5%: 250 − 25 = 225.",
+   "So 50% = QR 250, 5% = QR 25, 45% = QR 225."
+  ],
+  "why": "45% is 5% less than 50%: 250 − 25 = 225.",
+  "say": [
+   "50% is QR 250.",
+   "5% is QR 25.",
+   "45% is QR 225."
+  ],
+  "answer": "50% = QR 250. 5% = QR 25. 45% = QR 225."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 60% of 80 equal to 80% of 60?",
+  "steps": [
+   "60% of 80: find 10%: 80 ÷ 10 = 8.",
+   "60% is 6 parts: 6 × 8 = 48.",
+   "80% of 60: find 10%: 60 ÷ 10 = 6.",
+   "80% is 8 parts: 8 × 6 = 48.",
+   "Both are 48.",
+   "So circle True. Both are 48."
+  ],
+  "why": "6 × 8 and 8 × 6 are the same: 48.",
+  "say": [
+   "60% of 80 is 48.",
+   "80% of 60 is 48.",
+   "It is true."
+  ],
+  "answer": "True. 60% of 80 = 48 and 80% of 60 = 48."
+ },
+ "wedo-3": {
+  "goal": "We decide: which ways find 90% of 400.",
+  "steps": [
+   "Find 10%: 400 ÷ 10 = 40. 90% is 9 parts: 9 × 40 = 360.",
+   "100% − 10%: 400 − 40 = 360. Yes.",
+   "9 × 10%: 9 × 40 = 360. Yes.",
+   "50% + 40%: 200 + 160 = 360. Yes. 90 × 400: no.",
+   "So circle 100% − 10%, 9 × 10% and 50% + 40%."
+  ],
+  "why": "Each of the 3 ways makes 360, which is 90% of 400.",
+  "say": [
+   "90% of 400 is 360.",
+   "Three ways make 360.",
+   "90 × 400 does not."
+  ],
+  "answer": "100% − 10%, 9 × 10% and 50% + 40% (all give 360)."
+ },
+ "youdo-0": {
+  "goal": "We find: 20% and 70% of 500.",
+  "steps": [
+   "Find 10%: 500 ÷ 10 = 50.",
+   "20% is 2 parts: 2 × 50 = 100.",
+   "70% is 7 parts: 7 × 50 = 350.",
+   "So 20% of 500 = 100. 70% of 500 = 350."
+  ],
+  "why": "Each 10% part of 500 is 50.",
+  "say": [
+   "10% is 50.",
+   "20% is 100.",
+   "70% is 350."
+  ],
+  "answer": "20% of 500 = 100. 70% of 500 = 350."
+ },
+ "youdo-3": {
+  "goal": "We find: 15% of 300.",
+  "steps": [
+   "10% of 300: 300 ÷ 10 = 30.",
+   "5% is half of 10%: half of 30 is 15.",
+   "15% = 10% + 5%: 30 + 15 = 45.",
+   "So 10% = 30, 5% = 15, 15% of 300 = 45."
+  ],
+  "why": "10% is 30 and 5% is 15: 30 + 15 = 45.",
+  "say": [
+   "10% is 30.",
+   "5% is 15.",
+   "15% is 45."
+  ],
+  "answer": "10% of 300 = 30. 5% of 300 = 15. 15% of 300 = 45."
+ },
+ "youdo-6": {
+  "goal": "We find: how much is left to pay.",
+  "steps": [
+   "10% of QR 1,200: 1,200 ÷ 10 = 120.",
+   "60% is 6 parts: 6 × 120 = 720.",
+   "15% is 10% + 5%: 120 + 60 = 180.",
+   "Paid: 720 + 180 = 900. Left: 1,200 − 900 = 300.",
+   "So 60% = QR 720, 15% = QR 180, left QR 300."
+  ],
+  "why": "75% is paid, so 25% is left: a quarter of 1,200 is 300.",
+  "say": [
+   "60% is QR 720.",
+   "15% is QR 180.",
+   "QR 300 is left."
+  ],
+  "answer": "60% = QR 720. 15% = QR 180. Left: QR 300."
+ },
+ "exit-0": {
+  "goal": "We find: 30% of 600 and 75% of 320.",
+  "steps": [
+   "10% of 600 is 60. 30% is 3 parts: 3 × 60 = 180.",
+   "25% of 320 is 80. 75% is 3 parts: 3 × 80 = 240.",
+   "So 30% of 600 = 180. 75% of 320 = 240."
+  ],
+  "why": "30% is 3 tens of percent; 75% is 3 quarters.",
+  "say": [
+   "30% of 600 is 180.",
+   "75% of 320 is 240."
+  ],
+  "answer": "30% of 600 = 180. 75% of 320 = 240.",
+  "note": "Exit answer key is empty; 180 and 240 are worked out (the guide: 10% × 3, 25% × 3)."
+ },
+ "exit-1": {
+  "goal": "We find: 99% of 6,000.",
+  "steps": [
+   "1% is 1 of 100 parts: 6,000 ÷ 100 = 60.",
+   "99% is the whole take away 1%.",
+   "6,000 − 60 = 5,940.",
+   "So 1% = 60. 99% = 5,940."
+  ],
+  "why": "100% − 1% = 99%, so take 60 from 6,000.",
+  "say": [
+   "1% is 60.",
+   "99% is 100% − 1%.",
+   "6,000 − 60 = 5,940."
+  ],
+  "answer": "1% = 60. 99% = 5,940.",
+  "note": "Exit answer key is empty; 60 and 5,940 are worked out (the guide: find 1%, subtract)."
+ },
+ "youdo-1": {
+  "goal": "We find: 5% of 400.",
+  "steps": [
+   "10% of 400: 400 ÷ 10 = 40.",
+   "5% is half of 10%.",
+   "Half of 40 is 20.",
+   "So 5% of 400 = 20."
+  ],
+  "why": "2 groups of 5% make 10%, and 20 + 20 = 40.",
+  "say": [
+   "10% is 40.",
+   "5% is half of that.",
+   "5% is 20."
+  ],
+  "answer": "5% of 400 = 20."
+ },
+ "youdo-2": {
+  "goal": "We find: 30% of 90.",
+  "steps": [
+   "Draw a bar for 90 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 90 ÷ 10 = 9.",
+   "30% is 3 parts: 3 × 9 = 27.",
+   "So 10% of 90 = 9. 30% of 90 = 27."
+  ],
+  "why": "10% is 9, and 30% is 3 parts: 3 × 9 = 27.",
+  "say": [
+   "10%: 90 ÷ 10 = 9.",
+   "3 parts: 3 × 9 = 27.",
+   "30% of 90 is 27."
+  ],
+  "answer": "10% of 90 = 9. 30% of 90 = 27."
+ },
+ "youdo-4": {
+  "goal": "We find: 55% of 1,000, and circle it.",
+  "steps": [
+   "50% is half: 1,000 ÷ 2 = 500.",
+   "10% is 100. 5% is half of 10%: 50.",
+   "55% = 50% + 5%: 500 + 50 = 550.",
+   "So circle b) 550."
+  ],
+  "why": "50% is 500 and 5% is 50: 550.",
+  "say": [
+   "50% is 500.",
+   "5% is 50.",
+   "55% is 550."
+  ],
+  "answer": "55% of 1,000 is b) 550."
+ },
+ "youdo-5": {
+  "goal": "We find: why Dora is right about 5%.",
+  "steps": [
+   "10% is 2 parts of 5%.",
+   "That means 5% is half of 10%.",
+   "Example: 10% of 400 is 40. Half of 40 is 20.",
+   "So 5% is half of 10%, so halving 10% gives 5%."
+  ],
+  "why": "5% + 5% = 10%, so 5% is half of 10%.",
+  "say": [
+   "5% + 5% = 10%.",
+   "5% is half of 10%.",
+   "Dora is right."
+  ],
+  "answer": "5% is half of 10%, so halving 10% gives 5%."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 20% of 10 equal to 10% of 20?",
+  "steps": [
+   "20% of 10: 10% of 10 is 1. 2 × 1 = 2.",
+   "10% of 20: 20 ÷ 10 = 2.",
+   "Both are 2.",
+   "So circle True. 20% of 10 = 2 and 10% of 20 = 2."
+  ],
+  "why": "Both are 2: 2 groups of 1, and 1 tenth of 20.",
+  "say": [
+   "20% of 10 is 2.",
+   "10% of 20 is 2.",
+   "It is true."
+  ],
+  "answer": "True. 20% of 10 = 2 and 10% of 20 = 2."
+ },
+ "warm-1": {
+  "goal": "We find: 3 tenths as a decimal.",
+  "steps": [
+   "Tenths go in the first place after the decimal point.",
+   "There are no ones, so write 0 in the ones place.",
+   "So 3 tenths = 0.3."
+  ],
+  "why": "3 tenths is 3 of 10 equal parts, less than 1 whole.",
+  "say": [
+   "Tenths come first after the point.",
+   "3 tenths is 0.3."
+  ],
+  "answer": "3 tenths = 0.3."
+ },
+ "pre-2": {
+  "goal": "We find: 20% of 500.",
+  "steps": [
+   "Draw a bar for 500 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 500 ÷ 10 = 50.",
+   "20% is 2 parts: 2 × 50 = 100.",
+   "So 20% of 500 is 100."
+  ],
+  "why": "20% is 2 groups of 10%, and 10% of 500 is 50.",
+  "say": [
+   "10% of 500 is 50.",
+   "20% is 2 parts.",
+   "2 × 50 = 100."
+  ],
+  "answer": "20% of 500 is 100."
+ }
+}

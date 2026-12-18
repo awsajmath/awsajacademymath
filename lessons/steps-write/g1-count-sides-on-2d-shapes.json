@@ -1,0 +1,347 @@
+{
+ "warm-1": {
+  "goal": "We find: the next number in 5s: 15, 20, 25, ?",
+  "steps": [
+   "Read 15, 20, 25.",
+   "Each jump is +5.",
+   "Jump +5 from 25: 30.",
+   "So 15, 20, 25, 30."
+  ],
+  "why": "25 and 5 more is 30.",
+  "say": [
+   "Count in 5s: 5 more each time.",
+   "15, 20, 25, 30."
+  ],
+  "answer": "The next number is 30."
+ },
+ "exit-0": {
+  "goal": "We find: how many sides it has and its name.",
+  "steps": [
+   "Put a dot at one corner to start.",
+   "Mark each side as you count it.",
+   "Stop at the dot. Count: 5 sides.",
+   "5 sides is a pentagon.",
+   "So it has 5 sides. It is a pentagon."
+  ],
+  "why": "It has 5 straight sides, so it is a pentagon.",
+  "say": [
+   "I mark each side as I count.",
+   "It has 5 sides.",
+   "It is a pentagon."
+  ],
+  "answer": "It has 5 sides, so it is a pentagon.",
+  "note": "Answer key is blank; answer (5 sides, pentagon) taken from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is Kim right that it is a square?",
+  "steps": [
+   "Put a dot at one corner. Mark each side as you count.",
+   "Count: 6 sides.",
+   "A square has 4 sides. 6 is not 4.",
+   "6 sides is a hexagon.",
+   "So circle No. It has 6 sides. It is a hexagon."
+  ],
+  "why": "It has 6 sides, not 4, so it is a hexagon, not a square.",
+  "say": [
+   "I count, I do not guess.",
+   "It has 6 sides.",
+   "It is a hexagon.",
+   "I circle No."
+  ],
+  "answer": "No, it is not a square: it has 6 sides, so it is a hexagon."
+ },
+ "ido-0": {
+  "goal": "We find: the number of sides of each shape.",
+  "steps": [
+   "Put a finger on a corner. Trace and count each side.",
+   "Square: 4 sides.",
+   "Pentagon: 5 sides.",
+   "Triangle: 3 sides.",
+   "Hexagon: 6 sides.",
+   "So square 4, pentagon 5, triangle 3, hexagon 6 sides."
+  ],
+  "why": "We counted each straight side once, and 6 sides names the hexagon.",
+  "say": [
+   "The number of sides",
+   "names the shape.",
+   "Square 4, pentagon 5,",
+   "triangle 3, hexagon 6."
+  ],
+  "answer": "Square 4, pentagon 5, triangle 3 and hexagon 6: a hexagon has 6 sides."
+ },
+ "ido-1": {
+  "goal": "We find: how many sides this shape has.",
+  "steps": [
+   "Put a dot at one corner.",
+   "Draw a small mark on each side as you count.",
+   "Stop when you get back to the dot.",
+   "Count the marks: 1, 2, 3, 4, 5, 6.",
+   "So this shape has 6 sides."
+  ],
+  "why": "There are 6 marks, one on each straight side, so it has 6 sides.",
+  "say": [
+   "I mark each side",
+   "so I count it once.",
+   "It has 6 sides."
+  ],
+  "answer": "This shape has 6 sides."
+ },
+ "wedo-0": {
+  "goal": "We find: how many sides this shape has.",
+  "steps": [
+   "Put a dot at one corner.",
+   "Mark each side as you count.",
+   "Check the 2 short sides at each end.",
+   "Stop when you get back to the dot.",
+   "Count the marks: 6.",
+   "So this shape has 6 sides."
+  ],
+  "why": "Each time the line turns a new side starts, and the bow has 6 sides.",
+  "say": [
+   "Each time the line turns,",
+   "a new side starts.",
+   "It has 6 sides."
+  ],
+  "answer": "This shape has 6 sides."
+ },
+ "wedo-1": {
+  "goal": "We find: how many sides this shape has.",
+  "steps": [
+   "Put a dot at one corner.",
+   "Mark each side as you count.",
+   "Go all the way round the edge.",
+   "Stop when you get back to the dot.",
+   "Count the marks: 12.",
+   "So this shape has 12 sides."
+  ],
+  "why": "There are 12 marks, one on each side, so the shape has 12 sides.",
+  "say": [
+   "I mark each side",
+   "so I miss none.",
+   "It has 12 sides."
+  ],
+  "answer": "This shape has 12 sides."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tiny right that it is a pentagon?",
+  "steps": [
+   "Look at Tiny's orange marks.",
+   "Find the side with no mark.",
+   "Count all the sides: 6.",
+   "A pentagon has 5 sides. 6 is not 5.",
+   "So Tiny is not right. Circle No. It has 6 sides."
+  ],
+  "why": "Tiny missed a side. The shape has 6 sides, so it is not a pentagon.",
+  "say": [
+   "Every side needs a mark.",
+   "Tiny missed a side.",
+   "It has 6 sides.",
+   "I circle No."
+  ],
+  "answer": "No, Tiny is not right: it has 6 sides."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Kim right that it is a square?",
+  "steps": [
+   "Put a dot at one corner.",
+   "Mark and count each side: 5.",
+   "A square has 4 sides. 5 is not 4.",
+   "5 sides is a pentagon.",
+   "So circle No. It has 5 sides. It is a pentagon."
+  ],
+  "why": "It has 5 sides, so it is a pentagon, even if it looks like a square.",
+  "say": [
+   "I count, I do not guess.",
+   "It has 5 sides.",
+   "It is a pentagon.",
+   "I circle No."
+  ],
+  "answer": "No, it is not a square: it has 5 sides, so it is a pentagon."
+ },
+ "youdo-0": {
+  "goal": "We find: the number of sides of each shape.",
+  "steps": [
+   "Put a dot on one corner of the pentagon.",
+   "Mark each side as you count: 5.",
+   "Put a dot on one corner of the triangle.",
+   "Mark each side as you count: 3.",
+   "So a pentagon has 5 sides. A triangle has 3 sides."
+  ],
+  "why": "We marked each straight side once: 5 on the pentagon, 3 on the triangle.",
+  "say": [
+   "I mark each side as I count.",
+   "A pentagon has 5 sides.",
+   "A triangle has 3 sides."
+  ],
+  "answer": "A pentagon has 5 sides and a triangle has 3 sides."
+ },
+ "youdo-1": {
+  "goal": "We find: the number of sides and the name.",
+  "steps": [
+   "Put a dot at one corner.",
+   "Mark and count each side: 4.",
+   "The 4 sides are the same length.",
+   "Turned, it is still a square.",
+   "So a square has 4 sides."
+  ],
+  "why": "It has 4 equal straight sides, so it is a square, even when turned.",
+  "say": [
+   "Turned, a square",
+   "is still a square.",
+   "A square has 4 sides."
+  ],
+  "answer": "A square has 4 sides."
+ },
+ "youdo-2": {
+  "goal": "We find: the number of sides and the name.",
+  "steps": [
+   "Put a dot at the start corner.",
+   "Mark and count each side: 6.",
+   "6 sides is a hexagon.",
+   "So a hexagon has 6 sides."
+  ],
+  "why": "It has 6 straight sides, and 6 sides is a hexagon.",
+  "say": [
+   "I mark each side as I count.",
+   "A hexagon has 6 sides."
+  ],
+  "answer": "A hexagon has 6 sides."
+ },
+ "youdo-3": {
+  "goal": "We decide: is Tiny right that it is a triangle?",
+  "steps": [
+   "Put a dot at one corner.",
+   "Mark and count each side: 4.",
+   "A triangle has 3 sides. 4 is not 3.",
+   "So Tiny is not right. Circle No. It has 4 sides."
+  ],
+  "why": "The arrow has 4 sides, and a triangle has only 3.",
+  "say": [
+   "A triangle has 3 sides.",
+   "It has 4 sides, not 3.",
+   "I circle No."
+  ],
+  "answer": "No, Tiny is not right: it has 4 sides, and a triangle has 3."
+ },
+ "youdo-4": {
+  "goal": "We find: the shapes with 4 sides.",
+  "steps": [
+   "Mark and count the sides of each shape.",
+   "B, the thin rectangle: 4 sides. Circle B.",
+   "C, the arrow: 4 sides. Circle C.",
+   "F: 4 sides. Circle F.",
+   "A, D and E: not 4 sides. Do not circle them.",
+   "So circle B, C and F. Leave A, D and E."
+  ],
+  "why": "B, C and F each have 4 straight sides; the other shapes do not.",
+  "say": [
+   "The number of sides",
+   "names the shape, not the look.",
+   "B, C and F have 4 sides."
+  ],
+  "answer": "B, C and F have 4 sides."
+ },
+ "youdo-5": {
+  "goal": "We find: the shapes with 6 sides.",
+  "steps": [
+   "Mark and count the sides of each shape.",
+   "A: 6 sides. Circle A.",
+   "C: 6 sides. Circle C.",
+   "D: 6 sides. Circle D.",
+   "The other shapes: not 6 sides. Do not circle them.",
+   "So circle A, C and D. They are all hexagons."
+  ],
+  "why": "A, C and D each have 6 straight sides, so all 3 are hexagons, even the wonky ones.",
+  "say": [
+   "6 sides is a hexagon,",
+   "even a wonky one.",
+   "A, C and D have 6 sides."
+  ],
+  "answer": "A, C and D have 6 sides."
+ },
+ "youdo-6": {
+  "goal": "We find: the order of the letters, fewest sides first.",
+  "steps": [
+   "Count the sides of each shape. Write each number.",
+   "A 6, B 5, C 8, D 3.",
+   "D has the fewest: 3.",
+   "Then B 5, then A 6, then C 8.",
+   "So the order is D, B, A, C."
+  ],
+  "why": "3, 5, 6, 8 goes from fewest to most sides: D, B, A, C.",
+  "say": [
+   "I count the sides, then I order.",
+   "A 6, B 5,",
+   "C 8, D 3.",
+   "Order: D, B, A, C."
+  ],
+  "answer": "A has 6, B 5, C 8 and D 3 sides, so the order is D, B, A, C."
+ },
+ "youdo-7": {
+  "goal": "We find: 3 shapes that use all 15 sticks.",
+  "steps": [
+   "1 stick is 1 side.",
+   "Each shape needs 3 or more sticks.",
+   "Try 3 pentagons: 5 + 5 + 5.",
+   "5 + 5 + 5 = 15. No sticks are left.",
+   "So draw 3 pentagons: 5 + 5 + 5 = 15."
+  ],
+  "why": "Each pentagon uses 5 sticks, and 5 + 5 + 5 = 15, so all 15 are used.",
+  "say": [
+   "1 stick is 1 side.",
+   "Each shape needs 3 or more.",
+   "5 + 5 + 5 = 15.",
+   "3 pentagons use 15 sticks."
+  ],
+  "answer": "For example, 3 pentagons: 5 + 5 + 5 = 15 (3 + 4 + 8 also works)."
+ },
+ "warm-0": {
+  "goal": "We find: 14 − 6 = ?",
+  "steps": [
+   "Start at 14.",
+   "Jump back 4 to 10. 6 is 4 and 2.",
+   "10 − 2 = 8.",
+   "So 14 − 6 = 8."
+  ],
+  "why": "We jumped back to 10 first. Check: 8 + 6 = 14.",
+  "say": [
+   "Jump back 4 to 10.",
+   "2 more back is 8.",
+   "14 − 6 = 8."
+  ],
+  "answer": "14 − 6 = 8."
+ },
+ "warm-3": {
+  "goal": "We find: 40 + 30 = ?",
+  "steps": [
+   "40 is 4 tens. 30 is 3 tens.",
+   "Think 4 + 3 = 7.",
+   "7 tens is 70.",
+   "So 40 + 30 = 70."
+  ],
+  "why": "4 + 3 = 7, so 4 tens + 3 tens = 7 tens.",
+  "say": [
+   "40 is 4 tens.",
+   "30 is 3 tens.",
+   "4 + 3 = 7.",
+   "40 + 30 = 70."
+  ],
+  "answer": "40 + 30 = 70."
+ },
+ "pre-2": {
+  "goal": "We find: how many sticks?",
+  "steps": [
+   "Touch each stick once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8, 9.",
+   "So there are 9 sticks."
+  ],
+  "why": "One touch, one number. The last number we said was 9.",
+  "say": [
+   "Touch each stick once.",
+   "Say 1 number for each.",
+   "There are 9 sticks."
+  ],
+  "answer": "There are 9 sticks."
+ }
+}

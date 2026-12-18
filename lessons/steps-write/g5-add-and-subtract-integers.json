@@ -1,0 +1,18 @@
+{
+ "pre-1": {
+  "goal": "We find: 10 ones = ? ten.",
+  "steps": [
+   "Count 10 ones.",
+   "Ring the 10 ones.",
+   "Exchange them for a ten. Count the rings.",
+   "So 10 ones = 1 ten."
+  ],
+  "why": "10 ones make 1 ten. We exchange 10 ones for 1 ten.",
+  "say": [
+   "Count 10 ones.",
+   "Exchange them for a ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "10 ones = 1 ten."
+ }
+}

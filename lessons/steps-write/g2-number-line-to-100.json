@@ -1,0 +1,364 @@
+{
+ "pre-0": {
+  "goal": "We find: 50, 60, ?",
+  "steps": [
+   "Count in 10s. Each step adds 1 ten.",
+   "Start at 60. Jump +10.",
+   "60 + 10 = 70.",
+   "So 50, 60, 70."
+  ],
+  "why": "70 is 1 ten more than 60.",
+  "say": [
+   "Each step adds 1 ten.",
+   "50, 60, 70."
+  ],
+  "answer": "The next number is 70."
+ },
+ "warm-1": {
+  "goal": "We find: which shape has 4 sides.",
+  "steps": [
+   "Count the sides of each shape, one side at a time.",
+   "Triangle: 3 sides. Not 4.",
+   "Square: 4 sides. Yes.",
+   "Pentagon: 5 sides. Not 4.",
+   "So circle the square."
+  ],
+  "why": "The square has 4 straight sides; the triangle has 3 and the pentagon has 5.",
+  "say": [
+   "I count the sides.",
+   "Triangle 3, square 4, pentagon 5.",
+   "The square has 4 sides."
+  ],
+  "answer": "The square has 4 sides."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 25 dh, 10 dh, 5 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 25 dh.",
+   "Count on: 35, 40, 45 dh.",
+   "So the total is 45 dirhams."
+  ],
+  "why": "25 + 10 + 5 + 5 = 45 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 25, 35, 40, 45.",
+   "It is 45 dirhams."
+  ],
+  "answer": "The total is 45 dirhams."
+ },
+ "ido-0": {
+  "goal": "We find: the missing numbers. And what each interval is worth.",
+  "steps": [
+   "There are 10 intervals from 0 to 20.",
+   "20 ÷ 10 = 2. Each interval is worth 2.",
+   "Count on in 2s from 0: 2, 4, 6, 8, 10.",
+   "Keep going: 12, 14, 16, 18.",
+   "So each interval is worth 2. The numbers are 2, 4, 6, 8, 10, 12, 14, 16, 18."
+  ],
+  "why": "Each mark is 2 more than the mark before it.",
+  "say": [
+   "Each interval is 2.",
+   "Count on from 0."
+  ],
+  "answer": "The missing numbers are 2, 4, 6, 8, 10, 12, 14, 16 and 18. Each interval is worth 2."
+ },
+ "ido-1": {
+  "goal": "We find: the missing numbers. And what each interval is worth.",
+  "steps": [
+   "From 20 to 40 is 20. There are 4 intervals.",
+   "20 ÷ 4 = 5. Each interval is worth 5.",
+   "Count on in 5s from 20: 25, 30, 35.",
+   "So the missing numbers are 25, 30 and 35. Each interval is worth 5."
+  ],
+  "why": "Each mark is 5 more than the mark before it.",
+  "say": [
+   "Each interval is 5.",
+   "Count on from 20.",
+   "25, 30 and 35."
+  ],
+  "answer": "The missing numbers are 25, 30 and 35. Each interval is worth 5."
+ },
+ "ido-2": {
+  "goal": "We find: the 2 marks the arrow is between, and about what number it shows.",
+  "steps": [
+   "The arrow is between 60 and 70.",
+   "The arrow is right on halfway.",
+   "Half of 10 is 5.",
+   "So the number is 65."
+  ],
+  "why": "60 + 5 = 65, halfway between 60 and 70.",
+  "say": [
+   "It is between 60 and 70.",
+   "Half of 10 is 5.",
+   "It is 65."
+  ],
+  "answer": "The number is 65."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "The line starts at 0. It ends at 40.",
+   "There are 4 intervals.",
+   "40 ÷ 4 = 10. Each interval is worth 10.",
+   "Count up in 10s from 0: 10, 20, 30.",
+   "So the missing numbers are 10, 20 and 30."
+  ],
+  "why": "4 intervals share 40, so each interval is 10.",
+  "say": [
+   "4 intervals share 40.",
+   "Each interval is 10.",
+   "Count up in 10s."
+  ],
+  "answer": "The missing numbers are 10, 20 and 30."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers. And what each interval is worth.",
+  "steps": [
+   "There are 6 intervals from 0 to 60.",
+   "60 ÷ 6 = 10. Each interval is worth 10.",
+   "Count on in 10s from 0: 10, 20, 30, 40, 50.",
+   "So the missing numbers are 10, 20, 30, 40 and 50. Each interval is worth 10."
+  ],
+  "why": "Each mark is 10 more than the mark before it.",
+  "say": [
+   "Each interval is 10.",
+   "Count on from 0.",
+   "10, 20, 30, 40 and 50."
+  ],
+  "answer": "The missing numbers are 10, 20, 30, 40 and 50. Each interval is worth 10."
+ },
+ "wedo-2": {
+  "goal": "We decide: does this line count up in 5s?",
+  "steps": [
+   "The line starts at 0. It ends at 50.",
+   "Count the intervals: 10.",
+   "50 ÷ 10 = 5. Each interval is 5.",
+   "Count up in 5s: 5, 10, 15 and on to 45.",
+   "So Rami is right. It counts up in 5s."
+  ],
+  "why": "10 intervals share 50, so each interval is 5.",
+  "say": [
+   "10 intervals share 50.",
+   "50 ÷ 10 = 5.",
+   "Rami is right."
+  ],
+  "answer": "Rami is right. It counts up in 5s."
+ },
+ "wedo-3": {
+  "goal": "We decide: where 30 and 80 go on the number line.",
+  "steps": [
+   "There are 10 intervals from 0 to 100.",
+   "100 ÷ 10 = 10. Each interval is worth 10.",
+   "Count on in 10s from 0 to 30: 3 intervals.",
+   "Count on in 10s from 0 to 80: 8 intervals.",
+   "So each interval is worth 10. Draw arrows on the 3rd and 8th marks after 0."
+  ],
+  "why": "Each interval is 10, so 30 is 3 intervals after 0.",
+  "say": [
+   "Each interval is 10.",
+   "Count on from 0.",
+   "Draw the arrows."
+  ],
+  "answer": "Each interval is worth 10. Draw arrows on the 3rd and 8th marks after 0."
+ },
+ "wedo-4": {
+  "goal": "We find: the 2 marks the arrow is between, and about what number it shows.",
+  "steps": [
+   "The arrow is between 20 and 30.",
+   "Halfway is 25.",
+   "The arrow is after halfway, closer to 30.",
+   "So it is between 20 and 30, closer to 30. It is about 28."
+  ],
+  "why": "The arrow is after halfway, 25, so it is a little less than 30.",
+  "say": [
+   "It is between 20 and 30.",
+   "It is after halfway.",
+   "It is about 28."
+  ],
+  "answer": "It is between 20 and 30, closer to 30. It is about 28."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "The marks go up in 10s.",
+   "Count on in 10s from 20: 30, 40, 50, 60, 70, 80, 90.",
+   "So the missing numbers are 30, 40, 70 and 90."
+  ],
+  "why": "Each mark is 10 more than the mark before it.",
+  "say": [
+   "Each interval is 10.",
+   "Count on from 20.",
+   "30, 40, 70 and 90."
+  ],
+  "answer": "The missing numbers are 30, 40, 70 and 90."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "Each mark is 1 more.",
+   "Count on in 1s from 20: 21, 22, 23, 24.",
+   "Keep going: 25, 26, 27, 28.",
+   "So the missing numbers are 21, 23, 25 and 28."
+  ],
+  "why": "Each mark is 1 more than the mark before it.",
+  "say": [
+   "Each mark is 1 more.",
+   "Count on from 20.",
+   "21, 23, 25 and 28."
+  ],
+  "answer": "The missing numbers are 21, 23, 25 and 28."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers. And what each interval is worth.",
+  "steps": [
+   "There are 5 intervals from 0 to 100.",
+   "100 ÷ 5 = 20. Each interval is worth 20.",
+   "Count on in 20s from 0: 20, 40, 60, 80.",
+   "So the missing numbers are 20, 40, 60 and 80. Each interval is worth 20."
+  ],
+  "why": "Each mark is 20 more than the mark before it.",
+  "say": [
+   "Each interval is 20.",
+   "Count on from 0.",
+   "20, 40, 60 and 80."
+  ],
+  "answer": "The missing numbers are 20, 40, 60 and 80. Each interval is worth 20."
+ },
+ "exit-0": {
+  "goal": "We find: what each interval is worth.",
+  "steps": [
+   "The line starts at 0. It ends at 50.",
+   "Count the intervals: 5.",
+   "50 ÷ 5 = 10.",
+   "Count up in 10s: 10, 20, 30, 40.",
+   "So each interval is worth 10. It counts up in 10s."
+  ],
+  "why": "5 intervals share 50, so each one is 10.",
+  "say": [
+   "5 intervals share 50.",
+   "50 ÷ 5 = 10."
+  ],
+  "answer": "Each interval is worth 10. It counts up in 10s.",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+ },
+ "youdo-3": {
+  "goal": "We find: what each interval is worth, and the numbers the arrows point to.",
+  "steps": [
+   "There are 10 intervals from 0 to 100.",
+   "100 ÷ 10 = 10. Each interval is worth 10.",
+   "First arrow: count on from 0: 10, 20.",
+   "Second arrow: count on from 20: 30, 40, 50, 60.",
+   "Third arrow: count on from 60: 70, 80, 90.",
+   "So each interval is worth 10. The arrows point to 20, 60 and 90."
+  ],
+  "why": "Each interval is 10, so count on to each arrow.",
+  "say": [
+   "Each interval is 10.",
+   "Count on to each arrow.",
+   "20, 60 and 90."
+  ],
+  "answer": "Each interval is worth 10. The arrows point to 20, 60 and 90."
+ },
+ "youdo-4": {
+  "goal": "We find: what each interval is worth, and the numbers the arrows point to.",
+  "steps": [
+   "From 60 to 70 is 10. There are 10 intervals.",
+   "10 ÷ 10 = 1. Each interval is worth 1.",
+   "First arrow: count on from 60: 61, 62, 63.",
+   "Second arrow: count on from 63: 64, 65, 66.",
+   "Third arrow: count on from 66: 67, 68, 69.",
+   "So each interval is worth 1. The arrows point to 63, 66 and 69."
+  ],
+  "why": "Each interval is 1, so count on to each arrow.",
+  "say": [
+   "Each interval is 1.",
+   "Count on to each arrow.",
+   "63, 66 and 69."
+  ],
+  "answer": "Each interval is worth 1. The arrows point to 63, 66 and 69."
+ },
+ "youdo-5": {
+  "goal": "We decide: where 10, 35 and 45 go on the number line.",
+  "steps": [
+   "There are 10 intervals from 0 to 50.",
+   "50 ÷ 10 = 5. Each interval is worth 5.",
+   "Count on in 5s from 0 to 10: 2 intervals.",
+   "Count on in 5s from 0 to 35: 7 intervals.",
+   "Count on in 5s from 0 to 45: 9 intervals.",
+   "So each interval is worth 5. Draw arrows on the 2nd, 7th and 9th marks after 0."
+  ],
+  "why": "Each interval is 5, so 10 is 2 intervals after 0.",
+  "say": [
+   "Each interval is 5.",
+   "Count on from 0.",
+   "Draw the arrows."
+  ],
+  "answer": "Each interval is worth 5. Draw arrows on the 2nd, 7th and 9th marks after 0."
+ },
+ "youdo-6": {
+  "goal": "We find: about what numbers the arrows point to.",
+  "steps": [
+   "There are 10 intervals from 0 to 100.",
+   "100 ÷ 10 = 10. Each interval is 10.",
+   "First arrow: halfway between 10 and 20. About 15.",
+   "Second arrow: halfway between 40 and 50. About 45.",
+   "Third arrow: halfway between 80 and 90. About 85.",
+   "So the arrows show about 15, 45 and 85."
+  ],
+  "why": "Find the 2 marks each arrow is between. Then use halfway to estimate.",
+  "say": [
+   "Find the 2 marks.",
+   "Before or after halfway?",
+   "About 15, 45 and 85."
+  ],
+  "answer": "The arrows show about 15, 45 and 85."
+ },
+ "youdo-7": {
+  "goal": "We decide: where 27, 48 and 79 go.",
+  "steps": [
+   "27 is between 20 and 30. It is just past halfway, 25.",
+   "48 is between 40 and 50. It is 2 less than 50.",
+   "79 is between 70 and 80. It is 1 less than 80.",
+   "So 27 goes closer to 30, 48 just before 50, 79 just before 80."
+  ],
+  "why": "We find the two 10s, then check halfway.",
+  "say": [
+   "Find the two 10s.",
+   "Before or after halfway?",
+   "Draw the arrow."
+  ],
+  "answer": "27 goes a little past halfway between 20 and 30, closer to 30. 48 goes just before 50. 79 goes just before 80."
+ },
+ "exit-1": {
+  "goal": "We decide: where 75 goes on the number line.",
+  "steps": [
+   "There are 10 intervals from 0 to 100.",
+   "100 ÷ 10 = 10. Each interval is 10.",
+   "75 is between 70 and 80.",
+   "Half of 10 is 5. 70 + 5 = 75.",
+   "So draw the arrow halfway between 70 and 80."
+  ],
+  "why": "75 is 5 more than 70 and 5 less than 80.",
+  "say": [
+   "75 is between 70 and 80.",
+   "It is halfway.",
+   "Draw the arrow there."
+  ],
+  "answer": "Draw the arrow halfway between 70 and 80."
+ },
+ "pre-2": {
+  "goal": "We find: how many intervals (spaces) from 0 to 20?",
+  "steps": [
+   "Touch each space from 0 to 20.",
+   "Count the spaces, not the marks: 1, 2, 3, 4.",
+   "So there are 4 intervals from 0 to 20."
+  ],
+  "why": "An interval is the space between 2 marks. There are 4 spaces from 0 to 20.",
+  "say": [
+   "Count the spaces.",
+   "Not the marks.",
+   "There are 4 intervals."
+  ],
+  "answer": "There are 4 intervals from 0 to 20."
+ }
+}

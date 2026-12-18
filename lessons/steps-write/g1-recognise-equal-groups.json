@@ -1,0 +1,32 @@
+{
+ "warm-3": {
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Put a finger on one side. Mark the start.",
+   "Count each side once: 1, 2, 3, 4, 5.",
+   "Stop when you get back to the start.",
+   "So the shape has 5 sides."
+  ],
+  "why": "It has 5 straight sides, so it is a pentagon.",
+  "say": [
+   "A side is a straight line.",
+   "I count each side once.",
+   "It has 5 sides."
+  ],
+  "answer": "The shape has 5 sides."
+ },
+ "warm-0": {
+  "goal": "We find: 7 + 3 = ?",
+  "steps": [
+   "Start at 7.",
+   "Count on 3: 8, 9, 10.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "7 and 3 make 10. They fill the ten frame.",
+  "say": [
+   "7 and 3 make 10.",
+   "7 + 3 = 10."
+  ],
+  "answer": "7 + 3 = 10."
+ }
+}

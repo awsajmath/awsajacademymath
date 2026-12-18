@@ -1,0 +1,18 @@
+{
+ "pre-0": {
+  "goal": "We find: 4, 6, ?, ?",
+  "steps": [
+   "Count in 2s. Each step adds 2.",
+   "Start at 6. Jump +2.",
+   "6 + 2 = 8.",
+   "8 + 2 = 10.",
+   "So 4, 6, 8, 10."
+  ],
+  "why": "8 is 2 more than 6, and 10 is 2 more than 8.",
+  "say": [
+   "Counting in 2s adds 2 each time.",
+   "4, 6, 8, 10."
+  ],
+  "answer": "The missing numbers are 8 and 10."
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "pre-2": {
+  "goal": "We find: how many dirhams make QR 1.",
+  "steps": [
+   "QR 1 is worth the same as 2 coins of 50 dh.",
+   "Count the coins: 50, 100.",
+   "So 100 dirhams make QR 1."
+  ],
+  "why": "2 coins of 50 dh make 100 dh, and that is 1 riyal.",
+  "say": [
+   "2 coins of 50 dh.",
+   "50, 100.",
+   "QR 1 is 100 dh."
+  ],
+  "answer": "100 dirhams make QR 1."
+ },
+ "warm-1": {
+  "goal": "We find: QR 5 and 8 dh = ? dh",
+  "steps": [
+   "QR 1 is 100 dh, so QR 5 is 500 dh. Write 5 in the hundreds.",
+   "8 dh is 0 tens and 8 ones.",
+   "500 + 8 = 508.",
+   "So QR 5 and 8 dh = 508 dh."
+  ],
+  "why": "QR 5 is 500 dh. The 8 dh go in the ones, so it is 508, not 580.",
+  "say": [
+   "QR 5 is 500 dh.",
+   "8 dh goes in the ones.",
+   "It is 508 dh."
+  ],
+  "answer": "QR 5 and 8 dh = 508 dh."
+ }
+}

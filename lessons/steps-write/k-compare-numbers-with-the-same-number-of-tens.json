@@ -1,0 +1,63 @@
+{
+ "warm-1": {
+  "goal": "We find: 1 more than 46.",
+  "steps": [
+   "Find 46.",
+   "Step 1 to the right.",
+   "So 1 more than 46 is 47."
+  ],
+  "why": "47 comes just after 46.",
+  "say": [
+   "1 more is 1 step right.",
+   "1 more than 46 is 47."
+  ],
+  "answer": "1 more than 46 is 47."
+ },
+ "warm-3": {
+  "goal": "We find: 5 + 4 = ?",
+  "steps": [
+   "Count the red counters: 5.",
+   "Keep counting the blue: 6, 7, 8, 9.",
+   "So 5 + 4 = 9."
+  ],
+  "why": "5 and 4 more make 9.",
+  "say": [
+   "5 and 4 more.",
+   "I count them all.",
+   "5 + 4 = 9."
+  ],
+  "answer": "5 + 4 = 9."
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "Keep going: 7, 8.",
+   "So there are 8 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 8.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 8 stars."
+  ],
+  "answer": "There are 8 stars."
+ },
+ "pre-0": {
+  "goal": "We find: the number the tens and ones show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50, 60.",
+   "Count on the cubes from 60.",
+   "So 6 tens is 60. 8 more ones: 68."
+  ],
+  "why": "6 tens is 60. 8 more ones make 68.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "6 tens and 8 ones is 68."
+  ],
+  "answer": "6 tens and 8 ones is 68.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

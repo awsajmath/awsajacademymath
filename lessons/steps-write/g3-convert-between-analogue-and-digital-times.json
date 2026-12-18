@@ -1,0 +1,51 @@
+{
+ "ido-2": {
+  "goal": "We find: the time 35 minutes after 1:40 p.m.",
+  "steps": [
+   "Start at 1:40 p.m.",
+   "Jump on 20 minutes to 2:00 p.m.",
+   "Jump on 15 more minutes to 2:15 p.m.",
+   "So 35 minutes later it is 2:15 p.m."
+  ],
+  "why": "From 1:40 p.m. to 2:15 p.m. is 35 minutes.",
+  "say": [
+   "Start at 1:40 p.m.",
+   "Jump to the o’clock first.",
+   "It ends at 2:15 p.m."
+  ],
+  "answer": "35 minutes later it is 2:15 p.m."
+ },
+ "wedo-3": {
+  "goal": "We find: the time Aisha stops reading.",
+  "steps": [
+   "70 minutes is 60 + 10: 1 hour and 10 minutes.",
+   "Start at 9:40 a.m.",
+   "Jump on 1 hour to 10:40 a.m.",
+   "Jump on 10 minutes to 10:50 a.m.",
+   "So Aisha stops reading at 10:50 a.m."
+  ],
+  "why": "From 9:40 a.m. to 10:50 a.m. is 1 hour and 10 minutes.",
+  "say": [
+   "Start at 9:40 a.m.",
+   "Jump the hours first.",
+   "It ends at 10:50 a.m."
+  ],
+  "answer": "Aisha stops reading at 10:50 a.m."
+ },
+ "youdo-6": {
+  "goal": "We find: the time the bus arrives.",
+  "steps": [
+   "Start at 2:50 p.m.",
+   "Jump on 10 minutes to 3:00 p.m.",
+   "Jump on 15 more minutes to 3:15 p.m.",
+   "So the bus arrives at 3:15 p.m."
+  ],
+  "why": "From 2:50 p.m. to 3:15 p.m. is 25 minutes.",
+  "say": [
+   "Start at 2:50 p.m.",
+   "Jump to the o’clock first.",
+   "It ends at 3:15 p.m."
+  ],
+  "answer": "The bus arrives at 3:15 p.m."
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "warm-1": {
+  "goal": "We find: 350 ÷ 10.",
+  "steps": [
+   "Write 350 in a place value chart: 3 hundreds and 5 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "3 hundreds become 3 tens. 5 tens become 5 ones.",
+   "So 350 ÷ 10 = 35."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 35 × 10 = 350.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "350 ÷ 10 = 35."
+  ],
+  "answer": "350 ÷ 10 = 35."
+ }
+}

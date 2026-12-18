@@ -1,0 +1,301 @@
+{
+ "warm-1": {
+  "goal": "We find: how many sides the shape has.",
+  "steps": [
+   "Put a finger on one side. Mark it.",
+   "Go around. Count each side once: 1, 2, 3, 4, 5, 6.",
+   "Stop when you get back to the mark.",
+   "6 straight sides: a hexagon.",
+   "So the shape has 6 sides. It is a hexagon."
+  ],
+  "why": "It has 6 straight sides, so it is a hexagon.",
+  "say": [
+   "A side is a straight edge.",
+   "I count 6 sides.",
+   "It is a hexagon."
+  ],
+  "answer": "The shape has 6 sides, so it is a hexagon."
+ },
+ "warm-2": {
+  "goal": "We find: the total of QR 5, QR 1 and QR 1.",
+  "steps": [
+   "Count on the notes: QR 5, QR 6, QR 7.",
+   "So the total is QR 7."
+  ],
+  "why": "QR 5 + QR 1 + QR 1 = QR 7.",
+  "say": [
+   "Biggest first.",
+   "Count on: 5, 6, 7.",
+   "It is QR 7."
+  ],
+  "answer": "The total is QR 7."
+ },
+ "ido-0": {
+  "goal": "We find: 7 + ? = 10 and 0.7 + ? = 1.",
+  "steps": [
+   "A: the ten frame has 10 spaces. 7 are full.",
+   "Count on from 7 to 10: 8, 9, 10.",
+   "B: 0.7 is 7 tenths. 10 tenths fill 1 whole.",
+   "So 7 + 3 = 10 and 0.7 + 0.3 = 1."
+  ],
+  "why": "The same bond: 7 and 3 make 10, so 7 tenths and 3 tenths make 1.",
+  "say": [
+   "7 and 3 make 10.",
+   "0.7 and 0.3 make 1."
+  ],
+  "answer": "7 + 3 = 10 and 0.7 + 0.3 = 1."
+ },
+ "ido-1": {
+  "goal": "We find: how much is shaded and how much more fills the whole.",
+  "steps": [
+   "The square is 1 whole. Each column is 1 tenth.",
+   "Count the shaded columns.",
+   "Count on the white columns to 10.",
+   "So shaded 0.3 and not shaded 0.7. 0.3 + 0.7 = 1."
+  ],
+  "why": "3 tenths and 7 tenths make 10 tenths, 1 whole.",
+  "say": [
+   "Each column is 1 tenth.",
+   "3 and 7 make 10.",
+   "0.3 and 0.7 make 1."
+  ],
+  "answer": "Shaded 3 tenths = 0.3, not shaded 7 tenths = 0.7: 0.3 + 0.7 = 1.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-0": {
+  "goal": "We find: the tenths on the left and on the right.",
+  "steps": [
+   "100 beads are 1 whole. Each row of 10 is 1 tenth.",
+   "Count the rows on the left.",
+   "Count on the rows on the right to 10.",
+   "So 3 tenths + 7 tenths = 1 whole."
+  ],
+  "why": "3 rows and 7 rows make 10 rows: 10 tenths.",
+  "say": [
+   "Each row is 1 tenth.",
+   "3 and 7 make 10.",
+   "0.3 and 0.7 make 1."
+  ],
+  "answer": "3 tenths + 7 tenths = 1 whole (0.3 + 0.7 = 1).",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Tiny right that 0.6 + 0.4 = 0.10?",
+  "steps": [
+   "0.6 is 6 tenths. 0.4 is 4 tenths.",
+   "6 tenths + 4 tenths = 10 tenths.",
+   "10 tenths fill 1 whole. 0.10 is only 1 tenth.",
+   "So circle No. 0.6 + 0.4 = 1."
+  ],
+  "why": "10 tenths is 1 whole, not 0.10.",
+  "say": [
+   "6 tenths and 4 tenths.",
+   "10 tenths is 1 whole."
+  ],
+  "answer": "No. 6 tenths + 4 tenths = 10 tenths = 1 whole, so 0.6 + 0.4 = 1."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 ways to make ? + 0.1 + ? = 1.",
+  "steps": [
+   "1 whole is 10 tenths.",
+   "0.1 is 1 tenth, so the other 2 parts make 9 tenths.",
+   "Way 1: 4 tenths and 5 tenths make 9 tenths.",
+   "Way 2: 2 tenths and 7 tenths make 9 tenths.",
+   "So 0.4 + 0.1 + 0.5 = 1. 0.2 + 0.1 + 0.7 = 1."
+  ],
+  "why": "Each set of parts makes 10 tenths.",
+  "say": [
+   "The parts make 10 tenths.",
+   "10 tenths is 1 whole."
+  ],
+  "answer": "For example 0.4 + 0.1 + 0.5 = 1 and 0.2 + 0.1 + 0.7 = 1.",
+  "note": "Answers vary: any two tenths that make 0.9."
+ },
+ "wedo-3": {
+  "goal": "We find: the shaded part and the white part as decimals.",
+  "steps": [
+   "The square is 1 whole. Each column is 1 tenth.",
+   "Count the shaded columns.",
+   "Count on the white columns to 10.",
+   "So shaded 0.2 and not shaded 0.8."
+  ],
+  "why": "2 tenths and 8 tenths make 10 tenths, 1 whole.",
+  "say": [
+   "Each column is 1 tenth.",
+   "0.2 and 0.8 make 1."
+  ],
+  "answer": "Shaded 0.2 and not shaded 0.8.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-0": {
+  "goal": "We find: 0.8 + ? = 1.",
+  "steps": [
+   "0.8 is 8 tenths.",
+   "1 whole is 10 tenths.",
+   "Count on from 8 tenths to 10 tenths.",
+   "So 0.8 + 0.2 = 1."
+  ],
+  "why": "The shaded part and the white part make 1 whole.",
+  "say": [
+   "Count on to 1 whole.",
+   "0.8 and 0.2 make 1."
+  ],
+  "answer": "0.8 + 0.2 = 1."
+ },
+ "youdo-3": {
+  "goal": "We find: ? + 0.4 = 1 and ? + 0.1 = 1.",
+  "steps": [
+   "1 whole is 10 tenths.",
+   "0.4 is 4 tenths. Count on from 4 tenths to 10 tenths.",
+   "0.1 is 1 tenth. Count on from 1 tenth to 10 tenths.",
+   "So 0.6 + 0.4 = 1 and 0.9 + 0.1 = 1."
+  ],
+  "why": "6 + 4 = 10 and 9 + 1 = 10, so the tenths make 1 whole.",
+  "say": [
+   "Count on to 10 tenths.",
+   "0.6 and 0.4 make 1.",
+   "0.9 and 0.1 make 1."
+  ],
+  "answer": "0.6 + 0.4 = 1 and 0.9 + 0.1 = 1."
+ },
+ "youdo-6": {
+  "goal": "We find: Mo's number.",
+  "steps": [
+   "Mo's number + 0.3 = 1.",
+   "0.3 is 3 tenths. 1 whole is 10 tenths.",
+   "Count on from 3 tenths to 10 tenths.",
+   "So Mo's number is 0.7: 0.7 + 0.3 = 1."
+  ],
+  "why": "7 tenths and 3 tenths make 1 whole.",
+  "say": [
+   "Use the bond to 1.",
+   "0.7 and 0.3 make 1."
+  ],
+  "answer": "Mo's number is 0.7."
+ },
+ "exit-0": {
+  "goal": "We find: 0.1 + ? = 1, as a decimal and as fractions.",
+  "steps": [
+   "0.1 is 1 tenth.",
+   "1 whole is 10 tenths.",
+   "Count on from 1 tenth to 10 tenths.",
+   "So 0.1 + 0.9 = 1 and 1/10 + 9/10 = 1."
+  ],
+  "why": "1 tenth and 9 tenths make 10 tenths, 1 whole.",
+  "say": [
+   "1 and 9 make 10.",
+   "0.1 and 0.9 make 1."
+  ],
+  "answer": "0.1 + 0.9 = 1, and 1/10 + 9/10 = 1.",
+  "note": "Empty Exit key; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: the shaded part and the white part as decimals.",
+  "steps": [
+   "The square is 1 whole. Each column is 1 tenth.",
+   "Count the shaded columns.",
+   "Count on the white columns to 10.",
+   "So shaded 0.4 and not shaded 0.6."
+  ],
+  "why": "4 tenths and 6 tenths make 10 tenths, 1 whole.",
+  "say": [
+   "Each column is 1 tenth.",
+   "0.4 and 0.6 make 1."
+  ],
+  "answer": "Shaded 0.4 and not shaded 0.6.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-2": {
+  "goal": "We find: 0.5 + ? = 1 and 0.9 + ? = 1.",
+  "steps": [
+   "1 whole is 10 tenths.",
+   "0.5 is 5 tenths. Count on from 5 tenths to 10 tenths.",
+   "0.9 is 9 tenths. Count on from 9 tenths to 10 tenths.",
+   "So 0.5 + 0.5 = 1 and 0.9 + 0.1 = 1."
+  ],
+  "why": "Use the bond to 10 for the bond to 1.",
+  "say": [
+   "Count on to 10 tenths.",
+   "0.5 and 0.5 make 1.",
+   "0.9 and 0.1 make 1."
+  ],
+  "answer": "0.5 + 0.5 = 1 and 0.9 + 0.1 = 1."
+ },
+ "youdo-4": {
+  "goal": "We find: 3/10 + ?/10 = 1 and ?/10 + 6/10 = 1.",
+  "steps": [
+   "1 whole is 10/10.",
+   "3/10 is 3 tenths. Count on from 3 to 10.",
+   "6/10 is 6 tenths. Count on from 6 to 10.",
+   "So 3/10 + 7/10 = 1 and 4/10 + 6/10 = 1."
+  ],
+  "why": "Both pairs make 10 tenths, 1 whole.",
+  "say": [
+   "1 whole is 10 tenths.",
+   "3 and 7 make 10.",
+   "4 and 6 make 10."
+  ],
+  "answer": "3/10 + 7/10 = 1 and 4/10 + 6/10 = 1."
+ },
+ "youdo-5": {
+  "goal": "We decide: which 2 bonds make 1 whole?",
+  "steps": [
+   "0.3 + 0.7: 3 + 7 = 10 tenths. Yes.",
+   "0.4 + 0.5: 4 + 5 = 9 tenths. No.",
+   "0.8 + 0.2: 8 + 2 = 10 tenths. Yes.",
+   "0.6 + 0.6: 6 + 6 = 12 tenths. No.",
+   "So circle 0.3 + 0.7 and 0.8 + 0.2."
+  ],
+  "why": "Only 0.3 + 0.7 and 0.8 + 0.2 make 10 tenths.",
+  "say": [
+   "Do the tenths make 10?",
+   "10 tenths is 1 whole."
+  ],
+  "answer": "0.3 + 0.7 and 0.8 + 0.2 make 1 whole.",
+  "note": "The card's choice list runs together in the lesson text (\"0.3 + 0.70.4 + 0.5...\"); read with the guide and key."
+ },
+ "youdo-7": {
+  "goal": "We find: 0.2 + 0.2 + ? = 1.",
+  "steps": [
+   "Add the parts we know: 0.2 + 0.2 = 0.4.",
+   "0.4 is 4 tenths. 1 whole is 10 tenths.",
+   "Count on from 4 tenths to 10 tenths.",
+   "So 0.2 + 0.2 + 0.6 = 1."
+  ],
+  "why": "0.2 + 0.2 = 0.4, and 0.4 + 0.6 = 1.",
+  "say": [
+   "Add the known parts.",
+   "Then count on to 1."
+  ],
+  "answer": "0.2 + 0.2 + 0.6 = 1."
+ },
+ "exit-1": {
+  "goal": "We decide: is Tiny right that 0.9 + 0.1 = 0.10?",
+  "steps": [
+   "0.9 is 9 tenths. 0.1 is 1 tenth.",
+   "9 tenths + 1 tenth = 10 tenths.",
+   "10 tenths fill 1 whole. 0.10 is only 1 tenth.",
+   "So circle No. 0.9 + 0.1 = 1."
+  ],
+  "why": "10 tenths is 1 whole, not 0.10.",
+  "say": [
+   "9 tenths and 1 tenth.",
+   "10 tenths is 1 whole."
+  ],
+  "answer": "No. 10 tenths = 1 whole, so 0.9 + 0.1 = 1."
+ },
+ "pre-2": {
+  "goal": "We find: how many tenths make 1 whole.",
+  "steps": [
+   "The bar is 1 whole. Each equal part is 1 tenth.",
+   "Count the equal parts, not the bars.",
+   "So 10 tenths make 1 whole."
+  ],
+  "why": "1 whole cut into 10 equal parts gives 10 tenths.",
+  "say": [
+   "Count the equal parts.",
+   "10 tenths make 1 whole."
+  ],
+  "answer": "10 tenths make 1 whole."
+ }
+}

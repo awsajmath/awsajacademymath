@@ -1,0 +1,97 @@
+{
+ "warm-1": {
+  "goal": "We find: the triangle.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find the shape with 3 straight sides.",
+   "So the triangle is in the middle. Circle it."
+  ],
+  "why": "The middle shape has 3 straight sides and 3 corners, so it is a triangle.",
+  "say": [
+   "A triangle has",
+   "3 straight sides.",
+   "The triangle is",
+   "in the middle."
+  ],
+  "answer": "The triangle is in the middle."
+ },
+ "warm-0": {
+  "goal": "We find: how many apples?",
+  "steps": [
+   "Touch each apple once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6.",
+   "So there are 6 apples."
+  ],
+  "why": "One touch, one number. The last number we said was 6.",
+  "say": [
+   "Touch each apple once.",
+   "Say 1 number for each.",
+   "There are 6 apples."
+  ],
+  "answer": "There are 6 apples."
+ },
+ "pre-0": {
+  "goal": "We find: the whole is 5, one part is 2. What is the other part?",
+  "steps": [
+   "The whole is 5.",
+   "One part is 2.",
+   "Count on from 2 to 5: 3, 4, 5. That is 3.",
+   "So the other part is 3."
+  ],
+  "why": "2 and 3 make 5.",
+  "say": [
+   "5 is the whole.",
+   "2 is a part.",
+   "2 and 3 make 5."
+  ],
+  "answer": "The other part is 3."
+ },
+ "pre-1": {
+  "goal": "We find: 3 red and 2 yellow. How many in all?",
+  "steps": [
+   "Count the red: 3.",
+   "Keep counting the yellow: 4, 5.",
+   "So there are 5 in all."
+  ],
+  "why": "3 and 2 make 5. The last number we say is how many.",
+  "say": [
+   "In all means both parts.",
+   "3 and 2 make 5."
+  ],
+  "answer": "There are 5 in all."
+ },
+ "exit-0": {
+  "goal": "We find: the number sentence for the parts 3 and 4.",
+  "steps": [
+   "The parts are 3 and 4.",
+   "Count on from 3: 4, 5, 6, 7. The whole is 7.",
+   "Write part + part = whole.",
+   "So 3 + 4 = 7."
+  ],
+  "why": "3 and 4 are the parts and 7 is the whole, so 3 + 4 = 7.",
+  "say": [
+   "3 and 4 are the parts.",
+   "The whole is 7.",
+   "3 + 4 = 7."
+  ],
+  "answer": "3 + 4 = 7.",
+  "note": "Exit key is empty on the card; the answer 3 + 4 = 7 is from the teaching point."
+ },
+ "exit-1": {
+  "goal": "We find: 9 = ? + 2",
+  "steps": [
+   "The whole is 9. It is first.",
+   "One part is 2.",
+   "Count on from 2 to 9: 3, 4, 5, 6, 7, 8, 9. That is 7.",
+   "So 9 = 7 + 2."
+  ],
+  "why": "7 and 2 make 9. = means the same amount on both sides.",
+  "say": [
+   "9 is the whole.",
+   "2 is a part.",
+   "9 = 7 + 2."
+  ],
+  "answer": "9 = 7 + 2. The missing part is 7."
+ }
+}

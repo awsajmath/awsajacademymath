@@ -1,0 +1,102 @@
+{
+ "warm-1": {
+  "goal": "We find: the shape with no corners.",
+  "steps": [
+   "Look at each shape.",
+   "Run your finger along each side.",
+   "Feel for a corner (vertex), where 2 sides meet.",
+   "The circle is curved all the way round. No corners.",
+   "So circle the circle."
+  ],
+  "why": "A circle is curved all the way round, so it has no corners.",
+  "say": [
+   "A circle is curved.",
+   "It has no corners.",
+   "I circle the circle."
+  ],
+  "answer": "The circle is the shape with no corners."
+ },
+ "warm-0": {
+  "goal": "We find: 9 − 3 = ?",
+  "steps": [
+   "Show 9 on the ten frame.",
+   "Take away 3.",
+   "Count what is left: 1, 2, 3, 4, 5, 6.",
+   "So 9 − 3 = 6."
+  ],
+  "why": "9 take away 3 leaves 6. Check: 6 + 3 = 9.",
+  "say": [
+   "9 take away 3.",
+   "Count what is left.",
+   "9 − 3 = 6."
+  ],
+  "answer": "9 − 3 = 6."
+ },
+ "warm-3": {
+  "goal": "We find: 8 + 7 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "8 + 7 = 15."
+ },
+ "pre-2": {
+  "goal": "We find: 15 − 5 = ?",
+  "steps": [
+   "15 is 10 and 5.",
+   "Think 5 − 5 = 0.",
+   "Only the 10 is left.",
+   "So 15 − 5 = 10."
+  ],
+  "why": "The 10 stays. 5 − 5 = 0. Check: 10 + 5 = 15.",
+  "say": [
+   "15 is 10 and 5.",
+   "5 − 5 = 0.",
+   "15 − 5 = 10."
+  ],
+  "answer": "15 − 5 = 10."
+ },
+ "ido-0": {
+  "goal": "We find: 45 − 8 = ?",
+  "steps": [
+   "From 45, jump back 5 to reach 40.",
+   "Split 8: 5 and 3.",
+   "45 − 5 = 40.",
+   "40 − 3 = 37.",
+   "So 8 is 5 and 3, 45 − 5 = 40, and 40 − 3 = 37."
+  ],
+  "why": "We took 5 to get to 40. Then 3 more. 5 and 3 make 8.",
+  "say": [
+   "8 is 5 and 3.",
+   "45 − 5 = 40.",
+   "40 − 3 = 37."
+  ],
+  "answer": "8 is 5 and 3. 45 − 5 = 40. 40 − 3 = 37, so 45 − 8 = 37."
+ },
+ "ido-1": {
+  "goal": "We find: 23 − 7 = ?",
+  "steps": [
+   "23 is 2 tens and 3 ones.",
+   "3 ones: not enough to take 7.",
+   "Exchange 1 ten for 10 ones: 1 ten and 13 ones.",
+   "13 − 7 = 6. 1 ten and 6 ones is 16.",
+   "So 23 − 7 = 16."
+  ],
+  "why": "The number is still 23 after the exchange. Check on the number line: 23 − 3 = 20, 20 − 4 = 16.",
+  "say": [
+   "Not enough ones.",
+   "Exchange 1 ten for 10 ones.",
+   "13 − 7 = 6.",
+   "23 − 7 = 16."
+  ],
+  "answer": "Exchange 1 ten for 10 ones: 13 − 7 = 6, so 23 − 7 = 16."
+ }
+}

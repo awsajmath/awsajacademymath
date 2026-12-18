@@ -47,7 +47,7 @@ const tap = (p, sel) => p.locator(sel).first().click();
   const b = await chromium.launch();
   for (const lay of ['aplus', 'classic']) {
     const tag = `${SLUG} ${lay}`;
-    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }); const p = await ctx.newPage(); const errs = [];
+    const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }).then(async c => (await c.addInitScript(() => { window.AWSAJ_CPA_OFF = true; }), c))   /* Write it steps only: Make it / See it have their own test (cpa_test.js) */; const p = await ctx.newPage(); const errs = [];
     p.on('pageerror', e => errs.push(e.message));
     const load = async () => {
       await p.goto(`http://localhost:${PORT}/lessons/${SLUG}/index.html?layout=${lay}&bar=simple`);

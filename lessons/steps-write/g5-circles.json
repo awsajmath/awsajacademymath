@@ -1,0 +1,294 @@
+{
+ "exit-0": {
+  "goal": "We find: the diameter when the radius is 9 cm.",
+  "steps": [
+   "A diameter is 2 radii, end to end.",
+   "Diameter = 2 × radius.",
+   "2 × 9 = 18.",
+   "So the diameter is 18 cm."
+  ],
+  "why": "Two radii of 9 cm go edge to edge through the center: 9 + 9 = 18.",
+  "say": [
+   "A diameter is 2 radii.",
+   "2 × 9 = 18.",
+   "The diameter is 18 cm."
+  ],
+  "answer": "The diameter is 18 cm.",
+  "note": "Answer key is empty; answer taken from the guide (18 cm)."
+ },
+ "exit-1": {
+  "goal": "We find: the radius when the diameter is 7 m.",
+  "steps": [
+   "The center splits the diameter into 2 radii.",
+   "Radius = diameter ÷ 2.",
+   "7 ÷ 2 = 3.5.",
+   "So the radius is 3.5 m."
+  ],
+  "why": "Half of 7 m is 3.5 m, and 3.5 + 3.5 = 7.",
+  "say": [
+   "A radius is half",
+   "the diameter.",
+   "7 ÷ 2 = 3.5.",
+   "The radius is 3.5 m."
+  ],
+  "answer": "The radius is 3.5 m.",
+  "note": "Answer key is empty; answer taken from the guide (3.5 m)."
+ },
+ "ido-0": {
+  "goal": "We find: the name of each part of the circle.",
+  "steps": [
+   "Touch the dot in the middle: center.",
+   "Trace the red line, center to edge: radius.",
+   "Trace the green line, through the center: diameter.",
+   "Trace the edge all around: circumference.",
+   "So top: circumference (left), center (right). Bottom: diameter (left), radius (right)."
+  ],
+  "why": "Each label matches its part: the middle dot, the line to the edge, the line through the center, the edge.",
+  "say": [
+   "A radius goes center to edge.",
+   "A diameter goes through the center.",
+   "The circumference goes around."
+  ],
+  "answer": "Top left: circumference; top right: center; bottom left: diameter; bottom right: radius."
+ },
+ "ido-1": {
+  "goal": "We find: the diameter when the radius is 5 cm.",
+  "steps": [
+   "A diameter is 2 radii, end to end.",
+   "Diameter = 2 × radius.",
+   "2 × 5 = 10.",
+   "So the diameter is 10 cm."
+  ],
+  "why": "Two radii of 5 cm go edge to edge through the center: 5 + 5 = 10.",
+  "say": [
+   "A diameter is 2 radii.",
+   "2 × 5 = 10.",
+   "The diameter is 10 cm."
+  ],
+  "answer": "The diameter is 10 cm."
+ },
+ "ido-2": {
+  "goal": "We find: the radius when the diameter is 8 cm.",
+  "steps": [
+   "The center splits the diameter into 2 radii.",
+   "Radius = diameter ÷ 2.",
+   "8 ÷ 2 = 4.",
+   "So the radius is 4 cm."
+  ],
+  "why": "Half of 8 cm is 4 cm, and 4 + 4 = 8.",
+  "say": [
+   "A radius is half",
+   "the diameter.",
+   "8 ÷ 2 = 4.",
+   "The radius is 4 cm."
+  ],
+  "answer": "The radius is 4 cm."
+ },
+ "wedo-0": {
+  "goal": "We find: all the circles that show a radius.",
+  "steps": [
+   "A radius starts at the center and stops at the edge.",
+   "A: starts at the center, ends at the edge. Yes.",
+   "B: starts away from the center. No.",
+   "C: starts at the center, ends at the edge. Yes.",
+   "So A yes, B no, C yes. Circle A and C."
+  ],
+  "why": "The red lines in A and C go from the center dot to the edge; B's line does not start at the center.",
+  "say": [
+   "A radius starts at the center",
+   "and ends at the edge.",
+   "I circle A and C."
+  ],
+  "answer": "A and C show a radius."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing radius or diameter in each row of the table.",
+  "steps": [
+   "Radius to diameter: × 2. Diameter to radius: ÷ 2.",
+   "Radius 8 cm: 8 × 2 = 16 cm.",
+   "Diameter 8.4 m: 8.4 ÷ 2 = 4.2 m.",
+   "Radius 16 km: 16 × 2 = 32 km.",
+   "Diameter 14 mm: 14 ÷ 2 = 7 mm.",
+   "So the answers are 16 cm, 4.2 m, 32 km, 7 mm."
+  ],
+  "why": "A diameter is 2 radii, so we double each radius and halve each diameter.",
+  "say": [
+   "Radius to diameter: × 2.",
+   "Diameter to radius: ÷ 2.",
+   "16 cm, 4.2 m,",
+   "32 km, 7 mm."
+  ],
+  "answer": "The missing lengths are 16 cm, 4.2 m, 32 km and 7 mm.",
+  "note": "Card text shows only 'Complete the table'; the given values (radius 8 cm, diameter 8.4 m, radius 16 km, diameter 14 mm) are taken from the guide."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Max right that the diameter is 6 cm? We find the diameter.",
+  "steps": [
+   "Diameter = 2 × radius.",
+   "2 × 12 = 24, so the diameter is 24 cm.",
+   "Max says 6 cm. Max halved the radius.",
+   "So circle False. The diameter is 24 cm."
+  ],
+  "why": "The diameter is 2 radii, so it is 2 × 12 = 24 cm, not 6 cm.",
+  "say": [
+   "A diameter is 2 radii.",
+   "2 × 12 = 24.",
+   "I circle False."
+  ],
+  "answer": "False: the diameter is 24 cm."
+ },
+ "youdo-0": {
+  "goal": "We find: the diameter when the radius is 4 cm.",
+  "steps": [
+   "A diameter is 2 radii, end to end.",
+   "Diameter = 2 × radius.",
+   "2 × 4 = 8.",
+   "So the diameter is 8 cm."
+  ],
+  "why": "Two radii of 4 cm go edge to edge through the center: 4 + 4 = 8.",
+  "say": [
+   "A diameter is 2 radii.",
+   "2 × 4 = 8.",
+   "The diameter is 8 cm."
+  ],
+  "answer": "The diameter is 8 cm."
+ },
+ "youdo-1": {
+  "goal": "We find: the radius when the diameter is 12 m.",
+  "steps": [
+   "The center splits the diameter into 2 radii.",
+   "Radius = diameter ÷ 2.",
+   "12 ÷ 2 = 6.",
+   "So the radius is 6 m."
+  ],
+  "why": "Half of 12 m is 6 m, and 6 + 6 = 12.",
+  "say": [
+   "A radius is half",
+   "the diameter.",
+   "12 ÷ 2 = 6.",
+   "The radius is 6 m."
+  ],
+  "answer": "The radius is 6 m."
+ },
+ "youdo-2": {
+  "goal": "We find: the circle that shows a diameter.",
+  "steps": [
+   "A diameter goes edge to edge through the center.",
+   "A: the green line misses the center dot. No.",
+   "B: the green line goes through the center dot. Yes.",
+   "Any other circle: the line misses the center. No.",
+   "So only B shows a diameter. Circle B."
+  ],
+  "why": "Only B's green line crosses the circle through the center dot.",
+  "say": [
+   "A diameter goes edge to edge",
+   "through the center.",
+   "I circle B."
+  ],
+  "answer": "B shows a diameter.",
+  "note": "Card and guide do not say how many circles there are; steps check A and B and treat any others as missing the center, per the key (B only)."
+ },
+ "youdo-3": {
+  "goal": "We find: the missing radius or diameter in each row of the table.",
+  "steps": [
+   "Radius to diameter: × 2. Diameter to radius: ÷ 2.",
+   "Radius 3.5 km: 3.5 × 2 = 7 km.",
+   "Diameter 9 mm: 9 ÷ 2 = 4.5 mm.",
+   "Diameter 12.6 cm: 12.6 ÷ 2 = 6.3 cm.",
+   "Radius 4 cm: 4 × 2 = 8 cm.",
+   "So the answers are 7 km, 4.5 mm, 6.3 cm, 8 cm."
+  ],
+  "why": "A diameter is 2 radii, so we double each radius and halve each diameter.",
+  "say": [
+   "Radius to diameter: × 2.",
+   "Diameter to radius: ÷ 2.",
+   "7 km, 4.5 mm,",
+   "6.3 cm, 8 cm."
+  ],
+  "answer": "The missing lengths are 7 km, 4.5 mm, 6.3 cm and 8 cm.",
+  "note": "Card text shows only 'Complete the table'; the given values (radius 3.5 km, diameter 9 mm, diameter 12.6 cm, radius 4 cm) are taken from the guide."
+ },
+ "youdo-4": {
+  "goal": "We find: the diameter of a circle with a radius of 15 cm.",
+  "steps": [
+   "Diameter = 2 × radius: 2 × 15 = 30.",
+   "a) 7.5 cm is half the radius. No.",
+   "b) 15 cm is the radius. No.",
+   "c) 30 cm is 2 radii. Yes.",
+   "d) 45 cm is 3 radii. No.",
+   "So a) no, b) no, c) yes, d) no. Circle c)."
+  ],
+  "why": "2 radii of 15 cm make 30 cm.",
+  "say": [
+   "A diameter is 2 radii.",
+   "2 × 15 = 30.",
+   "I circle c, 30 cm."
+  ],
+  "answer": "The diameter is c) 30 cm."
+ },
+ "youdo-5": {
+  "goal": "We decide: is each sentence True or False?",
+  "steps": [
+   "1: A diameter is 2 radii end to end. True.",
+   "2: A line that misses the center is not a diameter. False.",
+   "3: A radius goes from the center to the edge. True.",
+   "So circle True for 1, False for 2, True for 3."
+  ],
+  "why": "A diameter must go through the center, so only sentence 2 is false.",
+  "say": [
+   "A diameter must go",
+   "through the center.",
+   "True, False, True."
+  ],
+  "answer": "Sentence 1 is True, sentence 2 is False, sentence 3 is True."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Dana right that the diameter is always longer than the radius?",
+  "steps": [
+   "A diameter is 2 radii, end to end.",
+   "Diameter = 2 × radius, in every circle.",
+   "2 radii are always longer than 1 radius.",
+   "So Dana is right. Circle Yes."
+  ],
+  "why": "Every diameter is made of 2 radii, so it is 2 times as long as the radius.",
+  "say": [
+   "A diameter is 2 radii.",
+   "Diameter = 2 × radius.",
+   "Dana is right."
+  ],
+  "answer": "Yes, Dana is right: the diameter is 2 radii, so it is 2 times as long as the radius."
+ },
+ "youdo-7": {
+  "goal": "We find: the radius and the diameter of the big circle.",
+  "steps": [
+   "The big radius is the small radius plus the gap.",
+   "5 + 2 = 7, so the big radius is 7 cm.",
+   "Diameter = 2 × radius: 2 × 7 = 14.",
+   "So the big radius is 7 cm, the diameter 14 cm."
+  ],
+  "why": "From the center, 5 cm reaches the small circle and 2 cm more reaches the big circle: 7 cm.",
+  "say": [
+   "The big radius is",
+   "the small radius plus the gap.",
+   "5 + 2 = 7.",
+   "2 × 7 = 14."
+  ],
+  "answer": "The big circle has a radius of 7 cm and a diameter of 14 cm.",
+  "note": "Card text does not give the lengths; the small radius 5 cm and the gap 2 cm are taken from the guide."
+ },
+ "warm-2": {
+  "goal": "We find: 1 fifth of 40.",
+  "steps": [
+   "Draw a bar for 40 in 5 equal parts.",
+   "1 fifth is 1 part. Find 40 ÷ 5 = 8.",
+   "So 1 fifth of 40 = 8."
+  ],
+  "why": "5 equal parts of 8 make 40.",
+  "say": [
+   "1 fifth is 1 part.",
+   "40 ÷ 5 = 8.",
+   "1 fifth of 40 is 8."
+  ],
+  "answer": "1 fifth of 40 = 8."
+ }
+}

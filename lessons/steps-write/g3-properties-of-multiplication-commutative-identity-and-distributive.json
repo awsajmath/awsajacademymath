@@ -1,0 +1,435 @@
+{
+ "warm-0": {
+  "goal": "We find: 74 rounded to the nearest 10.",
+  "steps": [
+   "74 is between 70 and 80.",
+   "Look at the ones digit: 4.",
+   "4 is less than 5. Round down.",
+   "So 74 to the nearest 10 is 70."
+  ],
+  "why": "74 is closer to 70 than to 80.",
+  "say": [
+   "74 is between 70 and 80.",
+   "4 ones. Round down.",
+   "74 rounds to 70."
+  ],
+  "answer": "74 to the nearest 10 is 70."
+ },
+ "warm-1": {
+  "goal": "We find: 24 ÷ 3 = ?",
+  "steps": [
+   "Count up in 3s to 24.",
+   "3, 6, 9, 12, 15, 18, 21, 24.",
+   "Count the jumps: 8.",
+   "So 24 ÷ 3 = 8."
+  ],
+  "why": "3 × 8 = 24, so 24 ÷ 3 = 8.",
+  "say": [
+   "Count up in 3s to 24.",
+   "That is 8 jumps.",
+   "24 ÷ 3 = 8."
+  ],
+  "answer": "24 ÷ 3 = 8."
+ },
+ "warm-2": {
+  "goal": "We find: what fraction is shaded?",
+  "steps": [
+   "Count all the equal parts: 4.",
+   "Count the shaded parts: 1.",
+   "Write 1 over 4.",
+   "So 1/4 is shaded. That is 1 fourth."
+  ],
+  "why": "1 of 4 equal parts is shaded.",
+  "say": [
+   "4 equal parts.",
+   "1 part is shaded.",
+   "That is 1 fourth."
+  ],
+  "answer": "1/4 is shaded, which is 1 fourth."
+ },
+ "warm-3": {
+  "goal": "We find: 352 − 27 = ?",
+  "steps": [
+   "Write 27 under 352. Ones under ones.",
+   "Ones: 2 − 7? Not enough ones.",
+   "Exchange 1 ten for 10 ones. 12 − 7 = 5.",
+   "Tens: 4 − 2 = 2.",
+   "Hundreds: 3.",
+   "So 352 − 27 = 325."
+  ],
+  "why": "Check: 325 + 27 = 352.",
+  "say": [
+   "Exchange 1 ten for 10 ones.",
+   "12 − 7 = 5.",
+   "Tens: 4 − 2 = 2.",
+   "352 − 27 = 325."
+  ],
+  "answer": "352 − 27 = 325."
+ },
+ "pre-0": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "pre-1": {
+  "goal": "We find: 3 rows of 5. 3 × 5 = ?",
+  "steps": [
+   "Count the rows: 3. Count one row: 5.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "So 3 rows of 5 is 15. 3 × 5 = 15."
+  ],
+  "why": "3 rows of 5 is 3 equal groups of 5: 15.",
+  "say": [
+   "3 rows of 5.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 rows of 5 is 15, so 3 × 5 = 15."
+ },
+ "pre-2": {
+  "goal": "We find: how to split 7. 5 + ? = 7",
+  "steps": [
+   "Start at 5. We want 7.",
+   "Count on from 5: 6, 7. That is 2.",
+   "So 5 + 2 = 7."
+  ],
+  "why": "5 and 2 make 7, so 7 splits into 5 and 2.",
+  "say": [
+   "Start at 5.",
+   "Count on: 6, 7.",
+   "5 + 2 = 7."
+  ],
+  "answer": "5 + 2 = 7."
+ },
+ "ido-0": {
+  "goal": "We find: 4 × 6 and 6 × 4.",
+  "steps": [
+   "4 rows of 6. Count in 6s: 6, 12, 18, 24.",
+   "4 × 6 = 24.",
+   "Turn the array: 6 rows of 4.",
+   "No counters added or taken away.",
+   "So 4 × 6 = 24 and 6 × 4 = 24."
+  ],
+  "why": "Turning the array keeps the same 24 counters (commutative).",
+  "say": [
+   "4 rows of 6 is 24.",
+   "Turn the array.",
+   "6 rows of 4 is 24."
+  ],
+  "answer": "4 × 6 = 24 and 6 × 4 = 24."
+ },
+ "ido-1": {
+  "goal": "We find: 1 × 9 and 9 × 1.",
+  "steps": [
+   "1 row of 9 is 9.",
+   "Turn it: 9 rows of 1 is 9.",
+   "× 1 keeps the number.",
+   "So 1 × 9 = 9 and 9 × 1 = 9."
+  ],
+  "why": "1 group of 9 is just 9 (identity).",
+  "say": [
+   "1 row of 9 is 9.",
+   "9 rows of 1 is 9.",
+   "× 1 keeps the number."
+  ],
+  "answer": "1 × 9 = 9 and 9 × 1 = 9."
+ },
+ "ido-2": {
+  "goal": "We find: 7 × 6 by splitting 7 rows into 5 rows and 2 rows.",
+  "steps": [
+   "Split at the red line: 5 rows and 2 rows.",
+   "5 × 6 = 30.",
+   "2 × 6 = 12.",
+   "Add: 30 + 12 = 42.",
+   "So 5 × 6 = 30, 2 × 6 = 12, 7 × 6 = 42."
+  ],
+  "why": "No counters are lost: 5 rows and 2 rows make 7 rows, 30 + 12 = 42.",
+  "say": [
+   "Split into 5 rows and 2 rows.",
+   "5 × 6 = 30.",
+   "2 × 6 = 12.",
+   "30 + 12 = 42."
+  ],
+  "answer": "5 × 6 = 30, 2 × 6 = 12, 7 × 6 = 42."
+ },
+ "wedo-0": {
+  "goal": "We find: 8 × 3, using 3 × 8 = 24.",
+  "steps": [
+   "We know 3 × 8 = 24.",
+   "8 × 3 has the same factors, switched.",
+   "Turn 3 rows of 8: 8 rows of 3. Same counters.",
+   "So 8 × 3 = 24."
+  ],
+  "why": "Switching the factors keeps the product (commutative).",
+  "say": [
+   "3 × 8 = 24.",
+   "Switch the factors.",
+   "8 × 3 = 24."
+  ],
+  "answer": "8 × 3 = 24."
+ },
+ "wedo-1": {
+  "goal": "We find: ? × 1 = 12",
+  "steps": [
+   "× 1 keeps the number.",
+   "How many groups of 1 make 12?",
+   "12 groups of 1 is 12.",
+   "So 12 × 1 = 12."
+  ],
+  "why": "12 groups of 1 is 12 (identity).",
+  "say": [
+   "× 1 keeps the number.",
+   "12 groups of 1 is 12.",
+   "12 × 1 = 12."
+  ],
+  "answer": "12 × 1 = 12."
+ },
+ "wedo-2": {
+  "goal": "We find: 8 × 4 by splitting 8 rows into 5 rows and 3 rows.",
+  "steps": [
+   "Split the 8 rows: 5 rows and 3 rows.",
+   "5 × 4 = 20.",
+   "3 × 4 = 12.",
+   "Add: 20 + 12 = 32.",
+   "So 5 × 4 = 20, 3 × 4 = 12, 8 × 4 = 32."
+  ],
+  "why": "5 rows and 3 rows make 8 rows, so 20 + 12 = 32.",
+  "say": [
+   "Split into 5 rows and 3 rows.",
+   "5 × 4 = 20.",
+   "3 × 4 = 12.",
+   "20 + 12 = 32."
+  ],
+  "answer": "5 × 4 = 20, 3 × 4 = 12, 8 × 4 = 32."
+ },
+ "wedo-3": {
+  "goal": "We decide: which property is 6 × 9 = 9 × 6?",
+  "steps": [
+   "Look at both sides: 6 × 9 and 9 × 6.",
+   "Same factors, switched. No × 1. No split.",
+   "Switching the order is commutative.",
+   "So 6 × 9 = 9 × 6 shows commutative."
+  ],
+  "why": "The same factors in a new order give the same product.",
+  "say": [
+   "6 × 9 and 9 × 6.",
+   "Same factors, switched.",
+   "That is commutative."
+  ],
+  "answer": "6 × 9 = 9 × 6 shows commutative."
+ },
+ "youdo-0": {
+  "goal": "We find: 2 × 5 and 5 × 2.",
+  "steps": [
+   "Count 2 rows of 5: 5, 10.",
+   "Count 5 rows of 2: 2, 4, 6, 8, 10.",
+   "Same counters, turned.",
+   "So 2 × 5 = 10 and 5 × 2 = 10."
+  ],
+  "why": "The second array is the first one turned, so both are 10.",
+  "say": [
+   "2 rows of 5 is 10.",
+   "5 rows of 2 is 10.",
+   "Same counters, turned."
+  ],
+  "answer": "2 × 5 = 10 and 5 × 2 = 10."
+ },
+ "youdo-1": {
+  "goal": "We find: 65 × 1 = ?",
+  "steps": [
+   "65 × 1 is 65 groups of 1.",
+   "× 1 keeps the number.",
+   "So 65 × 1 = 65."
+  ],
+  "why": "65 groups of 1 is 65 (identity).",
+  "say": [
+   "65 groups of 1.",
+   "× 1 keeps the number.",
+   "65 × 1 = 65."
+  ],
+  "answer": "65 × 1 = 65."
+ },
+ "youdo-2": {
+  "goal": "We find: 9 × 4, using 4 × 9 = 36.",
+  "steps": [
+   "We know 4 × 9 = 36.",
+   "9 × 4 has the same factors, switched.",
+   "Switching keeps the product.",
+   "So 9 × 4 = 36."
+  ],
+  "why": "9 × 4 is 4 × 9 turned around (commutative).",
+  "say": [
+   "4 × 9 = 36.",
+   "Switch the factors.",
+   "9 × 4 = 36."
+  ],
+  "answer": "9 × 4 = 36."
+ },
+ "youdo-3": {
+  "goal": "We find: (3 × 5) + (3 × 2), without working it out.",
+  "steps": [
+   "5 + 2 is one group of 7.",
+   "3 × (5 + 2) is 3 rows of 7.",
+   "(3 × 5) + (3 × 2) splits each row into 5 and 2.",
+   "Same array, same dots.",
+   "So (3 × 5) + (3 × 2) = 21."
+  ],
+  "why": "It is the same 3 rows of 7, split into 5 and 2.",
+  "say": [
+   "5 + 2 is 7.",
+   "3 rows of 7 is 21.",
+   "Split each row into 5 and 2.",
+   "Same array, same dots."
+  ],
+  "answer": "(3 × 5) + (3 × 2) = 21."
+ },
+ "youdo-4": {
+  "goal": "We find: 6 × 6 by splitting 6 rows into 5 rows and 1 row.",
+  "steps": [
+   "Split the 6 rows: 5 rows and 1 row.",
+   "Top part: 5 × 6 = 30.",
+   "Bottom part: 1 × 6 = 6.",
+   "Add: 30 + 6 = 36.",
+   "So 5 × 6 = 30, 1 × 6 = 6, 6 × 6 = 36."
+  ],
+  "why": "5 rows and 1 row make 6 rows, so 30 + 6 = 36.",
+  "say": [
+   "Split into 5 rows and 1 row.",
+   "5 × 6 = 30.",
+   "1 × 6 = 6.",
+   "30 + 6 = 36."
+  ],
+  "answer": "5 × 6 = 30, 1 × 6 = 6, 6 × 6 = 36."
+ },
+ "youdo-5": {
+  "goal": "We find: (3 × 4) + (3 × 5), without multiplying.",
+  "steps": [
+   "3 × (4 + 5) is 3 rows of 9.",
+   "(3 × 4) + (3 × 5) splits each row into 4 and 5.",
+   "Same 3, 4 and 5. Same array.",
+   "So (3 × 4) + (3 × 5) = 27."
+  ],
+  "why": "Splitting 9 into 4 and 5 does not change the product (distributive).",
+  "say": [
+   "4 + 5 is 9.",
+   "3 rows of 9 is 27.",
+   "Split each row into 4 and 5.",
+   "Same array, same dots."
+  ],
+  "answer": "(3 × 4) + (3 × 5) = 27."
+ },
+ "youdo-6": {
+  "goal": "We decide: which property is 9 × 1 = 9?",
+  "steps": [
+   "Look for × 1: 9 × 1.",
+   "The number stayed 9.",
+   "× 1 keeps the number. That is identity.",
+   "So 9 × 1 = 9 shows identity."
+  ],
+  "why": "1 group of 9 is 9, so × 1 keeps the number.",
+  "say": [
+   "9 × 1 = 9.",
+   "× 1 keeps the number.",
+   "That is identity."
+  ],
+  "answer": "9 × 1 = 9 shows identity."
+ },
+ "youdo-7": {
+  "goal": "We find: 7 × 5, using 5 × 7 = 35.",
+  "steps": [
+   "We know 5 × 7 = 35.",
+   "7 × 5 is 5 rows of 7, turned.",
+   "Same counters, same product.",
+   "So 7 × 5 = 35."
+  ],
+  "why": "7 × 5 is 5 × 7 turned around (commutative).",
+  "say": [
+   "5 × 7 = 35.",
+   "Turn it: 7 × 5.",
+   "Same counters, same product.",
+   "7 × 5 = 35."
+  ],
+  "answer": "7 × 5 = 35."
+ },
+ "youdo-8": {
+  "goal": "We find: 7 × 8, using 5 × 8 = 40 and 2 × 8 = 16.",
+  "steps": [
+   "7 rows of 8 is 5 rows and 2 rows.",
+   "7 × 8 = (5 × 8) + (2 × 8).",
+   "5 × 8 = 40 and 2 × 8 = 16.",
+   "Add: 40 + 16 = 56.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "5 rows and 2 rows make 7 rows, so 40 + 16 = 56.",
+  "say": [
+   "Split into 5 rows and 2 rows.",
+   "5 × 8 = 40.",
+   "2 × 8 = 16.",
+   "40 + 16 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "youdo-9": {
+  "goal": "We find: 9 × 6 by splitting 9 rows into 5 rows and 4 rows.",
+  "steps": [
+   "Split the 9 rows: 5 rows and 4 rows.",
+   "5 × 6 = 30.",
+   "4 × 6 = 24.",
+   "Add: 30 + 24 = 54.",
+   "So 5 × 6 = 30, 4 × 6 = 24, 9 × 6 = 54."
+  ],
+  "why": "5 rows and 4 rows make 9 rows, so 30 + 24 = 54.",
+  "say": [
+   "Split into 5 rows and 4 rows.",
+   "5 × 6 = 30.",
+   "4 × 6 = 24.",
+   "30 + 24 = 54."
+  ],
+  "answer": "5 × 6 = 30, 4 × 6 = 24, 9 × 6 = 54."
+ },
+ "exit-0": {
+  "goal": "We find: 7 × 4 by splitting the 7 rows.",
+  "steps": [
+   "Split 7 rows into 5 rows and 2 rows.",
+   "5 × 4 = 20.",
+   "2 × 4 = 8.",
+   "Add: 20 + 8 = 28.",
+   "So 7 × 4 = (5 × 4) + (2 × 4) = 28."
+  ],
+  "why": "5 rows and 2 rows make 7 rows, so 20 + 8 = 28.",
+  "say": [
+   "Split into 5 rows and 2 rows.",
+   "5 × 4 = 20.",
+   "2 × 4 = 8.",
+   "20 + 8 = 28."
+  ],
+  "answer": "7 × 4 = (5 × 4) + (2 × 4) = 28."
+ },
+ "exit-1": {
+  "goal": "We find: (4 × 7) + (4 × 5), without working it out.",
+  "steps": [
+   "4 × (7 + 5) is 4 rows of 12.",
+   "(4 × 7) + (4 × 5) splits the 12 into 7 and 5.",
+   "Same array, same answer.",
+   "So (4 × 7) + (4 × 5) = 48."
+  ],
+  "why": "Splitting 12 into 7 and 5 does not change the product.",
+  "say": [
+   "7 + 5 is 12.",
+   "4 rows of 12 is 48.",
+   "Split the 12 into 7 and 5.",
+   "Same array, same answer."
+  ],
+  "answer": "(4 × 7) + (4 × 5) = 48."
+ }
+}

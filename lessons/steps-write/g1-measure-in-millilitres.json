@@ -1,0 +1,66 @@
+{
+ "warm-0": {
+  "goal": "We find: 7 + 8 = ?",
+  "steps": [
+   "Start at 8, the bigger number.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 7 + 8 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "7 + 8 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: 40 + 30 = ?",
+  "steps": [
+   "40 is 4 tens. 30 is 3 tens.",
+   "Think 4 + 3 = 7.",
+   "7 tens is 70.",
+   "So 40 + 30 = 70."
+  ],
+  "why": "4 + 3 = 7, so 4 tens + 3 tens = 7 tens.",
+  "say": [
+   "40 is 4 tens.",
+   "30 is 3 tens.",
+   "4 + 3 = 7.",
+   "40 + 30 = 70."
+  ],
+  "answer": "40 + 30 = 70."
+ },
+ "youdo-6": {
+  "goal": "We decide: which beaker has more water?",
+  "steps": [
+   "Read the water line in A: 55 mL.",
+   "Read the water line in B: 75 mL.",
+   "Compare the tens: 5 and 7. 75 is greater.",
+   "So circle B. It has more water."
+  ],
+  "why": "More mL means more water.",
+  "say": [
+   "More mL means more water.",
+   "B has more water: 75 mL."
+  ],
+  "answer": "B has more water: 75 mL.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "warm-1": {
+  "goal": "We find: 5 tens and 2 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50.",
+   "Count on 2 ones from 50.",
+   "So 5 tens is 50. 2 more ones: 52."
+  ],
+  "why": "5 tens is 50. 2 more ones make 52.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "5 tens and 2 ones is 52."
+  ],
+  "answer": "5 tens and 2 ones is 52."
+ }
+}

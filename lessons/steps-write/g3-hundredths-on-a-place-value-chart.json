@@ -1,0 +1,18 @@
+{
+ "warm-3": {
+  "goal": "We find: the total of 50 dh, 50 dh, 25 dh and 5 dh.",
+  "steps": [
+   "Start with the biggest coin: 50 dh.",
+   "Count on: 100, 125, 130 dh.",
+   "That is 130 dh. Exchange 100 dh for QR 1: QR 1 and 30 dh.",
+   "So the total is QR 1 and 30 dh."
+  ],
+  "why": "50 + 50 + 25 + 5 = 130 dh, and 100 dh is QR 1.",
+  "say": [
+   "Biggest first.",
+   "Count on: 50, 100, 125, 130.",
+   "It is QR 1 and 30 dh."
+  ],
+  "answer": "The total is QR 1 and 30 dh."
+ }
+}

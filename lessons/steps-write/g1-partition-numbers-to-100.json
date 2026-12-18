@@ -1,0 +1,401 @@
+{
+ "warm-0": {
+  "goal": "We find: 7 + 3 = ?",
+  "steps": [
+   "Start at 7.",
+   "Count on 3: 8, 9, 10.",
+   "So 7 + 3 = 10."
+  ],
+  "why": "7 and 3 are a bond to 10. They fill a ten frame.",
+  "say": [
+   "7 and 3 make 10.",
+   "7 + 3 = 10."
+  ],
+  "answer": "7 + 3 is 10."
+ },
+ "warm-1": {
+  "goal": "We find: the next number in 88, 89, ?",
+  "steps": [
+   "Each number is 1 more.",
+   "After 89, the ones go back to 0.",
+   "We get 1 more ten: 9 tens.",
+   "So 88, 89, 90."
+  ],
+  "why": "89 + 1 = 90. 9 ones and 1 more make a new ten.",
+  "say": [
+   "After 89, the ones go to 0.",
+   "We get 1 more ten.",
+   "88, 89, 90."
+  ],
+  "answer": "The next number is 90."
+ },
+ "warm-2": {
+  "goal": "We decide: which line is longer, the top or the bottom.",
+  "steps": [
+   "Look where the lines start. They start together.",
+   "Look where they end.",
+   "The bottom line goes further.",
+   "So the bottom line is longer."
+  ],
+  "why": "Both lines start at the same place. The bottom line ends further on.",
+  "say": [
+   "Same start.",
+   "The one that goes further is longer.",
+   "The bottom line is longer."
+  ],
+  "answer": "The bottom line is longer."
+ },
+ "warm-3": {
+  "goal": "We find: 50 − 20 = ?",
+  "steps": [
+   "50 is 5 tens. 20 is 2 tens.",
+   "5 − 2 = 3.",
+   "5 tens − 2 tens = 3 tens.",
+   "So 50 − 20 = 30."
+  ],
+  "why": "5 − 2 = 3, so 5 tens − 2 tens = 3 tens, which is 30.",
+  "say": [
+   "Subtract tens like ones.",
+   "5 − 2 = 3.",
+   "50 − 20 = 30."
+  ],
+  "answer": "50 − 20 is 30."
+ },
+ "pre-0": {
+  "goal": "We find: the number shown, 3 tens and 5 ones.",
+  "steps": [
+   "Count the rods in 10s: 10, 20, 30.",
+   "Count on the cubes: 31, 32, 33, 34, 35.",
+   "So the number shown is 35."
+  ],
+  "why": "3 tens is 30. 30 and 5 ones is 35.",
+  "say": [
+   "3 tens is 30.",
+   "5 ones more.",
+   "3 tens and 5 ones is 35."
+  ],
+  "answer": "The number shown is 35."
+ },
+ "pre-1": {
+  "goal": "We find: how many tens are in 67.",
+  "steps": [
+   "Say 67.",
+   "The first digit is the tens digit: 6.",
+   "So 67 has 6 tens."
+  ],
+  "why": "The tens digit tells how many tens. 67 is 60 and 7.",
+  "say": [
+   "The tens digit tells the tens.",
+   "67 has 6 tens."
+  ],
+  "answer": "There are 6 tens in 67."
+ },
+ "pre-2": {
+  "goal": "We find: the other part when the whole is 17 and one part is 5.",
+  "steps": [
+   "The whole is 17. One part is 5.",
+   "Whole take away part: 17 − 5.",
+   "7 − 5 = 2, so 17 − 5 = 12.",
+   "So the other part is 12."
+  ],
+  "why": "5 + 12 = 17.",
+  "say": [
+   "The whole is 17.",
+   "One part is 5.",
+   "The other part is 12."
+  ],
+  "answer": "The other part is 12."
+ },
+ "ido-0": {
+  "goal": "We find: the parts of 25.",
+  "steps": [
+   "Count the rods: 2 tens is 20.",
+   "Count the cubes: 5 ones is 5.",
+   "Write 20 and 5 in the parts.",
+   "So 25 = 20 + 5."
+  ],
+  "why": "The tens are worth 20 and the ones are worth 5. 20 + 5 = 25.",
+  "say": [
+   "The parts are tens and ones.",
+   "25 = 20 + 5."
+  ],
+  "answer": "The parts are 20 and 5."
+ },
+ "ido-1": {
+  "goal": "We find: 6 tens = ? and 3 ones = ?",
+  "steps": [
+   "Read the parts: 6 tens, 3 ones.",
+   "Count the tens: 10, 20, 30, 40, 50, 60. So 60.",
+   "3 ones is worth 3.",
+   "So 6 tens = 60, 3 ones = 3, and 63 = 60 + 3."
+  ],
+  "why": "We write the value of the tens, 60, not the digit 6.",
+  "say": [
+   "6 tens is worth 60, not 6.",
+   "3 ones is 3.",
+   "63 = 60 + 3."
+  ],
+  "answer": "6 tens is 60 and 3 ones is 3."
+ },
+ "wedo-0": {
+  "goal": "We find: the ones part of 56.",
+  "steps": [
+   "5 tens is 50. That is one part.",
+   "Count the cubes: 6. That is the other part.",
+   "So 56 = 50 + 6."
+  ],
+  "why": "50 and 6 put back together make 56.",
+  "say": [
+   "5 tens is 50.",
+   "Now the ones.",
+   "56 = 50 + 6."
+  ],
+  "answer": "The other part is 6."
+ },
+ "wedo-1": {
+  "goal": "We find: the parts of 48.",
+  "steps": [
+   "Count the rods: 10, 20, 30, 40.",
+   "Count the cubes: 8.",
+   "Write 40 and 8 in the parts.",
+   "So 48 = 40 + 8."
+  ],
+  "why": "4 tens is 40 and 8 ones is 8. 40 + 8 = 48.",
+  "say": [
+   "The parts are tens and ones.",
+   "48 = 40 + 8."
+  ],
+  "answer": "The parts are 40 and 8."
+ },
+ "wedo-2": {
+  "goal": "We find: how many tens and ones 79 has.",
+  "steps": [
+   "The tens digit is 7: 7 tens.",
+   "The ones digit is 9: 9 ones.",
+   "So 79 has 7 tens and 9 ones. 79 = 70 + 9."
+  ],
+  "why": "The digits tell the tens and ones. 7 tens is 70, and 70 + 9 = 79.",
+  "say": [
+   "The digits tell tens and ones.",
+   "79 has 7 tens and 9 ones.",
+   "79 = 70 + 9."
+  ],
+  "answer": "79 has 7 tens and 9 ones."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Tiny right that 32 is 3 and 2?",
+  "steps": [
+   "Add Tiny's parts: 3 + 2 = 5.",
+   "5 is not 32. The parts must make the whole.",
+   "The 3 is 3 tens. 3 tens is 30.",
+   "So Tiny is not right. Circle No. 32 = 30 + 2."
+  ],
+  "why": "3 + 2 is only 5. The tens part is worth 30.",
+  "say": [
+   "The parts must add back.",
+   "3 + 2 = 5, not 32.",
+   "32 = 30 + 2."
+  ],
+  "answer": "No. 32 = 30 + 2."
+ },
+ "wedo-4": {
+  "goal": "We decide: which one makes 87.",
+  "steps": [
+   "87 has 8 tens: 80.",
+   "87 has 7 ones: 7.",
+   "8 + 7 is 15. 70 + 8 is 78.",
+   "So 80 + 7 makes 87. Circle it."
+  ],
+  "why": "80 + 7 is the tens and the ones of 87.",
+  "say": [
+   "87 is 8 tens and 7 ones.",
+   "87 = 80 + 7."
+  ],
+  "answer": "80 + 7 makes 87."
+ },
+ "youdo-0": {
+  "goal": "We find: the parts of 34.",
+  "steps": [
+   "Count the rods: 10, 20, 30. That is 30.",
+   "Count the cubes: 4.",
+   "So 34 = 30 + 4."
+  ],
+  "why": "3 tens is 30 and 4 ones is 4. 30 + 4 = 34.",
+  "say": [
+   "The parts are tens and ones.",
+   "34 = 30 + 4."
+  ],
+  "answer": "The parts are 30 and 4."
+ },
+ "youdo-1": {
+  "goal": "We find: the parts of 41.",
+  "steps": [
+   "Count the rods: 10, 20, 30, 40. That is 40.",
+   "Count the cubes: 1.",
+   "So 41 = 40 + 1."
+  ],
+  "why": "4 tens is 40 and 1 one is 1. 40 + 1 = 41.",
+  "say": [
+   "The parts are tens and ones.",
+   "41 = 40 + 1."
+  ],
+  "answer": "The parts are 40 and 1."
+ },
+ "youdo-2": {
+  "goal": "We find: the parts of 72.",
+  "steps": [
+   "Count the rods in 10s to 70. That is 7 tens.",
+   "Count the cubes: 2.",
+   "So 72 = 70 + 2."
+  ],
+  "why": "7 tens is 70 and 2 ones is 2. 70 + 2 = 72.",
+  "say": [
+   "The parts are tens and ones.",
+   "72 = 70 + 2."
+  ],
+  "answer": "The parts are 70 and 2."
+ },
+ "youdo-3": {
+  "goal": "We find: the tens, the ones and the number.",
+  "steps": [
+   "Count the rods: 10, 20, 30, 40, 50. That is 5 tens.",
+   "Count the cubes: 1, 2. That is 2 ones.",
+   "Count on from 50: 51, 52.",
+   "So there are 5 tens and 2 ones. The number is 52."
+  ],
+  "why": "5 tens is 50. 50 and 2 ones is 52.",
+  "say": [
+   "5 tens is 50.",
+   "2 ones more.",
+   "5 tens and 2 ones is 52."
+  ],
+  "answer": "The number is 52."
+ },
+ "youdo-4": {
+  "goal": "We find: 86 = 80 + ?",
+  "steps": [
+   "The whole is 86.",
+   "One part is 80. That is the tens.",
+   "The other part is the ones. 86 has 6 ones.",
+   "So 86 = 80 + 6."
+  ],
+  "why": "80 and 6 put back together make 86.",
+  "say": [
+   "86 is 80 and the ones.",
+   "86 = 80 + 6."
+  ],
+  "answer": "The missing part is 6."
+ },
+ "youdo-5": {
+  "goal": "We find: the tens and ones in 93, and the number for 8 tens and 5 ones.",
+  "steps": [
+   "93: the tens digit is 9, the ones digit is 3.",
+   "Then 93 has 9 tens and 3 ones.",
+   "8 tens is 80. 80 + 5 = 85.",
+   "So 93 has 9 tens and 3 ones. 8 tens and 5 ones is 85."
+  ],
+  "why": "The digits tell the tens and ones. 80 and 5 make 85.",
+  "say": [
+   "The digits tell tens and ones.",
+   "93 has 9 tens and 3 ones.",
+   "8 tens and 5 ones is 85."
+  ],
+  "answer": "93 has 9 tens and 3 ones. The number is 85."
+ },
+ "youdo-6": {
+  "goal": "We find: the whole for 50 and 9.",
+  "steps": [
+   "The parts are 50 and 9.",
+   "50 is 5 tens. 9 is 9 ones.",
+   "5 tens and 9 ones is 59.",
+   "So 50 + 9 = 59."
+  ],
+  "why": "We put the tens and the ones back together.",
+  "say": [
+   "I put the parts together.",
+   "50 + 9 = 59."
+  ],
+  "answer": "The whole is 59."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Tiny right that the whole is 39?",
+  "steps": [
+   "The parts are 90 and 3.",
+   "90 is 9 tens. 3 is 3 ones.",
+   "9 tens and 3 ones is 93.",
+   "So Tiny is not right. Circle No. The whole is 93."
+  ],
+  "why": "The 90 part is 9 tens, so the tens digit is 9: 93, not 39.",
+  "say": [
+   "90 is 9 tens.",
+   "3 is 3 ones.",
+   "90 + 3 = 93, not 39."
+  ],
+  "answer": "No. The whole is 93."
+ },
+ "youdo-8": {
+  "goal": "We decide: which models show 45.",
+  "steps": [
+   "45 is 4 tens and 5 ones: 40 and 5.",
+   "A: 4 tens and 5 ones. Yes.",
+   "B: 40 and 5. Yes.",
+   "C: 50 and 4. That makes 54. No.",
+   "D: 5 ones and 4 tens. Yes.",
+   "So A, B and D show 45. C does not."
+  ],
+  "why": "Words or numbers, in any order, 4 tens and 5 ones make 45. 50 + 4 is 54.",
+  "say": [
+   "45 is 4 tens and 5 ones.",
+   "The order does not matter.",
+   "I circle A, B and D."
+  ],
+  "answer": "Models A, B and D show 45."
+ },
+ "youdo-9": {
+  "goal": "We find: a number made from 2 cards, and its parts.",
+  "steps": [
+   "Pick a tens card: 1. Pick a ones card: 5.",
+   "The number is 15.",
+   "1 ten is 10. 5 ones is 5.",
+   "So 15 = 10 + 5."
+  ],
+  "why": "The place of a digit gives its value. The 1 is in the tens place.",
+  "say": [
+   "The place gives the value.",
+   "15 = 10 + 5."
+  ],
+  "answer": "15 = 10 + 5."
+ },
+ "exit-0": {
+  "goal": "We find: the tens and ones in 74.",
+  "steps": [
+   "The tens digit is 7: 7 tens.",
+   "The ones digit is 4: 4 ones.",
+   "7 tens is 70.",
+   "So 74 has 7 tens and 4 ones. 74 = 70 + 4."
+  ],
+  "why": "7 tens is 70 and 4 ones is 4. 70 + 4 = 74.",
+  "say": [
+   "The parts are tens and ones.",
+   "74 has 7 tens and 4 ones.",
+   "74 = 70 + 4."
+  ],
+  "answer": "74 has 7 tens and 4 ones."
+ },
+ "exit-1": {
+  "goal": "We find: the number with 5 tens and 8 ones.",
+  "steps": [
+   "5 tens is 50.",
+   "8 ones is 8.",
+   "Put the parts together: 50 + 8.",
+   "So the number is 58."
+  ],
+  "why": "50 and 8 put back together make 58.",
+  "say": [
+   "I put the parts together.",
+   "5 tens is 50.",
+   "50 + 8 = 58."
+  ],
+  "answer": "The number is 58."
+ }
+}

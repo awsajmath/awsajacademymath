@@ -1,0 +1,301 @@
+{
+ "warm-3": {
+  "goal": "We find: the total of QR 10, QR 5, QR 1 and QR 1.",
+  "steps": [
+   "Count on the notes: QR 10, QR 15, QR 16, QR 17.",
+   "So the total is QR 17."
+  ],
+  "why": "QR 10 + QR 5 + QR 1 + QR 1 = QR 17.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 15, 16, 17.",
+   "It is QR 17."
+  ],
+  "answer": "The total is QR 17."
+ },
+ "ido-0": {
+  "goal": "We find: 34 × 100.",
+  "steps": [
+   "Write 34 in a place value chart: 3 tens and 4 ones.",
+   "× 100: every digit moves 2 places to the left.",
+   "3 tens become 3 thousands. 4 ones become 4 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 34 × 100 = 3,400."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 3,400 ÷ 100 = 34.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "34 × 100 = 3,400."
+  ],
+  "answer": "34 × 100 = 3,400."
+ },
+ "ido-1": {
+  "goal": "We find: 37 × 10.",
+  "steps": [
+   "Write 37 in a place value chart: 3 tens and 7 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "3 tens become 3 hundreds. 7 ones become 7 tens.",
+   "Write 0 in the empty ones place.",
+   "So 37 × 10 = 370."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 370 ÷ 10 = 37.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "37 × 10 = 370."
+  ],
+  "answer": "37 × 10 = 370."
+ },
+ "wedo-0": {
+  "goal": "We find: 145 × 10.",
+  "steps": [
+   "Write 145 in a place value chart: 1 hundred and 4 tens and 5 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "Write 0 in the empty ones place.",
+   "So 145 × 10 = 1,450."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 1,450 ÷ 10 = 145.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "145 × 10 = 1,450."
+  ],
+  "answer": "145 × 10 = 1,450."
+ },
+ "wedo-1": {
+  "goal": "We find: 6 × 1,000.",
+  "steps": [
+   "Write 6 in a place value chart: 6 ones.",
+   "× 1,000: every digit moves 3 places to the left.",
+   "6 ones become 6 thousands.",
+   "Write 0 in each empty place up to the ones.",
+   "So 6 × 1,000 = 6,000."
+  ],
+  "why": "Every digit moves 3 places left, so the number is 1,000 times bigger. Check: 6,000 ÷ 1,000 = 6.",
+  "say": [
+   "× 1,000: 3 places left.",
+   "Write 0 in the ones.",
+   "6 × 1,000 = 6,000."
+  ],
+  "answer": "6 × 1,000 = 6,000."
+ },
+ "wedo-2": {
+  "goal": "We find: 38 × 1,000.",
+  "steps": [
+   "Write 38 in a place value chart: 3 tens and 8 ones.",
+   "× 1,000: every digit moves 3 places to the left.",
+   "3 tens become 3 ten thousands. 8 ones become 8 thousands.",
+   "Write 0 in each empty place up to the ones.",
+   "So 38 × 1,000 = 38,000."
+  ],
+  "why": "Every digit moves 3 places left, so the number is 1,000 times bigger. Check: 38,000 ÷ 1,000 = 38.",
+  "say": [
+   "× 1,000: 3 places left.",
+   "Write 0 in the ones.",
+   "38 × 1,000 = 38,000."
+  ],
+  "answer": "38 × 1,000 = 38,000."
+ },
+ "youdo-0": {
+  "goal": "We find: 25 × 10.",
+  "steps": [
+   "Write 25 in a place value chart: 2 tens and 5 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "2 tens become 2 hundreds. 5 ones become 5 tens.",
+   "Write 0 in the empty ones place.",
+   "So 25 × 10 = 250."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 250 ÷ 10 = 25.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "25 × 10 = 250."
+  ],
+  "answer": "25 × 10 = 250."
+ },
+ "youdo-1": {
+  "goal": "We find: 7 × 10, 7 × 100 and 7 × 1,000.",
+  "steps": [
+   "Write 7 in a place value chart.",
+   "7 × 10: digits move 1 place left. 7 × 10 = 70.",
+   "7 × 100: digits move 2 places left. 7 × 100 = 700.",
+   "7 × 1,000: digits move 3 places left. 7 × 1,000 = 7,000.",
+   "So the answers are 70, 700 and 7,000."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "× moves left. ÷ moves right.",
+   "10: 1 place. 100: 2 places.",
+   "1,000: 3 places.",
+   "70, 700, 7,000."
+  ],
+  "answer": "7 × 10 = 70. 7 × 100 = 700. 7 × 1,000 = 7,000."
+ },
+ "youdo-2": {
+  "goal": "We find: 62 × 100.",
+  "steps": [
+   "Write 62 in a place value chart: 6 tens and 2 ones.",
+   "× 100: every digit moves 2 places to the left.",
+   "6 tens become 6 thousands. 2 ones become 2 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 62 × 100 = 6,200."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 6,200 ÷ 100 = 62.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "62 × 100 = 6,200."
+  ],
+  "answer": "62 × 100 = 6,200."
+ },
+ "youdo-3": {
+  "goal": "We find: 47 × 10, 47 × 100 and 47 × 1,000.",
+  "steps": [
+   "Write 47 in a place value chart.",
+   "47 × 10: digits move 1 place left. 47 × 10 = 470.",
+   "47 × 100: digits move 2 places left. 47 × 100 = 4,700.",
+   "47 × 1,000: digits move 3 places left. 47 × 1,000 = 47,000.",
+   "So the answers are 470, 4,700 and 47,000."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "× moves left. ÷ moves right.",
+   "10: 1 place. 100: 2 places.",
+   "1,000: 3 places.",
+   "470, 4,700, 47,000."
+  ],
+  "answer": "47 × 10 = 470. 47 × 100 = 4,700. 47 × 1,000 = 47,000."
+ },
+ "youdo-6": {
+  "goal": "We find: 13 × 100.",
+  "steps": [
+   "Write 13 in a place value chart: 1 ten and 3 ones.",
+   "× 100: every digit moves 2 places to the left.",
+   "1 ten becomes 1 thousand. 3 ones become 3 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 13 × 100 = 1,300."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 1,300 ÷ 100 = 13.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "13 × 100 = 1,300."
+  ],
+  "answer": "13 × 100 = 1,300."
+ },
+ "exit-0": {
+  "goal": "We find: 45 × 100.",
+  "steps": [
+   "Write 45 in a place value chart: 4 tens and 5 ones.",
+   "× 100: every digit moves 2 places to the left.",
+   "4 tens become 4 thousands. 5 ones become 5 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 45 × 100 = 4,500."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 4,500 ÷ 100 = 45.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "45 × 100 = 4,500."
+  ],
+  "answer": "45 × 100 = 4,500."
+ },
+ "exit-1": {
+  "goal": "We find: 8 × 1,000.",
+  "steps": [
+   "Write 8 in a place value chart: 8 ones.",
+   "× 1,000: every digit moves 3 places to the left.",
+   "8 ones become 8 thousands.",
+   "Write 0 in each empty place up to the ones.",
+   "So 8 × 1,000 = 8,000."
+  ],
+  "why": "Every digit moves 3 places left, so the number is 1,000 times bigger. Check: 8,000 ÷ 1,000 = 8.",
+  "say": [
+   "× 1,000: 3 places left.",
+   "Write 0 in the ones.",
+   "8 × 1,000 = 8,000."
+  ],
+  "answer": "8 × 1,000 = 8,000."
+ },
+ "wedo-3": {
+  "goal": "We find: the missing number in 26 × ? = 2,600.",
+  "steps": [
+   "Find the 2 in each number.",
+   "2 tens became 2 thousands: 2 places left.",
+   "2 places left is × 100.",
+   "So 26 × 100 = 2,600."
+  ],
+  "why": "The digits moved 2 places left, so we multiplied by 100.",
+  "say": [
+   "Find the 2.",
+   "It moved 2 places.",
+   "That is × 100."
+  ],
+  "answer": "100: the digits moved 2 places."
+ },
+ "youdo-4": {
+  "goal": "We decide: is 58 × 100 = 5,800?",
+  "steps": [
+   "× 100: every digit moves 2 places left.",
+   "5 tens become 5 thousands. 8 ones become 8 hundreds.",
+   "Write 0 in each empty place up to the ones: 5,800.",
+   "So circle True."
+  ],
+  "why": "Check: 5,800 ÷ 100 = 58.",
+  "say": [
+   "× 100: 2 places left.",
+   "58 becomes 5,800.",
+   "It is true."
+  ],
+  "answer": "True: every digit moves 2 places to the left."
+ },
+ "youdo-5": {
+  "goal": "We find: all that equal 6,500.",
+  "steps": [
+   "65 × 100: 2 places left. 6,500. Yes.",
+   "650 × 10: 1 place left. 6,500. Yes.",
+   "65 × 10 = 650. No.",
+   "65 × 1,000 = 65,000. No.",
+   "So circle 65 × 100 and 650 × 10."
+  ],
+  "why": "Both move the 6 to the thousands.",
+  "say": [
+   "65 × 100 = 6,500.",
+   "650 × 10 = 6,500.",
+   "Two of them match."
+  ],
+  "answer": "65 × 100 and 650 × 10."
+ },
+ "youdo-7": {
+  "goal": "We find: the height of the tree.",
+  "steps": [
+   "100 times as tall: 15 × 100.",
+   "× 100: every digit moves 2 places left.",
+   "Write 0 in each empty place up to the ones: 1,500.",
+   "So the tree is 1,500 cm tall."
+  ],
+  "why": "Check: 1,500 ÷ 100 = 15.",
+  "say": [
+   "15 × 100.",
+   "2 places left.",
+   "The tree is 1,500 cm."
+  ],
+  "answer": "The tree is 1,500 cm tall (15 × 100)."
+ },
+ "pre-1": {
+  "goal": "We find: 1 ten = ? ones.",
+  "steps": [
+   "Look at 1 ten rod.",
+   "Lay cubes along it, 1 at a time.",
+   "Count the cubes.",
+   "So 1 ten = 10 ones."
+  ],
+  "why": "10 ones fill 1 ten rod. We can exchange 10 ones for 1 ten.",
+  "say": [
+   "Count the cubes in 1 ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "1 ten = 10 ones."
+ }
+}

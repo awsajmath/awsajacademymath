@@ -1,0 +1,32 @@
+{
+ "warm-3": {
+  "goal": "We find: how many right angles a rectangle has.",
+  "steps": [
+   "A right angle is a square corner.",
+   "Put a paper corner at each vertex of the rectangle.",
+   "It fits at all 4 vertices.",
+   "So a rectangle has 4 right angles."
+  ],
+  "why": "All 4 angles of a rectangle are square corners, so it has 4 right angles.",
+  "say": [
+   "A right angle",
+   "is a square corner.",
+   "A rectangle has 4 right angles."
+  ],
+  "answer": "A rectangle has 4 right angles."
+ },
+ "warm-2": {
+  "goal": "We find: 1 kg = ? g.",
+  "steps": [
+   "Think of 1 kg as 10 equal parts of 100 g.",
+   "Count the parts in 100s.",
+   "So 1 kg = 1,000 g."
+  ],
+  "why": "Kilo means 1,000, so 1 kg = 1,000 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Kilo means 1,000."
+  ],
+  "answer": "1 kg = 1,000 g."
+ }
+}

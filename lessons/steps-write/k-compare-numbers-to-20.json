@@ -1,0 +1,33 @@
+{
+ "warm-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "So there are 8 counters."
+  ],
+  "why": "5 on top and 3 more on the bottom make 8.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 8 counters."
+  ],
+  "answer": "There are 8 counters."
+ },
+ "pre-0": {
+  "goal": "We find: the number on the ten frames.",
+  "steps": [
+   "The full frame is 10.",
+   "Count on the counters from 10.",
+   "So 10 and 6 more is 16."
+  ],
+  "why": "1 ten is 10. 6 more ones make 16.",
+  "say": [
+   "The full frame is 10.",
+   "Then count on the ones.",
+   "10 and 6 more is 16."
+  ],
+  "answer": "10 and 6 more is 16.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

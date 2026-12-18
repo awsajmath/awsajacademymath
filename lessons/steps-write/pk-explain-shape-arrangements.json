@@ -1,0 +1,165 @@
+{
+ "exit-0": {
+  "goal": "We find: the square, and we say where it is.",
+  "steps": [
+   "Find the square: 4 sides, all the same.",
+   "Look up from the square. Find the triangle.",
+   "Look at the side of the square. Find the rectangle.",
+   "So the square is below the triangle. It is next to the rectangle."
+  ],
+  "why": "The triangle is higher up than the square, and the rectangle is at its side.",
+  "say": [
+   "I say where 2 ways.",
+   "The square is below the triangle.",
+   "It is next to the rectangle."
+  ],
+  "answer": "The square is below the triangle and next to the rectangle.",
+  "note": "Answer key is empty; answer taken from the guide (This shows and Teacher words)."
+ },
+ "ido-0": {
+  "goal": "We find: where the blue square is.",
+  "steps": [
+   "Find the blue square.",
+   "Look at the side of the blue square.",
+   "Find the shape at its side.",
+   "So the blue square is next to the red triangle."
+  ],
+  "why": "The red triangle is at the side of the blue square, so it is next to it.",
+  "say": [
+   "Next to means at the side.",
+   "The blue square is next to",
+   "the red triangle."
+  ],
+  "answer": "The blue square is next to the red triangle."
+ },
+ "ido-1": {
+  "goal": "We find: where the blue square is, using 2 shapes.",
+  "steps": [
+   "Find the blue square.",
+   "Look at one side. Find the red triangle.",
+   "Look at the other side. Find the yellow circle.",
+   "So it is between the red triangle and the yellow circle."
+  ],
+  "why": "The blue square has a shape on each side, so it is between them.",
+  "say": [
+   "Between uses 2 shapes.",
+   "One on each side.",
+   "It is between the red triangle",
+   "and the yellow circle."
+  ],
+  "answer": "The blue square is between the red triangle and the yellow circle."
+ },
+ "pre-0": {
+  "goal": "We find: the rectangle. We circle it.",
+  "steps": [
+   "Look at each shape.",
+   "Count the sides of each shape.",
+   "Find 2 long sides and 2 short sides.",
+   "So the rectangle is in the middle. Circle it."
+  ],
+  "why": "It has 4 straight sides, 2 long and 2 short, so it is a rectangle.",
+  "say": [
+   "A rectangle has",
+   "2 long sides, 2 short sides.",
+   "The middle shape is the rectangle."
+  ],
+  "answer": "I circle the rectangle in the middle."
+ },
+ "wedo-1": {
+  "goal": "We decide: how else to say where the orange square is.",
+  "steps": [
+   "Find the orange square.",
+   "Look at its side. The purple circle is there.",
+   "Look up from it. The yellow circle is there.",
+   "So it is next to the purple circle and below the yellow circle."
+  ],
+  "why": "The purple circle is at its side, and the yellow circle is higher up.",
+  "say": [
+   "I can say it 2 ways.",
+   "It is next to the purple circle.",
+   "Below the yellow circle."
+  ],
+  "answer": "The orange square is next to the purple circle, and it is below the yellow circle."
+ },
+ "wedo-2": {
+  "goal": "We find: a square on the floor, and say where it is.",
+  "steps": [
+   "Look at the shapes on the floor.",
+   "Find a square: 4 sides, all the same.",
+   "Find a shape near it to help.",
+   "So the orange square is next to the purple triangle."
+  ],
+  "why": "The purple triangle is at the side of the orange square, so it is next to it.",
+  "say": [
+   "I find a shape near it.",
+   "The orange square is next to",
+   "the purple triangle."
+  ],
+  "answer": "For example, the orange square is next to the purple triangle, or the blue square is next to the red triangle."
+ },
+ "wedo-3": {
+  "goal": "We decide: where to put the circle.",
+  "steps": [
+   "Listen: put the circle above the square.",
+   "Put the square down first.",
+   "Above means higher up.",
+   "Put the circle higher up than the square.",
+   "So the circle goes above the square."
+  ],
+  "why": "Above means higher up, so the circle sits higher than the square.",
+  "say": [
+   "Above means higher up.",
+   "The circle goes above the square."
+  ],
+  "answer": "The circle goes above the square, higher up."
+ },
+ "youdo-0": {
+  "goal": "We find: the shape next to the circle. We circle it.",
+  "steps": [
+   "Find the circle first.",
+   "Look at the side of the circle.",
+   "Find the shape at its side.",
+   "So the orange square is next to the circle. Circle it."
+  ],
+  "why": "The orange square is at the side of the circle, so it is next to it.",
+  "say": [
+   "Next to means at the side.",
+   "The orange square is next to",
+   "the circle."
+  ],
+  "answer": "I circle the orange square."
+ },
+ "youdo-1": {
+  "goal": "We find: the shape above the square. We circle it.",
+  "steps": [
+   "Find the square.",
+   "Look up from the square.",
+   "Find the shape higher up.",
+   "So the red triangle is above the square. Circle it."
+  ],
+  "why": "The red triangle is higher up than the square, so it is above it.",
+  "say": [
+   "Above means higher up.",
+   "The red triangle is",
+   "above the square."
+  ],
+  "answer": "I circle the red triangle at the top."
+ },
+ "youdo-3": {
+  "goal": "We decide: where to draw a triangle above the square.",
+  "steps": [
+   "Find the square.",
+   "Look at the space higher up than the square.",
+   "Draw 3 straight sides there.",
+   "Check: 3 sides, 3 corners.",
+   "So the triangle is drawn above the square."
+  ],
+  "why": "The triangle is higher up than the square, so it is above it.",
+  "say": [
+   "Above means higher up.",
+   "I draw the triangle",
+   "above the square."
+  ],
+  "answer": "I draw a triangle in the space above the square."
+ }
+}

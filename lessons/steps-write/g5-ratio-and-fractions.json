@@ -1,0 +1,17 @@
+{
+ "warm-1": {
+  "goal": "We find: 6 m = ? cm.",
+  "steps": [
+   "1 m = 100 cm.",
+   "m to cm is big to small, so multiply.",
+   "So 6 m = 6 × 100 = 600 cm."
+  ],
+  "why": "Each m is 100 cm. Check: 600 ÷ 100 = 6.",
+  "say": [
+   "1 m = 100 cm.",
+   "Big to small: multiply.",
+   "6 m = 600 cm."
+  ],
+  "answer": "6 m = 600 cm."
+ }
+}

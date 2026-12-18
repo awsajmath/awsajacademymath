@@ -1,0 +1,37 @@
+{
+ "pre-0": {
+  "goal": "We find: 6,212 rounded to the nearest 100.",
+  "steps": [
+   "6,212 is between 6,200 and 6,300.",
+   "Mark halfway: 6,250.",
+   "6,212 is before halfway.",
+   "6,212 is nearer 6,200 than 6,300.",
+   "So 6,212 rounds to 6,200."
+  ],
+  "why": "6,212 is before halfway, 6,250, so it is nearer 6,200.",
+  "say": [
+   "6,212 is between 6,200 and 6,300.",
+   "It is before halfway.",
+   "6,212 rounds to 6,200."
+  ],
+  "answer": "6,212 rounds to 6,200."
+ },
+ "warm-3": {
+  "goal": "We decide: which numbers are factors of 18?",
+  "steps": [
+   "Try each number. Does it divide 18 with no remainder?",
+   "4: 18 ÷ 4 leaves a remainder. No.",
+   "6: 6 × 3 = 18. Yes.",
+   "9: 9 × 2 = 18. Yes.",
+   "5: 18 ÷ 5 leaves a remainder. No.",
+   "So circle 6 and 9."
+  ],
+  "why": "6 × 3 = 18 and 9 × 2 = 18. The others leave a remainder.",
+  "say": [
+   "A factor leaves no remainder.",
+   "Try each number with 18.",
+   "Circle 6 and 9."
+  ],
+  "answer": "6 and 9 are factors of 18."
+ }
+}

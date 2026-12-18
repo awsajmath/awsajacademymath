@@ -1,0 +1,20 @@
+{
+ "warm-1": {
+  "goal": "We decide: which number is prime?",
+  "steps": [
+   "A prime has exactly 2 factors: 1 and itself.",
+   "9 = 3 × 3. Not prime.",
+   "15 = 3 × 5. Not prime.",
+   "17: only 1 × 17. Prime.",
+   "21 = 3 × 7. Not prime.",
+   "So circle 17."
+  ],
+  "why": "17 has only 2 factors. 9, 15 and 21 have more.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "1 and itself.",
+   "17 is prime."
+  ],
+  "answer": "17 is prime."
+ }
+}

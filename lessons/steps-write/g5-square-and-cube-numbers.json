@@ -1,0 +1,279 @@
+{
+ "ido-0": {
+  "goal": "We find: 4 squared.",
+  "steps": [
+   "4 squared means 4 × 4: 4 rows of 4.",
+   "Count in 4s: 4, 8, 12, 16.",
+   "So 4 squared = 4 × 4 = 16."
+  ],
+  "why": "4 rows of 4 make a square of 16.",
+  "say": [
+   "4 squared is 4 × 4.",
+   "4 rows of 4.",
+   "4 squared is 16."
+  ],
+  "answer": "4 squared is 16."
+ },
+ "ido-1": {
+  "goal": "We find: 2³.",
+  "steps": [
+   "2³ means 2 × 2 × 2.",
+   "1 layer is 2 rows of 2: 2 × 2 = 4.",
+   "There are 2 layers: 4 × 2.",
+   "So 2³ = 4 × 2 = 8."
+  ],
+  "why": "2 layers of 4 cubes make 8.",
+  "say": [
+   "1 layer is 2 × 2.",
+   "There are 2 layers.",
+   "2 cubed is 8."
+  ],
+  "answer": "2³ = 8."
+ },
+ "ido-2": {
+  "goal": "We find: 3³.",
+  "steps": [
+   "3³ means 3 × 3 × 3.",
+   "1 layer is 3 rows of 3: 3 × 3 = 9.",
+   "There are 3 layers: 9 × 3.",
+   "So 3³ = 9 × 3 = 27."
+  ],
+  "why": "3 layers of 9 cubes make 27.",
+  "say": [
+   "1 layer is 3 × 3.",
+   "There are 3 layers.",
+   "3 cubed is 27."
+  ],
+  "answer": "3³ = 27."
+ },
+ "wedo-0": {
+  "goal": "We decide: is 9 a square number?",
+  "steps": [
+   "A square number makes a full square.",
+   "Make 3 rows of 3.",
+   "3 × 3 = 9. It is a full square.",
+   "So circle Yes. 9 is a square number."
+  ],
+  "why": "3 × 3 = 9, so 9 tiles make a square.",
+  "say": [
+   "A square number makes a square.",
+   "3 rows of 3 is 9.",
+   "9 is a square number."
+  ],
+  "answer": "Yes. 3 × 3 = 9, so 9 is a square number."
+ },
+ "wedo-1": {
+  "goal": "We find: 5² and 5³.",
+  "steps": [
+   "5² means 5 × 5.",
+   "5³ means 5 × 5 × 5.",
+   "Start: 5 × 5 = 25. Then 25 × 5 for 5³.",
+   "So 5² = 25 and 5³ = 125."
+  ],
+  "why": "5 × 5 = 25 and 25 × 5 = 125.",
+  "say": [
+   "5 squared is 5 × 5.",
+   "5 cubed is 25 × 5.",
+   "25 and 125."
+  ],
+  "answer": "5² = 25 and 5³ = 125."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tiny right that 3² = 6?",
+  "steps": [
+   "3² means 3 × 3, not 3 × 2.",
+   "Build 3 rows of 3.",
+   "Count: 3, 6, 9.",
+   "So circle False. 3² = 9."
+  ],
+  "why": "3 × 3 = 9. Tiny did 3 × 2.",
+  "say": [
+   "3 squared is 3 × 3.",
+   "Not 3 × 2.",
+   "3 squared is 9."
+  ],
+  "answer": "False. 3² = 3 × 3 = 9."
+ },
+ "wedo-3": {
+  "goal": "We decide: which are square numbers?",
+  "steps": [
+   "A square number is a number times itself.",
+   "a) 1 = 1 × 1. Yes.",
+   "b) 8: 2 × 2 = 4, 3 × 3 = 9. No.",
+   "c) 36 = 6 × 6. Yes.",
+   "d) 50: 7 × 7 = 49, 8 × 8 = 64. No.",
+   "So circle a) 1 and c) 36."
+  ],
+  "why": "1 = 1 × 1 and 36 = 6 × 6. 8 and 50 sit between square numbers.",
+  "say": [
+   "A square number is",
+   "a number times itself.",
+   "Circle 1 and 36."
+  ],
+  "answer": "a) 1 and c) 36 are square numbers."
+ },
+ "youdo-0": {
+  "goal": "We find: 6 squared.",
+  "steps": [
+   "6 squared means 6 × 6: 6 rows of 6.",
+   "Count in 6s: 6, 12, 18, 24, 30, 36.",
+   "So 6 squared = 6 × 6 = 36."
+  ],
+  "why": "6 rows of 6 make a square of 36.",
+  "say": [
+   "6 squared is 6 × 6.",
+   "6 rows of 6.",
+   "6 squared is 36."
+  ],
+  "answer": "6 squared is 36."
+ },
+ "youdo-1": {
+  "goal": "We find: 7² and 10².",
+  "steps": [
+   "7² means 7 × 7.",
+   "Count in 7s: 7, 14, 21, 28, 35, 42, 49.",
+   "10² means 10 × 10: 10 rows of 10.",
+   "So 7² = 49 and 10² = 100."
+  ],
+  "why": "7 × 7 = 49 and 10 × 10 = 100.",
+  "say": [
+   "To square, multiply by itself.",
+   "7 × 7 = 49.",
+   "10 × 10 = 100."
+  ],
+  "answer": "7² = 49 and 10² = 100."
+ },
+ "youdo-2": {
+  "goal": "We find: 4³.",
+  "steps": [
+   "4³ means 4 × 4 × 4.",
+   "1 layer is 4 rows of 4: 4 × 4 = 16.",
+   "There are 4 layers: 16 × 4.",
+   "So 4³ = 16 × 4 = 64."
+  ],
+  "why": "4 layers of 16 cubes make 64.",
+  "say": [
+   "1 layer is 4 × 4.",
+   "There are 4 layers.",
+   "4 cubed is 64."
+  ],
+  "answer": "4³ = 64."
+ },
+ "youdo-3": {
+  "goal": "We decide: <, > or = for 3² and 2³, and for 4² and 2⁴.",
+  "steps": [
+   "3² = 3 × 3 = 9.",
+   "2³ = 2 × 2 × 2 = 8. Compare: 9 > 8.",
+   "4² = 4 × 4 = 16.",
+   "2⁴ = 2 × 2 × 2 × 2 = 16. Compare: 16 = 16.",
+   "So 3² > 2³ and 4² = 2⁴."
+  ],
+  "why": "9 is greater than 8, and both 4² and 2⁴ are 16.",
+  "say": [
+   "I work out each side first.",
+   "9 > 8.",
+   "16 = 16."
+  ],
+  "answer": "3² = 9 and 2³ = 8, so 3² > 2³. 4² and 2⁴ are both 16, so 4² = 2⁴."
+ },
+ "youdo-4": {
+  "goal": "We decide: which are cube numbers?",
+  "steps": [
+   "A cube number is a number × itself × itself.",
+   "The first cube numbers are 1, 8, 27, 64.",
+   "a) 1 = 1 × 1 × 1. Yes. b) 9 is not a cube.",
+   "c) 27 = 3 × 3 × 3. Yes. d) 100 is not a cube.",
+   "So circle a) 1 and c) 27."
+  ],
+  "why": "1 × 1 × 1 = 1 and 3 × 3 × 3 = 27. 9 and 100 are square numbers.",
+  "say": [
+   "A cube number is a number",
+   "× itself × itself.",
+   "Circle 1 and 27."
+  ],
+  "answer": "a) 1 and c) 27 are cube numbers."
+ },
+ "youdo-5": {
+  "goal": "We decide: what is 1³?",
+  "steps": [
+   "1³ means 1 × 1 × 1.",
+   "1 × 1 = 1. Then 1 × 1 again.",
+   "c) 3 is 1 × 3. d) 13 is just digits.",
+   "So circle b) 1."
+  ],
+  "why": "1 times 1 times 1 is 1.",
+  "say": [
+   "1 cubed: 1 × 1 × 1.",
+   "It is 1.",
+   "I circle b."
+  ],
+  "answer": "b) 1 is 1³."
+ },
+ "youdo-6": {
+  "goal": "We find: 10² and 10³, and the difference.",
+  "steps": [
+   "10² means 10 × 10.",
+   "10³ means 10 × 10 × 10: 100 × 10.",
+   "Difference: 1,000 − 100.",
+   "So 10² = 100, 10³ = 1,000, and the difference is 900."
+  ],
+  "why": "10 × 10 = 100, 100 × 10 = 1,000 and 1,000 − 100 = 900.",
+  "say": [
+   "10 squared is 100.",
+   "10 cubed is 1,000.",
+   "1,000 − 100 = 900."
+  ],
+  "answer": "10² = 100 and 10³ = 1,000. The difference is 900."
+ },
+ "exit-0": {
+  "goal": "We find: 8² and 6³.",
+  "steps": [
+   "8² means 8 × 8.",
+   "6³ means 6 × 6 × 6.",
+   "6 × 6 = 36. Then 36 × 6: 180 + 36.",
+   "So 8² = 64 and 6³ = 216."
+  ],
+  "why": "8 × 8 = 64, and 36 × 6 = 216.",
+  "say": [
+   "To square, multiply by itself.",
+   "To cube, do it again.",
+   "64 and 216."
+  ],
+  "answer": "8² = 64 and 6³ = 216.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: is 4² = 8 true or false?",
+  "steps": [
+   "4² means 4 × 4, not 4 × 2.",
+   "Count in 4s: 4, 8, 12, 16.",
+   "4 × 2 = 8 is a different calculation.",
+   "So circle False, because 4² = 4 × 4 = 16."
+  ],
+  "why": "4 rows of 4 make 16, not 8.",
+  "say": [
+   "4 squared is 4 × 4.",
+   "Not 4 × 2.",
+   "4 squared is 16."
+  ],
+  "answer": "False, because 4² = 4 × 4 = 16.",
+  "note": "Exit key is empty in the lesson data; the answer follows the guide."
+ },
+ "youdo-7": {
+  "goal": "We find: the square numbers between 100 and 200.",
+  "steps": [
+   "10² = 100. 15² = 225, too big.",
+   "Try 11 to 14.",
+   "11 × 11 = 121 and 12 × 12 = 144.",
+   "13 × 13 = 169 and 14 × 14 = 196.",
+   "So the square numbers are 121, 144, 169 and 196."
+  ],
+  "why": "Each is a number times itself, and each is between 100 and 200.",
+  "say": [
+   "10 squared is 100.",
+   "15 squared is 225.",
+   "121, 144, 169 and 196."
+  ],
+  "answer": "The square numbers between 100 and 200 are 121, 144, 169 and 196."
+ }
+}

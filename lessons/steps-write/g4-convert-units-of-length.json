@@ -1,0 +1,316 @@
+{
+ "pre-1": {
+  "goal": "We find: 6 × 100.",
+  "steps": [
+   "Write 6 in a place value chart: 6 ones.",
+   "× 100: every digit moves 2 places to the left.",
+   "6 ones become 6 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 6 × 100 = 600."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 600 ÷ 100 = 6.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "6 × 100 = 600."
+  ],
+  "answer": "6 × 100 = 600."
+ },
+ "pre-2": {
+  "goal": "We find: 1 km = ? m.",
+  "steps": [
+   "Think of 1 km as 10 equal parts of 100 m.",
+   "Count the parts in 100s.",
+   "So 1 km = 1,000 m."
+  ],
+  "why": "Kilo means 1,000, so 1 km = 1,000 m.",
+  "say": [
+   "1 km = 1,000 m.",
+   "Kilo means 1,000."
+  ],
+  "answer": "1 km = 1,000 m."
+ },
+ "ido-1": {
+  "goal": "We find: 6 m = ? cm.",
+  "steps": [
+   "1 m = 100 cm.",
+   "m to cm is big to small, so multiply.",
+   "So 6 m = 6 × 100 = 600 cm."
+  ],
+  "why": "Each m is 100 cm. Check: 600 ÷ 100 = 6.",
+  "say": [
+   "1 m = 100 cm.",
+   "Big to small: multiply.",
+   "6 m = 600 cm."
+  ],
+  "answer": "6 m = 600 cm."
+ },
+ "ido-2": {
+  "goal": "We find: 4,000 mm = ? m.",
+  "steps": [
+   "1,000 mm = 1 m.",
+   "How many groups of 1,000 mm are in 4,000 mm?",
+   "mm to m is small to big, so divide.",
+   "So 4,000 mm = 4,000 ÷ 1,000 = 4 m."
+  ],
+  "why": "4 groups of 1,000 mm make 4,000 mm. Check: 4 × 1,000 = 4,000.",
+  "say": [
+   "1,000 mm = 1 m.",
+   "Small to big: divide.",
+   "4,000 mm = 4 m."
+  ],
+  "answer": "4,000 mm = 4 m."
+ },
+ "wedo-0": {
+  "goal": "We find: 8 cm = ? mm and 350 cm = ? m ? cm.",
+  "steps": [
+   "8 cm: 1 cm = 10 mm. 8 × 10 = 80.",
+   "350 cm: 300 cm is 3 m, 50 cm left.",
+   "So 8 cm = 80 mm and 350 cm = 3 m 50 cm."
+  ],
+  "why": "Each cm is 10 mm. 3 m is 300 cm, and 300 + 50 = 350.",
+  "say": [
+   "1 cm = 10 mm.",
+   "8 cm = 80 mm."
+  ],
+  "answer": "8 cm = 80 mm and 350 cm = 3 m 50 cm."
+ },
+ "wedo-1": {
+  "goal": "We find: 5 m = ? cm and 900 cm = ? m.",
+  "steps": [
+   "Big to small: multiply. Small to big: divide.",
+   "5 m: 1 m = 100 cm. 5 × 100 = 500.",
+   "900 cm: 100 cm = 1 m. 900 ÷ 100 = 9.",
+   "So 5 m = 500 cm and 900 cm = 9 m."
+  ],
+  "why": "A big unit holds many small units. Multiply to get small units. Divide to get big units.",
+  "say": [
+   "Big to small: multiply.",
+   "Small to big: divide."
+  ],
+  "answer": "5 m = 500 cm and 900 cm = 9 m."
+ },
+ "youdo-0": {
+  "goal": "We find: 9 cm = ? mm.",
+  "steps": [
+   "1 cm = 10 mm.",
+   "cm to mm is big to small, so multiply.",
+   "So 9 cm = 9 × 10 = 90 mm."
+  ],
+  "why": "Each cm is 10 mm. Check: 90 ÷ 10 = 9.",
+  "say": [
+   "1 cm = 10 mm.",
+   "Big to small: multiply.",
+   "9 cm = 90 mm."
+  ],
+  "answer": "9 cm = 90 mm."
+ },
+ "youdo-1": {
+  "goal": "We find: 7 m = ? cm.",
+  "steps": [
+   "1 m = 100 cm.",
+   "m to cm is big to small, so multiply.",
+   "So 7 m = 7 × 100 = 700 cm."
+  ],
+  "why": "Each m is 100 cm. Check: 700 ÷ 100 = 7.",
+  "say": [
+   "1 m = 100 cm.",
+   "Big to small: multiply.",
+   "7 m = 700 cm."
+  ],
+  "answer": "7 m = 700 cm."
+ },
+ "youdo-3": {
+  "goal": "We find: 3.5 m = ? cm.",
+  "steps": [
+   "1 m = 100 cm. Big to small: multiply by 100.",
+   "Write 3.5 in a place value chart: 3 ones and 5 tenths.",
+   "× 100: every digit moves 2 places to the left.",
+   "3 ones become 3 hundreds. 5 tenths become 5 tens.",
+   "Write 0 in the empty ones place.",
+   "So 3.5 m = 350 cm."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 350 ÷ 100 = 3.5.",
+  "say": [
+   "1 m = 100 cm.",
+   "Big to small: multiply.",
+   "3.5 m = 350 cm."
+  ],
+  "answer": "3.5 m = 350 cm."
+ },
+ "exit-0": {
+  "goal": "We find: 16.5 m = ? cm.",
+  "steps": [
+   "1 m = 100 cm. Big to small: multiply by 100.",
+   "Write 16.5 in a place value chart: 1 ten, 6 ones and 5 tenths.",
+   "× 100: every digit moves 2 places to the left.",
+   "Write 0 in the empty ones place.",
+   "So 16.5 m = 1,650 cm."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 1,650 ÷ 100 = 16.5.",
+  "say": [
+   "1 m = 100 cm.",
+   "Big to small: multiply.",
+   "16.5 m = 1,650 cm."
+  ],
+  "answer": "16.5 m = 1,650 cm.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 52,000 mm = ? m.",
+  "steps": [
+   "1 m = 1,000 mm. Small to big: divide by 1,000.",
+   "Write 52,000 in a place value chart: 5 ten thousands and 2 thousands.",
+   "÷ 1,000: every digit moves 3 places to the right.",
+   "5 ten thousands become 5 tens. 2 thousands become 2 ones.",
+   "So 52,000 mm = 52 m."
+  ],
+  "why": "Every digit moves 3 places right, so the number is 1,000 times smaller. Check: 52 × 1,000 = 52,000.",
+  "say": [
+   "1,000 mm = 1 m.",
+   "Small to big: divide.",
+   "52,000 mm = 52 m."
+  ],
+  "answer": "52,000 mm = 52 m.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the length of the pencil.",
+  "steps": [
+   "Read the cm: the pencil passes 7 cm.",
+   "Count the small mm marks after 7 cm: 4 mm.",
+   "1 cm = 10 mm, so 7 cm = 70 mm.",
+   "So the pencil is 7 cm 4 mm = 70 + 4 = 74 mm."
+  ],
+  "why": "7 cm is 70 mm, and 4 mm more makes 74 mm.",
+  "say": [
+   "Read the cm and mm.",
+   "7 cm = 70 mm.",
+   "It is 74 mm."
+  ],
+  "answer": "The pencil is 7 cm 4 mm = 74 mm.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "wedo-2": {
+  "goal": "We find: the length equal to 2 m.",
+  "steps": [
+   "1 m = 100 cm.",
+   "m to cm is big to small, so multiply: 2 × 100.",
+   "So 2 m = 200 cm. Circle b)."
+  ],
+  "why": "2 groups of 100 cm make 200 cm.",
+  "say": [
+   "1 m = 100 cm.",
+   "Big to small: multiply.",
+   "Circle 200 cm."
+  ],
+  "answer": "2 m = 200 cm. Circle b)."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 45 mm = 450 cm true?",
+  "steps": [
+   "10 mm = 1 cm.",
+   "mm to cm is small to big, so divide by 10.",
+   "So circle False. 45 mm = 45 ÷ 10 = 4.5 cm."
+  ],
+  "why": "There are fewer cm than mm, so the number must get smaller.",
+  "say": [
+   "10 mm = 1 cm.",
+   "Small to big: divide.",
+   "Circle False."
+  ],
+  "answer": "False. 45 mm = 4.5 cm."
+ },
+ "youdo-2": {
+  "goal": "We find: the length of the pencil in mm.",
+  "steps": [
+   "Read the cm: the pencil ends at 6 cm.",
+   "1 cm = 10 mm. Big to small: multiply.",
+   "So 6 cm = 6 × 10 = 60 mm."
+  ],
+  "why": "6 groups of 10 mm make 60 mm.",
+  "say": [
+   "Read the cm.",
+   "Multiply by 10.",
+   "6 cm = 60 mm."
+  ],
+  "answer": "6 cm = 60 mm.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "youdo-6": {
+  "goal": "We find: how long the ribbon is now.",
+  "steps": [
+   "1 m = 100 cm, so 2 m = 200 cm.",
+   "Noor cuts off 45 cm: 200 − 45.",
+   "So 2 m = 200 cm. The ribbon is 155 cm."
+  ],
+  "why": "200 − 45 = 155. Check: 155 + 45 = 200.",
+  "say": [
+   "2 m = 200 cm.",
+   "Take away 45 cm.",
+   "The ribbon is 155 cm."
+  ],
+  "answer": "2 m = 200 cm. The ribbon is 155 cm."
+ },
+ "youdo-4": {
+  "goal": "We decide: True or False for each.",
+  "steps": [
+   "1 m = 1,000 mm. True.",
+   "50 cm is half of 1 m: 0.5 m, not 5 m. False.",
+   "2 km = 2 × 1,000 = 2,000 m. True.",
+   "So circle True, False, True."
+  ],
+  "why": "Use the facts: 1 m = 1,000 mm, 1 m = 100 cm, 1 km = 1,000 m.",
+  "say": [
+   "Use the facts.",
+   "Check each one.",
+   "True, False, True."
+  ],
+  "answer": "Circle True, False, True."
+ },
+ "youdo-5": {
+  "goal": "We find: the lengths in order, shortest first.",
+  "steps": [
+   "Change all to cm: 2 m = 200 cm.",
+   "1,800 mm ÷ 10 = 180 cm.",
+   "Compare 200 cm, 150 cm and 180 cm.",
+   "So the order is 150 cm, 1,800 mm, 2 m."
+  ],
+  "why": "150 is less than 180, and 180 is less than 200.",
+  "say": [
+   "Change all to cm.",
+   "Order the numbers.",
+   "150 cm, 1,800 mm, 2 m."
+  ],
+  "answer": "The order is 150 cm, 1,800 mm, 2 m."
+ },
+ "youdo-7": {
+  "goal": "We decide: why × 100 is wrong for m to mm.",
+  "steps": [
+   "1 m = 100 cm, and each cm is 10 mm.",
+   "100 × 10 = 1,000, so 1 m = 1,000 mm.",
+   "So 1 m = 1,000 mm. Multiply by 1,000. × 100 is m to cm."
+  ],
+  "why": "There are 1,000 mm in 1 m, so m to mm is × 1,000.",
+  "say": [
+   "1 m = 1,000 mm.",
+   "Multiply by 1,000.",
+   "× 100 is m to cm."
+  ],
+  "answer": "1 m = 1,000 mm, so multiply by 1,000. Multiply by 100 is m to cm."
+ },
+ "warm-1": {
+  "goal": "We find: 6/10 as a decimal.",
+  "steps": [
+   "Tenths go in the first place after the decimal point.",
+   "There are no ones, so write 0 in the ones place.",
+   "So 6/10 = 0.6."
+  ],
+  "why": "6 tenths is 6 of 10 equal parts, less than 1 whole.",
+  "say": [
+   "Tenths come first after the point.",
+   "6/10 is 0.6."
+  ],
+  "answer": "6/10 = 0.6."
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 + 7 = ?",
+  "steps": [
+   "Start at 8.",
+   "8 and 2 make 10. 7 is 2 and 5.",
+   "10 and 5 more is 15.",
+   "So 8 + 7 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "8 and 2 make 10.",
+   "7 is 2 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "8 + 7 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: 16 − 9 = ?",
+  "steps": [
+   "Start at 16.",
+   "Jump back 6 to 10. 9 is 6 and 3.",
+   "10 − 3 = 7.",
+   "So 16 − 9 = 7."
+  ],
+  "why": "We jumped back to 10 first. Check: 7 + 9 = 16.",
+  "say": [
+   "Jump back 6 to 10.",
+   "3 more back is 7.",
+   "16 − 9 = 7."
+  ],
+  "answer": "16 − 9 = 7."
+ },
+ "warm-1": {
+  "goal": "We find: 5 tens and 3 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50.",
+   "Count on 3 ones from 50.",
+   "So 5 tens is 50. 3 more ones: 53."
+  ],
+  "why": "5 tens is 50. 3 more ones make 53.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "5 tens and 3 ones is 53."
+  ],
+  "answer": "5 tens and 3 ones is 53."
+ },
+ "pre-0": {
+  "goal": "We find: 42 = ? tens and ? ones.",
+  "steps": [
+   "Say 42.",
+   "The first digit tells the tens.",
+   "The last digit tells the ones.",
+   "So 42 = 4 tens and 2 ones."
+  ],
+  "why": "In 42, the 4 is in the tens place and the 2 is in the ones place.",
+  "say": [
+   "Say 42.",
+   "First digit: tens. Last digit: ones.",
+   "42 is 4 tens, 2 ones."
+  ],
+  "answer": "42 = 4 tens and 2 ones."
+ }
+}

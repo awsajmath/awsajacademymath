@@ -1,0 +1,166 @@
+{
+ "pre-1": {
+  "goal": "We find: 10, 20, ?, 40, ?",
+  "steps": [
+   "Count in 10s. Jump +10 each time.",
+   "20 + 10 = 30.",
+   "Check: 30 + 10 = 40.",
+   "40 + 10 = 50.",
+   "So the missing numbers are 30 and 50."
+  ],
+  "why": "Each number is 10 more: 30 comes before 40, 50 comes after.",
+  "say": [
+   "I count in 10s.",
+   "Each number is 10 more.",
+   "10, 20, 30, 40, 50."
+  ],
+  "answer": "The missing numbers are 30 and 50."
+ },
+ "wedo-0": {
+  "goal": "We find: the missing numbers on the 10s track.",
+  "steps": [
+   "Start at 50. Jump +10 each time.",
+   "60 + 10 = 70.",
+   "80 + 10 = 90.",
+   "100 + 10 = 110.",
+   "So the missing numbers are 70, 90 and 110."
+  ],
+  "why": "Each box is 1 more ten. After 100 comes 110.",
+  "say": [
+   "I count in 10s.",
+   "After 100 comes 110.",
+   "50, 60, 70, 80.",
+   "90, 100, 110."
+  ],
+  "answer": "The missing numbers are 70, 90 and 110."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers on the 10s track.",
+  "steps": [
+   "Start at 200. Jump +10 each time.",
+   "210 + 10 = 220.",
+   "230 + 10 = 240.",
+   "240 + 10 = 250.",
+   "Check: 250 + 10 = 260. 260 is on the track.",
+   "So the missing numbers are 220, 240 and 250."
+  ],
+  "why": "Each box is 1 more ten, and 250 + 10 lands on 260.",
+  "say": [
+   "I count in 10s from 200.",
+   "200, 210, 220, 230.",
+   "240, 250, 260."
+  ],
+  "answer": "The missing numbers are 220, 240 and 250."
+ },
+ "warm-2": {
+  "goal": "We find: how many vertices an octagon has.",
+  "steps": [
+   "A vertex is where 2 sides meet.",
+   "Put a dot on one vertex to start.",
+   "Count each vertex once: 1, 2, 3, 4, 5, 6, 7, 8.",
+   "Stop when you get back to the dot.",
+   "So an octagon has 8 vertices."
+  ],
+  "why": "An octagon has 8 sides, and each side meets the next at a vertex: 8 vertices.",
+  "say": [
+   "A vertex is where",
+   "2 sides meet.",
+   "I count each one once.",
+   "An octagon has 8 vertices."
+  ],
+  "answer": "An octagon has 8 vertices."
+ },
+ "exit-0": {
+  "goal": "We find: 24 × 10.",
+  "steps": [
+   "Write 24 in a place value chart: 2 tens and 4 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "2 tens become 2 hundreds. 4 ones become 4 tens.",
+   "Write 0 in the empty ones place.",
+   "So 24 × 10 = 240."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 240 ÷ 10 = 24.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "24 × 10 = 240."
+  ],
+  "answer": "24 × 10 = 240."
+ },
+ "youdo-6": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "? × 10 = 230. Undo × 10 with ÷ 10.",
+   "÷ 10: each digit moves 1 place right. 23.",
+   "10 × ? = 580. Undo with ÷ 10: 58.",
+   "So 23 × 10 = 230 and 10 × 58 = 580."
+  ],
+  "why": "Check: 23 × 10 = 230 and 58 × 10 = 580.",
+  "say": [
+   "Undo × 10 with ÷ 10.",
+   "230 ÷ 10 = 23.",
+   "580 ÷ 10 = 58."
+  ],
+  "answer": "23 and 58."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "The marks go up in 10s.",
+   "Count on in 10s from 90: 100, 110, 120, 130.",
+   "So the missing numbers are 100, 110, 120 and 130."
+  ],
+  "why": "Each mark is 10 more than the mark before it.",
+  "say": [
+   "Each interval is 10.",
+   "Count on from 90.",
+   "100, 110, 120 and 130."
+  ],
+  "answer": "The missing numbers are 100, 110, 120 and 130."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers.",
+  "steps": [
+   "The marks go up in 10s.",
+   "Count on in 10s from 310: 320, 330, 340, 350, 360, 370.",
+   "So the missing numbers are 330, 350 and 370."
+  ],
+  "why": "Each mark is 10 more than the mark before it.",
+  "say": [
+   "Each interval is 10.",
+   "Count on from 310.",
+   "330, 350 and 370."
+  ],
+  "answer": "The missing numbers are 330, 350 and 370."
+ },
+ "pre-0": {
+  "goal": "We find: 7 tens = ?",
+  "steps": [
+   "Each ten is 10.",
+   "Count the 7 tens in 10s. Touch each one.",
+   "So 7 tens is 70."
+  ],
+  "why": "Each ten is 10. 10, 20, 30, 40, 50, 60, 70: 7 tens is 70.",
+  "say": [
+   "Count in 10s.",
+   "Count 7 tens.",
+   "7 tens is 70."
+  ],
+  "answer": "7 tens is 70."
+ },
+ "pre-2": {
+  "goal": "We find: 1 ten = ? ones.",
+  "steps": [
+   "Look at 1 ten rod.",
+   "Lay cubes along it, 1 at a time.",
+   "Count the cubes.",
+   "So 1 ten = 10 ones."
+  ],
+  "why": "10 ones fill 1 ten rod. We can exchange 10 ones for 1 ten.",
+  "say": [
+   "Count the cubes in 1 ten.",
+   "10 ones make 1 ten."
+  ],
+  "answer": "1 ten = 10 ones."
+ }
+}

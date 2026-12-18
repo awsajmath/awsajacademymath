@@ -1,0 +1,352 @@
+{
+ "warm-0": {
+  "goal": "We find: 50 − 20 = ?",
+  "steps": [
+   "50 is 5 tens. 20 is 2 tens.",
+   "5 tens − 2 tens = 3 tens.",
+   "So 50 − 20 = 30."
+  ],
+  "why": "3 tens is 30. Check: 30 + 20 = 50.",
+  "say": [
+   "50 is 5 tens.",
+   "Take away 2 tens.",
+   "3 tens is 30.",
+   "50 − 20 = 30."
+  ],
+  "answer": "50 − 20 = 30."
+ },
+ "warm-1": {
+  "goal": "We find: the number with 1 hundred, 4 tens, 9 ones.",
+  "steps": [
+   "1 hundred is 100.",
+   "4 tens: count on 110, 120, 130, 140.",
+   "9 ones: count on 141, 142, 143, 144, 145, 146, 147, 148, 149.",
+   "So the number is 149."
+  ],
+  "why": "1 is in the hundreds, 4 in the tens, 9 in the ones.",
+  "say": [
+   "1 hundred is 100.",
+   "4 tens, 9 ones.",
+   "The number is 149."
+  ],
+  "answer": "The number is 149."
+ },
+ "warm-2": {
+  "goal": "We find: the money: 25 dh, 10 dh, 10 dh, 10 dh.",
+  "steps": [
+   "Start with the coin worth the most: 25 dh.",
+   "Count on in 10s: 35, 45, 55.",
+   "So the money is 55 dirhams."
+  ],
+  "why": "25 and 3 tens make 55. 25 + 30 = 55.",
+  "say": [
+   "Start with the greatest coin.",
+   "25, 35, 45, 55.",
+   "There are 55 dirhams."
+  ],
+  "answer": "The money is 55 dirhams."
+ },
+ "warm-3": {
+  "goal": "We decide: is it half past 5 or 5 o’clock?",
+  "steps": [
+   "Look at the long hand. It is on 6.",
+   "The long hand on 6 means half past.",
+   "The short hand is just past 5.",
+   "So the time is half past 5."
+  ],
+  "why": "The long hand on 6 is half way round, and the short hand is past 5.",
+  "say": [
+   "The long hand is on 6.",
+   "That is half past.",
+   "It is half past 5."
+  ],
+  "answer": "The time is half past 5."
+ },
+ "pre-0": {
+  "goal": "We find: count in 3s: 6, 9, ?",
+  "steps": [
+   "Each number is 3 more.",
+   "Check: 6 + 3 = 9.",
+   "9 + 3 = 12.",
+   "So the numbers are 6, 9, 12."
+  ],
+  "why": "One more jump of 3 from 9 lands on 12.",
+  "say": [
+   "Each number is 3 more.",
+   "6, 9, 12."
+  ],
+  "answer": "The numbers are 6, 9, 12."
+ },
+ "pre-1": {
+  "goal": "We find: how many groups of 3?",
+  "steps": [
+   "Each group has 3.",
+   "Count the groups, not the counters: 1, 2, 3, 4.",
+   "So there are 4 groups of 3."
+  ],
+  "why": "We count groups, not counters. There are 4 groups of 3.",
+  "say": [
+   "Count the groups.",
+   "Not the counters.",
+   "There are 4 groups of 3."
+  ],
+  "answer": "There are 4 groups of 3."
+ },
+ "ido-0": {
+  "goal": "We find: how many altogether in 5 groups of 3?",
+  "steps": [
+   "There are 5 groups of 3.",
+   "Add one 3 for each group: 3 + 3 + 3 + 3 + 3.",
+   "Count in 3s, 5 times: 3, 6, 9, 12, 15.",
+   "5 groups of 3 is 5 × 3.",
+   "So 3 + 3 + 3 + 3 + 3 = 15 and 5 × 3 = 15."
+  ],
+  "why": "5 jumps of 3 land on 15.",
+  "say": [
+   "5 equal groups of 3.",
+   "3, 6, 9, 12, 15.",
+   "5 × 3 = 15."
+  ],
+  "answer": "3 + 3 + 3 + 3 + 3 = 15 and 5 × 3 = 15."
+ },
+ "wedo-0": {
+  "goal": "We find: 8 boxes, 3 counters in each box. How many counters?",
+  "steps": [
+   "8 boxes. 3 counters in each box.",
+   "That is 8 groups of 3: 8 × 3.",
+   "Count in 3s, 8 times: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "So there are 24 counters. 8 × 3 = 24."
+  ],
+  "why": "8 jumps of 3 land on 24.",
+  "say": [
+   "8 groups of 3.",
+   "Count in 3s.",
+   "8 × 3 = 24."
+  ],
+  "answer": "There are 24 counters."
+ },
+ "wedo-1": {
+  "goal": "We find: two multiplication sentences for the array.",
+  "steps": [
+   "The array has 5 rows of 3.",
+   "Count in 3s, 5 times: 3, 6, 9, 12, 15.",
+   "By rows: 5 × 3 = 15.",
+   "By columns: 3 columns of 5. 3 × 5 = 15.",
+   "So 5 × 3 = 15 and 3 × 5 = 15."
+  ],
+  "why": "Rows and columns are the same 15 counters.",
+  "say": [
+   "5 rows of 3.",
+   "5 × 3 = 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "5 × 3 = 15 and 3 × 5 = 15."
+ },
+ "wedo-2": {
+  "goal": "We find: the missing numbers on the 3s number line, and 9 × 3.",
+  "steps": [
+   "Each jump is + 3. We have 0, 3, 6, 9, 12.",
+   "12 + 3 = 15. 15 + 3 = 18.",
+   "18 + 3 = 21. 21 + 3 = 24.",
+   "24 + 3 = 27.",
+   "Count the jumps: 9. 9 × 3 = 27.",
+   "So the missing numbers are 15, 18, 21, 24, 27. 9 × 3 = 27."
+  ],
+  "why": "9 jumps of 3 land on 27.",
+  "say": [
+   "Each jump is 3.",
+   "15, 18, 21, 24, 27.",
+   "9 × 3 = 27."
+  ],
+  "answer": "The missing numbers are 15, 18, 21, 24, 27, and 9 × 3 = 27."
+ },
+ "wedo-3": {
+  "goal": "We find: Jack knows 5 × 3 = 15. Use it to find 6 × 3.",
+  "steps": [
+   "Jack knows 5 × 3 = 15.",
+   "6 × 3 is 1 more group of 3.",
+   "Add 3: 15 + 3 = 18.",
+   "So 6 × 3 = 15 + 3 = 18."
+  ],
+  "why": "6 columns of 3 is 5 columns and 1 more column of 3.",
+  "say": [
+   "5 × 3 = 15.",
+   "Add one more 3.",
+   "15 + 3 = 18.",
+   "6 × 3 = 18."
+  ],
+  "answer": "6 × 3 = 18."
+ },
+ "youdo-0": {
+  "goal": "We find: how many groups of 3, and the × fact.",
+  "steps": [
+   "Count the groups: 2.",
+   "Count in one group: 3.",
+   "Count in 3s, 2 times: 3, 6.",
+   "So there are 2 groups of 3. 2 × 3 = 6."
+  ],
+  "why": "2 jumps of 3 land on 6.",
+  "say": [
+   "2 groups of 3.",
+   "3, 6.",
+   "2 × 3 = 6."
+  ],
+  "answer": "There are 2 groups of 3, and 2 × 3 = 6."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing numbers when we count in 3s.",
+  "steps": [
+   "Each number is 3 more.",
+   "6 + 3 = 9.",
+   "12 + 3 = 15. 15 + 3 = 18.",
+   "Check: 18 + 3 = 21. It fits.",
+   "21 + 3 = 24.",
+   "So the missing numbers are 9, 15, 18, 24."
+  ],
+  "why": "Each number is 3 more than the one before.",
+  "say": [
+   "Each step adds 3.",
+   "3, 6, 9, 12.",
+   "15, 18, 21, 24."
+  ],
+  "answer": "The missing numbers are 9, 15, 18, 24."
+ },
+ "youdo-2": {
+  "goal": "We find: the addition and the multiplication for the groups of 3.",
+  "steps": [
+   "Count the groups: 3. Each group has 3.",
+   "Write one 3 for each group: 3 + 3 + 3.",
+   "Count in 3s, 3 times: 3, 6, 9.",
+   "3 groups of 3 is 3 × 3.",
+   "So 3 + 3 + 3 = 9 and 3 × 3 = 9."
+  ],
+  "why": "3 jumps of 3 land on 9.",
+  "say": [
+   "3 equal groups of 3.",
+   "3 + 3 + 3 = 9.",
+   "3 × 3 = 9."
+  ],
+  "answer": "3 + 3 + 3 = 9 and 3 × 3 = 9."
+ },
+ "youdo-3": {
+  "goal": "We find: two multiplication sentences for the bar model.",
+  "steps": [
+   "Count the parts: 7. Each part is 3.",
+   "Count in 3s, 7 times: 3, 6, 9, 12, 15, 18, 21.",
+   "7 parts of 3: 7 × 3 = 21.",
+   "Turn it round: 3 × 7 = 21.",
+   "So 7 × 3 = 21 and 3 × 7 = 21."
+  ],
+  "why": "7 jumps of 3 land on 21. The order does not change the total.",
+  "say": [
+   "7 parts of 3.",
+   "7 × 3 = 21.",
+   "3 × 7 = 21."
+  ],
+  "answer": "7 × 3 = 21 and 3 × 7 = 21."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers on the number line, and 10 × 3.",
+  "steps": [
+   "Each jump is + 3. Start at 0.",
+   "6 + 3 = 9.",
+   "12 + 3 = 15.",
+   "18 + 3 = 21.",
+   "27 + 3 = 30. That is 10 jumps.",
+   "So the missing numbers are 9, 15, 21, 30. 10 × 3 = 30."
+  ],
+  "why": "10 jumps of 3 land on 30.",
+  "say": [
+   "Each jump adds 3.",
+   "9, 15, 21, 30.",
+   "10 × 3 = 30."
+  ],
+  "answer": "The missing numbers are 9, 15, 21, 30, and 10 × 3 = 30."
+ },
+ "youdo-5": {
+  "goal": "We find: draw 6 equal groups of 3. How many in all?",
+  "steps": [
+   "Draw 6 circles.",
+   "Put 3 dots in each circle.",
+   "Add: 3 + 3 + 3 + 3 + 3 + 3.",
+   "Count in 3s, 6 times: 3, 6, 9, 12, 15, 18.",
+   "So 3 + 3 + 3 + 3 + 3 + 3 = 18 and 6 × 3 = 18."
+  ],
+  "why": "6 jumps of 3 land on 18.",
+  "say": [
+   "6 equal groups of 3.",
+   "3, 6, 9, 12, 15, 18.",
+   "6 × 3 = 18."
+  ],
+  "answer": "3 + 3 + 3 + 3 + 3 + 3 = 18 and 6 × 3 = 18."
+ },
+ "youdo-6": {
+  "goal": "We decide: Dora says 6 groups of 3 is 6 more than 5 groups of 3. Is Dora correct?",
+  "steps": [
+   "Find 5 × 3: 3, 6, 9, 12, 15.",
+   "Find 6 × 3: one more 3 makes 18.",
+   "From 15 to 18 is 3 more.",
+   "Dora said 6 more. That is not right.",
+   "So No, Dora is not correct. It is 3 more."
+  ],
+  "why": "One more group of 3 adds 3, not 6: 15, then 18.",
+  "say": [
+   "One more group of 3.",
+   "15, then 18.",
+   "It is 3 more, not 6.",
+   "Dora is not correct."
+  ],
+  "answer": "No, Dora is not correct, because it is 3 more."
+ },
+ "youdo-7": {
+  "goal": "We find: use 10 × 3 = 30 to find 12 × 3.",
+  "steps": [
+   "Start with 10 × 3 = 30.",
+   "12 × 3 is 10 threes and 2 more threes.",
+   "2 more 3s: 3 + 3 = 6.",
+   "Add: 30 + 6 = 36.",
+   "So 12 × 3 = 30 + 6 = 36."
+  ],
+  "why": "10 threes are 30 and 2 threes are 6. 30 + 6 = 36.",
+  "say": [
+   "10 × 3 = 30.",
+   "2 more 3s make 6.",
+   "30 + 6 = 36.",
+   "12 × 3 = 36."
+  ],
+  "answer": "12 × 3 = 36."
+ },
+ "exit-0": {
+  "goal": "We find: the addition and the multiplication for 4 equal groups of 3.",
+  "steps": [
+   "There are 4 groups of 3.",
+   "Write one 3 for each group: 3 + 3 + 3 + 3.",
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "So 3 + 3 + 3 + 3 = 12 and 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "4 equal groups of 3.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "3 + 3 + 3 + 3 = 12 and 4 × 3 = 12."
+ },
+ "exit-1": {
+  "goal": "We find: the missing numbers when we count in 3s, then 6 × 3.",
+  "steps": [
+   "Each jump is + 3. We have 0, 3, 6.",
+   "6 + 3 = 9. 9 + 3 = 12.",
+   "12 + 3 = 15. 15 + 3 = 18.",
+   "Count the jumps: 6. 6 × 3 = 18.",
+   "So the missing numbers are 9, 12, 15, 18. 6 × 3 = 18."
+  ],
+  "why": "6 jumps of 3 land on 18.",
+  "say": [
+   "Each jump adds 3.",
+   "9, 12, 15, 18.",
+   "6 × 3 = 18."
+  ],
+  "answer": "The missing numbers are 9, 12, 15, 18, and 6 × 3 = 18."
+ }
+}

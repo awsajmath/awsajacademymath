@@ -1,0 +1,335 @@
+{
+ "warm-3": {
+  "goal": "We find: how many right angles are in a square.",
+  "steps": [
+   "Find the 4 vertices of the square.",
+   "Fit a paper corner at each vertex.",
+   "It fits every time. Count: 1, 2, 3, 4.",
+   "So a square has 4 right angles."
+  ],
+  "why": "A paper corner fits at all 4 vertices of a square, so it has 4 right angles.",
+  "say": [
+   "A square has 4 square corners.",
+   "A square has 4 right angles."
+  ],
+  "answer": "A square has 4 right angles."
+ },
+ "ido-0": {
+  "goal": "We find: 513 × 10 and 513 × 100.",
+  "steps": [
+   "Write 513 in a place value chart.",
+   "513 × 10: digits move 1 place left. 513 × 10 = 5,130.",
+   "513 × 100: digits move 2 places left. 513 × 100 = 51,300.",
+   "So 513 × 10 = 5,130 and 513 × 100 = 51,300."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "× moves left. ÷ moves right.",
+   "10: 1 place. 100: 2 places.",
+   "5,130, 51,300."
+  ],
+  "answer": "513 × 10 = 5,130 and 513 × 100 = 51,300."
+ },
+ "wedo-0": {
+  "goal": "We find: 361 × 10 and 361 × 100.",
+  "steps": [
+   "Write 361 in a place value chart.",
+   "361 × 10: digits move 1 place left. 361 × 10 = 3,610.",
+   "361 × 100: digits move 2 places left. 361 × 100 = 36,100.",
+   "So 361 × 10 = 3,610 and 361 × 100 = 36,100."
+  ],
+  "why": "× moves the digits left and ÷ moves them right: 1, 2 or 3 places for 10, 100 or 1,000.",
+  "say": [
+   "× moves left. ÷ moves right.",
+   "10: 1 place. 100: 2 places.",
+   "3,610, 36,100."
+  ],
+  "answer": "361 × 10 = 3,610 and 361 × 100 = 36,100."
+ },
+ "wedo-3": {
+  "goal": "We find: one-tenth the size of 430.",
+  "steps": [
+   "One-tenth the size means ÷ 10.",
+   "Write 430 in a place value chart: 4 hundreds and 3 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "4 hundreds become 4 tens. 3 tens become 3 ones.",
+   "So one-tenth the size of 430 is 43."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 43 × 10 = 430.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "430 ÷ 10 = 43."
+  ],
+  "answer": "One-tenth the size of 430 is 43."
+ },
+ "wedo-4": {
+  "goal": "We find: 10 × 10.",
+  "steps": [
+   "Write 10 in a place value chart: 1 ten.",
+   "× 10: every digit moves 1 place to the left.",
+   "1 ten becomes 1 hundred.",
+   "Write 0 in each empty place up to the ones.",
+   "So 10 × 10 = 100."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 100 ÷ 10 = 10.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "10 × 10 = 100."
+  ],
+  "answer": "10 × 10 = 100."
+ },
+ "youdo-0": {
+  "goal": "We find: 10 times the size of 274.",
+  "steps": [
+   "10 times the size means × 10.",
+   "Write 274 in a place value chart: 2 hundreds and 7 tens and 4 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "Write 0 in the empty ones place.",
+   "So 10 times the size of 274 is 2,740."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 2,740 ÷ 10 = 274.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "274 × 10 = 2,740."
+  ],
+  "answer": "10 times the size of 274 is 2,740."
+ },
+ "youdo-1": {
+  "goal": "We find: 10 times the size of 58.",
+  "steps": [
+   "10 times the size means × 10.",
+   "Write 58 in a place value chart: 5 tens and 8 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "5 tens become 5 hundreds. 8 ones become 8 tens.",
+   "Write 0 in the empty ones place.",
+   "So 10 times the size of 58 is 580."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 580 ÷ 10 = 58.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "58 × 10 = 580."
+  ],
+  "answer": "10 times the size of 58 is 580."
+ },
+ "youdo-2": {
+  "goal": "We find: 10 times the size of 1,306.",
+  "steps": [
+   "10 times the size means × 10.",
+   "Write 1,306 in a place value chart: 1 thousand and 3 hundreds and 6 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "Write 0 in the empty ones place.",
+   "So 10 times the size of 1,306 is 13,060."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 13,060 ÷ 10 = 1,306.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "1,306 × 10 = 13,060."
+  ],
+  "answer": "10 times the size of 1,306 is 13,060."
+ },
+ "exit-1": {
+  "goal": "We find: one-tenth the size of 830.",
+  "steps": [
+   "One-tenth the size means ÷ 10.",
+   "Write 830 in a place value chart: 8 hundreds and 3 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "8 hundreds become 8 tens. 3 tens become 3 ones.",
+   "So one-tenth the size of 830 is 83."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 83 × 10 = 830.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "830 ÷ 10 = 83."
+  ],
+  "answer": "One-tenth the size of 830 is 83."
+ },
+ "youdo-4": {
+  "goal": "We find: one-tenth the size of 7,200.",
+  "steps": [
+   "One-tenth the size means ÷ 10.",
+   "Write 7,200 in a place value chart: 7 thousands and 2 hundreds.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "7 thousands become 7 hundreds. 2 hundreds become 2 tens.",
+   "Write 0 in the empty ones place.",
+   "So one-tenth the size of 7,200 is 720."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 720 × 10 = 7,200.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Write 0 in the ones.",
+   "7,200 ÷ 10 = 720."
+  ],
+  "answer": "One-tenth the size of 7,200 is 720."
+ },
+ "youdo-5": {
+  "goal": "We find: 100 times the size of 35.",
+  "steps": [
+   "100 times the size means × 100.",
+   "Write 35 in a place value chart: 3 tens and 5 ones.",
+   "× 100: every digit moves 2 places to the left.",
+   "3 tens become 3 thousands. 5 ones become 5 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 100 times the size of 35 is 3,500."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 3,500 ÷ 100 = 35.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "35 × 100 = 3,500."
+  ],
+  "answer": "100 times the size of 35 is 3,500."
+ },
+ "youdo-9": {
+  "goal": "We find: 10 × 10.",
+  "steps": [
+   "Write 10 in a place value chart: 1 ten.",
+   "× 10: every digit moves 1 place to the left.",
+   "1 ten becomes 1 hundred.",
+   "Write 0 in each empty place up to the ones.",
+   "So 10 × 10 = 100."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 100 ÷ 10 = 10.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "10 × 10 = 100."
+  ],
+  "answer": "10 × 10 = 100."
+ },
+ "ido-1": {
+  "goal": "We find: the numbers 1 row up and 3 rows up.",
+  "steps": [
+   "Find 6 on the chart.",
+   "Each row up is 10 times the size.",
+   "1 row up: 6 × 10 = 60.",
+   "3 rows up: 6, 60, 600, 6,000.",
+   "So 1 row up is 60 and 3 rows up is 6,000."
+  ],
+  "why": "Each row up is × 10, so 3 rows up is × 1,000: 6 × 1,000 = 6,000.",
+  "say": [
+   "Each row is × 10.",
+   "6, 60, 600, 6,000.",
+   "60 and 6,000."
+  ],
+  "answer": "1 row up: 60. 3 rows up: 6,000.",
+  "note": "The chart is only in the picture; the guide starts at 6."
+ },
+ "wedo-1": {
+  "goal": "We find: how many tens are in 200 and in 1,000.",
+  "steps": [
+   "200 is 2 hundreds. Each hundred is 10 tens.",
+   "2 × 10 = 20 tens.",
+   "1,000 is 10 hundreds: 10 × 10 = 100 tens.",
+   "So there are 20 tens in 200 and 100 tens in 1,000."
+  ],
+  "why": "Check: 20 × 10 = 200 and 100 × 10 = 1,000.",
+  "say": [
+   "A hundred is 10 tens.",
+   "200 has 20 tens.",
+   "1,000 has 100 tens."
+  ],
+  "answer": "20; 100."
+ },
+ "wedo-2": {
+  "goal": "We find: how many times the size of 43 is 430.",
+  "steps": [
+   "Look at the digits of 43 and 430.",
+   "Every digit moved 1 place left.",
+   "1 place left is 10 times the size.",
+   "So 430 is 10 times the size of 43."
+  ],
+  "why": "Check: 43 × 10 = 430.",
+  "say": [
+   "1 place left.",
+   "That is × 10.",
+   "10 times the size."
+  ],
+  "answer": "10."
+ },
+ "exit-0": {
+  "goal": "We find: how many tens are in 2,000.",
+  "steps": [
+   "2,000 is 20 hundreds. Each hundred is 10 tens.",
+   "20 × 10 = 200.",
+   "Or cover the ones: 2,000 reads 200 tens.",
+   "So there are 200 tens in 2,000."
+  ],
+  "why": "Check: 200 × 10 = 2,000.",
+  "say": [
+   "Cover the ones.",
+   "Read the tens.",
+   "200 tens."
+  ],
+  "answer": "There are 200 tens in 2,000.",
+  "note": "Exit answer key is empty; 200 is worked out (2,000 ÷ 10)."
+ },
+ "youdo-3": {
+  "goal": "We find: how many hundreds are in 2,000 and in 5,200.",
+  "steps": [
+   "Cover the tens and ones of 2,000. Read 20.",
+   "Cover the tens and ones of 5,200. Read 52.",
+   "So there are 20 hundreds in 2,000 and 52 hundreds in 5,200."
+  ],
+  "why": "Check: 20 × 100 = 2,000 and 52 × 100 = 5,200.",
+  "say": [
+   "Cover the tens and ones.",
+   "2,000 has 20 hundreds.",
+   "5,200 has 52 hundreds."
+  ],
+  "answer": "20; 52."
+ },
+ "youdo-6": {
+  "goal": "We find: the number with a 5 worth 10 times as much.",
+  "steps": [
+   "In 3,452 the 5 is in the tens: 50.",
+   "10 times as much is 500: a 5 in the hundreds.",
+   "a) 2,561 has 5 hundreds.",
+   "So circle a) 2,561."
+  ],
+  "why": "The 5 in 2,561 is worth 500, and 500 is 10 × 50.",
+  "say": [
+   "The 5 is worth 50.",
+   "10 times is 500.",
+   "Circle 2,561."
+  ],
+  "answer": "Circle a) 2,561."
+ },
+ "youdo-7": {
+  "goal": "We find: the numbers 10 times the size of 8, 15 and 120.",
+  "steps": [
+   "8 × 10 = 80.",
+   "15 × 10 = 150.",
+   "120 × 10 = 1,200.",
+   "So circle 80, 150 and 1,200."
+  ],
+  "why": "× 10 moves every digit 1 place left.",
+  "say": [
+   "× 10 each one.",
+   "80, 150, 1,200.",
+   "Circle them."
+  ],
+  "answer": "80, 150 and 1,200."
+ },
+ "youdo-8": {
+  "goal": "We find: how many pencils the school buys.",
+  "steps": [
+   "30 boxes of 100: 30 × 100.",
+   "× 100: every digit moves 2 places left.",
+   "Write 0 in each empty place up to the ones: 3,000.",
+   "So the school buys 3,000 pencils."
+  ],
+  "why": "Check: 3,000 ÷ 100 = 30.",
+  "say": [
+   "30 × 100.",
+   "2 places left.",
+   "3,000 pencils."
+  ],
+  "answer": "The school buys 3,000 pencils."
+ }
+}

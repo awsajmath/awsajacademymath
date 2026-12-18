@@ -1,0 +1,48 @@
+{
+ "warm-1": {
+  "goal": "We decide: which number is prime?",
+  "steps": [
+   "A prime has exactly 2 factors: 1 and itself.",
+   "21 = 3 × 7. Not prime.",
+   "23: only 1 × 23. Prime.",
+   "27 = 3 × 9. Not prime.",
+   "So circle 23."
+  ],
+  "why": "23 has only 2 factors. 21 and 27 have more.",
+  "say": [
+   "A prime has exactly 2 factors.",
+   "1 and itself.",
+   "23 is prime."
+  ],
+  "answer": "23 is prime."
+ },
+ "pre-2": {
+  "goal": "We find: 4 m = ? cm.",
+  "steps": [
+   "1 m = 100 cm.",
+   "m to cm is big to small, so multiply.",
+   "So 4 m = 4 × 100 = 400 cm."
+  ],
+  "why": "Each m is 100 cm. Check: 400 ÷ 100 = 4.",
+  "say": [
+   "1 m = 100 cm.",
+   "Big to small: multiply.",
+   "4 m = 400 cm."
+  ],
+  "answer": "4 m = 400 cm."
+ },
+ "warm-2": {
+  "goal": "We find: 0.3 = ? hundredths.",
+  "steps": [
+   "0.3 is 3 tenths.",
+   "1 tenth = 10 hundredths.",
+   "So 0.3 = 30 hundredths."
+  ],
+  "why": "Each tenth is a column of 10 hundredths.",
+  "say": [
+   "1 tenth is 10 hundredths.",
+   "0.3 is 30 hundredths."
+  ],
+  "answer": "0.3 = 30 hundredths."
+ }
+}

@@ -1,0 +1,346 @@
+{
+ "warm-0": {
+  "goal": "We find: 15 − 6 = ?",
+  "steps": [
+   "Start at 15.",
+   "Jump back 5 to 10. 6 is 5 and 1.",
+   "10 − 1 = 9.",
+   "So 15 − 6 = 9."
+  ],
+  "why": "We jumped back to 10 first. Check: 9 + 6 = 15.",
+  "say": [
+   "Jump back 5 to 10.",
+   "1 more back is 9.",
+   "15 − 6 = 9."
+  ],
+  "answer": "15 − 6 = 9."
+ },
+ "pre-0": {
+  "goal": "We find: half of 10.",
+  "steps": [
+   "Draw a bar for 10 in 2 equal parts.",
+   "Share 10 into 2 equal parts. 5 in each part.",
+   "So half of 10 = 5."
+  ],
+  "why": "2 equal parts of 5 make 10.",
+  "say": [
+   "Share 10 into 2 parts.",
+   "5 in each part.",
+   "Half of 10 is 5."
+  ],
+  "answer": "Half of 10 = 5."
+ },
+ "ido-0": {
+  "goal": "We find: about what numbers the arrows point to.",
+  "steps": [
+   "The marks go up in 100s.",
+   "First arrow: halfway between 400 and 500. 400 + 50 = 450.",
+   "Second arrow: halfway between 800 and 900. 800 + 50 = 850.",
+   "So the missing numbers are 450 and 850."
+  ],
+  "why": "Halfway between 2 marks is half an interval past the first mark.",
+  "say": [
+   "Find the 2 marks.",
+   "Find halfway between them.",
+   "450 and 850."
+  ],
+  "answer": "The missing numbers are 450 and 850."
+ },
+ "ido-1": {
+  "goal": "We decide: where 30 goes on the number line.",
+  "steps": [
+   "The line goes from 0 to 50.",
+   "Halfway is 50 ÷ 2 = 25.",
+   "30 is more than 25.",
+   "30 is only 5 more than 25.",
+   "So 30 is more than halfway, closer to 50. Draw it just after 25."
+  ],
+  "why": "Halfway is 25, and 30 is a little past it.",
+  "say": [
+   "Find halfway first.",
+   "Halfway is 25.",
+   "30 is just past halfway."
+  ],
+  "answer": "Halfway is 25. 30 is more than halfway, so it is closer to 50. Draw the arrow just after 25."
+ },
+ "wedo-0": {
+  "goal": "We find: about what number the arrow points to.",
+  "steps": [
+   "The marks go up in 100s.",
+   "The arrow is between 600 and 700.",
+   "The arrow is right on halfway.",
+   "Half of 100 is 50.",
+   "So the missing number is 650."
+  ],
+  "why": "600 + 50 = 650, halfway between 600 and 700.",
+  "say": [
+   "It is between 600 and 700.",
+   "Half of 100 is 50.",
+   "It is 650."
+  ],
+  "answer": "The missing number is 650."
+ },
+ "wedo-1": {
+  "goal": "We find: about what numbers the arrows point to.",
+  "steps": [
+   "The marks go up in 10s.",
+   "First arrow: on the mark 120.",
+   "Second arrow: halfway between 180 and 190. 180 + 5 = 185.",
+   "So the missing numbers are 120 and 185."
+  ],
+  "why": "Halfway between 2 marks is half an interval past the first mark.",
+  "say": [
+   "Find the 2 marks.",
+   "Find halfway between them.",
+   "120 and 185."
+  ],
+  "answer": "The missing numbers are 120 and 185."
+ },
+ "wedo-2": {
+  "goal": "We decide: where 220, 289 and 251 go.",
+  "steps": [
+   "The marks are 225, 250 and 275.",
+   "220 is 5 less than 225.",
+   "251 is 1 more than 250.",
+   "289 is 14 from 275. It is 11 from 300.",
+   "So 220 goes just before 225, 251 just after 250. 289 is closer to 300."
+  ],
+  "why": "The marks are close to each number, so we place each one next to a mark.",
+  "say": [
+   "Use the marks.",
+   "225, 250, 275.",
+   "Place each number."
+  ],
+  "answer": "220 goes just before 225. 251 goes just after 250. 289 is closer to 300 than to 275."
+ },
+ "wedo-3": {
+  "goal": "We find: about what numbers the arrows point to.",
+  "steps": [
+   "There are 10 intervals from 0 to 1,000.",
+   "1,000 ÷ 10 = 100. Each interval is 100.",
+   "First arrow: halfway between 0 and 100. About 50.",
+   "Second arrow: halfway between 300 and 400. About 350.",
+   "Third arrow: halfway between 700 and 800. About 750.",
+   "So the arrows show about 50, 350 and 750."
+  ],
+  "why": "Find the 2 marks each arrow is between. Then use halfway to estimate.",
+  "say": [
+   "Find the 2 marks.",
+   "Before or after halfway?",
+   "About 50, 350 and 750."
+  ],
+  "answer": "The arrows show about 50, 350 and 750."
+ },
+ "wedo-4": {
+  "goal": "We decide: is each number left or right of halfway?",
+  "steps": [
+   "Halfway is 500.",
+   "300 is less than 500.",
+   "800 is more than 500.",
+   "So 300 is to the left. 800 is to the right."
+  ],
+  "why": "Numbers get bigger to the right, so less is left and more is right.",
+  "say": [
+   "Halfway is 500.",
+   "Less is left.",
+   "More is right."
+  ],
+  "answer": "300 is to the left. 800 is to the right."
+ },
+ "youdo-0": {
+  "goal": "We find: the number halfway between 600 and 800.",
+  "steps": [
+   "From 600 to 800 is 200.",
+   "Half of 200 is 100.",
+   "So halfway is 600 + 100 = 700."
+  ],
+  "why": "700 is 100 more than 600 and 100 less than 800.",
+  "say": [
+   "The gap is 200.",
+   "Half of 200 is 100.",
+   "Halfway is 700."
+  ],
+  "answer": "Halfway is 600 + 100 = 700."
+ },
+ "youdo-1": {
+  "goal": "We find: the number halfway between 200 and 400.",
+  "steps": [
+   "From 200 to 400 is 200.",
+   "Half of 200 is 100.",
+   "So halfway is 200 + 100 = 300."
+  ],
+  "why": "300 is 100 more than 200 and 100 less than 400.",
+  "say": [
+   "The gap is 200.",
+   "Half of 200 is 100.",
+   "Halfway is 300."
+  ],
+  "answer": "Halfway is 200 + 100 = 300."
+ },
+ "youdo-2": {
+  "goal": "We find: the number halfway between 100 and 200.",
+  "steps": [
+   "From 100 to 200 is 100.",
+   "Half of 100 is 50.",
+   "So halfway is 100 + 50 = 150."
+  ],
+  "why": "150 is 50 more than 100 and 50 less than 200.",
+  "say": [
+   "The gap is 100.",
+   "Half of 100 is 50.",
+   "Halfway is 150."
+  ],
+  "answer": "Halfway is 100 + 50 = 150."
+ },
+ "exit-0": {
+  "goal": "We decide: is 934 closer to 900 or 1,000?",
+  "steps": [
+   "934 is between 900 and 1,000.",
+   "Halfway is 950.",
+   "934 is less than 950.",
+   "So 934 is closer to 900."
+  ],
+  "why": "Less than halfway means closer to the start, 900.",
+  "say": [
+   "Halfway is 950.",
+   "934 is less than 950.",
+   "Closer to 900."
+  ],
+  "answer": "934 is closer to 900.",
+  "note": "The Exit key is empty; the answer is worked out from the card picture and the guide."
+ },
+ "youdo-3": {
+  "goal": "We decide: is the arrow closer to 300 or 400?",
+  "steps": [
+   "The arrow is between 300 and 400.",
+   "Halfway is 350.",
+   "The arrow is before 350.",
+   "So the arrow is closer to 300."
+  ],
+  "why": "Before halfway is closer to the start, 300.",
+  "say": [
+   "Halfway is 350.",
+   "The arrow is before it.",
+   "Circle 300."
+  ],
+  "answer": "The arrow is closer to 300."
+ },
+ "youdo-4": {
+  "goal": "We decide: is each number left or right of halfway?",
+  "steps": [
+   "Halfway is 500.",
+   "99 is less than 500.",
+   "501 is more than 500.",
+   "So 99 is to the left. 501 is to the right."
+  ],
+  "why": "Less is left of halfway. More is right of halfway.",
+  "say": [
+   "Halfway is 500.",
+   "Less is left.",
+   "More is right."
+  ],
+  "answer": "99 is to the left. 501 is to the right."
+ },
+ "youdo-5": {
+  "goal": "We find: about what numbers the arrows point to.",
+  "steps": [
+   "From 300 to 400 is 100. There are 10 intervals.",
+   "100 ÷ 10 = 10. Each interval is 10.",
+   "First arrow: halfway between 310 and 320. About 315.",
+   "Second arrow: halfway between 350 and 360. About 355.",
+   "Third arrow: halfway between 380 and 390. About 385.",
+   "So the arrows show about 315, 355 and 385."
+  ],
+  "why": "Find the 2 marks each arrow is between. Then use halfway to estimate.",
+  "say": [
+   "Find the 2 marks.",
+   "Before or after halfway?",
+   "About 315, 355 and 385."
+  ],
+  "answer": "The arrows show about 315, 355 and 385."
+ },
+ "youdo-6": {
+  "goal": "We decide: where 200, 400 and 900 go.",
+  "steps": [
+   "The line goes from 0 to 1,000 in 4 intervals.",
+   "1,000 ÷ 4 = 250. The marks are 250, 500, 750.",
+   "200 is just before 250.",
+   "400 is between 250 and 500, closer to 500.",
+   "900 is between 750 and 1,000, closer to 1,000.",
+   "So each mark is worth 250. Draw each arrow near its mark."
+  ],
+  "why": "4 equal parts of 1,000 are 250 each, so the marks help us place each number.",
+  "say": [
+   "4 equal parts of 1,000.",
+   "Each mark is 250.",
+   "Find the closest mark."
+  ],
+  "answer": "Each mark is worth 250. 200 goes just before 250. 400 goes between 250 and 500, closer to 500. 900 goes between 750 and 1,000, closer to 1,000."
+ },
+ "youdo-7": {
+  "goal": "We decide: where 506, 545 and 599 go on the number line.",
+  "steps": [
+   "506 is between 500 and 600, before halfway.",
+   "545 is between 500 and 600, before halfway.",
+   "599 is between 500 and 600, after halfway.",
+   "So draw 506 near 500, 545 just before 550, 599 near 600."
+  ],
+  "why": "Find the 2 marks each number is between. Then use halfway.",
+  "say": [
+   "Find the 2 marks.",
+   "Before or after halfway?",
+   "Draw the arrows."
+  ],
+  "answer": "Draw 506 near 500, 545 just before 550, 599 near 600."
+ },
+ "youdo-8": {
+  "goal": "We decide: is Tiny's arrow right for 109?",
+  "steps": [
+   "The line goes from 100 to 200. Halfway is 150.",
+   "109 is less than 150.",
+   "109 is only 9 more than 100.",
+   "Tiny's arrow is near 200.",
+   "So circle No. 109 goes just after 100."
+  ],
+  "why": "109 is 100 and 9 more, so it is very close to 100.",
+  "say": [
+   "Halfway is 150.",
+   "109 is 100 and 9.",
+   "Circle No."
+  ],
+  "answer": "Circle No. 109 goes just after 100."
+ },
+ "youdo-9": {
+  "goal": "We decide: where Huda's number goes on the other line.",
+  "steps": [
+   "Huda's line goes from 0 to 1,000. Halfway is 500.",
+   "Huda's arrow is a little before halfway: about 400.",
+   "The other line goes from 0 to 500. Halfway is 250.",
+   "400 is past 250. It is 100 before 500.",
+   "So Huda's number is about 400. Draw it near 500."
+  ],
+  "why": "The same number sits in a different place on a line with a different end.",
+  "say": [
+   "Estimate Huda's number.",
+   "Find halfway on 0 to 500.",
+   "Draw near 500."
+  ],
+  "answer": "Huda's number is about 400. On the 0 to 500 line, draw it past halfway, close to 500."
+ },
+ "exit-1": {
+  "goal": "We decide: where 250 goes on the number line.",
+  "steps": [
+   "The line goes from 0 to 1,000.",
+   "Halfway is 500.",
+   "250 is less than 500.",
+   "250 is half of 500.",
+   "So 250 is less than halfway. Draw it halfway between 0 and 500."
+  ],
+  "why": "250 is half of 500, so it sits in the middle of 0 and 500.",
+  "say": [
+   "Halfway is 500.",
+   "250 is half of 500."
+  ],
+  "answer": "250 is less than halfway. Draw the arrow halfway between 0 and 500."
+ }
+}

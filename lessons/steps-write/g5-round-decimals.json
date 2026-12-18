@@ -1,0 +1,287 @@
+{
+ "pre-0": {
+  "goal": "We find: 4,372 rounded to the nearest 100.",
+  "steps": [
+   "4,372 is between 4,300 and 4,400.",
+   "Mark halfway: 4,350.",
+   "4,372 is after halfway.",
+   "4,372 is nearer 4,400 than 4,300.",
+   "So 4,372 rounds to 4,400."
+  ],
+  "why": "4,372 is after halfway, 4,350, so it is nearer 4,400.",
+  "say": [
+   "4,372 is between 4,300 and 4,400.",
+   "It is after halfway.",
+   "4,372 rounds to 4,400."
+  ],
+  "answer": "4,372 rounds to 4,400."
+ },
+ "ido-0": {
+  "goal": "We find: 6.7 rounded to the nearest whole number.",
+  "steps": [
+   "6.7 is between 6 and 7.",
+   "Mark halfway: 6.5.",
+   "6.7 is after halfway.",
+   "6.7 is nearer 7 than 6.",
+   "So 6.7 rounds to 7."
+  ],
+  "why": "6.7 is after halfway, 6.5, so it is nearer 7.",
+  "say": [
+   "6.7 is between 6 and 7.",
+   "It is after halfway.",
+   "6.7 rounds to 7."
+  ],
+  "answer": "6.7 rounds to 7."
+ },
+ "ido-2": {
+  "goal": "We find: 3.821 rounded to the nearest hundredth.",
+  "steps": [
+   "Count in hundredths: 3.821 is between 3.82 and 3.83.",
+   "Mark halfway: 3.825.",
+   "3.821 is before halfway.",
+   "3.821 is nearer 3.82 than 3.83.",
+   "So 3.821 rounds to 3.82."
+  ],
+  "why": "3.821 is before halfway, 3.825, so it is nearer 3.82.",
+  "say": [
+   "3.821 is between 3.82 and 3.83.",
+   "It is before halfway.",
+   "3.821 rounds to 3.82."
+  ],
+  "answer": "3.821 rounds to 3.82."
+ },
+ "wedo-0": {
+  "goal": "We find: 2.8 rounded to the nearest whole number.",
+  "steps": [
+   "2.8 is between 2 and 3.",
+   "Mark halfway: 2.5.",
+   "2.8 is after halfway.",
+   "2.8 is closer to 3 than 2.",
+   "So 2.8 rounds to 3."
+  ],
+  "why": "2.8 is after halfway, 2.5, so it is closer to 3.",
+  "say": [
+   "2.8 is between 2 and 3.",
+   "It is after halfway.",
+   "2.8 rounds to 3."
+  ],
+  "answer": "2.8 rounds to 3."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Tiny right that 2.5 rounds to 2?",
+  "steps": [
+   "2.5 is between 2 and 3.",
+   "Mark halfway: 2.5.",
+   "2.5 is exactly halfway. Halfway rounds up.",
+   "So circle False. 2.5 rounds to 3."
+  ],
+  "why": "2.5 is exactly halfway, and halfway rounds up to 3.",
+  "say": [
+   "2.5 is exactly halfway.",
+   "Halfway rounds up.",
+   "2.5 rounds to 3."
+  ],
+  "answer": "False. 2.5 rounds to 3."
+ },
+ "wedo-2": {
+  "goal": "We find: 7.349 rounded to the nearest whole number, tenth and hundredth.",
+  "steps": [
+   "Whole number: 7.349 is between 7 and 8, before 7.5. It is nearer 7.",
+   "Nearest tenth: 7.349 is between 7.3 and 7.4, before 7.35. It is nearer 7.3.",
+   "Nearest hundredth: 7.349 is between 7.34 and 7.35, after 7.345. It is nearer 7.35.",
+   "So 7.349 rounds to 7 (nearest whole number), 7.3 (nearest tenth) and 7.35 (nearest hundredth)."
+  ],
+  "why": "7.349 is before halfway for the nearest whole number and tenth; after halfway for the nearest hundredth.",
+  "say": [
+   "Find the numbers before and after.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "7.349 rounds to 7 (nearest whole number), 7.3 (nearest tenth) and 7.35 (nearest hundredth)."
+ },
+ "wedo-3": {
+  "goal": "We find: 3,086.157 rounded to the nearest whole number, tenth and hundredth.",
+  "steps": [
+   "Whole number: 3,086.157 is between 3,086 and 3,087, before 3,086.5. It is nearer 3,086.",
+   "Nearest tenth: 3,086.157 is between 3,086.1 and 3,086.2, after 3,086.15. It is nearer 3,086.2.",
+   "Nearest hundredth: 3,086.157 is between 3,086.15 and 3,086.16, after 3,086.155. It is nearer 3,086.16.",
+   "So 3,086.157 rounds to 3,086 (nearest whole number), 3,086.2 (nearest tenth) and 3,086.16 (nearest hundredth)."
+  ],
+  "why": "3,086.157 is before halfway for the nearest whole number; after halfway for the nearest tenth and hundredth.",
+  "say": [
+   "Find the numbers before and after.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "3,086.157 rounds to 3,086 (nearest whole number), 3,086.2 (nearest tenth) and 3,086.16 (nearest hundredth)."
+ },
+ "youdo-0": {
+  "goal": "We find: 3.3 rounded to the nearest whole number.",
+  "steps": [
+   "3.3 is between 3 and 4.",
+   "Mark halfway: 3.5.",
+   "3.3 is before halfway.",
+   "3.3 is nearer 3 than 4.",
+   "So 3.3 rounds to 3."
+  ],
+  "why": "3.3 is before halfway, 3.5, so it is nearer 3.",
+  "say": [
+   "3.3 is between 3 and 4.",
+   "It is before halfway.",
+   "3.3 rounds to 3."
+  ],
+  "answer": "3.3 rounds to 3."
+ },
+ "youdo-1": {
+  "goal": "We find: 5.63 rounded to the nearest tenth.",
+  "steps": [
+   "Count in tenths: 5.63 is between 5.6 and 5.7.",
+   "Mark halfway: 5.65.",
+   "5.63 is before halfway.",
+   "5.63 is nearer 5.6 than 5.7.",
+   "So 5.63 rounds to 5.6."
+  ],
+  "why": "5.63 is before halfway, 5.65, so it is nearer 5.6.",
+  "say": [
+   "5.63 is between 5.6 and 5.7.",
+   "It is before halfway.",
+   "5.63 rounds to 5.6."
+  ],
+  "answer": "5.63 rounds to 5.6."
+ },
+ "youdo-3": {
+  "goal": "We find: 0.89 rounded to the nearest tenth.",
+  "steps": [
+   "Count in tenths: 0.89 is between 0.8 and 0.9.",
+   "Mark halfway: 0.85.",
+   "0.89 is after halfway.",
+   "0.89 is nearer 0.9 than 0.8.",
+   "So 0.89 rounds to 0.9."
+  ],
+  "why": "0.89 is after halfway, 0.85, so it is nearer 0.9.",
+  "say": [
+   "0.89 is between 0.8 and 0.9.",
+   "It is after halfway.",
+   "0.89 rounds to 0.9."
+  ],
+  "answer": "0.89 rounds to 0.9."
+ },
+ "youdo-6": {
+  "goal": "We find: the total mass, rounded to the nearest tenth.",
+  "steps": [
+   "Add: 2.46 + 1.38 = 3.84 kg.",
+   "Count in tenths: 3.84 is between 3.8 and 3.9.",
+   "Mark halfway: 3.85. 3.84 is before halfway.",
+   "So the total is about 3.8 kg."
+  ],
+  "why": "3.84 is before 3.85, so it is nearer 3.8.",
+  "say": [
+   "2.46 + 1.38 = 3.84.",
+   "It is before halfway.",
+   "It rounds to 3.8 kg."
+  ],
+  "answer": "The total mass is about 3.8 kg."
+ },
+ "exit-0": {
+  "goal": "We find: 6.84 rounded to the nearest whole number and tenth.",
+  "steps": [
+   "Whole number: 6.84 is between 6 and 7, after 6.5. It is nearer 7.",
+   "Nearest tenth: 6.84 is between 6.8 and 6.9, before 6.85. It is nearer 6.8.",
+   "So 6.84 rounds to 7 (nearest whole number) and 6.8 (nearest tenth)."
+  ],
+  "why": "6.84 is after halfway for the nearest whole number; before halfway for the nearest tenth.",
+  "say": [
+   "Find the numbers before and after.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "6.84 rounds to 7 (nearest whole number) and 6.8 (nearest tenth).",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 22.745 rounded to the nearest hundredth.",
+  "steps": [
+   "Count in hundredths: 22.745 is between 22.74 and 22.75.",
+   "Mark halfway: 22.745.",
+   "22.745 is exactly halfway.",
+   "Halfway rounds up to 22.75.",
+   "So 22.745 rounds to 22.75."
+  ],
+  "why": "22.745 is exactly halfway between 22.74 and 22.75, and halfway rounds up.",
+  "say": [
+   "22.745 is between 22.74 and 22.75.",
+   "It is exactly halfway.",
+   "Halfway rounds up.",
+   "22.745 rounds to 22.75."
+  ],
+  "answer": "22.745 rounds to 22.75.",
+  "note": "The Exit key is empty in the lesson data; the answer is worked out and agrees with the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: the numbers that round to 8.",
+  "steps": [
+   "Round each number to the nearest whole number.",
+   "7.5 rounds to 8. Yes.",
+   "8.49 rounds to 8. Yes.",
+   "8.5 rounds to 9. No.",
+   "7.09 rounds to 7. No.",
+   "So circle a) 7.5 and b) 8.49."
+  ],
+  "why": "Only the numbers whose nearer whole number is 8 round to it.",
+  "say": [
+   "Round each number.",
+   "Is it 8?",
+   "Circle the ones that are."
+  ],
+  "answer": "The numbers that round to 8: a) 7.5, b) 8.49."
+ },
+ "youdo-4": {
+  "goal": "We find: 2.094 rounded to the nearest hundredth.",
+  "steps": [
+   "Count in hundredths: 2.094 is between 2.09 and 2.10.",
+   "Mark halfway: 2.095.",
+   "2.094 is before halfway.",
+   "2.094 is nearer 2.09 than 2.10.",
+   "So 2.094 rounds to 2.09."
+  ],
+  "why": "2.094 is before halfway, 2.095, so it is nearer 2.09.",
+  "say": [
+   "2.094 is between 2.09 and 2.10.",
+   "It is before halfway.",
+   "2.094 rounds to 2.09."
+  ],
+  "answer": "2.094 rounds to 2.09."
+ },
+ "youdo-5": {
+  "goal": "We find: 12.209 rounded to the nearest whole number, tenth and hundredth.",
+  "steps": [
+   "Whole number: 12.209 is between 12 and 13, before 12.5. It is nearer 12.",
+   "Nearest tenth: 12.209 is between 12.2 and 12.3, before 12.25. It is nearer 12.2.",
+   "Nearest hundredth: 12.209 is between 12.20 and 12.21, after 12.205. It is nearer 12.21.",
+   "So 12.209 rounds to 12 (nearest whole number), 12.2 (nearest tenth) and 12.21 (nearest hundredth)."
+  ],
+  "why": "12.209 is before halfway for the nearest whole number and tenth; after halfway for the nearest hundredth.",
+  "say": [
+   "Find the numbers before and after.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "12.209 rounds to 12 (nearest whole number), 12.2 (nearest tenth) and 12.21 (nearest hundredth)."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Tiny right that 4.96 rounds to 4.10?",
+  "steps": [
+   "Count in tenths: 4.96 is between 4.9 and 5.0.",
+   "Mark halfway: 4.95. 4.96 is after halfway.",
+   "4.96 is nearer 5.0.",
+   "So circle False. 4.96 rounds to 5.0."
+  ],
+  "why": "4.96 is after 4.95, so it rounds up to 5.0; 9 tenths and 1 more tenth make 1 whole.",
+  "say": [
+   "4.96 is after halfway.",
+   "It is nearer 5.0.",
+   "It rounds to 5.0."
+  ],
+  "answer": "False. 4.96 rounds to 5.0."
+ }
+}

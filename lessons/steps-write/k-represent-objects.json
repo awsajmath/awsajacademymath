@@ -1,0 +1,353 @@
+{
+ "warm-1": {
+  "goal": "We find: how many corners a square has.",
+  "steps": [
+   "Put a finger on 1 corner. Mark it with a dot.",
+   "Go around the square. Touch each corner once.",
+   "Count: 1, 2, 3, 4. Stop at the dot.",
+   "So a square has 4 corners. Write 4."
+  ],
+  "why": "A corner is where 2 sides meet, and the square has 4 of them.",
+  "say": [
+   "A corner is where",
+   "2 sides meet.",
+   "A square has",
+   "4 corners."
+  ],
+  "answer": "A square has 4 corners."
+ },
+ "warm-0": {
+  "goal": "We find: how many stars?",
+  "steps": [
+   "Touch each star once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5, 6, 7.",
+   "So there are 7 stars."
+  ],
+  "why": "One touch, one number. The last number we said was 7.",
+  "say": [
+   "Touch each star once.",
+   "Say 1 number for each.",
+   "There are 7 stars."
+  ],
+  "answer": "There are 7 stars."
+ },
+ "youdo-0": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter once.",
+   "Say 1 number for each: 1, 2, 3.",
+   "The last number you say is how many.",
+   "So there are 3 counters."
+  ],
+  "why": "One touch, one number. The last number we said was 3.",
+  "say": [
+   "Touch each counter once.",
+   "Say 1 number for each.",
+   "There are 3 counters."
+  ],
+  "answer": "There are 3 counters."
+ },
+ "youdo-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7.",
+   "So there are 7 counters."
+  ],
+  "why": "5 on top and 2 more on the bottom make 7.",
+  "say": [
+   "The top row is 5.",
+   "Count on along the bottom.",
+   "There are 7 counters."
+  ],
+  "answer": "There are 7 counters."
+ },
+ "youdo-2": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter once.",
+   "Say 1 number for each: 1, 2, 3, 4.",
+   "The last number you say is how many.",
+   "So there are 4 counters."
+  ],
+  "why": "One touch, one number. The last number we said was 4.",
+  "say": [
+   "Touch each counter once.",
+   "Say 1 number for each.",
+   "There are 4 counters."
+  ],
+  "answer": "There are 4 counters."
+ },
+ "exit-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5.",
+   "The last number you say is how many.",
+   "So there are 5 counters."
+  ],
+  "why": "One touch, one number. The last number we said was 5.",
+  "say": [
+   "Touch each counter once.",
+   "Say 1 number for each.",
+   "There are 5 counters."
+  ],
+  "answer": "There are 5 counters."
+ },
+ "ido-0": {
+  "goal": "We find: how many counters we need.",
+  "steps": [
+   "Start at the top left.",
+   "Point to each bird. Draw 1 counter for it.",
+   "Count as you draw: 1, 2, 3, 4.",
+   "So I need 4 counters. They go on the top row."
+  ],
+  "why": "1 counter for each bird, so the counters match the birds.",
+  "say": [
+   "1 counter for each bird.",
+   "Start at the top left.",
+   "I need 4 counters."
+  ],
+  "answer": "I need 4 counters. They go on the top row."
+ },
+ "wedo-0": {
+  "goal": "We find: how many counters we need.",
+  "steps": [
+   "3 counters are done.",
+   "Fill the top row first, from the left.",
+   "Point to the next cookie. Draw 1 counter for it.",
+   "Count on as you draw: 4, 5, 6, 7.",
+   "So I need 7 counters. 5 on top, 2 below."
+  ],
+  "why": "1 counter for each cookie, so the counters match the cookies.",
+  "say": [
+   "1 counter for each cookie.",
+   "Fill the top row first.",
+   "I need 7 counters."
+  ],
+  "answer": "I need 7 counters. 5 on top, 2 below."
+ },
+ "wedo-1": {
+  "goal": "We find: how many counters we need.",
+  "steps": [
+   "Fill the top row first, from the left.",
+   "Point to each apple. Draw 1 counter for it.",
+   "Count as you draw: 1, 2, 3, 4, 5, 6.",
+   "So I need 6 counters. 5 on top, 1 below."
+  ],
+  "why": "1 counter for each apple, so the counters match the apples.",
+  "say": [
+   "1 counter for each apple.",
+   "Fill the top row first.",
+   "I need 6 counters."
+  ],
+  "answer": "I need 6 counters. 5 on top, 1 below."
+ },
+ "youdo-3": {
+  "goal": "We find: how many counters we need.",
+  "steps": [
+   "Start at the top left.",
+   "Point to each star. Draw 1 counter for it.",
+   "Count as you draw: 1, 2, 3, 4, 5.",
+   "So I need 5 counters. The top row is full."
+  ],
+  "why": "1 counter for each star, so the counters match the stars.",
+  "say": [
+   "1 counter for each star.",
+   "Start at the top left.",
+   "I need 5 counters."
+  ],
+  "answer": "I need 5 counters. The top row is full."
+ },
+ "youdo-6": {
+  "goal": "We find: how many counters we need.",
+  "steps": [
+   "Fill the top row first, from the left.",
+   "Point to each ball. Draw 1 counter for it.",
+   "Count as you draw: 1, 2, 3, 4, 5, 6, 7, 8.",
+   "So I need 8 counters. 5 on top, 3 below."
+  ],
+  "why": "1 counter for each ball, so the counters match the balls.",
+  "say": [
+   "1 counter for each ball.",
+   "Fill the top row first.",
+   "I need 8 counters."
+  ],
+  "answer": "I need 8 counters. 5 on top, 3 below."
+ },
+ "ido-1": {
+  "goal": "We find: how many cars and how many counters.",
+  "steps": [
+   "Touch each car once: 1, 2, 3, 4, 5, 6, 7.",
+   "Now the counters. The top row is full: 5.",
+   "Count on along the bottom row: 6, 7.",
+   "So there are 7 cars and 7 counters. They match."
+  ],
+  "why": "1 counter for each car, so both counts end on 7.",
+  "say": [
+   "Count the cars.",
+   "Count the counters.",
+   "7 cars, 7 counters."
+  ],
+  "answer": "There are 7 cars and 7 counters."
+ },
+ "wedo-2": {
+  "goal": "We find: how many dots in all.",
+  "steps": [
+   "Count the left side: 1, 2, 3, 4.",
+   "Do not start again.",
+   "Keep counting on the right side: 5, 6, 7, 8, 9.",
+   "So there are 9 dots in all."
+  ],
+  "why": "4 dots and 5 more dots make 9.",
+  "say": [
+   "The left side is 4.",
+   "Count on the right side.",
+   "There are 9 dots."
+  ],
+  "answer": "There are 9 dots in all."
+ },
+ "youdo-5": {
+  "goal": "We find: how many dots in all.",
+  "steps": [
+   "Count the left side: 1, 2, 3, 4, 5, 6.",
+   "Do not start again.",
+   "Keep counting on the right side: 7, 8, 9.",
+   "So there are 9 dots in all."
+  ],
+  "why": "6 dots and 3 more dots make 9.",
+  "say": [
+   "The left side is 6.",
+   "Count on the right side.",
+   "There are 9 dots."
+  ],
+  "answer": "There are 9 dots in all."
+ },
+ "youdo-8": {
+  "goal": "We find: how many dots in all.",
+  "steps": [
+   "Count the left side: 1, 2, 3, 4, 5.",
+   "Do not start again.",
+   "Keep counting on the right side: 6, 7, 8, 9, 10, 11.",
+   "So there are 11 dots in all."
+  ],
+  "why": "5 dots and 6 more dots make 11.",
+  "say": [
+   "The left side is 5.",
+   "Count on the right side.",
+   "There are 11 dots."
+  ],
+  "answer": "There are 11 dots in all."
+ },
+ "wedo-3": {
+  "goal": "We find: the ten frame that shows 9.",
+  "steps": [
+   "Frame A: the top row is 5. Count on: 6, 7, 8.",
+   "Frame B: the top row is 5. Count on: 6, 7, 8, 9.",
+   "Frame B has 1 empty space.",
+   "So circle B. It shows 9."
+  ],
+  "why": "9 is 1 less than a full frame, so it has 1 empty space.",
+  "say": [
+   "Count each frame.",
+   "A is 8. B is 9.",
+   "Circle B."
+  ],
+  "answer": "Circle frame B. It shows 9."
+ },
+ "youdo-4": {
+  "goal": "We find: the ten frame that shows 6.",
+  "steps": [
+   "Frame A: the top row is 5. Count on: 6.",
+   "Frame B: count 1, 2, 3, 4.",
+   "Only one frame ends on 6.",
+   "So circle A. It shows 6."
+  ],
+  "why": "6 is a full top row and 1 more.",
+  "say": [
+   "Count each frame.",
+   "A is 6. B is 4.",
+   "Circle A."
+  ],
+  "answer": "Circle frame A. It shows 6."
+ },
+ "exit-0": {
+  "goal": "We find: how to draw 7 counters.",
+  "steps": [
+   "Fill the top row: 1, 2, 3, 4, 5.",
+   "Draw 2 more below: 6, 7.",
+   "Count to check: 5 and 2 more.",
+   "So draw 7 counters: 5 on top, 2 below."
+  ],
+  "why": "There are 7 cars, so we draw 1 counter for each car.",
+  "say": [
+   "Fill the top row.",
+   "2 more below.",
+   "That is 7 counters."
+  ],
+  "answer": "Draw 7 counters: 5 on top, 2 below.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-7": {
+  "goal": "We decide: does the ten frame show 7?",
+  "steps": [
+   "Count the top row: 5.",
+   "Count on along the bottom row: 6, 7, 8.",
+   "Tiny says 7.",
+   "So circle False. The ten frame shows 8."
+  ],
+  "why": "5 on top and 3 below make 8, not 7.",
+  "say": [
+   "The top row is 5.",
+   "Count on: 6, 7, 8.",
+   "Circle False. It shows 8."
+  ],
+  "answer": "False. The ten frame shows 8."
+ },
+ "youdo-9": {
+  "goal": "We decide: is the ten frame full?",
+  "steps": [
+   "There are 10 cookies. 1 counter for each cookie.",
+   "The top row is full: 5.",
+   "Count on along the bottom row: 6, 7, 8, 9, 10.",
+   "So circle Yes. 10 counters fill the ten frame."
+  ],
+  "why": "A full ten frame holds 10.",
+  "say": [
+   "1 counter for each cookie.",
+   "A full frame is 10.",
+   "Circle Yes."
+  ],
+  "answer": "Yes. 10 counters fill the ten frame."
+ },
+ "pre-1": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "Touch each counter once.",
+   "Say 1 number for each: 1, 2, 3, 4, 5.",
+   "The top row is full. The bottom row is empty.",
+   "So there are 5 counters."
+  ],
+  "why": "The top row of a ten frame holds 5.",
+  "say": [
+   "Touch each counter once.",
+   "The top row is full.",
+   "There are 5 counters."
+  ],
+  "answer": "There are 5 counters."
+ },
+ "warm-3": {
+  "goal": "We find: 3 apples and 2 apples. How many in all?",
+  "steps": [
+   "Count the apples: 3.",
+   "Keep counting the 2 more: 4, 5.",
+   "So there are 5 apples in all."
+  ],
+  "why": "3 and 2 more make 5.",
+  "say": [
+   "In all means both parts.",
+   "3 and 2 make 5."
+  ],
+  "answer": "There are 5 apples in all."
+ }
+}

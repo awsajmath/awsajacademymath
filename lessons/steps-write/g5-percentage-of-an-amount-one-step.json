@@ -1,0 +1,286 @@
+{
+ "ido-0": {
+  "goal": "We find: 50% of 120.",
+  "steps": [
+   "Draw a bar for 120 in 2 equal parts. Each part is 50%.",
+   "Find 50%: 120 ÷ 2 = 60.",
+   "So 50% of 120 = 60."
+  ],
+  "why": "2 equal parts of 60 make 120.",
+  "say": [
+   "50% is 1 part.",
+   "120 ÷ 2 = 60.",
+   "50% of 120 is 60."
+  ],
+  "answer": "50% of 120 = 60."
+ },
+ "ido-1": {
+  "goal": "We find: 25% of 120.",
+  "steps": [
+   "Draw a bar for 120 in 4 equal parts. Each part is 25%.",
+   "Find 25%: 120 ÷ 4 = 30.",
+   "So 25% of 120 = 30."
+  ],
+  "why": "Half of 120 is 60, and half again is 30: 4 parts of 30 make 120.",
+  "say": [
+   "25% is 1 part.",
+   "120 ÷ 4 = 30.",
+   "25% of 120 is 30."
+  ],
+  "answer": "25% of 120 = 30."
+ },
+ "ido-2": {
+  "goal": "We find: 10% of 120, then 20%.",
+  "steps": [
+   "Draw a bar for 120 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 120 ÷ 10 = 12.",
+   "20% is 2 parts: 2 × 12 = 24.",
+   "So 10% of 120 = 12. 20% of 120 = 24."
+  ],
+  "why": "Each 10% part is 12, and 2 parts are 24.",
+  "say": [
+   "10% is 12.",
+   "20% is 2 parts.",
+   "20% is 24."
+  ],
+  "answer": "10% of 120 = 12. 20% of 120 = 24."
+ },
+ "wedo-0": {
+  "goal": "We find: 10% of QR 380.",
+  "steps": [
+   "Draw a bar for 380 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 380 ÷ 10 = 38.",
+   "So 10% of QR 380 = QR 38."
+  ],
+  "why": "10 equal parts of 38 make 380.",
+  "say": [
+   "10% is 1 part.",
+   "380 ÷ 10 = 38.",
+   "10% of 380 is 38."
+  ],
+  "answer": "10% of QR 380 = QR 38."
+ },
+ "wedo-1": {
+  "goal": "We find: 1% of 4,000.",
+  "steps": [
+   "1% is 1 of 100 equal parts.",
+   "Find 4,000 ÷ 100.",
+   "4,000 ÷ 100 = 40.",
+   "So 1% of 4,000 = 40."
+  ],
+  "why": "100 parts of 40 make 4,000.",
+  "say": [
+   "1% is 1 of 100 parts.",
+   "4,000 ÷ 100 = 40.",
+   "1% of 4,000 is 40."
+  ],
+  "answer": "1% of 4,000 = 40."
+ },
+ "wedo-2": {
+  "goal": "We decide: does Tiny find 50% by dividing by 50?",
+  "steps": [
+   "How many parts of 50% make 100%? 2.",
+   "That means 50% is 1 of 2 equal parts.",
+   "We divide by 2, not 50.",
+   "So circle False. To find 50%, I divide by 2."
+  ],
+  "why": "50% + 50% = 100%, so 50% is half: divide by 2.",
+  "say": [
+   "50% + 50% = 100%.",
+   "50% is half.",
+   "Divide by 2."
+  ],
+  "answer": "False. To find 50%, I divide by 2."
+ },
+ "wedo-3": {
+  "goal": "We decide: which finds 25% of 640.",
+  "steps": [
+   "How many parts of 25% make 100%? 4.",
+   "That means 25% is 1 of 4 equal parts: divide by 4.",
+   "a) ÷ 25, c) ÷ 2 and d) × 25 do not.",
+   "So circle b) 640 ÷ 4."
+  ],
+  "why": "4 groups of 25% make 100%, so 25% is a quarter: 640 ÷ 4 = 160.",
+  "say": [
+   "4 groups of 25% make 100%.",
+   "25% is 1 of 4 parts.",
+   "Divide by 4."
+  ],
+  "answer": "B) 640 ÷ 4 (= 160)."
+ },
+ "youdo-0": {
+  "goal": "We find: 50% of 624.",
+  "steps": [
+   "Draw a bar for 624 in 2 equal parts. Each part is 50%.",
+   "Find 50%: 624 ÷ 2 = 312.",
+   "So 50% of 624 = 312."
+  ],
+  "why": "2 equal parts of 312 make 624.",
+  "say": [
+   "50% is 1 part.",
+   "624 ÷ 2 = 312.",
+   "50% of 624 is 312."
+  ],
+  "answer": "50% of 624 = 312."
+ },
+ "youdo-1": {
+  "goal": "We find: 25% of 624.",
+  "steps": [
+   "Draw a bar for 624 in 4 equal parts. Each part is 25%.",
+   "Find 25%: 624 ÷ 4 = 156.",
+   "So 25% of 624 = 156."
+  ],
+  "why": "Half of 624 is 312, and half again is 156.",
+  "say": [
+   "25% is 1 part.",
+   "624 ÷ 4 = 156.",
+   "25% of 624 is 156."
+  ],
+  "answer": "25% of 624 = 156."
+ },
+ "youdo-2": {
+  "goal": "We find: 10% of 3,420.",
+  "steps": [
+   "Draw a bar for 3,420 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 3,420 ÷ 10 = 342.",
+   "So 10% of 3,420 = 342."
+  ],
+  "why": "÷ 10 moves each digit 1 place right: 3,420 becomes 342.",
+  "say": [
+   "10% is 1 part.",
+   "3,420 ÷ 10 = 342.",
+   "10% of 3,420 is 342."
+  ],
+  "answer": "10% of 3,420 = 342."
+ },
+ "youdo-3": {
+  "goal": "We find: 50% of 3,000, 1,500 and 500.",
+  "steps": [
+   "50% is half.",
+   "Half of 3,000 is 1,500.",
+   "Half of 1,500 is 750.",
+   "Half of 500 is 250.",
+   "So 1,500, 750 and 250."
+  ],
+  "why": "50% of a number is half of it.",
+  "say": [
+   "50% is half.",
+   "1,500, 750, 250."
+  ],
+  "answer": "50% of 3,000 = 1,500. 50% of 1,500 = 750. 50% of 500 = 250."
+ },
+ "youdo-6": {
+  "goal": "We find: how many books are left.",
+  "steps": [
+   "50% of 2,560: half is 1,280.",
+   "10% of 2,560: 2,560 ÷ 10 = 256.",
+   "Labelled: 1,280 + 256 = 1,536.",
+   "Left: 2,560 − 1,536 = 1,024.",
+   "So 50% = 1,280, 10% = 256. 1,024 books are left."
+  ],
+  "why": "60% are labelled, so 40% are left: 4 × 256 = 1,024.",
+  "say": [
+   "50% is 1,280.",
+   "10% is 256.",
+   "1,024 books are left."
+  ],
+  "answer": "50% of 2,560 = 1,280. 10% of 2,560 = 256. Left: 1,024 books."
+ },
+ "exit-0": {
+  "goal": "We find: 25% and 10% of 240.",
+  "steps": [
+   "25% is 1 of 4 equal parts. Find 25%: 240 ÷ 4 = 60.",
+   "10% is 1 of 10 equal parts. Find 10%: 240 ÷ 10 = 24.",
+   "So 25% of 240 = 60. 10% of 240 = 24."
+  ],
+  "why": "4 parts of 60 and 10 parts of 24 each make 240.",
+  "say": [
+   "25%: divide by 4.",
+   "10%: divide by 10.",
+   "60 and 24."
+  ],
+  "answer": "25% of 240 = 60. 10% of 240 = 24.",
+  "note": "Exit answer key is empty; 60 and 24 are worked out (the guide: ÷ 4, ÷ 10)."
+ },
+ "exit-1": {
+  "goal": "We find: 20% of 380.",
+  "steps": [
+   "Draw a bar for 380 in 10 equal parts. Each part is 10%.",
+   "Find 10%: 380 ÷ 10 = 38.",
+   "20% is 2 parts: 2 × 38 = 76.",
+   "So 10% = 38. 20% = 76."
+  ],
+  "why": "20% is double 10%: 38 + 38 = 76.",
+  "say": [
+   "10% is 38.",
+   "Double it.",
+   "20% is 76."
+  ],
+  "answer": "10% = 38. 20% = 76.",
+  "note": "Exit answer key is empty; 38 and 76 are worked out. The card asks for 10% first, so these steps use 10 parts; the L6 See it splits 380 into 5 parts."
+ },
+ "youdo-4": {
+  "goal": "We decide: which ones equal 10% of 250.",
+  "steps": [
+   "10% of 250: 250 ÷ 10 = 25.",
+   "250 ÷ 10 = 25. Yes.",
+   "250 ÷ 100 = 2.5. No.",
+   "25: yes. Half of 50 = 25: yes.",
+   "So circle 250 ÷ 10, 25 and half of 50."
+  ],
+  "why": "Each of the 3 cards makes 25, which is 10% of 250.",
+  "say": [
+   "10% of 250 is 25.",
+   "Three cards make 25.",
+   "250 ÷ 100 does not."
+  ],
+  "answer": "250 ÷ 10, 25 and half of 50."
+ },
+ "youdo-5": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "1% of 600: 600 ÷ 100 = 6. True.",
+   "25% of 80: 80 ÷ 4 = 20, not 4. False.",
+   "20% of 90: 10% is 9. 20% is 2 parts: 2 × 9 = 18. True.",
+   "So True, False, True."
+  ],
+  "why": "The answers are 6, 20 and 18.",
+  "say": [
+   "1% of 600 is 6.",
+   "25% of 80 is 20.",
+   "20% of 90 is 18."
+  ],
+  "answer": "True. False (25% of 80 = 20). True."
+ },
+ "youdo-7": {
+  "goal": "We find: why 20% of 150 is not 150 ÷ 20.",
+  "steps": [
+   "Find 10%: 150 ÷ 10 = 15.",
+   "20% is 2 parts: 2 × 15 = 30.",
+   "150 ÷ 20 = 7.5. That is only 5%.",
+   "So 10% = 15, 20% = 30. 20% is 2 parts of 10%."
+  ],
+  "why": "20% is 2 parts of 10%, so 20% of 150 is 2 × 15 = 30, not 150 ÷ 20.",
+  "say": [
+   "10% is 15.",
+   "20% is 2 groups of 10%.",
+   "20% is 30."
+  ],
+  "answer": "10% = 15, 20% = 30. 20% is 2 parts of 10%."
+ },
+ "warm-1": {
+  "goal": "We find: 4 L = ? mL.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "L to mL is big to small, so multiply.",
+   "So 4 L = 4 × 1,000 = 4,000 mL."
+  ],
+  "why": "Each L is 1,000 mL. Check: 4,000 ÷ 1,000 = 4.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "Big to small: multiply.",
+   "4 L = 4,000 mL."
+  ],
+  "answer": "4 L = 4,000 mL."
+ }
+}

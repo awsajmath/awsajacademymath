@@ -1,0 +1,50 @@
+{
+ "wedo-3": {
+  "goal": "We find: how much water Mona drinks.",
+  "steps": [
+   "Draw a bar for 750 ml in 5 equal parts.",
+   "Find 1 part: 750 ÷ 5 = 150.",
+   "2/5 is 2 parts: 2 × 150 = 300.",
+   "So Mona drinks 300 ml."
+  ],
+  "why": "1 part is 150, and 2/5 is 2 parts: 2 × 150 = 300.",
+  "say": [
+   "1 part: 750 ÷ 5 = 150.",
+   "2 parts: 2 × 150 = 300.",
+   "2/5 of 750 is 300."
+  ],
+  "answer": "Mona drinks 300 ml."
+ },
+ "youdo-2": {
+  "goal": "We find: 3/4 of 24.",
+  "steps": [
+   "Draw a bar for 24 in 4 equal parts.",
+   "Find 1 part: 24 ÷ 4 = 6.",
+   "3/4 is 3 parts: 3 × 6 = 18.",
+   "So 3/4 of 24 = 18."
+  ],
+  "why": "1 part is 6, and 3/4 is 3 parts: 3 × 6 = 18.",
+  "say": [
+   "1 part: 24 ÷ 4 = 6.",
+   "3 parts: 3 × 6 = 18.",
+   "3/4 of 24 is 18."
+  ],
+  "answer": "3/4 of 24 = 18."
+ },
+ "exit-1": {
+  "goal": "We find: 4/5 of 25.",
+  "steps": [
+   "Draw a bar for 25 in 5 equal parts.",
+   "Find 1 part: 25 ÷ 5 = 5.",
+   "4/5 is 4 parts: 4 × 5 = 20.",
+   "So 4/5 of 25 = 20."
+  ],
+  "why": "1 part is 5, and 4/5 is 4 parts: 4 × 5 = 20.",
+  "say": [
+   "1 part: 25 ÷ 5 = 5.",
+   "4 parts: 4 × 5 = 20.",
+   "4/5 of 25 is 20."
+  ],
+  "answer": "4/5 of 25 = 20."
+ }
+}

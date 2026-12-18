@@ -1,0 +1,51 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "9 + 6 = 15."
+ },
+ "warm-3": {
+  "goal": "We find: 60 − 20 = ?",
+  "steps": [
+   "60 is 6 tens. 20 is 2 tens.",
+   "Think 6 − 2 = 4.",
+   "4 tens is 40.",
+   "So 60 − 20 = 40."
+  ],
+  "why": "6 − 2 = 4, so 6 tens − 2 tens = 4 tens.",
+  "say": [
+   "60 is 6 tens.",
+   "20 is 2 tens.",
+   "6 − 2 = 4.",
+   "60 − 20 = 40."
+  ],
+  "answer": "60 − 20 = 40."
+ },
+ "pre-0": {
+  "goal": "We find: 8 − 7 = ?",
+  "steps": [
+   "Show 8 on the ten frame.",
+   "Take away 7.",
+   "Count what is left: 1.",
+   "So 8 − 7 = 1."
+  ],
+  "why": "8 take away 7 leaves 1. Check: 1 + 7 = 8.",
+  "say": [
+   "8 take away 7.",
+   "Count what is left.",
+   "8 − 7 = 1."
+  ],
+  "answer": "8 − 7 = 1."
+ }
+}

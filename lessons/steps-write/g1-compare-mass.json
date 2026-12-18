@@ -1,0 +1,309 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "9 + 6 = 15."
+ },
+ "pre-1": {
+  "goal": "We find: 5 + 3 = ?",
+  "steps": [
+   "Start at 5.",
+   "Count on 3: 6, 7, 8.",
+   "So 5 + 3 = 8."
+  ],
+  "why": "5 and 3 more make 8.",
+  "say": [
+   "Start at 5.",
+   "Count on 3.",
+   "5 + 3 = 8."
+  ],
+  "answer": "5 + 3 = 8."
+ },
+ "ido-0": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The melon side is down.",
+   "The apple side is up.",
+   "So circle the melon. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The melon is heavier."
+  ],
+  "answer": "The melon is heavier."
+ },
+ "ido-2": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "The cup balances 2 cubes.",
+   "The can balances 4 cubes.",
+   "4 is more than 2.",
+   "So circle the can. It is heavier."
+  ],
+  "why": "More cubes means heavier. Fewer cubes means lighter.",
+  "say": [
+   "More cubes means heavier.",
+   "The can is heavier."
+  ],
+  "answer": "The can is heavier."
+ },
+ "wedo-0": {
+  "goal": "We decide: is the pencil heavier or lighter than the apple?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The pencil side is up.",
+   "The apple side is down.",
+   "So circle lighter. The pencil is lighter than the apple."
+  ],
+  "why": "Down is heavier. Up is lighter.",
+  "say": [
+   "The lighter side goes up.",
+   "The pencil is lighter than the apple."
+  ],
+  "answer": "The pencil is lighter than the apple."
+ },
+ "wedo-3": {
+  "goal": "We decide: which is lighter?",
+  "steps": [
+   "The apple balances 3 cubes.",
+   "The ball balances 5 cubes.",
+   "3 is fewer than 5.",
+   "So circle the apple. It is lighter."
+  ],
+  "why": "More cubes means heavier. Fewer cubes means lighter.",
+  "say": [
+   "Fewer cubes means lighter.",
+   "The apple is lighter."
+  ],
+  "answer": "The apple is lighter."
+ },
+ "youdo-0": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The melon side is down.",
+   "The spoon side is up.",
+   "So circle the melon. It is heavier."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The melon is heavier."
+  ],
+  "answer": "The melon is heavier."
+ },
+ "youdo-3": {
+  "goal": "We decide: which words match the cup?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "Is a side down? No.",
+   "The scale is level.",
+   "So circle the same mass."
+  ],
+  "why": "Level means both sides have the same mass.",
+  "say": [
+   "Level means the same mass.",
+   "The cup is the same mass."
+  ],
+  "answer": "The cup is the same mass."
+ },
+ "youdo-1": {
+  "goal": "We decide: which is lighter?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The pencil side is up.",
+   "The book side is down.",
+   "So circle the pencil. It is lighter."
+  ],
+  "why": "The lighter side goes up.",
+  "say": [
+   "The lighter side goes up.",
+   "The pencil is lighter."
+  ],
+  "answer": "The pencil is lighter."
+ },
+ "youdo-4": {
+  "goal": "We decide: which is lighter?",
+  "steps": [
+   "The bag balances 6 cubes.",
+   "The cup balances 2 cubes.",
+   "2 is fewer than 6.",
+   "So circle the cup. It is lighter."
+  ],
+  "why": "More cubes means heavier. Fewer cubes means lighter.",
+  "say": [
+   "Fewer cubes means lighter.",
+   "The cup is lighter."
+  ],
+  "answer": "The cup is lighter."
+ },
+ "exit-1": {
+  "goal": "We decide: which is heavier?",
+  "steps": [
+   "The apple balances 3 cubes.",
+   "The melon balances 5 cubes.",
+   "5 is more than 3.",
+   "So circle the melon. It is heavier."
+  ],
+  "why": "More cubes means heavier. Fewer cubes means lighter.",
+  "say": [
+   "More cubes means heavier.",
+   "The melon is heavier."
+  ],
+  "answer": "The melon is heavier."
+ },
+ "ido-1": {
+  "goal": "We find: how many cubes balance the book.",
+  "steps": [
+   "Look at the scale. Is a side down? No.",
+   "The scale is level: the same mass.",
+   "Touch and count the cubes.",
+   "So the book balances 5 cubes."
+  ],
+  "why": "Level means the same mass, so the book has the mass of 5 cubes.",
+  "say": [
+   "Level means the same mass.",
+   "The book balances 5 cubes."
+  ],
+  "answer": "The book balances 5 cubes.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-1": {
+  "goal": "We find: how many cubes balance the cup.",
+  "steps": [
+   "Look at the scale. Is a side down? No.",
+   "The scale is level: the same mass.",
+   "Touch and count the cubes.",
+   "So the cup balances 4 cubes."
+  ],
+  "why": "Level means the same mass, so the cup has the mass of 4 cubes.",
+  "say": [
+   "Level means the same mass.",
+   "The cup balances 4 cubes."
+  ],
+  "answer": "The cup balances 4 cubes.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "wedo-2": {
+  "goal": "We decide: is the can heavier than 3 cubes?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The cubes side is down.",
+   "The can side is up.",
+   "So circle False. The can is lighter than 3 cubes."
+  ],
+  "why": "The heavier side goes down. The cubes went down.",
+  "say": [
+   "The heavier side goes down.",
+   "The can is lighter."
+  ],
+  "answer": "False. The can is lighter than 3 cubes."
+ },
+ "youdo-6": {
+  "goal": "We find: the heavier one, and how many more cubes.",
+  "steps": [
+   "The bag balances 7 cubes.",
+   "The book balances 4 cubes.",
+   "7 is more than 4.",
+   "Find the difference: 7 − 4 = 3.",
+   "So 1: circle the bag. 2: it is 3 more cubes."
+  ],
+  "why": "More cubes means heavier. The difference is 7 − 4 = 3.",
+  "say": [
+   "More cubes means heavier.",
+   "The bag is heavier, by 3 cubes."
+  ],
+  "answer": "The bag is heavier, by 3 cubes."
+ },
+ "exit-0": {
+  "goal": "We decide: which is heavier, and why?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The ball side is down.",
+   "The apple side is up.",
+   "So circle the ball. I know because its side is down."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The heavier side goes down.",
+   "The ball side is down."
+  ],
+  "answer": "The ball is heavier, because its side is down.",
+  "note": "Empty Exit key; the answer is from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: how many cubes balance the car.",
+  "steps": [
+   "Look at the scale. Is a side down? No.",
+   "The scale is level: the same mass.",
+   "Touch and count the cubes.",
+   "So the car balances 6 cubes."
+  ],
+  "why": "Level means the same mass, so the car has the mass of 6 cubes.",
+  "say": [
+   "Level means the same mass.",
+   "The car balances 6 cubes."
+  ],
+  "answer": "The car balances 6 cubes.",
+  "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "youdo-5": {
+  "goal": "We decide: which sentences are true?",
+  "steps": [
+   "Look at the scale. The bottle side is down. The pencil side is up.",
+   "The bottle is heavier: true.",
+   "The pencil is lighter: true.",
+   "The pencil is heavier: false.",
+   "So circle The bottle is heavier. and The pencil is lighter."
+  ],
+  "why": "Heavier goes down. Lighter goes up.",
+  "say": [
+   "Heavier goes down.",
+   "Lighter goes up."
+  ],
+  "answer": "The bottle is heavier. The pencil is lighter."
+ },
+ "youdo-7": {
+  "goal": "We decide: is Tiny right that the ball is heavier?",
+  "steps": [
+   "Look at the scale. Down is heavier. Up is lighter.",
+   "The ball side is up, so the ball is lighter.",
+   "The book side is down.",
+   "So circle No. The book is heavier, because its side is down."
+  ],
+  "why": "Up means lighter. The ball is up, so the book is heavier.",
+  "say": [
+   "Heavier goes down.",
+   "Lighter goes up."
+  ],
+  "answer": "No. The book side is down, so the book is heavier."
+ },
+ "warm-1": {
+  "goal": "We find: 2 tens and 5 ones = ?",
+  "steps": [
+   "Count the tens in 10s: 10, 20.",
+   "Count on 5 ones from 20.",
+   "So 2 tens is 20. 5 more ones: 25."
+  ],
+  "why": "2 tens is 20. 5 more ones make 25.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "2 tens and 5 ones is 25."
+  ],
+  "answer": "2 tens and 5 ones is 25."
+ }
+}

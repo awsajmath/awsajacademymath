@@ -1,0 +1,36 @@
+{
+ "pre-0": {
+  "goal": "We find: 34 × 10.",
+  "steps": [
+   "Write 34 in a place value chart: 3 tens and 4 ones.",
+   "× 10: every digit moves 1 place to the left.",
+   "3 tens become 3 hundreds. 4 ones become 4 tens.",
+   "Write 0 in the empty ones place.",
+   "So 34 × 10 = 340."
+  ],
+  "why": "Every digit moves 1 place left, so the number is 10 times bigger. Check: 340 ÷ 10 = 34.",
+  "say": [
+   "× 10: 1 place left.",
+   "Write 0 in the ones.",
+   "34 × 10 = 340."
+  ],
+  "answer": "34 × 10 = 340."
+ },
+ "pre-1": {
+  "goal": "We find: 6 × 100.",
+  "steps": [
+   "Write 6 in a place value chart: 6 ones.",
+   "× 100: every digit moves 2 places to the left.",
+   "6 ones become 6 hundreds.",
+   "Write 0 in each empty place up to the ones.",
+   "So 6 × 100 = 600."
+  ],
+  "why": "Every digit moves 2 places left, so the number is 100 times bigger. Check: 600 ÷ 100 = 6.",
+  "say": [
+   "× 100: 2 places left.",
+   "Write 0 in the ones.",
+   "6 × 100 = 600."
+  ],
+  "answer": "6 × 100 = 600."
+ }
+}

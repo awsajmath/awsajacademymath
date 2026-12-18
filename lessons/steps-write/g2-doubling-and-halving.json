@@ -1,0 +1,80 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 + 6 = ?",
+  "steps": [
+   "Start at 9.",
+   "9 and 1 make 10. 6 is 1 and 5.",
+   "10 and 5 more is 15.",
+   "So 9 + 6 = 15."
+  ],
+  "why": "We made 10 first. 10 and 5 make 15.",
+  "say": [
+   "9 and 1 make 10.",
+   "6 is 1 and 5.",
+   "10 and 5 is 15."
+  ],
+  "answer": "9 + 6 = 15."
+ },
+ "pre-1": {
+  "goal": "We find: 6 + 6 = ?",
+  "steps": [
+   "Start at 6.",
+   "6 and 4 make 10. 6 is 4 and 2.",
+   "10 and 2 more is 12.",
+   "So 6 + 6 = 12."
+  ],
+  "why": "6 + 6 is a double. We made 10 first. 10 and 2 make 12.",
+  "say": [
+   "6 and 4 make 10.",
+   "6 is 4 and 2.",
+   "10 and 2 is 12."
+  ],
+  "answer": "6 + 6 = 12."
+ },
+ "youdo-2": {
+  "goal": "We find: half of 6.",
+  "steps": [
+   "Draw a bar for 6 in 2 equal parts.",
+   "Half is 1 part. Find 6 ÷ 2 = 3.",
+   "So half of 6 = 3. Draw 3 counters in each box."
+  ],
+  "why": "2 equal parts of 3 make 6.",
+  "say": [
+   "Half is 1 part.",
+   "6 ÷ 2 = 3.",
+   "Half of 6 is 3."
+  ],
+  "answer": "Half of 6 = 3."
+ },
+ "warm-2": {
+  "goal": "We find: the total of 10 dh, 10 dh, 5 dh and 1 dh.",
+  "steps": [
+   "Start with the biggest coin: 10 dh.",
+   "Count on: 20, 25, 26 dh.",
+   "So the total is 26 dirhams."
+  ],
+  "why": "10 + 10 + 5 + 1 = 26 dirhams.",
+  "say": [
+   "Biggest first.",
+   "Count on: 10, 20, 25, 26.",
+   "It is 26 dirhams."
+  ],
+  "answer": "The total is 26 dirhams."
+ },
+ "warm-1": {
+  "goal": "We find: the number the tens and ones show.",
+  "steps": [
+   "Count the tens in 10s: 10, 20, 30, 40, 50.",
+   "Count on the cubes from 50.",
+   "So 5 tens is 50. 6 more ones: 56."
+  ],
+  "why": "5 tens is 50. 6 more ones make 56.",
+  "say": [
+   "Count the tens in 10s.",
+   "Then count on the ones.",
+   "5 tens and 6 ones is 56."
+  ],
+  "answer": "5 tens and 6 ones is 56.",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ }
+}

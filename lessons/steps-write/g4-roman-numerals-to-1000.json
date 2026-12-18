@@ -1,0 +1,17 @@
+{
+ "warm-1": {
+  "goal": "We find: 2 feet = ? inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "Feet to inches is big to small, so multiply.",
+   "So 2 feet = 2 × 12 = 24 inches."
+  ],
+  "why": "Each foot is 12 inches. Check: 24 ÷ 12 = 2.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Big to small: multiply.",
+   "2 feet = 24 inches."
+  ],
+  "answer": "2 feet = 24 inches."
+ }
+}
