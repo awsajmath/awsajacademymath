@@ -14,5 +14,20 @@
    "6 straight sides."
   ],
   "answer": "A hexagon has 6 sides."
+ },
+ "exit-0": {
+  "goal": "We find: 1 centimeter = ? millimeters.",
+  "steps": [
+   "Look at 1 cm on a ruler.",
+   "Count the small spaces in 1 cm.",
+   "So 1 centimeter = 10 millimeters."
+  ],
+  "why": "Each cm is split into 10 equal mm.",
+  "say": [
+   "How many millimeters in 1 centimeter?",
+   "1 centimeter = 10 millimeters."
+  ],
+  "answer": "1 centimeter = 10 millimeters.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
  }
 }

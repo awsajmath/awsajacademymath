@@ -1,0 +1,339 @@
+{
+ "warm-1": {
+  "goal": "We find: 10 miles ≈ ? km.",
+  "steps": [
+   "Use the fact: 5 miles ≈ 8 km.",
+   "10 miles is 2 times 5 miles.",
+   "Do the same to 8 km.",
+   "So 10 miles ≈ 8 × 2 = 16 km."
+  ],
+  "why": "Both sides change by the same factor: × 2.",
+  "say": [
+   "5 miles ≈ 8 km.",
+   "Do the same to both.",
+   "10 miles ≈ 16 km."
+  ],
+  "answer": "10 miles ≈ 16 km."
+ },
+ "warm-3": {
+  "goal": "We find: 1 m = ? cm.",
+  "steps": [
+   "Look at a meter stick.",
+   "Count the cm marks in 10s to the end.",
+   "So 1 m = 100 cm."
+  ],
+  "why": "Centi means one hundredth: 100 cm make 1 m.",
+  "say": [
+   "How many cm in 1 m?",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m = 100 cm."
+ },
+ "ido-1": {
+  "goal": "We find: 10 feet = ? inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "Each row adds 12 inches. Do the same to both sides.",
+   "So 10 feet = 10 × 12 = 120 inches."
+  ],
+  "why": "Each foot is 12 inches. Check: 120 ÷ 12 = 10.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Big to small: multiply.",
+   "10 feet = 120 inches."
+  ],
+  "answer": "10 feet = 120 inches."
+ },
+ "wedo-0": {
+  "goal": "We find: 40 pints = ? gallons.",
+  "steps": [
+   "8 pints = 1 gallon.",
+   "How many groups of 8 pints are in 40 pints?",
+   "Pints to gallons is small to big, so divide.",
+   "So 40 pints = 40 ÷ 8 = 5 gallons."
+  ],
+  "why": "5 groups of 8 pints make 40 pints. Check: 5 × 8 = 40.",
+  "say": [
+   "8 pints = 1 gallon.",
+   "Small to big: divide.",
+   "40 pints = 5 gallons."
+  ],
+  "answer": "40 pints = 5 gallons."
+ },
+ "wedo-1": {
+  "goal": "We find: 5 feet = ? inches and 5 feet 8 inches = ? inches.",
+  "steps": [
+   "5 feet: 1 foot = 12 inches. 5 × 12 = 60.",
+   "5 feet 8 inches: 60 + 8 = 68.",
+   "So 5 feet = 60 inches and 5 feet 8 inches = 68 inches."
+  ],
+  "why": "Each foot is 12 inches. 5 feet is 60 inches, and 8 inches more makes 68 inches.",
+  "say": [
+   "1 foot = 12 inches.",
+   "5 feet = 60 inches."
+  ],
+  "answer": "5 feet = 60 inches and 5 feet 8 inches = 68 inches."
+ },
+ "youdo-0": {
+  "goal": "We find: 1 foot = ? inches.",
+  "steps": [
+   "Look at a foot ruler.",
+   "Count the inch marks from 0 to the end.",
+   "So 1 foot = 12 inches."
+  ],
+  "why": "12 inches make 1 foot.",
+  "say": [
+   "How many inches in 1 foot?",
+   "1 foot = 12 inches."
+  ],
+  "answer": "1 foot = 12 inches."
+ },
+ "youdo-1": {
+  "goal": "We find: 1 pound = ? ounces.",
+  "steps": [
+   "Look at the pound bar. Its parts are ounces.",
+   "Count the ounce parts in 2s.",
+   "So 1 pound = 16 ounces."
+  ],
+  "why": "16 ounces make 1 pound.",
+  "say": [
+   "How many ounces in 1 pound?",
+   "1 pound = 16 ounces."
+  ],
+  "answer": "1 pound = 16 ounces."
+ },
+ "youdo-2": {
+  "goal": "We find: 3 gallons = ? pints.",
+  "steps": [
+   "1 gallon = 8 pints.",
+   "Gallons to pints is big to small, so multiply.",
+   "So 3 gallons = 3 × 8 = 24 pints."
+  ],
+  "why": "Each gallon is 8 pints. Check: 24 ÷ 8 = 3.",
+  "say": [
+   "1 gallon = 8 pints.",
+   "Big to small: multiply.",
+   "3 gallons = 24 pints."
+  ],
+  "answer": "3 gallons = 24 pints."
+ },
+ "youdo-3": {
+  "goal": "We find: 48 pints = ? gallons.",
+  "steps": [
+   "8 pints = 1 gallon.",
+   "How many groups of 8 pints are in 48 pints?",
+   "Pints to gallons is small to big, so divide.",
+   "So 48 pints = 48 ÷ 8 = 6 gallons."
+  ],
+  "why": "6 groups of 8 pints make 48 pints. Check: 6 × 8 = 48.",
+  "say": [
+   "8 pints = 1 gallon.",
+   "Small to big: divide.",
+   "48 pints = 6 gallons."
+  ],
+  "answer": "48 pints = 6 gallons."
+ },
+ "exit-0": {
+  "goal": "We find: 7 feet = ? inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "Feet to inches is big to small, so multiply.",
+   "So 7 feet = 7 × 12 = 84 inches."
+  ],
+  "why": "Each foot is 12 inches. Check: 84 ÷ 12 = 7.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Big to small: multiply.",
+   "7 feet = 84 inches."
+  ],
+  "answer": "7 feet = 84 inches.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 160 ounces = ? pounds.",
+  "steps": [
+   "16 ounces = 1 pound.",
+   "How many groups of 16 ounces are in 160 ounces?",
+   "Ounces to pounds is small to big, so divide.",
+   "So 160 ounces = 160 ÷ 16 = 10 pounds."
+  ],
+  "why": "10 groups of 16 ounces make 160 ounces. Check: 10 × 16 = 160.",
+  "say": [
+   "16 ounces = 1 pound.",
+   "Small to big: divide.",
+   "160 ounces = 10 pounds."
+  ],
+  "answer": "160 ounces = 10 pounds.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-6": {
+  "goal": "We find: 7 pounds = ? ounces.",
+  "steps": [
+   "1 pound = 16 ounces.",
+   "Pounds to ounces is big to small, so multiply.",
+   "So 7 pounds = 7 × 16 = 112 ounces."
+  ],
+  "why": "Each pound is 16 ounces. Check: 112 ÷ 16 = 7.",
+  "say": [
+   "1 pound = 16 ounces.",
+   "Big to small: multiply.",
+   "7 pounds = 112 ounces."
+  ],
+  "answer": "7 pounds = 112 ounces."
+ },
+ "ido-0": {
+  "goal": "We decide: which units are imperial.",
+  "steps": [
+   "Metric units go in 10s, 100s and 1,000s: gram, liter, kilometer.",
+   "Read each unit. Find the ones that are not metric.",
+   "So circle pound, ounce and inch."
+  ],
+  "why": "Gram, liter and kilometer are metric. Pound, ounce and inch are imperial.",
+  "say": [
+   "Metric: gram, liter, kilometer.",
+   "Imperial: pound, ounce, inch.",
+   "Circle the imperial units."
+  ],
+  "answer": "Circle pound, ounce and inch."
+ },
+ "ido-2": {
+  "goal": "We find: 240 ounces in pounds.",
+  "steps": [
+   "16 ounces = 1 pound. Use the table.",
+   "160 ounces is 10 pounds. 80 ounces is 5 pounds.",
+   "160 + 80 = 240, so add the pounds.",
+   "So 240 ounces = 10 + 5 = 15 pounds."
+  ],
+  "why": "15 × 16 = 240. Check: 240 ÷ 16 = 15.",
+  "say": [
+   "16 ounces = 1 pound.",
+   "160 + 80 = 240.",
+   "240 ounces = 15 pounds."
+  ],
+  "answer": "240 ounces = 10 + 5 = 15 pounds."
+ },
+ "wedo-2": {
+  "goal": "We decide: <, > or = for 14 pounds and 96 ounces.",
+  "steps": [
+   "16 ounces = 1 pound. Small to big: divide.",
+   "96 ounces = 96 ÷ 16 = 6 pounds.",
+   "Compare 14 pounds and 6 pounds.",
+   "So 14 pounds > 96 ounces. Write >."
+  ],
+  "why": "14 is more than 6.",
+  "say": [
+   "Same unit first.",
+   "96 ounces = 6 pounds.",
+   "Write >."
+  ],
+  "answer": "14 pounds > 96 ounces. Write >."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 1 inch exactly 2.5 cm?",
+  "steps": [
+   "The fact is 1 inch ≈ 2.5 cm.",
+   "≈ means about, not exactly.",
+   "So circle False. I know because 1 inch ≈ 2.5 cm, about."
+  ],
+  "why": "1 inch is a little more than 2.5 cm, so 2.5 cm is about.",
+  "say": [
+   "The fact uses ≈.",
+   "≈ means about.",
+   "Circle False."
+  ],
+  "answer": "False. 1 inch ≈ 2.5 cm (about, not exactly)."
+ },
+ "youdo-4": {
+  "goal": "We find: 20 feet in inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "Feet to inches is big to small, so multiply.",
+   "So 20 feet = 20 × 12 = 240 inches."
+  ],
+  "why": "Each foot is 12 inches. Check: 240 ÷ 12 = 20.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Big to small: multiply.",
+   "20 feet = 240 inches."
+  ],
+  "answer": "20 feet = 20 × 12 = 240 inches."
+ },
+ "youdo-5": {
+  "goal": "We decide: <, > or = for 26 gallons and 200 pints.",
+  "steps": [
+   "1 gallon = 8 pints. Big to small: multiply.",
+   "26 gallons = 26 × 8 = 208 pints.",
+   "Compare 208 pints and 200 pints.",
+   "So 26 gallons > 200 pints. Write >."
+  ],
+  "why": "208 is more than 200.",
+  "say": [
+   "Same unit first.",
+   "26 gallons = 208 pints.",
+   "Write >."
+  ],
+  "answer": "26 gallons > 200 pints. Write >."
+ },
+ "youdo-8": {
+  "goal": "We find: the gallons in the tank, then the pints.",
+  "steps": [
+   "One quarter of 16 gallons: 16 ÷ 4 = 4 gallons.",
+   "1 gallon = 8 pints. Big to small: multiply.",
+   "So 4 gallons = 4 × 8 = 32 pints."
+  ],
+  "why": "A quarter of 16 is 4, and 4 groups of 8 pints make 32 pints.",
+  "say": [
+   "A quarter of 16 is 4.",
+   "Multiply by 8.",
+   "4 gallons = 32 pints."
+  ],
+  "answer": "4 gallons = 4 × 8 = 32 pints."
+ },
+ "youdo-7": {
+  "goal": "We decide: <, > or = for 3 feet and 40 inches.",
+  "steps": [
+   "Use the same unit: 1 foot = 12 inches.",
+   "3 feet = 3 × 12 = 36 inches.",
+   "Compare 36 inches and 40 inches.",
+   "So 3 feet < 40 inches. Write <."
+  ],
+  "why": "36 is less than 40.",
+  "say": [
+   "Same unit first.",
+   "3 feet = 36 inches.",
+   "Write <."
+  ],
+  "answer": "3 feet < 40 inches. Write <."
+ },
+ "youdo-9": {
+  "goal": "We find: Sara's height in inches, then about how many cm.",
+  "steps": [
+   "1 foot = 12 inches. 5 × 12 = 60 inches.",
+   "Add the 2 inches: 60 + 2 = 62 inches.",
+   "1 inch ≈ 2.5 cm. 60 × 2.5 = 150. 2 × 2.5 = 5.",
+   "So 62 inches ≈ 150 + 5 = 155 cm."
+  ],
+  "why": "Feet to inches is exact. Inches to cm is about: 62 × 2.5 = 155.",
+  "say": [
+   "5 feet 2 inches = 62 inches.",
+   "Each inch is about 2.5 cm.",
+   "About 155 cm."
+  ],
+  "answer": "Sara is 62 inches tall. That is about 155 cm."
+ },
+ "youdo-10": {
+  "goal": "We find: 2 pounds 4 ounces in ounces.",
+  "steps": [
+   "Split it: 2 pounds and 4 ounces.",
+   "1 pound = 16 ounces, so 2 pounds = 32 ounces.",
+   "So 2 pounds 4 ounces = 32 + 4 = 36 ounces."
+  ],
+  "why": "2 pounds is 32 ounces, and 4 ounces more makes 36 ounces.",
+  "say": [
+   "Split it.",
+   "2 pounds = 32 ounces.",
+   "Join: 36 ounces."
+  ],
+  "answer": "2 pounds 4 ounces = 32 + 4 = 36 ounces."
+ }
+}

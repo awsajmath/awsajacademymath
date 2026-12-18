@@ -13,5 +13,20 @@
    "1 half of 30 is 15."
   ],
   "answer": "1 half of 30 = 15."
+ },
+ "warm-2": {
+  "goal": "We find: 2 kg 500 g = ? g.",
+  "steps": [
+   "Split it: 2 kg and 500 g.",
+   "1 kg = 1,000 g, so 2 kg = 2,000 g.",
+   "So 2 kg 500 g = 2,000 + 500 = 2,500 g."
+  ],
+  "why": "2 kg is 2,000 g, and 500 g more makes 2,500 g.",
+  "say": [
+   "Split it.",
+   "2 kg = 2,000 g.",
+   "Join: 2,500 g."
+  ],
+  "answer": "2 kg 500 g = 2,500 g."
  }
 }

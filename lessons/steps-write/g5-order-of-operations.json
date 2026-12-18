@@ -16,5 +16,20 @@
    "Circle 3 and 6."
   ],
   "answer": "3 and 6 are factors of 12."
+ },
+ "warm-3": {
+  "goal": "We find: 2 km 80 m = ? m.",
+  "steps": [
+   "Split it: 2 km and 80 m.",
+   "1 km = 1,000 m, so 2 km = 2,000 m.",
+   "So 2 km 80 m = 2,000 + 80 = 2,080 m."
+  ],
+  "why": "2 km is 2,000 m, and 80 m more makes 2,080 m.",
+  "say": [
+   "Split it.",
+   "2 km = 2,000 m.",
+   "Join: 2,080 m."
+  ],
+  "answer": "2 km 80 m = 2,080 m."
  }
 }

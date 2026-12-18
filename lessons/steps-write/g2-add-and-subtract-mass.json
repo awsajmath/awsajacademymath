@@ -47,5 +47,19 @@
    "1 hour is 60 minutes."
   ],
   "answer": "1 hour = 60 minutes."
+ },
+ "pre-2": {
+  "goal": "We find: 1 kg = ? g.",
+  "steps": [
+   "Think of 1 kg as 10 equal parts of 100 g.",
+   "Count the parts in 100s.",
+   "So 1 kg = 1,000 g."
+  ],
+  "why": "Kilo means 1,000, so 1 kg = 1,000 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Kilo means 1,000."
+  ],
+  "answer": "1 kg = 1,000 g."
  }
 }

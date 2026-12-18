@@ -267,5 +267,20 @@
    "20% is 30."
   ],
   "answer": "10% = 15, 20% = 30. 20% is 2 parts of 10%."
+ },
+ "warm-1": {
+  "goal": "We find: 4 L = ? mL.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "L to mL is big to small, so multiply.",
+   "So 4 L = 4 × 1,000 = 4,000 mL."
+  ],
+  "why": "Each L is 1,000 mL. Check: 4,000 ÷ 1,000 = 4.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "Big to small: multiply.",
+   "4 L = 4,000 mL."
+  ],
+  "answer": "4 L = 4,000 mL."
  }
 }

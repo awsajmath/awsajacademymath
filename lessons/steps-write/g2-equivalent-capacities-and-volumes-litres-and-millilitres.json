@@ -31,5 +31,289 @@
    "100 − 30 = 70."
   ],
   "answer": "100 − 30 = 70."
+ },
+ "pre-1": {
+  "goal": "We find: 1 liter = ? milliliters.",
+  "steps": [
+   "Think of 1 L as 10 equal parts of 100 mL.",
+   "Count the parts in 100s.",
+   "So 1 liter = 1,000 milliliters."
+  ],
+  "why": "Milli means one thousandth: 1,000 mL fill 1 L.",
+  "say": [
+   "How many milliliters in 1 liter?",
+   "1 liter = 1,000 milliliters."
+  ],
+  "answer": "1 liter = 1,000 milliliters."
+ },
+ "ido-1": {
+  "goal": "We find: 750 mL + ? mL = 1 L.",
+  "steps": [
+   "1 L = 1,000 mL. That is the whole.",
+   "Jump from 750 to 800: 50.",
+   "Jump from 800 to 1,000: 200.",
+   "So 750 mL + 250 mL = 1 L."
+  ],
+  "why": "50 + 200 = 250, and 750 + 250 = 1,000.",
+  "say": [
+   "The whole is 1,000 mL.",
+   "Count on from 750.",
+   "The missing part is 250 mL."
+  ],
+  "answer": "750 mL + 250 mL = 1 L."
+ },
+ "wedo-1": {
+  "goal": "We find: 1/4 L = ? mL.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "Split 1,000 mL into 4 equal parts.",
+   "So 1/4 L = 1,000 ÷ 4 = 250 mL."
+  ],
+  "why": "4 equal parts of 250 mL make 1,000 mL.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "4 equal parts.",
+   "1/4 L = 250 mL."
+  ],
+  "answer": "1/4 L = 250 mL."
+ },
+ "youdo-0": {
+  "goal": "We find: 500 mL + ? mL = 1 L.",
+  "steps": [
+   "1 L = 1,000 mL. That is the whole.",
+   "Count on from 500 to 1,000 in 100s.",
+   "So 500 mL + 500 mL = 1 L."
+  ],
+  "why": "500 + 500 = 1,000.",
+  "say": [
+   "The whole is 1,000 mL.",
+   "Count on from 500.",
+   "The missing part is 500 mL."
+  ],
+  "answer": "500 mL + 500 mL = 1 L."
+ },
+ "youdo-3": {
+  "goal": "We find: 600 mL + ? mL = 1 L.",
+  "steps": [
+   "1 L = 1,000 mL. That is the whole.",
+   "Count on from 600 to 1,000 in 100s.",
+   "So 600 mL + 400 mL = 1 L."
+  ],
+  "why": "600 + 400 = 1,000.",
+  "say": [
+   "The whole is 1,000 mL.",
+   "Count on from 600.",
+   "The missing part is 400 mL."
+  ],
+  "answer": "600 mL + 400 mL = 1 L."
+ },
+ "youdo-1": {
+  "goal": "We find: 1/2 L = ? mL.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "Split 1,000 mL into 2 equal parts.",
+   "So 1/2 L = 1,000 ÷ 2 = 500 mL."
+  ],
+  "why": "2 equal parts of 500 mL make 1,000 mL.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "2 equal parts.",
+   "1/2 L = 500 mL."
+  ],
+  "answer": "1/2 L = 500 mL."
+ },
+ "ido-0": {
+  "goal": "We find: 5 × 200 mL = ? mL.",
+  "steps": [
+   "5 × 200 mL is 5 bottles of 200 mL.",
+   "Count in 200s, 1 for each bottle.",
+   "So 5 × 200 mL = 1,000 mL."
+  ],
+  "why": "5 jumps of 200 land on 1,000. That is 1 L.",
+  "say": [
+   "5 bottles of 200 mL.",
+   "Count in 200s.",
+   "It is 1,000 mL."
+  ],
+  "answer": "5 × 200 mL = 1,000 mL."
+ },
+ "ido-2": {
+  "goal": "We find: 300 + ? = 1,000.",
+  "steps": [
+   "Use the bond: 30 + 70 = 100.",
+   "Make each number 10 times bigger: 300 and 1,000.",
+   "So 300 + 700 = 1,000."
+  ],
+  "why": "3 + 7 = 10, so 300 + 700 = 1,000.",
+  "say": [
+   "30 + 70 = 100.",
+   "10 times bigger.",
+   "300 + 700 = 1,000."
+  ],
+  "answer": "300 + 700 = 1,000."
+ },
+ "wedo-0": {
+  "goal": "We find: how many more mL make 1 L.",
+  "steps": [
+   "Read the jug: 350 mL.",
+   "1 L = 1,000 mL. Count on from 350.",
+   "Jump 50 to 400. Jump 600 to 1,000.",
+   "So 650 mL more make 1 L."
+  ],
+  "why": "350 + 650 = 1,000 mL, and 1,000 mL = 1 L.",
+  "say": [
+   "The jug has 350 mL.",
+   "Count on to 1,000.",
+   "650 mL more."
+  ],
+  "answer": "650 mL more make 1 L.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "wedo-2": {
+  "goal": "We decide: which make 1 L?",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "a) 500 + 500 = 1,000. Yes.",
+   "b) 600 + 300 = 900. No.",
+   "c) 200 + 800 = 1,000. Yes. d) 450 + 450 = 900. No.",
+   "So circle a) and c)."
+  ],
+  "why": "Only a) and c) make 1,000 mL, and 1,000 mL = 1 L.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "Add each pair.",
+   "Circle a) and c)."
+  ],
+  "answer": "Circle a) and c). They make 1,000 mL."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 100 mL = 1 L true?",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "100 mL is much less than 1,000 mL.",
+   "So circle False. 1 L = 1,000 mL."
+  ],
+  "why": "1,000 mL fill 1 L. 100 mL is only part of it.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "100 mL is not 1 L.",
+   "Circle False."
+  ],
+  "answer": "Circle False. 1 L = 1,000 mL."
+ },
+ "youdo-6": {
+  "goal": "We find: how much water is left.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "Sara pours out 200 + 300 = 500 mL.",
+   "Take it away: 1,000 − 500.",
+   "So 500 mL of water is left."
+  ],
+  "why": "1,000 − 500 = 500 mL. Check: 500 + 500 = 1,000.",
+  "say": [
+   "1 L is 1,000 mL.",
+   "Take away 500 mL.",
+   "500 mL is left."
+  ],
+  "answer": "500 mL of water is left."
+ },
+ "exit-0": {
+  "goal": "We find: how many more mL make 1 L.",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "Count on from 350. Jump 50 to 400.",
+   "Jump 600 from 400 to 1,000.",
+   "So 650 mL more make 1 L."
+  ],
+  "why": "50 + 600 = 650, and 350 + 650 = 1,000.",
+  "say": [
+   "The bottle has 350 mL.",
+   "Count on to 1,000.",
+   "650 mL more."
+  ],
+  "answer": "650 mL more make 1 L.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We decide: which make 1 L?",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "a) 300 + 700 = 1,000. Yes.",
+   "b) 550 + 550 = 1,100. No.",
+   "c) 100 + 900 = 1,000. Yes.",
+   "So circle a) and c)."
+  ],
+  "why": "Only a) and c) make 1,000 mL.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "Add each pair.",
+   "Circle a) and c)."
+  ],
+  "answer": "Circle a) and c). They make 1,000 mL.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 2 × 500 mL = ? mL.",
+  "steps": [
+   "2 × 500 mL is 2 groups of 500 mL.",
+   "Add them: 500 + 500.",
+   "So 2 × 500 mL = 1,000 mL."
+  ],
+  "why": "500 + 500 = 1,000 mL. That is 1 L.",
+  "say": [
+   "2 groups of 500.",
+   "500 + 500.",
+   "It is 1,000 mL."
+  ],
+  "answer": "2 × 500 mL = 1,000 mL."
+ },
+ "youdo-4": {
+  "goal": "We find: how many more mL make 1 L.",
+  "steps": [
+   "Read the jug: 450 mL.",
+   "1 L = 1,000 mL. Jump 50 from 450 to 500.",
+   "Jump 500 from 500 to 1,000.",
+   "So 550 mL more make 1 L."
+  ],
+  "why": "50 + 500 = 550, and 450 + 550 = 1,000.",
+  "say": [
+   "The jug has 450 mL.",
+   "Count on to 1,000.",
+   "550 mL more."
+  ],
+  "answer": "550 mL more make 1 L.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "youdo-5": {
+  "goal": "We decide: which make 1 L?",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "a) 250 + 750 = 1,000. Yes.",
+   "b) 400 + 500 = 900. No.",
+   "c) 800 + 200 = 1,000. Yes. d) 1,000 mL. Yes.",
+   "So circle a), c) and d)."
+  ],
+  "why": "a), c) and d) each make 1,000 mL.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "Check each one.",
+   "Circle a), c) and d)."
+  ],
+  "answer": "Circle a), c) and d). They make 1,000 mL."
+ },
+ "youdo-7": {
+  "goal": "We decide: is 1/4 L the same as 250 mL?",
+  "steps": [
+   "1 L = 1,000 mL.",
+   "1/4 L is 1 of 4 equal parts: 1,000 ÷ 4.",
+   "So circle True. 1,000 ÷ 4 = 250."
+  ],
+  "why": "4 equal parts of 250 mL make 1,000 mL, and 1,000 mL = 1 L.",
+  "say": [
+   "1 L = 1,000 mL.",
+   "4 equal parts.",
+   "Circle True."
+  ],
+  "answer": "Circle True. 1,000 ÷ 4 = 250."
  }
 }

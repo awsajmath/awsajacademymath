@@ -13,5 +13,19 @@
    "1 less than 2,000 is 1,999."
   ],
   "answer": "1 less than 2,000 is 1,999."
+ },
+ "warm-1": {
+  "goal": "We find: 1 m = ? cm.",
+  "steps": [
+   "Look at a meter stick.",
+   "Count the cm marks in 10s to the end.",
+   "So 1 m = 100 cm."
+  ],
+  "why": "Centi means one hundredth: 100 cm make 1 m.",
+  "say": [
+   "How many cm in 1 m?",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m = 100 cm."
  }
 }

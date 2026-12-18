@@ -1,0 +1,17 @@
+{
+ "warm-2": {
+  "goal": "We find: 2 kilograms = ? grams.",
+  "steps": [
+   "1 kilogram = 1,000 grams.",
+   "Kilograms to grams is big to small, so multiply.",
+   "So 2 kilograms = 2 × 1,000 = 2,000 grams."
+  ],
+  "why": "Each kilogram is 1,000 grams. Check: 2,000 ÷ 1,000 = 2.",
+  "say": [
+   "1 kilogram = 1,000 grams.",
+   "Big to small: multiply.",
+   "2 kilograms = 2,000 grams."
+  ],
+  "answer": "2 kilograms = 2,000 grams."
+ }
+}

@@ -31,5 +31,294 @@
    "4 × 100 = 400."
   ],
   "answer": "4 × 100 = 400."
+ },
+ "warm-1": {
+  "goal": "We find: 1 cm = ? mm.",
+  "steps": [
+   "Look at 1 cm on a ruler.",
+   "Count the small spaces in 1 cm.",
+   "So 1 cm = 10 mm."
+  ],
+  "why": "Each cm is split into 10 equal mm.",
+  "say": [
+   "How many mm in 1 cm?",
+   "1 cm = 10 mm."
+  ],
+  "answer": "1 cm = 10 mm."
+ },
+ "pre-0": {
+  "goal": "We find: 1 m = ? cm.",
+  "steps": [
+   "Look at a meter stick.",
+   "Count the cm marks in 10s to the end.",
+   "So 1 m = 100 cm."
+  ],
+  "why": "Centi means one hundredth: 100 cm make 1 m.",
+  "say": [
+   "How many cm in 1 m?",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m = 100 cm."
+ },
+ "ido-0": {
+  "goal": "We find: 3 m = ? cm.",
+  "steps": [
+   "1 m = 100 cm.",
+   "3 m is 3 groups of 100 cm.",
+   "So 3 m = 3 × 100 = 300 cm."
+  ],
+  "why": "Each m is 100 cm, so 3 groups of 100 make 300.",
+  "say": [
+   "1 m = 100 cm.",
+   "3 groups of 100.",
+   "3 m = 300 cm."
+  ],
+  "answer": "3 m = 300 cm."
+ },
+ "ido-1": {
+  "goal": "We find: 700 cm = ? m.",
+  "steps": [
+   "100 cm = 1 m.",
+   "Count in 100s to 700. Count the jumps.",
+   "So 700 cm = 7 m. That is 7 jumps of 100."
+  ],
+  "why": "7 groups of 100 cm make 700 cm.",
+  "say": [
+   "100 cm = 1 m.",
+   "Count in 100s.",
+   "700 cm = 7 m."
+  ],
+  "answer": "700 cm = 7 m."
+ },
+ "ido-2": {
+  "goal": "We find: 316 cm = ? m ? cm.",
+  "steps": [
+   "Split 316: 300 and 16.",
+   "300 cm = 3 m. 16 cm are left.",
+   "So 316 cm = 3 m 16 cm."
+  ],
+  "why": "3 m is 300 cm, and 300 + 16 = 316.",
+  "say": [
+   "Split 316.",
+   "300 cm = 3 m.",
+   "3 m 16 cm."
+  ],
+  "answer": "316 cm = 3 m 16 cm."
+ },
+ "wedo-0": {
+  "goal": "We find: 4 m = ? cm.",
+  "steps": [
+   "1 m = 100 cm.",
+   "4 m is 4 groups of 100 cm.",
+   "So 4 m = 4 × 100 = 400 cm."
+  ],
+  "why": "Each m is 100 cm, so 4 groups of 100 make 400.",
+  "say": [
+   "1 m = 100 cm.",
+   "4 groups of 100.",
+   "4 m = 400 cm."
+  ],
+  "answer": "4 m = 400 cm."
+ },
+ "wedo-1": {
+  "goal": "We find: 1 m 50 cm = ? cm.",
+  "steps": [
+   "Split it: 1 m and 50 cm.",
+   "1 m = 100 cm.",
+   "So 1 m 50 cm = 100 + 50 = 150 cm."
+  ],
+  "why": "1 m is 100 cm, and 50 cm more makes 150 cm.",
+  "say": [
+   "Split it.",
+   "1 m = 100 cm.",
+   "Join: 150 cm."
+  ],
+  "answer": "1 m 50 cm = 150 cm."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 m 45 cm = ? cm.",
+  "steps": [
+   "Split it: 2 m and 45 cm.",
+   "1 m = 100 cm, so 2 m = 200 cm.",
+   "So 2 m 45 cm = 200 + 45 = 245 cm."
+  ],
+  "why": "2 m is 200 cm, and 45 cm more makes 245 cm.",
+  "say": [
+   "Split it.",
+   "2 m = 200 cm.",
+   "Join: 245 cm."
+  ],
+  "answer": "2 m 45 cm = 245 cm."
+ },
+ "youdo-1": {
+  "goal": "We find: 6 m = ? cm.",
+  "steps": [
+   "1 m = 100 cm.",
+   "6 m is 6 groups of 100 cm.",
+   "So 6 m = 6 × 100 = 600 cm."
+  ],
+  "why": "Each m is 100 cm, so 6 groups of 100 make 600.",
+  "say": [
+   "1 m = 100 cm.",
+   "6 groups of 100.",
+   "6 m = 600 cm."
+  ],
+  "answer": "6 m = 600 cm."
+ },
+ "youdo-3": {
+  "goal": "We find: 4 m 20 cm = ? cm.",
+  "steps": [
+   "Split it: 4 m and 20 cm.",
+   "1 m = 100 cm, so 4 m = 400 cm.",
+   "So 4 m 20 cm = 400 + 20 = 420 cm."
+  ],
+  "why": "4 m is 400 cm, and 20 cm more makes 420 cm.",
+  "say": [
+   "Split it.",
+   "4 m = 400 cm.",
+   "Join: 420 cm."
+  ],
+  "answer": "4 m 20 cm = 420 cm."
+ },
+ "exit-0": {
+  "goal": "We find: 9 m = ? cm.",
+  "steps": [
+   "1 m = 100 cm.",
+   "9 m is 9 groups of 100 cm.",
+   "So 9 m = 9 × 100 = 900 cm."
+  ],
+  "why": "Each m is 100 cm, so 9 groups of 100 make 900.",
+  "say": [
+   "1 m = 100 cm.",
+   "9 groups of 100.",
+   "9 m = 900 cm."
+  ],
+  "answer": "9 m = 900 cm.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 265 cm = ? m ? cm.",
+  "steps": [
+   "Split 265: 200 and 65.",
+   "200 cm = 2 m. 65 cm are left.",
+   "So 265 cm = 2 m 65 cm."
+  ],
+  "why": "2 m is 200 cm, and 200 + 65 = 265.",
+  "say": [
+   "Split 265.",
+   "200 cm = 2 m.",
+   "2 m 65 cm."
+  ],
+  "answer": "265 cm = 2 m 65 cm.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 500 cm = ? m.",
+  "steps": [
+   "100 cm = 1 m.",
+   "Count in 100s to 500. Count the jumps.",
+   "So 500 cm = 5 m. That is 5 jumps of 100."
+  ],
+  "why": "5 groups of 100 cm make 500 cm.",
+  "say": [
+   "100 cm = 1 m.",
+   "Count in 100s.",
+   "500 cm = 5 m."
+  ],
+  "answer": "500 cm = 5 m."
+ },
+ "youdo-4": {
+  "goal": "We find: 380 cm = ? m ? cm.",
+  "steps": [
+   "Split 380: 300 and 80.",
+   "300 cm = 3 m. 80 cm are left.",
+   "So 380 cm = 3 m 80 cm."
+  ],
+  "why": "3 m is 300 cm, and 300 + 80 = 380.",
+  "say": [
+   "Split 380.",
+   "300 cm = 3 m.",
+   "3 m 80 cm."
+  ],
+  "answer": "380 cm = 3 m 80 cm."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 5 m = 50 cm right?",
+  "steps": [
+   "1 m = 100 cm.",
+   "5 m is 5 groups of 100 cm.",
+   "So circle No. 5 m = 500 cm."
+  ],
+  "why": "5 groups of 100 make 500. Tiny used 10, not 100.",
+  "say": [
+   "1 m = 100 cm.",
+   "5 groups of 100.",
+   "Circle No."
+  ],
+  "answer": "Circle No. 5 m = 500 cm."
+ },
+ "youdo-0": {
+  "goal": "We find: the missing numbers on the double number line.",
+  "steps": [
+   "1 m = 100 cm.",
+   "Each meter on top adds 100 cm below.",
+   "Count in 100s: 100 under 1 m, then 2 m and 4 m.",
+   "So 2 m = 200 cm and 4 m = 400 cm."
+  ],
+  "why": "Each m is 100 cm, so 2 m is 200 cm and 4 m is 400 cm.",
+  "say": [
+   "1 m = 100 cm.",
+   "Count in 100s.",
+   "200 and 400."
+  ],
+  "answer": "2 m = 200 cm and 4 m = 400 cm.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "youdo-6": {
+  "goal": "We decide: which equal 2 m?",
+  "steps": [
+   "1 m = 100 cm, so 2 m = 200 cm.",
+   "200 cm: yes. 20 cm: no. 2 cm: no.",
+   "1 m 100 cm: 100 + 100 = 200 cm. Yes.",
+   "So circle 200 cm and 1 m 100 cm."
+  ],
+  "why": "2 m is 200 cm, and 1 m 100 cm is 200 cm too.",
+  "say": [
+   "2 m = 200 cm.",
+   "Check each card in cm.",
+   "Circle 200 cm, 1 m 100 cm."
+  ],
+  "answer": "Circle 200 cm and 1 m 100 cm."
+ },
+ "youdo-5": {
+  "goal": "We decide: is 1 m 5 cm = 150 cm true?",
+  "steps": [
+   "1 m = 100 cm.",
+   "Join: 100 cm and 5 cm is 105 cm.",
+   "So circle False. 1 m 5 cm = 105 cm."
+  ],
+  "why": "100 + 5 = 105, not 150.",
+  "say": [
+   "1 m = 100 cm.",
+   "100 + 5 = 105.",
+   "Circle False."
+  ],
+  "answer": "Circle False. 1 m 5 cm = 105 cm."
+ },
+ "youdo-7": {
+  "goal": "We find: how many cm of rope are left.",
+  "steps": [
+   "Use the same unit first.",
+   "1 m = 100 cm, so 3 m = 300 cm.",
+   "Subtract: 300 − 120.",
+   "So 180 cm are left."
+  ],
+  "why": "300 − 120 = 180. Check: 180 + 120 = 300.",
+  "say": [
+   "Same unit first.",
+   "3 m = 300 cm.",
+   "180 cm are left."
+  ],
+  "answer": "180 cm are left."
  }
 }

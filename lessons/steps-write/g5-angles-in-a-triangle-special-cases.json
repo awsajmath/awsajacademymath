@@ -15,5 +15,20 @@
    "180 − 40 = 140."
   ],
   "answer": "180 − 40 = 140."
+ },
+ "warm-1": {
+  "goal": "We find: 4 kg = ? g.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "kg to g is big to small, so multiply.",
+   "So 4 kg = 4 × 1,000 = 4,000 g."
+  ],
+  "why": "Each kg is 1,000 g. Check: 4,000 ÷ 1,000 = 4.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Big to small: multiply.",
+   "4 kg = 4,000 g."
+  ],
+  "answer": "4 kg = 4,000 g."
  }
 }

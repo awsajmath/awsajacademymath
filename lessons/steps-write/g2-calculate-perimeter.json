@@ -45,5 +45,35 @@
    "Half of 40 is 20."
   ],
   "answer": "Half of 40 = 20."
+ },
+ "warm-1": {
+  "goal": "We find: 40 mm = ? cm.",
+  "steps": [
+   "10 mm = 1 cm.",
+   "Count in 10s to 40. Count the jumps.",
+   "So 40 mm = 4 cm. That is 4 jumps of 10."
+  ],
+  "why": "4 groups of 10 mm make 40 mm.",
+  "say": [
+   "10 mm = 1 cm.",
+   "Count in 10s.",
+   "40 mm = 4 cm."
+  ],
+  "answer": "40 mm = 4 cm."
+ },
+ "pre-0": {
+  "goal": "We find: 30 mm = ? cm.",
+  "steps": [
+   "10 mm = 1 cm.",
+   "Count in 10s to 30. Count the jumps.",
+   "So 30 mm = 3 cm. That is 3 jumps of 10."
+  ],
+  "why": "3 groups of 10 mm make 30 mm.",
+  "say": [
+   "10 mm = 1 cm.",
+   "Count in 10s.",
+   "30 mm = 3 cm."
+  ],
+  "answer": "30 mm = 3 cm."
  }
 }

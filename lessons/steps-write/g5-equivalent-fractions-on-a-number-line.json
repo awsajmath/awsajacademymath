@@ -1,0 +1,17 @@
+{
+ "warm-1": {
+  "goal": "We find: 2 kg = ? g.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "kg to g is big to small, so multiply.",
+   "So 2 kg = 2 × 1,000 = 2,000 g."
+  ],
+  "why": "Each kg is 1,000 g. Check: 2,000 ÷ 1,000 = 2.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Big to small: multiply.",
+   "2 kg = 2,000 g."
+  ],
+  "answer": "2 kg = 2,000 g."
+ }
+}

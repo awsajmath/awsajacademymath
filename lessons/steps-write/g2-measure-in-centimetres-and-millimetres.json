@@ -28,5 +28,34 @@
    "It is 42 dirhams."
   ],
   "answer": "The total is 42 dirhams."
+ },
+ "pre-1": {
+  "goal": "We find: 1 cm = ? mm.",
+  "steps": [
+   "Look at 1 cm on a ruler.",
+   "Count the small spaces in 1 cm.",
+   "So 1 cm = 10 mm."
+  ],
+  "why": "Each cm is split into 10 equal mm.",
+  "say": [
+   "How many mm in 1 cm?",
+   "1 cm = 10 mm."
+  ],
+  "answer": "1 cm = 10 mm."
+ },
+ "youdo-5": {
+  "goal": "We find: 63 mm = ? cm ? mm.",
+  "steps": [
+   "Split 63: 60 and 3.",
+   "60 mm = 6 cm. 3 mm are left.",
+   "So 63 mm = 6 cm and 3 mm."
+  ],
+  "why": "6 cm is 60 mm, and 60 + 3 = 63.",
+  "say": [
+   "Split 63.",
+   "60 mm = 6 cm.",
+   "6 cm and 3 mm."
+  ],
+  "answer": "63 mm = 6 cm and 3 mm."
  }
 }

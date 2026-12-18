@@ -1,0 +1,304 @@
+{
+ "warm-1": {
+  "goal": "We find: 2 km = ? m.",
+  "steps": [
+   "1 km = 1,000 m.",
+   "km to m is big to small, so multiply.",
+   "So 2 km = 2 × 1,000 = 2,000 m."
+  ],
+  "why": "Each km is 1,000 m. Check: 2,000 ÷ 1,000 = 2.",
+  "say": [
+   "1 km = 1,000 m.",
+   "Big to small: multiply.",
+   "2 km = 2,000 m."
+  ],
+  "answer": "2 km = 2,000 m."
+ },
+ "warm-3": {
+  "goal": "We find: 3 feet = ? inches.",
+  "steps": [
+   "1 foot = 12 inches.",
+   "Feet to inches is big to small, so multiply.",
+   "So 3 feet = 3 × 12 = 36 inches."
+  ],
+  "why": "Each foot is 12 inches. Check: 36 ÷ 12 = 3.",
+  "say": [
+   "1 foot = 12 inches.",
+   "Big to small: multiply.",
+   "3 feet = 36 inches."
+  ],
+  "answer": "3 feet = 36 inches."
+ },
+ "ido-1": {
+  "goal": "We find: 15 miles ≈ ? km.",
+  "steps": [
+   "Use the fact: 5 miles ≈ 8 km.",
+   "15 miles is 3 times 5 miles.",
+   "Do the same to 8 km.",
+   "So 15 miles ≈ 8 × 3 = 24 km."
+  ],
+  "why": "Both sides change by the same factor: × 3.",
+  "say": [
+   "5 miles ≈ 8 km.",
+   "Do the same to both.",
+   "15 miles ≈ 24 km."
+  ],
+  "answer": "15 miles ≈ 24 km."
+ },
+ "ido-2": {
+  "goal": "We find: 40 km ≈ ? miles.",
+  "steps": [
+   "Use the fact: 8 km ≈ 5 miles.",
+   "40 km is 5 times 8 km.",
+   "Do the same to 5 miles.",
+   "So 40 km ≈ 5 × 5 = 25 miles."
+  ],
+  "why": "Both sides change by the same factor: × 5.",
+  "say": [
+   "8 km ≈ 5 miles.",
+   "Do the same to both.",
+   "40 km ≈ 25 miles."
+  ],
+  "answer": "40 km ≈ 25 miles."
+ },
+ "wedo-0": {
+  "goal": "We find: 10 miles ≈ ? km.",
+  "steps": [
+   "Use the fact: 5 miles ≈ 8 km.",
+   "10 miles is 2 times 5 miles.",
+   "Do the same to 8 km.",
+   "So 10 miles ≈ 8 × 2 = 16 km."
+  ],
+  "why": "Both sides change by the same factor: × 2.",
+  "say": [
+   "5 miles ≈ 8 km.",
+   "Do the same to both.",
+   "10 miles ≈ 16 km."
+  ],
+  "answer": "10 miles ≈ 16 km."
+ },
+ "wedo-1": {
+  "goal": "We find: 160 km ≈ ? miles.",
+  "steps": [
+   "Use the fact: 8 km ≈ 5 miles.",
+   "160 km is 20 times 8 km. 160 ÷ 8 = 20.",
+   "Do the same to 5 miles.",
+   "So 160 km ≈ 5 × 20 = 100 miles."
+  ],
+  "why": "Both sides change by the same factor: × 20.",
+  "say": [
+   "8 km ≈ 5 miles.",
+   "Do the same to both.",
+   "160 km ≈ 100 miles."
+  ],
+  "answer": "160 km ≈ 100 miles."
+ },
+ "youdo-3": {
+  "goal": "We find: 640 km ≈ ? miles.",
+  "steps": [
+   "Use the fact: 8 km ≈ 5 miles.",
+   "640 km is 80 times 8 km. 640 ÷ 8 = 80.",
+   "Do the same to 5 miles.",
+   "So 640 km ≈ 5 × 80 = 400 miles."
+  ],
+  "why": "Both sides change by the same factor: × 80.",
+  "say": [
+   "8 km ≈ 5 miles.",
+   "Do the same to both.",
+   "640 km ≈ 400 miles."
+  ],
+  "answer": "640 km ≈ 400 miles."
+ },
+ "exit-0": {
+  "goal": "We find: 20 miles ≈ ? km.",
+  "steps": [
+   "Use the fact: 5 miles ≈ 8 km.",
+   "20 miles is 4 times 5 miles.",
+   "Do the same to 8 km.",
+   "So 20 miles ≈ 8 × 4 = 32 km."
+  ],
+  "why": "Both sides change by the same factor: × 4.",
+  "say": [
+   "5 miles ≈ 8 km.",
+   "Do the same to both.",
+   "20 miles ≈ 32 km."
+  ],
+  "answer": "20 miles ≈ 32 km.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 40 km ≈ ? miles.",
+  "steps": [
+   "Use the fact: 8 km ≈ 5 miles.",
+   "40 km is 5 times 8 km.",
+   "Do the same to 5 miles.",
+   "So 40 km ≈ 5 × 5 = 25 miles."
+  ],
+  "why": "Both sides change by the same factor: × 5.",
+  "say": [
+   "8 km ≈ 5 miles.",
+   "Do the same to both.",
+   "40 km ≈ 25 miles."
+  ],
+  "answer": "40 km ≈ 25 miles.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-1": {
+  "goal": "We find: 20 miles ≈ ? km.",
+  "steps": [
+   "Use the fact: 5 miles ≈ 8 km.",
+   "20 miles is 4 times 5 miles.",
+   "Do the same to 8 km.",
+   "So 20 miles ≈ 8 × 4 = 32 km."
+  ],
+  "why": "Both sides change by the same factor: × 4.",
+  "say": [
+   "5 miles ≈ 8 km.",
+   "Do the same to both.",
+   "20 miles ≈ 32 km."
+  ],
+  "answer": "20 miles ≈ 32 km."
+ },
+ "youdo-4": {
+  "goal": "We find: 45 miles ≈ ? km.",
+  "steps": [
+   "Use the fact: 5 miles ≈ 8 km.",
+   "45 miles is 9 times 5 miles.",
+   "Do the same to 8 km.",
+   "So 45 miles ≈ 8 × 9 = 72 km."
+  ],
+  "why": "Both sides change by the same factor: × 9.",
+  "say": [
+   "5 miles ≈ 8 km.",
+   "Do the same to both.",
+   "45 miles ≈ 72 km."
+  ],
+  "answer": "45 miles ≈ 72 km."
+ },
+ "youdo-5": {
+  "goal": "We find: 2.5 miles ≈ ? km.",
+  "steps": [
+   "Use the fact: 5 miles ≈ 8 km.",
+   "2.5 miles is half of 5 miles.",
+   "Do the same to 8 km.",
+   "So 2.5 miles ≈ 8 ÷ 2 = 4 km."
+  ],
+  "why": "Both sides are halved.",
+  "say": [
+   "5 miles ≈ 8 km.",
+   "Do the same to both.",
+   "2.5 miles ≈ 4 km."
+  ],
+  "answer": "2.5 miles ≈ 4 km."
+ },
+ "ido-0": {
+  "goal": "We decide: is 1 mile longer than 1 km?",
+  "steps": [
+   "Look at the bars. They are the same length.",
+   "5 mile blocks fill it. 8 km blocks fill it.",
+   "Fewer blocks fill it, so each block is longer.",
+   "So circle True. 1 mile is longer than 1 km."
+  ],
+  "why": "5 miles ≈ 8 km, so each mile is longer than each km.",
+  "say": [
+   "5 miles ≈ 8 km.",
+   "Fewer blocks are longer.",
+   "Circle True."
+  ],
+  "answer": "Circle True. 1 mile is longer than 1 km."
+ },
+ "wedo-2": {
+  "goal": "We decide: is 10 miles ≈ 13 km true?",
+  "steps": [
+   "5 miles ≈ 8 km.",
+   "10 miles is 2 times 5 miles. Do the same to 8 km.",
+   "Huda added 5 to both. We multiply both instead.",
+   "So circle False. 10 miles ≈ 8 × 2 = 16 km."
+  ],
+  "why": "Both sides change by the same factor: × 2.",
+  "say": [
+   "5 miles ≈ 8 km.",
+   "Double both.",
+   "Circle False."
+  ],
+  "answer": "False. 10 miles ≈ 16 km."
+ },
+ "wedo-3": {
+  "goal": "We decide: which road has the higher speed.",
+  "steps": [
+   "5 miles ≈ 8 km. 30 miles is 6 times 5 miles.",
+   "Do the same to 8 km: 8 × 6 = 48.",
+   "Compare 48 km and 50 km.",
+   "So 30 miles ≈ 48 km. Circle Road B."
+  ],
+  "why": "50 km per hour is more than about 48 km per hour.",
+  "say": [
+   "5 miles ≈ 8 km.",
+   "30 miles ≈ 48 km.",
+   "Circle Road B."
+  ],
+  "answer": "30 miles ≈ 48 km, so Road B has the higher speed."
+ },
+ "youdo-0": {
+  "goal": "We find: 5 miles ≈ ? km.",
+  "steps": [
+   "Look at the bars: 5 miles and the km below.",
+   "Count the km blocks that fill the same length.",
+   "So 5 miles ≈ 8 km."
+  ],
+  "why": "5 mile blocks and 8 km blocks are the same length.",
+  "say": [
+   "Look at the bars.",
+   "Count the km.",
+   "5 miles ≈ 8 km."
+  ],
+  "answer": "5 miles ≈ 8 km."
+ },
+ "youdo-6": {
+  "goal": "We find: the total distance in km.",
+  "steps": [
+   "5 miles ≈ 8 km. 15 miles is 3 times 5 miles.",
+   "15 miles ≈ 8 × 3 = 24 km.",
+   "Add day 2: 24 + 32.",
+   "So Ali cycles about 56 km in total."
+  ],
+  "why": "15 miles ≈ 24 km, and 24 + 32 = 56.",
+  "say": [
+   "15 miles ≈ 24 km.",
+   "Add 32 km.",
+   "About 56 km."
+  ],
+  "answer": "15 miles ≈ 24 km. Ali cycles about 56 km in total."
+ },
+ "youdo-2": {
+  "goal": "We decide: which sentence is true.",
+  "steps": [
+   "5 miles ≈ 8 km, so 1 mile is longer than 1 km.",
+   "a) and d) say km is longer. c) says they are equal.",
+   "So circle b) 1 mile is longer than 1 km."
+  ],
+  "why": "Fewer miles fill the same length, so each mile is longer.",
+  "say": [
+   "5 miles ≈ 8 km.",
+   "A mile is longer.",
+   "Circle b)."
+  ],
+  "answer": "Circle b) 1 mile is longer than 1 km."
+ },
+ "youdo-7": {
+  "goal": "We decide: which is farther, 50 miles or 75 km.",
+  "steps": [
+   "5 miles ≈ 8 km. 50 miles is 10 times 5 miles.",
+   "Do the same to 8 km: 8 × 10 = 80.",
+   "Compare 80 km and 75 km.",
+   "So 50 miles ≈ 80 km. Circle 50 miles."
+  ],
+  "why": "80 km is more than 75 km.",
+  "say": [
+   "50 miles ≈ 80 km.",
+   "80 is more than 75.",
+   "Circle 50 miles."
+  ],
+  "answer": "50 miles is farther. 50 miles ≈ 80 km, more than 75 km."
+ }
+}

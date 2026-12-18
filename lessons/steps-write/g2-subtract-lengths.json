@@ -14,5 +14,20 @@
    "16 − 8 = 8."
   ],
   "answer": "16 − 8 = 8."
+ },
+ "warm-1": {
+  "goal": "We find: 300 cm = ? m.",
+  "steps": [
+   "100 cm = 1 m.",
+   "Count in 100s to 300. Count the jumps.",
+   "So 300 cm = 3 m. That is 3 jumps of 100."
+  ],
+  "why": "3 groups of 100 cm make 300 cm.",
+  "say": [
+   "100 cm = 1 m.",
+   "Count in 100s.",
+   "300 cm = 3 m."
+  ],
+  "answer": "300 cm = 3 m."
  }
 }

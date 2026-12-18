@@ -15,5 +15,20 @@
    "23 is prime."
   ],
   "answer": "23 is prime."
+ },
+ "pre-2": {
+  "goal": "We find: 4 m = ? cm.",
+  "steps": [
+   "1 m = 100 cm.",
+   "m to cm is big to small, so multiply.",
+   "So 4 m = 4 × 100 = 400 cm."
+  ],
+  "why": "Each m is 100 cm. Check: 400 ÷ 100 = 4.",
+  "say": [
+   "1 m = 100 cm.",
+   "Big to small: multiply.",
+   "4 m = 400 cm."
+  ],
+  "answer": "4 m = 400 cm."
  }
 }

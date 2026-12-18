@@ -15,5 +15,263 @@
    "4 × 100 = 400."
   ],
   "answer": "4 × 100 = 400."
+ },
+ "ido-0": {
+  "goal": "We find: 2 km = ? m and 3 km = ? m.",
+  "steps": [
+   "2 km: 1 km = 1,000 m. 2 × 1,000 = 2,000.",
+   "3 km: 3 × 1,000 = 3,000.",
+   "So 2 km = 2,000 m and 3 km = 3,000 m."
+  ],
+  "why": "Each km is 1,000 m.",
+  "say": [
+   "1 km = 1,000 m.",
+   "2 km = 2,000 m."
+  ],
+  "answer": "2 km = 2,000 m and 3 km = 3,000 m."
+ },
+ "ido-1": {
+  "goal": "We find: 5 km = ? m.",
+  "steps": [
+   "1 km = 1,000 m.",
+   "5 km is 5 groups of 1,000 m.",
+   "So 5 km = 5 × 1,000 = 5,000 m."
+  ],
+  "why": "Each km is 1,000 m. Check: 5,000 ÷ 1,000 = 5.",
+  "say": [
+   "1 km = 1,000 m.",
+   "5 groups of 1,000.",
+   "5 km = 5,000 m."
+  ],
+  "answer": "5 km = 5,000 m."
+ },
+ "ido-2": {
+  "goal": "We find: 2 km 400 m = ? m.",
+  "steps": [
+   "Split it: 2 km and 400 m.",
+   "1 km = 1,000 m, so 2 km = 2,000 m.",
+   "So 2 km 400 m = 2,000 + 400 = 2,400 m."
+  ],
+  "why": "2 km is 2,000 m, and 400 m more makes 2,400 m.",
+  "say": [
+   "Split it.",
+   "2 km = 2,000 m.",
+   "Join: 2,400 m."
+  ],
+  "answer": "2 km 400 m = 2,400 m."
+ },
+ "wedo-0": {
+  "goal": "We find: 6 km = ? m and 2,000 m = ? km.",
+  "steps": [
+   "Big to small: multiply. Small to big: divide.",
+   "6 km: 1 km = 1,000 m. 6 × 1,000 = 6,000.",
+   "2,000 m: 1,000 m = 1 km. 2,000 ÷ 1,000 = 2.",
+   "So 6 km = 6,000 m and 2,000 m = 2 km."
+  ],
+  "why": "A big unit holds many small units. Multiply to get small units. Divide to get big units.",
+  "say": [
+   "Big to small: multiply.",
+   "Small to big: divide."
+  ],
+  "answer": "6 km = 6,000 m and 2,000 m = 2 km."
+ },
+ "wedo-1": {
+  "goal": "We find: 4 km = ? m and 8,000 m = ? km.",
+  "steps": [
+   "Big to small: multiply. Small to big: divide.",
+   "4 km: 1 km = 1,000 m. 4 × 1,000 = 4,000.",
+   "8,000 m: 1,000 m = 1 km. 8,000 ÷ 1,000 = 8.",
+   "So 4 km = 4,000 m and 8,000 m = 8 km."
+  ],
+  "why": "A big unit holds many small units. Multiply to get small units. Divide to get big units.",
+  "say": [
+   "Big to small: multiply.",
+   "Small to big: divide."
+  ],
+  "answer": "4 km = 4,000 m and 8,000 m = 8 km."
+ },
+ "wedo-2": {
+  "goal": "We find: 3,500 m = ? km ? m.",
+  "steps": [
+   "Split 3,500: 3,000 and 500.",
+   "3,000 m = 3 km. 500 m are left.",
+   "So 3,500 m = 3 km 500 m."
+  ],
+  "why": "3 km is 3,000 m, and 3,000 + 500 = 3,500.",
+  "say": [
+   "Split 3,500.",
+   "3,000 m = 3 km.",
+   "3 km 500 m."
+  ],
+  "answer": "3,500 m = 3 km 500 m."
+ },
+ "youdo-0": {
+  "goal": "We find: 3 km = ? m.",
+  "steps": [
+   "1 km = 1,000 m.",
+   "3 km is 3 groups of 1,000 m.",
+   "So 3 km = 3 × 1,000 = 3,000 m."
+  ],
+  "why": "Each km is 1,000 m. Check: 3,000 ÷ 1,000 = 3.",
+  "say": [
+   "1 km = 1,000 m.",
+   "3 groups of 1,000.",
+   "3 km = 3,000 m."
+  ],
+  "answer": "3 km = 3,000 m."
+ },
+ "youdo-1": {
+  "goal": "We find: 8,000 m = ? km.",
+  "steps": [
+   "1,000 m = 1 km.",
+   "How many groups of 1,000 m are in 8,000 m?",
+   "So 8,000 m = 8,000 ÷ 1,000 = 8 km."
+  ],
+  "why": "8 groups of 1,000 m make 8,000 m. Check: 8 × 1,000 = 8,000.",
+  "say": [
+   "1,000 m = 1 km.",
+   "Small to big: divide.",
+   "8,000 m = 8 km."
+  ],
+  "answer": "8,000 m = 8 km."
+ },
+ "exit-0": {
+  "goal": "We find: 7 km = ? m and 9,000 m = ? km.",
+  "steps": [
+   "Big to small: multiply. Small to big: divide.",
+   "7 km: 1 km = 1,000 m. 7 × 1,000 = 7,000.",
+   "9,000 m: 1,000 m = 1 km. 9,000 ÷ 1,000 = 9.",
+   "So 7 km = 7,000 m and 9,000 m = 9 km."
+  ],
+  "why": "A big unit holds many small units. Multiply to get small units. Divide to get big units.",
+  "say": [
+   "Big to small: multiply.",
+   "Small to big: divide."
+  ],
+  "answer": "7 km = 7,000 m and 9,000 m = 9 km.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 6,450 m = ? km ? m.",
+  "steps": [
+   "Split 6,450: 6,000 and 450.",
+   "6,000 m = 6 km. 450 m are left.",
+   "So 6,450 m = 6 km 450 m."
+  ],
+  "why": "6 km is 6,000 m, and 6,000 + 450 = 6,450.",
+  "say": [
+   "Split 6,450.",
+   "6,000 m = 6 km.",
+   "6 km 450 m."
+  ],
+  "answer": "6,450 m = 6 km 450 m.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 1 km 600 m = ? m.",
+  "steps": [
+   "Split it: 1 km and 600 m.",
+   "1 km = 1,000 m.",
+   "So 1 km 600 m = 1,000 + 600 = 1,600 m."
+  ],
+  "why": "1 km is 1,000 m, and 600 m more makes 1,600 m.",
+  "say": [
+   "Split it.",
+   "1 km = 1,000 m.",
+   "Join: 1,600 m."
+  ],
+  "answer": "1 km 600 m = 1,600 m."
+ },
+ "wedo-3": {
+  "goal": "We find: 1 part of 1 km split into 4.",
+  "steps": [
+   "1 km = 1,000 m.",
+   "Split 1,000 m into 4 equal parts.",
+   "So 1 part is 1,000 ÷ 4 = 250 m."
+  ],
+  "why": "4 equal parts of 250 m make 1,000 m.",
+  "say": [
+   "1 km = 1,000 m.",
+   "4 equal parts.",
+   "1 part is 250 m."
+  ],
+  "answer": "1 part is 1,000 ÷ 4 = 250 m."
+ },
+ "youdo-3": {
+  "goal": "We decide: True or False for each.",
+  "steps": [
+   "6 km = 6,000 m, not 600 m. False.",
+   "4,000 m is 4 groups of 1,000 m: 4 km. True.",
+   "2 km 50 m: 2,000 + 50 = 2,050 m. True.",
+   "So circle False, True, True."
+  ],
+  "why": "1 km = 1,000 m, so convert each one with 1,000.",
+  "say": [
+   "1 km = 1,000 m.",
+   "Convert each one.",
+   "False, True, True."
+  ],
+  "answer": "Circle False, True, True."
+ },
+ "youdo-6": {
+  "goal": "We find: how much farther Noor runs.",
+  "steps": [
+   "1 km = 1,000 m, so 1 km 200 m = 1,200 m.",
+   "Subtract: 1,200 − 900.",
+   "So 1 km 200 m = 1,200 m. Noor runs 300 m farther."
+  ],
+  "why": "1,200 − 900 = 300. Check: 900 + 300 = 1,200.",
+  "say": [
+   "Change to meters.",
+   "1,200 − 900.",
+   "300 m farther."
+  ],
+  "answer": "1 km 200 m = 1,200 m. Noor runs 300 m farther."
+ },
+ "youdo-4": {
+  "goal": "We find: the length equal to 5,300 m.",
+  "steps": [
+   "Split 5,300: 5,000 and 300.",
+   "5,000 m = 5 km. 300 m are left.",
+   "So circle c) 5 km 300 m."
+  ],
+  "why": "5 km is 5,000 m, and 5,000 + 300 = 5,300.",
+  "say": [
+   "Split 5,300.",
+   "5,000 m = 5 km.",
+   "Circle c)."
+  ],
+  "answer": "Circle c) 5 km 300 m."
+ },
+ "youdo-5": {
+  "goal": "We find: which place is farther.",
+  "steps": [
+   "1 km = 1,000 m, so 2 km = 2,000 m.",
+   "The other place is 2,500 m away. Compare 2,000 and 2,500.",
+   "So 2 km = 2,000 m. Circle Beach. It is farther."
+  ],
+  "why": "2,500 m is more than 2,000 m.",
+  "say": [
+   "2 km = 2,000 m.",
+   "2,500 is more.",
+   "Circle Beach."
+  ],
+  "answer": "2 km = 2,000 m. Circle Beach. It is farther.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "youdo-7": {
+  "goal": "We decide: why 4 km 70 m = 470 m is wrong.",
+  "steps": [
+   "1 km = 1,000 m, so 4 km = 4,000 m, not 400 m.",
+   "Join: 4,000 m and 70 m.",
+   "So 4 km 70 m = 4,070 m. Tiny used 400 m for 4 km."
+  ],
+  "why": "4,000 + 70 = 4,070, with 0 in the hundreds place.",
+  "say": [
+   "4 km = 4,000 m.",
+   "Add 70 m.",
+   "4,070 m."
+  ],
+  "answer": "4 km 70 m = 4,070 m. Tiny used 400 m for 4 km."
  }
 }

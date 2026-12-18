@@ -332,5 +332,20 @@
    "Halfway is 25,000."
   ],
   "answer": "Halfway is 20,000 + 5,000 = 25,000."
+ },
+ "warm-0": {
+  "goal": "We find: 3 kg = ? g.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "kg to g is big to small, so multiply.",
+   "So 3 kg = 3 × 1,000 = 3,000 g."
+  ],
+  "why": "Each kg is 1,000 g. Check: 3,000 ÷ 1,000 = 3.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Big to small: multiply.",
+   "3 kg = 3,000 g."
+  ],
+  "answer": "3 kg = 3,000 g."
  }
 }

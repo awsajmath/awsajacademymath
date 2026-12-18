@@ -13,5 +13,266 @@
    "1 hour is 60 minutes."
   ],
   "answer": "1 hour = 60 minutes."
+ },
+ "ido-0": {
+  "goal": "We find: 1 gallon = ? quarts.",
+  "steps": [
+   "Look at the gallon bar. Its parts are quarts.",
+   "Count the quart parts.",
+   "So 1 gallon = 4 quarts."
+  ],
+  "why": "4 quarts make 1 gallon.",
+  "say": [
+   "How many quarts in 1 gallon?",
+   "1 gallon = 4 quarts."
+  ],
+  "answer": "1 gallon = 4 quarts."
+ },
+ "ido-2": {
+  "goal": "We find: 3 quarts = ? pints.",
+  "steps": [
+   "1 quart = 2 pints.",
+   "Quarts to pints is big to small, so multiply.",
+   "So 3 quarts = 3 × 2 = 6 pints."
+  ],
+  "why": "Each quart is 2 pints. Check: 6 ÷ 2 = 3.",
+  "say": [
+   "1 quart = 2 pints.",
+   "Big to small: multiply.",
+   "3 quarts = 6 pints."
+  ],
+  "answer": "3 quarts = 6 pints."
+ },
+ "wedo-0": {
+  "goal": "We find: 1 pint = ? cups.",
+  "steps": [
+   "Pour cups into a pint jug until it is full.",
+   "Count the cups.",
+   "So 1 pint = 2 cups."
+  ],
+  "why": "2 cups make 1 pint.",
+  "say": [
+   "How many cups in 1 pint?",
+   "1 pint = 2 cups."
+  ],
+  "answer": "1 pint = 2 cups."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 gallons = ? quarts.",
+  "steps": [
+   "1 gallon = 4 quarts.",
+   "Gallons to quarts is big to small, so multiply.",
+   "So 2 gallons = 2 × 4 = 8 quarts."
+  ],
+  "why": "Each gallon is 4 quarts. Check: 8 ÷ 4 = 2.",
+  "say": [
+   "1 gallon = 4 quarts.",
+   "Big to small: multiply.",
+   "2 gallons = 8 quarts."
+  ],
+  "answer": "2 gallons = 8 quarts."
+ },
+ "youdo-0": {
+  "goal": "We find: 1 quart = ? pints.",
+  "steps": [
+   "Pour pints into a quart jug until it is full.",
+   "Count the pints.",
+   "So 1 quart = 2 pints."
+  ],
+  "why": "2 pints make 1 quart.",
+  "say": [
+   "How many pints in 1 quart?",
+   "1 quart = 2 pints."
+  ],
+  "answer": "1 quart = 2 pints."
+ },
+ "youdo-1": {
+  "goal": "We find: 4 pints = ? cups.",
+  "steps": [
+   "1 pint = 2 cups.",
+   "Pints to cups is big to small, so multiply.",
+   "So 4 pints = 4 × 2 = 8 cups."
+  ],
+  "why": "Each pint is 2 cups. Check: 8 ÷ 2 = 4.",
+  "say": [
+   "1 pint = 2 cups.",
+   "Big to small: multiply.",
+   "4 pints = 8 cups."
+  ],
+  "answer": "4 pints = 8 cups."
+ },
+ "youdo-3": {
+  "goal": "We find: 5 gallons = ? quarts.",
+  "steps": [
+   "1 gallon = 4 quarts.",
+   "Gallons to quarts is big to small, so multiply.",
+   "So 5 gallons = 5 × 4 = 20 quarts."
+  ],
+  "why": "Each gallon is 4 quarts. Check: 20 ÷ 4 = 5.",
+  "say": [
+   "1 gallon = 4 quarts.",
+   "Big to small: multiply.",
+   "5 gallons = 20 quarts."
+  ],
+  "answer": "5 gallons = 20 quarts."
+ },
+ "youdo-4": {
+  "goal": "We find: 1 quart = ? cups.",
+  "steps": [
+   "1 quart is 2 pints.",
+   "Each pint is 2 cups.",
+   "So 1 quart = 4 cups."
+  ],
+  "why": "2 groups of 2 make 4.",
+  "say": [
+   "How many cups in 1 quart?",
+   "1 quart = 4 cups."
+  ],
+  "answer": "1 quart = 4 cups."
+ },
+ "youdo-6": {
+  "goal": "We find: 1 gallon = ? pints.",
+  "steps": [
+   "1 gallon is 4 quarts.",
+   "Each quart is 2 pints.",
+   "So 1 gallon = 8 pints."
+  ],
+  "why": "4 groups of 2 make 8.",
+  "say": [
+   "How many pints in 1 gallon?",
+   "1 gallon = 8 pints."
+  ],
+  "answer": "1 gallon = 8 pints."
+ },
+ "exit-0": {
+  "goal": "We find: 6 quarts = ? pints.",
+  "steps": [
+   "1 quart = 2 pints.",
+   "Quarts to pints is big to small, so multiply.",
+   "So 6 quarts = 6 × 2 = 12 pints."
+  ],
+  "why": "Each quart is 2 pints. Check: 12 ÷ 2 = 6.",
+  "say": [
+   "1 quart = 2 pints.",
+   "Big to small: multiply.",
+   "6 quarts = 12 pints."
+  ],
+  "answer": "6 quarts = 12 pints.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: the missing numbers in the table.",
+  "steps": [
+   "1 gallon = 4 quarts. Each row adds 4 quarts.",
+   "3 gallons: 3 × 4 = 12 quarts.",
+   "4 gallons: 4 × 4 = 16 quarts.",
+   "So 3 gallons = 12 quarts and 4 gallons = 16 quarts."
+  ],
+  "why": "Each gallon is 4 quarts, so multiply the gallons by 4.",
+  "say": [
+   "1 gallon = 4 quarts.",
+   "Multiply by 4.",
+   "12 quarts, 16 quarts."
+  ],
+  "answer": "3 gallons = 12 quarts and 4 gallons = 16 quarts.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "wedo-1": {
+  "goal": "We find: the missing numbers in the table.",
+  "steps": [
+   "1 pint = 2 cups. Each row adds 2 cups.",
+   "3 pints: 3 × 2 = 6 cups.",
+   "5 pints: 5 × 2 = 10 cups.",
+   "So 3 pints = 6 cups and 5 pints = 10 cups."
+  ],
+  "why": "Each pint is 2 cups, so multiply the pints by 2.",
+  "say": [
+   "1 pint = 2 cups.",
+   "Multiply by 2.",
+   "6 cups, 10 cups."
+  ],
+  "answer": "3 pints = 6 cups and 5 pints = 10 cups.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "wedo-3": {
+  "goal": "We decide: is 3 quarts = 3 pints right?",
+  "steps": [
+   "Use the fact: 1 quart = 2 pints.",
+   "3 quarts is 3 groups of 2 pints.",
+   "So circle No. 3 quarts = 6 pints."
+  ],
+  "why": "3 × 2 = 6, so there are more pints than quarts.",
+  "say": [
+   "1 quart = 2 pints.",
+   "3 groups of 2.",
+   "Circle No."
+  ],
+  "answer": "Circle No. 3 quarts = 6 pints."
+ },
+ "youdo-2": {
+  "goal": "We find: the missing numbers in the table.",
+  "steps": [
+   "1 quart = 2 pints. Each row adds 2 pints.",
+   "2 quarts: 2 × 2 = 4 pints.",
+   "4 quarts: 4 × 2 = 8 pints.",
+   "So 2 quarts = 4 pints and 4 quarts = 8 pints."
+  ],
+  "why": "Each quart is 2 pints, so multiply the quarts by 2.",
+  "say": [
+   "1 quart = 2 pints.",
+   "Multiply by 2.",
+   "4 pints, 8 pints."
+  ],
+  "answer": "2 quarts = 4 pints and 4 quarts = 8 pints.",
+  "note": "The numbers are only in the picture; taken from the guide and key."
+ },
+ "exit-1": {
+  "goal": "We find: the missing numbers in the table.",
+  "steps": [
+   "1 gallon = 4 quarts. Each row adds 4 quarts.",
+   "2 gallons: 2 × 4 = 8 quarts.",
+   "3 gallons: 3 × 4 = 12 quarts.",
+   "So 2 gallons = 8 quarts and 3 gallons = 12 quarts."
+  ],
+  "why": "Each gallon is 4 quarts, so each row is 4 more.",
+  "say": [
+   "1 gallon = 4 quarts.",
+   "Multiply by 4.",
+   "8 quarts, 12 quarts."
+  ],
+  "answer": "2 gallons = 8 quarts and 3 gallons = 12 quarts.",
+  "note": "The Exit key is empty and the table is only in the picture; the rows (2 and 3 gallons) are taken from the guide's answers 8 and 12."
+ },
+ "youdo-5": {
+  "goal": "We decide: which amount is greater.",
+  "steps": [
+   "Use the fact: 1 quart = 2 pints.",
+   "3 quarts = 3 × 2 = 6 pints.",
+   "Compare 6 pints and 10 pints.",
+   "So 3 quarts = 6 pints. Circle 10 pints. It is greater."
+  ],
+  "why": "10 is more than 6.",
+  "say": [
+   "Change quarts to pints.",
+   "3 quarts = 6 pints.",
+   "Circle 10 pints."
+  ],
+  "answer": "3 quarts = 6 pints. Circle 10 pints. It is greater."
+ },
+ "youdo-7": {
+  "goal": "We find: how many pints of milk are left.",
+  "steps": [
+   "Use the fact: 1 quart = 2 pints.",
+   "3 quarts = 3 × 2 = 6 pints.",
+   "Mr. Ali uses 2 pints: 6 − 2.",
+   "So 3 quarts = 6 pints, and 6 − 2 = 4 pints are left."
+  ],
+  "why": "6 − 2 = 4. Check: 4 + 2 = 6.",
+  "say": [
+   "3 quarts = 6 pints.",
+   "Take away 2 pints.",
+   "4 pints are left."
+  ],
+  "answer": "3 quarts = 6 pints. 6 − 2 = 4 pints are left."
  }
 }

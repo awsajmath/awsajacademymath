@@ -245,5 +245,20 @@
    "4 rows of 4 make a square."
   ],
   "answer": "4 × 4 = 16: 4 rows of 4 make a square."
+ },
+ "warm-1": {
+  "goal": "We find: 4 quarts = ? pints.",
+  "steps": [
+   "1 quart = 2 pints.",
+   "Quarts to pints is big to small, so multiply.",
+   "So 4 quarts = 4 × 2 = 8 pints."
+  ],
+  "why": "Each quart is 2 pints. Check: 8 ÷ 2 = 4.",
+  "say": [
+   "1 quart = 2 pints.",
+   "Big to small: multiply.",
+   "4 quarts = 8 pints."
+  ],
+  "answer": "4 quarts = 8 pints."
  }
 }

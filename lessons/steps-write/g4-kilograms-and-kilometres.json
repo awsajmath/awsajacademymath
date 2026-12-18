@@ -14,5 +14,285 @@
    "A rectangle has 4 right angles."
   ],
   "answer": "A rectangle has 4 right angles."
+ },
+ "pre-2": {
+  "goal": "We find: 1 m = ? cm.",
+  "steps": [
+   "Look at a meter stick.",
+   "Count the cm marks in 10s to the end.",
+   "So 1 m = 100 cm."
+  ],
+  "why": "Centi means one hundredth: 100 cm make 1 m.",
+  "say": [
+   "How many cm in 1 m?",
+   "1 m = 100 cm."
+  ],
+  "answer": "1 m = 100 cm."
+ },
+ "ido-0": {
+  "goal": "We find: 4 kg = ? g.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "kg to g is big to small, so multiply.",
+   "So 4 kg = 4 × 1,000 = 4,000 g."
+  ],
+  "why": "Each kg is 1,000 g. Check: 4,000 ÷ 1,000 = 4.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Big to small: multiply.",
+   "4 kg = 4,000 g."
+  ],
+  "answer": "4 kg = 4,000 g."
+ },
+ "ido-1": {
+  "goal": "We find: 7,000 m = ? km.",
+  "steps": [
+   "1,000 m = 1 km.",
+   "How many groups of 1,000 m are in 7,000 m?",
+   "m to km is small to big, so divide.",
+   "So 7,000 m = 7,000 ÷ 1,000 = 7 km."
+  ],
+  "why": "7 groups of 1,000 m make 7,000 m. Check: 7 × 1,000 = 7,000.",
+  "say": [
+   "1,000 m = 1 km.",
+   "Small to big: divide.",
+   "7,000 m = 7 km."
+  ],
+  "answer": "7,000 m = 7 km."
+ },
+ "ido-2": {
+  "goal": "We find: 2 kg 300 g = ? g.",
+  "steps": [
+   "Split it: 2 kg and 300 g.",
+   "1 kg = 1,000 g, so 2 kg = 2,000 g.",
+   "So 2 kg 300 g = 2,000 + 300 = 2,300 g."
+  ],
+  "why": "2 kg is 2,000 g, and 300 g more makes 2,300 g.",
+  "say": [
+   "Split it.",
+   "2 kg = 2,000 g.",
+   "Join: 2,300 g."
+  ],
+  "answer": "2 kg 300 g = 2,300 g."
+ },
+ "wedo-0": {
+  "goal": "We find: 3 kg = ? g and 8 kg = ? g and 5,000 g = ? kg.",
+  "steps": [
+   "Big to small: multiply. Small to big: divide.",
+   "3 kg: 1 kg = 1,000 g. 3 × 1,000 = 3,000.",
+   "8 kg: 8 × 1,000 = 8,000.",
+   "5,000 g: 1,000 g = 1 kg. 5,000 ÷ 1,000 = 5.",
+   "So the answers are 3,000 g, 8,000 g and 5 kg."
+  ],
+  "why": "A big unit holds many small units. Multiply to get small units. Divide to get big units.",
+  "say": [
+   "Big to small: multiply.",
+   "Small to big: divide."
+  ],
+  "answer": "3 kg = 3,000 g, 8 kg = 8,000 g and 5,000 g = 5 kg."
+ },
+ "wedo-1": {
+  "goal": "We find: 9 km = ? m and 12,000 m = ? km.",
+  "steps": [
+   "Big to small: multiply. Small to big: divide.",
+   "9 km: 1 km = 1,000 m. 9 × 1,000 = 9,000.",
+   "12,000 m: 1,000 m = 1 km. 12,000 ÷ 1,000 = 12.",
+   "So 9 km = 9,000 m and 12,000 m = 12 km."
+  ],
+  "why": "A big unit holds many small units. Multiply to get small units. Divide to get big units.",
+  "say": [
+   "Big to small: multiply.",
+   "Small to big: divide."
+  ],
+  "answer": "9 km = 9,000 m and 12,000 m = 12 km."
+ },
+ "youdo-0": {
+  "goal": "We find: 6 kg = ? g.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "kg to g is big to small, so multiply.",
+   "So 6 kg = 6 × 1,000 = 6,000 g."
+  ],
+  "why": "Each kg is 1,000 g. Check: 6,000 ÷ 1,000 = 6.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Big to small: multiply.",
+   "6 kg = 6,000 g."
+  ],
+  "answer": "6 kg = 6,000 g."
+ },
+ "youdo-1": {
+  "goal": "We find: 4,000 m = ? km.",
+  "steps": [
+   "1,000 m = 1 km.",
+   "How many groups of 1,000 m are in 4,000 m?",
+   "m to km is small to big, so divide.",
+   "So 4,000 m = 4,000 ÷ 1,000 = 4 km."
+  ],
+  "why": "4 groups of 1,000 m make 4,000 m. Check: 4 × 1,000 = 4,000.",
+  "say": [
+   "1,000 m = 1 km.",
+   "Small to big: divide.",
+   "4,000 m = 4 km."
+  ],
+  "answer": "4,000 m = 4 km."
+ },
+ "exit-0": {
+  "goal": "We find: 5 kg = ? g.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "kg to g is big to small, so multiply.",
+   "So 5 kg = 5 × 1,000 = 5,000 g."
+  ],
+  "why": "Each kg is 1,000 g. Check: 5,000 ÷ 1,000 = 5.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "Big to small: multiply.",
+   "5 kg = 5,000 g."
+  ],
+  "answer": "5 kg = 5,000 g.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: 3,000 m = ? km.",
+  "steps": [
+   "1,000 m = 1 km.",
+   "How many groups of 1,000 m are in 3,000 m?",
+   "m to km is small to big, so divide.",
+   "So 3,000 m = 3,000 ÷ 1,000 = 3 km."
+  ],
+  "why": "3 groups of 1,000 m make 3,000 m. Check: 3 × 1,000 = 3,000.",
+  "say": [
+   "1,000 m = 1 km.",
+   "Small to big: divide.",
+   "3,000 m = 3 km."
+  ],
+  "answer": "3,000 m = 3 km.",
+  "note": "The Exit key is empty; the answer is worked out from the guide."
+ },
+ "youdo-2": {
+  "goal": "We find: 15 km = ? m.",
+  "steps": [
+   "1 km = 1,000 m. Big to small: multiply by 1,000.",
+   "Write 15 in a place value chart: 1 ten and 5 ones.",
+   "× 1,000: every digit moves 3 places to the left.",
+   "1 ten becomes 1 ten thousand. 5 ones become 5 thousands.",
+   "Write 0 in each empty place up to the ones.",
+   "So 15 km = 15,000 m."
+  ],
+  "why": "Every digit moves 3 places left, so the number is 1,000 times bigger. Check: 15,000 ÷ 1,000 = 15.",
+  "say": [
+   "1 km = 1,000 m.",
+   "Big to small: multiply.",
+   "15 km = 15,000 m."
+  ],
+  "answer": "15 km = 15,000 m."
+ },
+ "youdo-5": {
+  "goal": "We find: 4,750 g = ? kg ? g.",
+  "steps": [
+   "Split 4,750: 4,000 and 750.",
+   "4,000 g = 4 kg. 750 g are left.",
+   "So 4,750 g = 4 kg 750 g."
+  ],
+  "why": "4 kg is 4,000 g, and 4,000 + 750 = 4,750.",
+  "say": [
+   "Split 4,750.",
+   "4,000 g = 4 kg.",
+   "4 kg 750 g."
+  ],
+  "answer": "4,750 g = 4 kg 750 g."
+ },
+ "wedo-2": {
+  "goal": "We find: the greater mass.",
+  "steps": [
+   "1 kg = 1,000 g, so 3 kg = 3,000 g.",
+   "Compare 3,000 g and 2,800 g.",
+   "So 3 kg = 3,000 g. Circle 3 kg. It is greater."
+  ],
+  "why": "3,000 is more than 2,800.",
+  "say": [
+   "3 kg = 3,000 g.",
+   "3,000 is more.",
+   "Circle 3 kg."
+  ],
+  "answer": "3 kg = 3,000 g. Circle 3 kg. It is greater."
+ },
+ "wedo-3": {
+  "goal": "We decide: grams to kilograms, multiply by 1,000?",
+  "steps": [
+   "1,000 g = 1 kg. A kilogram is the bigger unit.",
+   "Small to big gives fewer units, so divide.",
+   "So circle False. Grams to kilograms: divide by 1,000."
+  ],
+  "why": "There are fewer kg than g, so the number must get smaller.",
+  "say": [
+   "1,000 g = 1 kg.",
+   "Small to big: divide.",
+   "Circle False."
+  ],
+  "answer": "Circle False. Grams to kilograms: divide by 1,000."
+ },
+ "youdo-3": {
+  "goal": "We decide: True or False for each.",
+  "steps": [
+   "2 kg = 2 × 1,000 = 2,000 g, not 200 g. False.",
+   "8,000 g ÷ 1,000 = 8 kg. True.",
+   "1 km 500 m = 1,000 + 500 = 1,500 m. True.",
+   "So circle False, True, True."
+  ],
+  "why": "1 kg = 1,000 g and 1 km = 1,000 m.",
+  "say": [
+   "Use 1,000.",
+   "Check each one.",
+   "False, True, True."
+  ],
+  "answer": "Circle False, True, True."
+ },
+ "youdo-6": {
+  "goal": "We find: how many grams of flour are left.",
+  "steps": [
+   "1 kg = 1,000 g, so 2 kg = 2,000 g.",
+   "Sara uses 750 g: 2,000 − 750.",
+   "So 2 kg = 2,000 g, and 1,250 g are left."
+  ],
+  "why": "2,000 − 750 = 1,250. Check: 1,250 + 750 = 2,000.",
+  "say": [
+   "2 kg = 2,000 g.",
+   "Take away 750 g.",
+   "1,250 g are left."
+  ],
+  "answer": "2 kg = 2,000 g, and 1,250 g are left."
+ },
+ "youdo-4": {
+  "goal": "We decide: the best estimate for a bag of rice.",
+  "steps": [
+   "1 kg is about a bag of sugar.",
+   "5 g is far too light. 500 kg is far too heavy.",
+   "You can lift a bag of rice. It is like 5 bags of sugar.",
+   "So circle b) 5 kg."
+  ],
+  "why": "A bag of rice is heavy, but you can lift it.",
+  "say": [
+   "1 kg is a bag of sugar.",
+   "Rice is about 5.",
+   "Circle 5 kg."
+  ],
+  "answer": "Circle b) 5 kg."
+ },
+ "youdo-7": {
+  "goal": "We decide: why 0.5 kg = 50 g is wrong.",
+  "steps": [
+   "1 kg = 1,000 g.",
+   "0.5 is one half. Find half of 1,000 g.",
+   "So 0.5 kg = 1,000 ÷ 2 = 500 g, not 50 g."
+  ],
+  "why": "0.5 kg is half of 1 kg, and half of 1,000 g is 500 g.",
+  "say": [
+   "1 kg = 1,000 g.",
+   "0.5 is one half.",
+   "0.5 kg = 500 g."
+  ],
+  "answer": "0.5 kg = 500 g. Half of 1,000 g is 500 g."
  }
 }
