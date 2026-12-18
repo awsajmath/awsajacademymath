@@ -401,6 +401,50 @@ async function clearBtn(b) {
   }
 }
 
+// ---------------------------------------------------------------- 9: Bundles Show me plans (tools audit 18 Dec, mockup
+// 11-bundles-rebuild): the set-up is only { tens, ones }, so the plan reads the problem's words. An exchange each way
+// (tie 10 ones into a ten, untie a ten), 10 more, a count with the number hidden until the last step, a compare, and no
+// plan when the plan would not land on the problem's answer.
+async function bundlesDemo(b) {
+  if (!KEYS.includes('bundles')) return;
+  console.log('9. Bundles Show me plans (problem words, exchanges)');
+  const { ctx, p } = await open(b); await tool(p, 'bundles');
+  // [text, answers, set-up, want: { n steps, last words, eq answer, a tie / an untie step } or null]
+  const CASES = [
+    ['63 + 29 =', [92], { tens: 9, ones: 2 }, { n: 5, last: '63 + 29 = 92.', ans: '92', tie: true }],
+    ['63 − 27 =', [36], { tens: 6, ones: 3 }, { n: 5, last: '63 − 27 = 36.', ans: '36', untie: true }],
+    ['34 + 25 =', [], { tens: 3, ones: 4 }, { n: 4, last: '34 + 25 = 59.', ans: '59' }],
+    ['43 + 10 =', [53], { tens: 4, ones: 3 }, { n: 2, last: '43 + 10 = 53.', ans: '53' }],
+    ['2 tens 6 ones =', [26], { tens: 2, ones: 6 }, { n: 3, last: '2 tens and 6 ones is 26.', ans: '26' }],
+    ['Circle the greater number. 47 74', [74], { tens: 4, ones: 7 }, { n: 3, last: '74 is greater.', ans: '&lt;' }],
+    ['35 + 21 =', [99], { tens: 3, ones: 5 }, null],
+    ['Count in 10s: 20, , 40', [30], { tens: 4, ones: 0 }, null],
+  ];
+  for (const [text, ans, cfg, want] of CASES) {
+    const r = await p.evaluate(([text, ans, cfg]) => {
+      const TK = window.AwsajTK, d = TK.defs.bundles, P = { text, ex: TK.probExpr(text), ans, gives: [] };
+      const S0 = d.init(Object.assign({ k: 'bundles' }, cfg), {}); S0.rev = {}; S0.col = { h: [], t: [], o: [] };
+      const plan = d.demo({ start: JSON.stringify(S0) }, P); if (!plan) return { plan: null };
+      const S = JSON.parse(JSON.stringify(S0)), pics = [];
+      plan.steps.forEach(st => { st.run && st.run(S); pics.push(JSON.parse(JSON.stringify(S.dm || null))); });
+      const says = plan.steps.map(st => st.say.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').replace(/ ([.,])/g, '$1').trim());
+      return { plan: true, n: says.length, says, last: says[says.length - 1], eq0: plan.eq(false), eq1: plan.eq(true),
+        tie: pics.some(D => D && D.ring && D.arrow === 'tie' && D.T.some(x => x.s === 'new')), untie: pics.some(D => D && D.arrow === 'untie' && D.T.some(x => x.s === 'ghost') && D.O.filter(x => x.s === 'new').length === 10),
+        anim: plan.steps.slice(1).every(st => typeof st.anim === 'function') };
+    }, [text, ans, cfg]);
+    if (!want) { ok(!r.plan, `bundles "${text}" (${ans}): no Show me plan`); continue; }
+    ok(r.plan, `bundles "${text}": Show me has a plan`); if (!r.plan) continue;
+    ok(r.n === want.n, `bundles "${text}": ${want.n} steps (${r.n}: ${r.says.join(' / ').slice(0, 200)})`);
+    ok(r.last.includes(want.last) && /Why\?/.test(r.last) && /Class echo/.test(r.last), `bundles "${text}": the last step says "${want.last}" with Why and Class echo ("${r.last}")`);
+    ok(!/eq-a/.test(r.eq0) && r.eq1.includes(`<span class="eq-a">${want.ans}</span>`), `bundles "${text}": the answer box is empty, then ${want.ans} in blue`);
+    if (want.tie) ok(r.tie, `bundles "${text}": a step rings 10 ones and ties them into a new ten`);
+    if (want.untie) ok(r.untie, `bundles "${text}": a step unties a ten into 10 ones`);
+    ok(r.anim, `bundles "${text}": each step after the first moves the picture from the step before`);
+  }
+  ok(!p.errs.length, `bundles plans: no console errors (${p.errs.join(' | ').slice(0, 200)})`);
+  await ctx.close();
+}
+
 // ---------------------------------------------------------------- screenshots for Tim (1366 x 768, normal and A+ x2)
 async function shots(b) {
   if (!SHOTS) return;
@@ -424,7 +468,7 @@ async function shots(b) {
 (async () => {
   const t0 = Date.now();
   const b = await chromium.launch();
-  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await shots(b); } finally { await b.close(); }
+  try { await frame(b); await load(b); await steps(b); await clearBtn(b); await bundlesDemo(b); await shots(b); } finally { await b.close(); }
   console.log(`\n${passes} passed, ${fails} failed (${Math.round((Date.now() - t0) / 1000)} s)`);
   if (fails) { console.log(failList.map(x => ' - ' + x).join('\n')); process.exit(1); }
 })();
