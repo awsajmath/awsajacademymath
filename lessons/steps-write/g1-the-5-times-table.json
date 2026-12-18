@@ -331,21 +331,21 @@
   "answer": "Jack gets 30 dirhams change."
  },
  "youdo-7": {
-  "goal": "We decide: is Tiny right that 5 × 7 = 30?",
+  "goal": "We decide: is Asma right that 5 × 7 = 30?",
   "steps": [
    "5 × 7 is the same as 7 × 5.",
    "Make 7 jumps of 5: 5, 10, 15, 20, 25, 30, 35.",
    "We land on 35, not 30.",
-   "So Tiny is not right. 5 × 7 = 35. Circle No."
+   "So Asma is not right. 5 × 7 = 35. Circle No."
   ],
   "why": "7 jumps of 5 land on 35. 30 is only 6 jumps.",
   "say": [
    "5 × 7 is 7 × 5.",
    "7 jumps of 5.",
    "We land on 35, not 30.",
-   "Tiny is not right."
+   "Asma is not right."
   ],
-  "answer": "No, Tiny is not right. 5 × 7 = 35."
+  "answer": "No, Asma is not right. 5 × 7 = 35."
  },
  "exit-0": {
   "goal": "We find: 10 × 5 = ? and ? × 5 = 15",

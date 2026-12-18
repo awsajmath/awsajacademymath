@@ -230,7 +230,7 @@
   "answer": "B is nearly empty."
  },
  "wedo-2": {
-  "goal": "We decide: how can Tiny check?",
+  "goal": "We decide: how can Dhiyab check?",
   "steps": [
    "The bottle and the pot are different shapes.",
    "Looking is not enough.",
@@ -243,7 +243,7 @@
    "looking is not enough.",
    "I pour to check."
   ],
-  "answer": "Tiny can pour one into the other."
+  "answer": "Dhiyab can pour one into the other."
  },
  "youdo-0": {
   "goal": "We decide: which glass is empty?",
@@ -307,7 +307,7 @@
   "note": "The guide's teaching point is cut off; the water lines are only in the picture. Both verdicts are from the key."
  },
  "exit-1": {
-  "goal": "We decide: how can Tiny check?",
+  "goal": "We decide: how can Asma check?",
   "steps": [
    "The tall glass and the wide glass are different shapes.",
    "Looking at which is taller is not enough.",
@@ -320,6 +320,6 @@
    "looking is not enough.",
    "I pour to check."
   ],
-  "answer": "Tiny can pour one into the other."
+  "answer": "Asma can pour one into the other."
  }
 }

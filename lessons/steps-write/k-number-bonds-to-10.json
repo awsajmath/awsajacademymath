@@ -297,13 +297,13 @@
   "answer": "Mo has 6 candies."
  },
  "youdo-6": {
-  "goal": "We decide: Tiny says 5 + 4 = 10. Is Tiny right?",
+  "goal": "We decide: Nasser says 5 + 4 = 10. Is Nasser right?",
   "steps": [
    "Count the red: 5.",
    "Count the yellow: 4.",
    "Is the frame full? No, 1 is empty.",
    "5 and 4 make 9, not 10.",
-   "So no, Tiny is not right. 5 + 5 = 10."
+   "So no, Nasser is not right. 5 + 5 = 10."
   ],
   "why": "The frame is not full. 5 + 4 = 9.",
   "say": [

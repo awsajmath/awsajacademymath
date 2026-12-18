@@ -197,18 +197,18 @@
   "steps": [
    "Split 7 into 5 + 2. Both parts are groups of 4.",
    "5 × 4 = 20.",
-   "2 × 4 = 8. Tiny added only 2.",
+   "2 × 4 = 8. Khadija added only 2.",
    "20 + 8 = 28, not 22. False.",
-   "So Tiny is wrong: False. 7 × 4 = 28."
+   "So Khadija is wrong: False. 7 × 4 = 28."
   ],
-  "why": "Tiny added 2, not 2 fours. 5 × 4 + 2 × 4 = 20 + 8 = 28.",
+  "why": "Khadija added 2, not 2 fours. 5 × 4 + 2 × 4 = 20 + 8 = 28.",
   "say": [
    "5 × 4 = 20.",
    "2 × 4 = 8.",
    "20 + 8 = 28.",
-   "Not 22. Tiny is wrong."
+   "Not 22. Khadija is wrong."
   ],
-  "answer": "Tiny is wrong, so it is False, because 7 × 4 = 28."
+  "answer": "Khadija is wrong, so it is False, because 7 × 4 = 28."
  },
  "youdo-0": {
   "goal": "We find: 5 × 7 = ? and 7 × 5 = ?",

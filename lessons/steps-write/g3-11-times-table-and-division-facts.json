@@ -200,15 +200,15 @@
    "10 × 11 = 110. It is not one digit repeated.",
    "11 × 11 = 121. It is not one digit repeated.",
    "One number that breaks the rule makes it false.",
-   "So Tiny is wrong. Circle False."
+   "So Fatima is wrong. Circle False."
   ],
   "why": "110 and 121 are in the 11s, but they do not repeat one digit.",
   "say": [
    "10 × 11 = 110.",
    "11 × 11 = 121.",
-   "No repeated digit. Tiny is wrong."
+   "No repeated digit. Fatima is wrong."
   ],
-  "answer": "Tiny is wrong, so we circle False."
+  "answer": "Fatima is wrong, so we circle False."
  },
  "youdo-0": {
   "goal": "We find: 11 × 3 = ? (use 10 and 1)",

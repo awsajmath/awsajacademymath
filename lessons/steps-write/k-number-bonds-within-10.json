@@ -317,12 +317,12 @@
   "answer": "The other part is 2."
  },
  "exit-1": {
-  "goal": "We decide: Tiny says 5 + 1 is a bond to 5. Is Tiny right?",
+  "goal": "We decide: Joud says 5 + 1 is a bond to 5. Is Joud right?",
   "steps": [
    "Count the counters: 5 and 1.",
    "Start at 5. Count on 1: 6.",
    "The whole is 6, not 5.",
-   "So no, Tiny is not right. 5 + 1 = 6."
+   "So no, Joud is not right. 5 + 1 = 6."
   ],
   "why": "5 + 1 makes 6, not 5.",
   "say": [

@@ -117,7 +117,7 @@
    "Ones: 2 − 2 = 0.",
    "Write 0 in the ones place.",
    "5 hundreds, 3 tens, 0 ones.",
-   "Tiny lost the 0 that holds the ones place.",
+   "Nasser lost the 0 that holds the ones place.",
    "So circle False. 532 − 2 = 530."
   ],
   "why": "0 ones still fills the ones place, so the answer is 530.",

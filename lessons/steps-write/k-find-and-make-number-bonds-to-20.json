@@ -172,7 +172,7 @@
   "answer": "The missing part is 2."
  },
  "wedo-2": {
-  "goal": "We decide: Tiny says 14 + 16 = 20. True or false?",
+  "goal": "We decide: Rania says 14 + 16 = 20. True or false?",
   "steps": [
    "Build 14 on the frames.",
    "Count the empty boxes: 6.",

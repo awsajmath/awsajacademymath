@@ -175,21 +175,21 @@
   "answer": "5 children do not wear glasses."
  },
  "wedo-2": {
-  "goal": "We find: Tiny's number. 4 more than it is 6.",
+  "goal": "We find: Luay's number. 4 more than it is 6.",
   "steps": [
-   "Tiny says: 4 more than my number is 6.",
+   "Luay says: 4 more than my number is 6.",
    "The whole is 6. One part is 4.",
    "Count on from 4 to 6: 5, 6.",
    "That is 2.",
-   "So Tiny's number is 2. 2 + 4 = 6."
+   "So Luay's number is 2. 2 + 4 = 6."
   ],
   "why": "2 and 4 make 6, so 4 more than 2 is 6.",
   "say": [
    "6 is the whole.",
    "4 is a part.",
-   "Tiny's number is 2."
+   "Luay's number is 2."
   ],
-  "answer": "Tiny's number is 2."
+  "answer": "Luay's number is 2."
  },
  "youdo-0": {
   "goal": "We find: 8 marbles, 5 are out. How many are in the cup?",

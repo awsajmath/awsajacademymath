@@ -120,7 +120,7 @@
   "answer": "31 rounds to 0."
  },
  "wedo-4": {
-  "goal": "We decide: is Tiny right that 523 rounds to 520?",
+  "goal": "We decide: is Dhiyab right that 523 rounds to 520?",
   "steps": [
    "We round to the nearest 100, so the answer has 00 at the end.",
    "523 is between 500 and 600.",

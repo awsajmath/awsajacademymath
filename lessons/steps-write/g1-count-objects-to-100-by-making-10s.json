@@ -82,14 +82,14 @@
   "answer": "There are 48 cubes."
  },
  "wedo-3": {
-  "goal": "We decide: Tiny says there are 24 straws. Is Tiny right?",
+  "goal": "We decide: Luay says there are 24 straws. Is Luay right?",
   "steps": [
    "Count the bundles first: 10, 20, 30, 40.",
    "Count on the 2 loose straws: 41, 42.",
    "The number is 42, not 24.",
    "So circle No. The number is 42."
   ],
-  "why": "4 bundles is 40, and 2 more is 42. Tiny put the tens and ones in the wrong places.",
+  "why": "4 bundles is 40, and 2 more is 42. Luay put the tens and ones in the wrong places.",
   "say": [
    "Count the bundles first, then the ones.",
    "40 and 2 more",

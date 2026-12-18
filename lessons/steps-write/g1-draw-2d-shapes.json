@@ -132,14 +132,14 @@
   "answer": "For example, an L shape: a hexagon has 6 sides and 6 vertices."
  },
  "wedo-1": {
-  "goal": "We decide: is Tiny's shape a triangle?",
+  "goal": "We decide: is Nouf's shape a triangle?",
   "steps": [
    "A triangle has 3 straight sides.",
-   "Lay a ruler on each side of Tiny's shape.",
+   "Lay a ruler on each side of Nouf's shape.",
    "The sides curve. They are not straight.",
    "So circle No. The sides are not straight."
   ],
-  "why": "A triangle needs straight sides, and Tiny's sides are curved.",
+  "why": "A triangle needs straight sides, and Nouf's sides are curved.",
   "say": [
    "Sides must be straight.",
    "The sides are not straight.",

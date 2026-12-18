@@ -165,7 +165,7 @@
   "answer": "B is half full."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that they have the same water?",
+  "goal": "We decide: is Eman right that they have the same water?",
   "steps": [
    "The water is at the same height.",
    "B is wider than A.",
@@ -227,7 +227,7 @@
   "note": "Empty Exit key; the answer is from the guide."
  },
  "youdo-6": {
-  "goal": "We decide: is Tiny right that they have the same water?",
+  "goal": "We decide: is Tariq right that they have the same water?",
   "steps": [
    "The water is at the same height.",
    "A is wider than B.",

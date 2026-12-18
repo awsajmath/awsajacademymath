@@ -61,7 +61,7 @@
   "say": [
    "A 0 holds the tens place.",
    "153 − 50 = 103.",
-   "Tiny is not right."
+   "Tariq is not right."
   ],
   "answer": "No. 153 − 50 = 103."
  },
@@ -138,14 +138,14 @@
    "50 is 5 tens, not 5 ones.",
    "8 tens − 5 tens = 3 tens.",
    "The hundreds and ones stay.",
-   "Tiny took away 5 ones.",
+   "Khawla took away 5 ones.",
    "So circle No. 487 − 50 = 437."
   ],
   "why": "50 is 5 tens, so the tens digit changes, not the ones.",
   "say": [
    "50 is 5 tens.",
    "487 − 50 = 437.",
-   "Tiny is not right."
+   "Khawla is not right."
   ],
   "answer": "No. 487 − 50 = 437."
  },

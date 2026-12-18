@@ -137,7 +137,7 @@
   "answer": "The numbers that round to 4,000: 3,850, 4,230."
  },
  "wedo-3": {
-  "goal": "We decide: is Tiny right that 6,432 rounds to 5,000?",
+  "goal": "We decide: is Rania right that 6,432 rounds to 5,000?",
   "steps": [
    "6,432 is between 6,000 and 7,000.",
    "Mark halfway: 6,500. 6,432 is before halfway.",

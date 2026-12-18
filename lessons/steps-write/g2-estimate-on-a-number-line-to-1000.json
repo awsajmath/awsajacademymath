@@ -294,12 +294,12 @@
   "answer": "Draw 506 near 500, 545 just before 550, 599 near 600."
  },
  "youdo-8": {
-  "goal": "We decide: is Tiny's arrow right for 109?",
+  "goal": "We decide: is Dawood's arrow right for 109?",
   "steps": [
    "The line goes from 100 to 200. Halfway is 150.",
    "109 is less than 150.",
    "109 is only 9 more than 100.",
-   "Tiny's arrow is near 200.",
+   "Dawood's arrow is near 200.",
    "So circle No. 109 goes just after 100."
   ],
   "why": "109 is 100 and 9 more, so it is very close to 100.",

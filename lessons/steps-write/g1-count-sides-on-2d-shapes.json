@@ -123,22 +123,22 @@
   "answer": "This shape has 12 sides."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that it is a pentagon?",
+  "goal": "We decide: is Majid right that it is a pentagon?",
   "steps": [
-   "Look at Tiny's orange marks.",
+   "Look at Majid's orange marks.",
    "Find the side with no mark.",
    "Count all the sides: 6.",
    "A pentagon has 5 sides. 6 is not 5.",
-   "So Tiny is not right. Circle No. It has 6 sides."
+   "So Majid is not right. Circle No. It has 6 sides."
   ],
-  "why": "Tiny missed a side. The shape has 6 sides, so it is not a pentagon.",
+  "why": "Majid missed a side. The shape has 6 sides, so it is not a pentagon.",
   "say": [
    "Every side needs a mark.",
-   "Tiny missed a side.",
+   "Majid missed a side.",
    "It has 6 sides.",
    "I circle No."
   ],
-  "answer": "No, Tiny is not right: it has 6 sides."
+  "answer": "No, Majid is not right: it has 6 sides."
  },
  "wedo-3": {
   "goal": "We decide: is Kim right that it is a square?",
@@ -208,12 +208,12 @@
   "answer": "A hexagon has 6 sides."
  },
  "youdo-3": {
-  "goal": "We decide: is Tiny right that it is a triangle?",
+  "goal": "We decide: is Amal right that it is a triangle?",
   "steps": [
    "Put a dot at one corner.",
    "Mark and count each side: 4.",
    "A triangle has 3 sides. 4 is not 3.",
-   "So Tiny is not right. Circle No. It has 4 sides."
+   "So Amal is not right. Circle No. It has 4 sides."
   ],
   "why": "The arrow has 4 sides, and a triangle has only 3.",
   "say": [
@@ -221,7 +221,7 @@
    "It has 4 sides, not 3.",
    "I circle No."
   ],
-  "answer": "No, Tiny is not right: it has 4 sides, and a triangle has 3."
+  "answer": "No, Amal is not right: it has 4 sides, and a triangle has 3."
  },
  "youdo-4": {
   "goal": "We find: the shapes with 4 sides.",

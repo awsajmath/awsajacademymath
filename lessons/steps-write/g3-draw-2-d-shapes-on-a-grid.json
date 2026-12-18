@@ -86,12 +86,12 @@
   "answer": "D is at (6, 2)."
  },
  "youdo-7": {
-  "goal": "We decide: is Tiny right that this is not a square? Circle True or False.",
+  "goal": "We decide: is Eman right that this is not a square? Circle True or False.",
   "steps": [
    "Measure each side with a paper strip. All 4 are equal.",
    "Put a paper corner at each vertex. All 4 are right angles.",
    "Turning a shape does not change it.",
-   "Tiny is not right.",
+   "Eman is not right.",
    "So circle False. It is a square, just turned."
   ],
   "why": "It has 4 equal sides and 4 right angles, so it is a square even when turned.",
@@ -99,9 +99,9 @@
    "A turned square",
    "is still a square.",
    "4 equal sides, 4 right angles.",
-   "Tiny is not right."
+   "Eman is not right."
   ],
   "answer": "False: it is a turned square with 4 equal sides and 4 right angles.",
-  "note": "The card's explain line reads \"It has 4 equal and 4 right angles.\" (the word \"sides\" is missing). The guide's class echo says \"Tiny is [false]\"; the say lines use \"Tiny is not right.\""
+  "note": "The card's explain line reads \"It has 4 equal and 4 right angles.\" (the word \"sides\" is missing). The guide's class echo says \"Eman is [false]\"; the say lines use \"Eman is not right.\""
  }
 }

@@ -161,7 +161,7 @@
   "answer": "Draw a matching half on the right of the red line."
  },
  "wedo-3": {
-  "goal": "We decide: is Tiny's idea, “I shaded the bigger half,” true or false?",
+  "goal": "We decide: is Nouf's idea, “I shaded the bigger half,” true or false?",
   "steps": [
    "Look at the 2 parts. One part is bigger.",
    "Halves are always equal.",

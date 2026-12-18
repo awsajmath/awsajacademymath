@@ -79,14 +79,14 @@
   "answer": "5² = 25 and 5³ = 125."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that 3² = 6?",
+  "goal": "We decide: is Eman right that 3² = 6?",
   "steps": [
    "3² means 3 × 3, not 3 × 2.",
    "Build 3 rows of 3.",
    "Count: 3, 6, 9.",
    "So circle False. 3² = 9."
   ],
-  "why": "3 × 3 = 9. Tiny did 3 × 2.",
+  "why": "3 × 3 = 9. Eman did 3 × 2.",
   "say": [
    "3 squared is 3 × 3.",
    "Not 3 × 2.",
