@@ -62,7 +62,7 @@
   "answer": "476 > 467."
  },
  "pre-1": {
-  "goal": "We find: the greatest number, 234, 432 and 324.",
+  "goal": "We find: the greatest number, 234, 432 or 324.",
   "steps": [
    "Compare the hundreds: 2, 4 and 3.",
    "So 432 is the greatest. Circle 432."

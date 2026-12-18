@@ -147,7 +147,7 @@
    "Line up the digits. Start at the left.",
    "The thousands are the same. Compare the hundreds: 0, 9 and 9.",
    "9,909 and 9,990 have the same hundreds. Compare the tens: 0 and 9.",
-   "So 9,990 is the greatest. Circle 9,990."
+   "So 9,990 is the greatest. The tens tell us. Circle 9,990."
   ],
   "why": "Start at the left. The first column that is different decides.",
   "say": [

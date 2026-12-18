@@ -35,7 +35,7 @@
   "goal": "We find: the missing part in 562 = 500 + 50 + ?.",
   "steps": [
    "50 uses 5 of the 6 tens. Exchange the last ten for 10 ones.",
-   "10 ones and 2 ones make 12 ones.",
+   "Add the 10 ones to the 2 ones.",
    "So 562 = 500 + 50 + 12."
   ],
   "why": "1 ten is the same as 10 ones. The parts change, the whole stays the same.",

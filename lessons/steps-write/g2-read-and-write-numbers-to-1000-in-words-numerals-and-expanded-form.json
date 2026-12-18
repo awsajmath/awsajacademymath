@@ -97,15 +97,14 @@
   "goal": "We find: the number shown.",
   "steps": [
    "Look at the chart. Each digit sits in its column.",
-   "Hundreds: 5. Tens: 0. Ones: 8.",
-   "No tens: write 0. The 0 holds the place.",
+   "Hundreds: 5. Tens: 0. Ones: 8. The 0 holds the place.",
    "Read the digits from the left.",
    "Write each value: the digit, then a 0 for each place after it.",
    "So the number is 508. 508 = 500 + 8."
   ],
-  "why": "Each count is the digit in its column: 5 hundreds, 0 tens and 8 ones is 508.",
+  "why": "Each digit sits in its column: 5 hundreds, 0 tens and 8 ones is 508.",
   "say": [
-   "Count each column.",
+   "Read each column.",
    "The 0 holds the place.",
    "Read the digits from the left.",
    "The number is 508."
@@ -137,7 +136,7 @@
    "Read the digits from the left.",
    "So the numeral is 423."
   ],
-  "why": "Each part of the name goes over its column. A column with no part gets a 0.",
+  "why": "Each part of the name goes over its column.",
   "say": [
    "Each part over its column.",
    "Read the digits from the left.",
@@ -201,9 +200,9 @@
    "Read the digits from the left.",
    "So the number is 153."
   ],
-  "why": "Each count is the digit in its column: 1 hundred, 5 tens and 3 ones is 153.",
+  "why": "Each digit sits in its column: 1 hundred, 5 tens and 3 ones is 153.",
   "say": [
-   "Count each column.",
+   "Read each column.",
    "Read the digits from the left.",
    "The number is 153."
   ],
@@ -215,13 +214,13 @@
   "steps": [
    "Look at the chart. Each digit sits in its column.",
    "Hundreds: 4. Tens: 0. Ones: 6.",
-   "No tens: write 0. The 0 holds the place.",
+   "The tens digit is 0. The 0 holds the place.",
    "Read the digits from the left.",
    "So the number is 406."
   ],
-  "why": "Each count is the digit in its column: 4 hundreds, 0 tens and 6 ones is 406.",
+  "why": "Each digit sits in its column: 4 hundreds, 0 tens and 6 ones is 406.",
   "say": [
-   "Count each column.",
+   "Read each column.",
    "The 0 holds the place.",
    "Read the digits from the left.",
    "The number is 406."
@@ -237,9 +236,9 @@
    "Read the digits from the left.",
    "So the number is 271."
   ],
-  "why": "Each count is the digit in its column: 2 hundreds, 7 tens and 1 one is 271.",
+  "why": "Each digit sits in its column: 2 hundreds, 7 tens and 1 one is 271.",
   "say": [
-   "Count each column.",
+   "Read each column.",
    "Read the digits from the left.",
    "The number is 271."
   ],
@@ -305,7 +304,7 @@
    "Read the digits from the left.",
    "So the numeral is 239."
   ],
-  "why": "Each part of the name goes over its column. A column with no part gets a 0.",
+  "why": "Each part of the name goes over its column.",
   "say": [
    "Each part over its column.",
    "Read the digits from the left.",

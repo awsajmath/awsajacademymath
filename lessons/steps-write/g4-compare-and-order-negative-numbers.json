@@ -31,7 +31,7 @@
   "answer": "24 < 42."
  },
  "pre-2": {
-  "goal": "We find: the greatest number, 35, 53 and 5.",
+  "goal": "We find: the greatest number, 35, 53 or 5.",
   "steps": [
    "5 has no tens. Compare the tens: 3 and 5.",
    "So 53 is the greatest. Circle 53."

@@ -81,7 +81,7 @@
    "226 is 2 hundreds, 2 tens and 6 ones.",
    "10 uses 1 of the 2 tens. 1 ten is left.",
    "Exchange that ten for 10 ones.",
-   "10 ones and 6 ones make 16 ones.",
+   "Add the 10 ones to the 6 ones.",
    "So 226 = 200 + 10 + 16."
   ],
   "why": "1 ten is the same as 10 ones. The parts change, the whole stays the same.",
@@ -186,9 +186,9 @@
    "20 tens and 4 tens make 24 tens.",
    "So 345 = 100 + 240 + 5."
   ],
-  "why": "1 hundred is the same as 10 tens. The parts change, the whole stays the same.",
+  "why": "1 hundred is the same as 10 tens, so 2 hundreds is 20 tens. The parts change, the whole stays the same.",
   "say": [
-   "Exchange 1 hundred for 10 tens.",
+   "Exchange 2 hundreds for 20 tens.",
    "Now 24 tens.",
    "The whole stays 345."
   ],
@@ -218,7 +218,7 @@
    "427 is 4 hundreds, 2 tens and 7 ones.",
    "10 uses 1 of the 2 tens. 1 ten is left.",
    "Exchange that ten for 10 ones.",
-   "10 ones and 7 ones make 17 ones.",
+   "Add the 10 ones to the 7 ones.",
    "So 427 = 400 + 10 + 17."
   ],
   "why": "1 ten is the same as 10 ones. The parts change, the whole stays the same.",

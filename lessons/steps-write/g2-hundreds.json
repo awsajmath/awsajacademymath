@@ -152,15 +152,16 @@
   "answer": "4 tens is 40."
  },
  "pre-2": {
-  "goal": "We find: how many the hundreds show.",
+  "goal": "We find: the number the hundreds show.",
   "steps": [
-   "Count the flats in 100s. No tens and no ones: write 0, 0.",
-   "So there are 300."
+   "Count the flats in 100s.",
+   "No tens and no ones: write a 0 in each.",
+   "So the number is 300."
   ],
   "why": "Each count is the digit in its column: 3 hundreds, 0 tens and 0 ones is 300.",
   "say": [
    "Count in 100s.",
-   "There are 300."
+   "The number is 300."
   ],
   "answer": "There are 3 hundreds: 300.",
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."

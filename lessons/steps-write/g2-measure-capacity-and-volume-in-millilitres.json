@@ -14,7 +14,7 @@
   "answer": "1 liter = 1,000 milliliters."
  },
  "warm-2": {
-  "goal": "We find: the greatest number, 615, 651 and 156.",
+  "goal": "We find: the greatest number, 615, 651 or 156.",
   "steps": [
    "Compare the hundreds: 6, 6 and 1.",
    "615 and 651 have the same hundreds. Compare the tens: 1 and 5.",

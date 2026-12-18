@@ -142,7 +142,7 @@
   "answer": "1.47 > 0.76."
  },
  "youdo-3": {
-  "goal": "We find: the greatest number, 0.75, 0.8, 0.09 and 0.5.",
+  "goal": "We find: the greatest number, 0.75, 0.8, 0.09 or 0.5.",
   "steps": [
    "Line up the digits. Start at the left.",
    "Write 0 in the empty places: 0.80 and 0.50. Now each has 2 decimal places.",
@@ -232,7 +232,7 @@
    "Line up the digits. Start at the left.",
    "0.5 and 0.72: write 0.5 as 0.50. Tenths: 5 and 7. 0.5 is less. True.",
    "3.08 and 3.8: write 3.8 as 3.80. Tenths: 0 and 8. 3.08 is less. False.",
-   "So circle True and False."
+   "So circle True, then False."
   ],
   "why": "Find the first different column. Then read the sign.",
   "say": [

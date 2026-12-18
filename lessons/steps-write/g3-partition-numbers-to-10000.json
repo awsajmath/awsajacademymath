@@ -278,8 +278,7 @@
   "goal": "We find: the number shown.",
   "steps": [
    "The counters are gray: the column tells their value. Write each count in its box.",
-   "Thousands: 5. Hundreds: 3. Tens: 0. Ones: 8.",
-   "No tens: write 0. The 0 holds the place.",
+   "Thousands: 5. Hundreds: 3. Tens: none, write 0. Ones: 8.",
    "Read the digits from the left.",
    "Write each value: the digit, then a 0 for each place after it.",
    "So the number is 5,308. 5,308 = 5,000 + 300 + 8."

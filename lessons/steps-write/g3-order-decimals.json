@@ -44,7 +44,7 @@
   "answer": "2.38 is the greater number."
  },
  "pre-2": {
-  "goal": "We find: the smallest number, 257, 252, 207 and 527.",
+  "goal": "We find: the smallest number, 257, 252, 207 or 527.",
   "steps": [
    "Compare the hundreds: 2, 2, 2 and 5.",
    "257, 252 and 207 have the same hundreds. Compare the tens: 5, 5 and 0.",

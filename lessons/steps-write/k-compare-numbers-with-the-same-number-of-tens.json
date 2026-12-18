@@ -67,15 +67,15 @@
    "The tens are the same.",
    "Compare the ones: 2 and 5.",
    "2 is less than 5.",
-   "So 55 is greater. Write 55."
+   "So 55 is greater than 52. Write 55, then 52."
   ],
   "why": "The first different column decides: 5 ones is more than 2 ones.",
   "say": [
    "Start at the left.",
    "First different column: the ones.",
-   "55 is greater."
+   "55 is greater than 52."
   ],
-  "answer": "55 is the greater number.",
+  "answer": "55 is greater than 52.",
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "ido-1": {
@@ -144,7 +144,7 @@
   "answer": "26 < 29 and 93 > 92."
  },
  "wedo-3": {
-  "goal": "We find: the smallest number, 74, 79 and 77.",
+  "goal": "We find: the smallest number, 74, 79 or 77.",
   "steps": [
    "Line up the digits. Start at the left.",
    "The tens are the same. Compare the ones: 4, 9 and 7.",

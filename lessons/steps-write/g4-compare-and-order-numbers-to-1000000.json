@@ -222,7 +222,7 @@
    "206,000 and 260,000: same hundred thousands. Ten thousands: 0 and 6. 206,000 is less. True.",
    "54,321 and 543,210: 54,321 has no hundred thousands. 54,321 is less. False.",
    "1,000,000 and 999,999: 999,999 has no millions. 1,000,000 is greater. True.",
-   "So circle True, False and True."
+   "So circle True, then False, then True."
   ],
   "why": "Find the first different column. Then read the sign.",
   "say": [

@@ -147,7 +147,7 @@
   "say": [
    "Line up under 0.7.",
    "Start at the left.",
-   "Circle each one less than 0.7."
+   "Circle the one less than 0.7."
   ],
   "answer": "0.698."
  },
@@ -158,7 +158,7 @@
    "0.09 and 0.1: write 0.1 as 0.10. Tenths: 0 and 1. 0.09 is less. False.",
    "4.3 and 4.30: write 4.3 as 4.30. They are equal. True.",
    "0.25 and 0.205: write 0.25 as 0.250. Hundredths: 5 and 0. 0.25 is greater. False.",
-   "So circle False, True and False."
+   "So circle False, then True, then False."
   ],
   "why": "Find the first different column. Then read the sign.",
   "say": [

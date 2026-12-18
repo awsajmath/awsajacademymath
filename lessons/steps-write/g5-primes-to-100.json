@@ -334,7 +334,7 @@
   "answer": "30 = 2 × 3 × 5."
  },
  "warm-2": {
-  "goal": "We find: the smallest number, 0.5, 0.45 and 0.54.",
+  "goal": "We find: the smallest number, 0.5, 0.45 or 0.54.",
   "steps": [
    "Write 0 in the empty places: 0.50. Now each has 2 decimal places.",
    "The ones are the same. Compare the tenths: 5, 4 and 5.",

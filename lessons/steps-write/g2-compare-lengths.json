@@ -329,7 +329,7 @@
   "answer": "The red ribbon is 55 cm longer."
  },
  "warm-2": {
-  "goal": "We find: <, > or = for 405 and 450.",
+  "goal": "We find: < or > for 405 and 450.",
   "steps": [
    "The hundreds are the same. Compare the tens: 0 and 5.",
    "0 is less than 5.",

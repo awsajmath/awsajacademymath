@@ -243,7 +243,7 @@
   "note": "Some numbers are only in the card picture or choice chips."
  },
  "youdo-6": {
-  "goal": "We find: the greatest number, 489, 498, 849 and 839.",
+  "goal": "We find: the greatest number, 489, 498, 849 or 839.",
   "steps": [
    "Line up the digits. Start at the left.",
    "Compare the hundreds: 4, 4, 8 and 8.",
