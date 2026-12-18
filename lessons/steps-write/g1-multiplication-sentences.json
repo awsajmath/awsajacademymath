@@ -45,5 +45,83 @@
    "60 is 6 tens."
   ],
   "answer": "60 = 6 tens."
+ },
+ "wedo-1": {
+  "goal": "We find: the total of 4 groups of 5.",
+  "steps": [
+   "Draw 4 circles.",
+   "Draw 5 dots in each circle.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "So 4 × 5 = 20."
+  ],
+  "why": "4 groups of 5 make 20.",
+  "say": [
+   "4 groups of 5.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "wedo-2": {
+  "goal": "We find: 2 × 5 and 5 × 2. We say what is the same.",
+  "steps": [
+   "2 × 5 is 2 groups of 5: 5, 10.",
+   "5 × 2 is 5 groups of 2: 2, 4, 6, 8, 10.",
+   "The numbers change places. The total stays the same.",
+   "So 2 × 5 = 10 and 5 × 2 = 10. Same total."
+  ],
+  "why": "Both use the same numbers, so both make 10.",
+  "say": [
+   "2 × 5 = 10.",
+   "5 × 2 = 10.",
+   "Same total."
+  ],
+  "answer": "2 × 5 = 10 and 5 × 2 = 10. The total is the same."
+ },
+ "youdo-2": {
+  "goal": "We find: the total of 2 groups of 4.",
+  "steps": [
+   "Draw 2 circles.",
+   "Draw 4 dots in each circle.",
+   "Count in 4s, 2 times: 4, 8.",
+   "So 2 × 4 = 8."
+  ],
+  "why": "2 groups of 4 make 8.",
+  "say": [
+   "4, 8.",
+   "2 × 4 = 8."
+  ],
+  "answer": "2 × 4 = 8."
+ },
+ "youdo-4": {
+  "goal": "We find: 3 groups of 5 and 3 × 5.",
+  "steps": [
+   "3 groups of 5 and 3 × 5 mean the same.",
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 3 groups of 5 = 15 and 3 × 5 = 15."
+  ],
+  "why": "3 × 5 says 3 groups of 5, so both are 15.",
+  "say": [
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 groups of 5 = 15. 3 × 5 = 15."
+ },
+ "youdo-5": {
+  "goal": "We decide: <, > or = for 2 × 3 and 3 × 2.",
+  "steps": [
+   "Find 2 × 3: 3, 6. It is 6.",
+   "Find 3 × 2: 2, 4, 6. It is 6.",
+   "Both totals are 6.",
+   "So 2 × 3 = 3 × 2. Write =."
+  ],
+  "why": "The numbers change places. The total stays 6.",
+  "say": [
+   "2 × 3 = 6.",
+   "3 × 2 = 6.",
+   "Write =."
+  ],
+  "answer": "2 × 3 = 3 × 2."
  }
 }

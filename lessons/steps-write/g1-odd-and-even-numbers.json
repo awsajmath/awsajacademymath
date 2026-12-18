@@ -44,5 +44,21 @@
    "The ones digit is 7."
   ],
   "answer": "The ones digit is 7."
+ },
+ "warm-0": {
+  "goal": "We find: 10 × 3 = ?",
+  "steps": [
+   "Turn it: 10 × 3 = 3 × 10.",
+   "Count in 10s, 3 times: 10, 20, 30.",
+   "That is 3 jumps.",
+   "So 10 × 3 = 30."
+  ],
+  "why": "3 jumps of 10 land on 30.",
+  "say": [
+   "Count in 10s, 3 times.",
+   "10, 20, 30.",
+   "10 × 3 = 30."
+  ],
+  "answer": "10 × 3 = 30."
  }
 }

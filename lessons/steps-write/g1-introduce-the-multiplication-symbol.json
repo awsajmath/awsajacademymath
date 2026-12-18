@@ -61,5 +61,33 @@
    "30 + 20 = 50."
   ],
   "answer": "30 + 20 = 50."
+ },
+ "wedo-3": {
+  "goal": "We find: 2 × 10 as an addition.",
+  "steps": [
+   "2 × 10 means 2 groups of 10.",
+   "Write one 10 for each group.",
+   "So 2 × 10 = 10 + 10."
+  ],
+  "why": "There are 2 groups, so we add two 10s.",
+  "say": [
+   "2 groups of 10.",
+   "2 × 10 is 10 + 10."
+  ],
+  "answer": "2 × 10 = 10 + 10."
+ },
+ "youdo-3": {
+  "goal": "We find: 3 × 10 as an addition.",
+  "steps": [
+   "3 × 10 means 3 groups of 10.",
+   "Write one 10 for each group: 3 numbers.",
+   "So 3 × 10 = 10 + 10 + 10."
+  ],
+  "why": "There are 3 groups, so we add three 10s.",
+  "say": [
+   "3 groups of 10.",
+   "10 + 10 + 10."
+  ],
+  "answer": "3 × 10 = 10 + 10 + 10."
  }
 }
