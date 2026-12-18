@@ -603,6 +603,50 @@
     ],
     "dir": "on"
    }
+  },
+  {
+   "type": "nl_interval",
+   "match": "^Find the value of each interval\\. \\| Each interval is worth \\.?\\s*$",
+   "grades": "G1 G2 G3 G4 G5",
+   "number": "\\| ([\\d,]+)\\s*$",
+   "params": {
+    "q": "find"
+   }
+  },
+  {
+   "type": "nl_interval",
+   "match": "^Complete\\. \\| Each interval is\\s*$",
+   "grades": "G1 G2 G3 G4 G5",
+   "number": "\\| ([\\d,]+)\\s*$",
+   "params": {
+    "q": "complete"
+   }
+  },
+  {
+   "type": "nl_interval",
+   "match": "^This line goes from 0 to [\\d,]+ with \\d+ intervals\\. What is each interval worth\\? \\| Each interval is worth\\s*$",
+   "grades": "G2 G3 G4 G5",
+   "number": "worth \\| ([\\d,]+)",
+   "params": {
+    "q": "words"
+   }
+  },
+  {
+   "type": "nl_interval",
+   "match": "^A line from 0 to [\\d,]+ has \\d+ equal parts\\. Find the value of each interval\\. \\| Each interval is worth \\.?\\s*$",
+   "grades": "G2 G3 G4 G5",
+   "number": "\\| ([\\d,]+)\\s*$",
+   "params": {
+    "q": "parts"
+   }
+  },
+  {
+   "type": "nl_interval",
+   "match": "^\\| Count the intervals(?: \\((?:gaps|spaces)\\))?(?: from \\d+ to \\d+)?\\. \\[PIC\\](?: intervals)?\\s*$",
+   "grades": "G1 G2 G3",
+   "params": {
+    "ask": "count"
+   }
   }
  ]
 }

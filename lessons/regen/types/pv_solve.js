@@ -260,6 +260,27 @@ module.exports = {
       return out;
     },
 
+    nl_interval(p, H) {
+      const svg = p.picture;
+      H.ok(/aria-label="number line"/.test(svg), 'nl_interval: draws a number line');
+      const ticks = [...svg.matchAll(/<line x1="([\d.]+)" y1="([\d.]+)" x2="\1" y2="([\d.]+)"/g)].map((m) => +m[1]).sort((a, b) => a - b);
+      const labels = [...svg.matchAll(/<text x="([\d.]+)"[^>]*>([^<]*)<\/text>/g)].map((m) => ({ x: +m[1], v: H.num(m[2]) })).sort((a, b) => a.x - b.x);
+      H.ok(labels.length === 2, 'nl_interval: only the two ends are labelled');
+      const k = ticks.length - 1, gap = (ticks[k] - ticks[0]) / k;
+      H.ok(k >= 2 && ticks.every((x, i) => Math.abs(x - (ticks[0] + i * gap)) < 0.05), 'nl_interval: equal intervals');
+      H.ok(Math.abs(labels[0].x - ticks[0]) < 0.05 && Math.abs(labels[1].x - ticks[k]) < 0.05, 'nl_interval: the labels sit on the end marks');
+      const a = labels[0].v, b = labels[1].v, w = (b - a) / k;
+      H.ok(Number.isInteger(w) && w > 0, 'nl_interval: each interval is a whole number');
+      const m = /from ([\d,]+) to ([\d,]+) (?:with|has) (\d+) (?:intervals|equal parts)/.exec(p.prompt);
+      if (m) H.ok(H.num(m[1]) === a && H.num(m[2]) === b && +m[3] === k, 'nl_interval: the words match the line');
+      const count = /^Count the intervals\./.test(p.prompt);
+      const fe = /^([\d,]+) to ([\d,]+): (.*)$/.exec(p.frame), rest = fe ? fe[3] : p.frame;
+      if (fe) H.ok(H.num(fe[1]) === a && H.num(fe[2]) === b, 'nl_interval: the sentence names the ends of the line');
+      H.ok(count ? rest === '[] intervals' : /^[Ee]ach interval is (?:worth )?\[\]\.$/.test(rest), 'nl_interval: the sentence asks for the right thing');
+      const band = b <= 20 ? 0 : b <= 100 ? 1 : b <= 1000 ? 2 : b <= 1000000 ? 3 : 4;
+      return { answer: [H.fmt(count ? k : w)], score: [band, a > 0 ? 1 : 0] };
+    },
+
     pv_commas(p, H) {
       const m = /^(\d+) = \[\]$/.exec(p.frame);
       H.ok(!!m && p.prompt === 'Write the number with commas.', 'pv_commas: a number with no commas');
@@ -282,6 +303,7 @@ module.exports = {
     pv_commas: [{}],
     pv_multtens: [{ form: 'ot' }, { form: 'to' }, { form: 'tt' }, { form: 'td' }, { form: 'hd' }, { form: 'dt' }, { form: 'ot', fill: 1 }, { form: 'ot', short: 1 }, { form: 'tt', short: 1 }],
     ml_now: [{ dir: 'more' }, { dir: 'less' }, { dir: 'more', form: 'circle' }, { dir: 'less', form: 'circle' }, { dir: 'more', q: 'there', obj: 'cubes', grades: 'K' }, { dir: 'less', q: 'take', obj: 'cube', grades: 'K' }, { dir: 'more', q: 'cnt', grades: 'K' }, { dir: 'less', q: 'cnt', grades: 'K' }, { dir: 'more', obj: 'strawberries' }],
+    nl_interval: [{}, { q: 'complete' }, { q: 'words', grades: 'G2 G3 G4 G5' }, { q: 'parts', grades: 'G4 G5' }, { ask: 'count' }],
     pv_inwords: [{}, { kind: 'dec' }, { kind: 'n' }]
   },
   // Yes and No (True and False) come up about evenly on the statement cards

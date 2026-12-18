@@ -947,6 +947,65 @@
     }
   }, true);
 
+  // ======================================================================== nl_interval: Find the value of each interval.
+  // A number line with only its two ends labelled and equal intervals. params.ask 'worth' (each interval is worth [])
+  // or 'count' (count the intervals); params.q the lesson's words:
+  //   'find'     Find the value of each interval. | Each interval is worth [].
+  //   'complete' Complete. | Each interval is [].
+  //   'words'    This line goes from 0 to 50 with 5 intervals. What is each interval worth? | Each interval is worth [].
+  //   'parts'    A line from 0 to 10,000,000 has 5 equal parts. Find the value of each interval. | Each interval is worth [].
+  var NL_CAP = { G1: 100, G2: 1000, G3: 1000, G4: 1000000, G5: 10000000 };
+  // the line's end is past lo and at most end, so each tier is a bigger line than the one before (off: it does not start at 0)
+  var NL_TIERS = [
+    { w: [1, 2], k: [5, 10], lo: 0, end: 20, simple: 1 },
+    { w: [5, 10, 20, 25], k: [4, 5, 10], lo: 20, end: 100, simple: 1 },
+    { w: [2, 5, 10], k: [4, 5, 10], lo: 20, end: 100, off: 1 },
+    { w: [25, 50, 100], k: [4, 5, 10], lo: 100, end: 1000, simple: 1 },
+    { w: [10, 20, 50], k: [5, 10], lo: 100, end: 1000, off: 1 },
+    { w: [10000, 20000, 50000, 100000], k: [5, 10], lo: 1000, end: 1000000, simple: 1 },
+    { w: [25000, 250000, 50000], k: [4, 10], lo: 1000, end: 1000000, off: 1 },
+    { w: [500000, 1000000, 2000000], k: [5, 10], lo: 1000000, end: 10000000, simple: 1 },
+    { w: [250000, 1250000, 500000], k: [4, 8], lo: 1000000, end: 10000000, off: 1 }];
+  reg('nl_interval', {
+    label: 'Number line: the value of each interval', grades: ['G1', 'G2', 'G3', 'G4', 'G5'], defaults: {},
+    tiers: function (P) { return makeable('nl_interval', NL_TIERS, P); },
+    defaultTier: function (P, list) { var e = { G1: 100, G2: 1000, G3: 1000, G4: 1000000, G5: 10000000 }[P.grade]; return firstAt(list, function (t) { return t.end === e && !t.off; }); },
+    pick: function (r, t, P) {
+      var cap = NL_CAP[P.grade], count = P.ask === 'count';
+      if (t.end > cap) throw new Error('nl_interval: too big for the grade');
+      for (var tries = 0; tries < 300; tries++) {
+        var w = pick(r, t.w), k = count ? pick(r, [4, 5, 6, 8, 10]) : pick(r, t.k), len = w * k, start = 0;
+        if (t.off && (P.q === 'words' || P.q === 'parts')) throw new Error('nl_interval: these words start at 0');
+        if (t.off) { var room = Math.floor((t.end - len) / len); if (room < 1) continue; start = len * ri(r, 1, Math.min(room, 6)); }
+        var end = start + len, ans = count ? k : w;
+        if (end > t.end || end <= t.lo) continue;
+        if (ans === start || ans === end || (count && k < 4)) continue;
+        return { start: start, w: w, k: k };
+      }
+      throw new Error('nl_interval: no line');
+    },
+    build: function (v, P) {
+      var start = v.start, w = v.w, k = v.k, end = start + w * k, count = P.ask === 'count', q = P.q || 'find', prompt, frame;
+      var diff = end - start;
+      // the frame names the line's ends (as on the picture), so two lines with the same answer are different problems
+      var ends = fmt(start) + ' to ' + fmt(end) + ': ';
+      if (count) { prompt = 'Count the intervals.'; frame = ends + '[] intervals'; }
+      else if (q === 'complete') { prompt = 'Complete.'; frame = ends + 'each interval is [].'; }
+      else if (q === 'words') { prompt = 'This line goes from ' + fmt(start) + ' to ' + fmt(end) + ' with ' + k + ' intervals. What is each interval worth?'; frame = 'Each interval is worth [].'; }
+      else if (q === 'parts') { prompt = 'A line from ' + fmt(start) + ' to ' + fmt(end) + ' has ' + k + ' equal parts. Find the value of each interval.'; frame = 'Each interval is worth [].'; }
+      else { prompt = 'Find the value of each interval.'; frame = ends + 'each interval is worth [].'; }
+      var steps = count ? [{ text: 'Find the gaps between the marks.', change: 'gaps, not marks', say: 'An interval is the space between two marks.' },
+        { text: 'Count the gaps.', change: String(k), say: 'There are ' + k + ' intervals.' }] : [
+        { text: 'Find the start and the end.', change: fmt(start) + ' to ' + fmt(end), say: 'The line goes from ' + fmt(start) + ' to ' + fmt(end) + '.' },
+        start ? { text: 'Find the difference.', change: fmt(end) + ' − ' + fmt(start) + ' = ' + fmt(diff), say: 'How far is it from ' + fmt(start) + ' to ' + fmt(end) + '?' } : null,
+        { text: 'Count the intervals: ' + k + '.', change: String(k), say: 'Count the gaps, not the marks.' },
+        { text: fmt(diff) + ' ÷ ' + k + ' = ' + fmt(w) + '.', change: fmt(w), say: 'Each interval is worth ' + fmt(w) + '.' }].filter(Boolean);
+      return { prompt: prompt, frame: frame, picture: K.numberLine(start, w, k, [0, k], null), ans: [fmt(count ? k : w)], steps: steps,
+        mistake: count ? (k + 1) + ' = counted the marks, not the gaps.' : fmt(diff / (k + 1) === Math.floor(diff / (k + 1)) ? diff / (k + 1) : diff) + ' = ' + (diff % (k + 1) === 0 ? 'divided by the marks, not the intervals.' : 'the whole line, not one interval.'),
+        meta: { start: start, w: w, k: k, max: count ? end : w } };   // sized by the answer (the lesson's own number)
+    }
+  }, true);
+
   // the player draws the boxed types the strand way (boxes inside the sentence)
   if (root && root.AwsajRegenView && root.AwsajRegenView.strand) BOXED.forEach(function (t) { root.AwsajRegenView.strand(t, true); });
   if (typeof module !== 'undefined' && module.exports) module.exports = { BOXED: BOXED };
