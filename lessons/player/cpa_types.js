@@ -216,6 +216,7 @@
   const FACT = /(\d{1,3})\s*([×÷])\s*(\d{1,2})(?!\d)\s*=?/g;
   T.push({ id: 'times-table-array', match(t, ctx) {
     if (/\d\s*\/\s*\d/.test(t)) return null;   // a fraction (3/8 × 4) is not a times table fact
+    if (/\b(?<!scale )factors?\b|common multiple/i.test(t)) return null;   // factor and common multiple problems are factors-multiples-primes
     const facts = [...t.matchAll(FACT)].map(m => ({ a: +m[1], op: m[2], b: +m[3], i: m.index, end: m.index + m[0].length }));
     if (!facts.length) return null;
     const find = /Find\s+(\d{1,3})\s*([×÷])\s*(\d{1,2})/.exec(t);
@@ -2697,22 +2698,26 @@
     if (o.lab) s += txt(30, 24, o.lab, { anchor: 'start', size: 20, w: 700, fill: col });
     s += `<path d="M70 ${y - 26}Q${W / 2} ${y - 120} ${W - 70} ${y - 26}" fill="none" stroke="${col}" stroke-width="4"/>`;
     s += box(70, y, 1, col, 26) + box(W - 70, y, fmt(n), col, 26);
-    for (let i = 0; i < 3; i++) s += `<rect x="${170 + i * 80}" y="${y - 20}" width="56" height="40" rx="6" fill="#fff" stroke="#8893A0" stroke-width="2.2" stroke-dasharray="6 4"/>`;
+    s += `<line x1="110" x2="${W - 110}" y1="${y}" y2="${y}" stroke="#8893A0" stroke-width="2.2" stroke-dasharray="6 6"/>`;   // no boxes: no count of the other factors is implied
     s += txt(W / 2, y + 48, 'the other factors, in order', { size: 17, w: 500, fill: '#5F6B7A' });
     return svg(W, y + 66, s);
   }
   // a number line from 0 in jumps of d: o.end (label the end, only the first jump drawn) or o.k jumps with an empty box at each landing
   function fmLine(d, o) {
-    o = o || {}; const W = 600, x0 = 40, Y = 120, end = o.end != null ? o.end : d * o.k, X = v => x0 + v * (W - 2 * x0) / end;
-    let s = defs + `<line x1="${x0 - 16}" x2="${W - x0 + 16}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>` + txt(X(0), Y + 34, '0', { size: 20 });
-    if (o.end != null) { [0, d, end].forEach(v => { s += `<line x1="${X(v)}" x2="${X(v)}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="${v === d ? 2.2 : 3.5}"/>`; });
-      s += txt(X(end), Y + 34, fmt(end), { size: 20 }) + `<path d="M${X(0)} ${Y - 8}Q${(X(0) + X(d)) / 2} ${Y - 64} ${X(d)} ${Y - 8}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt((X(0) + X(d)) / 2, Y - 54, '+' + d, { size: 20, fill: '#6E4300' });
+    o = o || {}; const W = o.k > 8 ? 760 : 600, x0 = 40, Y = 120, end = o.end != null ? o.end : d * o.k, from = o.from || 0, X = v => x0 + (v - from) * (W - 2 * x0) / (end - from);
+    let s = defs + `<line x1="${x0 - 16}" x2="${W - x0 + 16}" y1="${Y}" y2="${Y}" stroke="${INK}" stroke-width="3"/>` + txt(X(from), Y + 34, fmt(from), { size: 20 });
+    if (o.end != null) { [from, from + d, end].forEach(v => { s += `<line x1="${X(v)}" x2="${X(v)}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="${v === from + d ? 2.2 : 3.5}"/>`; });
+      s += txt(X(end), Y + 34, fmt(end), { size: 20 }) + `<path d="M${X(from)} ${Y - 8}Q${(X(from) + X(from + d)) / 2} ${Y - 64} ${X(from + d)} ${Y - 8}" fill="none" stroke="${GOLD}" stroke-width="4" marker-end="url(#cpaAh)"/>` + txt((X(from) + X(from + d)) / 2, Y - 54, '+' + d, { size: 20, fill: '#6E4300' });
       return svg(W, 180, s); }
     for (let i = 0; i <= o.k; i++) { const x = X(i * d); s += `<line x1="${x}" x2="${x}" y1="${Y - 12}" y2="${Y + 12}" stroke="${INK}" stroke-width="2.6"/>`;
-      if (i) { const a = X((i - 1) * d), mx = (a + x) / 2; s += `<path d="M${a} ${Y - 8}Q${mx} ${Y - 56} ${x - 3} ${Y - 10}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + txt(mx, Y - 50, '+' + d, { size: o.k > 6 ? 15 : 18, fill: '#6E4300' });
-        s += `<rect x="${x - 24}" y="${Y + 18}" width="48" height="36" rx="6" fill="#fff" stroke="#8893A0" stroke-width="2.2" stroke-dasharray="6 4"/>`; } }
+      if (i) { const a = X((i - 1) * d), mx = (a + x) / 2; s += `<path d="M${a} ${Y - 8}Q${mx} ${Y - 56} ${x - 3} ${Y - 10}" fill="none" stroke="${GOLD}" stroke-width="3.5" marker-end="url(#cpaAh)"/>` + txt(mx, Y - 50, '+' + d, { size: o.k > 6 ? 16 : 18, fill: '#6E4300' });
+        const bw = Math.min(48, (W - 2 * x0) / o.k - 8); s += `<rect x="${x - bw / 2}" y="${Y + 18}" width="${bw}" height="36" rx="6" fill="#fff" stroke="#8893A0" stroke-width="2.2" stroke-dasharray="6 4"/>`; } }
     return svg(W, 190, s);
   }
+  // the count in ds to N: from 0, or from the tens fact 10 × d when that is more than 12 jumps
+  const fmLineStep = (d, N) => { let f = Math.floor(N / (10 * d)) * 10 * d; if (f >= N) f -= 10 * d;   // the last tens fact below N: 96 in 4s starts at 20 × 4 = 80
+    return N / d > 12 ? { text: `${f / d} × ${d} = ${fmt(f)}. Count on in ${d}s from ${fmt(f)} to ${fmt(N)}.`, pic: () => fmLine(d, { end: N, from: f }) }
+      : { text: `Count in ${d}s on a number line to ${fmt(N)}.`, pic: () => fmLine(d, { end: N }) }; };
   // towers of d cubes (k of them), each its own color pair; the totals are not written
   function fmTowers(d, k) {
     const c = d > 12 ? 14 : 22, tw = c + 30, W = Math.max(260, 60 + k * (tw + 20)), H = 40 + d * c + 40; let s = '';
@@ -2720,6 +2725,13 @@
       for (let i = 0; i < d; i++) s += `<rect x="${x + 15}" y="${H - 40 - (i + 1) * c}" width="${c}" height="${c}" fill="${t % 2 ? BLUE : RED}" stroke="${INK}" stroke-width="1.4"/>`;
       s += txt(x + 15 + c / 2, H - 18, `${d}`, { size: 18, fill: t % 2 ? BLUE : RED }); }
     return svg(W, H, s);
+  }
+  // 1 tower of a cubes (red) and 1 of b cubes (blue) side by side, the totals under them
+  function fmTowers2(a, b) {
+    const c = Math.max(a, b) > 12 ? 14 : 22, H = 40 + Math.max(a, b) * c + 40; let s = '';
+    [[a, RED, 70], [b, BLUE, 170]].forEach(([d, col, x]) => { for (let i = 0; i < d; i++) s += `<rect x="${x}" y="${H - 40 - (i + 1) * c}" width="${c}" height="${c}" fill="${col}" stroke="${INK}" stroke-width="1.4"/>`;
+      s += txt(x + c / 2, H - 18, `${d}`, { size: 18, fill: col }); });
+    return svg(300, H, s);
   }
   // two lists of multiples in rows of empty boxes: the greater number on top, only the first box filled
   function fmTwoRows(a, b, n) {
@@ -2755,16 +2767,18 @@
     ctx = ctx || {};
     const tagEl = ctx.el && ctx.el.querySelector ? ctx.el.querySelector('.wtag') : null, tag = tagEl ? tagEl.textContent.trim() : '';
     if (tag && t.startsWith(tag)) t = t.slice(tag.length).trim();
-    t = t.replace(/^[★\s]+/, '').replace(/\s*\b(?:Circle(?: one| Yes or No)?\.|Yes No|Explain(?: why| how you know)?\.)\s*/g, ' ').replace(/\s+/g, ' ').trim();
+    t = t.replace(/^[★\s]+/, '').replace(/\s*\b(?:Circle(?: one| Yes or No)?\.|Yes ?No|Explain(?: why| how you know)?\.)\s*/g, ' ').replace(/\s+/g, ' ').trim();
     const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(); if (!/^G[2-5]$/.test(G)) return null;
-    const quick = ctx.mode === 'quick', out = (make, see, kind, q1) => ({ type: 'factors-multiples-primes', kind, make: quick ? [] : make, see: quick ? [see[q1 || 0]] : see });
+    let m0;
+    const quick = ctx.mode === 'quick', out = (make, see, kind, q1) => ({ type: 'factors-multiples-primes', kind, make: quick ? [] : make, see: quick ? [q1 && typeof q1 === 'object' ? q1 : see[q1 || 0]] : see });
     // ---- circle from a list: "Circle all the multiples of 3: 12, 18, 20, 30.", "Circle all the multiples of 8. a) 16b) 20c) 32d) 36", "Circle the factors of 18: 4, 6, 9, 5.", "Circle the prime number: 9, 15, 17, 21"
     {
-      const cm = /^(?:Circle|Ring) (?:all )?the (multiples?|factors?|prime numbers?) ?(?:of (\d{1,3}))?[.:]?\s*(.+?)(?:\s+and)?\.?$/i.exec(t);
+      const cm = /^(?:Circle|Ring) (?:all )?the (multiples?|factors?|prime numbers?) ?(?:of (\d{1,3}))?[.:]?\s*(.+?)\.?(?:\s+and)?\.?$/i.exec(t);
       if (cm && (!!cm[2] === !/prime/i.test(cm[1]))) {
         const lt = cm[3].trim(); let L = null;
         if (/^(?:[a-d]\)\s*\d{1,3}\s*){3,}$/.test(lt)) L = [...lt.matchAll(/[a-d]\)\s*(\d{1,3})/g)].map(x => +x[1]);
         else if (/^\d{1,3}(?:,\s*\d{1,3}){2,}$/.test(lt)) L = lt.split(/,\s*/).map(Number);
+        else if (/^\d{1,3}(?:\s+\d{1,3}){2,}$/.test(lt)) L = lt.split(/\s+/).map(Number);   // "23 6 13 18 21 32" 
         if (L && L.length <= 6) {
           const ls = L.join(', ');
           if (/prime/i.test(cm[1])) {
@@ -2773,25 +2787,50 @@
               { text: `A prime only makes 1 row of all its counters (or 1 in each row). Circle it.` }];
             const see = [{ text: `A prime number has exactly 2 factors: 1 and itself.` }, { text: `Check each number: ${ls}. Can you find a factor pair other than 1 and the number?` },
               { text: `No other factor pair? Then it is prime. Circle it.` }];
-            return out(make, see, 'circle-prime', 1);
+            const pl = /s$/i.test(cm[1]), q6 = L.every(v => v >= 8 && v <= 100) ? { text: `Check each number: ${ls}. Is it in the 2, 3, 5 or 7 times table? The prime ${pl ? 'numbers are' : 'number is'} in none.` } : 1;
+            return out(make, see, 'circle-prime', q6);
           }
           const d = +cm[2];
           if (/multiple/i.test(cm[1])) {
             if (d < 2 || d > 15 || Math.max(...L) > 15 * d) return null;
             const top = Math.max(...L), k = Math.ceil(top / d);
-            const make = [{ text: `Build towers of ${d} cubes. Put them in a line.`, pic: () => fmTowers(d, Math.min(4, k)) }, { text: `Count in ${d}s as you add each tower: ${d}, ${2 * d}, ${3 * d} ...` },
+            const make = [{ text: `Build towers of ${d} cubes. Put them in a line.`, pic: () => fmTowers(d, Math.min(4, k)) }, { text: `Count in ${d}s as you add each tower. Stop when you pass ${top}.` }, ...(top / d > 6 ? [{ text: `After 5 towers, keep counting in ${d}s on the number line.` }] : []),
               { text: `Check each number: ${ls}. Do you say it when you count in ${d}s? Circle it.` }];
             const see = [{ text: `Count in ${d}s on a number line.`, pic: k <= 12 ? () => fmLine(d, { k }) : undefined }, { text: `Check each number: ${ls}. Do you land on it?` },
               { text: `Circle the numbers you land on. They are multiples of ${d}.` }];
-            return out(make, see, 'circle-multiples', 1);
+            return out(make, see, 'circle-multiples', { text: `Count in ${d}s on a number line. Which of ${ls} do you land on?`, pic: k <= 12 ? () => fmLine(d, { k }) : undefined });
           }
           if (d > 100 || L.some(v => v > d)) return null;
           const make = [{ text: `Take ${d} counters.`, pic: () => fmPile(d) }, { text: `Try each number: ${ls}. Make rows of that many counters.` },
             { text: `None left over? Then it is a factor of ${d}. Circle it.` }];
-          const see = [{ text: `Try each number: ${ls}. For ${L[0]}: is there a number for ☐ in ${L[0]} × ☐ = ${d}?`, pic: () => fmTrials(d, L) }, { text: `It works? Then it is a factor of ${d}. Circle it.` }];
+          const see = [{ text: `Try each number: ${ls}. Does a whole number fit in ${L[0]} × ☐ = ${d}?`, pic: () => fmTrials(d, L) }, { text: `It works? Then it is a factor of ${d}. Circle it.` }];
           return out(make, see, 'circle-factors', 0);
         }
       }
+    }
+    // ---- "Circle a common multiple of 3 and 4: 8, 12, 16."
+    if ((m0 = /^(?:Circle|Ring) (?:a|the) common multiples? of (\d{1,2}) and (\d{1,2})[.:]?\s*(\d{1,3}(?:,\s*\d{1,3}){2,5})\.?$/i.exec(t))) {
+      const a = +m0[1], b = +m0[2], ls = m0[3].split(/,\s*/).join(', '); if (a < 2 || b < 2 || a === b || a > 12 || b > 12) return null;
+      const big = Math.max(a, b), sm = Math.min(a, b);
+      const make = [{ text: `Make towers of ${big} cubes in one color and towers of ${sm} cubes in another color.`, pic: () => fmTowers2(big, sm) },
+        { text: `Lay each color end to end in its own row. Count on in ${big}s along one row and in ${sm}s along the other.` }, { text: `Check each number: ${ls}. Do both rows reach it? Circle it.` }];
+      const see = [{ text: `Check each number: ${ls}. Is it in the ${big} times table? Is it in the ${sm} times table?` }, { text: `Circle the number that is in both.` }];
+      return out(make, see, 'circle-common-multiple', { text: `Check each number: ${ls}. Is it in the ${big} times table and the ${sm} times table? Circle it.` });
+    }
+    // ---- "Is 4 a common factor of 32 and 44? 32 ÷ 4 = 44 ÷ 4 ="
+    if ((m0 = /^Is (\d{1,2}) a common factor of (\d{1,3}) and (\d{1,3})\??\s*(?:\2 ÷ \1 = \3 ÷ \1 =)?$/i.exec(t))) {
+      const d = +m0[1], A = +m0[2], B = +m0[3]; if (d < 2 || A > 144 || B > 144 || d >= Math.min(A, B)) return null;
+      const make = Math.max(A, B) > 60 ? [] : [{ text: `Make towers of ${d} cubes.`, pic: () => fmTowers(d, 2) }, { text: `Add 1 tower at a time. Count on in ${d}s. Do you get to ${A} exactly?` }, { text: `Do the same for ${B}.` }];
+      const see = [Object.assign({}, fmLineStep(d, A), { text: fmLineStep(d, A).text + ` Do you land on ${A}?` }), Object.assign({}, fmLineStep(d, B), { text: fmLineStep(d, B).text + ` Do you land on ${B}?` }),
+        { text: `Yes for both: ${d} is a common factor of ${A} and ${B}. No for one: it is not.` }];
+      return out(make, see, 'iscommon', { text: `Count in ${d}s. Do you land on ${A}? Do you land on ${B}? Yes for both: ${d} is a common factor.` });
+    }
+    // ---- one array on the card: "Use the array. Complete the sentence. and are both factors of 16.", "Write the factor pair. × = 12", "Look at the array. Complete. × = 15, so and are factors of 15."
+    if ((m0 = /^(?:Use the array\.(?: Complete the sentence\.)? and are both factors of (\d{1,2})|Write the factor pair\. × = (\d{1,2})|Look at the array\. Complete\. × = (\d{1,2}), so and are factors of \3)\.?$/i.exec(t))) {
+      const N = +(m0[1] || m0[2] || m0[3]); if (N < 4 || N > 60) return null;
+      const make = [{ text: `Make the array on the card with ${N} counters.` }, { text: `Count the rows. Count the counters in 1 row.` }];
+      const see = [{ text: `Count the rows. Write the number.` }, { text: `Count the counters in 1 row. Write the number.` }, { text: `Rows × counters in each row = ${N}. Both numbers are factors of ${N}.` }];
+      return out(make, see, 'array', { text: `Count the rows and the counters in 1 row. Rows × counters in each row = ${N}.` });
     }
     if (/true|false|\bsays?\b|\bthinks?\b|venn|\bsort\b|circle|which|odd one|always|sometimes|never|agree|mistake|wrong|right\?|correct\?|\bmost\b|more factors|between|could|\bbags?\b|towers?|plays?\b|swims?|\bbus\b|days?\b|\bcm\b|tiles|garden|children|scale|layers?|divisib|digit|tree|sieve|partition|\bsplit\b|÷|remainder|[<>]|number track|shaded|ringed|look at/i.test(t)) return null;
     const nums = (t.match(/\d[\d,]*/g) || []).map(x => +x.replace(/,/g, '')), only = allowed => nums.every(v => allowed.includes(v));
@@ -2801,7 +2840,7 @@
     const sq = [...t.matchAll(/(?<![\d,])(\d{1,2})(?:²| squared)/g)].map(x => +x[1]), cu = [...t.matchAll(/(?<![\d,])(\d{1,2})(?:³| cubed)/g)].map(x => +x[1]);
     if ((sq.length || cu.length) && !(sq.length && cu.length)) {
       const isCube = !!cu.length, ns = [...new Set(isCube ? cu : sq)];
-      if (ns.length <= 2 && ns.every(n => n >= 2 && n <= (isCube ? 10 : 12)) && only(ns) && !/=\s*\d/.test(t)) {   // "9² = 81" (a given answer) stays out
+      if (ns.length <= 2 && ns.every(n => n >= 2 && n <= (isCube ? 10 : 12)) && only(ns) && !/=\s*\d+(?!\d*(?:[²³]| squared| cubed))/.test(t)) {   // "9² = 81" (a given answer) stays out
         const n = ns[0], sym = isCube ? '³' : '²', make = [], see = [];
         if (isCube) {
           make.push({ text: `Take interlocking cubes. Make 1 layer: ${n} rows of ${n} cubes.`, pic: () => fmLayers(n, { one: true }) },
@@ -2820,11 +2859,11 @@
     if ((m = /^Is (\d{1,3}) a square number\??\s*(?:Complete\.\s*\1 = × = ²)?$/i.exec(t))) {
       const N = +m[1], r = Math.floor(Math.sqrt(N)); if (N < 4 || N > 144) return null;
       const make = [{ text: `Take ${N} square tiles.`, pic: () => fmPile(N, 'tiles') }, { text: `Try to make a square: 2 rows of 2, 3 rows of 3, 4 rows of 4 ...` }, { text: `Does one square use all ${N} tiles, with none left over?` }];
-      const see = [{ text: `A square number is a number times itself: 1 × 1, 2 × 2, 3 × 3 ...` }, { text: `Draw squares: 2 by 2, 3 by 3 ... Count the tiles in each.`, pic: () => fmSquares(Math.max(2, Math.min(5, r - 1))) }, { text: `Does one square make ${N}? Then ${N} is a square number.` }];
+      const see = [{ text: `A square number is a number times itself: 1 × 1, 2 × 2, 3 × 3 ...` }, { text: `Draw squares: 2 by 2, 3 by 3 ... Count the tiles in each.`, pic: r - 1 >= 2 ? () => fmSquares(Math.min(5, r - 1)) : undefined }, { text: `Does one square make ${N}? Yes: ${N} is a square number. No: it is not.` }];
       return out(make, see, 'square', 2);
     }
     // ---- primes: "Is 5 a prime number?", "Is 51 a prime number?", "Write the factors of 25. Is 25 prime?", "Is 9 prime? 9 = ×"
-    if ((m = /^(?:(?:Write|List|Find) (?:all )?the factors of (\d{1,3})\.\s*)?Is (\d{1,3}) (?:a )?prime(?: number)?\??\s*(?:Factors:|\2 = ×|1 has factors?\.)?\s*$/i.exec(t)) && (!m[1] || m[1] === m[2])) {
+    if ((m = /^(?:(?:Write|List|Find) (?:all )?the factors of (\d{1,3})\.\s*)?Is (\d{1,3}) (?:a )?prime(?: number)?\??\s*(?:Factors:|\2 = ×|1 has factors?\.|\2 has factors: and \.)?\s*$/i.exec(t)) && (!m[1] || m[1] === m[2])) {
       const N = +m[2]; if (N > 100) return null;
       if (N === 1) {
         const make = [{ text: 'Take 1 counter.' }, { text: 'How many ways can you make equal rows? Count them.' }, { text: 'A prime has exactly 2 factors: 1 and itself. Count the factors of 1.' }];
@@ -2833,59 +2872,61 @@
       }
       const ds = []; for (let d = 1; d * d <= N; d++) ds.push(d);
       const make = [{ text: `Take ${N} counters.`, pic: () => fmPile(N) }, { text: `Make 1 row of all ${N}. That is 1 × ${N}.` },
-        { text: `Try 2 equal rows, then 3 rows, 4 rows ... Are any left over?`, pic: N >= 4 ? () => fmDeal(N, 2, Math.min(2, Math.floor(N / 2) - 1) || 1) : undefined },
-        { text: `Keep each way with none left over. Write its 2 numbers as factors.` },
+        { text: N < 4 ? `Try 2 equal rows. Are any left over?` : `Try 2 equal rows, then 3 rows, 4 rows ... Are any left over?`, pic: N >= 4 ? () => fmDeal(N, 2, Math.min(2, Math.floor(N / 2) - 1) || 1) : undefined },
+        { text: `Keep each way with none left over. Write the 2 numbers: they are factors.` },
         { text: `Count the factors. Exactly 2: prime. More than 2: composite.` }];
-      const see = [{ text: `A prime number has exactly 2 factors: 1 and itself.` }, { text: `Go in order: 1 × ☐ = ${N}, 2 × ☐ = ${N}, 3 × ☐ = ${N} ... Which ones work?`, pic: () => fmTrials(N, ds) },
+      const see = [{ text: `A prime number has exactly 2 factors: 1 and itself.` }, { text: ds.length >= 3 ? `Go in order: 1 × ☐ = ${N}, 2 × ☐ = ${N}, 3 × ☐ = ${N} ... Which ones work?` : `Go in order: ${ds.map(d => `${d} × ☐ = ${N}`).join(', ')}. Which ones work?`, pic: () => fmTrials(N, ds) },
         { text: `Write every factor of ${N} once. Count them. Is it exactly 2?` }];
       return out(make, see, 'prime', 1);
     }
     // ---- is d a factor of N?  "Is 4 a factor of 30?", "Is 6 a factor of 42? 6 × = 42"
     if ((m = /^Is (\d{1,2}) a factor of (\d{1,3})\??\s*(?:Complete\.\s*)?(?:\1 × = \2)?\s*$/i.exec(t))) {
-      const d = +m[1], N = +m[2]; if (d < 2 || N > 144 || d >= N) return null;
-      const make = [{ text: `Take ${N} counters.`, pic: () => fmPile(N) }, { text: `Make rows of ${d}.` }, { text: `Can you use all ${N} counters, with none left over?` }];
-      const see = [{ text: `Count in ${d}s on a number line to ${N}.`, pic: () => fmLine(d, { end: N }) }, { text: `Do you land on ${N}? Then ${d} is a factor of ${N}.` }];
+      const d = +m[1], N = +m[2]; if (d < 1 || N > 144 || d >= N) return null;
+      if (d === 1) return out(N > 60 ? [] : [{ text: `Take ${N} counters.`, pic: () => fmPile(N) }, { text: `Make rows of 1.` }, { text: `Can you use all ${N} counters, with none left over?` }],
+        [{ text: `Is there a whole number for ☐ in 1 × ☐ = ${N}? Yes: 1 is a factor of ${N}. No: it is not.` }], 'isfactor', 0);
+      const make = N > 60 ? [] : [{ text: `Take ${N} counters.`, pic: () => fmPile(N) }, { text: `Make rows of ${d}.` }, { text: `Can you use all ${N} counters, with none left over?` }];
+      const see = [fmLineStep(d, N), { text: `Do you land on ${N}? Yes: ${d} is a factor of ${N}. No: it is not.` }];
       return out(make, see, 'isfactor', 0);
     }
     // ---- is N a multiple of d?  "Is 24 a multiple of 6?", "Is 57 a multiple of 6?"
-    if ((m = /^Is (\d{1,3}) a multiple of (\d{1,2})\??\s*(?:I know because \.*)?$/i.exec(t))) {
+    if ((m = /^Is (\d{1,3}) a multiple of (\d{1,2})\??\s*(?:I know because \.*|\1 = × \2)?$/i.exec(t))) {
       const N = +m[1], d = +m[2]; if (d < 2 || N > 144 || d >= N) return null;
-      const make = [{ text: `Make towers of ${d} cubes.`, pic: () => fmTowers(d, 2) }, { text: `Add 1 tower at a time. Count on in ${d}s.` }, { text: `Do you get to ${N} exactly?` }];
-      const see = [{ text: `Count in ${d}s on a number line to ${N}.`, pic: () => fmLine(d, { end: N }) }, { text: `Do you land on ${N}? Then ${N} is a multiple of ${d}.` }];
+      const make = N > 60 ? [] : [{ text: `Make towers of ${d} cubes.`, pic: () => fmTowers(d, 2) }, { text: `Add 1 tower at a time. Count on in ${d}s.` }, { text: `Do you get to ${N} exactly?` }];
+      const see = [fmLineStep(d, N), { text: `Do you land on ${N}? Yes: ${N} is a multiple of ${d}. No: it is not.` }];
       return out(make, see, 'ismultiple', 0);
     }
     // ---- multiples: "Write the first 5 multiples of 6.", "Write the multiples of 4 up to 20.", "Write the first 3 multiples of 3. 6 is a multiple of 3 because 3 × = 6"
-    if ((m = /^(?:Write|List) the (?:first (\d|three|four|five|six) multiples of (\d{1,2})|multiples of (\d{1,2}) up to (\d{1,3}))\.?\s*(?:,\s*)*(?:(\d+) is a multiple of \2 because \2 × = \6)?$/i.exec(t))) {
+    if ((m = /^(?:Write|List) the (?:first (\d|three|four|five|six) multiples of (\d{1,2})|multiples of (\d{1,2}) up to (\d{1,3}))\.?\s*(?:,\s*)*(?:(\d+) is a multiple of \2 because \2 × = \5)?$/i.exec(t))) {
       const d = +(m[2] || m[3]), k = m[1] ? W(m[1]) : Math.floor(+m[4] / d); if (!k || k < 2 || k > 10 || d < 2 || (m[4] && +m[4] % d)) return null;
       const make = [{ text: `Make 1 tower of ${d} cubes.`, pic: () => fmTowers(d, 1) }, { text: `Add 1 more tower of ${d}. Count on in ${d}s.`, pic: () => fmTowers(d, 2) },
         { text: m[1] ? `Keep adding 1 tower at a time. Stop at ${k} towers.` : `Keep adding 1 tower at a time. Stop at ${m[4]}.` }];
       const see = [{ text: `Draw a number line. Draw ${k} jumps of ${d} from 0.`, pic: () => fmLine(d, { k }) }, { text: `Write where each jump lands.` }];
-      if (m[6]) see.push({ text: `How many jumps of ${d} make ${m[6]}? That is ${d} × ☐ = ${m[6]}.` });
+      if (m[5]) see.push({ text: `How many jumps of ${d} make ${m[5]}? That is ${d} × ☐ = ${m[5]}.` });
       return out(make, see, 'multiples', 0);
     }
     // ---- common multiples: "Find the first common multiple of 8 and 12.", "Write the first three common multiples of 3 and 6.", "Find a common multiple of 4 and 6."
-    if ((m = /^(?:Find|Write|List) (?:the )?(?:(first) (?:(\w+) )?common multiples? of|common multiples of|a common multiple of) (\d{1,2}) and (\d{1,2})\.?(?: List the greater number first\.)?(?: \d+: \d+: Common:| \d+s: \d+s: ?(?:, )*| Common multiples: First common multiple:)?$/i.exec(t))) {
-      let a = +m[3], b = +m[4]; const k = m[2] ? W(m[2]) : 1; if (!k || k > 5 || a < 2 || b < 2 || a === b) return null;
+    if ((m = /^(?:Find|Write|List) (?:the )?(?:(first) (?:(\w+) )?common multiples? of|common multiples of|a common multiple of|(multiples) of) (\d{1,2}) and (\d{1,2})\.?(?: List the greater number first\.)?(?: Ring the common multiples\.)?(?: \d+: \d+: Common:| \d+s: \d+s:\s*(?:,\s*)*| Common multiples: First common multiple:| First common multiple:)?$/i.exec(t)) && (!m[3] || / Ring the common multiples\.$/.test(t))) {
+      let a = +m[4], b = +m[5]; const k = m[2] ? W(m[2]) : 1; if (!k || k > 5 || a < 2 || b < 2 || a === b) return null;
       if (!only([a, b])) return null;
       const big = Math.max(a, b), sm = Math.min(a, b), lcm = a * b / fmGcd(a, b), nb = Math.max(6, Math.min(10, lcm / sm + 1)); if (lcm / sm > 9) return null;
-      const make = [{ text: `Make towers of ${big} cubes in one color and towers of ${sm} cubes in another color.`, pic: () => fmTowers(big, 1) + '' },
-        { text: `Lay each color end to end in its own row. Count on: ${big}, ${2 * big} ... and ${sm}, ${2 * sm} ...` },
-        { text: k > 1 ? `Where do both rows reach the same number? Find the first ${k} times.` : `Where do both rows first reach the same number?` }];
-      const see = [{ text: `Write the multiples of ${big} in a row. Start with the greater number.`, pic: () => fmTwoRows(big, sm, nb) },
-        { text: `Under it, write the multiples of ${sm}.` }, { text: k > 1 ? `Ring the numbers in both rows. Write the first ${k}.` : m[1] ? `Ring the first number that is in both rows.` : `Ring a number that is in both rows.` }];
-      return out(make, see, 'common-multiples', 0);
+      const make = [{ text: `Make towers of ${big} cubes in one color and towers of ${sm} cubes in another color.`, pic: () => fmTowers2(big, sm) },
+        { text: `Lay each color end to end in its own row. Count on in ${big}s along one row and in ${sm}s along the other.` },
+        { text: k > 1 ? `Where do both rows reach the same number? Find the first ${k} times.` : m[3] ? `Where do both rows reach the same number? Find each one.` : `Where do both rows first reach the same number?` }];
+      const see = [{ text: `${big} is the greater number. Write its multiples in a row first.`, pic: () => fmTwoRows(big, sm, nb) },
+        { text: `Under it, write the multiples of ${sm}.` }, { text: k > 1 ? `Ring the numbers in both rows. Write the first ${k}.` : m[3] ? `Ring the numbers that are in both rows.` : m[1] ? `Ring the first number that is in both rows.` : `Ring a number that is in both rows.` }];
+      return out(make, see, 'common-multiples', { text: `Write the multiples of ${big} in a row and the multiples of ${sm} under them. Ring a number in both rows.`, pic: () => fmTwoRows(big, sm, nb) });
     }
     // ---- common factors: "Find the common factors of 14 and 21.", "What is the greatest common factor of 27 and 36?"
-    if ((m = /^(?:(?:Find|Write|List|What are|Ring) the (greatest (?:\(biggest\) )?)?common factors? of|What is the (greatest (?:\(biggest\) )?)common factor of) (\d{1,2}) and (\d{1,2})\??\.?(?: Common(?: factors)?:)?(?: Factors of \3: Factors of \4: Common factors:)?(?: \3: \4: Greatest common factor:)?(?: \4: Common:)?$/i.exec(t))) {
-      const a = +m[3], b = +m[4], gr = !!(m[1] || m[2]); if (a < 2 || b < 2 || a === b || !only([a, b])) return null;
+    if ((m = /^(?:List the factors\. )?(?:(?:Find|Write|List|What are|Ring) the (greatest (?:\(biggest\) )?)?common factors? of|What is the (greatest (?:\(biggest\) )?)common factor of|(A) common factor of) (\d{1,2}) and (\d{1,2})(?: is)?\??\.?(?: Common(?: factors)?:(?: and)?)?(?: Factors of \4: Factors of \5: Common factors:)?(?: \4: \5: Greatest common factor:)?(?: \5: Common:)?$/i.exec(t))) {
+      const a = +m[4], b = +m[5], gr = !!(m[1] || m[2]), one = !!m[3]; if (a < 2 || b < 2 || a === b || !only([a, b])) return null;
       const make = [{ text: `Take ${a} counters. Make every array you can: 1 row, 2 rows, 3 rows ...`, pic: () => fmDeal(a, 2, Math.min(2, Math.floor(a / 2) - 1) || 1) },
         { text: `Each number of rows that works is a factor of ${a}. Write them.` }, { text: `Do the same with ${b} counters.` },
         { text: gr ? `Put a cube on each number that worked for both. Which is the greatest?` : `Put a cube on each number that worked for both.` }];
       const see = [{ text: `List the factors of ${a} in order. Join each pair with an arc.`, pic: () => fmRainbow(a, { lab: `factors of ${a}`, col: RED }) },
         { text: `List the factors of ${b} the same way, in another color.`, pic: () => fmRainbow(b, { lab: `factors of ${b}`, col: BLUE }) },
-        { text: `Ring each number that is in both lists.` }];
+        { text: one ? `Ring a number that is in both lists.` : `Ring each number that is in both lists.` }];
       if (gr) see.push({ text: 'Which ringed number is the greatest?' });
-      return out(make, see, 'common-factors', 0);
+      return out(make, see, 'common-factors', { text: `List the factors of ${a}. List the factors of ${b}. Ring ${one ? 'a number' : 'the numbers'} in both lists.`, pic: () => fmRainbow(a, { lab: `factors of ${a}`, col: RED }) });
     }
     // ---- one factor pair: "Write a factor pair of 18: 18 = ×", "Give a factor pair of 12: × = 12", "Write the factor pair. × = 12"
     if ((m = /^(?:Write|Give) (?:a|the) factor pair(?: of (\d{1,3}))?[.:]?\s*(?:(\d{1,3}) = ×|× = (\d{1,3}))?\.?$/i.exec(t))) {
@@ -2905,7 +2946,7 @@
         { text: `Try 3 rows, then 4 rows ... in order. Keep each way with none left over.` },
         { text: `Stop when you get a pair you already have, the other way round.` }];
       const see = [{ text: `Go in order: 1 × ☐ = ${fmt(N)}, 2 × ☐ = ${fmt(N)}, 3 × ☐ = ${fmt(N)} ... Which ones work?`, pic: () => fmTrials(N, small) },
-        { text: `Stop when a pair repeats.` }];
+        { text: `The table stops at ${small[small.length - 1]}. After ${small[small.length - 1]}, each pair is one you already have, the other way round.` }];
       if (bug) see.push({ text: `Write each pair on the factor bug: one number on each side.` });
       else see.push({ text: `Write the factors in order on a line. Join each pair with an arc${rainbow ? ': the factor rainbow' : ''}.`, pic: () => fmRainbow(N) });
       if (!pairs && !bug) see.push({ text: `Write each factor once.` });
