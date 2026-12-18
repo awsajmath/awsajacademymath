@@ -305,5 +305,35 @@
   ],
   "answer": "0.6 > 0.45.",
   "note": "Some numbers are only in the card picture or choice chips."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 7 = ?",
+  "steps": [
+   "Count in 7s, 7 times: 7, 14, 21, 28, 35, 42, 49.",
+   "That is 7 jumps.",
+   "So 7 × 7 = 49."
+  ],
+  "why": "7 jumps of 7 land on 49.",
+  "say": [
+   "Count in 7s, 7 times.",
+   "7 × 7 = 49."
+  ],
+  "answer": "7 × 7 = 49."
+ },
+ "pre-0": {
+  "goal": "We find: 4 × 5 = ?",
+  "steps": [
+   "Turn it: 4 × 5 = 5 × 4.",
+   "Count in 4s, 5 times: 4, 8, 12, 16, 20.",
+   "That is 5 jumps.",
+   "So 4 × 5 = 20."
+  ],
+  "why": "5 jumps of 4 land on 20.",
+  "say": [
+   "Count in 4s, 5 times.",
+   "4, 8, 12, 16, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
  }
 }

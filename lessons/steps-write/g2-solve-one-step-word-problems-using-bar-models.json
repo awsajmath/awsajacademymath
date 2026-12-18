@@ -60,5 +60,20 @@
    "The number is 369."
   ],
   "answer": "3 hundreds, 6 tens, 9 ones = 369."
+ },
+ "warm-0": {
+  "goal": "We find: 3 × 5 = ?",
+  "steps": [
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 3 × 5 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 × 5 = 15."
  }
 }

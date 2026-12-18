@@ -146,5 +146,21 @@
    "Circle 45 and 70."
   ],
   "answer": "45 and 70 are multiples of 5."
+ },
+ "ido-0": {
+  "goal": "We find: how much money in 6 coins of 5 dh.",
+  "steps": [
+   "Each coin is 5 dh. There are 6 coins.",
+   "Count in 5s, 6 times: 5, 10, 15, 20, 25, 30.",
+   "That is 6 jumps.",
+   "So 6 × 5 = 30. It is 30 dirhams."
+  ],
+  "why": "6 coins of 5 dh make 30 dh.",
+  "say": [
+   "Each coin is 5 dh.",
+   "5, 10, 15, 20, 25, 30.",
+   "6 × 5 = 30."
+  ],
+  "answer": "6 × 5 = 30 dirhams."
  }
 }

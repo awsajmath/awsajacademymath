@@ -28,5 +28,19 @@
    "The perimeter is 38 cm."
   ],
   "answer": "The perimeter is 38 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 12 = ?",
+  "steps": [
+   "Count in 12s, 9 times: 12, 24, 36, 48, 60, 72, 84, 96, 108.",
+   "That is 9 jumps.",
+   "So 9 × 12 = 108."
+  ],
+  "why": "9 jumps of 12 land on 108.",
+  "say": [
+   "Count in 12s, 9 times.",
+   "9 × 12 = 108."
+  ],
+  "answer": "9 × 12 = 108."
  }
 }

@@ -289,5 +289,49 @@
    "The whole is QR 1,500."
   ],
   "answer": "The school has QR 1,500. QR 900 is left."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-0": {
+  "goal": "We find: 6 × 5 = ?",
+  "steps": [
+   "Turn it: 6 × 5 = 5 × 6.",
+   "Count in 6s, 5 times: 6, 12, 18, 24, 30.",
+   "That is 5 jumps.",
+   "So 6 × 5 = 30."
+  ],
+  "why": "5 jumps of 6 land on 30.",
+  "say": [
+   "Count in 6s, 5 times.",
+   "6, 12, 18, 24, 30.",
+   "6 × 5 = 30."
+  ],
+  "answer": "6 × 5 = 30."
+ },
+ "pre-1": {
+  "goal": "We find: 20 ÷ 2 = ?",
+  "steps": [
+   "Count up in 2s to 20: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.",
+   "Count the jumps: 10.",
+   "So 20 ÷ 2 = 10."
+  ],
+  "why": "10 × 2 = 20.",
+  "say": [
+   "How many 2s in 20?",
+   "20 ÷ 2 = 10."
+  ],
+  "answer": "20 ÷ 2 = 10."
  }
 }

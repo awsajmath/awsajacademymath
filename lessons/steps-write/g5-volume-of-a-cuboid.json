@@ -1,0 +1,77 @@
+{
+ "warm-0": {
+  "goal": "We find: 12 × 4 = ?",
+  "steps": [
+   "Count in 4s, 12 times: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48.",
+   "That is 12 jumps.",
+   "So 12 × 4 = 48."
+  ],
+  "why": "12 jumps of 4 land on 48.",
+  "say": [
+   "Count in 4s, 12 times.",
+   "12 × 4 = 48."
+  ],
+  "answer": "12 × 4 = 48."
+ },
+ "ido-2": {
+  "goal": "We find: the height. The volume is 60 m³. The base is 5 m by 3 m.",
+  "steps": [
+   "Find 1 layer: 5 × 3 = 15.",
+   "How many layers make 60? 15 × ? = 60.",
+   "Count in 15s: 15, 30, 45, 60. That is 4 layers.",
+   "So 15 × 4 = 60. The height is 4 m."
+  ],
+  "why": "5 × 3 × 4 = 60.",
+  "say": [
+   "1 layer is 15.",
+   "15 × 4 = 60.",
+   "The height is 4 m."
+  ],
+  "answer": "1 layer: 5 × 3 = 15. 15 × 4 = 60. The height is 4 m."
+ },
+ "pre-2": {
+  "goal": "We find: 4 × 5 × 3 = ?",
+  "steps": [
+   "Multiply 2 numbers first: 4 × 5 = 20.",
+   "Then multiply by the third: 20 × 3 = 60.",
+   "So 4 × 5 × 3 = 60."
+  ],
+  "why": "3 layers of 20 cubes make 60.",
+  "say": [
+   "4 × 5 = 20.",
+   "20 × 3 = 60."
+  ],
+  "answer": "4 × 5 × 3 = 60."
+ },
+ "youdo-5": {
+  "goal": "We find: the height. The volume is 72 cm³. The length is 6 cm. The width is 3 cm.",
+  "steps": [
+   "Find 1 layer: 6 × 3 = 18.",
+   "How many layers make 72? 18 × ? = 72.",
+   "Count in 18s: 18, 36, 54, 72. That is 4 layers.",
+   "So 18 × 4 = 72. The height is 4 cm."
+  ],
+  "why": "6 × 3 × 4 = 72.",
+  "say": [
+   "1 layer is 18.",
+   "18 × 4 = 72.",
+   "The height is 4 cm."
+  ],
+  "answer": "6 × 3 = 18. 18 × 4 = 72. The height is 4 cm."
+ },
+ "youdo-6": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "2 × 3 × 4 = 24 and 4 × 3 × 2 = 24. The order does not matter. True.",
+   "Volume multiplies length, width and height. It does not add them. False.",
+   "A cube 5 m on each edge: 5 × 5 × 5 = 25 × 5 = 125 m³. True.",
+   "So the first is True, the second False, the third True."
+  ],
+  "why": "Volume = length × width × height.",
+  "say": [
+   "True, false, true.",
+   "5 × 5 × 5 = 125."
+  ],
+  "answer": "True. False (multiply). True (5 × 5 × 5 = 125)."
+ }
+}

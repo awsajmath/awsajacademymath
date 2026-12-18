@@ -310,5 +310,20 @@
    "250 g more."
   ],
   "answer": "250 g more make 1 kg."
+ },
+ "warm-0": {
+  "goal": "We find: 2 × 8 = ?",
+  "steps": [
+   "Count in 8s, 2 times: 8, 16.",
+   "That is 2 jumps.",
+   "So 2 × 8 = 16."
+  ],
+  "why": "2 jumps of 8 land on 16.",
+  "say": [
+   "Count in 8s, 2 times.",
+   "8, 16.",
+   "2 × 8 = 16."
+  ],
+  "answer": "2 × 8 = 16."
  }
 }

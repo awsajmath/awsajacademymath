@@ -70,5 +70,21 @@
    "300 + 40 + 6 = 346."
   ],
   "answer": "300 + 40 + 6 = 346."
+ },
+ "warm-1": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "Turn it: 5 × 4 = 4 × 5.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
  }
 }

@@ -1,0 +1,31 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-1": {
+  "goal": "We find: 3 × 4 = ?",
+  "steps": [
+   "Count in 4s, 3 times: 4, 8, 12.",
+   "That is 3 jumps.",
+   "So 3 × 4 = 12."
+  ],
+  "why": "3 jumps of 4 land on 12.",
+  "say": [
+   "Count in 4s, 3 times.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "3 × 4 = 12."
+ }
+}

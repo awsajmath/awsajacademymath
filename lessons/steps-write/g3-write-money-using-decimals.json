@@ -127,5 +127,20 @@
    "It is 0.32."
   ],
   "answer": "3 tenths and 2 hundredths = 0.32."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
  }
 }

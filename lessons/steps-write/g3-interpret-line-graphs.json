@@ -13,5 +13,20 @@
    "1 fourth of 20 is 5."
   ],
   "answer": "1 fourth of 20 is 5."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
  }
 }

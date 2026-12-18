@@ -260,5 +260,34 @@
    "1 m is 1,000 mm."
   ],
   "answer": "1 m is the longest."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 12 = ?",
+  "steps": [
+   "Count in 12s, 7 times: 12, 24, 36, 48, 60, 72, 84.",
+   "That is 7 jumps.",
+   "So 7 × 12 = 84."
+  ],
+  "why": "7 jumps of 12 land on 84.",
+  "say": [
+   "Count in 12s, 7 times.",
+   "7 × 12 = 84."
+  ],
+  "answer": "7 × 12 = 84."
+ },
+ "pre-0": {
+  "goal": "We find: 3.4 × 1,000. Is it 340, 3,400 or 34,000?",
+  "steps": [
+   "Write 3.4 on a place value chart.",
+   "× 1,000: every digit moves 3 places to the left.",
+   "3 ones become 3 thousands. 4 tenths become 4 hundreds.",
+   "So 3.4 × 1,000 = 3,400. Circle 3,400."
+  ],
+  "why": "Each digit is 1,000 times bigger.",
+  "say": [
+   "Digits move 3 places left.",
+   "3.4 × 1,000 = 3,400."
+  ],
+  "answer": "3.4 × 1,000 = 3,400."
  }
 }

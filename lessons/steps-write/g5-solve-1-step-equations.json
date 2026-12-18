@@ -14,5 +14,19 @@
    "The area is 24 square cm."
   ],
   "answer": "The area is 24 square cm."
+ },
+ "warm-0": {
+  "goal": "We find: 56 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 56: 8, 16, 24, 32, 40, 48, 56.",
+   "Count the jumps: 7.",
+   "So 56 ÷ 8 = 7."
+  ],
+  "why": "7 × 8 = 56.",
+  "say": [
+   "How many 8s in 56?",
+   "56 ÷ 8 = 7."
+  ],
+  "answer": "56 ÷ 8 = 7."
  }
 }

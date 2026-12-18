@@ -299,5 +299,49 @@
    "0.25 is 25 hundredths."
   ],
   "answer": "0.25 = 25 hundredths."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 8 = ?",
+  "steps": [
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
+ },
+ "pre-0": {
+  "goal": "We find: 3 × 1,000 = ?",
+  "steps": [
+   "× 1,000: every digit moves 3 places to the left.",
+   "3 ones become 3 thousands.",
+   "Write 0 in each empty place up to the ones.",
+   "So 3 × 1,000 = 3,000."
+  ],
+  "why": "3 thousands is 3,000.",
+  "say": [
+   "3 thousands.",
+   "3 × 1,000 = 3,000."
+  ],
+  "answer": "3 × 1,000 = 3,000."
+ },
+ "pre-1": {
+  "goal": "We find: 9,000 ÷ 1,000 = ?",
+  "steps": [
+   "How many 1,000s in 9,000?",
+   "9,000 is 9 thousands.",
+   "So 9,000 ÷ 1,000 = 9."
+  ],
+  "why": "9 × 1,000 = 9,000.",
+  "say": [
+   "9,000 has 9 thousands.",
+   "9,000 ÷ 1,000 = 9."
+  ],
+  "answer": "9,000 ÷ 1,000 = 9."
  }
 }

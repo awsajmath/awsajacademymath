@@ -297,5 +297,34 @@
   ],
   "answer": "For example 65% = 50% + 15% and 65% = 100% − 35%.",
   "note": "Answers vary, for example 60% + 5% or 75% − 10%."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-3": {
+  "goal": "We find: 3.6 × 10 = ?",
+  "steps": [
+   "× 10: every digit moves 1 place to the left.",
+   "3 ones become 3 tens.",
+   "6 tenths become 6 ones.",
+   "So 3.6 × 10 = 36."
+  ],
+  "why": "Every digit is worth 10 times as much.",
+  "say": [
+   "3 ones become 3 tens.",
+   "3.6 × 10 = 36."
+  ],
+  "answer": "3.6 × 10 = 36."
  }
 }

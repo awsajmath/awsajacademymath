@@ -46,5 +46,180 @@
    "3 tens and 6 ones is 36."
   ],
   "answer": "3 tens and 6 ones is 36."
+ },
+ "exit-0": {
+  "goal": "We find: how many plates for 12 apples, 2 on each plate.",
+  "steps": [
+   "There are 12 apples. 2 go on each plate.",
+   "Circle groups of 2: 2, 4, 6, 8, 10, 12.",
+   "Count the groups: 6.",
+   "So 12 ÷ 2 = 6. There are 6 plates."
+  ],
+  "why": "6 × 2 = 12.",
+  "say": [
+   "2 on each plate.",
+   "There are 6 plates.",
+   "12 ÷ 2 = 6."
+  ],
+  "answer": "There are 6 plates. 12 ÷ 2 = 6.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: how many plates for 10 apples, 2 on each plate.",
+  "steps": [
+   "There are 10 apples. 2 go on each plate.",
+   "Make groups of 2: 2, 4, 6, 8, 10.",
+   "Count the groups: 5.",
+   "So 10 ÷ 2 = 5. There are 5 plates."
+  ],
+  "why": "5 × 2 = 10.",
+  "say": [
+   "2 on each plate.",
+   "5 plates.",
+   "10 ÷ 2 = 5."
+  ],
+  "answer": "There are 5 plates. 10 ÷ 2 = 5."
+ },
+ "ido-1": {
+  "goal": "We find: 30 ÷ 10 on the number line.",
+  "steps": [
+   "Start at 0 on the number line.",
+   "Count up in 10s to 30: 10, 20, 30.",
+   "Count the jumps: 3.",
+   "So 30 ÷ 10 = 3."
+  ],
+  "why": "3 jumps of 10 reach 30: 3 × 10 = 30.",
+  "say": [
+   "10, 20, 30.",
+   "3 jumps.",
+   "30 ÷ 10 = 3."
+  ],
+  "answer": "30 ÷ 10 = 3."
+ },
+ "wedo-0": {
+  "goal": "We find: how many groups of 3 in 15 counters.",
+  "steps": [
+   "There are 15 counters.",
+   "Circle groups of 3: 3, 6, 9, 12, 15.",
+   "Count the groups: 5.",
+   "So there are 5 groups. 15 ÷ 3 = 5."
+  ],
+  "why": "5 × 3 = 15.",
+  "say": [
+   "3, 6, 9, 12, 15.",
+   "5 groups.",
+   "15 ÷ 3 = 5."
+  ],
+  "answer": "There are 5 groups. 15 ÷ 3 = 5."
+ },
+ "wedo-1": {
+  "goal": "We find: how many groups of 5 in 20.",
+  "steps": [
+   "There are 20 counters.",
+   "Circle groups of 5: 5, 10, 15, 20.",
+   "Count the groups: 4.",
+   "So there are 4 groups. 20 ÷ 5 = 4."
+  ],
+  "why": "4 × 5 = 20.",
+  "say": [
+   "5, 10, 15, 20.",
+   "4 groups.",
+   "20 ÷ 5 = 4."
+  ],
+  "answer": "There are 4 groups. 20 ÷ 5 = 4."
+ },
+ "wedo-2": {
+  "goal": "We find: 30 ÷ 5 on the number line.",
+  "steps": [
+   "Start at 0 on the number line.",
+   "Count up in 5s to 30: 5, 10, 15, 20, 25, 30.",
+   "Count the jumps: 6.",
+   "So 30 ÷ 5 = 6."
+  ],
+  "why": "6 × 5 = 30.",
+  "say": [
+   "6 jumps reach 30.",
+   "30 ÷ 5 = 6."
+  ],
+  "answer": "30 ÷ 5 = 6."
+ },
+ "youdo-1": {
+  "goal": "We find: how many groups of 4 in 12?",
+  "steps": [
+   "Look at the rings. Each ring has 4.",
+   "Count in 4s: 4, 8, 12.",
+   "Count the rings: 3.",
+   "So 12 ÷ 4 = 3."
+  ],
+  "why": "3 × 4 = 12.",
+  "say": [
+   "4, 8, 12.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "12 ÷ 4 = 3."
+ },
+ "youdo-2": {
+  "goal": "We find: how many groups of 3 in 18 counters.",
+  "steps": [
+   "There are 18 counters.",
+   "Circle groups of 3: 3, 6, 9, 12, 15, 18.",
+   "Count the groups: 6.",
+   "So there are 6 groups. 18 ÷ 3 = 6."
+  ],
+  "why": "6 × 3 = 18.",
+  "say": [
+   "18 in groups of 3.",
+   "6 groups.",
+   "18 ÷ 3 = 6."
+  ],
+  "answer": "There are 6 groups. 18 ÷ 3 = 6."
+ },
+ "youdo-3": {
+  "goal": "We find: 20 ÷ 2 on the number line.",
+  "steps": [
+   "Start at 0 on the number line.",
+   "Count up in 2s to 20: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.",
+   "Count the jumps: 10.",
+   "So 20 ÷ 2 = 10."
+  ],
+  "why": "10 × 2 = 20.",
+  "say": [
+   "1 jump is 1 group.",
+   "10 jumps reach 20.",
+   "20 ÷ 2 = 10."
+  ],
+  "answer": "20 ÷ 2 = 10."
+ },
+ "youdo-4": {
+  "goal": "We find: how many pots for 24 pencils, 2 in each pot.",
+  "steps": [
+   "There are 24 pencils. 2 go in each pot.",
+   "Make groups of 2: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24.",
+   "Count the groups: 12.",
+   "So 24 ÷ 2 = 12. There are 12 pots."
+  ],
+  "why": "12 × 2 = 24.",
+  "say": [
+   "2 in each pot.",
+   "There are 12 pots.",
+   "24 ÷ 2 = 12."
+  ],
+  "answer": "There are 12 pots. 24 ÷ 2 = 12."
+ },
+ "youdo-6": {
+  "goal": "We decide: is 50 ÷ 10 = 5 true or false?",
+  "steps": [
+   "Count up in 10s to 50: 10, 20, 30, 40, 50.",
+   "Count the jumps: 5.",
+   "5 groups of 10 make 50.",
+   "So it is true. Circle True."
+  ],
+  "why": "5 × 10 = 50, so 50 ÷ 10 = 5.",
+  "say": [
+   "10, 20, 30, 40, 50.",
+   "5 groups of 10.",
+   "It is true."
+  ],
+  "answer": "True. 50 ÷ 10 = 5."
  }
 }

@@ -13,5 +13,50 @@
    "672 ÷ 4 = 168."
   ],
   "answer": "672 ÷ 4 = 168."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "ido-1": {
+  "goal": "We find: the output. The input is 5. The rule is × 6.",
+  "steps": [
+   "To find the output, do the rule to the input.",
+   "5 × 6: count in 6s, 5 times: 6, 12, 18, 24, 30.",
+   "That is 5 jumps.",
+   "So 5 × 6 = 30. The output is 30."
+  ],
+  "why": "5 jumps of 6 land on 30.",
+  "say": [
+   "5 × 6 = 30.",
+   "The input is 5.",
+   "The output is 30."
+  ],
+  "answer": "5 × 6 = 30. The output is 30."
+ },
+ "youdo-1": {
+  "goal": "We find: the output. The input is 50. The rule is ÷ 10.",
+  "steps": [
+   "Read the input: 50. Read the rule: ÷ 10.",
+   "How many 10s in 50? Count up in 10s to 50: 10, 20, 30, 40, 50.",
+   "Count the jumps: 5.",
+   "So 50 ÷ 10 = 5. The output is 5."
+  ],
+  "why": "5 × 10 = 50.",
+  "say": [
+   "50 ÷ 10 = 5.",
+   "The output is 5."
+  ],
+  "answer": "50 ÷ 10 = 5. The output is 5."
  }
 }

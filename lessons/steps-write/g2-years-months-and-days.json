@@ -28,5 +28,80 @@
    "Half of 8 is 4."
   ],
   "answer": "Half of 8 = 4."
+ },
+ "warm-0": {
+  "goal": "We find: 4 × 10 = ?",
+  "steps": [
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "That is 4 jumps.",
+   "So 4 × 10 = 40."
+  ],
+  "why": "4 jumps of 10 land on 40.",
+  "say": [
+   "Count in 10s, 4 times.",
+   "10, 20, 30, 40.",
+   "4 × 10 = 40."
+  ],
+  "answer": "4 × 10 = 40."
+ },
+ "pre-2": {
+  "goal": "We find: 2 × 7 = ?",
+  "steps": [
+   "Count in 7s, 2 times: 7, 14.",
+   "That is 2 jumps.",
+   "So 2 × 7 = 14."
+  ],
+  "why": "2 jumps of 7 land on 14.",
+  "say": [
+   "Count in 7s, 2 times.",
+   "7, 14.",
+   "2 × 7 = 14."
+  ],
+  "answer": "2 × 7 = 14."
+ },
+ "ido-0": {
+  "goal": "We find: the days in 2 weeks.",
+  "steps": [
+   "1 week is 7 days. Each row is 1 week.",
+   "There are 2 rows of 7 days.",
+   "Count in 7s, 2 times: 7, 14.",
+   "So 2 × 7 = 14. 2 weeks is 14 days."
+  ],
+  "why": "2 weeks of 7 days make 14 days.",
+  "say": [
+   "2 × 7 = 14.",
+   "2 weeks is 14 days."
+  ],
+  "answer": "2 × 7 = 14 days."
+ },
+ "wedo-0": {
+  "goal": "We find: the days in 3 weeks.",
+  "steps": [
+   "1 week is 7 days.",
+   "3 weeks: 3 rows of 7 days.",
+   "Count in 7s, 3 times: 7, 14, 21.",
+   "So 3 × 7 = 21. 3 weeks is 21 days."
+  ],
+  "why": "3 weeks of 7 days make 21 days.",
+  "say": [
+   "7, 14, 21.",
+   "3 weeks is 21 days."
+  ],
+  "answer": "3 × 7 = 21 days."
+ },
+ "youdo-2": {
+  "goal": "We find: the days in 4 weeks.",
+  "steps": [
+   "1 week is 7 days.",
+   "4 weeks: 4 rows of 7 days.",
+   "Count in 7s, 4 times: 7, 14, 21, 28.",
+   "So 4 × 7 = 28. 4 weeks is 28 days."
+  ],
+  "why": "4 weeks of 7 days make 28 days.",
+  "say": [
+   "7, 14, 21, 28.",
+   "4 weeks is 28 days."
+  ],
+  "answer": "4 × 7 = 28 days."
  }
 }

@@ -29,5 +29,35 @@
    "It is 26 dirhams."
   ],
   "answer": "The total is 26 dirhams."
+ },
+ "pre-1": {
+  "goal": "We find: 3 × 2 = ?",
+  "steps": [
+   "Count in 2s, 3 times: 2, 4, 6.",
+   "That is 3 jumps.",
+   "So 3 × 2 = 6."
+  ],
+  "why": "3 jumps of 2 land on 6.",
+  "say": [
+   "Count in 2s, 3 times.",
+   "2, 4, 6.",
+   "3 × 2 = 6."
+  ],
+  "answer": "3 × 2 = 6."
+ },
+ "ido-0": {
+  "goal": "We find: how many ways to pick 1 hat and 1 scarf. 3 hats, 2 scarves.",
+  "steps": [
+   "Each hat goes with 2 scarves.",
+   "There are 3 hats: 3 equal groups of 2.",
+   "Add: 2 + 2 + 2. Count in 2s: 2, 4, 6.",
+   "So 3 × 2 = 6. There are 6 ways."
+  ],
+  "why": "3 hats, 2 ways each: 3 groups of 2 make 6.",
+  "say": [
+   "2 scarves for every hat.",
+   "3 × 2 = 6 ways."
+  ],
+  "answer": "2 + 2 + 2 = 6. 3 × 2 = 6. There are 6 ways."
  }
 }

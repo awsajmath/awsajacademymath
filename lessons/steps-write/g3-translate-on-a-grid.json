@@ -13,5 +13,34 @@
    "The perimeter is 16 cm."
   ],
   "answer": "The perimeter is 16 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "warm-1": {
+  "goal": "We find: 72 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So 72 ÷ 8 = 9."
+  ],
+  "why": "9 × 8 = 72.",
+  "say": [
+   "How many 8s in 72?",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "72 ÷ 8 = 9."
  }
 }

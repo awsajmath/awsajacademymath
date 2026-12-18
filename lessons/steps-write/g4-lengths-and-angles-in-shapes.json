@@ -1,0 +1,33 @@
+{
+ "warm-0": {
+  "goal": "We find: 7 × 6 = ?",
+  "steps": [
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ },
+ "wedo-0": {
+  "goal": "We find: 1 side of a square with a perimeter of 36 cm.",
+  "steps": [
+   "A square has 4 equal sides.",
+   "4 sides share 36 cm: 36 ÷ 4.",
+   "Count up in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "That is 9 jumps.",
+   "So 36 ÷ 4 = 9. 1 side is 9 cm."
+  ],
+  "why": "4 × 9 = 36.",
+  "say": [
+   "4 equal sides.",
+   "36 ÷ 4 = 9.",
+   "1 side is 9 cm."
+  ],
+  "answer": "36 ÷ 4 = 9. 1 side is 9 cm."
+ }
+}

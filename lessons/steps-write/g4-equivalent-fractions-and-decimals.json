@@ -318,5 +318,33 @@
    "The perimeter is 26 cm."
   ],
   "answer": "The perimeter is 26 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 4 = ?",
+  "steps": [
+   "Count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
+   "That is 8 jumps.",
+   "So 8 × 4 = 32."
+  ],
+  "why": "8 jumps of 4 land on 32.",
+  "say": [
+   "Count in 4s, 8 times.",
+   "8 × 4 = 32."
+  ],
+  "answer": "8 × 4 = 32."
+ },
+ "warm-1": {
+  "goal": "We find: 56 ÷ 7 = ?",
+  "steps": [
+   "Count up in 7s to 56: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "Count the jumps: 8.",
+   "So 56 ÷ 7 = 8."
+  ],
+  "why": "8 × 7 = 56.",
+  "say": [
+   "How many 7s in 56?",
+   "56 ÷ 7 = 8."
+  ],
+  "answer": "56 ÷ 7 = 8."
  }
 }

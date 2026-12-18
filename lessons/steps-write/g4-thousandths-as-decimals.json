@@ -261,5 +261,19 @@
    "Then say \"thousandths\"."
   ],
   "answer": "7.462 = 7 × 1 + 4 × 1/10 + 6 × 1/100 + 2 × 1/1000. Seven and four hundred sixty-two thousandths."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
  }
 }

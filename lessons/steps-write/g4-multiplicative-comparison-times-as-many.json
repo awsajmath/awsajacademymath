@@ -13,5 +13,140 @@
    "3 hundreds is 300."
   ],
   "answer": "The 3 is worth 300."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 8 = ?",
+  "steps": [
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
+ },
+ "pre-1": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "exit-0": {
+  "goal": "We find: two sentences for 30 = 6 × 5.",
+  "steps": [
+   "6 × 5 is 6 copies of 5. 30 is 6 times as many as 5.",
+   "6 × 5 is also 5 copies of 6.",
+   "So: 6 times as many as 5, and 5 times as many as 6."
+  ],
+  "why": "6 × 5 = 30 and 5 × 6 = 30.",
+  "say": [
+   "30 is 6 times 5.",
+   "30 is 5 times 6."
+  ],
+  "answer": "30 is 6 times as many as 5. 30 is 5 times as many as 6.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-1": {
+  "goal": "We find: two ways to say 35 = 5 × 7.",
+  "steps": [
+   "5 copies of 7 make 35.",
+   "35 is 5 times as many as 7.",
+   "7 copies of 5 make 35.",
+   "So: 5 times as many as 7, and 7 times as many as 5."
+  ],
+  "why": "One equation gives two comparisons: 5 × 7 = 7 × 5 = 35.",
+  "say": [
+   "35 is 5 times 7.",
+   "35 is 7 times 5."
+  ],
+  "answer": "35 is 5 times as many as 7. 35 is 7 times as many as 5."
+ },
+ "pre-2": {
+  "goal": "We find: double 8. 2 × 8 = ?",
+  "steps": [
+   "Double means 2 times.",
+   "2 × 8 is 8 and 8 more: 8 + 8 = 16.",
+   "So double 8 = 16. 2 × 8 = 16."
+  ],
+  "why": "2 copies of 8 make 16.",
+  "say": [
+   "Double means 2 times.",
+   "2 × 8 = 16."
+  ],
+  "answer": "Double 8 = 2 × 8 = 16."
+ },
+ "wedo-1": {
+  "goal": "We find: two sentences for 18 = 3 × 6.",
+  "steps": [
+   "3 copies of 6 make 18.",
+   "18 is 3 times as many as 6.",
+   "6 copies of 3 make 18.",
+   "So: 3 times as many as 6, and 6 times as many as 3."
+  ],
+  "why": "3 × 6 = 18 and 6 × 3 = 18.",
+  "say": [
+   "18 is 3 times 6.",
+   "18 is 6 times 3."
+  ],
+  "answer": "18 is 3 times as many as 6. 18 is 6 times as many as 3."
+ },
+ "youdo-1": {
+  "goal": "We find: the missing number. 20 is ? times as many as 5.",
+  "steps": [
+   "Find the big number: 20.",
+   "Find 5 in 20 = 4 × 5.",
+   "The other number is the times: 4.",
+   "So 20 is 4 times as many as 5."
+  ],
+  "why": "4 copies of 5 make 20.",
+  "say": [
+   "4 copies of 5.",
+   "20 is 4 times as many."
+  ],
+  "answer": "20 is 4 times as many as 5."
+ },
+ "youdo-3": {
+  "goal": "We find: two sentences for 42 = 6 × 7.",
+  "steps": [
+   "6 copies of 7 make 42.",
+   "42 is 6 times as many as 7.",
+   "7 copies of 6 make 42.",
+   "So: 6 times as many as 7, and 7 times as many as 6."
+  ],
+  "why": "6 × 7 = 42 and 7 × 6 = 42.",
+  "say": [
+   "42 is 6 times 7.",
+   "42 is 7 times 6."
+  ],
+  "answer": "42 is 6 times as many as 7. 42 is 7 times as many as 6."
+ },
+ "youdo-6": {
+  "goal": "We decide: is Saad right that 12 = 3 × 4 means 12 is 3 more than 4?",
+  "steps": [
+   "3 more than 4 is 4 + 3 = 7.",
+   "3 times as many as 4 is 3 × 4 = 12.",
+   "More means add. Times as many means copies.",
+   "So it is false. 12 is 3 times as many as 4."
+  ],
+  "why": "12 is 3 copies of 4, not 4 and 3 more.",
+  "say": [
+   "3 more than 4 is 7.",
+   "12 is 3 times 4.",
+   "It is false."
+  ],
+  "answer": "False. 3 more than 4 is 7. 12 is 3 times as many as 4."
  }
 }

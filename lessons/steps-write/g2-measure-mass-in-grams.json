@@ -1,0 +1,47 @@
+{
+ "warm-0": {
+  "goal": "We find: 5 × 4 = ?",
+  "steps": [
+   "Turn it: 5 × 4 = 4 × 5.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 5 × 4 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "5 × 4 = 20."
+  ],
+  "answer": "5 × 4 = 20."
+ },
+ "pre-2": {
+  "goal": "We find: 50 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 50: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50.",
+   "Count the jumps: 10.",
+   "So 50 ÷ 5 = 10."
+  ],
+  "why": "10 × 5 = 50.",
+  "say": [
+   "How many 5s in 50?",
+   "50 ÷ 5 = 10."
+  ],
+  "answer": "50 ÷ 5 = 10."
+ },
+ "ido-2": {
+  "goal": "We find: the mass of the box. We find 1 interval first.",
+  "steps": [
+   "The scale goes from 0 to 50 g. Count the gaps: 5.",
+   "1 interval: 50 ÷ 5 = 10 g.",
+   "Count in 10s to the arrow: 10, 20, 30.",
+   "So 1 interval is 10 g. The mass is 30 g."
+  ],
+  "why": "5 gaps of 10 g make 50 g. The arrow is 3 gaps from 0.",
+  "say": [
+   "50 ÷ 5 = 10 g.",
+   "It is 30 g."
+  ],
+  "answer": "50 ÷ 5 = 10 g. The mass is 30 g."
+ }
+}

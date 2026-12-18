@@ -258,5 +258,19 @@
    "The tenths digit is 6."
   ],
   "answer": "The tenths digit in 8.63 is 6."
+ },
+ "warm-0": {
+  "goal": "We find: 63 ÷ 7 = ?",
+  "steps": [
+   "Count up in 7s to 63: 7, 14, 21, 28, 35, 42, 49, 56, 63.",
+   "Count the jumps: 9.",
+   "So 63 ÷ 7 = 9."
+  ],
+  "why": "9 × 7 = 63.",
+  "say": [
+   "How many 7s in 63?",
+   "63 ÷ 7 = 9."
+  ],
+  "answer": "63 ÷ 7 = 9."
  }
 }

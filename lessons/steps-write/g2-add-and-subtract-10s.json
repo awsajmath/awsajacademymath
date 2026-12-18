@@ -328,5 +328,20 @@
    "40 is 4 tens."
   ],
   "answer": "40 = 4 tens."
+ },
+ "warm-3": {
+  "goal": "We find: 4 groups of 3. 4 × 3 = ?",
+  "steps": [
+   "Count in 3s, 4 times: 3, 6, 9, 12.",
+   "That is 4 jumps.",
+   "So 4 × 3 = 12."
+  ],
+  "why": "4 jumps of 3 land on 12.",
+  "say": [
+   "Count in 3s, 4 times.",
+   "3, 6, 9, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12."
  }
 }

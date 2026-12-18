@@ -59,5 +59,34 @@
    "There are 12 squares."
   ],
   "answer": "There are 12 squares."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 8 = ?",
+  "steps": [
+   "Count in 8s, 9 times: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "That is 9 jumps.",
+   "So 9 × 8 = 72."
+  ],
+  "why": "9 jumps of 8 land on 72.",
+  "say": [
+   "Count in 8s, 9 times.",
+   "9 × 8 = 72."
+  ],
+  "answer": "9 × 8 = 72."
+ },
+ "ido-2": {
+  "goal": "We find: the area of the square, then the area of the triangle.",
+  "steps": [
+   "The square is 4 by 4: 4 × 4 = 16.",
+   "The diagonal cuts the square into 2 equal triangles.",
+   "The triangle is half: 16 ÷ 2 = 8.",
+   "So the square is 16 square cm. The triangle is 8 square cm."
+  ],
+  "why": "The triangle is half of the square.",
+  "say": [
+   "4 × 4 = 16.",
+   "16 ÷ 2 = 8 square cm."
+  ],
+  "answer": "16 square cm. 8 square cm."
  }
 }

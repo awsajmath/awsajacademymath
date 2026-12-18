@@ -177,5 +177,35 @@
    "42 boxes can be filled."
   ],
   "answer": "255 ÷ 6 = 42 r 3. 42 boxes can be filled."
+ },
+ "warm-0": {
+  "goal": "We find: 72 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So 72 ÷ 8 = 9."
+  ],
+  "why": "9 × 8 = 72.",
+  "say": [
+   "How many 8s in 72?",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "72 ÷ 8 = 9."
+ },
+ "wedo-1": {
+  "goal": "We decide: is Rashid right that ÷ 2, ÷ 2, ÷ 2 divides by 6?",
+  "steps": [
+   "÷ 2, then ÷ 2, then ÷ 2 divides by 2 × 2 × 2.",
+   "2 × 2 × 2 = 8. That divides by 8, not 6.",
+   "6 = 2 × 3.",
+   "So circle No. Divide by 2, then by 3."
+  ],
+  "why": "2 × 2 × 2 = 8, so 3 halvings divide by 8.",
+  "say": [
+   "8 is not 6.",
+   "I circle No.",
+   "Divide by 2, then by 3."
+  ],
+  "answer": "No. 2 × 2 × 2 = 8. Divide by 2, then by 3."
  }
 }

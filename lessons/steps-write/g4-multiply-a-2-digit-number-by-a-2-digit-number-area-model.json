@@ -14,5 +14,37 @@
    "The other part is 6."
   ],
   "answer": "26 = 20 + 6."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "ido-0": {
+  "goal": "We find: 12 × 5. We split 12 into 10 and 2.",
+  "steps": [
+   "Split 12 into 10 and 2.",
+   "10 × 5 = 50.",
+   "2 × 5 = 10.",
+   "Add the parts: 50 + 10 = 60.",
+   "So 12 × 5 = 60."
+  ],
+  "why": "The 12 by 5 rectangle splits into 50 squares and 10 squares.",
+  "say": [
+   "10 × 5 = 50.",
+   "2 × 5 = 10.",
+   "50 + 10 = 60."
+  ],
+  "answer": "50 + 10 = 60. 12 × 5 = 60."
  }
 }

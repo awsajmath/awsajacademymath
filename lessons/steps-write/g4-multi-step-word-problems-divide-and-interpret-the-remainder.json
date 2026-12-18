@@ -206,5 +206,51 @@
    "8 trips are needed."
   ],
   "answer": "60 ÷ 8 = 7 r 4. Round up: 8 trips."
+ },
+ "warm-0": {
+  "goal": "We find: 56 ÷ 7 = ?",
+  "steps": [
+   "Count up in 7s to 56: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "Count the jumps: 8.",
+   "So 56 ÷ 7 = 8."
+  ],
+  "why": "8 × 7 = 56.",
+  "say": [
+   "How many 7s in 56?",
+   "56 ÷ 7 = 8."
+  ],
+  "answer": "56 ÷ 7 = 8."
+ },
+ "exit-1": {
+  "goal": "We find: how many full plates. 4 packs of 12 cookies, 5 on each plate.",
+  "steps": [
+   "Step 1: all the cookies. 4 × 12 = 48. n = 48.",
+   "Step 2: 5 on each plate. 48 ÷ 5 = 9 r 3.",
+   "The question asks for full plates. 3 cookies cannot fill a plate.",
+   "So there are 9 full plates."
+  ],
+  "why": "9 × 5 = 45, and 3 cookies are left over.",
+  "say": [
+   "4 × 12 = 48.",
+   "48 ÷ 5 = 9 r 3.",
+   "9 full plates."
+  ],
+  "answer": "n = 48. 48 ÷ 5 = 9 r 3. 9 full plates."
+ },
+ "youdo-5": {
+  "goal": "We find: how many bracelets. 5 packs of 10 beads, 8 beads for each bracelet.",
+  "steps": [
+   "Step 1: all the beads. 5 × 10 = 50. b = 50.",
+   "Step 2: 8 on each bracelet. 50 ÷ 8 = 6 r 2.",
+   "Can 2 beads make a bracelet? No. Drop the 2.",
+   "So Answer: 6 bracelets."
+  ],
+  "why": "6 × 8 = 48, and 2 beads are left over.",
+  "say": [
+   "5 × 10 = 50.",
+   "50 ÷ 8 = 6 r 2.",
+   "6 bracelets."
+  ],
+  "answer": "b = 50. 50 ÷ 8 = 6 r 2. 6 bracelets."
  }
 }

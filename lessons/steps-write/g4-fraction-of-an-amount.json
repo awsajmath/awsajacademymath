@@ -270,5 +270,49 @@
    "The perimeter is 20 cm."
   ],
   "answer": "The perimeter is 20 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "pre-0": {
+  "goal": "We find: 35 ÷ 5 = ?",
+  "steps": [
+   "Count up in 5s to 35: 5, 10, 15, 20, 25, 30, 35.",
+   "Count the jumps: 7.",
+   "So 35 ÷ 5 = 7."
+  ],
+  "why": "7 × 5 = 35.",
+  "say": [
+   "How many 5s in 35?",
+   "35 ÷ 5 = 7."
+  ],
+  "answer": "35 ÷ 5 = 7."
+ },
+ "pre-1": {
+  "goal": "We find: 7 × 3 = ?",
+  "steps": [
+   "Turn it: 7 × 3 = 3 × 7.",
+   "Count in 7s, 3 times: 7, 14, 21.",
+   "That is 3 jumps.",
+   "So 7 × 3 = 21."
+  ],
+  "why": "3 jumps of 7 land on 21.",
+  "say": [
+   "Count in 7s, 3 times.",
+   "7, 14, 21.",
+   "7 × 3 = 21."
+  ],
+  "answer": "7 × 3 = 21."
  }
 }

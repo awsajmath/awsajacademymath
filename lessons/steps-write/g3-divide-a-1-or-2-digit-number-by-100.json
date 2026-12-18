@@ -279,5 +279,34 @@
    "7 hundredths is 0.07."
   ],
   "answer": "7 hundredths = 0.07."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 3 = ?",
+  "steps": [
+   "Count in 3s, 8 times: 3, 6, 9, 12, 15, 18, 21, 24.",
+   "That is 8 jumps.",
+   "So 8 × 3 = 24."
+  ],
+  "why": "8 jumps of 3 land on 24.",
+  "say": [
+   "Count in 3s, 8 times.",
+   "8 × 3 = 24."
+  ],
+  "answer": "8 × 3 = 24."
+ },
+ "pre-0": {
+  "goal": "We find: 40 ÷ 10 = ?",
+  "steps": [
+   "Count up in 10s to 40: 10, 20, 30, 40.",
+   "Count the jumps: 4.",
+   "So 40 ÷ 10 = 4."
+  ],
+  "why": "4 × 10 = 40.",
+  "say": [
+   "How many 10s in 40?",
+   "10, 20, 30, 40.",
+   "40 ÷ 10 = 4."
+  ],
+  "answer": "40 ÷ 10 = 4."
  }
 }

@@ -289,5 +289,48 @@
    "The number is 3,400."
   ],
   "answer": "3 thousands and 4 hundreds = 3,400."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 6 = ?",
+  "steps": [
+   "Count in 6s, 8 times: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "That is 8 jumps.",
+   "So 8 × 6 = 48."
+  ],
+  "why": "8 jumps of 6 land on 48.",
+  "say": [
+   "Count in 6s, 8 times.",
+   "8 × 6 = 48."
+  ],
+  "answer": "8 × 6 = 48."
+ },
+ "warm-2": {
+  "goal": "We find: 36 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 36: 4, 8, 12, 16, 20, 24, 28, 32, 36.",
+   "Count the jumps: 9.",
+   "So 36 ÷ 4 = 9."
+  ],
+  "why": "9 × 4 = 36.",
+  "say": [
+   "How many 4s in 36?",
+   "36 ÷ 4 = 9."
+  ],
+  "answer": "36 ÷ 4 = 9."
+ },
+ "warm-1": {
+  "goal": "We find: the area of the rectangle. Area = 8 × 3.",
+  "steps": [
+   "The rectangle is 8 cm by 3 cm.",
+   "It has 3 rows of 8 squares.",
+   "Count in 8s, 3 times: 8, 16, 24.",
+   "So the area is 24 square cm."
+  ],
+  "why": "3 rows of 8 squares make 24 squares.",
+  "say": [
+   "3 rows of 8.",
+   "The area is 24 square cm."
+  ],
+  "answer": "Area = 24 square cm."
  }
 }

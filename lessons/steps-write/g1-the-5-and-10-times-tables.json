@@ -40,5 +40,203 @@
    "46 is smaller."
   ],
   "answer": "46 is the smaller number."
+ },
+ "pre-1": {
+  "goal": "We find: 3 × 5 = ?",
+  "steps": [
+   "Count in 5s, 3 times: 5, 10, 15.",
+   "That is 3 jumps.",
+   "So 3 × 5 = 15."
+  ],
+  "why": "3 jumps of 5 land on 15.",
+  "say": [
+   "Count in 5s, 3 times.",
+   "5, 10, 15.",
+   "3 × 5 = 15."
+  ],
+  "answer": "3 × 5 = 15."
+ },
+ "exit-0": {
+  "goal": "We find: 7 × 5 and 7 × 10.",
+  "steps": [
+   "Count in 5s, 7 times: 5, 10, 15, 20, 25, 30, 35.",
+   "7 × 5 = 35.",
+   "Count in 10s, 7 times: 10, 20, 30, 40, 50, 60, 70.",
+   "So 7 × 5 = 35 and 7 × 10 = 70."
+  ],
+  "why": "7 tens is double 7 fives: 70 is double 35.",
+  "say": [
+   "7 × 5 = 35.",
+   "7 × 10 = 70."
+  ],
+  "answer": "7 × 5 = 35 and 7 × 10 = 70.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "exit-1": {
+  "goal": "We find: the missing number. 4 × 10 = ? × 5",
+  "steps": [
+   "Find 4 × 10: 10, 20, 30, 40. It is 40.",
+   "Each ten is 2 fives.",
+   "4 tens are 8 fives: 5, 10, 15, 20, 25, 30, 35, 40.",
+   "So 4 × 10 = 8 × 5. The missing number is 8."
+  ],
+  "why": "8 × 5 = 40 and 4 × 10 = 40.",
+  "say": [
+   "Each ten is 2 fives.",
+   "4 × 10 = 8 × 5."
+  ],
+  "answer": "4 × 10 = 8 × 5.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 6 × 5 and 3 × 10 with the same counters.",
+  "steps": [
+   "Blue: 6 rows of 5. Count in 5s: 5, 10, 15, 20, 25, 30.",
+   "Red: 3 rows of 10. Count in 10s: 10, 20, 30.",
+   "2 rows of 5 make 1 row of 10.",
+   "So 6 × 5 = 30 and 3 × 10 = 30."
+  ],
+  "why": "2 fives make 1 ten, so 6 fives make 3 tens.",
+  "say": [
+   "2 fives make 1 ten.",
+   "6 × 5 = 30.",
+   "3 × 10 = 30."
+  ],
+  "answer": "6 × 5 = 30 and 3 × 10 = 30."
+ },
+ "pre-2": {
+  "goal": "We find: 4 tens rods. 4 × 10 = ?",
+  "steps": [
+   "Each rod is 10.",
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "So 4 × 10 = 40."
+  ],
+  "why": "4 tens make 40.",
+  "say": [
+   "10, 20, 30, 40.",
+   "4 × 10 = 40."
+  ],
+  "answer": "4 × 10 = 40."
+ },
+ "warm-3": {
+  "goal": "We find: 4 × 5 = ?",
+  "steps": [
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "That is 4 jumps.",
+   "So 4 × 5 = 20."
+  ],
+  "why": "4 jumps of 5 land on 20.",
+  "say": [
+   "Count in 5s, 4 times.",
+   "5, 10, 15, 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "4 × 5 = 20."
+ },
+ "wedo-1": {
+  "goal": "We find: 2 × 10 and 4 × 5. We say what we notice.",
+  "steps": [
+   "Count in 10s, 2 times: 10, 20. 2 × 10 = 20.",
+   "Count in 5s, 4 times: 5, 10, 15, 20. 4 × 5 = 20.",
+   "Both make 20.",
+   "So 2 × 10 = 20 and 4 × 5 = 20. 4 fives make 2 tens."
+  ],
+  "why": "Each ten is 2 fives.",
+  "say": [
+   "4 fives make 2 tens.",
+   "2 × 10 = 20.",
+   "4 × 5 = 20."
+  ],
+  "answer": "2 × 10 = 20 and 4 × 5 = 20. 4 fives make 2 tens."
+ },
+ "wedo-2": {
+  "goal": "We decide: <, > or = for 6 × 5 and 6 × 10.",
+  "steps": [
+   "Both have 6 groups.",
+   "6 × 5 has groups of 5. 6 × 10 has groups of 10.",
+   "5 is less than 10, so 6 fives are less than 6 tens.",
+   "So 6 × 5 < 6 × 10. Circle <."
+  ],
+  "why": "6 × 5 = 30 and 6 × 10 = 60. 30 is less than 60.",
+  "say": [
+   "6 groups each.",
+   "5 is less than 10.",
+   "6 × 5 < 6 × 10."
+  ],
+  "answer": "6 × 5 < 6 × 10."
+ },
+ "wedo-3": {
+  "goal": "We find: the missing number. 3 × 10 = ? × 5",
+  "steps": [
+   "Find 3 × 10: 10, 20, 30. It is 30.",
+   "How many 5s make 30? Count in 5s: 5, 10, 15, 20, 25, 30.",
+   "That is 6 fives.",
+   "So 3 × 10 = 6 × 5. The missing number is 6."
+  ],
+  "why": "Each ten is 2 fives, so 3 tens are 6 fives.",
+  "say": [
+   "Each ten is 2 fives.",
+   "3 × 10 = 6 × 5."
+  ],
+  "answer": "3 × 10 = 6 × 5."
+ },
+ "youdo-0": {
+  "goal": "We find: how much money in 4 coins of 10 dirhams.",
+  "steps": [
+   "Each coin is 10 dh. There are 4 coins.",
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "So 4 × 10 = 40. There are 40 dirhams."
+  ],
+  "why": "4 groups of 10 make 40.",
+  "say": [
+   "10, 20, 30, 40.",
+   "4 × 10 = 40 dirhams."
+  ],
+  "answer": "4 × 10 = 40 dirhams."
+ },
+ "youdo-1": {
+  "goal": "We find: 5 × 5 and 5 × 10.",
+  "steps": [
+   "Count in 5s, 5 times: 5, 10, 15, 20, 25. 5 × 5 = 25.",
+   "Count in 10s, 5 times: 10, 20, 30, 40, 50.",
+   "So 5 × 5 = 25 and 5 × 10 = 50."
+  ],
+  "why": "5 × 10 is double 5 × 5: 50 is double 25.",
+  "say": [
+   "5 × 5 = 25.",
+   "5 × 10 = 50."
+  ],
+  "answer": "5 × 5 = 25 and 5 × 10 = 50."
+ },
+ "youdo-4": {
+  "goal": "We find: the missing numbers. ? × 10 = 2 × 5 and 5 × 10 = ? × 5.",
+  "steps": [
+   "2 × 5 = 10. 1 ten is 10, so 1 × 10 = 10.",
+   "5 × 10 = 50.",
+   "How many 5s make 50? Each ten is 2 fives, so 10 fives.",
+   "So 1 × 10 = 2 × 5 and 5 × 10 = 10 × 5."
+  ],
+  "why": "2 fives make 1 ten, and 10 fives make 5 tens.",
+  "say": [
+   "1 × 10 = 2 × 5.",
+   "5 × 10 = 10 × 5."
+  ],
+  "answer": "1 × 10 = 2 × 5 and 5 × 10 = 10 × 5."
+ },
+ "youdo-7": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "7 × 10: count in 10s 7 times to 70. 7 × 10 = 70 is true.",
+   "10 × 5 = 50 and 5 × 10 = 50. Same total: true.",
+   "The 10 times-table ends in 0: 10, 20, 30, 40. 35 ends in 5: false.",
+   "So 7 × 10 = 70: True. 10 × 5 = 5 × 10: True. 35: False."
+  ],
+  "why": "70 and 50 check out. 35 is not a count in 10s.",
+  "say": [
+   "7 × 10 = 70: true.",
+   "Both are 50: true.",
+   "35 ends in 5: false."
+  ],
+  "answer": "True, True, False."
  }
 }

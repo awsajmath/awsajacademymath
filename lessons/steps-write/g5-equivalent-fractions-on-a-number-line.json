@@ -29,5 +29,19 @@
    "0.6 is greater than 0.58."
   ],
   "answer": "0.6 > 0.58."
+ },
+ "warm-0": {
+  "goal": "We find: 63 ÷ 9 = ?",
+  "steps": [
+   "Count up in 9s to 63: 9, 18, 27, 36, 45, 54, 63.",
+   "Count the jumps: 7.",
+   "So 63 ÷ 9 = 7."
+  ],
+  "why": "7 × 9 = 63.",
+  "say": [
+   "How many 9s in 63?",
+   "63 ÷ 9 = 7."
+  ],
+  "answer": "63 ÷ 9 = 7."
  }
 }

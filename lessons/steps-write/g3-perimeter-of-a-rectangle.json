@@ -137,5 +137,115 @@
    "The width is 4 cm."
   ],
   "answer": "The width is 4 cm."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "ido-1": {
+  "goal": "We find: the perimeter. We double each side, then add.",
+  "steps": [
+   "There are 2 lengths of 8 cm: 2 × 8 = 16 cm.",
+   "There are 2 widths of 4 cm: 2 × 4 = 8 cm.",
+   "Add: 16 + 8 = 24.",
+   "So the perimeter is 24 cm."
+  ],
+  "why": "2 lengths and 2 widths go all the way around.",
+  "say": [
+   "2 × 8 = 16.",
+   "2 × 4 = 8.",
+   "16 + 8 = 24 cm."
+  ],
+  "answer": "2 × 8 = 16 cm, 2 × 4 = 8 cm, 16 + 8 = 24 cm."
+ },
+ "ido-2": {
+  "goal": "We find: the perimeter. We add the length and the width, then double.",
+  "steps": [
+   "1 length + 1 width: 8 + 4 = 12 cm.",
+   "That is half the way around.",
+   "Double it: 2 × 12 = 24.",
+   "So the perimeter is 24 cm."
+  ],
+  "why": "12 cm is half the way around, so double it.",
+  "say": [
+   "8 + 4 = 12.",
+   "2 × 12 = 24 cm."
+  ],
+  "answer": "8 + 4 = 12 cm. 2 × 12 = 24 cm."
+ },
+ "wedo-0": {
+  "goal": "We find: the perimeter. 2 × 7 + 2 × 5 = ?",
+  "steps": [
+   "2 lengths of 7: 2 × 7 = 14.",
+   "2 widths of 5: 2 × 5 = 10.",
+   "Add: 14 + 10 = 24.",
+   "So the perimeter is 24 cm."
+  ],
+  "why": "14 cm and 10 cm go all the way around.",
+  "say": [
+   "2 × 7 = 14.",
+   "2 × 5 = 10.",
+   "14 + 10 = 24 cm."
+  ],
+  "answer": "The perimeter is 24 cm."
+ },
+ "wedo-3": {
+  "goal": "We decide: which calculation finds the perimeter? We circle it.",
+  "steps": [
+   "Perimeter needs 2 lengths and 2 widths.",
+   "a) 10 + 3 is only half. b) 2 × 10 + 3 has only 1 width.",
+   "c) 2 × (10 + 3) has 2 lengths and 2 widths: 2 × 13 = 26.",
+   "d) 10 × 3 is the area.",
+   "So circle c) 2 × (10 + 3). It is 26 cm."
+  ],
+  "why": "10 + 3 is half the way around, so double it.",
+  "say": [
+   "2 lengths and 2 widths.",
+   "I circle c."
+  ],
+  "answer": "c) 2 × (10 + 3) = 26 cm."
+ },
+ "youdo-1": {
+  "goal": "We find: the perimeter. 2 × 9 + 2 × 4 = ?",
+  "steps": [
+   "2 lengths of 9: 2 × 9 = 18.",
+   "2 widths of 4: 2 × 4 = 8.",
+   "Add: 18 + 8 = 26.",
+   "So the perimeter is 26 cm."
+  ],
+  "why": "18 cm and 8 cm go all the way around.",
+  "say": [
+   "2 × 9 = 18.",
+   "2 × 4 = 8.",
+   "18 + 8 = 26 cm."
+  ],
+  "answer": "The perimeter is 26 cm."
+ },
+ "youdo-6": {
+  "goal": "We find: the width. The perimeter is 26 cm. The length is 9 cm.",
+  "steps": [
+   "2 lengths: 2 × 9 = 18 cm.",
+   "Take the 2 lengths away: 26 − 18 = 8 cm.",
+   "8 cm is 2 widths. 1 width: 8 ÷ 2 = 4.",
+   "So the width is 4 cm."
+  ],
+  "why": "2 × 9 + 2 × 4 = 18 + 8 = 26 cm.",
+  "say": [
+   "2 × 9 = 18.",
+   "26 − 18 = 8.",
+   "8 ÷ 2 = 4 cm."
+  ],
+  "answer": "18 cm, 8 cm, width = 4 cm."
  }
 }

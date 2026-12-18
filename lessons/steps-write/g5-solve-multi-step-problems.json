@@ -44,5 +44,49 @@
    "0.3 is 30 hundredths."
   ],
   "answer": "0.3 = 30 hundredths."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "youdo-0": {
+  "goal": "We find: how many pencils are left. 5 packs of 8. Ms Laith gives out 26.",
+  "steps": [
+   "Step 1: pencils in 5 packs. 5 × 8 = 40.",
+   "Step 2: left means subtract. 40 − 26 = 14.",
+   "Check the question: how many are left?",
+   "So 14 pencils are left."
+  ],
+  "why": "40 pencils take away 26 leaves 14.",
+  "say": [
+   "5 × 8 = 40.",
+   "40 − 26 = 14 pencils."
+  ],
+  "answer": "5 × 8 = 40. 40 − 26 = 14 pencils."
+ },
+ "youdo-1": {
+  "goal": "We find: how many seats are empty. 9 rows of 12 seats. 85 people come.",
+  "steps": [
+   "Step 1: all the seats. 9 × 12 = 108.",
+   "Step 2: empty seats. 108 − 85 = 23.",
+   "Check the question: empty seats.",
+   "So 23 seats are empty."
+  ],
+  "why": "108 seats take away 85 people leaves 23 empty seats.",
+  "say": [
+   "9 × 12 = 108.",
+   "108 − 85 = 23 seats."
+  ],
+  "answer": "9 × 12 = 108. 108 − 85 = 23 seats."
  }
 }

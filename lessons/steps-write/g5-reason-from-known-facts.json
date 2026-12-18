@@ -13,5 +13,84 @@
    "2,436 ÷ 6 = 406."
   ],
   "answer": "2,436 ÷ 6 = 406."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "pre-0": {
+  "goal": "We find: 3 × 4 = ?",
+  "steps": [
+   "Count in 4s, 3 times: 4, 8, 12.",
+   "That is 3 jumps.",
+   "So 3 × 4 = 12."
+  ],
+  "why": "3 jumps of 4 land on 12.",
+  "say": [
+   "Count in 4s, 3 times.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "3 × 4 = 12."
+ },
+ "pre-2": {
+  "goal": "We find: 12 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 12: 4, 8, 12.",
+   "Count the jumps: 3.",
+   "So 12 ÷ 4 = 3."
+  ],
+  "why": "3 × 4 = 12.",
+  "say": [
+   "How many 4s in 12?",
+   "4, 8, 12.",
+   "12 ÷ 4 = 3."
+  ],
+  "answer": "12 ÷ 4 = 3."
+ },
+ "ido-0": {
+  "goal": "We find: 3 × 40, 3 × 400 and 0.3 × 4. We use 3 × 4 = 12.",
+  "steps": [
+   "3 × 4 = 12.",
+   "40 is 10 times 4. 3 × 4 tens = 12 tens = 120.",
+   "400 is 100 times 4. 12 hundreds = 1,200.",
+   "0.3 is 3 tenths. 3 tenths × 4 = 12 tenths = 1.2.",
+   "So 3 × 40 = 120, 3 × 400 = 1,200 and 0.3 × 4 = 1.2."
+  ],
+  "why": "The digits stay 1 and 2. The place changes.",
+  "say": [
+   "3 × 40 = 120.",
+   "3 × 400 = 1,200.",
+   "0.3 × 4 = 1.2."
+  ],
+  "answer": "3 × 40 = 120; 3 × 400 = 1,200; 0.3 × 4 = 1.2."
+ },
+ "youdo-0": {
+  "goal": "We find: 70 × 6, 7 × 600 and 0.7 × 6. We use 7 × 6 = 42.",
+  "steps": [
+   "7 × 6 = 42.",
+   "70 × 6 = 42 tens = 420.",
+   "7 × 600 = 42 hundreds = 4,200.",
+   "0.7 × 6 = 42 tenths = 4.2.",
+   "So 70 × 6 = 420, 7 × 600 = 4,200 and 0.7 × 6 = 4.2."
+  ],
+  "why": "The digits stay 4 and 2. The place changes.",
+  "say": [
+   "70 × 6 = 420.",
+   "7 × 600 = 4,200.",
+   "0.7 × 6 = 4.2."
+  ],
+  "answer": "70 × 6 = 420; 7 × 600 = 4,200; 0.7 × 6 = 4.2."
  }
 }

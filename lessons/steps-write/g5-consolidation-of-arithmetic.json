@@ -50,5 +50,110 @@
    "1,296 ÷ 6 = 216."
   ],
   "answer": "1,296 ÷ 6 = 216."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 8 = ?",
+  "steps": [
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
+ },
+ "warm-1": {
+  "goal": "We find: 40 ÷ 4 = ?",
+  "steps": [
+   "Count up in 4s to 40: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40.",
+   "Count the jumps: 10.",
+   "So 40 ÷ 4 = 10."
+  ],
+  "why": "10 × 4 = 40.",
+  "say": [
+   "How many 4s in 40?",
+   "40 ÷ 4 = 10."
+  ],
+  "answer": "40 ÷ 4 = 10."
+ },
+ "pre-0": {
+  "goal": "We find: 7 × 6 = ?",
+  "steps": [
+   "Count in 6s, 7 times: 6, 12, 18, 24, 30, 36, 42.",
+   "That is 7 jumps.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "7 jumps of 6 land on 42.",
+  "say": [
+   "Count in 6s, 7 times.",
+   "7 × 6 = 42."
+  ],
+  "answer": "7 × 6 = 42."
+ },
+ "pre-2": {
+  "goal": "We decide: in 3 + 4 × 2, which part do we do first?",
+  "steps": [
+   "Find the × and the +.",
+   "Multiply before you add.",
+   "4 × 2 = 8. Then 3 + 8 = 11.",
+   "So 4 × 2 comes first."
+  ],
+  "why": "The order of operations does × before +.",
+  "say": [
+   "First 4 × 2 = 8.",
+   "3 + 8 = 11."
+  ],
+  "answer": "4 × 2."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Hamad right that 6 + 4 × 5 = 50?",
+  "steps": [
+   "Multiply first: 4 × 5 = 20.",
+   "Then add: 6 + 20 = 26.",
+   "Hamad added first: 6 + 4 = 10, 10 × 5 = 50.",
+   "So circle False. 6 + 4 × 5 = 26."
+  ],
+  "why": "× comes before +.",
+  "say": [
+   "4 × 5 = 20.",
+   "6 + 20 = 26.",
+   "Hamad is not right."
+  ],
+  "answer": "False. 4 × 5 = 20, then 6 + 20 = 26."
+ },
+ "youdo-5": {
+  "goal": "We decide: which expressions have a value of 24? We circle them.",
+  "steps": [
+   "(2 + 4) × 4: parentheses first. 6 × 4 = 24. Circle it.",
+   "2 + 4 × 4: × first. 2 + 16 = 18. Not 24.",
+   "48 ÷ (4 − 2) = 48 ÷ 2 = 24. Circle it.",
+   "30 − 3 × 2: × first. 30 − 6 = 24. Circle it.",
+   "So circle (2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2."
+  ],
+  "why": "Work in the right order: parentheses, then × and ÷, then + and −.",
+  "say": [
+   "2 + 4 × 4 = 18.",
+   "The other 3 make 24."
+  ],
+  "answer": "(2 + 4) × 4, 48 ÷ (4 − 2) and 30 − 3 × 2."
+ },
+ "youdo-9": {
+  "goal": "We find: where to write parentheses so 5 + 3 × 4 = 32.",
+  "steps": [
+   "Without parentheses: 3 × 4 = 12, then 5 + 12 = 17.",
+   "To make 32, add first: (5 + 3) × 4.",
+   "8 × 4 = 32.",
+   "So (5 + 3) × 4 = 32. Without parentheses it is 17."
+  ],
+  "why": "Parentheses tell us to add first: 8 × 4 = 32.",
+  "say": [
+   "(5 + 3) × 4 = 32.",
+   "Without parentheses it is 17."
+  ],
+  "answer": "(5 + 3) × 4 = 32. Without parentheses it is 17."
  }
 }

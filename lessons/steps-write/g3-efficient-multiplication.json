@@ -29,5 +29,197 @@
    "6 hundreds is 600."
   ],
   "answer": "The 6 is worth 600."
+ },
+ "pre-0": {
+  "goal": "We find: 8 × 10 = ?",
+  "steps": [
+   "Count in 10s, 8 times: 10, 20, 30, 40, 50, 60, 70, 80.",
+   "That is 8 jumps.",
+   "So 8 × 10 = 80."
+  ],
+  "why": "8 jumps of 10 land on 80.",
+  "say": [
+   "Count in 10s, 8 times.",
+   "8 × 10 = 80."
+  ],
+  "answer": "8 × 10 = 80."
+ },
+ "exit-0": {
+  "goal": "We find: 17 × 4. We partition 17 into 10 and 7.",
+  "steps": [
+   "10 × 4 = 40.",
+   "7 × 4: count in 4s, 7 times: 4, 8, 12, 16, 20, 24, 28.",
+   "Add the parts: 40 + 28 = 68.",
+   "So 17 × 4 = 68."
+  ],
+  "why": "10 rows of 4 and 7 rows of 4 make 17 rows of 4.",
+  "say": [
+   "10 × 4 = 40.",
+   "7 × 4 = 28.",
+   "40 + 28 = 68."
+  ],
+  "answer": "10 × 4 = 40, 7 × 4 = 28, 40 + 28 = 68.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: 6 × 8. We partition 6 into 5 and 1.",
+  "steps": [
+   "Split the array: 5 rows and 1 row.",
+   "5 × 8 = 40.",
+   "1 × 8 = 8.",
+   "Add the parts: 40 + 8 = 48.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "40 and 8 are the same 48 counters.",
+  "say": [
+   "5 × 8 = 40.",
+   "1 × 8 = 8.",
+   "40 + 8 = 48."
+  ],
+  "answer": "5 × 8 = 40, 1 × 8 = 8, 40 + 8 = 48."
+ },
+ "ido-1": {
+  "goal": "We find: 6 × 8 another way. 8 is 4 and 4.",
+  "steps": [
+   "Split 8 into 4 and 4.",
+   "6 × 4 = 24.",
+   "6 × 8 is double 6 × 4. Double 24 = 48.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "8 columns is 4 columns twice.",
+  "say": [
+   "6 × 4 = 24.",
+   "Double 24 = 48."
+  ],
+  "answer": "6 × 4 = 24. Double 24 = 48."
+ },
+ "ido-2": {
+  "goal": "We find: 6 × 8 from 6 × 10.",
+  "steps": [
+   "6 × 10 = 60.",
+   "6 × 10 has 2 extra columns of 6: 6 × 2 = 12.",
+   "Take them away: 60 − 12 = 48.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "10 columns take away 2 columns leaves 8 columns.",
+  "say": [
+   "6 × 10 = 60.",
+   "6 × 2 = 12.",
+   "60 − 12 = 48."
+  ],
+  "answer": "6 × 10 = 60, 6 × 2 = 12, 60 − 12 = 48."
+ },
+ "wedo-0": {
+  "goal": "We find: 7 × 6. We partition 7 into 5 and 2.",
+  "steps": [
+   "Split 7 rows into 5 rows and 2 rows.",
+   "5 × 6 = 30.",
+   "2 × 6 = 12.",
+   "Add the parts: 30 + 12 = 42.",
+   "So 7 × 6 = 42."
+  ],
+  "why": "5 rows of 6 and 2 rows of 6 make 7 rows of 6.",
+  "say": [
+   "5 × 6 = 30.",
+   "2 × 6 = 12.",
+   "30 + 12 = 42."
+  ],
+  "answer": "5 × 6 = 30, 2 × 6 = 12, 30 + 12 = 42."
+ },
+ "wedo-1": {
+  "goal": "We find: 4 × 9. We use 4 × 10.",
+  "steps": [
+   "4 × 10 = 40.",
+   "4 × 10 is 10 columns of 4. We need 9, so 1 column is extra.",
+   "Take away 1 column of 4: 40 − 4 = 36.",
+   "So 4 × 9 = 36."
+  ],
+  "why": "10 columns take away 1 column leaves 9 columns.",
+  "say": [
+   "4 × 10 = 40.",
+   "40 − 4 = 36.",
+   "So 4 × 9 = 36."
+  ],
+  "answer": "4 × 10 = 40. 40 − 4 = 36. So 4 × 9 = 36."
+ },
+ "wedo-3": {
+  "goal": "We find: 12 × 5. We halve one number and double the other.",
+  "steps": [
+   "Halve 12: 6.",
+   "Double 5: 10.",
+   "6 × 10 = 60.",
+   "So 12 × 5 = 60."
+  ],
+  "why": "12 × 5 and 6 × 10 are the same array, cut and turned.",
+  "say": [
+   "Halve 12: 6.",
+   "Double 5: 10.",
+   "12 × 5 = 60."
+  ],
+  "answer": "12 × 5 = 6 × 10 = 60."
+ },
+ "youdo-0": {
+  "goal": "We find: 18 × 4. We partition 18 into 10 and 8.",
+  "steps": [
+   "10 × 4 = 40.",
+   "8 × 4: count in 4s, 8 times: 4, 8, 12, 16, 20, 24, 28, 32.",
+   "Add the parts: 40 + 32 = 72.",
+   "So 18 × 4 = 72."
+  ],
+  "why": "10 fours and 8 fours make 18 fours.",
+  "say": [
+   "10 × 4 = 40.",
+   "8 × 4 = 32.",
+   "40 + 32 = 72."
+  ],
+  "answer": "10 × 4 = 40, 8 × 4 = 32, 40 + 32 = 72."
+ },
+ "youdo-1": {
+  "goal": "We find: 7 × 9. We use 7 × 10.",
+  "steps": [
+   "7 × 10 = 70.",
+   "7 × 10 is 10 columns of 7. We need 9, so 1 column is extra.",
+   "Take away 1 column of 7: 70 − 7 = 63.",
+   "So 7 × 9 = 63."
+  ],
+  "why": "10 sevens take away 1 seven leaves 9 sevens.",
+  "say": [
+   "7 × 10 = 70.",
+   "70 − 7 = 63.",
+   "So 7 × 9 = 63."
+  ],
+  "answer": "7 × 10 = 70. 70 − 7 = 63. So 7 × 9 = 63."
+ },
+ "youdo-2": {
+  "goal": "We find: 7 × 8. We double, double, double.",
+  "steps": [
+   "8 is 2 × 2 × 2, so double 7 three times.",
+   "Double 7: 14.",
+   "Double 14: 28.",
+   "Double 28: 56.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 × 2 = 14, 7 × 4 = 28, 7 × 8 = 56.",
+  "say": [
+   "14, 28, 56.",
+   "So 7 × 8 = 56."
+  ],
+  "answer": "14, 28, 56. So 7 × 8 = 56."
+ },
+ "youdo-7": {
+  "goal": "We find: 16 × 5 two ways. We choose the way we like best.",
+  "steps": [
+   "Partition: 16 is 10 and 6. 10 × 5 = 50. 6 × 5 = 30.",
+   "50 + 30 = 80.",
+   "Halve and double: halve 16 is 8. Double 5 is 10. 8 × 10 = 80.",
+   "So both make 80. I like halve and double: it is one easy step."
+  ],
+  "why": "Both ways give 80. Halve and double is one easy step.",
+  "say": [
+   "50 + 30 = 80.",
+   "8 × 10 = 80.",
+   "Same answer both ways."
+  ],
+  "answer": "50 + 30 = 80 and 8 × 10 = 80. I like halve and double because it is one easy step (either way, with a reason)."
  }
 }

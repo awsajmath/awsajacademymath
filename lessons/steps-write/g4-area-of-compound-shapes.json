@@ -241,5 +241,67 @@
    "Add the 2 areas."
   ],
   "answer": "The missing length is 4 cm. The area is 51 cm²."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "pre-1": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "wedo-3": {
+  "goal": "We decide: which calculation finds the area of the shape? We circle it.",
+  "steps": [
+   "Split the shape into 2 rectangles.",
+   "Rectangle A is 4 by 9: 4 × 9.",
+   "Rectangle B is 6 by 3: 6 × 3.",
+   "10 × 9 counts the empty corner too.",
+   "So circle a) 4 × 9 + 6 × 3."
+  ],
+  "why": "The 2 rectangles cover the shape with no gap and no extra corner.",
+  "say": [
+   "A is 4 × 9.",
+   "B is 6 × 3.",
+   "I circle a."
+  ],
+  "answer": "a) 4 × 9 + 6 × 3."
+ },
+ "youdo-3": {
+  "goal": "We decide: is the area 8 × 8 = 64 cm²? True or false?",
+  "steps": [
+   "8 × 8 is for a whole square.",
+   "Look: a corner is missing.",
+   "Split the shape: 16 cm² and 30 cm². 16 + 30 = 46.",
+   "So it is false. The area is 46 cm²."
+  ],
+  "why": "8 × 8 counts the missing corner too.",
+  "say": [
+   "A corner is missing.",
+   "16 + 30 = 46 cm².",
+   "It is false."
+  ],
+  "answer": "False. A corner is missing. The area is 16 + 30 = 46 cm²."
  }
 }

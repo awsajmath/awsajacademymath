@@ -226,5 +226,49 @@
    "One part is 1,473."
   ],
   "answer": "7,365 ÷ 5 = 1,473. One part is 1,473."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "warm-1": {
+  "goal": "We find: 54 ÷ 6 = ?",
+  "steps": [
+   "Count up in 6s to 54: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "Count the jumps: 9.",
+   "So 54 ÷ 6 = 9."
+  ],
+  "why": "9 × 6 = 54.",
+  "say": [
+   "How many 6s in 54?",
+   "54 ÷ 6 = 9."
+  ],
+  "answer": "54 ÷ 6 = 9."
+ },
+ "youdo-2": {
+  "goal": "We decide: is 8,048 ÷ 4 = 2,012 true or false?",
+  "steps": [
+   "Thousands: 8 ÷ 4 = 2.",
+   "Hundreds: 0 ÷ 4 = 0. Write 0.",
+   "Tens: 4 ÷ 4 = 1. Ones: 8 ÷ 4 = 2.",
+   "That makes 2,012.",
+   "So it is true. 8,048 ÷ 4 = 2,012."
+  ],
+  "why": "The 0 hundreds gives a 0 in the answer. Check: 2,012 × 4 = 8,048.",
+  "say": [
+   "8,048 ÷ 4 = 2,012.",
+   "It is true."
+  ],
+  "answer": "True. 8,048 ÷ 4 = 2,012."
  }
 }

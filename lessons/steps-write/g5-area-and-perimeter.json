@@ -211,5 +211,19 @@
    "Perimeter is 34 feet."
   ],
   "answer": "The area is 72 square feet. The perimeter is 34 feet."
+ },
+ "warm-0": {
+  "goal": "We find: 12 × 7 = ?",
+  "steps": [
+   "Count in 7s, 12 times: 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84.",
+   "That is 12 jumps.",
+   "So 12 × 7 = 84."
+  ],
+  "why": "12 jumps of 7 land on 84.",
+  "say": [
+   "Count in 7s, 12 times.",
+   "12 × 7 = 84."
+  ],
+  "answer": "12 × 7 = 84."
  }
 }

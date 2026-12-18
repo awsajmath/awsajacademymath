@@ -14,5 +14,65 @@
    "2.4 is 24 tenths."
   ],
   "answer": "2.4 = 24 tenths."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 8 = ?",
+  "steps": [
+   "Count in 8s, 9 times: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "That is 9 jumps.",
+   "So 9 × 8 = 72."
+  ],
+  "why": "9 jumps of 8 land on 72.",
+  "say": [
+   "Count in 8s, 9 times.",
+   "9 × 8 = 72."
+  ],
+  "answer": "9 × 8 = 72."
+ },
+ "ido-2": {
+  "goal": "We find: 3.6 ÷ 0.4. We make the divisor a whole number.",
+  "steps": [
+   "Multiply both numbers by 10.",
+   "3.6 × 10 = 36. 0.4 × 10 = 4.",
+   "36 ÷ 4: count up in 4s to 36: 9 jumps.",
+   "So 36 ÷ 4 = 9 and 3.6 ÷ 0.4 = 9."
+  ],
+  "why": "Check: 9 × 0.4 = 3.6.",
+  "say": [
+   "I multiply both by 10.",
+   "36 ÷ 4 = 9.",
+   "3.6 ÷ 0.4 = 9."
+  ],
+  "answer": "3.6 ÷ 0.4 = 36 ÷ 4 = 9."
+ },
+ "pre-1": {
+  "goal": "We find: 0.6 × 10 = ?",
+  "steps": [
+   "× 10: every digit moves 1 place to the left.",
+   "6 tenths become 6 ones.",
+   "So 0.6 × 10 = 6."
+  ],
+  "why": "10 tenths make 1 one, so 60 tenths make 6.",
+  "say": [
+   "Digits move 1 place left.",
+   "0.6 × 10 = 6."
+  ],
+  "answer": "0.6 × 10 = 6."
+ },
+ "wedo-2": {
+  "goal": "We find: 4.8 ÷ 0.6. We make the divisor a whole number.",
+  "steps": [
+   "Multiply both numbers by 10.",
+   "4.8 × 10 = 48. 0.6 × 10 = 6.",
+   "48 ÷ 6: count up in 6s to 48: 8 jumps.",
+   "So 48 ÷ 6 = 8 and 4.8 ÷ 0.6 = 8."
+  ],
+  "why": "Check: 8 × 0.6 = 4.8.",
+  "say": [
+   "4.8 × 10 = 48.",
+   "0.6 × 10 = 6.",
+   "48 ÷ 6 = 8."
+  ],
+  "answer": "48 ÷ 6 = 8."
  }
 }

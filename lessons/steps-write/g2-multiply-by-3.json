@@ -346,5 +346,21 @@
    "6 × 3 = 18."
   ],
   "answer": "The missing numbers are 9, 12, 15, 18, and 6 × 3 = 18."
+ },
+ "ido-1": {
+  "goal": "We find: 3 × 3 three ways.",
+  "steps": [
+   "Array: 3 rows of 3 dots.",
+   "Number line: 3 jumps of 3: 3, 6, 9.",
+   "Bar: 3 equal parts of 3.",
+   "So 3 × 3 = 9."
+  ],
+  "why": "The array, the number line and the bar all show 3 groups of 3.",
+  "say": [
+   "Each jump is 3.",
+   "3, 6, 9.",
+   "3 × 3 = 9."
+  ],
+  "answer": "3 × 3 = 9."
  }
 }

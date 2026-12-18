@@ -351,5 +351,33 @@
    "2,450 ÷ 5 = 490."
   ],
   "answer": "2,450 ÷ 5 = 490."
+ },
+ "warm-0": {
+  "goal": "We find: 12 × 4 = ?",
+  "steps": [
+   "Count in 4s, 12 times: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48.",
+   "That is 12 jumps.",
+   "So 12 × 4 = 48."
+  ],
+  "why": "12 jumps of 4 land on 48.",
+  "say": [
+   "Count in 4s, 12 times.",
+   "12 × 4 = 48."
+  ],
+  "answer": "12 × 4 = 48."
+ },
+ "pre-0": {
+  "goal": "We find: 12 × 5 = ?",
+  "steps": [
+   "Count in 5s, 12 times: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60.",
+   "That is 12 jumps.",
+   "So 12 × 5 = 60."
+  ],
+  "why": "12 jumps of 5 land on 60.",
+  "say": [
+   "Count in 5s, 12 times.",
+   "12 × 5 = 60."
+  ],
+  "answer": "12 × 5 = 60."
  }
 }

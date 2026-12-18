@@ -96,5 +96,63 @@
   ],
   "answer": "The perimeter is 26 cm.",
   "note": "The side lengths are only in the card's picture."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 9 = ?",
+  "steps": [
+   "Count in 9s, 7 times: 9, 18, 27, 36, 45, 54, 63.",
+   "That is 7 jumps.",
+   "So 7 × 9 = 63."
+  ],
+  "why": "7 jumps of 9 land on 63.",
+  "say": [
+   "Count in 9s, 7 times.",
+   "7 × 9 = 63."
+  ],
+  "answer": "7 × 9 = 63."
+ },
+ "pre-2": {
+  "goal": "We find: 7 × 10 = ?",
+  "steps": [
+   "Count in 10s, 7 times: 10, 20, 30, 40, 50, 60, 70.",
+   "That is 7 jumps.",
+   "So 7 × 10 = 70."
+  ],
+  "why": "7 jumps of 10 land on 70.",
+  "say": [
+   "Count in 10s, 7 times.",
+   "7 × 10 = 70."
+  ],
+  "answer": "7 × 10 = 70."
+ },
+ "ido-1": {
+  "goal": "We find: one tenth of 7,000. 7,000 ÷ 10 = ?",
+  "steps": [
+   "One tenth means ÷ 10: one place to the right.",
+   "The 7 is in the thousands. Move it to the hundreds.",
+   "7 thousands become 7 hundreds.",
+   "So 7,000 ÷ 10 = 700."
+  ],
+  "why": "10 × 700 = 7,000.",
+  "say": [
+   "7 thousands become 7 hundreds.",
+   "7,000 ÷ 10 = 700."
+  ],
+  "answer": "7,000 ÷ 10 = 700."
+ },
+ "wedo-3": {
+  "goal": "We find: one tenth of 2,000. 2,000 ÷ 10 = ?",
+  "steps": [
+   "One tenth means ÷ 10: one place to the right.",
+   "The 2 is in the thousands. Move it to the hundreds.",
+   "2 thousands become 2 hundreds.",
+   "So 2,000 ÷ 10 = 200."
+  ],
+  "why": "1 thousand is 10 hundreds, so 2,000 is 20 hundreds. 20 ÷ 10 = 2.",
+  "say": [
+   "2 thousands become 2 hundreds.",
+   "2,000 ÷ 10 = 200."
+  ],
+  "answer": "2,000 ÷ 10 = 200."
  }
 }

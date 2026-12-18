@@ -212,5 +212,36 @@
    "I circle A and B."
   ],
   "answer": "Shape A and Shape B have an area of 8 squares."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 3 = ?",
+  "steps": [
+   "Count in 3s, 6 times: 3, 6, 9, 12, 15, 18.",
+   "That is 6 jumps.",
+   "So 6 × 3 = 18."
+  ],
+  "why": "6 jumps of 3 land on 18.",
+  "say": [
+   "Count in 3s, 6 times.",
+   "3, 6, 9, 12, 15, 18.",
+   "6 × 3 = 18."
+  ],
+  "answer": "6 × 3 = 18."
+ },
+ "wedo-3": {
+  "goal": "We decide: is Jassim right that the area is 5 × 3 = 15 squares?",
+  "steps": [
+   "5 × 3 works only for a whole rectangle.",
+   "Look: 2 squares are missing. It is not a whole rectangle.",
+   "Count the squares: 3 + 5 + 5 = 13.",
+   "So circle False. The area is 13 squares."
+  ],
+  "why": "5 × 3 = 15, but 2 are missing: 15 − 2 = 13.",
+  "say": [
+   "2 squares are missing.",
+   "15 − 2 = 13.",
+   "It is false."
+  ],
+  "answer": "False. It is not a whole rectangle. The area is 13 squares."
  }
 }

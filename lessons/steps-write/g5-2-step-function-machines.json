@@ -1,0 +1,31 @@
+{
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "warm-1": {
+  "goal": "We find: 4 + 3 × 5 = ?",
+  "steps": [
+   "Multiply before you add.",
+   "Find the × first: 3 × 5 = 15.",
+   "Then add: 4 + 15 = 19.",
+   "So 4 + 3 × 5 = 19."
+  ],
+  "why": "3 × 5 is one group of 15, then we add 4.",
+  "say": [
+   "3 × 5 = 15.",
+   "4 + 15 = 19."
+  ],
+  "answer": "4 + 3 × 5 = 19."
+ }
+}
