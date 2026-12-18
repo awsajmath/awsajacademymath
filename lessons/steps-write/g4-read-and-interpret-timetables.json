@@ -49,9 +49,9 @@
   "answer": "The trip takes 2 hours 16 minutes."
  },
  "warm-1": {
-  "goal": "We find: the perimeter of the shape.",
+  "goal": "We find: the perimeter of the square.",
   "steps": [
-   "All 4 sides are 9 cm.",
+   "A square has 4 equal sides. Each side is 9 cm.",
    "4 sides of 9 cm: 4 × 9.",
    "Count in 9s, 4 jumps: 9, 18, 27.",
    "So 4 × 9 = 36. The perimeter is 36 cm."

@@ -109,8 +109,8 @@
  "youdo-6": {
   "goal": "We find: how far Sara walks.",
   "steps": [
-   "All the way around is the perimeter: 6, 4, 6 and 4 m.",
-   "Start at the dot. Add each side once: 6 + 4 = 10. 10 + 6 = 16.",
+   "The 2 long sides are 6 m. The 2 short sides are 4 m.",
+   "All the way around is the perimeter. Add each side once: 6 + 4 = 10. 10 + 6 = 16.",
    "So 16 + 4 = 20. Sara walks 20 m."
   ],
   "why": "The perimeter is the distance all the way around. We add every side once.",

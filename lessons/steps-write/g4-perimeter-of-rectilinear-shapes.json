@@ -70,8 +70,8 @@
   "steps": [
    "Count the square sides on each side: 6, 2, 2, 3, 2, 3, 2, 2.",
    "Tick each side as you add it: 6 + 2 = 8. 8 + 2 = 10.",
-   "Keep going: 10 + 3 = 13. 13 + 2 = 15. 15 + 3 = 18.",
-   "Keep going: 18 + 2 = 20.",
+   "Keep going: 10 + 3 = 13. 13 + 2 = 15.",
+   "Keep going: 15 + 3 = 18. 18 + 2 = 20.",
    "So 20 + 2 = 22. The perimeter is 22 cm."
   ],
   "why": "Each square side is 1 cm. We count the edge, not the squares inside.",
@@ -199,8 +199,8 @@
   "steps": [
    "The top sides make the bottom: 3 + 3 + a = 10. a = 10 − 3 − 3 = 4 m.",
    "Start at the dot. Add each side once: 3 + 4 = 7. 7 + 4 = 11.",
-   "Keep going: 11 + 4 = 15. 15 + 3 = 18. 18 + 7 = 25.",
-   "Keep going: 25 + 10 = 35.",
+   "Keep going: 11 + 4 = 15. 15 + 3 = 18.",
+   "Keep going: 18 + 7 = 25. 25 + 10 = 35.",
    "So 35 + 7 = 42. a = 4 m. The perimeter is 42 m."
   ],
   "why": "The sides across from each other fill the same length. That gives the missing side. Then we add every side once.",

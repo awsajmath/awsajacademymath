@@ -162,8 +162,8 @@
   "steps": [
    "Both sides of the U are equal: ? = 4 cm.",
    "Start at the dot. Add each side once: 3 + 4 = 7. 7 + 3 = 10.",
-   "Keep going: 10 + 4 = 14. 14 + 3 = 17. 17 + 7 = 24.",
-   "Keep going: 24 + 9 = 33.",
+   "Keep going: 10 + 4 = 14. 14 + 3 = 17.",
+   "Keep going: 17 + 7 = 24. 24 + 9 = 33.",
    "So 33 + 7 = 40. The perimeter is 40 cm."
   ],
   "why": "Both sides of the U are the same length. That gives the missing side. Then we add every side once.",

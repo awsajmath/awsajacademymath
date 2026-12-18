@@ -70,8 +70,8 @@
    "Label every side: 7, 2, 2, 3, 3, 3, 2 and 2 cm.",
    "Count the sides as you go round. Write how many.",
    "Start at the dot. Add each side once: 7 + 2 = 9. 9 + 2 = 11.",
-   "Keep going: 11 + 3 = 14. 14 + 3 = 17. 17 + 3 = 20.",
-   "Keep going: 20 + 2 = 22.",
+   "Keep going: 11 + 3 = 14. 14 + 3 = 17.",
+   "Keep going: 17 + 3 = 20. 20 + 2 = 22.",
    "So 22 + 2 = 24. The shape has 8 sides. The perimeter is 24 cm."
   ],
   "why": "The perimeter is the distance all the way around. We add every side once.",

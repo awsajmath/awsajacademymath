@@ -125,8 +125,8 @@
   "goal": "We find: one side of the square.",
   "steps": [
    "4 equal sides make 16 cm: ? + ? + ? + ? = 16.",
-   "Try 3: 3 + 3 + 3 + 3 = 12. That is too short.",
-   "So try 4: 4 + 4 + 4 + 4 = 16. One side is 4 cm."
+   "Try 3: 3 + 3 + 3 + 3 = 12. Too short. Try 4.",
+   "So 4 + 4 + 4 + 4 = 16. One side is 4 cm."
   ],
   "why": "A square has 4 equal sides. The 4 sides add to the perimeter.",
   "say": [

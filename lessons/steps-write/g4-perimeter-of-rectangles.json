@@ -111,9 +111,10 @@
   "steps": [
    "The square has 4 equal sides. They make 100 mm.",
    "Share 100 into 4 equal parts: 100 ÷ 4. Think: 4 × ? = 100.",
-   "100 = 80 + 20. 4 × 20 = 80.",
+   "Split 100 into 80 and 20. 80 ÷ 4 = 20.",
    "Count in 4s to 20: 4, 8, 12, 16, 20.",
-   "So 80 ÷ 4 = 20 and 20 ÷ 4 = 5. 100 ÷ 4 = 20 + 5 = 25. 1 side is 25 mm."
+   "20 ÷ 4 = 5. Add the parts: 20 + 5.",
+   "So 100 ÷ 4 = 25. 1 side is 25 mm."
   ],
   "why": "The 4 sides are equal. Sharing the perimeter into 4 equal parts gives 1 side.",
   "say": [
