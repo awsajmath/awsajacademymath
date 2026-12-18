@@ -925,4 +925,91 @@
         meta: { check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', keyPicture: psPic(v.cards, right), max: n } };
     }
   });
+
+  // ======================================================================== pk_matchlines (draw lines to match; regen-80 round 6)
+  // "Match each card to its number." / "Match the numbers to the dot plates." / "Match each picture to its number." (cards on
+  // the left, numerals on the right in another order) / "Match the plate to the ten frame." (params.to 'frame') / "Match each
+  // group to 1 less." (params.to 'less': groups of the lesson's things) / "Match the parts that make 10." (params.to 'bond':
+  // numerals to numerals). params.say: the lesson's own words (no numbers in them); params.look: plate | mixed; params.k: 2 or
+  // 3 cards; params.d: the lesson's biggest number. ONE right set of lines: a teacher check, meta.keyPicture draws the lines.
+  var ML_SAY = ['Match the cards to the numbers.', 'Match each card to its number.', 'Match the numbers to the dot plates.', 'Match the plates to the numbers.',
+    'Match the number to the plate.', 'Match the number.', 'Match the same number.', 'Match each picture to its number.', 'Match the plate to the ten frame.',
+    'Match each group to 1 less.'];
+  var ML_TIERS = {
+    num: [{ nlo: 1, nhi: 2, k: 2 }, { nlo: 1, nhi: 3 }, { nlo: 3, nhi: 5 }, { nlo: 6, nhi: 8 }, { nlo: 8, nhi: 10 }, { nlo: 11, nhi: 15 }, { nlo: 15, nhi: 20 }, { nlo: 11, nhi: 20, k: 3 }],
+    frame: [{ nlo: 2, nhi: 4 }, { nlo: 3, nhi: 5 }, { nlo: 6, nhi: 8 }, { nlo: 8, nhi: 10 }, { nlo: 6, nhi: 10, k: 3 }],
+    less: [{ nlo: 2, nhi: 3 }, { nlo: 3, nhi: 5 }, { nlo: 5, nhi: 7 }, { nlo: 7, nhi: 10 }, { nlo: 5, nhi: 10, k: 3 }],
+    bond: [{ tot: 5, k: 2 }, { tot: 10, k: 2 }, { tot: 10, k: 3 }, { tot: 10, k: 4 }]
+  };
+  function mlTo(P) { return P.to === 'frame' || P.to === 'less' || P.to === 'bond' ? P.to : 'num'; }
+  function mlPic(v, P, key) {
+    var k = v.left.length, W = 170, Hh = 130, gap = 26, colGap = 150, body = '', to = mlTo(P);
+    var rx = W + colGap, rW = to === 'num' || to === 'bond' ? 90 : W;
+    v.left.forEach(function (c, i) { body += '<g data-set="' + i + '">' + shCard(c, 0, i * (Hh + gap), W, Hh) + '</g>'; });
+    v.right.forEach(function (c, j) { body += '<g data-set="' + (k + j) + '">' + shCard(c, rx, j * (Hh + gap), rW, Hh) + '</g>'; });
+    if (key) v.pairs.forEach(function (j, i) {
+      body += '<line data-key="1" data-l="' + i + '" data-r="' + j + '" x1="' + (W + 6) + '" y1="' + r1(i * (Hh + gap) + Hh / 2) + '" x2="' + (rx - 6) + '" y2="' + r1(j * (Hh + gap) + Hh / 2) + '" stroke="' + KEYC + '" stroke-width="5" stroke-linecap="round"/>';
+    });
+    return svgWrap(rx + rW + 8, k * (Hh + gap) - gap + 8, '<g transform="translate(4,4)">' + body + '</g>', key ? 'lines drawn' : 'match');
+  }
+  function mlName(c) {
+    if (c.kind === 'numeral') return String(c.n);
+    if (c.n > 10) return '10 and ' + (c.n - 10);
+    var w = c.kind === 'plate' ? (c.n === 1 ? 'dot' : 'dots') : c.kind === 'frame' ? (c.n === 1 ? 'counter' : 'counters') : Regen.objNoun(c.obj, c.n);
+    return c.n + ' ' + w;
+  }
+  Regen.register('pk_matchlines', {
+    label: 'Match: draw lines (cards to numbers)', grades: ['PK', 'K'], defaults: {},
+    tiers: function (P) { return ML_TIERS[mlTo(P)]; },
+    defaultTier: function (P, list) {
+      if (mlTo(P) === 'bond') { for (var b = 0; b < list.length; b++) if (list[b].tot === (P.d || 10) && list[b].k === (P.k || 2)) return b; return 1; }
+      if (P.d == null) return 1;
+      for (var i = 0; i < list.length; i++) if (list[i].nlo <= P.d && P.d <= list[i].nhi && !list[i].k) return i;
+      return 1;
+    },
+    pick: function (r, t, P) {
+      var to = mlTo(P), k = t.k || P.k || 2;
+      for (var tries = 0; tries < 400; tries++) {
+        var left = [], right = [], ns = [], obj = pick(r, SH_THINGS);
+        if (to === 'bond') {
+          var avail = []; for (var a = 1; a < t.tot; a++) if (a !== t.tot - a) avail.push(a);
+          ns = shuffle(r, avail).slice(0, k);
+          if (ns.some(function (x, i) { return ns.indexOf(t.tot - x) >= 0; })) continue;
+          left = ns.map(function (x) { return { n: x, kind: 'numeral' }; });
+          right = ns.map(function (x) { return { n: t.tot - x, kind: 'numeral' }; });
+        } else {
+          var pool = []; for (var x = t.nlo; x <= t.nhi; x++) pool.push(x);
+          if (pool.length < k) continue;
+          ns = shuffle(r, pool).slice(0, k);
+          if (ns.indexOf(t.nhi) < 0) continue;   // the tier's top number is always there (each tier is a real step up)
+          var kinds = P.look === 'plate' || to === 'frame' ? ['plate'] : ns.some(function (q) { return q > 10; }) ? ['frame'] : ['objs', 'plate', 'frame'];
+          kinds = shuffle(r, kinds);
+          left = ns.map(function (q, i) { var kd = kinds[i % kinds.length]; if (kd === 'plate' && q > 9) kd = 'frame'; return { n: q, kind: kd, obj: obj }; });
+          if (to === 'less' || P.obj) left.forEach(function (c) { c.kind = 'objs'; c.obj = kindOfObj(P.obj) || obj; });
+          right = ns.map(function (q) { return to === 'frame' ? { n: q, kind: 'frame' } : to === 'less' ? { n: q - 1, kind: 'objs', obj: left[0].obj } : { n: q, kind: 'numeral' }; });
+        }
+        var order = shuffle(r, right.map(function (c, i) { return i; }));
+        if (order.every(function (j, i) { return j === i; })) continue;   // the lines must cross: not straight across
+        var rr = order.map(function (j) { return right[j]; }), pairs = left.map(function (c, i) { return order.indexOf(i); });
+        if (to === 'less' && rr.some(function (c) { return c.n < 1; })) continue;
+        return { left: left, right: rr, pairs: pairs, tot: t.tot || 0 };
+      }
+      throw new Error('pk_matchlines');
+    },
+    build: function (v, P) {
+      var to = mlTo(P), prompt = to === 'bond' ? 'Match the parts that make ' + v.tot + '.' : ML_SAY.indexOf(P.say) >= 0 ? P.say : to === 'frame' ? 'Match the plate to the ten frame.' : to === 'less' ? 'Match each group to 1 less.' : 'Match each card to its number.';
+      var lines = v.left.map(function (c, i) { var rc = v.right[v.pairs[i]]; return (to === 'frame' ? 'the plate of ' + c.n : mlName(c)) + ' to ' + (to === 'frame' ? 'the ten frame of ' + rc.n : mlName(rc)); });
+      var txt = lines.join('; ');
+      var steps = [{ text: to === 'bond' ? 'Read each number.' : 'Count each card.', change: v.left.map(function (c) { return c.n; }).join(', '), say: to === 'bond' ? 'Find the part that makes ' + v.tot + '.' : 'Touch and count.' },
+        { text: to === 'less' ? 'Find the group with 1 less.' : to === 'bond' ? 'Find its partner to make ' + v.tot + '.' : 'Find the same number.', change: lines[0], say: to === 'less' ? '1 less: count back 1.' : 'They match.' },
+        { text: 'Draw a line for each one.', change: txt, say: 'Each card gets one line.' }];
+      return { prompt: prompt, frame: '', picture: mlPic(v, P, false), ans: [], steps: steps, mistake: 'Drawing a line to a number next to it, not the same number: count again.',
+        meta: { check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', keyPicture: mlPic(v, P, true), max: Math.max.apply(null, v.left.concat(v.right).map(function (c) { return c.n; })) } };
+    }
+  });
+  function kindOfObj(w) {
+    if (!w) return null;
+    var m = { frogs: 'frog', frog: 'frog', fish: 'fish', ducks: 'duck', duck: 'duck', apples: 'apple', apple: 'apple' };
+    return m[String(w).toLowerCase()] || null;
+  }
 })(typeof window !== 'undefined' ? window : this);
