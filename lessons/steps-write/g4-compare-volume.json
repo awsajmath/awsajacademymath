@@ -272,5 +272,36 @@
    "is the volume."
   ],
   "answer": "The box could be 4 cm, 3 cm and 2 cm: 4 × 3 × 2 = 24."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Count in 4s, 6 times: 4, 8, 12, 16, 20, 24.",
+   "That is 6 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "6 jumps of 4 land on 24.",
+  "say": [
+   "Count in 4s, 6 times.",
+   "4, 8, 12, 16, 20, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
+ },
+ "pre-2": {
+  "goal": "We find: 4 × 3 = ?",
+  "steps": [
+   "Turn it: 4 × 3 = 3 × 4.",
+   "Count in 4s, 3 times: 4, 8, 12.",
+   "That is 3 jumps.",
+   "So 4 × 3 = 12."
+  ],
+  "why": "3 jumps of 4 land on 12.",
+  "say": [
+   "Count in 4s, 3 times.",
+   "4, 8, 12.",
+   "4 × 3 = 12."
+  ],
+  "answer": "4 × 3 = 12."
  }
 }

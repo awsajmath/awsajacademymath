@@ -1,0 +1,79 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "warm-1": {
+  "goal": "We find: 56 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 56: 8, 16, 24, 32, 40, 48, 56.",
+   "Count the jumps: 7.",
+   "So 56 ÷ 8 = 7."
+  ],
+  "why": "7 × 8 = 56.",
+  "say": [
+   "How many 8s in 56?",
+   "56 ÷ 8 = 7."
+  ],
+  "answer": "56 ÷ 8 = 7."
+ },
+ "ido-0": {
+  "goal": "We find: 40 ÷ 8. We split the array in half, then into 4 rows.",
+  "steps": [
+   "8 = 2 × 4. So ÷ 8 is ÷ 2, then ÷ 4.",
+   "Cut the array in half: 40 ÷ 2 = 20.",
+   "Share 20 into 4 rows: 20 ÷ 4 = 5.",
+   "So 40 ÷ 8 = 5."
+  ],
+  "why": "5 × 8 = 40.",
+  "say": [
+   "40 ÷ 2 = 20.",
+   "20 ÷ 4 = 5.",
+   "40 ÷ 8 = 5."
+  ],
+  "answer": "40 ÷ 2 = 20, 20 ÷ 4 = 5. So 40 ÷ 8 = 5."
+ },
+ "wedo-0": {
+  "goal": "We find: 36 ÷ 9. We divide by 3, then by 3.",
+  "steps": [
+   "9 = 3 × 3. So ÷ 9 is ÷ 3, then ÷ 3.",
+   "36 ÷ 3 = 12.",
+   "12 ÷ 3 = 4.",
+   "So 36 ÷ 9 = 4."
+  ],
+  "why": "4 × 9 = 36.",
+  "say": [
+   "36 ÷ 3 = 12.",
+   "12 ÷ 3 = 4.",
+   "36 ÷ 9 = 4."
+  ],
+  "answer": "36 ÷ 3 = 12, 12 ÷ 3 = 4. So 36 ÷ 9 = 4."
+ },
+ "youdo-0": {
+  "goal": "We find: 24 ÷ 6. We split the array in half, then into 3 rows.",
+  "steps": [
+   "6 = 2 × 3. So ÷ 6 is ÷ 2, then ÷ 3.",
+   "Cut the array in half: 24 ÷ 2 = 12.",
+   "Share 12 into 3 rows: 12 ÷ 3 = 4.",
+   "So 24 ÷ 6 = 4."
+  ],
+  "why": "4 × 6 = 24.",
+  "say": [
+   "24 ÷ 2 = 12.",
+   "12 ÷ 3 = 4.",
+   "24 ÷ 6 = 4."
+  ],
+  "answer": "24 ÷ 2 = 12, 12 ÷ 3 = 4, 24 ÷ 6 = 4."
+ }
+}

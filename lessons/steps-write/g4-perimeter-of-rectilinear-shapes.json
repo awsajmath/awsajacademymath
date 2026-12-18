@@ -1,0 +1,31 @@
+{
+ "warm-0": {
+  "goal": "We find: 8 × 7 = ?",
+  "steps": [
+   "Count in 7s, 8 times: 7, 14, 21, 28, 35, 42, 49, 56.",
+   "That is 8 jumps.",
+   "So 8 × 7 = 56."
+  ],
+  "why": "8 jumps of 7 land on 56.",
+  "say": [
+   "Count in 7s, 8 times.",
+   "8 × 7 = 56."
+  ],
+  "answer": "8 × 7 = 56."
+ },
+ "youdo-5": {
+  "goal": "We decide: which sum gives the perimeter? We circle it.",
+  "steps": [
+   "Count the sides of the shape: 6.",
+   "The sum needs 6 numbers, one for each side.",
+   "Only b) has 6 numbers: 6 + 3 + 4 + 3 + 2 + 6 = 24.",
+   "So circle b). The perimeter is 24 cm."
+  ],
+  "why": "The perimeter adds every side once.",
+  "say": [
+   "Count the sides: 6.",
+   "I circle b."
+  ],
+  "answer": "b) 6 + 3 + 4 + 3 + 2 + 6 = 24 cm."
+ }
+}

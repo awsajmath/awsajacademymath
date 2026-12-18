@@ -297,5 +297,34 @@
    "10 ones make 1 ten."
   ],
   "answer": "1 ten = 10 ones."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 6 = ?",
+  "steps": [
+   "Count in 6s, 8 times: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "That is 8 jumps.",
+   "So 8 × 6 = 48."
+  ],
+  "why": "8 jumps of 6 land on 48.",
+  "say": [
+   "Count in 6s, 8 times.",
+   "8 × 6 = 48."
+  ],
+  "answer": "8 × 6 = 48."
+ },
+ "pre-0": {
+  "goal": "We find: 6 × 10 = ?",
+  "steps": [
+   "Count in 10s, 6 times: 10, 20, 30, 40, 50, 60.",
+   "That is 6 jumps.",
+   "So 6 × 10 = 60."
+  ],
+  "why": "6 jumps of 10 land on 60.",
+  "say": [
+   "Count in 10s, 6 times.",
+   "10, 20, 30, 40, 50, 60.",
+   "6 × 10 = 60."
+  ],
+  "answer": "6 × 10 = 60."
  }
 }

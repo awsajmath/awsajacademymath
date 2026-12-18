@@ -129,5 +129,80 @@
    "72 ÷ 10 = 7.2."
   ],
   "answer": "72 ÷ 10 = 7.2."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
+ },
+ "pre-2": {
+  "goal": "We decide: what undoes × 100? We circle it.",
+  "steps": [
+   "× 100 makes a number 100 times bigger.",
+   "To get back, make it 100 times smaller.",
+   "÷ 10 only makes it 10 times smaller.",
+   "So circle ÷ 100."
+  ],
+  "why": "÷ 100 is the inverse of × 100.",
+  "say": [
+   "× 100 makes it bigger.",
+   "÷ 100 undoes × 100."
+  ],
+  "answer": "÷ 100."
+ },
+ "warm-1": {
+  "goal": "We find: 4.3 × 10 = ?",
+  "steps": [
+   "Put 4.3 on a place value chart.",
+   "× 10: every digit moves 1 place to the left.",
+   "4 ones become 4 tens. 3 tenths become 3 ones.",
+   "So 4.3 × 10 = 43."
+  ],
+  "why": "Every digit is 10 times greater. The point stays.",
+  "say": [
+   "Each digit moves 1 place left.",
+   "4.3 × 10 = 43."
+  ],
+  "answer": "4.3 × 10 = 43."
+ },
+ "youdo-4": {
+  "goal": "We find: the start numbers. ? × 10 = 6.5 and ? ÷ 1,000 = 0.024.",
+  "steps": [
+   "× 10 is undone by ÷ 10: 6.5 ÷ 10. Each digit moves 1 place right: 0.65.",
+   "÷ 1,000 is undone by × 1,000: 0.024 × 1,000.",
+   "Each digit moves 3 places left: 24.",
+   "So the start numbers are 0.65 and 24."
+  ],
+  "why": "Check: 0.65 × 10 = 6.5 and 24 ÷ 1,000 = 0.024.",
+  "say": [
+   "6.5 ÷ 10 = 0.65.",
+   "0.024 × 1,000 = 24."
+  ],
+  "answer": "0.65 and 24."
+ },
+ "youdo-5": {
+  "goal": "We decide: true or false for each one.",
+  "steps": [
+   "3.4 × 100: digits move 2 places left. 340. True.",
+   "9 ÷ 100: digits move 2 places right. 0.09, not 0.9. False.",
+   "0.5 × 1,000: digits move 3 places left. 500. True.",
+   "So 3.4 × 100: True. 9 ÷ 100: False. 0.5 × 1,000: True."
+  ],
+  "why": "9 ones ÷ 100 lands in the hundredths: 0.09.",
+  "say": [
+   "Rows 1 and 3 are true.",
+   "9 ÷ 100 is 0.09."
+  ],
+  "answer": "True. False (9 ÷ 100 = 0.09). True."
  }
 }

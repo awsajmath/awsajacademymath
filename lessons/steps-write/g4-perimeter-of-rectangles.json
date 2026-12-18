@@ -1,0 +1,76 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
+ },
+ "pre-2": {
+  "goal": "We find: 2 × 7 = ?",
+  "steps": [
+   "Count in 7s, 2 times: 7, 14.",
+   "That is 2 jumps.",
+   "So 2 × 7 = 14."
+  ],
+  "why": "2 jumps of 7 land on 14.",
+  "say": [
+   "Count in 7s, 2 times.",
+   "7, 14.",
+   "2 × 7 = 14."
+  ],
+  "answer": "2 × 7 = 14."
+ },
+ "ido-1": {
+  "goal": "We find: the perimeter 2 ways.",
+  "steps": [
+   "Add all 4 sides: 12 + 3 + 12 + 3 = 30.",
+   "Short cut: 2 long sides: 2 × 12 = 24.",
+   "2 short sides: 2 × 3 = 6. 24 + 6 = 30.",
+   "So the perimeter is 30 cm both ways."
+  ],
+  "why": "2 × 12 + 2 × 3 adds the same 4 sides.",
+  "say": [
+   "2 × 12 = 24.",
+   "2 × 3 = 6.",
+   "24 + 6 = 30 cm."
+  ],
+  "answer": "30 cm both ways."
+ },
+ "ido-2": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides of 7 cm.",
+   "Count in 7s, 4 times: 7, 14, 21, 28.",
+   "So 4 × 7 = 28. The perimeter is 28 cm."
+  ],
+  "why": "4 sides of 7 cm make 28 cm.",
+  "say": [
+   "4 sides of 7.",
+   "4 × 7 = 28 cm."
+  ],
+  "answer": "The perimeter is 28 cm."
+ },
+ "youdo-1": {
+  "goal": "We find: the perimeter of the square.",
+  "steps": [
+   "A square has 4 equal sides of 5 cm.",
+   "Count in 5s, 4 times: 5, 10, 15, 20.",
+   "So 4 × 5 = 20. The perimeter is 20 cm."
+  ],
+  "why": "4 sides of 5 cm make 20 cm.",
+  "say": [
+   "4 equal sides.",
+   "4 × 5 = 20 cm."
+  ],
+  "answer": "The perimeter is 20 cm."
+ }
+}

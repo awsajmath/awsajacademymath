@@ -306,5 +306,48 @@
    "10 cubed is 1,000."
   ],
   "answer": "The missing number is 10."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 8 = ?",
+  "steps": [
+   "Count in 8s, 7 times: 8, 16, 24, 32, 40, 48, 56.",
+   "That is 7 jumps.",
+   "So 7 × 8 = 56."
+  ],
+  "why": "7 jumps of 8 land on 56.",
+  "say": [
+   "Count in 8s, 7 times.",
+   "7 × 8 = 56."
+  ],
+  "answer": "7 × 8 = 56."
+ },
+ "pre-1": {
+  "goal": "We find: 6 × 6 = ?",
+  "steps": [
+   "Count in 6s, 6 times: 6, 12, 18, 24, 30, 36.",
+   "That is 6 jumps.",
+   "So 6 × 6 = 36."
+  ],
+  "why": "6 jumps of 6 land on 36.",
+  "say": [
+   "Count in 6s, 6 times.",
+   "6, 12, 18, 24, 30, 36.",
+   "6 × 6 = 36."
+  ],
+  "answer": "6 × 6 = 36."
+ },
+ "pre-0": {
+  "goal": "We find: 3 squared. 3 squared means 3 × 3.",
+  "steps": [
+   "The small 2 means 2 threes multiplied.",
+   "3 × 3 is 3 rows of 3: 3, 6, 9.",
+   "So 3 squared is 9."
+  ],
+  "why": "3 rows of 3 make a 3 by 3 square: 9.",
+  "say": [
+   "3 × 3 = 9.",
+   "3 squared is 9."
+  ],
+  "answer": "3 squared is 9."
  }
 }

@@ -14,5 +14,19 @@
    "48 is a multiple of 6."
   ],
   "answer": "Yes, 48 is a multiple of 6. 6 × 8 = 48."
+ },
+ "warm-0": {
+  "goal": "We find: 7 × 7 = ?",
+  "steps": [
+   "Count in 7s, 7 times: 7, 14, 21, 28, 35, 42, 49.",
+   "That is 7 jumps.",
+   "So 7 × 7 = 49."
+  ],
+  "why": "7 jumps of 7 land on 49.",
+  "say": [
+   "Count in 7s, 7 times.",
+   "7 × 7 = 49."
+  ],
+  "answer": "7 × 7 = 49."
  }
 }

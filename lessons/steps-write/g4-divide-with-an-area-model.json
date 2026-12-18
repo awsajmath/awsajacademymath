@@ -1,0 +1,80 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "warm-3": {
+  "goal": "We find: 72 ÷ 8 = ?",
+  "steps": [
+   "Count up in 8s to 72: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "Count the jumps: 9.",
+   "So 72 ÷ 8 = 9."
+  ],
+  "why": "9 × 8 = 72.",
+  "say": [
+   "How many 8s in 72?",
+   "72 ÷ 8 = 9."
+  ],
+  "answer": "72 ÷ 8 = 9."
+ },
+ "youdo-0": {
+  "goal": "We find: 48 ÷ 4 with the area model.",
+  "steps": [
+   "Write 4 on the side and 48 for the area.",
+   "4 × 10 = 40. Take it away: 48 − 40 = 8 left.",
+   "4 × 2 = 8. Take it away: 0 left.",
+   "Add the parts on top: 10 + 2 = 12.",
+   "So 48 ÷ 4 = 12."
+  ],
+  "why": "4 × 12 = 48.",
+  "say": [
+   "10 + 2 = 12.",
+   "48 ÷ 4 = 12."
+  ],
+  "answer": "48 ÷ 4 = 12."
+ },
+ "youdo-2": {
+  "goal": "We find: 72 ÷ 6 with the area model.",
+  "steps": [
+   "Write 6 on the side and 72 for the area.",
+   "6 × 10 = 60. Take it away: 72 − 60 = 12 left.",
+   "6 × 2 = 12. Take it away: 0 left.",
+   "Add the parts on top: 10 + 2 = 12.",
+   "So 72 ÷ 6 = 12."
+  ],
+  "why": "6 × 12 = 72.",
+  "say": [
+   "10 + 2 = 12.",
+   "72 ÷ 6 = 12."
+  ],
+  "answer": "72 ÷ 6 = 12."
+ },
+ "youdo-7": {
+  "goal": "We find: how many stickers each child gets. 8 children share 96 stickers equally.",
+  "steps": [
+   "Share equally: divide. 96 ÷ 8.",
+   "Area model: 8 on the side, 96 for the area. 8 × 10 = 80. 16 left.",
+   "8 × 2 = 16. 0 left.",
+   "Add the parts on top: 10 + 2 = 12.",
+   "So 96 ÷ 8 = 12. Each child gets 12 stickers."
+  ],
+  "why": "8 × 12 = 96.",
+  "say": [
+   "10 + 2 = 12.",
+   "96 ÷ 8 = 12.",
+   "Each child gets 12."
+  ],
+  "answer": "96 ÷ 8 = 12. Each child gets 12 stickers."
+ }
+}

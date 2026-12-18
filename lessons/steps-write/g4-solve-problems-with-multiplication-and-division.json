@@ -1,0 +1,33 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 × 9 = ?",
+  "steps": [
+   "Count in 9s, 6 times: 9, 18, 27, 36, 45, 54.",
+   "That is 6 jumps.",
+   "So 6 × 9 = 54."
+  ],
+  "why": "6 jumps of 9 land on 54.",
+  "say": [
+   "Count in 9s, 6 times.",
+   "9, 18, 27, 36, 45, 54.",
+   "6 × 9 = 54."
+  ],
+  "answer": "6 × 9 = 54."
+ },
+ "wedo-2": {
+  "goal": "We find: how many bottles in 24 boxes. 6 bottles a pack, 3 packs a box.",
+  "steps": [
+   "Step 1: bottles in 1 box. 6 × 3 = 18. n = 18.",
+   "Step 2: 24 boxes. 18 × 24.",
+   "18 × 20 = 360. 18 × 4 = 72.",
+   "360 + 72 = 432.",
+   "So there are 432 bottles."
+  ],
+  "why": "18 bottles in each of 24 boxes: 18 × 24 = 432.",
+  "say": [
+   "6 × 3 = 18.",
+   "18 × 24 = 432 bottles."
+  ],
+  "answer": "6 × 3 = 18, 18 × 24 = 432 bottles."
+ }
+}

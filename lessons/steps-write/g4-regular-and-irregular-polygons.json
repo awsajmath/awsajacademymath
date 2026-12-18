@@ -310,5 +310,19 @@
   ],
   "answer": "A rhombus: 4 equal sides, but the angles are not 90°.",
   "note": "Open answer: any rhombus that is not a square is correct; the steps follow the guide's 5-unit rhombus."
+ },
+ "warm-0": {
+  "goal": "We find: 8 × 9 = ?",
+  "steps": [
+   "Count in 9s, 8 times: 9, 18, 27, 36, 45, 54, 63, 72.",
+   "That is 8 jumps.",
+   "So 8 × 9 = 72."
+  ],
+  "why": "8 jumps of 9 land on 72.",
+  "say": [
+   "Count in 9s, 8 times.",
+   "8 × 9 = 72."
+  ],
+  "answer": "8 × 9 = 72."
  }
 }

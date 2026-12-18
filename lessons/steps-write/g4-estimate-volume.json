@@ -14,5 +14,36 @@
   ],
   "answer": "A has the greater volume: 18 cm³.",
   "note": "The numbers are only in the picture; they are taken from the guide and key."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 8 = ?",
+  "steps": [
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
+ },
+ "pre-1": {
+  "goal": "We find: 6 × 4 = ?",
+  "steps": [
+   "Turn it: 6 × 4 = 4 × 6.",
+   "Count in 6s, 4 times: 6, 12, 18, 24.",
+   "That is 4 jumps.",
+   "So 6 × 4 = 24."
+  ],
+  "why": "4 jumps of 6 land on 24.",
+  "say": [
+   "Count in 6s, 4 times.",
+   "6, 12, 18, 24.",
+   "6 × 4 = 24."
+  ],
+  "answer": "6 × 4 = 24."
  }
 }
