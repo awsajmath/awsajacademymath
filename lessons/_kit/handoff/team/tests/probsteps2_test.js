@@ -232,7 +232,9 @@ const clearBtn = lay => lay === 'aplus' ? '#apPen [data-clear]' : '#penpal [data
     await p.evaluate(() => document.getElementById('modeSheet').click());
     await p.waitForFunction(() => window.AwsajPlayer.sheetPages().length && document.querySelectorAll('#sheet .ps-sbtn').length, null, { timeout: 20000 }); await wait(1500);
     const sl = await p.evaluate(() => window.AwsajSteps.sheet());
-    ok(sl.own.length > 0, `${tag}: a sheet problem with no slide problem has steps from its own data (${sl.own})`);
+    // every sheet problem of this lesson now has a slide problem too (the Best tools / regen merges), so there may be none left to check
+    const allSlide = sl.own.length === 0 && (sl.with || []).every(q => (sl.slide || []).includes(q));
+    ok(sl.own.length > 0 || allSlide, `${tag}: a sheet problem with no slide problem has steps from its own data, or every sheet problem has a slide (${sl.own.length ? sl.own : 'all ' + (sl.with || []).length + ' on slides'})`);
     if (sl.own.length) {
       const q = sl.own[0];
       ok(await p.evaluate(q => !!document.querySelector(`#sheet .ps-sbtn[data-q="${q}"]`), q), `${tag}: it has a Steps button on the sheet`);

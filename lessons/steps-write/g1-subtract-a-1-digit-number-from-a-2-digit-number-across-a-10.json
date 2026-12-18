@@ -98,5 +98,21 @@
    "23 − 7 = 16."
   ],
   "answer": "Exchange 1 ten for 10 ones: 13 − 7 = 6, so 23 − 7 = 16."
+ },
+ "youdo-4": {
+  "goal": "We decide: is Amna correct that 34 − 7 = 33?",
+  "steps": [
+   "7 is 4 and 3.",
+   "Take 4 first to reach 30: 34 − 4 = 30.",
+   "Take 3 more: 30 − 3 = 27.",
+   "So circle No. 34 − 7 = 27. Amna took 4 from 7."
+  ],
+  "why": "We take 7 away from 34, not 4 from 7.",
+  "say": [
+   "Back to 30 first.",
+   "Then take 3 more.",
+   "34 − 7 = 27."
+  ],
+  "answer": "No. 34 − 7 = 27."
  }
 }
