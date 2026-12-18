@@ -13,5 +13,53 @@
    "2 km = 2,000 m."
   ],
   "answer": "2 km = 2,000 m."
+ },
+ "warm-0": {
+  "goal": "We find: 48 ÷ 6 = ?",
+  "steps": [
+   "Count up in 6s to 48: 6, 12, 18, 24, 30, 36, 42, 48.",
+   "Count the jumps: 8.",
+   "So 48 ÷ 6 = 8."
+  ],
+  "why": "8 × 6 = 48.",
+  "say": [
+   "How many 6s in 48?",
+   "48 ÷ 6 = 8."
+  ],
+  "answer": "48 ÷ 6 = 8."
+ },
+ "ido-1": {
+  "goal": "We find: p and q. p + q = 36. q is double p.",
+  "steps": [
+   "p is 1 part. q is double p: 2 parts.",
+   "Count the parts: 1 + 2 = 3 equal parts make 36.",
+   "1 part: 36 ÷ 3 = 12. p = 12.",
+   "q is 2 parts: 2 × 12 = 24.",
+   "So 36 ÷ 3 = 12, p = 12 and q = 24."
+  ],
+  "why": "12 + 24 = 36, and 24 is double 12.",
+  "say": [
+   "36 ÷ 3 = 12.",
+   "p = 12.",
+   "q = 24."
+  ],
+  "answer": "36 ÷ 3 = 12. p = 12. q = 24."
+ },
+ "youdo-1": {
+  "goal": "We find: p and q. p + q = 24. q is double p.",
+  "steps": [
+   "p is 1 part. q is double p: 2 parts.",
+   "Count the parts: 3 equal parts make 24.",
+   "1 part: 24 ÷ 3 = 8. p = 8.",
+   "q is 2 parts: 2 × 8 = 16.",
+   "So 24 ÷ 3 = 8, p = 8 and q = 16."
+  ],
+  "why": "8 + 16 = 24, and 16 is double 8.",
+  "say": [
+   "24 ÷ 3 = 8.",
+   "p = 8.",
+   "q = 16."
+  ],
+  "answer": "24 ÷ 3 = 8. p = 8. q = 16."
  }
 }

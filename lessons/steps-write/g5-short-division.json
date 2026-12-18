@@ -1,0 +1,47 @@
+{
+ "warm-0": {
+  "goal": "We find: 9 × 8 = ?",
+  "steps": [
+   "Count in 8s, 9 times: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "That is 9 jumps.",
+   "So 9 × 8 = 72."
+  ],
+  "why": "9 jumps of 8 land on 72.",
+  "say": [
+   "Count in 8s, 9 times.",
+   "9 × 8 = 72."
+  ],
+  "answer": "9 × 8 = 72."
+ },
+ "pre-0": {
+  "goal": "We find: 42 ÷ 6 = ?",
+  "steps": [
+   "Count up in 6s to 42: 6, 12, 18, 24, 30, 36, 42.",
+   "Count the jumps: 7.",
+   "So 42 ÷ 6 = 7."
+  ],
+  "why": "7 × 6 = 42.",
+  "say": [
+   "How many 6s in 42?",
+   "42 ÷ 6 = 7."
+  ],
+  "answer": "42 ÷ 6 = 7."
+ },
+ "wedo-2": {
+  "goal": "We decide: is Tiny right that 8,036 ÷ 4 = 209?",
+  "steps": [
+   "Thousands: 8 ÷ 4 = 2.",
+   "Hundreds: 0 ÷ 4 = 0. Write 0.",
+   "Tens: no 4s in 3 tens. Write 0. Exchange 3 tens for 30 ones.",
+   "Ones: 36 ÷ 4 = 9.",
+   "So circle False. 8,036 ÷ 4 = 2,009."
+  ],
+  "why": "Tiny lost the 0s. Check: 209 × 4 = 836, not 8,036.",
+  "say": [
+   "No groups, so I write 0.",
+   "8,036 ÷ 4 = 2,009.",
+   "It is false."
+  ],
+  "answer": "False. 8,036 ÷ 4 = 2,009."
+ }
+}

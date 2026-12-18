@@ -319,5 +319,19 @@
    "Join: 36 ounces."
   ],
   "answer": "2 pounds 4 ounces = 32 + 4 = 36 ounces."
+ },
+ "warm-3": {
+  "goal": "We find: 48 ÷ 4 = ?",
+  "steps": [
+   "Count in 4s to 48: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48.",
+   "Count the jumps: 12.",
+   "So 48 ÷ 4 = 12."
+  ],
+  "why": "12 × 4 = 48.",
+  "say": [
+   "How many 4s in 48?",
+   "48 ÷ 4 = 12."
+  ],
+  "answer": "48 ÷ 4 = 12."
  }
 }

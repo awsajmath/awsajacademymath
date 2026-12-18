@@ -14,5 +14,20 @@
    "3/4 of 20 is 15."
   ],
   "answer": "3/4 of 20 = 15."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 12 = ?",
+  "steps": [
+   "Count in 12s, 6 times: 12, 24, 36, 48, 60, 72.",
+   "That is 6 jumps.",
+   "So 6 × 12 = 72."
+  ],
+  "why": "6 jumps of 12 land on 72.",
+  "say": [
+   "Count in 12s, 6 times.",
+   "12, 24, 36, 48, 60, 72.",
+   "6 × 12 = 72."
+  ],
+  "answer": "6 × 12 = 72."
  }
 }

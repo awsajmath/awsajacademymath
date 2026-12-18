@@ -317,5 +317,34 @@
    "The greatest is 74,999."
   ],
   "answer": "The greatest is 74,999."
+ },
+ "warm-0": {
+  "goal": "We find: 9 × 6 = ?",
+  "steps": [
+   "Count in 6s, 9 times: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+   "That is 9 jumps.",
+   "So 9 × 6 = 54."
+  ],
+  "why": "9 jumps of 6 land on 54.",
+  "say": [
+   "Count in 6s, 9 times.",
+   "9 × 6 = 54."
+  ],
+  "answer": "9 × 6 = 54."
+ },
+ "pre-2": {
+  "goal": "We find: 10,000 ÷ 2 = ?",
+  "steps": [
+   "÷ 2 means half.",
+   "10,000 is 10 thousands. Half of 10 is 5.",
+   "Half of 10 thousands is 5 thousands.",
+   "So 10,000 ÷ 2 = 5,000."
+  ],
+  "why": "5,000 + 5,000 = 10,000.",
+  "say": [
+   "Half of 10 is 5.",
+   "10,000 ÷ 2 = 5,000."
+  ],
+  "answer": "10,000 ÷ 2 = 5,000."
  }
 }

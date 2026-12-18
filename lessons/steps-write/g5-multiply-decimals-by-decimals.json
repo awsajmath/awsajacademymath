@@ -1,0 +1,47 @@
+{
+ "warm-0": {
+  "goal": "We find: 6 × 7 = ?",
+  "steps": [
+   "Count in 7s, 6 times: 7, 14, 21, 28, 35, 42.",
+   "That is 6 jumps.",
+   "So 6 × 7 = 42."
+  ],
+  "why": "6 jumps of 7 land on 42.",
+  "say": [
+   "Count in 7s, 6 times.",
+   "7, 14, 21, 28, 35, 42.",
+   "6 × 7 = 42."
+  ],
+  "answer": "6 × 7 = 42."
+ },
+ "pre-0": {
+  "goal": "We find: 3 × 4 = ?",
+  "steps": [
+   "Count in 4s, 3 times: 4, 8, 12.",
+   "That is 3 jumps.",
+   "So 3 × 4 = 12."
+  ],
+  "why": "3 jumps of 4 land on 12.",
+  "say": [
+   "Count in 4s, 3 times.",
+   "4, 8, 12.",
+   "3 × 4 = 12."
+  ],
+  "answer": "3 × 4 = 12."
+ },
+ "pre-2": {
+  "goal": "We find: 0.3 × 4 = ?",
+  "steps": [
+   "Use the fact: 3 × 4 = 12.",
+   "3 tenths × 4 = 12 tenths.",
+   "12 tenths is 1 one and 2 tenths.",
+   "So 0.3 × 4 = 1.2."
+  ],
+  "why": "12 tenths is 1.2.",
+  "say": [
+   "3 × 4 = 12.",
+   "0.3 × 4 = 1.2."
+  ],
+  "answer": "0.3 × 4 = 1.2."
+ }
+}

@@ -12,5 +12,110 @@
    "35 hundredths is 0.35."
   ],
   "answer": "35 hundredths = 0.35."
+ },
+ "warm-0": {
+  "goal": "We find: 6 × 8 = ?",
+  "steps": [
+   "Count in 8s, 6 times: 8, 16, 24, 32, 40, 48.",
+   "That is 6 jumps.",
+   "So 6 × 8 = 48."
+  ],
+  "why": "6 jumps of 8 land on 48.",
+  "say": [
+   "Count in 8s, 6 times.",
+   "8, 16, 24, 32, 40, 48.",
+   "6 × 8 = 48."
+  ],
+  "answer": "6 × 8 = 48."
+ },
+ "exit-0": {
+  "goal": "We find: the value of 3a + 1 when a = 4.",
+  "steps": [
+   "3a means 3 × a. Put in a = 4: 3 × 4.",
+   "3 × 4 = 12.",
+   "Add 1: 12 + 1 = 13.",
+   "So 3 × 4 = 12 and 3a + 1 = 13."
+  ],
+  "why": "Multiply first, then add: 12 + 1 = 13.",
+  "say": [
+   "3 × 4 = 12.",
+   "12 + 1 = 13."
+  ],
+  "answer": "3 × 4 = 12. 3a + 1 = 13.",
+  "note": "Empty Exit answer key; the answer is from the guide."
+ },
+ "ido-0": {
+  "goal": "We find: the value of 2a + 1 when a = 5.",
+  "steps": [
+   "a = 5. Each cube is worth 5.",
+   "2a is 2 × 5 = 10.",
+   "Add 1: 10 + 1 = 11.",
+   "So 2 × 5 + 1 = 11."
+  ],
+  "why": "5 + 5 + 1 = 11.",
+  "say": [
+   "2 × 5 = 10.",
+   "10 + 1 = 11."
+  ],
+  "answer": "2 × 5 + 1 = 11."
+ },
+ "ido-2": {
+  "goal": "We find: the value of 3t + 4g when t = 5 and g = 6.",
+  "steps": [
+   "Put in t = 5: 3 × 5 = 15.",
+   "Put in g = 6: 4 × 6 = 24.",
+   "Add: 15 + 24 = 39.",
+   "So 3 × 5 = 15, 4 × 6 = 24 and 3t + 4g = 39."
+  ],
+  "why": "Multiply both first, then add.",
+  "say": [
+   "3 × 5 = 15.",
+   "4 × 6 = 24.",
+   "15 + 24 = 39."
+  ],
+  "answer": "3 × 5 = 15; 4 × 6 = 24; 3t + 4g = 39."
+ },
+ "pre-2": {
+  "goal": "We find: 3 × 5 + 1 = ?",
+  "steps": [
+   "Multiply first: 3 × 5 = 15.",
+   "Then add: 15 + 1 = 16.",
+   "So 3 × 5 + 1 = 16."
+  ],
+  "why": "3 groups of 5 is 15, and 1 more is 16.",
+  "say": [
+   "3 × 5 = 15.",
+   "15 + 1 = 16."
+  ],
+  "answer": "3 × 5 + 1 = 16."
+ },
+ "wedo-0": {
+  "goal": "We find: the value of 3a + 1 when a = 4.",
+  "steps": [
+   "Exchange each a for 4: 3 × 4.",
+   "3 × 4 = 12.",
+   "Add 1: 12 + 1 = 13.",
+   "So 3 × 4 = 12 and 3a + 1 = 13."
+  ],
+  "why": "3 cubes worth 4 are 12, and 1 more is 13.",
+  "say": [
+   "3 × 4 = 12.",
+   "12 + 1 = 13."
+  ],
+  "answer": "3 × 4 = 12. 3a + 1 = 13."
+ },
+ "youdo-2": {
+  "goal": "We find: the value of 3n + 2 when n = 4.",
+  "steps": [
+   "Each cube is n = 4. 3 cubes: 3 × 4 = 12.",
+   "Add the 2 counters: 12 + 2 = 14.",
+   "So 3 × 4 + 2 = 14."
+  ],
+  "why": "Multiply first, then add.",
+  "say": [
+   "3 × 4 = 12.",
+   "12 + 2 = 14."
+  ],
+  "answer": "3 × 4 + 2 = 14."
  }
 }
