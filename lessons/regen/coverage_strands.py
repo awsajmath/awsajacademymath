@@ -34,6 +34,7 @@ import balance_params  # noqa: E402  (the balance types: the lesson's own balanc
 import timetable_params  # noqa: E402  (the timetable types: the lesson's own timetable or time line, its question and answer form)
 import heavy_params  # noqa: E402  (heavier / lighter without a balance: two pictures or a child's hands; the lesson's look and words)
 import addsub_params  # noqa: E402  (the Addition and Subtraction round 3 types: the lesson's operation, form, kind and its own instruction)
+import fractions_params  # noqa: E402  (the Fractions types: the lesson's lettered choices, its order and kind)
 
 GRADE_ORDER = ["PK", "K", "G1", "G2", "G3", "G4", "G5"]
 
@@ -513,6 +514,8 @@ def params_for(t, text, grade, answer="", pic=()):
         frac = [x for x in re.findall(r"\d+/\d+", answer)]
         k = size_key(" ".join(frac)) if P.get("as") == "fraction" and frac else size_key(" ".join(dec)) if dec else None
         P["key"] = k or P["key"]
+    if t.startswith("fractions_"):
+        P.update(fractions_params.wording(t, text, answer, pic, P))  # lettered choices (form, nch, key), times_whole order / kind
     return P
 
 
