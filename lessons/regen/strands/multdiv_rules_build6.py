@@ -25,6 +25,14 @@ RULES = [
  # ---- estimate first, then the exact product (multdiv_estimate, kind then)
  {"type": "multdiv_estimate", "grades": "G4 G5", "note": "round 6: estimate first, then the exact product (given, first, est)",
   "pattern": r"^(?:Find [\d,]+ × \d+\. Estimate first: [\d,]+ × \d+ = [\d,]+\. \|$|Estimate first: \d+ × \d+\. Then work out \d+ × \d+\. \|$|Find [\d,]+ × \d+\. Estimate first\. \| Estimate: [\d,]+ × \d+ =$)"},
+ # ---- repeated addition and multiplication (multdiv_repadd)
+ {"type": "multdiv_repadd", "grades": "G2 G3 G4", "note": "round 6: equal groups as repeated addition (find the total, add the 2s, write as a multiplication, both, read the rows, look at the groups)",
+  "pattern": r"^(?:\| (?:Find the total\.|Add the \d+s\.) (?:\d+ \+ )+\d+ =|\| Write as a multiplication\. (?:\d+ \+ )+\d+ = × \d+|Write the addition and the multiplication\. \| (?:\d+ \+ )+\d+ = × \d+ ="
+             r"|[A-Z][a-z]+ makes an array with \d+ counters\. Read the rows\. \| (?:\d+ \+ )+\d+ = \d+ × \d+ =|\| Look at the groups\. ?\[PIC\] (?:\d+ \+ )+\d+ = × \d+ =)$"},
+ # ---- divide one place at a time (multdiv_placediv)
+ {"type": "multdiv_placediv", "grades": "G4", "note": "round 6: divide one place at a time; the 0 digit in the hundreds or tens place",
+  "pattern": r"^(?:(?:Find|Work out) [\d,]+ ÷ \d, one place at a time\. \| (?:\d (?:thousands|hundreds|tens|ones) ÷ \d = (?:thousands?|hundreds?|tens?|ones?) )+[\d,]+ ÷ \d ="
+             r"|(?:Find|Work out) [\d,]+ ÷ \d\. (?:Write the digit in the hundreds place|What goes in the tens place\?)\.? \| In the (?:hundreds|tens) place I write [\d,]+ ÷ \d =)$"},
  # ---- column pictures with no numbers in the words ("Multiply. |" and the column drawn): the picture's text sets the rule
  {"type": "multdiv_tens", "grades": "G3", "note": "round 6: a tens number times a 1-digit number in a column picture (40 × 3, Use 4 × 3 = 12)",
   "pattern": r"^Multiply\.(?: Use \d × \d = \d+\.)? \|$", "pic": r"^H T O \d 0 \d ×$"},

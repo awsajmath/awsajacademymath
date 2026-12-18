@@ -3197,7 +3197,8 @@
           steps: [{ text: 'Estimate with the rounded numbers.', change: RA + ' × ' + RB + ' = ' + fmt(est2), say: A + ' is about ' + RA + '. ' + B + ' is about ' + RB + '.' },
             { text: 'Work out the exact answer.', change: A + ' × ' + B + ' = ' + fmt(ex2), say: 'Use the column method.' },
             { text: 'Check it is close to the estimate.', change: fmt(ex2) + ' is close to ' + fmt(est2), say: 'The answer makes sense.' }],
-          mistake: fmt(v.a * (v.b % 10) + (v.b >= 10 ? v.a * Math.floor(v.b / 10) : 0)) + ' = forgot the 0 for the tens.', meta: { max: v.a } };
+          mistake: v.b >= 10 ? fmt(v.a * (v.b % 10) + v.a * Math.floor(v.b / 10)) + ' = forgot the 0 for the tens.' :
+            est2 !== ex2 ? fmt(est2) + ' = wrote the estimate, not the exact answer.' : fmt(v.a + v.b) + ' = added, not multiplied.', meta: { max: v.a } };
       }
       if (v.kind === 'notmore') {
         var f1 = v.k + ' × ' + v.m + ' = ' + fmt(v.k * v.m), f2 = v.k + ' × ' + (v.m + 10) + ' = ' + fmt(v.k * (v.m + 10)), its = v.sw ? [f2, f1] : [f1, f2], rt = v.sw ? 1 : 0;
@@ -3457,6 +3458,113 @@
       return out;
     }
   };
+  // ---- multdiv_repadd (G2 to G4): equal groups as repeated addition. params.form: total ("Find the total. 5 + 5 + 5 = []"),
+  // add ("Add the 2s."), asmul ("Write as a multiplication. 5 + 5 + 5 = [] × 5"), both ("Write the addition and the
+  // multiplication. 3 + 3 + 3 = [] / [] × 3 = []"), read (an array of n rows: "Read the rows. 5 + 5 + 5 = [] / 3 × 5 = []"),
+  // groups (the groups drawn: "Look at the groups. 5 + 5 + 5 = [] / [] × 5 = []"). Tiers (c): groups of 2, 5 or 10 (2 to 5
+  // groups); of 3, 4 (3 to 5 groups); of 6 to 9 (3 to 6 groups).
+  var RA_TIERS = [{ c: 0, ks: [2, 5, 10], lo: 2, hi: 5, simple: 1 }, { c: 1, ks: [3, 4], lo: 3, hi: 5, simple: 1 }, { c: 2, ks: [6, 7, 8, 9], lo: 3, hi: 6, simple: 1 }];
+  function raArray(n, k) {
+    var s = Math.min(34, Math.floor(420 / Math.max(k, 1))), body = '';
+    for (var i = 0; i < n; i++) {
+      var row = '';
+      for (var j = 0; j < k; j++) row += ctr(8 + j * s + s / 2, 8 + i * s + s / 2, s * 0.38, C.red);
+      body += '<g data-part="row">' + row + '</g>';
+    }
+    return svgWrap(16 + k * s, 16 + n * s, body, 'an array of counters');
+  }
+  D.multdiv_repadd = {
+    label: 'Equal groups: repeated addition and multiplication', grades: ['G2', 'G3', 'G4'],
+    defaults: { G2: 0, G3: 1, G4: 1 },
+    tiers: function () { return RA_TIERS; },
+    pick: function (r, t, P) {
+      for (var i = 0; i < 200; i++) {
+        var k = pick(r, t.ks), n = ri(r, t.lo, t.hi);
+        if (n === k && (P.form === 'asmul' || P.form === 'both' || P.form === 'groups')) continue;
+        return { n: n, k: k, name: storyName(r) };
+      }
+      throw new Error('multdiv_repadd: no numbers');
+    },
+    build: function (v, P) {
+      var n = v.n, k = v.k, t = n * k, f = P.form || 'total', sum = [];
+      for (var i = 0; i < n; i++) sum.push(k);
+      var add = sum.join(' + '), prompt, frame, ans, story = '', pic = '';
+      if (f === 'asmul') { prompt = 'Write as a multiplication.'; frame = add + ' = [] × ' + k; ans = [n]; }
+      else if (f === 'both') { prompt = 'Write the addition and the multiplication.'; frame = add + ' = []\n[] × ' + k + ' = []'; ans = [t, n, t]; }
+      else if (f === 'read') { story = v.name + ' makes an array with ' + t + ' counters.'; prompt = 'Read the rows.'; frame = add + ' = []\n' + n + ' × ' + k + ' = []'; ans = [t, t]; pic = raArray(n, k); }
+      else if (f === 'groups') { prompt = 'Look at the groups.'; frame = add + ' = []\n[] × ' + k + ' = []'; ans = [t, n, t]; pic = groupsPic(n, k); }
+      else { prompt = f === 'add' ? 'Add the ' + k + 's.' : 'Find the total.'; frame = add + ' = []'; ans = [t]; }
+      var steps = [{ text: 'Count the groups of ' + k + '.', change: n + ' groups of ' + k, say: 'There are ' + n + ' ' + k + 's.' },
+        { text: 'Count in ' + k + 's.', change: countList(k, n), say: 'Count in ' + k + 's with me.' }];
+      steps.push({ text: f === 'asmul' ? 'Write the number of groups.' : 'Write the total.', change: f === 'asmul' ? add + ' = ' + n + ' × ' + k : f === 'total' || f === 'add' ? add + ' = ' + t : n + ' × ' + k + ' = ' + t + '; ' + ans.join(', '), say: n + ' groups of ' + k + ' is ' + t + '.' });
+      return { story: story, prompt: prompt, frame: frame, picture: pic, ans: ans.map(String), join: ', ', leak: ans.length > 1 ? 'joined' : '', steps: steps,
+        mistake: f === 'asmul' ? k + ' = wrote the number in each group, not the number of groups.' : (n + k) + ' = added the number of groups to ' + k + '.', meta: { n: n, k: k, max: t } };
+    }
+  };
+
+  // ---- multdiv_placediv (G4): divide one place at a time. params.form: place ("Find 648 ÷ 2, one place at a time." Each
+  // digit divides with none left over: 6 hundreds ÷ 2 = [] hundreds ...), digit ("Find 552 ÷ 6. Write the digit in the
+  // hundreds place." or "What goes in the tens place?": the digit there is 0, then the answer). params.at: the place named
+  // (hundreds or tens). Tiers (c): 3 digits; 4 digits; 4 digits with greater divisors.
+  var PDV_TIERS = [{ c: 0, d: 3, pb: [2, 3], db: [3, 9], simple: 1 }, { c: 1, d: 4, pb: [2, 2], db: [3, 5], simple: 1 }, { c: 2, d: 4, pb: [3, 4], db: [6, 9], simple: 1 }];
+  var PDV_PLACE = ['ones', 'tens', 'hundreds', 'thousands'];
+  D.multdiv_placediv = {
+    label: 'Divide one place at a time', grades: ['G4'],
+    defaults: { G4: 0 },
+    tiers: function () { return PDV_TIERS; },
+    pick: function (r, t, P) {
+      var f = P.form || 'place';
+      for (var i = 0; i < 600; i++) {
+        var b = ri(r, t.pb[0], t.pb[1]), q, a, ds;
+        if (f === 'place') {
+          ds = []; for (var j = 0; j < t.d; j++) ds.push(ri(r, 1, Math.floor(9 / b)));
+          q = Number(ds.join('')); a = q * b;
+          if (String(a).length !== t.d || new Set(ds).size < 2) continue;
+          return { a: a, b: b };
+        }
+        // digit: the quotient has a 0 in the place named (a 0 the student must write): the greatest place when it holds fewer
+        // than b (552 ÷ 6: 5 hundreds, no 6s), else a 0 digit in the quotient (9,306 ÷ 3 = 3,102: 0 tens)
+        var at = P.at === 'tens' ? 1 : 2, lead = at === t.d - 1;
+        b = ri(r, t.db[0], t.db[1]);
+        q = ri(r, Math.ceil(Math.pow(10, t.d - 1) / b), Math.floor((Math.pow(10, t.d) - 1) / b));
+        a = q * b;
+        if (String(a).length !== t.d) continue;
+        if (lead ? Math.floor(a / Math.pow(10, at)) >= b : Math.floor(q / Math.pow(10, at)) % 10 !== 0) continue;
+        if (!lead && String(q).replace(/0/g, '').length < String(q).length - 1) continue; // one 0 only
+        return { a: a, b: b, at: at };
+      }
+      throw new Error('multdiv_placediv: no numbers');
+    },
+    build: function (v, P) {
+      var a = v.a, b = v.b, q = a / b, A = fmt(a);
+      if ((P.form || 'place') === 'place') {
+        var s = String(a), lines = [], ans = [];
+        for (var i = 0; i < s.length; i++) {
+          var pl = PDV_PLACE[s.length - 1 - i], d = Number(s[i]), x = d / b;
+          lines.push(d + ' ' + pl + ' ÷ ' + b + ' = [] ' + pl); ans.push(x);
+        }
+        lines.push(A + ' ÷ ' + b + ' = []'); ans.push(fmt(q));
+        return { prompt: 'Find ' + A + ' ÷ ' + b + ', one place at a time.', frame: lines.join('\n'), picture: '', ans: ans.map(String), join: ', ', leak: 'joined',
+          steps: [{ text: 'Divide each place by ' + b + '.', change: s.split('').map(function (d) { return d + ' ÷ ' + b + ' = ' + d / b; }).join(', '), say: 'Start with the greatest place.' },
+            { text: 'Put the places together.', change: A + ' ÷ ' + b + ' = ' + fmt(q) + '; ' + ans.map(String).join(', '), say: 'The answer is ' + fmt(q) + '.' }],
+          mistake: fmt(q * 10) + ' = wrote a 0 that is not there.', meta: { max: a } };
+      }
+      var at = v.at, name = PDV_PLACE[at], dig = Math.floor(q / Math.pow(10, at)) % 10;
+      var prompt = 'Find ' + A + ' ÷ ' + b + '. ' + (at === 2 ? 'Write the digit in the hundreds place.' : 'What goes in the tens place?');
+      return { prompt: prompt, frame: 'In the ' + name + ' place I write []\n' + A + ' ÷ ' + b + ' = []', picture: '', ans: [String(dig), fmt(q)], join: ', ', leak: 'joined',
+        steps: [{ text: 'Look at the ' + name + '.', change: 'no group of ' + b + ' fits, so 0', say: 'There are not enough ' + name + ' to share. Write 0 and exchange.' },
+          { text: 'Divide the rest, one place at a time.', change: A + ' ÷ ' + b + ' = ' + fmt(q) + '; 0, ' + fmt(q), say: 'Keep the 0 so the places stay right.' }],
+        mistake: fmt(Number(String(q).replace(/0/g, ''))) + ' = left out the 0.', meta: { max: a } };
+    }
+  };
+  demo('multdiv_multistep', 'G2, who has more?', 'G2', 1, { a: 7, b: 3, c: 3, d: 9, set: 0, name: 'Omar', name2: 'Eman' }, 'Grade 2 · The 3 times-table · You Do 6', { form: 'compare', ctx: 'packets', c: 1 });
+  demo('multdiv_multistep', 'G3, change from QR 50', 'G3', 1, { a: 3, p: 12, Y: 50, set: 0, name: 'Ali', name2: 'Noor' }, 'Grade 3 · 12 times-table and division facts · You Do 7', { form: 'change', ctx: 'buy', c: 1 });
+  demo('multdiv_multistep', 'G3, 3 × 4 × 5 books', 'G3', 0, { a: 3, b: 4, c: 5, set: 0, name: 'Ali', name2: 'Noor' }, 'Grade 3 · Multiply three numbers · You Do 6', { form: 'mulmul', ctx: 'shelves', fr: 'three', c: 0 });
+  demo('multdiv_repadd', 'G2, read the rows', 'G2', 0, { n: 3, k: 5, name: 'Maha' }, 'Grade 2 · Use arrays · I Do', { form: 'read', c: 0 });
+  demo('multdiv_repadd', 'G2, add and multiply', 'G2', 1, { n: 3, k: 3, name: 'Maha' }, 'Grade 2 · Multiply by 3 · You Do 2', { form: 'both', c: 1 });
+  demo('multdiv_placediv', 'G4, 648 ÷ 2 by places', 'G4', 0, { a: 648, b: 2 }, 'Grade 4 · Short division · You Do', { form: 'place', c: 0 });
+  demo('multdiv_placediv', 'G4, 9,306 ÷ 3 tens digit', 'G4', 1, { a: 9306, b: 3, at: 1 }, 'Grade 4 · Divide 4 digits by 1 digit · Exit 1', { form: 'digit', at: 'tens', c: 1 });
+  demo('multdiv_estimate', 'G4, estimate first: 40 × 20', 'G4', 0, { kind: 'then', a: 35, b: 23, ra: 40, rb: 20 }, 'Grade 4 · Multiply 2-digit by 2-digit · We Do 0', { kind: 'then', form: 'first', c: 0 });
   // ======================================================================== ROUND 6 END
 
 

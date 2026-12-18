@@ -1296,3 +1296,31 @@ def _estimate6(text):
 
 
 ROUND3["multdiv_estimate"] = _estimate6
+
+
+def _repadd(text):
+    """round 6: equal groups as repeated addition (multdiv_repadd): the form from the lesson's words, c from the number added"""
+    m = re.search(r"((?:\d+ \+ )+\d+) =", text)
+    if not m:
+        return {}
+    k = int(m.group(1).split(" + ")[0])
+    form = ("asmul" if "Write as a multiplication" in text else "both" if "Write the addition and the multiplication" in text
+            else "read" if "Read the rows" in text else "groups" if "Look at the groups" in text else "add" if re.search(r"Add the \d+s\.", text) else "total")
+    return {"form": form, "c": 0 if k in (2, 5, 10) else 1 if k <= 4 else 2}
+
+
+def _placediv(text):
+    """round 6: divide one place at a time (multdiv_placediv): form place or digit (at hundreds or tens), c 3 or 4 digits"""
+    m = re.match(r"(?:Find|Work out) ([\d,]+) ÷ \d", text)
+    if not m:
+        return {}
+    P = {"c": 0 if len(m.group(1).replace(",", "")) == 3 else 1}
+    if "one place at a time" in text:
+        P["form"] = "place"
+    else:
+        P.update(form="digit", at="tens" if "tens place" in text else "hundreds")
+    return P
+
+
+ROUND3["multdiv_repadd"] = _repadd
+ROUND3["multdiv_placediv"] = _placediv

@@ -85,11 +85,42 @@ const solve = {
   }
 };
 
+solve.multdiv_repadd = function (p, H) {
+  const f = String(p.frame), pr = String(p.prompt), first = f.split('\n')[0];
+  const m = /^((?:\d+ \+ )+\d+) = /.exec(first);
+  H.ok(m, 'repadd: an addition of equal numbers');
+  const parts = m[1].split(' + ').map(Number), k = parts[0], n = parts.length, t = n * k;
+  H.ok(parts.every((x) => x === k), 'repadd: the numbers added are all the same');
+  if (/\[PIC\]|data-part="row"/.test(p.picture || '')) H.ok((String(p.picture).match(/data-part="row"/g) || []).length === n, 'repadd: the array has a row for each number added');
+  let ans;
+  if (/^Write as a multiplication\.$/.test(pr)) ans = [n];
+  else if (/\n\[\] × \d+ = \[\]$/.test(f)) ans = [t, n, t];
+  else if (/\n(\d+) × (\d+) = \[\]$/.test(f)) { const q = /\n(\d+) × (\d+) = \[\]$/.exec(f); H.ok(+q[1] === n && +q[2] === k, 'repadd: the rows and the number in each'); ans = [t, t]; }
+  else ans = [t];
+  return { answer: ans.map(String), score: [[2, 5, 10].includes(k) ? 0 : k <= 4 ? 1 : 2] };
+};
+solve.multdiv_placediv = function (p, H) {
+  const pr = String(p.prompt), f = String(p.frame);
+  const m = /^Find ([\d,]+) ÷ (\d)[.,]/.exec(pr);
+  H.ok(m, 'placediv: a division');
+  const a = N(m[1]), b = +m[2], q = a / b, s = String(a);
+  H.ok(Number.isInteger(q), 'placediv: it divides exactly');
+  if (/one place at a time/.test(pr)) {
+    H.ok(s.split('').every((d) => d % b === 0), 'placediv: every place divides with none left over');
+    return { answer: s.split('').map((d) => String(d / b)).concat([H.fmt(q)]), score: [s.length - 3, b] };
+  }
+  const at = /hundreds/.test(pr) ? 2 : 1, dig = Math.floor(q / Math.pow(10, at)) % 10;
+  H.ok(f.indexOf('In the ' + (at === 2 ? 'hundreds' : 'tens') + ' place I write []') === 0, 'placediv: the place asked');
+  return { answer: [String(dig), H.fmt(q)], score: [s.length - 3, b] };
+};
+
 const params = {
   multdiv_multistep: [{ form: 'mulmul', ctx: 'packbox', fr: 'n' }, { form: 'mulmul', ctx: 'rows', fr: 'two' }, { form: 'mulmul', ctx: 'shelves', fr: 'three' }, { form: 'mulmul', ctx: 'tiles', fr: 'cost' },
     { form: 'muldiv', ctx: 'share', fr: 'n' }, { form: 'muldiv', ctx: 'machines' }, { form: 'change', ctx: 'buy' }, { form: 'change', ctx: 'school' },
     { form: 'sum', ctx: 'raise' }, { form: 'sum', ctx: 'buy2' }, { form: 'divmul', ctx: 'balls' }, { form: 'divmul', ctx: 'laptops' }, { form: 'empty', ctx: 'car' }, { form: 'empty', ctx: 'cinema' },
-    { form: 'compare', ctx: 'packets' }, { form: 'compare', ctx: 'combos' }, { form: 'enough', ctx: 'pencils' }, { form: 'enough', ctx: 'juice' }, { form: 'upcost', ctx: 'cakes' }, { form: 'upcost', ctx: 'balloons' }]
+    { form: 'compare', ctx: 'packets' }, { form: 'compare', ctx: 'combos' }, { form: 'enough', ctx: 'pencils' }, { form: 'enough', ctx: 'juice' }, { form: 'upcost', ctx: 'cakes' }, { form: 'upcost', ctx: 'balloons' }],
+  multdiv_repadd: [{ form: 'total' }, { form: 'add' }, { form: 'asmul' }, { form: 'both' }, { form: 'read' }, { form: 'groups' }],
+  multdiv_placediv: [{ form: 'place' }, { form: 'digit', at: 'hundreds' }, { form: 'digit', at: 'tens' }]
 };
 
 const pages = [
