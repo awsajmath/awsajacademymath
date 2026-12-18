@@ -3074,7 +3074,7 @@
         steps: [{ text: 'Count the ' + F.unit + '.', change: k + ' ' + F.unit, say: 'Touch each one. Each has 10.' },
           { text: 'Count in 10s.', change: countList(10, k), say: 'Say a ten for each one.' },
           { text: 'Write both numbers.', change: k + ', ' + tot, say: 'There are ' + tot + ' ' + F.noun + '.' }],
-        mistake: k + ' ' + F.noun + ' = counted the ' + F.unit + ', not the ' + F.noun + '.', meta: { k: k, max: tot }
+        mistake: k + ' ' + (k === 1 ? F.noun.replace(/s$/, '') : F.noun) + ' = counted the ' + F.unit + ', not the ' + F.noun + '.', meta: { k: k, max: tot }
       };
     }
   };
