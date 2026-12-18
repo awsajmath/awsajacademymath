@@ -96,16 +96,73 @@ module.exports = {
         H.ok(given >= 1 && d >= 1 && (key.match(/data-dot="1"/g) || []).length === n, 'pk_draw: some counters given; the key makes the number');
         txt = d + (d === 1 ? ' counter' : ' counters') + ' drawn: ' + given + ' and ' + d + ' make ' + n;
         score = [n];
-      } else if ((m = /^Draw counters to show (\d+)\.$/.exec(pr))) {
-        n = +m[1];
+      } else if ((m = /^Draw (?:the counters for (\d+)|(\d+) ([a-z-]+) in the empty box\. Make (\d+))\.$/.exec(pr))) {
+        n = +(m[1] || m[4]);
+        const given = blank('given'), add = drawn('drawn');
+        H.ok(given === 10 && blank('drawn') <= 0 && add === n - 10 && (!m[2] || +m[2] === add), 'pk_draw: a full ten given; the key draws the ones to make the number');
+        txt = add + ' ' + (m[3] ? (add === 1 ? m[3].replace(/s$/, '') : m[3]) : add === 1 ? 'counter' : 'counters') + ' drawn in the empty ' + (m[3] ? 'box' : 'frame') + ': 10 and ' + add + ' is ' + n;
+        score = [n];
+      } else if ((m = /^Draw (?:counters to show (\d+)|(\d+)\. Fill the first ten frame\. Draw the ones in the next frame)\.$/.exec(pr))) {
+        n = +(m[1] || m[2]);
         H.ok(blank('frames') === 0 && drawn('frames') === n, 'pk_draw: 2 empty ten frames; the key shows the number');
-        if (p.frame) { const fr = /^(\d+) has 1 ten and \[\] ones\.$/.exec(p.frame); H.ok(!!fr && +fr[1] === n, 'pk_draw: the frame names the number'); ans = String(n - 10); }
+        if (p.frame) { const fr = /^(\d+) (?:has 1 ten and \[\] ones|is 10 and \[\])\.$/.exec(p.frame); H.ok(!!fr && +fr[1] === n && n < 20, 'pk_draw: the frame names the number'); ans = String(n - 10); }
         else txt = '10 in the first frame and ' + (n - 10) + ' in the second';
         score = [n];
       } else { H.ok(false, 'pk_draw: a prompt the solver knows: ' + pr); return { answer: [''], score: [0] }; }
       if (ans != null) return { answer: [ans], score };
       H.ok(p.meta.check === 'teacher', 'pk_draw: a drawing is a teacher check');
       return { answer: [], key: txt, score };
+    },
+
+    // a set number in each color: the solver reads the numbers and colors from the prompt, then counts the key's colored
+    // counters (cubes) in each part and checks their fill
+    pk_colors(p, H) {
+      const pr = p.prompt, HEX = { red: '#e04a3a', blue: '#2f6fbd', yellow: '#f2b705', green: '#3f9b3a' }, key = p.meta.keyPicture;
+      let want = [], m;
+      if ((m = /^Draw (.+)\.$/.exec(pr))) want = m[1].split(' and ').map((x) => { const q = /^(\d+) ([a-z]+) dots?$/.exec(x); return q ? [+q[1], q[2]] : null; });
+      else if ((m = /^Color (\d+ [a-z]+(?:, \d+ [a-z]+)+)\.$/.exec(pr))) want = m[1].split(', ').map((x) => { const q = /^(\d+) ([a-z]+)$/.exec(x); return [+q[1], q[2]]; });
+      else want = pr.split(/(?<=\.) /).map((x) => { const q = /^Color (\d+) (?:cubes? )?([a-z]+)\.$/.exec(x); return q ? [+q[1], q[2]] : null; });
+      H.ok(want.length >= 2 && want.every((x) => x && HEX[x[1]] && x[0] >= 1) && new Set(want.map((x) => x[1])).size === want.length, 'pk_colors: the prompt names a number for each color');
+      if (!want.every((x) => x && HEX[x[1]])) return { answer: [], key: '', score: [0] };
+      const w = want.reduce((a, x) => a + x[0], 0), cubes = /cubes?/.test(pr);
+      want.forEach((x, i) => {
+        const g = part(key, 'c' + i) || '';
+        const fills = [...g.matchAll(/fill="(#[0-9a-f]{6})"/g)].map((q) => q[1]);
+        H.ok(count(H, g) === x[0] && fills.length === x[0] && fills.every((f) => f === HEX[x[1]]), 'pk_colors: the key colors ' + x[0] + ' ' + x[1]);
+      });
+      if (/^Draw/.test(pr)) H.ok(count(H, p.picture) === 0, 'pk_colors: an empty box to draw in');
+      else {
+        H.ok((p.picture.match(/data-slot="1"/g) || []).length === w && count(H, p.picture) === 0, 'pk_colors: as many empty counters as the whole');
+        if (cubes) H.ok(want[0][0] === 10 && (p.picture.match(/<rect data-slot/g) || []).length === w, 'pk_colors: cubes, 10 in the first color');
+      }
+      H.ok(p.meta.check === 'teacher', 'pk_colors: a drawing is a teacher check');
+      const each = want.map((x) => x[0] + ' ' + x[1]);
+      return { answer: [], key: (each.length === 2 ? each.join(' and ') : each.slice(0, -1).join(', ') + ' and ' + each[each.length - 1]) + ': ' + w + ' in all', score: [w, want.length] };
+    },
+
+    // any 2 parts of a whole: the key shows one split (both parts 1 or more, as many as the whole in all)
+    pk_split(p, H) {
+      const pr = p.prompt, key = p.meta.keyPicture, HEX = { red: '#e04a3a', blue: '#2f6fbd', yellow: '#f2b705', green: '#3f9b3a' };
+      let m, w, cols = null;
+      if ((m = /^Draw (\d+) ([a-z]+) in the 2 (hoops|fields)\.$/.exec(pr))) w = +m[1];
+      else if ((m = /^Draw dots on both sides\. Show (\d+)\.$/.exec(pr))) w = +m[1];
+      else if ((m = /^Color 2 parts: one ([a-z]+), one ([a-z]+)\. Show (\d+)\.$/.exec(pr))) { w = +m[3]; cols = [m[1], m[2]]; }
+      else if ((m = /^The whole is (\d+)\. Color 2 parts\.$/.exec(pr))) w = +m[1];
+      else if ((m = /^Show 2 parts of (\d+)\. Color some ([a-z]+)\. Color the rest ([a-z]+)\.$/.exec(pr))) { w = +m[1]; cols = [m[2], m[3]]; }
+      else if ((m = /^Color the (five frame|counters) ([a-z]+) and ([a-z]+)\.$/.exec(pr))) { cols = [m[2], m[3]]; w = m[1] === 'five frame' ? 5 : (p.picture.match(/data-slot="1"/g) || []).length; }
+      else { H.ok(false, 'pk_split: a prompt the solver knows: ' + pr); return { answer: [], key: '', score: [0] }; }
+      const a = count(H, part(key, 'a')), b = count(H, part(key, 'b'));
+      H.ok(a >= 1 && b >= 1 && a + b === w, 'pk_split: the key shows 2 parts that make the whole');
+      if (/^Draw/.test(pr)) H.ok(count(H, p.picture) === 0, 'pk_split: nothing drawn yet');
+      else H.ok((p.picture.match(/data-slot="1"/g) || []).length === w && count(H, p.picture) === 0, 'pk_split: as many empty counters as the whole');
+      if (cols) {
+        const fa = [...part(key, 'a').matchAll(/fill="(#[0-9a-f]{6})"/g)].map((q) => q[1]), fb = [...part(key, 'b').matchAll(/fill="(#[0-9a-f]{6})"/g)].map((q) => q[1]);
+        H.ok(fa.every((f) => f === HEX[cols[0]]) && fb.every((f) => f === HEX[cols[1]]), 'pk_split: each part in its color');
+      }
+      H.ok(p.meta.check === 'teacher' && /for example/.test(p.meta.answerText), 'pk_split: a teacher check; the answer says "for example"');
+      const ex = m && /^Draw (\d+) ([a-z]+) in the 2 (hoops|fields)\.$/.test(pr) ? w + ' ' + m[2] + ' in all, for example ' + a + ' in one ' + m[3].replace(/s$/, '') + ' and ' + b + ' in the other'
+        : 'any 2 parts that make ' + w + ', for example ' + (cols ? a + ' ' + cols[0] + ' and ' + b + ' ' + cols[1] : a + ' and ' + b);
+      return { answer: [], key: ex, score: [w] };
     },
 
     pk_parts(p, H) {
@@ -240,7 +297,10 @@ module.exports = {
       { look: 'frame', which: 'fewer', hw: 'ten frame' }, { which: 'n', lt: 1, k3: 1, hw: 'group', grades: 'K' }, { q: 'find', hw: 'group' }],
     pk_draw: [{}, { holder: 'plate' }, { holder: 'frame5' }, { holder: 'frame10', top: 1 }, { word: 1, grades: 'K' }, { obj: 'spoons' }, { ask: 'color', obj: 'circles' }, { ask: 'color', holder: 'frame10' },
       { ask: 'each', obj: 'bird' }, { ask: 'each', box: 1, grades: 'K' }, { ask: 'more', obj: 'date' }, { ask: 'more', box: 1, grades: 'K' }, { ask: 'less' }, { ask: 'same' },
-      { ask: 'make10' }, { ask: 'make10', box: 1, grades: 'K' }, { ask: 'makeN' }, { ask: 'teen' }, { ask: 'teen', box: 1, grades: 'K' }],
+      { ask: 'make10' }, { ask: 'make10', box: 1, grades: 'K' }, { ask: 'makeN' }, { ask: 'teen' }, { ask: 'teen', box: 1, grades: 'K' },
+      { ask: 'teen', box: 'is10', grades: 'K' }, { ask: 'teen', q: 'fill', grades: 'K' }, { ask: 'teen10', q: 'for' }, { ask: 'teen10', q: 'make', obj: 'pom-poms' }],
+    pk_colors: [{ q: 'color', c1: 'red', c2: 'blue' }, { q: 'color', c1: 'red', c2: 'yellow' }, { q: 'draw', c1: 'red', c2: 'blue' }, { q: 'list', c1: 'red', c2: 'yellow', c3: 'blue' }, { q: 'cubes', c1: 'yellow', c2: 'blue' }],
+    pk_split: [{ q: 'hoops' }, { q: 'hoops', obj: 'sheep', place: 'fields' }, { q: 'sides' }, { q: 'counters', c1: 'red', c2: 'yellow' }, { q: 'counters', hw: 'frame5', c1: 'red', c2: 'yellow', d: 5 }, { q: 'show', c1: 'red', c2: 'blue' }, { q: 'whole' }, { q: 'some', c1: 'red', c2: 'yellow' }],
     pk_parts: [{ ask: 'both' }, { ask: 'both', scene: 'bug' }, { ask: 'both', scene: 'hoop' }, {}, { part: 'a' }, { scene: 'hoop' }, { scene: 'hoop', part: 'a' }, { ask: 'missing' }, { ask: 'missing', scene: 'hoop' }, { ask: 'missing', scene: 'bug' },
       { ask: 'draw' }, { ask: 'draw', scene: 'hoop' }, { ask: 'draw', scene: 'bug', q: 'make' }, { ask: 'draw', scene: 'plates', q: 'other' }, { ask: 'draw', scene: 'bug', q: 'other' }],
     pk_double: [{ ask: 'is' }, { ask: 'is', look: 'bug' }, { ask: 'pick' }, { ask: 'find' }, { ask: 'find', q: 'count', look: 'domino' }, { ask: 'find', q: 'pot' }, { ask: 'find', q: 'potobj', obj: 'cubes' }, { ask: 'find', q: 'potobj', obj: 'dots' }, { ask: 'find', q: 'potobj', obj: 'strawberries' }, { ask: 'draw', q: 'show' }, { ask: 'draw', q: 'showis' },

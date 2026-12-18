@@ -207,12 +207,32 @@ module.exports = {
       return { answer: [String(m)], correct: p.choices.items.map((x, i) => (+x === m ? i : -1)).filter((i) => i >= 0), score: [m] };
     },
 
+    pv_shows(p, H) {
+      const pr = p.prompt, m = /show (\d+)\b/.exec(pr), n = +m[1];
+      const vals = sets(p.picture).map((s) => 10 * (s.match(/data-pv="10"/g) || []).length + (s.match(/data-pv="1"/g) || []).length);
+      const right = vals.map((v, i) => (v === n ? i : -1)).filter((i) => i >= 0);
+      H.ok(vals.length >= 3 && vals.length <= 4 && right.length >= 2 && right.length <= 3 && right.length < vals.length, 'pv_shows: 3 or 4 pictures, 2 or 3 show the number');
+      H.ok(JSON.stringify(keyedSets(p.meta.keyPicture)) === JSON.stringify(right), 'pv_shows: the key circles every right picture');
+      const letters = H.svgTexts(p.picture).filter((x) => /^[A-D]$/.test(x));
+      H.ok(letters.join('') === 'ABCD'.slice(0, vals.length), 'pv_shows: lettered pictures');
+      const L = right.map((i) => letters[i]), key = L.length === 3 ? L[0] + ', ' + L[1] + ' and ' + L[2] : L.join(' and ');
+      const flex = sets(p.picture).some((s) => (s.match(/data-pv="1"/g) || []).length >= 10) ? 1 : 0;
+      const sig = sets(p.picture).filter((s, i) => right.includes(i)).map((s) => s.replace(/x="[\d.]+"|y="[\d.]+"|cx="[\d.]+"|cy="[\d.]+"/g, ''));
+      H.ok(new Set(sig).size === sig.length, 'pv_shows: the right pictures are not the same picture');
+      H.ok(p.meta.check === 'teacher', 'pv_shows: a teacher check');
+      return { answer: [key], key, score: [flex, right.length, n % 10 === 0 ? vals.filter((v) => v !== n && Math.abs(v - n) <= 1).length : 0, n % 10 === 0 ? Math.floor(n / 10) : n > 50 ? 2 : n > 20 ? 1 : 0] };
+    },
     pk_drawpv(p, H) {
       const mm = /show (\d+)|^Draw (\d+)/.exec(p.prompt), n = +(mm[1] || mm[2]), key = p.meta.keyPicture;
       H.ok(!/data-pv=/.test(p.picture), 'pk_drawpv: the chart is empty');
       const c = { 100: 0, 10: 0, 1: 0 };
       for (const m of key.matchAll(/data-pv="(\d+)"/g)) c[m[1]]++;
       H.ok(100 * c[100] + 10 * c[10] + c[1] === n && c[10] <= 9 && c[1] <= 9, 'pk_drawpv: the key draws the number');
+      if (p.frame && /\[\] \+ \[\]$|^\[\] and \[\]$/.test(p.frame)) {
+        H.ok(p.frame === '[] and []' || p.frame === n + ' = [] + []', 'pk_drawpv: the parts frame names the number');
+        H.ok(c[1] > 0 && c[10] > 0, 'pk_drawpv: 2 parts, tens and ones');
+        return { answer: [String(10 * c[10]), String(c[1])], score: [n] };
+      }
       if (p.frame) { H.ok(p.frame === '[] ' + (c[10] === 1 ? 'ten' : 'tens') + ' and [] ' + (c[1] === 1 ? 'one' : 'ones'), 'pk_drawpv: the frame'); return { answer: [String(c[10]), String(c[1])], score: [n] }; }
       const how = /counters/.test(p.prompt) ? 'c' : /lines and dots/.test(p.prompt) ? 'l' : /base 10/.test(p.prompt) ? 'b' : 't';
       const W = how === 'b' ? ['flat', 'rod', 'cube'] : how === 'l' ? ['', 'line', 'dot'] : ['hundred', 'ten', 'one'];
@@ -236,6 +256,7 @@ module.exports = {
     pk_shows: [{}, { q: 'circle' }, { q: 'every' }, { q: 'plates' }, { q: 'two' }, { lt: 1, grades: 'K' }, { lt: 1, hw: 'sets', grades: 'K' }],
     pk_toframe: [{}],
     pk_tower: [{}, { q: 'which' }],
-    pk_drawpv: [{}, { how: 'counters' }, { how: 'lines' }, { how: 'tens', box: 1 }, { how: 'lines', box: 1 }]
+    pv_shows: [{ q: 'which', grades: 'K' }, { q: 'models', grades: 'G1' }, { q: 'all', k: 3, grades: 'G2' }, { q: 'models', flex: 1, d: 45, grades: 'G1' }, { q: 'models', flex: 1, r3: 1, d: 45, grades: 'G1' }],
+    pk_drawpv: [{}, { how: 'counters' }, { how: 'lines' }, { how: 'tens', box: 1 }, { how: 'lines', box: 1 }, { how: 'tens', box: 'plus', q: 'with' }, { how: 'tens', box: 'and', q: 'parts' }]
   }
 };

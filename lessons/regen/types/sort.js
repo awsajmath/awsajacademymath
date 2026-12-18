@@ -265,4 +265,130 @@
         src: 'Grade 5 · Numbers to 1,000,000 · You Do (exact numbers)' }
     ]
   });
+
+  // ------------------------------------------------------------ the numbers we say when we count (regen-80 round 6)
+  // "Circle the numbers you say when you count in 3s from 0." / "We count in 50s from 0. Circle the numbers we say." /
+  // "Circle the multiples of 10." / "Aisha counts forwards from 71. Circle the numbers Aisha says." / "Noor counts back
+  // from 16 to 10. Circle all the numbers Noor says." A circle-all with a FIXED set: the regenerated form says how many
+  // numbers fit and the student writes them (like sort_compare; leak 'joined').
+  //   params.kind  step (count in s from 0; params.q 'mult': "Write the 3 multiples of 10") | from (forwards from S, to 20, 50
+  //                or 100) | range (up from a to b; params.dir 'back': back from b to a, written in the order said)
+  //   params.who   'we' (We count ...) | 'name' (a story name counts ...) | 'you' (the numbers you say ...)
+  //   params.step / params.top: the lesson's step and biggest number (its Same tier)
+  var SC_STEP = {
+    K: [{ s: 10, top: 50, simple: 1 }, { s: 10, top: 100, mx: 51, simple: 1 }, { s: 10, top: 100, mx: 51, near: 1 }],
+    G1: [{ s: 10, top: 50, simple: 1 }, { s: 2, top: 30, simple: 1 }, { s: 5, top: 50, simple: 1 }, { s: 5, top: 100, mx: 51, near: 1 }, { s: 3, top: 30, simple: 1 }, { s: 3, top: 45, mx: 31 }],
+    G2: [{ s: 10, top: 100, simple: 1 }, { s: 5, top: 100, simple: 1 }, { s: 100, top: 1000, simple: 1 }, { s: 50, top: 1000, simple: 1 }, { s: 50, top: 1000, near: 1 }],
+    G3: [{ s: 10, top: 100, simple: 1 }, { s: 10, top: 1000, mx: 101, simple: 1 }, { s: 10, top: 1000, mx: 101, near: 1 }, { s: 100, top: 10000, mx: 1001 }]
+  };
+  var SC_RANGE = [{ top: 10, simple: 1 }, { top: 20, simple: 1 }, { top: 50, simple: 1 }, { top: 100, simple: 1 }, { top: 100, near: 1 }];
+  function scWho(P, v) {
+    var nm = v.name;
+    if (P.who === 'we') return { sub: 'We', verb: 'count', obj: 'we say' };
+    if (P.who === 'you') return { sub: 'You', verb: 'count', obj: 'you say' };
+    return { sub: nm, verb: 'counts', obj: nm + ' says' };
+  }
+  function scRev(x) { var s = String(x); return s.length === 2 && s[1] !== '0' ? Number(s[1] + s[0]) : -1; }
+  Regen.register('sort_count', {
+    label: 'Sort: the numbers we say when we count', grades: ['K', 'G1', 'G2', 'G3'], defaults: {},
+    tiers: function (P) { return P.kind === 'step' || !P.kind ? (SC_STEP[P.grade] || SC_STEP.G1) : SC_RANGE; },
+    defaultTier: function (P, list) {
+      var best = 1;
+      for (var i = 0; i < list.length; i++) {
+        if (P.kind === 'step' || !P.kind) { if (list[i].s === P.step && list[i].top >= (P.top || 0)) return i; }
+        else if (list[i].top >= (P.top || 0)) return i;
+      }
+      return best;
+    },
+    pick: function (r, t, P) {
+      var kind = P.kind || 'step';
+      for (var tries = 0; tries < 4000; tries++) {
+        var m = t.top <= 20 ? 5 : 6, k = ri(r, 2, m === 5 ? 3 : 4), nums = [], fits, lo = 0, hi = t.top, S = t.s;
+        if (kind === 'step') {
+          fits = function (x) { return x % S === 0; };
+          var mult = [], thr = S >= 50 ? 10 : S === 5 || S === 10 ? 1 : 0;
+          var dist = function (x) { return Math.min(x % S, S - x % S); };
+          for (var x = S; x <= t.top; x += S) mult.push(x);
+          if (mult.length < k + 1) continue;
+          while (nums.length < k) nums.push(mult[ri(r, 0, mult.length - 1)]);
+          nums = uniq(nums);
+          var guard = 0;
+          while (nums.length < m && guard++ < 400) {
+            var y;
+            if (t.near && nums.length === k) y = mult[ri(r, 0, mult.length - 1)] + (thr === 10 ? pick2(r, [-10, -5, 5, 10, 1, -1]) : pick2(r, [-1, 1]));
+            else if (S >= 100 && r() < 0.3) y = mult[ri(r, 0, mult.length - 1)] / 10;   // 50 for 500: a count in 10s
+            else y = ri(r, 1, t.top);
+            if (!(y > 0 && y <= t.top) || fits(y)) continue;
+            if (!(t.near && nums.length === k) && dist(y) <= thr) continue;
+            nums.push(y);
+            nums = uniq(nums);
+          }
+          if (t.mx && Math.max.apply(null, nums) < t.mx) continue;
+        } else {
+          var span = t.top <= 10 ? ri(r, 4, 6) : t.top <= 20 ? ri(r, 5, 7) : t.top <= 50 ? ri(r, 10, 16) : ri(r, 12, 20);
+          if (kind === 'from') { lo = t.top === 10 ? ri(r, 1, 5) : t.top === 20 ? ri(r, 10, 14) : t.top === 50 ? ri(r, 20, 38) : ri(r, 50, 88); hi = t.top; }
+          else { lo = t.top === 10 ? ri(r, 0, 10 - span) : t.top === 20 ? ri(r, 10 - span + 1, 20 - span) : ri(r, t.top / 2 - 4, t.top - span); hi = lo + span; }
+          fits = function (x) { return x > lo && x < hi || (kind === 'from' && x === hi); };
+          var inside = function () { return ri(r, lo + 1, kind === 'from' ? hi : hi - 1); };
+          while (nums.length < k) nums.push(inside());
+          nums = uniq(nums);
+          var tries2 = 0;
+          while (nums.length < m && tries2++ < 200) {
+            var z;
+            if (t.near && r() < 0.5) z = scRev(nums[ri(r, 0, nums.length - 1)]);              // 17 for 71: the digits swapped
+            else z = r() < 0.5 ? ri(r, Math.max(0, lo - 12), lo - 1) : kind === 'from' ? -1 : ri(r, hi + 1, hi + 10);
+            if (z >= 0 && !fits(z) && z !== lo && z !== hi && z <= (kind === 'from' ? hi : t.top + 10)) nums.push(z);
+            nums = uniq(nums);
+          }
+        }
+        if (nums.length !== m) continue;
+        if (kind !== 'step' && (t.near ? 1 : 0) !== (nums.some(function (x) { return !fits(x) && scRev(x) >= 0 && fits(scRev(x)); }) ? 1 : 0)) continue;
+        var ans = nums.filter(fits).sort(up);
+        if (ans.length !== k) continue;
+        var shown = safeShow(r, nums, ans);
+        if (!shown) continue;
+        return { shown: shown, s: S, lo: lo, hi: hi, name: K.storyName(K.mulberry(Math.floor(r() * 1e9))) };
+      }
+      throw new Error('sort_count');
+    },
+    build: function (v, P) {
+      var kind = P.kind || 'step', w = scWho(P, v), back = kind === 'range' && P.dir === 'back', fits, rule, prompt, steps = [];
+      if (kind === 'step') {
+        fits = function (x) { return x % v.s === 0; };
+        rule = 'count in ' + v.s + 's from 0';
+      } else {
+        fits = function (x) { return x > v.lo && x < v.hi || (kind === 'from' && x === v.hi); };
+        rule = kind === 'from' ? 'count forwards from ' + v.lo : back ? 'count back from ' + v.hi + ' to ' + v.lo : 'count up from ' + v.lo + ' to ' + v.hi;
+      }
+      var ans = v.shown.filter(fits).sort(up);
+      if (back) ans.reverse();
+      var order = back ? ', in the order ' + w.obj.replace(/ says$/, ' says them').replace(/ say$/, ' say them') : ', smallest first';
+      if (kind === 'step' && P.q === 'mult') prompt = 'Write the ' + ans.length + ' multiples of ' + v.s + ', smallest first.';
+      else if (P.who === 'you') prompt = 'Write the ' + ans.length + ' numbers you say when you ' + rule + order + '.';
+      else prompt = w.sub + ' ' + (w.verb === 'counts' ? rule.replace(/^count/, 'counts') : rule) + '. Write the ' + ans.length + ' numbers ' + w.obj + order + '.';
+      if (kind === 'step') {
+        steps.push({ text: 'Say the count.', change: [1, 2, 3, 4].map(function (i) { return fmt(i * v.s); }).join(', ') + ' ...', say: 'Count in ' + v.s + 's: ' + fmt(v.s) + ', ' + fmt(2 * v.s) + ', ' + fmt(3 * v.s) + '.' });
+        steps.push({ text: 'Check each number.', change: yesNo(v.shown, fits), say: v.s === 10 || v.s === 100 ? 'A count in ' + v.s + 's ends in ' + (v.s === 10 ? '0' : '00') + '.' : 'Is it in the count?' });
+      } else {
+        steps.push({ text: 'Find where the count starts and stops.', change: kind === 'from' ? fmt(v.lo) + ' to ' + fmt(v.hi) : back ? fmt(v.hi) + ' to ' + fmt(v.lo) : fmt(v.lo) + ' to ' + fmt(v.hi),
+          say: kind === 'from' ? 'The count starts at ' + v.lo + ' and goes up.' : 'The numbers we say are between ' + v.lo + ' and ' + v.hi + '.' });
+        steps.push({ text: 'Check each number.', change: yesNo(v.shown, fits), say: 'Is it in the count?' });
+      }
+      steps.push({ text: back ? 'Write them in the order we say them.' : 'Write them, smallest first.', change: ans.map(fmt).join(', '), say: 'We say ' + ans.map(fmt).join(', ') + '.' });
+      var bad = v.shown.filter(function (x) { return !fits(x); }), trap = bad.filter(function (x) { return kind === 'step' ? x % 5 === 0 || x % 10 === 0 : scRev(x) >= 0 && fits(scRev(x)); })[0];
+      if (trap == null) trap = bad[0];
+      var why = kind === 'step' ? fmt(trap) + (P.q === 'mult' ? ' is not a multiple of ' + v.s : ' is not in the count in ' + v.s + 's') : fmt(trap) + (trap < v.lo ? ' comes before ' + v.lo : scRev(trap) >= 0 && fits(scRev(trap)) ? ' has the digits of ' + scRev(trap) + ' swapped' : ' comes after ' + v.hi);
+      return {
+        prompt: prompt, story: '', frame: v.shown.map(fmt).join(GAP), picture: '', ans: ans.map(fmt), join: ', ', leak: 'joined', steps: steps,
+        mistake: 'Wrote ' + fmt(trap) + ': ' + why + '.',
+        meta: { nums: v.shown, max: Math.max.apply(null, v.shown), n: ans.length }
+      };
+    },
+    demo: [
+      { label: 'Count in 50s (Grade 2)', params: { grade: 'G2', kind: 'step', who: 'we', step: 50, top: 950 }, values: { shown: [505, 750, 75, 350, 240, 800], s: 50, lo: 0, hi: 0, name: 'Noor' },
+        src: 'Grade 2 · Count in 50s · You Do (6 of the lesson numbers)' },
+      { label: 'Counts back from 16 to 10 (KG)', params: { grade: 'K', kind: 'range', dir: 'back', top: 16 }, values: { shown: [15, 19, 13, 17, 12], s: 0, lo: 10, hi: 16, name: 'Noor' },
+        src: 'KG · Count within 20 · You Do (exact numbers)' }
+    ]
+  });
 })(typeof window !== 'undefined' ? window : this);

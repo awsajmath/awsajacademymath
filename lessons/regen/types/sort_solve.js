@@ -12,6 +12,13 @@ function frameNums(p, H) {
   H.ok(nums.every((x) => x <= CAP[p.grade]), p.type + ': numbers in the range for the grade');
   return nums;
 }
+// a count in s: the plainest steps first (10s, 2s, 5s, 100s, 50s, 3s); a near miss (1 off a count in 5s or 10s, 10 or
+// less off a count in 50s or 100s); then the biggest number shown
+function stepScore(s, nums) {
+  const rank = { 10: 0, 2: 1, 5: 2, 100: 3, 50: 4, 3: 5 }[s], thr = s >= 50 ? 10 : s === 5 || s === 10 ? 1 : 0;
+  const near = nums.some((x) => x % s !== 0 && Math.min(x % s, s - (x % s)) <= thr) ? 1 : 0;
+  return [rank, near, Math.max(...nums)];
+}
 function group(p, H, nums, fits, said) {
   const ans = nums.filter(fits).sort((a, b) => a - b);
   H.ok(ans.length === said, p.type + ': the prompt says how many numbers fit');
@@ -21,6 +28,27 @@ function group(p, H, nums, fits, said) {
 
 module.exports = {
   solve: {
+    sort_count(p, H) {
+      const pr = p.prompt, nums = p.frame.split(/\s{2,}/).map(H.num);
+      H.ok(nums.length >= 5 && nums.length <= 6 && new Set(nums).size === nums.length && nums.every((x) => Number.isInteger(x) && x >= 0), 'sort_count: 5 or 6 different whole numbers');
+      let m, fits, said, back = false, score;
+      if ((m = /^Write the (\d+) multiples of (\d+), smallest first\.$/.exec(pr))) { const s = +m[2]; said = +m[1]; fits = (x) => x % s === 0; score = stepScore(s, nums); }
+      else if ((m = /^(?:Write the (\d+) numbers you say when you count in (\d+)s from 0|(?:We|[A-Z][a-z]+) counts? in (\d+)s from 0\. Write the (\d+) numbers (?:we say|[A-Z][a-z]+ says)), smallest first\.$/.exec(pr))) {
+        const s = +(m[2] || m[3]); said = +(m[1] || m[4]); fits = (x) => x % s === 0; score = stepScore(s, nums);
+      } else if ((m = /^(?:We|[A-Z][a-z]+) counts? (forwards from (\d+)|up from (\d+) to (\d+)|back from (\d+) to (\d+))\. Write the (\d+) numbers (?:we say|([A-Z][a-z]+) says)(, smallest first| in the order (?:we say them|\8 says them))\.$/.exec(pr.replace(', in the order', ' in the order')))) {
+        said = +m[7];
+        if (m[2]) { const lo = +m[2]; fits = (x) => x > lo && x <= (lo < 10 ? 10 : lo < 20 ? 20 : lo < 50 ? 50 : 100); H.ok(nums.every((x) => x <= 100), 'sort_count: forwards to 100 at most'); H.ok(nums.every((x) => fits(x) || x < lo), 'sort_count: no number past the end of the count'); }
+        else if (m[3]) { const lo = +m[3], hi = +m[4]; H.ok(lo < hi, 'sort_count: up from a smaller number'); fits = (x) => x > lo && x < hi; H.ok(!nums.includes(lo) && !nums.includes(hi), 'sort_count: the ends are not in the frame'); }
+        else { const hi = +m[5], lo = +m[6]; H.ok(lo < hi, 'sort_count: back to a smaller number'); fits = (x) => x > lo && x < hi; back = true; H.ok(!nums.includes(lo) && !nums.includes(hi), 'sort_count: the ends are not in the frame'); }
+        H.ok(back === / in the order /.test(pr), 'sort_count: counting back is written in the order said');
+        const end = m[2] ? (+m[2] < 10 ? 10 : +m[2] < 20 ? 20 : +m[2] < 50 ? 50 : 100) : Math.max(+(m[4] || 0), +(m[5] || 0));
+        score = [end <= 10 ? 0 : end <= 20 ? 1 : end <= 50 ? 2 : 3, nums.some((x) => !fits(x) && String(x).length === 2 && fits(+(String(x)[1] + String(x)[0]))) ? 1 : 0];
+      } else { H.ok(false, 'sort_count: a prompt the solver knows: ' + pr); return { answer: [''], score: [0] }; }
+      let ans = nums.filter(fits).sort((a, b) => a - b);
+      if (back) ans.reverse();
+      H.ok(ans.length === said && ans.length >= 2 && ans.length < nums.length, 'sort_count: the prompt says how many fit; some do not');
+      return { answer: ans.map(H.fmt), score };
+    },
     sort_compare(p, H) {
       const m = /^Write the (\d+) numbers (greater|less) than ([\d,]+), smallest first\.$/.exec(p.prompt);
       H.ok(!!m, 'sort_compare: prompt reads "Write the n numbers greater/less than N, smallest first."');
@@ -59,7 +87,9 @@ module.exports = {
   PARAMS: {
     sort_compare: [{ dir: 'greater' }, { dir: 'less' }],
     sort_round: [{ place: 10 }, { place: 100 }, { place: 1000, grades: 'G4 G5' }, { place: 10000, grades: 'G4 G5' }],
-    sort_place: [{}]
+    sort_place: [{}],
+    sort_count: [{ kind: 'step', who: 'you', grades: 'G1' }, { kind: 'step', who: 'we', grades: 'G2' }, { kind: 'step', who: 'name', grades: 'G2' }, { kind: 'step', q: 'mult', grades: 'K G3' },
+      { kind: 'from', who: 'name', grades: 'K' }, { kind: 'range', who: 'name', grades: 'K' }, { kind: 'range', dir: 'back', who: 'name', grades: 'K' }]
   },
   // the demo entries are real lesson problems: Original (Regen.build) must give the lesson's own answer
   extra(H, R) {

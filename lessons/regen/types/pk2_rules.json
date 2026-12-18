@@ -1,6 +1,11 @@
 {
  "note": "regen-80 round 3 (18 Dec): more PK to G3 picture problems (types/pk2.js). nparam: the lesson's number goes into params.d.",
  "rules": [
+  {"type": "pv_shows", "match": "^Circle all the pictures that show (2[1-9]|[3-9]\\d)\\. \\| A B C$", "grades": "G1 G2", "params": {"q": "all", "k": 3}, "number": "show (\\d+)", "nparam": "d", "note": "regen-80 round 6: circle-all with a fixed set (base 10 pictures)"},
+  {"type": "pv_shows", "match": "^Which pictures show ([1-9]0)\\? Circle the letters\\. \\|$", "grades": "K", "params": {"q": "which"}, "number": "show (\\d+)", "nparam": "d", "answer": "^[A-D] and [A-D]\\b"},
+  {"type": "pv_shows", "match": "^Circle the models that show (\\d\\d)\\. \\| A B C D$", "grades": "G1 G2", "params": {"q": "models", "flex": 1, "r3": 1}, "number": "show (\\d+)", "nparam": "d", "answer": "^[A-D], [A-D] and [A-D]$"},
+  {"type": "pk_drawpv", "match": "^Draw (\\d\\d) with tens and ones\\. Then complete\\. \\| \\d+ = \\+$", "grades": "G1 G2", "params": {"how": "tens", "box": "plus", "q": "with"}, "number": "Draw (\\d+)", "nparam": "d"},
+  {"type": "pk_drawpv", "match": "^Draw tens and ones to show (\\d\\d)\\. Write the parts\\. \\|$", "grades": "K G1", "params": {"how": "tens", "box": "and", "q": "parts"}, "number": "show (\\d+)", "nparam": "d"},
   {
    "type": "pk_plates",
    "match": "^Find 2 plates that make (\\d+)\\. \\|$",
