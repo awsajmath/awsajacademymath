@@ -1180,7 +1180,7 @@
      ],
      "gate": {
       "fail": 0,
-      "warn": 10,
+      "warn": 11,
       "findings": [
        {
         "level": "WARN",
@@ -1199,6 +1199,12 @@
         "where": "quiz-path-addition-subtraction-g1 W04 2",
         "rule": "numbers",
         "msg": "no number to change: as the lesson has it"
+       },
+       {
+        "level": "WARN",
+        "where": "quiz-path-addition-subtraction-g1 W04 2",
+        "rule": "repeat",
+        "msg": "the same as another assessment question (the lesson has no other)"
        },
        {
         "level": "WARN",
@@ -1256,40 +1262,39 @@
         "1.NBT.C.4",
         "1.NBT.C.6"
        ],
-       "prompt": "Circle True or False. 77 − 20 = 37 + 20",
-       "form_prompt": "Circle True or False. 77 − 20 = 37 + 20",
+       "prompt": "Subtract. Write the answer under the line.",
+       "form_prompt": "Subtract. Write the answer under the line.",
        "form": "as on paper",
-       "kind": "choice",
-       "choices": [
-        "False",
-        "True"
-       ],
-       "answer": "True: both are 57",
+       "kind": "text",
+       "choices": [],
+       "answer": "90 − 60 = 30",
        "accept": [
-        "True: both are 57",
-        "true: both are 57"
+        "90 − 60 = 30"
        ],
-       "paper_answer": "True: both are 57",
-       "answer_full": "True: both are 57",
+       "paper_answer": "90 − 60 = 30",
+       "answer_full": "90 − 60 = 30 · 75 − 30 = 45",
        "points": 1,
-       "help": "Circle True or False. 77 − 20 = 37 + 20 Is it False or True?",
-       "read_aloud": "Circle True or False. 77 − 20 = 37 + 20 Is it False or True?",
+       "help": "Subtract. Write the answer under the line.",
+       "read_aloud": "Subtract. Write the answer under the line.",
        "model_boxes": false,
-       "answer_line": "False True 77 − 20 = ___ 37 + 20 = ___",
+       "answer_line": null,
        "scoring": "auto",
-       "picture": false,
+       "picture": true,
        "image": null,
-       "picture_ref": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-g1/w04.html",
+        "cell": "youdo-0"
+       },
        "source_lesson": {
         "id": "G1_Add_and_subtract_10s",
         "title": "Add and subtract 10s",
         "url": "/lessons/g1-add-and-subtract-10s/",
         "slug": "g1-add-and-subtract-10s",
         "week": "Week 4",
-        "problem": "Exit ticket 2",
-        "helper": ""
+        "problem": "You Do 1",
+        "helper": "cols"
        },
-       "how": "as in the lesson, no number to change, choices in a new order",
+       "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
        "numbers_changed": {},
        "next": {
@@ -1306,22 +1311,23 @@
         "1.NBT.C.4",
         "1.NBT.C.6"
        ],
-       "prompt": "Add. Write the answer under the line.",
-       "form_prompt": "Add. Write the answer under the line.",
-       "form": "as on paper",
+       "prompt": "Use base 10. Add and subtract the tens.",
+       "form_prompt": "Use base 10. Add and subtract the tens. 24 + 20 = (a) ___ 57 − 20 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "31 + 20 = 51",
+       "answer": "44; 37",
        "accept": [
-        "31 + 20 = 51"
+        "44; 37",
+        "44, 37"
        ],
-       "paper_answer": "31 + 20 = 51",
-       "answer_full": "31 + 20 = 51 · 17 + 50 = 67",
+       "paper_answer": "37",
+       "answer_full": "44 · 37",
        "points": 1,
-       "help": "Add. Write the answer under the line.",
-       "read_aloud": "Add. Write the answer under the line.",
+       "help": "Use base 10. Add and subtract the tens. What is 24 plus 20? What is 57 minus 20?",
+       "read_aloud": "Use base 10. Add and subtract the tens. What is 24 plus 20? What is 57 minus 20?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "24 + 20 = ___ 57 − 20 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -1335,11 +1341,11 @@
         "url": "/lessons/g1-add-and-subtract-10s/",
         "slug": "g1-add-and-subtract-10s",
         "week": "Week 4",
-        "problem": "You Do 3",
-        "helper": "cols"
+        "problem": "Exit ticket 1",
+        "helper": "to_chart"
        },
        "how": "as in the lesson, no number to change",
-       "reuse": "a lesson problem no other assessment uses",
+       "reuse": "same question as another assessment",
        "numbers_changed": {},
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",

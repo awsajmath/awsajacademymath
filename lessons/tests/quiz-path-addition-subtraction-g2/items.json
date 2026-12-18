@@ -190,22 +190,23 @@
         "2.NBT.B.5",
         "2.NBT.B.8"
        ],
-       "prompt": "Use base 10. Complete.",
-       "form_prompt": "Use base 10. Complete. 146 + 30 = ___",
-       "form": "as on paper",
-       "kind": "number",
+       "prompt": "Eva makes this number. Eva takes away 4 tens. Complete.",
+       "form_prompt": "Eva makes this number. Eva takes away 4 tens. Complete. (a) ___ − 40 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
        "choices": [],
-       "answer": "176",
+       "answer": "463 · 463; 423",
        "accept": [
-        "176"
+        "463 · 463; 423",
+        "463 · 463, 423"
        ],
-       "paper_answer": "176",
-       "answer_full": "176",
+       "paper_answer": "423",
+       "answer_full": "463 · 463 − 40 = 423",
        "points": 1,
-       "help": "Use base 10. Complete. What is 146 plus 30?",
-       "read_aloud": "Use base 10. Complete. What is 146 plus 30?",
+       "help": "Eva makes this number. Eva takes away 4 tens. Complete. What numbers are missing in the number sentence?",
+       "read_aloud": "Eva makes this number. Eva takes away 4 tens. Complete. What numbers are missing in the number sentence?",
        "model_boxes": false,
-       "answer_line": "146 + 30 = ___",
+       "answer_line": "___ − 40 = ___",
        "scoring": "auto",
        "picture": true,
        "image": null,
@@ -219,8 +220,8 @@
         "url": "/lessons/g2-add-and-subtract-10s/",
         "slug": "g2-add-and-subtract-10s",
         "week": "Week 1",
-        "problem": "You Do 1",
-        "helper": "plus_rods"
+        "problem": "You Do 3",
+        "helper": "roomy"
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -239,38 +240,35 @@
         "2.NBT.B.5",
         "2.NBT.B.8"
        ],
-       "prompt": "Use the place value chart. Complete.",
-       "form_prompt": "Use the place value chart. Complete. 412 + 40 = (a) ___ 412 − 10 = (b) ___ Type the answers in order, with a ; between them.",
+       "prompt": "Complete.",
+       "form_prompt": "Complete. 523 + 40 = (a) ___ 368 − 50 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
        "kind": "text",
        "choices": [],
-       "answer": "452; 402",
+       "answer": "563; 318",
        "accept": [
-        "452; 402",
-        "452, 402"
+        "563; 318",
+        "563, 318"
        ],
-       "paper_answer": "402",
-       "answer_full": "452 · 402",
+       "paper_answer": "318",
+       "answer_full": "563 · 318",
        "points": 1,
-       "help": "Use the place value chart. Complete. What is 412 plus 40? What is 412 minus 10?",
-       "read_aloud": "Use the place value chart. Complete. What is 412 plus 40? What is 412 minus 10?",
+       "help": "Complete. What is 523 plus 40? What is 368 minus 50?",
+       "read_aloud": "Complete. What is 523 plus 40? What is 368 minus 50?",
        "model_boxes": false,
-       "answer_line": "412 + 40 = ___ 412 − 10 = ___",
+       "answer_line": "523 + 40 = ___ 368 − 50 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-g2/w01.html",
-        "cell": "youdo-3"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G2_Add_and_subtract_10s",
         "title": "Add and subtract 10s",
         "url": "/lessons/g2-add-and-subtract-10s/",
         "slug": "g2-add-and-subtract-10s",
         "week": "Week 1",
-        "problem": "You Do 2",
-        "helper": "roomy"
+        "problem": "Exit ticket 1",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
@@ -1370,6 +1368,60 @@
         "2.NBT.B.5",
         "2.NBT.B.7"
        ],
+       "prompt": "Mo scores 65 points, then 22 points. Find Mo's total.",
+       "form_prompt": "Mo scores 65 points, then 22 points. Find Mo's total. I need to add / subtract 65 (a) ___ 22 = (b) ___ Type the answers in order, with a ; between them.",
+       "form": "rephrased",
+       "kind": "text",
+       "choices": [],
+       "answer": "Add: 87",
+       "accept": [
+        "Add: 87",
+        "add: 87"
+       ],
+       "paper_answer": "Add: 87",
+       "answer_full": "Add: 87",
+       "points": 1,
+       "help": "Mo scores 65 points, then 22 points. Find Mo's total. What numbers are missing in the number sentence?",
+       "read_aloud": "Mo scores 65 points, then 22 points. Find Mo's total. What numbers are missing in the number sentence?",
+       "model_boxes": false,
+       "answer_line": "I need to add / subtract 65 ___ 22 = ___",
+       "scoring": "auto",
+       "picture": true,
+       "image": null,
+       "picture_ref": {
+        "html": "quiz-path-addition-subtraction-g2/w04.html",
+        "cell": "youdo-4"
+       },
+       "source_lesson": {
+        "id": "G2_Make_decisions",
+        "title": "Make decisions",
+        "url": "/lessons/g2-make-decisions/",
+        "slug": "g2-make-decisions",
+        "week": "Week 4",
+        "problem": "You Do 1",
+        "helper": "bm"
+       },
+       "how": "numbers changed",
+       "reuse": "a lesson problem no other assessment uses",
+       "numbers_changed": {
+        "32": "22",
+        "45": "65",
+        "77": "87"
+       },
+       "next": {
+        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
+        "most_miss": "Teach the lesson again to the whole class."
+       }
+      },
+      {
+       "id": "quiz-path-addition-subtraction-g2-w04-6",
+       "n": 6,
+       "section": "week",
+       "review_of": null,
+       "ccss": [
+        "2.NBT.B.5",
+        "2.NBT.B.7"
+       ],
        "prompt": "There are 90 cookies. 15 are eaten. Find how many are left.",
        "form_prompt": "There are 90 cookies. 15 are eaten. Find how many are left. I need to add / subtract 90 (a) ___ 15 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
@@ -1392,7 +1444,7 @@
        "image": null,
        "picture_ref": {
         "html": "quiz-path-addition-subtraction-g2/w04.html",
-        "cell": "youdo-4"
+        "cell": "youdo-5"
        },
        "source_lesson": {
         "id": "G2_Make_decisions",
@@ -1409,60 +1461,6 @@
         "35": "15",
         "80": "90",
         "45": "75"
-       },
-       "next": {
-        "few_miss": "Review it in the Short lesson Review part or with its support pills.",
-        "most_miss": "Teach the lesson again to the whole class."
-       }
-      },
-      {
-       "id": "quiz-path-addition-subtraction-g2-w04-6",
-       "n": 6,
-       "section": "week",
-       "review_of": null,
-       "ccss": [
-        "2.NBT.B.5",
-        "2.NBT.B.7"
-       ],
-       "prompt": "A machine packs 66 boxes, then 27 more. Complete the bar. Then complete the number sentence.",
-       "form_prompt": "A machine packs 66 boxes, then 27 more. Complete the bar. Then complete the number sentence. I need to add / subtract (a) ___ (b) ___ (c) ___ = (d) ___ Type the answers in order, with a ; between them.",
-       "form": "rephrased",
-       "kind": "text",
-       "choices": [],
-       "answer": "27; 66; 27; 93",
-       "accept": [
-        "27; 66; 27; 93",
-        "27, 66, 27, 93"
-       ],
-       "paper_answer": "93",
-       "answer_full": "Bar: whole ?, parts 66 and 27. Add: 66 + 27 = 93",
-       "points": 1,
-       "help": "A machine packs 66 boxes, then 27 more. Complete the bar. Then complete the number sentence. What numbers are missing in the number sentence?",
-       "read_aloud": "A machine packs 66 boxes, then 27 more. Complete the bar. Then complete the number sentence. What numbers are missing in the number sentence?",
-       "model_boxes": false,
-       "answer_line": "I need to add / subtract ___ ___ ___ = ___",
-       "scoring": "auto",
-       "picture": true,
-       "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-g2/w04.html",
-        "cell": "youdo-5"
-       },
-       "source_lesson": {
-        "id": "G2_Make_decisions",
-        "title": "Make decisions",
-        "url": "/lessons/g2-make-decisions/",
-        "slug": "g2-make-decisions",
-        "week": "Week 4",
-        "problem": "Exit ticket 1",
-        "helper": ""
-       },
-       "how": "numbers changed",
-       "reuse": "a lesson problem no other assessment uses",
-       "numbers_changed": {
-        "37": "27",
-        "46": "66",
-        "83": "93"
        },
        "next": {
         "few_miss": "Review it in the Short lesson Review part or with its support pills.",
@@ -1540,7 +1538,7 @@
        }
       ],
       "layout_fail": 0,
-      "layout_warn": 0
+      "layout_warn": 1
      },
      "items": [
       {
@@ -1809,39 +1807,37 @@
        "section": "week",
        "review_of": null,
        "ccss": [
-        "1.NBT.C.4"
+        "2.NBT.B.7"
        ],
-       "prompt": "Complete the part-whole models.",
-       "form_prompt": "Complete the part-whole models. How many do you complete? Type the number.",
+       "prompt": "Use 8 − 5 = 3.",
+       "form_prompt": "Use 8 − 5 = 3. 80 − 50 = (a) ___ 800 − 500 = (b) ___ Type the answers in order, with a ; between them.",
        "form": "rephrased",
-       "kind": "number",
+       "kind": "text",
        "choices": [],
-       "answer": "40",
+       "answer": "30; 300",
        "accept": [
-        "40"
+        "30; 300",
+        "30, 300"
        ],
-       "paper_answer": "40",
-       "answer_full": "40 · 70",
+       "paper_answer": "300",
+       "answer_full": "30 · 300",
        "points": 1,
-       "help": "Complete the part-whole models.",
-       "read_aloud": "Complete the part-whole models.",
+       "help": "Use 8 − 5 = 3. What is 80 minus 50? What is 800 minus 500?",
+       "read_aloud": "Use 8 − 5 = 3. What is 80 minus 50? What is 800 minus 500?",
        "model_boxes": false,
-       "answer_line": null,
+       "answer_line": "80 − 50 = ___ 800 − 500 = ___",
        "scoring": "auto",
-       "picture": true,
+       "picture": false,
        "image": null,
-       "picture_ref": {
-        "html": "quiz-path-addition-subtraction-g2/w05.html",
-        "cell": "youdo-5"
-       },
+       "picture_ref": null,
        "source_lesson": {
         "id": "G2_Apply_number_bonds_within_10",
         "title": "Apply number bonds within 10",
         "url": "/lessons/g2-apply-number-bonds-within-10/",
         "slug": "g2-apply-number-bonds-within-10",
         "week": "Week 5",
-        "problem": "You Do 4",
-        "helper": "WR"
+        "problem": "You Do 3",
+        "helper": ""
        },
        "how": "as in the lesson, no number to change",
        "reuse": "a lesson problem no other assessment uses",
