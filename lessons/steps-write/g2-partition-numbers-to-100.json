@@ -131,9 +131,9 @@
    "4 tens is 40. 13 ones is 13.",
    "So 53 = 40 + 13."
   ],
-  "why": "We swapped 1 ten for 10 ones. The whole stays 53: 40 + 13 = 53.",
+  "why": "We exchanged 1 ten for 10 ones. The whole stays 53: 40 + 13 = 53.",
   "say": [
-   "I swap 1 ten for 10 ones.",
+   "I exchange 1 ten for 10 ones.",
    "The whole stays 53.",
    "53 = 40 + 13."
   ],
@@ -192,9 +192,9 @@
    "Now there are 2 tens and 14 ones.",
    "So 34 = 20 + 14."
   ],
-  "why": "We swapped 1 ten for 10 ones. 20 + 14 is still 34.",
+  "why": "We exchanged 1 ten for 10 ones. 20 + 14 is still 34.",
   "say": [
-   "I swap 1 ten for 10 ones.",
+   "I exchange 1 ten for 10 ones.",
    "2 tens and 14 ones.",
    "34 = 20 + 14."
   ],
@@ -394,9 +394,9 @@
    "Now there are 5 tens and 17 ones.",
    "So 67 = 50 + 17."
   ],
-  "why": "We swapped 1 ten for 10 ones. 50 + 17 is still 67.",
+  "why": "We exchanged 1 ten for 10 ones. 50 + 17 is still 67.",
   "say": [
-   "I swap 1 ten for 10 ones.",
+   "I exchange 1 ten for 10 ones.",
    "5 tens and 17 ones.",
    "67 = 50 + 17."
   ],

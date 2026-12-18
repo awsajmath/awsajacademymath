@@ -19,7 +19,7 @@
   "goal": "We find: 100 − 40.",
   "steps": [
    "4 and 6 make 10.",
-   "So 40 and 60 make 100.",
+   "Then 40 and 60 make 100.",
    "So 100 − 40 = 60."
   ],
   "why": "40 + 60 = 100, so 100 take away 40 is 60.",

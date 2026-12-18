@@ -302,7 +302,7 @@
   "goal": "We find: the number that 10 more makes 297.",
   "steps": [
    "297 is 10 more than the number.",
-   "So the number is 10 less than 297.",
+   "Then the number is 10 less than 297.",
    "9 tens − 1 ten = 8 tens.",
    "Check: 10 more than 287 is 297.",
    "So the number is 287."

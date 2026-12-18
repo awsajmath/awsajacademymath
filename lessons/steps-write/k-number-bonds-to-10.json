@@ -130,7 +130,7 @@
    "Yellow first: 3 + 7 = 10.",
    "So 7 + 3 = 10 and 3 + 7 = 10."
   ],
-  "why": "The parts swap places. The whole is still 10.",
+  "why": "The parts change places. The whole is still 10.",
   "say": [
    "The parts change places.",
    "The whole stays the same.",

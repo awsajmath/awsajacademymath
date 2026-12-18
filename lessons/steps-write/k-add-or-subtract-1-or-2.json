@@ -223,7 +223,7 @@
   "goal": "We find: Tiny's number.",
   "steps": [
    "1 less than Tiny's number is 6.",
-   "So Tiny's number is 1 more than 6.",
+   "Then Tiny's number is 1 more than 6.",
    "Jump forward 1 from 6.",
    "So Tiny's number is 7. 7 − 1 = 6."
   ],

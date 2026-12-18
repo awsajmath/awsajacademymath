@@ -3,7 +3,7 @@
   "goal": "We find: 100 − 70.",
   "steps": [
    "I know 7 + 3 = 10.",
-   "So 70 + 30 = 100.",
+   "Then 70 + 30 = 100.",
    "So 100 − 70 = 30."
   ],
   "why": "70 and 30 make 100, so 100 take away 70 is 30.",

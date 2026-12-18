@@ -159,3 +159,12 @@ Tim chose to merge the first group after a local browser test run (Chromium can'
 `npm install --prefix ~/awsaj-test-tools playwright` then `npx --prefix ~/awsaj-test-tools playwright install chromium`.
 Then from the repo root on branch claude/project-thread-ut1dxd (it holds all of L6 too): `node handoff/L6-L5/run_browser_tests.js`.
 Last known results (17-18 Dec runs): cpa 32/0, probsteps about 277/3, probsteps2 72/2, probsteps3 63-65/1, probsteps_fractions 9/0, probsteps_guidefit 140/0, rounding_steps 301/10 (the same 10 known), steps_write 0 failed. Known failures: k-1-less warm-1 card picture, a fraction-of-shape "main idea" line, g2-compare-numbers-to-1000 Back/Next, g2-add-and-subtract-10s small targets; rounding: G4 one number to 10/100/1,000 steps 7, 8, 10, the G3 paper, the G4 assessment key. Any other FAIL is new.
+
+## Go-live check (18 Dec, after Tim's "Tests are fine")
+- Full dump of all 19,798 problems, then every typed problem checked for Make it, See it and a Write it entry.
+- 108 problems had no Write it entry (number-bonds 38, fraction-of-shape 29, make-10-to-add 15, shapes-2d 8, count-money 6, number-line-position 3, fraction-of-set 1, rounding in g3-estimate-with-money 8): all written, answers checked against the keys.
+- Older L6 types re-checked (about 62 faults: make-10 claiming 3-term sums, order of operations and decimals; count-sequence saying the missing numbers before the last step; "4 sides: it is a square"; negated shapes; fraction-of-shape on non-fraction tasks; plurals): all fixed on L6 (bfa02e0b77).
+- times-table-array held back from go-live (HOLD in cpa_types.js): its Write it is being written in a separate session on branch claude/l5-times-table-array. Its problems show the card's own Make it / See it until then.
+- Rule sweep of all 7,152 Write it entries: 12 middle steps started with "So" (now "Then"), 16 used swap (now exchange for tens and ones, switch for turning parts around). Pronouns kept only where the card uses them (list above).
+- Steps prompt: choice chips side by side now read with a space ("heavier lighter", not "heavierlighter"), probsteps.js textOf.
+- Left as it is on purpose: rounding Warm-up and Check problems (122) and the 5 pinned rounding problems still use the rounding engine's run (mountain and rhyme, M14). That waits on Tim's rhyme question.

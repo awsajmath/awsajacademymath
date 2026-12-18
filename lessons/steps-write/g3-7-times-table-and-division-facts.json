@@ -235,7 +235,7 @@
   "goal": "We find: the fact family for 7, 5 and 35.",
   "steps": [
    "5 × 7: count in 7s, 5 times: 7, 14, 21, 28, 35.",
-   "7 × ? = 35. Swap the factors: 7 × 5 = 35.",
+   "7 × ? = 35. Switch the factors: 7 × 5 = 35.",
    "35 ÷ 7: how many 7s make 35? 5.",
    "35 ÷ ? = 7. Think: 7 × ? = 35. 7 × 5 = 35.",
    "So 5 × 7 = 35, 7 × 5 = 35, 35 ÷ 7 = 5, 35 ÷ 5 = 7."
@@ -309,7 +309,7 @@
    "8 × 7 and 7 × 8 are both 56. True.",
    "So 7 × 7 = 49 is true. 56 ÷ 7 = 7 is false. 8 × 7 = 7 × 8 is true."
   ],
-  "why": "7 × 7 is 49. 56 ÷ 7 is 8, not 7. Swapping the factors keeps 56.",
+  "why": "7 × 7 is 49. 56 ÷ 7 is 8, not 7. Switching the factors keeps 56.",
   "say": [
    "7 × 7 = 49. True.",
    "56 ÷ 7 = 8. False.",
