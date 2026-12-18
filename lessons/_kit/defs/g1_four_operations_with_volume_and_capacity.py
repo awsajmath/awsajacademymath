@@ -79,7 +79,7 @@ L = dict(
              a="4 × 5 L, 10 × 2 L and 15 L + 5 L (30 L − 5 L = 25 L)"),
         dict(stars=3, prompt="Majid uses 15&nbsp;mL of juice and 68&nbsp;mL of water. He drinks 34&nbsp;mL. How much is left?",
              work=frs("15 + 68 = {B} mL", "{B} − 34 = {B} mL"), a="83 mL; 83 − 34 = 49 mL", multistep=True),
-        dict(stars=3, prompt="A barrel has 12&nbsp;L of water. Omar uses 7&nbsp;L. Rain adds 6&nbsp;L. Tiny says: “Now it has 13&nbsp;L.” Circle True or False. Explain.",
+        dict(stars=3, prompt="A barrel has 12&nbsp;L of water. Omar uses 7&nbsp;L. Rain adds 6&nbsp;L. Hamad says: “Now it has 13&nbsp;L.” Circle True or False. Explain.",
              work=TF + frs("12 − 7 = {B} L", "{B} + 6 = {B} L"), a="False. 12 − 7 = 5, 5 + 6 = 11 L."),
     ],
     exit=[
@@ -186,8 +186,8 @@ attach(L, {
         N("In this problem we do 2 steps.", "He makes 15 + 68 = 83 mL. He drinks 34: 83 − 34 = 49 mL.", ["Step 1: 15 + 68 = 83.", "Step 2: 83 − 34 = 49.", "49 mL."],
           "Frame: “First ___. Then ___.”", "Bar model: 15 and 68 make the whole; then take 34.", "Answering 83. Response: “He drinks some. Then what?”",
           tell="“Find the total first. Then take away.”", tools=[BAR(83, [34, "?"])]),
-        N("In this problem we check Tiny.", "12 − 7 = 5 L left. Rain adds 6 L: 5 + 6 = 11 L, not 13.", ["12 − 7 = 5.", "5 + 6 = 11.", "Circle False."],
-          "Frame: “Tiny is wrong. It has ___ L.”", "Bar model: take 7 from 12, then add 6.", "Circling True. Response: “Do each step. Check 12 − 7.”",
+        N("In this problem we check Hamad.", "12 − 7 = 5 L left. Rain adds 6 L: 5 + 6 = 11 L, not 13.", ["12 − 7 = 5.", "5 + 6 = 11.", "Circle False."],
+          "Frame: “Hamad is wrong. It has ___ L.”", "Bar model: take 7 from 12, then add 6.", "Circling True. Response: “Do each step. Check 12 − 7.”",
           tell="“Do 1 step at a time.”", reveals="Checks a 2-step answer.", tools=[{"k": "numberline", "from": 0, "to": 15, "jumps": [[12, 5, "−7"], [5, 11, "+6"]]}]),
     ],
     "exit": [

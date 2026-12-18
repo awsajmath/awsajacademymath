@@ -16,7 +16,7 @@
   "f39444aa7f": "I count the *gaps*, / not the marks. | 100 ÷ 4 = [25]. / Each interval is [25].",
   "401737109f": "Each *interval* is 10. / I count in 10s. | The arrows are at / [30] and [80].",
   "422b97cf08": "The scale *starts* at 100. / Each interval is 10. | 110, 120, 130, 140, [150]. / The arrow is at [150].",
-  "3561bcc061": "I read the *end number*. / 200 ÷ 10 = 20. | It counts in [20]s. / Tiny is [not right].",
+  "d78f99cc37": "I read the *end number*. / 200 ÷ 10 = 20. | It counts in [20]s. / Ebtisam is [not right].",
   "1dd785a840": "I count the *gaps*, / not the marks. | 100 ÷ 2 = [50]. / Each interval is [50].",
   "46dadd0667": "I count the *gaps*, / not the marks. | 100 ÷ 4 = [25]. / 25, 50, [75]. / The arrow is at [75].",
   "f1f2f75431": "I read the *end number*. / I count the gaps. | 200 ÷ 4 = [50]. / 50, 100, [150]. / The arrow is at [150].",
@@ -25,7 +25,7 @@
   "3711ff4472": "I count the *gaps*, / not the marks. / 100 ÷ 5 = 20. | The marks are [20], [40], / [60] and [80].",
   "5fbf50c61f": "I read the *end number*. / 200 ÷ 10 = 20. | 20, 40, 60, 80, 100, [120]. / The arrow is at [120].",
   "423c9cbada": "I count the *gaps*, / not the marks. | 100 ÷ 5 = [20]. / It counts in 20s. / I circle [c].",
-  "07fafee48e": "Same place, / but *different scales*. | A counts in 10s: [50]. / B counts in 20s: [100].",
+  "45f4fa1a3b": "Same place, / but *different scales*. | A counts in 10s: [50]. / B counts in 20s: [100].",
   "0e2d323f15": "I read the *end number*. / I count the gaps. | 200 ÷ 5 = [40]. / 40, 80, [120]. / The arrow is at [120]."
  }
 }

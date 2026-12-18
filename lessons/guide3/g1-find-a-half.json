@@ -25,6 +25,6 @@
   {"n": 23, "say": "Count the parts first.", "ask": "How many equal parts are there?", "look_for": {"right": "B. one half", "mistake": "Circles one whole because some is shaded."}},
   {"n": 24, "say": "Both parts must be the same.", "ask": "What is half of 20?", "look_for": {"right": "10 (10 in each part)", "mistake": "Writes 18, taking away 2."}},
   {"n": 25, "say": "Circle all the shapes that show half.", "ask": "Is half of shape C shaded?", "look_for": {"right": "A and C", "mistake": "Circles B: it has 2 parts, but they are not equal."}},
-  {"n": 26, "say": "Check that the 2 halves make the whole.", "ask": "What is 4 + 4?", "look_for": {"right": "No. 4 + 4 = 8, not 9. 9 cannot be shared into 2 equal groups.", "mistake": "Agrees with Tiny that half of 9 is 4."}},
+  {"n": 26, "say": "Check that the 2 halves make the whole.", "ask": "What is 4 + 4?", "look_for": {"right": "No. 4 + 4 = 8, not 9. 9 cannot be shared into 2 equal groups.", "mistake": "Agrees with Dana that half of 9 is 4."}},
   {"n": 27, "say": "Half of the number is 6.", "ask": "What is 6 + 6?", "look_for": {"right": "12", "mistake": "Writes 3, halving 6."}}
  ]}

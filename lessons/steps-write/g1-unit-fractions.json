@@ -295,20 +295,20 @@
   "answer": "1/4 of the square is shaded."
  },
  "youdo-7": {
-  "goal": "We decide: is Tiny right that 2/3 is a unit fraction?",
+  "goal": "We decide: is Nouf right that 2/3 is a unit fraction?",
   "steps": [
    "Look at 2/3: the top number is 2.",
    "A unit fraction has 1 on top.",
    "2 is not 1.",
-   "So circle No. Tiny is not right: 2/3 is not a unit fraction."
+   "So circle No. Nouf is not right: 2/3 is not a unit fraction."
   ],
   "why": "2/3 has 2 on top, not 1, so it is not a unit fraction.",
   "say": [
    "A unit fraction has 1 on top.",
    "2 thirds has 2 on top.",
-   "Tiny is not right."
+   "Nouf is not right."
   ],
-  "answer": "No, Tiny is not right: 2/3 is not a unit fraction."
+  "answer": "No, Nouf is not right: 2/3 is not a unit fraction."
  },
  "warm-0": {
   "goal": "We find: 7 + 7 = ?",

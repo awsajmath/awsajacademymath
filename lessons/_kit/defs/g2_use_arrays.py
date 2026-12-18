@@ -46,7 +46,7 @@ L = dict(
         stem="There are ___ rows of ___. There are ___ columns of ___. ___ × ___ = ___ and ___ × ___ = ___.",
     ),
     ido=[
-        dict(prompt="Tiny makes an array with 15 counters. Read the rows.", svg=arr(3, 5, r=13, gap=38, lines="rows"),
+        dict(prompt="Khadija makes an array with 15 counters. Read the rows.", svg=arr(3, 5, r=13, gap=38, lines="rows"),
              work=frame(f'5 + 5 + 5 = {BOX}') + frame(f'3 × 5 = {BOX}'), a="3 rows of 5. 5 + 5 + 5 = 15. 3 × 5 = 15",
              notes="DO: Sweep a hand across each row. SAY: 'A row goes across.' ASK: 'How many rows?' (3). 'How many in each row?' (5). Write 5 + 5 + 5 = 15. SAY: '3 rows of 5. 3 × 5 = 15.'"),
         dict(prompt="Now read the columns.", svg=arr(3, 5, r=13, gap=38, lines="cols"),
@@ -64,8 +64,8 @@ L = dict(
         dict(prompt="Draw an array for 2 × 6.", svg=WR(draw_box(300, 170)),
              work=frame(f'2 × 6 = {BOX}'), a="2 rows of 6. 2 × 6 = 12",
              notes="SAY: '2 × 6: 2 rows of 6.' Draw the first row of 6 dots together, then the second row lined up under it. ASK: 'Is every row the same? Are the columns straight?'"),
-        dict(prompt="Tiny says 5 × 5 = 24. What mistake has Tiny made?", svg=arr(5, 5, r=12, gap=32, counts=[5, 5, 5, 5, 4]),
-             work=choices(["The rows are not equal.", "Tiny counted wrong."]) + frame(f'5 × 5 = {BOX}'), a="The rows are not equal (the last row has 4). It is not an array. 5 × 5 = 25",
+        dict(prompt="Badr says 5 × 5 = 24. What mistake has Badr made?", svg=arr(5, 5, r=12, gap=32, counts=[5, 5, 5, 5, 4]),
+             work=choices(["The rows are not equal.", "Badr counted wrong."]) + frame(f'5 × 5 = {BOX}'), a="The rows are not equal (the last row has 4). It is not an array. 5 × 5 = 25",
              notes="ASK: 'Count each row.' (5, 5, 5, 5, 4.) SAY: 'The last row has 4. The rows are not equal, so it is not an array, and it is not 5 × 5.' ASK: 'What is 5 × 5?' (25.)"),
     ],
     youdo=[
@@ -82,7 +82,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Circle the cards that match the array.",
              svg=svg.side_by_side(arr(4, 5, r=16, gap=42, color=GRN), svg.stack(card_row(["5 + 5 + 5 + 5", "4 × 5", "4 × 4"], fs=28, h=58), card_row(["5 × 4", "4 + 4 + 4 + 4 + 4", "25"], fs=28, h=58), gap=16), gap=36),
              work=frame(f'Total = {BOX}'), a="5 + 5 + 5 + 5, 4 × 5, 5 × 4, 4 + 4 + 4 + 4 + 4. The total is 20"),
-        dict(stars=3, prompt="Tiny says 4 × 5 = 14. Circle Tiny's mistake.", svg=arr(4, 5, r=12, gap=32, hollow=True),
+        dict(stars=3, prompt="Asma says 4 × 5 = 14. Circle Asma's mistake.", svg=arr(4, 5, r=12, gap=32, hollow=True),
              work=picks("The middle is empty.", "The rows are equal.") + frame(f'4 × 5 = {BOX}'), a="The middle is empty, so it is not an array. 4 × 5 = 20"),
         dict(stars=3, multistep=True, prompt="Mo has 8 counters. Mo gets 10 more. Find 2 arrays Mo can make with all of them.",
              work="", a="18 counters. 2 × 9, 9 × 2, 3 × 6, 6 × 3 (also 1 × 18, 18 × 1)"),
@@ -112,7 +112,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Build the array in equal rows.</li><li>Count the rows and how many in each.</li><li>Write the repeated addition, then the × fact.</li><li>Read the columns; write the second fact.</li><li>Compare: same total, so 3 × 5 = 5 × 3.</li></ol>
 <h4>Watch for</h4><ul><li><b>Row and column swapped:</b> gesture across and down; chorus.</li><li><b>Miscounting:</b> point and count one row, then one column.</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A reads the rows, partner B reads the columns; swap.</p>
-<h4>Watch for</h4><ul><li><b>Unequal rows (Tiny's 5 × 5 = 24):</b> “Does every row have the same number?”</li><li><b>3 × 4 and 4 × 3 thought different:</b> turn the array; recount.</li></ul>
+<h4>Watch for</h4><ul><li><b>Unequal rows (Badr's 5 × 5 = 24):</b> “Does every row have the same number?”</li><li><b>3 × 4 and 4 × 3 thought different:</b> turn the array; recount.</li></ul>
 <h4>If stuck</h4><p>Use a small 2 × 3 array first, then return.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters on the tables to build each array.</p>
 <h4>Skip if overloaded</h4><p>Protect: read rows, read columns, write both facts, and one non-example. Leave the card match and Mo's 18 until reading one array both ways is secure.</p>""",
@@ -176,7 +176,7 @@ for p, g in zip(L["wedo"], [
         watch="Drawing 6 rows of 2. Response: “The first number is the rows. How many rows?”"),
     _gd(point="An array must have equal rows.", say="“Count each row. Are they all 5?”",
         student="“The rows are not equal. 5 × 5 = 25.”",
-        ell="Pre-teach “mistake”. Frame: “Tiny's mistake is ___.”",
+        ell="Pre-teach “mistake”. Frame: “Badr's mistake is ___.”",
         tier2="Write the count at the end of each row.",
         watch="Agreeing 5 × 5 = 24. Response: “Count each row: 5, 5, 5, 5, 4. Is it 5 rows of 5?”"),
 ]): p["guide"] = g
@@ -219,9 +219,9 @@ for p, g in zip(L["youdo"], [
         watch="Circling 4 × 4 or 25. Response: “How many in each row? Count all: is it 16 or 25?”",
         reveals="Whether the student links repeated addition, both facts and the total."),
     _gd(point="★★★ An array is filled in, not just the outside.", student="“The middle is empty. A full array of 4 × 5 is 20.”",
-        steps="1. Count each row. 2. Is every row full? 3. Say Tiny's mistake. 4. Work out 4 × 5.",
+        steps="1. Count each row. 2. Is every row full? 3. Say Asma's mistake. 4. Work out 4 × 5.",
         tell="“Look at the middle. Is every row full?”",
-        ell="Pre-teach “middle” and “empty”. Frame: “Tiny's mistake is ___.”",
+        ell="Pre-teach “middle” and “empty”. Frame: “Asma's mistake is ___.”",
         tier2="Give counters to fill the gaps, then count all.",
         watch="Agreeing 4 × 5 = 14. Response: “Fill every row and column. How many now?”",
         reveals="Whether the student knows an array is complete equal rows."),
@@ -270,7 +270,7 @@ upgrade(L, {
         ("In this problem we write two multiplications for one array.", "Reading across and down uses the same counters, so 3 × 4 = 4 × 3.", [{"k": "array", "rows": 3, "cols": 4, "showTotal": True}]),
         ("In this problem we try to make 4 equal rows with 14 counters.", "An array needs every row the same, so some numbers of rows do not work.", [{"k": "counters", "n": 14, "rows": 4}]),
         ("In this problem we draw an array for 2 × 6.", "The first number is the rows; lining up the dots makes the columns.", [{"k": "array", "rows": 2, "cols": 6, "showTotal": True}]),
-        ("In this problem we find Tiny's mistake.", "If one row is short, it is not equal groups, so it is not 5 × 5.", [{"k": "array", "rows": 5, "cols": 5, "showTotal": True}]),
+        ("In this problem we find Badr's mistake.", "If one row is short, it is not equal groups, so it is not 5 × 5.", [{"k": "array", "rows": 5, "cols": 5, "showTotal": True}]),
     ],
     "youdo": [
         ("In this problem we read the rows of an array.", None, [{"k": "array", "rows": 4, "cols": 6, "showTotal": True}]),
@@ -279,7 +279,7 @@ upgrade(L, {
         ("In this problem we draw an array for 3 + 3 + 3 + 3 + 3 = 15.", "Each 3 in the addition is one row of the array (CCSS assessment format: an array from a repeated addition).", [{"k": "array", "rows": 5, "cols": 3, "showTotal": True}]),
         ("In this problem we draw an array for 3 × 10.", None, [{"k": "array", "rows": 3, "cols": 10, "showTotal": True}]),
         ("In this problem we circle every card that matches the array.", None, [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}]),
-        ("In this problem we find Tiny's mistake.", None, [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}]),
+        ("In this problem we find Asma's mistake.", None, [{"k": "array", "rows": 4, "cols": 5, "showTotal": True}]),
         ("In this problem we find arrays for 18 counters.", None, [{"k": "counters", "n": 18, "rows": 6}, {"k": "array", "rows": 3, "cols": 6}]),
     ],
     "exit": [
@@ -378,7 +378,7 @@ _add_support(L, {
               _arr(2, 4), _arr(5, 3, False, "Each 3 in the addition is one row."), _arr(3, 10),
               _S(["Build 4 rows of 5 counters.", "Hold each card next to it: does it give 20?", "5 + 5 + 5 + 5, 4 × 5, 5 × 4 and 4 + 4 + 4 + 4 + 4 match."],
                  ["Draw the array. Ring rows, then columns.", "Write the total on each card that matches."], "“More than 1 card matches.”", [AR(4, 5)]),
-              _S(["Build Tiny's shape: 14 counters round the edge.", "Fill the middle: 6 more.", "4 rows of 5 is 20."], ["Draw 4 rows of 5 dots. Shade the empty middle ones."],
+              _S(["Build Asma's shape: 14 counters round the edge.", "Fill the middle: 6 more.", "4 rows of 5 is 20."], ["Draw 4 rows of 5 dots. Shade the empty middle ones."],
                  "“An array is full: every row has 5.”", [AR(4, 5)]),
               _S(["Count out 8 counters, then 10 more: 18.", "Try 2 rows: 9 each. Try 3 rows: 6 each.", "Try 4 rows: not equal."], ["Draw 2 rows of 9 and 3 rows of 6.", "Write 2 × 9 = 18 and 3 × 6 = 18."],
                  "“Use all 18. Every row the same.”", [{"k": "counters", "n": 18, "rows": 6}, AR(2, 9), AR(3, 6)])],

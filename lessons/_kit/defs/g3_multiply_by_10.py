@@ -53,7 +53,7 @@ L = dict(
         dict(prompt="Complete.", svg=strip([10] * 7), work=big(f"7 × 10 = {BOX}"), a="70", calc=False),
         dict(prompt="Draw the counters after × 10. Complete.", svg=pvx(35, 10, after=False), work=big(f"35 × 10 = {BOX}"), a="350", calc=False),
         dict(prompt="Multiply. Use 7 × 6 = 42.", svg=vcol("70", "6", heads="HTO"), work="", a="420 (7 tens × 6 = 42 tens)"),
-        dict(prompt="Tiny says, “45 × 10 = 4,500.” Is Tiny right?", svg="", work=choices(["Yes", "No"]) + big(f"45 × 10 = {BOX}"), a="No. 45 × 10 = 450."),
+        dict(prompt="Dalal says, “45 × 10 = 4,500.” Is Dalal right?", svg="", work=choices(["Yes", "No"]) + big(f"45 × 10 = {BOX}"), a="No. 45 × 10 = 450."),
     ],
     youdo=[
         dict(stars=1, prompt="Complete.", svg="", work=big(f"4 × 10 = {BOX}") + big(f"10 × 6 = {BOX}") + big(f"9 × 10 = {BOX}"), a="40, 60, 90"),
@@ -179,10 +179,10 @@ _NOTES = {
              steps=["Ones: 0 × 6 = 0.", "Tens: 7 × 6 = 42 tens.", "Write 420."],
              ell="Frame: “7 × 6 = 42, so 70 × 6 = ___.”", tier2="Multiplication chart: read down the 6s column to 42.",
              watch="Writing 42. Response: “42 TENS.”", tools=COL(70, 6)),
-        dict(intro="In this problem we check Tiny's answer.", point="× 10 moves each digit 1 place, not 2: 45 × 10 = 450.",
+        dict(intro="In this problem we check Dalal's answer.", point="× 10 moves each digit 1 place, not 2: 45 × 10 = 450.",
              steps=["Put 45 in a chart.", "Move each digit 1 place left.", "Read 450. Circle No."],
-             ell="Frame: “Tiny is wrong. 45 × 10 = ___.”", tier2="Build 45 with counters and swap.",
-             watch="Agreeing with Tiny. Response: “4,500 is 45 × 100. How many places for × 10?”", tools=PV(45)),
+             ell="Frame: “Dalal is wrong. 45 × 10 = ___.”", tier2="Build 45 with counters and swap.",
+             watch="Agreeing with Dalal. Response: “4,500 is 45 × 100. How many places for × 10?”", tools=PV(45)),
     ],
     "youdo": [
         dict(intro="Multiply by 10.", point="A 1-digit number × 10 is that many tens.",

@@ -148,20 +148,20 @@
   "answer": "The missing part is 4/9."
  },
  "wedo-3": {
-  "goal": "We decide: is Tiny right that the shape shows fourths (quarters)?",
+  "goal": "We decide: is Wafa right that the shape shows fourths (quarters)?",
   "steps": [
    "Count the parts: 4.",
    "Fourths must be 4 equal parts.",
    "Check the sizes: the 4 parts are not equal.",
-   "So Tiny is not right. Circle No."
+   "So Wafa is not right. Circle No."
   ],
   "why": "The 4 parts are not the same size, so they are not fourths.",
   "say": [
    "Fourths are 4 equal parts.",
    "These parts are not equal.",
-   "Tiny is not right."
+   "Wafa is not right."
   ],
-  "answer": "No, Tiny is not right: the 4 parts are not equal, so they are not fourths."
+  "answer": "No, Wafa is not right: the 4 parts are not equal, so they are not fourths."
  },
  "youdo-0": {
   "goal": "We find: how many equal parts make 1 whole, and what each part is.",

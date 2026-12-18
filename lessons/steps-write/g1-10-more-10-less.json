@@ -94,9 +94,9 @@
   "answer": "10 less than 29 is 19, and 10 more than 29 is 39."
  },
  "wedo-1": {
-  "goal": "We decide: is Tiny right about 10 more and 10 less than 33?",
+  "goal": "We decide: is Dana right about 10 more and 10 less than 33?",
   "steps": [
-   "Tiny wrote 34 and 32. Those are 1 more and 1 less.",
+   "Dana wrote 34 and 32. Those are 1 more and 1 less.",
    "10 more: go down 1 row from 33.",
    "10 less: go up 1 row from 33.",
    "So circle No. 10 more is 43. 10 less is 23."
@@ -106,7 +106,7 @@
    "Up and down is 10.",
    "10 more is 43.",
    "10 less is 23.",
-   "Tiny is not right."
+   "Dana is not right."
   ],
   "answer": "No. 10 more than 33 is 43, and 10 less than 33 is 23."
  },

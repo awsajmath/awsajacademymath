@@ -301,12 +301,12 @@
   "answer": "The number is 10."
  },
  "youdo-7": {
-  "goal": "We decide: is Tiny right that half of 9 is 4?",
+  "goal": "We decide: is Dana right that half of 9 is 4?",
   "steps": [
    "Halves are 2 equal parts. Add them: 4 + 4 = 8.",
    "8 is not 9, so 4 is not half of 9.",
    "Share 9 onto 2 plates: 4 and 4, with 1 left over.",
-   "So Tiny is not right. Circle No."
+   "So Dana is not right. Circle No."
   ],
   "why": "4 + 4 = 8, not 9, and 9 cannot be shared into 2 equal groups.",
   "say": [
@@ -315,7 +315,7 @@
    "9 has 1 left over.",
    "I circle No."
   ],
-  "answer": "Tiny is not right: 4 + 4 = 8, not 9, and 9 cannot be shared into 2 equal groups."
+  "answer": "Dana is not right: 4 + 4 = 8, not 9, and 9 cannot be shared into 2 equal groups."
  },
  "warm-0": {
   "goal": "We find: 6 + 6 = ?",

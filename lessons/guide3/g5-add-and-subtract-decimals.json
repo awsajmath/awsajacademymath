@@ -157,9 +157,9 @@
   {
    "n": 18,
    "say": "Now try this one on your own.",
-   "ask": "” Is Tiny correct?",
+   "ask": "” Is Nouf correct?",
    "look_for": {
-    "right": "No. Tiny lined up the last digits, not the decimal points. 11.84 − 5.30 = 6.54.",
+    "right": "No. Nouf lined up the last digits, not the decimal points. 11.84 − 5.30 = 6.54.",
     "mistake": "Guesses without looking at the picture."
    }
   },
@@ -168,7 +168,7 @@
    "say": "Check your answers and fix any mistakes.",
    "ask": "What is 4.5 + 2.35?",
    "look_for": {
-    "right": "1: 16.47 · 2: 14.31 · 3: 8.83 · 4: a) 6.85 (4.50 + 2.35) · 5: 22.36 · 6: No. Tiny lined up the last digits, not the decimal points. 11.84 − 5.30 = 6.54.",
+    "right": "1: 16.47 · 2: 14.31 · 3: 8.83 · 4: a) 6.85 (4.50 + 2.35) · 5: 22.36 · 6: No. Nouf lined up the last digits, not the decimal points. 11.84 − 5.30 = 6.54.",
     "mistake": "Writing 2.80 by lining up the right digits."
    }
   },

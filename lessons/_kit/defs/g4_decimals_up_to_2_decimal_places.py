@@ -51,7 +51,7 @@ L = dict(
              work=frs("83 hundredths = 80 hundredths + {B} hundredths", "0.83 = {B} tenths and {B} hundredths"), a="3. 8 tenths and 3 hundredths."),
         dict(prompt="Partition 0.83 another way. Complete.", work=frs("83 hundredths = 70 hundredths + {B} hundredths", "0.83 = 7 tenths and {B} hundredths"),
              a="13. 13 hundredths."),
-        dict(prompt="Tiny says: “7 ones and 2 hundredths is 7.2.” Is Tiny right?", svg=svg.speech("Tiny", "7 ones and 2 hundredths is 7.2", 300),
+        dict(prompt="Asma says: “7 ones and 2 hundredths is 7.2.” Is Asma right?", svg=svg.speech("Asma", "7 ones and 2 hundredths is 7.2", 300),
              work=yes_no() + fr("The number is {B}"), a="No. There are 0 tenths: 7.02."),
         dict(prompt="Which number has 5 in the tenths? Circle it.", work=mc(["53", "5.3", "0.53", "0.35"]), a="c) 0.53"),
     ],
@@ -100,7 +100,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Charts, counters and hundred squares on every desk.</p>
 <h4>Skip if overloaded</h4><p>Protect: read and write numbers from the chart and the number line. Leave the digit cards and Hamad (★★★) until reading is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>0 ones, 5 tenths, 6 hundredths = 0.56: reads a chart into a number.</li><li>The 7 in 3.07 is 0.07: value by column.</li></ul>
-<h4>Show call</h4><p>Show Tiny's “7 ones and 2 hundredths is 7.2.” “True or false? How do you know?” (False: 7.02.)</p>""",
+<h4>Show call</h4><p>Show Asma's “7 ones and 2 hundredths is 7.2.” “True or false? How do you know?” (False: 7.02.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“There are ___ ones, ___ tenths and ___ hundredths. The number is ___.” “The value of the digit ___ in ___ is ___.”</p><h4>Support</h4><p>Ones / Tenths / Hundredths chart, place value counters (1, 0.1, 0.01), hundred squares.</p>""",
 }
@@ -143,9 +143,9 @@ for p, g in zip(L["wedo"], [
         say="“We only have 7 tenths. Where did the other tenth go?”", ell="Frame: “1 tenth is 10 hundredths.”",
         tier2="Exchange a real 0.1 counter for 10 counters of 0.01.", watch="Writing 3. Response: “Check: 7 tenths and 3 hundredths is 0.73, not 0.83.”",
         tools=[DG(83)]),
-    _gd(intro="In this problem we check Tiny's number.", point="7 ones, 0 tenths, 2 hundredths is 7.02. 7.2 has 2 tenths.",
-        say="“Where is the 2 in 7.2?”", student="“Tiny is not right. The number is 7.02.”", ell="Frame: “Tiny is not right because ___.”",
-        tier2="Build 7.2 and 7.02 on 2 charts.", watch="Agreeing with Tiny. Response: “Read the columns: tenths first.”", tools=[PV("7.02")]),
+    _gd(intro="In this problem we check Asma's number.", point="7 ones, 0 tenths, 2 hundredths is 7.02. 7.2 has 2 tenths.",
+        say="“Where is the 2 in 7.2?”", student="“Asma is not right. The number is 7.02.”", ell="Frame: “Asma is not right because ___.”",
+        tier2="Build 7.2 and 7.02 on 2 charts.", watch="Agreeing with Asma. Response: “Read the columns: tenths first.”", tools=[PV("7.02")]),
     _gd(intro="In this problem we find 5 in the tenths.", point="The tenths column is the first one after the point: 0.53.", say="“Find the point. Look one place right.”",
         ell="Read each choice: “fifty-three, five point three ...”.", tier2="Write each number in a chart.",
         watch="Circling 5.3 or 0.35. Response: “Which column is the 5 in? Tenths is first after the point.”", tools=[PV("0.53")]),
@@ -211,7 +211,7 @@ SUP = {
     "wedo": [
         sup([CH, "Show 0.83; move the 8 tenths to one side and the 3 hundredths to the other."], ["Decimal grid: 8 columns (0.8) and 3 squares (0.03)."], "“0.83 is 0.8 and 0.03.”", [PV("0.83"), DG(83)]),
         sup([CH, "Show 0.83; exchange 1 tenth for 10 hundredths: 7 tenths and 13 hundredths."], ["Decimal grid: 7 columns and 13 squares."], "“1 tenth is 10 hundredths, so the value stays 0.83.”", [PV("0.83"), DG(83)]),
-        sup([CH, "Build 7 ones and 2 hundredths; build 7.2 next to it.", "Compare the tenths columns."], ["Draw both charts; write 7.02 and 7.2."], "“7.2 has 2 tenths. Tiny had 0 tenths.”", [PV("7.02"), PV("7.2")]),
+        sup([CH, "Build 7 ones and 2 hundredths; build 7.2 next to it.", "Compare the tenths columns."], ["Draw both charts; write 7.02 and 7.2."], "“7.2 has 2 tenths. Asma had 0 tenths.”", [PV("7.02"), PV("7.2")]),
         sup(["Write each number on a chart.", "Point to the tenths column for each."], ["Draw a chart; ring the tenths digit in each number."], "“Tenths is the first place after the point.”", [PV("5.3"), PV("0.53")]),
     ],
     "youdo": [

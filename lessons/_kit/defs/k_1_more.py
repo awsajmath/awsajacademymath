@@ -50,7 +50,7 @@ L = dict(
     wedo=[
         dict(prompt="Draw 1 more counter.", svg=TEN(7, cell=62, write=True), work=fr("1 more than 7 is {B}."), a="Draw 1 counter. 1 more than 7 is 8."),
         dict(wide=True, prompt="Circle 1 more than 6.", svg=TRK([1, 2, 3, 4, 5, 6, 7, 8]), a="Circle 7."),
-        dict(prompt="Tiny says: “1 more than 5 is 4.” Circle True or False.", svg=TEN(5, cell=56), work=TF, a="False. 1 more than 5 is 6."),
+        dict(prompt="Luay says: “1 more than 5 is 4.” Circle True or False.", svg=TEN(5, cell=56), work=TF, a="False. 1 more than 5 is 6."),
         dict(prompt="Use the track. Write the missing number in the box.", svg=TRK([3, 4, 5, 6], ring=(5,)), work=fr("1 more than {B} is 5."), a="4"),
     ],
     youdo=[
@@ -88,7 +88,7 @@ L["guide"] = guide(
            "Draw 1 more on a ten frame.", "Say it both ways: “8 is 1 more than 7.”"],
     ido_watch=["<b>Counts all from 1:</b> “We know there are 4. Say 4, then 1 more.”", "<b>Hops 2 boxes:</b> “1 more is ONE hop.”"],
     talk="Partner A builds a tower. Partner B adds 1 cube and says “1 more than ___ is ___.” Swap.",
-    wedo_watch=["<b>Says Tiny is right:</b> “Is 4 more or less than 5? 1 more goes up.”", "<b>Missing number: writes 6:</b> “1 more than WHAT is 5?”"],
+    wedo_watch=["<b>Says Luay is right:</b> “Is 4 more or less than 5? 1 more goes up.”", "<b>Missing number: writes 6:</b> “1 more than WHAT is 5?”"],
     stuck="Use real cubes. Build the number, add 1 cube, count on from the number.",
     indep="Check every child's first ★ problem within 2 minutes. Ten frames, counters and a 0 to 10 track on every table. Read each question aloud.",
     skip="Protect: draw 1 more and 1 more on the track. Leave the missing number and the backwards track (★★★) until 1 more is secure.",
@@ -130,8 +130,8 @@ attach(L, {
           "Frame: “1 more than 7 is 8.”", "Real counters on a ten frame.", "Drawing 2 counters. Response: “1 more is one counter.”", tools=[TF_T(7)]),
         N("In this problem we circle 1 more on the track.", "1 more than 6 is the next box: 7.", ["Find 6.", "Hop 1 right.", "Circle 7."],
           "Frame: “1 more than 6 is 7.”", "Slide a counter from 6.", "Circling 6 or 5. Response: “Start at 6. Hop 1 box.”", tools=[NT(1, 8)]),
-        N("In this problem we check Tiny.", "1 more makes the number bigger. 1 more than 5 is 6, not 4.", ["Count 5.", "Add 1: 6.", "Circle False."],
-          "Frame: “Tiny is wrong. 1 more than 5 is 6.”", "Add a real counter to 5.", "Circling True. Response: “4 is 1 LESS than 5.”", tools=[TF_T(5)]),
+        N("In this problem we check Luay.", "1 more makes the number bigger. 1 more than 5 is 6, not 4.", ["Count 5.", "Add 1: 6.", "Circle False."],
+          "Frame: “Luay is wrong. 1 more than 5 is 6.”", "Add a real counter to 5.", "Circling True. Response: “4 is 1 LESS than 5.”", tools=[TF_T(5)]),
         N("In this problem we find the missing number.", "5 is 1 more than 4, so the missing number is 4: the number before 5.",
           ["Find 5.", "Which number comes just before?", "Write 4."], "Frame: “1 more than 4 is 5.”", "Forced choice: “Is it 4 or 6?” Check with counters.",
           "Writing 6. Response: “Check: is 1 more than 6 equal to 5?”", tools=[NT(3, 6)]),
@@ -212,7 +212,7 @@ _SUP = {
         _more(8, track=True),
     ],
     "wedo": [_more(7), _more(6, track=True),
-             dict(concrete=["Put 5 counters on a ten frame.", "Add 1 counter. Count on: 6.", "Is it 4? No. Tiny is wrong."],
+             dict(concrete=["Put 5 counters on a ten frame.", "Add 1 counter. Count on: 6.", "Is it 4? No. Luay is wrong."],
                   visual=["Draw a track 3 to 7. Ring 5.", "Hop 1 right: 6. 4 is to the left: 1 less."],
                   say="“1 more makes the number bigger. 1 more than 5 is 6, not 4.”", tools=[TF_T(5), NT(3, 7, marker=5)]),
              _more(5, back=True)],
@@ -360,7 +360,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='build', prompt='Put 1 more counter.', correct_when='Builds it: Draw 1 counter. 1 more than 7 is 8.', tool={'k': 'tenframe', 'count': 7}),
         dict(mode='tap', card='number', prompt='Point to the right number.', choices=[6, 7, 8], answer=7, correct_when='Points to or taps 7: Circle 7.', tool={'k': 'numbertrack', 'from': 3, 'to': 10, 'hide': [7], 'marker': 6}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 1 more than 5 is 6.', tool={'k': 'tenframe', 'count': 5}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Luay right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): False. 1 more than 5 is 6.', tool={'k': 'tenframe', 'count': 5}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): 4', tool={'k': 'numbertrack', 'from': 1, 'to': 8, 'hide': [5], 'marker': 4}),
     ],
     "youdo": [

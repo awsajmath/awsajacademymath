@@ -355,12 +355,12 @@
   "answer": "700 + 200 is 900."
  },
  "exit-1": {
-  "goal": "We decide: is Tiny right that 30 + 5 = 80?",
+  "goal": "We decide: is Ahmed right that 30 + 5 = 80?",
   "steps": [
    "30 + 5 is 35, not 80.",
    "Is 5 a ten? No. Both numbers must be tens.",
    "3 + 5 = 8, so 3 tens + 5 tens = 8 tens.",
-   "So Tiny is not right. Circle No. 30 + 50 = 80."
+   "So Ahmed is not right. Circle No. 30 + 50 = 80."
   ],
   "why": "5 is ones, not tens. 3 + 5 = 8, so 30 + 50 = 80.",
   "say": [

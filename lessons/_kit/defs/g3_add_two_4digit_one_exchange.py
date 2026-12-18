@@ -41,7 +41,7 @@ L = dict(
              notes="SAY: 'Ones: 1 + 2 = 3. Tens: 5 + 5 = 10 tens. 10 tens is 1 hundred: exchange.' Ring the 10 tens, move 1 hundred counter. 'Hundreds: 1 + 3 + 1 = 5.' 503."),
         dict(prompt="Work out 125 + 346.", svg=colm("125", "346", "+"), work="", a="471 (ones 11: write 1, exchange 1 ten)",
              notes="Choral: 'Ones: 5 + 6 = 11. I have 11 ones, so I do need to make an exchange.' Write 1 in the ones, small 1 under the tens. 'Tens: 2 + 4 + 1 = 7. Hundreds: 1 + 3 = 4.' 471."),
-        dict(prompt="Tiny says 146 + 336 = 4,712. Find the mistake.", svg=colm("146", "336", "+"), work=fr("146 + 336 = {B}"), a="Tiny wrote 12 in the ones. Exchange: write 2, small 1 under the tens. 482",
+        dict(prompt="Nouf says 146 + 336 = 4,712. Find the mistake.", svg=colm("146", "336", "+"), work=fr("146 + 336 = {B}"), a="Nouf wrote 12 in the ones. Exchange: write 2, small 1 under the tens. 482",
              notes="ASK: 'Ones: 6 + 6 = 12. Can 12 stay in the ones column?' (No.) 'Write 2 ones and exchange 10 ones for 1 ten.' Tens 4 + 3 + 1 = 8. 482. SAY: 'A column holds one digit.'"),
     ],
     wedo=[
@@ -93,7 +93,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>column method</b> = line up the digits and add each column</li><li><b>exchange</b> = swap 10 of one place for 1 of the next place</li><li><b>place value</b> = what a digit is worth</li></ul>
 <h4>Teacher words</h4><ul><li>“Which column do we add first?”</li><li>“Can 12 ones stay in the ones column?”</li><li>“Where does the exchanged 1 go?”</li></ul>
 <h4>Routine</h4><p>Line up Th H T O, start with the ones, say the stem for each column, exchange, add the small 1, read the answer back.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>151 + 352 with counters: 10 tens become 1 hundred.</li><li>125 + 346 in columns: an exchange in the ones.</li><li>Tiny's 4,712: 12 written in one column.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>151 + 352 with counters: 10 tens become 1 hundred.</li><li>125 + 346 in columns: an exchange in the ones.</li><li>Nouf's 4,712: 12 written in one column.</li></ol>
 <h4>Watch for</h4><ul><li><b>Writing 11 in a column:</b> “A column holds one digit. Exchange.”</li><li><b>Forgetting the small 1:</b> “Did you add the exchanged ten?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the stem for each column, partner B writes; swap each problem.</p>
 <h4>Watch for</h4><ul><li><b>Exchanging every column:</b> “Only when there are 10 or more.”</li><li><b>Missing digit worked from the left:</b> “Start with the ones.”</li></ul>
@@ -137,10 +137,10 @@ for p, g in zip(L["ido"], [
         point="The small 1 is 1 ten made from 10 ones; it must be added in the tens.", say="“I have 11 ones, so I do need to make an exchange.”",
         student="“I write 1 one and exchange 10 ones for 1 ten.”", ell="Frame: “I have ___ ones, so I ___.”", tier2="Counters beside the columns.",
         watch="Tens 6 (forgot the small 1). Response: “Did you add the exchanged ten?”"),
-    _gd(intro="In this problem we find Tiny's mistake.", steps=["Ones: 6 + 6 = 12.", "Tiny wrote 12 in one column.", "Write 2, exchange 1 ten.", "Work it out: 482."], tools=[C(146, 336)],
+    _gd(intro="In this problem we find Nouf's mistake.", steps=["Ones: 6 + 6 = 12.", "Nouf wrote 12 in one column.", "Write 2, exchange 1 ten.", "Work it out: 482."], tools=[C(146, 336)],
         point="A 4-digit answer from two small 3-digit numbers is a warning: a column holds one digit.", say="“Can 12 stay in the ones column?”",
-        student="“Tiny wrote 12. Tiny needed to exchange.”", ell="Frame: “Tiny wrote ___. Tiny needed to ___.”", tier2="12 ones counters: swap 10 for a ten.",
-        watch="Agreeing with Tiny. Response: “Is 100 + 300 near 4,712?”"),
+        student="“Nouf wrote 12. Nouf needed to exchange.”", ell="Frame: “Nouf wrote ___. Nouf needed to ___.”", tier2="12 ones counters: swap 10 for a ten.",
+        watch="Agreeing with Nouf. Response: “Is 100 + 300 near 4,712?”"),
 ]): p["guide"] = g
 
 for p, g in zip(L["wedo"], [
@@ -237,7 +237,7 @@ done(L, warm=[
     ],
     "ido": [addcol(151, 352), addcol(125, 346),
             S(["Build 146 and 336 with counters.", "Ones: 6 + 6 = 12. Swap 10 ones for 1 ten. 2 ones stay.", "Only 1 digit goes in each column: 482."],
-              ["Draw the column sum.", "Write 2 in the ones. Write a small 1 under the tens.", "Tiny wrote 12 in one column: that gives 4,712."],
+              ["Draw the column sum.", "Write 2 in the ones. Write a small 1 under the tens.", "Nouf wrote 12 in one column: that gives 4,712."],
               "“Only 1 digit in each column. Exchange the ten.”", [COL("+", 146, 336), PV(482)])],
     "wedo": [addcol(245, 326), addcol(563, 281), addcol(351, 263, "m"),
              S(["Build 256 with counters. Build 1 ten and 4 ones next to it.", "Add hundreds 1 at a time until the total is 470."],

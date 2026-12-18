@@ -111,7 +111,7 @@ L = dict(
              work=S("90 = 9 × h", "h = □ ÷ □ = □") + ANS("The helmet costs QR □"), a="h = 90 ÷ 9 = 10. The helmet costs QR 10."),
         dict(stars=2, prompt="Maha read 6 books. Tariq read 42. How many times as many did Tariq read? Use n.",
              work=S("□ = n × □", "n = □"), a="42 = n × 6. n = 42 ÷ 6 = 7. 7 times as many."),
-        dict(stars=3, prompt="Bilal has 32 marbles. Ali has 8. Tiny says: “Bilal has 24 times as many.” Is Tiny right?",
+        dict(stars=3, prompt="Bilal has 32 marbles. Ali has 8. Khawla says: “Bilal has 24 times as many.” Is Khawla right?",
              work=yes_no() + lines(2), a="No. Bilal has 24 more (32 − 8). Bilal has 4 times as many (32 ÷ 8 = 4)."),
         dict(stars=3, prompt="A dog weighs 48 pounds. A cat weighs 6 pounds. How many more? How many times as heavy?",
              work=S("More: □ − □ = □", "Times: □ ÷ □ = □"), a="48 − 6 = 42 pounds more. 48 ÷ 6 = 8 times as heavy."),
@@ -233,10 +233,10 @@ for p, g in zip(L["youdo"], [
         tell="“Put the big number before the =. n is the times.”",
         ell="Frame: “42 is n times as many as 6.”",
         tier2="Give the frame 42 = n × 6.", watch="Writing 6 = n × 42. “Who read more? That number goes first.”"),
-    _gd(point="★★★ Tiny gave the more, not the times: 24 more, 4 times as many.", student="“Tiny is wrong. 32 − 8 = 24 more. 32 ÷ 8 = 4 times.”",
-        steps="1. Check Tiny: 32 − 8 = 24, that is more. 2. Times: 32 ÷ 8 = 4. 3. Circle No and explain.",
-        tell="“Did Tiny subtract or divide? Which one does ‘times’ need?”",
-        ell="Frame: “Tiny is wrong because ___.” Partners say it first.",
+    _gd(point="★★★ Khawla gave the more, not the times: 24 more, 4 times as many.", student="“Khawla is wrong. 32 − 8 = 24 more. 32 ÷ 8 = 4 times.”",
+        steps="1. Check Khawla: 32 − 8 = 24, that is more. 2. Times: 32 ÷ 8 = 4. 3. Circle No and explain.",
+        tell="“Did Khawla subtract or divide? Which one does ‘times’ need?”",
+        ell="Frame: “Khawla is wrong because ___.” Partners say it first.",
         tier2="Draw bars: 8, then copies of 8 to 32.", watch="Agreeing. “Is 32 twenty-four copies of 8?”",
         reveals="Separates additive from multiplicative comparison. Skip if overloaded."),
     _gd(point="★★★ Both questions: 42 pounds more, 8 times as heavy.",
@@ -264,7 +264,7 @@ from defs._yb31 import upgrade, done, big_boxes, Wm, big, mc, tf_line, TF, BAR, 
 
 L["youdo"][3].update(prompt="A shirt costs QR 8. A jacket costs QR 56. How many times as much is the jacket? Circle.",
                      work=mc(["48 times", "7 times", "64 times", "8 times"]), a="b) 7 times (56 ÷ 8 = 7)")
-L["youdo"][6].update(prompt="Bilal has 32 marbles. Ali has 8. Tiny says: “Bilal has 24 times as many.” Is it true or false?",
+L["youdo"][6].update(prompt="Bilal has 32 marbles. Ali has 8. Khawla says: “Bilal has 24 times as many.” Is it true or false?",
                      work=TF + lines(1), a="False. Bilal has 24 more (32 − 8). Bilal has 4 times as many (32 ÷ 8 = 4).")
 L["youdo"][7].update(work=True)
 
@@ -301,8 +301,8 @@ upgrade(L, {
              watch="Circling a) 48 (subtracted). Response: “Times or more? Times: divide.”", tools=[BAR(("Shirt", 8), ("Jacket", 56)), MC(8)]),
         dict(intro="In this problem the helmet costs less.", tools=[BAR(("Helmet", 10), ("Bike", 90))]),
         dict(intro="In this problem we use n for the unknown.", tools=[BAR(("Maha", 6), ("Tariq", 42))]),
-        dict(intro="In this problem we check Tiny's sentence.", point="★★★ 24 is how many more (32 − 8). Times as many is 32 ÷ 8 = 4, so it is false.",
-             steps="1. Times: 32 ÷ 8 = 4. 2. More: 32 − 8 = 24. 3. Tiny mixed them up: circle False.",
+        dict(intro="In this problem we check Khawla's sentence.", point="★★★ 24 is how many more (32 − 8). Times as many is 32 ÷ 8 = 4, so it is false.",
+             steps="1. Times: 32 ÷ 8 = 4. 2. More: 32 − 8 = 24. 3. Khawla mixed them up: circle False.",
              tell="“Is 24 the times or the more?”", ell="Frame: “It is false because Bilal has ___ times as many.”",
              tier2="Cubes: build 8, then copies of 8 to 32.", watch="Circling True. Response: “Count the copies of 8 in 32.”", tools=[BAR(("Ali", 8), ("Bilal", 32))]),
         dict(intro="In this problem we compare a dog and a cat two ways.", tools=[BAR(("Cat", 6), ("Dog", 48))]),
@@ -440,7 +440,7 @@ _sb(L, {
         [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Shirt", "value": 8}, {"label": "Jacket", "value": 56}]}, {"k": "barbuilder", "story": "A shirt costs QR 8. A jacket costs QR 56. How many times as much is the jacket? Circle.", "target": {"mode": "compare", "bars": [{"label": "Shirt", "value": 8}, {"label": "Jacket", "value": 56}]}}, {"k": "multchart", "col": 8}],
         [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Helmet", "value": 10}, {"label": "Bike", "value": 90}]}, {"k": "barbuilder", "story": "A bike costs QR 90. That is 9 times as much as a helmet. How much is the helmet?", "target": {"mode": "compare", "bars": [{"label": "Helmet", "value": 10}, {"label": "Bike", "value": 90}]}}],
         [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Maha", "value": 6}, {"label": "Tariq", "value": 42}]}, {"k": "barbuilder", "story": "Maha read 6 books. Tariq read 42. How many times as many did Tariq read? Use n.", "target": {"mode": "compare", "bars": [{"label": "Maha", "value": 6}, {"label": "Tariq", "value": 42}]}}],
-        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ali", "value": 8}, {"label": "Bilal", "value": 32}]}, {"k": "barbuilder", "story": "Bilal has 32 marbles. Ali has 8. Tiny says: “Bilal has 24 times as many.” Is it true or false?", "target": {"mode": "compare", "bars": [{"label": "Ali", "value": 8}, {"label": "Bilal", "value": 32}]}}],
+        [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Ali", "value": 8}, {"label": "Bilal", "value": 32}]}, {"k": "barbuilder", "story": "Bilal has 32 marbles. Ali has 8. Khawla says: “Bilal has 24 times as many.” Is it true or false?", "target": {"mode": "compare", "bars": [{"label": "Ali", "value": 8}, {"label": "Bilal", "value": 32}]}}],
         [{"k": "barmodel", "mode": "compare", "bars": [{"label": "Cat", "value": 6}, {"label": "Dog", "value": 48}]}, {"k": "barbuilder", "story": "A dog weighs 48 pounds. A cat weighs 6 pounds. How many more? How many times as heavy?", "target": {"mode": "compare", "bars": [{"label": "Cat", "value": 6}, {"label": "Dog", "value": 48}]}}],
     ],
     "exit": [

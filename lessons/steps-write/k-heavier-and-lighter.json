@@ -180,7 +180,7 @@
   "answer": "The two sides are the same."
  },
  "wedo-1": {
-  "goal": "We decide: is Tiny right that the balloon is heavier?",
+  "goal": "We decide: is Majid right that the balloon is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
    "The can side went down.",
@@ -195,7 +195,7 @@
   "answer": "False. The can side went down, so the can is heavier."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that the ball is heavier?",
+  "goal": "We decide: is Majid right that the ball is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
    "The ball is higher. Its side is up.",
@@ -255,7 +255,7 @@
   "answer": "A shows this: the ball side is up."
  },
  "youdo-5": {
-  "goal": "We decide: is Tiny right that the bag is heavier?",
+  "goal": "We decide: is Majid right that the bag is heavier?",
   "steps": [
    "Look at the scale. Down is heavier. Up is lighter.",
    "The can side went down.",

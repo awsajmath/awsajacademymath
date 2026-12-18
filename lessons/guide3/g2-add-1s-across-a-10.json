@@ -21,7 +21,7 @@
   {"n": 19, "say": "Jump to 80 first, then add the rest.", "ask": "What is 73 + 9?", "look_for": {"right": "+7, +2. 82.", "mistake": "Writing +9 on the first jump."}},
   {"n": 20, "say": "8 + 5 crosses a ten, so the tens digit changes.", "ask": "What is 378 + 5?", "look_for": {"right": "b) 383", "mistake": "Circles 3,713: writes 7 tens and 13 ones without making a new ten."}},
   {"n": 21, "say": "Look at the ones to see if the sum goes past the next 10.", "ask": "Which ones cross a 10?", "look_for": {"right": "a), c) and d). 62 + 3 = 65 stays in the same ten.", "mistake": "Circles b) too: does not add the ones to see if they make 10."}},
-  {"n": 22, "say": "Fill the ten first, then look at which digits change.", "ask": "What is 845 + 9?", "look_for": {"right": "850; 854. The hundreds do not change. 845 + 9 = 854.", "mistake": "Agrees with Tiny's 954: thinks crossing a ten changes the hundreds."}},
+  {"n": 22, "say": "Fill the ten first, then look at which digits change.", "ask": "What is 845 + 9?", "look_for": {"right": "850; 854. The hundreds do not change. 845 + 9 = 854.", "mistake": "Agrees with Luay's 954: thinks crossing a ten changes the hundreds."}},
   {"n": 23, "say": "Check each sum with a jump to the next 10.", "ask": "Is 254 + 6 = 250 true or false?", "look_for": {"right": "True. False: 254 + 6 = 260.", "mistake": "Circling True for 254 + 6 = 250."}},
   {"n": 24, "say": "Let's add 385 + 7 and look at each digit.", "ask": "Is Wafa correct?", "look_for": {"right": "No. 385 + 7 = 392. The tens digit changes too.", "mistake": "Agreeing that only the ones digit changes."}}
  ]}

@@ -252,7 +252,7 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "wedo-3": {
-  "goal": "We decide: is Tiny right that 900 g is heavier than 1 kg?",
+  "goal": "We decide: is Luay right that 900 g is heavier than 1 kg?",
   "steps": [
    "1 kg = 1,000 g.",
    "Compare 900 g and 1,000 g.",
@@ -283,9 +283,9 @@
   "note": "The numbers are only in the picture; they are taken from the guide and key."
  },
  "youdo-7": {
-  "goal": "We find: the words that show why Tiny is wrong.",
+  "goal": "We find: the words that show why Eman is wrong.",
   "steps": [
-   "Tiny compares 750 and 50, but the units are not the same.",
+   "Eman compares 750 and 50, but the units are not the same.",
    "1 kg = 1,000 g. Kilograms are heavier than grams.",
    "750 g is less than 1 kg.",
    "50 kg is much more than 1 kg.",

@@ -86,7 +86,7 @@ L = dict(
              a="70 − 60 = 10"),
         dict(wide=True, multistep=False, prompt="Find how much warmer Doha is than London in April.", svg=G(temps(), 4.5), work=DIFF,
              a="30 − 10 = 20 °C"),
-        dict(prompt="Tiny says: “The sunflower is 75 cm at week 4.” Circle Yes or No. Explain why.", svg=G(sunflower()),
+        dict(prompt="Wafa says: “The sunflower is 75 cm at week 4.” Circle Yes or No. Explain why.", svg=G(sunflower()),
              work=f'<p class="frame">{pick("Yes", "No")}</p>' + lines(1), a="No. At week 4 it is 70 cm."),
         dict(wide=True, prompt="Look at the sunflower graph. Circle all that are true.", svg=G(sunflower(w=600, h=320), 4.5),
              work=mc(["It grows every week.", "Week 2 to 3 is the biggest growth.", "It is 90 cm at week 6.", "Week 5 to 6 it grows 5 cm."]),
@@ -137,7 +137,7 @@ L["guide"] = guide(
            "Estimate between 2 points and say why.", "Interpret: highest, lowest, rises, falls; compare 2 lines."],
     ido_watch=["<b>Reads by eye:</b> “Rule the line. Where does it meet the scale?”", "<b>Calls an estimate exact:</b> “Is there a point at 2 and a half? Then it is about.”"],
     talk="Partner A says “At March, the graph reads ___.” Partner B checks with a ruler and says “At January, it reads ___. The difference is ___.” Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “What is each small line worth? Is the point on 75?”", "<b>Reads the wrong line:</b> “Which color is London? Trace it.”",
+    wedo_watch=["<b>Agrees with Wafa:</b> “What is each small line worth? Is the point on 75?”", "<b>Reads the wrong line:</b> “Which color is London? Trace it.”",
                 "<b>Circles only 1:</b> “Circle all. Check every sentence.”"],
     stuck="Give a ruler. Read 1 point only. Then the second. Then subtract.",
     indep="Check every student's first ★ problem within 2 minutes. A ruler for every student. Read each question aloud.",
@@ -180,8 +180,8 @@ attach(L, {
           "Frame: “The difference is 10.”", "Use a ruler.", "Reading 65 for 70. Response: “Each small line is worth 5. Count up in 5s.”", tools=[RU]),
         N("In this problem we compare 2 lines.", "Read April on each line: Doha 30, London 10. 30 − 10 = 20.", ["Find the Doha line.", "Read April.", "Read London at April.", "Subtract."],
           "Frame: “Doha is 20 degrees warmer.”", "Trace each line in its color.", "Reading the wrong line. Response: “Which color is Doha?”", tools=[RU]),
-        N("In this problem we check what Tiny says.", "Each small line is 5 cm. The week 4 point is on 70, not 75.", ["Read week 4.", "It is 70.", "Tiny is not right."],
-          "Frame: “Tiny is not right because ___.”", "Use a ruler.", "Agreeing with Tiny. Response: “Is the point on 75?”", tools=[RU]),
+        N("In this problem we check what Wafa says.", "Each small line is 5 cm. The week 4 point is on 70, not 75.", ["Read week 4.", "It is 70.", "Wafa is not right."],
+          "Frame: “Wafa is not right because ___.”", "Use a ruler.", "Agreeing with Wafa. Response: “Is the point on 75?”", tools=[RU]),
         N("In this problem we check 4 sentences.", "The line always goes up (grows every week); the biggest jump is week 2 to 3 (25 cm); week 5 to 6 is 80 to 85: 5 cm; week 6 is 85, not 90.",
           ["Read 1 sentence.", "Check it on the graph.", "Circle every true one."], "Frame: “a is true because ___.”", "Check each one with a ruler.",
           "Circling only 1. Response: “Circle all that are true.”"),
@@ -298,7 +298,7 @@ _sup(L["ido"][1], [T_HR, {"k": "numberline", "from": 75, "to": 85, "step": 5, "l
 _diff(L["wedo"][0], [T_HR], "minute 1", 70, "minute 0", 60)
 _diff(L["wedo"][1], [T_TMP], "Doha", 30, "London", 10)
 _read(L["wedo"][2], [T_SUN, {"k": "numberline", "from": 60, "to": 80, "step": 5, "labels": "all", "marks": [70, 75]}], "week 4", 70,
-      "4. Compare with Tiny: 70 is not 75.")
+      "4. Compare with Wafa: 70 is not 75.")
 _sup(L["wedo"][3], [T_SUN, {"k": "barchart", "cats": ["wk 1", "wk 2", "wk 3", "wk 4", "wk 5", "wk 6"], "vals": [15, 20, 25, 10, 10, 5], "title": "Growth each week (cm)", "step": 5}],
      ["1. Read each week with a ruler: 0, 15, 35, 60, 70, 80, 85.", "2. Find the growth each week: 15, 20, 25, 10, 10, 5.",
       "3. Check each sentence with these numbers."],

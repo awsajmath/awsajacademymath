@@ -51,9 +51,9 @@ L = dict(
         dict(prompt="Use the partition to work out 14 × 4.", svg=split_tree(14, 10, 4),
              work=eqs("10 × 4 = {B}", "4 × 4 = {B}", "14 × 4 = {B}"), a="40 · 16 · 56",
              notes="SAY: '14 is 10 and 4.' Multiply each part by 4: 40 and 16. ASK: 'How do we join the parts?' (Add: 40 + 16 = 56.)"),
-        dict(prompt="Tiny says 25 × 3 = 615. Is Tiny correct?",
-             svg=svg.speech("Tiny", "25 × 3 = 615", 220), work=yes_no() + eq("25 × 3 = {B}"), a="No. 15 ones must be exchanged: 60 + 15 = 75",
-             notes="ASK: 'What is 5 × 3?' (15.) '20 × 3?' (60.) SAY: 'Tiny wrote 6 and 15 side by side. We add the parts: 60 + 15 = 75.'"),
+        dict(prompt="Dalal says 25 × 3 = 615. Is Dalal correct?",
+             svg=svg.speech("Dalal", "25 × 3 = 615", 220), work=yes_no() + eq("25 × 3 = {B}"), a="No. 15 ones must be exchanged: 60 + 15 = 75",
+             notes="ASK: 'What is 5 × 3?' (15.) '20 × 3?' (60.) SAY: 'Dalal wrote 6 and 15 side by side. We add the parts: 60 + 15 = 75.'"),
     ],
     youdo=[
         dict(stars=1, wide=True, multistep=False, prompt="There are 23 marbles in each jar. There are 5 jars. Find how many marbles.",
@@ -164,11 +164,11 @@ for p, g in zip(L["wedo"], [
         point="4 groups of 14 is 4 groups of 10 and 4 groups of 4, so we multiply each part, then add.", say="“How do we join the parts?”",
         student="“10 × 4 = 40. 4 × 4 = 16. 14 × 4 = 56.”", ell="Frame: “14 is ___ and ___.”", tier2="Build 4 rows of 14.",
         watch="Writing 44 (40 + 4). Response: “Multiply the 4 ones by 4 too.”"),
-    _gd(intro="In this problem we check Tiny's answer.",
-        steps=["5 × 3 = 15.", "20 × 3 = 60.", "Add: 60 + 15 = 75.", "Tiny wrote 6 and 15 side by side. Circle No."],
+    _gd(intro="In this problem we check Dalal's answer.",
+        steps=["5 × 3 = 15.", "20 × 3 = 60.", "Add: 60 + 15 = 75.", "Dalal wrote 6 and 15 side by side. Circle No."],
         tools=[{"k": "pvchart", "digits": 75}], point="The parts are added, not written side by side; 15 ones is 1 ten and 5 ones.", say="“How do we join 60 and 15?”",
-        student="“Tiny is not correct. 25 × 3 = 75.”", ell="Pre-teach “correct”. Frame: “Tiny is not correct because ___.”", tier2="Build 3 rows of 25.",
-        watch="Agreeing with Tiny. Response: “Is 615 close to 3 groups of 25?”"),
+        student="“Dalal is not correct. 25 × 3 = 75.”", ell="Pre-teach “correct”. Frame: “Dalal is not correct because ___.”", tier2="Build 3 rows of 25.",
+        watch="Agreeing with Dalal. Response: “Is 615 close to 3 groups of 25?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(intro="In this problem there are 5 jars of 23 marbles.", steps=["5 × 3 = 15.", "5 × 20 = 100.", "100 + 15 = 115."],
@@ -304,7 +304,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show the answer to 4 × 5 with your number cards.', choices=[10, 20, 30], answer=20, correct_when='Shows 20 (the number cards): 4 × 5 = 20, 4 × 10 = 40, 40 + 20 = 60', tool={'k': 'pvchart', 'digits': 60}),
         dict(mode='hold_up', card='number', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'Show the 1st missing number.', 'choices': [31, 32, 33], 'answer': 32, 'card': 'number'}, {'prompt': '32 × ___ = ....', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}, {'prompt': '32 × 5 = ___.', 'choices': [159, 160, 161], 'answer': 160, 'card': 'number'}], correct_when='Says it (or holds up the number cards): 32 × 5 = 160', tool={'k': 'pvchart', 'digits': 160}),
         dict(mode='hold_up', card='number', prompt='Show the answer to 10 × 4 with your number cards.', choices=[30, 40, 50], answer=40, correct_when='Shows 40 (the number cards): 40 · 16 · 56', tool={'k': 'partwhole', 'whole': 14, 'parts': [10, 4]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 15 ones must be exchanged: 60 + 15 = 75', tool={'k': 'pvchart', 'digits': 75}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dalal correct?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 15 ones must be exchanged: 60 + 15 = 75', tool={'k': 'pvchart', 'digits': 75}),
     ],
     "youdo": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 5 × 3 with your number cards.', choices=[14, 15, 16], answer=15, correct_when='Shows 15 (the number cards): 5 × 3 = 15, 5 × 20 = 100, 100 + 15 = 115 marbles', tool={'k': 'equalgroups', 'groups': 5, 'each': 23, 'total': '?', 'answer': 115}),

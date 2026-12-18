@@ -21,7 +21,7 @@
   {"n": 19, "say": "Cross out 4 hundred flats.", "ask": "What is 726 − 400?", "look_for": {"right": "326", "mistake": "Crossing out rods and getting 686."}},
   {"n": 20, "say": "4 hundreds plus 3 hundreds is 7 hundreds.", "ask": "What is 400 + 300?", "look_for": {"right": "700", "mistake": "Writing 7, not 700."}},
   {"n": 21, "say": "Look at the hundreds digit to find what changed.", "ask": "What is the missing number in 148 + ___ = 648?", "look_for": {"right": "500 · 200", "mistake": "Writes 5: gives the hundreds digit, not the number 500."}},
-  {"n": 22, "say": "7 hundreds take away 7 hundreds leaves 0 hundreds.", "ask": "Is Tiny correct?", "look_for": {"right": "No · 36 (0 hundreds: we do not write the 0 in front)", "mistake": "Agreeing that the answer is 036."}},
+  {"n": 22, "say": "7 hundreds take away 7 hundreds leaves 0 hundreds.", "ask": "Is Amal correct?", "look_for": {"right": "No · 36 (0 hundreds: we do not write the 0 in front)", "mistake": "Agreeing that the answer is 036."}},
   {"n": 23, "say": "Add 400 first, then take away 100.", "ask": "How many cakes are there now?", "look_for": {"right": "695 · 695 − 100 = 595 cakes", "mistake": "Writing 299: adding 4 ones, not 4 hundreds."}},
   {"n": 24, "say": "Use 9 − 5 = 4 to help you with the hundreds.", "ask": "What is 963 − 500?", "look_for": {"right": "463 · hundreds", "mistake": "Writing 913: changing the tens."}}
  ]}

@@ -43,18 +43,18 @@
   {
    "id": "G4_Square_numbers-exit-2",
    "n": 2,
-   "prompt": "Find 6². Tiny says 12. Who is right?",
+   "prompt": "Find 6². Nasser says 12. Who is right?",
    "kind": "text",
    "answer_line": "6² = ___ × ___ = ___",
-   "read_aloud": "Say: \"Find 6². Tiny says 12. Who is right?\"",
+   "read_aloud": "Say: \"Find 6². Nasser says 12. Who is right?\"",
    "ccss": "6.EE.A.1",
    "source_lesson": {
     "title": "Square numbers",
     "url": "lessons/g4-square-numbers/",
     "problem": "Exit 2"
    },
-   "answer": "6 × 6 = 36. Tiny did 6 × 2.",
-   "answer_full": "6 × 6 = 36. Tiny did 6 × 2.",
+   "answer": "6 × 6 = 36. Nasser did 6 × 2.",
+   "answer_full": "6 × 6 = 36. Nasser did 6 × 2.",
    "work": "<p class=\"frame\">6² = <span class=\"box\"></span> × <span class=\"box\"></span> = <span class=\"box\"></span></p>",
    "teacher": {
     "introduce": "In this problem we find 6².",

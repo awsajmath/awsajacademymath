@@ -14004,7 +14004,7 @@
    "old": [
     {
      "k": "barbuilder",
-     "story": "Tiny says: “Multiplying always makes a number bigger.” Circle True or False. Explain.",
+     "story": "Bilal says: “Multiplying always makes a number bigger.” Circle True or False. Explain.",
      "target": {
       "mode": "share",
       "total": 6,
@@ -14031,7 +14031,7 @@
    "new": [
     {
      "k": "barbuilder",
-     "story": "Tiny says: “Multiplying always makes a number bigger.” Circle True or False. Explain.",
+     "story": "Bilal says: “Multiplying always makes a number bigger.” Circle True or False. Explain.",
      "target": {
       "mode": "share",
       "total": 6,
@@ -17598,7 +17598,7 @@
     }
    ],
    "why": [
-    "Check Tiny's pattern: card 5 is the wrong one, like shape E."
+    "Check Laith's pattern: card 5 is the wrong one, like shape E."
    ],
    "ctx": "></div><h5>Teacher words</h5><p>“Say the rule. Find the one that breaks it.”</p></details>"
   },
@@ -18880,7 +18880,7 @@
    "why": [
     "The card says five, not four, so writing 4 is not the task; kept only the 5."
    ],
-   "ctx": "</div><h5>Teacher words</h5><p>“The card says f-i-v-e: five. Tiny is wrong.”</p></details>"
+   "ctx": "</div><h5>Teacher words</h5><p>“The card says f-i-v-e: five. Maha is wrong.”</p></details>"
   },
   {
    "q": "fit-18dec k-recognise-numbers-as-words#18",
@@ -22452,7 +22452,7 @@
     {
      "k": "placescene",
      "scene": "table",
-     "ask": "Tiny says: “The pear is to the right of the ball.” Circle True or False.",
+     "ask": "Reem says: “The pear is to the right of the ball.” Circle True or False.",
      "hide": true
     },
     {
@@ -22720,7 +22720,7 @@
     {
      "k": "placescene",
      "scene": "table",
-     "ask": "Tiny says: “The circle is to the left of the square.” Circle True or False.",
+     "ask": "Tamim says: “The circle is to the left of the square.” Circle True or False.",
      "hide": true
     },
     {
@@ -22866,7 +22866,7 @@
     {
      "k": "placescene",
      "scene": "table",
-     "ask": "Tiny says: “The apple is to the right of the banana.” Circle True or False.",
+     "ask": "Maha says: “The apple is to the right of the banana.” Circle True or False.",
      "hide": true
     }
    ],
@@ -25153,7 +25153,7 @@
     },
     {
      "k": "barbuilder",
-     "story": "Tiny says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Tiny correct? Circle Yes or No. Fix the expression.",
+     "story": "Nouf says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Nouf correct? Circle Yes or No. Fix the expression.",
      "target": {
       "mode": "equal",
       "groups": 3,
@@ -25175,7 +25175,7 @@
     },
     {
      "k": "barbuilder",
-     "story": "Tiny says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Tiny correct? Circle Yes or No. Fix the expression.",
+     "story": "Nouf says (1,250 + 375) + 3 is 3 times as large as 1,250 + 375. Is Nouf correct? Circle Yes or No. Fix the expression.",
      "target": {
       "mode": "equal",
       "groups": 3,
@@ -34697,7 +34697,7 @@
    "why": [
     "The balance has no minus sign, so this set-up breaks."
    ],
-   "ctx": "5><p>“Tiny has the right numbers in the wrong order. The whole comes first.”</p></details>"
+   "ctx": "5><p>“Wafa has the right numbers in the wrong order. The whole comes first.”</p></details>"
   },
   {
    "q": "upgrade-18dec k-subtraction-find-a-part#0",
@@ -34803,7 +34803,7 @@
    "why": [
     "The balance shows 2 − 5 does not work: the whole goes first."
    ],
-   "ctx": "5><p>“Tiny has the right numbers in the wrong order. The whole comes first.”</p></details>"
+   "ctx": "5><p>“Wafa has the right numbers in the wrong order. The whole comes first.”</p></details>"
   }
  ],
  "k-subtraction-take-away-how-many-left": [
@@ -34891,7 +34891,7 @@
    "why": [
     "The balance has no minus sign, so this set-up breaks."
    ],
-   "ctx": "/h5><p>“We start with the whole. Tiny started with 3, so Tiny is not right.”</p></details>"
+   "ctx": "/h5><p>“We start with the whole. Tariq started with 3, so Tariq is not right.”</p></details>"
   },
   {
    "q": "upgrade-18dec k-subtraction-take-away-how-many-left#0",
@@ -34977,7 +34977,7 @@
    "why": [
     "The balance shows 3 − 8 does not work: the whole goes first."
    ],
-   "ctx": "/h5><p>“We start with the whole. Tiny started with 3, so Tiny is not right.”</p></details>"
+   "ctx": "/h5><p>“We start with the whole. Tariq started with 3, so Tariq is not right.”</p></details>"
   }
  ],
  "k-subtraction-take-away-cross-out-how-many-left": [

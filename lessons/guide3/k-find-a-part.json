@@ -11,7 +11,7 @@
   {"n": 9, "say": "The whole is 10 and one part is 6.", "ask": "What is the other part?", "look_for": {"right": "4. 6 + 4 = 10", "mistake": "Writes 16: adds 6 and 10."}},
   {"n": 10, "say": "Let's find the hidden part.", "ask": "What is the hidden part?", "look_for": {"right": "7. 3 + 7 = 10", "mistake": "Writes 13: adds 3 and 10."}},
   {"n": 11, "say": "There are 7 children and 2 wear glasses.", "ask": "What goes in the box?", "look_for": {"right": "5 children. 2 + 5 = 7", "mistake": "Writes 9 (adding 7 and 2)."}},
-  {"n": 12, "say": "Let's find Tiny's number.", "ask": "What is the number?", "look_for": {"right": "2. 2 + 4 = 6", "mistake": "Says 10 (adding 4 and 6)."}},
+  {"n": 12, "say": "Let's find Luay's number.", "ask": "What is the number?", "look_for": {"right": "2. 2 + 4 = 6", "mistake": "Says 10 (adding 4 and 6)."}},
   {"n": 13, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "3 marbles", "mistake": "Guesses without looking at the picture."}},
   {"n": 14, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "2 blue crayons", "mistake": "Guesses without looking at the picture."}},
   {"n": 15, "say": "This time the whole comes first.", "ask": "What is the missing part?", "look_for": {"right": "4. 5 = 4 + 1", "mistake": "Writes 6 (adding 5 and 1)."}},

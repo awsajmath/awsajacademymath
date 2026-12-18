@@ -130,7 +130,7 @@
   "answer": "The glass is nearly empty."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that they cannot both be nearly full?",
+  "goal": "We decide: is Faisal right that they cannot both be nearly full?",
   "steps": [
    "Look at glass A. Its water is close to the top.",
    "Look at glass B. Its water is close to the top too.",
@@ -218,7 +218,7 @@
   "answer": "B is nearly empty."
  },
  "youdo-5": {
-  "goal": "We decide: is Tiny right that the jug has more water?",
+  "goal": "We decide: is Lulwa right that the jug has more water?",
   "steps": [
    "Look inside the jug. It is empty.",
    "Look inside the glass. It has water.",

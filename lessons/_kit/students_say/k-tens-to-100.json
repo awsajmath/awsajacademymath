@@ -23,7 +23,7 @@
   "39332740ba": "A multiple of 10 / has *no extra ones*. | [40], [90] and [100] / are multiples of 10.",
   "44a419b951": "The *tens* and the number / match. | 6 tens is [60]. / 80 is [8] tens.",
   "73409047c4": "Each bag is *10*. / I count in tens. | 10, 20 ... 80. / There are [80] candies.",
-  "53ec481e65": "Count the *tens*, / then the ones. | 8 tens and 1 one / is [81], not 9. / I circle [No].",
+  "a26e4670af": "Count the *tens*, / then the ones. | 8 tens and 1 one / is [81], not 9. / I circle [No].",
   "00a9fefe96": "*10 ones* / make 1 ten. | 1 ten is 10 ones. / It is [true].",
   "07dc9286cc": "Each dart is *10*. / 9 darts is 9 tens. | 10, 20 ... 90. / Rami scores [90]."
  }

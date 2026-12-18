@@ -247,7 +247,7 @@
   "answer": "The order is 4 cm, 6 cm, 9 cm."
  },
  "wedo-1": {
-  "goal": "We decide: is Tiny right that the crayon is longest?",
+  "goal": "We decide: is Dawood right that the crayon is longest?",
   "steps": [
    "We measure from 0.",
    "The crayon starts at 3 and ends at 9.",
@@ -295,9 +295,9 @@
   "answer": "False. 1 m is 100 cm, so 15 cm is shorter."
  },
  "youdo-7": {
-  "goal": "We find: why Tiny is wrong.",
+  "goal": "We find: why Nouf is wrong.",
   "steps": [
-   "Tiny compares 9 and 1, but the units are not the same.",
+   "Nouf compares 9 and 1, but the units are not the same.",
    "1 m = 100 cm.",
    "Compare 9 cm and 100 cm. 9 is less than 100.",
    "So 1 m is longer. 9 cm is less than 100 cm."

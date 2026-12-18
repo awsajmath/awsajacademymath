@@ -58,9 +58,9 @@ L = dict(
         dict(wide=True, prompt="Start at 4/9. Count on 8 ninths.", svg=pic(fnl(9, 2, start=4, jump=8, write_end=True, w=600), E((4, 9), "+", (8, 9), "=", (None, 9), fs=36)),
              work="", a="12/9 (= 1 3/9)",
              notes="Put a finger on 4/9 (the blue dot). Count each jump aloud: '5 ninths, 6 ninths … 12 ninths.' ASK: 'Where is 1 whole?' (9/9). '12/9 is 1 and 3/9.'"),
-        dict(prompt="Tiny says 4/10 + 5/10 = 9/20. Is Tiny correct?", svg=says("Tiny", [(4, 10), "+", (5, 10), "=", (9, 20)], w=300),
-             work=yes_no() + f'<p class="frame">4/10 + 5/10 = {BOX}</p>', a="No. 4/10 + 5/10 = 9/10. Tiny added the denominators.",
-             notes="ASK: 'What size are the parts?' (tenths). 'Do they change when we add?' (No.) SAY: 'Tiny added the denominators. The parts are still tenths: 9/10.'"),
+        dict(prompt="Tariq says 4/10 + 5/10 = 9/20. Is Tariq correct?", svg=says("Tariq", [(4, 10), "+", (5, 10), "=", (9, 20)], w=300),
+             work=yes_no() + f'<p class="frame">4/10 + 5/10 = {BOX}</p>', a="No. 4/10 + 5/10 = 9/10. Tariq added the denominators.",
+             notes="ASK: 'What size are the parts?' (tenths). 'Do they change when we add?' (No.) SAY: 'Tariq added the denominators. The parts are still tenths: 9/10.'"),
     ],
     youdo=[
         dict(stars=1, prompt="Add 1/5 + 2/5.", svg=pic(cbar(5, [1, 2]), E((1, 5), "+", (2, 5), "=", (None, None))), work="", a="3/5"),
@@ -105,7 +105,7 @@ L["guide"] = {
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep fraction strips on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: add two same-denominator fractions within 1 on one model. Leave three-fraction sums past 1 and the ★★★ problems until the rule is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>3/8 + 1/8 = 4/8. Shows: adds numerators, keeps the denominator.</li><li>3/5 + 4/5 = 7/5 = 1 2/5. Shows: adding past 1 and converting to a mixed number.</li></ul>
-<h4>Show call</h4><p>Tiny: “3/9 + 2/9 = 5/18.” “Is Tiny correct? How do you know?” (No: the parts are still ninths, so 5/9.)</p>""",
+<h4>Show call</h4><p>Tariq: “3/9 + 2/9 = 5/18.” “Is Tariq correct? How do you know?” (No: the parts are still ninths, so 5/9.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stem</h4><p>“When the denominators are the same, I add the numerators.”</p><h4>Support</h4><p>Fraction strips and colored pencils for shading.</p>""",
 }
@@ -170,9 +170,9 @@ for p, g in zip(L["wedo"], [
         tier2="Draw each of the 8 jumps as an arc and tally them under the line.",
         watch="Counting marks, not jumps. Response: “Count the hops. The first hop lands on 5/9.”",
         stuck="Use a 0 to 1 line in fifths first."),
-    _gd(intro="In this problem we check Tiny's answer.",
-        point="Spot the error: adding denominators.", student="“Tiny is wrong. The parts are still tenths, so 9/10.”",
-        ell="Pre-teach “correct”. Frame: “Tiny is not correct because ___.”",
+    _gd(intro="In this problem we check Tariq's answer.",
+        point="Spot the error: adding denominators.", student="“Tariq is wrong. The parts are still tenths, so 9/10.”",
+        ell="Pre-teach “correct”. Frame: “Tariq is not correct because ___.”",
         tier2="Shade 4/10 and 5/10 on one tenths strip and count: are there 20 parts?",
         watch="Agreeing because 10 + 10 = 20. Response: “Did the parts get smaller? No, they are still tenths.”",
         reveals="Whether the student sees the denominator as the part size."),

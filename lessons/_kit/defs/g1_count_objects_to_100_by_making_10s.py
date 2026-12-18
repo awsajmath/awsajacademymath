@@ -51,7 +51,7 @@ L = dict(
     wedo=[
         dict(prompt="Count the stars.", svg=loops("star", 4, 5, s=40, gpr=2), work=frs(TO, NUM), a="4 groups of 10 and 5 more. 45."),
         dict(prompt="Count the cubes. Write how many.", svg=cube_rows(48), work=fr(CUBES), a="48"),
-        dict(prompt="Tiny says: “There are 24 straws.” Is Tiny right? Circle Yes or No.", svg=straws(4, 2, h=120), work=yes_no() + fr(LONG[1]),
+        dict(prompt="Luay says: “There are 24 straws.” Is Luay right? Circle Yes or No.", svg=straws(4, 2, h=120), work=yes_no() + fr(LONG[1]),
              a="No. 4 groups of 10 is 40, and 2 more: 42."),
     ],
     youdo=[
@@ -91,12 +91,12 @@ L["guide"] = guide(
            "Circle groups of 10 in a picture, then count.", "We Do 1, partly worked: 4 groups of 10 and 7 more is written; students write 47.", "Rows of 10 cubes: count the full rows in tens, then the part row."],
     ido_watch=["<b>Counts every apple in ones:</b> “Circle 10 first. Then count the groups in tens.”", "<b>Says 3 for 3 bundles:</b> “Each bundle is 10. Count: 10, 20, 30.”"],
     talk="Partner A points to each group and counts in tens. Partner B counts on the ones. Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Count the bundles first. How many groups of 10?”", "<b>Counts the part row as 10:</b> “Is this row full? Count it in ones.”"],
+    wedo_watch=["<b>Agrees with Luay:</b> “Count the bundles first. How many groups of 10?”", "<b>Counts the part row as 10:</b> “Is this row full? Count it in ones.”"],
     stuck="Use real straws and bands. Bundle 10, then count the bundles in tens.",
     indep="Check every student's first ★ problem within 2 minutes. Straws, bands and cubes on the tables.",
     skip="Protect: count groups in tens, then the ones (★). Leave the Explain problem until counting is secure.",
     exits=["54. Shows: counts bundles in tens, then the ones.", "46. Shows: counts rows of 10, then the part row."],
-    show="Tiny's straws: 2 loose, then 4 bundles. “Tiny says 24. Do you agree? Why?” (4 tens and 2 more: 42.)",
+    show="Luay's straws: 2 loose, then 4 bundles. “Luay says 24. Do you agree? Why?” (4 tens and 2 more: 42.)",
     stems="“There are ___ groups of 10 and ___ more.” “The number is ___.” “I count in tens: 10, 20, 30.”",
     support="Straws and bands, cubes in rods of 10, ten frames, a hundred square.",
 )
@@ -133,9 +133,9 @@ attach(L, {
           "Partners count: one the groups, one the ones.", "Point to each loop.", "Writing 9 (4 + 5). Response: “Each loop is 10.”", tools=[BU_T(4, 5)]),
         N("In this problem we count rows of 10 cubes.", "Each full row is 10. 4 rows is 40; the part row has 8: 48.", ["Check: is the row full? 10.", "Count full rows in tens: 10, 20, 30, 40.", "Count the part row: 41 ... 48."],
           "Frame: “There are ___ cubes.”", "Cover the part row with paper first.", "Counting the part row as 10. Response: “Is this row full?”", tools=[BU_T(4, 8)]),
-        N("In this problem we check Tiny.", "Tiny counted the loose straws first as tens. 4 bundles is 40, and 2 more: 42.",
+        N("In this problem we check Luay.", "Luay counted the loose straws first as tens. 4 bundles is 40, and 2 more: 42.",
           ["Count the bundles in tens: 40.", "Count on the 2 loose: 42.", "Circle No."], "Frame: “I disagree because ___.”",
-          "Real straws: 4 bundles and 2 loose.", "Agreeing with Tiny. Response: “Which are the groups of 10?”", tools=[BU_T(4, 2)]),
+          "Real straws: 4 bundles and 2 loose.", "Agreeing with Luay. Response: “Which are the groups of 10?”", tools=[BU_T(4, 2)]),
     ],
     "youdo": [
         N("In this problem we count straws.", "2 bundles is 20; 7 more is 27.", ["10, 20.", "21 ... 27.", "Write 27."], "Frame: “2 groups of 10 and 7 more.”",
@@ -341,7 +341,7 @@ set_nopencil(L, {
     "wedo": [
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='___ groups of 10, ___ in all', correct_when='Says 4, 10, 5 and 45 (or holds up the cards): 4 groups of 10 and 5 more. 45.', tool={'k': 'bundles', 'tens': 4, 'ones': 5}),
         dict(mode='hold_up', card='number', prompt='Show the answer with your number cards.', choices=[47, 48, 49], answer=48, correct_when='Shows 48 (the number cards): 48', tool={'k': 'bundles', 'tens': 4, 'ones': 8}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 4 groups of 10 is 40, and 2 more: 42.', tool={'k': 'bundles', 'tens': 4, 'ones': 2}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Luay right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 4 groups of 10 is 40, and 2 more: 42.', tool={'k': 'bundles', 'tens': 4, 'ones': 2}),
     ],
     "youdo": [
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='___ groups of 10, ___ in all', correct_when='Says 2, 10, 7 and 27 (or holds up the cards): 2 groups of 10 and 7 more. 27.', tool={'k': 'bundles', 'tens': 2, 'ones': 7}),

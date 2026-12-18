@@ -193,7 +193,7 @@
   {
    "n": 22,
    "say": "Compare terms in the same column.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Amal right?",
    "look_for": {
     "right": "No. 9 is 3 times 3, 18 is 3 times 6. Each Add 9 term is 3 times the Add 3 term.",
     "mistake": "Agreeing that each B term is 3 more."

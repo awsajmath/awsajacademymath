@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Find half of 30 and 2/5 of 30.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Rashid right?",
    "look_for": {
     "right": "True. Half of 30 is 15. 2/5 of 30 is 12. 15 > 12.",
     "mistake": "Saying false because 2/5 has bigger numbers."

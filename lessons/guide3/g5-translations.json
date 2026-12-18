@@ -96,7 +96,7 @@
    "say": "Pick one corner of A and find the same corner on B.",
    "ask": "How far does one corner of A move to the same corner of B?",
    "look_for": {
-    "right": "No. Tiny counted the gap. Corresponding vertices: 4 squares right and 4 squares up.",
+    "right": "No. Saad counted the gap. Corresponding vertices: 4 squares right and 4 squares up.",
     "mistake": "Saying Yes: counts the gap between the shapes."
    }
   },

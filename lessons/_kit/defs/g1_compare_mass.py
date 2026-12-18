@@ -73,7 +73,7 @@ L = dict(
              work=choices(["The bottle is heavier.", "The pencil is lighter.", "The pencil is heavier."]), a="The bottle is heavier. The pencil is lighter."),
         dict(stars=3, prompt="The bag balances 7 cubes. The book balances 4 cubes. 1. Circle the heavier. 2. Find how many more cubes.",
              multistep=True, work=True, a="the bag; 3 more cubes (7 − 4 = 3)"),
-        dict(stars=3, prompt="Tiny says: “The ball is heavier. Its side is up.” Circle Yes or No. Explain why.", svg=balance("ball", "book", "right"),
+        dict(stars=3, prompt="Khawla says: “The ball is heavier. Its side is up.” Circle Yes or No. Explain why.", svg=balance("ball", "book", "right"),
              work=choices(["Yes", "No"]) + fr("I know because ___."), a="No: the book side is down, so the book is heavier"),
     ],
     exit=[
@@ -101,7 +101,7 @@ L["guide"] = guide(
     routine="Look at the scale, find the side that is down, say the sentence, circle or write.",
     route=["Hold 2 objects: say heavier and lighter.", "Put them on a real balance: the heavier side goes down.",
            "Level: the 2 sides have the same mass.", "Measure with cubes: add cubes until the scale is level, count them.",
-           "Compare by cubes: more cubes, heavier.", "Tiny’s mistake: a small object can be heavier."],
+           "Compare by cubes: more cubes, heavier.", "Khawla’s mistake: a small object can be heavier."],
     ido_watch=["<b>Says the side that is up is heavier:</b> “Push down on one pan. Which side goes down? The heavy side.”",
                "<b>Counts cubes when the scale is not level:</b> “Is it level? Only level means the same.”"],
     talk="Partner A points to the side that is down, partner B says “The ___ is heavier than the ___.” Swap.",
@@ -171,8 +171,8 @@ attach(L, {
           ["Compare 7 and 4.", "Circle the bag.", "Find the difference: 7 − 4 = 3."], "Frame: “The bag is heavier by 3 cubes.”",
           "Build towers of 7 and 4 on the grid.", "Writing 11 (7 + 4). Response: “How many more? Find the difference.”",
           tell="“Do step 1, then step 2.”", reveals="Compares mass with cubes. Skip if overloaded.", tools=[GR]),
-        N("In this problem we check Tiny’s idea.", "Up means lighter: the ball side is up, so the book is heavier.", ["Find the side that is down: the book.", "So the ball is lighter.", "Circle No."],
-          "Frame: “Tiny is wrong because the book side is down.”", "Use a real balance.", "Circling Yes. Response: “Is up heavier or lighter?”",
+        N("In this problem we check Khawla’s idea.", "Up means lighter: the ball side is up, so the book is heavier.", ["Find the side that is down: the book.", "So the ball is lighter.", "Circle No."],
+          "Frame: “Khawla is wrong because the book side is down.”", "Use a real balance.", "Circling Yes. Response: “Is up heavier or lighter?”",
           tell="“Look at which side is down.”", tools=[SC(["ball"], ["teddy"])]),
     ],
     "exit": [
@@ -263,7 +263,7 @@ _settools(L["youdo"][5], [SCL(["cup"], ["leaf"], "bottle and pencil")])
 _sup(L["youdo"][5], **_bal("bottle", "pencil", SCL(["cup"], ["leaf"], "bottle and pencil")) | dict(ideas="Read each sentence and point to the scale. 2 sentences are true."))
 _settools(L["youdo"][6], [TW(7, 4, "bag", "book"), GR])
 _sup(L["youdo"][6], **_cmp(7, "bag", 4, "book", "heavier") | dict(ideas="How many more: count the cubes above the shorter tower: 3."))
-_sup(L["youdo"][7], **_bal("book", "ball", SC(["ball"], ["teddy"])) | dict(say="“The ball side is up, so the ball is lighter. Tiny is wrong.”"))
+_sup(L["youdo"][7], **_bal("book", "ball", SC(["ball"], ["teddy"])) | dict(say="“The ball side is up, so the ball is lighter. Khawla is wrong.”"))
 _settools(L["exit"][0], [SCL(["ball"], ["apple"], "ball and apple")])
 _sup(L["exit"][0], **_bal("ball", "apple", SCL(["ball"], ["apple"], "ball and apple")))
 _settools(L["exit"][1], [TW(3, 5, "apple", "melon")])
@@ -409,7 +409,7 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to the lighter.', choices=['bag', 'cup'], answer='cup', correct_when='Points to or taps cup: cup', tool={'k': 'scale', 'mode': 'balance', 'left': ['teddy'], 'right': ['cube', 'cube', 'cube', 'cube', 'cube', 'cube']}),
         dict(mode='tap', card='word', prompt='Point to all that are true.', choices=['The bottle is heavier.', 'The pencil is lighter.', 'The pencil is heavier.'], answers=['The bottle is heavier.', 'The pencil is lighter.'], correct_when='Points to The bottle is heavier. The pencil is lighter.'),
         dict(mode='say', prompt='Tell me the answers, then show each number with your cards.', frame='The ___ is heavier. It is ___ more cubes.', correct_when='Says the bag and 3 (or holds up the cards): the bag; 3 more cubes (7 − 4 = 3)', tool={'k': 'scale', 'mode': 'balance', 'left': ['teddy'], 'right': ['cube', 'cube', 'cube', 'cube', 'cube', 'cube', 'cube']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No: the book side is down, so the book is heavier', tool={'k': 'scale', 'mode': 'balance', 'left': ['ball'], 'right': ['teddy']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Khawla right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No: the book side is down, so the book is heavier', tool={'k': 'scale', 'mode': 'balance', 'left': ['ball'], 'right': ['teddy']}),
     ],
     "exit": [
         dict(mode='tap', card='word', prompt='Point to the right one.', choices=['ball', 'apple'], answer='ball', correct_when='Points to or taps ball: ball: its side is down', tool={'k': 'scale', 'mode': 'balance', 'left': ['ball'], 'right': ['apple'], 'label': 'Scale: ball and apple'}),

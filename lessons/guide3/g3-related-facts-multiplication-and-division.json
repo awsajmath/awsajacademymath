@@ -11,7 +11,7 @@
   {"n": 9, "say": "I share 18 tens into 3 equal rows.", "ask": "How many tens are in each row?", "look_for": {"right": "6 tens = 60.", "mistake": "Writes 6: forgets that each counter is a ten."}},
   {"n": 10, "say": "We know 4 × 6 = 24.", "ask": "What is 4 × 60?", "look_for": {"right": "24 tens · 240 · 2,400", "mistake": "Writes 2,400 for 4 × 60: adds two zeros, not one."}},
   {"n": 11, "say": "We know 36 ÷ 4 = 9.", "ask": "What is 360 ÷ 4?", "look_for": {"right": "9 · 90 · 900", "mistake": "Writes 9 for every answer and forgets the unit."}},
-  {"n": 12, "say": "Tiny says 12 ÷ 3 = 4, so 12 ÷ 30 = 40.", "ask": "Is Tiny right?", "look_for": {"right": "No: 120 ÷ 3 = 40, and 12 ÷ 30 is not 40.", "mistake": "Says yes: thinks division can swap like multiplication."}},
+  {"n": 12, "say": "Joud says 12 ÷ 3 = 4, so 12 ÷ 30 = 40.", "ask": "Is Joud right?", "look_for": {"right": "No: 120 ÷ 3 = 40, and 12 ÷ 30 is not 40.", "mistake": "Says yes: thinks division can swap like multiplication."}},
   {"n": 13, "say": "One bus ticket costs QR 30.", "ask": "What fact helps us find 7 × 30?", "look_for": {"right": "QR 210", "mistake": "Writes QR 37: adds 7 and 30."}},
   {"n": 14, "say": "In this problem we use 8 × 7 = 56.", "ask": "What is 8 × 7?", "look_for": {"right": "560. 5,600.", "mistake": "Writes 5,600 for 80 × 7."}},
   {"n": 15, "say": "In this problem we use 21 ÷ 7 = 3.", "ask": "What is 21 ÷ 7?", "look_for": {"right": "3 tens. 30.", "mistake": "Writes 3 for 210 ÷ 7."}},

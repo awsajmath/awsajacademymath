@@ -221,17 +221,17 @@
    "Split 12 into 10 and 2. Both parts get 7.",
    "7 × 10 = 70.",
    "7 × 2 = 14.",
-   "70 + 14 = 84. Tiny's way gives 72. False.",
-   "So Tiny is wrong: 7 × 12 = 70 + 14 = 84."
+   "70 + 14 = 84. Rania's way gives 72. False.",
+   "So Rania is wrong: 7 × 12 = 70 + 14 = 84."
   ],
-  "why": "7 × 12 is 7 tens and 7 twos. Tiny added only 2, not 14.",
+  "why": "7 × 12 is 7 tens and 7 twos. Rania added only 2, not 14.",
   "say": [
    "7 × 10 = 70.",
    "7 × 2 = 14.",
    "70 + 14 = 84.",
-   "Not 72. Tiny is wrong."
+   "Not 72. Rania is wrong."
   ],
-  "answer": "Tiny is wrong: 7 × 12 = 70 + 14 = 84."
+  "answer": "Rania is wrong: 7 × 12 = 70 + 14 = 84."
  },
  "youdo-0": {
   "goal": "We find: 5 × 12 = ?",
@@ -338,7 +338,7 @@
  "youdo-6": {
   "goal": "We find: 13 × 12 = 13 × 10 + 13 × 2 = ?",
   "steps": [
-   "Use Tiny's method: split 12 into 10 and 2.",
+   "Use Luay's method: split 12 into 10 and 2.",
    "13 × 10 = 130.",
    "13 × 2 = 26.",
    "130 + 26 = 156.",

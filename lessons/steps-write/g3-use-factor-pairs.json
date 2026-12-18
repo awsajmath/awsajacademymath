@@ -115,7 +115,7 @@
   "answer": "13 × 3 = 39 and 39 × 2 = 78, so 13 × 6 = 78."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that 18 × 7 = 10 × 8 × 7?",
+  "goal": "We decide: is Bilal right that 18 × 7 = 10 × 8 × 7?",
   "steps": [
    "A factor pair multiplies to make 18.",
    "10 + 8 = 18, but 10 × 8 = 80.",

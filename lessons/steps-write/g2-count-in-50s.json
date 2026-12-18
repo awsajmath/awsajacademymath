@@ -323,12 +323,12 @@
   "answer": "There are 550 dirhams."
  },
  "youdo-9": {
-  "goal": "We decide: is Tiny right? What comes after 950?",
+  "goal": "We decide: is Nasser right? What comes after 950?",
   "steps": [
-   "Tiny says 850, 900, 950, 100.",
+   "Nasser says 850, 900, 950, 100.",
    "Each jump is +50.",
    "50 more than 950 is 1,000.",
-   "100 is less than 950. Tiny is not right.",
+   "100 is less than 950. Nasser is not right.",
    "So circle No. After 950 comes 1,000."
   ],
   "why": "950 and 50 more make 1,000, not 100.",

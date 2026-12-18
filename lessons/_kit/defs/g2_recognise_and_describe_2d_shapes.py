@@ -56,7 +56,7 @@ L = dict(
     wedo=[
         dict(prompt="Count the sides and vertices.", svg=pshape("hex_irr", 110), work=frs("{B} sides", "{B} vertices"), a="6 sides, 6 vertices"),
         dict(prompt="Write the name of the shape.", svg=pshape("quad", 120), work=fr("It is a {B}."), a="quadrilateral (4 straight sides)"),
-        dict(prompt="Tiny says: “Only shape A is a hexagon.” Circle True or False.", svg=shape_row(["hexagon", "hex_irr", "hex_L"], s=70, gap=30),
+        dict(prompt="Esraa says: “Only shape A is a hexagon.” Circle True or False.", svg=shape_row(["hexagon", "hex_irr", "hex_L"], s=70, gap=30),
              work=TF, a="False. A, B and C all have 6 straight sides. They are all hexagons."),
         dict(prompt="Circle all the pentagons.", svg=shape_grid(["pentagon", "hexagon", "pent_house", "quad", "pent_irr", "triangle"], per=6, s=70, cw=190), wide=True,
              work="", a="A, C and E"),
@@ -146,7 +146,7 @@ attach(L, {
         N("In this problem we name a 4-sided shape.", "4 straight sides: a quadrilateral, even when the sides are not equal.",
           ["Count the sides: 4.", "Not a square or rectangle.", "Write quadrilateral."], "Word card: quadrilateral = 4 sides.",
           "Show 3 different quadrilateral cards.", "Writing square. Response: “Are the sides equal? Are there right angles?”", tools=[SH("square", "rectangle")]),
-        N("In this problem we check Tiny's idea.", "All 3 shapes have 6 straight sides, so all are hexagons; the neat one is not the only one.",
+        N("In this problem we check Esraa's idea.", "All 3 shapes have 6 straight sides, so all are hexagons; the neat one is not the only one.",
           ["Count A: 6.", "Count B: 6. Count C: 6.", "Circle False."], "Frame: “B is a hexagon because it has 6 straight sides.”",
           "Tick the sides of each shape.", "Circling True. Response: “Count the sides of B and C.”", tools=[SH("hexagon")]),
         N("In this problem we circle all the pentagons.", "A, C and E each have 5 straight sides; the others have 6, 4 or 3.",

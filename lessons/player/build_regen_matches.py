@@ -380,10 +380,10 @@ def family(t):
 
 
 def reason_for(t, P):
-    """the reasoning type with the same model ("Is Tiny right?" for CPV, "Is it right?" for the strands)"""
+    """the reasoning type with the same model ("Is Saad right?", a named claim, for CPV, "Is it right?" for the strands)"""
     if t in CPV_REASON:
-        # Tiny's problem keeps this problem's own settings (more or less by how much, round to which place ...)
-        return CPV_REASON[t], {k: v for k, v in P.items() if k not in ("tier", "grade", "story", "avoid")}, "Enrichment: reasoning, find Tiny's mistake"
+        # the find-the-mistake problem keeps this problem's own settings (more or less by how much, round to which place ...)
+        return CPV_REASON[t], {k: v for k, v in P.items() if k not in ("tier", "grade", "story", "avoid")}, "Enrichment: reasoning, find the mistake"
     f = family(t)
     if t.startswith("check") or t.startswith("tiny_") or t.startswith("tf_"):
         return None, {}, ""

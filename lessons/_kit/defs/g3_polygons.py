@@ -53,7 +53,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Count the sides. Write the name.", svg=pshape("octagon", 70, ticks=True), work=frs("{B} sides", "It is an {B}."), a="8 sides. octagon."),
-        dict(prompt="Tiny says: “All the sides are equal, so it is regular.” Circle True or False.", svg=pshape("cross", 80, ticks=True), work=TF,
+        dict(prompt="Wafa says: “All the sides are equal, so it is regular.” Circle True or False.", svg=pshape("cross", 80, ticks=True), work=TF,
              a="False. The sides are equal but the angles are not (some point in, some point out)."),
         dict(prompt="Circle all the regular polygons.", svg=shape_grid(["square", "rectangle", [(0.8, 0), (1.6, 1.386), (0, 1.386)], "rhombus", "hexagon", "pent_irr"], per=6, s=70, cw=190, ticks=False),
              wide=True, work="", a="A, C and E (square, equal triangle, regular hexagon)"),
@@ -142,9 +142,9 @@ _NOTES = {
     "wedo": [
         N("In this problem we name an octagon.", "8 straight sides: octagon.", ["Count the sides: 8.", "Write octagon."], "Word card: octagon = 8.",
           "Tick each side.", "Writing hexagon. Response: “Count again.”", tools=[SH("octagon")]),
-        N("In this problem we check Tiny's idea.", "The plus shape has 12 equal sides but its angles are not equal, so it is not regular.",
+        N("In this problem we check Wafa's idea.", "The plus shape has 12 equal sides but its angles are not equal, so it is not regular.",
           ["Sides equal? Yes.", "Angles equal? No: some point in.", "Circle False."], "Frame: “It is irregular because the angles are not equal.”",
-          "Trace the corners: in, out.", "Agreeing with Tiny. Response: " + TB, tools=[SH("square")]),
+          "Trace the corners: in, out.", "Agreeing with Wafa. Response: " + TB, tools=[SH("square")]),
         N("In this problem we circle all the regular polygons.", "Square, equal triangle and regular hexagon pass both tests; rectangle, rhombus and the uneven pentagon fail one.",
           ["Test sides for each.", "Test angles for each.", "Circle A, C and E."], "Read “circle all”.", "Mark equal sides with ticks first.",
           "Circling the rhombus. Response: " + TB, tools=[SH("square", "triangle", "hexagon")]),

@@ -62,7 +62,7 @@ L = dict(
         dict(stars=2, prompt="Circle True or False.", work=tf_rows("1 × 9 = 9", "9 × 6 = 56", "63 ÷ 9 = 7"), a="True; False (54); True"),
         dict(stars=3, prompt="A box holds 9 eggs. Ali has 6 boxes. He uses 10 eggs. How many eggs are left?",
              work=frs("6 × 9 = {B}", "{B} − 10 = {B} eggs"), a="54; 54 − 10 = 44 eggs", multistep=True),
-        dict(stars=3, prompt="Tiny says: “9 × 5 = 50.” Explain why Tiny is wrong. Use 10 × 5.", work=frs("10 × 5 = {B}", "9 × 5 = {B} − 5 = {B}"),
+        dict(stars=3, prompt="Reem says: “9 × 5 = 50.” Explain why Reem is wrong. Use 10 × 5.", work=frs("10 × 5 = {B}", "9 × 5 = {B} − 5 = {B}"),
              a="50; 50 − 5 = 45. 9 × 5 is 1 group of 5 less than 10 × 5, so it is 45, not 50.", multistep=True),
     ],
     exit=[
@@ -151,7 +151,7 @@ _NOTES = {
         N("In this problem we solve a 2-step problem.", "6 × 9 = 54 eggs; 54 − 10 = 44 left.", ["Multiply.", "Subtract."], "Pre-teach “holds”, “left”.",
           "Bar model: 6 parts of 9.", "Stopping at 54. Response: “He uses some.”", tell="“2 steps.”", reveals="Uses × 9 in context. Skip if overloaded.",
           tools=[EQG_T(6, 9)]),
-        N("In this problem we explain Tiny's mistake.", "10 × 5 = 50; 9 × 5 is 1 group of 5 less: 45.", ["10 × 5.", "Take 5."], "Frame: “9 × 5 is ___ because ___.”",
+        N("In this problem we explain Reem's mistake.", "10 × 5 = 50; 9 × 5 is 1 group of 5 less: 45.", ["10 × 5.", "Take 5."], "Frame: “9 × 5 is ___ because ___.”",
           "Counters: 10 groups of 5, remove 1 group.", "Agreeing. Response: “Is 9 groups the same as 10?”", tell="“Use × 10.”",
           reveals="Explains × 10 take 1 group. Skip if overloaded.", tools=[EQG_T(9, 5)]),
     ],

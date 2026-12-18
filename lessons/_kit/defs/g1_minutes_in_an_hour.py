@@ -51,7 +51,7 @@ L = dict(
         dict(prompt="How many minutes in a quarter of an hour?", svg=clock(12, 15, r=110, fives=True), work=MIN, a="15"),
         dict(prompt="How many minutes in three quarters of an hour?", svg=clock(12, 45, r=110, fives=True), work=MIN, a="45"),
         dict(prompt="1 hour and 30 minutes. How many minutes?", svg=min_bar([(60, "60"), (30, "30")]), work=MIN, a="90"),
-        dict(prompt="Tiny says: “There are 100 minutes in an hour.” Circle True or False.", svg=None, work=TF + MIN,
+        dict(prompt="Talal says: “There are 100 minutes in an hour.” Circle True or False.", svg=None, work=TF + MIN,
              a="False. 60 minutes."),
     ],
     youdo=[
@@ -96,7 +96,7 @@ L["guide"] = guide(
     ido_watch=["<b>Says 12 minutes in an hour:</b> “Each number is 5 minutes. Count in 5s.”",
                "<b>Says half an hour is 50 minutes:</b> “Half of 60 is 30. Count to the 6.”"],
     talk="Partner A points to a number on the clock. Partner B counts in 5s to it and says the minutes. Swap.",
-    wedo_watch=["<b>Says three quarters is 34:</b> “Count in 5s to the 9.”", "<b>Agrees with Tiny:</b> “Count round the clock. Where do we stop?”"],
+    wedo_watch=["<b>Says three quarters is 34:</b> “Count in 5s to the 9.”", "<b>Agrees with Talal:</b> “Count round the clock. Where do we stop?”"],
     stuck="Count round a real clock with a finger, 5 at each number. Write the 5s round the outside first.",
     indep="Check every student's first ★ problem within 2 minutes. Clocks and number lines at a station. Read each question aloud.",
     skip="Protect: 60, 30, 15. Leave the missing part and the Amir and Amal problem until the bar model is secure.",
@@ -138,8 +138,8 @@ attach(L, {
           "Frame: “Three quarters of an hour is 45 minutes.”", "Count on the clock.", "Writing 34. Response: “Count in 5s to the 9.”", tools=[CL("12:45")]),
         N("In this problem we add 1 hour and 30 minutes.", "60 + 30 = 90.", ["1 hour = 60.", "Add 30.", "Write 90."], "Frame: “60 and 30 is 90.”",
           "Use ten rods.", "Writing 130. Response: “1 hour is 60.”", tools=[{"k": "bar", "parts": [60, 30]}]),
-        N("In this problem we check Tiny.", "Count round in 5s: 60, not 100.", ["Count in 5s round the clock.", "Circle False.", "Write 60."],
-          "Frame: “False. There are 60 minutes.”", "Count on a real clock.", "Agreeing with Tiny. Response: “Count round the clock.”", tools=[CL("12:00")]),
+        N("In this problem we check Talal.", "Count round in 5s: 60, not 100.", ["Count in 5s round the clock.", "Circle False.", "Write 60."],
+          "Frame: “False. There are 60 minutes.”", "Count on a real clock.", "Agreeing with Talal. Response: “Count round the clock.”", tools=[CL("12:00")]),
     ],
     "youdo": [
         N("In this problem we write the fact.", "1 hour = 60 minutes.", ["Write 60."], "Frame: “1 hour is 60 minutes.”", "Count round a clock.",

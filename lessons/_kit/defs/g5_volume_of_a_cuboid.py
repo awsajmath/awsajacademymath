@@ -46,7 +46,7 @@ L = dict(
     ],
     wedo=[
         dict(prompt="Find the volume.", svg=box(5, 3, 4, s=28), work=LWH(), a="5 × 3 × 4 = 60 cm³"),
-        dict(prompt="Tiny says the volume is 10 + 2 + 3 = 15 cm³. Is Tiny right? Explain.", svg=box(10, 2, 3, s=24), work=yes_no() + lines(1),
+        dict(prompt="Tariq says the volume is 10 + 2 + 3 = 15 cm³. Is Tariq right? Explain.", svg=box(10, 2, 3, s=24), work=yes_no() + lines(1),
              a="No. Volume is cubes: multiply. 10 × 2 × 3 = 60 cm³."),
         dict(wide=True, prompt="Circle all the cuboids with a volume of 24 cm³.", work=choices(["2 × 3 × 4", "6 × 2 × 2", "3 × 3 × 3", "8 × 3 × 1"]),
              a="2 × 3 × 4, 6 × 2 × 2 and 8 × 3 × 1 (3 × 3 × 3 = 27)"),
@@ -93,12 +93,12 @@ L["guide"] = guide(
            "Work backwards: volume ÷ 1 layer = height.", "Word problems with no picture: sketch the box."],
     ido_watch=["<b>Adds the lengths:</b> “Volume is cubes. Is 1 layer 4 + 3 or 4 × 3?”", "<b>Writes cm²:</b> “3 lengths multiplied: cm × cm × cm = cm³.”"],
     talk="Partner A reads the 3 lengths. Partner B says “1 layer is ___. ___ layers. The volume is ___ cm³.” Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Build 1 layer: is it 12 cubes or 20?”", "<b>Circles only one:</b> “Circle all that apply. Check each one.”"],
+    wedo_watch=["<b>Agrees with Tariq:</b> “Build 1 layer: is it 12 cubes or 20?”", "<b>Circles only one:</b> “Circle all that apply. Check each one.”"],
     stuck="Build 1 layer with real cubes, then stack the height.",
     indep="Check every student's first ★ problem within 2 minutes. Cubes and multiplication charts on the tables. Read each question aloud. The ★★★ tank problem has grid paper.",
     skip="Protect: length × width × height with cm³. Leave missing lengths and the ★★★ problems until the formula is secure.",
     exits=["5 × 4 × 6 = 120 cm³: uses the formula with cubed units.", "Classroom 504 m³: a word problem with no picture (CCSS assessment format)."],
-    show="Show Tiny's 10 + 2 + 3 = 15. “Do you agree? How many cubes in 1 layer?” (20 cubes, 3 layers: 60 cm³.)",
+    show="Show Tariq's 10 + 2 + 3 = 15. “Do you agree? How many cubes in 1 layer?” (20 cubes, 3 layers: 60 cm³.)",
     stems="“1 layer is ___ × ___ = ___ cubes.” “There are ___ layers.” “The volume is ___ cm³.” “I multiply because ___.”",
     support="Centimeter cubes, the volume explorer tool, a multiplication chart, a box to measure.",
 )
@@ -134,8 +134,8 @@ attach(L, {
     "wedo": [
         N("In this problem we find the volume together.", "5 × 3 = 15 in 1 layer; 4 layers: 60 cm³.", ["Read the lengths.", "Multiply 2.", "Multiply the third."],
           "Frame: “The volume is ___ cm³.”", "Partner points to each length.", "Adding. Response: “Multiply.”", tools=[V(5, 3, 4)]),
-        N("In this problem we check what Tiny says.", "Tiny added. 1 layer is 10 × 2 = 20 cubes, 3 layers: 60 cm³.", ["1 layer: 10 × 2 = 20.", "3 layers: 60.", "Tiny is not right."],
-          "Frame: “Tiny is not right because ___.”", "Build 1 layer of 20.", "Agreeing with Tiny. Response: “Is 1 layer 12 cubes?”", tools=[V(10, 2, 3)]),
+        N("In this problem we check what Tariq says.", "Tariq added. 1 layer is 10 × 2 = 20 cubes, 3 layers: 60 cm³.", ["1 layer: 10 × 2 = 20.", "3 layers: 60.", "Tariq is not right."],
+          "Frame: “Tariq is not right because ___.”", "Build 1 layer of 20.", "Agreeing with Tariq. Response: “Is 1 layer 12 cubes?”", tools=[V(10, 2, 3)]),
         N("In this problem we circle all that make 24.", "2 × 3 × 4, 6 × 2 × 2 and 8 × 3 × 1 are 24; 3 × 3 × 3 is 27.", ["Work out each one.", "Circle every 24."],
           "Read each card aloud.", "Use a multiplication chart.", "Circling only one. Response: “Circle all that apply.”", tools=[{"k": "volume", "l": 2, "w": 3, "h": 4, "unit": "cubes"}, {"k": "volume", "l": 3, "w": 3, "h": 3, "unit": "cubes"}]),
     ],
@@ -215,7 +215,7 @@ _cards("prereq", [VC(3, 2, 2, extra="Count the cubes you can see and the hidden 
                   _sup(["Make 4 rows of 5 cubes: 20.", "Stack 3 layers: 60."], ["Array 4 by 5, three times."], "“Multiply 2 numbers, then the third.”", [VOLT(4, 5, 3, "cubes")])])
 _cards("ido", [VC(4, 3, 2), VC(6, 4, 8), _sup(["Build 1 layer: 5 by 3 = 15 cubes.", "Add layers of 15 until you have 60: 4 layers.", "The height is 4 m."],
                                              ["Bar of 60 in parts of 15: 4 parts."], "“How many layers of 15 make 60?”", [{"k": "volume", "l": 5, "w": 3, "h": "?", "unit": "m³", "volume": 60}])])
-_cards("wedo", [VC(5, 3, 4), VC(10, 2, 3, extra="Tiny added the lengths. 15 is not enough cubes to build it."),
+_cards("wedo", [VC(5, 3, 4), VC(10, 2, 3, extra="Tariq added the lengths. 15 is not enough cubes to build it."),
                 _sup(["Build each cuboid with 24 cubes if you can: 2 × 3 × 4, 6 × 2 × 2, 8 × 3 × 1.", "3 × 3 × 3 needs 27 cubes."], ["Write each product: 24, 24, 27, 24."],
                      "“Different shapes can have the same volume.”", [VOLT(2, 3, 4, "cubes"), VOLT(6, 2, 2, "cubes")])])
 _cards("youdo", [VC(3, 2, 5), VC(10, 4, 2), VC(6, 5, 2), VC(7, 5, 3, "m³"),

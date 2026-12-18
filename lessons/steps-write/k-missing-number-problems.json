@@ -186,21 +186,21 @@
   "answer": "It is false. The missing number is 4."
  },
  "wedo-3": {
-  "goal": "We find: Tiny's number. Tiny adds 3 and gets 8.",
+  "goal": "We find: Esraa's number. Esraa adds 3 and gets 8.",
   "steps": [
-   "Tiny adds 3 and gets 8.",
+   "Esraa adds 3 and gets 8.",
    "The whole is 8. One part is 3.",
    "Count on from 3 to 8: 4, 5, 6, 7, 8.",
    "That is 5.",
-   "So Tiny's number is 5. 5 + 3 = 8."
+   "So Esraa's number is 5. 5 + 3 = 8."
   ],
   "why": "5 + 3 = 8.",
   "say": [
    "8 is the whole.",
    "3 is a part.",
-   "Tiny's number is 5."
+   "Esraa's number is 5."
   ],
-  "answer": "Tiny's number is 5."
+  "answer": "Esraa's number is 5."
  },
  "youdo-0": {
   "goal": "We find: 3 + ? = 5",

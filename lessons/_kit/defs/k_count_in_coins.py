@@ -71,7 +71,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Count in 5s. Find the total.", svg=row_track(4, 5), work=DH, a="5, 10, 15, 20. 20 dirhams."),
         dict(stars=2, wide=True, prompt="Which is more? Circle.", svg=kcoins([10, 10], [5, 5, 5]), work=choices(["20 dirhams", "15 dirhams"]),
              a="20 dirhams (two 10 dh coins)"),
-        dict(stars=3, wide=True, prompt="Tiny says: “There are 6 coins, so there are 6 dirhams.” Is Tiny right?", svg=kcoins(5, 5, 5, 5, 5, 5),
+        dict(stars=3, wide=True, prompt="Fatima says: “There are 6 coins, so there are 6 dirhams.” Is Fatima right?", svg=kcoins(5, 5, 5, 5, 5, 5),
              work=yes_no() + DH, a="No. Each coin is 5 dirhams: 5, 10, 15, 20, 25, 30. 30 dirhams."),
     ],
     exit=[
@@ -97,7 +97,7 @@ L["guide"] = {
     "We Do": """<h4>Partner talk</h4><p>A touches each coin, B says the count. Swap.</p>
 <h4>Watch for</h4><ul><li><b>More coins = more money:</b> “Find each total first, then compare.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Read each question aloud. Paper coins and a 1 to 50 track on the tables.</p>
-<h4>Skip if overloaded</h4><p>Protect: one kind of coin, counted to a total. Leave Tiny (★★★) for later.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: one kind of coin, counted to a total. Leave Fatima (★★★) for later.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Five 10 dh coins: 50 dirhams.</li><li>Two 5 dh coins (10 dirhams) is more than four 1 dh coins (4 dirhams).</li></ul>
 <h4>Show call</h4><p>Show four 5 dh coins. “Mo says 4 dirhams. True or false?” (False: 20 dirhams.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -142,8 +142,8 @@ for p, g in zip(L["youdo"], [
         tell="“Count the money in each group first.”", ell="Frame: “___ dirhams is more.”", tier2="Count each group on a track.",
         watch="Circling 15 (3 coins is more coins). Response: “Count the dirhams, not the coins.”", tools=[M([10, 10, 5, 5, 5])]),
     _gd(point="★★★ 6 coins of 5 dh is 30 dirhams, not 6.", steps=["Read the coin: 5 dh.", "Count in 5s: 30.", "Circle No.", "Write 30."],
-        tell="“Is each coin 1 dirham?”", ell="Frame: “Tiny is not right because ___.”", tier2="Count in 5s on the hundred square.",
-        watch="Agreeing with Tiny. Response: “Read the coin. Count in 5s.”", reveals="Knows the value, not the number of coins, gives the total. Skip if overloaded.", tools=[M([5] * 6)]),
+        tell="“Is each coin 1 dirham?”", ell="Frame: “Fatima is not right because ___.”", tier2="Count in 5s on the hundred square.",
+        watch="Agreeing with Fatima. Response: “Read the coin. Count in 5s.”", reveals="Knows the value, not the number of coins, gives the total. Skip if overloaded.", tools=[M([5] * 6)]),
 ]): p["guide"] = g
 for p, g in zip(L["exit"], [
     _gd(point="Five 10 dh coins: each is 10 dirhams, so 10, 20, 30, 40, 50: 50 dirhams.", reveals="Counts in 10s to a total.", ell="Read it aloud.", tier2="Allow paper coins.", watch="Writing 5. Note it.", tools=[M([10] * 5)]),
@@ -154,7 +154,7 @@ add_intros(L,
     ido=["In this problem we count 5 dh coins in 5s.", "In this problem we count 1 dh coins in 1s."],
     wedo=["In this problem we count 10 dh coins in 10s.", "In this problem we find which is more money.", "In this problem we pay 20 dirhams with 10 dh coins."],
     youdo=["In this problem we count 1 dh coins.", "In this problem we count 10 dh coins.", "In this problem we count 5 dh coins.",
-           "In this problem we find which is more money.", "In this problem we check Tiny's idea."],
+           "In this problem we find which is more money.", "In this problem we check Fatima's idea."],
     exit=["In this problem we count 10 dh coins.", "In this problem we find which is more money."])
 L["ido"].pop(1)  # 1 dh coins in 1s: You Do 1; K cap 4 pages
 
@@ -217,7 +217,7 @@ add_support(L, {
         S(["Count the 10 dh coins: 10, 20.", "Count the 5 dh coins: 5, 10, 15.", "Make cube towers of 20 and 15: 20 is taller."],
           ["Write 10, 20 under the 10 dh coins.", "Write 5, 10, 15 under the 5 dh coins.", "Circle 20 dirhams."], "“Count the dirhams, not the coins.”",
           [M([10, 10, 5, 5, 5]), {"k": "compare", "a": 20, "b": 15}]),
-        S(["Put 6 paper 5 dh coins in a row.", "Count in 5s: 5, 10, 15, 20, 25, 30.", "30 dirhams, not 6: Tiny is not right."],
+        S(["Put 6 paper 5 dh coins in a row.", "Count in 5s: 5, 10, 15, 20, 25, 30.", "30 dirhams, not 6: Fatima is not right."],
           ["Draw 6 circles with 5 in each.", "Write 5, 10 ... 30 under them.", "Circle No. Write 30."], "“The value of each coin tells us how to count.”",
           [M([5] * 6), HS([5, 10, 15, 20, 25, 30])]),
     ],
@@ -350,7 +350,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Hold up the number card for the total.', choices=[20, 30, 40], answer=30, correct_when='Shows the 30 card: 10, 20, 30. 30 dirhams.', tool={'k': 'coins', 'coins': [10, 10, 10]}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for the total.', choices=[15, 20, 25], answer=20, correct_when='Shows the 20 card: 5, 10, 15, 20. 20 dirhams.', tool={'k': 'coins', 'coins': [5, 5, 5, 5]}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[19, 20, 21], answer=20, correct_when='Shows the 20 card: 20 dirhams (two 10 dh coins)', tool={'k': 'coins', 'coins': [10, 10, 5, 5, 5]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. Each coin is 5 dirhams: 5, 10, 15, 20, 25, 30. 30 dirhams.', tool={'k': 'coins', 'coins': [5, 5, 5, 5, 5, 5]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Fatima right?', choices=['yes', 'no'], answer='no', correct_when='Shows no (card or thumb down): No. Each coin is 5 dirhams: 5, 10, 15, 20, 25, 30. 30 dirhams.', tool={'k': 'coins', 'coins': [5, 5, 5, 5, 5, 5]}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Hold up the number card for the total.', choices=[49, 50, 51], answer=50, correct_when='Shows the 50 card: 50 dirhams', tool={'k': 'coins', 'coins': [10, 10, 10, 10, 10]}),

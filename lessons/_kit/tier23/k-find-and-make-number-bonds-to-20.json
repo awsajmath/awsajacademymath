@@ -13,7 +13,7 @@
   "68f558aa4b": "Give the fact: 3 + 7 = 10 is written. Student finds 13 + ? = 20.",
   "1827f617f7": "Prerequisite first: 5 + ? = 10. Then 15 + ? = 20.",
   "6def339b50": "Give the fact: 8 + 2 = 10 is written. Student finds 18 + ? = 20.",
-  "7992dc3804": "Prerequisite first: 4 + 6 = 10, so 14 + 6 = 20. Then ask, is 14 + 16 = 20?",
+  "09cf1fabaa": "Prerequisite first: 4 + 6 = 10, so 14 + 6 = 20. Then ask, is 14 + 16 = 20?",
   "167a2f440e": "Pattern first: say 20 + 0, 19 + 1, 18 + 2. Ask, what changed? Then 17 + ?",
   "9be92c1bb0": "Prerequisite first: 2 + 8 = 10. Then 12 + 8.",
   "e5b508240e": "Give the first step: 5 + 5 = 10 is written. Student adds a ten: 5 + 15.",

@@ -9,7 +9,7 @@
   {"n": 7, "say": "Multiply the ones, then the tens, then the hundreds, and exchange.", "ask": "When do we exchange?", "look_for": {"right": "When a place has 10 or more.", "mistake": "Writes 862 for 243 × 4: forgets to add the exchanged ten and hundred."}},
   {"n": 8, "say": "I make 4 groups of 243 with counters.", "ask": "What do 4 groups of 243 make?", "look_for": {"right": "972", "mistake": "Writes 81612: puts each product side by side."}},
   {"n": 9, "say": "3 ones, then 15 tens: I exchange 1 hundred.", "ask": "How many hundreds in all?", "look_for": {"right": "753 (6 + 1 = 7 hundreds)", "mistake": "Writes 653: forgets to add the exchanged hundred."}},
-  {"n": 10, "say": "Tiny says 150 × 3 = 45.", "ask": "Is Tiny correct?", "look_for": {"right": "No: 15 tens = 1 hundred and 5 tens, so 450.", "mistake": "Says yes: does not see 150 × 3 must be more than 300."}},
+  {"n": 10, "say": "Saad says 150 × 3 = 45.", "ask": "Is Saad correct?", "look_for": {"right": "No: 15 tens = 1 hundred and 5 tens, so 450.", "mistake": "Says yes: does not see 150 × 3 must be more than 300."}},
   {"n": 11, "say": "Let's make 3 groups of 213 with counters.", "ask": "Do we need to exchange?", "look_for": {"right": "639 (no exchange)", "mistake": "Writes 619: forgets to multiply the 1 ten by 3."}},
   {"n": 12, "say": "6 × 4 = 24, so we write 4 and exchange 2 tens.", "ask": "How many tens in all?", "look_for": {"right": "864 (4 + 2 = 6 tens)", "mistake": "Writes 8,424: puts 24 in the ones place and does not exchange."}},
   {"n": 13, "say": "Moe says 152 × 5 = 550.", "ask": "Is Moe correct?", "look_for": {"right": "No: Moe did not add the exchanges, so 152 × 5 = 760.", "mistake": "Says yes: does not check the small exchanged digits."}},
@@ -21,7 +21,7 @@
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What is 200 × 3?", "look_for": {"right": "1: 856 · 2: Estimate 600; 198 × 3 = 594", "mistake": "Writes 846 for 214 × 4: drops the exchanged ten."}},
   {"n": 20, "say": "Multiply every place by 4.", "ask": "What is 100 × 4?", "look_for": {"right": "488", "mistake": "Writes 128: multiplies only the ones."}},
   {"n": 21, "say": "6 × 5 = 30, so write 0 and exchange 3 tens.", "ask": "How many tens in all?", "look_for": {"right": "530", "mistake": "Writes 500: loses the 3 exchanged tens."}},
-  {"n": 22, "say": "Tiny says 301 × 3 = 933.", "ask": "What is 0 tens × 3?", "look_for": {"right": "No: 0 tens × 3 = 0 tens, so 903.", "mistake": "Says yes: thinks 0 × 3 = 3."}},
+  {"n": 22, "say": "Amal says 301 × 3 = 933.", "ask": "What is 0 tens × 3?", "look_for": {"right": "No: 0 tens × 3 = 0 tens, so 903.", "mistake": "Says yes: thinks 0 × 3 = 3."}},
   {"n": 23, "say": "Rashid says 245 × 5 is greater than 1,000, and Talal says it ends in 5.", "ask": "Who is correct?", "look_for": {"right": "Both: 245 × 5 = 1,225.", "mistake": "Circles only one name: does not check both."}},
   {"n": 24, "say": "7 grades each have 112 students.", "ask": "What is 112 × 7?", "look_for": {"right": "784 students", "mistake": "Writes 119: adds 112 + 7."}}
  ]}

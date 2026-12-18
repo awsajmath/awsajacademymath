@@ -171,12 +171,12 @@
   "answer": "Shapes A, C and D are split into 4 equal parts."
  },
  "wedo-3": {
-  "goal": "We decide: is Tiny right that the denominator is 3?",
+  "goal": "We decide: is Wafa right that the denominator is 3?",
   "steps": [
    "Count the parts: 3.",
    "Check the size of each part.",
    "The parts are not the same size. They are not equal.",
-   "A fraction needs equal parts. Tiny is not right.",
+   "A fraction needs equal parts. Wafa is not right.",
    "So circle No, and write: The parts are not equal."
   ],
   "why": "The 3 parts are not the same size, so they are not thirds and the denominator cannot be 3.",
@@ -281,12 +281,12 @@
   "answer": "The square is split into halves."
  },
  "youdo-6": {
-  "goal": "We decide: is Tiny right that 1/3 is shaded?",
+  "goal": "We decide: is Wafa right that 1/3 is shaded?",
   "steps": [
    "Count every small triangle, the middle one too: 4.",
    "Check: the 4 triangles are the same size.",
    "4 equal parts, so the denominator (bottom number) is 4.",
-   "1 part is shaded: 1/4, not 1/3. Tiny is not right.",
+   "1 part is shaded: 1/4, not 1/3. Wafa is not right.",
    "So circle No, and write 4: there are 4 equal parts."
   ],
   "why": "The triangle is split into 4 equal triangles with 1 shaded, so 1/4 is shaded, not 1/3.",

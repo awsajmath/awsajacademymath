@@ -79,7 +79,7 @@
   "answer": "1/4 = 25%."
  },
  "wedo-1": {
-  "goal": "We decide: is Tiny right that 3 tenths is 3%?",
+  "goal": "We decide: is Faisal right that 3 tenths is 3%?",
   "steps": [
    "3/10: make the denominator 100. 10 × 10 = 100.",
    "3 tenths is 3 columns of 10 squares.",

@@ -22,7 +22,7 @@
   {"n": 20, "say": "Let's find the 5th ball.", "ask": "Which ball is 5th?", "look_for": {"right": "the 5th ball from the front", "mistake": "Circles the 6th ball, the last one."}},
   {"n": 21, "say": "The front is on the right.", "ask": "What position is the green cube?", "look_for": {"right": "c) 4th", "mistake": "Circles 2nd (counts from the left)."}},
   {"n": 22, "say": "Let's draw shapes in order.", "ask": "Which shape goes 1st?", "look_for": {"right": "circle, square, triangle from the front", "mistake": "Draws the triangle 1st: starts at the wrong end."}},
-  {"n": 23, "say": "Let's check what Tiny says about 3rd.", "ask": "Is Tiny right?", "look_for": {"right": "False. 3rd is 1 cube: the one in place 3.", "mistake": "Says True: colors 3 cubes for 3rd."}},
+  {"n": 23, "say": "Let's check what Dalal says about 3rd.", "ask": "Is Dalal right?", "look_for": {"right": "False. 3rd is 1 cube: the one in place 3.", "mistake": "Says True: colors 3 cubes for 3rd."}},
   {"n": 24, "say": "Let's color the 5th star.", "ask": "Is it the last one?", "look_for": {"right": "the 5th star; Yes, it is last", "mistake": "Colors all 5 stars, not the 5th one."}},
   {"n": 25, "say": "Let's take the red cube away.", "ask": "What position is the yellow cube now?", "look_for": {"right": "b) 2nd", "mistake": "Circles 3rd: forgets the red cube is gone."}}
  ]}

@@ -64,7 +64,7 @@ L = dict(
         dict(stars=2, prompt="Complete. Use the bar.", svg=vstack(SB(6, [1, 2]), xeq(["1", "=", (1, 6), "+", (2, 6), "+", (None, None)], fs=28, write=True), gap=14), work="", a="3/6"),
         dict(stars=3, prompt="A class has 28 children. 12/28 drink milk. 9/28 drink water. The rest drink juice. What fraction drink juice?",
              svg="", work=True, multistep=True, a="7/28 (12 + 9 = 21, and 21 + 7 = 28)"),
-        dict(stars=3, prompt="Tiny says 3/8 + 3/8 = 1. True or false? Explain why.", svg=vstack(SB(8, [3]), xeq([(3, 8), "+", (None, None), "=", "1"], fs=36, write=True), gap=14), work=TF, a="False. 3/8 + 5/8 = 1 (3 + 5 = 8)."),
+        dict(stars=3, prompt="Rania says 3/8 + 3/8 = 1. True or false? Explain why.", svg=vstack(SB(8, [3]), xeq([(3, 8), "+", (None, None), "=", "1"], fs=36, write=True), gap=14), work=TF, a="False. 3/8 + 5/8 = 1 (3 + 5 = 8)."),
     ],
     exit=[
         dict(wide=True, prompt="Complete.", svg=xeq([(5, 9), "+", (None, None), "=", "1"], fs=44, write=True), work="", a="4/9"),
@@ -192,7 +192,7 @@ for p, g in zip(L["youdo"], [
         tell="“Use the grid paper. Do 2 steps: add, then find what is left.”",
         ell="Pre-teach milk, water, juice with pictures. Frame: “___ drink juice.”", tier2="A bar of 28 squares on the grid: color 12, then 9.",
         watch="Writing 21/28 (stops after step 1). Response: “21 drink milk or water. How many drink juice?”", reveals="A multi-step problem. Skip if overloaded."),
-    _gd(intro="In this problem we check Tiny's sum.", tools=[FBT(8, 3)], point="3 + 3 = 6, not 8: Tiny needs 5 eighths.",
+    _gd(intro="In this problem we check Rania's sum.", tools=[FBT(8, 3)], point="3 + 3 = 6, not 8: Rania needs 5 eighths.",
         steps="1. 3 + 3 = 6 eighths. 2. 1 whole is 8 eighths. 3. Circle False. 4. Write 5 over 8.", tell="“How many eighths make 1 whole?”",
         ell="Frame: “False. 3/8 + 5/8 = 1.”", tier2="Shade 3 eighths, then count the rest.", watch="Circling True. Response: “Shade 3 eighths twice. Is the bar full?”",
         reveals="Knows the parts must add to the denominator. Skip if overloaded."),

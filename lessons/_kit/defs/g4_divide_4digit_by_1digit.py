@@ -58,8 +58,8 @@ L = dict(
              notes="ASK: 'How many 3s in 1 ten?' (0.) 'What do we write?' (0, then exchange.) 18 ÷ 3 = 6. Answer 2,106."),
         dict(prompt="7,254 ÷ 6", svg=bus("7254", 6), a="7 ÷ 6 = 1 r 1, 12 ÷ 6 = 2, 5 ÷ 6 = 0 r 5, 54 ÷ 6 = 9. 7,254 ÷ 6 = 1,209",
              notes="Say DMSB together. ASK: 'After 12 ÷ 6, is anything left?' (No.) '5 ÷ 6?' (0 r 5.) 54 ÷ 6 = 9. Answer 1,209."),
-        dict(prompt="Tiny says you cannot work out 3,150 ÷ 7 because 3 is less than 7. Is Tiny right?",
-             svg=row(says_t("Tiny", "3 is less than 7, so I can't do it.", w=420, fs=22), bus("3150", 7), gap=30),
+        dict(prompt="Amal says you cannot work out 3,150 ÷ 7 because 3 is less than 7. Is Amal right?",
+             svg=row(says_t("Amal", "3 is less than 7, so I can't do it.", w=420, fs=22), bus("3150", 7), gap=30),
              work=yes_no() + f'<p class="frame">3,150 ÷ 7 = {BOX}</p>', a="No. 3 ÷ 7 = 0 r 3, exchange: 31 ÷ 7 = 4 r 3, 35 ÷ 7 = 5, 0 ÷ 7 = 0. 3,150 ÷ 7 = 450",
              notes="SAY: 'No groups of 7 in 3 thousands. Exchange all 3 thousands for 30 hundreds: 31 hundreds.' 31 ÷ 7 = 4 r 3. 35 ÷ 7 = 5. 0 ÷ 7 = 0. Answer 450: no digit in the thousands."),
     ],
@@ -103,7 +103,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>6,396 ÷ 3: counters, no exchange.</li><li>8,416 ÷ 4: a 0 in the tens.</li><li>5,372 ÷ 4: an exchange in every place.</li></ol>
 <h4>Watch for</h4><ul><li><b>Missing 0:</b> “No 4s in 1 ten: write 0, then exchange.”</li><li><b>Lost remainder:</b> “Write the small digit in front of the next one.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A does the thousands and hundreds, partner B the tens and ones. Both check with multiplication.</p>
-<h4>Watch for</h4><ul><li><b>Tiny's “can't do it”:</b> “Exchange 3 thousands for 30 hundreds.”</li><li><b>Writes 0 r 5 in the answer:</b> “Only the 0 goes in the answer. The 5 is exchanged.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Amal's “can't do it”:</b> “Exchange 3 thousands for 30 hundreds.”</li><li><b>Writes 0 r 5 in the answer:</b> “Only the 0 goes in the answer. The 5 is exchanged.”</li></ul>
 <h4>If stuck</h4><p>Counters: exchange one thousand counter for 10 hundreds.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Counters, DMSB cards and multiplication charts on the tables (read the chart down the column).</p>
 <h4>Skip if overloaded</h4><p>Protect: 4-digit short division with exchanges. Leave the ★★★ two-step problem until two ★★ problems are correct.</p>""",
@@ -157,7 +157,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="0 in the tens, then exchange 5.", say="“5 ÷ 6: 0 groups, 5 left.”", student="“7,254 divided by 6 is 1,209.”",
         ell="Frame: “I exchange ___ tens for ___ ones.”", tier2="Multiplication chart: 6s column.",
         watch="Writing 129. Response: “What goes in the tens?”"),
-    _gd(point="Exchange when the first digit is small (Tiny).", say="“Can we exchange 3 thousands?”", student="“Tiny is wrong. 3,150 divided by 7 is 450.”",
+    _gd(point="Exchange when the first digit is small (Amal).", say="“Can we exchange 3 thousands?”", student="“Amal is wrong. 3,150 divided by 7 is 450.”",
         ell="Frame: “I exchange 3 thousands for 30 hundreds.”", tier2="Counters: swap 3 thousands for 30 hundreds.",
         watch="Writing the answer as 0,450. Response: “The 0 above the 3 only holds the place. The answer is 450.”"),
 ]): p["guide"] = g
@@ -245,7 +245,7 @@ intros(L,
     ido=["In this problem we share 6,396 pencils into 3 boxes.", "In this problem we write a 0 in the answer.",
          "In this problem we exchange in every place."],
     wedo=["In this problem we divide with no exchange.", "In this problem we write a 0 in the tens.",
-          "In this problem we exchange, then write a 0 in the tens.", "In this problem we check what Tiny says."],
+          "In this problem we exchange, then write a 0 in the tens.", "In this problem we check what Amal says."],
     youdo=["In this problem we divide one place at a time.", "In this problem we divide 3,696 by 3.",
            "In this problem we decide true or false.", "In this problem we exchange 3 times.",
            "In this problem we start with no groups in the thousands.", "In this problem we find one part of the bar.",

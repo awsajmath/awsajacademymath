@@ -23,5 +23,5 @@
   {"n": 21, "say": "Add the values of the counters.", "ask": "What is 1,000 + 1,300?", "look_for": {"right": "2,342", "mistake": "Writes 11,342: joins the digits."}},
   {"n": 22, "say": "Find the value of each one.", "ask": "What are 460 ones worth?", "look_for": {"right": "46 hundreds, 4,000 + 600, 3 thousands and 16 hundreds (460 ones is only 460)", "mistake": "Circles 460 ones: sees the digits 4 and 6."}},
   {"n": 23, "say": "Check each equation.", "ask": "What are 32 tens worth?", "look_for": {"right": "True, False (32 tens = 320), True", "mistake": "Circles True for 32 tens = 32: reads the tens as ones."}},
-  {"n": 24, "say": "Tiny says 5,000 + 1,400 + 20 + 9 = 51,429.", "ask": "What is 5,000 + 1,400?", "look_for": {"right": "6,429: Tiny is not right; 1,400 is 1 thousand and 4 hundreds.", "mistake": "Agrees with Tiny: joins the digits."}}
+  {"n": 24, "say": "Esraa says 5,000 + 1,400 + 20 + 9 = 51,429.", "ask": "What is 5,000 + 1,400?", "look_for": {"right": "6,429: Esraa is not right; 1,400 is 1 thousand and 4 hundreds.", "mistake": "Agrees with Esraa: joins the digits."}}
  ]}

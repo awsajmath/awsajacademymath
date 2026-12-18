@@ -2,7 +2,7 @@
 Sources: WRM Year 5 Autumn Block 1 (Place value) Step 4 teaching slides, worksheet, answers and its Guide D teaching
 guide (Curriculum Hub). The new hundred thousands place (HTh); the thousands repeat the hundreds, tens, ones pattern
 (the grouped Thousands | Ones chart); read 6-digit numbers in groups of three at the comma; add counters and see which
-digit changes (406,320 + 30,000); Tiny forgets the 0 placeholder (403,210 is not 43,210); the value of a digit. Words
+digit changes (406,320 + 30,000); Khadija forgets the 0 placeholder (403,210 is not 43,210); the value of a digit. Words
 come in the next step. Simplified for Grade 4 (SPED / ELL). Test formats practised: 4-option multiple choice, circle
 all that apply, True / False, compare with &lt; &gt;, "Explain". Year build yb78."""
 from defs._yb78 import (N, attach, finish_warm, guide, gd, big, fr, frs, TF, wq, Wm, calc, mc, choices, pvc, pwl,
@@ -46,7 +46,7 @@ L = dict(
              work=fr(bx("436,320")), a="436,320", notes="3 counters in the ten thousands = + 30,000. Only that digit changes: 0 becomes 3."),
     ],
     wedo=[
-        dict(prompt="Tiny says: “The number is 43,210.” Circle True or False.", svg=pvc(403210, C6), work=TF + fr(bx("403,210")),
+        dict(prompt="Khadija says: “The number is 43,210.” Circle True or False.", svg=pvc(403210, C6), work=TF + fr(bx("403,210")),
              a="False: 403,210. The ten thousands place is empty, so write 0."),
         dict(prompt="What is the value of the 7 in each number?", work=frs(f"472,692: {bx(7)}", f"47,964: {bx(7)}", f"23,671: {bx(7)}"),
              a="70,000; 7,000; 70"),
@@ -93,10 +93,10 @@ L["guide"] = guide(
     words=["“What number is shown? Read it in groups of three.”", "“Where does the comma go? Why there?”", "“Which place changed when we added counters?”"],
     routine="Build it, read it in groups of three, say a digit's value, write the numeral, explain the 0.",
     route=["Add the hundred thousands place.", "Read 406,320 from the grouped chart.", "+ 3 ten thousand counters: 436,320.",
-           "Tiny forgets the 0: 403,210.", "The value of the 7 in 3 numbers.", "Partition 124,306."],
+           "Khadija forgets the 0: 403,210.", "The value of the 7 in 3 numbers.", "Partition 124,306."],
     ido_watch=["<b>Reads 46,320:</b> “Which place is empty? Write 0.”", "<b>Changes the wrong digit:</b> “Which place did we add to?”"],
     talk="Partner A builds a number with counters, partner B reads it in groups of three; then swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Is the 4 worth 400,000 or 40,000?”", "<b>Says 7 for every value:</b> “Which place? So it is worth ___.”"],
+    wedo_watch=["<b>Agrees with Khadija:</b> “Is the 4 worth 400,000 or 40,000?”", "<b>Says 7 for every value:</b> “Which place? So it is worth ___.”"],
     stuck="Cover the ones part with a card. Read the thousands part. Then the ones part.",
     indep="Check every student's first ★ problem within 2 minutes. Grouped charts and counters on the tables.",
     skip="Protect: build, read in threes, value of a digit. Leave the True or False and the Explain until reading is secure.",
@@ -133,8 +133,8 @@ attach(L, {
           "Writing 409,320. Response: “Which place did we add to?”", student="“The ten thousands changed.”", tools=[PVT(406320, C6)]),
     ],
     "wedo": [
-        N("In this problem we check Tiny.", "4 counters in the hundred thousands, none in the ten thousands: 403,210. Tiny left out the 0.",
-          ["Count each place.", "The ten thousands is empty: 0.", "Circle False.", "Write 403,210."], "Frame: “Tiny forgot the ___.”",
+        N("In this problem we check Khadija.", "4 counters in the hundred thousands, none in the ten thousands: 403,210. Khadija left out the 0.",
+          ["Count each place.", "The ten thousands is empty: 0.", "Circle False.", "Write 403,210."], "Frame: “Khadija forgot the ___.”",
           "Point to the empty place.", "Circling True. Response: “Is the 4 worth 40,000 or 400,000?”", tools=[PVT(403210, C6)]),
         N("In this problem we find the value of the 7.", "472,692: ten thousands, 70,000. 47,964: thousands, 7,000. 23,671: tens, 70.",
           ["Find the 7.", "Count its place from the right.", "Write its value."], "Frame: “The 7 is in the ___ place.”", "Write each number in a chart.",
@@ -223,7 +223,7 @@ _sup(L, {
           [PVT(406320, C6), NL(400000, 450000, 10000, [406320, 436320], [[406320, 436320, "+ 30,000"]])]),
     ],
     "wedo": [
-        S(["Build 403,210 with counters.", "Build Tiny's 43,210 next to it.", "Compare the 4: hundred thousands or ten thousands?"],
+        S(["Build 403,210 with counters.", "Build Khadija's 43,210 next to it.", "Compare the 4: hundred thousands or ten thousands?"],
           ["Write both in charts. Ring the empty ten thousands in 403,210."], "“Without the 0, the 4 slides to a smaller place.”",
           [PVT(403210, C6), {"k": "compare", "a": 403210, "b": 43210}]),
         S(["Write each number on a place value mat.", "Put a counter on the 7.", "Name the place. Say the value."],
@@ -421,7 +421,7 @@ fill_teacher(L, {
     "prereq": [("“Count each column. Is a place empty?”", None), ("“Say the places from the right with me.”", "Reteach the prerequisite: 10 in one place make 1 in the next. Swap 10 ten counters for 1 hundred counter."),
                ("“60,000. Then 20. Where does each part go?”", _Z)],
     "ido": [(None, _R), ("“Which place did we add to? Only that digit changes.”", _V)],
-    "wedo": [(None, None), ("“Is Tiny right? Is a place empty?”", _Z), ("“Find the 7. Which place is it in?”", _V),
+    "wedo": [(None, None), ("“Is Khadija right? Is a place empty?”", _Z), ("“Find the 7. Which place is it in?”", _V),
              ("“Count 4 places from the right. Is it an 8?”", _V), ("“Which place is the 2 in? What is it worth?”", _V)],
     "youdo": [(None, _R), (None, None), (None, None), (None, _V), (None, _Z), (None, _V),
               (None, "Reteach the prerequisite: compare by the biggest place. Put 99,999 and 100,000 in charts, ones under ones."),

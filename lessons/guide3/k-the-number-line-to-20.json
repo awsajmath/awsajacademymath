@@ -129,8 +129,8 @@
   },
   {
    "n": 15,
-   "say": "Let's check Tiny's start.",
-   "ask": "Is Tiny right?",
+   "say": "Let's check Faisal's start.",
+   "ask": "Is Faisal right?",
    "look_for": {
     "right": "No. The start is 9.",
     "mistake": "Circles Yes (teens start at 10)."
@@ -183,8 +183,8 @@
   },
   {
    "n": 21,
-   "say": "Let's check Tiny's start.",
-   "ask": "Is Tiny right?",
+   "say": "Let's check Faisal's start.",
+   "ask": "Is Faisal right?",
    "look_for": {
     "right": "No. The start is 9.",
     "mistake": "Circles Yes (teens start at 10)."

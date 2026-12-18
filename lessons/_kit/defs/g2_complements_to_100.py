@@ -49,11 +49,11 @@ L = dict(
              svg=enl([0, 18, 100], jumps=[(0, 18, "+8"), (18, 100, "+40")], lab={0: "52", 18: "60", 100: "100"}),
              work=eq("52 + {S} = 100"), a="52 + 8 = 60 · 60 + 40 = 100 · 8 + 40 = 48",
              notes="SAY: 'Start at 52. Jump to the next ten: 8 to 60.' 'Jump to 100: 4 tens, 40.' '8 + 40 = 48.' Write 52 + 48 = 100. ASK: 'Why do we stop at 60 first?'"),
-        dict(prompt="Tiny says 33 and 77 are complements to 100. Is Tiny right?",
-             svg=speech("Tiny", "33 + 77 = 100", 240),
+        dict(prompt="Dana says 33 and 77 are complements to 100. Is Dana right?",
+             svg=speech("Dana", "33 + 77 = 100", 240),
              work=frame(pick("Yes", "No")) + eq("33 + {S} = 100"),
              a="No. 33 + 77 = 110. The ones make 10, so the tens should make 9: 33 + 67 = 100",
-             notes="SAY: 'Tiny made the ones 10 and the tens 10. But the ones make a new ten!' Show: 3 + 7 = 10 ones = 1 ten. 3 tens + 7 tens + 1 ten = 11 tens = 110. 'The tens need to make 9.' 33 + 67 = 100."),
+             notes="SAY: 'Dana made the ones 10 and the tens 10. But the ones make a new ten!' Show: 3 + 7 = 10 ones = 1 ten. 3 tens + 7 tens + 1 ten = 11 tens = 110. 'The tens need to make 9.' 33 + 67 = 100."),
     ],
     wedo=[
         dict(prompt="Complete the part-whole model.", svg=svg.part_whole(100, [34, None], r=32),
@@ -81,8 +81,8 @@ L = dict(
              work=eq("58 + {B} = 100"), a="58 + 2 = 60 · 60 + 40 = 100 · 42"),
         dict(stars=2, prompt="A school bus trip has 100 seats. 73 seats are taken. How many seats are empty?",
              work=eq("73 + {B} = 100"), a="27 seats"),
-        dict(stars=2, prompt="Tiny says 42 and 68 are complements to 100. Is Tiny right?",
-             svg=speech("Tiny", "42 + 68 = 100", 240),
+        dict(stars=2, prompt="Saad says 42 and 68 are complements to 100. Is Saad right?",
+             svg=speech("Saad", "42 + 68 = 100", 240),
              work=frame(pick("Yes", "No")) + eq("42 + {B} = 100"), a="No (42 + 68 = 110) · 42 + 58 = 100"),
         dict(stars=3, prompt="Which pairs are NOT complements to 100? Circle them.",
              svg=cards(["86 + 16", "23 + 77", "47 + 43", "91 + 9", "55 + 55"], w=118, h=48, per_row=5),
@@ -112,7 +112,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>complement</b> = the number that makes 100</li><li><b>next ten</b> = the next number that ends in 0</li><li><b>count on</b> = jump forward to 100</li></ul>
 <h4>Teacher words</h4><ul><li>“What is the next ten?”</li><li>“How many tens to 100?”</li><li>“Do the ones make 10? Do the tens make 9?”</li></ul>
 <h4>Routine</h4><p>Start at the number, jump to the next ten, jump in tens to 100, add the two jumps, check with ones and tens.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>Hundred square: 23 shaded, count the rest in two jumps.</li><li>The same two jumps on an empty number line (52 + 48).</li><li>Tiny's mistake: 33 + 77 makes 110.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>Hundred square: 23 shaded, count the rest in two jumps.</li><li>The same two jumps on an empty number line (52 + 48).</li><li>Dana's mistake: 33 + 77 makes 110.</li></ol>
 <h4>Watch for</h4><ul><li><b>Tens make 10 (33 and 77):</b> “The ones made a new ten. The tens need 9.”</li><li><b>Counting in ones to 100:</b> “Stop at the next ten, then jump in tens.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>A jumps to the next ten, B jumps in tens to 100, both say the complement; swap.</p>
 <h4>Watch for</h4><ul><li><b>Writing 71 for 19:</b> “What is the next ten after 19? Jump 1, not 9.”</li><li><b>48 dirhams, not 38:</b> “From 70 to 100 is 3 tens.”</li></ul>
@@ -157,9 +157,9 @@ for p, g in zip(L["ido"], [
         watch="58 (tens jump of 50). Response: “From 60 to 100 is 4 tens.”"),
     _gd(point="Find the mistake: the tens make 9.", say="“The ones made a new ten.”",
         student="“The ones make 10, so the tens make 9.”",
-        ell="Frame: “Tiny is not right because ___.”",
+        ell="Frame: “Dana is not right because ___.”",
         tier2="Build 33 and 77 with base 10: count 11 tens.",
-        watch="Agreeing with Tiny. Response: “Add them with base 10. How many tens?”"),
+        watch="Agreeing with Dana. Response: “Add them with base 10. How many tens?”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(point="A part-whole model of 100.", say="“34 is a part. What is the other part?”",
@@ -216,10 +216,10 @@ for p, g in zip(L["youdo"], [
         watch="37 (tens make 10). Response: “Check: 3 + 7 = 10 ones. Then the tens make 9.”"),
     _gd(point="Find the mistake: the tens make 9.",
         steps="1. Ones: 2 + 8 = 10. 2. Tens: 4 + 6 = 10, plus 1 more is 11 tens: 110. 3. Fix: 42 + 58 = 100.",
-        tell="“Add Tiny's numbers. Is it 100?”",
-        ell="Frame: “Tiny is not right because ___.”",
+        tell="“Add Saad's numbers. Is it 100?”",
+        ell="Frame: “Saad is not right because ___.”",
         tier2="Base 10 for 42 and 68.",
-        watch="Agreeing with Tiny. Response: “The ones made a new ten. Count the tens.”",
+        watch="Agreeing with Saad. Response: “The ones made a new ten. Count the tens.”",
         reveals="Uses ones make 10, tens make 9."),
     _gd(point="Sort pairs: complements or not.",
         steps="1. For each card, add the ones. 2. Add the tens, plus 1 if the ones made 10. 3. Circle the cards that do not make 100.",
@@ -266,7 +266,7 @@ _up(L, {
                dict(intro="In this problem we add 2 multiples of 10.", tools=[{"k": "numberline", "from": 0, "to": 100, "step": 10}])],
     "ido": [dict(intro="In this problem 23 squares of 100 are shaded.", steps=["Count on to the next ten: 23 to 30 is 7.", "Count on in tens: 30 to 100 is 70.", "7 + 70 = 77."], tools=[HS(23), NLJ(23)]),
             dict(intro="In this problem we find the complement of 52 on a number line.", steps=["Jump to the next ten: 8, to 60.", "Jump to 100: 40.", "8 + 40 = 48."], tools=[NLJ(52)]),
-            dict(intro="In this problem we check Tiny's pair.", steps=["Ones: 3 + 7 = 10, a new ten.", "Tens: 3 + 7 + 1 = 11 tens: 110.", "Fix it: the tens make 9. 33 + 67 = 100."],
+            dict(intro="In this problem we check Dana's pair.", steps=["Ones: 3 + 7 = 10, a new ten.", "Tens: 3 + 7 + 1 = 11 tens: 110.", "Fix it: the tens make 9. 33 + 67 = 100."],
                  tools=[{"k": "pvchart", "cols": ["H", "T", "O"], "digits": 110}, NLJ(33)])],
     "wedo": [dict(intro="In this problem 34 is a part of 100.", steps=["34 to 40 is 6.", "40 to 100 is 60.", "6 + 60 = 66."], tools=[PW(34), NLJ(34)]),
              dict(intro="In this problem we check 4 pairs.", steps=["Ones: do they make 10?", "Tens: do they make 9?", "Both yes: circle Yes."], tools=[HS(64)]),
@@ -278,7 +278,7 @@ _up(L, {
               dict(intro="In this problem we find 2 complements.", tools=[NLJ(65), NLJ(17)]),
               dict(intro="In this problem we fill in the jumps from 58.", tools=[NLJ(58)]),
               dict(intro="In this problem a bus has 100 seats.", tools=[NLJ(73)]),
-              dict(intro="In this problem we check Tiny's pair 42 and 68.", tools=[NLJ(42)]),
+              dict(intro="In this problem we check Saad's pair 42 and 68.", tools=[NLJ(42)]),
               dict(intro="In this problem we find pairs that do not make 100.", tools=[HS(86)]),
               dict(intro="In this problem we pair number cards.", tools=[NLJ(37), NLJ(45)])],
     "exit": [dict(intro="In this problem we find the complement of 46.", steps=["46 to 50 is 4.", "50 to 100 is 50.", "Write 54."]),
@@ -453,7 +453,7 @@ set_nopencil(L, {
     "ido": [
         dict(mode='hold_up', card='number', prompt='Show the missing number with your number cards.', choices=[76, 77, 78], answer=77, correct_when='Shows 77 (the number cards): 23 + 7 = 30 · 30 + 70 = 100 · 7 + 70 = 77 · 23 and 77 are complements to 100', tool={'k': 'numberline', 'from': 23, 'to': 100, 'open': True, 'jumps': [[23, 30, '+7'], [30, 100, '+70']]}),
         dict(mode='tap', card='number', prompt='Point to the missing number.', choices=[47, 48, 49], answer=48, correct_when='Points to or taps 48: 52 + 8 = 60 · 60 + 40 = 100 · 8 + 40 = 48', tool={'k': 'numberline', 'from': 52, 'to': 100, 'open': True, 'jumps': [[52, 60, '+8'], [60, 100, '+40']]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 33 + 77 = 110. The ones make 10, so the tens should make 9: 33 + 67 = 100', tool={'k': 'numberline', 'from': 33, 'to': 100, 'open': True, 'jumps': [[33, 40, '+7'], [40, 100, '+60']]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dana right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 33 + 77 = 110. The ones make 10, so the tens should make 9: 33 + 67 = 100', tool={'k': 'numberline', 'from': 33, 'to': 100, 'open': True, 'jumps': [[33, 40, '+7'], [40, 100, '+60']]}),
     ],
     "wedo": [
         dict(mode='hold_up', card='number', prompt='Show the missing number with your number cards.', choices=[65, 66, 67], answer=66, correct_when='Shows 66 (the number cards): 34 + 6 = 40 · 40 + 60 = 100 · 66', tool={'k': 'partwhole', 'whole': 100, 'parts': [34, 66]}),
@@ -467,7 +467,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [34, 35, 36], 'answer': 35, 'card': 'number'}, {'prompt': '35 and ___.', 'choices': [82, 83, 84], 'answer': 83, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 35 · 83', tool={'k': 'numberline', 'from': 65, 'to': 100, 'open': True, 'jumps': [[65, 70, '+5'], [70, 100, '+30']]}),
         dict(mode='hold_up', card='number', prompt='Show the missing number with your number cards.', choices=[41, 42, 43], answer=42, correct_when='Shows 42 (the number cards): 58 + 2 = 60 · 60 + 40 = 100 · 42', tool={'k': 'numberline', 'from': 58, 'to': 100, 'open': True, 'jumps': [[58, 60, '+2'], [60, 100, '+40']]}),
         dict(mode='hold_up', card='number', prompt='Show the missing number with your number cards.', choices=[26, 27, 28], answer=27, correct_when='Shows 27 (the number cards): 27 seats', tool={'k': 'numberline', 'from': 73, 'to': 100, 'open': True, 'jumps': [[73, 80, '+7'], [80, 100, '+20']]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No (42 + 68 = 110) · 42 + 58 = 100', tool={'k': 'numberline', 'from': 42, 'to': 100, 'open': True, 'jumps': [[42, 50, '+8'], [50, 100, '+50']]}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Saad right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No (42 + 68 = 110) · 42 + 58 = 100', tool={'k': 'numberline', 'from': 42, 'to': 100, 'open': True, 'jumps': [[42, 50, '+8'], [50, 100, '+50']]}),
         dict(mode='tap', card='word', prompt='Point to all the pairs that are NOT complements to 100.', choices=['86 + 16', '23 + 77', '47 + 43', '91 + 9', '55 + 55'], answers=['86 + 16', '47 + 43', '55 + 55'], correct_when='Points to 86 + 16 (102) · 47 + 43 (90) · 55 + 55 (110)', tool={'k': 'numberline', 'from': 0, 'to': 90, 'step': 1, 'labels': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86], 'jumps': [[1, 2, '+1'], [2, 3, '+1'], [3, 4, '+1'], [4, 5, '+1'], [5, 6, '+1'], [6, 7, '+1'], [7, 8, '+1'], [8, 9, '+1'], [9, 10, '+1'], [10, 11, '+1'], [11, 12, '+1'], [12, 13, '+1'], [13, 14, '+1'], [14, 15, '+1'], [15, 16, '+1'], [16, 17, '+1'], [17, 18, '+1'], [18, 19, '+1'], [19, 20, '+1'], [20, 21, '+1'], [21, 22, '+1'], [22, 23, '+1'], [23, 24, '+1'], [24, 25, '+1'], [25, 26, '+1'], [26, 27, '+1'], [27, 28, '+1'], [28, 29, '+1'], [29, 30, '+1'], [30, 31, '+1'], [31, 32, '+1'], [32, 33, '+1'], [33, 34, '+1'], [34, 35, '+1'], [35, 36, '+1'], [36, 37, '+1'], [37, 38, '+1'], [38, 39, '+1'], [39, 40, '+1'], [40, 41, '+1'], [41, 42, '+1'], [42, 43, '+1'], [43, 44, '+1'], [44, 45, '+1'], [45, 46, '+1'], [46, 47, '+1'], [47, 48, '+1'], [48, 49, '+1'], [49, 50, '+1'], [50, 51, '+1'], [51, 52, '+1'], [52, 53, '+1'], [53, 54, '+1'], [54, 55, '+1'], [55, 56, '+1'], [56, 57, '+1'], [57, 58, '+1'], [58, 59, '+1'], [59, 60, '+1'], [60, 61, '+1'], [61, 62, '+1'], [62, 63, '+1'], [63, 64, '+1'], [64, 65, '+1'], [65, 66, '+1'], [66, 67, '+1'], [67, 68, '+1'], [68, 69, '+1'], [69, 70, '+1'], [70, 71, '+1'], [71, 72, '+1'], [72, 73, '+1'], [73, 74, '+1'], [74, 75, '+1'], [75, 76, '+1'], [76, 77, '+1'], [77, 78, '+1'], [78, 79, '+1'], [79, 80, '+1'], [80, 81, '+1'], [81, 82, '+1'], [82, 83, '+1'], [83, 84, '+1'], [84, 85, '+1'], [85, 86, '+1']]}),
         dict(mode='point', prompt='Point to two pairs that make 100.', correct_when='Points to 37 + 63 = 100 · 45 + 55 = 100 (64 is left)', tool={'k': 'numberline', 'from': 37, 'to': 100, 'open': True, 'jumps': [[37, 40, '+3'], [40, 100, '+60']]}),
     ],

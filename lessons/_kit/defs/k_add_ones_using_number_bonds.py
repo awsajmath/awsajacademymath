@@ -98,7 +98,7 @@ L["guide"] = guide(
     stuck="Cover the full ten with your hand. “Just the ones: 4 and 5?” Then uncover the ten: “So 14 and 5.”",
     indep="Check every child's first ★ problem within 2 minutes. Ten frames and cubes on the tables. Read each problem aloud.",
     skip="Protect: bond within 10, then add the ten, and the “so” stem. Leave the ★★★ problems (missing number, “the same as”) for later.",
-    exits=["16 + 3 = 19: uses the bond and keeps the ten.", "3 + 15 = 18: keeps the ten in the missing part (Tiny's error)."],
+    exits=["16 + 3 = 19: uses the bond and keeps the ten.", "3 + 15 = 18: keeps the ten in the missing part (Dana's error)."],
     show="Show 4 + 5 = 9 and 14 + 5 = 19 together. “What is the same? What is different?” (Same ones. The answer is 10 more.)",
     stems="“___ and ___ make ___, so ___ and ___ make ___.” “There is 1 ten and ___ ones.” “The ten stays the same. I add the ones.”",
     support="2 ten frames, red and yellow counters, tens rods and cubes, a part-whole mat.",
@@ -180,7 +180,7 @@ attach(L, {
         N("In this problem we use 6 + 3 = 9.", "6 + 3 = 9 and the ten stays, so 16 + 3 = 19.", ["Add the ones.", "Keep the ten.", "Write 19."],
           "Read it aloud once.", "No prompting.", "Writing 9. Note it: reteach keeping the ten.", reveals="Uses the bond and adds the ten.", tools=[TF2(16, 3)]),
         N("In this problem we find a missing part.", "3 and 5 make 8, so 3 + 15 = 18.", ["18 is 1 ten and 8 ones.", "3 and 5 make 8.", "Write 15."],
-          "Read it aloud once.", "No prompting.", "Writing 5 (Tiny's error). Note it for tomorrow's warm-up.", reveals="Keeps the ten in a missing part.", tools=[PW(18, 3, "?")]),
+          "Read it aloud once.", "No prompting.", "Writing 5 (Dana's error). Note it for tomorrow's warm-up.", reveals="Keeps the ten in a missing part.", tools=[PW(18, 3, "?")]),
     ],
 })
 done(L)

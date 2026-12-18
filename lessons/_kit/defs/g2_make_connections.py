@@ -59,7 +59,7 @@ L = dict(
         dict(stars=3, prompt="Explain why 325 = 300 + 20 + 5.", svg=base10(3, 2, 5, s=8),
              work=fr("325 has {B} hundreds, {B} tens and {B} ones.") + fr("300 + 20 + 5 shows the same {B}.") ,
              a="3 hundreds, 2 tens, 5 ones. The same number (the same value)."),
-        dict(stars=3, prompt="Tiny says 60 + 50 = 1,100. Is Tiny right? Explain.", work=yes_no() + fr("60 + 50 = {B}") + lines(1),
+        dict(stars=3, prompt="Asma says 60 + 50 = 1,100. Is Asma right? Explain.", work=yes_no() + fr("60 + 50 = {B}") + lines(1),
              a="No. 6 tens + 5 tens = 11 tens = 110."),
     ],
     exit=[
@@ -87,7 +87,7 @@ L["guide"] = guide(
     wedo_watch=["<b>Calls 50 + 60 = 111 true:</b> “Build 11 tens. What number is it?”", "<b>Lines up 350 + 240 wrongly:</b> “Hundreds under hundreds.”"],
     stuck="Use base 10: lay out 5 rods and 3 rods; count the rods, then say the number.",
     indep="Check every student's first ★ problem within 2 minutes. Base 10 and a place value chart on every table.",
-    skip="Protect: scale a known fact to tens and hundreds; write the inverse. Leave ★★★ 8 (Tiny) for fast finishers.",
+    skip="Protect: scale a known fact to tens and hundreds; write the inverse. Leave ★★★ 8 (Asma) for fast finishers.",
     exits=["6 + 4 = 10 → 100 and 1,000: scales a known fact.", "13 − 6 = 7 → 130 − 60 = 70 with a reason: derives and explains."],
     show="Show “50 + 60 = 111”. “What went wrong? What is 11 tens?”",
     stems="“___ ones + ___ ones = ___ ones, so ___ tens + ___ tens = ___ tens.” “325 has 3 hundreds, 2 tens and 5 ones.”",
@@ -154,8 +154,8 @@ attach(L, {
           "Base 10: build 325 and point to each part.", "Writing 3, 2, 5 without the values. Response: “3 hundreds is worth 300.”",
           steps="1. Build 325. 2. Count the flats, rods, cubes. 3. Complete the frame. 4. Say: the same number.", tell="“Each digit has a value.”",
           reveals="Explains place value in words (the CCSS assessment format).", tools=[PV(325)]),
-        N("In this problem we check Tiny's answer.", "6 tens + 5 tens = 11 tens = 110, not 1,100.", "Frame: “Tiny is not right because ___.”",
-          "Build 11 rods. Exchange 10 for a flat.", "Agreeing with Tiny. Response: “Is 11 tens 1,100?”",
+        N("In this problem we check Asma's answer.", "6 tens + 5 tens = 11 tens = 110, not 1,100.", "Frame: “Asma is not right because ___.”",
+          "Build 11 rods. Exchange 10 for a flat.", "Agreeing with Asma. Response: “Is 11 tens 1,100?”",
           steps="1. 6 + 5 = 11. 2. 11 tens. 3. 11 tens = 110. 4. Explain.", tell="“Say it in tens first.”", reveals="Scales across 100 correctly.", tools=[PV(110)]),
     ],
     "exit": [
@@ -353,7 +353,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the right answer.', choices=[13, 130, 1300, 85], answer=130, correct_when='Points to or taps 130: b) 130 (13 tens)', tool={'k': 'pvchart', 'digits': 130, 'cols': ['H', 'T', 'O']}),
         dict(mode='hold_up', card='number', prompt='Show each answer with number cards, one at a time.', steps=[{'prompt': '___ and ....', 'choices': [399, 400, 401], 'answer': 400, 'card': 'number'}, {'prompt': '400 and ___.', 'choices': [699, 700, 701], 'answer': 700, 'card': 'number'}], correct_when='Says them (or holds up the number cards): 400. 700.', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 900, 'parts': [500, '?']}),
         dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': '___ hundreds.', 'choices': [2, 3, 4], 'answer': 3, 'card': 'fingers'}, {'prompt': '___ tens.', 'choices': [1, 2, 3], 'answer': 2, 'card': 'fingers'}, {'prompt': '___ ones.', 'choices': [4, 5, 6], 'answer': 5, 'card': 'fingers'}], correct_when='Says 3 hundreds, 2 tens, 5 ones (or holds up the number cards): 3 hundreds, 2 tens, 5 ones. The same number (the same value).', tool={'k': 'pvchart', 'digits': 325, 'cols': ['H', 'T', 'O']}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 6 tens + 5 tens = 11 tens = 110.', tool={'k': 'pvchart', 'digits': 110, 'cols': ['H', 'T', 'O']}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Asma right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 6 tens + 5 tens = 11 tens = 110.', tool={'k': 'pvchart', 'digits': 110, 'cols': ['H', 'T', 'O']}),
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 600 + 400 with your number cards.', choices=[900, 1000, 1100], answer=1000, correct_when='Shows 1000 (number cards, arrow cards or base ten): 100. 1,000.', tool={'k': 'pvchart', 'digits': 100, 'cols': ['H', 'T', 'O']}),

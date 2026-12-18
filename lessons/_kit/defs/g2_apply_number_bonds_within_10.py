@@ -85,7 +85,7 @@ L = dict(
     ],
     exit=[
         dict(prompt="Use 7 + 2 = 9.", work=eqn("700 + 200 = {B}"), a="900", calc=True),
-        dict(prompt="Tiny says 30 + 5 = 80. Is Tiny right? Circle. Then fix it.",
+        dict(prompt="Ahmed says 30 + 5 = 80. Is Ahmed right? Circle. Then fix it.",
              work=yes_no() + eqn("30 + {B} = 80"), a="No. 3 + 5 = 8, so 30 + 50 = 80"),
     ],
 )
@@ -109,7 +109,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Counts on fingers:</b> go back to the ten frame and rehearse the bond.</li><li><b>Subtraction starts with a part:</b> “The whole comes first.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Keep counters out.</p>
 <h4>Skip if overloaded</h4><p>Protect: recall the bond, change it to tens, say the stem. Leave the ★★★ problems and the hundreds rows until tens are secure.</p>""",
-    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 + 2 = 9, so 90 and 900. Shows: uses the bond for tens and hundreds.</li><li>Tiny is wrong: 30 + 50 = 80. Shows: reasons about the unit error.</li></ul>
+    "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>7 + 2 = 9, so 90 and 900. Shows: uses the bond for tens and hundreds.</li><li>Ahmed is wrong: 30 + 50 = 80. Shows: reasons about the unit error.</li></ul>
 <h4>Show call</h4><p>Show “1 + 8 = 9”. “So what is 10 + 80? 100 + 800? How do you know?”</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
 <h4>Sentence stems</h4><p>“I know ___ + ___ = ___, so ___ + ___ = ___.” “The whole is ___. The parts are ___ and ___.”</p><h4>Support</h4><p>Place value counters (1, 10, 100) and ten frames.</p>""",
@@ -274,10 +274,10 @@ for p, g in zip(L["exit"], [
         tier2="Allow tens and hundreds counters.",
         watch="Writing 9. Response: “9 tens.”",
         reveals="Uses one bond for tens and hundreds."),
-    _gd(intro="In this problem we check Tiny's work and fix it.",
+    _gd(intro="In this problem we check Ahmed's work and fix it.",
         steps=["Is 5 a ten? No.", "3 + 5 = 8, so 3 tens + 5 tens = 8 tens.", "Write 50."],
         point="Spot the unit error: both numbers must be tens.",
-        ell="Frame: “Tiny is wrong because ___.”",
+        ell="Frame: “Ahmed is wrong because ___.”",
         tier2="Build 30 and 5 with counters: is it 80?",
         watch="Circling Yes. Response: “Is 5 a ten? 3 + 5 = 8, so 30 + 50.”",
         reveals="Reasons about the unit."),
@@ -517,6 +517,6 @@ set_nopencil(L, {
     ],
     "exit": [
         dict(mode='hold_up', card='number', prompt='Show the answer to 700 + 200 with your number cards.', choices=[800, 900, 1000], answer=900, correct_when='Shows 900 (number cards, arrow cards or base ten): 900', tool={'k': 'partwhole', 'whole': 900, 'parts': [700, 200]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 3 + 5 = 8, so 30 + 50 = 80', tool={'k': 'base10', 'a': 30, 'b': 5, 'op': '+'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Ahmed right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 3 + 5 = 8, so 30 + 50 = 80', tool={'k': 'base10', 'a': 30, 'b': 5, 'op': '+'}),
     ],
 })

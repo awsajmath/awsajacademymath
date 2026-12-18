@@ -10,7 +10,7 @@
   {"n": 8, "say": "1 − 6 is not enough, so exchange a ten.", "ask": "What is 351 − 26?", "look_for": {"right": "325", "mistake": "Writes 335: does 6 − 1 in the ones, not exchanges."}},
   {"n": 9, "say": "No tens, so exchange a hundred, then a ten.", "ask": "What is 201 − 37?", "look_for": {"right": "164", "mistake": "Writing 236: taking smaller from bigger."}},
   {"n": 10, "say": "3 − 7 is not enough, so exchange a ten.", "ask": "What is 253 − 27?", "look_for": {"right": "226", "mistake": "Writing 234: doing 7 − 3."}},
-  {"n": 11, "say": "Line up 31 under the tens and ones.", "ask": "Is Tiny right?", "look_for": {"right": "No. Tiny put 31 under the hundreds and tens. 526 − 31 = 495", "mistake": "Says yes: lines up 31 under the hundreds and tens, like Tiny."}},
+  {"n": 11, "say": "Line up 31 under the tens and ones.", "ask": "Is Lulwa right?", "look_for": {"right": "No. Lulwa put 31 under the hundreds and tens. 526 − 31 = 495", "mistake": "Says yes: lines up 31 under the hundreds and tens, like Lulwa."}},
   {"n": 12, "say": "Exchange twice: once for the ones, once for the tens.", "ask": "Is 531 − 42 = 489 true?", "look_for": {"right": "True: it is 489, with 2 exchanges.", "mistake": "Circling False because 1 − 2 looks impossible."}},
   {"n": 13, "say": "No tens and no ones, so exchange a hundred, then a ten.", "ask": "What is 400 − 26?", "look_for": {"right": "374", "mistake": "Writing 426: doing 6 − 0 and 2 − 0."}},
   {"n": 14, "say": "Exchange a ten when the ones are not enough.", "ask": "What is 426 − 82?", "look_for": {"right": "6 − 2 = 4 · 12 − 8 = 4 · 3 · 344", "mistake": "Writes 464: does 8 − 2 in the tens."}},

@@ -78,7 +78,7 @@ L = dict(
              svg=labeled([bar_parts(2, 1, w=120, h=70), rect_parts([1, 2], shaded=(0,), w=120, h=70), pie(2, 1, r=40), bar_parts(3, 1, w=120, h=70)]),
              a="A and C"),
         dict(stars=3, prompt="Half of a number is 5. Find the number.", svg=numbar(2, ["5", None], whole="?", w=300), work=big("{B}"), a="10"),
-        dict(stars=3, prompt="Tiny says: “Half of 9 is 4.” Is Tiny right? Explain why.", svg=loose(9, per=9, r=14, gap=8),
+        dict(stars=3, prompt="Dana says: “Half of 9 is 4.” Is Dana right? Explain why.", svg=loose(9, per=9, r=14, gap=8),
              work=yes_no() + fr("4 + 4 = {B}"), a="No. 4 + 4 = 8, not 9. 9 cannot be shared into 2 equal groups."),
     ],
     exit=[
@@ -204,10 +204,10 @@ attach(L, {
           "Frame: “Half of 10 is 5.”", "Put 5 counters on 1 plate. Make the other plate the same.",
           "Writing 5 or 2. Response: “If 1 plate has 5, what is on both?”", tell="“Both parts are equal.”",
           reveals="Works back from half to the whole. Skip if overloaded.", tools=[EG(2, 5), CT(10)]),
-        N("In this problem we check Tiny's answer.", "★★★ 4 and 4 make 8, not 9. 9 cannot be shared into 2 equal groups.",
+        N("In this problem we check Dana's answer.", "★★★ 4 and 4 make 8, not 9. 9 cannot be shared into 2 equal groups.",
           ["Add: 4 + 4 = 8.", "8 is not 9.", "Circle no.", "Explain: “1 is left over.”"],
-          "Frame: “Tiny is wrong because 4 + 4 = 8.”", "Share 9 real counters onto 2 plates: 4 and 5.",
-          "Agreeing with Tiny. Response: “Do 4 and 4 make 9?”", tell="“Check: do the 2 halves make the whole?”",
+          "Frame: “Dana is wrong because 4 + 4 = 8.”", "Share 9 real counters onto 2 plates: 4 and 5.",
+          "Agreeing with Dana. Response: “Do 4 and 4 make 9?”", tell="“Check: do the 2 halves make the whole?”",
           reveals="Explains why an odd number has no equal halves. Skip if overloaded.", tools=[CT(9), EG(2, 4)]),
     ],
     "exit": [
@@ -403,7 +403,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number on your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10 (10 in each part)', tool={'k': 'equalgroups', 'groups': 2, 'each': 10, 'item': 'counters'}),
         dict(mode='point', prompt='Point to all the shapes with half shaded.', correct_when='Points to A and C', tool={'k': 'fractionbar', 'den': 2, 'shaded': 1}),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10', tool={'k': 'equalgroups', 'groups': 2, 'each': 5, 'item': 'counters'}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 4 + 4 = 8, not 9. 9 cannot be shared into 2 equal groups.', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'item': 'counters'}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dana right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 4 + 4 = 8, not 9. 9 cannot be shared into 2 equal groups.', tool={'k': 'equalgroups', 'groups': 2, 'each': 4, 'item': 'counters'}),
     ],
     "exit": [
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[7, 8, 9], answer=8, correct_when='Shows 8 (fingers or the 8 card): 8', tool={'k': 'equalgroups', 'groups': 2, 'each': 8, 'item': 'counters'}),

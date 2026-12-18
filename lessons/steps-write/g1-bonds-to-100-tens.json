@@ -303,7 +303,7 @@
   "answer": "The missing numbers are 80, 70 and 60."
  },
  "youdo-6": {
-  "goal": "We decide: is Tiny right that 6 + 40 = 100?",
+  "goal": "We decide: is Hamad right that 6 + 40 = 100?",
   "steps": [
    "6 is 6 ones, not 6 tens.",
    "Start at 40. Count on 6: 41, 42, 43, 44, 45, 46.",

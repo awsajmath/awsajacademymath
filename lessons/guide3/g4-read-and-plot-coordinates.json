@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Read across first, then up.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Khawla right?",
    "look_for": {
     "right": "No. P is (5, 4).",
     "mistake": "Says Yes: reads up first."

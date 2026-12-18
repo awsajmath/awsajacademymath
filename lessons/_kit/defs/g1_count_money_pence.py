@@ -132,7 +132,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Keep coins and number tracks on the tables. Read each question aloud.",
     skip="Protect: same coins and mixed coins, the most first. Leave the column sum and the 2-step problem until counting is secure.",
     exits=["51 dh: orders by value and counts on.", "25 dh: value, not size."],
-    show="Show 10, 10, 5, 1, 1 dh. “Tiny says 5 dh. Is Tiny right? How do you know?” (No: 27 dh, count the value.)",
+    show="Show 10, 10, 5, 1, 1 dh. “Fatima says 5 dh. Is Fatima right? How do you know?” (No: 27 dh, count the value.)",
     stems="“There are ___ coins of ___ dh.” “The total is ___ dh.” “I start with the coin worth the most.”",
     support="Plain coins, coin value cards, number tracks in 5s and 10s, a hundred square.",
 )

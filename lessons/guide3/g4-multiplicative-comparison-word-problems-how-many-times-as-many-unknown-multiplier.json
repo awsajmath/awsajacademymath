@@ -160,7 +160,7 @@
    "ask": "What did you get for problem 1?",
    "look_for": {
     "right": "False. Bilal has 4 times as many (32 ÷ 8 = 4).",
-    "mistake": "4: Agrees with Tiny: subtracts 32 − 8 = 24 for times as many."
+    "mistake": "4: Agrees with Khawla: subtracts 32 − 8 = 24 for times as many."
    }
   },
   {
@@ -169,7 +169,7 @@
    "ask": "What did you get for each problem?",
    "look_for": {
     "right": "1: 20 ÷ 4 = 5. 20 is 5 times as many as 4. · 2: n = 27 ÷ 9 = 3. 3 times as many. · 3: b) 7 times (56 ÷ 8 = 7) · 4: False. Bilal has 24 more (32 − 8). Bilal has 4 times as many (32 ÷ 8 = 4).",
-    "mistake": "4: Agrees with Tiny: subtracts 32 − 8 = 24 for times as many."
+    "mistake": "4: Agrees with Khawla: subtracts 32 − 8 = 24 for times as many."
    }
   },
   {

@@ -116,7 +116,7 @@
   "answer": "The shape has 5 vertices."
  },
  "wedo-0": {
-  "goal": "We find: Tiny's 2 mistakes.",
+  "goal": "We find: Rashid's 2 mistakes.",
   "steps": [
    "Count the sides of every shape in each group.",
    "Squares group: the thin rectangle's 4 sides are not all equal.",

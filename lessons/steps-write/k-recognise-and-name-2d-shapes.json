@@ -174,12 +174,12 @@
   "note": "Input does not give the letters of the house and the arrow; side counts (5 and 4) come from the guide."
  },
  "wedo-2": {
-  "goal": "We decide: is Tiny right that this is a triangle? Circle True or False.",
+  "goal": "We decide: is Reem right that this is a triangle? Circle True or False.",
   "steps": [
    "Put a finger on one side. Mark it.",
    "Count each side once: 1, 2, 3, 4, 5. Write 5.",
    "A triangle has 3 sides. 5 is not 3.",
-   "It is not a triangle. Tiny is not right.",
+   "It is not a triangle. Reem is not right.",
    "So circle False."
   ],
   "why": "It has 5 sides, and a triangle has only 3 sides.",
@@ -328,12 +328,12 @@
   "answer": "It has 3 sides. It is a triangle."
  },
  "youdo-7": {
-  "goal": "We decide: is Tiny right that the turned shape is not a square? Circle True or False.",
+  "goal": "We decide: is Laith right that the turned shape is not a square? Circle True or False.",
   "steps": [
    "Count the sides: 1, 2, 3, 4. Write 4.",
    "Check: all 4 sides are the same length.",
    "Turning does not change the shape. It is a square.",
-   "Tiny is not right.",
+   "Laith is not right.",
    "So circle False."
   ],
   "why": "It has 4 sides, all the same length, so it is a square in any turn.",

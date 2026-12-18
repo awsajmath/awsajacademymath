@@ -54,7 +54,7 @@ L = dict(
              notes="Minute hand on 11: 1 step back to 12 is 5 minutes. Left side: to. Hour hand nearly at 7. 5 minutes to 7."),
         dict(prompt="Draw the hands. Show 20 minutes past 3.", svg=blank(r=105), a="Long hand on 4. Short hand just after 3.",
              notes="20 minutes: count 5, 10, 15, 20: the long hand points to 4. The short hand is just after 3."),
-        dict(prompt="Tiny says: “It is 2 minutes past 6.” True or false?", svg=clk(6, 10, r=95), work=TF, a="False. It is 10 minutes past 6.",
+        dict(prompt="Laith says: “It is 2 minutes past 6.” True or false?", svg=clk(6, 10, r=95), work=TF, a="False. It is 10 minutes past 6.",
              notes="The minute hand is on 2. Each number is 5 minutes: 2 fives is 10. So it is 10 minutes past 6, not 2."),
     ],
     youdo=[
@@ -146,7 +146,7 @@ attach(L, {
         N("In this problem we draw the hands.", "20 minutes is 4 fives, so the long hand points to 4. The short hand is just after 3.",
           ["Count 5, 10, 15, 20: the 4.", "Draw the long hand to 4.", "Draw the short hand just after 3."], "Frame: “The long hand points to 4.”",
           "Set a real clock first, then copy it.", "Long hand on 20 or on 3. Response: “20 minutes is 4 fives.”", tools=[T(3, 20)]),
-        N("In this problem we check what Tiny says.", "The number 2 means 2 fives: 10 minutes. So Tiny is wrong.", ["Minute hand on 2.", "2 fives is 10.", "False: 10 minutes past 6."],
+        N("In this problem we check what Laith says.", "The number 2 means 2 fives: 10 minutes. So Laith is wrong.", ["Minute hand on 2.", "2 fives is 10.", "False: 10 minutes past 6."],
           "Frame: “It is false because ___.”", "Count in 5s on the labeled face.", "Circling true. Response: “Is each number 1 minute or 5 minutes?”", tools=[T(6, 10)]),
     ],
     "youdo": [

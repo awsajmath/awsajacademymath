@@ -325,13 +325,13 @@
   "answer": "Blue is 42 cm, and the 2 ribbons are 48 cm together."
  },
  "youdo-7": {
-  "goal": "We decide: why is Tiny wrong?",
+  "goal": "We decide: why is Jaber wrong?",
   "steps": [
    "6 groups of 4 is 24.",
    "6 groups of 5 is 30.",
    "25 is between 24 and 30. It is not in the 6s.",
    "6 groups of 4 use 24. 1 counter is left over.",
-   "So 6 × 4 = 24 and 6 × 5 = 30. Tiny is wrong: 1 is left over."
+   "So 6 × 4 = 24 and 6 × 5 = 30. Jaber is wrong: 1 is left over."
   ],
   "why": "25 is not in the 6 times table, so 6 equal groups leave 1 over.",
   "say": [
@@ -340,7 +340,7 @@
    "25 is not in the 6s.",
    "1 is left over."
   ],
-  "answer": "6 × 4 = 24 and 6 × 5 = 30, so Tiny is wrong: 1 is left over."
+  "answer": "6 × 4 = 24 and 6 × 5 = 30, so Jaber is wrong: 1 is left over."
  },
  "exit-0": {
   "goal": "We find: 6 × 3, then use it to find 6 × 6.",

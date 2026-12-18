@@ -200,16 +200,16 @@
    "9 × 0 is 9 groups of 0.",
    "Each group is empty. 0 in all.",
    "9 × 0 = 0, not 9. False.",
-   "So Tiny is wrong: False. 9 × 0 = 0."
+   "So Faisal is wrong: False. 9 × 0 = 0."
   ],
   "why": "9 groups of 0 is 0, not 9.",
   "say": [
    "9 groups of 0.",
    "Each group is empty.",
    "9 × 0 = 0, not 9.",
-   "Tiny is wrong."
+   "Faisal is wrong."
   ],
-  "answer": "Tiny is wrong, so it is False, because 9 × 0 = 0."
+  "answer": "Faisal is wrong, so it is False, because 9 × 0 = 0."
  },
  "wedo-3": {
   "goal": "We decide: which is greater, 379 × 0 or 1 × 7?",

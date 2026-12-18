@@ -13,7 +13,7 @@
   "e3a25e63e5": "Arrays of 12 / are *rectangles*, not squares. | 12 is [not] a square number. / I circle [No].",
   "cb2d73e24f": "*Squared* means / times itself. | 5 squared = 5 × 5 / = [25].",
   "f766188185": "A *square number* / is a number times itself. | 4 × 4 = [16]. / 5 × 5 = [25]. / I circle [16] and [25].",
-  "c9a1844666": "*Squared* means times itself, / not times 2. | 4 × 4 = [16], not 8. / It is [false].",
+  "efeb112174": "*Squared* means times itself, / not times 2. | 4 × 4 = [16], not 8. / It is [false].",
   "f8d5ebbcff": "5 rows of 5 / is a *square*. / 5 squared is 5 × 5. | 5 × 5 = [25]. / 5 squared = [25].",
   "3acdfb1c47": "*Squared* means / times itself. | 2 × 2 = [4]. / 7 × 7 = [49].",
   "8480adc573": "1, 4, 9 are / *square numbers*. / The next is 4 × 4. | 4 × 4 = [16]. / 5 × 5 = [25].",
@@ -22,7 +22,7 @@
   "62935bc373": "5 × 5 = 25. / 6 × 6 = 36. / 30 is *between* them. | 30 is [not] a square number. / I circle [No].",
   "3aa3990224": "A 9 by 9 square / has *9 squared* tiles. | 9 × 9 = [81]. / 81 − 50 = [31]. / [31] more tiles.",
   "1f44997436": "A *square number* / is a number times itself. | 25 = [5] × [5]. / 25 is 5 squared. / It is a square number: [yes].",
-  "bc9b6b61fc": "*Squared* means times itself, / not times 2. | 6 squared = 6 × 6. / It is [36]. / Tiny did [6 × 2].",
+  "4b4859d4d7": "*Squared* means times itself, / not times 2. | 6 squared = 6 × 6. / It is [36]. / Nasser did [6 × 2].",
   "777e427891": "A *square number* / is a number times itself. | 4 × 4 = [16]. / 4 rows of 4 / make a [square]."
  }
 }

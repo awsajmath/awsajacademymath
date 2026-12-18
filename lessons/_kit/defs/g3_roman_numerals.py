@@ -58,9 +58,9 @@ L = dict(
              notes="ASK: '59 = 50 + 9. What is 50?' (L). '9?' (IX). So LIX. For XCV: 'XC is 90, V is 5: 95.' Partners say each number aloud."),
         dict(prompt="What will the new number be?", svg=machine("XLI", "+ 2"), work=f'<p class="frame">41 + 2 = {BOX}</p>', a="XLIII (41 + 2 = 43)",
              notes="ASK: 'What is XLI as a number?' (41). '+ 2?' (43). 'Write 43 in Roman numerals: XL and III.' Check: just add two I's."),
-        dict(prompt="Tiny says VI + IV = X. Is Tiny correct?", svg=roman_cards("VI+IV=X", w=50, h=64, gap=6),
+        dict(prompt="Maha says VI + IV = X. Is Maha correct?", svg=roman_cards("VI+IV=X", w=50, h=64, gap=6),
              work=yes_no() + f'<p class="frame">6 + 4 = {BOX}</p>', a="Yes. VI = 6, IV = 4, 6 + 4 = 10 = X.",
-             notes="ASK: 'What is VI? IV?' Students say why they are different: 'In VI the I is after, so add. In IV the I is before, so subtract.' 6 + 4 = 10 = X. Tiny is correct."),
+             notes="ASK: 'What is VI? IV?' Students say why they are different: 'In VI the I is after, so add. In IV the I is before, so subtract.' 6 + 4 = 10 = X. Maha is correct."),
     ],
     youdo=[
         dict(stars=1, prompt="Write each number in Roman numerals.", work=f'<p class="frame">7 = {BOX}</p><p class="frame">12 = {BOX}</p><p class="frame">23 = {BOX}</p>',
@@ -141,8 +141,8 @@ for p, g in zip(L["wedo"], [
         watch="59 as LVIIII. Response: “9 is IX.”"),
     _gd(point="Function machine: change to a number, do the sum, change back.", say="“XLI is 41. 41 + 2 = 43.”", ell="Frame: “___ + 2 = ___.”", tier2="Write the number under the Roman numeral first.",
         watch="Writing XLI2. Response: “Make the number first.”"),
-    _gd(point="VI and IV use the same letters but different values.", say="“In VI the I is after: add. In IV it is before: subtract.”", student="“VI is 6 and IV is 4. 6 + 4 = 10, so Tiny is right.”",
-        ell="Frame: “Tiny is ___ because ___.”", tier2="Place letter cards and turn them over to show values.", watch="Thinking VI and IV are both 6. Response: “Before or after?”"),
+    _gd(point="VI and IV use the same letters but different values.", say="“In VI the I is after: add. In IV it is before: subtract.”", student="“VI is 6 and IV is 4. 6 + 4 = 10, so Maha is right.”",
+        ell="Frame: “Maha is ___ because ___.”", tier2="Place letter cards and turn them over to show values.", watch="Thinking VI and IV are both 6. Response: “Before or after?”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="Small numbers to Roman numerals.", steps="1. Partition: 23 = 20 + 3. 2. 20 = XX, 3 = III. 3. Write them together: XXIII.",
@@ -219,7 +219,7 @@ upgrade_all(L, "wedo", [
     ("In this problem we write the value of each letter.", ["Say each letter.", "Say its value: I 1, V 5, X 10, L 50, C 100.", "Write the values."], [{"k": "numberline", "from": 0, "to": 100, "step": 10, "labels": [0, 1, 5, 10, 50, 100]}]),
     ("In this problem we complete the table.", SW, _pv(59) + _pv(95)),
     ("In this problem we use a function machine.", ["Read XLI: 41.", "Add 2: 43.", "Write 43 in Roman numerals: XLIII."], _pv(43)),
-    ("In this problem we check Tiny. Tiny says VI + IV = X.", ["VI is 6. IV is 4.", "6 + 4 = 10.", "X is 10. Tiny is correct."], [{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [4, 6, 10]}]),
+    ("In this problem we check Maha. Maha says VI + IV = X.", ["VI is 6. IV is 4.", "6 + 4 = 10.", "X is 10. Maha is correct."], [{"k": "numberline", "from": 0, "to": 10, "step": 1, "labels": "all", "marks": [4, 6, 10]}]),
 ])
 upgrade_all(L, "youdo", [
     ("In this problem we write 7, 12 and 23 in Roman numerals.", None, _pv(23)),

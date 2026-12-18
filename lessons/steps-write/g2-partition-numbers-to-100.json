@@ -201,12 +201,12 @@
   "answer": "The missing part is 14."
  },
  "wedo-4": {
-  "goal": "We decide: is Tiny right that 43 = 4 + 3?",
+  "goal": "We decide: is Talal right that 43 = 4 + 3?",
   "steps": [
    "4 + 3 is 7, not 43.",
    "The 4 in 43 is 4 tens. It is worth 40.",
    "43 = 40 + 3.",
-   "So Tiny is not right. Circle No."
+   "So Talal is not right. Circle No."
   ],
   "why": "The 4 is in the tens place, so it is worth 40, not 4.",
   "say": [

@@ -312,22 +312,22 @@
   "answer": "18 ÷ 3 = 6, so the answer is b) 6."
  },
  "youdo-6": {
-  "goal": "We decide: Tiny says 15 ÷ 3 = 12. Is Tiny right?",
+  "goal": "We decide: Khadija says 15 ÷ 3 = 12. Is Khadija right?",
   "steps": [
    "15 ÷ 3 asks: how many groups of 3 in 15?",
    "Count up in 3s to 15: 3, 6, 9, 12, 15.",
    "That is 5 jumps. 15 ÷ 3 = 5.",
-   "Tiny took away 3: 15 − 3 = 12.",
-   "So No, Tiny is not right. 15 ÷ 3 = 5."
+   "Khadija took away 3: 15 − 3 = 12.",
+   "So No, Khadija is not right. 15 ÷ 3 = 5."
   ],
-  "why": "15 in groups of 3 is 5 groups. Tiny took away 3 instead.",
+  "why": "15 in groups of 3 is 5 groups. Khadija took away 3 instead.",
   "say": [
    "Divide is groups of 3.",
    "Not take away 3.",
    "15 ÷ 3 = 5.",
-   "Tiny is not right."
+   "Khadija is not right."
   ],
-  "answer": "No, Tiny is not right, because 15 ÷ 3 = 5."
+  "answer": "No, Khadija is not right, because 15 ÷ 3 = 5."
  },
  "youdo-7": {
   "goal": "We find: 15 boys and 12 girls make teams of 3. How many teams?",

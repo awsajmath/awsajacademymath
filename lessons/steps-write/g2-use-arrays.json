@@ -250,10 +250,10 @@
   "answer": "5 + 5 + 5 + 5, 4 × 5, 5 × 4 and 4 + 4 + 4 + 4 + 4 match, and the total is 20."
  },
  "youdo-6": {
-  "goal": "We decide: what is Tiny's mistake? We find 4 × 5.",
+  "goal": "We decide: what is Asma's mistake? We find 4 × 5.",
   "steps": [
    "Look at the dots. Only the outside is filled.",
-   "The middle is empty. That is Tiny's mistake.",
+   "The middle is empty. That is Asma's mistake.",
    "An array is filled in. Every row is full.",
    "4 rows of 5: count in 5s: 5, 10, 15, 20.",
    "So circle 'The middle is empty.' 4 × 5 = 20, not 14."
@@ -264,7 +264,7 @@
    "The middle is empty.",
    "4 × 5 = 20, not 14."
   ],
-  "answer": "Tiny's mistake is that the middle is empty, and 4 × 5 = 20, not 14."
+  "answer": "Asma's mistake is that the middle is empty, and 4 × 5 = 20, not 14."
  },
  "youdo-7": {
   "goal": "We find: 2 arrays Mo can make with all of the counters.",

@@ -68,7 +68,7 @@ L = dict(
              notes="QR 3 is 300 dh. 300 + 7 = 307. There are no tens: write 0 in the tens."),
         dict(prompt="Which is equal to 150 dh? Circle.", work=mc(["QR 1 and 50 dh", "QR 15", "QR 1 and 5 dh"]), a="a) QR 1 and 50 dh",
              notes="150 is 1 hundred and 50: QR 1 and 50 dh."),
-        dict(prompt="Tiny says: “QR 5 and 1 dh = 51 dh.” True or false? Explain.", work=TF + fr("QR 5 and 1 dh = {B} dh") + fr("I know because ___.") + lines(1),
+        dict(prompt="Wafa says: “QR 5 and 1 dh = 51 dh.” True or false? Explain.", work=TF + fr("QR 5 and 1 dh = {B} dh") + fr("I know because ___.") + lines(1),
              a="False. QR 5 is 500 dh, so it is 501 dh.", notes="QR 5 is 500 dh, not 50. 500 + 1 = 501 dh. False."),
     ],
     youdo=[
@@ -109,7 +109,7 @@ L["guide"] = guide(
            "Riyals and dirhams to dirhams: hundreds, then add.", "Dirhams to riyals and dirhams: pull out each 100."],
     ido_watch=["<b>Writes QR 1 and 5 dh as 15 dh:</b> “QR 1 is 100 dh. 100 + 5 = 105.”", "<b>Loses the dirhams left:</b> “What is left after QR 1?”"],
     talk="Partner A says an amount in riyals and dirhams. Partner B says it in dirhams. Swap.",
-    wedo_watch=["<b>Writes 37 dh for QR 3 and 7 dh:</b> “QR 3 is 300 dh. Use a place value chart.”", "<b>Agrees with Tiny:</b> “How many dirhams is QR 5?”"],
+    wedo_watch=["<b>Writes 37 dh for QR 3 and 7 dh:</b> “QR 3 is 300 dh. Use a place value chart.”", "<b>Agrees with Wafa:</b> “How many dirhams is QR 5?”"],
     stuck="Use a place value chart: riyals go in the hundreds, dirhams in the tens and ones.",
     indep="Check every student's first ★ problem within 2 minutes. Play coins, notes and place value charts on the tables. Read each question aloud.",
     skip="Protect: QR 1 = 100 dh and converting both ways. Leave the crayons and game problem until converting is secure.",
@@ -153,7 +153,7 @@ attach(L, {
           "Use a place value chart: 0 tens.", "Writing 37. Response: “How many dirhams is QR 3?”", tools=[PV(307)]),
         N("In this problem we choose the match.", "150 is 1 hundred and 50: QR 1 and 50 dh.", ["150 = 100 + 50.", "QR 1 and 50 dh.", "Circle a."], "Read each choice aloud.",
           "Use a place value chart.", "Circling QR 15. Response: “QR 15 is 1,500 dh.”", tools=[PV(150)]),
-        N("In this problem we check Tiny.", "QR 5 is 500 dh, so QR 5 and 1 dh is 501 dh: false.", ["QR 5 = 500 dh.", "500 + 1 = 501.", "False."],
+        N("In this problem we check Wafa.", "QR 5 is 500 dh, so QR 5 and 1 dh is 501 dh: false.", ["QR 5 = 500 dh.", "500 + 1 = 501.", "False."],
           "Frame: “False. It is 501 dh because ___.”", "Build it on a place value chart.", "Saying true. Response: “How many dirhams is QR 5?”", tools=[PV(501)]),
     ],
     "youdo": [

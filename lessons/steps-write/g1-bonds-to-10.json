@@ -158,7 +158,7 @@
  "wedo-1": {
   "goal": "We find: 1 + ? = 10",
   "steps": [
-   "Tiny wrote 1 + 0 = 10. But 1 + 0 is 1.",
+   "Dalal wrote 1 + 0 = 10. But 1 + 0 is 1.",
    "Put 1 counter on the ten frame.",
    "Count the empty squares: 9.",
    "So 1 + 9 = 10."

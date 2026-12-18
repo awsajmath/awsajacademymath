@@ -53,7 +53,7 @@ L = dict(
     wedo=[
         dict(prompt="Each cube is 1 cm³. Find the volume.", svg=cuboid(5, 2, 2, col="C"), work=LAY, a="10 × 2 = 20 cm³"),
         dict(prompt="Find the volume. Some cubes are hidden.", svg=S_w2, work=fr("{B} cubic units"), a="2 layers of 6 = 12, and 2 on top: 14 cubic units"),
-        dict(prompt="Tiny says the volume is 11 cm³. Circle Yes or No. Explain.", svg=cuboid(3, 3, 2, col="B"), work=yes_no() + lines(1),
+        dict(prompt="Reem says the volume is 11 cm³. Circle Yes or No. Explain.", svg=cuboid(3, 3, 2, col="B"), work=yes_no() + lines(1),
              a="No. 9 cubes in each layer and 2 layers: 9 × 2 = 18 cm³."),
     ],
     youdo=[
@@ -97,12 +97,12 @@ L["guide"] = guide(
            "Stacked solids: count each level, hidden cubes too.", "Cubic inches: the same counting, a new unit."],
     ido_watch=["<b>Counts only what is seen:</b> “What holds up the top cube?”", "<b>Adds the layers:</b> “3 layers of 6: that is 6 + 6 + 6, or 6 × 3.”"],
     talk="Partner A says the cubes in 1 layer. Partner B says the number of layers. Together say “___ × ___ = ___ cm³.” Swap.",
-    wedo_watch=["<b>Agrees with Tiny:</b> “Count 1 layer. How many layers?”", "<b>Misses the hidden cubes in a stack:</b> “Count the bottom level first: it is under everything.”"],
+    wedo_watch=["<b>Agrees with Reem:</b> “Count 1 layer. How many layers?”", "<b>Misses the hidden cubes in a stack:</b> “Count the bottom level first: it is under everything.”"],
     stuck="Build the shape with real cubes, then lift off 1 layer at a time.",
     indep="Check every student's first ★ problem within 2 minutes. Cubes on every table. Read each question aloud. The ★★★ box problem has grid paper.",
     skip="Protect: cubes in 1 layer × layers, hidden cubes. Leave the ★★★ problems until layers are secure.",
     exits=["9 × 2 = 18 cm³: uses cubes in a layer × layers.", "7 cm³: includes the hidden cube."],
-    show="Show the Tiny cuboid. “Tiny says 11 cm³. Do you agree? How many in 1 layer? How many layers?” (9 × 2 = 18.)",
+    show="Show Reem's cuboid. “Reem says 11 cm³. Do you agree? How many in 1 layer? How many layers?” (9 × 2 = 18.)",
     stems="“There are ___ cubes in each layer.” “There are ___ layers.” “___ × ___ = ___ cm³.” “There is a hidden cube under ___.”",
     support="Centimeter cubes, inch cubes, the volume explorer tool, a cuboid to pull apart.",
 )
@@ -140,8 +140,8 @@ attach(L, {
           "Frame: “___ × ___ = ___ cm³.”", "Build 1 layer.", "Counting only the front. Response: “The layer goes back too.”", tools=[V(5, 2, 2)]),
         N("In this problem we count a stacked solid.", "The big part is 2 layers of 6 = 12. 2 more cubes on top: 14 cubic units.", ["Count the big part in layers.", "Count the cubes on top.", "Add."],
           "Frame: “The volume is 14 cubic units.”", "Build it.", "Missing the hidden back cubes. Response: “Each layer is 3 by 2.”", tools=[V(3, 2, 2), V(1, 2, 1)]),
-        N("In this problem we check what Tiny says.", "1 layer is 3 by 3 = 9. 2 layers: 18. Tiny added 9 + 2.", ["Count 1 layer: 9.", "Count the layers: 2.", "9 × 2 = 18.", "Tiny is not right."],
-          "Frame: “Tiny is not right because ___.”", "Build 2 layers of 9.", "Agreeing with Tiny. Response: “2 layers of 9: is that 11?”", tools=[V(3, 3, 2)]),
+        N("In this problem we check what Reem says.", "1 layer is 3 by 3 = 9. 2 layers: 18. Reem added 9 + 2.", ["Count 1 layer: 9.", "Count the layers: 2.", "9 × 2 = 18.", "Reem is not right."],
+          "Frame: “Reem is not right because ___.”", "Build 2 layers of 9.", "Agreeing with Reem. Response: “2 layers of 9: is that 11?”", tools=[V(3, 3, 2)]),
     ],
     "youdo": [
         N("In this problem we count cubes.", "★ 1 layer of 4 by 2: 8 cm³.", ["Count the front row.", "Count the back row.", "Add."], "Frame: “The volume is 8 cm³.”",
@@ -223,7 +223,7 @@ _add_support(L, {
     ],
     "ido": [CS(3, 2, 3), ST([(3, 2), (2, 2), (1, 2)], "“6 + 4 + 2 = 12. The bottom cubes are hidden but they are there.”"), CS(4, 3, 2, "cubic inches")],
     "wedo": [CS(5, 2, 2), ST([(3, 2), (3, 2), (1, 2)], "“2 layers of 6 and 2 on top: 14.”"),
-             _S(["Build 1 layer: 3 rows of 3 = 9 cubes. Build a second layer.", "Count: 9 × 2 = 18, not 11."], ["Draw the 2 layers apart: 9 and 9."], "“Tiny added 9 + 2. 2 layers of 9 is 18.”",
+             _S(["Build 1 layer: 3 rows of 3 = 9 cubes. Build a second layer.", "Count: 9 × 2 = 18, not 11."], ["Draw the 2 layers apart: 9 and 9."], "“Reem added 9 + 2. 2 layers of 9 is 18.”",
                 [V(3, 3, 2), {"k": "array", "rows": 3, "cols": 3, "showTotal": True}])],
     "youdo": [CS(4, 2, 1), CS(2, 2, 3),
               _S(["Build A (3 by 2 by 2), B (4 by 1 by 2) and C (3 by 2 by 1).", "Count each: 12, 8, 6."], ["Draw each layer apart and count."], "“Count the cubes, not how tall it looks.”",

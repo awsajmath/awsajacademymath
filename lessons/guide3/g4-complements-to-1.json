@@ -112,10 +112,10 @@
   {
    "n": 13,
    "say": "Write both numbers as hundredths and add them.",
-   "ask": "Is Tiny right, and what do we add to 0.22 to make 1?",
+   "ask": "Is Fatima right, and what do we add to 0.22 to make 1?",
    "look_for": {
     "right": "False. 22 + 88 = 110 hundredths, more than 1. 0.22 + 0.78 = 1.",
-    "mistake": "Agrees with Tiny: makes each digit add to 10."
+    "mistake": "Agrees with Fatima: makes each digit add to 10."
    }
   },
   {

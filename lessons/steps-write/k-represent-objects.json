@@ -293,7 +293,7 @@
   "steps": [
    "Count the top row: 5.",
    "Count on along the bottom row: 6, 7, 8.",
-   "Tiny says 7.",
+   "Maha says 7.",
    "So circle False. The ten frame shows 8."
   ],
   "why": "5 on top and 3 below make 8, not 7.",

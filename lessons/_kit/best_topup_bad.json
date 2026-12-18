@@ -1,0 +1,1 @@
+[{"k": "numrods", "lengths": [9, 5], "aligned": false}, {"k": "symmetry", "line": "vertical", "complete": true}, {"k": "numrods", "lengths": [4, 2, 1], "trains": [[4, 2, 1]]}, {"k": "ratiotable", "rows": ["original cm", "new cm"], "pairs": [["?", 30], ["?", 15]], "answers": [6, 3]}, {"k": "ratiotable", "rows": ["original cm", "new cm"], "pairs": [["?", 9]], "answers": [3]}]

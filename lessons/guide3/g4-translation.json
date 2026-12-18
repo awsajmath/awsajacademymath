@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Compare A and B, and check how far each vertex moves.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Dana right?",
    "look_for": {
     "right": "No. B is bigger. Every vertex must move 3 squares.",
     "mistake": "Circles Yes: does not check the size."
@@ -157,7 +157,7 @@
   {
    "n": 18,
    "say": "Compare A and B, and check how far each vertex moves.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Dawood right?",
    "look_for": {
     "right": "No. B is bigger. Every vertex must move 3 squares.",
     "mistake": "Circles Yes: does not check the size."
@@ -166,7 +166,7 @@
   {
    "n": 19,
    "say": "Compare A and B, and check how far each vertex moves.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Lulwa right?",
    "look_for": {
     "right": "No. B is bigger. Every vertex must move 3 squares.",
     "mistake": "Circles Yes: does not check the size."
@@ -193,7 +193,7 @@
   {
    "n": 22,
    "say": "Compare A and B, and check how far each vertex moves.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Hamad right?",
    "look_for": {
     "right": "No. B is bigger. Every vertex must move 3 squares.",
     "mistake": "Circles Yes: does not check the size."
@@ -229,7 +229,7 @@
   {
    "n": 26,
    "say": "Compare A and B, and check how far each vertex moves.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Dana right?",
    "look_for": {
     "right": "No. B is bigger. Every vertex must move 3 squares.",
     "mistake": "Circles Yes: does not check the size."

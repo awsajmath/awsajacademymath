@@ -77,7 +77,7 @@ L = dict(
              work=frame(f'Each mark is worth {BOX}'), a="250. Marks are 250, 500, 750. 200: just before 250 · 400: between 250 and 500, closer to 500 · 900: between 750 and 1,000, closer to 1,000"),
         dict(stars=2, wide=True, prompt="Estimate where 506, 545 and 599 belong. Draw arrows.", svg=nl(500, 600, 1, labels="ends", red=[550], red_labels=True, draw=True, room=40, fs=26),
              work="", a="506: very close to 500 · 545: just before 550 (halfway) · 599: right next to 600"),
-        dict(stars=3, prompt="Tiny puts 109 here. Is Tiny right? Circle Yes or No.", svg=nl(100, 200, 1, labels="ends", arrows=[(190, "109")], draw=True, **H),
+        dict(stars=3, prompt="Dawood puts 109 here. Is Dawood right? Circle Yes or No.", svg=nl(100, 200, 1, labels="ends", arrows=[(190, "109")], draw=True, **H),
              work=yes_no() + frame("Draw a better arrow."), a="No. 109 is only 9 more than 100, so it goes just after 100, not near 200."),
         dict(stars=3, wide=True, prompt="Huda puts a number here. Draw an arrow for the same number on the other line.",
              svg=svg.stack(nl(0, 1000, 1, labels="ends", arrows=[(400, "")], fs=26), nl(0, 500, 1, labels="ends", draw=True, room=34, fs=26), gap=8),
@@ -111,7 +111,7 @@ L["guide"] = {
 <h4>Watch for</h4><ul><li><b>Everything at the midpoint:</b> “More or less than halfway? Which end is nearer?”</li><li><b>“Closer” unclear (ELL):</b> point: “closer = nearer.” Chorus “closer to ___.”</li></ul>
 <h4>If stuck</h4><p>Quarter the line and offer three choices, then ask them to explain.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. Accept sensible estimates: two partners can differ and both be right.</p>
-<h4>Skip if overloaded</h4><p>Protect: halfway, closer to, place and explain. Leave the ★★★ Tiny and Huda problems until closer-to on 100s is secure.</p>""",
+<h4>Skip if overloaded</h4><p>Protect: halfway, closer to, place and explain. Leave the ★★★ Dawood and Huda problems until closer-to on 100s is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>934 is closer to 900 than 1,000. Shows: closer-to reasoning between marks.</li><li>250 goes a quarter of the way along 0 to 1,000. Shows: placing and explaining an estimate.</li></ul>
 <h4>Show call</h4><p>Show Rami's arrow for 685 drawn just after 600 on a 0 to 1,000 line in 100s. “What mistake has Rami made? Show a better estimate.” (685 is past halfway between 600 and 700, so it is closer to 700.)</p>""",
     "Sheet": """<h4>Student sheet</h4><p>Page 1: the 4 warm-up boxes and the check. Then Learn, I Do and We Do with the teacher, You Do from ★, and the exit ticket alone.</p>
@@ -221,11 +221,11 @@ for p, g in zip(L["youdo"], [
         point="★★ No marks inside: use halfway (550) to estimate. 506 is only 6 past 500.",
         tell="“506 is very close to 500. 599 is very close to 600.”", ell="Frame: “___ is close to ___.”", tier2="Forced choice: “Near 500, near 550, or near 600?”",
         watch="Putting 506 near 600 (reading the 6). Response: “506 is only 6 more than 500.”"),
-    _gd(intro="In this problem we check where Tiny puts 109.",
+    _gd(intro="In this problem we check where Dawood puts 109.",
         steps=["Find halfway: 150.", "109 is less than halfway.", "109 is only 9 past 100.", "Circle No. Draw the arrow just after 100."],
         tools=[{"k": "numberline", "from": 100, "to": 200, "step": 10, "labels": [100, 150, 200], "marks": [{"at": 109, "show": "?"}], "answer": 109}],
-        point="★★★ Tiny's 109 is far too near 200: 109 is 100 and 9 more.",
-        tell="“Look at the ones: 109 is just after 100.”", ell="Frame: “Tiny is wrong because ___.”", tier2="Zoom: 100 to 110 on a ones line.",
+        point="★★★ Dawood's 109 is far too near 200: 109 is 100 and 9 more.",
+        tell="“Look at the ones: 109 is just after 100.”", ell="Frame: “Dawood is wrong because ___.”", tier2="Zoom: 100 to 110 on a ones line.",
         watch="Agreeing because 9 is big. Response: “109 is 100 and 9 more. Just after 100.”", reveals="Place value inside estimating. Skip if overloaded."),
     _gd(intro="In this problem we show the same number on two different lines.",
         steps=["Estimate Huda’s number: about 400.", "Find halfway on 0 to 500: 250.", "400 is past halfway, close to 500.", "Draw the arrow."],
@@ -427,7 +427,7 @@ set_nopencil(L, {
         dict(mode='tap', card='number', prompt='Point to the number the arrow shows.', choices=[314, 315, 316], answer=315, correct_when='Points to or taps 315: 315 · about 355 · about 385 (each interval is worth 10)', tool={'k': 'numberline', 'from': 300, 'to': 400, 'step': 10, 'labels': [300, 350, 400], 'marks': [{'at': 315, 'show': '?'}, {'at': 355, 'show': '?'}, {'at': 385, 'show': '?'}], 'answers': [315, 355, 385]}),
         dict(mode='build', prompt='Use the number line to show arrows.', correct_when='Builds it: 250. Marks are 250, 500, 750. 200: just before 250 · 400: between 250 and 500, closer to ...', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 250, 'labels': [0, 500, 1000], 'marks': [{'at': 250, 'show': '?'}, {'at': 750, 'show': '?'}], 'answers': [250, 750]}),
         dict(mode='build', prompt='Use the number line to show arrows.', correct_when='Builds it: 506: very close to 500 · 545: just before 550 (halfway) · 599: right next to 600', tool={'k': 'numberline', 'from': 500, 'to': 600, 'step': 50, 'labels': 'all', 'marks': [550]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tiny right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 109 is only 9 more than 100, so it goes just after 100, not near 200.', tool={'k': 'numberline', 'from': 100, 'to': 200, 'step': 10, 'labels': [100, 150, 200], 'marks': [{'at': 109, 'show': '?'}], 'answer': 109}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Dawood right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 109 is only 9 more than 100, so it goes just after 100, not near 200.', tool={'k': 'numberline', 'from': 100, 'to': 200, 'step': 10, 'labels': [100, 150, 200], 'marks': [{'at': 109, 'show': '?'}], 'answer': 109}),
         dict(mode='build', prompt='Use the tool to make an arrow for the same number on the other line.', correct_when='Builds it: 400 (a little less than halfway to 1,000). On 0 to 500, 400 is near the end: 100 before ...', tool={'k': 'numberline', 'from': 0, 'to': 1000, 'step': 500, 'labels': 'all', 'marks': [400]}),
     ],
     "exit": [

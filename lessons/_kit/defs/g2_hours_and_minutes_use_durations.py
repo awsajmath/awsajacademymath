@@ -63,7 +63,7 @@ L = dict(
         dict(prompt="It is 11:49. Draw the hands to show the time 52 minutes later.", wide=True, svg=start_draw(11, 49),
              work=fr("The time is {B}."), a="12:41 (11 minutes to 12:00, then 41 more)"),
         dict(prompt="Change 75 minutes to hours and minutes.", svg=None, work=fr("75 minutes = {B} hour and {B} minutes"), a="1 hour and 15 minutes"),
-        dict(prompt="A show starts at 5:00 p.m. It lasts 75 minutes. Tiny says: “It ends at 5:75.” Circle True or False. Explain why.", wide=True,
+        dict(prompt="A show starts at 5:00 p.m. It lasts 75 minutes. Amna says: “It ends at 5:75.” Circle True or False. Explain why.", wide=True,
              svg=None, work=TF + fr("It ends at {B} p.m."), a="False: 75 minutes = 1 hour and 15 minutes, so 6:15 p.m."),
     ],
     youdo=[
@@ -157,8 +157,8 @@ attach(L, {
           tools=[CK("11:49", "12:41")]),
         N("In this problem we change minutes to hours.", "75 = 60 + 15, and 60 minutes is 1 hour.", ["Take 60 out of 75.", "60 minutes = 1 hour.", "15 left: 1 hour and 15 minutes."],
           "Frame: “75 minutes = 1 hour and 15 minutes.”", "Use a 60 bar and a 15 bar.", "Writing 7 hours 5 minutes. Response: “1 hour is 60, not 10.”", tools=[HM]),
-        N("In this problem we check Tiny’s idea.", "5:75 is not a time: 75 minutes is 1 hour and 15 minutes, so 6:15.", ["75 = 60 + 15.", "5:00 + 1 hour = 6:00.", "+ 15 = 6:15.", "Circle False."],
-          "Frame: “Tiny is wrong because 60 minutes make 1 hour.”", "Show 75 minutes on a clock: once around and 15 more.", "Agreeing with 5:75. Response: “Can a clock show 75 minutes?”",
+        N("In this problem we check Amna’s idea.", "5:75 is not a time: 75 minutes is 1 hour and 15 minutes, so 6:15.", ["75 = 60 + 15.", "5:00 + 1 hour = 6:00.", "+ 15 = 6:15.", "Circle False."],
+          "Frame: “Amna is wrong because 60 minutes make 1 hour.”", "Show 75 minutes on a clock: once around and 15 more.", "Agreeing with 5:75. Response: “Can a clock show 75 minutes?”",
           tools=[CK("5:00", "6:15")]),
     ],
     "youdo": [

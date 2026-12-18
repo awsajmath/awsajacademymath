@@ -46,10 +46,10 @@
   {
    "id": "G2_Hundreds_tens_and_ones-exit-2",
    "n": 2,
-   "prompt": "Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.",
+   "prompt": "Nouf says: “2 tens, 6 ones and 3 hundreds is 263.” Is Nouf right? Circle Yes or No.",
    "kind": "text",
    "answer_line": "Yes No\nThe number is ___ .",
-   "read_aloud": "Say: \"Tiny says: “2 tens, 6 ones and 3 hundreds is 263.” Is Tiny right? Circle Yes or No.\" Point to the picture.",
+   "read_aloud": "Say: \"Nouf says: “2 tens, 6 ones and 3 hundreds is 263.” Is Nouf right? Circle Yes or No.\" Point to the picture.",
    "ccss": "2.NBT.A.1",
    "source_lesson": {
     "title": "Hundreds, tens and ones",
@@ -58,11 +58,11 @@
    },
    "answer": "No. The number is 326",
    "answer_full": "No. The number is 326",
-   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 386 52\" width=\"386\" height=\"52\"><rect x=\"3\" y=\"3\" width=\"380\" height=\"46\" rx=\"12\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"14\" y=\"22\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"15\">Tiny:</text><text x=\"14\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"15\">2 tens, 6 ones and 3 hundreds is 263.</text></svg>",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 386 52\" width=\"386\" height=\"52\"><rect x=\"3\" y=\"3\" width=\"380\" height=\"46\" rx=\"12\" fill=\"white\" stroke=\"#222\" stroke-width=\"2\"/><text x=\"14\" y=\"22\" font-family=\"Andika, sans-serif\" font-weight=\"700\" font-size=\"15\">Nouf:</text><text x=\"14\" y=\"42\" font-family=\"Andika, sans-serif\" font-size=\"15\">2 tens, 6 ones and 3 hundreds is 263.</text></svg>",
    "work": "<p class=\"frame\"><span class=\"pick\">Yes</span> <span class=\"pick\">No</span></p><p class=\"frame\">The number is <span class=\"box\"></span>.</p>",
    "teacher": {
-    "introduce": "In this problem we check Tiny's number.",
-    "say": "“Read it yourself. Is Tiny right?”",
+    "introduce": "In this problem we check Nouf's number.",
+    "say": "“Read it yourself. Is Nouf right?”",
     "ell": "Frame: “The number is ___.”",
     "tier2": "Allow a chart.",
     "if_stuck": "Reteach the prerequisite: hundreds go first. Write each part in an H T O chart."

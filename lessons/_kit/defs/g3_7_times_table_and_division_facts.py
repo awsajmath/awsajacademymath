@@ -60,7 +60,7 @@ L = dict(
         dict(stars=2, prompt="Circle True or False.", work=tf_rows("7 × 7 = 49", "56 ÷ 7 = 7", "8 × 7 = 7 × 8"), a="True; False (8); True"),
         dict(stars=3, prompt="Pencils come in packs of 7. A class has 9 packs. 6 pencils break. How many pencils are left?",
              work=frs("9 × 7 = {B}", "{B} − 6 = {B} pencils"), a="63; 63 − 6 = 57 pencils", multistep=True),
-        dict(stars=3, prompt="Tiny says: “5 cannot be shared equally into 7 groups, so 35 ÷ 7 has no answer.” Explain why Tiny is wrong.",
+        dict(stars=3, prompt="Dhiyab says: “5 cannot be shared equally into 7 groups, so 35 ÷ 7 has no answer.” Explain why Dhiyab is wrong.",
              work=frs("7 × {B} = 35", "35 ÷ 7 = {B}"), a="5; 5. 7 × 5 = 35, so 35 shares into 7 groups of 5.", multistep=True),
     ],
     exit=[
@@ -151,7 +151,7 @@ _NOTES = {
         N("In this problem we solve a 2-step problem.", "9 × 7 = 63; 63 − 6 = 57 left.", ["Multiply.", "Subtract."], "Pre-teach “packs”, “break”.", "Bar model.",
           "Stopping at 63. Response: “Some broke.”", tell="“2 steps.”", reveals="× 7 in context. Skip if overloaded.",
           tools=[EQG_T(9, 7), NL_T(55, 65, 1, marks=[63], jumps=[[63, 57, "−6"]])]),
-        N("In this problem we explain Tiny's mistake.", "7 × 5 = 35, so 35 shares into 7 groups of 5. Tiny shared the wrong number.", ["Find 7 × what = 35.", "Write why."],
+        N("In this problem we explain Dhiyab's mistake.", "7 × 5 = 35, so 35 shares into 7 groups of 5. Dhiyab shared the wrong number.", ["Find 7 × what = 35.", "Write why."],
           "Frame: “35 ÷ 7 = 5 because 7 × 5 = 35.”", "Counters.", "Agreeing. Response: “We share 35, not 5.”", tell="“Use the inverse.”",
           reveals="Uses the inverse to explain. Skip if overloaded.", tools=[BAR_T(35, 7, "?"), ARR_T(7, 5)]),
     ],

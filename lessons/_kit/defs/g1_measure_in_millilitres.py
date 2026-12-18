@@ -65,7 +65,7 @@ L = dict(
         dict(stars=2, prompt="Draw a line to show 40 mL.", svg=B10(0, write=True), work="", a="A line on the 40 mark"),
         dict(stars=3, wide=True, prompt="Circle the beaker with more water.", svg=labeled([B5(55), B5(75)], gap=40),
              work=choices(["A", "B"]), a="B (75 mL)"),
-        dict(stars=3, wide=True, prompt="Tiny says: “The water is on the line after 20, so it is 21 mL.” Explain why Tiny is wrong.",
+        dict(stars=3, wide=True, prompt="Fatima says: “The water is on the line after 20, so it is 21 mL.” Explain why Fatima is wrong.",
              svg=B5(25), work=frs("Each line is worth {B}.", "The volume is {B} mL."), a="5; 25"),
     ],
     exit=[
@@ -101,7 +101,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Beakers, water and a teaspoon at a station. Read each question aloud.",
     skip="Protect: read a level on a line worth 10. Leave lines worth 5 and Explain why until that is secure.",
     exits=["20 mL: reads a level on a line.", "85 mL: reads a line worth 5 (80, 85)."],
-    show="Show the beaker at 25 mL with lines worth 5. “Tiny says 21 mL. Who is right?”",
+    show="Show the beaker at 25 mL with lines worth 5. “Fatima says 21 mL. Who is right?”",
     stems="“Each line is worth ___.” “The volume is ___ mL.” “Halfway between ___ and ___ is ___.”",
     support="Clear beakers with an mL scale, water or rice, a teaspoon, a number line in 5s and 10s.",
 )
@@ -158,8 +158,8 @@ attach(L, {
         N("In this problem we compare 2 volumes.", "A is 55 mL, B is 75 mL. 75 is more, so B has more.", ["Read A.", "Read B.", "Circle B."],
           "Frame: “B has more water than A.”", "Read each with a partner.", "Circling A. Response: “Which number is greater?”",
           tell="“Read both first.”", reveals="Reads and compares. Skip if overloaded.", tools=[JG(55, 5), JG(75, 5)]),
-        N("In this problem Tiny is wrong.", "Each line is worth 5, not 1. The line after 20 is 25.", ["Count the lines from 20 to 30.", "Write 5.", "Write 25."],
-          "Frame: “Each line is worth 5.”", "Count in 5s on a number line.", "Agreeing with Tiny. Response: “Is each line worth 1?”",
+        N("In this problem Fatima is wrong.", "Each line is worth 5, not 1. The line after 20 is 25.", ["Count the lines from 20 to 30.", "Write 5.", "Write 25."],
+          "Frame: “Each line is worth 5.”", "Count in 5s on a number line.", "Agreeing with Fatima. Response: “Is each line worth 1?”",
           tell="“Check the interval.”", reveals="Explains the interval. Skip if overloaded.", tools=[JG(25, 5)]),
     ],
     "exit": [

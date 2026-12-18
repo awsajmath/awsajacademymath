@@ -13,7 +13,7 @@
   {"n": 11, "say": "Move the 3 tens and the 5 ones one place right.", "ask": "Does dividing make the number bigger or smaller?", "look_for": {"right": "3.5", "mistake": "Writes 350: moves the digits left."}},
   {"n": 12, "say": "Reem says you cannot divide 13 by 10.", "ask": "Can the digits of 13 move one place right?", "look_for": {"right": "Disagree: 13 ÷ 10 = 1.3", "mistake": "Agrees: thinks only multiples of 10 can be divided by 10."}},
   {"n": 13, "say": "Split 56 into 50 and 6, then divide each part.", "ask": "What is 6 ÷ 10?", "look_for": {"right": "5 + 0.6 = 5.6", "mistake": "Writes 5.06: puts 6 in the hundredths."}},
-  {"n": 14, "say": "Tiny says 37 ÷ 10 = 370.", "ask": "Does dividing make the number bigger or smaller?", "look_for": {"right": "No, Tiny moved the digits left; 37 ÷ 10 = 3.7", "mistake": "Says yes: thinks dividing by 10 adds a 0."}},
+  {"n": 14, "say": "Ebtisam says 37 ÷ 10 = 370.", "ask": "Does dividing make the number bigger or smaller?", "look_for": {"right": "No, Ebtisam moved the digits left; 37 ÷ 10 = 3.7", "mistake": "Says yes: thinks dividing by 10 adds a 0."}},
   {"n": 15, "say": "In this problem we divide 80 and 8 by 10.", "ask": "What is 8 ÷ 10?", "look_for": {"right": "8 and 0.8", "mistake": "Writes 0.8 for both."}},
   {"n": 16, "say": "Move every digit of 24 one place right.", "ask": "Which way do the digits move?", "look_for": {"right": "2.4", "mistake": "Writes 240: moves the digits left."}},
   {"n": 17, "say": "In this problem we divide 3 numbers by 10.", "ask": "What is 48 ÷ 10?", "look_for": {"right": "3.7, 4.8 and 9.9", "mistake": "Writes 9.09."}},
@@ -26,5 +26,5 @@
   {"n": 24, "say": "Check if 11 ÷ 10 = 1.1.", "ask": "Where does the 1 ten go?", "look_for": {"right": "True: 1 ten becomes 1 one, 1 one becomes 1 tenth", "mistake": "Circles False: thinks 11 cannot be divided by 10."}},
   {"n": 25, "say": "Cut 68 cm into 10 equal pieces.", "ask": "Is a piece longer or shorter than the ribbon?", "look_for": {"right": "6.8 cm", "mistake": "Writes 680 cm: multiplies by 10."}},
   {"n": 26, "say": "Divide 47 by 10 and tell where the 7 goes.", "ask": "What place does the 7 move to?", "look_for": {"right": "4.7: the 7 ones become 7 tenths", "mistake": "Says the point moves, not the digits."}},
-  {"n": 27, "say": "Tiny says 37 ÷ 10 = 370.", "ask": "Does dividing make the number bigger or smaller?", "look_for": {"right": "No, Tiny moved the digits left; 37 ÷ 10 = 3.7", "mistake": "Says yes: thinks dividing by 10 adds a 0."}}
+  {"n": 27, "say": "Ebtisam says 37 ÷ 10 = 370.", "ask": "Does dividing make the number bigger or smaller?", "look_for": {"right": "No, Ebtisam moved the digits left; 37 ÷ 10 = 3.7", "mistake": "Says yes: thinks dividing by 10 adds a 0."}}
  ]}

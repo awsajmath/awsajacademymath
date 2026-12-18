@@ -94,7 +94,7 @@
   "answer": "10% of 3,420 = 342."
  },
  "wedo-1": {
-  "goal": "We decide: is Tiny right that the number is 20?",
+  "goal": "We decide: is Maha right that the number is 20?",
   "steps": [
    "10% is 1 of 10 parts. 1 part is 200.",
    "The whole must be bigger than 200.",

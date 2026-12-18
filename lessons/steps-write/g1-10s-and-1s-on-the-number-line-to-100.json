@@ -131,15 +131,15 @@
    "The line starts at 28. It ends at 38.",
    "There are 10 intervals from 28 to 38. Each interval is 1.",
    "Count on in 1s from 28: 29, 30, 31.",
-   "So Tiny is wrong. The arrow is on 31."
+   "So Asma is wrong. The arrow is on 31."
   ],
-  "why": "Tiny counted in 10s, but each interval is 1.",
+  "why": "Asma counted in 10s, but each interval is 1.",
   "say": [
    "Each interval is 1.",
    "Not 10.",
    "The arrow is on 31."
   ],
-  "answer": "Tiny is wrong. The arrow is on 31."
+  "answer": "Asma is wrong. The arrow is on 31."
  },
  "wedo-3": {
   "goal": "We find: the missing numbers.",

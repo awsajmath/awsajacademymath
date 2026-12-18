@@ -120,7 +120,7 @@
   },
   {
    "n": 14,
-   "say": "Tiny is right that 5 + 10 = 15, but another rule works too.",
+   "say": "Lulwa is right that 5 + 10 = 15, but another rule works too.",
    "ask": "What times 5 makes 15?",
    "look_for": {
     "right": "Yes: × 3. 5 × 3 = 15.",

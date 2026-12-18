@@ -58,9 +58,9 @@ L = dict(
     wedo=[
         dict(prompt="Draw a hexagon.", svg=paper(**SQ), work=sv("hexagon"), a="e.g. an L shape or a long hexagon. A hexagon has 6 sides and 6 vertices.",
              notes="ASK: 'How many sides does a hexagon have?' (6.) Partners: one draws, one counts each side aloud. Stop at 6, join to the start. Check: count the vertices too: 6."),
-        dict(prompt="Tiny drew a triangle. Is it a triangle?", svg=paper(**SQ, draw=[dict(p=[(5, 1), (8, 6), (2, 6)], wobble=True, fill="green")], write=False),
+        dict(prompt="Nouf drew a triangle. Is it a triangle?", svg=paper(**SQ, draw=[dict(p=[(5, 1), (8, 6), (2, 6)], wobble=True, fill="green")], write=False),
              work=yes_no() + frame(f'The sides are not {GAP}'), a="No. The sides are not straight.",
-             notes="ASK: 'Has Tiny drawn a triangle? Why?' Run a ruler along a side: it bends. SAY: 'A triangle has 3 straight sides. Tiny's sides are curved, so it is not a triangle.'"),
+             notes="ASK: 'Has Nouf drawn a triangle? Why?' Run a ruler along a side: it bends. SAY: 'A triangle has 3 straight sides. Nouf's sides are curved, so it is not a triangle.'"),
         dict(prompt="Khadija's shape has 4 vertices. It is not a square or a rectangle. Draw it.", svg=paper(**SQ, kind="dot"), work=frame(f'It has {BOX} sides.'), a="any 4-sided shape that is not a square or a rectangle (e.g. a kite). It has 4 sides.",
              notes="ASK: 'How many vertices? So how many sides?' (4.) SAY: 'It can not be a square or a rectangle.' Draw a kite together, counting vertices. ASK: 'Is there more than one answer?' (Yes, lots of different 4-sided shapes.)"),
         dict(prompt="Paint hides part of Mo's shape. Can it be a triangle?",
@@ -102,7 +102,7 @@ L["guide"] = {
 <h4>Routine</h4><p>Name it, count the sides, draw and count, check straight.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Name the shape: how many sides and vertices?</li><li>Find a start dot or corner on the grid.</li><li>Draw one straight side along the grid; count “1”.</li><li>Turn at a vertex; draw the next side; keep counting.</li><li>Stop when the count is right; join back to the start.</li><li>Check: right number of sides, all straight? Then draw a different one.</li></ol>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A draws, partner B counts each side aloud; swap.</p>
-<h4>Watch for</h4><ul><li><b>Wobbly sides (Tiny):</b> “Are the sides straight? Use a ruler or the grid.”</li><li><b>Paint hides the shape:</b> “It has at least 4 sides, so it can not be a triangle.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Wobbly sides (Nouf):</b> “Are the sides straight? Use a ruler or the grid.”</li><li><b>Paint hides the shape:</b> “It has at least 4 sides, so it can not be a triangle.”</li></ul>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ drawing within 2 minutes. Rulers on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: draw a square, rectangle, triangle and hexagon accurately. Leave the ★★★ octagon and the instructions problem until basic drawing is secure.</p>""",
     "Exit": """<h4>Exit ticket (about 4 minutes)</h4><ul><li>Draw a shape with 5 straight sides: a pentagon. Shows: draws and names by counting sides.</li><li>Two identical rectangles: true. Shows: the same shape can be drawn more than once.</li></ul>
@@ -139,7 +139,7 @@ for p, g in zip(L["ido"], [
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we draw a hexagon.", point="A hexagon is any shape with 6 straight sides.", say="“How many sides does a hexagon have? Count as you draw.”", ell="Partner A draws, partner B counts aloud.",
         tier2="Give a hexagon tile to trace, then copy it.", watch="Drawing 5 sides and calling it a hexagon. Response: “Count each side out loud. Stop at 6.”"),
-    _gd(intro="In this problem we check Tiny's triangle.", point="Sides must be straight; Tiny's shape is not a triangle.", say="“Are the sides straight? Check with a ruler.”", student="“It is not a triangle because the sides are not straight.”",
+    _gd(intro="In this problem we check Nouf's triangle.", point="Sides must be straight; Nouf's shape is not a triangle.", say="“Are the sides straight? Check with a ruler.”", student="“It is not a triangle because the sides are not straight.”",
         ell="Gesture: flat hand for straight, wavy hand for curved.", tier2="Lay a ruler along each side.",
         watch="Saying yes because it looks like a triangle. Response: “Count the straight sides. Are there any?”"),
     _gd(intro="In this problem we draw Khadija's shape with 4 vertices.", point="4 vertices means 4 sides. A 4-sided shape does not have to be a square or a rectangle.", say="“Is there more than one answer?”", student="“My shape has 4 vertices and 4 sides. It is not a square.”",
@@ -235,7 +235,7 @@ SUP = {
     "ido": [DRAW("rectangle", 4), DRAW("triangle", 3, DT)],
     "wedo": [
         DRAW("hexagon", 6),
-        S(["Lay a ruler along each side of Tiny's shape.", "The ruler does not touch all the side: it bends."], ["Trace the sides with a finger: curved.", "Draw a real triangle beside it with a ruler."],
+        S(["Lay a ruler along each side of Nouf's shape.", "The ruler does not touch all the side: it bends."], ["Trace the sides with a finger: curved.", "Draw a real triangle beside it with a ruler."],
           "“A triangle has 3 straight sides. Curved sides do not count.”", [SH("triangle")]),
         S(["Put 4 counters on dots, not in a box shape.", "Join them with an elastic band on a geoboard.", "Count: 4 sides, 4 vertices."],
           ["Draw 4 dots, then join them.", "Check: are the sides equal? Square corners? If not, it is not a square or a rectangle."],

@@ -13,7 +13,7 @@
   {"n": 11, "say": "Count the gaps again: there are 4.", "ask": "What is each interval worth?", "look_for": {"right": "25", "mistake": "Writes 20: counts 5 marks."}},
   {"n": 12, "say": "Find what each interval is worth first.", "ask": "What numbers do the arrows point to?", "look_for": {"right": "30 and 80", "mistake": "Writes 3 and 8: counts the marks."}},
   {"n": 13, "say": "This scale starts at 100, not 0.", "ask": "What number does the arrow point to?", "look_for": {"right": "150", "mistake": "Writes 50: starts counting at 0."}},
-  {"n": 14, "say": "Check the end number: 200 ÷ 10.", "ask": "Is Tiny right?", "look_for": {"right": "False. It counts in 20s.", "mistake": "Circles True: does not check the end number."}},
+  {"n": 14, "say": "Check the end number: 200 ÷ 10.", "ask": "Is Ebtisam right?", "look_for": {"right": "False. It counts in 20s.", "mistake": "Circles True: does not check the end number."}},
   {"n": 15, "say": "Split the 100 into the equal gaps.", "ask": "What is each interval worth?", "look_for": {"right": "50", "mistake": "Writes 1: counts the marks, not what each is worth."}},
   {"n": 16, "say": "Find what each interval is worth, then count on.", "ask": "What number does the arrow point to?", "look_for": {"right": "75", "mistake": "Writes 3: counts the marks, not what each is worth."}},
   {"n": 17, "say": "The end number is 200, not 100.", "ask": "What number does the arrow point to?", "look_for": {"right": "150", "mistake": "Writes 75: uses 100 as the end."}},
@@ -23,6 +23,6 @@
   {"n": 21, "say": "Find what each interval is worth, then count on.", "ask": "What numbers go on the marks?", "look_for": {"right": "20, 40, 60, 80", "mistake": "Writes 10, 20, 30: counts in 10s."}},
   {"n": 22, "say": "The end number is 200.", "ask": "What number does the arrow point to?", "look_for": {"right": "120", "mistake": "Writes 60: uses 100 as the end."}},
   {"n": 23, "say": "There are 5 gaps, so find what each one is worth.", "ask": "How does the scale count?", "look_for": {"right": "c) in 20s", "mistake": "Circles in 5s: counts the 5 gaps."}},
-  {"n": 24, "say": "Check the end number of each scale.", "ask": "Why is Tiny wrong?", "look_for": {"right": "50; 100", "mistake": "Writes 50 for both arrows."}},
+  {"n": 24, "say": "Check the end number of each scale.", "ask": "Why is Rashid wrong?", "look_for": {"right": "50; 100", "mistake": "Writes 50 for both arrows."}},
   {"n": 25, "say": "The end number is 200.", "ask": "What number does the arrow point to?", "look_for": {"right": "120", "mistake": "Writes 60: uses 100 as the end."}}
  ]}

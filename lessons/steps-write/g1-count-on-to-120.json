@@ -300,12 +300,12 @@
   "answer": "The missing numbers are 98, 100, 107, 109, 118 and 120."
  },
  "youdo-7": {
-  "goal": "We find: the number after 109. Tiny says 200.",
+  "goal": "We find: the number after 109. Maha says 200.",
   "steps": [
-   "Tiny says 108, 109, 200.",
+   "Maha says 108, 109, 200.",
    "The number after 109 is 1 more.",
    "109 and 1 more make a new ten: 110.",
-   "200 is not 1 more. Tiny is wrong.",
+   "200 is not 1 more. Maha is wrong.",
    "So after 109 comes 110, not 200."
   ],
   "why": "1 more than 109 is 110. The number grows by just 1.",

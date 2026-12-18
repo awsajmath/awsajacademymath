@@ -9,7 +9,7 @@
   {"n": 7, "say": "Line up the end with 0 and read the other end.", "ask": "How many mm are in 1 cm?", "look_for": {"right": "10 mm", "mistake": "Says 1 cm and 1 mm are the same size."}},
   {"n": 8, "say": "I line up the end with 0 and read the number.", "ask": "How long is the line?", "look_for": {"right": "8 cm", "mistake": "Starting at 1 and writing 7."}},
   {"n": 9, "say": "Each cm is 10 mm, so I count the small marks too.", "ask": "How long is the line in mm?", "look_for": {"right": "45 mm", "mistake": "Writes 4: reads the cm and forgets the small mm marks."}},
-  {"n": 10, "say": "Look where the line starts before you agree with Tiny.", "ask": "Is Tiny right?", "look_for": {"right": "No. The line starts at 2, not 0. It is 6 cm long.", "mistake": "Says yes: reads 8 at the end and forgets the line starts at 2."}},
+  {"n": 10, "say": "Look where the line starts before you agree with Badr.", "ask": "Is Badr right?", "look_for": {"right": "No. The line starts at 2, not 0. It is 6 cm long.", "mistake": "Says yes: reads 8 at the end and forgets the line starts at 2."}},
   {"n": 11, "say": "Count the cm in 10s, then add the small marks.", "ask": "How long is the line in mm?", "look_for": {"right": "63 mm", "mistake": "Writes 6: reads the cm and forgets the small mm marks."}},
   {"n": 12, "say": "Put your pencil at 0 and draw to 6.", "ask": "How long is your line?", "look_for": {"right": "a 6 cm line", "mistake": "Starting at the edge of the ruler."}},
   {"n": 13, "say": "Change 40 mm to cm before you draw.", "ask": "How long is your line in cm?", "look_for": {"right": "a 4 cm line (40 mm = 4 cm)", "mistake": "Drawing a 40 cm line."}},

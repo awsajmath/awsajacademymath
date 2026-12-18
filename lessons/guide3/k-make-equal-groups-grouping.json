@@ -10,7 +10,7 @@
   {"n": 8, "say": "Let's circle groups of 2.", "ask": "How many groups of 2 are there?", "look_for": {"right": "4", "mistake": "Says 8: counts the balls, not the groups."}},
   {"n": 9, "say": "Let's circle 6 children in groups of 3.", "ask": "How many groups of 3 are there?", "look_for": {"right": "2", "mistake": "Says 6: counts the children, not the groups."}},
   {"n": 10, "say": "Let's circle groups of 4.", "ask": "How many groups of 4 are there?", "look_for": {"right": "2", "mistake": "Says 8: counts the objects, not the groups."}},
-  {"n": 11, "say": "Tiny says 12 counters make 6 groups of 2.", "ask": "Is Tiny right?", "look_for": {"right": "True. Count the rings: 6 groups of 2.", "mistake": "Circles False: thinks 12 counters means 12 groups."}},
+  {"n": 11, "say": "Hamad says 12 counters make 6 groups of 2.", "ask": "Is Hamad right?", "look_for": {"right": "True. Count the rings: 6 groups of 2.", "mistake": "Circles False: thinks 12 counters means 12 groups."}},
   {"n": 12, "say": "Let's circle groups of 5.", "ask": "How many groups of 5 are there?", "look_for": {"right": "4", "mistake": "Rings 10 as 1 group."}},
   {"n": 13, "say": "Count the rings.", "ask": "How many groups of 2 are there?", "look_for": {"right": "3", "mistake": "Writes 6: counts the objects, not the groups."}},
   {"n": 14, "say": "Count the rings.", "ask": "How many groups of 3 are there?", "look_for": {"right": "3", "mistake": "Writes 9: counts the objects, not the groups."}},
@@ -21,6 +21,6 @@
   {"n": 19, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: 3 · 2: 3 · 3: 2 · 4: No. One group has 2. · 5: 4 · 6: b) 5", "mistake": "Writes 6: counts the objects, not the groups."}},
   {"n": 20, "say": "Show me what you learned today.", "ask": "How many groups of 5 are there?", "look_for": {"right": "3", "mistake": "Writes 15: counts the counters, not the groups."}},
   {"n": 21, "say": "Let's circle groups of 10.", "ask": "How many groups of 10 are there?", "look_for": {"right": "2", "mistake": "Writes 20: counts the objects, not the groups."}},
-  {"n": 22, "say": "Tiny says 8 counters make 4 groups of 2.", "ask": "Is Tiny right?", "look_for": {"right": "True. Circle groups of 2: 4 groups.", "mistake": "Circles False without grouping."}},
+  {"n": 22, "say": "Rania says 8 counters make 4 groups of 2.", "ask": "Is Rania right?", "look_for": {"right": "True. Circle groups of 2: 4 groups.", "mistake": "Circles False without grouping."}},
   {"n": 23, "say": "Let's circle groups of 10.", "ask": "How many groups of 10 are there?", "look_for": {"right": "3", "mistake": "Writes 30: counts the counters, not the groups."}}
  ]}

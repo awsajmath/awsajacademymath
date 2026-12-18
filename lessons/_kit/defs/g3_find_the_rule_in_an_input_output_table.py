@@ -51,9 +51,9 @@ L = dict(
              notes="Partners: 3 to 13. 'What do we do?' (add 10.) Check 5 + 10 = 15. Then 9 + 10 = 19."),
         dict(prompt="Find the rule. Write the missing output.", svg=IO([2, 3, 4, 6], [6, 9, 12, None]), a="multiply by 3. 18",
              notes="ASK: '2 to 6: add 4? Check 3 + 4 = 7. No.' Try × 3: 2 × 3 = 6, 3 × 3 = 9. Then 6 × 3 = 18."),
-        dict(prompt="Tiny says, “The rule is add 2.” Circle Yes or No.", svg=IO([2, 3, 4], [4, 6, 8], rule=None, fs=44, cw=90, ch=80),
+        dict(prompt="Dawood says, “The rule is add 2.” Circle Yes or No.", svg=IO([2, 3, 4], [4, 6, 8], rule=None, fs=44, cw=90, ch=80),
              work=choices(["Yes", "No"]) + f'<p class="big">3 + 2 = {BOX}</p>', a="No. 3 + 2 = 5, not 6. The rule is multiply by 2.",
-             notes="Check Tiny's rule on every pair: 2 + 2 = 4 works, 3 + 2 = 5 does not. SAY: 'A rule must work for every pair.' Find the real rule: × 2."),
+             notes="Check Dawood's rule on every pair: 2 + 2 = 4 works, 3 + 2 = 5 does not. SAY: 'A rule must work for every pair.' Find the real rule: × 2."),
         dict(prompt="1 table has 4 chairs. Write the missing numbers.", svg=IO([1, 2, 3, 4], [4, 8, None, None], heads=("Tables", "Chairs"), hw=118, rule=None),
              a="12, 16 (multiply by 4)",
              notes="ASK: '1 table, 4 chairs. 2 tables?' (8.) 'What is the rule?' (multiply by 4.) 3 × 4 = 12, 4 × 4 = 16."),
@@ -103,7 +103,7 @@ L["guide"] = {
     "I Do": """<h4>Teaching route</h4><ol><li>Add 4: every pair works.</li><li>1 → 5 looks like add 4, but 2 → 10: the rule is multiply by 5.</li><li>Use a given rule (subtract 3) to fill the table.</li></ol>
 <h4>Watch for</h4><ul><li><b>Rule from the Out row only:</b> “Go from In to Out, top to bottom.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A says the rule, partner B checks it on every pair.</p>
-<h4>Watch for</h4><ul><li><b>Accepting Tiny's rule after one pair:</b> “Check the next pair too.”</li></ul>
+<h4>Watch for</h4><ul><li><b>Accepting Dawood's rule after one pair:</b> “Check the next pair too.”</li></ul>
 <h4>If stuck</h4><p>Add rules only, with numbers under 20 and a number line.</p>""",
     "You Do": """<h4>Independent work</h4><p>Check every student's first ★ problem within 2 minutes. A number line and a multiplication chart on the tables.</p>
 <h4>Skip if overloaded</h4><p>Protect: find an add or multiply rule, use a given rule. Leave missing inputs and the ★★★ problems until rules are secure.</p>""",
@@ -152,8 +152,8 @@ for p, g in zip(L["wedo"], [
     _gd(intro="We find the rule and the missing output.", steps=["2 → 6: add 4? Check 3 + 4 = 7. No.", "Try × 3: 2 × 3 = 6, 3 × 3 = 9, 4 × 3 = 12.", "6 × 3 = 18."],
         tools=[{"k": "multchart", "col": 3}, {"k": "array", "rows": 3, "cols": 6, "showTotal": True}], point="Add 4 fails for 3 → 9; 3 groups of each input works for every pair.", student="“The rule is multiply by 3.”",
         ell="Frame: “The rule is ___. Check: ___ → ___.”", tier2="Look down the 3 column.", watch="Writing 15 (adds 3 along the Out row). Response: “6 is the input. 6 × 3?”"),
-    _gd(intro="Tiny says the rule is add 2. Is Tiny right?", steps=["Check 2 + 2 = 4: yes.", "Check 3 + 2 = 5: not 6.", "Circle No. The rule is multiply by 2."],
-        tools=[{"k": "multchart", "col": 2}], point="Tiny's rule works for 2 → 4 only; a rule must work for every pair.", student="“No. 3 + 2 = 5, not 6.”",
+    _gd(intro="Dawood says the rule is add 2. Is Dawood right?", steps=["Check 2 + 2 = 4: yes.", "Check 3 + 2 = 5: not 6.", "Circle No. The rule is multiply by 2."],
+        tools=[{"k": "multchart", "col": 2}], point="Dawood's rule works for 2 → 4 only; a rule must work for every pair.", student="“No. 3 + 2 = 5, not 6.”",
         ell="Thumbs up or down, then the frame.", tier2="Check each pair with counters.", watch="Circling Yes after one pair. Response: “Check the next pair.”"),
     _gd(intro="1 table has 4 chairs. How many chairs for 3 and 4 tables?", steps=["1 table → 4 chairs.", "2 tables → 8 chairs.", "The rule is multiply by 4.", "3 × 4 = 12, 4 × 4 = 16."],
         tools=[{"k": "equalgroups", "groups": 4, "each": 4, "item": "chairs"}, {"k": "multchart", "col": 4}], point="Each table adds 4 more chairs, so chairs = tables × 4.", student="“3 tables have 12 chairs.”",
@@ -234,7 +234,7 @@ SUP = {
         S(["Make 3 groups of 2 cubes: 6.", "Make 3 groups of 3: 9. 3 groups of 4: 12.", "Make 3 groups of 6: 18."], ["Draw arrows In to Out.", "Write × 3 on each arrow."],
           "“Add 4 fails at 3 → 9. Times 3 works for every pair.”", "Read down the 3 column on the chart.", RT("× 3", [2, 3, 4, 6], [6, 9, 12, "?"])),
         S(["Make 3 cubes. Add 2: 5 cubes.", "Look at the table: 6. Not the same.", "Make 2 groups of 3: 6."], ["Write 2 + 2 = 4 ✓ and 3 + 2 = 5 ✗.", "Write 3 × 2 = 6 ✓."],
-          "“Tiny's rule works for one pair. It must work for every pair.”", "A partner plays Tiny; the other checks.", RT("× 2", [2, 3, 4], [4, 6, 8])),
+          "“Dawood's rule works for one pair. It must work for every pair.”", "A partner plays Dawood; the other checks.", RT("× 2", [2, 3, 4], [4, 6, 8])),
         S(["Put 4 chairs at 1 table (use cubes).", "Add a table and 4 more chairs each time.", "Count the chairs: 4, 8, 12, 16."], ["Draw 3 tables with 4 chairs each.", "Count in 4s."],
           "“Each table brings 4 chairs, so chairs = tables × 4.”", "Act it out with real classroom chairs.", RT("× 4", [1, 2, 3, 4], [4, 8, "?", "?"]), {"k": "equalgroups", "groups": 3, "each": 4, "item": "chairs"}),
     ],

@@ -324,15 +324,15 @@
    "Count all the equal parts of the bar: 4.",
    "Count the shaded parts: 4.",
    "All 4 parts are shaded, so 4 fourths is the whole bar.",
-   "So Tiny is not right: circle No. 4 fourths = 1 whole."
+   "So Faisal is not right: circle No. 4 fourths = 1 whole."
   ],
   "why": "4 fourths is all 4 equal parts, so it is exactly 1 whole, not less.",
   "say": [
    "4 fourths make 1 whole.",
-   "Tiny is not right.",
+   "Faisal is not right.",
    "I circle No."
   ],
-  "answer": "Tiny is not right: 4 fourths = 1 whole."
+  "answer": "Faisal is not right: 4 fourths = 1 whole."
  },
  "warm-2": {
   "goal": "We find: the total of 50 dh, 25 dh and 10 dh.",

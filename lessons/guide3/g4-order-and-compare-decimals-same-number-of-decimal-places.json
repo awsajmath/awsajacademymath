@@ -103,10 +103,10 @@
   {
    "n": 12,
    "say": "The tenths decide first.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Joud right?",
    "look_for": {
     "right": "No. 3 tenths are more than 2 tenths, so 0.312 is greater.",
-    "mistake": "Agrees with Tiny: looks at the 9s."
+    "mistake": "Agrees with Joud: looks at the 9s."
    }
   },
   {

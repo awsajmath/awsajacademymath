@@ -201,10 +201,10 @@
   },
   {
    "n": 23,
-   "say": "Tiny forgot one angle.",
-   "ask": "Is Tiny right?",
+   "say": "Amna forgot one angle.",
+   "ask": "Is Amna right?",
    "look_for": {
-    "right": "False. Tiny left out 60°: x = 180 − 105 = 75°.",
+    "right": "False. Amna left out 60°: x = 180 − 105 = 75°.",
     "mistake": "Agreeing with 135° and forgetting the 60°."
    }
   },

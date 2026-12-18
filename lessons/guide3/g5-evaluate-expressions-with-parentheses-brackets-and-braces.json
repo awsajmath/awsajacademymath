@@ -111,11 +111,11 @@
   },
   {
    "n": 13,
-   "say": "Work from the inside out, then check Tiny's answer.",
-   "ask": "Is Tiny correct?",
+   "say": "Work from the inside out, then check Jaber's answer.",
+   "ask": "Is Jaber correct?",
    "look_for": {
-    "right": "No. ( ) = 2 · [ ] = 4 · Answer 12. Tiny did 3 × 2 + 2 (left to right).",
-    "mistake": "Says yes: works 3 × 2 + 2 left to right like Tiny."
+    "right": "No. ( ) = 2 · [ ] = 4 · Answer 12. Jaber did 3 × 2 + 2 (left to right).",
+    "mistake": "Says yes: works 3 × 2 + 2 left to right like Jaber."
    }
   },
   {

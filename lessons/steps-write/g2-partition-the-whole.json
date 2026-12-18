@@ -336,7 +336,7 @@
   "answer": "7/28 of the class drink juice."
  },
  "youdo-7": {
-  "goal": "We decide: is Tiny right that 3/8 + 3/8 = 1?",
+  "goal": "We decide: is Rania right that 3/8 + 3/8 = 1?",
   "steps": [
    "1 whole is 8 eighths.",
    "3 eighths + 3 eighths = 6 eighths.",
@@ -344,7 +344,7 @@
    "3 and 5 make 8.",
    "So it is false. 3/8 + 5/8 = 1."
   ],
-  "why": "3 + 3 = 6, not 8. Tiny needs 5 eighths, not 3.",
+  "why": "3 + 3 = 6, not 8. Rania needs 5 eighths, not 3.",
   "say": [
    "1 whole is 8 eighths.",
    "3 + 3 = 6, not 8.",

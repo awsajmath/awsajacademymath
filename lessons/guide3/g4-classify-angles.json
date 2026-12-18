@@ -97,7 +97,7 @@
    "ask": "Are angles x and y acute or obtuse?",
    "look_for": {
     "right": "False. Both angles are 130°, so both are obtuse. The length of the lines does not change the angle.",
-    "mistake": "Agrees with Tiny: thinks shorter lines make a smaller angle."
+    "mistake": "Agrees with Bilal: thinks shorter lines make a smaller angle."
    }
   },
   {

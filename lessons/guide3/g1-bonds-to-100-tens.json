@@ -12,9 +12,9 @@
   {"n": 10, "say": "Count the white rows.", "ask": "What goes with 70 to make 100?", "look_for": {"right": "30", "mistake": "Writes 3 instead of 30."}},
   {"n": 11, "say": "Count the yellow rows first.", "ask": "What goes with 50 to make 100?", "look_for": {"right": "50 + 50 = 100", "mistake": "Writes 5 instead of 50."}},
   {"n": 12, "say": "Think about what goes with 9 to make 10.", "ask": "What goes with 90 to make 100?", "look_for": {"right": "10", "mistake": "Writes 1 instead of 10."}},
-  {"n": 13, "say": "Both numbers must become tens.", "ask": "Is 30 + 7 really 100?", "look_for": {"right": "Tiny only made one number into tens. 30 + 70 = 100.", "mistake": "Agrees with Tiny because 3 + 7 = 10."}},
+  {"n": 13, "say": "Both numbers must become tens.", "ask": "Is 30 + 7 really 100?", "look_for": {"right": "Ebtisam only made one number into tens. 30 + 70 = 100.", "mistake": "Agrees with Ebtisam because 3 + 7 = 10."}},
   {"n": 14, "say": "Check which tens digits make 10.", "ask": "Does 2 + 9 make 10?", "look_for": {"right": "20 + 90 (2 + 9 is 11, not 10)", "mistake": "Circles 30 + 70: does not add the tens digits to check."}},
-  {"n": 15, "say": "Start at 1 star and go as far as you can.", "ask": "What goes with 60 to make 100?", "look_for": {"right": "1: 40 · 2: 90 · 60 · 80 · 3: No. 6 + 40 = 46. 60 + 40 = 100.", "mistake": "Agrees with Tiny that 6 + 40 = 100."}},
+  {"n": 15, "say": "Start at 1 star and go as far as you can.", "ask": "What goes with 60 to make 100?", "look_for": {"right": "1: 40 · 2: 90 · 60 · 80 · 3: No. 6 + 40 = 46. 60 + 40 = 100.", "mistake": "Agrees with Hamad that 6 + 40 = 100."}},
   {"n": 16, "say": "Mark your own work with a colored pen.", "ask": "What is 6 + 40?", "look_for": {"right": "1: 40 · 2: 90 · 60 · 80 · 3: No. 6 + 40 = 46. 60 + 40 = 100.", "mistake": "Writes 9 instead of 90 for 10 + _ = 100."}},
   {"n": 17, "say": "Show me what you learned today on your own.", "ask": "What goes with 40 to make 100?", "look_for": {"right": "60 (4 tens + 6 tens = 10 tens)", "mistake": "Writes 6 instead of 60."}},
   {"n": 18, "say": "First the ones bond, then the tens bond.", "ask": "What is 20 + 80?", "look_for": {"right": "10 · 100", "mistake": "Writes 10 for 20 + 80: adds the digits, not the tens."}},
@@ -24,5 +24,5 @@
   {"n": 22, "say": "Make each bond different.", "ask": "What goes with 10 to make 100?", "look_for": {"right": "Any 3, e.g. 10 + 90, 50 + 50, 70 + 30", "mistake": "Writes a bond with ones, like 3 + 7."}},
   {"n": 23, "say": "8 + 2 = 10, so use tens.", "ask": "What goes with 80 to make 100?", "look_for": {"right": "20. 8 + 2 = 10, so 8 tens + 2 tens = 10 tens = 100.", "mistake": "Writes 2 instead of 20."}},
   {"n": 24, "say": "Check which tens digits make 10.", "ask": "Does 2 + 9 make 10?", "look_for": {"right": "20 + 90 (2 + 9 is 11, not 10)", "mistake": "Circles 30 + 70: does not add the tens digits to check."}},
-  {"n": 25, "say": "Both numbers must become tens.", "ask": "Is 30 + 7 really 100?", "look_for": {"right": "Tiny only made one number into tens. 30 + 70 = 100.", "mistake": "Agrees with Tiny because 3 + 7 = 10."}}
+  {"n": 25, "say": "Both numbers must become tens.", "ask": "Is 30 + 7 really 100?", "look_for": {"right": "Ebtisam only made one number into tens. 30 + 70 = 100.", "mistake": "Agrees with Ebtisam because 3 + 7 = 10."}}
  ]}

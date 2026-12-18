@@ -121,7 +121,7 @@
   {
    "n": 14,
    "say": "Find how long each trip takes.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Faisal right?",
    "look_for": {
     "right": "False. 4 minutes longer: 1 hour 19 minutes and 1 hour 23 minutes.",
     "mistake": "Compares only the end times."
@@ -193,7 +193,7 @@
   {
    "n": 22,
    "say": "Find how long each trip takes.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Faisal right?",
    "look_for": {
     "right": "False. 4 minutes longer: 1 hour 19 minutes and 1 hour 23 minutes.",
     "mistake": "Compares only the end times."

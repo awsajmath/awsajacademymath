@@ -103,10 +103,10 @@
   {
    "n": 12,
    "say": "Count the whole squares, then put the part squares together.",
-   "ask": "Is Tiny right?",
+   "ask": "Is Reem right?",
    "look_for": {
     "right": "No. Only 4 squares are whole. The part squares make about 8 more. Area about 12 cm² (accept 11 to 13).",
-    "mistake": "Agrees with Tiny: counts every square the shape touches."
+    "mistake": "Agrees with Reem: counts every square the shape touches."
    }
   },
   {

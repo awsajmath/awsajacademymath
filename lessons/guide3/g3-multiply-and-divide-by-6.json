@@ -21,5 +21,5 @@
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What is double 18?", "look_for": {"right": "1: 18; 36 · 2: 10", "mistake": "Writes 24 for 6 × 6: adds 6, not doubles."}},
   {"n": 20, "say": "8 × 6 is double 8 × 3.", "ask": "What is double 24?", "look_for": {"right": "c) 48", "mistake": "Circles 30: adds 6, not doubles."}},
   {"n": 21, "say": "66 children sit in rows of 6.", "ask": "What is 66 ÷ 6?", "look_for": {"right": "11 rows", "mistake": "Writes 10: forgets the 6 children left after 60."}},
-  {"n": 22, "say": "Tiny wants to share 25 counters into 6 equal groups.", "ask": "Is 25 in the 6 times table?", "look_for": {"right": "24; 30: 25 is not in the 6 times-table, so 1 counter is left over.", "mistake": "Agrees with Tiny: does not share the counters to check."}}
+  {"n": 22, "say": "Jaber wants to share 25 counters into 6 equal groups.", "ask": "Is 25 in the 6 times table?", "look_for": {"right": "24; 30: 25 is not in the 6 times-table, so 1 counter is left over.", "mistake": "Agrees with Jaber: does not share the counters to check."}}
  ]}
