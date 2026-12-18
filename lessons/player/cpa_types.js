@@ -3,7 +3,7 @@
    steps, each with its own picture. A problem no template reads keeps the lines from its Concrete/visual card.
    Look: Tim's approved /mnt/project-files/large/L6/q/steps-make-see-write.png (given numbers in colored boxes: the first
    red, the second blue; moves in gold; the answer is never shaded).
-   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit. */
+   Types built: make-10-to-add, number-bonds, times-table-array, count-sequence, shapes-2d, fraction-of-shape, add-sub-one-place, rounding, quick-fact, time-durations, fraction-of-set, count-money, powers-of-10, number-line-position, count-objects, factors-multiples-primes, convert-units, compare-measures, tens-ones, fraction-decimal-percent, compare-multi-digit, place-value-3-4-digit, divide-by-1-digit. */
 (function () {
   'use strict';
   if (window.AwsajCPATypes) return;
@@ -4862,6 +4862,96 @@
     }
     if (quick) return { type: 'place-value-3-4-digit', kind, make: [], see: [see[0]] };
     return { type: 'place-value-3-4-digit', kind, make, see };
+  } });
+
+  /* ---------------------------------------------------------------- divide-by-1-digit: 2- to 4-digit numbers divided by 2 to 9 (G1-G5)
+     "742 ÷ 2", "Find 844 ÷ 4. Divide each part. 800 ÷ 4 = 40 ÷ 4 = 4 ÷ 4 =", "Work out 8,407 ÷ 4. Use short division.",
+     "963 ÷ 3 = 884 ÷ 4 =". Times table facts (up to 12 × the divisor) stay times-table-array; stories, claims, True or False,
+     choices, missing numbers and remainder puzzles are left out.
+     Make it (always open): the number in place value counters, then shared into equal groups one place at a time from the
+     left, 1 counter to each group at a time (shown after the first round, never finished); a column that will not share
+     evenly is exchanged for 10 of the next place.
+     See it: G1-G3 and partition cards: the number split into parts the divisor shares (844 = 800 + 40 + 4; 576 = 400 + 160 +
+     16), each part ÷ d with an empty box; G4-G5: the short division layout with an empty box over each digit and the first
+     place ringed. No step or picture gives the answer or a digit of it. */
+  function dvGroups(n, d) {   // the counters of n on the left, d empty groups on the right; the first place dealt 1 to each group
+    const ds = p10Dig(String(n)), hi = Math.max(...Object.keys(ds).map(Number)), cols = []; for (let k = hi; k >= 0; k--) cols.push(k);
+    const cr = 12, cg = 27, per = 3, CW = per * cg + 12, X0 = 16, head = 30, rows = Math.max(1, ...cols.map(k => Math.ceil((ds[k] || 0) / per)));
+    const left = ds[hi] >= d ? ds[hi] - d : ds[hi], dealt = ds[hi] >= d;
+    const matH = head + 14 + rows * cg, GW = 130, GH = 56, gx = X0 + cols.length * CW + 40, H = Math.max(matH + 30, 20 + d * (GH + 10));
+    let s = '';
+    const coin = (x, y, k) => { const lab = P10_V(k), fs = lab.length <= 2 ? 12 : lab.length <= 3 ? 11 : 8;
+      return `<circle cx="${x}" cy="${y}" r="${cr}" fill="${P10_COL[k]}" stroke="${INK}" stroke-width="1.2"/>` + txt(x, y + 1, lab, { size: fs, fill: '#fff' }); };
+    cols.forEach((k, i) => { const x = X0 + i * CW, n0 = k === hi ? left : ds[k] || 0;
+      s += `<rect x="${x}" y="10" width="${CW}" height="${head - 4}" fill="#F1F4F8" stroke="${INK}" stroke-width="2"/>` + txt(x + CW / 2, 24, P10_HD[k], { size: 16, fill: P10_COL[k] });
+      s += `<rect x="${x}" y="${head + 6}" width="${CW}" height="${matH - head}" fill="#fff" stroke="${INK}" stroke-width="2"/>`;
+      for (let j = 0; j < n0; j++) s += coin(x + 6 + cr + (j % per) * cg, head + 20 + cr - 6 + Math.floor(j / per) * cg, k); });
+    for (let g = 0; g < d; g++) { const y = 14 + g * (GH + 10);
+      s += `<ellipse cx="${gx + GW / 2}" cy="${y + GH / 2}" rx="${GW / 2}" ry="${GH / 2}" fill="#FFF8E1" stroke="${GOLD}" stroke-width="2.4"/>`;
+      if (dealt) s += coin(gx + GW / 2, y + GH / 2, hi); }
+    return svg(gx + GW + 16, H + 10, s);
+  }
+  // the short division layout: d ) n with an empty box over each digit; o.ring: the first place
+  function dvShort(n, d, o) {
+    o = o || {}; const s0 = String(n).replace(/,/g, ''), cw = 58, X0 = 90, Y = 120, W = X0 + s0.length * cw + 40; let s = '';
+    s += txt(X0 - 34, Y, d, { size: 44, w: 800, fill: BLUE });
+    s += `<path d="M${X0 - 8} ${Y + 30}Q${X0 + 6} ${Y} ${X0 - 8} ${Y - 34}L${X0 + s0.length * cw + 10} ${Y - 34}" fill="none" stroke="${INK}" stroke-width="3.5"/>`;
+    [...s0].forEach((c, i) => { const x = X0 + i * cw + cw / 2;
+      s += txt(x, Y + 2, c, { size: 44, w: 800, fill: RED });
+      s += `<rect x="${x - 22}" y="${Y - 100}" width="44" height="52" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="6 4"/>`;
+      if (o.ring === i) s += `<rect x="${x - 28}" y="${Y - 108}" width="56" height="${150}" rx="12" fill="none" stroke="${GOLD}" stroke-width="4.5"/>`; });
+    if (o.rem) s += txt(X0 + s0.length * cw + 26, Y - 74, 'r', { size: 30, fill: MUTE }) + `<rect x="${X0 + s0.length * cw + 40}" y="${Y - 100}" width="40" height="52" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="6 4"/>`;
+    return svg(W + (o.rem ? 70 : 0), Y + 50, s);
+  }
+  // the number split into parts d shares: a bar of parts, each "÷ d = ☐"
+  function dvParts(n, parts, d, rem) {
+    const all = parts.concat(rem ? [rem] : []), W = Math.max(420, all.length * 150 + 40), pw = (W - 40) / all.length; let s = '';
+    s += txt(W / 2, 30, fmt(n), { size: 30, fill: RED });
+    all.forEach((p, i) => { const x = 20 + i * pw, last = rem && i === all.length - 1;
+      s += `<rect x="${x}" y="56" width="${pw}" height="56" fill="${last ? '#F4F6F9' : '#FDECEC'}" stroke="${INK}" stroke-width="2"/>` + (last ? txt(x + pw / 2, 85, '?', { size: 26, fill: MUTE }) : txt(x + pw / 2, 85, fmt(p), { size: 26, fill: RED }));   // the remainder is not shown
+      if (!last) s += txt(x + pw / 2 - 18, 146, `÷ ${d} =`, { size: 20, fill: BLUE }) + `<rect x="${x + pw / 2 + 16}" y="124" width="44" height="42" rx="6" fill="#fff" stroke="${MUTE}" stroke-width="2.4" stroke-dasharray="6 4"/>`;
+      else s += txt(x + pw / 2, 146, 'left over', { size: 18, w: 600, fill: MUTE }); });
+    return svg(W, 182, s);
+  }
+  T.push({ id: 'divide-by-1-digit', match(t, ctx) {
+    ctx = ctx || {};
+    const G = String(ctx.grade || (window.LESSON || {}).grade || '').toUpperCase(), L = String((window.LESSON || {}).id || '').toLowerCase().replace(/_/g, '-'), quick = ctx.mode === 'quick';
+    if (!/^G[1-5]$/.test(G) || /fraction|decimal|area-model|efficient/.test(L)) return null;
+    let w = (ctx.el ? cmdWords(ctx.el) : t) || t;
+    w = w.replace(/^[^\w★]*/, '').replace(/^(Division|Divide|Short division|Long division)(?=[A-Z0-9★])/, '').replace(/^[^\w]*(\d{1,2}\.\s+)?★*\s*/, '').replace(/\s+/g, ' ').trim();
+    if (/\d\s*\/\s*\d|\d\.\d|×|True|False|Yes\s*No|right\?|Circle|mistake|definitely|Do not divide|greatest remainder|remainder of|a number from|Can .* be right|share|shares|\beach (?!part)|students|packs?|bottles|pieces|string|cm|groups of|Ring|triangles|sticks|Write the digit|place I write|counters|Compare|[<>◯○]|halve|efficient/i.test(w)) return null;
+    const NUM = CMD_NUM, F = [...w.matchAll(new RegExp(`(${NUM})\\s*÷\\s*(\\d)(?![\\d,])`, 'g'))].map(m => ({ a: cmdV(m[1]), s: m[1], d: +m[2] }));
+    if (!F.length) return null;
+    const f = F[0];
+    if (f.d < 2 || f.a < 20 || f.a >= 10000 || (f.a % f.d === 0 && f.a / f.d <= 12)) return null;   // facts: times-table-array
+    // the card's own part facts after the first ("800 ÷ 4 = 40 ÷ 4 = 4 ÷ 4 = 844 ÷ 4 =") are hints, not more problems
+    const rest = F.slice(1).filter(x => !(x.d === f.d && x.a === f.a));
+    const hinted = rest.length && rest.every(x => x.d === f.d) && rest.reduce((z, x) => z + x.a, 0) === f.a;
+    const more = hinted ? [] : rest;
+    if (more.some(x => x.d < 2 || x.a < 20 || x.a >= 10000)) return null;
+    if (nums(w.replace(new RegExp(`(${NUM})\\s*÷\\s*\\d`, 'g'), ' ').replace(/\bUse [\d,]+ = [\d,+ ]+\./, ' ')).length) return null;   // other numbers: a story or a puzzle
+    function nums(s) { return String(s).match(new RegExp(NUM, 'g')) || []; }
+    const n = f.a, d = f.d, ns = f.s, ds = p10Dig(String(n)), hi = Math.max(...Object.keys(ds).map(Number)), rem = n % d;
+    const part = !(/^G[45]$/.test(G)) || /partition|Divide each part|parts|part-whole/i.test(w) || /partition/.test(L);
+    // the parts d shares, from the biggest place: 576 ÷ 4 -> 400, 160, 16
+    const parts = []; let r = n; for (let k = hi; k >= 0; k--) { const u = d * 10 ** k, p = Math.floor(r / u) * u; if (p) { parts.push(p); r -= p; } }
+    if (hinted && rest.every(x => x.a % d === 0 || x === rest[rest.length - 1])) { parts.length = 0; rest.forEach(x => parts.push(x.a - (x.a % d))); }   // the card's own parts (868 = 800 + 68)
+    const pl = k => P10_W[k][1], first = ds[hi] >= d ? hi : hi - 1;
+    const make = [{ text: `Make ${ns} with place value counters.`, pic: () => cmdChart([ns], { mode: 'cnt' }) },
+      { text: `Share the ${pl(first)}${first < hi ? ` (exchange the ${ds[hi]} ${P10_W[hi][ds[hi] === 1 ? 0 : 1]} for ${ds[hi] * 10} ${pl(hi - 1)} first)` : ''} into ${d} equal groups, 1 to each group at a time.`, pic: () => dvGroups(n, d) },
+      { text: `Can you share them all? Exchange any left over for 10 of the next place. Do the same in each place, from the left. Count 1 group.${rem ? ' Some ones may be left over.' : ''}` }];
+    let see;
+    if (part) {
+      const sp = parts.map(p => fmt(p));
+      see = [{ text: parts.length === 1 && !rem ? `${ns} is ${ds[hi]} ${P10_W[hi][ds[hi] === 1 ? 0 : 1]}. Share ${ds[hi]} ${P10_W[hi][1]} into ${d} groups: how many ${P10_W[hi][1]} in each?` : `Split ${ns} into parts that ${d} shares: ${cmdList(sp)}.${rem ? ' Some is left over.' : ''}`, pic: () => dvParts(n, parts, d, rem) },
+        { text: `So divide each part by ${d}. Add the answers.${rem ? ' Write what is left over as r.' : ''}${more.length ? ` Do ${cmdList(more.map(x => `${x.s} ÷ ${x.d}`))} the same way.` : ''}` }];
+    } else {
+      see = [{ text: `Write ${ns} ÷ ${d} as short division: ${d} outside, ${ns} inside.`, pic: () => dvShort(n, d, { rem: !!rem }) },
+        { text: `Start at the left. ${first < hi ? `Can ${ds[hi]} ${P10_W[hi][ds[hi] === 1 ? 0 : 1]} be shared into ${d} groups? If not, look at ${String(n).replace(/,/g, '').slice(0, 2)} ${pl(hi - 1)}.` : `${ds[hi]} ${P10_W[hi][ds[hi] === 1 ? 0 : 1]} ÷ ${d}: how many in each group?`} Write any left over small, in front of the next digit.`, pic: () => dvShort(n, d, { ring: first < hi ? 1 : 0, rem: !!rem }) },
+        { text: `So go on one place at a time and write each answer on top.${rem ? ' Write what is left at the end as r.' : ''}${more.length ? ` Do ${cmdList(more.map(x => `${x.s} ÷ ${x.d}`))} the same way.` : ''}` }];
+    }
+    if (quick) return { type: 'divide-by-1-digit', make: [], see: [see[0]] };
+    return { type: 'divide-by-1-digit', make, see };
   } });
 
   function words(el) {
