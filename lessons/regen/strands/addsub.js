@@ -2301,7 +2301,8 @@
     pick: function (r, t, P) {
       var f = P.form || 'xleft';
       for (var tries = 0; tries < 300; tries++) {
-        var w = ri(r, t.lo, t.hi), k = ri(r, 1, w - 1), rest = w - k;
+        var w = ri(r, t.lo, t.hi), addOn = ['tomake', 'color', 'objmore', 'more', 'start'].indexOf(f) >= 0,
+          k = ri(r, 1, addOn ? Math.min(w - 1, t.lo <= 3 ? 2 : t.lo <= 6 ? 3 : 4) : w - 1), rest = w - k;  // PK adds on a few at a time
         if (k === rest && r() < 0.8) continue;
         var v = { w: w, k: k };
         if (['tomake', 'color', 'xtaken', 'objmore'].indexOf(f) < 0) {

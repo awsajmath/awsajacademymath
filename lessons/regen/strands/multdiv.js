@@ -2756,13 +2756,17 @@
       var spec = cxSpec5(P);
       for (var i = 0; i < 4; i++) {
         var g = tfTry5(r, spec, i < 3 ? (t.c || 0) : 0);
-        if (g && g.rows.some(function (x) { return x.truth; }) && g.rows.some(function (x) { return !x.truth; })) return { val: g.val };
+        if (g && g.rows.some(function (x) { return x.truth; }) && g.rows.some(function (x) { return !x.truth; })) {
+          // the cards in a new order each time, so the right letters are not always the lesson's (a, b, d)
+          var ord = spec.lines.map(function (x, k) { return k; }); return { val: g.val, ord: K.shuffle(r, ord) };
+        }
       }
       throw new Error('multdiv_circlex: no numbers for ' + spec.S.tpl);
     },
     build: function (v, P) {
-      var spec = cxSpec5(P), val = v.val, rows = tfRows5(spec, val), L = 'abcd';
-      var opts = spec.lines.map(function (row) { var sd = P.eq ? row : [row[0]]; return sd.map(function (x) { return x.map(function (t) { return lnShow5(t, val); }).join(' '); }).join(' = '); });
+      var spec = cxSpec5(P), val = v.val, rows = tfRows5(spec, val), L = 'abcd', ord = v.ord || rows.map(function (x, k) { return k; });
+      rows = ord.map(function (k) { return rows[k]; });
+      var opts = ord.map(function (k) { return spec.lines[k]; }).map(function (row) { var sd = P.eq ? row : [row[0]]; return sd.map(function (x) { return x.map(function (t) { return lnShow5(t, val); }).join(' '); }).join(' = '); });
       var right = []; rows.forEach(function (x, i) { if (x.truth) right.push(L[i]); });
       var lead = String(spec.lead).replace(/\{([a-j])\}/g, function (m0, k) { return val[k] ? qstr5(val[k]) : m0; }).trim();
       var work = rows.map(function (x, i) { return L[i] + ': ' + qstr5(x.l) + (P.eq ? (x.truth ? ' (true)' : ' (not ' + qstr5(x.r) + ')') : ''); });
