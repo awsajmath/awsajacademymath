@@ -29,5 +29,20 @@
    "5 + 5 = 10."
   ],
   "answer": "5 + 5 = 10."
+ },
+ "warm-3": {
+  "goal": "We find: the greater number, 15 or 51.",
+  "steps": [
+   "Compare the tens: 1 and 5.",
+   "1 is less than 5.",
+   "So 51 is greater. Circle 51."
+  ],
+  "why": "The first different column decides: 5 tens is more than 1 tens.",
+  "say": [
+   "Start at the left.",
+   "First different column: the tens.",
+   "51 is greater."
+  ],
+  "answer": "51 is the greater number."
  }
 }

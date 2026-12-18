@@ -1,0 +1,19 @@
+{
+ "warm-2": {
+  "goal": "We find: the greatest number, 0.6, 0.06 or 0.66.",
+  "steps": [
+   "Write a 0 at the end so each has 2 decimal places: 0.60, 0.06, 0.66.",
+   "The ones are all 0. Compare the tenths: 6, 0 and 6.",
+   "0.06 has 0 tenths. 0.60 and 0.66 both have 6 tenths.",
+   "Compare the hundredths of 0.60 and 0.66: 0 and 6. 0 is less than 6.",
+   "So 0.66 is the greatest. Circle 0.66."
+  ],
+  "why": "Compare from the biggest column. The tenths are the same, so the hundredths decide: 6 hundredths is more than 0.",
+  "say": [
+   "Line up the decimal points.",
+   "Same tenths? Look at the hundredths.",
+   "0.66 is the greatest."
+  ],
+  "answer": "0.66 is the greatest number."
+ }
+}

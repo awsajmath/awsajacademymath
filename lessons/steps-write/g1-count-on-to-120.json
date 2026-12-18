@@ -379,5 +379,20 @@
   ],
   "answer": "There are 4 tens and 3 ones: 43.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "warm-2": {
+  "goal": "We find: the greatest number, 46, 64 or 40.",
+  "steps": [
+   "Compare the tens: 4, 6 and 4.",
+   "6 tens is the most. 46 and 40 have only 4 tens.",
+   "So 64 is the greatest. Circle 64."
+  ],
+  "why": "The tens decide first: 6 tens is more than 4 tens.",
+  "say": [
+   "Start at the left.",
+   "Compare the tens first.",
+   "64 is the greatest."
+  ],
+  "answer": "64 is the greatest number."
  }
 }
