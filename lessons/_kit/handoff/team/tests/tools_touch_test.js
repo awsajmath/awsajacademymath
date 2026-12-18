@@ -35,7 +35,7 @@ const TOOLS = ['fractionbar', 'numberline', 'pvchart', 'barmodel', 'tenframe', '
   'doublenumberline', 'objects', 'mixedfrac', 'compare', 'fractionlines', 'gridmap',
   'areamodel', 'sharemat', 'matchline', 'ruler', 'countmat', 'numcards', 'rekenrek', 'zoomline', 'angle', 'fingers', 'storymat', 'patternblocks', 'shapes3d', 'datatable', 'partmat', 'unitmeasure', 'partition',
   'jug', 'barchart', 'scale', 'sorter', 'ruletable', 'turns', 'tally', 'patternmaker', 'factorpairs', 'position', 'volume', 'dice',
-  'functionmachine', 'calendar', 'lineplot', 'timer', 'sortcircles', 'walkedge'];
+  'functionmachine', 'calendar', 'lineplot', 'timer', 'sortcircles', 'walkedge', 'fracamount'];
 // a problem for each tool (Show steps, screenshots)
 const PROB = {
   fractionbar: { k: 'fractionbar', den: 4, shaded: '?', answer: 3 }, numberline: { k: 'numberline', from: 0, to: 10, jumps: [[2, 5, '?'], [5, 9, '?']], answer: 9 },
@@ -64,6 +64,7 @@ const PROB = {
   angle: {"k": "angle", "deg": 90, "split": 28, "hide": "b", "answer": 62},
   fingers: {"k": "fingers", "n": 7, "hide": true, "answer": 7}, storymat: { k: "storymat", scene: "pond", item: "frog", start: 2, change: 1, action: "join" },
   walkedge: { k: 'walkedge', sides: [7, 5, 5, 3, 12, 8], units: 'cm', show: 'perimeter' },
+  fracamount: { k: 'fracamount', total: 200, num: 3, den: 5, answer: 120 },
   sortcircles: { k: 'sortcircles', rules: ['multiple of 2', 'multiple of 3'], items: [2, 3, 4, 6, 8, 9, 10, 12], type: 'venn' },
   patternblocks: {"k": "patternblocks", "outline": "hexagon", "pieces": ["rhombus", "rhombus", "rhombus"], "hideCount": true, "answer": 3},
   shapes3d: {"k": "shapes3d", "shape": "cube", "ask": "faces", "answer": 6},

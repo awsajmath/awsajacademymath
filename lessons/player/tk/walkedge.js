@@ -180,6 +180,8 @@
       ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Walk the edge">${g}</svg>`;
       size(ctx, W, H);
     },
+    // taps on the picture reach def.tap through the shared touch frame
+    mount(ctx) { if (window.AwsajW1 && window.AwsajW1.gestures) window.AwsajW1.gestures(ctx, { noRing: () => true }); },
     parts: '[data-sd]',
     partLabel: (ctx, el) => 'Side ' + (+el.dataset.sd + 1),
     tap(ctx, el) {
