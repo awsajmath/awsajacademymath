@@ -2712,7 +2712,8 @@
     venn: c => { const R = c.rules || []; if (!Array.isArray(c.items) || !R.length) return null;
       return R.length === 1 ? { k: 'sorter', items: c.items, groups: [R[0], 'not ' + R[0]] } : R.length <= 3 ? { k: 'sortcircles', rules: R, items: c.items, type: c.type } : null; },
     timeline: c => c.start && c.end ? { k: 'clock', time: c.start, to: c.end } : null,
-    fractionofset: c => +c.total > 0 && +c.total <= 100 && +c.den >= 2 ? { k: 'sharemat', total: +c.total, groups: +c.den, mode: 'share' } : null,
+    // a total up to 100: the counters share mat; bigger totals and "find the whole": Fraction of an amount (tk/fracamount.js, Tim 18 Dec)
+    fractionofset: c => !(+c.den >= 2) ? null : +c.total > 0 && +c.total <= 100 && c.unknown !== 'whole' ? { k: 'sharemat', total: +c.total, groups: +c.den, mode: 'share' } : Object.assign({}, c, { k: 'fracamount' }),
     nets: c => c.shape ? { k: 'shapes3d', shape: c.shape, show: ['net'] } : null,
     numrods: c => Array.isArray(c.rods) && !c.trains ? { k: 'cube', towers: c.rods } : null,
     symmetry: c => c.shape && !c.complete && !c.cells ? { k: 'shapes2d', shape: c.shape, show: ['symmetry'] } : null,
