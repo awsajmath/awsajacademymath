@@ -271,6 +271,17 @@ module.exports = {
       H.ok(Math.abs(labels[0].x - ticks[0]) < 0.05 && Math.abs(labels[1].x - ticks[k]) < 0.05, 'nl_interval: the labels sit on the end marks');
       const a = labels[0].v, b = labels[1].v, w = (b - a) / k;
       H.ok(Number.isInteger(w) && w > 0, 'nl_interval: each interval is a whole number');
+      const lettered = [...svg.matchAll(/<text data-letter="1" x="([\d.]+)"[^>]*>([A-D])<\/text>/g)].map((m) => ({ x: +m[1], L: m[2] }));
+      if (lettered.length) {   // the label ask: each lettered mark's number (A = [], B = [] ...), after the interval sentence
+        const vals = lettered.map((q) => { const i = ticks.findIndex((x) => Math.abs(x - q.x) < 0.05); H.ok(i > 0 && i < k, 'nl_interval: a letter on an inside mark'); return a + i * w; });
+        const tail = lettered.map((q) => q.L + ' = []').join(', ') + '.';
+        H.ok(p.frame.endsWith(tail) && lettered.every((q, i) => q.L === 'ABCD'[i]), 'nl_interval: a box for each lettered mark, in order');
+        const head = p.frame.slice(0, p.frame.length - tail.length).trim();
+        const first = head === '' ? [] : head === 'Each interval is worth [].' || head === 'Each interval is [].' ? [H.fmt(w)] : null;
+        H.ok(first !== null, 'nl_interval: the interval sentence');
+        const band = b <= 20 ? 0 : b <= 100 ? 1 : b <= 1000 ? 2 : b <= 1000000 ? 3 : 4;
+        return { answer: (first || []).concat(vals.map(H.fmt)), score: [band, a > 0 ? 1 : 0] };
+      }
       const m = /from ([\d,]+) to ([\d,]+) (?:with|has) (\d+) (?:intervals|equal parts)/.exec(p.prompt);
       if (m) H.ok(H.num(m[1]) === a && H.num(m[2]) === b && +m[3] === k, 'nl_interval: the words match the line');
       const count = /^Count the intervals\./.test(p.prompt);
@@ -294,10 +305,19 @@ module.exports = {
       if (/^Count the spots\./.test(p.prompt)) H.ok([...kinds][0] === 'counter', 'pw_all: spots are counters');
       const things = /^Count the (\w+)\. Circle how many in all\./.exec(p.prompt);
       if (things) H.ok(H.OBJ[[...kinds][0]].many === things[1], 'pw_all: the words name the things');
+      if (p.frame) {   // round 4: the boxed forms
+        H.ok(parts.length === 2, 'pw_all: 2 groups');
+        const many = H.OBJ[[...kinds][0]].many, nm = /^How many (\w+) in each group\?/.exec(p.prompt);
+        if (nm) H.ok(nm[1] === many, 'pw_all: the words name the things');
+        const wh = /The whole is (\d+)\.$/.exec(p.prompt);
+        if (wh) { H.ok(+wh[1] === w && p.frame === '[] is a part and [] is a part.', 'pw_all: the whole said is the whole drawn'); return { answer: parts.map(String), score: [w <= 2 ? 0 : w <= 5 ? 1 : w <= 8 ? 2 : w <= 10 ? 3 : 4] }; }
+        H.ok(/^(There are \[\] here and \[\] here\. There are \[\] in all\.|\[\] here and \[\] here\. \[\] in all\.)$/.test(p.frame), 'pw_all: the frame');
+        return { answer: parts.map(String).concat([String(w)]), score: [w <= 2 ? 0 : w <= 5 ? 1 : w <= 8 ? 2 : w <= 10 ? 3 : 4] };
+      }
       H.ok(/Circle (how many|the whole|the number)/.test(p.prompt), 'pw_all: the prompt asks to circle');
       const it = p.choices.items.map(Number);
       H.ok(it.every((x, i) => i === 0 || it[i - 1] < x), 'pw_all: the numbers to circle are in order');
-      return { answer: [String(w)], correct: it.map((x, i) => (x === w ? i : -1)).filter((i) => i >= 0), score: [w <= 2 ? 0 : w <= 5 ? 1 : w <= 8 ? 2 : 3] };
+      return { answer: [String(w)], correct: it.map((x, i) => (x === w ? i : -1)).filter((i) => i >= 0), score: [w <= 2 ? 0 : w <= 5 ? 1 : w <= 8 ? 2 : w <= 10 ? 3 : 4] };
     },
 
     pv_commas(p, H) {
@@ -322,8 +342,12 @@ module.exports = {
     pv_commas: [{}],
     pv_multtens: [{ form: 'ot' }, { form: 'to' }, { form: 'tt' }, { form: 'td' }, { form: 'hd' }, { form: 'dt' }, { form: 'ot', fill: 1 }, { form: 'ot', short: 1 }, { form: 'tt', short: 1 }],
     ml_now: [{ dir: 'more' }, { dir: 'less' }, { dir: 'more', form: 'circle' }, { dir: 'less', form: 'circle' }, { dir: 'more', q: 'there', obj: 'cubes', grades: 'K' }, { dir: 'less', q: 'take', obj: 'cube', grades: 'K' }, { dir: 'more', q: 'cnt', grades: 'K' }, { dir: 'less', q: 'cnt', grades: 'K' }, { dir: 'more', obj: 'strawberries' }],
-    nl_interval: [{}, { q: 'complete' }, { q: 'words', grades: 'G2 G3 G4 G5' }, { q: 'parts', grades: 'G4 G5' }, { ask: 'count' }],
-    pw_all: [{}, { q: 'here' }, { q: 'all' }, { q: 'whole' }, { q: 'place', groups: 3, obj: 'ducks' }, { q: 'tray' }, { q: 'spots' }, { q: 'parts' }, { q: 'things', obj: 'flowers' }],
+    nl_interval: [{}, { q: 'complete' }, { q: 'words', grades: 'G2 G3 G4 G5' }, { q: 'parts', grades: 'G4 G5' }, { ask: 'count' },
+      { ask: 'label', q: 'missing', f: 'worth', end: 100, grades: 'G2' }, { ask: 'label', q: 'missing', f: 'worth', end: 100, off: 1, grades: 'G2' }, { ask: 'label', q: 'complete', f: 'worth', end: 100, grades: 'G2' },
+      { ask: 'label', q: 'steps', f: 'is', grades: 'G2' }, { ask: 'label', q: 'write', nb: 2, grades: 'G2' }, { ask: 'label', q: 'missing', end: 100, grades: 'G2' }, { ask: 'label', q: 'steps2', f: 'is', nb: 2, grades: 'G2' }, { ask: 'label', q: 'complete', f: 'is', grades: 'G3' }, { ask: 'label', q: 'complete', f: 'is', off: 1, grades: 'G3' },
+      { ask: 'label', q: 'complete', off: 1, grades: 'G3' }, { ask: 'label', q: 'label', f: 'worth', off: 1, grades: 'G4 G5' }, { ask: 'label', q: 'label', nb: 2, off: 1, grades: 'G4 G5' }],
+    pw_all: [{}, { q: 'here' }, { q: 'all' }, { q: 'whole' }, { q: 'place', groups: 3, obj: 'ducks' }, { q: 'tray' }, { q: 'spots' }, { q: 'parts' }, { q: 'things', obj: 'flowers' },
+      { q: 'eachall' }, { q: 'eachall', named: 1, obj: 'shells' }, { q: 'mat' }, { q: 'ten' }, { q: 'tenc' }, { q: 'findparts' }],
     pv_inwords: [{}, { kind: 'dec' }, { kind: 'n' }]
   },
   // Yes and No (True and False) come up about evenly on the statement cards

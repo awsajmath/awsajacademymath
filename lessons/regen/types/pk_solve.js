@@ -146,6 +146,12 @@ module.exports = {
 
     pk_double(p, H) {
       const pr = p.prompt;
+      const pot = /^Put (\d+) (\w+) into the doubling pot\. What comes out\?$/.exec(pr);
+      if (pot) {   // round 4: the things that go in are drawn; the box is the double
+        const n = count(H, part(p.picture, 'in'));
+        H.ok(n === +pot[1] && p.frame === 'Double ' + n + ' is [].', 'pk_double: the pot gets the things said');
+        return { answer: [String(2 * n)], score: [n] };
+      }
       if (p.choices && p.choices.style === 'picture') {
         const prs = [0, 1, 2].map((i) => {
           const s = part(p.picture.replace(new RegExp('<g data-set="' + i + '"'), '<g data-part="set' + i + '"'), 'set' + i);
@@ -170,6 +176,7 @@ module.exports = {
       }
       const kr = count(H, part(p.meta.keyPicture, 'r')), m = /double (\d+)/.exec(pr);
       H.ok(r === 0 && kr === l && (!m || +m[1] === l), 'pk_double: one side to copy; the key draws the same');
+      if (p.frame) { H.ok(p.frame === 'Double ' + l + ' is [].', 'pk_double: the box names the double'); return { answer: [String(2 * l)], score: [l] }; }
       return { answer: [], key: l + ' drawn: double ' + l + ' is ' + 2 * l, score: [l] };
     },
 
@@ -193,6 +200,9 @@ module.exports = {
         H.ok(loops === Math.floor(n / 2), 'pk_pairs: the key loops each pair');
         return { answer: [], key: loops + (loops === 1 ? ' loop' : ' loops') + (n % 2 ? ' and 1 left over' : ''), score: sc };
       }
+      const said = /^(\d+) \w+\. /.exec(pr);
+      if (said) H.ok(+said[1] === n, 'pk_pairs: the number said is the number drawn');
+      if (p.frame) { H.ok(p.frame === '[] pairs. [] left over.', 'pk_pairs: the frame'); return { answer: [String(Math.floor(n / 2)), String(n % 2)], score: sc }; }
       const w = n % 2 ? 'odd' : 'even';
       return { answer: [w], correct: p.choices.items.map((x, i) => (x === w ? i : -1)).filter((i) => i >= 0), score: sc };
     },
@@ -233,9 +243,9 @@ module.exports = {
       { ask: 'make10' }, { ask: 'make10', box: 1, grades: 'K' }, { ask: 'makeN' }, { ask: 'teen' }, { ask: 'teen', box: 1, grades: 'K' }],
     pk_parts: [{ ask: 'both' }, { ask: 'both', scene: 'hoop' }, {}, { part: 'a' }, { scene: 'hoop' }, { scene: 'hoop', part: 'a' }, { ask: 'missing' }, { ask: 'missing', scene: 'hoop' }, { ask: 'missing', scene: 'bug' },
       { ask: 'draw' }, { ask: 'draw', scene: 'hoop' }, { ask: 'draw', scene: 'bug', q: 'make' }, { ask: 'draw', scene: 'plates', q: 'other' }, { ask: 'draw', scene: 'bug', q: 'other' }],
-    pk_double: [{ ask: 'is' }, { ask: 'is', look: 'bug' }, { ask: 'pick' }, { ask: 'find' }, { ask: 'find', q: 'count', look: 'domino' }, { ask: 'find', q: 'pot' },
+    pk_double: [{ ask: 'is' }, { ask: 'is', look: 'bug' }, { ask: 'pick' }, { ask: 'find' }, { ask: 'find', q: 'count', look: 'domino' }, { ask: 'find', q: 'pot' }, { ask: 'find', q: 'potobj', obj: 'cubes' }, { ask: 'find', q: 'potobj', obj: 'dots' }, { ask: 'find', q: 'potobj', obj: 'strawberries' }, { ask: 'draw', q: 'show' }, { ask: 'draw', q: 'showis' },
       { ask: 'draw' }, { ask: 'draw', q: 'wing', look: 'bug' }, { ask: 'draw', q: 'more' }, { ask: 'draw', q: 'side', look: 'domino' }],
-    pk_pairs: [{}, { q: 'pairs' }, { q: 'circle', obj: 'apples' }, { ask: 'alone', obj: 'apple' }, { ask: 'group' }, { ask: 'loops' }],
+    pk_pairs: [{}, { q: 'pairs' }, { q: 'npairs' }, { q: 'noe' }, { q: 'noe2' }, { q: 'circle', obj: 'apples' }, { ask: 'alone', obj: 'apple' }, { ask: 'group' }, { ask: 'loops' }],
     pk_match: [{}, { claim: 1 }, { a: 'bird', b: 'apple' }],
     pk_words: [{ ask: 'fms' }, { ask: 'fms', same: 1 }, { ask: 'lgt' }, { ask: 'lgt', eq: 1, lead: 'Count. Circle the words.' }]
   }

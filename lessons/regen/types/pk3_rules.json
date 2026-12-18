@@ -1,0 +1,591 @@
+{
+ "note": "regen-80 round 4 (18 Dec): Draw arrows on a number line (types/pk3.js nl_draw) and more. lv: the lesson's own line kind (Same); nparam x: no number sizes it.",
+ "rules": [
+  {
+   "type": "nl_draw",
+   "match": "^Draw an arrow to estimate \\d+\\. \\|(?! \\d+ is between)",
+   "grades": "K",
+   "params": {
+    "ask": "est",
+    "lv": "e20"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw an arrow to \\d+\\. \\| Halfway is \\.$",
+   "grades": "K",
+   "params": {
+    "ask": "to",
+    "lv": "e50",
+    "frame": "halfway"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw an arrow to \\d+\\. \\| Halfway is \\d+\\. \\d+ is (?:more|less) than \\d+, so it goes (?:right|left)\\.$",
+   "grades": "K",
+   "params": {
+    "ask": "to",
+    "lv": "e50"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw arrows to show where \\d+ and \\d+ go\\. \\|$",
+   "grades": "K",
+   "params": {
+    "ask": "showgo",
+    "k": 2,
+    "lv": "e50"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw arrows to show \\d+ and \\d+\\. \\|$",
+   "grades": "G1",
+   "params": {
+    "ask": "show",
+    "k": 2,
+    "lv": "m100"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw arrows to show \\d+, \\d+ and \\d+\\. \\|$",
+   "grades": "G1",
+   "params": {
+    "ask": "show",
+    "k": 3,
+    "lv": "m100"
+   },
+   "nparam": "x",
+   "note": "G1 10s on the line (0 to 100, a mark each 10); the 10s and 1s lesson's 25, 29, 30 is the rule below"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw arrows to show [a-z]+(?:-[a-z]+)? and [a-z]+(?:-[a-z]+)?\\. \\|$",
+   "grades": "G1",
+   "params": {
+    "ask": "show",
+    "k": 2,
+    "words": "all",
+    "lv": "m1s"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw arrows to show [a-z]+(?:-[a-z]+)?, [a-z]+(?:-[a-z]+)? and [a-z]+(?:-[a-z]+)?\\. \\|$",
+   "grades": "G1",
+   "params": {
+    "ask": "show",
+    "k": 3,
+    "words": "all",
+    "lv": "m1s"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw an arrow to show [a-z]+(?:-[a-z]+)?\\. \\| \\d+ is between and \\.$",
+   "grades": "G1",
+   "params": {
+    "ask": "show",
+    "words": "all",
+    "frame": "between",
+    "lv": "m1s"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw arrows to estimate \\d+, \\d+ and [a-z]+(?:-[a-z]+)?\\. \\|$",
+   "grades": "G1",
+   "params": {
+    "ask": "est",
+    "k": 3,
+    "words": "last",
+    "lv": "e100"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw arrows to estimate \\d+, [a-z]+(?:-[a-z]+)? and \\d+\\. \\|$",
+   "grades": "G1",
+   "params": {
+    "ask": "est",
+    "k": 3,
+    "words": "mid",
+    "lv": "e100"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw arrows to estimate \\d+, \\d+ and \\d+\\. \\|$",
+   "grades": "G1",
+   "params": {
+    "ask": "est",
+    "k": 3,
+    "lv": "e100"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw an arrow to estimate \\d+\\. \\| \\d+ is between and \\.$",
+   "grades": "G1",
+   "params": {
+    "ask": "est",
+    "lv": "e100"
+   },
+   "nparam": "x",
+   "note": "the line labels every 10, so the boxes would show their answer: the arrow only"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw an arrow to show where \\d+ and \\d+ belong\\. \\| Each interval is worth$",
+   "grades": "G2",
+   "params": {
+    "ask": "showwhere",
+    "k": 2,
+    "frame": "worth",
+    "lv": "m100"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw an arrow to show where \\d+, \\d+ and \\d+ belong\\. \\| Each interval is worth$",
+   "grades": "G2",
+   "params": {
+    "ask": "showwhere",
+    "k": 3,
+    "frame": "worth",
+    "lv": "m5"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Estimate where \\d+, \\d+ and \\d+ belong\\. Draw arrows\\. \\| \\d+ is between \\d+ and \\d+\\. It is closer to$",
+   "grades": "G2",
+   "params": {
+    "ask": "where",
+    "k": 3,
+    "lv": "e100b"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw an arrow to estimate where \\d+ belongs\\. \\| \\d+ is between and$",
+   "grades": "G2",
+   "params": {
+    "ask": "estwhere",
+    "lv": "e100b"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw an arrow to \\d00\\. \\|$",
+   "grades": "G2",
+   "params": {
+    "ask": "to",
+    "lv": "m1000"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw an arrow to \\d[1-9]0\\. \\|$",
+   "grades": "G2",
+   "params": {
+    "ask": "to",
+    "lv": "m400"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Estimate where \\d+, \\d+ and \\d+ go\\. Draw arrows\\. \\|",
+   "grades": "G2",
+   "params": {
+    "ask": "go",
+    "k": 3,
+    "lv": "e1000h"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Estimate where \\d00, \\d00 and \\d00 belong\\. Draw arrows\\. \\|",
+   "grades": "G2",
+   "params": {
+    "ask": "where",
+    "k": 3,
+    "lv": "e1000"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Estimate where \\d+, \\d+ and \\d+ belong\\. Draw arrows\\. \\|$",
+   "grades": "G2",
+   "params": {
+    "ask": "where",
+    "k": 3,
+    "lv": "e1000h"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Estimate where \\d+ belongs\\. Draw an arrow\\. \\| \\d+ is more / less than halfway\\.$",
+   "grades": "G2",
+   "params": {
+    "ask": "where",
+    "lv": "e1000"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw an arrow to \\d+ and to \\d+\\. \\|$",
+   "grades": "G3",
+   "params": {
+    "ask": "to",
+    "k": 2,
+    "lv": "e1000"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw an arrow at \\d\\d0,000\\. \\|$",
+   "grades": "G4",
+   "params": {
+    "ask": "at",
+    "lv": "e1m"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_draw",
+   "match": "^Draw an arrow at \\d,\\d00,000\\. \\|$",
+   "grades": "G5",
+   "params": {
+    "ask": "at",
+    "lv": "e10m"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_interval",
+   "match": "^What are the missing numbers\\? \\| Each interval is worth$",
+   "grades": "G2",
+   "params": {
+    "ask": "label",
+    "q": "missing",
+    "f": "worth",
+    "end": 100,
+    "off": 1
+   },
+   "nparam": "x",
+   "answer": "^Start [1-9]",
+   "note": "a line that does not start at 0 (20 to 40)"
+  },
+  {
+   "type": "nl_interval",
+   "match": "^What are the missing numbers\\? \\| Each interval is worth$",
+   "grades": "G2",
+   "params": {
+    "ask": "label",
+    "q": "missing",
+    "f": "worth",
+    "end": 100
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_interval",
+   "match": "^What are the missing numbers\\? \\| Start 0\\. End \\d+\\. There are \\d+ intervals\\. \\d+ ÷ \\d+ = \\d+\\. Each interval is worth \\d+\\.$",
+   "grades": "G2",
+   "params": {
+    "ask": "label",
+    "q": "missing",
+    "end": 100
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_interval",
+   "match": "^Complete the number line\\. \\| Each interval is worth$",
+   "grades": "G2",
+   "params": {
+    "ask": "label",
+    "q": "complete",
+    "f": "worth",
+    "end": 100
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_interval",
+   "match": "^1\\. Write the missing numbers\\. 2\\. Complete\\. \\| Each interval is$",
+   "grades": "G2",
+   "params": {
+    "ask": "label",
+    "q": "steps",
+    "f": "is",
+    "nb": 2
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_interval",
+   "match": "^1\\. Complete\\. 2\\. Write the missing numbers\\. \\| Each interval is$",
+   "grades": "G2",
+   "params": {
+    "ask": "label",
+    "q": "steps2",
+    "f": "is",
+    "nb": 2
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_interval",
+   "match": "^Write the missing numbers\\. \\| 10 intervals\\. 1,000 ÷ 10 = 100\\. Each interval is 100\\.$",
+   "grades": "G2",
+   "params": {
+    "ask": "label",
+    "q": "write",
+    "nb": 2
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_interval",
+   "match": "^Complete the number line\\. \\| ÷ = each$",
+   "grades": "G3",
+   "params": {
+    "ask": "label",
+    "q": "complete",
+    "f": "is",
+    "off": 1
+   },
+   "nparam": "x",
+   "answer": "^[1-9]00 ·",
+   "note": "300 to 400 (the difference is 100)"
+  },
+  {
+   "type": "nl_interval",
+   "match": "^Complete the number line\\. \\| ÷ = each$",
+   "grades": "G3",
+   "params": {
+    "ask": "label",
+    "q": "complete",
+    "f": "is"
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_interval",
+   "match": "^Complete the number line\\. \\| The difference is \\d+\\. There are \\d+ intervals\\. \\d+ ÷ \\d+ = \\d+ each\\.$",
+   "grades": "G3",
+   "params": {
+    "ask": "label",
+    "q": "complete",
+    "off": 1
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_interval",
+   "match": "^Label the marks\\. \\| Each interval is worth \\.$",
+   "grades": "G4 G5",
+   "params": {
+    "ask": "label",
+    "q": "label",
+    "f": "worth",
+    "off": 1
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "nl_interval",
+   "match": "^Label the marks\\. \\|$",
+   "grades": "G4 G5",
+   "params": {
+    "ask": "label",
+    "q": "label",
+    "nb": 2,
+    "off": 1
+   },
+   "nparam": "x"
+  },
+  {
+   "type": "pw_all",
+   "match": "^How many in each group\\? How many in all\\? \\|$",
+   "grades": "PK",
+   "number": "(\\d+) in all",
+   "params": {
+    "q": "eachall",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^How many (shells|flowers|fish|apples|ducks|stars) in each group\\? How many in all\\? \\|$",
+   "grades": "PK",
+   "number": "(\\d+) in all",
+   "params": {
+    "q": "eachall",
+    "named": 1,
+    "obj": [
+     "How many (\\w+) in each",
+     1,
+     "str"
+    ],
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^How many on each mat\\? How many in all\\? \\|$",
+   "grades": "PK",
+   "number": "(\\d+) in all",
+   "params": {
+    "q": "mat",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Count each part\\. Count all of them\\. \\|$",
+   "grades": "PK",
+   "number": "(\\d+) in all",
+   "params": {
+    "q": "ten",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Count each part\\. Count all of them\\. Circle how many\\. \\|$",
+   "grades": "PK",
+   "number": "(\\d+) in all",
+   "params": {
+    "q": "tenc",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pw_all",
+   "match": "^Find the parts\\. The whole is (\\d+)\\. \\|$",
+   "grades": "PK",
+   "number": "whole is (\\d+)",
+   "params": {
+    "q": "findparts",
+    "k": "n"
+   }
+  },
+  {
+   "type": "pk_double",
+   "match": "^Put ([1-4]) (strawberry|strawberries|dots?|cubes?|apples?) into the doubling pot\\. What comes out\\? \\|$",
+   "grades": "PK",
+   "number": "Put (\\d+) ",
+   "params": {
+    "ask": "find",
+    "q": "potobj",
+    "obj": [
+     "Put \\d+ (\\w+) into",
+     1,
+     "str"
+    ]
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_double",
+   "match": "^Show double [1-4]\\. \\|$",
+   "grades": "PK",
+   "number": "double (\\d+)",
+   "params": {
+    "ask": "draw",
+    "q": "show"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_double",
+   "match": "^Show double [1-4]\\. Double [1-4] is (?:\\d+|___)\\. \\|$",
+   "grades": "PK",
+   "number": "double (\\d+)",
+   "params": {
+    "ask": "draw",
+    "q": "showis"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_double",
+   "match": "^Draw the same in the bottom row\\. Show double [1-4]\\. \\|$",
+   "grades": "PK",
+   "number": "double (\\d+)",
+   "params": {
+    "ask": "draw"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_double",
+   "match": "^Make double [1-4]\\. Draw [1-4] more\\. \\|$",
+   "grades": "PK",
+   "number": "double (\\d+)",
+   "params": {
+    "ask": "draw",
+    "q": "more"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_pairs",
+   "match": "^(\\d+) children\\. Make pairs\\. \\|$",
+   "grades": "PK",
+   "number": "^(\\d+) ",
+   "params": {
+    "q": "npairs"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_pairs",
+   "match": "^(\\d+) (socks|shoes)\\. Make pairs\\. Odd or even\\? \\|$",
+   "grades": "PK",
+   "number": "^(\\d+) ",
+   "params": {
+    "q": "noe"
+   },
+   "nparam": "d"
+  },
+  {
+   "type": "pk_pairs",
+   "match": "^(\\d+) (socks|shoes)\\. Odd or even\\? \\|$",
+   "grades": "PK",
+   "number": "^(\\d+) ",
+   "params": {
+    "q": "noe2"
+   },
+   "nparam": "d"
+  }
+ ]
+}

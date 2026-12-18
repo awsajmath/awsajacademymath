@@ -527,6 +527,20 @@
     });
     return svgWrap(r1(x - 40 + 24), 114, '<g transform="translate(12,12)">' + body + '</g>', 'dominoes');
   }
+  // the doubling pot (round 4): the things that go in on the left, an arrow, and the pot with a ? on it
+  function potPic(h, kind) {
+    var s = 46, cols = Math.min(h, 3), rows = Math.ceil(h / 3), bw = cols * s + 20, bh = Math.max(rows * s + 20, 110), body = '<g data-part="in">';
+    body += '<rect x="2" y="2" width="' + bw + '" height="' + bh + '" rx="14" fill="#f4f8ee" stroke="#4a7a2a" stroke-width="2.5"/>';
+    for (var i = 0; i < h; i++) body += thing(kind, 12 + (i % 3) * s + s / 2, 2 + (bh - rows * s) / 2 + Math.floor(i / 3) * s + s / 2, s);
+    body += '</g>';
+    var ax = bw + 14, cy = bh / 2 + 2;
+    body += '<line x1="' + ax + '" y1="' + cy + '" x2="' + (ax + 44) + '" y2="' + cy + '" stroke="#1F4E8C" stroke-width="5"/><polygon points="' + (ax + 44) + ',' + (cy - 11) + ' ' + (ax + 62) + ',' + cy + ' ' + (ax + 44) + ',' + (cy + 11) + '" fill="#1F4E8C"/>';
+    var px = ax + 80;
+    body += '<path d="M' + px + ',' + (cy - 30) + ' L' + (px + 120) + ',' + (cy - 30) + ' L' + (px + 104) + ',' + (cy + 44) + ' Q' + (px + 60) + ',' + (cy + 58) + ' ' + (px + 16) + ',' + (cy + 44) + ' Z" fill="#8d6e63" stroke="#222" stroke-width="3"/>';
+    body += '<rect x="' + (px - 8) + '" y="' + (cy - 42) + '" width="136" height="14" rx="7" fill="#6d4c41" stroke="#222" stroke-width="2.5"/>';
+    body += '<text x="' + (px + 60) + '" y="' + (cy + 24) + '" text-anchor="middle" font-size="40" font-weight="700" fill="#fff" font-family="Andika,sans-serif">?</text>';
+    return svgWrap(r1(px + 136), r1(bh + 6), body, 'doubling pot');
+  }
   Regen.register('pk_double', {
     label: 'Doubles (PK)', grades: ['PK'], defaults: {},
     tiers: function () { return DB_TIERS; },
@@ -569,6 +583,13 @@
         return { prompt: 'Double or not double? Circle.', frame: '', picture: dbPic(h, v.other, P, false), ans: [word], steps: steps,
           mistake: '', choices: { style: 'circle', items: ['double', 'not double'], right: isD ? 0 : 1, why: isD ? ['', 'the sides are the same'] : ['the sides are not the same', ''] }, meta: { max: h } };
       }
+      if (ask === 'find' && q === 'potobj') {
+        // round 4: Put 3 cubes into the doubling pot. What comes out? | Double 3 is []. (the things go in; the pot shows ?)
+        var kind = kindOf(P.obj) || 'dot', tgt2 = 2 * h;
+        steps = [{ text: 'Count what goes in: ' + h + '.', change: String(h), say: h + ' ' + noun(kind, h) + ' go in.' }, { text: 'Double is the same again: ' + h + ' and ' + h + '.', change: h + ' and ' + h, say: 'The same again comes out.' }, { text: 'Count them all.', change: String(tgt2), say: 'Double ' + h + ' is ' + tgt2 + '.' }];
+        return { prompt: 'Put ' + h + ' ' + noun(kind, h) + ' into the doubling pot. What comes out?', frame: 'Double ' + h + ' is [].', picture: potPic(h, kind), ans: [String(tgt2)], steps: steps,
+          mistake: h + ' = only what went in, not the double.', meta: { max: h } };
+      }
       if (ask === 'find') {
         prompt = q === 'pot' ? 'Put ' + h + ' in the doubling pot. Circle what comes out.' : q === 'count' ? 'Count. Circle the number.' : 'Find double ' + h + '. Circle the number.';
         var tgt = 2 * h, its = [tgt - 1, tgt, tgt + 1];
@@ -581,9 +602,14 @@
         return core;
       }
       // draw
-      prompt = q === 'more' ? 'Make double ' + h + '. Draw ' + h + ' more.' : q === 'wing' ? 'Draw the same spots on the other wing.' : q === 'side' ? 'Draw the same dots on the other side.' : q === 'again' ? 'Draw the same again. Make double ' + h + '.' : 'Draw the same in the bottom row. Show double ' + h + '.';
+      prompt = q === 'show' ? 'Show double ' + h + '.' : q === 'showis' ? 'Show double ' + h + '. Double ' + h + ' is ___.' : q === 'more' ? 'Make double ' + h + '. Draw ' + h + ' more.' : q === 'wing' ? 'Draw the same spots on the other wing.' : q === 'side' ? 'Draw the same dots on the other side.' : q === 'again' ? 'Draw the same again. Make double ' + h + '.' : 'Draw the same in the bottom row. Show double ' + h + '.';
       var txt = h + (h === 1 ? ' drawn' : ' drawn') + ': double ' + h + ' is ' + 2 * h;
       steps = [{ text: 'Count the first side: ' + h + '.', change: String(h), say: 'There are ' + h + '.' }, { text: 'Draw the same: ' + h + ' more.', change: h + ' and ' + h, say: 'A double is the same again.' }, { text: 'Count all.', change: txt, say: 'Double ' + h + ' is ' + 2 * h + '.' }];
+      if (q === 'showis') {   // round 4: draw it, then write the double in the box
+        steps[2] = { text: 'Count all. Write it.', change: String(2 * h), say: 'Double ' + h + ' is ' + 2 * h + '.' };
+        return { prompt: 'Show double ' + h + '.', frame: 'Double ' + h + ' is [].', picture: dbPic(h, h, P, false, v.arr), ans: [String(2 * h)], steps: steps, mistake: h + ' = only one side, not the double.',
+          meta: { keyPicture: dbPic(h, h, P, true, v.arr), max: h } };
+      }
       return { prompt: prompt, frame: '', picture: dbPic(h, h, P, false, v.arr), ans: [], steps: steps, mistake: 'Drawing a different number: the two sides are not the same.',
         meta: { keyPicture: dbPic(h, h, P, true, v.arr), check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', max: h } };
     }
@@ -643,7 +669,12 @@
         return { prompt: 'Draw a loop around each pair.', frame: '', picture: pic, ans: [], steps: steps, mistake: 'A loop around 1 or 3: a pair is 2.',
           meta: { keyPicture: wrap(pairPic(n, kind, false, false, true).body), check: 'teacher', answerText: txt, checkNote: 'Teacher check: ' + txt + '.', max: n } };
       }
-      var q = P.q || 'find', prompt = q === 'pairs' ? 'Make pairs. Odd or even? Circle it.' : q === 'circle' ? 'Make pairs. Circle odd or even.' : 'Count the ' + many + '. Find: odd or even. Circle it.';
+      if ((P.q || '') === 'npairs') {   // round 4: 6 apples. Make pairs. | [] pairs. [] left over.
+        var np = Math.floor(n / 2), lf = n % 2;
+        steps = [{ text: 'Count: ' + n + '.', change: String(n), say: 'There are ' + n + '.' }, { text: 'Make pairs: 2 by 2.', change: np + ' pairs', say: 'Each one finds a partner.' }, { text: lf ? '1 is left over.' : 'None is left over.', change: np + ', ' + lf, say: n + ' is ' + (odd ? 'odd' : 'even') + '.' }];
+        return { prompt: n + ' ' + many + '. Make pairs.', frame: '[] pairs. [] left over.', picture: pic, ans: [String(np), String(lf)], join: ', ', steps: steps, mistake: 'Counting each pair as 1 thing, or forgetting the one left over.', meta: { max: n } };
+      }
+      var q = P.q || 'find', prompt = q === 'noe' ? n + ' ' + many + '. Make pairs. Odd or even? Circle it.' : q === 'noe2' ? n + ' ' + many + '. Odd or even? Circle it.' : q === 'pairs' ? 'Make pairs. Odd or even? Circle it.' : q === 'circle' ? 'Make pairs. Circle odd or even.' : 'Count the ' + many + '. Find: odd or even. Circle it.';
       var word = odd ? 'odd' : 'even';
       steps = [{ text: 'Count: ' + n + '.', change: String(n), say: 'There are ' + n + '.' }, { text: 'Make pairs.', change: Math.floor(n / 2) + ' pairs' + (odd ? ', 1 left over' : ''), say: odd ? 'One is left over.' : 'Everyone has a partner.' }, { text: n + ' is ' + word + '. Circle it.', change: 'circle ' + word, say: n + ' is ' + word + '.' }];
       return { prompt: prompt, frame: '', picture: pic, ans: [word], steps: steps, mistake: '',

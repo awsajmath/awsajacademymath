@@ -969,7 +969,8 @@
   reg('nl_interval', {
     label: 'Number line: the value of each interval', grades: ['G1', 'G2', 'G3', 'G4', 'G5'], defaults: {},
     tiers: function (P) { return makeable('nl_interval', NL_TIERS, P); },
-    defaultTier: function (P, list) { var e = { G1: 100, G2: 1000, G3: 1000, G4: 1000000, G5: 10000000 }[P.grade]; return firstAt(list, function (t) { return t.end === e && !t.off; }); },
+    // params.end / params.off (round 4, the label ask): the lesson's own line (a G2 line to 100, a line that does not start at 0)
+    defaultTier: function (P, list) { var e = P.end || { G1: 100, G2: 1000, G3: 1000, G4: 1000000, G5: 10000000 }[P.grade]; return firstAt(list, function (t) { return t.end === e && !t.off === !P.off; }); },
     pick: function (r, t, P) {
       var cap = NL_CAP[P.grade], count = P.ask === 'count';
       if (t.end > cap) throw new Error('nl_interval: too big for the grade');
@@ -980,6 +981,16 @@
         var end = start + len, ans = count ? k : w;
         if (end > t.end || end <= t.lo) continue;
         if (ans === start || ans === end || (count && k < 4)) continue;
+        if (P.ask === 'label') {
+          // the marks to label: 2 or 3 inside marks (params.nb), lettered A, B, C on the line
+          var nb = Math.min(P.nb || 3, k - 1);
+          if (k < 3) continue;
+          var inside = []; for (var j = 1; j < k; j++) inside.push(j);
+          var mk = shuffle(r, inside).slice(0, nb).sort(function (x, y) { return x - y; });
+          // "1. Write ... 2. Complete.": the step numbers 1 and 2 are on the page, so no answer may be 1 or 2
+          if (/^steps/.test(P.q || '') && (w <= 2 || start + mk[0] * w <= 2)) continue;
+          return { start: start, w: w, k: k, marks: mk };
+        }
         return { start: start, w: w, k: k };
       }
       throw new Error('nl_interval: no line');
@@ -987,6 +998,7 @@
     build: function (v, P) {
       var start = v.start, w = v.w, k = v.k, end = start + w * k, count = P.ask === 'count', q = P.q || 'find', prompt, frame;
       var diff = end - start;
+      if (P.ask === 'label') return labelBuild(v, P);
       // the frame names the line's ends (as on the picture), so two lines with the same answer are different problems
       var ends = fmt(start) + ' to ' + fmt(end) + ': ';
       if (count) { prompt = 'Count the intervals.'; frame = ends + '[] intervals'; }
@@ -1005,6 +1017,38 @@
         meta: { start: start, w: w, k: k, max: count ? end : w } };   // sized by the answer (the lesson's own number)
     }
   }, true);
+
+  // the label ask (round 4): What are the missing numbers? / Complete the number line. / Label the marks. The line has its
+  // two ends labelled and 2 or 3 marks lettered A, B, C; params.f the lesson's sentence: 'worth' (Each interval is worth [].),
+  // 'is' (Each interval is [].) or none; then A = [], B = [] ...
+  var LABEL_Q = { missing: 'What are the missing numbers?', complete: 'Complete the number line.', write: 'Write the missing numbers.',
+    label: 'Label the marks.', steps: '1. Write the missing numbers. 2. Complete.', steps2: '1. Complete. 2. Write the missing numbers.' };
+  function letterLine(start, w, k, marks) {
+    var pic = K.numberLine(start, w, k, [0, k], null), xs = [];
+    pic.replace(/<line x1="([\d.]+)" y1="([\d.]+)" x2="\1"/g, function (m, x) { xs.push(+x); return m; });
+    var add = marks.map(function (i, j) {
+      var x = xs[i];
+      return '<rect x="' + (x - 17) + '" y="10" width="34" height="34" rx="6" fill="#fff" stroke="#1F4E8C" stroke-width="2.5"/>' +
+        '<text data-letter="1" x="' + x + '" y="37" text-anchor="middle" font-size="26" font-weight="700" fill="#1F4E8C" font-family="Andika,sans-serif">' + K.LETTERS[j] + '</text>';
+    }).join('');
+    return pic.replace('</svg>', add + '</svg>');
+  }
+  function labelBuild(v, P) {
+    var start = v.start, w = v.w, k = v.k, end = start + w * k, diff = end - start, f = P.f || '';
+    var L = v.marks.map(function (i, j) { return K.LETTERS[j]; }), vals = v.marks.map(function (i) { return start + i * w; });
+    var frame = f === 'worth' ? 'Each interval is worth []. ' : f === 'is' ? 'Each interval is []. ' : '';
+    var ans = f ? [fmt(w)] : [];
+    frame += L.map(function (x) { return x + ' = []'; }).join(', ') + '.';
+    ans = ans.concat(vals.map(fmt));
+    var steps = [{ text: 'Find the start and the end.', change: fmt(start) + ' to ' + fmt(end), say: 'The line goes from ' + fmt(start) + ' to ' + fmt(end) + '.' },
+      { text: 'Count the intervals: ' + k + '.', change: String(k), say: 'Count the gaps, not the marks.' },
+      { text: fmt(diff) + ' ÷ ' + k + ' = ' + fmt(w) + '.', change: 'each is ' + fmt(w), say: 'Each interval is worth ' + fmt(w) + '.' },
+      { text: 'Count on in ' + fmt(w) + 's from ' + fmt(start) + '.', change: vals.map(function (x, j) { return L[j] + ' = ' + fmt(x); }).join(', '), say: 'Say the number at each mark.' },
+      { text: 'Write the numbers in the boxes.', change: ans.join(', '), say: 'Check: the last mark is ' + fmt(end) + '.' }];
+    return { prompt: LABEL_Q[P.q] || LABEL_Q.missing, frame: frame, picture: letterLine(start, w, k, v.marks), ans: ans, join: ', ', steps: steps,
+      mistake: 'Counting the marks, not the intervals.',
+      meta: { start: start, w: w, k: k, max: end } };
+  }
 
   // ======================================================================== pw_all: 2 groups, circle how many in all (PK)
   // The things sit on 2 mats (or 3 places); the child counts each group and circles the whole from 3 numbers in order.
@@ -1030,7 +1074,8 @@
     // kindParam: a lesson problem (params.k 'n') sizes to the 3-5, 6-8 or 9-10 tier; the whole of 2 is only an Easier
     kindParam: 'k',
     tiers: function (P) {
-      var all = [{ lo: 2, hi: 2, k: 'e', simple: 1 }, { lo: 3, hi: 5, k: 'n', simple: 1 }, { lo: 6, hi: 8, k: 'n', simple: 1 }, { lo: 9, hi: 10, k: 'n', simple: 1 }];
+      // (round 4: 11 to 12 in all, so a whole of 10 has a Harder too)
+      var all = [{ lo: 2, hi: 2, k: 'e', simple: 1 }, { lo: 3, hi: 5, k: 'n', simple: 1 }, { lo: 6, hi: 8, k: 'n', simple: 1 }, { lo: 9, hi: 10, k: 'n', simple: 1 }, { lo: 11, hi: 12, k: 'n', simple: 1 }];
       return makeable('pw_all', all, P);
     },
     defaultTier: function () { return 1; },
@@ -1060,7 +1105,23 @@
       else if (q === 'tray') prompt = 'Count each tray. Circle how many.';
       else if (q === 'spots') prompt = 'Count the spots. Circle the whole.';
       else if (q === 'things') prompt = 'Count the ' + many + '. Circle how many in all.';
+      else if (q === 'tenc') prompt = 'Count each part. Count all of them. Circle how many.';
       else prompt = 'Count each group. Circle how many in all.';
+      // round 4: the boxed forms (no circling): How many in each group? How many in all? / How many on each mat? ... / Count
+      // each part. Count all of them. / Find the parts. The whole is 5.
+      var BOX = { eachall: 1, mat: 1, ten: 1, findparts: 1 };
+      if (BOX[q] && parts.length === 2) {
+        var fr, an;
+        if (q === 'eachall' || q === 'mat') {
+          prompt = q === 'mat' ? 'How many on each mat? How many in all?' : P.named ? 'How many ' + many + ' in each group? How many in all?' : 'How many in each group? How many in all?';
+          fr = 'There are [] here and [] here. There are [] in all.'; an = [String(parts[0]), String(parts[1]), String(w)];
+        } else if (q === 'ten') { prompt = 'Count each part. Count all of them.'; fr = '[] here and [] here. [] in all.'; an = [String(parts[0]), String(parts[1]), String(w)]; }
+        else { prompt = 'Find the parts. The whole is ' + w + '.'; fr = '[] is a part and [] is a part.'; an = [String(parts[0]), String(parts[1])]; }
+        var st = [{ text: 'Count this group: ' + parts[0] + '.', change: String(parts[0]), say: 'Touch and count. ' + parts[0] + ' here.' },
+          { text: 'Count that group: ' + parts[1] + '.', change: String(parts[1]), say: parts[1] + ' here.' },
+          { text: q === 'findparts' ? parts[0] + ' and ' + parts[1] + ' make ' + w + '.' : 'Count them all: ' + w + '.', change: an.join(', '), say: q === 'findparts' ? 'The parts make the whole.' : 'There are ' + w + ' in all.' }];
+        return { prompt: prompt, frame: fr, picture: pwPic(parts, kind), ans: an, join: ', ', steps: st, mistake: 'Counting one thing twice, or missing one.', meta: { parts: parts, max: w } };
+      }
       var items = [w - 1, w, w + 1].filter(function (x) { return x >= 1; });
       if (items.length < 3) items.push(w + 2);
       var why = items.map(function (x) { return x === w ? '' : x < w ? 'missed ' + (w - x === 1 ? 'one' : 'some') : 'counted ' + (x - w === 1 ? 'one' : 'some') + ' twice'; });
