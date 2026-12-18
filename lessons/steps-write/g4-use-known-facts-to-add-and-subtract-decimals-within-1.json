@@ -19,16 +19,16 @@
   "steps": [
    "Find the 3 in 0.34.",
    "Its column is the tenths.",
-   "Write its value: 0, the point, then the digit.",
-   "So the 3 is worth 0.3."
+   "The digit tells how many tenths.",
+   "So the 3 is worth 3 tenths."
   ],
   "why": "The 3 is in the tenths column, so it is worth 3 tenths.",
   "say": [
    "Find the 3.",
    "It is in the tenths.",
-   "It is worth 0.3."
+   "It is worth 3 tenths."
   ],
-  "answer": "The 3 in 0.34 is worth 0.3 (3 tenths)."
+  "answer": "b) 3 tenths. The 3 in 0.34 is worth 3 tenths (0.3)."
  },
  "pre-1": {
   "goal": "We find: how many hundredths make 1 tenth.",
