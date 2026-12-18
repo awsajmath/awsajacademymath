@@ -219,6 +219,31 @@ module.exports = {
       return { answer: [w], value: (a) => H.parseWords(a) === n && /^[a-z ,-]+$/.test(a), score: [D(n), n < 100 ? (n < 20 ? 0 : n % 10 ? 2 : 1) : zeroInside(n) ? 1 : 0] };
     },
 
+    pv_multtens(p, H) {
+      const pm = /^Find ([\d,]+) (×|÷) ([\d,]+)\.$/.exec(p.prompt);
+      H.ok(!!pm, 'pv_multtens: Find a × b. or a ÷ b.');
+      const A = H.num(pm[1]), B = H.num(pm[3]), op = pm[2], want = op === '×' ? A * B : A / B;
+      H.ok(Number.isInteger(want), 'pv_multtens: a whole-number answer');
+      const UNITV = { tens: 10, hundreds: 100 };
+      const term = (s) => { const m = /^([\d,]+)(?: (tens|hundreds))?$/.exec(s.trim()); H.ok(!!m, 'pv_multtens: a term reads ' + s); return H.num(m[1]) * (m[2] ? UNITV[m[2]] : 1); };
+      const answer = [];
+      const lines = p.frame.split('\n');
+      H.ok(lines.length >= 2 && lines.length <= 3, 'pv_multtens: 2 or 3 lines');
+      lines.forEach((ln, i) => {
+        const m = /^(.+?) (×|÷) (.+?) = (\[\]|[\d,]+)(?: (tens|hundreds))?$/.exec(ln);
+        H.ok(!!m, 'pv_multtens: the line reads as expected: ' + ln);
+        const x = term(m[1]), y = term(m[3]), val = m[2] === '×' ? x * y : x / y, u = m[5] ? UNITV[m[5]] : 1;
+        H.ok(m[2] === op, 'pv_multtens: every line uses the same operation');
+        const got = val / u;
+        H.ok(Number.isInteger(got) && got >= 2, 'pv_multtens: a whole count, never 1 (plural units)');
+        if (m[4] === '[]') answer.push(H.fmt(got)); else H.ok(H.num(m[4]) === got, 'pv_multtens: a filled line is right');
+        if (i === lines.length - 1) H.ok(val === want && !m[5], 'pv_multtens: the last line is the problem itself');
+      });
+      const strip = (n) => { while (n % 10 === 0) n /= 10; return n; };
+      const fact = op === '×' ? strip(A) * strip(B) : strip(want) * strip(B);
+      return { answer, score: [fact <= 10 ? 0 : fact <= 20 ? 1 : fact <= 99 ? 2 : 3] };
+    },
+
     pv_commas(p, H) {
       const m = /^(\d+) = \[\]$/.exec(p.frame);
       H.ok(!!m && p.prompt === 'Write the number with commas.', 'pv_commas: a number with no commas');
@@ -239,6 +264,7 @@ module.exports = {
     round_range: [{ place: 10 }, { place: 100 }, { place: 1000 }, { place: 10000 }, { place: 100, ask: 'greatest' }],
     pv_times: [{}, { q: 'size' }],
     pv_commas: [{}],
+    pv_multtens: [{ form: 'ot' }, { form: 'to' }, { form: 'tt' }, { form: 'td' }, { form: 'hd' }, { form: 'dt' }, { form: 'ot', fill: 1 }, { form: 'ot', short: 1 }, { form: 'tt', short: 1 }],
     pv_inwords: [{}, { kind: 'dec' }, { kind: 'n' }]
   },
   // Yes and No (True and False) come up about evenly on the statement cards

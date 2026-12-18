@@ -379,6 +379,80 @@
    "params": {
     "kind": "n"
    }
+  },
+  {
+   "type": "pv_multtens",
+   "match": "^Find (\\d) × (\\d)0\\. \\| \\1 × \\2 = \\1 × \\2 tens = tens \\1 × (?:\\2)0 =\\s*$",
+   "grades": "G4 G5",
+   "number": "= \\| (\\d+)",
+   "params": {
+    "form": "ot"
+   }
+  },
+  {
+   "type": "pv_multtens",
+   "match": "^Find (\\d)0 × (\\d)\\. \\| \\1 × \\2 = \\1 tens × \\2 = tens (?:\\1)0 × \\2 =\\s*$",
+   "grades": "G4 G5",
+   "number": "= \\| (\\d+)",
+   "params": {
+    "form": "to"
+   }
+  },
+  {
+   "type": "pv_multtens",
+   "match": "^Find (\\d)0 × (\\d)0\\. \\| \\1 × \\2 = \\1 tens × \\2 tens = hundreds (?:\\1)0 × (?:\\2)0 =\\s*$",
+   "grades": "G4 G5",
+   "number": "= \\| (\\d+)",
+   "params": {
+    "form": "tt"
+   }
+  },
+  {
+   "type": "pv_multtens",
+   "match": "^Find (\\d+)0 ÷ (\\d)\\. \\| \\1 ÷ \\2 = \\1 tens ÷ \\2 = tens (?:\\1)0 ÷ \\2 =\\s*$",
+   "grades": "G4 G5",
+   "number": "\\| (\\d+) ÷",
+   "params": {
+    "form": "td"
+   }
+  },
+  {
+   "type": "pv_multtens",
+   "match": "^Find (\\d+),?(\\d*)00 ÷ (\\d)\\. \\| \\1\\2 ÷ \\3 = \\1\\2 hundreds ÷ \\3 = hundreds [\\d,]+ ÷ \\3 =\\s*$",
+   "grades": "G4 G5",
+   "number": "\\| (\\d+) ÷",
+   "params": {
+    "form": "hd"
+   }
+  },
+  {
+   "type": "pv_multtens",
+   "match": "^Find ([\\d,]+) ÷ (\\d)0\\. \\| (\\d+) ÷ \\2 = \\d+0 tens ÷ \\2 tens = \\1 ÷ (?:\\2)0 =\\s*$",
+   "grades": "G4 G5",
+   "number": "\\| (\\d+) ÷",
+   "params": {
+    "form": "dt"
+   }
+  },
+  {
+   "type": "pv_multtens",
+   "match": "^Find (\\d) × (\\d)0\\. \\| \\1 × \\2 = \\d+ \\1 × \\2 tens = \\d+ tens \\1 × (?:\\2)0 =\\s*$",
+   "grades": "G4 G5",
+   "number": "\\| \\d × \\d = (\\d+) ",
+   "params": {
+    "form": "ot",
+    "fill": 1
+   }
+  },
+  {
+   "type": "pv_multtens",
+   "match": "^Find (\\d) × (\\d)0\\. \\| \\1 × \\2 tens = tens \\1 × (?:\\2)0 =\\s*$",
+   "grades": "G4 G5",
+   "number": "= \\| (\\d+)",
+   "params": {
+    "form": "ot",
+    "short": 1
+   }
   }
  ]
 }

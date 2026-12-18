@@ -792,6 +792,82 @@
     }
   });
 
+  // ======================================================================== pv_multtens: Find 3 × 40. (use the fact, then tens)
+  // The G4 lesson's three lines: the fact, the same fact in tens (or hundreds), the answer.
+  //   params.form  'ot'  3 × 4 = []  /  3 × 4 tens = [] tens  /  3 × 40 = []
+  //                'to'  6 × 4 = []  /  6 tens × 4 = [] tens  /  60 × 4 = []
+  //                'tt'  9 × 5 = []  /  9 tens × 5 tens = [] hundreds  /  90 × 50 = []
+  //                'td'  8 ÷ 4 = []  /  8 tens ÷ 4 = [] tens  /  80 ÷ 4 = []
+  //                'hd'  24 ÷ 6 = []  /  24 hundreds ÷ 6 = [] hundreds  /  2,400 ÷ 6 = []
+  //                'dt'  48 ÷ 8 = []  /  480 tens ÷ 8 tens = []  /  4,800 ÷ 80 = []
+  //   params.fill 1: the first two lines are filled in (only the answer is a box); params.short 1: no fact line
+  // Tiers are the size of the fact (products to 10, 11 to 20, 21 to 99 with factors to 9, then the 11s and 12s), so
+  // meta.max is the fact's product (the lesson problem is sized by it, not by the tens).
+  var MT_FORMS = { ot: 1, to: 1, tt: 1, td: 1, hd: 1, dt: 1 };
+  reg('pv_multtens', {
+    label: 'Multiply and divide with tens: use the fact', grades: ['G4', 'G5'], defaults: {},
+    tiers: function (P) {
+      var all = [{ lo: 4, hi: 10, simple: 1 }, { lo: 11, hi: 20, simple: 1 }, { lo: 21, hi: 99, simple: 1 }, { lo: 100, hi: 144, big: 1, simple: 1 }];
+      return makeable('pv_multtens', all, P);
+    },
+    defaultTier: function () { return 2; },
+    pick: function (r, t, P) {
+      var form = MT_FORMS[P.form] ? P.form : 'ot';
+      for (var tries = 0; tries < 400; tries++) {
+        var a = t.big ? pick(r, [11, 12]) : ri(r, 2, 9), b = t.big ? ri(r, 9, 12) : ri(r, 2, 9);
+        if (b === 10) continue;
+        if (r() < 0.5) { var x = a; a = b; b = x; }
+        var f = a * b;
+        if (f < t.lo || f > t.hi) continue;
+        if ((form === 'td' || form === 'hd' || form === 'dt') && a === b) continue;   // the quotient must not be on the page
+        return { a: a, b: b };
+      }
+      throw new Error('pv_multtens: no fact');
+    },
+    build: function (v, P) {
+      var form = MT_FORMS[P.form] ? P.form : 'ot', a = v.a, b = v.b, f = a * b, L, ans, prompt, steps, mistake, big, unit;
+      if (form === 'ot' || form === 'to' || form === 'tt') {
+        var A = form === 'to' || form === 'tt' ? a * 10 : a, B = form === 'to' ? b : b * 10, res = A * B;
+        unit = form === 'tt' ? 'hundreds' : 'tens';
+        var mid = form === 'ot' ? a + ' × ' + b + ' tens' : form === 'to' ? a + ' tens × ' + b : a + ' tens × ' + b + ' tens';
+        L = [[a + ' × ' + b + ' = ', f, ''], [mid + ' = ', f, ' ' + unit], [fmt(A) + ' × ' + fmt(B) + ' = ', res, '']];
+        prompt = 'Find ' + fmt(A) + ' × ' + fmt(B) + '.'; big = res;
+        steps = [{ text: 'Use the fact: ' + a + ' × ' + b + ' = ' + f + '.', change: String(f), say: 'Say the times table fact.' },
+          { text: mid + ' is ' + f + ' ' + unit + '.', change: f + ' ' + unit, say: form === 'tt' ? 'Tens times tens make hundreds.' : 'The same fact, in tens.' },
+          { text: f + ' ' + unit + ' is ' + fmt(res) + '.', change: fmt(res), say: fmt(A) + ' × ' + fmt(B) + ' = ' + fmt(res) + '.' }];
+        mistake = form === 'tt' ? fmt(f * 10) + ' = only one 0: tens times tens make hundreds.' : fmt(f) + ' = the fact only; the tens were left out.';
+      } else {
+        var c = f, q = b;   // c ÷ a = q
+        if (form === 'td') {
+          L = [[c + ' ÷ ' + a + ' = ', q, ''], [c + ' tens ÷ ' + a + ' = ', q, ' tens'], [fmt(c * 10) + ' ÷ ' + a + ' = ', q * 10, '']];
+          prompt = 'Find ' + fmt(c * 10) + ' ÷ ' + a + '.'; big = q * 10; unit = 'tens';
+        } else if (form === 'hd') {
+          L = [[c + ' ÷ ' + a + ' = ', q, ''], [c + ' hundreds ÷ ' + a + ' = ', q, ' hundreds'], [fmt(c * 100) + ' ÷ ' + a + ' = ', q * 100, '']];
+          prompt = 'Find ' + fmt(c * 100) + ' ÷ ' + a + '.'; big = q * 100; unit = 'hundreds';
+        } else {
+          L = [[c + ' ÷ ' + a + ' = ', q, ''], [fmt(c * 10) + ' tens ÷ ' + a + ' tens = ', q * 10, ''], [fmt(c * 100) + ' ÷ ' + (a * 10) + ' = ', q * 10, '']];
+          prompt = 'Find ' + fmt(c * 100) + ' ÷ ' + (a * 10) + '.'; big = q * 10; unit = 'tens';
+        }
+        var last = L[2];
+        steps = [{ text: 'Use the fact: ' + c + ' ÷ ' + a + ' = ' + q + '.', change: String(q), say: 'Which times table fact helps?' },
+          form === 'dt' ? { text: fmt(c * 10) + ' tens ÷ ' + a + ' tens = ' + fmt(q * 10) + '.', change: fmt(q * 10), say: 'Make both numbers tens.' }
+            : { text: c + ' ' + unit + ' ÷ ' + a + ' = ' + q + ' ' + unit + '.', change: q + ' ' + unit, say: 'The same fact, in ' + unit + '.' },
+          { text: 'So ' + last[0] + fmt(last[1]) + '.', change: fmt(last[1]), say: 'Check: ' + fmt(last[1]) + ' × ' + last[0].split(' ÷ ')[1].replace(' = ', '') + ' = ' + last[0].split(' ÷ ')[0] + '.' }];
+        mistake = form === 'dt' ? fmt(q * 100) + ' = divided by ' + a + ', not ' + (a * 10) + '.' : fmt(q) + ' = the fact only; the ' + unit + ' were left out.';
+      }
+      if (P.short && form !== 'dt') { L = L.slice(1); steps = steps.slice(1); }
+      var frameLines, out;
+      if (P.fill) {
+        frameLines = L.map(function (x, i) { return x[0] + (i < L.length - 1 ? fmt(x[1]) + x[2] : '[]' + x[2]); });
+        out = [fmt(L[L.length - 1][1])];
+      } else {
+        frameLines = L.map(function (x) { return x[0] + '[]' + x[2]; });
+        out = L.map(function (x) { return fmt(x[1]); });
+      }
+      return { prompt: prompt, frame: frameLines.join('\n'), picture: '', ans: out, steps: steps, mistake: mistake, meta: { a: a, b: b, max: f, big: big } };
+    }
+  }, true);
+
   // the player draws the boxed types the strand way (boxes inside the sentence)
   if (root && root.AwsajRegenView && root.AwsajRegenView.strand) BOXED.forEach(function (t) { root.AwsajRegenView.strand(t, true); });
   if (typeof module !== 'undefined' && module.exports) module.exports = { BOXED: BOXED };
