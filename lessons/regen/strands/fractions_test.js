@@ -511,6 +511,29 @@ const solve = {
   }
 };
 
+// params.form 'choices' (lettered choices, fractions.js toChoices): the type's own solver works the problem out from
+// the words with the box put back ("= ?" is "= []"), and exactly one choice must have that value.
+function ratOf(s) {
+  s = String(s).replace(/,/g, '');
+  let m = /^(\d+) (\d+)\/(\d+)$/.exec(s); if (m) return [+m[1] * +m[3] + +m[2], +m[3]];
+  m = /^(\d+)\/(\d+)$/.exec(s); if (m) return [+m[1], +m[2]];
+  m = /^(\d+)(?:\.(\d+))?$/.exec(s); if (m) return [Number(m[1] + (m[2] || '')), 10 ** (m[2] || '').length];
+  return null;
+}
+Object.keys(solve).forEach((t) => {
+  const base = solve[t];
+  solve[t] = (p, H) => {
+    if (!p.choices || p.choices.style !== 'list') return base(p, H);
+    H.ok(/ Circle the answer\.$/.test(p.prompt), t + ': choices ask to circle the answer');
+    const q = Object.assign({}, p, { prompt: p.prompt.replace(/ Circle the answer\.$/, ''), frame: (p.frame || '').replace(/\?/g, '[]'), choices: null });
+    const s = base(q, H), a = s.answer, txt = a.length === 3 ? a[0] + ' ' + a[1] + '/' + a[2] : a.length === 2 ? a[0] + '/' + a[1] : a[0];
+    const v = ratOf(txt), same = p.choices.items.map((x) => { const y = ratOf(x); return !!y && y[0] * v[1] === v[0] * y[1]; });
+    H.ok(same.filter(Boolean).length === 1 && p.choices.items.indexOf(txt) >= 0, t + ': exactly one choice has the answer');
+    const right = p.choices.items.indexOf(txt);
+    return { answer: ['ABCD'[right]], right, score: s.score };
+  };
+});
+
 // The leak check for fraction answers (the runner's default token check would flag a digit that is
 // only part of another number): the whole answer as written must not appear in the student text.
 const FRACTION_TYPES = ['fractions_shaded', 'fractions_numline', 'fractions_simplify', 'fractions_improper_to_mixed', 'fractions_mixed_to_improper',
@@ -541,6 +564,11 @@ const params = {
   fractions_dec_shift: [{ op: '÷', power: 1 }, { op: '÷', power: 2 }, { op: '÷', power: 3 }, { op: '×', power: 1 }, { op: '×', power: 2 }, { op: '×', power: 3 },
     { op: '×', power: 2, exp: true, grades: ['G5'] }, { op: '÷', power: 3, exp: true, grades: ['G5'] }]
 };
+// the lettered choices form of the types the lessons ask that way ("What is 5/6 of 48? Circle one. | a) 8 b) 40 ...")
+const CHOICE_TYPES = ['fractions_of_amount', 'fractions_whole', 'fractions_times_whole', 'fractions_times_fraction', 'fractions_div_whole', 'fractions_addsub',
+  'fractions_improper_to_mixed', 'fractions_dec_addsub', 'fractions_dec_muldiv', 'fractions_dec_round', 'fractions_dec_shift', 'fractions_dec_complement',
+  'fractions_dec_convert', 'fractions_dec_missing', 'fractions_dec_div_dec'];
+CHOICE_TYPES.forEach((t) => { params[t] = (params[t] || [{}]).concat((params[t] || [{}]).map((x) => Object.assign({}, x, { form: 'choices' })), [Object.assign({}, (params[t] || [{}])[0], { form: 'choices', nch: 3 })]); });
 const pages = [
   [[{ type: 'fractions_shaded', params: { grade: 'G3' } }], { count: 8, level: 'mixed' }],
   [[{ type: 'fractions_addsub', params: { grade: 'G4', op: '+' } }, { type: 'fractions_addsub', params: { grade: 'G4', op: '−' } }], { count: 8, layout: 'sections' }],

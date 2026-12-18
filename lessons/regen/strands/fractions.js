@@ -138,7 +138,59 @@
   function properK(r, d, unit) { if (unit) return 1; for (var t = 0; t < 50; t++) { var k = ri(r, 2, d - 1); if (gcd(k, d) === 1 || t > 30) return k; } return d - 1; }
 
   var DEFS = {};
-  function reg(name, def) { DEFS[name] = def; Regen.register(name, def); }
+  function reg(name, def) {
+    // params.form 'choices' (the lesson's "Circle the answer. | a) ... b) ... c) ..."): the same problem, answered by
+    // lettered choices (regen.js choiceAnswer) instead of boxes. Only for one number, fraction or mixed number answers.
+    var b0 = def.build;
+    def.build = function (v, P) { var core = b0(v, P); return P && P.form === 'choices' ? toChoices(core, P) : core; };
+    DEFS[name] = def; Regen.register(name, def);
+  }
+  // ------------------------------------------------------------ lettered choices (params.form 'choices')
+  // a choice's value as a rational [num, den]: '6', '0.75', '1,250', '3/4', '2 3/4'
+  function ratOf(s) {
+    s = String(s).replace(/,/g, '');
+    var m = /^(\d+) (\d+)\/(\d+)$/.exec(s); if (m) return [+m[1] * +m[3] + +m[2], +m[3]];
+    m = /^(\d+)\/(\d+)$/.exec(s); if (m) return [+m[1], +m[2]];
+    m = /^(\d+)(?:\.(\d+))?$/.exec(s); if (m) return [Number(m[1] + (m[2] || '')), Math.pow(10, (m[2] || '').length)];
+    return null;
+  }
+  function sameVal(a, b) { var x = ratOf(a), y = ratOf(b); return !!x && !!y && x[0] * y[1] === y[0] * x[1]; }
+  function choiceText(ans) { return ans.length === 3 ? ans[0] + ' ' + ans[1] + '/' + ans[2] : ans.length === 2 ? ans[0] + '/' + ans[1] : String(ans[0]); }
+  function wrongOnes(ans, fmtName) {
+    // the usual mistakes for each answer form: the place value slip, one off, upside down, the whole one off
+    var c = [];
+    if (fmtName === 'fraction') {
+      var n = +ans[0], d = +ans[1];
+      c.push(d + '/' + n, (n + 1) + '/' + d, n + '/' + (d + n), (n > 1 ? n - 1 : n + 2) + '/' + d, n + '/' + (2 * d));
+    } else if (fmtName === 'mixed') {
+      var w = +ans[0], n2 = +ans[1], d2 = +ans[2];
+      c.push((w + 1) + ' ' + n2 + '/' + d2, w + ' ' + (n2 + 1 < d2 ? n2 + 1 : n2 - 1) + '/' + d2, (w > 1 ? w - 1 : w + 2) + ' ' + n2 + '/' + d2, w + ' ' + n2 + '/' + (d2 + 1));
+    } else {
+      var s = String(ans[0]).replace(/,/g, ''), dp = dpOf(s), u = units(s, dp);
+      if (dp) c.push(trim0(dstr(u, dp + 1)), trim0(dstr(u, dp - 1)), trim0(dstr(u + 1, dp)), trim0(dstr(Math.max(0, u - 1), dp)), trim0(dstr(u, dp + 2)));
+      else c.push(K.fmt(u * 10), K.fmt(u + 1), K.fmt(Math.max(0, u - 1)), K.fmt(u + 10), K.fmt(u * 100));
+    }
+    return c;
+  }
+  function toChoices(core, P) {
+    var f = core.meta && core.meta.format;
+    if (['number', 'fraction', 'mixed'].indexOf(f) < 0 || core.ans.some(function (a) { return !/^[\d,.]+$/.test(String(a)); })) throw new Error('choices: not a single number answer');
+    var right = choiceText(core.ans), cand = [], m = /^(\d+ \d+\/\d+|\d+\/\d+|[\d,]*\.?\d+) = /.exec(core.mistake || '');
+    if (m) cand.push(m[1]);
+    cand = cand.concat(wrongOnes(core.ans, f));
+    var items = [right], n = P.nch === 3 ? 3 : 4;
+    cand.forEach(function (x) { if (items.length < n && ratOf(x) && ratOf(x)[1] > 0 && items.indexOf(x) < 0 && !items.some(function (y) { return sameVal(x, y); })) items.push(x); });
+    if (items.length < n) throw new Error('choices: not enough wrong ones');
+    var r = mulberry(K.fnv(right + '|' + (core.mistake || '') + '|' + core.prompt));
+    items = shuffle(r, items);
+    var steps = core.steps.slice(), last = steps[steps.length - 1], L = 'ABCD'.charAt(items.indexOf(right));
+    steps[steps.length - 1] = Object.assign({}, last, { text: last.text.split(' ').length <= 9 ? last.text.replace(/\.$/, '') + '. Circle it.' : last.text,
+      change: String(last.change).indexOf(right) >= 0 ? last.change + ' (' + L + ')' : right + ' (' + L + ')' });
+    return Object.assign({}, core, {
+      prompt: core.prompt + ' Circle the answer.', frame: (core.frame || '').replace(/\[\]/g, '?'),
+      choices: { items: items, right: items.indexOf(right) }, meta: Object.assign({}, core.meta, { form: 'choices', answerText: null, value: right })
+    });
+  }
 
   // ================================================================ 1. equal parts
   reg('fractions_parts', {
@@ -578,7 +630,7 @@
   reg('fractions_times_whole', {
     label: 'Multiply a fraction by a whole number', grades: ['G4', 'G5'], defaults: { G4: 1, G5: 3 },
     tiers: function () { return [{ kind: 'unit', big: 0, pic: 1, simple: 1 }, { kind: 'unit', big: 0, pic: 0, simple: 1 }, { kind: 'non', big: 0, pic: 0 }, { kind: 'non', big: 1, pic: 0 }, { kind: 'mixed', big: 1, pic: 0 }]; },
-    pick: function (r, t) {
+    pick: function (r, t, P) {
       for (var tries = 0; tries < 1000; tries++) {
         var d = ri(r, 3, 12), n = t.kind === 'unit' ? 1 : ri(r, 2, d - 1), k = ri(r, 2, t.big ? 9 : 6), w = t.kind === 'mixed' ? ri(r, 1, 4) : 0;
         if (gcd(n, d) !== 1) continue;
@@ -586,7 +638,8 @@
         if (N % d === 0 || gcd(N % d, d) !== 1) continue;
         if (t.big ? N <= d : N >= d) continue;
         if (t.pic && k > 4) continue;
-        return { w: w, n: n, d: d, k: k, pic: t.pic, first: r() < 0.5 };
+        var first = r() < 0.5;  // the lesson's own order when it has one (params.order: kx = 3 × 2/5, xk = 2/5 × 3)
+        return { w: w, n: n, d: d, k: k, pic: t.pic, first: P && P.order ? P.order === 'kx' : first };
       }
       throw new Error('times_whole');
     },
